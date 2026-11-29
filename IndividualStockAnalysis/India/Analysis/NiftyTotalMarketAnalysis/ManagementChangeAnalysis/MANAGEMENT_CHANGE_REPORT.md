@@ -31,6 +31,611 @@ What is listed, and what is not. **Ownership** means a change of control: a new 
 | **APLAPOLLO** — APL Apollo Tubes Ltd. | On 23 November 2026 promoter-group entity S Gupta Holding Pvt Ltd signed an SPA to sell 7,38,60,062 shares (26.38% fully diluted) to Tata Steel Limited at INR 2,100 per share in three tranches. Tranche 1 (9.91%) went through a bl… | S Gupta Holding Private Limited (and the other pr… | Tata Steel Limited | 28.3% → 28.18% | share purchase agreement | in progress | 2026-11-23 | [2026-11-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075045_SE_Disclosure.pdf) · +4 more |
 | **SCI** — Shipping Corporation of India Ltd. | Government of India's promoter stake stayed 63.75% all year, but SCI remains under the Government's strategic disinvestment process: DIPAM, with a Transaction Advisor, has an open Virtual Data Room for due diligence by Qualified… | Government of India (President of India) / Depart… | — no single owner | 63.75% → 63.75% | other | in progress | 2020-12-22 | [2026-09-29 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SCI1_29092026155831_Finalsd.pdf) · +13 more |
 
+### How each change was structured — the timelines
+
+For each company above: the legs of the deal, then one timeline of what happened when and what it did to the holdings. Rows in plain type are the documents' own dated steps; rows in *italics* are the exchange's record of the same change — the quarter-end promoter holding from NSE's shareholding register (in bold), Regulation 29 disclosures, and bulk or block deals. A holding is shown only where the documents or the exchange state it.
+
+#### AADHARHFC — Aadhar Housing Finance Ltd.
+
+**How it was structured:** Blackstone sold its entire promoter stake in Aadhar Housing Finance out of one of its funds into another, in two parallel share purchase agreements signed four days apart, with a mandatory open offer in between. Under SPA 1 (25 July 2025) BCP Topco VII agreed to sell up to 28,20,52,121 shares (64.14% of the expanded voting share capital) to BCP Asia II Holdco VII at up to ₹425 per share; because that crossed 25% and carried control, the acquirer and its two PACs had to make an open offer for up to 11,35,25,761 shares (25.82%) at ₹469.97 plus ₹2.71 interest, which ran 2–13 February 2026 and drew only 7,36,706 shares (0.17%). Under SPA 2 (29 July 2025) the seller agreed to sell its remaining…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| share purchase agreement | BCP Topco VII Pte. Ltd. (existing promoter, part of BCP VII… | BCP Asia II Holdco VII Pte. Ltd. (Acquirer, part of BCP IX… | 28,20,52,121 equity shares (SPA 1, for… | 64.14% of the Expanded Voting Sha… | ₹425.00 per equity share (SPA stated a… | Maximum of ₹1,19,87,21,51,425 as stated in… | completed |
+| open offer | Public shareholders of Aadhar Housing Finance Limited | BCP Asia II Holdco VII Pte. Ltd. (Acquirer) with PAC 1 Blac… | Offer for up to 11,35,25,761 shares; 7,… | Offer 25.82% of the Expanded Voti… | ₹472.68 per equity share (Offer Price ₹… | ₹34,82,26,193 actual (offer size ₹53,66,13,… | completed |
+| share purchase agreement | BCP Topco VII Pte. Ltd. (existing promoter) | AXDI LDII SPV 1 LTD (financial investor, classified as a pu… | 4,41,39,236 equity shares (SPA 2) | 10.04% of the Expanded Voting Sha… | ₹425.00 per equity share | — | completed |
+| classification as promoter | not applicable | BCP Asia II Holdco VII Pte. Ltd. | 28,27,88,827 equity shares held after t… | 65.07% of the total paid-up equit… | — | — | completed |
+| reclassification of promoters | BCP Topco VII Pte. Ltd., BCP Asia (SG) Holdings Co. Pte Ltd… | public category | Nil held after completion (32,61,91,357… | From 75.19% to Nil | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-07-25 | SPA 1 signed: BCP Topco VII agrees to sell up to 28,20,52,121 shares to BCP Asia II Holdco VII at up to ₹425; company intimates exchanges. **→ control: BCP Topco VII Pte. Ltd. (existing promoter)** | — | Up to ₹425.00 per equity share | 0% | 74.18% | — | Company intimation dated 25 July 2025 under… |
+| 2025-07-25 | Public announcement of the mandatory open offer for up to 11,35,25,761 shares (25.82%) at ₹469.97, by the Acquirer with PAC 1 and PAC 2. | — | ₹469.97 per equity share | 0% | — | — | Public Announcement dated 25 July 2025, fil… |
+| 2025-07-29 | SPA 2 signed: BCP Topco VII agrees to sell its remaining 4,41,39,236 shares (10.04%) to AXDI LDII SPV 1 LTD at ₹425. | — | ₹425.00 per equity share | — | 74.18% | — | Company disclosure dated 30 July 2025 under… |
+| 2025-07-30 | Company discloses SPA 2 details to the exchanges; AXDI to be classified a public shareholder, no impact on control. | — | ₹425.00 per equity share | — | — | — | Filing dated 30 July 2025, Regulation 30A d… |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **75.32%** | *NSE shareholding register* |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 75.32%)* | — | — | — | — | **75.19%** | *NSE shareholding register* |
+| 2026-01-24 | Letter of Offer dated, confirming all statutory approvals received and disclosing the planned promoter reclassification. | — | ₹472.68 per equity share (₹46… | — | — | — | Letter of Offer dated 24 January 2026, subm… |
+| 2026-02-18 | All 7,36,706 tendered shares accepted and consideration paid; post-offer advertisement dated, recording the acquisition. | 7,36,706 shares, 0.17% of the Expanded Voting Share Capital, fo… | ₹472.68 per equity share | 64.31% | — | — | Post-offer advertisement dated 18 February… |
+| 2026-02-25 | SPA 1 completed: the Acquirer buys 28,20,52,121 shares from BCP Topco VII at ₹425 per share. **→ control: BCP Asia II Holdco VII Pte. Ltd. acquired control on consummation of the Blacks…** | 28,20,52,121 shares, 64.14% of the Expanded Voting Share Capita… | ₹425.00 per equity share | 65.07% | — | — | Company filing dated 26 February 2026 on ch… |
+| 2026-02-26 | SPA 2 completed: AXDI LDII SPV 1 LTD buys the seller's remaining 4,41,39,236 shares; the seller is left with nil. **→ control: BCP Asia II Holdco VII Pte. Ltd.** | 4,41,39,236 shares, 10.04% of the Expanded Voting Share Capital | ₹425.00 per equity share | 10.04% | 0% | — | Company filing dated 26 February 2026 on ch… |
+| 2026-02-26 | Acquirer classified as 'Promoter' of the company with effect from this date, having acquired control. | — | — | 65.07% | 0% | 65.07% | Company filings dated 26 February 2026 unde… |
+| 2026-02-26 | BCP Topco VII, BCP Asia (SG) Holdings and Singapore VII Holding reclassified from promoter/promoter group to public under Regulation 31A. | — | — | 65.07% | 75.19% | 65.07% | Company filing dated 26 February 2026 under… |
+| 2026-02-27 | *BCP Asia II Holdco VII Pte. Ltd (promoter) acquired via others, trades of 25-FEB-2026 to 25-FEB-2026* | 65.02% of the capital | — | *discloser holds 65.19%* | — | — | *Reg 29 disclosure* |
+| 2026-03-02 | *BCP Topco VII Pte. Ltd. (promoter) sold via others, trades of 25-FEB-2026 to 26-FEB-2026* | 75.19% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-03-04 | *AXDI LDII SPV 1 LTD. (not a promoter) acquired via others, trades of 26-FEB-2026 to 26-FEB-2026* | 10.18% of the capital | — | *discloser holds 10.18%* | — | — | *Reg 29 disclosure* |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 75.19%)* | — | — | — | — | **64.9%** | *NSE shareholding register* |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 64.9%)* | — | — | — | — | **64.66%** | *NSE shareholding register* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 64.66%)* | — | — | — | — | **64.51%** | *NSE shareholding register* |
+
+*20 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [AADHARHFC](companies/AADHARHFC.md).*
+
+**Before:** BCP Topco VII Pte. Ltd. (Blackstone, BCP VII / BCP Asia funds) held 32,61,91,357 equity shares — 75.19% of the paid-up capital per the 26 February 2026 reclassification filing, 74.18% of the Expanded Voting Share Capital per the DPS, and 73.29% on a fully diluted basis per its own 26 February 2026 letter. The other two promoter…
+
+**After:** BCP Asia II Holdco VII Pte. Ltd. is the promoter and in control, holding 28,27,88,827 shares — 65.07% of the total paid-up equity share capital, stated as 64.31% of the Expanded Voting Share Capital in the post-offer advertisement (28,20,52,121 from SPA 1 plus 7,36,706 from the open offer). AXDI LDII SPV 1 LTD holds 4,41,39,236…
+
+**Still to come:** None. All Required Statutory Approvals (CCI, RBI, US SEC no-action relief) were received before the offer opened, the open offer was paid on 18 February 2026, SPA 1 and SPA 2 were consummated on 25 and 26 February 2026, the Acquirer was classified promoter and the outgoing promoters reclassified public with effect from 26 Febru…
+
+#### ASTERDM — Aster DM Quality Care Ltd.
+
+**How it was structured:** The change of control was effected through a single corporate leg — a court-approved scheme of amalgamation under which Quality Care India Limited (QCIL) merged into Aster DM Healthcare Limited, with Aster issuing shares to QCIL's shareholders as consideration. The scheme was approved by Aster's shareholders on 10 March 2026 and sanctioned by the NCLT on 19 June 2026; both companies filed e-Form INC-28 with the Registrar of Companies, Telangana on 26 June 2026, and the scheme became effective on 1 July 2026, being the first day of the month after all conditionalities in Clause 24 were completed. Consequent to the scheme, BCP Asia II Topco IV Pte. Limited was categorised as a promoter shareh…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| scheme of arrangement | Quality Care India Limited (Transferor Company) and its sha… | shareholders of QCIL, including BCP Asia II Topco IV Pte. L… | — | not stated (BCP Asia II Topco IV… | — | — | completed |
+| reclassification of promoters | non-promoter / public category | BCP Asia II Topco IV Pte. Limited, categorised as a promote… | — | 29.71% (per the exchange facts gi… | not applicable | not applicable | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **40.39%** | *NSE shareholding register* |
+| 2026-02-26 | *HDFC Mutual Fund (not a promoter) acquired via open market, trades of 18-FEB-2026 to 18-FEB-2026* | 2.18% of the capital | — | *discloser holds 7.01%* | — | — | *Reg 29 disclosure* |
+| 2026-03-10 | Shareholders of Aster DM Healthcare approved the Scheme of Amalgamation of QCIL into Aster, including the MoA and AoA amendments. | — | — | — | — | — | Aster letter to BSE/NSE dated 1 July 2026 (… |
+| 2026-06-19 | NCLT sanctioned the Scheme of Amalgamation, including the MoA and AoA amendments. | — | — | — | — | — | Aster letter to BSE/NSE dated 1 July 2026,… |
+| 2026-06-26 | Aster and QCIL filed e-Form INC-28 with the Registrar of Companies, Telangana, per Clause E(m) of Part I of the Scheme and their boards' approvals. | — | — | — | — | — | Aster letter to BSE/NSE dated 1 July 2026 |
+| 2026-07-01 | Scheme became effective, all Clause 24 conditionalities having been completed; QCIL amalgamated into Aster and scheme shares took effect. **→ control: not stated — the filing does not name a controlling shareholder; BCP Asia II To…** | shares issued to QCIL shareholders under the Scheme — number an… | — | 29.71% | 24.01% | 53.72% | Aster letter to BSE/NSE dated 1 July 2026 (… |
+| 2026-07-13 | *Promoter-and-group holding at the quarter end (was 40.39%)* | — | — | — | — | **53.72%** | *NSE shareholding register* |
+| 2026-07-15 | *BCP Asia II Topco IV Pte. Ltd. (promoter) acquired via others, trades of 13-JUL-2026 to 13-JUL-2026* | 28.11% of the capital | — | *discloser holds 29.71%* | — | — | *Reg 29 disclosure* |
+| 2026-08-24 | *Catalyst Trusteeship Limited (not a promoter) sold via others, trades of 18-AUG-2026 to 18-AUG-2026* | 9.7% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-08-25 | *Centella Mauritius Holdings Limited (not a promoter) acquired via others, trades of 17-AUG-2026 to 17-AUG-2026* | 9.37% of the capital | — | *discloser holds 9.9%* | — | — | *Reg 29 disclosure* |
+| 2026-08-25 | *Centella Mauritius Holdings Limited (not a promoter) acquired via others, trades of 17-AUG-2026 to 17-AUG-2026* | 9.37% of the capital | — | *discloser holds 9.9%* | — | — | *Reg 29 disclosure* |
+| 2026-08-25 | *Centella Mauritius Holdings Limited (not a promoter) sold via open market, trades of 19-AUG-2026 to 19-AUG-2026* | 7.16% of the capital | — | *discloser holds 2.74%* | — | — | *Reg 29 disclosure* |
+| 2026-08-25 | *GLAS Trust (Singapore) Ltd (not a promoter) acquired via others, trades of 17-AUG-2026 to 17-AUG-2026* | 9.37% of the capital | — | *discloser holds 9.9%* | — | — | *Reg 29 disclosure* |
+| 2026-08-26 | *Axis Trustee Services Limited, in its capacity as the Onshore Security Agent for the benefit of the Lenders (not a promoter) acquired via others, trades of 19-AUG-2026 t…* | 28.56% of the capital | — | *discloser holds 28.56%* | — | — | *Reg 29 disclosure* |
+| 2026-08-27 | *Catalyst Trusteeship Limited (as the Indian security agent for certain lenders to Centella Mauritius Holdings Limited) (not a promoter) acquired via others, trades of 17…* | 9.2% of the capital | — | *discloser holds 9.7%* | — | — | *Reg 29 disclosure* |
+| 2026-08-27 | *DB Trustees (Hong Kong) Limited acting as the Common Offshore Security Agent (not a promoter) acquired via others, trades of 24-AUG-2026 to 24-AUG-2026* | 2.29% of the capital | — | *discloser holds 32%* | — | — | *Reg 29 disclosure* |
+| 2026-08-27 | *GLAS Trust (Singapore) Ltd (as the offshore security agent for certain lenders to Centella Mauritius Holdings Limited) (not a promoter) sold via others, trades of 19-AUG…* | 7.16% of the capital | — | *discloser holds 2.74%* | — | — | *Reg 29 disclosure* |
+| 2026-09-24 | *Catalyst Trusteeship Limited (not a promoter) acquired via others, trades of 07-SEP-2026 to 07-SEP-2026* | 2.86% of the capital | — | *discloser holds 10.33%* | — | — | *Reg 29 disclosure* |
+| 2026-09-30 | First full quarter-end after the scheme: promoter and promoter group holding marginally higher. | none stated | — | — | — | 53.79% | NSE shareholding register, quarter ended 30… |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 53.72%)* | — | — | — | — | **53.79%** | *NSE shareholding register* |
+
+*6 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [ASTERDM](companies/ASTERDM.md).*
+
+**Before:** Promoter and promoter group of Aster DM Healthcare Limited held 40.39% of the capital at 30 September 2025, 31 December 2025, 31 March 2026 and 30 June 2026 (NSE shareholding register). The split of that 40.39% among individual promoters before the scheme is not stated; Azad Moopen's pre-scheme percentage is not stated. BCP Asi…
+
+**After:** Following the scheme's effectiveness on 1 July 2026: BCP Asia II Topco IV Pte. Limited is a promoter holding 29.71%, the largest single holder; founder Azad Moopen holds 24.01%; total promoter and promoter group holding is 53.72% (NSE register at 13 July 2026) and 53.79% at 30 September 2026. The public holding is not stated. T…
+
+**Still to come:** Receipt of the fresh 'Certificate of Incorporation pursuant to change of name' from the Registrar of Companies, Telangana, on which the name change to Aster DM Quality Care India Limited is stated to be conditional — no expected date is stated. No other outstanding step is stated; the Scheme itself is complete and effective fro…
+
+#### AWL — AWL Agri Business Ltd.
+
+**How it was structured:** The deal was done out of the Adani promoter's own holding, not by any fresh issue: under a share purchase agreement dated 17 July 2025, Adani Commodities LLP (ACL, wholly owned by Adani Enterprises Ltd) agreed to sell Lence Pte. Ltd. (a wholly owned subsidiary of Wilmar International) not less than 142,964,647 shares (11.00%) and up to 259,935,721 shares (20.00%) of AWL at INR 275 per share, the final number being Lence's choice. It was consummated in two legs: on 19 November 2025 ACL transferred 168,958,219 shares (13%) to Lence off market and, on the same day, AEL, ACL, Lence and the Company signed a termination agreement ending the 1999 shareholders' agreement as amended — after which, t…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| share purchase agreement | Adani Commodities LLP (ACL), wholly owned by Adani Enterpri… | Lence Pte. Ltd., a wholly owned subsidiary of Wilmar Intern… | not less than 142,964,647 equity shares… | not less than 11.00% and up to 20… | INR 275 per Sale Share | — | completed |
+| off-market transfer | Adani Commodities LLP (ACL) | Lence Pte. Ltd. | 168,958,219 equity shares | 13% of the issued and paid-up equ… | not separately stated for this transfer… | — | completed |
+| other | AEL, ACL, Lence Pte. Ltd. and the Company (parties to the t… | not applicable — no shares issued or transferred; terminati… | not applicable | not applicable | not applicable | — | completed |
+| block or bulk deal | Adani Commodities LLP (ACL) | not stated — sold by way of a bulk deal on the floor of the… | 90,977,502 equity shares | 7.00% of the issued and paid-up e… | — | — | completed |
+| reclassification of promoters | Adani Group — ACL, AEL and the other promoter group entitie… | 'Public' category of shareholders under Regulation 31A of t… | 0 shares (the entities hold no equity s… | 0.00% | not applicable | not applicable | pending — waits on the no-objection of the stock exchanges (NSE and BSE) on the reclassification application… |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 1999-04-12 | Shareholders' agreement executed among the Company/AEL and Wilmar Investments (Mauritius) Limited — the agreement later terminated in this deal. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2014-03-29 | First amendment agreement to the shareholders' agreement executed between AEL/the Company, Lence and Wilmar Investments (Mauritius) Limited. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2017-03-30 | Deed of adherence to the shareholders' agreement executed. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2021-07-30 | Second amendment and termination agreement to the shareholders' agreement executed between AEL, ACL, Lence and the Company. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2021-07-30 | Inter-se Agreement entered into between AEL, ACL and Lence, forming part of the Shareholders' Agreement later terminated. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2025-07-17 | AEL, ACL and Lence sign the share purchase agreement: ACL to sell 11.00% up to 20.00% of capital to Lence at INR 275 per share; disclosed same day. | — | INR 275 per Sale Share | — | — | — | Regulation 30 disclosure dated 17 July 2025… |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **63.94%** | *NSE shareholding register* |
+| 2025-11-19 | AEL, ACL, Lence and the Company execute the termination agreement ending the Shareholders' Agreement and the Inter-se Agreement, pursuant to the SPA. **→ control: Lence Pte. Ltd. — pursuant to the termination agreement and ACL's sale of 168,9…** | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2025-11-19 | ACL sells 168,958,219 equity shares (13% of capital) to Lence by way of an off-market transfer under the SPA. **→ control: Lence Pte. Ltd. has acquired sole control of the Company** | 168,958,219 equity shares, 13% of the issued and paid-up equity… | not separately stated; SPA pr… | — | — | — | 19 November 2025 Regulation 30 disclosure (… |
+| 2025-11-21 | ACL sells 90,977,502 equity shares (7.00% of capital) by a bulk deal on the floor of the stock exchange; Adani Group no longer holds any equity shares. **→ control: Lence Pte. Ltd. (sole control, per the 19 November 2025 disclosure)** | 90,977,502 equity shares, 7.00% of the issued and paid-up equit… | — | — | 0% | — | 21 November 2025 Regulation 30 disclosure,… |
+| 2025-11-21 | Company receives ACL's and AEL's letter, also for the promoter group entities, seeking reclassification from promoter/promoter group to public under Regulation 31A. | — | — | — | 0% | — | 21 November 2025 Regulation 30 disclosure w… |
+| 2025-11-24 | Board of directors (meeting 12:15–12:40 PM IST) approves the Adani Group's reclassification request from promoter/promoter group to public category. | — | — | — | 0% | — | 24 November 2025 Regulation 30 disclosure (… |
+| 2025-11-24 | Same board meeting approves adoption of amended articles of association, as agreed under the 17 July 2025 SPA, subject to shareholders' approval. | — | — | — | 0% | — | 24 November 2025 Regulation 30 disclosure (… |
+| 2025-11-27 | Company files the Regulation 31A reclassification application for the existing promoters with NSE and BSE; exchange no-objection awaited. | — | — | — | 0% | — | 27 November 2025 Regulation 30 disclosure (… |
+| 2025-11-28 | *Adani Commodities LLP (promoter) sold via others, trades of 21-NOV-2025 to 21-NOV-2025* | 7.0% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2025-12-18 | *Adani Commodities LLP (promoter) sold via others, trades of 19-NOV-2025 to 19-NOV-2025* | 13.0% of the capital | — | *discloser holds 7%* | — | — | *Reg 29 disclosure* |
+| 2025-12-18 | *Lence Pte. Ltd. (promoter) acquired via others, trades of 19-NOV-2025 to 19-NOV-2025* | 13.0% of the capital | — | *discloser holds 56.94%* | — | — | *Reg 29 disclosure* |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 63.94%)* | — | — | — | — | **56.94%** | *NSE shareholding register* |
+
+**Before:** The documents do not give a full pre-deal shareholding table. They state that ACL, AEL and Lence Pte. Ltd. were all promoters of the Company, that ACL is wholly owned by AEL, and that ACL held the Sale Shares — up to 259,935,721 shares, 20.00% of capital — which it sold in full. Lence's and the public's pre-deal percentages are…
+
+**After:** Lence Pte. Ltd., the wholly owned subsidiary of Wilmar International Limited, has sole control of the Company, having bought 168,958,219 shares (13%) off market from ACL on top of its existing holding; Lence's resulting percentage is not stated in the documents. The Adani Group — ACL, AEL and all the promoter group entities lis…
+
+**Still to come:** Two steps remain. First, the stock exchanges' no-objection to the reclassification of the Adani Group from promoter/promoter group to public: the board approved the request on 24 November 2025 and the application went to NSE and BSE on 27 November 2025; no expected date is stated. Second, shareholders' approval of the amended a…
+
+#### CASTROLIND — Castrol India Ltd.
+
+**How it was structured:** This is an indirect change of control, not a sale of Castrol India shares: under a sale and purchase agreement dated 23 December 2025, BP p.l.c. agreed to sell 100% of Castrol Group Holdings Limited (CGHL) to Motion JVCo Limited, a Jersey company formed on 1 December 2025 as part of Stonepeak Infrastructure Fund V. CGHL owns 100% of Castrol Limited, which is the promoter of Castrol India and holds 50,44,52,416 shares (51.00%); so on completion on 30 October 2026 the Acquirer got 100% of CGHL and thereby sole control of Castrol Limited and the right to direct its 51.00% of the voting rights, while the shares themselves never moved and Castrol Limited stays the registered promoter at 51.00%.…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| share purchase agreement | BP p.l.c. (Seller) | Motion JVCo Limited (Acquirer; part of Stonepeak Infrastruc… | 100% of the equity share capital of Cas… | Nil of Castrol India's capital di… | — | not stated (consideration discharged in cas… | completed |
+| indirect acquisition (the parent changed hands) | BP p.l.c. (ceasing to control CGHL, Castrol Limited and the… | Motion JVCo Limited (sole control; the shares continue to b… | 50,44,52,416 equity shares (voting righ… | 51.00% of the Equity Share Capita… | not stated (indirect acquisition; no ne… | — | completed |
+| other | Motion JVCo Limited (issuer of its own shares) | BP Motion Holdings Limited (BPMH, indirect wholly owned sub… | 3,50,000 equity shares of the Acquirer… | 35.00% of the Acquirer's equity s… | — | not stated - a portion of the SPA cash cons… | completed |
+| open offer | Public Shareholders of Castrol India Limited (tendering) | Castrol Limited (PAC 5) will acquire the tendered shares, f… | up to 25,71,71,820 equity shares of fac… | 26.00% of the Equity Share Capita… | INR 199.45 per equity share (Initial Of… | up to INR 5,129,29,19,499 (Maximum Consider… | pending — waits on SEBI observations on the draft letter of offer and the SEBI (SAST) timetable; tendering p… |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **51.0%** | *NSE shareholding register* |
+| 2025-12-01 | Motion JVCo Limited (Acquirer) and Stonepeak Motion Holdco Limited (PAC 1) incorporated in Jersey as the acquisition vehicles. **→ control: BP p.l.c., indirectly through CGHL and promoter Castrol Limited** | — | — | 0% | 51% | 51% | DPS dated 6 November 2026 (submitted to exc… |
+| 2025-12-23 | SPA signed: BP p.l.c. to sell 100% of CGHL to Motion JVCo. Same day, PAC 1 and BPMH sign the investment and shareholders agreement on the Acquirer. | none - no Castrol India shares transferred at signing | — | 0% | 51% | 51% | Company disclosure dated 24 December 2025 u… |
+| 2025-12-24 | Public announcement of mandatory 26% open offer at initial price INR 194.04; BP informs Castrol India at 1.35 p.m. and the company discloses the SPA and SHA. | — | INR 194.04 (Initial Offer Pri… | 0% | 51% | 51% | PA dated 24 December 2025 by UBS Securities… |
+| 2026-05-05 | *Life Insurance Corporation of India (not a promoter) sold via others, trades of 22-JAN-2021 to 30-APR-2026* | 2.0% of the capital | — | *discloser holds 9.05%* | — | — | *Reg 29 disclosure* |
+| 2026-10-28 | *Life Insurance Corporation of India (not a promoter) sold via others, trades of 30-APR-2026 to 09-OCT-2026* | 2.05% of the capital | — | *discloser holds 6.99%* | — | — | *Reg 29 disclosure* |
+| 2026-10-30 | All Required Statutory Approvals (antitrust, foreign investment/national security, EU FSR) confirmed granted or deemed granted; SPA conditions precedent satisfied. Individual approval dates… **→ control: BP p.l.c. until Closing on the same date** | — | — | 0% | 51% | 51% | DPS dated 6 November 2026, Part VI (Statuto… |
+| 2026-10-30 | Completion: Acquirer buys 100% of CGHL, allots 35% of its own equity to BPMH, and indirectly acquires sole control of promoter Castrol Limited and its 51% voting rights. **→ control: Motion JVCo Limited has sole control of Castrol India, itself solely controlled…** | No Castrol India shares moved; indirect control of 50,44,52,416… | — | 51% | 35% | 51% | DPS dated 6 November 2026, paras 1.8, 9.2 a… |
+| 2026-10-30 | PAC 5 and the Manager sign the escrow agreement with HSBC and open the 'Project Viscosity Escrow Account' for the open offer. **→ control: Motion JVCo Limited** | — | — | 0% | — | 51% | DPS dated 6 November 2026, Part V (Financia… |
+| 2026-11-04 | Bansi S. Mehta & Co. certifies the offer price computation of INR 199.45 and the adequacy of the acquirer's and PACs' financial resources. | — | INR 199.45 | 0% | — | 51% | DPS dated 6 November 2026, Part IV para 7 a… |
+| 2026-11-19 | *BP P.L.C. (promoter) sold via others, trades of 30-OCT-2026 to 30-OCT-2026* | 51.0% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-11-19 | *Motion JVCo Limited (promoter) acquired via open market, trades of 30-OCT-2026 to 30-OCT-2026* | 51.0% of the capital | — | *discloser holds 51%* | — | — | *Reg 29 disclosure* |
+| 2026-12-24 | Tendering period opens: open offer for up to 25,71,71,820 shares (26.00%) at INR 199.45 through the BSE acquisition window. | none on this date (tendering begins) | INR 199.45 | 51% | — | 51% | DPS dated 6 November 2026, Part VII item 11 |
+| 2027-01-07 | Tendering period closes; acceptances on a proportionate basis if tenders exceed 26.00% of capital. | up to 25,71,71,820 shares (26.00%) tendered; actual acceptance… | INR 199.45 | — | — | — | DPS dated 6 November 2026, Part VII item 12 |
+| 2027-01-21 | Last date to communicate acceptance/rejection and for PAC 5 to pay consideration or return shares; settlement of accepted shares. | accepted shares, up to 25,71,71,820 (26.00%), transferred to PA… | INR 199.45 | 77% | — | 77% | DPS dated 6 November 2026, Part VII item 13… |
+
+*14 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [CASTROLIND](companies/CASTROLIND.md).*
+
+**Before:** Promoter: Castrol Limited (England and Wales, then an indirect wholly owned subsidiary of BP p.l.c. through Castrol Group Holdings Limited) - 50,44,52,416 equity shares = 51.00% of the Equity Share Capital of 98,91,22,384 shares. No other promoter or promoter-group holding is stated; the NSE register shows promoter and promoter…
+
+**After:** Castrol Limited (PAC 5) still holds the same 50,44,52,416 shares = 51.00% and remains the promoter; nothing changed on Castrol India's register. Above it, Castrol Limited is 100% held by Castrol Group Holdings Limited, which since 30 October 2026 is 100% held by Motion JVCo Limited; Motion JVCo is 65% held by Stonepeak Motion H…
+
+**Still to come:** The open offer: draft letter of offer filing with SEBI (16 November 2026), last date for competing offers (1 December 2026), SEBI observations (by 8 December 2026), Identified Date (10 December 2026), letter of offer dispatch (by 17 December 2026), independent directors' recommendation and last date for upward revision (22 Dece…
+
+#### EPL — EPL Ltd.
+
+**How it was structured:** There was no acquirer-led deal structure: the exit was done in a single leg, with Blackstone's vehicle Epsilon Bidco Pte. Ltd. selling its entire 84,479,781 shares (26.37% of paid-up capital) through on-market/block trades on 1 September 2026, taking it from 26.37% to nil. The buyers were institutional investors (Bandhan MF, PSP Investment Board, ADIA and others), none of whom acquired control or became a promoter, so there was no share purchase agreement, no open offer and no new promoter — EPL became a company with no promoter and the entire capital in the public category. The only follow-on leg is housekeeping: Epsilon Bidco asked on 16 October 2026 to be moved from 'promoter' to 'public…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| block or bulk deal | Epsilon Bidco Pte. Ltd. (promoter; Blackstone vehicle, ulti… | Institutional investors (Bandhan MF, PSP Investment Board,… | 84,479,781 equity shares | 26.37% of the paid-up share capit… | — | — | completed |
+| reclassification of promoters | Epsilon Bidco Pte. Ltd. ('promoter' category, 0 shares, 0%) | 'public' category (no transfer of shares) | 0 shares | 0% | not applicable | not applicable | pending — waits on Receipt of no objection letters from BSE Limited and NSE on the application submitted on… |
+| scheme of arrangement | — | Indorama (as referred to in the April 2026 earnings call) | — | — | — | — | pending — waits on SEBI approval, then NCLT, then shareholder approval; management stated the transaction is… |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **26.4%** | *NSE shareholding register* |
+| 2025-12-31 | NSE shareholding register snapshot: promoter and promoter group hold 26.38%. | — | — | — | — | 26.38% | NSE shareholding register, quarter ended 31… |
+| 2026-04-01 | Exact date not stated. Call: separate Indorama transaction to be done via share swap and scheme of amalgamation; no open offer; SEBI, NCLT and shareholder approvals needed. | — | — | — | — | — | Earnings call transcript, April 2026 (day n… |
+| 2026-06-30 | Last pre-sale NSE shareholding register snapshot: promoter and promoter group hold 26.38%. | — | — | — | — | 26.38% | NSE shareholding register, quarter ended 30… |
+| 2026-09-01 | Epsilon Bidco sold its entire holding by on-market trades to institutional investors; no new promoter emerged and no open offer was triggered. **→ control: No person stated to control the Company; Epsilon Bidco confirms it does not exe…** | 84,479,781 equity shares, 26.37% of paid-up capital | — | — | 0% | 0% | Epsilon Bidco request letter dated 16 Octob… |
+| 2026-09-01 | *Epsilon Bidco Pte Ltd sold* | 84,479,781 shares, 26.37% of the capital | ₹240.57 | — | — | — | *bulk deal* |
+| 2026-09-01 | *F3 Advisors Private Limited bought* | 3,863,633 shares, 1.21% of the capital | ₹242.15 | — | — | — | *bulk deal* |
+| 2026-09-01 | *F3 Advisors Private Limited sold* | 4,120,514 shares, 1.29% of the capital | ₹243.01 | — | — | — | *bulk deal* |
+| 2026-09-01 | *Public Sector Pension Investment Board bought* | 3,540,191 shares, 1.11% of the capital | ₹240.1 | — | — | — | *bulk deal* |
+| 2026-09-03 | *Epsilon Bidco Pte. Ltd. (Epsilon) (promoter) sold via open market, trades of 01-SEP-2026 to 01-SEP-2026* | 26.37% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-09-21 | *Bandhan Mutual Fund (not a promoter) acquired via open market, trades of 01-SEP-2026 to 01-SEP-2026* | 1.83% of the capital | — | *discloser holds 5.3%* | — | — | *Reg 29 disclosure* |
+| 2026-09-30 | NSE shareholding register confirms promoter and promoter group holding at nil following the 1 September 2026 sale. | — | — | — | 0% | 0% | NSE shareholding register, quarter ended 30… |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 26.38%)* | — | — | — | — | **0.0%** | *NSE shareholding register* |
+| 2026-10-16 | Company received and disclosed Epsilon Bidco's request letter seeking reclassification from 'promoter' to 'public' under Regulation 31A; letter to go to the Board. **→ control: Epsilon Bidco confirms it exercises no control over the Company's affairs and h…** | — | — | — | 0% | — | Exchange intimation dated 16 October 2026 (… |
+| 2026-10-21 | Board meeting (4:15–4:30 p.m. IST) reviewed and approved Epsilon Bidco's reclassification request, subject to stock exchange no-objection letters. | — | — | — | 0% | — | Outcome of Board Meeting filing dated 21 Oc… |
+| 2026-10-23 | Company submitted applications to BSE and NSE seeking no-objection letters for Epsilon Bidco's reclassification from 'promoter' to 'public'. | — | — | — | 0% | — | Exchange intimation dated 23 October 2026 (… |
+| 2026-11-13 | *Bandhan Mutual Fund (not a promoter) acquired via others, trades of 28-SEP-2026 to 21-OCT-2026* | 2.04% of the capital | — | *discloser holds 9.39%* | — | — | *Reg 29 disclosure* |
+
+*3 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [EPL](companies/EPL.md).*
+
+**Before:** Promoter: Epsilon Bidco Pte. Ltd. (Blackstone vehicle, ultimate beneficial owner Sun Yiming) with 84,479,781 shares = 26.37% of paid-up capital (NSE register: 26.4% at 30 September 2025 and 26.38% at 31 December 2025, 31 March 2026 and 30 June 2026 for promoter and promoter group in total). No other promoter or promoter-group e…
+
+**After:** Epsilon Bidco Pte. Ltd.: 0 shares, 0.00% (still shown in the 'promoter' category pending exchange approval). Promoter and promoter group in total: 0% (NSE register 0.0% at 30 September 2026) — the Company has no promoter holding. The 26.37% stake sits with the institutional buyers (Bandhan MF, PSP Investment Board, ADIA and oth…
+
+**Still to come:** 1) Receipt of no-objection letters from BSE and NSE on the reclassification applications filed 23 October 2026, after which Epsilon Bidco is reclassified as 'public' — no expected date stated. 2) Epsilon Bidco's continuing obligations: compliance with Regulation 31A(3)(b)(i)-(iii) at all times from reclassification and with (iv…
+
+#### IIFLCAPS — IIFL Capital Services Ltd.
+
+**How it was structured:** Fairfax's FIH Mauritius Investments Ltd (FIHM), which already held 8,46,41,445 shares (27.18% of the pre-issue capital, 21.98% of the Expanded Voting Share Capital) alongside affiliate HWIC Asia Fund (Class A Shares) with 1,03,62,530 shares (3.33% pre-issue / 2.69% expanded), signed an Investment Agreement on May 7, 2026 with the company and promoters Nirmal Bhanwarlal Jain and Venkataraman Rajamani that bundled three legs: a ₹2,000 crore preferential issue of 5,71,42,857 new shares to FIHM at ₹350 (14.84% of the expanded capital), a mandatory 26% open offer to public shareholders at ₹350, and a back-stop secondary purchase of up to 4,42,89,694 shares from the promoter sellers sized so that…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| preferential issue | IIFL Capital Services Limited (fresh issue on a private pla… | FIH Mauritius Investments Ltd | 5,71,42,857 equity shares of face value… | 14.84% of the Expanded Voting Sha… | INR 350 per equity share | INR 1999,99,99,950 (approximately INR 2,000… | completed |
+| open offer | Public shareholders of IIFL Capital Services Limited | FIH Mauritius Investments Ltd (acquirer) along with HWIC As… | up to 10,01,44,112 equity shares (offer… | 26.00% of the Expanded Voting Sha… | INR 350 per offer share | up to INR 3505,04,39,200 assuming full acce… | completed |
+| share purchase agreement | Promoter sellers Nirmal Bhanwarlal Jain and Venkataraman Ra… | FIH Mauritius Investments Ltd | up to a maximum of 4,42,89,694 equity s… | up to a maximum of 11.50% of the… | not stated separately (total considerat… | up to a maximum of INR 15,50,13,92,900 | completed |
+| reclassification of promoters | Not applicable (no shares transferred) | FIH Mauritius Investments Ltd classified as 'promoter'; HWI… | — | FIHM holds 14,17,84,302 shares re… | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **30.98%** | *NSE shareholding register* |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 30.98%)* | — | — | — | — | **30.93%** | *NSE shareholding register* |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 30.93%)* | — | — | — | — | **30.87%** | *NSE shareholding register* |
+| 2026-05-07 | Investment Agreement executed between the company, FIHM, Nirmal Bhanwarlal Jain and Venkataraman Rajamani covering the preferential issue and secondary purchase. **→ control: Existing promoters** | — | INR 350 | 27.18% | 15.1% | — | Outcome of Board Meeting and Regulation 30… |
+| 2026-05-07 | Public announcement of mandatory open offer for up to 10,01,44,112 shares (26.00%) at INR 350 by FIHM with HWIC as PAC. | — | INR 350 | 21.98% | 15.1% | — | Public Announcement dated May 7, 2026 (file… |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 30.87%)* | — | — | — | — | **30.67%** | *NSE shareholding register* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 30.67%)* | — | — | — | — | **30.49%** | *NSE shareholding register* |
+| 2026-10-28 | Company said all requisite regulatory and shareholder approvals for the change in control were received; preferential allotment and open offer under implementation. | — | INR 350 | 51% | — | — | Press release on Q2/H1 FY27 results, Octobe… |
+| 2026-11-04 | NSE shareholding register shows promoter and promoter group at 25.8%, down from 30.49% at September 30, 2026; preferential allotment date not stated in the documents. | not stated (allotment date of the 5,71,42,857 subscription shar… | — | — | — | 25.8% | Exchange fact: NSE shareholding register as… |
+| 2026-11-04 | *Promoter-and-group holding at the quarter end (was 30.49%)* | — | — | — | — | **25.8%** | *NSE shareholding register* |
+| 2026-11-18 | Amendment agreement executed allowing Secondary Completion either off-market on spot delivery basis or on-market, as mutually agreed. | — | — | 38.04% | 12.6% | — | Amendment(s) filing, November 19, 2026 (ame… |
+| 2026-11-18 | Deed of adherence executed; Kalki Family Private Trust and Ardent Impex agreed to sell 30,00,000 shares to FIHM as part of the Sale Shares. | none on this date (agreement to sell 30,00,000 shares) | — | 38.04% | 2.41% | — | Amendment(s) filing, November 19, 2026 (dee… |
+| 2026-11-18 | The open offer concluded; consequent to its completion FIHM acquired control of the company. **→ control: FIHM, consequent to completion of the open offer (control recorded with effect…** | not stated (final number of shares accepted in the open offer i… | INR 350 | 38.04% | — | — | Amendment(s) filing, November 19, 2026 |
+| 2026-11-19 | Board noted by circular resolution the consummation of the preferential issue and secondary sale and that FIHM acquired control with effect from this date. **→ control: FIH Mauritius Investments Ltd** | not stated (shares moved under the secondary sale are not quant… | INR 350 (preferential issue) | 38.04% | — | — | General Updates filing (board circular reso… |
+| 2026-11-19 | Board took note of reclassification of FIHM as 'promoter' and HWIC as 'promoter group'; existing promoter and promoter group continue as such. | — | — | 38.04% | — | — | General Updates filing (board circular reso… |
+| 2026-11-20 | *FIH Mauritius Investments Ltd (promoter) acquired via open market, trades of 04-NOV-2026 to 04-NOV-2026* | 15.33% of the capital | — | *discloser holds 38.04%* | — | — | *Reg 29 disclosure* |
+
+*19 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [IIFLCAPS](companies/IIFLCAPS.md).*
+
+**Before:** FIH Mauritius Investments Ltd (then a public shareholder) 8,46,41,445 shares = 27.18% of the pre-preferential paid-up capital (21.98% of the Expanded Voting Share Capital); HWIC Asia Fund (Class A Shares) 1,03,62,530 shares = 3.33% of the pre-preferential capital (2.69% of the Expanded Voting Share Capital); promoter Nirmal Bha…
+
+**After:** FIH Mauritius Investments Ltd is the promoter in control from November 19, 2026, holding 14,17,84,302 shares = 38.04% of total share capital as stated in the November 19, 2026 filings (that figure is before the shares acquired in the open offer and under the secondary sale are reflected; the number accepted in the open offer an…
+
+**Still to come:** The open offer result — the number and percentage of shares validly accepted — and the post-transaction shareholding pattern are not stated in these documents; nor is the quantum of Sale Shares actually transferred in the secondary sale. Payment to successful tendering shareholders is due within ten working days of the last dat…
+
+#### INDIASHLTR — India Shelter Finance Corporation Ltd.
+
+**How it was structured:** This was not a sale of shares but a change of promoter status only: founder Anil Mehta and the entire Mehta family/Crossland promoter group asked to be moved out of the 'Promoter & Promoter Group' category into 'Public' under Regulation 31A of SEBI LODR, and the company processed that request through board approval, stock-exchange no-objection and a shareholder postal ballot. The single leg is a reclassification of promoters — Anil Mehta's 1,570,734 shares (1.44% as on 31 March 2026) stay with him and the other 14 named family members and Crossland/GreenCore entities held NIL shares, so no shares, money or voting rights moved to anyone. The effect is that WestBridge Crossover Fund, LLC and…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| reclassification of promoters | Mr. Anil Mehta (Promoter) and 14 promoter-group members: Ad… | No one — the shares are not transferred; the same holders k… | 1,570,734 equity shares of Rs. 5 each h… | 1.44% as on March 31, 2026 (state… | not applicable — no shares were sold or… | not applicable — no consideration stated | completed |
+| reclassification of promoters | Biz2Credit Inc., Shoreline Labs Inc. and Goldcast Inc. — We… | No one — these entities confirm they hold no shares in the… | NIL — each confirms it holds no shares… | NIL | not applicable | not applicable | pending — waits on Goldcast Inc. is named in the NSE no-objection letter of May 21, 2026 but not in the shar… |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **47.71%** | *NSE shareholding register* |
+| 2025-12-16 | Company intimates exchanges it received request letters dated December 16, 2025 from Anil Mehta and 14 Mehta-family/Crossland/GreenCore promoter-group members seeking reclassification to Pu… **→ control: Requesting members certify they exercise no control over the affairs of the com…** | — | — | — | 1.45% | — | Exchange filing, December 16, 2025 — Genera… |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 47.71%)* | — | — | — | — | **47.6%** | *NSE shareholding register* |
+| 2026-01-30 | Second set of requests: WestBridge/Aravali ask that Biz2Credit, Shoreline Labs and Goldcast (NIL shares) be reclassified, as WestBridge no longer holds over 20% of them. **→ control: WestBridge Crossover Fund, LLC and its wholly owned subsidiary Aravali Investme…** | — | — | — | 0% | — | Exchange filing, January 30, 2026 — General… |
+| 2026-02-07 | Board of Directors considers and approves the members' requests for reclassification from Promoter/Promoter Group to Public under Regulation 31A. | — | — | — | — | — | Outcome of Board Meeting, February 7, 2026… |
+| 2026-02-10 | Company files the reclassification application with NSE and BSE seeking their no-objection under Regulation 31A. | — | — | — | — | — | Application dated February 10, 2026, as ref… |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 47.6%)* | — | — | — | — | **47.54%** | *NSE shareholding register* |
+| 2026-05-21 | NSE and BSE issue no-objection letters for reclassification of 16 named promoter/promoter-group members, including Anil Mehta and Goldcast Inc. | — | — | — | 1.44% | — | Exchange filing, May 21, 2026 (Reg 31A), en… |
+| 2026-05-25 | Company files the Notice of Postal Ballot seeking members' ordinary resolution to reclassify 15 named Outgoing Promoters to Public; scrutinizer appointed. | — | — | — | 1.44% | — | Exchange filing, May 25, 2026 — Notice of P… |
+| 2026-05-26 | Remote e-voting on the reclassification resolution commences at 9:00 A.M. IST through KFin Technologies. | — | — | — | — | — | Notice of Postal Ballot filed May 25, 2026 |
+| 2026-06-24 | Remote e-voting ends 5:00 P.M.; shareholders approve by ordinary resolution the reclassification of Anil Mehta and 14 promoter-group members to Public. | none — no shares were sold or transferred; only the category of… | — | — | 1.44% | — | Postal ballot result by remote e-voting, Ju… |
+| 2026-06-25 | Company intimates exchanges of shareholder approval and lists the 15 members reclassified from Promoter/Promoter Group to Public; results and scrutinizer's report uploaded. | — | — | — | 1.44% | — | Exchange filing, June 25, 2026 — General Up… |
+| 2026-06-30 | First quarter-end after approval: promoter and promoter group holding in the register falls to 46.05% as the reclassified holders are excluded. | — | — | — | — | 46.05% | NSE shareholding register, quarter ended Ju… |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 47.54%)* | — | — | — | — | **46.05%** | *NSE shareholding register* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 46.05%)* | — | — | — | — | **45.91%** | *NSE shareholding register* |
+
+*5 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [INDIASHLTR](companies/INDIASHLTR.md).*
+
+**Before:** Promoter and promoter group together held 47.71% as on September 30, 2025 and 47.54% as on March 31, 2026 (NSE register). Within that: Mr. Anil Mehta, founder-promoter, 1,570,734 shares = 1.45% (September 30, 2025) / 1.44% (March 31, 2026); WestBridge Crossover Fund, LLC and its wholly owned subsidiary Aravali Investment Holdin…
+
+**After:** WestBridge Crossover Fund, LLC together with Aravali Investment Holdings are the sole promoter and promoter group — their percentage is not stated in these documents, with the promoter-and-group total in the NSE register at 46.05% (June 30, 2026) and 45.91% (September 30, 2026). Mr. Anil Mehta continues to hold the same 1,570,7…
+
+**Still to come:** The shareholders' resolution requires the company to give effect to the reclassification in the shareholding pattern from the immediate succeeding quarter under Regulation 31 and to comply with the SEBI Takeover, Insider Trading and other applicable regulations; it is also stated as 'subject to necessary approvals from such sta…
+
+#### JPPOWER — Jaiprakash Power Ventures Ltd.
+
+**How it was structured:** This was not a market purchase but the knock-on effect of the promoter's own insolvency: Jaiprakash Associates Ltd (JAL), which held 24% of JPPOWER, went through CIRP, and the NCLT Allahabad Bench approved Adani Enterprises Ltd's resolution plan on 17 March 2026 (rectified 8 May 2026). The plan required JAL's entire 24% stake in JPPOWER to pass to Adani Power Ltd (APL), and JAL and APL signed a Share Sale and Purchase Agreement to that effect on 20 May 2026 for Rs 2,993,59,08,147.6; JPPOWER itself was not a party. On implementation of the resolution plan on 21 May 2026 the 24% and the voting rights attached to it moved from JAL to APL, and on 22 May 2026 the board took in three Adani nomine…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| insolvency resolution | Jaiprakash Associates Limited (JPPOWER's promoter company,… | Adani Enterprises Limited, the Successful Resolution Applic… | — | not stated (the plan covers JAL,… | — | — | completed |
+| share purchase agreement | Jaiprakash Associates Limited (Promoter Company; seller) | Adani Power Limited (buyer; stated as not related to the Co… | — | 24% of the Company | — | Rs. 2,993,59,08,147.6 | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **24.0%** | *NSE shareholding register* |
+| 2026-03-17 | NCLT Allahabad Bench approved, under Section 31 IBC, the resolution plan of Adani Enterprises Ltd for promoter company JAL; JPPOWER disclosed it the same day. | — | — | — | — | 24% | JPPOWER disclosure dated 17 March 2026, ref… |
+| 2026-05-08 | NCLT rectification order issued, read with the 17 March 2026 approval order, completing the approved Resolution Plan. | — | — | — | — | — | Filing 2026-05-23, General Updates (Regulat… |
+| 2026-05-20 | JAL and Adani Power Ltd signed the Share Sale and Purchase Agreement for JAL's 24% in JPPOWER for Rs. 2,993,59,08,147.6; JPPOWER not a party. | none on this date (agreement signed only) | — | — | 24% | — | Filing 2026-05-23, General Updates (Regulat… |
+| 2026-05-20 | *ICICI Bank Limited (not a promoter) sold via open market, trades of 15-MAY-2026 to 15-MAY-2026* | 3.55% of the capital | — | *discloser holds 6.42%* | — | — | *Reg 29 disclosure* |
+| 2026-05-21 | Resolution Plan of JAL implemented; JAL's 24% and the voting rights attached to it stand transferred to Adani Power Ltd. **→ control: Adani Power Limited holds the 24% voting rights earlier held by JAL; the docume…** | 24% of the capital; number of shares not stated | — | 24% | — | 24% | Filing 2026-05-22, Change in Management; Fi… |
+| 2026-05-22 | Board appointed Adani nominees Sayan J. Patel (Whole-time Director), Jayadeb Nanda and Naresh Telgu as Additional Directors; accepted resignations of executive directors S.K. Sharma, Suren… **→ control: not stated beyond the transfer of JAL's 24% voting rights to APL** | — | — | — | — | — | Filing 2026-05-22, Change in Management (Re… |
+| 2026-05-23 | JPPOWER disclosed the definitive agreements entered into by JAL under Regulation 30A read with Clause 5A, enclosing JAL's own intimation. | — | — | — | — | — | Filing 2026-05-23, General Updates (Regulat… |
+| 2026-05-25 | *Jaiprakash Associates LTd (not a promoter) sold via others, trades of 21-MAY-2026 to 21-MAY-2026* | 24.0% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-05-26 | *lDBl Trusteeship Services Limited (not a promoter) acquired via others, trades of 21-MAY-2026 to 21-MAY-2026* | 19.01% of the capital | — | *discloser holds 19.01%* | — | — | *Reg 29 disclosure* |
+| 2026-07-08 | *ICICI Bank Ltd (not a promoter) sold via open market, trades of 03-JUL-2026 to 03-JUL-2026* | 2.01% of the capital | — | *discloser holds 4.4%* | — | — | *Reg 29 disclosure* |
+
+**Before:** Jaiprakash Associates Limited (Promoter Company) held 24% of JPPOWER and the voting rights on it; the NSE register shows promoter and promoter group together at 24.0% as at 2025-09-30, 2025-12-31 and 2026-03-31. The documents do not state any other promoter's holding and do not state the public holding.
+
+**After:** Adani Power Limited holds the 24% formerly held by JAL, together with its voting rights, following implementation on 21 May 2026; JAL's residual holding in JPPOWER is not stated (the documents say its entire 24% was transferred). Promoter and promoter group total stands at 24.0% in the NSE register at 2026-06-30 and 2026-09-30.…
+
+**Still to come:** Shareholder approval of the appointments of Sayan Jayendra Patel (as Whole-time Director for 3 years), Jayadeb Nanda and Naresh Telgu, all effective 22 May 2026 subject to that approval — no meeting date is stated. The documents do not state any open offer, any classification of Adani Power Limited as promoter, or any reclassif…
+
+#### JSWDULUX — JSW Dulux Ltd.
+
+**How it was structured:** JSW Paints Limited bought the Akzo Nobel promoters' stake under a share purchase agreement dated 27 June 2025 with Imperial Chemical Industries Limited (Seller 1) and Akzo Nobel Coatings International B.V. (Seller 2) for up to 3,40,44,335 shares (up to 74.76% of the voting share capital), which triggered a mandatory 26% open offer to public shareholders at INR 3,231.77 per share made by JSW Paints with JTPM Metal Traders Limited and JSW EduInfra Private Limited as PACs. The SPA was sized to leave the acquirer at no more than 75%: Seller 1 first sold 22,77,015 shares (~5.00%) on the NSE floor on 24 September 2025 under an option in the SPA, the tendering period ran 23 October to 6 November 2…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| share purchase agreement | Imperial Chemical Industries Limited (Seller 1) and Akzo No… | JSW Paints Limited (Acquirer) | Agreed: up to 3,40,44,335 Sale Shares (… | Agreed up to 74.76% of the voting… | Up to a maximum of INR 2,762.05 per equ… | SPA Consideration up to INR 9,403.21 crore,… | completed |
+| open offer | Public shareholders of Akzo Nobel India Limited | JSW Paints Limited (Acquirer) together with JTPM Metal Trad… | Up to 1,18,40,482 equity shares, subjec… | Up to 26.00% of the voting share… | INR 3,231.77 per equity share, payable… | Up to INR 2997,11,18,266.54 (Maximum Consid… | completed |
+| off-market transfer | Imperial Chemical Industries Limited | JSW Paints Limited | 1,66,03,504 equity shares (holding fell… | 36.46% sold; holding before 45.46… | Not stated per share | Rs 4,586,07,47,515 total consideration, of… | completed |
+| block or bulk deal | Imperial Chemical Industries Limited (Seller 1), exercising… | Buyers on the floor of the NSE (purchasers not stated) | 22,77,015 equity shares | ~5.00% of the voting share capital | — | — | completed |
+| reclassification of promoters | Imperial Chemical Industries Limited, Akzo Nobel Coatings I… | Public category; JSW Paints Limited classified as the promo… | Not applicable — no shares moved; Selle… | Acquirer classified as promoter w… | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-06-27 | Share purchase agreement executed by JSW Paints with Imperial Chemical Industries and Akzo Nobel Coatings International B.V. for up to 74.76%; escrow agreement signed. **→ control: The Akzo Nobel sellers remain in control until consummation of the SPA** | none — agreement only, closing deferred to conditions precedent | Up to INR 2,762.05 per share,… | — | — | — | Letter of Offer dated 14 October 2025 (Exec… |
+| 2025-06-27 | Public announcement of the mandatory open offer issued by Morgan Stanley on behalf of the acquirer and the PACs under Regulations 3(1) and 4. | — | INR 3,231.77 per share offer… | — | — | — | Public Announcement dated 27 June 2025, as… |
+| 2025-09-24 | Seller 1 exercised its pre-offer sale option and sold 22,77,015 shares on the floor of the NSE, before the offer opening date. **→ control: The Akzo Nobel sellers** | 22,77,015 equity shares, ~5.00% of the voting share capital | — | — | — | 69.76% | Letter of Offer dated 14 October 2025, para… |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **69.76%** | *NSE shareholding register* |
+| 2025-11-06 | Tendering period closed (Offer Closing Date); expiry of the tendering period was a condition precedent to the SPA closing. | Shares validly tendered and accepted: not stated | INR 3,231.77 per share | — | — | — | Letter of Offer dated 14 October 2025, Defi… |
+| 2025-11-14 | Company intimated the exchanges of completion of the open offer made under the SEBI (SAST) Regulations. | — | — | — | — | — | Intimation dated 14 November 2025, as refer… |
+| 2025-12-10 | SPA closed: acquisition of 60.76% of the company completed; JSW Paints Limited acquired sole control. **→ control: JSW Paints Limited, with sole control, the Akzo Nobel sellers having ceased to…** | 60.76% of the company acquired under the SPA; JSW Paints holds… | Up to INR 2,762.05 per share,… | 61.2% | 9% | 61.2% | Company filing dated 10 December 2025, Regu… |
+| 2025-12-10 | Imperial Chemical Industries transferred 1,66,03,504 shares off-market to JSW Paints, cutting its stake from 45.46% to 9%. | 1,66,03,504 equity shares, 36.46% of the capital | Not stated per share; total R… | 61.2% | 9% | 61.2% | Regulation 7(2) PIT Form C of Imperial Chem… |
+| 2025-12-10 | JSW Paints classified as promoter; the Akzo Nobel sellers and ultimate promoter Akzo Nobel N.V. reclassified from promoter group to public. | none — category change only; Seller 1 continues as a public sha… | — | 61.2% | 9% | 61.2% | Company filing dated 10 December 2025, Regu… |
+| 2025-12-11 | Imperial Chemical Industries signed and submitted its Form C continual disclosure of the 10 December sale to the company. | — | — | — | 9% | — | Regulation 7(2) PIT Form C dated 11 Decembe… |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 69.76%)* | — | — | — | — | **61.2%** | *NSE shareholding register* |
+| 2026-07-14 | Company told NSE, on a news clarification, that it has not been part of Akzo Nobel N.V. or its group since 10 December 2025 and is part of JSW Group. **→ control: JSW Paints Limited / JSW Group** | — | — | — | — | 61.2% | Company filing dated 14 July 2026, news ver… |
+| 2026-11-19 | *HDFC Asset Management Company Limited (not a promoter) acquired via open market, trades of 30-OCT-2026 to 30-OCT-2026* | 2.21% of the capital | — | *discloser holds 8.06%* | — | — | *Reg 29 disclosure* |
+
+*13 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [JSWDULUX](companies/JSWDULUX.md).*
+
+**Before:** Promoters: Imperial Chemical Industries Limited (Seller 1) and Akzo Nobel Coatings International B.V. (Seller 2), both subsidiaries of Akzo Nobel N.V., which was the ultimate promoter; together they held the Sale Shares of up to 3,40,44,335 equity shares, up to 74.76% of the voting share capital, and were in control of the comp…
+
+**After:** JSW Paints Limited holds 27,871,723 equity shares, 61.2% of the paid-up equity share capital, and is the promoter with sole control; the NSE register shows promoter and promoter group at 61.2% at 31 December 2025 and unchanged at 31 March, 30 June and 30 September 2026. Imperial Chemical Industries Limited retains 40,97,025 sha…
+
+**Still to come:** Deferred/contingent consideration: of Imperial Chemical Industries' Rs 4,586,07,47,515, Rs 222,00,97,601.45 is stated as payable on a deferred basis subject to the SPA terms — no date given. The SPA also gave the sellers a post-open-offer sale option (capped at the lowest of 5% of capital, 7% minus pre-offer sales, or the numbe…
+
+#### MANAPPURAM — Manappuram Finance Ltd.
+
+**How it was structured:** Bain Capital took joint control entirely through fresh primary capital — the Nandakumar promoters sold nothing. Under a securities subscription agreement and shareholders' agreement both dated March 20, 2025, the Company issued 9,29,01,373 equity shares to BC Asia Investments XXV and 9,29,01,373 warrants to BC Asia Investments XIV, both at ₹236 (about ₹4,385 crore in total), which was allotted on March 27, 2026 after RBI's final approvals of February 13, 2026 (Company) and March 18, 2026 (Asirvad Micro Finance and Manappuram Home Finance); the allotted shares and warrants sat in Regulation 22(2A) escrow with no voting rights until the open offer closed. The SSA/SHA triggered a mandatory ope…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| preferential issue | Manappuram Finance Limited (fresh issue of new shares) | BC Asia Investments XXV Limited (Investor 1 / Acquirer, Bai… | 9,29,01,373 equity shares of face value… | 9.89% of the current equity share… | ₹236.00 per share | not stated per leg; the two legs together a… | completed |
+| warrants | Manappuram Finance Limited (fresh issue of warrants) | BC Asia Investments XIV Limited (Investor 2 / PAC 1, Bain C… | 9,29,01,373 warrants (convertible into… | 9.00% of the share capital on a f… | ₹236.00 per warrant | not stated per leg; included in the approxi… | completed |
+| open offer | public shareholders of Manappuram Finance Limited | BC Asia Investments XXV Limited (Acquirer) with BC Asia Inv… | up to 24,42,27,387 equity shares offere… | 26.00% of the expanded voting sha… | not stated in these documents (an analy… | — | lapsed or nil |
+| other | V.P. Nandakumar, Sushama Nandakumar, Sumitha Nandan, Suhas… | BC Asia Investments XXV Limited and BC Asia Investments XIV… | none (no shares move under this leg) | not applicable | not applicable | not applicable | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-03-20 | Securities subscription agreement and shareholders' agreement signed by the Company, both Investors, V.P. Nandakumar, Sushama Nandakumar, Sumitha, Suhas and Sooraj Nandan. **→ control: V.P. Nandakumar and Sushama Nandakumar (existing promoters)** | — | ₹236.00 per share/warrant sub… | 0% | — | — | Company intimation dated March 20, 2025 (re… |
+| 2025-03-20 | Public announcement of mandatory open offer under Regulations 3(1) and 4 for up to 24,42,27,387 shares, 26.00% of the expanded voting capital, triggered by the SSA and SHA. **→ control: existing promoters** | — | — | 0% | — | — | public announcement dated March 20, 2025, c… |
+| 2025-09-12 | SEBI issued its observation letter on the open offer, allowing the letter of offer to be despatched after the last of the RBI approvals. | — | — | 0% | — | — | SEBI observation letter dated September 12,… |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **35.25%** | *NSE shareholding register* |
+| 2026-01-09 | Company denied as factually incorrect a media report that the Bain deal was delayed by regulatory concerns; confirmed RBI final change-of-control approval still pending. | — | — | 0% | — | 35.25% | news-verification clarification dated Janua… |
+| 2026-03-18 | RBI granted final approval for indirect change of control of AMFL and MHFL; all statutory approvals now in hand, Bain to hold 18.0%-41.66% and existing promoters 28.9% fully diluted. | — | — | 0% | 28.9% | — | intimation and press release dated March 18… |
+| 2026-03-27 | Committee of Directors - Preferential Issue allotted 9,29,01,373 equity shares to Investor 1 and 9,29,01,373 warrants to Investor 2 at ₹236, held in Regulation 22(2A) escrow. **→ control: existing promoters - the subscription shares were in escrow and Investor 1 coul…** | 9,29,01,373 new equity shares issued (9.89% of the current equi… | ₹236.00 | 9.89% | 31.77% | 31.77% | Regulation 18(6) SAST disclosure dated Marc… |
+| 2026-03-27 | *Promoter-and-group holding at the quarter end (was 35.25%)* | — | — | — | — | **31.77%** | *NSE shareholding register* |
+| 2026-03-30 | *BC Asia Investments XXV Limited and BC Asia Investments XIV Limited (not a promoter) acquired via preferential allotment, trades of 27-MAR-2026 to 27-MAR-2026* | 9.89% of the capital | — | *discloser holds 9.89%* | — | — | *Reg 29 disclosure* |
+| 2026-04-20 | Tendering period of the open offer concluded with NIL tenders from public shareholders. **→ control: existing promoters, until the next day** | none - no shares tendered or accepted | — | 9.89% | — | — | Company intimation dated April 21, 2026 (re… |
+| 2026-04-21 | On completion of the preferential issue and open offer and effectiveness of the SHA, the Investors acquired control and became promoters alongside the existing promoters. **→ control: BC Asia Investments XXV and XIV jointly with V.P. Nandakumar and Sushama Nandak…** | none - escrowed subscription shares and warrants released to th… | — | 9.89% | — | 41.66% | Company intimation dated April 21, 2026 (Ge… |
+| 2026-05-05 | Board noted the April 21 change of control and promoter status, the effective amended articles and special rights; took on record six independent directors' resignations; appointed two Bain… **→ control: the Investors jointly with the existing promoters** | — | — | — | — | — | Change in Director(s) intimation dated May… |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 31.77%)* | — | — | — | — | **41.66%** | *NSE shareholding register* |
+
+*10 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [MANAPPURAM](companies/MANAPPURAM.md).*
+
+**Before:** BC Asia Investments XXV and XIV and their PACs held nil - 0.00% of the share capital before the allotment (Regulation 18(6) disclosure). The promoters and promoter group - V.P. Nandakumar and Sushama Nandakumar with Sumitha, Suhas and Sooraj Nandan and other promoter group members - held 35.25% of the capital (NSE shareholding…
+
+**After:** BC Asia Investments XXV Limited holds 9,29,01,373 equity shares, 9.89% of the current equity share capital, and with BC Asia Investments XIV Limited's 9,29,01,373 warrants the Bain entities hold 18.00% of the share capital on a fully diluted basis (press release: between 18.0% and 41.66% fully diluted). The Nandakumar promoters…
+
+**Still to come:** An extraordinary general meeting (date not stated) to obtain shareholder approval for the appointment of the two Investor nominee directors (Rishi Mandawat, Ashish Arvind Kotecha) and the four new independent directors. Exercise and conversion of BC Asia Investments XIV's 9,29,01,373 warrants into equity shares, which would tak…
+
+#### RBA — Restaurant Brands Asia Ltd.
+
+**How it was structured:** Inspira Global's vehicles took control in one linked package signed on 20 January 2026: a Securities Subscription Agreement under which the Company issued them new equity and warrants (₹900 crore of shares plus ₹600 crore of warrants, all at ₹70), a Share Purchase Agreement to buy out promoter QSR Asia Pte. Ltd.'s entire 6,56,23,091 shares (11.26% of then paid-up capital) at ₹70, and the mandatory 26% open offer to public shareholders at ₹70 that these triggered. The order mattered: the preferential allotment went first on 2 June 2026 (12,85,71,428 new shares plus 8,57,14,285 warrants to Lenexis Foodworks and affiliates), which diluted the outgoing promoter from 11.26% to 9.22% while the Ac…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| preferential issue | Restaurant Brands Asia Limited (fresh issue on a private pl… | Lenexis Foodworks Private Limited (Acquirer 1) 12,85,71,128… | 12,85,71,428 equity shares of ₹10 each… | 16.07% of the Expanded Voting Sha… | ₹70 per equity share | ₹8,99,99,99,960 in total (₹8,99,99,78,960 f… | completed |
+| warrants | Restaurant Brands Asia Limited (fresh issue under the same… | Lenexis Foodworks Private Limited (Acquirer 1) | 8,57,14,285 warrants, each carrying a r… | 10.71% of the Expanded Voting Sha… | ₹70 per warrant (25% payable on allotme… | ₹5,99,99,99,950; the Company's 7 July 2026… | pending — waits on Exercise and conversion by Acquirer 1, in one or more tranches, within 18 months of the 2… |
+| share purchase agreement | QSR Asia Pte. Ltd. (Seller 1, majority owned by Everstone C… | Lenexis Foodworks Private Limited 6,56,22,791 shares; Aayus… | 6,56,23,091 equity shares | 11.26% of the total paid-up equit… | ₹70 per sale share | ₹459,36,16,370 (the 20 January 2026 press r… | completed |
+| open offer | Public shareholders of Restaurant Brands Asia Limited | Lenexis Foodworks Private Limited, Aayush Agrawal Trust, In… | Up to 20,80,61,717 equity shares offere… | 26.00% of the Expanded Voting Sha… | ₹70 per equity share plus applicable in… | Up to ₹14,64,54,64,260 including the applic… | completed |
+| reclassification of promoters | QSR Asia Pte. Ltd. (promoter) and F&B Asia Ventures (Singap… | The 'public' category under Regulation 31A of the SEBI List… | None moved on reclassification; the Sel… | — | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **11.27%** | *NSE shareholding register* |
+| 2026-01-20 | Securities Subscription Agreement (Company and the four Acquirers) and Share Purchase Agreement (Sellers, Acquirers and Inspira Agro Trading LLC) executed. **→ control: QSR Asia Pte. Ltd.** | none — the SSA covers 12,85,71,428 new shares and 8,57,14,285 w… | ₹70 per share and per warrant | 0% | 11.26% | 11.26% | Outcome of Board Meeting and Company letter… |
+| 2026-01-20 | Public announcement of the mandatory open offer for up to 20,80,61,717 shares (26% of Expanded Voting Share Capital) at ₹70, under Regulations 3(1) and 4 of SEBI (SAST). | — | ₹70 per equity share | 34.98% | 8.2% | — | Public Announcement (SEBI SAST), 20 January… |
+| 2026-01-20 | Press release: Inspira Global to acquire controlling stake at ₹70 (~10% premium), QSR Asia's complete exit; ~₹460 crore stake buy, ~₹900 crore equity and ~₹600 crore warrants. | — | ₹70 per share | — | 11.26% | — | Press Release, 20 January 2026 |
+| 2026-01-28 | *SBI Mutual fund under its Various Schemes (not a promoter) acquired via others, trades of 23-JAN-2026 to 23-JAN-2026* | 0.87% of the capital | — | *discloser holds 5.43%* | — | — | *Reg 29 disclosure* |
+| 2026-02-03 | Board reconsidered and revised the AoA amendments and the special rights to be granted to the Acquirers and IATL, effective upon SPA closing; 70,830 ESOP shares also allotted. | 70,830 equity shares allotted to employees on ESOP exercise (pe… | — | 0% | — | — | Outcome of Board Meeting, 3 February 2026 |
+| 2026-02-13 | EGM approved the authorised capital increase, the preferential issue of equity shares and warrants, the amended AoA with special rights to the Acquirers and IATL, and CEO remuneration. | — | ₹70 per share and per warrant | 0% | — | — | Proceedings of the 01/2025-26 EGM, 13 Febru… |
+| 2026-05-20 | Competition Commission of India approval received — the last of the Required Statutory Approvals for the underlying transaction. | — | — | 0% | 11.26% | 11.26% | General Updates intimation, 20 May 2026 (CC… |
+| 2026-05-26 | Letter of Offer dated 26 May filed with the exchanges and sent to public shareholders; it disclosed the Sellers' intent to cease to be classified as promoters. | — | ₹70 per equity share plus ₹0.… | — | — | — | Letter of Offer submitted by Motilal Oswal… |
+| 2026-06-02 | Fund Raising Committee allotted the preferential issue: 12,85,71,128 shares and 8,57,14,285 warrants to Lenexis Foodworks and 100 shares each to Acquirers 2, 3 and 4. **→ control: QSR Asia Pte. Ltd. — control had not yet passed** | 12,85,71,428 equity shares issued (16.07% of the Expanded Votin… | ₹70 per equity share; ₹70 per… | — | 9.22% | 9.22% | Company letter dated 2 June 2026, as record… |
+| 2026-06-02 | *Promoter-and-group holding at the quarter end (was 11.26%)* | — | — | — | — | **9.22%** | *NSE shareholding register* |
+| 2026-06-08 | Open offer tendering period opened for up to 20,80,61,717 shares (26% of the Expanded Voting Share Capital) at ₹70 plus interest. **→ control: QSR Asia Pte. Ltd.** | none on this date | ₹70 per equity share plus ₹0.… | — | — | — | Letter of Offer revised schedule, 26 May 20… |
+| 2026-06-19 | Open offer tendering period closed. | Shares validly tendered and accepted: not stated in these docum… | ₹70 per equity share plus ₹0.… | — | — | — | Letter of Offer revised schedule, 26 May 20… |
+| 2026-07-06 | Open offer completed — last date for communicating acceptance/rejection and completing payment of consideration or return of shares. | Shares acquired in the offer: not stated | ₹70 per equity share plus ₹0.… | — | — | — | Reclassification intimation, 7 July 2026 (o… |
+| 2026-07-07 | SPA closing: 6,56,23,090 shares of Seller 1 and 1 nominee share of Seller 2 transferred — 6,56,22,791 to Lenexis Foodworks and 100 each to Acquirers 2, 3 and 4. **→ control: The Acquirers and Inspira Agro Trading LLC (Inspira Global), from the Closing D…** | 6,56,23,091 equity shares (11.26% of the paid-up capital as on… | ₹70 per sale share | 41.78% | 0% | 41.73% | Outcome of Board Meeting, 7 July 2026 |
+| 2026-07-07 | Board noted that the Acquirers and IATL had acquired control of the Company from the Closing Date and are categorised as its promoters. **→ control: Lenexis Foodworks, Aayush Agrawal Trust, Inspira Foodworks, Mr. Aayush Madhusud…** | none beyond the SPA transfer on the same date | — | 41.78% | 0% | — | Outcome of Board Meeting and Reclassificati… |
+| 2026-07-07 | QSR Asia Pte. Ltd. and F&B Asia Ventures (Singapore) Pte. Ltd. ceased to be promoter and promoter group and were reclassified to the public category under Regulation 31A. **→ control: The Acquirers and Inspira Agro Trading LLC** | none — the Sellers had already transferred all 6,56,23,091 shar… | — | 41.78% | 0% | — | Reclassification of Promoter intimation und… |
+| 2026-07-07 | Board reconstituted: Amit Manocha and Roshini Bakshi resigned under the SPA/SSA and Ajay Kaul for personal reasons; Madhusudan Agrawal became Chairman and Aayush Agrawal a director. **→ control: Inspira Global, through Lenexis Foodworks and affiliates** | — | — | 41.78% | 0% | — | Outcome of Board Meeting, Resignation of Di… |
+| 2026-07-08 | *Rajasthan Global Securities Private Limited (not a promoter) sold via open market, trades of 06-JUL-2026 to 06-JUL-2026* | 2.79% of the capital | — | *discloser holds 5.64%* | — | — | *Reg 29 disclosure* |
+| 2026-07-08 | *SBI Mutual fund under its Various Schemes (not a promoter) sold via others, trades of 03-JUL-2026 to 03-JUL-2026* | 4.29% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-07-09 | Post-offer advertisement dated 8 July published under Regulation 18(12) in Financial Express, Jansatta and Navshakti and filed with the exchanges. | Final acceptance figures not stated in the documents provided | ₹70 per equity share plus ₹0.… | — | 0% | — | Motilal Oswal submission of the Post Offer… |
+| 2026-07-09 | *QSR Asia pte Ltd (promoter) sold via others, trades of 07-JUL-2026 to 07-JUL-2026* | 9.22% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-07-17 | *CTL Trusteeship Limited acting as Common Security Trustee for the benefit of the debenture trustee(s) of the Debentures and the respective Debenture holders (not a promo…* | 16.71% of the capital | — | *discloser holds 16.71%* | — | — | *Reg 29 disclosure* |
+| 2026-08-20 | 13th AGM, chaired by Madhusudan Agrawal, put the appointments of Madhusudan and Aayush Agrawal as Non-Executive Non-Independent Directors to members for approval. **→ control: Inspira Global — the Chairman addressed members "post Inspira Global's acquisit…** | — | — | — | 0% | — | Proceedings of the 13th AGM, 20 August 2026 |
+| 2026-09-30 | Quarterly shareholding register shows the promoter and promoter group — the Inspira Global entities — at 41.73%, up from 9.22% at 30 June 2026. **→ control: Inspira Global** | none on this date; the quarter-on-quarter change reflects the J… | — | 41.73% | 0% | 41.73% | NSE shareholding register, quarter ended 30… |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 9.22%)* | — | — | — | — | **41.73%** | *NSE shareholding register* |
+| 2026-11-23 | *Rajasthan Global Securities Private Limited (not a promoter) sold via open market, trades of 06-NOV-2026 to 06-NOV-2026* | 0.7% of the capital | — | *discloser holds 3.22%* | — | — | *Reg 29 disclosure* |
+
+*15 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RBA](companies/RBA.md).*
+
+**Before:** QSR Asia Pte. Ltd. (majority owned by Everstone Capital) — promoter — 6,56,23,090 equity shares, 11.26% of the total paid-up capital (8.20% of the Expanded Voting Share Capital); F&B Asia Ventures (Singapore) Pte. Ltd. — promoter group — 1 share held as nominee for QSR Asia (negligible). Promoter and promoter group total 11.26%…
+
+**After:** Inspira Global — the Acquirers plus Inspira Agro Trading LLC — are the promoters and control the Company: 41.78% on completion per the Company's press release of 7 July 2026, and 41.73% for the promoter and promoter group on the NSE register at 30 September 2026, held principally through Lenexis Foodworks Private Limited (which…
+
+**Still to come:** The 8,57,14,285 warrants allotted to Lenexis Foodworks on 2 June 2026 remain unexercised in these documents: 25% of the ₹70 price has been paid, and they may be exercised in one or more tranches within 18 months of allotment (i.e. by early December 2027), with the balance 75% — about ₹450 crore — payable on conversion, taking I…
+
+#### RBLBANK — RBL Bank Ltd.
+
+**How it was structured:** The change of control was a primary-capital deal, not a sale by any seller: RBL Bank had no promoter, and under an Investment Agreement dated 18 October 2025 Emirates NBD Bank (P.J.S.C.) agreed to subscribe, by way of preferential issue on a private placement basis, to up to 959,045,636 new equity shares at INR 280 — equal to 60% of the post-issue paid-up capital (maximum aggregate INR 268,532,778,080; ~USD 3bn per the joint press release). Because the subscription triggered Regulations 3(1) and 4 of the SEBI (SAST) Regulations, ENBD had to run a mandatory open offer for up to 415,586,443 shares (26.00% of the Expanded Voting Share Capital) at INR 280 plus INR 2.38 applicable interest first…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| preferential issue | RBL Bank Limited (fresh issue of new equity shares by the T… | Emirates NBD Bank (P.J.S.C.) | 929,134,820 Equity Shares allotted (aga… | 60.00% of the total paid-up share… | INR 280 per equity share (Subscription… | maximum aggregate of INR 268,532,778,080 ap… | completed |
+| open offer | Public Shareholders of RBL Bank Limited | Emirates NBD Bank (P.J.S.C.) | up to 415,586,443 Offer Shares proposed… | 26.00% of the Expanded Voting Sha… | INR 282.38 per Offer Share, being Offer… | up to INR 117,353,299,774.34 assuming full… | lapsed or nil |
+| scheme of arrangement | Emirates NBD Bank (P.J.S.C.) India branches (Mumbai, Chenna… | RBL Bank Limited | — | — | — | — | pending — waits on approved by both boards on 18 October 2025 as required by RBI guidelines; expected to be… |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **0.0%** | *NSE shareholding register* |
+| 2025-10-18 | Boards of Emirates NBD and RBL Bank approved definitive agreements for ENBD to take a controlling stake via ~USD 3bn primary infusion, and the India-branch amalgamation. **→ control: no promoter; Bank widely held and professionally managed** | — | INR 280 per share (preferenti… | 0% | — | 0% | 18 October 2025 joint press release; post-o… |
+| 2025-10-18 | Investment Agreement executed between ENBD and RBL Bank: ENBD to subscribe up to 959,045,636 shares, equal to 60% of paid-up capital, at INR 280 per share. | — | INR 280 per share | 0% | — | 0% | Public Announcement dated 18 October 2025;… |
+| 2025-10-18 | Public Announcement of the mandatory open offer for up to 415,586,443 shares (26.00% of Expanded Voting Share Capital) at INR 280, triggered by the Investment Agreement. | — | INR 280 per Offer Share | 0% | — | 0% | Public Announcement dated 18 October 2025,… |
+| 2025-11-12 | EGM convened to pass the ordinary resolution on authorised capital and the special resolution approving the preferential issue to ENBD; voting outcome not stated in the documents. | — | INR 280 per Subscription Share | 0% | — | 0% | EGM notice filed 20 October 2025 (remote e-… |
+| 2026-04-01 | RBI letter to ENBD advising revised board composition requirements, requiring RBI and shareholder approvals for amendment of RBL Bank's articles of association. | — | — | 0% | — | 0% | J.P. Morgan update filed 22 April 2026 |
+| 2026-04-22 | SEBI granted an extension for the open offer and directed interest at 10.00% p.a. for the delay; DPIIT, RBI/shareholder AoA and SEBI licence approvals still awaited. | — | INR 280 plus interest at 10.0… | 0% | — | 0% | SEBI email dated 22 April 2026, cited in th… |
+| 2026-05-14 | DPIIT Approval received — the last of the Required Statutory Approvals for the Underlying Transaction and the open offer. | — | — | 0% | — | 0% | Letter of Offer dated 22 May 2026, risk fac… |
+| 2026-06-12 | Open offer closes; escrow demat account statement at 21:14 showed 0 (nil) shares tendered, 0.00% of the offer size. | none (nil shares tendered) | INR 282.38 | 0% | — | — | J.P. Morgan tendering disclosure dated 12 J… |
+| 2026-06-18 | Open offer result: nil shares tendered, nil accepted; consideration nil; payment of consideration not applicable. **→ control: Emirates NBD Bank (P.J.S.C.)** | — | INR 282.38 (payable had share… | 60% | — | 60% | Post-offer advertisement dated 18 June 2026… |
+| 2026-06-18 | Preferential allotment: RBL Bank issued 929,134,820 Subscription Shares to ENBD at INR 280 under the Investment Agreement, being 60.00% of total paid-up capital. | 929,134,820 new shares issued, 60.00% of the total paid-up shar… | INR 280 per equity share | 60% | 40% | 60% | Post-offer advertisement dated 18 June 2026… |
+| 2026-06-18 | Pursuant to the open offer and preferential issue, ENBD acquired control of RBL Bank and became its promoter under the SEBI LODR Regulations. | none (status change) | — | 60% | — | 60% | Post-offer advertisement dated 18 June 2026… |
+| 2026-06-18 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | — | — | **60.0%** | *NSE shareholding register* |
+| 2026-06-24 | *Emirates NBD Bank (P.J.S.C.). (promoter) acquired via preferential allotment, trades of 18-JUN-2026 to 18-JUN-2026* | 60.0% of the capital | — | *discloser holds 60%* | — | — | *Reg 29 disclosure* |
+| 2026-07-17 | Board approved the 83rd AGM notice, including appointment of five ENBD nominees as non-executive non-independent directors and higher borrowing limits. | — | — | — | — | — | Outcome of Board Meeting filed 17 July 2026 |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 60.0%)* | — | — | — | — | **59.88%** | *NSE shareholding register* |
+
+*25 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RBLBANK](companies/RBLBANK.md).*
+
+**Before:** No promoter at all: the Bank was "widely held and professionally managed" (18 October 2025 joint press release), and the NSE register shows promoter and promoter group at 0.0% on 30 September 2025, 31 December 2025 and 31 March 2026. Public shareholders therefore held 100% — 613,388,654 equity shares outstanding on the date of…
+
+**After:** Emirates NBD Bank (P.J.S.C.) holds 929,134,820 equity shares = 60.00% of the total paid-up capital, as promoter and in control from 18 June 2026; public shareholders hold 619,423,213 shares = 40% (shareholding as on 18 June 2026, the date of issuance of the Subscription Shares). The NSE register shows promoter and promoter grou…
+
+**Still to come:** (1) Amalgamation of ENBD's three India branches (Mumbai, Chennai, Gurugram) with and into RBL Bank, approved by both boards on 18 October 2025 as required by RBI guidelines and expected to be completed after execution of the preferential issuance; no completion date, consideration or share impact is stated and no document here…
+
+#### SAMMAANCAP — Sammaan Capital Ltd.
+
+**How it was structured:** Ownership changed hands by fresh issuance rather than by purchase from an outgoing promoter: Sammaan Capital had had no promoter since 2023, so Abu Dhabi's IHC entered through Avenir Investment RSC Ltd with a ₹8,850 crore preferential issue on a private placement basis under a share subscription agreement dated 2 October 2025 — 33,00,00,111 equity shares (₹4,587 crore) plus 30,66,90,535 warrants (₹4,263 crore, 25% paid upfront), all at ₹139. That allotment, made on 31 March 2026 once shareholder, exchange, CCI, RBI and SEBI approvals were in, triggered the mandatory open offer for up to 34,17,54,286 shares (26.05% of the expanded voting capital) at ₹139, which public shareholders almost ent…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| preferential issue | Sammaan Capital Limited (fresh issue on a private placement… | Avenir Investment RSC Ltd, owned and controlled by Internat… | 33,00,00,111 fully paid-up equity share… | 21.4% of the fully diluted capita… | INR 139 per equity share | INR 45,87,00,15,429 (about ₹4,587 crore); 1… | completed |
+| warrants | Sammaan Capital Limited (fresh issue, same preferential iss… | Avenir Investment RSC Ltd (IHC) | 30,66,90,535 warrants in all, each carr… | 19.9% of the fully diluted capita… | INR 139 per warrant | INR 42,62,99,84,365 (about ₹4,263 crore): I… | pending — waits on exercise and conversion by Avenir and payment of the balance 75%: Tranche I within 26 wee… |
+| open offer | Public Shareholders of Sammaan Capital Limited | Avenir Investment RSC Ltd (Acquirer) together with IHC Capi… | up to 34,17,54,286 equity shares offere… | 26.05% of the Expanded Voting Sha… | INR 139 per fully paid-up equity share… | about ₹4,750 crore at full uptake (investor… | completed |
+| reclassification of promoters | no promoter — the company had had no promoter since 2023 (e… | Avenir Investment RSC Ltd, owned and controlled by IHC, as… | none — no shares moved on this step; IH… | 28.41% of the equity share capita… | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **0.0%** | *NSE shareholding register* |
+| 2025-10-02 | Share subscription agreement executed between the company and Avenir, setting the preferential issue terms; board also approved AOA amendments and an EGM for 29 October. **→ control: no promoter; SSA gives Avenir board nomination, pre-emption and information rig…** | — | INR 139 | 0% | — | 0% | 2 October 2025 outcome of board meeting; pr… |
+| 2025-10-02 | Public announcement of the mandatory open offer for up to 34,17,54,286 shares, 26% of expanded voting capital, at INR 139, by Avenir with PAC IHC Capital Holding LLC. | — | INR 139 per fully paid equity… | 0% | — | 0% | 2 October 2025 public announcement filed by… |
+| 2026-03-24 | RBI approved the transaction for the company and Sammaan Finserve, waived the public notice period, and approved Avenir's nominee director. | — | — | 41.23% | — | — | 24 March 2026 company intimation (RBI lette… |
+| 2026-03-31 | Securities Issuance and Investment Committee allotted 33,00,00,111 equity shares and 30,66,90,535 warrants to Avenir; INR 5,652.75 crore received. **→ control: no promoter yet — the filing states Avenir shall acquire control and be classif…** | 33,00,00,111 equity shares issued at INR 139 (INR 4,587 crore)… | INR 139 per share and per war… | 41.2% | — | 0% | 31 March 2026 allotment of securities intim… |
+| 2026-04-06 | *Avenir Investment RSC Ltd (not a promoter) acquired via preferential allotment, trades of 31-MAR-2026 to 31-MAR-2026* | 28.4% of the capital | — | *discloser holds 28.4%* | — | — | *Reg 29 disclosure* |
+| 2026-04-28 | 40,245 equity shares tendered on the day; cumulative 40,535 shares, 0.01% of the offer size. **→ control: no promoter** | 40,245 shares tendered into the offer escrow on this date; 0.01… | INR 139 | — | — | — | Manager's disclosure dated 28 April 2026, f… |
+| 2026-04-29 | 1,110 equity shares tendered on the day; cumulative 41,110 shares, 0.01% of the offer size. | 1,110 shares tendered into the offer escrow on this date; % of… | INR 139 | — | — | — | Manager's disclosure dated 29 April 2026, f… |
+| 2026-05-14 | The mandatory open offer under Regulations 3(1) and 4 of the SAST Regulations was completed. **→ control: Avenir acquired control of the company on completion of the open offer** | shares and % accepted in the offer not stated; 41,110 shares (0… | INR 139 per fully paid share;… | 28.41% | — | — | 15 May 2026 general update / classification… |
+| 2026-05-15 | Board noted Avenir's classification as promoter and controlling shareholder from 15 May 2026 and appointed Alwyn Dinesh Crasta, IHC Group CFO, promoter nominee director. **→ control: Avenir Investment RSC Ltd, owned and controlled by International Holding Compan…** | — | — | 28.41% | — | 28.41% | 15 May 2026 classification and appointment… |
+| 2026-05-21 | Post-offer advertisement under Regulation 18(12) published in Financial Express, Jansatta and Navshakti and filed with the exchanges. **→ control: Avenir/IHC** | not stated (figures in the filed advertisement copy are not leg… | INR 139 | — | — | — | Post-offer advertisement dated 21 May 2026,… |
+| 2026-06-30 | First quarterly shareholding register after the change: promoter and promoter group holding recorded at 28.34% of the capital. | — | — | 28.34% | — | 28.34% | NSE shareholding register, quarter ended 30… |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | — | — | **28.34%** | *NSE shareholding register* |
+| 2026-08-18 | Press release states the company now operates under a new promoter, IHC, committed to invest USD 1 billion, and that IHC controls the board. **→ control: IHC, which the company states now controls the board; Dinabandhu Mohapatra hold…** | — | — | — | — | — | 18 August 2026 press release |
+| 2026-09-30 | Quarterly shareholding register: promoter and promoter group holding unchanged at 28.34% of the capital. **→ control: Avenir/IHC** | — | — | 28.34% | — | 28.34% | NSE shareholding register, quarter ended 30… |
+| 2026-10-30 | Shareholding register shows promoter and promoter group holding at 33.32%, up from 28.34%; no filing in this set explains the increase. | not stated in the documents (the increase from 28.34% to 33.32%… | — | 33.32% | — | 33.32% | NSE shareholding register as at 30 October… |
+| 2026-10-30 | *Promoter-and-group holding at the quarter end (was 28.34%)* | — | — | — | — | **33.32%** | *NSE shareholding register* |
+| 2026-11-26 | *Avenir Investment RSC Ltd (promoter) acquired via others, trades of 30-OCT-2026 to 30-OCT-2026* | 6.94% of the capital | — | *discloser holds 33.32%* | — | — | *Reg 29 disclosure* |
+
+*24 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [SAMMAANCAP](companies/SAMMAANCAP.md).*
+
+**Before:** No promoter and no promoter group: the NSE register shows promoter-and-group holding of 0.0% at 30 September 2025, 31 December 2025 and 31 March 2026. The erstwhile promoter, Mr. Sameer Gehlaut of Indiabulls Housing Finance, applied to cease being promoter in December 2021, left the board in March 2022, had his de-promoterisati…
+
+**After:** Avenir Investment RSC Ltd, owned and controlled by International Holding Company PJSC, is promoter and controlling shareholder from 15 May 2026 and holds 28.41% of the equity share capital following the preferential allotment and the open offer (NSE promoter-and-group register: 28.34% at 30 June and 30 September 2026, 33.32% at…
+
+**Still to come:** Exercise and conversion of the Subscription Warrants: 8,68,92,966 Tranche I Warrants, exercisable within 26 weeks of the expiry of the open offer period, and 21,97,97,569 Tranche II Warrants, exercisable at any time in one or more tranches until 18 months from allotment; the 15 May 2026 filing states the Subscription Warrants m…
+
+#### VIPIND — V.I.P. Industries Ltd.
+
+**How it was structured:** The change of control was done in legs, not one transfer: on 13 July 2025 certain members of the Piramal promoter and promoter group signed a share purchase agreement to sell up to 4,54,46,305 equity shares to purchasers led by Multiples Private Equity Fund IV and Multiples Private Equity Gift Fund IV, together with a shareholders' agreement and a mandatory open offer (detailed public statement published 18 July 2025). Once CCI cleared the deal on 26 August 2025, the shareholders' agreement went effective on 23 September 2025: the Multiples Group got the right to nominate a majority of the board, its nominees joined, Dilip Piramal stepped down as Chairman (made Chairman Emeritus) and Radhik…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| share purchase agreement | Certain members of the promoter and promoter group of V.I.P… | Certain purchasers ("Purchasers") — Multiples Private Equit… | up to 4,54,46,305 equity shares | — | not stated for the SPA itself; open-mar… | — | completed |
+| other | Certain members of the promoter and promoter group of the C… | Certain Purchasers — shareholders' agreement ("SHA") execut… | none (governance rights, not shares) | — | — | — | completed |
+| block or bulk deal | Certain members of the promoter group of the Target Company… | Multiples Private Equity Fund IV 28,58,544 (2.01%); Multipl… | 83,90,076 in total | 5.91% of the current equity share… | INR 388.00 per share | — | completed |
+| block or bulk deal | Piramal-family promoter sellers (sale of 26.07% via the ope… | Multiples Private Equity funds (purchase of 18.68%), taking… | — | 26.07% sold by the promoter selle… | — | — | completed |
+| open offer | Public shareholders of V.I.P. Industries Limited | Multiples Private Equity Fund IV and Multiples Private Equi… | — | — | — | — | pending — waits on Mandatory open offer triggered by the acquisition of management and control; detailed pub… |
+| reclassification of promoters | Dilip Piramal ceased as Chairman and Non-Executive Non-Inde… | Multiples Group (Multiples Private Equity Fund IV and Multi… | — | — | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-07-13 | SPA signed: promoter/promoter-group Sellers agree to sell up to 4,54,46,305 shares to Purchasers; SHA executed; acquisition of management and control resulting in an open offer. | — | — | — | — | — | Company disclosure dated 13 July 2025 under… |
+| 2025-08-26 | Competition Commission of India grants approval for the transaction; consummation still subject to the other conditions precedent in the SPA. | — | — | — | — | — | Company Regulation 30 disclosure dated 26 A… |
+| 2025-09-23 | SHA effective; Multiples Group gains right to nominate majority of directors, acquires 'Control' and is classified as 'Promoters'; its nominees appointed to the Board. **→ control: Multiples Group (Multiples Private Equity Fund IV and Multiples Private Equity…** | — | — | — | — | — | Outcome of Board Meeting filed 23 September… |
+| 2025-09-23 | Board approves appointments of Renuka Ramnath (Chairperson), Sridhar Sankararaman, Shalini D. Piramal and Rajendra Agarwal (Independent), subject to members' approval. | — | — | — | — | — | Outcome of Board Meeting filed 23 September… |
+| 2025-09-26 | First tranche: open-market acquisitions pursuant to the SPA — 83,90,076 shares at INR 388.00 bought by the two Multiples funds and three PACs, who held Nil before. | 83,90,076 shares, 5.91% of the equity share capital (Fund IV 28… | INR 388.00 per share | 5.91% | — | — | Regulation 18(6) Takeover Regulations discl… |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **49.73%** | *NSE shareholding register* |
+| 2025-12-01 | Transaction completed (exact date not stated): promoter sellers offloaded 26.07% via the open market and the Multiples funds bought 18.68%. | 26.07% of the capital sold by the promoter sellers; 18.68% boug… | — | 22.92% | — | — | Investor presentation filed 15 May 2026, 'T… |
+| 2025-12-26 | *Alcon Finance & Investments ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 1.97% of the capital | — | *discloser holds 0.01%* | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *DGP Securities ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 9.93% of the capital | — | *discloser holds 17.07%* | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *KIddy Plast Ltd, (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 1.57% of the capital | — | *discloser holds 0.01%* | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *Kemp & Company Ltd, (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 2.35% of the capital | — | *discloser holds 0.01%* | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *PIramal Vibhuti Investment Ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 10.25% of the capital | — | *discloser holds 0.01%* | — | — | *Reg 29 disclosure* |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 49.73%)* | — | — | — | — | **42.35%** | *NSE shareholding register* |
+| 2025-12-31 | *Multiples Private Equity Fund IV (not a promoter) acquired via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 8.88% of the capital | — | *discloser holds 10.9%* | — | — | *Reg 29 disclosure* |
+| 2025-12-31 | *Multiples Private Equity Gift Fund IV (not a promoter) acquired via open market, trades of 24-DEC-2025 to 24-DEC-2025* | 9.8% of the capital | — | *discloser holds 12.02%* | — | — | *Reg 29 disclosure* |
+| 2026-05-15 | Board meeting outcome and investor presentation for Q4/FY26 filed, setting out the change-of-control timeline and the new management's transformation plan. | — | — | — | — | — | Regulation 30 disclosure — investor present… |
+| 2026-06-01 | *Microcurves Trading Private Limited bought* | 2,816,059 shares, 1.98% of the capital | ₹335.93 | — | — | — | *bulk deal* |
+| 2026-06-01 | *Microcurves Trading Private Limited sold* | 2,816,059 shares, 1.98% of the capital | ₹336.13 | — | — | — | *bulk deal* |
+| 2026-09-30 | Quarter-end register still 42.35%: no further promoter-level movement after completion. | — | — | — | — | 42.35% | NSE shareholding register, quarters ended 3… |
+
+*6 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [VIPIND](companies/VIPIND.md).*
+
+**Before:** Not stated as percentages: the documents name the outgoing side only as 'certain members of the promoter and promoter group of the Company' (Sellers), with Dilip Piramal as Chairman and Non-Executive Non-Independent Director and Radhika Piramal as Vice-Chairperson, Executive Director; the preamble identifies them as Piramal-fam…
+
+**After:** Multiples Private Equity funds hold 22.92% of the capital after completion in December 2025, and the Multiples Group is classified as Promoters with control and the right to nominate a majority of the Board (Renuka Ramnath as Chairperson, Sridhar Sankararaman as director, Atul Jain as CEO). Total promoter and promoter group hol…
+
+**Still to come:** Per the documents: (i) the open offer's price, opening and closing dates and result are not stated — a Regulation 18(6) 'during the offer period' disclosure was made on 26 September 2025 and no later document reports the offer outcome; (ii) the appointments of Renuka Ramnath, Sridhar Sankararaman, Shalini D. Piramal and Rajendr…
+
+#### APLAPOLLO — APL Apollo Tubes Ltd.
+
+**How it was structured:** Tata Steel Limited is buying the promoter-group company S Gupta Holding Private Limited's entire 7,38,60,062 equity shares (26.38% of the expanded voting share capital; 26.60% of paid-up capital) under a single share purchase agreement dated 23 November 2026 at INR 2,100 per share (INR 15,510,61,30,200), split into three tranches: Tranche 1 of 2,77,38,075 shares (~9.91%) sold the same day through the morning block-deal window and parked in a share escrow account with no voting rights, Tranche 2 of 3,33,19,009 shares (~11.90%) off-market at closing, and Tranche 3 of 1,28,02,978 shares (~4.57%) off-market on or before 31 March 2028. Control does not move on the block deal: only on Tranche 2 C…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| other | Tata Steel Limited (transferor of the Identified Business)… | APL Apollo Tubes Limited | not stated (business transfer agreement… | — | — | — | pending — waits on not stated; the Acquirer intends to transfer the Identified Business under the BTA and ac… |
+| share purchase agreement | S Gupta Holding Private Limited (member of the promoter gro… | Tata Steel Limited | 7,38,60,062 equity shares | 26.38% of the Expanded Voting Sha… | INR 2,100.00 per equity share | INR 15510,61,30,200.00 | pending — waits on Tranche 2 and Tranche 3 closings are subject to conditions precedent under the SPA, inclu… |
+| block or bulk deal | S Gupta Holding Private Limited | Tata Steel Limited | 2,77,38,075 equity shares (Tranche 1 Ac… | approximately 9.91% of the Expand… | INR 2,100.00 per equity share | — | completed |
+| off-market transfer | S Gupta Holding Private Limited | Tata Steel Limited | 3,33,19,009 equity shares (Tranche 2 Ac… | approximately 11.90% of the Expan… | INR 2,100.00 per equity share | — | pending — waits on satisfaction of conditions precedent under the SPA, including but not limited to receipt… |
+| off-market transfer | S Gupta Holding Private Limited | Tata Steel Limited | 1,28,02,978 equity shares (Tranche 3 Ac… | approximately 4.57% of the Expand… | INR 2,100.00 per equity share | — | pending — waits on conditions precedent under the SPA including Anti-Trust Approvals (as applicable); to be… |
+| open offer | Public Shareholders of APL Apollo Tubes Limited (excluding… | Tata Steel Limited | up to 7,28,06,387 equity shares | 26.00% of the Expanded Voting Sha… | INR 2,301.40 per offer share, payable i… | up to INR 16755,66,19,041.80 assuming full… | pending — waits on receipt of the Required Statutory Approvals, i.e. the Anti-Trust Approval(s) and the SEC… |
+| reclassification of promoters | S Gupta Holding Private Limited, the other promoters and ot… | 'public' category under Regulation 31A of the SEBI (LODR) R… | — | — | not applicable | not applicable | pending — waits on to take effect from, and immediately upon, completion of the acquisition of the Tranche 2… |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **28.3%** | *NSE shareholding register* |
+| 2026-02-16 | *New World Fund, Inc. (not a promoter) acquired via open market, trades of 12-FEB-2026 to 12-FEB-2026* | 0.86% of the capital | — | *discloser holds 5.29%* | — | — | *Reg 29 disclosure* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 28.25%)* | — | — | — | — | **28.18%** | *NSE shareholding register* |
+| 2026-11-19 | Moneycontrol reports the promoter family is exploring a stake sale, deal size possibly over Rs 32,000 crore with the open offer. | — | — | — | — | — | news item referred to in the Company's clar… |
+| 2026-11-20 | Company clarifies the news item: it has received no communication from promoters about any proposed sale; calls the report speculative. | — | — | — | — | — | 20 November 2026 — General Updates / clarif… |
+| 2026-11-22 | Tata Steel executes a business transfer agreement to transfer its Identified Business to APL Apollo, and SPA 2 to sell it Tata Steel Colors Private Limited. | none in APL Apollo's equity | — | 0% | — | — | 23 November 2026 — Public Announcement (ope… |
+| 2026-11-23 | Board meeting (07:00–07:25 A.M.) approves the Company becoming a party to the share purchase agreement for the limited purposes set out in it. **→ control: No change in the management or control of the Company until closing** | — | — | — | 26.6% | — | 23 November 2026 — Outcome of Board Meeting… |
+| 2026-11-23 | SPA signed among S Gupta Holding, Tata Steel and the Company: 7,38,60,062 shares (26.38% diluted) at INR 2,100, with control, in three tranches. **→ control: Promoters/promoter group remain in control; there is no change in management or…** | none on signing itself | INR 2,100.00 per equity share… | 0% | 26.38% | — | 23 November 2026 — Outcome of Board Meeting… |
+| 2026-11-23 | Tranche 1: 2,77,38,075 shares sold on-market in the morning block-deal window; shares go to a share escrow account, voting rights suspended. **→ control: Unchanged — the Seller and promoter group remain in control; control passes onl…** | 2,77,38,075 equity shares, approximately 9.91% of the Expanded… | INR 2,100.00 per equity share | 9.91% | — | — | 23 November 2026 — Public Announcement para… |
+| 2026-11-23 | Public Announcement of mandatory open offer for up to 7,28,06,387 shares (26.00%) at INR 2,301.40, issued by Kotak Mahindra Capital for Tata Steel. **→ control: Tata Steel will acquire control pursuant to the Underlying Transaction and the…** | — | INR 2,301.40 per offer share | 52.38% | 0% | — | 23 November 2026 — Public Announcement–Open… |
+| 2028-03-31 | Outer date for Tranche 3 Closing: off-market transfer of 1,28,02,978 shares (~4.57%) at INR 2,100, after Tranche 2 Closing. **→ control: Tata Steel Limited (control having passed at Tranche 2 Closing)** | 1,28,02,978 equity shares, approximately 4.57% of the Expanded… | INR 2,100.00 per equity share | 26.38% | 0% | — | 23 November 2026 — Public Announcement para… |
+
+*1 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [APLAPOLLO](companies/APLAPOLLO.md).*
+
+**Before:** S Gupta Holding Private Limited (member of the promoter group): 7,38,60,062 equity shares = 26.60% of the paid-up equity share capital, 26.38% of the Expanded Voting Share Capital. Promoter and promoter group in total: 28.18% as at 30 September 2026 (NSE shareholding register; 28.25% at 30 June 2026 and 31 March 2026, 28.27% at…
+
+**After:** Now: Tata Steel has bought Tranche 1, 2,77,38,075 shares (~9.91% of expanded voting capital), held in a share escrow account with voting rights suspended; its holding after Tranche 1 is not stated as a percentage in the documents, and control still rests with the existing promoters. On completion of all three tranches Tata Stee…
+
+**Still to come:** Detailed Public Statement in newspapers on or before 1 December 2026, followed by the draft letter of offer and letter of offer (their dates not stated). Required Statutory Approvals: Anti-Trust Approval(s) — CCI approval or deemed approval on expiry of its investigation periods, plus any approvals from non-India competition au…
+
+#### SCI — Shipping Corporation of India Ltd.
+
+**How it was structured:** No change of ownership has actually occurred. The Government of India, acting through DIPAM with a Transaction Advisor, is running a strategic disinvestment of SCI that is still at the due-diligence stage: a Preliminary Information Memorandum inviting expressions of interest was released on 22.12.2020, and the Virtual Data Room remains open for due diligence by Qualified Interested Parties, with the auditors recording in every quarter up to 06.08.2026 that the process and its procedural aspects are 'in progress'. A preparatory demerger of 192 non-core assets from SCI to Shipping Corporation of India Land and Assets Limited (SCILAL) was approved by MCA on 22.02.2023 with effect from 01.04.20…
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| other | Government of India (President of India), promoter, holding… | not stated — no buyer identified; Qualified Interested Part… | — | — | — | — | pending — waits on Strategic disinvestment process run by DIPAM with a Transaction Advisor; completion of du… |
+| scheme of arrangement | The Shipping Corporation of India Limited (Demerged Company… | Shipping Corporation of India Land and Assets Limited (SCIL… | — | — | — | — | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2023-02-22 | MCA order approved demerger scheme; 192 non-core assets transferred from SCI to SCILAL w.e.f. 01.04.2021 and leased back to SCI. **→ control: Government of India** | none (asset transfer, no SCI shares stated) | — | — | — | — | 07.11.2025 Outcome of Board Meeting, note 1… |
+| 2025-08-08 | Board approved Q1 FY26 results; auditors note selection of SCI for strategic disinvestment, process and procedural aspects in progress. | — | — | — | — | — | 08.08.2025 Outcome of Board Meeting with li… |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **63.75%** | *NSE shareholding register* |
+| 2025-11-07 | Board approved H1 FY26 results; note 9 states Virtual Data Room is open and managed by Transaction Advisor for due diligence by Qualified Interested Parties. | — | — | — | — | — | 07.11.2025 Outcome of Board Meeting, note 9… |
+| 2026-02-06 | Board approved Q3/nine-month FY26 results; auditors again flag strategic disinvestment process and procedural aspects as in progress. | — | — | — | — | — | 06.02.2026 Outcome of Board Meeting with li… |
+| 2026-05-08 | Board approved audited FY26 results; auditors' Emphasis of Matter (Note 9) states disinvestment process and procedural aspects are in progress. | — | — | — | — | — | 08.05.2026 Outcome of Board Meeting with au… |
+| 2026-08-06 | Board approved Q1 FY27 results; note 7/8 repeats that the Virtual Data Room is open for due diligence by Qualified Interested Parties. | — | — | — | — | — | 06.08.2026 Outcome of Board Meeting, notes… |
+
+*3 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [SCI](companies/SCI.md).*
+
+**Before:** Government of India (President of India) as promoter: 63.75% of the capital (promoter and promoter group total, NSE shareholding register at 30.09.2025); public and all other shareholders: the balance 36.25%. Paid-up capital 46,57,99,010 equity shares of Rs. 10 each. The Government is represented on the Board by a Government No…
+
+**After:** Unchanged. Government of India (promoter and promoter group) holds 63.75% at 31.12.2025, 31.03.2026, 30.06.2026 and 30.09.2026 (NSE shareholding register); public holds the balance 36.25%. The Government of India continues to control the company. No incoming owner exists in the documents, and no post-completion holding is state…
+
+**Still to come:** Completion of due diligence by Qualified Interested Parties in the Virtual Data Room managed by the Transaction Advisor, and the remaining procedural steps of the DIPAM-run strategic disinvestment — stated only as 'in progress' as at 06.08.2026, with no dates given. Also pending: execution of the formal lease agreement for the…
+
 ## 2. The incoming owners
 
 For each company above: who the new owner is, who stands behind them, their size and record, why they are buying and what they say they will do, as the open-offer documents, agreements and exchange disclosures put it. Where the documents are silent the line says so; nothing is added from outside them.

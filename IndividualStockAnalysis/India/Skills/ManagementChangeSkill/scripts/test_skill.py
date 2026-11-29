@@ -372,6 +372,20 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     asked = []
     def runner(q):
         asked.append(q)
+        if "HOW THE CHANGE OF OWNERSHIP WAS STRUCTURED" in q:
+            return json.dumps({"structure": "A share purchase agreement for 29%, then a mandatory open offer for 26%.",
+                               "legs": [{"leg": "share purchase agreement", "from": "the old promoters", "to": "Big Buyer Limited", "shares": "2,900",
+                                         "pct_of_capital": "29%", "price": "Rs 100", "value": "Rs 2.9 lakh", "status": "completed", "waits_on": "none"},
+                                        {"leg": "open offer", "from": "public shareholders", "to": "Big Buyer Limited", "shares": "2,600",
+                                         "pct_of_capital": "26%", "price": "Rs 100", "value": "", "status": "pending", "waits_on": "SEBI observations"}],
+                               "timeline": [{"date": "2026-08-20", "event": "Shares under the agreement transferred", "leg": "share purchase agreement",
+                                             "moved": "2,900 shares, 29%", "price": "Rs 100", "incoming_owner_holds": "29%", "outgoing_owner_holds": "0%",
+                                             "promoter_group_holds": "29%", "who_controls": "Big Buyer Limited", "source": "filing of 2026-08-20"},
+                                            {"date": "2026-07-07", "event": "Agreement signed and open offer announced", "leg": "agreement signed",
+                                             "moved": "none", "incoming_owner_holds": "0%", "outgoing_owner_holds": "55%", "source": "filing of 2026-07-07"},
+                                            {"date": "soon", "event": "junk without a date"}],
+                               "before": "Old promoters 55%, public 45%", "after": "Big Buyer 29% and up to 55% after the offer",
+                               "still_to_come": "The open offer, expected in October 2026."})
         if "profile of the INCOMING OWNER" in q:
             return json.dumps({"incoming_owner": "Big Buyer Limited", "who_they_are": "A maker of valves.", "who_controls_them": "the Buyer family",
                                "kind": "strategic buyer from another industry", "size": "revenue Rs 900 crore in FY2026",
@@ -405,7 +419,7 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     rec = AZ.cmd_run(A, runner=runner)
     cos = {c["symbol"]: c for c in rec["companies"]}
     # the head of internal audit was never put to the judge; the seats, the two ownership cases and the buyer were
-    assert len(asked) == 4 and not cos["OTHER"]["seat"]["candidate"] and cos["OTHER"]["own"]["candidate"]
+    assert len(asked) == 5 and not cos["OTHER"]["seat"]["candidate"] and cos["OTHER"]["own"]["candidate"]
     assert cos["CO"]["has_change"] and cos["OTHER"]["ownership"]["verdict"] == "change_of_control"
     md = (tmp_path / "out" / "MANAGEMENT_CHANGE_REPORT.md").read_text()
     heads = ["## 1. Companies where the ownership is changing", "## 2. The incoming owners", "## 3. MD / CEO changes", "## 4. The new MDs and CEOs"]
@@ -413,6 +427,16 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     # 1 and 2: only the change of control; the promoter who sold 3% and kept control is read, kept in the CSV, and not listed
     assert "**Incoming owner: Big Buyer Limited**" in md and "the Buyer family" in md and "| FY2026 | Rs 900 crore | Rs 80 crore | Rs 500 crore |" in md
     assert cos["QUIET"]["ownership"]["verdict"] == "stake_change_no_control_change" and not cos["QUIET"]["has_change"] and "QUIET" not in md.split("---")[0]
+    # the structure and the timeline: the legs, then the documents' steps and the exchange's register in one dated order
+    assert "### How each change was structured — the timelines" in md and "**How it was structured:** A share purchase agreement for 29%" in md
+    assert "| share purchase agreement | the old promoters | Big Buyer Limited | 2,900 | 29% | Rs 100 | Rs 2.9 lakh | completed |" in md
+    assert "| open offer | public shareholders | Big Buyer Limited | 2,600 | 26% | Rs 100 | — | pending — waits on SEBI observations |" in md
+    tl = [ln for ln in md.splitlines() if ln.startswith("| 20")]
+    assert [ln[2:12] for ln in tl[:4]] == ["2025-09-30", "2026-07-07", "2026-08-20", "2026-09-30"]              # oldest first, both sources merged
+    assert "the starting point" in tl[0] and "**55.0%**" in tl[0] and "*NSE shareholding register*" in tl[0]
+    assert "Shares under the agreement transferred **→ control: Big Buyer Limited**" in tl[2] and "| 2,900 shares, 29% | Rs 100 | 29% | 0% | 29% |" in tl[2]
+    assert "(was 55.0%)" in tl[3] and "**0.0%**" in tl[3] and "junk without a date" not in md
+    assert "**Before:** Old promoters 55%, public 45%" in md and "**Still to come:** The open offer, expected in October 2026." in md
     # 3 and 4: the MD & CEO only — the CFO change is read, kept in the CSV, and not listed
     assert "Anil Mehta (resignation; last day 2026-06-30)" in md and "**Priya Nair** · Managing Director & CEO" in md
     assert "Dev Rao" not in md and "Ravi Shah" not in md
@@ -432,7 +456,7 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     assert "E2 — every major move" in EV.render(ev)
     # a second run asks nothing new
     AZ.cmd_run(A, runner=runner)
-    assert len(asked) == 4
+    assert len(asked) == 5
     AZ.set_out_dir(AZ.INDIA / "Analysis" / "NiftyTotalMarketAnalysis" / "ManagementChangeAnalysis")
 
 
@@ -561,3 +585,57 @@ def test_a_small_stake_change_is_not_listed(tmp_path):
     c["own"]["sast"] = {"promoter_sold": 6.0, "promoter_bought": 0}
     assert AZ.settle_own(c, res)["keep"]
     assert AZ.settle_own(c, {**res, "verdict": "change_of_control"})["keep"]            # the floor is only for same-controller stake changes
+
+
+def test_the_exchanges_dated_record_of_a_change(monkeypatch):
+    """Beside the documents' timeline: every quarter the promoter holding
+    moved, Reg 29 disclosures of half a point or more, deals of 1% or more."""
+    c = {"symbol": "EPL", "own": {"shareholding": {"series": [("2025-09-30", 26.4), ("2025-12-31", 26.4), ("2026-06-30", 26.38), ("2026-09-30", 0.0)]}}}
+    sast = [{"symbol": "EPL", "date": "2026-09-03", "acquirer": "Epsilon Bidco Pte Ltd", "promoter": "Y", "mode": "Open Market", "period": "01-SEP-2026",
+             "pct_sold": "26.37", "pct_acquired": "", "pct_after": "0"},
+            {"symbol": "EPL", "date": "2026-02-01", "acquirer": "Small Seller", "promoter": "N", "pct_sold": "0.2", "pct_acquired": "", "pct_after": "4.9"},
+            {"symbol": "OTHER", "date": "2026-09-03", "acquirer": "X", "promoter": "Y", "pct_sold": "9", "pct_acquired": "", "pct_after": "1"}]
+    deals = [{"symbol": "EPL", "date": "2026-09-01", "deal": "block", "client": "EPSILON BIDCO PTE LTD", "side": "SELL", "quantity": "2637", "price": "250.5"},
+             {"symbol": "EPL", "date": "2026-09-01", "deal": "bulk", "client": "TINY FUND", "side": "BUY", "quantity": "50", "price": "250.5"}]
+    monkeypatch.setattr(M.MF, "read_csv", lambda path: sast if path == M.MF.SAST else deals if path == M.MF.DEALS else [])
+    ev = AZ.exchange_events(c, TODAY, 365, {"EPL": 10000.0})
+    assert [(e["date"], e["kind"]) for e in ev] == [("2025-09-30", "NSE shareholding register"), ("2026-09-01", "block deal"),
+                                                    ("2026-09-03", "Reg 29 disclosure"), ("2026-09-30", "NSE shareholding register")]
+    assert ev[1]["moved"] == "2,637 shares, 26.37% of the capital" and ev[2]["holder_after"] == "0%" and "(promoter) sold via open market" in ev[2]["event"]
+    assert ev[3]["promoter_group_holds"] == "0.0%" and "(was 26.38%)" in ev[3]["event"]         # unchanged quarters are not repeated
+    assert AZ.settle_structure({"status": "judge failed: x"}) == {"status": "judge failed: x"}
+    st = AZ.settle_structure({"status": "judged", "structure": "s", "timeline": [{"date": "2026-05", "event": "a"}, {"date": "2026-01-10", "event": "b", "moved": "none"}]})
+    assert [(r["date"], r["event"], r["moved"]) for r in st["timeline"]] == [("2026-01-10", "b", ""), ("2026-05-01", "a", "")]
+
+
+def test_the_report_timeline_keeps_the_steps_that_matter():
+    """RBL Bank's timeline has 37 dated steps in the documents; the report
+    shows the ones that move shares, change a holding, pass control or are a
+    milestone — not the notices, publications and deadlines around them."""
+    tl = [
+        {"date": "2025-10-18", "event": "Investment Agreement executed: ENBD to subscribe 60% at INR 280", "incoming_owner_holds": "Nil (0.00%)", "promoter_group_holds": "0.0% (NSE register)"},
+        {"date": "2025-10-28", "event": "Detailed Public Statement published in Financial Express and Jansatta", "incoming_owner_holds": "Nil (0.00%)"},
+        {"date": "2025-11-03", "event": "Corrigendum to the Public Announcement issued", "incoming_owner_holds": "Nil (0.00%)"},
+        {"date": "2025-11-12", "event": "EGM approved the preferential issue to ENBD", "incoming_owner_holds": "Nil (0.00%)"},
+        {"date": "2026-05-14", "event": "DPIIT Approval received — the last statutory approval", "incoming_owner_holds": "Nil (0.00%)"},
+        {"date": "2026-05-25", "event": "Last date for dispatch of the Letter of Offer", "incoming_owner_holds": "Nil (0.00%)"},
+        {"date": "2026-06-01", "event": "Open offer opens (tendering period commences)", "incoming_owner_holds": "Nil (0.00%)"},
+        {"date": "2026-06-18", "event": "Preferential allotment of 929,134,820 shares to ENBD", "moved": "929,134,820 new shares, 60.00%", "price": "INR 280",
+         "incoming_owner_holds": "60.00% (929,134,820 shares)", "promoter_group_holds": "60.0%", "who_controls": "Emirates NBD Bank"},
+        {"date": "2026-06-29", "event": "Last date for payment of consideration; not applicable", "incoming_owner_holds": "60.00%", "who_controls": "Emirates NBD Bank"},
+        {"date": "2026-09-30", "event": "Quarter-end shareholding: promoter group 59.88% on the enlarged share count", "incoming_owner_holds": "59.88%", "who_controls": "Emirates NBD Bank"},
+    ]
+    kept = [r["date"] for r in AZ.key_steps(tl)]
+    assert kept == ["2025-10-18", "2025-11-12", "2026-05-14", "2026-06-01", "2026-06-18"]     # a restated quarter-end is the exchange row's job
+    assert (AZ._hold("Nil (0.00%)"), AZ._hold("60.00% (929,134,820 shares)"), AZ._hold("not applicable — no promoter"), AZ._hold("")) == ("0%", "60%", "—", "—")
+    c = {"symbol": "RBLBANK", "company": "RBL Bank Ltd.", "ownership": {"what_happened": "x", "structure": {"structure": "s", "legs": [], "timeline": tl}, "exchange_events": []}}
+    short, whole = AZ.structure_block(c), AZ.structure_block(c, full=True)
+    assert sum(ln.startswith("| 20") for ln in short) == 5 and sum(ln.startswith("| 20") for ln in whole) == 10
+    assert any("5 other dated steps" in ln for ln in short) and not any("other dated steps" in ln for ln in whole)
+    # a long deal is cut further: the steps that move something and the firm milestones; intermediate approvals go
+    long = [{"date": f"2026-01-{d:02d}", "event": "Board approved a further step of the process"} for d in range(1, 21)]
+    long += [{"date": "2026-02-01", "event": "Share purchase agreement signed"}, {"date": "2026-03-01", "event": "Tranche transferred", "moved": "5%"}]
+    assert [r["date"] for r in AZ.key_steps(long)] == ["2026-02-01", "2026-03-01"]
+    row = next(ln for ln in short if ln.startswith("| 2026-06-18"))
+    assert "**→ control: Emirates NBD Bank**" in row and "| 60% | — | 60% |" in row
+    assert sum("control:" in ln for ln in short) == 1                                                  # said once, where it passes

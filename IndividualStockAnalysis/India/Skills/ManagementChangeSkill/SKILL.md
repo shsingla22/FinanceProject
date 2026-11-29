@@ -23,7 +23,19 @@ the company, in four sections:
 1. **Companies where the ownership is changing** — a change of control only,
    completed or in progress. A promoter selling a block while keeping
    control, and shares moving inside a promoter family, are read and kept in
-   `_ownership_changes.csv` but not listed.
+   `_ownership_changes.csv` but not listed. Under the list, for each company,
+   **how the change was structured and its timeline**: the legs of the deal
+   (share purchase agreement, preferential issue, warrants, open offer, block
+   deal, scheme, insolvency resolution, reclassification) with from, to,
+   shares, % of capital, price and status; then one dated table of what
+   happened when and what the incoming owner, the outgoing owner and the
+   promoter group held after each step — the documents' steps in plain type,
+   and in italics the exchange's own record of the same change (the
+   quarter-end promoter holding from NSE's register, Reg 29 disclosures,
+   bulk and block deals); then before, after and what is still to come.
+   The report shows the steps that move shares, change a holding, pass
+   control or are a firm milestone; `companies/<SYMBOL>.md` has every dated
+   step.
 2. **The incoming owners** — for each company in section 1, who the new owner
    is, who controls them, their size and own numbers, what else they own,
    their record, why they are buying, what they plan, the board changes, the
@@ -123,6 +135,12 @@ both exchanges, so the NSE record is the complete one.
    years are added, and NSE's Reg 29 feed shows where else it has disclosed
    a stake. Nothing is added from outside the documents; a line the
    documents do not answer says "not stated".
+3c. **How the change was structured.** For the same companies a fourth
+   question sets out the legs and EVERY dated step in the documents, with
+   the holdings after each (`analyze.judge_structure`); `exchange_events`
+   adds the exchange's dated rows mechanically; `key_steps` picks what the
+   report shows. A holding is printed only where the documents or the
+   exchange state it — never estimated.
 4. **Check** — a change is reported only when it is a change, falls in the
    window, and the people named are in the documents. The window is judged
    by the EVENT — the day the new person takes the seat or the old one
@@ -211,6 +229,7 @@ detector did not decide:
 | E6 | Management filings whose PDF gave no text | — (listed) |
 | E7 | A hand-labelled set of filings (`evals/labelled_filings.csv`): recall and precision of the mechanical flag, recall of the final list | — |
 | E8 | Names and quotes of every reported change found in the documents | under 90%, or a judge failure |
+| E9 | Ownership timelines: each read step by step, and its last stated promoter holding agrees with NSE's register | — (listed) |
 
 An exception a person has read is recorded in
 `evals/reviewed_exceptions.csv` (`check,symbol,note`) and shown with its note.

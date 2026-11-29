@@ -67,6 +67,7 @@ LEAD_DAYS = 120             # a change that takes effect in the window is often 
 REPORT_OWNERSHIP = ("change_of_control", "control_change_in_progress")
 REPORT_SEAT_GROUPS = ("CEO/MD",)
 BUYER_PROMPT_VERSION = "buyer-v1"
+STRUCTURE_PROMPT_VERSION = "structure-v1"
 
 
 def own_in_scope(c: dict) -> dict | None:
@@ -436,6 +437,125 @@ def buyer_prompt(c: dict, docs: str, calls: str) -> str:
         f"THE DOCUMENTS (newest first):\n{docs or '(no filing text)'}\n\n"
         + (f"PASSAGES FROM THE COMPANY'S EARNINGS CALLS:\n{calls}\n" if calls else "")
     )
+
+
+LEGS = ("share purchase agreement", "preferential issue", "warrants", "open offer", "block or bulk deal", "off-market transfer",
+        "scheme of arrangement", "insolvency resolution", "reclassification of promoters", "indirect acquisition (the parent changed hands)",
+        "offer for sale", "gift or inheritance", "other")
+
+
+def structure_prompt(c: dict, docs: str, calls: str) -> str:
+    o = c.get("ownership") or {}
+    mv = (c["own"].get("shareholding") or {}).get("series") or []
+    return (
+        f"The ownership of {c['company']} ({c['symbol']}) is changing hands: {o.get('what_happened', '')}\n"
+        f"Set out HOW THE CHANGE OF OWNERSHIP WAS STRUCTURED and its TIMELINE — what happened when, and what each step did "
+        f"to who owns the company — for an investor. Use only the documents below (open-offer documents, agreements, "
+        f"exchange disclosures, board and shareholder outcomes, the calls) and the exchange facts given — never memory. "
+        f"Write \"not stated\" when they do not say; never estimate a holding.\n"
+        f"Answer STRICT JSON only:\n"
+        '{"structure": "<in 2-4 plain sentences: the legs of the deal, in what order, and what each does to the holdings>", '
+        '"legs": [{"leg": "' + '" | "'.join(LEGS) + '", '
+        '"from": "<who sells, transfers or issues the shares>", "to": "<who receives them>", '
+        '"shares": "<number of shares, as stated>", "pct_of_capital": "<% of the capital, as stated>", '
+        '"price": "<per share, as stated>", "value": "<total, as stated>", '
+        '"status": "completed" | "pending" | "lapsed or nil", "waits_on": "<the conditions or approvals this leg waits on; or none>"}], '
+        '"timeline": [{"date": "<YYYY-MM-DD>", "event": "<what happened on this date, <=30 words>", '
+        '"leg": "<which leg above, or: board approval | agreement signed | public announcement | regulatory approval | shareholder approval | classification as promoter | completion | other>", '
+        '"moved": "<shares and % of the capital that changed hands or were issued ON THIS DATE; or none>", '
+        '"price": "<per share; or empty>", '
+        '"incoming_owner_holds": "<% of the capital the incoming owner holds AFTER this event, as stated; or not stated>", '
+        '"outgoing_owner_holds": "<% the outgoing owner holds AFTER this event, as stated; or not stated>", '
+        '"promoter_group_holds": "<% the promoter and promoter group hold in total AFTER this event, as stated; or not stated>", '
+        '"who_controls": "<who controls the company after this event, when the documents say; or empty>", '
+        '"source": "<the filing that gives it: its date and kind>"}], '
+        '"before": "<who held what BEFORE it began: each promoter and the public, with %>", '
+        '"after": "<who holds what now, or will on completion>", '
+        '"still_to_come": "<steps not yet done, with their expected dates and conditions; or none>"}\n'
+        "The timeline is oldest first and has EVERY dated step in the documents: board approvals, the agreement, the public "
+        "announcement, each regulatory and shareholder approval, each allotment, each tranche or block, the open offer's "
+        "opening, closing and result, the classification of the new owner as promoter, the reclassification of the old one, "
+        "and completion. One entry per date and step.\n\n"
+        + ("EXCHANGE FACT — promoter-and-group holding by quarter (NSE shareholding register): "
+           + ", ".join(f"{d}: {v}%" for d, v in mv) + "\n\n" if mv else "")
+        + f"THE DOCUMENTS (newest first):\n{docs or '(no filing text)'}\n\n"
+        + (f"PASSAGES FROM THE COMPANY'S EARNINGS CALLS:\n{calls}\n" if calls else "")
+    )
+
+
+def judge_structure(c: dict, allow_ai: bool = True, runner=None) -> dict:
+    """How the change of ownership was put together, and its dated steps."""
+    docs = docs_text(c["own"]["filings"])
+    calls = calls_block(c["own"]["calls"])
+    if not docs and not calls:
+        return {"status": "no documents"}
+    prompt = structure_prompt(c, docs, calls)
+    return J.ask(f"{c['symbol']}::structure", J.stamp_of(prompt, STRUCTURE_PROMPT_VERSION), prompt, allow_ai, runner,
+                 require=("structure", "timeline"))
+
+
+def settle_structure(res: dict) -> dict:
+    """The structure, cleaned: legs, and the timeline's dated steps oldest first."""
+    if not J.ok(res):
+        return {"status": res.get("status", "not assessed") if isinstance(res, dict) else "not assessed"}
+    out = {"status": res["status"], "structure": _clean(res.get("structure")), "before": _clean(res.get("before")),
+           "after": _clean(res.get("after")), "still_to_come": _clean(res.get("still_to_come")), "legs": [], "timeline": []}
+    for leg in res.get("legs") or []:
+        if isinstance(leg, dict) and _clean(leg.get("leg")):
+            out["legs"].append({k: _clean(leg.get(k)) for k in ("leg", "from", "to", "shares", "pct_of_capital", "price", "value", "status", "waits_on")})
+    for ev in res.get("timeline") or []:
+        if not isinstance(ev, dict) or not _date(ev.get("date")) or not _clean(ev.get("event")):
+            continue
+        row = {k: _clean(ev.get(k)) for k in ("event", "leg", "moved", "price", "incoming_owner_holds", "outgoing_owner_holds",
+                                               "promoter_group_holds", "who_controls", "source")}
+        row["date"] = _date(ev["date"]).isoformat()
+        if row["moved"].lower() in ("none", "nil"):
+            row["moved"] = ""
+        out["timeline"].append(row)
+    out["timeline"].sort(key=lambda r: r["date"])
+    return out
+
+
+def exchange_events(c: dict, today: dt.date, days: int, shares: dict[str, float] | None = None) -> list[dict]:
+    """The exchange's own dated record of the same change, to sit beside the
+    documents' timeline: each quarter the promoter-and-group holding moved
+    (shareholding register), each Regulation 29 disclosure of half a point
+    or more, and each bulk / block deal of one percent or more."""
+    sym = c["symbol"]
+    start = (today - dt.timedelta(days=days + LEAD_DAYS)).isoformat()
+    out = []
+    ser = (c["own"].get("shareholding") or {}).get("series") or []
+    for k, (d, v) in enumerate(ser):
+        prev = ser[k - 1][1] if k else None
+        if k == 0 or abs(v - prev) >= 0.05:
+            out.append({"date": d, "kind": "NSE shareholding register",
+                        "event": "Promoter-and-group holding at the quarter end" + (f" (was {prev}%)" if k else " — the starting point"),
+                        "promoter_group_holds": f"{v}%"})
+    for r in M.MF.read_csv(M.MF.SAST):
+        if r.get("symbol") != sym or not (start <= (r.get("date") or "") <= today.isoformat()):
+            continue
+        sold, got = M._f(r.get("pct_sold")) or 0.0, M._f(r.get("pct_acquired")) or 0.0
+        if max(sold, got) < 0.5:
+            continue
+        prom = (r.get("promoter") or "").upper().startswith("Y")
+        out.append({"date": r["date"], "kind": "Reg 29 disclosure",
+                    "event": f"{r['acquirer']} ({'promoter' if prom else 'not a promoter'}) "
+                             f"{'acquired' if got >= sold else 'sold'} via {(r.get('mode') or 'mode not stated').lower()}"
+                             + (f", trades of {r['period']}" if r.get("period") else ""),
+                    "moved": f"{max(sold, got)}% of the capital", "holder_after": f"{r.get('pct_after') or '?'}%"})
+    n = (shares or {}).get(sym)
+    if n:
+        for r in M.MF.read_csv(M.MF.DEALS):
+            if r.get("symbol") != sym or not (start <= (r.get("date") or "") <= today.isoformat()):
+                continue
+            q = M._f(r.get("quantity")) or 0.0
+            pct = round(100 * q / n, 2)
+            if pct < 1:
+                continue
+            out.append({"date": r["date"], "kind": f"{r.get('deal', 'bulk')} deal",
+                        "event": f"{(r.get('client') or '').title()} {'sold' if (r.get('side') or '').upper().startswith('S') else 'bought'}",
+                        "moved": f"{int(q):,} shares, {pct}% of the capital", "price": r.get("price", "")})
+    return sorted(out, key=lambda r: (r["date"], r["kind"]))
 
 
 def judge_buyer(c: dict, allow_ai: bool = True, runner=None) -> dict:
@@ -861,7 +981,8 @@ def other_disclosures(owner: str, own_symbol: str, n: int = 8) -> list[dict]:
     return sorted(best.values(), key=lambda x: x["symbol"])[:n]
 
 
-def enrich(c: dict, today: dt.date, members: dict[str, str], actions: dict, ai: bool = True, runner=None) -> None:
+def enrich(c: dict, today: dt.date, members: dict[str, str], actions: dict, ai: bool = True, runner=None,
+           days: int = M.WINDOW_DAYS, shares: dict[str, float] | None = None) -> None:
     """Everything a reader needs for a company with a change."""
     sym = c["symbol"]
     seat = [ch for ch in c.get("seat_changes", []) if not ch.get("dropped")]
@@ -887,6 +1008,8 @@ def enrich(c: dict, today: dt.date, members: dict[str, str], actions: dict, ai: 
         scoped["buyer"] = settle_buyer(c, judge_buyer(c, ai, runner))
         name = scoped["buyer"].get("incoming_owner") or (scoped.get("incoming_owner") or {}).get("name", "")
         scoped["buyer_elsewhere"] = other_disclosures(name, sym) if name else []
+        scoped["structure"] = settle_structure(judge_structure(c, ai, runner))            # how it was put together, step by step
+        scoped["exchange_events"] = exchange_events(c, today, days, shares)
 
 
 # ------------------------------------------------------------- rendering
@@ -977,7 +1100,9 @@ def render_company(c: dict, verbatim: bool = True) -> list[str]:
             A += [f"- Why the seller is selling, in their words: “{o['why']}”"]
         if own.get("board_or_management_change_with_it"):
             A += [f"- Management changing with it: {own['board_or_management_change_with_it']}"]
-        if own.get("dates"):
+        if own.get("structure") or own.get("exchange_events"):
+            A += ["", "**How it was structured, and the timeline:**", ""] + structure_block(c, full=True)[2:]
+        elif own.get("dates"):
             A += ["- Dates: " + "; ".join(f"{d.get('event', 'event')} {d['date']}" for d in sorted(own["dates"], key=lambda d: d["date"]))]
         if own.get("quote"):
             A += [f"- In the documents: “{own['quote']}”"]
@@ -1228,6 +1353,118 @@ def led_before(rec: dict) -> str:
     return "not known — the filings give no profile"
 
 
+def _pct_of(s: str) -> float | None:
+    m = re.search(r"(\d{1,3}(?:\.\d+)?)\s*%", str(s or ""))
+    return float(m.group(1)) if m else None
+
+
+# procedure, not substance: notices, publications, deadlines, applications, restated quarter-ends
+STEP_NOISE_RX = re.compile(
+    r"newspaper|published|publication|corrigendum|draft letter of offer|last date|identified date|advertisement|relevant date|"
+    r"dispatch|daily|quarter-end shareholding|results? (?:were )?filed|schedule of activities|notice (?:was )?(?:filed|issued|dated)|"
+    r"egm notice|postal ballot notice|applied to|application (?:was )?(?:made|filed)|cut-off date|record date for", re.I)
+STEP_KEY_RX = re.compile(
+    r"agreement|signed|executed|public announcement|approv|sanction|allot|transferr|acquir|sold\b|\bsale\b|purchas|"
+    r"open offer (?:opens|opened|closes|closed)|offer (?:opens|closes)|tendering period|\bresult\b|complet|control|classif|"
+    r"effective|terminat|nominee|withdr|\border\b|nclt|observation letter|no objection|block deal|bulk deal|tranche|converted|warrants", re.I)
+
+
+def _hold(s: str) -> str:
+    """A holding as a bare percentage ('Nil (0.00%)' → '0%', '60.00% (929,134,820 shares)' → '60%'); '—' when none is stated."""
+    s = str(s or "")
+    v = _pct_of(s)
+    if v is None:
+        return "0%" if re.match(r"\s*nil\b", s, re.I) else "—"
+    return f"{v:g}%"
+
+
+STEP_STRONG_RX = re.compile(r"agreement (?:was )?(?:executed|signed|entered)|\bsigned\b|\bexecuted\b|public announcement of|open offer (?:opens|opened|closes|closed)|"
+                            r"offer (?:opens|closes)|complet|classif|became (?:the |its )?promoter|acquired control|effective|\bnclt\b|sanction|"
+                            r"last of the|all (?:required )?(?:statutory )?approvals", re.I)
+MAX_STEPS = 14
+
+
+def _who(s: str) -> str:
+    """Who controls, for comparison: the name without what follows a comma or 'as promoter'."""
+    return re.split(r"[,;(]| as ", (s or "").lower())[0].strip()[:40]
+
+
+def key_steps(timeline: list[dict], limit: int = MAX_STEPS) -> list[dict]:
+    """The steps of a timeline that matter to who owns the company: shares
+    moving, a holding changing, control passing, and the agreement,
+    approval and open-offer milestones — without the notices, publications
+    and deadlines around them. A long deal is cut further, to the steps
+    that move something and the firm milestones."""
+    out, last = [], None
+    for r in timeline:
+        holds = (_hold(r.get("incoming_owner_holds")), _hold(r.get("outgoing_owner_holds")), _hold(r.get("promoter_group_holds")), _who(r.get("who_controls")))
+        changed = last is not None and (any(a != b and a != "—" for a, b in zip(holds[:3], last[:3])) or bool(holds[3] and holds[3] != last[3]))
+        noise = bool(STEP_NOISE_RX.search(r["event"]))
+        moved = bool(r.get("moved")) and not re.match(r"\s*none\b", r["moved"], re.I)
+        why = "moved" if moved else "changed" if (changed and not noise) else "key" if (STEP_KEY_RX.search(r["event"]) and not noise) else ""
+        if why:
+            out.append((why, r))
+        if any(h != "—" for h in holds[:3]) or holds[3]:
+            last = tuple(h if h != "—" else (last[k] if last else "—") for k, h in enumerate(holds[:3])) + (holds[3] or (last[3] if last else ""),)
+    if len(out) > limit:
+        out = [(w, r) for w, r in out if w != "key" or STEP_STRONG_RX.search(r["event"])]
+    return [r for _, r in out]
+
+
+def structure_block(c: dict, full: bool = False) -> list[str]:
+    """How one change of ownership was put together: the legs, then ONE
+    timeline — the documents' dated steps and, in italics, the exchange's
+    own record of the same change (register, Reg 29, deals) — with what
+    each step did to the holdings."""
+    o = c["ownership"]
+    st = o.get("structure") or {}
+    cap = (lambda s, n: s) if full else _short
+    A = [f"#### {c['symbol']} — {c['company']}", ""]
+    if st.get("structure"):
+        A += [f"**How it was structured:** {cap(st['structure'], 700)}", ""]
+    else:
+        A += [f"**How it was structured:** {o.get('what_happened', '')} *(the step-by-step reading was not run; the dates below are from the ownership reading and the exchange.)*", ""]
+    if st.get("legs"):
+        A += ["| Leg | From | To | Shares | % of capital | Price | Value | Status |", "|---|---|---|---|---|---|---|---|"]
+        for g in st["legs"]:
+            status = g["status"] + (f" — waits on {cap(g['waits_on'], 90)}" if g.get("waits_on") and g["waits_on"].lower() != "none" and "pending" in g["status"] else "")
+            A.append(f"| {g['leg']} | {cap(g['from'] or '—', 60)} | {cap(g['to'] or '—', 60)} | {cap(g['shares'] or '—', 40)} | {cap(g['pct_of_capital'] or '—', 34)} | "
+                     f"{cap(g['price'] or '—', 40)} | {cap(g['value'] or '—', 44)} | {cap(status or '—', 120)} |")
+        A += [""]
+    steps = st.get("timeline") or []
+    rows = [{**r, "src": "doc"} for r in (steps if full else key_steps(steps))]
+    if not rows:                                         # no step-by-step reading: the dates the ownership reading gave
+        rows = [{"date": d["date"], "event": d.get("event", "event"), "src": "doc"} for d in o.get("dates") or []]
+    rows += [{**r, "src": "exchange"} for r in o.get("exchange_events") or []]
+    rows.sort(key=lambda r: (r["date"], r["src"] != "doc"))
+    if rows:
+        A += ["| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |",
+              "|---|---|---|---|---|---|---|---|"]
+        ctrl = ""
+        for r in rows:
+            if r["src"] == "doc":
+                who = r.get("who_controls") or ""
+                ev = cap(r["event"], 190) + (f" **→ control: {cap(who, 80)}**" if who and (full or _who(who) != ctrl) else "")
+                ctrl = _who(who) or ctrl
+                hold = (lambda k: r.get(k) or "—") if full else (lambda k: _hold(r.get(k)))
+                A.append(f"| {r['date']} | {ev} | {cap(r.get('moved') or '—', 64)} | {cap(r.get('price') or '—', 30)} | "
+                         f"{hold('incoming_owner_holds')} | {hold('outgoing_owner_holds')} | {hold('promoter_group_holds')} | "
+                         f"{cap(r.get('source') or 'filings', 44)} |")
+            else:
+                A.append(f"| {r['date']} | *{cap(r['event'], 170)}* | {r.get('moved') or '—'} | {_rupee(r['price']) if r.get('price') else '—'} | "
+                         f"{'—' if 'holder_after' not in r else '*discloser holds ' + r['holder_after'] + '*'} | — | "
+                         f"{('**' + r['promoter_group_holds'] + '**') if r.get('promoter_group_holds') else '—'} | *{r['kind']}* |")
+        if not full and len(steps) > len([r for r in rows if r["src"] == "doc"]):
+            A += ["", f"*{len(steps) - len([r for r in rows if r['src'] == 'doc'])} other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; "
+                      f"the complete timeline is in [{c['symbol']}]({_link(c['symbol'])}).*"]
+        A += [""]
+    if st.get("before") or st.get("after"):
+        A += [f"**Before:** {cap(st.get('before') or 'not stated', 330)}", "", f"**After:** {cap(st.get('after') or 'not stated', 330)}", ""]
+    if st.get("still_to_come") and st["still_to_come"].lower() != "none":
+        A += [f"**Still to come:** {cap(st['still_to_come'], 330)}", ""]
+    return A
+
+
 def ownership_list(own: list[dict]) -> list[str]:
     A = ["| Company | What is happening | Outgoing owner | Incoming owner | Promoter holding (NSE register) | How | Status | First shown | Source |",
          "|---|---|---|---|---|---|---|---|---|"]
@@ -1385,6 +1622,13 @@ def render_report(record: dict) -> str:
 
     A += ["## 1. Companies where the ownership is changing", ""]
     A += ownership_list(own) + [""]
+    A += ["### How each change was structured — the timelines", "",
+          "For each company above: the legs of the deal, then one timeline of what happened when and what it did to the holdings. Rows in "
+          "plain type are the documents' own dated steps; rows in *italics* are the exchange's record of the same change — the quarter-end "
+          "promoter holding from NSE's shareholding register (in bold), Regulation 29 disclosures, and bulk or block deals. A holding is "
+          "shown only where the documents or the exchange state it.", ""]
+    for c in own:
+        A += structure_block(c)
 
     A += ["## 2. The incoming owners", "",
           "For each company above: who the new owner is, who stands behind them, their size and record, why they are buying and what they "
@@ -1593,10 +1837,11 @@ def cmd_run(args, runner=None) -> dict:
     actions = corporate_actions(today, days)
     cos = list(cands.values())
     with cf.ThreadPoolExecutor(max_workers=max(1, args.workers)) as ex:      # the incoming owners, read in parallel (cached for enrich)
-        list(ex.map(lambda c: judge_buyer(c, ai, runner), [c for c in cos if own_in_scope(c)]))
+        list(ex.map(lambda c: (judge_buyer(c, ai, runner), judge_structure(c, ai, runner)), [c for c in cos if own_in_scope(c)]))
+    shares = M.shares_outstanding(today)
     for c in cos:
         if (c.get("ownership") or {}).get("keep") or any(not ch.get("dropped") for ch in c.get("seat_changes", [])):
-            enrich(c, today, members, actions, ai, runner)
+            enrich(c, today, members, actions, ai, runner, days, shares)
     n_read = sum(1 for r in M.load_filings(today, days + LEAD_DAYS) if not only or r["symbol"] in only)
     meta = {"run_date": today.isoformat(), "window_from": start, "window_to": end, "universe": len(cands),
             "filings_read": n_read, "judged_seat": len(seat_c), "judged_own": len(own_c),

@@ -238,6 +238,22 @@ def evaluate(record: dict) -> dict:
                                           if str((c.get("seat_judge") or {}).get("status", "")).startswith("judge failed")
                                           or str((c.get("own_judge") or {}).get("status", "")).startswith("judge failed")
                                           or str(((c.get("ownership") or {}).get("buyer") or {}).get("status", "")).startswith("judge failed"))}
+    # ---- E9 the ownership timelines against the exchange's register
+    tl = []
+    for s, o in own_kept:
+        st = o.get("structure") or {}
+        steps = st.get("timeline") or []
+        mv = cos[s]["own"].get("shareholding") or {}
+        said = next((AZ._pct_of(r.get("promoter_group_holds")) for r in reversed(steps)
+                     if AZ._pct_of(r.get("promoter_group_holds")) is not None and r["date"] <= (mv.get("latest") or ["9999"])[0]), None)
+        reg = mv["latest"][1] if mv.get("latest") else None
+        gap = round(abs(said - reg), 2) if said is not None and reg is not None else None
+        tl.append({"symbol": s, "read": st.get("status") in ("judged", "cached"), "legs": len(st.get("legs") or []), "steps": len(steps),
+                   "shown": len(AZ.key_steps(steps)), "exchange_rows": len(o.get("exchange_events") or []),
+                   "documents_say": said, "register_says": reg, "gap": gap, "reviewed": rev.get(("E9", s), "")})
+    out["E9"] = {"timelines": len(tl), "read": sum(1 for x in tl if x["read"]), "with_steps": sum(1 for x in tl if x["steps"] >= 3),
+                 "agree_with_register": sum(1 for x in tl if x["gap"] is not None and x["gap"] <= 2),
+                 "differ": [x for x in tl if x["gap"] is not None and x["gap"] > 2], "rows": tl}
     out["hard_failures"] = ([f"E2: {len(no_verdict)} major promoter moves without a verdict"] if no_verdict else []) \
         + ([f"E8: only {out['E8']['verified_pct']}% of reported changes verified"] if out["E8"]["verified_pct"] < 90 else []) \
         + ([f"E8: {len(out['E8']['judge_failures'])} judge failures"] if out["E8"]["judge_failures"] else []) \
@@ -270,6 +286,11 @@ def render(ev: dict) -> str:
           f"{e['E8']['ownership_verified']} of {e['E8']['ownership']} ownership changes ({e['E8']['verified_pct']}%); "
           f"{e['E8'].get('buyers_profiled', 0)} incoming owners profiled, {e['E8'].get('buyers_quote_verified', 0)} with the quote matched; "
           f"{len(e['E8']['judge_failures'])} judge failures |", ""]
+    if e.get("E9"):
+        n = e["E9"]
+        A.insert(len(A) - 1, f"| E9 Ownership timelines vs NSE's register | {n['read']} of {n['timelines']} read step by step; {n['with_steps']} with three or more dated steps; "
+                             f"the last promoter holding the documents state agrees with the register (within two points) at {n['agree_with_register']}, "
+                             f"differs at {len(n['differ'])} |")
     A += ["**Hard failures:** " + ("; ".join(e["hard_failures"]) if e["hard_failures"] else "none."), ""]
 
     A += ["## E1 — coverage by category", "", "| Category | Read | No text | Failed | Skipped (size) | Other |", "|---|---:|---:|---:|---:|---:|"]
@@ -314,6 +335,16 @@ def render(ev: dict) -> str:
             A.append(f"| **{u['symbol']}** | {u['seat']} | {ck.get('names_in_documents', ck.get('names_in_record'))} | {ck.get('quote_in_documents')} | {AZ._short(u['quote'], 140)} |")
     else:
         A += ["None."]
+    if e.get("E9"):
+        A += ["", "## E9 — the ownership timelines", "",
+              "The reading is shown the register's quarter-end figures, so agreement here confirms that each timeline arrives at the exchange's "
+              "end point; it is not an independent proof of every step. The steps themselves carry their source filing.", "",
+              "| Company | Legs | Dated steps read | Shown in the report | Exchange rows | Last promoter holding in the documents | NSE register (latest) | Gap | Reviewed |",
+              "|---|---:|---:|---:|---:|---:|---:|---:|---|"]
+        for x in e["E9"]["rows"]:
+            f = lambda v: "—" if v is None else f"{v:g}%"                 # noqa: E731
+            A.append(f"| **{x['symbol']}** | {x['legs']} | {x['steps']} | {x['shown']} | {x['exchange_rows']} | {f(x['documents_say'])} | {f(x['register_says'])} | "
+                     f"{'—' if x['gap'] is None else x['gap']} | {x['reviewed'] or '—'} |")
     if e["E7"].get("wrong"):
         A += ["", "## E7 — labelled changes missed", "", "| Filing | Company | Kind | Note |", "|---|---|---|---|"]
         A += [f"| {w['ann_id']} | {w['symbol']} | {w['kind']} | {w['note']} |" for w in e["E7"]["wrong"]]

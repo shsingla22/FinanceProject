@@ -16,7 +16,36 @@
 - mode: insolvency resolution · deal value Rs. 2,993,59,08,147.6 · control changes
 - Why the seller is selling, in their words: “This Agreement is executed pursuant to the approval of the resolution plan submitted by Adani Enterprises Limited as approved by Hon'ble National Company Law Tribunal (NCLT) Allahabad Bench”
 - Management changing with it: On 22-05-2026 the Board appointed three Adani-linked additional directors — Mr. Sayan Jayendra Patel (Chief Commercial Officer of Adani Power, designated Whole-time Director), Mr. Jayadeb Nanda (former COO, Adani Power) and Mr. Naresh Telgu — and accepted resignations of executive directors Shri Sunil Kumar Sharma (Vice Chairman & WTD), Shri Suren Jain (MD & CEO) and Shri Praveen Kumar Singh (WTD), plus independent directors Shri Dinesh Kumar Likhi and Prof. Suresh Chandra Saxena.
-- Dates: approval 2026-03-17; approval 2026-05-08; agreement 2026-05-20; completion 2026-05-21; other 2026-05-22; other 2026-05-25
+
+**How it was structured, and the timeline:**
+
+**How it was structured:** This was not a market purchase but the knock-on effect of the promoter's own insolvency: Jaiprakash Associates Ltd (JAL), which held 24% of JPPOWER, went through CIRP, and the NCLT Allahabad Bench approved Adani Enterprises Ltd's resolution plan on 17 March 2026 (rectified 8 May 2026). The plan required JAL's entire 24% stake in JPPOWER to pass to Adani Power Ltd (APL), and JAL and APL signed a Share Sale and Purchase Agreement to that effect on 20 May 2026 for Rs 2,993,59,08,147.6; JPPOWER itself was not a party. On implementation of the resolution plan on 21 May 2026 the 24% and the voting rights attached to it moved from JAL to APL, and on 22 May 2026 the board took in three Adani nominees while the three Jaypee executive directors and two independent directors resigned. The documents state no preferential issue, no open offer and no reclassification of promoters, and they give no share count or per-share price — only the 24% figure and the lump-sum consideration.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---|---|---|---|---|
+| insolvency resolution | Jaiprakash Associates Limited (JPPOWER's promoter company, under CIRP) | Adani Enterprises Limited, the Successful Resolution Applicant | — | not stated (the plan covers JAL, and requires JAL's 24% in JPPOWER to be transferred) | — | — | completed |
+| share purchase agreement | Jaiprakash Associates Limited (Promoter Company; seller) | Adani Power Limited (buyer; stated as not related to the Company) | — | 24% of the Company | — | Rs. 2,993,59,08,147.6 | completed |
+
+| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **24.0%** | *NSE shareholding register* |
+| 2026-03-17 | NCLT Allahabad Bench approved, under Section 31 IBC, the resolution plan of Adani Enterprises Ltd for promoter company JAL; JPPOWER disclosed it the same day. | — | — | — | — | not stated in the documents (NSE register shows 24.0% at 2026-03-31) | JPPOWER disclosure dated 17 March 2026, referred to in the filings of 22 and 23 May 2026 |
+| 2026-05-08 | NCLT rectification order issued, read with the 17 March 2026 approval order, completing the approved Resolution Plan. | — | — | — | — | — | Filing 2026-05-23, General Updates (Regulation 30A disclosure, Annexure-I) |
+| 2026-05-20 | JAL and Adani Power Ltd signed the Share Sale and Purchase Agreement for JAL's 24% in JPPOWER for Rs. 2,993,59,08,147.6; JPPOWER not a party. | none on this date (agreement signed only) | — | — | 24% (as the holding to be transferred) | — | Filing 2026-05-23, General Updates (Regulation 30A / Clause 5A disclosure, Annexure-I) |
+| 2026-05-20 | *ICICI Bank Limited (not a promoter) sold via open market, trades of 15-MAY-2026 to 15-MAY-2026* | 3.55% of the capital | — | *discloser holds 6.42%* | — | — | *Reg 29 disclosure* |
+| 2026-05-21 | Resolution Plan of JAL implemented; JAL's 24% and the voting rights attached to it stand transferred to Adani Power Ltd. **→ control: Adani Power Limited holds the 24% voting rights earlier held by JAL; the documents say the impact on management/control is that transfer** | 24% of the capital; number of shares not stated | — | 24% (the 24% voting right earlier held by JAL stands transferred to APL) | — | not stated in the documents (NSE register shows 24.0% at 2026-06-30) | Filing 2026-05-22, Change in Management; Filing 2026-05-23, Regulation 30A disclosure |
+| 2026-05-22 | Board appointed Adani nominees Sayan J. Patel (Whole-time Director), Jayadeb Nanda and Naresh Telgu as Additional Directors; accepted resignations of executive directors S.K. Sharma, Suren Jain, P.K. Singh and independent directors D.K. Likhi, S.C. Saxena. **→ control: not stated beyond the transfer of JAL's 24% voting rights to APL** | — | — | — | — | — | Filing 2026-05-22, Change in Management (Regulation 30 intimation, board meeting 5.30–6.15 P.M.) |
+| 2026-05-23 | JPPOWER disclosed the definitive agreements entered into by JAL under Regulation 30A read with Clause 5A, enclosing JAL's own intimation. | — | — | — | — | — | Filing 2026-05-23, General Updates (Regulation 30A disclosure) |
+| 2026-05-25 | *Jaiprakash Associates LTd (not a promoter) sold via others, trades of 21-MAY-2026 to 21-MAY-2026* | 24.0% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
+| 2026-05-26 | *lDBl Trusteeship Services Limited (not a promoter) acquired via others, trades of 21-MAY-2026 to 21-MAY-2026* | 19.01% of the capital | — | *discloser holds 19.01%* | — | — | *Reg 29 disclosure* |
+| 2026-07-08 | *ICICI Bank Ltd (not a promoter) sold via open market, trades of 03-JUL-2026 to 03-JUL-2026* | 2.01% of the capital | — | *discloser holds 4.4%* | — | — | *Reg 29 disclosure* |
+
+**Before:** Jaiprakash Associates Limited (Promoter Company) held 24% of JPPOWER and the voting rights on it; the NSE register shows promoter and promoter group together at 24.0% as at 2025-09-30, 2025-12-31 and 2026-03-31. The documents do not state any other promoter's holding and do not state the public holding.
+
+**After:** Adani Power Limited holds the 24% formerly held by JAL, together with its voting rights, following implementation on 21 May 2026; JAL's residual holding in JPPOWER is not stated (the documents say its entire 24% was transferred). Promoter and promoter group total stands at 24.0% in the NSE register at 2026-06-30 and 2026-09-30. Three Adani nominees sit on the board and the Jaypee executive directors have gone; the public holding is not stated.
+
+**Still to come:** Shareholder approval of the appointments of Sayan Jayendra Patel (as Whole-time Director for 3 years), Jayadeb Nanda and Naresh Telgu, all effective 22 May 2026 subject to that approval — no meeting date is stated. The documents do not state any open offer, any classification of Adani Power Limited as promoter, or any reclassification of JAL out of the promoter category, and give no share count or per-share price for the 24%.
+
 - In the documents: “24% voting right earlier held by JAL shall stand transferred to APL.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 24.0% (2025-09-30) → 24.0% (2025-12-31) → 24.0% (2026-03-31) → 24.0% (2026-06-30) → 24.0% (2026-09-30)

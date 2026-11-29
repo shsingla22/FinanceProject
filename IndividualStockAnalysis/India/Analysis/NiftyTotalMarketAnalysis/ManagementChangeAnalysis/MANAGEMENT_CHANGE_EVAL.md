@@ -12,6 +12,7 @@
 | E6 Management filings whose PDF gave no text | 27 at 26 companies; 1 name a seat in the headline (covered by E5) |
 | E7 Hand-labelled filings (48) | mechanical flag: recall 100.0%, precision 45.8% (tp 11, fp 13, fn 0, tn 24); final list: 4 of 4 labelled changes found |
 | E8 Names and quotes found in the documents | 170 of 173 MD / CEO changes, 15 of 16 ownership changes (97.9%); 16 incoming owners profiled, 15 with the quote matched; 0 judge failures |
+| E9 Ownership timelines vs NSE's register | 16 of 16 read step by step; 16 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 13, differs at 0 |
 
 **Hard failures:** none.
 
@@ -193,3 +194,26 @@ None.
 | **SUMICHEM** | MD | True | True | At the Meeting of the Board of Directors of the Company held today i.e. on 26th May, 2026, the Board has decided to promote Dr. Suresh Rama… |
 | **VEDL** | CEO | True | True | The Board of Directors, on recommendation of Nomination and Remuneration Committee of the Company, on July 30, 2026, have considered and ap… |
 | **JPPOWER** | ownership | True | False | 24% voting right earlier held by JAL shall stand transferred to APL. |
+
+## E9 — the ownership timelines
+
+The reading is shown the register's quarter-end figures, so agreement here confirms that each timeline arrives at the exchange's end point; it is not an independent proof of every step. The steps themselves carry their source filing.
+
+| Company | Legs | Dated steps read | Shown in the report | Exchange rows | Last promoter holding in the documents | NSE register (latest) | Gap | Reviewed |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| **AADHARHFC** | 5 | 30 | 10 | 8 | 65.07% | 64.51% | 0.56 | — |
+| **APLAPOLLO** | 7 | 9 | 8 | 3 | — | 28.18% | — | — |
+| **ASTERDM** | 2 | 11 | 5 | 15 | 53.79% | 53.79% | 0.0 | — |
+| **AWL** | 5 | 13 | 13 | 5 | — | 56.94% | — | — |
+| **CASTROLIND** | 4 | 24 | 10 | 5 | 51% | 51% | 0.0 | — |
+| **EPL** | 3 | 11 | 8 | 9 | 0% | 0% | 0.0 | — |
+| **IIFLCAPS** | 4 | 28 | 9 | 7 | 25.8% | 25.8% | 0.0 | — |
+| **INDIASHLTR** | 2 | 15 | 10 | 5 | 45.91% | 45.91% | 0.0 | — |
+| **JPPOWER** | 2 | 6 | 6 | 5 | 24% | 24% | 0.0 | — |
+| **JSWDULUX** | 5 | 23 | 10 | 3 | 61.2% | 61.2% | 0.0 | — |
+| **MANAPPURAM** | 4 | 19 | 9 | 4 | 41.66% | 41.66% | 0.0 | — |
+| **RBA** | 5 | 33 | 18 | 9 | 41.73% | 41.73% | 0.0 | — |
+| **RBLBANK** | 3 | 37 | 12 | 4 | 59.88% | 59.88% | 0.0 | — |
+| **SAMMAANCAP** | 4 | 37 | 13 | 5 | 33.32% | 33.32% | 0.0 | — |
+| **SCI** | 2 | 9 | 6 | 1 | — | 63.75% | — | — |
+| **VIPIND** | 6 | 14 | 8 | 11 | 42.35% | 42.35% | 0.0 | — |
