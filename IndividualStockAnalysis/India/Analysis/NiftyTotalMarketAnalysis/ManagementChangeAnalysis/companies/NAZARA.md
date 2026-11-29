@@ -2,32 +2,15 @@
 
 ## NAZARA — Nazara Technologies Ltd.
 
-**Large stake change, same controller · CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** Promoter entities reshuffled and trimmed their holding: Mitter Infotech LLP sold 5.19% in the open market while fellow promoter Axana Estates LLP bought 3.99%. Promoter-group holding slipped from 35.46% to 32.0%, the rest from preferential issues. No new promoter; founder Nitish Mittersain's group still controls, though he moved to a non-executive role.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | Mitter Infotech LLP (promoter) | founder family | 6.08% | 0.89% |
-| Incoming | Axana Estates LLP (promoter) | founder family member | — | 9.38% |
-
-- mode: block or bulk deal · control does not change
-- Management changing with it: Separate from the share moves, the Board on 2026-08-03 appointed Mr. Raymond Albaladejo Stauffer as CEO (KMP) from 2026-09-01, with Mr. Nitish Mittersain resigning as CEO while continuing as Managing Director; Mr. Con Anthony Conlon joined as Independent Director and Mr. Arun Vijaykumar Gupta resigned. On 2026-10-12 the Board re-designated Mr. Nitish Mittersain from Managing Director to 'Founder and Non-Executive Director' as part of the Company's leadership transition, re-designated Mr. Mithun Padam Sacheti from Non-Executive Director to Whole-time/Executive Director, noted Mr. Rohit Sharma's resignation as Whole-time Director effective 2027-01-11, accepted CFO Mr. Rakesh Shah's resignation and appointed Mr. Arun Agrawal as CFO from 2026-10-16.
-- Dates: block deal 2026-05-20; other 2026-08-03; other 2026-10-12
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 35.46% (2025-09-30) → 35.46% (2025-12-31) → 35.46% (2026-03-31) → 34.25% (2026-06-30) → 34.06% (2026-07-30) → 33.98% (2026-08-03) → 33.98% (2026-09-30) → 32.0% (2026-10-12)
-**Reg 29 disclosures in the window:** promoters sold 5.19% and bought 3.99%.
-
-*Filings read for the ownership:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026183312_BMOutcomeFinal.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/NAZARA_12102026183945_BMOutcomeFinal.pdf) · [2026-10-12 Allotment of Securities](https://nsearchives.nseindia.com/corporate/NAZARA_12102026184557_BMOutcomeFinal.pdf) · +5 more
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chairman & Managing Director** | Vikash Mittersain (moved to another role in the company or group; last day 2026-05-31) | Nitish Mittersain (internal; from 2026-06-01) | effective | 2026-05-12 |
 | **Chief Executive Officer (CEO) and Key Managerial Personnel (KMP)** | Nitish Mittersain (resignation; last day 2026-09-15) | Raymond Albaladejo Stauffer (group company; from 2026-09-16) | effective | 2026-08-03 |
 | **Managing Director** | Nitish Mittersain (moved to another role in the company or group; last day 2026-10-12) | — not named | seat vacant — no successor named | 2026-10-12 |
-| **Chief Financial Officer ('CFO') and Key Managerial Personnel ('KMP')** | Rakesh Shah (resignation; last day 2026-10-15) | Arun Agarwal (external; from 2026-10-16) | effective | 2026-10-12 |
 
 - **Why Vikash Mittersain is leaving, in the filing's words:** “This transition reflects the Company's continued evolution as an institutionalized global gaming platform.” Stays on as: 'Founding Chairman' in the category of Non-Executive Non-Independent Director.
 - In the documents: “Based on the recommendation of the Nomination, Remuneration and Compensation Committee, Audit Committee and subject to the approval of the Members of the Company, the re-designation of Mr. Vikash Mittersain (DIN: 00156740), Chairman & Managing Director as 'Founding Chairman' in the category of Non-Executive Non-Independent Director of the Company with effect from June 01, 2026.” — [2026-05-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12052026193139_BMOutcomeFinal2.pdf) · [2026-05-12 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194507_Investor_presentation.pdf) · [2026-05-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194850_BMOutcomeFinal2.pdf) · +1 more
@@ -35,8 +18,6 @@
 - In the documents: “Accordingly, the Board of Directors of the Company, by way of a resolution passed through circulation today, i.e., September 16, 2026, has determined and recorded September 16, 2026 as the effective date of appointment of Mr. Raymond Albaladejo Stauffer as the CEO and KMP of the Company.” — [2026-08-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_03082026215838_OutcomeofBoardMeeting.pdf) · [2026-08-03 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_03082026221421_PRIntimation.pdf) · [2026-08-03 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_03082026221836_Investorpresentation.pdf) · +1 more
 - **Why Nitish Mittersain is leaving, in the filing's words:** “As part of the Company's leadership transition, Mr. Nitish Mittersain will transition from his executive responsibilities as Managing Director to Founder and Non-Executive Director, enabling the professional leadership team to lead the Company's next phase” Stays on as: Founder and Non-Executive Director (Non-Executive Non-Independent Director); ceases to be Key Managerial Personnel with effect from October 13, 2026.
 - In the documents: “The Board has approved re-designation of Mr. Nitish Mittersain from Managing Director to Founder and Non-Executive Director effective from close of the business hours on October 12, 2026, subject to the approval of the shareholders of the Company and such other approvals as may be required under applicable laws.” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +1 more
-- **Why Rakesh Shah is leaving, in the filing's words:** “This decision has been made to enable me to pursue a career opportunity outside the Company.” Stays on as: available to the Company for a period of 90 days from the effective date of his resignation to facilitate transition of responsibilities.
-- In the documents: “Based on the recommendation of the Nomination, Remuneration and Compensation Committee, the Board approved the appointment of Mr. Arun Agrawal as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from October 16, 2026.” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +1 more
 
 *All 25 filing(s) read for the seats:* [2026-10-26 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_26102026193838_PRIntimationF.pdf) · [2026-10-26 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_26102026194240_InvestorpresentationF.pdf) · [2026-10-13 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/NAZARA_ROID_100344_KMP_Doc.zip) · [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +19 more
 
@@ -65,8 +46,6 @@
 **Share price since the announcement:** ₹270.40 on 2026-05-11 (the close before) → ₹425.40 on 2026-11-13: **+57.3%**; Nifty 500 +4.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
-
-**Mitter Infotech LLP (promoter)** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 6.08% → 0.89%.
 
 **Vikash Mittersain** — Chairman & Managing Director, in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
@@ -100,25 +79,7 @@ The company's results over the part of the tenure the reports on file cover:
 
 *No tenure record: the tenure is shorter than one full fiscal year on file.*
 
-**Rakesh Shah** — Chief Financial Officer ('CFO') and Key Managerial Personnel ('KMP'), in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
-
-The company's results over the part of the tenure the reports on file cover:
-
-| Mar 2020 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 247 | 1,829 | +39.6% a year over 6 years |
-| Operating profit (₹ cr) | -7.0 | -29.0 | — |
-| PAT (₹ cr) | -27.0 | 82.0 | loss to profit |
-| Operating profit margin (%) | -2.8 | -1.6 | +1.2 pts |
-| ROCE (%) | 2.0 | — | — |
-| ROE (%) | -5.3 | 2.4 | +7.7 pts |
-| Borrowings (₹ cr) | 8.0 | 215 | +207 |
-
 ### 4. Track record — the incoming management
-
-**Axana Estates LLP (promoter)** (founder family member) — the incoming owner. Holding after: 9.38%.
-
-What the documents say about them: “not stated — the exchange facts identify Axana Estates LLP only as a promoter of the company that acquired 3.99% of the capital via the open market on May 20, 2026, holding 9.38% afterwards.”
 
 **Nitish Mittersain** — Chairman & Managing Director. from: internal; experience: over 27 years.
 
@@ -137,19 +98,6 @@ The filing's own profile: “Founder and former CEO of Bluetile and BestPlay. Bu
 | Founder & CEO | Bluetile Games, S.L. | — | 2026 |
 | Founder and former CEO | Bestplay Systems, S.L. | — | 2026 |
 | Trust & Safety Team Lead | Google | — | — |
-
-**Arun Agarwal** — Chief Financial Officer ('CFO') and Key Managerial Personnel ('KMP'). from: external; experience: over two decades; qualifications: Chartered Accountant.
-
-The filing's own profile: “Mr. Arun Agarwal is a Chartered Accountant, who brings over two decades of rich experience in finance and business strategy across global organizations. Before joining us, Arun has served as Global CFO at Ness Digital Engineering, a Global PE owned organization and at Mastek Limited, listed on an Indian stock exchange, where he played a pivotal role in driving financial growth and transforming finance into a strategic enabler for business transformation.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Global CFO | Ness Digital Engineering | — | — |
-| CFO | Mastek Limited (MASTEK) | — | — |
-| leadership roles | Firstsource Solutions (FSL) | — | — |
-| leadership roles | General Electric | — | — |
-| leadership roles | Wipro (WIPRO) | — | — |
-| leadership roles | Tata Motors (TMCV) | — | — |
 
 ### 5. On the calls
 

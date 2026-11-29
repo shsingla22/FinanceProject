@@ -2,7 +2,7 @@
 
 ## TDPOWERSYS — TD Power Systems Ltd.
 
-**CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
 

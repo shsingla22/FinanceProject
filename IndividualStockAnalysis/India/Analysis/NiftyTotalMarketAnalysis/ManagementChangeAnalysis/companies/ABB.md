@@ -2,19 +2,16 @@
 
 ## ABB — ABB India Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director** | Sanjeev Sharma (end of term; last day 2026-12-31) | TK Sridhar (internal; from 2027-01-01) | announced, not yet effective | 2026-05-08 |
-| **Chief Financial Officer and Key Managerial Personnel** | TK Sridhar (moved to another role in the company or group) | Suneel Kumar Munaga (internal; from 2027-01-01) | announced, not yet effective | 2026-10-06 |
 
 - **Why Sanjeev Sharma is leaving, in the filing's words:** “The term of Mr. Sanjeev Sharma (DIN: 07362344), Managing Director of the Company, will conclude on December 31, 2026.” Stays on as: Non-Executive, Non-Independent Director of the Company with effect from January 1, 2027, for a term of 2 years, subject to shareholders' approval.
 - In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders' approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders' approval.” — [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175903_Announcement_to_SEs_May82026.pdf) · +1 more
-- **Why TK Sridhar is leaving, in the filing's words:** “Appointed   as Managing Director  with effect from January 01, 2027  for a term of 5 years, subject to shareholders approval.” Stays on as: Managing Director of the Company with effect from January 1, 2027.
-- In the documents: “based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee, the Board of Directors have approved the appointment of Mr. Suneel Kumar Munaga, presently Vice President and Business Area Controller (Electrification) of the Company, as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from January 1, 2027.” — [2026-10-06 Appointment](https://nsearchives.nseindia.com/corporate/ABB_06102026205214_Reg30disclosure06102026.pdf) · [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · +1 more
 
 *All 5 filing(s) read for the seats:* [2026-10-06 Appointment](https://nsearchives.nseindia.com/corporate/ABB_06102026205214_Reg30disclosure06102026.pdf) · [2026-05-26 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ABB_26052026170921_Postal_ballot_Notice.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175432_Announcement_to_SEs_May82026.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/ABB_08052026175903_Announcement_to_SEs_May82026.pdf) · [2025-08-02 Press Release](https://nsearchives.nseindia.in/corporate/ABB_02082025163136_Press_Release.pdf)
 
@@ -50,10 +47,6 @@
 
 - Also on file: CFO at SIGNATURE (FY2025–FY2025, annual reports).
 
-**TK Sridhar** — Chief Financial Officer and Key Managerial Personnel, date of taking the seat not on file.
-
-*No tenure record: the tenure is shorter than one full fiscal year on file.*
-
 ### 4. Track record — the incoming management
 
 **TK Sridhar** — Managing Director. from: internal; experience: over three decades of professional experience; qualifications: He comes from a commerce background with a focus on finance and accounting and is a Certified Independent Director. He has also undertaken executive leadership programmes from reputed global institutions..
@@ -64,19 +57,6 @@ The filing's own profile: “Mr. T K Sridhar is an experienced business and fina
 |---|---|---|---|
 | Chief Financial Officer | ABB India Limited | — | — |
 | multiple leadership roles across finance and business functions | ABB Group | 1994 | — |
-
-**Suneel Kumar Munaga** — Chief Financial Officer and Key Managerial Personnel. from: internal; experience: over 28 years of experience; qualifications: Mr. Munaga is a Commerce Graduate and a qualified Cost & Management Accountant (CMA). He secured All India 13th Rank in the CMA Final Examination, was a University Rank Holder in B.Com and has completed the Finance Leadership Program at IMD..
-
-The filing's own profile: “Mr. Suneel Kumar Munaga is a seasoned finance and business leader with over 28 years of experience across multinational corporations and public sector enterprises in the areas of finance, business control, corporate governance, compliance, strategic planning, business transformation and performance management. He is currently serving as Vice President and Business Area Controller (Electrification) at ABB India Limited, where he is responsible for the financial leadership, governance, profitability, compliance and business performance of the Electrification Business Area across India and several international markets in Asia and Africa.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Vice President and Business Area Controller (Electrification) | ABB India Limited | — | — |
-| leadership positions | NTPC Limited (NTPC) | — | — |
-| leadership positions | Hansen Drives Limited | — | — |
-| leadership positions | Tecumseh Products India Private Limited | — | — |
-| leadership positions | Hindustan Aeronautics Limited (HAL) | — | — |
-| leadership positions | Bharat Heavy Plate & Vessels Limited | — | — |
 
 ### 5. On the calls
 

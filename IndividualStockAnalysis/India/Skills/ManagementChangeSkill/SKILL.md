@@ -15,10 +15,35 @@ Two kinds of management change, for every company in the NiftyTotalMarket:
    executive) or the CFO (or Director (Finance) of a public-sector company)
    changing.
 
-The output is the list of companies first, then for each company: what is
-changing (with the documents' words and links), the last three years of
-financials, the track record of the outgoing management, the track record of
-the incoming management, and what was said on the calls.
+## What the report lists
+
+The run reads everything above; the REPORT is kept to what changes who runs
+the company, in four sections:
+
+1. **Companies where the ownership is changing** — a change of control only,
+   completed or in progress. A promoter selling a block while keeping
+   control, and shares moving inside a promoter family, are read and kept in
+   `_ownership_changes.csv` but not listed.
+2. **The incoming owners** — for each company in section 1, who the new owner
+   is, who controls them, their size and own numbers, what else they own,
+   their record, why they are buying, what they plan, the board changes, the
+   price and the open offer, how it is paid for, approvals, disclosed
+   concerns, and what the documents do not say.
+3. **MD / CEO changes** — the company's own chief executive only (Managing
+   Director, CEO, MD & CEO, Chairman & Managing Director). CFO changes are
+   read and kept in `_seat_changes.csv` but not listed; other directors, the
+   heads of divisions and subsidiaries, deputies and re-appointments never
+   count.
+4. **The new MDs and CEOs** — for each incoming person: when they take the
+   seat and whom they replace, background, whether they have run a company
+   before, earlier roles, their record at an earlier company where it is on
+   file, the filing's own profile, and the company they take over in one
+   line. An interim holder who has already handed over is in list 3 only.
+
+`scripts/analyze.py` sets the scope in two constants, `REPORT_OWNERSHIP` and
+`REPORT_SEAT_GROUPS` (add `"CFO"` to bring the CFO lists back). Each listed
+company's three years of financials, the outgoing management's record and
+the call passages are in `companies/<SYMBOL>.md`.
 
 ## The rule the skill is built on
 
@@ -90,6 +115,14 @@ both exchanges, so the NSE record is the complete one.
    The model is `MGMT_JUDGE_MODEL`, else `ANALYST_MODEL`, else
    `claude-opus-5`, through the `claude` CLI. Answers are cached by the
    documents' content (`.judge_cache.json`).
+3b. **The incoming owner, read in depth.** For every change of control a
+   third question is put over the complete ownership documents (open-offer
+   announcements and letters of offer, share purchase agreements, exchange
+   disclosures, the calls): the profile of the incoming owner listed in
+   section 2. Where the buyer is itself a universe company its last three
+   years are added, and NSE's Reg 29 feed shows where else it has disclosed
+   a stake. Nothing is added from outside the documents; a line the
+   documents do not answer says "not stated".
 4. **Check** — a change is reported only when it is a change, falls in the
    window, and the people named are in the documents. The window is judged
    by the EVENT — the day the new person takes the seat or the old one
@@ -120,10 +153,10 @@ both exchanges, so the NSE record is the complete one.
      the documents say about the buyer, and its own three years when it is a
      universe company.
    - *Calls*: every question about the change with every answer to it, uncut.
-6. **Report** — `MANAGEMENT_CHANGE_REPORT.md`: the counts; List 1 ownership,
-   List 2 chief executives, List 3 CFOs; what was read and set aside; then
-   each company in five parts. `companies/<SYMBOL>.md` carries the call
-   passages in full.
+6. **Report** — `MANAGEMENT_CHANGE_REPORT.md` in the four sections above.
+   `companies/<SYMBOL>.md` carries, for each listed company, what is
+   changing, the financials, both track records, the incoming owner's
+   reading in full and the call passages.
 7. **Evaluate** — `scripts/evaluate.py` (below). Run it after every run.
 
 ## Run
@@ -149,10 +182,10 @@ shows in the evaluation.
 
 | File | What |
 |---|---|
-| `MANAGEMENT_CHANGE_REPORT.md` | The three lists, what was set aside, then each company in five parts |
+| `MANAGEMENT_CHANGE_REPORT.md` | Ownership changes, the incoming owners, MD / CEO changes, the new MDs and CEOs |
 | `MANAGEMENT_CHANGE_EVAL.md` | The evaluation of that run |
-| `companies/<SYMBOL>.md` | One company, with the call passages in full |
-| `_seat_changes.csv`, `_ownership_changes.csv` | One row per change |
+| `companies/<SYMBOL>.md` | One listed company in full: financials, both track records, the owner's reading, the call passages |
+| `_seat_changes.csv`, `_ownership_changes.csv` | One row per change read — including CFO changes, promoter stake changes and family transfers the report does not list |
 | `_candidates.csv` | Every company put to the judge, and what became of it |
 | `management_change_latest.json`, `_eval.json` | The run and its evaluation |
 

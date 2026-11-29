@@ -2,19 +2,16 @@
 
 ## SBFC — SBFC Finance Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director & CEO** | Aseem Dhru (moved to another role in the company or group; last day 2026-03-31) | Mahesh Dayani (internal; from 2026-04-01) | effective | 2026-01-24 |
-| **Chief Financial Officer** | Narayan Barasia (resignation; last day 2026-07-15) | Sanket Agrawal (internal; from 2026-07-16) | effective | 2026-07-15 |
 
 - **Why Aseem Dhru is leaving, in the filing's words:** “Mr. Aseem Dhru (DIN: 01761455) ceases to be the Managing Director & CEO of the Company with effect from close of business hours of 31st March, 2026, on account of his resignation” Stays on as: Executive Vice-Chairman (re-designated for a term of five consecutive years effective from 1st April, 2026 to 31st March, 2031, liable to retire by rotation, subject to approval of shareholders).
 - In the documents: “Mr. Mahesh Dayani (DIN: 06561389), Executive Director of the Company has been re-designated as 'Managing Director & CEO' of the Company for a term of five consecutive years effective from 1st April, 2026 to 31st March, 2031, liable to retire by rotation, subject to approval of shareholders of the Company.” — [2026-01-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_24012026155242_OutcomeofBM.pdf) · [2026-01-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SBFC_24012026155524_OutcomeofBM.pdf) · [2026-01-24 Press Release](https://nsearchives.nseindia.com/corporate/SBFC_24012026155806_PressReleaseJan2026.pdf) · +1 more
-- **Why Narayan Barasia is leaving, in the filing's words:** “After more than seven years with SBFC, I have decided to pursue an entrepreneurial career in manufacturing business.”
-- In the documents: “Based on the recommendation of Nomination and Remuneration Committee and Audit Committee, the Board of Directors at its meeting held today, has approved the appointment of Mr. Sanket Agrawal (presently serving as Chief Strategy Officer & IR of the Company) as the Chief Financial Officer and Key Managerial Personnel of the Company, with effect from 16th July, 2026.” — [2026-07-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_25072026152513_OutcomeoffinancialresultsSigned.pdf) · [2026-07-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_15072026175811_IntimationBMJuly.pdf) · [2026-07-15 Change in Management](https://nsearchives.nseindia.com/corporate/SBFC_15072026180451_IntimationBMJuly.pdf) · +1 more
 
 *All 14 filing(s) read for the seats:* [2026-09-18 Allotment of Securities](https://nsearchives.nseindia.com/corporate/SBFC_18092026211422_Intimation_for_Allotment_of_Debentures_final.pdf) · [2026-07-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_25072026152513_OutcomeoffinancialresultsSigned.pdf) · [2026-07-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_15072026175811_IntimationBMJuly.pdf) · [2026-07-15 Change in Management](https://nsearchives.nseindia.com/corporate/SBFC_15072026180451_IntimationBMJuly.pdf) · [2026-07-15 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/SBFC_ROID_91904_KMP_Doc.zip) · [2026-06-18 General Updates](https://nsearchives.nseindia.com/corporate/SBFC_18062026122010_DispatchofAGMNotice.pdf) · +8 more
 
@@ -54,18 +51,6 @@ The company's results over the part of the tenure the reports on file cover:
 
 - Also on file: Chairman at SAFARI (FY2025–FY2026, annual reports).
 
-**Narayan Barasia** — Chief Financial Officer, in the seat since at least FY2024 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
-
-The company's results over the part of the tenure the reports on file cover:
-
-| Mar 2023 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Revenue (₹ cr) | 734 | 1,306 | +33.4% a year over 2 years |
-| Financing profit (₹ cr) | 209 | 475 | +50.8% a year over 2 years |
-| PAT (₹ cr) | 150 | 345 | +51.7% a year over 2 years |
-| Financing profit margin (%) | 28.5 | 36.4 | +7.9 pts |
-| ROE (%) | 8.7 | 10.8 | +2.1 pts |
-
 ### 4. Track record — the incoming management
 
 **Mahesh Dayani** — Managing Director & CEO. from: internal; experience: over 26 years of experience across Wholesale, Commercial, Transaction and Retail Banking; qualifications: Mr. Dayani holds a Bachelor's degree in Commerce from the University of Calcutta and a Post Graduate Diploma in Business Administration from ICFAI Business School, Hyderabad. He is also an Associate Member of the Indian Institute of Bankers..
@@ -79,15 +64,6 @@ The filing's own profile: “Mr. Mahesh Dayani is the Executive Director of the 
 | — | HDFC Bank (HDFCBANK) | — | — |
 | — | ING Vysya Bank | — | — |
 | — | Kotak Mahindra Bank (KOTAKBANK) | — | — |
-
-**Sanket Agrawal** — Chief Financial Officer. from: internal; experience: over 13+ years; qualifications: Mr. Sanket Agrawal is a Chartered Accountant from the Institute of Chartered Accountants of India, holds a Bachelor of Commerce degree, and is an alumnus of Harvard Business School..
-
-The filing's own profile: “Mr. Sanket Agrawal brings over 13+ years of experience spanning Big Four audit/advisory and Executive leadership in SBFC. He has been the Chief Strategy Officer & IR at SBFC Finance Limited, where he partnered with the CEO to formulate and execute the organization's strategic roadmap, lead P&L ownership including financial planning, budgeting and performance optimization, and spearheads investor relations initiatives across global markets. He also drives the Company's digital transformation and analytics agenda alongside leading Digital collections. Mr. Agrawal also established the organization's Internal Audit function, implemented risk-based audit frameworks and enterprise-wide SOPs, and led the Company's transformation from startup to listed-company governance standards.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Chief Strategy Officer & IR | SBFC Finance Limited (SBFC) | 2020 | 2026 |
-| auditing and advising the leading NBFCs/HFCs in the country | Deloitte | — | 2020 |
 
 ### 5. On the calls
 

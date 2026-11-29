@@ -2,19 +2,16 @@
 
 ## TEJASNET — Tejas Networks Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer of the Company** | — (new seat) | Arnob Roy (internal; from 2026-04-15) | effective | 2026-04-15 |
-| **Chief Financial Officer of the Company** | Sumit Dhingra (resignation; last day 2026-05-15) | AVS Prasad (internal; from 2026-05-16) | effective | 2026-04-15 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Appointed Mr. Arnob Roy (DIN: 03176672) (currently the Executive Director & Chief Operating Officer), as the Managing Director & Chief Executive Officer of the Company, for the period from April 15, 2026 to August 3, 2028, subject to approval of Shareholders of the Company.” — [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf)
-- **Why Sumit Dhingra is leaving, in the filing's words:** “Mr. Sumit Dhingra, our current CFO, has resigned from the services of the company, and it will be effective from the close of business hours on May 15th.”
-- In the documents: “Approved the appointment of Mr. AVS Prasad as the Chief Financial Officer of the Company, with effect from May 16, 2026.” — [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf)
 
 *All 2 filing(s) read for the seats:* [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf) · [2025-09-15 Appointment](https://nsearchives.nseindia.in/corporate/TEJASNET_15092025170958_App_of_Director__004_.pdf)
 
@@ -44,19 +41,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Sumit Dhingra** — Chief Financial Officer of the Company, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 527 | 1,103 | +15.9% a year over 5 years |
-| Operating profit (₹ cr) | 53.0 | -682 | profit to loss |
-| PAT (₹ cr) | 38.0 | -909 | profit to loss |
-| Operating profit margin (%) | 10.1 | -61.8 | -71.9 pts |
-| ROCE (%) | 2.0 | -15.0 | -17.0 pts |
-| ROE (%) | 3.3 | -31.0 | -34.3 pts |
-| Borrowings (₹ cr) | 22.0 | 4,177 | +4,155 |
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
@@ -67,12 +52,6 @@ The filing's own profile: “Mr. Arnob Roy has over 30 years of high-technology 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Executive Director & Chief Operating Officer | Tejas Networks Limited (TEJASNET) | 2019 | 2026 |
-
-**AVS Prasad** — Chief Financial Officer of the Company. from: internal.
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Financial Controller | Tejas Networks Limited (TEJASNET) | — | 2026 |
 
 ### 5. On the calls
 

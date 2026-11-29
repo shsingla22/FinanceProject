@@ -2,7 +2,7 @@
 
 ## JSWDULUX — JSW Dulux Ltd.
 
-**Change of control — completed · CFO change**
+**Change of control — completed**
 
 ### 1. What is changing
 
@@ -22,15 +22,6 @@
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 69.76% (2025-09-30) → 61.2% (2025-12-31) → 61.2% (2026-03-31) → 61.2% (2026-06-30) → 61.2% (2026-09-30)
 
 *Filings read for the ownership:* [2026-07-14 News Verification](https://nsearchives.nseindia.com/corporate/AKZOINDIA_14072026101326_JSWDuluxNewsClarification_14Jul26_NSE.pdf) · [2025-12-12 General Updates](https://nsearchives.nseindia.com/corporate/AKZOINDIA_12122025182231_AkzoIndiaRegulation7_2_Disclosure_ICI_12Dec2025.pdf) · [2025-12-10 Change in Management](https://nsearchives.nseindia.com/corporate/AKZOINDIA_10122025212554_AkzoIndiaReg30disclosure_10Dec2025.pdf) · [2025-12-10 Change in Management](https://nsearchives.nseindia.com/corporate/AKZOINDIA_10122025212911_AkzoIndiaRegulation31ADisclosure_10Dec2025.pdf) · [2025-10-17 General Updates](https://nsearchives.nseindia.in/corporate/AKZOINDIA_17102025122522_Regulation26_7Disclosure-IDCrecommendation.pdf) · [2025-10-14 Public Announcement-Open Offer](https://nsearchives.nseindia.in/corporate/vipulr_14102025150240_AkzoNobelIndiaLimited_OpenOffer_LetteOffer.zip) · +1 more
-
-| Seat | Outgoing | Incoming | Status | First said on |
-|---|---|---|---|---|
-| **Wholetime Director & Chief Financial Officer** | Krishna Rallapalli (resignation; last day 2026-10-14) | — not named | announced, not yet effective | 2026-08-14 |
-
-- **Why Krishna Rallapalli is leaving, in the filing's words:** “due to personal and professional reasons”
-- In the documents: “Mr. Krishna Rallapalli has resigned from the positions of Wholetime Director & Chief Financial Officer (CFO) of the Company due to his personal and professional reasons.” — [2026-08-14 Resignation](https://nsearchives.nseindia.com/corporate/AKZOINDIA_14082026154512_JSWDuluxRegulation30Disclosure_Cessation.pdf) · [2026-08-14 Resignation](https://nsearchives.nseindia.com/corporate/AKZOINDIA_14082026160057_JSWDuluxRegulation30Disclosure_Cessation.pdf) · [2026-08-14 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/JSWDULUX_ROID_96471_KMP_Doc.zip) · +1 more
-
-*All 11 filing(s) read for the seats:* [2026-08-14 Resignation](https://nsearchives.nseindia.com/corporate/AKZOINDIA_14082026154512_JSWDuluxRegulation30Disclosure_Cessation.pdf) · [2026-08-14 Resignation](https://nsearchives.nseindia.com/corporate/AKZOINDIA_14082026160057_JSWDuluxRegulation30Disclosure_Cessation.pdf) · [2026-08-14 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/JSWDULUX_ROID_96471_KMP_Doc.zip) · [2026-08-14 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/JSWDULUX_ROID_96473_KMP_Doc.zip) · [2026-08-14 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/JSWDULUX_ROID_96480_KMP_Doc.zip) · [2026-08-03 Cessation](https://nsearchives.nseindia.com/corporate/AKZOINDIA_03082026101453_Regulation30Disclosure_MrHemantSahai_Cessation.pdf) · +5 more
 
 ### 2. Financials — the last three years
 
@@ -58,23 +49,29 @@
 
 **Imperial Chemical Industries Limited and Akzo Nobel Coatings International B.V. (ultimate promoter Akzo Nobel N.V.)** (corporate parent) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 69.76% promoter and group as at 2025-09-30 (Imperial Chemical Industries alone 45.46%) → Reclassified to public; Imperial Chemical Industries held 9% after selling 1,66,03,504 shares (36.46%).
 
-**Krishna Rallapalli** — Wholetime Director & Chief Financial Officer, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 2,421 | 3,599 | +8.3% a year over 5 years |
-| Operating profit (₹ cr) | 343 | 509 | +8.2% a year over 5 years |
-| PAT (₹ cr) | 208 | 1,974 | +56.8% a year over 5 years |
-| Operating profit margin (%) | 14.2 | 14.1 | -0.1 pts |
-| ROCE (%) | 28.0 | — | — |
-| ROE (%) | 16.1 | 80.5 | +64.4 pts |
-| Borrowings (₹ cr) | 64.0 | 79.0 | +15 |
-
 ### 4. Track record — the incoming management
 
 **JSW Paints Limited, with JTPM Metal Traders Limited and JSW EduInfra Private Limited as persons acting in concert** (strategic buyer) — the incoming owner. Holding after: 61.2% (27,871,723 equity shares).
+
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** JSW Paints Limited is "A public company limited by shares, incorporated under the Companies Act, 2013", registered at Jindal Mansion, 5A, Dr. G. Deshmukh Marg, Mumbai (CIN U24200MH2016PLC273511; www.jswpaints.in) — a paints business. The company's July 2026 letter says it has been "part of JSW Group since 10th December 2025"; the Nov 2025 call calls the new owner "the JSW family". No further standing is stated.
+- **Who controls them:** Not stated in the documents; the only indications are the Company's statement that it is "part of JSW Group since 10th December 2025" and the call reference to "the JSW family". No ultimate parent, holding company or promoter of JSW Paints Limited is named, and the PACs' ownership is not described.
+- **Kind of owner:** strategic buyer in the same industry
+- **Why they are buying:** "Since the Acquirer has entered into the SPA to acquire voting rights in excess of 25% of the Voting Share Capital, accompanied with control over the Target Company, this Open Offer is a mandatory offer"; "the Acquirer will acquire sole control over the Target Company, and the Acquirer shall become and be classified as the 'promoter' of the Target Company". No commercial rationale beyond this is stated.
+- **What they plan for the company:** Stated intent only "to be classified as a promoter of the Company" (LOF para 5.4). Until closing, "the Target Company will be subject to customary standstill covenants". Sellers/affiliates to execute "corporate brand licensing" and "intellectual property licensing agreements" with the Company; minimum public shareholding to be restored to 25% within 12 months. No merger, delisting, dividend or asset plans stated.
+- **Board and management changing with it:** Not stated. No nominee directors, and no CEO/MD/CFO change, are disclosed in these documents; Rajiv Rajgopal continues to speak for management on the calls after the change.
+- **Stake and price:** Acquisition of 60.76% under the SPA completed 10 December 2025; "the Acquirer now holds 27,871,723 equity shares, representing 61.2% of the paid-up equity share capital". SPA price "up to a maximum of INR 2,762.05" per Equity Share for up to 3,40,44,335 shares (up to 74.76%), total SPA Consideration "up to INR 9,403.21 crore (inclusive of an aggregate contingent consideration of INR 447 crore)". Open offer: up to 1,18,40,482 shares (26%) at INR 3,231.77 per share, up to INR 2997,11,18,266.54. Premium to market: not stated.
+- **Open offer:** price INR 3,231.77 per equity share, size Up to 1,18,40,482 shares, 26.00% of voting share capital (proportionately reducible to ~20.36%), completed
+- **How it is paid for:** "The Acquirer and the PACs have made financial arrangements for the Open Offer by way of external debt funding sources and are reliant on such sources to fund the Open Offer." An escrow of "a cash deposit of INR 42,00,00,000 (Indian Rupees Forty Two Crore)" was made by the Acquirer with Kotak Mahindra Bank Limited. No pledge is stated.
+- **Approvals:** "The Required Statutory Approval, i.e., the approval of the Competition Commission of India required for the consummation of the Underlying Transaction and the Open Offer, was received on September 16, 2025." As on the LOF date "there are no statutory or other approval(s) required by the Acquirer and the PACs". Sellers were to procure lender no-objection certificates.
+- **Concerns the documents disclose:** No litigation, penalties or regulatory action against the Acquirer or PACs is stated. Disclosed risks: reliance on external debt funding for the Open Offer; completion risk if SPA conditions precedent are unmet, allowing withdrawal of the Offer; possible fall in public shareholding below the minimum requirement; and that the Acquirer, PACs and Manager "make no assurance with respect to their investment/divestment decisions relating to their proposed shareholding in the Target Company" or on future performance.
+- **What the documents do not say:** JSW Paints' own revenue, profit, net worth, debt and market position; its shareholders and ultimate promoters; its track record and past acquisitions; the PACs' businesses; board nominees; and any post-acquisition strategy, capex or dividend policy.
+- **In the documents:** “The Acquirer and the PACs have made financial arrangements for the Open Offer by way of external debt funding sources and are reliant on such sources to fund the Open Offer.”
+
+*The seller:* Imperial Chemical Industries Limited and Akzo Nobel Coatings International B.V. (ultimate promoter Akzo Nobel N.V.) (corporate parent), 69.76% promoter and group as at 2025-09-30 (Imperial Chemic… → Reclassified to public; Imperial Chemical Industries held 9….
+*Dates:* agreement 2025-06-27; public announcement 2025-06-27; approval 2025-09-16; block deal 2025-09-24; open offer opens 2025-10-23; other 2025-11-06; completion 2025-12-10
+*The company it is buying:* Mar 2026: sales ₹3,599 cr (-11.6%), operating margin 14.1%, PAT ₹1,974 cr (+359.1%), ROE 80.5%. *Documents:* [2026-07-14 News Verification](https://nsearchives.nseindia.com/corporate/AKZOINDIA_14072026101326_JSWDuluxNewsClarification_14Jul26_NSE.pdf) · [2025-12-12 General Updates](https://nsearchives.nseindia.com/corporate/AKZOINDIA_12122025182231_AkzoIndiaRegulation7_2_Disclosure_ICI_12Dec2025.pdf) · [2025-12-10 Change in Management](https://nsearchives.nseindia.com/corporate/AKZOINDIA_10122025212554_AkzoIndiaReg30disclosure_10Dec2025.pdf) · +4 more · [full detail](companies/JSWDULUX.md)
 
 What the documents say about them: “"JSW Paints Limited (“ACQUIRER”) A public company limited by shares, incorporated under the Companies Act, 2013; Registered Office: Jindal Mansion, 5A, Dr. G. Deshmukh Marg, Mumbai, Maharashtra, India - 400026"; part of the JSW Group (the company states it is "part of JSW Group since 10th December 2025"). PACs are JTPM Metal Traders Limited (JSW Centre, Bandra Kurla Complex) and JSW EduInfra Private Limited. "The Acquirer and the PACs have made financial arrangements for the Open Offer by way of external debt funding sources."”
 

@@ -2,19 +2,16 @@
 
 ## HINDZINC — Hindustan Zinc Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **CEO & Whole-time Director** | Arun Misra (end of term; last day 2026-07-31) | Amarendu Prakash (external; from 2026-08-01) | effective | 2026-07-24 |
-| **Chief Financial Officer** | Sandeep Modi (resignation; last day 2026-05-30) | Amit Gupta (group company; from 2026-06-01) | effective | 2026-05-04 |
 
 - **Why Arun Misra is leaving, in the filing's words:** “Mr. Arun Misra (DIN: 01835605) will ceased to be the CEO & Whole-time Director of the Company upon completion of his tenure, with effect from the close of business hours on July 31, 2026.”
 - In the documents: “The Board of Directors has appointed Mr. Amarendu Prakash as the Chief Executive Officer and Whole-time Director of Hindustan Zinc Limited, effective August 01, 2026.” — [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · +1 more
-- **Why Sandeep Modi is leaving, in the filing's words:** “To pursue career opportunities outside the Company.”
-- In the documents: “Mr. Amit Gupta assumed the role of Chief Financial Officer of Hindustan Zinc Limited with effect from June 01, 2026.” — [2026-05-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_29052026175435_OutcomeBM29052026.pdf) · [2026-05-04 Change in Management](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_04052026164619_FinalSEIntimation.pdf) · [2026-05-04 Resignation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_04052026164928_FinalSEIntimation.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-10-17 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_17102026175015_SEintimationpostalballotresults.pdf) · [2026-09-16 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_16092026130407_SEIntimationfinal16092026.pdf) · [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · [2026-07-24 Press Release](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026144559_SEintimation24072026.pdf) · +7 more
 
@@ -58,20 +55,6 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 24.7 | 61.1 | +36.4 pts |
 | Borrowings (₹ cr) | 7,201 | 8,728 | +1,527 |
 
-**Sandeep Modi** — Chief Financial Officer, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 22,629 | 40,844 | +12.5% a year over 5 years |
-| Operating profit (₹ cr) | 11,672 | 22,080 | +13.6% a year over 5 years |
-| PAT (₹ cr) | 7,980 | 13,832 | +11.6% a year over 5 years |
-| Operating profit margin (%) | 51.6 | 54.1 | +2.5 pts |
-| ROCE (%) | 37.0 | — | — |
-| ROE (%) | 24.7 | 61.1 | +36.4 pts |
-| Borrowings (₹ cr) | 7,201 | 8,728 | +1,527 |
-
 ### 4. Track record — the incoming management
 
 **Amarendu Prakash** — CEO & Whole-time Director. from: external; experience: over three decades of experience in the steel industry; qualifications: A Metallurgical Engineer from BIT Sindri.
@@ -83,17 +66,6 @@ The filing's own profile: “Mr. Amarendu Prakash is a distinguished leader with
 | Chairman & Managing Director | SAIL | 2023 | 2026 |
 | Director (In-Charge) of Burnpur and Bokaro Steel Plants | SAIL | — | — |
 | joined SAIL in 1991 | SAIL | 1991 | — |
-
-**Amit Gupta** — Chief Financial Officer. from: group company; experience: over 22 years of rich and diverse experience across multiple businesses within the Vedanta Group; qualifications: He is a qualified Chartered Accountant with a Diploma in IFRS (ACCA, UK)..
-
-The filing's own profile: “Mr. Amit Gupta has been associated with Vedanta since July 2006 and, over the past two decades, has held multiple leadership roles across Cairn, Vedanta Corporate, and BALCO. In his most recent role with Vedanta Aluminum Metal Limited (VAML), he served as the Deputy CFO – VAML and CFO – VAML Jharsuguda, with overall financial responsibility for delivering business targets, optimizing production costs, and managing cash flows across smelting operations, while also overseeing governance for one of world's largest single-location Aluminum Smelter Operations.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Deputy CFO – VAML and CFO – VAML Jharsuguda | Vedanta Aluminum Metal Limited (VAML) | — | 2026 |
-| CFO | Bharat Aluminum Company Limited (BALCO) | — | — |
-| Group Head – FP&A | Vedanta (VEDL) | — | — |
-| multiple leadership roles | Cairn, Vedanta Corporate, and BALCO | 2006 | — |
 
 ### 5. On the calls
 

@@ -2,25 +2,16 @@
 
 ## CONCOR — Container Corporation of India Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chairman and Managing Director (CMD)/CONCOR** | Sanjay Swarup (retirement; last day 2026-07-31) | Ajit Kumar Panda (internal; from 2026-08-01) | effective | 2026-06-29 |
-| **Director (Finance) (Additional Charge)** | Anurag Kapil (end of term; last day 2026-03-31) | Pallavi Joshi (interim; government appointee; from 2026-04-09) | effective | 2026-04-08 |
-| **Director (Finance) & Chief Financial Officer (CFO)** | Pallavi Joshi (interim holder replaced; last day 2026-04-21) | Vivek Gupta (government appointee; from 2026-04-21) | effective | 2026-04-20 |
-| **Principal Executive Director (Finance) & CS & CFO** | Harish Chandra (interim holder replaced; last day 2026-04-21) | Vivek Gupta (government appointee; from 2026-04-21) | effective | 2026-04-22 |
 
 - **Why Sanjay Swarup is leaving, in the filing's words:** “Shri Sanjay Swamp (DIN: 05159435) has ceased to hold the office of CMD / CONCOR on his superannuation on 31.07.2026”
 - In the documents: “Shri Ajit Kumar Panda (DIN: 08221385) has taken over the charge of the post of Chairman and Managing Director/CONCOR w.e.f. 01.08.2026.” — [2026-08-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CONCOR_01082026112246_CONCOR_SE_01082026_CMD.pdf) · [2026-07-24 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_24072026183338_CONCOR_SE_CMDBOD_24072026.pdf) · [2026-07-07 Cessation](https://nsearchives.nseindia.com/corporate/CONCOR_07072026164508_CONCOR_SE_07072026.pdf) · +1 more
-- **Why Anurag Kapil is leaving, in the filing's words:** “Shri Anurag Kapil (DIN: 06640383) has relinquished the charge of post of Executive Director/Finance (X), Railway Board on 31.03.2026 (AN). Accordingly, he has ceased to hold the office of Director (Finance) of CONCOR w.e.f. 31.03.2026 (AN).”
-- In the documents: “In continuation to the above, we would like to inform that in terms of orders of the Ministry of Railways, the Board of Directors of CONCOR in its meeting held today on 10.04.2026, has appointed w.e.f. 09.04.2026, Ms. Pallavi Joshi (DIN: 08117196), as Director (Finance) (additional charge) of CONCOR.” — [2026-04-15 Cessation](https://nsearchives.nseindia.com/corporate/CONCOR_15042026120445_CONCOR_SE_15042026.pdf) · [2026-04-10 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_10042026200535_SSE_DF_Appointment.pdf) · [2026-04-08 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_08042026175700_CONCOR_SE_08042026.pdf) · +1 more
-- **Why Pallavi Joshi is leaving, in the filing's words:** “Ms. Pallavi Joshi (DIN:08117196) holding the additional charge of Director (Finance) presently ceases to hold such charge from 21.04.2026 (FN).”
-- In the documents: “In continuation to the above, we would like to inform that in terms of orders of the Ministry of Railways, the Board of Directors of CONCOR in its meeting held today on 22.04.2026, has appointed w.e.f. 21.04.2026, Shri Vivek Gupta (DIN: 11674836), as Director (Finance) & Chief Financial Officer (CFO) of CONCOR.” — [2026-04-22 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_22042026173958_CONCOR_SE_DF_CFO_22042026S.pdf) · [2026-04-21 Cessation](https://nsearchives.nseindia.com/corporate/CONCOR_21042026182800_CON_SE_Dir_21042026.pdf) · [2026-04-20 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_20042026163606_CONCOR_SE_20042026.pdf) · +1 more
-- **Why Harish Chandra is leaving, in the filing's words:** “In view of above appointment of CFO, Shri Harish Chandra, Principal Executive Director (Finance) & CS & CFO will cease to hold the charge of CFO w.e.f. 21.04.2026.” Stays on as: Principal Executive Director (Finance) & Company Secretary.
-- In the documents: “In view of above appointment of CFO, Shri Harish Chandra, Principal Executive Director (Finance) & CS & CFO will cease to hold the charge of CFO w.e.f. 21.04.2026.” — [2026-07-07 Cessation](https://nsearchives.nseindia.com/corporate/CONCOR_07072026164508_CONCOR_SE_07072026.pdf) · [2026-04-22 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_22042026173958_CONCOR_SE_DF_CFO_22042026S.pdf) · [2026-04-21 Cessation](https://nsearchives.nseindia.com/corporate/CONCOR_21042026182800_CON_SE_Dir_21042026.pdf) · +1 more
 
 *All 24 filing(s) read for the seats:* [2026-11-19 General Updates](https://nsearchives.nseindia.in/corporate/CONCOR_19112026165758_CONCOR_SE_19112026.pdf) · [2026-10-22 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_22102026153835_CONCOR_SE_221026_AS.pdf) · [2026-09-28 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_28092026194037_CONCOR_SE_28092026__002_.pdf) · [2026-09-23 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_23092026145731_CONCOR_SE_23092026.pdf) · [2026-09-04 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_04092026150826_CONCOR_SE_04092026S.pdf) · [2026-09-01 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_01092026180931_CONCOR_SE_01092026s.pdf) · +18 more
 
@@ -64,38 +55,6 @@ The company's results over the part of the tenure the reports on file cover:
 | ROE (%) | 10.4 | 9.6 | -0.8 pts |
 | Borrowings (₹ cr) | 779 | 965 | +186 |
 
-**Anurag Kapil** — Director (Finance) (Additional Charge), in the seat since FY2025 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2024 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 8,653 | 9,079 | +2.4% a year over 2 years |
-| Operating profit (₹ cr) | 1,959 | 1,950 | -0.2% a year over 2 years |
-| PAT (₹ cr) | 1,262 | 1,246 | -0.6% a year over 2 years |
-| Operating profit margin (%) | 22.6 | 21.5 | -1.1 pts |
-| ROCE (%) | 14.0 | 12.0 | -2.0 pts |
-| ROE (%) | 10.7 | 9.6 | -1.1 pts |
-| Borrowings (₹ cr) | 939 | 965 | +26 |
-
-**Pallavi Joshi** — Director (Finance) & Chief Financial Officer (CFO), in the seat since FY2027 per the filing.
-
-*No tenure record: the tenure is shorter than one full fiscal year on file.*
-
-**Harish Chandra** — Principal Executive Director (Finance) & CS & CFO, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 6,427 | 9,079 | +7.2% a year over 5 years |
-| Operating profit (₹ cr) | 1,047 | 1,950 | +13.2% a year over 5 years |
-| PAT (₹ cr) | 501 | 1,246 | +20.0% a year over 5 years |
-| Operating profit margin (%) | 16.3 | 21.5 | +5.2 pts |
-| ROCE (%) | 7.0 | 12.0 | +5.0 pts |
-| ROE (%) | 4.9 | 9.6 | +4.7 pts |
-| Borrowings (₹ cr) | 723 | 965 | +242 |
-
 ### 4. Track record — the incoming management
 
 **Ajit Kumar Panda** — Chairman and Managing Director (CMD)/CONCOR. from: internal; experience: career spanning three and half decades; qualifications: Degrees of BSc Engineering in Mechanical Engineering from NIT, Rourkela and M. Tech (Thermal Engineering) from IIT, Delhi.
@@ -110,65 +69,6 @@ The filing's own profile: “Shri Ajit Kumar Panda holds Degrees of BSc Engineer
 | Chief Workshop Manager | East Coast Railway, Mancheswar | — | — |
 | various other positions | South Eastern Railway | — | — |
 | Officer (1990 batch) | Indian Railway Service of Mechanical Engineers | 1990 | — |
-
-**Pallavi Joshi** — Director (Finance) (Additional Charge) (interim). from: government appointee; experience: over two decades / a career spanning more than 20 years; qualifications: she is a gold medalist in B.A., a Junior Research Fellowship (JRF) scholar, and holds a PGDM (Executive) with specialization in Financial Management.
-
-The filing's own profile: “Smt. Pallavi Joshi, a 2004 batch officer of the Indian Railway Accounts Service (IRAS) is currently serving as Executive Director (Finance – Commercial & PPP) in the Ministry of Railways, bringing over two decades of distinguished experience in financial management within the Indian Railways. An accomplished academic, she is a gold medalist in B.A., a Junior Research Fellowship (JRF) scholar, and holds a PGDM (Executive) with specialization in Financial Management.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Executive Director (Finance – Commercial & PPP) | Ministry of Railways | — | 2026 |
-| Director (Finance Commercial) | Railway Board | — | — |
-| General Manager (Finance) | Dedicated Freight Corridor Corporation of India Limited (DFCCIL) | — | — |
-| Deputy Financial Advisor, Construction Unit; Deputy Chief Vigilance Officer | Northern Railway | — | — |
-| Assistant Divisional Financial Manager | Central Railway, Mumbai Division | — | — |
-| Divisional Finance Manager | North Central Railway, Prayagraj Division | — | — |
-
-**Vivek Gupta** — Director (Finance) & Chief Financial Officer (CFO). from: government appointee; experience: career spanning over 32 years; qualifications: B.Tech. from IIT-BHU, Varanasi and MBA in Finance from BITS Pilani.
-
-The filing's own profile: “Shri Vivek Gupta is a 1997 Batch Indian Railway Accounts Service (IRAS) officer. He has a B.Tech. from IIT-BHU, Varanasi and MBA in Finance from BITS Pilani. Prior to joining Indian Railways, he has worked in ITI Ltd & Private Sector. He is having a distinguished experience of working in 5 Zonal Railways in various capacities in the field of Finance, IT, Business Development and General Administration including Additional DRM, Izzatnagar Division, Senior DFM at Moradabad, Jhansi, Agra and Kota Divisions of Indian Railways & FA&CAO in N.W. Railway and N.C. Railway.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| GGM/Finance (on deputation) | Dedicated Freight Corridor Corporation of India Limited (DFCCIL) | — | 2026 |
-| FA&CAO | N.W. Railway and N.C. Railway | — | — |
-| Additional DRM | Indian Railways, Izzatnagar Division | — | — |
-| Senior DFM | Indian Railways (Moradabad, Jhansi, Agra and Kota Divisions) | — | — |
-| 1997 Batch officer | Indian Railway Accounts Service (IRAS) | 1997 | — |
-| — | ITI Ltd & Private Sector | — | — |
-
-Results of **JBM Auto Ltd.** while they were CFO there (annual reports on file show the seat FY2021–FY2025):
-
-| Mar 2020 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 1,947 | 5,472 | +23.0% a year over 5 years |
-| Operating profit (₹ cr) | 230 | 642 | +22.8% a year over 5 years |
-| PAT (₹ cr) | 69.0 | 215 | +25.5% a year over 5 years |
-| Operating profit margin (%) | 11.8 | 11.7 | -0.1 pts |
-| ROCE (%) | 12.0 | 14.0 | +2.0 pts |
-| ROE (%) | 9.8 | 15.9 | +6.1 pts |
-| Borrowings (₹ cr) | 627 | 2,630 | +2,003 |
-
-**Vivek Gupta** — Principal Executive Director (Finance) & CS & CFO. from: government appointee; experience: career spanning over 32 years; qualifications: B.Tech. from IIT-BHU, Varanasi and MBA in Finance from BITS Pilani.
-
-The filing's own profile: “Shri Vivek Gupta is a 1997 Batch Indian Railway Accounts Service (IRAS) officer. He has a B.Tech. from IIT-BHU, Varanasi and MBA in Finance from BITS Pilani. Prior to joining Indian Railways, he has worked in ITI Ltd & Private Sector.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| GGM/Finance (on deputation) | Dedicated Freight Corridor Corporation of India Limited (DFCCIL) | — | 2026 |
-| FA&CAO | N.W. Railway and N.C. Railway | — | — |
-
-Results of **JBM Auto Ltd.** while they were CFO there (annual reports on file show the seat FY2021–FY2025):
-
-| Mar 2020 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 1,947 | 5,472 | +23.0% a year over 5 years |
-| Operating profit (₹ cr) | 230 | 642 | +22.8% a year over 5 years |
-| PAT (₹ cr) | 69.0 | 215 | +25.5% a year over 5 years |
-| Operating profit margin (%) | 11.8 | 11.7 | -0.1 pts |
-| ROCE (%) | 12.0 | 14.0 | +2.0 pts |
-| ROE (%) | 9.8 | 15.9 | +6.1 pts |
-| Borrowings (₹ cr) | 627 | 2,630 | +2,003 |
 
 ### 5. On the calls
 

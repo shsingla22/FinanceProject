@@ -2,7 +2,7 @@
 
 ## ASTERDM — Aster DM Quality Care Ltd.
 
-**Change of control — completed · CEO / MD change**
+**Change of control — completed · MD / CEO change**
 
 ### 1. What is changing
 
@@ -76,6 +76,24 @@ The company's results over the part of the tenure the reports on file cover:
 ### 4. Track record — the incoming management
 
 **BCP Asia II Topco IV Pte. Limited** (private-equity fund) — the incoming owner. Holding after: 29.71%.
+
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** Not stated beyond the name. The only document is Aster's 1 July 2026 exchange intimation, which identifies BCP Asia II Topco IV Pte. Limited solely as the entity "categorized as a promoter shareholder of the Company with effect from 1 July 2026" following the amalgamation of Quality Care India Limited into Aster. Its business, domicile details and standing are not described. ("Pte. Limited" indicates a Singapore-incorporated private company.)
+- **Kind of owner:** private-equity fund
+- **What else they own:** Quality Care India Limited — not stated as its holding; the documents only record that QCIL amalgamated into Aster DM Healthcare and that BCP Asia II Topco IV Pte. Limited became a promoter of the merged company as a consequence
+- **Why they are buying:** Not stated. The documents give only the mechanism: the "Scheme of Amalgamation between Quality Care India Limited ('QCIL' / 'Transferor Company') and Aster DM Healthcare Limited ('Aster' / 'Transferee Company') and their respective Shareholders and Creditors", effective 1 July 2026, "Consequent to the Scheme" of which the acquirer became a promoter. No rationale, object or strategic intent is disclosed.
+- **What they plan for the company:** Not stated as the acquirer's intentions. The documents record scheme consequences only: the company's name changes from 'Aster DM Healthcare Limited' to 'Aster DM Quality Care India Limited' w.e.f. 1 July 2026 (subject to a fresh Certificate of Incorporation from RoC-Telangana), and the MOA capital clause and AOA stand amended per the Scheme. No business plan, delisting, dividend or asset intention is stated.
+- **Stake and price:** Promoter status w.e.f. 1 July 2026 is all the filing states; the shareholding percentage, price per share, premium to market and deal value are not stated in the documents. Consideration took the form of shares issued under the scheme of amalgamation rather than a cash purchase price; the amended capital clause sets authorised capital at INR 1,051,70,00,000 divided into 98,20,00,000 equity shares of INR 10 each, 35,00,000 preference shares, 1,52,00,000 Series A CCPS and 5,10,00,000 RAR CCPS.
+- **Approvals:** Stated: shareholders of Aster approved the Scheme on 10 March 2026 and the NCLT on 19 June 2026; both companies filed e-Form INC-28 with the Registrar of Companies, Telangana, on 26 June 2026, and "having completed all the other conditionalities" in Clause 24, the Scheme became effective 1 July 2026. Pending: a fresh Certificate of Incorporation for the name change from RoC-Telangana. No competition, FDI or sectoral approvals are mentioned.
+- **Concerns the documents disclose:** none stated
+- **What the documents do not say:** Who owns and controls BCP Asia II Topco IV; its sponsor, fund life and exit horizon; financials and track record; exact stake, voting and governance rights; board nominees; plans for Aster's strategy, management, capital and listing.
+- **In the documents:** “Consequent to the Scheme, BCP Asia II Topco IV Pte. Limited has been categorized as a promoter shareholder of the Company with effect from 1 July 2026.”
+- **Other companies in the universe where the exchange shows them disclosing a stake:** FEDERALBNK (9.89% after, 2026-02-19)
+
+*The seller:* Azad Moopen Mandayapurath and the existing Aster promoter group (founder family), 40.39% (promoter and group, 2026-06-30) → 24.01% held by Azad Moopen Mandayapurath (continues as prom….
+*Dates:* approval 2026-03-10; approval 2026-06-19; other 2026-06-26; completion 2026-07-01; other 2026-07-15
+*The company it is buying:* Mar 2026: sales ₹4,643 cr (+12.2%), operating margin 18.6%, PAT ₹427 cr (-92.1%), ROCE 11.0%. *Documents:* [2026-07-01 General Updates](https://nsearchives.nseindia.com/corporate/ASTERDM2_01072026175016_Effective_Date_sign.pdf) · [full detail](companies/ASTERDM.md)
 
 What the documents say about them: “not stated — the documents say only that "BCP Asia II Topco IV Pte. Limited has been categorized as a promoter shareholder of the Company with effect from 1 July 2026" consequent to the Scheme of Amalgamation between Quality Care India Limited (Transferor Company) and Aster DM Healthcare Limited (Transferee Company).”
 

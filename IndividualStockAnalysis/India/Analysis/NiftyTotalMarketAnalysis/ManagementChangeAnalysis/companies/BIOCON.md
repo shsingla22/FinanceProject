@@ -2,19 +2,16 @@
 
 ## BIOCON — Biocon Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chief Executive Officer and Managing Director** | Siddharth Mittal (resignation; last day 2026-03-31) | Shreehas Pradeep Tambe (group company; from 2026-04-01) | effective | 2026-03-27 |
-| **Chief Financial Officer** | Mukesh Kamath (resignation; last day 2026-03-31) | Kedar Narayan Upadhye (group company; from 2026-04-01) | effective | 2026-03-27 |
 
 - **Why Siddharth Mittal is leaving, in the filing's words:** “This is to inform that I hereby step down from my role as the Managing Director and Chief Executive Officer of Biocon Limited, effective from the close of business hours on March 31, 2026, to transition into another leadership role within the Biocon Group.” Stays on as: another leadership role within the Biocon Group.
 - In the documents: “Biocon Limited (BSE: 532523; NSE: BIOCON) today announced the appointment of Shreehas Tambe as its Chief Executive Officer & Managing Director, effective April 1, 2026, following approvals from the Nomination & Remuneration Committee and the Board of Directors.” — [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115323_Outcome_of_BM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115733_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120203_OutcomeofBM27032026.pdf) · +1 more
-- **Why Mukesh Kamath is leaving, in the filing's words:** “This is to inform that I hereby step down from my role as the Interim Chief Financial Officer of Biocon Limited effective from the close of business hours on March 31, 2026, to take up another role in the Biocon Group.” Stays on as: another role in the Biocon Group.
-- In the documents: “Based on the recommendation of Nomination and Remuneration Committee, the Board approved the appointment of Mr. Kedar Narayan Upadhye, Chief Financial Officer of BBL, as the Chief Financial Officer (Key Managerial Personnel and Senior Management Personnel) of the Company, with effect from April 01, 2026.” — [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115323_Outcome_of_BM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115733_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120203_OutcomeofBM27032026.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-06-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BIOCON_08062026204120_Intimation_to_SE_Postal_Ballot_outcome-SD.pdf) · [2026-05-09 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BIOCON_09052026011847_Intimation_to_SE_Postal_Ballot_Notice.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115323_Outcome_of_BM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115733_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120203_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120510_OutcomeofBM27032026.pdf) · +3 more
 
@@ -58,20 +55,6 @@ When they took the seat is not in the documents or annual reports on file, so no
 | ROE (%) | 11.1 | 1.1 | -10.0 pts |
 | Borrowings (₹ cr) | 4,481 | 15,434 | +10,953 |
 
-**Mukesh Kamath** — Chief Financial Officer, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 7,143 | 16,927 | +18.8% a year over 5 years |
-| Operating profit (₹ cr) | 1,581 | 3,471 | +17.0% a year over 5 years |
-| PAT (₹ cr) | 846 | 369 | -15.3% a year over 5 years |
-| Operating profit margin (%) | 22.1 | 20.5 | -1.6 pts |
-| ROCE (%) | 10.0 | 4.0 | -6.0 pts |
-| ROE (%) | 11.1 | 1.1 | -10.0 pts |
-| Borrowings (₹ cr) | 4,481 | 15,434 | +10,953 |
-
 ### 4. Track record — the incoming management
 
 **Shreehas Pradeep Tambe** — Chief Executive Officer and Managing Director. from: group company; experience: joined Biocon nearly three decades ago as a management trainee; qualifications: Shreehas holds a Master's degree in Bioprocess Technology from ICT (UDCT), University of Mumbai.
@@ -83,12 +66,6 @@ The filing's own profile: “Shreehas Tambe joined Biocon nearly three decades a
 | Chief Executive Officer and Managing Director | Biocon Biologics Limited | — | 2026 |
 | Chief Operating Officer and later Deputy CEO | Biocon Biologics | — | — |
 | led the worldwide expansion of the insulins business | Biocon (BIOCON) | — | — |
-
-**Kedar Narayan Upadhye** — Chief Financial Officer. from: group company.
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Chief Financial Officer | Biocon Biologics Limited (BBL) | — | 2026 |
 
 ### 5. On the calls
 

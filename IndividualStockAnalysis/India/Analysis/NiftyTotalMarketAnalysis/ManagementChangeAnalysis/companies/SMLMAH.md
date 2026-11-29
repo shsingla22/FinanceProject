@@ -2,22 +2,16 @@
 
 ## SMLMAH — SML Mahindra Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Executive Director & Chief Executive Officer** | Venkataraman Srinivas (moved to another role in the company or group; last day 2026-06-30) | Vinod Kumar Sahay (interim; internal; from 2026-07-01) | effective | 2026-06-10 |
-| **Chief Financial Officer and Key Managerial Personnel of the Company, designated as Interim Chief Financial Officer** | Pushkar Patwardhan (resignation; last day 2026-10-19) | Manaswini Goel (interim; group company; from 2026-10-20) | effective | 2026-10-12 |
-| **Chief Financial Officer and Key Managerial Personnel of the Company** | Manaswini Goel (interim holder replaced; last day 2026-12-31) | Surender Kalra (group company; from 2027-01-01) | announced, not yet effective | 2026-10-12 |
 
 - **Why Venkataraman Srinivas is leaving, in the filing's words:** “I shall be stepping down from the position of Executive Director and Chief Executive Officer (CEO) of SML Mahindra Limited ("the Company") with effect from the close of 30th June 2026 on account of my transition to a new role within Mahindra Group.”
 - In the documents: “That Mr. Vinod Kumar Sahay (DIN: 07884268), Executive Chairman, shall take on additional responsibilities effective from 1st July 2026 till the new CEO is appointed.” — [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026201214_outcome_OF_BM.pdf) · [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202312_outcome_OF_BM.pdf) · [2026-06-10 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202600_outcome_OF_BM.pdf) · +1 more
-- **Why Pushkar Patwardhan is leaving, in the filing's words:** “This is to inform that in order to pursue a career opportunity outside Mahindra Group, I shall be stepping down as the Chief Financial Officer and Key Management Personnel of the Company with effect from Close of 19th October 2026”
-- In the documents: “Appointment of Ms. Manaswini Goel as the Chief Financial Officer and Key Managerial Personnel of the Company, designated as Interim Chief Financial Officer, for a period from 20th October, 2026 to 31st December, 2026.” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026164801_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Cessation](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165125_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165359_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · +1 more
-- **Why Manaswini Goel is leaving, in the filing's words:** “designated as Interim Chief Financial Officer, for the period from 20th October, 2026 to 31st December, 2026”
-- In the documents: “Appointment of Mr. Surender Kalra as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from 1st January, 2027;” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026164801_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Cessation](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165125_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165359_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · +1 more
 
 *All 38 filing(s) read for the seats:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026164801_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Cessation](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165125_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165359_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165542_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165720_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Updates](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026171320_Reg_30_intimation_for_Matriality_authorization_SIGNED_PM.pdf) · +32 more
 
@@ -61,24 +55,6 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 31.9 | 30.8 | -1.1 pts |
 | Borrowings (₹ cr) | 327 | 289 | -38 |
 
-**Pushkar Patwardhan** — Chief Financial Officer and Key Managerial Personnel of the Company, designated as Interim Chief Financial Officer, in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 2,399 | 2,838 | +18.3% a year over 1 year |
-| Operating profit (₹ cr) | 235 | 278 | +18.3% a year over 1 year |
-| PAT (₹ cr) | 122 | 160 | +31.1% a year over 1 year |
-| Operating profit margin (%) | 9.8 | 9.8 | +0.0 pts |
-| ROCE (%) | 27.0 | 31.0 | +4.0 pts |
-| ROE (%) | 31.9 | 30.8 | -1.1 pts |
-| Borrowings (₹ cr) | 327 | 289 | -38 |
-
-**Manaswini Goel** — Chief Financial Officer and Key Managerial Personnel of the Company, in the seat since FY2027 per the filing.
-
-*No tenure record: the tenure is shorter than one full fiscal year on file.*
-
 ### 4. Track record — the incoming management
 
 **Vinod Kumar Sahay** — Executive Director & Chief Executive Officer (interim). from: internal; qualifications: He holds a Bachelor's degree in Physics from Delhi University and a Master's in International Business & Marketing from Symbiosis, Pune. He is a Fulbright CII Fellowship Scholar from Institute of International Education – New York / Carnegie Mellon University, Pittsburgh, USA..
@@ -92,28 +68,6 @@ The filing's own profile: “Mr. Vinod Kumar Sahay is a Member of Group Executiv
 | CEO | Mahindra Two Wheelers | — | — |
 | various leadership roles in the Commercial Vehicles Business Unit | Tata Motors (TMCV) | — | — |
 | Chairman of the Company designated as "Executive Chairman" | SML Isuzu Limited / SML Mahindra Limited | 2025 | — |
-
-**Manaswini Goel** — Chief Financial Officer and Key Managerial Personnel of the Company, designated as Interim Chief Financial Officer (interim). from: group company; qualifications: She holds a Bachelor's degree in Commerce from Shri Ram College of Commerce, University of Delhi, and is a Chartered Accountant, being an associate of the Institute of Chartered Accountants of India (ICAI) and the Institute of Chartered Accountants in England and Wales (ICAEW)..
-
-The filing's own profile: “Ms. Manaswini Goel is the Chief Financial Officer for the Aerospace, Advanced Technologies, and Trucks & Buses businesses at Mahindra Group. In this role, she drives capital efficiency, strategic financial planning, business performance, and value creation. She also played a key role in Mahindra & Mahindra's acquisition of a stake in SML Isuzu Limited (now SML Mahindra), strengthening the Group's position in the Trucks & Buses segment. Prior to her current role, she served as Group Head - Corporate Finance and Treasury for the Mahindra Group. Ms. Goel joined the Mahindra Group in 2015 and has also served as the Treasurer of Mahindra & Mahindra Financial Services Limited.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Chief Financial Officer for the Aerospace, Advanced Technologies, and Trucks & Buses businesses | Mahindra Group | — | — |
-| Group Head - Corporate Finance and Treasury | Mahindra Group | — | — |
-| Treasurer | Mahindra & Mahindra Financial Services Limited (M&MFIN) | — | — |
-| — | HDFC | — | — |
-| — | National Housing Bank | — | — |
-
-**Surender Kalra** — Chief Financial Officer and Key Managerial Personnel of the Company. from: group company; experience: over three decades; qualifications: Chartered Accountant.
-
-The filing's own profile: “Mr. Surender Kalra is a Chartered Accountant and brings over three decades of experience across finance, governance, business planning, and transformation. He has been associated with the Swaraj business for nearly 30 years, having joined erstwhile Punjab Tractors Ltd. in 1996 and continuing with Mahindra & Mahindra Limited following the acquisition in 2007. Over the course of his career, he has held leadership roles across Finance & Accounts, Business Planning, and Internal Audit. Since 2022, he has been serving as Vice President - Finance, Swaraj Division and is a member of the Swaraj Executive Council.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| — | erstwhile Punjab Tractors Ltd. | 1996 | 2007 |
-| leadership roles across Finance & Accounts, Business Planning, and Internal Audit | Mahindra & Mahindra Limited (M&M) | 2007 | — |
-| Vice President - Finance, Swaraj Division and a member of the Swaraj Executive Council | Mahindra & Mahindra Limited, Swaraj Division | 2022 | — |
 
 ### 5. On the calls
 

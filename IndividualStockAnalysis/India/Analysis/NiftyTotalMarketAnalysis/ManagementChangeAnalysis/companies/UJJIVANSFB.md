@@ -2,7 +2,7 @@
 
 ## UJJIVANSFB — Ujjivan Small Finance Bank Ltd.
 
-**CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
 

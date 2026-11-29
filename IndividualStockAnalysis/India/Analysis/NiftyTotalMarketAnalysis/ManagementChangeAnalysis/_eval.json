@@ -1202,37 +1202,9 @@
  },
  "E4": {
   "companies_with_transcripts": 678,
-  "seats_whose_roster_changed": 109,
-  "reported_by_skill": 77,
+  "seats_whose_roster_changed": 54,
+  "reported_by_skill": 33,
   "not_reported": [
-   {
-    "symbol": "ACC",
-    "seat": "CFO",
-    "before": [
-     "rakesh tiwary"
-    ],
-    "after": [
-     "rohit soni"
-    ],
-    "from_call": "Nov 2025",
-    "to_call": "May 2026",
-    "skill": "dropped: not a change: other: the change falls outside the period \u2014 Mr. Rakesh Tiwary relinquished the seat from close of business on November 21, 2025 and Mr. Rohit Soni took it with effect from November 22, 2025, both before 2025-11-26",
-    "reviewed": "Read 2026-11-26: the cement-business CFO moved on 22 November 2025 (Orient Cement filing of 21 November 2025), four days before the window opens; the filings in the window only list the successor."
-   },
-   {
-    "symbol": "AMBUJACEM",
-    "seat": "CFO",
-    "before": [
-     "rakesh tiwary"
-    ],
-    "after": [
-     "rohit soni"
-    ],
-    "from_call": "Nov 2025",
-    "to_call": "May 2026",
-    "skill": "dropped: not a change: other: the CFO handover was announced on November 21, 2025 and took effect November 22, 2025, both before the period beginning November 26, 2025",
-    "reviewed": "Read 2026-11-26: the cement-business CFO moved on 22 November 2025 (Orient Cement filing of 21 November 2025), four days before the window opens; the filings in the window only list the successor."
-   },
    {
     "symbol": "AVALON",
     "seat": "MD",
@@ -1336,34 +1308,6 @@
     "reviewed": "Read 2026-11-26: the CEO changed on 19 August 2025 (filing of 14 August 2025), before the window."
    },
    {
-    "symbol": "INOXGREEN",
-    "seat": "CFO",
-    "before": [
-     "akhil jindal"
-    ],
-    "after": [
-     "inoxgfl group"
-    ],
-    "from_call": "Sep 2025",
-    "to_call": "Jun 2026",
-    "skill": "judge read, no change",
-    "reviewed": "Read 2026-11-26: the roster read \"InoxGFL Group\" as a name; the same group CFO continues."
-   },
-   {
-    "symbol": "INOXWIND",
-    "seat": "CFO",
-    "before": [
-     "akhil jindal"
-    ],
-    "after": [
-     "inoxgfl group"
-    ],
-    "from_call": "Sep 2025",
-    "to_call": "Jun 2026",
-    "skill": "judge read, no change",
-    "reviewed": "Read 2026-11-26: the roster read \"InoxGFL Group\" as a name; the same group CFO continues."
-   },
-   {
     "symbol": "KIMS",
     "seat": "CEO",
     "before": [
@@ -1394,20 +1338,6 @@
     "reviewed": "Read 2026-11-26: Kapil Sharma signs as Executive Director & CFO in filings of September to November 2026; the roster picked another person."
    },
    {
-    "symbol": "LEMONTREE",
-    "seat": "CFO",
-    "before": [
-     "kapil sharma"
-    ],
-    "after": [
-     "mayank sharma"
-    ],
-    "from_call": "Jan 2026",
-    "to_call": "Jun 2026",
-    "skill": "dropped: not a change: same person, new title",
-    "reviewed": "Read 2026-11-26: Kapil Sharma signs as Executive Director & CFO in filings of September to November 2026; the roster picked another person."
-   },
-   {
     "symbol": "LODHA",
     "seat": "CEO",
     "before": [
@@ -1424,20 +1354,6 @@
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
    },
    {
-    "symbol": "LOTUSDEV",
-    "seat": "CFO",
-    "before": [
-     "rakesh gupta"
-    ],
-    "after": [
-     "sanjay kumar jain"
-    ],
-    "from_call": "Sep 2025",
-    "to_call": "May 2026",
-    "skill": "judge read, no change",
-    "reviewed": "Read 2026-11-26: Rakesh Gupta is named CFO in press releases through October 2026; Sanjay Kumar Jain is the CEO."
-   },
-   {
     "symbol": "NH",
     "seat": "MD",
     "before": [
@@ -1450,20 +1366,6 @@
     "to_call": "Feb 2026",
     "skill": "dropped: not a change: other: the documents only revise the remuneration of the sitting Managing Director & Group CEO for the remaining tenure of his existing appointment; no appointment to, or departure from, the seat is stated",
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
-   },
-   {
-    "symbol": "PARADEEP",
-    "seat": "CFO",
-    "before": [
-     "bijay kumar biswal"
-    ],
-    "after": [
-     "bijoy biswal"
-    ],
-    "from_call": "Nov 2025",
-    "to_call": "May 2026",
-    "skill": "dropped: not a change: other: KMP contact-details disclosure only; the same person, Bijoy Kumar Biswal, continues as Chief Financial Officer and no appointment, resignation or re-designation of the CFO is stated",
-    "reviewed": "Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
    },
    {
     "symbol": "PCBL",
@@ -1493,20 +1395,6 @@
     "from_call": "Oct 2025",
     "to_call": "Jul 2026",
     "skill": "dropped: not a change: re-appointment",
-    "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
-   },
-   {
-    "symbol": "PPLPHARMA",
-    "seat": "CFO",
-    "before": [
-     "vikash singh la"
-    ],
-    "after": [
-     "vivek valsaraj"
-    ],
-    "from_call": "Oct 2025",
-    "to_call": "Jul 2026",
-    "skill": "judge read, no change",
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
    },
    {
@@ -1555,20 +1443,6 @@
     "reviewed": "Read 2026-11-26: one of several Managing Directors under the Chairman."
    },
    {
-    "symbol": "SONATSOFTW",
-    "seat": "CFO",
-    "before": [
-     "samir dhir"
-    ],
-    "after": [
-     "jagannathan cn"
-    ],
-    "from_call": "Nov 2025",
-    "to_call": "May 2026",
-    "skill": "judge read, no change",
-    "reviewed": "Read 2026-11-26: the earlier call's roster put the CEO / MD in the CFO seat; the CFO named in the later call is the CFO in the filings throughout."
-   },
-   {
     "symbol": "SUBROS",
     "seat": "CEO",
     "before": [
@@ -1595,20 +1469,6 @@
     "to_call": "May 2026",
     "skill": "dropped: not a change: other: the change took effect 01 September 2025 and was announced on 31 July 2025, both before the 2025-11-26 start of the period; within 2025-11-26 to 2026-11-26 the documents show Kirti Ganorkar continuously signing as Managing Director",
     "reviewed": "Read 2026-11-26: no filing in the window or the lead-in states a change of Managing Director; the hand-over predates the documents read. Not confirmed from a filing."
-   },
-   {
-    "symbol": "SUPRIYA",
-    "seat": "CFO",
-    "before": [
-     "saloni wagh"
-    ],
-    "after": [
-     "krishna raghunathan"
-    ],
-    "from_call": "Nov 2025",
-    "to_call": "May 2026",
-    "skill": "judge read, no change",
-    "reviewed": "Read 2026-11-26: the earlier call's roster put the CEO / MD in the CFO seat; the CFO named in the later call is the CFO in the filings throughout."
    },
    {
     "symbol": "TBOTEK",
@@ -1653,27 +1513,13 @@
     "to_call": "Jun 2026",
     "skill": "dropped: not a change: other: Mr. Tarun Sawhney ceased only to be a Key Managerial Personnel of Triveni Engineering & Industries Ltd. for compliance with Section 203 of the Companies Act, 2013, and continues to hold the same chief-executive seat of the Company; his remuneration was also revised in the seat he already holds",
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
-   },
-   {
-    "symbol": "UCOBANK",
-    "seat": "CFO",
-    "before": [
-     "corporate general managers"
-    ],
-    "after": [
-     "kamble and also our cro"
-    ],
-    "from_call": "Jan 2026",
-    "to_call": "May 2026",
-    "skill": "judge read, no change",
-    "reviewed": "Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
    }
   ],
   "unreviewed": []
  },
  "E5": {
-  "company_seats_named_in_headlines": 261,
-  "reported_by_skill": 222,
+  "company_seats_named_in_headlines": 132,
+  "reported_by_skill": 97,
   "not_reported": [
    {
     "symbol": "ABFRL",
@@ -1811,15 +1657,6 @@
     "reviewed": "Read 2026-11-26: a press release about MF Central, a joint venture \u2014 not the company's own seat."
    },
    {
-    "symbol": "LATENTVIEW",
-    "group": "CFO",
-    "headline": "With reference to the announcement made on November 05, 2025, regarding the resignation of Mr. Rajan Bala Venkatesan, Chief Financial Officer, we wish to inform you that, following discussions with th",
-    "date": "2026-01-14",
-    "attachment": "https://nsearchives.nseindia.com/corporate/LATENTVIEW_14012026120322_SEintimationwithdrawalSigned.pdf",
-    "skill": "CFO: not a change: other: the resignation announced on November 05, 2025 (relieving date of February 13, 2026) was withdrawn on January 14, 2026 and the same person continues as CFO",
-    "reviewed": "Read 2026-11-26: the CFO withdrew his resignation and continues; no change."
-   },
-   {
     "symbol": "LICI",
     "group": "CEO/MD",
     "headline": "Life Insurance Corporation of India has informed the Exchange regarding Appointment of Mr Ramakrishnan Chander as Managing Director of the Corporation w.e.f. December 01, 2025.",
@@ -1827,15 +1664,6 @@
     "attachment": "https://nsearchives.nseindia.com/corporate/LIC_BOARD_01122025214032_Intimation_MDRC_01122025.pdf",
     "skill": "MD: not a change: not the chief executive",
     "reviewed": "Read 2026-11-26: one of several Managing Directors serving under the chief executive (LIC's CEO & MD, SBI's Chairman)."
-   },
-   {
-    "symbol": "LTTS",
-    "group": "CFO",
-    "headline": "L&T Technology Services Limited has informed the Exchange regarding Appointment of Mr Rajeev Gupta (DIN: 06782710) as Executive Director and Chief Financial Officer of the company w.e.f. April 22, 202",
-    "date": "2026-04-22",
-    "attachment": "https://nsearchives.nseindia.com/corporate/LTTS_22042026195759_LTTSBMOutcome22042026.pdf",
-    "skill": "CFO: not a change: same person, new title",
-    "reviewed": "Read 2026-11-26: the CFO was made Executive Director & CFO; he already held the CFO seat."
    },
    {
     "symbol": "MANYAVAR",
@@ -1892,15 +1720,6 @@
     "reviewed": "Read 2026-11-26: two headlines: (1) re-appointment of the same Managing Director; (2) the headline says Chief Financial Officer but the filing text appoints Mr. Amit Narain Ahuja as Chief Risk Officer \u2014 the exchange headline is wrong."
    },
    {
-    "symbol": "PURVA",
-    "group": "CFO",
-    "headline": "Puravankara Limited has informed the Exchange regarding Outcome of Board Meeting held on May 18, 2026 for appointment of Mr. Amit Narain Ahuja as the Chief Financial Officer designated as Senior Manag",
-    "date": "2026-05-18",
-    "attachment": "https://nsearchives.nseindia.com/corporate/PURVA_18052026204512_SEintimation.pdf",
-    "skill": "CFO: not a change: other: a real change of the finance seat, but it fell outside the window \u2014 Mr. Deepak Rastogi's last day was September 23, 2025 and Mr. Niraj Kumar Gautam took the seat with effect from September 24, 2025, both before 2025-11-26, and it was ",
-    "reviewed": "Read 2026-11-26: two headlines: (1) re-appointment of the same Managing Director; (2) the headline says Chief Financial Officer but the filing text appoints Mr. Amit Narain Ahuja as Chief Risk Officer \u2014 the exchange headline is wrong."
-   },
-   {
     "symbol": "RATEGAIN",
     "group": "CEO/MD",
     "headline": "Rategain Travel Technologies Limited has informed the Exchange regarding Appointment of Mr. Bhanu Chopra as Chairman & Managing Director of the company w.e.f. August 05, 2026.",
@@ -1917,15 +1736,6 @@
     "attachment": "https://nsearchives.nseindia.in/corporate/RAYMOND_06072026113315_RLSEintimationPRsigned.pdf",
     "skill": "CEO: not a change: division or subsidiary seat",
     "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
-   },
-   {
-    "symbol": "RCF",
-    "group": "CFO",
-    "headline": "Rashtriya Chemicals and Fertilizers Limited has informed the Exchange regarding Appointment of Ms Nazhat J Shaikh as Chief Financial Officer of the company w.e.f. December 01, 2026.",
-    "date": "2026-11-12",
-    "attachment": "https://nsearchives.nseindia.in/corporate/RCF_12112026161158_OutcomeDirectorfinance.pdf",
-    "skill": "CFO: not a change: re-appointment",
-    "reviewed": "Read 2026-11-26: the Director (Finance) & CFO continues in the seat; a formal re-appointment."
    },
    {
     "symbol": "RKFORGE",
@@ -2263,19 +2073,19 @@
    "precision": 45.8
   },
   "final_list": {
-   "changes_labelled": 11,
-   "found": 11,
+   "changes_labelled": 4,
+   "found": 4,
    "missed": 0,
    "recall": 100.0
   },
   "wrong": []
  },
  "E8": {
-  "seat_changes": 392,
-  "seat_verified": 387,
-  "ownership": 114,
-  "ownership_verified": 112,
-  "verified_pct": 98.6,
+  "seat_changes": 173,
+  "seat_verified": 170,
+  "ownership": 16,
+  "ownership_verified": 15,
+  "verified_pct": 97.9,
   "unverified": [
    {
     "symbol": "IGL",
@@ -2286,26 +2096,6 @@
      "quote_states_a_change": false
     },
     "quote": "This is inform that Shri Kumar Shanker (DIN: 09533240) has been nominated by Promoter Company i.e. GAIL (India) Limited (GAIL) as Managing Director of Indrapras"
-   },
-   {
-    "symbol": "LICI",
-    "seat": "CFO",
-    "checks": {
-     "names_in_documents": true,
-     "quote_in_documents": true,
-     "quote_states_a_change": false
-    },
-    "quote": "Ms. Sonija M. S., Chief (I/C), Finance & Accounts as Chief Financial Officer of the Corporation w.e.f. November 26, 2026."
-   },
-   {
-    "symbol": "NMDC",
-    "seat": "CFO",
-    "checks": {
-     "names_in_documents": true,
-     "quote_in_documents": true,
-     "quote_states_a_change": false
-    },
-    "quote": "Accordingly, Shri Anurag Kapil shall be deemed to be Chief Financial Officer (CFO) and Key Managerial Person (KMP) of the Company w.e.f. 31st March 2026 (A/N) f"
    },
    {
     "symbol": "SUMICHEM",
@@ -2335,17 +2125,10 @@
      "quote_in_documents": false
     },
     "quote": "24% voting right earlier held by JAL shall stand transferred to APL."
-   },
-   {
-    "symbol": "MTARTECH",
-    "seat": "ownership",
-    "checks": {
-     "names_in_record": false,
-     "quote_in_documents": null
-    },
-    "quote": ""
    }
   ],
+  "buyers_profiled": 16,
+  "buyers_quote_verified": 15,
   "judge_failures": []
  },
  "hard_failures": []

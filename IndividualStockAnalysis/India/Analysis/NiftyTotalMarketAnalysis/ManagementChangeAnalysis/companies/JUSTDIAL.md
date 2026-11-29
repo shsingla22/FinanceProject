@@ -2,19 +2,16 @@
 
 ## JUSTDIAL — Justdial Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chief Executive Officer (designate) / Chief Executive Officer; outgoing holder designated 'Managing Director and Chief Executive Officer'** | V.S.S. Mani (end of term; last day 2026-07-31) | Dinkar Ayilavarapu (external; from 2026-08-01) | effective | 2026-07-10 |
-| **Chief Financial Officer and Key Managerial Personnel** | Abhishek Bansal (resignation; last day 2026-04-15) | Dinesh Taluja (internal; from 2026-07-11) | effective | 2026-04-13 |
 
 - **Why V.S.S. Mani is leaving, in the filing's words:** “Mr. V.S.S. Mani completes his term as the Managing Director and Chief Executive Officer of the Company on July 31, 2026.”
 - In the documents: “Approved the appointment of Mr. Dinkar Ayilavarapu as Chief Executive Officer (designate) and Key Managerial Personnel of the Company w.e.f. July 10, 2026. He shall take over as Chief Executive Officer and Key Managerial Personnel of the Company effective August 1, 2026.” — [2026-07-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/chintan_10072026223347_Outcome_sd.pdf) · [2026-07-10 Change in Management](https://nsearchives.nseindia.com/corporate/chintan_10072026225634_Outcome_sd.pdf) · [2026-07-10 Resignation](https://nsearchives.nseindia.com/corporate/chintan_10072026231019_Outcome_sd.pdf) · +1 more
-- **Why Abhishek Bansal is leaving, in the filing's words:** “This decision is based on personal career considerations, including my intention to take a short professional break and explore opportunities outside the Company.”
-- In the documents: “Noted the resignation of Mr. Abhishek Bansal as Chief Financial Officer and Key Managerial Personnel w.e.f the close of business hours on April 15, 2026 based on personal career considerations and to explore opportunities outside the Company.” — [2026-07-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/chintan_10072026223347_Outcome_sd.pdf) · [2026-07-10 Change in Management](https://nsearchives.nseindia.com/corporate/chintan_10072026225634_Outcome_sd.pdf) · [2026-04-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/chintan_13042026205515_Outcome_of_Board_Meeting.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-07-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/chintan_10072026223347_Outcome_sd.pdf) · [2026-07-10 Change in Management](https://nsearchives.nseindia.com/corporate/chintan_10072026225634_Outcome_sd.pdf) · [2026-07-10 Resignation](https://nsearchives.nseindia.com/corporate/chintan_10072026231019_Outcome_sd.pdf) · [2026-07-10 Appointment](https://nsearchives.nseindia.com/corporate/Dimple_10072026233113_Outcome_sd.pdf) · [2026-07-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/JUSTDIAL_ROID_91574_KMP_Doc.zip) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/Dimple_05052026191619_Disclosure_under_Regulation_30_sd.pdf) · +3 more
 
@@ -58,20 +55,6 @@ When they took the seat is not in the documents or annual reports on file, so no
 | ROE (%) | 20.7 | 9.0 | -11.7 pts |
 | Borrowings (₹ cr) | 4.0 | 85.0 | +81 |
 
-**Abhishek Bansal** — Chief Financial Officer and Key Managerial Personnel, in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
-
-The company's results over the part of the tenure the reports on file cover:
-
-| Mar 2020 → Mar 2024 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 953 | 1,043 | +2.3% a year over 4 years |
-| Operating profit (₹ cr) | 273 | 217 | -5.6% a year over 4 years |
-| PAT (₹ cr) | 272 | 363 | +7.5% a year over 4 years |
-| Operating profit margin (%) | 28.6 | 20.8 | -7.8 pts |
-| ROCE (%) | 12.0 | — | — |
-| ROE (%) | 21.1 | 9.0 | -12.1 pts |
-| Borrowings (₹ cr) | 76.0 | 85.0 | +9 |
-
 ### 4. Track record — the incoming management
 
 **Dinkar Ayilavarapu** — Chief Executive Officer (designate) / Chief Executive Officer; outgoing holder designated 'Managing Director and Chief Executive Officer'. from: external; experience: over two decades.
@@ -83,20 +66,6 @@ The filing's own profile: “Mr. Dinkar Ayilavarapu is a business leader with ov
 | leading Flipkart Wholesale, an omnichannel B2B business | Flipkart Wholesale | — | — |
 | Group Head of Strategy | Flipkart | — | — |
 | led large-scale transformation, merger and turnaround programs for telecom and technology clients globally | Bain & Company | — | — |
-
-**Dinesh Taluja** — Chief Financial Officer and Key Managerial Personnel. from: internal; experience: over 20 years; qualifications: B. Tech. from IIT Delhi and MBA from IIM Ahmedabad.
-
-The filing's own profile: “Dinesh Taluja has completed his B. Tech. from IIT Delhi and MBA from IIM Ahmedabad. He has over 20 years of experience across Investment Banking, Management Consulting, Private Equity & Corporate roles. He has previously worked across Credit Suisse, Standard Chartered Bank, McKinsey & Company and Peepul Capital. He is currently serving as the Chief Financial Officer of Reliance Retail Limited and Deputy Chief Financial Officer of Reliance Retail Ventures Limited.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Non-Executive Non-Independent Director | Just Dial Limited (JUSTDIAL) | — | 2026 |
-| Chief Financial Officer | Reliance Retail Limited | — | — |
-| Deputy Chief Financial Officer | Reliance Retail Ventures Limited | — | — |
-| — | Credit Suisse | — | — |
-| — | Standard Chartered Bank | — | — |
-| — | McKinsey & Company | — | — |
-| — | Peepul Capital | — | — |
 
 ### 5. On the calls
 

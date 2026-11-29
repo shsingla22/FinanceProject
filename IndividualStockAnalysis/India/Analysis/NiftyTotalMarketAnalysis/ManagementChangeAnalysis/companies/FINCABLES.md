@@ -2,19 +2,16 @@
 
 ## FINCABLES — Finolex Cables Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chief Executive Officer ("CEO")** | — (new seat) | Mahesh Viswanathan (internal; from 2026-06-01) | effective | 2026-05-28 |
-| **Chief Financial Officer (CFO)** | Mahesh Viswanathan (moved to another role in the company or group; last day 2026-05-31) | Sachin Naik (external; from 2026-06-01) | effective | 2026-05-28 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Elevation of Mr. Mahesh Viswanathan currently designated as Dy. CEO & Chief Financial Officer (CFO) as Chief Executive Officer ("CEO") of the Company with effect from 1st June 2026.” — [2026-05-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026173205_BM_Quick_Results_Signed_final.pdf) · [2026-05-28 Change in Management](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026181724_BM_Intimation_Final_signed.pdf) · [2026-05-28 General Updates](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026185207_BMIntimation-_Naik_signed.pdf)
-- **Why Mahesh Viswanathan is leaving, in the filing's words:** “Elevation from Dy. CEO & Chief Financial Officer (CFO) to as Chief Executive Officer ("CEO") of the Company” Stays on as: Chief Executive Officer ("CEO") of the Company with effect from 1st June 2026.
-- In the documents: “Appointment of Mr. Sachin Naik as Chief Financial Officer (CFO) of the Company with effect from 1st June 2026.” — [2026-05-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026173205_BM_Quick_Results_Signed_final.pdf) · [2026-05-28 Change in Management](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026181724_BM_Intimation_Final_signed.pdf) · [2026-05-28 General Updates](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026185207_BMIntimation-_Naik_signed.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-05-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026173205_BM_Quick_Results_Signed_final.pdf) · [2026-05-28 Change in Management](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026181724_BM_Intimation_Final_signed.pdf) · [2026-05-28 General Updates](https://nsearchives.nseindia.com/corporate/FINCABLES_28052026185207_BMIntimation-_Naik_signed.pdf)
 
@@ -44,19 +41,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Mahesh Viswanathan** — Chief Financial Officer (CFO), in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
-
-The company's results over the part of the tenure the reports on file cover:
-
-| Mar 2020 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 2,877 | 6,321 | +14.0% a year over 6 years |
-| Operating profit (₹ cr) | 384 | 620 | +8.3% a year over 6 years |
-| PAT (₹ cr) | 391 | 714 | +10.6% a year over 6 years |
-| Operating profit margin (%) | 13.3 | 9.8 | -3.5 pts |
-| ROCE (%) | 20.0 | — | — |
-| ROE (%) | 13.0 | 11.7 | -1.3 pts |
-| Borrowings (₹ cr) | 8.0 | 19.0 | +11 |
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
@@ -69,19 +54,6 @@ The filing's own profile: “Mr. Mahesh Viswanathan is a qualified Chartered Acc
 | Dy. CEO & Chief Financial Officer (CFO) | Finolex Cables Limited (FINCABLES) | — | 2026 |
 | — | Union Carbide India Ltd | — | — |
 | — | Philips Electronics | — | — |
-
-**Sachin Naik** — Chief Financial Officer (CFO). from: external; experience: total 26 years of experience in finance; qualifications: B.com, CMA, SAP, ISB.
-
-The filing's own profile: “Mr. Sachin Naik has done B.com, CMA, SAP, ISB. He has total 26 years of experience in finance. Mr. Naik is currently working as Chief Financial Officer and Head Legal & secretarial of Shalimar Paints Limited. He is a Business Leader with 3 decades of progressive experience in Business Strategy, Investor Relations, Fundraising, Cost Reduction, Corporate Governance, Controllership, Automation & Digital Initiatives with manufacturing organizations. He also has 10 years of experience spearheading the finance function and Proven expertise in optimizing business operations, driving cost control, leading change management initiatives & enhancing efficiency to foster growth.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Chief Financial Officer and Head Legal & secretarial | Shalimar Paints Limited | — | 2026 |
-| — | Supreme Group | — | — |
-| — | UPL Ltd | — | — |
-| — | Shaw Wallace | — | — |
-| — | Wyeth (Pfizer) | — | — |
-| — | RCF Ltd | — | — |
 
 ### 5. On the calls
 

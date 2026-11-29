@@ -2,19 +2,16 @@
 
 ## TARIL — Transformers And Rectifiers (India) Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chief Executive Officer (CEO)** | Mukul Srivastava (resignation; last day 2026-01-07) | Satyen J. Mamtora (internal; from 2026-01-08) | effective | 2026-01-08 |
-| **Chief Financial Officer (Key Managerial Personnel)** | Chanchal Singh Satyandra Rajora (resignation; last day 2026-03-05) | Mehul Shah (from 2026-03-05) | effective | 2026-03-05 |
 
 - **Why Mukul Srivastava is leaving, in the filing's words:** “Due to personal circumstances, I hereby tender my resignation as the CEO of the Company.”
 - In the documents: “Based on the recommendation of the Nomination and Remuneration Committee and Board of Directors, Mr. Satyen J. Mamtora, Managing Director of the Company was appointed as the Chief Executive Officer (CEO) of the Company w.e.f. 08th January, 2026.” — [2026-03-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_05032026130646_OutcomeBM05032026Signed.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144544_OutcomeBM08012026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144934_OutcomeBM08012026.pdf) · +1 more
-- **Why Chanchal Singh Satyandra Rajora is leaving, in the filing's words:** “As is step down as CFO & Advisor to Board from today” Stays on as: Director (Finance) of the Company, designated as Senior Management Personnel.
-- In the documents: “Approved the appointment of Mr. Mehul Shah as the Chief Financial Officer (Key Managerial Personnel) of the Company with effect from 05th March, 2026, pursuant to the recommendation of the Nomination and Remuneration Committee.” — [2026-03-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_05032026130646_OutcomeBM05032026Signed.pdf) · [2026-03-05 Updates](https://nsearchives.nseindia.com/corporate/TRIL_05032026131619_KMPUpdateSEBILODR05032026.pdf) · [2025-11-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08112025191304_OutcomeBM08112025.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-08-29 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TRIL_29082026110809_IntimationofPostalBallot.pdf) · [2026-04-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TRIL_22042026123245_IntimationofPostalBallot.pdf) · [2026-03-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_05032026130646_OutcomeBM05032026Signed.pdf) · [2026-03-05 Updates](https://nsearchives.nseindia.com/corporate/TRIL_05032026131619_KMPUpdateSEBILODR05032026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144544_OutcomeBM08012026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144934_OutcomeBM08012026.pdf) · +3 more
 
@@ -58,20 +55,6 @@ When they took the seat is not in the documents or annual reports on file, so no
 | ROE (%) | 0.3 | 17.3 | +17.0 pts |
 | Borrowings (₹ cr) | 308 | 283 | -25 |
 
-**Chanchal Singh Satyandra Rajora** — Chief Financial Officer (Key Managerial Personnel), date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2020 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 701 | 2,017 | +23.5% a year over 5 years |
-| Operating profit (₹ cr) | 51.0 | 327 | +45.0% a year over 5 years |
-| PAT (₹ cr) | 1.0 | 216 | +193.0% a year over 5 years |
-| Operating profit margin (%) | 7.3 | 16.2 | +8.9 pts |
-| ROCE (%) | 8.0 | 28.0 | +20.0 pts |
-| ROE (%) | 0.3 | 17.3 | +17.0 pts |
-| Borrowings (₹ cr) | 308 | 283 | -25 |
-
 ### 4. Track record — the incoming management
 
 **Satyen J. Mamtora** — Chief Executive Officer (CEO). from: internal.
@@ -79,19 +62,6 @@ When they took the seat is not in the documents or annual reports on file, so no
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Managing Director | Transformers and Rectifiers (India) Limited (TARIL) | — | — |
-
-**Mehul Shah** — Chief Financial Officer (Key Managerial Personnel). experience: over 26 years; qualifications: Mr. Shah is a Chartered Accountant.
-
-The filing's own profile: “Mr. Shah is a Chartered Accountant and a seasoned finance professional with over 26 years of experience in Strategic Accounting, Financial Operations, Fund Management, Budgeting, Compliance, Taxation, and Corporate Governance. He has worked with reputed organisations such as Nirma Limited, Adani Enterprises Limited, Reliance Logistics Private Limited, Arvind Smart Spaces Limited, Gujarat Ambuja Exports Limited, and Asian Granito India Limited, managing key finance and business responsibilities.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| — | Nirma Limited | — | — |
-| — | Adani Enterprises Limited (ADANIENT) | — | — |
-| — | Reliance Logistics Private Limited | — | — |
-| — | Arvind Smart Spaces Limited | — | — |
-| — | Gujarat Ambuja Exports Limited (GAEL) | — | — |
-| — | Asian Granito India Limited | — | — |
 
 ### 5. On the calls
 

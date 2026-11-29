@@ -2,7 +2,7 @@
 
 ## RBLBANK — RBL Bank Ltd.
 
-**Change of control — completed · CFO change**
+**Change of control — completed**
 
 ### 1. What is changing
 
@@ -24,18 +24,6 @@
 **Reg 29 disclosures in the window:** promoters sold 0.0% and bought 60.0%.
 
 *Filings read for the ownership:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_12102026163624_BoardMeetingOutcomeQ2FY2627resultssigned.pdf) · [2026-07-17 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_17072026162201_BoardMeetingOutcome_Q1FY26_27Signed.pdf) · [2026-06-19 Public Announcement-Open Offer](https://nsearchives.nseindia.com/corporate/team_sandeshc_19062026122743_RBLBANK.zip) · [2026-06-19 Updates](https://nsearchives.nseindia.com/corporate/team_bbodade_19062026182333_RBLBANK_update.pdf) · [2026-06-19 Updates](https://nsearchives.nseindia.com/corporate/RBLBANK_19062026185147_PostOfferAdvertisementSigned.pdf) · [2026-06-15 Public Announcement-Open Offer](https://nsearchives.nseindia.com/corporate/team_bbodade_15062026184953_15062026105438_RBL.pdf) · +21 more
-
-| Seat | Outgoing | Incoming | Status | First said on |
-|---|---|---|---|---|
-| **Chief Financial Officer** | Buvanesh Tharashankar (resignation; last day 2025-12-15) | Deepak Ruiya (interim; internal; from 2025-12-30) | effective | 2025-12-15 |
-| **Chief Financial Officer ("CFO") and Key Managerial Personnel ("KMP")** | Deepak Ruiya (interim holder replaced; last day 2026-06-12) | Bhavin Lakhpatwala (external; from 2026-06-12) | effective | 2026-06-12 |
-
-- **Why Buvanesh Tharashankar is leaving, in the filing's words:** “has tendered his resignation in order to pursue opportunities outside the Bank”
-- In the documents: “Pursuant to Regulation 30, Schedule III, Part A, Para A (7) and other applicable provisions of the SEBI Listing Regulations, as amended, we hereby inform you that Mr. Buvanesh Tharashankar, Chief Financial Officer, being Key Managerial Personnel and part of the Senior Management of RBL Bank Limited ("the Bank") has tendered his resignation in order to pursue opportunities outside the Bank.” — [2025-12-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_30122025152518_OutcomeofBMandOtherDisclosure30122025.pdf) · [2025-12-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBLBANK_30122025152957_OutcomeofBMandOtherDisclosure30122025.pdf) · [2025-12-30 Change in Management](https://nsearchives.nseindia.com/corporate/RBLBANK_30122025153312_OutcomeofBMandOtherDisclosure30122025.pdf) · +1 more
-- **Why Deepak Ruiya is leaving, in the filing's words:** “Consequent to the appointment of Mr. Bhavin Lakhpatwala as CFO & KMP of the Bank, Mr. Deepak Ruiya shall cease to be the KMP of the Bank and shall continue as the Deputy CFO of the Bank.” Stays on as: Deputy CFO of the Bank.
-- In the documents: “Pursuant to the applicable provisions of the SEBI Listing Regulations, we wish to inform you that basis the recommendations of the Audit Committee and Nomination and Remuneration Committee of the Board, the Board of Directors of the Bank at its meeting held today i.e. on June 12, 2026, approved the appointment of Mr. Bhavin Lakhpatwala as the Chief Financial Officer ("CFO") and Key Managerial Personnel ("KMP") of the Bank with effect from June 12, 2026.” — [2026-06-12 Appointment](https://nsearchives.nseindia.com/corporate/RBLBANK_12062026194146_ChangeinManagement120626Signed.pdf) · [2026-06-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_12062026195417_SEBIIntimation120626Signed.pdf) · [2026-05-04 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_04052026192140_EGMProceedingsMay42026Signed.pdf) · +1 more
-
-*All 14 filing(s) read for the seats:* [2026-06-12 Appointment](https://nsearchives.nseindia.com/corporate/RBLBANK_12062026194146_ChangeinManagement120626Signed.pdf) · [2026-06-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_12062026195417_SEBIIntimation120626Signed.pdf) · [2026-06-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_05062026185647_BMOutcomeJune052026AppointmentofIDSigned.pdf) · [2026-06-05 Appointment](https://nsearchives.nseindia.com/corporate/RBLBANK_05062026190241_BMOutcomeJune052026AppointmentofIDSigned.pdf) · [2026-05-04 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_04052026192140_EGMProceedingsMay42026Signed.pdf) · [2026-04-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_25042026133558_BoardMeetingOutcome_Q4FY25_26Signed.pdf) · +8 more
 
 ### 2. Financials — the last three years
 
@@ -61,56 +49,40 @@
 
 **Public shareholders of RBL Bank (no prior promoter; the Bank was 'widely held and professionally managed')** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 100% public / promoter-and-group 0.0% → 40% public.
 
-**Buvanesh Tharashankar** — Chief Financial Officer, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2020 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Revenue (₹ cr) | 8,779 | 14,041 | +9.8% a year over 5 years |
-| Financing profit (₹ cr) | -1,025 | -2,847 | — |
-| PAT (₹ cr) | 500 | 717 | +7.5% a year over 5 years |
-| Financing profit margin (%) | -11.7 | -20.3 | -8.6 pts |
-| ROE (%) | 4.7 | 4.6 | -0.1 pts |
-
-**Deepak Ruiya** — Chief Financial Officer ("CFO") and Key Managerial Personnel ("KMP"), in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Revenue (₹ cr) | 14,041 | 14,337 | +2.1% a year over 1 year |
-| Financing profit (₹ cr) | -2,847 | -3,021 | — |
-| PAT (₹ cr) | 717 | 879 | +22.6% a year over 1 year |
-| Financing profit margin (%) | -20.3 | -21.1 | -0.8 pts |
-| ROE (%) | 4.6 | 5.3 | +0.7 pts |
-
 ### 4. Track record — the incoming management
 
 **Emirates NBD Bank (P.J.S.C.)** (strategic buyer) — the incoming owner. Holding after: 60.00%.
 
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** A public joint stock company incorporated under the laws of Dubai, UAE, registered office Baniyas Street, Deira; "a leading banking group in the MENAT (Middle East, North Africa and Türkiye) region with a presence in 13 countries, serving over 9 million active customers"; listed on the Dubai Financial Market; "the leading financial services brand in the UAE"; already operating 3 Indian branches (Mumbai, Chennai, Gurugram); on the call, "the second largest bank in the UAE".
+- **Who controls them:** "ENBD is 56% owned by the Dubai Government via Investment Corporation of Dubai and Dubai Holding Group."
+- **Kind of owner:** strategic buyer in the same industry
+- **Size:** Market capitalization of ~US$ 43 billion as of 15 October 2025; Total Assets ~US$ 296 billion as of 30 June 2025; brand value US$ 3.87 billion; 826 branches and 4,555 ATMs / SDMs
+
+| The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
+|---|---|---|---|
+| Full year 2024 | — | "Net Profit fo r full year 202 4 – US$ 6.25 billion" | — |
+| First half of financial year 2025 (as o… | not stated (international operations contributing almost ~34% of the total income for the Group) | "Net Profits of for the first half of financial year 2025 was ~US$ 3.4 billion" | not stated; "Total Assets were ~US$ 296 billion" |
+
+- **What else they own:** "Liv, the lifestyle digital bank by ENBD"; The Acquirer's India Branch — banking operations in India through the branch mode, licensed under Section 22 of the Banking Regulation Act, 1949, operating through 3 branches in Mumbai, Chennai and Gurugram; Operations in the UAE, Egypt, India, Türkiye, the Kingdom of Saudi Arabia, Singapore, the United Kingdom, Austria, Germany and Bahrain; RBL Bank Limited (60%, from 18 June 2026; RBL results now state "Subsidiary of Emirates NBD Bank P.J.S C")
+- **Their record:** Documents give no earlier acquisitions or their outcomes. They state ENBD "established its first representative office in 2000 in India, and subsequently converted to a branch license in 2017", offering trade finance, treasury, bilateral and syndicated loans and NRI services; "Over the past decade, establishing a larger international presence has formed the core of ENBD's growth and expansion strategy"; group serves individuals, businesses, governments and institutions across retail, corporate, Islamic, investment and private banking, asset management, markets and brokerage; listed on the Dubai Financial Market.
+- **Why they are buying:** "The proposed transaction underscores ENBD's long- term commitment to the Indian market"; "This investment reflects ENBD's confidence in India's fast -growing financial sector, reinforcing India's strategic importance within the India -Middle East -Europe Economic Corridor (IMEC)"; it "brings together ENBD's strong capital base and regional franchise with RBL Bank's established presence and extensive distribution across India."
+- **What they plan for the company:** "The Board of Directors of ENBD and RBL Bank also approved the amalgamation of the India branches of ENBD with and into RBL Bank as required by RBI guidelines", expected after the preferential issuance. The infusion "will significantly strengthen RBL Bank's balance sheet, enhance its Tier -1 capital ratio, and provide long- term growth capital", enabling it "to deepen its deposit franchise and expand its footprint through calibrated branch network expansion." Delisting, name change and dividend: not stated.
+- **Board and management changing with it:** RBL's board approved seeking shareholder approval for "the individual appointments of Mr. Shayne Keith Nelson (DIN: 02191937), Mr. Patrick John Sullivan (DIN: 11710803), Mr. Neeraj Makin (DIN: 11699792), Mr. Manoj Chawla (DIN: 11716190) and Mr. Marwan Mahmood Mohammad Hadi (DIN: 11711479) as Non-Executive Non-Independent Directors (Nominees of Emirates NBD Bank (P.J.S.C))", plus Mr. Suryanarayan Subramanian as Non-Executive Independent Director. RBI approval was required for ENBD-nominated directors and for amending RBL's articles to give effect to "the revised board composition requirements". No change of MD/CEO or CFO is stated: Mr. R. Subramaniakumar is still addressed as Managing Director (CEO) and Mr. Chandan Sinha as Chairman in the June 2026 correspondence.
+- **Stake and price:** 929,134,820 Equity Shares, 60.00% of total paid-up capital, allotted 18 June 2026 by preferential issue at the Subscription Price of ₹280 per share (maximum aggregate ₹268,532,778,080; "primary infusion of approximately USD 3bn (~ INR 26,850 cr)"). Open offer for up to 415,586,443 shares (26% of Expanded Voting Share Capital) at ₹282.38 (₹280 Offer Price plus ₹2.38 Applicable Interest), size ₹117,353,299,774.34 assuming full acceptance: nil tendered, nil accepted, consideration Nil. Post-offer holding 60.00%; public shareholders 619,423,213 shares (40%). Pre-agreement holding Nil (0.00%). Premium to market: not stated; the floor price under Reg 164(1) was ₹277.61 and the registered valuer's fair value ₹277.61 per share, and the IDC "is of the opinion that the Offer Price is fair and reasonable."
+- **Open offer:** price INR 282.38 per share (Offer Price INR 280 plus Applicable Interest INR 2.38), size 26.00% of Expanded Voting Share Capital (up to 415,586,443 shares), completed — nil shares tendered or accepted
+- **How it is paid for:** Payment "payable in cash"; "The Offer Price will be paid in cash by the Acquirer, in accordance with Regulation 9(1)(a) of the SEBI (SAST) Regulations"; open offer backed by an Escrow Amount and/or Bank Guarantees; "100% of the consideration for the Subscription Shares shall be received from the Investor, on or before the date of allotment thereof" and "from the bank account of the Investor". Whether own funds or borrowings, and any pledge: not stated (the Letter of Offer's financial arrangements section is not reproduced).
+- **Approvals:** All "Required Statutory Approvals" were received before the Letter of Offer: RBI Approvals (including prior written consent to acquire up to 74% and not below 51%, and "a dispensation from the RBI with respect to the dilution and glide -path requirement as stipulated under paragraphs 8 and 9 of the Acquisition Guidelines"), CCI Approval, Dual Presence Approval, CBUAE Approval, DPIIT Approval (last received, on 14 May 2026, to hold more than 49% and up to 74%), Foreign Shareholding Restriction Approval, and SEBI/CDSL/NSDL change-of-control approvals for RBL's Banker to an Issue, Merchant Banker and Depository Participant licences; RBI also required approval and shareholder approval for amending RBL's articles on board composition. SEBI issued its observation letter on 13 April 2026. Pending: RBL's application to MSE dated 18 November 2025 for surrender of its Stock Broker License "is currently pending with MSE."
+- **Concerns the documents disclose:** No litigation, penalty or regulatory action against the Acquirer is disclosed. Deal-level matters disclosed: "SEBI, vide e mail dated 22 April 2026, granted an extension for the Open Offer and directed the Acquirer to pay interest at the rate of 10.00% (ten per cent.) per annum for the delay", and the Applicable Interest of ₹2.38 was accordingly paid-in principle to accepted shares (none were tendered); the Acquirer's right to terminate the Investment Agreement and seek SEBI's permission to withdraw the Open Offer if foreign investment limits did not permit at least 51%; the Proportionate Scale Down / Contractual Reduction Mechanism, MPS Cap of 75% and Foreign Shareholding Threshold of 74%; and that the Subscription Shares are "free and clear of all encumbrances except for lock -in as prescribed under the applicable provisions of the SEBI ICDR Regulations". Risk factors are stated to be "limited to this Open Offer, the Underlying Transaction ... and the Acquirer".
+- **What the documents do not say:** ENBD's audited revenue, net worth, capital ratios and asset quality; its record in past bank acquisitions; the glide-path/dilution terms of the RBI dispensation; intentions on dividends, RBL's name, asset sales or further stake changes; shareholder-agreement governance rights.
+- **In the documents:** “Emirates NBD is a leading banking group in the MENAT (Middle East, North Africa and Türkiye) region with a presence in 13 countries, serving over 9 million active customers.”
+
+*The seller:* Public shareholders of RBL Bank (no prior promoter; the Bank was 'widely held and professionally managed') (other), 100% public / promoter-and-group 0.0% → 40% public. Why: “The infusion will significantly strengthen RBL Bank's balance sheet, enhance its Tier-1 capital ratio, and provide long-term growth capital”
+*Dates:* agreement 2025-10-18; public announcement 2025-10-18; approval 2025-11-12; approval 2026-05-14; open offer opens 2026-06-01; other 2026-06-12; completion 2026-06-18
+*The company it is buying:* Mar 2026: revenue ₹14,337 cr (+2.1%), PAT ₹879 cr (+22.6%), ROE 5.3%. *Documents:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_12102026163624_BoardMeetingOutcomeQ2FY2627resultssigned.pdf) · [2026-07-17 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBLBANK_17072026162201_BoardMeetingOutcome_Q1FY26_27Signed.pdf) · [2026-06-19 Public Announcement-Open Offer](https://nsearchives.nseindia.com/corporate/team_sandeshc_19062026122743_RBLBANK.zip) · +24 more · [full detail](companies/RBLBANK.md)
+
 What the documents say about them: “"Emirates NBD is a leading banking group in the MENAT (Middle East, North Africa and Türkiye) region with a presence in 13 countries, serving over 9 million active customers. ENBD is a public joint stock company incorporated in the United Arab Emirates... listed on the Dubai Financial Market with a market capitalization of ~US$ 43 billion... ENBD is 56% owned by the Dubai Government via Investment Corporation of Dubai and Dubai Holding Group." Total assets ~US$ 296 billion; 826 branches, 4,555 ATMs/SDMs; already operates 3 India branches (Mumbai, Chennai, Gurugram) to be amalgamated into RBL Bank.”
-
-**Deepak Ruiya** — Chief Financial Officer (interim). from: internal; experience: over 22 years; qualifications: He is a qualified Chartered Accountant, FRM, and CFA Level 2..
-
-The filing's own profile: “Mr. Deepak Ruiya is a finance professional, and his career spans over 22 years in the banking and financial services sector. He is a qualified Chartered Accountant, FRM, and CFA Level 2. He started his career at BSE as a management trainee and later joined ICICI Lombard, where he managed financial operations. He then moved to Barclays Bank, where he spent 9+ years and was last designated as Vice President – Finance (Corporate & Investment Bank). He joined RBL Bank in 2014 and is currently Deputy Chief Financial Officer.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Deputy Chief Financial Officer | RBL Bank Limited (RBLBANK) | 2023 | — |
-| joined RBL Bank in 2014 | RBL Bank Limited (RBLBANK) | 2014 | — |
-| Vice President – Finance (Corporate & Investment Bank) | Barclays Bank | — | — |
-| managed financial operations | ICICI Lombard | — | — |
-| management trainee | BSE | — | — |
-
-**Bhavin Lakhpatwala** — Chief Financial Officer ("CFO") and Key Managerial Personnel ("KMP"). from: external; experience: over twenty-five years; qualifications: He is a Chartered Accountant.
-
-The filing's own profile: “Mr. Bhavin Lakhpatwala is a seasoned finance leader with over twenty-five years of experience across financial control, business finance, investor relations, and strategic initiatives. In his recent role at HDFC Bank, he was part of the CFO leadership team, driving strategy and playing a key role in significant initiatives, including the HDFC Bank–HDFC Limited merger. He is a Chartered Accountant with a strong track record in building and strengthening finance functions. He has spent over twenty years at HDFC and has been part of the senior management team in the CFO's office.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| part of the CFO leadership team | HDFC Bank (HDFCBANK) | — | — |
-| part of the senior management team in the CFO's office | HDFC | — | — |
 
 ### 5. On the calls
 

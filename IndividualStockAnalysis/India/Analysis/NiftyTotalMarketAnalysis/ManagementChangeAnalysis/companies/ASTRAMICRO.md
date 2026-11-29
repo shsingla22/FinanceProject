@@ -2,19 +2,16 @@
 
 ## ASTRAMICRO — Astra Microwave Products Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director** | S. Gurunatha Reddy (moved to another role in the company or group; last day 2026-09-30) | M. V. Reddy (internal; from 2026-10-01) | effective | 2026-04-03 |
-| **Chief Financial Officer and Key Managerial Personnel** | Rahul Rungta (moved to another role in the company or group; last day 2026-02-11) | Srinivasarao Devathi (from 2026-02-12) | effective | 2026-02-12 |
 
 - **Why S. Gurunatha Reddy is leaving, in the filing's words:** “to oversee the ongoing demerger of the Space and Meteorology business pursuant to the Scheme of Arrangement” Stays on as: Executive Director of the Company (per April 3, 2026 intimation); he subsequently resigned from Directorship also with effect from close of business hours on September 30, 2026, and thereafter shall join Astra Space Technologies Private Limited as a Director.
 - In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company, at its meeting held on August 10, 2026, approved the appointment of Dr. M. V. Reddy (DIN: 00421401), presently serving as the Joint Managing Director, as the Managing Director of the Company with effect from October 1, 2026.” — [2026-04-03 Resignation](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182628_Resignation.pdf) · [2026-04-03 Change in Management](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182749_Resignation.pdf) · [2026-04-03 Press Release](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182957_PressReleasefull.pdf) · +1 more
-- **Why Rahul Rungta is leaving, in the filing's words:** “He has subsequently been appointed as Chief Financial Officer at Astra Space Technologies Private Limited, a wholly owned subsidiary” Stays on as: Chief Financial Officer at Astra Space Technologies Private Limited, a wholly owned subsidiary.
-- In the documents: “Approved the appointment of Mr. Srinivasarao Devathi, Chartered Accountant, as the New Chief Financial Officer and Key Managerial Personnel of the Company with effect from the start of business hours on February 12th, 2026.” — [2026-02-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_12022026143402_OutcomeofBoardMeetingFinal.pdf) · [2026-02-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_12022026144802_OutcomeofBoardMeetingFinal.pdf) · [2026-02-12 Change in Management](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_12022026151833_Changeinkmp.pdf)
 
 *All 12 filing(s) read for the seats:* [2026-08-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_22082026141503_AGMNotice.pdf) · [2026-08-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_10082026131039_OutcomeofBoardMeeting.pdf) · [2026-08-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_10082026131830_OutcomeofBoardMeeting.pdf) · [2026-08-10 Change in Management](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_10082026132949_OutcomeofBoardMeeting.pdf) · [2026-08-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_ROID_95715_KMP_Doc.zip) · [2026-08-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_ROID_95718_KMP_Doc.zip) · +6 more
 
@@ -63,20 +60,6 @@ When they took the seat is not in the documents or annual reports on file, so no
 - Also on file: Chairman at DRREDDY (FY2024–FY2025, annual reports).
 - Also on file: Managing Director at SONATSOFTW (FY2022–FY2022, annual reports).
 
-**Rahul Rungta** — Chief Financial Officer and Key Managerial Personnel, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2020 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 467 | 1,051 | +17.6% a year over 5 years |
-| Operating profit (₹ cr) | 88.0 | 269 | +25.0% a year over 5 years |
-| PAT (₹ cr) | 44.0 | 154 | +28.5% a year over 5 years |
-| Operating profit margin (%) | 18.8 | 25.6 | +6.8 pts |
-| ROCE (%) | 13.0 | 19.0 | +6.0 pts |
-| ROE (%) | 8.1 | 14.0 | +5.9 pts |
-| Borrowings (₹ cr) | 60.0 | 424 | +364 |
-
 ### 4. Track record — the incoming management
 
 **M. V. Reddy** — Managing Director. from: internal; experience: 34 years; qualifications: A Graduate in Engineering (Electronics) and a Post Graduate in Business Administration.
@@ -86,10 +69,6 @@ The filing's own profile: “A Graduate in Engineering (Electronics) and a Post 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Joint Managing Director | Astra Microwave Products Limited (ASTRAMICRO) | — | 2026 |
-
-**Srinivasarao Devathi** — Chief Financial Officer and Key Managerial Personnel. experience: more than 22 years; qualifications: Chartered Accountant.
-
-The filing's own profile: “Mr. Srinivasarao Devathi, Chartered Accountant is a visionary professional with a dynamic career for more than 22 years in Finance & Accounts operations and in the past associated with reputed Companies in senior positions.”
 
 ### 5. On the calls
 

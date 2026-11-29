@@ -2,19 +2,16 @@
 
 ## IRCTC — Indian Railway Catering And Tourism Corporation Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chairman and Managing Director** | Sanjay Kumar Jain (resignation; last day 2026-07-20) | Rahul Himalian (interim; internal; from 2026-07-20) | effective | 2026-06-23 |
-| **Director (Finance) & CFO** | Sudhir Kumar (interim holder replaced; last day 2026-06-15) | Rajneesh Narain (external; from 2026-07-14) | effective | 2026-06-11 |
 
 - **Why Sanjay Kumar Jain is leaving, in the filing's words:** “Reason Of Resignation In Brief: Personal Reasons”
 - In the documents: “In continuation to our earlier communications dated June 23, 2026 and July 16, 2026, it is hereby informed that Shri Sanjay Kumar Jain (DIN: 09629741), ceases to hold the post of Chairman and Managing Director and Key Managerial Personnel of Company w.e.f. July 20, 2026.” — [2026-06-23 General Updates](https://nsearchives.nseindia.com/corporate/IRCTC_23062026162821_STXintimationCMD.pdf) · [2026-06-23 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/IRCTC_ROID_90296_KMP_Doc.zip) · [2026-06-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_15062026190727_STXintimationApptRajneeshNarain.pdf) · +1 more
-- **Why Sudhir Kumar is leaving, in the filing's words:** “has relinquished the additional charge of the post of Director (Finance) w.e.f. June 15, 2026, due to appointment of new incumbent to the post as communicated to the exchanges on June 11, 2026”
-- In the documents: “Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015, it is hereby informed that Board of Directors, at its meeting held on 14th July, 2026 has appointed Shri Rajneesh Narain (DIN: 09759359), Director (Finance), IRCTC as CFO and KMP of the Company w.e.f. 14th July, 2026.” — [2026-06-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_15062026185943_Revised_STXintimationsudhirkumar.pdf) · [2026-06-15 Change in Management](https://nsearchives.nseindia.com/corporate/IRCTC_15062026190148_Revised_STXintimationsudhirkumar.pdf) · [2026-06-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_15062026190727_STXintimationApptRajneeshNarain.pdf) · +1 more
 
 *All 18 filing(s) read for the seats:* [2026-09-29 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IRCTC_29092026183516_SEFilingforProceedingsof27AGM.pdf) · [2026-09-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IRCTC_07092026124109_SEintimationfornotice27thAGM.pdf) · [2026-08-14 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_14082026170946_STXintimationregappointmentSachin_Balkrishna.pdf) · [2026-07-29 General Updates](https://nsearchives.nseindia.com/corporate/IRCTC_29072026165025_STXintimation_AdditionalchargeRahulHimalian.pdf) · [2026-07-20 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_20072026131312_STXintimation_ChangeinBoardComposition.pdf) · [2026-07-16 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_16072026182847_STXintimation_CMD_AdditionalCharge.pdf) · +12 more
 
@@ -61,20 +58,6 @@ The company's results while they held the seat (the year before they took it, to
 - Also on file: Chairman at EIEL (FY2025–FY2025, annual reports).
 - Also on file: CEO at LOTUSDEV (FY2025–FY2025, annual reports).
 
-**Sudhir Kumar** — Director (Finance) & CFO, in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 4,675 | 5,215 | +11.6% a year over 1 year |
-| Operating profit (₹ cr) | 1,551 | 1,666 | +7.4% a year over 1 year |
-| PAT (₹ cr) | 1,315 | 1,393 | +5.9% a year over 1 year |
-| Operating profit margin (%) | 33.2 | 31.9 | -1.3 pts |
-| ROCE (%) | 46.0 | — | — |
-| ROE (%) | 35.9 | 32.3 | -3.6 pts |
-| Borrowings (₹ cr) | 90.0 | 81.0 | -9 |
-
 ### 4. Track record — the incoming management
 
 **Rahul Himalian** — Chairman and Managing Director (interim). from: internal.
@@ -82,16 +65,6 @@ The company's results while they held the seat (the year before they took it, to
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Director (Tourism & Marketing) | Indian Railway Catering and Tourism Corporation Limited (IRCTC) | — | — |
-
-**Rajneesh Narain** — Director (Finance) & CFO. from: external; experience: more than thirty years of experience in the Coal Industry; qualifications: Master of Business Administration (Finance).
-
-The filing's own profile: “Shri Rajneesh Narain (DIN: 09759359), Director (Finance), appointed in Indian Railway Catering & Tourism Corporation Limited (IRCTC) w.e.f. 15.06.2026, has more than thirty years of experience in the Coal Industry. The Board has appointed him as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) w.e.f. 14.07.2026. Prior to his appointment as Director (Finance) in IRCTC, Shri Narain held the charge of Director (Finance) of Northern Coalfields Limited (NCL). He also headed the corporate accounts team of South Eastern Coalfields Limited (SECL), a subsidiary company of Coal India Limited (CIL), apart from handling other crucial responsibilities including business diversification.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Director (Finance) | Northern Coalfields Limited (NCL) | — | — |
-| headed the corporate accounts team | South Eastern Coalfields Limited (SECL) | — | — |
-| Chief Financial Officer (CFO) | Chhattisgarh East Railway Limited (CERL) / Chhattisgarh East West Railway Limited (CEWRL) | — | — |
 
 ### 5. On the calls
 

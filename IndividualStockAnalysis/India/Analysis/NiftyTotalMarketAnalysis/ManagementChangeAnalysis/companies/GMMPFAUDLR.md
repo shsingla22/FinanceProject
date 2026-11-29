@@ -2,17 +2,14 @@
 
 ## GMMPFAUDLR — GMM Pfaudler Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Group Chief Financial Officer and Key Managerial Personnel** | Alexander Poempner (resignation; last day 2026-11-03) | Ankit Nayyar (internal; from 2026-11-04) | effective | 2026-09-15 |
 | **Group Chief Executive Officer & Key Managerial Personnel (KMP)** | — (new seat) | Gregory Gelhaus (promoter family; from 2026-05-21) | effective | 2026-05-21 |
 
-- **Why Alexander Poempner is leaving, in the filing's words:** “Having considered the next phase of my professional career, I have decided to pursue opportunities outside the GMM Pfaudler Group.” Stays on as: Will continue with the organization until December 31, 2026, to ensure an orderly handover and provide transition support.
-- In the documents: “Mr. Ankit Nayyar assumed office as Group Chief Financial Officer and Key Managerial Personnel of the Company, effective November 4, 2026, pursuant to Mr. Alexander Poempner's request for early relieving owing to personal exigencies.” — [2026-09-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_15092026164140_BMOUTCOME15SEPT2026.pdf) · [2026-09-15 Resignation](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_15092026165021_BMOUTCOME15SEPT2026.pdf) · [2026-09-15 Appointment](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_15092026170558_BMOUTCOME15SEPT2026.pdf) · +1 more
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Appointment of Mr. Gregory Gelhaus as Group Chief Executive Officer & Key Managerial Personnel (KMP) with effect from May 21, 2026, subject to ratification by shareholders at ensuing 63rd Annual General Meeting.” — [2026-05-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_21052026161653_OutcomeMay212026.pdf) · [2026-05-21 Change in Management](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_21052026162217_Reg_30_ocred.pdf) · [2026-05-21 Press Release](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_21052026162422_Pressreleasemay212026signed.pdf) · +1 more
 
@@ -44,34 +41,9 @@
 
 ### 3. Track record — the outgoing management
 
-**Alexander Poempner** — Group Chief Financial Officer and Key Managerial Personnel, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 1,001 | 3,524 | +28.6% a year over 5 years |
-| Operating profit (₹ cr) | 139 | 403 | +23.7% a year over 5 years |
-| PAT (₹ cr) | 64.0 | 52.0 | -4.1% a year over 5 years |
-| Operating profit margin (%) | 13.9 | 11.4 | -2.5 pts |
-| ROCE (%) | 15.0 | 14.0 | -1.0 pts |
-| ROE (%) | 15.8 | 4.3 | -11.5 pts |
-| Borrowings (₹ cr) | 633 | 1,041 | +408 |
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
-
-**Ankit Nayyar** — Group Chief Financial Officer and Key Managerial Personnel. from: internal; experience: nearly two decades; qualifications: Chartered Accountant, Masters' in Accounting & Finance from Manchester Business School (UK) and B.Com from Shri Ram College of Commerce.
-
-The filing's own profile: “Ankit Nayyar was appointed Group Chief Financial Officer of GMM Pfaudler with effect from November 4, 2026. Prior to his appointment, he served as Deputy Chief Financial Officer from May 2026. Ankit brings nearly two decades of experience across pharmaceuticals, specialty chemicals, manufacturing and financial services. Most recently, as CFO of PI Health Sciences, he led global finance operations, M&A, deal structuring, and operational scaleup. He also played a key role in the Monsanto – Bayer integration, building finance capabilities and governance at Bayer & Monsanto India. Earlier, he held leadership roles at Pfizer, MSCI and Tata AIG Life Insurance.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Deputy Chief Financial Officer | GMM Pfaudler Limited (GMMPFAUDLR) | 2026 | 2026 |
-| Chief Financial Officer | PI Health Sciences | — | — |
-| key role in the Monsanto – Bayer integration, building finance capabilities and governance | Bayer & Monsanto India | — | — |
-| leadership roles | Pfizer (PFIZER) | — | — |
-| leadership roles | MSCI | — | — |
-| leadership roles | Tata AIG Life Insurance | — | — |
 
 **Gregory Gelhaus** — Group Chief Executive Officer & Key Managerial Personnel (KMP). from: promoter family; qualifications: Mr. Gelhaus holds a BBA in Accounting from the Ross School of Business at the University of Michigan and an MBA with concentrations in Finance and Marketing from the Wharton School at the University of Pennsylvania. Mr. Gelhaus is a Certified Public Accountant (CPA) in the State of New York in the United States..
 

@@ -2,7 +2,7 @@
 
 ## VIPIND — V.I.P. Industries Ltd.
 
-**Change of control — completed · CFO change**
+**Change of control — completed**
 
 ### 1. What is changing
 
@@ -23,18 +23,6 @@
 **Reg 29 disclosures in the window:** promoters sold 26.07% and bought 0.0%; outside acquirers at 10% or more: Multiples Private Equity Fund IV 10.9% (2025-12-31); Multiples Private Equity Gift Fund IV 12.02% (2025-12-31).
 
 *Filings read for the ownership:* [2026-05-15 General Updates](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_15052026201134_VIP_-_Presentation_Outcome_Final.pdf) · [2025-09-29 Disclosure under SEBI Takeover Re…](https://nsearchives.nseindia.in/corporate/team_sandeshc_29092025111652_Disclosure.pdf) · [2025-09-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_23092025151015_SEupload1stBM.pdf) · [2025-08-26 General Updates](https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_26082025221419_SEupload_Reg_30_CCI_26082025.pdf)
-
-| Seat | Outgoing | Incoming | Status | First said on |
-|---|---|---|---|---|
-| **Chief Financial Officer** | Manish Desai (moved to another role in the company or group; last day 2026-03-10) | Rahul Poddar (external; from 2026-03-11) | effective | 2026-03-10 |
-| **Chief Financial Officer (CFO)** | Rahul Poddar (resignation; last day 2026-08-31) | Narayan Saraf (external; from 2026-09-01) | effective | 2026-08-03 |
-
-- **Why Manish Desai is leaving, in the filing's words:** “Relinquishment of position as Chief Financial Offcer and Key Managerial Personnel pursuant to his new role within the organization.” Stays on as: continues in the employment of the Company pursuant to his new role within the organisation.
-- In the documents: “Mr. Manish Desai, has relinquished his position as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company, effective from the close of business of March 10, 2026.” — [2026-08-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026133526_SEuploadChangeinmanagement.pdf) · [2026-08-03 Change in Management](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026133715_SEuploadChangeinmanagement.pdf) · [2026-05-15 General Updates](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_15052026201134_VIP_-_Presentation_Outcome_Final.pdf) · +1 more
-- **Why Rahul Poddar is leaving, in the filing's words:** “I hereby tender my resignation from the position of Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of V.I.P. Industries Limited due to personal reasons and family commitments.”
-- In the documents: “Further, the Board of Directors of the Company, upon the recommendation of the Nomination and Remuneration Committee and Audit Committee has approved appointment of Mr. Narayan Saraf as Chief Financial Officer (CFO) and Key Managerial Personnel of the Company w.e.f September 1, 2026.” — [2026-08-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026133526_SEuploadChangeinmanagement.pdf) · [2026-08-03 Change in Management](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026133715_SEuploadChangeinmanagement.pdf) · [2026-08-03 Appointment](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026134715_SEuploadChangeinmanagement.pdf) · +1 more
-
-*All 15 filing(s) read for the seats:* [2026-08-12 General Updates](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_12082026181020_SEupload.pdf) · [2026-08-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026133526_SEuploadChangeinmanagement.pdf) · [2026-08-03 Change in Management](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026133715_SEuploadChangeinmanagement.pdf) · [2026-08-03 Appointment](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026134715_SEuploadChangeinmanagement.pdf) · [2026-08-03 Resignation](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026135628_SEuploadChangeinmanagement.pdf) · [2026-08-03 Appointment](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_03082026140025_SEuploadChangeinmanagement.pdf) · +9 more
 
 ### 2. Financials — the last three years
 
@@ -64,73 +52,33 @@
 
 **Dilip Piramal / Piramal family promoter group entities — DGP Securities Ltd, Piramal Vibhuti Investment Ltd, Kemp & Company Ltd, Kiddy Plast Ltd, Alcon Finance & Investments Ltd** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 49.73% promoter & group as at 2025-09-30 (sellers sold 26.07% of capital) → 42.35% promoter & group as at 2025-12-31 (now including Multiples); DGP Securities 17.07%, Alcon/Kiddy Plast/Kemp/Piramal Vibhuti 0.01% each.
 
-**Manish Desai** — Chief Financial Officer, in the seat since FY2024 per the annual reports on file.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2023 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 2,082 | 2,178 | +2.3% a year over 2 years |
-| Operating profit (₹ cr) | 317 | 88.0 | -47.3% a year over 2 years |
-| PAT (₹ cr) | 152 | -69.0 | profit to loss |
-| Operating profit margin (%) | 15.2 | 4.0 | -11.2 pts |
-| ROCE (%) | 28.0 | -2.0 | -30.0 pts |
-| ROE (%) | 23.7 | -11.2 | -34.9 pts |
-| Borrowings (₹ cr) | 352 | 751 | +399 |
-
-**Rahul Poddar** — Chief Financial Officer (CFO), in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 2,178 | 1,858 | -14.7% a year over 1 year |
-| Operating profit (₹ cr) | 88.0 | -241 | profit to loss |
-| PAT (₹ cr) | -69.0 | -338 | — |
-| Operating profit margin (%) | 4.0 | -13.0 | -17.0 pts |
-| ROCE (%) | -2.0 | -29.0 | -27.0 pts |
-| ROE (%) | -11.2 | -117 | -105.8 pts |
-| Borrowings (₹ cr) | 751 | 738 | -13 |
-
 ### 4. Track record — the incoming management
 
 **Multiples Private Equity Fund IV and Multiples Private Equity Gift Fund IV ("Multiples Group"), with PACs Samvibhag Securities Private Limited, Mithun Padam Sacheti, Siddhartha Sacheti, Profitex Shares and Securities Private Limited** (private-equity fund) — the incoming owner. Holding after: 22.92% (Fund IV 10.9% + Gift Fund IV 12.02% as at 2025-12-31).
 
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** Indian private-equity funds of Multiples, described in the documents as a "USD 3 bn PE fund manager" founded in 2009 by Renuka Ramnath, who previously served as MD & CEO of ICICI Venture, "building it into one of India's largest private equity funds". Disclosures are filed by Multiples Alternate Asset Management Private Limited. The PACs include the Sacheti brothers and two private investment companies; their businesses are not stated.
+- **Who controls them:** Not stated. The documents name Multiples Alternate Asset Management Private Limited as the entity filing the takeover disclosure for the Acquirers and PACs, and Renuka Ramnath as Multiples' founder, but no ultimate parent, sponsor or beneficial owner of the funds is disclosed.
+- **Kind of owner:** private-equity or financial sponsor
+- **Size:** "USD 3 bn PE fund manager" (Multiples; as stated in the 23 September 2025 director profile, no year given). No revenue, assets or net worth of the Acquirers or PACs is stated.
+- **Their record:** Multiples was founded in 2009 by Renuka Ramnath, who has "over 32 plus years of experience in the Indian financial sector across private equity, investment banking and structured finance" and previously built ICICI Venture into "one of India's largest private equity funds". Sridhar Sankararaman has two decades in financial services, 15 in private equity, joining Multiples near inception. No earlier acquisitions, portfolio outcomes or other listed companies they run are stated.
+- **Why they are buying:** In the documents' words, the transaction is "the execution of a share purchase agreement ("SPA") whereby certain members of the promoter and promoter group of the Company ("Sellers") have agreed to sell up to 4,54,46,305 equity shares in the Company to certain purchasers ("Purchasers")" and "acquisition of management and control of the Company by certain Purchasers resulting in an open offer". No commercial rationale is stated.
+- **What they plan for the company:** No acquirer statement of intent is in these documents. The May 2026 company investor presentation sets out a post-change-of-control agenda: "Stabilizing the Ship" (team build-out, re-energizing the channel, "Reset brand & pricing guardrails", "Balance sheet repair", channel inventory optimization), then "Re-start Growth" and "Stronger Growth" to "Regain lost market share". Merger, delisting, name change, dividend and asset plans: not stated.
+- **Board and management changing with it:** Multiples Group "have the right to nominate majority of the directors". Appointed 23 September 2025: Renuka Ramnath (Additional Director, Non-Executive Non-Independent, and Chairperson), Sridhar Sankararaman (Non-Executive Non-Independent), Shalini D. Piramal (Non-Executive Non-Independent), Rajendra Agarwal (Independent, five years). Resigned same day: Dilip Piramal as Chairman (made Chairman Emeritus for life, honorary, unpaid, not a Board member), Radhika Piramal as Vice-Chairperson/Executive Director, Ashish Saha as Executive Director (continues as Senior Vice President – Manufacturing & New Projects), Ramesh Damani as Independent Director. Investor presentation: "Atul Jain appointed as new CEO", end of Sep'2025. CFO signing the May 2026 filing is Rahul Poddar; no CFO change is stated.
+- **Stake and price:** SPA dated 13 July 2025 covers sale of "up to 4,54,46,305 equity shares". Disclosed acquisition on 26 September 2025: Acquirer 1 28,58,544 shares (2.01%), Acquirer 2 31,52,461 (2.22%), PAC 1 22,12,517 (1.56%), PAC 2 83,277 (0.06%), PAC 3 83,277 (0.06%); total 83,90,076 shares (5.91%) from nil before, all at INR 388.00 per share, by open market purchase. Per the question's framing, on completion in December 2025 promoter sellers offloaded 26.07% and Multiples' funds bought 18.68%, holding 22.92%. Premium to market and total deal value: not stated.
+- **Open offer:** price not stated, size not stated, not stated (detailed public statement published July 18, 2025; offer period ongoing as at the Reg 18(6) disclosure of September 26, 2025)
+- **How it is paid for:** Not stated.
+- **Approvals:** "the Competition Commission of India vide its letter dated August 26, 2025 has granted its approval in regard to the above-mentioned transaction. The consummation of the transaction remains subject to satisfaction of other conditions precedent as set out in the SPA." An open offer followed, with a detailed public statement published on 18 July 2025; its result is not stated in these documents.
+- **Concerns the documents disclose:** None stated. The documents record only that the newly appointed directors "are not debarred from holding office of director by virtue of any order by the Securities and Exchange Board of India or any other such authority", and that Ramesh Damani confirmed "there is no other material reason other than as mentioned in his resignation letter" for stepping down. No litigation, penalty, regulatory action or encumbrance on the acquirers is disclosed.
+- **What the documents do not say:** Multiples' fund vintage, holding period and exit intent; track record and returns of past control deals; its other portfolio companies; how the purchase was funded; open-offer outcome; any capital infusion, promoter lock-in or governance terms in the Shareholders' Agreement.
+- **In the documents:** “He joined Multiples (USD 3 bn PE fund manager) close to its inception in 2009.”
+
+*The seller:* Dilip Piramal / Piramal family promoter group entities — DGP Securities Ltd, Piramal Vibhuti Investment Ltd, Kemp & Company Ltd, Kiddy Plas… (founder family), 49.73% promoter & group as at 2025-09-30 (sellers sold 26.0… → 42.35% promoter & group as at 2025-12-31 (now including Mul….
+*Dates:* agreement 2025-07-13; public announcement 2025-07-18; approval 2025-08-26; other 2025-09-23; block deal 2025-09-26; block deal 2025-12-26; completion 2025-12-31
+*The company it is buying:* Mar 2026: sales ₹1,858 cr (-14.7%), operating margin -13.0%, PAT ₹-338 cr (-389.9%), ROCE -29.0%. *Documents:* [2026-05-15 General Updates](https://nsearchives.nseindia.com/corporate/VIPINDUSTRIES_15052026201134_VIP_-_Presentation_Outcome_Final.pdf) · [2025-09-29 Disclosure under SEBI Takeover Re…](https://nsearchives.nseindia.in/corporate/team_sandeshc_29092025111652_Disclosure.pdf) · [2025-09-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_23092025151015_SEupload1stBM.pdf) · +1 more · [full detail](companies/VIPIND.md)
+
 What the documents say about them: “Multiples is described as a "USD 3 bn PE fund manager". Its founder Ms. Renuka Ramnath "has over 32 plus years of experience in the Indian financial sector across private equity, investment banking and structured finance. She previously served as MD & CEO of ICICI Venture, building it into one of India's largest private equity funds before founding Multiples in 2009." Mr. Sridhar Sankararaman, a chartered accountant with two decades in financial services including 15 years in private equity, "joined Multiples... close to its inception in 2009." Multiples Group holds the right to nominate a majority of the Company's directors.”
-
-**Rahul Poddar** — Chief Financial Officer. from: external; experience: over 20 years; qualifications: Chartered Accountant.
-
-The filing's own profile: “Mr. Rahul Poddar is a Chartered Accountant with over 20 years of diversified and broad experience in business operations and finance across customer-centric retail, manufacturing, and e-commerce sectors. He brings deep expertise in strategy and financial management, internal controls, finance and accounts, ERP implementation, digital transformation, and treasury management. Prior to joining the Company, Mr. Poddar served as Group Controller at Reliance Retail Ventures Limited and as Chief Financial Officer, Reliance Jewels at Reliance Retail Ltd.. Earlier in his career, he held senior finance leadership positions at Alstom Transport India and Titan Company Ltd.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Group Controller | Reliance Retail Ventures Limited | — | — |
-| Chief Financial Officer, Reliance Jewels | Reliance Retail Ltd. | — | — |
-| senior finance leadership positions | Alstom Transport India | — | — |
-| senior finance leadership positions | Titan Company Ltd. (TITAN) | — | — |
-
-**Narayan Saraf** — Chief Financial Officer (CFO). from: external; experience: over 25 years; qualifications: CA, CWA, CIMA and have completed Advanced Management Program from Harvard.
-
-The filing's own profile: “Mr. Narayan Saraf is a CA, CWA, CIMA and have completed Advanced Management Program from Harvard with over 25 years of leadership experience across the consumer, healthcare, and energy sectors. He joins us from J.B. Chemicals & Pharmaceuticals Ltd., a KKR-backed company that has undergone significant transformation in the recent past. Additionally, he has held senior finance leadership positions at organizations including Thermo Fisher Scientific, CIPLA, and Hindustan Unilever, where he has consistently driven sustainable growth, profitability enhancement, and governance excellence.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| — | J.B. Chemicals & Pharmaceuticals Limited | — | — |
-| senior finance leadership positions | Thermo Fisher Scientific | — | — |
-| senior finance leadership positions | CIPLA (CIPLA) | — | — |
-| senior finance leadership positions | Hindustan Unilever (HINDUNILVR) | — | — |
-
-Results of **JBCHEPHARM** while they were CFO there (annual reports on file show the seat FY2024–FY2026):
-
-| Mar 2023 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 3,149 | 4,148 | +9.6% a year over 3 years |
-| Operating profit (₹ cr) | 696 | 1,107 | +16.7% a year over 3 years |
-| PAT (₹ cr) | 410 | 709 | +20.0% a year over 3 years |
-| Operating profit margin (%) | 22.1 | 26.7 | +4.6 pts |
-| ROCE (%) | 22.0 | 25.0 | +3.0 pts |
-| ROE (%) | 16.5 | 17.0 | +0.5 pts |
-| Borrowings (₹ cr) | 572 | 4.0 | -568 |
 
 ### 5. On the calls
 

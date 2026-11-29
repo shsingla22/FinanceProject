@@ -2,19 +2,16 @@
 
 ## GAIL — GAIL (India) Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chairman and Managing Director** | Sandeep Kumar Gupta (retirement; last day 2026-02-28) | Deepak Gupta (internal; from 2026-03-01) | effective | 2026-02-12 |
-| **Director (Finance) & Chief Financial Officer** | R K Jain (retirement; last day 2026-06-30) | Satish Kumar Sinha (internal; from 2026-07-01) | effective | 2026-06-22 |
 
 - **Why Sandeep Kumar Gupta is leaving, in the filing's words:** “ceased to be Chairman and Managing Director of the Company w.e.f. 01.03.2026 consequent upon his superannuation on 28.02.2026 from the services of GAIL”
 - In the documents: “Shri Deepak Gupta (DIN 09503339 ) has assumed the charge as Chairman and Managing Director of the Company w.e.f. 01.03.2026.” — [2026-05-27 General Updates](https://nsearchives.nseindia.com/corporate/Himanshugail_27052026180843_AdditionalCharge_Signed.pdf) · [2026-03-01 Retirement](https://nsearchives.nseindia.com/corporate/DEVIKA_01032026110712_CMD_Supperanuation.pdf) · [2026-03-01 Appointment](https://nsearchives.nseindia.com/corporate/DEVIKA_01032026110929_Letter_Head_-_CMD_Appointment.pdf) · +1 more
-- **Why R K Jain is leaving, in the filing's words:** “ceased to be a Director of the Company w.e.f. 01.07.2026 upon his superannuation on 30.06.2026”
-- In the documents: “Shri Satish Kumar Sinha (DIN 10528036) assumed the charge as an Additional Director of the Company w.e.f. 01.07.2026 to hold the post of Director (Finance) & Chief Financial Officer.” — [2026-07-01 Appointment](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026104830_1.pdf) · [2026-07-01 Appointment](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026104956_1.pdf) · [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026105156_1.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-08-13 Change in Management](https://nsearchives.nseindia.com/corporate/Himanshugail_13082026105702_Letter_Nomination_ID130826_signed.pdf) · [2026-07-01 Appointment](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026104830_1.pdf) · [2026-07-01 Appointment](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026104956_1.pdf) · [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026105156_1.pdf) · [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026105245_1.pdf) · [2026-07-01 Press Release](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026142526_Press_Release.pdf) · +5 more
 
@@ -63,29 +60,6 @@ The company's results while they held the seat (the year before they took it, to
 - Also on file: Chairman at MGL (FY2024–FY2025, annual reports).
 - Also on file: Chairman at PETRONET (FY2023–FY2023, annual reports).
 
-**R K Jain** — Director (Finance) & Chief Financial Officer, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 57,372 | 141,598 | +19.8% a year over 5 years |
-| Operating profit (₹ cr) | 7,245 | 11,510 | +9.7% a year over 5 years |
-| PAT (₹ cr) | 6,143 | 7,582 | +4.3% a year over 5 years |
-| Operating profit margin (%) | 12.6 | 8.1 | -4.5 pts |
-| ROCE (%) | 13.0 | 10.0 | -3.0 pts |
-| ROE (%) | 11.6 | 8.5 | -3.1 pts |
-| Borrowings (₹ cr) | 7,873 | 24,831 | +16,958 |
-
-- Also on file: CFO at BIKAJI (FY2023–FY2025, annual reports).
-- Also on file: Chairman at FIEMIND (FY2022–FY2026, annual reports).
-- Also on file: Managing Director at FIEMIND (FY2022–FY2026, annual reports).
-- Also on file: Managing Director at KSB (FY2023–FY2025, annual reports).
-- Also on file: Chairman at NAZARA (FY2021–FY2021, annual reports).
-- Also on file: CFO at PNBHOUSING (FY2022–FY2022, annual reports).
-- Also on file: CEO at SUPRIYA (FY2023–FY2024, annual reports).
-- Also on file: CFO at SUPRIYA (FY2023–FY2023, annual reports).
-
 ### 4. Track record — the incoming management
 
 **Deepak Gupta** — Chairman and Managing Director. from: internal; experience: more than 35 years; qualifications: Mechanical Engineer from Delhi College of Engineering.
@@ -99,17 +73,6 @@ The filing's own profile: “Shri Deepak Gupta, Mechanical Engineer from Delhi C
 | Chairman | Maharashtra Natural Gas Limited and Green Gas Limited | — | — |
 | Chairman | Talcher Fertilizers Ltd. | — | — |
 | Director | ONGC Petro-additions Limited (OPaL) & South-East Asia Gas Pipeline Company Limited (SEAGP) | — | — |
-
-**Satish Kumar Sinha** — Director (Finance) & Chief Financial Officer. from: internal; experience: over three decades; qualifications: a Commerce Graduate and a qualified Cost and Management Accountant.
-
-The filing's own profile: “Shri Satish Kumar Sinha is a Commerce Graduate and a qualified Cost and Management Accountant, with over three decades of rich and diverse experience in the oil and gas sector. He joined GAIL (India) Limited in 1994 as a Management Trainee (Finance & Accounts) and has since held several key positions across core finance functions. Over the course of his career, he has gained extensive experience across the entire spectrum of finance functions at both operational and corporate levels. Prior to joining the Board, he was serving as Executive Director (Finance & Accounts). He has also served on the Board of GAIL Global Singapore Pte Limited and GAIL Mangalore Petrochemicals Limited, contributing to key strategic and operational milestones.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Executive Director (Finance & Accounts) | GAIL (India) Limited (GAIL) | — | 2026 |
-| Management Trainee (Finance & Accounts) | GAIL (India) Limited (GAIL) | 1994 | — |
-| served on the Board | GAIL Global Singapore Pte Limited | — | — |
-| served on the Board | GAIL Mangalore Petrochemicals Limited | — | — |
 
 ### 5. On the calls
 

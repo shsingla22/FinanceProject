@@ -2,36 +2,16 @@
 
 ## WAAREEENER — Waaree Energies Ltd.
 
-**Within the promoter family / group · CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Within the promoter family / group.** Promoter Chimanlal Tribhuvandas Doshi gifted 44.14% of Waaree Energies (12,69,82,903 shares) to the C.T. Doshi Family Trust by inter se transfer on 2026-07-16, and on 2026-08-06 gifted 99.9995% of promoter company Waaree Sustainable Finance Pvt Ltd, an indirect transfer of a further 18.34%. SEBI exempted it from open offer. Hitesh Chimanlal Doshi is Managing Trustee.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | Mr. Chimanlal Tribhuvandas Doshi | founder family | 45.78% | 1.63% |
-| Incoming | C.T. Doshi Family Trust (Managing Trustee: Hitesh Chimanlal Doshi) | founder family member | — | 44.14% direct, plus 18.34% indirect through Waaree Sustainable Finance Private Limited |
-
-- mode: gift or inheritance · deal value NA, as the transfer has been carried out by way of an off-market gift of shares · control does not change
-- Why the seller is selling, in their words: “The said transfer intends to streamline succession and smooth intergenerational transfer of wealth and further promote the welfare of the family and does not affect the interests of the public shareholders of the Target Company.”
-- Dates: approval 2026-07-03; public announcement 2026-07-09; completion 2026-07-16; other 2026-07-17; completion 2026-08-06; other 2026-08-07
-- In the documents: “We, C.T. Doshi Family Trust (the "Acquirer Trust"), a member of the Promoter Group of the Target Company, have acquired 12,69,82,903 equity shares, constituting 44.14% of the total equity share capital of the Target Company, by way of gift through an inter se transfer from Mr. Chimanlal Tribhuvandas Doshi.”
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 64.22% (2025-09-30) → 64.22% (2025-12-31) → 64.19% (2026-03-31) → 64.12% (2026-06-30) → 64.12% (2026-09-30)
-**Reg 29 disclosures in the window:** promoters sold 44.14% and bought 88.28%.
-
-*Filings read for the ownership:* [2026-08-07 Disclosure under SEBI Takeover Re…](https://nsearchives.nseindia.com/corporate/team_bbodade_07082026191945_WAAREEENER.pdf) · [2026-07-17 Disclosure under SEBI Takeover Re…](https://nsearchives.nseindia.com/corporate/team_bbodade_17072026192355_WAAREEENER.pdf) · [2025-09-17 Updates](https://nsearchives.nseindia.in/corporate/WAAREE_17092025182620_OFSIntimation_signed.pdf) · [2025-09-09 Updates](https://nsearchives.nseindia.in/corporate/WAAREE_09092025130815_Reclassificationintimation_signed.pdf)
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Whole – Time Director and Chief Executive Officer** | Amit Ashok Paithankar (resignation; last day 2026-03-20) | Jignesh Devchandbhai Rathod (internal; from 2026-03-21) | effective | 2025-12-29 |
-| **Chief Financial Officer** | Sonal Shrivastava (resignation; last day 2026-03-20) | Abhishek Pareek (internal; from 2026-03-21) | effective | 2026-03-20 |
 
 - **Why Amit Ashok Paithankar is leaving, in the filing's words:** “I will be joining Saarv Solutions Private Limited as a cofounder. I am willing to stay the duration of my notice period or exit at a mutually convenient date.”
 - In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, approved the appointment of Mr. Jignesh Devchandbhai Rathod (presently CEO – Designate) as Whole -Time Director and Chief Executive Officer of the Company w.e.f. Saturday, March 21, 2026, subject to the approval of the shareholders.” — [2025-12-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/WAAREE_29122025200932_OutcomeofBoardMeeting_signed.pdf) · [2025-12-29 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_29122025201548_OutcomeofBoardMeeting_signed.pdf) · [2025-12-29 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_29122025202008_OutcomeofBoardMeeting_signed.pdf) · +1 more
-- **Why Sonal Shrivastava is leaving, in the filing's words:** “not stated”
-- In the documents: “Based on the recommendation of the Nomination and Remuneration Committee and approval of Audit Committee, approved the appointment of Mr. Abhishek Pareek (presently Group Head Finance) as Chief Financial Officer and Key Managerial Personnel of the Company, to hold office w.e.f. Saturday, March 21, 2026.” — [2026-03-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/WAAREE_20032026202628_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_20032026203248_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Appointment](https://nsearchives.nseindia.com/corporate/WAAREE_20032026203721_OutcomeofBoardMeeting_signed.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-03-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/WAAREE_20032026202628_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_20032026203248_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Appointment](https://nsearchives.nseindia.com/corporate/WAAREE_20032026203721_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_20032026204437_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Appointment](https://nsearchives.nseindia.com/corporate/WAAREE_20032026204932_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Change in Management](https://nsearchives.nseindia.com/corporate/WAAREE_20032026205216_OutcomeofBoardMeeting_signed.pdf) · +5 more
 
@@ -61,23 +41,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Mr. Chimanlal Tribhuvandas Doshi** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 45.78% → 1.63%.
-
 **Amit Ashok Paithankar** — Whole – Time Director and Chief Executive Officer, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
-
-The company's results over the part of the tenure the reports on file cover:
-
-| Mar 2024 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 11,398 | 14,444 | +26.7% a year over 1 year |
-| Operating profit (₹ cr) | 1,574 | 2,722 | +72.9% a year over 1 year |
-| PAT (₹ cr) | 1,274 | 1,928 | +51.3% a year over 1 year |
-| Operating profit margin (%) | 13.8 | 18.8 | +5.0 pts |
-| ROCE (%) | 35.0 | 39.0 | +4.0 pts |
-| ROE (%) | 31.2 | 20.3 | -10.9 pts |
-| Borrowings (₹ cr) | 553 | 1,199 | +646 |
-
-**Sonal Shrivastava** — Chief Financial Officer, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -93,10 +57,6 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**C.T. Doshi Family Trust (Managing Trustee: Hitesh Chimanlal Doshi)** (founder family member) — the incoming owner. Holding after: 44.14% direct, plus 18.34% indirect through Waaree Sustainable Finance Private Limited.
-
-What the documents say about them: “"We, C.T. Doshi Family Trust (the 'Acquirer Trust'), are holding equity shares of the Target Company and are promoter and member of the Promoter Group of the Target Company." Office at 11th Floor, Commerz 2, Oberoi Garden City, Goregaon, Mumbai. Acting through Hitesh Chimanlal Doshi, Managing Trustee. It also acquired 1,99,999 shares (99.9995%) of Waaree Sustainable Finance Private Limited ("WSFPL"), "a private limited company and promoter of the Target Company", which "holds 5,27,67,331 equity shares of the Target Company, constituting 18.34% of the total equity share capital".”
-
 **Jignesh Devchandbhai Rathod** — Whole – Time Director and Chief Executive Officer. from: internal; experience: over 18 years; qualifications: holds a bachelor’s degree of engineering from the Gujarat University, a master’s degree business administration for working executives from SVKM’s NMIMS and also holds a Doctorate (Ph.D.) in Business Administration from the Xavier Institute of Business Management Studies (XIBMS).
 
 The filing's own profile: “Mr. Jignesh Rathod holds a bachelor’s degree of engineering from the Gujarat University, a master’s degree business administration for working executives from SVKM’s NMIMS and also holds a Doctorate (Ph.D.) in Business Administration from the Xavier Institute of Business Management Studies (XIBMS). He has been associated with our Company since November 28, 2007. He is currently responsible for overseeing the operational functions at the factories of the Company.”
@@ -105,16 +65,6 @@ The filing's own profile: “Mr. Jignesh Rathod holds a bachelor’s degree of e
 |---|---|---|---|
 | Director – Operations | Waaree Energies Limited (WAAREEENER) | — | 2025 |
 | Chief Executive Officer – Designate (“CEO-Designate”) | Waaree Energies Limited (WAAREEENER) | 2025 | 2026 |
-
-**Abhishek Pareek** — Chief Financial Officer. from: internal; experience: ~20 years; qualifications: He is a Qualified Chartered Accountant, is a B.Com graduate from Delhi University, and has completed Strategic Finance from IIM Kozhikode and Forex & Treasury Risk Management certification from ICAI and holds a PhD in Finance..
-
-The filing's own profile: “Abhishek Pareek joined Waaree as the Finance Controller in September 2017 and is currently the Group Finance Head, designated as the Senior Managerial Personnel (“SMP”) of the Company. He is a seasoned finance leader with ~20 years of experience across corporate finance, treasury, M&A, Capital Markets, Controllership, FP&A. He has prior experience as CFO of a large textile company and has handled multiple businesses in capacity of Controller. He has led equity fundraisers of over USD 450 million across four private equity rounds, ~USD 500 million through IPOs, and has extensive experience in debt financing of ~USD 3 billion, along with managing large-scale FX exposures.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Finance Controller | Waaree | 2017 | — |
-| Group Head Finance / Group Finance Head (SMP) | Waaree Energies Limited (WAAREEENER) | — | 2026 |
-| CFO | a large textile company | — | — |
 
 ### 5. On the calls
 

@@ -2,24 +2,9 @@
 
 ## GODREJIND — Godrej Industries Ltd.
 
-**Large stake change, same controller · CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** Promoter-and-group holding in Godrej Industries rose from 71.31% (Sep 2025) to 74.64% (Dec 2025) and stayed there; the Godrej family remains in control. A new family entity, NRG Enterprise LLP, was added to the promoter group on incorporation in the June 2026 quarter. No new controller appears.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | — | — | — | — |
-| Incoming | Promoter and promoter group of Godrej Industries Limited (Godrej family; includes Mr. Nadir Godrej, Mr. Burjis Godrej, Mr. Sohrab Godrej, Mr. Hormazd Godrej; NRG Enterprise LLP added to promoter group) | founder family member | — | 74.64% (2025-12-31, 2026-03-31, 2026-06-30); 74.63% (2026-09-30) |
-
-- control does not change
-- Dates: other 2025-12-31; other 2026-06-30
-- In the documents: “NRG Enterprise LLP has been added to the Promoter Group during the Quarter ended June 30, 2026, upon its in”
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 71.31% (2025-09-30) → 74.64% (2025-12-31) → 74.64% (2026-03-31) → 74.64% (2026-06-30) → 74.63% (2026-09-30)
-
-*Filings read for the ownership:* [2025-11-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJIND_11112025155446_GILBSENSEBOARDOUTCOME111125.pdf) · [2025-11-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJIND_11112025155729_GILBSENSEBOARDOUTCOME111125.pdf)
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
@@ -75,10 +60,6 @@ The company's results over the part of the tenure the reports on file cover:
 - Also on file: Chairman at MANORAMA (FY2024–FY2024, annual reports).
 
 ### 4. Track record — the incoming management
-
-**Promoter and promoter group of Godrej Industries Limited (Godrej family; includes Mr. Nadir Godrej, Mr. Burjis Godrej, Mr. Sohrab Godrej, Mr. Hormazd Godrej; NRG Enterprise LLP added to promoter group)** (founder family member) — the incoming owner. Holding after: 74.64% (2025-12-31, 2026-03-31, 2026-06-30); 74.63% (2026-09-30).
-
-What the documents say about them: “Existing promoter family and group of the company. The documents state only that voting rights of Godrej Industries Limited were acquired (without acquisition of shares) by Mr. Nadir Godrej from Mr. Burjis Godrej, Mr. Sohrab Godrej and Mr. Hormazd Godrej under a Shareholders Agreement entered on 26th March, 2020, which also imposes transfer restrictions on their shares, and that NRG Enterprise LLP was added to the Promoter Group during the quarter ended June 30, 2026 upon its incorporation.”
 
 **Pirojsha Godrej** — 'Whole Time Director' designated as 'Executive Chairperson' (succeeding the 'Chairman and Managing Director'). from: promoter family; qualifications: Pirojsha graduated from the Wharton School of Business, completed a Master's in International Affairs from Columbia University, and earned an MBA from Columbia Business School..
 

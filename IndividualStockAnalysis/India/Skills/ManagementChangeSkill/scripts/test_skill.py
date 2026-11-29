@@ -337,12 +337,15 @@ def test_documents_fit_the_budget_without_losing_a_filing(tmp_path):
 def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     data = tmp_path / "data"
     texts = {
-        "1": ("CO", "2026-06-10", "Change in Management", "The Board took note of the resignation of Mr. Ravi Shah, Chief Financial Officer of the Company, "
-              "with effect from June 30, 2026 and approved the appointment of Ms. Priya Nair as Chief Financial Officer."),
+        "1": ("CO", "2026-06-10", "Change in Management", "The Board took note of the resignation of Mr. Anil Mehta, Managing Director of the Company, "
+              "with effect from June 30, 2026 and approved the appointment of Ms. Priya Nair as Managing Director & CEO with effect from July 1, 2026. "
+              "The Board also took note of the resignation of Mr. Ravi Shah, Chief Financial Officer, and appointed Mr. Dev Rao as Chief Financial Officer."),
         "2": ("CO", "2026-02-01", "Appointment", "The Board approved the re-appointment of Mr. Anil Mehta as Managing Director for five years."),
         "3": ("OTHER", "2026-03-03", "Change in Management", "Appointment of Mr. Chander Kant as Head-Internal Audit of the Company."),
         "4": ("OTHER", "2026-07-07", "Updates", "Open offer for acquisition of up to 26% of the equity share capital of the Company (Target Company) by "
-              "Big Buyer Limited. Big Buyer Limited will acquire control and become the promoter of the Company."),
+              "Big Buyer Limited. Big Buyer Limited will acquire control and become the promoter of the Company. Big Buyer Limited is a maker of valves."),
+        "5": ("QUIET", "2026-05-05", "Updates", "The promoters of the Company sold 3% of the equity share capital of the Company in the open market; "
+              "the promoters of the Company continue to hold 57% and there is no change in control of the Company."),
     }
     rows = []
     for aid, (sym, date, cat, text) in texts.items():
@@ -354,11 +357,11 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     monkeypatch.setattr(M, "load_filings", lambda today, days=365: list(rows))
     monkeypatch.setattr(M.FA, "universe", lambda: {"CO": "Co Ltd.", "OTHER": "Other Ltd.", "QUIET": "Quiet Ltd."})
     monkeypatch.setattr(AZ, "SCAN_CACHE", tmp_path / "scan.json.gz")
-    monkeypatch.setattr(M, "call_text", lambda s: CALLS if s == "CO" else "")
+    monkeypatch.setattr(M, "call_text", lambda s: "")
     monkeypatch.setattr(AZ, "warm_calls", lambda syms, workers=6: None)
     monkeypatch.setattr(AZ, "scan_all", lambda filings, workers=6: {r["ann_id"]: AZ._scan_job(r)[1] for r in filings})
     shp = [{"symbol": "OTHER", "as_of": "2025-09-30", "promoter_pct": "55", "notes": ""}, {"symbol": "OTHER", "as_of": "2026-09-30", "promoter_pct": "0", "notes": ""},
-           {"symbol": "QUIET", "as_of": "2025-09-30", "promoter_pct": "60", "notes": ""}, {"symbol": "QUIET", "as_of": "2026-09-30", "promoter_pct": "60", "notes": ""}]
+           {"symbol": "QUIET", "as_of": "2025-09-30", "promoter_pct": "60", "notes": ""}, {"symbol": "QUIET", "as_of": "2026-09-30", "promoter_pct": "54", "notes": ""}]
     monkeypatch.setattr(M.MF, "read_csv", lambda path: shp if path == M.MF.SHP else [])
     monkeypatch.setattr(M, "shares_outstanding", lambda as_of=None: {})
     monkeypatch.setattr(AZ, "corporate_actions", lambda today, days: {})
@@ -369,6 +372,15 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     asked = []
     def runner(q):
         asked.append(q)
+        if "profile of the INCOMING OWNER" in q:
+            return json.dumps({"incoming_owner": "Big Buyer Limited", "who_they_are": "A maker of valves.", "who_controls_them": "the Buyer family",
+                               "kind": "strategic buyer from another industry", "size": "revenue Rs 900 crore in FY2026",
+                               "financials": [{"year": "FY2026", "revenue": "Rs 900 crore", "profit": "Rs 80 crore", "net_worth": "Rs 500 crore"}],
+                               "other_holdings": ["Valve Co"], "record": "not stated", "why_they_are_buying": "to enter the business",
+                               "plans_for_the_company": "not stated", "quote": "Big Buyer Limited is a maker of valves"})
+        if "PROMOTERS / OWNERS" in q and "Quiet" in q:
+            return json.dumps({"verdict": "stake_change_no_control_change", "what_happened": "Promoters sold 3% and keep control.",
+                               "outgoing_owner": {"name": "the promoters"}, "incoming_owner": {"name": ""}, "quote": "there is no change in control of the Company"})
         if "PROMOTERS / OWNERS" in q:
             return json.dumps({"verdict": "change_of_control", "what_happened": "Big Buyer took control.",
                                "outgoing_owner": {"name": "", "stake_before": "55%", "stake_after": "0%"},
@@ -377,40 +389,66 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
                                "control_changes": True, "dates": [], "announced_on": "2026-07-07",
                                "quote": "Big Buyer Limited will acquire control and become the promoter of the Company"})
         return json.dumps({"changes": [
-            {"seat": "CFO", "designation_as_written": "Chief Financial Officer", "is_change": True,
-             "outgoing": {"name": "Ravi Shah", "last_day": "2026-06-30", "reason": "resignation", "in_seat_since": "not stated"},
-             "incoming": {"name": "Priya Nair", "effective": "2026-07-01", "from_where": "external",
-                          "previous_roles": [{"company": "Other Limited", "role": "Chief Financial Officer", "from": "2021", "to": "2024"}]},
+            {"seat": "MD & CEO", "designation_as_written": "Managing Director & CEO", "is_change": True,
+             "outgoing": {"name": "Anil Mehta", "last_day": "2026-06-30", "reason": "resignation", "in_seat_since": "not stated"},
+             "incoming": {"name": "Priya Nair", "effective": "2026-07-01", "from_where": "external", "qualifications": "chartered accountant",
+                          "profile": "Ms. Nair has led finance and operations for two decades.",
+                          "previous_roles": [{"company": "Other Limited", "role": "Chief Executive Officer", "from": "2021", "to": "2024"}]},
              "status": "announced, not yet effective", "announced_on": "2026-06-10",
-             "quote": "took note of the resignation of Mr. Ravi Shah, Chief Financial Officer of the Company"},
+             "quote": "approved the appointment of Ms. Priya Nair as Managing Director & CEO with effect from July 1, 2026"},
+            {"seat": "CFO", "designation_as_written": "Chief Financial Officer", "is_change": True,
+             "outgoing": {"name": "Ravi Shah", "last_day": "2026-06-30", "reason": "resignation"}, "incoming": {"name": "Dev Rao", "effective": "2026-07-01"},
+             "status": "effective", "announced_on": "2026-06-10", "quote": "appointed Mr. Dev Rao as Chief Financial Officer"},
             {"seat": "MD", "is_change": False, "not_a_change_because": "re-appointment", "outgoing": {"name": "Anil Mehta"}, "incoming": {}}]})
     class A:                                   # noqa: D401
         as_of, days, only, quick, workers, out = "2026-11-26", 365, "", False, 2, None
     rec = AZ.cmd_run(A, runner=runner)
     cos = {c["symbol"]: c for c in rec["companies"]}
-    # the head of internal audit was never put to the judge; the CFO and the open offer were
-    assert len(asked) == 2 and not cos["OTHER"]["seat"]["candidate"] and cos["OTHER"]["own"]["candidate"] and not cos["QUIET"]["has_change"]
+    # the head of internal audit was never put to the judge; the seats, the two ownership cases and the buyer were
+    assert len(asked) == 4 and not cos["OTHER"]["seat"]["candidate"] and cos["OTHER"]["own"]["candidate"]
     assert cos["CO"]["has_change"] and cos["OTHER"]["ownership"]["verdict"] == "change_of_control"
     md = (tmp_path / "out" / "MANAGEMENT_CHANGE_REPORT.md").read_text()
-    for part in ("## List 1 — the promoters / owners changing", "## List 3 — the CFO changing", "### 1. What is changing",
-                 "### 2. Financials — the last three years", "### 3. Track record — the outgoing management",
-                 "### 4. Track record — the incoming management", "### 5. On the calls"):
-        assert part in md, part
-    assert "Ravi Shah (resignation; last day 2026-06-30)" in md and "Big Buyer Limited" in md and "Mar 2024 | Mar 2025 | Mar 2026" in md
-    assert "Results of **Other Limited** while they were Chief Financial Officer there" in md
-    assert (tmp_path / "out" / "companies" / "CO.md").exists() and not (tmp_path / "out" / "companies" / "QUIET.md").exists()
-    assert rec["meta"]["counts"] == {"cfo_changes": 1, "cfo_companies": 1, "change_of_control": 1}
-    # the evaluation: the register's major move carries a verdict, the roster's CFO change is reported, the quotes are verified
+    heads = ["## 1. Companies where the ownership is changing", "## 2. The incoming owners", "## 3. MD / CEO changes", "## 4. The new MDs and CEOs"]
+    assert [h for h in heads if h in md] == heads and md.index(heads[0]) < md.index(heads[1]) < md.index(heads[2]) < md.index(heads[3])
+    # 1 and 2: only the change of control; the promoter who sold 3% and kept control is read, kept in the CSV, and not listed
+    assert "**Incoming owner: Big Buyer Limited**" in md and "the Buyer family" in md and "| FY2026 | Rs 900 crore | Rs 80 crore | Rs 500 crore |" in md
+    assert cos["QUIET"]["ownership"]["verdict"] == "stake_change_no_control_change" and not cos["QUIET"]["has_change"] and "QUIET" not in md.split("---")[0]
+    # 3 and 4: the MD & CEO only — the CFO change is read, kept in the CSV, and not listed
+    assert "Anil Mehta (resignation; last day 2026-06-30)" in md and "**Priya Nair** · Managing Director & CEO" in md
+    assert "Dev Rao" not in md and "Ravi Shah" not in md
+    assert "**Has run a company before:** yes — Chief Executive Officer, Other Limited" in md
+    assert "**Record at Other Limited as Chief Executive Officer**" in md and "**The company they take over:** Mar 2026: sales ₹161 cr (+10.0%)" in md
+    seat_csv = (tmp_path / "out" / "_seat_changes.csv").read_text()
+    assert "Dev Rao" in seat_csv and "Priya Nair" in seat_csv
+    assert (tmp_path / "out" / "companies" / "CO.md").exists() and (tmp_path / "out" / "companies" / "OTHER.md").exists()
+    assert not (tmp_path / "out" / "companies" / "QUIET.md").exists()
+    k = rec["meta"]["counts"]
+    assert (k["ownership_changing"], k["ceo_md_changes"], k["chiefs_analysed"], k["cfo_changes"], k["stake_change_no_control_change"]) == (1, 1, 1, 1, 1)
+    # the evaluation: the register's major moves carry a verdict, the quotes are verified
     monkeypatch.setattr(EV, "LABELS", tmp_path / "none.csv")
     monkeypatch.setattr(EV, "REVIEWED", tmp_path / "none2.csv")
-    monkeypatch.setattr(M.MF, "read_csv", lambda path: shp if path == M.MF.SHP else [])
     ev = EV.evaluate(json.loads((tmp_path / "out" / "management_change_latest.json").read_text()))
-    assert ev["E2"]["major_moves"] == 1 and ev["E2"]["no_verdict"] == [] and ev["E4"]["not_reported"] == [] and ev["E8"]["verified_pct"] == 100.0
+    assert ev["E2"]["major_moves"] == 2 and ev["E2"]["no_verdict"] == [] and ev["E8"]["verified_pct"] == 100.0
     assert "E2 — every major move" in EV.render(ev)
     # a second run asks nothing new
     AZ.cmd_run(A, runner=runner)
-    assert len(asked) == 2
+    assert len(asked) == 4
     AZ.set_out_dir(AZ.INDIA / "Analysis" / "NiftyTotalMarketAnalysis" / "ManagementChangeAnalysis")
+
+
+def test_an_interim_holder_who_has_handed_over_is_listed_but_not_analysed():
+    c = {"seat_changes": [
+        {"group": "CEO/MD", "seat": "CMD", "outgoing": {"name": "S C Mudgerikar", "last_day": "2025-12-31"}, "incoming": {"name": "Nazhat J. Shaikh", "effective": "2026-01-01", "interim": True}},
+        {"group": "CEO/MD", "seat": "CMD", "outgoing": {"name": "Nazhat J Shaikh", "last_day": "2026-02-12"}, "incoming": {"name": "Shivakumar Subramaniam", "effective": "2026-02-13"}},
+        {"group": "CEO/MD", "seat": "CEO", "outgoing": {"name": "Left Vacant", "last_day": "2026-03-01"}, "incoming": {"name": ""}},
+        {"group": "CFO", "seat": "CFO", "outgoing": {"name": "A B"}, "incoming": {"name": "C D", "effective": "2026-04-01"}},
+        {"group": "CEO/MD", "seat": "MD", "dropped": "not a change: re-appointment", "outgoing": {"name": "X Y"}, "incoming": {"name": "X Y"}}]}
+    assert len(AZ.seats_in_scope(c)) == 3                                         # no CFO, nothing dropped
+    assert [ch["incoming"]["name"] for ch in AZ.analysed_changes(c)] == ["Shivakumar Subramaniam"]
+    assert AZ.own_in_scope({"ownership": {"verdict": "control_change_in_progress"}}) and not AZ.own_in_scope({"ownership": {"verdict": "within_promoter_family"}})
+    assert AZ.led_before({"previous_roles": [{"role": "Deputy Managing Director", "company": "X"}], "profile": "p"}).startswith("not shown")
+    assert AZ.led_before({"previous_roles": [{"role": "Managing Director", "company": "X Ltd"}]}) == "yes — Managing Director, X Ltd"
+    assert AZ.led_before({}).startswith("not known")
 
 
 # ---------------------------------------------------------------- evaluation and fetch

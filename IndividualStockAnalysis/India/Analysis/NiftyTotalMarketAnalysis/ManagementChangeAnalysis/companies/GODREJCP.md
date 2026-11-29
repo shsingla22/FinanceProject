@@ -2,19 +2,16 @@
 
 ## GODREJCP — Godrej Consumer Products Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director of the Company designated as 'Managing Director & Chief Executive Officer'** | Sudhir Sitapati (resignation; last day 2026-08-11) | Aasif Malbari (internal; from 2026-08-12) | effective | 2026-08-11 |
-| **Interim Chief Financial Officer** | Aasif Malbari (moved to another role in the company or group; last day 2026-08-11) | Vishal Kedia (interim; internal; from 2026-08-12) | effective | 2026-08-11 |
 
 - **Why Sudhir Sitapati is leaving, in the filing's words:** “I feel that the task I had set for myself here is done and this is the right time to move on.”
 - In the documents: “The Board of Directors of Godrej Consumer Products Limited (GCPL) today announced the appointment of Aasif Malbari, currently Global Chief Financial Officer and President Godrej Africa, as Managing Director & Chief Executive Officer of GCPL, effective immediately.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +1 more
-- **Why Aasif Malbari is leaving, in the filing's words:** “My resignation is consequent to my proposed appointment as the Managing Director and Chief Executive Officer of the Company, subject to the requisite approvals.” Stays on as: Managing Director & Chief Executive Officer.
-- In the documents: “Upon recommendation of the Nomination and Remuneration Committee and the Audit Committee of the Board of Directors, the Board of Directors have approved appointment of Mr. Vishal Kedia as the Interim Chief Financial Officer and Key Managerial Personnel of the Company with effect from August 12, 2026.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-10-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_07102026195229_SE_Scrutinizer_Report_Voting_Result-Signed.pdf) · [2026-09-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_07092026231405_SE_Notice_of_Postal_Ballot_11082026_Signed.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Cessation](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155900_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +7 more
 
@@ -58,20 +55,6 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 18.2 | 14.7 | -3.5 pts |
 | Borrowings (₹ cr) | 1,864 | 4,421 | +2,557 |
 
-**Aasif Malbari** — Interim Chief Financial Officer, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 11,029 | 15,178 | +6.6% a year over 5 years |
-| Operating profit (₹ cr) | 2,399 | 3,169 | +5.7% a year over 5 years |
-| PAT (₹ cr) | 1,721 | 1,861 | +1.6% a year over 5 years |
-| Operating profit margin (%) | 21.8 | 20.9 | -0.9 pts |
-| ROCE (%) | 20.0 | 19.0 | -1.0 pts |
-| ROE (%) | 18.2 | 14.7 | -3.5 pts |
-| Borrowings (₹ cr) | 1,864 | 4,421 | +2,557 |
-
 ### 4. Track record — the incoming management
 
 **Aasif Malbari** — Managing Director of the Company designated as 'Managing Director & Chief Executive Officer'. from: internal; experience: three decades; qualifications: Chartered Accountant and Company Secretary who secured the All India First Rank in both the CA Intermediate and Final examinations. He is a graduate of Sydenham College, University of Mumbai..
@@ -84,16 +67,6 @@ The filing's own profile: “Aasif has spent three decades in the FMCG and auto 
 | Chief Financial Officer | Tata Passenger Electric Mobility | — | — |
 | Director | Tata Motors Passenger Vehicles (TMPV) | — | — |
 | a range of finance and business roles | Hindustan Unilever (HINDUNILVR) | — | — |
-
-**Vishal Kedia** — Interim Chief Financial Officer (interim). from: internal; qualifications: He holds a Post Graduate Programme in Management from the Indian Institute of Management, Ahmedabad, and a Bachelor of Commerce from St. Xavier's College.
-
-The filing's own profile: “Mr. Vishal Kedia has been with the Godrej Group since November 2016 and currently leads the Global Strategy, Financial Planning & Analysis and Investor Relations functions at Godrej Consumer Products Limited. He has held roles of progressively wider responsibility across the Company's India, Indonesia, Africa and Latin America businesses, spanning corporate strategy, financial planning and analysis, mergers and acquisitions, and investor relations. Prior to joining the Godrej Group, he worked at The Boston Consulting Group. He holds a Post Graduate Programme in Management from the Indian Institute of Management, Ahmedabad, and a Bachelor of Commerce from St. Xavier's College”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Head-Strategy, FP&A and Investor Relations | Godrej Consumer Products Limited (GODREJCP) | — | — |
-| roles of progressively wider responsibility across the Company's India, Indonesia, Africa and Latin America businesses | Godrej Group | 2016 | — |
-| — | The Boston Consulting Group | — | — |
 
 ### 5. On the calls
 

@@ -2,7 +2,7 @@
 
 ## EPL — EPL Ltd.
 
-**Change of control — completed · CEO / MD change**
+**Change of control — completed · MD / CEO change**
 
 ### 1. What is changing
 
@@ -82,6 +82,22 @@ The company's results while they held the seat (the year before they took it, to
 ### 4. Track record — the incoming management
 
 **Open-market buyers — Bandhan Mutual Fund, Public Sector Pension Investment Board, Abu Dhabi Investment Authority, Aditya Birla Sun Life Insurance, IRage Broking Services LLP** (public — no single owner) — the incoming owner. Holding after: not stated (Bandhan Mutual Fund held 9.39% after 2026-11-13; others below 5%).
+
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** There is no incoming owner. The documents record only that the promoter sold its entire holding through on-market trades and now holds nil (0.00%), that it seeks reclassification from 'promoter' to 'public', and that the Board approved that request. No purchaser, consortium or acquirer of any kind is identified anywhere in these documents.
+- **Kind of owner:** no single owner
+- **Why they are buying:** not stated — the documents describe only the seller's exit and reclassification, with no stated object or rationale for any purchase; no open offer document or share purchase agreement is among them.
+- **Board and management changing with it:** Not stated for any buyer. The outgoing promoter confirms it is 'not represented on the board of directors (including not having a nominee director) of the Company' and does 'not act as key managerial personnel'. An Oct 2025 call refers to the then-CEO's decision 'to retire' (Anand Kripalu); no incoming nominations are stated.
+- **Stake and price:** Stake acquired by any single buyer: not stated. Documents state only that the outgoing promoter sold 84,479,781 equity shares, 26.37% of the paid-up share capital, on 1 September 2026 by on-market trades and now holds 0 shares (0%). Price per share, premium and deal value: not stated.
+- **Approvals:** For the stake sale: not stated. For reclassification, the Company applied on 23 October 2026 to BSE and NSE 'seeking their no objection letter' under Regulation 31A of SEBI LODR; the Board approved the request on 21 October 2026 'subject to receipt of no objection letter from the Stock Exchanges' — that no-objection is pending.
+- **Concerns the documents disclose:** None stated about any buyer. The outgoing promoter certifies it is 'not a wilful defaulter' per RBI guidelines, is 'not a fugitive economic offender', that 'there is no pending regulatory action against the Outgoing Promoter', and that it is not in violation of SEBI circular SEBI/HO/MRD/DSA/CIR/P/2017/92 or Regulation 34 of the SEBI Delisting Regulations, 2021.
+- **What the documents do not say:** Identity, size, intent and holding size of the buyers; whether any will seek board seats; price and premium paid; the separate Indorama share-swap/amalgamation referred to in the calls and who controls EPL now.
+- **In the documents:** “We, Epsilon Bidco Pte. Ltd. ("Outgoing Promoter"), the promoter of EPL Limited ("Company") have, by way of on-market trades undertaken on 1 September 2026, sold our entire shareholding in the Company i.e. 84,479,781 equity shares aggregating to 26.37% of the paid-up share capital of the Company and since then we have nil (0.00%) shareholding in the Company.”
+
+*The seller:* Epsilon Bidco Pte. Ltd. (ultimate beneficial owner Sun Yiming; referred to on the earnings call as promoter Blackstone) (private-equity sponsor), 26.37% (26.38% per shareholding register as on 2026-06-30) → 0%.
+*Dates:* block deal 2026-09-01; completion 2026-09-01; other 2026-09-03; other 2026-10-16; approval 2026-10-21; other 2026-10-23
+*The company it is buying:* Mar 2026: sales ₹4,763 cr (+13.1%), operating margin 20.3%, PAT ₹394 cr (+8.2%), ROCE 18.0%. *Documents:* [2026-10-23 Updates](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_23102026184938_SubmissionOfReclassificationApplicationSd.pdf) · [2026-10-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_21102026174411_OutcomeOfBMReclassificationSd.pdf) · [2026-10-16 Updates](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_16102026173347_SEIntimationRequestForReclassificationSd.pdf) · [full detail](companies/EPL.md)
 
 *The documents on file say nothing about the buyer's own record, and it is not a company in the universe.*
 

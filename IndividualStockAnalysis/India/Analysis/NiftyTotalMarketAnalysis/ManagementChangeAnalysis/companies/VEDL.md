@@ -2,23 +2,9 @@
 
 ## VEDL — Vedanta Ltd.
 
-**Large stake change, same controller · CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** Promoter entity Twin Star Holdings Ltd sold 65,072,990 shares in the June 2026 quarter, cutting its stake from 40.02% to 38.35%; promoter group fell 56.38% to 54.72% (Ankit Agarwal also sold out of 36,300 shares). Same promoter group retains majority control.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | Twin Star Holdings Ltd (part of the Promoter and Promoter Group of Vedanta Limited); Mr. Ankit Agarwal (Promoter Group) | corporate parent | 56.38% (promoter & promoter group); TSHL 40.02% | 54.72% (promoter & promoter group); TSHL 38.35% |
-| Incoming | — | — | — | — |
-
-- control does not change
-- Dates: other 2026-06-30; other 2026-09-30
-- In the documents: “During the Quarter ended June 30, 2026, Twin Star Holdings Ltd (TSHL) (part of the Promoter and Promoter Group of Vedanta Limited) has sold 65,072,990 equity shares.”
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 56.38% (2025-09-30) → 56.38% (2025-12-31) → 56.38% (2026-03-31) → 54.72% (2026-06-30) → 54.72% (2026-09-30)
-**Reg 29 disclosures in the window:** promoters sold 0.0% and bought 0.0%; outside acquirers at 10% or more: GLAS Agency (Hong Kong) Limited (as security trustee for the holders of the Bonds) 54.72% (2026-07-16); Citicorp International Limited (as trustee for the holders of the Bonds) 51.93% (2026-09-28); GLAS Agency (Hong Kong) Limited (as trustee and security agent for the holders of the Tap Bonds) 54.72% (2026-09-28).
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
@@ -56,7 +42,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Twin Star Holdings Ltd (part of the Promoter and Promoter Group of Vedanta Limited); Mr. Ankit Agarwal (Promoter Group)** (corporate parent) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 56.38% (promoter & promoter group); TSHL 40.02% → 54.72% (promoter & promoter group); TSHL 38.35%.
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 

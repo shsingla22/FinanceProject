@@ -2,19 +2,16 @@
 
 ## HDFCBANK — HDFC Bank Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer (“MD & CEO”)** | Sashidhar Jagdishan (end of term; last day 2026-10-26) | Anup Bagchi (external; from 2026-10-27) | effective | 2026-10-01 |
-| **Chief Financial Officer** | Srinivasan Vaidyanathan | Puneet Sharma (external; from 2026-12-01) | announced, not yet effective | 2026-06-29 |
 
 - **Why Sashidhar Jagdishan is leaving, in the filing's words:** “Mr. Sashidhar Jagdishan has vacated the office as the MD & CEO of the Bank from the close of business hours on October 26, 2026 on account of completion of his tenure”
 - In the documents: “Consequent to the retirement of Mr. Sashidhar Jagdishan as the MD & CEO of the Bank at the close of business hours of October 26, 2026, and receipt of RBI approval, Mr. Anup Bagchi is appointed as MD & CEO of the Bank w.e.f. October 27, 2026.” — [2026-10-27 General Updates](https://nsearchives.nseindia.com/corporate/HDFCBANK_27102026080232_SEIntimation_appt_of_AB.pdf) · [2026-10-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HDFCBANK_07102026160736_SEIntimationPostalBallotNoticeOct2026.pdf) · [2026-10-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HDFCBANK3_01102026182319_SE_Intimation-_Anup_Bagchi.pdf)
-- **Why Srinivasan Vaidyanathan is leaving, in the filing's words:** “not stated”
-- In the documents: “Based on the recommendations of the Audit Committee and Governance, Nomination and Remuneration Committee, approved the appointment of Mr. Puneet Sharma as the Chief Financial Officer - Designate (CFO-Designate) w.e.f. September 1, 2026 and as Chief Financial Officer w.e.f. December 1, 2026” — [2026-10-27 General Updates](https://nsearchives.nseindia.com/corporate/HDFCBANK_27102026080232_SEIntimation_appt_of_AB.pdf) · [2026-06-29 Appointment](https://nsearchives.nseindia.com/corporate/HDFCBANK3_29062026225958_SEIntimationJune292026CFOGC.pdf) · [2026-06-29 Appointment](https://nsearchives.nseindia.com/corporate/HDFCBANK3_29062026230501_SEIntimationJune292026CFOGC.pdf)
 
 *All 6 filing(s) read for the seats:* [2026-10-27 General Updates](https://nsearchives.nseindia.com/corporate/HDFCBANK_27102026080232_SEIntimation_appt_of_AB.pdf) · [2026-10-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HDFCBANK_07102026160736_SEIntimationPostalBallotNoticeOct2026.pdf) · [2026-10-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HDFCBANK3_01102026182319_SE_Intimation-_Anup_Bagchi.pdf) · [2026-09-12 Disclosure of material issue](https://nsearchives.nseindia.com/corporate/HDFCBANK1_12092026162117_SE_intimation_Reg30_12062026.pdf) · [2026-06-29 Appointment](https://nsearchives.nseindia.com/corporate/HDFCBANK3_29062026225958_SEIntimationJune292026CFOGC.pdf) · [2026-06-29 Appointment](https://nsearchives.nseindia.com/corporate/HDFCBANK3_29062026230501_SEIntimationJune292026CFOGC.pdf)
 
@@ -55,18 +52,6 @@ The company's results while they held the seat (the year before they took it, to
 - Also on file: Managing Director at BSE (FY2024–FY2024, annual reports).
 - Also on file: Managing Director at JMFINANCIL (FY2023–FY2023, annual reports).
 
-**Srinivasan Vaidyanathan** — Chief Financial Officer, in the seat since FY2025 per the annual reports on file.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2024 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Revenue (₹ cr) | 283,649 | 348,615 | +10.9% a year over 2 years |
-| Financing profit (₹ cr) | -44,685 | -40,511 | — |
-| PAT (₹ cr) | 65,446 | 79,219 | +10.0% a year over 2 years |
-| Financing profit margin (%) | -15.8 | -11.6 | +4.2 pts |
-| ROE (%) | 14.3 | 13.5 | -0.8 pts |
-
 ### 4. Track record — the incoming management
 
 **Anup Bagchi** — Managing Director & Chief Executive Officer (“MD & CEO”). from: external; experience: over three decades of experience; qualifications: holds Management degree from Indian Institute of Management, Bangalore and an Engineering degree from Indian Institute of Technology, Kanpur.
@@ -102,17 +87,6 @@ Results of **ICICI Prudential Life Insurance** while they were MD & CEO there (t
 | ROCE (%) | 10.0 | 10.0 | +0.0 pts |
 | ROE (%) | 8.1 | 11.8 | +3.7 pts |
 | Borrowings (₹ cr) | 1,200 | 2,595 | +1,395 |
-
-**Puneet Sharma** — Chief Financial Officer. from: external; experience: over 26 years of experience; qualifications: Mr. Puneet Sharma is a Chartered Accountant and holds a Post Graduate Programme in Management from the Indian School of Business, Hyderabad..
-
-The filing's own profile: “Mr. Puneet Sharma brings over 26 years of experience cutting across banking, financial services and strategy. He has been the Group Executive and Chief Financial Officer of Axis Bank Limited and was responsible for Axis Bank's finance function along with Investor Relations, Legal, Secretarial and other key corporate functions. Prior to Axis Bank, Mr. Puneet Sharma was Chief Financial Officer at Tata Capital Limited, where he played a pivotal role in strengthening the finance function, driving strategic initiatives, managing Board and regulatory interactions, and supporting the organization's growth and transformation agenda. Earlier in his career, he held leadership roles at Citibank and The Boston Consulting Group.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Group Executive and Chief Financial Officer | Axis Bank Limited (AXISBANK) | — | — |
-| Chief Financial Officer | Tata Capital Limited (TATACAP) | — | — |
-| leadership roles | Citibank | — | — |
-| leadership roles | The Boston Consulting Group | — | — |
 
 ### 5. On the calls
 

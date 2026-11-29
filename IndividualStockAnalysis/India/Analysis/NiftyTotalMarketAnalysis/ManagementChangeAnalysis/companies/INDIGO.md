@@ -2,7 +2,7 @@
 
 ## INDIGO — InterGlobe Aviation Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
@@ -10,14 +10,11 @@
 |---|---|---|---|---|
 | **Chief Executive Officer** | Pieter Elbers (resignation; last day 2026-03-10) | Rahul Bhatia (interim; internal; from 2026-03-10) | effective | 2026-03-10 |
 | **Chief Executive Officer** | Rahul Bhatia (interim holder replaced) | William Walsh (external; from 2026-08-03) | effective | 2026-03-31 |
-| **Chief Financial Officer (Key Managerial Personnel)** | Gaurav Negi (moved to another role in the company or group; last day 2026-07-27) | Kiran Thadimarri (internal; from 2026-07-28) | effective | 2026-07-27 |
 
 - **Why Pieter Elbers is leaving, in the filing's words:** “With immediate effect, Pieter Elbers will be stepping down as InterGlobe Aviation Limited's (IndiGo) CEO.”
 - In the documents: “We wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., March 10, 2026, inter-alia, took note of the resignation tendered by Mr. Pieter Elbers, Chief Executive Officer.” — [2026-03-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_23032026191904_SE_disclosure_23032026.pdf) · [2026-03-23 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_23032026192508_SE_disclosure_23032026.pdf) · [2026-03-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_10032026175934_Disclosure.pdf) · +1 more
 - **Why Rahul Bhatia is leaving, in the filing's words:** “Rahul Bhatia, Managing Director of IndiGo, shall in the interim assume management of the affairs of the airline until such time that the Company announces the arrival of a new leader” Stays on as: Managing Director.
 - In the documents: “The Board of InterGlobe Aviation Limited (IndiGo) today appointed Mr. William Walsh as the Chief Executive Officer, subject to Regulatory approvals.” — [2026-03-31 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_31032026151913_SE_disclosure_31032026.pdf) · [2026-03-31 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_31032026153024_SE_disclosure_31032026.pdf) · [2026-03-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_23032026191904_SE_disclosure_23032026.pdf) · +1 more
-- **Why Gaurav Negi is leaving, in the filing's words:** “Being re-designated and transitioned from CFO to the Advisor to the Managing Director” Stays on as: Advisor to the Managing Director.
-- In the documents: “Appointment of Mr. Kiran Thadimarri, Deputy Chief Financial Officer as the Chief Financial Officer (Key Managerial Personnel) of the Company effective July 28, 2026.” — [2026-07-27 Change in Management](https://nsearchives.nseindia.com/corporate/Indigo1_27072026211119_Disclosure_27072026_KMP.pdf)
 
 *All 9 filing(s) read for the seats:* [2026-10-29 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_29102026161010_Press_Release_29102026.pdf) · [2026-08-03 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_03082026124046_SE_Disclosure_-_CEO_effective_date.pdf) · [2026-07-27 Change in Management](https://nsearchives.nseindia.com/corporate/Indigo1_27072026211119_Disclosure_27072026_KMP.pdf) · [2026-03-31 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_31032026151913_SE_disclosure_31032026.pdf) · [2026-03-31 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_31032026153024_SE_disclosure_31032026.pdf) · [2026-03-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_23032026191904_SE_disclosure_23032026.pdf) · +3 more
 
@@ -75,20 +72,6 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 77.5 | -34.3 | -111.8 pts |
 | Borrowings (₹ cr) | 66,810 | 77,749 | +10,939 |
 
-**Gaurav Negi** — Chief Financial Officer (Key Managerial Personnel), in the seat since FY2022 per the annual reports on file.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 14,641 | 84,962 | +42.1% a year over 5 years |
-| Operating profit (₹ cr) | 14.0 | 12,037 | +286.3% a year over 5 years |
-| PAT (₹ cr) | -5,806 | -2,394 | — |
-| Operating profit margin (%) | 0.1 | 14.2 | +14.1 pts |
-| ROCE (%) | -13.0 | — | — |
-| ROE (%) | -5,231 | -34.3 | +5196.3 pts |
-| Borrowings (₹ cr) | 29,860 | 77,749 | +47,889 |
-
 ### 4. Track record — the incoming management
 
 **Rahul Bhatia** — Chief Executive Officer (interim). from: internal.
@@ -109,18 +92,6 @@ The filing's own profile: “Mr. Walsh (popularly known as Willie) is currently 
 | CEO | British Airways | 2005 | 2011 |
 | CEO | International Airlines Group (IAG) | 2011 | 2020 |
 | Director General | International Air Transport Association (IATA) | — | 2026 |
-
-**Kiran Thadimarri** — Chief Financial Officer (Key Managerial Personnel). from: internal; experience: over 24 years; qualifications: Chartered Accountant.
-
-The filing's own profile: “Mr. Kiran Thadimarri is a Chartered Accountant and a senior Finance professional with diverse experience of over 24 years. He has held in-depth assignments in Controllership, FP&A, Business Finance, Treasury, Capital raising, Audit, Taxation, and Investor Relations. His past assignments include leadership roles at InterGlobe Enterprises, Udaan (India's largest eB2B ecommerce company), Cofounder & CFO at Genworks Health and over thirteen years at General Electric Company.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Deputy Chief Financial Officer | InterGlobe Aviation Limited (IndiGo) | — | 2026 |
-| leadership role | InterGlobe Enterprises | — | — |
-| leadership role | Udaan | — | — |
-| Cofounder & CFO | Genworks Health | — | — |
-| — | General Electric Company | — | — |
 
 ### 5. On the calls
 

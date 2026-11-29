@@ -2,19 +2,16 @@
 
 ## OFSS — Oracle Financial Services Software Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director and Chief Executive Officer** | Makarand Padalkar (resignation; last day 2026-07-23) | Avadhut Ketkar (internal; from 2026-07-24) | effective | 2026-07-22 |
-| **Chief Financial Officer (Key Managerial Personnel)** | Avadhut Ketkar (moved to another role in the company or group; last day 2026-07-23) | Manish Bhandari (internal; from 2026-07-24) | effective | 2026-07-22 |
 
 - **Why Makarand Padalkar is leaving, in the filing's words:** “After careful consideration, I have decided reduce my executive responsibilities and focus on my passions and personal priorities.” Stays on as: continues with the Company for some time to ensure a smooth handover / assist the new management.
 - In the documents: “Mr. Makarand Padalkar (DIN: 02115514), Managing Director and Chief Executive Officer of the Company tendered his resignation today which will be effective from of the end of the day of July 23, 2026.” — [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183204_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183331_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Press Release](https://nsearchives.nseindia.com/corporate/OFSS_22072026183539_CoveringLetterOFSSPressRelease22072026sd.pdf) · +1 more
-- **Why Avadhut Ketkar is leaving, in the filing's words:** “Mr. Avadhut (Vinay) Ketkar, currently the Chief Financial Officer, has been appointed as an Additional Director designated as the Managing Director & Chief Executive Officer effective July 24, 2026.” Stays on as: Managing Director & Chief Executive Officer of the Company.
-- In the documents: “Approved appointment of Mr. Manish Bhandari as the Chief Financial Officer (Key Managerial Personnel), based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee, with effect from July 24, 202 6.” — [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183204_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183331_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Press Release](https://nsearchives.nseindia.com/corporate/OFSS_22072026183539_CoveringLetterOFSSPressRelease22072026sd.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-09-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/OFSS_02092026170001_IntimationtoStockExchangePostalBallotNotice240826.pdf) · [2026-08-05 Updates](https://nsearchives.nseindia.com/corporate/OFSS_05082026160544_OFSSLettertoSETranscriptAGM2026sd.pdf) · [2026-07-23 Rumour Verification - Regulation…](https://nsearchives.nseindia.com/corporate/OFSS01_23072026151541_MPMClarificationJuly232026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183204_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183331_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Press Release](https://nsearchives.nseindia.com/corporate/OFSS_22072026183539_CoveringLetterOFSSPressRelease22072026sd.pdf) · +6 more
 
@@ -58,20 +55,6 @@ The company's results over the part of the tenure the reports on file cover:
 | ROE (%) | 25.7 | 33.7 | +8.0 pts |
 | Borrowings (₹ cr) | 70.0 | 32.0 | -38 |
 
-**Avadhut Ketkar** — Chief Financial Officer (Key Managerial Personnel), in the seat since FY2024 per the annual reports on file.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2023 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 5,698 | 7,672 | +10.4% a year over 3 years |
-| Operating profit (₹ cr) | 2,471 | 3,477 | +12.1% a year over 3 years |
-| PAT (₹ cr) | 1,806 | 2,639 | +13.5% a year over 3 years |
-| Operating profit margin (%) | 43.4 | 45.3 | +1.9 pts |
-| ROCE (%) | 35.0 | 45.0 | +10.0 pts |
-| ROE (%) | 24.2 | 33.7 | +9.5 pts |
-| Borrowings (₹ cr) | 69.0 | 32.0 | -37 |
-
 ### 4. Track record — the incoming management
 
 **Avadhut Ketkar** — Managing Director and Chief Executive Officer. from: internal; qualifications: Mr. Ketkar is a Chartered Accountant and a law graduate from University of Mumbai..
@@ -81,14 +64,6 @@ The filing's own profile: “Mr. Avadhut (Vinay) Ketkar serves as the Chief Fina
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Chief Financial Officer | Oracle Financial Services Software Limited (OFSS) | — | 2026 |
-
-**Manish Bhandari** — Chief Financial Officer (Key Managerial Personnel). from: internal; experience: over three decades of experience across diverse finance disciplines; qualifications: He is an Associate Member of the Institute of Chartered Accountants of India..
-
-The filing's own profile: “Mr. Manish Bhandari serves as the Chief Accounting Officer of Oracle Financial Services Software Limited, and is responsible for financial controllership, revenue accounting, treasury, financial planning & analysis and finance governance. He has over three decades of experience across diverse finance disciplines, with expertise in financial leadership, corporate governance, financial reporting and business partnering. Mr. Bhandari joined the Company in 2004 and has since held several leadership roles within the finance organization. He has successfully led several strategic initiatives including enterprise systems transformation, integration of acquisitions, corporate restructuring, finance operations, productivity & quality improvement, and business process integration.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Chief Accounting Officer | Oracle Financial Services Software Limited (OFSS) | 2004 | 2026 |
 
 ### 5. On the calls
 

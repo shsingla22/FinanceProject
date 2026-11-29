@@ -2,7 +2,7 @@
 
 ## GNFC — Gujarat Narmada Valley Fertilizers and Chemicals Ltd.
 
-**CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
 

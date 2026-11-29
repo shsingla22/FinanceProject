@@ -11,8 +11,8 @@ detector did not decide:
                    carry a verdict; the ones read as "no change" are listed
   E3 open offers   every company with an open-offer filing must be read as a
                    change of control (completed or in progress)
-  E4 rosters       the call transcripts' own list of management: a seat whose
-                   holder differs between the first and last call of the
+  E4 rosters       the call transcripts' own list of management: an MD / CEO seat
+                   whose holder differs between the first and last call of the
                    window must be a reported change
   E5 headlines     filings whose HEADLINE names a CEO / MD / CFO coming or
                    going (the exchange's label, independent of the text read):
@@ -80,6 +80,7 @@ def evaluate(record: dict) -> dict:
     start, end = meta["window_from"], meta["window_to"]
     days = (today - dt.date.fromisoformat(start)).days
     cos = {c["symbol"]: c for c in record["companies"]}
+    scope = set(AZ.REPORT_SEAT_GROUPS)                 # the report lists the chief executive only; the checks follow it
     seat_groups = {s: {ch["group"] for ch in c.get("seat_changes", []) if not ch.get("dropped")} for s, c in cos.items()}
     seat_any = {s: [ch for ch in c.get("seat_changes", [])] for s, c in cos.items()}
     rev = reviewed()
@@ -137,6 +138,9 @@ def evaluate(record: dict) -> dict:
         for rc in M.roster_changes(s, today, text=text, company=c.get("company", "")):
             n_changed += 1
             group = "CFO" if rc["seat"] == "CFO" else "CEO/MD"
+            if group not in scope:
+                n_changed -= 1
+                continue
             if group in seat_groups.get(s, set()):
                 continue
             dropped = [ch for ch in seat_any.get(s, []) if ch.get("dropped") and ch["group"] == group]
@@ -163,6 +167,8 @@ def evaluate(record: dict) -> dict:
     hmiss, n_head = [], 0
     for s, gs in heads.items():
         for g, rs in gs.items():
+            if g not in scope:
+                continue
             n_head += 1
             if g in seat_groups.get(s, set()):
                 continue
@@ -201,6 +207,8 @@ def evaluate(record: dict) -> dict:
             if want and not got:
                 wrong.append({"ann_id": lab["ann_id"], "symbol": lab["symbol"], "kind": "mechanical miss", "note": lab.get("note", "")})
             g = lab.get("group", "").strip()
+            if g and g not in scope:
+                continue                              # a CFO change: read, not in the report's scope
             final = g in seat_groups.get(lab["symbol"], set()) if g else bool(seat_groups.get(lab["symbol"]))
             ctp += want and final
             cfn += want and not final
@@ -213,8 +221,9 @@ def evaluate(record: dict) -> dict:
         out["E7"] = {"labelled": 0}
 
     # ---- E8 quotes
-    seat_kept = [(s, ch) for s, c in cos.items() for ch in c.get("seat_changes", []) if not ch.get("dropped")]
-    own_kept = [(s, c["ownership"]) for s, c in cos.items() if (c.get("ownership") or {}).get("keep")]
+    seat_kept = [(s, ch) for s, c in cos.items() for ch in AZ.seats_in_scope(c)]
+    own_kept = [(s, c["ownership"]) for s, c in cos.items() if AZ.own_in_scope(c)]
+    buyers = [(s, o.get("buyer") or {}) for s, o in own_kept]
     sv = sum(1 for _, ch in seat_kept if ch.get("verified"))
     ov = sum(1 for _, o in own_kept if o.get("verified"))
     out["E8"] = {"seat_changes": len(seat_kept), "seat_verified": sv, "ownership": len(own_kept), "ownership_verified": ov,
@@ -223,9 +232,12 @@ def evaluate(record: dict) -> dict:
                                 for s, ch in seat_kept if not ch.get("verified")][:60]
                                + [{"symbol": s, "seat": "ownership", "checks": o.get("checks"), "quote": o.get("quote", "")[:160]}
                                   for s, o in own_kept if not o.get("verified")][:40],
+                 "buyers_profiled": sum(1 for _, b in buyers if b.get("status") in ("judged", "cached")),
+                 "buyers_quote_verified": sum(1 for _, b in buyers if b.get("verified")),
                  "judge_failures": sorted(s for s, c in cos.items()
                                           if str((c.get("seat_judge") or {}).get("status", "")).startswith("judge failed")
-                                          or str((c.get("own_judge") or {}).get("status", "")).startswith("judge failed"))}
+                                          or str((c.get("own_judge") or {}).get("status", "")).startswith("judge failed")
+                                          or str(((c.get("ownership") or {}).get("buyer") or {}).get("status", "")).startswith("judge failed"))}
     out["hard_failures"] = ([f"E2: {len(no_verdict)} major promoter moves without a verdict"] if no_verdict else []) \
         + ([f"E8: only {out['E8']['verified_pct']}% of reported changes verified"] if out["E8"]["verified_pct"] < 90 else []) \
         + ([f"E8: {len(out['E8']['judge_failures'])} judge failures"] if out["E8"]["judge_failures"] else []) \
@@ -254,8 +266,9 @@ def render(ev: dict) -> str:
         m, f = e["E7"]["mechanical"], e["E7"]["final_list"]
         A += [f"| E7 Hand-labelled filings ({e['E7']['labelled']}) | mechanical flag: recall {m['recall']}%, precision {m['precision']}% "
               f"(tp {m['tp']}, fp {m['fp']}, fn {m['fn']}, tn {m['tn']}); final list: {f['found']} of {f['changes_labelled']} labelled changes found |"]
-    A += [f"| E8 Names and quotes found in the documents | {e['E8']['seat_verified']} of {e['E8']['seat_changes']} seat changes, "
+    A += [f"| E8 Names and quotes found in the documents | {e['E8']['seat_verified']} of {e['E8']['seat_changes']} MD / CEO changes, "
           f"{e['E8']['ownership_verified']} of {e['E8']['ownership']} ownership changes ({e['E8']['verified_pct']}%); "
+          f"{e['E8'].get('buyers_profiled', 0)} incoming owners profiled, {e['E8'].get('buyers_quote_verified', 0)} with the quote matched; "
           f"{len(e['E8']['judge_failures'])} judge failures |", ""]
     A += ["**Hard failures:** " + ("; ".join(e["hard_failures"]) if e["hard_failures"] else "none."), ""]
 

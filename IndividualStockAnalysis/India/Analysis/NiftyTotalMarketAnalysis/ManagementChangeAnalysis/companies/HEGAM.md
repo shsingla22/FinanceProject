@@ -2,39 +2,56 @@
 
 ## HEGAM — HEG Advanced Materials Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chairman, Managing Director & Chief Executive Officer** | Ravi Jhunjhunwala (moved to another role in the company or group; last day 2026-09-01) | Riju Jhunjhunwala (promoter family; from 2026-09-01) | effective | 2026-08-24 |
-| **Chief Financial Officer and Key Managerial Personnel of the Company** | Ravi Kant Tripathi (moved to another role in the company or group; last day 2026-09-01) | Neha Rajvanshi (group company; from 2026-09-01) | effective | 2026-08-24 |
 
 - **Why Ravi Jhunjhunwala is leaving, in the filing's words:** “Relinquishment from the office of Chairman, Managing Director & Chief Executive Officer and Key Managerial Personnel of the Company consequent upon transfer of his employment/ appointment as Chairman, Managing Director & Chief Executive Officer to/of HEG Graphite Limited” Stays on as: Non-Executive Non-Independent Director of the Company, liable to retire by rotation; Chairman, Managing Director & Chief Executive Officer of HEG Graphite Limited.
 - In the documents: “Elevated from Vice-Chairman (Non-Executive) to Chairman, Managing Director & Chief Executive Officer and Key Managerial Personnel of the Company with effect from September 1, 2026, up to August 31, 2031, subject to the approval of the shareholders of the Company” — [2026-08-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEG_24082026182611_FinalOutcome24082026.pdf) · [2026-08-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEG_24082026182755_FinalOutcome24082026.pdf) · [2026-08-24 Cessation](https://nsearchives.nseindia.com/corporate/HEG_24082026184144_FinalOutcome24082026.pdf) · +1 more
-- **Why Ravi Kant Tripathi is leaving, in the filing's words:** “Cessation of Shri Ravi Kant Tripathi as Chief Financial Officer of the Company consequent upon transfer of his employment to HEG Graphite Limited pursuant to the effectiveness of the Composite Scheme of Arrangement.” Stays on as: employment transferred to HEG Graphite Limited.
-- In the documents: “Appointment of Ms. Neha Rajvanshi as Chief Financial Officer and Key Managerial Personnel of the Company.” — [2026-08-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEG_24082026182611_FinalOutcome24082026.pdf) · [2026-08-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEG_24082026182755_FinalOutcome24082026.pdf) · [2026-08-24 Cessation](https://nsearchives.nseindia.com/corporate/HEG_24082026184144_FinalOutcome24082026.pdf) · +1 more
 
 *All 28 filing(s) read for the seats:* [2026-11-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEGAM_03112026231804_STEX.pdf) · [2026-11-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEGAM_03112026232807_STEX.pdf) · [2026-11-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEGAM_03112026233818_STEX.pdf) · [2026-10-28 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HEGAM_28102026182501_STEX_PostalBallotNotice.pdf) · [2026-10-26 Press Release](https://nsearchives.nseindia.com/corporate/HEGAM_26102026165636_STEX_PR_RijuSir_asChairman.pdf) · [2026-10-26 Updates](https://nsearchives.nseindia.com/corporate/HEGAM_26102026215114_StEX_MPCL_DrChange.pdf) · +22 more
 
 ### 2. Financials — the last three years
 
-No statements on file for this company.
+| | Mar 2024 | Mar 2025 | Mar 2026 |
+|---|---:|---:|---:|
+| Sales (₹ cr) | 2,393 | 2,151 | 2,568 |
+| Sales growth (%) | -2.8 | -10.1 | 19.4 |
+| Operating profit (₹ cr) | 382 | 260 | 399 |
+| Operating profit margin (%) | 16.0 | 12.1 | 15.5 |
+| PAT (₹ cr) | 312 | 115 | 341 |
+| PAT growth (%) | -41.4 | -63.1 | 196 |
+| PAT margin (%) | 13.0 | 5.3 | 13.3 |
+| EPS (₹) | 16.1 | 6.0 | 17.7 |
+| ROCE (%) | 9.0 | 4.0 | 8.0 |
+| ROE (%) | 7.0 | 2.6 | 7.2 |
+| Borrowings (₹ cr) | 623 | 588 | 796 |
+| Debt / equity (x) | 0.1 | 0.1 | 0.2 |
+| Working-capital days | 111 | 141 | 132 |
+
+*Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HEGAM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
 ### 3. Track record — the outgoing management
 
 **Ravi Jhunjhunwala** — Chairman, Managing Director & Chief Executive Officer, in the seat since FY1990 per the filing.
 
-*No tenure record: no statements on file.*
+The company's results while they held the seat (the year before they took it, to the last full year they held it; the statements on file start later than the tenure):
+
+| Mar 2015 → Mar 2026 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 1,228 | 2,568 | +6.9% a year over 11 years |
+| Operating profit (₹ cr) | 182 | 399 | +7.4% a year over 11 years |
+| PAT (₹ cr) | 36.0 | 341 | +22.7% a year over 11 years |
+| Operating profit margin (%) | 14.8 | 15.5 | +0.7 pts |
+| ROCE (%) | 6.0 | 8.0 | +2.0 pts |
+| ROE (%) | 3.6 | 7.2 | +3.6 pts |
+| Borrowings (₹ cr) | 917 | 796 | -121 |
 
 - Also on file: Chairman at HEG (FY2022–FY2026, annual reports).
-
-**Ravi Kant Tripathi** — Chief Financial Officer and Key Managerial Personnel of the Company, date of taking the seat not on file.
-
-*No tenure record: no statements on file.*
-
-- Also on file: CFO at HEG (FY2025–FY2026, annual reports).
 
 ### 4. Track record — the incoming management
 
@@ -61,17 +78,6 @@ Results of **HEG** while they were Chairman there (annual reports on file show t
 | ROCE (%) | -2.0 | 8.0 | +10.0 pts |
 | ROE (%) | -0.5 | 7.2 | +7.7 pts |
 | Borrowings (₹ cr) | 298 | 796 | +498 |
-
-**Neha Rajvanshi** — Chief Financial Officer and Key Managerial Personnel of the Company. from: group company; experience: over 18 years; qualifications: Chartered Accountant; Master's degree in Business Administration (MBA) from Amity University, along with Master's and Bachelor's degrees in Commerce; Management Program at the Indian Institute of Management (IIM), Lucknow.
-
-The filing's own profile: “Ms. Neha Rajvanshi is a Chartered Accountant with over 18 years of comprehensive experience across the Renewable Energy, Oil & Gas, and Infrastructure sectors. She holds a Master's degree in Business Administration (MBA) from Amity University, along with Master's and Bachelor's degrees in Commerce. Additionally, she has completed a Management Program at the Indian Institute of Management (IIM), Lucknow. Ms. Rajvanshi joined Bhilwara Energy Limited (Transferor Company) in April 2026 as Senior Vice President – Finance and was subsequently elevated to President – Finance. Prior to her role at Bhilwara Energy Limited, she served as the Chief Financial Officer (CFO) at Serentica Renewables, where she spearheaded capital structuring, debt/equity fund-raising, and strategic financial planning for multi-billion-dollar clean energy projects.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Senior Vice President – Finance, subsequently elevated to President – Finance | Bhilwara Energy Limited (Transferor Company) | 2026 | 2026 |
-| Chief Financial Officer (CFO) | Serentica Renewables | — | — |
-| leadership positions | Azure Power | — | — |
-| leadership positions | Bharat Petroleum Corporation Limited (BPCL) | — | — |
 
 ### 5. On the calls
 

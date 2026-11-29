@@ -2,19 +2,16 @@
 
 ## NAUKRI — Info Edge (India) Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director and Chief Executive Officer (incoming designated 'Executive Vice Chairman, Managing Director and Group Chief Executive Officer')** | Hitesh Oberoi (resignation; last day 2026-12-02) | Sanjeev Bikhchandani (internal; from 2026-12-03) | announced, not yet effective | 2026-10-28 |
-| **Whole-time Director and Chief Financial Officer** | Ambarish Raghuvanshi (interim holder replaced; last day 2026-09-16) | Himanshu Agarwal (external; from 2026-09-17) | effective | 2026-06-26 |
 
 - **Why Hitesh Oberoi is leaving, in the filing's words:** “in order to devote more time to his personal interests in education, entrepreneurship, institution building, investing and philanthropy, as well as to spend more time with his family” Stays on as: Additional Director, designated as a Non-Executive, Non-Independent Director under the Promoter Category, with effect from December 3, 2026, subject to approval of the members.
 - In the documents: “The Board has approved the appointment of Mr. Sanjeev Bikhchandani, Founder and Vice Chairman of Info Edge, as Executive Vice Chairman, Managing Director and Group Chief Executive Officer, with effect from December 3, 2026, subject to shareholders’ approval.” — [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135116_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135445_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Change in Management](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135727_IEIL_SE_Intimation_MD_and_CEO.pdf) · +1 more
-- **Why Ambarish Raghuvanshi is leaving, in the filing's words:** “my tenure as the Interim Chief Financial Officer wi II accordingly conclude with effect from the close of business hours on September 16, 2026” Stays on as: Finance Advisor and Senior Management Personnel till October 31, 2026.
-- In the documents: “Consequent to Mr. Himanshu Agarwal joining the Company as the Chief Financial Officer (KMP) and Additional Director of the Company with effect from September 17, 2026, Mr. Ambarish Raghuvanshi’s tenure as the Interim CFO and KMP of the Company will conclude with effect from the close of business hours on September 16, 2026.” — [2026-06-26 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAUKRI2_26062026200452_IEIL_SE_Intimation_Outcome_of_BM26062026.pdf) · [2026-06-26 Appointment](https://nsearchives.nseindia.com/corporate/NAUKRI2_26062026201652_IEIL_SE_Intimation_Outcome_of_BM26062026.pdf) · [2026-06-26 Appointment](https://nsearchives.nseindia.com/corporate/NAUKRI2_26062026201955_IEIL_SE_Intimation_Outcome_of_BM26062026.pdf) · +1 more
 
 *All 32 filing(s) read for the seats:* [2026-11-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/NAUKRI2_13112026131839_SE_OutcomeofPostalBallot_Nov2026.pdf) · [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135116_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135445_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Change in Management](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135727_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Appointment](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026140137_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Appointment](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026140414_IEIL_SE_Intimation_MD_and_CEO.pdf) · +26 more
 
@@ -58,20 +55,6 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 2.0 | 4.6 | +2.6 pts |
 | Borrowings (₹ cr) | 246 | 259 | +13 |
 
-**Ambarish Raghuvanshi** — Whole-time Director and Chief Financial Officer, in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 2,850 | 3,285 | +15.3% a year over 1 year |
-| Operating profit (₹ cr) | 874 | 1,172 | +34.1% a year over 1 year |
-| PAT (₹ cr) | 1,310 | 1,763 | +34.6% a year over 1 year |
-| Operating profit margin (%) | 30.7 | 35.7 | +5.0 pts |
-| ROCE (%) | 3.0 | 5.0 | +2.0 pts |
-| ROE (%) | 3.8 | 4.6 | +0.8 pts |
-| Borrowings (₹ cr) | 267 | 259 | -8 |
-
 ### 4. Track record — the incoming management
 
 **Sanjeev Bikhchandani** — Managing Director and Chief Executive Officer (incoming designated 'Executive Vice Chairman, Managing Director and Group Chief Executive Officer'). from: internal.
@@ -79,31 +62,6 @@ The company's results while they held the seat (the year before they took it, to
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Founder and Vice Chairman / Executive Director and Vice-Chairman | Info Edge (India) Limited (NAUKRI) | — | 2026 |
-
-**Himanshu Agarwal** — Whole-time Director and Chief Financial Officer. from: external; experience: over three decades of experience in finance leadership; qualifications: He is a qualified Chartered Accountant, Company Secretary and Cost and Management Accountant..
-
-The filing's own profile: “Mr. Himanshu Agarwal has over three decades of experience in finance leadership, corporate governance, mergers and acquisitions, and business transformation across listed organisations in India and internationally. Mr. Agarwal has held senior finance leadership positions at ICI India Limited, AstraZeneca Pharma India Limited, AkzoNobel India Limited (where he also served as Whole Time Director), Huhtamaki Oyj (Flexible Packaging Division), Bennett, Coleman and Co. Limited (Times Group), and is currently serving as Whole Time Director and Chief Financial Officer of Cohance Lifesciences Limited.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| senior finance leadership position | ICI India Limited | — | — |
-| senior finance leadership position | AstraZeneca Pharma India Limited | — | — |
-| senior finance leadership position; also served as Whole Time Director | AkzoNobel India Limited | — | — |
-| senior finance leadership position | Huhtamaki Oyj (Flexible Packaging Division) | — | — |
-| senior finance leadership position | Bennett, Coleman and Co. Limited (Times Group) | — | — |
-| Whole Time Director and Chief Financial Officer | Cohance Lifesciences Limited (COHANCE) | — | 2026 |
-
-Results of **Cohance Lifesciences Ltd.** while they were CFO there (annual reports on file show the seat FY2024–FY2025):
-
-| Mar 2023 → Mar 2025 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 1,340 | 1,198 | -5.4% a year over 2 years |
-| Operating profit (₹ cr) | 574 | 375 | -19.2% a year over 2 years |
-| PAT (₹ cr) | 411 | 265 | -19.7% a year over 2 years |
-| Operating profit margin (%) | 42.8 | 31.3 | -11.5 pts |
-| ROCE (%) | 19.0 | 8.0 | -11.0 pts |
-| ROE (%) | 23.7 | 15.6 | -8.1 pts |
-| Borrowings (₹ cr) | 70.0 | 279 | +209 |
 
 ### 5. On the calls
 

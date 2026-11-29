@@ -2,7 +2,7 @@
 
 ## 3MINDIA — 3M India Ltd.
 
-**CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
 
@@ -17,7 +17,23 @@
 
 ### 2. Financials — the last three years
 
-No statements on file for this company.
+| | Mar 2022 | Mar 2023 | Mar 2024 |
+|---|---:|---:|---:|
+| Sales (₹ cr) | 3,336 | 3,959 | 4,189 |
+| Sales growth (%) | 28.1 | 18.7 | 5.8 |
+| Operating profit (₹ cr) | 389 | 604 | 759 |
+| Operating profit margin (%) | 11.7 | 15.3 | 18.1 |
+| PAT (₹ cr) | 272 | 451 | 583 |
+| PAT growth (%) | 67.9 | 65.8 | 29.3 |
+| PAT margin (%) | 8.2 | 11.4 | 13.9 |
+| EPS (₹) | 241 | 400 | 518 |
+| ROCE (%) | 31.0 | 41.0 | — |
+| ROE (%) | 12.5 | 26.9 | 27.2 |
+| Borrowings (₹ cr) | 25.0 | 27.0 | 18.0 |
+| Debt / equity (x) | 0.0 | 0.0 | 0.0 |
+| Working-capital days | 38.0 | 32.0 | 22.0 |
+
+*Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/3MINDIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
 **Share price since the announcement:** ₹37,580.00 on 2026-02-11 (the close before) → ₹28,380.00 on 2026-11-13: **-24.5%**; Nifty 500 -0.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
@@ -25,7 +41,17 @@ No statements on file for this company.
 
 **Ramesh Ramadurai** — Executive Director (designated as "Managing Director"), date of taking the seat not on file.
 
-*No tenure record: no statements on file.*
+When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
+
+| Mar 2019 → Mar 2024 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 3,017 | 4,189 | +6.8% a year over 5 years |
+| Operating profit (₹ cr) | 536 | 759 | +7.2% a year over 5 years |
+| PAT (₹ cr) | 366 | 583 | +9.8% a year over 5 years |
+| Operating profit margin (%) | 17.8 | 18.1 | +0.3 pts |
+| ROCE (%) | 27.0 | — | — |
+| ROE (%) | 25.5 | 27.2 | +1.7 pts |
+| Borrowings (₹ cr) | 14.0 | 18.0 | +4 |
 
 ### 4. Track record — the incoming management
 

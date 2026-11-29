@@ -2,22 +2,9 @@
 
 ## GLAND — Gland Pharma Ltd.
 
-**Large stake change, same controller · CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** Promoter Fosun Pharma Industrial Pte. Ltd. sold 6% of Gland Pharma's capital in the open market in September 2026, cutting its holding to 45.76%; promoter-and-group holding fell from 51.77% to 45.75%. No new promoter or controlling owner arrived.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | Fosun Pharma Industrial Pte. Ltd. | corporate parent | 51.76% | 45.76% |
-| Incoming | — | — | — | — |
-
-- mode: block or bulk deal · control does not change
-- Dates: block deal 2026-09-22
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 51.83% (2025-09-30) → 51.83% (2025-12-31) → 51.83% (2026-03-31) → 51.77% (2026-06-30) → 45.75% (2026-09-30)
-**Reg 29 disclosures in the window:** promoters sold 6.0% and bought 0.0%.
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
@@ -53,8 +40,6 @@
 **Share price since the announcement:** ₹1,794.80 on 2026-03-02 (the close before) → ₹3,334.10 on 2026-11-13: **+85.8%**; Nifty 500 +3.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
-
-**Fosun Pharma Industrial Pte. Ltd.** (corporate parent) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 51.76% → 45.76%.
 
 **Shyamakant Giri** — Chief Executive Officer (CEO) of the Company, in the seat since FY2026 per the annual reports on file.
 

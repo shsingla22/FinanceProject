@@ -2,26 +2,9 @@
 
 ## RELIGARE — Religare Enterprises Ltd.
 
-**Large stake change, same controller · CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** The Burman family, already classified as promoters after the open offer completed in February 2025, kept raising its holding — converting preferential warrants at Rs.235 (allotments on 2025-12-05 and 2026-06-04) and buying in the open market. Promoter and group holding rose from 25.83% to 31.26%; control unchanged.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | — | — | — | — |
-| Incoming | Burman family / Burman Group (promoters) — incl. Puran Associates Pvt Ltd, VIC Enterprises Pvt Ltd, M.B. Finmart Pvt. Ltd., Milky Investment and Trading Company, Gyan Enterprises Private Limited, Mrs. Shivani Burman | founder family member | — | 31.26% (promoter and group, 2026-09-30); 30.56% as on June 04, 2026 |
-
-- mode: preferential issue · price Rs. 235 per warrant/share on warrant conversion; open-market purchases not stated · deal value Rs. 3,500 lakhs received from four promoter group entities for conversion of 1,985,816 warrants (allotted December 05, 2025) and Rs. 14,705 lakhs from five share warrant holders for conversion of 83,43,263 warrants (allotted June 04, 2026), out of a total preferential issue of up to 6,38,29,782 warrants aggregating up to Rs. 14,99,99,98,770 · control does not change
-- Management changing with it: Board of REL was reconstituted in July 2025 with induction of directors representing the promoters after regulators' approval (five directors including promoter representative directors, three of whom also joined RHDFCL's board). On August 12, 2026 the Board re-designated Mr. Arjun Lamba (DIN: 00124804) as Managing Director, earlier Executive Director/Whole-time Director, subject to shareholders' approval; he is not related to any other Director.
-- Dates: other 2025-08-08; other 2025-12-05; other 2026-03-20; block deal 2026-03-30; completion 2026-06-04
-- In the documents: “The shareholding of the Burman family has further increased to 30.56% as on June 04, 2026, from 25.2% post the conclusion of the open offer in February 2025.”
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 25.83% (2025-09-30) → 26.27% (2025-12-31) → 30.27% (2026-03-31) → 30.56% (2026-06-04) → 30.56% (2026-06-30) → 31.26% (2026-09-30)
-**Reg 29 disclosures in the window:** promoters sold 0.0% and bought 4.09%.
-
-*Filings read for the ownership:* [2026-08-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026201628_RELOUTCOME120820260.pdf) · [2026-08-12 Appointment](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202225_RELOUTCOME120820260.pdf) · [2026-08-12 Press Release](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202459_RELOUTCOME120820260.pdf) · [2026-06-30 Updates](https://nsearchives.nseindia.com/corporate/RELIGARE_30062026180805_RELUPDATE30062026.pdf)
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
@@ -61,10 +44,6 @@
 No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
-
-**Burman family / Burman Group (promoters) — incl. Puran Associates Pvt Ltd, VIC Enterprises Pvt Ltd, M.B. Finmart Pvt. Ltd., Milky Investment and Trading Company, Gyan Enterprises Private Limited, Mrs. Shivani Burman** (founder family member) — the incoming owner. Holding after: 31.26% (promoter and group, 2026-09-30); 30.56% as on June 04, 2026.
-
-What the documents say about them: “"the Burman Group (promoter family of Dabur India Limited)" classified as promoters of Religare Enterprises Limited; "the strengthening of the board and senior leadership of REL and its subsidiaries (herein referred to as Religare Group) augur well for the credit profile". "The shareholding of the Burman family has further increased to 30.56% as on June 04, 2026, from 25.2% post the conclusion of the open offer in February 2025." The earnings call says "we have new promoters, a new philosophy" and that "change of control happened at Religare Enterprises Limited in February 2025 with Burman Group being designated as promoters of REL post the successful completion of open offer, which was initiated in September 2023."”
 
 **Arjun Lamba** — Managing Director. from: promoter family.
 

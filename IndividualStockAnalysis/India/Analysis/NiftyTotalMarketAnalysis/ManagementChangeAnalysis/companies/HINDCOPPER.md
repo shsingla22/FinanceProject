@@ -2,21 +2,9 @@
 
 ## HINDCOPPER — Hindustan Copper Ltd.
 
-**Large stake change, same controller · CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** Promoter-and-group holding (Government of India) stayed 66.14% through 2026-06-30, then fell to 60.14% at 2026-09-30, a 6 percentage-point drop. No filing explains it; Reg 29 shows no promoter sale. Government remains the controlling promoter with a clear majority.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | Promoter and promoter group (Government of India, per shareholding register) | government | 66.14% | 60.14% |
-| Incoming | — | — | — | — |
-
-- control does not change
-- Dates: other 2026-06-30; other 2026-09-30
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 66.14% (2025-09-30) → 66.14% (2025-12-31) → 66.14% (2026-03-31) → 66.14% (2026-06-30) → 60.14% (2026-09-30)
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
@@ -52,8 +40,6 @@
 **Share price since the announcement:** ₹526.35 on 2026-06-05 (the close before) → ₹439.85 on 2026-11-13: **-16.4%**; Nifty 500 +5.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
-
-**Promoter and promoter group (Government of India, per shareholding register)** (government) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 66.14% → 60.14%.
 
 **Sanjiv Kumar Singh** — Chairman & Managing Director (CMD), in the seat since FY2025 per the filing.
 

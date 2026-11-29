@@ -2,22 +2,9 @@
 
 ## COCHINSHIP — Cochin Shipyard Ltd.
 
-**Large stake change, same controller · CEO / MD change**
+**MD / CEO change**
 
 ### 1. What is changing
-
-**Ownership — Large stake change, same controller.** The Government of India, through the President of India (Ministry of Ports, Shipping and Waterways), sold 4.58% of Cochin Shipyard's capital, cutting its promoter holding from 67.91% to 63.33%. The Government remains the controlling promoter; no new owner arrived.
-
-| | Who | Kind | Stake before | Stake after |
-|---|---|---|---|---|
-| Outgoing | The President of India, Ministry of Ports, Shipping and Waterways, Government of India | government | 67.91% | 63.33% |
-| Incoming | — | — | — | — |
-
-- mode: other · control does not change
-- Dates: other 2026-07-10
-
-**Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 67.91% (2025-09-30) → 67.91% (2025-12-31) → 67.91% (2026-03-31) → 67.91% (2026-06-30) → 63.33% (2026-09-30)
-**Reg 29 disclosures in the window:** promoters sold 4.58% and bought 0.0%.
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
@@ -53,8 +40,6 @@
 **Share price since the announcement:** ₹1,659.90 on 2026-01-30 (the close before) → ₹1,178.00 on 2026-11-13: **-29.0%**; Nifty 500 +2.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
-
-**The President of India, Ministry of Ports, Shipping and Waterways, Government of India** (government) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 67.91% → 63.33%.
 
 **Madhu Sankunny Nair** — Chairman and Managing Director, in the seat since FY2016 per the filing.
 

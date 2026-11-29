@@ -2,20 +2,17 @@
 
 ## IGL — Indraprastha Gas Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Managing Director** | Kamal Kishore Chatiwal (moved to another role in the company or group; last day 2026-06-05) | Kumar Shanker (group company; from 2026-06-05) | effective | 2026-06-05 |
-| **Chief Financial Officer (CFO)** | Sanjay Kumar (moved to another role in the company or group; last day 2026-05-21) | Manjeet Singh Gulati (internal; from 2026-05-21) | effective | 2026-05-18 |
 
 - **Why Kamal Kishore Chatiwal is leaving, in the filing's words:** “Shri Kamal Kishore Chatiwal has ceased to be a Managing Director & Director of the Company w.e.f. June 05, 2026 and has been repatriated to GAIL.” Stays on as: repatriated to GAIL (India) Limited.
 - In the documents: “This is inform that Shri Kumar Shanker (DIN: 09533240) has been nominated by Promoter Company i.e. GAIL (India) Limited (GAIL) as Managing Director of Indraprastha Gas Limited.” — [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf)
   > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
-- **Why Sanjay Kumar is leaving, in the filing's words:** “Cessation of Shri Sanjay Kumar as Chief Financial Officer (CFO) w.e.f. May 21, 2026, as he is being repatriated to BPCL, Promoter Company of IGL.” Stays on as: repatriated to BPCL, Promoter Company of IGL.
-- In the documents: “This is to inform that Board of Directors in its meeting held today i.e. May 18, 2026, has designated Shri Manjeet Singh Gulati, Vice President (Finance) of the Company, as Chief Financial Officer (CFO) w.e.f. May 21, 2026.” — [2026-05-18 Change in Management](https://nsearchives.nseindia.com/corporate/IGL1_18052026194221_ChangeinCFO18052026.pdf) · [2025-09-26 Shareholders meeting](https://nsearchives.nseindia.in/corporate/IGL1_26092025162101_IGLAGMProceedings2025.pdf)
 
 *All 4 filing(s) read for the seats:* [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf) · [2026-05-18 Change in Management](https://nsearchives.nseindia.com/corporate/IGL1_18052026194221_ChangeinCFO18052026.pdf) · [2025-09-26 Shareholders meeting](https://nsearchives.nseindia.in/corporate/IGL1_26092025162101_IGLAGMProceedings2025.pdf)
 
@@ -59,22 +56,6 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 19.8 | 13.4 | -6.4 pts |
 | Borrowings (₹ cr) | 108 | 98.0 | -10 |
 
-**Sanjay Kumar** — Chief Financial Officer (CFO), date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 4,941 | 16,168 | +26.8% a year over 5 years |
-| Operating profit (₹ cr) | 1,495 | 1,844 | +4.3% a year over 5 years |
-| PAT (₹ cr) | 1,173 | 1,544 | +5.7% a year over 5 years |
-| Operating profit margin (%) | 30.3 | 11.4 | -18.9 pts |
-| ROCE (%) | 27.0 | — | — |
-| ROE (%) | 18.5 | 13.4 | -5.1 pts |
-| Borrowings (₹ cr) | 113 | 98.0 | -15 |
-
-- Also on file: CFO at PATANJALI (FY2021–FY2021, annual reports).
-
 ### 4. Track record — the incoming management
 
 **Kumar Shanker** — Managing Director. from: group company; experience: more than 31 years; qualifications: Chemical Engineer from B.I.T.S. Pilani.
@@ -85,14 +66,6 @@ The filing's own profile: “Shri Kumar Shanker is a Chemical Engineer from B.I.
 |---|---|---|---|
 | Managing Director | Maharashtra Natural Gas Limited (MNGL) | — | 2026 |
 | worked in various business verticals of GAIL covering several locations in India including Gujarat, Maharashtra, Madhya Pradesh, Uttar Pradesh and New Delhi | GAIL (GAIL) | — | — |
-
-**Manjeet Singh Gulati** — Chief Financial Officer (CFO). from: internal; experience: around 25 years; qualifications: a qualified CA, CS and CMA.
-
-The filing's own profile: “Shri Manjeet Singh Gulati is a qualified CA, CS and CMA & has rich overall experience of around 25 years in the areas of finance, taxation & audit.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Vice President (Finance) | Indraprastha Gas Limited (IGL) | — | 2026 |
 
 ### 5. On the calls
 

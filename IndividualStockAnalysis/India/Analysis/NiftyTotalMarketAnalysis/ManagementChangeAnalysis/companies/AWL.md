@@ -2,7 +2,7 @@
 
 ## AWL — AWL Agri Business Ltd.
 
-**Change of control — completed · CFO change**
+**Change of control — completed**
 
 ### 1. What is changing
 
@@ -22,15 +22,6 @@
 **Reg 29 disclosures in the window:** promoters sold 20.0% and bought 13.0%.
 
 *Filings read for the ownership:* [2025-11-27 General Updates](https://nsearchives.nseindia.com/corporate/AWL_27112025204444_SE_Intimation_REg_30_Nov_27_2025.pdf) · [2025-11-24 General Updates](https://nsearchives.nseindia.com/corporate/AWL_24112025125614_SE_Reclassification_of_Promoter_Nov_24.pdf) · [2025-11-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AWL_24112025125726_SE_Reclassification_of_Promoter_Nov_24.pdf) · [2025-11-21 General Updates](https://nsearchives.nseindia.com/corporate/AWL_21112025233958_SE_Intimation_REg_30_Nov21.pdf) · [2025-11-19 Rescission/termination(s)](https://nsearchives.nseindia.com/corporate/AWL_19112025144651_SE_Disclosure_under_Reg30_Nov_19_2025.pdf)
-
-| Seat | Outgoing | Incoming | Status | First said on |
-|---|---|---|---|---|
-| **Chief Financial Officer** | — (new seat) | Pankaj Goyal (internal; from 2026-07-31) | effective | 2026-07-30 |
-
-- **Why the holder is leaving, in the filing's words:** “Mr. Pankaj Goyal was serving as Interim Chief Financial Officer of the Company prior to his appointment.”
-- In the documents: “Mr. Pankaj Goyal, who has been serving as the Interim Chief Financial Officer of the Company, has been appointed as the Chief Financial Officer of the Company, categorized as Key Managerial Personnel and Senior Management Personnel with effect from 31st July 2026.” — [2026-07-30 Change in Management](https://nsearchives.nseindia.com/corporate/AWL_30072026174805_Change_in_Mgt_Pankaj_Goyal.pdf) · [2026-07-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AWL_07072026160442_SE_AGM_Proceedings.pdf) · [2026-07-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AWL_07072026164307_SE_AGM_Proceedings.pdf) · +1 more
-
-*All 7 filing(s) read for the seats:* [2026-07-30 Change in Management](https://nsearchives.nseindia.com/corporate/AWL_30072026174805_Change_in_Mgt_Pankaj_Goyal.pdf) · [2026-07-16 Change in Management](https://nsearchives.nseindia.com/corporate/AWL_16072026123827_Suchandan_Resignation.pdf) · [2026-07-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AWL_07072026160442_SE_AGM_Proceedings.pdf) · [2026-07-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AWL_07072026164307_SE_AGM_Proceedings.pdf) · [2025-12-17 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AWL_17122025183438_SE_Inti_Postal_Ballot.pdf) · [2025-11-14 General Updates](https://nsearchives.nseindia.com/corporate/AWL_14112025165130_AWL_30_5.pdf) · +1 more
 
 ### 2. Financials — the last three years
 
@@ -64,17 +55,26 @@
 
 **Lence Pte. Ltd., a wholly owned subsidiary of Wilmar International Limited** (strategic buyer) — the incoming owner. Holding after: 56.94%.
 
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** Lence Pte. Ltd. is described only as "a wholly owned subsidiary of Wilmar International Limited" and as one of the promoters of AWL Agri Business Limited, a party to the company's shareholders' agreement chain (1999 agreement, 2014 first amendment, 2017 deed of adherence, 2021 second amendment and inter-se agreement). The documents give no description of its business, operations or standing.
+- **Who controls them:** Wilmar International Limited (Lence is its wholly owned subsidiary); who controls Wilmar International Limited is not stated
+- **Kind of owner:** strategic buyer in the same industry
+- **Their record:** The documents show Lence/Wilmar as a long-standing joint-venture shareholder and promoter of this company: a shareholders' agreement dated April 12, 1999 executed with Wilmar Investments (Mauritius) Limited, a first amendment dated March 29, 2014 involving Lence, a deed of adherence dated March 30, 2017, and a second amendment and termination agreement dated July 30, 2021. Earlier acquisitions, listed companies run and how they went: not stated.
+- **Why they are buying:** Not stated as a rationale. The documents state only the object: under the share purchase agreement dated 17th July 2025 "Lence has agreed to purchase, and ACL has agreed to sell" up to 20.00% of the equity share capital, and that "Lence has acquired sole control of the Company"; the Shareholders' Agreement was terminated "pursuant to the SPA".
+- **What they plan for the company:** Only that, "[p]ursuant to the terms of the share purchase agreement dated 17th July 2025", the parties agreed to amend the articles of association, and the Board on 24th November 2025 approved adoption of Amended Articles of Association subject to shareholder approval. Business plans, merger, delisting, name change, dividend or asset intentions: not stated.
+- **Board and management changing with it:** Not stated. The 19 November 2025 disclosure records "details of nominee on the board of directors of the listed entity, potential conflict of interest arising out of such agreement, etc." as "None"; no CEO/MD/CFO changes are disclosed.
+- **Stake and price:** Under the SPA dated 17th July 2025, Lence agreed to buy not less than 142,964,647 shares (11.00%) and up to 259,935,721 shares (20.00%), the final number at Lence's absolute discretion, "at a price per Sale Share of an amount of INR 275". On 19 November 2025 ACL sold Lence 168,958,219 shares (13%) by off-market transfer, after which "Lence has acquired sole control of the Company". The further 90,977,502 shares (7.00%) were sold on 21 November 2025 "by way of a bulk deal on the floor of the stock exchange" (buyer not stated). Lence's total post-deal shareholding, aggregate deal value and any premium to market: not stated.
+- **Approvals:** Pending: shareholder approval of the Amended Articles of Association, and stock-exchange no-objection for the Adani Group's reclassification to public (application made to NSE and BSE on 27th November 2025 under Regulation 31A). Regulatory approvals obtained for the acquisition itself: not stated.
+- **Concerns the documents disclose:** None stated. The disclosure records "Details and quantification of the restriction or liability imposed upon the listed company" as "None", any conflict of interest or board nominee as "None", and states "No, the transaction is not a related party transaction." No litigation, penalty, regulatory action or encumbrance concerning Lence or Wilmar is disclosed.
+- **What the documents do not say:** Wilmar's and Lence's own financials, size and other holdings; Lence's resulting total stake; funding source; competition/regulatory clearances; board and management changes; and any stated plan for AWL's business, brand or dividends.
+- **In the documents:** “Pursuant to the execution of the Termination Agreement and the sale of 168,958,219 equity shares of the Company by ACL, Lence has acquired sole control of the Company.”
+
+*The seller:* Adani Enterprises Limited, Adani Commodities LLP and other Adani promoter group entities (corporate parent), 20.00% (Adani Commodities LLP); promoter and group together… → 0.00%.
+*Dates:* agreement 2025-07-17; other 2025-11-19; completion 2025-11-21; approval 2025-11-24; other 2025-11-27; block deal 2025-12-18
+*The company it is buying:* Mar 2026: sales ₹74,731 cr (+17.4%), operating margin 2.9%, PAT ₹1,045 cr (-14.8%), ROE 10.0%. *Documents:* [2025-11-27 General Updates](https://nsearchives.nseindia.com/corporate/AWL_27112025204444_SE_Intimation_REg_30_Nov_27_2025.pdf) · [2025-11-24 General Updates](https://nsearchives.nseindia.com/corporate/AWL_24112025125614_SE_Reclassification_of_Promoter_Nov_24.pdf) · [2025-11-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AWL_24112025125726_SE_Reclassification_of_Promoter_Nov_24.pdf) · +2 more · [full detail](companies/AWL.md)
+
 What the documents say about them: “"Lence Pte. Ltd., a wholly owned subsidiary of Wilmar International Limited (“Lence”)". Lence was already a promoter of the Company and a party to the shareholders' agreement dated April 12, 1999 (with Wilmar Investments (Mauritius) Limited) and the Inter-se Agreement dated July 30, 2021. "Pursuant to the execution of the Termination Agreement and the sale of 168,958,219 equity shares of the Company by ACL, Lence has acquired sole control of the Company." Nothing further about its business or size is stated.”
-
-**Pankaj Goyal** — Chief Financial Officer. from: internal; experience: over 23 years; qualifications: Chartered Accountant by profession.
-
-The filing's own profile: “Mr. Pankaj Goyal is a Chartered Accountant by profession and has been associated with the Company as the Finance Controller since 2019. He brings with him over 23 years of extensive experience in ﬁnancial accounting, taxation, governance framework implementation, mergers and acquisitions (including due diligence and integration), business transformation, and ﬁnancial planning. During his tenure, he has been at the forefront of strengthening the controllership function, ensuring robust governance, compliance, and ﬁnancial discipline across the organization. He has been associated with the Adani Group since 2009, contributing to various Group companies, including Adani Ports and Special Economic Zone Limited and Adani Green Energy Limited, where he played a key role in ﬁnancial management and compliance.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Interim Chief Financial Officer | AWL Agri Business Limited (formerly Adani Wilmar Limited) | 2025 | 2026 |
-| Finance Controller | AWL Agri Business Limited (formerly Adani Wilmar Limited) | 2019 | — |
-| various Group companies, financial management and compliance | Adani Group (including Adani Ports and Special Economic Zone Limited and Adani Green Energy Limited) | 2009 | — |
 
 ### 5. On the calls
 

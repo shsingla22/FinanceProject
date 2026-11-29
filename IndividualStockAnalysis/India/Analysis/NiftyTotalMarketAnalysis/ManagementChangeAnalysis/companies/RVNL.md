@@ -2,19 +2,16 @@
 
 ## RVNL — Rail Vikas Nigam Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chairman & Managing Director** | Sukhmal Chand Jain (last day 2025-12-23) | Saleem Ahmad (external; from 2025-12-23) | effective | 2025-12-23 |
-| **Director (Finance)** | Abhishek Kumar (last day 2026-09-30) | Neeti Sarkar (interim; internal; from 2026-09-30) | effective | 2026-09-29 |
 
 - **Why Sukhmal Chand Jain is leaving, in the filing's words:** “Cessation of Shri Sukhmal Chand Jain (DIN: 07564584) as Chairman & Managing Director of the Company w.e.f. 23.12.2025 (A/N).”
 - In the documents: “Shri Saleem Ahmad (DIN: 10119432), Director (Projects)/NBCC (India) Ltd. has assumed the charge as Chairman & Managing Director of Rail Vikas Nigam Limited w.e.f. 23.12.2025 (A/N).” — [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_14082026182908_Covering14082026.pdf) · [2025-12-23 Cessation](https://nsearchives.nseindia.com/corporate/RVNL_23122025191548_ChangeinMgt23122025.pdf) · [2025-12-23 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_23122025191755_ChangeinMgt23122025.pdf) · +1 more
-- **Why Abhishek Kumar is leaving, in the filing's words:** “Therefore, Shri Abhishek Kumar ceased to be a Director (Finance) on the Board of Rail Vikas Nigam Limited w.e.f. 30.09.2026.”
-- In the documents: “In this regard, it is to inform that in accordance with applicable provisions of Companies Act, 2013, the Board of Directors of RVNL has approved the appointment of Smt. Neeti Sarkar (DIN: 11978693) as Director (Finance) & Key Managerial Personnel (KMP) w.e.f. 30th September, 2026 (date of allotment of DIN).” — [2026-09-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RVNL_30092026164406_Covering30092026.pdf) · [2026-09-29 General Updates](https://nsearchives.nseindia.com/corporate/RVNL_29092026180956_Covering29092026.pdf) · [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_14082026182908_Covering14082026.pdf) · +1 more
 
 *All 10 filing(s) read for the seats:* [2026-10-06 General Updates](https://nsearchives.nseindia.com/corporate/RVNL_06102026182408_Covering06102026.pdf) · [2026-09-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RVNL_30092026164406_Covering30092026.pdf) · [2026-09-29 General Updates](https://nsearchives.nseindia.com/corporate/RVNL_29092026180956_Covering29092026.pdf) · [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_14082026182908_Covering14082026.pdf) · [2025-12-23 Cessation](https://nsearchives.nseindia.com/corporate/RVNL_23122025191548_ChangeinMgt23122025.pdf) · [2025-12-23 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_23122025191755_ChangeinMgt23122025.pdf) · +4 more
 
@@ -48,20 +45,6 @@
 
 *No tenure record: the tenure is shorter than one full fiscal year on file.*
 
-**Abhishek Kumar** — Director (Finance), in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 19,923 | 20,412 | +2.5% a year over 1 year |
-| Operating profit (₹ cr) | 1,125 | 767 | -31.8% a year over 1 year |
-| PAT (₹ cr) | 1,282 | 871 | -32.1% a year over 1 year |
-| Operating profit margin (%) | 5.6 | 3.8 | -1.8 pts |
-| ROCE (%) | 11.0 | — | — |
-| ROE (%) | 13.4 | 8.9 | -4.5 pts |
-| Borrowings (₹ cr) | 5,419 | 4,818 | -601 |
-
 ### 4. Track record — the incoming management
 
 **Saleem Ahmad** — Chairman & Managing Director. from: external; experience: over 35 years; qualifications: He holds a degree in Civil Engineering from Jamia Millia Islamia University, New Delhi.
@@ -73,17 +56,6 @@ The filing's own profile: “Shri Saleem Ahmad has assumed the charge of Chairma
 | Director (Project) | NBCC (India) Ltd. (NBCC) | — | 2025 |
 | Executive Director (Civil) | Delhi Metro Rail Corporation Ltd. | — | — |
 | — | Mumbai Port Trust | — | — |
-
-**Neeti Sarkar** — Director (Finance) (interim). from: internal; qualifications: Smt. Neeti Sarkar is an IRAS Officer of the 1994 examination batch..
-
-The filing's own profile: “Smt. Neeti Sarkar is an IRAS Officer of the 1994 examination batch. She recently completed a successful tenure as DRM, Nanded. Earlier, she served as Chief Executive Officer (CEO) & Project Director (PD) of NATRIP under DHI and also served as Director (Broadcast Content) in the Ministry of Information & Broadcasting (MOIB). She is presently serving as Principal Executive Director (Finance), Rail Vikas Nigam Limited (RVNL).”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Principal Executive Director (Finance) | Rail Vikas Nigam Limited (RVNL) | — | — |
-| DRM, Nanded | Indian Railways | — | — |
-| Chief Executive Officer (CEO) & Project Director (PD) | NATRIP under DHI | — | — |
-| Director (Broadcast Content) | Ministry of Information & Broadcasting (MOIB) | — | — |
 
 ### 5. On the calls
 

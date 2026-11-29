@@ -2,18 +2,15 @@
 
 ## RELAXO — Relaxo Footwears Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company** | Prince Jain (resignation; last day 2026-03-11) | Amit Roy (internal; from 2026-04-01) | effective | 2026-03-11 |
 | **Co-Chief Executive Officer & Whole-time Director (Co - CEO & WTD)** | — (new seat) | Gaurav Kumaar Dua (promoter family; from 2026-04-01) | effective | 2026-03-26 |
 | **Co-Chief Executive Officer (Co-CEO)** | — (new seat) | Ritesh Dua (promoter family; from 2026-04-01) | effective | 2026-03-26 |
 
-- **Why Prince Jain is leaving, in the filing's words:** “I am resigning to pursue opportunities outside the organisation.”
-- In the documents: “Pursuant to the requirements of Regulation 30 read with Schedule Ill of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ("SEBI Listing Regulations"), we wish to inform that Mr. Prince Jain, Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company vide his letter dated March 11, 2026 has tendered his resignation from his position with immediate effect i.e. from the closure of business hours today Wednesday, March 11, 2026.” — [2026-03-26 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELAXO_26032026173933_Signed_STX_Intimation_-_CFO.pdf) · [2026-03-26 Appointment](https://nsearchives.nseindia.com/corporate/RELAXO_26032026174154_Signed_STX_Intimation_-_CFO.pdf) · [2026-03-26 General Updates](https://nsearchives.nseindia.com/corporate/RELAXO_26032026175113_Signed_STX_Intimation_-_30_5_.pdf) · +1 more
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Mr. Gaurav Kumaar Dua, Whole time Director (WTD) has been re-designated from Whole-time Director to Co-Chief Executive Officer & Whole-time Director (Co - CEO & WTD) of the Company with effect from April 1, 2026, on his existing remuneration, with no change in his tenure and other terms and conditions of his appointment as approved by the shareholders at the AGM of the Company held on August 24, 2023 for a period of 3 years from October 1, 2023 to September 30, 2026.” — [2026-08-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RELAXO_31082026141245_Stx_Intimation_AGM_AR.pdf) · [2026-03-26 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELAXO_26032026180044_Signed_STX_Intimation_-_Restructuring.pdf) · [2026-03-26 Appointment](https://nsearchives.nseindia.com/corporate/RELAXO_26032026180433_Signed_STX_Intimation_-_Restructuring.pdf) · +1 more
 - **Why the holder is leaving, in the filing's words:** “not stated”
@@ -47,21 +44,9 @@
 
 ### 3. Track record — the outgoing management
 
-**Prince Jain** — Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company, in the seat since FY2026 per the filing.
-
-*No tenure record: the tenure is shorter than one full fiscal year on file.*
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
-
-**Amit Roy** — Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company. from: internal; experience: over 30 years of post-qualification experience; qualifications: Mr. Roy is a Chartered Accountant, Cost Accountant and holds a B. Com (Hons.) from Delhi University..
-
-The filing's own profile: “Mr. Amit Roy is an accomplished finance leader with over 30 years of post-qualification experience across a wide range of functions, including finance & accounts, Treasury and specialization in Taxation field and corporate strategy etc. Mr. Roy has been heading the Taxation Department of the Company from last 13 years as Sr. General Manager - Finance and his immediate past employment was with Caretel Infotech Ltd. (Dalmia Group CO.) where he served as VP (F&A) heading finance accounts and Treasury departments. Mr. Roy has been played a key role as Divisional Financial Controller with Jubilant Organosys Ltd. Mr. Roy is a Chartered Accountant, Cost Accountant and holds a B. Com (Hons.) from Delhi University.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Sr. General Manager - Finance, heading the Taxation Department | Relaxo Footwears Limited (RELAXO) | — | 2026 |
-| VP (F&A) heading finance accounts and Treasury departments | Caretel Infotech Ltd. (Dalmia Group CO.) | — | — |
-| Divisional Financial Controller | Jubilant Organosys Ltd. | — | — |
 
 **Gaurav Kumaar Dua** — Co-Chief Executive Officer & Whole-time Director (Co - CEO & WTD). from: promoter family; experience: over 25 years of experience in Sales and marketing in footwear industry; qualifications: He has done MBA from University of Wales.
 

@@ -2,19 +2,16 @@
 
 ## RAYMONDLSL — Raymond Lifestyle Ltd.
 
-**CEO / MD change · CFO change**
+**MD / CEO change**
 
 ### 1. What is changing
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
 | **Chief Executive Officer and Key Managerial Personnel of the Company** | — (new seat) | Satyaki Ghosh (external; from 2026-01-19) | effective | 2026-01-19 |
-| **Chief Financial Officer and Key Managerial Personnel of the Company** | Vishal Raigagla (interim holder replaced; last day 2026-01-27) | Prasad Ellatch Chathuar (external; from 2026-01-27) | effective | 2026-01-05 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “This is to inform that the Board of Directors at their meeting held today, i.e., January 19, 2026, have approved the appointment of Mr. Satyaki Ghosh as the Chief Executive Officer and Key Managerial Personnel of the Company effective from January 19, 2026.” — [2026-05-06 Appointment](https://nsearchives.nseindia.com/corporate/RLL_06052026195701_RLLSEIntimationWTDsigned.pdf) · [2026-05-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RLL_06052026200517_RLLSEIntimationWTDsigned.pdf) · [2026-01-19 Appointment](https://nsearchives.nseindia.com/corporate/RLL_19012026150951_RLLCEOappointmentsigned.pdf) · +1 more
-- **Why Vishal Raigagla is leaving, in the filing's words:** “Mr. Vishal Raigagla ceased to be the Interim Chief Financial Officer, Key Managerial Personnel of the Company on appointment of Mr. Prasad Ellatch Chathuar as Chief Financial Officer and Key Managerial Personnel of the Company .”
-- In the documents: “Mr. Prasad Ellatch Chathuar has been appointed as the Chief Financial Officer and Key Managerial Personnel of the Company w.e.f. January 27, 2026, in place of Mr. Vishal Raigagla, Interim CFO pursuant to Section 203 of the Companies Act, 2013.” — [2026-01-27 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_27012026114804_Appointment_of_ECP_as_CFO.pdf) · [2026-01-27 Appointment](https://nsearchives.nseindia.com/corporate/RLL_27012026115052_Appointment_of_ECP_as_CFO.pdf) · [2026-01-05 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_05012026185837_SE_Intimation_RLL_SMP.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-07-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RLL_14072026164058_RLLAGMProceedingssigned.pdf) · [2026-07-14 Appointment](https://nsearchives.nseindia.com/corporate/RLL_14072026200007_RLLWTDappointmentsigned.pdf) · [2026-05-06 Appointment](https://nsearchives.nseindia.com/corporate/RLL_06052026195701_RLLSEIntimationWTDsigned.pdf) · [2026-05-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RLL_06052026200517_RLLSEIntimationWTDsigned.pdf) · [2026-03-05 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_05032026192715_RLLSEintimationSMPsigned.pdf) · [2026-01-27 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_27012026114804_Appointment_of_ECP_as_CFO.pdf) · +6 more
 
@@ -44,9 +41,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Vishal Raigagla** — Chief Financial Officer and Key Managerial Personnel of the Company, in the seat since FY2026 per the filing.
-
-*No tenure record: the tenure is shorter than one full fiscal year on file.*
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
@@ -64,16 +59,6 @@ The filing's own profile: “Mr. Satyaki Ghosh is an accomplished business leade
 | leadership role | Spencer’s Retail | — | — |
 | leadership role | GE Lighting | — | — |
 | leadership role | Burns Philp | — | — |
-
-**Prasad Ellatch Chathuar** — Chief Financial Officer and Key Managerial Personnel of the Company. from: external; experience: 28 years; qualifications: Mr. Prasad is a Cost Accountant, Chartered Accountant and has done an Executive Certification Program in Finance from Harvard University..
-
-The filing's own profile: “Mr. Prasad Ellatch Chathuar is a visionary executive with rich experience of 28 years in Consumer Industry. Before joining this Company, he was Chief Financial Officer in Bajaj Electricals Limited. He has handled various roles in the organization since joining and predominantly helped the Company in Business Transformation, Business and Financial strategies including evaluation of organic and in-organic growth strategies, Treasury Management, Working Capital Management, Finance, MIS & Budgeting, Taxation, Commercial Activities, and building a Finance and Strategy team for the future. Previously, he has worked with Voltas Limited in senior position for over 17 years and also in Emami Paper Mills Limited for 5 years.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Chief Financial Officer | Bajaj Electricals Limited (BAJAJELEC) | — | — |
-| senior position for over 17 years | Voltas Limited (VOLTAS) | — | — |
-| worked for 5 years | Emami Paper Mills Limited | — | — |
 
 ### 5. On the calls
 

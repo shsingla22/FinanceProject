@@ -2,7 +2,7 @@
 
 ## MANAPPURAM — Manappuram Finance Ltd.
 
-**Change of control — completed · CEO / MD change · CFO change**
+**Change of control — completed · MD / CEO change**
 
 ### 1. What is changing
 
@@ -27,14 +27,11 @@
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer and Key Managerial Personnel of the Company** | V. P. Nandakumar (moved to another role in the company or group; last day 2026-12-31) | Ashish Singh (external; from 2027-01-01) | announced, not yet effective | 2026-08-11 |
 | **Chief Executive Officer and Key Managerial Personnel of the Company** | Deepak Reddy (resignation; last day 2026-12-31) | Ashish Singh (external; from 2027-01-01) | announced, not yet effective | 2026-07-03 |
-| **Chief Financial Officer of the Company** | Bindu A.L. (moved to another role in the company or group; last day 2026-05-05) | Buvanesh Tharashankar (internal; from 2026-05-05) | effective | 2026-05-05 |
 
 - **Why V. P. Nandakumar is leaving, in the filing's words:** “Continuation of Mr. V.P. Nandakumar as Managing Director and Chairperson of the Company up to December 31, 2026, and his redesignation as Non-Executive Chairperson of the Board with effect from January 1, 2027.” Stays on as: Non-Executive Chairperson of the Board with effect from January 1, 2027.
 - In the documents: “Appointment of Mr. Ashish Singh (DIN: 01768711) as the Managing Director & Chief Executive Officer and Key Managerial Personnel of the Company with effect from January 01, 2027, for a period of five years, subject to the approval of the shareholders of the Company.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · +1 more
 - **Why Deepak Reddy is leaving, in the filing's words:** “to pursue other personal and professional interests”
 - In the documents: “Pursuant to Regulation 30 of the Listing Regulations, we hereby inform that Mr. Deepak Reddy has tendered his resignation from the position of Chief Executive Officer and Key Managerial Personnel of the Company, vide his resignation e-mail dated July 03, 2026, to pursue other personal and professional interests.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · +1 more
-- **Why Bindu A.L. is leaving, in the filing's words:** “change in the designation of Mrs. Bindu A.L, from Chief Financial Officer to Head, Finance Center of Excellence and AI, with effect from May 5, 2026, pursuant to which she shall cease to be Key Managerial Personnel of the Company” Stays on as: Head, Finance Center of Excellence and AI.
-- In the documents: “Approved the change in the designation of Mrs. Bindu A.L, from Chief Financial Officer to Head, Finance Center of Excellence and AI, with effect from May 5, 2026, pursuant to which she shall cease to be Key Managerial Personnel of the Company, and Mr. Buvanesh Tharashankar with effect from May 5, 2026 will be the Chief Financial Officer of the Company and will continue as the Group Chief Financial Officer and Key Managerial Personnel of the Company.” — [2026-05-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104526_Reg30final.pdf) · [2026-05-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104934_Reg30final.pdf) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026105428_Reg30final.pdf)
 
 *All 18 filing(s) read for the seats:* [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026181627_OUTCOMEFINALsigned.pdf) · [2026-08-11 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026182243_OUTCOMEFINALsigned.pdf) · [2026-08-11 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026183026_OUTCOMEFINALsigned.pdf) · +12 more
 
@@ -86,21 +83,30 @@ The company's results while they held the seat (the year before they took it, to
 | Financing profit margin (%) | 19.1 | 16.4 | -2.7 pts |
 | ROE (%) | 9.7 | 6.2 | -3.5 pts |
 
-**Bindu A.L.** — Chief Financial Officer of the Company, date of taking the seat not on file.
-
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
-
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Revenue (₹ cr) | 6,331 | 9,509 | +8.5% a year over 5 years |
-| Financing profit (₹ cr) | 2,443 | 1,561 | -8.6% a year over 5 years |
-| PAT (₹ cr) | 1,725 | 993 | -10.5% a year over 5 years |
-| Financing profit margin (%) | 38.6 | 16.4 | -22.2 pts |
-| ROE (%) | 23.6 | 6.2 | -17.4 pts |
-
 ### 4. Track record — the incoming management
 
 **BC Asia Investments XXV Limited and BC Asia Investments XIV Limited (affiliates of Bain Capital)** (private-equity fund) — the incoming owner. Holding after: 9,29,01,373 equity shares representing 9.89% of current equity capital; 18.00% fully diluted, and "Bain Capital will hold between 18.0% and 41.66% shareholding in the Company on a fully diluted basis".
+
+The incoming owner, read in full from the ownership documents:
+
+- **Who they are:** Investment holding entities described in the filings only as "affiliates of Bain Capital, namely BC Asia Investments XXV Limited and BC Asia Investments XIV Limited". The concert group includes Bain Capital Asia Fund V, L.P. Director bios identify Bain Capital Private Equity, its "Asia investment committee" and its "Portfolio Group in Asia" responsible for "value creation efforts within portfolio companies". No corporate description, domicile, size or standing is given.
+- **Who controls them:** Not stated beyond their being "affiliates of Bain Capital"; Bain Capital Asia Fund V, L.P., BC Asia V CTB Investors, L.P. and BC Asia V Private Investors, L.P. act in concert, but the ultimate parent, general partner or shareholders of the BC Asia entities are not disclosed.
+- **Kind of owner:** private-equity or financial sponsor
+- **What else they own:** Per Mr. Ashish Kotecha's bio, Bain Capital investments across Asia he was involved in: RSB Transmissions; Manappuram; Dhoot Transmission; Novopor; Emcure Pharmaceuticals; Axis Bank (he was also a Board Member); L&T Finance Holdings Limited; Hero Motocorp; Camp Australia; Only About Children (Australia); Hugel (Korea); Gymboree China
+- **Their record:** No track record of the acquirer entities is given; only nominee bios. "Mr. Rishi Mandawat joined Bain Capital in 2008. He is a partner and leads investment and coverage in the financial services, industrial, energy, technology, media, telecom and pharma sectors." Mr. Kotecha, a Bain Capital Private Equity Partner since 2010, "over the last 16 years" was "personally actively involved in many of Bain Capital's investments across Asia" and sat on Axis Bank's board. Outcomes of those deals: not stated.
+- **Why they are buying:** The press release frames it as a "strategic investment to drive the next phase of growth for Manappuram and its subsidiaries" — "Bain Capital's proposed investment of approximately ₹4,385 crore in the Company and acquisition of joint control with the existing promoters, together with the consequent open offer". No further rationale is stated.
+- **What they plan for the company:** Board reconstitution of the Company, AMFL and MHFL to "include Bain Capital's nominee directors, in line with the definitive agreements"; special rights of the Investors and V.P. Nandakumar/Sushama Nandakumar under amended articles became effective; RBI requires an action plan so no more than one NBFC of the same category/HFC in the group has majority shareholding and control. Merger, delisting, name change, dividend or asset plans: not stated.
+- **Board and management changing with it:** Nominated by the Investors on May 5, 2026: Mr. Rishi Mandawat (DIN 07639602) and Mr. Ashish Arvind Kotecha (DIN 02384614) as Additional Non-Executive Non-Independent Directors (5-year terms, subject to shareholder approval at an EGM). Six Non-Executive Independent Directors resigned the same day (Abhijit Sen, Pratima Ram, V P Seemandini, T C Suseel Kumar, E K Bharat Bhushan, Sankaran Nair Rajagopal), each "pursuant to the terms of the securities subscription agreement and shareholders' agreement dated March 20, 2025"; four new Independent Directors were appointed (Rosemary Sebastian, Rajesh Kumar Rathanchand, Vijayaraghavan Balaji, Rakesh Induprasad Bhatt). Dr. Sumitha Nandan re-designated Executive Director and Vice-Chairperson. Mrs. Bindu A.L. moved from Chief Financial Officer to Head, Finance Center of Excellence and AI, ceasing to be KMP; Mr. Buvanesh Tharashankar became Chief Financial Officer from May 5, 2026. No change of MD/CEO is stated.
+- **Stake and price:** Preferential allotment on March 27, 2026 at INR 236.00 per security: 9,29,01,373 equity shares to Investor 1 ("9.89% of the current equity share capital", 9.00% fully diluted) and 9,29,01,373 warrants to Investor 2 (9.00% fully diluted) — together "18.00% of the share capital of the Target Company on a fully diluted basis"; holding before: Nil. Investment approximately ₹4,385 crore. Open offer was for up to 24,42,27,387 equity shares, "representing 26.00% of the expanded voting share capital"; tendering closed April 20, 2026 "where there were 'NIL' tenders". Press release: Bain "will hold between 18.0% and 41.66% shareholding... on a fully diluted basis" and "existing promoters will hold 28.9% on a fully diluted basis". No premium is stated; on the Nov 2025 call V.P. Nandakumar said "the issue price to them was around, it was Rs. 236. Now it is over Rs. 270."
+- **Open offer:** price INR 236.00, size up to 24,42,27,387 equity shares representing 26.00% of the expanded voting share capital, completed
+- **Approvals:** RBI final approval dated February 13, 2026 for "the proposed acquisition of control and shareholding of up to 41.66% of the paid-up equity capital / convertible instruments of the Company", with public notice period waived, subject to conditions: crossing 26% (other than via warrant conversion) after one year needs prior RBI approval, and an action plan on not having more than one NBFC of the same category/HFC in the group with majority shareholding and control. RBI approvals dated March 18, 2026 to Asirvad Micro Finance Limited and Manappuram Home Finance Limited for indirect change of control and management (30-day public notice waived); earlier RBI change-in-management approvals (Aug 27 and Sept 17, 2025). SEBI observation letter dated September 12, 2025 on the open offer. Pending: shareholder approval of the new directors at an EGM.
+- **Concerns the documents disclose:** No litigation, penalty or regulatory action against the acquirers is disclosed; both nominees are "not debarred from holding the office of Director by virtue of order of SEBI or any other such authority". Disclosed deal conditions/frictions: RBI conditions above; subscription shares and warrants held "in separate demat escrow accounts" with voting only after open-offer completion (Reg. 22(2A)); offer price payable "along with an interest at the rate of 10.00% per annum for the period of delay" under Reg. 18(11)/(11A); and a January 9, 2026 news item "Manappuram's Bain deal delayed by Indian regulatory concerns" which the Company said was "denied, factually incorrect and speculative in nature".
+- **What the documents do not say:** Bain Capital's AUM, financials, net worth and domicile; who owns the BC Asia entities; source of the ₹4,385 crore; investment horizon or exit plans; the shareholders' agreement's special rights and governance terms; strategy for the gold-loan, microfinance and housing businesses.
+- **In the documents:** “the Investors have acquired control of the Company and have become 'promoters' of the Company along with the Existing Promoters in accordance with and subject to the terms in the SSA, SHA and the provisions of the Listing Regulations.”
+
+*The seller:* V.P. Nandakumar, Sushama Nandakumar, Sumitha Nandan, Suhas Nandan, Sooraj Nandan (existing promoters) — remain as co-promoters, diluted (founder family), 35.25% → 28.9% on a fully diluted basis.
+*Dates:* agreement 2025-03-20; public announcement 2025-03-20; approval 2026-02-13; approval 2026-03-18; other 2026-03-25; preferential allotment of shares and warrants 2026-03-27; open offer tendering period concludes with NIL tenders 2026-04-20; completion 2026-04-21; board reconstitution 2026-05-05
+*The company it is buying:* Mar 2026: revenue ₹9,509 cr (-5.0%), PAT ₹993 cr (-17.5%), ROE 6.2%. *Documents:* [2026-05-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104526_Reg30final.pdf) · [2026-05-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104934_Reg30final.pdf) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026105428_Reg30final.pdf) · +9 more · [full detail](companies/MANAPPURAM.md)
 
 What the documents say about them: “"affiliates of Bain Capital, namely BC Asia Investments XXV Limited and BC Asia Investments XIV Limited"; persons acting in concert include BC Asia Investments XXIV, XXVI, XXI, Bain Capital Asia Fund V, L.P., BC Asia V CTB Investors, L.P. and BC Asia V Private Investors, L.P. Nominee Rishi Mandawat is a Bain Capital partner leading financial services, industrial, energy, technology, media, telecom and pharma; Ashish Kotecha is a Partner involved in Bain Capital investments including "RSB Transmissions, Manappuram, Dhoot Transmission, Novopor, Emcure Pharmaceuticals, Axis Bank, L&T Finance Holdings Limited and Hero Motocorp in India."”
 
@@ -124,12 +130,6 @@ The filing's own profile: “Mr. Ashish Singh is a seasoned banker with over 25 
 | Head of Retail Liabilities | IDFC FIRST Bank (IDFCFIRSTB) | — | — |
 | senior positions | Fullerton India | — | — |
 | senior positions | ICICI Bank (ICICIBANK) | — | — |
-
-**Buvanesh Tharashankar** — Chief Financial Officer of the Company. from: internal.
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Group Chief Financial Officer | Manappuram Finance Limited (MANAPPURAM) | — | — |
 
 ### 5. On the calls
 
