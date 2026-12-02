@@ -23,6 +23,8 @@ detector did not decide:
   E7 labelled set  a hand-labelled sample of filings (`evals/labelled_filings.csv`):
                    precision and recall of the mechanical flag and of the
                    final list
+  E11 holdings     the final holding of each side and the route of acquisition,
+                   against the register and the open-offer filings
   E10 listing      every reported company still trades (price files); the
                    companies left out; filings that speak of delisting
   E8 quotes        every reported change: names and quote found in the documents
@@ -59,9 +61,9 @@ HEAD_NOT_RX = re.compile(r"re-?\s?appoint|independent\s+director|company\s+secre
                          r"\bjoint\b|\bjt\.|business|division|operations\b|region", re.I)
 
 
-DELIST_RX = re.compile(r"delisting\s+offer|voluntary\s+delisting|delisting\s+of\s+(?:the\s+)?equity\s+shares|"
-                       r"stand\s+delisted|shall\s+be\s+delisted|will\s+be\s+delisted|delisted\s+from\s+the\s+stock\s+exchange|"
-                       r"\(Delisting\s+of\s+Equity\s+Shares\)\s+Regulations", re.I)
+# a delisting spoken of — not the bare name of the Delisting Regulations, which every offer letter and reclassification request cites
+DELIST_RX = re.compile(r"delisting\s+offer|voluntary\s+delisting|delisting\s+of\s+(?:the\s+)?equity\s+shares(?!\s*\)\s*,?\s*reg)|"
+                       r"stand\s+delisted|shall\s+be\s+delisted|will\s+be\s+delisted|delisted\s+from\s+the\s+(?:relevant\s+)?stock\s+exchange", re.I)
 
 
 def seat_of_headline(h: str) -> str:
@@ -289,6 +291,33 @@ def evaluate(record: dict) -> dict:
                   "reported_trading": len(reported) - len(not_trading) - len(unknown), "reported_not_trading": not_trading,
                   "listing_unknown": len(unknown), "left_out": left, "delisting_language": delist,
                   "unreviewed": [x["symbol"] for x in delist if x["in_report"] and x["read_as"] != "stays listed" and not x["reviewed"]]}
+    # ---- E11 final holdings and the route of acquisition, against the register and the filing categories
+    fin = []
+    for s, o in own_kept:
+        f = o.get("final") or {}
+        mv = cos[s]["own"].get("shareholding") or {}
+        reg = mv["latest"][1] if mv.get("latest") else None
+        inc, sty, outg = ((f.get(k) or {}).get("pct") for k in ("incoming", "staying", "outgoing"))
+        # what the promoter group should come to once it is done: the arriving and the staying promoters together
+        parts = [v for v, xs in ((inc, o.get("arriving")), (sty, o.get("staying"))) if xs]
+        total = round(sum(parts), 2) if parts and all(v is not None for v in parts) else None
+        done = o.get("status") != "in progress"
+        gap = round(abs(total - reg), 2) if done and total is not None and reg is not None else None
+        routes = o.get("routes") or []
+        fin.append({"symbol": s, "status": o.get("status", ""), "outgoing": outg if o.get("leaving") else "n/a", "incoming": inc if o.get("arriving") else "n/a",
+                    "staying": sty if o.get("staying") else "n/a", "new_promoter_group": total, "register": reg, "register_date": (mv.get("latest") or [""])[0], "gap": gap,
+                    "in_record": (o.get("checks") or {}).get("final_holdings_in_record"),
+                    "routes": " + ".join(AZ.ROUTE_NAME[r] for r in routes), "says_open_offer": AZ.ROUTES[1] in routes, "open_offer_filing": s in oo,
+                    "reviewed": rev.get(("E11", s), "")})
+    need = [x for x in fin if x["outgoing"] is None or x["incoming"] is None]
+    out["E11"] = {"changes": len(fin), "both_sides_stated": len(fin) - len(need), "not_stated": [x["symbol"] for x in need],
+                  "figure_not_in_record": [x["symbol"] for x in fin if x["in_record"] is False],
+                  "route_stated": sum(1 for x in fin if x["routes"]), "no_route": [x["symbol"] for x in fin if not x["routes"]],
+                  "agree_with_register": sum(1 for x in fin if x["gap"] is not None and x["gap"] <= 2),
+                  "differ_from_register": [x["symbol"] for x in fin if x["gap"] is not None and x["gap"] > 2],
+                  "open_offer_mismatch": [x["symbol"] for x in fin if x["says_open_offer"] != x["open_offer_filing"]], "rows": fin}
+    out["E11"]["unreviewed"] = sorted({s for k in ("not_stated", "figure_not_in_record", "no_route", "differ_from_register", "open_offer_mismatch")
+                                       for s in out["E11"][k] if ("E11", s) not in rev})
     out["hard_failures"] = ([f"E2: {len(no_verdict)} major promoter moves without a verdict"] if no_verdict else []) \
         + ([f"E8: only {out['E8']['verified_pct']}% of reported changes verified"] if out["E8"]["verified_pct"] < 90 else []) \
         + ([f"E8: {len(out['E8']['judge_failures'])} judge failures"] if out["E8"]["judge_failures"] else []) \
@@ -333,6 +362,12 @@ def render(ev: dict) -> str:
                              f"{n['sessions']} sessions to {n['price_files_to']}" if n["price_files_to"] else "no price files on hand — not checked")
                              + f"; {len(n['left_out'])} left out of the report as not listed; {len(n['delisting_language'])} companies with an ownership change "
                              f"have a filing that speaks of delisting ({len(n['unreviewed'])} not yet reviewed) |")
+    if e.get("E11"):
+        n = e["E11"]
+        A.insert(len(A) - 1, f"| E11 Final holdings and the route of acquisition | {n['both_sides_stated']} of {n['changes']} ownership changes state the final holding of every side; "
+                             f"{n['route_stated']} state the route; the new promoter group agrees with NSE's register (within two points) at {n['agree_with_register']}, "
+                             f"differs at {len(n['differ_from_register'])}; a route of 'open offer' and an open-offer filing disagree at {len(n['open_offer_mismatch'])}; "
+                             f"{len(n['unreviewed'])} companies not yet reviewed |")
     A += ["**Hard failures:** " + ("; ".join(e["hard_failures"]) if e["hard_failures"] else "none."), ""]
 
     A += ["## E1 — coverage by category", "", "| Category | Read | No text | Failed | Skipped (size) | Other |", "|---|---:|---:|---:|---:|---:|"]
@@ -401,6 +436,20 @@ def render(ev: dict) -> str:
                   for x in n["delisting_language"]]
         else:
             A += ["No filing of a company with an ownership change speaks of delisting."]
+    if e.get("E11"):
+        A += ["", "## E11 — final holdings and the route of acquisition", "",
+              "Each ownership change states what the outgoing and the new promoter hold at the end and how the stake was acquired. Checked here against "
+              "two things the reading did not decide: NSE's shareholding register (the arriving and staying promoters together should come to the "
+              "promoter-and-group figure of the latest quarter, once the change is completed) and the exchange's filing categories (a route of "
+              "'open offer' should have an open-offer filing, and the reverse). A gap is expected where the latest quarter on file ends before completion.", "",
+              "| Company | Status | Outgoing — final | New promoter — final | Staying — final | New promoter group | NSE register (quarter) | Gap | Figure in the record | Route | Open-offer filing | Reviewed |",
+              "|---|---|---:|---:|---:|---:|---:|---:|---|---|---|---|"]
+        f = lambda v: "not stated" if v is None else ("—" if v == "n/a" else f"{v:g}%")                 # noqa: E731
+        for x in e["E11"]["rows"]:
+            A.append(f"| **{x['symbol']}** | {x['status']} | {f(x['outgoing'])} | {f(x['incoming'])} | {f(x['staying'])} | {'—' if x['new_promoter_group'] is None else f(x['new_promoter_group'])} | "
+                     f"{'—' if x['register'] is None else str(x['register']) + '% (' + x['register_date'] + ')'} | {'—' if x['gap'] is None else x['gap']} | "
+                     f"{ {True: 'yes', False: '**no**', None: '—'}[x['in_record']] } | {x['routes'] or '**not stated**'} | "
+                     f"{'yes' if x['open_offer_filing'] else 'no'}{' ≠ route' if x['says_open_offer'] != x['open_offer_filing'] else ''} | {x['reviewed'] or '—'} |")
     if e["E7"].get("wrong"):
         A += ["", "## E7 — labelled changes missed", "", "| Filing | Company | Kind | Note |", "|---|---|---|---|"]
         A += [f"| {w['ann_id']} | {w['symbol']} | {w['kind']} | {w['note']} |" for w in e["E7"]["wrong"]]
@@ -422,7 +471,8 @@ def main() -> None:
                         "E2_read_as_none": len(ev["E2"]["read_as_none"]), "E3_others": len(ev["E3"]["others"]),
                         "E4_not_reported": len(ev["E4"]["not_reported"]), "E5_not_reported": len(ev["E5"]["not_reported"]),
                         "E6_no_text": ev["E6"]["management_filings_without_text"], "E8_verified_pct": ev["E8"]["verified_pct"],
-                        "E10_left_out": len(ev["E10"]["left_out"]), "E10_unreviewed": len(ev["E10"]["unreviewed"])}))
+                        "E10_left_out": len(ev["E10"]["left_out"]), "E10_unreviewed": len(ev["E10"]["unreviewed"]),
+                        "E11_unreviewed": len(ev["E11"]["unreviewed"])}))
     sys.exit(1 if ev["hard_failures"] else 0)
 
 

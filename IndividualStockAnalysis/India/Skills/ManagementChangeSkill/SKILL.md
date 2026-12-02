@@ -25,10 +25,22 @@ the company, in four sections:
    controlling owner**; a **new co-promoter** beside one who stays (Aster
    DM: the Moopen family stays, Blackstone joins through the merger); a
    **promoter exit** with nobody arriving (EPL's promoter sold to the
-   market). Each row says who is LEAVING, who is STAYING and who is ARRIVING
-   — a promoter who remains a promoter is never shown as leaving — and names
-   each owner by who ultimately stands behind it, with the vehicle in
-   brackets. Where the promoter who left held under 5% the row and the
+   market). Each row gives the OUTGOING promoter and **its final holding**
+   (0% when it sold out; what it kept, and that it is now a public
+   shareholder, when it did not), the NEW promoter and **its final holding**
+   (what it will hold on completion while the change is in progress), **how
+   the stake was acquired** — every route, in order: share purchase from the
+   earlier promoter (buyout), open offer, preferential issue, warrants,
+   merger or scheme, insolvency resolution, block or bulk deal, acquisition
+   of the parent, rights issue, gift or inheritance, market sale,
+   reclassification — and who is STAYING. A promoter who remains a promoter
+   is never shown as outgoing, and each owner is named by who ultimately
+   stands behind it, with its vehicles in brackets. The same two things are
+   repeated in words in the explanation under the table: a **Final
+   shareholding** line (each side, the figure, and the date or condition it
+   stands on) and a **How the stake was acquired** line (from whom, by which
+   routes, how much each gave, at what price; for an exit, how the promoter
+   left). Where the promoter who left held under 5% the row and the
    block under it say so (India Shelter's founder, 1.45%). A promoter
    selling a block while keeping control, shares moving inside a promoter
    family, and **the same owner moving its holding between its own
@@ -179,6 +191,13 @@ both exchanges, so the NSE record is the complete one.
    stays. `same_ultimate_owner` compares the ultimate owners the reading
    named and, failing that, the entities' own names ("BCP …" on both
    sides).
+   The same reading gives each side's **final holding** and **the routes of
+   acquisition** (`final_of`, `routes_of`). A total the reading states is
+   used; without one the holders' own final stakes are added up when every
+   one is given; otherwise the cell says "not stated" — a holding is never
+   estimated. A stated total must be a figure of the record (in the filings'
+   text, or the holders' own stakes, or nil): `checks.final_holdings_in_record`.
+   An open offer the reading itself records is always one of the routes.
 3e. **Still listed?** (`track.trading_statuses`, `analyze.listing_of`,
    `analyze.left_out`). Each company's last trade is read from the daily
    price files, following a changed symbol through its ISIN; the ownership
@@ -259,10 +278,11 @@ language with the company as target, the register / Reg 29 / deals
 summaries, the call roster, financials for companies and lenders, tenure
 records, name matching, the judge cache and retry, the name-and-quote check,
 the window, the document budget, the listed-and-trading rule (price files, a
-renamed symbol, a delisting stated in the documents), an end-to-end run with
+renamed symbol, a delisting stated in the documents), the final holdings and
+the routes of acquisition, an end-to-end run with
 a fake judge.
 
-`scripts/evaluate.py` — ten checks of a real run against things its own
+`scripts/evaluate.py` — eleven checks of a real run against things its own
 detector did not decide:
 
 | | Check | Fails hard when |
@@ -277,6 +297,7 @@ detector did not decide:
 | E8 | Names and quotes of every reported change found in the documents | under 90%, or a judge failure |
 | E9 | Ownership timelines: each read step by step, and its last stated promoter holding agrees with NSE's register | — (listed) |
 | E10 | Listed and trading: every reported company traded in the last sessions; the companies left out; every filing of a company with an ownership change that speaks of delisting, with how it was read | a reported company is not trading |
+| E11 | Final holdings and the route: every side's final holding and the route stated; the arriving and staying promoters together against NSE's register; a route of "open offer" against the open-offer filings | — (listed for review) |
 
 An exception a person has read is recorded in
 `evals/reviewed_exceptions.csv` (`check,symbol,note`) and shown with its note.
