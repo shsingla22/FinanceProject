@@ -122,10 +122,10 @@ def evaluate(record: dict) -> dict:
     bad = []
     for s in sorted(oo):
         v = (cos[s].get("ownership") or {}).get("verdict", "")
-        if v not in ("change_of_control", "control_change_in_progress"):
+        if v not in AZ.REPORT_OWNERSHIP + ("same_owner_different_vehicle",):
             bad.append({"symbol": s, "verdict": v or "no verdict", "what": (cos[s].get("ownership") or {}).get("what_happened", ""),
                         "reviewed": rev.get(("E3", s), "")})
-    out["E3"] = {"companies_with_open_offer_filing": len(oo), "read_as_control_change": len(oo) - len(bad), "others": bad,
+    out["E3"] = {"companies_with_open_offer_filing": len(oo), "read_as_ownership_change": len(oo) - len(bad), "others": bad,
                  "unreviewed": [b["symbol"] for b in bad if not b["reviewed"]]}
 
     # ---- E4 rosters
@@ -270,7 +270,7 @@ def render(ev: dict) -> str:
     A += [f"| E1 Coverage — management / takeover filings read | {e['E1']['by_status'].get('read', 0):,} of {e['E1']['filings']:,} ({e['E1']['read_pct']}%) |",
           f"| E2 Ownership vs NSE shareholding register | {e['E2']['major_moves']} major promoter moves; {e['E2']['with_verdict']} carry a verdict; "
           f"{len(e['E2']['read_as_none'])} read as no change ({len(e['E2']['read_as_none_unreviewed'])} not yet reviewed) |",
-          f"| E3 Open-offer filings | {e['E3']['companies_with_open_offer_filing']} companies; {e['E3']['read_as_control_change']} read as a change of control; "
+          f"| E3 Open-offer filings | {e['E3']['companies_with_open_offer_filing']} companies; {e['E3']['read_as_ownership_change']} read as a change in the promoters (or the same owner changing vehicle); "
           f"{len(e['E3']['unreviewed'])} others not yet reviewed |",
           f"| E4 Call rosters | {e['E4']['seats_whose_roster_changed']} seats whose listed holder changed; {e['E4']['reported_by_skill']} reported; "
           f"{len(e['E4']['not_reported'])} not ({len(e['E4']['unreviewed'])} not yet reviewed) |",

@@ -4,8 +4,8 @@ judge.py — one cached, strict-JSON question to the reading model.
 The mechanical read finds candidates; the judge reads the COMPLETE
 documents of a company and decides. Every answer is cached under a stamp
 of the documents, the model and the prompt version, so a re-run asks only
-what changed. The model is `MGMT_JUDGE_MODEL`, else `ANALYST_MODEL`, else
-claude-opus-5, run through the `claude` CLI; no key is ever stored here.
+what changed. The model is `MGMT_JUDGE_MODEL`, else the default below, run
+through the `claude` CLI; no key is ever stored here.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE.parent / ".judge_cache.json"
-MODEL = os.environ.get("MGMT_JUDGE_MODEL", os.environ.get("ANALYST_MODEL", "claude-opus-5"))
+MODEL = os.environ.get("MGMT_JUDGE_MODEL", "claude-fable-5-2")
 _LOCK = threading.Lock()
 _MEM: dict | None = None
 
@@ -72,7 +72,7 @@ def ask(key: str, stamp: str, prompt: str, allow_ai: bool = True, runner=None, r
     with _LOCK:
         hit = _cache().get(key) or {}
     if hit.get("stamp") == stamp and all(k in hit.get("answer", {}) for k in require):
-        return {"status": "cached", **hit["answer"]}
+        return {**hit["answer"], "status": "cached"}        # the wrapper's status wins over any field of that name in the answer
     if not allow_ai or (runner is None and not available()):
         return {"status": "not assessed", "note": "judge not run — mechanical read only"}
     answer, failure = None, "unparseable"
@@ -105,7 +105,7 @@ def ask(key: str, stamp: str, prompt: str, allow_ai: bool = True, runner=None, r
         tmp = CACHE.with_suffix(".json.tmp")
         tmp.write_text(json.dumps(cache, indent=1, ensure_ascii=False))
         tmp.replace(CACHE)
-    return {"status": "judged", **answer}
+    return {**answer, "status": "judged"}
 
 
 def ok(res: dict | None) -> bool:

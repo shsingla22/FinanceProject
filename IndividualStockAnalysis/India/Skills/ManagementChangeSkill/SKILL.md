@@ -20,10 +20,21 @@ Two kinds of management change, for every company in the NiftyTotalMarket:
 The run reads everything above; the REPORT is kept to what changes who runs
 the company, in four sections:
 
-1. **Companies where the ownership is changing** — a change of control only,
-   completed or in progress. A promoter selling a block while keeping
-   control, and shares moving inside a promoter family, are read and kept in
-   `_ownership_changes.csv` but not listed. Under the list, for each company,
+1. **Companies where the ownership is changing** — a change in WHO the
+   promoters are, completed or in progress, of three kinds: a **new
+   controlling owner**; a **new co-promoter** beside one who stays (Aster
+   DM: the Moopen family stays, Blackstone joins through the merger); a
+   **promoter exit** with nobody arriving (EPL's promoter sold to the
+   market). Each row says who is LEAVING, who is STAYING and who is ARRIVING
+   — a promoter who remains a promoter is never shown as leaving — and names
+   each owner by who ultimately stands behind it, with the vehicle in
+   brackets. Where the promoter who left held under 5% the row and the
+   block under it say so (India Shelter's founder, 1.45%). A promoter
+   selling a block while keeping control, shares moving inside a promoter
+   family, and **the same owner moving its holding between its own
+   vehicles** (Aadhar Housing: one Blackstone fund to another, open offer
+   and all) are read and kept in `_ownership_changes.csv` but not counted;
+   the last are shown in a short table of their own. Under the list, for each company,
    **how the change was structured and its timeline**: the legs of the deal
    (share purchase agreement, preferential issue, warrants, open offer, block
    deal, scheme, insolvency resolution, reclassification) with from, to,
@@ -124,9 +135,10 @@ both exchanges, so the NSE record is the complete one.
      only · none — with the outgoing and incoming owner, stakes, price, mode,
      the open offer, the dates, what changes on the board, and what the
      documents say about the buyer.
-   The model is `MGMT_JUDGE_MODEL`, else `ANALYST_MODEL`, else
-   `claude-opus-5`, through the `claude` CLI. Answers are cached by the
-   documents' content (`.judge_cache.json`).
+   The model is `MGMT_JUDGE_MODEL`, else the default set in
+   `scripts/judge.py`, through the `claude` CLI. Answers are cached by the
+   documents' content, the prompt and the model (`.judge_cache.json`), so
+   changing the model re-reads everything.
 3b. **The incoming owner, read in depth.** For every change of control a
    third question is put over the complete ownership documents (open-offer
    announcements and letters of offer, share purchase agreements, exchange
@@ -141,6 +153,16 @@ both exchanges, so the NSE record is the complete one.
    adds the exchange's dated rows mechanically; `key_steps` picks what the
    report shows. A holding is printed only where the documents or the
    exchange state it — never estimated.
+3d. **The ownership verdict is held to its own lists** (`analyze.settle_own`).
+   The reading sorts every promoter into leaving / staying / arriving and
+   names the ultimate owner of each; the kind of change then follows from
+   the lists, whatever the reading called it: the same sponsor on both
+   sides is "same owner, different vehicle"; somebody arriving while a
+   promoter stays and nobody leaves is a new co-promoter; somebody leaving
+   with nobody arriving is a promoter exit; a holder named in two lists
+   stays. `same_ultimate_owner` compares the ultimate owners the reading
+   named and, failing that, the entities' own names ("BCP …" on both
+   sides).
 4. **Check** — a change is reported only when it is a change, falls in the
    window, and the people named are in the documents. The window is judged
    by the EVENT — the day the new person takes the seat or the old one
@@ -233,6 +255,16 @@ detector did not decide:
 
 An exception a person has read is recorded in
 `evals/reviewed_exceptions.csv` (`check,symbol,note`) and shown with its note.
+
+## How the report is written
+
+Nothing in a table is cut off. Table cells hold short values only — a name,
+a number, a percentage, a price, a date — which the questions ask for in
+that form and `_shares`, `_hold`, `_amount`, `_moved` reduce to it; anything
+longer is a full sentence under the table. Where a line must be shortened
+`_fit` ends it at a sentence, never mid-word. The MD / CEO list gives the
+seat by its plain name (CEO, Managing Director, MD & CEO, Chairman & MD);
+the exact designation is in section 4.
 
 ## Limits, stated
 

@@ -51,7 +51,7 @@ CANDIDATES_CSV = OUT_DIR / "_candidates.csv"
 SCAN_CACHE = M.DATA / "_scan_cache.json.gz"
 
 KMP_PROMPT_VERSION = "seat-v2"
-OWN_PROMPT_VERSION = "own-v2"
+OWN_PROMPT_VERSION = "own-v3"
 DOC_CHARS = 240_000
 DOC_HEAD = 5_000
 FUTURE_DAYS = 200           # an announced change may take effect after the run date
@@ -61,13 +61,15 @@ LEAD_DAYS = 120             # a change that takes effect in the window is often 
 
 
 # What the REPORT lists. Everything else the run reads is still in the CSVs.
-#   ownership: only a change of control, completed or in progress — a promoter selling a block
-#              while keeping control, and shares moving inside the promoter family, are not listed;
+#   ownership: only a change in WHO the promoters are — a new controlling owner, a new co-promoter
+#              beside one who stays, or a promoter leaving — completed or in progress. A promoter
+#              selling a block while keeping control, shares moving inside the promoter family, and
+#              the same owner moving its holding between its own vehicles are not listed;
 #   the seat:  only the chief executive (CEO / MD / MD & CEO / CMD) — not the CFO, not other directors.
-REPORT_OWNERSHIP = ("change_of_control", "control_change_in_progress")
+REPORT_OWNERSHIP = ("change_of_control", "new_co_promoter", "promoter_exit")
 REPORT_SEAT_GROUPS = ("CEO/MD",)
-BUYER_PROMPT_VERSION = "buyer-v1"
-STRUCTURE_PROMPT_VERSION = "structure-v1"
+BUYER_PROMPT_VERSION = "buyer-v2"
+STRUCTURE_PROMPT_VERSION = "structure-v2"
 
 
 def own_in_scope(c: dict) -> dict | None:
@@ -366,37 +368,62 @@ def own_prompt(c: dict, docs: str, calls: str, start: str, end: str) -> str:
     return (
         f"You are reading the record of {c['company']} ({c['symbol']}) for an investor who tracks MANAGEMENT CHANGE "
         f"of the first kind: the PROMOTERS / OWNERS of the company changing. From the exchange facts and the complete "
-        f"documents below and nothing else — never from memory — decide what happened to the ownership of THIS "
-        f"company between {start} and {end}.\n"
-        f"Choose ONE:\n"
-        f"- \"change_of_control\": a new promoter or controlling owner has taken over, or the old one has exited "
-        f"(share purchase agreement completed, open offer, promoter sold out, government disinvestment, insolvency "
-        f"resolution, the parent itself was acquired).\n"
-        f"- \"control_change_in_progress\": agreed or announced, not yet completed (agreement signed, open offer "
-        f"announced or under way, approvals awaited).\n"
-        f"- \"stake_change_no_control_change\": the promoters or a sponsor sold or bought a large block but the same "
-        f"people still control the company — or a financial sponsor classified as promoter sold down without a new "
-        f"controller arriving.\n"
-        f"- \"within_promoter_family\": control passed INSIDE the same promoter family or group — a family "
-        f"settlement or separation, a generation handing over, a holding company restructured — and either 5% or "
-        f"more of the capital moved or a different person or branch now leads. Say who now leads. A small gift, "
-        f"the transmission of a deceased relative's few shares, or a minor member reclassified is \"none\".\n"
-        f"- \"dilution_only\": the promoter percentage moved only because the company issued shares (QIP, "
-        f"preferential issue, merger, ESOPs, IPO) or bought shares back; nobody sold or bought control.\n"
-        f"- \"none\": the documents show no change in ownership (a company buying ANOTHER company is not its own "
-        f"ownership changing; a routine pledge or a reclassification of a minor family member is not either).\n"
-        f"Answer STRICT JSON only. Every field from the documents and facts; \"not stated\" when they do not say.\n"
-        '{"verdict": "change_of_control" | "control_change_in_progress" | "stake_change_no_control_change" | "within_promoter_family" | "dilution_only" | "none", '
-        '"what_happened": "<<=60 words, plain>", '
-        '"outgoing_owner": {"name": "<who is selling / leaving / diluted; or empty>", "kind": "founder family" | "corporate parent" | "private-equity sponsor" | "government" | "other" | "not stated", '
-        '"stake_before": "<% or not stated>", "stake_after": "<% or not stated>", "why": "<their stated reason, verbatim <=40 words; or not stated>"}, '
-        '"incoming_owner": {"name": "<who is buying / arriving; or empty>", "kind": "strategic buyer" | "private-equity fund" | "founder family member" | "government" | "public — no single owner" | "other" | "not stated", '
-        '"stake_after": "<% or not stated>", "price_per_share": "<₹ or not stated>", "deal_value": "<as written or not stated>", '
-        '"who_they_are": "<what the documents say about the buyer: business, size, other holdings, record — verbatim where possible, <=120 words; or not stated>"}, '
-        '"mode": "share purchase agreement" | "open offer" | "block or bulk deal" | "offer for sale" | "preferential issue" | "scheme of arrangement" | "insolvency resolution" | "gift or inheritance" | "share issue (dilution)" | "other" | "not stated", '
-        '"open_offer": {"made": true | false, "price": "<₹ or not stated>", "size": "<% of capital or not stated>", "status": "<announced | tendering | completed | not stated>"}, '
-        '"control_changes": true | false, '
-        '"board_or_management_change_with_it": "<what the documents say about directors / CEO changing with the ownership; or not stated>", '
+        f"documents below and nothing else — never memory — decide what happened to the ownership of THIS "
+        f"company between {start} and {end}.\n\n"
+        f"STEP 1 — LOOK THROUGH THE VEHICLES. Promoters hold through funds, holding companies, trusts and special-purpose "
+        f"entities. For every holder name the ULTIMATE OWNER: the name an investor would recognise as the owner. That is "
+        f"the sponsor behind a fund or special-purpose vehicle (\"BCP Topco VII Pte. Ltd.\" and \"BCP Asia II Holdco VII "
+        f"Pte. Ltd.\" are both Blackstone); the operating company or group itself when the holder is one (Emirates NBD, "
+        f"Tata Steel, JSW Group) — not that company's own shareholders; the family; or the Government for a state "
+        f"holding.\n\n"
+        f"STEP 2 — SORT THE PROMOTERS INTO THREE LISTS, by their position before and after:\n"
+        f"- LEAVING: a promoter before who is NOT a promoter after (sold out, reclassified as public, lost control).\n"
+        f"- STAYING: a promoter before who is STILL a promoter after, whatever happened to the size of the stake. "
+        f"A founder whose stake is diluted by a merger or a share issue but who remains a promoter is STAYING, not "
+        f"leaving.\n"
+        f"- ARRIVING: someone who was not a promoter before and is one after.\n"
+        f"Nobody belongs in two lists. An empty list is a normal answer.\n\n"
+        f"STEP 3 — CHOOSE ONE verdict:\n"
+        f"- \"change_of_control\": a DIFFERENT ultimate owner now controls the company and the old controller is LEAVING "
+        f"or has lost control (share purchase agreement, open offer, insolvency resolution, the parent itself was "
+        f"acquired by another group, a new majority owner where there was none).\n"
+        f"- \"new_co_promoter\": an existing promoter is STAYING and a new one is ARRIVING beside it — by a merger, a share "
+        f"issue or a purchase — so the company now has both (joint control, or the newcomer as a co-promoter).\n"
+        f"- \"promoter_exit\": a promoter is LEAVING and nobody is ARRIVING — sold to the market, or reclassified as public "
+        f"— leaving the company with its other promoters or with none.\n"
+        f"- \"same_owner_different_vehicle\": the same sponsor, group or family moved its holding from one of its own funds "
+        f"or entities to another; the ultimate owner is unchanged — whatever the legal form, and even when the transfer "
+        f"needed an open offer.\n"
+        f"- \"stake_change_no_control_change\": the promoters or a sponsor sold or bought a block but the same people are "
+        f"still the promoters and still control the company.\n"
+        f"- \"within_promoter_family\": control passed INSIDE the same promoter family or group — a family settlement or "
+        f"separation, a generation handing over — and either 5% or more of the capital moved or a different person or "
+        f"branch now leads. A small gift, the transmission of a deceased relative's few shares, or a minor member "
+        f"reclassified is \"none\".\n"
+        f"- \"dilution_only\": the promoter percentage moved only because the company issued shares (QIP, ESOPs, IPO) or "
+        f"bought shares back; nobody arrived as a promoter and nobody left.\n"
+        f"- \"none\": no change in ownership (a company buying ANOTHER company is not its own ownership changing; a "
+        f"routine pledge is not either).\n\n"
+        f"Answer STRICT JSON only. Every field from the documents and facts; \"not stated\" when they do not say. "
+        f"Names are short: the entity's name without addresses, CINs or lists of persons acting in concert.\n"
+        '{"verdict": "change_of_control" | "new_co_promoter" | "promoter_exit" | "same_owner_different_vehicle" | "stake_change_no_control_change" | "within_promoter_family" | "dilution_only" | "none", '
+        '"stage": "completed" | "in progress", '
+        '"what_happened": "<at most 45 words, plain, complete sentences>", '
+        '"leaving": [{"name": "<the entity or person>", "ultimate_owner": "<the recognisable owner behind it, at most 5 words; or the same name>", '
+        '"kind": "founder family" | "corporate parent" | "private-equity sponsor" | "government" | "other", '
+        '"stake_before": "<%>", "stake_after": "<%>", "why": "<their stated reason, at most 30 words; or not stated>"}], '
+        '"staying": [{"name": "<the entity or person>", "ultimate_owner": "<at most 5 words>", '
+        '"kind": "founder family" | "corporate parent" | "private-equity sponsor" | "government" | "other", '
+        '"stake_before": "<%>", "stake_after": "<%>"}], '
+        '"arriving": [{"name": "<the entity or person>", "ultimate_owner": "<the recognisable owner behind it, at most 5 words — e.g. Blackstone, Emirates NBD, Tata Steel>", '
+        '"kind": "strategic buyer" | "private-equity fund" | "founder family member" | "government" | "other", '
+        '"stake_after": "<%>", "price_per_share": "<e.g. ₹280; or not stated>", "deal_value": "<e.g. ₹26,853 crore; or not stated>", '
+        '"who_they_are": "<what the documents say about them, at most 40 words; or not stated>"}], '
+        '"control_before": "<who controlled the company before, at most 10 words — e.g. the Moopen family; no promoter, widely held>", '
+        '"control_after": "<who controls it after, at most 14 words — e.g. Emirates NBD (sole); the Moopen family and Blackstone jointly; no promoter, widely held>", '
+        '"mode": "share purchase agreement" | "open offer" | "block or bulk deal" | "offer for sale" | "preferential issue" | "scheme of arrangement" | "insolvency resolution" | "reclassification of promoters" | "gift or inheritance" | "share issue (dilution)" | "other" | "not stated", '
+        '"open_offer": {"made": true | false, "price": "<e.g. ₹282.38; or not stated>", "size": "<% of capital or not stated>", "status": "<announced | tendering | completed | not stated>"}, '
+        '"board_or_management_change_with_it": "<what the documents say about directors / CEO changing with the ownership, at most 35 words; or not stated>", '
         '"dates": [{"event": "<agreement | public announcement | approval | open offer opens | completion | block deal | other>", "date": "<YYYY-MM-DD>"}], '
         '"announced_on": "<YYYY-MM-DD of the first filing or disclosure that shows it>", '
         '"quote": "<one verbatim sentence from the documents that states it; empty when only the exchange facts show it>"}\n\n'
@@ -406,37 +433,103 @@ def own_prompt(c: dict, docs: str, calls: str, start: str, end: str) -> str:
     )
 
 
+def stake_of(x: dict) -> str:
+    a, b = _hold(x.get("stake_before")), _hold(x.get("stake_after"))
+    return f"{a} → {b}" if a != "—" and b != "—" else (b if b != "—" else (f"was {a}" if a != "—" else ""))
+
+
+def owners_cell(xs: list[dict], none: str = "—", leaving: bool = False) -> str:
+    """Owners for a table cell or a line: the ultimate owner first, the vehicle after it, with the stake. A holder
+    who leaves the promoter group but keeps shares is said to hold them now as a public shareholder."""
+    def one(x: dict) -> str:
+        s = owner_name(x) + (f", {stake_of(x)}" if stake_of(x) else "")
+        if leaving and (_pct_of(x.get("stake_after")) or 0) >= 0.1:
+            s += " (kept, now as a public shareholder)"
+        return s
+    return "; ".join(one(x) for x in xs) or none
+
+
+def small_note(o: dict) -> str:
+    """The sentence that calls out a small exit; '' when it is not one."""
+    if not o.get("small_exit"):
+        return ""
+    stay = owners_cell(o.get("staying") or [], "")
+    return (f"**Small holding.** The promoter who left held only {o['leaving_pct']:g}% of the company"
+            + (f"; the promoter who stays — {stay} — is unchanged" if stay else "")
+            + (f". Control after: {o['control_after']}" if o.get("control_after") else "") + ".")
+
+
+def own_context(o: dict) -> str:
+    """Who is leaving, staying and arriving, in one line, for the questions that follow the ownership reading."""
+    return (f"{o.get('what_happened', '')} Leaving as promoter: {owners_cell(o.get('leaving') or [], 'nobody', leaving=True)}. "
+            f"Staying as promoter: {owners_cell(o.get('staying') or [], 'nobody')}. "
+            f"Arriving as promoter: {owners_cell(o.get('arriving') or [], 'nobody')}. "
+            f"Control before: {o.get('control_before') or 'not stated'}; after: {o.get('control_after') or 'not stated'}.")
+
+
 def buyer_prompt(c: dict, docs: str, calls: str) -> str:
     o = c.get("ownership") or {}
-    inc = (o.get("incoming_owner") or {}).get("name") or "the incoming owner"
+    inc = "; ".join(x["name"] for x in o.get("arriving") or []) or (o.get("incoming_owner") or {}).get("name") or "the incoming owner"
     return (
-        f"The ownership of {c['company']} ({c['symbol']}) is changing hands: {o.get('what_happened', '')}\n"
+        f"The ownership of {c['company']} ({c['symbol']}) is changing: {own_context(o)}\n"
         f"You are writing the profile of the INCOMING OWNER — {inc} — for an investor deciding whether the new owner is "
         f"good for the company. Use only the documents below (open-offer documents, share purchase agreements, exchange "
-        f"disclosures, the calls) — never memory. Write \"not stated\" when they do not say. Quotes verbatim.\n"
+        f"disclosures, the calls) — never memory. Write \"not stated\" when they do not say.\n"
         f"If there is NO single incoming owner (a promoter sold out to the market, or a sale process has no buyer yet), "
         f"say so in `who_they_are` and fill what applies.\n"
+        f"WRITE TO BE READ. Each value is printed as one line of a report: plain, complete sentences in your own words, "
+        f"within the word limit given, with the numbers that matter. Do not string quotations together and do not copy "
+        f"legal boilerplate; one short verbatim sentence goes in `quote` only.\n"
         f"Answer STRICT JSON only:\n"
-        '{"incoming_owner": "<full name, with persons acting in concert>", '
-        '"who_they_are": "<their business and standing, <=70 words>", '
-        '"who_controls_them": "<the ultimate parent, sponsor, family or government behind the acquirer; or not stated>", '
+        '{"incoming_owner": "<the short everyday name, at most 8 words, e.g. Emirates NBD Bank>", '
+        '"ultimate_owner": "<who finally controls them, at most 6 words, e.g. Government of Dubai; or not stated>", '
+        '"who_they_are": "<their business and standing, at most 45 words>", '
+        '"who_controls_them": "<the parent, sponsor, family or government behind the acquirer, with the stake when stated, at most 25 words; or not stated>", '
         '"kind": "strategic buyer in the same industry" | "strategic buyer from another industry" | "private-equity or financial sponsor" | "founder or family" | "government" | "no single owner" | "not stated", '
-        '"size": "<the acquirer\'s own revenue, assets, net worth, AUM or market value with the year, as stated; or not stated>", '
-        '"financials": [{"year": "<FY or year>", "revenue": "<as stated>", "profit": "<as stated>", "net_worth": "<as stated>"}], '
-        '"other_holdings": ["<other companies or businesses the documents say they own or control>"], '
-        '"record": "<what the documents say of their record: years in this business, earlier acquisitions and how they went, listed companies they run; <=80 words; or not stated>", '
-        '"why_they_are_buying": "<the object and rationale of the acquisition, in the documents\' words, <=70 words>", '
-        '"plans_for_the_company": "<their stated intentions: business, merger, delisting, name, dividend, assets; <=70 words; or not stated>", '
-        '"board_and_management": "<directors they are nominating, changes of CEO / MD / CFO with the deal; or not stated>", '
-        '"stake_and_price": "<stake after the deal, price per share, any premium to market, deal value; as stated>", '
-        '"funding": "<how the purchase is paid for: own funds, debt, pledge; or not stated>", '
-        '"approvals": "<regulatory approvals obtained and pending; or not stated>", '
-        '"disclosed_concerns": "<litigation, penalties, regulatory action or encumbrances the documents disclose about the acquirer or the deal; or none stated>", '
-        '"not_in_the_documents": "<what an investor would want to know about this owner that these documents do not give, <=40 words>", '
-        '"quote": "<one verbatim sentence from the documents about the acquirer>"}\n\n'
+        '"size": "<their own revenue, assets, net worth, AUM or market value with the year, at most 30 words; or not stated>", '
+        '"financials": [{"year": "<e.g. FY2025>", "revenue": "<e.g. ₹12,400 crore; or not stated>", "profit": "<e.g. ₹1,150 crore; or not stated>", "net_worth": "<e.g. ₹8,900 crore; or not stated>"}], '
+        '"other_holdings": ["<another company or business they own or control — the name only, at most 8 words; at most 6 items>"], '
+        '"record": "<their record: years in this business, earlier acquisitions and how they went, listed companies they run; at most 45 words; or not stated>", '
+        '"why_they_are_buying": "<the rationale of the acquisition, at most 40 words>", '
+        '"plans_for_the_company": "<their stated intentions — business, merger, delisting, name, dividend, assets; at most 40 words; or not stated>", '
+        '"board_and_management": "<directors they are nominating and any change of CEO / MD / CFO with the deal, at most 40 words; or not stated>", '
+        '"stake_and_price": "<stake after the deal, price per share, premium to market if stated, deal value; at most 40 words>", '
+        '"funding": "<how the purchase is paid for — own funds, debt, pledge; at most 25 words; or not stated>", '
+        '"approvals": "<approvals obtained and pending, at most 35 words; or not stated>", '
+        '"disclosed_concerns": "<litigation, penalties, regulatory action or encumbrances the documents disclose about the acquirer or the deal, at most 35 words; or none stated>", '
+        '"not_in_the_documents": "<what an investor would want to know about this owner that these documents do not give, at most 30 words>", '
+        '"quote": "<one verbatim sentence from the documents about the acquirer, at most 35 words>"}\n\n'
         f"THE DOCUMENTS (newest first):\n{docs or '(no filing text)'}\n\n"
         + (f"PASSAGES FROM THE COMPANY'S EARNINGS CALLS:\n{calls}\n" if calls else "")
     )
+
+
+def judge_buyer(c: dict, allow_ai: bool = True, runner=None) -> dict:
+    """The profile of the incoming owner, from the complete ownership documents."""
+    docs = docs_text(c["own"]["filings"])
+    calls = calls_block(c["own"]["calls"])
+    if not docs and not calls:
+        return {"status": "no documents"}
+    prompt = buyer_prompt(c, docs, calls)
+    return J.ask(f"{c['symbol']}::buyer", J.stamp_of(prompt, BUYER_PROMPT_VERSION), prompt, allow_ai, runner,
+                 require=("incoming_owner", "who_they_are"))
+
+
+def settle_buyer(c: dict, res: dict) -> dict:
+    """The buyer's profile, cleaned; `verified` when its quote is in the documents."""
+    if not J.ok(res):
+        return {"status": res.get("status", "not assessed") if isinstance(res, dict) else "not assessed"}
+    hay = _flat(" ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(h["snippet"] for h in c["own"]["calls"]))
+    out = {"status": res["status"]}
+    for k in ("incoming_owner", "ultimate_owner", "who_they_are", "who_controls_them", "kind", "size", "record", "why_they_are_buying",
+              "plans_for_the_company", "board_and_management", "stake_and_price", "funding", "approvals",
+              "disclosed_concerns", "not_in_the_documents", "quote"):
+        out[k] = _clean(res.get(k))
+    out["financials"] = [{k: _clean(f.get(k)) for k in ("year", "revenue", "profit", "net_worth")}
+                         for f in (res.get("financials") or []) if isinstance(f, dict) and _clean(f.get("year"))][:5]
+    out["other_holdings"] = [_clean(x) for x in (res.get("other_holdings") or []) if isinstance(x, str) and _clean(x)][:12]
+    out["verified"] = quote_in(out["quote"], hay) if out["quote"] else False
+    return out
 
 
 LEGS = ("share purchase agreement", "preferential issue", "warrants", "open offer", "block or bulk deal", "off-market transfer",
@@ -448,30 +541,33 @@ def structure_prompt(c: dict, docs: str, calls: str) -> str:
     o = c.get("ownership") or {}
     mv = (c["own"].get("shareholding") or {}).get("series") or []
     return (
-        f"The ownership of {c['company']} ({c['symbol']}) is changing hands: {o.get('what_happened', '')}\n"
+        f"The ownership of {c['company']} ({c['symbol']}) is changing: {own_context(o)}\n"
         f"Set out HOW THE CHANGE OF OWNERSHIP WAS STRUCTURED and its TIMELINE — what happened when, and what each step did "
         f"to who owns the company — for an investor. Use only the documents below (open-offer documents, agreements, "
         f"exchange disclosures, board and shareholder outcomes, the calls) and the exchange facts given — never memory. "
         f"Write \"not stated\" when they do not say; never estimate a holding.\n"
+        f"WRITE FOR A TABLE. Every value below is printed in a table cell, so it must be SHORT and COMPLETE — never a "
+        f"long quotation, never a sentence that trails off. Names are the short everyday name (\"Emirates NBD\", "
+        f"\"Blackstone (BCP Asia II Holdco VII)\", \"public shareholders\"), not the full legal style with addresses.\n"
         f"Answer STRICT JSON only:\n"
-        '{"structure": "<in 2-4 plain sentences: the legs of the deal, in what order, and what each does to the holdings>", '
+        '{"structure": "<at most 60 words, plain complete sentences: the legs of the deal, in what order, and what each does to the holdings>", '
         '"legs": [{"leg": "' + '" | "'.join(LEGS) + '", '
-        '"from": "<who sells, transfers or issues the shares>", "to": "<who receives them>", '
-        '"shares": "<number of shares, as stated>", "pct_of_capital": "<% of the capital, as stated>", '
-        '"price": "<per share, as stated>", "value": "<total, as stated>", '
-        '"status": "completed" | "pending" | "lapsed or nil", "waits_on": "<the conditions or approvals this leg waits on; or none>"}], '
-        '"timeline": [{"date": "<YYYY-MM-DD>", "event": "<what happened on this date, <=30 words>", '
+        '"from": "<who sells, transfers or issues the shares — at most 6 words>", "to": "<who receives them — at most 6 words>", '
+        '"shares": "<the number only, e.g. 929,134,820; or not stated>", "pct_of_capital": "<the percentage only, e.g. 60.00%; or not stated>", '
+        '"price": "<per share, e.g. ₹280; or not stated>", "value": "<total in crore, e.g. ₹26,853 crore; or not stated>", '
+        '"status": "completed" | "pending" | "lapsed or nil", "waits_on": "<what this leg still waits on, at most 10 words; or none>"}], '
+        '"timeline": [{"date": "<YYYY-MM-DD>", "event": "<what happened on this date, at most 22 words, one complete sentence>", '
         '"leg": "<which leg above, or: board approval | agreement signed | public announcement | regulatory approval | shareholder approval | classification as promoter | completion | other>", '
-        '"moved": "<shares and % of the capital that changed hands or were issued ON THIS DATE; or none>", '
-        '"price": "<per share; or empty>", '
-        '"incoming_owner_holds": "<% of the capital the incoming owner holds AFTER this event, as stated; or not stated>", '
-        '"outgoing_owner_holds": "<% the outgoing owner holds AFTER this event, as stated; or not stated>", '
-        '"promoter_group_holds": "<% the promoter and promoter group hold in total AFTER this event, as stated; or not stated>", '
-        '"who_controls": "<who controls the company after this event, when the documents say; or empty>", '
-        '"source": "<the filing that gives it: its date and kind>"}], '
-        '"before": "<who held what BEFORE it began: each promoter and the public, with %>", '
-        '"after": "<who holds what now, or will on completion>", '
-        '"still_to_come": "<steps not yet done, with their expected dates and conditions; or none>"}\n'
+        '"moved": "<shares and % of the capital that changed hands or were issued ON THIS DATE, e.g. 929,134,820 shares (60.00%); or none>", '
+        '"price": "<per share, e.g. ₹280; or empty>", '
+        '"incoming_owner_holds": "<the percentage only: what the incoming owner holds AFTER this event, as stated; or not stated>", '
+        '"earlier_promoter_holds": "<the percentage only: what the promoter(s) who were there BEFORE the change — leaving or staying — hold AFTER this event, as stated; or not stated>", '
+        '"promoter_group_holds": "<the percentage only: the promoter and promoter group in total AFTER this event, as stated; or not stated>", '
+        '"who_controls": "<the short name of who controls the company after this event, when the documents say; or empty>", '
+        '"source": "<the filing that gives it, at most 6 words, e.g. Letter of Offer, 22 May 2026>"}], '
+        '"before": "<at most 35 words: who held what BEFORE it began — each promoter and the public, with %>", '
+        '"after": "<at most 35 words: who holds what now, or will on completion>", '
+        '"still_to_come": "<at most 40 words: the steps not yet done, with expected dates; or none>"}\n'
         "The timeline is oldest first and has EVERY dated step in the documents: board approvals, the agreement, the public "
         "announcement, each regulatory and shareholder approval, each allotment, each tranche or block, the open offer's "
         "opening, closing and result, the classification of the new owner as promoter, the reclassification of the old one, "
@@ -508,6 +604,7 @@ def settle_structure(res: dict) -> dict:
             continue
         row = {k: _clean(ev.get(k)) for k in ("event", "leg", "moved", "price", "incoming_owner_holds", "outgoing_owner_holds",
                                                "promoter_group_holds", "who_controls", "source")}
+        row["outgoing_owner_holds"] = row["outgoing_owner_holds"] or _clean(ev.get("earlier_promoter_holds"))
         row["date"] = _date(ev["date"]).isoformat()
         if row["moved"].lower() in ("none", "nil"):
             row["moved"] = ""
@@ -524,6 +621,10 @@ def exchange_events(c: dict, today: dt.date, days: int, shares: dict[str, float]
     sym = c["symbol"]
     start = (today - dt.timedelta(days=days + LEAD_DAYS)).isoformat()
     out = []
+    o = c.get("ownership") or {}
+    parties = set()
+    for x in (o.get("leaving") or []) + (o.get("staying") or []) + (o.get("arriving") or []):
+        parties |= _sponsor_words(x.get("name", ""), x.get("ultimate_owner", ""))
     ser = (c["own"].get("shareholding") or {}).get("series") or []
     for k, (d, v) in enumerate(ser):
         prev = ser[k - 1][1] if k else None
@@ -538,6 +639,8 @@ def exchange_events(c: dict, today: dt.date, days: int, shares: dict[str, float]
         if max(sold, got) < 0.5:
             continue
         prom = (r.get("promoter") or "").upper().startswith("Y")
+        if not prom and not (_sponsor_words(r.get("acquirer", "")) & parties):
+            continue                                  # a mutual fund or a lenders' trustee crossing a threshold is not this change
         out.append({"date": r["date"], "kind": "Reg 29 disclosure",
                     "event": f"{r['acquirer']} ({'promoter' if prom else 'not a promoter'}) "
                              f"{'acquired' if got >= sold else 'sold'} via {(r.get('mode') or 'mode not stated').lower()}"
@@ -556,34 +659,6 @@ def exchange_events(c: dict, today: dt.date, days: int, shares: dict[str, float]
                         "event": f"{(r.get('client') or '').title()} {'sold' if (r.get('side') or '').upper().startswith('S') else 'bought'}",
                         "moved": f"{int(q):,} shares, {pct}% of the capital", "price": r.get("price", "")})
     return sorted(out, key=lambda r: (r["date"], r["kind"]))
-
-
-def judge_buyer(c: dict, allow_ai: bool = True, runner=None) -> dict:
-    """The profile of the incoming owner, from the complete ownership documents."""
-    docs = docs_text(c["own"]["filings"])
-    calls = calls_block(c["own"]["calls"])
-    if not docs and not calls:
-        return {"status": "no documents"}
-    prompt = buyer_prompt(c, docs, calls)
-    return J.ask(f"{c['symbol']}::buyer", J.stamp_of(prompt, BUYER_PROMPT_VERSION), prompt, allow_ai, runner,
-                 require=("incoming_owner", "who_they_are"))
-
-
-def settle_buyer(c: dict, res: dict) -> dict:
-    """The buyer's profile, cleaned; `verified` when its quote is in the documents."""
-    if not J.ok(res):
-        return {"status": res.get("status", "not assessed") if isinstance(res, dict) else "not assessed"}
-    hay = _flat(" ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(h["snippet"] for h in c["own"]["calls"]))
-    out = {"status": res["status"]}
-    for k in ("incoming_owner", "who_they_are", "who_controls_them", "kind", "size", "record", "why_they_are_buying",
-              "plans_for_the_company", "board_and_management", "stake_and_price", "funding", "approvals",
-              "disclosed_concerns", "not_in_the_documents", "quote"):
-        out[k] = _clean(res.get(k))
-    out["financials"] = [{k: _clean(f.get(k)) for k in ("year", "revenue", "profit", "net_worth")}
-                         for f in (res.get("financials") or []) if isinstance(f, dict) and _clean(f.get("year"))][:5]
-    out["other_holdings"] = [_clean(x) for x in (res.get("other_holdings") or []) if isinstance(x, str) and _clean(x)][:12]
-    out["verified"] = quote_in(out["quote"], hay) if out["quote"] else False
-    return out
 
 
 def judge_seat(c: dict, start: str, end: str, allow_ai: bool = True, runner=None) -> dict:
@@ -760,34 +835,119 @@ def _clean(x) -> str:
     return "" if s.lower() in ("not stated", "none", "n/a", "na", "null", "-", "—", "empty") else s
 
 
+SMALL_HOLDING_PCT = 5.0      # a promoter who leaves holding less than this is called out: the change is small
 STAKE_MIN = 2.0             # a stake change under the same controller is listed from two points of the capital
 
-OWN_KEEP = ("change_of_control", "control_change_in_progress", "stake_change_no_control_change", "within_promoter_family")
-OWN_LABEL = {"change_of_control": "Change of control — completed", "control_change_in_progress": "Change of control — in progress",
+OWN_KEEP = ("change_of_control", "new_co_promoter", "promoter_exit", "stake_change_no_control_change", "within_promoter_family",
+            "same_owner_different_vehicle")
+SPONSOR_GENERIC = {"limited", "ltd", "private", "pvt", "pte", "holdings", "holding", "holdco", "topco", "bidco", "midco", "investments",
+                   "investment", "capital", "fund", "funds", "partners", "partner", "asia", "india", "indian", "global", "international",
+                   "group", "company", "corporation", "trust", "family", "ventures", "management", "advisors", "llp", "llc", "inc",
+                   "mauritius", "singapore", "cayman", "netherlands", "and", "the", "of", "through", "its", "with", "promoter", "promoters",
+                   "public", "shareholders", "government", "president", "ministry", "not", "stated", "single", "owner", "entities", "other"}
+
+
+def _sponsor_words(*names: str) -> set[str]:
+    """The distinctive words of an owner's name(s): 'BCP Topco VII Pte. Ltd.' → {'bcp'}; 'Blackstone' → {'blackstone'}."""
+    out = set()
+    for n in names:
+        for w in re.findall(r"[a-z][a-z&]{2,}", (n or "").lower()):
+            if w not in SPONSOR_GENERIC and not re.fullmatch(r"[ivx]+", w):
+                out.add(w)
+    return out
+
+
+def same_ultimate_owner(o: dict, i: dict) -> str:
+    """The name the outgoing and the incoming holder share, when they are
+    the same sponsor in two vehicles — by the ultimate owner the judge
+    named, or by the entities' own names ('BCP …' on both sides). ''
+    when they are different owners."""
+    ou, iu = _sponsor_words(o.get("ultimate_owner", "")), _sponsor_words(i.get("ultimate_owner", ""))
+    if ou and iu and ou & iu:
+        return sorted(ou & iu, key=len, reverse=True)[0]
+    on = (re.findall(r"[a-z][a-z&]{2,}", (o.get("name") or "").lower()) or [""])[0]
+    inn = (re.findall(r"[a-z][a-z&]{2,}", (i.get("name") or "").lower()) or [""])[0]
+    if on and on == inn and on not in SPONSOR_GENERIC:
+        return on
+    return ""
+
+
+OWN_LABEL = {"change_of_control": "New controlling owner", "new_co_promoter": "New co-promoter beside the existing one",
+             "promoter_exit": "A promoter leaves; no new one arrives", "same_owner_different_vehicle": "Same owner, different vehicle",
              "stake_change_no_control_change": "Large stake change, same controller", "within_promoter_family": "Within the promoter family / group",
              "dilution_only": "Dilution only (shares issued)", "none": "No ownership change"}
+OWN_KIND = {"change_of_control": "New controlling owner", "new_co_promoter": "New co-promoter", "promoter_exit": "Promoter exit"}
+
+
+def _owners(x) -> list[dict]:
+    """A list of owners from the judge, cleaned; entries without a name are dropped."""
+    out = []
+    for d in x if isinstance(x, list) else ([x] if isinstance(x, dict) else []):
+        if isinstance(d, dict) and _clean(d.get("name")):
+            out.append({k: _clean(v) for k, v in d.items()})
+    return out
+
+
+def _same_holder(a: dict, b: dict) -> bool:
+    """Two entries are the same holder: the same name, or the same distinctive words in name and ultimate owner."""
+    wa, wb = _sponsor_words(a.get("name", ""), a.get("ultimate_owner", "")), _sponsor_words(b.get("name", ""), b.get("ultimate_owner", ""))
+    return bool(_flat(a.get("name")) == _flat(b.get("name")) or (wa and wb and (wa <= wb or wb <= wa)))
 
 
 def settle_own(c: dict, res: dict) -> dict:
+    """The judge's reading of the ownership, held to its own lists: who is
+    LEAVING, who is STAYING, who is ARRIVING decides the kind of change —
+    a promoter cannot be 'outgoing' while still a promoter (Aster DM: the
+    Moopen family stays and Blackstone joins beside it), and an owner that
+    is the same sponsor on both sides has not changed (Aadhar: Blackstone
+    fund to Blackstone fund)."""
     if not J.ok(res):
         return {}
     v = str(res.get("verdict") or "none")
+    status = "in progress" if "progress" in str(res.get("stage") or "").lower() or v == "control_change_in_progress" else "completed"
+    if v == "control_change_in_progress":                 # an older answer's name for a change of control not yet completed
+        v = "change_of_control"
     hay = _flat(" ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(h["snippet"] for h in c["own"]["calls"])
                 + " " + " ".join(n for _, n in c["own"].get("notes") or [])
                 + " " + " ".join(f"{r.get('acquirer', '')}" for r in c["own"].get("sast_rows") or [])
                 + " " + " ".join(cl["client"] for cl in (c["own"].get("deals") or {}).get("clients", [])))
-    o = res.get("outgoing_owner") if isinstance(res.get("outgoing_owner"), dict) else {}
-    i = res.get("incoming_owner") if isinstance(res.get("incoming_owner"), dict) else {}
-    out = {"verdict": v, "label": OWN_LABEL.get(v, v), "keep": v in OWN_KEEP,
-           "what_happened": _clean(res.get("what_happened")), "outgoing_owner": {k: _clean(x) for k, x in o.items()},
-           "incoming_owner": {k: _clean(x) for k, x in i.items()}, "mode": _clean(res.get("mode")),
+    leaving, staying, arriving = _owners(res.get("leaving")), _owners(res.get("staying")), _owners(res.get("arriving"))
+    if not (leaving or staying or arriving):              # an older answer: one outgoing and one incoming owner
+        leaving, arriving = _owners(res.get("outgoing_owner")), _owners(res.get("incoming_owner"))
+    # nobody is in two lists: a promoter named as leaving who is also staying, stays
+    leaving = [x for x in leaving if not any(_same_holder(x, y) for y in staying)]
+    arriving = [x for x in arriving if not any(_same_holder(x, y) for y in staying)]
+    why = ""
+    if v in REPORT_OWNERSHIP:
+        shared = next((same_ultimate_owner(a, b) for a in leaving for b in arriving if same_ultimate_owner(a, b)), "")
+        if shared and all(any(same_ultimate_owner(a, b) for a in leaving) for b in arriving):
+            v, why = "same_owner_different_vehicle", f"both sides are the same owner ('{shared}'): the vehicle changed, not the owner"
+        elif arriving and staying and not leaving and v != "new_co_promoter":
+            v, why = "new_co_promoter", "nobody is leaving: an existing promoter stays and a new one joins beside it"
+        elif arriving and leaving and not staying and v == "new_co_promoter":
+            v, why = "change_of_control", "no promoter stays: the old one leaves and a new one arrives"
+        elif leaving and not arriving and v != "promoter_exit":
+            v, why = "promoter_exit", "a promoter leaves and nobody arrives"
+        elif arriving and not leaving and not staying and v == "promoter_exit":
+            v, why = "change_of_control", "a new owner arrives where there was no promoter"
+    out = {"verdict": v, "status": status if v in REPORT_OWNERSHIP else "completed", "label": OWN_LABEL.get(v, v), "kind": OWN_KIND.get(v, ""),
+           "keep": v in OWN_KEEP, "looked_through": why,
+           "what_happened": _clean(res.get("what_happened")),
+           "leaving": leaving, "staying": staying, "arriving": arriving,
+           "outgoing_owner": leaving[0] if leaving else {}, "incoming_owner": arriving[0] if arriving else {},
+           "control_before": _clean(res.get("control_before")), "control_after": _clean(res.get("control_after")),
+           "mode": _clean(res.get("mode")),
            "open_offer": res.get("open_offer") if isinstance(res.get("open_offer"), dict) else {},
-           "control_changes": bool(res.get("control_changes")),
+           "control_changes": v == "change_of_control",
            "board_or_management_change_with_it": _clean(res.get("board_or_management_change_with_it")),
            "dates": [d for d in (res.get("dates") or []) if isinstance(d, dict) and _date(d.get("date"))],
            "announced_on": _clean(res.get("announced_on")), "quote": _clean(res.get("quote"))}
+    # a promoter who leaves holding very little: said in so many words, in the table and under it
+    left = round(sum(_pct_of(x.get("stake_before")) or 0 for x in leaving), 2)
+    out["leaving_pct"] = left if leaving and left > 0 else None
+    out["small_exit"] = bool(leaving and 0 < left < SMALL_HOLDING_PCT)
     q_ok = quote_in(out["quote"], hay) if out["quote"] else None
-    names = [n for n in (out["outgoing_owner"].get("name"), out["incoming_owner"].get("name")) if n]
+    names = [x["name"] for x in leaving + arriving]
     # an owner's name is a company or a person: its first distinctive word must be in the record
     def owner_in(n: str) -> bool:
         ws = [w for w in _flat(n).split() if len(w) > 3 and w not in ("limited", "private", "group", "family", "promoter", "promoters", "public", "holdings")]
@@ -1005,9 +1165,12 @@ def enrich(c: dict, today: dt.date, members: dict[str, str], actions: dict, ai: 
         own["outgoing_record"] = owner_record(own.get("outgoing_owner") or {}, members)
     scoped = own_in_scope(c)
     if scoped:                                          # the incoming owner, read in depth
-        scoped["buyer"] = settle_buyer(c, judge_buyer(c, ai, runner))
-        name = scoped["buyer"].get("incoming_owner") or (scoped.get("incoming_owner") or {}).get("name", "")
-        scoped["buyer_elsewhere"] = other_disclosures(name, sym) if name else []
+        if scoped.get("arriving"):
+            scoped["buyer"] = settle_buyer(c, judge_buyer(c, ai, runner))
+            name = (scoped.get("incoming_owner") or {}).get("name") or scoped["buyer"].get("incoming_owner", "")
+            scoped["buyer_elsewhere"] = other_disclosures(name, sym) if name else []
+        else:
+            scoped["buyer"], scoped["buyer_elsewhere"] = {"status": "no incoming owner"}, []
         scoped["structure"] = settle_structure(judge_structure(c, ai, runner))            # how it was put together, step by step
         scoped["exchange_events"] = exchange_events(c, today, days, shares)
 
@@ -1361,7 +1524,7 @@ def _pct_of(s: str) -> float | None:
 # procedure, not substance: notices, publications, deadlines, applications, restated quarter-ends
 STEP_NOISE_RX = re.compile(
     r"newspaper|published|publication|corrigendum|draft letter of offer|last date|identified date|advertisement|relevant date|"
-    r"dispatch|daily|quarter-end shareholding|results? (?:were )?filed|schedule of activities|notice (?:was )?(?:filed|issued|dated)|"
+    r"dispatch|daily|quarter-end|register show|shareholding register|results? (?:were )?filed|schedule of activities|notice (?:was )?(?:filed|issued|dated)|"
     r"egm notice|postal ballot notice|applied to|application (?:was )?(?:made|filed)|cut-off date|record date for", re.I)
 STEP_KEY_RX = re.compile(
     r"agreement|signed|executed|public announcement|approv|sanction|allot|transferr|acquir|sold\b|\bsale\b|purchas|"
@@ -1411,26 +1574,94 @@ def key_steps(timeline: list[dict], limit: int = MAX_STEPS) -> list[dict]:
     return [r for _, r in out]
 
 
+def _fit(text, n: int) -> str:
+    """Text that fits about `n` characters WITHOUT being cut mid-sentence:
+    whole when it fits; otherwise the complete sentences that fit; and only
+    when the first sentence alone is too long, that sentence cut at a word
+    with an ellipsis. Nothing in the report is chopped in the middle of a
+    word or a number."""
+    s = re.sub(r"\s+", " ", str(text or "")).replace("|", "/").strip()
+    if len(s) <= n:
+        return s
+    ends = [m.end() for m in re.finditer(r"[.;!?](?=\s|$)", s[:n + 1])]
+    ends = [e for e in ends if e >= n * 0.45]
+    if ends:
+        return s[:ends[-1]].rstrip(" ;")
+    cut = s.rfind(" ", 0, n)
+    return (s[:cut] if cut > n * 0.5 else s[:n]).rstrip(" ,;:(") + "…"
+
+
+def _amount(s: str) -> str:
+    """A price or value as the documents' bare figure: 'INR 280 per equity share (Subscription Price)' → '₹280'."""
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    m = re.search(r"(?:₹|`|\bINR\b|\bRs\.?)\s*([\d,]+(?:\.\d+)?)(\s*(?:crore|cr\b|lakh|million|billion|mn|bn))?", s, re.I)
+    if m:
+        return f"₹{m.group(1)}" + (m.group(2).lower().replace("cr", "crore").replace("crorecrore", "crore") if m.group(2) and "crore" not in m.group(2).lower()
+                                    else (m.group(2) or ""))
+    return _fit(s, 40) if s else "—"
+
+
+def _shares(s: str) -> str:
+    """A share count as the bare number: '929,134,820 Equity Shares allotted (against…)' → '929,134,820'."""
+    m = re.search(r"\d{1,3}(?:,\d{2,3})+|\d{5,}", str(s or ""))
+    return m.group(0) if m else (_fit(s, 30) if _clean(s) else "—")
+
+
+def _moved(s: str) -> str:
+    """What changed hands on a date, short: '929,134,820 shares (60.00%)'."""
+    s = _clean(s)
+    if not s or re.match(r"none\b|nil\b", s, re.I):
+        return "—"
+    n, pc = re.search(r"\d{1,3}(?:,\d{2,3})+|\d{5,}", s), _pct_of(s)
+    if n and pc is not None:
+        return f"{n.group(0)} shares ({pc:g}%)"
+    if n:
+        return f"{n.group(0)} shares"
+    return f"{pc:g}% of the capital" if pc is not None else _fit(s, 60)
+
+
+def owner_name(o: dict, fallback: str = "—") -> str:
+    """An owner for a table cell: the ultimate owner first, the vehicle after
+    it — 'Blackstone (BCP Topco VII Pte. Ltd.)' — or whichever is known."""
+    u, n = _clean(o.get("ultimate_owner")), _fit(re.split(r"\s*[;(]|, with |\balong with\b| together with ", _clean(o.get("name")))[0], 70)
+    if u and n and _flat(u) not in _flat(n) and _flat(n) not in _flat(u):
+        return f"{u} ({n})"
+    return u or n or fallback
+
+
 def structure_block(c: dict, full: bool = False) -> list[str]:
-    """How one change of ownership was put together: the legs, then ONE
-    timeline — the documents' dated steps and, in italics, the exchange's
-    own record of the same change (register, Reg 29, deals) — with what
-    each step did to the holdings."""
+    """How one change of ownership was put together: what happened, the
+    legs, then ONE timeline — the documents' dated steps and, in italics,
+    the exchange's own record of the same change (register, Reg 29, deals)
+    — with what each step did to the holdings. Table cells hold short
+    values; anything longer is a sentence under the table."""
     o = c["ownership"]
     st = o.get("structure") or {}
-    cap = (lambda s, n: s) if full else _short
     A = [f"#### {c['symbol']} — {c['company']}", ""]
+    if o.get("what_happened"):
+        A += [f"**What is happening:** {o['what_happened']}", ""]
+    A += [f"- **Leaving as promoter:** {owners_cell(o.get('leaving') or [], 'nobody', leaving=True)}",
+          f"- **Staying as promoter:** {owners_cell(o.get('staying') or [], 'nobody')}",
+          f"- **Arriving as promoter:** {owners_cell(o.get('arriving') or [], 'nobody')}",
+          f"- **Control:** {o.get('control_before') or 'not stated'} → {o.get('control_after') or 'not stated'}", ""]
+    if small_note(o):
+        A += [f"> {small_note(o)}", ""]
     if st.get("structure"):
-        A += [f"**How it was structured:** {cap(st['structure'], 700)}", ""]
+        A += [f"**How it was structured:** {st['structure']}", ""]
     else:
-        A += [f"**How it was structured:** {o.get('what_happened', '')} *(the step-by-step reading was not run; the dates below are from the ownership reading and the exchange.)*", ""]
+        A += ["*The step-by-step reading of the structure was not run for this company; the dates below are from the ownership reading and the exchange.*", ""]
     if st.get("legs"):
-        A += ["| Leg | From | To | Shares | % of capital | Price | Value | Status |", "|---|---|---|---|---|---|---|---|"]
-        for g in st["legs"]:
-            status = g["status"] + (f" — waits on {cap(g['waits_on'], 90)}" if g.get("waits_on") and g["waits_on"].lower() != "none" and "pending" in g["status"] else "")
-            A.append(f"| {g['leg']} | {cap(g['from'] or '—', 60)} | {cap(g['to'] or '—', 60)} | {cap(g['shares'] or '—', 40)} | {cap(g['pct_of_capital'] or '—', 34)} | "
-                     f"{cap(g['price'] or '—', 40)} | {cap(g['value'] or '—', 44)} | {cap(status or '—', 120)} |")
+        A += ["| Leg | From | To | Shares | % of capital | Price | Value | Status |", "|---|---|---|---:|---:|---:|---:|---|"]
+        waits = []
+        for k, g in enumerate(st["legs"], 1):
+            pending = "pending" in (g.get("status") or "")
+            if pending and g.get("waits_on") and g["waits_on"].lower() != "none":
+                waits.append(f"{g['leg']} ({_fit(g['to'] or '', 60)}): waits on {_fit(g['waits_on'], 160)}")
+            A.append(f"| {g['leg']} | {_fit(g['from'] or '—', 70)} | {_fit(g['to'] or '—', 70)} | {_shares(g['shares'])} | {_hold(g['pct_of_capital'])} | "
+                     f"{_amount(g['price'])} | {_amount(g['value']) if _clean(g['value']) else '—'} | {g.get('status') or '—'} |")
         A += [""]
+        if waits:
+            A += ["*Still pending:* " + "; ".join(waits) + ".", ""]
     steps = st.get("timeline") or []
     rows = [{**r, "src": "doc"} for r in (steps if full else key_steps(steps))]
     if not rows:                                         # no step-by-step reading: the dates the ownership reading gave
@@ -1438,78 +1669,114 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
     rows += [{**r, "src": "exchange"} for r in o.get("exchange_events") or []]
     rows.sort(key=lambda r: (r["date"], r["src"] != "doc"))
     if rows:
-        A += ["| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |",
-              "|---|---|---|---|---|---|---|---|"]
+        A += ["| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |",
+              "|---|---|---|---:|---:|---:|---:|---|"]
         ctrl = ""
         for r in rows:
             if r["src"] == "doc":
                 who = r.get("who_controls") or ""
-                ev = cap(r["event"], 190) + (f" **→ control: {cap(who, 80)}**" if who and (full or _who(who) != ctrl) else "")
+                ev = _fit(r["event"], 240) + (f" **Control: {_fit(who, 70)}.**" if who and (full or _who(who) != ctrl) else "")
                 ctrl = _who(who) or ctrl
-                hold = (lambda k: r.get(k) or "—") if full else (lambda k: _hold(r.get(k)))
-                A.append(f"| {r['date']} | {ev} | {cap(r.get('moved') or '—', 64)} | {cap(r.get('price') or '—', 30)} | "
-                         f"{hold('incoming_owner_holds')} | {hold('outgoing_owner_holds')} | {hold('promoter_group_holds')} | "
-                         f"{cap(r.get('source') or 'filings', 44)} |")
+                A.append(f"| {r['date']} | {ev} | {_moved(r.get('moved'))} | {_amount(r.get('price')) if _clean(r.get('price')) else '—'} | "
+                         f"{_hold(r.get('incoming_owner_holds'))} | {_hold(r.get('outgoing_owner_holds'))} | {_hold(r.get('promoter_group_holds'))} | "
+                         f"{_fit(r.get('source') or 'filings', 70)} |")
             else:
-                A.append(f"| {r['date']} | *{cap(r['event'], 170)}* | {r.get('moved') or '—'} | {_rupee(r['price']) if r.get('price') else '—'} | "
-                         f"{'—' if 'holder_after' not in r else '*discloser holds ' + r['holder_after'] + '*'} | — | "
+                A.append(f"| {r['date']} | *{_fit(r['event'], 200)}*" + (f" *— holds {r['holder_after']} after*" if r.get("holder_after") else "")
+                         + f" | {_moved(r.get('moved'))} | {_amount(r['price']) if r.get('price') else '—'} | — | — | "
                          f"{('**' + r['promoter_group_holds'] + '**') if r.get('promoter_group_holds') else '—'} | *{r['kind']}* |")
-        if not full and len(steps) > len([r for r in rows if r["src"] == "doc"]):
-            A += ["", f"*{len(steps) - len([r for r in rows if r['src'] == 'doc'])} other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; "
+        n_doc = len([r for r in rows if r["src"] == "doc"])
+        if not full and len(steps) > n_doc:
+            A += ["", f"*{len(steps) - n_doc} other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; "
                       f"the complete timeline is in [{c['symbol']}]({_link(c['symbol'])}).*"]
         A += [""]
     if st.get("before") or st.get("after"):
-        A += [f"**Before:** {cap(st.get('before') or 'not stated', 330)}", "", f"**After:** {cap(st.get('after') or 'not stated', 330)}", ""]
+        A += [f"**Before:** {st.get('before') or 'not stated'}", "", f"**After:** {st.get('after') or 'not stated'}", ""]
     if st.get("still_to_come") and st["still_to_come"].lower() != "none":
-        A += [f"**Still to come:** {cap(st['still_to_come'], 330)}", ""]
+        A += [f"**Still to come:** {st['still_to_come']}", ""]
     return A
 
 
 def ownership_list(own: list[dict]) -> list[str]:
-    A = ["| Company | What is happening | Outgoing owner | Incoming owner | Promoter holding (NSE register) | How | Status | First shown | Source |",
+    """Section 1's table: one short row per company — the kind of change,
+    who is leaving, who is staying, who is arriving (each by its ultimate
+    owner, the vehicle in brackets, with the stake), the promoter holding,
+    how, and where it stands."""
+    A = ["| Company | Kind of change | Leaving | Staying | Arriving | Promoter holding (NSE register) | How | Status | First shown |",
          "|---|---|---|---|---|---|---|---|---|"]
     for c in own:
         o = c["ownership"]
         mv = c["own"].get("shareholding") or {}
         hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
-        status = "in progress" if o["verdict"] == "control_change_in_progress" else "completed"
-        A.append(f"| **{c['symbol']}** — {_short(c['company'], 36)} | {_short(o['what_happened'], 230)} | "
-                 f"{_short(o['outgoing_owner'].get('name') or '—', 50)} | {_short(o['incoming_owner'].get('name') or '— no single owner', 50)} | {hold} | "
-                 f"{_cell(o.get('mode'))} | {status} | {_cell(o.get('announced_on'))} | {source_links(c['own']['filings'], 1) or 'exchange registers'} |")
+        kind = (o.get("kind") or o["label"]) + (f" — **small holding: the leaving promoter held {o['leaving_pct']:g}%**" if o.get("small_exit") else "")
+        A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {owners_cell(o.get('leaving') or [], 'nobody', leaving=True)} | "
+                 f"{owners_cell(o.get('staying') or [], 'nobody')} | {owners_cell(o.get('arriving') or [], 'nobody')} | "
+                 f"{hold} | {_cell(o.get('mode'))} | {o.get('status') or 'completed'} | {_cell(o.get('announced_on'))} |")
     return A
 
 
-OWNER_CAPS = {"Who they are": 420, "Who controls them": 240, "Size": 280, "What else they own": 420, "Their record": 380,
-              "Why they are buying": 380, "What they plan for the company": 380, "Board and management changing with it": 380,
-              "Stake and price": 420, "Open offer": 200, "How it is paid for": 260, "Approvals": 320,
-              "Concerns the documents disclose": 320, "What the documents do not say": 260}
+def same_owner_list(same: list[dict]) -> list[str]:
+    """Holdings that moved between two vehicles of the SAME owner: read, looked through, and not an ownership change."""
+    A = ["| Company | The owner on both sides | From | To | Promoter holding (NSE register) | What moved |", "|---|---|---|---|---|---|"]
+    for c in same:
+        o = c["ownership"]
+        mv = c["own"].get("shareholding") or {}
+        hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
+        who = _clean(o["incoming_owner"].get("ultimate_owner")) or _clean(o["outgoing_owner"].get("ultimate_owner")) or "the same owner"
+        A.append(f"| **{c['symbol']}** — {c['company']} | {who} | {_fit(o['outgoing_owner'].get('name') or '—', 90)} | "
+                 f"{_fit(o['incoming_owner'].get('name') or '—', 90)} | {hold} | {_fit(o.get('what_happened'), 320)} |")
+    return A
+
+
+OWNER_FIT = {"Who they are": 520, "Who controls them": 320, "Size": 360, "Their record": 520, "Why they are buying": 480,
+             "What they plan for the company": 480, "Board and management changing with it": 480, "Stake and price": 480,
+             "How it is paid for": 320, "Approvals": 420, "Concerns the documents disclose": 420, "What the documents do not say": 360}
 
 
 def owner_analysis(c: dict, full: bool = False) -> list[str]:
-    """Section 2: the incoming owner of one company. The report gives each
-    point in a short line; `full` (the company's own file) gives the
-    reading whole."""
+    """Section 2: the incoming owner of one company — each point a short,
+    complete line. `full` (the company's own file) prints the reading
+    whole, whatever its length."""
     o = c["ownership"]
     b = o.get("buyer") or {}
     inc, out = o.get("incoming_owner") or {}, o.get("outgoing_owner") or {}
-    name = inc.get("name") or re.split(r"\s+[—–-]\s+|\. |\(CIN", b.get("incoming_owner") or "")[0] or "no single incoming owner"
-    A = [f"### {c['symbol']} — {c['company']}", "",
-         f"**Incoming owner: {_short(name, 110)}** · {o['label']}", ""]
+    name = _clean(b.get("incoming_owner")) or owner_name(inc, "no single incoming owner")
+    name = _fit(re.split(r"\s+[—–]\s+|\(CIN", name)[0], 90)
+    ult = _clean(b.get("ultimate_owner")) or _clean(inc.get("ultimate_owner"))
+    A = [f"### {c['symbol']} — {c['company']}", ""]
+    if not o.get("arriving"):
+        A += [f"**No new owner arrives** · {o['label']}", "",
+              f"- **Leaving as promoter:** {owners_cell(o.get('leaving') or [], 'nobody', leaving=True)}",
+              f"- **Staying as promoter:** {owners_cell(o.get('staying') or [], 'nobody')}",
+              f"- **Control after:** {o.get('control_after') or 'not stated'}"]
+        if small_note(o):
+            A.append(f"- {small_note(o)}")
+        why = next((x["why"] for x in o.get("leaving") or [] if x.get("why")), "")
+        if why:
+            A.append(f"- **Why they are leaving:** {why}")
+        A += ["", f"*The company:* {fin_line(c.get('financials') or {})}.",
+              f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'} · [full detail]({_link(c['symbol'])})", ""]
+        return A
+    role = "Incoming co-promoter" if o["verdict"] == "new_co_promoter" else "Incoming owner"
+    A += [f"**{role}: {name}**" + (f" · ultimately {ult}" if ult and _flat(ult) not in _flat(name) else "") + f" · {o['label']} · {o.get('status', 'completed')}", ""]
+    if o.get("staying"):
+        A.append(f"- **Beside them, staying as promoter:** {owners_cell(o['staying'])}")
+    if o.get("control_after"):
+        A.append(f"- **Control after:** {o['control_after']}")
 
     def line(label: str, val: str) -> None:
         if val:
-            A.append(f"- **{label}:** {val if full else _short(val, OWNER_CAPS.get(label, 320))}")
+            A.append(f"- **{label}:** {val if full else _fit(val, OWNER_FIT.get(label, 420))}")
     line("Who they are", b.get("who_they_are") or inc.get("who_they_are", ""))
     line("Who controls them", b.get("who_controls_them", ""))
     line("Kind of owner", b.get("kind") or inc.get("kind", ""))
     line("Size", b.get("size", ""))
-    if b.get("financials"):
-        A += ["", "| The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |", "|---|---|---|---|"]
-        cap = 400 if full else 80
-        rows = [f for f in b["financials"] if any(f.get(k) for k in ("revenue", "profit", "net_worth"))]
-        A += [f"| {_short(f['year'], 40)} | {_short(f['revenue'] or '—', cap)} | {_short(f['profit'] or '—', cap)} | {_short(f['net_worth'] or '—', cap)} |" for f in rows]
+    fin = [f for f in b.get("financials") or [] if any(f.get(k) for k in ("revenue", "profit", "net_worth"))]
+    if fin:
+        A += ["", "| The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |", "|---|---:|---:|---:|"]
+        A += [f"| {_fit(f['year'], 60)} | {_fit(f['revenue'] or '—', 60)} | {_fit(f['profit'] or '—', 60)} | {_fit(f['net_worth'] or '—', 60)} |" for f in fin]
         A += [""]
-    line("What else they own", "; ".join((b.get("other_holdings") or []) if full else [_short(x, 90) for x in (b.get("other_holdings") or [])[:6]]))
+    held = b.get("other_holdings") or []
+    line("What else they own", "; ".join(held if full else [_fit(x, 80) for x in held[:6]]))
     line("Their record", b.get("record", ""))
     line("Why they are buying", b.get("why_they_are_buying", ""))
     line("What they plan for the company", b.get("plans_for_the_company", ""))
@@ -1517,50 +1784,54 @@ def owner_analysis(c: dict, full: bool = False) -> list[str]:
     line("Stake and price", b.get("stake_and_price") or "; ".join(x for x in (
         f"stake after {inc['stake_after']}" if inc.get("stake_after") else "", f"price {_rupee(inc['price_per_share'])}" if inc.get("price_per_share") else "",
         inc.get("deal_value", "")) if x))
-    oo = o.get("open_offer") or {}
-    if oo.get("made"):
-        line("Open offer", f"price {_cell(oo.get('price'))}, size {_cell(oo.get('size'))}, {_cell(oo.get('status'))}")
     line("How it is paid for", b.get("funding", ""))
     line("Approvals", b.get("approvals", ""))
     line("Concerns the documents disclose", b.get("disclosed_concerns", ""))
     line("What the documents do not say", b.get("not_in_the_documents", ""))
     if b.get("quote"):
         q = b["quote"].strip("“”\"' ")
-        A.append(f"- **In the documents:** “{q if full else _short(q, 300)}”" + ("" if b.get("verified") else " *(not matched word for word)*"))
+        A.append(f"- **In the documents:** “{q if full else _fit(q, 360)}”" + ("" if b.get("verified") else " *(not matched word for word)*"))
     rec = o.get("incoming_record") or {}
     if rec.get("available") and (rec.get("financials") or {}).get("available"):
         A += ["", f"The incoming owner is itself in the universe ({rec['symbol']}) — its last three years:", ""] + table_md(rec["financials"]) + [""]
     if o.get("buyer_elsewhere"):
         A.append("- **Other companies in the universe where the exchange shows them disclosing a stake:** "
                  + "; ".join(f"{x['symbol']} ({x['pct_after']}% after, {x['date']})" for x in o["buyer_elsewhere"]))
-    A += ["", f"*The seller:* {_short(out.get('name') or '—', 140)}" + (f" ({out['kind']})" if out.get("kind") else "")
-          + (f", {_short(out.get('stake_before') or '—', 60)} → {_short(out.get('stake_after') or '—', 60)}" if out.get("stake_before") or out.get("stake_after") else "")
-          + (f". Why: “{_short(out['why'], 260)}”" if out.get("why") else ".")]
-    if o.get("dates"):
-        A.append("*Dates:* " + "; ".join(f"{d.get('event', 'event')} {d['date']}" for d in sorted(o["dates"], key=lambda d: d["date"])))
-    A.append(f"*The company it is buying:* {fin_line(c.get('financials') or {})}. "
-             f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'} · [full detail]({_link(c['symbol'])})")
+    if o.get("leaving"):
+        A += ["", f"*Leaving:* {owners_cell(o['leaving'])}" + (f" — {out['kind']}" if out.get("kind") else "")
+              + (f". Why: {_fit(out['why'], 320)}" if out.get("why") else ".")]
+    else:
+        A += ["", "*Nobody is leaving as promoter.*"]
+    A.append(f"*The company:* {fin_line(c.get('financials') or {})}.")
+    A.append(f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'} · [full detail]({_link(c['symbol'])})")
     if not b or b.get("status") not in ("judged", "cached"):
         A.append("> The in-depth reading of the incoming owner was not run for this company; the lines above are from the ownership reading.")
     return A + [""]
 
 
+SEAT_NAME = {"CEO": "CEO", "MD": "Managing Director", "MD & CEO": "MD & CEO", "CMD": "Chairman & MD", "Executive Chairman": "Executive Chairman", "CFO": "CFO"}
+
+
 def chief_list(rows: list[tuple[dict, dict]]) -> list[str]:
-    A = ["| Company | Seat | Outgoing | Incoming | Date | Status | Source |", "|---|---|---|---|---|---|---|"]
+    """Section 3's table: short cells only — the seat by its plain name, a
+    person and why they leave, a person and where they come from, the date."""
+    A = ["| Company | Seat | Outgoing | Why | Incoming | From | Date | Status |", "|---|---|---|---|---|---|---|---|"]
     for c, ch in rows:
-        d, o_, i_, st = seat_line(ch)
-        A.append(f"| **{c['symbol']}** — {_short(c['company'], 34)} | {_short(d, 44)} | {_short(o_, 80)} | {_short(i_, 80)} | "
-                 f"{_event_date(ch) or '—'} | {_short(st, 30)} | {source_links(ch.get('sources') or c['seat']['filings'], 1)} |")
+        o, i = ch["outgoing"], ch["incoming"]
+        came = "; ".join(x for x in ("interim" if i.get("interim") else "", _clean(i.get("from_where"))) if x)
+        status = {"effective": "effective", "announced, not yet effective": "announced"}.get(ch.get("status") or "", "seat vacant" if "vacant" in (ch.get("status") or "") else (ch.get("status") or "—"))
+        A.append(f"| **{c['symbol']}** — {c['company']} | {SEAT_NAME.get(ch['seat'], ch['seat'])} | {o.get('name') or '— (new seat)'} | "
+                 f"{_clean(o.get('reason')) or '—'} | {i.get('name') or '— not named'} | {came or '—'} | {_event_date(ch) or '—'} | {status} |")
     return A
 
 
 def chief_analysis(c: dict, ch: dict) -> list[str]:
-    """Section 4: one new MD / CEO."""
+    """Section 4: one new MD / CEO. Every line is whole — nothing is cut."""
     i, o = ch["incoming"], ch["outgoing"]
     rec, prev = ch.get("incoming_record") or {}, ch.get("outgoing_record") or {}
     seat = ch.get("designation") or ch["seat"]
     A = [f"### {c['symbol']} — {c['company']}", "",
-         f"**{i['name']}** · {_short(seat, 80)}" + (" · interim" if i.get("interim") else ""), ""]
+         f"**{i['name']}** · {seat}" + (" · interim" if i.get("interim") else ""), ""]
     when = _date(i.get("effective"))
     takes = (f"{when.isoformat()}" if when else "date not stated") + (f" ({ch.get('status')})" if ch.get("status") else "")
     came = _clean(i.get("from_where"))
@@ -1575,13 +1846,13 @@ def chief_analysis(c: dict, ch: dict) -> list[str]:
     facts = [x for x in (f"age {rec['age']}" if rec.get("age") else "", rec.get("qualifications", ""),
                          f"experience: {rec['experience_years']}" if rec.get("experience_years") else "") if x]
     if facts:
-        A.append("- **Background:** " + "; ".join(_short(x.rstrip(" ."), 220) for x in facts) + ".")
-    A.append(f"- **Has run a company before:** {_short(led_before(rec), 220)}.")
+        A.append("- **Background:** " + "; ".join(x.rstrip(" .") for x in facts) + ".")
+    A.append(f"- **Has run a company before:** {led_before(rec)}.")
     roles = rec.get("previous_roles") or []
     if roles:
         A.append("- **Earlier roles:** " + "; ".join(
-            _short(f"{p['role'] or 'role not stated'}, {p['company']}", 95) + (f" ({p['from'] or '?'}–{p['to'] or '?'})" if p.get("from") or p.get("to") else "")
-            for p in roles[:5]) + (f"; and {len(roles) - 5} earlier" if len(roles) > 5 else "") + ".")
+            f"{p['role'] or 'role not stated'}, {p['company']}" + (f" ({p['from'] or '?'}–{p['to'] or '?'})" if p.get("from") or p.get("to") else "")
+            for p in roles[:6]) + (f"; and {len(roles) - 6} earlier" if len(roles) > 6 else "") + ".")
     for r in rec.get("records") or []:
         ln = record_line(r)
         if ln:
@@ -1602,7 +1873,8 @@ def render_report(record: dict) -> str:
     m = record["meta"]
     cos = record["companies"]
     own = sorted([c for c in cos if own_in_scope(c)],
-                 key=lambda c: (REPORT_OWNERSHIP.index(c["ownership"]["verdict"]), c["symbol"]))
+                 key=lambda c: (REPORT_OWNERSHIP.index(c["ownership"]["verdict"]), bool(c["ownership"].get("small_exit")),
+                                c["ownership"].get("status") != "completed", c["symbol"]))
     chiefs = [(c, ch) for c in cos for ch in seats_in_scope(c)]
     chiefs.sort(key=lambda x: (_event_date(x[1]), x[0]["symbol"]), reverse=True)
     analysed = [(c, ch) for c in sorted(cos, key=lambda c: c["symbol"]) for ch in analysed_changes(c)]
@@ -1610,36 +1882,51 @@ def render_report(record: dict) -> str:
     A = ["# Management change — NiftyTotalMarket", "",
          f"*Run {m['run_date']} · window {m['window_from']} → {m['window_to']} · {m['universe']} companies.*", "",
          "| | |", "|---|---:|",
-         f"| 1. Companies where the ownership is changing | **{len(own)}** ({sum(1 for c in own if c['ownership']['verdict'] == 'change_of_control')} completed, "
-         f"{sum(1 for c in own if c['ownership']['verdict'] != 'change_of_control')} in progress) |",
+         f"| 1. Companies where the ownership is changing | **{len(own)}** — "
+         + ", ".join(f"{sum(1 for c in own if c['ownership']['verdict'] == v)} {OWN_KIND[v].lower()}" for v in REPORT_OWNERSHIP
+                     if any(c['ownership']['verdict'] == v for c in own))
+         + f"; {sum(1 for c in own if c['ownership'].get('status') == 'in progress')} in progress"
+         + (f"; {sum(1 for c in own if c['ownership'].get('small_exit'))} of them the exit of a promoter who held under {SMALL_HOLDING_PCT:g}%"
+            if any(c['ownership'].get('small_exit') for c in own) else "") + " |",
          f"| 3. MD / CEO changes | **{len(chiefs)}** at {len({c['symbol'] for c, _ in chiefs})} companies |",
          f"| 4. New MDs / CEOs analysed | **{len(analysed)}** |", "",
-         "What is listed, and what is not. **Ownership** means a change of control: a new promoter or controlling owner arriving, or the old "
-         "one leaving. A promoter selling a block while keeping control, and shares moving inside a promoter family, are not listed. "
+         "What is listed, and what is not. **Ownership** means a change in who the promoters are: a new controlling owner, a new co-promoter "
+         "joining one who stays, or a promoter leaving. A promoter selling a block while keeping control, shares moving inside a promoter "
+         "family, and the same owner moving its holding between its own funds are not listed. "
          "**MD / CEO** means the company's own chief executive — Managing Director, CEO, MD & CEO, Chairman & Managing Director; not the CFO, "
          "not other directors, not the head of a division or subsidiary, not a re-appointment. Every entry was read from the text of the "
          "filings (never the headline) and NSE's own registers, and each name and quote was checked back against the documents.", ""]
 
-    A += ["## 1. Companies where the ownership is changing", ""]
+    same = sorted([c for c in cos if (c.get("ownership") or {}).get("verdict") == "same_owner_different_vehicle"], key=lambda c: c["symbol"])
+    A += ["## 1. Companies where the ownership is changing", "",
+          "Each row says who is **leaving** as promoter, who is **staying**, and who is **arriving** — a promoter who remains a promoter "
+          "is never shown as leaving. Each owner is named by who ultimately controls it (the sponsor, group, family or government), with "
+          "the holding entity in brackets and the stake before → after where the documents give it. Where the promoter who left held "
+          f"less than {SMALL_HOLDING_PCT:g}% of the company, the row says so: the change is real but small.", ""]
     A += ownership_list(own) + [""]
+    if same:
+        A += ["**Not a change of owner — the same owner moved its holding between its own vehicles.** These were read, looked through to "
+              "the ultimate owner, and are not counted above.", ""]
+        A += same_owner_list(same) + [""]
     A += ["### How each change was structured — the timelines", "",
-          "For each company above: the legs of the deal, then one timeline of what happened when and what it did to the holdings. Rows in "
-          "plain type are the documents' own dated steps; rows in *italics* are the exchange's record of the same change — the quarter-end "
-          "promoter holding from NSE's shareholding register (in bold), Regulation 29 disclosures, and bulk or block deals. A holding is "
-          "shown only where the documents or the exchange state it.", ""]
+          "For each company above: what is happening, the legs of the deal, then one timeline of what happened when and what it did to the "
+          "holdings. Rows in plain type are the documents' own dated steps; rows in *italics* are the exchange's record of the same change — "
+          "the quarter-end promoter holding from NSE's shareholding register (in bold), Regulation 29 disclosures, and bulk or block deals. "
+          "A holding is shown only where the documents or the exchange state it; a dash means they do not.", ""]
     for c in own:
         A += structure_block(c)
 
     A += ["## 2. The incoming owners", "",
-          "For each company above: who the new owner is, who stands behind them, their size and record, why they are buying and what they "
+          "For each company above: who the new owner or co-promoter is, who stands behind them, their size and record, why they are buying and what they "
           "say they will do, as the open-offer documents, agreements and exchange disclosures put it. Where the documents are silent the "
           "line says so; nothing is added from outside them.", ""]
     for c in own:
         A += owner_analysis(c)
 
     A += ["## 3. MD / CEO changes", "",
-          f"{len(chiefs)} changes at {len({c['symbol'] for c, _ in chiefs})} companies, newest first. An interim or additional-charge holder is a "
-          "change and is marked; a seat left vacant shows no incoming name.", ""]
+          f"{len(chiefs)} changes at {len({c['symbol'] for c, _ in chiefs})} companies, newest first. The date is the day the incoming person "
+          "takes the seat, or the outgoing one leaves. An interim or additional-charge holder is a change and is marked; a seat left vacant "
+          "shows no incoming name. The exact designation and the filing are in section 4.", ""]
     A += chief_list(chiefs) + [""]
 
     A += ["## 4. The new MDs and CEOs", "",
@@ -1766,7 +2053,12 @@ def own_rows(cos: list[dict]) -> list[dict]:
             continue
         mv = c["own"].get("shareholding") or {}
         out.append({"symbol": c["symbol"], "company": c["company"], "verdict": o["verdict"], "kept": o["keep"],
-                    "what_happened": o["what_happened"], "outgoing_owner": o["outgoing_owner"].get("name", ""),
+                    "status": o.get("status", ""), "what_happened": o["what_happened"],
+                    "leaving": owners_cell(o.get("leaving") or [], ""), "staying": owners_cell(o.get("staying") or [], ""),
+                    "arriving": owners_cell(o.get("arriving") or [], ""), "control_before": o.get("control_before", ""),
+                    "control_after": o.get("control_after", ""), "looked_through": o.get("looked_through", ""),
+                    "leaving_pct": o.get("leaving_pct") or "", "small_exit": bool(o.get("small_exit")),
+                    "outgoing_owner": o["outgoing_owner"].get("name", ""),
                     "incoming_owner": o["incoming_owner"].get("name", ""), "mode": o.get("mode", ""),
                     "promoter_base": mv.get("base", ["", ""])[1] if mv.get("base") else "", "promoter_latest": mv.get("latest", ["", ""])[1] if mv.get("latest") else "",
                     "control_changes": o.get("control_changes"), "announced_on": o.get("announced_on", ""), "verified": o.get("verified"),
@@ -1837,7 +2129,8 @@ def cmd_run(args, runner=None) -> dict:
     actions = corporate_actions(today, days)
     cos = list(cands.values())
     with cf.ThreadPoolExecutor(max_workers=max(1, args.workers)) as ex:      # the incoming owners, read in parallel (cached for enrich)
-        list(ex.map(lambda c: (judge_buyer(c, ai, runner), judge_structure(c, ai, runner)), [c for c in cos if own_in_scope(c)]))
+        list(ex.map(lambda c: (judge_buyer(c, ai, runner) if c["ownership"].get("arriving") else None, judge_structure(c, ai, runner)),
+                    [c for c in cos if own_in_scope(c)]))
     shares = M.shares_outstanding(today)
     for c in cos:
         if (c.get("ownership") or {}).get("keep") or any(not ch.get("dropped") for ch in c.get("seat_changes", [])):
@@ -1850,7 +2143,7 @@ def cmd_run(args, runner=None) -> dict:
     md = finish(record)
     k = record["meta"]["counts"]
     print(f"wrote {REPORT} ({len(md.splitlines())} lines); {k.get('ownership_changing', 0)} companies where the ownership is changing "
-          f"({k.get('change_of_control', 0)} completed, {k.get('control_change_in_progress', 0)} in progress); "
+          f"({k.get('change_of_control', 0)} new controlling owner, {k.get('new_co_promoter', 0)} new co-promoter, {k.get('promoter_exit', 0)} promoter exit); "
           f"{k.get('ceo_md_changes', 0)} MD/CEO changes at {k.get('ceo_md_companies', 0)} companies; {k.get('chiefs_analysed', 0)} new MDs/CEOs analysed")
     return record
 
