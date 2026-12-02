@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Managing Director** | Natarajan Venkataraman (interim holder replaced; last day 2025-12-15) | Rakshit Hargave (external; from 2025-12-15) | effective | 2025-11-05 |
+| **Chief Executive Officer and Managing Director** | Varun Berry (resignation; last day 2025-11-10) | Rakshit Hargave (external; from 2025-12-15) | effective | 2025-11-05 |
 
-- **Why Natarajan Venkataraman is leaving, in the filing's words:** “Appointment as Interim Chief Executive Officer of the Company in addition to his current role of Executive Director and Chief Financial Officer, with immediate effect i.e. 10 November, 2025 until Mr. Rakshit Hargave assumes office.” Stays on as: Executive Director and Chief Financial Officer.
-- In the documents: “this is to inform that Mr. Rakshit Hargave has assumed the office today as the Chief Executive Officer and Managing Director of the Company.” — [2025-11-10 Change in Director(s)](https://nsearchives.nseindia.com/corporate/BRITANNIA1_10112025183853_Intimation_signed_Changeindirectorate.pdf) · [2025-11-10 Press Release](https://nsearchives.nseindia.com/corporate/BRITANNIA1_10112025184453_Press_Release.pdf) · [2025-11-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/BRITANNIA1_05112025184447_Intimation_signed.pdf) · +1 more
+- **Why Varun Berry is leaving, in the filing's words:** “not stated”
+- In the documents: “The Board at the meeting also appointed Mr. Rakshit Hargave as Managing Director and Chief Executive Officer from 15th December 2025.” — [2025-11-10 Change in Director(s)](https://nsearchives.nseindia.com/corporate/BRITANNIA1_10112025183853_Intimation_signed_Changeindirectorate.pdf) · [2025-11-10 Press Release](https://nsearchives.nseindia.com/corporate/BRITANNIA1_10112025184453_Press_Release.pdf) · [2025-11-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/BRITANNIA1_05112025184447_Intimation_signed.pdf) · +1 more
 
 *All 17 filing(s) read for the seats:* [2026-09-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BRITANNIA1_29092026183649_Intimation_signed.pdf) · [2026-09-29 Change in Management](https://nsearchives.nseindia.com/corporate/BRITANNIA1_29092026184311_Intimation_signed.pdf) · [2026-07-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BRITANNIA1_31072026223519_SEIntimation_signed.pdf) · [2026-07-31 General Updates](https://nsearchives.nseindia.com/corporate/BRITANNIA1_31072026225436_Intimation_signed.pdf) · [2026-07-01 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BRITANNIA1_01072026004715_Intimation_signed.pdf) · [2026-04-17 Change in Management](https://nsearchives.nseindia.com/corporate/BRITANNIA1_17042026122108_Intimation_signed.pdf) · +11 more
 
@@ -37,28 +37,43 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BRITANNIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹5,892.50 on 2025-11-04 (the close before) → ₹4,750.50 on 2026-11-13: **-19.4%**; Nifty 500 +0.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹5,892.50 on 2025-11-04 (the close before) → ₹5,185.00 on 2026-11-26: **-12.0%**; Nifty 500 +1.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Natarajan Venkataraman** — Chief Executive Officer and Managing Director, in the seat since FY2026 per the filing.
+**Varun Berry** — Chief Executive Officer and Managing Director, in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
-*No tenure record: the tenure is shorter than one full fiscal year on file.*
+The company's results over the part of the tenure the reports on file cover:
+
+| Mar 2021 → Mar 2025 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 13,136 | 17,943 | +8.1% a year over 4 years |
+| Operating profit (₹ cr) | 2,509 | 3,176 | +6.1% a year over 4 years |
+| PAT (₹ cr) | 1,851 | 2,178 | +4.2% a year over 4 years |
+| Operating profit margin (%) | 19.1 | 17.7 | -1.4 pts |
+| ROCE (%) | 45.0 | 53.0 | +8.0 pts |
+| ROE (%) | 52.2 | 50.0 | -2.2 pts |
+| Borrowings (₹ cr) | 2,107 | 1,247 | -860 |
+
+- Also on file: Managing Director at PAGEIND (FY2021–FY2021, annual reports).
 
 ### 4. Track record — the incoming management
 
 **Rakshit Hargave** — Chief Executive Officer and Managing Director. from: external; qualifications: MBA from Faculty of Management Studies, Delhi and also holds a degree in Electrical Engineering from the Indian Institute of Technology, Varanasi.
 
-The filing's own profile: “Mr. Rakshit Hargave held the position of Chief Executive Officer of Birla Opus, the Paints venture of Aditya Birla Group in his previous assignment. He has submitted his resignation from Birla Opus and will be joining the Company on 15th December, 2025. He is a veteran in the consumer industry with experience both in India and outside. He headed operations of the German Skincare Company Beiersdorf (makers of NIVEA) in ASEAN and ANZ regions. Before that he headed Africa operations and was also the Managing Director of Nivea India. Prior to Beiersdorf, he worked with Hindustan Unilever as Sales and Marketing Director, Kimberly Clark Lever and Chief Operating Officer, Lakme Lever.”
+The filing's own profile: “Mr. Rakshit Hargave is a veteran of the consumer industry with experience both in India and Overseas. He has been the CEO of Birla Opus, the ambitious paint venture from Aditya Birla Group. He has also headed operations of Beiersdorf (NIVEA) in India, Africa, ASEAN and ANZ regions. He has worked with Hindustan Unilever as Chief Operating Officer at Lakme Lever. He was also with Jubilant Food Works, where he successfully launched the iconic Domino's Pizza 30 minutes guarantee delivery model. He also worked with Nestle India, managing Maggi Noodles and a stint with Tata Motors post his Engineering.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Chief Executive Officer | Birla Opus, the Paints venture of Aditya Birla Group | — | 2025 |
-| headed operations in ASEAN and ANZ regions; earlier headed Africa operations and was Managing Director of Nivea India | Beiersdorf (makers of NIVEA) | — | — |
-| Sales and Marketing Director, Kimberly Clark Lever and Chief Operating Officer, Lakme Lever | Hindustan Unilever (HINDUNILVR) | — | — |
-| launched the iconic Domino's Pizza 30 minutes guarantee delivery model | Jubilant Foodworks (JUBLFOOD) | — | — |
+| Chief Executive Officer | Birla Opus (Paints venture of Aditya Birla Group / Grasim Industries) | — | 2025 |
+| Headed operations in ASEAN and ANZ regions | Beiersdorf (makers of NIVEA) | — | — |
+| Headed Africa operations | Beiersdorf (makers of NIVEA) | — | — |
+| Managing Director | Nivea India | — | — |
+| Chief Operating Officer, Lakme Lever | Hindustan Unilever (Lakme Lever) | — | — |
+| Sales and Marketing Director, Kimberly Clark Lever | Hindustan Unilever (Kimberly Clark Lever) | — | — |
+| not stated (launched the Domino's Pizza 30 minutes guarantee delivery model) | Jubilant Foodworks (JUBLFOOD) | — | — |
 | managing Maggi Noodles | Nestle India (NESTLEIND) | — | — |
-| started his career | Tata Motors (TMCV) | — | — |
+| not stated (started his career there after Engineering) | Tata Motors (TMCV) | — | — |
 
 Results of **Grasim Industries Ltd.** while they were CEO there (annual reports on file show the seat FY2022–FY2025):
 

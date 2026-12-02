@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman & Managing Director** | Sukhmal Chand Jain (last day 2025-12-23) | Saleem Ahmad (external; from 2025-12-23) | effective | 2025-12-23 |
+| **Chairman & Managing Director** | Sukhmal Chand Jain (interim holder replaced; last day 2025-12-23) | Saleem Ahmad (government appointee; from 2025-12-23) | effective | 2025-12-23 |
 
-- **Why Sukhmal Chand Jain is leaving, in the filing's words:** “Cessation of Shri Sukhmal Chand Jain (DIN: 07564584) as Chairman & Managing Director of the Company w.e.f. 23.12.2025 (A/N).”
-- In the documents: “Shri Saleem Ahmad (DIN: 10119432), Director (Projects)/NBCC (India) Ltd. has assumed the charge as Chairman & Managing Director of Rail Vikas Nigam Limited w.e.f. 23.12.2025 (A/N).” — [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_14082026182908_Covering14082026.pdf) · [2025-12-23 Cessation](https://nsearchives.nseindia.com/corporate/RVNL_23122025191548_ChangeinMgt23122025.pdf) · [2025-12-23 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_23122025191755_ChangeinMgt23122025.pdf) · +1 more
+- **Why Sukhmal Chand Jain is leaving, in the filing's words:** “Cessation of Shri Sukhmal Chand Jain (DIN:  07564584) as Chairman & Managing  Director of the  Company w.e.f. 23.12.2025 (A/N).”
+- In the documents: “Shri Saleem Ahmad (DIN: 10119432), Directo r (Projects)/NBCC (India) Ltd. has assumed the charge as Ch airman & Managing Director of Rail Vikas Nigam Limited w.e.f. 23.12.2025 (A/N).” — [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_14082026182908_Covering14082026.pdf) · [2025-12-23 Cessation](https://nsearchives.nseindia.com/corporate/RVNL_23122025191548_ChangeinMgt23122025.pdf) · [2025-12-23 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_23122025191755_ChangeinMgt23122025.pdf) · +1 more
 
 *All 10 filing(s) read for the seats:* [2026-10-06 General Updates](https://nsearchives.nseindia.com/corporate/RVNL_06102026182408_Covering06102026.pdf) · [2026-09-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RVNL_30092026164406_Covering30092026.pdf) · [2026-09-29 General Updates](https://nsearchives.nseindia.com/corporate/RVNL_29092026180956_Covering29092026.pdf) · [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_14082026182908_Covering14082026.pdf) · [2025-12-23 Cessation](https://nsearchives.nseindia.com/corporate/RVNL_23122025191548_ChangeinMgt23122025.pdf) · [2025-12-23 Appointment](https://nsearchives.nseindia.com/corporate/RVNL_23122025191755_ChangeinMgt23122025.pdf) · +4 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RVNL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹332.50 on 2025-12-22 (the close before) → ₹199.46 on 2026-11-13: **-40.0%**; Nifty 500 -0.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹332.50 on 2025-12-22 (the close before) → ₹187.14 on 2026-11-26: **-43.7%**; Nifty 500 +0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -47,13 +47,13 @@
 
 ### 4. Track record — the incoming management
 
-**Saleem Ahmad** — Chairman & Managing Director. from: external; experience: over 35 years; qualifications: He holds a degree in Civil Engineering from Jamia Millia Islamia University, New Delhi.
+**Saleem Ahmad** — Chairman & Managing Director. from: government appointee; experience: over 35 years; qualifications: degree in Civil Engineering from Jamia Millia Islamia University, New Delhi.
 
-The filing's own profile: “Shri Saleem Ahmad has assumed the charge of Chairman & Managing Director of Rail Vikas Nigam Limited on 23.12.2025. Earlier, he was working as Director (Project) at NBCC (India) Ltd. He holds a degree in Civil Engineering from Jamia Millia Islamia University, New Delhi and brings over 35 years of extensive experience in the construction sector. His background encompasses the execution of largescale infrastructure projects, with specialised expertise in bridges, tunnels, as well as residential and commercial developments. Prior to joining NBCC, Shri Saleem Ahmad served as Executive Director (Civil) at Delhi Metro Rail Corporation Ltd. and previously held a position at Mumbai Port Trust.”
+The filing's own profile: “Shri Saleem Ahmad has assumed the charge of Chairman & Managing Director of Rail Vikas Nigam Limited on 23.12.2025. Earlier, he was working as Director (Project) at NBCC (India) Ltd. He holds a degree in Civil Engineering f rom Jamia Millia Islamia University, New Delhi and brings over 35 years of extensive experience in the construction sector. His background encompasses the execution of largescale infrastructure projects, with specialised expertise in bridges, tunnels, as w ell as residential and commercial developments. Prior to joining NBCC, Shri Saleem Ahmad served as Executive Director (Civil) at Delhi Metro Rail Corporation Ltd. and previously held a position at Mumbai Port Trust.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Director (Project) | NBCC (India) Ltd. (NBCC) | — | 2025 |
+| Director (Projects) | NBCC (India) Ltd. (NBCC) | — | 2025 |
 | Executive Director (Civil) | Delhi Metro Rail Corporation Ltd. | — | — |
 | — | Mumbai Port Trust | — | — |
 

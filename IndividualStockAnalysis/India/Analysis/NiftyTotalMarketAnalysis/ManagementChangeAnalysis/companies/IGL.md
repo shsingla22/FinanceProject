@@ -10,9 +10,8 @@
 |---|---|---|---|---|
 | **Managing Director** | Kamal Kishore Chatiwal (moved to another role in the company or group; last day 2026-06-05) | Kumar Shanker (group company; from 2026-06-05) | effective | 2026-06-05 |
 
-- **Why Kamal Kishore Chatiwal is leaving, in the filing's words:** “Shri Kamal Kishore Chatiwal has ceased to be a Managing Director & Director of the Company w.e.f. June 05, 2026 and has been repatriated to GAIL.” Stays on as: repatriated to GAIL (India) Limited.
-- In the documents: “This is inform that Shri Kumar Shanker (DIN: 09533240) has been nominated by Promoter Company i.e. GAIL (India) Limited (GAIL) as Managing Director of Indraprastha Gas Limited.” — [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf)
-  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
+- **Why Kamal Kishore Chatiwal is leaving, in the filing's words:** “Shri Kamal Kishore Chatiwal has ceased to be a Managing Director & Director of the Company w.e.f. June 05, 2026 and has been repatriated to GAIL.” Stays on as: repatriated to GAIL (role not stated).
+- In the documents: “He has taken over charge from Shri Kamal Kishore Chatiwal w.e.f. June 05, 2026.” — [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf)
 
 *All 4 filing(s) read for the seats:* [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf) · [2026-05-18 Change in Management](https://nsearchives.nseindia.com/corporate/IGL1_18052026194221_ChangeinCFO18052026.pdf) · [2025-09-26 Shareholders meeting](https://nsearchives.nseindia.in/corporate/IGL1_26092025162101_IGLAGMProceedings2025.pdf)
 
@@ -38,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/IGL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹152.12 on 2026-05-15 (the close before) → ₹142.33 on 2026-11-13: **-6.4%**; Nifty 500 +5.3% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹152.12 on 2026-05-15 (the close before) → ₹148.23 on 2026-11-26: **-2.6%**; Nifty 500 +6.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -60,12 +59,12 @@ The company's results while they held the seat (the year before they took it, to
 
 **Kumar Shanker** — Managing Director. from: group company; experience: more than 31 years; qualifications: Chemical Engineer from B.I.T.S. Pilani.
 
-The filing's own profile: “Shri Kumar Shanker is a Chemical Engineer from B.I.T.S. Pilani with more than 31 years of rich and diverse experience in the natural gas industry encompassing commissioning and operations of gas processing plants, project management of petrochemical units, corporate strategy & planning, marketing, regulatory functions and CGD sector. He has extensive experience in regulatory matters across a wide spectrum of areas related to grant of authorizations, open access, pipeline tariffs, affiliate-code of conduct etc. Prior to Joining Indraprastha Gas Limited, Shri Kumar Shanker was Managing Director of Maharashtra Natural Gas Limited (MNGL).”
+The filing's own profile: “Shri Kumar Shanker is a Chemical Engineer from B.I.T.S. Pilani with more than 31 years of rich and diverse experience in the natural gas industry encompassing commissioning and operations of gas processing plants, project management of petrochemical units, corporate strategy & planning, marketing, regulatory functions and CGD sector. He has extensive experience in regulatory matters across a wide spectrum of areas related to grant of authorizations, open access, pipeline tariffs, affiliate-code of conduct etc.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Managing Director | Maharashtra Natural Gas Limited (MNGL) | — | 2026 |
-| worked in various business verticals of GAIL covering several locations in India including Gujarat, Maharashtra, Madhya Pradesh, Uttar Pradesh and New Delhi | GAIL (GAIL) | — | — |
+| Managing Director | Maharashtra Natural Gas Limited (MNGL) | — | — |
+| worked in various business verticals | GAIL (GAIL) | — | — |
 
 ### 5. On the calls
 

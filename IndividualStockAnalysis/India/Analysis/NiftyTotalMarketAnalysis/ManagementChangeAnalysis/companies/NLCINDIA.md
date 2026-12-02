@@ -8,12 +8,12 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman and Managing Director (CMD)** | Prasanna Kumar Motupalli (retirement; last day 2026-06-30) | Sanoj Kumar Jha (interim; government appointee; from 2026-07-01) | effective | 2026-06-30 |
+| **Chairman and Managing Director** | Prasanna Kumar Motupalli (retirement; last day 2026-06-30) | Sanoj Kumar Jha (interim; government appointee; from 2026-07-01) | effective | 2026-06-30 |
 | **Chairman cum Managing Director (CMD)** | Sanoj Kumar Jha (interim holder replaced; last day 2026-09-17) | Prasanna Kumar Acharya (internal; from 2026-09-17) | effective | 2026-09-17 |
 
 - **Why Prasanna Kumar Motupalli is leaving, in the filing's words:** “Cessation as Chairman and Managing Director on attaining the age of superannuation.”
-- In the documents: “Shri Prasanna Kumar Motupalli, Chairman and Managing Director of the Company has ceased to hold the office of Director of the Company upon attaining the age of superannuation on 30.06.2026.” — [2026-09-17 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_17092026180333_CMD_Appointment_Intimation_17092026_Signed.pdf) · [2026-07-10 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_10072026225319_Final_Nominee_Director_Apt_Intimation-Signed.pdf) · [2026-07-08 Press Release](https://nsearchives.nseindia.com/corporate/NLCINDIA_08072026174021_SE_NALCO_JV_Press_Release_08_07_2026-Signed.pdf) · +1 more
-- **Why Sanoj Kumar Jha is leaving, in the filing's words:** “Cessation upon appointment of regular Chairman cum Managing Director” Stays on as: Additional Secretary, Ministry of Coal.
+- In the documents: “It is also informed that Ministry of Coal, the Administrative Ministry has entrusted the Additional Charge of the post of Chairman and Managing Director (CMD) to Shri Sanoj Kumar Jha, Additional Secretary, MoC and Nominee Director, NLC India Limited, for an initial period of (03) three months w.e.f. 01.07.2026 or till the appointment of a regular incumbent to the post or until further orders, whichever is the earliest.” — [2026-09-17 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_17092026180333_CMD_Appointment_Intimation_17092026_Signed.pdf) · [2026-07-10 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_10072026225319_Final_Nominee_Director_Apt_Intimation-Signed.pdf) · [2026-07-08 Press Release](https://nsearchives.nseindia.com/corporate/NLCINDIA_08072026174021_SE_NALCO_JV_Press_Release_08_07_2026-Signed.pdf) · +1 more
+- **Why Sanoj Kumar Jha is leaving, in the filing's words:** “Cessation upon appointment of regular Chairman cum Managing Director”
 - In the documents: “Pursuant to the said MoC letter, Dr. Prasanna Kumar Acharya assumed the charge of Chairman cum Managing Director of the Company with effect from 17th September, 2026.” — [2026-09-22 General Updates](https://nsearchives.nseindia.com/corporate/NLCINDIA_22092026191155_SEIntimationDrPrasannaKumarAcharya.pdf) · [2026-09-18 Corrigendum](https://nsearchives.nseindia.com/corporate/NLCINDIA_18092026200724_SE_Intimation_-_Corrigendum_to_70th_AGM_Notice_Signed.pdf) · [2026-09-17 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_17092026180333_CMD_Appointment_Intimation_17092026_Signed.pdf) · +1 more
 
 *All 8 filing(s) read for the seats:* [2026-09-22 General Updates](https://nsearchives.nseindia.com/corporate/NLCINDIA_22092026191155_SEIntimationDrPrasannaKumarAcharya.pdf) · [2026-09-18 Corrigendum](https://nsearchives.nseindia.com/corporate/NLCINDIA_18092026200724_SE_Intimation_-_Corrigendum_to_70th_AGM_Notice_Signed.pdf) · [2026-09-17 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_17092026180333_CMD_Appointment_Intimation_17092026_Signed.pdf) · [2026-09-17 Cessation](https://nsearchives.nseindia.com/corporate/NLCINDIA_17092026211811_CMD_Appointment_Intimation_17092026_Signed.pdf) · [2026-07-10 Appointment](https://nsearchives.nseindia.com/corporate/NLCINDIA_10072026225319_Final_Nominee_Director_Apt_Intimation-Signed.pdf) · [2026-07-08 Press Release](https://nsearchives.nseindia.com/corporate/NLCINDIA_08072026174021_SE_NALCO_JV_Press_Release_08_07_2026-Signed.pdf) · +2 more
@@ -40,11 +40,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NLCINDIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹311.00 on 2026-06-17 (the close before) → ₹237.91 on 2026-11-13: **-23.5%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹311.00 on 2026-06-17 (the close before) → ₹228.92 on 2026-11-26: **-26.4%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Prasanna Kumar Motupalli** — Chairman and Managing Director (CMD), in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Prasanna Kumar Motupalli** — Chairman and Managing Director, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -64,20 +64,21 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Sanoj Kumar Jha** — Chairman and Managing Director (CMD) (interim). from: government appointee.
+**Sanoj Kumar Jha** — Chairman and Managing Director (interim). from: government appointee.
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Additional Secretary | Ministry of Coal | — | — |
-| Nominee Director / Part Time Official Director | NLC India Limited | — | 2026 |
+| Additional Secretary | Ministry of Coal, Government of India | — | — |
+| Part-time Official Director (Nominee Director) | NLC India Limited | — | 2026 |
 
-**Prasanna Kumar Acharya** — Chairman cum Managing Director (CMD). from: internal; age 54 Years; experience: nearly three decades of rich and diverse experience; qualifications: Bachelor's degree in Commerce (Honours) from Utkal University, Odisha, and a Bachelor of Laws (LLB) from M.S. Law College, Cuttack, Odisha. He holds a Master of Commerce from Ravenshaw University, Odisha, and a Master of Business Administration (MBA). He is a Fellow Member of the Institute of Cost and Management Accountants of India and an Associate Member of the Institute of Company Secretaries of India. He holds a Doctorate in Philosophy (Ph.D.) from Utkal University, Odisha, and has also undergone a Management Development Programme in Strategic Finance at IIM Lucknow..
+**Prasanna Kumar Acharya** — Chairman cum Managing Director (CMD). from: internal; age 54; experience: nearly three decades; qualifications: Bachelor's degree in Commerce (Honours) from Utkal University, Odisha; Bachelor of Laws (LLB) from M.S. Law College, Cuttack, Odisha; Master of Commerce from Ravenshaw University, Odisha; Master of Business Administration (MBA); Fellow Member of the Institute of Cost and Management Accountants of India; Associate Member of the Institute of Company Secretaries of India; Doctorate in Philosophy (Ph.D.) from Utkal University, Odisha; Management Development Programme in Strategic Finance at IIM Lucknow.
 
-The filing's own profile: “Dr. Prasanna Kumar Acharya assumed charge as the Chairman cum Managing Director (CMD) of NLC India Limited on 17.09.2026 at the Company's Corporate Office, Neyveli. Dr. Acharya is a seasoned professional with nearly three decades of rich and diverse experience across leading Indian organisations in the Power, Mining and Infrastructure sectors. Prior to assuming charge as CMD, he served as Director (Finance) of NLC India Limited. During his professional career, he has held key positions in organisations including GRIDCO, NTPC and Tata Power.”
+The filing's own profile: “Dr. Acharya is a seasoned professional with nearly three decades of rich and diverse experience across leading Indian organisations in the Power, Mining and Infrastructure sectors. Prior to assuming charge as CMD, he served as Director (Finance) of NLC India Limited. During his professional career, he has held key positions in organisations including GRIDCO, NTPC and Tata Power.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Director (Finance) | NLC India Limited | 2024 | 2026 |
+| Director (Finance) & CFO | NLC India Limited | 2024 | 2026 |
+| — | Chennai Metro Rail Limited (CMRL) | — | — |
 | key positions | GRIDCO | — | — |
 | key positions | NTPC (NTPC) | — | — |
 | key positions | Tata Power | — | — |

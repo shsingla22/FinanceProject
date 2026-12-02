@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director of the Company designated as 'Managing Director & Chief Executive Officer'** | Sudhir Sitapati (resignation; last day 2026-08-11) | Aasif Malbari (internal; from 2026-08-12) | effective | 2026-08-11 |
+| **Managing Director & Chief Executive Officer** | Sudhir Sitapati (resignation; last day 2026-08-11) | Aasif Malbari (internal; from 2026-08-12) | effective | 2026-08-11 |
 
 - **Why Sudhir Sitapati is leaving, in the filing's words:** “I feel that the task I had set for myself here is done and this is the right time to move on.”
-- In the documents: “The Board of Directors of Godrej Consumer Products Limited (GCPL) today announced the appointment of Aasif Malbari, currently Global Chief Financial Officer and President Godrej Africa, as Managing Director & Chief Executive Officer of GCPL, effective immediately.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +1 more
+- In the documents: “This is to inform you that Mr. Sudhir Sitapati (DIN: 09197063), Managing Director & Chief Executive Officer of the Company, vide his email dated August 10, 2026, has tendered his resignation from directorship (Managing Director & Chief Executive Officer) of the Company, with effect from August 11, 2026.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-10-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_07102026195229_SE_Scrutinizer_Report_Voting_Result-Signed.pdf) · [2026-09-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_07092026231405_SE_Notice_of_Postal_Ballot_11082026_Signed.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Cessation](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155900_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +7 more
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GODREJCP.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,033.00 on 2026-08-10 (the close before) → ₹870.75 on 2026-11-13: **-15.7%**; Nifty 500 -0.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,033.00 on 2026-08-10 (the close before) → ₹947.50 on 2026-11-26: **-8.3%**; Nifty 500 +1.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Sudhir Sitapati** — Managing Director of the Company designated as 'Managing Director & Chief Executive Officer', in the seat since FY2022 per the filing.
+**Sudhir Sitapati** — Managing Director & Chief Executive Officer, in the seat since FY2022 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,9 +57,9 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Aasif Malbari** — Managing Director of the Company designated as 'Managing Director & Chief Executive Officer'. from: internal; experience: three decades; qualifications: Chartered Accountant and Company Secretary who secured the All India First Rank in both the CA Intermediate and Final examinations. He is a graduate of Sydenham College, University of Mumbai..
+**Aasif Malbari** — Managing Director & Chief Executive Officer. from: internal; experience: three decades in the FMCG and auto industries; qualifications: Chartered Accountant and Company Secretary who secured the All India First Rank in both the CA Intermediate and Final examinations. He is a graduate of Sydenham College, University of Mumbai..
 
-The filing's own profile: “Aasif has spent three decades in the FMCG and auto industries, at GCPL, Tata Motors, and Hindustan Unilever. As Global CFO, he directly oversees business strategy and has played a critical role in partnering leadership teams across geographies to advance growth and strengthen performance. Aasif has delivered an outstanding transformation of GCPL's Africa business. The business has rapidly grown its margin-accretive FMCG portfolio, headlined by the highly successful launch of our air care category, while strengthening the legacy Hair Fashion business. This has resulted in EBITDA margins growing significantly, from ~9% in FY24 to ~15% in FY26. Prior to joining GCPL, Aasif served as Chief Financial Officer at Tata Passenger Electric Mobility and Director at Tata Motors Passenger Vehicles.”
+The filing's own profile: “Aasif has spent three decades in the FMCG and auto industries, at GCPL, Tata Motors, and Hindustan Unilever. As Global CFO, he directly oversees business strategy and has played a critical role in partnering leadership teams across geographies to advance growth and strengthen performance. Aasif has delivered an outstanding transformation of GCPL's Africa business. Prior to joining GCPL, Aasif served as Chief Financial Officer at Tata Passenger Electric Mobility and Director at Tata Motors Passenger Vehicles, where he played a key role in scaling the business significantly, including its reorganisation and a USD 1 billion fundraise in the electric vehicle business.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

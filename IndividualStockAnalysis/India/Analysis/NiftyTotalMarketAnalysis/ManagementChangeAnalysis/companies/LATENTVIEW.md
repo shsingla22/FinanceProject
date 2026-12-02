@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer** | Rajan Sethuraman (resignation; last day 2026-07-15) | Sonal Ramrakhiani (external; from 2026-07-15) | effective | 2026-07-15 |
+| **Chief Executive Officer (Key Managerial Personnel)** | Rajan Sethuraman (resignation; last day 2026-07-15) | Sonal Ramrakhiani (external; from 2026-07-15) | effective | 2026-07-15 |
 
-- **Why Rajan Sethuraman is leaving, in the filing's words:** “As LatentView prepares for its next chapter, I believe it is the right time to bring in fresh leadership to take the company forward while the business has strong momentum and stability.” Stays on as: Strategic Advisor to the Chief Executive Officer.
+- **Why Rajan Sethuraman is leaving, in the filing's words:** “As LatentView prepares for its next chapter, I believe it is the right time to bring in fresh leadership to take the company forward while the business has strong momentum and stability.” Stays on as: Strategic Advisor to the Chief Executive Officer (for up to six months).
 - In the documents: “Following a comprehensive evaluation by the NRC and Board members of the qualifications, experience, and potential contributions, the Board has appointed Ms. Sonal Ramrakhiani as the Chief Executive Officer (Senior Management Personnel) of the Company with effect from July 15, 2026.” — [2026-07-15 Appointment](https://nsearchives.nseindia.com/corporate/LATENTVIEW_15072026184010_SE_Intimation_Leadership_change_v2signed.pdf) · [2026-07-15 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/LATENTVIEW_ROID_91901_KMP_Doc.zip) · [2026-07-15 Cessation](https://nsearchives.nseindia.com/corporate/LATENTVIEW_15072026191507_SE_Intimation_Final_signed.pdf) · +1 more
 
 *All 10 filing(s) read for the seats:* [2026-08-01 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LATENTVIEW_01082026153542_SEIntimationBMOutcome_Signed.pdf) · [2026-08-01 Appointment](https://nsearchives.nseindia.com/corporate/LATENTVIEW_01082026155237_Appointment_of_Sonal_Signed.pdf) · [2026-07-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/LATENTVIEW_31072026191531_SEIntimationAGMProceedingsSigned.pdf) · [2026-07-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/LATENTVIEW_21072026124702_SE_Intimation_Reg_30_V2_Signed.pdf) · [2026-07-15 Appointment](https://nsearchives.nseindia.com/corporate/LATENTVIEW_15072026184010_SE_Intimation_Leadership_change_v2signed.pdf) · [2026-07-15 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/LATENTVIEW_ROID_91901_KMP_Doc.zip) · +4 more
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/LATENTVIEW.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹300.25 on 2026-07-14 (the close before) → ₹208.15 on 2026-11-13: **-30.7%**; Nifty 500 +2.3% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹300.25 on 2026-07-14 (the close before) → ₹194.34 on 2026-11-26: **-35.3%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Rajan Sethuraman** — Chief Executive Officer, in the seat since FY2020 per the filing.
+**Rajan Sethuraman** — Chief Executive Officer (Key Managerial Personnel), in the seat since FY2020 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,18 +57,19 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Sonal Ramrakhiani** — Chief Executive Officer. from: external; experience: over 24 years; qualifications: Post Graduate Diploma in Management from the Nirma Institute of Management.
+**Sonal Ramrakhiani** — Chief Executive Officer (Key Managerial Personnel). from: external; experience: over 24 years; qualifications: Post Graduate Diploma in Management from the Nirma Institute of Management; alumnus of the Tata Administrative Service (TAS) leadership program.
 
-The filing's own profile: “Ms. Sonal Ramrakhiani brings more than two decades of global leadership experience driving growth across industries, with a strong track record of scaling market-facing organizations, building trusted client partnerships, and converting emerging technology trends into sustainable business growth. Most recently, she led the Wipro Engineering Edge business unit in the Americas. An alumnus of the prestigious Tata Administrative Services (TAS), she has held several senior leadership roles across the Tata Group, including serving as Chief Operating Officer and President – Sales (Automotive) at Tata Technologies.”
+The filing's own profile: “Ms. Sonal Ramrakhiani is an accomplished C-suite business leader bringing over 24 years of extensive global experience in IT and ITES sales leadership, operations, and complete P&L management. She recently served as the Market Lead Americas 2 for Wipro Engineering Edge, driving strategic and operational leadership across diverse industry sectors. Prior to Wipro, she held pivotal executive roles at Tata Technologies, including Chief Operating Officer and President Sales for both the Global Automotive Vertical and the Americas territory. Her distinguished career also features senior leadership and management positions across prominent organizations, including Tata Consultancy Services, Tata Teleservices, and Titan Industries.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Market Lead Americas 2 | Wipro Engineering Edge | — | — |
+| Market Lead Americas 2 for Wipro Engineering Edge | Wipro (WIPRO) | — | — |
 | Chief Operating Officer and President Sales for both the Global Automotive Vertical and the Americas territory | Tata Technologies (TATATECH) | — | — |
 | senior leadership and management positions | Tata Consultancy Services (TCS) | — | — |
 | senior leadership and management positions | Tata Teleservices | — | — |
 | senior leadership and management positions | Titan Industries | — | — |
 | Director on the board | TCL North America Inc. | — | — |
+| Board Director | TechTown, Detroit | — | — |
 
 ### 5. On the calls
 

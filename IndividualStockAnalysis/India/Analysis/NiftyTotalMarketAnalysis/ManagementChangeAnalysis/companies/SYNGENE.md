@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer** | Peter Bains (resignation; last day 2026-06-30) | Siddharth Mittal (group company; from 2026-07-01) | effective | 2026-03-27 |
+| **Managing Director & Chief Executive Officer (a Key Managerial Personnel)** | Peter Bains (resignation; last day 2026-06-30) | Siddharth Mittal (group company; from 2026-07-01) | effective | 2026-03-27 |
 
 - **Why Peter Bains is leaving, in the filing's words:** “Further to our recent discussions regarding leadership succession and CEO transition, I hereby tender my resignation as Managing Director and Chief Executive Officer of Syngene International Limited with effect closing business hours of June 30, 2026”
-- In the documents: “Appointment of Mr. Siddharth Mittal as an Additional Director, designated as Managing Director & Chief Executive Officer (a Key Managerial Personnel) of the Company and a member of the Executive Committee, effective July 01, 2026, subject to the approval of the shareholders of the Company.” — [2026-07-03 Updates](https://nsearchives.nseindia.com/corporate/SYNGENE2_03072026171724_SEIntimationPBResignation.pdf) · [2026-07-01 Press Release](https://nsearchives.nseindia.com/corporate/SYNGENE2_01072026173255_PR_SM.pdf) · [2026-04-29 General Updates](https://nsearchives.nseindia.com/corporate/SYNGENE2_29042026190743_Materialitydisclosure.pdf) · +1 more
+- In the documents: “Siddharth succeeds Peter Bains, who completed his tenure as Managing Director & CEO on 30 June 2026.” — [2026-07-03 Updates](https://nsearchives.nseindia.com/corporate/SYNGENE2_03072026171724_SEIntimationPBResignation.pdf) · [2026-07-01 Press Release](https://nsearchives.nseindia.com/corporate/SYNGENE2_01072026173255_PR_SM.pdf) · [2026-04-29 General Updates](https://nsearchives.nseindia.com/corporate/SYNGENE2_29042026190743_Materialitydisclosure.pdf) · +1 more
 
 *All 10 filing(s) read for the seats:* [2026-10-27 Change in Management](https://nsearchives.nseindia.com/corporate/SYNGENE2_27102026201706_SEDisclosureSMPKMP_Signed.pdf) · [2026-10-27 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/SYNGENE_ROID_102006_KMP_Doc.zip) · [2026-09-21 Resignation](https://nsearchives.nseindia.com/corporate/SYNGENE2_21092026224924_SEDisclosure_Sept212026.pdf) · [2026-09-21 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/SYNGENE_ROID_98731_KMP_Doc.zip) · [2026-07-29 Press Release](https://nsearchives.nseindia.com/corporate/SYNGENE2_29072026180827_PRJuly292026.pdf) · [2026-07-03 Updates](https://nsearchives.nseindia.com/corporate/SYNGENE2_03072026171724_SEIntimationPBResignation.pdf) · +4 more
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SYNGENE.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹418.75 on 2026-03-25 (the close before) → ₹444.30 on 2026-11-13: **+6.1%**; Nifty 500 +10.5% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹418.75 on 2026-03-25 (the close before) → ₹444.00 on 2026-11-26: **+6.0%**; Nifty 500 +12.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Peter Bains** — Managing Director & Chief Executive Officer, date of taking the seat not on file.
+**Peter Bains** — Managing Director & Chief Executive Officer (a Key Managerial Personnel), date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -57,26 +57,14 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Siddharth Mittal** — Managing Director & Chief Executive Officer. from: group company; experience: close to three decades of business leadership experience.
+**Siddharth Mittal** — Managing Director & Chief Executive Officer (a Key Managerial Personnel). from: group company; experience: close to three decades of business leadership experience; over two decades of experience in strategic finance, M&A, and general management.
 
-The filing's own profile: “Prior to this appointment, Mr. Siddharth Mittal served as Managing Director and CEO of Biocon Limited. He joined the Company in May 2013 and served as President & Chief Financial Officer until November 2019. He brings over two decades of experience in strategic finance, M&A, and general management. During his tenure, he contributed to the growth of the biosimilars business and its transition into Biocon Biologics in 2019. Under Siddharth's leadership, Biocon moved decisively into complex peptides and GLP-1 therapies, stepping into one of the most strategically significant segments in modern pharma. He also led the Company's entry into the Generic Formulations segment, building a portfolio of over 20 products across global markets.”
+The filing's own profile: “Prior to this appointment, Mr. Siddharth Mittal served as Managing Director and CEO of Biocon Limited. He joined the Company in May 2013 and served as President & Chief Financial Officer until November 2019. He brings over two decades of experience in strategic finance, M&A, and general management. During his tenure, he contributed to the growth of the biosimilars business and its transition into Biocon Biologics in 2019.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Managing Director and Chief Executive Officer | Biocon Limited (BIOCON) | 2019 | — |
+| Managing Director and Chief Executive Officer | Biocon Limited (BIOCON) | — | — |
 | President & Chief Financial Officer | Biocon Limited (BIOCON) | 2013 | 2019 |
-
-Results of **Biocon Limited** while they were Managing Director and Chief Executive Officer there (the filing's profile):
-
-| Mar 2019 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 5,514 | 16,927 | +17.4% a year over 7 years |
-| Operating profit (₹ cr) | 1,394 | 3,471 | +13.9% a year over 7 years |
-| PAT (₹ cr) | 1,003 | 369 | -13.3% a year over 7 years |
-| Operating profit margin (%) | 25.3 | 20.5 | -4.8 pts |
-| ROCE (%) | 13.0 | 4.0 | -9.0 pts |
-| ROE (%) | 16.4 | 1.1 | -15.3 pts |
-| Borrowings (₹ cr) | 2,422 | 15,434 | +13,012 |
 
 Results of **Biocon Limited** while they were President & Chief Financial Officer there (the filing's profile):
 

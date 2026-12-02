@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Key Managerial Personnel of the Company** | — (new seat) | Satyaki Ghosh (external; from 2026-01-19) | effective | 2026-01-19 |
+| **Chief Executive Officer and Key Managerial Personnel** | — (new seat) | Satyaki Ghosh (external; from 2026-01-19) | effective | 2026-01-19 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “This is to inform that the Board of Directors at their meeting held today, i.e., January 19, 2026, have approved the appointment of Mr. Satyaki Ghosh as the Chief Executive Officer and Key Managerial Personnel of the Company effective from January 19, 2026.” — [2026-05-06 Appointment](https://nsearchives.nseindia.com/corporate/RLL_06052026195701_RLLSEIntimationWTDsigned.pdf) · [2026-05-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RLL_06052026200517_RLLSEIntimationWTDsigned.pdf) · [2026-01-19 Appointment](https://nsearchives.nseindia.com/corporate/RLL_19012026150951_RLLCEOappointmentsigned.pdf) · +1 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RAYMONDLSL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,036.40 on 2026-01-02 (the close before) → ₹552.95 on 2026-11-13: **-46.6%**; Nifty 500 -1.5% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,036.40 on 2026-01-02 (the close before) → ₹541.70 on 2026-11-26: **-47.7%**; Nifty 500 -0.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -45,15 +45,15 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Satyaki Ghosh** — Chief Executive Officer and Key Managerial Personnel of the Company. from: external; experience: over 25 years.
+**Satyaki Ghosh** — Chief Executive Officer and Key Managerial Personnel. from: external; experience: over 25 years.
 
-The filing's own profile: “Mr. Satyaki Ghosh is an accomplished business leader with over 25 years of experience across FMCG, textiles, retail, and consumer businesses, with deep expertise spanning both B2B and B2C environments. He joins Raymond Lifestyle Limited from the Aditya Birla Group, where he most recently served as Chief Executive Officer – Cellulosic Fashion Yarn, Grasim Industries, leading a large, manufacturing-intensive business with a strong focus on operational excellence, sustainability, and profitable growth. Prior to this role, he served as Chief Executive Officer – Domestic Textiles at the Aditya Birla Group and also led the Thai Acrylic Fibre business, overseeing multi-country operations and complex global manufacturing footprints.”
+The filing's own profile: “Mr. Satyaki Ghosh is an accomplished business leader with over 25 years of experience across FMCG, textiles, retail, and consumer businesses, with deep expertise spanning both B2B and B2C environments. He joins Raymond Lifestyle Limited from the Aditya Birla Group, where he most recently served as Chief Executive Officer – Cellulosic Fashion Yarn, Grasim Industries, leading a large, manufacturing-intensive business with a strong focus on operational excellence, sustainability, and profitable growth.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Chief Executive Officer – Cellulosic Fashion Yarn | Grasim Industries, Aditya Birla Group | — | — |
+| Chief Executive Officer – Cellulosic Fashion Yarn | Grasim Industries (Aditya Birla Group) | — | — |
 | Chief Executive Officer – Domestic Textiles | Aditya Birla Group | — | — |
-| led the business | Thai Acrylic Fibre | — | — |
+| led the Thai Acrylic Fibre business | Thai Acrylic Fibre (Aditya Birla Group) | — | — |
 | Director – Consumer Products Division | L’Oréal India | — | — |
 | leadership role | PepsiCo India | — | — |
 | leadership role | Spencer’s Retail | — | — |

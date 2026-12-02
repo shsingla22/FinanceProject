@@ -11,7 +11,7 @@
 | **Chief Executive Officer** | Satendra Singh (moved to another role in the company or group; last day 2026-06-26) | Jaidit Singh Brar (external; from 2026-06-29) | effective | 2026-06-26 |
 
 - **Why Satendra Singh is leaving, in the filing's words:** “Mr. Satendra Singh, Chief Executive Officer of the Company is moving into a new role of Senior Operating Director.” Stays on as: Senior Operating Director.
-- In the documents: “The Board appointed Mr. Jaidit Singh Brar as the Chief Executive Officer of Syrma SGS, effective June 26, 2026.” — [2026-07-29 Press Release](https://nsearchives.nseindia.com/corporate/SYRMASGS_29072026164710_PressRelease29072026Signed.pdf) · [2026-06-26 Change in Management](https://nsearchives.nseindia.com/corporate/SYRMASGS_26062026190657_SEDisclosureCEO260626.pdf)
+- In the documents: “Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that the Board of Directors of the Company at its meeting held today i.e. June 26, 2026 on recommendation of the Nomination and Remuneration Committee has appointed Mr. Jaidit Singh Brar, as the Chief Executive Officer of the Company.” — [2026-07-29 Press Release](https://nsearchives.nseindia.com/corporate/SYRMASGS_29072026164710_PressRelease29072026Signed.pdf) · [2026-06-26 Change in Management](https://nsearchives.nseindia.com/corporate/SYRMASGS_26062026190657_SEDisclosureCEO260626.pdf)
 
 *All 2 filing(s) read for the seats:* [2026-07-29 Press Release](https://nsearchives.nseindia.com/corporate/SYRMASGS_29072026164710_PressRelease29072026Signed.pdf) · [2026-06-26 Change in Management](https://nsearchives.nseindia.com/corporate/SYRMASGS_26062026190657_SEDisclosureCEO260626.pdf)
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SYRMA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,440.50 on 2026-06-25 (the close before) → ₹1,504.10 on 2026-11-13: **+4.4%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,440.50 on 2026-06-25 (the close before) → ₹1,479.00 on 2026-11-26: **+2.7%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,15 +57,15 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Jaidit Singh Brar** — Chief Executive Officer. from: external; experience: over 25 years; qualifications: MBA-IIM Calcutta.
+**Jaidit Singh Brar** — Chief Executive Officer. from: external; experience: over 25 years; qualifications: MBA from IIM Calcutta.
 
 The filing's own profile: “Mr. Jaidit is an MBA from IIM Calcutta and Ex-Senior Partner McKinsey & Company. Currently acting as Independent Director on the Boards of Exide Industries and Tenneco Clean Air; working closely with the management on scaling up new businesses and IPO. He has over 25 years of experience with extensive exposure to multiple P&L impacts, Turnaround and transformation projects at McKinsey, he brings a well-rounded perspective on driving growth and change across diverse business functions and geographies.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Senior Partner | McKinsey & Company | — | — |
-| Independent Director | Exide Industries (EXIDEIND) | — | — |
-| Independent Director | Tenneco Clean Air (TENNIND) | — | — |
+| Independent Director (stated as current) | Exide Industries (EXIDEIND) | — | — |
+| Independent Director (stated as current) | Tenneco Clean Air (TENNIND) | — | — |
 
 ### 5. On the calls
 

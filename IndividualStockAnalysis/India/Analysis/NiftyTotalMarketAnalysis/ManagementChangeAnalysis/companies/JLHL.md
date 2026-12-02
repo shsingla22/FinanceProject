@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman & Managing Director** | Ajay Thakker (moved to another role in the company or group; last day 2026-07-17) | — not named | seat vacant — no successor named | 2026-06-22 |
+| **Chairman & Managing Director** | Ajay Thakker (moved to another role in the company or group; last day 2026-07-16) | — not named | effective | 2026-06-22 |
 
-- **Why Ajay Thakker is leaving, in the filing's words:** “appointment with change in designation of Dr. Ajay Thakker (DIN: 00120887) from Chairman & Managing Director to Chairman & Whole Time Director of the Company” Stays on as: Chairman & Whole Time Director for a period of 5 (five) years commencing from 17th July, 2026 to 16th July, 2031.
-- In the documents: “To approve appointment with change in designation and remuneration of Dr. Ajay Thakker (DIN:- 00120887) as Chairman & Whole Time Director with effect from 17th July, 2026.” — [2026-06-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/JUPITER2023_22062026133013_JLHL_24_AGM_NOTICE.pdf)
+- **Why Ajay Thakker is leaving, in the filing's words:** “not stated” Stays on as: Chairman & Whole Time Director (17th July, 2026 to 16th July, 2031).
+- In the documents: “To approve appointment with change in designation and remuneration of Dr. Ajay Thakker (DIN:-00120887) as Chairman & Whole Time Director with effect from 17th July, 2026.” — [2026-06-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/JUPITER2023_22062026133013_JLHL_24_AGM_NOTICE.pdf)
 
 *All 5 filing(s) read for the seats:* [2026-07-31 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/JUPITER2023_31072026165938_Board_outcome_31-07-2026.pdf) · [2026-07-31 Appointment](https://nsearchives.nseindia.com/corporate/JUPITER2023_31072026170122_Board_outcome_31-07-2026.pdf) · [2026-07-31 Adoption of new line(s) of busine…](https://nsearchives.nseindia.com/corporate/JUPITER2023_31072026170658_Board_outcome_31-07-2026.pdf) · [2026-06-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/JUPITER2023_22062026133013_JLHL_24_AGM_NOTICE.pdf) · [2026-05-18 Resignation](https://nsearchives.nseindia.com/corporate/JUPITER2023_18052026151546_JLHL_Resignation_Sivasis_Sen.pdf)
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/JLHL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,326.50 (2026-05-15) and ₹284.80 (2026-11-13) — not comparable: the price moved by more than a split or demerger would explain away — check for a corporate action.
+**Share price since the announcement:** ₹1,326.50 (2026-05-15) and ₹298.00 (2026-11-26) — not comparable: the price moved by more than a split or demerger would explain away — check for a corporate action.
 
 ### 3. Track record — the outgoing management
 

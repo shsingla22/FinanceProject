@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Executive Chairman and Group Chief Executive Officer** | Vivek Sharma (resignation; last day 2026-04-30) | Umang Vohra (external; from 2026-05-01) | effective | 2026-04-27 |
+| **Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026)** | Vivek Sharma (resignation; last day 2026-04-30) | Umang Vohra (external; from 2026-05-01) | effective | 2026-04-27 |
 
-- **Why Vivek Sharma is leaving, in the filing's words:** “who steps down as Executive Chairman for personal reasons” Stays on as: Special Advisor to the Company, to help transition the business effectively and drive continuity over the next 9 (nine) months.
-- In the documents: “Cohance Lifesciences Limited ( BSE: 543064 | NSE: COHANCE ), a technology-driven, integrated CDMO platform specializing in complex chemistry, ADCs, oligonucleotides, advanced API development and performance materials, today announced the appointment of Umang Vohra as Executive Chairman, effective May 1, 2026 and Group CEO, effective May 20, 2026.” — [2026-06-18 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/COHANCE_ROID_90086_KMP_Doc.zip) · [2026-06-17 Resignation](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_17062026223122_Cohance_Disclosure_17Jun26_.pdf) · [2026-04-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_27042026085659_Cohance_BM_Outcome_27042026_.pdf) · +1 more
+- **Why Vivek Sharma is leaving, in the filing's words:** “steps down as Executive Chairman for personal reasons” Stays on as: Special Advisor to the Company for the next 9 (nine) months.
+- In the documents: “Mr. Vohra succeeds Mr. Vivek Sharma, who steps down as Executive Chairman for personal reasons .” — [2026-06-18 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/COHANCE_ROID_90086_KMP_Doc.zip) · [2026-06-17 Resignation](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_17062026223122_Cohance_Disclosure_17Jun26_.pdf) · [2026-04-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_27042026085659_Cohance_BM_Outcome_27042026_.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-10-12 General Updates](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_12102026194926_SE_disclosure_CG_Approval_Umang_Vohra.pdf) · [2026-10-09 Appointment](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_09102026201959_Cohance_Outcome_BM_09102026.pdf) · [2026-09-03 Committee Meeting Updates](https://nsearchives.nseindia.com/corporate/SUVENPHARMSUSHEEL_03092026195023_Cohance_Disclosure_Reg_30_3Sep2026_.pdf) · [2026-06-18 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/COHANCE_ROID_90086_KMP_Doc.zip) · [2026-06-17 Resignation](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_17062026223122_Cohance_Disclosure_17Jun26_.pdf) · [2026-04-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_27042026085659_Cohance_BM_Outcome_27042026_.pdf) · +3 more
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/COHANCE.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹360.10 on 2026-04-24 (the close before) → ₹458.60 on 2026-11-13: **+27.4%**; Nifty 500 +5.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹360.10 on 2026-04-24 (the close before) → ₹502.60 on 2026-11-26: **+39.6%**; Nifty 500 +6.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Vivek Sharma** — Executive Chairman and Group Chief Executive Officer, in the seat since FY2025 per the annual reports on file.
+**Vivek Sharma** — Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026), in the seat since FY2025 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,9 +57,9 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Umang Vohra** — Executive Chairman and Group Chief Executive Officer. from: external; experience: a career spanning more than three decades.
+**Umang Vohra** — Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026). from: external; experience: more than three decades.
 
-The filing's own profile: “Mr. Vohra is one of the most accomplished leaders in the pharmaceutical industry. Over a career spanning more than three decades, he has led large, complex, global businesses through periods of strategic transformation while maintaining an unwavering focus on customers, quality and operational excellence. Most recently, as CEO and Managing Director of Cipla Limited, Mr. Vohra led the company's transformation over the last decade to build a diversified global pharmaceutical enterprise. Having worked in and transformed two very large and respected Pharma companies in India, Mr. Vohra brings an owner-mindset and vast experience in business to the Cohance platform.”
+The filing's own profile: “Mr. Vohra is one of the most accomplished leaders in the pharmaceutical industry. Over a career spanning more than three decades, he has led large, complex, global businesses through periods of strategic transformation while maintaining an unwavering focus on customers , quality and operational excellence. Most recently, as CEO and Managing Director of Cipla Limited, Mr. Vohra led the company’s transformation over the last decade to build a diversified global pharmaceutical enterprise.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

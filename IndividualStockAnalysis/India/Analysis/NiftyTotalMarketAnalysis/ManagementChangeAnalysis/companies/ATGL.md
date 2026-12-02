@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer (Key Managerial Personnel)** | Suresh P Manglani (moved to another role in the company or group; last day 2026-05-21) | Sanjay Pandita (external; from 2026-05-22) | effective | 2026-05-21 |
+| **Chief Executive Officer (Key Managerial Personnel)** | Suresh P. Manglani (moved to another role in the company or group; last day 2026-05-21) | Sanjay Pandita (external; from 2026-05-22) | effective | 2026-05-21 |
 
-- **Why Suresh P Manglani is leaving, in the filing's words:** “as a part of Company’s succession planning and leadership transition” Stays on as: Executive Director.
+- **Why Suresh P. Manglani is leaving, in the filing's words:** “as a part of Company’s succession planning and leadership transition” Stays on as: Executive Director (until cessation upon superannuation from close of business hours on 2026-10-31).
 - In the documents: “Appointment of Mr. Sanjay Pandita as the Chief Executive Officer (Key Managerial Personnel) of the Company with effect from May 22, 2026.” — [2026-09-03 Change in Management](https://nsearchives.nseindia.com/corporate/ATGL2024_03092026140903_ATGL_Disclosure_SE_Appt_CFO_03092026.pdf) · [2026-05-21 Change in Management](https://nsearchives.nseindia.com/corporate/ATGL2024_21052026191953_ATGL_SE_BM_Outcome_21052026.pdf) · [2026-03-30 General Updates](https://nsearchives.nseindia.com/corporate/ATGL2024_30032026195733_ATGL_Intimation_Reg_30_5_300326.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-10-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ATGL2024_22102026153313_ATGL_Outcome_22102026.pdf) · [2026-10-22 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ATGL2024_22102026153756_ATGL_Outcome_22102026.pdf) · [2026-10-22 Cessation](https://nsearchives.nseindia.com/corporate/ATGL2024_22102026153930_ATGL_Outcome_22102026.pdf) · [2026-09-03 Change in Management](https://nsearchives.nseindia.com/corporate/ATGL2024_03092026140903_ATGL_Disclosure_SE_Appt_CFO_03092026.pdf) · [2026-05-21 Change in Management](https://nsearchives.nseindia.com/corporate/ATGL2024_21052026191953_ATGL_SE_BM_Outcome_21052026.pdf) · [2026-03-30 General Updates](https://nsearchives.nseindia.com/corporate/ATGL2024_30032026195733_ATGL_Intimation_Reg_30_5_300326.pdf) · +3 more
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ATGL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹568.75 on 2025-12-19 (the close before) → ₹575.40 on 2026-11-13: **+1.2%**; Nifty 500 +0.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹568.75 on 2025-12-19 (the close before) → ₹547.70 on 2026-11-26: **-3.7%**; Nifty 500 +1.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Suresh P Manglani** — Chief Executive Officer (Key Managerial Personnel), in the seat since FY2019 per the filing.
+**Suresh P. Manglani** — Chief Executive Officer (Key Managerial Personnel), in the seat since FY2019 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,16 +57,16 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Sanjay Pandita** — Chief Executive Officer (Key Managerial Personnel). from: external; experience: over 25 years; qualifications: An engineering professional by qualification, Mr. Pandita holds a B.Tech degree, a Diploma in Mechanical Engineering, and a Post Graduate qualification in Executive Business Management from Indian Institute of Management Kolkata..
+**Sanjay Pandita** — Chief Executive Officer (Key Managerial Personnel). from: external; experience: over 25 years; qualifications: B.Tech degree, a Diploma in Mechanical Engineering, and a Post Graduate qualification in Executive Business Management from Indian Institute of Management Kolkata.
 
-The filing's own profile: “Mr. Sanjay Pandita is an accomplished energy industry leader with over 25 years of extensive experience across Natural Gas, LNG, LPG and emerging low-carbon energy solutions. He is recognized for building and scaling businesses, driving profitable growth, and leading large commercial and operational transformations within India’s evolving energy landscape. Prior to his current role at RIL/Jiobp Mobility solutions, he held leadership positions with Mahanagar Gas Limited and Gujarat Gas Limited, where he was instrumental in driving commercial growth, customer expansion, and strategic business initiatives. Earlier, he worked with Nayara Energy, where he developed strong expertise in fuel retailing and sales management.”
+The filing's own profile: “Mr. Sanjay Pandita is an accomplished energy industry leader with over 25 years of extensive experience across Natural Gas, LNG, LPG and emerging low-carbon energy solutions. He is recognized for building and scaling businesses, driving profitable growth, and leading large commercial and operational transformations within India’s evolving energy landscape.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| leadership position | RIL/Jiobp Mobility solutions | — | — |
+| not stated (described as his current role at the time of appointment) | RIL/Jiobp Mobility solutions | — | — |
 | leadership positions | Mahanagar Gas Limited (MGL) | — | — |
 | leadership positions | Gujarat Gas Limited | — | — |
-| fuel retailing and sales management | Nayara Energy | — | — |
+| not stated (fuel retailing and sales management) | Nayara Energy | — | — |
 
 ### 5. On the calls
 

@@ -722,7 +722,7 @@ def test_a_promoter_who_stays_is_never_shown_as_leaving(tmp_path):
          "ownership": {**o, "mode": "scheme of arrangement", "announced_on": "2026-07-01"}, "financials": {}}
     row = AZ.ownership_list([c])[2]
     assert ("| New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | Merger / scheme | "
-            "the Moopen family (Dr. Azad Moopen and family), 40.39% → 24.08% | 40.39% → 53.79% |") in row
+            "the Moopen family (Dr. Azad Moopen and family): **24.08%** (was 40.39%) | 40.39% → 53.79% |") in row
     block = "\n".join(AZ.structure_block(c))
     assert "- **Leaving as promoter:** nobody" in block and "- **Staying as promoter:** the Moopen family" in block
     # a promoter leaves and nobody arrives (EPL sold to the market; India Shelter's founder reclassified): a promoter exit
@@ -849,3 +849,25 @@ def test_final_holdings_and_the_route_of_acquisition(tmp_path):
     o4 = _own(tmp_path, "Acquirer Limited bought the shares of Founder A.", verdict="change_of_control", leaving=[two[0]], staying=[],
               arriving=[{"name": "Acquirer Limited", "stake_after": "20%"}], final_holding={"outgoing": "0%", "incoming": "47.3%"})
     assert o4["checks"]["final_holdings_in_record"] is False
+
+
+def test_two_holders_of_like_name_are_not_one_and_long_lists_stay_short(tmp_path):
+    """Siemens Ltd.: Siemens Energy's vehicles leave and Siemens AG's stay —
+    two owners whose names begin alike, so the leaving one is not folded
+    into the staying one. And a cell names at most three owners, each with
+    at most two vehicles, and never cuts a name."""
+    o = _own(tmp_path, "Siemens Energy Holdco B.V. transferred its shares to Siemens International Holding B.V. and asked to be reclassified.", verdict="promoter_exit",
+             leaving=[{"name": "Siemens Energy Holdco B.V.", "ultimate_owner": "Siemens Energy", "stake_before": "5.00%", "stake_after": "Nil"},
+                      {"name": "Siemens Energy Holding B.V.", "ultimate_owner": "Siemens Energy", "stake_before": "1.00%", "stake_after": "Nil"}],
+             staying=[{"name": "Siemens International Holding B.V.", "ultimate_owner": "Siemens AG", "stake_before": "47.70%", "stake_after": "51.77%"},
+                      {"name": "Siemens Aktiengesellschaft", "ultimate_owner": "Siemens AG", "stake_before": "18.00%", "stake_after": "not stated"}],
+             arriving=[], final_holding={"outgoing": "0%", "staying": "75.0%"}, acquired_by=["other", "reclassification of promoters as public"])
+    assert [x["name"] for x in o["leaving"]] == ["Siemens Energy Holdco B.V.", "Siemens Energy Holding B.V."] and o["leaving_pct"] == 6.0
+    assert AZ.owners_names(o["leaving"]) == "Siemens Energy"                 # the vehicles' names only repeat the owner's
+    assert AZ.final_cell(o, "outgoing") == "**0%** (was 6%)"
+    assert AZ.staying_cell(o) == "Siemens AG (Siemens International Holding B.V.; Siemens Aktiengesellschaft): **75%** (was 65.7%)"
+    many = [{"name": f"Holder {k}", "ultimate_owner": f"Family {k}"} for k in "ABCDE"]
+    assert AZ.owners_names(many, most=3) == "Family A (Holder A); Family B (Holder B); Family C (Holder C); and 2 others"
+    long = {"name": "Aayush Madhusudan Agrawal, Aayush Agrawal Trust, Inspira Foodworks Private Limited and Inspira Agro Trading LLC", "ultimate_owner": "Inspira Global (Agrawal family)"}
+    assert AZ.owners_names([{"name": "Lenexis Foodworks Private Limited", "ultimate_owner": "Inspira Global (Agrawal family)"}, long]) == \
+        "Inspira Global (Lenexis Foodworks Private Limited; Aayush Madhusudan Agrawal and others)"

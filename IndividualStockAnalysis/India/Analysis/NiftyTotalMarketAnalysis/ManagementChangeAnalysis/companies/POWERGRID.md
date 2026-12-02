@@ -11,7 +11,7 @@
 | **Chairman & Managing Director (CMD)** | Ravindra Kumar Tyagi (retirement; last day 2026-03-31) | Burra Vamsi Rama Mohan (internal; from 2026-04-01) | effective | 2026-04-01 |
 
 - **Why Ravindra Kumar Tyagi is leaving, in the filing's words:** “consequent upon attaining the age of superannuation, Dr. Ravindra Kumar Tyagi, (DIN: 09632316) Chairman & Managing Director (CMD), POWERGRID, has ceased to be the CMD of POWERGRID w.e.f. 31st March, 2026”
-- In the documents: “Shri Vamsi has assumed the charge of the post of CMD of Power Grid Corpor ation of India Limited with effect from 01st April, 2026.” — [2026-04-06 Change in Director(s)](https://nsearchives.nseindia.com/corporate/POWERGRID1_06042026220329_BSENSEReg30AddCharge.pdf) · [2026-04-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/POWERGRID1_01042026102949_BSENSERKTyagi.pdf) · [2026-04-01 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_01042026103104_BSENSEVamsisir.pdf) · +1 more
+- In the documents: “Shri Vamsi has assumed the charge of the post of CMD of Power Grid Corporation of India Limited with effect from 01st April, 2026.” — [2026-04-06 Change in Director(s)](https://nsearchives.nseindia.com/corporate/POWERGRID1_06042026220329_BSENSEReg30AddCharge.pdf) · [2026-04-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/POWERGRID1_01042026102949_BSENSERKTyagi.pdf) · [2026-04-01 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_01042026103104_BSENSEVamsisir.pdf) · +1 more
 
 *All 22 filing(s) read for the seats:* [2026-09-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_30092026195726_BSENSEReg30dt30092026_Final.pdf) · [2026-09-30 Appointment](https://nsearchives.nseindia.com/corporate/POWERGRID1_30092026200406_BSENSEReg30dt30092026_Final.pdf) · [2026-08-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_20082026133050_BSENSEReg30dt20082026Outcome.pdf) · [2026-08-20 Cessation](https://nsearchives.nseindia.com/corporate/POWERGRID1_20082026134236_BSENSEReg30dt20082026Outcome.pdf) · [2026-08-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/POWERGRID1_18082026153656_BSENSEReg30dt18082026.pdf) · [2026-08-18 Appointment](https://nsearchives.nseindia.com/corporate/POWERGRID1_18082026154055_BSENSEReg30dt18082026.pdf) · +16 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/POWERGRID.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹296.10 on 2026-03-30 (the close before) → ₹257.45 on 2026-11-13: **-13.1%**; Nifty 500 +15.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹296.10 on 2026-03-30 (the close before) → ₹266.95 on 2026-11-26: **-9.8%**; Nifty 500 +17.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -59,13 +59,13 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Burra Vamsi Rama Mohan** — Chairman & Managing Director (CMD). from: internal; experience: over 33 years; qualifications: graduate in Engineering and holds a Post Graduate Diploma in Planning & Project Management along with a Post Graduate Diploma in Management from the Management Development Institute (MDI, Gurugram).
+**Burra Vamsi Rama Mohan** — Chairman & Managing Director (CMD). from: internal; experience: over 33 years; qualifications: graduate in Engineering; Post Graduate Diploma in Planning & Project Management; Post Graduate Diploma in Management from the Management Development Institute (MDI, Gurugram); Harvard Manage Mentor (HMM) Program; advanced management programmes at the Indian School of Business (ISB), Hyderabad.
 
-The filing's own profile: “Shri Burra Vamsi Rama Mohan has taken over the charge of Chairman and Managing Director of Power Grid Corporation of India Limited (POWERGRID), a Maharatna Central Public Sector Undertaking under the Ministry of Power, Government of India. Prior to his elevation, he served as Director (Projects) at POWERGRID. With over 33 years of rich and diverse experience in the power transmission and telecom sectors, Shri Vamsi has held several key leadership, policy-making, and strategic roles at both regional and corporate level in POWERGRID. His professional expertise spans a wide range of critical business domains, including Projects, Procurement, Commercial, Regulatory Affairs, Asset Management, and Telecom.”
+The filing's own profile: “With over 33 years of rich and diverse experience in the power transmission and telecom sectors, Shri Vamsi has held several key leadership, policy-making, and strategic roles at both regional and corporate level in POWERGRID. His professional expertise spans a wide range of critical business domains, including Projects, Procurement, Commercial, Regulatory Affairs, Asset Management, and Telecom.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Director (Projects) | POWERGRID | — | 2026 |
+| Director (Projects) | Power Grid Corporation of India Limited (POWERGRID) | — | 2026 |
 | CEO | POWERGRID Teleservices Limited | — | — |
 
 ### 5. On the calls

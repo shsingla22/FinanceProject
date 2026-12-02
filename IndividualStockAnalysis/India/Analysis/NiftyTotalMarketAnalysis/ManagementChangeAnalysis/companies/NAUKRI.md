@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director and Chief Executive Officer (incoming designated 'Executive Vice Chairman, Managing Director and Group Chief Executive Officer')** | Hitesh Oberoi (resignation; last day 2026-12-02) | Sanjeev Bikhchandani (internal; from 2026-12-03) | announced, not yet effective | 2026-10-28 |
+| **Executive Vice Chairman, Managing Director and Group Chief Executive Officer (Key Managerial Personnel)** | Hitesh Oberoi (resignation; last day 2026-12-02) | Sanjeev Bikhchandani (internal; from 2026-12-03) | announced, not yet effective | 2026-10-28 |
 
-- **Why Hitesh Oberoi is leaving, in the filing's words:** “in order to devote more time to his personal interests in education, entrepreneurship, institution building, investing and philanthropy, as well as to spend more time with his family” Stays on as: Additional Director, designated as a Non-Executive, Non-Independent Director under the Promoter Category, with effect from December 3, 2026, subject to approval of the members.
-- In the documents: “The Board has approved the appointment of Mr. Sanjeev Bikhchandani, Founder and Vice Chairman of Info Edge, as Executive Vice Chairman, Managing Director and Group Chief Executive Officer, with effect from December 3, 2026, subject to shareholders’ approval.” — [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135116_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135445_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Change in Management](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135727_IEIL_SE_Intimation_MD_and_CEO.pdf) · +1 more
+- **Why Hitesh Oberoi is leaving, in the filing's words:** “in order to devote more time to his personal interests in education, entrepreneurship, institution building, investing and philanthropy, as well as to spend more time with his family” Stays on as: Additional Director, designated as a Non-Executive, Non-Independent Director under the Promoter Category, with effect from December 3, 2026, subject to the approval of the members.
+- In the documents: “The Board of Directors took note of the decision of Mr. Hitesh Oberoi (DIN: 01189953) to step down from his positions as Managing Director and Chief Executive Officer (Key Managerial Personnel) of the Company, with effect from the close of business hours on December 2, 2026, after nearly 27 years with Info Edge.” — [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135116_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135445_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Change in Management](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135727_IEIL_SE_Intimation_MD_and_CEO.pdf) · +1 more
 
 *All 32 filing(s) read for the seats:* [2026-11-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/NAUKRI2_13112026131839_SE_OutcomeofPostalBallot_Nov2026.pdf) · [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135116_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135445_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Change in Management](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026135727_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Appointment](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026140137_IEIL_SE_Intimation_MD_and_CEO.pdf) · [2026-10-28 Appointment](https://nsearchives.nseindia.com/corporate/NAUKRI2_28102026140414_IEIL_SE_Intimation_MD_and_CEO.pdf) · +26 more
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NAUKRI.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹978.85 on 2026-06-25 (the close before) → ₹1,187.60 on 2026-11-13: **+21.3%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹978.85 on 2026-06-25 (the close before) → ₹1,229.00 on 2026-11-26: **+25.6%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Hitesh Oberoi** — Managing Director and Chief Executive Officer (incoming designated 'Executive Vice Chairman, Managing Director and Group Chief Executive Officer'), in the seat since FY2025 per the annual reports on file.
+**Hitesh Oberoi** — Executive Vice Chairman, Managing Director and Group Chief Executive Officer (Key Managerial Personnel), in the seat since FY2025 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,11 +57,13 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Sanjeev Bikhchandani** — Managing Director and Chief Executive Officer (incoming designated 'Executive Vice Chairman, Managing Director and Group Chief Executive Officer'). from: internal.
+**Sanjeev Bikhchandani** — Executive Vice Chairman, Managing Director and Group Chief Executive Officer (Key Managerial Personnel). from: internal.
+
+The filing's own profile: “As Founder, Sanjeev brings a deep understanding of Info Edge’s businesses, culture and values, together with a strong entrepreneurial orientation and a long-term perspective on value creation. Sanjeev has played a leading role in shaping Info Edge since its inception, including in building the Company’s investment portfolio, several investments from which have subsequently grown into independent listed companies.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Founder and Vice Chairman / Executive Director and Vice-Chairman | Info Edge (India) Limited (NAUKRI) | — | 2026 |
+| Founder and Executive Vice Chairman | Info Edge (India) Limited (NAUKRI) | — | 2026 |
 
 ### 5. On the calls
 

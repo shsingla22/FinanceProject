@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chief Executive Officer (CEO) and Key Managerial Personnel** | Vikas Gupta (resignation; last day 2026-06-30) | Amrut Naik (from 2026-11-11) | effective | 2026-04-24 |
 
-- **Why Vikas Gupta is leaving, in the filing's words:** “Dr. Vikas Gupta has resigned from the position of Chief Executive Officer & Key Managerial Personnel of the Company to pursue new professional opportunities.”
+- **Why Vikas Gupta is leaving, in the filing's words:** “to pursue new professional opportunities”
 - In the documents: “Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform you that Dr. Vikas Gupta has resigned from the position of Chief Executive Officer & Key Managerial Personnel of the Company to pursue new professional opportunities.” — [2026-11-03 Appointment](https://nsearchives.nseindia.com/corporate/ALKEM_03112026133322_Reg30_Appointment_of_CEO_signed.pdf) · [2026-04-24 General Updates](https://nsearchives.nseindia.com/corporate/ALKEM_24042026143327_Reg30ResignationofCEOsigned.pdf) · [2026-04-24 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ALKEM_ROID_83181_KMP_Doc.zip) · +1 more
 
 *All 7 filing(s) read for the seats:* [2026-11-12 Appointment](https://nsearchives.nseindia.in/corporate/ALKEM_12112026135747_Reg30AppointmentofCFO.pdf) · [2026-11-03 Appointment](https://nsearchives.nseindia.com/corporate/ALKEM_03112026133322_Reg30_Appointment_of_CEO_signed.pdf) · [2026-09-24 Cessation](https://nsearchives.nseindia.com/corporate/ALKEM_24092026124110_Reg30Intimation_signed.pdf) · [2026-09-24 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ALKEM_ROID_98892_KMP_Doc.zip) · [2026-04-24 General Updates](https://nsearchives.nseindia.com/corporate/ALKEM_24042026143327_Reg30ResignationofCEOsigned.pdf) · [2026-04-24 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ALKEM_ROID_83181_KMP_Doc.zip) · +1 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ALKEM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹5,520.50 on 2026-04-23 (the close before) → ₹5,114.00 on 2026-11-13: **-7.4%**; Nifty 500 +4.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹5,520.50 on 2026-04-23 (the close before) → ₹5,156.50 on 2026-11-26: **-6.6%**; Nifty 500 +5.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -59,7 +59,7 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Amrut Naik** — Chief Executive Officer (CEO) and Key Managerial Personnel. experience: 26+ years; qualifications: He holds a Ph.D. (Tech) in Pharmacology, Master's in Pharmaceutical Science and Bachelor's in Pharmaceutical Science..
+**Amrut Naik** — Chief Executive Officer (CEO) and Key Managerial Personnel. experience: 26+ years; qualifications: Ph.D. (Tech) in Pharmacology, Master's in Pharmaceutical Science and Bachelor's in Pharmaceutical Science.
 
 The filing's own profile: “Dr. Amrut Naik is a seasoned global pharmaceutical business leader with 26+ years of hands-on experience in building, scaling, and transforming Global businesses across Branded Formulations, Generics, APIs, Biologics, Vaccines, Specialty, and Innovation-led portfolios. He holds a Ph.D. (Tech) in Pharmacology, Master's in Pharmaceutical Science and Bachelor's in Pharmaceutical Science.”
 

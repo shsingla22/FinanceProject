@@ -2,58 +2,70 @@
 
 ## AWL — AWL Agri Business Ltd.
 
-**Change of control — completed**
+**A promoter leaves; no new one arrives**
 
 ### 1. What is changing
 
-**Ownership — Change of control — completed.** Adani Commodities LLP sold its entire 20% stake in AWL — 13% off-market to Lence Pte. Ltd. and 7% by bulk deal — completing the July 2025 share purchase agreement. The shareholders' agreement was terminated, Lence (Wilmar International's wholly owned subsidiary) acquired sole control, and the Adani Group was reclassified from promoter to public.
+**Ownership — A promoter leaves; no new one arrives.** The Adani Group left AWL. Adani Commodities LLP sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025 and its last 7% in a bulk deal on 21 November 2025. It then applied to be reclassified as public. Wilmar now has sole control.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Adani Enterprises Limited, Adani Commodities LLP and other Adani promoter group entities | corporate parent | 20.00% (Adani Commodities LLP); promoter and group together 63.94% as on 2025-09-30 | 0.00% |
-| Incoming | Lence Pte. Ltd., a wholly owned subsidiary of Wilmar International Limited | strategic buyer | — | 56.94% |
+| Outgoing | Adani Commodities LLP | corporate parent | 20% | 0% |
+| Incoming | — | — | — | — |
 
-- mode: share purchase agreement · price INR 275 · control changes
-- Management changing with it: The Adani entities certified they do not "have representation on the board of directors of the Company (including not having a nominee director)" nor "act as key managerial personnel in the Company". The Board on 2025-11-24 approved adoption of Amended Articles of Association, as agreed under the SPA, subject to shareholder approval. No new directors or CEO are named in the documents.
+**Final shareholding:** Outgoing promoter — Adani Group (Adani Commodities LLP): **0%** (was 20%); Staying promoter — Wilmar International (Lence Pte. Ltd.): **56.94%** (was 43.94%). *Basis: After the 21 November 2025 bulk deal; exchange register at 31 December 2025 shows 56.94%.*
+
+**How the promoter left:** Share purchase (buyout) + Block / bulk deal + Reclassification — Nobody arrived. Adani Commodities LLP sold 13% to existing co-promoter Lence off-market under the 17 July 2025 share purchase agreement at ₹275 a share. It sold its remaining 7% in a bulk deal on the exchange, then sought reclassification as public.
+
+- mode: share purchase agreement · control does not change
+- Management changing with it: Adani certified it has no board representation, nominee director or key managerial role. The shareholders' agreement was terminated and the board approved amended Articles of Association, subject to shareholder approval.
 
 **How it was structured, and the timeline:**
 
-**How it was structured:** The deal was done out of the Adani promoter's own holding, not by any fresh issue: under a share purchase agreement dated 17 July 2025, Adani Commodities LLP (ACL, wholly owned by Adani Enterprises Ltd) agreed to sell Lence Pte. Ltd. (a wholly owned subsidiary of Wilmar International) not less than 142,964,647 shares (11.00%) and up to 259,935,721 shares (20.00%) of AWL at INR 275 per share, the final number being Lence's choice. It was consummated in two legs: on 19 November 2025 ACL transferred 168,958,219 shares (13%) to Lence off market and, on the same day, AEL, ACL, Lence and the Company signed a termination agreement ending the 1999 shareholders' agreement as amended — after which, the Company states, Lence acquired sole control; on 21 November 2025 ACL sold the remaining 90,977,502 shares (7.00%) by a bulk deal on the floor of the exchange, exiting the Company completely. Because the 13% moved to a co-promoter (Lence) and only the 7% went to the market, the promoter-and-promoter-group total fell by seven points — 63.94% at 30 September 2025 to 56.94% at 31 December 2025 on the NSE register — while control passed wholly to Wilmar. The clean-up steps follow: the Adani Group asked on 21 November to be reclassified as public, the board approved that and an amended articles of association on 24 November, the reclassification application went to NSE and BSE on 27 November, and the exchanges' no-objection and the shareholders' approval of the amended articles are still awaited. The documents record no open offer, preferential issue or warrants.
+**What is happening:** The Adani Group left AWL. Adani Commodities LLP sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025 and its last 7% in a bulk deal on 21 November 2025. It then applied to be reclassified as public. Wilmar now has sole control.
+
+- **Leaving as promoter:** Adani Group (Adani Commodities LLP), 20% → 0%
+- **Staying as promoter:** Wilmar International (Lence Pte. Ltd.), 43.94% → 56.94%
+- **Arriving as promoter:** nobody
+- **Control:** Adani Group and Wilmar International jointly → Wilmar International (sole), through Lence Pte. Ltd.
+
+**Final shareholding:** Outgoing promoter — Adani Group (Adani Commodities LLP): **0%** (was 20%); Staying promoter — Wilmar International (Lence Pte. Ltd.): **56.94%** (was 43.94%). *Basis: After the 21 November 2025 bulk deal; exchange register at 31 December 2025 shows 56.94%.*
+
+**How the promoter left:** Share purchase (buyout) + Block / bulk deal + Reclassification — Nobody arrived. Adani Commodities LLP sold 13% to existing co-promoter Lence off-market under the 17 July 2025 share purchase agreement at ₹275 a share. It sold its remaining 7% in a bulk deal on the exchange, then sought reclassification as public.
+
+**How it was structured:** Under a July 2025 share purchase agreement, Adani Commodities sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025, and the shareholders' agreement was terminated, giving Wilmar sole control at 56.94%. Adani sold its last 7% in a bulk deal on 21 November, then applied to be reclassified as public.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---|---|---|---|---|
-| share purchase agreement | Adani Commodities LLP (ACL), wholly owned by Adani Enterprises Limited (AEL) | Lence Pte. Ltd., a wholly owned subsidiary of Wilmar International Limited | not less than 142,964,647 equity shares and up to a maximum of 259,935,721 equity shares, the final number to be determined by Lence in its absolute discretion ('Sale Shares') | not less than 11.00% and up to 20.00% of the issued and paid-up equity share capital | INR 275 per Sale Share | — | completed |
-| off-market transfer | Adani Commodities LLP (ACL) | Lence Pte. Ltd. | 168,958,219 equity shares | 13% of the issued and paid-up equity share capital | not separately stated for this transfer; the SPA price is INR 275 per Sale Share | — | completed |
-| other | AEL, ACL, Lence Pte. Ltd. and the Company (parties to the termination agreement) | not applicable — no shares issued or transferred; termination of the shareholders' agreement dated 12 April 1999 as amended (29 March 2014 first amendment, 30 March 2017 deed of adherence, 30 July 2021 second amendment and termination agreement) and the Inter-se Agreement dated 30 July 2021 | not applicable | not applicable | not applicable | — | completed |
-| block or bulk deal | Adani Commodities LLP (ACL) | not stated — sold by way of a bulk deal on the floor of the stock exchange | 90,977,502 equity shares | 7.00% of the issued and paid-up equity share capital | — | — | completed |
-| reclassification of promoters | Adani Group — ACL, AEL and the other promoter group entities listed in the 21 November 2025 request letter (each holding 0 shares, 0.00%) | 'Public' category of shareholders under Regulation 31A of the Listing Regulations | 0 shares (the entities hold no equity shares of the Company) | 0.00% | not applicable | not applicable | pending — waits on the no-objection of the stock exchanges (NSE and BSE) on the reclassification application made on 27 November 2025; the Company confirms the conditions in Regulations 31A(3)(b) and 31A(3)(c) are satisfied |
+|---|---|---|---:|---:|---:|---:|---|
+| off-market transfer | Adani Commodities LLP | Lence (Wilmar) | 168,958,219 | 13% | ₹275 | — | completed |
+| other | Adani Enterprises, Adani Commodities, Lence, AWL | — | — | — | — | — | completed |
+| block or bulk deal | Adani Commodities LLP | — | 90,977,502 | 7% | — | — | completed |
+| reclassification of promoters | Adani Group | public category | 0 | 0% | — | — | pending |
+| other | AWL board | AWL shareholders | — | — | — | — | pending |
 
-| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
-|---|---|---|---|---|---|---|---|
-| 1999-04-12 | Shareholders' agreement executed among the Company/AEL and Wilmar Investments (Mauritius) Limited — the agreement later terminated in this deal. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination) and 21 November 2025 reclassification request letter |
-| 2014-03-29 | First amendment agreement to the shareholders' agreement executed between AEL/the Company, Lence and Wilmar Investments (Mauritius) Limited. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination) |
-| 2017-03-30 | Deed of adherence to the shareholders' agreement executed. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination) |
-| 2021-07-30 | Second amendment and termination agreement to the shareholders' agreement executed between AEL, ACL, Lence and the Company. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination) |
-| 2021-07-30 | Inter-se Agreement entered into between AEL, ACL and Lence, forming part of the Shareholders' Agreement later terminated. | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination) |
-| 2025-07-17 | AEL, ACL and Lence sign the share purchase agreement: ACL to sell 11.00% up to 20.00% of capital to Lence at INR 275 per share; disclosed same day. | — | INR 275 per Sale Share | — | — | — | Regulation 30 disclosure dated 17 July 2025, as referred to in the 19 November 2025 and 24 November 2025 filings |
+*Still pending:* reclassification of promoters (public category): waits on No-objection of NSE and BSE; other (AWL shareholders): waits on Shareholder approval of amended Articles of Association.
+
+| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---|
+| 2025-07-17 | Adani Enterprises, Adani Commodities and Lence signed a share purchase agreement for 11% to 20% of AWL at ₹275 a share. **Control: Adani Group and Wilmar jointly.** | — | ₹275 | 43.94% | 20% | — | AWL disclosure, 19 Nov 2025 |
 | 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **63.94%** | *NSE shareholding register* |
-| 2025-11-19 | AEL, ACL, Lence and the Company execute the termination agreement ending the Shareholders' Agreement and the Inter-se Agreement, pursuant to the SPA. **→ control: Lence Pte. Ltd. — pursuant to the termination agreement and ACL's sale of 168,958,219 shares, Lence has acquired sole control of the Company** | — | — | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination), with Annexure A key terms |
-| 2025-11-19 | ACL sells 168,958,219 equity shares (13% of capital) to Lence by way of an off-market transfer under the SPA. **→ control: Lence Pte. Ltd. has acquired sole control of the Company** | 168,958,219 equity shares, 13% of the issued and paid-up equity share capital | not separately stated; SPA price INR 275 per Sale Share | — | — | — | 19 November 2025 Regulation 30 disclosure (rescission/termination) |
-| 2025-11-21 | ACL sells 90,977,502 equity shares (7.00% of capital) by a bulk deal on the floor of the stock exchange; Adani Group no longer holds any equity shares. **→ control: Lence Pte. Ltd. (sole control, per the 19 November 2025 disclosure)** | 90,977,502 equity shares, 7.00% of the issued and paid-up equity share capital | — | — | 0.00% — ACL, AEL and the other promoter group entities hold 0 shares; ACL has completely exited the Company | — | 21 November 2025 Regulation 30 disclosure, reaffirmed in the 24 November 2025 filing |
-| 2025-11-21 | Company receives ACL's and AEL's letter, also for the promoter group entities, seeking reclassification from promoter/promoter group to public under Regulation 31A. **→ control: Lence Pte. Ltd.; the Adani entities certify they do not hold more than 10% of voting rights, exercise no control, have no special rights and no board representation** | — | — | — | 0.00% (0 shares for each of ACL, AEL and the listed promoter group entities, per Annexure A) | — | 21 November 2025 Regulation 30 disclosure with the reclassification request letter dated 21 November 2025 (Annexure A) |
-| 2025-11-24 | Board of directors (meeting 12:15–12:40 PM IST) approves the Adani Group's reclassification request from promoter/promoter group to public category. **→ control: Lence Pte. Ltd.** | — | — | — | 0.00% | — | 24 November 2025 Regulation 30 disclosure (general updates) |
-| 2025-11-24 | Same board meeting approves adoption of amended articles of association, as agreed under the 17 July 2025 SPA, subject to shareholders' approval. **→ control: Lence Pte. Ltd.** | — | — | — | 0.00% | — | 24 November 2025 Regulation 30 disclosure (general updates) |
-| 2025-11-27 | Company files the Regulation 31A reclassification application for the existing promoters with NSE and BSE; exchange no-objection awaited. **→ control: Lence Pte. Ltd.** | — | — | — | 0.00% | — | 27 November 2025 Regulation 30 disclosure (general updates), with the list of the existing promoters seeking reclassification |
-| 2025-11-28 | *Adani Commodities LLP (promoter) sold via others, trades of 21-NOV-2025 to 21-NOV-2025* | 7.0% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
-| 2025-12-18 | *Adani Commodities LLP (promoter) sold via others, trades of 19-NOV-2025 to 19-NOV-2025* | 13.0% of the capital | — | *discloser holds 7%* | — | — | *Reg 29 disclosure* |
-| 2025-12-18 | *Lence Pte. Ltd. (promoter) acquired via others, trades of 19-NOV-2025 to 19-NOV-2025* | 13.0% of the capital | — | *discloser holds 56.94%* | — | — | *Reg 29 disclosure* |
+| 2025-11-19 | Adani Commodities sold 13% of AWL to Lence by off-market transfer. **Control: Wilmar (sole).** | 168,958,219 shares (13%) | ₹275 | 56.94% | 7% | — | AWL disclosure, 19 Nov 2025 |
+| 2025-11-19 | Adani Enterprises, Adani Commodities, Lence and AWL signed a termination agreement ending the shareholders' agreement; Lence acquired sole control. **Control: Wilmar (sole).** | — | — | 56.94% | 7% | — | AWL disclosure, 19 Nov 2025 |
+| 2025-11-21 | Adani Commodities sold its remaining 7.00% in a bulk deal on the stock exchange and exited AWL completely. **Control: Wilmar (sole).** | 90,977,502 shares (7%) | — | 56.94% | 0% | 56.94% | AWL disclosure, 21 Nov 2025 |
+| 2025-11-21 | Adani Commodities and Adani Enterprises asked AWL's board to reclassify the Adani Group from promoter to public. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 21 Nov 2025 |
+| 2025-11-24 | AWL's board approved the Adani Group's request to be reclassified from promoter to public, subject to stock exchange no-objection. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 24 Nov 2025 |
+| 2025-11-24 | AWL's board approved amended Articles of Association, as agreed in the share purchase agreement, subject to shareholder approval. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 24 Nov 2025 |
+| 2025-11-27 | AWL applied to NSE and BSE to reclassify the Adani Group entities from promoter to public. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 27 Nov 2025 |
+| 2025-11-28 | *Adani Commodities LLP (promoter) sold via others, trades of 21-NOV-2025 to 21-NOV-2025* *— holds 0% after* | 7% of the capital | — | — | — | — | *Reg 29 disclosure* |
+| 2025-12-18 | *Adani Commodities LLP (promoter) sold via others, trades of 19-NOV-2025 to 19-NOV-2025* *— holds 7% after* | 13% of the capital | — | — | — | — | *Reg 29 disclosure* |
+| 2025-12-18 | *Lence Pte. Ltd. (promoter) acquired via others, trades of 19-NOV-2025 to 19-NOV-2025* *— holds 56.94% after* | 13% of the capital | — | — | — | — | *Reg 29 disclosure* |
 | 2025-12-31 | *Promoter-and-group holding at the quarter end (was 63.94%)* | — | — | — | — | **56.94%** | *NSE shareholding register* |
 
-**Before:** The documents do not give a full pre-deal shareholding table. They state that ACL, AEL and Lence Pte. Ltd. were all promoters of the Company, that ACL is wholly owned by AEL, and that ACL held the Sale Shares — up to 259,935,721 shares, 20.00% of capital — which it sold in full. Lence's and the public's pre-deal percentages are not stated. Per the NSE shareholding register (exchange fact), promoter and promoter group together held 63.94% as at 30 September 2025. Control before the deal was governed by the shareholders' agreement dated 12 April 1999 as amended and the Inter-se Agreement dated 30 July 2021, both since terminated; who held control before is not stated.
+**Before:** Adani Group (Adani Commodities) 20% and Wilmar (Lence) 43.94%, with joint control; promoters in total 63.94% at 30 September 2025. Public holding: not stated.
 
-**After:** Lence Pte. Ltd., the wholly owned subsidiary of Wilmar International Limited, has sole control of the Company, having bought 168,958,219 shares (13%) off market from ACL on top of its existing holding; Lence's resulting percentage is not stated in the documents. The Adani Group — ACL, AEL and all the promoter group entities listed in the 21 November 2025 letter — holds 0 shares, 0.00%, and has completely exited. The 7.00% sold by bulk deal moved to public shareholders; the buyers are not stated. Per the NSE shareholding register (exchange fact), promoter and promoter group together hold 56.94% as at 31 December 2025 and unchanged at 31 March, 30 June and 30 September 2026, down from 63.94% at 30 September 2025 — consistent with the 13% staying inside the promoter group and the 7% going to the public. The documents do not state the current promoter-wise or public shareholding percentages.
+**After:** Wilmar (Lence) 56.94%, the only promoter holding and in sole control; Adani Group 0%. Promoter group 56.94% from December 2025 through September 2026. Public holding: not stated.
 
-**Still to come:** Two steps remain. First, the stock exchanges' no-objection to the reclassification of the Adani Group from promoter/promoter group to public: the board approved the request on 24 November 2025 and the application went to NSE and BSE on 27 November 2025; no expected date is stated. Second, shareholders' approval of the amended articles of association approved by the board on 24 November 2025 under the terms of the 17 July 2025 SPA — the articles will be amended on obtaining that approval; the meeting date and outcome are not stated. No open offer, preferential issue, warrant allotment or further tranche is mentioned in the documents.
+**Still to come:** NSE and BSE no-objection to reclassifying the Adani Group as public, and shareholder approval of the amended Articles of Association. Expected dates: not stated.
 
 - In the documents: “Pursuant to the execution of the Termination Agreement and the sale of 168,958,219 equity shares of the Company by ACL, Lence has acquired sole control of the Company.”
 
@@ -84,36 +96,15 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/AWL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹262.35 on 2025-07-16 (the close before) → ₹163.99 on 2026-11-13: **-37.5%**; Nifty 500 +1.1% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹262.35 on 2025-07-16 (the close before) → ₹165.48 on 2026-11-26: **-36.9%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Adani Enterprises Limited, Adani Commodities LLP and other Adani promoter group entities** (corporate parent) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 20.00% (Adani Commodities LLP); promoter and group together 63.94% as on 2025-09-30 → 0.00%.
+**Adani Commodities LLP** (corporate parent) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 20% → 0%.
 
 ### 4. Track record — the incoming management
 
-**Lence Pte. Ltd., a wholly owned subsidiary of Wilmar International Limited** (strategic buyer) — the incoming owner. Holding after: 56.94%.
-
-The incoming owner, read in full from the ownership documents:
-
-- **Who they are:** Lence Pte. Ltd. is described only as "a wholly owned subsidiary of Wilmar International Limited" and as one of the promoters of AWL Agri Business Limited, a party to the company's shareholders' agreement chain (1999 agreement, 2014 first amendment, 2017 deed of adherence, 2021 second amendment and inter-se agreement). The documents give no description of its business, operations or standing.
-- **Who controls them:** Wilmar International Limited (Lence is its wholly owned subsidiary); who controls Wilmar International Limited is not stated
-- **Kind of owner:** strategic buyer in the same industry
-- **Their record:** The documents show Lence/Wilmar as a long-standing joint-venture shareholder and promoter of this company: a shareholders' agreement dated April 12, 1999 executed with Wilmar Investments (Mauritius) Limited, a first amendment dated March 29, 2014 involving Lence, a deed of adherence dated March 30, 2017, and a second amendment and termination agreement dated July 30, 2021. Earlier acquisitions, listed companies run and how they went: not stated.
-- **Why they are buying:** Not stated as a rationale. The documents state only the object: under the share purchase agreement dated 17th July 2025 "Lence has agreed to purchase, and ACL has agreed to sell" up to 20.00% of the equity share capital, and that "Lence has acquired sole control of the Company"; the Shareholders' Agreement was terminated "pursuant to the SPA".
-- **What they plan for the company:** Only that, "[p]ursuant to the terms of the share purchase agreement dated 17th July 2025", the parties agreed to amend the articles of association, and the Board on 24th November 2025 approved adoption of Amended Articles of Association subject to shareholder approval. Business plans, merger, delisting, name change, dividend or asset intentions: not stated.
-- **Board and management changing with it:** Not stated. The 19 November 2025 disclosure records "details of nominee on the board of directors of the listed entity, potential conflict of interest arising out of such agreement, etc." as "None"; no CEO/MD/CFO changes are disclosed.
-- **Stake and price:** Under the SPA dated 17th July 2025, Lence agreed to buy not less than 142,964,647 shares (11.00%) and up to 259,935,721 shares (20.00%), the final number at Lence's absolute discretion, "at a price per Sale Share of an amount of INR 275". On 19 November 2025 ACL sold Lence 168,958,219 shares (13%) by off-market transfer, after which "Lence has acquired sole control of the Company". The further 90,977,502 shares (7.00%) were sold on 21 November 2025 "by way of a bulk deal on the floor of the stock exchange" (buyer not stated). Lence's total post-deal shareholding, aggregate deal value and any premium to market: not stated.
-- **Approvals:** Pending: shareholder approval of the Amended Articles of Association, and stock-exchange no-objection for the Adani Group's reclassification to public (application made to NSE and BSE on 27th November 2025 under Regulation 31A). Regulatory approvals obtained for the acquisition itself: not stated.
-- **Concerns the documents disclose:** None stated. The disclosure records "Details and quantification of the restriction or liability imposed upon the listed company" as "None", any conflict of interest or board nominee as "None", and states "No, the transaction is not a related party transaction." No litigation, penalty, regulatory action or encumbrance concerning Lence or Wilmar is disclosed.
-- **What the documents do not say:** Wilmar's and Lence's own financials, size and other holdings; Lence's resulting total stake; funding source; competition/regulatory clearances; board and management changes; and any stated plan for AWL's business, brand or dividends.
-- **In the documents:** “Pursuant to the execution of the Termination Agreement and the sale of 168,958,219 equity shares of the Company by ACL, Lence has acquired sole control of the Company.”
-
-*The seller:* Adani Enterprises Limited, Adani Commodities LLP and other Adani promoter group entities (corporate parent), 20.00% (Adani Commodities LLP); promoter and group together… → 0.00%.
-*Dates:* agreement 2025-07-17; other 2025-11-19; completion 2025-11-21; approval 2025-11-24; other 2025-11-27; block deal 2025-12-18
-*The company it is buying:* Mar 2026: sales ₹74,731 cr (+17.4%), operating margin 2.9%, PAT ₹1,045 cr (-14.8%), ROE 10.0%. *Documents:* [2025-11-27 General Updates](https://nsearchives.nseindia.com/corporate/AWL_27112025204444_SE_Intimation_REg_30_Nov_27_2025.pdf) · [2025-11-24 General Updates](https://nsearchives.nseindia.com/corporate/AWL_24112025125614_SE_Reclassification_of_Promoter_Nov_24.pdf) · [2025-11-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AWL_24112025125726_SE_Reclassification_of_Promoter_Nov_24.pdf) · +2 more · [full detail](companies/AWL.md)
-
-What the documents say about them: “"Lence Pte. Ltd., a wholly owned subsidiary of Wilmar International Limited (“Lence”)". Lence was already a promoter of the Company and a party to the shareholders' agreement dated April 12, 1999 (with Wilmar Investments (Mauritius) Limited) and the Inter-se Agreement dated July 30, 2021. "Pursuant to the execution of the Termination Agreement and the sale of 168,958,219 equity shares of the Company by ACL, Lence has acquired sole control of the Company." Nothing further about its business or size is stated.”
+No successor or new owner is named yet.
 
 ### 5. On the calls
 

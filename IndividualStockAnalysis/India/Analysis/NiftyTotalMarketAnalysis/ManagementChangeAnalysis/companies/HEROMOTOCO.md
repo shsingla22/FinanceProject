@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chief Executive Officer** | Vikram Kasbekar (interim holder replaced; last day 2026-01-05) | Harshavardhan Chitale (external; from 2026-01-05) | effective | 2025-09-08 |
 
-- **Why Vikram Kasbekar is leaving, in the filing's words:** “the office of the Acting Chief Executive Officer held by Mr. Vikram Kasbekar shall stand relinquished from the aforesaid date” Stays on as: Executive Director and Chief Technology Officer, and member of the Board of Hero MotoCorp.
+- **Why Vikram Kasbekar is leaving, in the filing's words:** “the office of the Acting Chief Executive Officer held by Mr. Vikram Kasbekar shall stand relinquished from the aforesaid date” Stays on as: Executive Director and Chief Technology Officer.
 - In the documents: “Pursuant to Regulation 30 of the Listing Regulations, we wish to inform that the Board of Directors at its meeting held today, viz. Monday, September 8, 2025, has appointed Mr Harshavardhan Chitale as the Chief Executive Officer of the Company w.e.f. Monday, 5th January 2026.” — [2025-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEROMOTO_13112025190842_OutcomeBM13112025.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025085018_Stkintimation.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025091820_Stkintimation08092025.pdf)
 
 *All 3 filing(s) read for the seats:* [2025-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEROMOTO_13112025190842_OutcomeBM13112025.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025085018_Stkintimation.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025091820_Stkintimation08092025.pdf)
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HEROMOTOCO.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹5,363.00 on 2025-09-05 (the close before) → ₹5,385.00 on 2026-11-13: **+0.4%**; Nifty 500 +4.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹5,363.00 on 2025-09-05 (the close before) → ₹5,789.00 on 2026-11-26: **+7.9%**; Nifty 500 +5.5% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,13 +57,13 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Harshavardhan Chitale** — Chief Executive Officer. from: external; experience: more than three decades of global leadership; qualifications: An alumnus of the Indian Institute of Technology, Delhi, Harsh was awarded the Director's Gold Medal for best student of his graduating class..
+**Harshavardhan Chitale** — Chief Executive Officer. from: external; experience: more than three decades; qualifications: An alumnus of IIT Delhi and recipient of the Director’s Gold Medal.
 
-The filing's own profile: “Mr. Harshavardhan Chitale brings with him more than three decades of global leadership across both B2B and B2C sectors, with deep expertise in industrial automation, lighting, information technology services, and digital transformation. He has successfully led large publicly listed and multinational corporations, driving growth, profitability, and organizational renewal across India, the US, and Europe. He most recently served as Global CEO of Signify's €4 billion Professional Business, leading 12,000 employees across 70 countries and spearheading manufacturing, supply chain, product development, and digital initiatives. Earlier, as Vice Chairman & Managing Director of Philips Lighting India, he executed its spin-off into a standalone public company and consolidated clear market leadership.”
+The filing's own profile: “Mr. Harshavardhan Chitale brings with him more than three decades of global leadership across both B2B and B2C sectors, with deep expertise in industrial automation, lighting, information technology services, and digital transformation. He has successfully led large publicly listed and multinational corporations, driving growth, profitability, and organizational renewal across India, the US, and Europe. He most recently served as Global CEO of Signify’s €4 billion Professional Business, leading 12,000 employees across 70 countries and spearheading manufacturing, supply chain, product development, and digital initiatives.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Global CEO | Signify (€4 billion Professional Business) | — | — |
+| Global CEO of Signify’s €4 billion Professional Business | Signify | — | — |
 | Vice Chairman & Managing Director | Philips Lighting India | — | — |
 | CEO and Board Member | HCL Infosystems | — | — |
 | CEO and Board Member | Honeywell Automation India (HONAUT) | — | — |

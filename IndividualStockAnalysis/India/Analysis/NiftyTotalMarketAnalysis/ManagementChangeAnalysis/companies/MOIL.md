@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Chairman-cum-Managing Director** | Ajit Kumar Saxena (retirement; last day 2025-12-31) | Vishwanath Suresh (government appointee; from 2026-01-07) | effective | 2026-01-01 |
 
-- **Why Ajit Kumar Saxena is leaving, in the filing's words:** “Shri Ajit Kumar Saxena, Chairman-Cum-Managing Director has attained the age of superannuation on 31.12.2025. Accordingly, he ceases to be the Chairman-cum-Managing Director of the Company w.e.f. 01.01.2026.”
-- In the documents: “It is to inform that we have received a letter No. S-14014/1/2024-BLA dated 07.01.2026 from Government of India through Ministry of Steel appointing Shri Vishwanath Suresh as Chairman-cum-Managing Director on the Board of MOIL Limited for a period from the date of his assumption of charge of the post till the date of his superannuation i.e. 31.08.2030, or until further orders, whichever is earlier.” — [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/MOIL_01072026095522_Cessation_of_DHR_and_additional_Charge_of_DHR_to_CMD.pdf) · [2026-01-07 Appointment](https://nsearchives.nseindia.com/corporate/MOIL_07012026185018_Appointment_of_Shri_Vishwanath_Suresh__CMD_.pdf) · [2026-01-01 Cessation](https://nsearchives.nseindia.com/corporate/MOIL_01012026110940_Cessation_of_Shri_AK_Saxena.pdf) · +1 more
+- **Why Ajit Kumar Saxena is leaving, in the filing's words:** “has attained the age of superannuation on 31.12.2025. Accordingly, he ceases to be the Chairman-cum-Managing Director of the Company w.e.f. 01.01.2026.”
+- In the documents: “In this regard, it is to inform that, he has assumed the charge as Chairman-cum-Managing Director of MOIL Limited from today i.e. 07.01.2026.” — [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/MOIL_01072026095522_Cessation_of_DHR_and_additional_Charge_of_DHR_to_CMD.pdf) · [2026-01-07 Appointment](https://nsearchives.nseindia.com/corporate/MOIL_07012026185018_Appointment_of_Shri_Vishwanath_Suresh__CMD_.pdf) · [2026-01-01 Cessation](https://nsearchives.nseindia.com/corporate/MOIL_01012026110940_Cessation_of_Shri_AK_Saxena.pdf) · +1 more
 
 *All 7 filing(s) read for the seats:* [2026-09-22 Change in Management](https://nsearchives.nseindia.com/corporate/MOIL_22092026165109_Extension_additional_Charge_of_DHR_to_CMD.pdf) · [2026-09-18 Shareholders meeting](https://nsearchives.nseindia.com/corporate/MOIL_18092026160031_Proceeding_of_64th_AGM.pdf) · [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/MOIL_01072026095522_Cessation_of_DHR_and_additional_Charge_of_DHR_to_CMD.pdf) · [2026-01-07 Appointment](https://nsearchives.nseindia.com/corporate/MOIL_07012026185018_Appointment_of_Shri_Vishwanath_Suresh__CMD_.pdf) · [2026-01-01 Cessation](https://nsearchives.nseindia.com/corporate/MOIL_01012026110940_Cessation_of_Shri_AK_Saxena.pdf) · [2025-09-30 Shareholders meeting](https://nsearchives.nseindia.in/corporate/MOIL_30092025170905_Proceeding_of_63rd_AGM_30092025_to_SEs.pdf) · +1 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/MOIL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹368.55 on 2025-12-31 (the close before) → ₹219.68 on 2026-11-13: **-40.4%**; Nifty 500 -0.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹368.55 on 2025-12-31 (the close before) → ₹213.76 on 2026-11-26: **-42.0%**; Nifty 500 +0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -47,15 +47,15 @@
 
 ### 4. Track record — the incoming management
 
-**Vishwanath Suresh** — Chairman-cum-Managing Director. from: government appointee; experience: a long service spanning over three decades in the mining and manufacturing sector; qualifications: an alumnus of the National Institute of Technology, Rourkela, and is a Metallurgical Engineer. He also holds a Master's degree in Business Administration (MBA) in Marketing and a certificate in the Advanced Strategic Management course from IIM Kozhikode.
+**Vishwanath Suresh** — Chairman-cum-Managing Director. from: government appointee; experience: over three decades; qualifications: alumnus of the National Institute of Technology, Rourkela, and is a Metallurgical Engineer; Master's degree in Business Administration (MBA) in Marketing; certificate in the Advanced Strategic Management course from IIM Kozhikode.
 
-The filing's own profile: “Shri Vishwanath Suresh is an alumnus of the National Institute of Technology, Rourkela, and is a Metallurgical Engineer. He also holds a Master's degree in Business Administration (MBA) in Marketing and a certificate in the Advanced Strategic Management course from IIM Kozhikode. Before joining MOIL Limited, Shri Vishwanath Suresh was Director (Commercial) at NMDC Limited. Prior to this, he held the post of Executive Director (Coal Import) and the additional charge of Executive Director (Corporate Materials Management) at SAIL.”
+The filing's own profile: “Shri Vishwanath Suresh is an alumnus of the National Institute of Technology, Rourkela, and is a Metallurgical Engineer. He also holds a Master's degree in Business Administration (MBA) in Marketing and a certificate in the Advanced Strategic Management course from IIM Kozhikode. Before joining MOIL Limited, Shri Vishwanath Suresh was Director (Commercial) at NMDC Limited. Prior to this, he held the post of Executive Director (Coal Import) and the additional charge of Executive Director (Corporate Materials Management) at SAIL. With a long service spanning over three decades in the mining and manufacturing sector, his career is marked by versatile experience in fields such as sales and marketing of steel and iron ore in domestic and international markets, procurement, strategic management, and policy.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Director (Commercial) | NMDC Limited (NMDC) | — | — |
-| Executive Director (Coal Import) and the additional charge of Executive Director (Corporate Materials Management) | SAIL | — | — |
-| Director | NMDC Steel Limited, NMDC CSR Foundation, NMDC–CMDC Limited, Bastar Railway Private Limited, Krishnapatnam Railway Company Limited, Jharkhand National Mineral Development Corporation Limited, and Legacy Iron Ore Limited | — | — |
+| Executive Director (Coal Import), with additional charge of Executive Director (Corporate Materials Management) | SAIL | — | — |
+| Director | NMDC Steel Limited, NMDC CSR Foundation, NMDC–CMDC Limited, Bastar Railway Private Limited, Krishnapatnam Railway Company Limited, Jharkhand National Mineral Development Corporation Limited, Legacy Iron Ore Limited | — | — |
 
 ### 5. On the calls
 

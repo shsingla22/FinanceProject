@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman and Managing Director (Addl. Charge)** | S.C. Mudgerikar (end of term; last day 2026-01-01) | Anupam Misra (interim; internal; from 2026-01-05) | effective | 2026-01-01 |
-| **Chairman and Managing Director** | Anupam Misra (interim holder replaced) | S. Sakthimani (internal; from 2026-02-02) | effective | 2026-02-02 |
+| **Chairman and Managing Director (Addl. Charge)** | S.C. Mudgerikar (retirement; last day 2026-01-01) | Anupam Misra (interim; internal; from 2026-01-05) | effective | 2026-01-01 |
+| **Chairman and Managing Director** | Anupam Misra (interim holder replaced; last day 2026-02-02) | S. Sakthimani (internal; from 2026-02-02) | effective | 2026-02-02 |
 
-- **Why S.C. Mudgerikar is leaving, in the filing's words:** “Completion of tenure / Superannuation.” Stays on as: Chairman & Managing Director (CMD), Rashtriya Chemicals & Fertilizers Limited (RCFL).
+- **Why S.C. Mudgerikar is leaving, in the filing's words:** “Completion of tenure / Superannuation.”
 - In the documents: “Shri S.C. Mudgerikar, (DIN: 03498837), has ceased to be the Chairman and Managing Director (Addl. Charge) of the Company with effect from 01.01.2026, on completion of his tenure / superannuation.” — [2026-06-08 General Updates](https://nsearchives.nseindia.com/corporate/FACT_08062026212027_CS-RO-NSE-136-HCL.pdf) · [2026-01-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/FACT_05012026172240_8725_disclosure_of_assumption_of_CMD_charge.pdf) · [2026-01-01 Cessation](https://nsearchives.nseindia.com/corporate/FACT_01012026100305_cessation_of_CMD.pdf) · +1 more
 - **Why Anupam Misra is leaving, in the filing's words:** “for a period of three months with effect from 5th January, 2026 or till regular incumbent joins the post or until further orders, whichever is earlier” Stays on as: Director (Marketing).
 - In the documents: “Accordingly, Shri. S. Sakthimani, has taken over charge of the post of Chairman and Managing Director, FACT, today, the 2nd of February, 2026 (AN).” — [2026-06-08 General Updates](https://nsearchives.nseindia.com/corporate/FACT_08062026212027_CS-RO-NSE-136-HCL.pdf) · [2026-02-03 Change in Director(s)](https://nsearchives.nseindia.com/corporate/FACT_03022026173630_037_CMD__DF_Addl_charge.pdf) · [2026-02-02 Appointment](https://nsearchives.nseindia.com/corporate/FACT_02022026204401_035DFCMDAPPOINTMENT.pdf) · +1 more
@@ -40,7 +40,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/FACT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹912.45 on 2025-12-31 (the close before) → ₹808.20 on 2026-11-13: **-11.4%**; Nifty 500 -0.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹912.45 on 2025-12-31 (the close before) → ₹783.75 on 2026-11-26: **-14.1%**; Nifty 500 +0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -66,7 +66,7 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 **Anupam Misra** — Chairman and Managing Director (Addl. Charge) (interim). from: internal; experience: 27+ years; qualifications: Bachelor of Engineering from IIT, Kharagpur and PGDM from IIM, Lucknow.
 
-The filing's own profile: “Shri. Anupam Misra, Bachelor of Engineering from IIT, Kharagpur and PGDM from IIM, Lucknow. He is a General Management professional, with 27+ years' experience in the area marketing/ International Trading with rich hands-on-experience in Industrial raw materials, Agro-Commodities, Engineering Goods and Projects in multi-commodity and multi-market B2B context. He joined FACT on 14th July 2020 as Director (Marketing). Prior to joining FACT, he was Director (Marketing) for four years at PEC Ltd, a PSU under the Ministry of Commerce and Industry. He was previously working as General Manager (Marketing) at STC of India Ltd., New Delhi.”
+The filing's own profile: “He is a General Management professional, with 27+ years’ experience in the area marketing/ International Trading with rich hands-on-experience in Industrial raw materials, Agro-Commodities, Engineering Goods and Projects in multi-commodity and multi-market B2B context. He joined FACT on 14th July 2020 as Director (Marketing). Prior to joining FACT, he was Director (Marketing) for four years at PEC Ltd, a PSU under the Ministry of Commerce and Industry. He was previously working as General Manager (Marketing) at STC of India Ltd., New Delhi.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

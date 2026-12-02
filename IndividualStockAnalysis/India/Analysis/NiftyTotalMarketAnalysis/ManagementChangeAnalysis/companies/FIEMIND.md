@@ -8,13 +8,13 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
+| **Managing Director (Key Managerial Personnel)** | Jagjeevan Kumar Jain (moved to another role in the company or group) | Rahul Jain (promoter family; from 2026-06-01) | effective | 2026-05-30 |
 | **CEO & Whole-time Director (Key Managerial Personnel)** | Vineet Sahni (resignation; last day 2026-05-31) | — not named | seat vacant — no successor named | 2026-05-19 |
-| **Managing Director (Key Managerial Personnel)** | Jagjeevan Kumar Jain (moved to another role in the company or group; last day 2026-05-31) | Rahul Jain (promoter family; from 2026-06-01) | effective | 2026-05-30 |
 
-- **Why Vineet Sahni is leaving, in the filing's words:** “For the resignation, he has cited personal reasons and decision to pursue other interests.”
-- In the documents: “The Board of Directors of the Company has accepted resignation of Mr. Vineet Sahni, from the position of CEO & Whole-time Director (Key Managerial Personnel), w.e.f. the close of business hours on May 31, 2026.” — [2026-05-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163132_FIEMINDBMOutcomeMay2026.pdf) · [2026-05-30 Resignation](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163930_FIEMINDCEOResignUpdate.pdf) · [2026-05-30 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/FIEMIND_ROID_89255_KMP_Doc.zip) · +1 more
-- **Why Jagjeevan Kumar Jain is leaving, in the filing's words:** “Re-designation and appointment of Mr. Jagjeevan Kumar Jain (DIN:00013356) as Executive Chairman of the Company.” Stays on as: Executive Chairman (Key Managerial Personnel) in the Category of Whole-time Director, w.e.f. June 1, 2026 till August 6, 2030.
+- **Why Jagjeevan Kumar Jain is leaving, in the filing's words:** “not stated” Stays on as: Executive Chairman (Key Managerial Personnel) in the Category of Whole-time Director, w.e.f. June 1, 2026 till August 6, 2030.
 - In the documents: “Based on the recommendations of the Nomination & Remuneration Committee, the Board of Directors of the Company have approved the re-designation and appointment of Mr. Rahul Jain (DIN: 00013566) as Managing Director (Key Managerial Personnel) of the Company, w.e.f. June 1, 2026 till the completion of his current term i.e., till September 30, 2030, subject to approval of the shareholders of the Company in ensuing 37th AGM.” — [2026-07-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_31072026183154_FIEMIND37thAGMProcedings.pdf) · [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_08072026173633_FIEMIND37thAGMNotice.pdf) · [2026-05-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163132_FIEMINDBMOutcomeMay2026.pdf) · +1 more
+- **Why Vineet Sahni is leaving, in the filing's words:** “I decided to resign due to my personal reasons and my decision to pursue other interests.”
+- In the documents: “The Board of Directors of the Company has accepted resignation of Mr. Vineet Sahni, from the position of CEO & Whole-time Director (Key Managerial Personnel), w.e.f. the close of business hours on May 31, 2026.” — [2026-05-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163132_FIEMINDBMOutcomeMay2026.pdf) · [2026-05-30 Resignation](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163930_FIEMINDCEOResignUpdate.pdf) · [2026-05-30 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/FIEMIND_ROID_89255_KMP_Doc.zip) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-07-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_31072026183154_FIEMIND37thAGMProcedings.pdf) · [2026-07-31 Change in Director(s)](https://nsearchives.nseindia.com/corporate/FIEMIND_31072026185128_FIEMINDDIRReApp31072026.pdf) · [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_08072026173633_FIEMIND37thAGMNotice.pdf) · [2026-05-30 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163132_FIEMINDBMOutcomeMay2026.pdf) · [2026-05-30 Resignation](https://nsearchives.nseindia.com/corporate/FIEMIND_30052026163930_FIEMINDCEOResignUpdate.pdf) · [2026-05-30 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/FIEMIND_ROID_89255_KMP_Doc.zip) · +3 more
 
@@ -40,23 +40,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/FIEMIND.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹2,153.20 on 2026-05-18 (the close before) → ₹2,133.30 on 2026-11-13: **-0.9%**; Nifty 500 +5.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹2,153.20 on 2026-05-18 (the close before) → ₹2,013.00 on 2026-11-26: **-6.5%**; Nifty 500 +7.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
-
-**Vineet Sahni** — CEO & Whole-time Director (Key Managerial Personnel), in the seat since FY2023 per the annual reports on file.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2022 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 1,572 | 2,816 | +15.7% a year over 4 years |
-| Operating profit (₹ cr) | 194 | 396 | +19.5% a year over 4 years |
-| PAT (₹ cr) | 94.0 | 256 | +28.5% a year over 4 years |
-| Operating profit margin (%) | 12.3 | 14.1 | +1.8 pts |
-| ROCE (%) | 21.0 | 29.0 | +8.0 pts |
-| ROE (%) | 14.6 | 21.1 | +6.5 pts |
-| Borrowings (₹ cr) | 46.0 | 66.0 | +20 |
 
 **Jagjeevan Kumar Jain** — Managing Director (Key Managerial Personnel), date of taking the seat not on file.
 
@@ -72,16 +58,30 @@ When they took the seat is not in the documents or annual reports on file, so no
 | ROE (%) | 8.3 | 21.1 | +12.8 pts |
 | Borrowings (₹ cr) | 77.0 | 66.0 | -11 |
 
+**Vineet Sahni** — CEO & Whole-time Director (Key Managerial Personnel), in the seat since FY2023 per the annual reports on file.
+
+The company's results while they held the seat (the year before they took it, to the last full year they held it):
+
+| Mar 2022 → Mar 2026 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 1,572 | 2,816 | +15.7% a year over 4 years |
+| Operating profit (₹ cr) | 194 | 396 | +19.5% a year over 4 years |
+| PAT (₹ cr) | 94.0 | 256 | +28.5% a year over 4 years |
+| Operating profit margin (%) | 12.3 | 14.1 | +1.8 pts |
+| ROCE (%) | 21.0 | 29.0 | +8.0 pts |
+| ROE (%) | 14.6 | 21.1 | +6.5 pts |
+| Borrowings (₹ cr) | 46.0 | 66.0 | +20 |
+
 ### 4. Track record — the incoming management
 
-**Rahul Jain** — Managing Director (Key Managerial Personnel). from: promoter family; qualifications: He holds a Bachelor of Science degree and has pursued Management Studies from the University of Bradford..
+**Rahul Jain** — Managing Director (Key Managerial Personnel). from: promoter family; qualifications: Bachelor of Science degree and has pursued Management Studies from the University of Bradford.
 
-The filing's own profile: “Mr. Rahul Jain has been associated with the Board of the Company since November 14, 2004, and currently serves as the Joint Managing Director of the Company. He holds a Bachelor of Science degree and has pursued Management Studies from the University of Bradford. He has played an important role in the Company's growth and operational transformation, with active involvement in manufacturing operations, business development, corporate planning, and strategic affairs across the Company's manufacturing units. With a strong focus on technology adoption, process optimization, and operational excellence, Mr. Rahul Jain has extensively travelled internationally to study advanced manufacturing practices and emerging technologies in the automotive sector.”
+The filing's own profile: “Mr. Rahul Jain has been associated with the Board of the Company since November 14, 2004, and currently serves as the Joint Managing Director of the Company. He holds a Bachelor of Science degree and has pursued Management Studies from the University of Bradford. He has played an important role in the Company’s growth and operational transformation, with active involvement in manufacturing operations, business development, corporate planning, and strategic affairs across the Company’s manufacturing units.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Director (inducted on the Board) | Fiem Industries Limited (FIEMIND) | 2004 | — |
 | Joint Managing Director in the category of Whole-time Director | Fiem Industries Limited (FIEMIND) | 2023 | 2026 |
+| Director on the Board | Fiem Industries Limited (FIEMIND) | 2004 | — |
 
 ### 5. On the calls
 

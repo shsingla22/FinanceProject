@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chairman and Managing Director** | Sanjay Kumar Jain (resignation; last day 2026-07-20) | Rahul Himalian (interim; internal; from 2026-07-20) | effective | 2026-06-23 |
 
-- **Why Sanjay Kumar Jain is leaving, in the filing's words:** “Reason Of Resignation In Brief: Personal Reasons”
+- **Why Sanjay Kumar Jain is leaving, in the filing's words:** “Personal Reasons”
 - In the documents: “In continuation to our earlier communications dated June 23, 2026 and July 16, 2026, it is hereby informed that Shri Sanjay Kumar Jain (DIN: 09629741), ceases to hold the post of Chairman and Managing Director and Key Managerial Personnel of Company w.e.f. July 20, 2026.” — [2026-06-23 General Updates](https://nsearchives.nseindia.com/corporate/IRCTC_23062026162821_STXintimationCMD.pdf) · [2026-06-23 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/IRCTC_ROID_90296_KMP_Doc.zip) · [2026-06-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_15062026190727_STXintimationApptRajneeshNarain.pdf) · +1 more
 
 *All 18 filing(s) read for the seats:* [2026-09-29 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IRCTC_29092026183516_SEFilingforProceedingsof27AGM.pdf) · [2026-09-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IRCTC_07092026124109_SEintimationfornotice27thAGM.pdf) · [2026-08-14 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_14082026170946_STXintimationregappointmentSachin_Balkrishna.pdf) · [2026-07-29 General Updates](https://nsearchives.nseindia.com/corporate/IRCTC_29072026165025_STXintimation_AdditionalchargeRahulHimalian.pdf) · [2026-07-20 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_20072026131312_STXintimation_ChangeinBoardComposition.pdf) · [2026-07-16 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IRCTC_16072026182847_STXintimation_CMD_AdditionalCharge.pdf) · +12 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/IRCTC.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹512.35 on 2026-06-10 (the close before) → ₹457.70 on 2026-11-13: **-10.7%**; Nifty 500 +6.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹512.35 on 2026-06-10 (the close before) → ₹454.20 on 2026-11-26: **-11.3%**; Nifty 500 +8.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

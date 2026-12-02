@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director** | Balfour Manuel (resignation; last day 2026-11-29) | R. S. Subramanian (group company; from 2026-11-30) | announced, not yet effective | 2026-09-15 |
+| **Managing Director** | Balfour Manuel (retirement; last day 2026-11-29) | R. S. Subramanian (group company; from 2026-11-30) | announced, not yet effective | 2026-09-15 |
 
-- **Why Balfour Manuel is leaving, in the filing's words:** “Request by Mr. Balfour Manuel (DIN: 08416666), Managing Director, for early superannuation to enable smooth and seamless succession in favour of incumbent candidate and in view of certain personal commitments.” Stays on as: Sr. Strategic Advisor to the Managing Director upto May 15, 2027.
+- **Why Balfour Manuel is leaving, in the filing's words:** “In order to enable smooth and seamless succession in favour of incumbent candidate and in view of certain personal commitments, I am opting for an early superannuation with effect from November 29, 2026 as Managing Director.” Stays on as: Sr. Strategic Advisor to the Managing Director upto May 15, 2027.
 - In the documents: “Based on recommendation of the Nomination and Remuneration Committee, the Board approved the appointment of Mr. R.S. Subramanian (DIN: 02946608) as the Managing Director of the Company for a period from November 30, 2026 till May 25, 2030.” — [2026-09-15 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BLUEDART_ROID_98429_KMP_Doc.zip) · [2026-09-15 Change in Management](https://nsearchives.nseindia.com/corporate/pooja_sanghvi_15092026193443_StockExchangeletter.pdf) · [2026-09-15 Resignation](https://nsearchives.nseindia.com/corporate/pooja_sanghvi_15092026193720_StockExchangeletter.pdf) · +1 more
 
 *All 8 filing(s) read for the seats:* [2026-09-16 Press Release](https://nsearchives.nseindia.com/corporate/pooja_sanghvi_16092026181352_SELetterMDPressRelease.pdf) · [2026-09-15 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BLUEDART_ROID_98429_KMP_Doc.zip) · [2026-09-15 Change in Management](https://nsearchives.nseindia.com/corporate/pooja_sanghvi_15092026193443_StockExchangeletter.pdf) · [2026-09-15 Resignation](https://nsearchives.nseindia.com/corporate/pooja_sanghvi_15092026193720_StockExchangeletter.pdf) · [2026-09-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/pooja_sanghvi_15092026193829_StockExchangeletter.pdf) · [2025-08-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/BLUEDART_13082025183008_AGMOUTCOME.pdf) · +2 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BLUEDART.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹4,830.90 on 2026-09-11 (the close before) → ₹4,468.10 on 2026-11-13: **-7.5%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹4,830.90 on 2026-09-11 (the close before) → ₹4,529.80 on 2026-11-26: **-6.2%**; Nifty 500 +5.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,17 +57,18 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**R. S. Subramanian** — Managing Director. from: group company; age 61; experience: over 30 years; qualifications: a graduate in Industrial Engineering and holds a Master's in Management from IIM Bangalore.
+**R. S. Subramanian** — Managing Director. from: group company; age 61; experience: over 30 years; qualifications: graduate in Industrial Engineering and holds a Master's in Management from IIM Bangalore.
 
-The filing's own profile: “Mr. R. S. Subramanian (DIN: 02946608), aged 61, is currently the SVP for South Asia and Managing Director of DHL Express India. He is also a member of the DHL Express Asia Pacific Management Board. With over 30 years of experience in both product-led and service industries, Mr. Subramanian possesses extensive expertise in business strategy, marketing, team development and customer management. He joined DHL Express India as the Head of Sales, subsequently moving up to the position of Vice President, South Asia Cluster (RoSA), where he managed operations in Pakistan, Bangladesh, Sri Lanka, Nepal, the Maldives and Bhutan.”
+The filing's own profile: “Mr. R. S. Subramanian (DIN: 02946608), aged 61, is currently the SVP for South Asia and Managing Director of DHL Express India. He is also a member of the DHL Express Asia Pacific Management Board. With over 30 years of experience in both product-led and service industries, Mr. Subramanian possesses extensive expertise in business strategy, marketing, team development and customer management.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| SVP for South Asia and Managing Director of DHL Express India | DHL Express India | 2010 | — |
+| SVP for South Asia | DHL Express | — | — |
+| Managing Director | DHL Express India | 2010 | — |
 | Vice President, South Asia Cluster (RoSA) | DHL Express | — | — |
 | Head of Sales | DHL Express India | 2004 | — |
 | various roles in sales, marketing and export management | Hindustan Unilever Ltd. (HINDUNILVR) | — | — |
-| Non-Executive Director on the Board | Blue Dart Express Limited (BLUEDART) | 2019 | — |
+| Non-Executive Director | Blue Dart Express Limited (BLUEDART) | 2019 | — |
 
 Results of **Aurobindo Pharma Ltd.** while they were CFO there (annual reports on file show the seat FY2021–FY2024):
 

@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director and Chief Executive Officer** | Rajendra V. Gogri (moved to another role in the company or group; last day 2026-09-30) | Suyog K. Kotecha (internal; from 2026-10-01) | effective | 2026-07-30 |
+| **Managing Director and Chief Executive Officer (the seat of Managing Director passing from the Chairman & Managing Director to the existing Chief Executive Officer and Executive Director)** | Rajendra V. Gogri (moved to another role in the company or group; last day 2026-09-30) | Suyog K. Kotecha (internal; from 2026-10-01) | announced, not yet effective | 2026-07-30 |
 
-- **Why Rajendra V. Gogri is leaving, in the filing's words:** “Shri. Rashesh C. Gogri, Shri. Renil R. Gogri, and he himself will transition from executive responsibilities to Non-Executive roles on the Board w.e.f. October 01, 2026.” Stays on as: Non-Executive Chairman of the Company.
+- **Why Rajendra V. Gogri is leaving, in the filing's words:** “Shri. Rashesh C. Gogri, Shri. Renil R. Gogri, and he himself will transition from executive responsibilities to Non-Executive roles on the Board w.e.f. October 01, 2026.” Stays on as: Non-Executive Chairman.
 - In the documents: “The Board of Directors has approved the appointment of Mr Suyog Kotecha, currently Chief Executive Officer and Executive Director, as Managing Director and Chief Executive Officer of the Company with effect from October 1, 2026, subject to shareholders' approval.” — [2026-09-21 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AARTIIND_21092026184320_AARTIIND_Proceeding_2026.pdf) · [2026-07-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AARTIIND_30072026190154_AARTIIND_30_Directors.pdf) · [2026-07-30 Press Release](https://nsearchives.nseindia.com/corporate/AARTIIND_30072026193051_Press_Release_Directorate.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-09-21 Shareholders meeting](https://nsearchives.nseindia.com/corporate/AARTIIND_21092026184320_AARTIIND_Proceeding_2026.pdf) · [2026-07-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AARTIIND_30072026190154_AARTIIND_30_Directors.pdf) · [2026-07-30 Press Release](https://nsearchives.nseindia.com/corporate/AARTIIND_30072026193051_Press_Release_Directorate.pdf)
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/AARTIIND.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹485.50 on 2026-07-29 (the close before) → ₹481.95 on 2026-11-13: **-0.7%**; Nifty 500 +1.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹485.50 on 2026-07-29 (the close before) → ₹437.60 on 2026-11-26: **-9.9%**; Nifty 500 +3.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Rajendra V. Gogri** — Managing Director and Chief Executive Officer, date of taking the seat not on file.
+**Rajendra V. Gogri** — Managing Director and Chief Executive Officer (the seat of Managing Director passing from the Chairman & Managing Director to the existing Chief Executive Officer and Executive Director), date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -57,9 +57,9 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Suyog K. Kotecha** — Managing Director and Chief Executive Officer. from: internal.
+**Suyog K. Kotecha** — Managing Director and Chief Executive Officer (the seat of Managing Director passing from the Chairman & Managing Director to the existing Chief Executive Officer and Executive Director). from: internal.
 
-The filing's own profile: “Since joining Aarti Industries as Chief Executive Officer in June 2024, Mr Suyog Kotecha has worked closely with the Board and the leadership team to strengthen strategic execution, deepen customer engagement, strengthen organisational capabilities and reinforce the Company's long-term growth agenda. Based on his leadership and contribution, the Board has unanimously expressed its confidence in his ability to lead Aarti Industries through its next phase of growth.”
+The filing's own profile: “Since joining Aarti Industries as Chief Executive Officer in June 2024, Mr Suyog Kotecha has worked closely with the Board and the leadership team to strengthen strategic execution, deepen customer engagement, strengthen organisational capabilities and reinforce the Company's long-term growth agenda.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

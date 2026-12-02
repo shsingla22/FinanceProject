@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer ("MD & CEO")** | Rajan Venkatesh (resignation; last day 2026-11-13) | Harshvardhan Goenka (promoter family; from 2026-11-14) | effective | 2026-09-08 |
+| **Managing Director & Chief Executive Officer (“MD & CEO”)** | Rajan Venkatesh (resignation; last day 2026-11-13) | Harshvardhan Goenka (promoter family; from 2026-11-14) | effective | 2026-09-08 |
 
 - **Why Rajan Venkatesh is leaving, in the filing's words:** “Resignation from the position of Managing Director & Chief Executive Officer and as a Director of the Company to pursue a professional opportunity outside the Company.”
-- In the documents: “Dr. Rajan Venkatesh (DIN: 10057058), Managing Director & Chief Executive Officer ("MD & CEO") of the Company, has tendered his resignation from the position of MD & CEO and as a Director of the Company as part of the planned leadership transition and will pursue opportunities outside the Company.” — [2026-11-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_05112026201059_OutcomeBM05112026.pdf) · [2026-11-05 Appointment](https://nsearchives.nseindia.com/corporate/LXCHEM_05112026205115_OutcomeBM05112026.pdf) · [2026-09-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_08092026180501_SED.pdf) · +1 more
+- In the documents: “Dr. Rajan Venkatesh (DIN: 10057058), Managing Director & Chief Executive Officer (“MD & CEO”) of the Company, has tendered his resignation from the position of MD & CEO and as a Director of the Company as part of the planned leadership transition and will pursue opportunities outside the Company.” — [2026-11-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_05112026201059_OutcomeBM05112026.pdf) · [2026-11-05 Appointment](https://nsearchives.nseindia.com/corporate/LXCHEM_05112026205115_OutcomeBM05112026.pdf) · [2026-09-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_08092026180501_SED.pdf) · +1 more
 
 *All 7 filing(s) read for the seats:* [2026-11-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_05112026201059_OutcomeBM05112026.pdf) · [2026-11-05 Appointment](https://nsearchives.nseindia.com/corporate/LXCHEM_05112026205115_OutcomeBM05112026.pdf) · [2026-09-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_08092026180501_SED.pdf) · [2026-06-18 Updates](https://nsearchives.nseindia.com/corporate/LXCHEM_18062026112515_OutcomeFR21052026__1_.pdf) · [2026-05-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/LXCHEM_21052026214851_OutcomeoftheBM20052025.pdf) · [2026-05-21 General Updates](https://nsearchives.nseindia.com/corporate/LXCHEM_21052026234048_CorrectionLetter.pdf) · +1 more
 
@@ -37,33 +37,33 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/LXCHEM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹124.16 on 2026-04-09 (the close before) → ₹158.09 on 2026-11-13: **+27.3%**; Nifty 500 +7.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹124.16 on 2026-04-09 (the close before) → ₹151.20 on 2026-11-26: **+21.8%**; Nifty 500 +9.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Rajan Venkatesh** — Managing Director & Chief Executive Officer ("MD & CEO"), in the seat since FY2023 per the annual reports on file.
+**Rajan Venkatesh** — Managing Director & Chief Executive Officer (“MD & CEO”), in the seat since FY2024 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2022 → Mar 2026 | At the start | At the end | Change |
+| Mar 2023 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 3,084 | 2,847 | -2.0% a year over 4 years |
-| Operating profit (₹ cr) | 371 | 172 | -17.5% a year over 4 years |
-| PAT (₹ cr) | 256 | 79.0 | -25.5% a year over 4 years |
-| Operating profit margin (%) | 12.0 | 6.0 | -6.0 pts |
-| ROCE (%) | 11.0 | — | — |
-| ROE (%) | 19.7 | 4.0 | -15.7 pts |
-| Borrowings (₹ cr) | 139 | 543 | +404 |
+| Sales (₹ cr) | 2,797 | 2,847 | +0.6% a year over 3 years |
+| Operating profit (₹ cr) | 248 | 172 | -11.5% a year over 3 years |
+| PAT (₹ cr) | 125 | 79.0 | -14.2% a year over 3 years |
+| Operating profit margin (%) | 8.9 | 6.0 | -2.9 pts |
+| ROCE (%) | 9.0 | — | — |
+| ROE (%) | 8.9 | 4.0 | -4.9 pts |
+| Borrowings (₹ cr) | 406 | 543 | +137 |
 
 ### 4. Track record — the incoming management
 
-**Harshvardhan Goenka** — Managing Director & Chief Executive Officer ("MD & CEO"). from: promoter family; experience: over 13 years of experience in the chemicals industry; qualifications: He holds a Bachelor's degree in Economics and Business Management from Babson College, USA, and is pursuing Executive Education at Harvard Business School..
+**Harshvardhan Goenka** — Managing Director & Chief Executive Officer (“MD & CEO”). from: promoter family; experience: over 13 years of experience in the chemicals industry; qualifications: Bachelor’s degree in Economics and Business Management from Babson College, USA; pursuing Executive Education at Harvard Business School.
 
-The filing's own profile: “Mr. Harshvardhan Goenka has been associated with Laxmi Organic Industries Limited since 2011 and has served on its Board since November 2020. He has played a key role in shaping the Company's strategic priorities, including capital allocation, mergers and acquisitions, business diversification and sustainable growth. He holds a Bachelor's degree in Economics and Business Management from Babson College, USA, and is pursuing Executive Education at Harvard Business School. He is also associated with the Indian Chemical Council, Assocham and FICCI.”
+The filing's own profile: “Mr. Harshvardhan Goenka has been associated with Laxmi Organic Industries Limited since 2011 and has served on its Board since November 2020. He has played a key role in shaping the Company’s strategic priorities, including capital allocation, mergers and acquisitions, business diversification and sustainable growth. He holds a Bachelor’s degree in Economics and Business Management from Babson College, USA, and is pursuing Executive Education at Harvard Business School. He is also associated with the Indian Chemical Council, Assocham and FICCI.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director | Laxmi Organic Industries Limited (LXCHEM) | 2020 | 2026 |
+| Executive Director (associated with the Company since 2011; on its Board since November 2020) | Laxmi Organic Industries Limited (LXCHEM) | 2020 | 2026 |
 | Interim Chief Financial Officer | Laxmi Organic Industries Limited (LXCHEM) | 2026 | 2026 |
 
 ### 5. On the calls

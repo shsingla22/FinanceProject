@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/COCHINSHIP.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,659.90 on 2026-01-30 (the close before) → ₹1,178.00 on 2026-11-13: **-29.0%**; Nifty 500 +2.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,659.90 on 2026-01-30 (the close before) → ₹1,103.00 on 2026-11-26: **-33.6%**; Nifty 500 +4.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

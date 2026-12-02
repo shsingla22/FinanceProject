@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/COLPAL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,910.00 on 2026-08-20 (the close before) → ₹1,714.00 on 2026-11-13: **-10.3%**; Nifty 500 +0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,910.00 on 2026-08-20 (the close before) → ₹1,800.00 on 2026-11-26: **-5.8%**; Nifty 500 +2.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -47,17 +47,17 @@
 
 ### 4. Track record — the incoming management
 
-**Manish Anandani** — Managing Director and Chief Executive Officer. from: external; experience: 30 years of rich and varied experience across sales, marketing, general management and senior leadership roles; qualifications: Mr. Manish Anandani holds a degree in Electronics and an MBA in Marketing. Mr. Anandani also holds an Executive MBA (Leadership) from the Tuck School of Business, USA..
+**Manish Anandani** — Managing Director and Chief Executive Officer. from: external; experience: 30 years; qualifications: degree in Electronics and an MBA in Marketing; Executive MBA (Leadership) from the Tuck School of Business, USA.
 
-The filing's own profile: “Mr. Manish Anandani brings 30 years of rich and varied experience across sales, marketing, general management and senior leadership roles. Mr. Anandani joins us from Kenvue (erstwhile Johnson & Johnson Consumer Health) where he was the Managing Director for India and South Asia. An expert in enterprise strategy, digital & eCommerce transformation and market expansion across developed and emerging economies, Mr. Manish Anandani has held multiple roles within Kenvue, including Managing Director of Johnson & Johnson Philippines and VP Sales & Professional Marketing for India. Mr. Manish Anandani had originally joined Colgate-Palmolive (CP) in 2005 as Regional Manager and rose through multiple roles in India, Indochina and Corporate office before leaving CP in 2018.”
+The filing's own profile: “Mr. Manish Anandani brings 30 years of rich and varied experience across sales, marketing, general management and senior leadership roles. Mr. Anandani joins us from Kenvue (erstwhile Johnson & Johnson Consumer Health) where he was the Managing Director for India and South Asia. An expert in enterprise strategy, digital & eCommerce transformation and market expansion across developed and emerging economies, Mr. Manish Anandani has held multiple roles within Kenvue, including Managing Director of Johnson & Johnson Philippines and VP Sales & Professional Marketing for India.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Managing Director for India and South Asia | Kenvue (erstwhile Johnson & Johnson Consumer Health) | — | — |
 | Managing Director | Johnson & Johnson Philippines | — | — |
-| VP Sales & Professional Marketing for India | Johnson & Johnson / Kenvue India | — | — |
-| Regional Manager | Colgate-Palmolive (CP) | 2005 | — |
-| World Wide Director, Global Customer Development function | Colgate-Palmolive (CP) | — | 2018 |
+| VP Sales & Professional Marketing for India | Kenvue (erstwhile Johnson & Johnson Consumer Health) | — | — |
+| World Wide Director in the Global Customer Development function | Colgate-Palmolive (COLPAL) | — | 2018 |
+| Regional Manager | Colgate-Palmolive (COLPAL) | 2005 | — |
 
 ### 5. On the calls
 

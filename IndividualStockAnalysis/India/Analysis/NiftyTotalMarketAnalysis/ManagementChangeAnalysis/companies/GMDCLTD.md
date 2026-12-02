@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GMDCLTD.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹522.25 on 2026-09-28 (the close before) → ₹488.30 on 2026-11-13: **-6.5%**; Nifty 500 +6.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹522.25 on 2026-09-28 (the close before) → ₹455.60 on 2026-11-26: **-12.8%**; Nifty 500 +8.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,15 +57,15 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Ajay Bhadoo** — Managing Director. from: government appointee; experience: over two decades of experience in public administration, policy formulation and implementation across diverse sectors; qualifications: He holds a degree in Civil Engineering and a Master's degree in Business Law from the National Law School of India University, Bengaluru..
+**Ajay Bhadoo** — Managing Director. from: government appointee; experience: over two decades; qualifications: degree in Civil Engineering and a Master's degree in Business Law from the National Law School of India University, Bengaluru.
 
-The filing's own profile: “Shri Ajay Bhadoo, IAS is an Indian Administrative Service officer of the 1999 batch of the Gujarat cadre, having over two decades of experience in public administration, policy formulation and implementation across diverse sectors. He holds a degree in Civil Engineering and a Master's degree in Business Law from the National Law School of India University, Bengaluru. Shri Bhadoo has held several senior positions during his career, including Deputy Election Commissioner at the Election Commission of India, Joint Secretary to the former President of India, Secretary to former Chief Minister of Gujarat, Vice Chairman & Chief Executive Officer of the Gujarat Maritime Board and Commissioner of Rajkot and Vadodara Municipal Corporations.”
+The filing's own profile: “Shri Ajay Bhadoo, IAS is an Indian Administrative Service officer of the 1999 batch of the Gujarat cadre, having over two decades of experience in public administration, policy formulation and implementation across diverse sectors. He holds a degree in Civil Engineering and a Master's degree in Business Law from the National Law School of India University, Bengaluru.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Deputy Election Commissioner | Election Commission of India | — | — |
 | Joint Secretary | former President of India | — | — |
-| Secretary to former Chief Minister of Gujarat | Government of Gujarat | — | — |
+| Secretary | former Chief Minister of Gujarat | — | — |
 | Vice Chairman & Chief Executive Officer | Gujarat Maritime Board | — | — |
 | Commissioner | Rajkot and Vadodara Municipal Corporations | — | — |
 | Additional Secretary | Department of Commerce, Government of India | — | — |

@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director** | K N Radhakrishnan (moved to another role in the company or group; last day 2027-01-27) | Peyman Kargar (internal; from 2027-01-27) | announced, not yet effective | 2026-08-28 |
+| **Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director and Key Managerial Personnel** | K N Radhakrishnan (moved to another role in the company or group; last day 2027-01-27) | Peyman Kargar (internal; from 2027-01-27) | announced, not yet effective | 2026-08-28 |
 
-- **Why K N Radhakrishnan is leaving, in the filing's words:** “Mr K N Radhakrishnan (DIN: 02599393) will continue as a Director & CEO until 27th January 2027, and subsequently will serve as Non – Executive Director upto the date of the ensuing AGM scheduled in July 2027.” Stays on as: Non-Executive Director up to the date of the ensuing AGM scheduled in July 2027.
-- In the documents: “TVS Motor Company, part of TVS VENU and a leading global manufacturer of two and three-wheelers, today announced the appointment of Peyman Kargar as Director and Chief Executive Officer, effective January 27, 2027.” — [2026-09-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TVSMOTOR_22092026184830_NSEBSETVSM_PB_Intimation_Notice_sd.pdf) · [2026-08-28 Appointment](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026101912_TVSMNSEBSEMANAGEMENTSD.pdf) · [2026-08-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026102327_TVSMNSEBSEMANAGEMENTSD.pdf) · +1 more
+- **Why K N Radhakrishnan is leaving, in the filing's words:** “will continue as a Director & CEO until 27th January 2027, and subsequently will serve as Non – Executive Director upto the date of the ensuing AGM scheduled in July 2027.” Stays on as: Non-Executive Director up to the date of the ensuing AGM scheduled in July 2027.
+- In the documents: “Peyman Kargar, who has more than three decades of international automotive leadership experience, has been appointed Director and Chief Executive Officer of TVS Motor Company, effective January 27, 2027.” — [2026-09-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TVSMOTOR_22092026184830_NSEBSETVSM_PB_Intimation_Notice_sd.pdf) · [2026-08-28 Appointment](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026101912_TVSMNSEBSEMANAGEMENTSD.pdf) · [2026-08-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026102327_TVSMNSEBSEMANAGEMENTSD.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-11-03 Press Release](https://nsearchives.nseindia.com/corporate/TVSMOTOR_03112026143108_NSEBSEEICMA_sd.pdf) · [2026-10-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TVSMOTOR_22102026230230_TVSM_PBoutcome_sd.pdf) · [2026-09-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TVSMOTOR_22092026184830_NSEBSETVSM_PB_Intimation_Notice_sd.pdf) · [2026-08-28 Appointment](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026101912_TVSMNSEBSEMANAGEMENTSD.pdf) · [2026-08-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026102327_TVSMNSEBSEMANAGEMENTSD.pdf) · [2026-08-28 Press Release](https://nsearchives.nseindia.com/corporate/TVSMOTOR_28082026103636_BSENSEPRESSRELEASESD.pdf)
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TVSMOTOR.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹4,409.80 on 2026-08-27 (the close before) → ₹4,495.00 on 2026-11-13: **+1.9%**; Nifty 500 +1.1% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹4,409.80 on 2026-08-27 (the close before) → ₹4,550.10 on 2026-11-26: **+3.2%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**K N Radhakrishnan** — Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director, date of taking the seat not on file.
+**K N Radhakrishnan** — Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director and Key Managerial Personnel, date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -57,19 +57,18 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Peyman Kargar** — Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director. from: internal; experience: over three decades; qualifications: Peyman holds Masters in Business Administration from the London Business School and is a Mechanical Engineer from INSA de LYON.
+**Peyman Kargar** — Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director and Key Managerial Personnel. from: internal; experience: over three decades; qualifications: Masters in Business Administration from the London Business School and is a Mechanical Engineer from INSA de LYON.
 
-The filing's own profile: “Mr Peyman Kargar currently serves as the President – International Business of the Company. Mr. Peyman is an accomplished global automotive leader with over three decades of experience across Europe, Asia, and the Middle East. He has worked in various functions, including Engineering, Manufacturing, Project Management, Quality, Sales and Marketing, and Business Development. Peyman has held notable global leadership positions with Nissan, managing large-scale P&L responsibilities and successfully leading business turnarounds and strategic transformations across geographies. Prior to joining TVS Motor, was the Global Chairman & President of INFINITI, Luxury brand of Nissan Company.”
+The filing's own profile: “Mr. Peyman is an accomplished global automotive leader with over three decades of experience across Europe, Asia, and the Middle East. He has worked in various functions, including Engineering, Manufacturing, Project Management, Quality, Sales and Marketing, and Business Development. Peyman has held notable global leadership positions with Nissan, managing large -scale P&L responsibilities and successfully leading business turnarounds and strategic transformations across geographies”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | President – International Business | TVS Motor Company (TVSMOTOR) | — | — |
 | Global Chairman & President | INFINITI, Luxury brand of Nissan Company | — | 2023 |
 | Chairman and Senior Vice President for Nissan's Africa, Middle East, and India region | Nissan | — | — |
-| CEO of the Datsun brand | Datsun | — | — |
+| CEO | Datsun brand (Nissan) | — | — |
 | Vice President of Sales & Marketing | Renault Group | 2014 | 2017 |
 | Managing Director | Renault Middle East | — | — |
-| Country Manager Director in Iran | Renault (Iran) | — | — |
 
 ### 5. On the calls
 

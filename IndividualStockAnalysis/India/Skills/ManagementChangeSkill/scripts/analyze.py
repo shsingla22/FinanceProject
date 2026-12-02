@@ -567,17 +567,41 @@ def routes_line(o: dict) -> str:
     return f"**{head}:** {s}" + (f" — {how}" if how and how.lower() != "not stated" else ".")
 
 
-def owners_names(xs: list[dict], none: str = "nobody") -> str:
-    """Names only, for a cell: each ultimate owner once, its vehicles together in the brackets."""
+def _entity(name: str) -> str:
+    """A holder's name short enough for a cell and never cut: the first of a list 'and others', brackets and addresses dropped."""
+    n = re.split(r"\s*[;(]|, with |\balong with\b| together with ", _clean(name))[0].strip(" ,")
+    parts = [p.strip() for p in re.split(r",\s*|\s+and\s+", n) if p.strip()]
+    if len(parts) > 2 and len(n) > 60:
+        n = f"{parts[0]} and others"
+    return _fit(n, 70)
+
+
+def owners_names(xs: list[dict], none: str = "nobody", most: int = 0) -> str:
+    """Names only, for a cell: each ultimate owner once, its vehicles together
+    in the brackets. `most` > 0 shows that many owners and counts the rest."""
     groups: dict[str, list[str]] = {}
     for x in xs:
-        full = owner_name(x)
-        m = re.match(r"(.+?) \((.+)\)$", full)
-        head, veh = (m.group(1), m.group(2)) if m and _clean(x.get("ultimate_owner")) else (full, "")
+        u = re.sub(r"\s*\(.*?\)", "", _clean(x.get("ultimate_owner"))).strip()
+        u = "" if u.lower() == "not stated" else u
+        n = _entity(x.get("name"))
+        head = u or n
+        veh = n if u and n and _flat(u) not in _flat(n) and _flat(n) not in _flat(u) else ""
         groups.setdefault(head, [])
         if veh and veh not in groups[head]:
             groups[head].append(veh)
-    return "; ".join(h + (f" ({'; '.join(v)})" if v else "") for h, v in groups.items()) or none
+    items = [h + (f" ({'; '.join(v[:2])}{' and others' if len(v) > 2 else ''})" if v else "") for h, v in groups.items()]
+    if most and len(items) > most:
+        items = items[:most] + [f"and {len(items) - most} others"]
+    return "; ".join(items) or none
+
+
+def staying_cell(o: dict) -> str:
+    """Who stays, for the table: the names, then what they hold at the end."""
+    xs = o.get("staying") or []
+    if not xs:
+        return "nobody"
+    f = final_cell(o, "staying")
+    return owners_names(xs, most=3) + (f": {f}" if f not in ("—", "not stated") else "")
 
 
 def final_of(xs: list[dict], stated) -> dict:
@@ -603,7 +627,8 @@ def final_cell(o: dict, side: str) -> str:
     f = (o.get("final") or {}).get(side) or {}
     if f.get("pct") is None:
         return "not stated"
-    was = round(sum(_pct_of(x.get("stake_before")) or 0 for x in xs), 2) if side != "incoming" else 0
+    before = [_pct_of(x.get("stake_before")) for x in xs]
+    was = round(sum(before), 2) if side != "incoming" and all(b is not None for b in before) else 0
     s = f"**{f['pct']:g}%**" + (f" (was {was:g}%)" if side != "incoming" and was and abs(was - f["pct"]) >= 0.01 else "")
     if side == "outgoing" and f["pct"] >= 0.1:               # left the promoter group but kept shares
         s += ", kept as a public shareholder"
@@ -618,7 +643,9 @@ def final_line(o: dict) -> str:
         if xs:
             bits.append(f"{word} — {owners_names(xs)}: {final_cell(o, side)}")
     basis = (o.get("final") or {}).get("basis") or ""
-    return "; ".join(bits) + (f". *Basis: {_fit(basis, 160).rstrip('.')}.*" if basis and basis.lower() != "not stated" else ("." if bits else ""))
+    derived = (" *A figure here is worked out by the reading, not printed in the filings.*"
+               if (o.get("checks") or {}).get("final_holdings_in_record") is False else "")
+    return "; ".join(bits) + (f". *Basis: {_fit(basis, 160).rstrip('.')}.*" if basis and basis.lower() != "not stated" else ("." if bits else "")) + derived
 
 
 def stake_of(x: dict) -> str:
@@ -1078,8 +1105,10 @@ def _owners(x) -> list[dict]:
 
 def _same_holder(a: dict, b: dict) -> bool:
     """Two entries are the same holder: the same name, or the same distinctive words in name and ultimate owner."""
-    wa, wb = _sponsor_words(a.get("name", ""), a.get("ultimate_owner", "")), _sponsor_words(b.get("name", ""), b.get("ultimate_owner", ""))
-    return bool(_flat(a.get("name")) == _flat(b.get("name")) or (wa and wb and (wa <= wb or wb <= wa)))
+    wa, wb = _sponsor_words(a.get("name", "")), _sponsor_words(b.get("name", ""))
+    ua, ub = _flat(a.get("ultimate_owner")), _flat(b.get("ultimate_owner"))
+    # Siemens Energy's vehicles leaving and Siemens AG's staying are two holders, though both names begin 'Siemens'
+    return bool(_flat(a.get("name")) == _flat(b.get("name")) or (wa and wb and (wa <= wb or wb <= wa) and (not ua or not ub or ua == ub)))
 
 
 def settle_own(c: dict, res: dict) -> dict:
@@ -1923,7 +1952,7 @@ def ownership_list(own: list[dict]) -> list[str]:
         names = owners_names
         A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {names(o.get('leaving') or [])} | {final_cell(o, 'outgoing')} | "
                  f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {routes_cell(o)} | "
-                 f"{owners_cell(o.get('staying') or [], 'nobody')} | {hold} | "
+                 f"{staying_cell(o)} | {hold} | "
                  f"{o.get('status') or 'completed'}" + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "") + " |")
     return A
 
@@ -1935,7 +1964,8 @@ def same_owner_list(same: list[dict]) -> list[str]:
         o = c["ownership"]
         mv = c["own"].get("shareholding") or {}
         hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
-        who = _clean(o["incoming_owner"].get("ultimate_owner")) or _clean(o["outgoing_owner"].get("ultimate_owner")) or "the same owner"
+        who = (_clean(o["incoming_owner"].get("ultimate_owner")) or _clean(o["outgoing_owner"].get("ultimate_owner"))
+               or owners_names((o.get("staying") or [])[:1], "") or _fit(o.get("control_after") or "", 60) or "the same owner")
         A.append(f"| **{c['symbol']}** — {c['company']} | {who} | {_fit(o['outgoing_owner'].get('name') or '—', 90)} | "
                  f"{_fit(o['incoming_owner'].get('name') or '—', 90)} | {hold} | {_fit(o.get('what_happened'), 320)} |")
     return A
@@ -2120,10 +2150,15 @@ def render_report(record: dict) -> str:
               "(the exchange's daily price files), and none is being taken off the exchange by the change itself. "
               + (f"{len(gone)} with a change are left out for that reason and listed at the end." if gone else "No company with a change was left out on this test."), ""]
     A += ["## 1. Companies where the ownership is changing", "",
-          "Each row says who is **leaving** as promoter, who is **staying**, and who is **arriving** — a promoter who remains a promoter "
-          "is never shown as leaving. Each owner is named by who ultimately controls it (the sponsor, group, family or government), with "
-          "the holding entity in brackets and the stake before → after where the documents give it. Where the promoter who left held "
-          f"less than {SMALL_HOLDING_PCT:g}% of the company, the row says so: the change is real but small.", ""]
+          "Each row gives the **outgoing promoter** and what it holds at the end (0% when it sold out; what it kept, as a public "
+          "shareholder, when it did not), the **new promoter** and what it holds at the end (\"on completion\" while the change is still "
+          "in progress), and **how the stake was acquired** — every route, in the order used: a share purchase from the earlier promoter "
+          "(a buyout), an open offer to the public, a preferential issue of new shares, a merger, an insolvency resolution, a block deal; "
+          "where nobody arrives, how the promoter left. A promoter who remains a promoter is shown as **staying**, never as outgoing. "
+          "Each owner is named by who ultimately controls it (the sponsor, group, family or government), with the holding entity in "
+          f"brackets. Where the promoter who left held less than {SMALL_HOLDING_PCT:g}% of the company, the row says so: the change is "
+          "real but small. Under the table, each company's explanation repeats the final shareholding and the route in words, then the "
+          "legs and the timeline.", ""]
     A += ownership_list(own) + [""]
     if same:
         A += ["**Not a change of owner — the same owner moved its holding between its own vehicles.** These were read, looked through to "

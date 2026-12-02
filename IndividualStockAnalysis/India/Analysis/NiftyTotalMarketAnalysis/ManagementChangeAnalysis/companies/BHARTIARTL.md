@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & CEO (Airtel India)** | Gopal Vittal (moved to another role in the company or group; last day 2025-12-31) | Shashwat Sharma (internal; from 2026-01-01) | effective | 2025-12-18 |
+| **Managing Director & CEO (Airtel India)** | Gopal Vittal (moved to another role in the company or group) | Shashwat Sharma (internal; from 2026-01-01) | effective | 2025-12-18 |
 
-- **Why Gopal Vittal is leaving, in the filing's words:** “In line with the planned succession, Gopal Vittal will move into the role of Executive Vice Chairman of Bharti Airtel on the 1st of January 2026 overseeing Bharti Airtel and all its subsidiaries.” Stays on as: Executive Vice Chairman (in the capacity of Whole-time Director) of the Company w.e.f. January 01, 2026 for a period of five (5) years.
+- **Why Gopal Vittal is leaving, in the filing's words:** “In line with the planned succession, Gopal Vittal will move into the role of Executive Vice Chairman of Bharti Airtel on the 1st of January 2026 overseeing Bharti Airtel and all its subsidiaries.” Stays on as: Executive Vice Chairman (in the capacity of Whole-time Director), January 01, 2026 to December 31, 2030.
 - In the documents: “Following a well -structured and successful transition process, Gopal will be succeeded by Shashwat Sharma as MD and CEO of Bharti Airtel India on the 1st of January 2026.” — [2026-02-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BHARTIARTL_02022026192747_BhartiAirtelStxIntimation.pdf) · [2026-01-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BHARTIARTL_02012026211243_STX_intimation_Shareholders_Notice-_Final.pdf) · [2025-12-18 Change in Management](https://nsearchives.nseindia.com/corporate/BHARTIARTL_18122025180148_BoardManagementChanges.pdf) · +1 more
 
 *All 8 filing(s) read for the seats:* [2026-11-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BHARTIARTL_05112026162023_FR.pdf) · [2026-06-18 Cessation](https://nsearchives.nseindia.com/corporate/BHARTIARTL_18062026224553_STX_Dislcosure_SMP_Signed.pdf) · [2026-05-13 Updates](https://nsearchives.nseindia.com/corporate/BHARTIARTL_13052026202351_STXAuthorisedpersons.pdf) · [2026-02-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BHARTIARTL_05022026161519_FR.pdf) · [2026-02-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BHARTIARTL_02022026192747_BhartiAirtelStxIntimation.pdf) · [2026-01-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BHARTIARTL_02012026211243_STX_intimation_Shareholders_Notice-_Final.pdf) · +2 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BHARTIARTL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹2,108.00 on 2025-12-17 (the close before) → ₹2,106.00 on 2026-11-13: **-0.1%**; Nifty 500 +1.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹2,108.00 on 2025-12-17 (the close before) → ₹2,102.50 on 2026-11-26: **-0.3%**; Nifty 500 +2.5% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,14 +57,14 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Shashwat Sharma** — Managing Director & CEO (Airtel India). from: internal; qualifications: Shashwat has a Post Graduate degree in Management from IIM Ahmedabad, and a Bachelor of Engineering degree from Delhi College of Engineering..
+**Shashwat Sharma** — Managing Director & CEO (Airtel India). from: internal; qualifications: Post Graduate degree in Management from IIM Ahmedabad, and a Bachelor of Engineering degree from Delhi College of Engineering.
 
-The filing's own profile: “Shashwat Sharma is currently the CEO Designate at Bharti Airtel, leads the Consumer Business for the Company. In addition, he has worked closely with the current CEO, Gopal Vittal, getting a deep understanding across all business and functions. In his earlier roles Shashwat has led the Consumer business and has worked as Chief Operating Officer of Airtel responsible for all Operations. He has had a strong track record of performance and creating meaningful impact across all the areas he has worked on. Prior to Airtel, Shashwat worked at Hindustan Unilever Limited for 13 years in various roles across Sales, Marketing and General Management.”
+The filing's own profile: “Shashwat Sharma is currently the CEO Designate at Bharti Airtel, leads the Consumer Business for the Company. In addition, he has worked closely with the current CEO, Gopal Vittal, getting a deep understanding across all business and functions. In his earlier roles Shashwat has led the Consumer business and has worked as Chief Operating Officer of Airtel responsible for all Operations. Prior to Airtel, Shashwat worked at Hindustan Unilever Limited for 13 years in various roles across Sales, Marketing and General Management.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| CEO Designate, leads the Consumer Business for the Company | Bharti Airtel Limited (BHARTIARTL) | — | 2025 |
-| Chief Operating Officer of Airtel responsible for all Operations | Bharti Airtel Limited (BHARTIARTL) | — | — |
+| CEO Designate, leads the Consumer Business | Bharti Airtel (BHARTIARTL) | — | 2025 |
+| Chief Operating Officer of Airtel responsible for all Operations | Bharti Airtel (BHARTIARTL) | — | — |
 | various roles across Sales, Marketing and General Management (13 years) | Hindustan Unilever Limited (HINDUNILVR) | — | — |
 
 ### 5. On the calls

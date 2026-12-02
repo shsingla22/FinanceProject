@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman-cum-Managing Director (CMD)** | Ramaswamy Narayanan (retirement; last day 2025-09-30) | Hitesh Rameshchandra Joshi (government appointee; from 2026-06-16) | effective | 2026-06-16 |
+| **Chairman-cum-Managing Director (CMD)** | Ramaswamy Narayanan (retirement; last day 2025-09-30) | Hitesh Rameshchandra Joshi (internal; from 2026-06-16) | effective | 2026-06-16 |
 
 - **Why Ramaswamy Narayanan is leaving, in the filing's words:** “the term of Shri Ramaswamy Narayanan in the Corporation has been completed on attaining superannuation on 30th September 2025”
 - In the documents: “The effective date of assumption of charge of Shri Hitesh Rameshchandra Joshi as CMD, GIC Re is 16th June 2026.” — [2026-09-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GICRE_22092026151843_signedSEIntimationProceedingsof54thAGM.pdf) · [2026-08-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GICRE_31082026233538_IntimationtoSENoticeofAGM20252026.pdf) · [2026-06-16 Change in Director(s)](https://nsearchives.nseindia.com/corporate/GICRE_16062026191559_SEIntimationofappointmentofCMDMrHiteshJoshiSIGNED.pdf) · +1 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GICRE.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹382.95 on 2026-05-14 (the close before) → ₹338.25 on 2026-11-13: **-11.7%**; Nifty 500 +5.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹382.95 on 2026-05-14 (the close before) → ₹334.35 on 2026-11-26: **-12.7%**; Nifty 500 +6.5% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,14 +57,14 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Hitesh Rameshchandra Joshi** — Chairman-cum-Managing Director (CMD). from: government appointee; qualifications: post-graduate in Accountancy from Mumbai University and holds a master's degree in financial management from the Jamnalal Bajaj Institute of Management Studies. He is also a Fellow of the Insurance Institute of India.
+**Hitesh Rameshchandra Joshi** — Chairman-cum-Managing Director (CMD). from: internal; qualifications: post-graduate in Accountancy from Mumbai University; master's degree in financial management from the Jamnalal Bajaj Institute of Management Studies; Fellow of the Insurance Institute of India.
 
 The filing's own profile: “Shri Hitesh Rameshchandra Joshi is a post-graduate in Accountancy from Mumbai University and holds a master's degree in financial management from the Jamnalal Bajaj Institute of Management Studies. He is also a Fellow of the Insurance Institute of India. Over the course of his career in Corporation, He has undertaken a diverse range of assignments across all key functions, including reinsurance (both domestic and international inward business), retrocession, finance, Enterprise Risk Management, budgetary control and strategic planning, internal audit, credit rating, investor relations, and also served as Executive Assistant to the Chairman and Managing Director of the Corporation.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director (ED) | General Insurance Corporation of India (GIC Re) | — | 2026 |
-| Executive Assistant to the Chairman and Managing Director | General Insurance Corporation of India (GIC Re) | — | — |
+| Executive Director (entrusted with the financial and administrative powers and functions of the CMD from 1st October 2025) | General Insurance Corporation of India (GICRE) | — | 2026 |
+| Executive Assistant to the Chairman and Managing Director | General Insurance Corporation of India (GICRE) | — | — |
 
 ### 5. On the calls
 

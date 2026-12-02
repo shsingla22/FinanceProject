@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NEWGEN.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹478.30 on 2026-06-08 (the close before) → ₹439.15 on 2026-11-13: **-8.2%**; Nifty 500 +7.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹478.30 on 2026-06-08 (the close before) → ₹418.45 on 2026-11-26: **-12.5%**; Nifty 500 +8.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,7 +57,7 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Tarun Nandwani** — Chief Executive Officer (CEO) and Key Managerial Personnel (KMP). from: internal; experience: 33 years at Newgen; qualifications: He holds a bachelor's degree in engineering from the University of Delhi..
+**Tarun Nandwani** — Chief Executive Officer (CEO) and Key Managerial Personnel (KMP). from: internal; experience: 33 years at Newgen; qualifications: bachelor's degree in engineering from the University of Delhi.
 
 The filing's own profile: “With 33 years at Newgen, Tarun Nandwani has played a pivotal role in building the company into a globally recognized software product company, helping shape its platform vision, strengthen customer relationships, expand its market presence, and drive sustained growth across industries and geographies. Throughout his tenure, he has played a pivotal role in shaping Newgen's business strategy, customer-centric culture, operational excellence, and growth agenda. As Chief Operating Officer, Tarun has helped drive strongest growth periods in Newgen's history, contributing to significant expansion in revenue, profitability, customer acquisition, and market presence.”
 

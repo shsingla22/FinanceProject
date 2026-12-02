@@ -8,12 +8,12 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director** | K. C. Jhanwar (end of term; last day 2026-12-31) | Jayant Dua (group company; from 2027-01-01) | announced, not yet effective | 2026-03-06 |
+| **Managing Director** | Kailash Chandra Jhanwar (end of term; last day 2026-12-31) | Jayant Dua (group company; from 2027-01-01) | announced, not yet effective | 2026-03-06 |
 
-- **Why K. C. Jhanwar is leaving, in the filing's words:** “upon completion of the term of Mr. K. C. Jhanwar as Managing Director on 31st December, 2026”
-- In the documents: “The Board also approved Mr. Dua's appointment as Additional Director; Managing Director and Key Managerial Personnel of the Company effective 1st January 2027, upon completion of the term of Mr. K. C. Jhanwar as Managing Director on 31st December, 2026.” — [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142604_SEIntimation_UTCL_6March.pdf) · [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142633_SEIntimation_UTCL_6March.pdf)
+- **Why Kailash Chandra Jhanwar is leaving, in the filing's words:** “Mr. Kailash Chandra Jhanwar (DIN: 01743559) will be completing his term as Managing Director on 31st December, 2026.” Stays on as: Non-Executive Vice Chairman of the Company w.e.f. 1st January, 2027.
+- In the documents: “The Board also approved Mr. Dua’s appointment as Additional Director; Managing Director and Key Managerial Personnel of the Company effective 1st January 2027, upon completion of the term of Mr. K. C. Jhanwar as Managing Director on 31st December, 2026.” — [2026-10-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ULTRACEMCO_ROID_100832_KMP_Doc.zip) · [2026-10-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ULTRACEMCO_ROID_100834_KMP_Doc.zip) · [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142604_SEIntimation_UTCL_6March.pdf) · +1 more
 
-*All 2 filing(s) read for the seats:* [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142604_SEIntimation_UTCL_6March.pdf) · [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142633_SEIntimation_UTCL_6March.pdf)
+*All 4 filing(s) read for the seats:* [2026-10-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ULTRACEMCO_ROID_100832_KMP_Doc.zip) · [2026-10-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ULTRACEMCO_ROID_100834_KMP_Doc.zip) · [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142604_SEIntimation_UTCL_6March.pdf) · [2026-03-06 Appointment](https://nsearchives.nseindia.com/corporate/ULTRACEMCO1_06032026142633_SEIntimation_UTCL_6March.pdf)
 
 ### 2. Financials — the last three years
 
@@ -37,37 +37,38 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ULTRACEMCO.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹12,288.00 on 2026-03-05 (the close before) → ₹12,100.00 on 2026-11-13: **-1.5%**; Nifty 500 +4.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹12,288.00 on 2026-03-05 (the close before) → ₹12,737.00 on 2026-11-26: **+3.7%**; Nifty 500 +6.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**K. C. Jhanwar** — Managing Director, date of taking the seat not on file.
+**Kailash Chandra Jhanwar** — Managing Director, in the seat since FY2020 per the filing.
 
-When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
+The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2021 → Mar 2026 | At the start | At the end | Change |
+| Mar 2019 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 44,726 | 88,512 | +14.6% a year over 5 years |
-| Operating profit (₹ cr) | 11,568 | 17,004 | +8.0% a year over 5 years |
-| PAT (₹ cr) | 5,462 | 8,188 | +8.4% a year over 5 years |
-| Operating profit margin (%) | 25.9 | 19.2 | -6.7 pts |
-| ROCE (%) | 15.0 | 13.0 | -2.0 pts |
-| ROE (%) | 12.4 | 10.7 | -1.7 pts |
-| Borrowings (₹ cr) | 21,719 | 23,755 | +2,036 |
+| Sales (₹ cr) | 41,462 | 88,512 | +11.4% a year over 7 years |
+| Operating profit (₹ cr) | 7,347 | 17,004 | +12.7% a year over 7 years |
+| PAT (₹ cr) | 2,400 | 8,188 | +19.2% a year over 7 years |
+| Operating profit margin (%) | 17.7 | 19.2 | +1.5 pts |
+| ROCE (%) | 10.0 | 13.0 | +3.0 pts |
+| ROE (%) | 7.1 | 10.7 | +3.6 pts |
+| Borrowings (₹ cr) | 25,337 | 23,755 | -1,582 |
 
 - Also on file: Chairman at INDIACEM (FY2025–FY2025, annual reports).
 
 ### 4. Track record — the incoming management
 
-**Jayant Dua** — Managing Director. from: group company; experience: 37 years of experience; qualifications: Mr. Dua holds an Engineering Degree from IIT Delhi, MBA from International Management Institute and has completed the Advanced Management Program from Harvard Business School..
+**Jayant Dua** — Managing Director. from: group company; experience: 37 years; qualifications: Engineering Degree from IIT Delhi, MBA from International Management Institute and has completed the Advanced Management Program from Harvard Business School.
 
 The filing's own profile: “Mr. Jayant Dua is a seasoned leader with 37 years of experience. He joined the Aditya Birla Group in 1996 in the Cement Business and spent a decade across functional and business leadership roles. Over the last two decades, he has held multiple P&L and CEO responsibilities, building and scaling businesses across diverse industries such as Insulators, Insurance, Century Cement and Chlor-Alkali. In 2023, he was elevated as the Business Head – Renewables and Textiles.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Cement Business – functional and business leadership roles | Aditya Birla Group | 1996 | — |
-| multiple P&L and CEO responsibilities across Insulators, Insurance, Century Cement and Chlor-Alkali | Aditya Birla Group | — | — |
+| Managing Director (Designate) and Senior Management Personnel | UltraTech Cement Limited (ULTRACEMCO) | 2026 | 2026 |
 | Business Head – Renewables and Textiles | Aditya Birla Group | 2023 | — |
+| multiple P&L and CEO responsibilities across Insulators, Insurance, Century Cement and Chlor-Alkali | Aditya Birla Group | — | — |
+| functional and business leadership roles | Aditya Birla Group (Cement Business) | 1996 | — |
 
 ### 5. On the calls
 

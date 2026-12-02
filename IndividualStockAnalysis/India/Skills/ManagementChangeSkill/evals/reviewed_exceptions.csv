@@ -66,3 +66,11 @@ E4,SUNPHARMA,Read 2026-11-26: no filing in the window or the lead-in states a ch
 E4,TBOTEK,"Read 2026-11-26: two joint Managing Directors, both continuing; the calls list one or the other."
 E4,DELHIVERY,"Read 2026-11-26: announced 5 November 2025, effective 1 January 2026 — a real change the first runs missed because the announcement predates the window; the lead-in filings are now read."
 E4,PCBL,"Read 2026-11-26: the Managing Director changed on 3 November 2025 (filing of that date), before the window; the December 2025 filing is the shareholders' approval of it."
+E5,RELAXO,"Read 2026-12-02: two promoter-family executives were re-designated Co-Chief Executive Officers from 1 April 2026; a joint seat, no outgoing chief executive named; the report lists a company's single chief executive."
+E10,JPPOWER,"Read 2026-12-02: the passage is from the resolution plan of Jaiprakash Associates, the former parent ('the Corporate Debtor shall stand delisted'); it is not about Jaiprakash Power Ventures, whose shares traded on NSE on 1 December 2026 (close 13.21)."
+E11,APLAPOLLO,"Read 2026-12-02: in progress; the 1.58% left with the other promoter-group members is 28.18% less the 26.38% being sold, worked out by the reading and marked so in the report; the register cannot show the change yet."
+E11,EDELWEISS,Read 2026-12-02: the filings on the reclassification request do not give the two leaving promoters' holdings; the report says 'not stated'.
+E11,IIFLCAPS,Read 2026-12-02: 51% is what Fairfax holds on completion of the purchase from the promoters (38.04% on 19 November 2026); the register row of 4 November 2026 still shows the earlier promoters alone (25.8%).
+E11,JSWDULUX,"Read 2026-12-02: the open offer was made in 2025, before the window whose filings are read; the documents of the window state its result (about 0.44% tendered)."
+E11,MANAPPURAM,"Read 2026-12-02: the open offer followed the March 2025 agreement, before the window; the new promoter group agrees with the register (41.66%)."
+E11,VIPIND,"Read 2026-12-02: the open offer followed the July 2025 agreement, before the window; the 2.32-point gap to the register is other promoter-group holders outside the two named (42.35% in total, as the basis line says)."

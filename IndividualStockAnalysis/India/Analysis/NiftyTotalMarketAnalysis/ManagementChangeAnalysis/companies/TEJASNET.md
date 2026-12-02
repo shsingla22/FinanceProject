@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer of the Company** | — (new seat) | Arnob Roy (internal; from 2026-04-15) | effective | 2026-04-15 |
+| **Managing Director & Chief Executive Officer** | — (new seat) | Arnob Roy (internal; from 2026-04-15) | effective | 2026-04-15 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
-- In the documents: “Appointed Mr. Arnob Roy (DIN: 03176672) (currently the Executive Director & Chief Operating Officer), as the Managing Director & Chief Executive Officer of the Company, for the period from April 15, 2026 to August 3, 2028, subject to approval of Shareholders of the Company.” — [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf)
+- In the documents: “Appointed Mr. Arnob Roy (DIN: 03176672) (currently the Executive Director & Chief Operating Officer ), as the Managing Director & Chief Executive Officer of the Company, for the period from April 15, 2026 to August 3, 2028, subject to approval of Shareholders of the Company .” — [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf)
 
 *All 2 filing(s) read for the seats:* [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf) · [2025-09-15 Appointment](https://nsearchives.nseindia.in/corporate/TEJASNET_15092025170958_App_of_Director__004_.pdf)
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TEJASNET.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹442.55 on 2026-04-13 (the close before) → ₹421.20 on 2026-11-13: **-4.8%**; Nifty 500 +7.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹442.55 on 2026-04-13 (the close before) → ₹399.55 on 2026-11-26: **-9.7%**; Nifty 500 +8.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -45,9 +45,9 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Arnob Roy** — Managing Director & Chief Executive Officer of the Company. from: internal; experience: over 30 years of high-technology industry experience.
+**Arnob Roy** — Managing Director & Chief Executive Officer. from: internal; experience: over 30 years.
 
-The filing's own profile: “Mr. Arnob Roy has over 30 years of high-technology industry experience in Research & Development, Operations and Sales. Hitherto, he held the position of Executive Director & Chief Operating Officer of the Company during the period from March 25, 2019 till April 14, 2026.”
+The filing's own profile: “Mr. Arnob Roy has over 30 years of high- technology industry experience in Research & Development, Operations and Sales. Hitherto, he held the position of Executive Director & Chief Operating Officer of the Company during the period from March 25, 2019 till April 14, 2026.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

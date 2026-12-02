@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer (MD & CEO) / Interim MD & CEO** | P N Vasudevan (resignation; last day 2026-11-06) | Balaji Nuthalapadi (interim; internal; from 2026-11-06) | effective | 2026-10-29 |
+| **Managing Director & Chief Executive Officer** | P. N. Vasudevan (resignation; last day 2026-11-06) | Balaji Nuthalapadi (interim; internal; from 2026-11-06) | effective | 2026-10-29 |
 
-- **Why P N Vasudevan is leaving, in the filing's words:** “conveying his intention to step down from his position to pursue certain personal and social initiatives through which he believes he can contribute further to society”
-- In the documents: “the Bank has received the approval accorded by the Reserve Bank of India vide its letter no. CO.DOR.HGG.No. S6391/29-44-002/2026-2027 dated November 06, 2026, (received by the Bank at 14:38 hours today) for the appointment of Mr. Balaji Nuthalapadi (DIN: 08198456), Whole-Time Director (Executive Director) of the Bank as the interim MD & CEO of the Bank for a period of three months with effect from November 06, 2026 or until the appointment of a regular MD & CEO of the Bank, whichever is earlier.” — [2026-11-04 Press Release](https://nsearchives.nseindia.com/corporate/EQUITASBNK_04112026082949_Press_release_final_for_upload.pdf) · [2026-11-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/EQUITASBNK_03112026204424_Outcome_of_BM_finalforupload_03Nov26.pdf) · [2026-10-29 Resignation](https://nsearchives.nseindia.com/corporate/EQUITASBNK_29102026150035_KMPresignationfinal.pdf) · +1 more
+- **Why P. N. Vasudevan is leaving, in the filing's words:** “to pursue certain personal and social initiatives through which he believes he can contribute further to society”
+- In the documents: “The Board of Directors took on record the letter dated November 5, 2026 received from Mr. P N Vasudevan (DIN: 01550885) seeking to be relieved from the services of the Bank at the earliest and accorded their approval for relieving him from the services of the Bank with immediate effect.” — [2026-11-04 Press Release](https://nsearchives.nseindia.com/corporate/EQUITASBNK_04112026082949_Press_release_final_for_upload.pdf) · [2026-11-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/EQUITASBNK_03112026204424_Outcome_of_BM_finalforupload_03Nov26.pdf) · [2026-10-29 Resignation](https://nsearchives.nseindia.com/corporate/EQUITASBNK_29102026150035_KMPresignationfinal.pdf) · +1 more
 
 *All 15 filing(s) read for the seats:* [2026-11-16 Change in Management](https://nsearchives.nseindia.in/corporate/EQUITASBNK_16112026160006_Change_in_SMPfinal.pdf) · [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/EQUITASBNK_06112026193353_Outcomefinalsignedforfiing.pdf) · [2026-11-06 Change in Director(s)](https://nsearchives.nseindia.com/corporate/EQUITASBNK_06112026194537_Outcomefinalsignedforfiing.pdf) · [2026-11-04 Press Release](https://nsearchives.nseindia.com/corporate/EQUITASBNK_04112026082949_Press_release_final_for_upload.pdf) · [2026-11-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/EQUITASBNK_03112026204424_Outcome_of_BM_finalforupload_03Nov26.pdf) · [2026-10-29 Resignation](https://nsearchives.nseindia.com/corporate/EQUITASBNK_29102026150035_KMPresignationfinal.pdf) · +9 more
 
@@ -33,11 +33,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/EQUITASBNK.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹77.08 on 2026-06-23 (the close before) → ₹57.37 on 2026-11-13: **-25.6%**; Nifty 500 +3.1% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹77.08 on 2026-06-23 (the close before) → ₹54.63 on 2026-11-26: **-29.1%**; Nifty 500 +4.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**P N Vasudevan** — Managing Director & Chief Executive Officer (MD & CEO) / Interim MD & CEO, in the seat since FY2017 per the filing.
+**P. N. Vasudevan** — Managing Director & Chief Executive Officer, in the seat since FY2017 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -51,16 +51,17 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Balaji Nuthalapadi** — Managing Director & Chief Executive Officer (MD & CEO) / Interim MD & CEO (interim). from: internal; experience: over 28 years of continuous experience with CITI; qualifications: has completed his post-graduation from the Indian Institute of Management (IIM) Ahmedabad (1996).
+**Balaji Nuthalapadi** — Managing Director & Chief Executive Officer (interim). from: internal; experience: over 28 years of continuous experience with CITI; qualifications: post-graduation from the Indian Institute of Management (IIM) Ahmedabad (1996).
 
-The filing's own profile: “Mr. Balaji Nuthalapadi (DIN:08198456) has completed his post-graduation from the Indian Institute of Management (IIM) Ahmedabad (1996). Mr. Balaji Nuthalapadi started his career with Citi in 1997 in Chennai and has since worked in several assignments across markets in APAC and EMEA. He has over 28 years of continuous experience with CITI. Mr. Balaji Nuthalapadi took over as Head of South Asia Operations & Technology (O&T), effective May 2021 and in his latest assignment, from September 2024, was the Managing Director & Head, Centralized Controls Testing Execution, CITI. ... He has been serving as the Whole-time Director (Executive Director) of the Bank since March 29, 2025.”
+The filing's own profile: “Mr. Balaji Nuthalapadi (DIN:08198456) has completed his post-graduation from the Indian Institute of Management (IIM) Ahmedabad (1996). Mr. Balaji Nuthalapadi started his career with Citi in 1997 in Chennai and has since worked in several assignments across markets in APAC and EMEA. He has over 28 years of continuous experience with CITI. Mr. Balaji Nuthalapadi took over as Head of South Asia Operations & Technology (O&T), effective May 2021 and in his latest assignment, from September 2024, was the Managing Director & Head, Centralized Controls Testing Execution, CITI.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Whole-time Director (Executive Director) | Equitas Small Finance Bank Limited (EQUITASBNK) | 2025 | 2026 |
-| Managing Director & Head, Centralized Controls Testing Execution | CITI | 2024 | — |
+| Whole-time Director (Executive Director) | Equitas Small Finance Bank Limited (EQUITASBNK) | 2025 | — |
+| Managing Director & Head, Centralized Controls Testing Execution | Citi | 2024 | — |
 | Head of South Asia Operations & Technology (O&T) | Citi | 2021 | — |
-| Managing Director and Head of India Citi Solutions Centers and Head of India Operations and Technology | Citi | 1997 | — |
+| Managing Director and Head of India Citi Solutions Centers and Head of India Operations and Technology | Citi | — | — |
+| not stated (started his career with Citi in Chennai) | Citi | 1997 | — |
 
 ### 5. On the calls
 

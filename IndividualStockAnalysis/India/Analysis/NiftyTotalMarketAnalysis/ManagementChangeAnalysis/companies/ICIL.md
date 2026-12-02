@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Chief Executive Officer (CEO) and Key Managerial Personnel (KMP)** | Kailash R. Lalpuria (removal; last day 2026-02-13) | — not named | seat vacant — no successor named | 2026-02-13 |
 
-- **Why Kailash R. Lalpuria is leaving, in the filing's words:** “Cessation as CEO & KMP of the Company pursuant to the Board approval due to prolonged absence and health-related reasons and his incapacity to act as CEO & KMP.”
-- In the documents: “we wish to inform that the Board of Directors of the Company, at its meeting held today, i.e. 13th February, 2026, has approved the cessation of office of Mr. Kailash R. Lalpuria from the position of Chief Executive Officer (CEO) and Key Managerial Personnel (KMP) of the Company w.e.f. 13th February, 2026.” — [2026-02-13 Change in Management](https://nsearchives.nseindia.com/corporate/ICIL_13022026152828_Stock_Exchange_Intimation-_Cessation_as_CEO__KMP_and_Designation_as_KMP.pdf)
+- **Why Kailash R. Lalpuria is leaving, in the filing's words:** “This decision has been taken on account of his prolonged absence from office and his inability to discharge his duties due to health -related reasons.”
+- In the documents: “the Board of Directors of the Company, at its meeting held today, i.e. 13th February, 2026, has approved the cessation of office of Mr. Kailash R. Lalpuria from the position of Chief Executive Officer (CEO) and Key Managerial Personnel (KMP) of the Company w.e.f. 13th February, 2026.” — [2026-02-13 Change in Management](https://nsearchives.nseindia.com/corporate/ICIL_13022026152828_Stock_Exchange_Intimation-_Cessation_as_CEO__KMP_and_Designation_as_KMP.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-11-20 Resignation](https://nsearchives.nseindia.in/corporate/ICIL_20112026160841_Stock_Exchange_Intimation-_Resignation_of_CFO.pdf) · [2026-11-20 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.in/corporate/ICIL_ROID_105085_KMP_Doc.zip) · [2026-02-13 Change in Management](https://nsearchives.nseindia.com/corporate/ICIL_13022026152828_Stock_Exchange_Intimation-_Cessation_as_CEO__KMP_and_Designation_as_KMP.pdf)
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ICIL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹304.21 on 2026-02-12 (the close before) → ₹547.40 on 2026-11-13: **+79.9%**; Nifty 500 +0.3% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹304.21 on 2026-02-12 (the close before) → ₹590.05 on 2026-11-26: **+94.0%**; Nifty 500 +1.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

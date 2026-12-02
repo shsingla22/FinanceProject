@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BATAINDIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹678.50 on 2026-06-17 (the close before) → ₹642.15 on 2026-11-13: **-5.4%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹678.50 on 2026-06-17 (the close before) → ₹631.70 on 2026-11-26: **-6.9%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,15 +57,15 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Sanjay S. Rao** — Managing Director [designated as Managing Director & CEO]. from: external; experience: more than two decades; qualifications: an MBA from INSEAD, France & Singapore, PGDM in Management TAPMI, India and BE – National Institute of Engineering, Mysore, India.
+**Sanjay S. Rao** — Managing Director [designated as Managing Director & CEO]. from: external; experience: more than two decades; qualifications: MBA from INSEAD, France & Singapore, PGDM in Management TAPMI, India and BE – National Institute of Engineering, Mysore, India.
 
 The filing's own profile: “Mr. Rao brings more than two decades of retail and consumer leadership experience across India, South Asia, China and Europe. He joins Bata India from Nike, where he most recently served as Senior Director, Nike Retail, overseeing the France and Benelux markets. Prior to Nike, Mr. Rao spent several years with Inditex, where he played a pivotal role in establishing Zara's business in India through its joint venture with the Tata Group. He subsequently held senior leadership positions across India, South Asia and China. Mr. Rao has also served as Country Director for Guess in France and holds an MBA from INSEAD.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Senior Director, Nike Retail, overseeing the France and Benelux markets | Nike | — | 2026 |
-| played a pivotal role in establishing Zara's business in India through its joint venture with the Tata Group; senior leadership positions across India, South Asia and China | Inditex | — | — |
-| Country Director for Guess in France | Guess | — | — |
+| Senior Director, Nike Retail, overseeing the France and Benelux markets | Nike | — | — |
+| Played a pivotal role in establishing Zara's business in India through its joint venture with the Tata Group; subsequently senior leadership positions across India, South Asia and China | Inditex | — | — |
+| Country Director, France | Guess | — | — |
 
 ### 5. On the calls
 

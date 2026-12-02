@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/QPOWER.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹743.70 on 2026-02-03 (the close before) → ₹1,481.20 on 2026-11-13: **+99.2%**; Nifty 500 +1.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹743.70 on 2026-02-03 (the close before) → ₹1,472.30 on 2026-11-26: **+98.0%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

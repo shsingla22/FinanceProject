@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/AMBUJACEM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹536.05 on 2026-01-29 (the close before) → ₹381.45 on 2026-11-13: **-28.8%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹536.05 on 2026-01-29 (the close before) → ₹390.95 on 2026-11-26: **-27.1%**; Nifty 500 +4.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

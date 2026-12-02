@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & CEO of the Company** | — (new seat) | Sanjay Kumar (group company; from 2027-05-13) | announced, not yet effective | 2026-10-02 |
+| **Managing Director & CEO** | — (new seat) | Sanjay Kumar (external; from 2027-05-13) | announced, not yet effective | 2026-10-02 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Pursuant to Regulation 30 of SEBI LODR Regulations, 2015, it is hereby informed that the Board, in its Meeting held on 2nd October 2026, has approved the appointment of Shri Sanjay Kumar (DIN: 08346704), Director (Marketing), GAIL (India) Limited as Managing Director & CEO of the Company with effect from the date of vacancy i.e. 13th May 2027 on the recommendation of Nomination and Remuneration Committee of the Board.” — [2026-10-02 Change in Management](https://nsearchives.nseindia.com/corporate/PETRONET_02102026181613_intimationappointmentsigned21026.pdf)
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/PETRONET.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹285.50 on 2026-10-01 (the close before) → ₹324.05 on 2026-11-13: **+13.5%**; Nifty 500 +8.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹285.50 on 2026-10-01 (the close before) → ₹326.45 on 2026-11-26: **+14.3%**; Nifty 500 +10.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -45,7 +45,7 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Sanjay Kumar** — Managing Director & CEO of the Company. from: group company.
+**Sanjay Kumar** — Managing Director & CEO. from: external.
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

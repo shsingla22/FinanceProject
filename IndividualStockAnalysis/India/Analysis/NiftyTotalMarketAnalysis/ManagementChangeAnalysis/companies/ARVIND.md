@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director of the Company designated as ‘Managing Director & President (Textiles)’** | Susheel Kaul (resignation; last day 2026-03-09) | Punit Lalbhai (promoter family; from 2026-04-01) | effective | 2026-01-09 |
+| **Managing Director of the Company designated as ‘Managing Director & President (Textiles)’** | Susheel Kaul (resignation; last day 2026-03-09) | Punit Lalbhai (internal; from 2026-04-01) | effective | 2026-01-09 |
 
-- **Why Susheel Kaul is leaving, in the filing's words:** “Resignation of Mr. Susheel Kaul (DIN: 08208011) as Managing Director & President (Textiles) and as director due to personal reasons.”
+- **Why Susheel Kaul is leaving, in the filing's words:** “has tendered his resignation due to personal reasons”
 - In the documents: “Pursuant to Regulation 30 read with Schedule III of the SEBI Listing Regulations, we hereby inform you that Mr. Susheel Kaul, Managing Director of the Company designated as ‘Managing Director & President (Textiles)’ has tendered his resignation due to personal reasons.” — [2026-03-09 Resignation](https://nsearchives.nseindia.com/corporate/ARVIND1_09032026171039_Arvind.pdf) · [2026-01-09 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ARVIND1_09012026150149_Arvind.pdf)
 
 *All 5 filing(s) read for the seats:* [2026-11-06 General Updates](https://nsearchives.nseindia.com/corporate/ARVIND1_06112026125848_AL_SE_Intimation.pdf) · [2026-04-03 Appointment](https://nsearchives.nseindia.com/corporate/ARVIND1_03042026130507_BM_outcome_-_03042026.pdf) · [2026-04-03 Appointment](https://nsearchives.nseindia.com/corporate/ARVIND1_03042026130619_BM_outcome_-_03042026.pdf) · [2026-03-09 Resignation](https://nsearchives.nseindia.com/corporate/ARVIND1_09032026171039_Arvind.pdf) · [2026-01-09 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ARVIND1_09012026150149_Arvind.pdf)
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ARVIND.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹300.35 on 2026-01-08 (the close before) → ₹507.90 on 2026-11-13: **+69.1%**; Nifty 500 +0.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹300.35 on 2026-01-08 (the close before) → ₹510.45 on 2026-11-26: **+70.0%**; Nifty 500 +1.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,7 +57,9 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Punit Lalbhai** — Managing Director of the Company designated as ‘Managing Director & President (Textiles)’. from: promoter family.
+**Punit Lalbhai** — Managing Director of the Company designated as ‘Managing Director & President (Textiles)’. from: internal.
+
+The filing's own profile: “Punit Lalbhai, Vice Chairman, Arvind Limited is stepping into an executive role to lead the textiles and apparel business as a part of the company’s long term succession plan. The change will be in effect from April 1st, 2026.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

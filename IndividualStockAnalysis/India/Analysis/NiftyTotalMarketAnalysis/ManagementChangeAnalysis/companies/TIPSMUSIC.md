@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer** | Hari Nair (resignation; last day 2026-04-30) | — not named | seat vacant — no successor named | 2026-03-10 |
+| **Chief Executive Officer (Key Managerial Personnel)** | Hari Nair (resignation; last day 2026-04-30) | — not named | seat vacant — no successor named | 2026-03-10 |
 
-- **Why Hari Nair is leaving, in the filing's words:** “Mr. Hari Nair has resigned from the position of Chief Executive Officer of the Company to pursue new opportunities.”
-- In the documents: “Mr. Hari Nair, Chief Executive Officer (Key Managerial Personnel) has tendered his resignation with effect from the close of business hours of April 30, 2026, in order to pursue new opportunities.” — [2026-03-10 Resignation](https://nsearchives.nseindia.com/corporate/TIPSINDLTD_10032026164201_TIPSMUSICCEOResignationP.pdf)
+- **Why Hari Nair is leaving, in the filing's words:** “has tendered his resignation with effect from the close of business hours of April 30, 2026, in order to pursue new opportunities”
+- In the documents: “Hari Nair, Chief Executive Officer (Key Managerial Pers onnel) has tendered his resignation with effect from the close of business hours of April 30, 2026, in order to pursue new opportunities.” — [2026-03-10 Resignation](https://nsearchives.nseindia.com/corporate/TIPSINDLTD_10032026164201_TIPSMUSICCEOResignationP.pdf)
 
 *All 1 filing(s) read for the seats:* [2026-03-10 Resignation](https://nsearchives.nseindia.com/corporate/TIPSINDLTD_10032026164201_TIPSMUSICCEOResignationP.pdf)
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TIPSMUSIC.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹499.35 on 2026-03-09 (the close before) → ₹816.45 on 2026-11-13: **+63.5%**; Nifty 500 +7.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹499.35 on 2026-03-09 (the close before) → ₹777.75 on 2026-11-26: **+55.8%**; Nifty 500 +9.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Hari Nair** — Chief Executive Officer, in the seat since FY2024 per the annual reports on file.
+**Hari Nair** — Chief Executive Officer (Key Managerial Personnel), in the seat since FY2024 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 

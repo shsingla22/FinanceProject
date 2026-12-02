@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chief Executive Officer and a Key Managerial Personnel of the Company, to act as the Group Chief Executive Officer** | J.P. Chalasani (moved to another role in the company or group; last day 2026-02-24) | Ajay Kapur (external; from 2026-02-24) | effective | 2026-02-24 |
 
-- **Why J.P. Chalasani is leaving, in the filing's words:** “Elevation as a member of the Group Executive Council from his current role of Group Chief Executive Officer. He will continue to be designated as a KMP of the Company.” Stays on as: Member, Group Executive Council; continues as Key Managerial Personnel, reporting to the Chairman & Managing Director.
+- **Why J.P. Chalasani is leaving, in the filing's words:** “Elevation as a member of the Group Executive Council from his current role of Group Chief Executive Officer. He will continue to be designated as a KMP of the Company.” Stays on as: Group Executive Council Member; continues as Key Managerial Personnel, reporting to the Chairman & Managing Director.
 - In the documents: “Appointment of Mr. Ajay Kapur as the Chief Executive Officer and a Key Managerial Personnel of the Company, to act as the Group Chief Executive Officer, with effect from 24th February 2026.” — [2026-06-01 Appointment](https://nsearchives.nseindia.com/corporate/SUZLON1_01062026121036_Suzlon01062026.pdf) · [2026-02-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUZLON1_24022026101233_Suzlon24022026.pdf) · [2026-02-24 Appointment](https://nsearchives.nseindia.com/corporate/SUZLON1_24022026102553_Suzlon_24-02-2026.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-09-04 Appointment](https://nsearchives.nseindia.com/corporate/SUZLON1_04092026110948_Suzlon04092026.pdf) · [2026-06-01 Appointment](https://nsearchives.nseindia.com/corporate/SUZLON1_01062026121036_Suzlon01062026.pdf) · [2026-03-27 Resignation](https://nsearchives.nseindia.com/corporate/SUZLON1_27032026190220_Suzlon27032026.pdf) · [2026-02-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUZLON1_24022026101233_Suzlon24022026.pdf) · [2026-02-24 Appointment](https://nsearchives.nseindia.com/corporate/SUZLON1_24022026102553_Suzlon_24-02-2026.pdf) · [2026-02-24 Updates](https://nsearchives.nseindia.com/corporate/SUZLON1_24022026105700_Suzlon240220261.pdf) · +5 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SUZLON.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹56.22 on 2025-10-28 (the close before) → ₹38.25 on 2026-11-13: **-32.0%**; Nifty 500 -0.3% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹56.22 on 2025-10-28 (the close before) → ₹36.29 on 2026-11-26: **-35.5%**; Nifty 500 +1.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -59,9 +59,9 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Ajay Kapur** — Chief Executive Officer and a Key Managerial Personnel of the Company, to act as the Group Chief Executive Officer. from: external; experience: over 36 years; qualifications: holds a degree in economics and MBA from the K.J. Somaiya Institute of Management. He is also an alumnus of The Wharton School of the University of Pennsylvania.
+**Ajay Kapur** — Chief Executive Officer and a Key Managerial Personnel of the Company, to act as the Group Chief Executive Officer. from: external; experience: over 36 years; qualifications: degree in economics and MBA from the K.J. Somaiya Institute of Management; alumnus of The Wharton School of the University of Pennsylvania.
 
-The filing's own profile: “Mr. Ajay Kapur holds a degree in economics and MBA from the K.J. Somaiya Institute of Management. He is also an alumnus of The Wharton School of the University of Pennsylvania. He has over 36 years of expertise in the cement, construction, power and heavy metals sector. He has been extensively involved in several business forums, such as CII, FICCI, and ASSOCHAM. Mr. Ajay Kapur brings significant independent leadership experience with over a decade as CEO of large, listed entities across infrastructure, construction, power and heavy metals. He has been instrumental in building companies with enviable growth, operational excellence and financial stability. Mr. Ajay Kapur's last held position was that of Managing Director of Ambuja Cements Limited (Adani Group Company).”
+The filing's own profile: “Mr. Ajay Kapur brings significant independent leadership experience with over a decade as CEO of large, listed entities across infrastructure, construction, power and heavy metals. He has been instrumental in building companies with enviable growth, operational excellence and financial stability. Mr. Ajay Kapur’s last held position was that of Managing Director of Ambuja Cements Limited (Adani Group Company).”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

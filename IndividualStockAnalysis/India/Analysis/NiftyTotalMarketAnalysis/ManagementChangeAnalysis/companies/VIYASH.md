@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director and Group Chief Executive Officer** | Rajaram Narayanan (moved to another role in the company or group) | Haribabu Bodepudi (group company; from 2025-12-16) | effective | 2025-08-08 |
+| **Managing Director and Group Chief Executive Officer** | Rajaram Narayanan (moved to another role in the company or group; last day 2025-12-16) | Haribabu Bodepudi (group company; from 2025-12-16) | effective | 2025-08-08 |
 
-- **Why Rajaram Narayanan is leaving, in the filing's words:** “Mr. Rajaram Narayanan, Sequent's current Managing Director and Chief Executive Officer, will transition to the role of Chief Executive Officer - Animal Health.” Stays on as: Wholetime director designated as Chief Executive Officer – Animal Health.
-- In the documents: “Approved appointment of Dr. Haribabu Bodepudi (DIN: 01119687) as the Managing Director and Group Chief Executive Officer of the Company for a period of 2 consecutive years w.e.f. December 16, 2025, subject to shareholders approval.” — [2025-12-16 Change in Management](https://nsearchives.nseindia.com/corporate/SEQUENT1_16122025185518_Outcome_BM_Dec_16_2025.pdf) · [2025-08-30 Shareholders meeting](https://nsearchives.nseindia.in/corporate/SEQUENT1_30082025213645_Binder1.pdf) · [2025-08-30 Shareholders meeting](https://nsearchives.nseindia.in/corporate/SEQUENT1_30082025214247_Binder1.pdf) · +1 more
+- **Why Rajaram Narayanan is leaving, in the filing's words:** “Mr. Rajaram Narayanan, Sequent’s current Managing Director and Chief Executive Officer, will transition to the role of Chief Executive Officer - Animal Health.” Stays on as: Whole-time Director and Chief Executive Officer – Animal Health.
+- In the documents: “Appointment of Dr. Haribabu Bodepudi (DIN: 01119687) as Managing Director and Group CEO of the Company with effect from December 16, 2025.” — [2025-12-16 Change in Management](https://nsearchives.nseindia.com/corporate/SEQUENT1_16122025185518_Outcome_BM_Dec_16_2025.pdf) · [2025-08-30 Shareholders meeting](https://nsearchives.nseindia.in/corporate/SEQUENT1_30082025213645_Binder1.pdf) · [2025-08-30 Shareholders meeting](https://nsearchives.nseindia.in/corporate/SEQUENT1_30082025214247_Binder1.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-07-17 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SEQUENT1_17072026165704_SEAnnual_Report_Notice.pdf) · [2026-03-13 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SEQUENT1_13032026194349_SEIntimationVotingResultsWTD.pdf) · [2026-02-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SEQUENT1_05022026205627_Outcome_of_Board_Meeting_05022026_signed.pdf) · [2026-02-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SEQUENT1_05022026211020_Outcome_of_Board_Meeting_05022026_signed.pdf) · [2026-02-05 Change in Management](https://nsearchives.nseindia.com/corporate/SEQUENT1_05022026225606_Outcome_of_BM_05022026.pdf) · [2025-12-23 Cessation](https://nsearchives.nseindia.com/corporate/SEQUENT1_23122025182851_Binder1.pdf) · +6 more
 
@@ -55,15 +55,17 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Haribabu Bodepudi** — Managing Director and Group Chief Executive Officer. from: group company; experience: over 30 years; qualifications: holds a PhD degree in organic chemistry.
+**Haribabu Bodepudi** — Managing Director and Group Chief Executive Officer. from: group company; experience: over 30 years; qualifications: PhD degree in organic chemistry.
 
 The filing's own profile: “Dr. Hari Babu Bodepudi holds a PhD degree in organic chemistry and has over 30 years of industry experience permeating diverse roles in research, manufacturing, quality and operations in both APIs and oral solids. During the last 20 years, he held several leadership roles in technical and commercial operations in Mylan Laboratories, including being the COO of Mylan India, CEO of Mylan India and the Global COO of Mylan. He was responsible for more than 50 Mylan facilities globally, managing more than 200 APIs and 15000 SKUs of different formulations. He has hands-on experience in global supply chain, regulatory, API R&D, quality and commercial operations.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Founder and Chief Executive Officer | Viyash Life Sciences Private Limited | — | — |
-| Non-Executive Director | Sequent Scientific Limited | — | — |
-| COO of Mylan India, CEO of Mylan India and the Global COO of Mylan | Mylan Laboratories | — | — |
+| Founder and Chief Executive Officer | Viyash | — | — |
+| Non-Executive Director | Sequent Scientific Limited | — | 2025 |
+| Global COO | Mylan | — | — |
+| CEO | Mylan India | — | — |
+| COO | Mylan India | — | — |
 
 ### 5. On the calls
 

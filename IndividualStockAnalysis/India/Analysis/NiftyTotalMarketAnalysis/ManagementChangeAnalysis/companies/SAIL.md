@@ -12,9 +12,9 @@
 | **Chairman & Managing Director (CMD)** | Krishna Kumar Singh (interim holder replaced) | Ashok Kumar Panda (internal; from 2026-05-09) | effective | 2026-05-09 |
 
 - **Why Amarendu Prakash is leaving, in the filing's words:** “After considerable reflection, I hereby submit my resignation from the position of Chairman and Managing Director of Steel Authority of India Ltd.”
-- In the documents: “Further, in terms of the Order of the Government of India, Ministry of Steel, Shri Krishna Kumar Singh, Director (Personnel), SAIL has been given the additional Charge of the Post of Chairman and Managing Director, SAIL for a period of 3 months from 2"^^ April, 2026 to 1^^ July, 2026, or till appointment and joining of regular incumbent to the post or until further orders, whichever is the earliest.” — [2026-04-02 Resignation](https://nsearchives.nseindia.com/corporate/SAIL_02042026122818_02042026.pdf) · [2026-04-02 Change in Management](https://nsearchives.nseindia.com/corporate/SAIL_02042026123259_02042026.pdf)
-- **Why Krishna Kumar Singh is leaving, in the filing's words:** “not stated” Stays on as: Director (Personnel), SAIL.
-- In the documents: “It is hereby informed that subsequent to appointment by. Government of India vide their order dated May, 2026, Dr. Ashok Kumar Panda, Director (Finance), Steel Authority of India Limited has joined as Chairman & Managing Director (CMD), Steel Authority of India Limited, w.e.f. 9^*^ May, 2026.” — [2026-05-09 Appointment](https://nsearchives.nseindia.com/corporate/SAIL_09052026203504_Comp_090592026.pdf) · [2026-04-02 Resignation](https://nsearchives.nseindia.com/corporate/SAIL_02042026122818_02042026.pdf) · [2026-04-02 Change in Management](https://nsearchives.nseindia.com/corporate/SAIL_02042026123259_02042026.pdf)
+- In the documents: “Shri Amarendu Prakash, Chairman and Managing Director, Steel Authority of India Limited (SAIL) has tendered notice of resignation to Ministry of Steel, Government of India” — [2026-04-02 Resignation](https://nsearchives.nseindia.com/corporate/SAIL_02042026122818_02042026.pdf) · [2026-04-02 Change in Management](https://nsearchives.nseindia.com/corporate/SAIL_02042026123259_02042026.pdf)
+- **Why Krishna Kumar Singh is leaving, in the filing's words:** “for a period of 3 months” Stays on as: Director (Personnel), SAIL.
+- In the documents: “Dr. Ashok Kumar Panda, Director (Finance), Steel Authority of India Limited has joined as Chairman & Managing Director (CMD), Steel Authority of India Limited” — [2026-05-09 Appointment](https://nsearchives.nseindia.com/corporate/SAIL_09052026203504_Comp_090592026.pdf) · [2026-04-02 Resignation](https://nsearchives.nseindia.com/corporate/SAIL_02042026122818_02042026.pdf) · [2026-04-02 Change in Management](https://nsearchives.nseindia.com/corporate/SAIL_02042026123259_02042026.pdf)
 
 *All 4 filing(s) read for the seats:* [2026-05-09 Appointment](https://nsearchives.nseindia.com/corporate/SAIL_09052026203504_Comp_090592026.pdf) · [2026-04-02 Resignation](https://nsearchives.nseindia.com/corporate/SAIL_02042026122818_02042026.pdf) · [2026-04-02 Change in Management](https://nsearchives.nseindia.com/corporate/SAIL_02042026123259_02042026.pdf) · [2025-12-25 Appointment](https://nsearchives.nseindia.com/corporate/SAIL_25122025201044_24122025.pdf)
 
@@ -40,7 +40,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SAIL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹155.82 on 2026-04-01 (the close before) → ₹176.20 on 2026-11-13: **+13.1%**; Nifty 500 +13.4% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹155.82 on 2026-04-01 (the close before) → ₹160.96 on 2026-11-26: **+3.3%**; Nifty 500 +15.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -70,16 +70,16 @@ When they took the seat is not in the documents or annual reports on file, so no
 |---|---|---|---|
 | Director (Personnel) | Steel Authority of India Limited (SAIL) | — | — |
 
-**Ashok Kumar Panda** — Chairman & Managing Director (CMD). from: internal; experience: more than 3 decades; qualifications: B.E. in Electrical Engineering, Full-Time PGDM and later also acquired Ph.D. in Business Management.
+**Ashok Kumar Panda** — Chairman & Managing Director (CMD). from: internal; experience: more than 3 decades; qualifications: B.E. in Electrical Engineering; Full-Time PGDM; Ph.D. in Business Management.
 
-The filing's own profile: “Dr. Ashok Kumar Panda is technocrat-cum-fmance expert widely recognized for his deep technicai^ knowledge and domain expertise. After completing his B.E. in Electrical Engineering, he joined SAIL as Management Trainee (Technical) in 1992 but kept his zeal to enhance his knowledge alive, and completed his Full-Time PGDM and later also acquired Ph.D. in Business Management. Dr. Panda has more than 3 decades of experience cutting across disciplines, and hierarchy in different Plants/Units of SAIL, a technology driven Company. He has major contributions to his credit in the areas of strategic planning and policy making, production, projects appraisal and execution, marketing and sales, procurement, EBITDA improvement, cost and budget, treasury management, taxation, etc.”
+The filing's own profile: “Dr. Panda has more than 3 decades of experience cutting across disciplines”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Management Trainee (Technical) | Steel Authority of India Limited (SAIL) | 1992 | — |
 | Director (Finance) | Steel Authority of India Limited (SAIL) | — | 2026 |
-| Director (Commercial) (charge held for a brief period of about 9 months) | Steel Authority of India Limited (SAIL) | — | — |
-| Nominee Director | ICVL, a joint venture of SAIL | — | — |
+| Director (Commercial) (held the charge for about 9 months) | Steel Authority of India Limited (SAIL) | — | — |
+| Nominee Director | ICVL | — | — |
 
 ### 5. On the calls
 

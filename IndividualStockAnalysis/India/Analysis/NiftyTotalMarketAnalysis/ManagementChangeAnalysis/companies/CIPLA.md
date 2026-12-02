@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Managing Director & Global Chief Executive Officer** | Umang Vohra (end of term; last day 2026-03-31) | Achin Gupta (internal; from 2026-04-01) | effective | 2025-10-30 |
 
-- **Why Umang Vohra is leaving, in the filing's words:** “Mr Umang Vohra, Managing Director and Global Chief Executive Officer (MD&GCEO) has expressed his intention to not seek re-appointment as the Managing Director and Global Chief Executive Officer of the Company, upon completion of his current term on 31st March, 2026.”
-- In the documents: “As part of the Company's structured succession planning, Mr Achin Gupta (DIN: 09491674), Global Chief Operating Officer has been elevated and appointed as the Managing Director & Global Chief Executive Officer of the Company with effect from 1st April, 2026 for a term of 5 years up to 31st March, 2031, liable to retire by rotation.” — [2026-02-23 Shareholders meeting](https://nsearchives.nseindia.com/corporate/CIPLA_23022026204635_Postal_Ballot_notice_SE_signed.pdf) · [2025-10-30 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/CIPLA_30102025134541_Outcomeofmeetingsigned.pdf) · [2025-10-30 Change in Management](https://nsearchives.nseindia.in/corporate/CIPLA_30102025134734_Outcomeofmeetingsigned.pdf) · +1 more
+- **Why Umang Vohra is leaving, in the filing's words:** “As I will be completing my tenure as the Managing Director and Global Chief Executive Officer of the Company on 31st March, 2026, and do not wish to seek re-appointment”
+- In the documents: “As part of the Company’s structured succession planning, Mr Achin Gupta (DIN: 09491674), Global Chief Operating Officer has been elevated and appointed as the Managing Director & Global Chief Executive Officer of the Company with effect from 1st April, 2026 for a term of 5 years up to 31st March, 2031, liable to retire by rotation.” — [2026-02-23 Shareholders meeting](https://nsearchives.nseindia.com/corporate/CIPLA_23022026204635_Postal_Ballot_notice_SE_signed.pdf) · [2025-10-30 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/CIPLA_30102025134541_Outcomeofmeetingsigned.pdf) · [2025-10-30 Change in Management](https://nsearchives.nseindia.in/corporate/CIPLA_30102025134734_Outcomeofmeetingsigned.pdf) · +1 more
 
 *All 15 filing(s) read for the seats:* [2026-10-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CIPLA_27102026133100_Cipla_SE_20261027_FR_Signed.pdf) · [2026-07-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CIPLA_23072026131318_SEIntimationChangeinSMPsigned.pdf) · [2026-07-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CIPLA_23072026115824_SEIntimationFinancialresultsQ1FY27F.pdf) · [2026-07-23 Updates](https://nsearchives.nseindia.com/corporate/CIPLA_23072026133041_Reg30_5__BM23072026signed.pdf) · [2026-07-04 Updates](https://nsearchives.nseindia.com/corporate/CIPLA_04072026185512_Transcript_filling_signed_final.pdf) · [2026-07-03 Updates](https://nsearchives.nseindia.com/corporate/CIPLA_03072026184442_AGM_Transcript_FINAL_signed.pdf) · +9 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CIPLA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,581.10 on 2025-10-29 (the close before) → ₹1,391.80 on 2026-11-13: **-12.0%**; Nifty 500 -0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,581.10 on 2025-10-29 (the close before) → ₹1,450.00 on 2026-11-26: **-8.3%**; Nifty 500 +0.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,12 +57,13 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Achin Gupta** — Managing Director & Global Chief Executive Officer. from: internal; experience: In over two decades of his career; qualifications: Achin holds a M Tech degree from IIT Delhi, specializing in Biochemical Engineering and Biotechnology and an MBA from IIM, Ahmedabad..
+**Achin Gupta** — Managing Director & Global Chief Executive Officer. from: internal; experience: over two decades; qualifications: M Tech degree from IIT Delhi, specializing in Biochemical Engineering and Biotechnology and an MBA from IIM, Ahmedabad.
 
-The filing's own profile: “Achin Gupta has been serving as the Global Chief Operating Officer of the Company since February 2025. He joined Cipla in 2021 as the CEO of the One India business and has been an integral member of the Management Council. He has driven strong growth, expanded Cipla's reach in chronic therapies and underserved geographies, and strengthened its core operations. Under his leadership, the India business delivered market-leading profitability, modernized its retail force, and introduced consumer-focused innovations. Achin also forged strategic global partnerships, positioning Cipla as a preferred innovation-led collaborator. Achin holds a M Tech degree from IIT Delhi, specializing in Biochemical Engineering and Biotechnology and an MBA from IIM, Ahmedabad.”
+The filing's own profile: “Achin Gupta has been serving as the Global Chief Operating Officer of the Company since February 2025. He joined Cipla in 2021 as the CEO of the One India business and has been an integral member of the Management Council. He has driven strong growth, expanded Cipla’s reach in chronic therapies and underserved geographies, and strengthened its core operations. Under his leadership, the India business delivered market-leading profitability, modernized its retail force, and introduced consumer-focused innovations. Achin also forged strategic global partnerships, positioning Cipla as a preferred innovation-led collaborator.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
+| MD & GCEO Designate | Cipla Limited (CIPLA) | 2026 | 2026 |
 | Global Chief Operating Officer | Cipla Limited (CIPLA) | 2025 | 2026 |
 | CEO of the One India business | Cipla Limited (CIPLA) | 2021 | — |
 

@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Whole-time Director (President & CEO)** | Virag Joshi (retirement; last day 2026-03-31) | Manish Dawar (internal; from 2026-04-01) | effective | 2026-02-04 |
 
-- **Why Virag Joshi is leaving, in the filing's words:** “After a long and a very successful tenure with the Company, Mr. Virag Joshi, Whole-time Director (President & CEO) of the Company has expressed his desire to superannuate from the whole-time services of the Company.” Stays on as: Non-Executive Director of the Company, providing strategic advisory services as and when required.
-- In the documents: “Mr Manish Dawar, Whole-time Director & CFO shall be elevated as Whole-time Director (President & CEO) of the Company w.e.f. April 1, 2026.” — [2026-02-04 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026123828_DIL_SMP_04022026_sd.pdf) · [2026-02-04 Press Release](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026125243_PressReleasefinalsd.pdf) · [2026-02-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026120617_DIL_Results_sd.pdf) · +1 more
+- **Why Virag Joshi is leaving, in the filing's words:** “Mr. Virag Joshi , Whole -time Director (President & CEO ) of the Company has expressed his desire to superannuate  from the whole -time services of the Company” Stays on as: Non-Executive Director of the Company, providing strategic advisory services as and when required.
+- In the documents: “Accordingly, Mr. Joshi shall superannuate as Whole -time Director (President & CEO) w.e.f. close of business hours of March 31, 2026 and thereafter shall continue as a Non -Executive Director of the Company .” — [2026-02-04 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026123828_DIL_SMP_04022026_sd.pdf) · [2026-02-04 Press Release](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026125243_PressReleasefinalsd.pdf) · [2026-02-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_04022026120617_DIL_Results_sd.pdf) · +1 more
 
 *All 14 filing(s) read for the seats:* [2026-08-31 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_31082026191229_SE_Intimation_Rohan_Kichlu_resignation_DSC.pdf) · [2026-08-31 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/DEVYANI_ROID_97519_KMP_Doc.zip) · [2026-08-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_14082026180220_DILAGMOutcome14082026_sd.pdf) · [2026-05-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_15052026123413_Outcome_15052026Reg30sd.pdf) · [2026-05-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DEVYANI_15052026123654_Outcome_15052026Reg30sd.pdf) · [2026-03-05 Change in Management](https://nsearchives.nseindia.com/corporate/DEVYANI_05032026185334_Intimation_-_Resignation_of_SMP_DSC.pdf) · +8 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/DEVYANI.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹116.04 on 2026-02-03 (the close before) → ₹129.87 on 2026-11-13: **+11.9%**; Nifty 500 +1.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹116.04 on 2026-02-03 (the close before) → ₹124.88 on 2026-11-26: **+7.6%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,7 +57,7 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Manish Dawar** — Whole-time Director (President & CEO). from: internal; experience: over three decades of leadership experience across global and Indian enterprises; qualifications: bachelor's degree in commerce with Honours from Panjab University, Chandigarh. He is also a member of the Institute of Chartered Accountants of India and the Institute of Company Secretaries of India.
+**Manish Dawar** — Whole-time Director (President & CEO). from: internal; experience: over three decades; qualifications: bachelor's degree in commerce with Honours from Panjab University, Chandigarh; member of the Institute of Chartered Accountants of India and the Institute of Company Secretaries of India.
 
 The filing's own profile: “Mr. Manish Dawar holds a bachelor's degree in commerce with Honours from Panjab University, Chandigarh. He is also a member of the Institute of Chartered Accountants of India and the Institute of Company Secretaries of India. He has wide experience in various industry domains and across various geographies in the world. He has worked in various corporates including Hindustan Unilever Limited, Reebok India, Reckitt Benckiser, Vedanta and Vodafone India.”
 

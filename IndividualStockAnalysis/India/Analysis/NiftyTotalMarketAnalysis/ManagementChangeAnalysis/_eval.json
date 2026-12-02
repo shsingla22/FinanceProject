@@ -112,10 +112,13 @@
   "with_verdict": 64,
   "no_verdict": [],
   "by_verdict": {
-   "change_of_control": 11,
-   "stake_change_no_control_change": 40,
-   "dilution_only": 8,
-   "within_promoter_family": 5
+   "change_of_control": 4,
+   "promoter_exit": 2,
+   "stake_change_no_control_change": 41,
+   "new_co_promoter": 4,
+   "dilution_only": 10,
+   "same_owner_different_vehicle": 2,
+   "within_promoter_family": 1
   },
   "read_as_none": [],
   "read_as_none_unreviewed": [],
@@ -137,7 +140,7 @@
      "from nil"
     ],
     "verdict": "change_of_control",
-    "what": "Emirates NBD Bank (P.J.S.C.) subscribed to 92,91,34,820 new shares at INR 280 (about USD 3bn) allotted 18 June 2026, taking 60% of RBL Bank, which previously had no promoter. Its mandatory 26% open offer closed with nil shares tendered. ENBD is now promoter and in control.",
+    "what": "Emirates NBD Bank subscribed to a preferential issue of 929,134,820 new RBL Bank shares at \u20b9280 on 18 June 2026, taking 60% and becoming the promoter. Its mandatory open offer for 26% drew no tenders. RBL Bank previously had no promoter.",
     "reviewed": ""
    },
    {
@@ -156,7 +159,7 @@
      "from nil"
     ],
     "verdict": "change_of_control",
-    "what": "Abu Dhabi's International Holding Company PJSC, through Avenir Investment RSC Ltd, subscribed to a \u20b98,850 crore preferential issue of shares and warrants at \u20b9139 and completed a mandatory open offer on 14 May 2026. Avenir was classified promoter and controlling shareholder from 15 May 2026; the company had had no promoter since 2023.",
+    "what": "Sammaan Capital had no promoter. Abu Dhabi's IHC, through Avenir Investment RSC Ltd, took 28.4% by a preferential issue at \u20b9139, completed a mandatory open offer, and became promoter with board control on 15 May 2026. Its stake later rose to 33.32%.",
     "reviewed": ""
    },
    {
@@ -174,7 +177,7 @@
      "above 25%"
     ],
     "verdict": "change_of_control",
-    "what": "Inspira Global (Agrawal family), through Lenexis Foodworks and affiliates, acquired control of Restaurant Brands Asia: \u20b9900 crore preferential equity plus \u20b9600 crore warrants, purchase of QSR Asia's entire 11.26% stake at \u20b970, and a 26% open offer. Completed 7 July 2026; Everstone-backed QSR Asia exited and was reclassified public.",
+    "what": "Everstone's QSR Asia sold its entire 11.26% promoter stake to Inspira Global, the Agrawal family group. Inspira also subscribed to new shares and warrants and completed a mandatory open offer. It took control on 7 July 2026 with 41.78%, and the sellers were reclassified as public.",
     "reviewed": ""
    },
    {
@@ -192,8 +195,8 @@
      "below 25%",
      "to nil"
     ],
-    "verdict": "change_of_control",
-    "what": "Promoter Epsilon Bidco Pte. Ltd. (Blackstone vehicle, ultimate beneficial owner Sun Yiming) sold its entire 26.37% holding in EPL on 1 September 2026 through on-market/block trades, falling to 0%. Buyers were institutional investors (Bandhan MF, PSP Investment Board, ADIA and others); no new promoter emerged. Board approved its reclassification from promoter to public.",
+    "verdict": "promoter_exit",
+    "what": "Epsilon Bidco Pte. Ltd., the sole promoter (a Blackstone vehicle), sold its entire 26.37% stake through on-market trades on 1 September 2026. No new promoter arrived. Its reclassification from promoter to public was applied for and awaits stock-exchange no-objection.",
     "reviewed": ""
    },
    {
@@ -209,7 +212,7 @@
     "change": -20.04,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter group (API Holdings / Docon Technologies) sold down from 71.06% to 51.02% over the year \u2014 roughly 10% around December 2025 and a further 9.9% in August 2026 \u2014 while retaining majority control. Separately, promoter Docon was amalgamated into fellow promoter-group member API Holdings, with no change in aggregate promoter holding.",
+    "what": "Promoter Docon Technologies sold about 9.9% in August 2026, taking the promoter holding from 60.92% to 51.02%. Docon was then amalgamated into its group company API Holdings on 3 September 2026, which now holds the 51.02% directly. Control is unchanged.",
     "reviewed": ""
    },
    {
@@ -225,7 +228,7 @@
     "change": -16.43,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter Sagility B.V. sold down in the open market. Promoter-group holding fell from 67.38% (Sep 2025) to 50.95% (Dec 2025), and a further 11.96% sale on 2026-11-19 left it at 38.99%. No new promoter or controlling owner arrived; Sagility B.V. remains promoter.",
+    "what": "Promoter Sagility B.V. sold 11.96% of the capital in the open market, disclosed on 19 November 2026, cutting its holding from 50.95% to 38.99%. It remains the promoter. No new promoter arrived. The register also shows promoter holding at 67.38% on 30 September 2025.",
     "reviewed": ""
    },
    {
@@ -241,7 +244,7 @@
     "change": -15.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter entities Tenneco Mauritius Holdings Ltd and Tenneco (Mauritius) Ltd sold about 15% of capital in open-market/block sales disclosed 2026-08-18. Promoter-group holding fell from 74.79% to 59.79%, retaining majority control; SBI Mutual Fund schemes picked up 5.21%, reaching 6.1%. No new controller arrived.",
+    "what": "The Tenneco promoter entities sold 15.0% of the capital on the open market in August 2026. Tenneco Mauritius Holdings sold 12.53% and Tenneco (Mauritius) sold 2.47%. Promoter holding fell from 74.79% to 59.79%. The same promoters still control the company.",
     "reviewed": ""
    },
    {
@@ -259,7 +262,7 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter entity Samayat Services LLP sold 13.97% of VMM's capital on 2026-03-02, cutting promoter-group holding from 54.09% to 40.12%. Institutions such as HDFC Mutual Fund (+2.9%) picked up stock. The same promoter group stayed in control; no new controlling owner appeared and no open offer was made.",
+    "what": "The promoter Samayat Services LLP sold 13.97% of the capital, disclosed on 2 March 2026. Promoter holding fell from 54.09% to 40.12%. Samayat Services LLP remains the promoter. No new promoter arrived.",
     "reviewed": ""
    },
    {
@@ -276,8 +279,8 @@
     "crossed": [
      "above 50%"
     ],
-    "verdict": "change_of_control",
-    "what": "The scheme of amalgamation of Quality Care India Limited into Aster DM Healthcare became effective 1 July 2026. Shares issued under the scheme made BCP Asia II Topco IV Pte. Ltd. a promoter holding 29.71% \u2014 larger than founder Azad Moopen's 24.01%. Promoter-group holding rose from 40.39% to 53.72%; the company was renamed Aster DM Quality Care India Limited.",
+    "verdict": "new_co_promoter",
+    "what": "Quality Care India Limited was amalgamated into Aster DM Healthcare under a scheme effective 1 July 2026. BCP Asia II Topco IV received new shares and was categorised as a promoter. The Moopen promoters stayed, diluted from 40.39% to 24.01%.",
     "reviewed": ""
    },
    {
@@ -295,7 +298,7 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter holding company Jupiter Capital Private Limited sold large blocks of AXISCADES shares \u2014 2.35% disclosed 2026-07-08 (leaving 50.15%) and 10.86% disclosed 2026-10-06 (leaving 39.29%). Promoter-and-group holding fell from 58.08% to 44.82%. No buyer, open offer or control transfer is disclosed; Jupiter remains the largest holder and promoter.",
+    "what": "Promoter Jupiter Capital Private Limited sold about 13.21% of the capital in two tranches (2.35% disclosed in July 2026 and 10.86% disclosed in October 2026). Promoter-group holding fell from 58.03% to 44.82%. Jupiter Capital remains the promoter with 39.29%; no new promoter arrived.",
     "reviewed": ""
    },
    {
@@ -310,8 +313,8 @@
     ],
     "change": -12.01,
     "crossed": [],
-    "verdict": "stake_change_no_control_change",
-    "what": "Promoter-and-group holding fell from 83.29% (31-Mar-2026) to 71.48% in the 04-Jun-2026 shareholding disclosure, a drop of about 11.8 percentage points, and stayed at 71.4% thereafter. The promoter group retains a large majority and control. No filing here explains the sale or names any buyer.",
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 83.29% at 31 March 2026 to 71.48% in a mid-quarter shareholding pattern dated 4 June 2026, then 71.4%. The documents do not explain it; the off-cycle pattern suggests a share issue. No promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -327,7 +330,7 @@
     "change": -11.86,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Sumedh Tools Private Limited, a promoter group entity, sold 5,83,43,040 shares (6.56% of capital) through a block deal on 23 December 2025, cutting its stake to nil. The company said this was promoter group stake rationalisation with no change in control or management; existing promoters continue.",
+    "what": "Promoter-group entity Sumedh Tools Private Limited sold its entire 6.56% stake through a block deal on 23 December 2025. Promoter holding fell from 73.01% to 66.46%, and later to 61.15% in July 2026 for reasons not stated. The existing promoters still control the company.",
     "reviewed": ""
    },
    {
@@ -342,8 +345,8 @@
     ],
     "change": 11.29,
     "crossed": [],
-    "verdict": "dilution_only",
-    "what": "Promoter holding rose from 55% to 66.29% purely through fresh share issues to the promoters: shares allotted under the NCLT-approved composite scheme (Asia Investments' Automotive Undertaking demerged into Gabriel) in June 2026, then a preferential allotment of 1,44,04,204 shares to Asia Investments Private Limited as consideration for HL Mando ANAND India shares. Same ANAND Group control.",
+    "verdict": "stake_change_no_control_change",
+    "what": "The ANAND Group promoters raised their holding from 55.0% to 66.29%. Gabriel issued shares to promoter entities under an NCLT-approved scheme of arrangement, then made a preferential allotment to Asia Investments Private Limited. The same group still controls the company.",
     "reviewed": ""
    },
    {
@@ -361,7 +364,7 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter Whirlpool Mauritius Limited sold 11.24% of the capital in the open market on 2025-12-08, cutting promoter-and-group holding from 51.0% to 39.76%. No new promoter or controlling owner arrived; the same promoter group remains in control at 39.76% through subsequent quarters.",
+    "what": "Promoter Whirlpool Mauritius Limited sold 11.24% of the capital in the open market, cutting the promoter holding from 51.0% to 39.76%. It remains the promoter, and no new promoter arrived.",
     "reviewed": ""
    },
    {
@@ -376,8 +379,8 @@
     ],
     "change": -10.81,
     "crossed": [],
-    "verdict": "change_of_control",
-    "what": "Blackstone's BCP Topco VII sold its entire 75.19% promoter stake in Aadhar Housing Finance: 28,20,52,121 shares to BCP Asia II Holdco VII (a different Blackstone fund) at \u20b9425 and 4,41,39,236 shares to AXDI LDII SPV 1. Completed 25\u201326 February 2026 after a mandatory open offer; the acquirer became promoter and the old promoter group was reclassified as public.",
+    "verdict": "same_owner_different_vehicle",
+    "what": "Blackstone moved its controlling stake in Aadhar Housing Finance from its older funds' vehicle, BCP Topco VII, to a newer funds' vehicle, BCP Asia II Holdco VII. The old vehicle sold all 75.19%, including about 10% to public investor AXDI LDII SPV 1. Blackstone still controls the company.",
     "reviewed": ""
    },
    {
@@ -393,7 +396,7 @@
     "change": -9.99,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "The Company completed a Qualified Institutions Placement raising Rs.1,613.97 crore by allotting equity shares to qualified institutional buyers. Promoter holding fell from 84.02% to 74.03% purely from the new issue; public holding rose to 25.97%, meeting minimum public shareholding norms. No promoter sold and no new controller arrived.",
+    "what": "The promoter holding fell from 84.02% to 74.03% because the company issued new shares to institutional buyers in a Qualified Institutions Placement raising Rs.1,613.97 crore. No promoter arrived or left. The company now meets the minimum public shareholding requirement.",
     "reviewed": ""
    },
    {
@@ -411,7 +414,7 @@
      "below 50%"
     ],
     "verdict": "dilution_only",
-    "what": "Promoter-and-group holding fell from 54.45% to 44.68% only because the company issued fresh shares \u2014 a preferential allotment in January 2026 (6.88% to Mylan Inc) and a further 87,86,362 shares allotted on 2026-06-29. Reg 29 shows promoters neither sold nor bought any shares.",
+    "what": "The promoter group's holding fell from 54.45% to 44.68% because the company issued new shares, including a preferential allotment of 6.88% to Mylan Inc in January 2026 and another preferential issue on 29 June 2026. Promoters neither sold nor bought. Nobody arrived or left as promoter.",
     "reviewed": ""
    },
    {
@@ -427,7 +430,7 @@
     "change": -9.69,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "JSW Infrastructure raised capital through a qualified institutions placement combined with an offer for sale by Sajjan Jindal Family Trust, the promoter selling shareholder, to meet minimum public shareholding. Promoter-group holding fell from 83.62% to 73.93%; the Jindal promoter group still controls the company.",
+    "what": "In June 2026 the company ran a qualified institutions placement combining a fresh issue with an offer for sale by the promoter, Sajjan Jindal Family Trust, to meet the minimum public shareholding requirement. Promoter-group holding fell from 83.62% to 73.93%. Control is unchanged.",
     "reviewed": ""
    },
    {
@@ -443,7 +446,7 @@
     "change": -9.57,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The promoter block held by BCP Topco IX Pte. Ltd. (Blackstone) was sold down by about 9.5% of capital around 18 December 2025, taking promoter-and-group holding from 40.1% to 30.59%. Institutions such as Kotak Mahindra Mutual Fund bought in the market. The same promoter still holds about 30.5% and controls the company.",
+    "what": "The promoter holding fell from 40.1% at 30 September 2025 to 30.59% at 31 December 2025, a reduction of about 9.5% of the capital. BCP Topco IX Pte. Ltd. remains the promoter with about 30.5%. No promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -459,7 +462,7 @@
     "change": -9.29,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter entity Vivira Investment & Trading Private Limited sold a 9.29% block in the open market in early January 2026, cutting its holding to 29.74% and total promoter-group holding from 69.89% to 60.6%. SBI Mutual Fund picked up 5.73%. Promoters retain majority control; management unchanged.",
+    "what": "Promoter entity Vivira Investment & Trading Private Limited sold 9.29% of the capital in the open market, disclosed on 2026-01-02. The promoter group holding fell from 69.89% to 60.6% and has stayed there. The promoters remain promoters and keep majority control.",
     "reviewed": ""
    },
    {
@@ -475,7 +478,7 @@
     "change": -9.26,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter entities (Aeon Trading LLP, Lloyds Metals & Minerals Trading LLP, Lloyds Enterprises Limited) sold about 7.15% of capital in the open market, largely picked up by Thriveni Earthmovers (non-promoter), which now holds 9.05%. Promoter-group holding fell 49.26% to 40.0%; Lloyds Enterprises still holds 32.66% and retains control.",
+    "what": "Three promoter entities sold 7.15% of the capital on the open market in February 2026, while non-promoter Thriveni Earthmovers bought 7.14%. Promoter holding fell from 49.26% to 41.92%, then to 40.0% by August 2026. The same promoters remain.",
     "reviewed": ""
    },
    {
@@ -491,7 +494,7 @@
     "change": -8.83,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "General Atlantic Singapore Fund Pte Ltd, the private-equity promoter, sold 8.76% of KFin Technologies in one transaction on 2026-08-25, cutting promoter-group holding from 22.82% to 14.06%. Mirae Asset Mutual Fund and other public investors bought; no new promoter or controller emerged. Two non-shareholding promoter-group entities were also reclassified to public.",
+    "what": "General Atlantic Singapore Fund Pte Ltd, the promoter, sold 8.76% of the capital in August 2026. The promoter-group holding fell from 22.82% to 14.06%, and General Atlantic remains the promoter. Two promoter-group entities holding no shares were reclassified as public.",
     "reviewed": ""
    },
    {
@@ -507,7 +510,7 @@
     "change": -8.74,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "General Atlantic Singapore RR Pte. Ltd, a promoter-classified private-equity holder, sold 8.45% of Rubicon's capital on 2026-09-01, cutting its stake to 27.34% and total promoter-group holding from 59.76% to 51.25%. No new promoter arrived; Parag Sancheti continues as Director and CEO. Small earlier slippage came from ESOP allotments.",
+    "what": "Promoter General Atlantic Singapore RR Pte. Ltd. sold 8.45% of the capital, disclosed on 1 September 2026, and holds 27.34% after. Promoter-group holding fell from 59.99% to 51.25%, with slight ESOP dilution. No promoter left or arrived.",
     "reviewed": ""
    },
    {
@@ -523,7 +526,7 @@
     "change": -8.56,
     "crossed": [],
     "verdict": "change_of_control",
-    "what": "JSW Paints Limited completed its purchase of 60.76% of Akzo Nobel India (now JSW Dulux Limited) from Akzo Nobel's subsidiaries under a June 2025 SPA, after a 26% open offer. From 10 December 2025 JSW Paints holds 61.2% and is the promoter; the Akzo Nobel entities were reclassified as public.",
+    "what": "JSW Paints bought 60.76% of the company from Akzo Nobel's two promoter entities under a share purchase agreement, completed on 10 December 2025, and holds 61.2%. The Akzo Nobel entities were reclassified as public. The company is now JSW Dulux.",
     "reviewed": ""
    },
    {
@@ -541,7 +544,7 @@
      "above 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Existing promoter entities raised their stake from 46.21% to 54.53% by buying 8.32% in open-market/block purchases \u2014 Electrosteel Thermal Coal Ltd bought 3.32% (March 2026) and Wilcox Merchants Pvt Ltd with PACs bought 5% (October 2026). Non-promoter funds sold down. No new controller.",
+    "what": "The existing promoter group raised its holding from 46.21% to 54.53% by buying shares on the open market. Electrosteel Thermal Coal Limited bought 3.32% in March 2026 and Wilcox Merchants Private Ltd with persons acting in concert bought 5% in October 2026. No promoter left or arrived.",
     "reviewed": ""
    },
    {
@@ -557,7 +560,7 @@
     "change": -8.08,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The President of India, through the Department of Financial Services, Ministry of Finance, sold about 8.08% of the bank's capital, cutting promoter holding from 89.27% to 81.19%. Life Insurance Corporation of India picked up 2.9%, reaching 6.05%. The Government remains the controlling promoter.",
+    "what": "The Government of India, the promoter, sold 8.08% of the bank's capital, taking its holding from 89.27% to 81.19%. It remains the promoter and majority owner. LIC, not a promoter, acquired 2.9% and holds 6.05%. No filing text explains the sale.",
     "reviewed": ""
    },
    {
@@ -573,7 +576,7 @@
     "change": -7.72,
     "crossed": [],
     "verdict": "within_promoter_family",
-    "what": "Promoter Manish Mohanka gifted 72,78,925 shares (9.69% of capital) off-market to MM Business Trust, a promoter-group trust whose trustee is Mehul Mohanka, under a SEBI exemption order. Aggregate promoter-group holding stayed 67.50% with no change in control. Earlier, a Dec-2025 preferential issue cut promoter holding from 74.8% to 67.27%. Mehul Mohanka (MD & Group CEO) now leads.",
+    "what": "Promoter Manish Mohanka gifted 9.69% of Tega Industries to MM Business Trust, a promoter-group trust whose trustee is Mehul Mohanka, on 23 March 2026. The Mohanka family remains the promoter. Earlier, a preferential issue diluted the promoter holding from 74.8% to 67.27%.",
     "reviewed": ""
    },
    {
@@ -589,7 +592,7 @@
     "change": -7.53,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "No change of control. The promoter group stayed at 68.31% through June 2026, then eased to 60.78% in an off-cycle 20 July 2026 shareholding pattern filed after a capital restructuring, i.e. fresh shares issued. The same promoters still hold a controlling 60.78%. The only filing is Torrent's own purchase of JB Chemicals shares.",
+    "what": "The promoter-group holding fell from 68.31% to 60.78% in a shareholding pattern dated 2026-07-20 and stayed there. The filings do not explain it; an off-quarter pattern suggests the company issued new shares. No promoter is shown arriving or leaving.",
     "reviewed": ""
    },
    {
@@ -604,8 +607,8 @@
     ],
     "change": -7.38,
     "crossed": [],
-    "verdict": "change_of_control",
-    "what": "Under a 13 July 2025 share purchase agreement, Piramal-family promoter entities sold out to Multiples Private Equity funds, which acquired control and were classified as promoters. The transaction completed in December 2025: promoter sellers offloaded 26.07% via open market and Multiples' funds bought 18.68%, holding 22.92%.",
+    "verdict": "new_co_promoter",
+    "what": "Multiples Private Equity took control from the Piramal family under a July 2025 share purchase agreement. Control passed on 23 September 2025. In December 2025 Piramal entities sold 26.07% and the Multiples funds rose to 22.92%. The Piramals remain minority promoters.",
     "reviewed": ""
    },
    {
@@ -620,8 +623,8 @@
     ],
     "change": -7.0,
     "crossed": [],
-    "verdict": "change_of_control",
-    "what": "Adani Commodities LLP sold its entire 20% stake in AWL \u2014 13% off-market to Lence Pte. Ltd. and 7% by bulk deal \u2014 completing the July 2025 share purchase agreement. The shareholders' agreement was terminated, Lence (Wilmar International's wholly owned subsidiary) acquired sole control, and the Adani Group was reclassified from promoter to public.",
+    "verdict": "promoter_exit",
+    "what": "The Adani Group left AWL. Adani Commodities LLP sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025 and its last 7% in a bulk deal on 21 November 2025. It then applied to be reclassified as public. Wilmar now has sole control.",
     "reviewed": ""
    },
    {
@@ -637,7 +640,7 @@
     "change": -7.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter F.I.L.A. Fabbrica Italiana Lapis Ed Affini S.p.A. sold 7% of DOMS' capital on 2026-06-22, cutting its holding to 19.01%. Total promoter-group holding fell from 70.39% to 63.39%. No new promoter or controlling owner arrived; the remaining promoter group continues to control the company.",
+    "what": "Promoter F.I.L.A. Fabbrica Italiana Lapis Ed Affini S.p.A. sold 7% of DOMS Industries, disclosed on 22 June 2026, and holds 19.01% afterwards. Total promoter-and-group holding fell from 70.39% to 63.39%. FILA remains a promoter; no promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -653,7 +656,7 @@
     "change": -6.84,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "In February 2026 the Lodha promoter family sold about 3.65% of the capital in the open market, taking promoter-group holding from 71.0% to 66.98%. The same family continues to control the company; management said no further dilution is planned. Later holding fell to 64.16%.",
+    "what": "The four Lodha promoters sold 3.65% of the capital on the open market in February 2026. Promoter-group holding fell from 71.0% to 66.98%, and then to 64.16% by September 2026. The same promoters still control the company.",
     "reviewed": ""
    },
    {
@@ -668,8 +671,8 @@
     ],
     "change": -6.66,
     "crossed": [],
-    "verdict": "stake_change_no_control_change",
-    "what": "Promoter and promoter group holding fell from 79.81% to 73.15% between 2026-06-30 and 2026-07-09, a roughly 6.66% sell-down. Promoters retain a 73.15% majority and Arora family management continues, so no new controller arrived. The documents do not describe this in-window sale.",
+    "verdict": "dilution_only",
+    "what": "Promoter-and-group holding fell from 79.81% to 73.15% in a shareholding pattern dated 2026-07-09. No filing explains it. The off-quarter pattern suggests new shares were issued, but this is an inference. The same promoters remain in control; nobody arrived or left.",
     "reviewed": ""
    },
    {
@@ -685,7 +688,7 @@
     "change": -6.5,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The President of India, acting through the Ministry of Finance (promoter), sold 6.5% of Life Insurance Corporation of India's capital, cutting the promoter-and-group holding from 96.5% to 90.0%. The Government of India remains promoter and controlling owner; no new controller arrived.",
+    "what": "The Government of India, LIC's promoter, sold 6.5% of the capital, taking its holding from 96.5% to 90.0%. It remains the only promoter and still controls the company. The route of the sale is recorded only as \"Others\".",
     "reviewed": ""
    },
    {
@@ -701,7 +704,7 @@
     "change": -6.49,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "Promoter and group holding fell from 83.11% to 76.62% as of an off-quarter 04-Aug-2026 shareholding filing, consistent with fresh share issuance to meet SEBI's minimum public shareholding norm. No new controller; Saurabh Gadgil and the Gadgil promoter group still control the company.",
+    "what": "The promoter group's holding fell from 83.11% on 30 June 2026 to 76.62% in an off-quarter shareholding pattern dated 4 August 2026. No filing explains it; the off-cycle pattern suggests a share issue, though a stake sale cannot be ruled out. No promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -716,8 +719,8 @@
     ],
     "change": 6.41,
     "crossed": [],
-    "verdict": "change_of_control",
-    "what": "Bain Capital affiliates BC Asia Investments XXV and XIV subscribed to a \u20b94,385 crore preferential issue of shares and warrants at \u20b9236, and after RBI approvals and a nil-tender open offer, acquired control on April 21, 2026, becoming promoters jointly with the Nandakumar family; six independent directors resigned and two Bain nominees joined.",
+    "verdict": "new_co_promoter",
+    "what": "Bain Capital affiliates subscribed to a preferential issue of 9.89% equity plus warrants at \u20b9236. The mandatory open offer drew nil tenders. From 21 April 2026 Bain became a promoter with joint control alongside the Nandakumar family, who remain promoters.",
     "reviewed": ""
    },
    {
@@ -733,7 +736,7 @@
     "change": -6.29,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter, Chairman and Managing Director Srinivasan Ravi sold 5,25,000 shares (2.01% of capital) in the open market on 23 June 2026, cutting his holding from 40.15% to 38.14%; promoter-group holding fell from 48.7% to 42.41%. He remains promoter and Chairman & Managing Director; no new controller arrived.",
+    "what": "Promoter, Chairman and Managing Director Srinivasan Ravi sold 5,25,000 shares (2.01%) in the open market on 23 June 2026, cutting his stake from 40.15% to 38.14%. Promoter-group holding had already fallen from 48.7% to 44.42% by 18 June 2026, and ended at 42.41%. The same promoters remain.",
     "reviewed": ""
    },
    {
@@ -751,7 +754,7 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter Fosun Pharma Industrial Pte. Ltd. sold 6% of Gland Pharma's capital in the open market in September 2026, cutting its holding to 45.76%; promoter-and-group holding fell from 51.77% to 45.75%. No new promoter or controlling owner arrived.",
+    "what": "Promoter Fosun Pharma Industrial Pte. Ltd. sold 6% of Gland Pharma's capital on the open market, disclosed on 22 September 2026. It still holds 45.76% and remains the promoter. Promoter holding fell from 51.77% to 45.75%.",
     "reviewed": ""
    },
    {
@@ -767,7 +770,7 @@
     "change": -6.01,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The President of India (Ministry of Power), NHPC's promoter, sold about 6.01% of the capital in June 2026. Promoter-and-group holding fell from 67.4% to 61.39%. The Government remains promoter with majority control; no new controlling owner arrived.",
+    "what": "The Government of India, NHPC's promoter, sold 6.01% of the capital in June 2026. Its holding fell from 67.4% to 61.39%. It remains the promoter and majority owner. No new promoter arrived.",
     "reviewed": ""
    },
    {
@@ -783,7 +786,7 @@
     "change": -6.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter-and-group holding (Government of India) stayed 66.14% through 2026-06-30, then fell to 60.14% at 2026-09-30, a 6 percentage-point drop. No filing explains it; Reg 29 shows no promoter sale. Government remains the controlling promoter with a clear majority.",
+    "what": "The promoter-and-group holding fell from 66.14% at 30 June 2026 to 60.14% at 30 September 2026. No filing explains the six-point fall. The promoters still hold a majority, so control did not change.",
     "reviewed": ""
    },
    {
@@ -799,7 +802,7 @@
     "change": -6.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The President of India, acting through the Department of Financial Services, Ministry of Finance, sold 6% of Bank of Maharashtra's capital, cutting the government promoter holding from 79.6% to 73.6%. The Government of India remains promoter and controlling owner.",
+    "what": "The Government of India, the promoter of Bank of Maharashtra, sold 6% of the capital in December 2025. Its holding fell from 79.6% to 73.6%. It remains the promoter and still controls the bank.",
     "reviewed": ""
    },
    {
@@ -815,7 +818,7 @@
     "change": -5.84,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter Dr. Neena Tyagi sold 5.85% of the capital in the open market, cutting her holding to 0.62%. Total promoter-and-group holding fell from 61.64% to 55.8%, where it stayed through 2026-09-30. The same promoter group retains majority control.",
+    "what": "Promoter Dr. Neena Tyagi sold 5.85% of the capital on the open market on 8 December 2025, keeping 0.62%. Promoter-group holding fell from 61.64% to 55.8% and has been unchanged since. The same promoters still hold a majority.",
     "reviewed": ""
    },
    {
@@ -831,7 +834,7 @@
     "change": -5.45,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter Surenderpal Singh Saluja sold 5.33% of the capital in the open market in May 2026. Promoter-and-group holding fell from 63.94% to 58.49%, still a clear majority. No new promoter arrived; the Saluja promoter group continues to control the company.",
+    "what": "Promoter Surenderpal Singh Saluja sold 5.33% of the capital in the open market, disclosed on 29 May 2026. The promoter group's holding fell from 63.94% to 58.61%, then to 58.49% after an ESOP share allotment. The same promoters remain in control.",
     "reviewed": ""
    },
    {
@@ -847,7 +850,7 @@
     "change": 5.43,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The Burman family, already classified as promoters after the open offer completed in February 2025, kept raising its holding \u2014 converting preferential warrants at Rs.235 (allotments on 2025-12-05 and 2026-06-04) and buying in the open market. Promoter and group holding rose from 25.83% to 31.26%; control unchanged.",
+    "what": "The Burman family, already promoters of Religare since February 2025, raised their holding from 25.83% to 31.26% by converting preferential warrants at Rs. 235 and buying shares, including in the open market. No promoter left or arrived, and control did not change.",
     "reviewed": ""
    },
    {
@@ -863,7 +866,7 @@
     "change": -5.42,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter private-equity sponsors True North Fund V LLP and Aether (Mauritius) Ltd sold 5.34% of capital in open-market sales disclosed 2026-03-04, cutting promoter-and-group holding from 12.39% to about 6.97%. Institutions such as FMR LLC and Kotak Mahindra Mutual Fund bought; no new controlling owner emerged.",
+    "what": "The two promoters, True North Fund V LLP and Aether (Mauritius) Ltd, sold 2.71% and 2.63% of the capital on the open market in March 2026. Both remain promoters. Promoter holding fell from 12.35% to 6.99%. No new promoter arrived.",
     "reviewed": ""
    },
    {
@@ -878,8 +881,8 @@
     ],
     "change": -5.32,
     "crossed": [],
-    "verdict": "within_promoter_family",
-    "what": "Promoter Aditya Khemka transferred 13.62% of capital by inter-se transfer on 2026-04-01 to the Aditya Khemka Business Family Trust (13.62%, holding 14.15% after) and to family members Shradha (4%), Advay (1%) and Ananmay Khemka (0.37%). Same family retains control; promoter total fell mainly via QIP dilution and minimum-public-shareholding sales.",
+    "verdict": "stake_change_no_control_change",
+    "what": "Khemka family promoters sold up to 2% in the open market to meet minimum public shareholding. Aditya Khemka moved 13.62% to his family trust and relatives by inter-se transfer. A September 2026 QIP diluted promoters further to 71.8%. The Khemkas still control the company.",
     "reviewed": ""
    },
    {
@@ -894,8 +897,8 @@
     ],
     "change": -5.18,
     "crossed": [],
-    "verdict": "change_of_control",
-    "what": "Fairfax's FIH Mauritius Investments Ltd subscribed to a \u20b92,000 crore preferential issue at \u20b9350/share and completed a 26% open offer plus secondary purchases from the existing promoters. The board noted FIHM acquired control from November 19, 2026 and reclassified FIHM as promoter, HWIC as promoter group; existing promoters continue.",
+    "verdict": "new_co_promoter",
+    "what": "Fairfax, already a large public shareholder, took a \u20b92,000 crore preferential issue at \u20b9350, made a 26% open offer and agreed to buy promoter shares to reach 51%. It acquired control and became a promoter on 19 November 2026; the existing promoters remain promoters.",
     "reviewed": ""
    },
    {
@@ -911,7 +914,7 @@
     "change": -5.13,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Two promoter family members, Ranadeep Singh Jauhar and Pradeep Singh Jauhar, each sold 2.49% of capital on 2026-09-25 (4.98% combined). Promoter-group holding fell from 49.84% to 44.81%. No new promoter or controlling owner arrived; the same promoter family retains control.",
+    "what": "Two Jauhar family promoters, Pradeep Singh Jauhar and Ranadeep Singh Jauhar, each sold 2.49% of the capital in September 2026. Promoter-group holding fell from 49.84% to 44.81%. Both remain promoters, and no new promoter is shown.",
     "reviewed": ""
    },
    {
@@ -927,7 +930,7 @@
     "change": -5.1,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoters intimated intention to sell up to 10,00,000 equity shares for personal and financial reasons, after a QIP. Promoter-group holding fell from 70.79% to 67.22% on QIP allotment, then to 65.69%. Santosh Kumar Yadav remains Promoter, Chairman and Managing Director; no new controller.",
+    "what": "The promoters said on 26 May 2026 they may sell up to 10,00,000 shares after a QIP. The QIP of 33,01,886 new shares cut the promoter holding from 70.79% to 67.22%, and it then fell to 65.69% by 30 June 2026. The same promoters remain.",
     "reviewed": ""
    },
    {
@@ -945,7 +948,7 @@
      "below 25%"
     ],
     "verdict": "dilution_only",
-    "what": "Shriram Finance issued fresh shares to MUFG Bank, Ltd / Mitsubishi UFJ Financial Group by preferential allotment, giving MUFG about 20.02% on 2026-04-08. Promoter-and-group holding fell from 25.38% to 20.3% purely from the new issue; promoters sold nothing and Shriram Capital Private Limited remains the promoter.",
+    "what": "Shriram Finance issued new shares to MUFG Bank by preferential allotment on 8 April 2026, giving MUFG 20.02% as a non-promoter. The Shriram promoters sold nothing and stay promoters; their holding was diluted from 25.38% to 20.3%.",
     "reviewed": ""
    },
    {
@@ -961,7 +964,7 @@
     "change": -5.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The Government of India, BHEL's promoter, sold 5% of the capital, cutting promoter-and-group holding from 63.17% to 58.17% by the 2026-03-31 quarter. The President of India remains majority promoter; no new controlling owner arrived.",
+    "what": "The Government of India, the promoter of BHEL, sold 5% of the capital in February 2026. Its holding fell from 63.17% to 58.17%. It remains the only promoter and still holds a majority.",
     "reviewed": ""
    },
    {
@@ -977,7 +980,7 @@
     "change": -5.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The President of India, acting through the Ministry of Finance, sold 5% of GIC Re's capital, cutting promoter holding from 82.4% to 77.4%. The Government of India remains promoter and majority owner; no new controlling owner arrived.",
+    "what": "The President of India, acting through the Ministry of Finance, sold 5% of the capital in June 2026. The Government's promoter holding fell from 82.4% to 77.4%. It remains the promoter and controlling owner.",
     "reviewed": ""
    },
    {
@@ -993,7 +996,7 @@
     "change": -5.0,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "Jana Holdings Limited, a promoter of Jana Small Finance Bank, signed a Share Purchase Agreement on 18 May 2026 to sell 5,160,903 shares (~4.9% of paid-up capital) to TVS Motor Company Limited for INR 193.31 crore. Promoter-and-group holding fell from 21.85% to 16.94%; no open offer and no new controller disclosed.",
+    "what": "Promoter Jana Holdings Limited agreed on 18 May 2026 to sell about 4.9% of the bank to TVS Motor Company Limited for \u20b9193.31 crore. Promoter holding fell from 21.85% to 16.94%. Jana Holdings remains the promoter; TVS Motor is not a promoter.",
     "reviewed": ""
    },
    {
@@ -1009,7 +1012,7 @@
     "change": -5.0,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "Promoter-and-group holding fell from 66.5% to 61.48% between June and July 2026 solely because the company allotted 92,23,402 new shares on a preferential basis to non-promoters, taking capital to 12,21,27,437 shares. The only promoter trade was a 0.38% inter-se transfer between two promoter entities.",
+    "what": "The company issued 92,23,402 new shares by preferential allotment, which lowered the promoter group's holding from 66.5% to 61.48%. Nobody arrived as a promoter and nobody left. A 0.38% inter-se transfer between two promoter entities also took place.",
     "reviewed": ""
    },
    {
@@ -1027,7 +1030,7 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter Capillary Technologies International Pte Ltd sold about 4.14% of capital (disclosed 2026-08-17), cutting its holding to 44.78%. Total promoter-and-group holding fell from 52.16% to 47.23% by 2026-09-30. No new promoter or acquirer appears; the same promoter entity retains the largest holding and control.",
+    "what": "Promoter Capillary Technologies International Pte Ltd sold 4.14% of the capital in August 2026 by a route recorded only as \"Others\", and holds 44.78% after. Promoter-group holding fell from 52.16% to 47.23%. The same promoter remains; nobody arrived or left.",
     "reviewed": ""
    },
    {
@@ -1045,7 +1048,7 @@
      "above 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter and group holding rose from 47.05% to 51.66% over the window, with promoter entity Anamudi Real Estates LLP buying 0.31% in the open market (to 3.36%) and no promoter sales. Promoter-group list changes were only LLP strike-offs, a conversion and a new LLP added. Same Godrej promoters throughout.",
+    "what": "The promoter group's holding rose from 47.17% at December 2025 to 51.66% at March 2026 and stayed there. Promoter entity Anamudi Real Estates LLP bought shares on the open market. The filings do not explain the rest of the increase. No promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -1062,8 +1065,8 @@
     "crossed": [
      "below 50%"
     ],
-    "verdict": "within_promoter_family",
-    "what": "Promoter group holding fell from 50.56% to 46.28% after a preferential allotment to a non-promoter (Synergy Industrial, Metals and Power Holdings, 4.77%, 12.74% after). Separately, in the June 2026 quarter promoter GMR Enterprises transferred 7,45,56,604 shares (9.55%) by exempt inter-se transfer to its subsidiary GMR Estate Management, taking it to 24.91%.",
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 50.56% to 46.28% in January 2026 when the company made a preferential allotment, including 4.77% to non-promoter Synergy. Later, GMR Enterprises moved 9.55% to its subsidiary GMR Estate Management. No promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -1081,7 +1084,7 @@
      "above 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Existing promoter-group entities Jamnagar Utilities & Power and Sikka Ports & Terminals acquired shares, including via preferential allotment, lifting promoter-and-group holding from 47.12% to 49.13% and then 50.98%. No new controller arrived; the same promoter group continues to control the company.",
+    "what": "The promoter group's holding rose from 47.12% to 49.13% in April 2026 and to 50.98% by 30 October 2026. Two existing promoter entities, Jamnagar Utilities & Power and Sikka Ports & Terminals, acquired more shares. No promoter left and no new promoter arrived.",
     "reviewed": ""
    },
    {
@@ -1098,8 +1101,8 @@
     "crossed": [
      "above 50%"
     ],
-    "verdict": "within_promoter_family",
-    "what": "No outside buyer. Singhania promoter group entities (YPL Enterprises 6.95%, JK Credit 5.54%, Accurate Finman 1.03%) acquired 13.52% of capital, while two Singhania HUFs were dissolved and the late Shri Pranav Hari Singhania was dropped from the promoter group. Promoter holding rose 49.63% to 52.94%.",
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter-group holding rose from 49.63% to 52.94% by 20 March 2026. Promoter entities Accurate Finman Services and JK Credit reported acquisitions in March 2026 and YPL Enterprises in October 2026, all by an unspecified route. The same promoter group still controls the company.",
     "reviewed": ""
    },
    {
@@ -1117,7 +1120,7 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter PE entities CA Harbor and CA Hull sold 10.83% of capital in the open market on 2026-09-01, cutting promoter-group holding from 61.31% to 49.24%. They still hold ~46.75% between them; no new controller arrived. Earlier, the Viyash amalgamation (effective 2025-12-16) raised promoter holding to 61.43% under common control.",
+    "what": "Promoters CA Harbor Investments and CA Hull Investments sold 10.83% of the capital in the open market, disclosed on 1 September 2026. They still hold 46.75% together and remain promoters. Earlier, the Viyash Life Sciences merger, accounted as a common-control combination, lifted the promoter holding from 52.33% to 61.43%.",
     "reviewed": ""
    },
    {
@@ -1134,8 +1137,8 @@
     "crossed": [
      "below 50%"
     ],
-    "verdict": "within_promoter_family",
-    "what": "On December 31, 2025 founder Haridas T. Kanani gifted 21.90% and Beena Kanani 10% of capital to their respective Kanani family trusts (managing trustee Dr. Harin Kanani) under a SEBI SAST exemption order \u2014 an internal promoter-family reorganization for succession. Aggregate promoter holding unchanged; Dr. Harin Kanani leads.",
+    "verdict": "same_owner_different_vehicle",
+    "what": "On 31 December 2025 Haridas Kanani and Beena Kanani gifted 31.90% of the capital to three Kanani family trusts under a SEBI exemption. Promoter-group company Cadamba Solutions, owned by Dr. Harin Kanani, later took a preferential allotment. The Kanani family remains the promoter.",
     "reviewed": ""
    },
    {
@@ -1153,7 +1156,7 @@
      "below 50%"
     ],
     "verdict": "dilution_only",
-    "what": "No change in Apollo's own ownership. Promoter-group holding slipped from 52.41% to 49.98% purely because the company issued shares \u2014 warrant conversions and preferential issues of equity shares and convertible warrants to non-promoter investors, with promoter-group members Kanishka and Chanakya Reddy Baddam themselves subscribing to warrants. Apollo meanwhile acquired Premier Explosives.",
+    "what": "Promoter-and-group holding slipped from 52.41% to 49.98% as the company issued shares on warrant conversions and preferential allotments. Promoter-group members Chanakya and Kanishka Reddy Baddam themselves subscribed. Nobody joined or left the promoter group. A further preferential issue approved on 4 August 2026 is pending.",
     "reviewed": ""
    },
    {
@@ -1171,7 +1174,7 @@
      "below 25%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter founders Rajesh Kumar Naidu Yabaji and Ramasubramanian Balasubramaniam sold about 1.55% of capital in open-market sales disclosed 2025-12-18; aggregate promoter-group holding fell from 27.19% to 24.99%. No new promoter or controlling owner arrived; founders remain promoters in control.",
+    "what": "Two founder-promoters sold 1.55% of the capital on the open market in December 2025. Promoter-and-group holding fell from 27.19% to 25.12%, then drifted to 24.99% by September 2026. The same promoters remain; nobody arrived or left.",
     "reviewed": ""
    },
    {
@@ -1189,14 +1192,14 @@
      "below 50%"
     ],
     "verdict": "stake_change_no_control_change",
-    "what": "Promoter-group holding fell from 51.2% to 49.7% between the March and June 2026 quarters. Bulk/block deals show the Samprada & Nanhamati Singh Family Trust selling about 0.96% and Jayanti Sinha about 1.04%. The Singh family stays in control; B.N. Singh signs as Executive Chairman in August 2026.",
+    "what": "Promoter-group holding fell from 51.2% to 49.7% in the June 2026 quarter. Bulk/block deal records show the Samprada & Nanhamati Singh Family Trust sold 0.96% and Jayanti Sinha sold 1.04%. The Singh family remain the promoters; no new promoter arrived.",
     "reviewed": ""
    }
   ]
  },
  "E3": {
   "companies_with_open_offer_filing": 7,
-  "read_as_control_change": 7,
+  "read_as_ownership_change": 7,
   "others": [],
   "unreviewed": []
  },
@@ -1230,7 +1233,7 @@
     ],
     "from_call": "Jun 2026",
     "to_call": "Jun 2026",
-    "skill": "dropped: not a change: other: the chief-executive seat changed hands on August 22-23, 2025, before the 2025-11-26 to 2026-11-26 review period; no later chief-executive change is disclosed",
+    "skill": "dropped: not a change: other: a real change of chief executive, but announced and effective in August 2025, before the period 2025-11-26 to 2026-11-26",
     "reviewed": "Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
    },
    {
@@ -1304,7 +1307,7 @@
     ],
     "from_call": "Sep 2025",
     "to_call": "May 2026",
-    "skill": "judge read, no change",
+    "skill": "dropped: before the window (2025-08-19)",
     "reviewed": "Read 2026-11-26: the CEO changed on 19 August 2025 (filing of 14 August 2025), before the window."
    },
    {
@@ -1334,7 +1337,7 @@
     ],
     "from_call": "Nov 2025",
     "to_call": "Jun 2026",
-    "skill": "dropped: not a change: not the chief executive",
+    "skill": "dropped: not a change: other: a real change of Managing Director, but it was announced on 2025-08-08 and took effect on 2025-10-01, both before the period starting 2025-11-26",
     "reviewed": "Read 2026-11-26: Kapil Sharma signs as Executive Director & CFO in filings of September to November 2026; the roster picked another person."
    },
    {
@@ -1350,7 +1353,7 @@
     ],
     "from_call": "Nov 2025",
     "to_call": "Jul 2026",
-    "skill": "judge read, no change",
+    "skill": "dropped: not a change: not the chief executive",
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
    },
    {
@@ -1364,7 +1367,7 @@
     ],
     "from_call": "Nov 2025",
     "to_call": "Feb 2026",
-    "skill": "dropped: not a change: other: the documents only revise the remuneration of the sitting Managing Director & Group CEO for the remaining tenure of his existing appointment; no appointment to, or departure from, the seat is stated",
+    "skill": "dropped: not a change: other: remuneration revision for the person who already holds the seat; the filings state no appointment, resignation or re-designation \u2014 Dr. Emmanuel Rupert signs as Managing Director & Group CEO on 2026-02-13, 2026-07-31 and 2026-10-30, with his current tenure running up to February 10, 2028",
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
    },
    {
@@ -1378,7 +1381,7 @@
     ],
     "from_call": "Oct 2025",
     "to_call": "May 2026",
-    "skill": "dropped: not a change: other: the MD change itself was announced and took effect on 3rd November, 2025, before the 2025-11-26 to 2026-11-26 window; the only in-window filing (11th December, 2025 postal ballot result) is shareholder approval of that already-effective appointment, and no further CEO/MD/CFO change occurs in the period",
+    "skill": "dropped: before the window (2025-11-03)",
     "reviewed": "Read 2026-11-26: the Managing Director changed on 3 November 2025 (filing of that date), before the window; the December 2025 filing is the shareholders' approval of it."
    },
    {
@@ -1408,7 +1411,7 @@
     ],
     "from_call": "Mar 2026",
     "to_call": "Jun 2026",
-    "skill": "judge read, no change",
+    "skill": "dropped: not a change: deputy or joint seat",
     "reviewed": "Read 2026-11-26: the CFO was made Joint Managing Director & CFO; the Managing Director continues."
    },
    {
@@ -1467,7 +1470,7 @@
     ],
     "from_call": "Sep 2025",
     "to_call": "May 2026",
-    "skill": "dropped: not a change: other: the change took effect 01 September 2025 and was announced on 31 July 2025, both before the 2025-11-26 start of the period; within 2025-11-26 to 2026-11-26 the documents show Kirti Ganorkar continuously signing as Managing Director",
+    "skill": "dropped: before the window (2025-09-01)",
     "reviewed": "Read 2026-11-26: no filing in the window or the lead-in states a change of Managing Director; the hand-over predates the documents read. Not confirmed from a filing."
    },
    {
@@ -1481,7 +1484,7 @@
     ],
     "from_call": "Sep 2025",
     "to_call": "Jun 2026",
-    "skill": "dropped: not a change: other: the documents name both Mr. Ankush Nijhawan and Mr. Gaurav Bhatnagar as Joint Managing Directors of the Company and state no appointment, re-designation or cessation in that seat during the period",
+    "skill": "dropped: not a change: other: no appointment or cessation in the Managing Director seat is stated; the filings name both Ankush Nijhawan and Gaurav Bhatnagar as Joint Managing Directors as on March 31, 2026 and again in the November 23, 2026 resignation letter, so the different names in the call-transcript cross-check reflect two co-holders, not a succession",
     "reviewed": "Read 2026-11-26: two joint Managing Directors, both continuing; the calls list one or the other."
    },
    {
@@ -1496,7 +1499,7 @@
     ],
     "from_call": "Sep 2025",
     "to_call": "Jun 2026",
-    "skill": "dropped: not a change: re-appointment | same person, new title \u2014 Mr. Mehul Mohanka is named as Managing Director & Group CEO throughout, including in the KMP list effective August 06, 2026; no change in the chief executive seat is stated in these documents",
+    "skill": "dropped: not a change: not the chief executive",
     "reviewed": "Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
    },
    {
@@ -1511,7 +1514,7 @@
     ],
     "from_call": "Nov 2025",
     "to_call": "Jun 2026",
-    "skill": "dropped: not a change: other: Mr. Tarun Sawhney ceased only to be a Key Managerial Personnel of Triveni Engineering & Industries Ltd. for compliance with Section 203 of the Companies Act, 2013, and continues to hold the same chief-executive seat of the Company; his remuneration was also revised in the seat he already holds",
+    "skill": "dropped: not a change: other: same person stays in the seat \u2014 Tarun Sawhney only ceased to be a Key Managerial Personnel of the Company (Section 203 compliance) on becoming Managing Director of associate Triveni Power Transmission Ltd.; he continues as Vice Chairman & Managing Director, and the same filing names Dhruv M. Sawhney as Chairman and Managing Director",
     "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
    }
   ],
@@ -1519,7 +1522,7 @@
  },
  "E5": {
   "company_seats_named_in_headlines": 132,
-  "reported_by_skill": 97,
+  "reported_by_skill": 96,
   "not_reported": [
    {
     "symbol": "ABFRL",
@@ -1536,7 +1539,7 @@
     "headline": "Affle 3i Limited has informed the Exchange regarding Appointment of Mr Sameer Sondhi as as Chief Executive Officer, North America and Chief Strategic Investments Officer, Developed Markets, designated",
     "date": "2026-01-02",
     "attachment": "https://nsearchives.nseindia.com/corporate/AFFLE_02012026110310_Appointment_as_senior_management_Sameer_Sondhi.pdf",
-    "skill": "CEO: not a change: division or subsidiary seat \u2014 a regional CEO (North America) designated as Senior Management Personnel, not the company's chief executive; Anuj Khanna Sohum remains Chairperson, MD & CEO",
+    "skill": "CEO: not a change: division or subsidiary seat",
     "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
    },
    {
@@ -1545,7 +1548,7 @@
     "headline": "Apar Industries Limited has informed the Exchange regarding Resignation of Mr. Shashi Amin, as Chief Executive Officer of the company w.e.f. December 12, 2025.",
     "date": "2025-12-15",
     "attachment": "https://nsearchives.nseindia.com/corporate/APARINDS_15122025125716_FinalIntimationwithresignationletter.pdf",
-    "skill": "CEO: not a change: division or subsidiary seat; MD & CEO: not a change: not this company",
+    "skill": "CEO: not a change: division or subsidiary seat",
     "reviewed": "Read 2026-11-26: the filing text reads Chief Executive Officer of the Cable Solutions business; the exchange headline drops the division."
    },
    {
@@ -1554,7 +1557,7 @@
     "headline": "Ashapura Minechem Limited has informed the Exchange regarding Appointment of Mr HEMUL SHAH as Executive Director & CEO of the company w.e.f. February 16, 2026.",
     "date": "2026-02-05",
     "attachment": "https://nsearchives.nseindia.com/corporate/ASHAPURMIN_05022026203138_Outcome05022026.pdf",
-    "skill": "CEO: not a change: re-appointment",
+    "skill": "CEO: not a change: not the chief executive; CEO: not a change: re-appointment",
     "reviewed": "Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says \"Appointment\"."
    },
    {
@@ -1563,7 +1566,7 @@
     "headline": "Bajaj Electricals Limited has informed the Exchange regarding Appointment of Mr. Sanjay Sachdeva as Managing Director & CEO of the company w.e.f. April 01, 2027.",
     "date": "2026-10-28",
     "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJELEC_28102026145908_SEIntimationOutcome.pdf",
-    "skill": "Executive Chairman: not a change: not the chief executive \u2014 a non-executive Board chair; the documents state the Managing Director will lead and run the Company while the Non-Executive Chairman will lead the Board; Executive Chairman: not a change: not the chi",
+    "skill": "Executive Chairman: not a change: not the chief executive \u2014 the documents say the Company \"continues to be led by Managing Director and Chief Executive Officer Mr. Sanjay Sachdeva\"; the cessation also takes effect on 2026-12-31, after the period; MD & CEO: not",
     "reviewed": "Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says \"Appointment\"."
    },
    {
@@ -1581,7 +1584,7 @@
     "headline": "BLS International Services Limited has informed the Exchange regarding Appointment of Mr Shikhar Aggarwal as Managing Director of the company w.e.f. Jun 17, 2027.",
     "date": "2026-08-07",
     "attachment": "https://nsearchives.nseindia.com/corporate/BLS_07082026195810_Final_Outcome_07082026_signed.pdf",
-    "skill": "MD: not a change: re-appointment",
+    "skill": "MD: not a change: deputy or joint seat",
     "reviewed": "Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says \"Appointment\"."
    },
    {
@@ -1626,7 +1629,7 @@
     "headline": "Appointment of Mr. Sachin Sahay as Chief Executive Officer of Birla Opus Paints, and as Senior Management Personnel of the Company",
     "date": "2026-01-16",
     "attachment": "https://nsearchives.nseindia.com/corporate/GRASIM_16012026112645_SEIntimation_ChangeinSMP_16012026.pdf",
-    "skill": "CEO: not a change: division or subsidiary seat; MD: not a change: not this company; MD: not a change: other: the Company's Managing Director Himanshu Kapania only took interim direct oversight of the Paints division; he remains in his own seat, which did not c",
+    "skill": "CEO: not a change: division or subsidiary seat",
     "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
    },
    {
@@ -1653,7 +1656,7 @@
     "headline": "KFin Technologies Limited has informed the Exchange regarding a press release dated February 25, 2026, titled \"MF Central Strengthens Independent Governance; Appoints Supratim Bandyopadhyay as Non-Exe",
     "date": "2026-02-25",
     "attachment": "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_25022026160728_Intimation.pdf",
-    "skill": "CEO: not a change: not this company \u2014 the seat is at MFC Technologies Private Limited, the CAMS-KFintech joint venture, not at KFin Technologies Limited; MD & CEO: not a change: other: only a revision in remuneration of the incumbent \u2014 the same person continue",
+    "skill": "CEO: not a change: not the chief executive; CEO: not a change: not this company",
     "reviewed": "Read 2026-11-26: a press release about MF Central, a joint venture \u2014 not the company's own seat."
    },
    {
@@ -1662,7 +1665,7 @@
     "headline": "Life Insurance Corporation of India has informed the Exchange regarding Appointment of Mr Ramakrishnan Chander as Managing Director of the Corporation w.e.f. December 01, 2025.",
     "date": "2025-12-01",
     "attachment": "https://nsearchives.nseindia.com/corporate/LIC_BOARD_01122025214032_Intimation_MDRC_01122025.pdf",
-    "skill": "MD: not a change: not the chief executive",
+    "skill": "MD: not a change: not the chief executive \u2014 one of several Managing Directors serving under the CEO & MD (R. Doraiswamy)",
     "reviewed": "Read 2026-11-26: one of several Managing Directors serving under the chief executive (LIC's CEO & MD, SBI's Chairman)."
    },
    {
@@ -1689,7 +1692,7 @@
     "headline": "Paradeep Phosphates Limited has informed the Exchange regarding Appointment of Mr N Suresh Krishnan as Managing Director & CEO of the company w.e.f. February 16, 2026.",
     "date": "2026-02-02",
     "attachment": "https://nsearchives.nseindia.com/corporate/PPLTD_02022026190907_Outcome02022026.pdf",
-    "skill": "CFO: not a change: other: KMP contact-details disclosure only; the same person, Bijoy Kumar Biswal, continues as Chief Financial Officer and no appointment, resignation or re-designation of the CFO is stated; MD: not a change: deputy or joint seat; MD: not a c",
+    "skill": "MD: not a change: deputy or joint seat; MD: not a change: re-appointment",
     "reviewed": "Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says \"Appointment\"."
    },
    {
@@ -1698,7 +1701,7 @@
     "headline": "Pricol Limited has informed the Exchange regarding Appointment of Mr.Vikram Mohan as Chairman & Managing Director of the company w.e.f. May 14, 2026.",
     "date": "2026-05-14",
     "attachment": "https://nsearchives.nseindia.com/corporate/PRICOLLTD_14052026201017_sedisclosure.pdf",
-    "skill": "CMD: not a change: same person, new title; Executive Chairman: not a change: not the chief executive",
+    "skill": "CMD: not a change: same person, new title",
     "reviewed": "Read 2026-11-26: the Managing Director became Chairman & Managing Director; he already held the MD seat."
    },
    {
@@ -1716,7 +1719,7 @@
     "headline": "Puravankara Limited has informed the Exchange regarding Appointment of Mr Ashish Ravi Puravankara as Managing Director of the company w.e.f. April 01, 2026.",
     "date": "2026-02-12",
     "attachment": "https://nsearchives.nseindia.com/corporate/PURVA_12022026183646_SEINTIMATIONsd.pdf",
-    "skill": "CFO: not a change: other: a real change of the finance seat, but it fell outside the window \u2014 Mr. Deepak Rastogi's last day was September 23, 2025 and Mr. Niraj Kumar Gautam took the seat with effect from September 24, 2025, both before 2025-11-26, and it was ",
+    "skill": "CFO: before the window (2025-09-24); Executive Chairman: not a change: re-appointment; MD: not a change: re-appointment",
     "reviewed": "Read 2026-11-26: two headlines: (1) re-appointment of the same Managing Director; (2) the headline says Chief Financial Officer but the filing text appoints Mr. Amit Narain Ahuja as Chief Risk Officer \u2014 the exchange headline is wrong."
    },
    {
@@ -1738,6 +1741,15 @@
     "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
    },
    {
+    "symbol": "RELAXO",
+    "group": "CEO/MD",
+    "headline": "Relaxo Footwears Limited has informed the Exchange regarding Outcome of Board Meeting - Appointment of Co-Chief Executive Officers of the Company",
+    "date": "2026-03-26",
+    "attachment": "https://nsearchives.nseindia.com/corporate/RELAXO_26032026180044_Signed_STX_Intimation_-_Restructuring.pdf",
+    "skill": "CEO: not a change: deputy or joint seat",
+    "reviewed": "Read 2026-12-02: two promoter-family executives were re-designated Co-Chief Executive Officers from 1 April 2026; a joint seat, no outgoing chief executive named; the report lists a company's single chief executive."
+   },
+   {
     "symbol": "RKFORGE",
     "group": "CEO/MD",
     "headline": "Ramkrishna Forgings Limited has informed the Exchange regarding Appointment of Mr Mr. Naresh Jalan as Managing Director of the company w.e.f. November 05, 2026.",
@@ -1752,7 +1764,7 @@
     "headline": "Safari Industries (India) Limited has informed the Exchange regarding Appointment of Mr. Sudhir Jatia as Chairman & Managing Director of the company w.e.f. April 18, 2026.",
     "date": "2026-02-10",
     "attachment": "https://nsearchives.nseindia.com/corporate/SAFARI_10022026143542_BMOUTCOMEOTHERMATTERS.pdf",
-    "skill": "MD: not a change: re-appointment",
+    "skill": "CMD: not a change: re-appointment",
     "reviewed": "Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says \"Appointment\"."
    },
    {
@@ -1761,7 +1773,7 @@
     "headline": "Sanofi India Limited has informed the Exchange regarding 'Intimation Regarding Receipt Of Central Government Approval For Appointment Of The Managing Director Of The Company'.",
     "date": "2026-04-02",
     "attachment": "https://nsearchives.nseindia.in/corporate/COSECSANOFI_02042026195933_Intimation_-Approval_Signed.pdf",
-    "skill": "MD: not a change: other: the chief-executive change took effect 27th October 2025, before the period began on 2025-11-26; the filing dated 2nd April 2026 only conveys receipt of Central Government approval for that same earlier appointment",
+    "skill": "MD: not a change: other: the appointment of Deepak Arora as Managing Director was announced and took effect on 2025-10-27, before the period; the 2026-04-02 filing only reports Central Government approval of that same appointment, and he remains Managing Direc",
     "reviewed": "Read 2026-11-26: the filing only reports government approval for an appointment that took effect before the window."
    },
    {
@@ -1770,7 +1782,7 @@
     "headline": "State Bank of India has informed the Exchange about Assumption of Charge by Shri Ashwini Kumar Tewari, Managing Director of the Bank",
     "date": "2026-01-28",
     "attachment": "https://nsearchives.nseindia.com/corporate/SBIN_28012026113842_BSE_NSE_AKT_28012026.pdf",
-    "skill": "CFO: not a change: deputy or joint seat; MD & CEO: not a change: division or subsidiary seat; MD: not a change: not the chief executive; MD: not a change: re-appointment",
+    "skill": "CFO: not a change: other: DMD (Finance) is a Deputy Managing Director seat, not the Chief Financial Officer \u2014 the filings name a separate Chief Financial Officer (Kameshwar Rao Kodavanti, then Sunil Ramgopal Agrawal); MD & CEO: not a change: division or subsid",
     "reviewed": "Read 2026-11-26: one of several Managing Directors serving under the chief executive (LIC's CEO & MD, SBI's Chairman)."
    },
    {
@@ -1797,7 +1809,7 @@
     "headline": "UNO Minda Limited has informed the Exchange regarding Appointment of Mr Vivek Shripad Joshi as CEO-LPS Domain of the company w.e.f. April 19, 2026.",
     "date": "2026-04-19",
     "attachment": "https://nsearchives.nseindia.com/corporate/MINDAIND1_19042026150053_Outcome_SMP_App_VivekJoshi.pdf",
-    "skill": "CEO: not a change: division or subsidiary seat",
+    "skill": "CEO: not a change: division or subsidiary seat; CEO: not a change: other senior management",
     "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
    },
    {
@@ -1815,7 +1827,7 @@
     "headline": "V-Guard Industries Limited has informed the Exchange regarding Appointment of Mr Mithun K Chittilappilly as Chairman & Managing Director of the company w.e.f. September 27, 2026.",
     "date": "2026-07-29",
     "attachment": "https://nsearchives.nseindia.com/corporate/VGUARD4321_29072026133228_OutcomeIntimation.pdf",
-    "skill": "Executive Chairman: not a change: not the chief executive; Executive Chairman: not a change: same person, new title; MD: not a change: re-appointment",
+    "skill": "MD: not a change: re-appointment; MD: not a change: same person, new title",
     "reviewed": "Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says \"Appointment\"."
    },
    {
@@ -1824,7 +1836,7 @@
     "headline": "Welspun Enterprises Limited has informed the Exchange regarding Appointment of Mr Sandeep Garg as Managing Director of the company w.e.f. Jun 01, 2026.",
     "date": "2026-05-14",
     "attachment": "https://nsearchives.nseindia.com/corporate/WELENT_14052026204256_Upload.pdf",
-    "skill": "CEO: not a change: other: the Company CEO (KMP) seat was vacated by Mr. Chaudhary's move to the divisional role of CEO - Transportation Vertical (SMP), but this was announced and made effective on November 11, 2025, before the 2025-11-26 to 2026-11-26 period; ",
+    "skill": "CEO: not a change: other: took effect 2025-11-11, before the period starting 2025-11-26; this CEO also reported to the Managing Director, who remains in his seat; CFO: not a change: division or subsidiary seat; MD: not a change: same person, new title",
     "reviewed": "Read 2026-11-26: the same Managing Director given an added interim role; the other seats named are divisions."
    },
    {
@@ -1833,7 +1845,7 @@
     "headline": "Wipro Limited has informed the Exchange regarding Resignation of Ms Suzanne Dann as Chief Executive Officer for Americas-2 Strategic Market Unit of the company w.e.f. May 03, 2026.",
     "date": "2026-04-01",
     "attachment": "https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_01042026174222_Reg30SEIntimation.pdf",
-    "skill": "CEO: not a change: division or subsidiary seat",
+    "skill": "CEO: not a change: division or subsidiary seat; CEO: not a change: other senior management",
     "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
    }
   ],
@@ -2081,21 +2093,41 @@
   "wrong": []
  },
  "E8": {
-  "seat_changes": 173,
-  "seat_verified": 170,
-  "ownership": 16,
-  "ownership_verified": 15,
-  "verified_pct": 97.9,
+  "seat_changes": 171,
+  "seat_verified": 167,
+  "ownership": 24,
+  "ownership_verified": 23,
+  "verified_pct": 97.4,
   "unverified": [
    {
-    "symbol": "IGL",
+    "symbol": "KOTAKBANK",
+    "seat": "MD & CEO",
+    "checks": {
+     "names_in_documents": true,
+     "quote_in_documents": true,
+     "quote_states_a_change": false
+    },
+    "quote": "We wish to inform you that Mr. Ashok Vaswani, Managing Director & CEO of the Bank, has informed the Board of the Bank that, for personal reasons, he does not wi"
+   },
+   {
+    "symbol": "KPIL",
+    "seat": "CEO",
+    "checks": {
+     "names_in_documents": true,
+     "quote_in_documents": true,
+     "quote_states_a_change": false
+    },
+    "quote": "approved to elevate Mr . Amit Uplenchwar (DIN: 06862760) as a Joint Managing Director & CEO (designate) of the Company."
+   },
+   {
+    "symbol": "NAZARA",
     "seat": "MD",
     "checks": {
      "names_in_documents": true,
      "quote_in_documents": true,
      "quote_states_a_change": false
     },
-    "quote": "This is inform that Shri Kumar Shanker (DIN: 09533240) has been nominated by Promoter Company i.e. GAIL (India) Limited (GAIL) as Managing Director of Indrapras"
+    "quote": "The Board has approved re -designation of Mr. Nitish Mittersain from Managing Director to Founder and Non -Executive Director effective from close of the busine"
    },
    {
     "symbol": "SUMICHEM",
@@ -2108,69 +2140,84 @@
     "quote": "At the Meeting of the Board of Directors of the Company held today i.e. on 26th May, 2026, the Board has decided to promote Dr. Suresh Ramachandran, Deputy Mana"
    },
    {
-    "symbol": "VEDL",
-    "seat": "CEO",
-    "checks": {
-     "names_in_documents": true,
-     "quote_in_documents": true,
-     "quote_states_a_change": false
-    },
-    "quote": "The Board of Directors, on recommendation of Nomination and Remuneration Committee of the Company, on July 30, 2026, have considered and approved the re-appoint"
-   },
-   {
     "symbol": "JPPOWER",
     "seat": "ownership",
     "checks": {
      "names_in_record": true,
-     "quote_in_documents": false
+     "quote_in_documents": false,
+     "final_holdings_in_record": true
     },
     "quote": "24% voting right earlier held by JAL shall stand transferred to APL."
    }
   ],
-  "buyers_profiled": 16,
-  "buyers_quote_verified": 15,
+  "buyers_profiled": 11,
+  "buyers_quote_verified": 10,
   "judge_failures": []
  },
  "E9": {
-  "timelines": 16,
-  "read": 16,
-  "with_steps": 16,
-  "agree_with_register": 13,
+  "timelines": 24,
+  "read": 23,
+  "with_steps": 23,
+  "agree_with_register": 20,
   "differ": [],
   "rows": [
    {
-    "symbol": "AADHARHFC",
-    "read": true,
-    "legs": 5,
-    "steps": 30,
-    "shown": 10,
-    "exchange_rows": 8,
-    "documents_say": 65.07,
-    "register_says": 64.51,
-    "gap": 0.56,
+    "symbol": "ANTHEM",
+    "read": false,
+    "legs": 0,
+    "steps": 0,
+    "shown": 0,
+    "exchange_rows": 3,
+    "documents_say": null,
+    "register_says": 71.4,
+    "gap": null,
     "reviewed": ""
    },
    {
     "symbol": "APLAPOLLO",
     "read": true,
-    "legs": 7,
+    "legs": 6,
     "steps": 9,
-    "shown": 8,
-    "exchange_rows": 3,
+    "shown": 6,
+    "exchange_rows": 2,
     "documents_say": null,
     "register_says": 28.18,
     "gap": null,
     "reviewed": ""
    },
    {
-    "symbol": "ASTERDM",
+    "symbol": "APTUS",
     "read": true,
     "legs": 2,
-    "steps": 11,
+    "steps": 9,
     "shown": 5,
-    "exchange_rows": 15,
+    "exchange_rows": 1,
+    "documents_say": 23.86,
+    "register_says": 23.86,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASTERDM",
+    "read": true,
+    "legs": 1,
+    "steps": 6,
+    "shown": 3,
+    "exchange_rows": 4,
     "documents_say": 53.79,
     "register_says": 53.79,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AVALON",
+    "read": true,
+    "legs": 2,
+    "steps": 5,
+    "shown": 4,
+    "exchange_rows": 5,
+    "documents_say": 40.35,
+    "register_says": 40.35,
     "gap": 0.0,
     "reviewed": ""
    },
@@ -2178,33 +2225,45 @@
     "symbol": "AWL",
     "read": true,
     "legs": 5,
-    "steps": 13,
-    "shown": 13,
+    "steps": 8,
+    "shown": 7,
     "exchange_rows": 5,
-    "documents_say": null,
+    "documents_say": 56.94,
     "register_says": 56.94,
-    "gap": null,
+    "gap": 0.0,
     "reviewed": ""
    },
    {
     "symbol": "CASTROLIND",
     "read": true,
-    "legs": 4,
-    "steps": 24,
+    "legs": 2,
+    "steps": 21,
     "shown": 10,
-    "exchange_rows": 5,
+    "exchange_rows": 3,
     "documents_say": 51.0,
     "register_says": 51.0,
     "gap": 0.0,
     "reviewed": ""
    },
    {
+    "symbol": "EDELWEISS",
+    "read": true,
+    "legs": 2,
+    "steps": 5,
+    "shown": 3,
+    "exchange_rows": 9,
+    "documents_say": null,
+    "register_says": 31.54,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
     "symbol": "EPL",
     "read": true,
-    "legs": 3,
-    "steps": 11,
-    "shown": 8,
-    "exchange_rows": 9,
+    "legs": 2,
+    "steps": 4,
+    "shown": 3,
+    "exchange_rows": 7,
     "documents_say": 0.0,
     "register_says": 0.0,
     "gap": 0.0,
@@ -2213,9 +2272,9 @@
    {
     "symbol": "IIFLCAPS",
     "read": true,
-    "legs": 4,
-    "steps": 28,
-    "shown": 9,
+    "legs": 5,
+    "steps": 19,
+    "shown": 10,
     "exchange_rows": 7,
     "documents_say": 25.8,
     "register_says": 25.8,
@@ -2226,8 +2285,8 @@
     "symbol": "INDIASHLTR",
     "read": true,
     "legs": 2,
-    "steps": 15,
-    "shown": 10,
+    "steps": 12,
+    "shown": 6,
     "exchange_rows": 5,
     "documents_say": 45.91,
     "register_says": 45.91,
@@ -2239,32 +2298,44 @@
     "read": true,
     "legs": 2,
     "steps": 6,
-    "shown": 6,
-    "exchange_rows": 5,
-    "documents_say": 24.0,
+    "shown": 5,
+    "exchange_rows": 2,
+    "documents_say": null,
     "register_says": 24.0,
-    "gap": 0.0,
+    "gap": null,
     "reviewed": ""
    },
    {
     "symbol": "JSWDULUX",
     "read": true,
     "legs": 5,
-    "steps": 23,
-    "shown": 10,
-    "exchange_rows": 3,
+    "steps": 25,
+    "shown": 13,
+    "exchange_rows": 2,
     "documents_say": 61.2,
     "register_says": 61.2,
     "gap": 0.0,
     "reviewed": ""
    },
    {
+    "symbol": "KPITTECH",
+    "read": true,
+    "legs": 1,
+    "steps": 7,
+    "shown": 6,
+    "exchange_rows": 3,
+    "documents_say": 38.6,
+    "register_says": 38.6,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
     "symbol": "MANAPPURAM",
     "read": true,
-    "legs": 4,
-    "steps": 19,
-    "shown": 9,
-    "exchange_rows": 4,
+    "legs": 3,
+    "steps": 17,
+    "shown": 13,
+    "exchange_rows": 3,
     "documents_say": 41.66,
     "register_says": 41.66,
     "gap": 0.0,
@@ -2274,9 +2345,9 @@
     "symbol": "RBA",
     "read": true,
     "legs": 5,
-    "steps": 33,
-    "shown": 18,
-    "exchange_rows": 9,
+    "steps": 29,
+    "shown": 12,
+    "exchange_rows": 4,
     "documents_say": 41.73,
     "register_says": 41.73,
     "gap": 0.0,
@@ -2286,7 +2357,7 @@
     "symbol": "RBLBANK",
     "read": true,
     "legs": 3,
-    "steps": 37,
+    "steps": 30,
     "shown": 12,
     "exchange_rows": 4,
     "documents_say": 59.88,
@@ -2295,11 +2366,23 @@
     "reviewed": ""
    },
    {
+    "symbol": "RKFORGE",
+    "read": true,
+    "legs": 3,
+    "steps": 13,
+    "shown": 9,
+    "exchange_rows": 8,
+    "documents_say": 39.82,
+    "register_says": 40.93,
+    "gap": 1.11,
+    "reviewed": ""
+   },
+   {
     "symbol": "SAMMAANCAP",
     "read": true,
-    "legs": 4,
-    "steps": 37,
-    "shown": 13,
+    "legs": 3,
+    "steps": 31,
+    "shown": 12,
     "exchange_rows": 5,
     "documents_say": 33.32,
     "register_says": 33.32,
@@ -2307,23 +2390,59 @@
     "reviewed": ""
    },
    {
-    "symbol": "SCI",
+    "symbol": "SHILPAMED",
     "read": true,
     "legs": 2,
-    "steps": 9,
+    "steps": 13,
+    "shown": 4,
+    "exchange_rows": 2,
+    "documents_say": 40.13,
+    "register_says": 40.13,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SIEMENS",
+    "read": true,
+    "legs": 3,
+    "steps": 4,
+    "shown": 2,
+    "exchange_rows": 3,
+    "documents_say": 75.0,
+    "register_says": 75.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "STARCEMENT",
+    "read": true,
+    "legs": 1,
+    "steps": 8,
     "shown": 6,
-    "exchange_rows": 1,
-    "documents_say": null,
-    "register_says": 63.75,
-    "gap": null,
+    "exchange_rows": 3,
+    "documents_say": 58.11,
+    "register_says": 58.11,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "read": true,
+    "legs": 1,
+    "steps": 11,
+    "shown": 6,
+    "exchange_rows": 2,
+    "documents_say": 52.68,
+    "register_says": 52.68,
+    "gap": 0.0,
     "reviewed": ""
    },
    {
     "symbol": "VIPIND",
     "read": true,
-    "legs": 6,
-    "steps": 14,
-    "shown": 8,
+    "legs": 4,
+    "steps": 7,
+    "shown": 5,
     "exchange_rows": 11,
     "documents_say": 42.35,
     "register_says": 42.35,
@@ -2331,6 +2450,436 @@
     "reviewed": ""
    }
   ]
+ },
+ "E10": {
+  "price_files_to": "2026-12-01",
+  "sessions": 5,
+  "reported_companies": 170,
+  "reported_trading": 170,
+  "reported_not_trading": [],
+  "listing_unknown": 0,
+  "left_out": [],
+  "delisting_language": [
+   {
+    "symbol": "JPPOWER",
+    "filings": 1,
+    "first": "2026-03-17",
+    "passage": "llows: i. As an integral part of the Approved Resolution Plan, the securities of the Corporate Debtor shall stand delisted from the relevant stock exchanges in accordance with applicable law, pursuant to NCLT Approval (\u201cDelisting\u201d). ii. In",
+    "read_as": "not stated",
+    "in_report": true,
+    "reviewed": "Read 2026-12-02: the passage is from the resolution plan of Jaiprakash Associates, the former parent ('the Corporate Debtor shall stand delisted'); it is not about Jaiprakash Power Ventures, whose shares traded on NSE on 1 December 2026 (close 13.21)."
+   }
+  ],
+  "unreviewed": []
+ },
+ "E11": {
+  "changes": 24,
+  "both_sides_stated": 23,
+  "not_stated": [
+   "EDELWEISS"
+  ],
+  "figure_not_in_record": [
+   "APLAPOLLO"
+  ],
+  "route_stated": 24,
+  "no_route": [],
+  "agree_with_register": 15,
+  "differ_from_register": [
+   "IIFLCAPS",
+   "VIPIND"
+  ],
+  "open_offer_mismatch": [
+   "JSWDULUX",
+   "MANAPPURAM",
+   "VIPIND"
+  ],
+  "rows": [
+   {
+    "symbol": "ANTHEM",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 71.4,
+    "new_promoter_group": 71.4,
+    "register": 71.4,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Market sale / OFS",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "APLAPOLLO",
+    "status": "in progress",
+    "outgoing": 1.58,
+    "incoming": 26.38,
+    "staying": "n/a",
+    "new_promoter_group": 26.38,
+    "register": 28.18,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": false,
+    "routes": "Block / bulk deal + Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": "Read 2026-12-02: in progress; the 1.58% left with the other promoter-group members is 28.18% less the 26.38% being sold, worked out by the reading and marked so in the report; the register cannot show the change yet."
+   },
+   {
+    "symbol": "APTUS",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 23.86,
+    "new_promoter_group": 23.86,
+    "register": 23.86,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASTERDM",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 29.71,
+    "staying": 24.01,
+    "new_promoter_group": 53.72,
+    "register": 53.79,
+    "register_date": "2026-09-30",
+    "gap": 0.07,
+    "in_record": true,
+    "routes": "Merger / scheme",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AVALON",
+    "status": "in progress",
+    "outgoing": 9.42,
+    "incoming": "n/a",
+    "staying": 28.93,
+    "new_promoter_group": 28.93,
+    "register": 40.35,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Block / bulk deal + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWL",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 56.94,
+    "new_promoter_group": 56.94,
+    "register": 56.94,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Block / bulk deal + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CASTROLIND",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 51.0,
+    "staying": "n/a",
+    "new_promoter_group": 51.0,
+    "register": 51.0,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Parent acquired (indirect) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EDELWEISS",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": 31.54,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Block / bulk deal + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": "Read 2026-12-02: the filings on the reclassification request do not give the two leaving promoters' holdings; the report says 'not stated'."
+   },
+   {
+    "symbol": "EPL",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Block / bulk deal + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "IIFLCAPS",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 51.0,
+    "staying": 25.8,
+    "new_promoter_group": 76.8,
+    "register": 25.8,
+    "register_date": "2026-11-04",
+    "gap": 51.0,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": "Read 2026-12-02: 51% is what Fairfax holds on completion of the purchase from the promoters (38.04% on 19 November 2026); the register row of 4 November 2026 still shows the earlier promoters alone (25.8%)."
+   },
+   {
+    "symbol": "INDIASHLTR",
+    "status": "completed",
+    "outgoing": 1.44,
+    "incoming": "n/a",
+    "staying": 45.91,
+    "new_promoter_group": 45.91,
+    "register": 45.91,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JPPOWER",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 24.0,
+    "staying": "n/a",
+    "new_promoter_group": 24.0,
+    "register": 24.0,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Insolvency resolution + Share purchase (buyout)",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSWDULUX",
+    "status": "completed",
+    "outgoing": 9.0,
+    "incoming": 61.2,
+    "staying": "n/a",
+    "new_promoter_group": 61.2,
+    "register": 61.2,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": "Read 2026-12-02: the open offer was made in 2025, before the window whose filings are read; the documents of the window state its result (about 0.44% tendered)."
+   },
+   {
+    "symbol": "KPITTECH",
+    "status": "completed",
+    "outgoing": 0.82,
+    "incoming": "n/a",
+    "staying": 38.6,
+    "new_promoter_group": 38.6,
+    "register": 38.6,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MANAPPURAM",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 9.89,
+    "staying": 31.77,
+    "new_promoter_group": 41.66,
+    "register": 41.66,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": "Read 2026-12-02: the open offer followed the March 2025 agreement, before the window; the new promoter group agrees with the register (41.66%)."
+   },
+   {
+    "symbol": "RBA",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 41.78,
+    "staying": "n/a",
+    "new_promoter_group": 41.78,
+    "register": 41.73,
+    "register_date": "2026-09-30",
+    "gap": 0.05,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RBLBANK",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 60.0,
+    "staying": "n/a",
+    "new_promoter_group": 60.0,
+    "register": 59.88,
+    "register_date": "2026-09-30",
+    "gap": 0.12,
+    "in_record": true,
+    "routes": "Open offer + Preferential issue",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RKFORGE",
+    "status": "completed",
+    "outgoing": 3.57,
+    "incoming": "n/a",
+    "staying": 40.93,
+    "new_promoter_group": 40.93,
+    "register": 40.93,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAMMAANCAP",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 33.32,
+    "staying": "n/a",
+    "new_promoter_group": 33.32,
+    "register": 33.32,
+    "register_date": "2026-10-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer + Warrants / convertibles",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "status": "completed",
+    "outgoing": 4.09,
+    "incoming": "n/a",
+    "staying": 40.13,
+    "new_promoter_group": 40.13,
+    "register": 40.13,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SIEMENS",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 75.0,
+    "new_promoter_group": 75.0,
+    "register": 75.0,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Other + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "STARCEMENT",
+    "status": "in progress",
+    "outgoing": 6.05,
+    "incoming": "n/a",
+    "staying": 52.06,
+    "new_promoter_group": 52.06,
+    "register": 58.11,
+    "register_date": "2026-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "status": "completed",
+    "outgoing": 1.8,
+    "incoming": "n/a",
+    "staying": 52.68,
+    "new_promoter_group": 52.68,
+    "register": 52.68,
+    "register_date": "2026-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIPIND",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 22.92,
+    "staying": 17.11,
+    "new_promoter_group": 40.03,
+    "register": 42.35,
+    "register_date": "2026-09-30",
+    "gap": 2.32,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Block / bulk deal + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": "Read 2026-12-02: the open offer followed the July 2025 agreement, before the window; the 2.32-point gap to the register is other promoter-group holders outside the two named (42.35% in total, as the basis line says)."
+   }
+  ],
+  "unreviewed": []
  },
  "hard_failures": []
 }

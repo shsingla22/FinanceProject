@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chairman & Managing Director** | D K Sunil (retirement; last day 2026-04-30) | Kota Ravi (internal; from 2026-05-01) | effective | 2026-05-01 |
 
-- **Why D K Sunil is leaving, in the filing's words:** “Dr. D K Sunil, has ceased as Chairman & Managing Director of the Company upon his superannuation on 30th April, 2026.”
+- **Why D K Sunil is leaving, in the filing's words:** “has ceased as Chairman & Managing Director of the Company upon his superannuation on 30th April, 2026”
 - In the documents: “the Board of Directors of the Company has appointed Shri Kota Ravi, Director (Operations) of the Company as Chairman & Managing Director of the Company w.e.f. 1st May, 2026.” — [2026-05-11 General Updates](https://nsearchives.nseindia.com/corporate/HAL_11052026164551_Dops_additionalcharge.pdf) · [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HAL_01052026090909_ChangeInDirectorate_01052026.pdf) · [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HAL_01052026125434_ChangeInDirectorate_01052026.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HAL_28102026180358_changeinmanagement_Dops_Signed.pdf) · [2026-09-28 Change in Management](https://nsearchives.nseindia.com/corporate/HAL_28092026145433_ChangeInMngt_28092026.pdf) · [2026-07-29 General Updates](https://nsearchives.nseindia.com/corporate/HAL_29072026145244_changeinmangt_29072026.pdf) · [2026-05-11 General Updates](https://nsearchives.nseindia.com/corporate/HAL_11052026164551_Dops_additionalcharge.pdf) · [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HAL_01052026090909_ChangeInDirectorate_01052026.pdf) · [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HAL_01052026125434_ChangeInDirectorate_01052026.pdf) · +6 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HAL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹4,338.80 on 2026-04-30 (the close before) → ₹4,809.80 on 2026-11-13: **+10.9%**; Nifty 500 +4.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹4,338.80 on 2026-04-30 (the close before) → ₹4,909.60 on 2026-11-26: **+13.2%**; Nifty 500 +6.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,15 +57,15 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Kota Ravi** — Chairman & Managing Director. from: internal; experience: over 30 years; qualifications: A Mechanical Engineering graduate from Malnad College of Engineering, Karnataka, Shri Kota Ravi is an alumnus of liM Ahmedabad and lAS, Toulouse, France..
+**Kota Ravi** — Chairman & Managing Director. from: internal; experience: over 30 years; qualifications: A Mechanical Engineering graduate from Malnad College of Engineering, Karnataka, Shri Kota Ravi is an alumnus of IIM Ahmedabad and IAS, Toulouse, France..
 
-The filing's own profile: “Shri Kota Ravi is the Chairman and Managing Director of Hindustan Aeronautics Limited (HAL). In this role, he drives the company's global ambitions while transforming it into a competitive aerospace and defence enterprise, driven by innovation, Artificial Intelligence (AI), operational excellence and people. Previously, as Director (Operations) at HAL, he led strategic planning and played a key role in securing HAL's Maharatna status. A Mechanical Engineering graduate from Malnad College of Engineering, Karnataka, Shri Kota Ravi is an alumnus of liM Ahmedabad and lAS, Toulouse, France. He is also a Nominee Director on the board of Multi-Role Transport Aircraft Ltd.”
+The filing's own profile: “Previously, as Director (Operations) at HAL, he led strategic planning and played a key role in securing HAL's Maharatna status. A Mechanical Engineering graduate from Malnad College of Engineering, Karnataka, Shri Kota Ravi is an alumnus of IIM Ahmedabad and IAS, Toulouse, France. He is also a Nominee Director on the board of Multi-Role Transport Aircraft Ltd. Shri Kota Ravi brings over 30 years of experience across various sectors such as A&D, manufacturing and electronics. He has held key leadership roles, including Executive Director and General Manager of the LCA Tejas Division as well as Executive Director (Corporate Planning).”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Director (Operations) | Hindustan Aeronautics Limited (HAL) | — | 2026 |
-| Executive Director and General Manager of the LCA Tejas Division | Hindustan Aeronautics Limited (HAL) | — | — |
 | Executive Director (Corporate Planning) | Hindustan Aeronautics Limited (HAL) | — | — |
+| Executive Director and General Manager of the LCA Tejas Division | Hindustan Aeronautics Limited (HAL) | — | — |
 | Nominee Director | Multi-Role Transport Aircraft Ltd | — | — |
 
 ### 5. On the calls

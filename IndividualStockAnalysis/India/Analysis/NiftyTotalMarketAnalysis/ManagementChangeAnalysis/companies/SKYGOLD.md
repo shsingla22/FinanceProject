@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SKYGOLD.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹492.25 on 2026-06-08 (the close before) → ₹1,022.10 on 2026-11-13: **+107.6%**; Nifty 500 +7.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹492.25 on 2026-06-08 (the close before) → ₹808.90 on 2026-11-26: **+64.3%**; Nifty 500 +8.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -45,7 +45,7 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Akash Talesara** — Chief Executive Officer (CEO). experience: over two decades of experience in the gems and jewellery industry; qualifications: A graduate of NIFT with advanced management education from IIM.
+**Akash Talesara** — Chief Executive Officer (CEO). experience: over two decades; qualifications: A graduate of NIFT with advanced management education from IIM.
 
 The filing's own profile: “A highly accomplished business leader with over two decades of experience in the gems and jewellery industry, with expertise spanning exports, diamond jewellery sales, merchandising, business development, and market expansion. Throughout his career, he has successfully built and scaled businesses by combining deep industry knowledge with a strong commercial and customer focused approach. A graduate of NIFT with advanced management education from IIM, Akash brings together strategic vision and execution excellence.”
 

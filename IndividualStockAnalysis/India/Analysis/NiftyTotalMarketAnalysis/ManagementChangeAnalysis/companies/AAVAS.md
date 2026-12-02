@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer** | Sachinderpalsingh Jitendrasingh Bhinder (resignation; last day 2026-04-20) | Manu Yeshpal Singh (external; from 2026-04-21) | effective | 2026-04-20 |
 
-- **Why Sachinderpalsingh Jitendrasingh Bhinder is leaving, in the filing's words:** “Mr. Sachinderpalsingh Jitendrasingh Bhinder has resigned from the position of Managing Director & Chief Executive Officer of the Company with effect from close of business hours of April 20, 2026 due to professional and personal commitments.” Stays on as: senior advisor to the Company.
-- In the documents: “Approved the appointment of Mr. Manu Yeshpal Singh as the Managing Director (subject to receipt of approval from the Reserve Bank of India and approval of the shareholders of the Company) & Chief Executive Officer of the Company, with effect from April 21, 2026.” — [2026-04-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_20042026084639_Finaloutcome.pdf) · [2026-04-20 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AAVAS_20042026085253_Finaloutcome.pdf) · [2026-04-20 Press Release](https://nsearchives.nseindia.com/corporate/AAVAS_20042026100944_Release.pdf) · +1 more
+- **Why Sachinderpalsingh Jitendrasingh Bhinder is leaving, in the filing's words:** “After consideration of my personal and professional commitments, I, Mr. Sachinderpalsingh Jitendrasingh Bhinder, would like to transition from my current role as the Managing Director & Chief Executive Officer” Stays on as: senior advisor to the Company.
+- In the documents: “Taken note of, and accepted, the resignation of Mr. Sachinderpalsingh Jitendrasingh Bhinder (DIN:08697657) from the position of Managing Director & Chief Executive Officer of the Company, with effect from close of business hours on April 20, 2026.” — [2026-04-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_20042026084639_Finaloutcome.pdf) · [2026-04-20 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AAVAS_20042026085253_Finaloutcome.pdf) · [2026-04-20 Press Release](https://nsearchives.nseindia.com/corporate/AAVAS_20042026100944_Release.pdf) · +1 more
 
-*All 22 filing(s) read for the seats:* [2026-11-01 General Updates](https://nsearchives.nseindia.com/corporate/AAVAS_01112026173913_SignedPR.pdf) · [2026-10-26 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AAVAS_26102026182114_OutcomeotherFR.pdf) · [2026-10-26 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_26102026182525_OutcomeotherFR.pdf) · [2026-10-26 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AAVAS_ROID_101730_KMP_Doc.zip) · [2026-09-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AAVAS_ROID_98628_KMP_Doc.zip) · [2026-09-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_18092026185744_Outcome.pdf) · +16 more
+*All 23 filing(s) read for the seats:* [2026-11-01 General Updates](https://nsearchives.nseindia.com/corporate/AAVAS_01112026173913_SignedPR.pdf) · [2026-10-26 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AAVAS_26102026182114_OutcomeotherFR.pdf) · [2026-10-26 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_26102026182525_OutcomeotherFR.pdf) · [2026-10-26 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AAVAS_ROID_101730_KMP_Doc.zip) · [2026-09-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AAVAS_ROID_98628_KMP_Doc.zip) · [2026-09-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_18092026185744_Outcome.pdf) · +17 more
 
 ### 2. Financials — the last three years
 
@@ -33,7 +33,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/AAVAS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,347.90 on 2026-04-17 (the close before) → ₹1,123.50 on 2026-11-13: **-16.6%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,347.90 on 2026-04-17 (the close before) → ₹1,099.50 on 2026-11-26: **-18.4%**; Nifty 500 +5.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -51,15 +51,15 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Manu Yeshpal Singh** — Managing Director & Chief Executive Officer. from: external; experience: over two decades of experience in retail lending, housing finance, and consumer banking.
+**Manu Yeshpal Singh** — Managing Director & Chief Executive Officer. from: external; experience: over two decades.
 
-The filing's own profile: “Mr. Manu Yeshpal Singh is an accomplished business leader with over two decades of experience in retail lending, housing finance, and consumer banking, spanning Kotak Mahindra Bank, Tata Capital, ICICI Bank, and Tata Motors. His career reflects a unique blend of operational depth, strategic leadership, and P&L accountability across diverse financial products. He served as the President & Business Head for Housing Finance at Kotak Mahindra Bank, overseeing a ~ 70,000 crore franchise, driving both growth and profitability across the secured lending spectrum. He was elevated twice in five years, most recently in 2024 underscoring his performance and leadership impact.”
+The filing's own profile: “Mr. Manu Yeshpal Singh is an accomplished business leader with over two decades of experience in retail lending, housing finance, and consumer banking, spanning Kotak Mahindra Bank, Tata Capital, ICICI Bank, and Tata Motors. His career reflects a unique blend of operational depth, strategic leadership, and P&L accountability across diverse financial products. He served as the President & Business Head for Housing Finance at Kotak Mahindra Bank, overseeing a ~ 70,000 crore franchise, driving both growth and profitability across the secured lending spectrum.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| President - Business Head, Housing Finance | Kotak Mahindra Bank (KOTAKBANK) | — | 2026 |
+| President & Business Head for Housing Finance | Kotak Mahindra Bank (KOTAKBANK) | — | — |
 | Business Head for Salaried Personal Loans | Kotak Mahindra Bank (KOTAKBANK) | — | — |
-| built and led large retail portfolios across vehicle loans, business loans, and mortgages | Tata Capital (TATACAP) | — | — |
+| built and led large retail portfolios across vehicle loans, business loans, and mortgages; last mandate managing an ~ 8,000 crore Personal Loans and Business Loans book | Tata Capital (TATACAP) | — | — |
 | AGM, managing product and inventory funding for two-wheeler loans | ICICI Bank (ICICIBANK) | — | — |
 | — | Tata Motors (TMCV) | — | — |
 

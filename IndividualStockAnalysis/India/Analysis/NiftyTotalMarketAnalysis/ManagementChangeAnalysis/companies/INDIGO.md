@@ -8,13 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer** | Pieter Elbers (resignation; last day 2026-03-10) | Rahul Bhatia (interim; internal; from 2026-03-10) | effective | 2026-03-10 |
-| **Chief Executive Officer** | Rahul Bhatia (interim holder replaced) | William Walsh (external; from 2026-08-03) | effective | 2026-03-31 |
+| **Chief Executive Officer** | Pieter Elbers (resignation; last day 2026-03-10) | William Walsh (external; from 2026-08-03) | effective | 2026-03-10 |
 
-- **Why Pieter Elbers is leaving, in the filing's words:** “With immediate effect, Pieter Elbers will be stepping down as InterGlobe Aviation Limited's (IndiGo) CEO.”
-- In the documents: “We wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., March 10, 2026, inter-alia, took note of the resignation tendered by Mr. Pieter Elbers, Chief Executive Officer.” — [2026-03-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_23032026191904_SE_disclosure_23032026.pdf) · [2026-03-23 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_23032026192508_SE_disclosure_23032026.pdf) · [2026-03-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_10032026175934_Disclosure.pdf) · +1 more
-- **Why Rahul Bhatia is leaving, in the filing's words:** “Rahul Bhatia, Managing Director of IndiGo, shall in the interim assume management of the affairs of the airline until such time that the Company announces the arrival of a new leader” Stays on as: Managing Director.
-- In the documents: “The Board of InterGlobe Aviation Limited (IndiGo) today appointed Mr. William Walsh as the Chief Executive Officer, subject to Regulatory approvals.” — [2026-03-31 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_31032026151913_SE_disclosure_31032026.pdf) · [2026-03-31 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_31032026153024_SE_disclosure_31032026.pdf) · [2026-03-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_23032026191904_SE_disclosure_23032026.pdf) · +1 more
+- **Why Pieter Elbers is leaving, in the filing's words:** “not stated”
+- In the documents: “We wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., March 10, 2026, inter-alia, took note of the resignation tendered by Mr. Pieter Elbers, Chief Executive Officer.” — [2026-03-31 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_31032026151913_SE_disclosure_31032026.pdf) · [2026-03-31 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_31032026153024_SE_disclosure_31032026.pdf) · [2026-03-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_10032026175934_Disclosure.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-10-29 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_29102026161010_Press_Release_29102026.pdf) · [2026-08-03 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_03082026124046_SE_Disclosure_-_CEO_effective_date.pdf) · [2026-07-27 Change in Management](https://nsearchives.nseindia.com/corporate/Indigo1_27072026211119_Disclosure_27072026_KMP.pdf) · [2026-03-31 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_31032026151913_SE_disclosure_31032026.pdf) · [2026-03-31 Press Release](https://nsearchives.nseindia.com/corporate/Indigo1_31032026153024_SE_disclosure_31032026.pdf) · [2026-03-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Indigo1_23032026191904_SE_disclosure_23032026.pdf) · +3 more
 
@@ -40,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/INDIGO.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹4,236.70 on 2026-03-09 (the close before) → ₹5,587.30 on 2026-11-13: **+31.9%**; Nifty 500 +7.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹4,236.70 on 2026-03-09 (the close before) → ₹5,625.00 on 2026-11-26: **+32.8%**; Nifty 500 +9.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -58,40 +55,18 @@ The company's results while they held the seat (the year before they took it, to
 | ROE (%) | 103 | 77.5 | -25.4 pts |
 | Borrowings (₹ cr) | 36,878 | 66,810 | +29,932 |
 
-**Rahul Bhatia** — Chief Executive Officer, in the seat since FY2026 per the filing.
-
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
-
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
-|---|---:|---:|---|
-| Sales (₹ cr) | 80,803 | 84,962 | +5.1% a year over 1 year |
-| Operating profit (₹ cr) | 18,102 | 12,037 | -33.5% a year over 1 year |
-| PAT (₹ cr) | 7,258 | -2,394 | profit to loss |
-| Operating profit margin (%) | 22.4 | 14.2 | -8.2 pts |
-| ROCE (%) | 5.0 | — | — |
-| ROE (%) | 77.5 | -34.3 | -111.8 pts |
-| Borrowings (₹ cr) | 66,810 | 77,749 | +10,939 |
-
 ### 4. Track record — the incoming management
-
-**Rahul Bhatia** — Chief Executive Officer (interim). from: internal.
-
-The filing's own profile: “Rahul Bhatia, Managing Director of IndiGo, shall in the interim assume management of the affairs of the airline until such time that the Company announces the arrival of a new leader, which is expected in short order. "Rahul returns to assume management of the affairs of the airline to strengthen the Company's Culture, reinforce Operational Excellence and deepen its commitment to delivering exceptional service of care, reliability and professionalism to its customers", said the Chairman of the Board, Vikram Singh Mehta.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Managing Director | InterGlobe Aviation Limited (IndiGo) | — | — |
 
 **William Walsh** — Chief Executive Officer. from: external; experience: over four decades of global aviation leadership experience.
 
-The filing's own profile: “Mr. Walsh (popularly known as Willie) is currently the Director General of IATA (International Air Transport Association) and was formerly CEO of British Airways and IAG (International Airlines Group, a holding company which owns Aer Lingus, British Airways, Iberia, Level and Vueling). ... Mr. Walsh's distinguished career highlights commence from his role as a pilot, COO and then CEO of Aer Lingus, (2000-2005); CEO of British Airways, (2005-2011); CEO of IAG (2011-2020); and since then, the Director General of IATA (International Air Transport Association).”
+The filing's own profile: “Walsh is widely regarded as one of the aviation industry's most accomplished, respected and influential leaders. Renowned for his pragmatic and resolute management, he has successfully led major airlines through growth, transformation, and complex operating environments. His distinguished career highlights commence from his role as a pilot at Aer Lingus to working his way up the ranks to become the CEO of the airline in 2001. He has held leadership positions at several respected aviation organisations including CEO of British Airways (2005–2011); CEO of International Airlines Group (2011–2020); and most recently serving as Director General of International Air Transport Association (IATA).”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| pilot, COO and then CEO | Aer Lingus | 2000 | 2005 |
-| CEO | British Airways | 2005 | 2011 |
+| Director General | International Air Transport Association (IATA) | 2020 | 2026 |
 | CEO | International Airlines Group (IAG) | 2011 | 2020 |
-| Director General | International Air Transport Association (IATA) | — | 2026 |
+| CEO | British Airways | 2005 | 2011 |
+| pilot, COO and then CEO | Aer Lingus | 2000 | 2005 |
 
 ### 5. On the calls
 

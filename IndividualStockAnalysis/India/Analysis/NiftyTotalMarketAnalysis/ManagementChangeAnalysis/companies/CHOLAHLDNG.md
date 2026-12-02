@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Manager** | N Ganesh (end of term; last day 2026-06-14) | Shyam Shankar (from 2026-06-15) | effective | 2026-05-08 |
 
-- **Why N Ganesh is leaving, in the filing's words:** “Retirement of Mr. N Ganesh. After serving nine years, his term as the Manager concludes on the close of business hours on June 14, 2026.”
+- **Why N Ganesh is leaving, in the filing's words:** “Retirement of Mr. N Ganesh . After serving nine years, his term as the Manager concludes on the close of business hours on June 14, 2026.”
 - In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, Mr. Shyam Shankar has been appointed as the Manager of the Company, for a period of five years (5) with effect from June 15, 2026, subject to the approval of the shareholders of the Company.” — [2026-05-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026142539_Outcome_of_BM.pdf) · [2026-05-08 Resignation](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026164106_Change_in_Management.pdf) · [2026-05-08 Retirement](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026164247_Change_in_Management.pdf) · +1 more
 
 *All 7 filing(s) read for the seats:* [2026-06-15 General Updates](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_15062026170948_SEintimation.pdf) · [2026-06-13 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_ROID_89909_KMP_Doc.zip) · [2026-05-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026142539_Outcome_of_BM.pdf) · [2026-05-08 Resignation](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026164106_Change_in_Management.pdf) · [2026-05-08 Retirement](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026164247_Change_in_Management.pdf) · [2026-05-08 Appointment](https://nsearchives.nseindia.com/corporate/CHOLAHLDNG_08052026164516_Change_in_Management.pdf) · +1 more
@@ -33,7 +33,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CHOLAHLDNG.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,755.00 on 2026-05-07 (the close before) → ₹1,460.00 on 2026-11-13: **-16.8%**; Nifty 500 +2.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,755.00 on 2026-05-07 (the close before) → ₹1,389.30 on 2026-11-26: **-20.8%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

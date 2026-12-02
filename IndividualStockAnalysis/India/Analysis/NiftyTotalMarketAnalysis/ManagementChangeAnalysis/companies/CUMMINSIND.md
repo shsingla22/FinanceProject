@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director** | Shveta Arya (resignation; last day 2026-08-31) | Adegbile Adedapo Adewunmi (group company; from 2026-11-01) | effective | 2026-08-05 |
+| **Managing Director, Director and Key Managerial Personnel (outgoing); Additional Director and Managing Director, also designated as Key Managerial Personnel (incoming)** | Shveta Arya (resignation; last day 2026-08-31) | Adegbile Adedapo Adewunmi (group company; from 2026-11-01) | effective | 2026-08-05 |
 
 - **Why Shveta Arya is leaving, in the filing's words:** “has resigned as Managing Director, Director and Key Managerial Personnel of the Company to pursue external opportunities”
 - In the documents: “Mr. Adegbile Adedapo Adewunmi (DIN: 11962843) has been appointed as an Additional Director and Managing Director of the Company with effect from November 01, 2026.” — [2026-10-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CUMMINSIND_08102026181305_SEintimationBM08102026.pdf) · [2026-10-08 Appointment](https://nsearchives.nseindia.com/corporate/CUMMINSIND_08102026182130_SEintimationBM08102026.pdf) · [2026-08-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CILINDIA_05082026165940_SEintimationOutcome05082026FINAL.pdf) · +1 more
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CUMMINSIND.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹5,550.00 on 2026-08-04 (the close before) → ₹4,369.00 on 2026-11-13: **-21.3%**; Nifty 500 +0.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹5,550.00 on 2026-08-04 (the close before) → ₹4,100.90 on 2026-11-26: **-26.1%**; Nifty 500 +1.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Shveta Arya** — Managing Director, in the seat since FY2025 per the filing.
+**Shveta Arya** — Managing Director, Director and Key Managerial Personnel (outgoing); Additional Director and Managing Director, also designated as Key Managerial Personnel (incoming), in the seat since FY2025 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,18 +57,18 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Adegbile Adedapo Adewunmi** — Managing Director. from: group company; experience: over two decades of experience; qualifications: Gbile received his MBA from Columbia Business School. He also holds bachelor's and master's degrees in Electrical Engineering from Purdue University..
+**Adegbile Adedapo Adewunmi** — Managing Director, Director and Key Managerial Personnel (outgoing); Additional Director and Managing Director, also designated as Key Managerial Personnel (incoming). from: group company; experience: over two decades; qualifications: MBA from Columbia Business School; bachelor's and master's degrees in Electrical Engineering from Purdue University.
 
-The filing's own profile: “Gbile is results-oriented global executive with over two decades of experience spanning strategy, marketing, operations, and finance in the industrial and technology sectors. He is recognized for driving profitable growth, leading successful turnarounds, building strong stakeholder relationships, and developing high performing, inclusive teams across diverse markets and cultures. Gbile is a Vice President at Cummins. He was named Corporate Officer in 2024. As a member of the company's senior leadership structure, he reports to the executive leadership team and leads the $2.5 billion Power Systems Industrial Markets business, overseeing more than 600 employees across multiple continents.”
+The filing's own profile: “Gbile is results-oriented global executive with over two decades of experience spanning strategy, marketing, operations, and finance in the industrial and technology sectors. He is recognized for driving profitable growth, leading successful turnarounds, building strong stakeholder relationships, and developing high performing, inclusive teams across diverse markets and cultures.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Vice President, leads the $2.5 billion Power Systems Industrial Markets business; named Corporate Officer in 2024 | Cummins (CUMMINSIND) | — | — |
+| Vice President (named Corporate Officer in 2024), leading the $2.5 billion Power Systems Industrial Markets business | Cummins (CUMMINSIND) | — | — |
 | Executive Director of Strategy for the Power Systems business | Cummins (CUMMINSIND) | — | — |
 | Director of Global Parts Product Management | Cummins (CUMMINSIND) | — | — |
-| Managing Director | Cummins North and West Africa Distribution business | — | — |
-| engineer | Delphi Electronics | — | — |
+| Managing Director of the North and West Africa Distribution business | Cummins (CUMMINSIND) | — | — |
 | investment banking, executing M&A and IPOs in the technology and telecom sectors | Credit Suisse | — | — |
+| engineer | Delphi Electronics | — | — |
 
 ### 5. On the calls
 

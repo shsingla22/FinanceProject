@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Managing Director and Chief Executive Officer** | Makarand Padalkar (resignation; last day 2026-07-23) | Avadhut Ketkar (internal; from 2026-07-24) | effective | 2026-07-22 |
 
-- **Why Makarand Padalkar is leaving, in the filing's words:** “After careful consideration, I have decided reduce my executive responsibilities and focus on my passions and personal priorities.” Stays on as: continues with the Company for some time to ensure a smooth handover / assist the new management.
+- **Why Makarand Padalkar is leaving, in the filing's words:** “After careful consideration, I have decided reduce my executive responsibilities and focus on my passions and personal priorities.” Stays on as: continues with the Company for some time (a few months) to assist a smooth transition; no role stated.
 - In the documents: “Mr. Makarand Padalkar (DIN: 02115514), Managing Director and Chief Executive Officer of the Company tendered his resignation today which will be effective from of the end of the day of July 23, 2026.” — [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183204_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183331_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Press Release](https://nsearchives.nseindia.com/corporate/OFSS_22072026183539_CoveringLetterOFSSPressRelease22072026sd.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-09-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/OFSS_02092026170001_IntimationtoStockExchangePostalBallotNotice240826.pdf) · [2026-08-05 Updates](https://nsearchives.nseindia.com/corporate/OFSS_05082026160544_OFSSLettertoSETranscriptAGM2026sd.pdf) · [2026-07-23 Rumour Verification - Regulation…](https://nsearchives.nseindia.com/corporate/OFSS01_23072026151541_MPMClarificationJuly232026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183204_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/OFSS_22072026183331_Outcome_of_Board_Meeting_22072026sd.pdf) · [2026-07-22 Press Release](https://nsearchives.nseindia.com/corporate/OFSS_22072026183539_CoveringLetterOFSSPressRelease22072026sd.pdf) · +6 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/OFSS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹11,632.00 on 2026-07-21 (the close before) → ₹9,912.00 on 2026-11-13: **-14.8%**; Nifty 500 +1.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹11,632.00 on 2026-07-21 (the close before) → ₹9,291.00 on 2026-11-26: **-20.1%**; Nifty 500 +3.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,7 +57,7 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Avadhut Ketkar** — Managing Director and Chief Executive Officer. from: internal; qualifications: Mr. Ketkar is a Chartered Accountant and a law graduate from University of Mumbai..
+**Avadhut Ketkar** — Managing Director and Chief Executive Officer. from: internal; qualifications: Chartered Accountant and a law graduate from University of Mumbai.
 
 The filing's own profile: “Mr. Avadhut (Vinay) Ketkar serves as the Chief Financial Officer of Oracle Financial Services Software Limited. Mr. Ketkar has been associated with the Company since inception and has grown with the organization taking on wide range of leadership responsibilities across finance, secretarial and legal functions. Over the years, Mr. Ketkar has played a pivotal role in several significant corporate milestones, including mergers and acquisitions, the Company's initial public offering and listing, investor relations, corporate actions, establishment of new entities and offices, complex tax and legal matters, enterprise risk management, and supporting the Company's business growth initiatives.”
 

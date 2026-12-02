@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & KMP** | Alok Gupta (resignation; last day 2026-05-31) | Amar Sinha (external; from 2026-06-01) | effective | 2026-05-21 |
+| **Managing Director and Key Managerial Personnel (KMP)** | Alok Gupta (resignation; last day 2026-05-31) | Amar Sinha (external; from 2026-06-01) | effective | 2026-04-02 |
 
 - **Why Alok Gupta is leaving, in the filing's words:** “I would like to step down from the position of Managing Director of the Company with effect from close of business hours of May 31, 2026, before the end of the tenure.”
-- In the documents: “Mr. Amar Sinha (DIN: 01488890) was appointed as Managing Director-Designate and Senior Management Personnel of the Company with effect from April 2, 2026, and is now proposed to be appointed as an Additional Director and Managing Director & KMP of the Company with effect from June 1, 2026, for a period of 3 (three) years ending on May 31, 2029 (both days inclusive), subject to the approval of the Members of the Company.” — [2026-05-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ABDINDIA_21052026185248_Change_in_MD_sd.pdf) · [2026-05-21 Cessation](https://nsearchives.nseindia.com/corporate/ABDINDIA_21052026185302_Change_in_MD_sd.pdf) · [2026-05-21 Appointment](https://nsearchives.nseindia.com/corporate/ABDINDIA_21052026185316_Change_in_MD_sd.pdf) · +1 more
+- In the documents: “Mr. Amar Sinha (DIN: 01488890) was appointed as Managing Director-Designate and Senior Management Personnel of the Company with effect from April 2, 2026, and is now proposed to be appointed as an Additional Director and Managing Director & KMP of the Company with effect from June 1, 2026, for a period of 3 (three) years ending on May 31, 2029 (both days inclusive), subject to the approval of the Members of the Company.” — [2026-05-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ABDINDIA_21052026185248_Change_in_MD_sd.pdf) · [2026-04-02 Appointment](https://nsearchives.nseindia.com/corporate/ABDINDIA_02042026173910_SE_Intimation_-_AS-_Final-sd.pdf) · [2026-04-02 Change in Management](https://nsearchives.nseindia.com/corporate/ABDINDIA_02042026174259_SE_Intimation_-_AS-_Final-sd.pdf) · +1 more
 
 *All 27 filing(s) read for the seats:* [2026-09-11 Product launch](https://nsearchives.nseindia.com/corporate/ABDINDIA_11092026130023_productlaunch.pdf) · [2026-07-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ABDINDIA_23072026190743_SE_Intimation_-_Outcome_of_Board_Meeting_sd.pdf) · [2026-06-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ABDINDIA_18062026184028_SE_Intimation_-_Change_in_KMP_-_Monish_sd.pdf) · [2026-06-18 Resignation](https://nsearchives.nseindia.com/corporate/ABDINDIA_18062026184149_SE_Intimation_-_Change_in_KMP_-_Monish_sd.pdf) · [2026-06-18 Appointment](https://nsearchives.nseindia.com/corporate/ABDINDIA_18062026184320_SE_Intimation_-_Change_in_KMP_-_Monish_sd.pdf) · [2026-06-18 Change in Management](https://nsearchives.nseindia.com/corporate/ABDINDIA_18062026184453_SE_Intimation_-_Change_in_KMP_-_Monish_sd.pdf) · +21 more
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ABDL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹463.30 on 2026-01-28 (the close before) → ₹757.70 on 2026-11-13: **+63.5%**; Nifty 500 +2.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹463.30 on 2026-01-28 (the close before) → ₹820.30 on 2026-11-26: **+77.1%**; Nifty 500 +4.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Alok Gupta** — Managing Director & KMP, in the seat since at least FY2024 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Alok Gupta** — Managing Director and Key Managerial Personnel (KMP), in the seat since at least FY2024 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -57,16 +57,16 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Amar Sinha** — Managing Director & KMP. from: external; experience: over three decades.
+**Amar Sinha** — Managing Director and Key Managerial Personnel (KMP). from: external; experience: over three decades.
 
-The filing's own profile: “Mr. Amar Sinha is a seasoned industry professional with over three decades of leadership experience across the alco‑beverage and consumer sectors. Over the course of his career, he has led corporations through phases of transformation and growth while building strong brands and businesses. His leadership journey includes roles as Chief Operating Officer at Radico Khaitan, Managing Director at Whyte & Mackay India and executive positions at Herbertsons (UB Group) and others. He has received several recognitions for leadership excellence, including the Rajeev Gandhi Excellence Award – Most Enterprising CEO of the Year (2015), the Make in India Excellence Award (2016), and Business Leader of the Year at the IndSpirit Awards in 2023.”
+The filing's own profile: “Mr. Amar Sinha brings over three decades of leadership experience across the alco beverage and consumer sectors. Over the course of his career, he has led corporations through phases of transformation and growth while building strong brands and businesses. His leadership journey includes roles as Chief Operating Officer at Radico Khaitan, Managing Director at Whyte & Mackay India and executive positions at Herbertsons (UB Group) and others.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
+| Managing Director - Designate and Senior Management Personnel | Allied Blenders and Distillers Limited (ABDL) | 2026 | 2026 |
 | Chief Operating Officer | Radico Khaitan (RADICO) | — | — |
 | Managing Director | Whyte & Mackay India | — | — |
 | executive positions | Herbertsons (UB Group) | — | — |
-| Managing Director – Designate and Senior Management Personnel | Allied Blenders and Distillers Limited (ABDL) | 2026 | 2026 |
 
 ### 5. On the calls
 

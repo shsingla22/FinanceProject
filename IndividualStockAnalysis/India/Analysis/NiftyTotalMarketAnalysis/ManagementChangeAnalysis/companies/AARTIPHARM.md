@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director** | Hetal Gogri Gala (moved to another role in the company or group; last day 2026-09-30) | Rashesh C. Gogri (internal; from 2026-10-01) | effective | 2026-09-22 |
+| **Managing Director (Smt. Hetal Gogri Gala was "Vice Chairperson and Managing Director"; Shri Rashesh C. Gogri, already Chairman, signs the 28 October 2026 results as "Chairman & Managing Director")** | Hetal Gogri Gala (moved to another role in the company or group) | Rashesh C. Gogri (internal; from 2026-10-01) | effective | 2026-09-22 |
 
-- **Why Hetal Gogri Gala is leaving, in the filing's words:** “Change in role” Stays on as: Whole-time Director of the Company with effect from October 1, 2026 (also Vice Chairperson).
+- **Why Hetal Gogri Gala is leaving, in the filing's words:** “Change in role” Stays on as: Whole-time Director of the Company with effect from October 1, 2026.
 - In the documents: “Shri. Rashesh C. Gogri (DIN:00066291) be appointed as the Managing Director of the Company pursuant to change in his designation from Non-Executive Director to Managing Director, with effect from October 1, 2026.” — [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_28102026210924_finaloutcomesigned.pdf) · [2026-10-28 Appointment](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_28102026213337_finaloutcomesigned.pdf) · [2026-09-23 Updates](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_23092026185218_SE_Intimation_Updatessigned.pdf) · +1 more
 
 *All 8 filing(s) read for the seats:* [2026-10-28 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_28102026210128_finaloutcomesigned.pdf) · [2026-10-28 Resignation](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_28102026210924_finaloutcomesigned.pdf) · [2026-10-28 Appointment](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_28102026213337_finaloutcomesigned.pdf) · [2026-10-28 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AARTIPHARM_ROID_102254_KMP_Doc.zip) · [2026-10-28 Updates](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_28102026215648_Outcomefinalclearsigned.pdf) · [2026-09-23 Updates](https://nsearchives.nseindia.com/corporate/AARTIPHARMA_23092026185218_SE_Intimation_Updatessigned.pdf) · +2 more
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/AARTIPHARM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹846.45 on 2026-09-21 (the close before) → ₹997.95 on 2026-11-13: **+17.9%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹846.45 on 2026-09-21 (the close before) → ₹1,022.15 on 2026-11-26: **+20.8%**; Nifty 500 +5.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Hetal Gogri Gala** — Managing Director, in the seat since at least FY2023 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Hetal Gogri Gala** — Managing Director (Smt. Hetal Gogri Gala was "Vice Chairperson and Managing Director"; Shri Rashesh C. Gogri, already Chairman, signs the 28 October 2026 results as "Chairman & Managing Director"), in the seat since at least FY2023 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -57,11 +57,11 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Rashesh C. Gogri** — Managing Director. from: internal.
+**Rashesh C. Gogri** — Managing Director (Smt. Hetal Gogri Gala was "Vice Chairperson and Managing Director"; Shri Rashesh C. Gogri, already Chairman, signs the 28 October 2026 results as "Chairman & Managing Director"). from: internal.
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Non-Executive Director / Chairman of the Company | Aarti Pharmalabs Limited (AARTIPHARM) | — | 2026 |
+| Chairman; Non-Executive Director | Aarti Pharmalabs Limited (AARTIPHARM) | — | 2026 |
 
 ### 5. On the calls
 

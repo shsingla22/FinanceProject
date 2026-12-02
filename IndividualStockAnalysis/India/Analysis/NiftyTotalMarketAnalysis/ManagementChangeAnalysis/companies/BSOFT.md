@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Managing Director (“CEO and MD”)** | Angan Guha (resignation; last day 2026-12-07) | Madhavan Hariharan (group company; from 2026-12-08) | announced, not yet effective | 2026-11-06 |
+| **Chief Executive Officer and Managing Director** | Angan Guha (resignation; last day 2026-12-07) | Madhavan Hariharan (group company; from 2026-12-08) | announced, not yet effective | 2026-11-06 |
 
-- **Why Angan Guha is leaving, in the filing's words:** “I am hereby resigning from the post of Managing Director and CEO due to personal reasons.”
-- In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, the Board approved the appointment of Mr. Madhavan Hariharan (DIN: 07217072) as an Additional Director, to be designated as Chief Executive Officer and Managing Director and Key Managerial Personnel of the Company, for a period of 2 years with effect from December 8, 2026, subject to the approval of the members of the Company and such other approvals as may be required under applicable law.” — [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · +1 more
+- **Why Angan Guha is leaving, in the filing's words:** “I am hereby resigning from the post of Managing Director and CEO due to personal reasons .”
+- In the documents: “Mr. Guha will accordingly cease to be a Director, CEO and MD and Key Managerial Personnel of the Company with effect from the close of business hours on December 7, 2026.” — [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · [2026-09-11 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_98331_KMP_Doc.zip) · [2026-09-11 Cessation](https://nsearchives.nseindia.com/corporate/BSOFT_11092026180327_SEIntimationSMPResignation.pdf) · [2026-04-02 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_02042026112719_SEIntimationPR.pdf) · +7 more
 
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BSOFT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹330.30 on 2026-11-05 (the close before) → ₹324.65 on 2026-11-13: **-1.7%**; Nifty 500 +2.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹330.30 on 2026-11-05 (the close before) → ₹303.50 on 2026-11-26: **-8.1%**; Nifty 500 +3.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Angan Guha** — Chief Executive Officer and Managing Director (“CEO and MD”), in the seat since FY2026 per the annual reports on file.
+**Angan Guha** — Chief Executive Officer and Managing Director, in the seat since FY2026 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,13 +57,13 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Madhavan Hariharan** — Chief Executive Officer and Managing Director (“CEO and MD”). from: group company; qualifications: He holds a Bachelor of Commerce degree from Vivekananda College, Chennai (1986), and is a qualified Chartered Accountant (ICAI, 1989), Company Secretary (ICSI, 2004) and Certified Information Systems Auditor (ISACA, USA, 2004). He has also completed the Mobilizing Non-Profit Boards programme at Harvard University (2016) and various executive development programmes, including at Wharton and IIM-D..
+**Madhavan Hariharan** — Chief Executive Officer and Managing Director. from: group company; qualifications: Bachelor of Commerce degree from Vivekananda College, Chennai (1986), and is a qualified Chartered Accountant (ICAI, 1989), Company Secretary (ICSI, 2004) and Certified Information Systems Auditor (ISACA, USA, 2004).
 
-The filing's own profile: “Mr. Madhavan Hariharan is a seasoned professional with extensive international experience in finance, strategy and governance, with a strong focus on institution building and talent development. Since January 2018, he has been associated with the CKA Birla Group, New Delhi, as Group CFO & Head of Strategy, with responsibility for group strategy, finance, governance and risk management across the Group's businesses in India, Europe and the USA, comprising four listed companies, five unlisted companies and multiple non-profit institutions. Prior to joining the CKA Birla Group, he held various leadership roles with Ashok Leyland, PepsiCo, Tata SIA and Royal Philips, Netherlands.”
+The filing's own profile: “Mr. Madhavan Hariharan is a seasoned professional with extensive international experience in finance, strategy and governance, with a strong focus on institution building and talent development. Since January 2018, he has been associated with the CKA Birla Group, New Delhi, as Group CFO & Head of Strategy, with responsibility for group strategy, finance, governance and risk management across the Group’s businesses in India, Europe and the USA, comprising four listed companies, five unlisted companies and multiple non-profit institutions. Prior to joining the CKA Birla Group, he held various leadership roles with Ashok Leyland, PepsiCo, Tata SIA and Royal Philips, Netherlands.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Group CFO & Head of Strategy | CKA Birla Group, New Delhi | 2018 | — |
+| Group CFO & Head of Strategy | CKA Birla Group | 2018 | — |
 | various leadership roles | Ashok Leyland (ASHOKLEY) | — | — |
 | various leadership roles | PepsiCo | — | — |
 | various leadership roles | Tata SIA | — | — |

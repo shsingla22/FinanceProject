@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Managing Director** | Chetan Shah (end of term; last day 2026-08-31) | Suresh Ramachandran (internal; from 2026-09-01) | effective | 2026-05-26 |
 
-- **Why Chetan Shah is leaving, in the filing's words:** “Appointment of Mr. Chetan Shah, presently Managing Director whose tenure as MD concludes on 31st August, 2026, as a Non-Executive Non-Independent Director with effect from 1 September 2026.” Stays on as: Non-Executive Non-Independent Director of the Company with effect from 01 September 2026.
+- **Why Chetan Shah is leaving, in the filing's words:** “presently Managing Director whose tenure as MD concludes on 31st August , 2026” Stays on as: Non-Executive Non-Independent Director with effect from 1 September 2026 (also advisor, paid advisory fees for 01 September 2026 to 31 August 2027).
 - In the documents: “At the Meeting of the Board of Directors of the Company held today i.e. on 26th May, 2026, the Board has decided to promote Dr. Suresh Ramachandran, Deputy Managing Director of the Company , to the position of Managing Director of the Company with effect from 1st September, 2026 .” — [2026-07-03 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SUMICHEM_03072026104513_Final_Revised_Notice.pdf) · [2026-07-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SUMICHEM_02072026155450_Notice_of_26th_AGM_FINAL.pdf) · [2026-06-30 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SUMICHEM_30062026112824_Notice_of_26th_AGM_FINAL.pdf) · +1 more
   > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
 
@@ -38,7 +38,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SUMICHEM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹478.65 on 2026-05-25 (the close before) → ₹346.60 on 2026-11-13: **-27.6%**; Nifty 500 +3.5% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹478.65 on 2026-05-25 (the close before) → ₹331.15 on 2026-11-26: **-30.8%**; Nifty 500 +5.0% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -60,17 +60,20 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Suresh Ramachandran** — Managing Director. from: internal; age 57; experience: over 28 years' experience in the crop protection industry; qualifications: B. Sc. (Agriculture) and M. Sc. (Agriculture) from Tamil Nadu Agricultural University, Coimbatore. He holds degree of Ph. D in entomology from University of Georgia, USA..
+**Suresh Ramachandran** — Managing Director. from: internal; age 57; experience: over 28 years' experience in the crop protection industry; qualifications: B. Sc. (Agriculture) and M. Sc. (Agriculture) from Tamil Nadu Agricultural University, Coimbatore; Ph. D in entomology from University of Georgia, USA.
 
-The filing's own profile: “Dr. Suresh Ramachandran (57) has done his B. Sc. (Agriculture) and M. Sc. (Agriculture) from Tamil Nadu Agricultural University, Coimbatore. He holds degree of Ph. D in entomology from University of Georgia, USA. Dr. Ramachandran is a versatile, qualified techno-commercial and business professional with experience in leading business teams. He has over 28 years' experience in the crop protection industry and has held various business roles apart from roles in R&D for developing and launching new technologies, and regulatory affairs in crop protection and seeds platforms. In past, Dr. Ramachandran has held various managerial and leadership positions in Dow AgroSciences India and Indofil Industries Limited.”
+The filing's own profile: “Dr. Ramachandran is a versatile, qualified techno -commercial and business professional with experience in leading business teams. He has over 2 8 years’ experience in the crop protection industry and has held various business roles apart from roles in R&D for developing and launching new technologies, and regulatory affairs in crop protection and seeds platforms. He has track record of leadership, resilience, management, technical and entrepreneurial skills. In past, Dr. Ramachandran has held various managerial and leadership positions in Dow AgroSciences India and Indofil Industries Limited.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
+| Deputy Managing Director | Sumitomo Chemical India Limited (SUMICHEM) | 2024 | 2026 |
+| Whole-time Director | Sumitomo Chemical India Limited (SUMICHEM) | 2023 | 2024 |
+| Chief Commercial Officer | Sumitomo Chemical India Limited (SUMICHEM) | 2021 | — |
 | various managerial and leadership positions | Dow AgroSciences India | — | — |
 | various managerial and leadership positions | Indofil Industries Limited | — | — |
-| Chief Commercial Officer | Sumitomo Chemical India Limited (SUMICHEM) | 2021 | — |
-| Whole-time Director | Sumitomo Chemical India Limited (SUMICHEM) | 2023 | — |
-| Deputy Managing Director | Sumitomo Chemical India Limited (SUMICHEM) | 2024 | 2026 |
+| Vice Chairman | Agro Chem Federation of India | — | — |
+| Vice Chairman | Crop Life India | — | — |
+| Board member | Federation of Seed Industry of India | — | — |
 
 ### 5. On the calls
 

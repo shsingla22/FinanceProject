@@ -2,60 +2,67 @@
 
 ## EPL — EPL Ltd.
 
-**Change of control — completed · MD / CEO change**
+**A promoter leaves; no new one arrives · MD / CEO change**
 
 ### 1. What is changing
 
-**Ownership — Change of control — completed.** Promoter Epsilon Bidco Pte. Ltd. (Blackstone vehicle, ultimate beneficial owner Sun Yiming) sold its entire 26.37% holding in EPL on 1 September 2026 through on-market/block trades, falling to 0%. Buyers were institutional investors (Bandhan MF, PSP Investment Board, ADIA and others); no new promoter emerged. Board approved its reclassification from promoter to public.
+**Ownership — A promoter leaves; no new one arrives.** Epsilon Bidco Pte. Ltd., the sole promoter (a Blackstone vehicle), sold its entire 26.37% stake through on-market trades on 1 September 2026. No new promoter arrived. Its reclassification from promoter to public was applied for and awaits stock-exchange no-objection.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Epsilon Bidco Pte. Ltd. (ultimate beneficial owner Sun Yiming; referred to on the earnings call as promoter Blackstone) | private-equity sponsor | 26.37% (26.38% per shareholding register as on 2026-06-30) | 0% |
-| Incoming | Open-market buyers — Bandhan Mutual Fund, Public Sector Pension Investment Board, Abu Dhabi Investment Authority, Aditya Birla Sun Life Insurance, IRage Broking Services LLP | public — no single owner | — | not stated (Bandhan Mutual Fund held 9.39% after 2026-11-13; others below 5%) |
+| Outgoing | Epsilon Bidco Pte. Ltd. | private-equity sponsor | 26.38% | 0% |
+| Incoming | — | — | — | — |
 
-- mode: block or bulk deal · control changes
-- Management changing with it: The outgoing promoter confirmed it does not exercise control, has no special rights or shareholder agreements, is "not represented on the board of directors (including not having a nominee director) of the Company" and does not act as key managerial personnel. No other director/CEO change is stated in these filings (the Oct 2025 call referred to Anand Kripalu's retirement decision, unconnected by management to these developments).
+**Final shareholding:** Outgoing promoter — Blackstone (Epsilon Bidco Pte. Ltd.): **0%** (was 26.38%). *Basis: After the on-market sale of 1 September 2026; reclassification still awaiting exchange no-objection.*
+
+**How the promoter left:** Block / bulk deal + Reclassification — Nobody arrived. Epsilon Bidco sold all 84,479,781 shares (26.37%) by on-market bulk and block trades on 1 September 2026; the price is not stated. Institutional buyers included PSP Investments, ADIA and Bandhan Mutual Fund. Epsilon then sought reclassification as public.
+
+- mode: block or bulk deal · control does not change
+- Management changing with it: Epsilon Bidco confirmed it is not represented on the board, has no nominee director and is not key managerial personnel. No director or CEO change with the sale is stated.
 
 **How it was structured, and the timeline:**
 
-**How it was structured:** There was no acquirer-led deal structure: the exit was done in a single leg, with Blackstone's vehicle Epsilon Bidco Pte. Ltd. selling its entire 84,479,781 shares (26.37% of paid-up capital) through on-market/block trades on 1 September 2026, taking it from 26.37% to nil. The buyers were institutional investors (Bandhan MF, PSP Investment Board, ADIA and others), none of whom acquired control or became a promoter, so there was no share purchase agreement, no open offer and no new promoter — EPL became a company with no promoter and the entire capital in the public category. The only follow-on leg is housekeeping: Epsilon Bidco asked on 16 October 2026 to be moved from 'promoter' to 'public', the Board approved it on 21 October 2026, and the Company applied to BSE and NSE for their no-objection letters on 23 October 2026, which are still awaited. Separately, the April 2026 earnings call describes a transaction with Indorama to be done by share swap and a scheme of amalgamation requiring SEBI, NCLT and shareholder approval with no open offer; the documents do not link it to, or date it against, Epsilon Bidco's sale.
+**What is happening:** Epsilon Bidco Pte. Ltd., the sole promoter (a Blackstone vehicle), sold its entire 26.37% stake through on-market trades on 1 September 2026. No new promoter arrived. Its reclassification from promoter to public was applied for and awaits stock-exchange no-objection.
+
+- **Leaving as promoter:** Blackstone (Epsilon Bidco Pte. Ltd.), 26.38% → 0%
+- **Staying as promoter:** nobody
+- **Arriving as promoter:** nobody
+- **Control:** Blackstone, through Epsilon Bidco Pte. Ltd. (26.38%) → No shareholding promoter; widely held by institutional and public shareholders
+
+**Final shareholding:** Outgoing promoter — Blackstone (Epsilon Bidco Pte. Ltd.): **0%** (was 26.38%). *Basis: After the on-market sale of 1 September 2026; reclassification still awaiting exchange no-objection.*
+
+**How the promoter left:** Block / bulk deal + Reclassification — Nobody arrived. Epsilon Bidco sold all 84,479,781 shares (26.37%) by on-market bulk and block trades on 1 September 2026; the price is not stated. Institutional buyers included PSP Investments, ADIA and Bandhan Mutual Fund. Epsilon then sought reclassification as public.
+
+**How it was structured:** Blackstone's vehicle Epsilon Bidco, the sole promoter, sold its entire 84,479,781 shares (26.37%) through on-market trades on 1 September 2026, taking the promoter holding to nil. No buyer became promoter and no open offer is mentioned. Epsilon Bidco then asked to be reclassified as public; the board approved and the company applied to BSE and NSE.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---|---|---|---|---|
-| block or bulk deal | Epsilon Bidco Pte. Ltd. (promoter; Blackstone vehicle, ultimate beneficial owner Sun Yiming) | Institutional investors (Bandhan MF, PSP Investment Board, ADIA and others); no single acquirer, no new promoter | 84,479,781 equity shares | 26.37% of the paid-up share capital | — | — | completed |
-| reclassification of promoters | Epsilon Bidco Pte. Ltd. ('promoter' category, 0 shares, 0%) | 'public' category (no transfer of shares) | 0 shares | 0% | not applicable | not applicable | pending — waits on Receipt of no objection letters from BSE Limited and NSE on the application submitted on 23 October 2026; Board approval already obtained 21 October 2026; applicant's confirmations under Regulation 31A(3)(b) and continuing compliance with Regulation 31A(4) |
-| scheme of arrangement | — | Indorama (as referred to in the April 2026 earnings call) | — | — | — | — | pending — waits on SEBI approval, then NCLT, then shareholder approval; management stated the transaction is by share swap and scheme of amalgamation and hence there would be no open offer; whether a majority-of-minority approval is required is not stated |
+|---|---|---|---:|---:|---:|---:|---|
+| block or bulk deal | Blackstone (Epsilon Bidco) | on-market buyers, not named | 84,479,781 | 26.37% | — | — | completed |
+| reclassification of promoters | Blackstone (Epsilon Bidco) | public category | 0 | 0% | — | — | pending |
 
-| Date | What happened | Shares / % moved | Price | Incoming owner holds | Outgoing owner holds | Promoter group in total | Source |
-|---|---|---|---|---|---|---|---|
-| 2025-09-30 | NSE shareholding register snapshot: promoter and promoter group hold 26.4% of capital. | — | — | — | — | 26.4% | NSE shareholding register, quarter ended 30 September 2025 |
+*Still pending:* reclassification of promoters (public category): waits on No-objection letters from BSE and NSE.
+
+| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---|
 | 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **26.4%** | *NSE shareholding register* |
-| 2025-10-13 | On earnings call, analyst notes Indorama has taken a minority stake and promoter Blackstone is expected to exit; management does not confirm. | — | — | — | — | — | Earnings call transcript, October 13, 2025 |
-| 2025-12-31 | NSE shareholding register snapshot: promoter and promoter group hold 26.38%. | — | — | — | — | 26.38% | NSE shareholding register, quarter ended 31 December 2025 |
-| 2026-03-31 | NSE shareholding register snapshot: promoter and promoter group hold 26.38%. | — | — | — | — | 26.38% | NSE shareholding register, quarter ended 31 March 2026 |
-| 2026-04-01 | Exact date not stated. Call: separate Indorama transaction to be done via share swap and scheme of amalgamation; no open offer; SEBI, NCLT and shareholder approvals needed. | — | — | — | — | — | Earnings call transcript, April 2026 (day not stated) |
-| 2026-06-30 | Last pre-sale NSE shareholding register snapshot: promoter and promoter group hold 26.38%. | — | — | — | — | 26.38% | NSE shareholding register, quarter ended 30 June 2026 |
-| 2026-09-01 | Epsilon Bidco sold its entire holding by on-market trades to institutional investors; no new promoter emerged and no open offer was triggered. **→ control: No person stated to control the Company; Epsilon Bidco confirms it does not exercise control, directly or indirectly, holds no special rights, has no board representation and no KMP role** | 84,479,781 equity shares, 26.37% of paid-up capital | — | not stated (buyers' individual holdings not stated) | 0.00% | 0% (per Board/applicant disclosures; register shows 0.0% at 30 September 2026) | Epsilon Bidco request letter dated 16 October 2026, filed with the 16 October 2026 exchange intimation |
-| 2026-09-01 | *Epsilon Bidco Pte Ltd sold* | 84,479,781 shares, 26.37% of the capital | ₹240.57 | — | — | — | *bulk deal* |
-| 2026-09-01 | *F3 Advisors Private Limited bought* | 3,863,633 shares, 1.21% of the capital | ₹242.15 | — | — | — | *bulk deal* |
-| 2026-09-01 | *F3 Advisors Private Limited sold* | 4,120,514 shares, 1.29% of the capital | ₹243.01 | — | — | — | *bulk deal* |
-| 2026-09-01 | *Public Sector Pension Investment Board bought* | 3,540,191 shares, 1.11% of the capital | ₹240.1 | — | — | — | *bulk deal* |
-| 2026-09-03 | *Epsilon Bidco Pte. Ltd. (Epsilon) (promoter) sold via open market, trades of 01-SEP-2026 to 01-SEP-2026* | 26.37% of the capital | — | *discloser holds 0%* | — | — | *Reg 29 disclosure* |
-| 2026-09-21 | *Bandhan Mutual Fund (not a promoter) acquired via open market, trades of 01-SEP-2026 to 01-SEP-2026* | 1.83% of the capital | — | *discloser holds 5.3%* | — | — | *Reg 29 disclosure* |
-| 2026-09-30 | NSE shareholding register confirms promoter and promoter group holding at nil following the 1 September 2026 sale. | — | — | — | 0.0% | 0.0% | NSE shareholding register, quarter ended 30 September 2026 |
+| 2026-09-01 | Epsilon Bidco sold its entire holding in EPL through on-market trades and has held nil since. | 84,479,781 shares (26.37%) | — | — | 0% | 0% | Epsilon Bidco letter, 16 Oct 2026 |
+| 2026-09-01 | *Epsilon Bidco Pte Ltd sold* | 84,479,781 shares (26.37%) | 240.57 | — | — | — | *bulk deal* |
+| 2026-09-01 | *F3 Advisors Private Limited bought* | 3,863,633 shares (1.21%) | 242.15 | — | — | — | *bulk deal* |
+| 2026-09-01 | *F3 Advisors Private Limited sold* | 4,120,514 shares (1.29%) | 243.01 | — | — | — | *bulk deal* |
+| 2026-09-01 | *Public Sector Pension Investment Board bought* | 3,540,191 shares (1.11%) | 240.1 | — | — | — | *bulk deal* |
+| 2026-09-03 | *Epsilon Bidco Pte. Ltd. (Epsilon) (promoter) sold via open market, trades of 01-SEP-2026 to 01-SEP-2026* *— holds 0% after* | 26.37% of the capital | — | — | — | — | *Reg 29 disclosure* |
 | 2026-09-30 | *Promoter-and-group holding at the quarter end (was 26.38%)* | — | — | — | — | **0.0%** | *NSE shareholding register* |
-| 2026-10-16 | Company received and disclosed Epsilon Bidco's request letter seeking reclassification from 'promoter' to 'public' under Regulation 31A; letter to go to the Board. **→ control: Epsilon Bidco confirms it exercises no control over the Company's affairs and holds no more than 10% of voting rights** | — | — | — | 0 shares, 0% | — | Exchange intimation dated 16 October 2026 (Regulation 31A(8) disclosure, with request letter as Annexure A) |
-| 2026-10-21 | Board meeting (4:15–4:30 p.m. IST) reviewed and approved Epsilon Bidco's reclassification request, subject to stock exchange no-objection letters. | — | — | — | 0 shares, 0% | — | Outcome of Board Meeting filing dated 21 October 2026 (Regulations 30 and 31A(8)(b)) |
-| 2026-10-23 | Company submitted applications to BSE and NSE seeking no-objection letters for Epsilon Bidco's reclassification from 'promoter' to 'public'. | — | — | — | 0 shares, 0%; category as on date still 'Promoter' | — | Exchange intimation dated 23 October 2026 (Regulation 31A(8)(c)) |
-| 2026-11-13 | *Bandhan Mutual Fund (not a promoter) acquired via others, trades of 28-SEP-2026 to 21-OCT-2026* | 2.04% of the capital | — | *discloser holds 9.39%* | — | — | *Reg 29 disclosure* |
+| 2026-10-16 | EPL received Epsilon Bidco's request to be reclassified from promoter to public and told the exchanges. | — | — | — | 0% | 0% | Exchange intimation, 16 Oct 2026 |
+| 2026-10-21 | EPL's board approved the reclassification request, subject to no-objection letters from the stock exchanges. | — | — | — | 0% | 0% | Board meeting outcome, 21 Oct 2026 |
+| 2026-10-23 | EPL applied to BSE and NSE for their no-objection to reclassifying Epsilon Bidco as public. | — | — | — | 0% | 0% | Exchange intimation, 23 Oct 2026 |
 
-**Before:** Promoter: Epsilon Bidco Pte. Ltd. (Blackstone vehicle, ultimate beneficial owner Sun Yiming) with 84,479,781 shares = 26.37% of paid-up capital (NSE register: 26.4% at 30 September 2025 and 26.38% at 31 December 2025, 31 March 2026 and 30 June 2026 for promoter and promoter group in total). No other promoter or promoter-group entity is named — Epsilon Bidco confirms there are no persons related to it under Regulation 31A(1)(b) classified as promoter/promoter group. Public shareholding: not stated in the documents.
+**Before:** Blackstone (Epsilon Bidco), the sole promoter, held 26.38% per the NSE register at 30 June 2026 (26.37% per its own letter). The public shareholders' percentage is not stated.
 
-**After:** Epsilon Bidco Pte. Ltd.: 0 shares, 0.00% (still shown in the 'promoter' category pending exchange approval). Promoter and promoter group in total: 0% (NSE register 0.0% at 30 September 2026) — the Company has no promoter holding. The 26.37% stake sits with the institutional buyers (Bandhan MF, PSP Investment Board, ADIA and others); their individual holdings are not stated, none is stated to hold control, and no new promoter has been classified. Once the exchanges issue their no-objection letters, Epsilon Bidco moves to the 'public' category and the entire capital is public.
+**After:** Blackstone (Epsilon Bidco) holds 0% but is still categorised as promoter until reclassified. Promoter and group hold 0.0% at 30 September 2026. No new promoter; the public percentage is not stated.
 
-**Still to come:** 1) Receipt of no-objection letters from BSE and NSE on the reclassification applications filed 23 October 2026, after which Epsilon Bidco is reclassified as 'public' — no expected date stated. 2) Epsilon Bidco's continuing obligations: compliance with Regulation 31A(3)(b)(i)-(iii) at all times from reclassification and with (iv)-(v) for not less than 3 years, failing which it is automatically reclassified as promoter. 3) The separately referenced Indorama transaction (share swap and scheme of amalgamation) awaiting SEBI approval, then NCLT, then shareholder approval — no dates stated, and the documents do not state its effect on EPL's shareholding. No open offer, preferential issue, warrant, or classification of any new promoter is stated as pending.
+**Still to come:** BSE and NSE no-objection letters to reclassify Epsilon Bidco as public; date not stated. Separately, the April 2026 call described an Indorama share-swap scheme needing SEBI, NCLT and shareholder approval; its status and dates are not stated.
 
-- In the documents: “We, Epsilon Bidco Pte. Ltd. (“Outgoing Promoter”), the promoter of EPL Limited (“Company”) have, by way of on-market trades undertaken on 1 September 2026, sold our entire shareholding in the Company i.e. 84,479,781 equity shares aggregating to 26.37% of the paid-up share capital of the Company and since then we have nil (0.00%) shareholding in the Company.”
+- In the documents: “On September 1, 2026, Promoter of the Company - Epsilon Bidco Pte. Ltd., sold its entire shareholding in the Company by way of on-market trade thereby reducing its shareholding to 0%.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 26.4% (2025-09-30) → 26.38% (2025-12-31) → 26.38% (2026-03-31) → 26.38% (2026-06-30) → 0.0% (2026-09-30)
 **Reg 29 disclosures in the window:** promoters sold 26.37% and bought 0.0%.
@@ -67,7 +74,7 @@
 |---|---|---|---|---|
 | **Managing Director & Global Chief Executive Officer** | Anand Kripalu (retirement; last day 2025-12-31) | Hemant Bakshi (external; from 2026-01-01) | effective | 2025-10-08 |
 
-- **Why Anand Kripalu is leaving, in the filing's words:** “Retirement of Mr. Anand Kripalu from the post of Managing Director & Global CEO of the Company with effect from closure of business hours on December 31, 2025” Stays on as: Executive Director of the Company, from January 1, 2026 up to March 31, 2026, in an advisory capacity; thereafter Additional Director with effect from April 1, 2026, proposed to be appointed as a Non-Executive, Non-Independent Director.
+- **Why Anand Kripalu is leaving, in the filing's words:** “As I take a step back from active roles, I take great delight in welcoming Hemant Bakshi, who I have known since my Unilever days, to lead the next chapter of this journey.” Stays on as: Executive Director (advisory capacity) from January 1, 2026 up to March 31, 2026; then Additional Director, proposed Non-Executive, Non-Independent Director, with effect from April 1, 2026.
 - In the documents: “EPL Limited (NSE: EPL; BSE: 500135) today announced that its Board of Directors have appointed Hemant Bakshi as the Managing Director and Global Chief Executive Officer of the Company, effective January 01, 2026.” — [2026-02-13 General Updates](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_13022026163423_30_5_Sd.pdf) · [2025-10-08 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/Sonia_Gupte_08102025181839_OutcomeOfBMsd.pdf) · [2025-10-08 Change in Director(s)](https://nsearchives.nseindia.in/corporate/Sonia_Gupte_08102025182212_OutcomeOfBMsd.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-03-20 Corrigendum](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_20032026172345_IntimationCorrigendumPBSd.pdf) · [2026-02-23 Shareholders meeting](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_23022026173905_IntimationPBnoticeSd.pdf) · [2026-02-13 General Updates](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_13022026163423_30_5_Sd.pdf) · [2025-10-08 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/Sonia_Gupte_08102025181839_OutcomeOfBMsd.pdf) · [2025-10-08 Change in Director(s)](https://nsearchives.nseindia.in/corporate/Sonia_Gupte_08102025182212_OutcomeOfBMsd.pdf) · [2025-10-08 Press Release](https://nsearchives.nseindia.in/corporate/Sonia_Gupte_08102025183419_OutcomeOfBMsd.pdf)
@@ -94,11 +101,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/EPL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹214.91 on 2025-10-07 (the close before) → ₹237.78 on 2026-11-13: **+10.6%**; Nifty 500 +2.3% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹214.91 on 2025-10-07 (the close before) → ₹235.72 on 2026-11-26: **+9.7%**; Nifty 500 +3.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Epsilon Bidco Pte. Ltd. (ultimate beneficial owner Sun Yiming; referred to on the earnings call as promoter Blackstone)** (private-equity sponsor) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 26.37% (26.38% per shareholding register as on 2026-06-30) → 0%.
+**Epsilon Bidco Pte. Ltd.** (private-equity sponsor) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 26.38% → 0%.
 
 **Anand Kripalu** — Managing Director & Global Chief Executive Officer, in the seat since FY2022 per the filing.
 
@@ -120,36 +127,17 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Open-market buyers — Bandhan Mutual Fund, Public Sector Pension Investment Board, Abu Dhabi Investment Authority, Aditya Birla Sun Life Insurance, IRage Broking Services LLP** (public — no single owner) — the incoming owner. Holding after: not stated (Bandhan Mutual Fund held 9.39% after 2026-11-13; others below 5%).
-
-The incoming owner, read in full from the ownership documents:
-
-- **Who they are:** There is no incoming owner. The documents record only that the promoter sold its entire holding through on-market trades and now holds nil (0.00%), that it seeks reclassification from 'promoter' to 'public', and that the Board approved that request. No purchaser, consortium or acquirer of any kind is identified anywhere in these documents.
-- **Kind of owner:** no single owner
-- **Why they are buying:** not stated — the documents describe only the seller's exit and reclassification, with no stated object or rationale for any purchase; no open offer document or share purchase agreement is among them.
-- **Board and management changing with it:** Not stated for any buyer. The outgoing promoter confirms it is 'not represented on the board of directors (including not having a nominee director) of the Company' and does 'not act as key managerial personnel'. An Oct 2025 call refers to the then-CEO's decision 'to retire' (Anand Kripalu); no incoming nominations are stated.
-- **Stake and price:** Stake acquired by any single buyer: not stated. Documents state only that the outgoing promoter sold 84,479,781 equity shares, 26.37% of the paid-up share capital, on 1 September 2026 by on-market trades and now holds 0 shares (0%). Price per share, premium and deal value: not stated.
-- **Approvals:** For the stake sale: not stated. For reclassification, the Company applied on 23 October 2026 to BSE and NSE 'seeking their no objection letter' under Regulation 31A of SEBI LODR; the Board approved the request on 21 October 2026 'subject to receipt of no objection letter from the Stock Exchanges' — that no-objection is pending.
-- **Concerns the documents disclose:** None stated about any buyer. The outgoing promoter certifies it is 'not a wilful defaulter' per RBI guidelines, is 'not a fugitive economic offender', that 'there is no pending regulatory action against the Outgoing Promoter', and that it is not in violation of SEBI circular SEBI/HO/MRD/DSA/CIR/P/2017/92 or Regulation 34 of the SEBI Delisting Regulations, 2021.
-- **What the documents do not say:** Identity, size, intent and holding size of the buyers; whether any will seek board seats; price and premium paid; the separate Indorama share-swap/amalgamation referred to in the calls and who controls EPL now.
-- **In the documents:** “We, Epsilon Bidco Pte. Ltd. ("Outgoing Promoter"), the promoter of EPL Limited ("Company") have, by way of on-market trades undertaken on 1 September 2026, sold our entire shareholding in the Company i.e. 84,479,781 equity shares aggregating to 26.37% of the paid-up share capital of the Company and since then we have nil (0.00%) shareholding in the Company.”
-
-*The seller:* Epsilon Bidco Pte. Ltd. (ultimate beneficial owner Sun Yiming; referred to on the earnings call as promoter Blackstone) (private-equity sponsor), 26.37% (26.38% per shareholding register as on 2026-06-30) → 0%.
-*Dates:* block deal 2026-09-01; completion 2026-09-01; other 2026-09-03; other 2026-10-16; approval 2026-10-21; other 2026-10-23
-*The company it is buying:* Mar 2026: sales ₹4,763 cr (+13.1%), operating margin 20.3%, PAT ₹394 cr (+8.2%), ROCE 18.0%. *Documents:* [2026-10-23 Updates](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_23102026184938_SubmissionOfReclassificationApplicationSd.pdf) · [2026-10-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_21102026174411_OutcomeOfBMReclassificationSd.pdf) · [2026-10-16 Updates](https://nsearchives.nseindia.com/corporate/Sonia_Gupte_16102026173347_SEIntimationRequestForReclassificationSd.pdf) · [full detail](companies/EPL.md)
-
-*The documents on file say nothing about the buyer's own record, and it is not a company in the universe.*
-
 **Hemant Bakshi** — Managing Director & Global Chief Executive Officer. from: external; experience: over 30 years; qualifications: Bachelor of Technology in Chemical Engineering from IIT, Mumbai and holds an MBA from IIM, Ahmedabad.
 
-The filing's own profile: “Mr. Hemant Bakshi has over 30 years of experience in the fast-moving consumer goods (FMCG) industry. He spent three decades at Unilever in senior leadership roles across India and Indonesia, including as CEO of Unilever Indonesia, a $3 billion public listed business and later as Non-executive Chairman of Unilever Indonesia. He drove consistent profitable growth, transformed go-to-market strategies, and led diversity and inclusion initiatives. He also founded and led GroNext Technologies, a Unilever-funded venture building a B2B marketplace for traditional trade stores, scaling it to 12 markets across Latin America, Asia, and Turkey with over $1 billion in GMV. Mr. Bakshi received his Bachelor of Technology in Chemical Engineering from IIT, Mumbai and holds an MBA from IIM, Ahmedabad.”
+The filing's own profile: “Mr. Hemant Bakshi has over 30 years of experience in the fast-moving consumer goods (FMCG) industry. He spent three decades at Unilever in senior leadership roles across India and Indonesia, including as CEO of Unilever Indonesia, a $3 billion public listed business and later as Non-executive Chairman of Unilever Indonesia. He drove consistent profitable growth, transformed go-to-market strategies, and led diversity and inclusion initiatives. He also founded and led GroNext Technologies, a Unilever-funded venture building a B2B marketplace for traditional trade stores, scaling it to 12 markets across Latin America, Asia, and Turkey with over $1 billion in GMV.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| senior leadership roles across India and Indonesia | Unilever | — | — |
-| CEO | Unilever Indonesia | — | — |
+| Chief Executive Officer - Designate | EPL Limited | 2025 | 2025 |
+| Founded and led | GroNext Technologies | — | — |
 | Non-executive Chairman | Unilever Indonesia | — | — |
-| founded and led | GroNext Technologies | — | — |
+| CEO | Unilever Indonesia | — | — |
+| senior leadership roles across India and Indonesia | Unilever | — | — |
 
 ### 5. On the calls
 

@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Managing Director** | Siddharth Mittal (resignation; last day 2026-03-31) | Shreehas Pradeep Tambe (group company; from 2026-04-01) | effective | 2026-03-27 |
+| **Chief Executive Officer and Managing Director** | Siddharth Mittal (moved to another role in the company or group; last day 2026-03-31) | Shreehas Pradeep Tambe (group company; from 2026-04-01) | effective | 2026-03-27 |
 
-- **Why Siddharth Mittal is leaving, in the filing's words:** “This is to inform that I hereby step down from my role as the Managing Director and Chief Executive Officer of Biocon Limited, effective from the close of business hours on March 31, 2026, to transition into another leadership role within the Biocon Group.” Stays on as: another leadership role within the Biocon Group.
-- In the documents: “Biocon Limited (BSE: 532523; NSE: BIOCON) today announced the appointment of Shreehas Tambe as its Chief Executive Officer & Managing Director, effective April 1, 2026, following approvals from the Nomination & Remuneration Committee and the Board of Directors.” — [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115323_Outcome_of_BM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115733_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120203_OutcomeofBM27032026.pdf) · +1 more
+- **Why Siddharth Mittal is leaving, in the filing's words:** “I hereby step down from my role as the Managing Director and Chief Executive Officer of Biocon Limited, effective from the close of business hours on March 31, 2026, to transition into another leadership role within the Biocon Group.” Stays on as: another leadership role within the Biocon Group (role not named).
+- In the documents: “The Board accepted the resignation of Mr. Siddharth Mittal (DIN: 03230757) , tendered vide his letter dated March 20, 2026, from the position of Chief Executive Officer and Managing Director of the Company w.e.f. close of business hours of March 31, 2026 to transit into another leadership role within the Biocon Group .” — [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115323_Outcome_of_BM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115733_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120203_OutcomeofBM27032026.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-06-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BIOCON_08062026204120_Intimation_to_SE_Postal_Ballot_outcome-SD.pdf) · [2026-05-09 Shareholders meeting](https://nsearchives.nseindia.com/corporate/BIOCON_09052026011847_Intimation_to_SE_Postal_Ballot_Notice.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115323_Outcome_of_BM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026115733_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120203_OutcomeofBM27032026.pdf) · [2026-03-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BIOCON_27032026120510_OutcomeofBM27032026.pdf) · +3 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BIOCON.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹379.65 on 2026-03-25 (the close before) → ₹364.05 on 2026-11-13: **-4.1%**; Nifty 500 +10.5% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹379.65 on 2026-03-25 (the close before) → ₹365.00 on 2026-11-26: **-3.9%**; Nifty 500 +12.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,15 +57,17 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Shreehas Pradeep Tambe** — Chief Executive Officer and Managing Director. from: group company; experience: joined Biocon nearly three decades ago as a management trainee; qualifications: Shreehas holds a Master's degree in Bioprocess Technology from ICT (UDCT), University of Mumbai.
+**Shreehas Pradeep Tambe** — Chief Executive Officer and Managing Director. from: group company; experience: joined Biocon nearly three decades ago; qualifications: Master’s degree in Bioprocess Technology from ICT (UDCT), University of Mumbai.
 
-The filing's own profile: “Shreehas Tambe joined Biocon nearly three decades ago as a management trainee and, through successive leadership roles, has played a pivotal role in scaling multiple businesses globally. During his tenure as the CEO and Managing Director of Biocon Biologics, the company has become one of the world's Top 5 biosimilar companies by revenue with a valuation of USD 5.5 billion in 2025. He led the transformational acquisition of Viatris' biosimilars business and oversaw its rapid consolidation, creating a fully integrated, lab-to-patient, global biologics enterprise. Previously, Shreehas served as Chief Operating Officer and later Deputy CEO of Biocon Biologics, driving enterprise-wide operations and global growth.”
+The filing's own profile: “Shreehas Tambe joined Biocon nearly three decades ago as a management trainee and, through successive leadership roles, has played a pivotal role in scaling multiple businesses globally. During his tenure as the CEO and Managing Director of Biocon Biologics, the company has become one of the world’s Top 5 biosimilar companies by revenue with a valuation of USD 5.5 billion in 2025. He led the transformational acquisition of Viatris’ biosimilars business and oversaw its rapid consolidation, creating a fully integrated, lab-to-patient, global biologics enterprise. Previously, Shreehas served as Chief Operating Officer and later Deputy CEO of Biocon Biologics, driving enterprise-wide operations and global growth.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Chief Executive Officer and Managing Director | Biocon Biologics Limited | — | 2026 |
-| Chief Operating Officer and later Deputy CEO | Biocon Biologics | — | — |
+| Chief Executive Officer and Managing Director | Biocon Biologics Limited | — | — |
+| Deputy CEO | Biocon Biologics | — | — |
+| Chief Operating Officer | Biocon Biologics | — | — |
 | led the worldwide expansion of the insulins business | Biocon (BIOCON) | — | — |
+| management trainee | Biocon (BIOCON) | — | — |
 
 ### 5. On the calls
 

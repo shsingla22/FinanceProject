@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer** | Parmod Sagar (resignation; last day 2026-06-30) | Pankaj Malhan (external; from 2026-07-01) | effective | 2026-06-30 |
 
-- **Why Parmod Sagar is leaving, in the filing's words:** “I hereby tender my resignation from the position of Managing Director & Chief Executive Officer of RHI Mangesita India Limited [the "Company"], with effect from end of 30 June 2026, due to personal reasons.” Stays on as: Chairman of the Company (change in designation from Executive Director to Non-Executive Director; Non-Executive Chairman with effect from 1 July 2026).
+- **Why Parmod Sagar is leaving, in the filing's words:** “I hereby tender my resignation from the position of Managing Director & Chief Executive Officer of RHI Mangesita India Limited [the “Company”], with effect from end of 30 June 2026, due to personal reasons.” Stays on as: Non-Executive Chairman.
 - In the documents: “Mr. Pankaj Malhan (DIN: 08516185) has been appointed as Managing Director & Chief Executive Officer of the Company with effect from 1July 2026.” — [2026-09-29 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RHIM_29092026143410_20260929OutcomeofAGM.pdf) · [2026-06-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RHIM_30062026192852_merged_ocred.pdf) · [2026-06-30 Press Release](https://nsearchives.nseindia.com/corporate/RHIM_30062026194207_PR.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/RHIM_13112026175630_Outcome.pdf) · [2026-11-13 Resignation](https://nsearchives.nseindia.in/corporate/RHIM_13112026180912_Outcome.pdf) · [2026-11-13 Change in Management](https://nsearchives.nseindia.in/corporate/RHIM_13112026181326_Outcome.pdf) · [2026-11-13 Integrated Filing- Financial](https://nsearchives.nseindia.in/corporate/RHIM_13112026183745_Outcome.pdf) · [2026-11-13 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.in/corporate/RHIM_ROID_104797_KMP_Doc.zip) · [2026-11-13 Press Release](https://nsearchives.nseindia.in/corporate/RHIM_13112026185528_Press_Release.pdf) · +5 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RHIM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹372.95 on 2026-06-29 (the close before) → ₹365.10 on 2026-11-13: **-2.1%**; Nifty 500 +3.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹372.95 on 2026-06-29 (the close before) → ₹346.05 on 2026-11-26: **-7.2%**; Nifty 500 +4.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,17 +57,17 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Pankaj Malhan** — Managing Director & Chief Executive Officer. from: external; experience: three decades of distinguished leadership experience; qualifications: Mr. Pankaj holds a Bachelor of Technology degree in Instrumentation and Control from Dr. B. R. Ambedkar National Institute of Technology Jalandhar and a Post Graduate qualification in Business Management from XLRI, Jamshedpur.
+**Pankaj Malhan** — Managing Director & Chief Executive Officer. from: external; experience: three decades; qualifications: Bachelor of Technology degree in Instrumentation and Control from Dr. B. R. Ambedkar National Institute of Technology Jalandhar and a Post Graduate qualification in Business Management from XLRI, Jamshedpur.
 
-The filing's own profile: “Mr. Pankaj Malhan brings three decades of distinguished leadership experience across the steel, manufacturing, industrial materials, and infrastructure sectors. A seasoned business leader with a proven track record of driving growth, operational excellence, business transformation, and stakeholder value creation, Mr. Pankaj has successfully led large and complex organizations through periods of expansion, modernization, and sustained profitability. His extensive experience spans strategic planning, commercial leadership, manufacturing operations, supply chain management, customer engagement, organizational development, and business turnaround initiatives. Mr. Pankaj served as Executive Director-Odisha at Jindal Steel, where he played a pivotal role in strengthening operational performance, accelerating growth initiatives, and enhancing organizational capabilities. More recently, he is leading the Sales and Marketing function for Jindal Steel.”
+The filing's own profile: “Mr. Pankaj Malhan brings three decades of distinguished leadership experience across the steel, manufacturing, industrial materials, and infrastructure sectors. A seasoned business leader with a proven track record of driving growth, operational excellence, business transformation, and stakeholder value creation, Mr. Pankaj has successfully led large and complex organizations through periods of expansion, modernization, and sustained profitability.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director-Odisha | Jindal Steel (JINDALSTEL) | — | — |
 | leading the Sales and Marketing function | Jindal Steel (JINDALSTEL) | — | — |
-| Board member | JSW Steel Coated Products Limited | — | — |
-| Board member | ESL Steel Limited | — | — |
-| Board member | Ferro Alloys Corporation Limited | — | — |
+| Executive Director-Odisha | Jindal Steel (JINDALSTEL) | — | — |
+| served on the Board | JSW Steel Coated Products Limited | — | — |
+| served on the Board | ESL Steel Limited | — | — |
+| served on the Board | Ferro Alloys Corporation Limited | — | — |
 
 ### 5. On the calls
 

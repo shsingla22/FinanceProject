@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & CEO of the Bank** | N. Kamakodi (end of term; last day 2026-04-30) | R. Vijay Anandh (internal; from 2026-05-01) | effective | 2026-02-09 |
+| **Managing Director & CEO** | N. Kamakodi (end of term; last day 2026-04-30) | R. Vijay Anandh (internal; from 2026-05-01) | effective | 2026-02-09 |
 
-- **Why N. Kamakodi is leaving, in the filing's words:** “demitted his office at the close of business hours on April 30, 2026 on account of completion of his 15 years tenure pursuant to the relevant povisions of the Reserve Bank of India (Commercial Banks - Governance) Directions,2O25”
-- In the documents: “We hereby inform that w.e.f today, May 1, 2026, Shri. R. Vrjay Anandh [DIN 09656376] has taken charge as the Managing Director & CEO of the Bank.” — [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CUB_01052026133935_CUB_MD_Appointment.pdf) · [2026-04-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CUB_30042026195919_CUBRetirement.pdf) · [2026-03-04 Shareholders meeting](https://nsearchives.nseindia.com/corporate/CUB_04032026185116_POSTALBALLOTNOTICEBSE04032026.pdf) · +1 more
+- **Why N. Kamakodi is leaving, in the filing's words:** “demitted his office at the close of business hours on April 30, 2026 on account of completion of his 15 years tenure”
+- In the documents: “We hereby inform that w.e.f today, May 1, 2026, Shri. R. Vijay Anandh [DIN 09656376] has taken charge as the Managing Director & CEO of the Bank.” — [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CUB_01052026133935_CUB_MD_Appointment.pdf) · [2026-04-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CUB_30042026195919_CUBRetirement.pdf) · [2026-03-04 Shareholders meeting](https://nsearchives.nseindia.com/corporate/CUB_04032026185116_POSTALBALLOTNOTICEBSE04032026.pdf) · +1 more
 
 *All 5 filing(s) read for the seats:* [2026-05-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CUB_01052026133935_CUB_MD_Appointment.pdf) · [2026-04-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CUB_30042026195919_CUBRetirement.pdf) · [2026-03-04 Shareholders meeting](https://nsearchives.nseindia.com/corporate/CUB_04032026185116_POSTALBALLOTNOTICEBSE04032026.pdf) · [2026-02-09 General Updates](https://nsearchives.nseindia.com/corporate/CUB_09022026192708_CUBRBIApprovalMDCEOSD.pdf) · [2025-08-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/CUB_13082025215741_CUBAGMPROCEEDINGS13082025.pdf)
 
@@ -33,11 +33,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CUB.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹292.45 on 2026-02-06 (the close before) → ₹232.40 on 2026-11-13: **-20.5%**; Nifty 500 +1.3% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹292.45 on 2026-02-06 (the close before) → ₹239.00 on 2026-11-26: **-18.3%**; Nifty 500 +2.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**N. Kamakodi** — Managing Director & CEO of the Bank, in the seat since FY2012 per the filing.
+**N. Kamakodi** — Managing Director & CEO, in the seat since FY2012 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it; the statements on file start later than the tenure):
 
@@ -51,16 +51,16 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**R. Vijay Anandh** — Managing Director & CEO of the Bank. from: internal; age 51 years; experience: Retail Banker for the last 28 years; qualifications: B,Sc., Computer Science, MBA.
+**R. Vijay Anandh** — Managing Director & CEO. from: internal; age 51; experience: 28 years; qualifications: B,Sc., Computer Science, MBA.
 
-The filing's own profile: “Shri. R. Vijay Anandh, qualified as B,Sc., Computer Science, MBA, aged 51 years is a Retail Banker for the last 28 years having worked with Banks and NBFCs with strong focus on Retail Credit Undenruriting / Retail Risk Management (Policy formulation / Fraud Control / Litigation and Debt management) and Retail Business along with strong focus on Agriculture and Micro Finance business development. He has managed most of the consumer retail products (both secured and unsecured). He joined as an Executive President of City Union Bank Limited ICUBI during March 2024 and later in June 2024, he was appointed as the Executive Director of the Bank with all necessary approvals.”
+The filing's own profile: “Shri. R. Vijay Anandh, qualified as B,Sc., Computer Science, MBA, aged 51 years is a Retail Banker for the last 28 years having worked with Banks and NBFCs with strong focus on Retail Credit Undenruriting / Retail Risk Management (Policy formulation / Fraud Control / Litigation and Debt management) and Retail Business along with strong focus on Agriculture and Micro Finance business development. He has managed most of the consumer retail products (both secured and unsecured).”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
+| Executive Director | City Union Bank Limited (CUB) | 2024 | 2026 |
 | Executive President | City Union Bank Limited (CUB) | 2024 | 2024 |
-| Executive Director of the Bank | City Union Bank Limited (CUB) | 2024 | 2026 |
-| Group Executive Vice President & Business Head - Retail Assets (excluding cards) & Collections - Retail Business | RBL Bank (RBLBANK) | 2011 | 2024 |
-| Group Executive Vice President & Chief Credit Officer for the Retail businesses viz. MSME, Cards, Rural Lending, Agriculture & Financial Inclusion, AML and Fraud Risk for the Liabilities Portfolio | RBL Bank (RBLBANK) | — | — |
+| Group Executive Vice President & Business Head - Retail Assets (excluding cards) & Collections - Retail Business | RBL Bank (RBLBANK) | — | — |
+| Group Executive Vice President & Chief Credit Officer for the Retail businesses | RBL Bank (RBLBANK) | 2011 | — |
 
 ### 5. On the calls
 

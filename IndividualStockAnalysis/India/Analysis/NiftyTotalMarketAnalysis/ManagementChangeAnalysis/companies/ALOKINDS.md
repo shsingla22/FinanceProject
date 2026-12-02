@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Key Managerial Personnel of the Company** | Harsh Bapna (resignation; last day 2026-01-31) | — not named | seat vacant — no successor named | 2026-01-30 |
+| **Chief Executive Officer and Key Managerial Personnel** | Harsh Bapna (resignation; last day 2026-01-31) | — not named | seat vacant — no successor named | 2026-01-30 |
 
 - **Why Harsh Bapna is leaving, in the filing's words:** “This decision comes as I wish to explore other opportunities.”
 - In the documents: “In compliance with Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, please note that Shri Harsh Bapna has resigned from the position of Chief Executive Officer and Key Managerial Personnel of the Company, with effect from the close of business hours on January 31, 2026, to explore other opportunities.” — [2026-01-30 Resignation](https://nsearchives.nseindia.com/corporate/ALOKIND_30012026155900_Reg30_Intimation_CEO_Resignation.pdf)
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ALOKINDS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹14.87 on 2026-01-29 (the close before) → ₹8.13 on 2026-11-13: **-45.3%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹14.87 on 2026-01-29 (the close before) → ₹7.76 on 2026-11-26: **-47.8%**; Nifty 500 +4.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Harsh Bapna** — Chief Executive Officer and Key Managerial Personnel of the Company, in the seat since FY2024 per the annual reports on file.
+**Harsh Bapna** — Chief Executive Officer and Key Managerial Personnel, in the seat since FY2024 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 

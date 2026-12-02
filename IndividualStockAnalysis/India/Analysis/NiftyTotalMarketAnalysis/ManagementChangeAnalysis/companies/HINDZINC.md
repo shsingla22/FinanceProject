@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **CEO & Whole-time Director** | Arun Misra (end of term; last day 2026-07-31) | Amarendu Prakash (external; from 2026-08-01) | effective | 2026-07-24 |
 
-- **Why Arun Misra is leaving, in the filing's words:** “Mr. Arun Misra (DIN: 01835605) will ceased to be the CEO & Whole-time Director of the Company upon completion of his tenure, with effect from the close of business hours on July 31, 2026.”
+- **Why Arun Misra is leaving, in the filing's words:** “Completion of tenure of Mr. Arun Misra, (DIN: 01835605) as CEO & Whole time Director of the Company.”
 - In the documents: “The Board of Directors has appointed Mr. Amarendu Prakash as the Chief Executive Officer and Whole-time Director of Hindustan Zinc Limited, effective August 01, 2026.” — [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-10-17 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_17102026175015_SEintimationpostalballotresults.pdf) · [2026-09-16 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_16092026130407_SEIntimationfinal16092026.pdf) · [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · [2026-07-24 Press Release](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026144559_SEintimation24072026.pdf) · +7 more
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HINDZINC.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹595.95 on 2026-04-30 (the close before) → ₹554.85 on 2026-11-13: **-6.9%**; Nifty 500 +4.6% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹502.15 on 2026-03-30 (the close before) → ₹526.60 on 2026-11-26: **+4.9%**; Nifty 500 +17.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,7 +57,7 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Amarendu Prakash** — CEO & Whole-time Director. from: external; experience: over three decades of experience in the steel industry; qualifications: A Metallurgical Engineer from BIT Sindri.
+**Amarendu Prakash** — CEO & Whole-time Director. from: external; experience: over three decades; qualifications: A Metallurgical Engineer from BIT Sindri.
 
 The filing's own profile: “Mr. Amarendu Prakash is a distinguished leader with over three decades of experience in the steel industry, spanning operations, project execution, technology, and strategic management. As former Chairman & Managing Director of SAIL, he was spearheading the Company's transformation agenda, driving capacity expansion, operational excellence, digitalization, and sustainability initiatives. Prior to assuming the top role, he held several key leadership positions within SAIL, including Director (In-Charge) of Burnpur and Bokaro Steel Plants. A Metallurgical Engineer from BIT Sindri, he joined SAIL in 1991 and has since been instrumental in shaping the organization's growth and competitiveness.”
 
@@ -65,7 +65,6 @@ The filing's own profile: “Mr. Amarendu Prakash is a distinguished leader with
 |---|---|---|---|
 | Chairman & Managing Director | SAIL | 2023 | 2026 |
 | Director (In-Charge) of Burnpur and Bokaro Steel Plants | SAIL | — | — |
-| joined SAIL in 1991 | SAIL | 1991 | — |
 
 ### 5. On the calls
 

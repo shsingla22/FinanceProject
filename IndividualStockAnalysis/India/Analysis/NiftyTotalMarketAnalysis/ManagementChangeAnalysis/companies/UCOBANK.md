@@ -11,7 +11,7 @@
 | **Managing Director & Chief Executive Officer (MD & CEO)** | Ashwani Kumar (end of term; last day 2026-05-31) | Rajendra Kumar Saboo (interim; internal; from 2026-06-19) | effective | 2026-06-01 |
 
 - **Why Ashwani Kumar is leaving, in the filing's words:** “has ceased to be a MD & CEO upon completion of his tenure”
-- In the documents: “Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform that the Department of Financial Services, Ministry of Finance, Government of India, vide its letter No. 4/1/2025-BO.I dated 19th June, 2026, has conveyed the assignment of additional charge of the post of Managing Director & Chief Executive Officer of UCO Bank to Shri Rajendra Kumar Saboo, Executive Director, UCO Bank.” — [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · [2026-06-01 Cessation](https://nsearchives.nseindia.com/corporate/UCOBANK_01062026110236_NSEBSE01062026.pdf)
+- In the documents: “The additional charge has been assigned consequent upon the vacancy arising in the position of Managing Director & Chief Executive Officer of the Bank with effect from 1stJune, 2026, following completion of the term of Shri Ashwani Kumar on 31st May, 2026.” — [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · [2026-06-01 Cessation](https://nsearchives.nseindia.com/corporate/UCOBANK_01062026110236_NSEBSE01062026.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · [2026-06-01 Cessation](https://nsearchives.nseindia.com/corporate/UCOBANK_01062026110236_NSEBSE01062026.pdf)
 
@@ -33,7 +33,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/UCOBANK.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹25.21 on 2026-05-29 (the close before) → ₹24.84 on 2026-11-13: **-1.5%**; Nifty 500 +4.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹25.21 on 2026-05-29 (the close before) → ₹24.38 on 2026-11-26: **-3.3%**; Nifty 500 +6.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -58,8 +58,8 @@ The filing's own profile: “Shri Rajendra Kumar Saboo assumed the charge as Exe
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Executive Director | UCO Bank (UCOBANK) | 2022 | — |
-| Chief General Manager heading Strategic Management, Economic Advisory, MIS and Data Analytics | Punjab National Bank (PNB) | — | 2022 |
-| Probationary Officer | erstwhile Oriental Bank of Commerce | 1994 | — |
+| Chief General Manager heading Strategic Management, Economic Advisory, MIS and Data Analytics | Punjab National Bank (PNB) | — | — |
+| Probationary Officer | Oriental Bank of Commerce | 1994 | — |
 
 ### 5. On the calls
 

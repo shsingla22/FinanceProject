@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer (incoming)** | Samir Dhir (end of term; last day 2026-05-08) | Rajsekhar Datta Roy (internal; from 2026-05-09) | effective | 2026-04-25 |
+| **Chief Executive Officer (outgoing holder: Managing Director & Chief Executive Officer)** | Samir Dhir (end of term; last day 2026-05-08) | Rajsekhar Datta Roy (internal; from 2026-05-09) | effective | 2026-04-25 |
 
 - **Why Samir Dhir is leaving, in the filing's words:** “Having regard to my personal priorities at this time, I have decided not to offer myself for reappointment upon expiration of my term.” Stays on as: Advisor to the Board of Directors of Sonata Software until December 31, 2026.
 - In the documents: “Approved the appointment of Mr. Rajsekhar Datta Roy as the Chief Executive Officer of the Company with effect from May 9, 2026 for a period of 3 years.” — [2026-08-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SONATSOFTW_06082026204512_bmoutcome06082026.pdf) · [2026-04-26 Updates](https://nsearchives.nseindia.com/corporate/SONATSOFTW_26042026195220_Pressrelease260426.pdf) · [2026-04-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SONATSOFTW_25042026200425_outcomeofbm250426.pdf) · +1 more
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SONATSOFTW.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹256.98 on 2026-04-24 (the close before) → ₹248.81 on 2026-11-13: **-3.2%**; Nifty 500 +5.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹256.98 on 2026-04-24 (the close before) → ₹233.03 on 2026-11-26: **-9.3%**; Nifty 500 +6.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Samir Dhir** — Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer (incoming), date of taking the seat not on file.
+**Samir Dhir** — Chief Executive Officer (outgoing holder: Managing Director & Chief Executive Officer), date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -57,13 +57,13 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Rajsekhar Datta Roy** — Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer (incoming). from: internal; experience: over three decades.
+**Rajsekhar Datta Roy** — Chief Executive Officer (outgoing holder: Managing Director & Chief Executive Officer). from: internal; experience: over three decades.
 
-The filing's own profile: “Mr. Rajsekhar Datta Roy (Raj): He brings over three decades of extensive experience in scaling practices, leading delivery groups for global clients. He has played a pivotal role in expanding Sonata Software's Dynamics and Microsoft practices into some of the largest industry-focused offerings worldwide, spearheading strategy, delivery, and go-to-market initiatives. He has handled key delivery portfolios including product engineering, enterprise systems deployment, and leading large digital transformation programs. Over the past year, Raj has been instrumental in guiding Sonata Software's evolution into an AI-first organization.”
+The filing's own profile: “He brings over three decades of extensive experience in scaling practices, leading delivery groups for global clients. He has played a pivotal role in expanding Sonata Software’s Dynamics and Microsoft practices into some of the largest industry-focused offerings worldwide, spearheading strategy, delivery, and go-to-market initiatives. He has handled key delivery portfolios including product engineering, enterprise systems deployment, and leading large digital transformation programs. Over the past year, Raj has been instrumental in guiding Sonata Software’s evolution into an AI-first organization.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Chief Delivery Officer (CDO) | Sonata Software Limited (SONATSOFTW) | 2026 | 2026 |
+| Chief Delivery Officer | Sonata Software Limited (SONATSOFTW) | 2026 | 2026 |
 
 ### 5. On the calls
 

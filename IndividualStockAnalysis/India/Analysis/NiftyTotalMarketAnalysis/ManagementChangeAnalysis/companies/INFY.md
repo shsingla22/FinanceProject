@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chief Executive Officer and Managing Director** | Salil Parekh (end of term; last day 2027-03-31) | Ashiss Kumar Dash (internal; from 2027-04-01) | announced, not yet effective | 2026-07-23 |
 
-- **Why Salil Parekh is leaving, in the filing's words:** “following the completion of Salil's second term, after over 9 years”
+- **Why Salil Parekh is leaving, in the filing's words:** “is planned to succeed Salil Parekh as Managing Director & Chief Executive Officer on April 1, 2027, following the completion of Salil’s second term, after over 9 years.”
 - In the documents: “Further, the Board approved its intention to appoint Ashiss Kumar Dash as the Chief Executive Officer and Managing Director of the Company with effect from April 1, 2027, upon fulfilment of all statutory requirements.” — [2026-08-24 Change in Management](https://nsearchives.nseindia.com/corporate/INFY_24082026215249_SE_24082026.pdf) · [2026-07-28 Updates](https://nsearchives.nseindia.com/corporate/Infosys_28072026202438_SE_filing_Earnings_call_transcript.pdf) · [2026-07-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Infosys_23072026161911_Outcome23072026V1_1.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-10-13 Updates](https://nsearchives.nseindia.com/corporate/Infosys_13102026122634_PR_13102026.pdf) · [2026-08-24 Change in Management](https://nsearchives.nseindia.com/corporate/INFY_24082026215249_SE_24082026.pdf) · [2026-07-28 Updates](https://nsearchives.nseindia.com/corporate/Infosys_28072026202438_SE_filing_Earnings_call_transcript.pdf) · [2026-07-23 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/Infosys_23072026161911_Outcome23072026V1_1.pdf) · [2026-07-23 Updates](https://nsearchives.nseindia.com/corporate/Infosys_23072026164257_Outcome23072026V1_1.pdf) · [2026-03-20 Updates](https://nsearchives.nseindia.com/corporate/Infosys_20032026152722_PR_20032026.pdf)
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/INFY.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,052.10 on 2026-07-22 (the close before) → ₹1,141.50 on 2026-11-13: **+8.5%**; Nifty 500 +2.5% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹1,052.10 on 2026-07-22 (the close before) → ₹1,183.00 on 2026-11-26: **+12.4%**; Nifty 500 +4.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,14 +57,14 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Ashiss Kumar Dash** — Chief Executive Officer and Managing Director. from: internal; experience: over 3 decades of experience; qualifications: Dash is an alumnus of the Indian Institute of Technology, Kharagpur, India. He has also completed the Global Leadership Program at Stanford University and the Senior Executive Program at London Business School..
+**Ashiss Kumar Dash** — Chief Executive Officer and Managing Director. from: internal; experience: over 3 decades; qualifications: alumnus of the Indian Institute of Technology, Kharagpur, India. He has also completed the Global Leadership Program at Stanford University and the Senior Executive Program at London Business School..
 
-The filing's own profile: “Having spent over three decades with Infosys, Dash has held senior leadership roles spanning customer-facing businesses, delivery, and global operations across multiple geographies. He also leads the sustainability business across the company. He has consistently delivered strong business performance, helped clients navigate complex business and technology transformations, and built high-performing global teams. The Board believes this combination of strategic and commercial acumen together with his technology delivery experience, uniquely positions him to lead Infosys through its next phase of AI-led transformation, while building on the Company's enduring strengths.”
+The filing's own profile: “As the Global Head for a business portfolio that comprises over twelve industry verticals, Ashiss Kumar Dash (“Dash”) is helping navigate the digital future for leading Fortune 500 and Global 2000 enterprises. A seasoned digital transformation leader with over 3 decades of experience, Dash is focused on driving transformation strategies and shaping the future of industries through the adoption of emerging technologies.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
+| Chief Executive Officer Designate | Infosys (INFY) | 2026 | 2027 |
 | EVP & Global Head - Services, Utilities, Resources, Energy & Enterprise Sustainability | Infosys (INFY) | — | — |
-| Chief Executive Officer Designate (‘CEO Designate’) | Infosys (INFY) | 2026 | 2027 |
 | member of the Board of Directors | Infosys Public Services | — | — |
 | member of the Board of Directors | MRE Consulting LLC | — | — |
 | Trustee | Infosys Foundation USA | — | — |

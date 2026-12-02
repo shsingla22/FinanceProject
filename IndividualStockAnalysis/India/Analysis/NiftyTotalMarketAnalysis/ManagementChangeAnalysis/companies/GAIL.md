@@ -11,7 +11,7 @@
 | **Chairman and Managing Director** | Sandeep Kumar Gupta (retirement; last day 2026-02-28) | Deepak Gupta (internal; from 2026-03-01) | effective | 2026-02-12 |
 
 - **Why Sandeep Kumar Gupta is leaving, in the filing's words:** “ceased to be Chairman and Managing Director of the Company w.e.f. 01.03.2026 consequent upon his superannuation on 28.02.2026 from the services of GAIL”
-- In the documents: “Shri Deepak Gupta (DIN 09503339 ) has assumed the charge as Chairman and Managing Director of the Company w.e.f. 01.03.2026.” — [2026-05-27 General Updates](https://nsearchives.nseindia.com/corporate/Himanshugail_27052026180843_AdditionalCharge_Signed.pdf) · [2026-03-01 Retirement](https://nsearchives.nseindia.com/corporate/DEVIKA_01032026110712_CMD_Supperanuation.pdf) · [2026-03-01 Appointment](https://nsearchives.nseindia.com/corporate/DEVIKA_01032026110929_Letter_Head_-_CMD_Appointment.pdf) · +1 more
+- In the documents: “Shri Deepak Gupta (DIN 09503339 ) has assumed the charge as Chairman and Managing Director of the Company w.e .f. 01.03.2026.” — [2026-05-27 General Updates](https://nsearchives.nseindia.com/corporate/Himanshugail_27052026180843_AdditionalCharge_Signed.pdf) · [2026-03-01 Retirement](https://nsearchives.nseindia.com/corporate/DEVIKA_01032026110712_CMD_Supperanuation.pdf) · [2026-03-01 Appointment](https://nsearchives.nseindia.com/corporate/DEVIKA_01032026110929_Letter_Head_-_CMD_Appointment.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-08-13 Change in Management](https://nsearchives.nseindia.com/corporate/Himanshugail_13082026105702_Letter_Nomination_ID130826_signed.pdf) · [2026-07-01 Appointment](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026104830_1.pdf) · [2026-07-01 Appointment](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026104956_1.pdf) · [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026105156_1.pdf) · [2026-07-01 Cessation](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026105245_1.pdf) · [2026-07-01 Press Release](https://nsearchives.nseindia.com/corporate/Himanshugail_01072026142526_Press_Release.pdf) · +5 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GAIL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹163.47 on 2026-02-11 (the close before) → ₹188.00 on 2026-11-13: **+15.0%**; Nifty 500 -0.2% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹163.47 on 2026-02-11 (the close before) → ₹188.00 on 2026-11-26: **+15.0%**; Nifty 500 +1.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -64,15 +64,17 @@ The company's results while they held the seat (the year before they took it, to
 
 **Deepak Gupta** — Chairman and Managing Director. from: internal; experience: more than 35 years; qualifications: Mechanical Engineer from Delhi College of Engineering.
 
-The filing's own profile: “Shri Deepak Gupta, Mechanical Engineer from Delhi College of Engineering, has more than 35 years of deep & diverse experience across Oil & Gas value chain. He brings comprehensive blend of technical, strategic & board level leadership. His expertise spans Project & Construction Management, Contracts & Global Procurement, Technology Selection, Business Development, Operations & Maintenance. Mr. Gupta joined GAIL as Director (Projects) in February 2022 and is leading the execution of multiple High Impact Initiatives encompassing Natural Gas & LPG Pipelines, Gas Processing Units, Critical SCADA infrastructure, Green Energy initiatives to achieve Net-Zero goals, Setting national benchmark for Clean Energy adoption.”
+The filing's own profile: “Shri Deepak Gupta, Mechanical Engineer from Delhi College of Engineering, has more than 35 years of deep & diverse experience across Oil & Gas value chain. He brings comprehensive blend of technical, strategic & board level leadership. His expertise spans Project & Construction Management, Contracts & Global Procurement, Technology Selection, Business Development, Operations & Maintenance.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Director (Projects) | GAIL (India) Limited (GAIL) | 2022 | 2026 |
-| career spanning 32 years at Engineers India Limited previously, he led many large cross-functional teams to execute landmark Projects | Engineers India Limited (ENGINERSIN) | — | — |
-| Chairman | Maharashtra Natural Gas Limited and Green Gas Limited | — | — |
+| not stated (career spanning 32 years; led large cross-functional project teams) | Engineers India Limited (ENGINERSIN) | — | — |
+| Chairman | Maharashtra Natural Gas Limited | — | — |
+| Chairman | Green Gas Limited | — | — |
 | Chairman | Talcher Fertilizers Ltd. | — | — |
-| Director | ONGC Petro-additions Limited (OPaL) & South-East Asia Gas Pipeline Company Limited (SEAGP) | — | — |
+| Director | ONGC Petro-additions Limited (OPaL) | — | — |
+| Director | South-East Asia Gas Pipeline Company Limited (SEAGP) | — | — |
 
 ### 5. On the calls
 

@@ -8,13 +8,13 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
+| **Managing Director** | Ravi Viswanathan (retirement; last day 2026-06-30) | Vikas Chadha (internal; from 2026-07-01) | effective | 2026-05-25 |
 | **Global Chief Executive Officer** | — (new seat) | Vikas Chadha (external; from 2026-01-22) | effective | 2026-01-14 |
-| **Managing Director** | Ravi Viswanathan (resignation; last day 2026-06-30) | Vikas Chadha (internal; from 2026-07-01) | effective | 2026-05-25 |
 
+- **Why Ravi Viswanathan is leaving, in the filing's words:** “following the decision of Mr. Ravi Viswanathan, Managing Director, to retire during the course of the Financial Year 2026–27”
+- In the documents: “Appointment of Mr. Vikas Chadha (DIN: 06624266), currently Global Chief Executive Officer of the Company, based on the recommendation of the Nomination & Remuneration Committee, as Additional Director and Managing Director of the Company effective July 1, 2026, for a period of five years commencing from July 1, 2026, subject to approval of shareholders.” — [2026-05-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026200611_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026201937_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Resignation](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026202843_Outcome_of_BM_Q4_revised_Signed.pdf) · +1 more
 - **Why the holder is leaving, in the filing's words:** “not stated”
-- In the documents: “Pursuant to the Regulation 30 read with Schedule III of SEBI Listing Regulations, this is to inform that based on the recommendations of the Nomination & Remuneration Committee, the Board of Directors of TVS Supply Chain Solutions Limited (“Company”) has appointed Mr. Vikas Chadha as Global Chief Executive Officer of the Company with effect from January 22, 2026.” — [2026-05-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026200611_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026201937_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-01-14 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_14012026185919_SE_Intimation_Appointment_of_CEO.pdf) · +1 more
-- **Why Ravi Viswanathan is leaving, in the filing's words:** “Resignation of Mr. Ravi Viswanathan as Director of the Company and stepping down as Managing Director of the Company, with effect from June 30, 2026.”
-- In the documents: “Further to the disclosure made on May 25, 2026, regarding the appointment of Mr. Vikas Chadha (DIN: 06624266) as the Managing Director of TVS Supply Chain Solutions Limited (“Company”), it is hereby informed that, he has assumed office as the Managing Director with effect from July 01, 2026, for a period of five years, subject to the approval of the shareholders.” — [2026-05-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026200611_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026201937_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Resignation](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026202843_Outcome_of_BM_Q4_revised_Signed.pdf) · +1 more
+- In the documents: “As part of this transition plan, the Board of Directors has appointed Mr. Vikas Chadha as Global Chief Executive Officer, effective from 22nd January 2026.” — [2026-05-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026200611_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026201937_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-01-14 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_14012026185919_SE_Intimation_Appointment_of_CEO.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-07-01 Updates](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_01072026181103_SE___GCEO___General_Disclosure_sd.pdf) · [2026-05-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026200611_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026201937_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Resignation](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026202843_Outcome_of_BM_Q4_revised_Signed.pdf) · [2026-05-25 Press Release](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_25052026203751_Press_Release_-_Q4_FY26.pdf) · [2026-01-14 Appointment](https://nsearchives.nseindia.com/corporate/CSCOMPLIANCE_14012026185919_SE_Intimation_Appointment_of_CEO.pdf) · +3 more
 
@@ -40,7 +40,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TVSSCS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹109.07 on 2026-01-13 (the close before) → ₹122.25 on 2026-11-13: **+12.1%**; Nifty 500 +1.1% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹109.07 on 2026-01-13 (the close before) → ₹126.23 on 2026-11-26: **+15.7%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -60,22 +60,23 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Vikas Chadha** — Global Chief Executive Officer. from: external; experience: 30+ years; qualifications: Mr. Vikas is an MBA from the Indian School of Business, Hyderabad and an Electronics and Communications Engineer.
+**Vikas Chadha** — Managing Director. from: internal; experience: 30+ years; qualifications: MBA from the Indian School of Business, Hyderabad and an Electronics and Communications Engineer from Delhi College of Engineering.
+
+The filing's own profile: “Mr. Vikas Chadha is an accomplished C-Suite executive with 30+ years of progressive leadership experience driving $1B+ P&L operations across diverse industries and geographies. He has a proven track record of delivering transformational growth, operational excellence, and shareholder value through strategic vision, digital innovation, and organizational transformation. Prior to this, Mr. Vikas was CEO of a leading conglomerate based out of Dubai. Mr. Vikas has varied experience and held several leadership positions in Multinational companies and an Indian public listed Company. Mr. Vikas is an MBA from the Indian School of Business, Hyderabad and an Electronics and Communications Engineer.”
+
+| Earlier role | Company | From | To |
+|---|---|---|---|
+| Global Chief Executive Officer | TVS Supply Chain Solutions Limited (TVSSCS) | 2026 | 2026 |
+| CEO | a leading conglomerate based out of Dubai | — | — |
+
+**Vikas Chadha** — Global Chief Executive Officer. from: external; experience: 30+ years; qualifications: MBA from the Indian School of Business, Hyderabad and an Electronics and Communications Engineer from Delhi College of Engineering.
 
 The filing's own profile: “Mr. Vikas Chadha is an accomplished C-Suite executive with 30+ years of progressive leadership experience driving $1B+ P&L operations across diverse industries and geographies. He has a proven track record of delivering transformational growth, operational excellence, and shareholder value through strategic vision, digital innovation, and organizational transformation. Prior to this, Mr. Vikas was CEO of a leading conglomerate based out of Dubai. Mr. Vikas has varied experience and held several leadership positions in Multinational companies and an Indian public listed Company. Mr. Vikas is an MBA from the Indian School of Business, Hyderabad and an Electronics and Communications Engineer.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | CEO | a leading conglomerate based out of Dubai | — | — |
-
-**Vikas Chadha** — Managing Director. from: internal; experience: over three decades; qualifications: He is an Electronics and Communications Engineer from Delhi College of Engineering and holds an MBA from the Indian School of Business, Hyderabad..
-
-The filing's own profile: “Mr. Chadha brings over three decades of leadership experience across multinational organisations, with a strong track record in strategy execution and managing large, geographically diverse operations. He is an Electronics and Communications Engineer from Delhi College of Engineering and holds an MBA from the Indian School of Business, Hyderabad.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Global Chief Executive Officer | TVS Supply Chain Solutions Limited (TVSSCS) | 2026 | 2026 |
-| CEO | a leading conglomerate based out of Dubai | — | — |
+| several leadership positions | Multinational companies and an Indian public listed Company | — | — |
 
 ### 5. On the calls
 

@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Managing Director & CEO** | P R Seshadri (end of term; last day 2026-09-30) | Mahesh Muralidhar Pai (external; from 2026-10-01) | effective | 2026-01-29 |
 
-- **Why P R Seshadri is leaving, in the filing's words:** “not to offer himself for reappointment, as he has decided to pursue activities of his personal interest, post completion of his current term”
-- In the documents: “Mr. Mahesh Muralidhar Pai (DIN: 09164982) will be taking charge as MD & CEO of the Bank for a period of three years with effect from October 1, 2026, as approved by RBI and shareholders of the Bank at the 98th AGM held on August 20, 2026.” — [2026-07-16 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SOUTHBANK_16072026185309_SD_STT_OUTCOMEOF_BOARD_16JULY2026.pdf) · [2026-07-08 Disclosure of material issue](https://nsearchives.nseindia.com/corporate/SOUTHBANK_08072026084914_SD_STT_MDAPPOPINTMENT_08JULT2026__.pdf) · [2026-07-08 General Updates](https://nsearchives.nseindia.com/corporate/SOUTHBANK_08072026090100_SD_STT_MDAPPOPINTMENT_08JULT2026__.pdf) · +1 more
+- **Why P R Seshadri is leaving, in the filing's words:** “considered the request of Mr. P R Seshadri, Managing Director & CEO, not to offer himself for reappointment , as he has decided to pursue activities of his personal interest , post completion of his current term”
+- In the documents: “Mr. P R Seshadri (DIN: 07820690) demitted the office of the Managing Director & CEO of the Bank on September 30, 2026 (after closure of business hours) on completion of his tenure of appointment .” — [2026-07-16 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SOUTHBANK_16072026185309_SD_STT_OUTCOMEOF_BOARD_16JULY2026.pdf) · [2026-07-08 Disclosure of material issue](https://nsearchives.nseindia.com/corporate/SOUTHBANK_08072026084914_SD_STT_MDAPPOPINTMENT_08JULT2026__.pdf) · [2026-07-08 General Updates](https://nsearchives.nseindia.com/corporate/SOUTHBANK_08072026090100_SD_STT_MDAPPOPINTMENT_08JULT2026__.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-09-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SOUTHBANK_30092026200306_SD_STT_MDAPPOINTMENT_30SEPT2026.pdf) · [2026-09-30 Cessation](https://nsearchives.nseindia.com/corporate/SOUTHBANK_30092026201302_SD_STT_MDAPPOINTMENT_30SEPT2026.pdf) · [2026-09-30 Appointment](https://nsearchives.nseindia.com/corporate/SOUTHBANK_30092026201448_SD_STT_MDAPPOINTMENT_30SEPT2026.pdf) · [2026-09-30 Change in Management](https://nsearchives.nseindia.com/corporate/SOUTHBANK_30092026202320_SD_STT_MDAPPOINTMENT_30SEPT2026.pdf) · [2026-09-16 General Updates](https://nsearchives.nseindia.com/corporate/SOUTHBANK_16092026084021_SD_ST_OSD.pdf) · [2026-07-16 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SOUTHBANK_16072026185309_SD_STT_OUTCOMEOF_BOARD_16JULY2026.pdf) · +7 more
 
@@ -33,7 +33,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SOUTHBANK.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹44.43 on 2026-01-28 (the close before) → ₹61.86 on 2026-11-13: **+39.2%**; Nifty 500 +2.8% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹44.43 on 2026-01-28 (the close before) → ₹57.59 on 2026-11-26: **+29.6%**; Nifty 500 +4.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -51,13 +51,15 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Mahesh Muralidhar Pai** — Managing Director & CEO. from: external; age 50 years; experience: close to 3 decades of experience.
+**Mahesh Muralidhar Pai** — Managing Director & CEO. from: external; age 50; experience: close to 3 decades.
 
-The filing's own profile: “Mr. Mahesh Muralidhar Pai (DIN: 09164982), aged 50 years is an accomplished banker with close to 3 decades of experience across governance, strategy, treasury, foreign exchange, retail, agriculture and MSME credit. Before joining the Bank, he was serving as Chief General Manager at Canara Bank spearheading digital banking and innovation. He has handled multiple strategic initiatives of the Bank including setting up of gold loan vertical. He has also headed one of the largest zones of Canara Bank. Mr. Mahesh Muralidhar Pai's professional experience includes a stint in overseas operations of Canara Bank at New York, USA.”
+The filing's own profile: “Mr. Mahesh Muralidhar Pai (DIN: 09164982), aged 50 years is an accomplished banker with close to 3 decades of experience across governance, strategy, treasury, foreign exchange, retail, agriculture and MSME credit. Before joining the Bank, he was serving as Chief General Manager at Canara Bank spearheading digital banking and innovation. He has handled multiple strategic initiatives of the Bank including setting up of gold loan vertical. He has also headed one of the largest zones of Canara Bank.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Chief General Manager spearheading digital banking and innovation | Canara Bank (CANBK) | — | 2026 |
+| Chief General Manager, spearheading digital banking and innovation | Canara Bank (CANBK) | — | — |
+| Head of one of the largest zones | Canara Bank (CANBK) | — | — |
+| Stint in overseas operations at New York, USA | Canara Bank (CANBK) | — | — |
 | Director | Canara Bank Tanzania Ltd | — | — |
 | Director | Karnataka State Financial corporation | — | — |
 | Director | Canara Bank Securities Ltd | — | — |

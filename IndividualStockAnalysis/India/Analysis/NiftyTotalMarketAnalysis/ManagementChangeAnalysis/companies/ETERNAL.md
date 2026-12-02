@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Director, Managing Director & Chief Executive Officer** | Deepinder Goyal (resignation; last day 2026-02-01) | Albinder Singh Dhindsa (internal; from 2026-02-01) | effective | 2026-01-21 |
+| **Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer)** | Deepinder Goyal (resignation; last day 2026-02-01) | Albinder Singh Dhindsa (internal; from 2026-02-01) | effective | 2026-01-21 |
 
-- **Why Deepinder Goyal is leaving, in the filing's words:** “I am writing to formally tender my resignation as Director, MD & CEO of the Company, along with various committees I am a part of, effective from the close of business hours on February 1, 2026.” Stays on as: Vice Chairman & Director on the Board (recommended, effective upon shareholders' approval).
+- **Why Deepinder Goyal is leaving, in the filing's words:** “Of late, I have found myself drawn to a set of new ideas that involve significantly higher -risk exploration and experimentation. These are the kinds of ideas that are better pursued outside a public company like Eternal.” Stays on as: Vice Chairman & Director on the Board (recommended by the Board, effective upon shareholders' approval, for a period of 5 years).
 - In the documents: “Approved the appointment of Albinder Singh Dhindsa (currently, CEO-Blinkit) as Chief Executive Officer and Key Managerial Personnel of the Company w.e.f. February 01, 2026.” — [2026-02-06 Cessation](https://nsearchives.nseindia.com/corporate/ZOMATO_06022026205813_Intimationsigned.pdf) · [2026-01-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026154849_Outcomesigned.pdf) · [2026-01-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026155723_Outcomeisgnedrevised.pdf) · +1 more
 
 *All 5 filing(s) read for the seats:* [2026-07-22 Updates](https://nsearchives.nseindia.com/corporate/ZOMATO_22072026161031_Eternalfairdsiclosurecodesigned.pdf) · [2026-02-06 Cessation](https://nsearchives.nseindia.com/corporate/ZOMATO_06022026205813_Intimationsigned.pdf) · [2026-01-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026154849_Outcomesigned.pdf) · [2026-01-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026155723_Outcomeisgnedrevised.pdf) · [2026-01-21 Change in Management](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026160056_Outcomeisgnedrevised.pdf)
@@ -37,11 +37,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ETERNAL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹269.60 on 2026-01-20 (the close before) → ₹363.65 on 2026-11-13: **+34.9%**; Nifty 500 +3.4% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹269.60 on 2026-01-20 (the close before) → ₹367.70 on 2026-11-26: **+36.4%**; Nifty 500 +5.0% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Deepinder Goyal** — Director, Managing Director & Chief Executive Officer, in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Deepinder Goyal** — Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer), in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -57,13 +57,13 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Albinder Singh Dhindsa** — Director, Managing Director & Chief Executive Officer. from: internal.
+**Albinder Singh Dhindsa** — Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer). from: internal.
 
-The filing's own profile: “Blinkit's journey from acquisition to breakeven happened under his leadership. He built the team, the culture, the supply chain, the operating rhythm. He has the DNA of a battle-hardened founder and his ability to execute far exceeds mine. He is more than capable of leading Eternal as Group CEO.”
+The filing's own profile: “Blinkit's journey from acquisition to breakeven happened under his leadership. He built the team, the culture, the supply chain, the operating rhythm. He has the DNA of a battle -hardened founder and his ability to execute far exceeds mine. He is more than capable of leading Eternal as Group CEO.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| CEO - Blinkit | Blinkit (Blink Commerce Private Limited) | — | 2026 |
+| CEO -Blinkit | Blinkit | — | 2026 |
 
 ### 5. On the calls
 

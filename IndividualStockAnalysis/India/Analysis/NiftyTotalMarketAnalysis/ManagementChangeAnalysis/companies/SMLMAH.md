@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Executive Director & Chief Executive Officer** | Venkataraman Srinivas (moved to another role in the company or group; last day 2026-06-30) | Vinod Kumar Sahay (interim; internal; from 2026-07-01) | effective | 2026-06-10 |
 
-- **Why Venkataraman Srinivas is leaving, in the filing's words:** “I shall be stepping down from the position of Executive Director and Chief Executive Officer (CEO) of SML Mahindra Limited ("the Company") with effect from the close of 30th June 2026 on account of my transition to a new role within Mahindra Group.”
-- In the documents: “That Mr. Vinod Kumar Sahay (DIN: 07884268), Executive Chairman, shall take on additional responsibilities effective from 1st July 2026 till the new CEO is appointed.” — [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026201214_outcome_OF_BM.pdf) · [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202312_outcome_OF_BM.pdf) · [2026-06-10 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202600_outcome_OF_BM.pdf) · +1 more
+- **Why Venkataraman Srinivas is leaving, in the filing's words:** “I shall be stepping down from the position of Executive Director and Chief Executive Officer (CEO) of SML Mahindra Limited ("the Company") with effect from the close of 30th June 2026 on account of my transition to a new role within Mahindra Group.” Stays on as: a new role within the Mahindra Group (not specified).
+- In the documents: “Cessation of Dr. Venkataraman Srinivas (DIN: 11163042) as Executive Director & Chief Executive Officer of the Company with effect from the close of 30th June, 2026 on account of his transition to a new role within the Mahindra Group.” — [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026201214_outcome_OF_BM.pdf) · [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202312_outcome_OF_BM.pdf) · [2026-06-10 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202600_outcome_OF_BM.pdf) · +1 more
 
 *All 38 filing(s) read for the seats:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026164801_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Cessation](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165125_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165359_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165542_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165720_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Updates](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026171320_Reg_30_intimation_for_Matriality_authorization_SIGNED_PM.pdf) · +32 more
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SMLMAH.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹3,789.40 on 2026-06-09 (the close before) → ₹5,187.00 on 2026-11-13: **+36.9%**; Nifty 500 +6.1% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹3,789.40 on 2026-06-09 (the close before) → ₹4,603.90 on 2026-11-26: **+21.5%**; Nifty 500 +7.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,17 +57,17 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Vinod Kumar Sahay** — Executive Director & Chief Executive Officer (interim). from: internal; qualifications: He holds a Bachelor's degree in Physics from Delhi University and a Master's in International Business & Marketing from Symbiosis, Pune. He is a Fulbright CII Fellowship Scholar from Institute of International Education – New York / Carnegie Mellon University, Pittsburgh, USA..
+**Vinod Kumar Sahay** — Executive Director & Chief Executive Officer (interim). from: internal; qualifications: Bachelor's degree in Physics from Delhi University and a Master's in International Business & Marketing from Symbiosis, Pune; Fulbright CII Fellowship Scholar from Institute of International Education – New York / Carnegie Mellon University, Pittsburgh, USA.
 
-The filing's own profile: “Mr. Vinod Kumar Sahay is a Member of Group Executive Board (GEB) of Mahindra Group. He holds a Bachelor's degree in Physics from Delhi University and a Master's in International Business & Marketing from Symbiosis, Pune. He is a Fulbright CII Fellowship Scholar from Institute of International Education – New York / Carnegie Mellon University, Pittsburgh, USA. Mr. Sahay is Chairman of the Defence & Homeland security committee of FICCI and has also been recognized as India's most Inspirational Business Leader by White Page International. He joined Mahindra Group in 2015 and has previously served as President & Chief Purchase Officer at Mahindra & Mahindra Ltd, CEO of Mahindra Trucks & Buses and Construction equipment, and CEO of Mahindra Two Wheelers businesses.”
+The filing's own profile: “Mr. Vinod Kumar Sahay is a Member of Group Executive Board (GEB) of Mahindra Group. He joined Mahindra Group in 2015 and has previously served as President & Chief Purchase Officer at Mahindra & Mahindra Ltd, CEO of Mahindra Trucks & Buses and Construction equipment, and CEO of Mahindra Two Wheelers businesses. Prior to joining Mahindra Group, he spent 17 years at Tata Motors, holding various leadership roles in the Commercial Vehicles Business Unit of Tata Motors.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
+| Executive Chairman (continuing) | SML Mahindra Limited (formerly SML Isuzu Limited) | 2025 | — |
 | President & Chief Purchase Officer | Mahindra & Mahindra Ltd (M&M) | — | — |
 | CEO | Mahindra Trucks & Buses and Construction equipment | — | — |
 | CEO | Mahindra Two Wheelers | — | — |
 | various leadership roles in the Commercial Vehicles Business Unit | Tata Motors (TMCV) | — | — |
-| Chairman of the Company designated as "Executive Chairman" | SML Isuzu Limited / SML Mahindra Limited | 2025 | — |
 
 ### 5. On the calls
 

@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman-cum-Managing Director(CMD)** | Sanoj Kumar Jha (interim holder replaced; last day 2025-12-15) | B. Sairam (group company; from 2025-12-15) | effective | 2025-12-15 |
+| **Chairman-cum-Managing Director(CMD) on the Board of Coal India Limited (CIL)** | Sanoj Kumar Jha (interim holder replaced; last day 2025-12-15) | B. Sairam (group company; from 2025-12-15) | effective | 2025-12-15 |
 
 - **Why Sanoj Kumar Jha is leaving, in the filing's words:** “Further Shri Sanoj Kumar Jha who was holding additional charge of Chairman-cum-Managing Director(CMD) has ceased to be CMD, CIL w.e.f. 15.12.2025 [A/N].” Stays on as: Additional Secretary, Ministry of Coal.
-- In the documents: “Ministry of Coal vide letter No 21/3/2025 dated 15.12.2025 has inter alia, appointed Shri B. Sairam (DIN-09784229) as Chairman-cum-Managing Director(CMD) on the Board of Coal India Limited (CIL) w.e.f the date of his assumption of charge of the post or till the date of his superannuation i.e 31.03.2028 or until further orders, whichever is earliest.” — [2025-12-26 Appointment](https://nsearchives.nseindia.com/corporate/COALINDIA_26122025141308_NSECEO.pdf) · [2025-12-16 Press Release](https://nsearchives.nseindia.com/corporate/COALINDIA_16122025104237_letter1612signed.pdf) · [2025-12-16 General Updates](https://nsearchives.nseindia.com/corporate/COALINDIA_16122025163538_cmdnclsigned.pdf) · +1 more
+- In the documents: “Shri B. Sairam has assumed the charge of CMD, CIL on 15.12.2025[A/N].” — [2025-12-26 Appointment](https://nsearchives.nseindia.com/corporate/COALINDIA_26122025141308_NSECEO.pdf) · [2025-12-16 Press Release](https://nsearchives.nseindia.com/corporate/COALINDIA_16122025104237_letter1612signed.pdf) · [2025-12-16 General Updates](https://nsearchives.nseindia.com/corporate/COALINDIA_16122025163538_cmdnclsigned.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-08-31 Shareholders meeting](https://nsearchives.nseindia.com/corporate/COALINDIA_31082026142049_Proceeding_AGM_final.pdf) · [2025-12-26 Appointment](https://nsearchives.nseindia.com/corporate/COALINDIA_26122025141308_NSECEO.pdf) · [2025-12-16 Press Release](https://nsearchives.nseindia.com/corporate/COALINDIA_16122025104237_letter1612signed.pdf) · [2025-12-16 General Updates](https://nsearchives.nseindia.com/corporate/COALINDIA_16122025163538_cmdnclsigned.pdf) · [2025-12-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/COALINDIA_15122025213137_lettersigned.pdf) · [2025-11-01 Change in Director(s)](https://nsearchives.nseindia.in/corporate/COALINDIA_01112025121907_lettersigned.pdf)
 
@@ -37,25 +37,25 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/COALINDIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹383.35 on 2025-12-12 (the close before) → ₹403.50 on 2026-11-13: **+5.3%**; Nifty 500 +0.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹383.35 on 2025-12-12 (the close before) → ₹388.90 on 2026-11-26: **+1.4%**; Nifty 500 +1.5% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-**Sanoj Kumar Jha** — Chairman-cum-Managing Director(CMD), in the seat since FY2026 per the filing.
+**Sanoj Kumar Jha** — Chairman-cum-Managing Director(CMD) on the Board of Coal India Limited (CIL), in the seat since FY2026 per the filing.
 
 *No tenure record: the tenure is shorter than one full fiscal year on file.*
 
 ### 4. Track record — the incoming management
 
-**B. Sairam** — Chairman-cum-Managing Director(CMD). from: group company; experience: more than 3 decades; qualifications: A graduate mining engineer from NIT Raipur... He pursued MBA in Energy Management from NTPC School of Business Delhi.
+**B. Sairam** — Chairman-cum-Managing Director(CMD) on the Board of Coal India Limited (CIL). from: group company; experience: more than 3 decades; qualifications: A graduate mining engineer from NIT Raipur; MBA in Energy Management from NTPC School of Business Delhi.
 
 The filing's own profile: “Shri B. Sairam has been appointed as Chairman-cum-Managing Director of CIL w.e.f 15.12.2025. Prior to this, he was CMD, Northern Coalfields Limited a wholly owned subsidiary of CIL. Shri Sairam brings a vast reservoir of knowledge and experience spanning over more than 3 decades of dedicated service in the coal sector. A graduate mining engineer from NIT Raipur, Shri Sairam has traversed various domains within the coal industry, including mine operations, project planning, logistics, and regulatory affairs. He pursued MBA in Energy Management from NTPC School of Business Delhi.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| CMD, Northern Coalfields Limited a wholly owned subsidiary of CIL | Northern Coalfields Limited | — | 2025 |
+| CMD | Northern Coalfields Limited | — | 2025 |
 | Director (Technical) | Central Coalfields Limited | — | — |
-| Executive Director | CIL | — | — |
+| Executive Director | Coal India Limited (COALINDIA) | — | — |
 
 ### 5. On the calls
 

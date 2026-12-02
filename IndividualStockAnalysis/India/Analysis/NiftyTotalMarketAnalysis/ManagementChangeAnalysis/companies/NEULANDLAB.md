@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **CEO & Managing Director** | Sucheth Rao Davuluri (moved to another role in the company or group; last day 2026-03-31) | Saharsh Rao Davuluri (internal; from 2026-04-01) | effective | 2025-09-23 |
 
-- **Why Sucheth Rao Davuluri is leaving, in the filing's words:** “Mr. Sucheth Rao Davuluri, currently Vice Chairman & CEO, will be re-designated as Executive Vice Chairman.” Stays on as: Executive Vice Chairman.
-- In the documents: “Saharsh Davuluri will assume the role of Chief Executive Officer and Managing Director, effective immediately, as the company moves into its next stage of CDMO growth.” — [2026-04-01 Press Release](https://nsearchives.nseindia.com/corporate/NEULANDLAB_01042026133750_Signed_SEIntimationPressRelease01042026.pdf) · [2025-09-23 General Updates](https://nsearchives.nseindia.in/corporate/NEULANDLAB_23092025180822_SignedSEIntimation_BMOutcome.pdf)
+- **Why Sucheth Rao Davuluri is leaving, in the filing's words:** “These changes are intended to align with the organisation’s growth plans and to ensure a balanced focus on both short -term and long -term objectives.” Stays on as: Executive Vice Chairman.
+- In the documents: “Saharsh Davuluri will assume the role of Chief Executive Officer and Managing Director, effective immediately , as the company moves into its next stage of CDMO growth.” — [2026-04-01 Press Release](https://nsearchives.nseindia.com/corporate/NEULANDLAB_01042026133750_Signed_SEIntimationPressRelease01042026.pdf) · [2025-09-23 General Updates](https://nsearchives.nseindia.in/corporate/NEULANDLAB_23092025180822_SignedSEIntimation_BMOutcome.pdf)
 
 *All 2 filing(s) read for the seats:* [2026-04-01 Press Release](https://nsearchives.nseindia.com/corporate/NEULANDLAB_01042026133750_Signed_SEIntimationPressRelease01042026.pdf) · [2025-09-23 General Updates](https://nsearchives.nseindia.in/corporate/NEULANDLAB_23092025180822_SignedSEIntimation_BMOutcome.pdf)
 
@@ -37,7 +37,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NEULANDLAB.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹15,306.00 on 2025-09-22 (the close before) → ₹21,078.00 on 2026-11-13: **+37.7%**; Nifty 500 +1.5% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹15,306.00 on 2025-09-22 (the close before) → ₹21,119.00 on 2026-11-26: **+38.0%**; Nifty 500 +3.0% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -57,9 +57,9 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Saharsh Rao Davuluri** — CEO & Managing Director. from: internal; experience: more than 18 years.
+**Saharsh Rao Davuluri** — CEO & Managing Director. from: internal; experience: more than 18 years with the company.
 
-The filing's own profile: “Saharsh has been with the company for more than 18 years and will position the CDMO as a premier global API process development and commercial manufacturing specialist. Saharsh has led Neuland's transformation into a new chemical entity (NCE)-focused drug substance CDMO. In his current role, Mr. Saharsh Rao has helped build the CMS business elevating Neuland to a reputed CDMO. Mr. Saharsh Rao will assume responsibility for day-to-day operations, leveraging his experience in building the CMS business and understanding of client and market needs.”
+The filing's own profile: “Saharsh has been with the company for more than 18 years and will position the CDMO as a premier global API process development and commercial manufacturing specialist. Saharsh has led Neuland’s transformation into a new chemical entity (NCE) -focused drug substance CDMO. In recent years, the company has secured a growing number of commercial manufacturing contracts with global innovator companies, reflecting rising demand for its strengths in process chemistry, scale -up, and reliable commercial supply.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
