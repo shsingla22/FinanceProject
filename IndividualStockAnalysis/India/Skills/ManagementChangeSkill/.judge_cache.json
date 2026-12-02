@@ -1,6 +1,6 @@
 {
  "EPL::seat": {
-  "stamp": "6acbc2ea709812a20081c44ce13b74eb",
+  "stamp": "b4f81735defd0644bb140c4caf85048b",
   "answer": {
    "changes": [
     {
@@ -12,9 +12,9 @@
       "name": "Anand Kripalu",
       "last_day": "2025-12-31",
       "reason": "retirement",
-      "reason_in_their_words": "Retirement of Mr. Anand Kripalu from the post of Managing Director & Global CEO of the Company with effect from closure of business hours on December 31, 2025",
+      "reason_in_their_words": "As I take a step back from active roles, I take great delight in welcoming Hemant Bakshi, who I have known since my Unilever days, to lead the next chapter of this journey.",
       "in_seat_since": "2021-08",
-      "stays_on_as": "Executive Director of the Company, from January 1, 2026 up to March 31, 2026, in an advisory capacity; thereafter Additional Director with effect from April 1, 2026, proposed to be appointed as a Non-Executive, Non-Independent Director"
+      "stays_on_as": "Executive Director (advisory capacity) from January 1, 2026 up to March 31, 2026; then Additional Director, proposed Non-Executive, Non-Independent Director, with effect from April 1, 2026"
      },
      "incoming": {
       "name": "Hemant Bakshi",
@@ -26,14 +26,14 @@
       "experience_years": "over 30 years",
       "previous_roles": [
        {
-        "company": "Unilever",
-        "role": "senior leadership roles across India and Indonesia",
-        "from": "not stated",
-        "to": "not stated"
+        "company": "EPL Limited",
+        "role": "Chief Executive Officer - Designate",
+        "from": "2025",
+        "to": "2025"
        },
        {
-        "company": "Unilever Indonesia",
-        "role": "CEO",
+        "company": "GroNext Technologies",
+        "role": "Founded and led",
         "from": "not stated",
         "to": "not stated"
        },
@@ -44,20 +44,26 @@
         "to": "not stated"
        },
        {
-        "company": "GroNext Technologies",
-        "role": "founded and led",
+        "company": "Unilever Indonesia",
+        "role": "CEO",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "Unilever",
+        "role": "senior leadership roles across India and Indonesia",
         "from": "not stated",
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Hemant Bakshi has over 30 years of experience in the fast-moving consumer goods (FMCG) industry. He spent three decades at Unilever in senior leadership roles across India and Indonesia, including as CEO of Unilever Indonesia, a $3 billion public listed business and later as Non-executive Chairman of Unilever Indonesia. He drove consistent profitable growth, transformed go-to-market strategies, and led diversity and inclusion initiatives. He also founded and led GroNext Technologies, a Unilever-funded venture building a B2B marketplace for traditional trade stores, scaling it to 12 markets across Latin America, Asia, and Turkey with over $1 billion in GMV. Mr. Bakshi received his Bachelor of Technology in Chemical Engineering from IIT, Mumbai and holds an MBA from IIM, Ahmedabad."
+      "profile": "Mr. Hemant Bakshi has over 30 years of experience in the fast-moving consumer goods (FMCG) industry. He spent three decades at Unilever in senior leadership roles across India and Indonesia, including as CEO of Unilever Indonesia, a $3 billion public listed business and later as Non-executive Chairman of Unilever Indonesia. He drove consistent profitable growth, transformed go-to-market strategies, and led diversity and inclusion initiatives. He also founded and led GroNext Technologies, a Unilever-funded venture building a B2B marketplace for traditional trade stores, scaling it to 12 markets across Latin America, Asia, and Turkey with over $1 billion in GMV."
      },
      "status": "effective",
      "announced_on": "2025-10-08",
      "quote": "EPL Limited (NSE: EPL; BSE: 500135) today announced that its Board of Directors have appointed Hemant Bakshi as the Managing Director and Global Chief Executive Officer of the Company, effective January 01, 2026."
     }
    ],
-   "read": ""
+   "read": "The filings cover the handover of the Managing Director & Global CEO seat from Anand Kripalu (retired at close of business on December 31, 2025) to Hemant Bakshi (from January 1, 2026), announced on October 8, 2025, and the February-March 2026 postal ballot seeking shareholder approval for it; they show no change in the CFO seat, with Deepak Goyal named as Chief Financial Officer throughout."
   }
  },
  "COROMANDEL::seat": {
@@ -870,25 +876,25 @@
   }
  },
  "EPL::own": {
-  "stamp": "33b3b765f0d057b635276ac1ad87d568",
+  "stamp": "c1d684d2e2492aba4c936bf0541e4036",
   "answer": {
-   "verdict": "change_of_control",
-   "what_happened": "Promoter Epsilon Bidco Pte. Ltd. (Blackstone vehicle, ultimate beneficial owner Sun Yiming) sold its entire 26.37% holding in EPL on 1 September 2026 through on-market/block trades, falling to 0%. Buyers were institutional investors (Bandhan MF, PSP Investment Board, ADIA and others); no new promoter emerged. Board approved its reclassification from promoter to public.",
-   "outgoing_owner": {
-    "name": "Epsilon Bidco Pte. Ltd. (ultimate beneficial owner Sun Yiming; referred to on the earnings call as promoter Blackstone)",
-    "kind": "private-equity sponsor",
-    "stake_before": "26.37% (26.38% per shareholding register as on 2026-06-30)",
-    "stake_after": "0%",
-    "why": "not stated"
-   },
-   "incoming_owner": {
-    "name": "Open-market buyers — Bandhan Mutual Fund, Public Sector Pension Investment Board, Abu Dhabi Investment Authority, Aditya Birla Sun Life Insurance, IRage Broking Services LLP",
-    "kind": "public — no single owner",
-    "stake_after": "not stated (Bandhan Mutual Fund held 9.39% after 2026-11-13; others below 5%)",
-    "price_per_share": "not stated",
-    "deal_value": "not stated",
-    "who_they_are": "not stated"
-   },
+   "verdict": "promoter_exit",
+   "stage": "completed",
+   "what_happened": "Epsilon Bidco Pte. Ltd., the sole promoter, sold its entire 26.37% stake through on-market trades on 1 September 2026. No new promoter arrived. Its reclassification to public was approved by the board and is awaiting stock exchange no-objection. A separate Indorama share-swap amalgamation is pending.",
+   "leaving": [
+    {
+     "name": "Epsilon Bidco Pte. Ltd.",
+     "ultimate_owner": "Blackstone; SBO Sun Yiming",
+     "kind": "private-equity sponsor",
+     "stake_before": "26.37%",
+     "stake_after": "0%",
+     "why": "not stated"
+    }
+   ],
+   "staying": [],
+   "arriving": [],
+   "control_before": "Epsilon Bidco Pte. Ltd. (Blackstone), 26.4% promoter",
+   "control_after": "no promoter, widely held; Bandhan Mutual Fund largest disclosed public holder at 9.39%",
    "mode": "block or bulk deal",
    "open_offer": {
     "made": false,
@@ -896,15 +902,10 @@
     "size": "not stated",
     "status": "not stated"
    },
-   "control_changes": true,
-   "board_or_management_change_with_it": "The outgoing promoter confirmed it does not exercise control, has no special rights or shareholder agreements, is \"not represented on the board of directors (including not having a nominee director) of the Company\" and does not act as key managerial personnel. No other director/CEO change is stated in these filings (the Oct 2025 call referred to Anand Kripalu's retirement decision, unconnected by management to these developments).",
+   "board_or_management_change_with_it": "Epsilon Bidco confirmed it is not represented on the board, has no nominee director and no key managerial role. No director or CEO change is stated with the sale.",
    "dates": [
     {
      "event": "block deal",
-     "date": "2026-09-01"
-    },
-    {
-     "event": "completion",
      "date": "2026-09-01"
     },
     {
@@ -972,12 +973,12 @@
   }
  },
  "RBLBANK::seat": {
-  "stamp": "6639ce2df88be79c38ed1652389722e2",
+  "stamp": "9efd7c111982c058fea58dbb53ab96c9",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer",
+     "designation_as_written": "Chief Financial Officer / Interim Chief Financial Officer and Key Managerial Personnel",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -994,19 +995,13 @@
       "interim": true,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "He is a qualified Chartered Accountant, FRM, and CFA Level 2.",
+      "qualifications": "qualified Chartered Accountant, FRM, and CFA Level 2",
       "experience_years": "over 22 years",
       "previous_roles": [
        {
-        "company": "RBL Bank Limited",
+        "company": "RBL Bank",
         "role": "Deputy Chief Financial Officer",
         "from": "2023",
-        "to": "not stated"
-       },
-       {
-        "company": "RBL Bank Limited",
-        "role": "joined RBL Bank in 2014",
-        "from": "2014",
         "to": "not stated"
        },
        {
@@ -1032,11 +1027,11 @@
      },
      "status": "effective",
      "announced_on": "2025-12-15",
-     "quote": "Pursuant to Regulation 30, Schedule III, Part A, Para A (7) and other applicable provisions of the SEBI Listing Regulations, as amended, we hereby inform you that Mr. Buvanesh Tharashankar, Chief Financial Officer, being Key Managerial Personnel and part of the Senior Management of RBL Bank Limited (\"the Bank\") has tendered his resignation in order to pursue opportunities outside the Bank."
+     "quote": "Pursuant to Regulation 30, Schedule III, Part A, Para A (7) and other applicable provisions of the SEBI Listing Regulations, as amended, we hereby inform you that Mr. Buvanesh Tharashankar, Chief Financial Officer, being Key Managerial Personnel and part of the Senior Management of RBL Bank Limited (“the Bank”) has tendered his resignation in order to pursue opportunities outside the Bank."
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer (\"CFO\") and Key Managerial Personnel (\"KMP\")",
+     "designation_as_written": "Chief Financial Officer (“CFO”) and Key Managerial Personnel (“KMP”)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -1045,7 +1040,7 @@
       "reason": "interim holder replaced",
       "reason_in_their_words": "Consequent to the appointment of Mr. Bhavin Lakhpatwala as CFO & KMP of the Bank, Mr. Deepak Ruiya shall cease to be the KMP of the Bank and shall continue as the Deputy CFO of the Bank.",
       "in_seat_since": "2025-12",
-      "stays_on_as": "Deputy CFO of the Bank"
+      "stays_on_as": "Deputy CFO"
      },
      "incoming": {
       "name": "Bhavin Lakhpatwala",
@@ -1053,7 +1048,7 @@
       "interim": false,
       "from_where": "external",
       "age": "not stated",
-      "qualifications": "He is a Chartered Accountant",
+      "qualifications": "Chartered Accountant",
       "experience_years": "over twenty-five years",
       "previous_roles": [
        {
@@ -1061,30 +1056,24 @@
         "role": "part of the CFO leadership team",
         "from": "not stated",
         "to": "not stated"
-       },
-       {
-        "company": "HDFC",
-        "role": "part of the senior management team in the CFO's office",
-        "from": "not stated",
-        "to": "not stated"
        }
       ],
-      "profile": "Mr. Bhavin Lakhpatwala is a seasoned finance leader with over twenty-five years of experience across financial control, business finance, investor relations, and strategic initiatives. In his recent role at HDFC Bank, he was part of the CFO leadership team, driving strategy and playing a key role in significant initiatives, including the HDFC Bank–HDFC Limited merger. He is a Chartered Accountant with a strong track record in building and strengthening finance functions. He has spent over twenty years at HDFC and has been part of the senior management team in the CFO's office."
+      "profile": "Mr. Bhavin Lakhpatwala is a seasoned finance leader with over twenty-five years of experience across financial control, business finance, investor relations, and strategic initiatives. In his recent role at HDFC Bank, he was part of the CFO leadership team, driving strategy and playing a key role in significant initiatives, including the HDFC Bank–HDFC Limited merger. He is a Chartered Accountant with a strong track record in building and strengthening finance functions. He has spent over twenty years at HDFC and has been part of the senior management team in the CFO’s office."
      },
      "status": "effective",
      "announced_on": "2026-06-12",
-     "quote": "Pursuant to the applicable provisions of the SEBI Listing Regulations, we wish to inform you that basis the recommendations of the Audit Committee and Nomination and Remuneration Committee of the Board, the Board of Directors of the Bank at its meeting held today i.e. on June 12, 2026, approved the appointment of Mr. Bhavin Lakhpatwala as the Chief Financial Officer (\"CFO\") and Key Managerial Personnel (\"KMP\") of the Bank with effect from June 12, 2026."
+     "quote": "Pursuant to the applicable provisions of the SEBI Listing Regulations, we wish to inform you that basis the recommendations of the Audit Committee and Nomination and Remuneration Committee of the Board, the Board of Directors of the Bank at its meeting held today i.e. on June 12, 2026, approved the appointment of Mr. Bhavin Lakhpatwala as the Chief Financial Officer (“CFO”) and Key Managerial Personnel (“KMP”) of the Bank with effect from June 12, 2026."
     },
     {
-     "seat": "CEO",
-     "designation_as_written": "Whole-time Director (designated as Executive Director)",
+     "seat": "MD & CEO",
+     "designation_as_written": "Whole-time Director (designated as Executive Director) and Key Managerial Personnel",
      "is_change": false,
      "not_a_change_because": "not the chief executive",
      "outgoing": {
       "name": "Rajeev Ahuja",
       "last_day": "2026-02-20",
-      "reason": "end of term",
-      "reason_in_their_words": "has retired from the services of the Bank upon completion of his term and has accordingly ceased to be the Whole-time Director (designated as Executive Director) and Key Managerial Personnel of the Bank",
+      "reason": "retirement",
+      "reason_in_their_words": "has retired from the services of the Bank upon completion of his term",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -1094,12 +1083,12 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "Mr. Jaideep Iyer holds a Masters in Business Administration from IIM Ahmedabad and Bachelor's degree in Engineering.",
+      "qualifications": "Masters in Business Administration from IIM Ahmedabad and Bachelor’s degree in Engineering",
       "experience_years": "over 25 years",
       "previous_roles": [
        {
-        "company": "RBL Bank Limited",
-        "role": "Head Strategy; in charge of Finance, Strategy and Investor Relations",
+        "company": "RBL Bank",
+        "role": "Head Strategy; in charge of Finance, Strategy and Investor Relations; also leads the Credit Cards team",
         "from": "2018",
         "to": "2026"
        },
@@ -1110,45 +1099,45 @@
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Jaideep Iyer is a seasoned banker with a career spanning over 25 years in the financial sector. He has worked across verticals such as Finance, Strategy, Investor Relations, Corporate Banking & Financial Markets. He has been associated with the Bank since February 2018 and in his current role at the Bank, he is in charge of Finance, Strategy and Investor Relations. He also leads the Credit Cards team. Prior to joining RBL Bank, he was the Group President and Deputy CFO at Yes Bank for 9 years and was responsible for Finance & Accounting, Taxation, Business & Management Information Systems, Investor Relations and Financial Strategy."
+      "profile": "Mr. Jaideep Iyer is a seasoned banker with a career spanning over 25 years in the financial sector. He has worked across verticals such as Finance, Strategy, Investor Relations, Corporate Banking & Financial Markets. He has been associated with the Bank since February 2018 and in his current role at the Bank, he is in charge of Finance, Strategy and Investor Relations. He also leads the Credit Cards team."
      },
      "status": "effective",
      "announced_on": "2025-12-30",
      "quote": "Mr. Jaideep Iyer (DIN: 06384037), has assumed charge as a Whole-time Director (designated as Executive Director) and a Key Managerial Personnel of the Bank effective February 21, 2026."
     }
    ],
-   "read": ""
+   "read": "The CFO seat changed twice in the period (resignation of Buvanesh Tharashankar, interim charge to Deepak Ruiya, then appointment of Bhavin Lakhpatwala), while R. Subramaniakumar is shown as Managing Director & CEO throughout; the other filings cover an Executive Director succession, an independent director appointment, an EGM and FY26 results."
   }
  },
  "RBLBANK::own": {
-  "stamp": "6aeabf799625bdc3b56f2eec8671fa3e",
+  "stamp": "4f955daaadde75ad6cc9a0eb81d24e08",
   "answer": {
    "verdict": "change_of_control",
-   "what_happened": "Emirates NBD Bank (P.J.S.C.) subscribed to 92,91,34,820 new shares at INR 280 (about USD 3bn) allotted 18 June 2026, taking 60% of RBL Bank, which previously had no promoter. Its mandatory 26% open offer closed with nil shares tendered. ENBD is now promoter and in control.",
-   "outgoing_owner": {
-    "name": "Public shareholders of RBL Bank (no prior promoter; the Bank was 'widely held and professionally managed')",
-    "kind": "other",
-    "stake_before": "100% public / promoter-and-group 0.0%",
-    "stake_after": "40% public",
-    "why": "The infusion will significantly strengthen RBL Bank's balance sheet, enhance its Tier-1 capital ratio, and provide long-term growth capital"
-   },
-   "incoming_owner": {
-    "name": "Emirates NBD Bank (P.J.S.C.)",
-    "kind": "strategic buyer",
-    "stake_after": "60.00%",
-    "price_per_share": "INR 280 per subscription share (open offer INR 280 plus INR 2.38 applicable interest = INR 282.38)",
-    "deal_value": "primary infusion of approximately USD 3bn (~ INR 26,850 cr); preferential issue up to Rs. 268,53,27,78,080; open offer consideration up to INR 117,353,299,774.34 (nil paid)",
-    "who_they_are": "\"Emirates NBD is a leading banking group in the MENAT (Middle East, North Africa and Türkiye) region with a presence in 13 countries, serving over 9 million active customers. ENBD is a public joint stock company incorporated in the United Arab Emirates... listed on the Dubai Financial Market with a market capitalization of ~US$ 43 billion... ENBD is 56% owned by the Dubai Government via Investment Corporation of Dubai and Dubai Holding Group.\" Total assets ~US$ 296 billion; 826 branches, 4,555 ATMs/SDMs; already operates 3 India branches (Mumbai, Chennai, Gurugram) to be amalgamated into RBL Bank."
-   },
+   "stage": "completed",
+   "what_happened": "RBL Bank had no promoter. Emirates NBD Bank subscribed to 929,134,820 new shares at ₹280 in a preferential issue allotted on 18 June 2026, taking 60% and becoming promoter with control. Its mandatory 26% open offer drew no tenders.",
+   "leaving": [],
+   "staying": [],
+   "arriving": [
+    {
+     "name": "Emirates NBD Bank (P.J.S.C.)",
+     "ultimate_owner": "Government of Dubai",
+     "kind": "strategic buyer",
+     "stake_after": "60.00% at allotment; 59.88% at 2026-09-30",
+     "price_per_share": "₹280",
+     "deal_value": "about ₹26,016 crore (929,134,820 shares at ₹280; approved maximum ₹26,853 crore)",
+     "who_they_are": "Leading MENAT banking group, a Dubai-listed public joint stock company, 56% owned by the Dubai Government via Investment Corporation of Dubai and Dubai Holding Group; operates three branches in India."
+    }
+   ],
+   "control_before": "no promoter, widely held and professionally managed",
+   "control_after": "Emirates NBD (sole promoter, 60%; voting rights capped at 26%)",
    "mode": "preferential issue",
    "open_offer": {
     "made": true,
-    "price": "INR 282.38 per share (Offer Price INR 280 plus Applicable Interest INR 2.38)",
-    "size": "26.00% of Expanded Voting Share Capital (up to 415,586,443 shares)",
-    "status": "completed — nil shares tendered or accepted"
+    "price": "₹282.38 (₹280 plus ₹2.38 interest)",
+    "size": "26% of expanded voting share capital",
+    "status": "completed"
    },
-   "control_changes": true,
-   "board_or_management_change_with_it": "RBL Bank's board approved for AGM approval the appointments of Mr. Shayne Keith Nelson, Mr. Patrick John Sullivan, Mr. Neeraj Makin, Mr. Manoj Chawla and Mr. Marwan Mahmood Mohammad Hadi as Non-Executive Non-Independent Directors (Nominees of Emirates NBD Bank (P.J.S.C)), and Mr. Suryanarayan Subramanian as Non-Executive Independent Director. RBI advised revised board composition requirements requiring amendment of the articles of association. Mr. R. Subramaniakumar remained Managing Director (CEO) and Mr. Chandan Sinha Chairman through June 2026; results now describe the Bank as \"Subsidiary of Emirates NBD Bank P.J.S.C.\"",
+   "board_or_management_change_with_it": "Five Emirates NBD nominees (Shayne Nelson, Patrick Sullivan, Neeraj Makin, Manoj Chawla, Marwan Hadi) put to the AGM as non-executive non-independent directors; change of MD & CEO not stated.",
    "dates": [
     {
      "event": "agreement",
@@ -1157,10 +1146,6 @@
     {
      "event": "public announcement",
      "date": "2025-10-18"
-    },
-    {
-     "event": "approval",
-     "date": "2025-11-12"
     },
     {
      "event": "approval",
@@ -1184,12 +1169,12 @@
   }
  },
  "AADHARHFC::seat": {
-  "stamp": "4de493d3218de5eebebaf0ed057c905c",
+  "stamp": "6c2326476ce6f7179f49abf11630e664",
   "answer": {
    "changes": [
     {
-     "seat": "CEO",
-     "designation_as_written": "Additional Director of the Company / Non-Executive Nominee Director of the Promoter Company",
+     "seat": "MD",
+     "designation_as_written": "Additional Director of the Company (proposed Non-Executive Nominee Director of the Promoter Company); the words \"Managing Director\" describe his post at Blackstone Advisors India Private Limited, not a seat at Aadhar Housing Finance",
      "is_change": false,
      "not_a_change_because": "not the chief executive",
      "outgoing": {
@@ -1226,10 +1211,10 @@
      },
      "status": "effective",
      "announced_on": "2026-08-12",
-     "quote": "Pursuant to Regulation 30 and 51(2) read with Schedule III and any other applicable provisions of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI LODR Regulations\"), we hereby inform you that upon recommendation of the Nomination and Remuneration Committee, the Board of Directors at its Meeting held today i.e. Wednesday, August 12, 2026, has inter alia considered and approved the appointment of Mr. Nikhil Goyal (DIN: 09170911) as an Additional Director of the Company."
+     "quote": "The Board has also approved the Notice of Postal ballot for seeking approval of the Shareholders for the appointment of Mr. Nikhil Goyal as Non-Executive Nominee Director of the Promoter Company ."
     }
    ],
-   "read": "The single filing is a board-meeting outcome dated August 12, 2026 announcing Nikhil Goyal's appointment as an Additional Director (to be approved by postal ballot as Non-Executive Nominee Director of the promoter company) — a non-executive board seat, with no change to Aadhar Housing Finance's chief executive or CFO seats disclosed."
+   "read": "The only filing is the 12 August 2026 board-meeting outcome appointing Mr. Nikhil Goyal as an Additional Director (Non-Executive Nominee Director of the promoter), which is not a change in the company's chief executive or CFO seat."
   }
  },
  "AARTIIND::seat": {
@@ -5242,30 +5227,30 @@
   }
  },
  "ASTERDM::seat": {
-  "stamp": "567e5ecc371acb29cc453690a36d61e1",
+  "stamp": "4d8377fd5132f3773d8dff4e24138c94",
   "answer": {
    "changes": [
     {
      "seat": "MD & CEO",
-     "designation_as_written": "Managing Director & Group Chief Executive Officer",
+     "designation_as_written": "Managing Director & Group Chief Executive Officer (Key Managerial Personnel)",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
-      "name": "Mandayapurath Azad Moopen",
+      "name": "Azad Moopen",
       "last_day": "2026-04-14",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Appointment of Dr. Azad Moopen (DIN: 00159403) as Executive Director (redesignated from Managing Director).",
+      "reason_in_their_words": "Appointment of Dr. Azad Moopen (DIN: 00159403 ) as Executive Director (redesignated from Managing Director). He will continue to act as a Chairman of the Company.",
       "in_seat_since": "not stated",
-      "stays_on_as": "Executive Director, effective from April 15, 2026 up to May 28, 2028; \"He will continue to act as a Chairman of the Company\"; re-designated as Non-Key Managerial Personnel with effect from 1 July 2026"
+      "stays_on_as": "Executive Chairman (Executive Director and Chairman) for a term effective from April 15, 2026 up to May 28, 2028; re-designated as Non-Key Managerial Personnel with effect from 1 July 2026"
      },
      "incoming": {
       "name": "Varun Shadilal Khanna",
       "effective": "2026-07-01",
       "interim": false,
-      "from_where": "group company",
+      "from_where": "external",
       "age": "not stated",
       "qualifications": "not stated",
-      "experience_years": "28 years of diverse industry experience across Telecom, Retail, Healthcare, and MedTech",
+      "experience_years": "28 years",
       "previous_roles": [
        {
         "company": "Quality Care India Ltd (QCIL)",
@@ -5310,24 +5295,24 @@
         "to": "not stated"
        }
       ],
-      "profile": "With 28 years of diverse industry experience across Telecom, Retail, Healthcare, and MedTech, Varun brings a formidable leadership presence and a steadfast commitment to Value Creation and Value Capture in the evolving healthcare landscape. As the Group Managing Director of Quality Care India Ltd (QCIL), he is at the forefront of driving Growth & Synergy, and the group is geared to invest in outstanding businesses where capital, strategic insights, global relationships, and operational support can drive transformation. […] Previously, Varun held positions as Chairman at Sahyadri Hospitals in India, Managing Director at Becton Dickinson & Co India, and Executive Vice President & Chief Commercial Officer at Fortis Hospitals."
+      "profile": "With 28 years of diverse industry experience across Telecom, Retail, Healthcare, and MedTech, Varun brings a formidable leadership presence and a steadfast commitment to Value Creation and Value Capture in the evolving healthcare landscape. As the Group Managing Director of Quality Care India Ltd (QCIL), he is at the forefront of driving Growth & Synergy, and the group is geared to invest in outstanding businesses where capital, strategic insights, global relationships, and operational support can drive transformation."
      },
      "status": "effective",
-     "announced_on": "2026-03-10",
+     "announced_on": "2026-07-01",
      "quote": "Appointment of Mr. Varun Khanna (DIN:03584124) as an Additional Director, Designated as Managing Director & Group Chief Executive Officer (Key Managerial Personnel) of the Company for a term of five (5) years."
     },
     {
      "seat": "CFO",
      "designation_as_written": "Group Chief Financial Officer",
      "is_change": false,
-     "not_a_change_because": "same person, new title — Mr. Sunil Kumar M R's designation changed to Group Chief Financial Officer under the merged structure, he took the additional role of Head – Investor Relations and then discontinued that additional interim role, continuing throughout as the finance seat holder",
+     "not_a_change_because": "other: the revised senior-management list of 1 July 2026 shows only a \"Change in Designation\" to Group Chief Financial Officer for Mr. Sunil Kumar M R; his earlier designation is not stated, no other person is named as leaving or entering the finance seat, and the 24 November 2026 filing says he continues as Group CFO, having only given up the additional interim Head - Investor Relations role",
      "outgoing": {
-      "name": "Sunil Kumar M R",
+      "name": "",
       "last_day": "not stated",
       "reason": "not stated",
-      "reason_in_their_words": "Cessation as interim Head – Investor Relations",
+      "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": "Group Chief Financial Officer and Key Managerial Personnel of the Company"
+      "stays_on_as": ""
      },
      "incoming": {
       "name": "Sunil Kumar M R",
@@ -5342,20 +5327,20 @@
      },
      "status": "effective",
      "announced_on": "2026-07-01",
-     "quote": "Mr. Sunil Kumar M R continues as Group Chief Financial Officer and Key Managerial Personnel of the Company."
+     "quote": "Mr . Sunil Kumar M R continues as Group Chief Financial Officer and Key Managerial Personnel of the Company."
     },
     {
      "seat": "MD",
      "designation_as_written": "Deputy Managing Director",
      "is_change": false,
-     "not_a_change_because": "deputy or joint seat — Ms. Alisha Moopen held the Deputy Managing Director post, not the chief executive seat, and was re-designated to Executive Director",
+     "not_a_change_because": "deputy or joint seat",
      "outgoing": {
       "name": "Alisha Moopen",
       "last_day": "not stated",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Approved the change in designation of Ms. Alisha Moopen (DIN: 02432525) from Deputy Managing Director to Executive Director, with effect from 1 July 2026.",
+      "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": "Executive Director (re-designated as Non-Key Managerial Personnel with effect from 1 July 2026)"
+      "stays_on_as": "Executive Director; re-designated as Non-Key Managerial Personnel with effect from 1 July 2026"
      },
      "incoming": {
       "name": "",
@@ -5370,18 +5355,74 @@
      },
      "status": "effective",
      "announced_on": "2026-07-01",
-     "quote": "Approved the change in designation of Ms. Alisha Moopen (DIN: 02432525) from Deputy Managing Director to Executive Director, with effect from 1 July 2026."
+     "quote": "Approved the change in designation of Ms. Alisha Moopen (DIN: 002432525) from Deputy Managing Director to Executive Director, with effect from 1 July 2026."
     },
     {
      "seat": "CEO",
-     "designation_as_written": "CEO – Aster Digital Health",
+     "designation_as_written": "Chief Executive Officer (India I), Chief Executive Officer (India II), Chief Executive Officer (India III), Chief Executive Officer (Bangladesh)",
      "is_change": false,
-     "not_a_change_because": "division or subsidiary seat — head of the Aster Digital Health business, not the company's chief executive; also dated before the period",
+     "not_a_change_because": "division or subsidiary seat",
+     "outgoing": {
+      "name": "",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "Ramesh Kumar S (India I, change in designation); Pawan Kumar (India II); Vishal Maheshwari (India III); Ratnadeep Chaskar (Bangladesh)",
+      "effective": "2026-07-01",
+      "interim": false,
+      "from_where": "not stated",
+      "age": "not stated",
+      "qualifications": "not stated",
+      "experience_years": "not stated",
+      "previous_roles": [],
+      "profile": "not stated"
+     },
+     "status": "effective",
+     "announced_on": "2026-07-01",
+     "quote": "Consequent to the change in the organizational structure of the Company and pursuant to the Scheme, the Board of Directors approved the revised list of SMPs of the Company with effect from 1 July 2026, in terms of Regulation 16(1)(d) of the SEBI Listing Regulations, as follows :"
+    },
+    {
+     "seat": "CEO",
+     "designation_as_written": "Chief Executive Officer, Aster Medcity Kochi & Senior Consultant - Forensic Medicine",
+     "is_change": false,
+     "not_a_change_because": "division or subsidiary seat",
+     "outgoing": {
+      "name": "Nalanda Jayadev",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "",
+      "effective": "not stated",
+      "interim": false,
+      "from_where": "not stated",
+      "age": "not stated",
+      "qualifications": "not stated",
+      "experience_years": "not stated",
+      "previous_roles": [],
+      "profile": "not stated"
+     },
+     "status": "effective",
+     "announced_on": "2026-07-01",
+     "quote": "Consequent to the change in the organizational structure of the Company and pursuant to the Scheme, the Board of Directors approved the revised list of SMPs of the Company with effect from 1 July 2026, in terms of Regulation 16(1)(d) of the SEBI Listing Regulations, as follows :"
+    },
+    {
+     "seat": "CEO",
+     "designation_as_written": "CEO – Aster Digital Health and Senior Management Personnel",
+     "is_change": false,
+     "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
       "name": "Harsha Rajaram",
       "last_day": "2025-09-30",
       "reason": "resignation",
-      "reason_in_their_words": "has resigned from the services of the Company citing personal commitments, w.e.f close of business hours on September 30, 2025",
+      "reason_in_their_words": "I am writing to formally resign from my position as CEO, Aster Digital Healt h - India, effective 30th September 2025, due to personal commitments.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -5399,37 +5440,9 @@
      "status": "effective",
      "announced_on": "2025-09-30",
      "quote": "Dr. Harsha Rajaram, CEO – Aster Digital Health and Senior Management Personnel of the Company, has resigned from the services of the Company citing personal commitments, w.e.f close of business hours on September 30, 2025."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Chief Executive Officer (India I) / Chief Executive Officer (India II) / Chief Executive Officer (India III) / Chief Executive Officer (Bangladesh) / Chief Executive Officer, Aster Medcity Kochi",
-     "is_change": false,
-     "not_a_change_because": "division or subsidiary seat — these are regional and unit chief executives (Ramesh Kumar S, Dr. Pawan Kumar, Vishal Maheshwari, Dr. Ratnadeep Chaskar, Dr. Nalanda Jayadev) in the Senior Management Personnel list, not the company's chief executive",
-     "outgoing": {
-      "name": "Nalanda Jayadev",
-      "last_day": "2026-07-01",
-      "reason": "not stated",
-      "reason_in_their_words": "Cessation",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Pawan Kumar",
-      "effective": "2026-07-01",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2026-07-01",
-     "quote": "Consequent to the change in the organizational structure of the Company and pursuant to the Scheme, the Board of Directors approved the revised list of SMPs of the Company with effect from 1 July 2026, in terms of Regulation 16(1)(d) of the SEBI Listing Regulations."
     }
    ],
-   "read": "These filings cover Aster DM Quality Care Limited's (formerly Aster DM Healthcare Limited) post-amalgamation board and management overhaul — Dr. Azad Moopen's re-designation from Managing Director to Executive Director from 15 April 2026, the appointment of Varun Khanna as Managing Director & Group CEO from 1 July 2026 (put to shareholders by postal ballot), related director/senior-management changes, and investor-relations role changes around Group CFO Sunil Kumar M R."
+   "read": "The filings cover Dr. Azad Moopen's redesignation from Managing Director to Executive Director (Executive Chairman) effective 15 April 2026 and, following the Scheme of Amalgamation, the appointment of Mr. Varun Khanna as Managing Director & Group CEO from 1 July 2026, with Mr. Sunil Kumar M R continuing in the finance seat as Group Chief Financial Officer; the outgoing MD's last day of 2026-04-14 is inferred from that effective date, not stated."
   }
  },
  "AXISBANK::seat": {
@@ -49017,34 +49030,43 @@
   }
  },
  "AADHARHFC::own": {
-  "stamp": "8a8480a99d823ab23a68855b4a620c8b",
+  "stamp": "a8408506fcd5c95701d0c57604a74e4a",
   "answer": {
-   "verdict": "change_of_control",
-   "what_happened": "Blackstone's BCP Topco VII sold its entire 75.19% promoter stake in Aadhar Housing Finance: 28,20,52,121 shares to BCP Asia II Holdco VII (a different Blackstone fund) at ₹425 and 4,41,39,236 shares to AXDI LDII SPV 1. Completed 25–26 February 2026 after a mandatory open offer; the acquirer became promoter and the old promoter group was reclassified as public.",
-   "outgoing_owner": {
-    "name": "BCP Topco VII Pte. Ltd. (with promoter group BCP Asia (SG) Holdings Co. Pte Ltd. and Singapore VII Holding Co. Pte. Ltd.) — part of Blackstone Capital Partners VII and Blackstone Capital Partners Asia funds",
-    "kind": "private-equity sponsor",
-    "stake_before": "75.19%",
-    "stake_after": "Nil",
-    "why": "\"after having taken into consideration various commercial factors, is of the opinion that the Underlying Transaction with the Acquirer ... would be in the best interest of its stakeholders. In addition, the initial term of BCP VII and BCP Asia is stated to expire in 2027 and 2028\""
-   },
-   "incoming_owner": {
-    "name": "BCP Asia II Holdco VII Pte. Ltd., with Blackstone Capital Partners (CYM) IX AIV - F L.P. and Blackstone Capital Partners Asia II L.P. as persons acting in concert",
-    "kind": "private-equity fund",
-    "stake_after": "65.07% of total paid-up equity capital (64.31% of Expanded Voting Share Capital)",
-    "price_per_share": "₹425.00 per equity share under the SPA; open offer price ₹469.97 plus applicable interest of ₹2.71",
-    "deal_value": "Maximum of ₹119,872,151,425 for the SPA shares; open offer actuals ₹34,82,26,193",
-    "who_they_are": "\"The Acquirer is a private company limited by shares, incorporated under the laws of Republic of Singapore ... on 16 August 2023\"; \"The Acquirer is a part of Blackstone Capital Partners IX fund (\"BCP IX\") and Blackstone Capital Partners Asia II fund (\"BCP Asia II\")\"; \"The Acquirer is in the business of investment holding and related activities.\" Issued and paid-up capital US$2; BCP Asia II Holdco I Pte. Ltd. holds 100%; PAC 1 and PAC 2 are indirect shareholders and collectively control it. \"The Acquirer is not a part of the Seller's promoter group. The Seller and the Acquirer belong to separate funds.\" Each fund is managed/advised by separate affiliates of Blackstone Inc. Not listed on any stock exchange; no prior shareholding in the Target Company."
-   },
+   "verdict": "same_owner_different_vehicle",
+   "stage": "completed",
+   "what_happened": "Blackstone moved its controlling stake from one of its fund vehicles, BCP Topco VII, to another, BCP Asia II Holdco VII, at ₹425 per share after a mandatory open offer. Topco also sold 10.18% to AXDI LDII SPV 1, a public shareholder. Blackstone still controls the company.",
+   "leaving": [
+    {
+     "name": "BCP Topco VII Pte. Ltd.",
+     "ultimate_owner": "Blackstone",
+     "kind": "private-equity sponsor",
+     "stake_before": "75.19%",
+     "stake_after": "0%",
+     "why": "The Seller judged the sale to be in its stakeholders' best interest; the initial terms of its funds, BCP VII and BCP Asia, expire in 2027 and 2028."
+    }
+   ],
+   "staying": [],
+   "arriving": [
+    {
+     "name": "BCP Asia II Holdco VII Pte. Ltd.",
+     "ultimate_owner": "Blackstone",
+     "kind": "private-equity fund",
+     "stake_after": "65.07%",
+     "price_per_share": "₹425",
+     "deal_value": "₹11,987 crore",
+     "who_they_are": "Singapore investment holding company incorporated in August 2023, part of the Blackstone Capital Partners IX and Blackstone Capital Partners Asia II funds; controlled by Blackstone Capital Partners (CYM) IX AIV - F L.P. and Blackstone Capital Partners Asia II L.P."
+    }
+   ],
+   "control_before": "Blackstone, through BCP Topco VII (BCP VII / BCP Asia funds)",
+   "control_after": "Blackstone, through BCP Asia II Holdco VII (BCP IX / BCP Asia II funds)",
    "mode": "share purchase agreement",
    "open_offer": {
     "made": true,
-    "price": "₹472.68 per equity share (offer price ₹469.97 plus applicable interest ₹2.71)",
-    "size": "Offered for up to 11,35,25,761 shares = 25.82% of Expanded Voting Share Capital; only 7,36,706 shares (0.17%) tendered and accepted",
+    "price": "₹472.68 (₹469.97 plus ₹2.71 interest)",
+    "size": "25.82%",
     "status": "completed"
    },
-   "control_changes": true,
-   "board_or_management_change_with_it": "The DPS states the Acquirer may utilise the same advisory/administrative service entities as the Seller and \"may appoint individuals associated with such entities as nominee directors on the board of directors of the Target Company,\" possibly including individuals who are presently the Seller's nominee directors. RBI approval covered \"change in over 30.00% of the directors (excluding independent directors)\". The outgoing promoters confirmed they are not represented on the board and do not act as key managerial personnel. The Acquirer \"intends to support the management of the Target Company in their efforts towards the sustained growth\" and \"proposes to continue with the existing activities.\" No specific director or CEO appointments are stated.",
+   "board_or_management_change_with_it": "The Acquirer may appoint nominee directors from the same advisory entities the Seller uses, possibly including the Seller's present nominees. The Seller confirms it is no longer represented on the board.",
    "dates": [
     {
      "event": "agreement",
@@ -49053,10 +49075,6 @@
     {
      "event": "public announcement",
      "date": "2025-07-25"
-    },
-    {
-     "event": "agreement",
-     "date": "2025-07-29"
     },
     {
      "event": "approval",
@@ -49071,24 +49089,16 @@
      "date": "2026-02-02"
     },
     {
-     "event": "other",
-     "date": "2026-02-13"
-    },
-    {
-     "event": "other",
-     "date": "2026-02-18"
-    },
-    {
      "event": "completion",
      "date": "2026-02-25"
     },
     {
-     "event": "completion",
+     "event": "other",
      "date": "2026-02-26"
     }
    ],
    "announced_on": "2025-07-25",
-   "quote": "Further, pursuant to consummation of the Blackstone Acquisition, the Acquirer has acquired control of the Company and has been classified as a 'Promoter' of the Company with effect from February 26 2026."
+   "quote": "The Seller is a part of BCP VII, and BCP Asia, and the Acquirer is a part of BCP IX and BCP Asia II."
   }
  },
  "ACUTAAS::own": {
@@ -50186,25 +50196,34 @@
   }
  },
  "ASTERDM::own": {
-  "stamp": "ad41d951bca7b13ecad78b163937abb4",
+  "stamp": "c7ea6feb279411a44134627097066fbf",
   "answer": {
-   "verdict": "change_of_control",
-   "what_happened": "The scheme of amalgamation of Quality Care India Limited into Aster DM Healthcare became effective 1 July 2026. Shares issued under the scheme made BCP Asia II Topco IV Pte. Ltd. a promoter holding 29.71% — larger than founder Azad Moopen's 24.01%. Promoter-group holding rose from 40.39% to 53.72%; the company was renamed Aster DM Quality Care India Limited.",
-   "outgoing_owner": {
-    "name": "Azad Moopen Mandayapurath and the existing Aster promoter group",
-    "kind": "founder family",
-    "stake_before": "40.39% (promoter and group, 2026-06-30)",
-    "stake_after": "24.01% held by Azad Moopen Mandayapurath (continues as promoter within a 53.72% promoter group)",
-    "why": "not stated"
-   },
-   "incoming_owner": {
-    "name": "BCP Asia II Topco IV Pte. Limited",
-    "kind": "private-equity fund",
-    "stake_after": "29.71%",
-    "price_per_share": "not stated",
-    "deal_value": "not stated",
-    "who_they_are": "not stated — the documents say only that \"BCP Asia II Topco IV Pte. Limited has been categorized as a promoter shareholder of the Company with effect from 1 July 2026\" consequent to the Scheme of Amalgamation between Quality Care India Limited (Transferor Company) and Aster DM Healthcare Limited (Transferee Company)."
-   },
+   "verdict": "new_co_promoter",
+   "stage": "completed",
+   "what_happened": "Quality Care India Limited merged into Aster DM Healthcare under a scheme of amalgamation effective 1 July 2026. BCP Asia II Topco IV received shares and became a promoter alongside the Moopen family, whose stake was diluted to 24.01%. The promoter group rose to 53.72%.",
+   "leaving": [],
+   "staying": [
+    {
+     "name": "Azad Moopen Mandayapurath",
+     "ultimate_owner": "Moopen family",
+     "kind": "founder family",
+     "stake_before": "40.39%",
+     "stake_after": "24.01%"
+    }
+   ],
+   "arriving": [
+    {
+     "name": "BCP Asia II Topco IV Pte. Ltd.",
+     "ultimate_owner": "Blackstone",
+     "kind": "private-equity fund",
+     "stake_after": "29.71%",
+     "price_per_share": "not stated",
+     "deal_value": "not stated",
+     "who_they_are": "Categorized as a promoter shareholder of the company with effect from 1 July 2026, consequent to the scheme of amalgamation with Quality Care India Limited; it acquired 28.11% of the capital."
+    }
+   ],
+   "control_before": "the Moopen family",
+   "control_after": "the Moopen family and Blackstone as co-promoters",
    "mode": "scheme of arrangement",
    "open_offer": {
     "made": false,
@@ -50212,7 +50231,6 @@
     "size": "not stated",
     "status": "not stated"
    },
-   "control_changes": true,
    "board_or_management_change_with_it": "not stated",
    "dates": [
     {
@@ -50230,10 +50248,6 @@
     {
      "event": "completion",
      "date": "2026-07-01"
-    },
-    {
-     "event": "other",
-     "date": "2026-07-15"
     }
    ],
    "announced_on": "2026-07-01",
@@ -53545,34 +53559,41 @@
   }
  },
  "INDIASHLTR::own": {
-  "stamp": "33ae14c6a62d0f2a2fa368728e74c541",
+  "stamp": "756c1eb1f5ada1247707c324b8f9e0a1",
   "answer": {
-   "verdict": "change_of_control",
-   "what_happened": "Founder-promoter Anil Mehta and the entire Mehta/Crossland promoter group were reclassified from 'Promoter & Promoter Group' to 'Public' under Reg 31A, approved by exchanges on 21 May 2026 and by shareholders on 24 June 2026. WestBridge Crossover Fund/Aravali Investment Holdings remain the sole promoter. No shares were sold.",
-   "outgoing_owner": {
-    "name": "Mr. Anil Mehta (Promoter) with promoter-group members Adit Mehta, Aditi Mehta, Anjali Mehta, Sanjeeva Bhargava, Shalabh Mehta, Vipula Surana, the Crossland companies, GreenCore PTE Ltd, Goldcast Inc., Biz2Credit Inc., Shoreline Labs Inc. (all nil holdings except Anil Mehta)",
-    "kind": "founder family",
-    "stake_before": "1.45% (as on 30 September 2025); 1.44% as on 31 March 2026",
-    "stake_after": "1.44% — same 1,570,734 shares, now held in the Public category",
-    "why": "\"I am not, directly or indirectly, associated with the business of the Company and do not have any influence over the business and policy decisions made by the Company.\""
-   },
-   "incoming_owner": {
-    "name": "WestBridge Crossover Fund, LLC together with its wholly owned subsidiary Aravali Investment Holdings (continuing promoters)",
-    "kind": "private-equity fund",
-    "stake_after": "not stated for WestBridge alone; total promoter and group holding 45.91% as on 2026-09-30",
-    "price_per_share": "not stated",
-    "deal_value": "not stated",
-    "who_they_are": "\"We, WestBridge Crossover Fund, LLC, along with our wholly owned subsidiary, Aravali Investment Holdings, being promoters of the Company\" — registered at Level 4, Tower A, 1 Exchange Square, Wall Street, Ebene 72201, Mauritius. The 2026-09-30 shareholding note records that \"Westbridge Crossover Fund, LLC and Aravali Investment Holdings, the promoter of the Company, has furnished an undertaking to the NHB for non-disposal of its shareholding in the Company\" in connection with refinancing facilities from the National Housing Bank. WestBridge also held over 20% of Biz2Credit Inc., Shoreline Labs Inc. and Goldcast Inc. earlier, which is why those were promoter-group entities; it no longer does."
-   },
-   "mode": "other",
+   "verdict": "promoter_exit",
+   "stage": "completed",
+   "what_happened": "Anil Mehta, an individual promoter holding 1.44%, and his promoter-group relatives and Crossland entities (all holding nil) were reclassified from promoter to public. Shareholders approved this on 24 June 2026. WestBridge remains the promoter; nobody arrived.",
+   "leaving": [
+    {
+     "name": "Anil Mehta",
+     "ultimate_owner": "Anil Mehta",
+     "kind": "other",
+     "stake_before": "1.45%",
+     "stake_after": "1.44% (now held as public)",
+     "why": "Apart from his shareholding he is not associated with the business, has no influence over business and policy decisions, is not involved in day-to-day activities and exercises no control."
+    }
+   ],
+   "staying": [
+    {
+     "name": "WestBridge Crossover Fund, LLC and Aravali Investment Holdings",
+     "ultimate_owner": "WestBridge",
+     "kind": "private-equity sponsor",
+     "stake_before": "about 46.26% (derived: 47.71% promoter total less Anil Mehta's 1.45%)",
+     "stake_after": "45.91%"
+    }
+   ],
+   "arriving": [],
+   "control_before": "WestBridge, with Anil Mehta as a minor co-promoter",
+   "control_after": "WestBridge (WestBridge Crossover Fund and its subsidiary Aravali Investment Holdings), sole promoter",
+   "mode": "reclassification of promoters",
    "open_offer": {
     "made": false,
     "price": "not stated",
     "size": "not stated",
     "status": "not stated"
    },
-   "control_changes": true,
-   "board_or_management_change_with_it": "Not stated — no director or KMP change is disclosed with the reclassification; Mr. Rupinder Singh continues as Managing Director & CEO, Mr. Ashish Gupta as CFO and Ms. Mukti Chaplot as Company Secretary. The outgoing promoters confirmed they have no board representation, no nominee director and no Key Managerial Personnel in the Company.",
+   "board_or_management_change_with_it": "not stated",
    "dates": [
     {
      "event": "other",
@@ -53584,10 +53605,6 @@
     },
     {
      "event": "other",
-     "date": "2026-01-30"
-    },
-    {
-     "event": "other",
      "date": "2026-02-10"
     },
     {
@@ -53595,16 +53612,12 @@
      "date": "2026-05-21"
     },
     {
-     "event": "other",
-     "date": "2026-05-25"
-    },
-    {
      "event": "completion",
      "date": "2026-06-24"
     }
    ],
    "announced_on": "2025-12-16",
-   "quote": "Accordingly, I wish to reclassify myself from the 'Promoter' category to 'Public' category of shareholder of the Company."
+   "quote": "We hereby inform you that we have received approval of the Shareholders of the Company through Postal Ballot by remote e-voting, on June 24, 2026, approving reclassification of following “Promoter/ Promoter Group” to “Public Category” under Regulation 31A of SEBI (Listing Obligation and Disclosure Requirement) Regulations, 2015:"
   }
  },
  "JLHL::own": {
@@ -62202,27 +62215,26 @@
   }
  },
  "ASTERDM::buyer": {
-  "stamp": "725b21266e51a8c83bc21c051d89e079",
+  "stamp": "5ce0f8a102fe4bc9bddb6ba038718895",
   "answer": {
-   "incoming_owner": "BCP Asia II Topco IV Pte. Limited (no persons acting in concert named in the documents)",
-   "who_they_are": "Not stated beyond the name. The only document is Aster's 1 July 2026 exchange intimation, which identifies BCP Asia II Topco IV Pte. Limited solely as the entity \"categorized as a promoter shareholder of the Company with effect from 1 July 2026\" following the amalgamation of Quality Care India Limited into Aster. Its business, domicile details and standing are not described. (\"Pte. Limited\" indicates a Singapore-incorporated private company.)",
+   "incoming_owner": "Blackstone (BCP Asia II Topco IV)",
+   "ultimate_owner": "not stated",
+   "who_they_are": "BCP Asia II Topco IV Pte. Limited is a shareholder that received Aster shares when Quality Care India Limited merged into Aster, and was classified as a promoter from 1 July 2026. The filing does not describe its business or standing.",
    "who_controls_them": "not stated",
    "kind": "not stated",
    "size": "not stated",
    "financials": [],
-   "other_holdings": [
-    "Quality Care India Limited — not stated as its holding; the documents only record that QCIL amalgamated into Aster DM Healthcare and that BCP Asia II Topco IV Pte. Limited became a promoter of the merged company as a consequence"
-   ],
+   "other_holdings": [],
    "record": "not stated",
-   "why_they_are_buying": "Not stated. The documents give only the mechanism: the \"Scheme of Amalgamation between Quality Care India Limited ('QCIL' / 'Transferor Company') and Aster DM Healthcare Limited ('Aster' / 'Transferee Company') and their respective Shareholders and Creditors\", effective 1 July 2026, \"Consequent to the Scheme\" of which the acquirer became a promoter. No rationale, object or strategic intent is disclosed.",
-   "plans_for_the_company": "Not stated as the acquirer's intentions. The documents record scheme consequences only: the company's name changes from 'Aster DM Healthcare Limited' to 'Aster DM Quality Care India Limited' w.e.f. 1 July 2026 (subject to a fresh Certificate of Incorporation from RoC-Telangana), and the MOA capital clause and AOA stand amended per the Scheme. No business plan, delisting, dividend or asset intention is stated.",
+   "why_they_are_buying": "It did not buy shares for cash; it became a promoter through the scheme of amalgamation that merged Quality Care India Limited into Aster DM Healthcare. The filing does not state the commercial rationale for the merger.",
+   "plans_for_the_company": "The scheme renames the company from Aster DM Healthcare Limited to Aster DM Quality Care India Limited and amends its memorandum and articles, raising authorised capital to ₹1,051.70 crore. No other intentions are stated.",
    "board_and_management": "not stated",
-   "stake_and_price": "Promoter status w.e.f. 1 July 2026 is all the filing states; the shareholding percentage, price per share, premium to market and deal value are not stated in the documents. Consideration took the form of shares issued under the scheme of amalgamation rather than a cash purchase price; the amended capital clause sets authorised capital at INR 1,051,70,00,000 divided into 98,20,00,000 equity shares of INR 10 each, 35,00,000 preference shares, 1,52,00,000 Series A CCPS and 5,10,00,000 RAR CCPS.",
-   "funding": "not stated",
-   "approvals": "Stated: shareholders of Aster approved the Scheme on 10 March 2026 and the NCLT on 19 June 2026; both companies filed e-Form INC-28 with the Registrar of Companies, Telangana, on 26 June 2026, and \"having completed all the other conditionalities\" in Clause 24, the Scheme became effective 1 July 2026. Pending: a fresh Certificate of Incorporation for the name change from RoC-Telangana. No competition, FDI or sectoral approvals are mentioned.",
+   "stake_and_price": "Blackstone's entity holds 29.71% after the merger, alongside the Moopen family at 24.01%, for a promoter group of 53.72%. Shares came through the amalgamation; the share-exchange ratio, price per share and deal value are not stated.",
+   "funding": "No cash purchase is described; the shares were received under the scheme of amalgamation. Funding is otherwise not stated.",
+   "approvals": "Aster shareholders approved the scheme on 10 March 2026 and the NCLT on 19 June 2026; Form INC-28 was filed on 26 June 2026. The fresh certificate of incorporation for the new name is pending.",
    "disclosed_concerns": "none stated",
-   "not_in_the_documents": "Who owns and controls BCP Asia II Topco IV; its sponsor, fund life and exit horizon; financials and track record; exact stake, voting and governance rights; board nominees; plans for Aster's strategy, management, capital and listing.",
-   "quote": "Consequent to the Scheme, BCP Asia II Topco IV Pte. Limited has been categorized as a promoter shareholder of the Company with effect from 1 July 2026."
+   "not_in_the_documents": "Who ultimately controls the entity, its finances and track record, the share-exchange ratio, board nomination rights, any shareholder agreement with the Moopen family, lock-in and exit plans.",
+   "quote": "Consequent to the Scheme , BCP Asia II Topco IV Pte. Limited has been categorized as a promoter shareholder of the Company with effect from 1 July 2026."
   }
  },
  "INDIASHLTR::buyer": {
@@ -62648,43 +62660,43 @@
   }
  },
  "RBLBANK::buyer": {
-  "stamp": "4a066d2d930baf5c743a5f26892e51cc",
+  "stamp": "f02fb40c64a8f283c03de73c840991d8",
   "answer": {
-   "incoming_owner": "Emirates NBD Bank (P.J.S.C.) — \"No person is acting in concert with the Acquirer for the purpose of the Open Offer.\"",
-   "who_they_are": "A public joint stock company incorporated under the laws of Dubai, UAE, registered office Baniyas Street, Deira; \"a leading banking group in the MENAT (Middle East, North Africa and Türkiye) region with a presence in 13 countries, serving over 9 million active customers\"; listed on the Dubai Financial Market; \"the leading financial services brand in the UAE\"; already operating 3 Indian branches (Mumbai, Chennai, Gurugram); on the call, \"the second largest bank in the UAE\".",
-   "who_controls_them": "\"ENBD is 56% owned by the Dubai Government via Investment Corporation of Dubai and Dubai Holding Group.\"",
+   "incoming_owner": "Emirates NBD Bank",
+   "ultimate_owner": "Government of Dubai",
+   "who_they_are": "A Dubai-listed banking group, described as the UAE's second-largest bank and a leader in the Middle East, North Africa and Türkiye. It operates in 13 countries with over 9 million active customers, 826 branches, and retail, corporate, Islamic and investment banking.",
+   "who_controls_them": "The Dubai Government owns 56% through Investment Corporation of Dubai and Dubai Holding Group; the bank is listed on the Dubai Financial Market.",
    "kind": "strategic buyer in the same industry",
-   "size": "Market capitalization of ~US$ 43 billion as of 15 October 2025; Total Assets ~US$ 296 billion as of 30 June 2025; brand value US$ 3.87 billion; 826 branches and 4,555 ATMs / SDMs",
+   "size": "Total assets of about US$296 billion at 30 June 2025; market capitalisation of about US$43 billion on 15 October 2025; net profit of US$6.25 billion in 2024.",
    "financials": [
     {
-     "year": "Full year 2024",
+     "year": "FY2024",
      "revenue": "not stated",
-     "profit": "\"Net Profit fo r full year 202 4 – US$ 6.25 billion\"",
+     "profit": "US$6.25 billion",
      "net_worth": "not stated"
     },
     {
-     "year": "First half of financial year 2025 (as of 30 June 2025)",
-     "revenue": "not stated (international operations contributing almost ~34% of the total income for the Group)",
-     "profit": "\"Net Profits of for the first half of financial year 2025 was ~US$ 3.4 billion\"",
-     "net_worth": "not stated; \"Total Assets were ~US$ 296 billion\""
+     "year": "H1 FY2025",
+     "revenue": "not stated",
+     "profit": "about US$3.4 billion",
+     "net_worth": "not stated"
     }
    ],
    "other_holdings": [
-    "\"Liv, the lifestyle digital bank by ENBD\"",
-    "The Acquirer's India Branch — banking operations in India through the branch mode, licensed under Section 22 of the Banking Regulation Act, 1949, operating through 3 branches in Mumbai, Chennai and Gurugram",
-    "Operations in the UAE, Egypt, India, Türkiye, the Kingdom of Saudi Arabia, Singapore, the United Kingdom, Austria, Germany and Bahrain",
-    "RBL Bank Limited (60%, from 18 June 2026; RBL results now state \"Subsidiary of Emirates NBD Bank P.J.S C\")"
+    "Liv digital bank",
+    "Emirates NBD India branches (Mumbai, Chennai, Gurugram)",
+    "Banking operations in Egypt, Türkiye and Saudi Arabia"
    ],
-   "record": "Documents give no earlier acquisitions or their outcomes. They state ENBD \"established its first representative office in 2000 in India, and subsequently converted to a branch license in 2017\", offering trade finance, treasury, bilateral and syndicated loans and NRI services; \"Over the past decade, establishing a larger international presence has formed the core of ENBD's growth and expansion strategy\"; group serves individuals, businesses, governments and institutions across retail, corporate, Islamic, investment and private banking, asset management, markets and brokerage; listed on the Dubai Financial Market.",
-   "why_they_are_buying": "\"The proposed transaction underscores ENBD's long- term commitment to the Indian market\"; \"This investment reflects ENBD's confidence in India's fast -growing financial sector, reinforcing India's strategic importance within the India -Middle East -Europe Economic Corridor (IMEC)\"; it \"brings together ENBD's strong capital base and regional franchise with RBL Bank's established presence and extensive distribution across India.\"",
-   "plans_for_the_company": "\"The Board of Directors of ENBD and RBL Bank also approved the amalgamation of the India branches of ENBD with and into RBL Bank as required by RBI guidelines\", expected after the preferential issuance. The infusion \"will significantly strengthen RBL Bank's balance sheet, enhance its Tier -1 capital ratio, and provide long- term growth capital\", enabling it \"to deepen its deposit franchise and expand its footprint through calibrated branch network expansion.\" Delisting, name change and dividend: not stated.",
-   "board_and_management": "RBL's board approved seeking shareholder approval for \"the individual appointments of Mr. Shayne Keith Nelson (DIN: 02191937), Mr. Patrick John Sullivan (DIN: 11710803), Mr. Neeraj Makin (DIN: 11699792), Mr. Manoj Chawla (DIN: 11716190) and Mr. Marwan Mahmood Mohammad Hadi (DIN: 11711479) as Non-Executive Non-Independent Directors (Nominees of Emirates NBD Bank (P.J.S.C))\", plus Mr. Suryanarayan Subramanian as Non-Executive Independent Director. RBI approval was required for ENBD-nominated directors and for amending RBL's articles to give effect to \"the revised board composition requirements\". No change of MD/CEO or CFO is stated: Mr. R. Subramaniakumar is still addressed as Managing Director (CEO) and Mr. Chandan Sinha as Chairman in the June 2026 correspondence.",
-   "stake_and_price": "929,134,820 Equity Shares, 60.00% of total paid-up capital, allotted 18 June 2026 by preferential issue at the Subscription Price of ₹280 per share (maximum aggregate ₹268,532,778,080; \"primary infusion of approximately USD 3bn (~ INR 26,850 cr)\"). Open offer for up to 415,586,443 shares (26% of Expanded Voting Share Capital) at ₹282.38 (₹280 Offer Price plus ₹2.38 Applicable Interest), size ₹117,353,299,774.34 assuming full acceptance: nil tendered, nil accepted, consideration Nil. Post-offer holding 60.00%; public shareholders 619,423,213 shares (40%). Pre-agreement holding Nil (0.00%). Premium to market: not stated; the floor price under Reg 164(1) was ₹277.61 and the registered valuer's fair value ₹277.61 per share, and the IDC \"is of the opinion that the Offer Price is fair and reasonable.\"",
-   "funding": "Payment \"payable in cash\"; \"The Offer Price will be paid in cash by the Acquirer, in accordance with Regulation 9(1)(a) of the SEBI (SAST) Regulations\"; open offer backed by an Escrow Amount and/or Bank Guarantees; \"100% of the consideration for the Subscription Shares shall be received from the Investor, on or before the date of allotment thereof\" and \"from the bank account of the Investor\". Whether own funds or borrowings, and any pledge: not stated (the Letter of Offer's financial arrangements section is not reproduced).",
-   "approvals": "All \"Required Statutory Approvals\" were received before the Letter of Offer: RBI Approvals (including prior written consent to acquire up to 74% and not below 51%, and \"a dispensation from the RBI with respect to the dilution and glide -path requirement as stipulated under paragraphs 8 and 9 of the Acquisition Guidelines\"), CCI Approval, Dual Presence Approval, CBUAE Approval, DPIIT Approval (last received, on 14 May 2026, to hold more than 49% and up to 74%), Foreign Shareholding Restriction Approval, and SEBI/CDSL/NSDL change-of-control approvals for RBL's Banker to an Issue, Merchant Banker and Depository Participant licences; RBI also required approval and shareholder approval for amending RBL's articles on board composition. SEBI issued its observation letter on 13 April 2026. Pending: RBL's application to MSE dated 18 November 2025 for surrender of its Stock Broker License \"is currently pending with MSE.\"",
-   "disclosed_concerns": "No litigation, penalty or regulatory action against the Acquirer is disclosed. Deal-level matters disclosed: \"SEBI, vide e mail dated 22 April 2026, granted an extension for the Open Offer and directed the Acquirer to pay interest at the rate of 10.00% (ten per cent.) per annum for the delay\", and the Applicable Interest of ₹2.38 was accordingly paid-in principle to accepted shares (none were tendered); the Acquirer's right to terminate the Investment Agreement and seek SEBI's permission to withdraw the Open Offer if foreign investment limits did not permit at least 51%; the Proportionate Scale Down / Contractual Reduction Mechanism, MPS Cap of 75% and Foreign Shareholding Threshold of 74%; and that the Subscription Shares are \"free and clear of all encumbrances except for lock -in as prescribed under the applicable provisions of the SEBI ICDR Regulations\". Risk factors are stated to be \"limited to this Open Offer, the Underlying Transaction ... and the Acquirer\".",
-   "not_in_the_documents": "ENBD's audited revenue, net worth, capital ratios and asset quality; its record in past bank acquisitions; the glide-path/dilution terms of the RBI dispensation; intentions on dividends, RBL's name, asset sales or further stake changes; shareholder-agreement governance rights.",
-   "quote": "\"Emirates NBD is a leading banking group in the MENAT (Middle East, North Africa and Türkiye) region with a presence in 13 countries, serving over 9 million active customers.\""
+   "record": "In India since 2000 as a representative office and since 2017 as a licensed branch, now with three branches. International expansion has been its core strategy for a decade and brings about 34% of group income. Earlier acquisitions and their outcomes are not stated.",
+   "why_they_are_buying": "To build a large presence in India's fast-growing banking market through RBL's pan-India network, and to serve Indian businesses, trade and projects across its Middle East network. It calls the deal a long-term commitment to India.",
+   "plans_for_the_company": "Its India branches are to be amalgamated into RBL, as RBI requires. The roughly ₹26,000 crore of new capital is meant to fund growth, deposits and branch expansion. Delisting, renaming and dividend plans are not stated; its holding is capped at 75%.",
+   "board_and_management": "Five Emirates NBD nominees were proposed as non-executive directors at the 2026 AGM: Shayne Nelson, Patrick Sullivan, Neeraj Makin, Manoj Chawla and Marwan Hadi. No change of MD & CEO (R. Subramaniakumar) or CFO is stated.",
+   "stake_and_price": "60% through 929,134,820 new shares at ₹280 each, allotted 18 June 2026, about ₹26,016 crore in all. The regulatory floor price was ₹277.61; premium to market is not stated. The open offer at ₹282.38 drew no tenders.",
+   "funding": "Paid in cash from the acquirer's own bank account; the open offer was backed by escrow and bank guarantees. Any borrowing is not stated.",
+   "approvals": "All required approvals were received, the last (DPIIT) on 14 May 2026: RBI, Competition Commission, UAE central bank, Government of India dual-presence and foreign-holding approvals, SEBI licence clearances. Approvals for the branch amalgamation are not stated.",
+   "disclosed_concerns": "SEBI ordered 10% annual interest (₹2.38 a share) for the delayed open offer. Permission to run both its own branches and RBL is temporary. No litigation or penalties against the acquirer are stated.",
+   "not_in_the_documents": "Emirates NBD's own capital ratios, asset quality and net worth, its record with past acquisitions, the timetable for merging the India branches, and its dividend or further stake-increase intentions.",
+   "quote": "ENBD is 56% owned by the Dubai Government via Investment Corporation of Dubai and Dubai Holding Group."
   }
  },
  "VIPIND::buyer": {
@@ -62751,184 +62763,148 @@
   }
  },
  "ASTERDM::structure": {
-  "stamp": "0c1f62020c7dc0273bb13d61f66aa446",
+  "stamp": "f563e3f6fc298aede128998c48fe0f04",
   "answer": {
-   "structure": "The change of control was effected through a single corporate leg — a court-approved scheme of amalgamation under which Quality Care India Limited (QCIL) merged into Aster DM Healthcare Limited, with Aster issuing shares to QCIL's shareholders as consideration. The scheme was approved by Aster's shareholders on 10 March 2026 and sanctioned by the NCLT on 19 June 2026; both companies filed e-Form INC-28 with the Registrar of Companies, Telangana on 26 June 2026, and the scheme became effective on 1 July 2026, being the first day of the month after all conditionalities in Clause 24 were completed. Consequent to the scheme, BCP Asia II Topco IV Pte. Limited was categorised as a promoter shareholder with effect from 1 July 2026 at 29.71% — ahead of founder Azad Moopen's 24.01% — lifting total promoter-and-promoter-group holding from 40.39% to 53.72%. The same effective date amended the MoA and AoA and renamed the company Aster DM Quality Care India Limited, subject to a fresh certificate of incorporation from the RoC. The documents do not state any share purchase agreement, open offer, preferential issue or block deal, nor the number of shares issued, the price or the deal value.",
+   "structure": "Single leg: a scheme of amalgamation merged Quality Care India into Aster DM. Aster issued new shares to Quality Care's shareholders, so Blackstone (BCP Asia II Topco IV) received 29.71% and became a promoter. Nobody sold; the Moopen family was diluted from 40.39% to 24.01%. The promoter group rose to 53.72%. The documents show no open offer or share purchase.",
    "legs": [
     {
      "leg": "scheme of arrangement",
-     "from": "Quality Care India Limited (Transferor Company) and its shareholders",
-     "to": "shareholders of QCIL, including BCP Asia II Topco IV Pte. Limited, who received shares of Aster DM Healthcare Limited (Transferee Company)",
+     "from": "Aster DM (new shares issued)",
+     "to": "Quality Care shareholders, including Blackstone",
      "shares": "not stated",
-     "pct_of_capital": "not stated (BCP Asia II Topco IV Pte. Limited holds 29.71% of the capital after the scheme, per the exchange facts given)",
+     "pct_of_capital": "not stated",
      "price": "not stated",
      "value": "not stated",
      "status": "completed",
-     "waits_on": "none remaining — it waited on shareholder approval (obtained 10 March 2026), NCLT sanction (obtained 19 June 2026), filing of e-Form INC-28 with the RoC, Telangana (done 26 June 2026) and completion of all other conditionalities in Clause 24 of the Scheme; effectiveness then fell on the first day of the following calendar month, 1 July 2026",
-     "status_note": "effective 1 July 2026"
-    },
-    {
-     "leg": "reclassification of promoters",
-     "from": "non-promoter / public category",
-     "to": "BCP Asia II Topco IV Pte. Limited, categorised as a promoter shareholder of the company",
-     "shares": "not stated",
-     "pct_of_capital": "29.71% (per the exchange facts given); the filing itself does not state a percentage",
-     "price": "not applicable",
-     "value": "not applicable",
-     "status": "completed",
-     "waits_on": "none — consequent to the Scheme becoming effective on 1 July 2026"
+     "waits_on": "none"
     }
    ],
    "timeline": [
     {
      "date": "2026-03-10",
-     "event": "Shareholders of Aster DM Healthcare approved the Scheme of Amalgamation of QCIL into Aster, including the MoA and AoA amendments.",
+     "event": "Aster DM shareholders approved the scheme of amalgamation with Quality Care India.",
      "leg": "shareholder approval",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026 (Regulation 30 intimation of effective date, promoter categorisation and amended MoA/AoA), which records the shareholder approval date"
-    },
-    {
-     "date": "2026-03-31",
-     "event": "Quarter-end shareholding register: promoter and promoter group holding unchanged ahead of the scheme.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "40.39%",
      "promoter_group_holds": "40.39%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 31 March 2026 (exchange fact given)"
+     "who_controls": "Moopen family",
+     "source": "Exchange filing, 1 July 2026"
     },
     {
      "date": "2026-06-19",
-     "event": "NCLT sanctioned the Scheme of Amalgamation, including the MoA and AoA amendments.",
+     "event": "The NCLT approved the scheme of amalgamation.",
      "leg": "regulatory approval",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026, which records the NCLT approval date"
+     "earlier_promoter_holds": "40.39%",
+     "promoter_group_holds": "40.39%",
+     "who_controls": "Moopen family",
+     "source": "Exchange filing, 1 July 2026"
     },
     {
      "date": "2026-06-25",
-     "event": "Aster sent an earlier letter to the exchanges referenced in the 1 July intimation; its contents are not stated.",
+     "event": "Aster DM sent the exchanges an earlier letter on the scheme; its contents are not stated.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026 (reference line: 'Our letter dated 25 June 2026')"
+     "earlier_promoter_holds": "40.39%",
+     "promoter_group_holds": "40.39%",
+     "who_controls": "Moopen family",
+     "source": "Exchange filing, 1 July 2026"
     },
     {
      "date": "2026-06-26",
-     "event": "Aster and QCIL filed e-Form INC-28 with the Registrar of Companies, Telangana, per Clause E(m) of Part I of the Scheme and their boards' approvals.",
-     "leg": "regulatory approval",
+     "event": "Aster DM and Quality Care filed e-Form INC-28 with the Registrar of Companies, Telangana.",
+     "leg": "scheme of arrangement",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026"
+     "earlier_promoter_holds": "40.39%",
+     "promoter_group_holds": "40.39%",
+     "who_controls": "Moopen family",
+     "source": "Exchange filing, 1 July 2026"
     },
     {
      "date": "2026-06-30",
-     "event": "Quarter-end shareholding register, the last before the scheme took effect: promoter and promoter group holding unchanged.",
+     "event": "The last quarter-end register before the scheme took effect showed the promoter group at 40.39%.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "40.39%",
      "promoter_group_holds": "40.39%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 30 June 2026 (exchange fact given)"
+     "who_controls": "Moopen family",
+     "source": "NSE shareholding register, 30 June 2026"
     },
     {
      "date": "2026-07-01",
-     "event": "Scheme became effective, all Clause 24 conditionalities having been completed; QCIL amalgamated into Aster and scheme shares took effect.",
-     "leg": "scheme of arrangement",
-     "moved": "shares issued to QCIL shareholders under the Scheme — number and % not stated",
-     "price": "",
-     "incoming_owner_holds": "29.71% (BCP Asia II Topco IV Pte. Limited, per the exchange facts given; not stated in the filing)",
-     "outgoing_owner_holds": "24.01% (Azad Moopen, per the exchange facts given; not stated in the filing)",
-     "promoter_group_holds": "53.72% (per the exchange facts given; not stated in the filing)",
-     "who_controls": "not stated — the filing does not name a controlling shareholder; BCP Asia II Topco IV Pte. Limited becomes the largest promoter at 29.71% versus Azad Moopen's 24.01%",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026 (General Updates / Regulation 30 intimation)"
-    },
-    {
-     "date": "2026-07-01",
-     "event": "BCP Asia II Topco IV Pte. Limited categorised as a promoter shareholder of the company with effect from this date.",
-     "leg": "classification as promoter",
-     "moved": "none on this date beyond the scheme shares",
-     "price": "",
-     "incoming_owner_holds": "29.71% (per the exchange facts given; not stated in the filing)",
-     "outgoing_owner_holds": "24.01% (Azad Moopen, per the exchange facts given; not stated in the filing)",
-     "promoter_group_holds": "53.72% (per the exchange facts given; not stated in the filing)",
-     "who_controls": "",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026, item 2 'Change in Promoter category'"
-    },
-    {
-     "date": "2026-07-01",
-     "event": "MoA and AoA stand amended; name changed to Aster DM Quality Care India Limited and authorised capital clause revised, subject to fresh certificate of incorporation.",
+     "event": "The scheme became effective; the memorandum and articles were amended and the company name changed, subject to a fresh incorporation certificate.",
      "leg": "completion",
+     "moved": "not stated",
+     "price": "",
+     "incoming_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
+     "promoter_group_holds": "not stated",
+     "who_controls": "Moopen family and Blackstone",
+     "source": "Exchange filing, 1 July 2026"
+    },
+    {
+     "date": "2026-07-01",
+     "event": "BCP Asia II Topco IV (Blackstone) was categorised as a promoter shareholder with effect from this date.",
+     "leg": "classification as promoter",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Aster letter to BSE/NSE dated 1 July 2026, item 3 'Amendment in the Memorandum of Association (MOA) and Article of Association (AOA)'"
+     "who_controls": "Moopen family and Blackstone",
+     "source": "Exchange filing, 1 July 2026"
     },
     {
      "date": "2026-07-13",
-     "event": "Shareholding register reflects the post-scheme promoter group, now including BCP Asia II Topco IV Pte. Limited.",
-     "leg": "classification as promoter",
-     "moved": "none",
+     "event": "The shareholding register showed the promoter group at 53.72% after the scheme shares were issued.",
+     "leg": "scheme of arrangement",
+     "moved": "not stated",
      "price": "",
-     "incoming_owner_holds": "29.71% (per the exchange facts given)",
-     "outgoing_owner_holds": "24.01% (Azad Moopen, per the exchange facts given)",
+     "incoming_owner_holds": "29.71%",
+     "earlier_promoter_holds": "24.01%",
      "promoter_group_holds": "53.72%",
-     "who_controls": "",
-     "source": "NSE shareholding register as at 13 July 2026 (exchange fact given)"
+     "who_controls": "Moopen family and Blackstone",
+     "source": "NSE shareholding register, 13 July 2026"
     },
     {
      "date": "2026-09-30",
-     "event": "First full quarter-end after the scheme: promoter and promoter group holding marginally higher.",
+     "event": "The quarter-end register showed the promoter group at 53.79%.",
      "leg": "other",
-     "moved": "none stated",
+     "moved": "not stated",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "53.79%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 30 September 2026 (exchange fact given)"
+     "who_controls": "Moopen family and Blackstone",
+     "source": "NSE shareholding register, 30 September 2026"
     }
    ],
-   "before": "Promoter and promoter group of Aster DM Healthcare Limited held 40.39% of the capital at 30 September 2025, 31 December 2025, 31 March 2026 and 30 June 2026 (NSE shareholding register). The split of that 40.39% among individual promoters before the scheme is not stated; Azad Moopen's pre-scheme percentage is not stated. BCP Asia II Topco IV Pte. Limited was not a promoter before 1 July 2026, and any pre-scheme holding it had in Aster is not stated. The public holding is not stated.",
-   "after": "Following the scheme's effectiveness on 1 July 2026: BCP Asia II Topco IV Pte. Limited is a promoter holding 29.71%, the largest single holder; founder Azad Moopen holds 24.01%; total promoter and promoter group holding is 53.72% (NSE register at 13 July 2026) and 53.79% at 30 September 2026. The public holding is not stated. The company is renamed Aster DM Quality Care India Limited. The filing does not state who controls the company, and no reclassification of Azad Moopen or any existing promoter out of the promoter group is stated.",
-   "still_to_come": "Receipt of the fresh 'Certificate of Incorporation pursuant to change of name' from the Registrar of Companies, Telangana, on which the name change to Aster DM Quality Care India Limited is stated to be conditional — no expected date is stated. No other outstanding step is stated; the Scheme itself is complete and effective from 1 July 2026."
+   "before": "Moopen family (promoter and promoter group) held 40.39%. Blackstone's holding is not stated. The public holding is not stated.",
+   "after": "Moopen family 24.01% and Blackstone (BCP Asia II Topco IV) 29.71% as co-promoters; promoter group 53.72% at 13 July 2026 and 53.79% at 30 September 2026. Public holding not stated.",
+   "still_to_come": "Fresh certificate of incorporation for the new company name from the Registrar of Companies; expected date not stated. No other pending step is stated."
   }
  },
  "EPL::structure": {
-  "stamp": "e6b051e2422dba9186da9a2540ae21be",
+  "stamp": "85409517fbfa7a3a5a184e68779b1904",
   "answer": {
-   "structure": "There was no acquirer-led deal structure: the exit was done in a single leg, with Blackstone's vehicle Epsilon Bidco Pte. Ltd. selling its entire 84,479,781 shares (26.37% of paid-up capital) through on-market/block trades on 1 September 2026, taking it from 26.37% to nil. The buyers were institutional investors (Bandhan MF, PSP Investment Board, ADIA and others), none of whom acquired control or became a promoter, so there was no share purchase agreement, no open offer and no new promoter — EPL became a company with no promoter and the entire capital in the public category. The only follow-on leg is housekeeping: Epsilon Bidco asked on 16 October 2026 to be moved from 'promoter' to 'public', the Board approved it on 21 October 2026, and the Company applied to BSE and NSE for their no-objection letters on 23 October 2026, which are still awaited. Separately, the April 2026 earnings call describes a transaction with Indorama to be done by share swap and a scheme of amalgamation requiring SEBI, NCLT and shareholder approval with no open offer; the documents do not link it to, or date it against, Epsilon Bidco's sale.",
+   "structure": "Epsilon Bidco (Blackstone), the sole promoter, sold its entire 26.37% through on-market trades on 1 September 2026, taking promoter holding to nil. No acquirer emerged and no open offer was made. Epsilon then sought reclassification to public; the board approved and exchange no-objection is awaited. A separate Indorama share-swap amalgamation is pending.",
    "legs": [
     {
      "leg": "block or bulk deal",
-     "from": "Epsilon Bidco Pte. Ltd. (promoter; Blackstone vehicle, ultimate beneficial owner Sun Yiming)",
-     "to": "Institutional investors (Bandhan MF, PSP Investment Board, ADIA and others); no single acquirer, no new promoter",
-     "shares": "84,479,781 equity shares",
-     "pct_of_capital": "26.37% of the paid-up share capital",
+     "from": "Epsilon Bidco (Blackstone)",
+     "to": "on-market buyers, not stated",
+     "shares": "84,479,781",
+     "pct_of_capital": "26.37%",
      "price": "not stated",
      "value": "not stated",
      "status": "completed",
@@ -62936,379 +62912,259 @@
     },
     {
      "leg": "reclassification of promoters",
-     "from": "Epsilon Bidco Pte. Ltd. ('promoter' category, 0 shares, 0%)",
-     "to": "'public' category (no transfer of shares)",
-     "shares": "0 shares",
+     "from": "Epsilon Bidco (Blackstone)",
+     "to": "public category",
+     "shares": "0",
      "pct_of_capital": "0%",
-     "price": "not applicable",
-     "value": "not applicable",
+     "price": "not stated",
+     "value": "not stated",
      "status": "pending",
-     "waits_on": "Receipt of no objection letters from BSE Limited and NSE on the application submitted on 23 October 2026; Board approval already obtained 21 October 2026; applicant's confirmations under Regulation 31A(3)(b) and continuing compliance with Regulation 31A(4)"
+     "waits_on": "BSE and NSE no-objection letters"
     },
     {
      "leg": "scheme of arrangement",
      "from": "not stated",
-     "to": "Indorama (as referred to in the April 2026 earnings call)",
+     "to": "not stated",
      "shares": "not stated",
      "pct_of_capital": "not stated",
      "price": "not stated",
      "value": "not stated",
      "status": "pending",
-     "waits_on": "SEBI approval, then NCLT, then shareholder approval; management stated the transaction is by share swap and scheme of amalgamation and hence there would be no open offer; whether a majority-of-minority approval is required is not stated"
+     "waits_on": "SEBI, NCLT and shareholder approvals"
     }
    ],
    "timeline": [
     {
-     "date": "2025-09-30",
-     "event": "NSE shareholding register snapshot: promoter and promoter group hold 26.4% of capital.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "26.4%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 30 September 2025"
-    },
-    {
-     "date": "2025-10-13",
-     "event": "On earnings call, analyst notes Indorama has taken a minority stake and promoter Blackstone is expected to exit; management does not confirm.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Earnings call transcript, October 13, 2025"
-    },
-    {
-     "date": "2025-12-31",
-     "event": "NSE shareholding register snapshot: promoter and promoter group hold 26.38%.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "26.38%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 31 December 2025"
-    },
-    {
-     "date": "2026-03-31",
-     "event": "NSE shareholding register snapshot: promoter and promoter group hold 26.38%.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "26.38%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 31 March 2026"
-    },
-    {
-     "date": "2026-04",
-     "event": "Exact date not stated. Call: separate Indorama transaction to be done via share swap and scheme of amalgamation; no open offer; SEBI, NCLT and shareholder approvals needed.",
-     "leg": "scheme of arrangement",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Earnings call transcript, April 2026 (day not stated)"
-    },
-    {
-     "date": "2026-06-30",
-     "event": "Last pre-sale NSE shareholding register snapshot: promoter and promoter group hold 26.38%.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "26.38%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 30 June 2026"
-    },
-    {
      "date": "2026-09-01",
-     "event": "Epsilon Bidco sold its entire holding by on-market trades to institutional investors; no new promoter emerged and no open offer was triggered.",
+     "event": "Epsilon Bidco sold its entire shareholding in EPL through on-market trades and has held nil since.",
      "leg": "block or bulk deal",
-     "moved": "84,479,781 equity shares, 26.37% of paid-up capital",
-     "price": "not stated",
-     "incoming_owner_holds": "not stated (buyers' individual holdings not stated)",
-     "outgoing_owner_holds": "0.00%",
-     "promoter_group_holds": "0% (per Board/applicant disclosures; register shows 0.0% at 30 September 2026)",
-     "who_controls": "No person stated to control the Company; Epsilon Bidco confirms it does not exercise control, directly or indirectly, holds no special rights, has no board representation and no KMP role",
-     "source": "Epsilon Bidco request letter dated 16 October 2026, filed with the 16 October 2026 exchange intimation"
-    },
-    {
-     "date": "2026-09-30",
-     "event": "NSE shareholding register confirms promoter and promoter group holding at nil following the 1 September 2026 sale.",
-     "leg": "other",
-     "moved": "none",
+     "moved": "84,479,781 shares (26.37%)",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "0.0%",
-     "promoter_group_holds": "0.0%",
+     "earlier_promoter_holds": "0.00%",
+     "promoter_group_holds": "0.00%",
      "who_controls": "",
-     "source": "NSE shareholding register, quarter ended 30 September 2026"
+     "source": "Epsilon request letter, 16 Oct 2026"
     },
     {
      "date": "2026-10-16",
-     "event": "Company received and disclosed Epsilon Bidco's request letter seeking reclassification from 'promoter' to 'public' under Regulation 31A; letter to go to the Board.",
+     "event": "EPL received Epsilon Bidco's request to be reclassified from promoter to public and intimated the exchanges.",
      "leg": "reclassification of promoters",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "0 shares, 0%",
-     "promoter_group_holds": "not stated",
-     "who_controls": "Epsilon Bidco confirms it exercises no control over the Company's affairs and holds no more than 10% of voting rights",
-     "source": "Exchange intimation dated 16 October 2026 (Regulation 31A(8) disclosure, with request letter as Annexure A)"
+     "earlier_promoter_holds": "0.00%",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "",
+     "source": "Exchange intimation, 16 Oct 2026"
     },
     {
      "date": "2026-10-21",
-     "event": "Board meeting (4:15–4:30 p.m. IST) reviewed and approved Epsilon Bidco's reclassification request, subject to stock exchange no-objection letters.",
+     "event": "EPL's board reviewed and approved the reclassification request, subject to no-objection from the stock exchanges.",
      "leg": "board approval",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "0 shares, 0%",
-     "promoter_group_holds": "not stated",
+     "earlier_promoter_holds": "0%",
+     "promoter_group_holds": "0%",
      "who_controls": "",
-     "source": "Outcome of Board Meeting filing dated 21 October 2026 (Regulations 30 and 31A(8)(b))"
+     "source": "Board meeting outcome, 21 Oct 2026"
     },
     {
      "date": "2026-10-23",
-     "event": "Company submitted applications to BSE and NSE seeking no-objection letters for Epsilon Bidco's reclassification from 'promoter' to 'public'.",
+     "event": "EPL applied to BSE and NSE for their no-objection letter to reclassify Epsilon Bidco as public.",
      "leg": "reclassification of promoters",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "0 shares, 0%; category as on date still 'Promoter'",
-     "promoter_group_holds": "not stated",
+     "earlier_promoter_holds": "0%",
+     "promoter_group_holds": "0%",
      "who_controls": "",
-     "source": "Exchange intimation dated 23 October 2026 (Regulation 31A(8)(c))"
+     "source": "Exchange intimation, 23 Oct 2026"
     }
    ],
-   "before": "Promoter: Epsilon Bidco Pte. Ltd. (Blackstone vehicle, ultimate beneficial owner Sun Yiming) with 84,479,781 shares = 26.37% of paid-up capital (NSE register: 26.4% at 30 September 2025 and 26.38% at 31 December 2025, 31 March 2026 and 30 June 2026 for promoter and promoter group in total). No other promoter or promoter-group entity is named — Epsilon Bidco confirms there are no persons related to it under Regulation 31A(1)(b) classified as promoter/promoter group. Public shareholding: not stated in the documents.",
-   "after": "Epsilon Bidco Pte. Ltd.: 0 shares, 0.00% (still shown in the 'promoter' category pending exchange approval). Promoter and promoter group in total: 0% (NSE register 0.0% at 30 September 2026) — the Company has no promoter holding. The 26.37% stake sits with the institutional buyers (Bandhan MF, PSP Investment Board, ADIA and others); their individual holdings are not stated, none is stated to hold control, and no new promoter has been classified. Once the exchanges issue their no-objection letters, Epsilon Bidco moves to the 'public' category and the entire capital is public.",
-   "still_to_come": "1) Receipt of no-objection letters from BSE and NSE on the reclassification applications filed 23 October 2026, after which Epsilon Bidco is reclassified as 'public' — no expected date stated. 2) Epsilon Bidco's continuing obligations: compliance with Regulation 31A(3)(b)(i)-(iii) at all times from reclassification and with (iv)-(v) for not less than 3 years, failing which it is automatically reclassified as promoter. 3) The separately referenced Indorama transaction (share swap and scheme of amalgamation) awaiting SEBI approval, then NCLT, then shareholder approval — no dates stated, and the documents do not state its effect on EPL's shareholding. No open offer, preferential issue, warrant, or classification of any new promoter is stated as pending."
+   "before": "Epsilon Bidco (Blackstone), the sole promoter, held 26.37% (84,479,781 shares) immediately before the sale; promoter holding was 26.4% at September 2025. Public shareholders held the rest; Indorama's minority stake is not stated.",
+   "after": "No promoter shareholding: Epsilon Bidco holds 0% but is still categorised as promoter pending reclassification. EPL is widely held; Bandhan Mutual Fund is the largest disclosed public holder at 9.39%.",
+   "still_to_come": "BSE and NSE no-objection to Epsilon Bidco's reclassification as public; date not stated. Indorama share-swap amalgamation still needs SEBI, NCLT and shareholder approvals; dates and terms not stated."
   }
  },
  "INDIASHLTR::structure": {
-  "stamp": "3f920b13c98bd3b64c432242e8843fd1",
+  "stamp": "620c1bbb41cf9888f3ffb3c342e9b80c",
   "answer": {
-   "structure": "This was not a sale of shares but a change of promoter status only: founder Anil Mehta and the entire Mehta family/Crossland promoter group asked to be moved out of the 'Promoter & Promoter Group' category into 'Public' under Regulation 31A of SEBI LODR, and the company processed that request through board approval, stock-exchange no-objection and a shareholder postal ballot. The single leg is a reclassification of promoters — Anil Mehta's 1,570,734 shares (1.44% as on 31 March 2026) stay with him and the other 14 named family members and Crossland/GreenCore entities held NIL shares, so no shares, money or voting rights moved to anyone. The effect is that WestBridge Crossover Fund, LLC and its wholly owned subsidiary Aravali Investment Holdings are left as the sole promoters of the company, and Anil Mehta's stake is counted as public float from the quarter following shareholder approval. A parallel, smaller request from three WestBridge-linked promoter-group entities holding NIL shares (Biz2Credit, Shoreline Labs, Goldcast) was filed on 30 January 2026 and is only partly carried through in these documents.",
+   "structure": "No shares were sold or issued. Anil Mehta and 14 nil-holding relatives and Crossland entities asked to move from promoter to public; the board, both exchanges and then shareholders approved. His 1,570,734 shares (1.44%) are now counted as public. WestBridge remains sole promoter. WestBridge separately asked to drop three nil-holding promoter-group companies.",
    "legs": [
     {
      "leg": "reclassification of promoters",
-     "from": "Mr. Anil Mehta (Promoter) and 14 promoter-group members: Adit Mehta, Aditi Mehta, Anjali Mehta, Sanjeeva Bhargava, Shalabh Mehta, Vipula Surana, Crossland Cars, Crossland Earth Movers, Crossland Equipo, Crossland Glo, Crossland Granites, Crossland Parts, Crossland Real Estate Developers, GreenCore PTE Ltd — all leaving the 'Promoter & Promoter Group' category",
-     "to": "No one — the shares are not transferred; the same holders keep them, now counted in the 'Public' category. WestBridge Crossover Fund, LLC and Aravali Investment Holdings remain the sole promoters",
-     "shares": "1,570,734 equity shares of Rs. 5 each held by Mr. Anil Mehta; all 14 other named members hold NIL shares",
-     "pct_of_capital": "1.44% as on March 31, 2026 (stated as 1.45% as on September 30, 2025) for Mr. Anil Mehta; NIL for the other 14",
-     "price": "not applicable — no shares were sold or transferred",
-     "value": "not applicable — no consideration stated",
+     "from": "Anil Mehta, relatives, Crossland entities",
+     "to": "public category",
+     "shares": "1,570,734",
+     "pct_of_capital": "1.44%",
+     "price": "not stated",
+     "value": "not stated",
      "status": "completed",
-     "waits_on": "none remaining — board approval (February 7, 2026), NSE and BSE no-objection letters (May 21, 2026) and shareholders' ordinary resolution by postal ballot (June 24, 2026) all obtained; the resolution adds 'subject to necessary approvals from such statutory authorities as may be necessary'"
+     "waits_on": "none"
     },
     {
      "leg": "reclassification of promoters",
-     "from": "Biz2Credit Inc., Shoreline Labs Inc. and Goldcast Inc. — WestBridge-linked promoter-group entities (classified as promoter group only because WestBridge held over 20% of their equity, which it no longer does)",
-     "to": "No one — these entities confirm they hold no shares in the company; they move from 'Promoter Group' to 'Public'",
-     "shares": "NIL — each confirms it holds no shares in India Shelter",
-     "pct_of_capital": "NIL",
-     "price": "not applicable",
-     "value": "not applicable",
+     "from": "Biz2Credit, Shoreline Labs, Goldcast",
+     "to": "public category",
+     "shares": "not stated",
+     "pct_of_capital": "not stated",
+     "price": "not stated",
+     "value": "not stated",
      "status": "pending",
-     "waits_on": "Goldcast Inc. is named in the NSE no-objection letter of May 21, 2026 but not in the shareholders' resolution approved on June 24, 2026; Biz2Credit Inc. and Shoreline Labs Inc. appear in neither the exchange no-objection list nor the June 24, 2026 approved list — the further steps for these three are not stated in the documents"
+     "waits_on": "final outcome not stated; only Goldcast has exchange no-objection"
     }
    ],
    "timeline": [
     {
-     "date": "2025-09-30",
-     "event": "Quarter-end shareholding register: promoter and promoter group hold 47.71% of capital, including Anil Mehta's 1,570,734 shares (1.45%).",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.45% (1,570,734 shares) — Anil Mehta",
-     "promoter_group_holds": "47.71%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended September 30, 2025 (exchange fact); holding also cited in company filing dated December 16, 2025"
-    },
-    {
      "date": "2025-12-16",
-     "event": "Company intimates exchanges it received request letters dated December 16, 2025 from Anil Mehta and 14 Mehta-family/Crossland/GreenCore promoter-group members seeking reclassification to Public.",
+     "event": "Anil Mehta, holding 1,570,734 shares, and 14 nil-holding promoter-group members asked the company to reclassify them as public.",
      "leg": "reclassification of promoters",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.45% (1,570,734 shares) as on September 30, 2025 — Anil Mehta; all other requesting members NIL",
+     "earlier_promoter_holds": "1.45%",
      "promoter_group_holds": "not stated",
-     "who_controls": "Requesting members certify they exercise no control over the affairs of the company, have no special rights, no board representation and no KMP role",
-     "source": "Exchange filing, December 16, 2025 — General Updates (Reg 30 read with Reg 31A(8)), with request letters annexed"
-    },
-    {
-     "date": "2025-12-31",
-     "event": "Quarter-end shareholding register: promoter and promoter group hold 47.6%; reclassification requests pending board consideration.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "47.6%",
      "who_controls": "",
-     "source": "NSE shareholding register, quarter ended December 31, 2025 (exchange fact)"
+     "source": "Exchange intimation, 16 Dec 2025"
     },
     {
      "date": "2026-01-30",
-     "event": "Second set of requests: WestBridge/Aravali ask that Biz2Credit, Shoreline Labs and Goldcast (NIL shares) be reclassified, as WestBridge no longer holds over 20% of them.",
+     "event": "WestBridge asked the company to reclassify nil-holding Biz2Credit, Shoreline Labs and Goldcast from promoter group to public.",
      "leg": "reclassification of promoters",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "NIL — all three requesting entities confirm they hold no shares in the company",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "not stated",
-     "who_controls": "WestBridge Crossover Fund, LLC and its wholly owned subsidiary Aravali Investment Holdings described as promoters of the company",
-     "source": "Exchange filing, January 30, 2026 — General Updates (Reg 30 read with Reg 31A(8)), with WestBridge/Aravali, Biz2Credit and Shoreline Labs letters annexed"
+     "who_controls": "",
+     "source": "Exchange intimation, 30 Jan 2026"
     },
     {
      "date": "2026-02-07",
-     "event": "Board of Directors considers and approves the members' requests for reclassification from Promoter/Promoter Group to Public under Regulation 31A.",
+     "event": "The board approved the reclassification requests received from promoter and promoter-group members; the names are not stated.",
      "leg": "board approval",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "not stated",
      "who_controls": "",
-     "source": "Outcome of Board Meeting, February 7, 2026 (Reg 30, 31A, 33, 51, 52), item 3 with Annexure V"
+     "source": "Board meeting outcome, 7 Feb 2026"
     },
     {
      "date": "2026-02-10",
-     "event": "Company files the reclassification application with NSE and BSE seeking their no-objection under Regulation 31A.",
-     "leg": "regulatory approval",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Application dated February 10, 2026, as referred to in the May 21, 2026 filing and in the NSE no-objection letter"
-    },
-    {
-     "date": "2026-03-31",
-     "event": "Quarter-end shareholding register: promoter and promoter group hold 47.54%; Anil Mehta's 1,570,734 shares now stated as 1.44%.",
+     "event": "The company applied to NSE and BSE for no-objection to the reclassification.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.44% (1,570,734 shares) — Anil Mehta",
-     "promoter_group_holds": "47.54%",
+     "earlier_promoter_holds": "not stated",
+     "promoter_group_holds": "not stated",
      "who_controls": "",
-     "source": "NSE shareholding register, quarter ended March 31, 2026 (exchange fact); the 1.44% figure is the holding stated in the May 21, May 25 and June 25, 2026 filings"
+     "source": "Exchange intimation, 21 May 2026"
     },
     {
      "date": "2026-05-21",
-     "event": "NSE and BSE issue no-objection letters for reclassification of 16 named promoter/promoter-group members, including Anil Mehta and Goldcast Inc.",
+     "event": "NSE and BSE gave no-objection to reclassifying 16 names: Anil Mehta, 14 group members and Goldcast.",
      "leg": "regulatory approval",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.44% as on March 31, 2026 — Anil Mehta; the other 15 named members NIL",
+     "earlier_promoter_holds": "1.44%",
      "promoter_group_holds": "not stated",
      "who_controls": "",
-     "source": "Exchange filing, May 21, 2026 (Reg 31A), enclosing NSE letter NSE/LIST/COMP/INDIASHLTR/571/2026-2027 and BSE letter LIST/COMP/SJ/072/2026-27, both dated May 21, 2026"
+     "source": "Exchange intimation, 21 May 2026"
     },
     {
      "date": "2026-05-22",
-     "event": "Cut-off date for the postal ballot: members on the register/list of beneficial owners on this date are entitled to vote by remote e-voting.",
+     "event": "Cut-off date fixing which members could vote in the postal ballot.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "not stated",
      "who_controls": "",
-     "source": "Notice of Postal Ballot filed May 25, 2026 (Reg 30)"
+     "source": "Postal Ballot Notice, 25 May 2026"
     },
     {
      "date": "2026-05-25",
-     "event": "Company files the Notice of Postal Ballot seeking members' ordinary resolution to reclassify 15 named Outgoing Promoters to Public; scrutinizer appointed.",
+     "event": "Postal ballot notice issued seeking an ordinary resolution to reclassify Anil Mehta and 14 others as public.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.44% (1,570,734 shares) as on March 31, 2026 — Anil Mehta; other 14 named members NIL",
+     "earlier_promoter_holds": "1.44%",
      "promoter_group_holds": "not stated",
      "who_controls": "",
-     "source": "Exchange filing, May 25, 2026 — Notice of Postal Ballot with explanatory statement (Reg 30), Item No. 1"
+     "source": "Postal Ballot Notice, 25 May 2026"
     },
     {
      "date": "2026-05-26",
-     "event": "Remote e-voting on the reclassification resolution commences at 9:00 A.M. IST through KFin Technologies.",
+     "event": "Remote e-voting on the reclassification resolution opened.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "not stated",
      "who_controls": "",
-     "source": "Notice of Postal Ballot filed May 25, 2026"
+     "source": "Postal Ballot Notice, 25 May 2026"
     },
     {
      "date": "2026-06-24",
-     "event": "Remote e-voting ends 5:00 P.M.; shareholders approve by ordinary resolution the reclassification of Anil Mehta and 14 promoter-group members to Public.",
+     "event": "E-voting closed and shareholders approved reclassifying Anil Mehta and 14 group members from promoter to public.",
      "leg": "shareholder approval",
-     "moved": "none — no shares were sold or transferred; only the category of the holders changes",
+     "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.44% (1,570,734 shares) as on March 31, 2026 — retained by Anil Mehta, now in the Public category; other 14 members NIL",
-     "promoter_group_holds": "not stated in the filings; to be given effect in the shareholding pattern from the immediate succeeding quarter",
-     "who_controls": "WestBridge Crossover Fund, LLC with Aravali Investment Holdings remain the promoters; outgoing promoters confirm continuing compliance with Regulation 31A(4), including not exercising control",
-     "source": "Postal ballot result by remote e-voting, June 24, 2026, as intimated on June 25, 2026"
+     "earlier_promoter_holds": "1.44%",
+     "promoter_group_holds": "not stated",
+     "who_controls": "WestBridge",
+     "source": "Exchange intimation, 25 Jun 2026"
     },
     {
      "date": "2026-06-25",
-     "event": "Company intimates exchanges of shareholder approval and lists the 15 members reclassified from Promoter/Promoter Group to Public; results and scrutinizer's report uploaded.",
-     "leg": "completion",
+     "event": "The company told the exchanges that shareholders had approved the reclassification.",
+     "leg": "reclassification of promoters",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "1.44% as on March 31, 2026 — Anil Mehta, as a public shareholder; other 14 NIL",
+     "earlier_promoter_holds": "1.44%",
      "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "Exchange filing, June 25, 2026 — General Updates (Reg 30 and Reg 31A)"
+     "who_controls": "WestBridge",
+     "source": "Exchange intimation, 25 Jun 2026"
     },
     {
      "date": "2026-06-30",
-     "event": "First quarter-end after approval: promoter and promoter group holding in the register falls to 46.05% as the reclassified holders are excluded.",
+     "event": "The NSE register showed promoter and group at 46.05%, against 47.54% on 31 March 2026.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "not stated",
      "promoter_group_holds": "46.05%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended June 30, 2026 (exchange fact)"
+     "who_controls": "WestBridge",
+     "source": "NSE shareholding register, 30 Jun 2026"
     },
     {
      "date": "2026-09-30",
-     "event": "Quarter-end shareholding register: promoter and promoter group (WestBridge/Aravali) hold 45.91%.",
+     "event": "The NSE register showed promoter and group at 45.91%.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not stated",
+     "earlier_promoter_holds": "45.91%",
      "promoter_group_holds": "45.91%",
-     "who_controls": "",
-     "source": "NSE shareholding register, quarter ended September 30, 2026 (exchange fact)"
+     "who_controls": "WestBridge",
+     "source": "NSE shareholding register, 30 Sep 2026"
     }
    ],
-   "before": "Promoter and promoter group together held 47.71% as on September 30, 2025 and 47.54% as on March 31, 2026 (NSE register). Within that: Mr. Anil Mehta, founder-promoter, 1,570,734 shares = 1.45% (September 30, 2025) / 1.44% (March 31, 2026); WestBridge Crossover Fund, LLC and its wholly owned subsidiary Aravali Investment Holdings as the other promoters — their individual percentages are not stated in these documents; and the other 14 Mehta-family/Crossland/GreenCore promoter-group members plus Biz2Credit, Shoreline Labs and Goldcast all holding NIL. The public shareholding percentage is not stated in the documents.",
-   "after": "WestBridge Crossover Fund, LLC together with Aravali Investment Holdings are the sole promoter and promoter group — their percentage is not stated in these documents, with the promoter-and-group total in the NSE register at 46.05% (June 30, 2026) and 45.91% (September 30, 2026). Mr. Anil Mehta continues to hold the same 1,570,734 shares (1.44% as on March 31, 2026) but as a public shareholder, and the other 14 reclassified family members and Crossland/GreenCore entities hold NIL. No shares changed hands and no consideration was paid at any step.",
-   "still_to_come": "The shareholders' resolution requires the company to give effect to the reclassification in the shareholding pattern from the immediate succeeding quarter under Regulation 31 and to comply with the SEBI Takeover, Insider Trading and other applicable regulations; it is also stated as 'subject to necessary approvals from such statutory authorities as may be necessary' — no specific pending approval or date is named. The outgoing promoters must continue to meet Regulation 31A(3)(b)(i)-(iii) conditions at all times and conditions (iv)-(v) for at least three years from reclassification, failing which they are automatically reclassified back to the promoter group. The position of Biz2Credit Inc., Shoreline Labs Inc. and Goldcast Inc. (requests of January 30, 2026; Goldcast covered by the May 21, 2026 exchange no-objection but not named in the June 24, 2026 shareholders' resolution) is not stated."
+   "before": "WestBridge 46.26% and Anil Mehta 1.45% were promoters; promoter and group totalled 47.71% at 30 September 2025. Public holding: not stated.",
+   "after": "WestBridge is sole promoter with 45.91%, the promoter-and-group total at 30 September 2026. Anil Mehta's 1,570,734 shares (1.44%) now count as public. Public holding: not stated.",
+   "still_to_come": "None for Anil Mehta's group. The outcome of WestBridge's request for Biz2Credit and Shoreline Labs is not stated; Goldcast has exchange no-objection but was not in the shareholder resolution. No dates given."
   }
  },
  "AWL::structure": {
@@ -66490,493 +66346,409 @@
   }
  },
  "RBLBANK::structure": {
-  "stamp": "740e26b94d63c2f74455022e93138526",
+  "stamp": "5d836beda2455480afec7a49b9358062",
   "answer": {
-   "structure": "The change of control was a primary-capital deal, not a sale by any seller: RBL Bank had no promoter, and under an Investment Agreement dated 18 October 2025 Emirates NBD Bank (P.J.S.C.) agreed to subscribe, by way of preferential issue on a private placement basis, to up to 959,045,636 new equity shares at INR 280 — equal to 60% of the post-issue paid-up capital (maximum aggregate INR 268,532,778,080; ~USD 3bn per the joint press release). Because the subscription triggered Regulations 3(1) and 4 of the SEBI (SAST) Regulations, ENBD had to run a mandatory open offer for up to 415,586,443 shares (26.00% of the Expanded Voting Share Capital) at INR 280 plus INR 2.38 applicable interest first; that offer ran 1–12 June 2026 and received nil tenders, so no existing shares changed hands and the allotment was not scaled down for the 75% MPS Cap or the 74% Foreign Shareholding Threshold. On 18 June 2026, within 15 working days of the tendering period closing and after the last statutory approval (DPIIT, 14 May 2026), RBL Bank allotted 929,134,820 shares to ENBD, which became 60.00% of the enlarged capital; the 100%-public register was diluted to 619,423,213 shares (40%) and ENBD acquired control and was classified as promoter. Only the amalgamation of ENBD's three India branches into RBL Bank, approved by both boards on 18 October 2025, remains outstanding.",
+   "structure": "RBL Bank issued 929,134,820 new shares to Emirates NBD at ₹280 in a preferential issue, taking it from nil to 60.00% and diluting public shareholders from 100% to 40%. The mandatory 26% open offer at ₹282.38 ran first and drew no tenders. Merging Emirates NBD's India branches into RBL Bank was to follow.",
    "legs": [
     {
      "leg": "preferential issue",
-     "from": "RBL Bank Limited (fresh issue of new equity shares by the Target Company; no existing holder sold)",
-     "to": "Emirates NBD Bank (P.J.S.C.)",
-     "shares": "929,134,820 Equity Shares allotted (against up to 959,045,636 Subscription Shares approved, or such lower number equal to 60% of paid-up capital on consummation)",
-     "pct_of_capital": "60.00% of the total paid-up share capital of the Target Company",
-     "price": "INR 280 per equity share (Subscription Price; floor price under Reg. 164(1) SEBI ICDR and registered-valuer fair value both INR 277.61; Relevant Date 13 October 2025)",
-     "value": "maximum aggregate of INR 268,532,778,080 approved under the Investment Agreement / EGM resolution; the joint press release describes a primary infusion of approximately USD 3bn (~INR 26,850 crore). Rupee value of the 929,134,820 shares actually allotted: not stated",
+     "from": "RBL Bank (new shares)",
+     "to": "Emirates NBD",
+     "shares": "929,134,820",
+     "pct_of_capital": "60.00%",
+     "price": "₹280",
+     "value": "₹26,016 crore",
      "status": "completed",
-     "waits_on": "none now (completed). It had waited on: shareholder approval by special resolution (EGM notice for 12 November 2025, including authorised capital increase to INR 1,800 crore); conditions precedent in the Investment Agreement; and the Required Statutory Approvals — RBI Approvals (incl. prior written consent to hold up to 74% and not below 51%, AoA/MoA amendments, nominee directors, dispensation from the dilution/glide-path in the Acquisition Guidelines), CCI Approval, Dual Presence Approval, CBUAE Approval, DPIIT Approval (received 14 May 2026, the last of them), Foreign Shareholding Restriction Approval, and SEBI/NSDL/CDSL change-in-control approvals for the Bank's banker-to-an-issue, merchant banker and depository participant licences; plus the 75% MPS Cap and 74% Foreign Shareholding Threshold, and allotment within 15 days of closure of the open offer tendering period"
+     "waits_on": "none"
     },
     {
      "leg": "open offer",
-     "from": "Public Shareholders of RBL Bank Limited",
-     "to": "Emirates NBD Bank (P.J.S.C.)",
-     "shares": "up to 415,586,443 Offer Shares proposed; Nil tendered and Nil accepted",
-     "pct_of_capital": "26.00% of the Expanded Voting Share Capital proposed; actual 0.00%",
-     "price": "INR 282.38 per Offer Share, being Offer Price INR 280.00 plus Applicable Interest INR 2.38 (10.00% p.a. for the delay, as directed by SEBI)",
-     "value": "up to INR 117,353,299,774.34 assuming full acceptance (INR 116,364,204,040 consideration plus INR 989,095,734.34 interest); actual Nil",
+     "from": "public shareholders",
+     "to": "Emirates NBD",
+     "shares": "0",
+     "pct_of_capital": "0.00%",
+     "price": "₹282.38",
+     "value": "nil",
      "status": "lapsed or nil",
-     "waits_on": "none now (closed with nil tenders). It was a mandatory offer under Regulations 3(1) and 4, not conditional and with no minimum acceptance; it had waited on SEBI's observations on the Draft Letter of Offer (received 13 April 2026) and the Required Statutory Approvals (all received as on the Letter of Offer date, the last being DPIIT on 14 May 2026)"
+     "waits_on": "none"
     },
     {
-     "leg": "scheme of arrangement",
-     "from": "Emirates NBD Bank (P.J.S.C.) India branches (Mumbai, Chennai, Gurugram)",
-     "to": "RBL Bank Limited",
+     "leg": "other",
+     "from": "Emirates NBD (India branches)",
+     "to": "RBL Bank",
      "shares": "not stated",
      "pct_of_capital": "not stated",
      "price": "not stated",
      "value": "not stated",
      "status": "pending",
-     "waits_on": "approved by both boards on 18 October 2025 as required by RBI guidelines; expected to be completed after execution of the preferential issuance into RBL Bank. No date or further conditions stated"
+     "waits_on": "not stated; expected after the preferential issue"
     }
    ],
    "timeline": [
     {
      "date": "2025-10-13",
-     "event": "Relevant Date for pricing the preferential issue under Chapter V of SEBI ICDR Regulations; floor price determined at INR 277.61 per equity share.",
-     "leg": "other",
+     "event": "Relevant date for pricing the preferential issue; the floor price was worked out at ₹277.61 per share.",
+     "leg": "preferential issue",
      "moved": "none",
-     "price": "INR 277.61 (floor price)",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "no promoter; Bank widely held and professionally managed",
-     "source": "EGM notice filed 20 October 2025 (shareholders meeting)"
+     "price": "₹277.61",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "EGM Notice, 20 Oct 2025"
     },
     {
      "date": "2025-10-18",
-     "event": "Boards of Emirates NBD and RBL Bank approved definitive agreements for ENBD to take a controlling stake via ~USD 3bn primary infusion, and the India-branch amalgamation.",
+     "event": "Boards of Emirates NBD and RBL Bank approved the 60% preferential issue and the merger of Emirates NBD's India branches.",
      "leg": "board approval",
      "moved": "none",
-     "price": "INR 280 per share (preferential issue)",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "no promoter; Bank widely held and professionally managed",
-     "source": "18 October 2025 joint press release; post-offer advertisement (ENBD board meeting of 18 October 2025)"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Joint Press Release, 18 Oct 2025"
     },
     {
      "date": "2025-10-18",
-     "event": "Investment Agreement executed between ENBD and RBL Bank: ENBD to subscribe up to 959,045,636 shares, equal to 60% of paid-up capital, at INR 280 per share.",
+     "event": "Emirates NBD and RBL Bank signed the investment agreement for up to 959,045,636 new shares at ₹280.",
      "leg": "agreement signed",
      "moved": "none",
-     "price": "INR 280 per share",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "no promoter; Bank widely held and professionally managed",
-     "source": "Public Announcement dated 18 October 2025; EGM notice dated 20 October 2025"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Public Announcement, 18 Oct 2025"
     },
     {
      "date": "2025-10-18",
-     "event": "Public Announcement of the mandatory open offer for up to 415,586,443 shares (26.00% of Expanded Voting Share Capital) at INR 280, triggered by the Investment Agreement.",
+     "event": "Emirates NBD announced a mandatory open offer for up to 415,586,443 shares, 26% of expanded voting capital, at ₹280.",
      "leg": "public announcement",
      "moved": "none",
-     "price": "INR 280 per Offer Share",
-     "incoming_owner_holds": "Nil (0.00%) before the agreements/Public Announcement",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "no promoter; Bank widely held and professionally managed",
-     "source": "Public Announcement dated 18 October 2025, filed with exchanges 18 and 20 October 2025"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Public Announcement, 18 Oct 2025"
     },
     {
      "date": "2025-10-20",
-     "event": "EGM notice filed: members to approve raising authorised capital to INR 1,800 crore and the preferential issue to ENBD; EGM fixed for 12 November 2025.",
+     "event": "RBL Bank sent shareholders the notice of an EGM on 12 November 2025.",
      "leg": "other",
      "moved": "none",
-     "price": "INR 280 per Subscription Share",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "",
-     "source": "20 October 2025 shareholders meeting filing (EGM notice)"
-    },
-    {
-     "date": "2025-10-27",
-     "event": "Detailed Public Statement for the open offer issued by J.P. Morgan India on behalf of ENBD; Expanded Voting Share Capital defined as 1,598,409,393 shares.",
-     "leg": "open offer",
-     "moved": "none",
-     "price": "INR 280 per Offer Share",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "",
-     "source": "Detailed Public Statement dated 27 October 2025"
+     "price": "",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "EGM Notice, 20 Oct 2025"
     },
     {
      "date": "2025-10-28",
-     "event": "Detailed Public Statement published in Financial Express (all editions), Jansatta (all editions) and Tarun Bharat Kolhapur; Mumbai edition published 29 October 2025.",
+     "event": "The detailed public statement, dated 27 October, was published in newspapers; the Mumbai Tarun Bharat edition followed on 29 October.",
      "leg": "open offer",
      "moved": "none",
-     "price": "INR 280 per Offer Share",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "",
-     "source": "RBL Bank general update filed 28 October 2025 (newspaper publication of DPS)"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Detailed Public Statement, 28 Oct 2025"
     },
     {
      "date": "2025-11-03",
-     "event": "SEC Corrigendum to the Public Announcement and Detailed Public Statement issued (published 4 November 2025).",
-     "leg": "other",
+     "event": "A corrigendum (the SEC Corrigendum) to the public announcement and detailed public statement was issued.",
+     "leg": "open offer",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "",
-     "source": "Corrigendum dated 3 November 2025, as listed in the Letter of Offer and post-offer advertisement"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Corrigendum, 2 Feb 2026"
     },
     {
      "date": "2025-11-04",
-     "event": "Draft Letter of Offer filed with SEBI (last date for filing per the offer schedule).",
+     "event": "The draft letter of offer was issued for SEBI's review.",
      "leg": "open offer",
      "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 30 September 2025)",
-     "who_controls": "",
-     "source": "Draft Letter of Offer dated 4 November 2025; schedule of activities in the Letter of Offer"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Letter of Offer, 22 May 2026"
     },
     {
      "date": "2025-11-12",
-     "event": "EGM convened to pass the ordinary resolution on authorised capital and the special resolution approving the preferential issue to ENBD; voting outcome not stated in the documents.",
+     "event": "EGM was called for this date to approve higher authorised capital and the preferential issue; the result is not stated.",
      "leg": "shareholder approval",
      "moved": "none",
-     "price": "INR 280 per Subscription Share",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 December 2025)",
-     "who_controls": "",
-     "source": "EGM notice filed 20 October 2025 (remote e-voting 7–11 November 2025; cut-off date 5 November 2025)"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "EGM Notice, 20 Oct 2025"
     },
     {
      "date": "2025-11-18",
-     "event": "RBL Bank applied to Metropolitan Stock Exchange to surrender its Stock Broker Licence ahead of the change in control.",
+     "event": "RBL Bank applied to the Metropolitan Stock Exchange to surrender its stock broker licence.",
      "leg": "other",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 December 2025)",
-     "who_controls": "",
-     "source": "RSA Corrigendum dated 2 February 2026 (filed 3 February 2026)"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Corrigendum, 2 Feb 2026"
     },
     {
      "date": "2025-11-19",
-     "event": "Last date for a competing offer; no competing offer was made.",
-     "leg": "other",
+     "event": "The last date for a competing offer passed; no competing offer was made.",
+     "leg": "open offer",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 December 2025)",
-     "who_controls": "",
-     "source": "Schedule of activities in the Letter of Offer dated 22 May 2026"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Letter of Offer, 22 May 2026"
     },
     {
      "date": "2026-01-23",
-     "event": "RBL Bank applied to SEBI for change-in-control approval for its banker-to-an-issue and merchant banker licences, and to CDSL and NSDL for no-objection on its DP licence.",
+     "event": "RBL Bank applied to SEBI, CDSL and NSDL for change-in-control approvals on its intermediary licences.",
      "leg": "other",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 December 2025)",
-     "who_controls": "",
-     "source": "RSA Corrigendum dated 2 February 2026 (filed 3 February 2026)"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Corrigendum, 2 Feb 2026"
     },
     {
      "date": "2026-02-02",
-     "event": "RSA Corrigendum issued (published 3 February 2026) adding the SEBI, NSDL and CDSL change-in-control approvals to the Required Statutory Approvals.",
-     "leg": "other",
+     "event": "A corrigendum added the SEBI, CDSL and NSDL change-in-control approvals to the required statutory approvals.",
+     "leg": "open offer",
      "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Corrigendum dated 2 February 2026, filed by RBL Bank 3 February 2026"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Corrigendum, 2 Feb 2026"
     },
     {
      "date": "2026-04-01",
-     "event": "RBI letter to ENBD advising revised board composition requirements, requiring RBI and shareholder approvals for amendment of RBL Bank's articles of association.",
-     "leg": "regulatory approval",
+     "event": "RBI wrote to Emirates NBD advising revised board composition requirements, which needed changes to RBL Bank's articles.",
+     "leg": "other",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "J.P. Morgan update filed 22 April 2026"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Manager's update, 22 Apr 2026"
     },
     {
      "date": "2026-04-11",
-     "event": "April Corrigendum to the Public Announcement, Detailed Public Statement and Draft Letter of Offer issued.",
-     "leg": "other",
+     "event": "A further corrigendum (the April Corrigendum) to the offer documents was issued.",
+     "leg": "open offer",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "April Corrigendum dated 11 April 2026, as listed in the Letter of Offer"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Letter of Offer, 22 May 2026"
     },
     {
      "date": "2026-04-13",
-     "event": "SEBI's final observation letter on the Draft Letter of Offer received (ref. I/9254/2026); dispatch of the Letter of Offer made contingent on the last statutory approval.",
+     "event": "SEBI issued its final observations on the draft letter of offer.",
      "leg": "regulatory approval",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "J.P. Morgan filing of 22 April 2026; schedule of activities in the Letter of Offer"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Manager's update, 22 Apr 2026"
     },
     {
      "date": "2026-04-22",
-     "event": "SEBI granted an extension for the open offer and directed interest at 10.00% p.a. for the delay; DPIIT, RBI/shareholder AoA and SEBI licence approvals still awaited.",
+     "event": "SEBI allowed an extension with 10% annual interest for delay; DPIIT, RBI, shareholder and SEBI change-in-control approvals were still awaited.",
      "leg": "regulatory approval",
      "moved": "none",
-     "price": "INR 280 plus interest at 10.00% p.a.",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "SEBI email dated 22 April 2026, cited in the Letter of Offer; J.P. Morgan open-offer update filed 22 April 2026"
+     "price": "",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Letter of Offer, 22 May 2026"
     },
     {
      "date": "2026-05-14",
-     "event": "DPIIT Approval received — the last of the Required Statutory Approvals for the Underlying Transaction and the open offer.",
+     "event": "DPIIT approval, the last of the required statutory approvals, was received.",
      "leg": "regulatory approval",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Letter of Offer dated 22 May 2026, risk factor 1.4"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Letter of Offer, 22 May 2026"
     },
     {
      "date": "2026-05-15",
-     "event": "Identified Date for the open offer; public shareholders held 618,700,280 shares, being 100% of the capital at that date.",
+     "event": "Identified Date for the open offer; public shareholders held 618,700,280 shares, 100% of the capital.",
      "leg": "open offer",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Pre-offer advertisement cum corrigendum dated 27 May 2026; post-offer advertisement dated 18 June 2026"
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Post-Offer Advertisement, 18 Jun 2026"
     },
     {
      "date": "2026-05-22",
-     "event": "Letter of Offer issued to public shareholders: INR 282.38 per share (INR 280 offer price plus INR 2.38 applicable interest) for up to 415,586,443 shares.",
+     "event": "The letter of offer was issued, at ₹280 plus ₹2.38 interest per share.",
      "leg": "open offer",
      "moved": "none",
-     "price": "INR 282.38 (INR 280 + INR 2.38 interest)",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Letter of Offer dated 22 May 2026, filed by RBL Bank 22 May 2026"
+     "price": "₹282.38",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Letter of Offer, 22 May 2026"
     },
     {
      "date": "2026-05-25",
-     "event": "Committee of independent directors approved its recommendation that the INR 280 offer price is fair and reasonable; last date for dispatch of the Letter of Offer.",
-     "leg": "other",
+     "event": "RBL Bank's committee of independent directors found the ₹280 offer price fair and reasonable; published 26 May.",
+     "leg": "open offer",
      "moved": "none",
-     "price": "INR 280 per Offer Share",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Pre-offer advertisement cum corrigendum dated 27 May 2026 (filed 29 May 2026)"
-    },
-    {
-     "date": "2026-05-26",
-     "event": "IDC recommendation published in the newspapers in which the Detailed Public Statement was published.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Pre-offer advertisement cum corrigendum dated 27 May 2026"
+     "price": "₹280",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Pre-Offer Advertisement, 27 May 2026"
     },
     {
      "date": "2026-05-27",
-     "event": "Pre-offer advertisement cum corrigendum issued under Regulation 18(7), published 28 May 2026; confirmed offer price, interest and tendering dates.",
+     "event": "The pre-offer advertisement cum corrigendum was issued; it was published on 28 May.",
      "leg": "open offer",
      "moved": "none",
-     "price": "INR 282.38 (INR 280 + INR 2.38 interest)",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Pre-offer advertisement cum corrigendum dated 27 May 2026, filed 29 May 2026"
-    },
-    {
-     "date": "2026-05-29",
-     "event": "Open offer opening public announcement published; last date for upward revision of offer price or size passed with no revision.",
-     "leg": "open offer",
-     "moved": "none",
-     "price": "INR 282.38 (unrevised)",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "0.0% (NSE register, 31 March 2026)",
-     "who_controls": "",
-     "source": "Revised schedule of activities in the Letter of Offer dated 22 May 2026"
+     "price": "₹282.38",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Pre-Offer Advertisement, 27 May 2026"
     },
     {
      "date": "2026-06-01",
-     "event": "Open offer opens (tendering period commences); daily escrow disclosures from 1 to 12 June 2026 each reported nil shares tendered.",
+     "event": "The open offer's tendering period opened.",
      "leg": "open offer",
      "moved": "none",
-     "price": "INR 282.38 (INR 280 + INR 2.38 interest)",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "J.P. Morgan daily tendering disclosures filed 1–15 June 2026; Letter of Offer schedule"
+     "price": "₹282.38",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Post-Offer Advertisement, 18 Jun 2026"
     },
     {
      "date": "2026-06-12",
-     "event": "Open offer closes; escrow demat account statement at 21:14 showed 0 (nil) shares tendered, 0.00% of the offer size.",
-     "leg": "open offer",
-     "moved": "none (nil shares tendered)",
-     "price": "INR 282.38",
-     "incoming_owner_holds": "Nil (0.00%)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "not stated",
-     "who_controls": "",
-     "source": "J.P. Morgan tendering disclosure dated 12 June 2026 (filed 15 June 2026)"
-    },
-    {
-     "date": "2026-06-18",
-     "event": "Open offer result: nil shares tendered, nil accepted; consideration nil; payment of consideration not applicable.",
+     "event": "The open offer closed with no shares tendered.",
      "leg": "open offer",
      "moved": "none",
-     "price": "INR 282.38 (payable had shares been tendered)",
-     "incoming_owner_holds": "60.00% after the same day's preferential allotment",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "60.0% (NSE register, 18 June 2026)",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "Post-offer advertisement dated 18 June 2026 and issue summary document (filed 19 June 2026)"
+     "price": "₹282.38",
+     "incoming_owner_holds": "0.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "0.00%",
+     "who_controls": "no promoter",
+     "source": "Manager's tender disclosure, 12 Jun 2026"
     },
     {
      "date": "2026-06-18",
-     "event": "Preferential allotment: RBL Bank issued 929,134,820 Subscription Shares to ENBD at INR 280 under the Investment Agreement, being 60.00% of total paid-up capital.",
+     "event": "RBL Bank allotted 929,134,820 new shares to Emirates NBD under the preferential issue; public shareholders fell to 40%.",
      "leg": "preferential issue",
-     "moved": "929,134,820 new shares issued, 60.00% of the total paid-up share capital",
-     "price": "INR 280 per equity share",
-     "incoming_owner_holds": "60.00% (929,134,820 shares)",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter; public shareholders diluted to 619,423,213 shares (40%)",
-     "promoter_group_holds": "60.0% (NSE register, 18 June 2026)",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "Post-offer advertisement dated 18 June 2026 (filed 19 June 2026)"
+     "moved": "929,134,820 shares (60.00%)",
+     "price": "₹280",
+     "incoming_owner_holds": "60.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "60.00%",
+     "who_controls": "Emirates NBD",
+     "source": "Post-Offer Advertisement, 18 Jun 2026"
     },
     {
      "date": "2026-06-18",
-     "event": "Pursuant to the open offer and preferential issue, ENBD acquired control of RBL Bank and became its promoter under the SEBI LODR Regulations.",
+     "event": "Emirates NBD acquired control of RBL Bank and became its promoter.",
      "leg": "classification as promoter",
-     "moved": "none (status change)",
-     "price": "",
-     "incoming_owner_holds": "60.00%",
-     "outgoing_owner_holds": "not applicable — there was no outgoing promoter to reclassify",
-     "promoter_group_holds": "60.0% (NSE register, 18 June 2026)",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.), as promoter and in control",
-     "source": "Post-offer advertisement dated 18 June 2026, Note 2(iv) (filed 19 June 2026)"
-    },
-    {
-     "date": "2026-06-19",
-     "event": "Post-offer advertisement published in newspapers and issue summary document filed: post-offer holding of acquirer 929,134,820 shares (60.00%), public 40%.",
-     "leg": "completion",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "60.00%",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "60.0% (NSE register, 18 June 2026)",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "19 June 2026 filings by J.P. Morgan and RBL Bank (post-offer advertisement, issue summary document)"
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "60.00%",
+     "who_controls": "Emirates NBD",
+     "source": "Post-Offer Advertisement, 18 Jun 2026"
     },
     {
-     "date": "2026-06-29",
-     "event": "Last date for payment of consideration under the Letter of Offer; not applicable as no shares were tendered.",
+     "date": "2026-06-18",
+     "event": "The post-offer advertisement confirmed nil shares tendered and accepted; it was published on 19 June.",
      "leg": "open offer",
      "moved": "none",
-     "price": "",
+     "price": "₹282.38",
      "incoming_owner_holds": "60.00%",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "60.0%",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "Post-offer advertisement dated 18 June 2026; Letter of Offer schedule"
-    },
-    {
-     "date": "2026-06-30",
-     "event": "Quarter-end shareholding: promoter and promoter group (ENBD) 60.0% of the capital.",
-     "leg": "other",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "60.0%",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "60.0% (NSE register, 30 June 2026)",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "NSE shareholding register, quarter ended 30 June 2026"
-    },
-    {
-     "date": "2026-07-06",
-     "event": "Last date under the offer schedule for publication of the post open offer public announcement; it had already been published on 19 June 2026.",
-     "leg": "open offer",
-     "moved": "none",
-     "price": "",
-     "incoming_owner_holds": "60.00%",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "60.0%",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "Revised schedule of activities in the Letter of Offer dated 22 May 2026"
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "60.00%",
+     "who_controls": "Emirates NBD",
+     "source": "Post-Offer Advertisement, 18 Jun 2026"
     },
     {
      "date": "2026-07-17",
-     "event": "Board approved the 83rd AGM notice, including appointment of five ENBD nominees as non-executive non-independent directors and higher borrowing limits.",
+     "event": "RBL Bank's board approved the AGM notice seeking shareholder approval for five Emirates NBD nominee directors.",
      "leg": "board approval",
      "moved": "none",
      "price": "",
-     "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "not stated",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "Outcome of Board Meeting filed 17 July 2026"
+     "incoming_owner_holds": "60.00%",
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "60.00%",
+     "who_controls": "Emirates NBD",
+     "source": "Board Meeting Outcome, 17 Jul 2026"
     },
     {
      "date": "2026-09-30",
-     "event": "Quarter-end shareholding: promoter and promoter group holding 59.88%, marginally below 60% on the enlarged share count.",
+     "event": "The exchange shareholding register showed promoter and promoter group at 59.88%; the reason for the change is not stated.",
      "leg": "other",
-     "moved": "none stated",
+     "moved": "none",
      "price": "",
      "incoming_owner_holds": "59.88%",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "59.88% (NSE register, 30 September 2026)",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "NSE shareholding register, quarter ended 30 September 2026"
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "59.88%",
+     "who_controls": "Emirates NBD",
+     "source": "NSE shareholding register"
     },
     {
      "date": "2026-10-12",
-     "event": "Q2 FY27 results filed; RBL Bank's results carry the legend \"Subsidiary of Emirates NBD Bank P.J.S.C.\", paid-up capital INR 155,164 lakh, CAR 30.10%.",
+     "event": "RBL Bank's board approved September-quarter results; the bank is styled a subsidiary of Emirates NBD.",
      "leg": "other",
      "moved": "none",
      "price": "",
      "incoming_owner_holds": "not stated",
-     "outgoing_owner_holds": "not applicable — the Bank had no promoter",
-     "promoter_group_holds": "not stated",
-     "who_controls": "Emirates NBD Bank (P.J.S.C.)",
-     "source": "Outcome of Board Meeting filed 12 October 2026 (Q2/H1 FY27 unaudited results)"
+     "earlier_promoter_holds": "no promoter",
+     "promoter_group_holds": "59.88%",
+     "who_controls": "Emirates NBD",
+     "source": "Board Meeting Outcome, 12 Oct 2026"
     }
    ],
-   "before": "No promoter at all: the Bank was \"widely held and professionally managed\" (18 October 2025 joint press release), and the NSE register shows promoter and promoter group at 0.0% on 30 September 2025, 31 December 2025 and 31 March 2026. Public shareholders therefore held 100% — 613,388,654 equity shares outstanding on the date of the Public Announcement (18 October 2025), and 618,700,280 shares (100%) as on the Identified Date, 15 May 2026. Emirates NBD held Nil (0.00%) before the agreements and Public Announcement, and acquired nothing between the Detailed Public Statement and the offer closing (Nil, 0.00%). No individual public holder's percentage is given in these documents.",
-   "after": "Emirates NBD Bank (P.J.S.C.) holds 929,134,820 equity shares = 60.00% of the total paid-up capital, as promoter and in control from 18 June 2026; public shareholders hold 619,423,213 shares = 40% (shareholding as on 18 June 2026, the date of issuance of the Subscription Shares). The NSE register shows promoter and promoter group at 60.0% on 18 June 2026 and 30 June 2026 and 59.88% on 30 September 2026. The documents state no scale-down was applied: the 75% MPS Cap and 74% Foreign Shareholding Threshold were not reached because nil shares were tendered in the open offer. RBL Bank's results from 12 October 2026 are issued over the legend \"Subsidiary of Emirates NBD Bank P.J.S.C.\", with paid-up equity capital of INR 155,164 lakh and capital adequacy of 30.10% at 30 September 2026.",
-   "still_to_come": "(1) Amalgamation of ENBD's three India branches (Mumbai, Chennai, Gurugram) with and into RBL Bank, approved by both boards on 18 October 2025 as required by RBI guidelines and expected to be completed after execution of the preferential issuance; no completion date, consideration or share impact is stated and no document here reports it done. (2) Shareholder approval of the appointments of the five ENBD nominee directors and of Mr. Suryanarayan Subramanian, approved by the board for the 83rd AGM on 17 July 2026; the AGM date and outcome are not stated. (3) The RBI-advised amendment of the articles of association for the revised board composition, for which RBI and shareholder approvals were listed as awaited on 22 April 2026; the Letter of Offer of 22 May 2026 states all Required Statutory Approvals had been received, but no document here reports the AoA amendment itself as completed. Nothing further is outstanding on the preferential issue (completed 18 June 2026) or the open offer (closed 12 June 2026 with nil tenders; payment of consideration not applicable)."
+   "before": "No promoter (0.00%). Public shareholders held 100%: 613,388,654 shares at the public announcement, 618,700,280 on 15 May 2026. Emirates NBD held nil.",
+   "after": "Emirates NBD, sole promoter, held 929,134,820 shares (60.00%) and public shareholders 619,423,213 shares (40%) on 18 June 2026. Voting rights capped at 26%. Promoter holding was 59.88% at 30 September 2026.",
+   "still_to_come": "Merger of Emirates NBD's India branches into RBL Bank, expected after the preferential issue; date not stated. Shareholder vote on five Emirates NBD nominee directors at the 83rd AGM; date and result not stated."
   }
  },
  "SAMMAANCAP::structure": {
