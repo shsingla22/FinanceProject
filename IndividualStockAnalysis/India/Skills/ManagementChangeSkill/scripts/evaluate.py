@@ -23,6 +23,8 @@ detector did not decide:
   E7 labelled set  a hand-labelled sample of filings (`evals/labelled_filings.csv`):
                    precision and recall of the mechanical flag and of the
                    final list
+  E10 listing      every reported company still trades (price files); the
+                   companies left out; filings that speak of delisting
   E8 quotes        every reported change: names and quote found in the documents
 
 Writes MANAGEMENT_CHANGE_EVAL.md and _eval.json beside the report. Exit code
@@ -55,6 +57,11 @@ HEAD_ROLE_RX = re.compile(r"chief\s+executive|\bc\.?e\.?o\b|managing\s+director|
 HEAD_EVENT_RX = re.compile(r"(?<!re-)(?<!re)appoint|resign|cessation|retire|superannuat|demise|step\w*\s+down|elevat|relinquish|takes?\s+(?:over|charge)|assum", re.I)
 HEAD_NOT_RX = re.compile(r"re-?\s?appoint|independent\s+director|company\s+secretary|subsidiar|auditor|\bdeputy\b|\bdy\.|"
                          r"\bjoint\b|\bjt\.|business|division|operations\b|region", re.I)
+
+
+DELIST_RX = re.compile(r"delisting\s+offer|voluntary\s+delisting|delisting\s+of\s+(?:the\s+)?equity\s+shares|"
+                       r"stand\s+delisted|shall\s+be\s+delisted|will\s+be\s+delisted|delisted\s+from\s+the\s+stock\s+exchange|"
+                       r"\(Delisting\s+of\s+Equity\s+Shares\)\s+Regulations", re.I)
 
 
 def seat_of_headline(h: str) -> str:
@@ -254,10 +261,39 @@ def evaluate(record: dict) -> dict:
     out["E9"] = {"timelines": len(tl), "read": sum(1 for x in tl if x["read"]), "with_steps": sum(1 for x in tl if x["steps"] >= 3),
                  "agree_with_register": sum(1 for x in tl if x["gap"] is not None and x["gap"] <= 2),
                  "differ": [x for x in tl if x["gap"] is not None and x["gap"] > 2], "rows": tl}
+    # ---- E10 listed and trading: the report against the exchange's price files, and the filings' own delisting language
+    reported = sorted(s for s, c in cos.items() if AZ.own_in_scope(c) or AZ.seats_in_scope(c))
+    not_trading = [s for s in reported if (cos[s].get("listing") or {}).get("known") and not cos[s]["listing"].get("trading")]
+    unknown = [s for s in reported if not (cos[s].get("listing") or {}).get("known")]
+    left = [{"symbol": s, "company": c.get("company", ""), "why": AZ.left_out(c)} for s, c in sorted(cos.items()) if AZ.left_out(c)
+            and ((c.get("ownership") or {}).get("verdict") in AZ.REPORT_OWNERSHIP
+                 or any(not ch.get("dropped") and ch.get("group") in scope for ch in c.get("seat_changes", [])))]
+    own_syms = {s for s, c in cos.items() if (c.get("ownership") or {}).get("verdict") in AZ.REPORT_OWNERSHIP}
+    said = defaultdict(list)                              # filings of those companies that speak of delisting
+    for r in M.load_filings(today, days + AZ.LEAD_DAYS):
+        if r["symbol"] not in own_syms:
+            continue
+        try:
+            text = Path(r["text_path"]).read_text(errors="replace")
+        except OSError:
+            continue
+        m = DELIST_RX.search(r["headline"] + "\n" + text)
+        if m:
+            said[r["symbol"]].append({"date": r["date"], "ann_id": r["ann_id"],
+                                      "passage": " ".join((r["headline"] + "\n" + text)[max(0, m.start() - 110):m.end() + 130].split())})
+    delist = [{"symbol": s, "filings": len(v), "first": min(x["date"] for x in v), "passage": sorted(v, key=lambda x: x["date"])[-1]["passage"],
+               "read_as": (cos[s].get("ownership") or {}).get("listing_after", "") or "not stated",
+               "in_report": bool(AZ.own_in_scope(cos[s])), "reviewed": rev.get(("E10", s), "")} for s, v in sorted(said.items())]
+    lst = next(((c.get("listing") or {}) for c in cos.values() if (c.get("listing") or {}).get("known")), {})
+    out["E10"] = {"price_files_to": lst.get("as_of", ""), "sessions": lst.get("sessions", 0), "reported_companies": len(reported),
+                  "reported_trading": len(reported) - len(not_trading) - len(unknown), "reported_not_trading": not_trading,
+                  "listing_unknown": len(unknown), "left_out": left, "delisting_language": delist,
+                  "unreviewed": [x["symbol"] for x in delist if x["in_report"] and x["read_as"] != "stays listed" and not x["reviewed"]]}
     out["hard_failures"] = ([f"E2: {len(no_verdict)} major promoter moves without a verdict"] if no_verdict else []) \
         + ([f"E8: only {out['E8']['verified_pct']}% of reported changes verified"] if out["E8"]["verified_pct"] < 90 else []) \
         + ([f"E8: {len(out['E8']['judge_failures'])} judge failures"] if out["E8"]["judge_failures"] else []) \
-        + ([f"E1: {len(out['E1']['unread'])}+ filings never attempted"] if out["E1"]["unread"] else [])
+        + ([f"E1: {len(out['E1']['unread'])}+ filings never attempted"] if out["E1"]["unread"] else []) \
+        + ([f"E10: {len(not_trading)} reported companies are not trading"] if not_trading else [])
     return out
 
 
@@ -291,6 +327,12 @@ def render(ev: dict) -> str:
         A.insert(len(A) - 1, f"| E9 Ownership timelines vs NSE's register | {n['read']} of {n['timelines']} read step by step; {n['with_steps']} with three or more dated steps; "
                              f"the last promoter holding the documents state agrees with the register (within two points) at {n['agree_with_register']}, "
                              f"differs at {len(n['differ'])} |")
+    if e.get("E10"):
+        n = e["E10"]
+        A.insert(len(A) - 1, f"| E10 Listed and trading | " + (f"{n['reported_trading']} of {n['reported_companies']} reported companies traded on NSE in the "
+                             f"{n['sessions']} sessions to {n['price_files_to']}" if n["price_files_to"] else "no price files on hand — not checked")
+                             + f"; {len(n['left_out'])} left out of the report as not listed; {len(n['delisting_language'])} companies with an ownership change "
+                             f"have a filing that speaks of delisting ({len(n['unreviewed'])} not yet reviewed) |")
     A += ["**Hard failures:** " + ("; ".join(e["hard_failures"]) if e["hard_failures"] else "none."), ""]
 
     A += ["## E1 — coverage by category", "", "| Category | Read | No text | Failed | Skipped (size) | Other |", "|---|---:|---:|---:|---:|---:|"]
@@ -345,6 +387,20 @@ def render(ev: dict) -> str:
             f = lambda v: "—" if v is None else f"{v:g}%"                 # noqa: E731
             A.append(f"| **{x['symbol']}** | {x['legs']} | {x['steps']} | {x['shown']} | {x['exchange_rows']} | {f(x['documents_say'])} | {f(x['register_says'])} | "
                      f"{'—' if x['gap'] is None else x['gap']} | {x['reviewed'] or '—'} |")
+    if e.get("E10"):
+        n = e["E10"]
+        A += ["", "## E10 — listed and trading", "",
+              "The report lists only companies still listed and trading. The test is the exchange's own daily price files — a share with no trade in the "
+              "last sessions (under its own symbol or the one its ISIN carries now) is left out — and the ownership documents, when the change itself "
+              "takes the company off the exchange. Below, independently of that reading, every company with an ownership change whose filings speak of "
+              "delisting: the passage is very often about ANOTHER company (a parent in insolvency, a subsidiary), which is why each is read.", ""]
+        A += ["**Left out of the report:** " + ("; ".join(f"{x['symbol']} — {x['why']}" for x in n["left_out"]) if n["left_out"] else "none."), ""]
+        if n["delisting_language"]:
+            A += ["| Company | Filings | Read as | In the report | Latest passage | Reviewed |", "|---|---:|---|---|---|---|"]
+            A += [f"| **{x['symbol']}** | {x['filings']} | {x['read_as']} | {'yes' if x['in_report'] else 'no'} | {x['passage'].replace('|', '/')} | {x['reviewed'] or '—'} |"
+                  for x in n["delisting_language"]]
+        else:
+            A += ["No filing of a company with an ownership change speaks of delisting."]
     if e["E7"].get("wrong"):
         A += ["", "## E7 — labelled changes missed", "", "| Filing | Company | Kind | Note |", "|---|---|---|---|"]
         A += [f"| {w['ann_id']} | {w['symbol']} | {w['kind']} | {w['note']} |" for w in e["E7"]["wrong"]]
@@ -365,7 +421,8 @@ def main() -> None:
                      | {"E1_read_pct": ev["E1"]["read_pct"], "E2_no_verdict": len(ev["E2"]["no_verdict"]),
                         "E2_read_as_none": len(ev["E2"]["read_as_none"]), "E3_others": len(ev["E3"]["others"]),
                         "E4_not_reported": len(ev["E4"]["not_reported"]), "E5_not_reported": len(ev["E5"]["not_reported"]),
-                        "E6_no_text": ev["E6"]["management_filings_without_text"], "E8_verified_pct": ev["E8"]["verified_pct"]}))
+                        "E6_no_text": ev["E6"]["management_filings_without_text"], "E8_verified_pct": ev["E8"]["verified_pct"],
+                        "E10_left_out": len(ev["E10"]["left_out"]), "E10_unreviewed": len(ev["E10"]["unreviewed"])}))
     sys.exit(1 if ev["hard_failures"] else 0)
 
 

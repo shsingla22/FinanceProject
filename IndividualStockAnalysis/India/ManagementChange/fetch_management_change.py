@@ -22,13 +22,17 @@ Five exchange sources, all NSE, for every NiftyTotalMarket constituent:
    independent register a change of ownership must show up in.
 5. The all-filings store itself is refreshed to today first, so the text scan
    of board outcomes, press releases and updates covers the same window.
+6. DAILY PRICE FILES of the last sessions (`Announcements/_bhav_bundles/`)
+   and NSE's equity list (`_nse_equity_list.csv`): whether each share still
+   trades, and the symbol its ISIN carries today — the report lists only
+   companies that are still listed and trading.
 
 Nothing here classifies; `Skills/ManagementChangeSkill/scripts/` does that.
 
 Usage:
   python3 fetch_management_change.py                # 365 days, everything
   python3 fetch_management_change.py --days 400 --no-refresh
-  python3 fetch_management_change.py --only filings|sast|deals|shareholding
+  python3 fetch_management_change.py --only filings|sast|deals|shareholding|prices
 """
 
 from __future__ import annotations
@@ -559,11 +563,20 @@ def fetch_shareholding(members: dict[str, str], workers: int = 4, max_age_days: 
 
 # -------------------------------------------------------------------- run
 
+def fetch_prices(today: dt.date, back: int = 12) -> str:
+    """The exchange's daily price files for the last sessions, and its equity
+    list. Returns 'N sessions to <date>; equity list M rows'."""
+    import demerger_ground_truth as DG
+    got = [d for d in DG.trading_days(today, back) if DG.fetch_bundle(d)]
+    listed = DG.fetch_equity_list()
+    return f"{len(got)} sessions to {max(got).isoformat() if got else 'none'}; equity list {len(listed)} rows"
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=365)
     ap.add_argument("--no-refresh", action="store_true", help="do not refresh the all-filings store first")
-    ap.add_argument("--only", default="", help="filings | sast | deals | shareholding")
+    ap.add_argument("--only", default="", help="filings | sast | deals | shareholding | prices")
     ap.add_argument("--workers", type=int, default=WORKERS)
     ap.add_argument("--ocr-all", action="store_true", help="also OCR scanned takeover disclosures (slow; the Reg 29 feed carries the same facts)")
     ap.add_argument("--retry", default="", help="re-read filings whose status starts with these (comma-separated), "
@@ -587,8 +600,10 @@ def main() -> None:
         out["deals"] = fetch_deals(today, args.days, members)
     if not only or "shareholding" in only:
         out["shareholding"] = fetch_shareholding(members)
+    if not only or "prices" in only:
+        out["prices"] = fetch_prices(today)
     rows = read_csv(LOG) + [out]
-    write_csv(LOG, rows, ["date", "days", "store", "filings", "sast", "deals", "shareholding"])
+    write_csv(LOG, rows, ["date", "days", "store", "filings", "sast", "deals", "shareholding", "prices"])
     print(json.dumps(out))
 
 

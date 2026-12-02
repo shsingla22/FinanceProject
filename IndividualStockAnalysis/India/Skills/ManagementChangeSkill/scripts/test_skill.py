@@ -367,6 +367,10 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     monkeypatch.setattr(M, "shares_outstanding", lambda as_of=None: {})
     monkeypatch.setattr(AZ, "corporate_actions", lambda today, days: {})
     monkeypatch.setattr(T, "price_since", lambda s, a, t: {"available": False})
+    monkeypatch.setattr(T, "trading_statuses", lambda today, sessions=5, reach=45: {
+        "as_of": "2026-11-26", "days": ["2026-11-25", "2026-11-26"],
+        "symbols": {s: {"trading": True, "last_traded": "2026-11-26", "close": 100.0, "series": "EQ", "days_traded": 2} for s in ("CO", "OTHER", "QUIET")}})
+    monkeypatch.setattr(AZ, "current_symbols", lambda: {})
     monkeypatch.setattr(J, "CACHE", tmp_path / "cache.json")
     monkeypatch.setattr(J, "_MEM", None)
     AZ.set_out_dir(tmp_path / "out")
@@ -406,6 +410,10 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
                                              "stake_after": "29%", "who_they_are": "a buyer"}],
                                "control_before": "the Old family", "control_after": "Big Buyer (sole)",
                                "mode": "open offer", "open_offer": {"made": True, "price": "100", "size": "26%", "status": "announced"},
+                               "final_holding": {"outgoing": "Nil (0.00%)", "incoming": "55.00% (on completion)", "staying": "not applicable",
+                                                 "basis": "on completion of the share purchase and the open offer at full acceptance"},
+                               "acquired_by": ["share purchase from the earlier promoter", "open offer to public shareholders"],
+                               "how_acquired": "Big Buyer buys 29% from the old promoters at ₹100 and offers to buy 26% from the public at ₹100.",
                                "control_changes": True, "dates": [], "announced_on": "2026-07-07",
                                "quote": "Big Buyer Limited will acquire control and become the promoter of the Company"})
         return json.dumps({"changes": [
@@ -433,9 +441,21 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     # 1 and 2: only the change of control; the promoter who sold 3% and kept control is read, kept in the CSV, and not listed
     assert "**Incoming owner: Big Buyer Limited** · ultimately the Buyer family · New controlling owner · in progress" in md
     assert "| FY2026 | Rs 900 crore | Rs 80 crore | Rs 500 crore |" in md
-    # section 1's row: the kind of change, who is leaving, staying and arriving — each by its ultimate owner, the vehicle in brackets
-    assert ("| **OTHER** — Other Ltd. | New controlling owner | the Old family (Old Promoter Holdings Private Limited), 55% → 0% | nobody | "
-            "the Buyer family (Big Buyer Limited), 29% | 55.0% → 0.0% | open offer | in progress | 2026-07-07 |") in md
+    # section 1's row: the kind of change; the outgoing promoter and its final holding; the new promoter and its final holding
+    # (each by its ultimate owner, the vehicle in brackets); how the stake was acquired; who stays; the register; the status
+    assert "| Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | How the stake was acquired |" in md
+    assert ("| **OTHER** — Other Ltd. | New controlling owner | the Old family (Old Promoter Holdings Private Limited) | **0%** (was 55%) on completion | "
+            "the Buyer family (Big Buyer Limited) | **55%** on completion | Share purchase (buyout) + Open offer | nobody | 55.0% → 0.0% | "
+            "in progress, first shown 2026-07-07 |") in md
+    # and the same two things in the explanation under it
+    assert ("**Final shareholding:** Outgoing promoter — the Old family (Old Promoter Holdings Private Limited): **0%** (was 55%) on completion; "
+            "New promoter — the Buyer family (Big Buyer Limited): **55%** on completion. "
+            "*Basis: on completion of the share purchase and the open offer at full acceptance.*") in md
+    assert ("**How the stake was acquired:** Share purchase (buyout) + Open offer — Big Buyer buys 29% from the old promoters at ₹100 "
+            "and offers to buy 26% from the public at ₹100.") in md
+    own_csv = list(csv.DictReader(open(tmp_path / "out" / "_ownership_changes.csv")))
+    row = next(r for r in own_csv if r["symbol"] == "OTHER")
+    assert (row["outgoing_final_pct"], row["incoming_final_pct"], row["acquired_by"]) == ("0.0", "55.0", "Share purchase (buyout) + Open offer")
     assert "- **Control:** the Old family → Big Buyer (sole)" in md and "…" not in md.split("## 3.")[0]            # nothing is cut
     assert cos["QUIET"]["ownership"]["verdict"] == "stake_change_no_control_change" and not cos["QUIET"]["has_change"] and "QUIET" not in md.split("---")[0]
     # the structure and the timeline: the legs, then the documents' steps and the exchange's register in one dated order
@@ -449,6 +469,7 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     assert "Shares under the agreement transferred **Control: Big Buyer Limited.**" in tl[2] and "| 2,900 shares (29%) | ₹100 | 29% | 0% | 29% |" in tl[2]
     assert "(was 55.0%)" in tl[3] and "**0.0%**" in tl[3] and "junk without a date" not in md
     assert "**Before:** Old promoters 55%, public 45%" in md and "**Still to come:** The open offer, expected in October 2026." in md
+    assert "**Listed companies only.** Every company below traded on NSE in the 2 sessions to 2026-11-26" in md and "## Left out" not in md
     # 3 and 4: the MD & CEO only — the CFO change is read, kept in the CSV, and not listed
     assert "**Replaces:** Anil Mehta — resignation; last day 2026-06-30" in md and "**Priya Nair** · Managing Director & CEO" in md
     assert "Dev Rao" not in md and "Ravi Shah" not in md
@@ -695,13 +716,13 @@ def test_a_promoter_who_stays_is_never_shown_as_leaving(tmp_path):
     assert o["verdict"] == "new_co_promoter" and o["kind"] == "New co-promoter" and o["leaving"] == [] and o["outgoing_owner"] == {}
     assert "nobody is leaving" in o["looked_through"] and AZ.own_in_scope({"ownership": o})
     # the reading put the founder in BOTH lists: he stays
-    o = _own(tmp_path, text, verdict="change_of_control", leaving=[dict(moopen)], staying=[moopen], arriving=[bcp])
+    o = _own(tmp_path, text, verdict="change_of_control", leaving=[dict(moopen)], staying=[moopen], arriving=[bcp], mode="scheme of arrangement")
     assert o["verdict"] == "new_co_promoter" and o["leaving"] == [] and [x["name"] for x in o["staying"]] == ["Dr. Azad Moopen and family"]
     c = {"symbol": "ASTERDM", "company": "Aster DM Quality Care Ltd.", "own": {"shareholding": {"base": ("2025-09-30", 40.39), "latest": ("2026-09-30", 53.79)}, "filings": []},
          "ownership": {**o, "mode": "scheme of arrangement", "announced_on": "2026-07-01"}, "financials": {}}
     row = AZ.ownership_list([c])[2]
-    assert ("| New co-promoter | nobody | the Moopen family (Dr. Azad Moopen and family), 40.39% → 24.08% | "
-            "Blackstone (BCP Asia II Topco IV Pte. Ltd.), 29.71% | 40.39% → 53.79% |") in row
+    assert ("| New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | Merger / scheme | "
+            "the Moopen family (Dr. Azad Moopen and family), 40.39% → 24.08% | 40.39% → 53.79% |") in row
     block = "\n".join(AZ.structure_block(c))
     assert "- **Leaving as promoter:** nobody" in block and "- **Staying as promoter:** the Moopen family" in block
     # a promoter leaves and nobody arrives (EPL sold to the market; India Shelter's founder reclassified): a promoter exit
@@ -736,15 +757,95 @@ def test_a_promoter_leaving_with_a_small_holding_is_called_out(tmp_path):
     o = _own(tmp_path, "Mr. Anil Mehta was reclassified from promoter to public; WestBridge remains the promoter.", verdict="promoter_exit",
              leaving=[{"name": "Anil Mehta", "ultimate_owner": "Anil Mehta", "stake_before": "1.45%", "stake_after": "1.44% (now held as public)"}],
              staying=[{"name": "WestBridge Crossover Fund, LLC", "ultimate_owner": "WestBridge", "stake_before": "46.26%", "stake_after": "45.91%"}],
-             arriving=[], control_after="WestBridge, sole promoter")
+             arriving=[], control_after="WestBridge, sole promoter", mode="reclassification of promoters")
     assert o["small_exit"] and o["leaving_pct"] == 1.45
     c = {"symbol": "INDIASHLTR", "company": "India Shelter Finance Corporation Ltd.", "own": {"shareholding": {}, "filings": []}, "ownership": o, "financials": {}}
     row = AZ.ownership_list([c])[2]
     assert "Promoter exit — **small holding: the leaving promoter held 1.45%**" in row
-    assert "Anil Mehta, 1.45% → 1.44% (kept, now as a public shareholder)" in row
+    assert "| Anil Mehta | **1.44%** (was 1.45%), kept as a public shareholder | nobody | — | Promoter left by: Reclassification |" in row
+    assert any("**How the promoter left:** Reclassification" in ln for ln in AZ.structure_block(c))
+    akzo = [{"name": "Imperial Chemical Industries Limited", "ultimate_owner": "Akzo Nobel N.V."}, {"name": "Akzo Nobel Coatings International B.V.", "ultimate_owner": "Akzo Nobel N.V."}]
+    assert AZ.owners_names(akzo) == "Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.)" and AZ.owners_names([]) == "nobody"
     note = "**Small holding.** The promoter who left held only 1.45% of the company; the promoter who stays — WestBridge, 46.26% → 45.91% — is unchanged."
     assert any(note in ln for ln in AZ.structure_block(c)) and any(note in ln for ln in AZ.owner_analysis(c))
     # a promoter who leaves with a large holding is not marked
     big = _own(tmp_path, "Epsilon Bidco Pte. Ltd. sold its entire holding.", verdict="promoter_exit",
                leaving=[{"name": "Epsilon Bidco Pte. Ltd.", "ultimate_owner": "Blackstone", "stake_before": "26.4%", "stake_after": "0%"}], staying=[], arriving=[])
     assert not big["small_exit"] and big["leaving_pct"] == 26.4 and AZ.small_note(big) == ""
+
+
+def test_only_companies_still_listed_and_trading_are_reported(monkeypatch):
+    """A company bought out and taken off the exchange is not reported. The
+    test is the exchange's own price files (no trade in the last sessions)
+    and the ownership documents (the change itself delists the company) —
+    never a guess: with no price files, nothing is left out."""
+    ts = {"as_of": "2026-11-26", "days": ["2026-11-25", "2026-11-26"],
+          "symbols": {"LIVE": {"trading": True, "last_traded": "2026-11-26", "close": 13.06, "series": "EQ", "days_traded": 2},
+                      "HALTED": {"trading": False, "last_traded": "", "close": None, "series": "EQ", "days_traded": 0},
+                      "ICICILIFE": {"trading": True, "last_traded": "2026-11-26", "close": 430.0, "series": "EQ", "days_traded": 2}}}
+    live, gone, halted = AZ.listing_of("LIVE", ts), AZ.listing_of("GONE", ts), AZ.listing_of("HALTED", ts)
+    assert live["trading"] and not gone["trading"] and gone["known"] and not halted["trading"]
+    # a changed symbol is not a delisting: the same ISIN trades under its new symbol
+    renamed = AZ.listing_of("ICICIPRULI", ts, {"ICICIPRULI": "ICICILIFE"})
+    assert renamed["trading"] and renamed["traded_as"] == "ICICILIFE" and AZ.listing_of("X", {}) == {"known": False}
+    own = {"verdict": "change_of_control", "listing_after": "stays listed"}
+    seat = [{"group": "CEO/MD", "seat": "CEO", "outgoing": {"name": "A B"}, "incoming": {"name": "C D"}}]
+    assert AZ.own_in_scope({"ownership": own, "listing": live}) and AZ.seats_in_scope({"seat_changes": seat, "listing": live})
+    c = {"ownership": own, "seat_changes": seat, "listing": gone}
+    assert AZ.own_in_scope(c) is None and AZ.seats_in_scope(c) == [] and AZ.left_out(c).startswith("not trading on NSE: no trade in the 2 sessions to 2026-11-26")
+    # the documents say the change takes THIS company off the exchange, though it still trades today
+    d = {"ownership": {"verdict": "change_of_control", "listing_after": "delisting announced or under way", "listing_note": "the acquirer has made a delisting offer"},
+         "listing": live}
+    assert AZ.own_in_scope(d) is None and AZ.left_out(d) == "delisting announced or under way: the acquirer has made a delisting offer"
+    # no price files on hand: unknown is not a reason
+    assert AZ.own_in_scope({"ownership": own, "listing": {"known": False}}) and AZ.left_out({"ownership": own}) == ""
+    # a stake change that is not in the report is not 'left out' of it
+    assert AZ.left_out({"ownership": {"verdict": "stake_change_no_control_change", "listing_after": "delisted"}, "listing": live}) == ""
+
+
+def test_trading_status_reads_the_last_sessions(tmp_path, monkeypatch):
+    monkeypatch.setattr(T, "BUNDLES", tmp_path)
+    head = "MKT,SERIES,SYMBOL,SECURITY,PREV_CL_PR,OPEN_PRICE,HIGH_PRICE,LOW_PRICE,CLOSE_PRICE,NET_TRDVAL,NET_TRDQTY\n"
+    def bundle(day, lines):
+        with zipfile.ZipFile(tmp_path / f"PR{day:%d%m%y}.zip", "w") as z:
+            z.writestr(f"pd{day:%d%m%Y}.csv", head + "".join(lines))
+    bundle(dt.date(2026, 11, 25), ["N,EQ,LIVE,LIVE LTD,10,10,10,10,10.5,100,900\n", "N,EQ,OLD,OLD LTD,5,5,5,5,5,50,40\n"])
+    bundle(dt.date(2026, 11, 26), ["N,EQ,LIVE,LIVE LTD,10,10,10,10,11.0,100,800\n", "N,EQ,HALTED,HALTED LTD,7,7,7,7,7,0,0\n"])
+    bundle(dt.date(2026, 12, 1), ["N,EQ,LATER,LATER LTD,1,1,1,1,1,1,1\n"])
+    ts = T.trading_statuses(dt.date(2026, 11, 26))
+    assert ts["as_of"] == "2026-11-26" and ts["days"] == ["2026-11-25", "2026-11-26"] and "LATER" not in ts["symbols"]       # nothing after the run date
+    assert ts["symbols"]["LIVE"] == {"trading": True, "last_traded": "2026-11-26", "close": 11.0, "series": "EQ", "days_traded": 2}
+    assert ts["symbols"]["OLD"]["last_traded"] == "2026-11-25" and not ts["symbols"]["HALTED"]["trading"]
+    monkeypatch.setattr(T, "BUNDLES", tmp_path / "none")
+    assert T.trading_statuses(dt.date(2026, 11, 26)) == {}
+
+
+def test_final_holdings_and_the_route_of_acquisition(tmp_path):
+    """Two things every ownership change states: what the outgoing and the
+    new promoter hold at the end, and how the new promoter got its stake —
+    a buyout and an open offer, a preferential issue, a merger. The total the
+    answer states is used; without one, the holders' own final stakes are
+    added up; a figure is never invented."""
+    o = _own(tmp_path, "Emirates NBD was allotted 60.00% of the capital by preferential issue and made an open offer; 0.02% was tendered.",
+             verdict="change_of_control", leaving=[], staying=[],
+             arriving=[{"name": "Emirates NBD Bank (P.J.S.C.)", "ultimate_owner": "Emirates NBD", "stake_after": "60%"}],
+             final_holding={"outgoing": "not applicable", "incoming": "60.00% (929,134,820 shares)", "basis": "after the allotment of 12 May 2026"},
+             acquired_by=["Preferential issue of new shares", "open offer", "something unheard of"], how_acquired="Subscribed to new shares at ₹280.")
+    assert o["routes"] == ["preferential issue of new shares", "open offer to public shareholders", "other"]
+    assert AZ.routes_cell(o) == "Preferential issue + Open offer + Other" and o["final"]["incoming"] == {"pct": 60.0, "from": "stated"}
+    assert AZ.final_cell(o, "incoming") == "**60%**" and AZ.final_cell(o, "outgoing") == "—" and o["checks"]["final_holdings_in_record"] is True
+    assert AZ.final_line(o) == "New promoter — Emirates NBD: **60%**. *Basis: after the allotment of 12 May 2026.*"
+    # no total stated: two sellers' own final stakes are added; one of them unknown, and nothing is said
+    two = [{"name": "Founder A", "stake_before": "20%", "stake_after": "Nil"}, {"name": "Founder B", "stake_before": "11%", "stake_after": "2.5%"}]
+    o2 = _own(tmp_path, "Founder A and Founder B sold to Acquirer Limited under a share purchase agreement.", verdict="change_of_control", leaving=two, staying=[],
+              arriving=[{"name": "Acquirer Limited", "stake_after": "28.5%"}], mode="share purchase agreement", open_offer={"made": True})
+    assert o2["final"]["outgoing"] == {"pct": 2.5, "from": "sum of the holders"} and AZ.final_cell(o2, "outgoing") == "**2.5%** (was 31%), kept as a public shareholder"
+    assert o2["routes"] == ["share purchase from the earlier promoter", "open offer to public shareholders"]       # from the single mode and the open offer
+    o3 = _own(tmp_path, "Founder A and Founder B sold to Acquirer Limited.", verdict="change_of_control", staying=[],
+              leaving=[two[0], {"name": "Founder B", "stake_before": "11%"}], arriving=[{"name": "Acquirer Limited"}])
+    assert o3["final"]["outgoing"]["pct"] is None and AZ.final_cell(o3, "outgoing") == "not stated" and AZ.final_cell(o3, "incoming") == "not stated"
+    assert AZ.routes_cell(o3) == "not stated"
+    # a stated total that is nowhere in the record is marked
+    o4 = _own(tmp_path, "Acquirer Limited bought the shares of Founder A.", verdict="change_of_control", leaving=[two[0]], staying=[],
+              arriving=[{"name": "Acquirer Limited", "stake_after": "20%"}], final_holding={"outgoing": "0%", "incoming": "47.3%"})
+    assert o4["checks"]["final_holdings_in_record"] is False

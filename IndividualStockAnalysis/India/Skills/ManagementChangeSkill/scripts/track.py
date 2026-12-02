@@ -381,6 +381,48 @@ def latest_trading_day(today: dt.date, reach: int = 30) -> dt.date | None:
     return None
 
 
+def trading_statuses(today: dt.date, sessions: int = 5, reach: int = 45) -> dict:
+    """Is each share still trading? From the exchange's own daily price files
+    (the bhavcopy bundles): the last `sessions` trading days on file at or
+    before `today`. {'as_of': the newest day read, 'days': [...], 'symbols':
+    {symbol: {'trading': bool, 'last_traded': date, 'close': price, 'series':
+    …, 'days_traded': n}}}. A symbol absent from every one of those days, or
+    present with no shares traded, is not trading. With no price files on
+    hand the answer is {} — unknown, and nothing is left out on a guess."""
+    days = []
+    for k in range(reach + 1):
+        d = today - dt.timedelta(days=k)
+        if _bundle(d).exists():
+            days.append(d)
+            if len(days) >= sessions:
+                break
+    if not days:
+        return {}
+    out: dict[str, dict] = {}
+    for d in days:                                    # newest first
+        try:
+            with zipfile.ZipFile(_bundle(d)) as z:
+                name = next((n for n in z.namelist() if n.lower().startswith("pd") and n.lower().endswith(".csv")), None)
+                if not name:
+                    continue
+                for r in csv.DictReader(io.StringIO(z.read(name).decode("utf-8", "replace"))):
+                    sym, series = (r.get("SYMBOL") or "").strip(), (r.get("SERIES") or "").strip()
+                    if not sym or series not in ("EQ", "BE", "BZ", "SM", "ST"):
+                        continue
+                    try:
+                        qty, px = float(r.get("NET_TRDQTY") or 0), float(r.get("CLOSE_PRICE") or 0)
+                    except ValueError:
+                        continue
+                    s = out.setdefault(sym, {"trading": False, "last_traded": "", "close": None, "series": series, "days_traded": 0})
+                    if qty > 0:
+                        s["days_traded"] += 1
+                        if not s["last_traded"]:
+                            s.update({"trading": True, "last_traded": d.isoformat(), "close": px, "series": series})
+        except (zipfile.BadZipFile, OSError, StopIteration):
+            continue
+    return {"as_of": days[0].isoformat(), "days": [d.isoformat() for d in sorted(days)], "symbols": out}
+
+
 def price_since(symbol: str, announced: str, today: dt.date) -> dict:
     """The share price from the last close BEFORE the announcement to the
     latest close on file, beside the Nifty 500 over the same days."""

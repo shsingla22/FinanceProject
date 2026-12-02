@@ -68,6 +68,22 @@ the company, in four sections:
 company's three years of financials, the outgoing management's record and
 the call passages are in `companies/<SYMBOL>.md`.
 
+**Listed companies only.** A company that has stopped trading — bought out
+and taken off the exchange, delisted under a resolution plan, merged away —
+is not reported in any section. Two tests, neither a guess:
+
+- *the exchange's price files*: no trade in the last five sessions on file,
+  under the company's own symbol or the symbol its ISIN carries today (a
+  renamed symbol — AKZOINDIA → JSWDULUX, ICICIPRULI → ICICILIFE — has not
+  stopped trading);
+- *the ownership documents*: the change itself takes THIS company off the
+  exchange (a delisting offer, a plan under which its shares stand
+  delisted). A parent or a subsidiary being delisted does not count.
+
+Whatever is left out is named, with the reason, in a short table at the end
+of the report, and in `_ownership_changes.csv` (`left_out_of_report`). With
+no price files on hand the first test is unknown and leaves nothing out.
+
 ## The rule the skill is built on
 
 **A headline decides nothing.** "…has informed the Exchange about change in
@@ -163,6 +179,12 @@ both exchanges, so the NSE record is the complete one.
    stays. `same_ultimate_owner` compares the ultimate owners the reading
    named and, failing that, the entities' own names ("BCP …" on both
    sides).
+3e. **Still listed?** (`track.trading_statuses`, `analyze.listing_of`,
+   `analyze.left_out`). Each company's last trade is read from the daily
+   price files, following a changed symbol through its ISIN; the ownership
+   question also asks what the change does to the company's own listing
+   (`listing_after`). A company not trading, or being delisted by the change,
+   is left out of every section and named in the "Left out" table.
 4. **Check** — a change is reported only when it is a change, falls in the
    window, and the people named are in the documents. The window is judged
    by the EVENT — the day the new person takes the seat or the old one
@@ -203,7 +225,7 @@ both exchanges, so the NSE record is the complete one.
 
 ```bash
 cd IndividualStockAnalysis/India
-python3 ManagementChange/fetch_management_change.py            # collect (365 days)
+python3 ManagementChange/fetch_management_change.py            # collect (365 days; price files of the last sessions too)
 python3 ManagementChange/fetch_management_change.py --only filings --no-refresh --retry no-text,skipped,failed,zip,short
 cd Skills/ManagementChangeSkill/scripts
 python3 analyze.py run --workers 6                             # last 365 days
@@ -236,9 +258,11 @@ re-appointment, table labels, divisions, deputies, addressees), ownership
 language with the company as target, the register / Reg 29 / deals
 summaries, the call roster, financials for companies and lenders, tenure
 records, name matching, the judge cache and retry, the name-and-quote check,
-the window, the document budget, an end-to-end run with a fake judge.
+the window, the document budget, the listed-and-trading rule (price files, a
+renamed symbol, a delisting stated in the documents), an end-to-end run with
+a fake judge.
 
-`scripts/evaluate.py` — eight checks of a real run against things its own
+`scripts/evaluate.py` — ten checks of a real run against things its own
 detector did not decide:
 
 | | Check | Fails hard when |
@@ -252,6 +276,7 @@ detector did not decide:
 | E7 | A hand-labelled set of filings (`evals/labelled_filings.csv`): recall and precision of the mechanical flag, recall of the final list | — |
 | E8 | Names and quotes of every reported change found in the documents | under 90%, or a judge failure |
 | E9 | Ownership timelines: each read step by step, and its last stated promoter holding agrees with NSE's register | — (listed) |
+| E10 | Listed and trading: every reported company traded in the last sessions; the companies left out; every filing of a company with an ownership change that speaks of delisting, with how it was read | a reported company is not trading |
 
 An exception a person has read is recorded in
 `evals/reviewed_exceptions.csv` (`check,symbol,note`) and shown with its note.

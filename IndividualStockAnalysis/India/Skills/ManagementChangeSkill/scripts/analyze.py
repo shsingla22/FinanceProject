@@ -51,7 +51,7 @@ CANDIDATES_CSV = OUT_DIR / "_candidates.csv"
 SCAN_CACHE = M.DATA / "_scan_cache.json.gz"
 
 KMP_PROMPT_VERSION = "seat-v2"
-OWN_PROMPT_VERSION = "own-v3"
+OWN_PROMPT_VERSION = "own-v5"
 DOC_CHARS = 240_000
 DOC_HEAD = 5_000
 FUTURE_DAYS = 200           # an announced change may take effect after the run date
@@ -72,12 +72,68 @@ BUYER_PROMPT_VERSION = "buyer-v2"
 STRUCTURE_PROMPT_VERSION = "structure-v2"
 
 
+NOT_STAYING_LISTED = ("delisted", "delisting announced or under way")
+
+
+def left_out(c: dict) -> str:
+    """Why a company is left out of the report although it has a change: it
+    is no longer listed and trading. '' when it stays in. Two tests, both on
+    THIS company's own shares: the exchange's daily price files show no
+    trade in the last sessions (delisted, suspended, absorbed); or the
+    ownership documents say the change takes the company off the exchange
+    (a delisting offer, a scheme, a resolution plan). No price files on
+    hand is 'unknown', never a reason."""
+    ls = c.get("listing") or {}
+    if ls.get("known") and not ls.get("trading"):
+        return (f"not trading on NSE: no trade in the {ls.get('sessions', 5)} sessions to {ls.get('as_of', '')}"
+                + (f" (last traded {ls['last_traded']})" if ls.get("last_traded") else ""))
+    o = c.get("ownership") or {}
+    if o.get("verdict") in REPORT_OWNERSHIP and o.get("listing_after") in NOT_STAYING_LISTED:
+        return f"{o['listing_after']}" + (f": {o['listing_note']}" if o.get("listing_note") else "")
+    return ""
+
+
+def current_symbols() -> dict[str, str]:
+    """{universe symbol: the symbol the same ISIN trades under today}, from
+    the constituents' ISINs and NSE's equity list — a company whose symbol
+    was changed (ICICIPRULI → ICICILIFE) has not stopped trading."""
+    by_isin = {}
+    for r in M.MF.read_csv(INDIA / "Announcements" / "NiftyTotalMarket" / "_nse_equity_list.csv"):
+        if r.get("isin") and r.get("symbol"):
+            by_isin[r["isin"].strip()] = r["symbol"].strip()
+    out = {}
+    for r in M.MF.read_csv(INDIA / "NiftyTotalMarket" / "niftytotalmarket_constituents.csv"):
+        sym, isin = (r.get("nse_symbol") or "").strip(), (r.get("isin") or "").strip()
+        if sym and by_isin.get(isin) and by_isin[isin] != sym:
+            out[sym] = by_isin[isin]
+    return out
+
+
+def listing_of(symbol: str, ts: dict, renamed: dict[str, str] | None = None) -> dict:
+    """One company's trading status from the exchange's price files, under
+    its own symbol or the one its ISIN now carries. {'known': False} when
+    there are no price files to read."""
+    if not ts:
+        return {"known": False}
+    base = {"known": True, "as_of": ts["as_of"], "sessions": len(ts["days"])}
+    s = (ts.get("symbols") or {}).get(symbol)
+    if s and s.get("trading"):
+        return {**base, **s}
+    alias = (renamed or {}).get(symbol)
+    a = (ts.get("symbols") or {}).get(alias) if alias else None
+    if a and a.get("trading"):
+        return {**base, **a, "traded_as": alias}
+    return {**base, **(s or {"trading": False, "last_traded": "", "close": None})}
+
+
 def own_in_scope(c: dict) -> dict | None:
     o = c.get("ownership") or {}
-    return o if o.get("verdict") in REPORT_OWNERSHIP else None
+    return o if o.get("verdict") in REPORT_OWNERSHIP and not left_out(c) else None
 
 
 def seats_in_scope(c: dict) -> list[dict]:
+    if left_out(c):
+        return []
     return [ch for ch in c.get("seat_changes", []) if not ch.get("dropped") and ch.get("group") in REPORT_SEAT_GROUPS]
 
 
@@ -419,8 +475,16 @@ def own_prompt(c: dict, docs: str, calls: str, start: str, end: str) -> str:
         '"kind": "strategic buyer" | "private-equity fund" | "founder family member" | "government" | "other", '
         '"stake_after": "<%>", "price_per_share": "<e.g. ₹280; or not stated>", "deal_value": "<e.g. ₹26,853 crore; or not stated>", '
         '"who_they_are": "<what the documents say about them, at most 40 words; or not stated>"}], '
+        '"listing_after": "stays listed" | "delisting announced or under way" | "delisted" | "not stated", '
+        '"listing_note": "<at most 25 words: whether THIS company\'s own shares stay listed after the change — a delisting offer, a scheme or a resolution plan that takes THIS company off the exchange, or the acquirer\'s statement that it will stay listed. The delisting of the seller, of a parent or of another company is NOT this company\'s delisting. Or not stated>", '
         '"control_before": "<who controlled the company before, at most 10 words — e.g. the Moopen family; no promoter, widely held>", '
         '"control_after": "<who controls it after, at most 14 words — e.g. Emirates NBD (sole); the Moopen family and Blackstone jointly; no promoter, widely held>", '
+        '"final_holding": {"outgoing": "<the percentage only: what the LEAVING promoter(s) TOGETHER hold in the company once the change is done — 0% when they have sold out completely; while it is still in progress, what they will hold on completion; not stated when the documents do not say; not applicable when nobody is leaving>", '
+        '"incoming": "<the percentage only: what the ARRIVING promoter(s) TOGETHER hold once the change is done, counting the shares actually acquired in any open offer; while it is still in progress, what they will hold on completion as the documents state; not applicable when nobody is arriving>", '
+        '"staying": "<the percentage only: what the STAYING promoter(s) together hold once the change is done; not applicable when nobody is staying>", '
+        '"basis": "<at most 18 words: the date or condition these figures stand on — e.g. after the open offer closed on 12 March 2026; on completion, before any open-offer acceptances; not stated>"}, '
+        '"acquired_by": ["<EVERY route by which the arriving promoter got its stake, in the order used — or, when nobody arrives, by which the leaving promoter went. Each one of: ' + " | ".join(ROUTES) + '>"], '
+        '"how_acquired": "<at most 45 words, plain complete sentences: how the new promoter acquired its stake — from whom, by which routes in what order, how much of the capital each route gave and at what price (e.g. bought 44.0% from the promoters under a share purchase agreement at ₹280, then 8.3% in the open offer at ₹282). When nobody arrives: how the leaving promoter went — sold on the market, to whom, or reclassified as public>", '
         '"mode": "share purchase agreement" | "open offer" | "block or bulk deal" | "offer for sale" | "preferential issue" | "scheme of arrangement" | "insolvency resolution" | "reclassification of promoters" | "gift or inheritance" | "share issue (dilution)" | "other" | "not stated", '
         '"open_offer": {"made": true | false, "price": "<e.g. ₹282.38; or not stated>", "size": "<% of capital or not stated>", "status": "<announced | tendering | completed | not stated>"}, '
         '"board_or_management_change_with_it": "<what the documents say about directors / CEO changing with the ownership, at most 35 words; or not stated>", '
@@ -431,6 +495,130 @@ def own_prompt(c: dict, docs: str, calls: str, start: str, end: str) -> str:
         f"THE FILINGS (newest first):\n{docs or '(no filing text carries ownership language)'}\n\n"
         + (f"PASSAGES FROM THE COMPANY'S EARNINGS CALLS:\n{calls}\n" if calls else "")
     )
+
+
+# how a stake changes hands: the question's vocabulary → the short name printed in a table cell
+ROUTE_NAME = {
+    "share purchase from the earlier promoter": "Share purchase (buyout)",
+    "open offer to public shareholders": "Open offer",
+    "preferential issue of new shares": "Preferential issue",
+    "conversion of warrants or convertibles": "Warrants / convertibles",
+    "merger or scheme of arrangement": "Merger / scheme",
+    "insolvency resolution plan": "Insolvency resolution",
+    "block or bulk deal on the exchange": "Block / bulk deal",
+    "acquisition of the parent company (indirect)": "Parent acquired (indirect)",
+    "rights issue": "Rights issue",
+    "gift, inheritance or family settlement": "Gift / inheritance",
+    "market sale or offer for sale by the promoter": "Market sale / OFS",
+    "reclassification of promoters as public": "Reclassification",
+    "other": "Other",
+}
+ROUTES = tuple(ROUTE_NAME)
+MODE_ROUTE = {"share purchase agreement": "share purchase from the earlier promoter", "open offer": "open offer to public shareholders",
+              "block or bulk deal": "block or bulk deal on the exchange", "offer for sale": "market sale or offer for sale by the promoter",
+              "preferential issue": "preferential issue of new shares", "scheme of arrangement": "merger or scheme of arrangement",
+              "insolvency resolution": "insolvency resolution plan", "reclassification of promoters": "reclassification of promoters as public",
+              "gift or inheritance": "gift, inheritance or family settlement"}
+
+
+def _route(s: str) -> str:
+    """One route from the answer → the vocabulary's own wording; '' when it is none of them."""
+    f = _flat(s)
+    for r in ROUTES:
+        if f == _flat(r) or (f and (f in _flat(r) or _flat(r) in f)):
+            return r
+    key = (("open offer", ROUTES[1]), ("share purchase", ROUTES[0]), ("preferential", ROUTES[2]), ("warrant", ROUTES[3]), ("convert", ROUTES[3]),
+           ("scheme", ROUTES[4]), ("merger", ROUTES[4]), ("amalgamat", ROUTES[4]), ("insolvency", ROUTES[5]), ("resolution plan", ROUTES[5]),
+           ("block", ROUTES[6]), ("bulk", ROUTES[6]), ("parent", ROUTES[7]), ("indirect", ROUTES[7]), ("rights", ROUTES[8]),
+           ("gift", ROUTES[9]), ("inherit", ROUTES[9]), ("settlement", ROUTES[9]), ("offer for sale", ROUTES[10]), ("market sale", ROUTES[10]),
+           ("reclassif", ROUTES[11]))
+    return next((r for k, r in key if k in f), "other" if f and f != "not stated" else "")
+
+
+def routes_of(res: dict) -> list[str]:
+    """Every route of the change, in order, without repeats: the answer's own
+    list, else what its single 'mode' and its open offer say."""
+    xs = res.get("acquired_by")
+    out = []
+    for x in xs if isinstance(xs, list) else ([xs] if isinstance(xs, str) else []):
+        r = _route(str(x))
+        if r and r not in out:
+            out.append(r)
+    if not out or out == ["other"]:
+        m = MODE_ROUTE.get(_clean(res.get("mode")).lower())
+        out = [m] if m else out
+    oo = res.get("open_offer") if isinstance(res.get("open_offer"), dict) else {}
+    if oo.get("made") is True and ROUTES[1] not in out:      # an open offer the answer itself records is a route
+        out.append(ROUTES[1])
+    return out
+
+
+def routes_cell(o: dict) -> str:
+    """The routes, in order. Where nobody arrives they are how the promoter LEFT, and the cell says so."""
+    s = " + ".join(ROUTE_NAME[r] for r in o.get("routes") or []) or "not stated"
+    return s if o.get("arriving") or not o.get("leaving") or s == "not stated" else f"Promoter left by: {s}"
+
+
+def routes_line(o: dict) -> str:
+    """The explanation's line: the routes and the sentence that describes them."""
+    head = "How the stake was acquired" if o.get("arriving") or not o.get("leaving") else "How the promoter left"
+    s = " + ".join(ROUTE_NAME[r] for r in o.get("routes") or []) or "not stated"
+    how = o.get("how_acquired") or ""
+    return f"**{head}:** {s}" + (f" — {how}" if how and how.lower() != "not stated" else ".")
+
+
+def owners_names(xs: list[dict], none: str = "nobody") -> str:
+    """Names only, for a cell: each ultimate owner once, its vehicles together in the brackets."""
+    groups: dict[str, list[str]] = {}
+    for x in xs:
+        full = owner_name(x)
+        m = re.match(r"(.+?) \((.+)\)$", full)
+        head, veh = (m.group(1), m.group(2)) if m and _clean(x.get("ultimate_owner")) else (full, "")
+        groups.setdefault(head, [])
+        if veh and veh not in groups[head]:
+            groups[head].append(veh)
+    return "; ".join(h + (f" ({'; '.join(v)})" if v else "") for h, v in groups.items()) or none
+
+
+def final_of(xs: list[dict], stated) -> dict:
+    """What a side holds once the change is done: {'pct', 'from': 'stated' |
+    'sum of the holders' | ''}. The answer's own total first; else the
+    holders' own final stakes added up, when every one of them is given."""
+    v = _pct_of(stated)
+    if v is None and re.match(r"\s*nil\b", str(stated or ""), re.I):
+        v = 0.0
+    if v is not None:
+        return {"pct": v, "from": "stated"}
+    each = [(_pct_of(x.get("stake_after")) if not re.match(r"\s*nil\b", str(x.get("stake_after") or ""), re.I) else 0.0) for x in xs]
+    if xs and all(e is not None for e in each):
+        return {"pct": round(sum(each), 2), "from": "sum of the holders"}
+    return {"pct": None, "from": ""}
+
+
+def final_cell(o: dict, side: str) -> str:
+    """A table cell: the final holding of one side ('outgoing' | 'incoming' | 'staying'), with where it came from."""
+    xs = o.get({"outgoing": "leaving", "incoming": "arriving", "staying": "staying"}[side]) or []
+    if not xs:
+        return "—"
+    f = (o.get("final") or {}).get(side) or {}
+    if f.get("pct") is None:
+        return "not stated"
+    was = round(sum(_pct_of(x.get("stake_before")) or 0 for x in xs), 2) if side != "incoming" else 0
+    s = f"**{f['pct']:g}%**" + (f" (was {was:g}%)" if side != "incoming" and was and abs(was - f["pct"]) >= 0.01 else "")
+    if side == "outgoing" and f["pct"] >= 0.1:               # left the promoter group but kept shares
+        s += ", kept as a public shareholder"
+    return s + (" on completion" if o.get("status") == "in progress" else "")
+
+
+def final_line(o: dict) -> str:
+    """The explanation's sentence: each side's final holding, the basis, and the register beside it."""
+    bits = []
+    for side, word, key in (("outgoing", "Outgoing promoter", "leaving"), ("incoming", "New promoter", "arriving"), ("staying", "Staying promoter", "staying")):
+        xs = o.get(key) or []
+        if xs:
+            bits.append(f"{word} — {owners_names(xs)}: {final_cell(o, side)}")
+    basis = (o.get("final") or {}).get("basis") or ""
+    return "; ".join(bits) + (f". *Basis: {_fit(basis, 160).rstrip('.')}.*" if basis and basis.lower() != "not stated" else ("." if bits else ""))
 
 
 def stake_of(x: dict) -> str:
@@ -936,12 +1124,17 @@ def settle_own(c: dict, res: dict) -> dict:
            "leaving": leaving, "staying": staying, "arriving": arriving,
            "outgoing_owner": leaving[0] if leaving else {}, "incoming_owner": arriving[0] if arriving else {},
            "control_before": _clean(res.get("control_before")), "control_after": _clean(res.get("control_after")),
+           "listing_after": (_clean(res.get("listing_after")) or "not stated").lower(), "listing_note": _clean(res.get("listing_note")),
            "mode": _clean(res.get("mode")),
+           "routes": routes_of(res), "how_acquired": _clean(res.get("how_acquired")),
            "open_offer": res.get("open_offer") if isinstance(res.get("open_offer"), dict) else {},
            "control_changes": v == "change_of_control",
            "board_or_management_change_with_it": _clean(res.get("board_or_management_change_with_it")),
            "dates": [d for d in (res.get("dates") or []) if isinstance(d, dict) and _date(d.get("date"))],
            "announced_on": _clean(res.get("announced_on")), "quote": _clean(res.get("quote"))}
+    fh = res.get("final_holding") if isinstance(res.get("final_holding"), dict) else {}
+    out["final"] = {"outgoing": final_of(leaving, fh.get("outgoing")), "incoming": final_of(arriving, fh.get("incoming")),
+                    "staying": final_of(staying, fh.get("staying")), "basis": _clean(fh.get("basis"))}
     # a promoter who leaves holding very little: said in so many words, in the table and under it
     left = round(sum(_pct_of(x.get("stake_before")) or 0 for x in leaving), 2)
     out["leaving_pct"] = left if leaving and left > 0 else None
@@ -953,7 +1146,19 @@ def settle_own(c: dict, res: dict) -> dict:
         ws = [w for w in _flat(n).split() if len(w) > 3 and w not in ("limited", "private", "group", "family", "promoter", "promoters", "public", "holdings")]
         return not ws or any(f" {w} " in f" {hay} " for w in ws[:3])
     n_ok = all(owner_in(n) for n in names)
-    out["checks"] = {"names_in_record": n_ok, "quote_in_documents": q_ok}
+    # a final holding the answer states is a figure of the record: in the filings' text, or the holders' own stakes, or nil
+    raw = " ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(n for _, n in c["own"].get("notes") or [])
+    def figure_in(side: str, xs: list[dict]) -> bool | None:
+        f = out["final"][side]
+        if not xs or f["pct"] is None:
+            return None
+        v = f["pct"]
+        each = round(sum(_pct_of(x.get("stake_after")) or 0 for x in xs), 2)
+        forms = {f"{v:.2f}", f"{v:g}", f"{v:.1f}"}
+        return bool(v == 0 or f["from"] != "stated" or abs(each - v) <= 0.05
+                    or any(re.search(rf"(?<![\d.]){re.escape(s)}\s*%", raw) for s in forms))
+    f_ok = [x for x in (figure_in("outgoing", leaving), figure_in("incoming", arriving)) if x is not None]
+    out["checks"] = {"names_in_record": n_ok, "quote_in_documents": q_ok, "final_holdings_in_record": all(f_ok) if f_ok else None}
     out["verified"] = bool(n_ok and q_ok is not False)
     # how much of the capital the exchange's own registers show moving
     mv, ss, dd = c["own"].get("shareholding") or {}, c["own"].get("sast") or {}, c["own"].get("deals") or {}
@@ -1251,6 +1456,8 @@ def render_company(c: dict, verbatim: bool = True) -> list[str]:
               "| | Who | Kind | Stake before | Stake after |", "|---|---|---|---|---|",
               f"| Outgoing | {_cell(o.get('name'))} | {_cell(o.get('kind'))} | {_cell(o.get('stake_before'))} | {_cell(o.get('stake_after'))} |",
               f"| Incoming | {_cell(i.get('name'))} | {_cell(i.get('kind'))} | — | {_cell(i.get('stake_after'))} |", ""]
+        A += [f"**Final shareholding:** {final_line(own)}", ""] if final_line(own) else []
+        A += [routes_line(own), ""]
         bits = [f"mode: {own['mode']}" if own.get("mode") else "",
                 f"price {_rupee(i['price_per_share'])}" if i.get("price_per_share") else "",
                 f"deal value {i['deal_value']}" if i.get("deal_value") else "",
@@ -1644,6 +1851,9 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
           f"- **Staying as promoter:** {owners_cell(o.get('staying') or [], 'nobody')}",
           f"- **Arriving as promoter:** {owners_cell(o.get('arriving') or [], 'nobody')}",
           f"- **Control:** {o.get('control_before') or 'not stated'} → {o.get('control_after') or 'not stated'}", ""]
+    if final_line(o):
+        A += [f"**Final shareholding:** {final_line(o)}", ""]
+    A += [routes_line(o), ""]
     if small_note(o):
         A += [f"> {small_note(o)}", ""]
     if st.get("structure"):
@@ -1698,19 +1908,23 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
 
 def ownership_list(own: list[dict]) -> list[str]:
     """Section 1's table: one short row per company — the kind of change,
-    who is leaving, who is staying, who is arriving (each by its ultimate
-    owner, the vehicle in brackets, with the stake), the promoter holding,
-    how, and where it stands."""
-    A = ["| Company | Kind of change | Leaving | Staying | Arriving | Promoter holding (NSE register) | How | Status | First shown |",
-         "|---|---|---|---|---|---|---|---|---|"]
+    the outgoing promoter and what it holds at the end, the new promoter and
+    what it holds at the end (each by its ultimate owner, the vehicle in
+    brackets), how the stake was acquired, who stays, the promoter group in
+    the exchange's register, and where it stands."""
+    A = ["| Company | Kind of change | Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | "
+         "How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
     for c in own:
         o = c["ownership"]
         mv = c["own"].get("shareholding") or {}
         hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
         kind = (o.get("kind") or o["label"]) + (f" — **small holding: the leaving promoter held {o['leaving_pct']:g}%**" if o.get("small_exit") else "")
-        A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {owners_cell(o.get('leaving') or [], 'nobody', leaving=True)} | "
-                 f"{owners_cell(o.get('staying') or [], 'nobody')} | {owners_cell(o.get('arriving') or [], 'nobody')} | "
-                 f"{hold} | {_cell(o.get('mode'))} | {o.get('status') or 'completed'} | {_cell(o.get('announced_on'))} |")
+        names = owners_names
+        A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {names(o.get('leaving') or [])} | {final_cell(o, 'outgoing')} | "
+                 f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {routes_cell(o)} | "
+                 f"{owners_cell(o.get('staying') or [], 'nobody')} | {hold} | "
+                 f"{o.get('status') or 'completed'}" + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "") + " |")
     return A
 
 
@@ -1898,6 +2112,13 @@ def render_report(record: dict) -> str:
          "filings (never the headline) and NSE's own registers, and each name and quote was checked back against the documents.", ""]
 
     same = sorted([c for c in cos if (c.get("ownership") or {}).get("verdict") == "same_owner_different_vehicle"], key=lambda c: c["symbol"])
+    gone = sorted([c for c in cos if c.get("left_out")], key=lambda c: c["symbol"])
+    known = [c for c in cos if (c.get("listing") or {}).get("known")]
+    if known:
+        as_of = known[0]["listing"]["as_of"]
+        A += [f"**Listed companies only.** Every company below traded on NSE in the {known[0]['listing'].get('sessions', 5)} sessions to {as_of} "
+              "(the exchange's daily price files), and none is being taken off the exchange by the change itself. "
+              + (f"{len(gone)} with a change are left out for that reason and listed at the end." if gone else "No company with a change was left out on this test."), ""]
     A += ["## 1. Companies where the ownership is changing", "",
           "Each row says who is **leaving** as promoter, who is **staying**, and who is **arriving** — a promoter who remains a promoter "
           "is never shown as leaving. Each owner is named by who ultimately controls it (the sponsor, group, family or government), with "
@@ -1936,6 +2157,16 @@ def render_report(record: dict) -> str:
     for c, ch in analysed:
         A += chief_analysis(c, ch)
 
+    if gone:
+        A += ["---", "", "## Left out — no longer listed, or being taken off the exchange", "",
+              "These have an ownership or MD / CEO change in the window but are not reported above, because the share has stopped trading "
+              "or the change itself delists the company.", "",
+              "| Company | The change | Why it is left out |", "|---|---|---|"]
+        for c in gone:
+            o = c.get("ownership") or {}
+            what = (o.get("kind") + ": " + _fit(o.get("what_happened"), 220)) if o.get("verdict") in REPORT_OWNERSHIP else "MD / CEO change"
+            A.append(f"| **{c['symbol']}** — {c['company']} | {what} | {c['left_out']} |")
+        A += [""]
     A += ["---", "",
           f"*Read but not listed here:* {k.get('stake_change_no_control_change', 0)} companies where promoters sold or bought a block without a change of "
           f"control and {k.get('within_promoter_family', 0)} transfers inside a promoter family (`_ownership_changes.csv`); {k.get('cfo_changes', 0)} CFO "
@@ -2058,8 +2289,16 @@ def own_rows(cos: list[dict]) -> list[dict]:
                     "arriving": owners_cell(o.get("arriving") or [], ""), "control_before": o.get("control_before", ""),
                     "control_after": o.get("control_after", ""), "looked_through": o.get("looked_through", ""),
                     "leaving_pct": o.get("leaving_pct") or "", "small_exit": bool(o.get("small_exit")),
+                    "listing_after": o.get("listing_after", ""), "listing_note": o.get("listing_note", ""),
+                    "trading_on_nse": (c.get("listing") or {}).get("trading", ""), "last_traded": (c.get("listing") or {}).get("last_traded", ""),
+                    "left_out_of_report": c.get("left_out", ""),
                     "outgoing_owner": o["outgoing_owner"].get("name", ""),
                     "incoming_owner": o["incoming_owner"].get("name", ""), "mode": o.get("mode", ""),
+                    "outgoing_final_pct": ((o.get("final") or {}).get("outgoing") or {}).get("pct"),
+                    "incoming_final_pct": ((o.get("final") or {}).get("incoming") or {}).get("pct"),
+                    "staying_final_pct": ((o.get("final") or {}).get("staying") or {}).get("pct"),
+                    "final_basis": (o.get("final") or {}).get("basis", ""),
+                    "acquired_by": " + ".join(ROUTE_NAME[r] for r in o.get("routes") or []), "how_acquired": o.get("how_acquired", ""),
                     "promoter_base": mv.get("base", ["", ""])[1] if mv.get("base") else "", "promoter_latest": mv.get("latest", ["", ""])[1] if mv.get("latest") else "",
                     "control_changes": o.get("control_changes"), "announced_on": o.get("announced_on", ""), "verified": o.get("verified"),
                     "quote": o.get("quote", "")})
@@ -2080,6 +2319,8 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 def finish(record: dict) -> str:
     cos = record["companies"]
     for c in cos:
+        c["left_out"] = left_out(c) if ((c.get("ownership") or {}).get("verdict") in REPORT_OWNERSHIP
+                                        or any(not ch.get("dropped") and ch.get("group") in REPORT_SEAT_GROUPS for ch in c.get("seat_changes", []))) else ""
         c["has_change"] = bool(own_in_scope(c) or seats_in_scope(c))
     record["meta"]["counts"] = count(cos)
     record["meta"]["set_aside"] = set_aside(cos)
@@ -2128,6 +2369,10 @@ def cmd_run(args, runner=None) -> dict:
                 log(f"[judge] {done}/{len(jobs)}")
     actions = corporate_actions(today, days)
     cos = list(cands.values())
+    # "still listed" is a question about now: the newest price files on hand, also when --as-of pins the window to an earlier day
+    ts, renamed = T.trading_statuses(max(today, dt.date.today())), current_symbols()
+    for c in cos:                                         # is the share still trading? (unknown without price files)
+        c["listing"] = listing_of(c["symbol"], ts, renamed)
     with cf.ThreadPoolExecutor(max_workers=max(1, args.workers)) as ex:      # the incoming owners, read in parallel (cached for enrich)
         list(ex.map(lambda c: (judge_buyer(c, ai, runner) if c["ownership"].get("arriving") else None, judge_structure(c, ai, runner)),
                     [c for c in cos if own_in_scope(c)]))
