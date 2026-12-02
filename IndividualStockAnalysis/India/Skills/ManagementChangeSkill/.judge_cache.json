@@ -21284,21 +21284,21 @@
   }
  },
  "IIFL::seat": {
-  "stamp": "409461df340723e932a23c55b2696edc",
+  "stamp": "f1dc3278e08448bfc7e6488872c7cb6a",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer",
+     "designation_as_written": "Chief Financial Officer and Key Managerial Personnel",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
       "name": "Kapish Jain",
       "last_day": "2026-06-26",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "Stepping down from the position of Chief Financial Officer and transitioning into another role within the Company.",
+      "reason_in_their_words": "Step ping down from the position of Chief Financial Officer and transitioning  into another  role within the Company.",
       "in_seat_since": "not stated",
-      "stays_on_as": "another role within the Company (role not specified)"
+      "stays_on_as": "another role within the Company (role not named)"
      },
      "incoming": {
       "name": "Vikas Jain",
@@ -21334,22 +21334,22 @@
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Vikas Jain is a Chartered Accountant and certified CISA, CISM, and PMP professional with over 20 years of experience in finance, treasury and audit. He has served as Chief Financial Officer of Hinduja Leyland Finance, where he led large-scale treasury operations, diversified fund raising including External Commercial Borrowing and Securitisation transactions and facilitated a credit rating upgradation. He has previously also worked with Bajaj Finance, Bajaj Housing Finance, and PwC, and overall brings strong expertise in fund raising, AUM growth, finance transformation, and compliance across financial services."
+      "profile": "Mr. Vikas Jain is a Chartered Accountant and certified CISA, CISM, and PMP professional with over 20 years of experience in finance, treasury and audit. He has served as Chief Financial Officer of Hinduja Leyland Finance, where he led large -scale treasury operations, diversified fund raising including External Commercial Borrowing and Securitisation transactions and facilitated a credit rating upgradation. He has previously also worked with Bajaj Finance, Bajaj Housing Finance, and PwC, and overall brings s trong expertise in fund raising, AUM growth, finance transformation, and compliance across financial services."
      },
      "status": "effective",
      "announced_on": "2026-06-27",
-     "quote": "Based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee of the Board of Directors, appointment of Mr. Vikas Jain as Chief Financial Officer and Key Managerial Personnel of the Company, effective June 27, 2026."
+     "quote": "Step ping  down of Mr. Kapish Jain from the position of Chief Financial Officer and transition  into another role within the Company , effective June 26, 2026 ."
     },
     {
      "seat": "MD & CEO",
-     "designation_as_written": "Managing Director and Chief Executive Officer of IIFL Home Finance Limited, Material Subsidiary",
+     "designation_as_written": "Managing Director and Chief Executive Officer (CEO) of IIFL Home Finance Limited, a Material Subsidiary of the Company",
      "is_change": false,
      "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
+      "name": "Monu Ratra",
+      "last_day": "2025-10-06",
+      "reason": "resignation",
+      "reason_in_their_words": "To pursue other career opportunities",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -21359,7 +21359,7 @@
       "interim": false,
       "from_where": "external",
       "age": "not stated",
-      "qualifications": "Mr. Girish Kousgi holds Executive Masters Diploma in Business Administration from Institute of Commerce and Trade and graduate in Commerce (B.Com).",
+      "qualifications": "Executive Masters Diploma in Business Administration from Institute of Commerce and Trade and graduate in Commerce (B.Com)",
       "experience_years": "nearly three decades",
       "previous_roles": [
        {
@@ -21393,42 +21393,14 @@
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Girish Kousgi is a seasoned leader in the financial sector with nearly three decades of diverse experience across banking and finance. He has deep understanding of managing assets and liabilities and expertise in mortgage, retail lending, SME and Agri business. He has dealt with broad suite of financial products like home loans, business loans, LAP, personal loans, mortgages, deposits, retail, rural products, etc. and consistently demonstrated strategic acumen in managing sales, product development, credit underwriting, risk, and operations. He has held senior leadership positions at several reputed institutions including MD & CEO of PNB Housing Finance Limited and Can Fin Homes Limited along with key roles at Tata Capital Financial Services Limited, IDFC Bank Limited, and ICICI Bank Limited."
-     },
-     "status": "effective",
-     "announced_on": "2025-10-08",
-     "quote": "IIFL Finance today said that its subsidiary IIFL Home Finance, one of the India's leading affordable housing finance companies, has appointed of Mr. Girish Kousgi as its Managing Director and Chief Executive Officer, effective October 30, 2025."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Executive Director and Chief Executive Officer (CEO) of IIFL Home Finance Limited",
-     "is_change": false,
-     "not_a_change_because": "division or subsidiary seat",
-     "outgoing": {
-      "name": "Monu Ratra",
-      "last_day": "2025-10-06",
-      "reason": "resignation",
-      "reason_in_their_words": "To pursue other career opportunities",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [],
-      "profile": "not stated"
+      "profile": "Mr. Girish Kousgi is a seasoned leader in the financial sector with nearly three decades of diverse experience across banking and finance. He has deep understanding of managing assets and liabilities and expertise in mortgage, retail lending, SME and Agri business."
      },
      "status": "effective",
      "announced_on": "2025-08-14",
-     "quote": "Mr. Monu Ratra, Executive Director and Chief Executive Officer (CEO) of IIFL Home Finance Limited, a Material Subsidiary of the Company, has tendered his resignation vide letter dated August 14, 2025, effective from October 6, 2025."
+     "quote": "Mr. Monu Ratra, Executive Director and Chief Execut ive Officer (CEO) of IIFL Home Finance Limited, a Material Subsidiary of th e Company, has tendered his resignation vide letter dated August 14, 2025, effective from October 6, 2025."
     }
    ],
-   "read": "These filings cover IIFL Finance's fund-raising board approvals, Q3FY26 results, and management changes — a CFO handover at the parent company from Kapish Jain to Vikas Jain in June 2026, plus CEO changes at its material subsidiary IIFL Home Finance; Nirmal Jain continues as Founder & Managing Director of IIFL Finance throughout."
+   "read": "The filings show a CFO change at IIFL Finance (Kapish Jain stepped down effective June 26, 2026 and Vikas Jain was appointed effective June 27, 2026), a 2025 CEO change at the subsidiary IIFL Home Finance that is not a company-level seat, and no change in the chief executive seat, with Nirmal Jain named as Founder & Managing Director in the January 2026 press release."
   }
  },
  "INDIAMART::seat": {
@@ -21649,12 +21621,12 @@
   }
  },
  "INDIAGLYCO::seat": {
-  "stamp": "2830320268d8878aa810664a16ef7a89",
+  "stamp": "c7607e58e519ffd10d2f59bde0324535",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer & Key Managerial Personnel of the Company",
+     "designation_as_written": "Chief Financial Officer & Key Managerial Personnel of the Company (IGL Spirits Limited)",
      "is_change": false,
      "not_a_change_because": "not this company",
      "outgoing": {
@@ -21670,7 +21642,7 @@
       "effective": "2026-09-08",
       "interim": false,
       "from_where": "group company",
-      "age": "42 years",
+      "age": "42",
       "qualifications": "Associate Member of the Institute of Chartered Accountants of India",
       "experience_years": "17 years",
       "previous_roles": [
@@ -21687,7 +21659,7 @@
         "to": "not stated"
        }
       ],
-      "profile": "Shri Naresh Kumar Agrawal (Membership No. 529027) aged 42 years (22nd March, 1984) is an Associate Member of the Institute of Chartered Accountants of India. He has 17 years of experience in the field of Finance, Tax, Accounts, Treasury and Taxation. He has worked with IGL Group since 2019, and his last assignment was with Oriental Structural Engineers Private Limited."
+      "profile": "Shri Naresh Kumar Agrawal (Membership No. 529027) aged 42 years (2274 March, 1984) is an Associate Member of the Institute of Chartered Accountants of India. He has 17 years of experience in the field of Finance, Tax, Accounts, Treasury and Taxation. He has worked with IGL Group since 2019, and his last assignment was with Oriental Structural Engineers Private Limited."
      },
      "status": "effective",
      "announced_on": "2026-09-08",
@@ -21695,7 +21667,7 @@
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer & Key Managerial Personnel of the Company",
+     "designation_as_written": "Chief Financial Officer & Key Managerial Personnel of the Company (Ennature Bio Pharma Limited)",
      "is_change": false,
      "not_a_change_because": "not this company",
      "outgoing": {
@@ -21712,28 +21684,28 @@
       "interim": false,
       "from_where": "group company",
       "age": "not stated",
-      "qualifications": "He holds a master's in business administration in Finance & a Bachelor of Commerce frgm Delhi University.",
+      "qualifications": "master's in business administration in Finance & a Bachelor of Commerce frgm Delhi University",
       "experience_years": "over 20+ years",
       "previous_roles": [
        {
         "company": "India Glycols Ltd",
-        "role": "senior leadership positions driving financial planning and analysis (FP&A), regulatory compliance, Fund Management & working capital, ERP/digital transformations, and operational cost optimization",
+        "role": "not stated",
         "from": "2021",
         "to": "not stated"
        }
       ],
-      "profile": "He is a seasoned Business finance professional with over 20+ years of Experience across the Pharma & Automotive industries. He was associated with India Glycols Ltd since Nov'2021. He holds a master's in business administration in Finance & a Bachelor of Commerce frgm Delhi University. His expertise is in corporate finance, strategic treasury management, Taxation and enterprise risk governance. Prior to stepping into the new role of Chief Financial Officer, he held senior leadership positions driving financial planning and analysis (FP&A), regulatory compliance, Fund Management & working capital, ERP/digital transformations, and operational cost optimization across the industries."
+      "profile": "He is a seasoned Business finance professional with over 20+ years of Experience across the Pharma & Automotive industries. He was associated with India Glycols Ltd since Nov'2021. He holds a master's in business administration in Finance & a Bachelor of Commerce frgm Delhi University. His expertise is in corporate finance, strategic treasury management, Taxation and enterprise risk governance."
      },
      "status": "effective",
      "announced_on": "2026-09-08",
      "quote": "Appointment of Shri Ajay Sharma as Chief Financial Officer & Key Managerial Personnel of the Company."
     }
    ],
-   "read": "These filings cover India Glycols Limited's Scheme of Arrangement demerger into Ennature Bio Pharma Limited and IGL Spirits Limited — the NCLT-convened shareholders' and unsecured creditors' meetings of 24th March, 2026 approving the Scheme, and the 8th September, 2026 material updates in which the two resulting companies allotted shares and appointed their own CFOs, company secretaries and auditors; India Glycols' own chief executive (Shri Rupark Sarswat, CEO) and its own CFO are unchanged in these documents."
+   "read": "These filings cover the Scheme of Arrangement demerging India Glycols' businesses into Ennature Bio Pharma Limited and IGL Spirits Limited (shareholder and creditor meetings in March 2026, share allotments and KMP appointments at the two resulting companies in September 2026); the only CFO appointments are at those resulting companies, and no change in India Glycols' own chief executive or CFO is stated — Shri Rupark Sarswat is merely referred to as CEO."
   }
  },
  "INDIANB::seat": {
-  "stamp": "d075f00263210b3d1242215996fe1854",
+  "stamp": "f430076b33347af0d751700bedd03d8c",
   "answer": {
    "changes": [
     {
@@ -21769,10 +21741,38 @@
      },
      "status": "effective",
      "announced_on": "2026-06-01",
-     "quote": "the Central Government vide Notification eF.No. 4/3/2024-BO.I dated 01.06.2026 has appointed Shri Brajesh Kumar Singh, Executive Director, Indian Bank as Managing Director & Chief Executive Officer of Canara Bank with effect from the date of assumption of charge of the post till the date of his attaining the age of superannuation, i.e. 30.04.2029, or until further orders, whichever is earlier."
+     "quote": "Accordingly, Shri Brajesh Kumar Singh  has assumed the office of Managing Director &  Chief Executive Officer of Canara  Bank and ceased to be Executive Director of  Indian Bank with effect from 01.06.202 6."
+    },
+    {
+     "seat": "MD & CEO",
+     "designation_as_written": "Chief General Manager - Estate / BOD / ES to MD & CEO and Secretary to Board of the Bank",
+     "is_change": false,
+     "not_a_change_because": "other senior management",
+     "outgoing": {
+      "name": "Sukh Sagar Prasad Roy",
+      "last_day": "2026-04-30",
+      "reason": "retirement",
+      "reason_in_their_words": "demitted office today at the end of the day i.e. 30.04.2026 upon superannuation",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "",
+      "effective": "not stated",
+      "interim": false,
+      "from_where": "not stated",
+      "age": "not stated",
+      "qualifications": "not stated",
+      "experience_years": "not stated",
+      "previous_roles": [],
+      "profile": "not stated"
+     },
+     "status": "effective",
+     "announced_on": "2026-04-30",
+     "quote": "Accordingly, he ceases to be Chief General Manager - Estate / BOD / ES to MD & CEO and Secretary to Board of the Bank with effect from 01.05.2026."
     }
    ],
-   "read": "These are two Indian Bank disclosures — the cessation of Executive Director Brajesh Kumar Singh on 01.06.2026 upon his appointment as MD & CEO of Canara Bank (a different company), and the superannuation of Chief General Manager Sukh Sagar Prasad Roy on 30.04.2026 — neither of which changes Indian Bank's own MD & CEO or CFO seat."
+   "read": "Indian Bank's own MD & CEO and CFO seats did not change in these filings: one reports an Executive Director leaving on 01.06.2026 to become MD & CEO of Canara Bank, the other the superannuation of a Chief General Manager who was ES to the MD & CEO and Secretary to the Board."
   }
  },
  "IFBIND::seat": {
@@ -21961,21 +21961,21 @@
   }
  },
  "INOXGREEN::seat": {
-  "stamp": "26cb9c4e9e776842e3ef47eeaf370072",
+  "stamp": "fb8e6f9d2725b718f3f5a126722a1edf",
   "answer": {
    "changes": [
     {
      "seat": "CEO",
      "designation_as_written": "Whole-time Director",
      "is_change": false,
-     "not_a_change_because": "re-appointment | not the chief executive",
+     "not_a_change_because": "re-appointment",
      "outgoing": {
-      "name": "Mukesh Manglik",
-      "last_day": "2026-05-18",
-      "reason": "end of term",
-      "reason_in_their_words": "His current term of 1 (one) year will end on 18th May, 2026.",
+      "name": "",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": "Whole-time Director of the Company, re-appointed for a further period of 2 (two) years"
+      "stays_on_as": ""
      },
      "incoming": {
       "name": "Mukesh Manglik",
@@ -21983,8 +21983,8 @@
       "interim": false,
       "from_where": "internal",
       "age": "74",
-      "qualifications": "holds a Bachelor's Degree in Electrical Engineering from Veermata Jijabai Technological Institute, Mumbai",
-      "experience_years": "more than four decades of experience in the field of design and development of power electronics & process controls including two decades of experience in the wind industry",
+      "qualifications": "Bachelor's Degree in Electrical Engineering from Veermata Jijabai Technological Institute, Mumbai",
+      "experience_years": "more than four decades",
       "previous_roles": [
        {
         "company": "INOXGFL Group",
@@ -21993,23 +21993,23 @@
         "to": "not stated"
        }
       ],
-      "profile": "Shri Mukesh Manglik, aged 74 years, holds a Bachelor's Degree in Electrical Engineering from Veermata Jijabai Technological Institute, Mumbai and possesses more than four decades of experience in the field of design and development of power electronics & process controls including two decades of experience in the wind industry with expertise in engineering, operations, maintenance and commissioning of wind turbine generators. He has been associated with the INOXGFL Group since 2008 and is heading the Engineering and Product Development Department. He is also on the Boards of various INOXGFL Group companies."
+      "profile": "Shri Mukesh Manglik, aged 74 years, holds a Bachelor's Degree in Electrical Engineering from Veermata Jijabai Technological Institute, Mumbai and possesses more than four decades of experience in the field of design and development of power electronics & process controls including two decades of experience in the wind industry with expertise in engineering, operations, maintenance and commissioning of wind turbine generators. He has been associated with the INOX GFL Group since 2008 and is heading the Engineering and Product Development Department. He is also on the Boards of various INOX GFL Group companies."
      },
-     "status": "effective",
+     "status": "announced, not yet effective",
      "announced_on": "2026-02-13",
-     "quote": "The Board of Directors of the Company, based on the recommendation of the Nomination and Remuneration Committee, in their meeting held today have approved the re-appointment of Shri Mukesh Manglik (DIN: 07001509) as a Whole-time Director of the Company, for a further period of 2 (two) years, liable to retire by rotation, w.e.f. 19th May, 2026, subject to the approval of the shareholders of the Company."
+     "quote": "Pursuant to Regulation 30 of the Listing Regulations, the Board of Directors of the Company, based on the recommendation of the Nomination and Remuneration Committee, in their meeting held today have approved the re-appointment of Shri Mukesh Manglik (DIN: 07001509) as a Whole-time Director of the Company, for a further period of 2 (two) years, liable to retire by rotation, w.e.f. 19th May, 2026, subject to the approval of the shareholders of the Company."
     }
    ],
-   "read": "These filings cover Inox Green's Q3 FY26 results and the re-appointment of Whole-time Director Mukesh Manglik (who heads Engineering and Product Development, not the chief executive seat), an MoU-based press release on providing O&M for 5 GW of INOXGFL-KP Group projects, and NCLT approval of the Wind World (India) resolution plan — no change to the company's chief executive or CFO seat is stated."
+   "read": "No CEO or CFO change is stated in these filings: they cover the NCLT's approval of the Wind World (India) resolution plan (July 2026), the Q3 FY26 results with the re-appointment of the same Whole-time Director, Mukesh Manglik, who is not described as the chief executive (February 2026), and a November 2025 press release on O&M services for 5 GW of INOXGFL–KP Group projects; the CFO move hinted at by the call-transcript cross-check appears in none of them."
   }
  },
  "INDUSTOWER::seat": {
-  "stamp": "07d8988fb91fea61fbec55797006d1ac",
+  "stamp": "d67a816b1cfb40931789e6ff575b9359",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Chief Financial Officer (‘CFO’) and Key Managerial Personnel (‘KMP’)",
+     "designation_as_written": "Chief Financial Officer and Key Managerial Personnel",
      "is_change": true,
      "not_a_change_because": "",
      "outgoing": {
@@ -22026,12 +22026,12 @@
       "interim": false,
       "from_where": "group company",
       "age": "not stated",
-      "qualifications": "Mr. Maheshwari completed his B. Com Hons and is a qualified Chartered Accountant from ICAI in 2005",
+      "qualifications": "B. Com Hons and is a qualified Chartered Accountant from ICAI in 2005",
       "experience_years": "over 21 years",
       "previous_roles": [
        {
         "company": "Airtel",
-        "role": "CFO, Airtel's B2B Business",
+        "role": "CFO, B2B Business (current role)",
         "from": "not stated",
         "to": "not stated"
        },
@@ -22043,7 +22043,7 @@
        },
        {
         "company": "Airtel",
-        "role": "Controller and head of the finance function for Airtel's AP & MPCG operations across Mobile, Telemedia, and DTH businesses",
+        "role": "Controller and head of the finance function for AP & MPCG operations across Mobile, Telemedia, and DTH businesses",
         "from": "not stated",
         "to": "not stated"
        },
@@ -22060,25 +22060,25 @@
         "to": "not stated"
        }
       ],
-      "profile": "Mr. Maheshwari is a seasoned finance leader with over 21 years of experience across multiple facets of finance, including business partnering, strategic planning, budgeting, financial reporting, investor relations, mergers & acquisitions, taxation, compliance, internal controls, and business modelling. He has significant exposure to financial governance frameworks, including US GAAP, Indian GAAP, and IFRS. In his current role, Mr. Maheshwari leads finance for Airtel's B2B Business as CFO. Previously, he has served as CFO - Airtel Direct to Home (DTH) Business for over four years. He held the position of Controller and headed the finance function for Airtel's AP & MPCG operations across Mobile, Telemedia, and DTH businesses."
+      "profile": "Mr. Maheshwari is a seasoned finance leader with over 21 years of experience across multiple facets of finance, including business partnering, strategic planning, budgeting, financial reporting, investor relations, mergers & acquisitions, taxation, compliance, internal controls, and business modelling. He has significant exposure to financial governance frameworks, including US GAAP, Indian GAAP, and IFRS. In his current role, Mr. Maheshwari leads finance for Airtel's B2B Business as CFO. Previously, he has served as CFO - Airtel Direct to Home (DTH) Business for over four years."
      },
      "status": "effective",
      "announced_on": "2026-05-22",
      "quote": "Pursuant to Regulation 30 read with Schedule III of the Listing Regulations, this is to inform you that Mr. Vikas Poddar, Chief Financial Officer and Key Managerial Personnel of the Company, has tendered his resignation on May 21, 2026, to pursue opportunities outside the Company."
     }
    ],
-   "read": "These filings cover the resignation of CFO Vikas Poddar effective close of business August 18, 2026 and the Board's appointment of Abhishek Maheshwari as CFO and KMP with effect from August 19, 2026, while the earnings calls show Prachur Sah continuing as MD & CEO throughout the period."
+   "read": "Indus Towers' CFO Vikas Poddar resigned (filed 2026-05-22, last day 2026-08-18) and Abhishek Maheshwari, CFO of Airtel's B2B Business, was appointed CFO w.e.f. 2026-08-19 (filed 2026-07-10); the earnings calls show Prachur Sah as MD and CEO, with no change to that seat stated."
   }
  },
  "INOXINDIA::seat": {
-  "stamp": "f262259180e52c9f96118af100c31bb0",
+  "stamp": "772bae2c6404eea2e4970a5fed3c7a64",
   "answer": {
    "changes": [],
-   "read": "A single INOX India Limited filing dated 2026-03-02 giving notice of an Extraordinary General Meeting on 26th March 2026 to approve the continuation of directorship of Mr. Pavan Jain (DIN: 00030098) as Non-Executive, Non-Independent Director in the capacity of Chairman after he attains the age of 75 on 17th May 2026, and to approve material related party transactions with INOX Air Products Private Limited — no change to the company's chief executive or Chief Financial Officer seat is stated, the Chairman concerned being a non-executive director rather than the chief executive, and the CEO, CFO and Company Secretary appearing only in authorisation and signature lines."
+   "read": "The only filing is the 2026-03-02 notice of an Extraordinary General Meeting on 2026-03-26 seeking approval for Mr. Pavan Jain to continue as Non-Executive, Non-Independent Director and Chairman after attaining age 75 on 2026-05-17, and for material related party transactions with INOX Air Products Private Limited; it states no appointment, resignation or other change in the Chief Executive Officer or Chief Financial Officer seat."
   }
  },
  "IOB::seat": {
-  "stamp": "6a472e59f2f37bdb43b43cb4cb755a62",
+  "stamp": "e7f7945b941d0c87142d6017da199442",
   "answer": {
    "changes": [
     {
@@ -22092,7 +22092,7 @@
       "reason": "not stated",
       "reason_in_their_words": "not stated",
       "in_seat_since": "not stated",
-      "stays_on_as": "Deputy General Manager"
+      "stays_on_as": ""
      },
      "incoming": {
       "name": "Akshit Choudhary",
@@ -22103,12 +22103,6 @@
       "qualifications": "B.Com (Hons), C.A., CAIIB, DTIRM",
       "experience_years": "over 15 years",
       "previous_roles": [
-       {
-        "company": "Indian Overseas Bank",
-        "role": "General Manager",
-        "from": "not stated",
-        "to": "not stated"
-       },
        {
         "company": "Punjab & Sind Bank",
         "role": "not stated",
@@ -22126,20 +22120,26 @@
         "role": "not stated",
         "from": "not stated",
         "to": "not stated"
+       },
+       {
+        "company": "Indian Overseas Bank",
+        "role": "General Manager",
+        "from": "not stated",
+        "to": "not stated"
        }
       ],
-      "profile": "Mr. Akshit Choudhary is a Chartered Accountant with over 15 years of professional experience across banking, financial services, auditing, treasury, and business operations. His professional journey includes stints with the Punjab & Sind Bank, PwC SDC and State Bank of India. He brings diverse experience across multiple functional domains, including Audit & Assurance, Integrated Treasury, Branch Manager, and Regional Manager. His exposure to both frontline business operations and Head Office functions provides him with a comprehensive understanding of banking, financial management, risk, and organizational performance."
+      "profile": "Mr. Akshit Choudhary is a Chartered Accountant with over 15 years of professional experience across banking, financial services, auditing, treasury, and business operations. His professional journey includes stints with the Punjab & Sind Bank, PwC SDC and State Bank of India. He brings diverse experience across multiple functional domains, including Audit & Assurance, Integrated Treasury, Branch Manager, and Regional Manager."
      },
      "status": "effective",
      "announced_on": "2026-10-27",
-     "quote": "We refer to the captioned subject and inform that Board of Directors of the Bank, in its meeting held today has appointed Mr. Akshit Choudhary, General Manager as Chief Financial Officer of the Bank with effect from 01.11.2026 in place of Mr. Madhaw Chandra Jha, Deputy General Manager,"
+     "quote": "We refer to the captioned subject and inform that Board of Directors of the Bank, in its meeting held today has appointed Mr. Akshit Ch oudhary, General Manager as Chief Financial Officer of the Bank with effect from 01.11.202 6 in place of Mr. Madhaw Chandra Jha, Deputy General Manager,"
     }
    ],
    "read": ""
   }
  },
  "INFY::seat": {
-  "stamp": "612d74c2e791099984e31b78f09499c0",
+  "stamp": "48ba771ebbd645fa042eaea44fad708c",
   "answer": {
    "changes": [
     {
@@ -22151,7 +22151,7 @@
       "name": "Salil Parekh",
       "last_day": "2027-03-31",
       "reason": "end of term",
-      "reason_in_their_words": "following the completion of Salil's second term, after over 9 years",
+      "reason_in_their_words": "is planned to succeed Salil Parekh as Managing Director & Chief Executive Officer on April 1, 2027, following the completion of Salil’s second term, after over 9 years.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
      },
@@ -22161,20 +22161,20 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "Dash is an alumnus of the Indian Institute of Technology, Kharagpur, India. He has also completed the Global Leadership Program at Stanford University and the Senior Executive Program at London Business School.",
-      "experience_years": "over 3 decades of experience",
+      "qualifications": "alumnus of the Indian Institute of Technology, Kharagpur, India. He has also completed the Global Leadership Program at Stanford University and the Senior Executive Program at London Business School.",
+      "experience_years": "over 3 decades",
       "previous_roles": [
+       {
+        "company": "Infosys",
+        "role": "Chief Executive Officer Designate",
+        "from": "2026",
+        "to": "2027"
+       },
        {
         "company": "Infosys",
         "role": "EVP & Global Head - Services, Utilities, Resources, Energy & Enterprise Sustainability",
         "from": "not stated",
         "to": "not stated"
-       },
-       {
-        "company": "Infosys",
-        "role": "Chief Executive Officer Designate (‘CEO Designate’)",
-        "from": "2026",
-        "to": "2027"
        },
        {
         "company": "Infosys Public Services",
@@ -22195,7 +22195,7 @@
         "to": "not stated"
        }
       ],
-      "profile": "Having spent over three decades with Infosys, Dash has held senior leadership roles spanning customer-facing businesses, delivery, and global operations across multiple geographies. He also leads the sustainability business across the company. He has consistently delivered strong business performance, helped clients navigate complex business and technology transformations, and built high-performing global teams. The Board believes this combination of strategic and commercial acumen together with his technology delivery experience, uniquely positions him to lead Infosys through its next phase of AI-led transformation, while building on the Company's enduring strengths."
+      "profile": "As the Global Head for a business portfolio that comprises over twelve industry verticals, Ashiss Kumar Dash (“Dash”) is helping navigate the digital future for leading Fortune 500 and Global 2000 enterprises. A seasoned digital transformation leader with over 3 decades of experience, Dash is focused on driving transformation strategies and shaping the future of industries through the adoption of emerging technologies."
      },
      "status": "announced, not yet effective",
      "announced_on": "2026-07-23",
@@ -22203,14 +22203,14 @@
     },
     {
      "seat": "CEO",
-     "designation_as_written": "Segment Head for SURE and as Senior Management Personnel",
+     "designation_as_written": "Segment Head for Services Utilities Resources and Energy (‘SURE’) and Senior Management Personnel",
      "is_change": false,
      "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
       "name": "Ashiss Kumar Dash",
       "last_day": "not stated",
       "reason": "moved to another role in the company or group",
-      "reason_in_their_words": "The current Segment Head for SURE, Ashiss Kumar Dash will spend more time with external training and transition activities as the CEO designate.",
+      "reason_in_their_words": "The current Segment Head for SURE , Ashiss Kumar Dash will spend more time with external training and transition activities as the CEO designate.",
       "in_seat_since": "not stated",
       "stays_on_as": "CEO designate"
      },
@@ -22220,8 +22220,8 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "Mit holds a Bachelor of Engineering degree in Electronics and Telecommunication and an MBA from McCombs School of Business at UT Austin. He has also completed a Global Leadership Program from Stanford University Graduate School of Business and a Leadership Program from Harvard Business School.",
-      "experience_years": "over 30 years of experience",
+      "qualifications": "Bachelor of Engineering degree in Electronics and Telecommunication and an MBA from McCombs School of Business at UT Austin",
+      "experience_years": "over 30 years",
       "previous_roles": [
        {
         "company": "Infosys",
@@ -22230,18 +22230,18 @@
         "to": "not stated"
        }
       ],
-      "profile": "Mitrankur (Mit) Majumdar is the Executive Vice President and Global Head of the SURE segment at Infosys, leading the company's business across Services, Utilities, Resources and Energy. He collaborates with C-suite leaders across Global 2000 organizations and high-growth enterprises to shape business strategies, deliver transformative outcomes, and create lasting value through AI, data, cloud, and emerging technologies. With over 30 years of experience, Mit has evolved from a technology practitioner to a global business leader, bringing a distinctive blend of technical depth, strategic thinking, and market leadership."
+      "profile": "Mitrankur (Mit) Majumdar is the Executive Vice President and Global Head of the SURE segment at Infosys, leading the company's business across Services, Utilities, Resources  and  Energy ."
      },
      "status": "effective",
      "announced_on": "2026-08-24",
-     "quote": "This is to inform you that, based on the recommendations of the Nomination and Remuneration Committee, the Board approved and appointed Mitrankur Majumdar as Segment Head for Services Utilities Resources and Energy ('SURE') and as Senior Management Personnel of the Company with immediate effect."
+     "quote": "This is to inform you that, b ased on the recommendations of the Nomination and Remuneration Committee, the Board approved and appointed Mitrankur Majumdar as Segment Head for Services Utilities Resources and Energy  (‘SURE ’) and as Senior  Management Personnel  of the Company  with immediate effect."
     }
    ],
-   "read": "These Infosys filings cover quarterly results, press releases and management-change disclosures, including the Board's July 23, 2026 appointment of Ashiss Kumar Dash as CEO Designate and its intention to appoint him MD & CEO from April 1, 2027 succeeding Salil Parekh, while Jayesh Sanghrajka remains Chief Financial Officer throughout with no CFO change disclosed."
+   "read": "Infosys announced on 2026-07-23 that Ashiss Kumar Dash, appointed CEO Designate that day, is to succeed Salil Parekh as CEO and Managing Director on 2027-04-01 when Parekh's term ends on 2027-03-31; the documents show no change in the CFO seat (Jayesh Sanghrajka), and the remaining filings are press releases and a segment-head appointment."
   }
  },
  "INTELLECT::seat": {
-  "stamp": "edf279cafc1b02fe9566405c09523b96",
+  "stamp": "c08d9972a80ac176dead68945cf4350d",
   "answer": {
    "changes": [
     {
@@ -22263,7 +22263,7 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "He holds a Bachelor of Engineering in Mechanical Engineering from VIT",
+      "qualifications": "Bachelor of Engineering in Mechanical Engineering from VIT",
       "experience_years": "nearly two and a half decades",
       "previous_roles": [
        {
@@ -22274,7 +22274,7 @@
        },
        {
         "company": "Ebix",
-        "role": "significant contributions to product development in the insurance sector",
+        "role": "not stated",
         "from": "not stated",
         "to": "not stated"
        },
@@ -22285,29 +22285,23 @@
         "to": "not stated"
        },
        {
-        "company": "Intellect SEEC",
-        "role": "leading delivery, strategy, and innovation",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
         "company": "IntellectAI",
         "role": "Partner and EVP – Chief Technology Officer",
         "from": "not stated",
         "to": "not stated"
        }
       ],
-      "profile": "Deepak joined Intellect Design Arena in 2011, at a pivotal moment when the company was transitioning from Polaris Financial Technology toward a product-focused, IP-first strategy. He joined as an AVP and steadily rose through the organisation — leading delivery, strategy, and innovation at Intellect SEEC — before being elevated to Partner and EVP – Chief Technology Officer at IntellectAI. In each role, he deepened Intellect's capabilities in Big Data, AI, and Machine Learning, steadily building toward a singular vision. Over more than a decade of R&D under his leadership, Deepak's team created Purple Fabric — Intellect Design Arena's flagship platform designed to propel enterprise AI adoption for financial institutions to the next level."
+      "profile": "Deepak joined Intellect Design Arena in 2011, at a pivotal moment when the company was transitioning from Polaris Financial Technology toward a product -focused, IP- first strategy. He joined as an AVP and steadily rose through the organisation — leading del ivery, strategy, and innovation at Intellect SEEC — before being elevated to Partner and EVP – Chief Technology Officer at IntellectAI."
      },
      "status": "effective",
      "announced_on": "2026-06-08",
-     "quote": "We wish to inform that Mr. Deepak Dastrala has been appointed as the Chief Executive Officer (CEO) – Purple Fabric and will be designated as Senior Management Personnel."
+     "quote": "We wish to inform that Mr. Deepak Dastrala  has been appointed as the Chief Executive  Officer (CEO) – Purple Fabric and will be designated as Senior Management Personnel."
     },
     {
      "seat": "CEO",
-     "designation_as_written": "CEO - Intellect Wholesale Banking and Executive President & Group Chief Revenue Officer",
+     "designation_as_written": "Executive President & Group Chief Revenue Officer (GCRO); continues as CEO - Intellect Wholesale Banking",
      "is_change": false,
-     "not_a_change_because": "division or subsidiary seat",
+     "not_a_change_because": "other senior management",
      "outgoing": {
       "name": "",
       "last_day": "not stated",
@@ -22326,20 +22320,20 @@
       "experience_years": "not stated",
       "previous_roles": [
        {
-        "company": "Intellect Design Arena Ltd",
+        "company": "Intellect Design Arena",
         "role": "CEO - Intellect Wholesale Banking",
         "from": "not stated",
         "to": "not stated"
        }
       ],
-      "profile": "Manish has been a key member of Intellect's growth journey in deepening client relationships, strengthening enterprise deal leadership, and elevating the company's relevance across Tier-1 and Tier-2 financial institutions. His strategic insight, customer-centric approach, and expertise in complex transformation programs have helped position Intellect as a trusted partner for mission-critical modernisation."
+      "profile": "Manish has been a key member of Intellect’s growth journey in deepening client relationships, strengthening enterprise deal leadership, and elevating the company’s relevance across Tier-1 and Tier-2 financial institutions."
      },
      "status": "effective",
      "announced_on": "2025-12-03",
-     "quote": "Intellect Design Arena Ltd today announced the elevation of Manish Maakan to Executive President & Group Chief Revenue Officer (GCRO)."
+     "quote": "Manish will continue to serve as CEO - Intellect Wholesale Banking, while assuming an expanded mandate to drive Intellect’s global growth momentum across major financial hubs."
     }
    ],
-   "read": "These filings are quarterly results press releases, deal-win announcements and senior-management appointments at divisional level (Deepak Dastrala as CEO of the carved-out Purple Fabric line of business, Manish Maakan elevated to Executive President & Group CRO while continuing as CEO of Wholesale Banking, and Rakesh Srivastava as President & CRO for the Americas); Arun Jain continues throughout as Chairman and Managing Director, and no change to the company's own chief executive or CFO seat is stated."
+   "read": "No change in the company's chief executive or CFO: Arun Jain is named Chairman and Managing Director in December 2025, June 2026 and July 2026, no CFO is mentioned in any filing, and the only appointments are a line-of-business CEO (Deepak Dastrala, Purple Fabric, reporting to Arun Jain) and a Group Chief Revenue Officer elevation (Manish Maakan), alongside deal-win and Q1 FY27 results press releases."
   }
  },
  "INDUSINDBK::seat": {
@@ -59595,146 +59589,21 @@
   }
  },
  "IOC::seat": {
-  "stamp": "2f8ec410328162a895e67527a2f9a755",
+  "stamp": "c1605dea9952b3ddbe5d5c36ea00417a",
   "answer": {
    "changes": [
     {
      "seat": "CFO",
-     "designation_as_written": "Director (Finance) on the Board of Garden Reach Shipbuilders & Engineers Ltd",
+     "designation_as_written": "Executive Director (Finance), Pipelines Head Office",
      "is_change": false,
-     "not_a_change_because": "not this company",
+     "not_a_change_because": "division or subsidiary seat",
      "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
       "name": "N M Bhalerao",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [
-       {
-        "company": "Indian Oil Corporation Limited",
-        "role": "Executive Director (Finance), Pipelines Head Office",
-        "from": "not stated",
-        "to": "2025"
-       }
-      ],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2025-10-08",
-     "quote": "Shri N M Bhalerao, Executive Director (Finance), Pipelines Head Office, has ceased to be the Senior Management personnel of IndianOil (One level below the Board of Directors) on 06th October 2025 consequent upon his appointment as Director (Finance) on the Board of Garden Reach Shipbuilders & Engineers Ltd."
-    },
-    {
-     "seat": "CFO",
-     "designation_as_written": "Director (Finance) on the Board of Hindustan Copper Limited",
-     "is_change": false,
-     "not_a_change_because": "not this company",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
+      "last_day": "2025-10-06",
+      "reason": "moved to another role in the company or group",
+      "reason_in_their_words": "consequent upon his appointment as Director (Finance) on the Board of Garden Reach Shipbuilders & Engineers Ltd.",
       "in_seat_since": "not stated",
       "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "R V N Vishweshwar",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "not stated",
-      "age": "not stated",
-      "qualifications": "not stated",
-      "experience_years": "not stated",
-      "previous_roles": [
-       {
-        "company": "Indian Oil Corporation Limited",
-        "role": "Executive Director (Corporate Finance & Treasury), Corporate Office",
-        "from": "not stated",
-        "to": "2025"
-       }
-      ],
-      "profile": "not stated"
-     },
-     "status": "effective",
-     "announced_on": "2025-07-29",
-     "quote": "Shri R V N Vishweshwar, Executive Director (Corporate Finance & Treasury), Corporate Office, has cease to be the Senior Management personnel of IndianOil (One level below the Board of Directors) on 28th July 2025 consequent upon his appointment as Director (Finance) on the Board of Hindustan Copper Limited."
-    }
-   ],
-   "read": "Two Regulation 30 disclosures reporting that two IndianOil Executive Directors (Finance) ceased to be senior management personnel one level below the Board on leaving for Director (Finance) posts at other public-sector companies; neither filing touches IndianOil's own Chairman/Managing Director or Director (Finance)/CFO seat, and both pre-date the 2025-11-26 to 2026-11-26 window."
-  }
- },
- "IKS::seat": {
-  "stamp": "2fb59bfbca8192f3f661d85059608cb1",
-  "answer": {
-   "changes": [
-    {
-     "seat": "CEO",
-     "designation_as_written": "Global CEO of Inventurus Knowledge Solutions Inc, USA, wholly owned subsidiary of the Company",
-     "is_change": false,
-     "not_a_change_because": "division or subsidiary seat — Global CEO of the wholly owned US subsidiary, not the listed company's chief executive; also dated July 31/August 1, 2025, before 2025-11-26",
-     "outgoing": {
-      "name": "",
-      "last_day": "not stated",
-      "reason": "not stated",
-      "reason_in_their_words": "not stated",
-      "in_seat_since": "not stated",
-      "stays_on_as": ""
-     },
-     "incoming": {
-      "name": "Sachin Gupta",
-      "effective": "not stated",
-      "interim": false,
-      "from_where": "promoter family",
-      "age": "not stated",
-      "qualifications": "He holds a bachelor’s degree in engineering (computer) from the University of Pune.",
-      "experience_years": "over 17 years",
-      "previous_roles": [
-       {
-        "company": "Seletica Configurators India Private Limited",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Majoris Systems Private Limited",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       },
-       {
-        "company": "Lionbridge Technologies, Inc.",
-        "role": "not stated",
-        "from": "not stated",
-        "to": "not stated"
-       }
-      ],
-      "profile": "Mr. Sachin Gupta is a Founder and one of the Promoter of the Company. He is the Global CEO of Inventurus Knowledge Solutions Inc. He holds a bachelor’s degree in engineering (computer) from the University of Pune. He is also a member of the Young Presidents’ Organisation. He has over 17 years of experience in business management. In the past, he has been associated with Seletica Configurators India Private Limited, Majoris Systems Private Limited and Lionbridge Technologies, Inc. and has prior experience in software and business development."
-     },
-     "status": "effective",
-     "announced_on": "2025-07-31",
-     "quote": "The Board noted that Mr. Sachin Gupta has been designated as Global CEO of Inventurus Knowledge Solutions Inc, USA, wholly owned subsidiary of the Company."
-    },
-    {
-     "seat": "CEO",
-     "designation_as_written": "Whole-time Director of the Company",
-     "is_change": false,
-     "not_a_change_because": "not the chief executive — the documents nowhere describe the Whole-time Director as the Company's chief executive; the resignation also took effect July 31, 2025, before 2025-11-26",
-     "outgoing": {
-      "name": "Sachin Gupta",
-      "last_day": "2025-07-31",
-      "reason": "resignation",
-      "reason_in_their_words": "Mr. Sachin Gupta has tendered his resignation as a Whole-time Director of the Company, due to his personal reasons.",
-      "in_seat_since": "not stated",
-      "stays_on_as": "Additional Director (Non-Executive, Non-Independent) of the Company w.e.f. August 1, 2025, and Global CEO of Inventurus Knowledge Solutions Inc, USA"
      },
      "incoming": {
       "name": "",
@@ -59748,14 +59617,50 @@
       "profile": "not stated"
      },
      "status": "effective",
-     "announced_on": "2025-07-31",
-     "quote": "Mr. Sachin Gupta (DIN: 02239277), Whole-time Director of the Company has tendered his resignation from the position of the Whole-time Director of the Company with effect from close of business hours on July 31, 2025."
+     "announced_on": "2025-10-08",
+     "quote": "Pursuant to the Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, it is hereby informed that Shri N M Bhalerao, Executive Director (Finance), Pipelines Head Office, has ceased to be the Senior Management personnel of IndianOil (One level below the Board of Directors) on 06\" October 2025 consequent upon his appointment as Director (Finance) on the Board of Garden Reach Shipbuilders & Engineers Ltd."
     },
     {
      "seat": "CFO",
-     "designation_as_written": "Ms. Nithya Balasubramanin, CFO (KMP of the Company), as an Additional Director (Whole-time Director)",
+     "designation_as_written": "Executive Director (Corporate Finance & Treasury), Corporate Office",
      "is_change": false,
-     "not_a_change_because": "same person, new title — the sitting CFO was additionally appointed Whole-time Director and expressly continues as CFO; also dated August 1, 2025, before 2025-11-26",
+     "not_a_change_because": "other senior management",
+     "outgoing": {
+      "name": "R V N Vishweshwar",
+      "last_day": "2025-07-28",
+      "reason": "moved to another role in the company or group",
+      "reason_in_their_words": "consequent upon his appointment as Director (Finance) on the Board of Hindustan Copper Limited.",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "",
+      "effective": "not stated",
+      "interim": false,
+      "from_where": "not stated",
+      "age": "not stated",
+      "qualifications": "not stated",
+      "experience_years": "not stated",
+      "previous_roles": [],
+      "profile": "not stated"
+     },
+     "status": "effective",
+     "announced_on": "2025-07-29",
+     "quote": "Pursuant to the Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, it is hereby informed that Shri R V N Vishweshwar, Executive Director (Corporate Finance & Treasury), Corporate Office, has cease to be the Senior Management personnel of IndianOil (One level below the Board of Directors) on 28\" July 2025 consequent upon his appointment as Director (Finance) on the Board of Hindustan Copper Limited."
+    }
+   ],
+   "read": "Two Regulation 30 'Change in Senior Management' filings (July and October 2025) report finance executives one level below the Board leaving IndianOil to become Director (Finance) at other companies; neither concerns IndianOil's own Chairman or Director (Finance), and both fall before 2025-11-26, so no chief executive or CFO change is shown in the period."
+  }
+ },
+ "IKS::seat": {
+  "stamp": "14fb7bf2c98bb7868a779a4af9e3476f",
+  "answer": {
+   "changes": [
+    {
+     "seat": "CFO",
+     "designation_as_written": "CFO (Key Managerial Personnel of the Company), as an Additional Director (Whole-time Director)",
+     "is_change": false,
+     "not_a_change_because": "same person, new title — the sitting CFO was additionally appointed Whole-time Director and continues as CFO; the event (2025-08-01) is also before the 2025-11-26 to 2026-11-26 period",
      "outgoing": {
       "name": "",
       "last_day": "not stated",
@@ -59770,8 +59675,8 @@
       "interim": false,
       "from_where": "internal",
       "age": "not stated",
-      "qualifications": "bachelor’s degree of engineering in electrical and electronical engineering from the Birla University of Technology & Science, Rajasthan, and a post graduate diploma in management from Indian Institute of Management, Bangalore",
-      "experience_years": "over 17 years",
+      "qualifications": "bachelor's degree of engineering in electrical and electronical engineering from the Birla University of Technology & Science, Rajasthan, and a post graduate diploma in management from Indian Institute of Management, Bangalore",
+      "experience_years": "over 17 years of experience in the field of corporate finance and equities research",
       "previous_roles": [
        {
         "company": "McKinsey & Company, Inc",
@@ -59792,14 +59697,61 @@
         "to": "not stated"
        }
       ],
-      "profile": "Ms. Nithya Balasubramanian holds a bachelor’s degree of engineering in electrical and electronical engineering from the Birla University of Technology & Science, Rajasthan, and a post graduate diploma in management from Indian Institute of Management, Bangalore. She has over 17 years of experience in the field of corporate finance and equities research. She has previously worked with McKinsey & Company, Inc as their engagement manager, Cipla Limited as their vice president and Alliance Bernstein Business Services Private Limited as their vice president/director, senior research analyst."
+      "profile": "Ms. Nithya Balasubramanian holds a bachelor's degree of engineering in electrical and electronical engineering from the Birla University of Technology & Science, Rajasthan, and a post graduate diploma in management from Indian Institute of Management, Bangalore. She has over 17 years of experience in the field of corporate finance and equities research. She has previously worked with McKinsey & Company, Inc as their engagement manager, Cipla Limited as their vice president and Alliance Bernstein Business Services Private Limited as their vice president/director, senior research analyst."
      },
      "status": "effective",
      "announced_on": "2025-07-31",
      "quote": "Ms. Nithya Balasubramanian continued to be Chief Financial Officer of the Company."
+    },
+    {
+     "seat": "CEO",
+     "designation_as_written": "Global CEO of Inventurus Knowledge Solutions Inc, USA, wholly owned subsidiary of the Company",
+     "is_change": false,
+     "not_a_change_because": "division or subsidiary seat — the Global CEO designation is at the wholly owned US subsidiary, not the listed company; his resignation as Whole-time Director of the Company (close of business 2025-07-31, staying on as Non-Executive, Non-Independent Director) is a director seat the documents do not describe as the company's chief executive; both events are also before the 2025-11-26 to 2026-11-26 period",
+     "outgoing": {
+      "name": "",
+      "last_day": "not stated",
+      "reason": "not stated",
+      "reason_in_their_words": "not stated",
+      "in_seat_since": "not stated",
+      "stays_on_as": ""
+     },
+     "incoming": {
+      "name": "Sachin Gupta",
+      "effective": "not stated",
+      "interim": false,
+      "from_where": "internal",
+      "age": "not stated",
+      "qualifications": "bachelor's degree in engineering (computer) from the University of Pune",
+      "experience_years": "over 17 years of experience in business management",
+      "previous_roles": [
+       {
+        "company": "Seletica Configurators India Private Limited",
+        "role": "not stated",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "Majoris Systems Private Limited",
+        "role": "not stated",
+        "from": "not stated",
+        "to": "not stated"
+       },
+       {
+        "company": "Lionbridge Technologies, Inc.",
+        "role": "not stated",
+        "from": "not stated",
+        "to": "not stated"
+       }
+      ],
+      "profile": "Mr. Sachin Gupta is a Founder and one of the Promoter of the Company. He is the Global CEO of Inventurus Knowledge Solutions Inc. He holds a bachelor's degree in engineering (computer) from the University of Pune. He is also a member of the Young Presidents' Organisation. He has over 17 years of experience in business management. In the past, he has been associated with Seletica Configurators India Private Limited, Majoris Systems Private Limited and Lionbridge Technologies, Inc. and has prior experience in software and business development."
+     },
+     "status": "effective",
+     "announced_on": "2025-07-31",
+     "quote": "The Board noted that Mr. Sachin Gupta has been designated as Global CEO of Inventurus Knowledge Solutions Inc, USA, wholly owned subsidiary of the Company."
     }
    ],
-   "read": "These are IKS's July 31 and August 1, 2025 board-outcome and change-in-directorate filings — Q1 FY26 results, Sachin Gupta designated Global CEO of the US subsidiary while resigning as Whole-time Director and joining as a non-executive director, CFO Nithya Balasubramanian additionally made a Whole-time Director, Garheng Albert Kong added as independent director and KKC & Associates LLP named internal auditor — all predating 2025-11-26, so no change of the Company's chief executive or CFO seat falls within 2025-11-26 to 2026-11-26."
+   "read": "Two filings of 31 July and 1 August 2025 on the Q1 FY26 results board meeting and board changes (Sachin Gupta designated Global CEO of the US subsidiary and moving from Whole-time Director to Non-Executive Director; CFO Nithya Balasubramanian additionally made Whole-time Director; a new independent director; an internal auditor) — no change in the company's own chief executive or CFO seat between 2025-11-26 and 2026-11-26 is stated."
   }
  },
  "IXIGO::seat": {
