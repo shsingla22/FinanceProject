@@ -2100,8 +2100,8 @@ def ownership_list(own: list[dict]) -> list[str]:
                 out_final = "**0%** (NSE register)"
         A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {out_name} | {out_final} | "
                  f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {routes_cell(o)} | "
-                 f"{staying_cell(o)} | {hold} | "
-                 f"{o.get('status') or 'completed'}" + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "")
+                 f"{staying_cell(o)} | {hold} | "                 + (f"in progress when last read ({o['status_as_of']})" if o.get("status_as_of") and o.get("status") == "in progress"
+                    else f"{o.get('status') or 'completed'}") + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "")
                  + (" ⚠ names not matched in the filings read" if o.get("verified") is False else "")
                  + f" | {_then_cell(ret)} | {('₹' + format(ret['now'][1], ',.2f')) if ret else '—'} | {_return_cell(ret)} |")
     return A
@@ -2687,6 +2687,10 @@ def merge_history(records: list[dict]) -> dict:
         windows = sorted(set(twin["windows"]) | set(e["windows"]))
         kept[kept.index(twin)] = {**best, "ownership": own, "windows": windows, "other_years": notes,
                                   "also_read_in": [x for x in windows if x != best["window"][1]]}
+    newest = max((c["window"][1] for c in kept), default="")
+    for i, c in enumerate(kept):                             # an older year's 'in progress' is where the reading of that year stopped
+        if c["ownership"].get("status") == "in progress" and max(c["windows"]) < newest:
+            kept[i] = {**c, "ownership": {**c["ownership"], "status_as_of": max(c["windows"])}}
     seen = set()
     same = [c for c in same if not ((c["symbol"], c["ownership"].get("what_happened", "")[:60]) in seen
                                     or seen.add((c["symbol"], c["ownership"].get("what_happened", "")[:60])))]

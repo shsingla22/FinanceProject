@@ -259,17 +259,241 @@ def read(today: dt.date, years: int, members: dict[str, str], workers: int) -> d
     return dict(by)
 
 
+# ------------------------------------------- when the exchange's site will not answer
+#
+# Two other public sources carry the older years. Neither is the site's API:
+#   - the exchange's ARCHIVE of each trading day (`An<ddmmyy>.txt` inside the
+#     daily price bundle): every announcement of the day — company, symbol,
+#     subject and the exchange's own summary of it. No attachment.
+#   - the regulator's list of TAKEOVER FILINGS (SEBI: letters of offer and
+#     draft letters of offer of every open offer), each with its document.
+
+AN_RX = re.compile(r"^(?P<name>\S.*?)\s{2,}(?P<sym>[A-Z0-9&\-]{1,20})\s*:\s*(?P<cat>[^:]{2,90}?)\s+(?P=sym)\s*:\s*(?P<text>.*)$")
+SUMMARY_DIR = MF.TEXT_DIR / "an"
+SEBI_LIST = MF.OUT_DIR / "_sebi_takeovers.csv"
+SEBI_FIELDS = ["date", "title", "url", "symbol", "pdf"]
+SEBI_PAGE = "https://www.sebi.gov.in/sebiweb/ajax/home/getnewslistinfo.jsp"
+SEBI_HOME = "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=20&smid=0"
+
+
+def archive_day(zpath: Path) -> list[dict]:
+    """The announcements of one trading day from the exchange's archive bundle: [{'name', 'symbol', 'category', 'text'}]."""
+    import zipfile
+    try:
+        with zipfile.ZipFile(zpath) as z:
+            name = next((n for n in z.namelist() if n.lower().startswith("an") and n.lower().endswith(".txt")), None)
+            raw = z.read(name).decode("utf-8", "replace") if name else ""
+    except (zipfile.BadZipFile, OSError):
+        return []
+    out, cur = [], None
+    for line in raw.splitlines():
+        m = AN_RX.match(line)
+        if m:
+            cur = {"name": m.group("name").strip(), "symbol": m.group("sym"), "category": m.group("cat").strip(), "text": m.group("text").strip()}
+            out.append(cur)
+        elif cur is not None and line.strip():           # a summary runs over several lines
+            cur["text"] += " " + line.strip()
+    return out
+
+
+def _bundle_day(p: Path) -> str:
+    n = p.name
+    return f"20{n[6:8]}-{n[4:6]}-{n[2:4]}"
+
+
+def fetch_archive_index(today: dt.date, years: int, members: dict[str, str]) -> dict:
+    """The index of the days the site's feed has not given us, from the
+    archive bundles on disk; and the companies' names of those days, for
+    matching the regulator's list."""
+    import hashlib
+    import demerger_ground_truth as DG
+    start = span(today, years)[0].isoformat()
+    rows = {r["ann_id"]: r for r in MF.read_csv(INDEX)}
+    have_days = {r["date"] for r in rows.values() if not r["ann_id"].startswith("an")}
+    store_from = min((r["date"] for r in DR.load_all().values()), default=today.isoformat())
+    al = aliases(members)
+    names: dict[str, set] = defaultdict(set)
+    added = days = 0
+    for p in sorted(DG.BUNDLES.glob("PR*.zip"), key=_bundle_day):
+        day = _bundle_day(p)
+        if day < start or day >= store_from or day in have_days:
+            continue
+        days += 1
+        for a in archive_day(p):
+            sym = a["symbol"]
+            if sym in al and day < al[sym][1]:
+                sym = al[sym][0]
+            if sym not in members:
+                continue
+            names[sym].add(a["name"])
+            text = re.sub(r"\s+", " ", a["text"]).strip()
+            aid = f"an{day.replace('-', '')}-{sym}-{hashlib.md5((a['category'] + text).encode('utf-8', 'replace')).hexdigest()[:10]}"
+            if aid not in rows:
+                added += 1
+            rows[aid] = {"date": day, "symbol": sym, "company": members[sym], "category": a["category"], "headline": text[:6000],
+                         "attachment": "", "ann_id": aid, "file_size": "", "filed_as": a["symbol"]}
+    MF.write_csv(INDEX, sorted(rows.values(), key=lambda r: (r["date"], r["symbol"], r["ann_id"])), INDEX_FIELDS)
+    old = {r["symbol"]: set(filter(None, r["names"].split(" | "))) for r in MF.read_csv(MF.OUT_DIR / "_history_names.csv")}
+    for s, v in names.items():
+        old.setdefault(s, set()).update(v)
+    MF.write_csv(MF.OUT_DIR / "_history_names.csv", [{"symbol": s, "names": " | ".join(sorted(v))} for s, v in sorted(old.items())], ["symbol", "names"])
+    return {"archive_days": days, "added": added, "index": len(rows)}
+
+
+def summaries(today: dt.date, years: int, members: dict[str, str]) -> dict:
+    """The archive's own summary of an announcement is its text where there
+    is no attachment to read: kept for every announcement in an ownership
+    or takeover category, and for any other whose summary speaks of
+    promoters, control, an open offer or reclassification."""
+    start = span(today, years)[0].isoformat()
+    mine = {r["ann_id"]: r for r in MF.read_csv(MF.FILINGS)}
+    SUMMARY_DIR.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for r in MF.read_csv(INDEX):
+        if r.get("attachment") or r["date"] < start or r["ann_id"] in mine or r["symbol"] not in members:
+            continue
+        cat = (r["category"] or "").strip().lower()
+        line = f"{r['category']}: {r['headline']}"
+        if not (cat in OWN_CATEGORIES or cat == "disclosure under sebi takeover regulations" or OWN_LINE_RX.search(line)):
+            continue
+        if len(r["headline"]) < 40:
+            continue
+        path = SUMMARY_DIR / f"{r['symbol'].replace('&', '_')}_{r['ann_id']}.txt"
+        path.write_text(f"[The exchange's summary of this announcement, {r['date']} — the attachment itself was not read]\n{line}\n", encoding="utf-8")
+        mine[r["ann_id"]] = {"date": r["date"], "symbol": r["symbol"], "company": r["company"], "category": r["category"],
+                             "headline": r["headline"][:400], "attachment": "", "ann_id": r["ann_id"], "file_size": "",
+                             "read_status": "read", "text_file": str(path.relative_to(MF.OUT_DIR)), "pages": "1",
+                             "chars": str(len(line)), "method": "exchange summary"}
+        n += 1
+    MF.write_csv(MF.FILINGS, sorted(mine.values(), key=lambda r: (r["date"], r["symbol"], r["ann_id"])), MF.FILING_FIELDS)
+    return {"summaries_kept": n}
+
+
+def _key(name: str) -> str:
+    n = re.sub(r"\b(limited|ltd\.?|the|company|co\.?|india|corporation|corp\.?|industries|enterprises)\b", " ", (name or "").lower())
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
+def sebi_list(start: str, end: str, pages: int = 60) -> list[dict]:
+    """The regulator's takeover filings dated in [start, end]: date, title, url."""
+    import html as H
+    known = {r["url"]: r for r in MF.read_csv(SEBI_LIST)}
+    mon = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+    row_rx = re.compile(r"<tr[^>]*>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>\s*<a[^>]*href=['\"]([^'\"]+)['\"][^>]*>(.*?)</a>", re.S)
+    for pg in range(0, pages):
+        if pg == 0:
+            code, body = FA._get(SEBI_HOME, timeout=60)
+        else:
+            data = (f"nextValue={pg}&next=n&search=&fromDate=&toDate=&fromYear=&toYear=&deptId=-1&sid=3&ssid=20&smid=0&ssidhidden=20"
+                    f"&intmid=-1&sText=Filings&ssText=Takeovers&smText=&doDirect={pg}").encode()
+            import urllib.request
+            code, body = 0, b""
+            for attempt in range(3):
+                try:
+                    req = urllib.request.Request(SEBI_PAGE, data=data, headers={"User-Agent": FA.UA, "Referer": SEBI_HOME,
+                                                                               "Content-Type": "application/x-www-form-urlencoded"})
+                    with urllib.request.urlopen(req, timeout=60) as resp:
+                        code, body = resp.status, resp.read()
+                    break
+                except Exception:                        # noqa: BLE001
+                    time.sleep(3 * (attempt + 1))
+        if code != 200 or not body:
+            log(f"sebi list page {pg}: HTTP {code}")
+            continue
+        got, oldest = 0, "9999"
+        for d, u, n in row_rx.findall(body.decode("utf-8", "replace")):
+            d = re.sub(r"\s+", " ", re.sub("<.*?>", "", d)).strip()
+            m = re.match(r"([A-Za-z]{3})\w*\s+(\d{1,2}),\s*(\d{4})", d)
+            if not m or m.group(1).lower() not in mon:
+                continue
+            iso = f"{m.group(3)}-{mon[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+            oldest = min(oldest, iso)
+            title = re.sub(r"\s+", " ", H.unescape(re.sub("<.*?>", "", n))).replace("\u200b", "").strip()
+            if start <= iso <= end and u.startswith("https://www.sebi.gov.in/"):
+                known.setdefault(u, {"date": iso, "title": title, "url": u, "symbol": "", "pdf": ""})
+                got += 1
+        log(f"sebi list page {pg}: {got} in range (oldest on page {oldest})")
+        if oldest < start:
+            break
+        time.sleep(1.2)
+    rows = sorted(known.values(), key=lambda r: (r["date"], r["url"]))
+    MF.write_csv(SEBI_LIST, rows, SEBI_FIELDS)
+    return rows
+
+
+def fetch_sebi(today: dt.date, years: int, members: dict[str, str], workers: int = 4) -> dict:
+    """Open-offer documents of universe companies from the regulator's list,
+    for the days the exchange's own filings were not read with their
+    attachments. The target is matched by name — today's and the names the
+    company carried in the archive of those years."""
+    start = span(today, years)[0].isoformat()
+    first_api = min((r["date"] for r in MF.read_csv(INDEX) if not r["ann_id"].startswith("an")), default=today.isoformat())
+    rows = sebi_list(start, first_api)
+    by_key: dict[str, str] = {}
+    for s, co in members.items():
+        by_key[_key(co)] = s
+    for r in MF.read_csv(MF.OUT_DIR / "_history_names.csv"):
+        for nm in r["names"].split(" | "):
+            if len(_key(nm)) >= 5:
+                by_key.setdefault(_key(nm), r["symbol"])
+    mine = {r["ann_id"]: r for r in MF.read_csv(MF.FILINGS)}
+    todo = []
+    for r in rows:
+        target = re.split(r"\s+[-–—]\s+|\s*\(", r["title"])[0]
+        target = re.sub(r"^(open offer (?:to the (?:public )?shareholders )?(?:of|for)|letter of offer (?:of|for|-)|in the matter of)\s+", "", target, flags=re.I)
+        r["symbol"] = by_key.get(_key(target), "")
+        if not r["symbol"]:
+            continue
+        if not r.get("pdf"):
+            # an entry carries the offer's documents: the public announcement, the detailed statement, the letter of offer,
+            # the addenda, the pre- and post-offer advertisements
+            code, body = FA._get(r["url"], timeout=60)
+            page = body.decode("utf-8", "replace") if body else ""
+            found = []
+            for m in re.finditer(r"""(?:href|src|file)=["']?((?:https://www\.sebi\.gov\.in)?/sebi_data/(?:attachdocs|commondocs)/[^"'<>]+?\.pdf)""", page, re.I):
+                u = m.group(1)
+                u = ("https://www.sebi.gov.in" + u if u.startswith("/") else u).replace(" ", "%20")
+                if u not in found:
+                    found.append(u)
+            r["pdf"] = " | ".join(found[:10])
+            time.sleep(1.0)
+        ident = re.sub(r"[^0-9]", "", r["url"].rsplit("_", 1)[-1])[:12]
+        for k, u in enumerate(filter(None, r["pdf"].split(" | "))):
+            aid = f"sebi-{ident}-{k}"
+            mm = re.search(r"/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-(\d{4})/", u)
+            month = f"{mm.group(2)}-{['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].index(mm.group(1)) + 1:02d}-01" if mm else r["date"]
+            doc = re.sub(r"_p$", "", re.sub(r"%20", " ", u.rsplit("/", 1)[-1][:-4]))
+            if aid not in mine or not mine[aid].get("read_status"):
+                todo.append({"date": max(r["date"], month), "symbol": r["symbol"], "company": members[r["symbol"]], "category": "Open Offer",
+                             "headline": f"Takeover filing with SEBI — {r['title']}: {doc}", "attachment": u, "ann_id": aid, "file_size": "",
+                             "read_status": "", "text_file": "", "pages": "", "chars": "", "method": ""})
+    MF.write_csv(SEBI_LIST, sorted(rows, key=lambda r: (r["date"], r["url"])), SEBI_FIELDS)
+    log(f"sebi: {len(rows)} filings in range; {sum(1 for r in rows if r['symbol'])} of universe companies; {len(todo)} documents to read")
+    with cf.ProcessPoolExecutor(max_workers=workers) as ex:
+        for res in ex.map(MF.read_one, todo):
+            mine[res["ann_id"]] = res
+    MF.write_csv(MF.FILINGS, sorted(mine.values(), key=lambda r: (r["date"], r["symbol"], r["ann_id"])), MF.FILING_FIELDS)
+    return {"sebi_in_range": len(rows), "universe": sum(1 for r in rows if r["symbol"]), "read": sum(1 for x in todo if mine[x["ann_id"]].get("read_status") == "read"),
+            "not_read": [mine[x["ann_id"]].get("read_status") for x in todo if mine[x["ann_id"]].get("read_status") != "read"][:20]}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--years", type=int, default=5)
     ap.add_argument("--as-of", dest="as_of", default=None)
-    ap.add_argument("--stage", default="registers", help="registers | plan | read")
+    ap.add_argument("--stage", default="registers", help="registers | plan | read | archive (index and summaries from the exchange's "
+                                                         "daily archive, when its site will not answer) | sebi (takeover filings)")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
     today = dt.date.fromisoformat(args.as_of) if args.as_of else dt.date.today()
     members = FA.universe()
     if args.stage == "registers":
         print(json.dumps(fetch_registers(today, args.years, members)))
+    elif args.stage == "archive":
+        out = fetch_archive_index(today, args.years, members)
+        print(json.dumps(out | summaries(today, args.years, members)))
+    elif args.stage == "sebi":
+        print(json.dumps(fetch_sebi(today, args.years, members)))
     elif args.stage == "plan":
         p = plan(today, args.years, members)
         by = defaultdict(int)
