@@ -1947,6 +1947,9 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
           f"- **Staying as promoter:** {owners_cell(o.get('staying') or [], 'nobody')}",
           f"- **Arriving as promoter:** {owners_cell(o.get('arriving') or [], 'nobody')}",
           f"- **Control:** {o.get('control_before') or 'not stated'} → {o.get('control_after') or 'not stated'}", ""]
+    if o.get("verified") is False:
+        A += ["> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the "
+              "exchange's registers. Read the filings before relying on it.", ""]
     if final_line(o):
         A += [f"**Final shareholding:** {final_line(o)}", ""]
     A += [routes_line(o), ""]
@@ -2015,10 +2018,19 @@ def ownership_list(own: list[dict]) -> list[str]:
         hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
         kind = (o.get("kind") or o["label"]) + (f" — **small holding: the leaving promoter held {o['leaving_pct']:g}%**" if o.get("small_exit") else "")
         names = owners_names
-        A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {names(o.get('leaving') or [])} | {final_cell(o, 'outgoing')} | "
+        out_name, out_final = names(o.get("leaving") or []), final_cell(o, "outgoing")
+        before = _clean(o.get("control_before"))
+        if out_name == "nobody" and o["verdict"] == "promoter_exit" and not o.get("arriving"):
+            # the registers show a promoter gone, but the filings read do not name it: say so, with the register's own figure
+            known = before and not re.search(r"no promoter|not stated|not named", before, re.I)
+            out_name = (_fit(before, 70) if known else "the earlier promoter") + " (not named in the filings read)"
+            if mv.get("latest") and mv["latest"][1] == 0:
+                out_final = "**0%** (NSE register)"
+        A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {out_name} | {out_final} | "
                  f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {routes_cell(o)} | "
                  f"{staying_cell(o)} | {hold} | "
-                 f"{o.get('status') or 'completed'}" + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "") + " |")
+                 f"{o.get('status') or 'completed'}" + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "")
+                 + (" ⚠ names not matched in the filings read" if o.get("verified") is False else "") + " |")
     return A
 
 
@@ -2630,6 +2642,12 @@ def render_history(records: list[dict], merged: dict, years: int) -> str:
           + (f"; {len(gone)} such are named at the end." if gone else "."), "",
           "**A change that runs across two years** — announced in one, completed in the next — is listed once, under the year whose reading "
           "is the more complete, with the day it was first shown.", ""]
+    failed = {f"{rec['meta']['window_from']} → {rec['meta']['window_to']}": sorted(
+        c["symbol"] for c in rec["companies"] if str((c.get("own_judge") or {}).get("status", "")).startswith("judge failed")) for rec in records}
+    if any(failed.values()):
+        A += ["> **Incomplete.** The reading model failed on some candidate companies, so their year is NOT read and a change there can be "
+              "missing: " + "; ".join(f"{w}: {len(s)} companies ({', '.join(s[:12])}{'…' if len(s) > 12 else ''})" for w, s in failed.items() if s)
+              + ". Run `analyze.py history` again: only these are asked again.", ""]
     A += ["## 1. Companies where the promoters changed", "",
           "Each row gives the **outgoing promoter** and what it holds at the end, the **new promoter** and what it holds at the end, **how the "
           "stake was acquired** (every route, in order; where nobody arrives, how the promoter left) and who is **staying**. Each owner is "
@@ -2728,8 +2746,9 @@ def cmd_history(args, runner=None) -> dict:
     finally:
         LINKS = True
         set_out_dir(home)
+    n_failed = sum(1 for rec in records for c in rec["companies"] if str((c.get("own_judge") or {}).get("status", "")).startswith("judge failed"))
     print(f"wrote {report} ({len(md.splitlines())} lines); {len(merged['events'])} promoter changes over {args.years} years; "
-          f"{len(merged['same'])} same-owner moves; {len(merged['left_out'])} left out")
+          f"{len(merged['same'])} same-owner moves; {len(merged['left_out'])} left out; {n_failed} readings FAILED")
     return {"records": records, **merged}
 
 
