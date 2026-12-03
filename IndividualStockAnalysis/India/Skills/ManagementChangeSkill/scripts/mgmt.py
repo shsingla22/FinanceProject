@@ -211,6 +211,15 @@ TARGET_RX = re.compile(r"\b(?:of|in)\s+(?:the\s+)?(?:target\s+)?company\b|\btarg
 OWN_STRONG = ("open_offer", "change_of_control", "reclassification", "disinvestment", "insolvency")
 
 
+# In an archived summary line these speak of the filer itself; 'acquisition of control' does not (it is usually of another company)
+SUMMARY_RULES = ("open_offer", "reclassification", "promoter_sale", "disinvestment")
+
+
+def is_summary(row: dict) -> bool:
+    """The text on file is the exchange's summary of the announcement (older years, where the attachment could not be read)."""
+    return "/text/an/" in str(row.get("text_path", "")).replace("\\", "/")
+
+
 def ownership_hits(text: str, max_per_rule: int = 3) -> list[dict]:
     """[{rule, target, snippet}] — ownership language in a filing's text.
     `target` says the sentence speaks of THIS company's own shares or
@@ -309,7 +318,12 @@ def scan_filing(row: dict, text: str | None = None) -> dict:
         kmp = [h for h in kmp_hits(body) if h["event"] in ("appointment", "cessation")]
     own = [h for h in ownership_hits(text) if h["target"]]
     flags = ownership_flags(text)
-    return {"kmp": kmp, "kmp_flags": sorted({(h["seat"], h["event"]) for h in kmp if not h["lower"] and not h["unit"]}),
+    summary = is_summary(row)
+    if summary:
+        # the exchange's own summary of a company's announcement: the company is the subject without saying 'of the Company'
+        hits = [h for h in ownership_hits(text) if h["rule"] in SUMMARY_RULES or h["target"]]
+        own, flags = hits, {h["rule"] for h in hits}
+    return {"summary_rule": summary, "kmp": kmp, "kmp_flags": sorted({(h["seat"], h["event"]) for h in kmp if not h["lower"] and not h["unit"]}),
             "own": own, "own_flags": sorted(flags), "chars": len(text)}
 
 

@@ -177,7 +177,7 @@ def scan_all(filings: list[dict], workers: int = 6) -> dict[str, dict]:
     vkey = J.stamp_of(version, *[r.pattern for r in M.OWN_RULES.values()], M.BOILER_RX.pattern, M.TARGET_RX.pattern)
     if cache.get("_version") != vkey:
         cache = {"_version": vkey}
-    todo = [r for r in filings if r["ann_id"] not in cache]
+    todo = [r for r in filings if r["ann_id"] not in cache or (M.is_summary(r) and "summary_rule" not in cache[r["ann_id"]])]
     if todo:
         log(f"[scan] {len(todo)} filings to read mechanically ({len(filings) - len(todo)} cached)")
         with cf.ProcessPoolExecutor(max_workers=workers) as ex:
@@ -292,6 +292,11 @@ def build_candidates(today: dt.date, days: int = M.WINDOW_DAYS, only: set[str] |
             own_why.append("smaller moves in " + ", ".join(minor) + (" with ownership language in the filings or calls" if strong_text or own_calls else ""))
         if not own_why and len(own_calls) >= 2 and strong_text:
             own_why.append("ownership language on the calls and in the filings")
+        told = [r for r in own_rows if M.is_summary(r) and set(r["flags"]) & (set(M.OWN_STRONG) | set(M.SUMMARY_RULES))]
+        if not own_why and told and not mv.get("base"):
+            # an older year with no register to set it against: one archived announcement that says so is enough to read the company
+            own_why.append(f"{len(told)} archived announcement(s) that speak of an open offer, a reclassification or a promoter's sale; "
+                           "no shareholding register for this year")
         out[sym] = {"symbol": sym, "company": members[sym],
                     "seat": {"candidate": bool(seat_why), "why": seat_why, "filings": seat_rows, "calls": seat_calls, "roster": rost},
                     "own": {"candidate": bool(own_why), "why": own_why, "filings": own_rows, "calls": own_calls,
@@ -2694,11 +2699,23 @@ def merge_history(records: list[dict]) -> dict:
     seen = set()
     same = [c for c in same if not ((c["symbol"], c["ownership"].get("what_happened", "")[:60]) in seen
                                     or seen.add((c["symbol"], c["ownership"].get("what_happened", "")[:60])))]
-    return {"events": kept, "same": same, "left_out": gone}
+    # an older year's reclassification known only from the exchange's one-line summary: who left and with how much is not
+    # on file, so it cannot be told from a minor relative's 0.1% — listed apart, not counted as a promoter exit
+    unsized = [c for c in kept if unsized_exit(c)]
+    kept = [c for c in kept if not unsized_exit(c)]
+    return {"events": kept, "same": same, "left_out": gone, "unsized": unsized}
+
+
+def unsized_exit(c: dict) -> bool:
+    o = c["ownership"]
+    own = c.get("own") or {}
+    return bool(o.get("verdict") == "promoter_exit" and o.get("leaving_pct") is None and not (own.get("shareholding") or {}).get("base")
+                and own.get("filings") and all(M.is_summary(r) for r in own["filings"]))
 
 
 def render_history(records: list[dict], merged: dict, years: int) -> str:
     ev, same, gone = merged["events"], merged["same"], merged["left_out"]
+    unsized = merged.get("unsized") or []
     span = (records[-1]["meta"]["window_from"], records[0]["meta"]["window_to"])
     by_w = defaultdict(list)
     for c in ev:
@@ -2761,6 +2778,20 @@ def render_history(records: list[dict], merged: dict, years: int) -> str:
         A += ["### Not a change of owner — the same owner moved its holding between its own vehicles", "",
               "Read, looked through to the ultimate owner, and not counted above.", ""]
         A += same_owner_list(sorted(same, key=lambda c: (c["window"][1], c["symbol"]), reverse=True)) + [""]
+    if unsized:
+        A += ["### Promoter reclassifications of the older years whose size is not on file", "",
+              f"Not counted above. For {len(unsized)} companies the only record on file is the exchange's one-line summary of an announcement that "
+              "a promoter or promoter-group member was being reclassified as public: it does not say how much they held, and often not who. "
+              "Most such requests are from relatives or minor group entities holding a fraction of a percent; a few are real exits. They are "
+              "listed so that none is hidden — read the filing before treating any as a change of owner.", "",
+              "| Company | First shown | Who, as the summary names them | Status when last read | Share price at announcement | Present share price | Return since (CAGR) |",
+              "|---|---|---|---|---:|---:|---|"]
+        for c in sorted(unsized, key=lambda c: (announced_day(c), c["symbol"]), reverse=True):
+            o, r = c["ownership"], returns_of(c)
+            who = owners_names(o.get("leaving") or [], "") or "not named"
+            A.append(f"| **{c['symbol']}** — {c['company']} | {announced_day(c) or '—'} | {who} | {o.get('status') or 'completed'} | {_then_cell(r)} | "
+                     f"{('₹' + format(r['now'][1], ',.2f')) if r else '—'} | {_return_cell(r)} |")
+        A += [""]
     A += ["## 2. How each change was structured — the timelines, with the share price", "",
           "For each change, newest year first: what happened, the final shareholding, how the stake was acquired, the legs of the deal, then "
           "one timeline. Rows in plain type are the documents' dated steps; rows in *italics* are the exchange's record of the same change. "
@@ -2793,7 +2824,14 @@ def render_history(records: list[dict], merged: dict, years: int) -> str:
           "- **A year at a time.** Each year is the skill's ordinary run with the seat (MD / CEO) reading switched off: the mechanical read of "
           "every filing and register for recall, a reading model on each candidate company's complete documents for precision, and a check of "
           "every name, quote and figure against the record.",
-          "- **The older years rest on a narrower set of filings.** The store of every filing's first pages begins in 2024. Before it, the text "
+          "- **Before mid-2021 the exchange's own site could not be read for this run** (it refused this session's requests), so those years "
+          "rest on two other public sources: the exchange's archive of each trading day, which carries every announcement as the exchange's "
+          "own summary of it — without the attachment — and the regulator's (SEBI's) list of takeover filings, whose documents (public "
+          "announcement, letter of offer, post-offer advertisement) were read in full for every index company on it. There is no quarterly "
+          "shareholding register, Regulation 29 feed or deals feed for those years. New controlling owners and co-promoters, which need an "
+          "open offer, are therefore well covered; a promoter's exit is seen only where an announcement's summary says so, and the size of "
+          "the holding is often not on file — those are listed apart, not counted.",
+          "- **The years from mid-2021 rest on a narrower set of filings than the latest.** The store of every filing's first pages begins in 2024. Before it, the text "
           "read in full is: every filing in an ownership category (open offers, offers for sale, schemes, agreements, acquisitions); every "
           "board outcome, update, press release, shareholders' meeting and takeover disclosure of a company from five months before to eight "
           "months after each move the exchange's registers show (a point or more in the quarterly promoter holding, a Regulation 29 disclosure, "
@@ -2835,7 +2873,8 @@ def cmd_history(args, runner=None) -> dict:
         report.write_text(md)
         (base / "promoter_change_history.json").write_text(json.dumps(
             {"years": args.years, "as_of": today.isoformat(), "windows": [r["meta"] for r in records],
-             "events": merged["events"], "same_owner": merged["same"], "left_out": merged["left_out"]}, indent=1, default=str, ensure_ascii=False))
+             "events": merged["events"], "same_owner": merged["same"], "left_out": merged["left_out"],
+             "unsized_reclassifications": merged.get("unsized") or []}, indent=1, default=str, ensure_ascii=False))
         rows = []
         for c in merged["events"]:
             rows += [{"year_read": f"{c['window'][0]} → {c['window'][1]}", **r} for r in own_rows([c])]
@@ -2846,7 +2885,8 @@ def cmd_history(args, runner=None) -> dict:
         set_out_dir(home)
     n_failed = sum(1 for rec in records for c in rec["companies"] if str((c.get("own_judge") or {}).get("status", "")).startswith("judge failed"))
     print(f"wrote {report} ({len(md.splitlines())} lines); {len(merged['events'])} promoter changes over {args.years} years; "
-          f"{len(merged['same'])} same-owner moves; {len(merged['left_out'])} left out; {n_failed} readings FAILED")
+          f"{len(merged['same'])} same-owner moves; {len(merged.get('unsized') or [])} unsized reclassifications listed apart; "
+          f"{len(merged['left_out'])} left out; {n_failed} readings FAILED")
     return {"records": records, **merged}
 
 

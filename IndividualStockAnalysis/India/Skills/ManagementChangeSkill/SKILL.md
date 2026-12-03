@@ -324,6 +324,33 @@ reclassification. Scanned letters are not put through OCR there. The
 registers themselves — shareholding, Reg 29, deals — cover all five years for
 every company, and a company is followed under the symbols it carried.
 
+**When the exchange's site will not answer** (it refuses automated requests
+at times), the older years can still be built from two other public sources —
+never by getting around the refusal:
+
+```bash
+python3 ManagementChange/fetch_history.py --years 8 --stage archive   # index + summaries from the daily archive bundles on disk
+MGMT_NO_OCR=1 python3 ManagementChange/fetch_history.py --years 8 --stage sebi   # takeover filings from SEBI's public list
+```
+
+- `archive`: each trading day's price bundle (from the exchange's archive
+  host) carries `An<ddmmyy>.txt` — every announcement of the day as the
+  exchange's own summary, without the attachment. They become the index of
+  the days the feed has not given; a summary in an ownership or takeover
+  category, or one that speaks of promoters, control, an open offer or
+  reclassification, is kept as that filing's text (marked as a summary, and
+  read by the detector as a statement about its own company).
+- `sebi`: the regulator's list of takeover filings; for every index company
+  on it (matched by today's name and the names it carried in the archive)
+  the offer's documents — public announcement, detailed statement, letter of
+  offer, post-offer advertisement — are read in full.
+
+Years built this way have no shareholding register, Reg 29 feed or deals
+feed. A company is then put to the reading on one archived announcement that
+speaks of an open offer, a reclassification or a promoter's sale. A promoter
+exit known only from such a summary, with no holding on file, is listed in
+its own table and not counted (`unsized_exit`).
+
 Outputs, in `…/ManagementChangeAnalysis/PromoterChange5Y/`:
 `PROMOTER_CHANGE_5Y_REPORT.md`, `PROMOTER_CHANGE_5Y_EVAL.md`,
 `_promoter_changes.csv`, `_ownership_timelines.csv`,

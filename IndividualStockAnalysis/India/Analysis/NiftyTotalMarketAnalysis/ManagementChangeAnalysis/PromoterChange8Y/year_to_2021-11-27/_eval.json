@@ -1,0 +1,2056 @@
+{
+ "run_date": "2021-11-27",
+ "window": [
+  "2020-11-27",
+  "2021-11-27"
+ ],
+ "E1": {
+  "filings": 3410,
+  "by_status": {
+   "read": 3263,
+   "failed": 61,
+   "no-text": 86
+  },
+  "read_pct": 95.7,
+  "by_category": {
+   "Acquisition": {
+    "read": 52
+   },
+   "Allotment of Securities": {
+    "read": 53
+   },
+   "Amalgamation/Merger": {
+    "read": 47
+   },
+   "Analysts/Institutional Investor Meet/Con. Call Updates": {
+    "read": 5
+   },
+   "Change in Management": {
+    "read": 3
+   },
+   "Clarification": {
+    "read": 9,
+    "failed": 42
+   },
+   "Copy of Newspaper Publication": {
+    "read": 1
+   },
+   "Daily Buy-Back of equity shares": {
+    "read": 1
+   },
+   "Disc. under Reg.30 of SEBI (SAST) Reg.2011": {
+    "read": 2
+   },
+   "Disclosure under SEBI (PIT) Reg 2015": {
+    "read": 3
+   },
+   "Disclosure under SEBI Takeover Regulations": {
+    "read": 1236,
+    "no-text": 57
+   },
+   "Dividend": {
+    "read": 1
+   },
+   "ESOP/ESOS/ESPS": {
+    "read": 1
+   },
+   "Investor Presentation": {
+    "read": 3
+   },
+   "Loss of Share Certificates": {
+    "read": 1
+   },
+   "Memorandum of Understanding/Agreements": {
+    "read": 1
+   },
+   "News Verification": {
+    "failed": 18,
+    "read": 16,
+    "no-text": 1
+   },
+   "Offer for sale": {
+    "read": 19,
+    "no-text": 2
+   },
+   "Open Offer": {
+    "read": 61,
+    "failed": 1,
+    "no-text": 7
+   },
+   "Outcome of Board Meeting": {
+    "read": 209,
+    "no-text": 7
+   },
+   "Post Offer Public Announcement": {
+    "read": 2
+   },
+   "Preferential issue": {
+    "read": 4,
+    "no-text": 1
+   },
+   "Press Release": {
+    "read": 270
+   },
+   "Press Release (Revised)": {
+    "read": 1
+   },
+   "Public Announcement-Open Offer": {
+    "read": 19,
+    "no-text": 1
+   },
+   "Registrar & Share Transfer Agent Update": {
+    "read": 1
+   },
+   "Reply to Clarification Sought": {
+    "read": 8
+   },
+   "Scheme of Arrangement": {
+    "read": 55
+   },
+   "Shareholders meeting": {
+    "read": 348,
+    "no-text": 3
+   },
+   "Trading Window": {
+    "read": 1
+   },
+   "Updates": {
+    "read": 828,
+    "no-text": 7
+   },
+   "Voluntary Delisting": {
+    "read": 2
+   }
+  },
+  "unread": []
+ },
+ "E2": {
+  "major_moves": 9,
+  "with_verdict": 9,
+  "no_verdict": [],
+  "by_verdict": {
+   "change_of_control": 1,
+   "dilution_only": 5,
+   "stake_change_no_control_change": 1,
+   "none": 1,
+   "promoter_exit": 1
+  },
+  "read_as_none": [
+   "RECLTD"
+  ],
+  "read_as_none_unreviewed": [
+   "RECLTD"
+  ],
+  "rows": [
+   {
+    "symbol": "TEJASNET",
+    "base": [
+     "2021-09-30",
+     0.0
+    ],
+    "latest": [
+     "2021-10-29",
+     37.37
+    ],
+    "change": 37.37,
+    "crossed": [
+     "above 25%",
+     "from nil"
+    ],
+    "verdict": "change_of_control",
+    "what": "Tejas Networks had no promoter and was professionally managed. Tata Sons' subsidiary Panatone Finvest bought blocks on the exchange, subscribed to a preferential issue of shares and warrants at \u20b9258, made a 26% open offer, and was classified as promoter on 29 October 2021.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JAYNECOIND",
+    "base": [
+     "2020-09-30",
+     70.98
+    ],
+    "latest": [
+     "2021-10-28",
+     49.48
+    ],
+    "change": -21.5,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The company issued new shares by preferential allotment. ACRE 54 Trust and another, not a promoter, took 31.44%. The promoters, Apex Spinning Mills and others, also subscribed for 20.76%, yet the promoter holding fell from 70.98% to 49.48%. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NMDC",
+    "base": [
+     "2015-12-31",
+     80.0
+    ],
+    "latest": [
+     "2021-09-30",
+     60.79
+    ],
+    "change": -19.21,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The Government of India, acting through the Ministry of Steel, sold 7.49% of NMDC's capital in July 2021. Its holding fell to 60.79%. It remains the promoter and majority owner, and nobody arrived as a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GOKEX",
+    "base": [
+     "2021-09-30",
+     32.72
+    ],
+    "latest": [
+     "2021-10-07",
+     24.14
+    ],
+    "change": -8.58,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 32.72% on 2021-09-30 to 24.14% on 2021-10-07. Promoters reported no sales. Mutual funds acquired large stakes via 'Others', and a mid-quarter shareholding pattern was filed, which points to a share issue by the company. No filing text confirms this.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RECLTD",
+    "base": [
+     "2015-12-31",
+     60.64
+    ],
+    "latest": [
+     "2021-09-30",
+     52.63
+    ],
+    "change": -8.01,
+    "crossed": [],
+    "verdict": "none",
+    "what": "The record shows no ownership change in the window. The only shareholding figure inside it is 52.63% promoter-and-group holding at 30 September 2021. The earlier figure, 60.64%, is from December 2015, and no filing carries ownership language.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LODHA",
+    "base": [
+     "2021-09-30",
+     88.5
+    ],
+    "latest": [
+     "2021-11-18",
+     82.22
+    ],
+    "change": -6.28,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 88.5% on 30 September 2021 to 82.22% on 18 November 2021. Promoters sold no shares; the company was carrying out a fund-raising share issue. Nobody arrived as a promoter and nobody left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJPROP",
+    "base": [
+     "2020-09-30",
+     64.44
+    ],
+    "latest": [
+     "2021-09-30",
+     58.43
+    ],
+    "change": -6.01,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "Promoter-group holding fell from 64.44% to 58.44% by 16 March 2021 with no promoter sale disclosed, which points to a share issue by the company. In July 2021 six Godrej family trusts sold 2.52% and Godrej Industries bought 2.53%. Nobody arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DEEPAKFERT",
+    "base": [
+     "2021-09-30",
+     53.06
+    ],
+    "latest": [
+     "2021-10-22",
+     47.58
+    ],
+    "change": -5.48,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 53.06% on 30 September 2021 to 47.58% on 22 October 2021. Promoters reported no sales or purchases, so the fall points to new shares being issued. No filing text explains the issue. Nobody arrived or left as a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "base": [
+     "2019-12-31",
+     0.88
+    ],
+    "latest": [
+     "2021-09-30",
+     0.0
+    ],
+    "change": -0.88,
+    "crossed": [
+     "to nil"
+    ],
+    "verdict": "promoter_exit",
+    "what": "The promoters and promoter group of Religare Enterprises were reclassified into the public category after NSE and BSE approved it on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.",
+    "reviewed": ""
+   }
+  ]
+ },
+ "E3": {
+  "companies_with_open_offer_filing": 12,
+  "read_as_ownership_change": 10,
+  "others": [
+   {
+    "symbol": "PFOCUS",
+    "verdict": "stake_change_no_control_change",
+    "what": "A2R Holdings, owned by promoter Namit Malhotra, agreed to buy 33.12% of Prime Focus from IDBI Trusteeship, which held shares pledged by Reliance Mediaworks Financial Services for Credit Suisse. A mandatory open offer followed. The Malhotra promoters still control, holding 70.02% by September 2021.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VEDL",
+    "verdict": "stake_change_no_control_change",
+    "what": "Vedanta Resources and its subsidiaries, already the promoters, bought 4.98% in a December 2020 bulk deal and 10.07% from public shareholders in a voluntary open offer at \u20b9235. Promoter group holding rose from 55.11% to 65.18%. Control did not change.",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "PFOCUS",
+   "VEDL"
+  ]
+ },
+ "E4": {
+  "companies_with_transcripts": 678,
+  "seats_whose_roster_changed": 0,
+  "reported_by_skill": 0,
+  "not_reported": [],
+  "unreviewed": []
+ },
+ "E5": {
+  "company_seats_named_in_headlines": 1,
+  "reported_by_skill": 0,
+  "not_reported": [
+   {
+    "symbol": "J&KBANK",
+    "group": "CEO/MD",
+    "headline": "The Jammu & Kashmir Bank Limited has informed the Exchange regarding 'Appointment of Managing Director and Chief Executive Officer'.",
+    "date": "2021-10-27",
+    "attachment": "https://nsearchives.nseindia.in/corporate/J&KBANK_27102021111127_Appointment_MD_CEO.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "J&KBANK"
+  ]
+ },
+ "E6": {
+  "management_filings_without_text": 90,
+  "companies": 56,
+  "with_a_seat_in_the_headline": 2,
+  "rows": [
+   {
+    "date": "2021-02-01",
+    "symbol": "PFOCUS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Prime Focus Limited: Prime Focus Limited - Final LOO, Tender Form &amp; SH4",
+    "read_status": "failed:http404",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/feb-2021/Prime%20Focus%20Limited%20-%20Final%20LOO,%20Tender%20Form%20&amp;%20SH4_p.pdf"
+   },
+   {
+    "date": "2021-02-08",
+    "symbol": "LLOYDSENGG",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Lloyds Steels Industries Limited: LSIL-DPS",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/feb-2021/LSIL-DPS_p.pdf"
+   },
+   {
+    "date": "2021-02-08",
+    "symbol": "LLOYDSENGG",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Lloyds Steels Industries Limited: LSIL-PA",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/feb-2021/LSIL-PA_p.pdf"
+   },
+   {
+    "date": "2021-05-17",
+    "symbol": "LLOYDSME",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Lloyds Metals and Energy Limited: LMEL-DPS",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/may-2021/LMEL-DPS_p.pdf"
+   },
+   {
+    "date": "2021-05-17",
+    "symbol": "LLOYDSME",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Lloyds Metals and Energy Limited: Public Announcement llyods",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/may-2021/Public%20Announcement%20llyods_p.pdf"
+   },
+   {
+    "date": "2021-06-29",
+    "symbol": "RPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Reliance Power Limited with respect to recent news item captioned RPower to sell Samalkot project equipment to cut debt. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-06-30",
+    "symbol": "IRCON",
+    "category": "Clarification",
+    "headline": "IRCON: The Exchange has sought clarification from Ircon International Limited with respect to announcement dated 29-Jun-2021, regarding Ircon International Limited (IRCON) has furnished a Corporate Guarantee to Indian Overseas Bank for providing the term loan of Rs.309.68 crores to Ircon Gurgaon Rewari Highway Limited (IrconGRHL), a Special Purpose Vehicle (SPV) (a wholly owned-subsidiary) of IRCON.On basis of above the Company is required to clarify following:\ufffd\ufffd1. Whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at \"arms length\" ;2. Brief details of such guarantee or indemnity or becoming a surety viz. brief details of agreement entered (if any) including significant terms and conditions, including amount of guarantee;3. Impact of such guarantees or indemnity or surety on listed entity.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-01",
+    "symbol": "MPHASIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Mphasis Limited: Mphasis IDC Recc",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2021/Mphasis%20IDC%20Recc_p.pdf"
+   },
+   {
+    "date": "2021-07-02",
+    "symbol": "IRCON",
+    "category": "Clarification",
+    "headline": "IRCON:The Exchange has sought clarification from Ircon International Limited with respect to announcement dated 30-Jun-2021, regarding\ufffd\ufffd furnising of a Corporate Guarantee to Bank of Baroda for providing the term loan of Rs.724.12 crores to Ircon Vadodara Kim Expressway Limited (IrconVKEL), a Special Purpose Vehicle (SPV) (a wholly owned-subsidiary) of IRCON. On basis of above the Company is required to clarify following: 1. Whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at \ufffd\ufffd arms length\ufffd\ufffd ;2. Brief details of such guarantee or indemnity or becoming a surety viz. brief details of agreement entered (if any) including significant terms and conditions, including amount of guarantee;3. Impact of such guarantees or indemnity or surety on listed entity.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-05",
+    "symbol": "WOCKPHARMA",
+    "category": "Clarification",
+    "headline": "WOCKPHARMA: The Exchange has sought clarification from Wockhardt Limited with respect to announcement dated 03-Jul-2021, regarding 'Incorporation of a subsidiary of Wockhardt Limited ( the Company ) - Wockhardt Biologics Limited. On basis of above the Company is required to clarify following: 1. Industry to which the entity being acquired belongs;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-06",
+    "symbol": "JAYNECOIND",
+    "category": "Clarification",
+    "headline": "JAYNECOIND: The Exchange has sought clarification from Jayaswal Neco Industries Limited with respect to announcement dated 05-Jul-2021, regarding\ufffd\ufffd attack at the site of Chhotedongar Iron Ore Mines (Narayanpur, Chhattisgarh) of the Company. On basis of above the Company is required to clarify following: 1. Whether loss/damage covered by insurance or not including amount;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-15",
+    "symbol": "AAVAS",
+    "category": "Clarification",
+    "headline": "AAVAS: The Exchange has sought clarification from Aavas Financiers Limited with respect to announcement dated 13-Jul-2021, regardin outcome of Board meeting held on July 13, 2021. On basis of above the Company is required to clarify following: 1. Whether the scheme is in terms of SEBI (SBEB) Regulations, 2014 (if applicable);2. Pricing formula;3. Time within which option may be exercised;4. Brief details of significant terms;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-15",
+    "symbol": "JUSTDIAL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Just Dial Limited with respect to recent news item captioned Reliance in advanced talks to buy Justdial for Rs 6,600 crore to accelerate local commerce, payments play. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-20",
+    "symbol": "GPIL",
+    "category": "Clarification",
+    "headline": "GPIL: The Exchange has sought clarification from Godawari Power And Ispat limited with respect to announcement dated 19-Jul-2021, regarding operation of enhanced capacity of Iron Ore Beneficiation Plant. On basis of above the Company is required to clarify following:\ufffd\ufffd1. Existing capacity utilization;2. Investment required;3. Mode of financing;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-26",
+    "symbol": "COHANCE",
+    "category": "Clarification",
+    "headline": "SUVENPHAR: The Exchange has sought clarification from Suven Pharmaceuticals Limited with respect to announcement dated 23-Jul-2021, regarding board meeting held on July 23, 2021. On basis of above the Company is required to clarify following: 1. Whether the incorporation would fall within related party transactions and whether the promoter/ promoter group/ group companies have any interest in the entity being formed? If yes, nature of interest and details thereof and whether the same is done at \"arm's length\"; 2. Objects and effects of incorporation (including but not limited to, disclosure of reasons for incorporation of target entity, if its business is outside the main line of business of the listed entity); 3. Brief details of any governmental or regulatory approvals required for the incorporation; 4. Indicative time period for completion of the incorporation; 5. Nature of consideration - whether cash consideration or share swap and details of the same; The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-27",
+    "symbol": "ABB",
+    "category": "Clarification",
+    "headline": "ABB: The Exchange has sought clarification from ABB India Limited with respect to announcement dated 27-Jul-2021, regarding a press release dated July 26, 2021, titled \"ABB Group Press Release\" (ABB to divest Mechanical Power Transmission division (Dodge) to RBC Bearings for $2.9 billion). On basis of above the Company is required to clarify following: 1. The amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division of the listed entity during the last financial year;2. Brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof.3. Whether the transaction would fall within related party transactions? If yes, whether the same is done at \"arm's length\";4. Additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-27",
+    "symbol": "SUDARSCHEM",
+    "category": "Clarification",
+    "headline": "SUDARSCHEM: The Exchange has sought clarification from Sudarshan Chemical Industries Limited with respect to announcement dated 26-Jul-2021, regarding 'Disruption of operations at Mahad Site due to heavy rain and floods'. On basis of above the Company is required to clarify following: 1. Expected quantum of loss/damage caused;2. Whether loss/damage covered by insurance or not including amount;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-07-30",
+    "symbol": "OLECTRA",
+    "category": "Clarification",
+    "headline": "OLECTRA: The Exchange has sought clarification from Olectra Greentech Limited with respect to announcement dated 29-Jul-2021, regarding outcome of Board meeting held on July 29, 2021.\ufffd\ufffdOn basis of above the Company is required to provide confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.\ufffd\ufffdThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-03",
+    "symbol": "VGUARD",
+    "category": "Clarification",
+    "headline": "VGUARD: The Exchange has sought clarification from V-Guard Industries Limited with respect to announcement dated 30-Jul-2021, regarding board meeting held on July 30, 2021. On basis of above the Company is required to clarify following: 1. Whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at arms length;2. Brief details of such guarantee or indemnity or becoming a surety viz. brief details of agreement entered (if any) including significant terms and conditions, including amount of guarantee;3. Impact of such guarantees or indemnity or surety on listed entity.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-04",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Birla tells govt he is willing to give up promoter stake in Vodafone Idea. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-05",
+    "symbol": "CERA",
+    "category": "Clarification",
+    "headline": "CERA: The Exchange has sought clarification from Cera Sanitaryware Limited with respect to announcement dated 05-Aug-2021, regarding announcement under Regulation 30(LODR)- In-Principle approval for Divestment. On basis of above the Company is required to clarify following: 1. The amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division of the listed entity during the last financial year; 2. Date on which the agreement for sale has been entered into; 3. The expected date of completion of sale/disposal; 4. Consideration received from such sale/disposal; 5. Brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof; 6. Whether the transaction would fall within related party transactions? If yes, whether the same is done at \"arm's length\"; 7. Additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-10",
+    "symbol": "RECLTD",
+    "category": "Clarification",
+    "headline": "RECLTD: The Exchange has sought clarification from REC Limited with respect to announcement dated 06-Aug-2021, regarding 'Incorporation of Project Specific special purpose vehicle (SPV) as wholly owned subsidiary of REC Power Development and Consultancy Limited. '\ufffd\ufffdOn basis of above the Company is required to clarify following:\ufffd\ufffd1. Brief details of any governmental or regulatory approvals required for the acquisition;2. Indicative time period for completion of the acquisition;3. Cost of acquisition or the price at which the shares are acquired;4. Nature of consideration - whether cash consideration or share swap and details of the same;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-11",
+    "symbol": "CHALET",
+    "category": "Clarification",
+    "headline": "CHALET: The Exchange has sought clarification from Chalet Hotels Limited with respect to announcement dated 10-Aug-2021, regarding\ufffd\ufffd Appointment of Mr. Milind Wadekar, Interim Chief Financial Officer as the Chief Financial Officer of the Company, w.e.f. August 10, 2021. On basis of above the Company is required to clarify following: 1. Brief profile (in case of appointment).The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-17",
+    "symbol": "JKCEMENT",
+    "category": "Clarification",
+    "headline": "JKCEMENT: The Exchange has sought clarification from JK Cement Limited with respect to announcement dated 14-Aug-2021, regardingappointment of additional directors at its board meeting held on August 14, 2021.On basis of above the Company is required to clarify following -1. Brief profile (in case of appointment);2. Confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.\ufffd\ufffdThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-17",
+    "symbol": "KIRLOSENG",
+    "category": "Clarification",
+    "headline": "KIRLOSENG:The Exchange has sought clarification from Kirloskar Oil Engines Limited with respect to announcement dated 13-Aug-2021, regarding update on shareholders approval to transfer all equity shares held by the Company in Arka Fincap Limited to the Arka Financial Holdings Private Limited at Annual General Meeting.\ufffd\ufffdOn basis of above the Company is required to clarify following - 1. The amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division of the listed entity during the last financial year; 2. Date on which the agreement for sale has been entered into; 3. The expected date of completion of sale/disposal; 4. Consideration received from such sale/disposal; 5. Brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof; 6. Whether the transaction would fall within related party transactions? If yes, whether the same is done at arm's length; 7. Additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-18",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta share price tanks 12% as Madras High Court issues notice for Tuticorin unit. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-20",
+    "symbol": "RTNPOWER",
+    "category": "Clarification",
+    "headline": "RTNPOWER: The Exchange has sought clarification from RattanIndia Power Limited with respect to announcement dated 13-Aug-2021, regarding\ufffd\ufffd Appointment of Statutory Auditor. On basis of above the Company is required to clarify following: 1. Brief profile (in case of appointment).The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-23",
+    "symbol": "SHAREINDIA",
+    "category": "Clarification",
+    "headline": "SHAREINDIA: The Exchange has sought clarification from Share India Securities Limited with respect to announcement dated 21-Aug-2021, regardingappointment of Mr. Jatin Bansal as an Additional Independent Director.\ufffd\ufffdOn basis of above you are required to clarify following - 1. Confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.\ufffd\ufffdThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-24",
+    "symbol": "GOKEX",
+    "category": "Outcome of Board Meeting",
+    "headline": "Gokaldas Exports Limited has informed the Exchange regarding Board meeting held on August 24, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GOKEX_24082021190303_LD24082021.pdf"
+   },
+   {
+    "date": "2021-08-26",
+    "symbol": "LICHSGFIN",
+    "category": "Preferential issue",
+    "headline": "LIC Housing Finance Limited has informed the Exchange about Preferential issue-Disseminate the information under Regulation 30 of SEBI LODR w.r.t valuation report placed before the board of the company",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LICHSGFIN_26082021122215_Intimation_regu_30_Valuation_report.pdf"
+   },
+   {
+    "date": "2021-08-26",
+    "symbol": "OLECTRA",
+    "category": "Clarification",
+    "headline": "OLECTRA: The Exchange has sought clarification from Olectra Greentech Limited with respect to announcement dated 25-Aug-2021, regarding\ufffd\ufffdresignation of M/s PCN & Associates as Statutory Auditors of the Company at its board meeting held on August 25, 2021.\ufffd\ufffdOn basis of above the Company is required to clarify following -\ufffd\ufffd1. Information from the Statutory Auditor pursuant to SEBI Circular No. CIR/CFD/CMD1/114/2019 dated October 18, 2019. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-08-30",
+    "symbol": "BHARATFORG",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Elon Musk's Tesla in talks with 3 Indian firms for auto components: Report. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-02",
+    "symbol": "THYROCARE",
+    "category": "Outcome of Board Meeting",
+    "headline": "Thyrocare Technologies Limited has informed the Exchange regarding Board meeting held on September 02, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/THYROCARE_02092021214526_OutcomeofBoardMeeting.pdf"
+   },
+   {
+    "date": "2021-09-03",
+    "symbol": "GOKEX",
+    "category": "Updates",
+    "headline": "Gokaldas Exports Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Commencement of Operations at Tumkur, Karnataka '.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GOKEX_03092021194150_LD030921.pdf"
+   },
+   {
+    "date": "2021-09-06",
+    "symbol": "KPIGREEN",
+    "category": "Clarification",
+    "headline": "KPIGLOBAL: The Exchange has sought clarification from K.P.I. Global Infrastructure Limited with respect to announcement dated 31-Aug-2021, regarding appointment of Mrs. Bhadrabala Dhimant Joshi as director of the Company, M/s. V.M. Patel & Associates as cost auditor of the Company and sale/transfer of undertaking of the Company pursuant to section 180(1)(a) at its board meeting held on August 31, 2021.On basis of above the Company is required to clarify following -1. Brief profile (in case of appointment of director and cost auditor);2. Confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018 (in case of appointment of director);3. The amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division of the listed entity during the last financial year;4. Date on which the agreement for sale has been entered into;5. The expected date of completion of sale/disposal;6. Consideration received from such sale/disposal;7. Brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof.8. Whether the transaction would fall within related party transactions? If yes, whether the same is done at arm's length;9. Additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-06",
+    "symbol": "SHILPAMED",
+    "category": "Clarification",
+    "headline": "SHILPAMED: The Exchange has sought clarification from Shilpa Medicare Limited with respect to announcement dated 03-Sep-2021, regarding\ufffd\ufffd APPOINTMENT OF INDEPENDENT DIRECTORS. On basis of above the Company is required to clarify following: 1. Affirmation that the Director being appointed is not debarred from holding the office of director by virtue of any SEBI order or any other such authority. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-08",
+    "symbol": "GOKEX",
+    "category": "Updates",
+    "headline": "Gokaldas Exports Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 - Commencement of Operations at Bommanahalli, Bengaluru, Karnataka'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GOKEX_08092021191408_LD080921.pdf"
+   },
+   {
+    "date": "2021-09-09",
+    "symbol": "HUDCO",
+    "category": "Clarification",
+    "headline": "HUDCO: The Exchange has sought clarification from Housing & Urban Development Corporation Limited with respect to announcement dated 01-Sep-2021, regarding change in Auditors of the Company. On basis of above the Company is required to clarify following: 1. Brief profile (in case of appointment)The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-09",
+    "symbol": "THYROCARE",
+    "category": "Clarification",
+    "headline": "THYROCARE: The Exchange has sought clarification from Thyrocare Technologies Limited with respect to announcement dated 02-Sep-2021, regarding outcome of Board meeting held on September 02, 2021.\ufffd\ufffdOn basis of above the Company is required to provide confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-14",
+    "symbol": "LICHSGFIN",
+    "category": "Updates",
+    "headline": "LIC Housing Finance Limited has informed the Exchange regarding 'Disclosures received from the Allottee under SEBI (SAST) Regulation, 2011 and Prohibition of Insider Trading Regulations pursuant to Regulation 29(2) and Regulation 7(2) read with Regulation 6 (2) Continual Disclosure of SEBI (Prohibition of Insider Trading) Regulations, 2015, in respect of Allotment in respect of Preferential Issue of 4, 54, 00,000 Equity Shares to Life Insurance Corporation of India (LIC) (allottee) at the Extra Ordinary General Meeting (EGM) of the members of LIC housing Finance Limited (The Company) on July 19, 2021.'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LICHSGFIN_14092021104637_Disclosure_SAST.pdf"
+   },
+   {
+    "date": "2021-09-15",
+    "symbol": "HINDCOPPER",
+    "category": "Offer for sale",
+    "headline": "The President of India acting through the Ministry of Mines, Government of India submitted to the Exchange, an announcement with respect to offer for sale through Stock Exchange Mechanism for sale up to 4,83,51,201 Equity shares of face value of INR 5/- each of Hindustan Copper Limited. Date and time of the opening of the offer for Non-Retail Investors: September 16, 2021 at 9:15 a.m. Date and time of the closing of the offer for Non-Retail Investors: September 16, 2021 at 3:30 p.m. Date and time of the opening of the offer for Retail Investors: September 17, 2021 at 9:15 a.m. Date and time of the closing of the offer for Retail Investors: September 17, 2021 at 3:30 p.m. The Sale shall continue to take place on a separate window of the Stock Exchanges commencing at 9:15 a.m. and shall close at 3:30 p.m. (Indian Standard Time) on the same date. The Floor Price for the Offer shall be INR 116/- (Rupees One Hundred and Sixteen only) per equity share.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HINDCOPPER_15092021171620_HCL_scan_document_0001.pdf"
+   },
+   {
+    "date": "2021-09-16",
+    "symbol": "HINDCOPPER",
+    "category": "Offer for sale",
+    "headline": "The President of India, acting through the Ministry of Mines, Government of India has informed about exercise of oversubscription option to the extent of 1,99,44,409 equity shares in addition to the base offer size.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HINDCOPPER_16092021170537_Over_subscrition_letter_0001.pdf"
+   },
+   {
+    "date": "2021-09-17",
+    "symbol": "AHLUCONT",
+    "category": "Clarification",
+    "headline": "AHLUCONT: The Exchange has sought clarification from Ahluwalia Contracts (India) Limited with respect to announcement dated 17-Sep-2021, regarding appointment of Director. On basis of above the Company is required to clarify following:\ufffd\ufffd 1. Brief profile (in case of appointment). The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-17",
+    "symbol": "POONAWALLA",
+    "category": "Clarification",
+    "headline": "POONAWALLA: The Exchange has sought clarification from Poonawalla Fincorp Limited with respect to announcement dated 15-Sep-2021, regarding clarification by Abhay Bhutada, Managing Director on SEBI Interim Ex Parte Order dated 15 September 2021. On basis of above the Company is required to clarify following: 1. Expected financial implications, if any, due to compensation, penalty etc;2. Quantum of claims, if anyThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-17",
+    "symbol": "SAREGAMA",
+    "category": "Clarification",
+    "headline": "SAREGAMA: The Exchange has sought clarification from Saregama India Limited with respect to announcement dated 16-Sep-2021, regarding\ufffd\ufffdAppointment of Mr. Deepak Jain as interim Chief Financial Officer of the Company. On basis of above the Company is required to clarify following: 1. Brief profile (in case of appointment).The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-20",
+    "symbol": "JINDALSTEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jindal Steel & Power Limited with respect to recent news item captioned Jindal Steel and Power bags Kasia mine at 118% premium. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-21",
+    "symbol": "POWERGRID",
+    "category": "Clarification",
+    "headline": "POWERGRID:The Exchange has sought clarification from Power Grid Corporation of India Limited with respect to announcement dated 15-Sep-2021, regarding Increase of Shareholding in Energy Efficiency Services Limited (EESL). On basis of above the Company is required to clarify following: 1. Name of the target entity, details in brief such as size, turnover etc; 2. Whether the acquisition would fall within related party transactions and whether the promoter/ promoter group/ group companies have any interest in the entity being acquired? If yes, nature of interest and details thereof and whether the same is done at \"arm's length\"; 3. Industry to which the entity being acquired belongs; 4. Objects and effects of acquisition (including but not limited to, disclosure of reasons for acquisition of target entity, if its business is outside the main line of business of the listed entity); 5. Brief details of any governmental or regulatory approvals required for the acquisition; 6. Indicative time period for completion of the acquisition; 7. Percentage of shareholding / control acquired and / or number of shares acquired; 8. Brief background about the entity acquired in terms of products/line of business acquired, date of incorporation, history of last 3 years turnover, country in which the acquired entity has presence and any other significant information (in brief). The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-22",
+    "symbol": "TEJASNET",
+    "category": "Updates",
+    "headline": "Tejas Networks Limited has informed the Exchange regarding 'Circulation of unsolicited messages in the securities of Tejas Networks Limited'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TEJASNET_22092021153614_NSELetter.pdf"
+   },
+   {
+    "date": "2021-09-23",
+    "symbol": "THYROCARE",
+    "category": "Updates",
+    "headline": "Thyrocare Technologies Limited has informed the Exchange regarding 'Company has submitted the application for seeking the reclassification of promoter and promoter group in accordance with Regulation 31A of the Listing Regulations (more particularly Regulation 31A(10) of the Listing Regulations..'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/THYROCARE_23092021195329_LettertoBSENSE.pdf"
+   },
+   {
+    "date": "2021-09-24",
+    "symbol": "ESCORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Escorts Limited with respect to recent news item captioned Japan's heavy equipment leader Kubota may raise stake in Escorts. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-24",
+    "symbol": "KPIL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Kalpataru Power Transmission Limited with respect to recent news item captioned Kalpataru Power wins arbitration award of $32 million against Rwanda Energy Group. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-25",
+    "symbol": "TEXRAIL",
+    "category": "Shareholders meeting",
+    "headline": "Texmaco Rail & Engineering Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on September 24, 2021. Further, the company has informed the Exchange regarding voting results alongwith a copy of the proceedings of the AGM",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TEXRAIL_25092021115442_VotingResultsAGM25092021.pdf"
+   },
+   {
+    "date": "2021-09-28",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Revival plans: Promoters may invest Rs 10,000 crore in Vodafone Idea, says govt. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-28",
+    "symbol": "JAYNECOIND",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jayaswal Neco Industries Limited with respect to recent news item captioned Bank of America-backed ACRE buys 32% stake in Jayaswal Neco Industries. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-28",
+    "symbol": "JINDALSTEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jindal Steel & Power Limited with respect to recent news item captioned JSPL affiliate firm Sarda Mines is top bidder for Kwality Dairy. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-28",
+    "symbol": "LICHSGFIN",
+    "category": "Shareholders meeting",
+    "headline": "LIC Housing Finance Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on September 27, 2021",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LICHSGFIN_28092021133406_Summary_Proceedings_32AGM.pdf"
+   },
+   {
+    "date": "2021-09-28",
+    "symbol": "LICHSGFIN",
+    "category": "Shareholders meeting",
+    "headline": "LIC Housing Finance Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on September 27, 2021. Further, the company has informed the Exchange regarding voting results.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LICHSGFIN_28092021133616_Scrutinizer_Report_32AGM.pdf"
+   },
+   {
+    "date": "2021-09-29",
+    "symbol": "LUMAXTECH",
+    "category": "Clarification",
+    "headline": "LUMAXTECH: The Exchange has sought clarification from Lumax Auto Technologies Limited with respect to announcement dated 22-Sep-2021, regarding Incorporation of a Subsidiary Company. On basis of above the Company is required to clarify following: 1. Whether the acquisition would fall within related party transactions and whether the promoter/ promoter group/ group companies have any interest in the entity being acquired? If yes, nature of interest and details thereof and whether the same is done at \"arm's length\";2. Industry to which the entity being acquired belongs;3. Objects and effects of acquisition (including but not limited to, disclosure of reasons for acquisition of target entity, if its business is outside the main line of business of the listed entity);4. Brief details of any governmental or regulatory approvals required for the acquisition;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-09-30",
+    "symbol": "JINDALSTEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jindal Steel & Power Limited with respect to recent news item captioned JSPL affiliate firm Sarda Mines is top bidder for Kwality Dairy. The response from the Company is attached.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/JINDALSTEL_30092021115847_SSTX29092021.pdf"
+   },
+   {
+    "date": "2021-10-01",
+    "symbol": "J&KBANK",
+    "category": "Clarification",
+    "headline": "J&KBANK: The Exchange has sought clarification from The Jammu & Kashmir Bank Limited with respect to announcement dated 29-Sep-2021, regarding change in auditors of the Company. On basis of above the Company is required to clarify following: 1. Brief profile (in case of appointment)The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-05",
+    "symbol": "JKCEMENT",
+    "category": "Clarification",
+    "headline": "JKCEMENT:The Exchange has sought clarification from JK Cement Limited with respect to announcement dated 29-Sep-2021, regarding Upgradation of Kiln of Line 3 of J.K.Cement Works, Nimbahera, Chittorgarh, Rajasthan.\ufffd\ufffdOn basis of above the Company is required to clarify following: 1. Investment required; 2. Mode of financing; 3. Rationale. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-06",
+    "symbol": "HINDCOPPER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Hindustan Copper Limited with respect to recent news item captioned Hindustan Copper zooms 10% as Vedanta eyes govt stake. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-07",
+    "symbol": "GOKEX",
+    "category": "Outcome of Board Meeting",
+    "headline": "Gokaldas Exports Limited has informed the Exchange regarding Board meeting held on October 07, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GOKEX_07102021200424_LD07102021C.pdf"
+   },
+   {
+    "date": "2021-10-07",
+    "symbol": "THYROCARE",
+    "category": "Outcome of Board Meeting",
+    "headline": "Thyrocare Technologies Limited has informed the Exchange regarding Board meeting held on October 06, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/THYROCARE_07102021181413_OutcomeofBoardMeeting06102021.pdf"
+   },
+   {
+    "date": "2021-10-08",
+    "symbol": "INOXWIND",
+    "category": "Clarification",
+    "headline": "INOXWIND: The Exchange has sought clarification from Inox Wind Limited with respect to announcement dated 06-Oct-2021, regarding Inox Wind Infrastructure Services Limited (IWISL), a material subsidiary of the Company transferring its Erection, Procurement and Commissioning (EPC) Business through Slump Sale to Resco Global Wind Services Private Limited, currently a wholly owned subsidiary of IWISL. On basis of above the Company is required to clarify following: 1. The amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division of the listed entity during the last financial year;2. Date on which the agreement for sale has been entered into;3. The expected date of completion of sale/disposal;4. Consideration received from such sale/disposal;5. Brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof.6. Whether the transaction would fall within related party transactions? If yes, whether the same is done at arm's length;7. Additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-08",
+    "symbol": "THYROCARE",
+    "category": "Clarification",
+    "headline": "THYROCARE: The Exchange has sought clarification from Thyrocare Technologies Limited with respect to announcement dated 07-Oct-2021, regarding appointment of Dr. Dhaval Rajesh Shah as an additional director of the company at its board meeting held on October 06, 2021. On basis of above the Company is required to clarify following: 1. Confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-08",
+    "symbol": "WOCKPHARMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Wockhardt Limited with respect to recent news item captioned Wockhardt jumps 11% amidst stake sale buzz. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-18",
+    "symbol": "GPIL",
+    "category": "Clarification",
+    "headline": "GPIL: The Exchange has sought clarification from Godawari Power And Ispat limited with respect to announcement dated 16-Oct-2021, regarding\ufffd\ufffd Cessation of Mr Biswajit Choudhuri, Chairman as Independent Director of the company w.e.f. October 16, 2021. On basis of above the Company is required to clarify following: 1. Confirmation from the resigning director that there are no other material reasons other than provided.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-19",
+    "symbol": "PNBHOUSING",
+    "category": "Public Announcement-Open Offer",
+    "headline": "HSBC Securities and Capital Markets (India) Private Limited has submitted to the Exchange a copy of announcement under Regulation 23(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 (as amended) to the Shareholders of the Company.",
+    "read_status": "no-text:zip",
+    "attachment": "https://nsearchives.nseindia.in/corporate/PNBHOUSING_19102021115004_pnb_19102021110724.zip"
+   },
+   {
+    "date": "2021-10-21",
+    "symbol": "AURIONPRO",
+    "category": "Clarification",
+    "headline": "AURIONPRO: The Exchange has sought clarification from Aurionpro Solutions Limited with respect to announcement dated 20-Oct-2021, regarding\ufffd\ufffd Press release titled Aurionpro signs agreement to increase stake in SC Soft to 80% dated 19th October, 2021. On basis of above the Company is required to clarify following: 1. Name of the target entity, details in brief such as size, turnover etc; 2. Whether the acquisition would fall within related party transactions and whether the promoter/ promoter group/ group companies have any interest in the entity being acquired? If yes, nature of interest and details thereof and whether the same is done at \"arm's length\"; 3. Brief details of any governmental or regulatory approvals required for the acquisition; 4. Nature of consideration - whether cash consideration or share swap and details of the same; 5. Brief background about the entity acquired in terms of products/line of business acquired, date of incorporation, history of last 3 years turnover, country in which the acquired entity has presence and any other significant information (in brief). The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-21",
+    "symbol": "LICHSGFIN",
+    "category": "Outcome of Board Meeting",
+    "headline": "LIC Housing Finance Limited has informed the Exchange regarding Board meeting held on October 21, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LICHSGFIN_21102021192222_Quick_result_Sept21.pdf"
+   },
+   {
+    "date": "2021-10-21",
+    "symbol": "VEDL",
+    "category": "Updates",
+    "headline": "Vedanta Limited has informed the Exchange regarding 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/VEDL_21102021173123_VEDLSEIntimationAppointmentofActingCFOKMP.pdf"
+   },
+   {
+    "date": "2021-10-22",
+    "symbol": "HFCL",
+    "category": "Clarification",
+    "headline": "HFCL: The Exchange has sought clarification from HFCL Limited with respect to announcement dated 19-Oct-2021, regarding 'Incorporation of HFCL Inc. in the United States and HFCL B.V. in the Netherlands, as overseas Wholly-Owned Subsidiary Companies of HFCL Limited.' On basis of above the Company is required to clarify following: 1. Brief details of any governmental or regulatory approvals required for the acquisition;2. Cost of acquisition or the price at which the shares are acquired;3. Nature of consideration - whether cash consideration or share swap and details of the same;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-26",
+    "symbol": "SWANCORP",
+    "category": "Clarification",
+    "headline": "SWANENERGY:The Exchange has sought clarification from Swan Energy Limited with respect to announcement dated 19-Oct-2021, regarding Acquisition of Veritas Infra & logistics Private Limited. On basis of above the Company is required to clarify following:\ufffd\ufffd1. Whether the acquisition would fall within related party transactions and whether the promoter/ promoter group/ group companies have any interest in the entity being acquired? If yes, nature of interest and details thereof and whether the same is done at \"arm's length\";2. Industry to which the entity being acquired belongs;3. Objects and effects of acquisition (including but not limited to, disclosure of reasons for acquisition of target entity, if its business is outside the main line of business of the listed entity);4. Brief details of any governmental or regulatory approvals required for the acquisition;5. Indicative time period for completion of the acquisition;6. Nature of consideration - whether cash consideration or share swap and details of the same;7. Brief background about the entity acquired in terms of products/line of business acquired, date of incorporation, history of last 3 years turnover, country in which the acquired entity has presence and any other significant information (in brief).The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-28",
+    "symbol": "AEGISLOG",
+    "category": "Clarification",
+    "headline": "AEGISCHEM: The Exchange has sought clarification from Aegis Logistics Limited with respect to announcement dated 27-Oct-2021, regarding\ufffd\ufffdappointed of Mr. Amal Raj Chandaria as an Additional Director of the Company at its board meeting held on October 27, 2021.On basis of above the Company is required to clarify following -1. Confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-10-29",
+    "symbol": "INDHOTEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from The Indian Hotels Company Limited with respect to recent news item captioned Tata Consumer Products to transfer its tea chain to IHCL.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-01",
+    "symbol": "THYROCARE",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Thyrocare Technologies Limited: Thyro Pre-Offer Adv-Corrig",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2021/Thyro%20Pre-Offer%20Adv-Corrig_p.pdf"
+   },
+   {
+    "date": "2021-11-01",
+    "symbol": "THYROCARE",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Thyrocare Technologies Limited: thyro IDC",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2021/thyro%20IDC_p.PDF"
+   },
+   {
+    "date": "2021-11-02",
+    "symbol": "JINDALSTEL",
+    "category": "Outcome of Board Meeting",
+    "headline": "Jindal Steel & Power Limited has informed the Exchange regarding Board meeting held on November 02, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/JINDALSTEL_02112021140840_stx021121.pdf"
+   },
+   {
+    "date": "2021-11-02",
+    "symbol": "NEOGEN",
+    "category": "Clarification",
+    "headline": "NEOGEN: The Exchange has sought clarification from Neogen Chemicals Limited with respect to announcement dated 30-Oct-2021, regarding setting up of a plant with a capacity of producing 250 MT per annum of Electrolyte for Lithium Ion batteries advance chemistry cells at its board meeting held on October 30, 2021. On basis of above the Company is required to clarify following: 1. Period within which the proposed capacity is to be added;2. Investment required;3. Mode of financing;4. Rationale.The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-02",
+    "symbol": "SAREGAMA",
+    "category": "Outcome of Board Meeting",
+    "headline": "Saregama India Limited has informed the Exchange regarding Board meeting held on November 02, 2021.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SAREGAMA_02112021195115_Outcomeofbm02112021.pdf"
+   },
+   {
+    "date": "2021-11-03",
+    "symbol": "SAFARI",
+    "category": "Clarification",
+    "headline": "SAFARI: The Exchange has sought clarification from Safari Industries (India) Limited with respect to announcement dated 30-Oct-2021, regarding\ufffd\ufffd investment of funds of the Company for formation and incorporation of wholly owned subsidiary for the purpose of setting up new manufacturing unit at Halol, Gujarat & providing of guarantee(s) /security(ies) in respect of any term loan(s) or working capital loan(s) to be taken by the proposed wholly owned subsidiary. On basis of above the Company is required to clarify following: 1. Name of party for which such guarantees or indemnity or surety was given;2. Whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at\ufffd\ufffd arms length ;3. Brief details of such guarantee or indemnity or becoming a surety viz. brief details of agreement entered (if any) including significant terms and conditions, including amount of guarantee;4. Impact of such guarantees or indemnity or surety on listed entity.5. Objects and effects of acquisition (including but not limited to, disclosure of reasons for acquisition of target entity, if its business is outside the main line of business of the listed entity);6. Brief details of any governmental or regulatory approvals required for the acquisition;7. Indicative time period for completion of the acquisition;8. Cost of acquisition or the price at which the shares are acquired;9. Nature of consideration - whether cash consideration or share swap and details of the same;The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-09",
+    "symbol": "TVSMOTOR",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from TVS Motor Company Limited with respect to recent news item captioned Response Awaited. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-10",
+    "symbol": "RTNPOWER",
+    "category": "Clarification",
+    "headline": "RTNPOWER: The Exchange has sought clarification from RattanIndia Power Limited with respect to announcement dated 03-Nov-2021, regarding appointment of Mr Asim Kumar De as Executive Director of the Company. On basis of above the Company is required to provide confirmation in compliance with SEBI Letter dated June 14, 2018 read alongwith NSE Circular dated June 20, 2018.\ufffd\ufffdThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-12",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea may get SBI loan after India offers relief.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-17",
+    "symbol": "BHARATFORG",
+    "category": "Clarification",
+    "headline": "BHARATFORG: The Exchange has sought clarification from Bharat Forge Limited with respect to announcement dated 12-Nov-2021, regarding Resignation of Mr. P. C. Bhalerao, Non-Executive Non Independent Director of the company. On basis of above the Company is required to clarify following: 1. Confirmation from the resigning director that there are no other material reasons other than provided. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-17",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Cairn partners Halliburton to increase recoverable oil reserve, explore shale. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-18",
+    "symbol": "HINDZINC",
+    "category": "Updates",
+    "headline": "Hindustan Zinc Limited has informed the Exchange regarding 'Intimation Of Incorporation Of Wholly-Owned Subsidiary Company Hindustan Zinc Alloys Private Limited'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HINDZINC_18112021111759_Reg_30_Incorporation_Intimation_18112021.pdf"
+   },
+   {
+    "date": "2021-11-22",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Adani Group says a joint customs & DRI team seized several containers at Mundra Port.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2021-11-26",
+    "symbol": "SWANCORP",
+    "category": "Clarification",
+    "headline": "SWANENERGY:The Exchange has sought clarification from Swan Energy Limited with respect to announcement dated 25-Nov-2021, regarding\ufffd\ufffdDiversification/Disinvestment from Swan Desilting Private Limited.\ufffd\ufffdOn basis of above the Company is required to clarify following: 1. The amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division of the listed entity during the last financial year; 2. Date on which the agreement for sale has been entered into; 3. The expected date of completion of sale/disposal; 4. Consideration received from such sale/disposal; 5. Brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof. 6. Whether the transaction would fall within related party transactions? If yes, whether the same is done at \"arm's length\"; 7. Additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   }
+  ]
+ },
+ "E7": {
+  "labelled": 48,
+  "mechanical": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 11,
+   "tn": 37,
+   "recall": 0.0,
+   "precision": null
+  },
+  "final_list": {
+   "changes_labelled": 4,
+   "found": 0,
+   "missed": 4,
+   "recall": 0.0
+  },
+  "wrong": [
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "mechanical miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "final miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106845279",
+    "symbol": "GMMPFAUDLR",
+    "kind": "mechanical miss",
+    "note": "Group CFO resigned"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "mechanical miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "final miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106556628",
+    "symbol": "GREAVESCOT",
+    "kind": "mechanical miss",
+    "note": "CFO resigned; new Group CFO"
+   },
+   {
+    "ann_id": "106688626",
+    "symbol": "HINDPETRO",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) appointed CFO"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "mechanical miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "final miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106748308",
+    "symbol": "POWERGRID",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) assumed charge"
+   },
+   {
+    "ann_id": "106723783",
+    "symbol": "SAFARI",
+    "kind": "mechanical miss",
+    "note": "new CFO appointed (redesignation)"
+   },
+   {
+    "ann_id": "106528926",
+    "symbol": "TATACOMM",
+    "kind": "mechanical miss",
+    "note": "CFO appointed"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "mechanical miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "final miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106579463",
+    "symbol": "ZAGGLE",
+    "kind": "mechanical miss",
+    "note": "CFO resigned, interim CFO appointed"
+   }
+  ]
+ },
+ "E8": {
+  "seat_changes": 0,
+  "seat_verified": 0,
+  "ownership": 27,
+  "ownership_verified": 26,
+  "verified_pct": 96.3,
+  "unverified": [
+   {
+    "symbol": "AVANTIFEED",
+    "seat": "ownership",
+    "checks": {
+     "names_in_record": false,
+     "quote_in_documents": true,
+     "final_holdings_in_record": null
+    },
+    "quote": "Pursuant to applications received by the Company regarding the request for re-classification of certain promoter shareholders to 'Public' category, and the appr"
+   }
+  ],
+  "buyers_profiled": 9,
+  "buyers_quote_verified": 9,
+  "judge_failures": []
+ },
+ "E9": {
+  "timelines": 27,
+  "read": 27,
+  "with_steps": 27,
+  "agree_with_register": 23,
+  "differ": [],
+  "rows": [
+   {
+    "symbol": "AARTIIND",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 2,
+    "exchange_rows": 1,
+    "documents_say": 44.21,
+    "register_says": 44.21,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ALOKINDS",
+    "read": true,
+    "legs": 2,
+    "steps": 4,
+    "shown": 2,
+    "exchange_rows": 1,
+    "documents_say": 75.0,
+    "register_says": 75.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ARVIND",
+    "read": true,
+    "legs": 2,
+    "steps": 6,
+    "shown": 3,
+    "exchange_rows": 1,
+    "documents_say": 42.59,
+    "register_says": 42.59,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AVANTIFEED",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 1,
+    "exchange_rows": 1,
+    "documents_say": 43.68,
+    "register_says": 43.68,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AXISBANK",
+    "read": true,
+    "legs": 3,
+    "steps": 7,
+    "shown": 6,
+    "exchange_rows": 1,
+    "documents_say": 11.64,
+    "register_says": 11.64,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "BSOFT",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 1,
+    "exchange_rows": 1,
+    "documents_say": 40.66,
+    "register_says": 40.66,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEATLTD",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 3,
+    "exchange_rows": 1,
+    "documents_say": 46.82,
+    "register_says": 46.82,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ELGIEQUIP",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 3,
+    "exchange_rows": 1,
+    "documents_say": 31.91,
+    "register_says": 31.91,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ERIS",
+    "read": true,
+    "legs": 1,
+    "steps": 10,
+    "shown": 2,
+    "exchange_rows": 4,
+    "documents_say": null,
+    "register_says": 52.68,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ESCORTS",
+    "read": true,
+    "legs": 5,
+    "steps": 28,
+    "shown": 11,
+    "exchange_rows": 1,
+    "documents_say": 36.59,
+    "register_says": 36.59,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HCG",
+    "read": true,
+    "legs": 6,
+    "steps": 30,
+    "shown": 10,
+    "exchange_rows": 1,
+    "documents_say": 68.41,
+    "register_says": 68.41,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HEGAM",
+    "read": true,
+    "legs": 1,
+    "steps": 5,
+    "shown": 2,
+    "exchange_rows": 1,
+    "documents_say": 55.13,
+    "register_says": 55.13,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JKCEMENT",
+    "read": true,
+    "legs": 3,
+    "steps": 10,
+    "shown": 4,
+    "exchange_rows": 1,
+    "documents_say": 57.62,
+    "register_says": 57.62,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUSTDIAL",
+    "read": true,
+    "legs": 5,
+    "steps": 21,
+    "shown": 11,
+    "exchange_rows": 5,
+    "documents_say": 51.68,
+    "register_says": 51.68,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LLOYDSENGG",
+    "read": true,
+    "legs": 3,
+    "steps": 20,
+    "shown": 7,
+    "exchange_rows": 1,
+    "documents_say": 53.41,
+    "register_says": 53.41,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LLOYDSME",
+    "read": true,
+    "legs": 3,
+    "steps": 19,
+    "shown": 9,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "read": true,
+    "legs": 2,
+    "steps": 8,
+    "shown": 7,
+    "exchange_rows": 5,
+    "documents_say": 51.74,
+    "register_says": 51.74,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PNBHOUSING",
+    "read": true,
+    "legs": 5,
+    "steps": 19,
+    "shown": 6,
+    "exchange_rows": 2,
+    "documents_say": 32.58,
+    "register_says": 32.58,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "POONAWALLA",
+    "read": true,
+    "legs": 5,
+    "steps": 26,
+    "shown": 14,
+    "exchange_rows": 5,
+    "documents_say": 72.52,
+    "register_says": 72.52,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PRIVISCL",
+    "read": true,
+    "legs": 2,
+    "steps": 4,
+    "shown": 2,
+    "exchange_rows": 1,
+    "documents_say": 74.06,
+    "register_says": 74.06,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 3,
+    "exchange_rows": 2,
+    "documents_say": 0.0,
+    "register_says": 0.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "STAR",
+    "read": true,
+    "legs": 2,
+    "steps": 5,
+    "shown": 5,
+    "exchange_rows": 1,
+    "documents_say": 29.6,
+    "register_says": 29.6,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SWSOLAR",
+    "read": true,
+    "legs": 4,
+    "steps": 19,
+    "shown": 9,
+    "exchange_rows": 5,
+    "documents_say": null,
+    "register_says": 69.36,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "TATACOMM",
+    "read": true,
+    "legs": 2,
+    "steps": 3,
+    "shown": 2,
+    "exchange_rows": 1,
+    "documents_say": 58.86,
+    "register_says": 58.86,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "TEJASNET",
+    "read": true,
+    "legs": 8,
+    "steps": 25,
+    "shown": 12,
+    "exchange_rows": 5,
+    "documents_say": 37.37,
+    "register_says": 37.37,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "THYROCARE",
+    "read": true,
+    "legs": 4,
+    "steps": 16,
+    "shown": 8,
+    "exchange_rows": 12,
+    "documents_say": 71.22,
+    "register_says": 71.22,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIYASH",
+    "read": true,
+    "legs": 7,
+    "steps": 18,
+    "shown": 9,
+    "exchange_rows": 1,
+    "documents_say": null,
+    "register_says": 53.52,
+    "gap": null,
+    "reviewed": ""
+   }
+  ]
+ },
+ "E10": {
+  "price_files_to": "2026-12-01",
+  "sessions": 5,
+  "reported_companies": 27,
+  "reported_trading": 27,
+  "reported_not_trading": [],
+  "listing_unknown": 0,
+  "left_out": [],
+  "delisting_language": [
+   {
+    "symbol": "THYROCARE",
+    "filings": 2,
+    "first": "2021-07-01",
+    "passage": "usinesses of the Target Company through arrangement/reconstruction, restructuring, buybacks, merger, demerger/delisting of the Equity Shares of the Target Company from the Stock Exchanges and/or sale of assets or undertakings, at a later date. The Acquirer and/or PAC ma",
+    "read_as": "stays listed",
+    "in_report": true,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": []
+ },
+ "E11": {
+  "changes": 27,
+  "both_sides_stated": 16,
+  "not_stated": [
+   "ALOKINDS",
+   "ARVIND",
+   "AVANTIFEED",
+   "AXISBANK",
+   "BSOFT",
+   "CEATLTD",
+   "ELGIEQUIP",
+   "ERIS",
+   "HCG",
+   "JKCEMENT",
+   "TATACOMM"
+  ],
+  "figure_not_in_record": [],
+  "route_stated": 27,
+  "no_route": [],
+  "agree_with_register": 12,
+  "differ_from_register": [
+   "JUSTDIAL",
+   "POONAWALLA"
+  ],
+  "open_offer_mismatch": [],
+  "rows": [
+   {
+    "symbol": "AARTIIND",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": 44.21,
+    "new_promoter_group": 44.21,
+    "register": 44.21,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ALOKINDS",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 75.0,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ARVIND",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 42.59,
+    "new_promoter_group": 42.59,
+    "register": 42.59,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AVANTIFEED",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": 43.68,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AXISBANK",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 11.64,
+    "new_promoter_group": 11.64,
+    "register": 11.64,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "BSOFT",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 40.66,
+    "new_promoter_group": 40.66,
+    "register": 40.66,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEATLTD",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 46.82,
+    "new_promoter_group": 46.82,
+    "register": 46.82,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ELGIEQUIP",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 31.91,
+    "new_promoter_group": 31.91,
+    "register": 31.91,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ERIS",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": 52.68,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ESCORTS",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 14.99,
+    "staying": 34.21,
+    "new_promoter_group": 49.2,
+    "register": 36.59,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HCG",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 68.41,
+    "new_promoter_group": 68.41,
+    "register": 68.41,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HEGAM",
+    "status": "completed",
+    "outgoing": 4.49,
+    "incoming": "n/a",
+    "staying": 55.13,
+    "new_promoter_group": 55.13,
+    "register": 55.13,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JKCEMENT",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 57.62,
+    "new_promoter_group": 57.62,
+    "register": 57.62,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUSTDIAL",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 67.0,
+    "staying": 10.7,
+    "new_promoter_group": 77.7,
+    "register": 51.68,
+    "register_date": "2021-09-30",
+    "gap": 26.02,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LLOYDSENGG",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 53.41,
+    "staying": "n/a",
+    "new_promoter_group": 53.41,
+    "register": 53.41,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LLOYDSME",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 22.49,
+    "staying": 52.14,
+    "new_promoter_group": 74.63,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "status": "in progress",
+    "outgoing": 1.8,
+    "incoming": "n/a",
+    "staying": 48.72,
+    "new_promoter_group": 48.72,
+    "register": 51.74,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Other + Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PNBHOUSING",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 50.1,
+    "staying": 32.58,
+    "new_promoter_group": 82.68,
+    "register": 32.58,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Warrants / convertibles + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "POONAWALLA",
+    "status": "completed",
+    "outgoing": 6.73,
+    "incoming": 59.89,
+    "staying": "n/a",
+    "new_promoter_group": 59.89,
+    "register": 72.52,
+    "register_date": "2021-09-30",
+    "gap": 12.63,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PRIVISCL",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": 74.06,
+    "new_promoter_group": 74.06,
+    "register": 74.06,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "STAR",
+    "status": "in progress",
+    "outgoing": 3.08,
+    "incoming": "n/a",
+    "staying": 26.36,
+    "new_promoter_group": 26.36,
+    "register": 29.6,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SWSOLAR",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 40.0,
+    "staying": 26.48,
+    "new_promoter_group": 66.48,
+    "register": 69.36,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "TATACOMM",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 58.86,
+    "new_promoter_group": 58.86,
+    "register": 58.86,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Market sale / OFS",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "TEJASNET",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 37.37,
+    "staying": "n/a",
+    "new_promoter_group": 37.37,
+    "register": 37.37,
+    "register_date": "2021-10-29",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Block / bulk deal + Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "THYROCARE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 71.22,
+    "staying": "n/a",
+    "new_promoter_group": 71.22,
+    "register": 71.22,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIYASH",
+    "status": "completed",
+    "outgoing": 0.5,
+    "incoming": "n/a",
+    "staying": 53.02,
+    "new_promoter_group": 53.02,
+    "register": 53.52,
+    "register_date": "2021-09-30",
+    "gap": 0.5,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "ALOKINDS",
+   "ARVIND",
+   "AVANTIFEED",
+   "AXISBANK",
+   "BSOFT",
+   "CEATLTD",
+   "ELGIEQUIP",
+   "ERIS",
+   "HCG",
+   "JKCEMENT",
+   "JUSTDIAL",
+   "POONAWALLA",
+   "TATACOMM"
+  ]
+ },
+ "E12": {
+  "timeline_rows": 386,
+  "priced": 366,
+  "future_dates": 0,
+  "no_price": 20,
+  "compared": 0,
+  "agree": 0,
+  "differ": [],
+  "second_source": "_all_daily_long.csv",
+  "actions": 3,
+  "actions_borne_out": 3,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 27,
+   "with_both_prices": 26,
+   "with_cagr": 26
+  },
+  "unreviewed": []
+ },
+ "hard_failures": []
+}

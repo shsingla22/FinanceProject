@@ -131,6 +131,8 @@ def fetch_index(today: dt.date, years: int, members: dict[str, str]) -> int:
             if r["ann_id"] and r["date"] < store_from:
                 rows[r["ann_id"]] = {k: r.get(k, "") for k in INDEX_FIELDS[:-1]} | {"filed_as": filed_as}
                 n += 1
+        if n:                                            # the feed's own rows replace the archive's summaries of the same days
+            rows = {k: v for k, v in rows.items() if not (k.startswith("an") and a.isoformat() <= v["date"] <= b.isoformat())}
         done.add(key)
         MF.write_csv(INDEX, sorted(rows.values(), key=lambda r: (r["date"], r["symbol"], r["ann_id"])), INDEX_FIELDS)
         MONTHS_DONE.write_text(json.dumps(sorted(done)))
