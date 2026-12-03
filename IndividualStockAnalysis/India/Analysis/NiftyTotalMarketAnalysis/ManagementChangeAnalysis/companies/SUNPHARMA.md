@@ -42,21 +42,23 @@
 |---|---|---|---:|---:|---:|---:|---|
 | reclassification of promoters | Valia family (Promoter Group) | Valia family (Public category) | 43,175,371 | 1.8% | — | — | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-07-31 | Sudhir Valia retired from the board as a Non-Executive Non-Independent Director. | — | — | — | — | — | Postal Ballot Notice, 25 Aug 2026 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **54.48%** | *NSE shareholding register* |
-| 2026-05-14 | The company received a written request from the three Valia family members to be reclassified from Promoter Group to Public. **Control: Continuing Promoter and Promoter Group.** | — | — | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-05-22 | The board approved the reclassification requests, subject to the approvals required under Regulation 31A. **Control: Continuing Promoter and Promoter Group.** | — | — | — | — | 54.48% | Board Meeting Outcome, 22 May 2026 |
-| 2026-05-26 | The company submitted the reclassification application, with the board's views, to BSE and NSE. **Control: Continuing Promoter and Promoter Group.** | — | — | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-06 | BSE and NSE issued no-objection letters for the reclassification. **Control: Continuing Promoter and Promoter Group.** | — | — | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-21 | Cut-off date fixing which shareholders were eligible to vote in the postal ballot. **Control: Continuing Promoter and Promoter Group.** | — | — | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-25 | Postal ballot notice issued seeking an ordinary resolution to reclassify the Valias, who held 43,175,371 shares (1.80%). **Control: Continuing Promoter and Promoter Group.** | — | — | — | 1.8% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-28 | Remote e-voting on the reclassification resolution opened at 9:00 a.m. **Control: Continuing Promoter and Promoter Group.** | — | — | — | 1.8% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-09-26 | E-voting closed and shareholders approved reclassifying the three Valias from Promoter Group to Public. **Control: Continuing Promoter and Promoter Group.** | — | — | — | 1.8% | 52.68% | Shareholder approval intimation, 26 Sep 2026 |
-| 2026-09-29 | Last date set for announcing the voting results; the approval had already been intimated on 26 September. **Control: Continuing Promoter and Promoter Group.** | — | — | — | 1.8% | 52.68% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group holding at 52.68%, reflecting the reclassification. **Control: Continuing Promoter and Promoter Group.** | — | — | — | — | 52.68% | NSE shareholding register, 30 Sep 2026 |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 54.48%)* | — | — | — | — | **52.68%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-07-31 | Sudhir Valia retired from the board as a Non-Executive Non-Independent Director. | — | — | ₹1,706.70 | −1.6% | — | — | — | — | Postal Ballot Notice, 25 Aug 2026 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,594.30 | +0.3% | −6.6% | — | — | **54.48%** | *NSE shareholding register* |
+| 2026-05-14 | The company received a written request from the three Valia family members to be reclassified from Promoter Group to Public. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,863.20 | +2.1% | +16.9% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-05-22 | The board approved the reclassification requests, subject to the approvals required under Regulation 31A. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,844.60 | −2.5% | −1.0% | — | — | 54.48% | Board Meeting Outcome, 22 May 2026 |
+| 2026-05-26 | The company submitted the reclassification application, with the board's views, to BSE and NSE. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,840.80 | +0.0% | −0.2% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-06 | BSE and NSE issued no-objection letters for the reclassification. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,951.00 | +0.6% | +6.0% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-21 | Cut-off date fixing which shareholders were eligible to vote in the postal ballot. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,902.40 | −0.1% | −2.5% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-25 | Postal ballot notice issued seeking an ordinary resolution to reclassify the Valias, who held 43,175,371 shares (1.80%). **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,922.00 | +0.6% | +1.0% | — | 1.8% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-28 | Remote e-voting on the reclassification resolution opened at 9:00 a.m. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,920.00 | +0.3% | −0.1% | — | 1.8% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-09-26 | E-voting closed and shareholders approved reclassifying the three Valias from Promoter Group to Public. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,838.00 (next session, 2026-09-28) | −0.8% | −4.3% | — | 1.8% | 52.68% | Shareholder approval intimation, 26 Sep 2026 |
+| 2026-09-29 | Last date set for announcing the voting results; the approval had already been intimated on 26 September. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,865.00 | +1.5% | +1.5% | — | 1.8% | 52.68% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group holding at 52.68%, reflecting the reclassification. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,816.60 | −2.6% | −2.6% | — | — | 52.68% | NSE shareholding register, 30 Sep 2026 |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 54.48%)* | — | — | ₹1,816.60 | −2.6% | −2.6% | — | — | **52.68%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹1,733.80 on 2025-07-30, the last close before the first step → ₹1,913.40 on 2026-12-01: **+10.4%** (Nifty 500 +5.3% over the same days).
 
 **Before:** Promoter and Promoter Group 54.48% (1,307,119,535 shares), including Sudhir Valia 0.60%, Raksha Valia 1.20% and Krishna Valia nil; public 45.52%.
 

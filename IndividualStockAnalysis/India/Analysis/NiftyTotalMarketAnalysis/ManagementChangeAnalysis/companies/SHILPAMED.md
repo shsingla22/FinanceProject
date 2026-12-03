@@ -42,23 +42,27 @@
 | reclassification of promoters | Suraj Kumar Inani (promoter group) | Suraj Kumar Inani (public category) | 7,841,390 | 4.01% | — | — | completed |
 | reclassification of promoters | Priya Inani (promoter group) | Priya Inani (public category) | 161,392 | 0.08% | — | — | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-07-17 | Suraj Kumar Inani wrote to the company asking to be reclassified from promoter group to public. | — | — | — | 4.01% | — | Postal Ballot Notice, 7 Oct 2025 |
-| 2025-08-13 | The board considered both requests and recommended reclassification, subject to exchange no-objection and shareholder approval. | — | — | — | 4.09% | — | Board Meeting Outcome, 13 Aug 2025 |
-| 2025-08-13 | The company applied to BSE and NSE to reclassify the two holders, then holding 4,001,391 pre-bonus shares. | — | — | — | 4.09% | — | Reclassification application intimation, 13 Aug 2025 |
-| 2025-09-23 | The AGM was scheduled to vote on a 1:1 bonus issue; its outcome is not stated. | — | — | — | — | — | Board Meeting Outcome, 13 Aug 2025 |
-| 2025-09-26 | BSE and NSE issued their no-objection to the reclassification of both holders. | — | — | — | 4.09% | — | Postal Ballot Notice, 7 Oct 2025 |
-| 2025-09-26 | Record date for the 1:1 bonus, which doubled share counts and left percentages unchanged. | — | — | — | 4.09% | — | Board Meeting Outcome, 13 Aug 2025 |
-| 2025-09-30 | The exchange register showed the promoter and promoter group at 44.23%, before the reclassification took effect. **Control: Promoter and promoter group.** | — | — | — | — | 44.23% | NSE shareholding register |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **44.23%** | *NSE shareholding register* |
-| 2025-10-03 | Cut-off date fixing which members could vote in the postal ballot. | — | — | — | — | — | Postal Ballot Notice, 7 Oct 2025 |
-| 2025-10-07 | The company issued the postal ballot notice with two ordinary resolutions, one for each holder. | — | — | — | 4.09% | — | Postal Ballot Notice, 7 Oct 2025 |
-| 2025-10-09 | Remote e-voting opened and the postal ballot notice was published in two newspapers. | — | — | — | — | — | Newspaper notice filing, 9 Oct 2025 |
-| 2025-11-08 | Remote e-voting on the two resolutions was scheduled to close at 5:00 p.m. | — | — | — | — | — | Postal Ballot Notice, 7 Oct 2025 |
-| 2025-11-10 | Deadline for declaring the postal ballot result; the result itself is not stated in the documents. | — | — | — | — | — | Postal Ballot Notice, 7 Oct 2025 |
-| 2025-12-31 | The exchange register showed promoter holding at 40.13%, with the two Inanis now counted as public. **Control: Remaining promoter and promoter group.** | — | — | — | 40.13% | 40.13% | NSE shareholding register |
-| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 44.23%)* | — | — | — | — | **40.13%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-07-17 | Suraj Kumar Inani wrote to the company asking to be reclassified from promoter group to public. | — | — | ₹922.55 | −1.1% | — | — | 4.01% | — | Postal Ballot Notice, 7 Oct 2025 |
+| 2025-08-13 | The board considered both requests and recommended reclassification, subject to exchange no-objection and shareholder approval. | — | — | ₹906.20 | +4.1% | −1.8% | — | 4.09% | — | Board Meeting Outcome, 13 Aug 2025 |
+| 2025-08-13 | The company applied to BSE and NSE to reclassify the two holders, then holding 4,001,391 pre-bonus shares. | — | — | ₹906.20 | +4.1% | −1.8% | — | 4.09% | — | Reclassification application intimation, 13 Aug 2025 |
+| 2025-09-23 | The AGM was scheduled to vote on a 1:1 bonus issue; its outcome is not stated. | — | — | ₹824.85 | +0.8% | −9.0% | — | — | — | Board Meeting Outcome, 13 Aug 2025 |
+| 2025-09-26 | BSE and NSE issued their no-objection to the reclassification of both holders. | — | — | ₹771.85 | −2.6% | −6.4% | — | 4.09% | — | Postal Ballot Notice, 7 Oct 2025 |
+| 2025-09-26 | Record date for the 1:1 bonus, which doubled share counts and left percentages unchanged. | — | — | ₹771.85 | −2.6% | −6.4% | — | 4.09% | — | Board Meeting Outcome, 13 Aug 2025 |
+| 2025-09-30 | The exchange register showed the promoter and promoter group at 44.23%, before the reclassification took effect. **Control: Promoter and promoter group.** | — | — | ₹753.20 | −1.8% | −2.4% | — | — | 44.23% | NSE shareholding register |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹753.20 | −1.8% | −2.4% | — | — | **44.23%** | *NSE shareholding register* |
+| 2025-10-03 | Cut-off date fixing which members could vote in the postal ballot. | — | — | ₹384.95 | −1.1% | +2.2% | — | — | — | Postal Ballot Notice, 7 Oct 2025 |
+| 2025-10-07 | The company issued the postal ballot notice with two ordinary resolutions, one for each holder. | — | — | ₹367.85 | −2.5% | −4.4% | — | 4.09% | — | Postal Ballot Notice, 7 Oct 2025 |
+| 2025-10-09 | Remote e-voting opened and the postal ballot notice was published in two newspapers. | — | — | ₹369.00 | +3.3% | +0.3% | — | — | — | Newspaper notice filing, 9 Oct 2025 |
+| 2025-11-08 | Remote e-voting on the two resolutions was scheduled to close at 5:00 p.m. | — | — | ₹382.70 (next session, 2025-11-10) | +3.8% | +3.7% | — | — | — | Postal Ballot Notice, 7 Oct 2025 |
+| 2025-11-10 | Deadline for declaring the postal ballot result; the result itself is not stated in the documents. | — | — | ₹382.70 | +3.8% | +3.7% | — | — | — | Postal Ballot Notice, 7 Oct 2025 |
+| 2025-12-31 | The exchange register showed promoter holding at 40.13%, with the two Inanis now counted as public. **Control: Remaining promoter and promoter group.** | — | — | ₹321.15 | +1.8% | −16.1% | — | 40.13% | 40.13% | NSE shareholding register |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 44.23%)* | — | — | ₹321.15 | +1.8% | −16.1% | — | — | **40.13%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹932.85 on 2025-07-16, the last close before the first step → ₹898.00 on 2026-12-01: **+92.5%** (Nifty 500 +3.3% over the same days).
+
+*The moves allow for: BONUS 1:1 on 2025-10-03. The prices shown are the closes as they traded on each date.*
 
 **Before:** Promoter and promoter group held 44.23% at 30 September 2025, including Suraj Kumar Inani 4.01% and Priya Inani 0.08%. Public holding is not stated.
 

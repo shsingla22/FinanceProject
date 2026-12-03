@@ -47,19 +47,21 @@
 
 *Still pending:* share purchase agreement (Tata Steel (all three tranches)): waits on Antitrust approvals and SPA conditions for tranches 2 and 3; block or bulk deal (Tata Steel (tranche 1, escrow)): waits on Execution not confirmed in documents; escrow release for voting; off-market transfer (Tata Steel (tranche 2)): waits on Antitrust approvals (CCI) and other SPA conditions; off-market transfer (Tata Steel (tranche 3)): waits on Tranche 2 closing; SPA conditions; due by 31 March 2028; open offer (Tata Steel): waits on Antitrust approvals, US SEC exemption, offer documents and tendering; reclassification of promoters (public category): waits on Tranche 2 closing; Regulation 31A reclassification.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **28.3%** | *NSE shareholding register* |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 28.25%)* | — | — | — | — | **28.18%** | *NSE shareholding register* |
-| 2026-11-19 | Moneycontrol reported that the promoter family was exploring a stake sale worth over ₹32,000 crore including an open offer. | — | — | — | — | — | Company clarification, 20 Nov 2026 |
-| 2026-11-20 | The company told the exchanges it had received no communication from its promoters about a sale and called the report speculative. | — | — | — | — | — | Company clarification, 20 Nov 2026 |
-| 2026-11-22 | Tata Steel signed agreements to transfer its tubes business and sell Tata Steel Colors to the company. | — | — | 0% | — | — | Public Announcement, 23 Nov 2026 |
-| 2026-11-23 | The board approved the company becoming a party to the share purchase agreement for limited purposes. **Control: Gupta promoter group.** | — | — | 0% | 26.6% | — | Board Meeting Outcome, 23 Nov 2026 |
-| 2026-11-23 | S Gupta Holding, Tata Steel and the company signed the agreement to sell 73,860,062 shares with control in three tranches. **Control: Gupta promoter group.** | — | ₹2,100 | 0% | 26.6% | — | Board Meeting Outcome, 23 Nov 2026 |
-| 2026-11-23 | Tranche 1 was to be sold through the morning block deal window and credited to a share escrow without voting rights. **Control: Gupta promoter group.** | 27,738,075 shares (9.91%) | ₹2,100 | — | — | — | Public Announcement, 23 Nov 2026 |
-| 2026-11-23 | Tata Steel announced a mandatory open offer for 72,806,387 shares, 26.00% of expanded capital, from public shareholders. **Control: Gupta promoter group.** | — | ₹2,301.40 | — | — | — | Public Announcement, 23 Nov 2026 |
-| 2026-12-01 | This was the deadline for publishing the Detailed Public Statement; the documents do not confirm that it was published. | — | — | — | — | — | Public Announcement, 23 Nov 2026 |
-| 2028-03-31 | This is the last date for the off-market transfer of tranche 3, 12,802,978 shares (4.57%), to Tata Steel. **Control: Tata Steel.** | — | ₹2,100 | 26.38% | — | — | Public Announcement, 23 Nov 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,686.10 | −0.6% | — | — | — | **28.3%** | *NSE shareholding register* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 28.25%)* | — | — | ₹2,190.10 | +0.1% | +29.9% | — | — | **28.18%** | *NSE shareholding register* |
+| 2026-11-19 | Moneycontrol reported that the promoter family was exploring a stake sale worth over ₹32,000 crore including an open offer. | — | — | ₹2,147.90 | −0.6% | −1.9% | — | — | — | Company clarification, 20 Nov 2026 |
+| 2026-11-20 | The company told the exchanges it had received no communication from its promoters about a sale and called the report speculative. | — | — | ₹2,121.60 | −1.2% | −1.2% | — | — | — | Company clarification, 20 Nov 2026 |
+| 2026-11-22 | Tata Steel signed agreements to transfer its tubes business and sell Tata Steel Colors to the company. | — | — | ₹1,670.00 (next session, 2026-11-23) | −21.3% | −21.3% | 0% | — | — | Public Announcement, 23 Nov 2026 |
+| 2026-11-23 | The board approved the company becoming a party to the share purchase agreement for limited purposes. **Control: Gupta promoter group.** | — | — | ₹1,670.00 | −21.3% | −21.3% | 0% | 26.6% | — | Board Meeting Outcome, 23 Nov 2026 |
+| 2026-11-23 | S Gupta Holding, Tata Steel and the company signed the agreement to sell 73,860,062 shares with control in three tranches. **Control: Gupta promoter group.** | — | ₹2,100 | ₹1,670.00 | −21.3% | −21.3% | 0% | 26.6% | — | Board Meeting Outcome, 23 Nov 2026 |
+| 2026-11-23 | Tranche 1 was to be sold through the morning block deal window and credited to a share escrow without voting rights. **Control: Gupta promoter group.** | 27,738,075 shares (9.91%) | ₹2,100 | ₹1,670.00 | −21.3% | −21.3% | — | — | — | Public Announcement, 23 Nov 2026 |
+| 2026-11-23 | Tata Steel announced a mandatory open offer for 72,806,387 shares, 26.00% of expanded capital, from public shareholders. **Control: Gupta promoter group.** | — | ₹2,301.40 | ₹1,670.00 | −21.3% | −21.3% | — | — | — | Public Announcement, 23 Nov 2026 |
+| 2026-12-01 | This was the deadline for publishing the Detailed Public Statement; the documents do not confirm that it was published. | — | — | ₹1,587.40 | −1.0% | −5.0% | — | — | — | Public Announcement, 23 Nov 2026 |
+| 2028-03-31 | This is the last date for the off-market transfer of tranche 3, 12,802,978 shares (4.57%), to Tata Steel. **Control: Tata Steel.** | — | ₹2,100 | — | — | — | 26.38% | — | — | Public Announcement, 23 Nov 2026 |
+
+**Share price over the change:** ₹1,696.00 on 2025-09-29, the last close before the first step → ₹1,587.40 on 2026-12-01: **−6.4%** (Nifty 500 +6.6% over the same days).
 
 **Before:** S Gupta Holding 26.60% of paid-up capital (26.38% fully diluted); other Gupta promoters 1.58%; promoter group 28.18% at 30 September 2026; Tata Steel nil; public not stated.
 

@@ -41,19 +41,21 @@
 
 *Still pending:* reclassification of promoters (Chamaria Group (as public shareholders)): waits on NSE and BSE no-objection.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **57.59%** | *NSE shareholding register* |
-| 2025-10-14 | Board decided to raise up to ₹1,500 crore by issuing securities, by preferential issue, rights issue, placement or other mode. | — | — | — | — | — | Q2 results notes, 4 Nov 2025 |
-| 2025-10-19 | Postal ballot e-voting opened for shareholder approval of the fund raise of up to ₹1,500 crore. | — | — | — | — | — | Q2 results notes, 4 Nov 2025 |
-| 2025-11-17 | Postal ballot e-voting on the fund raise was scheduled to close; the result is not stated. | — | — | — | — | — | Q2 results notes, 4 Nov 2025 |
-| 2025-12-31 | The 29 Chamaria Group members together held 24,460,037 shares, the holding used in the reclassification application. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | — | 6.05% | 57.62% | Reg 31A intimation, 30 Mar 2026 |
-| 2026-02-06 | Board approved reclassifying 29 Chamaria Group members from promoter group to public and authorised the stock exchange application. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | — | 6.05% | — | Board meeting outcome, 6 Feb 2026 |
-| 2026-02-10 | Company applied to NSE and BSE for no-objection to the Chamaria Group reclassification. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | — | 6.05% | — | Reg 31A intimation, 30 Mar 2026 |
-| 2026-02-23 | *Sajjan Bhajanka (promoter) acquired via open market, trades of 30-DEC-2024 to 17-FEB-2026* *— holds 58.11% after* | 1.06% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-03-30 | Company told the exchanges it had filed the reclassification application, listing the 29 members and their holdings. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | — | 6.05% | — | Reg 31A intimation, 30 Mar 2026 |
-| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 57.62%)* | — | — | — | — | **58.12%** | *NSE shareholding register* |
-| 2026-09-30 | Promoter and group holding stood at 58.11%, so the reclassification appears still pending. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | — | — | 58.11% | NSE shareholding register, Sep 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹254.30 | −0.6% | — | — | — | **57.59%** | *NSE shareholding register* |
+| 2025-10-14 | Board decided to raise up to ₹1,500 crore by issuing securities, by preferential issue, rights issue, placement or other mode. | — | — | ₹266.25 | −0.3% | +4.7% | — | — | — | Q2 results notes, 4 Nov 2025 |
+| 2025-10-19 | Postal ballot e-voting opened for shareholder approval of the fund raise of up to ₹1,500 crore. | — | — | ₹262.65 (next session, 2025-10-20) | +1.9% | −1.4% | — | — | — | Q2 results notes, 4 Nov 2025 |
+| 2025-11-17 | Postal ballot e-voting on the fund raise was scheduled to close; the result is not stated. | — | — | ₹235.25 | +0.6% | −10.4% | — | — | — | Q2 results notes, 4 Nov 2025 |
+| 2025-12-31 | The 29 Chamaria Group members together held 24,460,037 shares, the holding used in the reclassification application. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹225.51 | +1.8% | −4.1% | — | 6.05% | 57.62% | Reg 31A intimation, 30 Mar 2026 |
+| 2026-02-06 | Board approved reclassifying 29 Chamaria Group members from promoter group to public and authorised the stock exchange application. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹215.43 | −3.2% | −4.5% | — | 6.05% | — | Board meeting outcome, 6 Feb 2026 |
+| 2026-02-10 | Company applied to NSE and BSE for no-objection to the Chamaria Group reclassification. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹218.58 | −1.4% | +1.5% | — | 6.05% | — | Reg 31A intimation, 30 Mar 2026 |
+| 2026-02-23 | *Sajjan Bhajanka (promoter) acquired via open market, trades of 30-DEC-2024 to 17-FEB-2026* *— holds 58.11% after* | 1.06% of the capital | — | ₹219.74 | +2.9% | +0.5% | — | — | — | *Reg 29 disclosure* |
+| 2026-03-30 | Company told the exchanges it had filed the reclassification application, listing the 29 members and their holdings. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹203.24 | −1.7% | −7.5% | — | 6.05% | — | Reg 31A intimation, 30 Mar 2026 |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 57.62%)* | — | — | ₹205.82 (next session, 2026-04-01) | +1.3% | +1.3% | — | — | **58.12%** | *NSE shareholding register* |
+| 2026-09-30 | Promoter and group holding stood at 58.11%, so the reclassification appears still pending. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹181.96 | +2.2% | −11.6% | — | — | 58.11% | NSE shareholding register, Sep 2026 |
+
+**Share price over the change:** ₹255.75 on 2025-09-29, the last close before the first step → ₹171.53 on 2026-12-01: **−32.9%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Promoter and group 57.62% at 31 December 2025, including Chamaria Group 6.05%. Sajjan Bhajanka group 17.2%, Prem Kumar Bhajanka 10.76%, Sanjay Agarwal group 11.16% (dates not stated). Public: not stated.
 

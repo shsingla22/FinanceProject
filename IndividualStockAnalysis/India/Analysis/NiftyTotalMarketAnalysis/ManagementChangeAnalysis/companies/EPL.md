@@ -42,19 +42,21 @@
 
 *Still pending:* reclassification of promoters (public category): waits on No-objection letters from BSE and NSE.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **26.4%** | *NSE shareholding register* |
-| 2026-09-01 | Epsilon Bidco sold its entire holding in EPL through on-market trades and has held nil since. | 84,479,781 shares (26.37%) | — | — | 0% | 0% | Epsilon Bidco letter, 16 Oct 2026 |
-| 2026-09-01 | *Epsilon Bidco Pte Ltd sold* | 84,479,781 shares (26.37%) | 240.57 | — | — | — | *bulk deal* |
-| 2026-09-01 | *F3 Advisors Private Limited bought* | 3,863,633 shares (1.21%) | 242.15 | — | — | — | *bulk deal* |
-| 2026-09-01 | *F3 Advisors Private Limited sold* | 4,120,514 shares (1.29%) | 243.01 | — | — | — | *bulk deal* |
-| 2026-09-01 | *Public Sector Pension Investment Board bought* | 3,540,191 shares (1.11%) | 240.1 | — | — | — | *bulk deal* |
-| 2026-09-03 | *Epsilon Bidco Pte. Ltd. (Epsilon) (promoter) sold via open market, trades of 01-SEP-2026 to 01-SEP-2026* *— holds 0% after* | 26.37% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 26.38%)* | — | — | — | — | **0.0%** | *NSE shareholding register* |
-| 2026-10-16 | EPL received Epsilon Bidco's request to be reclassified from promoter to public and told the exchanges. | — | — | — | 0% | 0% | Exchange intimation, 16 Oct 2026 |
-| 2026-10-21 | EPL's board approved the reclassification request, subject to no-objection letters from the stock exchanges. | — | — | — | 0% | 0% | Board meeting outcome, 21 Oct 2026 |
-| 2026-10-23 | EPL applied to BSE and NSE for their no-objection to reclassifying Epsilon Bidco as public. | — | — | — | 0% | 0% | Exchange intimation, 23 Oct 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹205.92 | −1.8% | — | — | — | **26.4%** | *NSE shareholding register* |
+| 2026-09-01 | Epsilon Bidco sold its entire holding in EPL through on-market trades and has held nil since. | 84,479,781 shares (26.37%) | — | ₹240.35 | −8.3% | +16.7% | — | 0% | 0% | Epsilon Bidco letter, 16 Oct 2026 |
+| 2026-09-01 | *Epsilon Bidco Pte Ltd sold* | 84,479,781 shares (26.37%) | 240.57 | ₹240.35 | −8.3% | +16.7% | — | — | — | *bulk deal* |
+| 2026-09-01 | *F3 Advisors Private Limited bought* | 3,863,633 shares (1.21%) | 242.15 | ₹240.35 | −8.3% | +16.7% | — | — | — | *bulk deal* |
+| 2026-09-01 | *F3 Advisors Private Limited sold* | 4,120,514 shares (1.29%) | 243.01 | ₹240.35 | −8.3% | +16.7% | — | — | — | *bulk deal* |
+| 2026-09-01 | *Public Sector Pension Investment Board bought* | 3,540,191 shares (1.11%) | 240.1 | ₹240.35 | −8.3% | +16.7% | — | — | — | *bulk deal* |
+| 2026-09-03 | *Epsilon Bidco Pte. Ltd. (Epsilon) (promoter) sold via open market, trades of 01-SEP-2026 to 01-SEP-2026* *— holds 0% after* | 26.37% of the capital | — | ₹246.55 | +4.3% | +2.6% | — | — | — | *Reg 29 disclosure* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 26.38%)* | — | — | ₹237.00 | +1.7% | −3.9% | — | — | **0.0%** | *NSE shareholding register* |
+| 2026-10-16 | EPL received Epsilon Bidco's request to be reclassified from promoter to public and told the exchanges. | — | — | ₹232.07 | −1.8% | −2.1% | — | 0% | 0% | Exchange intimation, 16 Oct 2026 |
+| 2026-10-21 | EPL's board approved the reclassification request, subject to no-objection letters from the stock exchanges. | — | — | ₹225.50 | −2.4% | −2.8% | — | 0% | 0% | Board meeting outcome, 21 Oct 2026 |
+| 2026-10-23 | EPL applied to BSE and NSE for their no-objection to reclassifying Epsilon Bidco as public. | — | — | ₹221.81 | −1.8% | −1.6% | — | 0% | 0% | Exchange intimation, 23 Oct 2026 |
+
+**Share price over the change:** ₹209.73 on 2025-09-29, the last close before the first step → ₹234.81 on 2026-12-01: **+12.0%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Blackstone (Epsilon Bidco), the sole promoter, held 26.38% per the NSE register at 30 June 2026 (26.37% per its own letter). The public shareholders' percentage is not stated.
 

@@ -569,7 +569,34 @@ def fetch_prices(today: dt.date, back: int = 12) -> str:
     import demerger_ground_truth as DG
     got = [d for d in DG.trading_days(today, back) if DG.fetch_bundle(d)]
     listed = DG.fetch_equity_list()
-    return f"{len(got)} sessions to {max(got).isoformat() if got else 'none'}; equity list {len(listed)} rows"
+    changes = fetch_symbol_changes()
+    return f"{len(got)} sessions to {max(got).isoformat() if got else 'none'}; equity list {len(listed)} rows; {changes} symbol changes"
+
+
+SYMBOL_CHANGE_URL = "https://nsearchives.nseindia.com/content/equities/symbolchange.csv"
+SYMBOL_CHANGES = INDIA / "Announcements" / "NiftyTotalMarket" / "_nse_symbol_changes.csv"
+
+
+def fetch_symbol_changes() -> int:
+    """NSE's list of symbol changes (name, old symbol, new symbol, effective
+    date) — a price before the change is filed under the old symbol."""
+    code, body = FA._get(SYMBOL_CHANGE_URL, timeout=60, headers={"Referer": "https://www.nseindia.com/"})
+    if code != 200 or not body:
+        return 0
+    rows = []
+    for r in csv.reader(io.StringIO(body.decode("utf-8", "replace"))):
+        if len(r) < 4 or r[1].strip().upper() == "OLD SYMBOL":
+            continue
+        try:
+            eff = dt.datetime.strptime(r[3].strip().title(), "%d-%b-%Y").date().isoformat()
+        except ValueError:
+            continue
+        old, new = r[1].strip(), r[2].strip()
+        if re.fullmatch(r"[A-Z0-9&\-]{1,20}", old) and re.fullmatch(r"[A-Z0-9&\-]{1,20}", new):
+            rows.append({"name": r[0].strip(), "old_symbol": old, "new_symbol": new, "effective_date": eff})
+    if rows:
+        write_csv(SYMBOL_CHANGES, sorted(rows, key=lambda x: (x["effective_date"], x["new_symbol"])), ["name", "old_symbol", "new_symbol", "effective_date"])
+    return len(rows)
 
 
 def main() -> None:

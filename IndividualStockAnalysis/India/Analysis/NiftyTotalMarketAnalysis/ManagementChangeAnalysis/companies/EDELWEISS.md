@@ -43,22 +43,24 @@
 
 *Still pending:* reclassification of promoters (public category): waits on Board consideration, stock exchange no-objection letter, shareholder approval.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **32.7%** | *NSE shareholding register* |
-| 2026-02-23 | *Rashesh Chandrakant Shah bought* | 10,000,000 shares (1.06%) | 118 | — | — | — | *block deal* |
-| 2026-02-23 | *Venkatchalam Arakoni Ramaswamy sold* | 10,000,000 shares (1.06%) | 118 | — | — | — | *block deal* |
-| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 32.69%)* | — | — | — | — | **32.26%** | *NSE shareholding register* |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 32.26%)* | — | — | — | — | **31.54%** | *NSE shareholding register* |
-| 2026-10-01 | *Pabrai Wagons Etf bought* | 14,572,000 shares (1.54%) | 142.73 | — | — | — | *block deal* |
-| 2026-10-01 | *Pabrai Wagons Fund sold* | 14,572,000 shares (1.54%) | 142.73 | — | — | — | *block deal* |
-| 2026-10-01 | *Pabrai Wagons Etf bought* | 14,572,000 shares (1.54%) | 142.73 | — | — | — | *bulk deal* |
-| 2026-10-01 | *Pabrai Wagons Fund sold* | 14,572,000 shares (1.54%) | 142.73 | — | — | — | *bulk deal* |
-| 2026-11-09 | Ramaswamy dated his resignation letter and emailed it, but the company did not receive that email. | — | — | — | — | — | Resignation intimation, 12 Nov 2026 |
-| 2026-11-10 | An earlier email requesting reclassification to public was sent but not received by the company. | — | — | — | — | — | Resignation intimation, 12 Nov 2026 |
-| 2026-11-11 | The company received Ramaswamy's resignation at 7:48 p.m.; he ceased to be Director and Vice Chairman from this date. | — | — | — | — | — | Resignation intimation, 12 Nov 2026 |
-| 2026-11-11 | The company received, at 8:01 p.m., the request from Ramaswamy and Aparna T. C. for reclassification from promoter to public. | — | — | — | — | — | Resignation intimation, 12 Nov 2026 |
-| 2026-11-12 | Edelweiss informed BSE and NSE of the resignation and the reclassification request. | — | — | — | — | — | Resignation intimation, 12 Nov 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹107.38 | −2.7% | — | — | — | **32.7%** | *NSE shareholding register* |
+| 2026-02-23 | *Rashesh Chandrakant Shah bought* | 10,000,000 shares (1.06%) | 118 | ₹123.18 | +1.7% | +14.7% | — | — | — | *block deal* |
+| 2026-02-23 | *Venkatchalam Arakoni Ramaswamy sold* | 10,000,000 shares (1.06%) | 118 | ₹123.18 | +1.7% | +14.7% | — | — | — | *block deal* |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 32.69%)* | — | — | ₹106.20 (next session, 2026-04-01) | +6.5% | −13.8% | — | — | **32.26%** | *NSE shareholding register* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 32.26%)* | — | — | ₹142.73 | +3.6% | +34.4% | — | — | **31.54%** | *NSE shareholding register* |
+| 2026-10-01 | *Pabrai Wagons Etf bought* | 14,572,000 shares (1.54%) | 142.73 | ₹137.90 | −3.4% | −3.4% | — | — | — | *block deal* |
+| 2026-10-01 | *Pabrai Wagons Fund sold* | 14,572,000 shares (1.54%) | 142.73 | ₹137.90 | −3.4% | −3.4% | — | — | — | *block deal* |
+| 2026-10-01 | *Pabrai Wagons Etf bought* | 14,572,000 shares (1.54%) | 142.73 | ₹137.90 | −3.4% | −3.4% | — | — | — | *bulk deal* |
+| 2026-10-01 | *Pabrai Wagons Fund sold* | 14,572,000 shares (1.54%) | 142.73 | ₹137.90 | −3.4% | −3.4% | — | — | — | *bulk deal* |
+| 2026-11-09 | Ramaswamy dated his resignation letter and emailed it, but the company did not receive that email. | — | — | ₹127.65 | +0.2% | −7.4% | — | — | — | Resignation intimation, 12 Nov 2026 |
+| 2026-11-10 | An earlier email requesting reclassification to public was sent but not received by the company. | — | — | ₹131.63 (next session, 2026-11-11) | +3.1% | +3.1% | — | — | — | Resignation intimation, 12 Nov 2026 |
+| 2026-11-11 | The company received Ramaswamy's resignation at 7:48 p.m.; he ceased to be Director and Vice Chairman from this date. | — | — | ₹131.63 | +3.1% | +3.1% | — | — | — | Resignation intimation, 12 Nov 2026 |
+| 2026-11-11 | The company received, at 8:01 p.m., the request from Ramaswamy and Aparna T. C. for reclassification from promoter to public. | — | — | ₹131.63 | +3.1% | +3.1% | — | — | — | Resignation intimation, 12 Nov 2026 |
+| 2026-11-12 | Edelweiss informed BSE and NSE of the resignation and the reclassification request. | — | — | ₹133.21 | +1.2% | +1.2% | — | — | — | Resignation intimation, 12 Nov 2026 |
+
+**Share price over the change:** ₹110.41 on 2025-09-29, the last close before the first step → ₹122.02 on 2026-12-01: **+10.5%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Promoter and promoter group, including Venkatachalam Ramaswamy and Aparna T. C., held 32.7% at 30 September 2025 and 31.54% at 30 September 2026. Individual promoter holdings and the public holding are not stated.
 

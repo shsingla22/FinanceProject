@@ -44,34 +44,36 @@
 | share purchase agreement | Kalki Family Trust, Ardent Impex | Fairfax (FIH Mauritius) | 3,000,000 | — | — | — | completed |
 | reclassification of promoters | public category | Fairfax (FIH Mauritius) and HWIC | — | — | — | — | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **30.98%** | *NSE shareholding register* |
-| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 30.98%)* | — | — | — | — | **30.93%** | *NSE shareholding register* |
-| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 30.93%)* | — | — | — | — | **30.87%** | *NSE shareholding register* |
-| 2026-05-07 | Board approved the preferential issue to FIH Mauritius, amended articles and an EGM on 1 June 2026. | — | ₹350 | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
-| 2026-05-07 | Company, FIH Mauritius, Nirmal Jain and R. Venkataraman signed the investment agreement covering the issue and promoter sale. | — | ₹350 | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
-| 2026-05-07 | Fairfax announced an open offer for up to 100,144,112 shares, 26.00% of expanded capital, at ₹350. | — | ₹350 | 27.18% | — | — | Public Announcement, 7 May 2026 |
-| 2026-05-09 | The company sent shareholders the notice of the EGM to approve the preferential issue and new articles. | — | — | — | — | — | EGM notice filing, 9 May 2026 |
-| 2026-05-13 | The detailed public statement for the open offer was issued. | — | — | — | — | — | Board update, 19 November 2026 |
-| 2026-05-16 | The draft letter of offer for the open offer was issued. | — | — | — | — | — | Board update, 19 November 2026 |
-| 2026-06-01 | Shareholders approved the preferential issue of equity shares at the EGM. | — | ₹350 | — | — | — | Press release, 23 July 2026 |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 30.87%)* | — | — | — | — | **30.67%** | *NSE shareholding register* |
-| 2026-09-10 | SEBI issued its final observations on the open offer while other statutory approvals were still pending. | — | — | — | — | — | Company update, 2 November 2026 |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 30.67%)* | — | — | — | — | **30.49%** | *NSE shareholding register* |
-| 2026-10-28 | The letter of offer was issued, and the company said all regulatory and shareholder approvals were received. | — | — | — | — | — | Press release, 28 October 2026 |
-| 2026-10-29 | The pre-offer advertisement for the open offer was published in newspapers. | — | — | — | — | — | Pre-offer advertisement letter, 29 October 2026 |
-| 2026-10-30 | SEBI approved a later opening of the open offer, with 10% annual interest payable for the delay. | — | — | — | — | — | SEBI extension letter, 30 October 2026 |
-| 2026-11-03 | The offer manager reported nil shares tendered so far; the offer's opening date is not stated. | — | — | — | — | — | Manager's tender update, 3 November 2026 |
-| 2026-11-04 | The exchange register shows the promoter group at 25.8%, down from 30.49%; the allotment date is not stated. | — | ₹350 | — | — | 25.8% | NSE shareholding register |
-| 2026-11-04 | *Promoter-and-group holding at the quarter end (was 30.49%)* | — | — | — | — | **25.8%** | *NSE shareholding register* |
-| 2026-11-06 | The offer manager reported 117,258 shares tendered, 0.12% of the offer size. | — | — | — | — | — | Manager's tender update, 6 November 2026 |
-| 2026-11-12 | The offer manager reported 4,535,712 shares tendered, 4.53% of the offer size, subject to verification. | — | — | — | — | — | Manager's tender update, 12 November 2026 |
-| 2026-11-18 | An amendment allowed the promoter sale on-market or off-market; Kalki Family Trust and Ardent Impex agreed to sell 3,000,000 shares. | — | — | — | — | — | Amendment disclosure, 19 November 2026 |
-| 2026-11-18 | The open offer concluded; the number of shares accepted is not stated. | — | ₹350 | — | — | — | Amendment disclosure, 19 November 2026 |
-| 2026-11-19 | Fairfax acquired control; FIH Mauritius became a promoter and HWIC joined the promoter group, with existing promoters continuing. **Control: Fairfax (FIH Mauritius).** | — | — | 38.04% | 12.6% | — | Board update, 19 November 2026 |
-| 2026-11-19 | The board appointed Fairfax nominees Sumit Maheshwari and Gopalakrishnan Soundarajan as additional non-executive directors, subject to shareholder approval. **Control: Fairfax (FIH Mauritius).** | — | — | 38.04% | 12.6% | — | Board update, 19 November 2026 |
-| 2026-11-20 | *FIH Mauritius Investments Ltd (promoter) acquired via open market, trades of 04-NOV-2026 to 04-NOV-2026* *— holds 38.04% after* | 15.33% of the capital | — | — | — | — | *Reg 29 disclosure* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹279.85 | +1.1% | — | — | — | **30.98%** | *NSE shareholding register* |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 30.98%)* | — | — | ₹363.25 | +3.7% | +29.8% | — | — | **30.93%** | *NSE shareholding register* |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 30.93%)* | — | — | ₹260.72 (next session, 2026-04-01) | +6.8% | −28.2% | — | — | **30.87%** | *NSE shareholding register* |
+| 2026-05-07 | Board approved the preferential issue to FIH Mauritius, amended articles and an EGM on 1 June 2026. | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
+| 2026-05-07 | Company, FIH Mauritius, Nirmal Jain and R. Venkataraman signed the investment agreement covering the issue and promoter sale. | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
+| 2026-05-07 | Fairfax announced an open offer for up to 100,144,112 shares, 26.00% of expanded capital, at ₹350. | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Public Announcement, 7 May 2026 |
+| 2026-05-09 | The company sent shareholders the notice of the EGM to approve the preferential issue and new articles. | — | — | ₹351.25 (next session, 2026-05-11) | −1.4% | +0.2% | — | — | — | EGM notice filing, 9 May 2026 |
+| 2026-05-13 | The detailed public statement for the open offer was issued. | — | — | ₹348.15 | +0.8% | −0.9% | — | — | — | Board update, 19 November 2026 |
+| 2026-05-16 | The draft letter of offer for the open offer was issued. | — | — | ₹346.05 (next session, 2026-05-18) | +0.9% | −0.6% | — | — | — | Board update, 19 November 2026 |
+| 2026-06-01 | Shareholders approved the preferential issue of equity shares at the EGM. | — | ₹350 | ₹338.70 | −0.8% | −2.1% | — | — | — | Press release, 23 July 2026 |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 30.87%)* | — | — | ₹338.15 | +0.1% | −0.2% | — | — | **30.67%** | *NSE shareholding register* |
+| 2026-09-10 | SEBI issued its final observations on the open offer while other statutory approvals were still pending. | — | — | ₹337.30 | −0.2% | −0.2% | — | — | — | Company update, 2 November 2026 |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 30.67%)* | — | — | ₹346.00 | +0.3% | +2.6% | — | — | **30.49%** | *NSE shareholding register* |
+| 2026-10-28 | The letter of offer was issued, and the company said all regulatory and shareholder approvals were received. | — | — | ₹346.20 | +1.2% | +0.1% | — | — | — | Press release, 28 October 2026 |
+| 2026-10-29 | The pre-offer advertisement for the open offer was published in newspapers. | — | — | ₹347.75 | +0.5% | +0.5% | — | — | — | Pre-offer advertisement letter, 29 October 2026 |
+| 2026-10-30 | SEBI approved a later opening of the open offer, with 10% annual interest payable for the delay. | — | — | ₹347.85 | +0.0% | +0.0% | — | — | — | SEBI extension letter, 30 October 2026 |
+| 2026-11-03 | The offer manager reported nil shares tendered so far; the offer's opening date is not stated. | — | — | ₹347.95 | −0.0% | +0.0% | — | — | — | Manager's tender update, 3 November 2026 |
+| 2026-11-04 | The exchange register shows the promoter group at 25.8%, down from 30.49%; the allotment date is not stated. | — | ₹350 | ₹349.05 | +0.3% | +0.3% | — | — | 25.8% | NSE shareholding register |
+| 2026-11-04 | *Promoter-and-group holding at the quarter end (was 30.49%)* | — | — | ₹349.05 | +0.3% | +0.3% | — | — | **25.8%** | *NSE shareholding register* |
+| 2026-11-06 | The offer manager reported 117,258 shares tendered, 0.12% of the offer size. | — | — | ₹349.80 | +0.1% | +0.2% | — | — | — | Manager's tender update, 6 November 2026 |
+| 2026-11-12 | The offer manager reported 4,535,712 shares tendered, 4.53% of the offer size, subject to verification. | — | — | ₹352.25 | +0.3% | +0.7% | — | — | — | Manager's tender update, 12 November 2026 |
+| 2026-11-18 | An amendment allowed the promoter sale on-market or off-market; Kalki Family Trust and Ardent Impex agreed to sell 3,000,000 shares. | — | — | ₹353.10 | +0.5% | +0.2% | — | — | — | Amendment disclosure, 19 November 2026 |
+| 2026-11-18 | The open offer concluded; the number of shares accepted is not stated. | — | ₹350 | ₹353.10 | +0.5% | +0.2% | — | — | — | Amendment disclosure, 19 November 2026 |
+| 2026-11-19 | Fairfax acquired control; FIH Mauritius became a promoter and HWIC joined the promoter group, with existing promoters continuing. **Control: Fairfax (FIH Mauritius).** | — | — | ₹333.45 | −5.6% | −5.6% | 38.04% | 12.6% | — | Board update, 19 November 2026 |
+| 2026-11-19 | The board appointed Fairfax nominees Sumit Maheshwari and Gopalakrishnan Soundarajan as additional non-executive directors, subject to shareholder approval. **Control: Fairfax (FIH Mauritius).** | — | — | ₹333.45 | −5.6% | −5.6% | 38.04% | 12.6% | — | Board update, 19 November 2026 |
+| 2026-11-20 | *FIH Mauritius Investments Ltd (promoter) acquired via open market, trades of 04-NOV-2026 to 04-NOV-2026* *— holds 38.04% after* | 15.33% of the capital | — | ₹311.45 | −6.6% | −6.6% | — | — | — | *Reg 29 disclosure* |
+
+**Share price over the change:** ₹276.85 on 2025-09-29, the last close before the first step → ₹346.80 on 2026-12-01: **+25.3%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Promoter group (Nirmal Jain, R. Venkataraman and group) 30.87% at 31 March 2026. Fairfax was a public shareholder: FIH Mauritius 27.18%, HWIC 3.33%. Other public shareholders: not stated.
 

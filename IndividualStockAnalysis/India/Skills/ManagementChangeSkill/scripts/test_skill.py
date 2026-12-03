@@ -168,6 +168,16 @@ def _write(path: Path, header: list[str], rows: list[list]):
         w.writerows(rows)
 
 
+@pytest.fixture(autouse=True)
+def no_real_price_files(tmp_path, monkeypatch):
+    """Every test reads only the price files it writes itself."""
+    monkeypatch.setattr(T, "BUNDLES", tmp_path / "_no_bundles")
+    monkeypatch.setattr(T, "SYMBOL_CHANGES", tmp_path / "_no_symbol_changes.csv")
+    T.reset_price_caches()
+    yield
+    T.reset_price_caches()
+
+
 @pytest.fixture
 def statements(tmp_path, monkeypatch):
     ys = ["Mar 2021", "Mar 2022", "Mar 2023", "Mar 2024", "Mar 2025", "Mar 2026"]
@@ -466,7 +476,7 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     tl = [ln for ln in md.splitlines() if ln.startswith("| 20")]
     assert [ln[2:12] for ln in tl[:4]] == ["2025-09-30", "2026-07-07", "2026-08-20", "2026-09-30"]              # oldest first, both sources merged
     assert "the starting point" in tl[0] and "**55.0%**" in tl[0] and "*NSE shareholding register*" in tl[0]
-    assert "Shares under the agreement transferred **Control: Big Buyer Limited.**" in tl[2] and "| 2,900 shares (29%) | ₹100 | 29% | 0% | 29% |" in tl[2]
+    assert "Shares under the agreement transferred **Control: Big Buyer Limited.**" in tl[2] and "| 2,900 shares (29%) | ₹100 | — | — | — | 29% | 0% | 29% |" in tl[2]
     assert "(was 55.0%)" in tl[3] and "**0.0%**" in tl[3] and "junk without a date" not in md
     assert "**Before:** Old promoters 55%, public 45%" in md and "**Still to come:** The open offer, expected in October 2026." in md
     assert "**Listed companies only.** Every company below traded on NSE in the 2 sessions to 2026-11-26" in md and "## Left out" not in md
@@ -674,7 +684,7 @@ def test_the_report_timeline_keeps_the_steps_that_matter():
     long += [{"date": "2026-02-01", "event": "Share purchase agreement signed"}, {"date": "2026-03-01", "event": "Tranche transferred", "moved": "5%"}]
     assert [r["date"] for r in AZ.key_steps(long)] == ["2026-02-01", "2026-03-01"]
     row = next(ln for ln in short if ln.startswith("| 2026-06-18"))
-    assert "**Control: Emirates NBD Bank.**" in row and "| 929,134,820 shares (60%) | ₹280 | 60% | — | 60% |" in row
+    assert "**Control: Emirates NBD Bank.**" in row and "| 929,134,820 shares (60%) | ₹280 | — | — | — | 60% | — | 60% |" in row
     assert sum("**Control:" in ln and ln.startswith("| 20") for ln in short) == 1                      # said once, where it passes
 
 
@@ -871,3 +881,75 @@ def test_two_holders_of_like_name_are_not_one_and_long_lists_stay_short(tmp_path
     long = {"name": "Aayush Madhusudan Agrawal, Aayush Agrawal Trust, Inspira Foodworks Private Limited and Inspira Agro Trading LLC", "ultimate_owner": "Inspira Global (Agrawal family)"}
     assert AZ.owners_names([{"name": "Lenexis Foodworks Private Limited", "ultimate_owner": "Inspira Global (Agrawal family)"}, long]) == \
         "Inspira Global (Lenexis Foodworks Private Limited; Aayush Madhusudan Agrawal and others)"
+
+
+def _bundle(folder, day, closes, actions=()):
+    head = "MKT,SERIES,SYMBOL,SECURITY,PREV_CL_PR,OPEN_PRICE,HIGH_PRICE,LOW_PRICE,CLOSE_PRICE,NET_TRDVAL,NET_TRDQTY\n"
+    folder.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(folder / f"PR{day:%d%m%y}.zip", "w") as z:
+        z.writestr(f"pd{day:%d%m%Y}.csv", head + "".join(f"N,EQ,{s},{s} LTD,1,1,1,1,{px},100,100\n" for s, px in closes.items())
+                   + f" ,,,Nifty 500,1,1,1,1,{closes.get('^IDX', 20000)},0,0\n")
+        z.writestr(f"bc{day:%d%m%Y}.csv", "SERIES,SYMBOL,SECURITY,RECORD_DT,BC_STRT_DT,BC_END_DT,EX_DT,ND_STRT_DT,ND_END_DT,PURPOSE\n"
+                   + "".join(f"EQ,{s},{s} LTD,{ex},,,{ex},,,{why}\n" for s, ex, why in actions))
+
+
+def test_the_share_price_beside_every_step_of_a_timeline(tmp_path, monkeypatch):
+    """Each dated step carries the close on that date, the move on the day
+    and the move since the previous step. A date the market was shut takes
+    the NEXT session; a symbol that was changed is followed back; a split or
+    bonus in between is allowed for; a demerger in between is marked; a date
+    the price files do not cover is a dash, never a guess."""
+    b = tmp_path / "bundles"
+    monkeypatch.setattr(T, "BUNDLES", b)
+    monkeypatch.setattr(T, "SYMBOL_CHANGES", tmp_path / "changes.csv")
+    (tmp_path / "changes.csv").write_text("name,old_symbol,new_symbol,effective_date\nNew Co,OLDCO,NEWCO,2026-07-08\nAncient,ANCIENT,OLDCO,2010-01-01\n")
+    D = dt.date
+    _bundle(b, D(2026, 7, 2), {"OLDCO": 100.0, "^IDX": 20000})                     # Thursday
+    _bundle(b, D(2026, 7, 3), {"OLDCO": 110.0, "^IDX": 20200})                     # Friday — the agreement
+    _bundle(b, D(2026, 7, 6), {"OLDCO": 121.0})                                     # Monday: Saturday's step is priced here
+    _bundle(b, D(2026, 7, 7), {"OLDCO": 120.0}, [("OLDCO", "08/07/2026", "FVSPLT FRM RS 10 TO RS 2"), ("NEWCO", "2026-07-10", "DEMERGER"),
+                                                    ("OLDCO", "08/07/2026", "DIV-RS 2 PER SH")])
+    _bundle(b, D(2026, 7, 8), {"NEWCO": 25.0})                                      # ex-split 1:5, and the new symbol
+    _bundle(b, D(2026, 7, 9), {"NEWCO": 26.0, "^IDX": 20400})
+    _bundle(b, D(2026, 7, 10), {"NEWCO": 13.0, "^IDX": 20400})                      # ex-demerger
+    T.reset_price_caches()
+    assert (T.symbol_on("NEWCO", "2026-07-07"), T.symbol_on("NEWCO", "2026-07-08"), T.symbol_on("OLDCO", "2026-07-09")) == ("OLDCO", "NEWCO", "NEWCO")
+    assert T.action_factor("BONUS 1:1") == (0.5, False) and T.action_factor("FV SPLT FRM RS 10 TO RE 1") == (0.1, False)
+    assert T.action_factor("DEMERGER") == (None, True) and T.action_factor("SPLDIV - RS 5 PER SH") == (None, False) and T.action_factor("RIGHTS 1:4 @ PRM RS 90") == (None, False)
+    px = T.step_prices("NEWCO", ["2026-07-03", "2026-07-03", "2026-07-04", "2026-07-08", "2026-07-10", "2027-01-15"])
+    assert px[0] == {"session": "2026-07-03", "close": 110.0, "shifted": False, "day_pct": 10.0, "since_prev_pct": None, "adjusted": [], "breaks": []}
+    assert px[1]["day_pct"] == 10.0 and px[1]["since_prev_pct"] is None                                    # a second step on the same day
+    assert (px[2]["session"], px[2]["shifted"], px[2]["close"], px[2]["day_pct"], px[2]["since_prev_pct"]) == ("2026-07-06", True, 121.0, 10.0, 10.0)
+    # ₹120 before a 10-into-2 split is ₹24 a share after it: 25 is +4.2% on the day, and +3.3% on Monday's 121
+    assert (px[3]["close"], px[3]["day_pct"], px[3]["since_prev_pct"], px[3]["adjusted"]) == (25.0, 4.17, 3.31, ["FVSPLT FRM RS 10 TO RS 2 on 2026-07-08"])
+    assert px[4]["breaks"] == ["DEMERGER on 2026-07-10"] and px[4]["day_pct"] == -50.0 and px[5] == {}
+    span = T.price_span("NEWCO", "2026-07-03", "2026-07-09")
+    assert span["from"] == ("2026-07-02", 100.0) and span["to"] == ("2026-07-09", 26.0) and span["change_pct"] == 30.0 and span["index_change_pct"] == 2.0
+    # in the report: three columns beside each date, and what the moves allow for under the table
+    c = {"symbol": "NEWCO", "company": "New Co Ltd.", "own": {"shareholding": {}, "filings": []}, "financials": {}, "listing": {"as_of": "2026-07-10"},
+         "ownership": {"verdict": "change_of_control", "label": "New controlling owner", "what_happened": "x", "leaving": [], "staying": [], "arriving": [],
+                       "structure": {"status": "judged", "structure": "A purchase.", "legs": [], "timeline": [
+                           {"date": "2026-07-03", "event": "Share purchase agreement signed", "price": "₹105"},
+                           {"date": "2026-07-04", "event": "Public announcement of the open offer"},
+                           {"date": "2026-07-08", "event": "Shares transferred", "moved": "500 shares (26%)"},
+                           {"date": "2026-07-10", "event": "The acquirer was classified as promoter"},
+                           {"date": "2027-01-15", "event": "The last tranche is to be completed by this date"}]},
+                       "exchange_events": []}}
+    blk = AZ.structure_block(c, full=True)
+    assert any(ln.startswith("| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step |") for ln in blk)
+    row = lambda d: next(ln for ln in blk if ln.startswith(f"| {d} "))                                     # noqa: E731
+    assert "| ₹105 | ₹110.00 | +10.0% | — |" in row("2026-07-03")
+    assert "| — | ₹121.00 (next session, 2026-07-06) | +10.0% | +10.0% |" in row("2026-07-04")
+    assert "| 26% of the capital | — | ₹25.00 | +4.2% | +3.3% |" in row("2026-07-08")
+    assert "| ₹13.00 | −50.0%† | −48.0%† |" in row("2026-07-10") and "| — | — | — | — |" in row("2027-01-15")
+    assert "**Share price over the change:** ₹100.00 on 2026-07-02, the last close before the first step → ₹13.00 on 2026-07-10: **−35.0%** (Nifty 500 +2.0% over the same days).†" in blk
+    assert "*The moves allow for: FVSPLT FRM RS 10 TO RS 2 on 2026-07-08. The prices shown are the closes as they traded on each date.*" in blk
+    assert "*† DEMERGER on 2026-07-10 fell between these two prices: they are not directly comparable.*" in blk
+    rows = AZ.timeline_csv_rows([c])
+    assert [(r["date"], r["price_session"], r["share_price_close"], r["move_on_the_day_pct"], r["move_since_previous_step_pct"]) for r in rows][:3] == \
+        [("2026-07-03", "2026-07-03", 110.0, 10.0, ""), ("2026-07-04", "2026-07-06", 121.0, 10.0, 10.0), ("2026-07-08", "2026-07-08", 25.0, 4.17, 3.31)]
+    # with no price files at all the columns are dashes and the block says why
+    monkeypatch.setattr(T, "BUNDLES", tmp_path / "none")
+    T.reset_price_caches()
+    blk = AZ.structure_block(c)
+    assert "*Share price: the exchange's price files on hand do not cover these dates.*" in blk and "| ₹105 | — | — | — |" in "\n".join(blk)

@@ -41,16 +41,18 @@
 | insolvency resolution | JAL | Adani Power | — | 24% | — | ₹2,993.59 crore | completed |
 | share purchase agreement | JAL | Adani Power | — | 24% | — | ₹2,993.59 crore | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **24.0%** | *NSE shareholding register* |
-| 2026-03-17 | NCLT Allahabad approved Adani Enterprises' resolution plan for JAL, under which JAL's 24% goes to Adani Power. | — | — | — | — | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-08 | NCLT Allahabad issued a rectification order to its 17 March 2026 order approving the resolution plan. | — | — | — | — | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-20 | JAL and Adani Power signed a share sale and purchase agreement for JAL's 24% for ₹2,993.59 crore. | — | — | — | 24% | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-21 | The resolution plan of JAL was implemented. | — | — | — | — | — | Change in Management, 22 May 2026 |
-| 2026-05-22 | The board appointed three Adani nominees as additional directors; three Jaypee executive directors and two independent directors resigned. | — | — | — | — | — | Change in Management, 22 May 2026 |
-| 2026-05-23 | The company disclosed the JAL–Adani Power agreement, stating JAL's 24% voting right shall stand transferred to Adani Power. | — | — | — | — | — | Reg 30A disclosure, 23 May 2026 |
-| 2026-05-25 | *Jaiprakash Associates LTd (not a promoter) sold via others, trades of 21-MAY-2026 to 21-MAY-2026* *— holds 0% after* | 24% of the capital | — | — | — | — | *Reg 29 disclosure* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹17.43 | −0.6% | — | — | — | **24.0%** | *NSE shareholding register* |
+| 2026-03-17 | NCLT Allahabad approved Adani Enterprises' resolution plan for JAL, under which JAL's 24% goes to Adani Power. | — | — | ₹13.98 | +3.6% | −19.8% | — | — | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-08 | NCLT Allahabad issued a rectification order to its 17 March 2026 order approving the resolution plan. | — | — | ₹19.08 | −1.6% | +36.5% | — | — | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-20 | JAL and Adani Power signed a share sale and purchase agreement for JAL's 24% for ₹2,993.59 crore. | — | — | ₹18.31 | −2.8% | −4.0% | — | 24% | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-21 | The resolution plan of JAL was implemented. | — | — | ₹18.56 | +1.4% | +1.4% | — | — | — | Change in Management, 22 May 2026 |
+| 2026-05-22 | The board appointed three Adani nominees as additional directors; three Jaypee executive directors and two independent directors resigned. | — | — | ₹18.76 | +1.1% | +1.1% | — | — | — | Change in Management, 22 May 2026 |
+| 2026-05-23 | The company disclosed the JAL–Adani Power agreement, stating JAL's 24% voting right shall stand transferred to Adani Power. | — | — | ₹18.88 (next session, 2026-05-25) | +0.6% | +0.6% | — | — | — | Reg 30A disclosure, 23 May 2026 |
+| 2026-05-25 | *Jaiprakash Associates LTd (not a promoter) sold via others, trades of 21-MAY-2026 to 21-MAY-2026* *— holds 0% after* | 24% of the capital | — | ₹18.88 | +0.6% | +0.6% | — | — | — | *Reg 29 disclosure* |
+
+**Share price over the change:** ₹17.53 on 2025-09-29, the last close before the first step → ₹13.21 on 2026-12-01: **−24.6%** (Nifty 500 +6.6% over the same days).
 
 **Before:** JAL (Jaypee Group) held 24% as promoter. Adani Power's holding and the public's holding are not stated.
 

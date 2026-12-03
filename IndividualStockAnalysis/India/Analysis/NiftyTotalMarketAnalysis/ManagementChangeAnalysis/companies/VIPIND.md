@@ -45,26 +45,28 @@
 
 *Still pending:* open offer (Multiples funds and PACs): waits on Opening, closing and result not stated in documents.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-07-13 | Piramal promoter sellers signed the SPA to sell up to 45,446,305 shares, plus a shareholders' agreement, triggering an open offer. **Control: Dilip Piramal family.** | — | — | 0% | — | — | Company disclosure, 26 August 2025 |
-| 2025-07-18 | The detailed public statement for the open offer was published, naming the Multiples funds as acquirers and four persons acting in concert. **Control: Dilip Piramal family.** | — | — | 0% | — | — | Regulation 18(6) disclosure, 26 September 2025 |
-| 2025-08-26 | The Competition Commission of India approved the transaction; other SPA conditions precedent remained to be satisfied. **Control: Dilip Piramal family.** | — | — | 0% | — | — | Company disclosure, 26 August 2025 |
-| 2025-09-23 | The shareholders' agreement took effect; Multiples nominees joined the board, Multiples acquired control and was classified as promoter; Dilip Piramal resigned as Chairman. **Control: Multiples Private Equity.** | — | — | 0% | — | — | Board meeting outcome, 23 September 2025 |
-| 2025-09-26 | The Multiples funds and three persons acting in concert bought shares in the open market pursuant to the SPA. **Control: Multiples Private Equity.** | 8,390,076 shares (5.91%) | ₹388 | 5.91% | — | — | Regulation 18(6) disclosure, 26 September 2025 |
-| 2025-09-30 | The quarter-end shareholding register showed the promoter and promoter group at 49.73%. **Control: Multiples Private Equity.** | — | — | — | — | 49.73% | NSE shareholding register, September 2025 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **49.73%** | *NSE shareholding register* |
-| 2025-12-26 | *Alcon Finance & Investments ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 1.97% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-26 | *DGP Securities ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 17.07% after* | 9.93% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-26 | *KIddy Plast Ltd, (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 1.57% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-26 | *Kemp & Company Ltd, (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 2.35% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-26 | *PIramal Vibhuti Investment Ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 10.25% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-31 | By quarter-end, after Piramal entities sold 26.07% in December 2025 (exact day not stated), the transaction was completed. **Control: Multiples Private Equity.** | 26.07% of the capital | — | 22.92% | 17.11% | 42.35% | Exchange facts; Investor Presentation, May 2026 |
-| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 49.73%)* | — | — | — | — | **42.35%** | *NSE shareholding register* |
-| 2025-12-31 | *Multiples Private Equity Fund IV (not a promoter) acquired via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 10.9% after* | 8.88% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-31 | *Multiples Private Equity Gift Fund IV (not a promoter) acquired via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 12.02% after* | 9.8% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-06-01 | *Microcurves Trading Private Limited bought* | 2,816,059 shares (1.98%) | 335.93 | — | — | — | *bulk deal* |
-| 2026-06-01 | *Microcurves Trading Private Limited sold* | 2,816,059 shares (1.98%) | 336.13 | — | — | — | *bulk deal* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-07-13 | Piramal promoter sellers signed the SPA to sell up to 45,446,305 shares, plus a shareholders' agreement, triggering an open offer. **Control: Dilip Piramal family.** | — | — | ₹481.65 (next session, 2025-07-14) | +5.5% | — | 0% | — | — | Company disclosure, 26 August 2025 |
+| 2025-07-18 | The detailed public statement for the open offer was published, naming the Multiples funds as acquirers and four persons acting in concert. **Control: Dilip Piramal family.** | — | — | ₹469.95 | −1.0% | −2.4% | 0% | — | — | Regulation 18(6) disclosure, 26 September 2025 |
+| 2025-08-26 | The Competition Commission of India approved the transaction; other SPA conditions precedent remained to be satisfied. **Control: Dilip Piramal family.** | — | — | ₹413.50 | −1.7% | −12.0% | 0% | — | — | Company disclosure, 26 August 2025 |
+| 2025-09-23 | The shareholders' agreement took effect; Multiples nominees joined the board, Multiples acquired control and was classified as promoter; Dilip Piramal resigned as Chairman. **Control: Multiples Private Equity.** | — | — | ₹439.50 | −1.9% | +6.3% | 0% | — | — | Board meeting outcome, 23 September 2025 |
+| 2025-09-26 | The Multiples funds and three persons acting in concert bought shares in the open market pursuant to the SPA. **Control: Multiples Private Equity.** | 8,390,076 shares (5.91%) | ₹388 | ₹409.45 | −3.9% | −6.8% | 5.91% | — | — | Regulation 18(6) disclosure, 26 September 2025 |
+| 2025-09-30 | The quarter-end shareholding register showed the promoter and promoter group at 49.73%. **Control: Multiples Private Equity.** | — | — | ₹415.95 | −0.5% | +1.6% | — | — | 49.73% | NSE shareholding register, September 2025 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹415.95 | −0.5% | +1.6% | — | — | **49.73%** | *NSE shareholding register* |
+| 2025-12-26 | *Alcon Finance & Investments ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 1.97% of the capital | — | ₹386.40 | −5.3% | −7.1% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *DGP Securities ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 17.07% after* | 9.93% of the capital | — | ₹386.40 | −5.3% | −7.1% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *KIddy Plast Ltd, (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 1.57% of the capital | — | ₹386.40 | −5.3% | −7.1% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *Kemp & Company Ltd, (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 2.35% of the capital | — | ₹386.40 | −5.3% | −7.1% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-26 | *PIramal Vibhuti Investment Ltd (promoter) sold via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 0.01% after* | 10.25% of the capital | — | ₹386.40 | −5.3% | −7.1% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-31 | By quarter-end, after Piramal entities sold 26.07% in December 2025 (exact day not stated), the transaction was completed. **Control: Multiples Private Equity.** | 26.07% of the capital | — | ₹382.50 | +0.8% | −1.0% | 22.92% | 17.11% | 42.35% | Exchange facts; Investor Presentation, May 2026 |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 49.73%)* | — | — | ₹382.50 | +0.8% | −1.0% | — | — | **42.35%** | *NSE shareholding register* |
+| 2025-12-31 | *Multiples Private Equity Fund IV (not a promoter) acquired via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 10.9% after* | 8.88% of the capital | — | ₹382.50 | +0.8% | −1.0% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-31 | *Multiples Private Equity Gift Fund IV (not a promoter) acquired via open market, trades of 24-DEC-2025 to 24-DEC-2025* *— holds 12.02% after* | 9.8% of the capital | — | ₹382.50 | +0.8% | −1.0% | — | — | — | *Reg 29 disclosure* |
+| 2026-06-01 | *Microcurves Trading Private Limited bought* | 2,816,059 shares (1.98%) | 335.93 | ₹332.30 | +11.0% | −13.1% | — | — | — | *bulk deal* |
+| 2026-06-01 | *Microcurves Trading Private Limited sold* | 2,816,059 shares (1.98%) | 336.13 | ₹332.30 | +11.0% | −13.1% | — | — | — | *bulk deal* |
+
+**Share price over the change:** ₹456.55 on 2025-07-11, the last close before the first step → ₹245.33 on 2026-12-01: **−46.3%** (Nifty 500 +4.2% over the same days).
 
 **Before:** Dilip Piramal family (DGP Securities and other Piramal promoter entities) held 43.8% as the only promoters. Multiples held nil. Public shareholding: not stated.
 

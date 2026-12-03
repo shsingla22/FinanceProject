@@ -43,29 +43,31 @@
 | reclassification of promoters | Maa Chandi (promoter group) | Maa Chandi (public category) | 6,500,000 | 3.57% | — | — | completed |
 | warrants | Ramkrishna Forgings | Jalan family (holder not stated) | — | — | — | — | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **43.13%** | *NSE shareholding register* |
-| 2025-11-11 | Maa Chandi (then Ramkrishna Rail and Infrastructure) asked the company to reclassify it from promoter group to public. **Control: Jalan family.** | — | — | — | 3.59% | — | Company filing, 11 Nov 2025 |
-| 2025-11-12 | The board approved the reclassification request, subject to stock exchange no-objection and shareholder approval. **Control: Jalan family.** | — | — | — | 3.59% | — | Board outcome, 12 Nov 2025 |
-| 2025-11-17 | The company applied to BSE and NSE for no-objection to the reclassification. **Control: Jalan family.** | — | — | — | — | — | Company filing, 18 Nov 2025 |
-| 2026-03-18 | Riddhi Portfolio gave advance notice of its proposed inter-se purchase of shares from Naresh Jalan. **Control: Jalan family.** | — | — | — | — | — | Regulation 10(6) report, 30 Mar 2026 |
-| 2026-03-25 | Riddhi Portfolio acquired 1,750,000 shares from Naresh Jalan; the promoter group's total holding was unchanged. **Control: Jalan family.** | 1,750,000 shares (0.97%) | ₹495 | — | 34.42% | — | Regulation 10(6) report, 30 Mar 2026 |
-| 2026-03-27 | *Riddhi Portfolio Private Limited (promoter) acquired via inter-se transfer, trades of 25-MAR-2026 to 25-MAR-2026* *— holds 34.42% after* | 0.97% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-03-30 | Riddhi Portfolio filed its report on the completed inter-se transfer with the exchanges. **Control: Jalan family.** | — | — | — | 34.42% | — | Regulation 10(6) report, 30 Mar 2026 |
-| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 43.13%)* | — | — | — | — | **43.33%** | *NSE shareholding register* |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 43.33%)* | — | — | — | — | **43.39%** | *NSE shareholding register* |
-| 2026-08-05 | BSE and NSE issued no-objection letters for Maa Chandi's reclassification to public. **Control: Jalan family.** | — | — | — | — | — | Company filing, 6 Aug 2026 |
-| 2026-08-14 | Cut-off date for the postal ballot; Maa Chandi held 6,500,000 shares, 3.57% of capital. **Control: Jalan family.** | — | — | — | 3.57% | — | Postal Ballot Notice, 18 Aug 2026 |
-| 2026-08-18 | The company issued its postal ballot notice seeking an ordinary resolution for the reclassification. **Control: Jalan family.** | — | — | — | 3.57% | — | Postal Ballot Notice, 18 Aug 2026 |
-| 2026-08-20 | The postal ballot notice was emailed to members and filed with the exchanges. **Control: Jalan family.** | — | — | — | 3.57% | — | Company filing, 20 Aug 2026 |
-| 2026-08-21 | Remote e-voting on the reclassification resolution opened. **Control: Jalan family.** | — | — | — | 3.57% | — | Postal Ballot Notice, 18 Aug 2026 |
-| 2026-09-19 | E-voting closed and shareholders approved the resolution; Maa Chandi became a public shareholder, keeping its shares. **Control: Jalan family.** | — | — | — | 3.57% | 39.82% | Company filing, 21 Sep 2026 |
-| 2026-09-19 | *Promoter-and-group holding at the quarter end (was 43.39%)* | — | — | — | — | **39.82%** | *NSE shareholding register* |
-| 2026-09-21 | The company told the exchanges that shareholders had approved the reclassification. **Control: Jalan family.** | — | — | — | 3.57% | — | Company filing, 21 Sep 2026 |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 39.82%)* | — | — | — | — | **40.93%** | *NSE shareholding register* |
-| 2026-10-01 | *Chaitanya Jalan (promoter) acquired via preferential allotment, trades of 24-SEP-2026 to 24-SEP-2026* *— holds 3.47% after* | 1.83% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-10-05 | *Chaitanya Jalan (promoter) acquired via preferential allotment, trades of 24-SEP-2026 to 24-SEP-2026* *— holds 3.47% after* | 1.83% of the capital | — | — | — | — | *Reg 29 disclosure* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹539.70 | +3.8% | — | — | — | **43.13%** | *NSE shareholding register* |
+| 2025-11-11 | Maa Chandi (then Ramkrishna Rail and Infrastructure) asked the company to reclassify it from promoter group to public. **Control: Jalan family.** | — | — | ₹543.20 | +1.7% | +0.7% | — | 3.59% | — | Company filing, 11 Nov 2025 |
+| 2025-11-12 | The board approved the reclassification request, subject to stock exchange no-objection and shareholder approval. **Control: Jalan family.** | — | — | ₹538.45 | −0.9% | −0.9% | — | 3.59% | — | Board outcome, 12 Nov 2025 |
+| 2025-11-17 | The company applied to BSE and NSE for no-objection to the reclassification. **Control: Jalan family.** | — | — | ₹556.50 | +0.7% | +3.4% | — | — | — | Company filing, 18 Nov 2025 |
+| 2026-03-18 | Riddhi Portfolio gave advance notice of its proposed inter-se purchase of shares from Naresh Jalan. **Control: Jalan family.** | — | — | ₹533.75 | −1.5% | −4.1% | — | — | — | Regulation 10(6) report, 30 Mar 2026 |
+| 2026-03-25 | Riddhi Portfolio acquired 1,750,000 shares from Naresh Jalan; the promoter group's total holding was unchanged. **Control: Jalan family.** | 1,750,000 shares (0.97%) | ₹495 | ₹505.25 | +5.0% | −5.3% | — | 34.42% | — | Regulation 10(6) report, 30 Mar 2026 |
+| 2026-03-27 | *Riddhi Portfolio Private Limited (promoter) acquired via inter-se transfer, trades of 25-MAR-2026 to 25-MAR-2026* *— holds 34.42% after* | 0.97% of the capital | — | ₹487.95 | −3.4% | −3.4% | — | — | — | *Reg 29 disclosure* |
+| 2026-03-30 | Riddhi Portfolio filed its report on the completed inter-se transfer with the exchanges. **Control: Jalan family.** | — | — | ₹466.60 | −4.4% | −4.4% | — | 34.42% | — | Regulation 10(6) report, 30 Mar 2026 |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 43.13%)* | — | — | ₹501.95 (next session, 2026-04-01) | +7.6% | +7.6% | — | — | **43.33%** | *NSE shareholding register* |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 43.33%)* | — | — | ₹564.90 | +1.1% | +12.5% | — | — | **43.39%** | *NSE shareholding register* |
+| 2026-08-05 | BSE and NSE issued no-objection letters for Maa Chandi's reclassification to public. **Control: Jalan family.** | — | — | ₹706.45 | +2.6% | +25.1% | — | — | — | Company filing, 6 Aug 2026 |
+| 2026-08-14 | Cut-off date for the postal ballot; Maa Chandi held 6,500,000 shares, 3.57% of capital. **Control: Jalan family.** | — | — | ₹732.60 | −0.1% | +3.7% | — | 3.57% | — | Postal Ballot Notice, 18 Aug 2026 |
+| 2026-08-18 | The company issued its postal ballot notice seeking an ordinary resolution for the reclassification. **Control: Jalan family.** | — | — | ₹754.35 | −0.1% | +3.0% | — | 3.57% | — | Postal Ballot Notice, 18 Aug 2026 |
+| 2026-08-20 | The postal ballot notice was emailed to members and filed with the exchanges. **Control: Jalan family.** | — | — | ₹745.40 | −0.5% | −1.2% | — | 3.57% | — | Company filing, 20 Aug 2026 |
+| 2026-08-21 | Remote e-voting on the reclassification resolution opened. **Control: Jalan family.** | — | — | ₹737.05 | −1.1% | −1.1% | — | 3.57% | — | Postal Ballot Notice, 18 Aug 2026 |
+| 2026-09-19 | E-voting closed and shareholders approved the resolution; Maa Chandi became a public shareholder, keeping its shares. **Control: Jalan family.** | — | — | ₹716.50 (next session, 2026-09-21) | −1.1% | −2.8% | — | 3.57% | 39.82% | Company filing, 21 Sep 2026 |
+| 2026-09-19 | *Promoter-and-group holding at the quarter end (was 43.39%)* | — | — | ₹716.50 (next session, 2026-09-21) | −1.1% | −2.8% | — | — | **39.82%** | *NSE shareholding register* |
+| 2026-09-21 | The company told the exchanges that shareholders had approved the reclassification. **Control: Jalan family.** | — | — | ₹716.50 | −1.1% | −2.8% | — | 3.57% | — | Company filing, 21 Sep 2026 |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 39.82%)* | — | — | ₹702.30 | −1.7% | −2.0% | — | — | **40.93%** | *NSE shareholding register* |
+| 2026-10-01 | *Chaitanya Jalan (promoter) acquired via preferential allotment, trades of 24-SEP-2026 to 24-SEP-2026* *— holds 3.47% after* | 1.83% of the capital | — | ₹695.45 | −1.0% | −1.0% | — | — | — | *Reg 29 disclosure* |
+| 2026-10-05 | *Chaitanya Jalan (promoter) acquired via preferential allotment, trades of 24-SEP-2026 to 24-SEP-2026* *— holds 3.47% after* | 1.83% of the capital | — | ₹700.45 | +0.7% | +0.7% | — | — | — | *Reg 29 disclosure* |
+
+**Share price over the change:** ₹519.85 on 2025-09-29, the last close before the first step → ₹809.30 on 2026-12-01: **+55.7%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Riddhi Portfolio 33.45%, Naresh Jalan 2.49%, Chaitanya Jalan 3.47%, Maa Chandi 3.59% (promoter group). Promoter group total 43.13% at 30 Sep 2025. Public: not stated.
 

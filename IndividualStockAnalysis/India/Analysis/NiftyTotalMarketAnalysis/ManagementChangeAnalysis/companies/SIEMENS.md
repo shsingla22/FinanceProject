@@ -42,15 +42,17 @@
 
 *Still pending:* reclassification of promoters (public category): waits on Board consideration, then Regulation 31A steps.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **75.0%** | *NSE shareholding register* |
-| 2025-12-09 | Siemens International Holding disclosed its plan to buy 1.00% from fellow promoter Siemens Energy Holding B.V. | — | ₹3,203.37 | 47.7% | 6% | 75% | Regulation 10(5) disclosure, 9 December 2025 |
-| 2025-12-17 | This was the earliest proposed date for the 1.00% transfer; the actual transfer date is not stated. | — | ₹3,203.37 | 48.7% | 5% | 75% | Regulation 10(5) disclosure, 9 December 2025 |
-| 2025-12-22 | *Siemens Energy Finance B.V. (promoter) sold via inter-se transfer, trades of 16-DEC-2025 to 16-DEC-2025* *— holds 0.93% after* | 4.07% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-22 | *Siemens International Holding B.V. (promoter) acquired via inter-se transfer, trades of 16-DEC-2025 to 16-DEC-2025* *— holds 51.77% after* | 4.07% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-09-07 | Siemens Energy Holdco and Siemens Energy Holding, each holding nil shares, asked to be reclassified from promoter to public. | — | — | — | 0% | — | Reclassification intimation, 7 September 2026 |
-| 2026-09-30 | The quarter-end shareholding register showed total promoter and promoter group holding unchanged at 75.0%. | — | — | — | — | 75% | NSE shareholding register |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹3,129.20 | +0.8% | — | — | — | **75.0%** | *NSE shareholding register* |
+| 2025-12-09 | Siemens International Holding disclosed its plan to buy 1.00% from fellow promoter Siemens Energy Holding B.V. | — | ₹3,203.37 | ₹3,142.80 | −1.9% | +0.4% | 47.7% | 6% | 75% | Regulation 10(5) disclosure, 9 December 2025 |
+| 2025-12-17 | This was the earliest proposed date for the 1.00% transfer; the actual transfer date is not stated. | — | ₹3,203.37 | ₹3,140.10 | −0.7% | −0.1% | 48.7% | 5% | 75% | Regulation 10(5) disclosure, 9 December 2025 |
+| 2025-12-22 | *Siemens Energy Finance B.V. (promoter) sold via inter-se transfer, trades of 16-DEC-2025 to 16-DEC-2025* *— holds 0.93% after* | 4.07% of the capital | — | ₹3,140.00 | +0.9% | −0.0% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-22 | *Siemens International Holding B.V. (promoter) acquired via inter-se transfer, trades of 16-DEC-2025 to 16-DEC-2025* *— holds 51.77% after* | 4.07% of the capital | — | ₹3,140.00 | +0.9% | −0.0% | — | — | — | *Reg 29 disclosure* |
+| 2026-09-07 | Siemens Energy Holdco and Siemens Energy Holding, each holding nil shares, asked to be reclassified from promoter to public. | — | — | ₹3,927.00 | −1.3% | +25.1% | — | 0% | — | Reclassification intimation, 7 September 2026 |
+| 2026-09-30 | The quarter-end shareholding register showed total promoter and promoter group holding unchanged at 75.0%. | — | — | ₹3,725.60 | +0.4% | −5.1% | — | — | 75% | NSE shareholding register |
+
+**Share price over the change:** ₹3,105.20 on 2025-09-29, the last close before the first step → ₹3,708.60 on 2026-12-01: **+19.4%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Siemens International Holding 47.70%, Siemens AG 18.00%, Siemens Metals Technologies 3.30%, Siemens Energy Holdco 5.00%, Siemens Energy Holding 1.00%; promoters 75.00% in total. Public: not stated.
 

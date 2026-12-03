@@ -43,32 +43,34 @@
 
 *Still pending:* open offer (Castrol Limited (for Stonepeak)): waits on SEBI observations; tendering 24 December 2026 to 7 January 2027.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **51.0%** | *NSE shareholding register* |
-| 2025-12-23 | BP and Motion JVCo signed the agreement to sell 100% of Castrol Group Holdings, subject to regulatory approvals. **Control: BP.** | — | — | 0% | 51% | 51% | Agreements disclosure, 24 Dec 2025 |
-| 2025-12-23 | Stonepeak Motion Holdco and BP Motion Holdings signed a shareholders agreement for Motion JVCo, effective only from closing. **Control: BP.** | — | — | 0% | 51% | 51% | Agreements disclosure, 24 Dec 2025 |
-| 2025-12-24 | Public announcement of a mandatory open offer for 257,171,820 shares (26.00%) at an initial price of ₹194.04. **Control: BP.** | — | ₹194.04 | 0% | 51% | 51% | Public Announcement, 24 Dec 2025 |
-| 2025-12-24 | Castrol India told the exchanges about the sale agreement, the shareholders agreement and the open offer announcement. **Control: BP.** | — | — | 0% | 51% | 51% | Company disclosures, 24 Dec 2025 |
-| 2026-10-30 | The sale closed: Motion JVCo acquired 100% of Castrol Group Holdings and, indirectly, sole control of Castrol India. **Control: Stonepeak.** | 504,452,416 shares (51%) | — | 51% | 0% | 51% | DPS, 6 Nov 2026 |
-| 2026-10-30 | Motion JVCo allotted 35% of its own shares to BP Motion Holdings; Stonepeak Motion Holdco kept 65% and sole control. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS, 6 Nov 2026 |
-| 2026-10-30 | Castrol Limited and UBS signed the open offer escrow agreement with HSBC. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS, 6 Nov 2026 |
-| 2026-11-03 | Castrol Limited furnished an HSBC bank guarantee of ₹5,129.29 crore, and HSBC confirmed the ₹51.29 crore escrow cash deposit. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS, 6 Nov 2026 |
-| 2026-11-06 | Detailed public statement published; offer price set at ₹199.45 after adding ₹16.91 interest and deducting ₹11.50 dividends. **Control: Stonepeak.** | — | ₹199.45 | 51% | 0% | 51% | DPS, 6 Nov 2026 |
-| 2026-11-09 | UBS submitted the detailed public statement to the stock exchange. **Control: Stonepeak.** | — | ₹199.45 | 51% | 0% | 51% | Exchange filing, 9 Nov 2026 |
-| 2026-11-16 | Scheduled date for filing the draft letter of offer with SEBI; the documents do not confirm it. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-11-19 | *BP P.L.C. (promoter) sold via others, trades of 30-OCT-2026 to 30-OCT-2026* *— holds 0% after* | 51% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-11-19 | *Motion JVCo Limited (promoter) acquired via open market, trades of 30-OCT-2026 to 30-OCT-2026* *— holds 51% after* | 51% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-12-01 | Scheduled last date for the public announcement of any competing offer. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-12-08 | Scheduled last date for SEBI's observations on the draft letter of offer. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-12-10 | Scheduled identified date for deciding which public shareholders are sent the letter of offer. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-12-17 | Scheduled last date for dispatching the letter of offer to public shareholders. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-12-22 | Scheduled last date for the independent directors' recommendation and for any upward revision of offer price or size. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-12-23 | Scheduled publication of the offer opening announcement in the newspapers. **Control: Stonepeak.** | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2026-12-24 | Scheduled opening of the open offer tendering period. **Control: Stonepeak.** | — | ₹199.45 | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
-| 2027-01-07 | Scheduled closing of the open offer tendering period. **Control: Stonepeak.** | — | ₹199.45 | — | 0% | — | DPS schedule, 6 Nov 2026 |
-| 2027-01-21 | Scheduled last date for acceptance or rejection and for paying shareholders whose shares are accepted. **Control: Stonepeak.** | 257,171,820 shares (26%) | ₹199.45 | — | 0% | — | DPS schedule, 6 Nov 2026 |
-| 2027-01-29 | Scheduled last date for publishing the post-offer public announcement. **Control: Stonepeak.** | — | — | — | 0% | — | DPS schedule, 6 Nov 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹199.64 | +2.1% | — | — | — | **51.0%** | *NSE shareholding register* |
+| 2025-12-23 | BP and Motion JVCo signed the agreement to sell 100% of Castrol Group Holdings, subject to regulatory approvals. **Control: BP.** | — | — | ₹185.93 | +1.1% | −6.9% | 0% | 51% | 51% | Agreements disclosure, 24 Dec 2025 |
+| 2025-12-23 | Stonepeak Motion Holdco and BP Motion Holdings signed a shareholders agreement for Motion JVCo, effective only from closing. **Control: BP.** | — | — | ₹185.93 | +1.1% | −6.9% | 0% | 51% | 51% | Agreements disclosure, 24 Dec 2025 |
+| 2025-12-24 | Public announcement of a mandatory open offer for 257,171,820 shares (26.00%) at an initial price of ₹194.04. **Control: BP.** | — | ₹194.04 | ₹189.39 | +1.9% | +1.9% | 0% | 51% | 51% | Public Announcement, 24 Dec 2025 |
+| 2025-12-24 | Castrol India told the exchanges about the sale agreement, the shareholders agreement and the open offer announcement. **Control: BP.** | — | — | ₹189.39 | +1.9% | +1.9% | 0% | 51% | 51% | Company disclosures, 24 Dec 2025 |
+| 2026-10-30 | The sale closed: Motion JVCo acquired 100% of Castrol Group Holdings and, indirectly, sole control of Castrol India. **Control: Stonepeak.** | 504,452,416 shares (51%) | — | ₹188.00 | +0.2% | −0.7% | 51% | 0% | 51% | DPS, 6 Nov 2026 |
+| 2026-10-30 | Motion JVCo allotted 35% of its own shares to BP Motion Holdings; Stonepeak Motion Holdco kept 65% and sole control. **Control: Stonepeak.** | — | — | ₹188.00 | +0.2% | −0.7% | 51% | 0% | 51% | DPS, 6 Nov 2026 |
+| 2026-10-30 | Castrol Limited and UBS signed the open offer escrow agreement with HSBC. **Control: Stonepeak.** | — | — | ₹188.00 | +0.2% | −0.7% | 51% | 0% | 51% | DPS, 6 Nov 2026 |
+| 2026-11-03 | Castrol Limited furnished an HSBC bank guarantee of ₹5,129.29 crore, and HSBC confirmed the ₹51.29 crore escrow cash deposit. **Control: Stonepeak.** | — | — | ₹194.01 | −1.3% | +3.2% | 51% | 0% | 51% | DPS, 6 Nov 2026 |
+| 2026-11-06 | Detailed public statement published; offer price set at ₹199.45 after adding ₹16.91 interest and deducting ₹11.50 dividends. **Control: Stonepeak.** | — | ₹199.45 | ₹191.30 | −1.5% | −1.4% | 51% | 0% | 51% | DPS, 6 Nov 2026 |
+| 2026-11-09 | UBS submitted the detailed public statement to the stock exchange. **Control: Stonepeak.** | — | ₹199.45 | ₹190.30 | −0.5% | −0.5% | 51% | 0% | 51% | Exchange filing, 9 Nov 2026 |
+| 2026-11-16 | Scheduled date for filing the draft letter of offer with SEBI; the documents do not confirm it. **Control: Stonepeak.** | — | — | ₹191.09 (next session, 2026-11-17) | +0.5% | +0.4% | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-11-19 | *BP P.L.C. (promoter) sold via others, trades of 30-OCT-2026 to 30-OCT-2026* *— holds 0% after* | 51% of the capital | — | ₹190.29 | −0.1% | −0.4% | — | — | — | *Reg 29 disclosure* |
+| 2026-11-19 | *Motion JVCo Limited (promoter) acquired via open market, trades of 30-OCT-2026 to 30-OCT-2026* *— holds 51% after* | 51% of the capital | — | ₹190.29 | −0.1% | −0.4% | — | — | — | *Reg 29 disclosure* |
+| 2026-12-01 | Scheduled last date for the public announcement of any competing offer. **Control: Stonepeak.** | — | — | ₹191.56 | +1.5% | +0.7% | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-12-08 | Scheduled last date for SEBI's observations on the draft letter of offer. **Control: Stonepeak.** | — | — | — | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-12-10 | Scheduled identified date for deciding which public shareholders are sent the letter of offer. **Control: Stonepeak.** | — | — | — | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-12-17 | Scheduled last date for dispatching the letter of offer to public shareholders. **Control: Stonepeak.** | — | — | — | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-12-22 | Scheduled last date for the independent directors' recommendation and for any upward revision of offer price or size. **Control: Stonepeak.** | — | — | — | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-12-23 | Scheduled publication of the offer opening announcement in the newspapers. **Control: Stonepeak.** | — | — | — | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2026-12-24 | Scheduled opening of the open offer tendering period. **Control: Stonepeak.** | — | ₹199.45 | — | — | — | 51% | 0% | 51% | DPS schedule, 6 Nov 2026 |
+| 2027-01-07 | Scheduled closing of the open offer tendering period. **Control: Stonepeak.** | — | ₹199.45 | — | — | — | — | 0% | — | DPS schedule, 6 Nov 2026 |
+| 2027-01-21 | Scheduled last date for acceptance or rejection and for paying shareholders whose shares are accepted. **Control: Stonepeak.** | 257,171,820 shares (26%) | ₹199.45 | — | — | — | — | 0% | — | DPS schedule, 6 Nov 2026 |
+| 2027-01-29 | Scheduled last date for publishing the post-offer public announcement. **Control: Stonepeak.** | — | — | — | — | — | — | 0% | — | DPS schedule, 6 Nov 2026 |
+
+**Share price over the change:** ₹195.57 on 2025-09-29, the last close before the first step → ₹191.56 on 2026-12-01: **−2.0%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Castrol Limited, wholly owned by BP through Castrol Group Holdings, held 51.00% as the only promoter. Public shareholders held the rest; their percentage is not stated.
 

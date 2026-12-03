@@ -36,12 +36,14 @@
 
 *The step-by-step reading of the structure was not run for this company; the dates below are from the ownership reading and the exchange.*
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **74.69%** | *NSE shareholding register* |
-| 2026-06-22 | other | — | — | — | — | — | filings |
-| 2026-06-22 | *Aruna Ganesh (promoter) sold via open market, trades of 18-JUN-2026 to 18-JUN-2026* *— holds 0% after* | 3.05% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 74.68%)* | — | — | — | — | **71.42%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹761.20 | −0.6% | — | — | — | **74.69%** | *NSE shareholding register* |
+| 2026-06-22 | other | — | — | ₹766.15 | −3.1% | +0.7% | — | — | — | filings |
+| 2026-06-22 | *Aruna Ganesh (promoter) sold via open market, trades of 18-JUN-2026 to 18-JUN-2026* *— holds 0% after* | 3.05% of the capital | — | ₹766.15 | −3.1% | +0.7% | — | — | — | *Reg 29 disclosure* |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 74.68%)* | — | — | ₹770.55 | −0.6% | +0.6% | — | — | **71.42%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹765.85 on 2025-09-29, the last close before the first step → ₹1,037.10 on 2026-12-01: **+35.4%** (Nifty 500 +6.6% over the same days).
 
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 74.69% (2025-09-30) → 74.69% (2025-12-31) → 74.68% (2026-03-31) → 71.42% (2026-06-30) → 71.4% (2026-09-30)

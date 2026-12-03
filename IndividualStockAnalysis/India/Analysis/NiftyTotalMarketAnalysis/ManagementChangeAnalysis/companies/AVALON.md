@@ -43,18 +43,20 @@
 
 *Still pending:* reclassification of promoters (public category (no shares move)): waits on BSE and NSE approval.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **44.46%** | *NSE shareholding register* |
-| 2026-09-30 | Bhaskar Srinivasan and two family trusts sold 6% of the company in a block deal; buyers are not stated. | 6% of the capital | — | — | — | 40.35% | Exchange facts given; NSE register |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 44.39%)* | — | — | — | — | **40.35%** | *NSE shareholding register* |
-| 2026-10-15 | *BBS Family Trust (promoter) sold via others, trades of 30-SEP-2026 to 30-SEP-2026* *— holds 1.02% after* | 2% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-10-15 | *Bhaskar Srinivasan (promoter) sold via others, trades of 30-SEP-2026 to 30-SEP-2026* *— holds 7.38% after* | 2% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-10-15 | *KBS Family Trust (promoter) sold via others, trades of 30-SEP-2026 to 30-SEP-2026* *— holds 1.02% after* | 2% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-11-02 | Bhaskar Srinivasan wrote to the board asking that he and three family trusts, holding 9.42% together, be reclassified as public. | — | — | — | 9.42% | — | Request letter, 2 November 2026 |
-| 2026-11-03 | Avalon told the exchanges it had received the request and would place it before the board on 12 November 2026. | — | — | — | 9.42% | — | Exchange intimation, 3 November 2026 |
-| 2026-11-12 | The board approved the reclassification, subject to the requisite approvals, noting the applicants hold under 10% and exercise no control. **Control: Remaining promoters (names not stated).** | — | — | — | 9.42% | — | Board outcome, 12 November 2026 |
-| 2026-11-17 | Avalon submitted the reclassification applications to BSE and NSE. | — | — | — | — | — | Exchange intimation, 17 November 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,009.15 | −0.1% | — | — | — | **44.46%** | *NSE shareholding register* |
+| 2026-09-30 | Bhaskar Srinivasan and two family trusts sold 6% of the company in a block deal; buyers are not stated. | 6% of the capital | — | ₹2,296.70 | −0.2% | +127.6% | — | — | 40.35% | Exchange facts given; NSE register |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 44.39%)* | — | — | ₹2,296.70 | −0.2% | +127.6% | — | — | **40.35%** | *NSE shareholding register* |
+| 2026-10-15 | *BBS Family Trust (promoter) sold via others, trades of 30-SEP-2026 to 30-SEP-2026* *— holds 1.02% after* | 2% of the capital | — | ₹2,046.90 | −10.3% | −10.9% | — | — | — | *Reg 29 disclosure* |
+| 2026-10-15 | *Bhaskar Srinivasan (promoter) sold via others, trades of 30-SEP-2026 to 30-SEP-2026* *— holds 7.38% after* | 2% of the capital | — | ₹2,046.90 | −10.3% | −10.9% | — | — | — | *Reg 29 disclosure* |
+| 2026-10-15 | *KBS Family Trust (promoter) sold via others, trades of 30-SEP-2026 to 30-SEP-2026* *— holds 1.02% after* | 2% of the capital | — | ₹2,046.90 | −10.3% | −10.9% | — | — | — | *Reg 29 disclosure* |
+| 2026-11-02 | Bhaskar Srinivasan wrote to the board asking that he and three family trusts, holding 9.42% together, be reclassified as public. | — | — | ₹2,052.20 | +0.1% | +0.3% | — | 9.42% | — | Request letter, 2 November 2026 |
+| 2026-11-03 | Avalon told the exchanges it had received the request and would place it before the board on 12 November 2026. | — | — | ₹1,991.10 | −3.0% | −3.0% | — | 9.42% | — | Exchange intimation, 3 November 2026 |
+| 2026-11-12 | The board approved the reclassification, subject to the requisite approvals, noting the applicants hold under 10% and exercise no control. **Control: Remaining promoters (names not stated).** | — | — | ₹2,108.50 | +3.4% | +5.9% | — | 9.42% | — | Board outcome, 12 November 2026 |
+| 2026-11-17 | Avalon submitted the reclassification applications to BSE and NSE. | — | — | ₹1,825.60 | −10.4% | −13.4% | — | — | — | Exchange intimation, 17 November 2026 |
+
+**Share price over the change:** ₹1,010.60 on 2025-09-29, the last close before the first step → ₹1,958.50 on 2026-12-01: **+93.8%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Promoter group 44.39% at 30 June 2026: Bhaskar Srinivasan 9.38%, BBS Family Trust 3.02%, KBS Family Trust 3.02%, Dolphin Family Trust 0%, other promoters 28.97%. Public: not stated.
 

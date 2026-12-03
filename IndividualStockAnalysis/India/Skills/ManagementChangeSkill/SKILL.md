@@ -56,6 +56,11 @@ the company, in four sections:
    and in italics the exchange's own record of the same change (the
    quarter-end promoter holding from NSE's register, Reg 29 disclosures,
    bulk and block deals); then before, after and what is still to come.
+   Beside every date of the timeline are three columns of **the share
+   price**: the NSE close on that date, the move on the day (against the
+   previous session's close) and the move since the previous step; under the
+   table, the price from the last close before the first step to the latest
+   close, beside the Nifty 500. "Deal price" is the transaction's own price.
    The report shows the steps that move shares, change a holding, pass
    control or are a firm milestone; `companies/<SYMBOL>.md` has every dated
    step.
@@ -198,6 +203,19 @@ both exchanges, so the NSE record is the complete one.
    estimated. A stated total must be a figure of the record (in the filings'
    text, or the holders' own stakes, or nil): `checks.final_holdings_in_record`.
    An open offer the reading itself records is always one of the routes.
+3f. **The share price beside each step** (`track.step_prices`,
+   `analyze.timeline_rows`). The close comes from the exchange's daily price
+   file of that date; when the market was shut that day the NEXT session's
+   close is used and the cell names it. The company is read under the symbol
+   it carried on the day (`track.symbol_on`, from NSE's list of symbol
+   changes: JSWDULUX was AKZOINDIA until 15 April 2026). Prices are shown as
+   they traded; the MOVES allow for every split and bonus with an ex-date in
+   between (`track.corporate_actions`, from the corporate-action file inside
+   each day's price bundle) and say so under the table; a demerger,
+   consolidation or capital reduction in between is marked † as not
+   comparable; rights issues and dividends are not adjusted for. A date after
+   the last price file, or before the first, is a dash. Every step with its
+   price is also in `_ownership_timelines.csv`.
 3e. **Still listed?** (`track.trading_statuses`, `analyze.listing_of`,
    `analyze.left_out`). Each company's last trade is read from the daily
    price files, following a changed symbol through its ISIN; the ownership
@@ -268,6 +286,7 @@ shows in the evaluation.
 | `companies/<SYMBOL>.md` | One listed company in full: financials, both track records, the owner's reading, the call passages |
 | `_seat_changes.csv`, `_ownership_changes.csv` | One row per change read — including CFO changes, promoter stake changes and family transfers the report does not list |
 | `_candidates.csv` | Every company put to the judge, and what became of it |
+| `_ownership_timelines.csv` | Every dated step of every reported ownership change, with the share price, the move on the day and the move since the previous step |
 | `management_change_latest.json`, `_eval.json` | The run and its evaluation |
 
 ## Tests and evaluation
@@ -279,10 +298,12 @@ summaries, the call roster, financials for companies and lenders, tenure
 records, name matching, the judge cache and retry, the name-and-quote check,
 the window, the document budget, the listed-and-trading rule (price files, a
 renamed symbol, a delisting stated in the documents), the final holdings and
-the routes of acquisition, an end-to-end run with
+the routes of acquisition, the share price beside each timeline step (a shut
+market, a changed symbol, a split, a demerger, no price file), an end-to-end
+run with
 a fake judge.
 
-`scripts/evaluate.py` — eleven checks of a real run against things its own
+`scripts/evaluate.py` — twelve checks of a real run against things its own
 detector did not decide:
 
 | | Check | Fails hard when |
@@ -298,6 +319,7 @@ detector did not decide:
 | E9 | Ownership timelines: each read step by step, and its last stated promoter holding agrees with NSE's register | — (listed) |
 | E10 | Listed and trading: every reported company traded in the last sessions; the companies left out; every filing of a company with an ownership change that speaks of delisting, with how it was read | a reported company is not trading |
 | E11 | Final holdings and the route: every side's final holding and the route stated; the arriving and staying promoters together against NSE's register; a route of "open offer" against the open-offer filings | — (listed for review) |
+| E12 | Share prices beside the timelines: how many steps carry a price, and the closes against a second source (Yahoo daily bars) | — (listed for review) |
 
 An exception a person has read is recorded in
 `evals/reviewed_exceptions.csv` (`check,symbol,note`) and shown with its note.

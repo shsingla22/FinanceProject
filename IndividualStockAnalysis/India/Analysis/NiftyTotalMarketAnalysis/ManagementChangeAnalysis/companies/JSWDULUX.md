@@ -43,35 +43,39 @@
 | share purchase agreement | Akzo Nobel Coatings International | JSW Paints | — | 24.3% | — | — | completed |
 | reclassification of promoters | ICI and Akzo Nobel Coatings International | public category | 4,097,025 | 9% | — | — | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-06-27 | JSW Paints' board approved the purchase of up to 74.76% from the two Akzo Nobel promoter entities. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-06-27 | JSW Paints signed the SPA with ICI and Akzo Nobel Coatings International for up to 34,044,335 shares (74.76%). **Control: Akzo Nobel N.V..** | — | ₹2,762.05 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-06-27 | Public announcement of a mandatory open offer for up to 11,840,482 shares (26%) was made. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-07-04 | The detailed public statement for the open offer was published in newspapers. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-07-11 | The draft letter of offer was filed with SEBI. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-07-25 | The last date for a competing offer passed; no competing offer was made. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-09-16 | The Competition Commission of India approved the SPA transaction and the open offer. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-09-24 | ICI sold 2,277,015 shares on the NSE under its pre-offer sale option in the SPA. **Control: Akzo Nobel N.V..** | 2,277,015 shares (5%) | — | — | 69.76% | 69.76% | Letter of Offer; NSE register, 30 Sep 2025 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **69.76%** | *NSE shareholding register* |
-| 2025-10-03 | SEBI's observations on the draft letter of offer were received. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-10-07 | Identified date fixed the public shareholders to whom the letter of offer would be sent. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-10-14 | The letter of offer was issued and filed with SEBI and the exchanges. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-10-15 | The committee of independent directors approved its recommendation on the open offer. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | IDC recommendation filing, 17 Oct 2025 |
-| 2025-10-17 | The independent directors' recommendation was published in newspapers and filed with the exchanges. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | IDC recommendation filing, 17 Oct 2025 |
-| 2025-10-20 | The offer-opening public announcement was scheduled for publication on this date. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-10-23 | The open offer tendering period was scheduled to open on this date. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-11-06 | The open offer tendering period was scheduled to close on this date. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-11-14 | The company told the exchanges the open offer was completed; shares tendered are not stated. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Completion intimation, 10 Dec 2025 |
-| 2025-11-20 | This was the scheduled last date to pay tendering shareholders or return unaccepted shares. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-11-27 | This was the scheduled last date for the post-offer announcement and the report to SEBI. **Control: Akzo Nobel N.V..** | — | — | — | — | — | Letter of Offer, 14 Oct 2025 |
-| 2025-12-10 | The SPA purchase of 60.76% was completed; ICI sold 16,603,504 shares off-market and JSW Paints reached 27,871,723 shares. **Control: JSW Paints (JSW Group).** | 16,603,504 shares (60.76%) | — | 61.2% | 9% | 61.2% | Completion intimation, 10 Dec 2025 |
-| 2025-12-10 | JSW Paints was classified as promoter of the company. **Control: JSW Paints (JSW Group).** | — | — | 61.2% | 9% | 61.2% | Reclassification disclosure, 10 Dec 2025 |
-| 2025-12-10 | ICI, Akzo Nobel Coatings International and Akzo Nobel N.V. ceased to be promoters; ICI's remaining 9% became public. **Control: JSW Paints (JSW Group).** | — | — | 61.2% | 9% | 61.2% | Reclassification disclosure, 10 Dec 2025 |
-| 2025-12-11 | ICI filed its insider-trading disclosure of the sale, showing ₹4,586.07 crore consideration, ₹222.01 crore of it deferred. **Control: JSW Paints (JSW Group).** | — | — | 61.2% | 9% | 61.2% | PIT Reg 7(2) disclosure, 12 Dec 2025 |
-| 2025-12-12 | The company forwarded ICI's sale disclosure to the stock exchanges. **Control: JSW Paints (JSW Group).** | — | — | 61.2% | 9% | 61.2% | PIT Reg 7(2) disclosure, 12 Dec 2025 |
-| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 69.76%)* | — | — | — | — | **61.2%** | *NSE shareholding register* |
-| 2026-07-14 | JSW Dulux confirmed to the NSE it has been part of JSW Group, not Akzo Nobel, since 10 December 2025. **Control: JSW Paints (JSW Group).** | — | — | — | — | 61.2% | NSE clarification, 14 Jul 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-06-27 | JSW Paints' board approved the purchase of up to 74.76% from the two Akzo Nobel promoter entities. **Control: Akzo Nobel N.V..** | — | — | ₹3,418.60 | +7.2% | — | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-06-27 | JSW Paints signed the SPA with ICI and Akzo Nobel Coatings International for up to 34,044,335 shares (74.76%). **Control: Akzo Nobel N.V..** | — | ₹2,762.05 | ₹3,418.60 | +7.2% | — | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-06-27 | Public announcement of a mandatory open offer for up to 11,840,482 shares (26%) was made. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,418.60 | +7.2% | — | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-07-04 | The detailed public statement for the open offer was published in newspapers. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,441.50 | +0.7% | +0.7% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-07-11 | The draft letter of offer was filed with SEBI. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,642.60 | +1.1% | +5.8% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-07-25 | The last date for a competing offer passed; no competing offer was made. **Control: Akzo Nobel N.V..** | — | — | ₹3,766.80 | −2.7% | +3.4% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-09-16 | The Competition Commission of India approved the SPA transaction and the open offer. **Control: Akzo Nobel N.V..** | — | — | ₹3,380.50 | −0.1% | −10.3% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-09-24 | ICI sold 2,277,015 shares on the NSE under its pre-offer sale option in the SPA. **Control: Akzo Nobel N.V..** | 2,277,015 shares (5%) | — | ₹3,390.10 | −0.1% | +0.3% | — | 69.76% | 69.76% | Letter of Offer; NSE register, 30 Sep 2025 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹3,309.50 | +0.6% | −2.4% | — | — | **69.76%** | *NSE shareholding register* |
+| 2025-10-03 | SEBI's observations on the draft letter of offer were received. **Control: Akzo Nobel N.V..** | — | — | ₹3,343.80 | +0.8% | +1.0% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-10-07 | Identified date fixed the public shareholders to whom the letter of offer would be sent. **Control: Akzo Nobel N.V..** | — | — | ₹3,333.80 | +0.6% | −0.3% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-10-14 | The letter of offer was issued and filed with SEBI and the exchanges. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,353.50 | +0.4% | +0.6% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-10-15 | The committee of independent directors approved its recommendation on the open offer. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,392.20 | +1.1% | +1.1% | — | — | — | IDC recommendation filing, 17 Oct 2025 |
+| 2025-10-17 | The independent directors' recommendation was published in newspapers and filed with the exchanges. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,395.40 | +0.2% | +0.1% | — | — | — | IDC recommendation filing, 17 Oct 2025 |
+| 2025-10-20 | The offer-opening public announcement was scheduled for publication on this date. **Control: Akzo Nobel N.V..** | — | — | ₹3,350.60 | −1.3% | −1.3% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-10-23 | The open offer tendering period was scheduled to open on this date. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,334.10 | −1.1% | −0.5% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-11-06 | The open offer tendering period was scheduled to close on this date. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,217.40 | −0.7% | −3.5% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-11-14 | The company told the exchanges the open offer was completed; shares tendered are not stated. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,359.30 | +0.3% | +4.4% | — | — | — | Completion intimation, 10 Dec 2025 |
+| 2025-11-20 | This was the scheduled last date to pay tendering shareholders or return unaccepted shares. **Control: Akzo Nobel N.V..** | — | ₹3,231.77 | ₹3,393.90 | +0.7% | +1.0% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-11-27 | This was the scheduled last date for the post-offer announcement and the report to SEBI. **Control: Akzo Nobel N.V..** | — | — | ₹3,400.60 | −0.5% | +0.2% | — | — | — | Letter of Offer, 14 Oct 2025 |
+| 2025-12-10 | The SPA purchase of 60.76% was completed; ICI sold 16,603,504 shares off-market and JSW Paints reached 27,871,723 shares. **Control: JSW Paints (JSW Group).** | 16,603,504 shares (60.76%) | — | ₹3,516.50 | −1.4% | +3.4% | 61.2% | 9% | 61.2% | Completion intimation, 10 Dec 2025 |
+| 2025-12-10 | JSW Paints was classified as promoter of the company. **Control: JSW Paints (JSW Group).** | — | — | ₹3,516.50 | −1.4% | +3.4% | 61.2% | 9% | 61.2% | Reclassification disclosure, 10 Dec 2025 |
+| 2025-12-10 | ICI, Akzo Nobel Coatings International and Akzo Nobel N.V. ceased to be promoters; ICI's remaining 9% became public. **Control: JSW Paints (JSW Group).** | — | — | ₹3,516.50 | −1.4% | +3.4% | 61.2% | 9% | 61.2% | Reclassification disclosure, 10 Dec 2025 |
+| 2025-12-11 | ICI filed its insider-trading disclosure of the sale, showing ₹4,586.07 crore consideration, ₹222.01 crore of it deferred. **Control: JSW Paints (JSW Group).** | — | — | ₹3,549.80 | +0.9% | +0.9% | 61.2% | 9% | 61.2% | PIT Reg 7(2) disclosure, 12 Dec 2025 |
+| 2025-12-12 | The company forwarded ICI's sale disclosure to the stock exchanges. **Control: JSW Paints (JSW Group).** | — | — | ₹3,601.20 | +1.4% | +1.4% | 61.2% | 9% | 61.2% | PIT Reg 7(2) disclosure, 12 Dec 2025 |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 69.76%)* | — | — | ₹3,177.30 | −0.9% | −11.8% | — | — | **61.2%** | *NSE shareholding register* |
+| 2026-07-14 | JSW Dulux confirmed to the NSE it has been part of JSW Group, not Akzo Nobel, since 10 December 2025. **Control: JSW Paints (JSW Group).** | — | — | ₹2,889.90 | −1.8% | −9.1% | — | — | 61.2% | NSE clarification, 14 Jul 2026 |
+
+**Share price over the change:** ₹3,189.30 on 2025-06-26, the last close before the first step → ₹280.30 on 2026-12-01: **−12.1%** (Nifty 500 +3.1% over the same days).
+
+*The moves allow for: FV SPLT FRM RS10 TO RE1 on 2026-10-22. The prices shown are the closes as they traded on each date.*
 
 **Before:** Holdings before the June 2025 agreement are not stated. At 30 September 2025, after ICI's 5% market sale, promoters held 69.76%: ICI 45.46%, Akzo Nobel Coatings International 24.3%. Public: not stated.
 

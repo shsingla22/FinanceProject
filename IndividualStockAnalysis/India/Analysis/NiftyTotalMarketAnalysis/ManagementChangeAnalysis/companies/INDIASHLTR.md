@@ -44,25 +44,27 @@
 
 *Still pending:* reclassification of promoters (public category (same holders)): waits on outcome not stated; only Goldcast got exchange no-objection.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **47.71%** | *NSE shareholding register* |
-| 2025-12-16 | Anil Mehta, six relatives and eight Crossland-linked entities asked the company to reclassify them from promoter to public. | — | — | — | 1.45% | — | Exchange intimation, 16 Dec 2025 |
-| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 47.71%)* | — | — | — | — | **47.6%** | *NSE shareholding register* |
-| 2026-01-30 | WestBridge asked for Biz2Credit, Shoreline Labs and Goldcast, all holding nil shares, to be moved from promoter group to public. | — | — | — | — | — | Exchange intimation, 30 Jan 2026 |
-| 2026-02-07 | The board approved the requests for reclassification from promoter and promoter group to public. | — | — | — | — | — | Board meeting outcome, 7 Feb 2026 |
-| 2026-02-10 | The company applied to NSE and BSE for their no-objection to the reclassification. | — | — | — | — | — | Exchange intimation, 21 May 2026 |
-| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 47.6%)* | — | — | — | — | **47.54%** | *NSE shareholding register* |
-| 2026-05-21 | NSE and BSE gave no-objection to reclassifying 16 names: Anil Mehta, his relatives, the Crossland entities and Goldcast. | — | — | — | 1.44% | — | Exchange intimation, 21 May 2026 |
-| 2026-05-22 | Cut-off date fixed the members entitled to vote in the postal ballot. | — | — | — | — | — | Postal ballot notice, 25 May 2026 |
-| 2026-05-25 | The company issued a postal ballot notice seeking an ordinary resolution to reclassify 15 named persons and entities. | — | — | — | 1.44% | — | Postal ballot notice, 25 May 2026 |
-| 2026-05-26 | Remote e-voting on the reclassification resolution opened. | — | — | — | — | — | Postal ballot notice, 25 May 2026 |
-| 2026-06-24 | E-voting closed and shareholders approved reclassifying Anil Mehta and 14 promoter-group members to public. **Control: WestBridge.** | — | — | — | 1.44% | — | Exchange intimation, 25 Jun 2026 |
-| 2026-06-25 | The company told the exchanges that shareholders had approved the reclassification. **Control: WestBridge.** | — | — | — | 1.44% | — | Exchange intimation, 25 Jun 2026 |
-| 2026-06-30 | The quarter-end shareholding register showed promoter and promoter group at 46.05%. **Control: WestBridge.** | — | — | — | — | 46.05% | NSE shareholding register |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 47.54%)* | — | — | — | — | **46.05%** | *NSE shareholding register* |
-| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group at 45.91%, with WestBridge the sole promoter. **Control: WestBridge.** | — | — | — | 45.91% | 45.91% | NSE shareholding register |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 46.05%)* | — | — | — | — | **45.91%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹872.50 | +0.8% | — | — | — | **47.71%** | *NSE shareholding register* |
+| 2025-12-16 | Anil Mehta, six relatives and eight Crossland-linked entities asked the company to reclassify them from promoter to public. | — | — | ₹860.05 | +0.1% | −1.4% | — | 1.45% | — | Exchange intimation, 16 Dec 2025 |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 47.71%)* | — | — | ₹803.85 | −0.7% | −6.5% | — | — | **47.6%** | *NSE shareholding register* |
+| 2026-01-30 | WestBridge asked for Biz2Credit, Shoreline Labs and Goldcast, all holding nil shares, to be moved from promoter group to public. | — | — | ₹802.55 | +3.4% | −0.2% | — | — | — | Exchange intimation, 30 Jan 2026 |
+| 2026-02-07 | The board approved the requests for reclassification from promoter and promoter group to public. | — | — | ₹750.05 (next session, 2026-02-09) | −5.1% | −6.5% | — | — | — | Board meeting outcome, 7 Feb 2026 |
+| 2026-02-10 | The company applied to NSE and BSE for their no-objection to the reclassification. | — | — | ₹762.05 | +1.6% | +1.6% | — | — | — | Exchange intimation, 21 May 2026 |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 47.6%)* | — | — | ₹755.25 (next session, 2026-04-01) | +0.1% | −0.9% | — | — | **47.54%** | *NSE shareholding register* |
+| 2026-05-21 | NSE and BSE gave no-objection to reclassifying 16 names: Anil Mehta, his relatives, the Crossland entities and Goldcast. | — | — | ₹790.10 | +1.3% | +4.6% | — | 1.44% | — | Exchange intimation, 21 May 2026 |
+| 2026-05-22 | Cut-off date fixed the members entitled to vote in the postal ballot. | — | — | ₹784.75 | −0.7% | −0.7% | — | — | — | Postal ballot notice, 25 May 2026 |
+| 2026-05-25 | The company issued a postal ballot notice seeking an ordinary resolution to reclassify 15 named persons and entities. | — | — | ₹779.80 | −0.6% | −0.6% | — | 1.44% | — | Postal ballot notice, 25 May 2026 |
+| 2026-05-26 | Remote e-voting on the reclassification resolution opened. | — | — | ₹780.30 | +0.1% | +0.1% | — | — | — | Postal ballot notice, 25 May 2026 |
+| 2026-06-24 | E-voting closed and shareholders approved reclassifying Anil Mehta and 14 promoter-group members to public. **Control: WestBridge.** | — | — | ₹782.75 | +1.4% | +0.3% | — | 1.44% | — | Exchange intimation, 25 Jun 2026 |
+| 2026-06-25 | The company told the exchanges that shareholders had approved the reclassification. **Control: WestBridge.** | — | — | ₹768.75 | −1.8% | −1.8% | — | 1.44% | — | Exchange intimation, 25 Jun 2026 |
+| 2026-06-30 | The quarter-end shareholding register showed promoter and promoter group at 46.05%. **Control: WestBridge.** | — | — | ₹769.35 | +0.3% | +0.1% | — | — | 46.05% | NSE shareholding register |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 47.54%)* | — | — | ₹769.35 | +0.3% | +0.1% | — | — | **46.05%** | *NSE shareholding register* |
+| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group at 45.91%, with WestBridge the sole promoter. **Control: WestBridge.** | — | — | ₹635.60 | −0.7% | −17.4% | — | 45.91% | 45.91% | NSE shareholding register |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 46.05%)* | — | — | ₹635.60 | −0.7% | −17.4% | — | — | **45.91%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹865.50 on 2025-09-29, the last close before the first step → ₹631.90 on 2026-12-01: **−27.0%** (Nifty 500 +6.6% over the same days).
 
 **Before:** At 30 September 2025: promoter and promoter group 47.71%, made up of WestBridge (with Aravali Investment Holdings) 46.26% and Anil Mehta 1.45%. Other promoter-group members held nil. Public: not stated.
 

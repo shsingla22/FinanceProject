@@ -25,6 +25,8 @@ detector did not decide:
                    final list
   E11 holdings     the final holding of each side and the route of acquisition,
                    against the register and the open-offer filings
+  E12 prices       the share price beside each timeline step: coverage, and the
+                   closes against a second source
   E10 listing      every reported company still trades (price files); the
                    companies left out; filings that speak of delisting
   E8 quotes        every reported change: names and quote found in the documents
@@ -64,6 +66,9 @@ HEAD_NOT_RX = re.compile(r"re-?\s?appoint|independent\s+director|company\s+secre
 # a delisting spoken of — not the bare name of the Delisting Regulations, which every offer letter and reclassification request cites
 DELIST_RX = re.compile(r"delisting\s+offer|voluntary\s+delisting|delisting\s+of\s+(?:the\s+)?equity\s+shares(?!\s*\)\s*,?\s*reg)|"
                        r"stand\s+delisted|shall\s+be\s+delisted|will\s+be\s+delisted|delisted\s+from\s+the\s+(?:relevant\s+)?stock\s+exchange", re.I)
+
+
+SECOND_PRICES = AZ.INDIA / "VolumeAndPricing" / "NiftyTotalMarket" / "_all_daily_long.csv"
 
 
 def seat_of_headline(h: str) -> str:
@@ -318,6 +323,37 @@ def evaluate(record: dict) -> dict:
                   "open_offer_mismatch": [x["symbol"] for x in fin if x["says_open_offer"] != x["open_offer_filing"]], "rows": fin}
     out["E11"]["unreviewed"] = sorted({s for k in ("not_stated", "figure_not_in_record", "no_route", "differ_from_register", "open_offer_mismatch")
                                        for s in out["E11"][k] if ("E11", s) not in rev})
+    # ---- E12 the share prices beside the timelines, against a second source (the Yahoo daily file of the volume skill)
+    second: dict[tuple[str, str], float] = {}
+    if SECOND_PRICES.exists():
+        with open(SECOND_PRICES, newline="") as fh:
+            want = {s for s, _ in own_kept}
+            for r in csv.DictReader(fh):
+                if r["symbol"] in want and r.get("close"):
+                    try:
+                        second[(r["symbol"], r["date"])] = float(r["close"])
+                    except ValueError:
+                        pass
+    pr, seen_px = [], set()
+    n_rows = n_priced = n_future = 0
+    last_file = AZ.T.latest_trading_day(dt.date.today())
+    for s, _ in own_kept:
+        for r in AZ.timeline_rows(cos[s], full=True):
+            n_rows += 1
+            px = r.get("px") or {}
+            if not px:
+                n_future += bool(last_file and r["date"] > last_file.isoformat())
+                continue
+            n_priced += 1
+            other = second.get((s, px["session"]))
+            if other and (s, px["session"]) not in seen_px:
+                seen_px.add((s, px["session"]))
+                pr.append({"symbol": s, "session": px["session"], "close": px["close"], "second_source": other,
+                           "gap_pct": round(100 * abs(px["close"] / other - 1), 2), "reviewed": rev.get(("E12", s), "")})
+    out["E12"] = {"timeline_rows": n_rows, "priced": n_priced, "future_dates": n_future, "no_price": n_rows - n_priced - n_future,
+                  "compared": len(pr), "agree": sum(1 for x in pr if x["gap_pct"] <= 1), "differ": [x for x in pr if x["gap_pct"] > 1],
+                  "second_source": SECOND_PRICES.name if second else ""}
+    out["E12"]["unreviewed"] = sorted({x["symbol"] for x in out["E12"]["differ"] if not x["reviewed"]})
     out["hard_failures"] = ([f"E2: {len(no_verdict)} major promoter moves without a verdict"] if no_verdict else []) \
         + ([f"E8: only {out['E8']['verified_pct']}% of reported changes verified"] if out["E8"]["verified_pct"] < 90 else []) \
         + ([f"E8: {len(out['E8']['judge_failures'])} judge failures"] if out["E8"]["judge_failures"] else []) \
@@ -368,6 +404,12 @@ def render(ev: dict) -> str:
                              f"{n['route_stated']} state the route; the new promoter group agrees with NSE's register (within two points) at {n['agree_with_register']}, "
                              f"differs at {len(n['differ_from_register'])}; a route of 'open offer' and an open-offer filing disagree at {len(n['open_offer_mismatch'])}; "
                              f"{len(n['unreviewed'])} companies not yet reviewed |")
+    if e.get("E12"):
+        n = e["E12"]
+        A.insert(len(A) - 1, f"| E12 Share prices beside the timelines | {n['priced']} of {n['timeline_rows']} dated steps carry a price "
+                             f"({n['future_dates']} are dates after the last price file, {n['no_price']} others have none); "
+                             + (f"{n['compared']} session closes compared with a second source ({n['second_source']}): {n['agree']} agree within 1%, "
+                                f"{len(n['differ'])} differ ({len(n['unreviewed'])} companies not yet reviewed)" if n["compared"] else "no second source to compare with") + " |")
     A += ["**Hard failures:** " + ("; ".join(e["hard_failures"]) if e["hard_failures"] else "none."), ""]
 
     A += ["## E1 — coverage by category", "", "| Category | Read | No text | Failed | Skipped (size) | Other |", "|---|---:|---:|---:|---:|---:|"]
@@ -450,6 +492,18 @@ def render(ev: dict) -> str:
                      f"{'—' if x['register'] is None else str(x['register']) + '% (' + x['register_date'] + ')'} | {'—' if x['gap'] is None else x['gap']} | "
                      f"{ {True: 'yes', False: '**no**', None: '—'}[x['in_record']] } | {x['routes'] or '**not stated**'} | "
                      f"{'yes' if x['open_offer_filing'] else 'no'}{' ≠ route' if x['says_open_offer'] != x['open_offer_filing'] else ''} | {x['reviewed'] or '—'} |")
+    if e.get("E12"):
+        n = e["E12"]
+        A += ["", "## E12 — the share prices beside the timelines", "",
+              "The price beside each step is the NSE close from the exchange's own daily price file, read under the symbol the company carried on "
+              "that day. It is compared here with a second, independent source where that source has the same session — Yahoo's daily bars, "
+              "fetched for the volume skill. A difference usually means a split or bonus after the second source was fetched (it restates "
+              "earlier prices; the exchange file does not).", ""]
+        if n["differ"]:
+            A += ["| Company | Session | NSE close | Second source | Gap | Reviewed |", "|---|---|---:|---:|---:|---|"]
+            A += [f"| **{x['symbol']}** | {x['session']} | {x['close']:,.2f} | {x['second_source']:,.2f} | {x['gap_pct']}% | {x['reviewed'] or '—'} |" for x in n["differ"]]
+        else:
+            A += ["No session differs by more than 1%." if n["compared"] else "Nothing to compare."]
     if e["E7"].get("wrong"):
         A += ["", "## E7 — labelled changes missed", "", "| Filing | Company | Kind | Note |", "|---|---|---|---|"]
         A += [f"| {w['ann_id']} | {w['symbol']} | {w['kind']} | {w['note']} |" for w in e["E7"]["wrong"]]
@@ -472,7 +526,8 @@ def main() -> None:
                         "E4_not_reported": len(ev["E4"]["not_reported"]), "E5_not_reported": len(ev["E5"]["not_reported"]),
                         "E6_no_text": ev["E6"]["management_filings_without_text"], "E8_verified_pct": ev["E8"]["verified_pct"],
                         "E10_left_out": len(ev["E10"]["left_out"]), "E10_unreviewed": len(ev["E10"]["unreviewed"]),
-                        "E11_unreviewed": len(ev["E11"]["unreviewed"])}))
+                        "E11_unreviewed": len(ev["E11"]["unreviewed"]),
+                        "E12_priced": f"{ev['E12']['priced']}/{ev['E12']['timeline_rows']}", "E12_differ": len(ev["E12"]["differ"])}))
     sys.exit(1 if ev["hard_failures"] else 0)
 
 

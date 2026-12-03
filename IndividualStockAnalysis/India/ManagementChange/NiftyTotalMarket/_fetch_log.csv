@@ -5,3 +5,4 @@ date,days,store,filings,sast,deals,shareholding,prices
 2026-11-26,370,,"{""read"": 8140, ""no-text"": 377, ""skipped"": 4, ""failed"": 10}",,,,
 2026-11-26,490,,"{""read"": 10290, ""failed"": 10, ""no-text"": 403, ""skipped"": 5}",,,,
 2026-12-02,365,,,,,,7 sessions to 2026-12-01; equity list 2640 rows
+2026-12-03,365,,,,,,6 sessions to 2026-12-01; equity list 2641 rows; 1088 symbol changes

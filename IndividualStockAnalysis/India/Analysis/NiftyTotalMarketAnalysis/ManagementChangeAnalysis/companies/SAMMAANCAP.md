@@ -44,44 +44,46 @@
 
 *Still pending:* warrants (IHC (Avenir Investment)): waits on IHC's exercise and 75% balance, by 30 September 2027.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **0.0%** | *NSE shareholding register* |
-| 2025-10-02 | Board approved a preferential issue of 330,000,111 shares and 306,690,535 warrants to Avenir, and called an EGM for 29 October. | — | ₹139 | — | — | — | Board meeting outcome, 2 Oct 2025 |
-| 2025-10-02 | Sammaan and Avenir signed the share subscription agreement, giving IHC promoter status and board nomination rights on completion. | — | ₹139 | — | — | — | Board meeting outcome, 2 Oct 2025 |
-| 2025-10-02 | Avenir and IHC Capital Holding announced a mandatory open offer for up to 341,754,286 shares, 26% of expanded voting capital. | — | ₹139 | — | — | — | Public Announcement, 2 Oct 2025 |
-| 2025-10-09 | The detailed public statement for the open offer was published in Financial Express, Jansatta and Navshakti. | — | ₹139 | — | — | — | Detailed Public Statement, 9 Oct 2025 |
-| 2025-10-16 | The draft letter of offer was filed with SEBI. | — | ₹139 | — | — | — | Draft Letter of Offer, 16 Oct 2025 |
-| 2025-10-20 | Applications were filed with RBI for the change of control of Sammaan Capital and of Sammaan Finserve. | — | — | — | — | — | Investor presentation, 31 Oct 2025 |
-| 2025-10-27 | Avenir filed its application with the Competition Commission of India for the transaction and the open offer. | — | — | — | — | — | Investor presentation, 31 Oct 2025 |
-| 2025-10-29 | Shareholders approved the preferential issue of shares and warrants by special resolution at the EGM. | — | ₹139 | — | — | — | Investor presentation, 31 Oct 2025 |
-| 2025-11-03 | The last date for a competing offer passed; no competing offer was made. | — | — | — | — | — | Letter of Offer, 3 Apr 2026 |
-| 2025-11-07 | The stock exchanges gave in-principle approval for the preferential issue. | — | — | — | — | — | Letter of Offer, 3 Apr 2026 |
-| 2025-12-09 | The Competition Commission of India approved Avenir's acquisition of shareholding in Sammaan Capital. | — | — | — | — | — | Company update, 10 Dec 2025 |
-| 2026-01-14 | An addendum cum corrigendum to the draft letter of offer and detailed public statement was issued. | — | — | — | — | — | Corrigendum filing, 17 Jan 2026 |
-| 2026-03-24 | RBI approved the transaction and the indirect change of control of Sammaan Finserve, waiving the public notice period. | — | — | — | — | — | Company update, 24 Mar 2026 |
-| 2026-03-25 | SEBI approved the indirect change of control of Sammaan Asset Management under the Portfolio Managers Regulations. | — | — | — | — | — | Letter of Offer, 3 Apr 2026 |
-| 2026-03-27 | SEBI gave its Alternative Investment Funds approval and final comments on the draft letter of offer; all approvals were in place. | — | — | — | — | — | Company update, 27 Mar 2026 |
-| 2026-03-31 | Sammaan allotted Avenir 330,000,111 shares and 306,690,535 warrants; Avenir paid ₹5,652.75 crore, including 25% of the warrant price. | 330,000,111 shares | ₹139 | — | — | 0% | Allotment intimation, 31 Mar 2026 |
-| 2026-04-03 | The letter of offer was issued, for up to 341,754,286 shares, now stated as 26.05% of expanded voting capital. | — | ₹139 | — | — | — | Letter of Offer, 3 Apr 2026 |
-| 2026-04-06 | *Avenir Investment RSC Ltd (not a promoter) acquired via preferential allotment, trades of 31-MAR-2026 to 31-MAR-2026* *— holds 28.4% after* | 28.4% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-04-09 | An addendum to the letter of offer was issued; this was the last date for dispatch to public shareholders. | — | ₹139 | — | — | — | Addendum to LoF, 9 Apr 2026 |
-| 2026-04-10 | The committee of independent directors published its recommendation on the open offer. | — | — | — | — | — | IDC recommendation, 10 Apr 2026 |
-| 2026-04-16 | The pre-offer advertisement and corrigendum to the detailed public statement, dated 15 April, was published. | — | ₹139 | — | — | — | Pre-Offer Advertisement, 16 Apr 2026 |
-| 2026-04-20 | The offer manager reported that no shares had been tendered in the open offer escrow account. | — | ₹139 | — | — | — | Citi tender disclosure, 20 Apr 2026 |
-| 2026-04-28 | Public shareholders tendered 40,245 shares that day; cumulative tenders reached 40,535 shares, 0.01% of the offer size. | — | ₹139 | — | — | — | Citi tender disclosure, 28 Apr 2026 |
-| 2026-04-29 | A further 1,110 shares were tendered; the reported cumulative total was 41,110 shares, 0.01% of the offer size. | — | ₹139 | — | — | — | Citi tender disclosure, 29 Apr 2026 |
-| 2026-04-30 | No shares were tendered that day; cumulative tenders stood at 41,110 shares, subject to validation. | — | ₹139 | — | — | — | Citi tender disclosure, 30 Apr 2026 |
-| 2026-05-14 | The mandatory open offer was completed; the number of shares accepted is not stated. | — | ₹139 | — | — | — | Promoter classification intimation, 15 May 2026 |
-| 2026-05-15 | The board recorded that Avenir acquired control and became promoter, and appointed IHC nominee Alwyn Crasta as director. **Control: IHC.** | — | — | 28.41% | — | — | Promoter classification intimation, 15 May 2026 |
-| 2026-05-21 | The post-offer advertisement for the open offer was published. **Control: IHC.** | — | — | — | — | — | Post-Offer Advertisement, 21 May 2026 |
-| 2026-06-30 | The quarter-end shareholding register showed the promoter and promoter group at 28.34%. **Control: IHC.** | — | — | — | — | 28.34% | NSE shareholding register, 30 Jun 2026 |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | — | — | **28.34%** | *NSE shareholding register* |
-| 2026-08-13 | The board appointed H.E. Dalia Khorshid as an additional non-executive non-independent director, subject to shareholder approval. **Control: IHC.** | — | — | — | — | — | Board meeting outcome, 13 Aug 2026 |
-| 2026-09-30 | The quarter-end shareholding register showed the promoter and promoter group unchanged at 28.34%. **Control: IHC.** | — | — | — | — | 28.34% | NSE shareholding register, 30 Sep 2026 |
-| 2026-10-30 | The shareholding register showed the promoter and promoter group at 33.32%; the documents do not state how the increase arose. **Control: IHC.** | — | — | — | — | 33.32% | NSE shareholding register, 30 Oct 2026 |
-| 2026-10-30 | *Promoter-and-group holding at the quarter end (was 28.34%)* | — | — | — | — | **33.32%** | *NSE shareholding register* |
-| 2026-11-26 | *Avenir Investment RSC Ltd (promoter) acquired via others, trades of 30-OCT-2026 to 30-OCT-2026* *— holds 33.32% after* | 6.94% of the capital | — | — | — | — | *Reg 29 disclosure* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹160.86 | +4.3% | — | — | — | **0.0%** | *NSE shareholding register* |
+| 2025-10-02 | Board approved a preferential issue of 330,000,111 shares and 306,690,535 warrants to Avenir, and called an EGM for 29 October. | — | ₹139 | ₹165.03 (next session, 2025-10-03) | −2.7% | +2.6% | — | — | — | Board meeting outcome, 2 Oct 2025 |
+| 2025-10-02 | Sammaan and Avenir signed the share subscription agreement, giving IHC promoter status and board nomination rights on completion. | — | ₹139 | ₹165.03 (next session, 2025-10-03) | −2.7% | +2.6% | — | — | — | Board meeting outcome, 2 Oct 2025 |
+| 2025-10-02 | Avenir and IHC Capital Holding announced a mandatory open offer for up to 341,754,286 shares, 26% of expanded voting capital. | — | ₹139 | ₹165.03 (next session, 2025-10-03) | −2.7% | +2.6% | — | — | — | Public Announcement, 2 Oct 2025 |
+| 2025-10-09 | The detailed public statement for the open offer was published in Financial Express, Jansatta and Navshakti. | — | ₹139 | ₹161.06 | +1.2% | −2.4% | — | — | — | Detailed Public Statement, 9 Oct 2025 |
+| 2025-10-16 | The draft letter of offer was filed with SEBI. | — | ₹139 | ₹166.89 | +1.2% | +3.6% | — | — | — | Draft Letter of Offer, 16 Oct 2025 |
+| 2025-10-20 | Applications were filed with RBI for the change of control of Sammaan Capital and of Sammaan Finserve. | — | — | ₹171.99 | +3.1% | +3.1% | — | — | — | Investor presentation, 31 Oct 2025 |
+| 2025-10-27 | Avenir filed its application with the Competition Commission of India for the transaction and the open offer. | — | — | ₹188.63 | +0.2% | +9.7% | — | — | — | Investor presentation, 31 Oct 2025 |
+| 2025-10-29 | Shareholders approved the preferential issue of shares and warrants by special resolution at the EGM. | — | ₹139 | ₹184.04 | −1.7% | −2.4% | — | — | — | Investor presentation, 31 Oct 2025 |
+| 2025-11-03 | The last date for a competing offer passed; no competing offer was made. | — | — | ₹189.93 | +0.7% | +3.2% | — | — | — | Letter of Offer, 3 Apr 2026 |
+| 2025-11-07 | The stock exchanges gave in-principle approval for the preferential issue. | — | — | ₹185.41 | +0.1% | −2.4% | — | — | — | Letter of Offer, 3 Apr 2026 |
+| 2025-12-09 | The Competition Commission of India approved Avenir's acquisition of shareholding in Sammaan Capital. | — | — | ₹141.59 | +0.1% | −23.6% | — | — | — | Company update, 10 Dec 2025 |
+| 2026-01-14 | An addendum cum corrigendum to the draft letter of offer and detailed public statement was issued. | — | — | ₹142.97 | +0.7% | +1.0% | — | — | — | Corrigendum filing, 17 Jan 2026 |
+| 2026-03-24 | RBI approved the transaction and the indirect change of control of Sammaan Finserve, waiving the public notice period. | — | — | ₹138.51 | +6.5% | −3.1% | — | — | — | Company update, 24 Mar 2026 |
+| 2026-03-25 | SEBI approved the indirect change of control of Sammaan Asset Management under the Portfolio Managers Regulations. | — | — | ₹146.88 | +6.0% | +6.0% | — | — | — | Letter of Offer, 3 Apr 2026 |
+| 2026-03-27 | SEBI gave its Alternative Investment Funds approval and final comments on the draft letter of offer; all approvals were in place. | — | — | ₹148.35 | +1.0% | +1.0% | — | — | — | Company update, 27 Mar 2026 |
+| 2026-03-31 | Sammaan allotted Avenir 330,000,111 shares and 306,690,535 warrants; Avenir paid ₹5,652.75 crore, including 25% of the warrant price. | 330,000,111 shares | ₹139 | ₹146.66 (next session, 2026-04-01) | −1.9% | −1.1% | — | — | 0% | Allotment intimation, 31 Mar 2026 |
+| 2026-04-03 | The letter of offer was issued, for up to 341,754,286 shares, now stated as 26.05% of expanded voting capital. | — | ₹139 | ₹147.40 (next session, 2026-04-06) | +0.3% | +0.5% | — | — | — | Letter of Offer, 3 Apr 2026 |
+| 2026-04-06 | *Avenir Investment RSC Ltd (not a promoter) acquired via preferential allotment, trades of 31-MAR-2026 to 31-MAR-2026* *— holds 28.4% after* | 28.4% of the capital | — | ₹147.40 | +0.3% | +0.5% | — | — | — | *Reg 29 disclosure* |
+| 2026-04-09 | An addendum to the letter of offer was issued; this was the last date for dispatch to public shareholders. | — | ₹139 | ₹153.55 | +0.6% | +4.2% | — | — | — | Addendum to LoF, 9 Apr 2026 |
+| 2026-04-10 | The committee of independent directors published its recommendation on the open offer. | — | — | ₹155.84 | +1.5% | +1.5% | — | — | — | IDC recommendation, 10 Apr 2026 |
+| 2026-04-16 | The pre-offer advertisement and corrigendum to the detailed public statement, dated 15 April, was published. | — | ₹139 | ₹154.96 | −0.9% | −0.6% | — | — | — | Pre-Offer Advertisement, 16 Apr 2026 |
+| 2026-04-20 | The offer manager reported that no shares had been tendered in the open offer escrow account. | — | ₹139 | ₹152.07 | −1.6% | −1.9% | — | — | — | Citi tender disclosure, 20 Apr 2026 |
+| 2026-04-28 | Public shareholders tendered 40,245 shares that day; cumulative tenders reached 40,535 shares, 0.01% of the offer size. | — | ₹139 | ₹143.36 | −0.0% | −5.7% | — | — | — | Citi tender disclosure, 28 Apr 2026 |
+| 2026-04-29 | A further 1,110 shares were tendered; the reported cumulative total was 41,110 shares, 0.01% of the offer size. | — | ₹139 | ₹141.09 | −1.6% | −1.6% | — | — | — | Citi tender disclosure, 29 Apr 2026 |
+| 2026-04-30 | No shares were tendered that day; cumulative tenders stood at 41,110 shares, subject to validation. | — | ₹139 | ₹144.61 | +2.5% | +2.5% | — | — | — | Citi tender disclosure, 30 Apr 2026 |
+| 2026-05-14 | The mandatory open offer was completed; the number of shares accepted is not stated. | — | ₹139 | ₹143.13 | +2.2% | −1.0% | — | — | — | Promoter classification intimation, 15 May 2026 |
+| 2026-05-15 | The board recorded that Avenir acquired control and became promoter, and appointed IHC nominee Alwyn Crasta as director. **Control: IHC.** | — | — | ₹142.67 | −0.3% | −0.3% | 28.41% | — | — | Promoter classification intimation, 15 May 2026 |
+| 2026-05-21 | The post-offer advertisement for the open offer was published. **Control: IHC.** | — | — | ₹154.26 | +8.8% | +8.1% | — | — | — | Post-Offer Advertisement, 21 May 2026 |
+| 2026-06-30 | The quarter-end shareholding register showed the promoter and promoter group at 28.34%. **Control: IHC.** | — | — | ₹173.62 | +3.6% | +12.6% | — | — | 28.34% | NSE shareholding register, 30 Jun 2026 |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | ₹173.62 | +3.6% | +12.6% | — | — | **28.34%** | *NSE shareholding register* |
+| 2026-08-13 | The board appointed H.E. Dalia Khorshid as an additional non-executive non-independent director, subject to shareholder approval. **Control: IHC.** | — | — | ₹161.83 | +0.7% | −6.8% | — | — | — | Board meeting outcome, 13 Aug 2026 |
+| 2026-09-30 | The quarter-end shareholding register showed the promoter and promoter group unchanged at 28.34%. **Control: IHC.** | — | — | ₹136.54 | +0.0% | −15.6% | — | — | 28.34% | NSE shareholding register, 30 Sep 2026 |
+| 2026-10-30 | The shareholding register showed the promoter and promoter group at 33.32%; the documents do not state how the increase arose. **Control: IHC.** | — | — | ₹116.74 | −3.6% | −14.5% | — | — | 33.32% | NSE shareholding register, 30 Oct 2026 |
+| 2026-10-30 | *Promoter-and-group holding at the quarter end (was 28.34%)* | — | — | ₹116.74 | −3.6% | −14.5% | — | — | **33.32%** | *NSE shareholding register* |
+| 2026-11-26 | *Avenir Investment RSC Ltd (promoter) acquired via others, trades of 30-OCT-2026 to 30-OCT-2026* *— holds 33.32% after* | 6.94% of the capital | — | ₹123.41 | −0.2% | +5.7% | — | — | — | *Reg 29 disclosure* |
+
+**Share price over the change:** ₹154.27 on 2025-09-29, the last close before the first step → ₹119.97 on 2026-12-01: **−22.2%** (Nifty 500 +6.6% over the same days).
 
 **Before:** No promoter: promoter-and-group holding was 0.0% at 30 September 2025. The company was widely held by public shareholders; their exact percentage is not stated.
 

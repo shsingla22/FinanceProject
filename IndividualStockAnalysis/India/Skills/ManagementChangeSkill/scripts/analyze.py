@@ -48,6 +48,7 @@ LATEST = OUT_DIR / "management_change_latest.json"
 CHANGES_CSV = OUT_DIR / "_seat_changes.csv"
 OWNERSHIP_CSV = OUT_DIR / "_ownership_changes.csv"
 CANDIDATES_CSV = OUT_DIR / "_candidates.csv"
+TIMELINE_CSV = OUT_DIR / "_ownership_timelines.csv"
 SCAN_CACHE = M.DATA / "_scan_cache.json.gz"
 
 KMP_PROMPT_VERSION = "seat-v2"
@@ -138,11 +139,12 @@ def seats_in_scope(c: dict) -> list[dict]:
 
 
 def set_out_dir(path: Path) -> None:
-    global OUT_DIR, REPORT, LATEST, CHANGES_CSV, OWNERSHIP_CSV, CANDIDATES_CSV
+    global OUT_DIR, REPORT, LATEST, CHANGES_CSV, OWNERSHIP_CSV, CANDIDATES_CSV, TIMELINE_CSV
     OUT_DIR = Path(path)
     REPORT, LATEST = OUT_DIR / "MANAGEMENT_CHANGE_REPORT.md", OUT_DIR / "management_change_latest.json"
     CHANGES_CSV, OWNERSHIP_CSV = OUT_DIR / "_seat_changes.csv", OUT_DIR / "_ownership_changes.csv"
     CANDIDATES_CSV = OUT_DIR / "_candidates.csv"
+    TIMELINE_CSV = OUT_DIR / "_ownership_timelines.csv"
 
 
 def log(msg: str) -> None:
@@ -1865,6 +1867,64 @@ def owner_name(o: dict, fallback: str = "—") -> str:
     return u or n or fallback
 
 
+def timeline_rows(c: dict, full: bool = False) -> list[dict]:
+    """The rows of one company's timeline, oldest first: the documents' dated
+    steps ('src': 'doc') and the exchange's own record of the same change
+    ('exchange'), each with the share price beside it ('px': the close, the
+    move on the day, the move since the previous row — {} when the price
+    files do not cover the date)."""
+    o = c["ownership"]
+    steps = (o.get("structure") or {}).get("timeline") or []
+    rows = [{**r, "src": "doc"} for r in (steps if full else key_steps(steps))]
+    if not rows:                                         # no step-by-step reading: the dates the ownership reading gave
+        rows = [{"date": d["date"], "event": d.get("event", "event"), "src": "doc"} for d in o.get("dates") or []]
+    rows += [{**r, "src": "exchange"} for r in o.get("exchange_events") or []]
+    rows.sort(key=lambda r: (r["date"], r["src"] != "doc"))
+    for r, px in zip(rows, T.step_prices(c["symbol"], [r["date"] for r in rows])):
+        r["px"] = px
+    return rows
+
+
+def _pct(v: float | None) -> str:
+    return "—" if v is None else f"{v:+.1f}%".replace("-", "−")
+
+
+def _px_cell(px: dict) -> str:
+    """The close on the date; the next session's, and which, when the market was shut that day."""
+    if not px:
+        return "—"
+    return f"₹{px['close']:,.2f}" + (f" (next session, {px['session']})" if px.get("shifted") else "")
+
+
+def _move_cell(px: dict, key: str) -> str:
+    if not px or px.get(key) is None:
+        return "—"
+    return _pct(px[key]) + ("†" if px.get("breaks") else "")
+
+
+def price_notes(c: dict, rows: list[dict]) -> list[str]:
+    """Under a timeline: the share price from before its first step to the
+    latest close, beside the index, and whatever the moves allow for."""
+    priced = [r for r in rows if r.get("px")]
+    if not priced:
+        return ["*Share price: the exchange's price files on hand do not cover these dates.*", ""]
+    A = []
+    upto = (c.get("listing") or {}).get("as_of") or dt.date.today().isoformat()
+    span = T.price_span(c["symbol"], priced[0]["date"], upto)
+    if span:
+        A.append(f"**Share price over the change:** ₹{span['from'][1]:,.2f} on {span['from'][0]}, the last close before the first step → "
+                 f"₹{span['to'][1]:,.2f} on {span['to'][0]}: **{_pct(span['change_pct'])}**"
+                 + (f" (Nifty 500 {_pct(span['index_change_pct'])} over the same days)" if span.get("index_change_pct") is not None else "") + "."
+                 + ("†" if span.get("breaks") else ""))
+    adjusted = sorted({n for r in priced for n in r["px"].get("adjusted") or []} | set((span or {}).get("adjusted") or []))
+    breaks = sorted({n for r in priced for n in r["px"].get("breaks") or []} | set((span or {}).get("breaks") or []))
+    if adjusted:
+        A.append(f"*The moves allow for: {'; '.join(adjusted)}. The prices shown are the closes as they traded on each date.*")
+    if breaks:
+        A.append(f"*† {'; '.join(breaks)} fell between these two prices: they are not directly comparable.*")
+    return [x for a in A for x in (a, "")]
+
+
 def structure_block(c: dict, full: bool = False) -> list[str]:
     """How one change of ownership was put together: what happened, the
     legs, then ONE timeline — the documents' dated steps and, in italics,
@@ -1902,32 +1962,30 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
         if waits:
             A += ["*Still pending:* " + "; ".join(waits) + ".", ""]
     steps = st.get("timeline") or []
-    rows = [{**r, "src": "doc"} for r in (steps if full else key_steps(steps))]
-    if not rows:                                         # no step-by-step reading: the dates the ownership reading gave
-        rows = [{"date": d["date"], "event": d.get("event", "event"), "src": "doc"} for d in o.get("dates") or []]
-    rows += [{**r, "src": "exchange"} for r in o.get("exchange_events") or []]
-    rows.sort(key=lambda r: (r["date"], r["src"] != "doc"))
+    rows = timeline_rows(c, full)
     if rows:
-        A += ["| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |",
-              "|---|---|---|---:|---:|---:|---:|---|"]
+        A += ["| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | "
+              "Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |",
+              "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|"]
         ctrl = ""
         for r in rows:
+            px = f"{_px_cell(r['px'])} | {_move_cell(r['px'], 'day_pct')} | {_move_cell(r['px'], 'since_prev_pct')}"
             if r["src"] == "doc":
                 who = r.get("who_controls") or ""
                 ev = _fit(r["event"], 240) + (f" **Control: {_fit(who, 70)}.**" if who and (full or _who(who) != ctrl) else "")
                 ctrl = _who(who) or ctrl
-                A.append(f"| {r['date']} | {ev} | {_moved(r.get('moved'))} | {_amount(r.get('price')) if _clean(r.get('price')) else '—'} | "
+                A.append(f"| {r['date']} | {ev} | {_moved(r.get('moved'))} | {_amount(r.get('price')) if _clean(r.get('price')) else '—'} | {px} | "
                          f"{_hold(r.get('incoming_owner_holds'))} | {_hold(r.get('outgoing_owner_holds'))} | {_hold(r.get('promoter_group_holds'))} | "
                          f"{_fit(r.get('source') or 'filings', 70)} |")
             else:
                 A.append(f"| {r['date']} | *{_fit(r['event'], 200)}*" + (f" *— holds {r['holder_after']} after*" if r.get("holder_after") else "")
-                         + f" | {_moved(r.get('moved'))} | {_amount(r['price']) if r.get('price') else '—'} | — | — | "
+                         + f" | {_moved(r.get('moved'))} | {_amount(r['price']) if r.get('price') else '—'} | {px} | — | — | "
                          f"{('**' + r['promoter_group_holds'] + '**') if r.get('promoter_group_holds') else '—'} | *{r['kind']}* |")
         n_doc = len([r for r in rows if r["src"] == "doc"])
         if not full and len(steps) > n_doc:
             A += ["", f"*{len(steps) - n_doc} other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; "
                       f"the complete timeline is in [{c['symbol']}]({_link(c['symbol'])}).*"]
-        A += [""]
+        A += [""] + price_notes(c, rows)
     if st.get("before") or st.get("after"):
         A += [f"**Before:** {st.get('before') or 'not stated'}", "", f"**After:** {st.get('after') or 'not stated'}", ""]
     if st.get("still_to_come") and st["still_to_come"].lower() != "none":
@@ -2168,7 +2226,11 @@ def render_report(record: dict) -> str:
           "For each company above: what is happening, the legs of the deal, then one timeline of what happened when and what it did to the "
           "holdings. Rows in plain type are the documents' own dated steps; rows in *italics* are the exchange's record of the same change — "
           "the quarter-end promoter holding from NSE's shareholding register (in bold), Regulation 29 disclosures, and bulk or block deals. "
-          "A holding is shown only where the documents or the exchange state it; a dash means they do not.", ""]
+          "A holding is shown only where the documents or the exchange state it; a dash means they do not.", "",
+          "Beside every date is **the share price**: the NSE close on that date (the next session's, and which, when the market was shut "
+          "that day), **the move on the day** against the previous session's close, and **the move since the previous step** of the "
+          "timeline. \"Deal price\" is the price of the transaction itself. Moves allow for splits and bonuses in between, and say so "
+          "under the table; a demerger in between is marked †. A dash means the date is in the future or outside the price files.", ""]
     for c in own:
         A += structure_block(c)
 
@@ -2351,6 +2413,25 @@ def write_csv(path: Path, rows: list[dict]) -> None:
         w.writerows(rows)
 
 
+def timeline_csv_rows(cos: list[dict]) -> list[dict]:
+    """Every dated step of every reported ownership change, with the share price beside it."""
+    out = []
+    for c in cos:
+        if not own_in_scope(c):
+            continue
+        for r in timeline_rows(c, full=True):
+            px = r.get("px") or {}
+            out.append({"symbol": c["symbol"], "company": c["company"], "date": r["date"], "from": "documents" if r["src"] == "doc" else "exchange",
+                        "event": r.get("event", ""), "shares_moved": _moved(r.get("moved")), "deal_price": _amount(r.get("price")) if _clean(r.get("price")) else "",
+                        "price_session": px.get("session", ""), "share_price_close": px.get("close", ""),
+                        "move_on_the_day_pct": "" if px.get("day_pct") is None else px["day_pct"],
+                        "move_since_previous_step_pct": "" if px.get("since_prev_pct") is None else px["since_prev_pct"],
+                        "adjusted_for": "; ".join(px.get("adjusted") or []), "not_comparable": "; ".join(px.get("breaks") or []),
+                        "incoming_owner_holds": _hold(r.get("incoming_owner_holds")) if r["src"] == "doc" else "",
+                        "promoter_group_holds": r.get("promoter_group_holds", ""), "source": r.get("source") or r.get("kind", "")})
+    return out
+
+
 def finish(record: dict) -> str:
     cos = record["companies"]
     for c in cos:
@@ -2367,6 +2448,7 @@ def finish(record: dict) -> str:
     write_csv(CHANGES_CSV, seat_rows(cos))
     write_csv(OWNERSHIP_CSV, own_rows(cos))
     write_csv(CANDIDATES_CSV, candidate_rows(cos))
+    write_csv(TIMELINE_CSV, timeline_csv_rows(cos))
     return md
 
 

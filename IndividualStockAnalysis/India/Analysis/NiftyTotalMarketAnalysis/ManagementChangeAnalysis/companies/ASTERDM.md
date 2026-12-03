@@ -38,18 +38,20 @@
 |---|---|---|---:|---:|---:|---:|---|
 | scheme of arrangement | Aster DM (new shares issued) | Blackstone (BCP Asia II Topco IV) | — | 29.71% | — | — | completed |
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **40.39%** | *NSE shareholding register* |
-| 2026-03-10 | Aster DM shareholders approved the scheme of amalgamation with Quality Care India. **Control: Moopen family.** | — | — | — | 40.39% | 40.39% | Exchange filing, 1 July 2026 |
-| 2026-06-19 | The NCLT approved the scheme of amalgamation. **Control: Moopen family.** | — | — | — | 40.39% | 40.39% | Exchange filing, 1 July 2026 |
-| 2026-06-26 | Aster DM and Quality Care India filed e-Form INC-28 with the Registrar of Companies, Telangana. **Control: Moopen family.** | — | — | — | 40.39% | 40.39% | Exchange filing, 1 July 2026 |
-| 2026-07-01 | The scheme became effective, BCP Asia II Topco IV was categorised as a promoter, and the amended MoA and AoA took effect. **Control: Moopen family and Blackstone.** | — | — | — | — | — | Exchange filing, 1 July 2026 |
-| 2026-07-13 | The shareholding register showed promoter and promoter group at 53.72% after the scheme shares were issued. **Control: Moopen family and Blackstone.** | — | — | 29.71% | 24.01% | 53.72% | NSE shareholding register, 13 July 2026 |
-| 2026-07-13 | *Promoter-and-group holding at the quarter end (was 40.39%)* | — | — | — | — | **53.72%** | *NSE shareholding register* |
-| 2026-07-15 | *BCP Asia II Topco IV Pte. Ltd. (promoter) acquired via others, trades of 13-JUL-2026 to 13-JUL-2026* *— holds 29.71% after* | 28.11% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group at 53.79%. **Control: Moopen family and Blackstone.** | — | — | — | — | 53.79% | NSE shareholding register, 30 September 2026 |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 53.72%)* | — | — | — | — | **53.79%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹626.95 | +0.6% | — | — | — | **40.39%** | *NSE shareholding register* |
+| 2026-03-10 | Aster DM shareholders approved the scheme of amalgamation with Quality Care India. **Control: Moopen family.** | — | — | ₹665.50 | +1.1% | +6.2% | — | 40.39% | 40.39% | Exchange filing, 1 July 2026 |
+| 2026-06-19 | The NCLT approved the scheme of amalgamation. **Control: Moopen family.** | — | — | ₹809.40 | +2.6% | +21.6% | — | 40.39% | 40.39% | Exchange filing, 1 July 2026 |
+| 2026-06-26 | Aster DM and Quality Care India filed e-Form INC-28 with the Registrar of Companies, Telangana. **Control: Moopen family.** | — | — | ₹765.70 (next session, 2026-06-29) | −0.4% | −5.4% | — | 40.39% | 40.39% | Exchange filing, 1 July 2026 |
+| 2026-07-01 | The scheme became effective, BCP Asia II Topco IV was categorised as a promoter, and the amended MoA and AoA took effect. **Control: Moopen family and Blackstone.** | — | — | ₹776.00 | −1.1% | +1.4% | — | — | — | Exchange filing, 1 July 2026 |
+| 2026-07-13 | The shareholding register showed promoter and promoter group at 53.72% after the scheme shares were issued. **Control: Moopen family and Blackstone.** | — | — | ₹814.90 | +0.7% | +5.0% | 29.71% | 24.01% | 53.72% | NSE shareholding register, 13 July 2026 |
+| 2026-07-13 | *Promoter-and-group holding at the quarter end (was 40.39%)* | — | — | ₹814.90 | +0.7% | +5.0% | — | — | **53.72%** | *NSE shareholding register* |
+| 2026-07-15 | *BCP Asia II Topco IV Pte. Ltd. (promoter) acquired via others, trades of 13-JUL-2026 to 13-JUL-2026* *— holds 29.71% after* | 28.11% of the capital | — | ₹824.60 | +1.4% | +1.2% | — | — | — | *Reg 29 disclosure* |
+| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group at 53.79%. **Control: Moopen family and Blackstone.** | — | — | ₹697.15 | −5.0% | −15.5% | — | — | 53.79% | NSE shareholding register, 30 September 2026 |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 53.72%)* | — | — | ₹697.15 | −5.0% | −15.5% | — | — | **53.79%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹623.35 on 2025-09-29, the last close before the first step → ₹738.60 on 2026-12-01: **+18.5%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Moopen family (promoter and promoter group) held 40.39%, unchanged from 30 September 2025 to 30 June 2026. Blackstone was not a promoter. Public holding: not stated.
 

@@ -15,6 +15,7 @@
 | E9 Ownership timelines vs NSE's register | 23 of 24 read step by step; 23 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 20, differs at 0 |
 | E10 Listed and trading | 170 of 170 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 1 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
 | E11 Final holdings and the route of acquisition | 23 of 24 ownership changes state the final holding of every side; 24 state the route; the new promoter group agrees with NSE's register (within two points) at 15, differs at 2; a route of 'open offer' and an open-offer filing disagree at 3; 0 companies not yet reviewed |
+| E12 Share prices beside the timelines | 393 of 403 dated steps carry a price (10 are dates after the last price file, 0 others have none); 222 session closes compared with a second source (_all_daily_long.csv): 222 agree within 1%, 0 differ (0 companies not yet reviewed) |
 
 **Hard failures:** none.
 
@@ -270,3 +271,9 @@ Each ownership change states what the outgoing and the new promoter hold at the 
 | **STARCEMENT** | in progress | 6.05% | — | 52.06% | 52.06% | 58.11% (2026-09-30) | — | yes | Reclassification | no | — |
 | **SUNPHARMA** | completed | 1.8% | — | 52.68% | 52.68% | 52.68% (2026-09-30) | 0.0 | yes | Reclassification | no | — |
 | **VIPIND** | completed | — | 22.92% | 17.11% | 40.03% | 42.35% (2026-09-30) | 2.32 | yes | Share purchase (buyout) + Block / bulk deal + Open offer | no ≠ route | Read 2026-12-02: the open offer followed the July 2025 agreement, before the window; the 2.32-point gap to the register is other promoter-group holders outside the two named (42.35% in total, as the basis line says). |
+
+## E12 — the share prices beside the timelines
+
+The price beside each step is the NSE close from the exchange's own daily price file, read under the symbol the company carried on that day. It is compared here with a second, independent source where that source has the same session — Yahoo's daily bars, fetched for the volume skill. A difference usually means a split or bonus after the second source was fetched (it restates earlier prices; the exchange file does not).
+
+No session differs by more than 1%.

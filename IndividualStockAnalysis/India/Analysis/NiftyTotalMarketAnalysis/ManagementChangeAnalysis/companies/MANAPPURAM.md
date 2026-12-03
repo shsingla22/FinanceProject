@@ -44,28 +44,30 @@
 
 *Still pending:* warrants (Bain Capital (BC Asia XIV)): waits on Bain exercising and converting the warrants into shares.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-03-20 | Bain, the company and the Nandakumar family signed the subscription and shareholders' agreements, and the open offer was publicly announced. **Control: Nandakumar family.** | — | ₹236 | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
-| 2025-03-27 | The detailed public statement for the open offer was published. **Control: Nandakumar family.** | — | — | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
-| 2025-04-04 | The draft letter of offer for the open offer was issued. **Control: Nandakumar family.** | — | — | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
-| 2025-04-16 | Shareholders approved the amended articles of association and the special rights of Bain and the Nandakumars. **Control: Nandakumar family.** | — | — | — | — | — | Board outcome, 5 May 2026 |
-| 2025-08-27 | The company intimated RBI approval for change in management of Asirvad Micro Finance and Manappuram Home Finance. **Control: Nandakumar family.** | — | — | — | — | — | Company clarification, 9 January 2026 |
-| 2025-09-12 | SEBI issued its observation letter on the open offer. **Control: Nandakumar family.** | — | — | — | — | — | Kotak update, 20 September 2025 |
-| 2025-09-17 | The company intimated RBI approval for change in management of Manappuram Finance. **Control: Nandakumar family.** | — | — | — | — | — | Company clarification, 9 January 2026 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **35.25%** | *NSE shareholding register* |
-| 2026-01-09 | The company denied a news report of a regulatory delay and said RBI's final change-of-control approval was pending. **Control: Nandakumar family.** | — | — | 0% | 35.25% | 35.25% | Company clarification, 9 January 2026 |
-| 2026-02-13 | RBI gave final approval for Bain to acquire control and up to 41.66% of Manappuram Finance, with conditions. **Control: Nandakumar family.** | — | — | 0% | 35.25% | 35.25% | Company intimation, 14 February 2026 |
-| 2026-03-18 | RBI gave final approval for the indirect change of control of Asirvad and Manappuram Home Finance, completing all statutory approvals. **Control: Nandakumar family.** | — | — | 0% | 35.25% | 35.25% | Company intimation, 18 March 2026 |
-| 2026-03-25 | The letter of offer for the open offer was issued. **Control: Nandakumar family.** | — | — | 0% | 35.25% | 35.25% | Regulation 18(6) disclosure, 28 March 2026 |
-| 2026-03-27 | The company allotted Bain 92,901,373 shares and 92,901,373 warrants, held in escrow without voting rights until the open offer completed. **Control: Nandakumar family.** | 92,901,373 shares (9.89%) | ₹236 | 9.89% | 31.77% | 31.77% | Regulation 18(6) disclosure, 28 March 2026 |
-| 2026-03-27 | *Promoter-and-group holding at the quarter end (was 35.25%)* | — | — | — | — | **31.77%** | *NSE shareholding register* |
-| 2026-03-28 | Bain filed its takeover-regulations disclosure of the allotment, showing 9.89% of current capital and 18.00% fully diluted. **Control: Nandakumar family.** | — | — | 9.89% | 31.77% | 31.77% | Regulation 18(6) disclosure, 28 March 2026 |
-| 2026-04-20 | The open offer tendering period closed with nil tenders. **Control: Nandakumar family.** | — | ₹236 | 9.89% | 31.77% | 31.77% | Company intimation, 21 April 2026 |
-| 2026-04-21 | The shareholders' agreement took effect; Bain acquired control and became a promoter alongside the Nandakumar family. **Control: Nandakumar family and Bain Capital jointly.** | — | — | 9.89% | 31.77% | — | Company intimation, 21 April 2026 |
-| 2026-05-05 | The board noted Bain's promoter status, seated two Bain nominees, replaced six independent directors and called an EGM. **Control: Nandakumar family and Bain Capital jointly.** | — | — | — | — | — | Board outcome, 5 May 2026 |
-| 2026-06-30 | The quarter-end shareholding register showed promoter and promoter group at 41.66%. **Control: Nandakumar family and Bain Capital jointly.** | — | — | — | — | 41.66% | NSE shareholding register, 30 June 2026 |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 31.77%)* | — | — | — | — | **41.66%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-03-20 | Bain, the company and the Nandakumar family signed the subscription and shareholders' agreements, and the open offer was publicly announced. **Control: Nandakumar family.** | — | ₹236 | ₹217.50 | +1.7% | — | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
+| 2025-03-27 | The detailed public statement for the open offer was published. **Control: Nandakumar family.** | — | — | ₹232.83 | +0.3% | +7.0% | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
+| 2025-04-04 | The draft letter of offer for the open offer was issued. **Control: Nandakumar family.** | — | — | ₹232.83 | −0.7% | +0.0% | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
+| 2025-04-16 | Shareholders approved the amended articles of association and the special rights of Bain and the Nandakumars. **Control: Nandakumar family.** | — | — | ₹226.82 | +0.3% | −2.6% | — | — | — | Board outcome, 5 May 2026 |
+| 2025-08-27 | The company intimated RBI approval for change in management of Asirvad Micro Finance and Manappuram Home Finance. **Control: Nandakumar family.** | — | — | ₹263.00 (next session, 2025-08-28) | −1.5% | +15.9% | — | — | — | Company clarification, 9 January 2026 |
+| 2025-09-12 | SEBI issued its observation letter on the open offer. **Control: Nandakumar family.** | — | — | ₹291.20 | +1.4% | +10.7% | — | — | — | Kotak update, 20 September 2025 |
+| 2025-09-17 | The company intimated RBI approval for change in management of Manappuram Finance. **Control: Nandakumar family.** | — | — | ₹292.85 | −1.1% | +0.6% | — | — | — | Company clarification, 9 January 2026 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹280.80 | −0.7% | −4.1% | — | — | **35.25%** | *NSE shareholding register* |
+| 2026-01-09 | The company denied a news report of a regulatory delay and said RBI's final change-of-control approval was pending. **Control: Nandakumar family.** | — | — | ₹285.85 | −7.6% | +1.8% | 0% | 35.25% | 35.25% | Company clarification, 9 January 2026 |
+| 2026-02-13 | RBI gave final approval for Bain to acquire control and up to 41.66% of Manappuram Finance, with conditions. **Control: Nandakumar family.** | — | — | ₹302.65 | −1.9% | +5.9% | 0% | 35.25% | 35.25% | Company intimation, 14 February 2026 |
+| 2026-03-18 | RBI gave final approval for the indirect change of control of Asirvad and Manappuram Home Finance, completing all statutory approvals. **Control: Nandakumar family.** | — | — | ₹270.00 | +5.1% | −10.8% | 0% | 35.25% | 35.25% | Company intimation, 18 March 2026 |
+| 2026-03-25 | The letter of offer for the open offer was issued. **Control: Nandakumar family.** | — | — | ₹262.35 | +3.8% | −2.8% | 0% | 35.25% | 35.25% | Regulation 18(6) disclosure, 28 March 2026 |
+| 2026-03-27 | The company allotted Bain 92,901,373 shares and 92,901,373 warrants, held in escrow without voting rights until the open offer completed. **Control: Nandakumar family.** | 92,901,373 shares (9.89%) | ₹236 | ₹253.95 | −3.2% | −3.2% | 9.89% | 31.77% | 31.77% | Regulation 18(6) disclosure, 28 March 2026 |
+| 2026-03-27 | *Promoter-and-group holding at the quarter end (was 35.25%)* | — | — | ₹253.95 | −3.2% | −3.2% | — | — | **31.77%** | *NSE shareholding register* |
+| 2026-03-28 | Bain filed its takeover-regulations disclosure of the allotment, showing 9.89% of current capital and 18.00% fully diluted. **Control: Nandakumar family.** | — | — | ₹251.10 (next session, 2026-03-30) | −1.1% | −1.1% | 9.89% | 31.77% | 31.77% | Regulation 18(6) disclosure, 28 March 2026 |
+| 2026-04-20 | The open offer tendering period closed with nil tenders. **Control: Nandakumar family.** | — | ₹236 | ₹269.10 | +0.1% | +7.2% | 9.89% | 31.77% | 31.77% | Company intimation, 21 April 2026 |
+| 2026-04-21 | The shareholders' agreement took effect; Bain acquired control and became a promoter alongside the Nandakumar family. **Control: Nandakumar family and Bain Capital jointly.** | — | — | ₹281.80 | +4.7% | +4.7% | 9.89% | 31.77% | — | Company intimation, 21 April 2026 |
+| 2026-05-05 | The board noted Bain's promoter status, seated two Bain nominees, replaced six independent directors and called an EGM. **Control: Nandakumar family and Bain Capital jointly.** | — | — | ₹307.25 | +0.7% | +9.0% | — | — | — | Board outcome, 5 May 2026 |
+| 2026-06-30 | The quarter-end shareholding register showed promoter and promoter group at 41.66%. **Control: Nandakumar family and Bain Capital jointly.** | — | — | ₹324.20 | +2.8% | +5.5% | — | — | 41.66% | NSE shareholding register, 30 June 2026 |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 31.77%)* | — | — | ₹324.20 | +2.8% | +5.5% | — | — | **41.66%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹213.92 on 2025-03-19, the last close before the first step → ₹265.10 on 2026-12-01: **+23.9%** (Nifty 500 +16.2% over the same days).
 
 **Before:** Nandakumar family and promoter group 35.25%; Bain Capital nil; public shareholders not stated.
 

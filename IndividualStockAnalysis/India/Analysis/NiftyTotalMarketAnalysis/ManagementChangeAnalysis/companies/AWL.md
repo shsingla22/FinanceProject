@@ -45,21 +45,23 @@
 
 *Still pending:* reclassification of promoters (public category): waits on No-objection of NSE and BSE; other (AWL shareholders): waits on Shareholder approval of amended Articles of Association.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-07-17 | Adani Enterprises, Adani Commodities and Lence signed a share purchase agreement for 11% to 20% of AWL at ₹275 a share. **Control: Adani Group and Wilmar jointly.** | — | ₹275 | 43.94% | 20% | — | AWL disclosure, 19 Nov 2025 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **63.94%** | *NSE shareholding register* |
-| 2025-11-19 | Adani Commodities sold 13% of AWL to Lence by off-market transfer. **Control: Wilmar (sole).** | 168,958,219 shares (13%) | ₹275 | 56.94% | 7% | — | AWL disclosure, 19 Nov 2025 |
-| 2025-11-19 | Adani Enterprises, Adani Commodities, Lence and AWL signed a termination agreement ending the shareholders' agreement; Lence acquired sole control. **Control: Wilmar (sole).** | — | — | 56.94% | 7% | — | AWL disclosure, 19 Nov 2025 |
-| 2025-11-21 | Adani Commodities sold its remaining 7.00% in a bulk deal on the stock exchange and exited AWL completely. **Control: Wilmar (sole).** | 90,977,502 shares (7%) | — | 56.94% | 0% | 56.94% | AWL disclosure, 21 Nov 2025 |
-| 2025-11-21 | Adani Commodities and Adani Enterprises asked AWL's board to reclassify the Adani Group from promoter to public. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 21 Nov 2025 |
-| 2025-11-24 | AWL's board approved the Adani Group's request to be reclassified from promoter to public, subject to stock exchange no-objection. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 24 Nov 2025 |
-| 2025-11-24 | AWL's board approved amended Articles of Association, as agreed in the share purchase agreement, subject to shareholder approval. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 24 Nov 2025 |
-| 2025-11-27 | AWL applied to NSE and BSE to reclassify the Adani Group entities from promoter to public. **Control: Wilmar (sole).** | — | — | 56.94% | 0% | 56.94% | AWL disclosure, 27 Nov 2025 |
-| 2025-11-28 | *Adani Commodities LLP (promoter) sold via others, trades of 21-NOV-2025 to 21-NOV-2025* *— holds 0% after* | 7% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-18 | *Adani Commodities LLP (promoter) sold via others, trades of 19-NOV-2025 to 19-NOV-2025* *— holds 7% after* | 13% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-18 | *Lence Pte. Ltd. (promoter) acquired via others, trades of 19-NOV-2025 to 19-NOV-2025* *— holds 56.94% after* | 13% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 63.94%)* | — | — | — | — | **56.94%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-07-17 | Adani Enterprises, Adani Commodities and Lence signed a share purchase agreement for 11% to 20% of AWL at ₹275 a share. **Control: Adani Group and Wilmar jointly.** | — | ₹275 | ₹278.30 | +6.1% | — | 43.94% | 20% | — | AWL disclosure, 19 Nov 2025 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹261.55 | +0.1% | −6.0% | — | — | **63.94%** | *NSE shareholding register* |
+| 2025-11-19 | Adani Commodities sold 13% of AWL to Lence by off-market transfer. **Control: Wilmar (sole).** | 168,958,219 shares (13%) | ₹275 | ₹275.80 | +2.5% | +5.5% | 56.94% | 7% | — | AWL disclosure, 19 Nov 2025 |
+| 2025-11-19 | Adani Enterprises, Adani Commodities, Lence and AWL signed a termination agreement ending the shareholders' agreement; Lence acquired sole control. **Control: Wilmar (sole).** | — | — | ₹275.80 | +2.5% | +5.5% | 56.94% | 7% | — | AWL disclosure, 19 Nov 2025 |
+| 2025-11-21 | Adani Commodities sold its remaining 7.00% in a bulk deal on the stock exchange and exited AWL completely. **Control: Wilmar (sole).** | 90,977,502 shares (7%) | — | ₹274.10 | −1.0% | −0.6% | 56.94% | 0% | 56.94% | AWL disclosure, 21 Nov 2025 |
+| 2025-11-21 | Adani Commodities and Adani Enterprises asked AWL's board to reclassify the Adani Group from promoter to public. **Control: Wilmar (sole).** | — | — | ₹274.10 | −1.0% | −0.6% | 56.94% | 0% | 56.94% | AWL disclosure, 21 Nov 2025 |
+| 2025-11-24 | AWL's board approved the Adani Group's request to be reclassified from promoter to public, subject to stock exchange no-objection. **Control: Wilmar (sole).** | — | — | ₹277.60 | +1.3% | +1.3% | 56.94% | 0% | 56.94% | AWL disclosure, 24 Nov 2025 |
+| 2025-11-24 | AWL's board approved amended Articles of Association, as agreed in the share purchase agreement, subject to shareholder approval. **Control: Wilmar (sole).** | — | — | ₹277.60 | +1.3% | +1.3% | 56.94% | 0% | 56.94% | AWL disclosure, 24 Nov 2025 |
+| 2025-11-27 | AWL applied to NSE and BSE to reclassify the Adani Group entities from promoter to public. **Control: Wilmar (sole).** | — | — | ₹261.35 | −1.1% | −5.8% | 56.94% | 0% | 56.94% | AWL disclosure, 27 Nov 2025 |
+| 2025-11-28 | *Adani Commodities LLP (promoter) sold via others, trades of 21-NOV-2025 to 21-NOV-2025* *— holds 0% after* | 7% of the capital | — | ₹259.00 | −0.9% | −0.9% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-18 | *Adani Commodities LLP (promoter) sold via others, trades of 19-NOV-2025 to 19-NOV-2025* *— holds 7% after* | 13% of the capital | — | ₹239.25 | −0.9% | −7.6% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-18 | *Lence Pte. Ltd. (promoter) acquired via others, trades of 19-NOV-2025 to 19-NOV-2025* *— holds 56.94% after* | 13% of the capital | — | ₹239.25 | −0.9% | −7.6% | — | — | — | *Reg 29 disclosure* |
+| 2025-12-31 | *Promoter-and-group holding at the quarter end (was 63.94%)* | — | — | ₹237.30 | −1.1% | −0.8% | — | — | **56.94%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹262.35 on 2025-07-16, the last close before the first step → ₹168.82 on 2026-12-01: **−35.6%** (Nifty 500 +3.3% over the same days).
 
 **Before:** Adani Group (Adani Commodities) 20% and Wilmar (Lence) 43.94%, with joint control; promoters in total 63.94% at 30 September 2025. Public holding: not stated.
 

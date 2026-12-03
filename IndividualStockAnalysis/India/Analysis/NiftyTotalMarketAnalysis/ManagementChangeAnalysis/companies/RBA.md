@@ -47,41 +47,43 @@
 
 *Still pending:* warrants (Lenexis Foodworks): waits on Lenexis exercising warrants within 18 months of allotment.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **11.27%** | *NSE shareholding register* |
-| 2026-01-20 | RBA's board approved the preferential issue of shares and warrants to Inspira, a higher authorised capital, new articles and an EGM. **Control: Everstone (QSR Asia).** | — | ₹70 | 0% | 11.26% | 11.26% | Board meeting outcome, 20 Jan 2026 |
-| 2026-01-20 | Inspira signed the subscription agreement with RBA and the share purchase agreement with Everstone's QSR Asia for its 11.26% stake. **Control: Everstone (QSR Asia).** | — | ₹70 | 0% | 11.26% | 11.26% | Board meeting outcome, 20 Jan 2026 |
-| 2026-01-20 | Inspira announced a mandatory open offer for up to 208,061,717 shares, 26.00% of expanded voting capital, at ₹70. **Control: Everstone (QSR Asia).** | — | ₹70 | 0% | 11.26% | 11.26% | Public Announcement, 20 Jan 2026 |
-| 2026-01-22 | The EGM notice for the preferential issue was dispatched to shareholders. | — | — | — | — | — | EGM corrigendum, 6 Feb 2026 |
-| 2026-01-28 | The detailed public statement for the open offer, dated 27 January, was published in newspapers. | — | ₹70 | — | — | — | Detailed Public Statement, 28 Jan 2026 |
-| 2026-02-03 | The board revised the proposed articles amendments and the special rights to be granted to Inspira on closing. | — | — | — | — | — | Board meeting outcome, 3 Feb 2026 |
-| 2026-02-04 | The draft letter of offer was filed with SEBI. | — | — | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-02-06 | RBA issued a corrigendum to the EGM notice with added preferential-issue details sought by BSE. | — | — | 0% | 11.26% | 11.26% | EGM corrigendum, 6 Feb 2026 |
-| 2026-02-13 | The EGM put the capital increase, preferential issue and new articles to shareholders; voting results were to be filed separately. | — | ₹70 | — | — | — | EGM proceedings, 13 Feb 2026 |
-| 2026-02-18 | The last date for a competing offer passed with no competing offer made. | — | — | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-02-27 | BSE and NSE gave in-principle approval for the issue of shares and warrants. | — | — | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-04-30 | SEBI issued its final observations on the draft letter of offer. | — | — | — | — | — | CCI approval intimation, 20 May 2026 |
-| 2026-05-11 | SEBI extended the open-offer timelines, subject to Inspira paying interest to shareholders for the delay. | — | — | — | — | — | CCI approval intimation, 20 May 2026 |
-| 2026-05-20 | The Competition Commission of India approved the transaction, the last required statutory approval. | — | — | — | — | — | CCI approval intimation, 20 May 2026 |
-| 2026-05-22 | Identified date for deciding which public shareholders are sent the letter of offer. | — | — | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-05-26 | The letter of offer was issued, at ₹70 plus ₹0.39 interest per share for up to 26.00%. | — | ₹70 | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-06-02 | RBA's Fund Raising Committee allotted 128,571,428 shares and 85,714,285 warrants to Inspira's four acquirers, almost all to Lenexis Foodworks. **Control: Everstone (QSR Asia).** | 128,571,428 shares (16.07%) | ₹70 | — | 9.22% | 9.22% | Board outcome, 7 Jul 2026; NSE register |
-| 2026-06-02 | *Promoter-and-group holding at the quarter end (was 11.26%)* | — | — | — | — | **9.22%** | *NSE shareholding register* |
-| 2026-06-05 | The pre-offer advertisement and corrigendum, dated 4 June, was published in newspapers. | — | ₹70 | — | — | — | Pre-offer advertisement, 5 Jun 2026 |
-| 2026-06-08 | The open offer's tendering period was scheduled to open on this date. | — | ₹70 | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-06-19 | The open offer's tendering period was scheduled to close on this date. | — | ₹70 | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-06-30 | The quarter-end shareholding register showed the promoter group, still only Everstone's entities, at 9.22%. | — | — | — | 9.22% | 9.22% | NSE shareholding register |
-| 2026-07-06 | The open offer was completed; the number of shares tendered and accepted is not stated. | — | ₹70 | — | — | — | Reclassification intimation, 7 Jul 2026 |
-| 2026-07-07 | Everstone's QSR Asia transferred its entire 65,623,091 shares to Inspira's acquirers, completing the share purchase agreement. **Control: Inspira Global (Lenexis Foodworks).** | 65,623,091 shares (11.26%) | ₹70 | 41.78% | 0% | 41.78% | Board outcome; press release, 7 Jul 2026 |
-| 2026-07-07 | Inspira's acquirers and Inspira Agro Trading acquired control and were classified as promoters of RBA. **Control: Inspira Global (Lenexis Foodworks).** | — | — | 41.78% | 0% | 41.78% | Board meeting outcome, 7 Jul 2026 |
-| 2026-07-07 | QSR Asia and F&B Asia Ventures ceased to be promoters and were reclassified as public shareholders. **Control: Inspira Global (Lenexis Foodworks).** | — | — | 41.78% | 0% | 41.78% | Reclassification intimation, 7 Jul 2026 |
-| 2026-07-07 | Three non-executive directors resigned; Madhusudan Agrawal became Chairman and Aayush Agrawal joined the board as Inspira's nominees. **Control: Inspira Global (Lenexis Foodworks).** | — | — | 41.78% | 0% | 41.78% | Board meeting outcome, 7 Jul 2026 |
-| 2026-07-09 | The post-offer advertisement, dated 8 July, was published in newspapers. | — | — | — | — | — | Post-offer advertisement, 9 Jul 2026 |
-| 2026-07-09 | *QSR Asia pte Ltd (promoter) sold via others, trades of 07-JUL-2026 to 07-JUL-2026* *— holds 0% after* | 9.22% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-08-20 | The AGM, chaired by Madhusudan Agrawal, put the appointment of both Agrawals as directors to shareholders; results were to be filed separately. **Control: Inspira Global (Lenexis Foodworks).** | — | — | — | — | — | AGM proceedings, 20 Aug 2026 |
-| 2026-09-30 | The quarter-end shareholding register showed the promoter group, now Inspira, at 41.73%. | — | — | 41.73% | — | 41.73% | NSE shareholding register |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 9.22%)* | — | — | — | — | **41.73%** | *NSE shareholding register* |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹76.97 | −1.1% | — | — | — | **11.27%** | *NSE shareholding register* |
+| 2026-01-20 | RBA's board approved the preferential issue of shares and warrants to Inspira, a higher authorised capital, new articles and an EGM. **Control: Everstone (QSR Asia).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board meeting outcome, 20 Jan 2026 |
+| 2026-01-20 | Inspira signed the subscription agreement with RBA and the share purchase agreement with Everstone's QSR Asia for its 11.26% stake. **Control: Everstone (QSR Asia).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board meeting outcome, 20 Jan 2026 |
+| 2026-01-20 | Inspira announced a mandatory open offer for up to 208,061,717 shares, 26.00% of expanded voting capital, at ₹70. **Control: Everstone (QSR Asia).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Public Announcement, 20 Jan 2026 |
+| 2026-01-22 | The EGM notice for the preferential issue was dispatched to shareholders. | — | — | ₹64.49 | +0.2% | +1.3% | — | — | — | EGM corrigendum, 6 Feb 2026 |
+| 2026-01-28 | The detailed public statement for the open offer, dated 27 January, was published in newspapers. | — | ₹70 | ₹64.11 | −0.3% | −0.6% | — | — | — | Detailed Public Statement, 28 Jan 2026 |
+| 2026-02-03 | The board revised the proposed articles amendments and the special rights to be granted to Inspira on closing. | — | — | ₹63.32 | −0.1% | −1.2% | — | — | — | Board meeting outcome, 3 Feb 2026 |
+| 2026-02-04 | The draft letter of offer was filed with SEBI. | — | — | ₹63.32 | +0.0% | +0.0% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-02-06 | RBA issued a corrigendum to the EGM notice with added preferential-issue details sought by BSE. | — | — | ₹64.28 | −0.0% | +1.5% | 0% | 11.26% | 11.26% | EGM corrigendum, 6 Feb 2026 |
+| 2026-02-13 | The EGM put the capital increase, preferential issue and new articles to shareholders; voting results were to be filed separately. | — | ₹70 | ₹64.11 | +0.0% | −0.3% | — | — | — | EGM proceedings, 13 Feb 2026 |
+| 2026-02-18 | The last date for a competing offer passed with no competing offer made. | — | — | ₹63.83 | +0.0% | −0.4% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-02-27 | BSE and NSE gave in-principle approval for the issue of shares and warrants. | — | — | ₹63.55 | −0.1% | −0.4% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-04-30 | SEBI issued its final observations on the draft letter of offer. | — | — | ₹65.36 | −0.8% | +2.9% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-11 | SEBI extended the open-offer timelines, subject to Inspira paying interest to shareholders for the delay. | — | — | ₹67.07 | −1.5% | +2.6% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-20 | The Competition Commission of India approved the transaction, the last required statutory approval. | — | — | ₹68.43 | +0.2% | +2.0% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-22 | Identified date for deciding which public shareholders are sent the letter of offer. | — | — | ₹67.70 | −0.3% | −1.1% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-05-26 | The letter of offer was issued, at ₹70 plus ₹0.39 interest per share for up to 26.00%. | — | ₹70 | ₹67.95 | −0.2% | +0.4% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-06-02 | RBA's Fund Raising Committee allotted 128,571,428 shares and 85,714,285 warrants to Inspira's four acquirers, almost all to Lenexis Foodworks. **Control: Everstone (QSR Asia).** | 128,571,428 shares (16.07%) | ₹70 | ₹68.74 | +1.2% | +1.2% | — | 9.22% | 9.22% | Board outcome, 7 Jul 2026; NSE register |
+| 2026-06-02 | *Promoter-and-group holding at the quarter end (was 11.26%)* | — | — | ₹68.74 | +1.2% | +1.2% | — | — | **9.22%** | *NSE shareholding register* |
+| 2026-06-05 | The pre-offer advertisement and corrigendum, dated 4 June, was published in newspapers. | — | ₹70 | ₹68.71 | +0.3% | −0.0% | — | — | — | Pre-offer advertisement, 5 Jun 2026 |
+| 2026-06-08 | The open offer's tendering period was scheduled to open on this date. | — | ₹70 | ₹68.69 | −0.0% | −0.0% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-06-19 | The open offer's tendering period was scheduled to close on this date. | — | ₹70 | ₹73.67 | +5.7% | +7.2% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-06-30 | The quarter-end shareholding register showed the promoter group, still only Everstone's entities, at 9.22%. | — | — | ₹79.18 | −0.8% | +7.5% | — | 9.22% | 9.22% | NSE shareholding register |
+| 2026-07-06 | The open offer was completed; the number of shares tendered and accepted is not stated. | — | ₹70 | ₹74.58 | −1.5% | −5.8% | — | — | — | Reclassification intimation, 7 Jul 2026 |
+| 2026-07-07 | Everstone's QSR Asia transferred its entire 65,623,091 shares to Inspira's acquirers, completing the share purchase agreement. **Control: Inspira Global (Lenexis Foodworks).** | 65,623,091 shares (11.26%) | ₹70 | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome; press release, 7 Jul 2026 |
+| 2026-07-07 | Inspira's acquirers and Inspira Agro Trading acquired control and were classified as promoters of RBA. **Control: Inspira Global (Lenexis Foodworks).** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board meeting outcome, 7 Jul 2026 |
+| 2026-07-07 | QSR Asia and F&B Asia Ventures ceased to be promoters and were reclassified as public shareholders. **Control: Inspira Global (Lenexis Foodworks).** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Reclassification intimation, 7 Jul 2026 |
+| 2026-07-07 | Three non-executive directors resigned; Madhusudan Agrawal became Chairman and Aayush Agrawal joined the board as Inspira's nominees. **Control: Inspira Global (Lenexis Foodworks).** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board meeting outcome, 7 Jul 2026 |
+| 2026-07-09 | The post-offer advertisement, dated 8 July, was published in newspapers. | — | — | ₹74.47 | +2.9% | +2.4% | — | — | — | Post-offer advertisement, 9 Jul 2026 |
+| 2026-07-09 | *QSR Asia pte Ltd (promoter) sold via others, trades of 07-JUL-2026 to 07-JUL-2026* *— holds 0% after* | 9.22% of the capital | — | ₹74.47 | +2.9% | +2.4% | — | — | — | *Reg 29 disclosure* |
+| 2026-08-20 | The AGM, chaired by Madhusudan Agrawal, put the appointment of both Agrawals as directors to shareholders; results were to be filed separately. **Control: Inspira Global (Lenexis Foodworks).** | — | — | ₹105.21 | +4.1% | +41.3% | — | — | — | AGM proceedings, 20 Aug 2026 |
+| 2026-09-30 | The quarter-end shareholding register showed the promoter group, now Inspira, at 41.73%. | — | — | ₹91.58 | −0.4% | −13.0% | 41.73% | — | 41.73% | NSE shareholding register |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 9.22%)* | — | — | ₹91.58 | −0.4% | −13.0% | — | — | **41.73%** | *NSE shareholding register* |
+
+**Share price over the change:** ₹77.79 on 2025-09-29, the last close before the first step → ₹89.10 on 2026-12-01: **+14.5%** (Nifty 500 +6.6% over the same days).
 
 **Before:** Everstone's QSR Asia held 11.26% as sole promoter, including one share held by nominee F&B Asia Ventures. Public shareholders held 88.74% (16 January 2026). Inspira Global held nothing.
 

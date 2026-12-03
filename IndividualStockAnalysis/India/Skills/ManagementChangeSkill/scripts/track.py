@@ -442,3 +442,192 @@ def price_since(symbol: str, announced: str, today: dt.date) -> dict:
     if ib and ia:
         out["index_change_pct"] = growth(ia[1], ib[1])
     return out
+
+
+# ------------------------------------------------- the share price on a date
+
+SYMBOL_CHANGES = INDIA / "Announcements" / "NiftyTotalMarket" / "_nse_symbol_changes.csv"
+_CHANGES: dict[str, list[tuple[str, str]]] | None = None       # {new symbol: [(effective date, old symbol)]}
+_ACTIONS: dict[str, list[dict]] | None = None                  # {symbol: [{'ex', 'purpose', 'factor' | None}]}
+_BONUS_RX = re.compile(r"\bBONUS\s*(\d+)\s*:\s*(\d+)", re.I)
+_SPLIT_RX = re.compile(r"FV\s*SPL\w*\s*FRM\s*R[SE]\.?\s*([\d.]+)\D+?TO\s*(?:R[SE]\.?)?\s*([\d.]+)", re.I)
+_BREAK_RX = re.compile(r"DEMERG|CONSOLIDAT|CAPITAL\s*RED|SCH(?:EME)?\s*(?:OF\s*)?A", re.I)
+
+
+def reset_price_caches() -> None:
+    global _CHANGES, _ACTIONS
+    _PX.clear()
+    _CHANGES = _ACTIONS = None
+
+
+def _iso_day(s: str) -> str:
+    s = (s or "").strip()
+    for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d-%b-%Y", "%d-%m-%Y"):
+        try:
+            return dt.datetime.strptime(s, fmt).date().isoformat()
+        except ValueError:
+            pass
+    return ""
+
+
+def symbol_on(symbol: str, day: str) -> str:
+    """The symbol the company traded under on `day`: NSE's own list of symbol
+    changes is walked back from today's symbol (JSWDULUX was AKZOINDIA until
+    15 April 2026)."""
+    global _CHANGES
+    if _CHANGES is None:
+        _CHANGES = {}
+        if SYMBOL_CHANGES.exists():
+            with open(SYMBOL_CHANGES, newline="") as fh:
+                for r in csv.DictReader(fh):
+                    if r.get("new_symbol") and r.get("old_symbol") and r.get("effective_date"):
+                        _CHANGES.setdefault(r["new_symbol"], []).append((r["effective_date"], r["old_symbol"]))
+    cur = symbol
+    for _ in range(4):                                   # a universe symbol that has since been changed: forward to today's first
+        nxt = sorted((eff, new) for new, xs in _CHANGES.items() for eff, old in xs if old == cur and eff >= "2024-01-01")
+        if not nxt:
+            break
+        cur = nxt[0][1]
+    for _ in range(6):
+        later = sorted((eff, old) for eff, old in _CHANGES.get(cur, []) if eff > day)
+        if not later:
+            break
+        cur = later[0][1]
+    return cur
+
+
+def action_factor(purpose: str) -> tuple[float | None, bool]:
+    """(what one old share's price is multiplied by across the ex-date, is it
+    a break). A 1:1 bonus → 0.5; a split of Rs 10 into Rs 2 → 0.2; a demerger,
+    consolidation or capital reduction → (None, True): the prices on either
+    side are not comparable. Dividends and rights → (None, False)."""
+    m = _BONUS_RX.search(purpose or "")
+    if m and int(m.group(2)):
+        a, b = int(m.group(1)), int(m.group(2))
+        return b / (a + b), False
+    m = _SPLIT_RX.search(purpose or "")
+    if m:
+        try:
+            frm, to = float(m.group(1)), float(m.group(2))
+            if frm > 0 and 0 < to < frm:
+                return to / frm, False
+        except ValueError:
+            pass
+    return None, bool(_BREAK_RX.search(purpose or ""))
+
+
+def corporate_actions() -> dict[str, list[dict]]:
+    """{symbol: [{'ex', 'purpose', 'factor'}]} — every bonus, split, demerger,
+    consolidation and capital reduction in the exchange's own corporate-action
+    file of each day's price bundle, once each."""
+    global _ACTIONS
+    if _ACTIONS is not None:
+        return _ACTIONS
+    seen, out = set(), {}
+    for p in sorted(BUNDLES.glob("PR*.zip")):
+        try:
+            with zipfile.ZipFile(p) as z:
+                name = next((n for n in z.namelist() if n.lower().startswith("bc") and n.lower().endswith(".csv")), None)
+                if not name:
+                    continue
+                for r in csv.DictReader(io.StringIO(z.read(name).decode("utf-8", "replace"))):
+                    r = {(k or "").strip(): (v if isinstance(v, str) else "").strip() for k, v in r.items() if k}
+                    if r.get("SERIES") not in ("EQ", "BE", "BZ"):
+                        continue
+                    factor, brk = action_factor(r.get("PURPOSE", ""))
+                    ex = _iso_day(r.get("EX_DT", ""))
+                    key = (r.get("SYMBOL", ""), ex, r.get("PURPOSE", ""))
+                    if not ex or not key[0] or (factor is None and not brk) or key in seen:
+                        continue
+                    seen.add(key)
+                    out.setdefault(key[0], []).append({"ex": ex, "purpose": " ".join(r["PURPOSE"].split()), "factor": factor})
+        except (zipfile.BadZipFile, OSError):
+            continue
+    _ACTIONS = out
+    return out
+
+
+def adjustment(symbol: str, after: str, upto: str) -> dict:
+    """What happened to one share between two days (ex-date in (after, upto]):
+    {'factor': the product of the splits' and bonuses' factors, 'notes':
+    ['BONUS 1:1 on 2026-03-02'], 'breaks': ['DEMERGER on …']}."""
+    acts = corporate_actions()
+    names = {symbol, symbol_on(symbol, after), symbol_on(symbol, upto)}
+    factor, notes, breaks, done = 1.0, [], [], set()
+    for n in names:
+        for a in acts.get(n, []):
+            if after < a["ex"] <= upto and (a["ex"], a["purpose"]) not in done:
+                done.add((a["ex"], a["purpose"]))
+                if a["factor"]:
+                    factor *= a["factor"]
+                    notes.append(f"{a['purpose']} on {a['ex']}")
+                else:
+                    breaks.append(f"{a['purpose']} on {a['ex']}")
+    return {"factor": factor, "notes": sorted(notes), "breaks": sorted(breaks)}
+
+
+def close_at(symbol: str, day: str, direction: int = 1, reach: int = 7, include: bool = True) -> tuple[str, float] | None:
+    """(session, close): the company's close on `day`, else on the nearest
+    session after it (direction +1) or before it (-1) within `reach` days —
+    under whatever symbol it carried then."""
+    try:
+        d = dt.date.fromisoformat(day[:10])
+    except ValueError:
+        return None
+    for k in range(0 if include else 1, reach + 1):
+        x = d + dt.timedelta(days=direction * k)
+        px = closes_on(x).get(symbol_on(symbol, x.isoformat()))
+        if px:
+            return x.isoformat(), px
+    return None
+
+
+def step_prices(symbol: str, dates: list[str]) -> list[dict]:
+    """The share price beside each dated step of a timeline, in the order
+    given. For each date: {'session': the trading day used, 'close',
+    'shifted': True when the market was shut on the date and the NEXT
+    session's close is given, 'day_pct': against the previous session's
+    close, 'since_prev_pct': against the previous step's close, 'adjusted':
+    the splits and bonuses allowed for, 'breaks': a demerger or the like
+    between the two prices, which makes them not comparable}; {} when the
+    price files do not cover the date."""
+    out, last = [], None
+    for day in dates:
+        hit = close_at(symbol, day, +1)
+        if not hit:
+            out.append({})
+            continue
+        session, close = hit
+        row = {"session": session, "close": close, "shifted": session != day[:10], "day_pct": None, "since_prev_pct": None, "adjusted": [], "breaks": []}
+        prev = close_at(symbol, session, -1, reach=10, include=False)
+        if prev:
+            adj = adjustment(symbol, prev[0], session)
+            row["day_pct"] = round(100 * (close / (prev[1] * adj["factor"]) - 1), 2)
+            row["adjusted"] += adj["notes"]
+            row["breaks"] += adj["breaks"]
+        if last and last["session"] == session:              # several steps on one day share the day's figures
+            row["since_prev_pct"] = last["since_prev_pct"]
+        elif last:
+            adj = adjustment(symbol, last["session"], session)
+            row["since_prev_pct"] = round(100 * (close / (last["close"] * adj["factor"]) - 1), 2)
+            row["adjusted"] = sorted(set(row["adjusted"]) | set(adj["notes"]))
+            row["breaks"] = sorted(set(row["breaks"]) | set(adj["breaks"]))
+        out.append(row)
+        last = row
+    return out
+
+
+def price_span(symbol: str, first_day: str, last_day: str) -> dict:
+    """From the close BEFORE the first step to the latest close on file at or
+    before `last_day`, allowing for splits and bonuses, beside the Nifty 500
+    over the same days. {} when either price is missing."""
+    start = close_at(symbol, first_day, -1, reach=10, include=False)
+    end = close_at(symbol, last_day, -1, reach=10)
+    if not start or not end or end[0] <= start[0]:
+        return {}
+    adj = adjustment(symbol, start[0], end[0])
+    out = {"from": start, "to": end, "change_pct": round(100 * (end[1] / (start[1] * adj["factor"]) - 1), 2), "adjusted": adj["notes"], "breaks": adj["breaks"]}
+    ia, ib = close_at("^NIFTY500", start[0], -1), close_at("^NIFTY500", end[0], -1)
+    if ia and ib:
+        out["index_change_pct"] = round(100 * (ib[1] / ia[1] - 1), 2)
+    return out

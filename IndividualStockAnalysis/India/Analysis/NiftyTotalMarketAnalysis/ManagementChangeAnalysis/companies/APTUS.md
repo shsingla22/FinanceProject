@@ -42,18 +42,20 @@
 
 *Still pending:* reclassification of promoters (public category): waits on Exchange no-objection, then shareholder approval.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-06-30 | Before the sale, WestBridge held 80,911,314 shares (16.19%), Konark Trust 1,312,232 (0.26%) and MMPL Trust 62,804 (0.01%). | — | — | — | 16.46% | — | WestBridge request letter, 23 Oct 2025 |
-| 2025-09-04 | WestBridge, Konark Trust and MMPL Trust sold their entire holdings on the stock exchange floor and ceased to hold any shares. | 82,286,350 shares (16.46%) | — | — | 0% | — | WestBridge request letter, 23 Oct 2025 |
-| 2025-09-05 | WestBridge filed its Regulation 29(2) cessation disclosure, reporting the sale of 80,911,314 shares (16.19%) and a nil holding. | — | — | — | 0% | — | Cessation filing, 5 Sep 2025 |
-| 2025-09-30 | The NSE shareholding register showed the promoter and promoter group holding 23.87% at the quarter end. | — | — | — | 0% | 23.87% | NSE shareholding register |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **23.87%** | *NSE shareholding register* |
-| 2025-10-23 | WestBridge asked the company to reclassify it, JIH II, MMPL Trust and Konark Trust from promoter to public. | — | — | — | 0% | — | Exchange intimation, 23 Oct 2025 |
-| 2025-10-31 | The board approved the reclassification request, subject to stock exchange and shareholder approval, noting WestBridge no longer exercises control or special rights. | — | — | — | 0% | — | Board meeting outcome, 31 Oct 2025 |
-| 2025-11-05 | The company applied to BSE and NSE for their no-objection to reclassifying WestBridge from promoter to public. | — | — | — | 0% | — | Exchange intimation, 5 Nov 2025 |
-| 2026-06-30 | The NSE shareholding register showed the promoter and promoter group holding 23.86% at the quarter end. | — | — | — | — | 23.86% | NSE shareholding register |
-| 2026-09-30 | The NSE shareholding register showed the promoter and promoter group still holding 23.86% at the quarter end. | — | — | — | — | 23.86% | NSE shareholding register |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-06-30 | Before the sale, WestBridge held 80,911,314 shares (16.19%), Konark Trust 1,312,232 (0.26%) and MMPL Trust 62,804 (0.01%). | — | — | ₹323.95 | +1.6% | — | — | 16.46% | — | WestBridge request letter, 23 Oct 2025 |
+| 2025-09-04 | WestBridge, Konark Trust and MMPL Trust sold their entire holdings on the stock exchange floor and ceased to hold any shares. | 82,286,350 shares (16.46%) | — | ₹328.70 | −1.0% | +1.5% | — | 0% | — | WestBridge request letter, 23 Oct 2025 |
+| 2025-09-05 | WestBridge filed its Regulation 29(2) cessation disclosure, reporting the sale of 80,911,314 shares (16.19%) and a nil holding. | — | — | ₹338.05 | +2.8% | +2.8% | — | 0% | — | Cessation filing, 5 Sep 2025 |
+| 2025-09-30 | The NSE shareholding register showed the promoter and promoter group holding 23.87% at the quarter end. | — | — | ₹319.75 | +0.4% | −5.4% | — | 0% | 23.87% | NSE shareholding register |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹319.75 | +0.4% | −5.4% | — | — | **23.87%** | *NSE shareholding register* |
+| 2025-10-23 | WestBridge asked the company to reclassify it, JIH II, MMPL Trust and Konark Trust from promoter to public. | — | — | ₹309.95 | −1.6% | −3.1% | — | 0% | — | Exchange intimation, 23 Oct 2025 |
+| 2025-10-31 | The board approved the reclassification request, subject to stock exchange and shareholder approval, noting WestBridge no longer exercises control or special rights. | — | — | ₹317.60 | +1.6% | +2.5% | — | 0% | — | Board meeting outcome, 31 Oct 2025 |
+| 2025-11-05 | The company applied to BSE and NSE for their no-objection to reclassifying WestBridge from promoter to public. | — | — | ₹294.85 (next session, 2025-11-06) | +0.1% | −7.2% | — | 0% | — | Exchange intimation, 5 Nov 2025 |
+| 2026-06-30 | The NSE shareholding register showed the promoter and promoter group holding 23.86% at the quarter end. | — | — | ₹278.85 | +4.4% | −5.4% | — | — | 23.86% | NSE shareholding register |
+| 2026-09-30 | The NSE shareholding register showed the promoter and promoter group still holding 23.86% at the quarter end. | — | — | ₹232.53 | −0.3% | −16.6% | — | — | 23.86% | NSE shareholding register |
+
+**Share price over the change:** ₹318.75 on 2025-06-27, the last close before the first step → ₹182.89 on 2026-12-01: **−42.6%** (Nifty 500 +2.7% over the same days).
 
 **Before:** At 30 June 2025: WestBridge 16.19%, Konark Trust 0.26%, MMPL Trust 0.01% (16.46% together). JIH II: not stated. Remaining promoter group about 23.87%. Public: not stated.
 

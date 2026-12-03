@@ -44,42 +44,44 @@
 
 *Still pending:* other (RBL Bank): waits on not stated; expected after the preferential issue.
 
-| Date | What happened | Shares moved | Price | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | **0.0%** | *NSE shareholding register* |
-| 2025-10-13 | Relevant date for pricing the preferential issue; the floor price worked out to ₹277.61 per share. | — | ₹277.61 | 0% | 0% | 0% | EGM Notice, 20 Oct 2025 |
-| 2025-10-18 | Boards of Emirates NBD and RBL Bank approved the investment of up to 60% and the merger of Emirates NBD's India branches. **Control: No promoter; professionally managed.** | — | ₹280 | 0% | 0% | 0% | Joint Press Release, 18 Oct 2025 |
-| 2025-10-18 | Investment agreement signed: Emirates NBD to subscribe to up to 959,045,636 new shares, or fewer equal to 60%, at ₹280. **Control: No promoter; professionally managed.** | — | ₹280 | 0% | 0% | 0% | Public Announcement, 18 Oct 2025 |
-| 2025-10-18 | Public announcement of a mandatory open offer for up to 415,586,443 shares (26% of expanded voting capital) at ₹280. **Control: No promoter; professionally managed.** | — | ₹280 | 0% | 0% | 0% | Public Announcement, 18 Oct 2025 |
-| 2025-10-20 | RBL Bank issued notice of an EGM on 12 November 2025 for the higher authorised capital and the preferential issue. | — | ₹280 | 0% | 0% | 0% | EGM Notice, 20 Oct 2025 |
-| 2025-10-27 | Detailed public statement for the open offer was issued; it was published in newspapers on 28 and 29 October 2025. | — | ₹280 | 0% | 0% | 0% | Detailed Public Statement, 28 Oct 2025 |
-| 2025-11-03 | A corrigendum to the public announcement and detailed public statement (the SEC Corrigendum) was issued. | — | — | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2025-11-04 | The draft letter of offer was issued for the open offer. | — | ₹280 | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
-| 2025-11-12 | EGM scheduled to vote on raising authorised capital to ₹1,800 crore and on the preferential issue; the result is not stated. | — | ₹280 | 0% | 0% | 0% | EGM Notice, 20 Oct 2025 |
-| 2025-11-18 | RBL Bank applied to the Metropolitan Stock Exchange to surrender its stock broker licence. | — | — | 0% | 0% | 0% | RSA Corrigendum, 2 Feb 2026 |
-| 2025-11-19 | The last date for a competing offer passed; no competing offer was made. | — | — | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
-| 2026-01-23 | RBL Bank applied to SEBI, CDSL and NSDL for change-of-control approval on its banker-to-issue, merchant banker and depository participant licences. | — | — | 0% | 0% | 0% | RSA Corrigendum, 2 Feb 2026 |
-| 2026-02-02 | A corrigendum (the RSA Corrigendum) added the SEBI, CDSL and NSDL change-of-control approvals to the required statutory approvals. | — | ₹280 | 0% | 0% | 0% | RSA Corrigendum, 2 Feb 2026 |
-| 2026-04-01 | RBI wrote to Emirates NBD advising revised board composition requirements, which required changes to RBL Bank's articles. | — | — | 0% | 0% | 0% | Manager's update, 22 Apr 2026 |
-| 2026-04-11 | A further corrigendum (the April Corrigendum) to the announcement, public statement and draft letter of offer was issued. | — | — | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2026-04-13 | SEBI issued its observation letter on the draft letter of offer. | — | — | 0% | 0% | 0% | Manager's update, 22 Apr 2026 |
-| 2026-04-22 | SEBI granted an extension for the offer and directed 10% a year interest for the delay; four approvals were still awaited. | — | — | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
-| 2026-05-14 | DPIIT approval was received, the last of the required statutory approvals. | — | — | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
-| 2026-05-15 | Identified date for the open offer; public shareholders held 618,700,280 shares, 100% of the capital. | — | — | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2026-05-22 | The letter of offer was issued, at ₹280 plus ₹2.38 interest per share. | — | ₹282.38 | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
-| 2026-05-25 | RBL Bank's committee of independent directors found the ₹280 offer price fair and reasonable; this was published on 26 May. | — | ₹280 | 0% | 0% | 0% | Pre-Offer Advertisement, 27 May 2026 |
-| 2026-05-27 | The pre-offer advertisement cum corrigendum was issued; it was published on 28 May 2026. | — | ₹282.38 | 0% | 0% | 0% | Pre-Offer Advertisement, 27 May 2026 |
-| 2026-06-01 | The open offer tendering period opened. | — | ₹282.38 | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2026-06-12 | The open offer closed with no shares tendered. | — | ₹282.38 | 0% | 0% | 0% | Manager's tender disclosure, 12 Jun 2026 |
-| 2026-06-18 | RBL Bank allotted 929,134,820 new shares to Emirates NBD, leaving public shareholders with 619,423,213 shares (40%). **Control: Emirates NBD.** | 929,134,820 shares (60%) | ₹280 | 60% | 0% | 60% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2026-06-18 | Emirates NBD acquired control and became the promoter of RBL Bank under the listing regulations. **Control: Emirates NBD.** | — | — | 60% | 0% | 60% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2026-06-18 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | — | — | **60.0%** | *NSE shareholding register* |
-| 2026-06-19 | The post-offer advertisement was published, confirming nil shares tendered and accepted and no consideration payable. **Control: Emirates NBD.** | — | ₹282.38 | 60% | 0% | 60% | Post-Offer Advertisement, 18 Jun 2026 |
-| 2026-06-24 | *Emirates NBD Bank (P.J.S.C.). (promoter) acquired via preferential allotment, trades of 18-JUN-2026 to 18-JUN-2026* *— holds 60% after* | 60% of the capital | — | — | — | — | *Reg 29 disclosure* |
-| 2026-07-17 | RBL Bank's board approved the AGM notice seeking shareholder approval for five Emirates NBD nominee directors. **Control: Emirates NBD.** | — | — | — | 0% | — | Board Outcome, 17 Jul 2026 |
-| 2026-09-30 | The quarter-end shareholding register showed promoter and group at 59.88%; the reason for the fall from 60% is not stated. **Control: Emirates NBD.** | — | — | 59.88% | 0% | 59.88% | NSE shareholding register |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 60.0%)* | — | — | — | — | **59.88%** | *NSE shareholding register* |
-| 2026-10-12 | The September-quarter results were approved, with RBL Bank's letterhead describing it as a subsidiary of Emirates NBD. **Control: Emirates NBD.** | — | — | — | 0% | — | Board Outcome, 12 Oct 2026 |
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹277.25 | −0.2% | — | — | — | **0.0%** | *NSE shareholding register* |
+| 2025-10-13 | Relevant date for pricing the preferential issue; the floor price worked out to ₹277.61 per share. | — | ₹277.61 | ₹290.00 | −0.6% | +4.6% | 0% | 0% | 0% | EGM Notice, 20 Oct 2025 |
+| 2025-10-18 | Boards of Emirates NBD and RBL Bank approved the investment of up to 60% and the merger of Emirates NBD's India branches. **Control: No promoter; professionally managed.** | — | ₹280 | ₹326.65 (next session, 2025-10-20) | +9.1% | +12.6% | 0% | 0% | 0% | Joint Press Release, 18 Oct 2025 |
+| 2025-10-18 | Investment agreement signed: Emirates NBD to subscribe to up to 959,045,636 new shares, or fewer equal to 60%, at ₹280. **Control: No promoter; professionally managed.** | — | ₹280 | ₹326.65 (next session, 2025-10-20) | +9.1% | +12.6% | 0% | 0% | 0% | Public Announcement, 18 Oct 2025 |
+| 2025-10-18 | Public announcement of a mandatory open offer for up to 415,586,443 shares (26% of expanded voting capital) at ₹280. **Control: No promoter; professionally managed.** | — | ₹280 | ₹326.65 (next session, 2025-10-20) | +9.1% | +12.6% | 0% | 0% | 0% | Public Announcement, 18 Oct 2025 |
+| 2025-10-20 | RBL Bank issued notice of an EGM on 12 November 2025 for the higher authorised capital and the preferential issue. | — | ₹280 | ₹326.65 | +9.1% | +12.6% | 0% | 0% | 0% | EGM Notice, 20 Oct 2025 |
+| 2025-10-27 | Detailed public statement for the open offer was issued; it was published in newspapers on 28 and 29 October 2025. | — | ₹280 | ₹322.05 | +1.9% | −1.4% | 0% | 0% | 0% | Detailed Public Statement, 28 Oct 2025 |
+| 2025-11-03 | A corrigendum to the public announcement and detailed public statement (the SEC Corrigendum) was issued. | — | — | ₹328.75 | +0.7% | +2.1% | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2025-11-04 | The draft letter of offer was issued for the open offer. | — | ₹280 | ₹323.85 | −1.5% | −1.5% | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
+| 2025-11-12 | EGM scheduled to vote on raising authorised capital to ₹1,800 crore and on the preferential issue; the result is not stated. | — | ₹280 | ₹319.55 | −0.3% | −1.3% | 0% | 0% | 0% | EGM Notice, 20 Oct 2025 |
+| 2025-11-18 | RBL Bank applied to the Metropolitan Stock Exchange to surrender its stock broker licence. | — | — | ₹314.05 | −0.8% | −1.7% | 0% | 0% | 0% | RSA Corrigendum, 2 Feb 2026 |
+| 2025-11-19 | The last date for a competing offer passed; no competing offer was made. | — | — | ₹309.60 | −1.4% | −1.4% | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
+| 2026-01-23 | RBL Bank applied to SEBI, CDSL and NSDL for change-of-control approval on its banker-to-issue, merchant banker and depository participant licences. | — | — | ₹288.60 | −2.6% | −6.8% | 0% | 0% | 0% | RSA Corrigendum, 2 Feb 2026 |
+| 2026-02-02 | A corrigendum (the RSA Corrigendum) added the SEBI, CDSL and NSDL change-of-control approvals to the required statutory approvals. | — | ₹280 | ₹296.95 | −0.6% | +2.9% | 0% | 0% | 0% | RSA Corrigendum, 2 Feb 2026 |
+| 2026-04-01 | RBI wrote to Emirates NBD advising revised board composition requirements, which required changes to RBL Bank's articles. | — | — | ₹301.65 | +4.1% | +1.6% | 0% | 0% | 0% | Manager's update, 22 Apr 2026 |
+| 2026-04-11 | A further corrigendum (the April Corrigendum) to the announcement, public statement and draft letter of offer was issued. | — | — | ₹316.10 (next session, 2026-04-13) | −1.9% | +4.8% | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2026-04-13 | SEBI issued its observation letter on the draft letter of offer. | — | — | ₹316.10 | −1.9% | +4.8% | 0% | 0% | 0% | Manager's update, 22 Apr 2026 |
+| 2026-04-22 | SEBI granted an extension for the offer and directed 10% a year interest for the delay; four approvals were still awaited. | — | — | ₹317.65 | −0.9% | +0.5% | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
+| 2026-05-14 | DPIIT approval was received, the last of the required statutory approvals. | — | — | ₹337.20 | +3.5% | +6.2% | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
+| 2026-05-15 | Identified date for the open offer; public shareholders held 618,700,280 shares, 100% of the capital. | — | — | ₹338.10 | +0.3% | +0.3% | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2026-05-22 | The letter of offer was issued, at ₹280 plus ₹2.38 interest per share. | — | ₹282.38 | ₹334.35 | +1.7% | −1.1% | 0% | 0% | 0% | Letter of Offer, 22 May 2026 |
+| 2026-05-25 | RBL Bank's committee of independent directors found the ₹280 offer price fair and reasonable; this was published on 26 May. | — | ₹280 | ₹343.35 | +2.7% | +2.7% | 0% | 0% | 0% | Pre-Offer Advertisement, 27 May 2026 |
+| 2026-05-27 | The pre-offer advertisement cum corrigendum was issued; it was published on 28 May 2026. | — | ₹282.38 | ₹348.25 | +1.2% | +1.4% | 0% | 0% | 0% | Pre-Offer Advertisement, 27 May 2026 |
+| 2026-06-01 | The open offer tendering period opened. | — | ₹282.38 | ₹338.80 | −1.8% | −2.7% | 0% | 0% | 0% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2026-06-12 | The open offer closed with no shares tendered. | — | ₹282.38 | ₹365.85 | +1.9% | +8.0% | 0% | 0% | 0% | Manager's tender disclosure, 12 Jun 2026 |
+| 2026-06-18 | RBL Bank allotted 929,134,820 new shares to Emirates NBD, leaving public shareholders with 619,423,213 shares (40%). **Control: Emirates NBD.** | 929,134,820 shares (60%) | ₹280 | ₹369.25 | +0.0% | +0.9% | 60% | 0% | 60% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2026-06-18 | Emirates NBD acquired control and became the promoter of RBL Bank under the listing regulations. **Control: Emirates NBD.** | — | — | ₹369.25 | +0.0% | +0.9% | 60% | 0% | 60% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2026-06-18 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | ₹369.25 | +0.0% | +0.9% | — | — | **60.0%** | *NSE shareholding register* |
+| 2026-06-19 | The post-offer advertisement was published, confirming nil shares tendered and accepted and no consideration payable. **Control: Emirates NBD.** | — | ₹282.38 | ₹378.85 | +2.6% | +2.6% | 60% | 0% | 60% | Post-Offer Advertisement, 18 Jun 2026 |
+| 2026-06-24 | *Emirates NBD Bank (P.J.S.C.). (promoter) acquired via preferential allotment, trades of 18-JUN-2026 to 18-JUN-2026* *— holds 60% after* | 60% of the capital | — | ₹377.05 | +1.6% | −0.5% | — | — | — | *Reg 29 disclosure* |
+| 2026-07-17 | RBL Bank's board approved the AGM notice seeking shareholder approval for five Emirates NBD nominee directors. **Control: Emirates NBD.** | — | — | ₹368.10 | +1.5% | −2.4% | — | 0% | — | Board Outcome, 17 Jul 2026 |
+| 2026-09-30 | The quarter-end shareholding register showed promoter and group at 59.88%; the reason for the fall from 60% is not stated. **Control: Emirates NBD.** | — | — | ₹403.35 | +0.3% | +9.6% | 59.88% | 0% | 59.88% | NSE shareholding register |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 60.0%)* | — | — | ₹403.35 | +0.3% | +9.6% | — | — | **59.88%** | *NSE shareholding register* |
+| 2026-10-12 | The September-quarter results were approved, with RBL Bank's letterhead describing it as a subsidiary of Emirates NBD. **Control: Emirates NBD.** | — | — | ₹417.70 | −0.1% | +3.6% | — | 0% | — | Board Outcome, 12 Oct 2026 |
+
+**Share price over the change:** ₹277.80 on 2025-09-29, the last close before the first step → ₹394.00 on 2026-12-01: **+41.8%** (Nifty 500 +6.6% over the same days).
 
 **Before:** No promoter (promoter and group 0.0%). Public shareholders held 100%: 613,388,654 shares at the public announcement. Emirates NBD held nil.
 
