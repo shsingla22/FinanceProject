@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Fairfax already held about 30.5%. FIHM subscribed to 5,71,42,857 new shares at ₹350, reaching 38.04%. It then made a 26% open offer at ₹350. Existing promoters, including Kalki Family Private Trust and Ardent Impex, sell the shares needed to reach 51%.
 
+**Share price since the announcement:** ₹350.45 (2026-05-07) → ₹346.80 on 2026-12-01: −1.0% in 7 months (under a year: not annualised); Nifty 500 +4.5% over the same days. Price only, dividends not included.
+
 **How it was structured:** Fairfax signed an investment agreement on 7 May 2026. First, a preferential issue of 57,142,857 shares at ₹350 lifted FIH Mauritius from 27.18% to 38.04%. Second, a 26% open offer at ₹350 to public shareholders. Third, promoters sell enough shares to take Fairfax to 51%. Fairfax became promoter on 19 November 2026.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

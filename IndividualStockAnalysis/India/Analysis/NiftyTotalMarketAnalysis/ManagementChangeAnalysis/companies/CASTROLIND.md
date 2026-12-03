@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Parent acquired (indirect) + Open offer — Motion JVCo bought 100% of Castrol Group Holdings Limited from BP p.l.c. under an agreement dated 23 December 2025, indirectly acquiring Castrol Limited's 51.00%. Consideration was cash, part directed into 35% of Motion JVCo for BP. An open offer for 26% at ₹199.45 follows.
 
+**Share price since the announcement:** ₹189.39 (2025-12-24) → ₹191.56 on 2026-12-01: +1.1% in 11 months (under a year: not annualised); Nifty 500 +1.7% over the same days. Price only, dividends not included.
+
 **How it was structured:** BP agreed on 23 December 2025 to sell Castrol Group Holdings, parent of promoter Castrol Limited, to Stonepeak's Motion JVCo. Completion on 30 October 2026 gave Stonepeak indirect control of the 51% stake; BP took 35% of Motion JVCo, without control. A mandatory open offer for 26% at ₹199.45 follows; Castrol Limited buys the tendered shares.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

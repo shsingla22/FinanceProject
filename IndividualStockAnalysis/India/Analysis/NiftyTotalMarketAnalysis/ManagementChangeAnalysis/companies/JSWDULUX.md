@@ -33,6 +33,8 @@
 
 **How the stake was acquired:** Open offer + Share purchase (buyout) — JSW Paints first completed an open offer to public shareholders at ₹3,231.77, which gave about 0.44%. It then bought 60.76% off-market from Imperial Chemical Industries (36.46%) and Akzo Nobel Coatings International (24.30%) at up to ₹2,762.05 per share.
 
+**Share price since the announcement:** ₹3,418.60 (2025-06-27); ₹341.86 in today's shares → ₹280.30 on 2026-12-01: **−13.0% a year** (−18.0% in 1.4 years); Nifty 500 +1.9% a year (+2.7%). Price only, dividends not included. Allows for: FV SPLT FRM RS10 TO RE1 on 2026-10-22.
+
 **How it was structured:** JSW Paints signed a share purchase agreement with Akzo Nobel's two promoter entities on 27 June 2025, triggering a mandatory open offer for up to 26% at ₹3,231.77. ICI sold about 5% on market in September. After the offer, JSW Paints bought 60.76% on 10 December 2025, reaching 61.2%; the sellers became public shareholders.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

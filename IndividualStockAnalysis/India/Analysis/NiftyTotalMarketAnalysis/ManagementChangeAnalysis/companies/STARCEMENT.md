@@ -33,6 +33,8 @@
 
 **How the promoter left:** Reclassification — Nobody arrives. The Chamaria Group is leaving by reclassification from promoter group to public under Regulation 31A, keeping its 6.05% shareholding. The board approved this on 6 February 2026 and the company applied to the exchanges on 10 February 2026. No exchange approval is shown.
 
+**Share price since the announcement:** ₹215.43 (2026-02-06) → ₹171.53 on 2026-12-01: −20.4% in 10 months (under a year: not annualised); Nifty 500 +3.5% over the same days. Price only, dividends not included.
+
 **How it was structured:** Single leg: a reclassification of promoters, with no shares sold or issued. The board approved moving 29 Chamaria Group members, holding 6.05%, from promoter group to public. The company applied to NSE and BSE for no-objection. The Chamaria Group keeps its shares; only the label changes. The Bhajanka family and Sanjay Agarwal group stay promoters.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

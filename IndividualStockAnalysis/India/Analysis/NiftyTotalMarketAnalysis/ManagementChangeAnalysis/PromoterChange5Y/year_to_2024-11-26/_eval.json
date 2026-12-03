@@ -4299,13 +4299,21 @@
  },
  "E12": {
   "timeline_rows": 441,
-  "priced": 431,
+  "priced": 432,
   "future_dates": 0,
-  "no_price": 10,
+  "no_price": 9,
   "compared": 1,
   "agree": 1,
   "differ": [],
   "second_source": "_all_daily_long.csv",
+  "actions": 10,
+  "actions_borne_out": 10,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 27,
+   "with_both_prices": 27,
+   "with_cagr": 27
+  },
   "unreviewed": []
  },
  "hard_failures": []

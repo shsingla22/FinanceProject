@@ -33,6 +33,8 @@
 
 **How the promoter left:** Share purchase (buyout) + Block / bulk deal + Reclassification — Nobody arrived. Adani Commodities LLP sold 13% to existing co-promoter Lence off-market under the 17 July 2025 share purchase agreement at ₹275 a share. It sold its remaining 7% in a bulk deal on the exchange, then sought reclassification as public.
 
+**Share price since the announcement:** ₹278.30 (2025-07-17) → ₹168.82 on 2026-12-01: **−30.5% a year** (−39.3% in 1.4 years); Nifty 500 +2.6% a year (+3.5%). Price only, dividends not included.
+
 **How it was structured:** Under a July 2025 share purchase agreement, Adani Commodities sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025, and the shareholders' agreement was terminated, giving Wilmar sole control at 56.94%. Adani sold its last 7% in a bulk deal on 21 November, then applied to be reclassified as public.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

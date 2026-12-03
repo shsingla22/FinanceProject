@@ -33,6 +33,8 @@
 
 **How the promoter left:** Reclassification — Nobody arrived. Maa Chandi asked on 11 November 2025 to be reclassified as public. The board approved, NSE and BSE gave no-objection on 5 August 2026, and shareholders approved by postal ballot on 19 September 2026. It kept its 65,00,000 shares.
 
+**Share price since the announcement:** ₹543.20 (2025-11-11) → ₹809.30 on 2026-12-01: **+46.0% a year** (+49.0% in 1.1 years); Nifty 500 +2.3% a year (+2.4%). Price only, dividends not included.
+
 > **Small holding.** The promoter who left held only 3.59% of the company; the promoter who stays — Jalan family (Riddhi Portfolio Private Limited), 33.45% → 34.22%; Jalan family (Naresh Jalan), 2.49% → 1.53%; Jalan family (Chaitanya Jalan), 3.47% — is unchanged. Control after: the Jalan family, through Riddhi Portfolio.
 
 **How it was structured:** No sale of control. First, Riddhi Portfolio bought 0.97% from Naresh Jalan in an inter-se promoter transfer, leaving the promoter total unchanged. Second, Maa Chandi kept its 6,500,000 shares (3.57%) but was reclassified from promoter group to public after board, exchange and shareholder approval, cutting the promoter total to 39.82%. Warrant conversion details are not stated.

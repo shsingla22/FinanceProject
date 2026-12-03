@@ -33,6 +33,8 @@
 
 **How the promoter left:** Reclassification — Suraj Kumar Inani (4.01%) and Priya Inani (0.08%) asked to be reclassified from promoter group to public under Regulation 31A. The board consented on 13 August 2025, the exchanges gave no-objection on 26 September 2025, and shareholders voted by postal ballot ending 8 November 2025.
 
+**Share price since the announcement:** ₹906.20 (2025-08-13); ₹453.10 in today's shares → ₹898.00 on 2026-12-01: **+69.2% a year** (+98.2% in 1.3 years); Nifty 500 +5.2% a year (+6.8%). Price only, dividends not included. Allows for: BONUS 1:1 on 2025-10-03.
+
 > **Small holding.** The promoter who left held only 4.09% of the company; the promoter who stays — Remaining promoter and promoter group, 40.14% → 40.13% — is unchanged. Control after: Remaining promoter and promoter group holding 40.13%.
 
 **How it was structured:** A single leg: reclassification, with no sale or issue of shares. Suraj Kumar Inani and Priya Inani asked to move from promoter group to public. The board recommended it, the exchanges gave no-objection, and shareholders voted by postal ballot. Their 4.09% stays with them but counts as public, taking promoter holding from 44.23% to 40.13%.

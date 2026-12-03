@@ -35,6 +35,8 @@
 
 **How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira's acquirers were allotted 12.86 crore new shares (18.07%) and 8.57 crore warrants at ₹70 on 2 June 2026. They then completed the open offer at ₹70 plus ₹0.39 interest (about 14.5%, derived). Finally they bought QSR Asia's 9.22% at ₹70 on 7 July 2026.
 
+**Share price since the announcement:** ₹63.68 (2026-01-20) → ₹89.10 on 2026-12-01: +39.9% in 10 months (under a year: not annualised); Nifty 500 +5.7% over the same days. Price only, dividends not included.
+
 **How it was structured:** Inspira Global signed three linked legs on 20 January 2026. First, RBA issued it new shares and warrants at ₹70, diluting Everstone from 11.26% to 9.22%. Second, a mandatory open offer for up to 26% closed. Third, Inspira bought Everstone's entire stake, taking control at 41.78%. Everstone was reclassified as public. Warrant conversion would lift Inspira to 48.04%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

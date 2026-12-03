@@ -30,9 +30,13 @@
 - **Arriving as promoter:** Adani Group (Adani Power Limited), 24%
 - **Control:** Jaiprakash Associates (Jaypee Group), 24% promoter → Adani Power (Adani Group), sole promoter with 24%
 
+> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
+
 **Final shareholding:** Outgoing promoter — Jaypee Group (Jaiprakash Associates Limited): **0%** (was 24%); New promoter — Adani Group (Adani Power Limited): **24%**. *Basis: JAL's Reg 29 disclosure of 25 May 2026; promoter holding 24.0% at 30 June 2026.*
 
 **How the stake was acquired:** Insolvency resolution + Share purchase (buyout) — Adani Power bought JAL's whole 24% stake under a share sale and purchase agreement dated 20 May 2026 for ₹2,993.59 crore. The agreement was executed under the NCLT-approved resolution plan for JAL. The price per share and any open offer are not stated.
+
+**Share price since the announcement:** ₹13.98 (2026-03-17) → ₹13.21 on 2026-12-01: −5.5% in 9 months (under a year: not annualised); Nifty 500 +11.9% over the same days. Price only, dividends not included.
 
 **How it was structured:** Adani Enterprises' resolution plan for JAL was approved by the NCLT in JAL's insolvency. Under that plan, JAL signed a share sale and purchase agreement to transfer its entire 24% to Adani Power for ₹2,993.59 crore. Adani nominees then joined the board and the Jaypee executive directors resigned. No open offer or share issue is stated.
 

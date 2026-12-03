@@ -34,6 +34,8 @@
 
 **How the promoter left:** Reclassification — Nobody arrived. The three Valia family members asked on 14 May 2026 to be reclassified as public. The board, both stock exchanges and the shareholders approved. They keep their 1.80% as public shareholders; no shares were sold.
 
+**Share price since the announcement:** ₹1,863.20 (2026-05-14) → ₹1,913.40 on 2026-12-01: +2.7% in 7 months (under a year: not annualised); Nifty 500 +7.2% over the same days. Price only, dividends not included.
+
 > **Small holding.** The promoter who left held only 1.8% of the company; the promoter who stays — Continuing Promoter and Promoter Group, 52.68% → 52.68% — is unchanged. Control after: The continuing Promoter and Promoter Group (52.68%); no change in control.
 
 **How it was structured:** A single leg: reclassification under Regulation 31A, with no sale, transfer or issue of shares. Three Valia family members asked to move from Promoter Group to Public; the board, both stock exchanges and then shareholders approved. Their 1.80% is now counted as public, so promoter group holding falls from 54.48% to 52.68%. Control is unchanged.

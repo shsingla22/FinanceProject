@@ -33,6 +33,8 @@
 
 **How the promoter left:** Block / bulk deal + Reclassification — Nobody arrived. Epsilon Bidco sold all 84,479,781 shares (26.37%) by on-market bulk and block trades on 1 September 2026; the price is not stated. Institutional buyers included PSP Investments, ADIA and Bandhan Mutual Fund. Epsilon then sought reclassification as public.
 
+**Share price since the announcement:** ₹246.55 (2026-09-03) → ₹234.81 on 2026-12-01: −4.8% in 3 months (under a year: not annualised); Nifty 500 +4.3% over the same days. Price only, dividends not included.
+
 **How it was structured:** Blackstone's vehicle Epsilon Bidco, the sole promoter, sold its entire 84,479,781 shares (26.37%) through on-market trades on 1 September 2026, taking the promoter holding to nil. No buyer became promoter and no open offer is mentioned. Epsilon Bidco then asked to be reclassified as public; the board approved and the company applied to BSE and NSE.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

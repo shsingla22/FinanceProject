@@ -4,18 +4,18 @@
 
 | Check | Result |
 |---|---|
-| E1 Coverage — management / takeover filings read | 8,105 of 8,493 (95.4%) |
+| E1 Coverage — management / takeover filings read | 8,293 of 8,793 (94.3%) |
 | E2 Ownership vs NSE shareholding register | 64 major promoter moves; 64 carry a verdict; 0 read as no change (0 not yet reviewed) |
 | E3 Open-offer filings | 7 companies; 7 read as a change in the promoters (or the same owner changing vehicle); 0 others not yet reviewed |
 | E4 Call rosters | 54 seats whose listed holder changed; 33 reported; 21 not (0 not yet reviewed) |
 | E5 Headlines naming a CEO / MD / CFO | 132 company-seats; 96 reported; 36 not (0 not yet reviewed) |
-| E6 Management filings whose PDF gave no text | 27 at 26 companies; 1 name a seat in the headline (covered by E5) |
+| E6 Management filings whose PDF gave no text | 139 at 86 companies; 1 name a seat in the headline (covered by E5) |
 | E7 Hand-labelled filings (48) | mechanical flag: recall 100.0%, precision 45.8% (tp 11, fp 13, fn 0, tn 24); final list: 4 of 4 labelled changes found |
 | E8 Names and quotes found in the documents | 167 of 171 MD / CEO changes, 23 of 24 ownership changes (97.4%); 11 incoming owners profiled, 10 with the quote matched; 0 judge failures |
 | E9 Ownership timelines vs NSE's register | 23 of 24 read step by step; 23 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 20, differs at 0 |
 | E10 Listed and trading | 170 of 170 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 1 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
 | E11 Final holdings and the route of acquisition | 23 of 24 ownership changes state the final holding of every side; 24 state the route; the new promoter group agrees with NSE's register (within two points) at 15, differs at 2; a route of 'open offer' and an open-offer filing disagree at 3; 0 companies not yet reviewed |
-| E12 Share prices beside the timelines | 393 of 403 dated steps carry a price (10 are dates after the last price file, 0 others have none); 222 session closes compared with a second source (_all_daily_long.csv): 222 agree within 1%, 0 differ (0 companies not yet reviewed) |
+| E12 Share prices beside the timelines | 393 of 403 dated steps carry a price (10 are dates after the last price file, 0 others have none); 222 session closes compared with a second source (_all_daily_long.csv): 222 agree within 1%, 0 differ; 1 of 1 splits and bonuses borne out by the price on the ex-date; 24 of 24 changes have the announcement and present price (0 companies not yet reviewed) |
 
 **Hard failures:** none.
 
@@ -23,9 +23,10 @@
 
 | Category | Read | No text | Failed | Skipped (size) | Other |
 |---|---:|---:|---:|---:|---:|
-| Acquisition | 1 | 0 | 0 | 0 | 0 |
-| Agreements | 1 | 0 | 0 | 0 | 0 |
-| Allotment of Securities | 1 | 0 | 0 | 0 | 0 |
+| Acquisition | 10 | 0 | 1 | 0 | 0 |
+| Agreements | 2 | 0 | 0 | 0 | 0 |
+| Allotment of Securities | 2 | 0 | 0 | 0 | 0 |
+| Amalgamation/Merger | 4 | 1 | 0 | 0 | 0 |
 | Appointment | 1394 | 2 | 0 | 0 | 0 |
 | Awarding of order(s)/contract(s) | 1 | 0 | 0 | 0 | 0 |
 | Cessation | 470 | 0 | 0 | 0 | 0 |
@@ -33,10 +34,12 @@
 | Change in Director(s) | 782 | 0 | 0 | 0 | 0 |
 | Change in Management | 1382 | 1 | 0 | 0 | 0 |
 | Corporate Insolvency Resolution Process | 1 | 0 | 0 | 0 | 0 |
+| Disclosure of material issue | 1 | 0 | 0 | 0 | 0 |
 | Disclosure under SEBI Takeover Regulations | 1085 | 361 | 0 | 0 | 0 |
 | General Updates | 336 | 2 | 5 | 2 | 0 |
 | Incorporation | 1 | 0 | 0 | 0 | 0 |
 | Issue of Securities | 2 | 0 | 0 | 0 | 0 |
+| News Verification | 0 | 0 | 107 | 0 | 0 |
 | Offer for sale | 3 | 0 | 0 | 0 | 0 |
 | Open Offer | 2 | 0 | 0 | 1 | 0 |
 | Outcome of Board Meeting | 1111 | 8 | 0 | 1 | 0 |
@@ -47,8 +50,9 @@
 | Resignation of Director/KMP/SMP | 557 | 0 | 0 | 0 | 0 |
 | Resignation of Independent director | 33 | 0 | 0 | 0 | 0 |
 | Retirement | 119 | 0 | 0 | 0 | 0 |
-| Shareholders meeting | 10 | 0 | 0 | 0 | 0 |
-| Updates | 221 | 3 | 1 | 0 | 0 |
+| Scheme of Arrangement | 8 | 0 | 0 | 0 | 0 |
+| Shareholders meeting | 164 | 0 | 0 | 1 | 0 |
+| Updates | 231 | 5 | 1 | 0 | 0 |
 
 ## E2 — every major move in the promoter holding
 
@@ -101,7 +105,7 @@
 | **HOMEFIRST** | 12.39% (2025-09-30) → 6.97% (2026-09-30) | -5.42 | — | stake_change_no_control_change | The two promoters, True North Fund V LLP and Aether (Mauritius) Ltd, sold 2.71% and 2.63% of the capital on the open market in March 2026. Both remain promoters. Promote… | — |
 | **CPPLUS** | 77.12% (2025-09-30) → 71.8% (2026-09-30) | -5.32 | — | stake_change_no_control_change | Khemka family promoters sold up to 2% in the open market to meet minimum public shareholding. Aditya Khemka moved 13.62% to his family trust and relatives by inter-se tr… | — |
 | **IIFLCAPS** | 30.98% (2025-09-30) → 25.8% (2026-11-04) | -5.18 | — | new_co_promoter | Fairfax, already a large public shareholder, took a ₹2,000 crore preferential issue at ₹350, made a 26% open offer and agreed to buy promoter shares to reach 51%. It acq… | — |
-| **JAMNAAUTO** | 49.94% (2025-09-30) → 44.81% (2026-09-30) | -5.13 | — | stake_change_no_control_change | Two Jauhar family promoters, Pradeep Singh Jauhar and Ranadeep Singh Jauhar, each sold 2.49% of the capital in September 2026. Promoter-group holding fell from 49.84% to… | — |
+| **JAMNAAUTO** | 49.94% (2025-09-30) → 44.81% (2026-09-30) | -5.13 | — | stake_change_no_control_change | Two Jauhar family promoters, Pradeep Singh Jauhar and Ranadeep Singh Jauhar, each sold 2.49% of the capital in September 2026. Promoter-group holding fell from 49.84% to… | Read 2026-12-03 (year to 2022-11-27): the Jauhar family held about 50% throughout; a gift inside the family and a pending transmission. |
 | **KRN** | 70.79% (2025-09-30) → 65.69% (2026-09-30) | -5.10 | — | stake_change_no_control_change | The promoters said on 26 May 2026 they may sell up to 10,00,000 shares after a QIP. The QIP of 33,01,886 new shares cut the promoter holding from 70.79% to 67.22%, and i… | — |
 | **SHRIRAMFIN** | 25.39% (2025-09-30) → 20.3% (2026-09-30) | -5.09 | below 25% | dilution_only | Shriram Finance issued new shares to MUFG Bank by preferential allotment on 8 April 2026, giving MUFG 20.02% as a non-promoter. The Shriram promoters sold nothing and st… | — |
 | **BHEL** | 63.17% (2025-09-30) → 58.17% (2026-09-30) | -5.00 | — | stake_change_no_control_change | The Government of India, the promoter of BHEL, sold 5% of the capital in February 2026. Its holding fell from 63.17% to 58.17%. It remains the only promoter and still ho… | — |

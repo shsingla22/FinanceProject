@@ -32,6 +32,8 @@
 
 **How the stake was acquired:** Merger / scheme — BCP Asia II Topco IV acquired 28.11% of the capital as shares under the scheme of amalgamation of Quality Care India Limited into Aster, taking its holding to 29.71%. No price is stated. No open offer is recorded.
 
+**Share price since the announcement:** ₹776.00 (2026-07-01) → ₹738.60 on 2026-12-01: −4.8% in 5 months (under a year: not annualised); Nifty 500 +4.9% over the same days. Price only, dividends not included.
+
 **How it was structured:** A single leg: a scheme of amalgamation merged Quality Care India into Aster DM, effective 1 July 2026. Aster issued new shares to Quality Care's shareholders, which took Blackstone (BCP Asia II Topco IV) to 29.71% as a new promoter. The Moopen family sold nothing but was diluted from 40.39% to 24.01%. No open offer is stated.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Preferential issue + Open offer + Warrants / convertibles — Avenir subscribed to 33.0 crore new shares at ₹139 in a preferential issue, giving 28.4%, plus warrants. The 26.05% open offer at ₹139 drew negligible tenders, leaving 28.41%. A further 6.94% followed by November 2026, apparently from warrant conversion, reaching 33.32%.
 
+**Share price since the announcement:** ₹165.03 (2025-10-03) → ₹119.97 on 2026-12-01: **−24.0% a year** (−27.3% in 1.2 years); Nifty 500 +4.6% a year (+5.3%). Price only, dividends not included.
+
 **How it was structured:** Sammaan issued IHC's Avenir 330,000,111 new shares and 306,690,535 warrants at ₹139 on 31 March 2026. The mandatory open offer for 26.05% at ₹139 followed; only 41,110 shares were tendered. IHC held 28.41% and became promoter on 15 May 2026. Full warrant conversion would take it to 41.24%; the register shows 33.32%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

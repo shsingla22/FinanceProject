@@ -5,23 +5,28 @@
   "2026-11-26"
  ],
  "E1": {
-  "filings": 8493,
+  "filings": 8793,
   "by_status": {
-   "read": 8105,
-   "failed": 7,
-   "no-text": 377,
-   "skipped": 4
+   "read": 8293,
+   "no-text": 380,
+   "failed": 115,
+   "skipped": 5
   },
-  "read_pct": 95.4,
+  "read_pct": 94.3,
   "by_category": {
    "Acquisition": {
-    "read": 1
+    "failed": 1,
+    "read": 10
    },
    "Agreements": {
-    "read": 1
+    "read": 2
    },
    "Allotment of Securities": {
-    "read": 1
+    "read": 2
+   },
+   "Amalgamation/Merger": {
+    "no-text": 1,
+    "read": 4
    },
    "Appointment": {
     "read": 1394,
@@ -46,6 +51,9 @@
    "Corporate Insolvency Resolution Process": {
     "read": 1
    },
+   "Disclosure of material issue": {
+    "read": 1
+   },
    "Disclosure under SEBI Takeover Regulations": {
     "read": 1085,
     "no-text": 361
@@ -61,6 +69,9 @@
    },
    "Issue of Securities": {
     "read": 2
+   },
+   "News Verification": {
+    "failed": 107
    },
    "Offer for sale": {
     "read": 3
@@ -96,13 +107,17 @@
    "Retirement": {
     "read": 119
    },
+   "Scheme of Arrangement": {
+    "read": 8
+   },
    "Shareholders meeting": {
-    "read": 10
+    "read": 164,
+    "skipped": 1
    },
    "Updates": {
-    "read": 221,
-    "failed": 1,
-    "no-text": 3
+    "no-text": 5,
+    "read": 231,
+    "failed": 1
    }
   },
   "unread": []
@@ -915,7 +930,7 @@
     "crossed": [],
     "verdict": "stake_change_no_control_change",
     "what": "Two Jauhar family promoters, Pradeep Singh Jauhar and Ranadeep Singh Jauhar, each sold 2.49% of the capital in September 2026. Promoter-group holding fell from 49.84% to 44.81%. Both remain promoters, and no new promoter is shown.",
-    "reviewed": ""
+    "reviewed": "Read 2026-12-03 (year to 2022-11-27): the Jauhar family held about 50% throughout; a gift inside the family and a pending transmission."
    },
    {
     "symbol": "KRN",
@@ -1852,10 +1867,58 @@
   "unreviewed": []
  },
  "E6": {
-  "management_filings_without_text": 27,
-  "companies": 26,
+  "management_filings_without_text": 139,
+  "companies": 86,
   "with_a_seat_in_the_headline": 1,
   "rows": [
+   {
+    "date": "2025-11-26",
+    "symbol": "VIPIND",
+    "category": "Updates",
+    "headline": "JM Financial Ltd has submitted to the Exchange a post offer advertisement under Regulation 18(12) of the SEBI(SAST) Regulations, 2011, as amended ( \"SEBI (SAST) Regulations\") for the attention of the public shareholders of the company.",
+    "read_status": "no-text:zip",
+    "attachment": "https://nsearchives.nseindia.com/corporate/team_bbodade_26112025153201_VIPIND.zip"
+   },
+   {
+    "date": "2025-12-02",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares jump 4% on anticipation of AGR relief by year-end. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-04",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo shares fall 3% as DGCA launches probe into airline's massive flight cancellations. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-04",
+    "symbol": "INDUSINDBK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Indusind Bank Limited with respect to recent news item captioned IndusInd Bank shares rise 3% on report of talks to bring in strategic partner; lender clarifies. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-05",
+    "symbol": "ANGELONE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Angel One Limited with respect to recent news item captioned Cloudflare down: Brief outage hits trading platforms like Zerodha, Groww and others. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-05",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo to cut flights from December 8; targets full restoration by February 2026. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
    {
     "date": "2025-12-06",
     "symbol": "APTUS",
@@ -1879,6 +1942,14 @@
     "headline": "Biocon Limited has informed the Exchange about outcome of Board Meeting",
     "read_status": "failed:http404",
     "attachment": "https://nsearchives.nseindia.com/corporate/BIOCON_06122025105157_BM_Outcome06122025.pdf"
+   },
+   {
+    "date": "2025-12-06",
+    "symbol": "BIOCON",
+    "category": "Acquisition",
+    "headline": "Biocon Limited has informed the Exchange about Acquisition",
+    "read_status": "failed:http404",
+    "attachment": "https://nsearchives.nseindia.com/corporate/BIOCON_06122025105530_BM_Outcome06122025.pdf"
    },
    {
     "date": "2025-12-06",
@@ -1913,12 +1984,524 @@
     "attachment": "https://nsearchives.nseindia.com/corporate/REDTAPE_06122025114934_Financials.pdf"
    },
    {
+    "date": "2025-12-08",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned DGCA extends deadline for IndiGo CEO Pieter Elber s reply to show-cause notice; warns of action upon failure. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-08",
+    "symbol": "KAYNES",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Kaynes Technology India Limited with respect to recent news item captioned Kaynes Tech to change auditor as it admits to reporting lapse, clarifies goodwill and receivables. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-09",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Government cuts 5% of IndiGo flights and reassigns them to other airlines. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-09",
+    "symbol": "PIRAMALFIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Piramal Finance Limited with respect to recent news item captioned Piramal Finance eyes Keertana for foray into gold loan segment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-10",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo Meltdown: India's aviation watchdog summons CEO Pieter Elbers, senior officials on Dec 11. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-10",
+    "symbol": "PFOCUS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Prime Focus Limited with respect to recent news item captioned ELP advises Prime Focus on &#8377;5,552 crore strategic acquisition and hybrid preferential issue. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-10",
+    "symbol": "TATASTEEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Tata Steel Limited with respect to recent news item captioned Tata Steel acquires majority stake in Thriveni Pellets to boost raw material supply chain. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-11",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned SEBI examining whether IndiGo s parent failed in disclosures; board s role also under scrutiny. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-16",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta demerger decks cleared after Mumbai NCLT approves plan; Stock surges. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-17",
+    "symbol": "SAMMAANCAP",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Sammaan Capital Limited with respect to recent news item captioned Sammaan Capital falls 5% from day's high as Delhi Police files fresh FIR in probe against ex-promoters.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-17",
+    "symbol": "SHRIRAMFIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Shriram Finance Limited with respect to recent news item captioned Japan's MUFG to invest up to $5 billion in Shriram Finance for 20% stake in major India bet Company Business News. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-18",
+    "symbol": "INDUSINDBK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Indusind Bank Limited with respect to recent news item captioned IndusInd Bank Under SFIO Scanner As MCA Orders Probe Citing Public Interest.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-19",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies bags 300 MW module supply order from Sembcorp. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-22",
+    "symbol": "INOXGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Inox Green Energy Services Limited with respect to recent news item captioned Inox Green to Acquire Macquaries Renewable Platform Vibrant. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-26",
+    "symbol": "COFORGE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Coforge Limited with respect to recent news item captioned Coforge shares slip in early trade as $1-billion Encora deal talk, fundraising plans weigh. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-12-29",
+    "symbol": "CHOICEIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Choice International Limited with respect to recent news item captioned Choice International Gets SEBI s Approval to Set Up MF Business. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-05",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energy Storage Solutions raises Rs 1,003 cr. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-07",
+    "symbol": "IIFLCAPS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned TPG nears deal to buy 30-40% stake in Nirmal Jain's IIFL Capital, open offer likely. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-08",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Delhi HC agrees to examine govt's refusal to extend Vedanta's contract. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-09",
+    "symbol": "MANAPPURAM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Manappuram Finance Limited with respect to recent news item captioned Manappuram's Bain deal delayed by Indian regulatory concerns, sources say. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-09",
+    "symbol": "MAZDOCK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned India, Germany in talks for $8 billion submarine manufacturing deal. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-12",
+    "symbol": "PREMIERENE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Premier Energies Limited with respect to recent news item captioned Premier Energies To Add 7.4 GW Cell, 6 GW Module Capacity Annually At Rs 11,000-Crore Capex. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-13",
+    "symbol": "REDTAPE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Redtape Limited with respect to recent news item captioned Exclusive: Founders of India's RedTape eye stake sale, tap Blackstone, KKR, sources say. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-20",
+    "symbol": "EMBDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Embassy Developments Limited with respect to recent news item captioned Embassy Developments to invest 7,000 crore in Mumbai luxury housing projects.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
     "date": "2026-01-20",
     "symbol": "INDIAMART",
     "category": "General Updates",
     "headline": "Indiamart Intermesh Limited has informed the Exchange about General Updates",
     "read_status": "skipped:size>60MB",
     "attachment": "https://nsearchives.nseindia.com/corporate/INDIAMART_20012026162208_Financialstatementsigned.pdf"
+   },
+   {
+    "date": "2026-01-21",
+    "symbol": "360ONE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from 360 ONE WAM LIMITED with respect to recent news item captioned 360 ONE Asset raises &#8377; 1,000 crore for Multi-Stage Defence & Space Strategy. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-21",
+    "symbol": "CUPID",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Cupid Limited with respect to recent news item captioned Baazar Style Retail shares decline 5% on Cupid's warrant deal announcement. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-23",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-23",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned SEC seeks fresh pathway to advance in stalled Adani fraud case. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-23",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned US regulator seeking measures to serve Gautam, Sagar Adani legal summons, Bloomberg reports. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-23",
+    "symbol": "PAYTM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned Paytm shares fall 10% from day's high, extend their losses for the week. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-27",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani Energy Solutions secures hybrid power mandate from Asahi India Glass. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-27",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani Green targets 7 GWh BESS in Gujarat & up to &#8377;40,000 crore capex in FY27. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-27",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Adani commits &#8377;16,000 cr to expand Vizhinjam Port, Kerala s largest private investment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-27",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Supreme Court sets aside Gujarat HC order on Adani Ports grazing land dispute.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-29",
+    "symbol": "JSWENERGY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from JSW Energy Limited with respect to recent news item captioned JSW Energy to set up its first nuclear power plant by 2030.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-01-30",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta moves HC over 2011 arbitral award declaring Balco shares transfer as void.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-01",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-01",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-01",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Three Adani group companies plan to raise $2 billion from Japanese markets. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-03",
+    "symbol": "RELIGARE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Religare Enterprises likely to announce demerger and listing of Care Health Insurance. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-05",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned Did IndiGo create an artificial shortage of seats? CCI orders probe after December flight chaos. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-11",
+    "symbol": "ASHOKLEY",
+    "category": "News Verification",
+    "headline": "News about Ashok Leyland Limited. The media had reports that Hinduja said to seek $200 million for Ashok Leyland s electric mobility services unit. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Ashok Leyland Limited has vide its letter inter-alia stated,",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-19",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Andhra secures Waaree Energies battery giga-factory with &#8377;8,175 crore investment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-25",
+    "symbol": "PREMIERENE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Premier Energies Limited with respect to recent news item captioned Waaree Energies, Premier Energies, solar stocks trim losses after clarification on US tariff; still down 5-10%.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-25",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies, Premier Energies, solar stocks trim losses after clarification on US tariff; still down 5-10%.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-25",
+    "symbol": "YESBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Unauthorised dollar, Brazilian real transactions hit Yes Bank-BookMyForex forex cards; data breach suspected.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-02-27",
+    "symbol": "TMCV",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Motors signs MoU with VOC Port Authority to deploy 40 green hydrogen-powered trucks.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-02",
+    "symbol": "TMCV",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Indonesia puts vehicle imports from Tata Motors and Mahindra & Mahindra on hold. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-04",
+    "symbol": "PIRAMALFIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Piramal Finance Limited with respect to recent news item captioned Piramal Finance and IIFL in exploratory talks for an MFI deal: Sources. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-06",
+    "symbol": "ASHOKLEY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ashok Leyland Limited with respect to recent news item captioned Ashok Leyland becomes official sponsor of Chennai Super Kings for upcoming IPL season. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-09",
+    "symbol": "BANDHANBNK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank May Be Put On The Block As MFI Cycle Improves: Sources. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-16",
+    "symbol": "BANDHANBNK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank stock falls 10% to hit lower circuit, as promoter explores stake sale, IPO to facilitate investor exits. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-16",
+    "symbol": "IDBI",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from IDBI Bank Limited with respect to recent news item captioned IDBI Bank stock crashes over 13% after reports govt may scrap majority stake sale due to low price bids. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-16",
+    "symbol": "OLAELEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric plans Rs 2,000 cr fundraise for battery arm. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-23",
+    "symbol": "AMBER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Amber Enterprises India Limited with respect to recent news item captioned Sharp partners with Amber Enterprises for producing ACs in India. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-23",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta moves NCLAT, challenges NCLT nod to Adani's bid for acquiring Jaiprakash Associates. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-30",
+    "symbol": "BHEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bharat Heavy Electricals Limited with respect to recent news item captioned Centre relaxes Land Border norms for BHEL tenders.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-30",
+    "symbol": "INDUSINDBK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Indusind Bank Limited with respect to recent news item captioned SFIO summons former top executives of IndusInd Bank in accounting probe.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-30",
+    "symbol": "RBLBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from RBL Bank Limited with respect to recent news item captioned 137 cr diverted to China through mule accounts of RBL Bank in Telangana.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-03-30",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta offers to spend $5 billion in US, seeks global partnerships in energy sector.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-04-01",
+    "symbol": "SYRMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Syrma Sgs Technology Limited with respect to recent news item captioned Syrma SGS Announces Rs 1,600 Crore Investment To Build PCB, Component Units In Andhra Pradesh. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-04-15",
+    "symbol": "PWL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Physicswallah Limited with respect to recent news item captioned PhysicsWallah set to acquire stake in test-prep platform Rojgar With Ankit. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-04-23",
+    "symbol": "DRREDDY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited with respect to recent news item captioned Dr. Reddys Laboratories still awaiting approval for a major near-term trigger, sources say. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-04-24",
+    "symbol": "ANANTRAJ",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Anant Raj Limited with respect to recent news item captioned Breaking: ED conducts raids at Anant Raj Limited s Delhi office in money laundering case. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
    },
    {
     "date": "2026-04-30",
@@ -1929,12 +2512,36 @@
     "attachment": "https://nsearchives.nseindia.com/corporate/LALPATHLAB_30042026153400_FinalBMOutcome30042026.pdf"
    },
    {
+    "date": "2026-05-06",
+    "symbol": "BIOCON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Biocon Limited with respect to recent news item captioned Biocon s Kiran Mazumdar-Shaw chooses niece Claire Mazumdar as successor: Report. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
     "date": "2026-05-13",
     "symbol": "IIFLCAPS",
     "category": "Open Offer",
     "headline": "ICICI Securities Ltd has submitted to the Exchange a copy of Detailed public statement in terms of Regulations 3(1), 3(2) and 4 Read with Regulations 13(4) , 14, 15(2) Read with Regulation 13(2A) and Other applicable Regulations of the SEBI (SAST) Regulations, 2011, and Subsequent amendments thereto, to the public shareholders of the company.",
     "read_status": "skipped:slow-pdf",
     "attachment": "https://nsearchives.nseindia.com/corporate/team_bbodade_13052026155822_IIFLCAPS1.zip"
+   },
+   {
+    "date": "2026-05-20",
+    "symbol": "APOLLOHOSP",
+    "category": "Amalgamation/Merger",
+    "headline": "Apollo Hospitals Enterprise Limited has informed the Exchange about Amalgamation/Merger",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.com/corporate/APOLLOHOSP_20052026181700_SE_outcome_Board_Meeting.pdf"
+   },
+   {
+    "date": "2026-05-25",
+    "symbol": "LLOYDSME",
+    "category": "Shareholders meeting",
+    "headline": "Notice of 49th Annual General Meeting of the Company for the Financial Year 2025-26 to be held on 19th June, 2026, at 12:00 Noon.",
+    "read_status": "skipped:size>60MB",
+    "attachment": "https://nsearchives.nseindia.com/corporate/LLOYDSME_25052026213921_20260500_Intimation_of_Annual_Report_NSE.pdf"
    },
    {
     "date": "2026-05-29",
@@ -1953,12 +2560,108 @@
     "attachment": "https://nsearchives.nseindia.com/corporate/AMCSECRETARIAL_29052026151355_ICICIPRUAMCINTIMATION.pdf"
    },
    {
+    "date": "2026-06-02",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned ED conducts searches against Vedanta Group in FEMA probe. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-06-03",
+    "symbol": "INDUSINDBK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Indusind Bank Limited with respect to recent news item captioned IndusInd Bank share falls over 2% after report of fresh whistleblower complaint to PMO, RBI. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-06-05",
+    "symbol": "HINDZINC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Hindustan Zinc Limited with respect to recent news item captioned Hindustan Zinc stock crashes over 4% today on report of possible government stake sale; among top largecap losers. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-06-12",
+    "symbol": "MTARTECH",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Mtar Technologies Limited with respect to recent news item captioned MTAR Tech rebounds 10% on Bloom Energy project clarity; Here's what the management said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-01",
+    "symbol": "ZEEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee Entertainment shares jump 6% after Rs 418 crore FDI approval.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-07",
+    "symbol": "OLAELEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric Shares Slip 5% Amid Reports Of Two Suppliers Moving NCLT Over Dues.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-08",
+    "symbol": "ATHERENERG",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ather Energy Limited with respect to recent news item captioned Ather Energy picks army of 12 investment banks ahead of capital raise. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-09",
+    "symbol": "APOLLO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Apollo Micro Systems Limited with respect to recent news item captioned Apollo Micro Systems nears deal to buy Premier Explosives. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-09",
+    "symbol": "BORORENEW",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from BOROSIL RENEWABLES LIMITED with respect to recent news item captioned Borosil Renewables stock surges over 10% on report of strategic investment talks.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-13",
+    "symbol": "HAPPSTMNDS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned ITC Infotech emerges as frontrunner to acquire majority stake in Happiest Minds.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-07-13",
+    "symbol": "JSWDULUX",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from JSW Dulux Limited with respect to recent news item captioned Akzo Nobel rejects Nippons $8.6 billion offer for paint business. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
     "date": "2026-07-15",
     "symbol": "ANGELONE",
     "category": "Outcome of Board Meeting",
     "headline": "Angel One Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
     "read_status": "no-text:pdf",
     "attachment": "https://nsearchives.nseindia.com/corporate/ANGEL8896_15072026173936_OutcomeoftheBoardmeeting_15072026signed.pdf"
+   },
+   {
+    "date": "2026-07-15",
+    "symbol": "TMCV",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned Tata Motors partners with UCO Bank for commercial vehicle financing. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
    },
    {
     "date": "2026-07-22",
@@ -1986,6 +2689,14 @@
    },
    {
     "date": "2026-08-05",
+    "symbol": "CELLO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Cello World Limited with respect to recent news item captioned Bain Capital leads talks to buy majority stake in Cello World. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-05",
     "symbol": "GODREJAGRO",
     "category": "Appointment",
     "headline": "Godrej Agrovet Limited has informed the Exchange regarding Appointment of Mr RAVISHANKAR A as Chief Financial Officer of the company w.e.f. October 01, 2026.",
@@ -2001,12 +2712,164 @@
     "attachment": "https://nsearchives.nseindia.com/corporate/IXIGO_06082026183801_Outcome_Board_Meeting_06082026.pdf"
    },
    {
+    "date": "2026-08-07",
+    "symbol": "AWL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from AWL Agri Business Limited with respect to recent news item captioned FSSAI imposes penalty, adjudication order on AWL Agri Business Ltd. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-14",
+    "symbol": "ZEEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee Entertainment shares rise up to 7% as SAT grants conditional relief in SEBI case. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-18",
+    "symbol": "AEGISLOG",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Aegis Logistics Limited with respect to recent news item captioned Aegis Logistics in talks to acquire UAE?s Tristar for $1.5 billion. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-25",
+    "symbol": "JSFB",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jana Small Finance Bank Limited with respect to recent news item captioned Jana Small Finance Bank, Federal Bank shares fall up to 4% amid merger buzz. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-26",
+    "symbol": "DCBBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from DCB Bank Limited with respect to recent news item captioned DCB Bank in talks with PE firms for capital infusion, reports CNBC-TV18; shares rise 5.5%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-28",
+    "symbol": "HAPPSTMNDS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Happiest Minds Technologies Limited with respect to recent news item captioned Happiest Minds shares fall 6% as ITC Infotech likely to buy its promoter's stake. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-08-28",
+    "symbol": "YATHARTH",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Yatharth Hospital & Trauma Care Services Limited with respect to recent news item captioned Aster, Advent eye controlling stake in Yatharth Hospital, says report; shares rise 4.5%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-03",
+    "symbol": "SOLARINDS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Solar Industries India Limited with respect to recent news item captioned Solar Industries likely to acquire big global firm in South Africa, reports CNBC-Awaaz; shares rise 4.5%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-07",
+    "symbol": "ZEEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned ZEE Entertainment shares fell 6% today; here's why. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-08",
+    "symbol": "BANDHANBNK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank shares rise up to 4% as lender unveils four new credit cards. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-08",
+    "symbol": "ENRIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Siemens Energy India Limited with respect to recent news item captioned Siemens Energy India advances cleaner high-voltage grid infrastructure with its Blue portfolio. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-08",
+    "symbol": "GODREJPROP",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Godrej Properties Limited with respect to recent news item captioned Orris Infrastructure and Godrej Properties settles dispute over Gurugram project. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-23",
+    "symbol": "WHIRLPOOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Whirlpool of India Limited with respect to recent news item captioned Whirlpool of India promoter set to sell entire stake, reports CNBC-Awaaz; shares surge 17%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-25",
+    "symbol": "JSFB",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jana Small Finance Bank Limited with respect to recent news item captioned Exclusive Federal Bank-Jana SFB deal in final stages, may be announced soon. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-09-29",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani Airport Holdings raises $120 million through local bond issue.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-10-05",
+    "symbol": "APOLLO",
+    "category": "Updates",
+    "headline": "Cumulative Capital Private Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "read_status": "no-text:zip",
+    "attachment": "https://nsearchives.nseindia.com/corporate/team_sandeshc_05102026105341_APOLLO.zip"
+   },
+   {
+    "date": "2026-10-13",
+    "symbol": "BANDHANBNK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank stock jumps 7% on reports of Abu Dhabi's IHC exploring promoter stake acquisition. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
     "date": "2026-10-14",
     "symbol": "BHEL",
     "category": "Outcome of Board Meeting",
     "headline": "Bharat Heavy Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
     "read_status": "no-text:pdf",
     "attachment": "https://nsearchives.nseindia.com/corporate/BHEL_14102026133809_BHELRESULTS.pdf"
+   },
+   {
+    "date": "2026-10-14",
+    "symbol": "IDBI",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from IDBI Bank Limited with respect to recent news item captioned Cabinet Approves IDBI Bank Stake Sale To Fairfax For Rs 52,878 Crore; FM Calls It Strategic Restructuring. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-10-14",
+    "symbol": "IIFLCAPS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned SEBI imposes 2 lakh penalty on IIFL Capital Services over online bond platform violations. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
    },
    {
     "date": "2026-10-15",
@@ -2033,6 +2896,14 @@
     "attachment": "https://nsearchives.nseindia.com/corporate/IREDAEQ_19102026194549_Standalone_FS_Compress_30092026.pdf"
    },
    {
+    "date": "2026-10-19",
+    "symbol": "JSFB",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jana Small Finance Bank Limited with respect to recent news item captioned Federal Bank not in active acquisition talks, but open to deals: ED Harsh Dugar ET Now Exclusive. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
     "date": "2026-10-21",
     "symbol": "ADANIGREEN",
     "category": "Outcome of Board Meeting",
@@ -2047,6 +2918,14 @@
     "headline": "Swiggy Limited has informed the Exchange about Shareholders Letter dated October 22, 2026",
     "read_status": "no-text:pdf",
     "attachment": "https://nsearchives.nseindia.com/corporate/SWIGGY_22102026155201_Covering_Letter_Letter_to_Shareholders_Signed.pdf"
+   },
+   {
+    "date": "2026-10-23",
+    "symbol": "GRASIM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Grasim Industries Limited with respect to recent news item captioned Bombay HC Quashes Rs 329 Crore Tax Claim Against Grasim Over Vodafone Idea Rights Issue.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
    },
    {
     "date": "2026-10-23",
@@ -2071,6 +2950,38 @@
     "headline": "Gujarat Mineral Development Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
     "read_status": "skipped:size>60MB",
     "attachment": "https://nsearchives.nseindia.com/corporate/GMDCLTD_30102026122502_results0926.pdf"
+   },
+   {
+    "date": "2026-11-02",
+    "symbol": "SUNPHARMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Sun Pharmaceutical Industries Limited with respect to recent news item captioned India orders Sun Pharma to halt eye-care drug production at plant after quality lapses. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-11-02",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Odisha cancels 28.8 acres of land allotted to Vedanta over non-utilisation. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-11-11",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies to invest ?15,000 cr in green ammonia project in Andhra. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2026-11-16",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Setback for Vedanta as Supreme Court upholds rejection of Twin Star's Videocon plan; stock falls nearly 3%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
    }
   ]
  },
@@ -2890,6 +3801,14 @@
   "agree": 222,
   "differ": [],
   "second_source": "_all_daily_long.csv",
+  "actions": 1,
+  "actions_borne_out": 1,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 24,
+   "with_both_prices": 24,
+   "with_cagr": 9
+  },
   "unreviewed": []
  },
  "hard_failures": []

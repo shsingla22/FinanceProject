@@ -1953,6 +1953,8 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
     if final_line(o):
         A += [f"**Final shareholding:** {final_line(o)}", ""]
     A += [routes_line(o), ""]
+    if returns_line(c):
+        A += [returns_line(c), ""]
     if small_note(o):
         A += [f"> {small_note(o)}", ""]
     if st.get("structure"):
@@ -2003,6 +2005,74 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
     return A
 
 
+def announced_day(c: dict) -> str:
+    """The day the change was first shown: the reading's own date, else the first dated step of its timeline."""
+    o = c["ownership"]
+    if _date(o.get("announced_on")):
+        return o["announced_on"][:10]
+    steps = sorted(r["date"] for r in (o.get("structure") or {}).get("timeline") or [] if _date(r.get("date")))
+    return steps[0] if steps else ""
+
+
+def returns_of(c: dict) -> dict:
+    """The share price at the announcement, the present price and the return between them ({} when it cannot be had)."""
+    day = announced_day(c)
+    upto = (c.get("listing") or {}).get("as_of") or dt.date.today().isoformat()
+    return T.returns_since(c["symbol"], day, upto) if day else {}
+
+
+def _then_cell(r: dict) -> str:
+    """The price at the announcement as it traded, and in today's shares when a split or bonus came after."""
+    if not r:
+        return "—"
+    s = f"₹{r['then'][1]:,.2f} ({r['then'][0]})"
+    return s + (f"; ₹{r['then_today']:,.2f} in today's shares" if abs(r["then_today"] - r["then"][1]) > 0.005 else "")
+
+
+def _return_cell(r: dict) -> str:
+    if not r:
+        return "—"
+    mark = "†" if r.get("breaks") else ""
+    if r.get("cagr_pct") is None:
+        return f"{_pct(r['total_pct'])}{mark} in {max(1, round(r['years'] * 12))} months (under a year: not annualised)"
+    return f"**{_pct(r['cagr_pct'])} a year**{mark} ({_pct(r['total_pct'])} in {r['years']:.1f} years)"
+
+
+def returns_line(c: dict) -> str:
+    """The explanation's sentence: then, now, the return and the index beside it."""
+    r = returns_of(c)
+    if not r:
+        return ""
+    s = (f"**Share price since the announcement:** {_then_cell(r)} → ₹{r['now'][1]:,.2f} on {r['now'][0]}: {_return_cell(r)}")
+    if r.get("index_total_pct") is not None:
+        s += (f"; Nifty 500 {_pct(r['index_cagr_pct'])} a year ({_pct(r['index_total_pct'])})" if r.get("index_cagr_pct") is not None
+              else f"; Nifty 500 {_pct(r['index_total_pct'])} over the same days")
+    s += ". Price only, dividends not included."
+    if r.get("adjusted"):
+        s += f" Allows for: {'; '.join(r['adjusted'])}."
+    if r.get("breaks"):
+        s += f" † {'; '.join(r['breaks'])} fell in between: the two prices are not directly comparable."
+    return s
+
+
+def returns_table(own: list[dict]) -> list[str]:
+    """Every change with a price on both days, best annual return first; the changes under a year old after them."""
+    rows = [(c, returns_of(c)) for c in own]
+    rows = [(c, r) for c, r in rows if r]
+    rows.sort(key=lambda x: (x[1].get("cagr_pct") is None, -(x[1]["cagr_pct"] if x[1].get("cagr_pct") is not None else x[1]["total_pct"])))
+    A = ["| Company | Kind of change | Announced | Share price at announcement | Present share price | Total move | CAGR | Nifty 500 CAGR | CAGR over the index |",
+         "|---|---|---|---:|---:|---:|---:|---:|---:|"]
+    for c, r in rows:
+        o = c["ownership"]
+        mark = "†" if r.get("breaks") else ""
+        cagr, idx = r.get("cagr_pct"), r.get("index_cagr_pct")
+        A.append(f"| **{c['symbol']}** — {c['company']} | {o.get('kind') or o['label']} | {announced_day(c)} | {_then_cell(r)} | ₹{r['now'][1]:,.2f} | "
+                 f"{_pct(r['total_pct'])}{mark} | {('**' + _pct(cagr) + '**' + mark) if cagr is not None else 'under a year'} | "
+                 f"{_pct(idx) if idx is not None else (_pct(r['index_total_pct']) + ' (total)' if r.get('index_total_pct') is not None else '—')} | "
+                 f"{(format(cagr - idx, '+.1f').replace('-', '−') + ' pts') if cagr is not None and idx is not None else '—'} |")
+    return A
+
+
 def ownership_list(own: list[dict]) -> list[str]:
     """Section 1's table: one short row per company — the kind of change,
     the outgoing promoter and what it holds at the end, the new promoter and
@@ -2010,14 +2080,16 @@ def ownership_list(own: list[dict]) -> list[str]:
     brackets), how the stake was acquired, who stays, the promoter group in
     the exchange's register, and where it stands."""
     A = ["| Company | Kind of change | Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | "
-         "How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         "How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status | "
+         "Share price at announcement | Present share price | Return since (CAGR) |",
+         "|---|---|---|---|---|---|---|---|---|---|---:|---:|---|"]
     for c in own:
         o = c["ownership"]
         mv = c["own"].get("shareholding") or {}
         hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
         kind = (o.get("kind") or o["label"]) + (f" — **small holding: the leaving promoter held {o['leaving_pct']:g}%**" if o.get("small_exit") else "")
         names = owners_names
+        ret = returns_of(c)
         out_name, out_final = names(o.get("leaving") or []), final_cell(o, "outgoing")
         before = _clean(o.get("control_before"))
         if out_name == "nobody" and o["verdict"] == "promoter_exit" and not o.get("arriving"):
@@ -2030,7 +2102,8 @@ def ownership_list(own: list[dict]) -> list[str]:
                  f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {routes_cell(o)} | "
                  f"{staying_cell(o)} | {hold} | "
                  f"{o.get('status') or 'completed'}" + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "")
-                 + (" ⚠ names not matched in the filings read" if o.get("verified") is False else "") + " |")
+                 + (" ⚠ names not matched in the filings read" if o.get("verified") is False else "")
+                 + f" | {_then_cell(ret)} | {('₹' + format(ret['now'][1], ',.2f')) if ret else '—'} | {_return_cell(ret)} |")
     return A
 
 
@@ -2234,8 +2307,10 @@ def render_report(record: dict) -> str:
           "where nobody arrives, how the promoter left. A promoter who remains a promoter is shown as **staying**, never as outgoing. "
           "Each owner is named by who ultimately controls it (the sponsor, group, family or government), with the holding entity in "
           f"brackets. Where the promoter who left held less than {SMALL_HOLDING_PCT:g}% of the company, the row says so: the change is "
-          "real but small. Under the table, each company's explanation repeats the final shareholding and the route in words, then the "
-          "legs and the timeline.", ""]
+          "real but small. The last three columns are **the share price at the announcement** (the close on the day the change was first "
+          "shown), **the present share price** (the latest close on file) and **the return between them** — the CAGR where a year or more "
+          "has passed, the plain move where it has not; price only, allowing for splits and bonuses. Under the table, each company's "
+          "explanation repeats the final shareholding, the route and the return in words, then the legs and the timeline.", ""]
     A += ownership_list(own) + [""]
     if same:
         A += ["**Not a change of owner — the same owner moved its holding between its own vehicles.** These were read, looked through to "
@@ -2392,6 +2467,15 @@ def seat_rows(cos: list[dict]) -> list[dict]:
     return out
 
 
+def _returns_csv(c: dict) -> dict:
+    r = returns_of(c) if (c.get("ownership") or {}).get("verdict") in REPORT_OWNERSHIP else {}
+    return {"announcement_price_date": r["then"][0] if r else "", "announcement_price": r["then"][1] if r else "",
+            "announcement_price_in_todays_shares": r.get("then_today", "") if r else "", "present_price_date": r["now"][0] if r else "",
+            "present_price": r["now"][1] if r else "", "total_return_pct": r.get("total_pct", "") if r else "",
+            "years": r.get("years", "") if r else "", "cagr_pct": "" if not r or r.get("cagr_pct") is None else r["cagr_pct"],
+            "nifty500_cagr_pct": "" if not r or r.get("index_cagr_pct") is None else r["index_cagr_pct"]}
+
+
 def own_rows(cos: list[dict]) -> list[dict]:
     out = []
     for c in cos:
@@ -2415,6 +2499,7 @@ def own_rows(cos: list[dict]) -> list[dict]:
                     "staying_final_pct": ((o.get("final") or {}).get("staying") or {}).get("pct"),
                     "final_basis": (o.get("final") or {}).get("basis", ""),
                     "acquired_by": " + ".join(ROUTE_NAME[r] for r in o.get("routes") or []), "how_acquired": o.get("how_acquired", ""),
+                    **_returns_csv(c),
                     "promoter_base": mv.get("base", ["", ""])[1] if mv.get("base") else "", "promoter_latest": mv.get("latest", ["", ""])[1] if mv.get("latest") else "",
                     "control_changes": o.get("control_changes"), "announced_on": o.get("announced_on", ""), "verified": o.get("verified"),
                     "quote": o.get("quote", "")})
@@ -2648,12 +2733,21 @@ def render_history(records: list[dict], merged: dict, years: int) -> str:
         A += ["> **Incomplete.** The reading model failed on some candidate companies, so their year is NOT read and a change there can be "
               "missing: " + "; ".join(f"{w}: {len(s)} companies ({', '.join(s[:12])}{'…' if len(s) > 12 else ''})" for w, s in failed.items() if s)
               + ". Run `analyze.py history` again: only these are asked again.", ""]
+    A += ["## Returns since each change", "",
+          "For every change: the share price at the announcement (the close on the day the change was first shown — the next session's when "
+          "the market was shut), the present share price (the latest close on file), the total move, and the **CAGR** — the yearly rate that "
+          "turns the first price into the second — beside the Nifty 500 over the same days. Best first; changes under a year old come last and "
+          "are not annualised. Price only: dividends are not included. Where a split or bonus came after the announcement the earlier price is "
+          "also given in today's shares, and the return is worked on that; † marks a demerger in between, which makes the two prices not "
+          "directly comparable.", ""]
+    A += returns_table(ev) + [""]
     A += ["## 1. Companies where the promoters changed", "",
           "Each row gives the **outgoing promoter** and what it holds at the end, the **new promoter** and what it holds at the end, **how the "
           "stake was acquired** (every route, in order; where nobody arrives, how the promoter left) and who is **staying**. Each owner is "
           f"named by who ultimately controls it, with the holding entity in brackets. A promoter who left holding under {SMALL_HOLDING_PCT:g}% "
           "is marked: the change is real but small. \"Promoter group (NSE register)\" is the register's figure at the start and the end of "
-          "that year.", ""]
+          "that year. The last three columns are the share price at the announcement, the present share price and the return between them "
+          "(CAGR, with the total move).", ""]
     for rec in records:
         w = (rec["meta"]["window_from"], rec["meta"]["window_to"])
         xs = by_w.get(w, [])

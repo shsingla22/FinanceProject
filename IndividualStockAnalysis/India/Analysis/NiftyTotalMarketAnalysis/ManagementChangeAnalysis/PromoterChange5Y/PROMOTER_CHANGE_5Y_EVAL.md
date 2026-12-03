@@ -6,9 +6,9 @@ Each year of the multi-year run is checked like the one-year run, on the ownersh
 |---|---|---|---|---|---|---|---|---|
 | 2025-11-26 → 2026-11-26 | 64 of 64 (0 read as no change) | 7 of 7 | 23 of 24 | 23 of 24; 20 agree, 0 differ | 24 of 24 | 23 of 24; 24; 16 agree, 0 differ | 440 of 450 | none |
 | 2024-11-26 → 2025-11-26 | 68 of 68 (2 read as no change) | 13 of 14 | 39 of 39 | 38 of 39; 34 agree, 0 differ | 39 of 39 | 34 of 39; 39; 29 agree, 2 differ | 742 of 742 | none |
-| 2023-11-27 → 2024-11-26 | 80 of 80 (1 read as no change) | 8 of 8 | 26 of 27 | 24 of 27; 21 agree, 0 differ | 27 of 27 | 25 of 27; 27; 9 agree, 2 differ | 431 of 441 | none |
-| 2022-11-27 → 2023-11-27 | 56 of 56 (0 read as no change) | 5 of 5 | 24 of 27 | 22 of 27; 18 agree, 0 differ | 27 of 27 | 25 of 27; 27; 12 agree, 2 differ | 314 of 319 | E8: only 88.9% of reported changes verified |
-| 2021-11-27 → 2022-11-27 | 43 of 43 (5 read as no change) | 5 of 5 | 22 of 23 | 22 of 23; 18 agree, 2 differ | 23 of 23 | 20 of 23; 23; 13 agree, 0 differ | 364 of 380 | none |
+| 2023-11-27 → 2024-11-26 | 80 of 80 (1 read as no change) | 8 of 8 | 26 of 27 | 24 of 27; 21 agree, 0 differ | 27 of 27 | 25 of 27; 27; 9 agree, 2 differ | 432 of 441 | none |
+| 2022-11-27 → 2023-11-27 | 56 of 56 (0 read as no change) | 5 of 5 | 24 of 27 | 22 of 27; 18 agree, 0 differ | 27 of 27 | 25 of 27; 27; 12 agree, 2 differ | 316 of 319 | E8: only 88.9% of reported changes verified |
+| 2021-11-27 → 2022-11-27 | 43 of 43 (5 read as no change) | 5 of 5 | 22 of 23 | 22 of 23; 18 agree, 2 differ | 23 of 23 | 20 of 23; 23; 13 agree, 0 differ | 368 of 380 | none |
 
 ## Listed for a person to read
 

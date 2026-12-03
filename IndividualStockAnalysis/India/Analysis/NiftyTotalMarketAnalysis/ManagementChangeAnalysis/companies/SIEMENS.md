@@ -32,6 +32,8 @@
 
 **How the promoter left:** Other + Reclassification — Nobody arrived. Siemens Energy Holding B.V. sold its 1.00% to Siemens International Holding B.V. at about ₹3,203.37 a share. A further 4.07% moved by inter-se transfer disclosed on 22 December 2025. Both Siemens Energy entities then held nil and sought reclassification as public.
 
+**Share price since the announcement:** ₹3,142.80 (2025-12-09) → ₹3,708.60 on 2026-12-01: +18.0% in 12 months (under a year: not annualised); Nifty 500 +3.1% over the same days. Price only, dividends not included.
+
 **How it was structured:** Siemens Energy Holding first sold its 1.00% to fellow promoter Siemens International Holding at about ₹3,203.37 a share, lifting it to 48.70%. Siemens Energy Holdco's 5.00% then also left its hands; date and price are not stated. Both, holding nil, asked to be reclassified as public. Total promoter holding stayed 75.0%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

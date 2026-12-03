@@ -33,6 +33,8 @@
 
 **How the promoter left:** Market sale / OFS + Reclassification — WestBridge Crossover Fund sold 16.19%, Konark Trust 0.26% and MMPL Trust 0.01% through on-market sales on 4 September 2025. Buyers and price are not stated. WestBridge then applied to be reclassified as public; the board approved and the company applied to the exchanges.
 
+**Share price since the announcement:** ₹338.05 (2025-09-05) → ₹182.89 on 2026-12-01: **−39.1% a year** (−45.9% in 1.2 years); Nifty 500 +5.0% a year (+6.2%). Price only, dividends not included.
+
 **How it was structured:** There was no acquirer and no open offer. WestBridge Crossover Fund and two promoter-group trusts sold their entire 16.46% on the market on 4 September 2025, taking them to nil. WestBridge then asked to be reclassified from promoter to public; the board approved, and exchange and shareholder approval were still awaited.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

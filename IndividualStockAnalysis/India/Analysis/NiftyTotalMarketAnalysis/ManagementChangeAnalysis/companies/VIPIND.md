@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Share purchase (buyout) + Block / bulk deal + Open offer — Multiples and persons acting with it agreed on 13 July 2025 to buy up to 4,54,46,305 shares from Piramal promoter entities. They bought 5.91% on 26 September 2025 at ₹388 through the market. The two funds bought a further 18.68% in December 2025. An open offer was triggered.
 
+**Share price since the announcement:** ₹481.65 (2025-07-14) → ₹245.33 on 2026-12-01: **−38.6% a year** (−49.1% in 1.4 years); Nifty 500 +2.9% a year (+4.0%). Price only, dividends not included.
+
 **How it was structured:** Piramal promoter entities signed a share purchase agreement and shareholders' agreement with Multiples on 13 July 2025, triggering an open offer. Multiples took board control and promoter status on 23 September 2025, then bought 5.91% on-market at ₹388. In December 2025 Piramal entities sold 26.07%, leaving Multiples at 22.92% and the Piramals at 17.11%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

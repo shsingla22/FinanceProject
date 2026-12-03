@@ -3745,13 +3745,21 @@
  },
  "E12": {
   "timeline_rows": 380,
-  "priced": 364,
+  "priced": 368,
   "future_dates": 0,
-  "no_price": 16,
+  "no_price": 12,
   "compared": 0,
   "agree": 0,
   "differ": [],
   "second_source": "_all_daily_long.csv",
+  "actions": 2,
+  "actions_borne_out": 2,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 23,
+   "with_both_prices": 22,
+   "with_cagr": 22
+  },
   "unreviewed": []
  },
  "hard_failures": []

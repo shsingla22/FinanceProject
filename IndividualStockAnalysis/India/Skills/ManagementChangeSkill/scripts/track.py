@@ -631,3 +631,53 @@ def price_span(symbol: str, first_day: str, last_day: str) -> dict:
     if ia and ib:
         out["index_change_pct"] = round(100 * (ib[1] / ia[1] - 1), 2)
     return out
+
+
+def returns_since(symbol: str, announced: str, upto: str) -> dict:
+    """The share from the day a change was announced to the latest close:
+    {'then': (session, close as it traded), 'then_today': the same price in
+    today's shares (after the splits and bonuses since), 'now': (session,
+    close), 'total_pct', 'years', 'cagr_pct' (None under a year: a few
+    months' move is not annualised), 'index_total_pct', 'index_cagr_pct',
+    'adjusted', 'breaks'}. The announcement price is the close of that day —
+    of the next session when the market was shut. Price only: dividends are
+    not included. {} when the price files do not cover either day."""
+    then = close_at(symbol, announced, +1)
+    now = close_at(symbol, upto, -1, reach=10)
+    if not then or not now or now[0] <= then[0]:
+        return {}
+    adj = adjustment(symbol, then[0], now[0])
+    base = then[1] * adj["factor"]
+    years = (dt.date.fromisoformat(now[0]) - dt.date.fromisoformat(then[0])).days / 365.25
+    grow = now[1] / base
+    out = {"then": then, "then_today": round(base, 2), "now": now, "total_pct": round(100 * (grow - 1), 1), "years": round(years, 2),
+           "cagr_pct": round(100 * (grow ** (1 / years) - 1), 1) if years >= 1 else None,
+           "adjusted": adj["notes"], "breaks": adj["breaks"], "index_total_pct": None, "index_cagr_pct": None}
+    ia, ib = close_at("^NIFTY500", then[0], -1), close_at("^NIFTY500", now[0], -1)
+    if ia and ib:
+        g = ib[1] / ia[1]
+        out["index_total_pct"] = round(100 * (g - 1), 1)
+        out["index_cagr_pct"] = round(100 * (g ** (1 / years) - 1), 1) if years >= 1 else None
+    return out
+
+
+def check_actions(symbol: str, since: str) -> list[dict]:
+    """Each split and bonus of a company since `since`, set against what the
+    share did on the ex-date: [{'ex', 'purposes', 'expected', 'observed',
+    'agrees'}]. Actions on one day are taken together. An action the price
+    does not bear out would distort every return worked across it."""
+    acts = corporate_actions()
+    by_day: dict[str, dict] = {}
+    for n in {symbol, symbol_on(symbol, since)}:
+        for a in acts.get(n, []):
+            if a["factor"] and a["ex"] >= since:
+                d = by_day.setdefault(a["ex"], {"ex": a["ex"], "purposes": [], "expected": 1.0})
+                if a["purpose"] not in d["purposes"]:
+                    d["purposes"].append(a["purpose"])
+                    d["expected"] *= a["factor"]
+    out = []
+    for ex, d in sorted(by_day.items()):
+        cur, prev = close_at(symbol, ex, +1, reach=4), close_at(symbol, ex, -1, reach=10, include=False)
+        obs = round(cur[1] / prev[1], 3) if cur and prev else None
+        out.append({**d, "expected": round(d["expected"], 3), "observed": obs, "agrees": None if obs is None else 0.6 <= obs / d["expected"] <= 1.67})
+    return out

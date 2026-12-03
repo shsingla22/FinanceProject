@@ -34,6 +34,8 @@
 
 **How the promoter left:** Block / bulk deal + Reclassification — Nobody arrives. Venkatachalam Ramaswamy sold 1.06% in a bulk deal, and Rashesh Chandrakant Shah bought 1.06%. He then resigned as director and, with Aparna T. C., requested reclassification from promoter to public under Regulation 31A. That request is pending approvals.
 
+**Share price since the announcement:** ₹133.21 (2026-11-12) → ₹122.02 on 2026-12-01: −8.4% in 1 months (under a year: not annualised); Nifty 500 +1.6% over the same days. Price only, dividends not included.
+
 **How it was structured:** No acquirer and no open offer. Venkatachalam Ramaswamy sold 1.06% in a bulk deal, bought by Rashesh Shah. He then resigned from the board effective 11 November 2026. He and Aparna T. C. asked to be reclassified from promoter to public, which would remove their shares from the promoter count. Approvals are pending.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

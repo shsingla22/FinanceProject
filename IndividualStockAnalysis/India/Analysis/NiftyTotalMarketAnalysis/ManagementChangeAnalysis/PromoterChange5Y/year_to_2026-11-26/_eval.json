@@ -5249,6 +5249,14 @@
   "agree": 244,
   "differ": [],
   "second_source": "_all_daily_long.csv",
+  "actions": 1,
+  "actions_borne_out": 1,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 24,
+   "with_both_prices": 24,
+   "with_cagr": 9
+  },
   "unreviewed": []
  },
  "hard_failures": []

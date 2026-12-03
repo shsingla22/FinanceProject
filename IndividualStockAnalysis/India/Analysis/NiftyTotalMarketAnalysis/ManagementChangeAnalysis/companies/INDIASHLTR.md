@@ -33,6 +33,8 @@
 
 **How the promoter left:** Reclassification — Anil Mehta and his promoter-group members asked on 16 December 2025 to be reclassified as public under Regulation 31A. The board approved on 7 February 2026, the exchanges on 21 May 2026 and shareholders on 24 June 2026. He kept his 1.44% as a public shareholder.
 
+**Share price since the announcement:** ₹860.05 (2025-12-16) → ₹631.90 on 2026-12-01: −26.5% in 12 months (under a year: not annualised); Nifty 500 +2.9% over the same days. Price only, dividends not included.
+
 > **Small holding.** The promoter who left held only 1.45% of the company; the promoter who stays — WestBridge, 46.26% → 45.91% — is unchanged. Control after: WestBridge (sole promoter, through WestBridge Crossover Fund and Aravali Investment Holdings).
 
 **How it was structured:** A single leg with no share transfer. Anil Mehta, his relatives and the Crossland entities asked to move from promoter to public. The board, then the stock exchanges, then shareholders approved. Anil Mehta keeps his 1,570,734 shares (1.44%) as a public shareholder. WestBridge remains the sole promoter. WestBridge also sought removal of three nil-holding group entities.

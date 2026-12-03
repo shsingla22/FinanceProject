@@ -14,34 +14,34 @@ What is listed, and what is not. **Ownership** means a change in who the promote
 
 ## 1. Companies where the ownership is changing
 
-Each row gives the **outgoing promoter** and what it holds at the end (0% when it sold out; what it kept, as a public shareholder, when it did not), the **new promoter** and what it holds at the end ("on completion" while the change is still in progress), and **how the stake was acquired** — every route, in the order used: a share purchase from the earlier promoter (a buyout), an open offer to the public, a preferential issue of new shares, a merger, an insolvency resolution, a block deal; where nobody arrives, how the promoter left. A promoter who remains a promoter is shown as **staying**, never as outgoing. Each owner is named by who ultimately controls it (the sponsor, group, family or government), with the holding entity in brackets. Where the promoter who left held less than 5% of the company, the row says so: the change is real but small. Under the table, each company's explanation repeats the final shareholding and the route in words, then the legs and the timeline.
+Each row gives the **outgoing promoter** and what it holds at the end (0% when it sold out; what it kept, as a public shareholder, when it did not), the **new promoter** and what it holds at the end ("on completion" while the change is still in progress), and **how the stake was acquired** — every route, in the order used: a share purchase from the earlier promoter (a buyout), an open offer to the public, a preferential issue of new shares, a merger, an insolvency resolution, a block deal; where nobody arrives, how the promoter left. A promoter who remains a promoter is shown as **staying**, never as outgoing. Each owner is named by who ultimately controls it (the sponsor, group, family or government), with the holding entity in brackets. Where the promoter who left held less than 5% of the company, the row says so: the change is real but small. The last three columns are **the share price at the announcement** (the close on the day the change was first shown), **the present share price** (the latest close on file) and **the return between them** — the CAGR where a year or more has passed, the plain move where it has not; price only, allowing for splits and bonuses. Under the table, each company's explanation repeats the final shareholding, the route and the return in words, then the legs and the timeline.
 
-| Company | Kind of change | Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status |
-|---|---|---|---|---|---|---|---|---|---|
-| **CASTROLIND** — Castrol India Ltd. | New controlling owner | BP p.l.c. | **0%** (was 51%) | Stonepeak (Motion JVCo Limited) | **51%** | Parent acquired (indirect) + Open offer | nobody | 51.0% → 51.0% | completed, first shown 2025-12-24 |
-| **JPPOWER** — Jaiprakash Power Ventures Ltd. | New controlling owner | Jaypee Group (Jaiprakash Associates Limited) | **0%** (was 24%) | Adani Group (Adani Power Limited) | **24%** | Insolvency resolution + Share purchase (buyout) | nobody | 24.0% → 24.0% | completed, first shown 2026-03-17 |
-| **JSWDULUX** — JSW Dulux Ltd. | New controlling owner | Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.) | **9%** (was 69.76%), kept as a public shareholder | JSW Group (JSW Paints Limited) | **61.2%** | Open offer + Share purchase (buyout) | nobody | 69.76% → 61.2% | completed, first shown 2025-06-27 |
-| **RBA** — Restaurant Brands Asia Ltd. | New controlling owner | Everstone Capital (QSR Asia Pte. Ltd.) | **0%** (was 11.26%) | Inspira Global (Lenexis Foodworks Private Limited; Aayush Madhusudan Agrawal and others) | **41.78%** | Preferential issue + Open offer + Share purchase (buyout) | nobody | 11.27% → 41.73% | completed, first shown 2026-01-20 |
-| **RBLBANK** — RBL Bank Ltd. | New controlling owner | nobody | — | Emirates NBD | **60%** | Open offer + Preferential issue | nobody | 0.0% → 59.88% | completed, first shown 2025-10-18 |
-| **SAMMAANCAP** — Sammaan Capital Ltd. | New controlling owner | nobody | — | International Holding Company (Avenir Investment RSC Ltd) | **33.32%** | Preferential issue + Open offer + Warrants / convertibles | nobody | 0.0% → 33.32% | completed, first shown 2025-10-02 |
-| **APLAPOLLO** — APL Apollo Tubes Ltd. | New controlling owner | Gupta promoter family (S Gupta Holding Private Limited; Other promoters and promoter group members) | **1.58%** (was 28.18%), kept as a public shareholder on completion | Tata Steel | **26.38%** on completion | Block / bulk deal + Share purchase (buyout) + Open offer | nobody | 28.3% → 28.18% | in progress, first shown 2026-11-23 |
-| **ASTERDM** — Aster DM Quality Care Ltd. | New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | Merger / scheme | Moopen family (Azad Moopen Mandayapurath and promoter group): **24.01%** (was 40.39%) | 40.39% → 53.79% | completed, first shown 2026-07-01 |
-| **IIFLCAPS** — IIFL Capital Services Ltd. | New co-promoter | nobody | — | Fairfax (FIH Mauritius Investments Ltd) | **51%** | Preferential issue + Open offer + Share purchase (buyout) | Nirmal Jain and R. Venkataraman (Nirmal Jain, Venkataraman Rajamani and promoter group): **25.8%** (was 30.49%) | 30.98% → 25.8% | completed, first shown 2026-05-07 |
-| **MANAPPURAM** — Manappuram Finance Ltd. | New co-promoter | nobody | — | Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited) | **9.89%** | Preferential issue + Open offer | Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group): **31.77%** (was 35.25%) | 35.25% → 41.66% | completed, first shown 2025-03-20 |
-| **VIPIND** — V.I.P. Industries Ltd. | New co-promoter | nobody | — | Multiples Private Equity | **22.92%** | Share purchase (buyout) + Block / bulk deal + Open offer | Dilip Piramal family (DGP Securities and other Piramal promoter entities): **17.11%** (was 43.8%) | 49.73% → 42.35% | completed, first shown 2025-07-13 |
-| **AWL** — AWL Agri Business Ltd. | Promoter exit | Adani Group (Adani Commodities LLP) | **0%** (was 20%) | nobody | — | Promoter left by: Share purchase (buyout) + Block / bulk deal + Reclassification | Wilmar International (Lence Pte. Ltd.): **56.94%** (was 43.94%) | 63.94% → 56.94% | completed, first shown 2025-07-17 |
-| **EPL** — EPL Ltd. | Promoter exit | Blackstone (Epsilon Bidco Pte. Ltd.) | **0%** (was 26.38%) | nobody | — | Promoter left by: Block / bulk deal + Reclassification | nobody | 26.4% → 0.0% | completed, first shown 2026-09-03 |
-| **APTUS** — Aptus Value Housing Finance India Ltd. | Promoter exit | WestBridge | **0%** (was 16.46%) on completion | nobody | — | Promoter left by: Market sale / OFS + Reclassification | Remaining promoter and promoter group: **23.86%** (was 23.87%) on completion | 23.87% → 23.86% | in progress, first shown 2025-09-05 |
-| **AVALON** — Avalon Technologies Ltd. | Promoter exit | Bhaskar Srinivasan (BBS Family Trust; KBS Family Trust and others) | **9.42%** (was 15.42%), kept as a public shareholder on completion | nobody | — | Promoter left by: Block / bulk deal + Reclassification | Other promoters and promoter group: **28.93%** (was 28.97%) on completion | 44.46% → 40.35% | in progress, first shown 2026-10-15 |
-| **EDELWEISS** — Edelweiss Financial Services Ltd. | Promoter exit | Venkatachalam Ramaswamy; Aparna T. C. | not stated | nobody | — | Promoter left by: Block / bulk deal + Reclassification | Remaining promoters and promoter group | 32.7% → 31.54% | in progress, first shown 2026-11-12 |
-| **SIEMENS** — Siemens Ltd. | Promoter exit | Siemens Energy | **0%** (was 6%) on completion | nobody | — | Promoter left by: Other + Reclassification | Siemens AG (Siemens International Holding B.V.; Siemens Aktiengesellschaft and others): **75%** (was 69%) on completion | 75.0% → 75.0% | in progress, first shown 2025-12-09 |
-| **STARCEMENT** — Star Cement Ltd. | Promoter exit | Chamaria family (Chamaria Group) | **6.05%**, kept as a public shareholder on completion | nobody | — | Promoter left by: Reclassification | Bhajanka family (Sajjan Bhajanka and persons acting together; Prem Kumar Bhajanka); Sanjay Agarwal family (Sanjay Agarwal with one person and one body corporate): **52.06%** on completion | 57.59% → 58.11% | in progress, first shown 2026-02-06 |
-| **ANTHEM** — Anthem Biosciences Ltd. | Promoter exit — **small holding: the leaving promoter held 3.05%** | Aruna Ganesh | **0%** (was 3.05%) | nobody | — | Promoter left by: Market sale / OFS | Remaining promoters and promoter group: **71.4%** (was 71.6%) | 74.69% → 71.4% | completed, first shown 2026-06-22 |
-| **INDIASHLTR** — India Shelter Finance Corporation Ltd. | Promoter exit — **small holding: the leaving promoter held 1.45%** | Anil Mehta family | **1.44%** (was 1.45%), kept as a public shareholder | nobody | — | Promoter left by: Reclassification | WestBridge: **45.91%** (was 46.26%) | 47.71% → 45.91% | completed, first shown 2025-12-16 |
-| **KPITTECH** — KPIT Technologies Ltd. | Promoter exit — **small holding: the leaving promoter held 0.82%** | Bhagwat family (Ajay Shridhar Bhagwat; Ashwini Ajay Bhagwat) | **0.82%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Pandit family (Proficient Finstock LLP; Nirmala Shashishekhar Pandit); Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil); Shrikrishna Manohar Patwardhan; and 3 others: **38.6%** | 39.44% → 38.6% | completed, first shown 2026-01-17 |
-| **RKFORGE** — Ramkrishna Forgings Ltd. | Promoter exit — **small holding: the leaving promoter held 3.59%** | Maa Chandi Financial Advisory Services | **3.57%** (was 3.59%), kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Jalan family (Riddhi Portfolio Private Limited; Naresh Jalan and others): **40.93%** | 43.13% → 40.93% | completed, first shown 2025-11-11 |
-| **SHILPAMED** — Shilpa Medicare Ltd. | Promoter exit — **small holding: the leaving promoter held 4.09%** | Suraj Kumar Inani; Priya Inani | **4.09%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Remaining promoter and promoter group: **40.13%** | 44.23% → 40.13% | completed, first shown 2025-08-13 |
-| **SUNPHARMA** — Sun Pharmaceutical Industries Ltd. | Promoter exit — **small holding: the leaving promoter held 1.8%** | Valia family (Sudhir Vrundavandas Valia; Raksha Sudhir Valia and others) | **1.8%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Continuing Promoter and Promoter Group: **52.68%** | 54.48% → 52.68% | completed, first shown 2026-05-14 |
+| Company | Kind of change | Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status | Share price at announcement | Present share price | Return since (CAGR) |
+|---|---|---|---|---|---|---|---|---|---|---:|---:|---|
+| **CASTROLIND** — Castrol India Ltd. | New controlling owner | BP p.l.c. | **0%** (was 51%) | Stonepeak (Motion JVCo Limited) | **51%** | Parent acquired (indirect) + Open offer | nobody | 51.0% → 51.0% | completed, first shown 2025-12-24 | ₹189.39 (2025-12-24) | ₹191.56 | +1.1% in 11 months (under a year: not annualised) |
+| **JPPOWER** — Jaiprakash Power Ventures Ltd. | New controlling owner | Jaypee Group (Jaiprakash Associates Limited) | **0%** (was 24%) | Adani Group (Adani Power Limited) | **24%** | Insolvency resolution + Share purchase (buyout) | nobody | 24.0% → 24.0% | completed, first shown 2026-03-17 ⚠ names not matched in the filings read | ₹13.98 (2026-03-17) | ₹13.21 | −5.5% in 9 months (under a year: not annualised) |
+| **JSWDULUX** — JSW Dulux Ltd. | New controlling owner | Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.) | **9%** (was 69.76%), kept as a public shareholder | JSW Group (JSW Paints Limited) | **61.2%** | Open offer + Share purchase (buyout) | nobody | 69.76% → 61.2% | completed, first shown 2025-06-27 | ₹3,418.60 (2025-06-27); ₹341.86 in today's shares | ₹280.30 | **−13.0% a year** (−18.0% in 1.4 years) |
+| **RBA** — Restaurant Brands Asia Ltd. | New controlling owner | Everstone Capital (QSR Asia Pte. Ltd.) | **0%** (was 11.26%) | Inspira Global (Lenexis Foodworks Private Limited; Aayush Madhusudan Agrawal and others) | **41.78%** | Preferential issue + Open offer + Share purchase (buyout) | nobody | 11.27% → 41.73% | completed, first shown 2026-01-20 | ₹63.68 (2026-01-20) | ₹89.10 | +39.9% in 10 months (under a year: not annualised) |
+| **RBLBANK** — RBL Bank Ltd. | New controlling owner | nobody | — | Emirates NBD | **60%** | Open offer + Preferential issue | nobody | 0.0% → 59.88% | completed, first shown 2025-10-18 | ₹326.65 (2025-10-20) | ₹394.00 | **+18.3% a year** (+20.6% in 1.1 years) |
+| **SAMMAANCAP** — Sammaan Capital Ltd. | New controlling owner | nobody | — | International Holding Company (Avenir Investment RSC Ltd) | **33.32%** | Preferential issue + Open offer + Warrants / convertibles | nobody | 0.0% → 33.32% | completed, first shown 2025-10-02 | ₹165.03 (2025-10-03) | ₹119.97 | **−24.0% a year** (−27.3% in 1.2 years) |
+| **APLAPOLLO** — APL Apollo Tubes Ltd. | New controlling owner | Gupta promoter family (S Gupta Holding Private Limited; Other promoters and promoter group members) | **1.58%** (was 28.18%), kept as a public shareholder on completion | Tata Steel | **26.38%** on completion | Block / bulk deal + Share purchase (buyout) + Open offer | nobody | 28.3% → 28.18% | in progress, first shown 2026-11-23 | ₹1,670.00 (2026-11-23) | ₹1,587.40 | −4.9% in 1 months (under a year: not annualised) |
+| **ASTERDM** — Aster DM Quality Care Ltd. | New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | Merger / scheme | Moopen family (Azad Moopen Mandayapurath and promoter group): **24.01%** (was 40.39%) | 40.39% → 53.79% | completed, first shown 2026-07-01 | ₹776.00 (2026-07-01) | ₹738.60 | −4.8% in 5 months (under a year: not annualised) |
+| **IIFLCAPS** — IIFL Capital Services Ltd. | New co-promoter | nobody | — | Fairfax (FIH Mauritius Investments Ltd) | **51%** | Preferential issue + Open offer + Share purchase (buyout) | Nirmal Jain and R. Venkataraman (Nirmal Jain, Venkataraman Rajamani and promoter group): **25.8%** (was 30.49%) | 30.98% → 25.8% | completed, first shown 2026-05-07 | ₹350.45 (2026-05-07) | ₹346.80 | −1.0% in 7 months (under a year: not annualised) |
+| **MANAPPURAM** — Manappuram Finance Ltd. | New co-promoter | nobody | — | Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited) | **9.89%** | Preferential issue + Open offer | Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group): **31.77%** (was 35.25%) | 35.25% → 41.66% | completed, first shown 2025-03-20 | ₹217.50 (2025-03-20) | ₹265.10 | **+12.3% a year** (+21.9% in 1.7 years) |
+| **VIPIND** — V.I.P. Industries Ltd. | New co-promoter | nobody | — | Multiples Private Equity | **22.92%** | Share purchase (buyout) + Block / bulk deal + Open offer | Dilip Piramal family (DGP Securities and other Piramal promoter entities): **17.11%** (was 43.8%) | 49.73% → 42.35% | completed, first shown 2025-07-13 | ₹481.65 (2025-07-14) | ₹245.33 | **−38.6% a year** (−49.1% in 1.4 years) |
+| **AWL** — AWL Agri Business Ltd. | Promoter exit | Adani Group (Adani Commodities LLP) | **0%** (was 20%) | nobody | — | Promoter left by: Share purchase (buyout) + Block / bulk deal + Reclassification | Wilmar International (Lence Pte. Ltd.): **56.94%** (was 43.94%) | 63.94% → 56.94% | completed, first shown 2025-07-17 | ₹278.30 (2025-07-17) | ₹168.82 | **−30.5% a year** (−39.3% in 1.4 years) |
+| **EPL** — EPL Ltd. | Promoter exit | Blackstone (Epsilon Bidco Pte. Ltd.) | **0%** (was 26.38%) | nobody | — | Promoter left by: Block / bulk deal + Reclassification | nobody | 26.4% → 0.0% | completed, first shown 2026-09-03 | ₹246.55 (2026-09-03) | ₹234.81 | −4.8% in 3 months (under a year: not annualised) |
+| **APTUS** — Aptus Value Housing Finance India Ltd. | Promoter exit | WestBridge | **0%** (was 16.46%) on completion | nobody | — | Promoter left by: Market sale / OFS + Reclassification | Remaining promoter and promoter group: **23.86%** (was 23.87%) on completion | 23.87% → 23.86% | in progress, first shown 2025-09-05 | ₹338.05 (2025-09-05) | ₹182.89 | **−39.1% a year** (−45.9% in 1.2 years) |
+| **AVALON** — Avalon Technologies Ltd. | Promoter exit | Bhaskar Srinivasan (BBS Family Trust; KBS Family Trust and others) | **9.42%** (was 15.42%), kept as a public shareholder on completion | nobody | — | Promoter left by: Block / bulk deal + Reclassification | Other promoters and promoter group: **28.93%** (was 28.97%) on completion | 44.46% → 40.35% | in progress, first shown 2026-10-15 | ₹2,046.90 (2026-10-15) | ₹1,958.50 | −4.3% in 2 months (under a year: not annualised) |
+| **EDELWEISS** — Edelweiss Financial Services Ltd. | Promoter exit | Venkatachalam Ramaswamy; Aparna T. C. | not stated | nobody | — | Promoter left by: Block / bulk deal + Reclassification | Remaining promoters and promoter group | 32.7% → 31.54% | in progress, first shown 2026-11-12 | ₹133.21 (2026-11-12) | ₹122.02 | −8.4% in 1 months (under a year: not annualised) |
+| **SIEMENS** — Siemens Ltd. | Promoter exit | Siemens Energy | **0%** (was 6%) on completion | nobody | — | Promoter left by: Other + Reclassification | Siemens AG (Siemens International Holding B.V.; Siemens Aktiengesellschaft and others): **75%** (was 69%) on completion | 75.0% → 75.0% | in progress, first shown 2025-12-09 | ₹3,142.80 (2025-12-09) | ₹3,708.60 | +18.0% in 12 months (under a year: not annualised) |
+| **STARCEMENT** — Star Cement Ltd. | Promoter exit | Chamaria family (Chamaria Group) | **6.05%**, kept as a public shareholder on completion | nobody | — | Promoter left by: Reclassification | Bhajanka family (Sajjan Bhajanka and persons acting together; Prem Kumar Bhajanka); Sanjay Agarwal family (Sanjay Agarwal with one person and one body corporate): **52.06%** on completion | 57.59% → 58.11% | in progress, first shown 2026-02-06 | ₹215.43 (2026-02-06) | ₹171.53 | −20.4% in 10 months (under a year: not annualised) |
+| **ANTHEM** — Anthem Biosciences Ltd. | Promoter exit — **small holding: the leaving promoter held 3.05%** | Aruna Ganesh | **0%** (was 3.05%) | nobody | — | Promoter left by: Market sale / OFS | Remaining promoters and promoter group: **71.4%** (was 71.6%) | 74.69% → 71.4% | completed, first shown 2026-06-22 | ₹766.15 (2026-06-22) | ₹1,037.10 | +35.4% in 5 months (under a year: not annualised) |
+| **INDIASHLTR** — India Shelter Finance Corporation Ltd. | Promoter exit — **small holding: the leaving promoter held 1.45%** | Anil Mehta family | **1.44%** (was 1.45%), kept as a public shareholder | nobody | — | Promoter left by: Reclassification | WestBridge: **45.91%** (was 46.26%) | 47.71% → 45.91% | completed, first shown 2025-12-16 | ₹860.05 (2025-12-16) | ₹631.90 | −26.5% in 12 months (under a year: not annualised) |
+| **KPITTECH** — KPIT Technologies Ltd. | Promoter exit — **small holding: the leaving promoter held 0.82%** | Bhagwat family (Ajay Shridhar Bhagwat; Ashwini Ajay Bhagwat) | **0.82%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Pandit family (Proficient Finstock LLP; Nirmala Shashishekhar Pandit); Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil); Shrikrishna Manohar Patwardhan; and 3 others: **38.6%** | 39.44% → 38.6% | completed, first shown 2026-01-17 | ₹1,163.10 (2026-01-19) | ₹528.95 | −54.5% in 10 months (under a year: not annualised) |
+| **RKFORGE** — Ramkrishna Forgings Ltd. | Promoter exit — **small holding: the leaving promoter held 3.59%** | Maa Chandi Financial Advisory Services | **3.57%** (was 3.59%), kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Jalan family (Riddhi Portfolio Private Limited; Naresh Jalan and others): **40.93%** | 43.13% → 40.93% | completed, first shown 2025-11-11 | ₹543.20 (2025-11-11) | ₹809.30 | **+46.0% a year** (+49.0% in 1.1 years) |
+| **SHILPAMED** — Shilpa Medicare Ltd. | Promoter exit — **small holding: the leaving promoter held 4.09%** | Suraj Kumar Inani; Priya Inani | **4.09%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Remaining promoter and promoter group: **40.13%** | 44.23% → 40.13% | completed, first shown 2025-08-13 | ₹906.20 (2025-08-13); ₹453.10 in today's shares | ₹898.00 | **+69.2% a year** (+98.2% in 1.3 years) |
+| **SUNPHARMA** — Sun Pharmaceutical Industries Ltd. | Promoter exit — **small holding: the leaving promoter held 1.8%** | Valia family (Sudhir Vrundavandas Valia; Raksha Sudhir Valia and others) | **1.8%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | Continuing Promoter and Promoter Group: **52.68%** | 54.48% → 52.68% | completed, first shown 2026-05-14 | ₹1,863.20 (2026-05-14) | ₹1,913.40 | +2.7% in 7 months (under a year: not annualised) |
 
 **Not a change of owner — the same owner moved its holding between its own vehicles.** These were read, looked through to the ultimate owner, and are not counted above.
 
@@ -81,6 +81,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — BP p.l.c.: **0%** (was 51%); New promoter — Stonepeak (Motion JVCo Limited): **51%**. *Basis: After completion on 30 October 2026; open offer for up to 26% not yet opened.*
 
 **How the stake was acquired:** Parent acquired (indirect) + Open offer — Motion JVCo bought 100% of Castrol Group Holdings Limited from BP p.l.c. under an agreement dated 23 December 2025, indirectly acquiring Castrol Limited's 51.00%. Consideration was cash, part directed into 35% of Motion JVCo for BP. An open offer for 26% at ₹199.45 follows.
+
+**Share price since the announcement:** ₹189.39 (2025-12-24) → ₹191.56 on 2026-12-01: +1.1% in 11 months (under a year: not annualised); Nifty 500 +1.7% over the same days. Price only, dividends not included.
 
 **How it was structured:** BP agreed on 23 December 2025 to sell Castrol Group Holdings, parent of promoter Castrol Limited, to Stonepeak's Motion JVCo. Completion on 30 October 2026 gave Stonepeak indirect control of the 51% stake; BP took 35% of Motion JVCo, without control. A mandatory open offer for 26% at ₹199.45 follows; Castrol Limited buys the tendered shares.
 
@@ -126,9 +128,13 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 - **Arriving as promoter:** Adani Group (Adani Power Limited), 24%
 - **Control:** Jaiprakash Associates (Jaypee Group), 24% promoter → Adani Power (Adani Group), sole promoter with 24%
 
+> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
+
 **Final shareholding:** Outgoing promoter — Jaypee Group (Jaiprakash Associates Limited): **0%** (was 24%); New promoter — Adani Group (Adani Power Limited): **24%**. *Basis: JAL's Reg 29 disclosure of 25 May 2026; promoter holding 24.0% at 30 June 2026.*
 
 **How the stake was acquired:** Insolvency resolution + Share purchase (buyout) — Adani Power bought JAL's whole 24% stake under a share sale and purchase agreement dated 20 May 2026 for ₹2,993.59 crore. The agreement was executed under the NCLT-approved resolution plan for JAL. The price per share and any open offer are not stated.
+
+**Share price since the announcement:** ₹13.98 (2026-03-17) → ₹13.21 on 2026-12-01: −5.5% in 9 months (under a year: not annualised); Nifty 500 +11.9% over the same days. Price only, dividends not included.
 
 **How it was structured:** Adani Enterprises' resolution plan for JAL was approved by the NCLT in JAL's insolvency. Under that plan, JAL signed a share sale and purchase agreement to transfer its entire 24% to Adani Power for ₹2,993.59 crore. Adani nominees then joined the board and the Jaypee executive directors resigned. No open offer or share issue is stated.
 
@@ -169,6 +175,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.): **9%** (was 69.76%), kept as a public shareholder; New promoter — JSW Group (JSW Paints Limited): **61.2%**. *Basis: On completion of the share purchase on 10 December 2025, after the open offer.*
 
 **How the stake was acquired:** Open offer + Share purchase (buyout) — JSW Paints first completed an open offer to public shareholders at ₹3,231.77, which gave about 0.44%. It then bought 60.76% off-market from Imperial Chemical Industries (36.46%) and Akzo Nobel Coatings International (24.30%) at up to ₹2,762.05 per share.
+
+**Share price since the announcement:** ₹3,418.60 (2025-06-27); ₹341.86 in today's shares → ₹280.30 on 2026-12-01: **−13.0% a year** (−18.0% in 1.4 years); Nifty 500 +1.9% a year (+2.7%). Price only, dividends not included. Allows for: FV SPLT FRM RS10 TO RE1 on 2026-10-22.
 
 **How it was structured:** JSW Paints signed a share purchase agreement with Akzo Nobel's two promoter entities on 27 June 2025, triggering a mandatory open offer for up to 26% at ₹3,231.77. ICI sold about 5% on market in September. After the offer, JSW Paints bought 60.76% on 10 December 2025, reaching 61.2%; the sellers became public shareholders.
 
@@ -222,6 +230,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.): **0%** (was 11.26%); New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Madhusudan Agrawal and others): **41.78%**. *Basis: On completion on 7 July 2026, after the open offer; 41.73% at 30 September 2026; warrants unexercised.*
 
 **How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira's acquirers were allotted 12.86 crore new shares (18.07%) and 8.57 crore warrants at ₹70 on 2 June 2026. They then completed the open offer at ₹70 plus ₹0.39 interest (about 14.5%, derived). Finally they bought QSR Asia's 9.22% at ₹70 on 7 July 2026.
+
+**Share price since the announcement:** ₹63.68 (2026-01-20) → ₹89.10 on 2026-12-01: +39.9% in 10 months (under a year: not annualised); Nifty 500 +5.7% over the same days. Price only, dividends not included.
 
 **How it was structured:** Inspira Global signed three linked legs on 20 January 2026. First, RBA issued it new shares and warrants at ₹70, diluting Everstone from 11.26% to 9.22%. Second, a mandatory open offer for up to 26% closed. Third, Inspira bought Everstone's entire stake, taking control at 41.78%. Everstone was reclassified as public. Warrant conversion would lift Inspira to 48.04%.
 
@@ -277,6 +287,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the stake was acquired:** Open offer + Preferential issue — Emirates NBD signed an investment agreement with RBL Bank on 18 October 2025. Its open offer for 26% at ₹282.38 (₹280 plus ₹2.38 interest) received no tenders. It was then allotted 929,134,820 new shares, 60% of the capital, by preferential issue at ₹280.
 
+**Share price since the announcement:** ₹326.65 (2025-10-20) → ₹394.00 on 2026-12-01: **+18.3% a year** (+20.6% in 1.1 years); Nifty 500 +2.0% a year (+2.2%). Price only, dividends not included.
+
 **How it was structured:** Emirates NBD signed an investment agreement on 18 October 2025 to subscribe to new shares for up to 60% at ₹280. That triggered a mandatory open offer for 26%, which ran first and drew no tenders. The preferential allotment on 18 June 2026 then gave Emirates NBD 60% and diluted public shareholders to 40%. A merger of its India branches follows.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -328,6 +340,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** New promoter — International Holding Company (Avenir Investment RSC Ltd): **33.32%**. *Basis: Per Reg 29 disclosure of 26 November 2026; 41.24% expected on full warrant conversion.*
 
 **How the stake was acquired:** Preferential issue + Open offer + Warrants / convertibles — Avenir subscribed to 33.0 crore new shares at ₹139 in a preferential issue, giving 28.4%, plus warrants. The 26.05% open offer at ₹139 drew negligible tenders, leaving 28.41%. A further 6.94% followed by November 2026, apparently from warrant conversion, reaching 33.32%.
+
+**Share price since the announcement:** ₹165.03 (2025-10-03) → ₹119.97 on 2026-12-01: **−24.0% a year** (−27.3% in 1.2 years); Nifty 500 +4.6% a year (+5.3%). Price only, dividends not included.
 
 **How it was structured:** Sammaan issued IHC's Avenir 330,000,111 new shares and 306,690,535 warrants at ₹139 on 31 March 2026. The mandatory open offer for 26.05% at ₹139 followed; only 41,110 shares were tendered. IHC held 28.41% and became promoter on 15 May 2026. Full warrant conversion would take it to 41.24%; the register shows 33.32%.
 
@@ -382,6 +396,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the stake was acquired:** Block / bulk deal + Share purchase (buyout) + Open offer — Tata Steel buys 26.38% from S Gupta Holding under a share purchase agreement at ₹2,100. It takes 9.91% by block deal on 23 November 2026, 11.90% off-market at closing and 4.57% by 31 March 2028. It also offers for 26.00% at ₹2,301.40.
 
+**Share price since the announcement:** ₹1,670.00 (2026-11-23) → ₹1,587.40 on 2026-12-01: −4.9% in 1 months (under a year: not annualised); Nifty 500 +2.1% over the same days. Price only, dividends not included.
+
 **How it was structured:** Tata Steel buys S Gupta Holding's 26.38% at ₹2,100 in three tranches: a 9.91% block deal into escrow on signing, 11.90% off-market at closing, which passes control, and 4.57% by 31 March 2028. A mandatory open offer for 26% at ₹2,301.40 runs alongside. The Guptas are then reclassified as public.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -429,6 +445,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the stake was acquired:** Merger / scheme — BCP Asia II Topco IV acquired 28.11% of the capital as shares under the scheme of amalgamation of Quality Care India Limited into Aster, taking its holding to 29.71%. No price is stated. No open offer is recorded.
 
+**Share price since the announcement:** ₹776.00 (2026-07-01) → ₹738.60 on 2026-12-01: −4.8% in 5 months (under a year: not annualised); Nifty 500 +4.9% over the same days. Price only, dividends not included.
+
 **How it was structured:** A single leg: a scheme of amalgamation merged Quality Care India into Aster DM, effective 1 July 2026. Aster issued new shares to Quality Care's shareholders, which took Blackstone (BCP Asia II Topco IV) to 29.71% as a new promoter. The Moopen family sold nothing but was diluted from 40.39% to 24.01%. No open offer is stated.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -467,6 +485,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** New promoter — Fairfax (FIH Mauritius Investments Ltd): **51%**; Staying promoter — Nirmal Jain and R. Venkataraman (Nirmal Jain, Venkataraman Rajamani and promoter group): **25.8%** (was 30.49%). *Basis: On completion of the secondary sale; FIHM alone held 38.04% on 19 November 2026.*
 
 **How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Fairfax already held about 30.5%. FIHM subscribed to 5,71,42,857 new shares at ₹350, reaching 38.04%. It then made a 26% open offer at ₹350. Existing promoters, including Kalki Family Private Trust and Ardent Impex, sell the shares needed to reach 51%.
+
+**Share price since the announcement:** ₹350.45 (2026-05-07) → ₹346.80 on 2026-12-01: −1.0% in 7 months (under a year: not annualised); Nifty 500 +4.5% over the same days. Price only, dividends not included.
 
 **How it was structured:** Fairfax signed an investment agreement on 7 May 2026. First, a preferential issue of 57,142,857 shares at ₹350 lifted FIH Mauritius from 27.18% to 38.04%. Second, a 26% open offer at ₹350 to public shareholders. Third, promoters sell enough shares to take Fairfax to 51%. Fairfax became promoter on 19 November 2026.
 
@@ -521,6 +541,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the stake was acquired:** Preferential issue + Open offer — On 27 March 2026 the company allotted 9,29,01,373 new equity shares (9.89%) to BC Asia Investments XXV and 9,29,01,373 warrants to BC Asia Investments XIV, both at ₹236. The open offer for 26% received nil tenders. Nothing was bought from the existing promoters.
 
+**Share price since the announcement:** ₹217.50 (2025-03-20) → ₹265.10 on 2026-12-01: **+12.3% a year** (+21.9% in 1.7 years); Nifty 500 +8.6% a year (+15.1%). Price only, dividends not included.
+
 **How it was structured:** Entirely primary; the Nandakumar family sold nothing. Agreements signed 20 March 2025 triggered an open offer for 26.00%. On 27 March 2026 Manappuram allotted Bain 9.89% in new shares plus equal warrants at ₹236, diluting the family from 35.25% to 31.77%. The open offer drew nil tenders. Bain became joint-control promoter on 21 April 2026.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -572,6 +594,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** New promoter — Multiples Private Equity: **22.92%**; Staying promoter — Dilip Piramal family (DGP Securities and other Piramal promoter entities): **17.11%** (was 43.8%). *Basis: Reg 29 disclosures of 26 and 31 December 2025; total promoter group 42.35% including other holders.*
 
 **How the stake was acquired:** Share purchase (buyout) + Block / bulk deal + Open offer — Multiples and persons acting with it agreed on 13 July 2025 to buy up to 4,54,46,305 shares from Piramal promoter entities. They bought 5.91% on 26 September 2025 at ₹388 through the market. The two funds bought a further 18.68% in December 2025. An open offer was triggered.
+
+**Share price since the announcement:** ₹481.65 (2025-07-14) → ₹245.33 on 2026-12-01: **−38.6% a year** (−49.1% in 1.4 years); Nifty 500 +2.9% a year (+4.0%). Price only, dividends not included.
 
 **How it was structured:** Piramal promoter entities signed a share purchase agreement and shareholders' agreement with Multiples on 13 July 2025, triggering an open offer. Multiples took board control and promoter status on 23 September 2025, then bought 5.91% on-market at ₹388. In December 2025 Piramal entities sold 26.07%, leaving Multiples at 22.92% and the Piramals at 17.11%.
 
@@ -626,6 +650,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Share purchase (buyout) + Block / bulk deal + Reclassification — Nobody arrived. Adani Commodities LLP sold 13% to existing co-promoter Lence off-market under the 17 July 2025 share purchase agreement at ₹275 a share. It sold its remaining 7% in a bulk deal on the exchange, then sought reclassification as public.
 
+**Share price since the announcement:** ₹278.30 (2025-07-17) → ₹168.82 on 2026-12-01: **−30.5% a year** (−39.3% in 1.4 years); Nifty 500 +2.6% a year (+3.5%). Price only, dividends not included.
+
 **How it was structured:** Under a July 2025 share purchase agreement, Adani Commodities sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025, and the shareholders' agreement was terminated, giving Wilmar sole control at 56.94%. Adani sold its last 7% in a bulk deal on 21 November, then applied to be reclassified as public.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -676,6 +702,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Block / bulk deal + Reclassification — Nobody arrived. Epsilon Bidco sold all 84,479,781 shares (26.37%) by on-market bulk and block trades on 1 September 2026; the price is not stated. Institutional buyers included PSP Investments, ADIA and Bandhan Mutual Fund. Epsilon then sought reclassification as public.
 
+**Share price since the announcement:** ₹246.55 (2026-09-03) → ₹234.81 on 2026-12-01: −4.8% in 3 months (under a year: not annualised); Nifty 500 +4.3% over the same days. Price only, dividends not included.
+
 **How it was structured:** Blackstone's vehicle Epsilon Bidco, the sole promoter, sold its entire 84,479,781 shares (26.37%) through on-market trades on 1 September 2026, taking the promoter holding to nil. No buyer became promoter and no open offer is mentioned. Epsilon Bidco then asked to be reclassified as public; the board approved and the company applied to BSE and NSE.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -721,6 +749,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Market sale / OFS + Reclassification — WestBridge Crossover Fund sold 16.19%, Konark Trust 0.26% and MMPL Trust 0.01% through on-market sales on 4 September 2025. Buyers and price are not stated. WestBridge then applied to be reclassified as public; the board approved and the company applied to the exchanges.
 
+**Share price since the announcement:** ₹338.05 (2025-09-05) → ₹182.89 on 2026-12-01: **−39.1% a year** (−45.9% in 1.2 years); Nifty 500 +5.0% a year (+6.2%). Price only, dividends not included.
+
 **How it was structured:** There was no acquirer and no open offer. WestBridge Crossover Fund and two promoter-group trusts sold their entire 16.46% on the market on 4 September 2025, taking them to nil. WestBridge then asked to be reclassified from promoter to public; the board approved, and exchange and shareholder approval were still awaited.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -761,6 +791,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Bhaskar Srinivasan (BBS Family Trust; KBS Family Trust and others): **9.42%** (was 15.42%), kept as a public shareholder on completion; Staying promoter — Other promoters and promoter group: **28.93%** (was 28.97%) on completion. *Basis: Outgoing as at 12 November 2026, held as public once reclassified; staying figure derived from 30 September 2026 register.*
 
 **How the promoter left:** Block / bulk deal + Reclassification — Nobody arrives. Bhaskar Srinivasan, BBS Family Trust and KBS Family Trust each sold 2% of the capital in a block deal on 30 September 2026; buyers and price are not stated. The group's remaining 9.42% is to be reclassified as public shareholding.
+
+**Share price since the announcement:** ₹2,046.90 (2026-10-15) → ₹1,958.50 on 2026-12-01: −4.3% in 2 months (under a year: not annualised); Nifty 500 +9.3% over the same days. Price only, dividends not included.
 
 **How it was structured:** Two legs. First, Bhaskar Srinivasan and two family trusts sold 6% in a block deal on 30 September 2026, cutting their combined holding to 9.42%. Second, he asked for himself and three trusts to be reclassified as public. The board approved; BSE and NSE approval is pending. No shares move in the second leg, and no new promoter arrives.
 
@@ -805,6 +837,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Venkatachalam Ramaswamy; Aparna T. C.: not stated; Staying promoter — Remaining promoters and promoter group: not stated. *Basis: Reclassification pending board, stock exchange and shareholder approval; individual holdings not disclosed.*
 
 **How the promoter left:** Block / bulk deal + Reclassification — Nobody arrives. Venkatachalam Ramaswamy sold 1.06% in a bulk deal, and Rashesh Chandrakant Shah bought 1.06%. He then resigned as director and, with Aparna T. C., requested reclassification from promoter to public under Regulation 31A. That request is pending approvals.
+
+**Share price since the announcement:** ₹133.21 (2026-11-12) → ₹122.02 on 2026-12-01: −8.4% in 1 months (under a year: not annualised); Nifty 500 +1.6% over the same days. Price only, dividends not included.
 
 **How it was structured:** No acquirer and no open offer. Venkatachalam Ramaswamy sold 1.06% in a bulk deal, bought by Rashesh Shah. He then resigned from the board effective 11 November 2026. He and Aparna T. C. asked to be reclassified from promoter to public, which would remove their shares from the promoter count. Approvals are pending.
 
@@ -853,6 +887,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Other + Reclassification — Nobody arrived. Siemens Energy Holding B.V. sold its 1.00% to Siemens International Holding B.V. at about ₹3,203.37 a share. A further 4.07% moved by inter-se transfer disclosed on 22 December 2025. Both Siemens Energy entities then held nil and sought reclassification as public.
 
+**Share price since the announcement:** ₹3,142.80 (2025-12-09) → ₹3,708.60 on 2026-12-01: +18.0% in 12 months (under a year: not annualised); Nifty 500 +3.1% over the same days. Price only, dividends not included.
+
 **How it was structured:** Siemens Energy Holding first sold its 1.00% to fellow promoter Siemens International Holding at about ₹3,203.37 a share, lifting it to 48.70%. Siemens Energy Holdco's 5.00% then also left its hands; date and price are not stated. Both, holding nil, asked to be reclassified as public. Total promoter holding stayed 75.0%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
@@ -893,6 +929,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Chamaria family (Chamaria Group): **6.05%**, kept as a public shareholder on completion; Staying promoter — Bhajanka family (Sajjan Bhajanka and persons acting together; Prem Kumar Bhajanka); Sanjay Agarwal family (Sanjay Agarwal with one person and one body corporate): **52.06%** on completion. *Basis: Derived: 58.11% promoter holding at 30 September 2026 less Chamaria's 6.05% at 31 December 2025; approval pending.*
 
 **How the promoter left:** Reclassification — Nobody arrives. The Chamaria Group is leaving by reclassification from promoter group to public under Regulation 31A, keeping its 6.05% shareholding. The board approved this on 6 February 2026 and the company applied to the exchanges on 10 February 2026. No exchange approval is shown.
+
+**Share price since the announcement:** ₹215.43 (2026-02-06) → ₹171.53 on 2026-12-01: −20.4% in 10 months (under a year: not annualised); Nifty 500 +3.5% over the same days. Price only, dividends not included.
 
 **How it was structured:** Single leg: a reclassification of promoters, with no shares sold or issued. The board approved moving 29 Chamaria Group members, holding 6.05%, from promoter group to public. The company applied to NSE and BSE for no-objection. The Chamaria Group keeps its shares; only the label changes. The Bhajanka family and Sanjay Agarwal group stay promoters.
 
@@ -937,6 +975,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Market sale / OFS — Nobody arrived. Aruna Ganesh, a promoter, sold 3.05% of the capital through an open-market sale and holds 0% afterwards. The buyers and the price are not stated. Whether she has been formally reclassified as public is not stated.
 
+**Share price since the announcement:** ₹766.15 (2026-06-22) → ₹1,037.10 on 2026-12-01: +35.4% in 5 months (under a year: not annualised); Nifty 500 +4.2% over the same days. Price only, dividends not included.
+
 > **Small holding.** The promoter who left held only 3.05% of the company; the promoter who stays — Remaining promoters and promoter group, 71.6% → 71.4% — is unchanged. Control after: Remaining promoter group holding 71.4% (names not stated).
 
 *The step-by-step reading of the structure was not run for this company; the dates below are from the ownership reading and the exchange.*
@@ -962,6 +1002,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Anil Mehta family: **1.44%** (was 1.45%), kept as a public shareholder; Staying promoter — WestBridge: **45.91%** (was 46.26%). *Basis: Outgoing as on 31 March 2026, now public; staying per 30 September 2026 shareholding pattern.*
 
 **How the promoter left:** Reclassification — Anil Mehta and his promoter-group members asked on 16 December 2025 to be reclassified as public under Regulation 31A. The board approved on 7 February 2026, the exchanges on 21 May 2026 and shareholders on 24 June 2026. He kept his 1.44% as a public shareholder.
+
+**Share price since the announcement:** ₹860.05 (2025-12-16) → ₹631.90 on 2026-12-01: −26.5% in 12 months (under a year: not annualised); Nifty 500 +2.9% over the same days. Price only, dividends not included.
 
 > **Small holding.** The promoter who left held only 1.45% of the company; the promoter who stays — WestBridge, 46.26% → 45.91% — is unchanged. Control after: WestBridge (sole promoter, through WestBridge Crossover Fund and Aravali Investment Holdings).
 
@@ -1011,6 +1053,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Reclassification — Nobody arrived. Ajay Bhagwat sold about 0.02% on the open market in December 2025. He and Ashwini Bhagwat then applied on 17 January 2026 to be reclassified as public shareholders and kept their 0.82%. BSE and NSE approved on 29 April 2026.
 
+**Share price since the announcement:** ₹1,163.10 (2026-01-19) → ₹528.95 on 2026-12-01: −54.5% in 10 months (under a year: not annualised); Nifty 500 +3.7% over the same days. Price only, dividends not included.
+
 > **Small holding.** The promoter who left held only 0.82% of the company; the promoter who stays — Pandit family (Proficient Finstock LLP), was 32.41%; Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil), was 4.92%; Pandit family (Nirmala Shashishekhar Pandit), was 0.48%; Shrikrishna Manohar Patwardhan, was 0.4%; Sachin Dattatraya Tikekar, was 0.27%; K And P Management Services Pvt Ltd, was 0.11%; Hemlata A Shende, 0% → 0% — is unchanged. Control after: Same founder promoter group led by Proficient Finstock LLP; Nirmala Pandit now its SBO.
 
 **How it was structured:** Single leg: a reclassification of promoters, with no shares sold, issued or transferred. Ajay and Ashwini Bhagwat asked to move their 0.82% from promoter to public. The board approved, the company applied to both exchanges, and both gave no-objection. Promoter holding fell from 39.42% to 38.6%. The Bhagwats keep their shares. Control is unchanged.
@@ -1051,6 +1095,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Maa Chandi Financial Advisory Services: **3.57%** (was 3.59%), kept as a public shareholder; Staying promoter — Jalan family (Riddhi Portfolio Private Limited; Naresh Jalan and others): **40.93%**. *Basis: Shareholding pattern at 30 September 2026, after reclassification and warrant conversion; outgoing stake now counted as public.*
 
 **How the promoter left:** Reclassification — Nobody arrived. Maa Chandi asked on 11 November 2025 to be reclassified as public. The board approved, NSE and BSE gave no-objection on 5 August 2026, and shareholders approved by postal ballot on 19 September 2026. It kept its 65,00,000 shares.
+
+**Share price since the announcement:** ₹543.20 (2025-11-11) → ₹809.30 on 2026-12-01: **+46.0% a year** (+49.0% in 1.1 years); Nifty 500 +2.3% a year (+2.4%). Price only, dividends not included.
 
 > **Small holding.** The promoter who left held only 3.59% of the company; the promoter who stays — Jalan family (Riddhi Portfolio Private Limited), 33.45% → 34.22%; Jalan family (Naresh Jalan), 2.49% → 1.53%; Jalan family (Chaitanya Jalan), 3.47% — is unchanged. Control after: the Jalan family, through Riddhi Portfolio.
 
@@ -1105,6 +1151,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **How the promoter left:** Reclassification — Suraj Kumar Inani (4.01%) and Priya Inani (0.08%) asked to be reclassified from promoter group to public under Regulation 31A. The board consented on 13 August 2025, the exchanges gave no-objection on 26 September 2025, and shareholders voted by postal ballot ending 8 November 2025.
 
+**Share price since the announcement:** ₹906.20 (2025-08-13); ₹453.10 in today's shares → ₹898.00 on 2026-12-01: **+69.2% a year** (+98.2% in 1.3 years); Nifty 500 +5.2% a year (+6.8%). Price only, dividends not included. Allows for: BONUS 1:1 on 2025-10-03.
+
 > **Small holding.** The promoter who left held only 4.09% of the company; the promoter who stays — Remaining promoter and promoter group, 40.14% → 40.13% — is unchanged. Control after: Remaining promoter and promoter group holding 40.13%.
 
 **How it was structured:** A single leg: reclassification, with no sale or issue of shares. Suraj Kumar Inani and Priya Inani asked to move from promoter group to public. The board recommended it, the exchanges gave no-objection, and shareholders voted by postal ballot. Their 4.09% stays with them but counts as public, taking promoter holding from 44.23% to 40.13%.
@@ -1147,6 +1195,8 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 **Final shareholding:** Outgoing promoter — Valia family (Sudhir Vrundavandas Valia; Raksha Sudhir Valia and others): **1.8%**, kept as a public shareholder; Staying promoter — Continuing Promoter and Promoter Group: **52.68%**. *Basis: After shareholder approval on 26 September 2026; shown in the 30 September 2026 shareholding pattern.*
 
 **How the promoter left:** Reclassification — Nobody arrived. The three Valia family members asked on 14 May 2026 to be reclassified as public. The board, both stock exchanges and the shareholders approved. They keep their 1.80% as public shareholders; no shares were sold.
+
+**Share price since the announcement:** ₹1,863.20 (2026-05-14) → ₹1,913.40 on 2026-12-01: +2.7% in 7 months (under a year: not annualised); Nifty 500 +7.2% over the same days. Price only, dividends not included.
 
 > **Small holding.** The promoter who left held only 1.8% of the company; the promoter who stays — Continuing Promoter and Promoter Group, 52.68% → 52.68% — is unchanged. Control after: The continuing Promoter and Promoter Group (52.68%); no change in control.
 

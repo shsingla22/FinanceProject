@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Block / bulk deal + Share purchase (buyout) + Open offer — Tata Steel buys 26.38% from S Gupta Holding under a share purchase agreement at ₹2,100. It takes 9.91% by block deal on 23 November 2026, 11.90% off-market at closing and 4.57% by 31 March 2028. It also offers for 26.00% at ₹2,301.40.
 
+**Share price since the announcement:** ₹1,670.00 (2026-11-23) → ₹1,587.40 on 2026-12-01: −4.9% in 1 months (under a year: not annualised); Nifty 500 +2.1% over the same days. Price only, dividends not included.
+
 **How it was structured:** Tata Steel buys S Gupta Holding's 26.38% at ₹2,100 in three tranches: a 9.91% block deal into escrow on signing, 11.90% off-market at closing, which passes control, and 4.57% by 31 March 2028. A mandatory open offer for 26% at ₹2,301.40 runs alongside. The Guptas are then reclassified as public.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

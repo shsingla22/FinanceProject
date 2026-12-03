@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Open offer + Preferential issue — Emirates NBD signed an investment agreement with RBL Bank on 18 October 2025. Its open offer for 26% at ₹282.38 (₹280 plus ₹2.38 interest) received no tenders. It was then allotted 929,134,820 new shares, 60% of the capital, by preferential issue at ₹280.
 
+**Share price since the announcement:** ₹326.65 (2025-10-20) → ₹394.00 on 2026-12-01: **+18.3% a year** (+20.6% in 1.1 years); Nifty 500 +2.0% a year (+2.2%). Price only, dividends not included.
+
 **How it was structured:** Emirates NBD signed an investment agreement on 18 October 2025 to subscribe to new shares for up to 60% at ₹280. That triggered a mandatory open offer for 26%, which ran first and drew no tenders. The preferential allotment on 18 June 2026 then gave Emirates NBD 60% and diluted public shareholders to 40%. A merger of its India branches follows.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

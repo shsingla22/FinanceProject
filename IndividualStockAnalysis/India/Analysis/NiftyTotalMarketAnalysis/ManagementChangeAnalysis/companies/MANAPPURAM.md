@@ -34,6 +34,8 @@
 
 **How the stake was acquired:** Preferential issue + Open offer — On 27 March 2026 the company allotted 9,29,01,373 new equity shares (9.89%) to BC Asia Investments XXV and 9,29,01,373 warrants to BC Asia Investments XIV, both at ₹236. The open offer for 26% received nil tenders. Nothing was bought from the existing promoters.
 
+**Share price since the announcement:** ₹217.50 (2025-03-20) → ₹265.10 on 2026-12-01: **+12.3% a year** (+21.9% in 1.7 years); Nifty 500 +8.6% a year (+15.1%). Price only, dividends not included.
+
 **How it was structured:** Entirely primary; the Nandakumar family sold nothing. Agreements signed 20 March 2025 triggered an open offer for 26.00%. On 27 March 2026 Manappuram allotted Bain 9.89% in new shares plus equal warrants at ₹236, diluting the family from 35.25% to 31.77%. The open offer drew nil tenders. Bain became joint-control promoter on 21 April 2026.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

@@ -216,6 +216,16 @@ both exchanges, so the NSE record is the complete one.
    comparable; rights issues and dividends are not adjusted for. A date after
    the last price file, or before the first, is a dash. Every step with its
    price is also in `_ownership_timelines.csv`.
+3g. **The return since the announcement** (`track.returns_since`,
+   `analyze.returns_of`). For every ownership change: the share price at the
+   announcement — the close on the day the change was first shown, the next
+   session's when the market was shut — the present share price (the latest
+   close on file), the total move, and the CAGR once a year has passed (a
+   few months' move is not annualised), beside the Nifty 500 over the same
+   days. Price only; splits and bonuses since are allowed for and the old
+   price is also given in today's shares; a demerger in between is marked †.
+   In the table (three columns), in each explanation, in the CSVs, and — in
+   the multi-year report — as a table of every change ranked by CAGR.
 3e. **Still listed?** (`track.trading_statuses`, `analyze.listing_of`,
    `analyze.left_out`). Each company's last trade is read from the daily
    price files, following a changed symbol through its ISIN; the ownership

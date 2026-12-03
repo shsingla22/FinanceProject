@@ -999,3 +999,46 @@ def test_several_years_are_one_list_and_a_change_across_two_years_is_listed_once
     assert "| **GONE** — GONE Ltd. | 2025-11-26 → 2026-11-26 |" in md and "delisted: taken private by the acquirer" in md
     assert "companies/" not in md and "[full detail]" not in md                                             # no per-company files to link
     assert md.count("#### AAA — AAA Ltd.") == 1 and md.count("### AAA — AAA Ltd.") == 2                       # one timeline, one owner analysis
+
+
+def test_the_price_at_the_announcement_the_present_price_and_the_cagr(tmp_path, monkeypatch):
+    """Each change carries the share price on the day it was announced, the
+    present price and the return between them: the CAGR once a year has
+    passed, the plain move before that. A split since the announcement is
+    allowed for (and the old price also given in today's shares); the index
+    stands beside it; with no price for the day, a dash."""
+    b = tmp_path / "bundles"
+    monkeypatch.setattr(T, "BUNDLES", b)
+    D = dt.date
+    _bundle(b, D(2024, 11, 22), {"CO": 190.0, "^IDX": 9900})
+    _bundle(b, D(2024, 11, 25), {"CO": 200.0, "^IDX": 10000})                      # Monday: Saturday's announcement is priced here
+    _bundle(b, D(2025, 6, 2), {"CO": 250.0, "^IDX": 10500}, [("CO", "2025-06-03", "FV SPLT FRM RS 10 TO RS 5")])
+    _bundle(b, D(2026, 11, 25), {"CO": 144.0, "YOUNG": 110.0, "^IDX": 12100})       # after a 2-for-1 split: ₹144 is ₹288 of the old shares
+    _bundle(b, D(2026, 6, 1), {"YOUNG": 100.0, "^IDX": 11000})
+    T.reset_price_caches()
+    r = T.returns_since("CO", "2024-11-23", "2026-11-26")
+    assert r["then"] == ("2024-11-25", 200.0) and r["then_today"] == 100.0 and r["now"] == ("2026-11-25", 144.0)
+    assert r["total_pct"] == 44.0 and r["years"] == 2.0 and r["cagr_pct"] == 20.0 and (r["index_total_pct"], r["index_cagr_pct"]) == (21.0, 10.0)
+    assert r["adjusted"] == ["FV SPLT FRM RS 10 TO RS 5 on 2025-06-03"]
+    young = T.returns_since("YOUNG", "2026-06-01", "2026-11-26")
+    assert young["total_pct"] == 10.0 and young["cagr_pct"] is None and young["index_cagr_pct"] is None      # under a year: not annualised
+    assert T.returns_since("CO", "2019-01-10", "2026-11-26") == {} and T.returns_since("NOPE", "2024-11-25", "2026-11-26") == {}
+    def co(sym, day):
+        o = _own(tmp_path, "Big Buyer Limited bought the shares of Old Holdings.", verdict="change_of_control", announced_on=day, staying=[],
+                 leaving=[{"name": "Old Holdings", "stake_before": "51%", "stake_after": "0%"}], arriving=[{"name": "Big Buyer Limited", "stake_after": "51%"}])
+        return {"symbol": sym, "company": f"{sym} Ltd.", "own": {"shareholding": {}, "filings": []}, "ownership": o, "financials": {}, "listing": {"as_of": "2026-11-26"}}
+    a, y, old = co("CO", "2024-11-23"), co("YOUNG", "2026-06-01"), co("CO", "2019-01-10")
+    rows = AZ.ownership_list([a, y, old])
+    assert rows[0].endswith("| Status | Share price at announcement | Present share price | Return since (CAGR) |")
+    assert rows[2].endswith("| ₹200.00 (2024-11-25); ₹100.00 in today's shares | ₹144.00 | **+20.0% a year** (+44.0% in 2.0 years) |")
+    assert rows[3].endswith("| ₹100.00 (2026-06-01) | ₹110.00 | +10.0% in 6 months (under a year: not annualised) |") and rows[4].endswith("| — | — | — |")
+    line = AZ.returns_line(a)
+    assert line == ("**Share price since the announcement:** ₹200.00 (2024-11-25); ₹100.00 in today's shares → ₹144.00 on 2026-11-25: "
+                    "**+20.0% a year** (+44.0% in 2.0 years); Nifty 500 +10.0% a year (+21.0%). Price only, dividends not included. "
+                    "Allows for: FV SPLT FRM RS 10 TO RS 5 on 2025-06-03.")
+    assert line in AZ.structure_block(a) and AZ.returns_line(old) == ""
+    tbl = AZ.returns_table([y, old, a])
+    assert len(tbl) == 4 and tbl[2].startswith("| **CO** — CO Ltd. | New controlling owner | 2024-11-23 |")            # the dated return first; no price, no row
+    assert tbl[2].endswith("| ₹144.00 | +44.0% | **+20.0%** | +10.0% | +10.0 pts |") and tbl[3].endswith("| ₹110.00 | +10.0% | under a year | +10.0% (total) | — |")
+    csv_row = AZ.own_rows([a])[0]
+    assert (csv_row["announcement_price"], csv_row["present_price"], csv_row["total_return_pct"], csv_row["cagr_pct"], csv_row["nifty500_cagr_pct"]) == (200.0, 144.0, 44.0, 20.0, 10.0)

@@ -34,6 +34,8 @@
 
 **How the promoter left:** Block / bulk deal + Reclassification — Nobody arrives. Bhaskar Srinivasan, BBS Family Trust and KBS Family Trust each sold 2% of the capital in a block deal on 30 September 2026; buyers and price are not stated. The group's remaining 9.42% is to be reclassified as public shareholding.
 
+**Share price since the announcement:** ₹2,046.90 (2026-10-15) → ₹1,958.50 on 2026-12-01: −4.3% in 2 months (under a year: not annualised); Nifty 500 +9.3% over the same days. Price only, dividends not included.
+
 **How it was structured:** Two legs. First, Bhaskar Srinivasan and two family trusts sold 6% in a block deal on 30 September 2026, cutting their combined holding to 9.42%. Second, he asked for himself and three trusts to be reclassified as public. The board approved; BSE and NSE approval is pending. No shares move in the second leg, and no new promoter arrives.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |

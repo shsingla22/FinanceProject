@@ -32,6 +32,8 @@
 
 **How the promoter left:** Market sale / OFS — Nobody arrived. Aruna Ganesh, a promoter, sold 3.05% of the capital through an open-market sale and holds 0% afterwards. The buyers and the price are not stated. Whether she has been formally reclassified as public is not stated.
 
+**Share price since the announcement:** ₹766.15 (2026-06-22) → ₹1,037.10 on 2026-12-01: +35.4% in 5 months (under a year: not annualised); Nifty 500 +4.2% over the same days. Price only, dividends not included.
+
 > **Small holding.** The promoter who left held only 3.05% of the company; the promoter who stays — Remaining promoters and promoter group, 71.6% → 71.4% — is unchanged. Control after: Remaining promoter group holding 71.4% (names not stated).
 
 *The step-by-step reading of the structure was not run for this company; the dates below are from the ownership reading and the exchange.*

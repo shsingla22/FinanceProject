@@ -353,7 +353,15 @@ def evaluate(record: dict) -> dict:
     out["E12"] = {"timeline_rows": n_rows, "priced": n_priced, "future_dates": n_future, "no_price": n_rows - n_priced - n_future,
                   "compared": len(pr), "agree": sum(1 for x in pr if x["gap_pct"] <= 1), "differ": [x for x in pr if x["gap_pct"] > 1],
                   "second_source": SECOND_PRICES.name if second else ""}
-    out["E12"]["unreviewed"] = sorted({x["symbol"] for x in out["E12"]["differ"] if not x["reviewed"]})
+    # every split and bonus the moves and returns allow for, against what the share did on its ex-date
+    acts = [{"symbol": s, **a} for s, _ in own_kept for a in AZ.T.check_actions(s, start)]
+    out["E12"]["actions"] = len(acts)
+    out["E12"]["actions_borne_out"] = sum(1 for a in acts if a["agrees"])
+    out["E12"]["actions_not_borne_out"] = [a for a in acts if a["agrees"] is False]
+    got = [AZ.returns_of(cos[s]) for s, _ in own_kept]
+    out["E12"]["returns"] = {"changes": len(got), "with_both_prices": sum(1 for r in got if r), "with_cagr": sum(1 for r in got if r and r.get("cagr_pct") is not None)}
+    out["E12"]["unreviewed"] = sorted({x["symbol"] for x in out["E12"]["differ"] if not x["reviewed"]}
+                                      | {a["symbol"] for a in out["E12"]["actions_not_borne_out"] if ("E12", a["symbol"]) not in rev})
     out["hard_failures"] = ([f"E2: {len(no_verdict)} major promoter moves without a verdict"] if no_verdict else []) \
         + ([f"E8: only {out['E8']['verified_pct']}% of reported changes verified"] if out["E8"]["verified_pct"] < 90 else []) \
         + ([f"E8: {len(out['E8']['judge_failures'])} judge failures"] if out["E8"]["judge_failures"] else []) \
@@ -409,7 +417,10 @@ def render(ev: dict) -> str:
         A.insert(len(A) - 1, f"| E12 Share prices beside the timelines | {n['priced']} of {n['timeline_rows']} dated steps carry a price "
                              f"({n['future_dates']} are dates after the last price file, {n['no_price']} others have none); "
                              + (f"{n['compared']} session closes compared with a second source ({n['second_source']}): {n['agree']} agree within 1%, "
-                                f"{len(n['differ'])} differ ({len(n['unreviewed'])} companies not yet reviewed)" if n["compared"] else "no second source to compare with") + " |")
+                                f"{len(n['differ'])} differ" if n["compared"] else "no second source to compare with")
+                             + f"; {n.get('actions_borne_out', 0)} of {n.get('actions', 0)} splits and bonuses borne out by the price on the ex-date; "
+                             f"{n.get('returns', {}).get('with_both_prices', 0)} of {n.get('returns', {}).get('changes', 0)} changes have the announcement and "
+                             f"present price ({len(n['unreviewed'])} companies not yet reviewed) |")
     A += ["**Hard failures:** " + ("; ".join(e["hard_failures"]) if e["hard_failures"] else "none."), ""]
 
     A += ["## E1 — coverage by category", "", "| Category | Read | No text | Failed | Skipped (size) | Other |", "|---|---:|---:|---:|---:|---:|"]
@@ -504,6 +515,10 @@ def render(ev: dict) -> str:
             A += [f"| **{x['symbol']}** | {x['session']} | {x['close']:,.2f} | {x['second_source']:,.2f} | {x['gap_pct']}% | {x['reviewed'] or '—'} |" for x in n["differ"]]
         else:
             A += ["No session differs by more than 1%." if n["compared"] else "Nothing to compare."]
+        if n.get("actions_not_borne_out"):
+            A += ["", "Splits and bonuses the price on the ex-date does not bear out (a return worked across one of these is suspect):", "",
+                  "| Company | Ex-date | Action | Expected price ratio | Observed |", "|---|---|---|---:|---:|"]
+            A += [f"| **{a['symbol']}** | {a['ex']} | {'; '.join(a['purposes'])} | {a['expected']} | {a['observed']} |" for a in n["actions_not_borne_out"]]
     if e["E7"].get("wrong"):
         A += ["", "## E7 — labelled changes missed", "", "| Filing | Company | Kind | Note |", "|---|---|---|---|"]
         A += [f"| {w['ann_id']} | {w['symbol']} | {w['kind']} | {w['note']} |" for w in e["E7"]["wrong"]]
