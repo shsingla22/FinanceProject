@@ -77,7 +77,7 @@ def log(msg: str) -> None:
     print(f"[history] {msg}", file=sys.stderr, flush=True)
 
 
-def aliases(members: dict[str, str], since: str = "2021-06-01") -> dict[str, tuple[str, str]]:
+def aliases(members: dict[str, str], since: str = "2018-01-01") -> dict[str, tuple[str, str]]:
     """{old symbol: (today's symbol, the day the change took effect)} for the universe's companies."""
     by_new = defaultdict(list)
     for r in MF.read_csv(MF.SYMBOL_CHANGES):
