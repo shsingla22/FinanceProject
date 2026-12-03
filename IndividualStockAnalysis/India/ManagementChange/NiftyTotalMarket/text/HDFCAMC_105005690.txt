@@ -1,0 +1,516 @@
+Ref/No/HDFCAMC/SE/2021-22/45
+
+Date – July 23, 2021
+
+National Stock Exchange of India Limited
+Exchange Plaza, Plot C/1, Block G,
+Bandra Kurla Complex, Bandra (East)
+Mumbai – 400051
+
+BSE Limited
+Sir PJ Towers,
+Dalal Street,
+Mumbai – 400001
+
+Kind Attn: Head – Listing Department
+
+Kind Attn: Sr. General Manager – DCS Listing
+Department
+
+Dear Sirs,
+Sub: Transcript of Earnings Call Q1FY-22 conducted on July 16, 2021
+Please find enclosed the transcript of Q1 FY22 Earnings Call conducted after the meeting of the Board of
+Directors on July 16, 2021 which can also be accessed on the website of the Company at:
+https://www.hdfcfund.com/about-us/financial/shareholders-presentation
+Kindly take the same on records.
+Thanking you,
+
+Yours faithfully,
+For HDFC Asset Management Company Limited
+SLYVIA
+GREGORY
+FURTADO
+Digitally signed by SLYVIA GREGORY FURTADO
+DN: c=IN, o=Personal, title=0132,
+pseudonym=d888f2fb059bed0c8f40d135908f84db5b
+634a4f69c28f4186c28e1ea6b93c0b,
+postalCode=400103, st=Maharashtra,
+serialNumber=c657741e7c20647b09c19a36b505d108
+588ea658a47cf934129cd9fc4d51aa71, cn=SLYVIA
+GREGORY FURTADO
+Date: 2021.07.23 17:14:34 +05'30'
+
+Sylvia Furtado
+Company Secretary
+Encl: a/a
+
+HDFC Asset Management Company Limited
+A Joint Venture with Standard Life Investments
+CIN: L65991MH1999PLC123027
+Registered Office :"HDFC House", 2ndFloor, H.T. Parekh Marg, 165-166, Backbay Reclamation, Churchgate, Mumbai-400 020
+Tel.: 022 - 6631 6333 Fax: 022 - 6658 0203 Website: www.hdfcfund.com email: shareholders.relations@hdfcfund.com
+
+
+“HDFC Asset Management Company Limited Q1 FY
+2022 Earnings Conference Call”
+July 16, 2021
+
+MANAGEMENT: MR. NAVNEET MUNOT – MANAGING DIRECTOR &
+CHIEF EXECUTIVE OFFICER, HDFC AMC LIMITED
+MR. PIYUSH SURANA – CHIEF FINANCIAL OFFICER,
+HDFC AMC LIMITED
+MR. SIMAL KANUGA – CHIEF INVESTOR RELATIONS
+OFFICER, HDFC AMC LIMITED
+
+Page 1 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+Moderator:
+
+Ladies and gentlemen, Good day and welcome to Q1 FY 2022
+Earnings Conference Call of HDFC Asset Management
+Company Limited. As a reminder, all participant lines will be
+in the listen only mode. And there will be an opportunity for
+you to ask questions after the presentation concludes. Should
+you need assistance during the conference call, please signal
+an operator by pressing “*” then “0” on your touch tone
+phone. Please note that this conference is being recorded.
+From the management team, we have Mr. Navneet Munot –
+MD & CEO; Mr. Piyush Surana – Chief Financial Officer;
+and Mr. Simal Kanuga – Chief Investor Relations Officer.
+I now hand the confidence over to Mr. Simal Kanuga, who
+will give us a brief, following which we will proceed with the
+Q&A Session. Thank you and over to you, Mr. Simal.
+
+Simal Kanuga:
+
+Thank you so much. Good evening, everyone. And thank you
+very much for getting onto this call. Our presentation is
+available on our website as well as that of the exchanges.
+As usual, we will start off with an update on the industry and
+then follow it up with our company. We will open it up for
+questions after that.
+The first quarter of the current financial year has seen healthy
+inflows into equity-oriented funds, as against an outflow of
+Rs. 84 billion in quarter ended March 2021, this quarter saw
+a net inflow of Rs. 251 billion. We have seen reversal in trend
+
+Page 2 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+from the month of March 2021, and that continues as we
+speak. The interesting thing that we have observed is gross
+equity flows. The average monthly gross flows for the
+financial year ended March 2021 was Rs. 237 billion. As
+against that, average monthly gross flows for the first quarter
+of the current financial year was Rs. 337 billion. Average
+monthly redemptions, which were at Rs. 290 billion in last
+financial year, dipped to Rs. 253 billion in this quarter. Debt
+funds saw outflows of Rs. 20 billion, while liquid funds
+witnessed inflows of Rs. 95 billion. Others which include
+ETF, arbitrage funds and Fund of funds investing overseas,
+continued to see inflows. Individual folios for the first time
+has crossed 100 million mark and is at 102 million as of June
+end. Individual AUM is Rs. 18.3 trillion, with 70% of that in
+equity-oriented funds. B-30 AUM continues to be at 16% of
+the overall industry AUM, and 27% of equity-oriented AUM.
+SIP flows, as you would all know, for the month of June 2021
+was Rs. 92 billion.
+We will now move to our company. We closed the quarter
+with AUM of Rs. 4,187 billion, market share of 12.4%, with
+quarterly average AUM of Rs. 4,169 billion, market share of
+12.6%. For the reasons mentioned in earlier calls, we also
+present market share and AUM data ex-ETF. Our market
+share in quarterly average AUM ex-ETF is at 13.7%, while of
+closing basis it is at 13.6%. In terms of actively managed
+equity-oriented AUM, our market share stands at 12.9% on
+QAAUM basis and 12.6% on closing AUM basis.
+Page 3 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+At this point, it would be pertinent for us to mention that we
+recently concluded a sectoral NFO, banking and financial
+services fund. During the quarter, we had also launched Asset
+Allocation Fund of Funds, which has seen healthy response.
+Our market share in Debt is at 14.5% in QAAUM 14.7% in
+closing AUM. In liquid, it is at 15.5% and 15.9% in QAAUM
+and closing AUM, respectively. We continue to have a
+favorable asset mix as compared to that of industry in terms
+of higher proportion of equity assets. 57.9% of our AUM
+comes in from individual investors. Comparable numbers for
+industry is 53.7%. We continue to enjoy highest market share
+in individual AUM, and that stands at 13.5%. We processed
+systematic transactions adding up to Rs. 9.8 billion in month
+of June 2021, the number we reported is on actual cash flow
+basis. For the quarter as a whole, we received inflows to the
+tune of Rs. 28.3 billion through systematic transactions.
+When we are on topic of systematic transactions, we would
+like to highlight an interesting campaign we ran in month of
+June; we called it “Nurture Nature” and committed to plant a
+tree for every new SIP that got digitally registered in equityoriented strategy. We planned the campaign around the World
+Environment Day and ran it for a couple of weeks. The results
+were truly encouraging and saw strong interest across the
+country. Our B-30 market share of 11.5% makes us a distant
+Number #2.
+
+Page 4 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+On the digital front, we are making some material changes.
+We have recently refreshed our mobile app, it’s simpler and
+more powerful, and the feedback we are getting on the same
+is truly encouraging. I think rather than stating what all we are
+doing; it would be good for us to update all of you as and when
+we get done. You will definitely hear much more from us on
+this. We continue our journey in creating a state-of-the-art
+digital infrastructure and leveraging on the same for
+enhancing customer experience.
+We now move to financials:
+The company has shown an improved performance during
+quarter ended June 30, 2021, as compared to corresponding
+quarter in 2020. Revenue from operations increased due to an
+increase in AUM as well as more remunerative mix with
+higher percentage of equity AUM. However, during the
+quarter, company incurred additional business promotion
+expenses. Since such scheme related expenses are accounted
+for in the books of the scheme, they result in lower
+management fees to the company. The company has also seen
+some dilution in margin due to reduction in total expense ratio
+in some equity schemes due to increase in the size. Other
+income was higher this quarter on larger book size and markto-market gain on investments.
+In February of 2021, a grant of ESOPs was made to certain
+employees, and the expense head “employee benefit expense”
+includes a pro-rata amortization of the fair value of these
+Page 5 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+ESOPs as required under IndAS accounting framework
+applicable to the company. This is a non-cash charge, which
+is not tax deductible and is book value neutral. In quarter one
+FY 2022, this non-cash charge amounted to Rs. 176 million.
+Besides this, employee benefit expense also showed increase
+as the company resumed its practice of annual increment in
+employee remuneration after taking a break from the practice
+last year due to COVID-19 pandemic. The dis-allowance of
+certain expenses and higher tax on company’s investment
+income has contributed to the increase in company’s tax rate.
+We now move to financial highlights for the quarter. The
+numbers for the quarter are as follows. The operating profit of
+the company for quarter ended June 30, 2021, was Rs. 3,652
+million, as compared to Rs. 3,006 million for the quarter
+ended June 30, 2020, an increase of 21%. Profit before tax for
+the quarter ended June 30, 2021, was up by 23% to Rs. 4,661
+million, as compared to Rs. 3,804 million for the quarter
+ended June 2020. Profit after tax for the quarter ended June
+30, 2021, was Rs. 3,454 million as compared to Rs. 3,024
+million for the quarter ended June 30, 2020, an increase of
+14%. Our operating margin now stands at 35 basis points for
+the quarter ended June 30, 2021, as compared to 34 basis
+points for the quarter ended June 30, 2020.
+We would now like to open up for questions. As Neerav
+announced, we have both Navneet and Piyush here. We will
+
+Page 6 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+be happy to take questions, if any. Neerav, we can open the
+line for questions.
+Moderator:
+
+Thank you very much. We will now begin the question-andanswer session. The first question is from the line of Shailaja,
+from Concept Investment. Please go ahead.
+
+Shailaja:
+
+My first question is, what is the target equity, non-equity mix
+for the next two to three years?
+
+Navneet Munot: Hi, Shailaja. We do not have a target as such, but you would
+have noticed that our share is better than the overall industry
+share. Our overall equity within the overall asset is higher than
+the rest of the industry, and we would love to see that
+improving going forward.
+Shailaja:
+
+Okay. And my second question is, like you have been seeing
+a continuous decline in the market shares for over a year now,
+so what do you think is attributable for this fall? And what are
+we doing in response for the same?
+
+Navneet Munot: So, I think Simal has mentioned earlier, first of all, when you
+look at the market share, the more relevant data to be seen
+would be the data on the Slide #8, which is the market share
+excluding ETF. Because you know that the ETF AUM has
+over 80% of the AUM from two AMCs, and also from the
+government disinvestment program in the PSU Debt ETF. But
+of course, we have seen a marginal decline in the market share
+ex ETF AUM as well. But we would not read too much into
+it. Are we worried? no, but we are definitely doing something
+Page 7 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+to change it, no doubt about it, of course, yes. We will
+continue with our efforts and focus which we are hopeful and
+confident will result in a healthy market share. We believe that
+we have all the necessary ingredients in place. These things,
+whether we like it or not, are not a straight line, we do go
+through gyrations.
+As you are aware, there have been periods where some of our
+equity funds were not doing as well. There has been a
+significant improvement in the performance. Some of the
+funds are in top quartile or in top decile in the last one-year
+performance. Even the performance over three and five years
+has started looking good and being recognized by our
+distribution partners as well as clients. We have been making
+efforts on all counts including better connectivity with our
+partners to spread this message. You would have seen some
+of the other marketing campaigns recently. Simal talked about
+the Nurture Nature campaign that we did as an ESG initiative,
+but also it helped us in better digital adoption of our digital
+assets as well as increase in the flows into SIPs bringing new
+investors and new partners into our fold. And variety of other
+initiatives that are underway, which gives us confidence that
+over a period of time you would see improvement in market
+share.
+Shailaja:
+
+Okay. And by when do we see our market share getting back
+to 14%, 15%, like it was earlier?
+
+Page 8 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+Navneet Munot: So, as Simal talked about, I think, about some of the product
+gaps or some of the categories where we were not fully
+present, I mean, as you know that from 2018 onwards, as per
+the SEBI classification, there are four categories wherein in
+equity we have been the largest player, in fixed income we are
+present in almost all categories across duration and credit
+products, and of course, we are one of the larger players on
+the money market side. But there are few categories like
+sector and thematic funds, passive products, both ETF and
+index funds, international funds, and of course some of the
+fund of funds. Some of these categories our product bouquet
+was not full, but over the last couple of quarters we have
+launched a few products. We are going to have some more
+products over the next several quarters. In fact, Simal can
+correct me that last quarter we had two NFOs which I do not
+remember, when is the time HDFC AMC had two NFOs in
+one quarter. And both of them met with very good response
+from our partners and investors. And we believe that all of
+these efforts, including the performance improvement would
+be noticed by the market and we should be able to see gradual
+improvement in the market share.
+Moderator:
+
+Thank you. The next question is from the line of Aditya Jain
+from Citigroup. Please go ahead.
+
+Aditya Jain:
+
+On the equity AUM growth quarter-over-quarter, Phase 2
+have been decent. Can you qualitatively talk about what kind
+
+Page 9 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+of market share you are seeing in flows, is it improving?
+Roughly what reason if it is in?
+Navneet Munot: So, Aditya, we do not give the number on the flows for the
+competitive reason. I think over the quarters or years, we have
+mentioned that we have repeated that point. But overall, as
+you know that in the industry, flows have reversed. For nineodd months industry was seeing outflows. Over the last three
+or four months, industry has started seeing positive flows. I
+think, over the next several quarters equity flow should
+remain healthy. And specifically, if you are asking about our
+funds, I think some of our funds managed by the newer fund
+managers who joined us in last one or two years, they have
+seen good traction, whether it is a new fund that got launched
+in December quarter, the dividend yield fund, the large and
+mid-cap fund, focused equity fund, multi-asset funds, I think,
+some of these funds have seen a good traction over the last
+few months. And of course, we have been highlighting the
+fact that the performance has improved across the board and
+over a period of time we should see flows coming back across
+all categories.
+Aditya Jain:
+
+Got it. That helps. On the ESOP cost, could you tell what are
+the expected numbers for full year FY 2022 and then 2023, I
+assume those would be pretty clear numbers, but just what
+they are from a modeling point of view?
+
+Piyush Surana:
+
+Last call we had talked about the ESOP and the structure of
+the ESOP, which is vesting over three years, and one-third are
+Page 10 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+vesting this year, and the second vesting is after two years and
+the third after three years. So, the costs that you see are
+upfronted in the first year, because the first year has the full
+cost of the first tranche, half the cost of the second tranche,
+and one-third the cost of the third tranche. And since these
+were granted in February, so one full year gets over in
+February. So, this cost that you see in this quarter, logically
+speaking, you would see the same cost in the next two
+quarters, and the last quarter, it would dip. And then, the next
+two years would be a lower cost based on the vesting schedule
+that I just told. So, you could, kind of based on this
+information, do some calculation, and figure out what would
+be the likely cost.
+Aditya Jain:
+
+Got it. Okay. And then just last thing. You mentioned briefly
+about your own digital investment. Could you talk about how
+significant they are, or how they are placed versus the new
+digital channels, so apps like Groww and Paytm Money and
+INDwealth. So, how important is the own acquisition versus
+through these third-party apps, which are getting good traction
+these days? Thank you.
+
+Navneet Munot: So, I think Simal talked about our refreshed app, I ask you to
+use the app and have a feel for yourself. We have enabled a
+voice search on our corporate website, we have enabled API
+gateway for third-party integration with some of the techsavvy distributors. We have got an RM to build access on
+mobile solution to partners, I mean, I can go on. But I think I
+
+Page 11 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+will say this that digital is lot about culture, it is about mindset,
+it is about people’s participation and making it a way of life
+for your people. It is not only about technology, applications,
+portal, or the app. But it is about ingraining a culture of
+automation, a culture of customer centricity, removing every
+possible friction in their journey, moving from, I would say,
+KYC to UYC, I mean, Know Your Customer to Understand
+Your Customer, enabling our partners to scale up their
+business, how do we use data and analytics in every part of
+our business, how can we automate our processes. So, all I
+would say is that, I mean, digital is going to be the backbone
+of everything we do, entire ecosystem. I mean, even at the cost
+of repeating some of the things I mentioned, how do we serve
+our customer, how do we make their journey like as
+frictionless as possible, how do we on-board a new distributor,
+how do we serve those distributors, how analytics can help
+them in upselling, how do we deliver our content better, we
+make it more contextual and more consumable. So, it is about
+variety of things, and in making the organization future ready.
+We have good digital assets; over the years we have been
+investing. We will be investing a lot more in that, as we speak.
+Moderator:
+
+Thank you. The next question is from the line of Kunal Thanvi
+from Banyan Tree Advisors. Please go ahead.
+
+Kunal Thanvi:
+
+Congratulation to the team for a decent set of numbers. And I
+hope team HDFC AMC is doing well and safe. So, I had two
+questions, the first question was on the SIP market share. We
+
+Page 12 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+see SIP market share has been trending down. And just
+wanted a color on what is the driver in the market share fall?
+Is it the lower number of new SIPs or higher cancellations?
+Because what we have been seeing in the overall industry
+number is that there has been significant rise in the new SIPs
+and the cancellation has plateaued. So, how you know at
+HDFC AMC we are seeing this similar trend from the
+company perspective?
+Navneet Munot: So, of course, I mean, you would know, Kunal, over the years
+I think we have been clearly a leader in the SIP. In fact, more
+than a decade back where SIPs were not as prevalent, I think
+we were one of the largest players in the SIP market. We have
+worked very hard as an organization to promote the concept
+of SIP in the mutual fund industry. But I mean, over the years
+when you have a cycle which is not in your favor, when
+performance took a dip we also saw a little bit of cancellation
+and less addition of the newer SIPs. As we discussed earlier
+when we talked about the flows coming back into equity, we
+expect the same thing to happen in the SIP book as well.
+Couple of other initiatives that we have taken off late, they
+also include how do we regain our leadership on the SIP front.
+That is very, very critical component of our business growth
+strategy. It has always been and will always be.
+Kunal Thanvi:
+
+Sure. I get it. The reason I asked this question, and maybe a
+follow-up on the same is, one thing that we hear across the
+industry is that the digital players, be it the Groww, the
+
+Page 13 of 58
+
+
+HDFC Asset Management Company Limited
+July 16, 2021
+
+ETMONEYs of the world, the PhonePes of the world, they
+are driving the new addition in the SIP. In the last call, we had
+also talked about it. So, how are we placed with these thirdparty apps in terms of getting that new pie of the customers
+that are entering the market?
+Navneet Munot: So, every possible thing, I mean, working with all our partners
+who historically have helped us in building the SIP book,
+whether they are the banks or the national distributors or the
+MFDs, large or small, as well as the FinTechs are another set
+of partners for us. So, we have been a partner with all of them.
+As I mentioned, as performance gets noticed and we intensify
+our efforts in better partnership with them as we improve our
+overall digital capabilities. I see no reason that even in the
+FinTech space why our market share should not be higher
+than where it is currently. And couple of other things, I think
+Simal talked about the Nurture Nature campaign, and we were
+very pleased by the response of investors and our partners. We
+will be taking more of such initiatives to ensure that we get
+our fair share of the SIPs.
+Apart from that, I would also say that it is a lot about market
+making. One is, getting the market share from what we
+deserve as HDFC AMC. While one can talk about the Rs. 90
+crores to Rs. 100 crores of SIP flow, but looking at the overall
+savings pool, that number should be much larger over the next
+several years. And I think as a leading industry player, we will
+do whatever it takes to ensure that we not only work on getting
+
+Page 14 of 58
+
+

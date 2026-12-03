@@ -1,0 +1,1821 @@
+✓vESBANK
+YBL/CS/2025-26/011
+April 19, 2025
+National Stock Exchange of India Limited
+Exchange Plaza,
+Plot no. C/1, G Block,
+Bandra - Kurla Complex
+Bandra (E), Mumbai - 400 051
+NSE Symbol: YESBANK
+
+BSE Limited
+Corporate Relations Department
+P.J. Towers, Dalal Street
+Mumbai – 400 001
+BSE Scrip Code: 532648
+
+Dear Sir / Madam,
+Sub.: Outcome of the Board Meeting - SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (“Listing Regulations”)
+Ref.: Reg. 30, 33, 52, 54 and other applicable provisions of the Listing Regulations
+This is further to our intimation dated April 8, 2025, wherein the Bank had informed the exchanges
+that the meeting of the Board of Directors of YES Bank Limited (“the Bank”) will be held on
+Saturday, April 19, 2025, inter alia, to consider and approve Audited Standalone and Consolidated
+Financial Results of the Bank for the Quarter (Q4) and Year ended March 31, 2025.
+In terms of Regulation 33 read with Regulation 52 and other applicable provisions of the Listing
+Regulations, if any, the Board of Directors of the Bank at its meeting held on Saturday, April 19,
+2025 had inter alia, considered and approved Audited Standalone and Consolidated Financial
+Results of the Bank for the Quarter (Q4) and Year ended March 31, 2025, together with line items as
+specified under Regulation 52(4) of the Listing Regulations.
+Accordingly, we enclose herewith the Audited Standalone and Consolidated Financial Results of
+the Bank for the quarter and year ended March 31, 2025, along with Report of the Joint Statutory
+Auditors of the Bank. The Joint Statutory Auditors have issued the Audit Report with unmodified
+opinion on the standalone and consolidated financial results of the Bank for the year ended March
+31, 2025. Hence, the Statement on Impact of Audit Qualifications is not applicable.
+Pursuant to Regulation 52(7) of the Listing Regulations, we confirm that the issue proceeds of the
+non-convertible debt securities had been fully utilized and that there were no deviations in the use
+of the said proceeds from the objects stated in the Information Memorandum(s)/Disclosure
+Document(s). Separate disclosure is made in pursuance of SEBI Master Circular No.
+SEBI/HO/DDHS/PoD1/P/CIR/2024/54 dated May 22, 2024 pertaining to utilization of the
+proceeds of the issue and the allocation of funds towards the project(s) and/or assets from the
+proceeds of Green Infra Bonds.
+Further, the Bank has no outstanding secured listed non-convertible debt securities as on March 31,
+2025, and accordingly, the disclosure requirements in terms of Regulation 54 of the Listing
+Regulations is not applicable with respect to the extent and nature of security created and
+maintained and security cover available.
+
+www.yesbank.in I shareholders@yesbank.in I Tel: +91 (22) 50919800/65079800
+YES BANK Limited, YES BANK House, Off Western Express Highway, Santacruz (El, Mumbai - 400055
+CIN: L65190MH2003PLC143249
+
+
+The Board Meeting commenced at 10:30 AM and the aforementioned financial matters concluded at
+12:50 PM.
+The weblink of BSE Limited and National Stock Exchange of India Limited providing the above
+information is being hosted on the Bank’s website www.yesbank.in pursuant to Listing Regulations,
+as amended.
+You are requested to take the same on record and acknowledge the receipt.
+Thanking you,
+Yours faithfully,
+For YES BANK LIMITED
+Digitally signed by
+SANJAY
+SANJAY MADHAV
+ABHYANKAR
+MADHAV
+Date: 2025.04.19
+ABHYANKAR 12:58:36 +05'30'
+
+Sanjay Abhyankar
+Company Secretary
+Encl: As above
+
+www.yesbank.in I shareholders@yesbank.in I Tel: +91 (22) 50919800/65079800
+YES BANK Limited, YES BANK House, Off Western Express Highway, Santacruz (El, Mumbai - 400055
+CIN: L65190MH2003PLC143249
+
+
+G. M. Kapadia & Co.
+Chartered Accountants
+
+C N K & Associates LLP
+Chartered Accountants
+
+1007, Raheja Chambers
+213, Nariman Point,
+Mumbai 400 021
+
+3rd Floor, Mistry Bhavan,
+Dinshaw Vachha Road,
+Churchgate, Mumbai 400 020
+
+INDEPENDENT AUDITORS' REPORT ON THE STANDALONE FINANCIAL RESULTS OF
+YES BANK LIMITED PURSUANT TO THE REGULATIONS 33 AND REGULATION 52
+;READ WITH REGULATION 63(2) OF THE SECURITIES EXCHANGE BOARD OF INDIA
+(LISTING OBLIGATIONS AND DISCLOSURE REQUIREMENTS) REGULATIONS, 2015,
+AS AMENDED
+To
+The Board of Directors
+YES BANK Limited
+Mumbai
+
+Opinion
+
+We have audited the accompanying Standalone Financial Results of YES Bank Limited ("the
+Bank") for the year ended March 31, 2025 ("the Standalone Financial Results") attached herewith,
+being submitted by the Bank pursuant to the requirements of Regulation 33 and Regulation 52 read
+with Regulation 63(2) of the Securities Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended (the "Listing Regulations"), except for
+the disclosures relating to Pillar 3 under Basel III Capital Regulation, Leverage Ratio, Liquidity
+Coverage Ratio and Net Stable Funding Ratio as have been disclosed on the Bank's website and
+which have not been audited by us. These financial results have been approved by the Board of
+Directors on April 19, 2025.
+In our opinion and to the best of our information and according to the explanations given to us,
+these Standalone Financial Results:
+a.
+
+are presented in accordance with the requirements of the Listing Regulations in this regard
+except for the disclosures relating to Pillar 3 under Basel III Capital Regulation, Leverage
+Ratio, Liquidity Coverage Ratio and Net Stable Funding Ratio as have been disclosed on
+the Bank's website and which have not been audited by us; and
+
+b.
+
+give a true and fair view in conformity with the recognition and measurement principles
+laid down in the applicable accounting standards prescribed under section 133 of the
+Companies Act, 2013 ("the Act") read along with the rules issued thereunder, the relevant
+provisions of the Banking Regulation Act, 1949, circulars, guidelines and directions issued
+by the Reserve Bank of India ("RBI") from time to time ("RBI Guidelines"), other
+accounting principles generally accepted in India of the net profit and other financial
+information for the year ended March 31, 2025.
+
+
+G. M. Kapadia & Co.
+Chartered Accountants
+
+C N K & Associates LLP
+Chartered Accountants
+
+Basis for Opinion
+
+We conducted our audit in accordance with the Standards on Auditing (SAs) specified under
+section 143(10) of the Act. Our responsibilities under those Standards are further described in the
+Auditors' Responsibilities for the Audit of the Standalone Financial Results section of our report.
+We are independent of the Bank in accordance with the Code of Ethics issued by the Institute of
+Chartered Accountants of India together with the ethical requirements that are n;levant to _our audit
+of the Standalone Financial Results, and we have fulfilled our other ethical responsibilities in
+accordance with these requirements and the Code of Ethics. We believe that the audit evidence we
+have obtained is sufficient and appropriate to provide a basis for our audit opinion.
+Board of Directors' Responsibility for the Standalone Financial Results
+
+These Standalone Financial Results have been compiled from the Standalone Financial Statements
+and approved by Board of Directors. The Board of Directors are responsible for the preparation
+and presentation of these Standalone Financial Results that give a true and fair view of the net profit
+for the year ended March 31, 2025 along with other financial information of the Bank in accordance
+with the recognition and measurement principles laid down in Accounting Standards prescribed
+under section 133 of the Act read with relevant rules issued thereunder, the relevant provisions of
+the Banking Regulation Act, 1949, the RBI guidelines and other accounting principles generally
+accepted in India and in compliance with the Listing Regulations. This responsibility also includes
+maintenance of adequate accounting records in accordance with the provisions of the Act, Banking
+Regulations Act, 1949 and RBI Guidelines for safeguarding of the assets of the Bank and for
+preventing and detecting frauds and other irregularities; selection and application of appropriate
+accounting policies; making judgments and estimates that are reasonable and prudent; and design,
+implementation and maintenance of adequate internal financial controls that were operating
+effectively for ensuring the accuracy and completeness of the accounting records, relevant to the
+preparation and presentation of the Standalone Financial Results that give a true and fair view and
+are free from material misstatement, whether due to fraud or error.
+In preparing the Standalone Financial Results, the Board of Directors are responsible for assessing
+the Bank's ability to continue as a going concern, disclosing, as applicable, matters related to going
+concern and using the going concern basis of accounting unless the Board of Directors either
+intends to . liquidate the Bank or to cease operations, or has no realistic alternative but to. do so.
+The Board of Directors are also responsible for overseeing the Bank's financial reporting process.
+
+2
+
+
+G. M. Kapadia & Co.
+
+C N K & Associates LLP
+
+Chartered Accountants
+
+Chartered Accountants
+
+Auditors' Responsibilities for the Audit of the Standalone Financial Results
+
+Our objectives are to obtain reasonable assurance about whether the Standalone Financial Results
+as a whole are free from material misstatement, whether due to fraud .or error, and to issue an
+auditors' report that includes our opinion. Reasonable assurance is a high level of assurance, but is
+not a guarantee that an audit conducted in accordance with SAs will always detect a material
+misstatement when it exists. Misstatements can arise from fraud or error and are considered
+material if, individually or in the aggregate, they could reasonably be expected to influence the
+economic decisions of users taken on the basis of these Standalone Financial Results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain
+professional skepticism throughout the audit. We also:
+•
+
+Identify and assess the risks of material misstatement of the Standalone Financial Results,
+whether due to fraud or error, design and perform audit procedures responsive to those
+risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our
+opinion. The risk of not detecting a material misstatement resulting from fraud is higher
+than for one resulting from error, as fraud may involve collusion, forgery, intentional
+omissions, misrepresentations, or the override of internal control.
+
+•
+
+Obtain an understanding of internal financial controls relevant to the audit in order to design
+audit procedures that are appropriate in the circumstances. Under section 143(3)(i) of the
+Act, we are also responsible for expressing our opinion through a separate report on
+whether the Bank has adequate internal financial controls with reference to the Standalone
+Financial Statements in place and the operating effectiveness of such controls.
+
+•
+
+Evaluate the appropriateness o_f accounting policies used and the reasonableness of
+accounting estimates and related disclosures made by the Board of Directors.
+
+•
+
+Conclude on the appropriateness of the Board of Directors' use of the going concern basis
+of accounting and, based on the audit evidence obtained, whether a material uncertainty
+exists related to events or conditions that may cast significant doubt on the Bank's ability
+to continue as a going concern. If we conclude that a material uncertainty exists, we are
+required to draw attention in our auditor's report to the related disclosures in the Standalone
+Financial Results or, if such disclosures are iµadequate, to modify our opinion. Our
+conclusions are based on the audit evidence obtained up to the date of our auditors' report.
+However, future events or conditions may cause the Bank to cease to continue as a going
+concern.
+
+•
+
+Evaluate the . overall presentation, structure and content of the Standalone Financial
+Results, including the disclosures, and whether the Standalone Financial Results represent
+the underlying transactions and events in a manner that achieves fair pre~~ntation.
+
+3
+
+
+G. M. Kapadia & Co.
+Chartered Accountants
+
+C N K & Associates LLP
+Chartered Accountants
+
+We communicate with those charged with governance regarding, among other matters, the planned
+scope and timing of the audit and significant audit findings, including any significant deficiencies
+in internal control that we identify during our audit.
+We also provide those charged with governance with a statement that we have complied with
+
+.
+
+relevant ethical requirements regarding independence, and to communicate with them all
+relationships and other matters that may reasonably be thought to bear on our independence, and
+where applicable, related safeguards.
+Other Matters
+
+a)
+
+The Standalone Financial Results include the results for the quarter ended March 31, 2025
+being the balancing figure between the audited figures in respect of the financial year ended
+March 31, 2025 and the published unaudited year to date figures up to the third quarter of the
+current financial year which were subject to limited review by us.
+
+b)
+
+The Standalone Financial Results of the Bank for the quarter and year ended March 31 , 2024
+have been audited by one of the predecessor auditors Chokshi & Chokshi LLP and continuing
+joint statutory auditor G. M. Kapadia & Co., whose report dated April 27, 2024 had expressed
+an unmodified opinion.
+
+Our opinion on the StandaJone Financial Results is not modified in respect of these matters.
+
+For G.M.Kapadia & Co.
+Chartered Accountants
+(Registration No. 104767W)
+
+For C N K & Associates LLP
+Chartered Accountants
+(Registration No. 101961W/ Wto0036)
+
+Atul Shah
+:-, t>...PA01.
+Partner
+~a't-'...;
+'-4 cf
+(Membership No. 039569) (.!).
+~
+UDIN:
+MUMBAI '*
+
+Suresh Agaskar
+Partner
+(Membership No. 110321)
+UDIN:
+
+*
+
+~
+
+2.so3qs6q~"'L"' s?qLt1 • o':1.
+
+Place: Mumbai
+Date: April 19, 2025
+
+'2.S 1.'1.u321.BM\<.VV (W 389 S
+
+~
+
+Q?..,,e
+
+Place: Mumbai
+Date: April 19, 2025
+
+»(:.',r;
+
+'l"ed Acc0
+
+4
+
+
+✓ YESBANK
+YES BANK Limited
+Regd. Office: YES BANK House, Off Western Express Highway, Santacruz East, Mumbai - 400055, India
+Website: www.yesbank.in Email Id: shareholders@yesbank.in
+AUDITED STANDALONE FINANCIAL RESULTS FOR THE QUARTE R AND YEAR ENDED MARCH 31, 2025
+0
+
+~ in Lakhs)
+
+Year ended
+
+Quarter ended
+Sr
+No.
+
+PARTICULARS
+
+31.12.2024
+(Unaudited)
+
+31.03.2025
+(Audited)
+(Note 17)
+
+1
+(a)
+/bl
+(c)
+
+Interest earned (a)+(b)+(c)+(d)
+Interest/ discount on advances/bills
+Income on investments
+Interest on balanc~s with Reserve Bank of India and other inter-bank
+funds
+/d) Others
+2 Other Income (Note 8)
+3 TOTAL INCOME /1 +2)
+4 Interest Expended
+5 Operating Expenses (i)+(ii)
+(i) Payments to and provisions for employees
+(ii) Other operatin_g expenses
+6 TOTAL EXPENDITURE (4+5) (excluding provisions and
+contingencies)
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+(i)
+(ii)
+(iii)
+
+Operating Profit (before Provisions and Contingencies) (3-6)
+Provisions (other than Tax expense) and Contingencies (net)
+Exceptional Items
+Profit from ordinary activities before tax (7-8-9)
+Tax Expense
+Net profit from Ordinary Activities after tax (10-11)
+Extraordinary Items (Net of tax)
+NET PROFIT (12-13)
+Paid-up equity Share Capital (Face value of~ 2 each)
+Reserves & Surplus excluding revaluation reserves
+Analytical ratios ;
+Percentage of shares held by Government of India
+Capital Adequacy Ratio - Basel III
+Earnings per share for the period (not annualized) / year (annualized)
+before and after extraordinary items
+- Basic ~
+- Diluted ~
+(iv) NPA ratios (Note 9)
+(a) Gross NPA
+(b) NetNPA
+(c) % of Gross NPA
+(d) % ofNetNPA
+(v) Return on assets (average) (annualized) (Note 10)
+(vi) Net worth*
+(vii) Outstanding redeemable preference shares
+(viii) Capital redemption reserve
+(ix) Debt Service Coverage Ratio
+(x) Interest Service Coverage Ratio
+(xi) Debt-equity ratio 5
+(xii) Total debts to total assets 5
+
+31.03.2025
+(Audited)
+
+31.03.2024
+(Audited)
+
+_3L03.2024
+(Audited)
+
+(Note 17)
+
+761,613
+583,567
+133,958
+
+782,914
+590,492
+141,682
+
+744,717
+563,801
+138,566
+
+3,089,491
+2,329,976
+569,449
+
+2,758,594
+U0B,749
+495,826
+
+10,169
+
+12,048
+
+5,162
+
+39,309
+
+45,840
+
+33,919
+173,926
+935,539
+533,977
+270,124
+101,682
+168,442
+
+38,692
+151,201
+934,115
+560,562
+265,651
+100,387
+165,264
+
+37,188
+156,860
+901,577
+529,415
+281,915
+102,597
+179,318,
+
+150,757
+585,686
+3,675,177
+2,195,056
+1,054,726
+400,840
+653,886
+
+108,179
+511,430
+3,270,024
+1,949,132
+982,266
+377,428
+604,838
+
+804,101
+
+826,213
+
+811,330
+
+3,249,782
+
+2,931,398
+
+131,438
+31,807
+
+107,902
+25,868
+
+90,247
+47,086
+
+425,395
+108,561
+
+338,626
+188,628
+
+-
+
+-
+
+C
+
+99,631
+25,819
+73,812
+
+82,034
+20,807
+61,227
+
+43,161
+(2,028)
+45,189
+
+-
+
+-
+
+316,834
+76,248
+240,586
+
+149,998
+24,890
+125,108
+
+-
+
+-
+
+-
+
+-
+
+-
+
+73,812
+627,082
+
+61,227
+627,017
+
+45,189
+575,358
+
+240,586
+627,082
+4,150,923
+
+125,108
+575,358
+3,544,342
+
+Nil
+15.6%
+
+Nil
+15.2%
+
+Nil
+15.4%
+
+Nil
+15.6%
+
+Nil
+15.4%
+
+0.24
+0.23
+
+0.20
+0.19
+
+0.16
+0.15
+
+0.77
+0.77
+
+0.44
+0.43
+
+393,561
+80,014
+1.6%
+0.3%
+0.7%
+4,778,005
+
+396,347
+114,262
+1.6%
+0.5%
+0.6%
+4,694,099
+
+398,256
+132,973
+1.7%
+0.6%
+0.5%
+4,214,539
+
+393,561
+80,014
+1.6%
+0.3%
+
+398,256
+132,973
+1.7%
+0.6%
+0.3%
+4,214,539
+
+-
+
+-
+
+.
+
+0.6%
+4,778,005
+-
+
+-
+
+-
+
+.
+
+.
+
+.
+
+NA
+NA
+0.72
+16.9%
+
+NA
+NA
+0,79
+16.9%
+
+NA
+NA
+1.14
+19.7%
+
+NA
+NA
+0.72
+16.9%
+
+NA
+NA
+1.14
+19.7%
+
+* Includes equity capital, share warrants subscription money and reserves.
+
+s Debt represents borrowings with residual maturity of more than one year. Total debts represents total borrowings.
+
+.
+
+
+✓vESBANK
+STANDALONE SEGMENTAL RESULTS
+
+Sr
+No
+
+PARTICULARS
+
+Quarter ended
+31.12.2024
+31.03.2024
+31.03.2025
+(Audited)
+(Unaudited)
+(Audited)
+JNot~.171
+INote.171
+
+('{ in Lakhs)
+Year ended
+31.03.2025
+31.03.2024
+(Audited)
+(Audited)
+
+1
+
+Segment revenue
+Treasury
+Corporate Banking
+Retail Banking
+i. • Digital Banking
+ii.
+Other Retail Banking
+(d) Other Banking Operations
+(e) Unallocated
+Total
+Add/ (Less): Inter Segment Revenue
+Income from Operations
+2 Segmental Results
+(a) Treasury
+(b) Corporate Banking
+(c) Retail Banking
+i.
+Digital Banking
+ii.
+Other Retail Banking
+(d) Other Banking Operations
+(e) Unallocated
+Profit before Tax
+3 Segment Assets
+(a) Treasury
+(b) Corporate Banking
+(c) Retail Banking
+i.
+Digital Banking
+ii.
+Other Retail Banking
+(d) Other Banking Operations
+(e) Unallocated
+Total
+4 Segment Liabilities
+(a) Treasury
+(b) Corporate Banking
+(c) Retail Banking
+i.
+Digital Banking
+ii.
+Other Retail Banking
+(d) Other Banking Operations
+(e) Unallocated
+Capital and Reserves
+Total
+(a)
+(b)
+(c)
+
+198,399
+321,834
+390,381
+8
+390,373
+30,034
+3,492
+944,140
+(8,601)
+935,539
+
+186,004
+314,689
+377,677
+7
+377,670
+23,026
+581
+901,977
+32,138
+934,115
+
+210,813
+272,867
+379,573
+8
+379,565
+30,664
+11,175
+905,092
+(3,515)
+901,577
+
+759,729
+1,228,576
+1,509,067
+29
+1,509,039
+100,396
+5,133
+3,602,901
+72,276
+3,675,177
+
+755,239
+1,017,095
+1,415,329
+24
+1,415,305
+95,246
+12,560
+3,295,469
+(25,445)
+3,270,024
+
+80,077
+83,022
+(76,492)
+(27)
+(76,465)
+23,702
+(10,678)
+99,631
+
+64,318
+69,846
+(49,749)
+(42)
+(49,707)
+12,231
+(14,612)
+82,034
+
+75,554
+12,741
+(49,124)
+(12)
+(49,112)
+16,840
+(12,850)
+43,161
+
+229,244
+279,100
+(214,050)
+(92)
+{213,957)
+73,418
+(50,878)
+316,834
+
+136,284
+137,799
+(97,257)
+(47)
+(97,210)
+58,454
+{85,282)
+149,998
+
+15,929,005
+12,368,161
+12,913,525
+176
+12,913,348
+31,159
+1,100,380
+42,342,230
+
+14,750,168
+12,593,700
+12,857,827
+178
+12,857,649
+27,492
+1,131,527
+41,360,714
+
+16,015,707
+10,727,323
+12,649,249
+146
+12,649,103
+31,000
+1,126,020
+40,549,299
+
+15,929,005
+12,368,161
+12,913,525
+176
+12,913,348
+31,159
+1,100,380
+42,342,230
+
+16,015,707
+10,727,323
+12,649,249
+146
+12,649,103
+31,000
+1,126,020
+40,549,299
+
+8,178,368
+13,161,965
+16,152,694
+256
+16,152,438
+9,170
+62,028
+4,778,005
+42,342,230
+
+8,007,919
+12,847,982
+15,741,018
+232
+15,740,786
+9,030
+60,666
+4,694,099
+41,360,714
+
+8,751,049
+11,982,207
+15,536,445
+241
+15,536, 204
+8,386
+56,673
+4,214,539
+40,549,299
+
+8,178,368
+13,161,965
+16,).52,694
+256
+16,152, 438
+9,170
+62,028
+4,778,005
+42,342,230
+
+8,751,049
+11,982,207
+15,536,445
+241
+15,536,204
+8,386
+56,673
+4,214,539
+40,549,299
+
+1. The disclosure on segmental reporting has been prepared in accordance with Securities and Exchange Board of India (SEBI) Master circular no.
+SEBI/HO/CFD/PoD2/CIR/P/0155 November 11, 2024 read with circular No. CIR/CFD/FAC/62 /2016 dated July 5, 2016 on "Revised Formats for
+Financial Results and Implementation of Ind AS by Listed Entities".
+2. Business Segments have been identified and reported taking into account the target customer profile, the nature of products and services, the
+differing risks and returns, the organisation structure, the internal business reporting structure, guidelines prescribed by the RBI and in accordance
+with the Accounting Standard 17 - "Segment Reporting". Accordingly, this disclosure has been prepared basis principles laid down in the regulatory
+guidelines which is distinct from the internal business segments reporting of the Bank:
+3. Segment-wise principal activities:
+Treasury includes investments, all financial market activities undertaken on behalf of the customers, proprietary trading, maintenance of reserve
+requirements and resource mobilisation from other banks and financial institutions.
+Corporate Banking includes lending, deposit taking and other services offered to corporate customers.
+Retail Banking includes lending, deposit taking and other services offered to retail customers and further includes low value of individual
+exposures identified as per RBI guidelines. Sub-segment 'Digital Banking' represents segment results pertaining to Digital Banking Units ('the
+DBUs') of the Bank.
+•
+Other Banking Operations include para banking activities like third party product distribution which is undertaken through branches, custody,
+clearing and demat operations etc.
+Gujarat is considered a.
+assets emanating fron
+
+\lb!SD.i'ls-o'Bt"11tl
+
+rated in India. Business conducted through IFSC Banking Unit ('IBU') of the Bank situated in GIFT City,
+at is subject to different r·
+domestic operations of ti • , . - - - .
+e, result or
+ons do not meet disclos u M'l:l&!S.~ ......:
+no separate reportable
+.
+
+
+✓ YES BANK .
+Notes:
+1
+
+ST ANDA LONE STATEMENT OF ASSETS AND LIABILITIES
+(~ in Lakhs)
+
+PARTICULARS
+
+2
+
+Asat
+31.03.2025
+(Audited)
+
+As at
+31.03.2024
+~dited)
+
+627,082
+
+CAP IT AL AND LIABILITIES
+Capital
+Share warrants subscription money
+Reserves and surplus
+Deposits
+Borrowings
+Other liabilities and provisions
+Total
+
+4,150,923
+28,452,513
+7,160,297
+1,951,415
+42,342,230
+
+575,358
+94,839
+3,544,342
+26,637,217
+7,994,088
+1,703,455
+40,549,299
+
+ASSETS
+Cash and balances with Reserve Bank of India
+Balances with banks and money at call and short notice
+Investments
+Advances
+Fixed assets
+Other assets
+Total
+
+1,526,013
+1,279,890
+8,510,448
+24,618,847
+306,543
+6,100,489
+42,342,230
+
+1,813,924
+79,040
+9,023,513
+22,779,947
+285,652
+6,567,223
+40,549,299
+
+-
+
+STANDALONE CASH FLOW STATEMENT
+(l in Lakhs)
+
+Year ended
+31.03.2025
+31.03.2024
+{Audited)
+(Audited)
+
+PARTICULARS
+
+Cash flow from Operating Activities
+Net profit before taxes
+Adjustments for:
+ESOP Compensation Expense
+Depreciation for the period
+Amortization/ (accretion) of premium/ (discount) on investments (net)
+Provision for / revaluation of investments
+Provision for standard advances
+Provision/write off of non performing advances
+Other provisions
+Difference of purchase consideration and value of net assets acquired charged off to P&L
+(Profit)/Loss ·on sale of land, building & other assets
+
+.
+
+Payment of direct taxes
+Net cash generated from/ (used in) operating activities (A)
+Cash flow from investing activities
+Purchase of fixed assets
+Proceeds from sale of fixed assets
+Investment in equity shares of the subsidiary company
+Difference of purchase consideration and value of net assets acquired charged off to P&L
+Investment in equity sh~res of Asset Reconstruction Company
+(lncrease)/Decrease in Held To Maturity (HTM) securities
+Net cash generated/ (used in) from investing activities (B)
+
+149,998
+
+6,758
+48,692
+(29,371)
+(38,522)
+(17,903)
+
+3,126
+54,104
+41,059
+3,518
+(10,115)
+
+337,812
+12,335
+1,528
+638,163
+
+276,427
+9,428
+97
+206
+527,848
+
+1,815,296
+177,474
+(304,983)
+(2,176,711)
+463,347
+(25,577)
+(6,409)
+
+4,887,031
+(217,193)
+(232,352)
+(2,729,430)
+(1,238,644)
+469,413
+(37,661)
+
+606,177
+
+959,600
+
+(73,152)
+2,041
+(14;978)
+
+(97,363)
+1,877
+(10,000)
+(97)
+(7,314)
+(1,129,594)
+(1,242,491)
+
+(i)
+
+Adjustments for:
+Increase/ (Decrease) in Deposits
+Increase/ (Decrease) in Other Liabilities
+(lncrease)/Decrease in Investments
+(lncrease)/Decrease in Advances
+(Increase)/Decrease in Other assets
+
+316,834
+
+(ii)
+(iii)
+(i+ii+iii)
+
+939,839
+853,750
+
+
+✓vESBANK
+2
+
+STANDALONE CASH FLOW STATEMENT (Continued)
+(t in Lakhs)
+
+PARTICULARS
+
+Year ended
+31.03.2025
+31.03.2024
+(Audited)
+(Audited)
+
+Cash flow from financing activities
+Increase/ (Decrease) in Borrowings
+Tier I/II Debt repaid during the period
+Proceeds from issue of Share Capital (net of share issue expense)
+Net cash generated from/ (used in) financing activities (C)
+Effect of exchange fluctuation on translation reserve (D)
+Net Increase/ (Decrease) in cash and cash equivalents (A:+-B+C+D)
+
+288,165
+(545,626)
+(1,362)
+912,939
+
+276,889
+(28,000)
+1,720
+250,609
+(2,197)
+(34,480)
+
+Cash and cash equivalents as at April 1st
+Cash and cash equivalents as at the year end
+
+1,892,964
+2,805,903
+
+1,927,444
+1,892,964
+
+(833,791)
+
+-
+
+3
+
+The above standalone financial results of YES BANK Limited ('the Bank') have been reviewed and recommended by the Audit Committee of the
+Board of Directors and approved and taken on record by the Board of Directors at their respective meetings held on April 18, 2025 and April 19,
+2025. The financial results for the year ended March 31, 2025 have been audited by the joint statutory auditors of the Bank (G. M. Kapadia & Co.,
+Chartered Accountants and C N K & Associates LLP, Chartered Accountants) and they have issued an unmodified audit report thereon. The
+financial results for the year ended March 31, 2024 were audited by G. M. Kapadia & Co., Chartered Accountants and Chokshi & Chokshi LLP,
+Chartered Accountants.
+
+4
+
+These standalone financial results have been prepared in accordance with the recognition and measurement principles as laid down in the
+accounting standards notified under section 133 of the Companies Act 2013 read together with the Companies (Accounting Standards) Rules,
+2021 to the extent applicable, Generally Accepted Accounting Principles in India (Indian GAAP), the guidelines issued by the Reserve Bank of
+India ('RBI') from time to time and practices generally prevalent in the banking industry in India, and is in accordance with the extant
+requirements of Regulation 33 and Regulation 52 of the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, ('the LOO~ Regulations') as amended including relevant circulars issued by the Securities and Exchange
+Board of India ('SEBI') from time to time. The Bank has applied its significant accounting policies in the preparation of these financial results,
+consistent with those followed in the annual financial statements for the year ended March 31, 2024 except classification, measurement and
+valuation of the Bank's investments which are carried out in accordance with RBI Master Direction - Classification, Valuation and Operation of
+Investment P_ortfolio of Commercial Banks (Directions), 2023 dated September 12, 2023 ('the RBI Investment Master Directions') effective April 1,
+2024. Refer Note 5 for the impact of implementation of the RBI Investment Master Directions on the financial results of the Bank. Any
+application guidance/ clarifications /circulars/ directions issued by the RBI cir other regulators are implemented prospectively as and when
+they become applicable, unless specifically required under those application guidance/ clarifications / circulars/ directions otherwise.
+
+5
+
+In compliance with the RBI Investment Master Directions, the Bank has implemented changes relating to classification, measurement and
+valuation of investments with effect from April 1, 2024. Consequently, the Bank has accounted net transition valuation gain of { 125 crores (net
+of tax) in General Reserve, resulting into net positive impact on networth of the Bank on transition. The Bank has also transferred balance in
+Investment Reserve amounting to ~ 102 crores on the date of the transition to General Reserve in compliance with these Directions.
+Subsequent changes in fair value of performing investments under Available For Sale ('AFS') and Fair Value Through Profit and Loss ('FVTPL')
+(including Held for Trading ('HFT')) categories have been recognised through AFS reserve and Profit and Loss account respectively.
+Accordingly, the amounts for periods pertaining to previous financial year are not comparable.
+
+6
+
+During the quarter ended June 30, 2024, the Bank had allotted 2,559,761,818 equity shares of { 2/- each to two allottees pursuant to the exercise
+of share warrants by both the allottees for 1,279,880,909 equity shares to each allottee upon receipt of { 2,845 crores that represents balance 75%
+of the issue price of { 14.82 per share warrant. Resultantly, the share capital and share premium had increased by ~ 512 crores and ~ 3,282 crores
+respectively.
+
+7
+
+During the quarter and year ended March 31, 2025, the Bank has allotted 3,257,773 and 26,471,398 equity shares of { 2/- each respectively,
+pursuant to the exercise of stocks options by employees under the approved employee stock option schemes.
+
+8
+
+Other income includes fees and commission earned from guarantees/letters of credit, loans, financial advisory fees, selling of third party
+products, earnings from foreign exchange transactions, profit/loss from sale of securities, fair valuation of investments, interest on income tax
+refund and miscellaneous income.
+
+9
+
+The disclosures for NPA referred to in point 17(iv) above correspond to Non Performing Advances.
+
+10 Return o~ assets is computed using a si1;"1ple average of total assets at the beginning and at the_end of the relevant period.
+11
+
+On March 5, 2020, Central Government in terms of Section 45 of the Banking Regulation Act, 1949 ("BR Act") imposed moratorium on the Bank.
+Reserve Bank of India ('RBI') in exercise of its powers conferred under Section 36ACA of the BR Act superseded the then Board of Directors and
+appointed an Administrator to manage the affairs of the Bank w.e.f. March 5, 2020. Subsequently on March 13, 2020, through the 'YES Bank
+Limited Reconstruction Scheme, 2020' ("the Yes Bank Reconstruction Scheme"), the relevant authorities (i.e., Central Government in
+consultation with RBI) decided to "reconstitute" the Bank. Further, in terms of the Yes Bank Reconstruction Scheme, the Administrator was to
+continue in office until the Board of Directors mentioned in the Yes Bank Reconstruction Scheme assumed office, i.e., on March 26, 2020.
+In light of the above, the Administrator, on behalf of the Bank, consequent to the invocation of Section 45 of the BR Act, and to protect the
+interest of the Bank and its depositors, was constrained to write down two tranches of the Additional Tier 1 Bonds (" AT-1 Bonds") issued in
+2016 and 20
+the contractual covenants and applica
+• • es, on March 14, 2020.
+
+
+✓VESBANK
+11
+
+Aggrieved by the said write down of AT-1 Bonds, AT-1 Bondholders filed various writ petition(s), civil suit(s), criminal and consumer
+complaint(s) across India challenging the decision of the Bank to write down the AT-1 Bonds since 2020. The same are pending adjudication,
+save and except the batch of writ petition(s) filed before the Hon'ble Bombay High Court and one writ petition before the Hon'ble Madras High
+Court (ns mentioned below).
+Judgment of the Hon'bie Madras High Court ("MHC"):
+The RBI Master Circular on Basel III Capital Regulations, in so far as it relates to issuance and write down of AT-1 Bonds, was challenged before
+the Division Bench of the Hon'ble MHC in the Writ Petition titled Piyush Bokaria Vs. Reserve Bank of India and Ors., (being WP. (Civil) 12586 of
+2020). The Hon'ble MHC vide its judgment dated September 30, 2020 upheld the validity of the RBI Master Circular in relation to the AT-1
+Bonds. Additionally, with respect to the aspect of writing down of AT-I Bonds, the Hon'ble MHC observed that one of the features of AT-I
+Bonds is that they can be written~down before the equity shares bear losses and considering that the Petitioners purchased the AT-I Bonds in
+the secondary market, they cannot claim to be ignorant of the terms and conditions thereof. The Hon'ble MHC also noted the loss absorbency
+feature of the AT-1 Bonds and dismissed the Writ Petition.
+Judgment dated January 20, 2023 of the Hon'ble Bombay High Court ("BHC"):
+Multiple writ petition(s) were filed before the Hon'ble BHC challenging the write down of AT-1 Bonds and the stock exchange intimation dated
+March 14, 2020 made in relation to the write down. The Hon'ble BHC vide its judgment dated January 20, 2023 set aside the stock exchange
+intimation and decision of the Bank to write down the AT-1 Bonds ("Judgment").
+Proceedings before the Hon'ble Supreme Court of India ("Supreme Court"):
+Aggrieved by the Judgment of the Hon'ble BHC, the Bank, the RBI and the Central Government have filed separate Special Leave Petition(s)
+("SLPs") before the Hon'ble Supreme Court challenging the Judgement of the Hon'ble BHC. On March 3, 2023, the Hon'ble Supreme Court
+issued notice and extended the stay granted by the Hon'ble BHC, subject to the final orders of the Hon'ble Supreme Court. The SLPs are
+pending hearing.
+'
+Given that the write down of the AT-I Bonds was in accordance with the relevant regulations and as RBI and Central Government ("relevant
+authorities" in terms of the RBI Master Circular) have also filed SLPs challenging the Judgement of Hon'ble BHC, the Bank has estimated that
+there should not be any material financial impact of the matter under litigation. Upon final verdict of the Hon'ble Supreme Court, financial
+impact, if any, on the results and/ or other financial information shall be accounted for in future reporting periods. The matter was last listed on
+February 19, 2025 wherein the Hon'ble Supreme Court was pleased to grant leave and is now tentatively scheduled for hearing on July 24, 2025.
+
+12 The Bank has no outstanding secured listed non-convertible debt securities as on March 31, 2025. Hence, the disclosure requirements of
+Regulation 54 of the LODR Regulations with respect to the extent and nature of security created and maintained and security cover available,
+are not applicable.
+13 Details of resolution plans implemented under the Resolution Framework for COVID-19 related stress as per RBI circular dated August 6, 2020
+(Resolution Framework 1.0) and May 5, 2021 (Resolution Framework 2.0) as at March 31, 2025 are given below:
+Type of borrower
+
+Personal Loans
+Corporate Person's*
+Ofw/Jic/1, MSME's
+Others
+Total
+
+.
+
+Exposure to accounts
+classified as Standard
+consequent to
+implementation of
+resolution plan - Position
+as at the end of the
+previous half-year'(A)
+
+Of (A), aggregate debt
+that slipped into NPA
+during half-year
+
+7.39
+60.32
+49.48
+211.32
+279.03
+
+0.60
+
+-
+
+Of (A), amount paid by
+Of (A), amount written
+off during the half-year the borrowers during the
+half-year"
+
+1.48
+13.76
+13.39
+45.06
+60.30
+
+0.24
+
+-
+
+-
+
+3.97
+4 .57
+
+0.39
+0.63
+
+~ in Crorcs)
+Exposure to accounts
+classified as Standard
+
+consequent to
+implementation of
+resolution plan - Position
+as at the end of this halfyear
+
+5.07
+46.57
+36 .09
+163.31
+214.95
+
+N u Non F1111,I Bn,wti Exposure 011tstnnd111g ns nl the emf of /111~ h nff-yenr.
+
+I\
+
+Represents uet 1110-uemenf / upgrnctes
+
+14 Details of loans transferred / acquired during the year ended March 31, 2025 under the RBI Master Direction on Transfer of Loan Exposures
+dated September 24, 2021 are given below:
+(i)
+
+Details of non-performing assets transferred during the year ended March 31, 2025 are given below:
+To Asset
+Particulars
+
+No of accounts
+Aggregate principal outstanding of loans transferred(< in Crores)
+Weighted average residual tenor of the loans transferred (in years)
+Net book value of loans transferred (at the time of transfer)(< in Crores)
+Aggregate consideration(< in Crores)
+Additional consideration reali z ed in respect of accounts transfene d in
+earlier years (< in Crores)
+Tm11sfern:d nssl'ls n.111~i:;l of rPriffL'II off R.:tail /or,11:, mid C1 t.'tfit en, ds
+
+Reconstruction
+Companies (ARCs)
+67,765
+506
+
+-1
+-
+
+To permitted
+transferees
+
+-
+
+28
+
+-
+
+-
+
+-
+
+
+✓ vESBANK
+14
+
+(ii)
+
+On an aggregate basis, no excess provisions reversed to the profit and loss account during the year ended March 31, 2025 on account of
+written off assets transferred to ARCs for full consideration value received in cash.
+
+(iii) The Bank has not acquired any non-performing assets during the year ended March 31, 2025.
+(iv) The Bank has 'not transferred/acquired any Special Mention Accounts during the year ended March 31, 2025.
+
+(v)
+
+Net book value of the security receipts ('SRs') held by the Bank is Nil as on March 31, 2025 that is distributed across the various categories
+of Recovery Ratings assigned to such SRs by the credit rating agencies.
+
+(vi) Details of loans not in default acquired, loans transferred/acquired through assignment/novation during the year ended March 31, 2025
+are given below:
+Particulars
+
+Loans acquired
+
+Aggregate amount of loans acquired (t in Crores)
+
+3,650
+
+Loans sold
+
+1,761
+
+Weighted average residua') maturity (in years)
+
+10.5
+
+6.8
+
+Weighted average holding period by originator (in years)
+
+0.7
+
+0.7
+
+Retention of beneficial economic interest by the originator
+
+21.1 %
+
+24.4%
+
+Tangible security coverage
+
+103.9%
+
+78 .6%
+
+(vi) Rating wise distribution of rated loans transferred/acquired through assignment/novation during the year ended March 31, 2025 are given
+below:
+(< in Crorcs)
+
+Rating agency
+
+Rating
+
+Loans acquired
+
+CRISIL
+
+AA+
+
+247
+
+IND
+
+AA+
+
+.
+
+CARE
+
+AA-
+
+ICRA
+
+AA-
+
+ICRA
+
+A
+
+CARE
+
+A
+
+IND
+
+A-
+
+CARE
+
+A-
+
+CRISJL
+
+BBB+
+
+Unrated
+
+Unrated
+Grand Total
+
+Loans sold
+
+.
+192
+148
+
+97
+80
+
+.
+
+.
+210
+
+-
+
+94
+
+.
+
+.
+
+250
+398
+
+3,133
+
+563
+
+3,650
+
+1,761
+
+15
+
+As on March 31, 2025, the Bank has one subsidiary.
+
+16
+
+As on February 5, 2025, the Bank has infused additional equity capital in YES Securities (India) Limited ('YSIL '), a subsidiary of the Bank, under
+the rights issue and thereby acquired 25,266,225 equity shares of ~ 10 each at a premium of ~ 49.28 per share for an amount aggregating to ~
+149.78 crores for a cash consideration under the rights issue, increasing the Bank's shareholding in the paid-up share capital of YSIL to 99.28%
+from 99.14% as on December 31, 2024.
+
+17 The figures of the last quarter in each of the years are the balancing figures between audited figures in respect of the full financial year and the
+unaudited published year to date figures up to the third quarter of the respective financial years.
+18
+
+Previous period figures have been regrouped /reclassified wherever necessary to conform to current period classification.
+For YES BANK Limited
+
+Place: Mumbai
+Date: April 19, 2025
+
+Prashant Kumar
+Managing Director & CEO
+
+
+G. M. Kapadia & Co.
+Chartered Accountants
+
+C N K & Associates LLP
+Chartered Accountants
+
+10Q7, Raheja Chambers
+213, Nariman Point,
+Mumbai 400 021
+
+3rd Floor, Mistry Bhavan,
+Dinshaw Vachha Road,
+Churchgate, Mumbai 400 020
+
+INDEPENDENT AUDITORS' REPORT ON THE CONSOLIDATED FINANCIAL
+RESULTS OF YES BANK LIMITED PURSUANT TO THE REGULATIONS 33 AND
+REGULATION 52 READ WITH REGULATION 63(2) OF THE SECURITIES EXCHANGE
+BOARD OF INDIA (LISTING OBLIGATIONS AND DISCLOSURE REQUIREMENTS)
+REGULATIONS, 2015, AS AMENDED
+To,
+The Board of Directors
+YES BANK Limited
+Mumbai.
+Opinion
+
+We have audited the ;iccompanying Consolidated Financial Results of YES Bank Limited ("the Parent"
+or "the Bank") and its subsidiary (the Bank and its subsidiary together referred to as the "the Group") for
+the year ended March 31, 2025 ("the Consolidated Financial Results"), attached herewith, being
+submitted by the Bank pursuant to the requirements of Regulation 33 and Regulation 52 read with
+Regulation 63(2) of the Securities Exchange Board of India (Li.sting Obligations and Disclosure
+Requirements) Regulations, 2015, as amended ("Listing Regulations"), except for the consolidated Pillar
+3 disclosure as at March 31, 2025, including leverage ratio, liquidity coverage ratio and net stable funding
+ratio under Basel III Capital Regulations as have been disclosed on the Bank's website and in respect of
+which a link has been provided in the Consolidated Financial Results and have not been audited by us.
+These financial results have been approved by the Board of Directors on April 19, 2025
+In our opinion and to the best of our information and according to the explanations given to us and based
+on the consideration ofreport on separate audited financial statements of the subsidiary, the Consolidated
+Financial Results:
+(i)
+
+includes the annual financial results of the following entities:
+Sr.
+No.
+1
+2
+
+Name of the Entity
+
+Relationship
+
+YES Bank Limited
+YES Securities (India) Limited
+
+Parent
+Subsidiary
+
+(ii)
+
+is presented in accordance with the requirements of Listing Regulations in this regard except for
+the disclosures relating to consolidated Pillar 3 disclosure as at March 31, 2025, including leverage
+ratio, liquidity coverage ratio and net stable funding ratio under Basel III Capital Regulations as
+have been disclosed on the Bank's-website and in respect of which a link has been provided in the
+Consolidated Financial Results and have not been audited by us; and
+
+(iii)
+
+gives a true and fair view in conformity with the recognition and measurement principles laid down
+in the applicable accounting standards prescribed under section 133 of the Companies Act, 2013
+("The Act") read along with the rules issued thereunder, the relevant provisions of the Banking
+Regulation Act, 1949, the circulars, guidelines and directions issued by Reserve Bank of India
+(RBI) from time to time ("RBI Guidelines") and other accounting principles generally accepted in
+India, of the consolida • 9
+•-t and other financial information of the Group for the year ended
+March 31, 2025.
+~a~.~
+(.) MUMBAI r;;
+l
+~
+
+1'e7
+
+*
+
+~
+
+~<t>,;:;
+
+erJAcc~~
+
+
+G. M. Kapadia & Co.
+
+C N K & Associates LLP
+
+Chartered Accountants
+
+Chartered Accountant
+
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing (SAs) specified under section
+143(10) of the Act. Our responsibilities under those Standards ~re further described in the Auditor's
+Responsibilities for the Audit of the Consolidated Financial Results section of our report. We are
+independent of the Group in accordance with the Code of Ethics issued by the Institute of Chartered
+Accountants of India ("ICAI") together with the ethical requirements that are rel~vant to our audit of the ·
+Consolidated Financial Results, and we have fulfilled our other ethical responsibilities in accordance
+with these requirements and the Code of Ethics.
+We believe that the audit evidence obtained by us and other auditors in terms of their report referred to
+in "Other Matters' paragraph below, is sufficient and appropriate to provide a basis for our opinion.
+
+Board of Direcfors' Responsibility for the Consolidated Financial Results
+These Consolidated Financial Results, which is the responsibility of the Board of Directors, has been
+compiled from the annual audited consolidated financial statements. The Bank's Board of Directors are
+responsible for the preparation and presentation of these Consolidated Financial Results that gives a true
+and fair view of the consolidated net profit for the year ended March 31, 2025 along with other financial
+information of the Group in accordance with the recognition and measurement principles laid down in
+the Accounting Standards prescribed under section 133 of the Act read with relevant rules issued
+thereunder, the relevant provisions of the Banking Regulation Act, 1949, the circulars, guidelines and
+directions issued by the Reserve Bank of India (RBI) from time to time ("RBI guidelines"), other
+accounting principles generally accepted in India and in compliance with the Listing Regulations. The
+respective Board of Directors of the entity included in the Group are responsible for maintenance of
+adequate accounting records in accordance with the provisions of the Act and the RBI Guidelines (as
+applicable) for safeguarding of the assets of the Group and for preventing and detecting frauds and other
+irregularities; selection and application of appropriate accounting policies; making judgments and
+e~timates that are reasonable and prudent; and the design, implementation and maintenance of adequate
+internal financial controls, that were operating effectively for ensuring accuracy and completeness of the
+accounting records, relevant to the preparation and presentation of the respective financial results that
+give a true and fair view and are free from material misstatement, whether due to fraud or error, which
+have been used for the purpose of preparation of these Consolidated Financial Results by the Directors
+of the Bank, as aforesaid.
+In preparing the Consolidated Financial Results, the respective Board of Directors of the entities included
+in the Group are responsible for assessing the ability of the Group to continue as a going concern,
+disclosing, as applicable, matters related to going concern and using the going concern basis of
+accounting unless the respective Board of Directors either intends to liquidate the respective entities
+included in the Group or to cease operations, or has no realistic alternative but to do so.
+The respective Board of Directors of the entities included in the Group are responsible for overseeing
+the financial reporting process of the Group.
+
+2
+
+
+C N K & Associates LLP
+
+G. M. Kapadia & Co.
+Chartered Accountants
+
+Chartered Accountant
+
+Auditors' Responsibilities for the Audit of the Consolidated Financial Results
+Our objectives are to obtain reasonable assurance about whether the Consolidated Financial Results as a
+whole are free from material misstatement, whether due to fraud or error, and to issue an auditors' report
+that includes our opinion. Reasonable assurance is a high level of assurance but is not a guarantee that
+an audit conducted in accordance with SAs will always detect a material misstatement when it exists.
+Misstatements can arise from fraud or error and are considered material if, individually or in the
+aggregate, they could reasonably be expected to influence the economic decisions of users taken on the
+basis of the Consolidated Financial Results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain professional
+skepticism throughout the audit. We also:
+•
+
+Identify and assess the risks of material misstatement of the Consolidated Financial Results,
+whether due to fraud or error, design and perform audit procedures responsive to those risks, and
+obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk
+of not detecting a material misstatement resulting from fraud is higher than for one resulting from
+error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the
+override of Internal Control.
+
+•
+
+Obtain an understanding of internal financial control relevant to the audit in order to design audit
+procedures that are appropriate in the circumstances. Under section 143(3) (i) of the Act, we are
+also responsible for expressing our opinion on whether the Bank has adequate internal financial
+controls with reference to Consolidated Financial Statements m place and the operating
+effectiveness of such controls.
+
+•
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures made by the Board of Directors.
+•
+
+•
+
+Conclude on the appropriateness of the Board of Directors' use of the going concern basis of
+accounting and, based on the audit evidence obtained, whether.a material uncertainty exists related
+to events or conditions that may cast significant doubt on the ability of the Group to continue as a
+going concern. If we conclude that a material uncertainty exists, we are required to draw attention
+in our auditors' report to the related disclosures in the Consolidated Financial Results or, if such
+disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence
+obtained up to date of our auditor's report. However, future events or conditions may cause the
+Group to cease to continue as a going concern.
+
+•
+
+Evaluate the overall presentation, structure and content of the Consolidated Financial Results,
+including the disclosures, and whether the Consolidated Financial Results represent the underlying
+transactions and events in a manner that achieves fair presentation.
+
+•
+
+Obtain sufficient appropriate audit evidence regarding the financial information of the entities
+within the Group to express an opinion on the Consolidated Financial Results. We are responsible
+for the direction, supervision and performance of the audit of financial information of such entity
+included in the Consolidated Financial Results of which we are the independent auditors. For the
+other entity included in the Consolidated Financial Results, which have been audited by other
+auditors, are remain responsible for the direction, supervision and performance of the audits carried
+out by them. We remain ,solely responsible for our audit opinion.
+
+3
+
+

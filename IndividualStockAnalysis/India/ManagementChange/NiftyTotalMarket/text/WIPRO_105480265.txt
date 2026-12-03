@@ -1,0 +1,1797 @@
+.
+. ........
+.•
+..
+
+•••••
+
+•
+• •.• •••••
+.••••••
+... •
+
+wip'ro)}:•
+. ··•'
+
+• •••••
+
+•• •••
+
+April 27, 2023
+
+The Manager- Listing
+National Stock Exchange of India Limited
+(NSE: WIPRO)
+
+The Manager- Listing
+BSE Limited
+(BSE: 507685)
+The Market Operations
+NYSE, New York
+(NYSE:WIT)
+Dear Sir/Madam,
+Sub: Outcome of Board Meeting
+
+The Board of Directors ("Board") of Wipro Limited, have at their meeting held over April 2627, 2023, considered and approved the financial results of the Company for the quarter and
+year ended March 31 , 2023, as per Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015.
+Please find enclosed the Audited Standalone and Consolidated financial results under lndAS
+and Audited Consolidated financial results under IFRS for the quarter and year ended March
+31 , 2023, together with the Auditor's Report, as approved by the Board today. The financial
+results are also being made available on the Company's website at www.wipro.com.
+The Board Meeting commenced on April 26, 2023 at 4:10 PM, and finally concluded on April
+27, 2023 at 3:45 PM.
+Thanking You ,
+For Wipro Limited
+
+M Sanaulla Khan
+Company Secretary
+
+ENCL: As Above
+
+gistered Office:
+
+Wipro Limited
+Ooddakannelli
+Sarjapur Road
+Bengaluru 560 035
+India
+
+T : +91 (80) 2844 0011
+
+F : +91 (80) 2844 0054
+E : info@wipro.com
+W: wipro.com
+C : L32102KA1945PLC020800
+
+
+Deloitte
+
+Haskins & Sells LLP
+
+Cha rtered
+Accountants
+Prest ige Trade Tower, Leve l 19
+46,
+Palace
+Road,
+H1oh
+Grounds Bengaluru - 560 001
+Karnataka, India
+Tel: +91 BO 6 188 6000
+Fax: +91 BO 6 188 6011
+
+INDEPENDENT AUDITOR'S REPORT ON THE AUDIT OF STANDALONE FINANCIAL
+RESULTS
+TO THE BOARD OF DIRECTORS OF WIPRO LIMITED
+
+Opinion
+We have audited the accompanying Statement of Standalone Financial Results of WIPRO
+LIMITED ("the Company"), for the three months and year ended March 31, 2023 ("the
+Statement"/"Standalone Financial Results"), being submitted by the Company pursuant to the
+requirement of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended ("the Listing Regulations").
+In our opinion and to the best of our information and according to the explanations given to
+us, the Statement:
+a.
+
+is presented in accordance with the requirements of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended; and
+
+b.
+
+gives a true and fair view in conformity with the recognition and measurement principles
+laid down in the Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind AS 34")
+prescribed under section 133 of the Companies Act 2013 ("the Act") read with relevant
+rules issued thereunder and other accounting principles generally accepted in India of the
+net profit and total comprehensive income and other financial information of the Company
+for the three months and year ended March 31, 2023.
+
+Basis for Opinion
+We conducted our audit of these Standalone Financial Results in accordance with the Standards
+on Auditing ("SAs") specified under Section 143( 10) of the Act. Our responsibilities under those
+Standards are further described in the Auditor's Responsibilities for the Audit of the Standalone
+Financial Results section below. We are independent of the Company in accordance with the
+Code of Ethics issued by the Institute of Chartered Accountants of India ("!CAI") together with
+the ethical requirements that are relevant to our audit of the Standalone Financial Results
+under the provisions of the Act and the Rules thereunder and we have fulfilled our other ethical
+responsibilities in accordance with these requirements and the ICAI's Code of Ethics. We believe
+that the audit evidence obtained by us is sufficient and appropriate to provide a basis for our
+audit opinion.
+
+Management's Responsibilities for the Standalone Financial Results
+This Statement, which is the responsibility of the Company's Management and approved by the
+Board of Directors, has been compiled from the related audited Interim Condensed Standalone
+Financial Statements for the three months and year ended March 31, 2023. The Company's
+Board of Directors are responsible for the preparation and presentation of the Standalone
+Financial Results that give a true and fair view of the net profit and other comprehensive income
+and other financial information of the Company in accordance with the recognition and
+measurement principles laid down in the Ind AS 34 prescribed under section 133 of the Act,
+read with relevant rules issued thereunder and other accounting principles generally accepted
+in India and in compliance with Regulation 33 of the Listing Regulations. This responsibility also
+includes maintenance of adequate accounting records in accordance with the provisions of the
+Act for safeguarding the assets of the Company and for preventing and detecting frauds and
+other irregularities; selection and application of appropriate accounting policies; making
+Regd. Office: One I nternational Centre, Tower 3, 27' - 32"' Floor, SenapatI Bapat Marg, Elphinstone Road (West), Mumbai - 400 0 13, Maharashtra, India
+(LLP Jdent1ficat1on No. AAB-8737)
+
+
+Deloitte
+Haskins & Sells LLP
+judgments and estimates that are reasonable and prudent; and the design, implementation
+and maintenance of adequate internal financial controls that were operating effectively for
+ensuring the accuracy and completeness of the accounting records, relevant to the preparation
+and presentation of the Standalone Financial Results that give a true and fair view and are free
+from material misstatement, whether due to fraud or error.
+In preparing the Standalone Financial Results, the Board of Directors are responsible for
+assessing the Company's ability, to continue as a going concern, disclosing, as applicable,
+matters related to going concern and using the going concern basis of accounting unless the
+Board of Directors either intends to liquidate the Company or to cease operations, or has no
+realistic alternative but to do so .
+The Board of Directors are also responsible for overseeing the financial reporting process of the
+Company.
+
+Auditor's Responsibilities for the Audit of the Standalone Financial Results
+Our objectives are to obtain reasonable assurance about whether the Standalone Financial
+Results as a whole are free from material misstatement, whether due to fraud or error, and to
+issue an auditor's report that includes our opinion. Reasonable assurance is a high level of
+assurance but is not a guarantee that an audit conducted in accordance with SAs will always
+detect a material misstatement when it exists. Misstatements can arise from fraud or error and
+are considered material if, individually or in the aggregate, they could reasonably be expected
+to influence the economic decisions of users taken on the basis of these Standalone Financial
+Results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain
+professional skepticism throughout the audit. We also:
+•
+
+Identify and assess the risks of material misstatement of the Standalone Financial Results,
+whether due to fraud or error, design and perform audit procedures responsive to those
+risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our
+opinion . The risk of not detecting a material misstatement resulting from fraud is higher
+than for one resulting from error, as fraud may involve collusion, forgery, intentional
+omissions, misrepresentations, or the override of internal controls .
+
+•
+
+Obtain an understanding of internal financial controls relevant to the audit in order to
+design audit procedures that are appropriate in the circumstances, but not for the purpose
+of expressing an opinion on effectiveness of such controls.
+
+•
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of
+accounting estimates and related disclosures made by the Management.
+
+•
+
+Evaluate the appropriateness and reasonableness of disclosures made by the Board of
+Directors in terms of the requirements specified under Regulation 33 of the Listing
+Regulations.
+
+•
+
+Conclude on the appropriateness of the Management's use of the going concern basis of
+accounting and , based on the audit evidence obtained , whether a material uncertainty
+exists related to events or conditions that may cast significant doubt on the Company's
+ability to continue as a going concern. If we conclude that a material uncertainty exists,
+we are required to draw attention in our auditor's report to the related disclosures in the
+Statement or, if such disclosures are inadequate, to modify our opinion. Our conclusions
+are based on the audit evidence obtained up to the date of our auditor's report. However,
+future events or conditions may cause the Company to cease to continue as a going
+concern .
+
+
+Deloitte
+Haskins & Sells LLP
+
+•
+
+Evaluate the overall presentation, structure and content of the Standalone Financial
+Results, including the disclosures, and whether the Standalone Financial Results represent
+the underlying transactions and events in a manner that achieves fair presentation .
+
+•
+
+Obtain sufficient appropriate audit evidence regarding the Standalone Financial Results of
+the Company to express an opinion on the Standalone Financial Results.
+
+Materiality is the magnitude of misstatements in the Standalone Financial Results that,
+individually or in aggregate, makes it probable that the economic decisions of a reasonably
+knowledgeable user of the Standalone Financial Results may be influenced. We consider
+quantitative materiality and qualitative factors in (i) planning the scope of our audit work and
+in evaluating the results of our work; and (ii) to evaluate the effect of any identified
+misstatements in the Standalone Financial Results.
+We communicate with those charged with governance regarding, among other matters, the
+planned scope and timing of the audit and significant audit findings, including any significant
+deficiencies in internal controls that we identify during our audit.
+We also provide those charged with governance with a statement that we have complied with
+relevant ethical requirements regarding independence, and to communicate with them all
+relationships and other matters that may reasonably be thought to bear on our independence,
+and where applicable, related safeguards.
+
+For DELOITTE HASKINS & SELLS LLP
+Chartered Accountants
+(Firm's Registration No. 117366W/ W- 100018)
+
+~
+j
+
+(Me
+
+UDIN:
+Bengaluru, April 27, 2023
+
+and Subramanian
+Partner
+bership No. 110815)
+
+
+WIPRO LIMITED
+CIN- L32102KAl945PLC020800; Registered Office: Wipro Limited, Doddakannelli, Sarjapur Road,
+Bengaluru-560035, India
+Website: www.wipro.com; Email: info@wipro.com; Tel:+91-80-2844 0011; Fax: +91-80-2844 0054
+AUDITED STANDALONE FINANCIAL RESULTS FOR THE THREE MONTHS AND YEAR ENDED
+MARCH 31, 2023 UNDER IND AS
+~ in millions, excent share and per share data, u11less otherwise stated)
+
+Year ended
+
+Three months ended
+
+March 31,
+2022
+
+March 31,
+2023
+
+December
+31, 2022
+
+March 31,
+2022
+
+March 31,
+2023
+
+II
+
+bperating income
+Income from operations
+Other income
+
+174,773
+8,566
+
+170,787
+6,576
+
+155,856
+33,326
+
+677,534
+23,542
+
+595,744
+47,06 1
+
+III
+
+rTotal Income (1+11)
+
+183,339
+
+177,363
+
+189,182
+
+701,076
+
+642,805
+
+IV
+
+Expenses
+
+a) Purchases of stock-in-trade
+
+152
+
+1, 102
+
+946
+
+3,782
+
+4,888
+
+b) Changes in inventories of finished goods and stock-intrade
+c) Employee benefits expense
+
+636
+
+( 144
+
+65
+
+(35
+
+(64
+
+96,221
+
+93,769
+
+83,897
+
+372,016
+
+3 15,424
+
+d) Finance costs
+
+1,742
+
+1,741
+
+1, 192
+
+6,289
+
+3,674
+
+e) Depreciation, amortisation and impairment expense
+
+3,839
+
+4,08 1
+
+3,950
+
+15,921
+
+14,857
+
+t) Sub-contracting and technical fees
+
+30,737
+
+29,730
+
+27,375
+
+120,407
+
+109,777
+
+g) Facility expenses
+
+2,417
+
+2,015
+
+2,043
+
+8,737
+
+7,298
+
+h) Travel
+
+3,778
+
+2,940
+
+1,604
+
+11 ,522
+
+5,976
+
+i) Communication
+
+875
+
+908
+
+880
+
+3,723
+
+3,729
+
+j) Legal and professional charges
+
+1,575
+
+1,539
+
+2,582
+
+7,456
+
+9,836
+
+k) Software license expense for internal use
+
+3,433
+
+3,897
+
+3,059
+
+15,059
+
+10,241
+
+660
+
+573
+
+454
+
+2,495
+
+1,624
+
+m) Other expenses
+
+5,849
+
+2,941
+
+240
+
+11 ,015
+
+2,903
+
+Total Expenses (IV)
+
+151,914
+
+145,092
+
+128,287
+
+578,387
+
+490,163
+152,642
+
+31,94 1
+(652
+
+Particulars
+Income
+
+I
+
+I) Marketing and brand building
+
+V
+
+VI
+
+VII
+
+31,425
+
+32,271
+
+60,895
+
+122,689
+
+7,388
+752
+
+8, 112
+(2,005
+
+27,405
+3,517
+
+tfotal tax expense (V I)
+
+5,398
+3,386
+8,784
+
+8,140
+
+6,107
+
+30,922
+
+31,289
+
+Profit for the period (V-VI)
+
+22,641
+
+24,131
+
+54,788
+
+91,767
+
+121,353
+
+1,991
+
+(2,461
+
+(712
+
+(6,098)
+
+( 1,487
+
+Profit before tax (Ill-IV)
+Tax expense
+a) Current tax
+b) Deferred tax
+
+VIII trotal other comprehensive income for the period
+IX
+
+Total comprehensive income for the period (V ll+VII I)
+
+24,632
+
+21 ,670
+
+54,076
+
+85,669
+
+119,866
+
+X
+
+Paid up equity share capital (Par value ~2 per share)
+
+10,976
+
+10,974
+
+10,964
+
+10,976
+
+10,964
+
+XI
+
+Reserve excluding revaluation reserves as per balance sheet
+
+616,647
+
+532,543
+
+XII
+
+Earnings per equity share
+Equity shares of par value n each
+EPS for three months ended periods is not annualised)
+Basic (in~)
+Diluted (in ~)
+
+16.75
+16.72
+
+22.20
+22.14
+
+4 .13
+4.12
+
+4.40
+4.40
+
+10.02
+9.99
+
+
+I.
+
+The audited standalone financial results for the three months and year ended March 31, 2023 have been approved by the Board of Directors
+of the Company at its meeting held on April 27, 2023. The Company confirms that its statutory auditors, Deloitte Haskins & Sells LLP have
+issued audit report with unmodified opinion on the standalone financial results for the three months and year ended March 31 , 2023.
+
+2.
+
+The above audited standalone financial results have been prepared on the basis of the audited interim condensed standalone financial
+statements, for the year ended March 31 , 2023, and the audited interim condensed standalone financial statements, for the nine months ended
+December 31 , 2022, which are prepared in accordance with Indian Accounting Standards (" Ind AS"), the provisions of the Companies Act,
+2013 ("the Companies Act"), as applicable and guidelines issued by the Securities and Exchange Board of India ("SEBI"). The Ind AS are
+prescribed under Section 133 of the Companies Act read with Rule 3 of the Companies (Indian Accounting Standards) Rules, 2015 and
+amendments issued thereafter. The figures of last quarter are the balancing figures between audited figures in respect of the full financial
+year and the published year-to-date figures up to the third quarter of the current financial year. All amounts included in the standalone
+
+financial results (including notes) are reported in millions of Indian rupees(~ in millions) except share and per share data, unless otherwise
+stated.
+3.
+
+The Company publishes these standalone financial results along with the consolidated financial results. In accordance with Ind AS 108,
+Operating Segments, the Company has disclosed the segment information in the interim condensed consolidated financial statements and is
+incorporated in the consolidated financial results.
+
+4.
+
+Software license expense for internal use has been reclassified from Facility expenses to a separate nature of expense for the three months
+ended March 31 , 2023, December 3 1, 2022, and year ended March 31, 2023. Staff recruitment expense has been reclassified from
+Miscellaneous expenses to Legal and professional charges for the three months ended March 31 , 2023, December 31 , 2022, and year ended
+March 31, 2023. Previous period figures have been reclassified accordingly.
+
+5.
+
+Other expenses include an amount of~ 5,064, Nil and Ni l for the three months ended March 31 , 2023, December 31, 2022 and
+March 3 I, 2022, ~ 5,064 and Nil for the year ended March 31, 2023 and March 31 , 2022 respectively towards provision for diminution of
+investment in subsidiaries.
+
+6.
+
+In May 2022, the Company completed the acquisition of Attune Consulting India Private Limited for a cash consideration oft 122.
+
+
+7.
+
+Balance Sheet:
+As al
+March 31, 2023
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-Use assets
+Capital work-in-progress
+Goodwill
+Other intangible assets
+Financial assets
+Investments
+Derivative assets
+Other financial assets
+Deferred tax assets (net)
+Non-current ta,x assets (net)
+Other non-current assets
+Total non-current assets
+Current assets
+Inventories
+Financial assets
+Investments
+Derivative assets
+Trade receivables
+Unbilled receivables
+Loans to subsidiaries
+Cash and cash equivalents
+Other finan cial assets
+Current tax assets (net)
+Contract assets
+Other current assets
+Total current assets
+TOTAL ASSETS
+EQUITY AND LIABILITIES
+EQUITY
+Equity share capital
+Other equity
+Total equity
+LIABILITIES
+Non-current liabilities
+Financial liabilities
+Borrowings
+Lease liabilities
+Derivative liabilities
+Other financial liabilities
+Provisions
+Deferred tax liabilities (net)
+Non-current tax liabilities (net)
+Other non-current liabilities
+Total non-current liabilities
+Current liabilities
+Financial liabilities
+Borrowings
+Lease liabilities
+Derivative liabilities
+Trade payables
+(a) Total outstanding dues of micro enterprises and small enterprises
+(b) Total outstanding dues of creditors other than micro enterprises and small enterprises
+Other financial liabilities
+Contract liabilities
+Other current liabilities
+Provisions
+Current tax liabilities (net)
+Total current liabilities
+TOTAL LIABILITIES
+TOTAL EQUITY AND LIABILITIES
+
+As at
+March 31, 2022
+
+73,803
+8,535
+6,038
+4,604
+1,305
+
+65,167
+8,699
+15,845
+4,604
+1,907
+
+193,728
+3
+3,819
+668
+11,487
+9 308
+313 298
+
+165,572
+6
+3,188
+533
+9,747
+10,838
+286,106
+
+913
+
+875
+
+297, 126
+1,596
+99,617
+33,115
+12,326
+45,270
+6,049
+2,096
+16,366
+25 304
+539 778
+853,076
+
+240,737
+2,995
+92,954
+35,127
+19, 130
+48,98 1
+39,431
+529
+13,979
+22 984
+517 722
+803.828
+
+10,976
+616 647
+627,623
+
+10,964
+532,543
+543,507
+
+7,758
+68
+
+57
+6,939
+48
+2
+641
+
+549
+2,53 1
+19,740
+6,379
+37025
+
+16,052
+4,845
+28 584
+
+51,807
+4,029
+2,823
+
+76,734
+4,311
+585
+
+1,145
+51,857
+2 1,820
+19,032
+8,776
+13,580
+13,559
+188,428
+225,453
+853,076
+
+1,117
+45,734
+51,171
+21,095
+8,969
+13,683
+8 338
+231,737
+260,321
+803,828
+
+
+8.
+
+Statement of Cash Flows:
+Year ended March 3 1,
+
+2023
+Cash nows from operating activities
+Profit for the year
+Adjustments to reconcile profit for the year to net cash generated from operating activities
+Gain on sale of property, plant and equipment, net
+Depreciation, amortisation and impairment expense
+Unrealised exchange (gain)/ loss, exchange (gain)/ loss on borrowings and loans to subsidiaries
+Share-based compensation expense
+Income tax expense
+Finance and other income, net of finance costs
+Diminution in the value of non-current investments
+Changes in operating assets and liabilities, net of effects from acquisitions
+Trade receivables
+Unbilled receivables and contract assets
+Inventories
+Other assets
+Trade payables, other liabilities and provisions
+Contract liabilities
+Cash generated from operating activities before taxes
+Income taxes paid, net
+Net cash generated from operating activities
+Cash nows from investing activities
+Payment for purchase of property, plant and equipment
+Proceeds from disposal of property, plant and equipment
+Payment for purchase of investments
+Proceeds from sale of investments
+Proceeds from/(Payment into) interim dividend account
+Investment in subsidiaries
+Proceeds from repayment of loan by subsidiaries
+Loans to subsidiaries
+Interest received
+Dividend received
+Payment for business acquisition
+Net cash used in investing activities
+Cash nows from financing activities
+Proceeds from issuance of equity shares and shares pend ing allotment
+Repayment of borrowings
+Proceeds from borrowings
+Payment for deferred contingent consideration
+Payment of lease liabilities
+Interest and finance costs paid
+Payment of dividend
+Net cash generated from/(used in) financing activities
+Net decrease in cash and cash equ ivalents during the year
+Effect of exchange rate changes on cash and cash equivalents
+Cash and cash equivalents at the beginning of the year
+Cash and cash equivalents at the end of th e year
+
+2022
+9 1,767
+
+12 1,353
+
+(96)
+15,921
+(2,229)
+3, 199
+30,922
+( 13,602)
+5,064
+
+( 199)
+14,857
+(693)
+4, 110
+31 ,289
+(39,390)
+
+(6,663)
+(375)
+(38)
+7, 156
+4,756
+(2,063)
+133,719
+(2 1,803)
+111,916
+
+(9,413)
+(22,473)
+35
+(9,922)
+715
+3,032
+93~ 01
+(20,896)
+72,405
+
+(12, 179)
+299
+(779,568)
+725,225
+27,410
+(33, 193)
+8,443
+
+( 15,855)
+359
+( 1,006,006)
+939,4 10
+(27,410)
+(81 ,405)
+24,390
+(180)
+12,077
+28,539
+{30)
+(126,1 11 )
+
+14, 130
+1,817
+
+(47,616)
+12
+(139,734)
+114,750
+(232)
+(4,838)
+(5,097)
+(32,897)
+(68,036)
+(3,736)
+25
+48 981
+45,270
+
+6
+(89,249)
+107,888
+(4,638)
+(3,579)
+(5,48 1)
+4 947
+(48,759)
+(92)
+97 832
+48,981
+
+
+9. Events after the reporting period
+On April 27, 2023, the Board of Directors approved buyback of equity shares, subject to the approval of shareholders, for purchase by the
+Company of up to 269,662,92 1 equity shares of~ 2 each (being 4.9 1% of total number of equity shares) from the shareholders of the Company
+on a proportionate basis by way of a tender offer at a price on 445 per equity share for an aggregate amount not exceeding t 120,000, in
+accordance with the provisions contained in the Securities and Exchange Board of India (Buy-back of Securities) Regulations, 2018 and the
+Companies Act, 2013 and rules made thereunder.
+
+By order of the Board,
+
+Place: Bengaluru
+Date: April 27, 2023
+
+
+Deloitte
+Haskins & Sells LLP
+
+Chartered
+Accountants
+Prestige Trade Tower, Leve l 19
+46,
+Palace
+Road,
+H1ah
+Grou nds Bengaluru - 560 001
+Karnataka, India
+Tel : +9 1 80 6 188 6000
+Fax: +91 80 6 188 6011
+
+INDEPENDENT AUDITOR'S REPORT ON THE AUDIT OF CONSOLIDATED FINANCIAL
+RESULTS
+TO THE BOARD OF DIRECTORS OF WIPRO LIMITED
+Opinion
+We have audited the accompanying Statement of Consolidated Financial Results of WIPRO
+
+LIMITED ("the Company") and its subsidiaries (the Company and its subsidiaries together
+referred to as "the Group") for the three months and year ended March 31, 2023 ("the
+Statement"/" Consolidated Financial Results" ) being submitted by the Company pursuant to
+the requirement of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended ("the Listing Regulations").
+In our opinion and to the best of our information and according to the explanations given to
+us, the statement:
+a.
+
+includes the results of the entities as listed in note 4 to the Statement;
+
+b.
+
+is presented in accordance with the requirements of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended; and
+
+c.
+
+gives a true and fair view in conformity with the recognition and measurement principles
+laid down in the Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind AS
+34" ) prescribed under section 133 of the Companies Act 2013 ("the Act") read with
+relevant rules issued thereunder and other accounting principles generally accepted in
+India of the consolidated net profit and consolidated total comprehensive income and
+other financial information of the Group for the three months and year ended March 31,
+2023.
+
+Basis for Opinion
+We conducted our audit of this Consolidated Financial Results in accordance with the Standards
+on Auditing ("SAs") specified under Section 143(10) of the Act. Our responsibilities under
+those Standards are further described in the Auditor's Responsibilities for the Audit of the
+Consolidated Financial Results section below . We are independent of the Group in accordance
+with the Code of Ethics issued by the Institute of Chartered Accountants of India ("ICAI")
+together with the ethical requirements that are relevant to our audit of the Consolidated
+Financial Results under the provisions of the Act and the Rules thereunder and we have fulfilled
+our other ethical responsibilities in accordance with these requirements and the !CAi's Code of
+Ethics. We believe that the audit evidence obtained by us is sufficient and appropriate to
+provide a basis for our audit opinion .
+
+Management's Responsibilities for the Consolidated Financial Results
+This Statement, which is the responsibility of the Company's Management and approved by the
+Board of Directors, has been compiled from the related audited interim condensed consolidated
+financial statements. The Company's Board of Directors are responsible for the preparation and
+presentation of the Consolidated Financial Results that give a true and fair view of the
+consolidated net profit and consolidated other comprehensive income and other financial
+information of the Group in accordance with the recognition and measurement principles laid
+down in the Ind AS 34, prescribed under Section 133 of the Act, read with relevant rules issued
+
+Regd. Office: One International Centre, Tower 3, 27' - 32'" Floor, Senapat1 Bapat Marg, Elph,nstone Road {West), Mumbai - 400 0 13, Maharashtra, India
+(LLP Identification No. AAB- 8737)
+
+
+Deloitte
+Haskins & Sells LLP
+thereunder and other accounting principles generally accepted in India and in compliance with
+Regulation 33 of the Listing Regulations.
+The respective Board of Directors of the companies included in the Group are responsible for
+maintenance of adequate accounting records in accordance with the provisions of the Act for
+safeguarding the assets of the Group and for preventing and detecting frauds and other
+irregularities; selection and application of appropriate accounting policies; making judgments
+and estimates that are reasonable and prudent; and design, implementation and maintenance
+of adequate internal financial controls, that were operating effectively for ensuring the accuracy
+and completeness of the accounting records, relevant to the preparation and presentation of
+the respective financial results that give a true and fair view and are free from material
+misstatement, whether due to fraud or error, which have been used for the purpose of
+preparation of Consolidated Financial Results by the Directors of the Company, as aforesaid.
+In preparing the Consolidated Financial Results, the respective Board of Directors of the
+companies included in the Group are responsible for assessing the ability of the respective
+entities to continue as a going concern, disclosing, as applicable, matters related to going
+concern and using the going concern basis of accounting unless the respective Board of
+Directors either intends to liquidate their respective entities or to cease operations, or has no
+realistic alternative but to do so.
+The respective Board of Directors of the companies included in the Group are responsible for
+overseeing the financial reporting process of the Group.
+
+Auditor's Responsibilities for the Audit of the Consolidated Financial Results
+Our objectives are to obtain reasonable assurance about whether the Consolidated Financial
+Results as a whole are free from material misstatement, whether due to fraud or error, and to
+issue an auditor's report that includes our opinion . Reasonable assurance is a high level of
+assurance but is not a guarantee that an audit conducted in accordance with SAs will always
+detect a material misstatement when it exists. Misstatements can arise from fraud or error and
+are considered material if, individually or in the aggregate, they could reasonably be expected
+to influence the economic decisions of users taken on the basis of these Consolidated Financial
+Results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain
+professional skepticism throughout the audit. We also :
+•
+
+Identify and assess the risks of material misstatement of the Consolidated Financial
+Results, whether due to fraud or error, design and perform audit procedures responsive to
+those risks, and obtain audit evidence that is sufficient and appropriate to provide a basis
+for our opinion. The risk of not detecting a material misstatement resulting from fraud is
+higher than for one resulting from error, as fraud may involve collusion, forgery, intentional
+omissions, misrepresentations, or the override of internal controls.
+
+•
+
+Obtain an understanding of internal financial controls relevant to the audit in order to
+design audit procedures that are appropriate in the circumstances, but not for the purpose
+of expressing an opinion on effectiveness of such controls.
+
+•
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of
+accounting estimates and related disclosures made by the management.
+
+•
+
+Evaluate the appropriateness and reasonableness of disclosures made by the Board of
+Directors in terms of the requirements specified under Regulation 33 of the Listing
+Regulations.
+
+
+Deloitte
+
+Haskins & Sells LLP
+•
+
+Conclude on the appropriateness of the management's use of the going concern basis of
+accounting and, based on the audit evidence obtained, whether a material uncertainty
+exists related to events or conditions that may cast significant doubt on the ability of the
+Group to continue as a going concern. If we conclude that a material uncertainty exists,
+we are required to draw attention in our auditor's report to the related disclosures in the
+Consolidated Financial Results or, if such disclosures are inadequate, to modify our opinion .
+Our conclusions are based on the audit evidence obtained up to the date of our auditor's
+report. However, future events or conditions may cause the Group to cease to continue as
+a going concern.
+
+•
+
+Evaluate the overall presentation, structure and content of the Consolidated Financial
+Results, including the disclosures, and whether the Consolidated Financial Results
+represent the underlying transactions and events in a manner that achieves fair
+presentation.
+
+•
+
+Obtain sufficient appropriate audit evidence regarding the financial results of the entities
+within the Group to express an opinion on the Consolidated Financial Results. We are
+responsible for the direction, supervision and performance of the audit of financial
+information of entities included in the Consolidated Financial Results.
+
+Materiality is the magnitude of misstatements in the Consolidated Financial Results that,
+individually or in aggregate, makes it probable that the economic decisions of a reasonably
+knowledgeable user of the Consolidated Financial Results may be influenced. We consider
+quantitative materiality and qualitative factors in (i) planning the scope of our audit work and
+in evaluating the results of our work; and (ii) to evaluate the effect of any identified
+misstatements in the Consolidated Financial Results.
+We communicate with those charged with governance of the Company regarding, among other
+matters, the planned scope and timing of the audit and significant audit findings, including any
+significant deficiencies in internal controls that we identify during our audit.
+We also provide those charged with governance with a statement that we have complied with
+relevant ethical requirements regarding independence, and to communicate with them all
+relationships and other matters that may reasonably be thought to bear on our independence,
+and where applicable, related safeguards.
+For DELOITTE HASKINS & SELLS LLP
+Chartered Accountants
+(Firm's Registration No. 117366W/W-100018)
+
+\t0.manian
+Aqc1
+
+Partner
+(Membership No.110815)
+UDIN:
+Bengaluru, April 27, 2023
+
+
+WIPRO LIMITED
+CIN: L32102KAl945PLC020800; Registered Office: Wipro Limited, Doddakannelli, Sarjapur Road,
+Bengaluru - 560035, India
+Website: www.wipro.com; Email id - info@wipro.com ; Tel: +91-80-2844 0011 ; Fax: +91 -80-2844 0054
+AUDITED CONSOLIDATED FINANCIAL RESULTS FOR THE THREE MONTHS AND YEAR
+ENDED MARCH 31, 2023 UNDER IND AS
+{f in millions, except share and per share data, unless otherwise stated)
+Year ended
+Three months ended
+Particulars
+I Income from operations
+a) Revenue
+b) Other operating income
+II lather income
+Ill tTotal Income ((+II)
+IV !Expenses
+a) Purchases of stock-in-trade
+b) Changes in inventories of finished goods
+and stock-in-trade
+c) Employee benefits expense
+d) Finance costs
+e) Depreciation, amortisation and impairment
+expense
+f) Sub-contracting and technical fees
+g) Facility expenses
+h) Travel
+i) Communication
+j) Legal and Professional charges
+k) Software license expense for internal use
+I) Marketing and brand building
+m) Lifetime expected credit loss/ {write-back)
+n) Other expenses
+trotal Expenses
+IS hare of net profit/ (loss) of associates accounted
+V
+for using the equity method
+VI !Profit before tax (111-IV+V)
+VII tfax expense
+a) Current tax
+b) Deferred tax
+tfotal Tax Exoense
+VIII Profit for the period (VI-VII)
+IX Total other comprehensive income for the period
+Total comprehensive income for the period
+VIII+IX)
+X !Profit for the period attributable to:
+Equity holders of the Company
+!Non-controlling interests
+
+tfotal comprehensive income for the period
+!attributable to:
+Equity holders of the Company
+Non-controlling interests
+Paid up equity share capital (Par value ~ 2 per
+lshare)
+Reserves excluding revaluation reserves and
+XII Non-controllinl! interests as oer balance sheet
+xm Earnin11s ner enuihl share fEPS)
+kEquity shares of par value f 2/- each)
+kEPS for the three months ended periods is not
+!annualised)
+Basic (inf)
+Diluted (in fl
+XI
+
+March
+31,2023
+
+December
+31,2022
+
+March
+31 , 2022
+
+March
+31, 2022
+
+March
+3 1,2023
+904,876
+
+6,383
+238,673
+
+208,600
+7
+5,021
+213,628
+
+22,657
+927,533
+
+790,934
+2, 186
+20,612
+813,732
+
+361
+
+1,968
+
+1,639
+
+6,494
+
+6,735
+
+835
+
+{6
+
+{300'
+
+150
+
+{369
+
+138,076
+2,860
+
+136, 173
+2,902
+
+12 1,302
+1,7 17
+
+537,644
+10,077
+
+450,075
+5,325
+
+8,466
+
+9,229
+
+7,345
+
+33,402
+
+30,778
+
+28,486
+3,200
+3,773
+1,467
+3, 160
+4,8 18
+679
+10 1
+2,997
+198,947
+
+28,503
+3,269
+1,959
+1,389
+3,729
+3,778
+576
+(389
+1,771
+176,288
+
+115,247
+13,492
+14,445
+5,911
+13,288
+18,717
+2,951
+(604
+8,605
+779,819
+
+108,589
+11 ,990
+7,320
+5,760
+15,026
+13,279
+2,010
+(797
+6,660
+662,381
+
+231 ,903
+
+232,290
+
+-
+
+-
+
+6,453
+238,356
+
+28,176
+3,693
+4,565
+1,405
+2,856
+4,444
+728
+(604
+2,3 15
+198,176
+
+-
+
+4
+
+26
+
+( 16
+
+(57:
+
+57
+
+40,184
+
+39,752
+
+37,324
+
+147,657
+
+151,408
+
+5,882
+3,367
+9,249
+30,935
+750
+
+8,7 17
+385
+9,102
+30,650
+5,625
+
+9,265
+(2,866
+6,399
+30,925
+4,392
+
+32, 198
+1,794
+33,992
+113,665
+10,738
+
+32,415
+(3,441
+28,974
+122,434
+11 ,452
+
+31,685
+
+36,275
+
+35,317
+
+124,403
+
+133,886
+
+30,745
+190
+30,935
+
+30,529
+12 1
+30,650
+
+30,873
+52
+30,925
+
+11 3,500
+165
+113,665
+
+122,296
+138
+122,434
+
+3 1,493
+192
+31,685
+
+36, 140
+135
+36,275
+
+35,242
+75
+35,317
+
+124, 186
+2 17
+124,403
+
+133,699
+187
+133,886
+
+10,976
+
+10,974
+
+10,964
+
+10,976
+
+10,964
+
+765,703
+
+643,066
+
+20.73
+20.68
+
+22.37
+22.3 1
+
+5.6 1
+5.60
+
+5.57
+5.56
+
+5.64
+5.63
+
+
+I.
+
+The audited consolidated financial results of the Company for the three months and year ended March 3 1, 2023 have been approved by the
+Board of Directors of the Company at its meeting held on April 27, 2023. The Company confirms that its statutory auditors, Deloitte Haskins
+& Sells LLP have issued audit reports with unmodified opinion on the consolidated financi al results for the three months and year ended March
+3 1, 2023.
+
+2.
+
+The above audited consolidated financial results have been prepared on the basis of the audited interim condensed consolidated financial
+statements for the year ended March 31, 2023, and the audited interim condensed consolidated financial statements for the nine months ended
+December 3 1, 2022 which are prepared in accordance with Indian Accounting Standards ("Ind AS"), the provisions of the Companies Act,
+2013 ("the Companies Act"), as applicable and guidelines issued by the Securities and Exchange Board of India ("SERI"). The Ind AS are
+prescribed under Section 133 of the Companies Act read with Rule 3 of the Companies (Indian Accounting Standards) Rules, 2015 and
+amendments issued thereafter. The figures of last quarter are the balancing figures between audited figures in respect of the full financial year
+and the published year-to-date figures up to the third quarter of the current financial year. All amounts included in the consolidated financial
+results (including notes) are reported in millions oflndian rupees(~ in millions) except share and per share data, unless otherwise stated.
+
+3.
+
+Software license expense for internal use has been reclassified from Facility expenses to a separate nature ofexpense for the three months ended
+March 31, 2023, December 3 1, 2022, and year ended March 31, 2023. Staff recruitment expense has been reclassified from Miscellaneous
+expenses to Legal and Professional charges for the three months ended March 31, 2023, December 31, 2022, and year ended March 31, 2023.
+Previous period figures have been reclassified accordingly.
+
+4.
+
+List of subsidiaries and investments accounted for using equity method as at March 31, 2023 are provided in the table below:
+Subsidiaries
+
+Subsidiaries
+
+Subsidiaries
+
+li\.ttune Consulting India Private
+Limited
+
+Country of
+Incorporation
+India
+
+Capco Technologies Private
+Limited
+
+India
+
+Encore Theme Technologies
+Private Limited
+
+India
+
+Wipro Chengdu Limited
+~ipro Holdings (UK) Limited
+
+China
+
+UK
+IDes ignit A/S
+Designit Denmark A/S
+Designit Germany GmbH
+Designit Oslo A/S
+Designit Spain Digital, S.L.U
+Designit Sweden AB
+Designit T.L.V Ltd.
+[Wipro4CNV
+Wipro 4C Consulting France SAS
+Wipro 4C Danmark ApS
+Wipro 4C Nederland B.V
+Wipro Weare4C UK Limited ( I)
+
+Denmark
+Denmark
+Germany
+Norway
+Spain
+Sweden
+Israel
+Belgium
+France
+Denmark
+Netherlands
+
+UK
+Bahrain
+
+!Wipro Bahrain Limited Co. W.L.L
+~ipro Financial Outsourcing Services
+Limited (Formerly known as Wipro
+Europe Limited)
+
+UK
+
+Wipro UK Limited
+
+UK
+UK
+Sultanate of
+Oman
+Romania
+India
+
+!Wipro Financial Services UK Limited
+~ipro Gulf LLC
+[Wipro IT Services S.R.L.
+Wipro HR Services India Private
+Limited
+Wipro IT Services Bangladesh
+Limited
+
+Bangladesh
+
+~ipro IT Services UK Societas
+K,rove Holdings 2 S.a.r.1
+Capco Solution Services Gmbh
+The Capital Markets Company Italy Sri
+Capco Brasil Servii;os E Consultoria Em
+nformatica Ltda
+The Capital Markets Company BY ( I )
+PT. WT Indonesia
+Rainbow Software LLC
+2
+
+UK
+Luxembourg
+Germany
+Italy
+Brazil
+Belgium
+Indonesia
+lrao
+
+
+2
+!Wipro Arabia Limited < >
+
+Saudi Arabia
+Women's Business Park Technologies
+dmited <2>
+
+Saudi Arabia
+Qatar
+Hungary
+
+Wipro Doha LLC
+Wipro Hold ings Hungary Korlatolt
+Felelossegii Tarsasag
+Wipro Holdings Investment Korlatolt
+Felelossegii Tarsasag
+
+Hungary
+Egypt
+
+Wipro Information Technology Egypt
+I.SAE
+lwipro Information Technology
+!Netherlands BY.
+
+Netherlands
+Brazil
+
+!Wipro do Brasil Technologia Ltda ( l)
+!Wipro Information Technology Kazakhstan
+LLP
+
+Kazakhstan
+
+!Wipro Outsourcing Services (Ireland) Limited
+
+Ireland
+
+Wipro Portugal S.A. ( I)
+Wipro Solutions Canada Limited
+!Wipro Technologies Limited
+!Wipro Technologies Peru SAC
+!Wipro Technologies W.T. Sociedad Anonima
+
+Portugal
+
+!Wipro Technology Chile SPA
+!Wipro IT Service Ukraine, LLC
+!Wipro IT Services Poland SP Z.0.0
+!Wipro Technologies Australia Pty Ltd
+!Wipro Ampion Holdings Pty Ltd ( I) (Formerly
+lcnown as Ampion Holdings Pty Ltd)
+
+Canada
+Russia
+Peru
+Costa Rica
+Chile
+Ukraine
+Poland
+Australia
+Australia
+
+Argentina
+Mexico
+South Africa
+
+lwipro Technologies SA
+!Wipro Technologies SA DE CV
+!Wipro Technologies South Africa
+Proprietary) Limited
+!Wipro Technologies Nigeria Limited
+!Wipro Technologies SRL
+Wipro (Thailand) Co. Limited
+Wipro Japan KK
+Designit Tokyo Co., Ltd.
+Wipro Networks Pte Limited
+Wipro (Dalian) Limited
+Wipro Technologies SDN BHD
+Wipro Overseas IT Services
+Private Limited
+
+Nigeria
+Romania
+Thailand
+Japan
+Japan
+Singapore
+China
+Malays ia
+India
+Philippines
+China
+India
+
+Wipro Philippines, Inc.
+Wipro Shanghai Limited
+Wipro Trademarks Holding
+Limited
+Wipro Travel Services Limited
+Wipro VLS I Design Services
+India Private Limited
+
+India
+India
+
+Wipro, LLC
+
+USA
+USA
+USA
+USA
+USA
+
+Wipro Gallagher Solutions, LLC
+!Wipro Insurance Solutions, LLC
+!Wipro IT Services, LLC
+~ardinal US Holdings, Inc_(I)
+Convergence Acceleration Solutions, LLC
+Designit North America, Inc.
+Edgile, LLC
+~ ealthPlan Services, Inc. ( I)
+lnfocrossing, LLC
+International TechneGroup Incorporated (I)
+3
+
+USA
+USA
+USA
+USA
+USA
+USA
+
+

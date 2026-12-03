@@ -1,0 +1,1865 @@
+Energy Limited
+Regd. Office : JSW Centre
+Bandra Kurla Complex
+Bandra (East), Mumbai - 400 051
+CIN: L74999MH1994PLC077041
+Phone: 022 – 4286 1000
+Fax: 022 – 4286 3000
+Website: www.jsw.in
+
+SEC / JSWEL
+16th June 2026
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street
+Mumbai - 400 001
+Scrip Code: 533148
+
+National Stock Exchange of India Limited
+“Exchange Plaza”
+Bandra - Kurla Complex, Bandra (E)
+Mumbai - 400 051
+Scrip Code: JSWENERGY- EQ
+
+Sub: Integrated Annual Report for the Financial Year 2025-26 including the Notice
+convening the 32nd Annual General Meeting (AGM)
+Ref: Regulations 34(1) and 53(2) of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (“Listing
+Regulations”)
+Dear Madam / Sir,
+This is with reference to our letter dated 11th May 2026 informing that the 32nd AGM of the
+Company is scheduled to be held on Thursday, 9th July 2026 at 11:00 a.m. (IST) through Video
+Conferencing (VC) / Other Audio Visual Means (OAVM), in compliance with the provisions of
+the Companies Act, 2013 and the relevant circulars issued by the Ministry of Corporate Affairs
+in this regard.
+Pursuant to Regulations 34(1) and 53(2) of the Listing Regulations, please find attached the
+Integrated Annual Report of the Company for the Financial Year 2025-26, including the Notice
+of the 32nd AGM of the Company.
+The Integrated Annual Report for the Financial Year 2025-26, along with the Notice of the
+32nd AGM, is being sent through electronic mode to the Members of the Company whose e-mail
+addresses are registered with the Company / Depository Participants (DPs). Further, in
+accordance with Regulations 36(1)(b) and 58(1)(b) of the Listing Regulations, a letter providing
+the weblink, including the exact path to access the Integrated Annual Report for the financial
+year 2025-26 is being sent to those Members whose e-mail addresses are not registered.
+
+Part of O. P. Jindal Group
+
+
+Energy Limited
+Regd. Office : JSW Centre
+Bandra Kurla Complex
+Bandra (East), Mumbai - 400 051
+CIN: L74999MH1994PLC077041
+Phone: 022 – 4286 1000
+Fax: 022 – 4286 3000
+Website: www.jsw.in
+
+The Integrated Annual Report for the Financial Year 2025-26 including the Notice of the
+32nd AGM is uploaded on the website of the Company at the link:
+https://www.jswenergy.in/investors/annual-reports/ and on the website of KFin Technologies
+Limited at www.kfintech.com.
+
+Yours faithfully,
+For JSW Energy Limited
+signed by
+MONICA Digitally
+MONICA CHOPRA
+Date: 2026.06.16
+CHOPRA 23:41:08 +05'30'
+
+Monica Chopra
+Company Secretary
+
+Part of O. P. Jindal Group
+
+
+2 0 2 5- 26
+I nte g rated An n u al Report
+
+Secure.
+Self-Reliant.
+Sustainable.
+
+
+CONTENTS
+02 Secure.
+Self-Reliant.
+
+04 Our
+Commitment
+
+05 Our
+Approach
+
+06 Our
+Strategy
+
+08 About
+This Report
+
+Energy 10 JSW
+At a Glance
+
+Financial
+26 Robust
+Performance
+
+Sustainable.
+
+07 Our
+Promise
+
+ACHIEVING CARBON NEUTRALITY BY 2050
+30	Message from the Chairman and
+Managing Director
+34 Operating Context
+40 Our Business Model
+42 Our Value Creation Model
+
+A true visionary,
+A legendary industrialist,
+A great philanthropist,
+A legacy that will always be cherished!
+
+Shri O.P. Jindal
+7 August, 1930 - 31st March, 2005
+Founder and Visionary, O. P. Jindal Group
+th
+
+His life was an inspirational journey leading millions to follow the enlightened path.
+We will always carry on his values, an epitome of indomitable courage, endurance
+and integrity, his legacy will always remain with us.
+As we take leaps towards the future, we are fully committed to honour his vision
+and keep his legacy alive & carrying it forward to greater heights.
+
+SUSTAINABILITY
+46 Sustainability Review
+52 Awards & Accolades
+57 Stakeholder Engagement
+58 Materiality
+64 Environmental Stewardship
+112 Empowering People At The Core
+144	Responsible Supply Chain Management
+148	Community Development: Corporate Social
+Responsibilities (CSR)
+162 Corporate Governance
+CAPTURING NEW VISTAS OF GROWTH
+178 	SO1 - Powering India’s energy security through a
+balanced and future-ready portfolio
+186 	SO2 - Sustainable growth through disciplined
+capital allocation, leading to Robust financial
+profile & Credit Ratings
+190	SO3 - Diversified and resilient business model
+supportedby long term PPA and diversified
+geographical footprint
+194	SO4 - Future-ready workforce and
+institutional capabilities
+198 	SO5 - De-risked and resilient supply ecosystem
+through tactful partnerships for lower
+capital cost
+202	SO6 - Mainstreaming sustainability across
+the businesses
+
+TOWARDS BETTER ACCOUNTABILITY
+238 Board of Directors
+244 Corporate Information
+245 Board’s Report
+285	Corporate Governance Framework
+286 Corporate Governance Report
+318 	Business Responsibility and Sustainability Report
+365 	Independent Assurance Statement
+FINANCIAL PERFORMANCE
+Standalone Financials
+374 Independent Auditor’s Report
+384 Balance Sheet
+385 Statement of Profit and Loss
+386 Statement of Changes in Equity
+388 Statement of Cash Flows
+390 	Notes to the Standalone Financial Statements
+Consolidated Financials
+476 Consolidated Independent Auditor’s Report
+486 Consolidated Balance Sheet
+487 Consolidated Statement of Profit and Loss
+488	Consolidated Statement of Changes in Equity
+490 Consolidated Statement of Cash Flows
+492 	Notes to the Consolidated Financial Statements
+666 	Information of Subsidiaries, JVs and Associates
+(AOC-1)
+SUPPLEMENTARY INFORMATION
+680 Financial Highlights (Standalone)
+681 Financial Highlights (Consolidated)
+682 GRI Content Index
+697 Notice
+
+PERFORMANCE IN CONTEXT
+208	Management Discussion and Analysis
+
+Forward-looking Statements
+Certain statements in this document constitute ‘forward-looking statements’, which involve known and unknown risks and opportunities, other
+uncertainties, and important factors that could turn out to be materially different following the publication of actual results. These forward-looking
+statements speak only as of the date of this document. The Company undertakes no obligation to update publicly, or release any revisions, to
+these forward-looking statements, to reflect events or circumstances after the date of this document, or to reflect the occurrence of anticipated
+events. We have tried, wherever possible, to identify such statements by using words such as ‘estimates’, ‘expects’, ‘projects’, ‘intends’, ‘plans’,
+‘believes’ and words of similar substance in connection with any discussion of future performance. We cannot guarantee that these forwardlooking statements will be realised, although we believe we have been prudent in our assumptions.
+
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+At JSW Energy, we are
+shaping the future of
+power with a singular
+vision – to build an
+energy ecosystem that
+is secure, self-reliant,
+and sustainable. As
+the world navigates
+a changing energy
+landscape and
+increasing energy
+demands, climate
+challenges, and
+evolving geopolitical
+realities, the Company
+is redefining what
+it means to deliver
+dependable power in a
+rapidly changing world.
+
+CORPORATE OVERVIEW
+
+Secure.
+Self-Reliant.
+Sustainable.
+Today, JSW Energy stands as a true catalyst for
+transformation. We are creating impact that
+extends beyond business performance – right
+from expanding green energy capacity, thermal
+capacity to aid in nation’s energy reliance, and
+embedding responsible practices across our
+operations – thus powering economic progress
+and also preserving the planet. With this,
+we are empowering India with energy that is
+secure, resilient, and sustainable.
+
+Securing India’s Energy Future
+Energy security is fundamental to economic growth
+and social progress. JSW Energy ensures reliable power
+through a diversified portfolio spanning thermal, hydro,
+and renewable assets, balancing risk and ensuring
+operational stability. Our thermal fleet provides critical
+baseload support and grid stability, particularly during
+peak demand and renewable intermittency. Concurrently,
+our expanding solar, wind, and hydro portfolio reduces
+carbon intensity while ensuring consistent power supply
+across utilities, C&I consumers, and emerging segments
+such as data centres. We are also investing in energy
+storage solutions, including pumped hydro and battery
+systems, to enhance grid resilience and ensure roundthe-clock power availability.
+
+Driving Self-Reliance Through Integrated
+Capabilities
+Aligned with the Atmanirbhar Bharat vision, we are
+building integrated capabilities across the energy
+value chain to enhance competitiveness and reduce
+supply chain dependence. Our strategic expansion
+into green hydrogen and battery assembly supports
+decarbonisation while strengthening domestic
+manufacturing. Leveraging our renewable portfolio, we
+aim to develop cost-efficient green hydrogen solutions,
+alongside battery systems to support storage, peak
+management, and grid flexibility. Strengthened execution
+capabilities, localisation initiatives, and strategic
+partnerships further enhance supply chain resilience and
+cost efficiency.
+
+Advancing a Sustainable Energy Transition
+Sustainability is central to our growth strategy. We
+are accelerating renewable capacity addition while
+improving efficiencies in thermal operations through
+cleaner technologies, water optimisation, and waste
+management. Our investments in storage and
+dispatchable green power position us to support India’s
+clean energy transition. Beyond operations, we remain
+committed to ESG priorities through strong governance,
+community development, and stakeholder engagement.
+JSW Energy Tuticorin wind power plant
+
+2
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+JSW ENERGY LIMITED
+
+3
+
+
+India is uniquely positioned to drive the global energy
+transition by combining rapid renewable energy
+deployment with economic growth, aiming for
+500 GW of non-fossil capacity by 2030 and net zero
+emissions by 2070. Guided by an unwavering focus on
+sustainability and expanding renewable technologies,
+and backed by a comprehensive action agenda,
+JSW Energy is building a future where responsible
+growth is aligned with long-term value creation for all
+the stakeholders.
+
+At JSW Energy, we are leveraging our differentiated
+business model to scale through a balanced portfolio of
+thermal and greenfield renewable energy assets, energy
+storage and energy products & services, and a disciplined
+focus on delivering strong returns.
+
+Energy security ensures economic stability, national strategic
+autonomy and round-the-clock power, with India striving to balance
+this with a commitment to net zero emissions by 2070. At JSW
+Energy, we understand India’s need for robust energy security to fuel
+its rapid economic growth, urbanisation, and industrialisation, while
+also accelerating in the green energy space.
+
+Ensuring grid stability and system resilience
+While India advances towards its long-term energy transition goals,
+thermal power will continue to play a vital role in grid stability
+and system resilience. Our thermal projects underscore our
+commitment to support India’s energy security by adding reliable
+baseload capacity that complements the nation’s expanding
+renewable footprint.
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+Our
+Approach
+
+Generating enduring value through responsible and
+forward-looking growth
+
+4
+
+CORPORATE OVERVIEW
+
+Our
+Commitment
+
+A consistent demonstration of appropriate risk management
+practices, application of stringent risk-return metrics to identify
+new growth opportunities and strong viability of projects
+under implementation gives us a clear strategic advantage. A
+pragmatic approach on financial and operational management
+of our projects and strengthening of our capabilities leads us to
+achieve the lowest operations & maintenance cost in the sector,
+along with a healthy balance sheet.
+Through innovation, tech-led solutions, and responsible product
+development, we remain committed to delivering clean energy,
+accelerating the transition to net zero, and at the same time,
+contributing to India’s energy security via a balanced generation
+portfolio. Our disciplined capital allocation towards green
+initiatives supports measurable progress in emission reduction,
+waste and water stewardship, and bio-diversity enhancement,
+and our calibrated pursuits in thermal energy contribute to the
+nation’s energy security.
+
+JSW ENERGY LIMITED
+
+5
+
+
+CORPORATE OVERVIEW
+
+Our
+Promise
+
+Our Strategy 3.0 is aimed at achieving 30 GW power generation and
+40 GWh energy storage by 2030, and becoming carbon neutral by 2050. To
+deliver efficient, smart and sustainable solutions, we strategise to leverage
+our distinct knowledge base, excellent project execution capabilities,
+prudent capital allocation, calibrated capacity addition via both organic and
+inorganic pursuits, robust free cash flows and our able workforce.
+
+Steadfast in our commitment to India’s energy sector, we take pride in
+playing a critical role in expanding our renewable energy portfolio and
+addressing India’s need for firm and reliable baseload capacity through
+a balance portfolio strategy and strengthen energy security.
+
+In an endeavour to support India’s larger goal of carbon neutrality and energy security, we have
+increased our installed generation capacity from 4.6 GW in FY 2021 to 13.45 GW in FY 2026.
+Going forward, we remain poised to meet the 30 GW generation target by 2030 with a share of
+~70% renewables and ~30% thermal power. We are also working on achieving 40 GWh energy
+storage capacity by 2030.
+We continue to drive sustainable growth with innovation by setting up ambitious GHG emission
+reduction targets for 2030, and carbon neutrality for 2050.
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+Our
+Strategy
+
+Our promise is to deliver sustainable growth without compromising reliability. By strengthening
+our diversified portfolio and embedding operational excellence, we are building a robust energy
+platform aligned with India’s evolving power needs and decarbonisation goals.
+Through continued investments in storage, flexible generation and integrated infrastructure,
+we are enabling dependable, round-the-clock power. This approach reinforces our commitment
+to energy security, stakeholder value creation and being a trusted partner in India’s
+energy transition.
+
+JSW Energy Barmer power plant
+
+6
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+JSW ENERGY LIMITED
+
+7
+
+
+CORPORATE OVERVIEW
+
+About This Report
+
+Integrated Reporting &
+Scope
+This is the seventh Integrated
+Annual Report of JSW Energy
+Limited. We have prepared
+the <IR> with reference to
+the International Integrated
+Reporting Council’s (IIRC)
+International Integrated
+Reporting Framework. We
+understand that the <IR>
+framework provides a useful
+basis for disclosing how we
+create sustainable value for our
+stakeholders. This Report is our
+value creation story. We aim to
+present a holistic review of how
+we performed in the financial
+year 2026 and our roadmap for
+the future. We place emphasis
+on what matters most to our
+stakeholders and our business
+and explain how we identify
+and address material issues
+through our Materiality Report.
+To provide business context,
+we outline our strategic pillars
+and explain how they influence
+our business presence and
+business segments. With a
+well-defined business model, we
+illustrate how we create longterm value for our stakeholders
+while recording consistent
+organisational growth. The
+Company wants to mention that
+there are no restatements or
+corrections to the information
+provided in the report from the
+previous reporting year.
+
+8
+
+Reporting Structure
+The financial and statutory data
+presented in the Report is in
+accordance with international
+frameworks. These include
+reporting requirements under
+the Companies Act, 2013 and the
+rules made thereunder, Indian
+Accounting Standards (IndAS),
+the Securities and Exchange
+Board of India (Listing Obligations
+and Disclosure Requirements)
+Regulations, 2015, in accordance
+with the core requirement of the
+Global Reporting Initiative (GRI)
+Standards 2021, the National
+Guidelines on Responsible
+Business Conduct (NGRBC),
+Business Responsibility and
+Sustainability Reporting
+(mandated by SEBI) and the UN
+Sustainable Development Goals
+(UN SDGs), among others. The
+non-financial data in the Report
+is guided by the IIRC framework.
+
+Reporting Period
+The JSW Energy Integrated
+Annual Report is produced and
+published annually. This Report
+provides information for the
+financial year April 1, 2025 to
+March 31, 2026.
+
+that help in creating value in
+the short, medium, and longterm. We have also presented
+information on our subsidiaries
+both within India and overseas.
+The Report also covers our
+joint venture and associate
+company. The information
+presented in our Integrated
+Annual Report covers information
+on quantitative as well as
+qualitative data on environment,
+social and governance
+parameters encompassing
+all our operational locations
+within India. The boundary
+and coverage considered for
+financial disclosures and nonfinancial disclosures is the
+same and there are no other
+entities considered.
+
+How to use this Report
+
+Board Responsibility
+Statement
+
+De-risked and resilient supply
+ecosystem through tactful
+partnerships for lower capital cost
+
+The contents of this Report have
+been read and reviewed by the
+Company’s Senior Management,
+under the guidance of the Board.
+This ensured the integrity,
+accuracy and completeness
+of the information disclosed in
+the Report.
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+JSW Energy Limited recognises that transparent reporting of our performance, strategy and challenges
+is a critical part of our responsibility towards all our stakeholders. We believe that full, transparent
+and responsible reporting is imperative for a good corporate governance. By adopting the best global
+frameworks, we strive to set a high business standard at JSW Energy Limited. Through this Report, we
+provide an extensive outline of the Company’s holistic approach towards creating value through its
+strategy, governance, performance and opportunities.
+
+The following icons have been used throughout the
+Report to link the relevant issues and illustrate how
+we create value.
+
+SO1
+Powering India’s energy security
+through a balanced and futureready portfolio
+
+SO2
+Sustainable growth through disciplined
+capital allocation, leading to Robust
+financial profile & Credit Ratings
+
+Read more PG.178
+
+Read more PG.186
+
+SO3
+
+SO4
+
+Diversified and resilient business
+model supported by long term PPA and
+diversified geographical footprint
+
+Future-ready workforce and
+institutional capabilities
+Read more PG.194
+
+Read more PG.190
+
+SO5
+
+SO6
+Mainstreaming sustainability
+across the businesses
+Read more PG.202
+
+Read more PG.198
+
+Relevant Material Topics
+Read more PG.58
+
+Relevant UN SDGs
+
+Reporting Boundary
+The information presented in
+the Report is material to our
+stakeholders and presents an
+overview of our businesses
+and associated activities
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+JSW ENERGY LIMITED
+
+9
+
+
+Aligned with India’s Net Zero emissions target
+Partnering in India’s journey towards clean energy
+
+Break-up of Generation Capacity (MW)
+Solar
+
+Wind
+
+Hybrid
+
+Hydro
+
+Total RE
+
+Thermal
+
+Total
+
+Operational
+capacity
+
+2,058
+
+3,656
+
+451
+
+1,631
+
+7,796
+
+5,658
+
+13,454
+
+Under
+construction
+capacity
+
+3,547
+
+2,353
+
+4,798
+
+150
+
+10,848
+
+3,200
+
+14,048
+
+Pipeline
+
+900
+
+-
+
+1,861
+
+-
+
+2,761
+
+1,800
+
+4,561
+
+Total
+
+6,505
+
+6,009
+
+7,110
+
+1,781
+
+Securing energy today.
+Achieving Net Zero
+tomorrow.
+Aligned with India’s energy
+security and low carbon goals,
+we are enabling the shift to clean
+energy and greater efficiency. As
+we contribute to the changing
+energy matrix, we are working
+towards the target of becoming
+a Net Zero company by 2050,
+well-supported by the growing
+
+portfolio of renewable energy and
+with strong focus on sustainable
+energy products and services. We
+also recognise the vital role played
+by thermal energy in ensuring
+energy security and reliable
+baseload power. As we accelerate
+clean energy, we also remain
+committed to responsible thermal
+development to maintain grid
+resilience and meet the nation’s
+evolving needs.
+
+21,405 10,658 32,062
+
+Pathways to Green Energy
+Our growth strategy is anchored
+in India’s ambition for carbon
+neutrality. As of March 2026,
+we have an installed generation
+capacity of 13.45 GW. By 2030,
+we are targeting 30 GW of
+total generation capacity and
+40 GWh of energy storage, with
+approximately 70% of our portfolio
+
+JSW Energy Ratnagiri power plant
+
+10
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+JSW ENERGY LIMITED
+
+11
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+At JSW Energy Limited (JSWEL), we are amongst India’s leading independent power producers and a part
+of the USD 25 billion JSW Group. As India leads major economies in renewable energy capacity addition,
+we support the nation’s energy ambitions through a fully integrated portfolio, spanning across power
+generation and energy storage. As part of our power generation business, we own and operate power
+plants in 14 states in India and have a presence across all modes of power generation, namely, thermal,
+hydro, wind and solar, with a total operational capacity of 13,454 MW as of March 31, 2026.
+
+We aim to transition from a pure
+play power generation company
+to a company providing energy
+products and services. With
+4,561 MW of power projects in
+pipeline as of March 31, 2026,
+
+our total locked-in generation
+capacity is 32,062 megawatts
+(“MW”), along with 29.6 GWh of
+locked-in energy storage capacity.
+As reliable baseload power
+becomes increasingly imperative,
+we are further strengthening our
+thermal portfolio with 3.2 GW
+under construction at Salboni
+and 1.8 GW under development at
+JSW Mahanadi.
+
+CORPORATE OVERVIEW
+
+JSW Energy - At a Glance
+
+energy, 3,547 MW of solar energy,
+4,798 MW of renewable hybrid
+power projects, 150 MW of hydro
+energy and 3,200 MW of thermal
+energy projects.
+
+Our 13,454 MW of total installed
+capacity includes 5,658 MW of
+thermal energy, 3,656 MW of wind
+energy, 1,631 MW of hydro energy,
+2,058 MW of solar energy and
+451 MW of hybrid renewable
+energy as of March 31, 2026.
+In addition, we are also in
+the process of constructing
+power plants with a cumulative
+generation capacity of 14,048 MW,
+consisting of 2,353 MW of wind
+
+
+Key Strengths
+
+ Strong project execution and
+capital allocation track record
+
+We believe we are well positioned
+to capitalise on growth
+opportunities in the Indian power
+sector, with our key strengths:
+
+ Growing leadership in
+energy storage and futureready solutions
+
+24% CAGR
+
+HEALTHY CAPACITY
+ADDITION
+
+13,454
+
+13,454 MW
+4,559
+
+FY21
+
+FY22
+
+FY23
+
+FY24
+
+FY25
+
+FY26
+
+Our Purpose
+
+Our Values
+
+Powered by our six strategic pillars,
+and with a vision to strengthen
+India’s energy security, we continue
+to move forward on our key objective
+of supporting India in its endeavour
+to achieve energy security and clean
+energy leadership on the global
+stage. Our vision is to be strategically
+positioned as India’s leading power
+company with presence across
+generation and energy products &
+services. This aligns with our focus
+on leveraging our ESG practices and
+our inclusive growth strategy for
+creating and delivering value to all
+our stakeholders.
+
+Commitment
+
+29% CAGR
+
+HIGHEST-EVER
+EBITDA
+
+11,041
+
+3,144
+
+Dreaming big and challenging status
+quo. Setting high goals for ourselves
+with confidence and conviction. Trying
+innovative methods or solutions.
+
+Collaboration
+
+FY22
+
+FY23
+
+FY24
+
+FY25
+
+FY26
+
+Mission
+
+Acceptance & managing changes and
+uncertainty with speed. Openness to
+learn and adapt.
+
+Providing reliable, affordable
+and sustainable power
+
+Compassion
+
+27% CAGR
+
+HIGHEST-EVER
+PAT
+
+2,762
+
+Vision
+
+2,762 CR
+
+To be a leading integrated
+power company with presence
+across the value chain
+
+823
+
+FY21
+
+12
+
+Courage
+
+Agility
+
+FY21
+
+27% CAGR (FY21-26)
+
+Staying true and delivering what we
+promise both internally and externally.
+Consistently striving to ensure
+results. Being honest and transparent
+in all our conduct and disclosures.
+Being responsive to the needs of our
+stakeholders. Going by the letter and the
+spirit of the law.
+
+Working together with mutual trust &
+openness, to forge the path to success
+for a shared purpose.
+
+11,041 CR
+29% CAGR (FY21-26)
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+ A diversified generation
+portfolio across thermal, hydro,
+and renewables, ensuring
+stability and growth
+
+Robust growth momentum since Strategy 1.0
+
+24% CAGR (FY21-26)
+
+CORPORATE OVERVIEW
+
+in clean energy. This expansion
+will be led by renewables,
+complemented by a calibrated
+thermal baseload that ensures grid
+reliability through the transition.
+We remain committed to making
+clean energy increasingly
+accessible to India, even as we
+fulfil our responsibility to energy
+security today.
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+FY22
+
+FY23
+
+FY24
+
+FY25
+
+Caring and being considerate about the
+impact of our actions on our people,
+environment and society. Promoting wellbeing of all, at and beyond work.
+
+13.45 GW, as on March 2026
+Diversified Asset Portfolio
+
+7.80 GW
+Renewables
+
+5.65 GW
+Thermal
+
+FY26
+
+JSW ENERGY LIMITED
+
+13
+
+
+CORPORATE OVERVIEW
+
+Presence across the value chain
+Capacity Breakdown (As on March 31, 2026)
+
+Installed
+13,454 MW
+
+Power Generation
+Locked-in
+
+Thermal
+5,658 MW
+
+Hydro
+1,631 MW
+
+Solar
+2,058 MW
+
+Hybrid
+451 MW
+
+Solar
+3,547 MW
+
+Thermal
+3,200 MW
+
+Hydro
+150 MW
+
+Hybrid
+4,798 MW
+
+Thermal
+1,800 MW
+
+Hybrid
+1,861 MW
+
+Wind
+3,656 MW
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+32,062 MW
+
+Under Construction
+14,048 MW
+Wind
+2,353 MW
+
+Pipeline
+4,561 MW
+Solar
+900 MW
+
+Hydro PSP
+26.4 GWh
+
+Energy Storage
+
+BESS
+3.2 GWh
+
+29.6 GWh
+
+of locked-in capacity
+
+Green Hydrogen and equipment manufacturing
+Energy Products
+& Services
+
+Green hydrogen and derivatives
+3,800 tpa Green H2 and 30,000
+TPA of Green O2
+
+Wind turbine and blade manufacturing
+Technology licensing agreement with
+SANY Renewable Energy
+
+Battery Container Assembly Plant
+5 GWh container plant
+operationalised at Pune
+
+Acquisition of boiler manufacturing
+business from GE Power
+[underway]
+
+Break-up of Energy Storage
+
+Locked-in Capacity Break-up (March 31, 2026)
+6%
+
+33%
+
+26.4 GWh
+
+29.6 GWh
+
+3.2 GWh
+
+Hydro PSP
+
+Locked-in (March 2026)
+
+BESS
+
+Thermal (10.7 GW)
+
+19%
+
+Hybrid (7.1 GW)
+Solar (6.5 GW)
+Wind (6.0 GW)
+Hydro (1.8 GW)
+
+Total - 32.1 GW
+
+20%
+22%
+
+JSW Energy Barmer power plant
+
+14
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+JSW ENERGY LIMITED
+
+15
+
+
+Through our ‘Strategy 3.0’,
+we aim to achieve 30.0 GW of
+generation capacity along with
+40.0 GWh of energy storage
+capacity by 2030.
+
+Driving leadership to
+advance India’s quest for
+Energy Security
+
+20% CAGR
+~Projected
+growth in Installed
+Capacity by 2030
+
+Orchestrating excellence
+across the value chain
+
+Towards Net-Zero
+by 2050
+
+Locked in Power Generation
+
+Accelerating the ascent to become a 30 GW
+Generation Company by 2030
+
+32.1 GW
+
+(With incremental capacity predominantly from renewable
+sources having mix of Thermal and Renewables)
+
+Thermal
+
+Renewable Energy
+
+10.7 GW
+
+21.4 GW
+
+30 GW
+2030 target
+
+Energy Storage
+
+locked-in capacity
+
+4%
+
+6%
+12%
+33%
+2.0%
+16.8%
+Locked-in
+32.1 GW
+
+FY 2026
+
+At full built-up of 32.1 GW
+
+Hydro Pump Storage
+
+Thermal: 5.7 GW
+
+Thermal: 10.7 GW
+
+3.2 GW
+
+26.4 GWh
+
+Renewable
+
+Renewable
+
+Hydro: 1.6 GW
+
+Hydro: 1.8 GW
+
+Wind, Solar & Hybrid:
+6.2 GW
+
+Wind, Solar & Hybrid:
+19.6 GW
+
+42%
+
+33%
+
+Installed Capacity
+13,454 MW
+
+81.1%
+
+Thermal
+
+Battery Storage
+
+42%
+15%
+
+~30%
+
+Renewable
+
+29.6 GWh
+
+Generation capacity – 30 GW by 2030
+
+19%
+
+~70%
+
+Energy Products
+
+20%
+
+3,800 TPA
+
+27%
+22%
+
+Green H2
+
+Thermal (10,658 MW)
+
+Utility Scale (26,012 MW)
+
+Thermal (5,658 MW)
+
+Wind (3,656 MW)
+
+Hybrid (7,110 MW)
+
+Group Captive / C&I (5,396 MW)
+
+Solar (2,058 MW)
+
+Hydro (1,631 MW)
+
+Solar (6,505 MW)
+
+Merchant (655 MW)
+
+Hybrid (451 MW)
+
+Wind turbine blade manufacturing
+with technology licensing
+agreement with SANY
+
+58%
+
+Wind (6,009 MW)
+
+67%
+Intended share as % of 32.1 GW
+
+Hydro (1,781 MW)
+
+A structured framework
+and strategic pathway to
+decarbonisation
+
+Generation Capacity Roadmap: Scaling to 30 GW by 2030
+
+Powering Strategy 3.0: Our Trajectory to 30 GW
+32,062
+4,798
+
+150
+
+27,502
+
+4,561 Pipeline
+
+3,547
+3,200
+
+2,353
+
+13,454
+
+27,502
+Under construction/PPA signed
+14,048 MW
+
+Current
+
+Thermal
+
+Wind
+
+Solar
+As on March 31, 2026
+
+16
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+Hybrid
+
+Hydro
+
+Installed+
+Under
+Construction
+
+Total
+Including
+Pipeline
+
+At JSW Energy, we have pledged
+towards various climate-related
+initiatives such as Paris Agreement,
+1.5° pathway, Global Framework
+for Decarbonising Heavy Industry,
+Responsible Energy Initiative
+India. Our commitment towards
+SBTi, as accepted by the UN
+ENERGY COMPACT, depicts a robust
+understanding of Net-Zero, to be
+achieved through inclusive and
+transparent disclosures.
+
+Thermal
+
+Renewable
+
+Innovative solutions powering
+clean energy transition
+ Green Hydrogen: Tapping a significant clean energy
+market opportunity in India and become a front-runner
+in a future green hydrogen economy.
+ Energy Storage (Pumped Hydro Storage and Battery
+Energy Storage): Targeting 40 GWh of Energy Storage
+by 2030, through a combination of both Pumped Hydro
+Storage and Battery Energy Storage.
+ Energy Services and Products: Investment in green
+hydrogen plant and power equipment manufacturing
+for de-risking the supply chain.
+Read more PG. 90, 181-182, 188
+JSW ENERGY LIMITED
+
+17
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+As India’s energy needs grow
+in scale and complexity, we
+believe energy security is best
+served not by a singular bet on
+one source, but by an integrated
+strategy that pairs clean energy
+ambition with grid reliability.
+That is the foundation on which
+we are building our next phase
+of growth.
+
+Having surpassed 13.45 GW of
+installed generation capacity
+in FY 2026, we are on a clear
+trajectory to 30 GW by 2030
+– alongside 40 GWh of energy
+storage capacity. This scale-up
+reflects a deliberate portfolio
+balance: accelerating renewable
+energy growth, while making
+responsible investments in
+thermal power to provide the
+baseload stability that India’s
+grid demands.
+
+CORPORATE OVERVIEW
+
+Path to 30 GW power
+generation by 2030
+
+
+Financial Capital
+
+Human Capital
+
+Financial Capital plays a crucial role in generating,
+deploying and accessing other forms of capital. It
+includes equity, reserves, debt and cashflows to
+sustain our operations and facilitates us in new
+investments and enhancing returns.
+
+Cash PAT
+
+Human Capital encompasses our people with
+an innovative mindset and diverse abilities
+that helps us deliver on our desired goals. Our
+inclusive culture and practices help foster
+critical skillsets, leadership development, safety
+and the well-being of our employees.
+
+` 11,041 Crore
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+` 4,359 Crore
+
+CORPORATE OVERVIEW
+
+Capital-wise approach to deliver value
+
+EBITDA
+
+` 23,781 Crore
+Adjusted Net Worth*
+
+5,330
+
+1,28,329
+
+(Permanent employee
+5,220, Non permanent
+employee 118)
+
+No. of Training Manhours
+
+Manufactured Capital
+Manufactured Capital includes our best-in-class power
+plants that help us generate and deliver power. Our
+plants with advanced technologies help us enhance
+the reliability of our supply, while managing our
+environmental footprint.
+
+32.1 GW
+Diversified locked-in asset
+portfolio
+
+13.45 GW
+
+30 GW by 2030
+Locked-in capacity of 32.1 GW
+to support our 2030 ambition
+Thermal: ~30%
+Renewables: ~70%
+
+Social & Relationship Capital
+Our multi-stakeholder approach helps play a key role
+in enhancing long-term stakeholder value.
+
+` 48.78 Crore
+
+3,91,586
+
+Total CSR Spend
+
+No. of Direct Beneficiaries
+Impacted
+
+Installed capacity
+
+Intellectual Capital
+
+Natural Capital
+
+Intellectual Capital constitutes our industry
+proficiency, experience, ability to innovate and adopt
+new technologies that help us deliver operational
+excellence, transition towards new-age business and
+become future-ready.
+
+In Natural Capital, our constant focus remains
+on minimising our environmental footprint with
+responsible business practices.
+
+88,704
+Number of Saplings
+Planted
+
+*Adjustment in Net Worth by excluding the value of shares of JSW Steel
+
+18
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+JSW ENERGY LIMITED
+
+19
+
+
+Key Operational
+Milestones of FY 2026
+
+2.6 GW capacity
+added via disciplined organic
+execution and selective
+inorganic plays
+
+Operational capacity as
+of March 31, 2026
+(13,454 MW*)
+
+Vertical integration
+accelerated
+
+2
+
+with commissioning of
+GH2 (3,800 TPA) & Battery
+assembly plant (5 GWh)
+
+1
+
+8
+
+14
+
+3
+
+Strategic thermal
+growth
+anchored via Salboni
+3,200 MW PPA; supply
+chain de-risked via
+partnerships & JVs
+
+Record EBITDA
+of ` 11,041 Crore
+(+81% YoY)
+driven by seamless JSW Mahanadi
+& O2 integration, and organic RE
+build-out
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+FY 2026 – Highlights
+of the Year
+
+CORPORATE OVERVIEW
+
+Our expanding domestic presence
+
+Preferential
+equity allotment
+` 3,000 Crore
+
+4
+
+5
+13
+
+to Promoter Group to
+accelerate growth
+
+12
+6
+11
+Operating plants across
+
+14 states
+
+10
+7
+
+Key Inorganic pursuits in
+FY 2026
+Our growth strategy is anchored
+in disciplined inorganic expansion
+through the strategic acquisition
+of power assets. This approach
+enables us to accelerate the
+capacity growth, enter new
+markets efficiently, and strengthen
+our portfolio with high-quality
+operational or near-completion
+assets. Our ability to successfully
+identify, acquire, and seamlessly
+integrate new assets remains our
+
+20
+
+core pillar of our business model,
+as demonstrated by our successful
+material acquisitions, including
+Mytrah, JSW Utkal, JSW Mahanadi
+and O2 Power.
+In FY 2026, we completed our
+largest acquisition to date—the
+4.7 GW renewable energy platform
+of O2 Power Pooling Pte. Ltd.,
+through JSW Neo Energy. This
+acquisition has added a portfolio
+of high-quality assets across
+resource-rich states, supported by
+a proven track record in planning
+and execution. The strategic
+acquisition was aimed at taking the
+Company closer to achieving the
+capacity target significantly before
+2030. ~1.34 GW of operational
+portfolio of O2 Power has been
+acquired in April 2025, out of its
+full platform capacity of 4.7 GW.
+The asset is well integrated and
+the capacity in March 2026 stood
+at ~2 GW. Further, in FY 2026, we
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+have also acquired a strategic
+Hydro portfolio of 150 MW viz.
+Tidong Hydro Power project,
+further reinforcing our standing as
+the largest private Hydro player in
+the country.
+
+Pursuing a robust ESG and
+sustainability framework
+We are committed to becoming
+carbon neutral by 2050. We plan
+to enhance renewable power to
+constitute approximately 70% of
+our total installed capacity by the
+end of 2030, enabling us to reduce
+our carbon emissions intensity
+by 50%. We are also aiming to
+achieve no net loss of biodiversity,
+maintaining zero liquid discharge
+in wastewater management, 100%
+ash utilisation from waste and to
+reduce water consumption per
+unit of energy produced up to 38%
+by 2030.
+
+9
+
+1
+
+Punjab
+
+(50 MW)
+
+2
+
+Himachal Pradesh
+
+(1,631 MW)
+
+8
+
+Uttar Pradesh
+
+(50 MW)
+
+9
+
+Tamil Nadu
+
+(1,545 MW)
+
+Thermal
+Solar
+Wind
+Hydro
+
+3
+
+Rajasthan
+
+(1,080 MW) (1,104 MW) (258 MW) (52 MW)
+
+4
+
+Gujarat
+
+(148 MW) (17 MW)
+
+5
+
+Madhya Pradesh
+
+(30 MW)
+
+6
+
+Maharashtra
+
+(1,200 MW) (153 MW) (412 MW) (122 MW)
+
+7
+
+Karnataka
+
+(860 MW) (330 MW) (696 MW) (192 MW)
+
+10 Andhra Pradesh
+(18 MW) (10 MW) (460 MW) (5 MW)
+
+11
+
+Hybrid
+
+Telangana
+
+(342 MW) (101 MW)
+
+12 Odisha
+(700 MW)
+
+13 Chhattisgarh
+
+Note: Map of India
+representation – scaling
+may not be accurate
+
+(1,800 MW)
+
+14
+
+Assam
+
+(70 MW)
+
+*18 MW Rooftop
+distributed across
+various sites
+
+JSW ENERGY LIMITED
+
+21
+
+
+CORPORATE OVERVIEW
+
+Thermal Portfolio 10,658 MW
+5,658 MW
+Installed
+
+3,200 MW
+Under-Construction
+
+1,800 MW
+Pipeline
+
+Nandyal
+
+1,200 MW
+
+18 MW
+
+Configuration
+4 X 300 MW
+
+Units operating
+since 2010
+
+Technology
+Sub-critical TPP
+
+| SERVING STAKEHOLDERS | STRATEGIES FOR GROWTH | MDA |
+
+Ratnagiri
+
+Configuration
+1x18 MW
+100% LT PPA Group Captive scheme
+
+Fuel source
+Imported Thermal Coal
+
+Power offtake
+92% Long-term PPA
+
+Barmer
+
+JSW Utkal
+
+1,080 MW
+
+700 MW
+Technology
+Sub-critical
+
+Configuration
+8 X 135 MW
+
+Units operating
+since 2009
+
+Fuel source
+Captive Lignite mines
+of BLMCL
+
+Power offtake
+100% Long-term PPA
+
+Vijayanagar
+
+Technology
+Sub-critical TPP
+
+Configuration
+2 X 350 MW
+
+Units operating
+fully commissioned
+in FY 2025
+
+Fuel source
+Domestic
+Thermal Coal
+
+Power offtake
+Merchant till March 31, 2026
+515 MW under PPA from April 1, 2026
+
+JSW Mahanadi
+
+860 MW
+
+3,600 MW
+(of which 1,800 is operational and balance under construction)
+
+22
+
+INTEGRATED ANNUAL REPORT 2025-26
+
+Configuration
+2x130 MW and 2x300 MW
+
+Units operating
+since 2000
+
+Fuel source
+Imported Thermal
+Coal & Gas
+
+Power offtake
+Tie-up arrangement
+Group Captive
+
+Technology
+Sub-critical TPP
+
+Configuration
+6 X 600 MW
+
+Technology
+Sub-critical TPP
+
+Fuel source
+Domestic Thermal Coal
+
+Power offtake
+95% tied up in long and medium term PPAs for operating 1,800 MW
+
+JSW ENERGY LIMITED
+
+23
+
+

@@ -1,0 +1,592 @@
+
+
+
+
+Home
+
+Validate
+
+Voting results
+Record date
+
+16-02-2024
+
+Total number of shareholders on record date
+
+135271
+
+No. of shareholders present in the meeting either in person or through proxy
+a) Promoters and Promoter group
+b) Public
+No. of shareholders attended the meeting through video conferencing
+a) Promoters and Promoter group
+b) Public
+No. of resolution passed in the meeting
+
+2
+Disclosure of notes on voting results
+
+Add Notes
+
+
+Validate
+
+Home
+
+Resolution (1)
+Resolution required: (Ordinary / Special)
+
+Special
+
+Whether promoter/promoter group are interested in the agenda/resolution?
+
+No
+Re-appointment of Mr. Pirojsha Godrej (DIN: 00432983) as the Whole Time Director designated
+as Executive Chairperson of the company for a period of three years with effect from April 01,
+2024
+
+Description of resolution considered
+
+Category
+
+Mode of voting
+
+No. of shares held
+
+No. of votes
+polled
+
+% of Votes polled
+on outstanding
+shares
+
+No. of votes – in
+favour
+
+No. of votes –
+against
+
+% of votes in
+favour on votes
+polled
+
+% of Votes against
+on votes polled
+
+(1)
+
+(2)
+
+(3)=[(2)/(1)]*100
+
+(4)
+
+(5)
+
+(6)=[(4)/(2)]*100
+
+(7)=[(5)/(2)]*100
+
+E-Voting
+
+162599623
+
+100.0000
+
+162599623
+
+0
+
+100.0000
+
+0.0000
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+162599623
+
+100.0000
+
+162599623
+
+0
+
+100.0000
+
+0.0000
+
+82884843
+
+86.3142
+
+81311759
+
+1573084
+
+98.1021
+
+1.8979
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+82884843
+
+86.3142
+
+81311759
+
+1573084
+
+98.1021
+
+1.8979
+
+281225
+
+1.4486
+
+280710
+
+515
+
+99.8169
+
+0.1831
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+19413082
+
+281225
+
+1.4486
+
+280710
+
+515
+
+99.8169
+
+0.1831
+
+278039638
+
+245765691
+
+88.3923
+
+99.3597
+Yes
+
+0.6403
+
+Promoter and
+Poll
+Promoter Group Postal Ballot (if applicable)
+
+162599633
+
+Total
+
+162599633
+
+E-Voting
+PublicInstitutions
+
+96026923
+
+Poll
+Postal Ballot (if applicable)
+Total
+
+96026923
+
+E-Voting
+Public- Non
+Institutions
+
+19413082
+
+Poll
+Postal Ballot (if applicable)
+Total
+
+Total
+
+Total
+
+244192092
+1573599
+Whether resolution is Pass or Not.
+Disclosure of notes on resolution
+
+* this fields are optional
+
+Details of Invalid Votes
+Category
+
+No. of Votes
+
+Promoter and Promoter Group
+
+0
+
+Public Insitutions
+
+0
+
+Public - Non Insitutions
+
+0
+
+Add
+Notes
+28.00
+
+
+Validate
+
+Home
+
+Resolution (2)
+Resolution required: (Ordinary / Special)
+
+Ordinary
+
+Whether promoter/promoter group are interested in the agenda/resolution?
+
+Yes
+Approval of material related party transactions with Caroa Properties LLP, a subsidary of the
+company
+
+Description of resolution considered
+
+Category
+
+Mode of voting
+
+No. of shares held
+
+No. of votes
+polled
+
+% of Votes polled
+on outstanding
+shares
+
+No. of votes – in
+favour
+
+No. of votes –
+against
+
+(1)
+
+(2)
+
+(3)=[(2)/(1)]*100
+
+(4)
+
+(5)
+
+E-Voting
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0.0000
+
+0.0000
+
+82968745
+
+86.4015
+
+82968745
+
+0
+
+100.0000
+
+0.0000
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+82968745
+
+86.4015
+
+82968745
+
+0
+
+100.0000
+
+0.0000
+
+229073
+
+1.1800
+
+228658
+
+415
+
+99.8188
+
+0.1812
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0.0000
+
+0
+
+0
+
+0
+
+0
+
+19413082
+
+229073
+
+1.1800
+
+228658
+
+415
+
+99.8188
+
+0.1812
+
+278039638
+
+83197818
+
+29.9230
+
+99.9995
+Yes
+
+0.0005
+
+Total
+
+162599633
+
+E-Voting
+96026923
+
+Postal Ballot (if applicable)
+Total
+
+96026923
+
+E-Voting
+Public- Non
+Institutions
+
+19413082
+
+Poll
+Postal Ballot (if applicable)
+Total
+
+Total
+
+Total
+
+83197403
+415
+Whether resolution is Pass or Not.
+Disclosure of notes on resolution
+
+* this fields are optional
+
+Details of Invalid Votes
+Category
+
+(7)=[(5)/(2)]*100
+
+0.0000
+
+162599633
+
+Poll
+
+(6)=[(4)/(2)]*100
+
+0
+
+Promoter and
+Poll
+Promoter Group Postal Ballot (if applicable)
+
+PublicInstitutions
+
+% of votes in
+% of Votes against
+favour on votes
+on votes polled
+polled
+
+No. of Votes
+
+Promoter and Promoter Group
+
+0
+
+Public Insitutions
+
+0
+
+Public - Non Insitutions
+
+1
+
+Add
+Notes
+29.00
+
+

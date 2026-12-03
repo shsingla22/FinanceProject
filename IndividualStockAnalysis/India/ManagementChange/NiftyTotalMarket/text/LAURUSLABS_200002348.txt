@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-07T06:19:11Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: LAURUSLABS ; t: Laurus Labs Limited ; t: Dr. Satyanarayana Chava ; t: Promoter ; t: 31-Mar-2022 ; t: Ms. Naga Rani Chava ; t: Mr. V V Ravi Kumar ; t: Dr. C V Lakshmana Rao ; t: M/s. NSN Holdings (Represented by its Managing Partner, Dr. Satyanarayana Chava) ; t: Ms. Krishnaveni Vasireddi ; t: Promoter Group ; t: Mr. Sekhar Babu Chunduru ; t: Ms. Hymavathi Vantaram ; t: Ms. Soumya Chava ; t: Mr. Krishna Chaitanya Chava ; t: Ms. Nagamani Thokala ; t: Ms. Kamala Kommana ; t: Mr. Narasimha Rao Suryadevara ; t: Ms. Rama Suryadevara ; t: Mr. Narasimha Rao Chava ; t: Mr. Chandrakanth Chereddi
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27

@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-08T14:48:28Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: NYKAA ; t: FSN E Commerce Ventures Limited ; t: Falguni Nayar ; t: Promoter ; t: 31-Mar-2022 ; t: Sanjay Nayar ; t: Falguni Nayar Family Trust ; t: Sanjay Nayar Family Trust ; t: Anchit Nayar ; t: Promoter Group ; t: Adwaita Nayar ; t: Rashmi Mehta ; t: Anchit Nayar Family Trust ; t: Adwaita Nayar Family Trust ; t: Adwaita Nayar - Sanjay Nayar Family Trust ; t: Anchit Nayar - Sanjay Nayar Family Trust ; t: Indira Nayar ; t: Anubhav Gupta ; t: Sahira Mann ; t: Nayar Holdings ; t: 72 Ventures LLP ; t: ASFM Enterprises ; t: Epimoney Private Limited ; t: FlexiLoans Technologies Private Limited ; t: Golf Land Developers Private Limited ; t: Heritage View Developers Private Limited ; t: Pratham Institute for Literacy Education and Vocational Training ; t: Sanjay & Falguni Nayar Foundation ; t: Sanjay Nayar-Falguni Nayar Family Trust ; t: Sea View Probuild Private Limited ; t: Sealink View Probuild Private Limited
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36 ; v: 37

@@ -277,6 +277,49 @@ Optional, for scanned letters: `python3 -m pip install rapidocr-onnxruntime`
 (with poppler's `pdftoppm`). Without it a scan is recorded as `no-text` and
 shows in the evaluation.
 
+## Several years — the promoter changes only
+
+`analyze.py history --years 5` reads the ownership part over five years: the
+ordinary run, a year at a time, with the MD / CEO reading switched off
+(`run --part ownership`), then one report of every change of promoters,
+newest year first — the same table (outgoing and new promoter, their final
+holdings, how the stake was acquired), the same timelines with the share
+price beside each step, the same analysis of each incoming owner. A change
+announced in one year and completed in the next is read in both and listed
+once (`merge_history`). Each year keeps its own readings in the judge cache.
+
+The older years need their data first — `ManagementChange/fetch_history.py`:
+
+```bash
+cd IndividualStockAnalysis/India
+python3 ManagementChange/fetch_history.py --years 5 --stage registers   # filings index, Reg 29, deals, price files
+python3 ManagementChange/fetch_history.py --years 5 --stage plan        # what would be read, by year and reason
+MGMT_NO_OCR=1 python3 ManagementChange/fetch_history.py --years 5 --stage read --workers 12
+cd Skills/ManagementChangeSkill/scripts
+python3 analyze.py history --years 5 --workers 8                        # the five runs and the report
+python3 analyze.py history --years 5 --render                           # re-render from the runs on file
+python3 evaluate.py --history ../../../Analysis/NiftyTotalMarketAnalysis/ManagementChangeAnalysis/PromoterChange5Y
+```
+
+What the older years rest on. The store of every filing's first pages begins
+in 2024; before it the text read in full is (a) every filing in an ownership
+category — open offers, offers for sale, schemes, delistings; (b) around each
+move the exchange's registers show (a point or more in the quarterly promoter
+holding, a Reg 29 disclosure by a promoter of a point or more or by an
+outsider reaching 10%), every board outcome, update, press release,
+shareholders' meeting, agreement and takeover disclosure of that company from
+five months before to eight months after; (c) for every company, any such
+filing whose index line itself speaks of promoters, control, an open offer or
+reclassification. Scanned letters are not put through OCR there. The
+registers themselves — shareholding, Reg 29, deals — cover all five years for
+every company, and a company is followed under the symbols it carried.
+
+Outputs, in `…/ManagementChangeAnalysis/PromoterChange5Y/`:
+`PROMOTER_CHANGE_5Y_REPORT.md`, `PROMOTER_CHANGE_5Y_EVAL.md`,
+`_promoter_changes.csv`, `_ownership_timelines.csv`,
+`promoter_change_history.json`, and one folder per year
+(`year_to_<date>/`) with that year's ordinary outputs and evaluation.
+
 ## Outputs — `Analysis/NiftyTotalMarketAnalysis/ManagementChangeAnalysis/`
 
 | File | What |
@@ -336,6 +379,10 @@ the exact designation is in section 4.
 
 ## Limits, stated
 
+- The multi-year report covers today's index members only, and its older
+  years rest on a narrower set of filings (above): a small promoter's
+  reclassification that moved the register by under a point and was filed
+  under a silent headline can be missed there.
 - Disclosure is the source: a change a company has not yet told the exchange
   about, or said only in a newspaper, is not here.
 - A tenure's start comes from the filing or the annual reports on file (about

@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-07T06:47:21Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: FINPIPE ; t: Finolex Industries Limited ; t: PRAKASH PRALHAD CHHABRIA ; t: Promoter ; t: 31-Mar-2022 ; t: RITU PRAKASH CHHABRIA ; t: GAYATRI PRAKASH CHHABRIA ; t: HANSIKA HIYA PRAKASH CHHABRIA ; t: KISHANDAS PARASHRAM CHHABRIA ; t: SUNITA KISHANDAS CHHABRIA ; t: VIJAY KISHANDAS CHHABRIA ; t: PRIYA VIJAY CHHABRIA ; t: RISHI VIJAY CHHABRIA ; t: DEEPAK KISHAN CHHABRIA ; t: VINI DEEPAK CHHABRIA ; t: KAVITA SANJAY RAHEJA ; t: MUKESH DOLUMAL KATARA ; t: ARUNA MUKESH KATARA ; t: AMIT MUKESH KATARA ; t: AMRITA MUKESH KATARA ; t: KATARA DENTAL PRIVATE LIMITED ; t: FINOLEX CABLES LIMITED ; t: ORBIT ELECTRICALS PRIVATE LIMITED
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29

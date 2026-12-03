@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:00:54Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: NCC ; t: NCC Limited ; t: Sri A A V Ranga Raju ; t: Promoter ; t: 31-Mar-2022 ; t: Sri A G K Raju ; t: Sri A S N Raju ; t: Sri A V N Raju ; t: Sri Alluri Narayana Raju ; t: Sri Alluri Srinivasa Rama Raju ; t: Sri Jampana Venkata Ranga Raju ; t: M/s .A V S R Holdings Private Ltd ; t: M/s Narasimha Developers Private Ltd ; t: M/s.Sirisha Projects Private Ltd ; t: Smt Alluri Bharathi ; t: Promoter Group ; t: Smt Alluri Shyama ; t: Sri U Sunil ; t: Smt A Subhadra Jyothirmayi ; t: Smt A V Satyanarayanamma ; t: Smt Alluri Arundhati ; t: Smt J Sridevi ; t: .Smt Bhupathi Raju Kausalya ; t: Sri J Chairanya Varma ; t: Smt Alluri Sridevi ; t: Smt Manthena Swetha ; t: Smt Alluri Nilavathi Devi ; t: Sri Alluri Sri Harsha Varma ; t: Smt J Sowjanya ; t: Smt Alluri Sravani ; t: Sri Alluri Vishnu Varma ; t: Smt A Suguna ; t: Smt Uddaraju Ramya
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36 ; v: 37 ; v: 38 ; v: 39

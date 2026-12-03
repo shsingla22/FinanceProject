@@ -38,6 +38,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import os
 import concurrent.futures as cf
 import contextlib
 import shutil
@@ -260,6 +261,8 @@ _OCR = None
 
 
 def ocr_available() -> bool:
+    if os.environ.get("MGMT_NO_OCR"):                    # the multi-year history read: text PDFs only
+        return False
     try:
         import rapidocr_onnxruntime                 # noqa: F401, PLC0415
     except Exception:                               # noqa: BLE001

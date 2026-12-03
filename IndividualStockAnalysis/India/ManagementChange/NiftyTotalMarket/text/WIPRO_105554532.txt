@@ -1,0 +1,1878 @@
+July 13, 2023
+The Manager- Listing
+National Stock Exchange of India Limited
+(NSE: WIPRO)
+The Manager- Listing
+BSE Limited
+(BSE: 507685)
+The Market Operations
+NYSE, New York
+(NYSE:WIT)
+Dear Sir/Madam,
+Sub: Press Release
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, please find enclosed the press release and media presentation for the quarter
+ended June 30, 2023.
+The above documents are also being made available on the Company's website at
+www.wipro.com.
+Thanking You,
+For WIPRO LIMITED
+Digitally signed by
+SANAULLA
+SANAULLA KHAN
+MOHAMMED
+KHAN
+Date: 2023.07.13 15:43:39
+MOHAMMED +05'30'
+M Sanaulla Khan
+Company Secretary
+
+ENCL: As above
+
+Internal to Wipro
+
+
+FOR IMMEDIATE RELEASE
+
+Wipro Announces Results for the Quarter ended June 30, 2023,
+Delivers Net Income growth of 12% YoY
+Total Bookings of $3.7 billion for the Quarter
+Large deal Bookings growth of 9% YoY. Highest in last 8 Quarters
+Operating Cash Flows at 130% of Net Income
+EAST BRUNSWICK, N.J. | BANGALORE, India – July 13, 2023: Wipro Limited (NYSE: WIT,
+BSE: 507685, NSE: WIPRO), a leading technology services and consulting company, announced
+financial results under International Financial Reporting Standards (IFRS) for the quarter ended
+June 30, 2023.
+Highlights of the Results
+Results for the Quarter ended June 30, 2023:
+1. Gross Revenue reached ₹228.3 billion ($2.8 billion1), an increase of 6.0% YoY
+2. IT Services Segment Revenue increased to $2,778.5 million, an increase of 0.8% YoY and
+an increase of 6.1% YoY in INR terms
+3. Non-GAAP2 constant currency IT Services segment revenue decreased 2.8% QoQ, increased
+1.1% YoY
+4. Total Bookings3 was at $3.7 billion and large deal bookings4 was at $1.2 billion, up by 9% YoY
+5. IT Services Operating Margin5 for the quarter was at 16.0%, up 112 bps YoY
+6. Net Income for the quarter was at ₹28.7 billion ($349.8 million1), an increase of 12.0% YoY
+7. Earnings Per Share for the quarter was at ₹5.23 ($0.061), an increase of 11.5% YoY
+8. Operating Cash Flows at 130% of Net Income for the quarter was at ₹37.5 billion ($457.1
+million1)
+9. Voluntary attrition6 has continued to moderate QoQ, coming in at an 8-quarter low of 14% in
+Q1’24
+
+Outlook for the Quarter ending September 30, 2023
+We expect Revenue from our IT Services business segment to be in the range of $2,722 million
+to $2,805 million*. This translates to sequential guidance of -2.0% to +1.0% in constant currency
+terms.
+* Outlook for the Quarter ending September 30, 2023, is based on the following exchange rates: GBP/USD at 1.26, Euro/USD at 1.10,
+AUD/USD at 0.67, USD/INR at 82.34 and CAD/USD at 0.76
+
+1
+Internal - General Use
+
+
+Performance for the Quarter ended June 30, 2023
+“Wipro’s first quarter results come with a strong backbone of large deal bookings, robust client
+additions, and resilient margins,” said Thierry Delaporte, CEO and Managing Director. “Despite
+a gradual reduction in clients’ discretionary spending, we maintained new business momentum.
+We earned our clients’ trust with strong delivery, innovation, and expanded services that
+strengthen our long-term businesses, and help capture market share. The launch of Wipro ai360
+and the USD 1 billion investment solidifies Wipro’s position as a leading transformation partner
+that delivers the results and innovation our clients need to future-proof their businesses.”
+Jatin Dalal, Chief Financial Officer, said, “Our ongoing focus on operational improvement has
+ensured that margin remains steady even in a softening revenue environment. Our operating
+Margin for the first quarter was 16% an expansion of 112 basis point YoY. We generated strong
+operating cash flows at 130% of our net income for the Quarter. EPS for the quarter grew by
+11.5% YoY.”
+Analyst Recognition
+1. Wipro was positioned as a Leader in IDC MarketScape: Worldwide Artificial Intelligence
+Services 2023 Vendor Assessment (Doc # US49647023 May 2023)
+2. Wipro was positioned as a Leader in Avasant's Applied AI Services RadarView™ 2022 –
+2023
+3. Wipro was positioned a Leader in Everest Group's Application Automation Services PEAK
+Matrix® Assessment 2023
+4. Wipro was rated a Leader in Everest Group's Enterprise Blockchain Services PEAK
+Matrix® Assessment 2023
+5. Wipro was featured as a Leader in Avasant's Cybersecurity Services RadarView™ 2023
+6. Wipro was rated as a Leader in ISG Provider Lens™ – Network-Software Defined
+Solutions and Services 2023 - US, UK, Germany (multiple quadrants)
+7. Wipro was named as a Leader in ISG Provider Lens™ – ServiceNow Ecosystem Partners
+2023 - US (multiple quadrants)
+8. Wipro was recognized as a Leader in ISG Provider Lens™ – Salesforce Ecosystem
+Partners 2023 - US, UK, Germany (multiple quadrants)
+9. Wipro was recognized a Leader in Everest Group's Intelligent Process Automation (IPA)
+PEAK Matrix® Assessment 2023
+10. Wipro was rated as a Leader in Avasant's Multisourcing Service Integration RadarView™
+2022 – 2023
+IT Products
+ IT Products segment revenue for the quarter was ₹0.69 billion ($8.5 million1)
+ IT Products segment results for the quarter was a loss of ₹0.16 billion ($2.0 million1)
+
+Please refer to the table on page 11 for reconciliation between IFRS IT Services Revenue and IT
+Services Revenue on a non-GAAP constant currency basis.
+2
+Internal - General Use
+
+
+Highlights of Strategic Deal Wins
+In the first quarter, Wipro continued to win large and strategic deals across industries. Key
+highlights include:
+ A Fortune 100 global healthcare payer has extended its partnership with Wipro for a multiyear deal, consolidating and transforming their contact center operations. The Wipro team
+will collaborate with the client to develop solutions to reduce and deflect call volumes,
+improve productivity, as well as develop AI to simplify processes and improve their Net
+Promoter Score (NPS).
+ Wipro has been awarded a contract by a leading global cycle manufacturer to run an endto-end transformation program covering business operations in sales, manufacturing, and
+finance & supply chain across 15 countries. Through this program Wipro will consolidate
+multiple Enterprise Resource Planning (ERP) systems into a single harmonised Dynamics
+365 Finance and Operations (F&O) platform. This will improve inventory and supply chain
+visibility, leading to better order fulfilment including contract negotiation and value
+realisation for the procurement function; minimize downtime through better production
+planning for manufacturing and create better cashflow visibility for finance; while setting
+up a data foundation to become an AI-driven insights-led organisation.
+ A major US airport selected Wipro to help them reduce their carbon footprint, aligned to
+Airports Carbon Accreditation (ACA) requirements. Wipro will assist by delivering a
+greenhouse gas inventory analysis, carbon reduction roadmap, sustainability
+transparency reporting, and the design for their annual report. Wipro will leverage its
+unique Wipro Impact Framework to align the client to ACA accreditation requirements,
+while also enabling them to ready for future.
+ An energy services and delivery company has selected Wipro to standardize their
+software development process. The project will enable the client to more efficiently
+develop software using automation, agile principles, continuous integration, as well as a
+redesigned team structure. This transformation project will allow for a better flow of
+business value for the client, reduce technical debt, enable cloud adoption and create an
+enhanced experience for their customers.
+ A global transportation, e-commerce, and business services company has selected Wipro
+to help address challenges around business transformation, cost optimization and
+capacity management. The Wipro team will have the ownership and accountability of
+Specialized Managed Services focused on continuous improvement and outcome-based
+services. The Wipro team will ensure the retention of institutional knowledge of more than
+50 portfolio applications delivering predictable outcomes, driving strategic initiatives, and
+complementing client’s optimization charter to drive better efficiencies and enhanced user
+experiences.
+ One of the largest home improvement retailers has selected Wipro to help them operate
+and transform their retail and core finance functions. Wipro and the client will co-create a
+solution to improve operational efficiencies, optimize costs, and ensure zero disruption
+
+3
+Internal - General Use
+
+
+during peak periods. The project will also help them gain and retain key talent by
+supporting flexible work from home model.
+ A leading India-based private sector bank has selected Wipro to transform their traditional
+Managed Services support model to a Modern Workplace model to enhance their overall
+user experience and create a hyper-personalized and frictionless workplace. Wipro will
+deliver rapid transformation through a machine-first approach with cognition, hyperautomation, and analytics. Automation will drive the resolution of up to 25% of the tickets
+raised. Through an employee-centric design for streamlined banking services, Wipro will
+enable standardized operations globally, eliminate redundancies and improve service
+quality with a focus on compliance. Wipro will also provide an efficient, scalable, secure,
+and centralized estate to improve asset and vendor management.
+ A global tech giant chose Wipro to help them reduce their products’ total cost of ownership.
+Over the course of this multi-year deal, Wipro will set up a dedicated facility to reduce their
+operational cost burden. The project will involve Quality Assurance automation to improve
+productivity, reduce costs, and generate additional revenue.
+ A general insurance company has selected Wipro to fulfil a multi-year transformation
+program to migrate their claims legacy landscape to the cloud. One the key aspect of this
+project is the migration of the client’s inbound and outbound communication as well as
+documentation to a cloud-based platform. To achieve this, the Wipro team built a bespoke
+version of our DocHawk tool to seamlessly integrate it into the client’s infrastructure. The
+client has seen an immediate cost saving of over 30% with the option to expand this
+efficiency across all other critical programs.
+ A global pharmaceutical and medical device company selected Wipro to enable them to
+track, manage and report complaints. In this highly regulated industry, they needed a
+partner who had extensive experience in the medical sector, could provide multilingual
+support, and ensure they remained compliant with relevant regulatory bodies. Wipro
+devised a unique solution including a multi-lingual contact center, with the ability to support
+calls, emails, and surface mails. As well as a robust Quality Assurance process, in
+compliance with FDA guidelines, supported by an automated auditing process to ensure
+accuracy of data submission to government regulatory bodies, helping the client meet
+regulatory submission requirements.
+
+1.
+
+2.
+3.
+
+4.
+5.
+6.
+7.
+
+For the convenience of the readers, the amounts in Indian Rupees in this release have been translated into United
+States Dollars at the certified foreign exchange rate of US$1 = ₹82.06, as published by the Federal Reserve Board of
+Governors on June 30, 2023. However, the realized exchange rate in our IT Services business segment for the quarter
+ended June 30, 2023 was US$1= ₹81.90
+Constant currency for a period is the product of volumes in that period times the average actual exchange rate of the
+corresponding comparative period
+Total Bookings refers to the total contract value of all orders that were booked during the period including new orders,
+renewals, and increases to existing contracts. Bookings do not reflect subsequent terminations or reductions related
+to bookings originally recorded in prior fiscal periods. Bookings are recorded using then-existing foreign currency
+exchange rates and are not subsequently adjusted for foreign currency exchange rate fluctuations. The revenues from
+these contracts accrue over the tenure of the contract. For constant currency growth rates, refer note 2
+Large deal bookings consist of deals greater than or equal to $30 million in total contract value
+IT Services Operating Margin refers to Segment Results Total as reflected in IFRS financials.
+Voluntary attrition is in IT Services computed on a quarterly annualised basis and excludes DOP
+Effective April 1, 2023, we merged our ISRE segment with our IT Services segment. The QoQ and YoY growth rates
+for the quarter ended June 30, 2023 were computed by rebaselining ISRE numbers in Q4’23 and Q1’23
+
+4
+Internal - General Use
+
+
+About Key Metrics and Non-GAAP Financial Measures
+This press release contains key metrics and non-GAAP financial measures within the meaning of
+Regulation G and Item 10(e) of Regulation S-K. Such non-GAAP financial measures are
+measures of our historical or future performance, financial position or cash flows that are adjusted
+to exclude or include amounts that are excluded or included, as the case may be, from the most
+directly comparable financial measure calculated and presented in accordance with IFRS.
+The table on page 11 provides IT Services Revenue on a constant currency basis, which is a nonGAAP financial measure that is calculated by translating IT Services Revenue from the current
+reporting period into U.S. dollars based on the currency conversion rate in effect for the prior
+reporting period. We refer to growth rates in constant currency so that business results may be
+viewed without the impact of fluctuations in foreign currency exchange rates, thereby facilitating
+period-to-period comparisons of our business performance. Further, in the normal course of
+business, we may divest a portion of our business which may not be strategic. We refer to the
+growth rates in both reported and constant currency adjusting for such divestments in order to
+represent the comparable growth rates.
+Our key metrics and non-GAAP financial measures are not based on any comprehensive set of
+accounting rules or principles and should not be considered a substitute for, or superior to, the
+most directly comparable financial measure calculated in accordance with IFRS and may be
+different from non-GAAP measures used by other companies. Our key metrics and non-GAAP
+financial measures are not comparable to, nor should be substituted for, an analysis of our
+revenue over time and involve estimates and judgments. In addition to our non-GAAP measures,
+the financial statements prepared in accordance with IFRS and the reconciliation of these nonGAAP financial measures with the most directly comparable IFRS financial measure should be
+carefully evaluated.
+Results for the Quarter ended June 30, 2023, prepared under IFRS, along with individual
+business segment reports, are available in the Investors section of our website
+www.wipro.com/investors/
+
+Quarterly Conference Call
+We will hold an earnings conference call today at 07:30 p.m. Indian Standard Time (10:00 a.m.
+U.S. Eastern Time) to discuss our performance for the quarter. The audio from the conference
+call will be available online through a web-cast and can be accessed at the following linkhttps://links.ccwebcast.com/?EventId=WIP130723
+An audio recording of the management discussions and the question-and-answer session will be
+available online and will be accessible in the Investor Relations section of our website at
+www.wipro.com
+
+5
+Internal - General Use
+
+
+About Wipro Limited
+Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting
+company focused on building innovative solutions that address clients’ most complex digital transformation
+needs. Leveraging our holistic portfolio of capabilities in consulting, design, engineering, and operations,
+we help clients realize their boldest ambitions and build future-ready, sustainable businesses. With around
+250,000 employees and business partners across 65 countries, we deliver on the promise of helping our
+clients, colleagues, and communities thrive in an ever-changing world. For additional information, visit us
+at www.wipro.com
+Contact for Investor Relations
+Dipak Kumar Bohra
+Abhishek Jain
+Phone: +91-80-6142 7201
+Phone: +91-80-6142 6143
+dipak.bohra@wipro.com
+abhishek.jain2@wipro.com
+
+Contact for Media & Press
+Phone: +91-80-6142 6450
+media-relations@wipro.com
+
+Forward-Looking Statements
+The forward-looking statements contained herein represent Wipro’s beliefs regarding future events, many
+of which are by their nature, inherently uncertain and outside Wipro’s control. Such statements include, but
+are not limited to, statements regarding Wipro’s growth prospects, its future financial operating results, and
+its plans, expectations and intentions. Wipro cautions readers that the forward-looking statements
+contained herein are subject to risks and uncertainties that could cause actual results to differ materially
+from the results anticipated by such statements. Such risks and uncertainties include, but are not limited
+to, risks and uncertainties regarding fluctuations in our earnings, revenue and profits, our ability to generate
+and manage growth, complete proposed corporate actions, intense competition in IT services, our ability to
+maintain our cost advantage, wage increases in India, our ability to attract and retain highly skilled
+professionals, time and cost overruns on fixed-price, fixed-time frame contracts, client concentration,
+restrictions on immigration, our ability to manage our international operations, reduced demand for
+technology in our key focus areas, disruptions in telecommunication networks, our ability to successfully
+complete and integrate potential acquisitions, liability for damages on our service contracts, the success of
+the companies in which we make strategic investments, withdrawal of fiscal governmental incentives,
+political instability, war, legal restrictions on raising capital or acquiring companies outside India,
+unauthorized use of our intellectual property and general economic conditions affecting our business and
+industry.
+Additional risks that could affect our future operating results are more fully described in our filings with the
+United States Securities and Exchange Commission, including, but not limited to, Annual Reports on Form
+20-F. These filings are available at www.sec.gov. We may, from time to time, make additional written and
+oral forward-looking statements, including statements contained in the company’s filings with the Securities
+and Exchange Commission and our reports to shareholders. We do not undertake to update any forwardlooking statement that may be made from time to time by us or on our behalf.
+###
+(Tables to follow)
+
+6
+Internal - General Use
+
+
+WIPRO LIMITED AND SUBSIDIARIES
+INTERIM CONDENSED CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+(₹ in millions, except share and per share data, unless otherwise stated)
+As at March 31, 2023
+
+ASSETS
+Goodwill
+Intangible assets
+Property, plant and equipment
+Right-of-Use assets
+Financial assets
+Derivative assets
+Investments
+Trade receivables
+Other financial assets
+Investments accounted for using the equity method
+Deferred tax assets
+Non-current tax assets
+Other non-current assets
+Total non-current assets
+Inventories
+Financial assets
+Derivative assets
+Investments
+Cash and cash equivalents
+Trade receivables
+Unbilled receivables
+Other financial assets
+Contract assets
+Current tax assets
+Other current assets
+Total current assets
+TOTAL ASSETS
+EQUITY
+Share capital
+Share premium
+Retained earnings
+Share-based payment reserve
+Special Economic Zone re-investment reserve
+Other components of equity
+Equity attributable to the equity holders of the Company
+Non-controlling interests
+TOTAL EQUITY
+LIABILITIES
+Financial liabilities
+Loans and borrowings
+Lease liabilities
+Derivative liabilities
+Other financial liabilities
+Deferred tax liabilities
+Non-current tax liabilities
+Other non-current liabilities
+Provisions
+Total non-current liabilities
+Financial liabilities
+Loans, borrowings and bank overdrafts
+Lease liabilities
+Derivative liabilities
+Trade payables and accrued expenses
+Other financial liabilities
+Contract liabilities
+Current tax liabilities
+Other current liabilities
+Provisions
+Total current liabilities
+TOTAL LIABILITIES
+TOTAL EQUITY AND LIABILITIES
+^ Value is less than 1
+
+7
+Internal - General Use
+
+As at June 30, 2023
+Convenience translation into
+US dollar in millions
+Refer footnote in page 4
+
+307,970
+43,045
+88,659
+18,702
+
+306,970
+41,155
+86,464
+18,448
+
+3,741
+502
+1,054
+225
+
+29
+20,720
+863
+6,330
+780
+2,100
+11,922
+13,606
+514,726
+1,188
+
+193
+20,782
+861
+6,368
+782
+1,942
+12,295
+13,247
+509,507
+1,375
+
+2
+253
+10
+78
+10
+24
+150
+161
+6,210
+17
+
+1,844
+309,232
+91,880
+126,350
+60,515
+9,096
+23,001
+5,091
+32,899
+661,096
+
+3,297
+351,156
+83,616
+114,457
+64,467
+12,478
+25,168
+4,750
+30,344
+691,108
+
+40
+4,279
+1,019
+1,395
+786
+152
+307
+58
+370
+8,423
+
+1,175,822
+
+1,200,615
+
+14,633
+
+10,976
+3,689
+660,964
+5,632
+46,803
+53,100
+781,164
+589
+781,753
+
+10,978
+4,155
+545,698
+6,268
+45,891
+56,039
+669,029
+624
+669,653
+
+134
+51
+6,650
+76
+559
+683
+8,153
+8
+8,161
+
+61,272
+15,953
+179
+2,649
+15,153
+21,777
+9,333
+^
+126,316
+
+61,197
+16,079
+45
+1,547
+15,772
+23,504
+10,151
+128,295
+
+746
+196
+1
+19
+192
+286
+124
+1,564
+
+88,821
+8,620
+2,825
+89,054
+4,141
+22,682
+18,846
+30,215
+2,549
+267,753
+394,069
+
+88,712
+8,706
+1,448
+80,735
+123,413
+19,595
+20,898
+56,760
+2,400
+402,667
+530,962
+
+1,081
+106
+18
+984
+1,504
+239
+255
+692
+29
+4,908
+6,472
+
+1,175,822
+
+1,200,615
+
+14,633
+
+
+WIPRO LIMITED AND SUBSIDIARIES
+INTERIM CONDENSED CONSOLIDATED STATEMENT OF INCOME
+(₹ in millions, except share and per share data, unless otherwise stated)
+Three months ended June 30,
+2023
+
+2022
+
+Revenues
+Cost of revenues
+Gross profit
+
+215,286
+(155,600)
+59,686
+
+228,310
+(161,261)
+67,049
+
+2023
+Convenience translation
+into US dollar in millions
+Refer footnote in page 4
+2,782
+(1,965)
+817
+
+Selling and marketing expenses
+General and administrative expenses
+Foreign exchange gains/(losses), net
+Results from operating activities
+
+(15,359)
+(13,471)
+1,034
+31,890
+
+(16,584)
+(15,887)
+(62)
+34,516
+
+(202)
+(194)
+(1)
+420
+
+Finance expenses
+Finance and other income
+Share of net profit/ (loss) of associates accounted for using the
+equity method
+Profit before tax
+Income tax expense
+Profit for the period
+
+(2,045)
+3,690
+
+(3,086)
+6,542
+
+(38)
+80
+
+(15)
+
+3
+
+^
+
+33,520
+(7,931)
+25,589
+
+37,975
+(9,115)
+28,860
+
+462
+(111)
+351
+
+Profit attributable to:
+Equity holders of the Company
+Non-controlling interests
+Profit for the period
+
+25,636
+(47)
+25,589
+
+28,701
+159
+28,860
+
+349
+2
+351
+
+4.69
+4.67
+
+5.23
+5.12
+
+0.06
+0.06
+
+5,471,449,783
+5,485,057,994
+
+5,482,733,329
+5,600,307,315
+
+5,482,733,329
+5,600,307,315
+
+Earnings per equity share:
+Attributable to equity holders of the Company
+Basic
+Diluted
+Weighted average number of equity shares
+used in computing earnings per equity share
+Basic
+Diluted
+^ Value is less than 1
+
+8
+Internal - General Use
+
+
+Additional Information:
+
+Particulars
+Segment revenue
+IT Services
+Americas 1
+Americas 2
+Europe
+APMEA
+Total of IT Services
+IT Products
+Total segment revenue
+Segment result
+IT Services
+Americas 1
+Americas 2
+Europe
+APMEA
+Unallocated
+Total of IT Services
+IT Products
+Reconciling Items
+Total segment result
+Finance expenses
+Finance and Other Income
+Share of net profit/ (loss) of associates accounted for using the equity
+method
+Profit before tax
+
+9
+Internal - General Use
+
+June 30,
+2023
+
+Three months ended
+March 31,
+2023
+
+June 30,
+2022
+
+Year ended
+March
+31, 2023
+
+Audited
+
+Audited
+
+Audited
+
+Audited
+
+65,607
+68,303
+67,134
+26,510
+227,554
+694
+228,248
+
+66,430
+70,563
+67,562
+27,207
+231,762
+1,131
+232,893
+
+61,702
+66,613
+60,276
+25,783
+214,374
+1,946
+216,320
+
+261,270
+278,374
+256,845
+106,812
+903,301
+6,047
+909,348
+
+13,537
+14,169
+9,968
+2,800
+(3,957)
+36,517
+(161)
+(1,840)
+34,516
+(3,086)
+6,542
+
+13,445
+15,940
+11,024
+3,030
+(5,773)
+37,666
+(59)
+(30)
+37,577
+(2,860)
+5,463
+
+11,570
+13,224
+7,986
+2,069
+(2,844)
+32,005
+(55)
+(60)
+31,890
+(2,045)
+3,690
+
+51,555
+59,689
+37,667
+10,681
+(18,368)
+141,224
+(176)
+(1,442)
+139,606
+(10,077)
+18,185
+
+3
+37,975
+
+4
+40,184
+
+(15)
+33,520
+
+(57)
+147,657
+
+
+Effective April 1, 2023, we merged our India State Run Enterprise segment (“ISRE”) with our IT
+Services segment. Currently, the Company is organized into the following operating segments:
+IT Services and IT Products.
+IT Services: As announced on November 12, 2020, effective January 1, 2021, we re-organized
+our IT Services segment into four Strategic Market Units (“SMUs”) - Americas 1, Americas 2,
+Europe and Asia Pacific Middle East Africa (“APMEA”).
+Americas 1 and Americas 2 are primarily organized by industry sector, while Europe and APMEA
+are organized by countries.
+Americas 1 includes Healthcare and Medical Devices, Consumer Goods and Lifesciences,
+Retail, Transportation and Services, Communications, Media and Information services,
+Technology Products and Platforms, in the United States of America and entire business of Latin
+America (“LATAM"). Americas 2 includes Banking, Financial Services and Insurance,
+Manufacturing, Hi-tech, Energy and Utilities industry sectors in the United States of America and
+entire business of Canada. Europe consists of United Kingdom and Ireland, Switzerland,
+Germany, Benelux, Nordics and Southern Europe. APMEA consists of Australia and New
+Zealand, India, Middle East, South East Asia, Japan and Africa.
+IT Products: The Company is a value-added reseller of desktops, servers, notebooks, storage
+products, networking solutions and packaged software for leading international brands. In certain
+total outsourcing contracts of the IT Services segment, the Company delivers hardware, software
+products and other related deliverables. Revenue relating to the above items is reported as
+revenue from the sale of IT Products.
+
+10
+Internal - General Use
+
+
+Reconciliation of selected GAAP measures to Non-GAAP measures
+Reconciliation of Non-GAAP Constant Currency IT Services Revenue to IT Services
+Revenue as per IFRS ($Mn)
+Three Months ended June 30, 2023
+IT Services Revenue as per IFRS
+$
+Effect of Foreign currency exchange movement
+$
+Non-GAAP Constant Currency IT Services Revenue based on
+$
+previous quarter exchange rates
+
+2,778.5
+(19.5)
+2,759.0
+
+Three Months ended June 30, 2023
+IT Services Revenue as per IFRS
+$
+Effect of Foreign currency exchange movement
+$
+Non-GAAP Constant Currency IT Services Revenue based on
+$
+exchange rates of comparable period in previous year
+
+2,778.5
+8.1
+2,786.6
+
+Reconciliation of Free Cash Flow for three months ended June 30, 2023
+Amount in INR Mn
+Three months ended
+June 30, 2023
+Net Income for the period [A]
+Computation of Free Cash Flow
+Net cash generated from operating activities [B]
+Add/ (deduct) cash inflow/ (outflow)on:
+Purchase of property, plant and equipment
+Proceeds from sale of property, plant and equipment
+
+37,513
+(2,209)
+1,030
+
+Operating Cash Flow as percentage of Net Income [B/A]
+Free Cash Flow as percentage of Net Income [C/A]
+
+Free Cash Flow [C]
+
+36,334
+130.0%
+125.9%
+
+11
+Internal - General Use
+
+28,860
+
+
+W ipro Limited
+Highlights for the Quarter ended June 30, 2023
+
+REVENUE
+
+$2.78 Bn
+
+QoQ Constant
+Currency
+
+YoY Constant
+Currency
+
+Operating
+Margin
+
+-2.8%
+
+1.1%
+
+16.0%
+
+STRATEGIC MARKET UNITS MIX
+
+28.8% AMERICAS 1
+
+30.0% AMERICAS 2
+
+29.5% EUROPE 11.7% APMEA
+
+SECTOR MIX
+
+33.9%
+
+Banking,
+Financial
+Services
+
+18.7%
+
+12.2%
+
+Consumer
+
+Health
+
+Energy,
+Natural
+Resources
+
+& Insurance
+
+$3.7 Bn
+
+OUTLOOK
+for the Quarter ending
+September 30, 2023
+
+CUSTOMER
+CONCENTRATION
+
+TOTAL HEADCOUNT
+
+NET UTILIZATION
+EXCLUDING TRAINEES
+
+Public
+
+4.6%
+
+Technology
+
+Manufacturing
+
+Communication
+
+and Utilities
+
+TOTAL BOOKINGS
+BOOKINGS
+
+7.3%
+
+12.0% 11.3%
+
+LARGE DEALS TCV
+3% YoY Constant
+Currency
+
+$1.2 Bn
+
+9% YoY Constant
+Currency
+
+Revenue from our IT Services business segment to be in the range of $2,722 million to
+$2,805 million*. This translates to a sequential guidance of -2.0% to +1.0% in constant
+currency terms.
+* Outlook for the Quarter ending September 30, 2023, is based on the following exchange rates: GBP/USD at 1.26,
+Euro/USD at 1.10, AUD/USD at 0.67, USD/INR at 82.34 and CAD/USD at 0.76
+
+1 3.1%
+
+TOP
+
+249,758
+83.7%
+
+TOP
+
+5 12.5%
+
+TOP
+
+10 20.5%
+
+ATTRITION VOL – TTM
+
+17.3%
+
+OFFSHORE REVENUE
+
+59.5%
+
+PERCENTAGE OF SERVICES
+
+P a g e
+
+1
+
+
+W ipro Limited
+Results for the Quarter ended June 30, 2023
+
+FY 23 – 24
+
+A
+
+IT Services
+
+FY 22 – 23
+
+FY 21 – 22
+
+Q1
+
+FY
+
+Q4
+
+Q3
+
+Q2
+
+Q1
+
+FY
+
+IT Services Revenues ($Mn)
+
+2,778.5
+
+11,234.4
+
+2,839.5
+
+2,821.4
+
+2,817.4
+
+2,756.1
+
+10,454.1
+
+Sequential Growth
+
+-2.1%
+
+7.5%
+
+0.6%
+
+0.1%
+
+2.2%
+
+0.3%
+
+26.6%
+
+Sequential Growth in Constant Currency Note 2
+
+-2.8%
+
+11.2%
+
+-0.7%
+
+0.6%
+
+4.1%
+
+1.9%
+
+26.2%
+
+Operating Margin % Note 3
+
+16.0%
+
+15.6%
+
+16.3%
+
+16.2%
+
+15.1%
+
+14.9%
+
+17.7%
+
+Americas 1
+
+28.8%
+
+28.8%
+
+28.5%
+
+29.1%
+
+28.8%
+
+28.7%
+
+27.6%
+
+Americas 2
+
+30.0%
+
+30.8%
+
+30.5%
+
+30.6%
+
+31.1%
+
+31.1%
+
+30.3%
+
+Europe
+
+29.5%
+
+28.6%
+
+29.3%
+
+28.8%
+
+28.0%
+
+28.2%
+
+29.6%
+
+APMEA
+
+11.7%
+
+11.8%
+
+11.7%
+
+11.5%
+
+12.1%
+
+12.0%
+
+12.5%
+
+Banking, Financial Services and Insurance
+
+33.9%
+
+35.0%
+
+34.4%
+
+35.0%
+
+35.3%
+
+35.5%
+
+34.9%
+
+Consumer
+
+18.7%
+
+18.9%
+
+18.9%
+
+19.0%
+
+19.0%
+
+18.6%
+
+17.7%
+
+Health
+
+12.2%
+
+11.7%
+
+12.1%
+
+11.9%
+
+11.4%
+
+11.4%
+
+11.6%
+
+Energy, Natural Resources and Utilities
+
+12.0%
+
+11.5%
+
+12.2%
+
+11.4%
+
+11.2%
+
+11.1%
+
+12.1%
+
+Technology
+
+11.3%
+
+11.3%
+
+10.9%
+
+11.2%
+
+11.5%
+
+11.7%
+
+11.9%
+
+Manufacturing
+
+7.3%
+
+6.9%
+
+7.0%
+
+6.9%
+
+6.9%
+
+6.7%
+
+6.8%
+
+Communications
+
+4.6%
+
+4.7%
+
+4.5%
+
+4.6%
+
+4.8%
+
+4.9%
+
+4.9%
+
+Total Bookings TCV ($Mn) Note 4
+
+3,724
+
+—
+
+4,172
+
+4,333
+
+—
+
+—
+
+—
+
+Large deal TCV ($Mn) Note 5
+
+1,198
+
+3,897
+
+1,083
+
+978
+
+713
+
+1,123
+
+2,340
+
+Guidance ($Mn) Note 1
+
+2,753-2,811
+
+—
+
+2,785-2,831
+
+2,811-2,853
+
+2,817-2,872
+
+2,748-2,803
+
+—
+
+Guidance restated based on
+actual currency realized ($Mn)
+
+2,773-2,831
+
+—
+
+2,823-2,869
+
+2,799-2,841
+
+2,766-2,821
+
+2,704-2,759
+
+—
+
+Revenues performance against guidance ($Mn)
+
+2,779
+
+—
+
+2,823
+
+2,803
+
+2,798
+
+2,736
+
+—
+
+Strategic Market Units Mix
+
+Sectors Mix
+
+Public
+
+P a g e
+
+2
+
+
+FY 23 – 24
+
+FY 22 – 23
+
+FY 21 – 22
+
+Q1
+
+FY
+
+Q4
+
+Q3
+
+Q2
+
+Q1
+
+FY
+
+> $100Mn
+
+21
+
+19
+
+19
+
+19
+
+19
+
+20
+
+19
+
+> $75Mn
+
+28
+
+29
+
+29
+
+29
+
+29
+
+30
+
+29
+
+> $50Mn
+
+51
+
+53
+
+53
+
+52
+
+52
+
+50
+
+50
+
+> $20Mn
+
+123
+
+117
+
+117
+
+119
+
+122
+
+120
+
+117
+
+> $10Mn
+
+207
+
+210
+
+210
+
+204
+
+199
+
+196
+
+195
+
+> $5Mn
+
+319
+
+315
+
+315
+
+312
+
+314
+
+313
+
+304
+
+> $3Mn
+
+444
+
+436
+
+436
+
+440
+
+434
+
+427
+
+418
+
+> $1Mn
+
+769
+
+766
+
+766
+
+755
+
+745
+
+719
+
+696
+
+Revenue from Existing customers %
+
+99.6%
+
+97.4%
+
+96.6%
+
+96.9%
+
+97.4%
+
+98.7%
+
+95.3%
+
+Number of new customers
+
+65
+
+437
+
+63
+
+82
+
+128
+
+164
+
+429
+
+Total Number of active customers
+
+1,444
+
+1,479
+
+1,479
+
+1,530
+
+1,514
+
+1,475
+
+1,415
+
+Top customer
+
+3.1%
+
+3.2%
+
+3.2%
+
+3.2%
+
+3.2%
+
+3.2%
+
+3.1%
+
+Top 5
+
+12.5%
+
+12.9%
+
+12.5%
+
+13.3%
+
+13.0%
+
+12.9%
+
+12.4%
+
+Top 10
+
+20.5%
+
+20.7%
+
+20.2%
+
+21.2%
+
+20.8%
+
+20.8%
+
+19.9%
+
+USD
+
+59%
+
+61%
+
+60%
+
+62%
+
+61%
+
+61%
+
+59%
+
+GBP
+
+11%
+
+10%
+
+11%
+
+10%
+
+10%
+
+10%
+
+11%
+
+EUR
+
+11%
+
+10%
+
+11%
+
+9%
+
+9%
+
+9%
+
+10%
+
+INR
+
+5%
+
+5%
+
+5%
+
+5%
+
+5%
+
+5%
+
+6%
+
+AUD
+
+4%
+
+4%
+
+4%
+
+4%
+
+5%
+
+5%
+
+5%
+
+CAD
+
+3%
+
+3%
+
+3%
+
+3%
+
+3%
+
+3%
+
+3%
+
+Others
+
+7%
+
+7%
+
+6%
+
+7%
+
+7%
+
+7%
+
+6%
+
+Closing Employee Count
+
+249,758
+
+258,570
+
+258,570
+
+262,109
+
+262,626
+
+262,049
+
+246,743
+
+Sales & Support Staff (IT Services)
+
+16,942
+
+16,999
+
+16,999
+
+17,089
+
+16,664
+
+17,831
+
+17,716
+
+83.7%
+
+81.2%
+
+81.7%
+
+79.7%
+
+79.8%
+
+83.8%
+
+86.8%
+
+Voluntary TTM (IT Services excl. DOP)
+
+17.3%
+
+19.4%
+
+19.4%
+
+21.2%
+
+22.9%
+
+23.0%
+
+23.3%
+
+DOP % — Post Training Quarterly
+
+9.2%
+
+9.9%
+
+9.0%
+
+8.7%
+
+10.3%
+
+11.4%
+
+9.0%
+
+Customer size distribution (TTM)
+
+Customer Concentration
+
+% of Revenue
+
+Utilization Note 1 & 6
+Net Utilization (Excluding Trainees)
+
+Attrition
+
+Public
+
+P a g e
+
+3
+
+

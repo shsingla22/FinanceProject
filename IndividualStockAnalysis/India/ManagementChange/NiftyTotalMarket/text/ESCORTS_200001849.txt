@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:59:49Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: ESCORTS ; t: Escorts Limited ; t: SHWETA NANDA ; t: Promoter Group ; t: 31-Mar-2022 ; t: NITASHA NANDA ; t: NAVYA NAVELI NANDA ; t: AGASTYA NANDA ; t: HARDEEP SINGH ; t: AAA PORTFOLIOS PRIVATE LIMITED ; t: BIG APPLE CLOTHING PRIVATE LIMITED ; t: ESCORTS FINANCE LIMITED ; t: HAR PARSHAD AND COMPANY PRIVATE LIMITED ; t: SIETZ TECHNOLOGIES INDIA PRIVATE LIMITED ; t: NIKY TASHA COMMUNICATIONS PRIVATE LIMITED ; t: NIKY TASHA ENERGIES PRIVATE LIMITED ; t: CHARAK AYURVEDIC TREATMENTS PRIVATE LIMITED ; t: ESCORTS BENEFIT AND WELFARE TRUST
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24

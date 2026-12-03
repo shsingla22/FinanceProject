@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:00:52Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: VIPIND ; t: VIP Industries Limited ; t: DGP Securities Ltd. ; t: Promoter ; t: 31-Mar-2022 ; t: Vibhuti Investments Company Ltd. ; t: Kiddy Plast Ltd. ; t: Kemp & Company Ltd. ; t: Alcon Finance & Investments Co. Ltd. ; t: DGP Enterprises Pvt. Ltd. ; t: DGP Capital Management Ltd. ; t: Mr. Dilip G Piramal ; t: Ms. Radhika Piramal ; t: Ms. Aparna Piramal Raje ; t: Mrs. Shalini Dilip Piramal
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21

@@ -1,0 +1,2489 @@
+7th July, 2023
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra Kurla Complex, Mumbai
+Kind Attn: Manager, Listing Department
+Stock Code - SONATSOFTW
+
+BSE Limited
+P.J. Towers, Dalal Street, Mumbai
+Kind Attn: Manager, Listing Department
+Stock Code - 532221
+
+Dear Sir/Madam,
+Sub: Business Responsibility and Sustainability Report for the Financial Year 2022-23
+With reference to the captioned subject, we are enclosing a copy of Business Responsibility and
+Sustainability Report for the Financial Year 2022-23.
+The above said report is also available on www.sonata-software.com.
+Kindly take the same on record.
+Thanking you,
+Yours faithfully,
+For Sonata Software Limited
+
+Digitally signed by Mangal
+Mangal
+Krishnarao Kulkarni
+Krishnarao
+Date: 2023.07.07 18:42:48
++05'30'
+Kulkarni
+Mangal Kulkarni
+Company Secretary, Compliance Officer and Head Legal
+
+Encl.: As above
+
+Sonata Software Limited - SSL
+Registered Office: 208, T V Industrial estate, 2nd Floor, S K Ahire Marg, Worli, Mumbai – 400 030
+Corporate Office: APS Trust Building, Bull Temple Road, N. R. Colony, Bangalore - 560 004, India
+Tel: +91 80 6778 1999 | Fax: +91 80 2661 0972 | CIN: L72200MH1994PLC082110
+
+Website: www.sonata-software.com
+email: info@sonata-software.com
+
+
+Business Responsibility and Sustainability
+Report (BRSR)
+SECTION A General disclosure
+SECTION B Management and process disclosure
+SECTION C Principle-wise performance disclosure
+Principle 1
+
+Businesses should conduct and govern themselves with integrity and in a manner that is ethical, transparent,
+and accountable
+
+Principle 2
+
+Businesses should provide goods and services in a manner that is sustainable and safe
+
+Principle 3
+
+Businesses should respect and promote the well-being of all employees, including those in their value chains
+
+Principle 4
+
+Businesses should respect the interests of and be responsive to all its stakeholders
+
+Principle 5
+
+Businesses should respect and promote human rights
+
+Principle 6
+
+Businesses should respect and make efforts to protect and restore the environment
+
+Principle 7
+
+Businesses, when engaging in influencing public and regulatory policy, should do so in a manner that is
+responsible and transparent
+
+Principle 8
+
+Businesses should promote inclusive growth and equitable development
+
+Principle 9
+
+Businesses should engage with and provide value to their consumers in a responsible manner
+
+SECTION A: General disclosure
+I.
+
+Details of the listed entity
+1.
+
+Corporate Identity Number (CIN) of the
+Company
+
+L72200MH1994PLC082110
+
+2.
+
+Name of the Company
+
+Sonata Software Limited
+
+3.
+
+Year of Incorporation
+
+1994
+
+4.
+
+Registered office address
+
+Sonata Software Limited
+208, T V Industrial Estate, 2nd Floor, S K Ahire Marg, Worli,
+Mumbai, Maharashtra 400 030, India
+
+5.
+
+Corporate office address
+
+Sonata Software Limited
+1/4, APS Trust Building, Bull Temple Road, N. R. Colony,
+Bangalore Karnataka 560 004, India
+
+6.
+
+E-mail
+
+info@sonata-software.com
+
+7.
+
+Telephone
+
+(O) +91-80-6778 1996
+
+8.
+
+Website
+
+https://www.sonata-software.com/
+
+9.
+
+Financial year for which reporting is being done
+
+FY 2022-23
+
+10.
+
+Name of the Stock Exchange(s) where shares
+are listed
+
+• BSE Limited (BSE)
+• National Stock Exchange of India Limited (NSE)
+
+11.
+
+Paid-up Capital
+
+Rs. 14,02,12,408
+
+12.
+
+Name and contact details (telephone, email
+address) of the person for BRSR Reporting
+
+info@sonata-software.com
+
+13.
+
+Reporting boundary
+
+Consolidated
+
+Annual Report 2022-23
+
+126
+
+
+II.
+
+Product/Services
+
+14. Details of business activities (accounting for 90% of the turnover):
+S.No.
+
+Description of Main Activity
+
+Description of Business Activity
+Platform-based digital transformation,
+supporting businesses to become
+connected, open, intelligent, and scalable
+
+Information Technology Services and
+Solutions
+
+1
+
+% of Turnover of the
+entity
+
+>90% of the turnover
+
+Computer Programming consultancy and
+related activities
+
+15. Products/Services sold by the entity (accounting for 90% of the turnover):
+S.No.
+
+Product/Services
+
+NIC Code
+
+% of total turnover
+contributed
+
+1
+
+III.
+
+Computer Programming, consultancy
+and related activities
+
+72291
+
+100%
+
+Operations
+
+16. Number of locations where plants and/or operations/offices of the entity are situated:
+S.No.
+
+Location
+
+Number of plants
+
+Number of offices
+
+Total
+
+1
+
+National
+
+0
+
+10
+
+10
+
+2
+
+International
+
+0
+
+17
+
+17
+
+17. Markets served by the entity
+a.
+
+Number of locations served
+
+S.No.
+
+Number of Locations served
+
+Number
+
+1
+
+National (Number of states)
+
+7
+
+2
+
+International (Number of countries)
+
+12
+
+b.
+
+What is the contribution of exports as a percentage of the total turnover of the entity?
+Contribution of exports is 35% of total turnover of the entity.
+
+c.
+
+Briefly explain the types of customers
+Sonata has presence across various sectors that include manufacturing, retail, e-commerce, and
+pharmaceuticals with a geographic presence across America, Europe and APAC. Sonata’s focus has been
+on the following industry verticals:
+• Retail
+• ISV Independent Software Vendors (ISVs)
+• Agri Manufacturing
+• Manufacturing & Distribution
+• Travel
+• Service Industries
+• Healthcare
+• BFSI
+• Service industries
+
+Annual Report 2022-23
+
+127
+
+
+IV.
+
+Employees
+
+18. Details as at the end of Financial Year:
+a.
+
+Employees and workers (including differently abled):
+
+S.No.
+
+Particulars
+
+Total
+
+Male
+
+Female
+
+(A)
+
+No. (B)
+
+% (B/A)
+
+No. (C)
+
+% (C/A)
+
+Employees
+1.
+
+Permanent (D)
+
+5605
+
+3894
+
+69%
+
+1711
+
+31%
+
+2.
+
+Other than permanent (E)
+
+829
+
+592
+
+71%
+
+237
+
+29%
+
+3.
+
+Total employees (D+E)
+
+6434
+
+4486
+
+70%
+
+1948
+
+30%
+
+Workers
+4.
+
+Permanent (F)
+
+0
+
+0
+
+0
+
+0
+
+0
+
+5.
+
+Other than permanent (G)
+
+137
+
+121
+
+88%
+
+16
+
+12%
+
+6.
+
+Total workers (F+G)
+
+137
+
+121
+
+88%
+
+16
+
+12%
+
+b.
+
+Differently abled Employees and workers*:
+
+S.No.
+
+Particulars
+
+Total
+
+Male
+
+Female
+
+(A)
+
+No. (B)
+
+% (B/A)
+
+No. (C)
+
+% (C/A)
+
+Differently abled Employees
+1.
+
+Permanent (D)
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+2.
+
+Other than permanent (E)
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+3.
+
+Total Differently abled
+employees (D+E)
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Differently abled Workers
+4.
+
+Permanent (F)
+
+0
+
+0
+
+0
+
+0
+
+0
+
+5.
+
+Other than permanent (G)
+
+0
+
+0
+
+0
+
+0
+
+0
+
+6.
+
+Total Differently abled
+workers (F+G)
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+Not Captured
+
+* We have gender neutral and no discrimination-based employment policy, We have specially abled employees but the numbers are not captured currently.
+
+19. Participation/Inclusion/Representation of women
+Total
+
+No. and percentage of Females
+
+No. (A)
+
+No. (B)
+
+% (B/A)
+
+Board of Directors
+
+7
+
+1
+
+14.29%
+
+Key Management Personnel
+
+4
+
+1
+
+25%
+
+Annual Report 2022-23
+
+128
+
+
+20. Turnover rate for permanent employees and workers
+Category
+
+FY 2023
+Male
+(%)
+
+V.
+
+FY 2021
+
+Female
+(%)
+
+Total (%)
+
+Male (%)
+
+Female
+(%)
+
+Total (%)
+
+17%
+
+15%
+
+16%
+
+28%
+
+24%
+
+27%
+
+Not
+Applicable
+
+Not
+Applicable
+
+Not
+Applicable
+
+Not
+Applicable
+
+Not
+Applicable
+
+Not
+Applicable
+
+Permanent employees
+Permanent workers
+
+FY 2022
+
+Total (%)
+22%
+Not
+Applicable
+
+Not
+Applicable
+
+Not
+Applicable
+
+Holding, Subsidiary and Associate Companies (including Joint ventures)
+
+21. Names of holding / subsidiary / associate companies / joint ventures
+S.no. Name of the holding / subsidiary /
+associate companies / joint ventures
+
+Is it a holding/
+Subsidiary/
+Associate/ Joint
+Venture
+
+% of shares held by
+listed entity
+
+Does the entity
+participate in the Business
+Responsibility initiatives of
+the listed entity? (Yes/No)
+
+1
+
+Sonata Information Technology Limited
+
+Subsidiary
+
+100
+
+Yes
+
+2
+
+Sonata Software Solutions Limited
+
+Subsidiary
+
+100
+
+Yes
+
+3
+
+Encore IT Services Solutions Private Limited
+
+Subsidiary
+
+100
+
+Yes
+
+4
+
+Sonata Software North America Inc.
+
+Subsidiary
+
+100
+
+Yes
+
+5
+
+Sonata Software FZ LLC
+
+Subsidiary
+
+100
+
+Yes
+
+6
+
+Sonata Software GmbH
+
+Subsidiary
+
+100
+
+Yes
+
+7
+
+Sonata Europe Limited, UK
+
+Subsidiary
+
+100
+
+Yes
+
+8
+
+Sonata Software (Qatar) LLC
+
+Subsidiary
+
+49
+
+Yes
+
+9
+
+Interactive Business Information Systems Inc.
+
+Subsidiary
+
+100
+
+Yes
+
+10
+
+Sonata Australia Pty Ltd
+
+Subsidiary
+
+100
+
+Yes
+
+11
+
+Sopris Systems LLC
+
+Subsidiary
+
+100
+
+Yes
+
+12
+
+Gapbuster Ltd
+
+Subsidiary
+
+100
+
+Yes
+
+13
+
+Encore Software Services Inc.
+
+Subsidiary
+
+100
+
+Yes
+
+14
+
+Sonata Software Canada Limited
+
+Subsidiary
+
+100
+
+Yes
+
+15
+
+Gapbuster Europe Limited
+
+Subsidiary
+
+100
+
+Yes
+
+16
+
+Gapbuster Inc.
+
+Subsidiary
+
+100
+
+Yes
+
+17
+
+Gapbuster Worldwide Pty Limited
+
+Subsidiary
+
+100
+
+Yes
+
+18
+
+Gapbuster China Co. Limited
+
+Subsidiary
+
+100
+
+Yes
+
+19
+
+Gapbuster Worldwide Malaysia SDN BHD.
+
+Subsidiary
+
+100
+
+Yes
+
+20
+
+Kabushiki Kaisha Gapbuster Japan
+
+Subsidiary
+
+100
+
+Yes
+
+21
+
+Sonata Software Intercontinental Limited
+
+Subsidiary
+
+100
+
+Yes
+
+22
+
+Sonata Latin America S. de R.L. de C.V
+
+Subsidiary
+
+100
+
+Yes
+
+23
+
+Quant Systems Inc. *
+
+Subsidiary
+
+100
+
+Yes
+
+24
+
+Quant Cloud Solutions Private Limited
+
+Subsidiary
+
+100
+
+Yes
+
+25
+
+Quant Systems CRC Inc Sociedad de
+Responsabilidad Limitada*
+
+Subsidiary
+
+100
+
+Yes
+
+26
+
+Woodshed LLC*
+
+Subsidiary
+
+100
+
+Yes
+
++
+
+*
+
+^
+
+Note: the above details are as on 31 March, 2023.
+* Acquired in March 2023
++ Discontinued w.e.f 30th March, 2023
+^ Merged in November 2022
+st
+
+Annual Report 2022-23
+
+129
+
+
+VI.
+
+CSR Details
+
+22.
+i.
+
+Whether CSR is applicable as per section 135 of Companies Act, 2013:
+Yes. Sub Sections (1) to (5) of Section 135 of the Companies Act 2013 are applicable to our Company and
+are being complied as applicable.
+
+I.
+
+If yes, Turnover - INR 92,086 lakhs (as per standalone financial statements)
+
+II.
+
+Net worth - INR 55,360 lakhs
+
+VII. Transparency and disclosure compliances
+23. Complaints/grievances on any of the principles (principles 1 to 9) under the National Guidelines on
+Responsible Business Conduct (NGBRC) –
+Stakeholder
+group from
+whom?
+complaint is
+received
+
+Grievance Redressal
+Mechanism in Place
+(Yes/No)
+(If Yes, then provide
+web-link for
+grievance redress
+policy)
+
+No of
+complaints
+filed
+during the
+year
+
+No of
+complaints
+pending
+resolution at
+close of the
+year
+
+Remarks
+
+No of
+complaints
+filed during
+the year
+
+No of
+complaints
+pending
+resolution
+at close of
+the year
+
+Remarks
+
+Communities
+
+Yes, Our Third-Party
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+64
+
+Nil
+
+All com-
+
+63
+
+Nil
+
+Investors
+Shareholders
+
+Code of Conduct
+and Business ethics
+serves as grievance
+redressal where any
+
+FY 2023
+
+external stakeholder
+can report
+Employees and
+
+concerns.
+
+workers
+
+https://www.
+
+Customers
+
+sonata-software.
+com/sites/default/
+
+FY 2022
+
+All
+
+plaints
+
+complaints
+
+resolved
+
+resolved
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+files/financial-reValue Chain
+
+ports/2019-09/
+
+Partners
+
+Sonata-Third-Party-
+
+Other (please
+
+and-Business-Eth-
+
+specify)
+
+Code-of-Conductics-2016.pdf
+
+Annual Report 2022-23
+
+130
+
+
+24. Overview of the entity’s material responsible business conduct issues
+Please indicate material responsible business conduct and sustainability issues pertaining to environmental
+and social matters that present a risk or an opportunity to your business, rationale for identifying the same,
+approach to adapt or mitigate the risk along-with its financial implications, as per the following format:
+S.
+No.
+
+Material issue
+identified
+
+Is it risk or
+opportunity
+(R/O)
+
+Rationale for identifying
+the risk / opportunity
+
+In case of risk, approach
+to adapt or mitigate
+
+Financial implications of
+the risk or opportunity
+(Indicate positive or
+negative implications)
+
+1
+
+Human Capital
+Development,
+Retention &
+Labor Practice
+
+Risk
+
+Sonata is a people-focused
+and talent conscious
+enterprise and to achieve
+leadership and scalable
+growth, the Company has
+aligned competencies
+of its human capital with
+technology enablement.
+Shifts in the global trends
+towards adoption of digital
+solutions have highlighted
+skilled-labour imbalance.
+The success of our
+company largely depends
+on attracting, motivating
+and retaining highly skilled
+technology professionals.
+
+The Company deploys
+best-in-class HR
+principles and practices
+to maintain
+a strong bonding
+between the
+Management and the
+employees. Employee
+engagement is
+high, with periodic
+engagement programs
+across levels
+within the organization.
+Sonata’s emphasis on its
+DNA (Deep Nurtured
+Attributes) coupled
+with exciting rewards
+and recognition, binds
+employees
+to the Company.
+
+Positive:
+Improves people
+performance, experience
+and has a direct impact
+on the Company’s
+growth and customer
+satisfaction.
+
+2
+
+Corporate
+Governance &
+Business Ethics
+
+Risk and
+Opportunity
+
+Sonata Software Limited
+is committed to good
+Corporate Governance. The
+fundamental objective is
+“enhancement of the longterm shareholder value
+while at the same time
+protecting
+the interests of other
+stakeholders without
+compromising on
+compliances of any
+laws and regulations. As
+regulations get stringent
+with time, we want to
+be prepared for future
+requirements while
+constantly reviewing our
+governance practices.
+
+We have policies,
+processes, and
+systems to practice
+our philosophy on
+Corporate Governance.
+Policies are reviewed on
+a periodical basis
+
+Negative: Incorporating
+policies and practices
+to ensure good
+governance enhances
+stakeholder trust in the
+organization.
+
+3
+
+Privacy
+Protection &
+Cybersecurity
+
+Risk
+
+Expansion of company
+operations and remote
+working could lead to
+increase in data breaches.
+Effective management
+is essential to follow
+regulations across the
+globe and maintain
+reputation among clients.
+We may incur financial
+liabilities if there are
+privacy breaches and
+incidents get reported.
+
+We completed the new
+certification audits of
+Information Security
+Management System
+as per ISO 27001
+standard and Service
+Management System as
+per ISO20000 Standard
+and added these
+new certifications
+for delivering Cloud
+Management and
+Support services.
+
+Negative: these
+incidents can
+lead to regulatory
+and reputational
+implications.
+
+Annual Report 2022-23
+
+131
+
+
+S.
+No.
+
+Material issue
+identified
+
+Is it risk or
+opportunity
+(R/O)
+
+Rationale for identifying
+the risk / opportunity
+
+In case of risk, approach
+to adapt or mitigate
+
+Financial implications of
+the risk or opportunity
+(Indicate positive or
+negative implications)
+
+4
+
+Climate Change
+(Climate Risk &
+GHG Emissions)
+
+Risk and
+Opportunity
+
+Climate Change
+risks are increasingly
+affecting our operations
+and profitability. The
+probability of carbon taxes
+in the coming years can
+impact our expanding
+opportunities.
+Initial investment for
+transitioning to low-carbon
+economy may be higher
+but long-term cost benefits
+will materialize through
+use of renewable energy
+and energy efficiency
+measures. We can also
+drive our revenue from
+providing climate-related
+technologies and services.
+
+Sonata has successfully
+implemented energy
+efficiency and emission
+reduction initiatives. It
+has helped
+Sonata in reducing
+operational costs as well
+as reducing our carbon
+footprint. Furthermore,
+we want to transition to
+Renewable Energy and
+become Carbon Neutral
+by 2030 to eliminate
+dependability on Grid
+energy.
+
+Positive: Financial
+implication can be
+high initially owing to
+increased operating
+costs in meeting the
+environmental standards
+but provides scope to
+stay competitive and
+capitalize on shifting
+preferences.
+
+5
+
+Customer
+Relationship
+Management
+
+Opportunity
+
+Customer relationships are
+central to our organization.
+Our ability to grow our
+customer base depends
+on the pace at which
+organizations digitally
+transform. Our strong
+digital services have
+been at the forefront
+delivering the business
+transformations for
+customers, through
+thought leadership,
+customer centricity, and
+execution excellence. To
+keep up with the changing
+consumer
+demand, we have now
+adopted bots or virtual
+assistants. This
+is likely to create huge
+growth opportunities for
+the market. The
+pandemic has created
+dynamic purchasing
+patterns of consumers
+and thus, major players in
+the market are developing
+ingenious
+solutions to cater this
+changing demand.
+
+The Platformation
+offering has
+now matured over the
+past five years.
+The offerings range
+from consulting on
+platform alignment to
+Platformation,
+building, deploying, and
+managing
+platforms. The services
+span the whole
+technology
+stack: cloud services modernization,
+native development,
+platform
+engineering, data and
+analytics data modernization,
+creating data
+infrastructure on the
+cloud, insights
+using AI/ML, and
+implementing
+cloud SaaS platforms to
+improve core
+business processes
+
+Positive: Our customer
+relationships,
+stakeholder
+engagement, and
+proprietary tools to
+ensure faster time to
+market and cost
+savings and agile
+delivery have helped us
+acquire new customers
+and retain existing
+clients.
+
+Annual Report 2022-23
+
+132
+
+
+S.
+No.
+
+Material issue
+identified
+
+Is it risk or
+opportunity
+(R/O)
+
+Rationale for identifying
+the risk / opportunity
+
+In case of risk, approach
+to adapt or mitigate
+
+Financial implications of
+the risk or opportunity
+(Indicate positive or
+negative implications)
+
+6
+
+Human Rights
+and Health &
+Safety
+
+Opportunity
+
+Health and Safety
+of employees &
+Stakeholders associated
+with organization is a key
+ESG issue, especially in
+this pandemic scenario,
+organizations taking
+care of its employee w.r.t
+COVID assistance, Mental
+health & general health
+gain trust among clients
+& customers. Creating
+a safe & healthy work
+environment negates
+regulatory issues & proves
+beneficial to company’s
+productivity
+
+Sonata has helped
+its employees during
+COVID pandemic, with
+regard to assistance
+during hospitalization,
+vaccination &
+ambulance. Sonata is
+also finalizing its EHS
+policy for offices which
+will consider Safety of
+workers at workplace
+
+Positive: Significant
+interventions for
+employee engagement,
+trainings and grievance
+redressal mechanisms
+in place have helped in
+employee retention.
+
+7
+
+Corporate
+citizenship &
+Philanthropy
+
+Opportunity
+
+Sonata Software works
+towards enhancing value
+creation in the society and
+in the community in which
+it operates,
+through its services,
+conduct & initiatives, to
+promote sustained growth
+in the society and community around it along with
+environmental concern.
+
+Sonata believes in
+driving its community
+wellbeing initiative
+through a rigorous
+mechanism and
+strategy. With help
+of NGO partners
+who are working on
+various community
+wellbeing aspects,
+we cater to society.
+Robust review across
+levels from leadership
+to management
+levels helps in early
+identification of gaps
+and resolution
+
+Positive: Impact and
+positive outcome of
+our initiatives will help
+in improved trust and
+credibility.
+
+8
+
+Risk and Crisis
+Management
+
+Risk
+
+We are exposed to a
+variety of risks; financial,
+business and climate
+change risks. Our business
+may be adversely impacted
+by unforeseen economic
+reforms, unfavorable
+currency fluctuations,
+increasing competition,
+and regulations across
+regions.
+
+Our Company’s Risk
+Management practice
+seeks to sustain the
+long-term vision
+and mission of
+our Company. It
+continuously
+evaluates the various
+business risks and seeks
+to review and upgrade
+its risk management
+process. Our
+Board constantly
+formulates strategies
+directed
+at mitigating these risks
+which get implemented
+at the Executive
+Management level and
+a regular update is
+provided to the Board.
+
+Negative: Various risks
+can have negative
+financial implications.
+
+Annual Report 2022-23
+
+133
+
+
+S.
+No.
+
+Material issue
+identified
+
+Is it risk or
+opportunity
+(R/O)
+
+Rationale for identifying
+the risk / opportunity
+
+In case of risk, approach
+to adapt or mitigate
+
+Financial implications of
+the risk or opportunity
+(Indicate positive or
+negative implications)
+
+9
+
+Innovation
+Management
+
+Opportunity
+
+At Sonata, we have
+a strong culture of
+innovation, our workforce,
+research, and testing
+facilities have enabled us
+to expand the range of our
+offerings to customers and
+improve the
+delivery of our software
+platform and services.
+We customize it further to
+meet requirements from
+our clients across range of
+industries, geographies,
+and service or technical
+requirements.
+
+Sonata Software
+launched two flagship
+events in FY 22-23:
+• Tech Fest: An event
+showcasing the best
+in class solutions that
+we have provided
+to our clients and
+prospects. A display
+of technical process
+and execution
+capabilities of Sonata
+• Sonata Spark:
+To encourage
+technology talent at
+Sonata to innovate
+for client success and
+identify solutions that
+can be incubated for
+growth.
+We recognized
+innopreneurship
+through funding
+(Series A, B, C), cash
+prizes, publications/
+applications for
+patents and an
+opportunity to get
+showcased in Sonata
+CEC (Customer
+Experience Centre).
+
+Positive
+
+10
+
+Resource
+Management
+(Water & Waste)
+
+Opportunity
+
+Resource efficiency
+is an opportunity for
+Sonata to improve
+process efficiency while
+minimizing environmental
+damage. The solutions
+we have adopted enables
+significant cost savings
+and positive impact on our
+surroundings.
+
+Following our few
+initiatives, we have in
+place:
+• Deployment of
+energy-efficient
+computers and
+sophisticated
+office automation,
+installation of sensors
+and energy meters
+for closed monitoring
+of AHU run hours on
+daily basis.
+• Implemented
+new technologybased systems for
+washroom water
+management named
+HUIDA where we will
+be using only 1 to
+1.5 Liters for flushing
+and installed water
+aerators to the taps.
+
+Positive: Financial
+implications are positive
+resulting from various
+cost saving measures.
+
+Annual Report 2022-23
+
+134
+
+
+S.
+No.
+
+Material issue
+identified
+
+Is it risk or
+opportunity
+(R/O)
+
+Rationale for identifying
+the risk / opportunity
+
+In case of risk, approach
+to adapt or mitigate
+
+Financial implications of
+the risk or opportunity
+(Indicate positive or
+negative implications)
+
+11
+
+Supply Chain
+Management
+
+Risk and
+Opportunity
+
+Sonata has various
+suppliers who cater to
+our services & products.
+There is an increasing
+need around public
+disclosure and clients are
+demanding us on supplier
+assessment in terms of
+their ESG performance.
+We are expected to
+onboard suppliers who are
+doing sustainably better,
+evaluate their performance
+using ESG indicators. Our
+business is affected by the
+performance supplier’s
+business, and we need to
+be diligent in Sustainable
+Procurement and Sourcing
+to carefully navigate supply
+chain issues.
+
+Sonata is integrating
+ESG indicators for the
+purpose of screening
+suppliers at the time of
+onboarding in addition
+to cost and quality. It is
+a positive step towards
+inculcating sustainability
+across the value chain
+and help our business in
+sourcing Sustainably.
+
+Positive:
+Having a structured
+approach to embed
+sustainability across the
+value chain will help us
+mitigate supply chain
+risks and disruptions.
+
+SECTION B: Management and process disclosures
+1.
+
+Policy and Management processes
+Points
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+1. (a) Whether your entity’s policy/policies cover
+each principle and its core elements of the
+NGRBCs. (Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+1 (b) Has the policy been approved by the Board?
+(Yes/No) *
+
+Y
+
+N
+
+N
+
+Y
+
+N
+
+N
+
+N
+
+Y
+
+Y
+
+1 (c) Web Link of the Policies, if available
+P1
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2019-09/Sonata_Vigil_Mechanism.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2019-09/Code-of-Conduct-for-Directors-andSenior-Management-Employee.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/code_of_business_conductethics.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2019-09/Sonata-Third-Party-Code-ofConduct-and-Business-Ethics-2016.pdf
+
+P2
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/code_of_business_conductethics.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/coc_supplier_ve.pdf
+
+P3
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/human_rights_policy.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/dei_policy.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/ehs_policy.pdf
+
+P4
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2021-08/corporate-social-responsibilty-policy.
+pdf
+https://www.sonata-software.com/privacy-policy
+
+Annual Report 2022-23
+
+135
+
+
+Points
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+P5
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/human_rights_policy.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/dei_policy.pdf
+
+P6
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/sustainability_policy.pdf
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/ehs_policy.pdf
+
+P7
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/code_of_business_conductethics.pdf
+https://www.sonata-software.com/about-us/investor-relations/corporate-governance
+
+P8
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2021-08/corporate-social-responsibilty-policy.
+pdf
+https://www.sonata-software.com/about-us/investor-relations/corporate-governance
+
+P9
+
+https://www.sonata-software.com/sites/default/files/financial-reports/2021-08/corporate-social-responsibilty-policy.
+pdf
+https://www.sonata-software.com/about-us/investor-relations/corporate-governance
+
+2.
+
+Whether the entity has translated the policy
+into procedures. (Yes / No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+3
+
+Do the enlisted policies extend to your value
+chain partners? (Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+4
+
+Name of the national and international codes/certifications/labels/ standards
+(e.g., Forest Stewardship Council, Fairtrade,
+Rainforest Alliance, Trustee) standards (e.g.
+SA 8000, OHSAS, ISO, BIS) adopted by your
+entity and mapped to each principle.
+
+5
+
+Specific commitments, goals and targets set We have set the following targets under the E, S and G pillars:
+by the entity with defined timelines, if any.
+Environment:
+• Reduce energy intensity by 5% Year on Year (YOY) with FY 2023 as
+baseline
+• TCFD Reporting and Risk assessment.
+• SbTi Commitment by FY 2024
+Social:
+• Human Rights Due Diligence
+• Audit/Assessment of 10% Tier-1 suppliers by FY 2024, to be gradually increased on Y-O-Y basis
+Governance:
+• Become UNGC Signatory by FY 2024
+• Setup Sustainability Council by FY 2024 which shall review the ESG
+progress periodically
+
+6
+
+Performance of the entity against the specif- We have an ESG Vision in place that covers five thematic areas namely
+Climate Change, Human Capital Development & Retention, Labour
+ic commitments, goals and targets alongPractice Indicators, Customer Relationship Management, Human
+with reasons in case the same are not met.
+Rights & Health and Safety. We have set targets and target year under
+each of these areas and will begin to track progress against each target from the following year.
+
+a.
+b.
+c.
+d.
+
+ISO 9001: 2015 for Quality management system.
+ISO 20000-1 for Information Security Management System
+ISO 27001 for Information Security Management System
+IGBC Platinum Rating – Green Interior Rating System for Sonata
+Software Solutions Limited (Subsidiary of Sonata Software Limited)
+e. CMMI- Best Practices for Product Engineering Development and
+Quality for ensuring predictable outcomes and driving continuous
+improvement
+f. Azure Expert Managed Service Provider: Microsoft Certification
+demonstrating the technical capabilities in the Microsoft Cloud
+Partner Program.
+g. 3rd Party Assurance for Greenhouse Gas Emissions Scope1,2,3.
+
+* All listed policies are approved either by Board or Leadership group reporting to the Board
+
+Annual Report 2022-23
+
+136
+
+
+Governance, leadership and oversight
+7.
+
+Statement by director responsible for the business responsibility report, highlighting ESG related
+challenges, targets and achievements (listed entity has flexibility regarding the placement of this
+disclosure)
+At Sonata, we remain steadfast in our resolve to conduct business as an environmentally and socially
+responsible corporate citizen. As a result, environmental, social and governance measures are an integral
+part of our own operations and that of the partners/vendors/suppliers with whom we work. In spite of
+the complexities involved in sensitizing and upscaling the suppliers/vendors to establish and adhere to
+ESG measures in their operations, we are committed to partner with them to raise awareness and build
+capacity. Towards that end, Sonata provides training and capacity building for Suppliers on ESG and
+Sustainable Procurement and has set a target to provide training for 30% of Tier-1 suppliers on ESG best
+practices and undertake audits of 10% of Tier-1 suppliers by FY 2024. As part of our ESG Vision, we have set
+targets against our material issues under E, S and G pillars. We continue to enhance our data management
+systems to keep track of the progress we make against each target and communicate to our stakeholders.
+Samir Dhir
+Managing Director & CEO
+
+8.
+
+Details of the highest authority responsible for implementation and oversight of the Business
+Responsibility policy (ies).
+Board level Corporate Social Responsibility (CSR) Committee is responsible for implementation and
+oversight of the Business Responsibility policy.
+
+9.
+
+Does the entity have a specified Committee of the Board/ Director responsible for decision making
+on sustainability related issues? (Yes / No). If yes, provide details.
+Yes, the Corporate Social Responsibility (CSR) Committee of the Board is also responsible for sustainability
+related issues. The said Committee comprises of 4 members in which the Chairperson is a Women
+Independent Director. The Committee meets at least 4 times in a financial year to discuss on CSR/
+Sustainability related matters.
+
+10. Details of Review of NGRBCs by the Company
+Subject for Review
+
+a.
+
+Indicate whether review was undertaken by Director /
+Committee of the Board/ Any other Committee
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+1
+
+Performance against above policies and follow
+up action
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+2
+
+Compliance with statutory requirements of
+relevance to the principles, and rectification of
+any non-compliances
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Subject for Review
+
+b.
+
+Frequency (Annually/ Half yearly/ Quarterly/ Any other – please
+specify)
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+1
+
+Performance against above policies and follow
+up action
+
+Annually
+
+2
+
+Compliance with statutory requirements
+of relevance to the principles, and the
+rectification of any non-compliances
+
+Annually
+
+Annual Report 2022-23
+
+P6
+
+P7
+
+P8
+
+P9
+
+137
+
+
+11. Has the entity carried out independent assessment/ evaluation of the working of its policies by an
+external agency? (Yes/No). If yes, provide name of the agency.
+The Policies and procedures are reviewed by external consultants to adopt best practices are followed.
+12. If answer to question (1) above is “No” i.e. not all Principles are covered by a policy, reasons to be
+stated
+Not Applicable
+
+SECTION C: Principle-wise performance disclosure
+Principle 1: Businesses should conduct and govern themselves with integrity, and in a manner that is
+Ethical, Transparent and Accountable.
+ESSENTIAL INDICATORS
+1.
+
+Percentage coverage by training and awareness programmes on any of the Principles during the
+financial year
+Segment
+
+Total number
+of training
+& awareness
+programmes held
+
+Topics / principles covered under the
+training
+
+% age of persons
+in respective
+category covered
+by the awareness
+programmes
+
+1
+
+Board of Directors
+
+2 Training sessions
+(Yearly)
+
+As part of annual strategy planning
+process, the Company had organized
+the familiarization programme to its
+Independent Directors
+
+100%
+
+2
+
+Key Managerial Personnel
+
+2
+
+Business development, ESG Risks and
+material issues including Environment,
+Climate change, emissions, Human rights,
+Diversity and inclusion, Governance,
+Ethics, Risk management, Supply chain etc.
+
+50%
+
+3
+
+Employees
+
+556
+
+Technical: Azure, AWS, Dynamics, Power
+Apps, Automate, Agile, Microservices,
+Angular, React, Full stack for all
+competencies.
+Non-Technical: ESG, POSH, Information
+Security, EHS.
+
+4
+
+Workers
+
+2
+
+ESG Awareness, EHS Office safety
+
+S.No
+
+2.
+
+Technical
+Training 42%
+Non-Technical:
+87%
+
+100%
+
+Details of fines / penalties / punishment / award / compounding fees / settlement amount paid in
+proceedings (by the entity or by its directors / KMPs) with regulators/ law enforcement agencies/
+judicial institutions in FY 2023
+No material monetary & non-monetary fines/penalties were paid in FY 2023.
+
+3.
+
+Of the instances disclosed in Question 2 above, details of the Appeal / Revision preferred in cases
+where monetary or nonmonetary action has been appealed
+Not Applicable
+
+4.
+
+Does the entity have an anti-corruption policy or antibribery policy? If yes, provide details in brief
+and if available, provide a web-link to the policy.
+Yes. Our Code of Business Conduct and Ethics complies with the legal requirements of applicable laws
+and regulations, including anti-bribery, anti-corruption and ethical handling of conflicts of interest.
+
+Annual Report 2022-23
+
+138
+
+
+Additionally, we also have an Anti-Corruption Policy in place that applies to all individuals working for all
+affiliates, subsidiaries, and joint ventures across all levels. It is available internal intranet portal.
+Web link- https://www.sonata-software.com/sites/default/files/financial-reports/2023-05/code_of_
+business_conductethics.pdf
+5.
+
+Number of Directors / KMPs / Employees against whom disciplinary action was taken by any law
+enforcement agency for the charges of bribery / corruption
+Segment
+
+FY 2023
+
+FY 2022
+
+1
+
+Directors
+
+Nil
+
+Nil
+
+2
+
+KMPs
+
+Nil
+
+Nil
+
+3
+
+Employees
+
+Nil
+
+Nil
+
+4
+
+Workers
+
+Nil
+
+Nil
+
+6.
+
+Details of complaints with regard to conflict of interest
+Segment
+
+FY 2023
+
+FY 2022
+
+Number
+
+Remarks
+
+Number
+
+Remarks
+
+1
+
+Number of complaints received in
+relation to issues of Conflict of Interest
+of the Directors
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+2
+
+Number of complaints received in
+relation to issues of Conflict of Interest
+of the KMPs
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+7.
+
+Provide details of any corrective action taken or underway on issues related to fines / penalties /
+action taken by regulators / law enforcement agencies / judicial institutions, on cases of corruption
+and conflicts of interest.
+Nil
+
+LEADERSHIP INDICATORS
+1.
+
+Awareness programmes conducted for value chain partners on any of the principles during the
+financial year:
+
+Total number of awareness
+programmes held
+3
+
+2.
+
+Topics / principles covered under the
+training
+
+% of value chain partners covered (by
+value of business done with such partners) under the awareness programmes
+
+Environmental, Health, Safety, Office
+Safety, Safe Driving, ESG, Sustainable
+procurement
+
+4.0%
+
+Does the entity have processes in place to avoid/ manage conflict of interests involving members of
+the Board? (Yes/No) If yes, provide details of the same.
+The entity has Code of Conduct for Directors and Senior Management Employees which includes ‘conflict
+of interests’ as one of the dimensions and all the Directors on the Boards and Senior Management
+Personnel affirm compliance with the Code of Conduct annually.						
+			
+
+Annual Report 2022-23
+
+139
+
+

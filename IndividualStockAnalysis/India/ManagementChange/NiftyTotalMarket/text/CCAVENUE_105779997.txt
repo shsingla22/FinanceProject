@@ -1,0 +1,149 @@
+March 11, 2024
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai - 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza,
+Bandra Kurla Complex,
+Bandra (East),
+Mumbai - 400 051
+
+Company Code No.: 539807
+
+Company Symbol: INFIBEAM
+
+Dear Sir / Madam,
+Sub: Press Release
+In compliance with SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are
+pleased to enclose a copy of Press Release titled “Infibeam Avenues Ltd Launches THEIA: A
+Pioneering Video AI Developer Platform For Transforming Business Operations”, issued by the
+Company.
+The above information is also available on the website of the Company at www.ia.ooo.
+Kindly take the same on your records.
+Thanking you,
+Yours faithfully,
+For Infibeam Avenues Limited
+signed by
+SHYAMA Digitally
+SHYAMAL TRIVEDI
+Date: 2024.03.11
+L TRIVEDI 09:33:17 +05'30'
+
+Shyamal Trivedi
+Sr. Vice President & Company Secretary
+Encl.: As above
+
+INFIBEAM AVENUES LIMITED
+Regd. Office: 28th Floor, GIFT Two Building, Block No. 56, Road-5C, Zone-5, GIFT CITY, Gandhinagar,
+Taluka & District - Gandhinagar – 382 355, CIN: L64203GJ2010PLC061366
+Tel: +91 79 67772204 | Fax: +91 79 67772205 | Email: ir@ia.ooo | Website: www.ia.ooo
+
+
+Media Release
+Infibeam Avenues Ltd Launches THEIA:
+A Pioneering Video AI Developer Platform For
+Transforming Business Operations
+Gandhinagar, March 11, 2024 – Infibeam Avenues Ltd, a listed AI-powered fintech company,
+announces the unveiling of its ground-breaking Artificial Intelligence (AI) product, THEIA – a
+pioneering Video AI Developer Platform. This state-of-the-art video AI platform is poised to
+revolutionise the way business organisations, institutions, and governments leverage artificial
+intelligence for enhanced productivity and efficiency.
+THEIA is designed to cater to a diverse range of industries, where advanced video AI analysis
+capabilities transcend traditional boundaries. This is a pioneering and versatile video AI platform that
+empowers organizations to harness the power of AI video analysis for applications in areas such as
+sports analytics, media optimisation, traffic management, crowd control, insurance claims
+processing, optimization of manufacturing units, retail stores and other industries as well as
+government applications.
+"We are thrilled to announce one of the World's First Video AI Developer Platform – THEIA, set to
+revolutionise the utilisation of video (CCTV) data. Beyond security, videos will now serve as powerful
+tools for enhancing productivity, workforce efficiency, and decision-making across businesses,
+government entities, and organizations. The era of video data transformation has begun," said Mr.
+Rajesh Kumar SA, CEO of Phronetic.AI, an artificial intelligence business unit of Infibeam Avenues
+Ltd.
+Infibeam’s THEIA plays a crucial role of providing a platform that works as a “framework” designed
+to provide advanced object detection and classification capabilities, model training, video processing
+by using the vast pool of (organization's) video data. The platform is sector agnostic, and its cuttingedge technology will revolutionise business processes, providing valuable insights for informed
+decision-making for organisation’s top decision makers. (Video explaining THEIA platform video
+analysis - https://www.phronetic.ai/platforms/theia )
+"Recent advancements in AI have enabled businesses to extract crucial insights from unstructured
+data, including natural language, images, and audio. As we continue to push the boundaries of AI,
+the next significant milestone is video understanding. New multimodal AI models are demonstrating
+this capability remarkably well. Harnessing the latent information within videos has the potential to
+optimize processes, streamline operations, and bring about unprecedented efficiency
+improvements. While existing AI development platforms on the market predominantly focus on text,
+images, and audio, none have successfully addressed the unique challenges posed by videos. We aim
+to be pioneers in this field and with this first mover advantage, we expect to capture a major market
+share in this burgeoning video AI market globally,” added Mr. Rajesh Kumar SA.
+Recognizing the increasing value of visual data, Infibeam Avenues Ltd predicts a paradigm shift in
+decision-making and problem-solving within industries. With over 1 billion CCTV cameras globally
+capturing video data, there is a need to move beyond forensic use by proactively leveraging this
+wealth of information (video data) for business optimization.
+1
+
+
+"We're here to change the game, enabling organizations to use video data for business purposes and
+not just forensics," said Mr. Vishal Mehta, Chairman and Managing Director, Infibeam Avenues Ltd.
+THEIA platform is equipped with advanced artificial intelligence capabilities to create a video AI
+application and exposes the same via simple interfaces to the developers.
+The platform solves 3 major pain points for developers –
+Firstly, selecting key frames of a video stream is tough. THEIA’s video processing module uses inhouse AI models to select the most relevant key frames.
+Secondly, in the recent past there has been an explosion of AI models, and choosing the right set of
+models from these pools of expert models is a major pain point. THEIA solves it with autonomous AI
+Agents (a precursor to Artificial General Intelligence) that do effective model orchestration and select
+the right set of expert models to solve a particular problem.
+Thirdly, it is non-trivial to visualize processed video and extract usable numerical/textual information
+such that it can be plugged into analytical frameworks. THEIA’s video understanding module
+provides a standard output interface such that any downstream application can consume this data
+and build on top of it.
+Benefits for App Developers: For developers, the THEIA platform is easy to use, where any App
+Developer, whether working independently or for an organization, company, or government, can
+leverage/use the platform with basic knowledge of analytics, coding, or python. The platform
+supports natural language coding, allowing developers to create applications (App) using everyday
+conversational language (natural language).
+THEIA – is an ideal solution for organizations, companies, and governments prioritizing data security
+and autonomy. Perfect for those steering clear of third-party tech players. With THEIA, organizations
+can empower semi-skilled tech developers to craft applications using everyday conversational
+language. THEIA provides a secure environment for developing video streaming apps, keeping
+sensitive data under tight control. Enjoy swift and straightforward development and deployment for
+the organizations, coupled with continuous learning and upgrading capabilities. THEIA is key to
+enhanced application efficiency, providing a seamless and secure experience.
+Benefits for Experts to monetise: For Experts (like Data scientists and Machine Learning (ML)
+experts), the THEIA allows them to create proprietary AI models effortlessly. These Experts can
+monetise by allowing App Developers from various sectors to build applications (Apps using their
+proprietary models.
+The platform not only addresses the needs of App Developers (working with
+organisation/businesses) but also fosters collaboration between Experts and Developers, creating a
+dynamic ecosystem for Video AI innovation.
+Six-week Red Teaming: Infibeam Avenues Ltd’s Phronetic.AI initiated a six-week open invitation for
+Red Teaming on its groundbreaking platform. This initiative invites App Developers and Experts to
+explore and utilize the platform, providing invaluable feedback that will contribute to its refinement
+and enhancement. The company expects to open the platform for organizational subscriptions by
+the end of the first quarter of the fiscal year 2024-25.
+
+2
+
+
+About Infibeam Avenues Limited:
+Infibeam Avenues Ltd. is one of the leading global AI- powered fintech company offering comprehensive digital
+payment solutions, Artificial Intelligence (AI) solutions and enterprise software platforms to businesses and
+governments across industry verticals. The company's payment infrastructure solution includes acquiring and issuing
+solutions and offering infrastructure for banks. The core Payment Gateway (PG) business provides over 200 plus
+payment options to the merchants allowing them to accept payments through website and mobile devices in 27
+international currencies. Infibeam Avenues' enterprise software platform hosts India's largest online marketplace for
+government procurement. The company processed transaction worth INR 4.5 trillion (US$ 54 billion) in FY23.
+Company currently has over 10 million plus clients across digital payments and enterprise software platforms. The
+company's vast clientele includes merchants, enterprises, corporations, governments, and financial institutions in both
+domestic (India) as well as international markets. Infibeam Avenues' international operations are based in the United
+Arab Emirates, Kingdom of Saudi Arabia, Australia, and the United States of America. We also have business
+presence in Oman working with three of the largest banks in the country.
+For further press queries please email or call
+Vishal Dutta | (M) +91 9924387860, vishal.dutta@ia.ooo
+
+For more information on the company, please go to,
+www.ia.ooo, www.phronetic.ai and www.ccavenue.com
+
+3
+
+

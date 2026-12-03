@@ -1,0 +1,224 @@
+PFL/2023
+
+March 01, 2023
+
+To
+BSE Ltd.
+Floor No. 25,
+Phiroze Jeejeebhoy Tower,
+Dalal Street,
+Mumbai – 400 001
+
+National Stock Exchange of India Ltd.,
+“Exchange Plaza”,
+Bandra-Kurla Complex,
+Bandra (E),
+Mumbai – 400 051
+
+BSE Scrip Code: 500368
+
+NSE Symbol: PATANJALI
+
+Dear Sir/Madam,
+Sub.: Details of Equity Shares Re-materialized/De-materialized during the month of
+February, 2023
+Kindly find enclosed herewith the detail of equity shares re-materialized/ dematerialized with
+National Securities Depository Limited (NSDL) and Central Depository Services (India) Limited
+(CDSL) during the month of February, 2023, for your records.
+
+Thanking you,
+For Patanjali Foods Limited
+(Formerly known as Ruchi Soya Industries Limited)
+signed
+Ramji Digitally
+by Ramji Lal
+Gupta
+Lal
+Date:
+2023.03.01
+Gupta 15:56:35 +05'30'
+
+Ramji Lal Gupta
+Company Secretary
+Encl.: As above
+
+Regd. Office : 616, Tulsiani Chambers, Nariman Point, Mumbai – 400021, Maharashtra
+Phone : 022 22828172/69061600, E-mail : corporate@patanjalifoods.co.in, www.patanjalifoods.com
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 01/03/2023
+
+REGISTER OF DEMAT REQUESTS (NSDL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO. DP ID. CLIENT ID
+QTY-RECD S.NO. FOLIO CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS
+QTY-DEMT
+S.NO. RECT.DATE
+DR DATE FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------232 28/02/2023 10000000575054 IN301549 61617494
+30
+1
+166
+11131142
+30
+1 24/02/2023
+22/02/2023 00002521
+ALBERT REBELLO
+-----------------------------------------------------------------------------------------------------------------------------------233 28/02/2023 10000000575053 IN301549 63668568
+25
+1
+1627
+114637114661
+25
+2 24/02/2023
+22/02/2023 00002555
+BANI PERSHAD
+-----------------------------------------------------------------------------------------------------------------------------------234 28/02/2023 10000000575853 IN301549 65860040
+4
+1
+2283
+118990118993
+4
+3 28/02/2023
+24/02/2023 00002410
+VINITA SURESH CHAMARIA
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+3
+
+No. of Inward Certificates
+
+:
+
+3
+
+Shr/Deb in Deed
+
+:
+
+59
+
+Shr/Deb in Cert Entered
+
+:
+
+59
+
+====================================================================================================================================
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 01/03/2023
+
+REGISTER OF DEMAT REQUESTS (CDSL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO.
+DP ID CLIENT ID
+QTY-RECD S.NO. FOLIO
+CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS QTY-DEMT
+S.NO. RECT.DATE
+DR DATE
+FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------120 09/02/2023
+10620174
+81601 1208160112864423
+5
+1
+2196
+118447118451
+5
+1 04/02/2023 27/01/2023
+00002319
+S MANMEET SINGH SACHDEV
+-----------------------------------------------------------------------------------------------------------------------------------121 28/02/2023
+10633237
+12101 1201210100003692
+2
+1
+2067
+117540117541
+2
+2 17/02/2023 08/02/2023
+00002185
+SHASHI MAHESHWARI
+CHANDRA PRAKASH LADDHA
+-----------------------------------------------------------------------------------------------------------------------------------122 28/02/2023
+10645333
+35000 1203500001938669
+9
+1
+827
+108952108960
+9
+3 17/02/2023 15/02/2023
+00000892
+MRS DIVYA EMMANUEL PARMAR
+DAVIND EMMANUEL CHRISTIAN
+EMMANUEL D PARMAR
+-----------------------------------------------------------------------------------------------------------------------------------123 28/02/2023
+10654840
+35000 1203500001938669
+9
+1
+785
+108703108711
+9
+4 25/02/2023 22/02/2023
+00000847
+MR DAVID EMMANUEL CHRISTIAN
+DIVYA EMMANUEL PARMAR
+EMMANUEL D PARMAR
+-----------------------------------------------------------------------------------------------------------------------------------124 28/02/2023
+10658924
+47200 1204720000761081
+2
+1
+1967
+116934116935
+2
+5 28/02/2023 24/02/2023
+00002556
+PADAM KUMAR GUPTA
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+5
+
+
+No. of Inward Certificates
+
+:
+
+5
+
+Shr/Deb in Deed
+
+:
+
+27
+
+Shr/Deb in Cert Entered
+
+:
+
+27
+
+====================================================================================================================================
+
+

@@ -1,0 +1,2572 @@
+IJharti
+October 31, 2023
+National Stock Exchange of India Limited
+Exchange Plaza, C-1 Block G
+Sandra Kurla Complex, Sandra (E)
+Mumbai - 400051, India
+Symbol: BHARTIARTL/ AIRTELPP
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street, Mumbai - 400001, India
+Scrip Code: 532454/ 890157
+Sub: Financial results for the second quarter (Q2) and six months ended
+September 30, 2023
+Dear Sir/ Madam,
+In compliance with Regulations 30 and 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, we are enclosing herewith the following
+for the second quarter (Q2) and six months ended September 30, 2023:
+► Audited consolidated financial results as per Ind AS
+► Audited standalone financial results as per Ind AS
+► Auditor's reports
+The above financial results have been reviewed by the Audit Committee in its meeting
+held on Tuesday, October 31, 2023 and based on its recommendation, approved by the
+Board of Directors at its meeting held Tuesday, October 31, 2023. The Board meeting
+commenced at 1ST 0800 Hrs and is still in progress.
+Thanking you,
+Sincerely yours,
+For Bharti Airtel Limited
+
+�'""'�
+
+\�-
+
+� Rohit Kn an ITi't •
+Dy. Company Secretary & Compliance Officer
+
+Bharti Airtel Limited
+(a Bharti Enterprise)
+Regd. Office: Airtel Center, Plot No. 16. Udyog Vlhar. Phase-IV. Gurugram - 122015, India
+Corporate Office: Bharti Crescent. 1, Nelson Mandela Road, Vasant Kun], Phase II. New Oelhi-110 070, India
+T.: +91-124-4222222, F.: +91-124-4248063, Email Id: compliance.omcer@bharti,ln, www.alrtel.in
+CIN: L74899HR1995PLC095967
+
+
+airtel
+
+Bharti Airtel Limited
+CIN: L74899HR1995PLC095967
+Registered Office: Airtel Center, Plot no. 16, Udyog Vihar, Phase IV, Gurugram - 122015, India
+T.: +91-124-4222222, F.: +91-124-4248063, Email id: compliance.officer@bharti.in
+Statement of Audited Consolidated Financial Results for the quarter and six months ended September 30, 2023
+(Rs. ln Ml IllMs· exce1t oer share data'
+
+Quarter ended
+Particulars
+
+Income
+Revenue from operations
+Other income
+Expenses
+Network operating expenses
+Access charges
+License fee / Spectrum charges
+Employee benefits expense
+Sales and marketing expenses
+Other expenses
+Profit before depreciation, amortisation, finance costs, share of profit/ loss of associates
+and joint ventures, exceptional items and tax
+
+Previous year
+ended
+September
+March
+31 2023
+30 2022
+Audited
+Audited
+
+Six months ended
+
+September
+30. 2023
+.Audited
+
+June
+30. 2023
+Audited
+
+September
+30 2022
+Audited
+
+September
+30 2023
+Audited
+
+370,438
+3,304
+
+374,400
+3,483
+
+345,268
+2,019
+
+744,838
+6 787
+
+673,314
+3,941
+
+1,391,448
+9,366
+
+373,742
+
+377,883
+
+347,287
+
+751,625
+
+677,2SS
+
+1,400,814
+
+74,240
+18,144
+29,643
+13,790
+19,590
+19,894
+
+74,036
+19,972
+29,403
+12,572
+20,596
+21,836
+
+71,303
+19,310
+29,511
+12,086
+17,823
+19,297
+
+148,276
+38,116
+59,046
+26,362
+40,186
+41,730
+
+138,131
+38,008
+60,817
+23,321
+33,492
+38,313
+
+285,433
+76,207
+117,517
+48,308
+72,454
+78,794
+
+175,301
+
+178,415
+
+169,330
+
+353,716
+
+332,082
+
+678,713
+
+198,441
+
+199,468
+
+177,957
+
+397,909
+
+345,173
+
+722,101
+
+Depreciation and amortisation expenses
+Finance costs
+Share of profit of associates and joint ventures (net)
+Profit before exceptional items and tax
+
+97,343
+51,858
+(5,860]
+
+96,538
+56,137
+(5 899]
+
+89,468
+49,403
+(3 567]
+
+193,881
+107,995
+(11,759 )
+
+177,282
+94,512
+(5,195)
+
+364,318
+192,999
+(7,521)
+
+55,100
+
+52,692
+
+42,653
+
+107,792
+
+78,574
+
+172,305
+
+Exceptional items (net)
+Profit before tax
+
+15,703
+
+34,163
+
+49,866
+
+.
+
+39,397
+
+18,S29
+
+42,653
+
+57,926
+
+78,574
+
+165,607
+
+Tax expense / (credit)
+Current tax
+Deferred tax
+
+17,574
+891
+
+9,324
+(5,997)
+
+7,953
+4,911
+
+26,898
+(5,106)
+
+20,673
+3,424
+
+34,831
+7,902
+
+18,465
+
+3,327
+
+12,864
+
+21,792
+
+24,097
+
+42,733
+
+20 932
+
+15 202
+
+29 789
+
+36134
+
+54477
+
+122 874
+
+(6,314)
+(2,776)
+770
+
+(46,815)
+(3,650)
+1,233
+
+1,835
+(7,251)
+1,743
+
+(53,129)
+(6,426)
+2,003
+
+(940)
+(14,776)
+3,539
+
+(8,730)
+(17,075)
+4,365
+
+(70)
+(30)
+
+(120)
+23
+28
+
+(67)
+2
+I
+
+(190)
+36
+(2)
+
+(256)
+48
+(26)
+
+(176)
+48
+46
+
+Other comprehensive loss for the period / year
+
+(8407
+
+(49 301
+
+(3,737
+
+(57,708)
+
+(12,411
+
+(21,522)
+
+Total comprehensive income/ (loss) for the period / year
+
+12525
+
+134 099
+
+26052
+
+1215741
+
+42 066
+
+101352
+
+Profit / (1055) for the period / year attributable to :
+Owners of the Parent
+Non-controlling interests
+
+20,932
+
+15,202
+
+29,789
+
+36,134
+
+54,477
+
+122,874
+
+13,407
+7,525
+
+16,125
+(923)
+
+21,452
+8,337
+
+29,532
+6,602
+
+37,521
+16,956
+
+83,459
+39,415
+
+Other comprehensive (1055) / income for the period / year attributable to :
+Owners of the Parent
+Non-controlling interests
+
+(8,407)
+
+(49,301)
+
+(3,737)
+
+(57,708)
+
+(12,411)
+
+(21,522)
+
+(6,562)
+(1,845)
+
+(26,827)
+(22,474)
+
+(9,388)
+5,651
+
+(33,389)
+(24,319)
+
+(21,704)
+9,293
+
+(28,100)
+6,578
+
+Total comprehensive income/ (loss) for the period / year attributable to:
+Owners of the Parent
+Non-controlling interests
+
+12,525
+
+(34,099)
+
+26,052
+
+(21,574)
+
+42,066
+
+101,352
+
+6,845
+5,680
+
+(10,702)
+(23,397)
+
+12,064
+13,988
+
+(3,857)
+(17,717)
+
+15,817
+26,249
+
+55,359
+45,993
+
+2.36
+2.31
+
+2.84
+2.79
+
+3.80
+3.75
+
+5.20
+5.10
+
+6.68
+6.59
+
+14.80
+14.57
+
+28,577
+746,266
+
+28,397
+740,270
+
+28,306
+700,224
+
+28,577
+746,266
+
+28,306
+700,224
+
+28,366
+747,263
+
+Profit for the period /year
+Other comprehensive income
+Items to be reclassified to profit or loss :
+- Net (loss)/ gain due to foreign currency translation differences
+- Net loss on net investment hedge
+- Tax credit on above
+Items not to be reclassified to profit or loss :
+- Re-measurement loss on defined benefit plans
+- Tax credit on above
+- Share of other comprehensive (loss)/ income of associates and joint ventures (net)
+
+Earnings per share"
+(Face value : Rs. 5 each)
+Basic
+Diluted
+Paid-up ecuity share capital (Face value : Rs. 5 each)
+Other ecuity
+
+' Earnings per share are not annualised for the periods
+
+13
+
+6 698
+
+
+Audited Consolidated Balance Sheet as of September 30, 2023
+
+Particulars
+
+Assets
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right-of-use assets
+Goodwill
+Other intangible assets
+Intangible assets under development
+Investment in joint ventures and associates
+Financial assets
+- Investments
+- Derivative instruments
+- Other financial assets
+Income tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+Current assets
+Inventories
+Financial assets
+- Investments
+- Derivative instruments
+- Trade receivables
+- Cash and cash equivalents
+- Other bank balances
+- Other financial assets
+Other current assets
+
+Total assets
+Equity and liabilities
+Equity
+Equity share capital
+Other equity
+Equity attributable to owners of the parent
+Non-controlling interests
+
+Non-current liabilities
+Financial liabilities
+- Borrowings
+- Lease liabilities
+- Derivative instruments
+- other financial liabilities
+Deferred revenue
+Provisions
+Deferred tax liabilities (net)
+Other non-current liabilities
+Current liabilities
+Financial liabilities
+- Borrowings
+- Lease liabilities
+- Derivative instruments
+- Trade payables
+- Other financial liabilities
+Deferred revenue
+Provisions
+Current tax liabilities (net)
+Other current liabilities
+Total liabilities
+Total equity and liabilities
+
+(Rs. in Millions)
+As of
+Seotember 30 2023
+March 31 202.3
+Audited
+Audited
+
+965,487
+139,485
+531,955
+296,778
+1,036,183
+234,366
+292,691
+
+952,241
+110,293
+546,466
+337,741
+937,490
+383,961
+281,838
+
+862
+454
+26,796
+18,485
+193,135
+104 356
+3,841,033
+
+656
+854
+25,963
+20,399
+189,519
+103,898
+3,891,319
+
+3,386
+
+2,576
+
+21,627
+2,118
+55,927
+43,656
+99,098
+231,863
+122,253
+579,928
+
+47,045
+1,283
+39,815
+71,794
+62,392
+220,865
+129,243
+575,013
+
+4,420,961
+
+4,466,332
+
+28,577
+746,266
+774,843
+259,249
+1,034,092
+
+28,366
+747,263
+775,629
+288,814
+1,064,443
+
+1,411,017
+501,700
+7,779
+93,049
+30,821
+5,165
+20,625
+805
+2,070,961
+
+1,515,686
+508,295
+3,523
+97,311
+30,901
+4,744
+20,762
+1 029
+2,182,251
+
+167,009
+93,864
+2,376
+360,453
+248,264
+92,095
+272,272
+32,810
+46,765
+1,315,908
+
+139,762
+96,460
+1,117
+328,946
+241,951
+84,995
+257,292
+17,972
+51,143
+1,219,638
+
+3,386,869
+4,420,961
+
+3,401,889
+4,466,332
+
+
+Audited Consolidated Segment-wise Revenue, Results, Assets and Liabilities as of and for the quarter and six
+months ended September 30, 2023
+(Rs. In MIiiions)
+Quarter ended / As of
+Particulars
+
+September
+30 2023
+Audited
+
+1. Segment Revenue
+- Mobile Services India
+- Mobile Services Africa*
+- Mobile Services South Asia
+- Airtel Business
+- Homes Services
+- Digital 1V Services
+- Others
+Total segment revenue
+Less: Inter-seament eliminations
+Total revenue
+2. Segment Results "
+Profit/ (loss) before finance costs (net), charity and donation, exceptional items
+(net) and tax
+
+- Mobile Services India
+- Mobile Services Africa*
+• Mobile Services South Asia
+- Airtel Business
+- Tower Infrastructure Services
+- Homes Services
+- Digital 1V Services
+- Others
+Total
+- Unallocated
+- Inter-segment eliminations
+Total segment results
+Less:
+(l) Finance costs (nett
+(Ii) Charity and donation
+Ifill) Exceotlooal items (net)
+Profit before tax
+3. Segment Assets "
+- Mobile Services India
+• Mobile Services Africa*
+• Mobile Services South Asia
+• Airtel Business
+• Tower Infrastructure Services
+• Homes Services
+• Digital 1V Services
+- Others
+Total segment assets
+• Una Ilocated
+- Inter-seament elfmlnatlons
+Total assets
+4. Segment Liabilities
+• Mobile Services India
+• Mobile Services Africa*
+- Mobile Services South Asia
+- Airtel Business
+- Homes Services
+- Digital 1V Services
+- Others
+Total segment liabilities
+- Unallocated.,.
+- Inter-=ment eliminations
+Total liabilities
+
+June
+30 2023
+Audited
+
+September
+30 2022
+Audited'
+
+Previous
+Six months ended / As of year ended/
+Asof
+September September
+March
+30 2023
+30 2022
+31 2023
+Audited
+Audited$
+Audited
+
+209,521
+102,768
+933
+51,100
+12,207
+7,515
+301
+384,345
+13907
+370 438
+
+203,924
+113,168
+934
+50,545
+11,621
+7,403
+300
+387,895
+13 495
+374 400
+
+188,821
+104,452
+695
+46,646
+9,898
+7,288
+204
+358,004
+12 736
+345 268
+
+413,445
+215,936
+1,867
+101,645
+23,828
+14,918
+601
+772,240
+U402
+744,838
+
+370,226
+201,473
+1,362
+90,302
+19,163
+14,770
+294
+697,590
+24 276
+673 314
+
+759,246
+422,664
+2,944
+185,931
+40,472
+29,450
+855
+1,441,562
+50114
+1391448
+
+46,775
+34,917
+(508)
+15,432
+5,518
+2,892
+374
+217
+105,617
+(419)
+(30)
+105,168
+
+45,189
+37,938
+(483)
+14,772
+5,918
+2,838
+1,021
+26
+107,219
+(367)
+(32)
+106,820
+
+36,384
+35,695
+(452)
+13,217
+3,588
+2,187
+885
+30
+91,534
+(246)
+24
+91,312
+
+91,964
+72,855
+(991)
+30,204
+11,436
+5,730
+1,395
+243
+212,836
+(786)
+(62)
+211,988
+
+67,325
+68,671
+(850)
+25,434
+5,212
+3,936
+2,368
+
+148,452
+141,471
+(1,782)
+54,324
+7,365
+8,901
+3,996
+292
+363,019
+(1,971)
+(515)
+360,533
+
+50,055
+13
+15 703
+39 397
+
+53,996
+132
+34163
+18 529
+
+48,538
+121
+42 653
+
+104,051
+145
+49 866
+57 926
+
+78 574
+
+187,445
+783
+6 698
+165 607
+
+2,789,009
+788,629
+7,789
+248,906
+261,366
+63,575
+50,820
+41,484
+4,251,578
+231,509
+(62,126)
+4 420 961
+
+2,786,883
+791,648
+8,435
+245,646
+256,005
+59,198
+50,370
+41,233
+4,239,418
+290,107
+(63,523)
+4 466 002
+
+2,654,097
+809,083
+7,467
+220,816
+248,324
+46,460
+44,862
+43,335
+4,074,444
+239,949
+(70,507
+4 243 886
+
+2,789,009
+788,629
+7,789
+248,906
+261,366
+63,575
+50,820
+41,484
+4,251,578
+231,509
+(62,126)
+4 420,961
+
+2,654,097
+809,083
+7,467
+220,816
+248,324
+46,460
+44,862
+43,335
+4,074,444
+239,949
+(70,507
+4 243,886
+
+2,757,708
+886,068
+8,530
+227,093
+250,201
+56,329
+48,524
+41,548
+4,276,001
+251,453
+(61,122)
+4 466,332
+
+1,154,564
+361,836
+4,832
+131,886
+53,558
+62,118
+1,274
+1,770,068
+1,691,146
+(74,345)
+3 386 869
+
+1,157,003
+358,742
+4,599
+128,372
+48,759
+61,431
+965
+1,759,871
+1,748,558
+(72,960)
+3 435 469
+
+980,754
+349,267
+3,101
+114,396
+28,421
+49,573
+580
+1,526,092
+1,759,127
+(46,928)
+3 238 291
+
+1,154,564
+361,836
+4,832
+131,886
+53,558
+62,118
+1,274
+1,770,068
+1,691,146
+(74,345)
+3 386 869
+
+980,754
+349,267
+3,101
+114,396
+28,421
+49,573
+580
+1,526,092
+1,759,127
+(46,928)
+3 238 291
+
+1,107,945
+394,369
+4,356
+113,712
+43,238
+59,778
+830
+1,724,228
+1,748,172
+(70,511)
+3 401889
+
+-
+
+(72)
+172,024
+(810)
+(44)
+171,170
+
+92,379
+217
+
+' The amalgamation of Nettle Infrastructure Investments Limited and Telesonic Networks Limited ('Telesonic'), wholly-owned subsidiaries, with the Company,
+was accounted as a common control transaction during the quarter ended December 31, 2022 with an appointed date of April 1, 2022. As a result, the fiber
+assets held by Telesonic have been allocated into the respective segments on the basis of fiber ordered by various segments to Telesonic and accordingly,
+the segment reporting for the quarter and six months end
+mber 30 , 2022 have been restated in accordance with Indian Accounting Standard ('Ind
+AS ') 108, 'Operating Segments'
+\ t /
+• Including Mobile Money Services
+• This is net of dividend income, interest income, m c o,rN><rlN1•VT: 111111,j'i ~llffl\>nts and gain/ loss (net) on derivative financial i~strumen ls,
+' Includes share of results/ net assets of joint venIur
+_. t-f'(\v/\
+" Mainly includes borrowings (including deferred pay
+1
+
+~,r e ( .
+
+••
+
+)
+
+. - ;::,:,,'/2
+
+~
+
+
+Audited Consolidated Statement of Cash Flows for the six months ended September 30, 2023
+(Rs. In MIiiions'
+Six months ended
+Seotember 30 2023 Seotember 30. 2022
+Audited
+Audited
+
+Particulars
+Cash flows from operating activities
+Profit before tax
+
+57,926
+
+78,574
+
+Adjustments for:
+Depreciation and amortisation expenses
+Finance costs
+Net gain on fair value through profit or loss instruments
+Interest income
+Net loss / (gain) on derivative financial instruments
+Share of profit of associates and joint ventures (net)
+Exceptional items (net)
+Employee share based payment expense
+Loss on sale of property, plant and equipment
+Provision for doubtful debts / bad debts written off
+Other non-cash items
+
+193,881
+106,557
+(1,626)
+(2,318)
+1,387
+(11,759)
+49,866
+669
+3,049
+576
+
+177,282
+93,590
+(622)
+(1,076)
+(43 5)
+(5,195)
+453
+2
+3,686
+720
+
+Operating cash flows before changes in assets and liabilities
+Changes in assets and liabilities
+Trade receivables
+Trade payables
+Inventories
+Provisions
+Other financial and non-financial liabilities
+Other financial and non-financial assets
+
+398,208
+
+- - -346,979
+
+(20,398)
+26,775
+(897)
+7,827
+20,514
+(12,546)
+
+(9,978)
+29,540
+1,194
+9,448
+(27,322)
+(16,554)
+
+Net cash generated from operations before tax
+
+419,483
+
+333,307
+
+(20,095)
+
+(24,920)
+
+399,388
+
+308,387
+
+(188,733)
+742
+(13,762)
+(42,866)
+(1,252)
+(225)
+(300)
+463
+2,161
+
+(124,007)
+378
+(8,172)
+(84,445)
+24,250
+311
+(166)
+(8,106)
+13,985
+1,460
+
+(243,772~
+
+(184,512)
+
+35,679
+(55,531)
+(40,694)
+414
+(93)
+(77,761)
+10
+(33,845)
+(1,687)
+(125 )
+(3)
+
+52,242
+75,581
+(99,897)
+(39,929)
+(44,274)
+(300)
+(29,673)
+1
+(27,162)
+
+( 173,6361
+
+{116,318
+
+Net (decrease)/ increase in the cash and cash equivalents during the period (a+b+c)
+Effect of exchange rate on the cash and cash equivalents
+
+(18,020)
+(4,447)
+
+7,557
+3,389
+
+Cash and cash equivalents as at the beginning of the period
+cash and cash equivalents as at the ~
+f the period
+
+90,214
+67,747
+
+Income tax paid (net)
+Net cash generated from operating activities (a)
+Cash flows from investing activities
+
+Purchase of property, plant and equipment and capital work-in-progress
+Proceeds from sale of property, plant and equipment
+Purchase of intangible assets and intangible assets under development
+Payment towards spectrum (including deferred payment liability)*
+(Purchase of)/ proceeds from sale of current investments (net)
+Proceeds from sale of non-current investments
+Purchase of non-current investments
+Investment in associate and joint venture
+Dividend received
+Interest received
+Net cash used in investing activities (b)
+Cash flows from financing activities
+
+Net proceeds from issue of shares
+Proceeds from borrowings
+Repayment of borrowings
+Payment of lease liabilities
+Proceeds from/ (repayment of) short-term borrowings (net)
+Purchase of treasury shares
+Interest and other finance charges paid 1
+Proceeds from exercise of share options
+Dividend paid
+Buyback of perpetual bonds from non-controlling interests
+Purchase of shares from non-controlling interests
+Payments on maturity of derivatives ( net)
+Net cash used in financing activities (c)
+
+"Cash •~• t~•"'• spectrnm aeq,
+
+.f.;,~
+
+•includes interest towards part pre~ ~ (nt 1
+
+-
+
+73,987
+84,933
+
+'1, , limiog of payoots to Dep,'1m~t ofTele~m,rnratioos (,i, ,¢mm I defurred I p<epaod)
+
+~~~ ~1lities pertain ing to spectrum acquired in auction of year 2015.
+
+g~
+
+I~'
+
+~~
+
+-
+
+-
+
+(737)
+(2,170)
+
+'
+
+~v
+
+
+For the purpose of Audited Consolidated Statement of Cash Flows, cash and cash equivalents comprise of
+following:
+
+(Rs. in Millions)
+As of
+Seotember 30 2023 Seotember 30. 2022
+Audited
+Audited
+
+Particulars
+Cash and cash equivalents as per Audited Interim Condensed Consolidated Balance
+Sheet
+Add : Balance held under mobile money trust*
+Less : Bank overdraft
+Cash and cash equivalents as per Audited Interim Condensed Consolidated Statement
+of Cash Flows
+
+43,656
+59,789
+(35,698)
+67,747
+
+64,942
+48,807
+(28,816)
+84,933
+
+•11 represents cash received from subscribers of mobile commerce services relating to its subsidiaries In Africa and the same Is not available for general use
+by the Group
+
+Notes to the Audited Consolidated Financial Results
+
+1.
+
+The Audited Consolidated Financial Results for the quarter and six months ended September 30, 2023 have been
+reviewed by the Audit Committee and approved by the Board of Directors at their respective meetings held on
+October 31, 2023.
+
+2.
+
+These Audited Consolidated Financial Results are compiled / extracted from the Audited Interim Condensed
+Consolidated Financial Statements for the quarter and six months ended September 30, 2023, quarter ended June
+30, 2023 and Audited Consolidated Financial Statements for the year ended March 31 , 2023. The Audited Interim
+Condensed Consolidated Financial Statements for the quarter and six months ended September 30, 2023 have been
+prepared in accordance with Indian Accounting Standard 34 - 'Interim Financial Reporting' as prescribed under
+Section 133 of the Companies Act, 2013 read together with Rule 3 of the Companies (Indian Accounting Standards)
+Rules, 2015 (as amended from time to time) and other accounting principles generally accepted in India . The said
+Audited Consolidated Financial Results represent results of the Group, and it's share in the results of associates and
+joint ventures.
+
+3.
+
+During the quarter ended September 30, 2023, the Company has, in accordance with the terms of the Offering
+Circular dated January 14, 2020 w.r.t. USO 1,000 million 1.50% Convertible Bonds due 2025 ('FCCBs'), allotted
+36,093,047 equity shares of the face value of Rs . 5 each fully paid up, against the conversion request of FCCBs of
+USO 260.05 million. Subsequent to the quarter ended September 30, 2023, the Company has further allotted
+3,009,806 equity shares of the face value of Rs . 5 each fully paid up, against the conversion request of FCCBs of
+USO 21 .65 million .
+
+4.
+
+During the quarter ended September 30, 2023, the Company has paid Rs. 80,249 million to the Department of
+Telecommunications, Government of India ('DOT') towards part prepayment of deferred liabilities pertaining to
+spectrum acquired in auction of year 2015.
+
+5.
+
+Indus Towers Limited, a Joint Venture Company ('JVC') of the Company, in its audited consolidated financial results
+for the quarter and six months ended September 30, 2023 reported financial status relating to one of its large
+customers ('customer') . The said customer accounts for substantial part of revenue from operations for the quarter
+and six months ended September 30, 2023 and constitutes a significant part of trade receivables outstanding and
+unbilled revenue as at September 30, 2023. The said customer has indicated in its published unaudited results for the
+quarter ended June 30, 2023 that its ability to continue as a going concern is dependent on raising additional funds,
+negotiations with lenders & vendors and generation of cash flows from operations. Further, there is no change in the
+above assessment by the said customer in its published unaudited results for the quarter and six months ended
+September 30, 2023.
+The JVC reported that, it had assessed the recoverability of amounts receivable from said customer and recorded
+necessary allowances as at September 30, 2023 which covers all the overdue outstanding till September 30, 2023.
+Further, the said custo
+~ [11.~ ~aylng an amount largely equivalent to monthly billing from January 2023,
+hence, the JVC
+revenue from operations relating to the said customer for the services
+rendered.
+
+
+The potential loss of the said customer due to its inability to continue as a going concern or the failure to attract new
+customers could have an adverse effect on the JVC's business . results of operations, financial position as well as
+amounts receivable (including unbilled revenue) and carrying amount of property, plant and equipment associated
+with the said customer.
+
+6.
+
+(i) Subsequent to the quarter ended September 30, 2023, on October 16, 2023, the Hon'ble Supreme Court of India
+pronounced a judgement regarding the tax treatment of adjusted revenue linked Variable License Fee ('VLF') payable
+to DOT since July 1999 and held that it is capital in nature and not revenue expenditure for the purpose of
+computation of taxable income. This decision does not alter the total amount of VLF allowed as deduction over the
+license period but creates a timing difference wherein later years would have a higher deduction . This has resulted in
+an additional tax provision of Rs. 2,263 million primarily due to change in effective tax rate on account of adoption of
+new tax regime . The interest charge of Rs . 13,500 million on the above matter has been presented as an exceptional
+item . The above financial assessment is based on the group's best estimate.
+(ii) Additionally, exceptional item includes a charge of Rs . 2,203 million on account of re-assessment of regulatory
+levies. The tax credit on above re-assessment amounting to Rs. 554 million is included under the tax expense I
+(credit).
+The net share of loss allocated to non-controlling interests on the above exceptional items is Rs. 1,221 million.
+
+7.
+
+All the amounts included in the Audited Consolidated Financial Results are rounded off to the nearest million, except
+per share data and unless stated otherwise.
+
+For Bharti Airtel Limited
+
+GoQ
+
+I
+
+Managing Director & CEO
+DIN : 02291778
+New Delhi
+October 31, 2023
+Notes:
+a) 'Bharti Airtel' or 'Company' stands for Bharti Airtel Limited
+b) 'Group' or 'Consolidated' stands for Bharti Airtel Limited together with its subsidiaries
+c) For more details on the Audited Consolidated Financial Results, please visit our website 'www.airtel.in'
+
+
+airtel
+
+Bharti Airtel Limited
+CIN: L74899HR1995PLC095967
+Registered Office: Airtel Center, Plot no . 16, Udyog Vihar, Phase IV, Gurugram - 122015, India
+T. : +91-124-4222222 , F.: +91-124-4248063, Email id: compliahce .officer@bharti.in
+Statement of Audited Standalone Financial Results for the quarter and six months ended September 30, 2023
+
+(Rs. in Millions; except per share data)
+
+Particulars
+
+September
+30 2023
+Audited
+
+.
+
+Income
+Revenue from operations
+Other income
+
+lune
+30 2023
+Audited
+-
+
+Previous
+yearended
+
+Six months ended
+
+Quarter ended
+
+September September
+30 2022
+30 2023
+Audited
+Audited
+.
+Refer note 3
+
+September
+30 2022
+Audited
+Refer note 3
+
+March
+31 2023
+Audited
+
+.
+
+232,577
+4 273
+236,850
+
+226,507
+1848
+228,355
+
+210,575
+4 979
+215,554
+
+459,084
+6 121
+465,205
+
+412,850
+21 572
+434,422
+
+847,201
+26 338
+873,539
+
+49,715
+10,124
+21,834
+5,763
+12,610
+7 819
+107,865
+
+47,302
+9,843
+21 ,307
+5,046
+13,434
+8 221
+105,153
+
+45,841
+10,179
+22,499
+5,015
+11,691
+6 426
+101,651
+
+97,017
+19,967
+43,141
+10,809
+26,044
+16 040
+213,018
+
+90,418
+19,781
+46,996
+9,733
+21,172
+13 812
+201,912
+
+183,857
+41,318
+87,925
+19,664
+46,383
+30 067
+409,214.
+
+Profit before depreciation, amortisation, finance costs,
+exceptional items and tax
+
+128,985
+
+123,202
+
+113,903
+
+252,187
+
+232,510
+
+464,325
+
+Depreciation and amortisation expenses
+Finance costs
+Profit before exceptional items and tax
+
+71,126
+37 414
+20,445
+
+69,309
+34 524
+19,369
+
+65,077
+39 537
+9,289
+
+140,435
+71938
+39,814
+
+129,883
+78 946
+23,681
+
+263,550
+145 318
+55,457
+
+Exceptional items (net)
+Profit before tax
+
+11863
+8,582
+
+9,289
+
+11863
+27,951
+
+-
+
+19,369
+
+23,681
+
+42 764
+12,693
+
+4,738
+914
+5,652
+
+4 800
+4,800
+
+.
+2 454
+2,454
+
+4,738
+5 714
+10,452
+
+(178)
+6 074
+5,896
+
+(178)
+13 767
+13,589
+
+2930
+
+14 569
+
+6.835
+
+17 499
+
+17 785
+
+(896
+
+Other comprehensive income
+Items not to be reclassified to profit or loss :
+• Re-measurement gain/ (loss) on defined benefit plans
+• Tax (charge)/ credit
+Other comprehensive income/ (loss) for the period/ year
+
+6
+(2)
+4
+
+(186)
+47
+(139'
+
+(6)
+1
+(5)
+
+(180)
+45
+(1351
+
+(152)
+38
+(114'
+
+(123)
+31
+(92)
+
+Total comprehensive income/ (loss) for the period/ year
+
+2 934
+
+14 430
+
+6 830
+
+17 364
+
+17 671
+
+(988
+
+Earnings/ (loss) per shareA
+(Face value: Rs. 5 each)
+Basic
+Diluted
+
+0.51
+0.50
+
+2.57
+2.52
+
+1.21
+1.19
+
+3.08
+3.02
+
+3.16
+3.12
+
+(0.16)
+(0.16)
+
+28,577
+781,226
+
+28,397
+779,792
+
+28,306
+772,992
+
+28,577
+781,226
+
+28,306
+772,992
+
+28,366
+761,568
+
+Expenses
+Network operating expenses
+Access charges
+License fee / Spectrum charges
+Employee benefits expense
+Sales and marketing expenses
+Other expenses
+
+Tax expense / (credit)
+Current tax
+Deferred tax
+
+Profit / (loss) for the period / year
+
+Paid-up equity share capital (Face value : Rs. 5 each)
+Other equity
+•Earnings / (loss) per share are not -
+
+0he
+, periods .
+
+. ~,, 1.e/<
+
+~
+
+,,.
+
+4.;
+
+~ ~
+
+(S)
+
+airtel ~
+
+l1
+
+;:;: i)
+
+~✓
+
+-
+
+
+Audited Standalone Balance Sheet as of September 30, 2023
+(Rs. in Millions)
+
+Particulars
+
+As of
+September 30 2023
+March 31 2023
+Audited
+Audited
+
+Assets
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right-of-use assets
+Goodwill
+Other intangible assets
+Intangible assets under development
+Investments in subsidiaries, associates and joint ventures
+
+687,848
+93,712
+399,382
+1,083
+917,185
+218,394
+431,450
+
+650,837
+69,598
+397,026
+1,083
+825,145
+335,959
+431,150
+
+698
+454
+17,650
+13,956
+140,770
+60,423
+2,983,005
+
+565
+81
+17,228
+13,540
+146,439
+61 351
+2,950,002
+
+1,970
+512
+32,903
+770
+8,757
+38,741
+212,642
+86,145
+382,440
+
+35,199
+963
+21,165
+13,925
+505
+41,763
+200,836
+91,414
+405,770
+
+3,365,445
+
+3,355,772
+
+28,577
+781,226
+809,803
+
+28,366
+761,568
+789,934
+
+1,299,838
+357,830
+208
+46,509
+14,887
+2,768
+1,722,040
+
+1,362,300
+351,369
+51,874
+15,311
+2 534
+1,783,388
+
+15,963
+60,638
+112
+
+44,110
+59,184
+532
+
+891
+
+731
+
+294,345
+
+259,258
+
+137,658
+62,419
+224,508
+14,469
+22,599
+833,602
+
+124,585
+55,305
+212,918
+18
+25,809
+782,450
+
+2 555,642
+3,365,445
+
+2 565,838
+3,355,772
+
+Financial assets
+- Investments
+- Derivative instruments
+- Other financial assets
+Income tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+
+Current assets
+Financial assets
+- Investments
+- Derivative instruments
+- Trade receivables
+- Cash and cash equivalents
+- Other bank balances
+- Loans
+- Other financial assets
+Other current assets
+
+Total assets
+Equity and liabilities
+Equity
+Equity share capital
+Other equity
+
+Non-current liabilities
+Financial liabilities
+- Borrowings
+- Lease liabilities
+- Derivative instruments
+- Other financial liabilities
+Deferred revenue
+Provisions
+
+Current liabilities
+Financial liabilities
+- Borrowings
+- Lease liabilities
+- Derivative instruments
+- Trade payables
+- Total outstanding dues of micro enterprises
+and small enterprises
+- Total outstanding dues of creditors other
+than micro enterprises and small enterprises
+- Other financial liabilities
+Deferred revenue
+Provisions
+Current tax liabilities (net)
+Other current liabilities
+
+Total liabilities
+Total equity and liabilities
+
+
+Audited Standalone Statement of Cash Flows for the six months ended September 30, 2023
+(Rs. in Millions)
+
+Particulars
+
+Six months ended
+September 30. 2023 Seotember 30 2022
+Audited
+Audited
+Refer note 3
+
+-
+
+Cash flows from operating activities
+Profit before tax
+
+27,951
+
+23,681
+
+140,435
+71,731
+(2,107)
+(525)
+(375)
+(1,196)
+11,863
+
+129,883
+78,228
+(771)
+(15,181)
+(3,554)
+(474)
+
+Adjustments for:
+Depreciation and amortisation expenses
+Finance costs
+Interest income
+Dividend income
+Net qain on derivative financial instruments
+Net gain on fair value through profit or loss investments
+Exceptional items (net)
+Profit on sale of property, plant and equipment
+Employee share based payment expense
+Provision for doubtful debts / bad debts written off
+Other non - cash items
+
+Operating cash flows before changes in assets and liabilities
+Changes in assets and liabilities
+Trade receivables
+Trade payables
+Inventories
+Provisions
+Other financial and non-financial liabilities
+Other financial and non-financial assets
+
+Net cash generated from operations before tax
+Income tax paid ( net)
+
+Net cash generated from operating activities (a)
+
+-
+
+-
+
+521
+2,034
+832
+
+(61)
+416
+1,647
+647
+
+251,164
+
+214,461
+
+(13,754)
+26,055
+7,408
+3,426
+(5,037)
+
+(6,924)
+22,309
+(99)
+8,814
+629
+(11,485)
+
+269,262
+
+227,705
+
+(416)
+
+(1,004)
+
+268,846
+
+226 701
+
+(129,617)
+687
+(1,933)
+(42,287)
+25,985
+(133)
+(300)
+(7,375)
+10,688
+525
+686
+
+(73,414)
+360
+(1,023)
+(83,124)
+(1,163)
+(96)
+(8,106)
+(43,276)
+11,541
+15,181
+259
+
+(143 074)
+
+(182,861}
+
+-
+
+Cash flows from investing activities
+Purchase of property, plant and equipment and capital-work-in-progress
+Proceeds from sale of property, plant and equipment
+Purchase of intangible assets and intangible assets under development
+Payment towards spectrum (including deferred payment liability)*
+Sale/ (purchase) of current investments (net)
+Purchase of non-current investments
+Investment in associate and joint venture
+Loan given to subsidiaries
+Loan repayment by subsidiaries
+Dividend received
+Interest received
+
+Net cash used in investing activities (b)
+Cash flows from financing activities
+Net proceeds from issue of shares
+Proceeds from borrowinqs
+Repayment of borrowings
+Payment of lease liabilities
+Proceeds/ (repayment of) from short-term borrowinqs (net)
+Interest and other finance charges paid#
+Proceeds from exercise of share options
+Dividend paid to shareholders
+Dividend paid
+
+922
+(35,048)
+(24,231)
+481
+(58,620)
+2
+(22,762)
+
+-
+
+52,242
+29,678
+(24,704)
+(23,540)
+(42,797)
+(15,872)
+1
+(16,984)
+(646)
+
+Net cash used in financing activities (c)
+
+(139 256}
+
+(42,622}
+
+Net (decrease)/ increase in cash and cash equivalents during the period (a+b+c)
+
+(13,484)
+
+1,218
+
+13 861
+377
+
+3102
+4,320
+
+Add : Cash and cash equivalents as at the beginning of the period
+
+Cash and cash equivalents as at the end of the period
+
+.
+
+Cash flows towards spectrum ac u1sltions are based on the timing or payouts to Department of Telecommunications (viz upfront/ deferred / prepaid)
+•includes interest towards pa
+i:l.illllll'ie'riri~lil!
+liabilities pertaining to spectrum acquired in auction of year 2015
+
+
+For the purpose of Audited Standalone Statement of Cash Flows, cash and cash equivalents comprise of the following:
+
+(Rs. in Millions)
+Asof
+September 30, 2023 September 30, 2022
+Audited
+Audited
+
+Particulars
+
+Cash and cash equivalents as per Audited Interim Condensed Standalone Balance
+Sheet
+Less : Bank overdraft
+Cash and cash equivalents as per Audited Interim Condensed Standalone Statement
+of Cash Flows
+
+770
+
+4,523
+
+(393)
+
+(203)
+
+377
+
+4,320
+
+Notes to the Audited Standalone Financial Results
+1. The Audited Standalone Financial Results for the quarter and six months ended September 30, 2023 have been reviewed by
+the Audit Committee and approved by the Board of Directors at their respective meetings held on October 31 , 2023.
+
+2. These Audited Standalone Financial Results are compiled / extracted from the Audited Interim Condensed Standalone
+Financial Statements for the quarter and six months ended September 30, 2023, quarter ended June 30, 2023 and Audited
+Standalone Financial Statements for the year ended March 31, 2023. The Audited Interim Condensed Standalone Financial
+Statements for the quarter and six months ended September 30, 2023 have been prepared in accordance with Indian
+Accounting Standard 34 - 'Interim Financial Reporting' as prescribed under Section 133 of the Companies Act, 2013 read
+together with Rule 3 of the Companies (Indian Accounting Standards) Rules, 2015 (as amended from time to time) and other
+accounting principles generally accepted in India.
+
+3. The amalgamation of Nettle Infrastructure Investments Limited and Telesonic Networks Limited, wholly-owned subsidiaries,
+with the Company, was accounted as a common control transaction during the quarter ended December 31, 2022 with an
+appointed date of April 1, 2022. As a result, the comparative financial information for the quarter and six months ended
+September 30, 2022 have been restated .
+
+4. During the quarter ended September 30, 2023, the Company has, in accordance with the terms of the Offering Circular dated
+January 14, 2020 w.r.t. USO 1,000 million 1.50% Convertible Bonds due 2025 ('FCCBs'), allotted 36,093,047 equity shares of
+the face value of Rs. 5 each fully paid up, against the conversion request of FCCBs of USO 260.05 million. Subsequent to the
+quarter ended September 30, 2023, the Company has further allotted 3,009,806 equity shares of the face value of Rs . 5 each
+fully paid up, against the conversion request of FCCBs of USO 21.65 million.
+
+5. During the quarter ended September 30, 2023, the Company has paid Rs. 80,249 million to the Department of
+Telecommunications, Government of India ('DOT') towards part prepayment of deferred liabilities pertaining to spectrum
+acquired in auction of year 2015.
+
+6. (i) Subsequent to the quarter ended September 30, 2023, on October 16, 2023, the Hon'ble Supreme Court of India
+pronounced a judgement regarding the tax treatment of adjusted revenue linked Variable License Fee ('VLF') payable to DOT
+since July 1999 and held that it is capital in nature and not revenue expenditure for the purpose of computation of taxable
+income. This decision does not alter the total amount of VLF allowed as deduction over the license period but creates a timing
+difference wherein later years would have a higher deduction. This has resulted in an additional tax provision of Rs . 1,209
+million primarily due to change in effective tax rate on account of adoption of new tax regime. The interest charge of Rs . 9,713
+million on the above matter has been presented as an exceptional item . The above financial assessment is based on the
+Company's best estimate.
+(ii) Additionally , exceptional item includes a charge of Rs . 2,150 million on account of re-assessment of regulatory levies. The
+tax credit on above re-assessment amounting to Rs. 541 million is included under the tax expense/ (credit).
+
+
+7. ,he Company publishes these Audited Standalone Financial Results along with the Audited Consolidated Financial Results. In
+accordance with Ind AS 108, 'Operating Segments', the Company has disclosed the segment information in the Audited
+Consolidated Financial Results.
+
+8. All the amounts included in the Audited Standalone Financial Results are rounded off to the nearest million , except per share
+data and unless stated otherwise.
+
+For Bharti Airtel Limited
+
+Gop
+Man
+rector & CEO
+DIN: 02291778
+New Delhi
+October 31, 2023
+
+Notes:
+a) 'Bharti Airtel' or 'Company' stands for Bharti Airtel Limited
+b) For more details on the Audited Standalone Financial Results, please visit our website 'www.airtel.in'
+
+
+Chartered Accountants
+7t h Floor Building 10
+Tower B
+DLF Cyber City Complex
+DLF City Phase II
+Gurugram-122 002
+Haryana, India
+
+Deloitte
+Haskins & Sells LLP
+
+Te l: +91 124 679 2000
+Fa x: +91 124 679 2012
+
+INDEPENDENT AUDITOR'S REPORT ON AUDIT OF INTERIM CONSOLIDATED FINANCIAL
+RESULTS
+TO THE BOARD OF DIRECTORS OF
+BHARTI AIRTEL LIMITED
+Opinion
+
+We have audited the accompanying Statement of Audited Consolidated Financial Results for the
+quarter and six months ended September 30, 2023 of BHARTI AIRTEL LIMITED ("the Parent")
+and its subsidiaries (the Parent and its subsidiaries together referred to as "the Group"), and its
+share of the net profit after tax and total comprehensive income of its joint ventures and associates
+for the quarter and six months ended September 30, 2023, (''the Consolidated Financial Results"/
+"the Statement"), being submitted by the Parent pursuant to the requirements of Regulation 33 of
+the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ("the
+Listing Regulations").
+In ou r opinion and to the best of our information and according to the explanations given to us, and
+based on the consideration of the audit report of the other auditor on separate interim financial
+information of an associate referred to in Other Matter section below, the Statement:
+(i)
+
+includes the results of the entities as given in Annexure to th is report;
+
+(ii)
+
+is presented in accordance with the requirements of the Listing Regulations; and
+
+(iii)
+
+gives a true and fair view in conformity with the recognition and measurement principles
+laid down in the Indian Accounting Standard 34 "Interim Financial Reporting " (''Ind AS 34"),
+prescribed under Section 133 of the Companies Act, 2013 ("Act"), read with relevant rules
+issued thereunder and other accounting principles generally accepted in India of the
+consolidated net profit and consolidated total comprehensive income/(loss) and other
+financial information of the Group, its associates and joint ventures for the quarter and six
+months ended September 30, 2023.
+
+Basis for Opinion
+
+We conducted our audit in accordance with the Standards on Auditing ("SAs") specified under Section
+143(10) of the Act. Our responsibilities under those Standards are further described in Auditor's
+Responsibilities for audit of the Consolidated Financial Results section below. We are independent of
+the Group, its associates and joint ventures in accordance with the Code of Ethics issued by the
+Institute of Chartered Accountants of India (''ICAI") together with the ethical requirements that are
+relevant to our audit of the Consolidated Financial Results under the provisions of the Act and the
+Rules thereunder, and we have fulfilled our other ethical responsibilities in accordance with these
+requirements and the ICAI's Code of Ethics. We believe that the audit evidence obtained by us and
+the audit evidence obtained by the other auditor in terms of their report referred to in other Matter
+section below, is sufficient and appropriate to provide a basis for our audit opinion.
+Emphasis of Matter
+Material uncertainty at one of the largest customer of Indus Towers Limited, a Joint
+Venture Company and its consequential impact on Joint Venture Company's business
+operations
+
+We draw attention to Note 5 of the Statement, which describes the impact on business operations,
+receivables, property, plant and equipment and financial position of the Joint Venture Company on
+account of the Joint Venture Company's one of the largest customer's -finan cial condition and its
+abi lity to continue as a going concern.
+••
+
+. ~
+Regd Office: One International Cente r, Tower 3, 32nd Floor, Senapati Bapat Marg, Elphinstone Road (
+(LLP Identification No. MB-8737)
+
+~=~.,,.,
+
+Page 1 of 7
+, Maharashtra, India.
+
+
+Deloitte
+Haskins & Sells LLP
+The customer's assumption of going concern is essentially dependent on its ability to raise additional
+funds as required and successful negotiations with lenders and vendors for continued support and
+generation of cash flow from its operations that it needs to settle its liabilities as they fall due.
+Our opinion is not modified in respect of above matter.
+Management's and Those Charged with Governance's Responsibilities for the Statement
+
+This Statement is the responsibility of the Company's management and has been approved by the
+Board of Directors for issuance. The Statement has been compiled from the related Audited
+Consolidated Financial Statements for the year ended March 31, 2023 and the Audited Interim
+Condensed Consolidated Financial Statements for the quarter ended June 30, 2023 and Interim
+Condensed Consolidated Financial Statements for the quarter and six months ended September 30,
+2023. This responsibility includes the preparation and presentation of the Consolidated Financial
+Results that give a true and fair view of the consolidated net profit/(loss) and consolidated other
+comprehensive income/(loss) and other financial information of the Group including its associates
+and joint ventures in accordance with the recognition and measurement principles laid down in Ind
+AS 34, and other accounting principles generally accepted in India and in compliance with the Listing
+Regulations.
+The respective Board of Directors of the companies included in the Group and of its associates and
+joint ventures are responsible for maintenance of adequate accounting records in accordance with
+the provisions of the Act for safeguarding the assets of the Group and its associates and joint
+ventures and for preventing and detecting frauds and other irregularities; selection and application
+of appropriate accounting policies; making judgments and estimates that are reasonable and
+prudent; and the design, implementation and maintenance of adequate internal financial controls,
+that were operating effectively for ensuring the accuracy and completeness of the accounting
+records, relevant to the preparation and presentation of the respective financial results that give a
+true and fair view and are free from material misstatement, whether due to fraud or error, which
+have been used for the purpose of preparation of this Consolidated Financial Results by the Directors
+of the Parent, as aforesaid.
+In preparing the Consolidated Financial Results, the respective Board of Directors of the companies
+included in the Group and of its associates and joint ventures are responsible for assessing the ability
+of the respective entities to continue as a going concern, disclosing, as applicable, matters related
+to going concern and using the going concern basis of accounting unless the respective Board of
+Directors either intends to liquidate their respective entities or to cease operations, or has no realistic
+alternative but to do so.
+The respective Board of Directors of the companies included in the Group and of its associates and
+joint ventures are responsible for overseeing the respective financial reporting process of the Group
+and of its associates and joint ventures.
+Auditor's Responsibilities for the audit of the Consolidated Financial Results
+
+Our objectives are to obtain reasonable assurance about whether the Consolidated Financial Results
+as a whole are free from material misstatement, whether due to fraud or error, and to issue an
+auditor's report that includes our opinion. Reasonable assurance is a high level of assurance, but is
+not a guarantee that an audit conducted in accordance with SAs will always detect a material
+misstatement when it exists. Misstatements can arise from fraud or error and are considered material
+if, individually or in the aggregate, they could reasonably be expected to influence the economic
+decisions of users taken on the basis of this Consolidated Financial Results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain
+professional skepticism throughout the audit. We also:
+•
+
+Identify and assess the risks of material misstatement of the Consolidated Financial Results,
+whether due to fraud or error, design and perform audit procedures responsive to those
+risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our
+opinion. The risk of not detecting a material misstatement resulting from fraud is higher than
+for one resulting from error, as fraud may involve collusion, forgery, intentional omissions,
+misrepresentations, or the override of internal control.
+
+Page 2 of 7
+
+
+Deloitte
+Haskins & Sells LLP
+•
+
+Obtain an understanding of internal financial controls relevant to the audit in order to design
+audit procedures that are appropriate in the circumstances, but not for the purpose of
+expressing an opinion on the effectiveness of the Group's internal financial controls.
+
+•
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of
+accounting estimates made by the Board of Directors.
+
+•
+
+Evaluate the appropriateness and reasonableness of disclosures made by the Board of
+Directors in terms of the requirements specified under the Listing Regulations.
+
+•
+
+Conclude on the appropriateness of the Board of Directors' use of the going concern basis of
+accounting and, based on the audit evidence obtained, whether a material uncertainty exists
+related to events or conditions that may cast significant doubt on the ability of the Group
+and its associates and joint ventures to continue as a going concern. If we conclude that a
+material uncertainty exists, we are required to draw attention in our auditor's report to the
+related disclosures in the Consolidated Financial Results or, if such disclosures are
+inadequate, to modify our opinion. Our conclusions are based on the audit evidence obtained
+up to the date of our auditor's report. However, future events or conditions may cause the
+Group and its associates and joint ventures to cease to continue as a going concern.
+
+•
+
+Evaluate the overall presentation, structure and content of the Consolidated Financial
+Results, including the disclosures, and whether the Consolidated Financial Results represent
+the underlying transactions and events in a manner that achieves fair presentation.
+
+•
+
+Perform procedures in accordance with the circular issued by the SEBI under Regulation
+33(8) of the Listing Regulations to the extent applicable.
+
+•
+
+Obtain sufficient appropriate audit evidence regarding the standalone financial results,
+entities within the Group and its associates and joint ventures to express an opinion on the
+Consolidated Financial Results. We are responsible for the direction, supervision and
+performance of the audit of financial information of such entities included in the Consolidated
+Financial Results of which we are the independent auditors. For the other entity included in
+the Consolidated Financial Results, which have been audited by the other auditor, such other
+auditor remains responsible for the direction, supervision and performance of the audit
+carried out by them. We remain solely responsible for our audit opinion.
+
+Materiality is the magnitude of misstatements in the Consolidated Financial Results that, individually
+or in aggregate, makes it probable that the economic decisions of a reasonably knowledgeable user
+of the Consolidated Financial Results may be influenced. We consider quantitative materiality and
+qualitative factors in (i) planning the scope of our audit work and in evaluating the results of our
+work; and (ii) to evaluate the effect of any identified misstatements in the Consolidated Financial
+Results.
+We communicate with those charged with governance of the Parent and such other entities included
+in the Consolidated Financial Results of which we are the independent auditors regarding, among
+other matters, the planned scope and timing of the audit and significant audit findings including any
+significant deficiencies in internal control that we identify during our audit.
+We also provide those charged with governance with a statement that we have complied with
+relevant ethical requirements regarding independence, and to communicate with them all
+relationships and other matters that may reasonably be thought to bear on our independence, and
+where applicable, related safeguards.
+We also performed procedures in accordance with the circular issued by the SEBI under Regulation
+33(8) of the Listing Regulations, as amended, to the extent applicable.
+
+~J
+
+Page 3 of 7
+
+

@@ -53,6 +53,8 @@ SCAN_CACHE = M.DATA / "_scan_cache.json.gz"
 
 KMP_PROMPT_VERSION = "seat-v2"
 OWN_PROMPT_VERSION = "own-v5"
+KEY_SUFFIX = ""             # set per window by the multi-year run, so each window's readings keep their own place in the cache
+LINKS = True                # the one-year report links each company's own file; the multi-year report has none
 DOC_CHARS = 240_000
 DOC_HEAD = 5_000
 FUTURE_DAYS = 200           # an announced change may take effect after the run date
@@ -728,7 +730,7 @@ def judge_buyer(c: dict, allow_ai: bool = True, runner=None) -> dict:
     if not docs and not calls:
         return {"status": "no documents"}
     prompt = buyer_prompt(c, docs, calls)
-    return J.ask(f"{c['symbol']}::buyer", J.stamp_of(prompt, BUYER_PROMPT_VERSION), prompt, allow_ai, runner,
+    return J.ask(f"{c['symbol']}::buyer{KEY_SUFFIX}", J.stamp_of(prompt, BUYER_PROMPT_VERSION), prompt, allow_ai, runner,
                  require=("incoming_owner", "who_they_are"))
 
 
@@ -803,7 +805,7 @@ def judge_structure(c: dict, allow_ai: bool = True, runner=None) -> dict:
     if not docs and not calls:
         return {"status": "no documents"}
     prompt = structure_prompt(c, docs, calls)
-    return J.ask(f"{c['symbol']}::structure", J.stamp_of(prompt, STRUCTURE_PROMPT_VERSION), prompt, allow_ai, runner,
+    return J.ask(f"{c['symbol']}::structure{KEY_SUFFIX}", J.stamp_of(prompt, STRUCTURE_PROMPT_VERSION), prompt, allow_ai, runner,
                  require=("structure", "timeline"))
 
 
@@ -884,14 +886,14 @@ def judge_seat(c: dict, start: str, end: str, allow_ai: bool = True, runner=None
     if not docs and not calls and not c["seat"].get("roster"):
         return {"status": "no documents"}
     prompt = seat_prompt(c, docs, calls, start, end)
-    return J.ask(f"{c['symbol']}::seat", J.stamp_of(prompt, KMP_PROMPT_VERSION), prompt, allow_ai, runner, require=("changes",))
+    return J.ask(f"{c['symbol']}::seat{KEY_SUFFIX}", J.stamp_of(prompt, KMP_PROMPT_VERSION), prompt, allow_ai, runner, require=("changes",))
 
 
 def judge_own(c: dict, start: str, end: str, allow_ai: bool = True, runner=None) -> dict:
     docs = docs_text(c["own"]["filings"])
     calls = calls_block(c["own"]["calls"])
     prompt = own_prompt(c, docs, calls, start, end)
-    return J.ask(f"{c['symbol']}::own", J.stamp_of(prompt, OWN_PROMPT_VERSION), prompt, allow_ai, runner, require=("verdict",))
+    return J.ask(f"{c['symbol']}::own{KEY_SUFFIX}", J.stamp_of(prompt, OWN_PROMPT_VERSION), prompt, allow_ai, runner, require=("verdict",))
 
 
 # -------------------------------------------------------------- checking
@@ -1682,6 +1684,11 @@ def _link(sym: str) -> str:
     return f"companies/{sym.replace('&', '_')}.md"
 
 
+def _detail(sym: str) -> str:
+    """' · [full detail](…)' where the report has a file per company; '' where it has none (the multi-year report)."""
+    return f" · [full detail]({_link(sym)})" if LINKS else ""
+
+
 def _event_date(ch: dict) -> str:
     d = _date(ch["incoming"].get("effective")) or _date(ch["outgoing"].get("last_day")) or _date(ch.get("when")) or _date(ch.get("announced_on"))
     return d.isoformat() if d else ""
@@ -1983,8 +1990,8 @@ def structure_block(c: dict, full: bool = False) -> list[str]:
                          f"{('**' + r['promoter_group_holds'] + '**') if r.get('promoter_group_holds') else '—'} | *{r['kind']}* |")
         n_doc = len([r for r in rows if r["src"] == "doc"])
         if not full and len(steps) > n_doc:
-            A += ["", f"*{len(steps) - n_doc} other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; "
-                      f"the complete timeline is in [{c['symbol']}]({_link(c['symbol'])}).*"]
+            A += ["", f"*{len(steps) - n_doc} other dated steps (notices, publications, deadlines, intermediate approvals) are left out here"
+                      + (f"; the complete timeline is in [{c['symbol']}]({_link(c['symbol'])}).*" if LINKS else "; every step is in `_ownership_timelines.csv`.*")]
         A += [""] + price_notes(c, rows)
     if st.get("before") or st.get("after"):
         A += [f"**Before:** {st.get('before') or 'not stated'}", "", f"**After:** {st.get('after') or 'not stated'}", ""]
@@ -2056,7 +2063,7 @@ def owner_analysis(c: dict, full: bool = False) -> list[str]:
         if why:
             A.append(f"- **Why they are leaving:** {why}")
         A += ["", f"*The company:* {fin_line(c.get('financials') or {})}.",
-              f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'} · [full detail]({_link(c['symbol'])})", ""]
+              f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'}{_detail(c['symbol'])}", ""]
         return A
     role = "Incoming co-promoter" if o["verdict"] == "new_co_promoter" else "Incoming owner"
     A += [f"**{role}: {name}**" + (f" · ultimately {ult}" if ult and _flat(ult) not in _flat(name) else "") + f" · {o['label']} · {o.get('status', 'completed')}", ""]
@@ -2105,7 +2112,7 @@ def owner_analysis(c: dict, full: bool = False) -> list[str]:
     else:
         A += ["", "*Nobody is leaving as promoter.*"]
     A.append(f"*The company:* {fin_line(c.get('financials') or {})}.")
-    A.append(f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'} · [full detail]({_link(c['symbol'])})")
+    A.append(f"*Documents:* {source_links(c['own']['filings'], 3) or 'exchange registers'}{_detail(c['symbol'])}")
     if not b or b.get("status") not in ("judged", "cached"):
         A.append("> The in-depth reading of the incoming owner was not run for this company; the lines above are from the ownership reading.")
     return A + [""]
@@ -2462,7 +2469,8 @@ def cmd_run(args, runner=None) -> dict:
     ai = not args.quick
     cands = build_candidates(today, days, only, workers=max(2, min(8, args.workers)))
     members = M.FA.universe()
-    seat_c = [c for c in cands.values() if c["seat"]["candidate"]]
+    part = getattr(args, "part", "all") or "all"
+    seat_c = [c for c in cands.values() if c["seat"]["candidate"]] if part != "ownership" else []
     own_c = [c for c in cands.values() if c["own"]["candidate"]]
     log(f"[candidates] {len(seat_c)} companies for the seats, {len(own_c)} for the ownership (of {len(cands)})")
     jobs = [("seat", c) for c in seat_c] + [("own", c) for c in own_c]
@@ -2498,7 +2506,7 @@ def cmd_run(args, runner=None) -> dict:
         if (c.get("ownership") or {}).get("keep") or any(not ch.get("dropped") for ch in c.get("seat_changes", [])):
             enrich(c, today, members, actions, ai, runner, days, shares)
     n_read = sum(1 for r in M.load_filings(today, days + LEAD_DAYS) if not only or r["symbol"] in only)
-    meta = {"run_date": today.isoformat(), "window_from": start, "window_to": end, "universe": len(cands),
+    meta = {"run_date": today.isoformat(), "window_from": start, "window_to": end, "universe": len(cands), "part": part,
             "filings_read": n_read, "judged_seat": len(seat_c), "judged_own": len(own_c),
             "judge": (f"{J.MODEL} read each candidate company's complete documents" if ai else "not run (--quick): mechanical read only")}
     record = {"meta": meta, "companies": [slim(c) for c in cos]}
@@ -2518,6 +2526,213 @@ def cmd_render(args) -> None:
     print(f"re-rendered {REPORT} ({len(md.splitlines())} lines) from the run of {record['meta']['run_date']}")
 
 
+# ------------------------------------------------------- several years
+
+def history_dir(years: int) -> Path:
+    return OUT_DIR / f"PromoterChange{years}Y"
+
+
+def _same_event(a: dict, b: dict) -> bool:
+    """Two years' readings of one company are the same change: the same
+    holder — or the same owner behind another vehicle or under another name
+    ('Burman Group', 'Burman family') — arriving in both, or leaving in both;
+    or the one who arrives in the earlier reading is the promoter who stays
+    in the later one (the change completed in between)."""
+    oa, ob = a["ownership"], b["ownership"]
+    same = lambda x, y: bool(_same_holder(x, y) or same_ultimate_owner(x, y))                           # noqa: E731
+    if any(same(x, y) for k in ("arriving", "leaving") for x in oa.get(k) or [] for y in ob.get(k) or []):
+        return True
+    late, early = (oa, ob) if a["window"][1] >= b["window"][1] else (ob, oa)
+    return any(same(x, y) for x in early.get("arriving") or [] for y in late.get("staying") or [])
+
+
+_RANK = {"change_of_control": 2, "new_co_promoter": 1, "promoter_exit": 0}
+
+
+def merge_history(records: list[dict]) -> dict:
+    """The years' reported changes as one list of events, newest first. A
+    change announced in one year and completed in the next is read in both
+    (each year also reads the 120 days before it): it is listed once, with
+    the day it was first shown. The reading kept is the one that says the
+    most — an arriving owner over an exit seen a year later, then a completed
+    change over one in progress, then the one with more dated steps — and it
+    carries the latest year's word on whether the change is complete."""
+    events, same, gone = [], [], []
+    for rec in records:                                      # newest year first
+        w = (rec["meta"]["window_from"], rec["meta"]["window_to"])
+        for c in rec["companies"]:
+            o = c.get("ownership") or {}
+            if o.get("verdict") == "same_owner_different_vehicle":
+                same.append({**c, "window": w})
+            elif o.get("verdict") in REPORT_OWNERSHIP and left_out(c):
+                gone.append({**c, "window": w})
+            elif own_in_scope(c):
+                events.append({**c, "window": w, "windows": [w[1]]})
+    def key(c: dict) -> tuple:
+        o = c["ownership"]
+        return (_RANK.get(o["verdict"], 0), o.get("status") != "in progress", len((o.get("structure") or {}).get("timeline") or []), c["window"][1])
+    near = lambda k, e: min(abs((dt.date.fromisoformat(x) - dt.date.fromisoformat(e["window"][1])).days) for x in k["windows"]) <= 370   # noqa: E731
+    kept: list[dict] = []
+    for e in events:
+        twin = next((k for k in kept if k["symbol"] == e["symbol"] and near(k, e) and _same_event(k, e)), None)
+        if not twin:
+            kept.append(e)
+            continue
+        best, other = (twin, e) if key(twin) >= key(e) else (e, twin)
+        latest = max((twin, e), key=lambda c: c["window"][1])
+        days = [x for x in (twin["ownership"].get("announced_on"), e["ownership"].get("announced_on")) if x]
+        own = {**best["ownership"], "announced_on": min(days) if days else ""}
+        if latest["ownership"].get("status") != "in progress":      # an earlier reading's 'in progress' has since completed
+            own["status"] = "completed"
+        notes = list(best.get("other_years") or []) + list(other.get("other_years") or [])
+        notes.append({"year_to": other["window"][1], "label": other["ownership"].get("kind") or other["ownership"]["label"],
+                      "what_happened": other["ownership"].get("what_happened", "")})
+        windows = sorted(set(twin["windows"]) | set(e["windows"]))
+        kept[kept.index(twin)] = {**best, "ownership": own, "windows": windows, "other_years": notes,
+                                  "also_read_in": [x for x in windows if x != best["window"][1]]}
+    seen = set()
+    same = [c for c in same if not ((c["symbol"], c["ownership"].get("what_happened", "")[:60]) in seen
+                                    or seen.add((c["symbol"], c["ownership"].get("what_happened", "")[:60])))]
+    return {"events": kept, "same": same, "left_out": gone}
+
+
+def render_history(records: list[dict], merged: dict, years: int) -> str:
+    ev, same, gone = merged["events"], merged["same"], merged["left_out"]
+    span = (records[-1]["meta"]["window_from"], records[0]["meta"]["window_to"])
+    by_w = defaultdict(list)
+    for c in ev:
+        by_w[c["window"]].append(c)
+    order = {"change_of_control": 0, "new_co_promoter": 1, "promoter_exit": 2}
+    for w in by_w:
+        by_w[w].sort(key=lambda c: (order.get(c["ownership"]["verdict"], 9), bool(c["ownership"].get("small_exit")), c["symbol"]))
+    n = lambda v: sum(1 for c in ev if c["ownership"]["verdict"] == v)                                     # noqa: E731
+    lst = next((c["listing"] for c in ev if (c.get("listing") or {}).get("known")), {})
+    A = [f"# Promoter change — NiftyTotalMarket, {years} years", "",
+         f"*{span[0]} → {span[1]} · {records[0]['meta']['universe']} companies (today's index members) · read a year at a time, the ownership part only.*", "",
+         "| Year read | Changes | New controlling owner | New co-promoter | Promoter exit | of which a holding under "
+         f"{SMALL_HOLDING_PCT:g}% | Same owner, other vehicle (not counted) |", "|---|---:|---:|---:|---:|---:|---:|"]
+    for rec in records:
+        w = (rec["meta"]["window_from"], rec["meta"]["window_to"])
+        xs = by_w.get(w, [])
+        A.append(f"| {w[0]} → {w[1]} | **{len(xs)}** | {sum(1 for c in xs if c['ownership']['verdict'] == 'change_of_control')} | "
+                 f"{sum(1 for c in xs if c['ownership']['verdict'] == 'new_co_promoter')} | {sum(1 for c in xs if c['ownership']['verdict'] == 'promoter_exit')} | "
+                 f"{sum(1 for c in xs if c['ownership'].get('small_exit'))} | {sum(1 for c in same if c['window'] == w)} |")
+    A += [f"| **All {years} years** | **{len(ev)}** | {n('change_of_control')} | {n('new_co_promoter')} | {n('promoter_exit')} | "
+          f"{sum(1 for c in ev if c['ownership'].get('small_exit'))} | {len(same)} |", "",
+          "What is listed. A change in WHO the promoters are: a **new controlling owner**, a **new co-promoter** beside one who stays, or a "
+          "**promoter exit** with nobody arriving. A promoter selling a block while keeping control, shares moving inside a promoter family, "
+          "and the same owner moving its holding between its own vehicles are read but not counted. Every entry was read from the text of the "
+          "filings and from NSE's own registers — the quarterly shareholding register, Regulation 29 disclosures, bulk and block deals — and "
+          "each name and quote was checked back against the documents.", "",
+          "**Listed companies only.** The companies are today's index members, and each traded on NSE in the "
+          + (f"{lst.get('sessions', 5)} sessions to {lst.get('as_of', '')}" if lst else "latest sessions on file")
+          + ". A company taken off the exchange by its change of owner is not here"
+          + (f"; {len(gone)} such are named at the end." if gone else "."), "",
+          "**A change that runs across two years** — announced in one, completed in the next — is listed once, under the year whose reading "
+          "is the more complete, with the day it was first shown.", ""]
+    A += ["## 1. Companies where the promoters changed", "",
+          "Each row gives the **outgoing promoter** and what it holds at the end, the **new promoter** and what it holds at the end, **how the "
+          "stake was acquired** (every route, in order; where nobody arrives, how the promoter left) and who is **staying**. Each owner is "
+          f"named by who ultimately controls it, with the holding entity in brackets. A promoter who left holding under {SMALL_HOLDING_PCT:g}% "
+          "is marked: the change is real but small. \"Promoter group (NSE register)\" is the register's figure at the start and the end of "
+          "that year.", ""]
+    for rec in records:
+        w = (rec["meta"]["window_from"], rec["meta"]["window_to"])
+        xs = by_w.get(w, [])
+        A += [f"### {w[0]} → {w[1]} — {len(xs)} change{'s' if len(xs) != 1 else ''}", ""]
+        A += (ownership_list(xs) if xs else ["None."]) + [""]
+    if same:
+        A += ["### Not a change of owner — the same owner moved its holding between its own vehicles", "",
+              "Read, looked through to the ultimate owner, and not counted above.", ""]
+        A += same_owner_list(sorted(same, key=lambda c: (c["window"][1], c["symbol"]), reverse=True)) + [""]
+    A += ["## 2. How each change was structured — the timelines, with the share price", "",
+          "For each change, newest year first: what happened, the final shareholding, how the stake was acquired, the legs of the deal, then "
+          "one timeline. Rows in plain type are the documents' dated steps; rows in *italics* are the exchange's record of the same change. "
+          "Beside every date: the NSE close on that date (the next session's when the market was shut), the move on the day, and the move "
+          "since the previous step. Under each table, the share price from the last close before the first step **to the latest close on "
+          "file** — what the share has done since the change began — beside the Nifty 500. Moves allow for splits and bonuses and say so; "
+          "a demerger in between is marked †.", ""]
+    for rec in records:
+        w = (rec["meta"]["window_from"], rec["meta"]["window_to"])
+        if by_w.get(w):
+            A += [f"### {w[0]} → {w[1]}", ""]
+        for c in by_w.get(w, []):
+            A += structure_block(c)
+            if c.get("also_read_in"):
+                A += [f"*Also read in the year to {', '.join(c['also_read_in'])}; listed once, here.*", ""]
+                for x in c.get("other_years") or []:
+                    if x.get("what_happened") and x["what_happened"] != c["ownership"].get("what_happened"):
+                        A += [f"*As read in the year to {x['year_to']} ({x['label']}):* {x['what_happened']}", ""]
+    arriving = [c for rec in records for c in by_w.get((rec["meta"]["window_from"], rec["meta"]["window_to"]), []) if c["ownership"].get("arriving")]
+    A += ["## 3. The incoming owners", "",
+          f"For the {len(arriving)} changes in which somebody arrived: who the new owner or co-promoter is, who stands behind them, their record, "
+          "why they bought and what they said they would do — from the offer documents and the company's filings of the time.", ""]
+    for c in arriving:
+        A += owner_analysis(c)
+    if gone:
+        A += ["## Left out — no longer listed, or being taken off the exchange", "", "| Company | Year read | What happened | Why it is left out |", "|---|---|---|---|"]
+        A += [f"| **{c['symbol']}** — {c['company']} | {c['window'][0]} → {c['window'][1]} | {_fit(c['ownership'].get('what_happened'), 240)} | {left_out(c)} |" for c in gone]
+        A += [""]
+    A += ["## How this was read, and its limits", "",
+          "- **A year at a time.** Each year is the skill's ordinary run with the seat (MD / CEO) reading switched off: the mechanical read of "
+          "every filing and register for recall, a reading model on each candidate company's complete documents for precision, and a check of "
+          "every name, quote and figure against the record.",
+          "- **The older years rest on a narrower set of filings.** The store of every filing's first pages begins in 2024. Before it, the text "
+          "read in full is: every filing in an ownership category (open offers, offers for sale, schemes, agreements, acquisitions); every "
+          "board outcome, update, press release, shareholders' meeting and takeover disclosure of a company from five months before to eight "
+          "months after each move the exchange's registers show (a point or more in the quarterly promoter holding, a Regulation 29 disclosure, "
+          "a large deal); and any such filing whose index line itself speaks of promoters, control, an open offer or reclassification. A small "
+          "promoter's reclassification that moved the register by less than a point and was filed under a silent headline can be missed there.",
+          "- **Today's index members only.** A company that left the index or the exchange during the five years is not followed.",
+          "- **A company is followed under the symbols it carried** (NSE's list of symbol changes), in the filings, the registers and the prices.",
+          "- **Final holdings and prices** are as the documents and the exchange state them; a holding is never estimated, and a date outside "
+          "the price files is a dash.", ""]
+    return "\n".join(A) + "\n"
+
+
+def cmd_history(args, runner=None) -> dict:
+    global KEY_SUFFIX, LINKS
+    today = dt.date.fromisoformat(args.as_of) if getattr(args, "as_of", None) else dt.date.today()
+    home = OUT_DIR
+    base = Path(args.out) if getattr(args, "out", None) else history_dir(args.years)
+    records = []
+    try:
+        for k in range(args.years):
+            end = today - dt.timedelta(days=365 * k)
+            wdir = base / f"year_to_{end.isoformat()}"
+            if getattr(args, "render", False):
+                records.append(json.loads((wdir / "management_change_latest.json").read_text()))
+                continue
+            KEY_SUFFIX = "" if k == 0 else f"@{end.isoformat()}"          # the latest year shares its readings with the ordinary run
+            log(f"[history] the year to {end}")
+            sub = argparse.Namespace(as_of=end.isoformat(), days=M.WINDOW_DAYS, out=str(wdir), only=getattr(args, "only", ""),
+                                     quick=getattr(args, "quick", False), workers=args.workers, part="ownership")
+            records.append(cmd_run(sub, runner))
+    finally:
+        KEY_SUFFIX = ""
+    LINKS = False
+    try:
+        merged = merge_history(records)
+        md = render_history(records, merged, args.years)
+        base.mkdir(parents=True, exist_ok=True)
+        report = base / f"PROMOTER_CHANGE_{args.years}Y_REPORT.md"
+        report.write_text(md)
+        (base / "promoter_change_history.json").write_text(json.dumps(
+            {"years": args.years, "as_of": today.isoformat(), "windows": [r["meta"] for r in records],
+             "events": merged["events"], "same_owner": merged["same"], "left_out": merged["left_out"]}, indent=1, default=str, ensure_ascii=False))
+        rows = []
+        for c in merged["events"]:
+            rows += [{"year_read": f"{c['window'][0]} → {c['window'][1]}", **r} for r in own_rows([c])]
+        write_csv(base / "_promoter_changes.csv", rows)
+        write_csv(base / "_ownership_timelines.csv", [{"year_read": c["window"][1], **r} for c in merged["events"] for r in timeline_csv_rows([c])])
+    finally:
+        LINKS = True
+        set_out_dir(home)
+    print(f"wrote {report} ({len(md.splitlines())} lines); {len(merged['events'])} promoter changes over {args.years} years; "
+          f"{len(merged['same'])} same-owner moves; {len(merged['left_out'])} left out")
+    return {"records": records, **merged}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -2528,10 +2743,19 @@ def main() -> None:
     r.add_argument("--quick", action="store_true", help="no judge: the mechanical candidates only")
     r.add_argument("--workers", type=int, default=6)
     r.add_argument("--out", default=None)
+    r.add_argument("--part", default="all", help="all | ownership (the promoters only: no MD / CEO reading)")
+    h = sub.add_parser("history", help="the ownership part over several years, a year at a time, in one report")
+    h.add_argument("--years", type=int, default=5)
+    h.add_argument("--as-of", dest="as_of", default=None)
+    h.add_argument("--only", default="")
+    h.add_argument("--quick", action="store_true")
+    h.add_argument("--workers", type=int, default=6)
+    h.add_argument("--out", default=None)
+    h.add_argument("--render", action="store_true", help="re-render from the windows already run")
     x = sub.add_parser("render")
     x.add_argument("--out", default=None)
     args = ap.parse_args()
-    {"run": cmd_run, "render": cmd_render}[args.cmd](args)
+    {"run": cmd_run, "render": cmd_render, "history": cmd_history}[args.cmd](args)
 
 
 if __name__ == "__main__":

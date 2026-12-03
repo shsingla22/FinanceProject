@@ -1,0 +1,119 @@
+June 02, 2022
+
+The Manager,
+Department of Corporate Services
+BSE Limited
+Floor 25, P.J. Towers,
+Dalal Street, Mumbai – 400 001
+BSE Scrip code – [532541]
+Non-Convertible Bond ISIN INE591G08012
+
+The General Manager,
+Department of Corporate Services
+The National Stock Exchange of India Limited
+Exchange Plaza,
+Plot No. C/1, G Block, Bandra Kurla Complex,
+Bandra, Mumbai – 400 051
+NSE Scrip code – [COFORGE]
+
+Sub: Press Release- Coforge launches container security and monitoring services powered by
+Sysdig
+Dear Sir/Madam,
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirement) Regulation
+2015, enclosed herewith is a press release issued by the Company on the captioned subject, the content
+of which is self-explanatory
+This is for the information of the Exchange and the members
+Thanking You,
+Yours Faithfully,
+For Coforge Limited
+(Erstwhile NIIT Technologies Limited)
+signed by
+BARKHA Digitally
+BARKHA SHARMA
+Date: 2022.06.02
+SHARMA 08:47:55 +05'30'
+
+Barkha Sharma
+Company Secretary
+ACS 24060
+
+Coforge Limited
+(Erstwhile known as NIIT Technologies Limited)
+Special Economic Zone, Plot No. TZ-2 & 2A, Sector - Tech Zone, Greater Noida (UP) - 201308, India.
+Tel.: +91 120 4592 300, Fax: +91 120 4592 301 www.coforgetech.com
+Registered Office: 8, Balaji Estate, Third Floor, Guru Ravi Das Marg, Kalkaji, New Delhi - 110 019, India.
+Tel.: +91 11 41029 297, Fax: +91 11 2641 4900
+CIN: L72100DL1992PLC048753
+
+
+Coforge launches container security and monitoring services
+powered by Sysdig
+Greater NOIDA, India, June 2, 2022: Coforge Limited (NSE: COFORGE), a global digital services and
+solutions provider has partnered with Sysdig, the unified cloud and container security leader, to enable
+customer success in the new multi-cloud environment by offering visibility across cloud & container
+workloads from source to run. With Sysdig, Coforge provides container services to help organizations
+reduce risk and deliver reliable cloud applications by addressing the essential security use cases of running
+Kubernetes and containers in multi-cloud production environments. Built on open-source standards,
+including Falco, Sysdig enables customers to prioritize software vulnerabilities, detect and respond to
+threats, and manage configurations, permissions, and compliance.
+Phil Williams, VP, Corporate Development & Strategic Alliances, Sysdig, said, “The cloud has a steep
+learning curve and Coforge is providing end to end services, helping their customers select, implement,
+and manage their cloud journey. We provide a platform for our partners and their customers to secure and
+operate cloud applications. With broad expertise in cloud and container security and a strong knowledge of
+Sysdig, we are certain Coforge clients will succeed in the cloud with Coforge’s leadership. Further, he
+added, “As Sysdig expands globally, this collaboration with Coforge will also help us engage with customers
+across industries like insurance, financial services, and travel.”
+Sanjeev Prasad, EVP & Global Business Head, Cloud & APAC, Coforge, said “Our recent strategic
+partnership with Sysdig reiterates our commitment to building our capabilities to provide a secure and
+seamless environment to our customers as they advance in their multi-cloud journey. The partnership will
+improve our customer’s cloud-native security posture by providing them unified visibility and security across
+all their cloud platforms in turn enabling them to focus on broader business objectives.” He also added, “As
+part of our vision to #EngageWithTheEmerging; we scout for partnerships with innovative companies like
+Sysdig; therefore, offering to customers robust technology implementation, integration, and high-quality
+delivery standards.”
+As part of the partnership with Sysdig, Coforge will provide customers with:
+● Container Strategy & Assessment: Providing roadmap and strategy aligned with customers’
+business requirements.
+● DevSecOps: Integrating security within the DevOps process and every aspect of the application
+deployment lifecycle.
+● Container Management: 24x7 cloud operations for end-to-end management of container solution
+deployments.
+● Cloud & Container Security: Managing cloud security risk by integrating image scanning, threat
+prevention, detection, and enforcing compliance and remediation into a secure DevOps workflow.
+● Cloud & Container Monitoring: Maximizing performance and ensuring availability of cloud-native
+applications by monitoring, troubleshooting, and speeding up incident response and forensics.
+Share this on social media:
+#Coforge and @Sysdig partners to launch container services to help deliver reliable and secure cloud
+applications #EngageWithTheEmerging #cloud #cloudcomputing
+
+© 2022 Coforge
+
+
+About Sysdig
+Sysdig is driving the standard for cloud and container security. The company pioneered cloud-native
+runtime threat detection and response by creating Falco and Sysdig as open source standards and key
+building blocks of the Sysdig platform. With the platform, teams can find and prioritize software
+vulnerabilities, detect and respond to threats, and manage cloud configurations, permissions and
+compliance. From containers and Kubernetes to cloud services, teams get a single view of risk from source
+to run, with no blind spots, no guesswork, no black boxes. The largest and most innovative companies
+around the world rely on Sysdig.
+Learn more at www. https://sysdig.com/
+About Coforge
+Coforge is a global digital services and solutions provider, that leverages emerging technologies and deep
+domain expertise to deliver real-world business impact for its clients. A focus on very select industries, a
+detailed understanding of the underlying processes of those industries and partnerships with leading
+platforms provides us a distinct perspective. Coforge leads with its product engineering approach and
+leverages Cloud, Data, Integration and Automation technologies to transform client businesses into
+intelligent, high growth enterprises. Coforge’s proprietary platforms power critical business processes
+across its core verticals. The firm has a presence in 21 countries with 25 delivery centers across nine
+countries.
+Learn more at www.coforge.com
+For media queries:
+Santanu Bhattacharya
+PR & Communications,
+Coforge Ltd.
+santanu.b@coforge.com
+
+© 2022 Coforge
+
+

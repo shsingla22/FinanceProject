@@ -1,0 +1,584 @@
+July 1, 2022
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai - 400001.
+
+National Stock Exchange of India Ltd.,
+Exchange Plaza, C/1, G Block,
+Bandra - Kurla Complex, Bandra (E),
+Mumbai – 400051.
+
+Scrip ID: BSOFT
+Scrip Code: 532400
+
+Symbol: BSOFT
+Series: EQ
+
+Kind Attn: The Manager,
+Department of Corporate Services
+
+Kind Attn: The Manager,
+Listing Department
+
+Subject: -
+
+Disclosure of Voting results of Postal Ballot
+
+Dear Sir/Madam,
+This is with reference to our intimation dated May 31, 2022 about the postal ballot process
+undertaken by Birlasoft Limited for seeking approval of members for buyback of its equity
+shares. The remote e-voting period commenced from 09.00 a.m. (IST) on Wednesday, June
+1, 2022 and ended at 05.00 p.m. (IST) on Thursday, June 30, 2022.
+Pursuant to the provisions of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, (“the Regulations”) and the Companies
+Act, 2013, we wish to inform that the resolution for buyback of equity shares of the
+Company is passed with requisite majority on June 30, 2022.
+In this regard, please find enclosed herewith the following:
+1.
+
+Voting results as required under Regulation 44 of the Regulations; and
+
+2.
+
+Report of Scrutinizer dated June 30, 2022, pursuant to Section 108 and 110 of the
+Companies Act, 2013 and read with the Companies (Management and Administration)
+Rules, 2014.
+
+The voting results along with the Scrutinizer's Report will also be available on the Company's
+website at www.birlasoft.com and on the website of National Securities Depositories Limited
+at www.evoting.nsdl.com.
+
+
+Kindly take the same on your records.
+Thanking you.
+Yours faithfully,
+For Birlasoft Limited
+
+Sneha Padve
+Company Secretary & Compliance Officer
+Encl.: - As mentioned above.
+
+
+Validate
+
+Home
+
+Import XML
+
+General information about company
+Scrip code
+
+532400
+
+NSE Symbol
+
+BSOFT
+
+MSEI Symbol
+
+NOTLISTED
+
+ISIN
+
+INE836A01035
+
+Name of the company
+
+Birlasoft Limited
+
+Type of meeting
+
+Postal Ballot
+
+Date of the meeting / last day of receipt of
+postal ballot forms (in case of Postal Ballot)
+
+30-06-2022
+
+Start time of the meeting
+End time of the meeting
+
+
+Home
+
+Validate
+
+Scrutinizer Details
+Name of the Scrutinizer
+Firms Name
+Qualification
+
+Jayavant B. Bhave
+J. B. Bhave & Co.
+Company Secretaries
+CS
+
+Membership Number
+
+FCS 4266
+
+Date of Board Meeting in which appointed
+
+23-05-2022
+
+Date of Issuance of Report to the company
+
+30-06-2022
+
+
+Home
+
+Validate
+
+Voting results
+Record date
+
+27-05-2022
+
+Total number of shareholders on record date
+
+335482
+
+No. of shareholders present in the meeting either in person or through proxy
+a) Promoters and Promoter group
+b) Public
+No. of shareholders attended the meeting through video conferencing
+a) Promoters and Promoter group
+b) Public
+No. of resolution passed in the meeting
+Disclosure of notes on voting results
+
+1
+
+Add Notes
+
+
+Validate
+
+Home
+
+Resolution (1)
+Resolution required: (Ordinary / Special)
+
+Special
+
+Whether promoter/promoter group are interested in the agenda/resolution?
+
+No
+
+Description of resolution considered
+
+Category
+
+Mode of voting
+
+No. of shares held
+
+No. of votes
+polled
+
+% of Votes polled
+on outstanding
+shares
+
+No. of votes – in
+favour
+
+No. of votes –
+against
+
+(1)
+
+(2)
+
+(3)=[(2)/(1)]*100
+
+(4)
+
+(5)
+
+E-Voting
+
+(6)=[(4)/(2)]*100
+
+(7)=[(5)/(2)]*100
+
+100.0000
+
+112905785
+
+0
+
+100.0000
+
+0.0000
+
+112905785
+
+100.0000
+
+112905785
+
+0
+
+100.0000
+
+0.0000
+
+83074610
+
+80.7657
+
+82842122
+
+232488
+
+99.7201
+
+0.2799
+
+83074610
+
+80.7657
+
+82842122
+
+232488
+
+99.7201
+
+0.2799
+
+2160217
+
+3.3775
+
+2147833
+
+12384
+
+99.4267
+
+0.5733
+
+63958958
+
+2160217
+
+3.3775
+
+2147833
+
+12384
+
+99.4267
+
+0.5733
+
+279723582
+
+198140612
+
+70.8344
+
+197895740
+
+244872
+
+99.8764
+
+0.1236
+
+Promoter and
+Poll
+Promoter Group
+Postal Ballot (if applicable)
+Total
+
+112905785
+
+E-Voting
+102858839
+
+Poll
+Postal Ballot (if applicable)
+Total
+
+102858839
+
+E-Voting
+Public- Non
+Institutions
+
+% of votes in
+% of Votes against
+favour on votes
+on votes polled
+polled
+
+112905785
+112905785
+
+PublicInstitutions
+
+Approval of the buyback of equity shares of the Company
+
+63958958
+
+Poll
+Postal Ballot (if applicable)
+Total
+
+Total
+
+Total
+
+Whether resolution is Pass or Not.
+Disclosure of notes on resolution
+
+Yes
+Add28.00
+Notes
+
+* this fields are optional
+
+Details of Invalid Votes
+Category
+
+No. of Votes
+
+Promoter and Promoter Group
+
+0
+
+Public Insitutions
+
+0
+
+Public - Non Insitutions
+
+0
+
+Note:
+Total no. of shares held include1. 367,350 shares of the Company are held by Employee Welfare Trust. As provided in the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, the Trustees are not entitled to vote in respect of the shares held by the
+Trust.
+2. 211,930 shares of the Company are transferred to Investor Education and Protection Fund Authority. The voting rights on these shares remain frozen until the rightful owner claims the shares.
+3. 14,000 shares of the Company are transferred to Unclaimed Suspense Account. The voting rights on these shares remain frozen until the rightful owner claims the shares.
+
+
+Jayavant B. Bhave
+B.Com. LL.B. Dip.IRPM,FCS
+
+Company Secretaries
+Office : Flat No. 9, Karan Aniket, Plot No. 37, Shri Varanasi Co-op Soc. Ltd
+Off Banglore-Mumbai Bye Pass, Behind Atul Nagar, Warje, Pune 411 058.
+Ph. : +91 020 - 25204357/59, E-mail : jbbhave@gmail.com
+
+June 30, 2022
+To
+
+Ms. Sneha Padve
+Company Secretary
+Birlasoft Limited
+35 & 36, Rajiv Gandhi Infotech Park,
+Phase — I, MIDC, Hinjawadi,
+Pune 411057, India
+Sub: Report of Scrutinizer on Voting Process (Remote E-voting) conducted pursuant to the
+provisions of Section 108 and 110 of the Companies Act, 2013 ('the Act') read with Companies
+(Management and Administration) Rules, 2014
+Dear Ms. Padve,
+I refer to my appointment as Scrutinizer for the purpose of scrutinizing the results of remote
+e-voting in respect of the following resolution contained in the Notice dated May 27, 2022 which
+concluded on Thursday, June 30, 2022 at 5 p.m. (IST).
+1.
+
+Approval for the Buyback of Equity Shares of the Company
+
+I now enclose my report to the Chairman of your Company on the result of the Voting Process.
+You are requested to take the same on record and acknowledge.
+Thanking you
+Yours faithfully
+
+For J. B. Bhave & Co.
+Company Secretaries
+rn
+
+F
+C
+SEC
+
+Jayavant B. Bhave
+FCS 4266 CP 3068
+
+
+Jayavant B. Bhave
+B.Corn. LL.B. Dip.IRPM,FCS
+
+). 8.81.
+E7)
+C
+Company
+Secretarie
+
+Office : Hat No. 9, Karan Aniket, Plot No. 37, Shri Varanasi Co-op Soc. Ltd
+Off Banglore Mumbai Bye Pass, Behind Atul Nagar, Warje, Pune 411 058.
+Ph. : +91 020
+25204357/59, E-mail : jbbhave@gmail.com
+
+SCRUTINIZER'S REPORT
+[Pursuant to Section 108 and Section 110 of the Companies Act, 2013 read with Companies
+(Management and Administration) Rules, 2014]
+To
+Mrs. Amita Birla
+Chairman
+Birlasoft Limited
+35 & 36, Rajiv Gandhi Infotech Park,
+Phase — I, MIDC, Hinjawadi,
+Pune 411057, India
+Sub: Report of Scrutinizer on Voting Process carried out through Postal Ballot ("remote
+E-voting") conducted pursuant to the provisions of Section 108 and 110 of the Companies Act,
+2013 ('the Act') read with Companies (Management and Administration) Rules, 2014
+Dear Madam,
+The Board of Directors of Birlasoft Limited ('the Company') issued the postal ballot notice dated May
+27, 2022 (hereinafter referred as "Notice") and decided to provide to the members of the Company,
+facility to exercise their voting rights on the resolutions as set out in the notice through Postal Ballot
+("remote e-voting"); as required under the provisions of Section 108 and 110 of the Companies Act,
+2013 read with the Companies (Management and Administration) Rules, 2014.
+I, Jayavant B. Bhave, Proprietor, M/s J. B. Bhave & Co., Company Secretaries, Pune having
+Membership No. FCS 4266 and Certificate of Practice Number 3068 have been appointed as the
+Scrutinizer vide board meeting held on May 23, 2022 for the purpose of scrutinizing the results of
+remote e-voting; in a fair and transparent manner and ascertaining the requisite majority for passing
+of resolution as contained in the notice and reproduced herein below:
+RESOLUTION:
+1. Special Resolution: Approval for the Buyback of Equity Shares of the Company.
+
+I hereby submit my report on the Resolution proposed in the postal ballot notice as under:
+1. The members of the company whose names were recorded in the Register of Members or in the
+Register of Beneficial Owners maintained in the depositories as on the Cut-off date i.e., May 27,
+2022 were entitled to vote on the Resolution in the notice.
+2. The Postal Ballot Notice was sent to all the Members, whose e-mail addresses were registered
+with the Company or with the Depositories/Depository Participants or with the Company's
+Registrar and Transfer Agent, Link Intime India Private Limited.
+8. 94,
+CS 288
+SEC
+
+
+o
+Company Secretaries
+
+3. The Company had published on Wednesday, June 1, 2022 an advertisement about the dispatch
+of Postal Ballot Notice in Financial Express (English), Indian Express (English) and Loksatta
+(Marathi).
+4. The votes exercised through e-voting facility from Wednesday, June 1, 2022 at 09:00 am. (1ST) to
+Thursday, June 30, 2022 at 05:00 pm (1ST) (both days inclusive); being the last date for remote evoting; were considered for my scrutiny.
+5.
+
+After the closure of Voting period on Thursday, June 30, 2022, I have unblocked the electronic
+votes in the presence of two witnesses not in the employment of the Company.
+
+6. The details containing list of the members who cast their votes electronically on the resolution;
+was downloaded from the e-voting system of National Securities Depository Limited ("NSDL")
+(URL: https://eservices.nsdl.com).
+7.
+
+I have scrutinized, downloaded and counted the votes casted through remote e-voting facility
+and their particulars have been recorded in accordance with the Companies (Management and
+Administration) Rules, 2014 for the purpose of this report.
+
+8. Members voted have cast their votes through remote e-voting.
+
+9. The results of voting are as under:
+
+Summary of Votes cast by remote e-voting
+Resolution No. 1- Approval for the Buyback of Equity Shares of the Company
+i.
+
+Voted in favour of the resolution:
+Number of votes cast by F% of total number of valid
+votes cast
+them
+99.8764
+197895740
+2458 ,
+
+Number of members voted
+
+ii.
+
+Voted against the resolution:
+Number of members voted
+89
+
+iii.
+
+Number of votes cast by
+them
+244872
+
+% of total number of valid
+votes cast
+0.1236
+
+Invalid votes:
+Number of members whose
+votes were declared invalid
+NIL
+
+Total Number of votes cast by
+them
+NIL
+86,
+ti
+--)
+
+68 rn
+
+0,
+ANY SEG
+
+
+ggiave&
+Company Secretaries
+
+10. The Register, all other papers and relevant records relating to voting will be handed over to the
+Company for safe keeping.
+Result:
+The resolution has secured requisite 3/, majority of votes and has been passed as a Special
+Resolution.
+The Chairman or any other person of the Company duly authorised by the Chairman may accordingly
+declare the result of voting through remote e-voting facility in respect of the Resolution mentioned
+in the Postal Ballot Notice.
+Thanking You.
+Yours faithfully,
+For J. B. Bhave & Co.
+Company Secretaries
+T
+.~PJQ"
+8 rn
+
+*
+Jayavant B. Bhave
+FCS 4266 CP 3068
+
+"I'vr SEGR
+
+UDIN: F004266D000548546
+PR. No. 1238/2021
+Date: June 30, 2022
+Place: Pune
+We understand that the votes were unblocked from the e-voting website of NSDL i.e.
+https://eservices.nsdl.com in our presence at 5.10 p.m. on Thursday, June 30, 2022.
+
+Ruchita Deshpande
+
+Counter-signed by:
+
+Sneha Padve
+Company Secretary
+Birlasoft Limited
+
+Chinmay Lele
+
+

@@ -1,0 +1,2238 @@
+POLYCAB INDIA LIMITED
+Polycab House, 771 Mogul Lane, Mahim (W), Mumbai – 400016
+CIN: L31300GJ1996PLC114183
+Tel : +91 22 2432 7070-74 Fax : +91 22 2432 7075
+Email: shares@polycab.com Website: www.polycab.com
+
+Date: 21st July 2021
+To
+Department of Corporate Services
+BSE Limited
+Phiroze Jeejeebhoy Towers, Dalal Street
+Mumbai – 400 001
+
+To
+Listing Department
+National Stock Exchange of India Limited
+C-1, G-Block, Bandra-Kurla Complex
+Bandra (E), Mumbai – 400 051
+
+Scrip Code: 542652 Scrip Symbol: Polycab
+ISIN:- INE455K01017
+Dear Sir / Madam
+Sub: Un-audited Interim Condensed (Standalone and Consolidated)
+Financial Statements for the quarter ended 30th June 2021.
+With reference to the captioned subject, please find enclosed herewith the un-audited Interim
+Condensed (Standalone and Consolidated) Financial Statements of the Company, along with
+Review Reports for the quarter ended 30th June 2021 as approved by the Board of Directors
+at its meeting held today i.e. 21st July 2021.
+Kindly take the same on your record.
+
+Thanking you
+Yours Faithfully
+For Polycab India Limited
+
+Company Secretary and Compliance Officer
+Membership No.: A18321
+Address: Polycab House, 771, Mogul Lane
+Mahim (West), Mumbai - 400 016
+
+Registered Office:
+Unit No.4, Plot No.105, Halol Vadodara Road,
+Village Nurpura, Taluka Halol, Panchmahal, Gujarat-389350
+Tel : 2676- 227600 / 227700
+
+
+Unaudited Interim Condensed
+Consoldiated Financial Statements
+
+30 June 2021
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+Index
+Auditors' Review Report
+Balance Sheet
+Statement of Profit and Loss
+Statement of Changes in Equity
+Statement of Cash Flows
+Overview and notes to the condensed financial statements
+A Overview
+1
+Corporate Information
+2A Basis of preparation
+2B Use of estimates and judgements
+2C Accounting policies
+2D Estimation of uncertainties relating to global health pandemic from COVID-19
+2C Recent pronouncement
+B
+
+Notes to condensed financial statements
+3
+Property, plant and equipment
+4
+Right of use assets
+5
+Intangible assets
+6
+Investment
+7
+Cash and cash equivalents
+8
+Inventories
+9
+Borrowings
+10
+Trade payables
+11
+Revenue from operations
+12
+Other income
+13
+Finance cost
+14
+Other expenses
+15
+Earnings per share
+16
+Contingent liabilities and commitments
+17
+Related party disclosure
+18
+Segment Reporting
+19
+Financial Instruments and Fair Value Measurement
+20
+Financial Risk Management Objectives And Policies
+21
+Hedging activity and derivatives
+22
+Income Tax order effect
+23
+Events after the reporting period
+24
+Others
+
+Page No.
+1
+3
+4
+5
+5
+
+6
+6
+6
+6
+6
+6
+
+7
+8
+8
+9
+9
+9
+10
+11
+12
+12
+13
+13
+13
+14
+14
+16
+18
+19
+22
+23
+23
+23
+
+
+Page 1 of 23
+
+
+Page 2 of 23
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Balance Sheet as at 30 June 21
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Goodwill
+Right of use assets
+Intangible assets
+Intangible under development
+Investment accounted for using the equity method
+Financial assets
+(a) Trade receivables
+(b) Other financial assets
+Non-current tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+
+3
+3
+
+18,165.55
+1,269.53
+68.80
+353.48
+218.40
+5.96
+96.78
+
+18,261.17
+990.50
+22.58
+341.00
+71.25
+118.18
+
+1,300.11
+617.41
+458.60
+0.11
+464.49
+23,019.22
+
+1,283.60
+615.18
+297.59
+0.11
+419.52
+22,420.68
+
+8
+
+26,025.79
+
+19,879.10
+
+6B
+
+5,888.40
+9,292.12
+752.72
+3,242.87
+150.59
+354.88
+2,828.52
+48,535.89
+71,555.11
+
+6,231.27
+14,357.67
+2,378.03
+2,935.15
+122.66
+259.37
+1,563.18
+47,726.43
+70,147.11
+
+1,491.60
+46,802.60
+48,294.20
+201.06
+48,495.26
+
+1,491.19
+46,048.21
+47,539.40
+188.29
+47,727.69
+
+9A
+
+911.99
+237.77
+346.58
+287.73
+417.62
+2,201.69
+
+1,036.76
+226.34
+340.96
+251.44
+418.14
+2,273.64
+
+9B
+
+2,256.09
+110.50
+
+1,450.09
+111.83
+
+465.14
+14,112.52
+614.43
+3,001.89
+255.36
+42.23
+20,858.16
+71,555.11
+0.004425
+
+258.13
+13,222.19
+1,306.93
+3,277.92
+235.25
+283.44
+20,145.78
+70,147.11
+(0.002454)
+
+4
+5
+6A
+
+Current assets
+Inventories
+Financial assets
+(a) Investments
+(b) Trade receivables
+(c) Cash and cash equivalents
+(d) Bank balance other than cash and cash equivalents
+(e) Loans
+(f) Other financial assets
+Other current assets
+
+7
+
+Total assets
+
+EQUITY AND LIABILITIES
+Equity
+(a) Equity share capital
+(b) Other equity
+Non-controlling interests
+Liabilities
+Non-current liabilities:
+Financial liabilities
+(a) Borrowings
+(b) Lease liabilities
+Other non-current liabilities
+Provisions
+Deferred tax liabilities (net)
+Current liabilities:
+Financial liabilities
+(a) Borrowings
+(b) Lease liabilities
+(c) Trade payables
+Total outstanding dues of micro enterprises and small enterprises
+Total outstanding dues of creditors other than micro enterprises and small enterprises
+(d) Other financial liabilities
+Other current liabilities
+Provisions
+Current tax liabilities (net)
+
+10
+
+Total equity and liabilities
+Corporate information and summary of significant accounting policies
+1&2
+Contingent liabilities and commitments
+16
+Other notes to accounts
+17 to 24
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+
+Bhavesh Dhupelia
+Partner
+Membership No. 042070
+
+Place: Mumbai
+Date: 21 July 2021
+
+Page 3 of 23
+
+
+Polycab India Limited
+
+INCOME
+Revenue from operations
+Other income
+Total income
+EXPENSES
+Cost of materials consumed
+Purchases of stock-in-trade
+Changes in inventories of finished goods, stock-in-trade and work-in-progress
+Project bought outs and subcontracting cost
+Employee benefits expense
+Finance cost
+Depreciation and amortisation expense
+Other expenses
+Total expenses
+Profit before share of profit/(loss) of joint ventures and exceptional items
+Share of profit/(loss) of joint ventures (net of tax)
+Profit before tax and exceptional items
+Exceptional items
+Profit before tax
+Income tax expenses
+Current tax
+Adjustment of tax relating to earlier periods (refer note 22)
+Deferred tax (credit)/charge
+Total tax expense
+Profit for the period
+Other comprehensive income
+Items that will not be reclassified to profit or loss
+Re-measurement gains / (losses) on defined benefit plans
+Income tax relating to items that will not be reclassified to Profit or Loss
+Items that will be reclassified to profit or loss
+Exchange difference on translation of foreign operations
+Designated cash flow hedges
+Income tax relating to items that will be reclassified to Profit or Loss
+Other comprehensive income for the period, net of tax
+Total comprehensive income for the period, net of tax
+Profit for the period attributable to:
+Equity shareholders of parent company
+Non controlling interests
+
+11
+12
+
+13
+14
+
+Other comprehensive Income attributable to:
+Equity shareholders of parent company
+Non controlling interests
+Total comprehensive Income attributable to:
+Equity shareholders of parent company
+Non controlling interests
+
+18,805.17
+252.93
+19,058.10
+
+9,765.95
+336.28
+10,102.23
+
+17,230.65
+1,261.99
+(4,338.19)
+244.54
+958.57
+121.64
+521.33
+2,054.18
+18,054.71
+1,003.39
+(21.40)
+981.99
+981.99
+
+5,129.55
+424.56
+1,262.18
+280.80
+812.48
+162.96
+442.72
+1,281.61
+9,796.86
+305.37
+(11.68)
+293.69
+97.18
+390.87
+
+263.81
+(30.55)
+(3.89)
+229.37
+752.62
+
+80.25
+(861.07)
+(3.86)
+(784.68)
+1,175.55
+
+(48.48)
+12.20
+
+(6.91)
+1.80
+
+(0.33)
+12.77
+(3.21)
+(27.05)
+725.57
+
+0.31
+302.23
+(76.06)
+221.37
+1,396.92
+
+739.85
+12.77
+752.62
+
+1,176.02
+(0.47)
+1,175.55
+
+(27.05)
+(27.05)
+
+221.37
+221.37
+
+712.80
+12.77
+725.57
+
+1,397.39
+(0.47)
+1,396.92
+
+4.96
+4.94
+
+7.90
+7.87
+
+15
+
+Earnings per share (not annualised)
+
+15
+Weighted average equity shares used in computing earnings per equity share
+Basic
+149,137,399
+Diluted
+149,807,682
+Corporate information and summary of significant accounting policies
+1&2
+Contingent liabilities and commitments
+16
+Other notes to accounts
+17 to 24
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+
+Bhavesh Dhupelia
+Partner
+Membership No. 042070
+Place: Mumbai
+Date: 21 July 2021
+
+Page 4 of 23
+
+148,915,184
+149,394,033
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Statement of Changes in Equity for period ended 30 June 21
+A) Equity Share Capital
+Balance at the beginning of the period
+Issue of equity shares on exercise of employee stock options
+Balance at the end of the period
+
+1,491.19
+2.40
+1,493.59
+
+1,488.79
+2.40
+1,491.19
+
+B) Other Equity
+
+As at 1 Apr 2020
+Profit after tax for the three months
+Items of OCI for the period, net of tax
+Re-measurement gains / (losses) on defined benefit plans
+Exchange difference on translation of foreign operations
+Designated cash flow hedges
+Share-based payments to employees
+Exercise of employee stock option
+Amount received on exercise of employee stock options
+Issue of equity shares on exercise of employee stock options
+As at as at 30 Jun 2020
+Profit after tax for the nine months
+Items of OCI for the period, net of tax
+Re-measurement gains / (losses) on defined benefit plans
+Exchange difference on translation of foreign operations
+Designated cash flow hedges
+Share-based payments to employees
+Exercise of employee stock option
+Amount received on exercise of employee stock options
+Issue of equity shares on exercise of employee stock options
+As at as at 31 Mar 2021
+Profit after tax for the three months
+Items of OCI for the year, net of tax
+Re-measurement gains / (losses) on defined benefit plans
+Exchange difference on translation of foreign operations
+Designated cash flow hedges
+Share-based payments to employees
+Exercise of employee stock option
+Amount received on exercise of employee stock options
+Issue of equity shares on exercise of employee stock options
+As at 30 Jun 21
+
+27.15
+-
+
+7,149.55
+-
+
+614.00
+-
+
+241.45
+-
+
+28,967.59
+1,176.02
+
+(126.49)
+-
+
+2.11
+-
+
+36,875.36
+1,176.02
+
+150.00
+(0.47)
+
+37,025.36
+1,175.55
+
+11.22
+15.17
+(37.67)
+15.87
+-
+
+37.13
+7,186.68
+-
+
+614.00
+-
+
+33.03
+(11.22)
+263.26
+-
+
+(5.11)
+30,138.50
+7,644.92
+
+226.17
+99.68
+-
+
+0.31
+2.42
+-
+
+(5.11)
+0.31
+226.17
+33.03
+15.17
+(0.54)
+38,320.41
+7,644.92
+
+149.53
+38.66
+
+(5.11)
+0.31
+226.17
+33.03
+15.17
+(0.54)
+38,469.94
+7,683.58
+
+53.50
+68.88
+(133.29)
+4.96
+-
+
+131.42
+7,318.10
+-
+
+614.00
+-
+
+77.16
+(53.50)
+286.92
+-
+
+40.86
+37,824.28
+739.85
+
+(99.68)
+-
+
+(2.47)
+(0.05)
+-
+
+40.86
+(2.47)
+(99.68)
+77.16
+68.88
+(1.87)
+46,048.21
+739.85
+
+0.10
+188.29
+12.77
+
+40.86
+(2.37)
+(99.68)
+77.16
+68.88
+(1.87)
+46,236.50
+752.62
+
+12.59
+15.97
+(29.42)
+4.10
+
+29.03
+7,347.13
+
+614.00
+
+26.01
+(12.59)
+300.34
+
+(36.28)
+38,527.85
+
+9.56
+9.56
+
+(0.33)
+(0.38)
+
+(36.28)
+(0.33)
+9.56
+26.01
+15.97
+(0.39)
+46,802.60
+
+201.06
+
+(36.28)
+(0.33)
+9.56
+26.01
+15.97
+(0.39)
+47,003.66
+
+Unaudited Interim Condensed Standalone Statement of Cash flows for the period ended 30 June 2021
+
+Profit before tax
+Adjustments to reconcile profit before tax to net cash flows
+Movements in working capital
+Income tax paid (including TDS) (net of refunds)
+Net cash flows generated form / (used in) operating activities
+Net cash flows generated form / (used in) investing activities
+Net cash flows generated form / (used in) financing activities
+Net increase / (decrease) in cash and cash equivalents
+Cash and cash equivalents at the beginning of the period
+Cash and cash equivalents at the period end
+
+981.99
+750.70
+(2,683.48)
+(633.48)
+(1,584.27)
+(802.00)
+747.69
+(1,638.58)
+2,378.87
+740.29
+
+390.87
+230.71
+2,771.12
+(350.79)
+3,041.91
+(3,164.78)
+615.28
+492.40
+1,721.62
+2,214.02
+
+452.16
+299.40
+1.16
+752.72
+
+383.78
+1,828.00
+2.24
+2,214.02
+
+(12.43)
+740.29
+
+2,214.02
+
+Unaudited Interim Condensed Standalone Statement of Cash flows for the period ended 30 June 2021
+
+Balances with banks
+In current accounts
+Deposits with original maturity of less than 3 months
+Cash in hand
+Cash and cash equivalents
+Cash Credit from banks (Secured)
+Cash and cash equivalents in Cash Flow Statement
+Corporate Information and summary of significant accounting policies
+Contingent liabilities and commitments
+Other notes to accounts
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+Bhavesh Dhupelia
+Partner
+Membership No. 042070
+
+Place: Mumbai
+Date: 21 July 2021
+
+Page 5 of 23
+
+1&2
+16
+17 to 24
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+1. Corporate information
+Polycab India Limited (the
+(CIN - L31300GJ1996PLC114183) was incorporated as
+Wires Private
+on 10
+January 1996 at Mumbai as a private limited company under the Companies Act, 1956. The Company became a deemed public limited
+company under Section 43A(1) of the Companies Act, 1956, and the word
+was struck off from the name of the Company with effect
+from 30 June 2000. Thereafter, the Company was converted into a private limited company under section 43A(2A) of the Companies Act,
+1956, and the word
+was added in the name of the Company with effect from 15 June 2001. Subsequently, the Company was
+converted into a public limited company, the word
+was struck off from the name of the Company and consequently, a fresh
+certificate of incorporation dated 29 August 2018 was issued by the Registrar of Companies, National Capital Territory of Delhi and
+Haryana
+recording the change of the
+name to
+Wires
+Thereafter, the name of the Company was
+changed from
+Wires
+to
+India
+and a fresh certificate of incorporation dated 13 October 2018 was issued
+by the ROC. The Consolidated Financial Statements relates to Polycab India Limited
+Parent
+along with its subsidiaries
+The registered office of the Parent Company is Unit 4, Plot Number 105, Halol Vadodara Road, Village Nurpura, Taluka Halol, Panchmahal,
+Gujarat 389350.
+The Group is the largest manufacturer of Wires and Cables in India and fast growing player in the Fast Moving Electrical Goods (FMEG)
+space. The Group is also in the business of Engineering, Procurement and Construction (EPC) projects. The Group owns 23 manufacturing
+facilities, located across the states of Gujarat, Maharashtra, Uttarakhand, and U.T. Daman.
+
+2. Summary of significant accounting policies
+Basis of preparation
+These unaudited interim condensed consolidated financial statements for the three months ended 30 June 2021
+financial
+have been prepared in accordance with the accounting principles generally accepted in India, including the recognition and
+measurement principles laid down in Indian Accounting Standards (Ind AS) 34, Interim Financial Reporting as specified under section 133
+of the Companies Act, 2013
+read with relevant rules issued thereunder. Accordingly, the said interim financial statements do not
+include all the information required for a complete set of annual Ind AS financial statements and should be read in conjunction with the
+latest annual financial statements and related notes included in the
+Annual Report for the year ended 31 March 2021.
+However, selected explanatory notes are included to explain events and transactions that are significant for the understanding of the
+
+The Board of Directors approved the Consolidated Financial Statements for the quarter ended 30 June 2021 and authorised for issue on 21
+July 2021.
+
+B)
+
+Use of estimates and judgements
+The preparation of the condensed financial statements requires the use of certain critical accounting estimates and judgements. It also
+requires the Management to exercise judgement in the process of applying the
+accounting policies. The areas where estimates are
+significant to the condensed financial statements, or areas involving a higher degree of judgement or complexity, are the same as those
+
+C)
+
+Accounting policies
+The accounting policies adopted in the preparation of the interim financial statements are consistent with those followed in the preparation
+of the Group's latest annual financial statements and related notes included in the
+Annual Report for the year ended 31 March
+2021.
+
+D)
+
+Estimation of uncertainties relating to global health pandemic from COVID-19
+During the quarter ended 30 June 2021, India experienced a second wave of COVID-19 resulting into subdued economic activities.
+However, Business operations of the Group in the current period have improved in comparison to the last year. While there is no material
+impact on the carrying amounts of current assets of the Group, considering the uncertainties associated with COVID-19, the Group will
+continue to closely monitor any material changes to future economic conditions.
+
+E)
+
+Recent pronouncement
+The amendments to Schedule III of the Companies Act, 2013 are applicable from 01 April 2021. The Group has given effect of amendment
+by inclusion of the relevant disclosures under explanatory notes or by way of additional notes, wherever significant in nature
+On 18 June 2021, MCA through a notification has notified Companies (Indian Accounting Standards) Amendment Rules, 2021. The
+notification has made amendments to various Ind AS. The Group does not expect the amendments to have any significant impact in its
+financial statements.
+
+Page 6 of 23
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+3. Property, plant and equipment
+The changes in the carrying value of property, plant and equipment for the period ended 30 June 2021 are as follows:
+
+Gross carrying value (at cost)
+As at 01 Apr 2021
+Additions on account of acquisition
+through business combination (refer
+note 6)
+Additions
+Transfer
+Disposals/Adjustments
+As at 30 Jun 2021
+Accumulated depreciation
+As at 01 Apr 2021
+Additions on account of acquisition
+through business combination (refer
+note 6)
+Depreciation charge for the period
+Disposals/Adjustment
+As at 30 Jun 2021
+Net carrying value
+As at 30 Jun 2021
+
+Freehold
+land
+
+Buildings
+
+1,321.15
+
+9,211.29
+
+-
+
+-
+
+3.09
+1,324.24
+
+0.17
+9,211.46
+
+-
+
+LeaseElectrical Furniture Office
+Plant and
+hold
+installatio
+and
+equipmen Windmill Vehicles
+equipments
+improve
+ns
+fixtures
+ts
+ments
+13,851.23
+
+Total
+
+899.20
+
+215.02
+
+386.59
+
+295.04
+
+102.68
+
+3.44
+
+-
+
+0.73
+
+3.25
+
+-
+
+-
+
+-
+
+297.06
+14,148.29
+
+43.59
+942.79
+
+0.84
+216.59
+
+34.87
+(1.48)
+423.23
+
+295.04
+
+2.80
+105.48
+
+3.44
+
+382.42
+(1.48)
+26,670.56
+
+588.73
+(309.70)
+1,269.53
+
+1,374.57
+
+5,866.31
+
+346.64
+
+77.87
+
+219.70
+
+94.30
+
+42.52
+
+2.56
+
+8,024.47
+
+-
+
+-
+
+-
+
+-
+
+-
+
+0.54
+
+3.09
+
+-
+
+-
+
+-
+
+3.63
+
+-
+
+-
+
+89.42
+1,463.99
+
+346.07
+6,212.38
+
+19.27
+365.92
+
+4.41
+82.82
+
+12.15
+(1.40)
+233.54
+
+3.95
+98.25
+
+2.91
+45.43
+
+0.12
+2.68
+
+478.30
+(1.40)
+8,505.01
+
+-
+
+1,324.24
+
+7,747.46
+
+7,935.91
+
+576.87
+
+133.77
+
+189.69
+
+196.79
+
+60.05
+
+0.76
+
+18,165.55
+
+1,269.53
+
+Total
+
+Capital
+Work in
+progress
+
+-
+
+26,285.64
+
+Capital
+Work in
+progress
+990.50
+
+3.98
+
+-
+
+The changes in the carrying value of property, plant and equipment for the period ended 31 March 2021 are as follows:
+
+Gross carrying value (at cost)
+As at 01 Apr 2020
+Additions on account of acquisition through
+business combination
+
+Additions
+Transfer
+Disposals/Adjustments
+As at 31 Mar 2021
+Accumulated depreciation
+As at 01 Apr 2020
+Additions on account of acquisition through
+business combination
+
+Depreciation charge for the period
+Disposals/Adjustment
+As at 31 Mar 2021
+Net carrying value
+As at 31 Mar 2021
+
+LeaseElectrical Furniture Office
+Plant and
+hold
+installatio
+and
+equipmen Windmill Vehicles
+equipments
+improve
+ns
+fixtures
+ts
+ments
+
+Freehold
+land
+
+Buildings
+
+1,018.21
+
+7,168.77
+
+10,445.57
+
+603.36
+
+158.91
+
+296.34
+
+295.04
+
+122.66
+
+4.51
+
+20,113.37
+
+2,411.78
+
+292.93
+11.95
+(1.94)
+1,321.15
+
+715.96
+1,327.92
+(1.36)
+9,211.29
+
+1,544.43
+1,897.63
+(36.40)
+13,851.23
+
+96.17
+199.67
+899.20
+
+23.67
+32.77
+(0.33)
+215.02
+
+41.93
+54.27
+(5.95)
+386.59
+
+295.04
+
+6.63
+(26.61)
+102.68
+
+(1.07)
+3.44
+
+2,715.09
+3,530.84
+(73.66)
+26,285.64
+
+47.52
+1,786.31
+(3,204.98)
+(50.13)
+990.50
+
+-
+
+1,024.02
+
+4,604.16
+
+272.13
+
+57.58
+
+160.47
+
+78.58
+
+48.00
+
+2.98
+
+6,247.92
+
+-
+
+-
+
+28.83
+321.87
+(0.15)
+1,374.57
+
+60.33
+1,229.21
+(27.39)
+5,866.31
+
+9.15
+65.36
+346.64
+
+2.35
+18.10
+(0.16)
+77.87
+
+8.64
+56.22
+(5.63)
+219.70
+
+15.72
+94.30
+
+14.34
+(19.82)
+42.52
+
+0.56
+(0.98)
+2.56
+
+109.30
+1,721.38
+(54.13)
+8,024.47
+
+-
+
+1,321.15
+
+7,836.72
+
+7,984.92
+
+552.56
+
+137.15
+
+166.89
+
+200.74
+
+60.16
+
+0.88
+
+18,261.17
+
+990.50
+
+Notes:(a)
+(b) All property, plant and equipment are held in the name of the Group, except which are shown below :
+Whether title deed holder is a
+promoter, director or relative of
+Property held
+Reason for not being held in the name
+Description of item of property Gross carrying value
+promoter / director or employee since which date
+of the Group
+of promoter/director
+Freehold land- Delhi
+21.73
+No
+2009
+Mutation is in process
+Freehold land- Halol
+0.11
+No
+2008
+Mutation is in process
+Title deed is in dispute and is pending
+Freehold land- Halol
+10.48
+resolution with government authority at
+No
+2009
+Gujarat
+Freehold land- Kolkata
+1.14
+No
+2008
+Mutation is in process
+Freehold land- Daman
+1.82
+No
+2008
+Mutation is in process
+(c) CWIP ageing schedule
+More than 3
+Less than 1 year
+1-2 years
+2-3 years
+Total
+years
+Projects in progress
+Cable & Wire Projects
+89.01
+218.99
+79.94
+13.64
+401.57
+FMEG Projects
+52.55
+299.85
+352.40
+Backward Integration Projects
+133.73
+117.39
+251.12
+Other Projects
+51.10
+133.16
+78.66
+1.524
+264.44
+326.39
+769.38
+158.59
+15.16
+1,269.53
+(d) Assets pledged and Hypothecated against borrowings:
+There is a first pari passu charge by way of registered mortgage on specific immovable fixed assets at Halol and hypothecation of all movable
+fixed assets acquired on or after 01 April 2015.
+(e) For capital expenditures contracted but not incurred - Refer note 16(B).
+(h) CWIP completion schedule, whose completion is overdue or has exceeded its cost compared to its original plan: None (31 March 2021 : None)
+
+Page 7 of 23
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+4. Right of use assets
+The changes in the carrying value of right of use assets for the period ended 30 June 2021 are as follows:
+
+Gross carrying value
+As at 01 Apr 2021
+Additions
+Disposals
+As at 30 Jun 2021
+Accumulated depreciation
+As at 01 Apr 2021
+Depreciation charge for the period
+Disposals
+As at 30 Jun 2021
+Net carrying value
+As at 30 Jun 2021
+
+41.78
+(0.03)
+41.75
+
+470.56
+56.16
+(31.63)
+495.09
+
+512.34
+56.16
+(31.66)
+536.84
+
+0.91
+0.11
+1.02
+
+170.43
+37.96
+(26.05)
+182.34
+
+171.34
+38.07
+(26.05)
+183.36
+
+40.73
+
+312.75
+
+353.48
+
+41.78
+41.78
+
+403.41
+149.11
+(81.96)
+470.56
+
+445.19
+149.11
+(81.96)
+512.34
+
+0.45
+0.46
+0.91
+
+106.82
+128.57
+(64.96)
+170.43
+
+107.27
+129.03
+(64.96)
+171.34
+
+40.87
+
+300.13
+
+341.00
+
+212.89
+212.89
+
+46.35
+46.35
+
+121.91
+121.91
+
+168.26
+212.89
+381.15
+
+60.78
+60.78
+
+1.54
+1.16
+2.69
+
+95.47
+3.80
+99.27
+
+97.01
+60.78
+4.96
+162.75
+
+152.11
+
+43.66
+
+22.64
+
+218.40
+
+The changes in the carrying value of right of use assets for the period ended 31 March 2021 are as follows:
+
+Gross carrying value
+As at 01 Apr 2020
+Additions
+Disposals
+As at 31 Mar 2021
+Accumulated depreciation
+As at 01 Apr 2020
+Depreciation charge for the period
+Disposals
+As at 31 Mar 2021
+Net carrying value
+As at 31 Mar 2021
+
+5. Intangible assets
+The changes in the carrying value of intangible assets for the period ended 30 June 2021 are as follows:
+
+Gross carrying value (at cost)
+As at 01 Apr 2021
+Additions on account of acquisition through business combination (refer note 6)
+Additions
+Disposals/Adjustments
+As at 30 Jun 2021
+Accumulated amortization
+As at 01 Apr 2021
+Additions on account of acquisition through business combination (refer note 6)
+Amortisation charge for the period
+Disposals/ Adjustments
+As at 30 Jun 2021
+Net carrying value
+As at 30 Jun 2021
+
+The changes in the carrying value of intangible assets for the period ended 31 March 2021 are as follows:
+Technical
+Knowhow
+Gross carrying value (at cost)
+As at 01 April 2020
+Additions on account of acquisition through business combination
+Additions
+Disposals
+As at 31 Mar 2021
+Accumulated amortization
+As at 01 April 2020
+Additions on account of acquisition through business combination
+Amortisation charge for the period
+Disposals/ Adjustments
+As at 31 Mar 2021
+Net carrying value
+As at 31 Mar 2021
+
+Page 8 of 23
+
+Brand
+
+Computer
+Software
+
+46.35
+46.35
+
+105.19
+9.87
+18.45
+(11.60)
+121.91
+
+105.19
+9.87
+64.80
+(11.60)
+168.26
+
+1.54
+1.54
+
+88.43
+1.55
+13.76
+(8.27)
+95.47
+
+88.43
+1.55
+15.30
+(8.27)
+97.01
+
+44.81
+
+26.44
+
+71.25
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+6. Investment
+A Non-current investments
+
+Investments carried at cost (Unquoted)
+Investment in Equity Instruments of Joint Venture (Fully paid-up)
+Techno Electromech Private Limited
+Add: Share in current period profit / (loss)
+
+4,040,000
+
+Aggregate amount of unquoted investments - At cost
+
+118.18
+(21.40)
+96.78
+
+4,040,000
+
+96.78
+
+112.40
+5.78
+118.18
+118.18
+
+B Current Investments held for sale
+Investments measured at FVTPL (Quoted)
+Investments in Liquid/ Overnight Mutual Funds
+
+5,888.40
+5,888.40
+5,877.86
+5,888.40
+
+Aggregate amount of quoted investments - At cost
+Aggregate amount of quoted investments - At market value
+
+6,231.27
+6,231.27
+6,222.79
+6,231.27
+
+Note : Silvan Acquisition:
+million. The acquisition will augment our IOT based automation offerings and expand the potential addressable market in FMEG space.
+The results of Silvan operations have been consolidated by the Group on a line by line basis from the acquisition date. Further, the Group has allocated
+purchase price on net assets acquired on provisional basis as under:
+(a) The fair value of assets and liabilities recognised as a result of the acquisition are as follows:
+Assets
+Tangible and Intangible assets
+Inventories
+Trade receivables
+Cash and cash equivalents
+Other assets
+
+158.40
+4.35
+0.50
+6.19
+4.44
+173.88
+
+Liabilities
+Borrowings
+Trade payables
+Provisions
+Deferred Tax Liabilities (Net)
+Other liabilities
+
+(21.84)
+(21.86)
+(7.78)
+(12.36)
+(54.72)
+(118.56)
+
+Fair value of net assets acquired
+
+55.32
+
+(b) Computation of Goodwill
+Consideration transferred
+Fair value of net assets acquired
+Goodwill
+
+101.54
+(55.32)
+46.22
+
+7. Cash and cash equivalents
+Cash and cash equivalents (at amortised cost)
+Balances with banks
+In current accounts
+Deposits with original maturity of less than 3 months
+Cash in hand
+
+452.16
+299.40
+1.16
+752.72
+
+765.14
+1,611.86
+1.03
+2,378.03
+
+30 Jun 21
+9,972.92
+2,031.52
+11,115.67
+1,737.45
+322.63
+323.75
+344.60
+177.25
+26,025.79
+
+31 Mar 21
+8,186.85
+1,417.27
+8,060.36
+1,171.80
+290.16
+293.15
+237.49
+222.02
+19,879.10
+
+There is no repatriation restriction with regard to cash and cash equivalents at the end of reporting period and prior periods.
+
+8. Inventories
+Raw materials
+Work-in-progress
+Finished goods
+Stock-in-trade
+Stores and spares
+Packing materials
+Scrap materials
+Project materials for long-term contracts
+Notes:(a)
+(b) Inventories are hypothecated with the bankers against working capital limits (refer note 9).
+
+Page 9 of 23
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+9. Borrowings
+A Borrowings- non-current
+
+At amortised cost
+External commercial borrowing (secured)
+Foreign currency loan from SCB
+Rupee loan (secured)
+Indian rupee loan from Citibank N.A.
+(i)
+Indian rupee loan from HDFC Bank
+
+30 Jun 21
+Gross/
+Carrying
+Value
+
+31 Mar 21
+Gross/
+Carrying
+Value
+
+Rate of Interest
+
+Tenure
+end date
+
+4.90%
+
+2 February 2024
+
+1,349.37
+
+1,455.40
+
+8.80%
+8.02% fluctuating
+
+23 August 2021
+7 July 2024
+
+14.96
+101.95
+1,466.28
+(554.29)
+911.99
+
+29.93
+111.88
+1,597.21
+(560.45)
+1,036.76
+
+Less: Current maturities of long-term borrowings
+(i) Rate of Interest is calculated at Weighted average rate of interest.
+
+Tenure end date is date of last EMI date of loan repayment schedule as on 30 June 2021.
+Notes:
+(a) The above loans are secured by way of
+(i) First pari passu charge by way of registered mortgage on specific immovable fixed assets at Halol and hypothecation of all movable fixed assets
+acquired on or after 1 April 2015.
+(ii) Second pari passu charge by way of hypothecation of all movable fixed assets appearing in balance sheet as on 31 March 2015 and on all current
+assets of the Parent Company.
+(iii) Charges with respect to above borrowing has been created in favour of security trustee. No separate charge created for each of the borrowing.
+(iv) Term Loan of Group's subsidiary Ryker Base Private Ltd. (RBPL) is secured against hypothecation of a) Pari Passu first charge on all movable
+and immovable Properties, Plant and Equipments of the Company and b) Pari Passu first charge by way of hypothecation on current assets, book
+debts and stocks.
+(v) Term Loan of Group's subsidiary Tirupati Reels Private Limited (TRPL) is secured against hypothecation of a) Stock in trade both present &
+Future consisting of raw material, finished goods, goods in process of manufacturing and other goods, movable assets or merchandise property;
+b) Receivables; c) Plant & Machinery both present & future; d) Fixed Deposits and e) Moveable assets.
+(vi) All charges are registered with ROC within statutory period by the Group.
+(vii) Term loans were applied for the purpose for which the loans were obtained.
+(b) Movement in borrowing schedule for the period ended 30 June 2021
+As at 01 Apr 2021
+Less: Repayments
+Less: Foreign exchange loss
+As at 30 Jun 2021
+
+ECB
+1,455.40
+(103.42)
+(12.54)
+1,339.44
+
+Rupee loan
+141.81
+(14.97)
+126.84
+
+Total
+1,597.21
+(118.39)
+(12.54)
+1,466.28
+
+ECB
+251.29
+1,965.51
+(769.82)
+8.42
+1,455.40
+
+Rupee loan
+204.76
+33.47
+(96.42)
+141.81
+
+Total
+456.05
+1,965.51
+33.47
+(866.24)
+8.42
+1,597.21
+
+12.43
+637.92
+360.00
+0.75
+0.04
+690.66
+554.29
+2,256.09
+
+0.84
+883.56
+5.24
+560.45
+1,450.09
+
+Movement in borrowing schedule for the period ended 31 March 2021
+As at 01 Apr 2020
+Additions on account of acquisition
+Add: Proceeds
+Less: Repayments
+Less: Foreign exchange loss
+As at 31 Mar 2021
+
+B Borrowings- current
+At amortised cost
+Cash Credit from banks (Secured)
+Short-term loan from banks (Unsecured)
+Short-term loan from banks (Secured)
+Loan from others
+Loan from Directors
+Buyer's Credit (Secured)
+Current maturities of long-term borrowings
+
+Note:
+(a) The above loans are secured by way of
+(i) Secured borrowings from banks are secured against pari passu first charge by way of hypothecation of inventories and receivables .
+(ii) Pari passu first charge on specific properties, plant and equipment of the Parent Company such as Daman staff quarters, Daman godown
+premises, factory land and building at Halol, Daman and office building at Mumbai.
+(iii) Pari passu first charge by way of hypothecation of all movable fixed assets appearing in balance sheet as on 31 March 2015.
+(iv) Pari passu second charge by way of registered mortgage on all movable assets acquired on or after 01 April 2015.
+(v) Charges with respect to above borrowing has been created in favour of security trustee. No separate charge has been created for each of the
+borrowing.
+(vi) All charges are registered with ROC within statutory period by the Group.
+(vii) Funds raised on short term basis have not been utilised for long term purposes and spent for the purpose it were obtained.
+
+Page 10 of 23
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+10. Trade payables
+At Amortised Cost
+Total outstanding dues of micro and small enterprises
+Trade payables to related parties (refer Note - 17)
+Trade payables - Others
+Total outstanding dues of creditors other than micro and small enterprises
+Acceptances - (refer note below (a))
+Other than acceptances
+Trade payables - Others (refer note below (b))
+Trade payables to related parties (refer note - 17)
+
+38.68
+426.46
+465.14
+
+40.89
+217.24
+258.13
+
+9,148.90
+
+6,537.51
+
+4,652.72
+310.90
+14,112.52
+
+6,463.77
+220.91
+13,222.19
+
+Notes:(a) Acceptances represent amounts payable to banks on due date as per usance period of Letter of Credit (LCs) issued to raw material vendors under nonfund based working capital facility approved by Banks for the Group. The arrangements are interest-bearing. Non-fund limits are secured by first paripassu charge over the present and future current assets of the Group.
+(b) Others includes amount payable to vendors, employees liability and accrual of expenses that are expected to be settled in the Group's normal
+operating cycle or due to be settled within twelve months from the reporting date.
+(c) For explanations on the Group's liquidity risk management processes refer note 20(C).
+(d) Trade Payables ageing schedule
+As at 30 June 2021
+Outstanding for following periods from due date of payment
+Less than 1
+More than 3
+1-2 years
+2-3 years
+year
+years
+353.59
+111.55
+-
+
+Not due
+(i) MSME
+(ii) Others
+Acceptances
+Other than acceptances
+
+9,148.90
+607.62
+9,756.52
+
+3,986.70
+3,986.70
+
+242.82
+242.82
+
+66.43
+66.43
+
+60.06
+60.06
+
+TOTAL
+465.14
+9,148.90
+4,963.62
+14,112.52
+
+As at 31 March 2021
+Outstanding for following periods from due date of payment
+Less than 1
+More than 3
+1-2 years
+2-3 years
+year
+years
+194.02
+64.11
+-
+
+Not Due
+(i) MSME
+(ii) Others
+Acceptances
+Other than acceptances
+
+6,537.51
+1,479.35
+8,016.87
+
+4,714.96
+4,714.96
+
+Page 11 of 23
+
+117.65
+117.65
+
+236.62
+236.62
+
+136.10
+136.10
+
+TOTAL
+258.13
+6,537.51
+6,684.68
+13,222.19
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the period ended 30 June 2021
+
+11. Revenue from operations
+
+Revenue from contracts with customers
+Revenue on Sale of Products
+Finished goods
+Traded goods
+Revenue from Construction Contracts
+Other operating revenue
+Job work income
+Scrap sales
+Total revenue from contracts with customers
+Export incentives
+Government grant
+Total Revenue from operations
+Notes:
+(a) Disaggregated revenue information
+
+16,850.17
+1,032.24
+432.78
+18,315.19
+
+8,118.05
+1,030.52
+432.94
+9,581.51
+
+7.76
+459.56
+18,782.51
+2.43
+20.23
+18,805.17
+
+110.96
+9,692.47
+20.97
+52.51
+9,765.95
+
+30 Jun 20
+Type of Goods or Services
+15,687.55
+Wires & Cables
+1,918.79
+Fast Moving Electrical Goods (FMEG)
+555.75
+Copper
+432.78
+Revenue from construction contracts
+187.63
+Others
+Total revenue from contracts with customers
+18,782.51
+Location of customer
+India
+17,650.87
+Outside India
+1,131.64
+Total revenue from contracts with customers
+18,782.51
+Timing of revenue recognition
+Goods transferred at a point in time
+18,345.14
+Goods and Services transferred over a period of time
+437.38
+Total revenue from contracts with customers
+18,782.51
+(b) Reconciliation of the revenue from contracts with customers with the amounts disclosed in the segment information
+
+30 Jun 21
+18,782.51
+(i)
+2.43
+Export incentives
+(ii)
+20.23
+Government grant
+Other income excluding finance income
+127.42
+Total income as per Segment (Refer note 18)
+18,932.59
+(i) Export incentive includes merchandise export from India scheme (MEIS) incentives and duty drawback incentives.
+Total revenue from contracts with customers
+
+7,741.89
+1,373.55
+95.07
+432.94
+49.02
+9,692.47
+8,679.15
+1,013.32
+9,692.47
+9,252.97
+439.50
+9,692.47
+
+30 Jun 20
+9,692.47
+20.97
+52.51
+123.38
+9,889.33
+
+(ii) Government grant includes advance licence benefits and deferred income released to the statement of profit and loss on fulfilment of
+export obligation under the export promotion capital goods (EPCG) scheme.
+
+12. Other income
+
+(a) Interest income on financial assets
+Carried at amortised cost
+Bank deposits
+(i)
+
+Others
+Carried at FVTPL
+Others
+(b) Income from Investments designated at FVTPL
+Gain on liquid/overnight mutual funds
+Fair valuation gain on overnight mutual funds
+
+Page 12 of 23
+
+47.91
+23.63
+
+18.28
+179.95
+
+0.90
+
+1.12
+
+51.00
+2.07
+
+11.36
+2.19
+
+

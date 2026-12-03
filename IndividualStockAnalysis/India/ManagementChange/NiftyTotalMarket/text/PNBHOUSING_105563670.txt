@@ -1,0 +1,1788 @@
+Ref: PNBHFL/SE/EQ/FY24/42
+Date: July 24, 2023
+BSE Limited,
+Listing Department,
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400001
+Scrip Code: 540173
+
+National Stock Exchange of India Limited,
+Listing Department
+“Exchange Plaza”
+Bandra Kurla Complex,
+Bandra (E), Mumbai – 400051
+Symbol: PNBHOUSING
+
+Dear Sir(s),
+Sub: Outcome of Board Meeting
+Pursuant to Regulation 30, 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended (‘Listing Regulations’), we wish to inform you that the Board of
+Directors, on recommendation of the Audit Committee, of PNB Housing Finance Limited (“the
+Company”) at its meeting held today i.e. July 24, 2023 which commenced at 11:45 A.M. (IST) and
+concluded at 01:45 P.M. (IST) has inter-alia approved the Un-Audited Financial Results (Standalone
+and Consolidated), for the quarter ended June 30, 2023 of the Company.
+A copy of the said results along with following documents are enclosed herewith and the same are
+also available on the website of the Company at https://www.pnbhousing.com. The said results will
+also be published in the newspapers as prescribed under Listing Regulations.
+a. Limited Review Report issued by M/s T R Chadha & Co LLP, Chartered Accountants and M/s
+Singhi & Co., Chartered Accountants, Joint Statutory Auditors of the Company;
+b. Additional disclosure of Ratio/ equivalent financial information pursuant to Regulation 52(4)
+and 54 of Listing Regulations.
+c. Security Cover Certificate pursuant to Regulation 54(2) & (3) of Listing Regulations.
+d. Statement of deviation(s) or variation(s) for equity pursuant to Regulation 32(1) of Listing
+Regulations.
+e. Statement of deviation(s) or variation(s) for non-convertible debentures pursuant to
+Regulation 52(7) of Listing Regulations, 2015.
+Please note that in terms of the Insider Trading Code of the Company and the SEBI (Prohibition of
+Insider Trading) Regulations, 2015 and the amendments thereto, the trading window for dealing in the
+shares of the Company will open from July 27, 2023.
+This is for your information and records.
+Thanking You.
+For PNB Housing Finance Limited
+
+Sanjay
+Jain
+
+Digitally signed by Sanjay Jain
+DN: c=IN, o=Personal, title=8169,
+pseudonym=575b18aab1c140f6b365d9714
+ade2960,
+2.5.4.20=65ada7397c3d225adf29940cbb97
+53a92cfe64638308ce9a4e19619b44869092,
+postalCode=110092, st=Delhi,
+serialNumber=6acc8353569b38f2d89425d5
+0a3b042ece4a60aaa167ca254eb93394f670
+dd96, cn=Sanjay Jain
+Date: 2023.07.24 14:00:50 +05'30'
+
+Sanjay Jain
+Company Secretary & Chief Compliance Officer
+Membership No. F2642
+Enclosed: As above
+
+Regd. Office: 9th Floor, Antriksh Bhavan, 22 Kasturba Gandhi Marg, New Delhi – 110 001
+Phone: 011 – 23736857, E-mail: investor.services@pnbhfl.com, Website: www.pnbhfl.com
+CIN: L65922DL1988PLC033856
+
+Internal
+
+
+Statement of consolidated financial results for the quarter and year ended June 30, 2023
+Quarter ended
+S.no. Particulars
+
+Year ended
+
+30-Jun-23
+(Unaudited}
+
+31-Mar-23
+(Audited)
+(Refer Note 7)
+
+30-Jun-22
+(Unaudited)
+
+3 1-Mar-23
+{A udited)
+
+(i)
+
+Revenue from operations
+Interest incom e
+
+1,666.94
+
+1,589.23
+
+1,298.66
+
+6, 199.07
+
+(ii)
+
+Fees and com mission income
+
+31.50
+
+35.04
+
+11 0.06
+
+283.26
+
+(iii)
+
+Net gain on fai r value changes
+
+9.19
+
+11.44
+
+-
+
+34.10
+
+(iv)
+
+Incom e on derecognised (assigned} loans
+
+-
+
+-
+
+1.98
+
+10. 90
+
+1,410.70
+
+6,527.33
+
+I
+
+1,707.63
+
+Total revenue from operations
+
+1,635.71
+
+II
+
+Other income
+
+0.09
+
+2.01
+
+1.29
+
+2.33
+
+Ill
+
+Total income (1+11)
+
+1,707.72
+
+1,637.72
+
+1,411 .99
+
+6,529.66
+
+(i)
+(ii)
+
+Expenses
+Finance cost
+Impairment on financial instruments & write-offs
+
+1,047.50
+
+1,008.05
+
+930. 26
+
+3, 898.52
+
+60 .56
+
+144. 93
+
+48.28
+
+691.28
+
+(iii)
+
+Employee benefits expenses
+
+80 .68
+
+78.23
+
+61 .12
+
+265.96
+
+(iv)
+
+Net loss on fair va lue changes
+
+-
+
+-
+
+0.94
+
+-
+
+(v)
+
+Depreci ation and amortisation
+
+12.63
+
+12. 63
+
+51.44
+
+(vi)
+
+Fees and commission expense
+
+3.47
+
+4.13
+
+13. 03
+3.41
+
+(vii)
+
+Other expenses:
+
+11 .52
+
+-
+
+(4. 59)
+
+-
+
+47.65
+
+- Other expenses
+
+56.20
+
+51 .84
+
+43.85
+
+202.38
+
+IV
+
+Total expenses
+
+1,261.04
+
+1,295.22
+
+1,100.89
+
+5,168.75
+
+V
+
+Profit before tax (III-IV)
+Tax expense:
+
+446.68
+
+342.50
+
+311.10
+
+1,360.91
+
+107.53
+
+(19 .01)
+
+38.89
+
+87.78
+
+(8.17)
+
+82.23
+
+37.25
+
+227.13
+
+- lmpairmenVIoss on assets held for sale
+
+-Current tax
+-Deferred tax ((credit)/charge)
+VI
+
+Total tax expense
+
+99.36
+
+63.22
+
+76.14
+
+314.91
+
+VII
+
+Net profit after tax (V-VI)
+
+347.32
+
+279.28
+
+234.96
+
+1,046.00
+
+VIII
+
+Other comprehensive income
+A (i) Items that will not be reclass ified to profit or loss :
+Remeasurement gain/ {loss) on defined benefit plan
+
+(1.15)
+
+(0 .27)
+
+1.80
+
+(0.69)
+
+(ii) Income tax relating to items that will not be
+reclassified to profit or loss
+
+0.29
+
+0.06
+
+(0.45)
+
+0.17
+
+B (i) Items that will be reclassified to profit or loss :
+Cash flow hedge
+
+(18.93)
+
+26.70
+
+11.83
+
+103.67
+
+4.76
+
+(6.72)
+
+(2 .98)
+
+(26.09)
+
+332.29
+
+299.05
+
+245.16
+
+1,123.06
+
+13.64
+
+14.18
+
+11.96
+
+53.21
+
+13.63
+
+14.17
+
+11 .94
+
+53.16
+
+259.54
+
+168.86
+
+168.61
+
+168.86
+
+(ii) Income tax relating to items that will be
+reclassified to profit or loss
+IX
+
+Total comprehensive income (VII+VIII)
+
+Earnings per share (of~ 10 each)*
+- Basic(~)
+
+-Diluted (~)
+Paid-up equity share capital (Face value of~ 10)
+Reserves (excluding revaluation reserves) as at March 31
+
+-=1= 10,845.00
+
+* EPS for the quarters are not annualised .
+Pursuant to the Right Issue of the Company EPS for the comparitive year/periods has been restated .
+
+~ ~: gcfi ~. 3R!ftar 'lf<PI. 22. ~ ~ lWf. ~ ~ - 11 0001
+Regd. Office: 9th Floor, Antriksh Bhawan, 22 Kasturba Gandhi Marg, New Delhi - 110 001
+Toll Fre e: 1800 120 8800, Em ail: customercare@p nbhousmg.com, Website: w ww.pnbhousmg .com
+
+CIN : L65922DL1988PLC033856
+
+-
+
+
+Continuation Sheet...
+
+Notes:
+1. The above financial resulls of the Company have been prepared in accordance with Indian Accounting Standards ('lnd AS') notified under the Companies (Indian
+Accounting Standards) Rules, 2015 as amended from time to time and other accounting principles genera lly accepted in India and are in compliance with •R egulation 33
+of th e SEBI (Listing Obligations and Disclosure Requirements) Regulations, 20 15, as amended (the "Li sting Regulations").
+2.
+
+The consolidated fina ncial results have been prepared in accord ance with lnd AS 110- Consolidated Financial Statements, prescribed under section 133 of the
+Compa nies Act, 20 13 (the "Act") read with the relevant rules issued thereunder and the other relevant provisions of the Act.
+
+3.
+
+The Company's main bu siness is to provide loans againsVfor purchase, construction, repairs & renovations of houses/ rlatslcommercial properties etc. All other activities
+of the Company revolve around the main business. As such, there are no separate reportable segment, as per th e Operating Segments (tnd AS 108), notified by th e
+Companies (Accounting Standard) Rules, 2015, as amended.
+
+4.
+
+Disclosure pursuant to RBI Notification dated September 24, 2021 on "Transfer of Loan Exposures" are given below:
+(i) The Company has not transferred or acquired, any loans not in defaull during the quarter ended June 30, 2023.
+(ii) The Company has not transferred or acquired, any stressed loan during t11 e quarter ended June 30, 2023.
+
+5.
+
+Pursuant to the Board of Directors approval dated March 09, 2022 for issue of equity sha res upto by way of rights issue ('Rights Issue") for an amount not exceeding INR
+2500 crore, the Company had filed Letter of Offer on March 29, 2023. The issue opened for subscription on April 13, 2023 and closed on April 27 , 2023. The Board on
+May 4, 2023 appro ve d the allotment of 9,06,8 1,828 fully paid-up equity shares at a price of IN R 275 per equity share (Including premium of INR 265/- per e quity share)
+aggregating to t 2,493.76 crore to the eligible shareholders and th e same has been allotted during the quarter ended June 30, 2023.
+
+6.
+
+During the quarter ended June 30, 2023, the Company has allotted 6,050 equity shares of t 10 each pursuant to exercise of stock options I restricted stock units by
+employees.
+
+7.
+
+Figu res for the quarter ended March 31, 2023 are the balancing figu res between audited figures for th e full financial year and th e reviewed year to date fi gure upto the
+third quarter of th e previous financial year, which were subjected to limited review.
+
+Statutory Auditors of th e Company have reviewed the consolidated financial results for the quarter ended June 30, 2023, in compliance of Regulations 33 and 52 of SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended. The above consolidated financial results has been reviewed and recommended by th e
+Audit Committee of Board and subsequently approved by Board of Directors at their meeting held on July 24, 2023.
+
+For and on behalf of the Boj
+
+of Directors
+
+Gi ~Ko~i ~··N
+Date: July 24, 2023
+Place: New Delhi
+
+Managing Director & CEO
+DIN : 08524205
+
+
+M/s T R Chadha & Co LLP
+Chartered Accountants
+B-30, Kuthiala Building
+B-Biock, Connaught .Place
+New Delhi -i 10001
+
+M/s Singhi & Co.
+Chartered Accountants
+Unit No.1704, 17th Floor,
+World Trade Tower (Tower-B),
+DND Fly Way, C-01, Sector 16,
+Noida -201 301
+
+Independent Auditor's Review Report on unaudited consolidated financial results for
+the quarter ended June 30, 2023 of the Company Pursuant to the Regulation 33 and 52
+of the SESI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended
+1. We have reviewed the accompanying statement of unaudited consolidated financial results
+of Pl'\!8 Housing Finance Limited ("the Parent") and its Subsidiary (the Parent and its
+Subsidiary together referred to as "the Group") for the quarter ended June 30, 2023 ("the
+Statement"), being submitted by the Parent pursuant to the requirement of Regulation 33
+and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015,
+as amended.
+2. This Statement, which is the responsibility of the Parent's management and approved by
+the Parent's Board of Direqtors, has been prepared in accordance with the recognition and
+measurement principles laid down in Indian Accounting Standard 34 "Interim Financial
+Reporting" ("lnd AS 34''), prescribed under Section 133 of the Companies Act, 2013, read
+with relevant rules issued thereunder an<;! other accounting principles generally accepted
+in India. Our responsibility is to express a conclusion on the Statement based on our review.
+3. We conducted our review of the Statement in accor<;lance with the Standard on Review
+Engagements (SRE) 2410 "Review of Interim Financial Information Performed by the
+Independent Auditor of the Entity", issued by the Institute of Chartered Accountants of India.
+A review of interim financial information consists of making inquiries, primarily of persons
+responsible for financial and accounting matters, and applying analytical and other review
+procedures. A review is substantially less in scope than an aud.it conducted in accordance
+with Standards on Auditing and consequently does not enable us to obtain assurance that
+we would become aware of all significant matters that might be identified in an audit.
+Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the SEBI under
+Regulation 33 (8) of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended from time to time, to the extent applicable.
+4. The Statement includes the results of the Parent and M/s PHFL Home Loans & Services
+Limited (a subsidiary incorporated in India).
+5. Based on our review conducted and procedures performed as stated in paragraph 3 above
+and based on the consideration of the review report of the other auditor referred to in
+paragraph 6 below, nothing has qome to our attention that causes us to believe that the
+accompanying Statement, prepared in accordance with the recognition and measurement
+principles laid down in the aforesaid Indian Accounting Standard arid other accounting
+principles generally accepted in India, has not disclosed the information required to be
+
+,~~~rc;·.~f'~~
+: .~~~
+0 . ~=~~~=~1 ~~:=~~:~~~~~~~~~t~~1 ~~ :;~~!~~:~~ ~~~~~i~~~~; ~~ligat~~ wand~~!si~~~u~:
+
+~
+
+1
+
+N
+( ?.IDA \ disclosed, or that it contains any material misstatement.
+)qJ!f .
+.-.'i$
+l:IIJ
+Page 1 of 2
+N ~,.,, e<.:P
+~
+7t>r ...... .. ~ 0~\~'//
+
+~~~~ ·
+-'::~"""";;/
+
+0
+
+,.._0'\:'-
+
+..._
+
+*C"l
+
+-o
+
+NEW
+DELHI
+
+1-
+
+~
+Q)~
+
+(\,
+I
+
+~
+~'1)t::'
+
+G"ea AccP'I)~
+
+
+6. Other Matters
+
+We did not review the interim financial results of the subsidiary included i n the
+unaudited consolidated financial results, whose interim financial results reflect total
+revenues of Rs. 42.16 Crores for the quarter ended June 30, 2023, total net profi t after
+tax of Rs. 2.81 Crores and total comprehensive income of Rs. 2.81 Crores for the
+quarter ended June 30, 2023 as considered in the unaudited consolidated financial
+results. This interim financial result has been reviewed by other auditor whose report
+has been furnished to us by the management and our conclusion on the Statement, in
+so far as it relates to the amounts and disclosures included in respect of the subsidiary
+is based solely on the report of the other auditor and the procedures performed by us
+as stated in paragraph 3 above.
+Our conclusion on the Statement is not modified in respect of the above matters.
+
+For T A Chadha & Co. LLP
+Chartered Accountants
+FRN:006711N/N500028
+
+For Singhi & Co.
+Chartered Accountants
+FAN: 302049E
+
+Neena Goel
+Partner
+M. No. 057986
+UDIN: '2.~o~1CJ86 Jb'VL.L C.. 914B
+
+Bimal Kumar Sipani
+Partner
+M. No. 088926
+UDIN: 2.3>oSCO<j'2-bf?:>G. x~£~I I "l-~
+
+Place: New Delhi
+
+Place: Noida (Delhi-NCR)
+
+Date: July 24, 2023
+
+Date: July 24, 2023
+
+Page 2 of 2
+
+
+Statement of standalone financial results for the quarter ended June 30, 2023
+
+Quarter ended
+30-J un-23
+(Unaudited)
+
+S.no. Particulars
+
+Year ended
+
+31-Mar-23
+(Audited)
+(Refer Note 7)
+
+30-Jun-22
+(Unaudited)
+
+31-Mar-23
+(Audited)
+
+Revenue from operations
+(i)
+(ii)
+(iii)
+(iv)
+
+Interest income
+Fees and commission in come
+Net gain on fair va lue changes
+Income on derecognised (assign ed) loans
+
+1,658.39
+
+I
+
+Total revenue from operations
+
+II
+Ill
+
+Other income
+Tota l income (1+11)
+Expenses
+Finance cost
+Impairment on finan cial instrum ents & write-offs
+Employee benefits expenses
+Net loss on fair valu e changes
+Depreciation and amortisation
+Fees and commission expen se
+Other expenses:
+- Impairment/loss on assets held for sal e
+
+1,698.83
+0.13
+1,698.96
+
+1,626.81
+1.00
+1,627.81
+
+1,404.34
+1.28
+1,405.62
+
+1,047.82
+
+1,008.33
+
+3,899.58
+
+60.46
+64.26
+
+144.88
+62.99
+
+-
+
+(i)
+(ii)
+(ii i)
+(iv)
+(v)
+(vi)
+(vii)
+
+IV
+V
+
+VI
+VII
+VIII
+
+IX
+
+31.50
+8.94
+
+-
+
+1,293.56
+108 .80
+
+6,172.91
+273.03
+33. 71
+10.90
+
+-
+
+-
+
+1.98
+
+6,490.55
+1.84
+6,492.39
+
+-
+
+-
+
+12.56
+3.4 1
+
+12.57
+2.33
+
+930.48
+48.28
+49.34
+1.19
+12.97
+3.21
+
+-
+
+(4.59)
+55.24
+
+46.72
+
+47.65
+212.63
+
+1,281.75
+346.06
+
+1,092.19
+313.43
+
+5,125.58
+1,366.81
+
+37.94
+37.29
+
+83.38
+227.16
+
+75.23
+238.20
+
+310.54
+1,056.27
+
+59.22
+1,247.73
+451 .23
+
+- Oth er expenses
+Total expenses
+Profit before tax (III -IV)
+Tax expense:
+-Current tax
+-Deferred tax ((credit)/charge)
+
+1,580.59
+34.80
+11 .42
+
+106.59
+(8.04)
+
+691 .24
+214.34
+
+51 .23
+8.91
+
+Total tax expense
+Net profit after tax (V-VI)
+Other comprehensive income
+A (i) Items that will not be reclassified to profit or loss:
+Remeasurement gain/ (loss) on defined benefit plan
+
+98.55
+352.68
+
+(19.17)
+82.32
+63.15
+282.91
+
+(1 .15)
+
+(0.67)
+
+1.55
+
+(1 .31)
+
+(ii) Income tax relating to items that will not be
+
+0.29
+
+0.17
+
+(0 .39)
+
+0.33
+
+reclassified to profit or loss
+B (i) Items that will be reclassified to profit or loss:
+Cash flow hedg e
+
+(18.93)
+
+26.70
+
+11.83
+
+103.67
+
+(ii) Income tax relating to items that will be
+
+4.76
+
+(6.72 )
+
+(2.98)
+
+(26.09)
+
+337.65
+
+302.39
+
+248 .21
+
+1,132.87
+
+13.85
+13.84
+259.54
+
+14.36
+14.35
+168.86
+
+12.12
+12 .11
+
+53.73
+53.69
+168.86
+10,783.71
+
+reclassified to profit or loss
+Total comprehensive income (VII+VIII)
+
+Earnings per share (of~ 10 each)*
+-Bas i c(~)
+
+-Diluted (~)
+Paid-up eq uity share capita l (Face value of~ 10)
+Reserves (excluding reva luation reserves) as at March 31
+
+• EPS for the quarters are not annualised.
+Pursuant to th
+· ht Issue of the Company EPS for the comparitive year/periods has been restated.
+
+~
+
+-.0'?11a1 aloo/'11,
+
+~"'"' ~
+
+:{> o'
+"'
+z~
+( co
+u... :.0,
+
+'
+
+-<1;.;1. ?_> 'G 1:
+
+~"lk'h r
+
+--=
+woM
+& C'
+
+~
+(~
+
+NEW
+
+*
+
+:.'
+
+"'
+~
+
+~"&d Acc:P~'<'~'111::-
+
+<;>"?:6
+
+~
+~: gcft ~. ~el "fCR, 22. ~
+'
+~"''/,'~' TfTt\T "fflf. ~' - ~ - 11 0001
+
+Regd . Off1ce. 9th Floor, Ant n ksh Bhawan, 22 Kasturba Gandhi Marg, New Delh i - 110 001
+Toll Free: 1800 120 8800, Email: customercare@p nb housi ng.com, Website: www.pnbhousing.com
+
+CIN: L65922DL1988PLC033856
+
+0~
+~ ))
+
+DELHI
+
+(l
+~
+
+~~'
+).
+•·
+
+168.61
+
+=-"
+
+-=--
+
+0\"\\ & ~
+C'
+
+
+Continuation Sheet.
+
+Notes:
+1.
+
+The above financial results of the Company have been prepared in accordance with Indian Accounting Standards {'lnd AS') nohlied under the Companies (lnd1an
+Accounting Standards} Rules. 2015 as amended from time to time and other accounting principles generally accepted in India and are in compliance with Regulation 33 of
+the SEBI (Listing Obhgalions and Disclosure Requirements) Regulations, 2015, as amended (the · usting Regulations•).
+
+2.
+
+The Company's main bustness is to provide loans against/for purchase, construction, repairs & renovations of houses/ flats/commercial properties etc. All othe r activities
+of the Company revofve around the main business. As such, there are no separate reportable segment, as per tile Operating Segments (lnd AS 108), notified by the
+Companies (Accounting Standard) Rules, 2015, as amended.
+Disclosure pursuant to RBI Notification dated September 24, 2021 on "Transfer of loan Exposures" are given below:
+(i) The Company has not transferred or acquired, any loans not in default during the quarter ended June 30, 2023.
+(ii) The Company has not transferred or acquired, any stressed loan during the quarter ended June 30, 2023.
+Pursuant to the Board of Directors approval dated March 09. 2022 for issue of equity shares upto by way of rights issue ("Rights Issue") for an amount not exceed1ng INR
+2500 crore, the Company had filed Letter of Offer on March 29, 2023. The Issue opened for subscription on April 13, 2023 and closed on April 27. 2023. The Board on
+May 4, 2023 approved the allotment of 9,06,81,828 fully paid-up equity shares at a price of INR 275 per equity share (including premium of INR 2651- per equ i ty share)
+aggregating to f 2,493. 76 crore to the eligible shareholders and the same has been allotted during the quarter ended June 30 , 2023.
+
+5
+
+During the quarter ended June 30, 2023, the Company has alloUed 6,050 equity shares of ' 10 each pursuant to exercise of stock options I restricted stock units by
+employees.
+
+6.
+
+Disclosures in compliance with Regulation 52 (4) of the SEBI {Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended for the quarter ended
+June 30, 2023 are attached as Ann ex ure I.
+
+7.
+
+Figures for the quarter ended March 31, 2023 are the balancing figures between audited figures for the full financial year and the reviewed year to date figure upto the
+third qua11er of the previous financial year, which were subjected to 1imiled review.
+
+Statutory Auditors of the Company have reviewed the standalone financial results for the quarter ended June 30, 2023, in compliance of Regulations 33 and 52 of SEBI
+{Usting Obligations and Disclosure Requirements) Regulations, 20 15, as amended. The above standalone financial resul ts has been reviewed and recommended by the Audit
+Committee of Board and subsequently approved by Board of Direc tors at thei r meeting held on July 24, 2023.
+
+For and on b ehalf o f th e Board of Directors
+
+. ,
+
+0 ,,.. . )
+
+~·~
+Girish Kousgi
+Dale: July 24. 2023
+
+Managing Director & CEO
+
+Place: New Delhi
+
+DIN: 08524205
+
+
+M/s T A Chadha & Co LLP
+Chartered Accountants
+B-30, Kuthiala Building
+B-Biock, Connaught Place
+New Delhi -110001
+
+M/s Singhi & Co.
+Chartered Accountants
+Unit No.1704, 17th Floor,
+World Trade Tower (Tower-B) ,
+DND FlyWay, C-01 , Sector 16,
+Noida -201 301
+
+Independent Auditor's Review Report on the unaudited standalone financial results for
+the quarter ended June 30, 2023 of the Company Pursuant to the Regulation 33 and 52
+of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended
+
+To The Board of Directors of PNB Housing Finance Limited
+
+1. We have reviewed the accompanying Statement of standalone unaudited financial results of
+PNB Housing Finance Limited ("the Company") for the quarter ended June 30, 2023
+(hereinafter referred to as "Statement"), being submitted by the Company PllrSuant to the
+requirement of Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended.
+
+2. This statement, which is the responsibility of Company's management and approved by the
+Board of Directors of the Company, has been prepared in accordance with the recognition
+and measurement principles laid down in the Indian Accounting Standard 34 "Interim
+Financial Reporting" ("IND AS 34"), prescribed under Section 133 of the Companies Act,
+2013, as amended, read with relevant rules issued thereunder and other accounting
+principles generally accepted in India. Our responsibility is to issue a report on the Statement
+based on our review.
+
+3. We conducted our review in accordance with the Standard on Review Engagement (SRE)
+2410, "Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity", issued by the Institute of Chartered Accountants of India. This Standard requires that
+we plan and perform the review to obtain moderate assurance as to whether the Financial
+Statements are fre.e of material misstatement. A review is limited primarily to inquiries of
+company personnel and analytical procedures applied to financial data and thus provide less
+assurance than an audit. We have not performed an audit and accordingly, we oo not express
+an audit opinion.
+
+Page 1 of 2
+
+
+4. Based on our review conducted as above, nothing has come to our attention that causes us
+to believe that the accompanying statement of unaudited standalone financial results r.ead
+with notes therein, prepared in accordance with the applicable Indian Accounting Standards
+and other accounting practices and policies generally accepted in India has not disclosed the
+information required to be disclosed in terms of Regulation 33 and 52 the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 20'15, as amended from time to tirne,
+including the manner in which it is to be disclosed, or that. it contains any material
+n'lisstatement.
+
+For T R Chadha & Co. LLP
+Chartered Accountants
+. ~~~
+FRN: 006711 N/Dij
+
+For Singhi & Co.
+Chartered Accountants
+FRN: 302049E
+
+0
+
+K:-1(>:
+
+A'f -I'
+
+Neena Goel
+Partner
+M. No. 057986
+UDIN: 2;o~19~f, ~(,V LLB ~
+
+1~ '1
+
+Bimal Kumar Sipani
+Partner
+M. No. 088926
+UDIN: 2-3. o B£352..' st;.C,. ')(.f:, &~4 3:> I 3.
+
+Place: New Delhi
+
+Place: Naida (Delhi-NCR)
+
+Date: July 24,2023
+
+Date: July 24, 2023
+
+Pag.e 2 of 2
+
+
+Continuation Sheet ..
+
+Annexure I
+Disclosures In compliance wi th Regulation 52 (4) and 54 of the SEBI (Listing Obligations and Disclosure Requ irements) Regulations .
+2015, as amended, for the quarter ended June 30, 2023
+
+Particular
+Debt Eauitv Ratio
+Debt Service Coverage Ratio •
+Interest Service Coveraqe Ratio •
+Capital redemption reserve/debenture redemotion reserve ••
+Net Worth (f in crore}
+Net Profit After Tax f in crore
+Eaminas Per Share:
+Basic (f )
+Diluted (f)
+Current Ratio "
+Long term debt to worl<ina caoital ratio "
+Bad debts to Accou nt receivable ratio "
+Current liability ratio "
+Total Debts to Total Assets
+Debtors tumover ratio "
+lnventorv tumover ratio "
+Operatinq Mara in(%} ••
+Net Profit Marqin (%}
+Asset coverage ratio
+Sector Specific equivalent ratio
+Provision Coveraae Ratio(%}
+Gross Non-Performing Asset (GNPA) {%)
+Net Non-Performing Asset (NNPA) (%)
+CRAR%
+Liquidity Coverage Ratio(%)- Regulatory requ irement- 60%
+
+For the quarter
+ended
+June 30 2 023
+3.83
+NA
+NA
+NA
+13 756.71
+352 .68
+13.85
+13.84
+NA
+NA
+NA
+NA
+0 .77
+NA
+NA
+NA
+20.76%
+1 .21
+32 .02
+3. 76
+2.58
+29.93
+96
+
+• Disclosure is not applicable to housing finan ce com panies registered with NHB/RBI as per Regulation 52 ( 4) and 54 of the SEBI (Listing
+Obligations and Disclosure Requireme nts) Regulations, 2015, as amended.
+"The Company prepares the financial statement as per Division Ill, Schedule Ill of Companies Act 2013, hence these ratios are not applicable .
+
+
+Sing Iii ctl Co.
+
+Unit No. 1704, 17th F loor
+World Trade Tower (WTT), DND Flyway
+Sector - 16, Noida 201301 (India)
+
+Chartered Accountants
+
+T +91 (0120) 297 0005, 92055 75996
+E newdelhi@singhico.com
+WVv'W.~ I n gh l cu . c orn
+
+To
+PNB Housing Finance Limited,
+9th Floor, Antriksh Bhawan,
+22 Kasturba Gandhi Marg,
+New Delhi - 110001
+
+Independent Joint Statutory Auditor's Certificate with respect to maintenance of security cover
+pursuant to Regulation 54 read with Regulation 56(1 )(d) of the Securities and Exchange Board
+of India (listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended).
+
+1. We Singhi & Co, Chartered Accountants, are the Joint Statutory Auditors of PNB Housing Finance
+Limited ("the Company") and have been requested by the Company to certify the accompanying
+Statement showing 'Security Cover' for the listed non-convertible debt securities as at June 30 , 2023
+(the "Statement") pursuant to the requirements of the Regulation 54 read with Regulation 56(1 )(d) of
+the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended, (the "S EBI Regulations").
+Accordingly, the Company has prepared the details of security cover available for debenture holders
+in accordance with the financial statements as at June 30, 2023 and other relevant records/documents
+maintained by the Company as per attached Annexure I. We have stamped the same for identification
+purposes .
+2 . We understand that this certificate is required by the Company for the purpose of submission with BSE
+Limited, National Stock Exchange of India Limited and IDBI Trusteeship Services Limited ("Debenture
+Trustee") with respect to maintenance of security cover in respect of listed non-convertible debt
+securi ties of the Company as per Regulation 54 of Securities and Exchange Board of India (Listing
+Obligation & Disclosure Requirements) Regulation, 2015 ("Regulations") in the format notified by SEBI
+vide circular no. SEBI/HO/MIRSD/MIRSD_CRADT/CIR/P/2022/67 dated May 19, 2022 .
+
+Management's Responsibility
+3.
+
+The preparation of the Statement and unaudited standalone financial statement for the period ended
+June 30, 2023 is the responsibility of the management of the Company including the preparation and
+maintenance of all accounting and other relevant supporting records and documents. This
+responsibility includes the design, implementation, and maintenance of internal control relevant to the
+preparation and presentation of the Statement and applying an appropriate basis of preparation; and
+making estimates that are reasonable in the circumstances.
+
+4. The management of the Company is also responsible for ensuring that the Company complies with all
+the relevant requirements of the SEBI circular, SEBI Regulations, Companies Act, 2013 and other
+applicable laws and regulations, as applicable .
+
+Auditor's Responsibility
+5.
+
+Pursuant to requirement of the SEBI Regulations, it is our responsibi lity to provide limited assurance
+with respect to security cover maintained by the Company with respect of listed non-convertible debt
+securities outstanding as on June 30, 2023 as per the debenture trust deeds.
+
+Offices , Kolkata, Mumbai, Delh i, Che nnai, Banga lo re. Ahmedabad & Raipur
+Network Locations , Hydera bad, Nag pur
+
+
+Sing Iii e:l Co.
+Chartered Accou'ntants
+
+. .... ..contd.
+
+6. Joint Statutory auditors have reviewed the financial statements, prepared by the Company pu rsuant
+to the requirements of Regulation 33 and Regulation 52 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended , and issued an unmodified conclusion dated July 24,
+2023.
+7. We conducted our examination in accordance with the Guidance Note on Reports or Certificat es for
+Special Purposes issued by the Institute of Chartered Accountants of India. The Guidance Note
+requires that we comply with the ethical requirements of the Code of Ethics issued by the Instit ute of
+Chartered Accountants of India.
+8. We have complied with the relevant applicable requirements of the Standard on Quality Control (SOC)
+1, Quality Control for Firms that Perform Audits and Reviews of Historical Financial Information, and
+Other Assurance and Related Services Engagements.
+9. A limited assurance engagement includes performing procedures to obtain sufficient appropriate
+evidence on the applicable criteria, mentioned above. The procedures performed vary in nature and
+timing from, and are less in extent than for, a reasonable assurance engagement. Consequently, the
+level of assurance obtained is substantially lower than the assurance that would have been obtained
+had a reasonable assurance engagement been performed. Accordingly, we have performed the
+following procedures in relation to the Statement:
+(a) Obtain the list of listed secured NCDs outstanding as at June 30, 2023,
+(b) Obtained and read the Debenture Trust Deed and the Information Memorandum in respect of
+the secured Debentures and noted the asset cover percentage required to be maintained by
+the Company in respect of such Debentures, as indicated in Annexure I of the Statement.
+(c) Traced and agreed the principal amount of the Debentures outstanding as at June 30, 2023
+to the audited financial statement and books of account maintained by the Company as at
+June 30, 2023;
+(d) Obtained and read the particulars of security cover required to be provided in respect of
+Debentures as indicated in the Debenture Trust Deed and the Information Memorandum.
+(e) Traced the value of assets indicated in Annexure I of the Statement to the audited financial
+statements of the Company and books of account maintained by the Company as at June 30,
+2023.
+(f) Obtained the list of security cover maintained by the Company. Traced the value of charge
+created against assets to the security cover.
+(g) Exam ined and verified the arithmetical accuracy of the computation of asset cover indicated
+in Annexure I of the Statement.
+Opinion
+
+10. Based on the procedures performed by us, as referred to in paragraph 9 above and according to the
+information and explanations received and management representations obtained, nothing has come
+to our attention that causes us to believe that the details included in Annexure I, regarding
+maintenance of hundred percent security cover or higher security cover as stated in debenture trust
+deed in respect of listed secured NCDs of the Company outstanding as at June 30, 2023, is not in
+agreement, in all material respects, with the unaudited standalone financia l statements of the
+Company, underlying books of account and other releva
+and documents maintained by the
+Company for the period ended June 30 , 2023.
+~~~0
+c0
+t( 0 N~DA ·
+
+* D
+
+(l
+
+*
+
+HI zfJ
+R ~:
+):'
+
+&red Acc0 -.s
+
+
+Sing Iii el Co.
+Chartered Accountants
+
+.. ... .. contd.
+
+Restri ction on Use
+
+11 . Our work was performed solely to assist you in meeting your responsibilities in relation to your
+compliance with the requirements of the SEBI Regulations . Our obligations in respect of this certificate
+are entirely separate from, and our responsibility and liability are in no way changed by, any other rol e
+we may have as statutory auditors of the Company or otherwise. Nothing in this certificat e, nor
+anything said or done in the course of or in connection with the services that are the subject of this
+certificate , will extend any duty of care we may have in our capacity as statutory auditors of the
+Company.
+12. This certificate is being issued to the Company pursuant to' the requirements of Regulation 54 read
+with Regulation 56(1 )(d) of the Securities and Exchange Board of India (listing Obligations and
+Disclosure Requirements) Regulations, 2015 (as amended) . Our certificate should not to be used for
+any other purpose or by any person other than the addressees of this certificate. Accordingly, we do
+not accept or assume any liability or duty of care to any other person to whom this certificate is shown
+or into whose hands it may come save where expressly agreed by our prior consent in writing .
+
+/Yh-
+
+Place: Noida (Delhi-NCR)
+Date: July 24, 2023
+
+Bi nfal ~~mar Sipani
+Partner
+Membership No. 088926
+UDIN: 23088926BGXBES7821
+
+
+Annexure I
+
+Statement for Security Cover for the listed non-convertible debt securities as at June 30, 2023
+CoJumnA
+
+Column 8
+
+Cotumn E
+
+Exclusive
+Charge
+
+Parti<:ualrs
+
+Description
+of asset for
+which this
+certificate
+relate
+
+I
+
+Debt for which
+this certificate
+being issued
+
+Book Value
+ASSETS
+Property, Plant and Equipment
+Cap1tal Work-in- Progress
+RiQht of Use Assets
+Goodwill
+Intangible Assets
+lntaOQible Assets under Development
+Investments
+Loans
+lnventones
+Trade Receivables
+Cash and Cash Egu1valents
+Bank Balances other than Cash and Cash Eouivarents
+Others
+
+Exclusive
+Charge
+
+Other Secured
+Debt•
+
+Book Value
+
+I
+
+Pari-Passu
+Charge
+
+Debt for which
+this certificate
+being Issued
+
+I Yes/No
+
+ColumnF
+
+I
+I
+
+Column G
+
+Pari-Passu
+Charge
+
+I
+
+-T
+
+offered as
+Security
+
+4.746.67
+
+Total
+
+34.383.26
+
+3.766.64
+
+0. 14
+
+62.20
+
+14.01
+
+14.01
+6.12
+3,429.23
+58.986.51
+
+3.874.61
+526. 16
+1,183.27
+
+0.01
+3.874.61
+526.16
+1.1 83.27
+
+29 .018.54
+
+68 ,148.47
+
+394.98
+
+4.161.62
+
+28 539 30
+1.825.00
+16,935.22
+1.238.39
+0.20
+71.26
+22.71
+2.193.84
+54 987. 54
+
+168. 74
+
+4 13.47
+
+1.825.00
+16.935.22
+1.238.39
+0.20
+7 1.26
+22.71
+1.61 1.63
+
+3.935.38
+
+28,952.77
+
+22 099.39
+
+Lease Liabilities
+
+Tot al
+Cover on Book. Value• •
+Cover on Market Value
+
+1.21
+Exclusive
+Security
+Cover Ratio
+
+1.21
+
+-I
+
+Pari-Passu
+Security Cover
+
+Nil
+
+Ratio
+
+• Undertytng exposure is on outstanding principal basis.
+•• Asset cover is calculated only on debt for which this certificate is bemg issued.
+
+~
+
+Carrying /book
+value for
+exclusive charge
+assets where
+market value Is
+not ascertainable
+or
+applicable {For
+Eg. Bank
+Balance, DSRA
+market value is
+not applicable}
+
+I
+
+I
+
+Market Value !C arrying
+Total Value
+for Pari
+value/book
+(=KTL+M +N)
+passu charge value tor pari
+Asset s "'"
+pas su
+charge
+assets where
+market value
+is not
+asce rta lnab l~
+
+or 3pplicable
+(Fo r Eg.
+Ban k
+Balance,
+DSRA markel
+
+66.21
+
+0.14
+
+28.539.30
+
+Provisions
+Others (inclusive of interest accrued
+
+Related to only those items covered by this ce rtificate
+
+Market Value
+for
+Assets
+cha rged o n
+Exc lu sive
+b asis
+
+62.20
+
+3.429.23
+19.856.58
+
+34.383.26
+
+(~ 1n crore)
+Column t.C T Col umn N I Column 0
+
+Column L
+
+Relatfnq to Column F
+
+O.Q1
+
+LIABILITIES
+Debt secunt1es to which this certificate pertains
+Other debt sharing pari-passu charge with above debt
+Other Debt (term loans)
+Other Debt (term loans- unsecured
+Other Debt (deposits· unsecured
+Subordinated debt
+Trade pavables
+
+(Total C to H)
+
+Column K
+
+Book Value
+
+6.12
+4,746.67
+
+(amount in
+negati ve)
+
+C~umnJ
+
+debt amount
+considered more
+than once {due
+to exclusive plus
+pari passu
+charge)
+
+66.21
+
+Book Debts
+
+Column I
+
+IAssets not Elimination
+
+Other assets on
+which there Is
+pariPassu charge
+(excluding items
+covered
+in column F)
+
+Assets shared
+by pari passu
+debt holder
+(includes debt
+for which this
+certificate is
+Issued & other
+debt with
+par! passu
+charge)
+
+Book Value
+
+Pari-Passu
+Charge
+
+Column H
+
+39.129.93
+
+39.12993
+
+39,129.93
+
+39.129.93
+
+
+Statement of deviation/ variation in use of Issue proceeds:
+Particulars
+Name of listed entity
+Mode of fund raising
+
+Remarks
+PNB Housing Finance Limited
+Public issues/ Rights Issue/ Preferential
+Issues/QIP/Others
+May 04, 2023
+Rs. 2,493.75 crore
+June 30, 2023
+Applicable/Not Applicable
+CARE Rating Limited
+Yes/No
+Not Applicable
+
+Date of raising funds
+Amount raised
+Report filed for quarter ended
+Monitoring Agency
+Monitoring Agency Name, if applicable
+Is there a Deviation/Variation in use of funds raised
+If yes, whether the same is pursuant to change in
+terms of a contract or objects, which was approved
+by the shareholders
+If yes, date of shareholders approval
+Not Applicable
+Explanation for the Deviation / Variation
+Not Applicable
+Comments of the Audit Committee after review
+No comments
+Comments of the Auditors, if any
+No comments
+Objects for which funds have been raised and where there has been a deviation/ variation, in
+the following table:
+Original
+Object
+
+Modified Original
+Modified
+Funds
+object, if Allocation Allocation, utilized
+any
+if any
+
+Augmenting NA
+our capital
+base; and
+General
+NA
+corporate
+purposes.
+
+1875.00
+
+-
+
+1,579.92
+
+Amount of
+Remarks,
+Deviation/Variation if any
+for the quarter
+according to
+applicable object
+NIL
+NA
+
+572.06
+
+-
+
+-
+
+NIL
+
+NA
+
+Deviation or variation could mean:
+a. Deviation in the objects or purposes for which the funds have been raised or
+b. Deviation in the amount of funds actually utilized as against what was originally disclosed or
+c. Change in terms of a contract referred to in the fund raising document i.e. prospectus, letter of
+offer, etc
+
+VINAY
+GUPTA
+
+Digitally signed by VINAY GUPTA
+DN: c=IN, st=Delhi,
+2.5.4.20=d401e8abeabdbecb0b7e97a5f7e98e
+a34b2c8134743202d7e69221685a0f4435,
+postalCode=110077, street=South West
+Delhi,
+pseudonym=096405471428ac64936ddadf7d
+9fc198,
+serialNumber=c59259c6b5b02c283084ddbbf
+cdeb64dcf25b9a777be31ec80969b23bd4119
+94, o=Personal, cn=VINAY GUPTA
+Date: 2023.07.24 14:01:49 +05'30'
+
+Name of Signatory: Vinay Gupta
+Designation: Chief Financial Officer
+Date: July 24, 2023
+
+Regd. Office: 9th Floor, Antriksh Bhawan, 22 K G Marg, New Delhi – 110 001
+Phone: 011 – 23736857, E-mail: investor.services@pnbhousing.com, Website: www.pnbhousing.com
+CIN: L65922DL1988PLC033856
+Internal
+
+

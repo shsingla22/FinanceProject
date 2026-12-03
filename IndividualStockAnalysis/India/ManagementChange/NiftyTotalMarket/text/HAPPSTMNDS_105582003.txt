@@ -1,0 +1,1680 @@
+Happiest Minds Technologies Limited
+
+Regd. Office: #53/1-4, Hosur Main Road, Madivala,
+Bengaluru-560068, Karnataka, India
+CIN of the Co. L72900KA2011PLC057931
+P: +91 80 6196 0300, F: +91 80 6196 0700
+Website: www.happiestminds.com
+Email: investors@happiestminds.com
+
+August 08, 2023
+Listing Compliance & Legal Regulatory
+BSE Limited
+Phiroze Jeejeebhoy Towers Dalal
+Street, Mumbai 400 001
+Stock Code: 543227, 974728 & 974820
+
+Listing & Compliance
+National Stock Exchange of India LimitedExchange
+Plaza, Bandra Kurla Complex Bandra East,
+Mumbai 400 051
+Stock Code: HAPPSTMNDS
+
+Dear Sir/Madam,
+Sub: Outcome of the Board Meeting held on August 08, 2023
+We wish to inform that the Board of Directors of the Company at its meeting held today i.e., August
+08, 2023, has interalia considered following businesses:
+1. Financial results:
+Approved the unaudited financial results of the Company (both standalone and consolidated)
+prepared in accordance with Indian Accounting Standards (IndAS) for the quarter ended as on
+June 30, 2023. A copy of the said financial results together with Auditor’s Report, Investor
+presentation and Press release are enclosed herewith.
+2. Policy amendment:
+Approved amendments to the threshold limits specified in the policy for determination of
+materiality of events & information in accordance with the requirements of SEBI (LODR) (Second
+Amendment) Regulations, 2023. The updated policy will be made available at Company’s website
+https://www.happiestminds.com/investors/policy-documents
+The Board meeting commenced at 9.15 pm and concluded at 9.45 pm IST.
+This is for your information and records.
+Thanking you,
+Yours faithfully,
+For Happiest Minds Technologies Limited
+Digitally signed by
+
+DARSHANKAR PRAVEEN
+DARSHANKAR
+KUMAR
+PRAVEEN KUMAR Date: 2023.08.08 23:02:41
++05'30'
+
+Praveen Kumar Darshankar
+Company Secretary & Compliance Officer
+Membership No. F6706
+
+
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+
+(Rs. in lakhs)
+Statement of Unaudited Consolidated Financial Results for the quarter ended June 30, 2023
+Quarter ended
+Particulars
+June 30, 2023
+March 31, 2023
+June 30, 2022
+(Unaudited)
+
+Refer note 2
+
+(Unaudited)
+
+Year ended
+March 31, 2023
+Audited
+
+I. Revenue
+(a) Revenue from operations
+
+39,087
+
+37,798
+
+32,892
+
+1,42,929
+
+(b) Other income
+Total Revenue
+
+1,366
+40,453
+
+845
+38,643
+
+104
+32,996
+
+2,111
+1,45,040
+
+II. Expenses
+(a) Employee benefits expense
+
+23,543
+
+22,109
+
+17,834
+
+80,681
+
+(b) Finance costs
+(c) Depreciation and amortisation expense
+(d) Other expenses
+Total Expenses
+
+1,007
+1,424
+6,611
+32,585
+
+875
+1,294
+6,472
+30,750
+
+283
+934
+6,387
+25,438
+
+2,186
+4,191
+26,362
+1,13,420
+
+III. Profit before exceptional items and tax (I-II)
+
+7,868
+
+7,893
+
+7,558
+
+31,620
+
+-
+
+-
+
+-
+
+634
+
+V. Profit before tax (III-IV)
+
+7,868
+
+7,893
+
+7,558
+
+30,986
+
+VI. Taxes
+Current tax
+Deferred tax
+Total Tax expense
+
+2,280
+(245)
+2,035
+
+2,210
+(83)
+2,127
+
+2,325
+(401)
+1,924
+
+8,508
+(621)
+7,887
+
+VII. Profit for the period / year (V-VI)
+
+5,833
+
+5,766
+
+5,634
+
+23,099
+
+(12)
+
+(47)
+
+247
+
+517
+
+836
+
+782
+
+(971)
+
+(632)
+
+(210)
+
+(197)
+
+244
+
+159
+
+(20)
+
+14
+
+131
+
+(155)
+
+5
+
+(4)
+
+(33)
+
+39
+
+IV. Exceptional items: charge / (credit) (refer note 8)
+
+VIII. Other comprehensive income, net of tax [(loss)/income]
+(i) Items to be reclassified to profit or loss in subsequent
+periods / year
+a) Exchange difference on translation of foreign
+operation
+b) Net change in fair value of derivatives
+designated as cash flow hedges
+c) Income tax effect on above
+(ii) Items not to be reclassified to profit or loss in
+subsequent periods / year
+a) Re-measurement of defined benefit plans
+b) Income tax effect on above
+c) Net change in equity instruments through
+other comprehensive income
+d) Income tax effect on above
+
+-
+
+(351)
+
+-
+
+(351)
+
+-
+
+74
+
+-
+
+74
+
+IX. Total comprehensive income for the period / year (VII-VIII)
+
+6,432
+
+6,037
+
+5,252
+
+22,750
+
+X. Paid-up equity share capital (face value of Rs. 2/- each)
+
+2,872
+
+2,866
+
+2,854
+
+2,866
+
+XI. Other equity
+XII. Earnings per share ("EPS") (face value of Rs.2/- each) (not
+annualised for quarters):
+Basic EPS (Rs.)
+Diluted EPS (Rs.)
+
+81,016
+
+4.04
+4.02
+
+4.01
+3.98
+
+3.96
+3.88
+
+16.13
+16.01
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+Additional disclosures as per Regulation 52(4) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015:
+Quarter ended
+Sr. No
+Particulars
+June 30, 2023
+March 31, 2023
+
+Year ended
+March 31, 2023
+
+June 30, 2022
+
+1
+
+Debt-Equity ratio
+
+0.58
+
+0.64
+
+0.39
+
+0.64
+
+2
+
+Debt Service Coverage ratio (DSCR)
+
+5.15
+
+4.79
+
+5.39
+
+4.95
+
+3
+
+Interest Service Coverage ratio (ISCR)
+
+9.29
+
+10.71
+
+32.89
+
+16.04
+
+4
+
+Current ratio
+
+2.00
+
+1.86
+
+2.55
+
+1.86
+
+5
+
+Long-term Debt to Working Capital ratio
+
+0.22
+
+0.27
+
+0.05
+
+0.27
+
+6
+
+Bad debts to Trade receivable ratio
+
+-
+
+-
+
+-
+
+-
+
+7
+
+Current liability ratio
+
+0.72
+
+0.72
+
+0.80
+
+0.72
+
+8
+
+Total Debt to total Assets ratio
+
+0.31
+
+0.33
+
+0.23
+
+0.33
+
+9
+
+Trade Receivable Turnover Ratio
+
+6.82
+
+7.95
+
+6.98
+
+7.51
+
+10
+
+Operating margin (%)
+
+0.23
+
+0.24
+
+0.26
+
+0.25
+
+11
+
+Net profit margin (%)
+
+0.15
+
+0.15
+
+0.17
+
+0.16
+
+12
+
+Inventory turnover ratio
+
+NA
+
+NA
+
+NA
+
+NA
+
+13
+
+Debenture Redemption Reserve
+
+NA
+
+NA
+
+NA
+
+NA
+
+14
+
+Net worth as per Section 2(57) ( in INR Lakhs)
+
+89,449
+
+83,486
+
+71,604
+
+83,486
+
+Note:
+a. The aforesaid ratios for quarter ended June 30, 2022 has not been reviewed by the Statutory Auditors.
+
+Formulae for computation of ratios are as follows:
+
+Sr. No.
+
+Particulars
+
+Formulae
+Total Debt (including Lease liabilities)
+Shareholder’s Equity
+Profit after tax + Finance cost + Non cash operating expense
+Interest on Long-term borrowings + Principal Repayments of Long-term borrowings+
+Lease Payments
+
+1
+
+Debt-Equity ratio
+
+2
+
+Debt Service Coverage ratio (DSCR)
+
+3
+
+Interest Service Coverage ratio (ISCR)
+
+4
+
+Current ratio
+
+5
+
+Long-term Debt to Working Capital ratio
+
+6
+
+Bad debts to Trade receivable ratio
+
+7
+
+Current Liability ratio
+
+8
+
+Total Debt to total Assets ratio
+
+9
+
+Trade Receivable Turnover Ratio
+
+10
+
+Operating margin (%)
+
+Profit before depreciation, finance cost, tax and exceptional items (-) Other income
+Revenue from operations
+
+11
+
+Net profit margin (%)
+
+Net profit after tax
+Revenue from operations
+
+12
+
+Inventory turnover ratio
+
+Not applicable
+
+13
+
+Debenture Redemption Reserve
+
+Not applicable
+
+14
+
+Net worth as per Section 2(57) ( in INR Lakhs)
+
+Profit before interest, tax and exceptional items
+Interest expense
+Current assets
+Current liabilities
+Long term borrowings (Including current maturities of long term borrowings)
+Current assets (-) Current liabilities [excluding current maturities of long term]
+Bad debts
+Average Trade receivables
+Current liabilities
+Total liabilities
+Total Debt
+Total Assets
+Net revenue (Annualised)
+Average Trade receivables
+
+aggregate value of the paid-up share capital + all reserves created out of
+the profits+ securities premium account -aggregate value of the accumulated lossesdeferred expenditure- miscellaneous expenditure not written off - revaluation reserve write-back of depreciation - amalgamation reserve
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+Notes to Statement of Unaudited Consolidated Financial Results for the quarter ended June 30, 2023
+
+1. In terms of Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, this Statement of Unaudited Consolidated Financial Results for the quarter
+ended June 30, 2023 ("Unaudited Consolidated Financial Results") of Happiest Minds Technologies Limited (the “Holding Company” or the "Company") and its subsidiaries, Happiest Minds Inc.
+and Sri Mookambika Infosolutions Private Limited (together referred to as “the Group”) has been reviewed by the Audit Committee and approved by the Board of Directors at their meeting held on
+August 8, 2023.
+2. The figures for the quarter ended March 31, 2023 are balancing figures between audited figures in respect of full financial year upto March 31, 2023 and the unaudited published year-to-date
+figure upto December 31, 2022 being the date of the end of the third quarter of the financial year. The published year-to-date results upto December 31, 2022 was subjected to a limited review by
+the Statutory Auditors of the Company.
+3. The Unaudited Consolidated Financial Results of the Group have been prepared in accordance with the recognition and measurement principles laid down in the Indian Accounting Standards
+("Ind AS") as prescribed under section 133 of the Companies Act 2013, and as amended, read with relevant rules thereunder and in terms of Regulation 33 and 52 of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations 2015, as amended and SEBI Circular No.CIR/CFD/CMD1/44/2019 dated March 29, 2019.
+4.The Board of Directors of the Group at their meeting held on May 8, 2023 have, for the financial year ended March 31, 2023, recommended the payout of a final dividend of Rs. 3.40/- per equity
+share of face value Rs.2/- each. This recommendation was approved by Shareholders at their meeting held on July 17, 2023 and subsequently paid on July 24, 2023.
+5. The Group raised capital of Rs.50,000 lakhs through Qualified Institutions Placement (“QIP”) of equity shares. The Fund-Raising Committee of the Board of Directors of the Company, at its
+meeting held on July 14, 2023, approved the allotment of 54,11,255 equity shares of face value Rs.2 each to eligible investors at a price Rs.924 per equity share (including a premium of Rs.922
+per equity share).
+6. The financial results of the Company on standalone basis is as follows:
+
+Particulars
+
+June 30, 2023
+(Unaudited)
+37,098
+7,758
+5,744
+6,348
+
+Total revenue (including other income)
+Profit before tax
+Profit for the period / year
+Total comprehensive income for the period / year ended
+
+Quarter ended
+March 31, 2023
+Refer note 2
+35,104
+7,258
+5,126
+5,744
+
+June 30, 2022
+(Unaudited)
+30,915
+7,026
+5,254
+4,625
+
+(Rs. in lakhs)
+Year ended
+March 31, 2023
+(Audited)
+1,35,489
+29,168
+21,638
+21,072
+
+7. The segment reporting of the Group has been prepared in accordance with Ind AS-108 on 'Operating Segments'. The Group executive management committee examines the Group's
+performance on the basis of its business units and has identified three reportable segments: Infrastructure Management & Security Services (IMSS), Digital Business Services (DBS) and Product
+Engineering Services (PES).
+Segment wise revenue and results are as follows:
+Particulars
+
+June 30, 2023
+(Unaudited)
+
+1. Segment revenue
+IMSS
+DBS
+PES
+Total
+2. Segment results
+IMSS
+DBS
+PES
+Total
+Unallocable other income
+Unallocable finance cost
+Unallocable depreciation and amortisation expenses
+Other unallocable expenses
+Tax expense
+Profit after tax
+
+Quarter ended
+March 31, 2023
+Refer note 2
+
+June 30, 2022
+(Unaudited)
+
+7,516
+11,175
+20,396
+39,087
+
+7,525
+11,180
+19,093
+37,798
+
+7,355
+9,904
+15,633
+32,892
+
+30,694
+43,070
+69,165
+1,42,929
+
+1,782
+3,374
+7,406
+12,562
+1,366
+(949)
+(754)
+(4,357)
+(2,035)
+5,833
+
+2,119
+3,417
+7,179
+12,715
+845
+(791)
+(795)
+(4,080)
+(2,128)
+5,766
+
+2,097
+2,938
+6,867
+11,902
+104
+(283)
+(710)
+(3,455)
+(1,924)
+5,634
+
+9,243
+12,138
+27,870
+49,251
+2,111
+(2,102)
+(2,997)
+(15,276)
+(7,888)
+23,099
+
+Segment wise assets and liabilities are as follows:
+
+(Rs. in lakhs)
+
+Particulars
+1. Segment assets
+IMSS
+DBS
+PES
+Other unallocable assets
+Total assets
+2. Segment liabilities
+IMSS
+DBS
+PES
+Other unallocable liabilities
+Total liabilities
+
+(Rs. in lakhs)
+Year ended
+March 31, 2023
+(Audited)
+
+June 30, 2023
+(Unaudited)
+
+March 31, 2023
+(Audited)
+
+8,575
+22,288
+34,442
+1,04,750
+1,70,055
+
+6,420
+19,590
+34,452
+1,03,621
+1,64,083
+
+1,556
+6,686
+8,383
+63,035
+79,660
+
+965
+6,560
+8,775
+63,901
+80,201
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+Notes to Statement of Unaudited Consolidated Financial Results for the quarter ended June 30, 2023
+
+8. On January 1, 2023, the Group obtained operational and management control of Sri Mookambika Infosolutions Private Limited (‘SMI’), a Madurai based Company which provides IT services,
+through a Control Agreement. The Group acquired 100% equity in SMI for total consideration of INR 13,694 lakhs, comprising cash consideration of INR 11,132 lakhs and fair-value of contingent
+consideration of INR 2,562 lakhs payable over the next 2 years subject to achievement of set targets. The Company paid the cash consideration of INR 11,132 lakhs on February 6 2023 and the
+shares were transferred on the same day. As a result of this acquisition the Group recorded goodwill of INR 5,404 lakhs and other intangible assets of INR 8,259 lakhs. The Group has
+consolidated SMI w.e.f January 1, 2023.
+9. The Group had acquired 100% Equity interest in Happiest Minds Inc. (erstwhile PGS Inc.) vide definitive agreements signed on January 27, 2021, for a total recorded consideration of US $
+13.31 million (INR 9,720 lakhs), comprising cash consideration of US $ 8.25 million (INR 6,025 lakhs) and fair-valued contingent consideration in the form of warrants of US $ 5.06 million (INR
+3,696 lakhs) payable over the next 3 years.
+The contingent consideration was classified as a financial liability as per Ind AS 109 'Financial Instruments' and was measured at fair value. The Accounting Standard mandates that any
+subsequent changes in such fair value will have to be recognized in the statement of profit and loss. The Group carried out a fair valuation and any increase in the liability has been recognised in
+the statement of profit and loss and disclosed as an ‘Exceptional Item’.
+10. Rules in relation to 'The Code on Social Security, 2020 ('Code')' yet to be notified and the final rules/interpretation have not yet been issued. The Group will assess the impact of the Code when
+it comes into effect.
+11. Previous quarter's/ year's figures have been regrouped/ reclassified wherever necessary to conform with current year classification.
+12. The above Unaudited Consolidated Financial Results of the Group are available on the Company's website www.happiestminds.com and also that of BSE (www.bseindia.com) and NSE
+(www.nseindia.com).
+
+For and on behalf of the Board
+For Happiest Minds Technologies Limited
+
+Venkatraman Narayanan
+Managing Director & Chief Financial Officer
+DIN : 01856347
+Place: Bengaluru, India
+Date: August 8, 2023
+
+
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+(Rs. in lakhs)
+
+Statement of Unaudited Standalone Financial Results for the quarter and year ended June 30, 2023
+Quarter ended
+Particulars
+June 30, 2023
+March 31, 2023
+June 30, 2022
+(Unaudited)
+
+Refer Note 2
+
+(Unaudited)
+
+Year ended
+March 31, 2023
+(Audited)
+
+I. Revenue
+(a) Revenue from operations
+(b) Other income
+
+35,705
+1,393
+
+34,233
+871
+
+30,781
+134
+
+1,33,255
+2,234
+
+Total Revenue
+
+37,098
+
+35,104
+
+30,915
+
+1,35,489
+
+II. Expenses
+(a) Employee benefits expense
+(b) Finance costs
+(c) Depreciation and amortisation expense
+(d) Other expenses
+
+21,899
+1,011
+755
+5,675
+
+20,540
+861
+795
+5,650
+
+17,691
+237
+710
+5,251
+
+78,690
+2,150
+2,996
+22,485
+
+Total Expenses
+
+29,340
+
+27,846
+
+23,889
+
+1,06,321
+
+III. Profit before exceptional items and tax (I-II)
+
+7,758
+
+7,258
+
+7,026
+
+29,168
+
+-
+
+-
+
+-
+
+-
+
+V. Profit before tax (III-IV)
+
+7,758
+
+7,258
+
+7,026
+
+29,168
+
+VI. Tax expense
+Current tax
+Deferred tax
+Total tax expense
+
+2,096
+(82)
+2,014
+
+2,121
+11
+2,132
+
+2,117
+(345)
+1,772
+
+7,889
+(359)
+7,530
+
+VII. Profit for the period / year (V-VI)
+
+5,744
+
+5,126
+
+5,254
+
+21,638
+
+836
+
+783
+
+(971)
+
+(631)
+
+(210)
+
+(197)
+
+244
+
+159
+
+(30)
+8
+
+44
+(12)
+
+131
+(33)
+
+(125)
+31
+
+IX. Total comprehensive income for the period / year (VII-VIII)
+
+6,348
+
+5,744
+
+4,625
+
+21,072
+
+X. Paid-up equity share capital (face value of Rs. 2/- each)
+
+2,872
+
+2,866
+
+2,858
+
+2,866
+
+IV. Exceptional items: charge / (credit)
+
+VIII. Other comprehensive income, net of tax [(loss)/income]
+(i) Items to be reclassified to profit or loss in subsequent periods
+/ year
+a) Net change in fair value of derivatives designated
+as cash flow hedges
+b) Income tax effect on above
+
+(ii) Items not to be reclassified to profit or loss in subsequent
+periods / year
+a) Re-measurement of defined benefit plans
+b) Income tax effect on above
+
+XI. Other equity
+
+XII. Earnings per share ("EPS") (face value of Rs.2/- each) (not
+annualised for quarters):
+Basic EPS (Rs.)
+Diluted EPS (Rs.)
+
+79,732
+
+3.98
+3.96
+
+3.56
+3.54
+
+3.69
+3.62
+
+15.11
+15.00
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+Additional disclosures as per Regulation 52(4) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015:
+Quarter ended
+Sr. No
+Particulars
+June 30, 2023
+March 31, 2023
+June 30, 2022
+
+Year ended
+March 31, 2023
+
+1
+
+Debt-Equity ratio
+
+0.60
+
+0.66
+
+0.39
+
+0.66
+
+2
+
+Debt Service Coverage ratio (DSCR)
+
+4.68
+
+4.09
+
+4.87
+
+4.50
+
+3
+
+Interest Service Coverage ratio (ISCR)
+
+9.04
+
+9.89
+
+30.65
+
+14.86
+
+4
+
+Current ratio
+
+2.05
+
+1.89
+
+2.57
+
+1.89
+
+5
+
+Long-term Debt to Working Capital ratio
+
+0.23
+
+0.27
+
+0.06
+
+0.27
+
+6
+
+Bad debts to Trade receivable ratio
+
+-
+
+-
+
+-
+
+-
+
+7
+
+Current liability ratio
+
+0.73
+
+0.73
+
+0.86
+
+0.73
+
+8
+
+Total Debt to total Assets ratio
+
+0.33
+
+0.34
+
+0.24
+
+0.34
+
+9
+
+Trade Receivable Turnover Ratio
+
+6.66
+
+7.60
+
+6.85
+
+7.40
+
+10
+
+Operating margin (%)
+
+0.23
+
+0.23
+
+0.25
+
+0.24
+
+11
+
+Net profit margin (%)
+
+0.16
+
+0.15
+
+0.17
+
+0.16
+
+12
+
+Inventory turnover ratio
+
+NA
+
+NA
+
+NA
+
+13
+
+Debenture Redemption Reserve
+
+NA
+
+NA
+
+NA
+
+14
+
+Net worth as per Section 2(57) ( in INR Lakhs)
+
+88,526
+
+82,662
+
+NA
+NA
+71,843
+
+82,662
+
+Note:
+a. The aforesaid ratios for quarter ended June 30, 2022 has not been reviewed by the Statutory Auditors.
+Formulae for computation of ratios are as follows:
+
+Sr. No.
+
+Particulars
+
+Formulae
+Total Debt (including Lease liabilities)
+Shareholder’s Equity
+Profit after tax + Finance cost + Non cash operating expense
+Interest on Long-term borrowings + Principal Repayments of Long-term borrowings+
+Lease Payments
+
+1
+
+Debt-Equity ratio
+
+2
+
+Debt Service Coverage ratio (DSCR)
+
+3
+
+Interest Service Coverage ratio (ISCR)
+
+4
+
+Current ratio
+
+5
+
+Long-term Debt to Working Capital ratio
+
+6
+
+Bad debts to Trade receivable ratio
+
+7
+
+Current Liability ratio
+
+8
+
+Total Debt to total Assets ratio
+
+Total Debt
+Total Assets
+
+9
+
+Trade Receivable Turnover Ratio
+
+Net revenue (Annualised)
+Average Trade receivables
+
+10
+
+Operating margin (%)
+
+Profit before depreciation, finance cost, tax and exceptional items (-) Other income
+Revenue from operations
+
+11
+
+Net profit margin (%)
+
+Net profit after tax
+Revenue from operations
+
+12
+
+Inventory turnover ratio
+
+Not applicable
+
+13
+
+Debenture Redemption Reserve
+
+Not applicable
+
+14
+
+Net worth as per Section 2(57) ( in INR Lakhs)
+
+Profit before interest, tax and exceptional items
+Interest expense
+Current assets
+Current liabilities
+Long term borrowings (Including current maturities of long term borrowings)
+Current assets (-) Current liabilities (excluding current maturities of long term)
+Bad debts
+Average Trade receivables
+Current liabilities
+Total liabilities
+
+aggregate value of the paid-up share capital + all reserves created out of
+the profits+ securities premium account -aggregate value of the accumulated lossesdeferred expenditure- miscellaneous expenditure not written off - revaluation reserve write-back of depreciation - amalgamation reserve
+
+
+Happiest Minds Technologies Limited
+CIN : L72900KA2011PLC057931
+Regd. Office:#53/1-4, Hosur Main Road, Madivala (next to Madivala Police Station) Bangalore 560 068, Karnataka, India
+Website: www.happiestminds.com , Email: IR@happiestminds.com , Tel: +91 80 6196 0300
+Notes to Statement of Unaudited Standalone Financial Results for the quarter ended June 30, 2023
+
+1. In terms of Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, this Statement of Unaudited Standalone Financial
+Results for the quarter ended June 30, 2023 ("Unaudited Standalone Financial Results") of Happiest Minds Technologies Limited (the "Company") has been reviewed by
+the Audit Committee and approved by the Board of Directors at their meeting held on August 8, 2023.
+2. The figures for the quarter ended March 31, 2023 are balancing figures between audited figures in respect of full financial year upto March 31, 2023 and the unaudited
+published year-to-date figure upto December 31, 2022 being the date of the end of the third quarter of the financial year. The published year-to-date results upto December
+31, 2022 was subjected to a limited review by the Statutory Auditors of the Company.
+3. The Unaudited Standalone Financial Results of the Company have been prepared in accordance with the recognition and measurement principles laid down in the
+Indian Accounting Standards ("Ind AS") as prescribed under section 133 of the Companies Act 2013 and, as amended, read with relevant rules thereunder and in terms of
+Regulation 33 and 52 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, as amended and SEBI Circular No.CIR/CFD/CMD1/44/2019 dated
+March 29, 2019.
+4.The Board of Directors of the Company at their meeting held on May 8, 2023 have, for the financial year ended March 31, 2023, recommended the payout of a final
+dividend of Rs. 3.40/- per equity share of face value Rs.2/- each. This recommendation was approved by Shareholders at their meeting held on July 17, 2023 and
+subsequently paid on July 24, 2023.
+5. The Company raised capital of Rs.50,000 lakhs through Qualified Institutions Placement (“QIP”) of equity shares. The Fund-Raising Committee of the Board of Directors
+of the Company, at its meeting held on July 14, 2023, approved the allotment of 54,11,255 equity shares of face value Rs.2 each to eligible investors at a price Rs.924 per
+equity share (including a premium of Rs.922 per equity share).
+6. The Company publishes unaudited standalone financial results along with the unaudited consolidated financial results. In accordance with Ind AS 108, Operating
+segments, the Company has disclosed the segment information in the audited interim consolidated financial statments. Accordingly, the segment information is given in the
+unaudited consolidated financial results of Happiest Minds Technologies Limied and its subsidiary for the quarter ended June 30, 2023.
+7. On January 1, 2023, the Company obtained operational and management control of Sri Mookambika Infosolutions Private Limited (‘SMI’), a Madurai based Company
+which provides IT services, through a Control Agreement. The Company acquired 100% equity in SMI for total consideration of INR 13,694 lakhs, comprising cash
+consideration of INR 11,132 lakhs and fair-value of contingent consideration of INR 2,562 lakhs payable over the next 2 years subject to achievement of set targets.The
+Company paid the cash consideration of INR 11,132 lakhs on February 6, 2023 and the shares were transferred on the same day.
+8. Rules in relation to 'The Code on Social Security, 2020 ('Code')' yet to be notified and the final rules/interpretation have not yet been issued. The Group will assess the
+impact of the Code when it comes into effect.
+9. Previous quarter's/ year's figures have been regrouped/ reclassified wherever necessary to conform with current year classification.
+10. The above Unaudited Standalone Financial Results of the Company are available on the Company's website www.happiestminds.com and also that of BSE
+(www.bseindia.com) and NSE (www.nseindia.com).
+
+For and on behalf of the Board
+For Happiest Minds Technologies Limited
+
+Venkatraman Narayanan
+Managing Director & Chief Financial Officer
+DIN : 01856347
+Place: Bengaluru, India
+Date: August 8, 2023
+
+
+Happiest Minds Technologies Limited
+Regd. Office: #53/1-4, Hosur Main Road, Madivala,
+Bengaluru-560068, Karnataka, India
+CIN of the Co. L72900KA2011PLC057931
+P: +91 80 6196 0300, F: +91 80 6196 0700
+Website: www.happiestminds.com
+Email: investors@happiestminds.com
+
+August 08, 2023
+Listing Compliance & Legal Regulatory
+BSE Limited
+Phiroze Jeejeebhoy Towers Dalal
+Street, Mumbai 400 001
+Stock Code: 974728 & 974820
+
+Listing & Compliance
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra Kurla Complex
+Bandra East, Mumbai 400 051
+Stock Code: HAPPSTMNDS
+
+Dear Sir/Madam,
+Subject: Disclosure under Regulation 52(7) and 52(7A) of SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015
+Pursuant to Regulation 52(7) and 52(7A) of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, we enclose herewith the statement of utilization of issue proceeds of Nonconvertible Debentures (NCDs) and the statement of deviation/variation, if any, in use of proceeds of
+issue of NCDs for the quarter ended June 30, 2023, in the format prescribed under SEBI Circular No.
+SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/0000000103 dated July 29, 2022.
+This is for your information and records.
+Thanking you,
+Yours faithfully,
+For Happiest Minds Technologies Limited
+signed by
+DARSHANKA Digitally
+DARSHANKAR
+R PRAVEEN PRAVEEN KUMAR
+Date: 2023.08.08
+KUMAR
+23:03:30 +05'30'
+
+Praveen Kumar Darshankar
+Company Secretary & Compliance Officer
+Membership No. F6706
+
+
+Happiest Minds Technologies Limited
+Regd. Office: #53/1-4, Hosur Main Road, Madivala,
+Bengaluru-560068, Karnataka, India
+CIN of the Co. L72900KA2011PLC057931
+P: +91 80 6196 0300, F: +91 80 6196 0700
+Website: www.happiestminds.com
+Email: investors@happiestminds.com
+
+Statement indication utilization and deviation/ variation in the use of proceeds of issue of listed
+Non-convertible Debentures
+Securities for quarter ended June 30, 2023
+[Regulation 52(7) of the Securities and Exchange Board of India (Listing Obligation and Disclosure
+Requirements) Regulations, 2015 and SEBI Circular No.
+SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/0000000103 dated July 29, 2022]
+A. Statement of utilization of issue proceeds:
+Name of the
+Issuer
+
+ISIN
+
+Mode of
+Fund
+Raising
+(Public
+issues/
+Private
+placement)
+
+Type of
+instrument
+
+Date of
+raising
+funds
+
+Amo
+unt
+Raise
+d
+(in
+Crs)
+
+Funds
+Any
+If 8 is Yes, Remarks, if
+utilized deviation
+then
+if any
+(Yes/ No) specify
+the
+purpose
+of for
+which the
+funds
+were
+utilized
+
+1.
+Happiest
+Minds
+Technologies
+Limited
+
+2.
+INE4
+19U0
+8017
+INE4
+19U0
+8025
+
+3.
+Private
+Placement
+
+4.
+Debentures
+
+5.
+March 27,
+2023
+
+6.
+45
+
+7.
+45
+
+8.
+No
+
+9.
+-
+
+10.
+NA
+
+Private
+Placement
+
+Debentures
+
+May 8,
+2023
+
+45
+
+45
+
+No
+
+-
+
+NA
+
+B. Statement of deviation/ variation in use of Issue proceeds:
+Particulars
+Name of listed entity
+Mode of fund raising
+Type of instrument
+Date of raising funds
+Amount raised
+Report filed for quarter ended
+Is there a deviation/ variation in use of funds raised?
+Whether any approval is required to vary the objects of
+the issue stated in the prospectus/ offer document?
+If yes, details of the approval so required?
+Date of approval
+Explanation for the deviation/ variation
+Comments of the audit committee after review
+
+Remarks
+Happiest Minds Technologies Limited
+Private Placement
+Non-Convertible Securities (Debentures)
+March 27, 2023
+May 08, 2023
+Rs. 45.00 Crs
+Rs. 45.00 Crs
+June 30, 2023
+June 30, 2023
+No
+No
+NA
+NA
+NA
+NA
+NA
+NA
+
+NA
+NA
+NA
+NA
+
+
+Happiest Minds Technologies Limited
+Regd. Office: #53/1-4, Hosur Main Road, Madivala,
+Bengaluru-560068, Karnataka, India
+CIN of the Co. L72900KA2011PLC057931
+P: +91 80 6196 0300, F: +91 80 6196 0700
+Website: www.happiestminds.com
+Email: investors@happiestminds.com
+
+ISIN
+
+Original
+object
+
+INE419U08017 General
+corporate
+purposes
+INE419U08025 General
+corporate
+purposes
+
+Objects for which funds have been raised and where there has been
+a deviation/ variation, in the following table:
+Modified Original
+Modified
+Funds
+Amount
+Remarks,
+object, if allocation
+allocation, if any
+utilised of
+if any
+any
+deviation/
+variation
+for the
+quarter
+according
+to
+applicable
+object (in
+Rs. crore
+and in %)
+NA
+45
+NA
+45
+0
+NA
+
+NA
+
+45
+
+NA
+
+45
+
+0
+
+NA
+
+Deviation could mean:
+a. Deviation in the objects or purposes for which the funds
+have been raised.
+b. Deviation in the amount of funds actually utilized as against
+what was originally disclosed
+signed by
+DARSHANKAR Digitally
+DARSHANKAR PRAVEEN KUMAR
+2023.08.08 23:03:57
+PRAVEEN KUMAR Date:
++05'30'
+
+Name of signatory: Praveen Kumar Darshankar
+Designation: Company Secretary & Compliance Officer
+Date: August 8, 2023
+
+

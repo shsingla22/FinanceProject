@@ -1,0 +1,2470 @@
+8th September 2023
+BSE Limited
+P.J. Towers, Dalal Street, Fort,
+Mumbai- 400 001
+BSE scrip code: 543635
+
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra-Kurla Complex,
+Bandra (East), Mumbai – 400 051
+NSE symbol: PPLPHARMA
+
+Dear Sir / Madam,
+Sub:
+
+Sustainability Report of Piramal Pharma Limited (“the Company”) for financial
+year 2022-23
+
+Please find enclosed herewith a Sustainability Report of the Company for the financial year
+2022-23. The said information is also available on the website of the Company at
+www.piramal.com
+Request you to please take the above on record.
+Yours faithfully,
+For Piramal Pharma Limited
+signed
+TANYA Digitally
+by TANYA SANISH
+2023.09.08
+SANISH Date:
+10:36:27 +05'30'
+
+Tanya Sanish
+Company Secretary
+
+Piramal Pharma Limited
+
+CIN: U24297MH2020PLC338592
+Registered Office: Gr. Flr. Piramal Ananta, Agastya Corporate Park, Opp Fire Brigade, Kamani Junction, LBS Marg, Kurla (West), Mumbai – 400070 India
+T +91 22 3802 3000 / 4000
+piramal.com
+
+
+Opera�ng Responsibly.
+Growing Sustainably.
+
+Piramal Pharma Limited
+
+Sustainability Report 2022-23
+
+
+About this Report
+
+Piramal Pharma Limited
+(hereafter referred to as PPL,
+Piramal Pharma, the Company,
+Our, Us, We) is pleased to present
+its third sustainability report that
+provides a comprehensive view of its
+performance on Environment, Social,
+and Governance (ESG) parameters
+for Financial Year (FY) 2023. Through
+this report, the Company intends to
+inform stakeholders of its approach,
+performance, and responsible
+growth aspirations through
+sustainable operations.
+
+Reporting Principles
+
+The Report has been prepared in accordance with Global
+Reporting Initiatives (GRI) Universal Standards, 2021. The
+disclosures are complied with all 9 (Nine) requirements of
+Global Reporting Initiatives to report on disclosure from
+GRI 1: Foundation 2021, GRI 2: General Disclosures 2021,
+GRI 3: Material Topics 2021, and United Nations Sustainable
+Development Goals (UNSDGs).
+Requirement 1 Apply the reporting principles
+Requirement 2	Report the disclosures in GRI 2:
+
+General Disclosures 2021
+
+Requirement 3 Determine material topics
+Requirement 4	Report the disclosures in GRI 3:
+
+Material Topics 2021
+
+Requirement 5	Report disclosures from the GRI Topic
+
+Standards for each material topic
+
+Requirement 6	Provide reasons for omission for disclosures
+
+and requirements that the organisation
+cannot comply with
+
+Requirement 7 Publish a GRI content index
+Requirement 8 Provide a statement of use
+Requirement 9 Notify GRI
+
+Reporting Period, Scope, and Boundary
+
+The Report provides details of the Company’s nonfinancial performance for the period FY2023, i.e.
+from 1st April 2022 to 31st March 2023. The scope
+and boundary of the report cover its three business
+units-Piramal Pharma Solutions (PPS), Piramal Critical
+Care (PCC), and Consumer Products Division, having
+development and manufacturing facilities across India,
+the United Kingdom, and North America.
+
+Materiality
+
+The contents of this Report are built on material topics
+that are key to ensuring the sustainability of the business
+and have been identified through robust stakeholder
+engagement. Stakeholder inclusiveness and materiality
+reinforce the Company’s ability to create long-term
+sustainable value for its stakeholders.
+This report demonstrates the Company’s commitment to
+embedding ESG principles deeper within its strategic and
+operational framework, enhancing the transparency of its
+disclosures, and staying accountable for its actions and
+their impact on people and the planet.
+
+Responsibility Statement
+
+PPL sustainability disclosures are reviewed and
+verified internally by cross-functional teams providing
+management assurance.
+
+Forward-looking Statements
+
+The Report may contain some statements about business
+activities, which may be considered forward-looking.
+Regarding a discussion of future operational or financial
+performance, terms like 'believes', 'estimates', 'anticipates',
+'expects', 'will', 'plans', 'outlook', and other words of
+similar meaning can be characterised as forward-looking
+statements. These statements are not intended to
+guarantee future results. They represent the Company's
+current expectations based on reasonable assumptions.
+Due to different events, risks, uncertainties, and other
+circumstances, actual results may differ considerably
+from those projected in any forward-looking statements.
+The Company does not intend to update or amend any
+forward-looking statements mentioned in this report due to
+new information, future developments, or any other factors.
+
+Contact Us
+
+PPL maintains open channels of communication with its
+stakeholders and encourages them to reach out. You
+can reach out to the Company at esg@piramal.com with
+your queries, feedback, questions, or comments related
+to any information disclosed in this Report.
+
+
+What’s Inside
+Overview
+
+Governance
+
+Social
+
+04
+Leadership Message
+
+32
+Board of Directors and
+Board Committees
+
+68
+People, Patients and
+Community
+
+36
+Ethical Business Conduct
+
+69
+Human
+Capital Management
+
+08
+Company at a Glance
+10
+Geographical Presence
+12
+Evolution of the Company
+14
+Piramal Pharma’s ESG
+Purpose and Vision
+16
+Key ESG Highlights
+18
+Stakeholder
+Engagement and
+Materiality Assessment
+
+38
+Enterprise
+Risk Management
+42
+Product Excellence
+46
+Business Resilience
+48
+Responsible Supply Chain
+50
+Technology Automation
+and Cyber Security
+
+76
+Occupational
+Health and Safety
+
+Environment
+
+Social
+
+80
+Patient, Customer, and
+Consumer Centricity
+82
+Community
+Engagement and CSR
+84
+GRI Index
+
+Environment
+54
+Nurturing Nature
+for Environmental
+Stewardship
+55
+Energy Management
+59
+Climate Change
+61
+Water Stewardship
+62
+Waste Management
+64
+Biodiversity
+
+Governance
+
+Operating
+Responsibly.
+Growing
+Sustainably.
+In a world marked by evolving
+trends and challenges, we stand
+resolute in our commitment
+to a future where healthcare
+and sustainability converge.
+Our twin pillars of "Operating
+Responsibly" and "Growing
+Sustainably" form the basis
+of our corporate ethos as we
+navigate the complex landscape
+of pharmaceuticals. Our
+operational responsibilities
+extend far beyond the
+workplace, touching the lives
+of individuals and communities
+worldwide. To that end, we
+aim to achieve sustainable
+growth by using innovations
+and interconnecting economic
+progress, environmental
+protection, and social welfare.
+In this sustainability report, we
+showcase our roadmap, where
+responsible operations and
+sustainable growth intersect
+to shape not only the future of
+our Company but also the wellbeing of the environment and
+our stakeholders.
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Leadership Message
+
+Leading with Responsibility
+As a responsible corporate
+entity, while we are aware of
+our responsibility to deliver
+shareholder value through
+profitable growth, we are
+equally conscious of our
+role to integrate sustainable
+practices in our operations.
+
+We have taken a target to
+reduce our Scope 1 and Scope
+2 emission by 42% by FY2030
+- in-line with 1.5°C pathway as
+suggested by Science-Based
+Targets Initiative.
+Peter DeYoung
+CEO, Global Pharma
+
+Nandini Piramal
+Chairperson
+
+Dear Stakeholders,
+We would like to thank you all for your
+year-long support. This fiscal year
+(FY2023) has been an important one for
+the Company as we demerged from our
+parent company, Piramal Enterprises
+Ltd. and became an independent
+company listed on leading Indian stock
+exchanges. This milestone also marks
+the beginning of a new journey for the
+Company to scale up its businesses,
+optimise profitability, and integrate
+sustainability in its operations.
+As a responsible corporate entity, while
+we are aware of our responsibility
+to deliver shareholder value through
+profitable growth, we are equally
+conscious of our role to integrate
+sustainable practices in our operations.
+We are working diligently to drive
+sustainable operations by optimising
+our operational efficiencies, minimising
+
+4
+
+Piramal Pharma Limited
+
+resource consumption, conserving
+biodiversity, providing a safe workplace
+for all employees, delivering quality
+products and services, promoting
+diversity and inclusion in our
+workforce, ensuring accountability and
+transparency across all our functions,
+and enhancing the quality of life of the
+communities in which we operate.
+In the previous financial year (FY2022),
+we adopted a robust ESG framework
+built on the four pillars and 12 focus
+areas to guide our strategic and
+operational imperatives. We had also
+communicated our 50+ time-bound
+ESG targets which are material to our
+business. We are pleased to share that
+we have made significant progress
+on many of these targets in the year
+gone by. Some of the important
+highlights are:
+
+Environment
+Greenhouse Gas (GHG) Emissions
+
+We have conducted a detailed
+assessment of all our global
+development and manufacturing
+facilities to understand their carbon
+emission profiles and hotspots. Post
+the assessment, we have developed
+a decarbonisation roadmap to reduce
+our Scope 1 and Scope 2 emissions
+by 42% by FY2030 (with baseline
+of FY2022), which aligns with the
+1.5°C decarbonisation pathway
+as recommended by the ScienceBased Targets initiative (SBTi). Our
+decarbonisation plan includes increasing
+the share of renewable energy, shifting
+to greener fuels like bio-briquettes,
+improving the energy efficiency
+of processes through operational
+excellence and changing to more
+energy-efficient equipments.
+
+Water Stewardship
+
+We carried out in-house comprehensive
+water use assessments (CWA) at our
+development and manufacturing
+facilities in India to identify opportunities
+for minimising freshwater usage by
+promoting reuse and recycle. Based on
+these assessments, we have identified
+a scope to save about 400 Kilo Litres
+per day (KLD) of freshwater through
+multiple interventions which we plan
+to implement over the near to medium
+term. We plan to carry out similar
+CWA across our overseas sites as
+well in FY2024.
+
+Waste Management
+
+During the year, we re-assessed our
+hazardous waste disposals at our
+development and manufacturing
+facilities. While all our overseas facilities
+
+are disposing of their hazardous
+wastes in incineration facilities and
+not in landfills, however, for our Indian
+facilities we have initiated a review of
+options including pre-processing of
+hazardous wastes to achieve our target
+of zero hazardous waste to landfills.
+
+Green Cover and Afforestation
+
+In line with our commitment to
+conserve biodiversity and create green
+spaces, tree plantation programmes
+were conducted across all our locations
+to improve the ecological balance. We
+currently have more than 82,000 trees
+across our manufacturing facilities and
+are planning to plant more trees in
+the future. We have already identified
+vacant land at some of our facilities to
+plant more saplings.
+
+Resource Conservation
+
+Our Operational Excellence team
+is working on multiple resource
+conservation initiatives across our
+global facilities to reduce waste
+through yield improvement, optimise
+fresh solvent usage through recovery
+and reuse, reduce energy consumption
+in utilities, explore sources of
+renewable energy (wind, solar, hydel),
+and build rainwater harvesting.
+
+82,000
+Number of trees planted
+across manufacturing sites
+
+Sustainability Report 2022-23
+
+5
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Leadership Message
+
+Social
+
+supply chain that resonates with our
+sustainable principles.
+
+Global Human Rights Policy
+
+We have adopted and published our
+Global Human Rights Statement in
+accordance with the United Nations
+Universal Declaration of Human Rights
+(UDHR) and Guiding Principles on
+Business and Human Rights. Through
+this policy, we have committed to issues
+such as child labour and forced labour,
+discrimination and harassment, freedom
+of association, rights to privacy,
+employee safety and workplace security.
+
+On the Corporate Social Responsibility
+(CSR) front, Piramal Foundation – the
+philanthropic arm of the Piramal Group
+– took several initiatives to enhance
+the quality of life of the communities in
+which we operate through high-impact
+solutions, thought leadership, and
+collaboration.
+Overall, sustainability for us is more
+than just being compliant with
+regulatory norms and standards. It is
+about giving back to the environment
+and community through purpose-driven
+operations and responsible governance.
+
+Diversity and Inclusion (D&I)
+
+At PPL, we celebrate D&I by creating
+a diverse and inclusive workplace that
+fosters a sense of belonging, which can
+increase the morale and productivity
+of the whole system. Currently,
+women constitute about 15.3% of our
+global workforce. We also have 30%
+women representation in our Board
+of Directors. During the year, 18.3% of
+the new hires comprised women. The
+hiring mix for trainees, in FY2023, also
+constituted 34.8% female.
+
+Learning and Development (L&D)
+
+More than 12,700 e-learning hours
+and 34,000 ILT (Instructor-led Training)
+hours were recorded on PLU (Piramal
+Learning University) VC during FY2023.
+In the said period, over 90% of all our
+employees upgraded themselves by
+leveraging content available in PLU VC.
+
+Occupational Health and Safety (OHS)
+We prioritise the occupational health
+and safety of our employees, as they
+are our prime partners that help us
+in achieving our future endeavours.
+Relevant training programmes are
+
+Zero
+Fatalities and LTIR of 0.10
+per 200,000 person days
+worked in FY2023.
+6
+
+Piramal Pharma Limited
+
+deployed to secure the employees
+while working. This year on average an
+employee was engaged for 1.87 person
+days annually for safety trainings.
+We adhere to the globally accepted
+standards of the Occupational Health
+and Safety Management System,
+and all our manufacturing facilities
+in India (excluding the PDS facility
+in Ahmedabad) are ISO 45001:2018
+certified and Occupational Health and
+Safety Management System (OHSMS)
+certified. Our Lost Time Injury Rate
+(LTIR) for the year was 0.10 – better than
+target of LTIR < 0.2 per 200,000 person
+days worked. We are also pleased to
+share that during FY2023, we reported
+zero fatalities.
+
+Governance
+Sustainability and Risk
+Management Committee
+
+To successfully achieve our ESG
+purpose of ‘Operating Responsibly.
+Growing Sustainably’, we instituted the
+Sustainability and Risk Management
+Committee, headed by the Company
+Chairperson. The Committee guides us
+in our sustainability endeavours and
+meets bi-annually to track our progress
+on sustainability initiatives.
+
+Sustainability for us is more
+than just being compliant with
+regulatory norms and standards.
+It is about giving back to the
+environment and community
+through purpose-driven operations
+and responsible governance.
+
+Adopted strong set of Policies
+
+Our governance has a set of policies,
+conducts, and standards, which
+integrate our vision and goals with
+sustainable practices. We have a Code
+of Conduct and Ethics which guides our
+employees on conducting themselves
+in an ethical manner. We also have a
+Whistle Blower Policy that promotes
+active and unbiased reporting of
+violations of the Company’s Code of
+Conduct. We also have an ESG policy
+that provides us with comprehensive
+norms about responsible practices.
+We have also released our revised
+Anti‑bribery and Anti-corruption
+policy to emphasise our zero tolerance
+towards bribery and corruption.
+
+We have been accepted as a
+participant of the United Nations
+Global Compact (UNGC).
+
+Enterprise Risk Management
+
+We have implemented an independent
+and dedicated Enterprise Risk
+Management (ERM) system that
+identifies, assesses, and controls
+risks that could potentially affect our
+operations, assets, or reputation risks.
+
+Best-in-class Track Record for
+Quality and Compliance
+
+We have a strong and independent
+Quality and Compliance framework that
+ensures strict adherence to the highest
+quality standards, both at our own
+facilities and outsourcing partners.
+The governance, review, and escalation
+model implemented across the
+Company, places patients at the core
+of all our quality decisions.
+
+In FY2023, we successfully cleared
+36 regulatory inspections and over
+190 customer audits across our
+sites, upholding our quality and
+compliance track record.
+
+ESG Awareness amongst
+Employees
+
+Initiatives were taken to increase
+awareness about ESG among our
+employees through formal training
+sessions and discussions at each site
+and corporate office. We also launched
+an ESG-themed e-learning module
+comprising of case studies and ways
+employees can contribute towards
+ESG initiatives.
+
+Responsible Supply Chain
+
+While we are taking initiatives to build
+sustainable operations, we also took
+steps towards integrating sustainability
+into our value chain. As a member of
+Pharmaceutical Supply Chain Initiatives
+(PSCI), we have deployed a plan of
+identifying and conducting suppliers’
+audits as per the requirement.
+Additionally, we are screening our new
+suppliers and existing critical suppliers
+on ESG parameters for building a robust
+
+As we step into the future as an
+independent entity, we will continue
+to make judicious investments to
+expand sustainable practices across
+our operations to minimise our
+environmental footprint and empower
+our people and communities to create
+a greener tomorrow and a better
+future for all. Our stakeholders and
+their insights have always been the
+guiding force for us, and we thank
+them for their responsible and
+transparent participation and feedback
+on our progress.
+‘Knowledge, Action, Care and Impact’
+are more than just value statements,
+but a purpose and promise of serving
+people, making a positive difference,
+and living our values.
+Warm regards,
+Nandini Piramal
+Chairperson
+
+Peter DeYoung
+CEO, Global
+Pharma
+
+As a member of PSCI, we
+are taking steps to integrate
+sustainability in our value chain.
+
+Sustainability Report 2022-23
+
+7
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Company at a Glance
+
+Three-Pronged
+Diversified Business Model
+
+FY2023 Revenue by Geography
+
+FY2023 Revenue by Business Verticals
+
+11%
+20%
+
+45%
+
+J71 Bn
+
+69%
+
+4%
+
+While PPL was incorporated in March 2020, it was originally a part of Piramal Enterprises Limited (PEL), which has a track record
+of building scalable and differentiated pharmaceutical business. As the pharma business of PEL grew, a scheme of arrangement
+was entered into in October 2021 to simplify the group structure and consolidate all pharma business under Piramal Pharma.
+
+Company's Purpose and Core Values
+
+PPL operates under three business verticals:
+
+Contract Development and
+Manufacturing Organisation
+Piramal Pharma Solution (PPS)
+provides integrated drug discovery,
+development, and manufacturing
+services for both drug substances, i.e.
+active pharmaceutical ingredients (APIs)
+and drug products, i.e. formulations.
+The Company has a global footprint
+with development and manufacturing
+facilities located in North America, the
+United Kingdom, and India. It offers
+differentiated offerings in the areas of
+high potency APIs (HP API), antibodydrug conjugates (ADC), peptides, sterile
+injectables, and hormonal products,
+and has a diversified customer
+base across innovator pharma,
+emerging biopharma, and generic
+pharma companies.
+
+Piramal Pharma Limited
+
+32%
+
+India  
+Others
+
+CDMO     
+CHG    
+ICH
+
+Company’s Core Value system is adopted from the Group’s value system of Knowledge, Action, Care, and Impact, which are
+integral to its guiding philosophy. This core value system represents PPL’s deeply held beliefs, and it encourage its adoption
+across the Company to build the distinctive ‘Piramal culture’. The Company envisions ‘to become a leading integrated
+pharmaceutical company globally, operating on the principles of sustainability, inclusivity, and ethics’.
+
+Our
+Purpose
+
+Core
+Value System
+Knowledge
+
+Piramal Critical Care's (PCC) complex
+hospital product portfolio comprises
+over 35 hospital-focused products in the
+areas of inhalation anaesthesia, injectable
+anaesthesia and pain management,
+intrathecal therapy, and other injectables.
+These products are sold in over 100
+countries to more than 6,000 hospitals,
+surgical centres, and veterinary clinics.
+
+The Company's ICH business has
+a diverse portfolio of over 30 OTC
+products across categories of analgesics,
+skin care, VMS, kids’ wellness,
+digestives, women’s health, and hygiene
+and protection categories, with wellknown brands such as Little’s, Lacto
+Calamine, i-Pill, Polycrol, and Tetmosol.
+The Company also has a manufacturing
+and distribution agreement with Bayer
+Pharmaceuticals Private Limited for
+their brands such as Saridon, Supradyn,
+Becozym, and Benadon, among others.
+
+'Doing Well
+and Doing Good'
+
+The Company has good reach in
+traditional channels like chemist
+and cosmetic stores and is also
+strengthening its presence in alternate
+channels like modern trade and
+e-commerce. The Company also has its
+own e-commerce website, wellify.in.
+
+Making a positive difference to the health
+of our patients and customers through our
+products and services.
+
+In addition, one of PPL’s associate companies, Allergan India Private Limited, is a joint venture (JV) with AbbVie Inc. and is
+amongst the market leaders in the ophthalmology therapy in India. Further, PPL has a minority investment of 33.33% in Yapan
+Bio that operates in the biologics/bio-therapeutics and vaccine segments.
+
+8
+
+ North America
+Europe
+Japan
+
+India Consumer Healthcare
+
+*Source - IQVIA MIDAS MAT® December 2022
+
+J71 Bn
+
+20%
+
+Complex Hospital Generics
+
+PPL is the fourth* largest company
+globally in the inhalation anaesthesia
+market and also the leading* player
+in Sevoflurane and Baclofen pre-filled
+syringe and vial segments in the US
+market. The Company also has vertically
+integrated manufacturing capabilities for
+inhalation anaesthesia and a direct sales
+force in the US having a relationship with
+group purchase organisations (GPOs).
+
+56%
+
+Revenue from regulated
+markets of North America,
+Europe and Japan
+
+Piramal Pharma Limited (PPL) is a global pharmaceutical company offering a
+portfolio of differentiated products and services through its 17 development
+and manufacturing facilities having end-to-end capabilities and a worldwide
+distribution network in over 100 countries.
+
+PPL demerged from PEL and listed on BSE and NSE on October 19, 2022.
+
+12%
+
+Serving people
+
+Expertise: We strive for a deeper understanding
+of our domain.
+Innovation: We aspire to do things creatively.
+
+Action
+
+Serving our patients, customers, consumers,
+community, employees, partners, stakeholders,
+and our planet.
+
+Entrepreneurship: We are empowered to act
+decisively and create value.
+Integrity: We are consistent in our thought, speech
+and action.
+
+Making a positive difference
+
+Care
+
+Living our values
+Living our values in our everyday actions, decisions
+and conduct at a personal and corporate level.
+
+Trusteeship: We protect and enhance the interests of
+our customers, community, employees, partners and
+shareholders.
+Humility: We aspire to be the best, yet strive to be
+humble.
+
+Impact
+Performance: We strive to achieve market leadership
+in scale and profitability, wherever we compete.
+Resilience: We aspire to build businesses that
+anticipate, adapt and endure for generations.
+
+Sustainability Report 2022-23
+
+9
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Geographical Presence
+
+Operating across the Globe
+
+PPL has a strong presence across all major markets in the world. The Company
+caters to these markets through a robust network of manufacturing facilities
+established at strategic locations.
+
+17
+
+Development and
+manufacturing sites
+
+7
+
+1
+
+2 3
+
+100+
+
+6
+
+4
+
+6
+
+5
+7
+8 9
+
+11
+
+15
+
+Countries with
+commercial presence
+
+8 9 10
+
+10
+
+11 12 13
+
+17
+16 15
+14
+
+14
+
+500+
+
+12
+
+CDMO customers
+
+13
+
+6,000+
+
+CHG customers (hospitals)
+Map not to scale
+
+1
+
+Lexington, USA
+
+S terile Development
+and Manufacturing
+
+4
+
+US FDA, PMDA
+
+Sellersville, USA
+
+Formulation Development
+and Manufacturing
+US FDA, EMA
+
+7
+
+Grangemouth, UK
+ADC Development
+and Manufacturing
+
+8
+
+Ahmedabad PDS, India
+R&D - Discovery services
+
+12
+
+Digwal, India
+
+15
+
+API Development &
+Manufacturing
+Anaesthesia Manufacturing
+
+US FDA, MHRA, PMDA
+
+Peptide API Development and
+Manufacturing
+US FDA, WHO-GMP,
+EDQM, KFDA, AIFA
+
+US FDA, MHRA, PMDA
+2
+
+Riverview, USA
+
+HPAPI Development
+and Manufacturing
+
+5
+
+Bethlehem, USA
+
+Anaesthesia Manufacturing
+
+Shanghai, China
+Sourcing Office
+
+9
+
+US FDA, MHRA, PMDA
+
+Ahmedabad PPDS, India
+Formulation Development
+
+13
+
+FIMEA Finland
+
+US FDA, PMDA, HC
+3
+
+Aurora, Canada
+
+API Development
+and Manufacturing
+US FDA, PMDA, HC
+
+Ennore, India
+
+API Development and
+Manufacturing
+
+Turbhe, India
+
+16
+
+Rabale, India
+
+17
+
+Thane, India
+
+R&D-API Development
+
+WHO-GMP
+6
+
+Morpeth, UK
+
+API and Formulation
+Manufacturing
+
+10
+
+US FDA, MHRA, PMDA, HC
+
+Pithampur, India
+Formulation
+Manufacturing
+
+US FDA, FIMEA Finland
+
+11
+
+14
+
+Mahad, India
+
+Vitamins and Minerals
+Premixes
+
+Peptide API R&D
+
+US FDA, WHO-GMP
+
+Dahej, India
+
+Specialty Fluorochemicals
+WHO-GMP
+
+10
+
+Piramal Pharma Limited
+
+Sustainability Report 2022-23
+
+11
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Evolution of the Company
+
+Piramal Pharma's Phases of Evolution
+1988
+
+2010
+
+2020
+
+2022
+
+Nicholas
+Laboratories
+
+Piramal Healthcare
+
+Piramal Enterprises Limited
+
+Piramal Pharma Limited
+
+Domestic Formulations
+
+Piramal Pharma
+
+Financial Services
+
+CDMO
+
+Pharma Solutions (CDMO)
+
+CDMO
+
+Wholesale Lending
+
+Complex Hospital Generics (CHG)
+
+Critical Care (CHG)
+
+Complex
+Hospital Generics
+
+Multi-product
+Retail Lending
+
+India Consumer Healthcare (ICH)
+
+India Consumer
+Healthcare
+
+Alternative
+AUM
+
+JV with Allergan
+
+Other Investments
+
+OTC (ICH)
+JV with Allergan
+Diagnostic Services
+
+Entered the pharma space
+through the acquisition of Nicholas
+Laboratories in 1988
+
+Created scalable and differentiated
+pharmaceutical company
+over two decades
+
+Series of M&As, JVs and Alliances and
+various organic initiatives
+
+Sold the Domestic Formulations
+business to Abbott in 2010
+Sold Diagnostic Services to Super
+Religare Laboratories in 2010
+
+Significantly scaled up the pharma
+businesses since Abbott deal
+
+Piramal Pharma demerged
+from Piramal Enterprises Limited
+
+Built a large, well-diversified Financial
+Services business
+
+PPL listed on BSE and NSE on
+October 19, 2022
+
+Subsidarised pharma businesses
+into PPL and raised fresh
+capital from Carlyle
+
+This enabled simplification
+of corporate structure and
+facilitate each entity to
+pursue their growth strategies
+with sharper focus
+
+Strengthened the balance sheet
+through multiple capital
+raise initiatives
+
+12
+
+Piramal Pharma Limited
+
+JV with Allergan
+
+Sustainability Report 2022-23
+
+13
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Piramal Pharma’s ESG Purpose and Vision
+
+Focused Path to Sustainability
+PPL is strongly committed to its ESG purpose and vision articulated during
+the previous year. As a part of its ESG strategy, the Company continues
+to work with its stakeholders to promote sustainability and social
+responsibility across its operations. It is committed to promoting innovation
+and maintaining a high standard of corporate governance and transparency.
+PPL believes that its commitment to ESG is an important aspect of its
+overall business strategy and a key factor in long-term success.
+
+P
+
+IR
+
+AM
+
+A
+
+H
+L P
+
+ARMA ESG FRA
+
+O
+
+RK
+
+Patient, customer,
+and consumer
+centricity
+
+Stakeholder
+centricity
+
+Operational
+excellence
+
+Quality and
+excellence
+
+Operating
+Responsibly.
+Growing
+Sustainably.
+
+Water
+stewardship and
+waste management
+
+Piramal Pharma Limited
+
+Business
+resilience
+
+Business ethics
+and compliance
+
+Responsible
+supply chain
+
+Climate change
+management
+
+Energy
+management
+
+Our ESG Purpose
+
+Our ESG Vision
+
+Operating Responsibly.
+Growing Sustainably.
+
+To become a globally leading
+integrated pharmaceutical
+company, operating on the
+principles of sustainability,
+inclusivity, and ethics.
+
+Corporate
+governance
+
+Responsible
+operations
+
+Product
+excellence
+
+14
+
+W
+
+Human capital
+management and safety
+Community
+development
+
+Technology and
+automation
+
+ME
+
+ESG Strategy Framework
+PPL has a comprehensive Environmental, Social and
+Governance (ESG) Framework in place that guides
+its operations and decision-making process across
+the organisation and its value chain. As part of the
+framework, the Company has defined four essential
+strategic pillars and twelve focused ESG areas relevant
+to its business. The Company has also defined over 50
+time-bound ESG targets in these focus areas, which it
+strives to achieve over the near to medium term.
+The Company’s ESG governance structure, comprising
+efficient governance at the apex level, along with Global
+Sustainability Leads, ensures seamless implementation
+of various ESG initiatives. To successfully achieve its ESG
+
+purpose of ‘Operating Responsibly. Growing Sustainably,’
+the Company has also instituted the Sustainability and
+Risk Management Committee, headed by the Company’s
+Chairperson. The Committee guides the Company in its
+sustainability endeavours and tracks its performance
+on set targets.
+Furthermore, with an intent of transparently sharing
+its sustainability performance with its stakeholders,
+the Company releases its annual Sustainability Report
+and responds to CDP Climate Change and Water
+Security disclosures.
+
+Sustainability Report 2022-23
+
+15
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Key ESG Highlights
+Environment
+
+52
+
+Climate Change and Energy Management
+
+42%
+
+Target* to reduce
+Scope 1 and
+Scope 2 emission
+by FY2030
+
+6.4%
+
+YoY reduction in
+Scope 1 emission
+in FY2023
+
+9.8%
+
+YoY reduction in
+Scope 2 emission
+in FY2023
+
+15%
+
+YoY reduction in
+emission intensity
+in FY2023
+
+12%
+
+50%
+
+Of total energy
+from renewable
+sources
+
+400 KLD
+
+Identified
+freshwater saving
+potential across
+India sites
+
+9,760 KL
+
+Fresh water saved
+by collecting
+rain water and
+reusing it
+
+1,478 MT
+
+Hazardous waste
+diverted from
+incineration
+and landfill
+
+Trees across global sites
+
+Global
+Human Right
+Statement
+
+Zero
+
+Target to achieve
+zero hazardous
+waste to landfill
+by FY2025
+
+36
+
+Successful regulatory
+inspections
+in FY2023
+
+Plot area across sites covered
+by green belt
+
+66
+
+30%
+
+18.3%
+
+Women
+participation
+on the Board
+
+Of new hires
+in FY2023
+were women
+
+40%
+
+Corporate roles
+filled by women
+
+100%
+
+Compliance with
+PoSH guidelines
+
+Learning and Development
+
++12,700
+
+e-learning hours
+in FY2023
+
+~34,000
+
+Instructor led training
+hoursin FY2023
+
+483
+
+Learners covered across
+the Company by functional
+academies in FY2023
+
+Occupational Health and Safety
+
+Zero
+
+Fatalities in FY2023
+
+0.10
+
+LTIR per 200,000 person days
+in FY2023
+
+`7.58 Crores
+
+85%
+
+16
+
+Piramal Pharma Limited
+
+Whistle Blower
+Policy
+
+ESG & EHS
+Policies
+
+4
+
+Successful US
+FDA inspections
+in FY2023
+
+Zero
+
+190+
+
+Zero
+
+OAIs (Official
+Action Initiated)
+since FY2012
+
+Successful
+customer audits
+in FY2023
+
+Class I and II
+recalls in FY2023
+
+Aspirational districts where focus
+is on improving health and
+education indicators
+
+SAQ
+
+Deployed Supplier Assessment
+Questionnaire (SAQ) for
+assessment of new suppliers and
+critical suppliers on ESG
+
+70%
+
+Target to assess 70% of critical
+suppliers by FY2026
+
+Others – Memberships / Commitments / Disclosures
+SBTi
+
+PSCI
+
+CDP
+
+DJSI
+
+Committed to SBTi (Science Based
+Target Initiative)
+
+Responding to CDP Climate Change
+and Water Security since FY2021
+
+Member of Pharmaceutical
+Supply Chain Initiative
+
+UNGC
+
+Member of United Nations
+Global Compact
+
+Responded to Dow Jones
+Sustainability Index in 2023
+
+Hours of safety training
+per employee in FY2023
+
+Customer Satisfaction
+
+112
+
+Code of Conduct
+and Ethics
+
+15
+
+Corporate Social Responsibility
+Spent on CSR activities
+in FY2023
+
+Anti-Corruption
+and Anti-Bribery
+Policy
+
+Responsible Supply Chain
+
+Diversity and Inclusion
+Of employees
+represented
+by women
+
+Review of ESG performance
+by the Board Committee
+
+Quality Product and Services
+
+~33%
+
+Social
+15.3%
+
+Bi-annual
+
+Average Board
+meeting attendance
+
+Strong Policies
+
+Afforestation
+
+~82,000
+
+96%
+
+Independent Directors
+
+Water and Waste Stewardship
+Of waste water
+generated that
+was recycled
+and reused
+
+30
+
+Board Independence and Overview
+
+*Against the baseline of FY2022
+
+32.8%
+
+Governance
+
+Customer Satisfaction Index
+for PPS and PCC business
+in FY2023
+Sustainability Report 2022-23
+
+17
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Stakeholder Engagement and Materiality Assessment
+
+Stakeholders Driving our Strategy
+Stakeholder Engagement
+PPL encourages a mutually dependent ecosystem between business operations and stakeholders. Its engagement with
+stakeholders is focused on understanding their priorities and pivoting operations accordingly to deliver relevant value.
+The Company is focused on maximising positive impacts from its operations through stakeholder inclusivity. Its commitment
+to ethical and transparent business practices resonates with stakeholders’ expectations. Its stakeholders have the authority
+and power to influence the Company’s operations. Their involvement is morally and legally justified. The Company identifies
+and engages stakeholders through different mechanisms according to its influence on the topics and vice versa.
+
+Stakeholder
+group
+
+The Company’s key stakeholders represent different focus areas with different expectations. The Company periodically
+communicates with its stakeholders through different channels to understand their concerns.
+
+Suppliers and partners
+
+Stakeholder
+group
+
+Channels
+of communication
+
+Frequency of
+engagement
+
+Expectations of
+stakeholders
+
+Monthly | Quarterly
+Half-yearly | Annually
+
+• Responsible use of investment
+proceeds
+
+Investors and
+shareholders
+
+Investor calls, investor
+presentations,
+conferences, one-on-one
+meetings, Annual Reports,
+press releases, Company
+website
+
+Expectations of
+stakeholders
+
+Supplier performance
+evaluation, Supplier
+Engagement Forum,
+Procurement meetings
+
+Need-based
+
+• Ethical business conduct
+• Risk and opportunity management
+• Material sourcing
+• Sustained business growth
+
+• Timely payment of invoices
+• Knowledge sharing and technical
+capacity-building
+
+• Ethical business conduct
+• Risk management
+
+Frequency of
+engagement
+
+• Contract development and
+procurement
+
+• Good corporate governance
+• Brand management
+
+Channels
+of communication
+
+Patients, Consumers,
+and Customers
+
+Surveys, Web portals,
+Performance review
+meetings, Customer
+meetings and audits
+
+Monthly | Half-yearly |
+Annually
+
+• Product quality and safety
+• Data privacy and security
+• Value added services
+
+• Consistent and robust financial
+performance
+
+• Patient and customer experience
+
+• Long-term business growth
+Legal filings, industry
+representations, other
+forums
+
+Quarterly | Annually |
+one-on-one interaction on
+need basis
+
+Employees
+
+Monthly | Quarterly |
+Half Yearly
+
+Industry forums
+
+Need-based
+
+• Corporate governance
+• Participation in public policy
+
+Online surveys, one-onone with managers, Speakup portal, Newsletters,
+training and development,
+policies, Townhalls
+
+• Supply chain management
+
+• Regulatory compliance
+• Disclosures
+
+Government and
+regulators
+
+• Accessibility and affordability of
+healthcare
+
+• Policy advocacy
+• Peer learning
+• Collaborative Growth
+
+Industry, organisations,
+and NGOs
+
+• Partnership for CSR project
+implementation
+
+• Health and safety
+• Training and learning
+• Career progression
+• Growth opportunities
+• Recognition
+• Job security
+• Fair remuneration
+
+Community
+
+CSR projects, employee
+social impact, awareness
+programmes, Regular
+community outreach
+
+Continuous, Need-based,
+annually
+
+• Contributions to community
+welfare
+• Community emergency response
+• Responsible and inclusive growth
+
+• Diverse, inclusive, and enabling
+work culture
+• Work-life balance
+• Annual performance appraisals
+
+18
+
+Piramal Pharma Limited
+
+Sustainability Report 2022-23
+
+19
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Stakeholder Engagement and Materiality Assessment
+Materiality Assessment
+
+Materiality Matrix
+
+PPL recognises the coherence between its value delivery and materiality assessment. It undertakes a robust process of
+identification of material topics on which it has a significant impact and those which are relevantly influential on its business and
+stakeholders in ESG aspects.
+
+The Company has developed its materiality matrix in accordance with the norms prescribed by the Global Reporting Initiative
+(GRI) and other frameworks. It is important for the company to categorise material issues into very high, high, and medium
+priority to pivot its corporate focus accordingly. The Company has mapped its material topics and respective functions to
+ensure contribution to relevant United Nations Sustainable Development Goals (UN SDGs) effectively.
+
+The Company’s active approach to understanding the material issues and mapping them with risks and opportunities has
+provided it with the leverage to operate with prudence and resilience. The key stakeholders engaged in the assessment are
+the Company’s top leadership, senior management, employees, customers, supply chain partners, and investors. It propels
+its assessments by internal collation of inputs and concerns through a channel of qualitative and quantitative surveys from
+its stakeholders.
+
+Engaging
+Stakeholders
+
+Selection and Prioritisation
+of Material Aspects
+
+• Peer Benchmarking
+
+• Management discussions
+
+• Data consolidation and analysis
+
+• Leadership Discussions
+
+• Materiality surveys
+
+• Inspiration from ESG Frameworks
+
+• Data Review
+
+• Prioritising aspects backed by
+strategic decision and data review
+
+• Globally recommended ESG
+standards and frameworks
+
+• Documentation of risks and
+opportunities associated with
+material topics
+• Developing Materiality matrix
+
+High Priority
+
+Very High Priority
+
+Stakeholder influence
+
+Understanding
+Universe of Aspects
+
+Medium Priority
+
+Impact on organisation
+
+List of Material issues
+Business Ethics
+
+Climate Action/Climate Change
+
+Stakeholder Relationship
+
+Data Privacy and Data Security
+
+Corporate Governance
+
+Supply Chain Management
+
+Financial Performance
+
+Employee Health and Safety
+
+Technology Adoption
+
+Patient, Customer and
+Consumer Centricity
+
+Energy Management
+
+Water and Waste Management
+
+Human Capital Development
+
+Air Emissions and Air Quality
+
+Operational Excellence
+
+Community Development
+
+Product Sustainability/Stewardship
+
+Ecosystem and Biodiversity
+
+R&D and Innovation
+
+Human Rights
+
+Responsible Investment (CAPEX)
+
+Product Tracking
+
+Product Quality and Safety
+Regulatory Compliance
+Accessibility and Affordability
+Asset Integrity
+Business Continuity
+and Disaster Resillience
+
+20
+
+Piramal Pharma Limited
+
+Risk and Opportunity Management
+
+Sustainability Report 2022-23
+
+21
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Stakeholder Engagement and Materiality Assessment
+1
+
+Business Ethics
+Risk
+
+2
+
+Risk
+
+Rationale
+
+Rationale
+
+Mitigation Approach
+
+Mitigation Approach
+
+External regulatory environment on corporate ethics is
+dynamic. Ethical business standards, framework, and
+activism are evolving that needs continuous improvement
+and preparedness.
+
+Positive financial Impact
+
+Relevant UN SDGs mapping
+
+Relevant UN SDGs mapping
+
+Rationale
+
+Data integrity and privacy is an imperative to guarantee
+trust between the stakeholders. Evolving regulations and
+increasing sensitivity towards data privacy is driving focus
+on information security.
+Data breach of the Company’s Information Technology
+System leads to business damage and reputational risk,
+causing damage at both financial and non-financial ends.
+
+Mitigation Approach
+
+The Company closely scrutinises its data management
+systems through the following ways:
+• Using secure computers and servers
+• Adopting data back-ups software
+for remote storage as well
+• Having robust cyber security framework
+• Application of anti-virus, anti-spyware
+protection, and firewall
+• Implementing better cyber policies
+for remote workers
+
+Opportunity
+
+6
+
+4
+
+Product Quality and Safety
+Risk
+
+Rationale
+
+Increased regulatory oversight with respect to patient
+and product safety in a highly competitive industry space,
+which is an imperative for the Company to have a robust
+focus on patient, customer, and consumer-centricity .
+Thus, the Company needs to maintain its standards in
+order to be compliant to avoid the risk that may arise.
+
+Mitigation Approach
+• The Company is on a quality advancement
+journey from 'Quality for Compliance' to
+'Quality as a Culture', with a focus on systems,
+processes, technology, and people.
+• A dedicated Corporate Quality Assurance
+Group actively monitors adherence to the
+prescribed product quality standards.
+
+Regulatory Compliance
+Risk
+
+Rationale
+
+Due to growing population, increasing access to healthcare,
+and augmented affordability, pharmaceutical sector is
+poised to grow at a steady rate.
+
+Stringent compliance regulations have challenged
+companies in a variety of ways. Any failure to obtain,
+retain, or renew them in a timely manner may adversely
+affect operations. A change in laws or regulations made
+by the government or a regulatory body may increase the
+cost of operating a business.
+
+Mitigation Approach
+
+The Company’s strong fundamental and robust business
+model enables a resilient business strategy to capitalise
+market opportunities effectively. The Company’s focus on
+quality and safety ensures overall financial performance.
+
+Mitigation Approach
+
+The applicable regulatory framework is continuously
+tracked by the Company and it is compliant to the
+applicable laws and regulations.
+
+Financial Implications
+
+Positive implication due to growing market.
+
+Financial Implications
+
+Financial Implications
+
+Potential positive implications due to customer trust and
+long-term strategic partnership.
+
+Risk
+
+Financial Performance
+Rationale
+
+The Company’s expertise in patient, customer, and
+consumer-centricity is driven by its fundamental principles
+of knowledge, action, care, and impact. The Company
+recognises patient-centricity as its key strategic priority
+and has undertaken various initiatives.
+
+Financial Implications
+
+Data Privacy and Data Security
+
+5
+
+Increased regulatory oversight with respect to patient and
+product safety in a highly competitive industry space is
+an imperative for the Company to have a robust focus on
+patient, customer, and consumer-centricity.
+
+The Company has established robust guiding principles
+ensuring ethical functioning across its value chain. Its
+code of conduct for Board members, senior management,
+employees, suppliers, vendors, and contractors aligns
+with its commitments of ethical and transparent business
+practices.
+
+3
+
+Patient, Customer, and Consumer centricity
+
+Negative implication due to cost incurred on systems and
+processes to ensure strict compliance with applicable/
+emerging regulations.
+
+Relevant UN SDGs mapping
+
+7
+
+Accessibility and Affordability
+Opportunity
+Rationale
+
+With increasing accessibility and affordability, the
+pharmaceutical industry is poised to grow at a steady rate.
+
+Mitigation Approach
+
+The Company ensures that the products can be accessed
+by wider number of consumers via  traditional distribution
+channels, e-commerce platforms, and own website wellify.in.
+
+Financial Implications
+
+Positive implications in the longer run due to increased
+market share and development.
+
+Relevant UN SDGs mapping
+
+8
+
+Asset Integrity
+Opportunity
+Rationale
+
+With growing technological advancements, better quality
+of assets are available at cost effective prices. An upgrade
+in asset base will ensure effective and efficient operations
+and productivity.
+
+Mitigation Approach
+
+The Company has developed robust systems and processes
+for asset management. Project Catalyst has been
+implemented for enhancing digitisation and automation.
+
+Financial Implications
+
+Positive implication due to increased productivity.
+
+Financial Implications
+
+Potential positive implication due to customer loyalty
+and long-term strategic partnership.
+
+Financial Implications
+
+Negative implication due to cost incurred on purchase
+of hardware and software needed for data security
+management system.
+
+Relevant UN SDGs mapping
+
+22
+
+Piramal Pharma Limited
+
+Relevant UN SDGs mapping
+
+Relevant UN SDGs mapping
+
+Relevant UN SDGs mapping
+
+Sustainability Report 2022-23
+
+23
+
+
+Overview
+
+Governance
+
+Environment
+
+Social
+
+Stakeholder Engagement and Materiality Assessment
+9
+
+Business Continuity and Disaster Resilience
+Risk
+
+10
+
+Risk
+
+13
+
+Energy Management
+Opportunity
+
+Rationale
+
+Rationale
+
+Due to rapid and evolving global warming and carbon
+emissions, the preparedness to tackle climate change is an
+imperative for the Company. Various stakeholder groups
+want immediate action and aggressive plans to be taken so
+as to address any risk that may arise.
+
+With evolution of energy-efficient technologies, increasing
+commercial viability of renewable and other alternative
+sources of energy, reliance on fossil fuels is expected to get
+diminished.
+
+Mitigation Approach
+
+Mitigation Approach
+
+The Company is committed to procuring and using
+energy in an efficient, cost-effective, and environmentally
+responsible manner. The Company has already initiated to
+switch to agro-briquettes and renewable energy.
+
+Due to increased uncertainty in external environment,
+such as increased frequency of natural and man-made
+disasters, emerging infections, and cyber security risks,
+it is imperative for a company to have robust business
+continuity and disaster resilience mechanism.
+The manufacturing facilities are well equipped with a
+resilient disaster-preparedness plans in terms of robust
+response, rescue measures, and quick recovery processes.
+The Company’s robust IT systems ensure data continuity
+and resumption of operations at the earliest.
+
+The Company is undertaking a detailed exercise to develop
+a robust decarbonisation strategic plan to mitigate the
+risk. The Company has already initiated to switch to agrobriquettes and renewable energy.
+
+Negative implication due to expenditure on preparedness
+measures.
+
+Relevant UN SDGs mapping
+
+Corporate Governance
+Risk
+
+Rationale
+
+External regulatory environment on corporate governance
+is dynamic and varies across regions. Corporate
+Governance standards, framework, and activism are
+evolving that needs continuous improvement.
+
+Mitigation Approach
+
+The Company has a strong governance mechanism across
+all its business operations and ensures a transparent
+communication of its corporate governance policies and
+protocols for a smooth functioning. This is essential to
+safeguard the stakeholders’ priorities and expectations.
+
+Financial Implications
+
+Positive implication due to smooth business operations.
+
+12
+
+Mitigation Approach
+
+Mitigation Approach
+
+Relevant UN SDGs mapping
+
+Relevant UN SDGs mapping
+
+Rationale
+
+Employees and workers within the Company are exposed
+to chemically and biologically hazardous materials which
+may have health impacts. Furthermore, heavy machinery
+usage also poses risk of accidents and other hazards.
+
+Mitigation Approach
+
+The Company has implemented robust global EHS
+standards for all its business operations inclusive of
+guidelines, and Company-level EHS policy, which acts as
+a guiding tool to identify and mitigate potential hazards
+and provide a secure working environment for all its
+employees/workers/visitors.
+
+15
+
+Operational Excellence
+Opportunity
+Rationale
+
+With growing technological advancements and
+innovations, more avenues are available for resource
+efficiency, product stewardship, and cost savings.
+
+Mitigation Approach
+
+The Company focuses on operational resilience, agility, and
+transparency through greater deployment of digital and
+analytical tools, along with the automation of processes.
+
+Financial Implications
+
+Positive impact due to increased productivity and
+efficiency.
+
+24
+
+Piramal Pharma Limited
+
+Relevant UN SDGs mapping
+
+With the evolution of knowledge-based economy and
+availability of trained and skilled people, the productivity
+of human resources has been significantly augmented,
+resulting in effective significant operations.
+The Company focuses on continuous learning to foster
+professional growth. It has robust talent management
+systems that nurtures its human capital through
+comprehensive learning and career development
+initiatives, and by mentoring pathways, and employee
+engagement activities.
+
+Financial Implications
+
+Positive implications due to increased productivity of
+workforce.
+
+Relevant UN SDGs mapping
+
+16
+
+Product Sustainability/Stewardship
+Opportunity
+Rationale
+
+Demand for safe and sustainable products is increasing
+thus providing an opportunity for the organisation to
+increase customer base through product stewardship
+initiatives.
+
+Mitigation Approach
+
+The Company has adopted adequate measures to ensure
+safety of the products and eco-efficiency of the operations.
+The Company plans to undertake systemic studies to
+identify lifecycle environmental footprints of its products
+and take appropriate measures to improve product
+sustainability.
+
+Financial Implications
+
+Financial Implications
+
+Positive implication because of customer trust, loyalty,
+and strategic partnerships.
+
+Negative impact due to increased operational cost
+incurred on safety training and protective gears.
+
+Relevant UN SDGs mapping
+
+Opportunity
+Rationale
+
+Negative impact due to increased cost of fuel and capex
+in energy-efficient appliances. However, positive financial
+impact is expected in the long-run due to lower cost of
+energy.
+
+Risk
+
+Human Capital Development
+
+Rationale
+
+Positive implication due to process improvement, energy
+efficiency, and improved stakeholder output.
+
+Employee Health and Safety
+
+14
+
+Financial Implications
+
+Financial Implications
+
+Financial Implications
+
+11
+
+Climate Action/Climate Change
+
+Relevant UN SDGs mapping
+
+Relevant UN SDGs mapping
+
+Sustainability Report 2022-23
+
+25
+
+

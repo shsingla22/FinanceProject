@@ -1,0 +1,2770 @@
+September 06, 2023
+The Manager
+Dppt. of Corporate Services
+BSE Limited
+Phirozee Jeejeebhoy Tower, Dalal Street
+Mumbai 400 001
+BSE Scrip Code: 532395
+
+Listing Department
+The National Stock Exchange of India Limited
+Exchange Plaza, 5 Floor, Plot C/1, G Block
+Bandra – Kurla Complex, Bandra(E),
+Mumbai 400 051
+NSE Symbol: AXISCADES
+
+Dear Sir/Madam,
+Sub.: Submission of Business Responsibility and Sustainability Report for FY 2022-23
+Pursuant to Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, please find enclosed the Business Responsibility and Sustainability Report
+for FY 2022-23, which also forms part of the Annual Report for FY 2022-23.
+Kindly take the above information on record.
+Yours faithfully,
+For AXISCADES Technologies Limited
+signed by
+SONAL Digitally
+SONAL KISHORE
+KISHORE DUDANI
+Date: 2023.09.06
+DUDANI 14:36:09 +05'30'
+
+Sonal Dudani
+Company Secretary & Compliance Officer
+Encl: A/a
+
+AXISCADES Technologies Limited
+
+(Formerly AXISCADES Engineering Technologies Limited)
+
+CIN No.: L72200KA1990PLC084435
+
+Reg. Office: Block C, Second Floor, Kirloskar Business Park, Bengaluru - 60024, Karnataka, INDIA
+Ph: +91 80 4193 9000 | Fax: +91 80 4193 9099 | Email: info@axiscades.com | www.axiscades.com
+
+
+Annexure X
+Business Responsibility & Sustainability Report
+
+Section A) General Disclosures
+I.
+
+Details of the listed entity
+
+1.
+
+Corporate Identity Number (CIN) of the Listed Entity
+
+L72200KA1990PLC084435
+
+2.
+
+Name of the Listed Entity
+
+AXISCADES Technologies Limited
+
+3.
+
+Year of incorporation
+
+24-08-1990
+
+4.
+
+Registered office address
+
+Block C, Second Floor, Kirloskar Business Park, Bengaluru
+560024
+
+5.
+
+Corporate address
+
+Block C, Second Floor, Kirloskar Business Park, Bengaluru
+560024
+
+6.
+
+E-mail
+
+info@axiscades.com
+
+7.
+
+Telephone
+
++91 80 4193 9000
+
+8.
+
+Website
+
+www.axiscades.com
+
+9.
+
+Financial year for which reporting is being done
+
+2022-23
+
+10.
+
+Name of the Stock Exchange(s) where shares are listed
+
+National Stock Exchange of India Limited and BSE Limited
+
+11.
+
+Paid-up Capital
+
+` 19,09,96,550/-
+
+12.
+
+Name and contact details (telephone, email address) of the Ms. Sonal Dudani, Telephone: +91 80 4193 9000 and
+person who may be contacted in case of any queries on the email address: secretary@axiscades.com
+BRSR report
+
+13.
+
+Reporting boundary - Are the disclosures under this report The disclosures under this report are made on a standalone
+made on a standalone basis (i.e. only for the entity) or on basis.
+a consolidated basis (i.e. for the entity and all the entities
+which form a part of its consolidated financial statements,
+taken together)
+
+II.
+
+Product & Services
+
+14. Details of business activities (accounting for 90% of the turnover):
+S No
+1
+
+Description of
+Main Activity
+Technology services
+and solutions
+
+% of turnover
+of the entity
+
+Description of Business Activity
+Provide engineering and technology solutions and services to top tier OEM’s
+and reknown brands in aerospace, heavy engineering, automotive and
+energy sectors. Segment also includes semiconductor business in the form of
+programming tools, processors / micro processors, memory devices etc. along
+with other embedded engineering services and platforms that allow customers
+to realize their product and business vision in a short time frame.
+
+100%
+
+15. Products/Services sold by the entity (accounting for 90% of the entity’s turnover):
+S No
+1
+
+Product /Service
+Technology services and solutions and strategic technology
+Solutions
+
+NIC Code
+620
+
+% of the total turnover contributed
+100
+
+1
+
+
+III.
+
+Operations
+
+16. Number of locations where plants and/or operations/offices of the entity are situated
+Location
+
+Number of Plants
+
+Number of Offices
+
+Total
+
+National
+
+0
+
+5
+
+5
+
+International
+
+0
+
+7
+
+7
+
+17. Markets served by the entity:
+a.
+
+b.
+
+Number of Locations
+Locations
+
+Number
+
+National ( No of States)
+
+4
+
+International ( No of Countries )
+
+3
+
+What is the contribution of exports as a percentage of the total turnover of the entity?
+73.73%
+
+c.
+
+A brief on types of customers
+AXISCADES is a leading, end to end technology and engineering solutions provider aiding creation of innovative,
+sustainable and safer products worldwide. The company offers Product Engineering Solutions across Embedded
+Software and Hardware, Digitization and Automation, Mechanical Engineering, System Integration, Test Solutions,
+Manufacturing Engineering, Technical Publications, and Aftermarket Solutions.
+The solutions comprehensive portfolio covers the complete product development lifecycle from concept evaluation to
+manufacturing support and certification for Fortune 500 Companies in the Aerospace, Defense, Heavy Engineering,
+Automotive, Medical Devices & Industrial Product industries. The company is known for its robust system of certifications
+and best practices that address customer requirements and domain expertise.
+Aerospace:
+AXISCADES with a rich pedigree of over 25 years in aerospace offers solutions that extend from concept generation
+phase to manufacturing support and certification, making us a preferred engineering & technology partner for aerospace
+OEMs and tier 1 Suppliers to conceptualize and build futuristic aircrafts. Our deep domain expertise across commercial,
+business and military aircraft both in fixed wing and rotary aircraft segments has enabled us to adopt customer centric
+approach and an ability to co-create innovative solutions.
+Automotive
+AXISCADES has established itself as a prominent player in the automotive industry, offering a wide range of capabilities
+and services to help businesses stay competitive in today’s dynamic market by creating world class products and driving
+innovation through our end-end engineering capabilities.
+•
+
+Strong pedigree in product design and manufacturing engineering solutions
+
+•
+
+AR, VR, AI, ML capabilities that will help you be the leader in Industry 4.0 adoption
+
+•
+
+Preferred partner for EU and NA Auto OEMs in Commercial vehicles, Trucks, Buses, Cars & SUVs
+
+•
+
+A wide array of Engineering Solutions expertise in BIW/CIW, Chassis, Powertrain, Interiors, Plastics, Localization,
+Prototyping, SCM, Body control & display electronics, Advanced Driver Assistance, Telematics and Infotainment,
+Active and Passive safety systems, and After-market solutions like TPM
+
+With our commitment to innovation, quality, and customer satisfaction, AXISCADES continues to drive the transformation
+of the automotive industry, enabling businesses to thrive in the digital age.
+Defence & Homeland security
+AXISCADES is recognized as the preferred partner to the global aerospace & defence industry, addressing the strategic
+needs across air, ground and marine systems. Engineers designing Aerospace and Defence solutions face everincreasing challenges of implementing complex systems, while ensuring stringent product quality, security standards
+and certification criteria.
+Our portfolio of offerings include
+Avionics, Electronic Warfare Systems & C4I2, Test solutions and ground handling and support equipment, Software and
+Simulation, RF & Microwave and Optics, RADAR, SONAR, Telemetry, Airborne Systems, Naval Systems.
+
+2
+
+
+Heavy Engineering (Off Highway and Industrial)
+AXISCADES excels in providing end-to-end engineering design and development services, ensuring the creation of
+cutting-edge technologies that meet the industry’s highest standards. With a dedicated team of experienced engineers
+and domain experts, the company offers a wide range of capabilities, including concept development, 3D modeling,
+system integration, prototyping, Design Validation, Simulation, Engineering Software Development & PLM customization,
+Manufacturing Support etc.
+AXISCADES’ service offerings in the Heavy Engineering & Off-highway industry are aimed at empowering organizations
+to overcome challenges and achieve sustainable growth. By combining engineering expertise, digital transformation
+solutions, advanced manufacturing capabilities, and comprehensive after-sales support, AXISCADES continues to make
+a significant impact on the industry.
+Energy
+We at AXISCADES offer a complete package of domain expertise right from the concept development stage, analysis,
+testing, manufacturing and validation. A reliable team of highly trained professionals, who work efficiently to ensure
+your investments return high value at minimal risk, with future proofing, is our indispensable asset
+•
+
+Product Engineering Solutions
+
+•
+
+Simulation and Validation
+
+•
+
+Manufacturing Engineering Solutions
+
+•
+
+After Sales Solutions
+
+•
+
+Enterprise Engineering Solutions
+
+With extensive research on siting of turbines in challenging conditions, our domain experts join hands with OEMs to
+build on ideas and expertise to break the barriers for innovation.
+Medical Devices
+AXISCADES has entered into the foray of medical devices sector. It is a relatively new sector that we have ventured into
+and is expected to grow at a significant pace in the coming years. Below are some of the service offerings we provide:
+•
+
+Engaged in Orthopedic, Patient Monitoring Systems & Lab / Hospital Equipment Segments
+
+•
+
+Product development with Electro Mechanical Packaging
+
+•
+
+Value Engineering with Localization for existing/emerging markets
+
+Regulatory compliance Services.
+IV. Employees
+18. Details as at the end of Financial Year:
+18.a Employees and Workers (including differently abled):
+Sl No.
+
+Particulars
+
+Total
+(A)
+
+Male
+No. (B)
+
+Female
+% (B/A)
+
+No. (C)
+
+% (C/A)
+
+Employees
+1
+
+Permanent (D)
+
+2
+
+Other than Permanent (E)
+
+3
+
+Total Employees
+(D+E)
+
+1766
+
+1578
+
+89.35%
+
+78
+
+66
+
+1844
+
+1644
+
+Differently abled employees
+
+188
+
+10.65%
+
+84.62%
+
+12
+
+15.38%
+
+89.15%
+
+200
+
+10.85%
+
+Nil
+Workers
+
+4
+
+Permanent (F)
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+5
+
+Other than Permanent (G)
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+6
+
+Total (F+G)
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Differently abled workers
+
+Nil
+
+3
+
+
+19
+
+Participation/Inclusion/Representation of Women
+No. and percentage of Females
+
+Total
+(A)
+
+No.(B)
+
+% ( B/A)
+
+Board of Directors
+
+9
+
+1
+
+11.11
+
+Key Management Personnel
+
+3
+
+1
+
+33.33
+
+Particulars
+
+20. Turnover rate for permanent employees and workers.
+Turnover Rate - FY2023
+
+Turnover Rate – FY2022
+
+Turnover Rate – FY2021
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Permanent Employees
+
+17%
+
+2%
+
+19%
+
+19%
+
+2%
+
+21%
+
+16%
+
+3%
+
+19%
+
+Permanent Workers
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+V.
+
+Holding, Subsidiary and Associate Companies (Including joint ventures)
+
+21. (a) Names of holding/subsidiary/associate companies/joint ventures
+Does the entity
+indicated at column
+A, participate in the
+Business Responsibility
+initiatives of the listed
+entity? (Yes/No)
+
+S
+No.
+
+Name of the holding / subsidiary
+/ associate companies / joint
+ventures (A)
+
+Indicate whether holding/ Subsidiary/
+Associate/ Joint Venture
+
+% of
+shares
+held by
+listed
+entity
+
+1
+
+Jupiter Capital Private Limited
+
+Holding Company
+
+66.18
+
+No
+
+2
+
+AXISCADES Aerospace &
+Technologies Private Limited
+
+Wholly Owned Subsidiary
+
+100%
+
+3
+
+AXISCADES Technology Canada Inc.
+
+Wholly Owned Subsidiary
+
+100%
+
+4
+
+AXISCADES Inc.
+
+Wholly Owned Subsidiary
+
+100%
+
+No. However, our
+subsidiaries share our
+vision and values and are
+responsible businesses.
+
+5
+
+Axis Mechanical Engineering Design Wholly Owned Subsidiary
+(Wuxi) Co. Ltd
+
+100%
+
+6
+
+AXISCADES GmbH
+
+Wholly Owned Subsidiary
+
+100%
+
+7
+
+Mistral Solutions Private Limited
+
+Subsidiary
+
+99.20%
+
+8
+
+Explosoft Tech Solutions Private
+Limited
+
+Wholly Owned Subsidiary
+
+100%
+
+9
+
+Cades Studec Technologies (India)
+Private Limited
+
+Subsidiary
+
+76%
+
+10
+
+Enertec Controls Limited
+
+Step down subsidiary*
+
+51.84%
+
+11
+
+AXISCADES UK Ltd.
+
+Step down subsidiary#
+
+100%
+
+12
+
+Aero Electronics Pvt. Ltd.
+
+Step down subsidiary$
+
+100%
+
+13
+
+Mistral Technologies Pvt Ltd.
+
+Step down subsidiary**
+
+100%
+
+14
+
+Mistral Solutions Inc.
+
+##
+
+Step down subsidiary
+
+100%
+
+15
+
+AXISCADES Aerospace Infrastructure Step down subsidiary$$
+Private Limited
+
+100%
+
+*Enertec Controls Limited is the step down subsidiary of AXISCADES Technologies Limited. 51.84% shares are held by AXISCADES
+Aerospace & Technologies Private Limited which is the Wholly Owned Subsidiary of AXISCADES Technologies Limited.
+AXISCADES UK Limited is the step down subsidiary of AXISCADES Technologies Limited. 100% shares are held by AXISCADES
+Inc. which is the Wholly Owned Subsidiary of AXISCADES Technologies Limited.
+
+#
+
+Aero Electronics Private Limited is the step down subsidiary of AXISCADES Technologies Limited. 100% shares are held by Mistral
+Solutions Private Limited which is the Subsidiary of AXISCADES Technologies Limited.
+
+$
+
+Mistral Technologies Private Limited is the step down subsidiary of AXISCADES Technologies Limited. 100% shares are held by
+Mistral Solutions Private Limited which is the Subsidiary of AXISCADES Technologies Limited.
+
+**
+
+4
+
+
+Mistral Solutions Inc. is the step down subsidiary of AXISCADES Technologies Limited. 100% shares are held by Mistral Solutions
+Private Limited which is the Subsidiary of AXISCADES Technologies Limited.
+
+##
+
+AXISCADES Aerospace Infrastructure Private Limited is the step down subsidiary of AXISCADES Technologies Limited. 100%
+shares are held by AXISCADES Aerospace & Technologies Private Limited which is the Wholly Owned Subsidiary of AXISCADES
+Technologies Limited.
+
+$$
+
+VI. CSR Details
+22. (i)
+
+Whether CSR is applicable as per section 135 of Companies Act, 2013: No
+
+(ii) Turnover (in `): 2,83,14,85,163.00
+(iii) Net worth (in `): 1,13,83,76,500.00
+VII. Transparency and Disclosures Compliances
+23. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on Responsible
+Business Conduct:
+FY2023
+Stakeholder
+Group from
+whom
+complaint is
+received
+
+Grievance Redressal
+Mechanism in Place.
+Yes/No
+If yes link
+
+Number of
+complaints
+filed
+during the
+year
+
+Number of
+complaints
+pending
+resolution
+at close of
+the year
+
+FY2022
+
+Remarks
+
+Number of
+complaints
+filed
+during the
+year
+
+Number of
+complaints
+pending
+resolution
+at close of
+the year
+
+Remarks
+
+Communities
+
+https://www.
+axiscades.com/
+contact.html
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Investors
+(Other than
+Shareholders)
+
+https://www.
+axiscades.com/
+investor-relations.html
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Shareholders
+
+https://www.
+axiscades.com/
+investor-relations.html
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Employees &
+Workers
+
+https://www.
+axiscades.com/
+investor-relations.html
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Customers
+
+https://www.
+axiscades.com/
+contact.html
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Value Chain
+Partners
+
+https://www.
+axiscades.com/
+contact.html
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Nil
+
+Nil
+
+No
+Complaints
+
+Other (Please
+specify)
+
+5
+
+
+24. Overview of the entity’s material responsible business conduct issues
+Indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters that
+present a risk or an opportunity to your business, the rationale for identifying the same, approach to adapt or mitigate the
+risk along with its financial implications, as per the following format
+Material
+Sl
+Issue
+No
+Identified
+1
+
+Risk /
+Rational for identifying In case of risk approach to
+Opportunity
+risk or opportunity
+adapt or mitigate
+(R / O)
+
+Environmental: R
+Climate
+Change
+
+We believe climate
+change risks impacts
+our businesses and that
+of our customers. If not
+managed adequately,
+could adversely affect our
+operations, reputation
+and profitability.
+
+• We have undertaken a
+commitment to safeguard
+our environment through
+prevention of pollution and
+minimize consumption of
+resources; understand and
+assess the impact of our
+services on environment
+and plan for reduction of
+pollution; sustainable waste
+management; training
+and building awareness
+to all stakeholders in the
+value chain; adhere and
+comply with all applicable
+environmental laws,
+regulation.
+
+The financial implication
+of risk or opportunity
+(Indicate positive or
+negative implications)
+Negative Implications
+
+• External environmental
+conditions such as floods,
+storms, draught etc. which
+have the capacity to affect
+out environmental impact
+negatively are planned
+for accordingly with the
+Business Continuity Plan.
+2
+
+6
+
+Environmental: O
+Climate
+actions
+initiated by our
+clients
+
+AXISCADES is one of
+the leading technology
+solutions providers,
+catering to the futuristic
+needs including climate
+change initiatives
+supported by our
+customers
+
+-
+
+Positive Implications
+
+
+Material
+Sl
+Issue
+No
+Identified
+
+Risk /
+Rational for identifying In case of risk approach to
+Opportunity
+risk or opportunity
+adapt or mitigate
+(R / O)
+
+3
+
+Societal:
+Employee
+Experience
+
+O
+
+Human resources
+is a material issue
+for AXISCADES. We
+prioritise employee
+well-being, diversity,
+and development to
+mitigate risks and
+maximise opportunities.
+By fostering a positive
+work environment
+and investing in
+our workforce, we
+anticipate financial
+benefits, increased
+employee satisfaction,
+and enhanced
+client relationships,
+contributing to our longterm sustainability and
+success.
+
+4
+
+Governance:
+Data Security
+
+R
+
+Advancement in
+technology resulting in
+increased vulnerability to
+cyber attacks
+
+-
+
+The financial implication
+of risk or opportunity
+(Indicate positive or
+negative implications)
+Positive Implications
+
+• We deploy robust measures, Negative Implications
+ensure compliance with
+regulations, conduct
+employee training, and
+develop incident response
+plans.
+• We deploy monitoring tools
+to ensure data security
+such as DLP, SIEM/XDR
+and Encryption wherever
+possible.
+• Adequate insurance
+coverage including cyber
+risk.
+
+7
+
+
+SECTION B: Management and Process Disclosures
+This section is aimed at helping businesses demonstrate the structures, policies and processes put in place towards adopting the
+NGRBC Principles and Core Elements.
+Disclosure Questions
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+a. Whether your entity’s policy/policies cover each principle
+and its core elements of the NGRBCs. (Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+b. Has the policy been approved by the Board? (Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Policy and Management Processes
+1.
+
+https://www.axiscades.com/investor-relations.html
+Corporate Governance > Corporate Policies
+
+c. Web Link of the Policies, if available
+2.
+
+Whether the entity has translated the policy into procedures.
+(Yes / No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+3.
+
+Do the enlisted policies extend to your value chain partners?
+(Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+4.
+
+Name of the national and international codes/certifications/
+labels/ standards (e.g. Forest Stewardship Council, Fairtrade,
+Rainforest Alliance, Trustea) standards (e.g. SA 8000, OHSAS,
+ISO, BIS) adopted by your entity and mapped to each principle.
+
+AS 9100D, ISO 9100 : 2015,
+ISO 14001 : 2015, ISO27001 : 2015
+
+5.
+
+Specific commitments, goals and targets set by the entity with
+defined timelines, if any.
+
+Minimize energy consumption by 5 % in current year as
+compared to Base year 2022
+
+6.
+
+Performance of the entity against the specific commitments,
+goals and targets along-with reasons in case the same are not
+met.
+
+Not Applicable
+
+Governance, leadership and oversight
+7.
+
+Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and
+achievements (listed entity has flexibility regarding the placement of this disclosure)
+The statement by the director responsible for the business responsibility and ESG priorities is included in the letter to the
+shareholders from the Chairman of the Company on page No. 4
+
+8.
+
+Details of the highest authority responsible for implementation
+and oversight of the Business Responsibility policy (ies).
+
+Name: Mr. Arun Krishnamurthi
+Designation: CEO & Managing Director
+
+9.
+
+Does the entity have a specified Committee of the Board/ Director
+responsible for decision making on sustainability related issues?
+(Yes / No).
+If yes, details.
+
+Yes, Managing Director is responsible for decisions on
+sustainability related issues.
+
+10. Details of Review of NGRBCs by the Company:
+
+Subject for Review
+
+Indicate whether review was
+undertaken by Director / Committee
+of the Board/ Any other Committee
+
+Frequency
+(Annually/ Half yearly/ Quarterly/
+Any other – please specify)
+
+P1 P2 P3 P4 P5 P6 P7 P8 P9 P1 P2 P3 P4 P5 P6 P7 P8 P9
+Performance against above policies and
+follow up action
+
+Director
+
+Annually
+
+Compliance with statutory requirements of
+relevance to the principles, and, rectification
+of any non-compliances
+
+Director
+
+Annually
+
+11. Has the entity carried out independent assessment/ evaluation of the working of P1 P2 P3 P4 P5 P6 P7 P8 P9
+its policies by an external agency? (Yes/No). If yes, Name of the agency.
+Y Y Y Y Y Y Y Y Y
+Name of the agency: NVT Quality Certification International
+12. If answer to question (1) above is “No” i.e. not all Principles are covered by a policy, reasons to be stated:
+Questions:
+Not Applicable.
+
+8
+
+
+Section C) Principle 1. Businesses should conduct and govern themselves with integrity and in a manner
+that is ethical, transparent and accountable.
+Essential Indicators:
+1.
+
+Percentage coverage by training and awareness programmes on any of the Principles during the financial year:
+
+Segment
+
+Total Number
+of training and
+awareness
+programmes held
+
+Board of Directors
+
+4
+
+Topics / principles covered under the training
+and its impact
+•
+
+Macro-economic environment and industry
+developments, as and when necessary.
+
+•
+
+Business overview, operations, financial
+statements and other material updates.
+
+•
+
+Update on statutory compliances for Board
+members including their roles, rights and
+responsibilities.
+
+•
+
+Regulatory updates in the areas of Companies
+Act, Listing Regulations and other related
+regulations.
+
+% of persons in
+respective category
+covered by the
+awareness programmes
+100%
+
+Key
+Managerial
+Personnel
+
+1
+
+PIT Regulations
+
+100%
+
+Employees other
+than BoD and
+KMPs
+
+12
+
+Topics relating to principles covered through
+Corporate & HR Induction sessions
+
+51%
+
+Workers
+
+NA
+
+NA
+
+NA
+
+2.
+
+Details of fines / penalties /punishment/ award/ compounding fees/ settlement amount paid in proceedings (by
+the entity or by directors / KMPs) with regulators/ law enforcement agencies/ judicial institutions, in the financial
+year, in the following format (Note: the entity shall make disclosures on the basis of materiality as specified in
+Regulation 30 of SEBI (Listing Obligations and Disclosure Obligations) Regulations, 2015 and as disclosed on the
+entity’s website):
+No prosecution was initiated and no penalties were imposed by any statutory authorities under the Companies Act, SEBI Act,
+SCRA, Depositories Act and Rules, Regulations and Guidelines framed under these Acts against/on the Company, its Directors
+and officers. However, during the year under review, Stock Exchanges (National Stock Exchange of India Limited and BSE
+Limited) imposed a fine of amount is Rs. 6,40,000 (BSE and NSE - Rs. 3,20,000 each) consequent to non-compliance with
+regulation 17(1) of SEBI listing regulations, with respect to composition of Board of Directors.
+
+3.
+
+4.
+
+Of the instances disclosed in Question 2 above, details of the Appeal/ Revision are preferred in cases where
+monetary or non-monetary action has been appealed.
+Case Details
+
+Name of the regulatory /enforcement agencies/judicial institutions
+
+NA
+
+NA
+
+Does the entity have an anti-corruption or anti-bribery policy? If yes, details in brief and if available, a web-link
+to the policy.
+Yes: AXISCADES has well defined anti- corruption policy.
+Name: ANTI CORRUPTION POLICY, AXC-PL-ACP, Ver 2.0
+Availability: AXISCADES intranet:
+https://www.axiscades.com/investor-relations.html
+Corporate Governance>Corporate Policies
+Following are the key points of the policy:
+
+9
+
+
+Commercial Bribery: The receipt of bribes or personal payments by company employees, or by spouse, family or friends on
+behalf of the employee, from suppliers, contractors, contract workmen, customers, other employees, government staff or
+any other person or body will be treated as a violation of the Anti-Corruption policy. Any attempt to bribe an employee must
+also be reported to the management.
+Receiving Favors, Gifts & Hospitality: No employee shall receive any gift, favor or hospitality from any person, be it
+a contractor, supplier, customer etc. Receiving of favors or hospitality which may be of value personally to the individual
+is strictly prohibited, even though the same may not have a commercial value. An example of this would be a contractor
+securing admission to a school for the child of an employee.
+Fraud & Dishonesty in transaction: The Company policy prohibits fraud, and establishes procedures to be followed
+concerning the recognition, reporting and investigation of suspected fraud. Fraud includes, but is not limited to:
+•
+
+Dishonest or fraudulent act
+
+•
+
+Theft of Company property, including information
+
+•
+
+Forgery or alteration of negotiable instruments such as Company cheques and drafts
+
+•
+
+Conversion to personal use of cash, securities, supplies or any other Company asset
+
+•
+
+Using Company resources for personal benefit. For example asking a Company employee to carry out some personal
+work in one’s residence.
+
+•
+
+Unauthorized handling or reporting of Company transactions; and Falsification of Company records or financial
+statements for personal or other reasons.
+
+•
+
+Tapping/ intercepting telephone/ mobile conversations and passing on the same to outsiders or to any person not
+authorized to receive such information.
+
+DICIPLINARY ACTIONS: Any employee who violates the terms of this policy will be subject to disciplinary action. Any
+employee who has direct knowledge of potential violations of this policy but fails to report such potential violations to
+company management will be subject to disciplinary action. In all cases disciplinary action may include termination of
+employment.
+5.
+
+Number of Directors/KMPs/employees/workers against whom disciplinary action was taken by any law
+enforcement agency for the charges of bribery/ corruption:
+FY2023
+
+FY2022
+
+Directors
+
+NIL
+
+NIL
+
+KMPs
+
+NIL
+
+NIL
+
+Employees
+
+NIL
+
+NIL
+
+Workers
+
+NA
+
+NA
+
+6.
+
+Details of complaints with regard to conflict of interest
+
+Particulars
+
+FY2023
+
+FY2022
+
+Number
+
+Remarks
+
+Number
+
+Remarks
+
+Number of complaints received in relation to issues of
+Conflict of Interest of the Directors
+
+Nil
+
+NA
+
+Nil
+
+NA
+
+Number of complaints received in relation to issues of
+Conflict of Interest of the KMPs
+
+Nil
+
+NA
+
+Nil
+
+NA
+
+7.
+
+Details of any corrective action taken or underway on issues related to fines / penalties / action taken by
+regulators/ law enforcement agencies/ judicial institutions, on cases of corruption and conflicts of interest.
+Not Applicable
+
+10
+
+
+Section C) Principle 2. Businesses should provide goods and services in a manner that is sustainable and safe.
+Essential Indicators:
+1.
+
+Percentage of R&D and capital expenditure (CAPEX) investments in specific technologies to improve the
+environmental and social impacts of product and processes to total R&D and capex investments made by the
+entity, respectively.
+
+Category
+
+FY2023
+
+FY2022
+
+Details of improvements in environmental and social impacts
+
+R&D
+
+0
+
+0
+
+-
+
+Capex
+
+0
+
+0
+
+We have taken a commitment to safeguard our environment through prevention
+and reduction of pollution and minimize consumption of resources; understand and
+assess the impact of our services on environment; sustainable waste management;
+training and building awareness to all stakeholders in the value chain; adhere and
+comply with all applicable environmental laws, regulation.
+
+2.
+
+Sustainable Sourcing
+a.
+
+Does the entity have procedures in place for sustainable sourcing? (Yes/No)
+Yes
+
+b.
+
+If yes, what percentage of inputs were sourced sustainably?
+Our procurement policy factors environmental considerations in sourcing including but not limited to vendor selection.
+However, we do not undertake material purchases since we are an IT services Company and do not manufacture any
+product.
+
+3.
+
+Processes in place to reclaim products for reuse, recycle, and safe disposal of products at the end of life for
+a.
+
+Plastics ( Including Packaging )
+
+b.
+
+E-Waste
+
+c.
+
+Hazardous waste
+
+d.
+
+other waste
+The Company being an IT Services Company, there are no products of the Company to reclaim at the end of life.
+However, the Company recycles and disposes its wastes via authorised vendors.
+
+4.
+
+Extended Producer Responsibility (EPR)
+Whether Extended Producer Responsibility (EPR) is applicable to the entity’s activities (Yes / No). If yes, whether the waste
+collection plan is in line with the Extended Producer Responsibility (EPR) plan submitted to Pollution Control Boards? If not,
+steps taken to address the same.
+EPR is not applicable for AXISCADES Technologies Limited as it is IT Service Company.
+
+Section C) Principle 3. Businesses should respect and promote the well-being of all employees, including
+those in their value chains.
+1.
+
+a. Details of measures for the well-being of employees
+% of employees covered by
+
+Category
+
+Total
+A
+
+Health Insurance
+
+Accident
+insurance
+
+Number
+B
+
+%
+(B/A)
+
+Number
+C
+
+Maternity
+Benefits
+
+%
+(C/A)
+
+Number
+D
+
+Paternity
+Benefits
+
+%
+(D/A)
+
+Number
+E
+
+Day Care
+Facilities
+
+%
+(E/A)
+
+Number
+F
+
+%
+(F/A)
+
+Permanent employees
+Male
+
+1578
+
+1578
+
+100%
+
+1578
+
+100%
+
+0
+
+0%
+
+1578
+
+100%
+
+-
+
+-
+
+Female
+
+188
+
+188
+
+100%
+
+188
+
+100%
+
+188
+
+100%
+
+0
+
+0%
+
+-
+
+-
+
+Total
+
+1766
+
+1766
+
+100%
+
+1766
+
+100%
+
+188 10.65%
+
+1578 89.35%
+
+-
+
+-
+
+Other than permanent employees
+Male
+
+27
+
+27
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Female
+
+5
+
+5
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+32
+
+32
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+11
+
+
+b.
+
+Details of measures for the well-being of Workers
+% of workers covered by
+
+Category
+
+Total
+A
+
+Accident
+insurance
+
+Health Insurance
+Number
+B
+
+%
+(B/A)
+
+Number
+C
+
+Maternity
+Benefits
+
+%
+(C/A)
+
+Number
+D
+
+Paternity
+Benefits
+
+Day Care
+Facilities
+
+%
+(D/A)
+
+Number
+E
+
+%
+(E/A)
+
+Number
+F
+
+%
+(F/A)
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Permanent workers
+Male
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Female
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Total
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Other than permanent workers
+Male
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Female
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Total
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+2.
+
+Details of retirement benefits, for current financial year and previous financial year
+FY 2023
+
+FY 2022
+
+Number of
+employees
+covered as
+% of total
+employees
+
+Number of
+Workers
+covered as
+% of total
+workers
+
+Deducted and
+deposited with
+the authority
+(Y/N/N.A)
+
+Number of
+employees
+covered as
+% of total
+employees
+
+Number of
+Workers
+covered as
+% of total
+workers
+
+Deducted and
+deposited with
+the authority
+(Y/N/N.A)
+
+PF
+
+100%
+
+NA
+
+Yes
+
+100%
+
+NA
+
+Yes
+
+Gratuity
+
+100%
+
+NA
+
+N.A
+
+100%
+
+NA
+
+N.A
+
+ESI
+
+0%
+
+0%
+
+Yes
+
+0%
+
+0%
+
+Yes
+
+NA
+
+N.A
+
+NA
+
+N.A
+
+Benefits
+
+Others – specify
+3.
+
+Accessibility of workplaces
+Are the premises / offices of the entity accessible to differently abled employees and workers, as per the requirements of the
+Rights of Persons with Disabilities Act, 2016? If not, whether any steps are being taken by the entity in this regard.
+Yes, All of our office/locations are accessible for differently abled/physically disabled.
+
+4.
+
+Does the entity have an equal opportunity policy as per the Rights of Persons with Disabilities Act, 2016? If so, a
+web-link to the policy.
+Yes, the Company has an equal opportunity policy. These policies can be accessed through the link: https://www.axiscades.
+com/investor-relations.html
+Corporate Governance >Corporate Policies
+
+5.
+
+Return to work and Retention rates of permanent employees and workers that took parental leave.
+
+Gender
+
+Permanent Employees
+
+Permanent Workers
+
+Return to work Rate
+
+Retention Rate
+
+Return to work Rate
+
+Retention Rate
+
+Male
+
+100
+
+100
+
+NA
+
+NA
+
+Female
+
+60
+
+60
+
+NA
+
+NA
+
+Total
+
+160
+
+160
+
+NA
+
+NA
+
+12
+
+
+6.
+
+Is there a mechanism available to receive and redress grievances for the following categories of employees and
+worker? If yes, give details of the mechanism in brief.
+Yes/No ( if yes then give details of the mechanism in brief )
+
+Permanent Workers
+
+NA
+
+Other than Permanent Workers
+
+NA
+
+Permanent Employees
+
+Yes, AXISCADES has a grievance redressal policy that is published
+in the policy section for the employees. The policy highlights the
+workflow thus enabling the employees to raise concerns and track
+the status of the concerns.
+
+Other than permanent Employees
+
+7.
+
+Membership of employees and worker in association(s) or Unions recognised by the listed entity:
+FY2023
+
+Category
+
+Total
+employees
+/workers in
+respective
+category (A)
+
+FY2022
+
+Total employees/
+workers in respective
+category, who are part
+of association (s) or
+Union (B)
+
+% B/A
+
+Total employees/
+workers in respective
+category, who are part
+of association (s) or
+Union (B)
+
+Total
+employees
+/workers in
+respective
+category (A)
+
+% B/A
+
+Total Permanent Employees
+Male
+
+1578
+
+0
+
+-
+
+1117
+
+0
+
+-
+
+Female
+
+188
+
+0
+
+-
+
+138
+
+0
+
+-
+
+Male
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Female
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Total Permanent Workers
+
+8.
+
+Details of Training imparted to the employees and workers on health & safety measures and on skill upgradation
+FY2023
+
+Category
+
+Total
+(A)
+
+FY2022
+
+On health and
+safety Measures
+
+On skill
+upgradation
+
+NO. (B)
+
+% (B/A)
+
+No. (C)
+
+Total
+(D)
+
+% (C/A)
+
+On health and
+safety Measures
+
+On skill
+upgradation
+
+No. (E)
+
+% (E/D)
+
+No.(F)
+
+%(F/D)
+
+Employees
+Male
+
+1629
+
+806
+
+49.48%
+
+1095
+
+67.22%
+
+1117
+
+467
+
+41.81%
+
+547
+
+48.97%
+55.80%
+
+Female
+
+211
+
+129
+
+61.14%
+
+175
+
+82.94%
+
+138
+
+76
+
+55.07%
+
+77
+
+Others
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+1840
+
+935
+
+50.82%
+
+1270
+
+69.02%
+
+1255
+
+543
+
+43.27%
+
+624
+
+49.72%
+
+Male
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Workers
+NA
+
+Female
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Others
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Total
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+9.
+
+Details of performance and career development reviews of employees and workers:
+
+Category
+
+FY2023
+Total (A)
+
+FY2022
+
+No.(B)
+
+% (B/A)
+
+Total C
+
+No.(D)
+
+% (D/C)
+
+Employees
+Male
+
+1221
+
+887
+
+72.65%
+
+1146
+
+944
+
+82.37%
+
+Female
+
+141
+
+99
+
+70.21%
+
+137
+
+105
+
+76.64%
+
+Total
+
+1362
+
+986
+
+72.39%
+
+1283
+
+1049
+
+81.76%
+
+Workers
+Male
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Female
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Total
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+13
+
+
+10. Health and safety management system
+a.
+
+Whether an occupational health and safety management system has been implemented by the entity? (Yes/ No). If yes,
+the coverage of such system?
+Yes.
+
+b.
+
+•
+
+Water portable test
+
+•
+
+Food test
+
+•
+
+Air quality test
+
+•
+
+Lux level test
+
+•
+
+Fire extinguisher test
+
+•
+
+Smoke detector test
+
+•
+
+Fire drill training
+
+•
+
+Cleaning of ac ducts
+
+What are the processes used to identify work-related hazards and assess risks on a routine and non-routine basis by the
+entity?
+•
+
+Preventive maintenance of electrical equipment  - Quarterly
+
+•
+
+Maintenance of transformers and electrical panel – Yearly
+
+•
+
+Fire extinguishers maintenance – monthly
+
+•
+
+Restricted area – electrical rooms, UPS rooms, AC rooms.
+
+Work place safety related risks are monitored periodically to ensure adequate safety measures are effectively implemented
+and functional. The monitoring process includes regular inspection (to measure unsafe conditions and unsafe acts),
+internal audits, management review meetings, mock drills. Mitigation plan and controls are provided to eliminate the
+identified hazards and risks.
+c.
+
+Whether you have processes for workers to report the work related hazards and to remove themselves from such risks.
+(Y/N)
+Yes
+
+d.
+
+Do the employees/ worker of the entity have access to non-occupational medical and healthcare services? (Yes/ No)
+Yes, the Company organizes general medical and healthcare services on a periodic basis in the interest of employees
+well-being.
+
+11. Details of safety related incidents
+Safety Incident / Number
+
+Category
+
+FY2023
+
+FY2022
+
+Lost Time Injury Frequency Rate (LTIFR) Per One million -person hours worked
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+NA
+
+NA
+
+Total recordable work-related injuries
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+NA
+
+NA
+
+No of fatalities
+High consequence work-related injury or ill-health (excluding fatalities)
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+NA
+
+NA
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+NA
+
+NA
+
+12. Measures taken by the entity to ensure a safe and healthy work place.
+At AXISCADES, we are committed to maintaining a safe and healthy workplace for our employees. We prioritize the wellbeing of our workforce by implementing various measures and practices. This includes adhering to relevant safety regulations,
+conducting regular assessments to identify and address potential hazards, providing necessary training on safety protocols,
+and fostering a culture of open communication. By focusing on the safety and health of our employees, we aim to create an
+environment where everyone can work with confidence and contribute to the success of our organization.
+
+14
+
+

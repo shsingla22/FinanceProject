@@ -1,0 +1,342 @@
+JK Cement Ltd.
+CIN: 117229UP1 994P1C0171 99
+
+frJKcement
+
+Registered Office
+
+ft Kamta Tower, Kanpur-208001, U.P., lndia
+q +91-512-2371478to 85 E +91-512-2399854
+€ shambhu.singh@jkcement,com
+
+(l www,jkcement.com
+
+To,
+The General Manager, Listing Department
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai- 400001
+Script Code: 532644
+
+Dated: .-;9.8.2022
+To,
+The Manager, Listing Department
+National StockiExchange of India Ltd.
+Exchange Plaza, PlotNo. Cll,G Block,
+Bandra- Kurla Complex, Bandra (East),
+Mumbai- 400051
+Symbol: JKCEMENT
+
+Dear Sir/Madam,
+
+Subiect: SDD comrrliance certificate for the quarter ended June 30. 2022
+Pursuant to Regulation 3(5) and 3(6) of Securities and Exchange Board of India (Prohibition of
+
+Insider Trading) Regulations, 2015 ("PIT Regulations"), Please find enclosed herewith the SDD
+
+Compliance Certificate for the quarter ended June 30, 2022.
+
+Kindly take the above infonnation in your records.
+Thanking you.
+Yours Faithfully,
+For JK Cement Ltd.
+
+$f,,a-^tr
+Shambhu Singh
+Vice President (Legal) & Company Secretary
+Membership No. FCS- 5836
+Enclo: As above
+
+Corporate Office
+Padam Tower, 19 DDA Community Centre
+Okhta, Phase - 1, New Dethi - 1 10020, lndia
++011-49220000
+admin.padamtower@jkcement.com
+www,jkcement.com
+
+g
+
+rI
+I
+0
+
+J K SEPER
+CEMENT
+BUILD SAFE
+
+JK CEMENT
+
+wtlll ]'lg'lxx
+Whlte Cament Wall Putty
+
+Manufacturlng Unlts at :
+Nimbahera, Mangrot, Gotan (Rajasthan) | Muddapur (Karnataka)
+Jhartl (Haryana) | Katnl (M.P.) | Atigarh (U.P.) | Batasinor (Gujarat)
+
+6
+
+tr
+E
+
+R tr1
+I *fltr#*"
+UXAS
+I
+
+001
+
+I
+I
+
+
+JK Cement Ltd.
+CIN: 117229UP1 994PlC01 71 99
+
+frJKcernent
+
+Registered Office
+
+A Kamta Tower, Kanpur-208001, U.P., lndia
+
+q +91-512-2371478to 85 €' +91 "512-2399854
+R shambhu.singh@jkcement.com
+Q! www.jkcement.com
+
+O
+
+COMPLIANCE CERTIFICATE FOR THE OUARTERpNDED JUNE 3p" 2022
+(Pr,,.t*rt t" krrri6o, ordinhonge Board of India (Prohibition of InsiJer Trading)
+Regulations, 2015)
+the
+I, Shambhu Singh, Company Secretary & Compliance Officer of the company, have examined
+the
+that
+iollowing comp-liance ,"qrir"*"nt of l.f. Cement Limited ("the Company") and certify
+of
+Conrpan! has mairrtained a Structural Digital Database (SDD) pursuant to provisions
+Insider
+of
+(Prohibition
+n.gritution 3(5) and 3(6) of Securities and Exchange Board of India
+Tracling) Itegulations, 2015 (PIT Regulations):
+
+Sr.
+
+Com pliance Requirement
+
+Yes/No
+
+Whetlier the Company has a Structu red
+Di tal Database in lace?
+Whether controI exists as to who can access
+the SDD for read/ write along with the
+names and PAN of such Person?
+
+Yes
+
+Observation/ Remark
+
+No
+I
+
+2
+
+Yes
+
+Only
+
+authorized
+
+and
+
+authcnticated users of thc
+application who are Designated
+Persons can use the application. It
+is assumed that Admin uscrs are
+also Designated Persons whosc
+NAME & PAN are caPtured in
+cation.
+thc a
+
+Yes
+
+J
+
+4
+
+5
+
+6
+
+Whether the reciPient were upfront informed
+that the information which tliey will be
+receiving shortly is UPSI and the entry has
+been captured in the Database prior to
+forwarding the UPSI data. If not details of
+events that have rrot been captured and the
+reasolt for the same?
+Whether nature of UPSI liave been captured
+alon with date and time?
+Whetlier name of Persons who have shared
+the inforrnation has been captured along
+
+Yes
+
+Yes
+
+Nature of UPSI and timestamP
+
+ofthe entrY are caPtured.
+
+Yes
+
+with PAN or an other identifier?
+
+SXt-^*
+
+Corporate Office
+
+g Padam Tower, 19 DDA Community Centre
+Okhta, Phase - 1, New Dethi - 110020, lndia
+Q +01 1 -49220000
+g admin.padamtower@jkcement.com
+(! www.jkcement.com
+
+J K SEPER
+CEM ENT
+BL'ILD SAFE
+
+iiltriiv.o.*Y
+
+White Cement Wall Putty
+
+Manufacturing Units at :
+Nimbahera, Mangrot, Gotan (Rajasthan) | Muddapur (Karnataka)
+Jharti (Haryana) | Katni (M.P.) | Atigarh (U.P.) | Batasinor (Gujarat)
+
+ER v
+
+u(As
+001
+
+
+JK Cement Ltd.
+CIN : L1 7229UP1 994P1C0171 99
+
+frJKcement
+
+Registered Office
+
+A Kamta Tower, Kanpur-208001, U.P., lndia
+
+s +91-512-2371478to 85 El +91-512-2399854
+E shambhu.singh@jkcement.com
+(D www.jkcement.com
+
+7
+
+8
+
+9
+10
+
+1l
+12
+
+Whether name of persons with whom
+information is shared has been captured
+other identifier?
+alon with PAN or
+Whether the database has been maintained
+internally?
+Whether audit trail is maintained?
+Whether time starnping is maintained?
+le?
+Whether the database is non-tam
+nonensure
+to
+measures
+other
+Any
+tamperability of the Database?
+
+Yes
+
+Yes
+Yes
+Yes
+Yes
+Yes
+
+The data stored in the database
+is encrypted using industrY
+standard AES encryPtion.
+
+Access is only available
+
+with Company SecretarY &
+Compliance Officer and
+designated officials of the
+Secretarial team. Hence the
+possibility of tamPering of
+database does not arises.
+
+Note: The information of the au dit should cover the Period when such information
+t
+n the
+
+was
+
+The number of days for which non-compliance was observed: NA
+
+of events during the
+Further I also confirm that the Company was required to capture 2 number
+events'
+quarter ended June 30, 2022 and has captured 2 number ofthe said required
+For J.K. Cement Ltd.
+
+SR,"^B
+
+o
+
+a"l
+
+Shambhu Sing$
+Vice Presidcnt (Legal) & Company Secretary
+Membership No. FCS- 5836
+Date: lligtl' August, 2022
+Place: Kanpur
+
+Corporate Office
+
+O Padam Tower, 19 DDA Community Centre
+Okhla, Phase - 1, New Dethi - 1 10020, lndia
+
+(l +011-49220000
+al admin.padamtower@jkcement.com
+(l www.jkcement.com
+
+J K 5EPER
+CEM ENT
+BUILO SAFE
+
+JKCEMENT-
+
+Z
+
+wcllltlctY.x
+Whlte Cament Wall Putty
+
+Manufacturing Units at :
+Nimbahera, Mangrol, Gotan (Rajasthan) I Muddapur (Karnataka)
+Jharll (Haryana) | Katni (M.P,) | Atigarh (U.P.) | Batasinor (Gujarat)
+
+I
+HR t-el
+L.-qJ
+
+UXAS I
+mt
+
+

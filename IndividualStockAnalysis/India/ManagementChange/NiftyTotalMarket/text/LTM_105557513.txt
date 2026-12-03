@@ -1,0 +1,1334 @@
+@ LT/Mindtree
+LTIM/SE/STAT/2023-24/ 56
+
+July 17, 2023
+
+National Stock Exchange of India Limited,
+
+The BSE Limited,
+
+Exchange Plaza, Bandra-Kurla Complex,
+Bandra (E),
+MUMBAI - 400 051
+
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+MUMBAI - 400 001
+
+NSE Symbol: LTIM
+
+BSE Scrip Code: 540005
+
+Dear Sir(s)/Madam,
+
+Subject: Outcome of Board Meeting
+In continuation to our letter bearing reference no. LTIM/SE/STAT/2023-24/47 dated July 3,
+2023, this is fo inform you that pursuant to Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, the Board of Directors have approved the
+unaudited standalone and consolidated financial results of the Company for the quarter ended
+June 30, 2023 and have taken note of the Limited Review Reports issued by M/s. Deloitte
+Haskins & Sells, Chartered Accountants LLP (Statutory Auditor), on the aforementioned financial
+results of the Company.
+A copy of the aforementioned financial results, the Limited Review Reports issued by the
+Statutory Auditor, the earnings release and fact sheet are enclosed herewith.
+The meeting commenced at 1:15 p.m. and concluded at 3:25 p.m.
+Kindly take the above intimation on record
+Thanking you,
+
+Yours faithfully,
+
+{)
+
+indtree Limited
+
+�;.c-
+
+.._
+
+(Trnms Barat) ,
+
+.,ee Li11-,':' ,
+1/0
+0·S'
+�"'>
+
+� a
+
+�
+.-l
+
+<II,
+
+8
+
+..,._
+
+'CJ/ d\f0 0
+0
+1\t-'\(\
+\.
+�
+
+Cs.p,tJ-�
+
+�
+� Company Secretary & Compliance Officer
+Encl.: As above
+
+LTIMindtree Limited
+
+Formerly Larsen & Toubro lnfotech L1m1ted!
+
+Branch Office: Tower 1. Gate No. 5. Sak, V1har Road. Powa,, Mumbai 400072, Maharashtra, INDIA T +91 22 6776 6776 F. +91 22 4313 0997
+Registered Office: L&T House, Ballard Estate, Mumbai - 400 001, INDIA
+www.lt11rnndtree.com I Email lnfo@lt,mindtree com I CIN L72900MH1996PLC 104693
+LTIM1ndtree Limited ,s a subsidiary of lorc;,('n & Touhro L1m1ted
+
+
+Deloitte
+Haskins & Sells
+Chartered Accountants LLP
+
+Chartered Accountants
+19th floor, Shapath-V
+S.G. Highway
+Ahmedabad-380 015
+Gujarat, India
+Tel: +91796682 7300
+
+INDEPENDENT AUDITOR'S REVIEW REPORT ON REVIEW OF INTERIM CONSOLIDATED FINANCIAL
+RESULTS
+TO THE BOARD OF DIRECTORS OF
+LTIMindtree Limited (For merly known as Larsen & Toubro Infotech Limited)
+1.
+
+We have reviewed the accompanying Statement of Unaudited Consolidated Financial Results of
+LTIMindtree Limited (Formerly known as Larsen & Toubro Infotech Li mited) ("the Parent") and its
+subsidiaries (the Parent and its subsidiaries together referred to as "the Group"), for the quarter ended
+June 30, 2023 ("the Statement") being submitted by the Parent pursuant to the requ irement of Regulation
+33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended.
+
+2.
+
+Thi s Statement, which is the responsibility of the Parent's Management and approved by th e Parent's Board
+of Directors, has been prepared in accordance with the recognition and measurement principles laid down
+in the Indian Accounting Standard 34 " Interim Financial Reporting" ("Ind AS 34"), prescribed under Section
+133 of the Companies Act, 2013 read with relevant rules issued thereunder and other accounting principles
+generally accepted in India. Our responsibility is to express a conclusion on the St atement based on our
+review.
+
+3.
+
+We conducted our review of the Statement in accordance with th e Standard on Review Engagements (SRE)
+2410 "Review of Interim Financial I nformat ion Performed by the Independent Auditor of the Entity", issued
+by the Institute of Chartered Accountants of India (ICAI). A review of interim financial inform ation consists
+of m aking inquiries, primarily of Parent's personnel responsible for financial and accounting matters, and
+applying ana lytical and other review procedures. A review is substantially less in scope than an audit
+co nd ucted in accordance with Standards on Auditing specified under Section 143(10) of the Companies
+Act, 2013 and consequently does not enable us to obtain assurance that we would become aware of all
+significant matters th at might be identified in an audit. Accord ingly, we do not express an audit opinion.
+We also performed procedures in acco rdance with the circular issued by t he SEBI under Regulation 33(8)
+of the SEBI ( Listing Obligati ons and Disclosure Requirement s) Regulations, 2015, as amended, to the
+extent applicable.
+
+4.
+
+The Statement includes the interim financial information of the entities listed in Attachment A.
+
+5.
+
+Based on our review conducted as stated in paragraph 3 above, nothing has come to our attention that
+causes us to believe that the accom panying Statement, prepared in accordance with the recognition and
+measurement principles laid down in the aforesaid Indian Accounting Standard and other accounting
+principles generally accepted in I ndia, has not disclosed the information required to be disclosed in terms
+of Regulation 33 of the SEBI ( Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended, including the manner in which it is to be disclosed, or that it contains any material misstatement.
+
+6.
+
+The financial information for the quarter ended June 30, 2022 have been restated to comply with Ind AS
+103 Appendix C for Business combinations of entities under common contro l referred to in note 4 included
+in this Statement.
+Our conclusion on the Statement is not modified in respect of th is matter.
+For DELOITTE HASKINS & SELLS
+CHARTERED ACCOUNTANTS LLP
+Chartered Acco untants
+
+(7 7;00
+
+No. 117364W/W- 100739)
+
+Gurvinder Singh
+Partner
+(Mem bership No. 110128)
+(UDIN: 23110128BGRDGF9413)
+
+Place: Mumbai
+Date : July 17, 2023
+Regd. Office: 19t h floor, Shapath-V, S.G. Highway, Ahmedabad-380 015, Gujarat, India.
+Deloitte Haskins & Sells. (FRN .117364W), a Partnership Firm, was converted into Deloitte Haskins & Sells Chartered Accountants LLP
+(LLP Identification No. AAX-2454), a limited liability part nership, with effect from 2 June 2021
+
+
+Deloitte
+Haskins & Sells
+Chartered Accountants LLP
+Attachment A
+Sr No
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+
+f
+
+Name of Entities
+LTIMindtree GmbH
+LTIMindtree Canada Limited
+LTIMindtree LLC
+LT!Mindtree Financial Services Technolooies Inc.
+LT!Mindtree South Africa !Ptvl Limited
+LT!Mindtree Information Technoloov Services (Shanahan Co., Ltd
+LT!Mindtree S □ ain. S.L.
+Ltimindtree. Sociedad De Res □ onsabilidad Umitada De Caoital Variable
+Svncordis S.A.
+Svncordis PSF S.A.
+Svncordis Limited
+Svncordis SARL
+LT!Mindtree No roe AS
+Nielsen + Partner Unternehmensberater GmbH
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner PTE. Ltd.
+Nielsen & Partner PTY Ltd.
+LT!Mindtree /Thailand\ Limited
+LT!Mindtree USA Inc.
+LT!Mindtree UK Limited
+LTIMindtree Middle East FZ-LLC
+Cueloaic Technolonies Inc.
+Mindtree Software !Shanahai) Co., Ltd
+.
+
+
+8 LT/Mindtree
+LTIMindtree Limited
+(Formerly Larsen & Toubro lnfotech Limited)
+Registered office: L&T House, Bal lard Estate, Mumbai - 400 001
+CIN: L72900MH1996PLC104693
+Statement of Consolidated Financial Results for the quarter ended June 30, 2023
+~ in million except per share data
+
+Particulars
+
+1
+
+2
+
+Quarter ended
+March 31,
+2023
+{Unaudited)
+
+June 30,
+2023
+{Unaudited)
+
+Year ended
+March 31,
+2023
+{Audited)
+
+June 30,
+2022•
+{Unaudited)
+
+Income
+Revenue from operations
+
+87,021
+
+86,910
+
+76,442
+
+Other income
+
+1,316
+
+664
+
+1,776
+
+5,569
+
+Total income
+Expenses
+
+88,337
+
+87,574
+
+78,218
+
+337,399
+
+a) Employee benefit expenses
+
+55,987
+6,410
+
+55,807
+6,702
+436
+
+47,078
+6,739
+
+208,799
+28,286
+
+311
+1,664
+
+1,504
+7,227
+
+b) Sub-contracting expenses
+c) Finance costs
+
+460
+1,847
+
+33 1,830
+
+d) Depreciation and amortization expense
+e) Ot her expenses
+
+8,269
+
+7,689
+
+33,668
+
+72,973
+15,364
+
+73,132
+
+63,481
+
+279,484
+
+3
+
+Total expenses
+Profit before tax (1-2)
+
+14,442
+
+14,737
+
+57,915
+
+4
+
+Tax expense
+a) Current tax
+
+3,872
+{31)
+
+3,455
+(154)
+
+3,915
+(243)
+
+14,391
+
+b) Deferred tax
+
+3,841
+11,523
+
+3,301
+11,141
+
+3,672
+11,065
+
+13,812
+44,103
+
+5
+6
+
+Total tax expense
+Net profit after tax (3-4)
+Other comprehensive income/(loss)
+a) Items that will not be reclassified to profit or loss (net of tax)
+
+1,823
+8,364
+
+(579)
+
+56
+
+(27)
+
+b) It ems that will be reclassified to profit o r loss (net of tax)
+
+3,916
+
+1,968
+
+139
+(3,542)
+
+117
+(6,668)
+
+Total other comprehensive income/(loss)
+Total comprehensive income (5+6)
+Profit for the period attributable to:
+
+3,972
+15,495
+
+1,941
+13,082
+
+(3,403)
+7,662
+
+{6,551)
+37,552
+
+Shareholders of the Company
+Non-controlling interests
+
+11, 515
+
+11,137
+
+11,056
+
+44,083
+
+8
+
+4
+
+9
+
+20
+
+15,491
+4
+
+13,081
+1
+
+7,657
+5
+
+37,538
+14
+
+8
+
+Shareholders of the Company
+Non-controlling interests
+Paid-up eq uity share capital
+(Face value: ~ 1 per share)
+
+9
+
+Other equity
+
+296
+181,606
+
+296
+165,696
+
+296
+150,431
+
+296
+165,696
+
+38.92
+38.85
+
+37.65
+3757
+
+37.43
+37.37
+
+149.07
+
+7
+
+Total comprehensive income attributable to:
+
+10 Earnings per share
+(Refer note 7)
+a) Basic (in ~)
+b) Diluted (in~)
+• Refer note 4
+
+148 83
+
+
+Consolidated Segment Information for the quarter ended June 30, 2023
+~ in million
+
+Year ended
+
+Quarter ended
+Particulars
+
+June 30,
+2023
+
+March 31,
+2023
+
+June 30,
+2022•
+
+March 31,
+2023
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+Segment revenue
+Banking, Financial Services & Insurance
+
+32,604
+
+Hi-Tech, Media & Entertainment
+
+20,611
+15,057
+
+32,992
+19,988
+
+27,497
+19,480
+12,43 1
+
+122,494
+80,661
+
+13,181
+5,568
+
+15,231
+13,346
+5,353
+
+5,048
+
+56,110
+51,123
+21,442
+
+87,021
+
+86,910
+
+76,442
+
+331,830
+
+Banking, Financial Services & Insurance
+Hi-Tech, Media & Entert ainment
+
+5,687
+4,808
+
+4,963
+4,558
+
+Manufacturing & Resources
+Retail, CPG, Travel, Transport & Hospitality
+
+2,655
+2,473
+732
+
+5,880
+4,103
+2,685
+
+Manufacturing & Resources
+Retail, CPG, Travel, Transport & Hospitality
+Health, Lif e Sciences & Public Services
+
+Revenue from operations
+Segment results
+
+Health, Life Sciences & Public Services
+
+2,608
+761
+
+11,986
+
+2,129
+2,341
+
+21,754
+17,228
+8,902
+10,035
+
+945
+
+3,158
+
+Segment results
+Add:
+
+16,355
+
+16,037
+
+14,936
+
+61,077
+
+Ot her income
+
+1,316
+
+664
+
+1,776
+
+5,569
+
+Less:
+Finance costs
+Depreciation and amortization expense
+Profit before tax
+
+460
+
+436
+
+1,847
+
+1,823
+
+311
+1,664
+
+1,504
+7,227
+
+15,364
+
+14,442
+
+14,737
+
+57,915
+
+• Re fer note 4
+Segments have been identified in accordance with the Indian Accounting Standard ('Ind AS') 108 on Operating Segments, considering the risk or
+return profiles of t he business. As required under Ind AS 108, the Chief Operating Decision Maker evaluates the performance of and allocates
+resources to segments based on analysis of various performance indicators. Accordingly, information has been presented for the Group's operating
+segments.
+II.
+
+The Group has identified i) Banking, Financial Services & Insurance, ii) Hi-Tech, Media & Entertainment, iii) Manufacturing & Resources, iv) Retail,
+CPG, Travel, Transport & Hospitality, and v) Health, Life Sciences & Public Services as reportable segments post amalgamation of Mindtree Limited
+('Amalgamating Company') with the Group. The Group has presented its segment results accordingly. The reportable segment information for the
+corresponding previous periods has been restated to reflect the above changes to facilitate comparability.
+
+Ill.
+
+Other income and finance cost s relat e t o the Group as a whole and are not identifiable with/allocable to segment s.
+
+IV.
+
+Assets and liabilities used in the Group's business are not identified t o any of the reportable segment as t hese are used interchangeably.
+
+2
+
+
+Select explanatory notes to the Statement of Unaudited Consolidated Financial Results for the quarter ended June 30, 2023
+1.
+
+The consolidated financial results of the Company for the quart er ended June 30, 2023 have been subJected to limited review by
+the statutory auditors. The results have been reviewed by the Aud it Committee of the Board and approved by the Board of
+Direct ors at its meeting held on July 17, 2023.
+
+2.
+
+Results for the quarter ended June 30, 2023 are in compliance with the Indian Accounting Standards (ind AS) notified by the
+M inistry of Corporate Affairs as prescribed under section 133 of the Companies Act, 2013.
+
+3.
+
+The standalone financials resu lts are available on Company' s website viz www.ltim indtree.com, on the websites of SSE
+(www.bseindia.com) and NSE (www.nseind ia.com). The specified items of the standalone fina ncials results of the Company for
+the quarter ended June 30, 2023 are given below:
+~ in million
+
+Particulars
+
+Tota l income
+Profit before tax
+Profit after tax
+4.
+
+Quarter ended
+June 30,
+March 31,
+June 30,
+2022
+2023
+2023
+(Unaudited) (Unaudited) (Unaudited)
+
+Year ended
+March 31,
+2023
+(Audited)
+
+74,931
+14,2Sl
+10,683
+
+324,771
+
+84,345
+14,015
+10,892
+
+85,140
+14,921
+11,234
+
+55,786
+42,482
+
+During the previous year, t he Scheme of Amalga mation and Arrangement under Sections 230 - 232 and other applicable
+provisions of the Companies Act, 2013 for amalgamation of Mindtree Li mited ('Amalgamating Company') w ith the Company
+('Scheme') was sanctioned by Hon'ble National Company Law Tri buna l (NCLT) Mumbai Bench vide order dated September 19,
+2022 and Benga luru Bench vide order dated November 04, 2022 and November 10, 2022. The Scheme has become effective on
+November 14, 2022 upon filing of the certified copy of the orders passed by NCLT with the re levant Registra r of Companies. In
+terms of the Scheme, t he name of t he Company has been changed from 'Larsen & Toubro lnfotech Limited' to ' LTIMindtree
+Limited' w.e.f. November 15, 2022 and all the assets, liabilities, reserves and surplus of the Amalgamating Company have been
+transferred to and vested in the Com pany. Consequent on the Scheme coming into effect and in accordance with t he Share
+Exchange Ratio enshrined in the Scheme, on November 25, 2022 the Company has allotted its 120,417,607 equity shares of~ 1/each (fully pa id-up) to the equ ity shareholders of erstwhile Mindtree Limited as on the 'Record Dat e' fixed for the said purpose.
+The amalgamation has been accounted under the 'pooling of interests' method in accordance with Appendix C of Indian
+Accounting Standard ('Ind AS') 103 'Business Combinations' at the carrying value of the assets and liabilities of the Amalgamating
+Company as inciuded in t he financial st atements of t he Amalgamating Company. Accordingly, the comparat ives have been
+restated to give effect of the amalgamation.
+
+5.
+
+The Scheme of Arrangement ("the Scheme") for amalgamation between Powerupcloud Technologies Private Limited, Lymbyc
+Solutions Private Limited and Cuelogic Technologies Private Limited ('Transferor Companies'), wholly owned subsidiaries, with
+the Company ('Transferee Company') was approved by the Mumbai Bench of National Company Law Tribunal and the Company
+received the certified true copy of the order on July 06, 2023. The Compa ny has filed the same with Regist rar of Companies,
+Mumbai on July 11, 2023 which is t he effective date of ama lgamation. The appointed date of the Scheme is April 01, 2023.
+The amalgamation has been accounted under the 'pooling of interests' met hod in accordance w ith Appendix C of Ind AS 103
+'Business Combinations' and comparatives in t he Standalone Financia l Results have been restated to give effect of the
+amalgarnatior, from the beginning of the previous year. The said transaction has no impact in the Consolidated Financia l Results
+of the Company.
+
+6.
+
+During the quarter ended June 30, 2023, 54,590 equity shares of~ 1 each fully paid up were allott ed on exercise of stock options
+by employees, in accordance with the Company's employee stock option schemes.
+
+7.
+8.
+
+Earnings per share for t he quarters ended June 30, 2023, March 31, 2023 and June 30, 2022 are not annual ised.
+Figures for t he previous periods have been regrouped and reclassified wherever necessary, to conform to the classification of
+the current period.
+For LTIMindtree Limited
+
+Mumbai, lndi;i
+July 17, 2023
+
+D~
+Chief Executive Officer & Managing Director
+
+3
+
+
+Chartered Accountants
+19th floor, Shapath-V
+S.G. Highw ay
+Ahmedabad-380 015
+Gujarat, India
+
+Deloitte
+Haskins & Sells
+Chartered Accountants LLP
+
+Tel: +91 796 682 7300
+Fax: +91 796 682 7400
+
+INDEPENDENT AUDITOR'S REVIEW REPORT ON REVIEW OF INTERIM STANDALONE FINANCIAL
+RESULTS
+TO THE BOARD OF DIRECTORS OF
+LTIMindtree Limited (Formerly known as Larsen & Toubro Infotech Limited)
+1.
+
+We have reviewed the accompanying Statement of Unaudited Standalone Financial Results of
+LTIMindtree Limited (Formerly known as Larsen & Toubro Infotech Limited) ("the Company") for the
+quarter ended June 30, 2023 ("the Statement"), being submitted by the Company pursuant to the
+requirement of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, as amended .
+
+2.
+
+This Statement, which is the responsibility of the Company's Management and approved by the Company's
+Board of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in the Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind AS 34"), prescribed under
+Section 133 of the Companies Act, 2013 read with relevant rules issued thereunder and other accounting
+principles generally accepted in India. Our responsibility is to express a conclusion on the Statement based
+on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements (SRE)
+2410 'Review of Interim Financial Information Performed by the Independent Auditor of the Entity', issued
+by the Institute of Chartered Accountants of India (ICAI). A review of interim financial information consists
+of making inquiries, primarily of the Company's personnel responsible for financial and accounting matters,
+and applying analytical and other review procedures. A review is substantially less in scope than an audit
+conducted in accordance with Standards on Auditing specified under section 143( 10) of the Companies
+Act, 2013 and consequently does not enable us to obtain assurance that we would become aware of all
+significant matters that might be identified in an audit. Accordingly, we do not express an audit opinion .
+
+4.
+
+Based on our review conducted as stated in paragraph 3 above, nothing has come to our attention that
+causes us to believe that the accompanying Statement, prepared in accordance with the recognition and
+measurement principles laid down in the aforesaid Indian Accounting Standard and other accounting
+principles generally accepted in India, has not disclosed the information required to be disclosed in terms
+of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended, including the manner in wh ich it is to be disclosed, or that it contains any material misstatement.
+
+5.
+
+The financial information of the Company for the quarter ended June 30, 2022 and quarter and year ended
+March 31, 2023 have been restated to comply with Ind AS 103 Appendix C for Business combinations of
+entities under common co ntrol referred to in note 3 and 4 included in this Statement.
+Our conclusion on the Statement is not modified in respect of this matter.
+
+For DELOITTE HASKINS & SELLS
+CHARTEREDACCOUNTANTSLLP
+Chartered Accountant s
+
+(F;,m's
+
+7
+
+No. 117364W/W-100739)
+
+I
+
+Gurvinder Singh
+Partner
+(Membership No . 110128)
+(UDIN: 23110128BGRDGE7659)
+
+Place:
+Date:
+
+Mumbai
+July 17, 202 3
+
+Regd . Office: 19th floor, Shapath-V, S.G. Highway, Ahmedabad-380 015, Guj arat, India.
+Deloitte Haskins & Sells. (FRN .117364W), a Part nership Firm, was converted into Deloitte Haskins & Sells Chartered Accountants LLP
+(LLP Identification No. AAX-2454), a limit ed liability partnership, w ith effect from 2 June 2021
+
+
+fi} LT/Mindtree
+LTIMindtree Limited
+(Formerly Larsen & Toubro lnfotech Limited)
+Registered office: L&T House, Ballard Est ate, Mumbai - 400 001
+CIN: L72900MH1996PLC104693
+
+Statement of Standalone Financial Results for the quarter ended June 30, 2023
+~ in million, except per share data
+
+Particulars
+
+Quarter ended
+March 31,
+2023•
+(U naudited)
+
+June 30,
+2022""
+(Unaudited)
+
+83,788
+1,352
+85,140
+
+83,625
+720
+84,345
+
+73,377
+1,554
+74,931
+
+319,755
+5,016
+324,771
+
+51,893
+7,960
+434
+1,706
+8,226
+70,219
+14,921
+
+51,872
+8,267
+416
+1,679
+8,096
+70,330
+14,015
+
+43,726
+7,715
+297
+1,510
+7,432
+60,680
+14,251
+
+194,274
+33,422
+1,441
+6,486
+33,362
+268,985
+55,786
+
+3,698
+
+3,289
+(166)
+3,123
+10,892
+
+3,772
+(204)
+3,568
+10,683
+
+13,828
+(524)
+13,304
+42,482
+
+15,123
+296
+175,013
+
+(27)
+1,958
+1,931
+12,823
+296
+159,474
+
+139
+(3,507)
+(3,368)
+7,315
+296
+145,766
+
+117
+(6,951)
+(6,834)
+35,648
+296
+159,474
+
+37.97
+37.90
+
+36.83
+36.75
+
+36.14
+36.08
+
+143.66
+143.43
+
+June 30,
+2023
+(Unaudited)
+
+Year ended
+March 31,
+2023•
+(Audited)
+
+1 Income
+Revenue from ope rations
+Other income
+
+Total income
+2 Expenses
+a) Employee benefit expenses
+b) Sub-contracting expenses
+c) Finance costs
+d) Depreciation and amortisation expenses
+e) Other expenses
+
+Total expenses
+3 Profit before tax (1-2)
+4 Tax expense
+a) Current tax
+b) Deferred tax
+
+Total tax expense
+5 Net profit after tax (3-4)
+6 Other comprehensive income/ (loss)
+a) Items that wi ll not be reclassified to profit or loss (net of tax)
+b) Items that will be reclassified to profit or loss (net of t ax)
+
+Total other comprehensive income/(loss)
+7 Total comprehensive income (5+6)
+8 Paid up equity share capital (Face value:~ 1 per share)
+9 Other equity
+10 Earnings per share (EPS) (refer note 6):
+a) Basic (in~)
+b) Diluted (in t)
+
+~ Refer not e 3
+• Refer not e 4
+
+(11)
+
+3,687
+11,234
+56
+3,833
+3,889
+
+
+Select explanatory notes to the Statement of Unaudited Standalone Financial Results for the quarter ended June 30, 2023
+1.
+
+The standalone financial results of the Company for the quarter ended June 30, 2023 have been subjected to limited review by the statutory
+auditors. The results have been reviewed by t he Aud it Committee of the Board and approved by the Board of Directors at its meeting held on July
+17, 2023.
+
+2.
+
+Results for the quarter ended June 30, 2023 are in compliance with the Indian Accounting Standards (Ind AS) notified by the Ministry of Corporate
+Affai rs as prescribed under section 133 of t he Companies Act, 2013.
+
+3.
+
+During the previous year, the Scheme of Amalgamation and Arrangement under Sections 230 - 232 and other applicable provisions of the
+Companies Act, 2013 for amalgamat ion of Mindtree Limited ('Amalgamating Company') with the Company ('Scheme') was sanctioned by Hon'ble
+Nat ional Company Law Tribunal (NCLT) Mumbai Bench vide order dated September 19, 2022 and Bengaluru Bench vide order dated November 04,
+2022 and November 10, 2022 . The Scheme has become effective on November 14, 2022 upon filing of the certified copy of the orders passed by
+NCLT with t he releva nt Registra r of Companies. In terms of the Scheme, the name of the Company has been changed from 'Larsen & Toubro
+lnfotech Limited' to 'LTIMindtree Lim ited' w.e.f. November 15, 2022 and all the assets, liabilities, reserves and surplus of the Amalgamat ing
+Company have been transferred to and vested in the Company. Consequent on t he Scheme coming into effect and in accordance with the Share
+Exchange Ratio enshrined in the Scheme, on Novembe, 25, 2022 the Company has allotted its 120,417,607 equity shares of~ 1/- each (fully paidup) to the equity share ho lders of erstwhile M indtree Limited as on the 'Record Date' f ixed for the said purpose.
+
+The ama lga mation has been accounted under t he 'pooling of interests' method in accordance with Appendix C of Indian Accounting Standard ('Ind
+AS') 103 'Business Combinations' at the carrying value of the assets and liabilities of the Amalgam ating Company as included in the financial
+statements of the Amalgamat ing Company. Accordingly, the comparatives have been restated to give effect of the amalgamation.
+
+4.
+
+The Scheme of Arrangement ("the Scheme") for amalgamation between Powerupcloud Tech nologies Private Limited, Lymbyc Solutions Private
+Limited and Cuelogic Technologies Private Limited ('Transferor Companies'), wholly owned subsidiaries, with the Company ('Transferee Company')
+was approved by the Mumbai Bench of National Company Law Tribunal and the Company received the certified true copy of t he order on July 06,
+2023. The Company has filed the same with Registrar of Companies, Mumbai on July 11, 2023 which is t he effective date of amalgamation . The
+appointed date of the Scheme is April 01, 2023.
+The amalgamation has been accou nted under t he 'pooling of interests' method in accordance with Appendix C of Ind AS 103 'Business
+Combinations' at the carrying va lue of the assets and liabilities of t he Transferor Companies as included in the consolidated balance sheet of t he
+Company as at the beginning of the previous year. Accordingly, comparatives have been restated to give effect of the amalgamation from the
+beginning of t he previous year and goodwil l of~ 1,531 mi llion has been recognised in the standalone balance sheet of the Company.
+
+5.
+
+During t he quarter ended June 30, 2023, 54,590 equity shares of~ 1 each fully paid up were allotted on exercise of stock options by employees, in
+accordance with the Company's employee stock opt ion schemes.
+
+6.
+7.
+
+Earn ings per share for the quarters ended June 30, 2023, March 31, 2023 and June 30, 2022 are not annualised.
+In accordance with Ind AS 108 'Operating Segment', the Company has disclosed Segment informat ion on consolidated basis for the quart er ended
+June 30, 2023 which is available as part of the unaudited consolidated financial results of the Company on its website (www.ltimindtree.com), on
+the websites of BSE (www.bseindia.com) and NSE (www.nseindia.com).
+
+8.
+
+Figures for the previous periods have been regrouped and reclassified wherever necessary, to conform to the classification of t he current period.
+For LTIMindtree Limited
+
+~
+
+Mumbai, India
+
+Debashis Chatteqee
+
+July 17, 2023
+
+Chief Executive Officer & Managing Director
+
+2
+
+
+Earnings Release & Fact Sheet
+First Quarter, Fiscal 2024
+July 17, 2023
+
+
+Contents
+Press Release .......................................................................................... 3
+Key Metrics ............................................................................................ 7
+Financial Statements ................................................................................ 10
+Contact Information ................................................................................. 14
+
+Safe Harbour
+Certain statements in this release concerning the future prospects are forward-looking
+statements. These statements by their nature involve risks and uncertainties that could cause the
+actual results to differ materially from such forward-looking statements. The Company assumes
+no obligation to revise or update any forward-looking statements that may be made from time to
+time by or on behalf of the Company.
+Deal wins and recognitions section in this release include relevant disclosures between our last
+earnings release and this release.
+
+2|P a g e
+
+
+LTIMindtree delivers 8.2% YoY revenue growth in CC
+Robust growth in key verticals and a strong order inflow
+Mumbai, July 17, 2023: LTIMindtree [NSE: LTIM, BSE: 540005], a global technology consulting and
+digital solutions company, announced its consolidated results today for the first quarter ended
+June 30, 2023, as approved by its Board of directors.
+“During the first quarter of FY24, LTIMindtree delivered 8.2% YoY revenue growth in Constant
+Currency. Our key verticals BFSI, Manufacturing & Resources and Hi-Tech, Media, and
+Entertainment which make up 75% of our revenues performed well. Our strategic programs are
+bearing fruit and is evident in the upward movement across our client buckets. The order inflow
+continued to increase and reached USD 1.41 billion in this quarter. Our operational rigor helped
+us achieve an EBIT of 16.7% and PAT of 13.2%”.
+-Debashis Chatterjee, Chief Executive Officer and Managing Director
+Key financial highlights:
+Quarter ended June 30, 2023
+In USD:
+-
+
+Revenue at $1,058.7 million (growth of 0.1% Q-o-Q / 8.1% Y-o-Y)
+
+-
+
+Net profit at $140.1 million (growth of 3.4% Q-o-Q / decline of 1.2% Y-o-Y)
+
+In INR:
+-
+
+Revenue at ₹87,021 million (growth of 0.1% Q-o-Q / 13.8% Y-o-Y)
+
+-
+
+Net profit at ₹11,523 million (growth of 3.4% Q-o-Q / 4.1% Y-o-Y)
+
+Other highlights:
+Clients:
+-
+
+723 active clients as of June 30, 2023
+
+-
+
+$5 million+ clients increased by 18 on a Y-o-Y basis, total 148
+
+-
+
+$10 million+ clients increased by 9 on a Y-o-Y basis, total 88
+
+-
+
+$50 million+ clients increased by 3 on a Y-o-Y basis, total 13
+
+People:
+-
+
+82,738 professionals as of June 30, 2023
+
+-
+
+Trailing 12 months attrition was 17.8%
+
+3|P a g e
+
+
+Deal Wins
+•
+
+One of the largest Property & Casualty insurance companies in the United States has
+chosen LTIMindtree as a strategic partner for a multi-year application development
+and maintenance deal.
+
+•
+
+A US-based Insurance & Retirement major has awarded LTIMindtree a multi-year deal
+for 24x7 Infrastructure Managed Services.
+
+•
+
+A well-known Consumer Electronics and Personal Computing firm, renowned for its
+quality and innovation, has selected LTIMindtree to drive digital transformation and
+business process re-engineering, including the adoption of as-a-Service business
+models.
+
+•
+
+A Digital Communications technology giant based in the United States has partnered
+with LTIMindtree for developing a resilient supply chain for new business acquisition.
+
+•
+
+A UK-based Pharmaceutical giant awarded LTIMindtree a multi-year contract to provide
+SAP Managed services along with testing and support services.
+
+•
+
+A leading American multinational Consumer Goods company selected LTIMindtree to
+co-create and support their Integrated Media solutions platform for ad-buying across
+channels.
+
+•
+
+A prestigious regulatory body has chosen LTIMindtree for its Next-Generation Data
+Warehouse implementation.
+
+•
+
+LTIMindtree opened a new logo in the beverages industry, with an application services
+deal that allows our client to build a scalable core-flex model for IT application
+services.
+
+•
+
+A world leader in Risk Management & Consulting has selected LTIMindtree to build a
+greenfield cloud-based data platform using AWS. This state-of-the-art foundational
+platform will help the client to improve the carrier and client experience by leveraging
+data to create an information advantage.
+
+•
+
+A leading US-Based Property & Casualty insurance major selected LTIMindtree to
+migrate and modernize their legacy data platform to Snowflake’s cloud data platform
+by leveraging our proprietary PolarSled toolset.
+
+4|P a g e
+
+
+Recognitions
+•
+
+Recognized as a 'Leader' in Everest Group's Asset & Wealth Management IT Services
+PEAK Matrix 2023.
+
+•
+
+Recognized as a 'Leader' in Everest Group's Microsoft Dynamics 365 PEAK Matrix 2023.
+
+•
+
+Won the 2023 Global System Integrator Innovation Partner of the Year Award from
+Snowflake.
+
+•
+
+Recognized as a Visionary in the 2023 Gartner® Magic Quadrant™ for Data Center
+Outsourcing & Hybrid Infrastructure Managed Services.
+
+*GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally and is used herein
+with permission. All rights reserved. Gartner does not endorse any vendor, product or service depicted in its research publications, and
+does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications
+consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all
+warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular
+purpose.
+
+5|P a g e
+
+
+About LTIMindtree
+LTIMindtree is a global technology consulting and digital solutions company that enables
+enterprises across industries to reimagine business models, accelerate innovation, and maximize
+growth by harnessing digital technologies. As a digital transformation partner to more than
+700 clients, LTIMindtree brings extensive domain and technology expertise to help drive superior
+competitive differentiation, customer experiences, and business outcomes in a converging world.
+Powered by 82,000+ talented and entrepreneurial professionals across more than 30 countries,
+LTIMindtree — a Larsen & Toubro Group company — combines the industry-acclaimed strengths of
+erstwhile Larsen and Toubro Infotech and Mindtree in solving the most complex business
+challenges and delivering transformation at scale. For more information, please visit
+https://www.ltimindtree.com/.
+
+Earnings Conference Call
+Monday, July 17, 2023 (19:00 IST)
+To join the Earnings conference call
+Register here
+After registering, you will receive a confirmation email containing information about joining
+the webinar.
+The Fact Sheet and Press Release will be available on LTIM’s website.
+www.ltimindtree.com/investors
+Transcript and recording will be available on:
+https://www.ltimindtree.com/
+
+Contact
+Media Relations: media@ltimindtree.com
+
+6|P a g e
+
+

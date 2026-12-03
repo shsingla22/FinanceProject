@@ -1,0 +1,1358 @@
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+22 July 2021
+
+The Manager, Listing
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+MUMBAI - 400 001
+
+The Manager, Listing
+National Stock Exchange of India Ltd
+Exchange Plaza, Plot No. c/1,
+G-Block, Bandra-Kurla Complex,
+MUMBAI – 400 051
+
+Dear Sirs,
+Sub: Outcome of the Board Meeting
+We wish to inform you that the Board of Directors of the Company, at its meeting held today at 6:30 PM (IST),
+which concluded at 9:00 PM (IST), have considered and approved the following:
+a. Audited consolidated financial results of Mphasis Group for the quarter ended 30 June 2021 in the
+prescribed format;
+b. Audited financial results of Mphasis Limited for the quarter ended 30 June 2021 in the prescribed
+format;
+c. Statement of consolidated audited financial results of Mphasis Group for the quarter ended
+30 June 2021, being the extract of the financial results in the prescribed format, being published in
+the Newspapers; and
+d. Report of the Auditor’s on the consolidated and standalone financial results;
+The above together with the related Press Release are enclosed.
+Pursuant to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, the aforesaid financial results together with the report of the Auditors’ and the Press Release are
+being uploaded on the Stock Exchanges through https://www.connect2nse.com/LISTING/ and
+http://listing.bseindia.com/. Further, the financial results are also being uploaded on the Company’s
+website: www.mphasis.com.
+We request you to kindly take the above on record as per the provisions of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulation, 2015.
+Thanking you,
+For Mphasis Limited
+
+Subramanian Narayan
+Senior Vice President and Company Secretary
+Encl: As above
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+Mphasis Group
+Registered Office : Bagmane World Technology Center, Marathalli Outer Ring Road, Doddanakhundi Village, Mahadevapura, Bengaluru - 560 048.
+Telephone: 91 80 67501000, Fax: 91 80 6695 9943, Website: www.mphasis.com, E-mail: Investor.relations@mphasis.com
+CIN:L30007KA1992PLC025294
+Amounts in ` million except share and per share data, unless otherwise stated
+
+Statement of Consolidated Audited Financial Results for the quarter ended 30 June 2021
+Audited
+Particulars
+30 June 2021
+
+Revenue from operations
+Other income
+Total income (I)
+Expenses
+Employee benefits expense
+Finance costs
+Depreciation and amortization expense
+Other expenses
+Total expenses (II)
+Profit before tax (III) [(I)-(II)]
+Tax expense
+Current tax
+Deferred tax
+Total tax expense
+Profit for the period (A)
+Other comprehensive income / (losses) ('OCI')
+Items to be reclassified to profit or loss in subsequent periods
+Exchange differences on translation of financial statements of foreign operations
+Net change in fair value of derivatives designated as cash flow hedges
+Income tax effect on cash flow hedges
+Items not to be reclassified to profit or loss in subsequent periods
+Re-measurement gains / (losses) on defined employee benefit plans
+Income tax effect on the above
+Total OCI for the period, net of tax (B)
+Total comprehensive income for the period (A+B)
+Profit for the period attributable to:
+Equity owners of the Company
+Non-controlling interests
+Total comprehensive income for the period attributable to:
+Equity owners of the Company
+Non-controlling interests
+
+Quarter ended
+31 March 2021
+(refer note 4)
+
+30 June 2020
+
+Year ended
+31 March 2021
+
+26,908.34
+467.12
+27,375.46
+
+25,242.83
+325.93
+25,568.76
+
+22,882.14
+376.71
+23,258.85
+
+97,223.11
+1,329.45
+98,552.56
+
+15,638.64
+156.71
+623.19
+6,376.41
+22,794.95
+4,580.51
+
+14,539.63
+144.03
+616.90
+6,031.94
+21,332.50
+4,236.26
+
+13,028.41
+194.67
+594.47
+5,675.63
+19,493.18
+3,765.67
+
+56,297.86
+634.15
+2,417.88
+22,896.59
+82,246.48
+16,306.08
+
+1,157.35
+26.30
+1,183.65
+3,396.86
+
+1,281.89
+(214.98)
+1,066.91
+3,169.35
+
+889.36
+125.16
+1,014.52
+2,751.15
+
+4,094.30
+43.73
+4,138.03
+12,168.05
+
+438.89
+(180.64)
+62.55
+
+27.25
+228.22
+(77.45)
+
+6.10
+631.06
+(221.86)
+
+(415.14)
+2,209.78
+(771.73)
+
+(60.71)
+21.12
+281.21
+3,678.07
+
+(14.42)
+4.04
+167.64
+3,336.99
+
+(38.53)
+13.47
+390.24
+3,141.39
+
+(90.98)
+30.79
+962.72
+13,130.77
+
+3,396.86
+3,396.86
+
+3,169.35
+3,169.35
+
+2,751.15
+2,751.15
+
+12,168.05
+12,168.05
+
+3,678.07
+3,678.07
+1,871.81
+67,164.98
+
+3,336.99
+3,336.99
+1,870.49
+63,396.61
+
+3,141.39
+3,141.39
+1,865.55
+59,611.73
+
+13,130.77
+13,130.77
+1,870.49
+63,396.61
+
+Equity share capital
+Other equity
+Earnings per equity share (par value ` 10 per share)
+Basic (`)
+18.16
+16.96
+14.75
+65.18
+Diluted (`)
+17.91
+16.73
+14.67
+64.43
+Segment reporting
+Operating segments are defined as components of the Group for which discrete financial information is available that is evaluated regularly by the chief operating decision maker, in deciding how to
+allocate resources and assessing performance. The Group’s Chief Operating Decision Maker (‘CODM’) is the Chief Executive Officer.
+The Group has identified business segments as reportable segments. The business segments identified are: Banking and Capital Market, Logistics and transportation, Information Technology
+Communication and Entertainment, Insurance, and Others.
+CODM does not review assets and liabilities at reportable segments level, hence segment disclosures relating to total assets and liabilities have not been provided.
+Quarter ended
+Year ended
+30 June 2021
+
+Segment revenue
+Banking and Capital Market
+Logistics and Transportation
+Information Technology, Communication and Entertainment
+Insurance
+Others
+Unallocated - hedge
+Total segment revenue
+Segment result
+Banking and Capital Market
+Logistics and Transportation
+Information Technology, Communication and Entertainment
+Insurance
+Others
+Unallocated - hedge
+Total segment result
+Finance costs
+Other income
+Other unallocable expenditure
+Profit before taxation
+
+31 March 2021
+(refer note 4)
+
+30 June 2020
+
+31 March 2021
+
+13,705.51
+3,743.60
+3,800.96
+2,445.83
+3,052.74
+159.70
+26,908.34
+
+12,554.16
+3,358.49
+3,641.74
+2,521.85
+2,967.72
+198.87
+25,242.83
+
+11,239.69
+3,234.39
+3,257.92
+2,293.25
+3,011.62
+(154.73)
+22,882.14
+
+49,860.69
+12,681.47
+12,924.95
+9,508.91
+11,944.35
+302.74
+97,223.11
+
+3,097.53
+1,561.42
+506.82
+732.23
+1,107.32
+159.70
+7,165.02
+(156.71)
+467.12
+(2,894.92)
+4,580.51
+
+2,974.04
+1,470.25
+700.93
+907.25
+1,104.51
+198.87
+7,355.85
+(144.03)
+325.93
+(3,301.49)
+4,236.26
+
+2,747.20
+1,233.93
+604.20
+654.25
+1,059.90
+(154.73)
+6,144.75
+(194.67)
+376.71
+(2,561.12)
+3,765.67
+
+12,203.60
+5,121.86
+2,629.05
+3,129.13
+4,226.25
+302.74
+27,612.63
+(634.15)
+1,329.45
+(12,001.85)
+16,306.08
+
+Page 1 of 2
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+Mphasis Group
+Registered Office : Bagmane World Technology Center, Marathalli Outer Ring Road, Doddanakhundi Village, Mahadevapura, Bengaluru - 560 048.
+Telephone: 91 80 67501000, Fax: 91 80 6695 9943, Website: www.mphasis.com, E-mail: Investor.relations@mphasis.com
+CIN:L30007KA1992PLC025294
+Amounts in ` million except share and per share data, unless otherwise stated
+
+Notes:
+1 The financial results have been prepared in accordance with Indian Accounting Standards (Ind AS) 34, Interim Financial Reporting, specified under Section 133 of the Companies Act, 2013 read with
+Companies (Indian Accounting Standards) Rules, as amended from time to time. These results have been reviewed by the Audit Committee and approved by the Board of Directors at its meeting held on
+22 July 2021. The statutory auditors have expressed an unmodified audit opinion on these results.
+2 Audited Financial Results of Mphasis Limited (Standalone information).
+Quarter ended
+Particulars
+
+30 June 2021
+
+31 March 2021
+(refer note 4)
+
+Year ended
+30 June 2020
+
+31 March 2021
+
+55,612.51
+Revenue from operations
+16,029.54
+15,396.56
+11,330.08
+14,457.64
+Profit before tax
+4,065.05
+4,207.51
+2,681.97
+11,103.62
+Profit after tax
+3,076.42
+3,153.95
+2,001.43
+The audited results of Mphasis Limited for the above mentioned periods are available on Company’s website, www.mphasis.com and on the Stock Exchange websites, www.nseindia.com and
+www.bseindia.com. The information above has been extracted from the audited annual / condensed interim standalone financial statements as stated.
+3 The Board of Directors at their meeting held on 13 May 2021 had proposed a final dividend of ` 65 per equity share for the year ended 31 March 2021 which is subject to the approval of shareholders at
+the ensuing Annual General Meeting and if approved, would result in a cash outflow of approximately ` 12,167.61.
+4 The figures for quarter ended 31 March 2021 are the balancing figures between audited figures for full financial year and audited period-to-date figures for nine months ended 31 December 2020.
+By Order of the Board,
+Mphasis Limited
+
+NITIN Digitally
+signed by
+RAKESH NITIN RAKESH
+New York
+22 July 2021
+
+Nitin Rakesh
+Chief Executive Officer
+
+Page 2 of 2
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+Mphasis Limited
+Registered Office : Bagmane World Technology Center, Marathalli Outer Ring Road, Doddanakhundi Village, Mahadevapura, Bengaluru - 560 048.
+Telephone: 91 80 67501000, Fax: 91 80 6695 9943, Website: www.mphasis.com, E-mail: Investor.relations@mphasis.com
+CIN:L30007KA1992PLC025294
+Amounts in ₹ million except share and per share data, unless otherwise stated
+Statement of Standalone Audited Financial Results for the quarter ended 30 June 2021
+Particulars
+30 June 2021
+Revenue from operations
+Other income
+Total income (I)
+Expenses
+Employee benefits expense
+Finance costs
+Depreciation and amortization expense
+Other expenses
+Total expenses (II)
+Profit before tax (III) [(I)-(II)]
+Tax expenses
+Current tax
+Deferred tax
+Total tax expenses
+Profit for the period (A)
+Other comprehensive income / (losses) ('OCI')
+Items to be reclassified to profit or loss in subsequent periods
+Net change in fair value of derivatives designated as cash flow hedges
+Income tax effect on the above
+Items not to be reclassified to profit or loss in subsequent periods
+Re-measurement gains / (losses) on defined employee benefit plans
+Income tax effect on the above
+Total OCI for the period, net of tax (B)
+Total comprehensive income for the period (A+B)
+Equity share capital
+Other equity
+
+16,029.54
+328.09
+16,357.63
+
+Audited
+Quarter ended
+31 March 2021
+(refer note 3)
+15,396.56
+236.62
+15,633.18
+
+30 June 2020
+
+Year ended
+31 March 2021
+
+11,330.08
+230.48
+11,560.56
+
+55,612.51
+894.59
+56,507.10
+
+5,095.49
+128.88
+358.68
+6,709.53
+12,292.58
+4,065.05
+
+4,507.92
+119.15
+372.08
+6,426.52
+11,425.67
+4,207.51
+
+4,335.38
+157.57
+378.75
+4,006.89
+8,878.59
+2,681.97
+
+17,745.41
+520.52
+1,505.51
+22,278.02
+42,049.46
+14,457.64
+
+1,012.97
+(24.34)
+988.63
+3,076.42
+
+1,072.64
+(19.08)
+1,053.56
+3,153.95
+
+600.91
+79.63
+680.54
+2,001.43
+
+3,367.03
+(13.01)
+3,354.02
+11,103.62
+
+(174.81)
+61.09
+
+204.74
+(71.55)
+
+644.77
+(225.31)
+
+2,205.21
+(770.59)
+
+(56.02)
+19.57
+(150.17)
+2,926.25
+1,871.81
+44,246.52
+
+(2.42)
+0.85
+131.62
+3,285.57
+1,870.49
+41,229.97
+
+(37.69)
+13.17
+394.94
+2,396.37
+1,865.55
+37,342.74
+
+(77.08)
+26.94
+1,384.48
+12,488.10
+1,870.49
+41,229.97
+
+Earnings per equity share (par value ₹ 10 per share)
+16.44
+16.87
+10.73
+59.48
+Basic (₹)
+16.22
+16.65
+10.68
+58.79
+Diluted (₹)
+Segment reporting
+In accordance with Ind AS 108, Operating segments, the Company is not required to disclose segment information in standalone financial results. Refer the consolidated financial results for segment
+information.
+Notes:
+1 The financial results have been prepared in accordance with the Indian Accounting Standards ("Ind AS") 34, Interim Financial Reporting under section 133 of the Companies Act, 2013 read with
+Companies (Indian Accounting Standards) Rules, as amended from time to time. These results have been reviewed by the Audit Committee and approved by the Board of Directors at its meeting
+held on 22 July 2021. The statutory auditors have expressed an unmodified audit opinion on these results.
+2 The Board of Directors at their meeting held on 13 May 2021 had proposed a final dividend of ` 65 per equity share for the year ended 31 March 2021 which is subject to the approval of
+shareholders at the ensuing Annual General Meeting and if approved, would result in a cash outflow of approximately ` 12,167.61.
+3 The figures for quarter ended 31 March 2021 are the balancing figures between audited figures for full financial year and audited period-to-date figures for nine months ended 31 December 2020.
+By Order of the Board,
+Mphasis Limited
+
+NITIN Digitally
+signed by
+RAKESH NITIN RAKESH
+New York
+22 July 2021
+
+Nitin Rakesh
+Chief Executive Officer
+
+Page 1 of 1
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+B S R & Co. LLP
+Chartered Accountants
+Telephone: + 91 80 4682 3000
+Fax:
++ 91 80 4682 3999
+
+Embassy Golf Links Business Park,
+Pebble Beach, B Block, 3rd Floor,
+Off Intermediate Ring Road,
+Bangaluru-560 071 India
+
+INDEPENDENT AUDITORS’ REPORT
+TO THE BOARD OF DIRECTORS OF MPHASIS LIMITED
+Report on the audit of the Consolidated Interim Financial Results
+Opinion
+We have audited the accompanying consolidated interim financial results of Mphasis Limited
+(“Holding Company”) and its subsidiaries listed in Annexure I (Holding Company and its subsidiaries
+together referred to as ‘the Group’), for the quarter ended 30 June 2021 (“consolidated interim financial
+results”), attached herewith, being submitted by the Holding Company pursuant to the requirements of
+Regulation 33 of the Securities and Exchange Board of India (‘SEBI’) (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended (‘Listing Regulations’).
+In our opinion and to the best of our information and according to the explanations given to us,
+the consolidated interim financial results:
+a. include the interim financial results of the entities listed in Annexure I;
+b. are presented in accordance with the requirements of Regulation 33 of the Listing Regulations, as
+amended; and
+c. give a true and fair view, in conformity with the applicable accounting standards and other
+accounting principles generally accepted in India, of the consolidated net profit and other
+comprehensive income and other financial information of the Group for the quarter ended
+30 June 2021.
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing (“SAs”) specified under
+section 143(10) of the Companies Act, 2013 (“the Act”). Our responsibilities under those SAs are
+further described in the Auditor’s Responsibilities for the Audit of the Consolidated Interim Financial
+Results section of our report. We are independent of the Group, in accordance with the Code of Ethics
+issued by the Institute of Chartered Accountants of India together with the ethical requirements that are
+relevant to our audit of the condensed consolidated interim financial statements under the provisions of
+the Act and the Rules thereunder, and we have fulfilled our other ethical responsibilities in accordance
+with these requirements and the Code of Ethics. We believe that the audit evidence we have obtained
+is sufficient and appropriate to provide a basis for our opinion on the consolidated interim financial
+results.
+
+Page 1 of 5
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP
+(a Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+Principal Office:
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco Center,
+Express Highway, Goregaon (East), Mumbai - 400063
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+INDEPENDENT AUDITORS’ REPORT (CONTINUED)
+Management’s and Board of Directors’ Responsibilities for the Consolidated Interim Financial
+Results
+These consolidated interim financial results have been prepared on the basis of the condensed
+consolidated interim financial statements.
+The Holding Company’s management and the Board of Directors are responsible for the preparation
+and presentation of these consolidated interim financial results that give a true and fair view of the
+consolidated net profit/ loss and other comprehensive income and other financial information of the
+Group in accordance with the recognition and measurement principles laid down in Indian Accounting
+Standard 34, ‘Interim Financial Reporting’ prescribed under section 133 of the Act, other accounting
+principles generally accepted in India and in compliance with Regulation 33 of the Listing Regulations.
+The respective management and Board of Directors of the entities included in the Group are responsible
+for maintenance of adequate accounting records in accordance with the provisions of the Act for
+safeguarding of the assets of each entity and for preventing and detecting frauds and other irregularities;
+selection and application of appropriate accounting policies; making judgments and estimates that are
+reasonable and prudent; and design, implementation and maintenance of adequate internal financial
+controls, that were operating effectively for ensuring accuracy and completeness of the accounting
+records, relevant to the preparation and presentation of the consolidated interim financial results that
+give a true and fair view and are free from material misstatement, whether due to fraud or error, which
+have been used for the purpose of preparation of the consolidated interim financial results by the
+management and the Directors of the Holding Company, as aforesaid.
+In preparing the consolidated interim financial results, the respective management and the Board of
+Directors of the entities included in the Group are responsible for assessing the ability of each entity to
+continue as a going concern, disclosing, as applicable, matters related to going concern and using the
+going concern basis of accounting unless the respective Board of Directors either intend to liquidate the
+entity or to cease operations, or have no realistic alternative but to do so.
+The respective Board of Directors of the entities included in the Group are responsible for overseeing
+the financial reporting process of each entity.
+Auditor’s Responsibilities for the Audit of the Consolidated Interim Financial Results
+Our objectives are to obtain reasonable assurance about whether the consolidated interim financial
+results as a whole are free from material misstatement, whether due to fraud or error, and to issue an
+auditors’ report that includes our opinion. Reasonable assurance is a high level of assurance, but is not
+a guarantee that an audit conducted in accordance with SAs will always detect a material misstatement
+when it exists. Misstatements can arise from fraud or error and are considered material if, individually
+or in the aggregate, they could reasonably be expected to influence the economic decisions of users
+taken on the basis of these consolidated interim financial results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain
+professional skepticism throughout the audit. We also:
+
+
+Identify and assess the risks of material misstatement of the consolidated interim financial results,
+whether due to fraud or error, design and perform audit procedures responsive to those risks, and
+obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk
+of not detecting a material misstatement resulting from fraud is higher than for one resulting from
+error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the
+override of internal control.
+
+
+
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures
+that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the
+effectiveness of the company’s internal control.
+Page 2 of 5
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+INDEPENDENT AUDITORS’ REPORT (CONTINUED)
+Auditor’s Responsibilities for the Audit of the Consolidated Interim Financial Results (continued)
+
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures in the consolidated interim financial results made by management
+and the Board of Directors.
+
+
+
+Conclude on the appropriateness of the use of the going concern basis of accounting by management
+and Board of Directors and based on the audit evidence obtained, whether a material uncertainty
+exists related to events or conditions that may cast significant doubt on the appropriateness of this
+assumption. If we conclude that a material uncertainty exists, we are required to draw attention in
+our auditors’ report to the related disclosures in the consolidated interim financial results or, if such
+disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence
+obtained up to the date of our auditors’ report. However, future events or conditions may cause the
+Group (Holding Company and its subsidiaries) to cease to continue as a going concern.
+
+
+
+Evaluate the overall presentation, structure and content of the consolidated interim financial results,
+including the disclosures, and whether the consolidated interim financial results represent the
+underlying transactions and events in a manner that achieves fair presentation.
+
+
+
+Obtain sufficient appropriate audit evidence regarding the financial results/financial information of
+the entities within the Group to express an opinion on the consolidated interim financial results.
+We are responsible for the direction, supervision and performance of the audit of financial
+information of the entities included in the consolidated interim financial results. We remain solely
+responsible for our audit opinion.
+
+We communicate with those charged with governance of the Holding Company and such other entities
+included in the consolidated interim financial results of which we are the independent auditors
+regarding, among other matters, the planned scope and timing of the audit and significant audit findings,
+including any significant deficiencies in internal control that we identify during our audit of the
+consolidated interim financial results.
+We also provide those charged with governance with a statement that we have complied with relevant
+ethical requirements regarding independence, and communicate with them all relationships and other
+matters that may reasonably be thought to bear on our independence, and where applicable, related
+safeguards.
+We also performed procedures in accordance with the circular No CIR/CFD/CMD1/44/2019 issued by
+the SEBI under Regulation 33(8) of the Listing Regulations, as amended, to the extent applicable.
+
+Page 3 of 5
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+INDEPENDENT AUDITORS’ REPORT (CONTINUED)
+Other Matter
+The consolidated interim financial results include the results for the quarter ended 31 March 2021 being
+the balancing figures between the audited figures in respect of the full previous financial year and the
+published audited year to date figures up to the third quarter of the previous financial year.
+Our opinion is not modified in respect of this matter.
+for B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.: 101248W/W-100022
+signed
+AMIT Digitally
+by AMIT SOMANI
+2021.07.22
+SOMANI Date:
+20:29:11 +05'30'
+
+Amit Somani
+Partner
+Membership No.: 060154
+UDIN: 21060154AAAABS4162
+
+Bengaluru
+22 July 2021
+
+Page 4 of 5
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+Mphasis Limited
+Annexure I: List of entities consolidated
+1
+
+Mphasis Corporation
+
+2
+
+Mphasis Deutschland GmbH
+
+3
+
+Mphasis Australia Pty Limited
+
+4
+
+Mphasis (Shanghai) Software & Services Company Limited
+
+5
+
+Mphasis Consulting Limited
+
+6
+
+Mphasis Ireland Limited
+
+7
+
+Mphasis Belgium BV (formerly Mphasis Belgium BVBA)
+
+8
+
+Mphasis Lanka (Private) Limited
+
+9
+
+Mphasis Poland s.p.z.o.o.
+
+10
+
+PT. Mphasis Indonesia
+
+11
+
+Mphasis Europe BV
+
+12
+
+Mphasis Infrastructure Services Inc.
+
+13
+
+Mphasis Pte Limited
+
+14
+
+Mphasis UK Limited
+
+15
+
+Mphasis Software and Services (India) Private Limited
+
+16
+
+Msource Mauritius Inc.
+
+17
+
+Mphasis Wyde Inc.
+
+18
+
+Mphasis Philippines Inc.
+
+19
+
+Msource (India) Private Limited
+
+20
+
+Wyde Corporation.
+
+21
+
+Mphasis Wyde SASU
+
+22
+
+Wyde Solutions Canada Inc.
+
+23
+
+Digital Risk, LLC.
+
+24
+
+Digital Risk Mortgage Services, LLC.
+
+25
+
+Investor Services, LLC.
+
+26
+
+Digital Risk Valuation Services, LLC.
+
+27
+
+Digital Risk Europe, OOD.
+
+28
+
+Mphasis Employees Benefit Trust
+
+29
+
+Mphasis Employees Equity Reward Trust
+
+30
+
+Stelligent Systems LLC
+
+31
+
+Datalytyx Limited
+
+32
+
+Datalytyx MSS Limited
+
+33
+34
+
+Dynamyx Limited
+Mphasis Digi Information Technology Services (Shanghai) Limited (with effect from 26 May 2021)
+
+Page 5 of 5
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+B S R & Co. LLP
+Chartered Accountants
+Embassy Golf Links Business Park,
+Pebble Beach, B Block, 3rd Floor,
+Off Intermediate Ring Road,
+Bangaluru-560 071 India
+
+Telephone: + 91 80 4682 3000
+Fax:
++ 91 80 4682 3999
+
+INDEPENDENT AUDITORS’ REPORT
+TO THE BOARD OF DIRECTORS OF MPHASIS LIMITED
+Report on the audit of the Standalone Interim Financial Results
+Opinion
+We have audited the accompanying standalone interim financial results of Mphasis Limited (“the
+Company”) for the quarter ended 30 June 2021 (“standalone interim financial results”), attached
+herewith, being submitted by the Company pursuant to the requirements of Regulation 33 of the
+Securities and Exchange Board of India (‘SEBI’) (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended (‘Listing Regulations’).
+In our opinion and to the best of our information and according to the explanations given to us, the
+standalone interim financial results:
+a.
+b.
+
+are presented in accordance with the requirements of Regulation 33 of the Listing Regulations
+in this regard; and
+give a true and fair view in conformity with the recognition and measurement principles laid
+down in the applicable accounting standards and other accounting principles generally accepted
+in India of the net profit and other comprehensive income and other financial information of
+the Company for the quarter ended 30 June 2021.
+
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing (“SAs”) specified under
+section 143(10) of the Companies Act, 2013 (“the Act”). Our responsibilities under those SAs are
+further described in the Auditor’s Responsibilities for the Audit of the Standalone Interim Financial
+Results section of our report. We are independent of the Company in accordance with the Code of Ethics
+issued by the Institute of Chartered Accountants of India together with the ethical requirements that are
+relevant to our audit of the condensed standalone interim financial statements under the provisions of
+the Act and the Rules thereunder, and we have fulfilled our other ethical responsibilities in accordance
+with these requirements and the Code of Ethics. We believe that the audit evidence we have obtained,
+is sufficient and appropriate to provide a basis for our opinion on the standalone interim financial results.
+
+Page 1 of 3
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP
+(a Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+Principal Office:
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco Cen
+Western Express Highway, Goregaon (East), Mumbai - 400063
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+INDEPENDENT AUDITORS’ REPORT (CONTINUED)
+Management’s and Board of Directors’ Responsibilities for the Standalone Interim Financial
+Results
+These standalone interim financial results have been prepared on the basis of the condensed standalone
+interim financial statements.
+The Company’s management and the Board of Directors are responsible for the preparation and
+presentation of these standalone interim financial results that give a true and fair view of the net
+profit/loss and other comprehensive income and other financial information in accordance with the
+recognition and measurement principles laid down in Indian Accounting Standard 34, ‘Interim
+Financial Reporting’ prescribed under section 133 of the Act and other accounting principles generally
+accepted in India and in compliance with Regulation 33 of the Listing Regulations. This responsibility
+also includes maintenance of adequate accounting records in accordance with the provisions of the Act
+for safeguarding of the assets of the Company and for preventing and detecting frauds and other
+irregularities; selection and application of appropriate accounting policies; making judgments and
+estimates that are reasonable and prudent; and design, implementation and maintenance of adequate
+internal financial controls that were operating effectively for ensuring accuracy and completeness of
+the accounting records, relevant to the preparation and presentation of the standalone interim financial
+results that give a true and fair view and are free from material misstatement, whether due to fraud or
+error.
+In preparing the standalone interim financial results, the management and the Board of Directors are
+responsible for assessing the Company’s ability to continue as a going concern, disclosing,
+as applicable, matters related to going concern and using the going concern basis of accounting unless
+the Board of Directors either intend to liquidate the Company or to cease operations, or have no realistic
+alternative but to do so.
+The Board of Directors are also responsible for overseeing the Company’s financial reporting process.
+Auditor’s Responsibilities for the Audit of the Standalone Interim Financial Results
+Our objectives are to obtain reasonable assurance about whether the standalone interim financial results
+as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditors’
+report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee
+that an audit conducted in accordance with SAs will always detect a material misstatement when it
+exists. Misstatements can arise from fraud or error and are considered material if, individually or in the
+aggregate, they could reasonably be expected to influence the economic decisions of users taken on the
+basis of these standalone interim financial results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain
+professional skepticism throughout the audit. We also:
+
+
+Identify and assess the risks of material misstatement of the standalone interim financial results,
+whether due to fraud or error, design and perform audit procedures responsive to those risks, and
+obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk
+of not detecting a material misstatement resulting from fraud is higher than for one resulting from
+error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the
+override of internal control.
+
+
+
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures
+that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the
+effectiveness of the company’s internal control.
+
+Page 2 of 3
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+INDEPENDENT AUDITORS’ REPORT (CONTINUED)
+Auditor’s Responsibilities for the Audit of the Standalone Interim Financial Results (continued)
+
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures in the standalone interim financial results made by management
+and the Board of Directors.
+
+
+
+Conclude on the appropriateness of the use of the going concern basis of accounting by management
+and Board of Directors and based on the audit evidence obtained, whether a material uncertainty
+exists related to events or conditions that may cast significant doubt on the appropriateness of this
+assumption. If we conclude that a material uncertainty exists, we are required to draw attention in
+our auditors’ report to the related disclosures in the standalone interim financial results or, if such
+disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence
+obtained up to the date of our auditors’ report. However, future events or conditions may cause the
+Company to cease to continue as a going concern.
+
+
+
+Evaluate the overall presentation, structure and content of the standalone interim financial results,
+including the disclosures, and whether the standalone interim financial results represent the
+underlying transactions and events in a manner that achieves fair presentation.
+
+We communicate with those charged with governance regarding, among other matters, the planned
+scope and timing of the audit and significant audit findings, including any significant deficiencies in
+internal control that we identify during our audit of the standalone interim financial results.
+We also provide those charged with governance with a statement that we have complied with relevant
+ethical requirements regarding independence, and communicate with them all relationships and other
+matters that may reasonably be thought to bear on our independence, and where applicable, related
+safeguards.
+Other Matter
+The standalone interim financial results include the results for the quarter ended 31 March 2021 being
+the balancing figures between the audited figures in respect of the full previous financial year and the
+published audited year to date figures up to the third quarter of the previous financial year.
+Our opinion is not modified in respect of this matter.
+for B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.: 101248W/W-100022
+
+Digitally signed
+
+AMIT
+AMIT by
+SOMANI
+2021.07.22
+SOMANI Date:
+20:28:06 +05'30'
+
+Amit Somani
+Partner
+Membership No.: 060154
+UDIN: 21060154AAAABR5446
+
+Bengaluru
+22 July 2021
+
+Page 3 of 3
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+Mphasis Group
+Registered Office : Bagmane World Technology Center, Marathalli Outer Ring Road, Doddanakhundi Village, Mahadevapura, Bengaluru - 560 048.
+Telephone: 91 80 67501000, Fax: 91 80 6695 9943, Website: www.mphasis.com, E-mail: Investor.relations@mphasis.com
+CIN:L30007KA1992PLC025294
+Amounts in ` million except share and per share data, unless otherwise stated
+
+Extract of Statement of Consolidated Audited Financial Results for the quarter ended 30 June 2021
+Particulars
+
+Quarter ended
+
+Year ended
+
+Quarter ended
+
+30 June 2021
+
+31 March 2021
+
+30 June 2020
+
+1 Revenue from operations
+
+26,908.34
+
+97,223.11
+
+22,882.14
+
+2 Net profit before tax
+
+4,580.51
+
+16,306.08
+
+3,765.67
+
+3 Net profit after tax
+
+3,396.86
+
+12,168.05
+
+2,751.15
+
+4 Total comprehensive income (comprising net profit after tax and other comprehensive income after tax)
+
+3,678.07
+
+13,130.77
+
+3,141.39
+
+5 Equity share capital
+
+1,871.81
+
+1,870.49
+
+1,865.55
+
+6 Other equity
+
+67,164.98
+
+63,396.61
+
+59,611.73
+
+18.16
+
+65.18
+
+14.75
+
+17.91
+
+64.43
+
+14.67
+
+7 Earnings per equity share (par value ` 10 per share)
+Basic (`)
+Diluted (`)
+
+Notes:
+1 The financial results have been prepared in accordance with Indian Accounting Standards (Ind AS) 34, Interim Financial Reporting, specified under Section 133 of the Companies Act, 2013 read with
+Companies (Indian Accounting Standards) Rules, as amended from time to time. These results have been reviewed by the Audit Committee and approved by the Board of Directors at its meeting held on
+22 July 2021. The statutory auditors have expressed an unmodified audit opinion on these results.
+2 Audited Financial Results of Mphasis Limited (Standalone information).
+Particulars
+
+Quarter ended
+
+Year ended
+
+Quarter ended
+
+30 June 2021
+
+31 March 2021
+
+30 June 2020
+
+Revenue from operations
+
+16,029.54
+
+55,612.51
+
+11,330.08
+
+Profit before tax
+
+4,065.05
+
+14,457.64
+
+2,681.97
+
+Profit after tax
+
+3,076.42
+
+11,103.62
+
+2,001.43
+
+3 The Board of Directors at their meeting held on 13 May 2021 had proposed a final dividend of ` 65 per equity share for the year ended 31 March 2021 which is subject to the approval of shareholders at
+the ensuing Annual General Meeting and if approved, would result in a cash outflow of approximately ` 12,167.71.
+4 The above is an extract of the detailed format of Quarterly Financial Results filed with the Stock Exchanges under Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation,
+2015. The full format of the Quarterly Financial Results is available on the Stock Exchange websites, www.nseindia.com and www.bseindia.com and on the Company's website www.mphasis.com.
+
+By Order of the Board,
+Mphasis Limited
+
+NITIN Digitally
+signed by
+RAKESH NITIN RAKESH
+New York
+22 July 2021
+
+Nitin Rakesh
+Chief Executive Officer
+
+Page 1 of 1
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+Gross revenue grew 16.1% YoY in Q1 2022
+~ Mphasis wins a total contract value (TCV) of USD 505 million in Direct business
+
+Bengaluru, 22 July 2021: Mphasis Limited (BSE - 526299; NSE - MPHASIS), an Information Technology (IT) solutions
+provider specializing in cloud and cognitive services, today announced its financial results for the first quarter ended
+30th June 2021.
+Quarter ended 30th June 2021
+• Gross Revenue grew 6.8% QoQ and 16.1% YoY on a reported basis. In Constant Currency, growth was 5.9%
+QoQ and 16.3% YoY.
+• New TCV wins of USD 505 million in Q1 FY22 in Direct, of which 85% in new generation services.
+• Direct revenue grew 10.8% QoQ and 31.7% YoY on a reported basis. In Constant Currency, revenue grew
+9.8% QoQ and 32.5% YoY.
+• DXC revenue declined 17.7% QoQ and 46.6% YoY on a reported basis. In Constant Currency, revenue
+declined 18.1% QoQ and 48.7% YoY.
+• Net profit grew 7.2% QoQ and 23.5% YoY to ₹ 3,397 million.
+• EPS grew 7.1% QoQ and 23.1% YoY to ₹ 18.16.
+“We have had a great start to FY22 with record deal wins of USD 505 million in our direct business, the highest ever
+in the history of Mphasis. We are focused on staying consistent with our performance while continuing to keep our
+clients’ transformation needs at the center of our strategy and execution. The investments we have made in our
+business model over the years have been driving growth and differentiation for us and our financial performance
+for the quarter is the result of it,” said Nitin Rakesh, Chief Executive Officer and Executive Director, Mphasis.
+Deal wins:
+•
+
+•
+•
+
+•
+
+Mphasis has entered into an agreement with a BFSI client based in the UK to set up a shared services entity
+for transforming its middle and back-office functions. Our Front2BackTM digital intervention through
+automation, AI and ML will reduce its cost of operations along with helping the client release capacity for
+greater customer engagement
+One of America’s largest banks chose Mphasis as a strategic partner to complete several of their tech
+transformation initiatives including cloud transformation, modernization, and data center migration.
+One client in the Hi-Tech vertical engaged Mphasis in an initiative to unify and align cloud architecture and
+assets under a single platform to drive efficiency and reusability. This solution will enable consistent and
+faster end-user initiatives and forms the foundation for the client’s growth engine.
+One of America's premier financial services company engaged Mphasis to help scale its suite of web
+platforms by implementing low-latency cloud and performance engineering practices.
+
+Recognitions and Analyst Positioning:
+• Recognized as Fastest growing BPS provider in Gartner Market Share Analysis: Business Process Services,
+Worldwide, 2020: Market Share Analysis: Business Process Services, Worldwide, 2020 (gartner.com)
+• Recognized in Celent's IT Services Vendors in Insurance: 2021 Life & Health Edition
+• Positioned as “Leader” in “ISG Provider Lens™ Mainframe Services and Solutions 2021”
+• Recognized in Forrester’s “Now Tech: Automated Life Insurance Underwriting Systems, Q1,2021”
+• Recognized in Celent’s IT Services Vendor in Insurance: 2021 Property & Casualty Report
+• Recognized as a Star Performer and Major Contender in Everest Group's Financial Crime and Compliance
+(FCC) Operations 2021
+• Recognized in Forrester's Now Tech: Salesforce Consulting Partners in Asia Pacific, Q1 2021
+• Recognized as Major Contender in Everest Group's IT Managed Security Services PEAK
+• HFS paper on Mphasis: Mphasis Next Act – Applied innovation in the digital dog years
+
+
+DocuSign Envelope ID: 7871A49F-1407-44D7-8268-30034406165C
+
+About Mphasis
+Mphasis (BSE: 526299; NSE: MPHASIS) applies next-generation technology to help enterprises transform businesses globally.
+Customer centricity is foundational to Mphasis and is reflected in the Mphasis’ Front2Back™ Transformation approach.
+Front2Back™ uses the exponential power of cloud and cognitive to provide hyper-personalized (C=X2C2 TM=1) digital experience
+to clients and their end customers. Mphasis’ Service Transformation approach helps ‘shrink the core’ through the application of
+digital technologies across legacy environments within an enterprise, enabling businesses to stay ahead in a changing world.
+Mphasis’ core reference architectures and tools, speed and innovation with domain expertise and specialization are key to
+building strong relationships with marquee clients. Click here to know more.
+Safe Harbor:
+Certain statements mentioned in this presentation concerning our future growth prospects are forward looking statements (the “Forward Statements”) and are
+based on reasonable expectations of the management, which involves a number of risks, and uncertainties that could cause actual results to differ materially
+from those in such Forward Statements. The risks and uncertainties relating to these Forward Statements include, but are not limited to, risks and uncertainties
+regarding fluctuations in our earnings, fluctuations in foreign exchange rates, revenue and profits, our ability to generate and manage growth, intense
+competition in IT services, wage increases in India, our ability to attract and retain highly skilled professionals, time and cost overruns on fixed-price and fixedtime frame contracts, restrictions on immigration, industry segment concentration, our ability to manage our international operations, our revenues being
+highly dependent on clients in the United States of America, reduced demand for technology in our key focus areas, disruptions in telecommunication
+networks or system failures, our ability to successfully complete and integrate potential acquisitions, liability for damages on our service contracts, withdrawal
+of fiscal governmental incentives, political instability, adverse impact of global pandemics (including COVID-19 impact), war, legal restrictions on raising
+capital or acquiring companies, unauthorized use of our intellectual property(ies) and general economic conditions affecting our businesses and industry. We
+may, from time to time, make additional written and oral Forward Statements. We do not undertake to update any Forward Statements that may be made
+from time to time by us or on our behalf, unless required under the law.
+
+For further information please contact:
+Corporate Communications
+Deepa Nagraj
+Mphasis Limited
+Phone: + 91 080 4004 1091; Mobile: +91 98452 56283
+Email:Deepa.Nagaraj@mphasis.com; investor.relations@mphasis.com;
+
+Investor Relations
+Shiv Muttoo
+CDR India
+Phone: +91 22 6645 1234/07
+E-mail: shiv@cdr-india.com
+
+NITIN Digitally
+signed by
+RAKESH NITIN RAKESH
+
+

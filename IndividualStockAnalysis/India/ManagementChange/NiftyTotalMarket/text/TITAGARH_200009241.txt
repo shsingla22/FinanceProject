@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-11T06:13:41Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: TWL ; t: Titagarh Wagons Limited ; t: TITAGARH CAPITAL MANAGEMENT SERVICES PRIVATE LIMITED ; t: Promoter ; t: 31-Mar-2022 ; t: JAGDISH PRASAD CHOWDHARY (TRUSTEE OF CHOWDHARY FOUNDATION) ; t: JAGDISH PRASAD CHOWDHARY ; t: UMESH CHOWDHARY ; t: SAVITRI DEVI CHOWDHARY ; t: RASHMI CHOWDHARY ; t: Promoter Group ; t: VINITA BAJORIA ; t: SUMITA KANDOI ; t: GAURAV KAJARIA ; t: BIMLA DEVI KAJARIA ; t: TITAGARH LOGISTICS INFRASTRUCTURES PRIVATE LIMITED ; t: UMESH CHOWDHARY FOUNDATION FAMILY TRUST
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23

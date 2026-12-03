@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:00:42Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: PNCINFRA ; t: PNC Infratech Limited ; t: SHRI PRADEEP KUMAR JAIN ; t: Promoter ; t: 31-Mar-2022 ; t: SHRI NAVEEN KUMAR JAIN ; t: Promoter Group ; t: SHRI CHAKRESH KUMAR JAIN ; t: SHRI YOGESH KUMAR JAIN ; t: SHRI PRADEEP KUMAR JAIN (HUF) ; t: SHRI NAVEEN KUMAR JAIN (HUF) ; t: SHRI CHAKRESH KUMAR JAIN (HUF) ; t: SHRI YOGESH KUMAR JAIN (HUF) ; t: SMT. MEENA JAIN ; t: SMT. MADHAVI JAIN ; t: SMT. ASHITA JAIN ; t: SHRI ABHINANDAN JAIN ; t: SHRI VAIBHAV JAIN ; t: M/S NCJ INFRASRUCTURE PVT. LTD.
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25

@@ -953,3 +953,49 @@ def test_the_share_price_beside_every_step_of_a_timeline(tmp_path, monkeypatch):
     T.reset_price_caches()
     blk = AZ.structure_block(c)
     assert "*Share price: the exchange's price files on hand do not cover these dates.*" in blk and "| ₹105 | — | — | — |" in "\n".join(blk)
+
+
+def test_several_years_are_one_list_and_a_change_across_two_years_is_listed_once(tmp_path):
+    """The multi-year report reads a year at a time. A change announced in
+    one year and completed in the next is read in both windows; it is listed
+    once — the completed reading — with the day it was first shown. A second,
+    different change at the same company stays a second entry."""
+    live = {"known": True, "trading": True, "as_of": "2026-11-26", "sessions": 5}
+    def co(sym, window_text, verdict="change_of_control", stage="completed", announced="", arriving=None, leaving=None, **kw):
+        o = _own(tmp_path, window_text, verdict=verdict, stage=stage, announced_on=announced, staying=[],
+                 arriving=arriving if arriving is not None else [{"name": "Big Buyer Limited", "ultimate_owner": "Buyer group", "stake_after": "51%"}],
+                 leaving=leaving if leaving is not None else [{"name": "Old Holdings", "ultimate_owner": "Old family", "stake_before": "51%", "stake_after": "0%"}], **kw)
+        return {"symbol": sym, "company": f"{sym} Ltd.", "own": {"shareholding": {}, "filings": []}, "ownership": o, "financials": {}, "listing": live}
+    def rec(frm, to, cos):
+        return {"meta": {"window_from": frm, "window_to": to, "universe": 752, "run_date": to}, "companies": cos}
+    text = "Big Buyer Limited agreed to buy the shares of Old Holdings and will become the promoter."
+    newest = rec("2025-11-26", "2026-11-26", [
+        co("AAA", text, announced="2025-12-05"),                                                             # completed here
+        co("BBB", "Founder X sold on the market and was reclassified.", verdict="promoter_exit", arriving=[],
+           leaving=[{"name": "Founder X", "stake_before": "3%", "stake_after": "0%"}], announced="2026-03-01", mode="offer for sale"),
+        co("SAME", "BCP Topco VII sold to BCP Asia II Holdco VII, both Blackstone.", arriving=[{"name": "BCP Asia II Holdco VII", "ultimate_owner": "Blackstone"}],
+           leaving=[{"name": "BCP Topco VII", "ultimate_owner": "Blackstone"}]),
+        {**co("GONE", text, listing_after="delisted", listing_note="taken private by the acquirer"), "listing": live}])
+    older = rec("2024-11-26", "2025-11-26", [
+        co("AAA", text, stage="in progress", announced="2025-10-20"),                                        # the same change, a year earlier
+        co("BBB", "Sponsor fund Y sold its whole holding on the market.", verdict="promoter_exit", arriving=[],
+           leaving=[{"name": "Sponsor Fund Y", "ultimate_owner": "Sponsor Y", "stake_before": "22%", "stake_after": "0%"}], announced="2025-02-10")])
+    m = AZ.merge_history([newest, older])
+    assert [(c["symbol"], c["window"][1], c["ownership"]["status"]) for c in m["events"]] == \
+        [("AAA", "2026-11-26", "completed"), ("BBB", "2026-11-26", "completed"), ("BBB", "2025-11-26", "completed")]
+    aaa = m["events"][0]
+    assert aaa["ownership"]["announced_on"] == "2025-10-20" and aaa["also_read_in"] == ["2025-11-26"]
+    assert [c["symbol"] for c in m["same"]] == ["SAME"] and [c["symbol"] for c in m["left_out"]] == ["GONE"]
+    AZ.LINKS = False
+    try:
+        md = AZ.render_history([newest, older], m, 2)
+    finally:
+        AZ.LINKS = True
+    assert "# Promoter change — NiftyTotalMarket, 2 years" in md and "*2024-11-26 → 2026-11-26 · 752 companies" in md
+    assert "| 2025-11-26 → 2026-11-26 | **2** | 1 | 0 | 1 | 1 | 1 |" in md and "| 2024-11-26 → 2025-11-26 | **1** | 0 | 0 | 1 | 0 | 0 |" in md
+    assert "| **All 2 years** | **3** | 1 | 0 | 2 | 1 | 1 |" in md
+    assert "### 2025-11-26 → 2026-11-26 — 2 changes" in md and "### 2024-11-26 → 2025-11-26 — 1 change" in md
+    assert "completed, first shown 2025-10-20 |" in md and "*Also read in the year to 2025-11-26; listed once, here.*" in md
+    assert "| **GONE** — GONE Ltd. | 2025-11-26 → 2026-11-26 |" in md and "delisted: taken private by the acquirer" in md
+    assert "companies/" not in md and "[full detail]" not in md                                             # no per-company files to link
+    assert md.count("#### AAA — AAA Ltd.") == 1 and md.count("### AAA — AAA Ltd.") == 2                       # one timeline, one owner analysis

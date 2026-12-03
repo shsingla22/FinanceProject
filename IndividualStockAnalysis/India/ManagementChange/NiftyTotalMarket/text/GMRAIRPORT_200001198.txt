@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:57:45Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: GMRINFRA ; t: GMR Infrastructure Limited ; t: G MALLIKARJUNA RAO ; t: Promoter ; t: 31-Mar-2022 ; t: GMR ENTERPRISES PRIVATE LIMITED ; t: SRINIVAS BOMMIDALA (HUF) ; t: Person Acting in Concert (PAC) ; t: MALLIKARJUNA RAO GRANDHI (HUF) ; t: KIRANKUMAR GRANDHI (HUF) ; t: GMR INFRA VENTURES LLP ; t: GMR BUSINESS & CONSULTANCY LLP ; t: GRANDHI BUTCHI SANYASI RAJU (HUF) ; t: G VARALAKSHMI ; t: B SRINIVAS ; t: G KIRAN KUMAR ; t: G RAGINI ; t: G B S RAJU ; t: B RAMA DEVI ; t: GRANDHI SMITHA RAJU ; t: VARALAKSHMI ENTERPRISES LLP ; t: CADENCE ENTERPRISES PRIVATE LIMITED ; t: HYDERABAD JABILLI PROPERTIES PRIVATE LIMITED ; t: GRANDHI BUCHI SANYASI RAJU AND SATYAVATHI SMITHA TRUST - Mr. G.B.S. Raju, Trustee ; t: GRANDHI KIRAN KUMAR AND RAGINI TRUST - Mr. G. Kiran Kumar, Trustee ; t: GRANDHI VARALAKSHMI MALLIKARJUNA RAO TRUST - Mr. G. Mallikarjuna Rao, Trustee ; t: SRINIVAS BOMMIDALA AND RAMADEVI TRUST - Mr. Srinivas Bommidala, Trustee
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33

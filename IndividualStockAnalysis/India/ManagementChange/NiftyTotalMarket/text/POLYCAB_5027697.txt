@@ -1,0 +1,677 @@
+POLYCAB INDIA LIMITED
+Polycab House, 771 Mogul Lane, Mahim (W), Mumbai – 400016
+CIN: L31300GJ1996PLC114183
+Tel : +91 22 2432 7070-74 Fax : +91 22 2432 7075
+Email: shares@polycab.com Website: www.polycab.com
+
+Date: 11th May 2022
+To
+Department of Corporate Services
+BSE Limited
+Phiroze Jeejeebhoy Towers, Dalal Street
+Mumbai – 400 001
+
+To
+Listing Department
+National Stock Exchange of India Limited
+C-1, G-Block, Bandra-Kurla Complex
+Bandra (E), Mumbai – 400 051
+
+Scrip Code: 542652 Scrip Symbol: Polycab
+ISIN:- INE455K01017
+Dear Sir / Madam
+Sub: Submission of Audited (Standalone and Consolidated)
+Financial Statements for Financial Year 2021-22
+With reference to the captioned subject, please find enclosed herewith the Audited
+(Standalone and Consolidated) Financial Statements of the Company, along with Auditors
+Reports for the quarter and year ended 31st March 2022 as approved by the Board of Directors
+at its meeting held on 10th May 2022.
+Kindly take the same on your record.
+
+Thanking you
+Yours Faithfully
+For Polycab India Limited
+
+______________________
+Manita Carmen A Gonsalves
+Company Secretary and Compliance Officer
+Membership No.: A18321
+Address: Polycab House, 771, Mogul Lane
+Mahim (West), Mumbai - 400 016
+
+Registered Office:
+Unit No.4, Plot No.105, Halol Vadodara Road,
+Village Nurpura, Taluka Halol, Panchmahal, Gujarat-389350
+Tel : 2676- 227600 / 227700
+
+
+Consolidated Financial Statements
+
+Financial Year 2021-22
+
+
+a
+
+Polycab India Limited
+Consolidated Financial Statements for the year ended 31 March 2022
+Index
+Auditors' Report
+Balance Sheet
+Statement of Profit and Loss
+Statement of Changes in Equity
+Statement of Cash Flows
+Overview and notes to the financial statements
+A Overview
+1
+Corporate Information
+2A
+Basis of preparation
+2B
+Use of estimates and judgements
+2C Accounting policies
+2D Recent pronouncement
+2E
+Recent Indian Accounting Standards (Ind AS)
+B
+
+Notes to financial statements
+3 Property, plant and equipment
+4 Right of use assets
+5 Other intangible assets
+6 Investment
+7 Trade receivables
+8 Loans
+9 Other financial assets
+10 Cash and cash equivalents
+11 Bank balance other than cash and cash equivalents
+12 Income Tax
+13 Other assets
+14 Inventories
+15 Non-current assets classified as held for sale
+16 Equity share capital
+17 Other equity
+18 Non-controlling interests
+19 Borrowings
+20 Lease liabilities
+21 Trade payables
+22 Other financial liabilities
+23 Other liabilities
+24 Provisions
+25 Revenue from operations
+26 Other income
+27 Cost of materials consumed
+28 Purchases of stock-in-trade
+29 Changes in inventories of finished goods, stock-in-trade and work-in-progress
+30 Project bought outs and subcontracting cost
+31 Employee benefits expense
+32 Finance cost
+33 Depreciation and amortisation expense
+34 Other expenses
+35 Earnings per share
+36 Discontinued Operations
+37 Contingent liabilities and commitments
+38 Related party disclosure
+39 Segment Reporting
+40 Information for Consolidated Financial Statement pursuant to Schedule III of the Companies Act, 2013
+41 Financial Instruments and Fair Value Measurement
+42 Financial Risk Management Objectives And Policies
+43 Hedging activity and derivatives
+44 Ratios
+45 Struck off company
+46 Capital management
+47 Events after the reporting period
+48 Others
+
+Page No.
+1
+11
+12
+14
+15
+
+17
+17
+20
+22
+22
+22
+
+23
+26
+27
+29
+32
+33
+34
+35
+35
+35
+37
+38
+38
+38
+41
+42
+43
+44
+45
+46
+46
+47
+48
+51
+51
+51
+52
+52
+52
+56
+56
+56
+57
+58
+59
+60
+63
+65
+66
+69
+72
+74
+74
+75
+75
+75
+
+
+1
+
+
+2
+
+
+3
+
+
+4
+
+
+5
+
+
+6
+
+
+7
+
+
+8
+
+
+9
+
+
+10
+
+
+Polycab India Limited
+Consolidated Balance Sheet as at 31 March 22
+Notes
+
+As at
+31 Mar 22
+
+(₹ million)
+As at
+31 Mar 21
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right of use assets
+Other intangible assets
+Goodwill
+Investment accounted for using the equity method
+Financial assets
+(a) Trade receivables
+(b) Other financial assets
+Non-current tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+
+3
+3
+4
+5
+6
+6A
+
+16,170.25
+3,754.50
+351.36
+183.40
+46.22
+92.63
+
+18,261.17
+990.50
+341.00
+71.25
+22.58
+118.18
+
+7
+9A
+12D
+12G
+13A
+
+799.31
+166.52
+479.46
+0.09
+663.96
+22,707.70
+
+1,283.60
+615.18
+297.59
+0.11
+419.52
+22,420.68
+
+14
+
+21,996.47
+
+19,879.10
+
+6B
+7
+10
+11
+8
+9B
+13B
+
+7,640.51
+12,963.94
+1,216.91
+2,854.27
+126.80
+423.79
+4,188.67
+51,411.36
+74,119.06
+
+6,231.27
+14,357.67
+2,378.03
+2,935.15
+122.66
+259.37
+1,563.18
+47,726.43
+70,147.11
+
+Equity
+(a) Equity share capital
+(b) Other equity
+
+16
+17
+
+Non-controlling interests
+
+18
+
+1,494.43
+53,942.98
+55,437.41
+250.70
+55,688.11
+
+1,491.19
+46,048.21
+47,539.40
+188.29
+47,727.69
+
+Liabilities
+Non-current liabilities:
+Financial liabilities
+(a) Borrowings
+(b) Lease liabilities
+Other non-current liabilities
+Provisions
+Deferred tax liabilities (net)
+
+19A
+20A
+23A
+24A
+12G
+
+29.74
+244.76
+207.05
+264.27
+271.84
+1,017.66
+
+1,036.76
+226.34
+340.96
+251.44
+418.14
+2,273.64
+
+19B
+20B
+21
+
+801.61
+105.37
+
+1,450.09
+111.83
+
+588.24
+11,587.06
+686.10
+3,231.59
+253.80
+159.52
+17,413.29
+74,119.06
+(0.000345)
+
+258.13
+13,222.19
+1,306.93
+3,277.92
+235.25
+283.44
+20,145.78
+70,147.11
+(0.002454)
+
+Current assets
+Inventories
+Financial assets
+(a) Investments
+(b) Trade receivables
+(c) Cash and cash equivalents
+(d) Bank balance other than cash and cash equivalents
+(e) Loans
+(f) Other financial assets
+Other current assets
+Total assets
+
+EQUITY AND LIABILITIES
+
+Current liabilities:
+Financial liabilities
+(a) Borrowings
+(b) Lease liabilities
+(c) Trade payables
+Total outstanding dues of micro enterprises and small enterprises
+Total outstanding dues of creditors other than micro enterprises and small enterprises
+(d) Other financial liabilities
+Other current liabilities
+Provisions
+Current tax liabilities (net)
+Total equity and liabilities
+Corporate information and summary of significant accounting policies
+Contingent liabilities and commitments
+Other notes to accounts
+The accompanying notes are an integral part of the consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+
+sd/Bhavesh Dhupelia
+Partner
+Membership No. 042070
+
+Place: Mumbai
+Date: 10 May 2022
+
+22
+23B
+24B
+12D
+
+1&2
+37
+38 to 48
+
+For and on behalf of the Board of Directors of
+Polycab India Limited
+CIN : L31300GJ1996PLC114183
+
+sd/Inder T. Jaisinghani
+Chairman & Managing Director
+DIN : 00309108
+
+sd/Nikhil R. Jaisinghani
+Whole Time Director
+DIN : 00742771
+
+sd/Bharat A. Jaisinghani
+Whole Time Director
+DIN : 00742995
+
+sd/Gandharv Tongia
+Chief Financial Officer
+Membership No. 402854
+
+Place: Mumbai
+Date: 10 May 2022
+
+sd/Manita Gonsalves
+Company Secretary
+Membership No. A18321
+
+11
+
+
+Polycab India Limited
+Consolidated Statement of Profit & Loss for year ended 31 March 22
+(₹ million)
+Notes
+
+INCOME
+Revenue from operations
+Other income
+Total income
+EXPENSES
+Cost of materials consumed
+Purchases of stock-in-trade
+Changes in inventories of finished goods, stock-in-trade and work-in-progress
+Project bought outs and subcontracting cost
+Employee benefits expense
+Finance cost
+Depreciation and amortisation expense
+Other expenses
+Total expenses
+Profit before share of profit/(loss) of joint ventures and exceptional items
+Share of profit/(loss) of joint ventures (net of tax)
+Profit before tax and exceptional items
+Exceptional items
+Profit before tax
+Income tax expenses
+Current tax
+Adjustment of tax relating to earlier periods
+Deferred tax (credit)/charge
+Total tax expense
+Profit for the year from continuing operations
+Profit before tax from discontinued operations
+Gain on disposal of discontinued operations (refer note 6)
+Tax expense on discontinued operations
+Profit for the year from discontinued operations
+Profit for the year
+Other comprehensive income
+Items that will not be reclassified to profit or loss
+Re-measurement gains / (losses) on defined benefit plans
+Income tax relating to items that will not be reclassified to Profit or Loss
+Items that will be reclassified to profit or loss
+Exchange difference on translation of foreign operations
+Effective portion of gains/ (losses) on hedging instrument in cash flow hedges
+Income tax relating to items that will be reclassified to Profit or Loss
+Other comprehensive income for the year, net of tax
+Total comprehensive income for the year, net of tax
+Profit/(loss) from continuing operations for the year attributable to:
+Equity shareholders of parent company
+Non controlling interests
+Profit/(loss) from discontinued operations for the year attributable to:
+Equity shareholders of parent company
+Non controlling interests
+Other comprehensive Income attributable to:
+Equity shareholders of parent company
+Non controlling interests
+Total comprehensive Income attributable to:
+Equity shareholders of parent company
+Non controlling interests
+
+12
+
+Year ended
+
+Year ended
+
+31 Mar 22
+
+31 Mar 21
+Restated
+
+25
+26
+
+122,037.61
+899.23
+122,936.84
+
+87,922.34
+1,192.83
+89,115.17
+
+27
+28
+29
+30
+31
+32
+33
+34
+
+92,042.53
+6,427.02
+(4,927.51)
+1,114.72
+4,066.28
+351.90
+2,015.19
+10,662.58
+111,752.71
+11,184.13
+(25.55)
+11,158.58
+11,158.58
+
+57,028.93
+6,381.65
+677.71
+1,083.13
+3,537.29
+426.87
+1,761.66
+8,102.16
+78,999.40
+10,115.77
+5.78
+10,121.55
+10,121.55
+
+2,829.93
+(20.66)
+(103.00)
+2,706.27
+8,452.31
+136.03
+817.22
+(232.72)
+720.53
+9,172.84
+
+2,568.58
+(999.98)
+134.84
+1,703.44
+8,418.11
+430.93
+97.18
+(87.09)
+441.02
+8,859.13
+
+31
+12
+
+16.48
+(4.74)
+
+47.80
+(12.05)
+
+12
+
+(12.16)
+0.58
+(0.15)
+0.01
+9,172.85
+
+(2.16)
+169.03
+(42.54)
+160.08
+9,019.21
+
+8,365.24
+87.07
+8,452.31
+
+8,379.92
+38.19
+8,418.11
+
+720.53
+720.53
+
+441.02
+441.02
+
+0.05
+(0.04)
+0.01
+
+159.98
+0.10
+160.08
+
+9,085.82
+87.03
+9,172.85
+
+8,980.92
+38.29
+9,019.21
+
+12
+
+36
+
+

@@ -1,0 +1,3183 @@
+Tanla Platforms Limited
+(Formerly known as Tanla Solutions Limited)
+Tanla Technology Center
+Hi-tech city Road, Madhapur,
+Hyderabad, India - 500081
+CIN: L72200TG1995PLC021262
+
+T: +91-40-40099999
+info@tanla.com
+www.tanla.com
+
+April 29, 2022
+To,
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai - 400 001
+Scrip Code: 532790
+
+National Stock Exchange of India Ltd.
+“Exchange Plaza”
+Bandra-Kurla Complex, Bandra (East),
+Mumbai - 400 051
+Symbol: TANLA
+
+Dear Madam/Sir,
+Sub: Letter to Shareholders for quarter and year ended March 31, 2022.
+With reference to the subject cited, we are enclosing herewith Letter to Shareholders for quarter and
+year ended March 31, 2022.
+Yours faithfully,
+For Tanla Platforms Limited
+(Formerly known as Tanla Solutions Limited)
+
+Seshanuradha Chava
+General Counsel and Chief Regulatory Officer
+ACS-15519
+
+
+Q4
+
+TANLA.COM
+
+Year-end report April 2021 - March 2022
+January - March 2022
+
+April 2021 - March 2022
+
+y Revenue increased by 32% year-over-year to ₹8,531 million.
+
+y Revenue increased by 37% year-over-year to ₹ 32, 060 million.
+
+y Gross profit increased by 38% year-over-year to ₹2,434 million.
+Gross margin at 28.5%, improved by 126 basis points year-overyear.
+
+y Gross profit increased by 57% year-over-year to ₹ 9,080 million.
+Gross margin at 28.3% and improved by 365 basis points year-overyear.
+
+y EBITDA increased by 37% year-over-year to ₹1,841 million. EBITDA
+at 21.6 %, improved by 91 basis points year- over-year.
+
+y EBITDA increased by 62% year-over-year to ₹ 7,001 million. EBITDA at 21.8% and improved by 333 basis points year-over-year.
+
+y Profit after tax increased by 37% year-over-year to ₹1,406 million.
+
+y Profit after tax increased by 51% year-over-year to ₹ 5,393 million.
+
+y Earnings per share increased by 37% to ₹10.36.
+
+y Earnings per share increased by 57% to ₹ 39.77.
+
+y Free cash flow at ₹ 444 million and Cash & Cash Equivalents at ₹
+9,222 million.
+
+y Free cash flow at ₹ 4,284 million.
+
+“Tanla continues its outstanding track record of growth with revenues going up 6X in the last 6 years. FY22 was a year of financial
+and business milestones, and we are entering FY23 with strong momentum.” - Uday Reddy, Founder Chairman & CEO
+
+Significant events during the quarter
+y Vodafone Idea (Vi) is live on Wisely Network to enhance performance for the entire international messaging traffic from 29 April, 2022.
+y Tanla and Truecaller entered into an exclusive partnership to deliver a distinctive digital experience for business messaging powered by Wisely.
+y Trubloq, our blockchain platform has contributed to 44% decrease in complaints against registered telemarketers since go-live.
+y Dividend of ₹2 per share (200% of face value of ₹1 per share) has been recommended by the board subject to shareholders approval.
+y Tanla was awarded the prestigious MEFFYS award at MWC 2022, Barcelona, in Enterprise Communication category for its pathbreaking Wisely
+platform.
+y Tanla was awarded at the Global HR Excellence 2022 for successfully Managing Health at Work and Transitioning to Virtual Workplace.
+y Tanla has been included in Nifty Alpha Digital 50 index.
+
+Invitation to conference
+Tanla will host a conference call and live webcast to discuss the financial results on 2 May, 2022 at 4.30 PM IST.
+Watch the presentation at https://www.tanla.com/investors or call.
+India
+
+: +91 22 6280 1141
+: +91 22 7115 8042
+
+United Kingdom
+
+: 08081011573
+
+United States
+
+: 18667462133
+
+Hong Kong
+
+: 800964448
+
+Singapore
+
+: 8001012045
+
+
+Message from Chairman
+“What a fabulous year we have had. And we are ending it on a
+high note – today, Wisely went live with Vodafone Idea Limited
+(Vi) as part of our multi year exclusive partnership. This is one of
+the largest deal in CPaaS industry globally. I am very confident
+that we will be able to showcase the power of Wisely to both
+enterprises and Vi in the next 60 days.
+We are fortunate that FY22 has been filled with milestones like
+this with most metrics at all time highs. Our Revenues have
+crossed the ₹30 billion milestone with growth of 37% YoY. Gross
+Margin is the parameter I track most closely, and it has expanded
+365 basis points in FY22, driven by our platform business. Our
+financial performance is backed by a strong zero-debt balance
+sheet with cash balance of over ₹9 billion and free cash flow
+generation of over ₹4 billion
+We are operating significantly higher than Rule of 40, at levels
+which are aspirational for SaaS companies. If we compare our
+performance with global CPaaS peers like Twillio, Sinch and Ring
+Central for the quarter ending December 31, 2021 quarter, we are
+ahead on all parameters like Revenues (35% vs 34% of best-inclass global peer), Efficiency (77% GM to EBITDA conversion vs
+25% of best-in-class global peer) and Profitability (EBITDA of
+
+While we see a lot of momentum in our existing business, we
+
+23% vs 4% of best-in-class global peer) except on Gross Margin
+
+have a separate team driving new products. We have an
+
+(29% vs 70% of best-in-class global peer).
+
+incredible track record of commercializing platforms of scale.
+
+Revenues in Q4 grew 32% YoY while Net Income grew 37%
+YoY.Q4 was in line with expectations, and lower than Q3 due to
+lower calendar days and higher seasonal spends by our
+customers in Q3 on promotions around festive season. Q4 was a
+very exciting quarter from an activity perspective - we announced
+an exclusive partnership with Truecaller. I am very excited about
+this partnership as we have an exclusive channel with ~300
+million monthly active users to help enterprises engage with users
+in a secure environment.
+I travelled to Mobile World Congress in Barcelona after a break of
+two years, and it was exhilarating to meet customers and partners
+in person. I would have personally done around twelve meetings
+
+Trubloq is a great example. I am personally driving our very
+strong innovation engine focused on creating greenfield
+opportunities for us. Wisely, our flagship platform is seeing
+adoption across enterprises, telcos and OTT players. Our
+dedicated team focusing on innovation will be housed in a truly
+unique customer experience and innovation center in Hyderabad.
+We are confident that our new products will create new revenue
+streams with significantly higher gross margin profile.
+We are building the business for the long term holistically. We are
+driving business excellence with best-in-class governance. We
+are focused on ESG and have big initiatives around education
+and ecology.
+
+in two days, and I walked away enthused by how much Wisely
+
+In summary, Tanla is unique. We are different from our CPaaS
+
+resonated with all of them.
+
+peers. We believe in platforms, we believe in ‘build’ over ‘buy’.
+
+As I look forward, we are fully geared up to capitalize on the
+opportunity ahead of us. We came together as a team of over 100
+people as part of our Annual Operating Plan in March and the
+energy in our sessions was contagious. We have come out with
+new ways of working and looking at our business across 3
+dimensions – Organic Growth, New customers addition and New
+
+We have demonstrated our capability to build at-scale platforms.
+We believe in driving profitable business. We believe in cash
+generation and not raising capital. We believe in greenfield
+opportunities and partnerships. We believe in addressing the
+entire ecosystem in a secure and compliant manner. Our strategy
+is working, and the future looks incredibly exciting.
+
+Products revenue streams. We have specialized cross functional
+
+I am excited to see my teams back in office and all of us are
+
+teams driving our business and we have ambitious plans.
+
+excited by the opportunities ahead of us. FY23 will be the year of
+
+Organic growth is focused on driving growth with our existing
+customers by driving wallet share gains on existing products. We
+have been successful in scaling our customers - our customers
+giving us more than ₹500 million revenues has almost doubled
+
+Wisely.
+Thank you for your support.”
+Hyderabad, 29 April, 2022
+
+from 9 to 17.
+New customer addition is a major focus - we see a high
+opportunity with digital natives and other new age companies,
+and we have a targeted approach to driving strong revenues from
+new customers.
+
+Q4 | 21-22 Shareholder Report
+
+Uday Reddy
+Founder Chairman & CEO
+
+
+Tanla Overview
+For the list of definitions please refer to page 17
+
+(In ₹ million, unless otherwise stated)
+
+Three months Ended
+March 31
+21-22
+
+Year Ended
+March 31
+20-21
+
+(Audited)
+Revenue from operations
+
+8,531
+
+21-22
+
+20-21
+
+(Audited)
+6,486
+
+32,060
+
+23,415
+
+Gross profit
+
+2,434
+
+1,769
+
+9,080
+
+5,777
+
+Gross margin
+
+28.5%
+
+27.3%
+
+28.3%
+
+24.7%
+
+EBITDA
+
+1,841
+
+1,340
+
+7,001
+
+4,334
+
+EBITDA margin
+
+21.6%
+
+20.7%
+
+21.8%
+
+18.50%
+
+Gross profit/EBITDA
+
+75.7%
+
+75.8%
+
+77.1%
+
+75.0%
+
+Adjusted EBITDA
+
+1,841
+
+1,340
+
+7,001
+
+4,346
+
+Adjusted EBITDA margin
+
+21.6%
+
+20.7%
+
+21.8%
+
+18.6%
+
+Gross profit/Adjusted EBITDA
+
+75.7%
+
+75.8%
+
+77.1%
+
+75.0%
+
+EBIT
+
+1,739
+
+1,248
+
+6,593
+
+3,939
+
+20.40%
+
+19.20%
+
+20.60%
+
+16.80%
+
+46
+
+15
+
+142
+
+105
+
+EBIT margin
+Interest Income
+Interest yield
+
+4.0%
+
+3.7%
+
+3.9%
+
+3.8%
+
+Profit after tax
+
+1,406
+
+1,025
+
+5,393
+
+3,561
+
+Profit after tax margin
+
+16.5%
+
+15.8%
+
+16.8%
+
+15.2%
+
+444
+
+1,361
+
+4,248
+
+5,293
+
+Earnings per share (In ₹)
+
+10.36
+
+7.54
+
+39.77
+
+25.27
+
+EBITDA per share (In ₹)
+
+13.55
+
+9.85
+
+51.62
+
+31.86
+
+Adjusted EBITDA per share (In ₹)
+
+13.55
+
+9.85
+
+51.62
+
+31.96
+
+Cash and Cash equivalents
+
+9,222
+
+5,841
+
+9,222
+
+5,841
+
+-
+
+-
+
+47%
+
+47%
+
+Free cash flow
+
+ROCE - (Including CCE)
+ROCE - (Excluding CCE)
+
+-
+
+-
+
+141%
+
+129%
+
+DSO days
+
+59
+
+60
+
+54
+
+61
+
+Average number of employees
+
+633
+
+513
+
+602
+
+524
+
+Q4 21-22
+
+Q4 20-21
+
+21-22
+
+20-21
+
+Buy back costs
+
+-
+
+-
+
+-
+
+12
+
+Total items affecting comparability in EBITDA
+
+-
+
+-
+
+-
+
+12
+
+Items affecting comparability
+(In ₹ million, unless otherwise stated)
+
+Adjusted EBITDA per share
+
+Q4 | 21-22 Shareholder Report
+
+3
+
+
+Quarterly Trends
+Revenue
+(In ₹ million)
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Platform
+
+209
+
+185
+
+327
+
+477
+
+463
+
+555
+
+624
+
+658
+
+687
+
+Enterprise
+
+5,012
+
+4,370
+
+5,505
+
+6,064
+
+6,023
+
+5,709
+
+7,792
+
+8,191
+
+7,844
+
+Total
+
+5,221
+
+4,555
+
+5,832
+
+6,541
+
+6,486
+
+6,264
+
+8,416
+
+8,849
+
+8,531
+
+Gross profit
+(In ₹ million)
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Platform
+
+200
+
+176
+
+313
+
+451
+
+437
+
+533
+
+578
+
+598
+
+650
+
+Enterprise
+
+920
+
+877
+
+1,030
+
+1,161
+
+1,332
+
+1,201
+
+1,724
+
+2,012
+
+1,784
+
+Total
+
+1,120
+
+1,053
+
+1,343
+
+1,612
+
+1,769
+
+1,734
+
+2,302
+
+2,610
+
+2,434
+
+Gross margin
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Platform
+
+95.7%
+
+95.0%
+
+95.6%
+
+94.6%
+
+94.5%
+
+96.2%
+
+92.7%
+
+90.9%
+
+94.7%
+
+Enterprise
+
+18.4%
+
+20.1%
+
+18.7%
+
+19.1%
+
+22.1%
+
+21.0%
+
+22.1%
+
+24.6%
+
+22.7%
+
+Overall gross
+margin
+
+21.40%
+
+23.10%
+
+23.00%
+
+24.60%
+
+27.30%
+
+27.70%
+
+27.4%
+
+29.50%
+
+28.50%
+
+Gross Margin for Platform are arrived after deducting cloud hosting charges
+
+EBITDA
+(In ₹ million)
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+EBITDA
+
+586
+
+750
+
+975
+
+1,269
+
+1,340
+
+1,345
+
+1,787
+
+2,028
+
+1,841
+
+Items effecting
+comparability
+
+63
+
+12
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Adjusted EBITDA
+
+649
+
+762
+
+975
+
+1,269
+
+1,340
+
+1,345
+
+1,787
+
+2,028
+
+1,841
+
+EBITDA margin
+
+11.2%
+
+16.5%
+
+16.7%
+
+19.4%
+
+20.7%
+
+21.5%
+
+21.2%
+
+22.9%
+
+21.6%
+
+Adjusted EBITDA
+margin
+
+12.4%
+
+16.7%
+
+16.7%
+
+19.4%
+
+20.7%
+
+21.5%
+
+21.2%
+
+22.9%
+
+21.6%
+
+EBITDA/Gross
+profit
+
+52.3%
+
+71.2%
+
+72.6%
+
+78.7%
+
+75.8%
+
+77.5%
+
+77.6%
+
+77.7%
+
+75.6%
+
+Adjusted EBITDA/
+Gross profit
+
+57.9%
+
+72.3%
+
+72.6%
+
+78.7%
+
+75.8%
+
+77.5%
+
+77.6%
+
+77.7%
+
+75.6%
+
+EBITDA/per share
+
+4.01
+
+4.93
+
+7.00
+
+9.33
+
+9.85
+
+9.89
+
+13.17
+
+14.97
+
+13.55
+
+Adjusted EBITDA/
+per share
+
+4.44
+
+5.01
+
+7.00
+
+9.33
+
+9.85
+
+9.89
+
+13.17
+
+14.97
+
+13.55
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Buy back costs
+
+-
+
+12
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Employee stock
+purchase scheme
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Provision towards
+MF investment
+
+37
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Marketing event
+
+26
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+63
+
+12
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Items affecting
+comparability
+(In ₹ million)
+
+Q4 | 21-22 Shareholder Report
+
+4
+
+
+Profit/(loss)
+after tax
+(In ₹ million)
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Profit/(loss)
+after tax
+
+(891)
+
+786
+
+815
+
+935
+
+1,025
+
+1,045
+
+1,362
+
+1,580
+
+1,406
+
+Profit after tax
+margin
+
+-
+
+17.3%
+
+14.0%
+
+14.3%
+
+15.8%
+
+16.7%
+
+16.2%
+
+17.9%
+
+16.5%
+
+Earnings per
+Share (In ₹)
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Basic EPS
+
+(6.11)
+
+5.17
+
+5.85
+
+6.87
+
+7.54
+
+7.68
+
+10.04
+
+11.66
+
+10.36
+
+Rule of 40
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Revenue
+growth
+
+64.2%
+
+15.5%
+
+19.7%
+
+21.3%
+
+24.2%
+
+38.0%
+
+44.3%
+
+35.3%
+
+31.5%
+
+EBITDA margin
+%
+
+11.2%
+
+16.4%
+
+16.7%
+
+19.4%
+
+20.7%
+
+22.0%
+
+21.2%
+
+22.9%
+
+21.6%
+
+Rule of 40
+
+75.4%
+
+31.9%
+
+36.4%
+
+40.7%
+
+44.9%
+
+60.0%
+
+65.5%
+
+58.2%
+
+53.1%
+
+FY20 growth rates have the benefit of Karix acquisition
+
+Free cash flow
+(In ₹ million)
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+21-22
+
+Q2
+21-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Q3
+21-22
+
+Free cash flow
+
+773
+
+(968)
+
+250
+
+1,534
+
+2,147
+
+1,361
+
+1,285
+
+2,217
+
+302
+
+444
+
+Q4 | 21-22 Shareholder Report
+
+5
+
+
+Management Discussion & Analysis
+January- March 2022
+Revenue
+Revenue grew by 32% YoY to ₹ 8,531 million, driven by increase in volumes in BFSI, Retail and Government verticals of our domestic business
+and faster growth in OTT channels. On a sequential basis, Q4 21-22 showed a decline due to lower calendar days and higher seasonal spends in
+Q3 around festive season. Due to seasonality, Q4 revenue has been lower than Q3 in the past three fiscal years.
+Platform revenue grew by 49% YoY to ₹687 million, led by Trubloq. Enterprise revenue grew by 30% YoY to ₹7,844 million, driven by
+increasing wallet share in existing customers and new customer additions. Contribution from customers with greater than ₹10 million annual
+revenue increased to ₹8,278 million in Q4 21-22, a YoY growth of 32%.
+
+Gross profit
+Gross profit grew by 38% YoY to ₹2,434 million. Platform business grew 49% (YoY) and Enterprise business by 34%(YoY). Gross margin
+improved by 126 basis points to 28.5% YoY, driven by higher profitability in our domestic business.
+
+EBITDA
+EBITDA grew by 37% YoY to ₹1,841 million. EBITDA margin improved by 91 basis points to 21.6% YoY. Gross profit to EBITDA conversion 75.7%
+in Q4 21-22 as against 75.8% in Q4 20-21.
+
+(In ₹ million, unless
+otherwise stated)
+
+Q4 21-22
+
+Q4 20-21
+
+Change %
+
+% of revenue
+
+Sales and Marketing expense
+
+142
+
+57
+
+150%
+
+2%
+
+General and Administrative
+expenses (G&A)
+
+451
+
+372
+
+78%
+
+5%
+
+Total
+
+593
+
+429
+
+70%
+
+7%
+
+In Q4 21-22, Sales & Marketing expenses have increased due to investments in sales team and participation in large events such as Mobile World
+Congress- Barcelona. S&M expense at 2% of revenue in Q4 21-22.
+Increase in G&A expenses primarily due Salary cost. Increase in salary cost is driven by new additions, RSU cost and yearly salary increments. Other indirect expenses remain constant as a % of revenue
+
+EBIT
+EBIT grew by 39% YoY to ₹1,739 million and EBIT margin improved by 114 basis points to 20.4% YoY. Depreciation at ₹102 million in Q4 21-22 as
+against ₹92 million in Q4 20-21 and it has increased mainly due to capitalization of platforms.
+
+Depreciation, amoritization
+(In ₹ million)
+
+Q4 21-22
+
+Q4 20-21
+
+21-22
+
+20-21
+
+Amortisation on Platforms
+
+34
+
+14
+
+131
+
+30
+
+Amortisation on Customer Relationship
+
+31
+
+23
+
+124
+
+124
+
+Amortisation on Trade Name
+
+9
+
+8
+
+35
+
+35
+
+Amortisation on Technology
+
+6
+
+5
+
+23
+
+44
+
+Amortisation on Non-compete
+
+1
+
+5
+
+5
+
+9
+
+Depreciation on tangible assets & right of use assets
+
+21
+
+37
+
+91
+
+154
+
+Total Depreciation & amortisation
+
+101
+
+92
+
+409
+
+396
+
+Other income
+(In ₹ million, unless
+otherwise stated)
+
+Q4 21-22
+
+Q4 20-21
+
+21-22
+
+20-21
+
+Interest income
+
+46
+
+15
+
+142
+
+105
+
+Interest yield
+
+4.0%
+
+3.7%
+
+3.9%
+
+3.8%
+
+Q4 | 21-22 Shareholder Report
+
+6
+
+
+Average interest yield for the quarter at 4%. Implementation of sweep-in-structure for our some of our current accounts helped improve interest
+yield. Fixed deposits are placed with HDFC Bank, Axis Bank, State Bank of India, Kotak Bank, IDBI bank, HDFC Limited, LIC Housing Limited and
+ICICI bank which are in line with our investment policy.
+
+Cash & cash equivalents composition
+(In ₹ million, unless otherwise stated)
+
+Q4 21-22
+
+Q3 21-22
+
+Q2 21-22
+
+Q1 21-22
+
+Restricted cash
+
+196
+
+107
+
+502
+
+464
+
+Current accounts- INR
+
+597
+
+407
+
+605
+
+843
+
+Current accounts- USD
+
+3,208
+
+3,006
+
+3,295
+
+2,167
+
+Fixed deposits (Note-1)
+
+5,221
+
+5,287
+
+4,055
+
+3,698
+
+Cash and cash equivalents (CCE)
+
+9,222
+
+8,807
+
+8,457
+
+7,171
+
+Restricted cash are held as margin money deposits given for bank guarantees and cash credit limits. Sequential increase in restricted cash is due
+to issue of fresh bank guarantees for contracts won during the period. Higher balances in current account due to high day end collections at the
+month end. Balance in dollar accounts is at 35% of the overall CCE. Dollar accounts earns no interest.
+
+Cash & cash equivalents break up (CCE)
+(In ₹ million, unless
+otherwise stated)
+
+Current
+accounts- INR
+
+Current
+accounts-USD
+
+Fixed deposits
+
+Restricted
+cash
+
+Total
+
+HDFC Bank
+
+478
+
+142
+
+2,688
+
+136
+
+3,444
+
+HDFC Limited
+
+-
+
+-
+
+1,600
+
+-
+
+1,600
+
+LIC Housing Limited
+
+-
+
+-
+
+200
+
+-
+
+200
+
+State Bank of India
+
+13
+
+-
+
+133
+
+-
+
+146
+
+Axis Bank
+
+39
+
+-
+
+361
+
+-
+
+400
+
+ICICI Bank
+
+13
+
+-
+
+150
+
+-
+
+163
+
+Kotak Mahindra Bank
+
+54
+
+-
+
+89
+
+-
+
+143
+
+Citibank (Dubai)
+
+-
+
+749
+
+-
+
+-
+
+749
+
+DBS Bank (Singapore)
+
+-
+
+2,317
+
+-
+
+27
+
+2,345
+
+Others
+
+-
+
+-
+
+-
+
+33
+
+33
+
+Total
+
+597
+
+3,208
+
+5,221
+
+196
+
+9,222
+
+Profit after tax
+Profit after tax grew by 37% at ₹1,406 million YoY, primarily attributed to revenue growth and improved profitability. Profit after tax margin improved
+by 67 basis points to 16.5% YoY. Effective tax rate at 21.1% for Q4 21-22. Effective tax rate higher due to reallocation of education cess as per
+provisions of Union budget.
+Tax contribution to exchequer in Q4 21-22 was ₹2,274 million. The contribution includes corporate income taxes and contributions by way of withholding taxes and indirect taxes such as GST in India.
+Income tax assessment for FY 19-20 is currently in progress for the Company and its subsidiaries. Refund of ₹120 million which was expected
+based on the assessments completed by 31 March 2022 is due to be received in Q1 22-23.
+Deferred tax asset of ₹ 396 million represents timing differences in depreciation charge between Income Tax Act and Companies Act and will be
+reversed in future periods.
+
+Earnings per share
+Earnings per share grew by 37% to ₹10.36 YoY. EPS growth driven by combination of PAT growth and lower equity shares due to buyback.
+
+(In ₹ )
+Basic earnings per share
+Weighted average number of shares outstanding
+
+Q4 | 21-22 Shareholder Report
+
+Q4 21-22
+
+Q4 20-21
+
+10.36
+
+7.54
+
+13,57,45,523
+
+13,60,36,000
+
+7
+
+
+April 2021 to March 2022
+Revenue
+Revenue grew by 37% YoY ₹32,060 million, driven by combination of increase wallet share from our existing business, change in price ILD,
+growth in OTT channel, new customer additions and creation of new revenue stream -Trubloq. Platform revenue grew by 74% to ₹2,523 million,
+driven by Trubloq. Enterprise revenue grew by 34% to ₹29,537 million. Revenue from new customers for the year at ₹1,010 million in 21-22.
+
+Gross profit
+Gross profit grew by 57% YoY to ₹9,080 million, Platform business by 71% and Enterprise business by 53%. Gross margin improved by 365
+basis points to 28.3% YoY on back of increased contribution from our platform business and lower telco cost.
+
+EBITDA
+EBITDA grew by 62% YoY at ₹7,001 million. EBITDA margin improved by 333 basis points to 21.8% YoY. Salary cost has increased by ₹409
+million YoY, primarily driven by new additions, RSU cost and yearly increments. Sales & Marketing expenses have increased due to participation
+in large events and investments in sales teams. Other expenses remain constant as a % of revenue.
+
+Profit after tax
+Profit after tax increased by 51% at ₹5,393 million. Profit after tax margin improved by 162 basis points to 16.8% YoY. Increase in profit after tax
+is line with revenue growth and improvement in profitability. The effective tax rate at 20% for 21-22.
+
+Earnings per share
+Earnings per share grew at 57% to ₹39.77. EPS growth driven by combination of PAT growth and lower equity shares due to buyback.
+
+Property, Plant and Equipment
+Increase in net block of Property, Plant and Equipment due to additions of ₹195 million towards IT & networks.
+
+Intangible assets under development
+Increase in intangible assets under development is due to investments towards platform which is expected to go live in Q1 22-23.
+
+Right of use of assets
+Ind-AS 116 on lease accounting provides for recognition of the asset and liability in respect of leased assets in the books of lessee and hence,
+the asset/liability in respect of leased office premises of the group companies has been quantified and disclosed under non-current and current
+assets/liabilities for values accountable after one year and within one year respectively.
+
+Other financial assets
+Accrued income represents unbilled revenue accrued as at end of each month, as an industry practice invoicing happens in the subsequent
+month post reconciliation. Accrued income for FY22 is 12% of revenue.
+
+Other financial liabilities
+Other financial liabilities comprise of cost of services not yet billed to the Company and payable to capital creditors. The increase is primarily on
+account of growth in volume of transactions.
+
+Q4 | 21-22 Shareholder Report
+
+8
+
+
+Cash flow
+Cash and cash equivalents (CCE) increased from ₹5,841 million to ₹9,222 million 21-22. CCE increase is primarily driven by robust growth in
+revenue and effective working capital management. Cash generated from operations at ₹ 4,864 million and Free cash flow at ₹ 4,248 million for
+21-22. Free cash flow at 79% of PAT for 21-22.
+We generated lower cash flow in 21-22 due to:
+• Increase in investments in Platforms.
+• Increase in tax payouts which is line with our revenue growth.
+Cash movement for year-over-year is explained below:
+(In millions)
+
+9, 222
+
+Customers
+Robust growth across customer segments driven by increase in wallet share and new customer additions.
+•
+
+We added 270 new customers during the year, Revenue from new customers at ₹1,010 million.
+
+•
+
+Customers with revenue greater than ₹500 million contributed 56% in 21-22, as against 51% in 20-2.
+
+•
+
+Our top twenty customers contributed ₹19,401 million in 21-22, as against ₹14,784 in Q4 20-21, up 31%.
+
+•
+
+Customer concentration from top twenty customers reduced from 63% in 20-21 as against 61% in 21-22.
+
+Customer segment
+
+20-21
+
+21-22
+
+Count
+
+Revenue
+
+Count
+
+Revenue
+
+> ₹500M
+
+9
+
+11,879
+
+17
+
+17,906
+
+> ₹100M - < ₹500M
+
+26
+
+> ₹10M - < ₹100M
+
+94
+
+Total
+
+129
+
+Q4 | 21-22 Shareholder Report
+
+7,018
+3,390
+22,287
+
+36
+139
+192
+
+8,510
+4,621
+31,038
+
+Growth in
+count
+
+Growth in
+revenue
+
+89%
+
+51%
+
+38%
+
+21%
+
+48%
+
+36%
+
+49%
+
+39%
+
+9
+
+
+Condensed Income Statement
+
+(In ₹ million, unless otherwise stated)
+
+Three months Ended
+March 31
+21-22
+
+Year Ended
+March 31
+20-21
+
+21-22
+
+(Audited)
+
+20-21
+
+(Audited)
+
+Revenue from operations
+
+8,531
+
+6,486
+
+32,060
+
+23,415
+
+Cost of services
+
+(6,097)
+
+(4,717)
+
+(22,980)
+
+(17,638)
+
+Gross profit
+
+2,434
+
+1,769
+
+9,080
+
+5,777
+
+Sales and Marketing
+
+(142)
+
+(57)
+
+(367)
+
+(218)
+
+General and administrative
+
+(451)
+
+(372)
+
+(1,712)
+
+(1,225)
+
+Operating expenses
+
+Total operating expenses
+
+(593)
+
+(429)
+
+(2,079)
+
+(1,443)
+
+EBITDA
+
+1,841
+
+1,340
+
+7,001
+
+4,334
+
+Depreciation
+
+(102)
+
+(92)
+
+(409)
+
+(396)
+
+EBIT
+
+1,739
+
+1,248
+
+6,593
+
+3,938
+
+(3)
+
+(1)
+
+(13)
+
+(10)
+
+Finance cost
+Other income
+Profit before tax
+
+46
+
+15
+
+161
+
+219
+
+1,782
+
+1,262
+
+6,741
+
+4,147
+
+Tax expenses
+
+(376)
+
+(237)
+
+(1,348)
+
+(586)
+
+Profit after tax
+
+1,406
+
+1,025
+
+5,392
+
+3,561
+
+Earnings per share
+
+10.36
+
+7.54
+
+39.77
+
+25.27
+
+Earnings per share
+Earnings per share (In ₹ )
+
+Q4 21-22
+
+Q4 20-21
+
+21-22
+
+20-21
+
+Basic earnings per share
+
+10.36
+
+7.54
+
+39.77
+
+25.27
+
+Q4 | 21-22 Shareholder Report
+
+10
+
+
+Condensed Balance Sheet
+Particulars
+(In ₹ million)
+
+March 31, 2022
+(Audited)
+
+March 31, 2020
+(Audited)
+
+Property, plant and equipment
+
+429
+
+297
+
+Platforms
+
+484
+
+395
+
+Customer Relationships
+
+ASSETS
+Non-current assets
+
+257
+
+382
+
+Brands
+
+4
+
+39
+
+Technology
+
+13
+
+36
+
+Non-Compete
+
+30
+
+36
+
+Intangible assets under development
+
+402
+
+64
+
+1,346
+
+1,346
+
+Capital work in progress
+
+134
+
+-
+
+Right-of-use-lease assets
+
+484
+
+39
+
+Financial assets*
+
+711
+
+106
+
+Deferred tax assets (net)
+
+396
+
+428
+
+Other non-current assets
+
+439
+
+297
+
+Total non-current assets
+
+5,129
+
+3,465
+
+Trade receivables
+
+5,603
+
+3,731
+
+Cash and bank balances
+
+8,623
+
+5,841
+
+Other Financial assets
+
+3,951
+
+2,565
+
+Other current assets
+
+641
+
+524
+
+Total current assets
+
+18,817
+
+12,661
+
+TOTAL ASSETS
+
+23,946
+
+16,126
+
+136
+
+136
+
+Other equity
+
+13,404
+
+8,795
+
+Total equity
+
+13,540
+
+8,931
+
+447
+
+35
+
+Other financial liabilities
+
+4
+
+5
+
+Provisions
+
+70
+
+60
+
+Other non-current liabilities
+
+5
+
+3
+
+526
+
+103
+
+6,785
+
+5,062
+
+Goodwill
+
+*Includes ₹ 600M of deposits with more than twelve months maturity
+
+EQUITY AND LIABILITIES
+Equity share capital
+
+Non current liabilities
+Financial liabilities
+Lease liabilities
+
+Total Non Current Liabilities
+Current liabilities
+Trade payables
+Lease liabilities
+
+89
+
+9
+
+Other financial liabilities
+
+2,443
+
+1,919
+
+Other current liabilities
+
+272
+
+76
+
+Short term provisions
+
+11
+
+9
+
+Liabilities for current tax (net)
+
+280
+
+17
+
+Total Current liabilities
+
+9,880
+
+7,092
+
+TOTAL EQUITY AND LIABILITIES
+
+23,946
+
+16,126
+
+Q4 | 21-22 Shareholder Report
+
+11
+
+
+Condensed change in equity statement
+Equity Statement
+(In ₹ million)
+Opening balance 01 April
+2020
+Profit for the period
+
+Share capital
+
+Reserves
+
+Retained
+earnings
+
+Other
+contributions
+
+Total
+
+146
+
+6,877
+
+(164)
+
+159
+
+7,018
+
+-
+
+-
+
+3,561
+
+-
+
+3,561
+
+(54)
+
+(54)
+
+-
+
+-
+
+227
+
+Other comprehensive
+income
+Issue of equity shares
+
+7
+
+220
+
+Shares bought back
+
+(17)
+
+(1,645)
+
+-
+
+-
+
+(1,662)
+
+Dividend declared
+
+-
+
+-
+
+(136)
+
+-
+
+(136)
+
+Others
+
+-
+
+-
+
+-
+
+(23)
+
+(23)
+
+Closing balance 31 March
+2021
+
+136
+
+5,452
+
+3,261
+
+82
+
+8,931
+
+Opening balance 01 April
+2021
+
+136
+
+5,452
+
+3,261
+
+82
+
+8,931
+
+Profit for the period
+
+-
+
+-
+
+5,393
+
+-
+
+5,393
+
+Other comprehensive
+income
+
+-
+
+-
+
+-
+
+69
+
+69
+
+Issue of equity shares
+
+1
+
+10
+
+-
+
+-
+
+11
+
+Shares bought back
+
+(1)
+
+(819)
+
+-
+
+-
+
+(820)
+
+(134)
+
+-
+
+(134)
+
+91
+
+91
+
+242
+
+13,540
+
+Dividend declared
+Others
+Closing balance 31 March
+2022
+
+-
+
+-
+
+136
+
+4,643
+
+Q4 | 21-22 Shareholder Report
+
+8,519
+
+12
+
+
+Condensed Statement of Cash Flow
+Cash flow
+(In ₹ million)
+
+Q4 21-22
+
+Q4 20-21
+
+21-22
+
+20-21
+
+Cash flow before changes in working capital
+
+1,907
+
+1,328
+
+7,249
+
+4,381
+
+Changes in working capital
+
+(675)
+
+657
+
+(1,220)
+
+1,790
+
+Cash generated from operations
+
+1,232
+
+1,985
+
+6,029
+
+6,171
+
+Taxes
+
+(516)
+
+(561)
+
+(1,165)
+
+(561)
+
+Cash flow from operating activities
+
+716
+
+1,424
+
+4,864
+
+5,610
+
+Net investments in tangible and intangible assets
+
+(272)
+
+(63)
+
+(616)
+
+(319)
+
+Interest and other income received
+
+7
+
+61
+
+107
+
+220
+
+Movement in other cash balances
+
+(600)
+
+-
+
+(600)
+
+-
+
+Cash flow from investing activities
+
+(865)
+
+(2)
+
+(1,109)
+
+(99)
+
+Issue of shares
+
+-
+
+(17)
+
+11
+
+184
+
+Buyback of shares
+
+-
+
+(2)
+
+(818)
+
+(1,661)
+
+Dividend paid during the year
+
+-
+
+-
+
+(135)
+
+(136)
+
+Payment and Interest paid on lease liabilities
+
+(20)
+
+(55)
+
+(32)
+
+(63)
+
+Cash flow from financing activities
+
+(20)
+
+(74)
+
+(975)
+
+(1,676)
+
+Cash flow for the period
+
+(169)
+
+1,348
+
+2,780
+
+3,835
+
+Cash and cash equivalents at the beginning of period
+
+8,791
+
+4,493
+
+5,841
+
+2,006
+
+Cash and cash equivalents
+
+8,622
+
+5,841
+
+8,622
+
+5,841
+
+Fixed deposits having maturity greater than 12 months
+Cash and cash equivalents closing balance
+
+600
+
+-
+
+600
+
+-
+
+9,222
+
+5,841
+
+9,222
+
+5,841
+
+Key Ratios
+Key financial ratios
+
+Q4
+19-20
+
+Q1
+20-21
+
+Q2
+20-21
+
+Q3
+20-21
+
+Q4
+20-21
+
+Q1
+20-21
+
+Q2
+20-22
+
+Q3
+21-22
+
+Q4
+21-22
+
+Rule of 40
+
+75.4%
+
+31.9%
+
+36.4%
+
+40.7%
+
+44.9%
+
+60.0%
+
+65.5%
+
+58.2%
+
+53.1%
+
+Revenue growth
+
+64.2%
+
+15.5%
+
+19.7%
+
+21.3%
+
+24.2%
+
+38.0%
+
+44.3%
+
+35.3%
+
+31.5%
+
+Gross margin %
+
+21.4%
+
+23.1%
+
+23.0%
+
+24.6%
+
+27.3%
+
+27.7%
+
+27.4%
+
+29.5%
+
+28.5%
+
+EBITDA margin %
+
+11.2%
+
+16.4%
+
+16.7%
+
+19.4%
+
+20.7%
+
+21.5%
+
+21.2%
+
+22.9%
+
+21.6%
+
+EBIT margin %
+
+-
+
+13.9%
+
+15.0%
+
+18.0%
+
+19.2%
+
+20.0%
+
+20.0%
+
+21.7%
+
+20.4%
+
+Net profit margin %
+
+-
+
+17.3%
+
+14.0%
+
+14.3%
+
+15.8%
+
+16.7%
+
+16.2%
+
+17.9%
+
+16.5%
+
+(968)
+
+250
+
+1,534
+
+2,147
+
+1,361
+
+1,285
+
+2,217
+
+302
+
+444
+
+Day sales outstanding
+
+60
+
+59
+
+59
+
+60
+
+58
+
+58
+
+48
+
+54
+
+59
+
+ROCE (Including CCE)
+
+(25.0%)
+
+31.0%
+
+42.0%
+
+47.0%
+
+46.0%
+
+50.0%
+
+54.0%
+
+51%
+
+47%
+
+ROCE (excluding CCE)
+
+(35.8%)
+
+44.8%
+
+63.1%
+
+101.0%
+
+129.0%
+
+169.0%
+
+247.0%
+
+170%
+
+141.0%
+
+Free cash flow
+
+Q4 | 21-22 Shareholder Report
+
+13
+
+
+Equity Capital
+Tanla is listed on two national exchanges, the NSE and BSE and included in prestigious indices such as the Nifty 500, BSE 500, Nifty Digital
+Index, Nifty Alpha 50, FTSE Russell and MSCI.
+
+Share capital
+The Company has only one class of shares - equity shares of par value of ₹1/- each. The authorized share capital of the Company is
+20,00,00,000 equity shares. As on March 31, 2022, paid-up share capital was ₹ 135.7 million.
+
+Shareholders
+As of 31 March 2022, Company has about 130,040 shareholders as compared to 61,586 shareholders as on 31 March 2021. Promoters and
+employees hold 49.3% of the total equity. Institutional investors (FII and DII) have increased from 17.6% to 18.3% over the past twelve months.
+
+Shareholder Distribution by Category
+Movement in shareholder pattern for last five quarters
+
+Shareholder category
+
+31-Mar-21
+
+30-Jun-21
+
+30-Sep-21
+
+31-Dec-21
+
+31-Mar-22
+
+Promoters
+
+41.2%
+
+42.3%
+
+42.5%
+
+43.7%
+
+43.7%
+
+Employees
+
+6.4%
+
+5.4%
+
+5.9%
+
+6.0%
+
+5.6%
+
+Retail
+
+34.7%
+
+34.1%
+
+32.9%
+
+32.2%
+
+32.2%
+
+FII
+
+17.1%
+
+16.5%
+
+16.8%
+
+15.3%
+
+15.3%
+
+DII
+
+0.6%
+
+1.8%
+
+1.9%
+
+2.8%
+
+3.0%
+
+Total
+
+100.0%
+
+100.0%
+
+100.0%
+
+100.0%
+
+100%
+
+Q4 | 21-22 Shareholder Report
+
+14
+
+

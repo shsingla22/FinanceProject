@@ -1,0 +1,1369 @@
+INDGN/SE/2025-26/21
+30 May 2025
+BSE Limited,
+
+National Stock Exchange of India Limited
+
+Phiroze Jeejeebhoy Towers,
+
+Exchange Plaza, C-1, Block G,
+
+Dalal Street,
+
+Bandra Kurla Complex, Bandra (E),
+
+Mumbai- 400001, India.
+
+Mumbai – 400 051, India.
+
+Scrip Code: 544172
+
+Trading symbol: INDGN
+
+Dear Sir / Madam,
+Subject: Annual Report for FY 2024-25 and Notice convening the Annual General Meeting (‘AGM’)
+In continuation of our intimation dated May 27, 2025, the 27th AGM of the Company will be held on Thursday, June 26, 2025,
+at 04:30 p.m. IST through Video Conferencing (‘VC’)/ Other Audio Visual Means (‘OAVM’), in accordance with relevant circulars
+issued by the Ministry of Corporate Affairs and the Securities and Exchange Board of India (‘SEBI’).
+Pursuant to Regulation 34(1) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed
+the Annual Report including the Notice convening the AGM and other Statutory Reports for the Financial Year 2024-25, which
+is being sent through electronic mode to those Members whose e-mail IDs are registered with the Company/Registrar & Share
+Transfer Agent (‘RTA’)/Depository Participant(s) (‘DPs’).
+Further, in accordance with the Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has initiated sending a letter
+to the Shareholders whose e-mail IDs are not registered with the Company/RTA/DPs, providing a web-link from where the
+Annual Report can be accessed on the website of the Company.
+The Annual Report containing the Notice of the AGM is also available on the website of the Company at
+https://ir.indegene.com/en/investor-relations/annual-general-meeting/
+This is for your information and records.
+Yours Sincerely,
+For Indegene Limited
+
+Srishti
+Ramesh
+Kaushik
+
+Digitally signed by
+Srishti Ramesh
+Kaushik
+Date: 2025.05.30
+10:35:46 +05'30'
+
+Srishti Ramesh Kaushik
+Company Secretary and Compliance Officer
+Encl: A/a
+
+Indegene Limited
+Third Floor, Aspen G-4 Block, Manyata Embassy
+Business Park (SEZ), Outer Ring Road, Nagawara,
+Bengaluru- 560 045, Karnataka, India
+Phone: +91 80 4674 4567, +91 80 4644 7777
+www.indegene.com
+CIN: L73100KA1998PLC102040
+
+
+T U NE O U T
+
+AI Noise
+
+T U NE I N
+
+AI Nuance
+Annual Report FY 2024-25
+
+
+Tune Out AI Noise.
+Tune In AI Nuance.
+In a world increasingly powered by
+Artificial Intelligence (AI), it is difficult to
+separate the signal from the noise. The
+focus often becomes performative rather
+than purposeful.
+Separation of the signal from the noise
+is important especially in life sciences,
+where context and precision are crucial to
+deliver impact. Every insight, process, and
+decision can influence lives.
+That’s why you need nuance.
+Blending our domain expertise with
+digital-first, AI-driven approaches, we
+solve some of the most complex problems
+of the life sciences industry.
+Because, at Indegene, we don’t just use AI
+– we apply it mindfully to maximize impact
+and unlock breakthroughs that truly
+transform patient care and outcomes.
+
+
+Contents
+
+Company Overview
+10
+
+About Indegene
+
+14
+
+Our Journey
+
+16
+
+Key Differentiators
+
+20
+
+Our Offerings
+
+Strategic Overview
+28
+
+Message from the Chairman and CEO
+
+30
+
+Performance Highlights
+
+34
+
+Awards and Recognition
+
+36
+
+Our AI-First Approach
+
+People and Community
+40
+
+People Excellence
+
+44
+
+Indegene’s Approach to ESG
+
+46
+
+Board of Directors
+
+Statutory Reports
+52	Management Discussion
+and Analysis
+57
+
+Notice
+
+74
+
+Board’s Report
+
+114 Corporate Governance Report
+145	Business Responsibility and
+Sustainability Report
+
+For a concise, interactive version of the report,
+visit: https://ir.indegene.com/ar-fy-2024-25
+
+Financial Statements
+180 Standalone Financial Statements
+248 Consolidated Financial statements
+
+
+Indegene Limited
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statement
+
+AI: A Generational Opportunity
+The early 2020s marked a turning point for generative AI (GenAI), moving from
+academic research to one of the most transformative technologies. What began
+as experimentation has rapidly matured into practical, high-value applications.
+At the center of this shift are foundational Large Language Models (LLMs) – a
+leap beyond narrow, task-specific AI. Further, with the release of GPT-3 in 2020,
+the world witnessed the scale and potential of LLMs to mimic human language.
+By 2022, ChatGPT showcased the ability of GenAI to engage in nuanced
+conversations, generate creative content, and perform knowledge-intensive tasks,
+sparking global interest.
+
+Indegene’s AI Journey
+Our engagement with AI began much earlier, well before GenAI became a
+mainstream theme. Positioned at the intersection of healthcare and technology, we
+have consistently embedded Artificial Intelligence (AI), Machine Learning (ML) and
+Natural Language Processing (NLP) across our solutions and services to enhance
+efficiency, accuracy, and impact.
+Our suite of NEXT platforms have been delivering value across life sciences
+workstreams. For example, our modular content solutions leverage AI to improve the
+effectiveness and efficiency of pharma content all through the content supply chain from content origination to production, evolution, adaptation and deployment. The
+NEXT MLR Review Automation platform substantially reduces the effort and time
+for medical and regulatory review of scientific content. Invisage™, our AI-powered
+hybrid omnichannel sales and marketing platform, optimizes go-to-market strategies
+and improves RoI. Our NEXT Adverse Event Management platform uses AI to quickly
+and accurately process reports of side effects from medicines – helping pharma
+teams respond faster, stay compliant, and put patient well-being first.
+
+04
+
+Across our broad spectrum of offerings, AI supports pattern
+recognition, summarization, translation, and automated tagging,
+enabling domain experts to focus on higher-value tasks. As
+GenAI became mainstream in 2023, we explored its potential and
+steadily embraced it. Through active experimentation and real-time
+deployment, we deepened our understanding, focusing on driving
+meaningful RoI.
+
+Annual Report 2024-25
+
+05
+
+
+Indegene Limited
+
+Corporate Overview
+
+Our Approach to GenAI
+
+GenAI-First Product Portfolio
+
+Our GenAI framework is aimed at deploying GenAI purposefully across key life sciences functions –
+Commercial, Medical, Regulatory, and Safety.
+
+We have adopted a GenAI-first mindset across our product
+development. Our offerings include:
+Content
+	
+Super App: A unified platform for the
+creation, production, localization, and personalization
+of commercial content, accelerating speed-to-market
+while ensuring compliance
+
+To this effect, we have developed a
+focused, four-pillar approach
+
+MLR
+	
+Automation: A reimagined Medical-LegalRegulatory (MLR) review process, enabling rapid,
+GenAI-powered content evaluation, adaptation
+and approval
+Platform over point
+solutions: Managing
+multiple siloed AI tools
+creates complexity.
+A platform-based
+approach ensures
+governance,
+integration, and scale
+
+End-to-end
+reimagination: Real
+RoI comes from
+reengineering entire
+workflows with GenAI
+at the core – driving
+efficiency, speed, and
+intelligence across
+the process
+
+Over the years, we have built deep capabilities in AI, ML and
+NLP – embedding these technologies into our platforms to drive
+automation and outcomes.
+With the shift from traditional AI to generative and agentic
+AI, we have accelerated investments to align with the new
+paradigm. We restructured our product and engineering teams
+in line with GenAI’s evolution. A dedicated group monitors
+changes across the GenAI ecosystem – testing emerging
+tools, refining models, and making them available for seamless
+integration across our solutions.
+Our first major investment in GenAI was the SME Workbench
+– a no-code platform that enables domain experts to build,
+test, and launch GenAI use cases independently. It accelerated
+adoption internally and provided clients with a template to scale
+GenAI across use cases. By 2024, the SME Workbench proved
+instrumental in supporting multiple organizations in setting up
+their own GenAI Centers of Excellence (CoEs).
+
+06
+
+SME-driven
+innovation:
+Engineers alone
+cannot contextualize
+GenAI for life
+sciences. Domain
+experts must be
+empowered to lead the
+development, ensuring
+accurate output
+
+LLM-agnostic
+architecture: We
+future-proof solutions
+by decoupling from
+specific models,
+allowing seamless
+transitions as
+the technology
+ecosystem evolves
+
+Medical
+	
+Writing Platform: A GenAI-native solution
+that automates first-draft creation of regulatory
+documents, boosting both quality and efficiency,
+with medical writers focusing on validation
+and nuance
+We also integrated GenAI into our existing services
+across content creation, pharmacovigilance, regulatory
+writing, medical affairs, and analytics. From generating
+avatars and podcasts to improving literature surveillance
+and adverse event detection, our solutions deliver
+impactful outcomes, enabling life sciences companies to
+lead in a GenAI-enabled world.
+
+Statutory Reports
+
+Financial Statement
+
+Cortex: Our GenAI Platform Purpose-Built
+for Life Sciences
+The cornerstone of our GenAI vision is Cortex – a fully
+verticalized, modular GenAI platform built for the life
+sciences industry. Launched in FY 2024-25, Cortex enables
+domain experts to codify knowledge using a natural
+language interface, eliminating reliance on engineering
+teams. It also enables them to develop multiple agents and
+workflows that integrate with enterprise systems, leading to
+rapid development, accelerated scale up, reliable outcomes
+and better RoI.
+
+Key Features of Cortex
+Knowledge Engineering Interface: Embeds 25+ years
+of domain expertise into reusable knowledge graphs
+via a no-code, natural language interface
+LLM-Agnostic AI Agents: Modular agents that
+work across LLMs and evolve with advances in
+the ecosystem
+Multi-Agent Orchestration: Enables configurable,
+use case-specific AI workflows with seamless
+enterprise integration
+Model Context Protocol (MCP): Supports agent
+interoperability and frictionless integration into client
+IT environments
+Secure implementation: Handles proprietary data
+with strict separation and zero cross-pollination
+Cortex is not just another GenAI tool – it is a platform
+powered by deep healthcare domain knowledge and
+designed for scale, governance, and precision. It empowers
+domain experts to drive GenAI development. By separating
+business logic from model dependency, Cortex ensures
+reliability, flexibility and rapid contextualization to the
+nuances required to drive business outcomes.
+We meaningfully deploy Cortex and Cortex-based use
+cases across client ecosystems, enabling rapid innovation
+and value delivery. Our focus is to expand use cases
+and enhance GenAI integration across the life sciences
+value chain.
+
+Annual Report 2024-25
+
+07
+
+
+Company
+Overview
+
+10-13 About Indegene
+14-15 Our Journey
+16-19 Key Differentiators
+20-25 Our Offerings
+
+
+Indegene Limited
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statement
+
+ABOUT INDEGENE
+
+A Digital-First, Life Sciences
+Commercialization Company
+Indegene Limited (BSE: 544172, NSE: INDGN) is a digital-first life
+sciences commercialization company, enabling biopharmaceutical,
+emerging biotech, and medical device companies to develop, launch,
+and scale the impact of their products with greater speed, precision, and
+efficiency. As a specialized company, we combine healthcare domain
+expertise, fit-for-purpose technology, and an agile operating model to
+solve the most complex problems in the healthcare industry.
+
+We operate at the intersection of healthcare and technology
+
+Healthcare
+market understanding
+
+Digital-first approach
+Proprietary tools
+and platform
+
+In-depth
+domain knowledge
+R
+
+Navigating
+regulatory landscape
+Medical content
+know-how
+
+Healthcare
+Expertise
+
+Tech-Led Delivery
+and Digital
+Capabilities
+
+Digital transformation
+Advanced
+analytics capabilities
+
+Our Purpose
+To enable healthcare organizations be
+future-ready
+
+Our Vision
+With over two decades of expertise
+and a robust technology backbone,
+we deliver tailored solutions across
+the commercialization value chain. Our
+integrated portfolio spans commercial,
+medical, regulatory, and R&D / Clinical
+operations of life sciences companies.
+
+10
+
+To be the trusted par tner to
+healthcare organizations for improved
+health outcomes
+
+Our Values
+Trust
+
+Innovation
+
+Empathy
+
+Collaboration
+
+Annual Report 2024-25
+
+11
+
+
+Indegene Limited
+
+Corporate Overview
+
+We Provide Capabilities and Expertise Across the Commercialization Value Chain
+Strategy
+R&D / Clinical
+
+Medical & Regulatory
+Affairs, Pharmacovigilance
+
+Sales and Marketing
+
+Transform clinical trials by
+unlocking real-time patient
+insights, accelerating patient
+recruitment and enhancing data
+management to deliver innovative
+therapies faster
+
+Communicate scientific
+information effectively, improve
+regulatory compliance, and
+manage safety operations
+efficiently across the enterprise
+
+Build and connect brand strategy
+to omnichannel HCP and patient
+engagement using data and
+analytics across the enterprise
+and for specific brands
+
+Cambridge, UK
+Toronto, Canada
+Princeton, USA
+
+28%
+
+Others
+
+Enterprise
+Medical Solutions
+
+London, UK
+
+Frankfurt, Germany
+Binningen, Switzerland
+
+Madrid, Spain
+
+Shanghai, China
+
+Durham, USA
+
+Los Angeles, USA
+
+Tokyo, Japan
+
+Oxford, USA
+Guadalajara, Mexico
+
+4%
+
+Financial Statement
+
+Our Global Delivery Model
+
+Cork, Ireland
+
+Data, Analytics, Technology
+
+Statutory Reports
+
+56%
+
+Enterprise
+Commercial Solutions
+
+12%
+
+Omnichannel
+Activation Solutions
+
+Mumbai, India
+
+Hyderabad, India
+
+Bengaluru, India (2)
+
+Singapore
+
+Operations Hubs
+
+Offices
+
+Map not to scale. For illustrative purposes only.
+
+12
+
+5,000+
+
+19
+
+73
+
+20/20
+
+Employees
+
+Global Offices
+
+Active Clients
+
+Top Global Biopharma
+Companies Served
+
+65.5%
+
+41
+
+16.6%
+
+Revenue From
+Top 20 Global
+Biopharma
+Companies
+
+Clients With
+US$ 1 Million+
+Revenue
+
+Voluntary
+Attrition (LTM)
+
+North America
+
+Europe
+
+Revenue Contribution
+
+Revenue Contribution
+
+70.1%
+
+26.8%
+
+India
+
+Rest of the World
+
+Revenue Contribution
+
+Revenue Contribution
+
+0.7%
+
+2.4%
+
+Annual Report 2024-25
+
+13
+
+
+Indegene Limited
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statement
+
+OUR JOURNEY
+
+Key Milestones
+1998
+
+2000
+
+2001
+
+2003
+
+2004
+
+2005
+
+2006
+
+Indegene founded
+
+Introduced medical education services
+to Indian pharmaceutical companies
+
+Recognized by Lancet as the most
+credible source of specialized medical
+information in India
+
+Made a successful entry into
+sales training through launch
+of e-learning platform in
+diabetes across S.E. Asia
+
+Incorporated 100%
+subsidiaries in
+the United States
+and Singapore
+
+Nadathur Investments
+invested in Indegene
+
+Ramped up operations
+in Southeast Asia
+
+Set up operations in the
+United States
+
+Acquired MedCases,
+a medical e-learning
+solutions company in
+the United States
+
+Launched Indegene Mobile Health
+System (IMHS) for medical doctors to
+easily access licensed medical content
+via PalmPilots
+
+Selected by WHO as their partner to
+implement a nationwide healthcare
+information project
+
+Acquired Medsn, a pharma
+sales training company in
+the United States
+
+2017
+
+2016
+
+2015
+
+2013
+
+2012
+
+2011
+
+2010
+
+2007
+
+Introduced
+Clinical services
+
+Acquired Skura Technologies
+to expand omnichannel and
+commercial solutions
+
+Acquired SmartCare,
+a population health
+analytics platform
+
+Acquired Total Therapeutic
+Management (TTM),
+a healthcare quality
+improvement and clinician
+engagement company
+
+Introduced Regulatory
+Affairs and Safety services
+
+Launched Analytics services
+
+Built China Operation Center
+at Shanghai and Dalian
+
+Kicked off operations
+in Europe
+
+Acquired Encima to
+strengthen omnichannel
+analytics capabilities
+
+Acquired Aptilon, a
+customer engagement
+technology company
+
+Received ISO
+9001 and ISO
+27001 certifications
+Launched Medical
+Affairs services
+
+Introduced next-generation,
+fully integrated product
+commercialization solutions
+Acquired Wincere to
+strengthen footprint in R&D
+and Medical offerings for
+life sciences
+
+2019
+
+2020
+
+2021
+
+2022
+
+2023
+
+2024
+
+2025
+
+Acquired DT Associates,
+a digital transformation
+and customer experience
+consulting firm in the UK
+
+Set up operations
+in Japan
+
+The Carlyle Group and Brighton
+Park Capital invested US$ 200
+million in Indegene
+
+Acquired CultHealth, a
+full-service healthcare
+marketing agency to elevate
+brand experience
+
+Opened strategic center
+in Germany
+
+Set up a new global delivery
+center in Hyderabad
+
+Acquired MJL Life Sciences to expand
+healthcare communications in the UK
+
+Acquired Trilogy Writing &
+Consulting GmbH, a medical
+writing consultancy
+
+Launched a new entity in Spain
+
+Launched Indegene Digital
+Summit, a flagship thought
+leadership event
+
+Indegene refreshed its brand to
+align with its purpose - To enable
+healthcare organizations be
+future-ready
+Strengthened pricing,
+reimbursement and market access
+capabilities with MME acquisition
+
+14
+
+Opened a new center in London
+
+Indegene listed on NSE
+and BSE
+
+Annual Report 2024-25
+
+15
+
+
+Indegene Limited
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statement
+
+K E Y D I F F E R E N T I AT O R S
+
+Strengths in an
+AI-Powered Era
+Indegene enjoys a differentiated positioning as a digital-first
+commercialization and transformation partner to the life sciences
+industry. This stems from a combination of strong attributes cultivated
+over the years - deep domain expertise, a technology-first mindset,
+trusted customer relationships, and an agile operating model. As the
+industry evolves, we continue to bolster our strengths, infusing AI into
+our solutions and driving operational excellence to create sustained
+value for stakeholders.
+
+Advanced capabilities in AI/ML,
+Natural Language Processing (NLP),
+and data analytics, seamlessly
+embed into every stage of the
+commercialization journey to enhance
+effectiveness and efficiency
+
+Comprehensive suite of
+NEXT-branded proprietary
+tools and platforms automate
+workflows, enhance
+efficiency and quality across
+R&D, regulatory, medical, and
+commercialization processes
+of life sciences companies
+
+GenAI Workbench is a collaborative
+environment that contextualizes
+GenAI for real-world business
+applications in life sciences and
+rapidly integrates it across our NEXT
+platform ecosystem
+
+Robust AI-Led
+Technology Portfolio
+
+Dedicated team of
+600+ individuals
+work on nextgeneration
+digital technologies
+
+Cortex, launched
+in FY 2024-25, is a
+fit-for-purpose GenAI
+platform, empowering
+life sciences domain
+experts to build
+scalable, secure, and
+adaptable AI solutions
+
+Trusted Client Relationships
+Deep Domain Expertise
+Deep knowledge and understanding of the end-to-end
+journey of the drug (from research lab to the market)
+enables us to organize and interpret scientific and
+clinical data, navigate a complex regulatory environment,
+and craft accurate, relevant content for healthcare
+professionals (HCPs), patients, and payers.
+
+We have long-standing relationships with some of the
+world’s largest and most respected biopharmaceutical
+companies, including the world’s top 20 by revenue, as well
+as a growing base of mid-sized pharma, emerging biotech,
+and medical device organizations
+
+We enjoy high client stickiness and retention as solutions
+are embedded in client workflows, maximizing outcomes
+Healthcare domain expertise supports modernization
+and digitization of life sciences commercialization
+functions, helping clients to optimize sales and
+marketing costs, personalize omnichannel customer
+experiences, and improve outcomes in clinical trials and
+regulatory submissions
+
+Our land-and-expand strategy is aimed at broadening the
+range of solutions/services across clients’ commercialization
+processes through consulting, up-selling and cross-selling
+
+No. of Million $ Clients
+23.8% of our delivery employees possess healthcarerelated qualifications and expertise, including MD,
+MBBS, PhD, BDS, MPharm, and BPharm degrees
+
+16
+
+> US$
+25 million
+
+2
+
+US$ 1025 million
+
+8
+
+US$
+1-10 million
+
+31
+
+Annual Report 2024-25
+
+17
+
+
+Indegene Limited
+
+Client Concentration (Revenue Contribution)
+Top Client
+
+Top 5 Clients
+
+Top 10 Clients
+
+Top 20 Clients
+
+13.5%
+
+40.0%
+
+57.1%
+
+77.8%
+
+Track Record of Successful and Valueaccretive Acquisitions
+We have a track record of successful acquisitions,
+leading to strong synergies – expanded client networks,
+enhanced solutions, complementary capabilities, access to
+cutting-edge technologies and large global / multinational
+talent pools
+
+14
+
+Acquisitions to date
+
+Experienced and Globally Diverse
+Management Team
+	We have a highly experienced senior
+management team with strong backgrounds in
+healthcare, marketing, and technology, having
+held pivotal roles across the industry
+	With leadership presence across India, the
+US and Europe, the team brings valuable
+insights into life sciences, digital transformation,
+and marketing
+	Our diverse talent pool across 22 nationalities
+serves clients across geographies, supported
+by a culture rooted in people excellence and
+employee-friendly policies
+
+18
+
+Flexibility in delivery and
+revenue model
+
+Two Delivery Models
+
+Two Revenue Models
+
+1.	Enterprise-wide Centers
+of Excellence (CoEs)
+
+1. Resource utilization
+with fixed price /
+unitized billing
+
+	
+Technology-enabled
+CoEs staffed with
+domain experts and
+GenAI agents, delivering
+integrated, multi-year,
+global solutions across
+the commercialization
+value chain
+2.	Digital Omnichannel
+Activation
+	Powered by our NEXT
+Omnichannel Commercial
+Intelligence and Invisage TM
+platforms, these solutions
+enable HCP profiling
+and hyper-personalized
+marketing campaigns to
+engage with HCPs and
+patients on behalf of life
+sciences companies
+
+2. Outcome-based
+pricing for select
+Omnichannel
+Activation Solutions
+
+
+Indegene Limited
+
+OUR OFFERINGS
+
+Tailored Solutions for
+Transformative Impact
+Our solutions, underpinned by our deep life science domain expertise
+and advanced AI technologies, are purpose-built to address the evolving
+complexities of the life sciences ecosystem. Across the life sciences
+value chain (from research lab to market), we deliver scaled outcomes –
+efficiency, and effectiveness, and enable our clients to stay ahead in an
+increasingly dynamic world.
+Enterprise Commercial Solutions
+
+Enterprise Medical Solutions
+
+Sales and marketing (commercial operations) account for the largest share
+of operational spend in the life sciences industry. Yet, they are:
+
+Life sciences companies face several challenges in their medical and regulatory
+operations. On the one hand, the volume, variety and velocity of scientific
+content that needs to be developed has increased manifold. On the other hand,
+expectations of external stakeholders – HCPs, patients and payers – about how
+life sciences companies address their education and information needs have
+evolved quite significantly. In addition, medical and regulatory teams in life sciences
+companies are confronted with rising volumes of adverse event reports and
+complex, dynamic regulations. Traditional approaches are often:
+
+Unscalable for hyper-personalizing content,
+campaigns and experiences across the enterprise
+
+Inflexible in adapting content supply chains at a
+global and local level
+
+Siloed to unlock value from data and enable faster
+speed-to-customer insights
+
+Our Enterprise Commercial Solutions enable
+clients to transform their sales and marketing
+operations with a blend of customer experience
+design, technology-led solutions, and digital
+execution capabilities. We design, deploy, and
+measure personalized marketing campaigns,
+develop global and local commercial content and
+hence deliver superior outcomes and experiences
+for HCPs and patients. Our solutions leverage
+proprietary NLP and GenAI-based tools and
+platforms for improving quality and efficiency.
+Further, by integrating our creative content
+capabilities with GenAI and an agentic workforce,
+we are at the forefront of automating derivative
+content production and creative operations and
+hence transforming agency operations in the life
+sciences industry.
+
+Solutions
+
+20
+
+Suboptimal in adapting to changing expectations of scientific
+and medical content
+Not adequate to personalize stakeholder experiences
+Challenged in keeping pace with rapidly evolving
+regulatory requirements
+Not scalable to manage growing volume of adverse event cases
+
+We help overcome these challenges
+by establishing CoEs, comprising
+multidisciplinary teams to consolidate
+large-scale regulatory and medical
+operations. These teams work
+seamlessly with our suite of NEXT
+platforms and GenAI agents to
+deliver speed, quality and efficiency
+in medical writing, medical review
+of content and adverse event
+processing and reporting. Further,
+we are at the forefront of enabling
+medical teams of clients to integrate
+content, campaign operations and
+analytics for omnichannel medical
+programs targeted at HCPs. Our CoEs
+drive consistency, efficiency, and
+compliance while enabling our clients
+to stay ahead in a fast-evolving global
+healthcare environment.
+
+Solutions
+
+Strategy and
+Consulting Services
+
+Patient
+Services
+
+Marketing
+Operations
+
+Technology
+Transformation
+
+Data and
+Analytics
+
+Creative and
+Content Services
+
+56%
+Revenue Contribution
+
+Material Review,
+Operations
+and Compliance
+
+Medical Information
+and Communication
+
+Pricing and
+Market Access
+
+Medical Writing
+
+Regulatory Affairs
+
+Learning and
+Development
+
+Health Economics and
+Outcomes Research (HEOR)
+
+Omnichannel
+Medical Strategy
+
+Safety and
+Pharmacovigilance
+
+28%
+Revenue Contribution
+
+Annual Report 2024-25
+
+21
+
+
+Indegene Limited
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statement
+
+Omnichannel Activation Solutions
+
+Others
+
+The traditional, go-to-market model in life sciences is facing growing limitations. With the proliferation of multiple channels of communication,
+including digital, such as web, social media, mobile, etc., HCPs increasingly prefer hybrid engagement models. For decades, life sciences
+companies relied on their field sales and medical personnel to engage with HCPs. In the new reality of omnichannel engagement, companies
+are challenged by:
+
+The future success of pharma companies relies heavily on the effectiveness with which they are able to discover new products,
+successfully complete clinical trials and then get regulatory approval to market these therapies. The effectiveness of clinical
+development (i.e., the speed and success with which clinical trials can be completed) relies on how quickly patients can be recruited
+to become subjects in a clinical trial, the speed with which the clinical data can be analyzed and the same be submitted to regulatory
+agencies for approval. Traditional clinical operations in life sciences remain heavily reliant on paper-based processes resulting in
+slower than desired patient recruitment, human-intensive effort in managing clinical data and delays in submission.
+
+Siloed approaches to customer engagement, medical
+affairs and sales and marketing, leading to fragmented
+and suboptimal customer experiences
+Inadequate data integration across customer touchpoints
+leading to poor omnichannel targeting, segmentation
+and personalization
+Lack of real-time content and campaign analytics
+resulting in lack of responsiveness to customer needs
+and preferences
+
+Solutions
+Invisage™
+
+Digital
+Rep Equivalence
+
+Customer
+Experience Journeys
+
+12%
+Revenue Contribution
+
+22
+
+Omnichannel
+Medical Strategy
+
+Omnichannel
+Workshops
+
+We help life sciences companies bridge this gap
+by leveraging digital technologies, data-driven
+insights, and omnichannel platforms to execute on
+last-mile engagement and marketing of products to
+HCPs. Enabled by our technology platforms such
+as Invisage™, our AI-powered, hybrid, omnichannel
+platform and Digital Rep Equivalence, our
+proprietary digital engagement model, we design,
+execute, and continuously optimize digital go-tomarket strategies using channels such as email,
+social media, virtual representatives, to personalize
+content journeys. Through real-time analytics and
+campaign adaptability, we help clients achieve
+deeper reach and more meaningful engagement
+with physicians, at scale and with precision.
+Through CultHealth, we offer full-service Agency
+of Record (AOR) capabilities, crafting customized
+strategies and creative campaigns that forge
+meaningful connections between brands and their
+audiences. Our award-winning work spans Direct
+To Consumer (DTC) and social media campaigns,
+innovative mobile Customer Relationship
+Management (CRM) programs, and immersive
+experiential marketing designed for both physicians
+and patients, helping elevate brand impact and
+engagement across channels.
+
+Our Enterprise Clinical Solutions are designed to modernize and streamline clinical operations. We enable efficiency across the drug
+development lifecycle through:
+
+Digitally-enabled patient recruitment that
+leverages data-driven targeting
+
+Consulting services to
+assist clients in their digital
+transformation journey to
+improve customer experience
+
+End-to-end clinical data management to ensure
+quality and compliance
+
+Solutions
+Clinical
+Trials Design
+
+Patient
+Recruitment
+
+Clinical
+Data Management
+
+Trial Management
+and Conduct
+
+Real World
+Evidence Generation
+
+Consulting
+Services
+
+4%
+Revenue Contribution
+
+
+Indegene Limited
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statement
+
+Reimagining Outcomes with GenAI
+
+Success Stories
+
+Industries We Serve
+Biopharma
+
+Medical Devices
+
+Emerging Biotech
+
+Revenue Contribution By Industry
+
+2.6%
+
+2.3%
+
+1.1%
+
+GenAI scales hyper-realistic, personalized
+digital content
+
+GenAI simplifies SRD content extraction
+
+Accurate, multi-lingual, local content at scale was key
+to our client’s stakeholder engagement. Our GenAIpowered solution created hyper-realistic avatars
+with advanced speech and lip-sync capabilities that
+feel authentic and culturally-appropriate for key
+European markets.
+
+Our client struggled to extract coherent information
+from Standard Response Documents (SRDs). We
+created a model, validated by Subject Matter Experts
+(SMEs) that automatically extracted and summarized
+information across asset types.
+
+Outcomes
+
+Outcomes
+
+32%
+
+95%
+
+200
+
+55%
+
+Efficiency
+
+94%
+
+Personalized Videos
+Biopharma
+
+Medical Devices
+
+Emerging Biotech
+
+Others
+
+Accuracy
+
+Lower Manual Effort
+
+

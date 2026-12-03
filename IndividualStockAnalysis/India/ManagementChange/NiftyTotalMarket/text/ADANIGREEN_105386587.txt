@@ -1,0 +1,975 @@
+Date: December 27, 2022
+To
+BSE Limited
+P J Towers,
+Dalal Street,
+Mumbai – 400 001
+
+The National Stock Exchange of India Limited
+“Exchange Plaza”,
+Bandra – Kurla Complex,
+Bandra (E), Mumbai – 400 051
+
+Scrip Code: 541450
+
+Scrip Code: ADANIGREEN
+
+Dear Sir,
+Sub: Intimation under Regulation 30 of the SEBI (Listing Obligations and
+Disclosures Requirements) Regulations, 2015 – Compliance Certificate of RG I
+Please find attached herewith Compliance Certificate for the period ended
+September 30, 2022 for RG I entities (i.e. Adani Green Energy (UP) Limited,
+Parampujya Solar Energy Private Limited and Prayatna Developers Private Limited)
+comprising of solar projects of 930 MW in compliance with Note Trust Deed dated
+June 10, 2019.
+You are requested to take the same on your record.
+Thanking You
+Yours Faithfully,
+For, Adani Green Energy Limited
+signed by
+Pragnes Digitally
+Pragnesh Darji
+Date: 2022.12.27
+h Darji 13:01:09 +05'30'
+Pragnesh Darji
+Company Secretary
+
+Adani Green Energy Limited
+Adani Corporate House, Shantigram,
+Nr Vaishno Devi Circle, S G Highway
+Khodiyar, Ahmedabad 382 421
+Gujarat, India
+CIN: L40106GJ2015PLC082007
+
+Tel +91 79 2555 5555
+Fax +91 79 2555 5500
+investor.agel@adani.com
+www.adanigreenenergy.com
+
+Registered Office: Adani Corporate House, Shantigram, Nr. Vaishno Devi Circle,
+S G Highway, Khodiyar, Ahmedabad – 382 421, Gujarat, India
+
+
+COMPLIANCE CERTIFICATE
+(September 30th, 2022)
+
+RG-1 COMPRISING OF SOLAR
+PROJECTS OF 930 MW
+
+
+Contents
+Executive Summary ...................................................................................................................... 2
+Information on Compliance Certificate and Its Workings ..................................................... 7
+Computation of Operating Account Waterfall as per Note Trust Deed ........................ 8
+Summary of the Covenant ......................................................................................................9
+A. Financial Matrix ....................................................................................................................9
+A.1 Debt Service Coverage Ratio (DSCR) ..........................................................................9
+A.2 FFO to Net debt ..............................................................................................................9
+A.3 Project Life Cover Ratio (PLCR).................................................................................10
+A.4 EBIDTA from Sovereign Equivalent Counterparty .................................................10
+B. Operational Performance (CUF) .......................................................................................11
+B.1 CUF for RG 1 Period wise..............................................................................................11
+B.2 CUF for PDPL Period wise .......................................................................................... 12
+B.3 CUF for PSEPL Period wise ........................................................................................ 12
+B.4 CUF for AGEUPL Period wise ..................................................................................... 13
+C. Receivable Position............................................................................................................ 14
+C.1 Receivable Position of RG 1 Sep 22........................................................................... 14
+C.2 Receivable Position of PDPL Sep 22 ........................................................................ 15
+C.3 Receivable Position of PSEPL Sep 22 ...................................................................... 15
+C.4 Receivable Position of AGEUPL Sep 22 ................................................................... 16
+Appendix - 1 ................................................................................................................................. 18
+Annexure 1 ............................................................................................................................... 21
+Annexure 2 ...............................................................................................................................23
+Annexure 3 .............................................................................................................................. 24
+Annexure 4.............................................................................................................................. 26
+Annexure 5 ............................................................................................................................... 27
+Annexure 6.............................................................................................................................. 28
+Annexure 7 .............................................................................................................................. 30
+Appendix - 2 ................................................................................................................................. 31
+
+1
+
+
+Executive Summary
+Adani Green Energy Obligor Group (RG 1)
+420 MW of Parampujya Solar Energy Private Limited (PSEPL), 220 MW of Prayatna
+Developers Private Limited (PDPL) and 290 MW of Adani Green Energy (UP) Limited
+(AGEUPL) formed an obligor group of 930 MW i.e. RG 1.
+International Ratings: RG 1 has been rated of BB+ / Stable by Fitch, Ba2 / Stable by
+Moody’s and BB- / Stable by S&P.
+Domestic Ratings: RG 1 has been reaffirmed rating of AA / Stable by CRISIL and AA(CE)
+/ Stable by India Ratings.
+Off-takers wise EBITDA (%) (TTM 30th September 2022)
+
+Off-takers wise EBITDA %
+
+38.55%
+61.45%
+
+NTPC/SECI
+
+Others
+
+Recent Developments of AGEL
+
+1. New Capacities commissioned of 1,755 MW:
+▪ Commissioned a 390 MW wind-solar Hybrid power plant in May-22 at
+Jaisalmer, Rajasthan. This plant is the first ever wind and solar hybrid
+power generation plant in India.
+▪ Commissioned 600 MW World’s largest co-located Wind-Solar Hybrid
+power plant in Sep-22 at Jaisalmer, Rajasthan
+▪ Commissioned third wind-solar Hybrid Power Plant of 450 MW at
+Jaisalmer, Rajasthan. With this hybrid plant, AGEL now has the largest
+operational hybrid power generation capacity of 1,440 MW.
+▪ Commissioned Wind power plant of 325 MW, the largest in Madhya
+Pradesh
+
+2. International Holding Company has invested USD 500 MN in AGEL
+Abu Dhabi based International Holding Company PJSC (IHC), through its
+subsidiary, invested ~ USD 500 mn as primary capital in AGEL. This will be a longterm investment in India as the country is driving much innovation globally,
+including the green energy sector, and AGEL will play a significant role in
+
+2
+
+
+unleashing India's total green energy potential, hence, being value accretive to
+IHC. This will help AGEL deleverage the balance sheet, strengthen the credit
+rating profile thereby helping reduce the cost of capital and support future
+growth.
+
+3. Raised USD 288 mn construction facility in March-22 thereby increasing
+the construction revolver pool to USD 1.64 bn. The extended pool of
+liquidity strengthens AGEL’s strategy to fast-track the development of its
+under-construction asset portfolio.
+4. Revision in Energy Yield Assessment for RG1 Portfolio
+In last three years, the company has not achieved P-90 level of generation
+compared to Energy Yield Assessment done at the time of financing which is
+mainly due to shortfall in radiation but the EBITDA has always been above the
+projected level. However, on prudent basis the company has done the revised
+Energy Yield Assessment considering radiation factor for last three years, it is to
+be noted that considering revised CUF number, there would be no impact on
+debt sizing. International Rating Agency have assessed the same
+
+5. Other Key updates:
+•
+•
+•
+
+100% of AGEL’s operating capacity is now single-use plastic (SUP) free
+Achieved Sustainalytics ESG Risk Rating of ‘Low Risk’ with a score of 14.6,
+the best amongst key large global peers and significantly better than global
+industry average of 33.5
+Won CII’s Climate Action Program (CAP) 2.0 ‘Committed’ Award that signifies
+identification of primary risk, GHG management, targets decided and
+participatory culture at AGEL
+
+6. Adani Green raises Japanese Yen denominated Refinancing Facility Diversifies
+the funding pool to raise long-term financing:
+• AGEL through its subsidiary Adani Solar Energy AP Six Private Ltd, has raised
+JPY denominated facility to refinance its existing indebtedness.
+• The facility comprises JPY 27,954 million (c. USD 200 Mn equivalent)
+amortizing project loan facility, assessing the 16 years debt structure with
+door-to-door tenor of 10 years and average tenor of more than 8 years.
+
+3
+
+
+Financial performance
+EBIDTA Projected vs Actual
+
+EBIDTA (INR Mn)
+10,200
+9,700
+417
+9,200
+8,700
+
+417
+365
+
+8,200
+7,700
+8,490
+
+9,248
+
+8,277
+
+*Projected
+TTM Sep22
+
+Actual
+TTM Sep22
+
+*Projected FY 23
+
+7,200
+
+EBITDA
+
+VGF / GST Claim Receipt
+
+*Projected EBITDA numbers are taken from financial model.
+
+4
+
+
+Operational performance
+The summary of operational performance of RG 1 entities on aggregate basis is as
+follows:
+30.00%
+25.00%
+
+20.00%
+15.00%
+10.00%
+5.00%
+0.00%
+July'22 to Sep'22
+P50 CUF Target
+
+Apr'22 to Sep'22
+
+P75 CUF Target
+
+Oct'21 to Sep'22
+
+P90 CUF Target
+
+Actual CUF
+
+•
+
+H1 FY23 performance has been above P90 level as compared to projection.
+
+•
+
+Plant availability of RG-1 portfolio has been maintained at ~ 99%.
+
+Covenant
+RG-I on aggregate basis has achieved following ratios:
+Summary of the Covenant (Trailing 12 Months)
+Particulars
+
+Stipulated
+
+Mar-20
+
+Sep-20
+
+Mar-21
+
+Sep-21
+
+Mar-22
+
+Sep-22
+
+1.55*
+
+1.94
+
+2.05
+
+1.88
+
+1.84
+
+1.83
+
+1.76
+
+FFO / Net Debt
+(Refer Annexure: 2)
+
+6%
+
+9.87%
+
+9.71%
+
+13.32%
+
+14.97%
+
+10.68%
+
+8.13%
+
+Project Life Cover Ratio
+(PLCR) (Refer Annexure: 3)
+
+1.6
+
+1.79
+
+1.78
+
+1.81
+
+1.83
+
+1.82
+
+1.71
+
+EBIDTA from Sovereign
+Equivalent Counterparty
+(Refer Annexure: 5)
+
+55%
+
+61.50%
+
+65.90%
+
+62.21%
+
+60.82%
+
+63.62%
+
+61.45%
+
+Debt Service Coverage Ratio
+(DSCR) (Refer Annexure: 1)
+
+*for maximum distribution level
+
+5
+
+
+PPA Customers undisputed Receivable position 30th September 2022 (INR 1,977 Mn)
+91-120 Days
+6%
+
+61-90 Days
+2%
+
+121-180 Days
+4%
+> 180 Days
+15%
+
+0-60 Days
+73%
+
+0-60 Days
+
+61-90 Days
+
+91-120 Days
+
+121-180 Days
+
+> 180 Days
+
+(*) excluding disputed receivable of INR 267 Mn
+
+In RG-1 portfolio, all the off-takers i.e SECI, NTPC, UPPCL, PSPCL and major Karnataka
+Discoms are generally making the payments of the invoices within estimated period of
+3 months from the due date.
+Receivables more than 60 days INR 535 MN: Due to the shortage of liquidity with
+Discom, payment of INR 535 Mn (as estimated) delayed. HESCOM has agreed to pay
+outstanding dues under the Electricity (LPS and related Matters) Rules, 2022 as
+notified on 03-June-2022.
+Disputed receivables Rs 267 MN: Punjab State Power Corporation Limited (PSPCL) has
+held the fund of INR 267 MN for previous period for excess DC in Punjab 100 MW Plants.
+The company has filled the petition and we expect to get the order in company’s favor.
+Other than disputed receivables, PSPCL is clearing the bills on or before the due date
+on monthly basis.
+
+6
+
+
+Information on Compliance Certificate and Its Workings
+Dated: 27th December 2022
+
+To:
+IDBI TRUSTEESHIP SERVICES LIMITED (the “Security Trustee”)
+CITICORP INTERNATIONAL LIMITED (the “Note Trustee”)
+Note Holders for U.S. $ 500,000,000 Senior Secured Notes Due 2024
+
+From:
+ADANI GREEN ENERGY (UP) LIMITED
+PARAMPUJYA SOLAR ENERGY PRIVATE LIMITED
+PRAYATNA DEVELOPERS PRIVATE LIMITED
+
+Dear Sirs,
+Prayatna Developers Private Limited, Parampujya Solar Energy Private Limited and
+Adani Green Energy (UP) Limited (together as “Issuers”) – Note Trust Deed dated 10
+June, 2019 (the "Note Trust Deed")
+We refer to the Note Trust Deed. This is a Compliance Certificate given in respect of the
+Calculation Date occurring on 30th September 2022. Terms used in the Note Trust Deed
+shall have the same meaning in this Compliance Certificate.
+
+The Certificate is based on the following documents:
+1. Restricted Group’s Aggregated Accounts for 12 months period ended on
+September 30, 2022.
+2. The Cash Flow Waterfall Mechanism as detailed in the Note Trust Deed
+3. Working annexures
+
+7
+
+
+Computation of Operating Account Waterfall as per Note Trust Deed
+We hereby make the Operating Account Waterfall and distributable amount
+Calculation.
+Operating Account Waterfall calculation
+Particulars
+Opening cash balance (excluding reserves)
+Funds distributed based on previous certificate
+Opening cash balance (A)
+Operating EBITDA (B) (Refer Annexure)
+Working Capital Loan Drawl/ (Repayment) (C )
+Working capital & Other Movements (D)
+Capital Expenditure (E)
+Cash Flow Available for Debt Servicing and Reserves
+(F=A+B+C+D+E)
+Debt Servicing and other Reserves
+Interest Service (Refer Annexure)
+Debt Service (Repayment)
+Investments in Debt Service Reserve Account
+Investment In Senior Debt Restricted
+Amortization Account
+Total Debt Servicing and other Reserves (G)
+Cash Available post Debt Servicing and Reserves (H =
+F+G)
+Funds distributed during period (I)
+Cash Available for transfer to Distribution Account (J
+= H+I)
+Funds earmarked for prudent liquidity
+Funds earmarked for Capital Expenditure
+Payments
+Funds earmarked for O&M expenses (equivalent
+to 1 month period)
+Total Funds Earmarked (K)
+Net Cash Available for transfer to Distribution
+Account (L = J+K)
+
+INR Mn
+Oct 1 2021 to
+Sep 30, 2022
+1,593
+(1,320)
+272
+9,666
+(1,000)
+(1,133)
+(270)
+
+INR Mn
+Oct 1 2020 to
+Sep 30, 2021
+1,422
+(1,345)
+77
+10,206
+1,000
+(1,487)
+(362)
+
+7,535
+
+9,434
+
+(5,060)
+(600)
+(173)
+
+(5,103)
+(500)
+(52)
+
+(265)
+
+(263)
+
+(6,098)
+
+(5,917)
+
+1,437
+
+3,517
+
+(492)
+
+(1,924)
+
+945
+
+1,593
+
+(100)
+
+(200)
+
+(72)
+
+(72)
+
+(172)
+
+(272)
+
+773
+
+1,320
+
+We confirm that:
+(a) in accordance with the workings set out in the attached Annexure 1, the Debt
+Service Cover Ratio for the Calculation Period ended on the relevant Calculation
+Date was 1.76:1.
+(b) copies of the Restricted Group’s Aggregated Accounts in respect of the Calculation
+Period is attached.
+(c) as at the Calculation Date, the aggregate amount for transfer to our Distributions
+Account in accordance with the Operating Account Waterfall is Rs 945 Mn.
+(d) acting prudently the cash balance which can be distributed as permitted under the
+relevant Transaction Documents is Rs 773 Mn.
+(e) to the best of our knowledge having made due enquiry, no Default subsists.
+
+8
+
+
+Summary of the Covenant
+Summary of the Covenant (Trailing 12 Months)
+Particulars
+
+Stipulated
+
+Mar-20
+
+Sep-20
+
+Mar-21
+
+Sep-21
+
+Mar-22
+
+Sep-22
+
+1.55*
+
+1.94
+
+2.05
+
+1.88
+
+1.84
+
+1.83
+
+1.76
+
+FFO / Net Debt
+(Refer Annexure: 2)
+
+6%
+
+9.87%
+
+9.71%
+
+13.32%
+
+14.97%
+
+10.68%
+
+8.13%
+
+Project Life Cover Ratio
+(PLCR) (Refer Annexure: 3)
+
+1.6
+
+1.79
+
+1.78
+
+1.81
+
+1.83
+
+1.82
+
+1.71
+
+EBIDTA from Sovereign
+Equivalent Counterparty
+(Refer Annexure: 5)
+
+55%
+
+61.50%
+
+65.90%
+
+62.21%
+
+60.82%
+
+63.62%
+
+61.45%
+
+Debt Service Coverage Ratio
+(DSCR) (Refer Annexure: 1)
+
+*for maximum distribution level
+A. Financial Matrix
+A.1 Debt Service Coverage Ratio (DSCR)
+2.2
+2.1
+2
+1.9
+1.8
+1.7
+1.6
+1.5
+1.4
+1.3
+1.2
+1.1
+1
+Mar-20
+
+1.55x
+1.45x
+1.35x
+1.10x
+
+Sep-20
+
+100% Distribution Level
+
+Mar-21
+
+Sep-21
+
+60% Distribution Level
+
+Mar-22
+
+Sep-22
+
+50% Distribution Level
+
+Note: The Actual DSCR of 1.76x is for 12 months ended on September 30, 2022
+A.2 FFO to Net debt
+16.00%
+14.00%
+12.00%
+10.00%
+8.00%
+6.00%
+4.00%
+2.00%
+0.00%
+Mar-20
+
+Sep-20
+
+Mar-21
+
+Sep-21
+
+100% Distrbution Level
+
+Mar-22
+
+Sep-22
+
+FFO / Net Debt
+
+Note: The Actual FFO/Net Debt of 8.13% is for 12 months ended on September 30, 2022
+
+9
+
+
+A.3 Project Life Cover Ratio (PLCR)
+1.9
+1.85
+1.8
+1.75
+1.7
+1.65
+1.6
+1.55
+1.5
+1.45
+Mar-20
+
+Sep-20
+
+Mar-21
+
+Sep-21
+
+100% Distribution Level
+
+Mar-22
+
+Sep-22
+
+PLCR
+
+Note: The Actual PLCR of 1.71x is the Debt Sizing Cover from NPV of Future EBIDTA of
+PPA as on September 30, 2022.
+A.4 EBIDTA from Sovereign Equivalent Counterparty
+70%
+65%
+60%
+55%
+
+50%
+45%
+Mar-20
+
+Sep-20
+
+Mar-21
+
+Sep-21
+
+Mar-22
+
+Sep-22
+
+Covenanted EBIDTA from Sovereign Equivalent Counterparty
+EBIDTA from Sovereign Equivalent Counterparty
+
+Note: The Actual EBIDTA from Sovereign Equivalent Counterparty is 61.45% during 12
+months period ended on September 30, 2022.
+
+10
+
+
+B. Operational Performance (CUF)
+B.1 CUF for RG 1 Period wise
+30.00%
+25.00%
+20.00%
+15.00%
+10.00%
+5.00%
+0.00%
+July'22 to Sep'22
+P50 CUF Target
+
+Apr'22 to Sep'22
+
+P75 CUF Target
+
+Oct'21 to Sep'22
+
+P90 CUF Target
+
+Actual CUF
+
+•
+
+H1 FY23 performance has been above P90 as compared to projection.
+
+•
+
+Plant availability of RG-1 portfolio has been maintained at ~ 99%.
+
+The Generation in terms of Million Units (“MU”) is presented as below:
+Particulars
+July'22 to Sep'22 Apr'22 to Sep'22 Oct'21 to Sep'22
+P50 Target MU
+423
+960
+2030
+P75 Target MU
+405
+919
+1944
+P90 Target MU
+389
+883
+1867
+Actual Generation MU
+411
+916
+1851
+Average Operational
+Capacity (MW)
+930
+930
+930
+
+11
+
+
+B.2 CUF for PDPL Period wise
+30.00%
+25.00%
+20.00%
+15.00%
+10.00%
+5.00%
+
+0.00%
+July'22 to Sep'22
+P50 CUF Target
+
+Apr'22 to Sep'22
+
+P75 CUF Target
+
+Oct'21 to Sep'22
+
+P90 CUF Target
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+July'22 to Sep'22 Apr'22 to Sep'22
+P50 Target MU
+101
+224
+P75 Target MU
+97
+214
+P90 Target MU
+93
+206
+Actual Generation MU
+100
+222
+Average Operational
+Capacity (MW)
+220
+220
+
+Actual CUF
+
+Oct'21 to Sep'22
+435
+417
+400
+413
+220
+
+B.3 CUF for PSEPL Period wise
+30.00%
+25.00%
+20.00%
+15.00%
+10.00%
+5.00%
+
+0.00%
+July'22 to Sep'22
+P50 CUF Target
+
+Apr'22 to Sep'22
+
+P75 CUF Target
+
+Oct'21 to Sep'22
+
+P90 CUF Target
+
+Actual CUF
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+P50 Target MU
+P75 Target MU
+P90 Target MU
+Actual Generation MU
+Average Operational
+Capacity (MW)
+
+July'22 to Sep'22
+196
+188
+180
+186
+
+Apr'22 to Sep'22
+451
+432
+415
+421
+
+Oct'21 to
+Sep'22
+974
+933
+896
+878
+
+420
+
+420
+
+420
+
+12
+
+
+B.4 CUF for AGEUPL Period wise
+30.00%
+25.00%
+20.00%
+15.00%
+10.00%
+5.00%
+
+0.00%
+July'22 to Sep'22
+P50 CUF Target
+
+Apr'22 to Sep'22
+
+P75 CUF Target
+
+Oct'21 to Sep'22
+
+P90 CUF Target
+
+Actual CUF
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+P50 Target MU
+P75 Target MU
+P90 Target MU
+Actual Generation MU
+Average Operational
+Capacity (MW)
+
+July'22 to Sep'22
+126
+121
+116
+124
+
+Apr'22 to Sep'22
+285
+273
+262
+274
+
+Oct'21 to
+Sep'22
+621
+595
+571
+560
+
+290
+
+290
+
+290
+
+13
+
+

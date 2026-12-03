@@ -1,0 +1,1035 @@
+Date: December 24, 2024
+To
+BSE Limited
+P J Towers,
+Dalal Street,
+Mumbai – 400 001
+
+The National Stock Exchange of India Limited
+“Exchange Plaza”,
+Bandra – Kurla Complex,
+Bandra (E), Mumbai – 400 051
+
+Scrip Code: 541450
+
+Scrip Code: ADANIGREEN
+
+Dear Sir,
+Sub: Compliance Certificate of RG II
+Please find attached herewith Compliance Certificate for the period ended
+September 30, 2024 for RG II entities (i.e. Adani Renewable Energy (RJ) Limited,
+Wardha Solar (Maharashtra) Private Limited and Kodangal Solar Parks Private
+Limited) comprising of solar projects of 570 MW in compliance with Note Trust
+Deed dated October 15, 2019.
+You are requested to take the same on your record.
+Thanking You
+Yours Faithfully,
+For, Adani Green Energy Limited
+Digitally signed by PRAGNESH
+
+PRAGNESH
+SHASHIKANT DARJI
+2024.12.24 19:25:14
+SHASHIKANT DARJI Date:
++05'30'
+
+Pragnesh Darji
+Company Secretary
+Note: This is voluntary submission and not to be considered as an intimation
+under Regulation 30 of the SEBI (Listing Obligations and Disclosure
+Requirements), Regulations, 2015.
+
+Adani Green Energy Limited
+Adani Corporate House, Shantigram,
+Nr Vaishno Devi Circle, S G Highway
+Khodiyar, Ahmedabad 382 421
+Gujarat, India
+CIN: L40106GJ2015PLC082007
+
+Tel +91 79 2555 5555
+Fax +91 79 2555 5500
+investor.agel@adani.com
+www.adanigreenenergy.com
+
+Registered Office: Adani Corporate House, Shantigram, Nr. Vaishno Devi Circle,
+S G Highway, Khodiyar, Ahmedabad – 382 421, Gujarat, India
+
+
+COMPLIANCE CERTIFICATE
+(September 30th, 2024)
+
+RG-2 COMPRISING OF SOLAR PROJECTS OF 570 MW
+
+
+Contents
+Executive Summary .................................................................................................................................... 2
+Information on Compliance Certificate and Its Workings ....................................................................7
+Computation of Operating Account Waterfall as per Note Trust Deed........................................ 8
+A. Financial Matrix ................................................................................................................................. 9
+A.1 Debt Service Coverage Ratio (DSCR) ....................................................................................... 9
+A.2 FFO to Net debt ......................................................................................................................... 10
+A.3 Project Life Cover Ratio (PLCR) .............................................................................................. 10
+A.4 EBIDTA from Sovereign Equivalent Counterparty ................................................................ 11
+B. Operational Performance (CUF) ..................................................................................................... 11
+B.1 CUF for RG 2 Period wise........................................................................................................... 11
+B.2 CUF for WSMPL Period wise .....................................................................................................12
+B.3 CUF for KSPPL Period wise .......................................................................................................12
+B.4 CUF for ARERJL Period wise ....................................................................................................13
+C. Receivable Position ..........................................................................................................................13
+C.1 Receivable Position of RG 2 ......................................................................................................13
+C.2 Receivable Position of WSMPL ................................................................................................13
+C.3 Receivable Position of KSPPL ................................................................................................. 14
+C.4 Receivable Position of ARERJL ............................................................................................... 14
+Appendix - 1 ............................................................................................................................................... 16
+Annexure 1 ............................................................................................................................................. 18
+Annexure 2............................................................................................................................................. 20
+Annexure 3 .............................................................................................................................................21
+Annexure 4 ............................................................................................................................................ 23
+Annexure 5 ............................................................................................................................................ 24
+Annexure 6 ............................................................................................................................................ 25
+Annexure 7 ............................................................................................................................................. 27
+Appendix - 2 ............................................................................................................................................... 28
+
+1
+
+
+Executive Summary
+Adani Green Energy Obligor Group (RG 2)
+200 MW of Adani Renewable Energy (RJ) Limited (ARERJL), 350 MW of Wardha Solar
+(Maharashtra) Private Limited (WSMPL) and 20 MW of Kodangal Solar Parks Private Limited
+(KSPPL) formed an obligor group of 570 MW i.e. RG 2.
+AGEL RG 2 Ratings:
+On the basis of the recent development in Nov.24 International rating agencies has revised
+the outlook:Moody’s:- Ba1 (Negative) Due to weaken Adani Group's access to funding and increase its
+capital costs. The project finance entities like AGEL RG-2, are not exposed to refinancing risk
+and do not require any substantial capital investment. However, they remain exposed to the
+potential governance weakness and the risks that could arise from any negative findings in
+the ongoing legal proceedings.
+S&P:-BB+ (Negative) Due to ability of companies such as AGEL RG2 to renew hedging
+contracts having current tenor of three years for their US dollar Bond, even though they are
+not exposed to refinancing risk. Hence, we revised the outlook to negative despite the debt
+being fully secured and the presence of cash flow waterfalls that prioritize operating
+expenditure and debt service over distributions.
+Fitch:-BBB-(Negative) The Negative Outlook reflects the risk of higher funding costs and
+materialization of weakness in corporate governance and internal controls. The affirmation
+of ratings of AGEL RG 2 reflects the ring-fencing structure of these restricted groups, their
+relatively stable operating cash flows and their almost fully amortizing debt, which will
+minimize any impact from reduced funding access that could arise from potential contagion
+effects.
+Off-takers wise EBITDA (%) (TTM 30th September 2024)
+
+Off-takers wise EBITDA %
+
+27.0%
+
+73.0%
+
+NTPC/SECI
+
+2
+
+Others
+
+
+1. Recent Developments of AGEL
+Adani Green Energy Limited (AGEL) is India’s largest and one of the leading renewable
+energy companies in the world enabling the clean energy transition. AGEL currently
+has an operating renewable portfolio of 11.2 GW, the largest in India, spread across 12
+states. The company has set a target of achieving 50 GW by 2030 aligned to India’s
+decarbonization goals.
+AGEL is developing large GW renewable energy park and ensuring stability and
+visibility in the resource availability for the Locked in Capacity, one such example is
+Khavda where AGEL is developing 30 GW of Renewable Energy park
+(i)
+
+
+
+Operational Capacity increases by 2868 MW i.e. 34% YoY to 11,184 MW
+2,418 MW solar plants in Gujarat-Rajasthan.
+450 MW wind power plants in Gujarat
+
+(ii)
+
+AGEL has successfully redeemed USD 750 mn Holdco Senior notes in Sep-24
+on maturity.
+
+(iii)
+
+Completed formation of JV with TotalEnergies for 1,150 MW RE portfolio and
+received investment of USD 444 mn in Sep’24.
+
+2. RG 2 Portfolio achieved power generation performance above P90 Level in TTM Sep
+24
+
+
+
+RG 2 Portfolio has achieved above P90 level in trailing 12 months (Oct 23 to
+Sept 24)
+
+3. ESG updates:
+(i) Emission prevented:
+ Target: Committed to avoid GHG emissions through development of 50 GW RE
+project by 2030 ~Achieved operational Capacity of 11+GW
+ 17.42 Mn ton CO2 emissions avoided by AGEL during the year out of which 0.9 Mn
+ton CO2 avoided by RG2 entities.
+(ii) Job opportunities created: AGEL provided 7263 direct/ indirect job opportunities
+during the specified period
+(iii) Water less module cleaning through robotic: Implemented robotic module cleaning
+system for 4760 MW which is 42.5% of total operational capacity ensuring ‘zero’ water
+usage for solar module cleaning.
+
+3
+
+
+(iv) Net water neutral certified company:
+ Target: to be water neutral for all projects >200 MW at single location by FY25 ~
+Achieved 100% for the capacity > 200 MW which was operational as on Apr’23
+ AGEL has been certified ‘Water Positive’ by DNV, an independent global
+assurance agency. The verification statement signifies that AGEL’s water
+conservation is greater than 1.12 times the water consumption.
+(v) EV Commitment: Target of 65% EV by FY30 ~Achieved 19% target against 65% EV by
+FY30 as part of EV 65 commitment
+(vi) ‘No Net Loss’ of Biodiversity: work in progress to achieve ‘No net loss’ of
+biodiversity across all plants as per technical standard adopted, developed in
+association with Confederation of Indian Industry (CII) following IBBI principles and
+IUCN standard, to ensure ‘No Net Loss’ of biodiversity across all plants.
+(vii) Corporate social responsibility: Through various CSR initiatives at its operating and
+project locations, AGEL has contributed directly or through Adani Foundation in the
+following focus areas:
+ Creating Sustainable Livelihood – Promoting
+Self-reliance in Communities
+ Community Infrastructure Development – Taking Climate Action and Creating
+Sustainable Infrastructures
+ Empowering Communities Through Quality Education
+ Ensuring Access to Good Health
+(viii) ESG Risk rating:
+ ISS ESG – Prime band (B+), AGEL has been ranked among top 5 RE players
+globally.
+ Achieved sustainalytics ESG risk rating of ‘low risk’ with a score of 14.3,
+significantly better than global industry average of 31.5. AGEL has been ranked in
+the top 10 global players within the renewable energy (RE) sector.
+ AGEL is ranked in Topmost Category: A (leadership band) by CDP – Suppliers
+Engagement Program
+ AGEL is ranked A- (leadership band) by CDP – Climate Disclosure Program
+ DJSI-S&P Global Corporate Sustainability Assessment - Ranked 2nd best in Indian
+electricity utility sector ESG benchmark with an ESG score of 70
+ FTSE – Ranked 3rd globally in the Alternative Electricity Subsector with
+a percentile rank of 93 in the Utilities Supersector. ESG rating of 4.2 and
+constituent of ‘FTSE4Good’ index series.
+
+4. Regulatory Updates
+
+
+During the period KSPPL had received amount of Rs 244 Mn vide favorable
+APTEL order dt. 14th May 2024 and dated 30th May 2024, towards discharge
+of full tariff under respective project PPA along with carrying cost as per
+respective PPA.
+
+4
+
+
+Financial performance
+EBIDTA Projected vs Actual
+EBITDA (INR. Mn)
+
+461
+943
+
+257
+
+257
+
+4550
+
+4868
+
+4661
+
+Projected
+TTM Sep 24
+
+Actual
+TTM Sep 24
+
+Projected
+FY 25
+
+EBITDA
+
+Other Income
+
+VGF / GST Claim Receipt
+
+*Projected EBITDA numbers are taken from financial model.
+
+Operational performance
+The summary of operational performance of RG entities on aggregate basis is as follows:
+30.00%
+25.00%
+20.00%
+15.00%
+10.00%
+5.00%
+0.00%
+Jul'24 to Sept'24
+P90 CUF Target
+
+
+
+Apr'24 to Sept'24
+P75 CUF Target
+
+Oct'23 to Sept'24
+
+P50 CUF Target
+
+Actual CUF
+
+Plant availability of RG-2 portfolio has been maintained at above 99% in H1 FY25.
+
+5
+
+
+Covenant
+RG-II on aggregate basis has achieved following ratios:
+Summary of the Covenant
+Particulars
+Stipulated Mar-22 Sep-22 Mar-23 Sep-23 Mar-24 Sep-24
+Debt Service Coverage
+Ratio (DSCR) (Refer
+1.55*
+2.42
+2.41
+2.38
+2.67
+2.68
+2.81
+Annexure: 1)
+FFO / Net Debt (Refer
+6%
+16.15% 14.51% 14.38% 19.13% 13.27% 18.39%
+Annexure: 2)
+Project Life Cover
+Ratio (PLCR) (Refer
+1.6
+1.75
+1.85
+1.86
+1.88
+1.95
+2.09
+Annexure: 3)
+EBIDTA from
+Sovereign Equivalent
+65%
+74.60% 74.61% 73.37% 72.67% 73.55% 73.01%
+Counterparty (Refer
+Annexure: 5)
+*for maximum distribution level
+PPA Customers Receivable position as on 30th September 2024 (INR 506 Mn)
+RG 2 - PPA Receivable Ageing
+Month
+
+0-60 days
+
+61-90
+days
+
+(INR Mn)
+91-120
+days
+
+121-180
+days
+
+Sep-24
+506
+*Include unbilled revenue of Rs 386 Mn for the month of Sep.24
+
+>180 days
+
+Total
+Receivables
+
+-
+
+506*
+
+In RG-2 portfolio, all the off-takers i.e. BESCOM, MSEDCL and SECI are generally making the
+payments of the monthly invoices within due date.
+
+6
+
+
+Information on Compliance Certificate and Its Workings
+Dated: December 23, 2024
+To:
+IDBI TRUSTEESHIP SERVICES LIMITED (the “Security Trustee”)
+CITICORP INTERNATIONAL LIMITED (the “Note Trustee”)
+Note Holders for U.S. $ 362,500,000 Senior Secured Notes due 2039
+
+From:
+Adani Renewable Energy (RJ) Limited
+Wardha Solar (Maharashtra) Private Limited
+Kodangal Solar Parks Private Limited
+
+Dated: December 23, 2024
+
+Dear Sirs
+Adani Renewable Energy (RJ) Limited, Wardha Solar (Maharashtra) Private Limited and
+Kodangal Solar Parks Private Limited (together as “Issuers”) – Note Trust Deed dated 15th
+October 2019 (the "Note Trust Deed")
+We refer to the Note Trust Deed. This is a Compliance Certificate given in respect of the
+Calculation Date occurring on September 30th, 2024. Terms used in the Note Trust Deed shall
+have the same meaning in this Compliance Certificate.
+
+The Certificate is based on the following documents:
+1. Restricted Group’s Aggregated Accounts for 12 months period ended on September
+30, 2024.
+2. The Cash Flow Waterfall Mechanism as detailed in the Note Trust Deed.
+3. Working annexure.
+
+7
+
+
+Computation of Operating Account Waterfall as per Note Trust Deed
+We hereby make the Operating Account Waterfall and distributable amount Calculation.
+Operating Account Waterfall calculation
+INR Mn
+INR Mn
+Oct 1, 2023 to
+Sep 30, 2024
+
+Oct 1, 2022 to
+Sep 30, 2023
+
+Opening cash balance (excluding reserves) (A)
+
+3,075
+
+2,368
+
+Operating EBITDA (B) (Refer Annexure 7)
+Working Capital Loan Drawl/ (Repayment) (C)
+Working capital & Other Movements (D)
+Capital Expenditure (E)
+Cash Flow Available for Debt Servicing and Reserves
+(F=A+B+C+D+E)
+Debt Servicing and other Reserves
+Interest Service (Refer annexure 6)
+Debt Service (Repayment)
+Total Debt Servicing and other Reserves (G)
+Cash Available post Debt Servicing and Reserves (H = F+G)
+Funds distributed in during the period (I)
+Cash Available for transfer to Distribution Account (J =
+H+I)
+Funds earmarked for prudent liquidity
+Funds earmarked for Capital Expenditure Payments
+Funds earmarked for debt servicing
+Funds earmarked for O&M expenses (equivalent to 1
+month period)
+Total Funds Earmarked (K)
+Net Cash Available for transfer to Distribution Account (L
+= J+K)
+Amount transferred to distribution account (M)
+Net Cash Available for transfer to Distribution Account (N
+= L+M)
+We confirm that:
+
+6,273
+(747)
+(9)
+
+6,141
+(734)
+(61)
+
+8,592
+
+7,715
+
+(2,400)
+(829)
+(3,229)
+5,362
+(3,582)
+
+(2,373)
+(820)
+(3,192)
+4,522
+(1,448)
+
+1,780
+
+3,075
+
+(50)
+(1,600)
+
+(50)
+(1,580)
+
+(29)
+
+(32)
+
+(1,679)
+
+(1,662)
+
+101
+
+1,413
+
+-
+
+-
+
+101
+
+1,413
+
+Particulars
+
+(a) in accordance with the workings set out in the attached Annexure 1, the Debt Service
+Cover Ratio for the Calculation Period ended on the relevant Calculation Date was 2.81:1.
+(b) copies of the Restricted Group’s Aggregated Accounts in respect of the Calculation
+Period is attached.
+(c) as at the Calculation Date, the aggregate amount for transfer to our Distributions Account
+in accordance with the Operating Account Waterfall is INR 101 Mn.
+(d) acting prudently the cash balance of INR 1,679 Mn is earmarked for debt servicing due in
+Oct-24, Capex Expenditure and O&M expense for 1 month.
+(e) to the best of our knowledge having made due enquiry, no Default subsists.
+
+8
+
+
+Summary of the Covenant
+Summary of the Covenant
+Stipulate
+Particulars
+d
+Debt Service
+Coverage Ratio
+1.55*
+(DSCR) (Refer
+Annexure: 1)
+FFO / Net Debt
+6%
+(Refer Annexure: 2)
+Project Life Cover
+Ratio (PLCR) (Refer
+1.6
+Annexure: 3)
+EBIDTA from
+Sovereign
+Equivalent
+65%
+Counterparty
+(Refer Annexure: 5)
+
+Mar-22
+
+Sep-22
+
+Mar-23
+
+Sep-23
+
+Mar24
+
+Sep-24
+
+2.42
+
+2.41
+
+2.38
+
+2.67
+
+2.68
+
+2.81
+
+16.15%
+
+14.51%
+
+14.38
+%
+
+19.13%
+
+13.27%
+
+18.39
+%
+
+1.75
+
+1.85
+
+1.86
+
+1.88
+
+1.95
+
+2.09
+
+74.60
+%
+
+74.61
+%
+
+73.37%
+
+72.67
+%
+
+73.55
+%
+
+73.01%
+
+A. Financial Matrix
+A.1 Debt Service Coverage Ratio (DSCR)
+2.9
+2.7
+2.5
+2.3
+2.1
+1.9
+1.7
+1.5
+Sep.22
+
+Mar.23
+
+100% Distribution Level
+100% Lockup Level
+
+Sep.23
+60% Distribution Level
+Event of Default
+
+Mar.24
+
+50% Distribution Level
+Actual DSCR
+
+Note: The Actual DSCR of 2.81x is for the 12 months period ended Sep 30, 2024
+
+9
+
+Sep.24
+
+
+A.2 FFO to Net debt
+21.00%
+18.00%
+15.00%
+12.00%
+9.00%
+6.00%
+3.00%
+0.00%
+Sep.22
+
+Mar.23
+
+Sep.23
+
+100% Distrbution Level
+
+Mar.24
+
+Sep.24
+
+FFO / Net Debt
+
+Note: The Actual FFO/Net Debt of 18.39% is for 12 months period ended Sep 30, 2024
+A.3 Project Life Cover Ratio (PLCR)
+2.5
+2
+1.5
+1
+0.5
+0
+Sep.22
+
+Mar.23
+
+Sep.23
+
+100% Distribution Level
+
+Mar.24
+
+Sep.24
+
+PLCR
+
+Note: The Actual PLCR of 2.09x is the Debt Sizing Cover from NPV of Future EBIDTA of PPA
+as on Sep 30, 2024.
+
+10
+
+
+A.4 EBIDTA from Sovereign Equivalent Counterparty
+80%
+75%
+70%
+65%
+60%
+Sep.22
+
+Mar.23
+
+Sep.23
+
+Mar.24
+
+Sep.24
+
+Covenanted EBIDTA from Sovereign Equivalent Counterparty
+EBIDTA from Sovereign Equivalent Counterparty
+
+Note: The Actual EBIDTA from Sovereign Equivalent Counterparty is 73.01% for the 12 month
+period ended Sep 30, 2024.
+
+B. Operational Performance (CUF)
+B.1 CUF for RG 2 Period wise
+30.00%
+25.00%
+20.00%
+15.00%
+10.00%
+5.00%
+0.00%
+Jul'24 to Sept'24
+P90 CUF Target
+
+
+
+Apr'24 to Sept'24
+P75 CUF Target
+
+Oct'23 to Sept'24
+
+P50 CUF Target
+
+Actual CUF
+
+Plant availability of RG-2 portfolio has been maintained at above 99% in H1 FY25.
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+Jul'24 to Sept'24
+Apr'24 to Sept'24
+P50 Target MU
+297
+655
+P75 Target MU
+284
+627
+P90 Target MU
+272
+602
+Actual Generation MU
+292
+636
+Average Operational
+570
+570
+Capacity (MW)
+
+11
+
+Oct’23 to Sept'24
+1408
+1347
+1294
+1295
+570
+
+
+B.2 CUF for WSMPL Period wise
+30%
+25%
+20%
+15%
+10%
+5%
+0%
+Jul'24 to Sept'24
+P90 CUF Target
+
+Apr'24 to Sept'24
+P75 CUF Target
+
+Oct'23 to Sept'24
+
+P50 CUF Target
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+Jul'24 to Sept'24
+Apr'23 to Sep'24
+P50 Target MU
+173
+390
+P75 Target MU
+167
+375
+P90 Target MU
+161
+362
+Actual Generation MU
+169
+375
+Average Operational
+350
+350
+Capacity (MW)
+
+Actual CUF
+
+Oct'23 to Sept'24
+878
+845
+816
+791
+350
+
+B.3 CUF for KSPPL Period wise
+30%
+25%
+20%
+15%
+10%
+5%
+0%
+Jul'24 to Sept'24
+P90 CUF Target
+
+Apr'24 to Sept'24
+P75 CUF Target
+
+Oct'23 to Sept'24
+
+P50 CUF Target
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+Jul'24 to Oct'24
+Apr'23 to Sept'24
+P50 Target MU
+7
+17
+P75 Target MU
+7
+16
+P90 Target MU
+7
+16
+Actual Generation MU
+8
+17
+Average Operational
+20
+20
+Capacity (MW)
+
+12
+
+Actual CUF
+
+Oct'23 to Sept'24
+39
+36
+36
+35
+20
+
+
+B.4 CUF for ARERJL Period wise
+30%
+25%
+20%
+15%
+10%
+5%
+0%
+Jul'24 to Sept'24
+
+Apr'24 to Sept'24
+
+P90 CUF Target
+
+P75 CUF Target
+
+Oct'23 to Sept'24
+
+P50 CUF Target
+
+Actual CUF
+
+The Generation in terms of Million Units is presented as below:
+Particulars
+Jul'24 to Oct'24
+Apr’23 to Sept'24
+P50 Target MU
+117
+249
+P75 Target MU
+110
+235
+P90 Target MU
+105
+224
+Actual Generation MU
+115
+244
+Average Operational
+200
+200
+Capacity (MW)
+
+Oct'23 to Sept'24
+491
+465
+442
+470
+200
+
+C. Receivable Position
+C.1 Receivable Position of RG 2
+RG 2 - PPA Receivable Ageing
+
+(INR Mn)
+
+Month
+
+0-60 days
+
+61-90
+days
+
+91-120
+days
+
+121-180
+days
+
+>180 days
+
+Total
+Receivables
+
+Sep-24
+
+506
+
+-
+
+-
+
+-
+
+-
+
+506*
+
+Mar-24
+
+604
+
+-
+
+-
+
+-
+
+-
+
+604
+
+5
+
+523
+
+Sep-23
+518
+0
+0
+0
+*Include unbilled revenue of Rs 386 Mn for the month of Sep.24
+C.2 Receivable Position of WSMPL
+WSMPL - PPA Receivable Ageing
+
+(INR Mn)
+
+Month
+
+0-60 days
+
+61-90
+days
+
+91-120
+days
+
+121-180
+days
+
+>180 days
+
+Total
+Receivables
+
+Sep-24
+
+265
+
+-
+
+-
+
+-
+
+-
+
+265*
+
+Mar-24
+
+329
+
+-
+
+-
+
+-
+
+-
+
+329
+
+0
+
+260
+
+Sep-23
+260
+0
+0
+0
+*Include unbilled revenue of Rs 266 Mn for the month of Sep.24
+
+13
+
+

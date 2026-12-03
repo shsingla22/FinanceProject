@@ -1,0 +1,1266 @@
+13th August 2021.
+National Stock Exchange of India Limited,
+“Exchange Plaza”,
+Bandra-Kurla Complex, Bandra (East),
+Mumbai-400051.
+
+BSE Limited,
+P.J. Towers,
+Dalal Street,
+Mumbai-400001.
+
+Dear Sirs,
+Sub.:
+
+Outcome of the Board Meeting dated 13th August 2021.
+
+Ref.:
+
+Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (the “Listing Regulations”).
+
+This is to inform that the Board of Directors of the Company (the “Board”), at its Meeting held on
+13th August 2021 (which commenced at 6.00 p.m. and concluded at 8.30 p.m.), has, inter alia,
+approved the Unaudited Limited Reviewed Financial Results of the Company on standalone and
+consolidated basis for the quarter ended on 30th June 2021. Enclosed please find copy of the said
+results and the copy of the Limited Review Reports (standalone and consolidated) dated 13th August
+2021.
+This is to further inform that the agenda pertaining to the enabling resolution for issue of Securities to
+an extent of Rs.1,000 Crores, has been dropped.
+This is for your information as also for the information of your members and the public at large.
+Thanking you,
+Yours faithfully,
+For Suzlon Energy Limited
+
+Geetanjali S.Vaidya,
+Company Secretary.
+
+Encl.: As above.
+
+
+SUZLON ENERGY LIMITED
+CIN : L40100GJ1995PLC025447
+"SUZLON", 5, SHRIMALI SOCIETY, NEAR SHRI KRISHNA COMPLEX, NAVRANGPURA, AHMEDABAD-380009
+
+STATEMENT OF UNAUDITED CONSOLIDATED FINANCIAL RESULTS FOR THE QUARTER ENDED JUNE 30, 2021
+
+Particulars
+
+1
+
+2
+
+3
+4
+5
+6
+
+7
+8
+9
+10
+
+11
+12
+
+13
+14
+15
+
+Income from operations
+a) Revenue from operations
+b) Other operating income
+Other income
+Total income from operations
+Expenses
+a) Consumption of raw materials, components consumed and services rendered
+b) Purchase of stock-in-trade
+c) Changes in inventories of finished goods, semi-finished goods and work- in- progress
+d) Employee benefits expense
+e) Finance cost
+f) Depreciation and amortisation expense
+g) Foreign exchange loss / (gain)
+h) Other expenses
+Total expenses
+Profit /(loss) before exceptional items and tax (1 -2)
+Exceptional items (refer Note 3)
+Profit /(loss) before tax (3 - 4)
+Tax expenses
+a) Current tax
+b) Deferred tax
+Net profit /(loss) after tax (5 - 6)
+Share of profit/ (loss) of associate and joint ventures
+Net profit /(loss) for the period (7 + 8)
+Other comprehensive income/ (loss), net of tax
+a) items that will not be reclassified to profit and loss
+b) items that will be reclassifed to profit and loss
+Total comprehensive income/ (loss), net of tax (9+10)
+Net profit/ (loss) for the period attributable to:
+Owners of the Company
+Non-controlling interest
+Other comprehensive income/ (loss) for the period attributable to:
+Owners of the Company
+Non-controlling interest
+Total comprehensive income for the period attributable to:
+Owners of the Company
+Non-controlling interest
+Paid up equity share capital (Face value of ₹ 2/- each)
+Other equity (excluding revaluation reserve)
+Earnings / (loss) per equity share (EPS) (*not annualised)
+- Basic (₹)
+- Diluted (₹)
+
+June 30,
+2021
+(Unaudited)
+
+Quarter ended
+March 31,
+2021
+(refer note 9)
+
+June 30,
+2020
+(Unaudited)
+
+(₹ in crores)
+Year ended
+March 31,
+2021
+(Audited)
+
+1,135.02
+6.76
+6.83
+1,148.61
+
+1,119.95
+16.05
+5.15
+1,141.15
+
+512.67
+10.26
+5.29
+528.22
+
+3,294.65
+51.07
+19.87
+3,365.59
+
+517.76
+129.09
+121.54
+181.41
+57.92
+45.66
+173.66
+1,227.04
+(78.43)
+(83.12)
+4.69
+
+730.08
+(124.11)
+122.24
+196.57
+62.05
+(84.80)
+296.62
+1,198.65
+(57.50)
+1.41
+(58.91)
+
+156.36
+0.23
+158.89
+407.82
+70.81
+25.93
+90.55
+910.59
+(382.37)
+14.87
+(397.24)
+
+1,610.75
+(33.48)
+553.21
+996.26
+258.38
+4.46
+676.50
+4,066.08
+(700.49)
+(805.46)
+104.97
+
+1.39
+3.30
+0.34
+3.64
+
+1.11
+(60.02)
+5.77
+(54.25)
+
+1.10
+(398.34)
+(0.52)
+(398.86)
+
+4.63
+100.34
+3.25
+103.59
+
+0.26
+27.55
+31.45
+
+5.14
+(82.88)
+(131.99)
+
+(2.82)
+34.34
+(367.34)
+
+(0.38)
+31.62
+134.83
+
+(22.44)
+26.08
+
+(56.65)
+2.40
+
+(397.87)
+(0.99)
+
+104.18
+(0.59)
+
+27.81
+-
+
+(77.74)
+-
+
+31.52
+-
+
+31.24
+-
+
+5.37
+26.08
+1,768.85
+
+(134.39)
+2.40
+1,701.60
+
+(366.35)
+(0.99)
+1,542.71
+
+135.42
+(0.59)
+1,701.60
+(5,044.63)
+
+*(0.03)
+*(0.03)
+
+*(0.07)
+*(0.07)
+
+*(0.73)
+*(0.73)
+
+0.14
+0.12
+
+STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS FOR THE QUARTER ENDED JUNE 30, 2021
+
+Particulars
+1
+
+2
+
+3
+4
+5
+6
+
+7
+8
+
+9
+10
+11
+12
+
+Income from operations
+a) Revenue from operations
+b) Other operating income
+Other income
+Total income from operations
+Expenses
+a) Consumption of raw materials, components consumed and services rendered
+b) Purchase of stock-in-trade
+c) Changes in inventories of finished goods, semi-finished goods and work- in- progress
+d) Employee benefits expense
+e) Finance cost
+f) Depreciation and amortisation expense
+g) Foreign exchange loss / (gain)
+h) Other expenses
+Total expenses
+Profit /(loss) before exceptional items and tax (1-2)
+Exceptional items (refer Note 3)
+Profit /(loss) before tax (3 - 4)
+Tax expenses
+a) Current tax
+b) Deferred tax
+Net profit /(loss) after tax (5 - 6)
+Other comprehensive income/ (loss), net of tax
+a) items that will not be reclassified to profit and loss
+b) items that will be reclassifed to profit and loss
+Total comprehensive income/ (loss), net of tax (7 + 8)
+Paid up equity share capital (Face value of ₹ 2/- each)
+Other equity (excluding revaluation reserve)
+Earnings / (loss) per equity share (EPS) (*not annualised)
+- Basic (₹)
+- Diluted (₹)
+
+June 30,
+2021
+(Unaudited)
+
+Quarter ended
+March 31,
+2021
+(refer note 9)
+
+June 30,
+2020
+(Unaudited)
+
+(₹ in crores)
+Year ended
+March 31,
+2021
+(Audited)
+
+589.96
+13.10
+16.44
+619.50
+
+513.20
+22.31
+15.44
+550.95
+
+35.30
+17.04
+21.11
+73.45
+
+1,169.14
+78.17
+69.75
+1,317.06
+
+308.08
+87.90
+44.47
+186.68
+42.97
+14.31
+121.24
+805.65
+(186.15)
+(186.15)
+
+377.64
+(65.39)
+49.47
+202.86
+42.47
+(12.56)
+173.05
+767.54
+(216.59)
+5.28
+(221.87)
+
+7.55
+7.36
+47.12
+385.23
+53.52
+6.80
+56.77
+564.35
+(490.90)
+14.87
+(505.77)
+
+685.51
+63.01
+182.97
+983.07
+186.50
+(1.73)
+417.72
+2,517.05
+(1,199.99)
+(801.59)
+(398.40)
+
+(186.15)
+
+(221.87)
+
+(505.77)
+
+(398.40)
+
+0.11
+(186.04)
+1,768.85
+
+3.24
+(218.63)
+1,701.60
+
+(1.45)
+(507.22)
+1,542.71
+
+(0.11)
+(398.51)
+1,701.60
+(5,680.43)
+
+*(0.21)
+*(0.21)
+
+*(0.26)
+*(0.26)
+
+*(0.93)
+*(0.93)
+
+(0.53)
+(0.53)
+
+1 of 3
+
+
+SUZLON ENERGY LIMITED
+CIN : L40100GJ1995PLC025447
+"SUZLON", 5, SHRIMALI SOCIETY, NEAR SHRI KRISHNA COMPLEX, NAVRANGPURA, AHMEDABAD-380009
+
+Notes:
+1
+The above results have been reviewed by the Audit Committee at its meeting held on August 12, 2021 and approved by the Board of Directors at its meeting held on August 13, 2021.
+The statutory auditors of the Company have carried out a limited review of the above results for the quarter ended June 30, 2021.
+2
+
+The Company has allotted following securities of the Company pursuant to conversion notice(s) received from bondholder(s) for conversion of Bonds having a face value of USD 320
+each into equity shares at a conversion price of ₹ 2.61 with a fixed rate of exchange on conversion of ₹ 74.8464 to USD 1.00 in terms of the consent solicitation and information
+memorandum.
+(a) allotment of 312,600,232 equity shares on April 16, 2021 on conversion of 33,603 Bonds worth USD 10,900,813 after capitalising interest.
+(b) allotment of 2,36,47,562 equity shares on May 20, 2021 on conversion of 2,542 Bonds worth USD 824,624 after capitalising interest.
+(c) allotment of 1,36,47,108 equity shares on July 02, 2021 on conversion of 1,467 Bonds worth USD 475,894 after capitalising interest.
+(d) allotment of 1,21,30,765 equity shares on July 23, 2021 on conversion of 1,304 Bonds worth USD 423,017 after capitalising interest.
+
+3
+
+Exceptional items includes
+
+Particulars
+
+June 30,
+2021
+(Unaudited)
+
+Quarter ended
+March 31,
+2021
+(refer note 9)
+
+June 30,
+2020
+(Unaudited)
+
+Year ended
+March 31,
+2021
+(Audited)
+
+Consolidated financial results
+a) Gain on restructuring of foreign currency convertible bonds, net
+b) Forex loss on SBLC facility
+c) Impairment / loss on sale of assets classified as held for sale
+d) De-recognition of assets and liabilities (refer note 3a)
+e) Gain on sale of project development subsidiary (refer note 3b)
+TOTAL
+
+(72.45)
+(10.67)
+(83.12)
+
+1.41
+1.41
+
+14.87
+14.87
+
+(821.74)
+14.87
+1.41
+(805.46)
+
+Standalone financial results
+a) Gain on restructuring of foreign currency convertible bonds, net
+b) Forex loss on SBLC facility
+c) Impairment of other financial assets and investments
+d) Impairment / loss on sale of asset classified as held for sale
+TOTAL
+
+-
+
+3.87
+1.41
+5.28
+
+14.87
+14.87
+
+(821.74)
+14.87
+3.87
+1.41
+(801.59)
+
+3a
+
+On June 29, 2021, Suzlon Wind Energy Corporation filed for voluntary bankruptcy liquidation under Chapter 7 of the US Bankruptcy Code. Accordingly, on loss of control, the amount
+of ₹ 47.38 crores on de-recognition of assets and liabilities and ₹ 25.07 crores towards release of foreign exchange gain from OCI is transferred to statement of profit and loss and
+disclosed under exceptional items in the consolidated financial results.
+
+3b
+
+During the current quarter, one of the foreign subsidiary of the Company realised ₹ 10.67 crores towards balance consideration for sale of project development subsidiary made during
+the financial year 2019-20, which was contingent upon completion of milestone.
+
+4
+
+The Group continued to incur losses (before exceptional items) during the current period, and the net worth of the Group is negative ₹ 3,301.15 Crore as at June 30, 2021. These
+events and conditions indicated a significant doubt on the Group’s ability to continue as a going concern on the balance sheet date. The Management has plans to meet the financial
+obligations in the foreseeable future out of the cash flows from operations by way of execution of the pipeline of orders in hand, future business plans, and non-fund based facilities and
+realisation of trade receivables and financial assets. The Management believes that the Group will continue as a going concern and there by realise its assets and discharge its liabilities
+in the normal course of its business. Having regard to the above, the consolidated financial results for the period ended June 30, 2021 have been prepared on the basis that the Group
+will continue as a going concern.
+
+5a
+
+In March 2020, the World Health Organization declared a global pandemic due to the novel coronavirus (COVID-19). This pandemic has resulted in possible future uncertainties in the
+global economic conditions. The Group has considered the possible effects that may result from the pandemic relating to COVID-19 on the carrying amounts of property plant and
+equipment, intangible assets, inventories, receivables, investments, other assets and liabilities. In developing the assumptions relating to the possible future uncertainties in the global
+economic conditions because of this pandemic and impact of the same on future performance, the Group has used available information from internal and external sources to assess
+the impact of COVID-19 on the standalone and consolidated financial results. However, given the undetermined circumstances due to the pandemic the actual outcome may differ from
+what has been estimated. The Group will continue to monitor the future developments and updates its assessment.
+
+5b
+
+The Group’s ability to generate sufficient cash flows to meet its financial obligations in the foreseeable future could be impacted by the undetermined circumstances arising from the
+Covid 19 pandemic.
+
+6
+
+On June 29, 2021, the Board of Directors of the Company has, subject to customary due diligence, necessary approvals and execution of definitive documents, resolved to divest the
+Company's 75% stake in Suzlon Generators Limited, a joint venture of the Company, to Voith Turbo Private Limited or its associates. Pending necessary approvals from the lenders, no
+adjustment has been made in the books for this matter.
+
+7
+
+Seventus LLC (‘Seventus’), step down subsidiary of the Company based in USA was in default towards servicing of debt with Exim Bank under the Facility Agreement dated 28.12.2016
+for the outstanding loan and interest payable of USD 39.31 Million (₹ 296.80 Crore) as at June 30, 2021 in the consolidated financial results. Seventus had submitted a proposal for One
+Time Settlement (‘OTS’) of the loan, however, Seventus has received a letter dated August 13, 2021 from Exim Bank asking for the payment of the outstanding in full. The management
+believes that no liability will devolve on the Company and no adjustment is considered necessary in the books of account.
+
+2 of 3
+
+
+SUZLON ENERGY LIMITED
+CIN : L40100GJ1995PLC025447
+"SUZLON", 5, SHRIMALI SOCIETY, NEAR SHRI KRISHNA COMPLEX, NAVRANGPURA, AHMEDABAD-380009
+
+8
+
+Consolidated segment reporting:
+
+Particulars
+Segment Revenue
+a) Wind Turbine Generator
+b) Foundry & Forging
+c) Operation & Maintenance Service
+d) Others
+Total
+Less: Inter segment revenue
+Income from operations
+Segment Results
+a) Wind Turbine Generator
+b) Foundry & Forging
+c) Operation & Maintenance Service
+d) Others
+Adjusted for:
+a. Other income
+b. Finance cost
+c. Exceptional items
+Profit /(loss) before tax
+Segment assets
+a) Wind Turbine Generator
+b) Foundry & Forging
+c) Operation & Maintenance service
+d) Others
+e) Unallocable
+Total assets
+Segment liabilities
+a) Wind Turbine Generator
+b) Foundry & Forging
+c) Operation & Maintenance service
+d) Others
+e) Unallocable
+Total liabilities
+
+June 30,
+2021
+(Unaudited)
+
+Quarter ended
+March 31,
+2021
+(refer note 9)
+
+June 30,
+2020
+(Unaudited)
+
+(₹ in crores)
+Year ended
+March 31,
+2021
+(Audited)
+
+629.40
+99.62
+441.52
+1.87
+1,172.41
+37.39
+1,135.02
+
+597.16
+112.89
+448.35
+0.88
+1,159.28
+39.33
+1,119.95
+
+3.90
+59.10
+470.99
+1.54
+535.53
+22.86
+512.67
+
+1,193.38
+334.31
+1,884.52
+9.45
+3,421.66
+127.01
+3,294.65
+
+(84.73)
+7.52
+172.98
+0.38
+
+(26.44)
+11.45
+150.42
+(1.51)
+
+(164.86)
+(5.91)
+191.58
+(0.65)
+
+(427.22)
+13.29
+690.01
+(0.18)
+
+(6.83)
+181.41
+(83.12)
+4.69
+
+(5.15)
+196.57
+1.41
+(58.91)
+
+(5.29)
+407.82
+14.87
+(397.24)
+
+(19.87)
+996.26
+(805.46)
+104.97
+
+4,012.73
+565.42
+1,230.01
+44.35
+566.32
+6,418.83
+
+4,142.07
+598.96
+1,156.43
+43.07
+660.56
+6,601.09
+
+4,309.47
+617.99
+1,269.54
+40.05
+637.77
+6,874.82
+
+4,142.07
+598.96
+1,156.43
+43.07
+660.56
+6,601.09
+
+2,263.92
+142.15
+649.66
+6,664.25
+9,719.98
+
+2,233.29
+144.40
+685.22
+6,938.89
+10,001.80
+
+2,005.79
+134.31
+764.20
+14,476.43
+17,380.73
+
+2,233.29
+144.40
+685.22
+6,938.89
+10,001.80
+
+9
+
+The figures for the quarter ended March 31, 2021 are the balancing figures between audited figures in respect of the full financial year and the limited reviewed year-to-date published
+figures for the nine month period ended December 31, 2020.
+
+10
+
+Figures for the previous periods have been regrouped/re-classified to conform to the classification of the current period.
+For and on behalf of the Board of Directors
+
+Place:
+Date:
+
+Ahmedabad
+August 13, 2021
+
+Tulsi R.Tanti
+Chairman & Managing Director
+DIN No: 00002283
+
+3 of 3
+
+
+
+
+,1'(3(1'(17 $8',725¶6 5(9,(: 5(3257 21 5(9,(: 2) ,17(5,0 67$1'$/21(
+),1$1&,$/5(68/76
+727+(%2$5'2)',5(&72562)
+68=/21(1(5*</,0,7('
+
+:HKDYH UHYLHZHGWKH DFFRPSDQ\LQJ6WDWHPHQW RI6WDQGDORQH8QDXGLWHG )LQDQFLDO 5HVXOWV
+RI 68=/21 (1(5*< /,0,7(' ³WKH &RPSDQ\´  ZKLFK LQFOXGHV EUDQFKHV ORFDWHG DW
+1HWKHUODQGV DQG *HUPDQ\ IRU WKH TXDUWHU HQGHG -XQH   ³WKH 6WDWHPHQW´  EHLQJ
+VXEPLWWHGE\WKH&RPSDQ\SXUVXDQWWRWKHUHTXLUHPHQWRI5HJXODWLRQRIWKH6(%, /LVWLQJ
+2EOLJDWLRQVDQG'LVFORVXUH5HTXLUHPHQWV 5HJXODWLRQVDVDPHQGHG
+
+7KLV6WDWHPHQWZKLFKLVWKHUHVSRQVLELOLW\RIWKH&RPSDQ\¶V0DQDJHPHQWDQGDSSURYHGE\
+WKH&RPSDQ\¶V %RDUG RI 'LUHFWRUV KDV EHHQSUHSDUHGLQ DFFRUGDQFHZLWK WKHUHFRJQLWLRQ DQG
+PHDVXUHPHQW SULQFLSOHV ODLG GRZQ LQ WKH ,QGLDQ $FFRXQWLQJ 6WDQGDUG  ³,QWHULP )LQDQFLDO
+5HSRUWLQJ´ ³,QG$6´ SUHVFULEHGXQGHU6HFWLRQRIWKH&RPSDQLHV$FWUHDGZLWK
+UHOHYDQW UXOHV LVVXHG WKHUHXQGHU DQG RWKHU DFFRXQWLQJ SULQFLSOHV JHQHUDOO\ DFFHSWHG LQ ,QGLD
+2XUUHVSRQVLELOLW\LVWRH[SUHVVDFRQFOXVLRQRQWKH6WDWHPHQWEDVHGRQRXUUHYLHZ
+
+ :H FRQGXFWHG RXU UHYLHZ RI WKH 6WDWHPHQW LQ DFFRUGDQFH ZLWK WKH 6WDQGDUG RQ 5HYLHZ
+(QJDJHPHQWV 65(   µ5HYLHZ RI ,QWHULP )LQDQFLDO ,QIRUPDWLRQ 3HUIRUPHG E\ WKH
+,QGHSHQGHQW $XGLWRU RI WKH (QWLW\¶ LVVXHG E\ WKH ,QVWLWXWH RI&KDUWHUHG $FFRXQWDQWV RI ,QGLD
+,&$,  $ UHYLHZRI LQWHULPILQDQFLDO LQIRUPDWLRQ FRQVLVWV RI PDNLQJ LQTXLULHV SULPDULO\ RIWKH
+&RPSDQ\¶VSHUVRQQHOUHVSRQVLEOHIRUILQDQFLDODQGDFFRXQWLQJPDWWHUVDQGDSSO\LQJDQDO\WLFDO
+DQGRWKHUUHYLHZSURFHGXUHV$UHYLHZLVVXEVWDQWLDOO\OHVVLQVFRSHWKDQDQDXGLWFRQGXFWHGLQ
+DFFRUGDQFHZLWK6WDQGDUGVRQ$XGLWLQJVSHFLILHGXQGHUVHFWLRQ  RIWKH&RPSDQLHV$FW
+ DQG FRQVHTXHQWO\ GRHVQRW HQDEOHXV WRREWDLQDVVXUDQFH WKDW ZH ZRXOGEHFRPH DZDUH
+RIDOOVLJQLILFDQWPDWWHUVWKDWPLJKWEHLGHQWLILHGLQDQDXGLW$FFRUGLQJO\ZHGRQRWH[SUHVVDQ
+DXGLWRSLQLRQ
+
+%DVHGRQRXUUHYLHZFRQGXFWHGDQGSURFHGXUHVSHUIRUPHGDVVWDWHGLQSDUDJUDSKDERYH
+QRWKLQJKDVFRPHWRRXUDWWHQWLRQWKDWFDXVHVXVWREHOLHYHWKDWWKHDFFRPSDQ\LQJ6WDWHPHQW
+SUHSDUHG LQ DFFRUGDQFH ZLWK WKH UHFRJQLWLRQ DQG PHDVXUHPHQW SULQFLSOHV ODLG GRZQ LQ WKH
+DIRUHVDLG ,QGLDQ $FFRXQWLQJ 6WDQGDUG DQG RWKHU DFFRXQWLQJ SULQFLSOHV JHQHUDOO\ DFFHSWHG LQ
+,QGLDKDVQRW GLVFORVHGWKHLQIRUPDWLRQ UHTXLUHG WR EH GLVFORVHG LQWHUPVRI 5HJXODWLRQRI
+WKH 6(%, /LVWLQJ 2EOLJDWLRQV DQG 'LVFORVXUH 5HTXLUHPHQWV  5HJXODWLRQV  DV DPHQGHG
+LQFOXGLQJ WKH PDQQHU LQ ZKLFK LW LV WR EH GLVFORVHG RU WKDW LW FRQWDLQV DQ\ PDWHULDO
+PLVVWDWHPHQW
+
+
+
+
+
+5HJG2IILFH2QH,QWHUQDWLRQDO&HQWHU7RZHUQG)ORRU6HQDSDWL%DSDW0DUJ(OSKLQVWRQH5RDG :HVW 0XPEDL0DKDUDVKWUD,QGLD
+//3,GHQWLILFDWLRQ1R$$%
+
+
+
+ :H GUDZ DWWHQWLRQ WR QRWH  E  RI WKH 6WDWHPHQW ZKLFK GHVFULEHV WKH XQGHWHUPLQHG
+FLUFXPVWDQFHV UHODWLQJ WR &29,' SDQGHPLF DQG LWV LPSOLFDWLRQV RQ WKH PDQDJHPHQW V
+DVVHVVPHQW RI WKH &RPSDQ\ V DELOLW\ WR JHQHUDWH VXIILFLHQW FDVK IORZV WR PHHW LWV ILQDQFLDO
+REOLJDWLRQVLQWKHIRUHVHHDEOHIXWXUHXQGHUVXFKXQGHWHUPLQHGFLUFXPVWDQFHV
+2XUFRQFOXVLRQRQWKH6WDWHPHQWLVQRWPRGLILHGLQUHVSHFWRIWKLVPDWWHU
+
+)RU'HORLWWH+DVNLQV 6HOOV//3
+&KDUWHUHG$FFRXQWDQWV
+)LUP¶V5HJLVWUDWLRQ1R:: 
+
+SAIRABEE
+NAINAR
+RAWTHER
+
+
+3ODFH0XPEDL
+'DWH$XJXVW
+
+Digitally signed by
+SAIRABEE NAINAR
+RAWTHER
+Date: 2021.08.13
+20:03:40 +05'30'
+
+
+
+
+
+6DLUD1DLQDU
+3DUWQHU 
+0HPEHUVKLS1R 
+8',1$$$$'/ 
+
+
+
+
+
+
+,1'(3(1'(17 $8',725¶6 5(9,(: 5(3257 21 5(9,(: 2) ,17(5,0 &2162/,'$7('
+),1$1&,$/5(68/76
+727+(%2$5'2)',5(&72562)68=/21(1(5*</,0,7('
+:HKDYHUHYLHZHGWKHDFFRPSDQ\LQJ6WDWHPHQWRI&RQVROLGDWHG8QDXGLWHG)LQDQFLDO5HVXOWVRI
+68=/21(1(5*</,0,7(' ³WKH3DUHQW´ DQGLWVVXEVLGLDULHV WKH3DUHQWDQGLWVVXEVLGLDULHV
+WRJHWKHU UHIHUUHG WR DV ³WKH *URXS´ DQG LWV VKDUH RI WKH QHW SURILW DIWHU WD[ DQG WRWDO
+FRPSUHKHQVLYHLQFRPHRI LWV DVVRFLDWH DQG MRLQW YHQWXUHV IRUWKH TXDUWHUHQGHG -XQH
+³WKH 6WDWHPHQW´  ZKLFK LQFOXGHV WKH EUDQFKHV RI WKH *URXS ORFDWHG DW 1HWKHUODQGV DQG
+*HUPDQ\EHLQJVXEPLWWHGE\WKH3DUHQWSXUVXDQWWRWKHUHTXLUHPHQWRI5HJXODWLRQRIWKH6(%,
+/LVWLQJ2EOLJDWLRQVDQG'LVFORVXUH5HTXLUHPHQWV 5HJXODWLRQVDVDPHQGHG
+7KLV6WDWHPHQWZKLFKLVWKHUHVSRQVLELOLW\RIWKH3DUHQW¶V0DQDJHPHQWDQGDSSURYHGE\WKH
+3DUHQW¶V %RDUG RI 'LUHFWRUV KDV EHHQ SUHSDUHG LQ DFFRUGDQFH ZLWK WKH UHFRJQLWLRQ DQG
+PHDVXUHPHQW SULQFLSOHV ODLG GRZQ LQ WKH ,QGLDQ $FFRXQWLQJ 6WDQGDUG  ³,QWHULP )LQDQFLDO
+5HSRUWLQJ´ ³,QG $6 ´  SUHVFULEHG XQGHU 6HFWLRQ RI WKH &RPSDQLHV $FW  UHDG ZLWK
+UHOHYDQWUXOHVLVVXHGWKHUHXQGHUDQGRWKHUDFFRXQWLQJSULQFLSOHVJHQHUDOO\DFFHSWHGLQ,QGLD2XU
+UHVSRQVLELOLW\LVWRH[SUHVVDFRQFOXVLRQRQWKH6WDWHPHQWEDVHGRQRXUUHYLHZ
+ :H FRQGXFWHG RXU UHYLHZ RI WKH 6WDWHPHQW LQ DFFRUGDQFH ZLWK WKH 6WDQGDUG RQ 5HYLHZ
+(QJDJHPHQWV 65( ³5HYLHZRI,QWHULP)LQDQFLDO,QIRUPDWLRQ3HUIRUPHGE\WKH,QGHSHQGHQW
+$XGLWRURIWKH(QWLW\´LVVXHGE\WKH,QVWLWXWHRI&KDUWHUHG$FFRXQWDQWVRI,QGLD ,&$, $UHYLHZ
+RI LQWHULP ILQDQFLDO LQIRUPDWLRQ FRQVLVWV RI PDNLQJ LQTXLULHV SULPDULO\ RI 3DUHQW¶V SHUVRQQHO
+UHVSRQVLEOH IRU ILQDQFLDO DQG DFFRXQWLQJ PDWWHUV DQG DSSO\LQJ DQDO\WLFDO DQG RWKHU UHYLHZ
+SURFHGXUHV$ UHYLHZLVVXEVWDQWLDOO\OHVVLQ VFRSHWKDQ DQ DXGLW FRQGXFWHGLQ DFFRUGDQFH ZLWK
+6WDQGDUGV RQ $XGLWLQJ VSHFLILHG XQGHU 6HFWLRQ    RI WKH &RPSDQLHV $FW  DQG
+FRQVHTXHQWO\GRHVQRWHQDEOHXVWRREWDLQDVVXUDQFHWKDWZHZRXOGEHFRPHDZDUHRIDOOVLJQLILFDQW
+PDWWHUVWKDWPLJKWEHLGHQWLILHGLQDQDXGLW$FFRUGLQJO\ZHGRQRWH[SUHVVDQDXGLWRSLQLRQ
+:HDOVRSHUIRUPHGSURFHGXUHVLQDFFRUGDQFHZLWKWKHFLUFXODULVVXHGE\WKH6(%,XQGHU5HJXODWLRQ
+   RI WKH 6(%, /LVWLQJ 2EOLJDWLRQV DQG 'LVFORVXUH 5HTXLUHPHQWV  5HJXODWLRQV  DV
+DPHQGHGWRWKHH[WHQWDSSOLFDEOH
+ 7KH 6WDWHPHQW LQFOXGHVWKHLQWHULP ILQDQFLDO UHVXOWVRIWKHHQWLWLHV OLVWHGLQ$QQH[XUH WRWKLV
+UHSRUW
+%DVHGRQRXUUHYLHZFRQGXFWHGDQGSURFHGXUHVSHUIRUPHGDVVWDWHGLQSDUDJUDSKDERYHDQG
+EDVHGRQWKHFRQVLGHUDWLRQRIWKHUHYLHZUHSRUWVRIWKHRWKHUDXGLWRUVUHIHUUHGWRLQSDUDJUDSK
+EHORZ QRWKLQJ KDV FRPH WR RXU DWWHQWLRQ WKDW FDXVHV XV WR EHOLHYH WKDW WKH DFFRPSDQ\LQJ
+6WDWHPHQWSUHSDUHGLQDFFRUGDQFHZLWKWKHUHFRJQLWLRQDQGPHDVXUHPHQWSULQFLSOHVODLGGRZQLQ
+WKHDIRUHVDLG,QGLDQ$FFRXQWLQJ6WDQGDUGDQGRWKHUDFFRXQWLQJSULQFLSOHVJHQHUDOO\DFFHSWHGLQ
+,QGLD KDV QRW GLVFORVHG WKH LQIRUPDWLRQ UHTXLUHG WR EH GLVFORVHG LQ WHUPV RI 5HJXODWLRQ  RI
+WKH6(%, /LVWLQJ 2EOLJDWLRQV DQG 'LVFORVXUH 5HTXLUHPHQWV  5HJXODWLRQV  DV DPHQGHG
+LQFOXGLQJWKHPDQQHULQZKLFKLWLVWREHGLVFORVHGRUWKDWLWFRQWDLQVDQ\PDWHULDOPLVVWDWHPHQW
+
+
+5HJG2IILFH2QH,QWHUQDWLRQDO&HQWHU7RZHUQG)ORRU6HQDSDWL%DSDW0DUJ(OSKLQVWRQH5RDG :HVW 0XPEDL0DKDUDVKWUD,QGLD //3
+,GHQWLILFDWLRQ1R$$% 
+
+
+
+
+
+ :H GUDZ DWWHQWLRQ WR QRWH  E  RI WKH 6WDWHPHQW ZKLFK GHVFULEHV WKH XQGHWHUPLQHG
+FLUFXPVWDQFHV UHODWLQJ WR &29,'  SDQGHPLF DQG LWV LPSOLFDWLRQ RQ WKH PDQDJHPHQW V
+DVVHVVPHQWRIWKH*URXS VDELOLW\WRJHQHUDWHVXIILFLHQWFDVKIORZVWRPHHWLWVILQDQFLDOREOLJDWLRQV
+LQWKHIRUHVHHDEOHIXWXUHXQGHUVXFKXQGHWHUPLQHGFLUFXPVWDQFHV
+2XUFRQFOXVLRQRQWKH6WDWHPHQWLVQRWPRGLILHGLQUHVSHFWRIWKLVPDWWHU
+:HGLGQRWUHYLHZWKHLQWHULPILQDQFLDOLQIRUPDWLRQRIWZRVXEVLGLDU\LQFOXGHGLQWKHFRQVROLGDWHG
+XQDXGLWHGILQDQFLDOUHVXOWVZKRVHLQWHULPILQDQFLDOLQIRUPDWLRQUHIOHFWWRWDOUHYHQXHRI1LOIRUWKH
+WRWDOQHWSURILWDIWHUWD[RI5VFURUHVDQGWRWDOFRPSUHKHQVLYHLQFRPHRI5VFURUHVIRU
+WKH TXDUWHU HQGHG -XQH   DV FRQVLGHUHG LQ WKH 6WDWHPHQW 7KHVH LQWHULP ILQDQFLDO
+LQIRUPDWLRQKDYHEHHQUHYLHZHGE\RWKHUDXGLWRUZKRVHUHSRUWKDYHEHHQIXUQLVKHGWRXVE\WKH
+0DQDJHPHQW DQG RXU FRQFOXVLRQ RQ WKH 6WDWHPHQW LQ VR IDU DV LW UHODWHV WR WKH DPRXQWV DQG
+GLVFORVXUHVLQFOXGHGLQUHVSHFWRIWKLVVXEVLGLDU\LVEDVHGVROHO\RQWKHUHSRUWRIWKHRWKHUDXGLWRU
+DQGWKHSURFHGXUHVSHUIRUPHGE\XVDVVWDWHGLQSDUDJUDSKDERYH
+2XUFRQFOXVLRQRQWKH6WDWHPHQWLVQRWPRGLILHGLVUHVSHFWRIWKLVPDWWHU
+7KHFRQVROLGDWHGXQDXGLWHGILQDQFLDOUHVXOWVLQFOXGHVWKHLQWHULPILQDQFLDOLQIRUPDWLRQRIWKLUW\
+RQH VXEVLGLDULHV ZKLFK KDYH QRW EHHQ UHYLHZHGE\ WKHLU DXGLWRUV ZKRVH LQWHULP ILQDQFLDO
+LQIRUPDWLRQ UHIOHFWWRWDO UHYHQXHRI 5VFURUHVWRWDOORVVDIWHUWD[RI 5V FURUHV DQGWRWDO
+FRPSUHKHQVLYHORVVRI 5V FURUHV IRUWKH TXDUWHU HQGHG -XQH DV FRQVLGHUHG LQ WKH
+6WDWHPHQW$FFRUGLQJWRWKHLQIRUPDWLRQDQGH[SODQDWLRQVJLYHQWRXVE\WKH0DQDJHPHQWWKHVH
+LQWHULP ILQDQFLDO LQIRUPDWLRQ DUH QRW PDWHULDO WR WKH *URXS¶V XQDXGLWHG ILQDQFLDO UHVXOWV DIWHU
+HOLPLQDWLRQ
+2XU&RQFOXVLRQRQWKH6WDWHPHQWLVQRWPRGLILHGLQUHVSHFWRIRXUUHOLDQFHRQWKHLQWHULPILQDQFLDO
+LQIRUPDWLRQFHUWLILHGE\WKH3DUHQW¶V0DQDJHPHQW
+
+)RU'HORLWWH+DVNLQV 6HOOV//3
+&KDUWHUHG$FFRXQWDQWV
+)LUP¶V5HJLVWUDWLRQ1R:: 
+
+SAIRABEE
+NAINAR
+RAWTHER
+
+
+
+3ODFH0XPEDL
+'DWH$XJXVW
+
+
+
+
+
+
+Digitally signed by
+SAIRABEE NAINAR
+RAWTHER
+Date: 2021.08.13
+20:14:16 +05'30'
+
+
+
+
+
+6DLUD1DLQDU
+3DUWQHU 
+0HPEHUVKLS1R 
+8',1$$$$'0 
+
+
+
+$11(;85(727+(,1'(3(1'(17$8',725¶65(3257
+5HIHUUHGWRLQSDUDJUDSKRIRXUUHSRUWRIHYHQGDWH 
+)ROORZLQJLVWKHOLVWRIVXEVLGLDULHVMRLQWYHQWXUHVDQGDVVRFLDWHVZKRVHUHVXOWVDUHLQFOXGHGLQ
+WKHVWDWHPHQWRI6X]ORQ(QHUJ\/LPLWHG
+
+
+1DPHRIWKHFRPSDQ\
+
+&RXQWU\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+$(5RWRU+ROGLQJ%9
+*DOH*UHHQ8UMD/LPLWHG
+0DQDV5HQHZDEOHV/LPLWHG
+6(%ODGHV7HFKQRORJ\%9
+6('ULYH7HFKQLN*PE+
+6()RUJH/LPLWHG
+6LURFFR5HQHZDEOHV/LPLWHG
+6HYHQWXV//& IRUPHUO\6XUH3RZHU//& 
+6XU\RGD\5HQHZDEOHV/LPLWHG
+6X\DVK5HQHZDEOHV/LPLWHG
+6X]ORQ(QHUJ\$6
+6X]ORQ(QHUJ\$XVWUDOLD3W\/WG
+6X]ORQ(QHUJ\%9
+6X]ORQ(QHUJ\.RUHD&R/WG
+6X]ORQ(QHUJ\/LPLWHG
+6X]ORQ*OREDO6HUYLFHV/LPLWHG
+6X]ORQ*XMDUDW:LQG3DUN/LPLWHG
+6X]ORQ3RZHU,QIUDVWUXFWXUH/LPLWHG
+6X]ORQ5RWRU&RUSRUDWLRQ
+6X]ORQ:LQG(QHUJ\ /DQND 3YW/LPLWHG
+6X]ORQ:LQG(QHUJ\%+
+6X]ORQ:LQG(QHUJ\(TXLSPHQW7UDGLQJ
+6KDQJKDL &R/WG
+6X]ORQ:LQG(QHUJ\(VSDQD6/
+6X]ORQ:LQG(QHUJ\/LPLWHG
+6X]ORQ:LQG(QHUJ\1LFDUDJXD6RFLHGDG$QRQLPD
+6X]ORQ:LQG(QHUJ\3RUWXJDO(QHUJLD(ORFLD
+8QLSHVVRDO/GD
+6X]ORQ:LQG(QHUJ\5RPDQLD65/
+6X]ORQ:LQG(QHUJ\6RXWK$IULFD 37< /WG
+6X]ORQ:LQG(QHUJ\8UXJXD\6$
+6X]ORQ:LQG(QHUML6DQD\L9H7LFDUHW6LUNHWL
+6:(5HQHZDEOHV/LPLWHG IRUPHUO\$QVKXPDQ
+5HQHZDEOHV/LPLWHG
+
+
+6:(:LQG3URMHFW6HUYLFHV/LPLWHG IRUPHUO\
+6KDUDQ\D5HQHZDEOHV/LPLWHG 
+7DULOR+ROGLQJ%9
+9DNUDWXQGD5HQHZDEOHV/LPLWHG
+
+7KH1HWKHUODQGV
+,QGLD
+,QGLD
+7KH1HWKHUODQGV
+*HUPDQ\
+,QGLD
+,QGLD
+86$
+,QGLD
+,QGLD
+'HQPDUN
+$XVWUDOLD
+7KH1HWKHUODQGV
+5HSXEOLFRI6RXWK.RUHD
+0DXULWLXV
+,QGLD
+,QGLD
+,QGLD
+86$
+6UL/DQND
+%RVQLDDQG+HU]HJRYLQD
+
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+
+&KLQD
+
+6XEVLGLDU\
+
+6SDLQ
+8QLWHG.LQJGRP
+1LFDUDJXD
+
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+
+3RUWXJDO
+
+6XEVLGLDU\
+
+5RPDQLD
+6RXWK$IULFD
+8UXJXD\
+7XUNH\
+
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+
+,QGLD
+
+6XEVLGLDU\
+
+,QGLD
+
+6XEVLGLDU\
+
+7KH1HWKHUODQGV
+,QGLD
+
+6XEVLGLDU\
+6XEVLGLDU\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5HODWLRQVKLS
+
+
+
+
+
+1DPHRIWKHFRPSDQ\
+
+&RXQWU\
+
+5HODWLRQVKLS
+
+
+
+
+
+
+9DOXP+ROGLQJ%9
+9DUDGYLQD\DN5HQHZDEOHV/LPLWHG
+9LJQDKDUWD5HQHZDEOH(QHUJ\/LPLWHG
+6X]ORQ:LQG(QHUJ\&RUSRUDWLRQ
+
+7KH1HWKHUODQGV
+,QGLD
+,QGLD
+86$
+
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+6XEVLGLDU\
+
+ 6X]ORQ3URMHFW9,,,//&
+
+86$
+
+6XEVLGLDU\
+
+ $DORN6RODUIDUPV/LPLWHG 
+
+,QGLD
+
+ $EKD6RODUIDUPV/LPLWHG 
+
+,QGLD
+
+$VVRFLDWH
+$VVRFLDWH
+
+ +HUDPED5HQHZDEOHV/LPLWHG 
+
+,QGLD
+
+$VVRFLDWH
+
+ 6KUH\DV6RODUIDUPV/LPLWHG 
+
+,QGLD
+
+$VVRFLDWH
+
+ 6X]ORQ(QHUJ\ 7LDQMLQ /WG
+
+&KLQD
+
+$VVRFLDWH
+
+ 9D\XGRRW6RODUIDUPV/LPLWHG 
+
+,QGLD
+
+-RLQWYHQWXUH
+
+ &RQVRUWLXP6X]ORQ±3DGJUHHQ&R/WG
+
+0DXULWLXV
+
+-RLQWYHQWXUH
+
+ 6X]ORQ*HQHUDWRUV/LPLWHG
+
+,QGLD
+
+-RLQWYHQWXUH
+
+&ODVVLILHGDVKHOGIRUVDOH
+8QGHU/LTXLGDWLRQ
+
+
+
+

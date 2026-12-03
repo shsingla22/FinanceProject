@@ -1,0 +1,702 @@
+
+
+
+
+
+
+
+
+
+
+Gross Revenue
+
+94,064
+
+97,173
+
+102,395
+
+104,101
+
+106,146
+
+Opex
+
+55,435
+
+59,008
+
+55,905
+
+60,817
+
+65,171
+
+EBITDA
+
+38,629
+
+38,165
+
+46,490
+
+43,284
+
+40,975
+
+41.1%
+
+39.3%
+
+45.4%
+
+41.6%
+
+38.6%
+
+Depreciation & Amortisation
+
+59,227
+
+57,388
+
+59,130
+
+58,043
+
+56,557
+
+EBIT
+
+(20,598)
+
+(19,223)
+
+(12,640)
+
+(14,759)
+
+(15,582)
+
+Interest and Financing Cost (net)
+
+50,823
+
+52,903
+
+52,839
+
+58,174
+
+60,331
+
+3
+
+1
+
+3
+
+4
+
+(1)
+
+EBITDA Margin
+
+Share of Profit/(Loss) from JV & associates
+Exceptional Items
+- Impairment (non-cash)
+
+-
+
+-
+
+(137)
+
+-
+
+-
+
+- Other Exceptional Items
+
+135
+
+(134)
+
+-
+
+-
+
+-
+
+(71,283)
+
+(72,259)
+
+(65,613)
+
+(72,929)
+
+(75,914)
+
+40
+
+50
+
+18
+
+38
+
+41
+
+(71,323)
+
+(72,309)
+
+(65,631)
+
+(72,967)
+
+(75,955)
+
+Other comprehensive income (net of Tax)
+
+(123)
+
+(32)
+
+182
+
+10
+
+30
+
+Total comprehensive income for the period
+
+(71,446)
+
+(72,341)
+
+(65,449)
+
+(72,957)
+
+(75,925)
+
+PBT
+Tax Expenses
+PAT
+
+
+Assets
+Non-current assets
+Property, plant and equipment (including RoU assets)
+Capital work-in-progress
+Intangible assets
+Intangible assets under development
+Investments accounted for using the equity method
+
+536,327
+
+649,427
+
+3,239
+
+4,607
+
+1,031,859
+404
+
+1,007,809
+172,204
+
+53
+
+56
+
+Financial ass ets
+Other non-current financial assets
+
+88,492
+
+88,417
+
+Deferred Tax Assets (net)
+Other non-current assets
+
+60
+111,502
+
+86
+110,150
+
+Total non-current assets (A)
+
+1,771,936
+
+2,032,756
+
+23
+
+15
+
+24,439
+
+26,532
+
+Cash and cash equivalents
+
+14,532
+
+1,879
+
+Bank balance other than cash and cash equivalents
+
+20,434
+
+6,398
+
+756
+
+657
+
+Current Tax Assets (Net)
+Other current ass ets
+
+6,031
+102,140
+
+109,957
+
+Total current assets (B)
+Assets classified as held for sale (C)
+Total Assets (A+B+C)
+
+168,355
+
+145,438
+
+1,940,291
+
+2,178,194
+
+Current assets
+Inventories
+Financial assets
+Current investments
+Trade receivables
+
+Loans to joint ventures and others
+Other current financial assets
+
+Equity and liabilities
+Equity
+Equity share capital
+
+321,188
+
+321,188
+
+Other equity
+Total equity (A)
+
+(940,836)
+(619,648)
+
+(1,085,356)
+(764,168)
+
+Non-Current Liabilities:
+Financial liabilities
+Long term borrowings
+Loans from banks and others
+
+28,363
+
+12,358
+
+Deferred payment obligations
+Trade payables
+
+1,731,145
+852
+
+1,954,178
+875
+
+114,325
+68,461
+
+261,136
+92,551
+
+384
+-
+
+463
+-
+
+Lease liabilities
+Other non-current financial liabilities
+Long term provisions
+Deferred tax liabilities (net)
+Other non-current liabilities
+Total Non-Current Liabilities (B)
+
+5,070
+
+4,679
+
+1,948,600
+
+2,326,240
+
+Current Liabilities:
+Financial liabilities
+Short term borrowings
+
+149,669
+
+141,502
+
+Trade payables
+
+131,699
+
+150,298
+
+Lease liabilities
+Other current financial liabilities
+
+114,109
+139,606
+
+112,590
+136,093
+
+76,018
+238
+
+75,304
+335
+
+Other current liabilities
+Short term provisions
+Total Current Liabilities (C)
+Total equity and liabilities (A+B+C)
+
+611,339
+
+616,122
+
+1,940,291
+
+2,178,194
+
+
+Subscriber Base (EoP)
+
+mn
+
+255.4
+
+253.0
+
+247.2
+
+243.8
+
+240.4
+
+234.4
+
+VLR Subscribers (EoP)
+
+mn
+
+241.7
+
+235.7
+
+229.5
+
+226.1
+
+218.7
+
+212.2
+
+Pre-paid Subs (% of EoP subscribers)
+
+%
+
+92.1%
+
+92.1%
+
+92.0%
+
+91.8%
+
+91.6%
+
+91.1%
+
+Average Revenue per User (ARPU) Blended
+
+INR
+
+104
+
+109
+
+115
+
+124
+
+128
+
+131
+
+Average Minutes of Use per User (MoU)
+
+min
+
+641
+
+630
+
+620
+
+610
+
+620
+
+599
+
+Blended Churn
+
+%
+
+3.5%
+
+2.9%
+
+3.4%
+
+3.4%
+
+3.5%
+
+4.3%
+
+2G Coverage - No. of Census Towns and Villages
+
+no.
+
+487,173
+
+487,173
+
+487,173
+
+487,173
+
+487,173
+
+487,173
+
+2G Coverage - Population
+
+mn
+
+1,218
+
+1,218
+
+1,218
+
+1,218
+
+1,218
+
+1,218
+
+Broadband Coverage - No. of Census Towns and Villages
+
+no.
+
+332,684
+
+334,749
+
+337,353
+
+338,427
+
+338,366
+
+339,165
+
+Broadband Coverage - Population
+
+mn
+
+1,023
+
+1,027
+
+1,029
+
+1,030
+
+1,031
+
+1,035
+
+4G Coverage - Population
+
+mn
+
+1,007
+
+1,012
+
+1,015
+
+1,017
+
+1,017
+
+1,022
+
+Total Unique Towers (EoP)
+
+no.
+
+180,674
+
+183,886
+
+184,579
+
+184,794
+
+184,607
+
+184,756
+
+Total Unique Broadband Towers (EoP)
+
+no.
+
+166,241
+
+167,548
+
+168,238
+
+169,016
+
+169,153
+
+169,771
+
+Total Broadband sites (3G+4G)
+
+no.
+
+447,114
+
+450,481
+
+450,330
+
+455,264
+
+454,727
+
+444,228
+
+Total Minutes of Use
+
+bn
+
+504
+
+480
+
+465
+
+452
+
+450
+
+428
+
+Total Data Volume (2G+3G+4G)
+
+bn MB
+
+5,497
+
+5,517
+
+5,242
+
+5,237
+
+5,425
+
+5,718
+
+Total Data Subscribers (2G+3G+4G)
+
+mn
+
+136.1
+
+136.7
+
+135.8
+
+135.7
+
+135.7
+
+135.2
+
+4G Subscribers
+
+mn
+
+112.9
+
+116.2
+
+117.0
+
+118.1
+
+119.0
+
+120.6
+
+Average Data Usage by 4G Subscriber
+
+MB
+
+15,081
+
+14,809
+
+14,008
+
+14,195
+
+14,625
+
+15,365
+
+
+
+

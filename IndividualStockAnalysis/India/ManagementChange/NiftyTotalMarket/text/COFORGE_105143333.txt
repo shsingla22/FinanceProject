@@ -1,0 +1,1753 @@
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Interim condensed consolidated statement of financial position
+(All amounts in Mn unless otherwise stated)
+Particulars
+
+Notes
+
+As at 30
+September 2021
+(In USD)
+Refer note 1(c)
+
+As at 30
+September 2021
+(In INR)
+
+As at 31 March
+2021
+(In INR)
+
+2 (a)
+
+62
+15
+142
+60
+26
+24
+4
+6
+10
+
+4,626
+1,113
+10,538
+4,426
+1,931
+1,814
+287
+414
+745
+
+3,601
+917
+4,407
+1,514
+1,447
+1,584
+358
+245
+254
+
+Total non-current assets
+
+349
+
+25,894
+
+14,327
+
+Current assets
+Trade receivables
+Contract assets
+Cash and cash equivalents
+Other current financial assets
+Other current assets
+Total current assets
+TOTAL ASSETS
+
+177
+16
+37
+8
+24
+262
+611
+
+13,081
+1,217
+2,736
+556
+1,797
+19,387
+45,281
+
+10,683
+629
+7,999
+547
+1,079
+20,937
+35,264
+
+Equity
+Issued Capital
+Reserves and surplus
+Equity attributable to owners of
+Coforge Limited
+
+8
+326
+334
+
+606
+24,162
+24,768
+
+606
+24,314
+24,920
+
+Non-controlling interests
+Total equity
+
+12
+346
+
+904
+25,672
+
+24,920
+
+LIABILITIES
+Non-Current Liabilities
+Borrowings
+Trade payables
+Lease liabilities
+Deferred tax liabilities (net of assets)
+Other financial liabilities
+Employee benefit obligations
+Other non-current liabilities
+
+45
+5
+8
+10
+30
+14
+3
+
+3,357
+388
+574
+740
+2,263
+1,008
+188
+
+3
+325
+548
+166
+696
+181
+
+Total non- current liabilities
+
+115
+
+8,518
+
+1,919
+
+Current liabilities
+Borrowings
+Trade payables
+Lease liabilities
+Other financial liabilities
+Employee benefit obligations
+Provisions
+Other current liabilities
+Total current liabilities
+TOTAL LIABILITIES
+
+13
+62
+6
+39
+4
+0
+26
+150
+265
+
+935
+4,562
+444
+2,924
+300
+3
+1,923
+11,091
+19,609
+
+7
+3,398
+268
+2,435
+222
+3
+2,092
+8,425
+10,344
+
+45,281
+
+35,264
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-use assets
+Goodwill
+Other intangible assets
+Deferred tax assets (net of liabilities)
+Trade receivables
+Income tax assets (net of provisions)
+Non current financial assets
+Other non-current assets
+
+2 (b)
+
+TOTAL EQUITY AND LIABILITIES
+611
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Interim condensed consolidated statement of profit and loss and other comprehensive income
+
+Particulars
+
+Note
+
+Revenue from operations
+Other income
+Total income
+
+5
+
+(All amounts in Mn unless otherwise stated)
+Period ended
+Period ended
+Period ended
+30 September 30 September 30 September
+2021
+2021
+2020
+(In USD)
+(In INR)
+(In INR)
+Refer note 1(c)
+409
+30,310
+22,107
+238
+115
+3
+412
+30,548
+22,222
+
+Expenses
+Cost of hardware and third-party software
+Sub-contracting / technical fees
+Employee benefits expense
+Depreciation and amortisation expense
+Other expenses
+Finance cost
+Total expenses
+
+25
+41
+250
+15
+27
+4
+362
+
+1,881
+3,028
+18,538
+1,122
+2,002
+284
+26,855
+
+1,735
+1,655
+13,368
+925
+1,848
+77
+19,608
+
+Profit before income taxes
+Income tax expense
+Profit for the period
+
+50
+11
+39
+
+3,693
+766
+2,927
+
+2,614
+563
+2,051
+
+1
+
+68
+
+348
+
+(3)
+0
+
+(200)
+(16)
+
+39
+(86)
+
+0
+
+(22)
+
+21
+
+Income tax relating to items that will not be reclassified to profit
+or loss
+
+0
+
+6
+
+(7)
+
+Other comprehensive income/(loss) for the period, net of tax
+Total comprehensive income for the period
+
+(2)
+37
+
+(164)
+2,763
+
+315
+2,366
+
+36
+3
+39
+
+2,703
+224
+2,927
+
+2,006
+45
+2,051
+
+(2)
+(2)
+
+(164)
+(164)
+
+315
+315
+
+34
+3
+37
+
+2,539
+224
+2,763
+
+2,321
+45
+2,366
+
+Earnings per equity share (of Rs 10 each) attributable to owners of Coforge Limited
+Basic earnings per share
+10
+0.60
+Diluted earnings per share
+10
+0.59
+
+44.61
+43.63
+
+32.66
+32.23
+
+Other comprehensive income/(loss)
+Items to be reclassified to profit or loss
+Fair value changes on derivatives designated as cash flow
+hedge, net
+Exchange differences on translation of foreign operations
+Income tax relating to items that will be reclassified to profit or
+loss
+Items not to be reclassified to profit or loss
+Remeasurement of post - employment benefit obligations
+(expenses) / income
+
+Profit is attributable to:
+Owners of Coforge Limited
+Non-controlling interests
+
+Other comprehensive income/(loss) is attributable to:
+Owners of Coforge Limited
+Non-controlling interests
+Total comprehensive income is attributable to:
+Owners of Coforge Limited
+Non-controlling interests
+
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+
+-
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Interim condensed consolidated statement of changes in equity for the period ended 30 September 2021 and 30 September 2020
+(All amounts in Rs Mn unless otherwise stated)
+
+Equity Shares
+Description
+
+Balance at 1 April 2020
+Profit for the period
+Other Comprehensive Income
+Total Comprehensive Income for the period
+Shares issued on exercise of employee stock options
+Transferred from employee stock option reserve on exercise of
+stock options
+Shares based payments expense
+Dividend paid
+Change in fair value of NCI
+Derecognition of NCI to Financial liability
+Buy back of equity shares including transaction cost
+Balance as at 30 September 2020
+
+Reserves and Surplus
+
+Equity Shares
+(Numbers)
+
+Equity Share
+Capital
+
+Capital
+Reserve
+
+Capital
+Redemption
+Reserve
+
+62,494,559
+
+625
+
+11
+
+17
+
+37,300
+-
+
+0
+-
+
+(1,956,290)
+60,575,569
+
+(19)
+606
+
+-
+
+-
+
+-
+
+-
+
+11
+
+19
+36
+
+Securities
+Premium
+
+Employee
+stock
+option
+
+General
+Reserves
+
+Retained
+Earnings
+
+1,053
+
+83
+
+2,306
+
+19,729
+
+Foreign
+Currency
+Translation
+Reserve
+(197)
+511
+
+-
+
+-
+
+2,006
+14
+2,020
+-
+
+262
+262
+-
+
+-
+
+12
+15
+
+(15)
+
+(1,053)
+27
+
+238
+306
+
+(249)
+2,057
+
+(687)
+(33)
+(2,864)
+18,165
+
+65
+
+Equity Shares
+Description
+
+Balance at 1 April 2021
+
+Cash Flow
+Hedging
+Reserve
+
+23,513
+
+39
+39
+-
+
+2,006
+315
+2,321
+12
+-
+
+45
+45
+-
+
+2,051
+315
+2,366
+12
+-
+
+550
+
+238
+(687)
+(33)
+(4,147)
+21,217
+
+(45)
+-
+
+238
+(687)
+(33)
+(45)
+(4,147)
+21,217
+
+Total
+Reserves
+and
+Surplus
+
+Noncontrolling
+interest
+
+Reserves and Surplus
+Capital
+Reserve
+
+Capital
+Redemption
+Reserve
+
+Securities
+Premium
+
+Employee
+stock
+option
+
+General
+Reserves
+
+Retained
+Earnings
+
+Cash Flow
+Hedging
+Reserve
+
+60,592,349
+
+606
+
+11
+
+36
+
+39
+
+523
+
+2,057
+
+20,689
+
+77
+
+Foreign
+Currency
+Translation
+Reserve
+882
+
+-
+
+-
+
+52
+52
+129
+
+-
+
+-
+
+-
+
+0
+-
+
+-
+
+-
+
+4
+22
+
+(22)
+
+-
+
+2,703
+(16)
+2,687
+-
+
+606
+
+11
+
+36
+
+65
+
+227
+728
+
+2,057
+
+(1,574)
+(1,348)
+20,454
+
+Total
+
+-
+
+Equity Share
+Capital
+
+-
+
+Noncontrolling
+interest
+
+23,513
+
+Equity Shares
+(Numbers)
+
+Profit for the period
+Other Comprehensive Income
+Total Comprehensive Income for the period
+Shares issued on exercise of employee stock options
+26,249
+Transferred from Employee Stock Option Reserve on exercise of
+stock options
+Shares based payments expense
+Dividend paid
+Change in fair value of NCI
+Dividend from subsidiary
+Derecognition of NCI to financial liability
+NCI arising on acquisition of subsidiary (Refer note 8)
+Balance as at 30 September 2021
+60,618,598
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+
+Total
+Reserves
+and
+Surplus
+
+Total
+
+24,314
+
+-
+
+24,314
+
+(200)
+(200)
+-
+
+2,703
+(164)
+2,539
+
+224
+224
+
+2,927
+(164)
+2,763
+
+-
+
+-
+
+-
+
+682
+
+227
+(1,574)
+(1,348)
+24,162
+
+(416)
+(927)
+2,023
+904
+
+227
+(1,574)
+(1,348)
+(416)
+(927)
+2,023
+25,066
+
+4
+
+4
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Interim condensed consolidated statement of cash flows
+
+Particulars
+
+(All amounts in Mn unless otherwise stated)
+Period ended
+Period ended
+30 September
+30 September
+2021
+2020
+(In USD)
+(In INR)
+(In INR)
+Refer note 1(c)
+
+Period ended
+30 September 2021
+
+Cash flow from operating activities
+Profit before tax
+
+50
+
+3,693
+
+2,614
+
+15
+0
+4
+3
+0
+0
+0
+(1)
+21
+
+1,122
+2
+264
+234
+2
+(24)
+(2)
+(46)
+1,552
+
+925
+5
+59
+247
+325
+(30)
+(4)
+(31)
+1,496
+
+Changes in operating assets and liabilities
+(Increase)/Decrease in trade receivables
+(Increase)/Decrease in other financial assets
+(Increase)/Decrease in other assets
+Increase/(Decrease) in provisions
+Increase/(Decrease) in trade payables
+Increase/(Decrease) in other liabilities
+Cash used in operations
+Income taxes paid
+Net cash inflow from operating activities
+
+(36)
+11
+(13)
+2
+9
+(2)
+(29)
+(16)
+26
+
+(2,686)
+809
+(940)
+169
+672
+(180)
+(2,156)
+(1,170)
+1,919
+
+(717)
+(96)
+(170)
+79
+388
+181
+(335)
+(902)
+2,873
+
+Cash flow from investing activities
+Purchase of property, plant and equipment
+Proceeds from sale of property, plant and equipment
+Acquisition of a subsidiary/operations, net of cash acquired (Refer note 8)
+Proceeds from sale of current investments
+Interest received on bank deposits
+Net cash outflow from investing activities
+
+(14)
+0
+(113)
+6
+0
+(121)
+
+(1,040)
+20
+(8,444)
+450
+11
+(9,003)
+
+(403)
+7
+(264)
+21
+68
+(571)
+
+-
+
+-
+
+Adjustments for
+Depreciation and amortisation expense
+Loss on disposal of property, plant and equipment (net)
+Interest and finance charges
+Employee share-based payment expense
+Allowance for doubtful debts & contract assets (net)
+Dividend and interest income
+Realised and unrealised loss/ (gain) on investments
+Unwinding of discount - Finance Income
+
+Cash flow from financing activities
+Payment for buy back of own equity shares (including taxes)
+Proceeds from issue of shares (including securities premium)
+Purchase of additional stake in subsidiaries
+Proceeds from term loan
+Repayment of term loan
+Payment of principal portion of lease liabilities
+Interest paid
+Dividends paid
+Net cash inflow/(outflow) from financing activities
+Net increase (decrease) in cash and cash equivalents
+Cash and cash equivalents at the beginning of the financial year
+Effects of exchange rate changes on cash and cash equivalents
+Cash and cash equivalents at the end of the period
+
+0
+(1)
+59
+(1)
+(2)
+(2)
+(27)
+26
+
+4
+(72)
+4,331
+(56)
+(172)
+(112)
+(1,990)
+1,933
+
+(4,166)
+12
+(1,411)
+(295)
+(152)
+(55)
+(684)
+(6,751)
+
+(69)
+108
+(2)
+37
+
+(5,151)
+7,999
+(112)
+2,736
+
+(4,449)
+8,195
+31
+3,777
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Interim condensed consolidated statement of cash flows
+(All amounts in Mn unless otherwise stated)
+
+Particulars
+
+Period ended
+30 September 2021
+(In USD)
+Refer note 1(c)
+
+Cash and Cash Equivalents comprise of:
+Balances with banks
+Fixed deposit accounts (less than 3 months maturity)
+Total cash and cash equivalents as per statement of
+financial position
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+
+37
+37
+
+Period ended
+30 September
+2021
+(In INR)
+
+2,736
+2,736
+
+Period ended
+30 September
+2020
+(In INR)
+
+3,730
+47
+3,777
+
+
+Notes to the interim condensed consolidated financial statements as at and for the period ended 30 September 2021
+1 (a) Background
+Coforge Limited (formerly known as NIIT Technologies Limited) ("the Company") is a Company limited by shares, incorporated
+and domiciled in India. The Company delivers services around the world directly and through its network of subsidiaries and
+overseas branches (collectively known as "the Group"). The Group is rendering Information Technology/ Information Technology
+Enabled Services ("IT / ITES") across various geographies viz Americas, Europe, Middle East and Africa, India and Asia Pacific;
+and is engaged in Application Development & Maintenance, Managed Services, Cloud Computing and Business Process
+Outsourcing to organizations in a number of sectors viz. Financial Services, Insurance, Travel, Transportation & Logistics,
+Manufacturing & Distribution and Government. The Company is a public listed company and is listed on Bombay Stock Exchange
+(BSE) and the National Stock Exchange (NSE).
+On June 14, 2020, the Shareholders of the Company have approved the proposed change in name of the Company from “NIIT
+Technologies Limited” to “Coforge Limited”. The name of the Company has been changed from “NIIT Technologies Limited” to
+“Coforge Limited” w.e.f. August 3, 2020 vide certificate of incorporation pursuant to change of name issued by the Ministry of
+Corporate Affairs, Government of India.
+1 (b) Basis of preparation of interim condensed consolidated financial statements
+(i) Compliance with IFRS
+These interim condensed consolidated financial statements for the six months ended 30 September 2021 have been prepared in
+accordance with IAS 34, Interim Financial Reporting. The interim condensed consolidated financial statements do not include all
+the information and disclosures required in the annual financial statements, and should be read in conjunction with the Group’s
+annual consolidated financial statements as at and for the year ended 31 March 2021.
+(ii) New standards, interpretations and amendments adopted by the Group
+The accounting policies adopted in the preparation of the interim condensed consolidated financial statements are consistent with
+those followed in the preparation of the Group’s annual consolidated financial statements for the year ended 31 March 2021. The
+Group has not early adopted any standard, interpretation or amendment that has been issued but is not yet effective. Below
+amendment apply for the first time in 1 April 2021, but do not have an impact on the interim condensed consolidated financial
+statements of the Group.
+-Interest Rate Benchmark Reform – Phase 2: Amendments to IFRS 9, IAS 39, IFRS 7, IFRS 4 and IFRS 16
+The amendments provide temporary reliefs which address the financial reporting effects when an interbank offered rate (IBOR) is
+replaced with an alternative nearly risk-free interest rate (RFR). The amendments include the following practical expedients:
+• A practical expedient to require contractual changes, or changes to cash flows that are directly required by the reform, to be
+treated as changes to a floating interest rate, equivalent to a movement in a market rate of interest
+• Permit changes required by IBOR reform to be made to hedge designations and hedge documentation without the hedging
+relationship being discontinued
+• Provide temporary relief to entities from having to meet the separately identifiable requirement when a RFR instrument is
+designated as a hedge of a risk component
+These amendments had no impact on the interim condensed consolidated financial statements of the Group.
+
+
+1 (c) Convenience translation
+The interim condensed consolidated financial statements are stated in million of INR. However, solely for the convenience of the
+readers, the interim condensed consolidated statement of financial position as at 30 September 2021, the interim condensed
+consolidated statement of profit and loss and other comprehensive income, and interim condensed consolidated statement of cash
+flows for the period ended 30 September 2021 were converted into U.S. dollars at the exchange rate of 74.16 INR per USD which is
+the noon buying rate in New York City for cable transfer in non-U.S currencies as certified for customs purposes by the Federal
+Reserve Bank of New York on 30 September 2021. This arithmetic conversion should not be construed as representation that the
+amounts expressed in INR may be converted into USD at that or any other exchange rate. Such numbers are not in compliance as
+per the requirements of IFRS.
+1 (d) Impact of COVID 19 pandemic
+The Group has evaluated the impact of COVID-19 pandemic on various aspects of its business and operations, including (i)
+constraints, if any, on its ability to render services which may require reassessment of estimations of costs to complete contracts;
+(ii) financial condition of its customers and their ability to pay; (iii) penalties relating to breaches of service level agreements; (iv)
+termination or suspension of contracts by its customers; and (v) impairment of goodwill and intangible assets. In developing the
+assumption relating to the possible future uncertainties in the global conditions because of the pandemic, the Group, as on date of
+approval of these financial statements, used internal and external sources of information. The Group has performed sensitivity
+analysis on the assumptions used and based on current estimates expects the carrying amount of its assets will be recovered. The
+impact of COVID-19 on the interim condensed consolidated financial statements may differ from that estimated as at the date of
+approval of these interim condensed consolidated financial statements.
+2 (a) Property, plant and equipment
+Acquisitions and disposals
+During the six months ended 30 September 2021, the Group acquired assets for use in normal course of business with a cost of Rs.
+676 Mn (30 September 2020: Rs. 289 Mn), excluding property, plant and equipment acquired through a business combination (see
+Note 8) and disposed assets with a net book value of Rs. 19 Mn during the period ended 30 September 2021 (30 September 2020:
+Rs. 12 Mn), resulting in a net gain/(loss) on disposal of Rs. 1 Mn (30 September 2020: Rs. (5) Mn).
+2 (b) Intangible assets
+Acquisitions and disposals
+During the six months ended 30 September 2021, the Group acquired intangible assets for use in normal course of business with a
+cost of Rs. 299 Mn (30 September 2020: Rs. 268 Mn), excluding intangible assets acquired through a business combination (see
+Note 8) and assets with a net book value of Rs. 3 Mn were disposed by the Group during the period ended 30 September 2021 (30
+September 2020: Nil), resulting in a net loss on disposal of Rs. 3 Mn (30 September 2020: Nil).
+
+
+(All amounts in Rs Mn unless otherwise stated)
+2 (c) Commitments
+Capital expenditure contracted for at the end of the reporting period but not recognised as
+liabilities is as follows:
+Particulars
+Property, plant and equipment
+Intangible assets
+
+30 September 2021 31 March 2021
+268
+24
+70
+52
+
+
+(All amounts in Rs Mn unless otherwise stated)
+3 Contingent liabilities
+Contingent liabilities
+The Group had contingent liabilities in respect of:
+Claims against the Group not acknowledged as debts
+Income tax matters pending disposal by the Indian tax authorities
+Total
+
+30 September 2021
+
+31 March 2021
+
+376
+376
+
+368
+368
+
+Claims against the Group not acknowledged as debts as on 30 September 2021 include demand from the Indian
+Income tax authorities on certain matters relating to availment of tax holiday.
+The Group is contesting these demands and the management including its tax advisors believe that its position will
+more likely be upheld in the appellate process. The management believes that the ultimate outcome of these
+proceedings will not have a material adverse effect on the Group's financial position and results of operations.
+The Code on Social Security, 2020 (‘Code’) relating to employee benefits during employment and post-employment
+benefits received Presidential assent in September 2020. The Code has been published in the Gazette of India.
+However, the date on which the Code will come into effect has not been notified and the final rules / interpretation
+have not yet been issued. The Group will assess the impact of the Code when it comes into effect and will record any
+related impact in the period the Code becomes effective.
+
+
+4
+
+(All amounts in Rs Mn unless otherwise stated)
+Fair value measurements
+The carrying value and fair value of financial instruments by categories as of 30 September 2021 and 31 March
+2021 were as follows:
+As at 30 September 2021
+Financial assets
+Trade receivables
+Derivative instruments
+Other long-term financial assets
+Total Financial assets
+Financial liabilities
+Non-current borrowings
+Non controlling interest *
+Trade payable
+Derivative instruments
+Total Financial liabilities
+As at 31 March 2021
+Financial assets
+Trade receivables
+Investments in Mutual funds
+Derivative instruments
+Other long-term financial assets
+Total Financial assets
+Financial liabilities
+Non-current borrowings
+Non controlling interest *
+Trade payable
+Derivative instruments
+Total Financial liabilities
+
+FVPL
+
+FVTOCI
+
+Amortized
+Cost
+
+Carrying
+amount
+
+Fair value
+
+-
+
+195
+195
+
+1,814
+414
+2,228
+
+1,814
+195
+414
+2,423
+
+1,814
+195
+414
+2,423
+
+-
+
+9
+9
+
+3,357
+388
+3,745
+
+3,357
+2,920
+388
+9
+6,674
+
+3,357
+2,920
+388
+9
+6,674
+
+FVPL
+
+FVTOCI
+
+Amortized
+Cost
+
+Carrying
+amount
+
+Fair value
+
+124
+124
+
+167
+167
+
+1,584
+245
+1,829
+
+1,584
+124
+167
+245
+2,120
+
+1,584
+124
+167
+245
+2,120
+
+-
+
+61
+61
+
+3
+325
+328
+
+3
+708
+325
+61
+1,097
+
+3
+708
+325
+61
+1,097
+
+The carrying amounts of trade receivables, trade payables, capital creditors, unbilled revenue, security deposits, unpaid dividend
+account, long term deposits with bank, cash and cash equivalents, short-term borrowings, trade and other payables, unclaimed
+dividend are considered to be the same as their fair values, due to their short term nature.
+* Fair value of NCI amounting to Rs. 2,920 Mn (31 March 2021 Rs. 708 Mn) has been measured through fair valuation by other
+equity. Also refer note 8.
+
+
+(i) Fair value hierarchy
+This section explains the judgments and estimates made in determining the fair values of the financial instruments that are:
+(a) recognized and measured at fair value and
+(b) measured at amortized cost and for which fair values are disclosed in the financial statements.
+To provide an indication about the reliability of the inputs used in determining fair value, the group has classified its financial
+instruments into the three levels prescribed under the accounting standard.
+An explanation of each level follows underneath the table.
+Financial assets and liabilities for which fair value measurement is
+used or disclosed at 30 September 2021
+Financial assets
+Financial Investments at FVPL
+Mutual funds
+Derivatives designated as hedges
+Derivative financial assets
+Financial assets at amortised costs
+Trade receivables
+Other long-term financial assets
+Total financial assets
+Financial Liabilities
+Derivatives designated as hedges
+Derivative financial liability
+Other financial liabilities
+Non controlling interest
+Financial liabilities at amortised costs
+Borrowings
+Trade payable
+Total financial Liabilities
+Financial assets and liabilities for which fair value measurement is
+used or disclosed at 31 March 2021
+Financial assets
+Financial Investments at FVPL
+Mutual funds
+Derivatives designated as hedges
+Derivative financial Assets
+Financial assets at amortised costs
+Trade receivables
+Other long-term financial assets
+Total financial assets
+Financial Liability
+Derivatives designated as hedges
+Derivative financial liability
+Other financial liabilities
+Non controlling interest
+Financial liabilities at amortised costs
+Borrowings
+Trade payable
+Total financial Liability
+
+Level 1
+
+Level 2
+
+Level 3
+
+-
+
+-
+
+-
+
+-
+
+-
+
+195
+
+-
+
+195
+
+-
+
+1,814
+414
+2,423
+
+-
+
+1,814
+414
+2,423
+
+-
+
+9
+
+-
+
+9
+
+-
+
+-
+
+2,920
+
+2,920
+
+-
+
+3,357
+388
+3,754
+
+2,920
+
+3,357
+388
+6,674
+
+-
+
+-
+
+Total
+
+Level 1
+
+Level 2
+
+Level 3
+
+124
+
+-
+
+-
+
+124
+
+-
+
+167
+
+-
+
+167
+
+124
+
+1,584
+245
+1,996
+
+-
+
+1,584
+245
+2,120
+
+-
+
+Total
+
+-
+
+61
+
+-
+
+61
+
+-
+
+-
+
+708
+
+708
+
+-
+
+3
+325
+389
+
+708
+
+3
+325
+1,097
+
+-
+
+
+(All amounts in Rs Mn unless otherwise stated)
+Level 1: Level 1 hierarchy includes financial instruments measured using quoted prices. This includes listed equity instruments,
+traded bonds and mutual funds that have quoted price. The fair value of all equity instruments (including bonds) which are traded in
+the stock exchanges is valued using the closing price as at the reporting period.
+Level 2: The fair value of financial instruments that are not traded in an active market (for example, traded bonds, over-the-counter
+derivatives) is determined using valuation techniques which maximize the use of observable market data and rely as little as possible
+on entity-specific estimates. If all significant inputs required to fair value an instrument are observable, the instrument is included in
+level 2.
+Level 3: If one or more of the significant inputs is not based on observable market data, the instrument is included in level 3. This is
+the case for unlisted equity securities, contingent consideration and indemnification asset included in level 3.
+The Group's policy is to recognize transfers into and transfers out of fair value hierarchy levels at the end of reporting period. There
+has been no transfer during the period.
+(ii) Valuation technique used to determine fair value
+Specific valuation techniques used to value financial instruments include:
+- The use of quoted market prices for similar instruments.
+-Derivative financial instruments are valued based on quoted prices for similar assets and liabilities in active markets or inputs that
+are directly or indirectly observable in the marketplace.
+- The fair value of the remaining financial instruments is determined using discounted cash flow analysis.
+Non controlling interest
+(i) Revenue inputs - Based on past performance and management’s expectations of market development.
+(ii) Budgeted operating margin - Based on past performance and management’s expectations for the future.
+(iii) Pre-tax discount rates - Reflect specific risks relating to the relevant geography in which they operate.
+Quantitative details of input used in valuation of fair value of NCI
+30 September 2021
+31 March 2021
+Revenue (% annual growth rate)
+10%
+10%
+Budgeted operating margin (%)
+25%
+25%
+Pre-tax discount rate (%)
+19.5%
+19.5%
+If the revenue/ budgeted operating margin unobservable inputs used in the valuation of Level 3 financial liability for future
+acquisition had been 1% change than management’s estimates, then it would not have significant impact in its value and other equity.
+(iii) NCI Put Option liability
+Liability for call and put options issued to non-controlling interests which do not grant present access to ownership interest to us is
+recognized at the present value of the redemption amount and is reclassified from equity. At the end of each reporting period, the noncontrolling interests subject to the put option is derecognized and the difference between the amount derecognized and present value
+of the redemption amount, which is recorded as a financial liability, is accounted for as an equity transaction. Considering the call and
+put option granted, the carrying amount of financial liability recognised at 30 September 2021 is Rs. 2,920 Mn (31 March 2021: Rs.
+708 Mn).
+
+
+(All amounts in Rs Mn unless otherwise stated)
+Period ended
+30 September 2021
+5
+
+Period ended
+30 September 2020
+
+Revenue from operations
+Sale of products
+1,485
+1,228
+Sale of services
+28,825
+20,879
+Total revenue from operations
+30,310
+22,107
+Revenue from operations include gain/ (loss) on account of hedge amounting to Rs. 115 Mn and Rs (76) Mn for period ended 30 September 2021
+and 30 September 2020 respectively.
+Timing of revenue recognition
+Goods transferred at a point in time
+Services transferred over time
+Total revenue from operations
+
+1,485
+28,825
+30,310
+
+1,228
+20,879
+22,107
+
+Period ended
+30 September 2021
+6,843
+9,091
+5,691
+8,685
+30,310
+
+Period ended
+30 September 2020
+3,792
+7,450
+4,218
+6,647
+22,107
+
+Period ended
+30 September 2021
+4,026
+4,361
+6,174
+5,171
+3,047
+7,531
+30,310
+
+Period ended
+30 September 2020
+3,580
+3,265
+4,224
+4,425
+463
+6,150
+22,107
+
+Period ended
+30 September 2021
+13,871
+16,439
+30,310
+
+Period ended
+30 September 2020
+10,454
+11,653
+22,107
+
+5 (a)
+(i) Disaggregate revenue information
+Refer note 7 for geographical revenue disaggregation. In addition the group maintain revenue by verticals:
+The table below presents disaggregated revenues from operations by verticals:
+Vertical
+Banking and financial services
+Insurance
+Travel, transportation and hospitality
+All Others
+Total Revenue
+Revenue by Service line
+(ii)
+Product Engineering
+Intelligent Automation
+Data and Integration
+Cloud and Infrastructure Management
+Business Process Management
+Application Development and Maintenance
+Total Revenue
+(iii)
+
+Revenue by Project type
+Time-and-material
+Fixed-price*
+Total Revenue
+*Comprises fixed capacity, fixed monthly, transaction based and licensed related contract.
+
+
+6
+
+(All amounts in Rs Mn unless otherwise stated)
+Related party transactions
+Coforge Limited's principal related parties consist of holding Company Hulst B.V., Netherlands, its
+own subsidiaries and key managerial personnel. The Group's material related party transactions
+and outstanding balances are with related parties with whom the Group routinely enter into
+transactions in the ordinary course of business.
+Transactions and balances with its own subsidiaries are eliminated on consolidation.
+A Details of transaction with related parties:
+Nature of Transactions
+
+Holding
+Company
+
+Rendering of Services
+Dividend Paid
+
+875
+(482)
+
+Parties in
+which Key
+Managerial
+Personnel of
+the Group are
+interested
+
+Total
+
+1
+(15)
+875
+(482)
+
+1
+(15)
+-
+
+Figures in parenthesis represent previous period’s figures
+B Transactions with Key Managerial Personnel (KMP)
+The table below describes the related party transactions with key management personnel which
+comprises directors and executive officers under IAS 24:
+Particulars
+
+Period ended
+30 September
+2021
+
+Period
+ended
+30
+September
+2020
+
+Short term employee benefits**
+215
+Commission & sitting fees
+13
+Post employment benefits*
+3
+Remuneration paid
+231
+Share based payment transactions
+145
+Total of compensation
+376
+*As gratuity and compensated absences are computed for all the employees in aggregate, the
+amounts relating to the key managerial personnel cannot be individually identified.
+
+121
+12
+4
+137
+174
+311
+
+** At each reporting period, the Group accrues employee bonuses for all the employees in aggregate,
+which are individually identified in the subsequent financial year. Accordingly, the above includes
+bonus pertaining to March 2021 paid during the period.
+C Outstanding balances with related parties:
+Particulars
+
+Parties in which the key managerial personnel or the relatives of the
+key managerial personnel are interested
+
+Receivables as
+Receivables
+at 30
+as at 31
+September
+March 2021
+2021
+
+10
+
+2
+
+There is no allowance on account of impairment on receivables in relation to any outstanding
+balances, and no expense has been recognised in respect of such impairment of receivables due from
+related parties.
+
+

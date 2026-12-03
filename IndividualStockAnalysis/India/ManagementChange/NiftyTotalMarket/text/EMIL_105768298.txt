@@ -1,0 +1,49 @@
+To,
+Listing Compliance Department,
+The National Stock Exchange of India Ltd.,
+(Through NEAPS)
+Symbol: EMIL
+
+Listing Compliance Department
+BSE Limited
+(Through BSE Listing Centre)
+
+Scrip Code: 543626
+
+Series: EQ
+ISIN: INE02YR01019
+
+Dear Sir/Madam,
+Sub: Regulation 30 read with Schedule III Part B of SEBI (LODR) Regulations, 2015.
+Pursuant to regulation 30(4) of the SEBI (LODR) 2015, this is to inform you that Electronics
+Mart India Limited has commenced the commercial operations of a new Multi Brand Store
+under the brand name ‘ELECTRONICS MART’ on 23rd February 2024 at the following
+location in New Delhi: Address
+Area
+
+17 Block K, Lajpat Nagar-II, New Delhi –110024
+6,800 Square feet
+
+We request that you kindly take the above information on record.
+Thanking You,
+For and on behalf of Electronics Mart India Limited
+RAJIV
+KUMAR
+
+Digitally signed by RAJIV KUMAR
+DN: c=IN, st=Telangana,
+2.5.4.20=603607f0553c6d4ca2fd3b4aaa03896c37ea7a9a3
+0c9403b9221879aeae598cd, postalCode=500019,
+street=Nallagandla , Lingampalli , Kv Rangareddy,
+pseudonym=a93aaacfd4f74273b1a8ec336dec7598,
+serialNumber=47b922c7bccc7032e4786af83016c952ee7c
+8ee416f0cdb4b8c49cdbf950dac2, o=Personal, cn=RAJIV
+KUMAR
+Date: 2024.02.23 17:37:02 +05'30'
+
+Rajiv Kumar
+Company Secretary and Compliance Officer
+Date: 23rd February 2024
+Place: Hyderabad
+
+

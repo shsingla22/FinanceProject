@@ -1,0 +1,2394 @@
+10 November 2023
+swan/nse/bse
+Dept. of Corporate Compliances,
+National Stock Exchange Limited,
+Exchange Plaza, Plot No. C/1, G Block,
+Bandra –Kurla Complex, Bandra-East,
+Mumbai – 400 051
+Symbol: SWANENERGY
+
+Dept. of Corporate Service
+BSE Limited,
+P.J. Tower, Dalal Street, Fort,
+Mumbai – 400 001
+Scrip Code: 503310
+
+Dear Sir / Madam,
+Sub: Unaudited Standalone & Consolidated Financial Results for the Quarter and Half Year
+ended September 30, 2023 (IND AS Compliant)
+In compliance with Regulations 33 & 30 of the SEBI (Listing Obligations and Disclosure
+Requirements), Regulations, 2015, we enclose herewith the un-audited standalone & consolidated
+Financial Results for the quarter and half year ended September 30, 2023 along with the Limited
+Review Report issued by the Statutory Auditors of the Company.
+These results have been reviewed by the Audit Committee and had been subsequently approved by
+the Board at their respective meetings held today i.e. November 10, 2023.
+The Board meeting commenced at 10:30 a.m. and concluded at 11.40 a.m.
+We request you to please take on record the above and post the same on your website for
+dissemination to the public.
+Thanking you,
+Yours faithfully,
+For Swan Energy Limited
+Digitally signed by
+ARUN
+ARUN SATYANARAIN
+SATYANARAI AGARWAL
+Date: 2023.11.10
+N AGARWAL 11:43:16 +05'30'
+
+(Arun S. Agarwal)
+Company Secretary
+Enclosure: as above
+
+
+N. N. Jambusaria & Co.
+
+Chartered Accountants
+
+Independent Auditor's Review Report on the Quarterly and Half Yearly Unaudited
+Standalone Financial Results of the Company pursuant to the Regulation 3 3 of the SEBI
+(listing Obligations and Disclosure Requirements) Regulations, 2015, as amended.
+To
+To the Board of Directors of
+Swan Energy limited, Mumbai
+1) We have reviewed the accompanying Statement of Unaudited Standalone Financial
+Results of Swan Energy Limited (the "Company") for the Quarter and half year ended 30th
+September, 2023 ("the Statement") attached herewith, being submitted by the Company
+pursuant to the requirements of Regulation 33 of the SEBI (listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended.
+2) The preparation of the Statement in accordance with the recognition and measurement
+principles laid down in Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind
+AS 34"), prescribed under Section 133 of the Companies Act, 2013, and other accounting
+principles generally accepted in India is the responsibility of the Company's Management
+and approved by the Board of Directors of the Company. Our responsibility is to express
+a conclusion on the Statement based on our review.
+3) We conducted our review in accordance with the Standard on Review Engagements (SRE)
+2410, Review of Interim Financial information performed by the Independent Auditor of
+the Entity, issued by the Institute of Chartered Accountants of India. This standard
+requires that we plan and perform the review to obtain moderate assurance as to whether
+the financial Statement are free of material misstatement. A review is limited primarily
+to inquiries of company personnel and analytical procedures applied to financial data and
+thus provides less assurance than an audit. We have not performed an audit and
+accordingly, we do not express an audit opinion.
+4) Based on our review conducted as above, nothing has come to our attention that causes
+us to believe that the accompanying Statement of unaudited financial results prepared
+in accordance with applicable Indian Accounting Standards (Ind AS) and other recognized
+accounting practices and policies has not disclosed the information required to be
+disclosed in terms of the Regulation, including the manner in which it is to be disclosed,
+or that it contains any material misstatement.
+
+Mumbai, 10th November 2023
+
+B-605, 6th floor, 340,Mahalaxmi Centre Premises, Opp. Bal Bharati College, S.V. Road. Kandivali (W). Mumbai - 400067 · Tel.: +91 22 3595 5329
+
+
+I
+
+SWAN ENERGY LIMITED
+
+Sr.
+No.
+
+Corporate Identity Number(CIN): L17100MH1909PLC000294
+Regd. Office: 6, Feltham House, J.N. Heredia Marg, Ballard Estate, Mumbai - 400 001
+Phone:022-40587300; Fax:022-40587360; Email: swan@swan.co.in; Website: www.swan.co.in
+Statement of Un-Audited Standalone Financial Results For the Quarter and Half Year Ended September 30, 2023
+(� in Lakhs)
+Quarter Ended
+Half Year Ended
+Year Ended
+Particulars
+30.06.2023
+30.09.2022
+30.09.2023
+30.09.2023
+30.09.2022
+31.03.2023
+(Unaudited)
+(Unaudited) (Unaudited)
+(Unaudited)
+(Unaudited)
+(Audited)
+
+INCOME:
+a) Revenue from Operations
+b) Other Income
+Total Income
+2 EXPENSES:
+(a) Cost of materials consumed
+(b) Changes in inventories of finished goods, work in progress
+and stnck-in-trade
+(c) Employee benefits expenses
+(d) Finance Costs
+(e) Depreciation & amortisation expense
+(f) Other Expenses
+Total Expenses
+3 Profit/(Loss) before exceptional Items and Tax (1-2)
+4 Exceptional Items - (Expense)/lncome
+s Profit/(Loss) before Tax
+6 Tax Expenses
+(1) Current tax
+(2) Short/(Excess) provision for earlier years
+(3) Deferred Tax
+7 Net Profit after Tax (5-6)
+8 Other ComprehensiveIncome (Net of Tax)
+9 Total Comprehensive Income (7+8)
+10 Paid - up Equity Share Capital [Face value:'{ 1/- per share]
+11 Earnings per Shares (EPS) Basic & Diluted
+a) Before Extraordinary Items (Int )
+b) After Extraordinary Items (In'{)
+1
+
+I
+I
+I
+
+8,453.54
+90.44
+8,543.98
+
+11,358.06
+43.56
+11,401.62
+
+13,546.31
+85.84
+13,632.15
+
+19,811.60
+134.00
+19,945.60
+
+38,783.99
+132.44
+38,916.43
+
+54,722.62
+250.49
+54,973.11
+
+6,932.89
+
+9,508.60
+
+12,225.13
+
+16,441.49
+
+36,394.20
+
+48,900.68
+
+(335.00)
+411.87
+487.49
+200.16
+778.79
+8,476.20
+67.78
+
+184.01
+427.87
+235.53
+197.92
+713.31
+11,267.24
+134.38
+
+(241.63)
+332.89
+260.57
+197.0S
+795.14
+13,569.15
+63.00
+
+(150.99)
+839.74
+723.02
+398.08
+1,492.10
+19,743.44
+202.16
+
+(705.85)
+631.28
+580.59
+392.19
+1,506.89
+38,799.30
+117.13
+
+(1,053.95)
+1,549.38
+1,754.54
+798.90
+2,543.40
+54,492.95
+480.16
+
+67.78
+
+134.38
+
+63.00
+
+202.16
+
+117.13
+
+480.16
+
+21.82
+
+45.54
+
+24.91
+
+67.36
+
+39.43
+
+145.70
+
+(12.36)
+58.32
+
+(15.87)
+
+(16.70)
+
+(28.23)
+
+(16.28)
+
+104.71
+
+54.79
+
+163.03
+
+93.98
+
+58.32
+2,639.17
+
+104.71
+2,639.17
+
+54.79
+2,639.17
+
+163.03
+2,639.17
+
+93.98
+2,639.17
+
+(29.04)
+363.SO
+11.41
+374.91
+2,639.17
+
+0.02
+0.02
+
+0.04
+0.04
+
+0.02
+0.02
+
+0.06
+0.06
+
+0.04
+0.04
+
+0.14
+0.14
+
+-
+
+-
+
+-
+
+-
+
+-
+
+�
+
+()
+
+91
+*
+
+2
+
+*
+
+a
+·�
+#"�
+�Ql
+
+%red AcCOY>�
+
+Page 1 of 4
+
+<'e
+
+I cor
+
+!..�1./
+�i iro
+
+Jo.
+�\
+�\�.
+ui '-c..__..,.,,
+
+-*
+
+I
+
+-
+
+-
+
+
+I
+
+Standalone Statement of Assets & Liabilities
+As at
+30.09.2023
+(Unaudited)
+
+('{ in Lakhs)
+As at
+31.03.2023
+(Audited}
+
+6,894.28
+223.89
+1,750.71
+
+7,265.62
+223.89
+1,867.88
+
+1,21,003.44
+61.49
+192.60
+1,30,126.41
+
+1,21,003.44
+56.86
+182.60
+1,30,600.29
+
+10,750.98
+
+10,501.81
+
+11,155.29
+12,146.49
+4,325.14
+857.94
+18,729.74
+4.90
+1,267.22
+59,237.70
+
+1,736.93
+20,359.98
+124.64
+836.13
+10,012.86
+4.90
+1,333.56
+44,910.81
+
+1,89,364.11
+
+1,75,511.10
+
+2,639.17
+1,25,385.61
+1,28,024.78
+
+2,639.17
+1,25,486.50
+1,28,125.67
+
+Liabilities
+Non-current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Other Financial Liabilities
+(b} Deferred Tax Liability
+(c) Provisions
+Total Non-Current Liabilities (B)
+
+5,405.78
+27.19
+432.72
+89.93
+5,955.62
+
+6,042.20
+26.01
+460.95
+89.93
+6,619.09
+
+Current Liabilities
+(a} Financial Liabilities
+(i) Borrowings
+(ii) Trade Payables
+(iii} Other Financial Liabilities
+(b} Other Current Liabilities
+(c} Provisions
+Total Current Liabilities (C)
+
+45,733.65
+8,368.29
+796.62
+399.38
+85.77
+55,383.71
+
+21,072.51
+18,523.50
+909.70
+174.86
+85.77
+40,766.34
+
+Total Liabilities (B+C) ( D )
+
+61,339.33
+
+47,385.43
+
+1,89,364.11
+
+1,75,511.10
+
+Sr.
+No.
+A
+
+8
+
+Particulars
+ASSETS
+Non-current assets
+(a) Property, Plant and Equipment
+(b) Capital work in progress
+(c) Investment Property
+(d) Financial Assets
+(i) Investments
+(e) Non Current Tax Assets
+{f) Other Non Current Assets
+Total Non Current Asstes (A)
+Current Assets
+(a) Inventories
+{b) Financial Assets
+(i) Investments·
+(ii) Trade Receivables
+(iii) Cash and cash equivalents
+(iv) Bank balance other than (iii} above
+(v} Loans
+(vi) Other Financial Assets
+(c} Other Current Assets
+Total Current Assets (8)
+
+I
+
+I
+
+I
+
+Total Assets (A+B)
+
+A
+
+I
+I
+
+B
+
+I
+I
+C
+
+I
+
+EQUITY AND LIABILITIES
+Equity
+(a) Equity Share Capital
+(b} Other Equity
+Total Equity (A)
+
+Total Equity and Liabilities ( A+D )
+
+«:,{\erQJ,,
+
+�13\JS,4,..:;,L
+
+��
+
+�cf
+
+�- N�N.
+
+D
+
+Cl
+
+-!!i
+
+1<$)
+
+MUMBAI
+
+(l'J(
+
+-
+
+*
+
+,..__..,,,,
+-
+
+�t§:
+�
+
+ered AccO,s.
+
+1'!,
+
+'3
+
+i�l
+���
+o>\
+��'�
+/Q.
+
+ARIA 9 J
+z* JAM. No. 38979
+*
+
+Page 2 of 4
+
+
+Standalone Cash Flow Statement
+(� in Lakhs)
+Sr.
+No.
+A
+
+B
+
+C
+
+Year Ended
+
+Half Year Ended
+30.09.2023
+(Unaudited)
+
+Particulars
+Cash Flow from Operating Activities
+Profit/(Loss) before tax
+Adjustments for:
+Depreciation
+(Profit) I Loss on sale of Investments
+(Profit) I Loss on sale of Assets
+Considered Seperately:
+Interest Expense
+Interest Income
+Dividend Income
+Operating Profit before Working Capital Changes
+Adjustments for:
+Decrease I (Increase) in Other Non Current Assets
+Decrease/ (Increase) in Inventory
+Decrease/ (Increase) in Trade and other Receivable
+Decrease/ (Increase) in Other Current Financial Assets
+Decrease/ (Increase) in Other Current Assets
+Decrease I (Increase) in Investment Property
+(Decrease) I Increase in Other Non-Current Financial Liabilities
+(Decrease) I Increase in Other Current Liabilities
+(Decrease)/ Increase in Provisions
+(Decrease)/ Increase in Trade and Other Payables
+Cash generated from Operations
+Direct Taxes (Paid) I Received
+Net Cash from Operating Activities (A)
+
+31.03.2023
+(Audited)
+
+202.16
+
+491.57
+
+398.08
+(80.46)
+
+.
+
+798.90
+(118.53)
+1.31
+
+723.02
+(27.29)
+(12.77)
+1,202.74
+
+1,754.54
+(99.00)
+(5.85)
+2,822.94
+
+(10.00)
+(249.17)
+8,213.48
+
+190.53
+(1,836.38)
+428.83
+46.07
+(123.45)
+
+.
+
+66.36
+117.17
+1.18
+224.53
+
+.
+
+.
+
+(10,155.21)
+(588.92)
+(71.99)
+(660.91)
+
+(15.08)
+(430.47)
+12.46
+(1,949.55)
+(854.10)
+284.79
+(569.31)
+
+Cash Flow from Investing Activities
+Purchase of Property, Plant and Equipment
+Proceeds from sale of Fixed Assets
+Increase in Capital Work In Progress (Net)
+(Loan to) I Refund of Loan from Related Parties
+Purchase of Investments
+Proceeds from Sale of Investments
+Investment in equity shares of Subsidiary
+(Loan to)/Refund of Loan from Other Parties
+Interest Income
+Dividend Income
+Net Cash from Investing Activities (B)
+
+8.08
+27.29
+12.77
+(18,041.45)
+
+(254.34)
+20.99
+(31.82)
+5,145.48
+(17,966.00)
+16,426.89
+(17,436.21)
+(652.26)
+99.00
+5.85
+(14,642.42)
+
+Cash Flow from Financing Activies
+Loan from / (Refund) of Loan to Related Parties
+(Refund) of/ Loan from Other Parties
+(Repayment)/ Proceed ofTerm Loan
+Interest Expenses
+Dividend Paid
+Net Cash from Financing Activities (C )
+
+(13,394.78)
+39,131.24
+(1,824.85)
+(723.02)
+(263.92)
+22,924.67
+
+14,372.15
+(414.41)
+3,183.40
+(1,754.54)
+(263.92)
+15,122.68
+
+Net Increase I (Decrease) in Cash & Cash Equivalents (A+B+C)
+
+4,222.31
+
+(89.05)
+
+Opening Balance of Cash & cash Equivalents
+
+960.77
+
+1,049.82
+
+Closing Balance of Cash & Cash Equivalents
+
+5,183.08
+
+960.77
+
+(26.74)
+.
+
+(8,724.95)
+(16,600.00)
+7,262.10
+
+.
+
+-
+
+�if
+()
+2
+� I
+�
+
+*
+
+Cl
+
+�\Al
+*
+�(\er�
+
+)*
+
+I (f)l
+
+IJ;:.·�
+
+�(
+
+,:k:
+�,fr
+
+\
+
+13
+
+/ rt,
+
+....._____..,, <:?
+
+-
+
+�ered Acco��
+
+Page 3 of4
+
+
+Segment Wise Revenue, Results and Capital Employed
+Sr.
+No.
+1
+
+2
+
+3
+
+4
+
+(�in Lakhs)
+
+Quarter Ended
+
+Particulars
+SEGMENT REVENUE (GROSS INCOME)
+a) Segment· Textile
+b) Segment - Construction/Others
+Total
+less:- Inter Segment Revenue
+Total Income from Operations
+
+Year Ended
+31.03.2023
+(Audited)
+
+30.09.2023
+(Unaudited)
+
+30.06.2023
+(Unaudited)
+
+30.09.2022
+(Unaudited)
+
+5,563.42
+2,890.12
+8,453.54
+
+5,702.57
+5,655.49
+11,358.06
+
+6,258.24
+7,288.07
+13,546.31
+
+11,265.99
+8,545.61
+19,811.60
+
+12,498.85
+26,285.14
+38,783.99
+
+24,485.21
+30,237.41
+54,722.62
+
+8,453.54
+
+11,358.06
+
+13,546.31
+
+19,811.60
+
+38,783.99
+
+54,722.62
+
+859.60
+(304.33)
+555.27
+487.49
+
+592.51
+(222.60)
+369.91
+235.53
+
+614.20
+(290.63)
+323.57
+260.57
+
+1,452.11
+(526.93)
+925.18
+723.02
+
+2,133.14
+101.56
+2,234.70
+1,754.54
+
+.
+
+-
+
+1,211.63
+(513.91)
+697.72
+580.59
+
+67.78
+
+134.38
+
+63.00
+
+202.16
+
+117.13
+
+480.16
+
+18,900.78
+1,70,401.84
+61.49
+1,89,364.11
+
+18,831.90
+1,52,267.09
+42.03
+1,71,141.02
+
+20,475.11
+1,57,043.32
+548.21
+1,78,066.64
+
+18,900.78
+1,70,401.84
+61.49
+1,89,364.11
+
+20,475.11
+1,57,043.32
+548.21
+1,78,066.64
+
+18,027.99
+1,57,426.25
+56.86
+1,75,511.10
+
+7,531.27
+53,375.34
+432.72
+61,339.33
+
+8,362.89
+34,102.68
+445.08
+42,910.65
+
+10,532.60
+39,215.60
+473.70
+50,221.90
+
+7,531.27
+53,375.34
+432.72
+61,339.33
+
+10,532.60
+39,215.60
+473.70
+50,221.90
+
+9,337.50
+37,586.98
+460.95
+47,385.43
+
+-
+
+SEGMENT RESULTS(+/-)
+Profit/(Loss) before tax and interest
+a) Segment - Textile
+b) Segment - Construction/Others
+Total Segment Results
+Less: Finance Costs
+Less: Others un allocable exp
+Total Profit/(loss) before Tax
+SEGMENT ASSETS
+a) Segment - Textile
+b) Segment - Construction/Others
+c) Unallocable
+Total Segment Assets
+SEGMENT LIABILITIES
+a) Segment - Textile
+b) Segment - Construction/Others
+c) Unallocable
+Total Segment Liabilities
+
+Half Year Ended
+30.09.2023
+30.09.2022
+(Unaudited)
+(Unaudited)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+\lotes:
+1
+
+The Standalone financial statements are prepared in accordance with the Indian Accounting Standards (Ind AS) as prescribed under Section 133 of the Companies Act, 2013 read with Rule 3 of the
+
+2
+
+The above financial results have been reviewed and recommended by the Audit Committee and approved by the Board of Directors at its meeting held on Friday, 10th November, 2023. The Statutory
+
+3
+
+The Company operates in two segments namely, a) Textiles, b) Construction/others.
+
+Companies {Indian Accounting Standards) Rules, 2015 and amendments thereto and other Recognised Accounting Practices and Policies to the extent applicable.
+
+Auditors have carried out Limited Review of the aforesaid financial results as required under Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.
+
+4
+
+Provision for Taxation shall be made at the end of the year.
+
+5
+
+The figures for the previous pe �ave been regrouped and/or rearranged, wherever considered necessary.
+
+6
+
+These results will b
+
+.
+
+�
+
+i__Q_�
+�
+
+he Company's website atwww.swan co.in
+Nat1onal St ck Exchange of India limited and will also be ava1labl
+:
+:.
+
+[� �<I'_� -
+
+�- �llff:-� lJI.A .
+
+ARI
+1'1\· 1 �* JM.�No.us38979
+MUMBAI
+
+Place ; Mumba
+Date: November 10,
+
+Acr:JJ
+
+,!:?
+
+�
+..::,.�
+
+'?
+
+i
+
+- ..
+
+I-
+
+�<'8!�(.
+
+I
+
+Page 4 of 4
+
+s,•v Y
+,_,�_.
+Mum bat
+�t
+
+For Swan Energy Limited
+
+lm 1
+
+I.P\....__ ...../Q.
+
+*
+
+Managing Director
+
+
+N. N. Jambusaria & Co.
+
+Chartered Accountants
+
+Independent Auditor's Review Report on the Quarterly and Half Yearly Unaudited
+Consolidated Financial Results of the Company pursuant to the Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended.
+To
+To the Board of Directors of
+Swan Energy Limited, Mumbai
+1) We have reviewed the accompanying Statement of Unaudited Consolidated Financial
+Results of Swan Energy Limited ("the Parent") and its subsidiaries (the Parent and its
+subsidiaries together referred to as 'the Group'), and its shares of the net profit after
+tax and total comprehensive income for the quarter and hatf year ended 30th September,
+2023 ("the Statement") attached herewith, being submitted by the Parent pursuant to
+the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, ("the regulation") as amended.
+2) This Statement, which is the responsibillty of the Parent's Management and approved by
+the Parent's Board of Directors, has been prepared in accordance with the recognition
+and measurement principles laid down in Indian Accounting Standard 34 "Interim
+Financial Reporting" ("Ind AS 34"), prescribed under Section 133 of the Companies Act,
+2013, and other accounting principles generally accepted in India and in compliance with
+Regulation 33 of the 'Listing Regulations'. Our responsibility is to express a conclusion on
+the Statement based on our review.
+3) We conducted our review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 2410 "Review of Interim Financial Information Performed by the
+Independent Auditor of the Entity", issued by the Institute of Chartered Accountants of
+India. A review of interim financial information consists of making inquiries, primarily of
+persons responsible for financial and accounting matters and applying analytical and
+other review procedures. A review is substantially less in scope than an audit conducted
+in accordance with Standards on Auditing and consequently does not enable us to obtain
+assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the SEBI under
+Regulation 33 (8) of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended, to the extent applicable.
+4) We did not review the interim financial information of 5 subsidiaries (including 1 foreign
+subsidiary) included in "the Statement" whose interim financial information for the
+quarter ended 30th September, 2023 reflect total revenue of Rs. 1,63, 132.26 lakh, total
+net profit of Rs. 19,217.92 lakh and total comprehensive profit of Rs. 20,095.52 lakh, as
+considered in the Statement.
+The quarterly and half yearly unaudited financial statements and other financial
+information of 4 Indian subsidiaries have been reviewed by other auditors, whose reports
+furnished to us by the Management and our conclusion on the unaudited
+S
+financial results, to the extent, is based solely on the reports of such other
+':,�
+1 foreign subsidiary, we have relied upon the letter from the management,
+<. t,flM�W!lS.
+correctness of the figures for the quarter and half year ended 30th
+2 J� ·
+"'" 23.
+
+� ���mwo)
+q
+
+&!4.c
+
+$ usion and to the best of our information and according to the explanations
+
+�z:as:::fio us, and based on the consideration of the Reports of the other auditors and
+
+B-605, 6th Floor, '340,Mahalaxmi Centre Premises, Opp. Bal Bharati College, S.V. Road, Kandivali (W), Mumbai· 400067 · Tel.: +91 22 3595 5329
+
+
+N. N. Jambusaria & Co.
+
+Chartered Accountants
+
+management letter referred to in paragraph 4 above, these quarterly unaudited
+consolidated financial results:
+a. includes the results of the following 8 (eight) subsidiaries;
+
+Name of the Entity
+Re\ation!>hip
+i.
+Cardinal Energy and Infrastructure Private Limited wholly owned Subsidiary
+Pegasus Ventures Private Limited
+ii.
+wholly owned Subsidiary
+Swan LNG Private Limited
+iii.
+Subsidiary
+iv.
+Triumph Offshore Private Limited
+Subsidiary
+v.
+Swan Mills Private Limited
+wholly owned Subsidiary
+vi.
+
+vii.
+viii.
+
+Veritas (India) limited
+
+Hazel Infra Limited
+Wilson Corporation FZE
+
+Subsidiary
+
+Subsidiary
+Foreign - who\ly owned subsidiary
+
+b. have been presented in accordance with the requirements of Regulation 33 of 'the
+Regulation', as amended.
+c. nothing has come to our attention that causes us to believe that the accompanying
+Statement contains any material misstatement.
+
+Partner
+Membership No. 038979
+UDIN: 23038979BGUZNT4625
+Mumbai, 10th November 2023
+
+B-605. 6th Floor. 340.Mahalaxmi Centre Premises. Opp. Bal Bharati College. S.V. Road. Kandivali (W). Mumbai · 400067 • Tel.: +91 22 3595 5329
+
+
+SWAN ENERGY LIMITED
+Corporate Identity Number(CIN): l17100MH1909PLC000294
+Regd. Office: 6, Feltham House, J.N. Heredia Marg, Ballard Estate, Mumbai - 400 001
+Phone:022A0587300; Fax:022-40587360; Email: swan@swan.co.in; Website: www.swan.co.in
+Statement of Un-audited Consolidated Financial Results For the Quarter and Half Year Ended Sept 30, 2023
+Sr.
+No.
+1
+
+2
+
+Particulars
+INCOME:
+a) Revenue from Operations
+b) Other Income
+Total Income
+EXPENSES:
+{a) Cost of materials consumed
+{b) Changes in inventories offinished goods, work in progress and
+stock-in-trade
+
+(cl Employee benefits expenses
+(d) Finance Costs
+(e) Depreciation & amortisation expense
+(f) Other Expenses
+Total Expenses
+3 Profit/(Loss) before exceptional Items and Tax (1-2)
+4 Exceptional Items - (Expense)/lncome
+5 Profit/(loss) before Tax
+6 Tax Expenses
+(1) Current tax
+(2) Deferred Tax
+7 Net Profit/(Loss) after Tax (5-6)
+8 Other Comprehensive Income (Net of Tax)
+9 Total Comprehensive Income (7+8)
+10 Attributable to
+Owners of the Company
+Non-Controlling Interest
+11
+
+Paid· up Equity Share Capital [Face value: Z 1/· per share)
+
+12
+
+Earnings per Shares (EPS) Basic & Diluted
+a) Before Extraordinary Items (Int )
+b) After ExtraordinaryItems (In�)
+
+(fin Lakhs)
+Year Ended
+31.03.2023
+(Audited)
+
+30.09.2023
+(Unaudited)
+
+Quarter Ended
+30.06.2023
+(Unaudited)
+
+30.09.2022
+(Unaudited)
+
+1,22,326.32
+684.65
+1,23,010.97
+
+Bo,4n.7s
+414.63
+80,844.41
+
+14,347.12
+251.68
+14,598.80
+
+2,02,756.10
+1,099.28
+2,03,855.38
+
+40,385.61
+488.14
+40,873.75
+
+1,43,814.37
+1,076.78
+1,44,891.15
+
+94,908.99
+
+56,504.20
+
+12,551.12
+
+1,51,413.19
+
+36,879.63
+
+1,10,440.26
+
+(2,383.71)
+831.14
+5,834.26
+2,709.54
+3,273.57
+1,05,173.79
+17,837.18
+
+{2,771.60)
+734.45
+5,741.38
+2,678.84
+2,227.60
+65,114.87
+15,729.54
+
+{1,312.13)
+666.78
+5,582.92
+1,822.35
+2,305.91
+21,616.95
+(7,018.15)
+
+{5,155.31)
+1,565.59
+11,575.64
+5,388.38
+5,501.17
+1,70,288.66
+33,566.72
+
+{2,255.81)
+1,322.70
+10,509.18
+3,627.49
+3,753.52
+53,836.71
+(12,962.96)
+
+{3,683.57)
+3,161.99
+22,279.90
+8,134.78
+10,782.12
+1,51,115 .48
+(6,224.33)
+
+17,837.18
+
+15,729.54
+
+{7,018.15)
+
+33,566.72
+
+(12,962.96)
+
+(6,224.33)
+
+62.68
+1,217.90
+16,556.60
+1,108.42
+17,665.02
+
+72.98
+1,174.44
+14,482.12
+(193.63)
+14,288.49
+
+140.74
+(1,360.39)
+(5,798.50)
+
+288.63
+(2,502.23)
+(10,749.36)
+
+(5,798.50)
+
+135.66
+2,392.34
+31,038.72
+914.79
+31,953.51
+
+(10,749.36)
+
+599.55
+(718.96)
+(6,104.92)
+{542.91)
+(6,647.83)
+
+8,458.16
+8,098.44
+
+7,489.07
+6,993.05
+
+(3,195.89)
+(2,602.61)
+
+15,947.23
+15,091.49
+
+(5,831.35)
+(4,918.01)
+
+(3,883.52)
+(2,764.31)
+
+2,639.17
+
+2,639.17
+
+2,639.17
+
+2,639.17
+
+2,639.17
+
+2,639.17
+
+6.69
+6.69
+
+5.41
+5.41
+
+{2.20)
+(2.20)
+
+12.11
+
+(4.07)
+(4.07)
+
+(2.52)
+(2.52)
+
+.
+
+.
+
+Page 1 of 4
+
+Half Year Ended
+30.09.2023
+30.09.2022
+(Unaudited)
+(Unaudited)
+
+.
+
+.
+
+12.11
+
+.
+
+-
+
+.
+
+
+Consolidated Statement of Assets & Liabilities
+Sr.
+No.
+A
+
+B
+
+As at
+
+Particulars
+ASSETS
+Non-current assets
+(a) Property, Plant and Equipment
+(b) Right of use Assets
+le) Capital work in progress
+(d) Other Intangible Assets
+le) Investment Property
+If) Financial Assets
+(i) Investments
+(ii) Loans
+(iii) Other Financial Assets
+(g) Non Current Tax Assets
+(h) Deferred Tax Assets (Net)
+(i) Other Non Current Assets
+Total Non Current Asstes (A)
+
+B
+
+C
+
+30.09.2023
+
+31.03.2023
+
+(Unaudited)
+
+(Audited}
+
+3,78,790.77
+40.65
+3,44,334.69
+0.05
+39,380.05
+
+3,82,646.93
+58.08
+3,25,291.78
+0.05
+39,817.33
+
+1,491.62
+74.34
+1.00
+183.33
+2,130.98
+10,757.56
+7,77,185.04
+
+1,260.92
+74.34
+1.00
+4,523.32
+11,183.44
+7,64,857.19
+
+31,285.91
+
+26,057.36
+
+11,155.29
+1,80,547.86
+51,958.16
+5,861.84
+18,053.74
+319.57
+18,833.29
+3,18,015.66
+
+1,736.93
+1, 78,559.83
+14,508.50
+5,659.20
+13,215.17
+81.06
+17,802.95
+2,57,621.00
+
+10,95,200.70
+
+10,22,478.19
+
+EQUITY AND LIABILITIES
+Equity
+(a) Equity Share Capital
+lb) Other Equity
+IC) Non Controlling Interest
+Total Equity (A)
+
+2,639.17
+2,S0,075.32
+1,60,443.18
+4,13,157.67
+
+2,639.17
+2,25,728.69
+1,45,139.33
+3,73,507.19
+
+Liabilities
+Non-current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Trade Payables
+(iii) Other Financial Liabilities
+(b) Provisions
+Total Non-Current Liabilities (6)
+
+4,14,880.35
+20,660.17
+7,309.65
+287.53
+4,43,137.70
+
+3,92,789.43
+22,611.76
+7,159.73
+281.39
+4,ZZ,842.31
+
+99,953.32
+90,234.18
+36,193.21
+12,434.64
+
+Current Assets
+(a) Inventories
+(b) Financial Assets
+(i) Investments
+(ii) Trade Receivables
+(iii) Cash and cash equivalents
+(iv) Bank balance other than (iii) above
+Iv) Loans
+(vi) Other Financial Assets
+(c) Other Current Assets
+Total Current Assets (Bl
+Total Assets (A+B)
+
+A
+
+(� in Lakhs)
+As at
+
+Current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Trade Payables
+(iii) Other Financial Liabilities
+(b) Other Current Liabilities
+(c) Provisions
+Total Current Liabilities (C)
+
+89.98
+2,38,905.33
+
+83,694.76
+96,236.66
+37,129.28
+8,966.94
+101.05
+2,26,128.69
+
+Total Liabilities (B+c} ( D)
+
+6,82,043.03
+
+6,48,971.00
+
+10,95,200.70
+
+10,22,478.19
+
+Total Equity and Liabilities ( A+D)
+
+Page 2 of 4
+
+
+Consolidated Cash Flow Statement
+(tin lakhs)
+Sr.
+No.
+A
+
+Half Year Ended
+30.09.2023
+
+Particulars
+
+(Unaudited)
+
+Cash Flow from Operating Activities
+
+33,566.72
+
+(6,767.25)
+
+5,388.38
+913.99
+471.96
+(80.46)
+511.80
+
+8,134.78
+(176.34)
+
+Interest Expense
+
+11,575.64
+(912.70)
+(5.49)
+51,429.84
+
+22,279.90
+(764.46)
+(6.06)
+23,476.51
+
+425.88
+
+1,050.36
+(47.50)
+(1.00)
+(8,913.00)
+{1,57,183.90)
+427.78
+(857.77)
+
+-
+
+{5,228.55)
+{1,988.03)
+(238.51)
+(1,030.33)
+117.17
+149.92
+{2,553.20)
+3,467.68
+6.14
+(7,954.07)
+36,603.94
+(330.06)
+36,273.88
+
+Cash Flow from Investing Activities
+Purchase of Property, Plant and Equipment
+Proceeds from Sale of Fixed Assets
+Increase in Capital Work In Progress (Net)
+Retained Earnings of new subsidiaries acquired during the year
+Capital Reserve of new subsidiaries acquired during the year
+Minority Interest in newly acquired subsidiary
+Deferred Tax balance of newly acquired subsidiary
+
+(1,238.44)
+(18,999.17)
+
+-
+
+Purchase of Investments
+
+(118.53)
+893.16
+1.31
+
+-
+
+4,778.17
+(16,800.45)
+6,483.25
+153.75
+98,157.61
+(49,276.19)
+189.63
+(49,086.56)
+
+(2,07,007.82)
+20.99
+(86,307.18)
+(35.11)
+1,08,194.85
+1,02,593.03
+(43.58)
+(19,013.62)
+16,426.89
+(1,601.26)
+764.46
+6.06
+(86,002.29)
+
+Dividend Income
+Net Cash from Investing Activities (B)
+
+(16,830.70)
+7,262.10
+{3,992.25)
+912.70
+5.49
+{32,880.27)
+
+Cash Flow from Financing Activies
+Proceeds from Issue of Equity Shares
+Loan from I (Refund) of loan to Related Parties
+(Refund) of I Loan from Other Parties
+(Repayment)I Proceed of Term Loan
+Proceed from Bonds /Debentures
+Interest Expenses
+Dividend Paid
+Net Cash from Financing Activities {C )
+
+1,318.41
+9,534.47
+23,052.39
+12,199.00
+(11,575.64)
+(269.95)
+34,258.68
+
+(22,279.90)
+(263.92)
+59,850.18
+
+Net Increase I (Decrease) in Cash & Cash Equivalents (A+B+C)
+
+37,652.29
+
+(75,238.67)
+
+Opening Balance of Cash & Cash Equivalents
+
+20,167.71
+
+95,406.38
+
+Closing Balance of Cash R. -
+
+,lents
+
+57,820.00
+
+-
+
+20,167.71
+
+� N�N-
+
+�
+0
+
+�0-9!f!;,
+
+MUMBAI
+
+-!(?
+
+Proceeds from Sale of Investments
+Loan to Others
+Interest Income
+
+C
+
+31.03.2023
+(Audited)
+
+Profit/(lossl before tax
+Adjustments for:
+Depreciation
+Foreign Currency Translation Reserve
+Quasi Equity in Verasco FZE
+(Profit)/ loss on sale of Investments
+Ind AS Interest impact of OCD issued
+(Profit)I loss on sale of Assets
+Considered Seperately:
+Interest Income
+Dividend Income
+Operating Profit before Working Capital Changes
+Adjustments for:
+Decrease/ (Increase)in Other Non Current Assets
+Decrease/ (Increase)in Non Current Loans
+Decrease/ (Increase)in Non Current Other Financial Assets
+Decrease I (Increase)in Inventory
+Decrease I {Increase)in Trade and Other Receivable
+Decrease I (Increase) in Other Current Financial Assets
+Decrease I (Increase)in Other Current Assets
+Decrease / {Increase)in Investment Property
+(Decrease)I Increase in Other Non-Current Financial Liabilities
+(Decrease)/ Increase in Other Current Financial liabilities
+(Decrease)/ Increase in Other Current Liabilities
+(Decrease)/ Increase in Provisions
+(Decrease)I Increase in Trade and Other Payables
+Cash generated from operations
+Direct Taxes (Paid)/Received
+Net Cash from Operating Activities (A)
+
+B
+
+Year Ended
+
+-
+
+rtr�"o�Afr4
+
+! 2 JA
+
+S RIA
+
+9
+
+1 (1)�(���
+\
+I Ji3
+;:;:I)
+
+* M. No. 38979 *
+Cl
+
+�t§'
+
+��
+
+�ered AccO-v�
+
+--
+
+\
+
+'-....
+
+Page 3 of 4
+
+,,.
+
+""'--...
+
+.
+
+I <1>
+
+'
+
+�
+
+42,331.48
+22,762.16
+17,300.36
+
+
+Segment Wise Revenue, Results and Capital Employed
+Sr.
+No.
+1
+
+2
+
+3
+
+4
+
+Quarter Ended
+
+Particulars
+SEGMENT REVENUE(GROSS INCOME)
+a) Segment - Textile
+b) Segment - Energy
+c) Segment - Construction/Others
+d) Segment - Distribution & Development
+e) Segment - Warehousing
+f) Segment - Manufacturing
+g) Segment - Power Generation
+Total
+Less:- Inter Segment Revenue
+Total Income from Operations
+SEGMENT RESULTS(+/-)
+Profit/(Loss) before tax and interest
+a) Segment - Textile
+b) Segment - Energy
+c) Segment - Construction/Others
+d) Segment - Distribution & Development
+e) Segment - Warehousing
+f) Segment - Manufacturing
+g) Segment - Power Generation
+Total Segment Results
+Less : Interest
+Less : Others un allocable exp
+Total Profit/(Loss) before Tax
+SEGMENT ASSETS
+a) Segment -Textile
+b) Segment - Energy
+c) Segment - Construction/Others
+d) Segment - Distribution & Development
+e) Segment - Warehousing
+f) Segment - Manufacturing
+g) Segment - Power Generation
+h) Unallocable
+Total Segment Assets
+SEGMENT LIABILITIES
+a) Segment- Textile
+b) Segment - Energy
+c) Segment - Construction/Others
+d) Segment - Distribution & Development
+e) Segment - Warehousing
+
+f) Segment - Manufacturing
+g} Segment - Power Generation
+h) Unallocable
+Total Segment Liabilities
+Notes:
+
+30.09.2023
+(Unaudited)
+
+30.06.2023
+(Unaudited)
+
+30.09.2022
+(Unaudited)
+
+5,563.42
+18,929.41
+3,746.75
+92,081.68
+2,005.06
+
+5,702.57
+18,692.18
+6,512.13
+40,995.39
+8,527.Sl
+
+6,258.24
+8,088 88
+
+-
+
+-
+
+1,22,326.32
+
+80,429.78
+
+1,22,326.32
+
+-
+
+('{ in La khs)
+Year Ended
+31.03.2023
+(Audited)
+
+Half Year Ended
+30.09.2023
+30.09.2022
+(Unaudited)
+{Unaudited)
+11,265.99
+37,621.59
+10,258.88
+1,33,077.07
+10,532.57
+
+12,498.85
+
+24,485.21
+19,885.42
+33,545.17
+29,864.31
+36,034.26
+
+-
+
+27,886.76
+
+-
+
+-
+
+-
+
+-
+
+-
+
+14,347.12
+
+2,02,756.10
+
+40,385.61
+
+1,43,814.37
+
+80,429.78
+
+14,347.12
+
+2,02,756.10
+
+40,385.61
+
+1,43,814.37
+
+859.60
+17,714.85
+277.04
+679.31
+4,117.69
+
+592.51
+17,195.10
+325.30
+472.45
+2,864.43
+
+614.19
+(2,707.11)
+657.69
+
+1,452.11
+34,909.96
+602.35
+1,151.76
+6,982.12
+
+1,211.63
+(4,623.19)
+957.78
+
+2,133.14
+7,728.41
+2,929.00
+1,302.10
+2,299.16
+
+(2.07)
+23,646.42
+5,834.26
+(25.02)
+17,837.18
+
+13.95)
+21,445.84
+5,741.38
+(25.08)
+15,729.54
+
+18,900.78
+5,11,703.69
+1,37,564.96
+2,66,954.53
+1,20,702.04
+35,983.23
+117.89
+3,273.58
+10,95,200.70
+
+18,831.90
+4,81,3S0.04
+1,22,685.79
+1,67,687.69
+2,03,333.15
+35,894.78
+120.90
+4,356.86
+10,34,261.11
+
+7,531.27
+3,59,750.10
+1,35,678.97
+1,02,312.58
+72,876.06
+3,889.79
+4.26
+
+8,362.89
+3,43,121.16
+1,26,894.09
+27,682.03
+1,36, 706.44
+3,801.20
+
+6,82,043.03
+
+6,46,567.81
+
+-
+
+-
+
+(1,435.23)
+5,582.92
+(7,018.15)
+
+20,475.11
+4,61,280.87
+1,47,838.14
+
+6,29,594.12
+
+-
+
+(6.03)
+45,092.27
+11,575.64
+(50.09)
+33,566.72
+
+(2,453.78]
+10,509.18
+
+-
+
+(12,962.96}
+
+18,900.78
+5,11,703.69
+1,37,564.96
+2,66,954.53
+1,20,702.04
+35,983.23
+117.89
+3,273.58
+10,95,200.70
+
+20,475.11
+4,61,280.87
+1,47,838.14
+
+-
+
+-
+
+-
+
+6,29,S94.12
+
+7,531.27
+3,59,750.10
+1,35,678.97
+1,02,312.58
+72,876.06
+3,889.79
+4.26
+
+10,532.60
+3,40,581.27
+1,26,803.50
+
+4,77,917.37
+
+6,82,043.03
+
+4,77,917.37
+
+-
+
+18,027.99
+4,62,364.65
+1,26,421.80
+1,65,838.37
+2,09,023.41
+36,143.94
+134.22
+4,523.81
+10,22,478.19
+
+-
+
+10,532.60
+3,40,581.27
+1,26,803.50
+
+9,337.50
+3,37,491.39
+1,20,385.48
+33,568.84
+1,44,518.06
+3,656.SS
+2.08
+11.07
+6,48,971.00
+
+-
+
+-
+
+-
+
+16,391.81
+22,279.90
+336.24
+(6,224.33)
+
+The Consolidated financial statements are prepared in accordance with the Indian Accounting Standards {Ind AS} as prescribed under section 133 of the Companies Act, 2013 read with Rule 3 of the
+Companies (Indian Accounting Standards) Rules, 2015 and amendments thereto and other Recognised Accounting Practices and Policies to the extent applicable.
+The above financial results have been reviewed and recommended by the Audit Committee and approved by the Board of Directors at its meeting held on Friday, 10th November, 2023. The Statutory
+
+3
+
+Auditors have carried out Limited Review of the aforesaid financial results as required under Regulation 33 of the SEBI !Listing Obligations and Disclosure Requirements} Regulaf1ons, 2015.
+The Company operates in Seven segments namely, a) Textiles, b) Energy and c) Construction/others d) Distribution & Development e) Warehousing f) Manufacturing g} Power Generation
+
+re�h: regrouped and/or rearranged, wherever considered necessary
+w1t11 ��dd National St ck Exchange of India Limited and will also be available on the Company's webs,te at www swan co.in
+�
+
+4
+
+Prov1S1on for Taxation s
+
+5
+
+The figures for't
+These results �
+
+6
+
+.
+
+eat the end of the year
+
+:::J
+�A.r_:-:�,·-�:· _ pt ' -'_.
+
+�- ••ME_§H
+1 N.
+
+,l. ' Rl
+
+C l'JM'W..
+MUMBAI
+�
+
+'"" ��
+
+�-"'
+
+Q.,
+
+�
+
+·<ered AccO,s.
+
+Place : Mumbai
+Date: November 10, 2oi3
+
+�
+�
+
+�
+
+�
+
+--;. -
+
+..,,-,- "!)'(
+�<'
+
+4:", - -\�
+
+I "''
+3:1 M um bat·'-·11
+i- 11
+
+�.
+j.f
+v' \. n\ . ./J-x
+_ .,,
+
+-::::>'�
+
+Page 4 of 4
+
+For Swan Energy Limited
+
+V
+
+�v./\/
+
+�\
+
+Nikhil V. Mercha nt
+Managing Director
+
+

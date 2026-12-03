@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-08T14:47:49Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: HEROMOTOCO ; t: Hero MotoCorp Limited ; t: Pawan Munjal, Renu Munjal & Suman Kant Munjal (On behalf of Brijmohan Lal Om Parkash, Partnership Firm) ; t: Promoter ; t: 31-Mar-2022 ; t: Bahadur Chand Investments Private Limited ; t: Hero InvestCorp Private Limited ; t: Renu Munjal ; t: Suman Kant Munjal ; t: Pawan Munjal ; t: Aniesha Munjal ; t: Promoter Group ; t: Vasudha Dinodia ; t: Pawan Munjal (As Karta of HUF) ; t: Renuka Munjal ; t: Sunil Kant Munjal ; t: Suman Kant Munjal (As Karta of HUF) ; t: Abhimanyu Munjal ; t: Rahul Munjal ; t: Hero FinCorp Limited ; t: Pawan Munjal Family Trust (Pawan Munjal & Aniesha Munjal) ; t: RK Munjal & Sons Trust (Renu Munjal)
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28

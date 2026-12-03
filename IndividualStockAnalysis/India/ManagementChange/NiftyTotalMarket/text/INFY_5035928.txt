@@ -1,0 +1,113 @@
+TO ALL STOCK EXCHANGES
+BSE LIMITED
+NATIONAL STOCK EXCHANGE OF INDIA LIMITED
+NEW YORK STOCK EXCHANGE
+May 25, 2022
+Dear Sir/ Madam,
+Sub: Press Release
+Please find enclosed the press release titled ‘Infosys and Palo Alto Networks
+Collaborate to Secure Complex and Mission-Critical Environments for Global Enterprises '.
+This information will also be hosted on the Company’s website, at www.infosys.com.
+
+Thanking you,
+Yours sincerely,
+For Infosys Limited
+
+A.G.S. Manikantha
+Company Secretary
+
+
+PRESS RELEASE
+
+Infosys and Palo Alto Networks Collaborate to Secure Complex and MissionCritical Environments for Global Enterprises
+Infosys and Palo Alto Networks will deliver solutions to transform and improve security posture
+for enterprises with highly distributed and complex digital estates
+Bengaluru, India – May 25, 2022 - Infosys (NSE, BSE, NYSE: INFY), a global leader in next-generation
+digital services and consulting, and Palo Alto Networks, the global cybersecurity leader, today announced
+a 360 degree collaboration to elevate the security-maturity of large enterprises with mission-critical digital
+landscapes and to help prevent the threat of cyberattacks on their critical infrastructure.
+
+Infosys and Palo Alto Networks will bring their combined expertise to accelerate the creation of state-ofthe-art network security solutions that will be delivered through the Infosys global network of security
+operations centers. Infosys and Palo Alto Networks will enhance these security solutions for their worldwide
+customers like Mercedes-Benz, among others.
+
+Today, Infosys Cyber Next platform offers comprehensive managed security services and delivers swift
+security maturity supported by Palo Alto Networks Cortex® XSOAR to over 35 global enterprises through
+the Infosys Cyber Defense Centre network. Several businesses, the world over, are also taking advantage
+of Zero Trust based access to resources on the cloud and in their data centers enabled by Infosys SASEas-a-service powered by Palo Alto Networks Prisma® SASE. For example, a leading global mining
+company headquartered in Australia leveraged the solution to transform their security landscape by
+embracing a cloud-first approach to cyber-protection. Another example is of an American investment
+management company working with Infosys to protect their cloud workloads against sophisticated threats
+with Palo Alto Networks Cloud NGFW solutions.
+Nikesh Arora, CEO – Palo Alto Networks, said, “It’s imperative for organizations to rethink their
+cybersecurity strategy as part of their digital transformation. Together with Infosys, we are securing
+enterprises at every stage of the business lifecycle, minimizing security risks while maximizing visibility of
+the security threat, impact and resolution. It’s a powerful partnership that will equip and empower our joint
+customers well.”
+Ravi Kumar S, President, Infosys, said, “Cyber incidents are as much a part of the new business reality
+as our growing reliance on digitalization with the proliferation of endpoint devices, and the vulnerabilities
+inherent in hybrid and remote-work setups. The competitive divide between winners and the others will
+stem from their ability to transform in response. Our strategic collaboration with Palo Alto Networks will help
+
+
+us create greater value faster for our clients as they look to secure their transformation landscapes even
+as they adapt in real time to ongoing dynamic shifts.”
+
+In addition, Palo Alto Networks and Infosys will bring together solutions that enable global organizations to
+secure hybrid cloud infrastructure from a single unified platform, while maximizing existing investments and
+integrating SASE and Zero-Trust architecture components. Offerings will include next generation security
+solutions and platform based managed service. Palo Alto Networks Prisma SASE provides an agile
+approach and Zero Trust posture for securing users, applications and traffic and leverages ML-powered
+threat prevention to instantly stop 95% of web-based threats inline. Infosys cloud security services
+combined with Palo Alto Networks Prisma® Cloud will help customers gain unmatched visibility and
+protection across public, private and hybrid clouds.
+
+Infosys is fully invested in building deep expertise in network, cloud and workplace security along with SASE
+and security operations without compromising performance or the ability to scale. Infosys has trained
+cybersecurity professionals across multiple technologies, including solutions offered by Palo Alto Networks,
+to drive this agenda. These trained experts and the collaboration with Palo Alto Networks will further
+strengthen Infosys’ ability to help enterprises achieve regulatory compliance faster, improve security
+posture for mission-critical applications and effectively secure even the legacy devices in their network.
+
+About Infosys:
+Infosys is a global leader in next-generation digital services and consulting. We enable clients in more than
+50 countries to navigate their digital transformation. With over four decades of experience in managing the
+systems and workings of global enterprises, we expertly steer our clients through their digital journey. We
+do it by enabling the enterprise with an AI-powered core that helps prioritize the execution of change. We
+also empower the business with agile digital at scale to deliver unprecedented levels of performance and
+customer delight. Our always-on learning agenda drives their continuous improvement through building and
+transferring digital skills, expertise, and ideas from our innovation ecosystem.
+Visit www.infosys.com to see how Infosys (NSE, BSE, NYSE: INFY) can help your enterprise navigate your
+next.
+Safe Harbor
+Certain statements in this release concerning our future growth prospects, financial expectations and plans
+for navigating the COVID-19 impact on our employees, clients and stakeholders are forward-looking
+statements intended to qualify for the 'safe harbor' under the Private Securities Litigation Reform Act of
+1995, which involve a number of risks and uncertainties that could cause actual results to differ materially
+from those in such forward-looking statements. The risks and uncertainties relating to these statements
+include, but are not limited to, risks and uncertainties regarding COVID-19 and the effects of government
+and other measures seeking to contain its spread, risks related to an economic downturn or recession in
+India, the United States and other countries around the world, changes in political, business, and economic
+conditions, fluctuations in earnings, fluctuations in foreign exchange rates, our ability to manage growth,
+intense competition in IT services including those factors which may affect our cost advantage, wage
+increases in India, our ability to attract and retain highly skilled professionals, time and cost overruns on
+fixed-price, fixed-time frame contracts, client concentration, restrictions on immigration, industry segment
+concentration, our ability to manage our international operations, reduced demand for technology in our
+key focus areas, disruptions in telecommunication networks or system failures, our ability to successfully
+
+
+complete and integrate potential acquisitions, liability for damages on our service contracts, the success of
+the companies in which Infosys has made strategic investments, withdrawal or expiration of governmental
+fiscal incentives, political instability and regional conflicts, legal restrictions on raising capital or acquiring
+companies outside India, unauthorized use of our intellectual property and general economic conditions
+affecting our industry and the outcome of pending litigation and government investigation. Additional risks
+that could affect our future operating results are more fully described in our United States Securities and
+Exchange Commission filings including our Annual Report on Form 20-F for the fiscal year ended March
+31, 2021. These filings are available at www.sec.gov. Infosys may, from time to time, make additional
+written and oral forward-looking statements, including statements contained in the Company's filings with
+the Securities and Exchange Commission and our reports to shareholders. The Company does not
+undertake to update any forward-looking statements that may be made from time to time by or on behalf of
+the Company unless it is required by law.
+For more information, contact: PR_Global@infosys.com
+
+

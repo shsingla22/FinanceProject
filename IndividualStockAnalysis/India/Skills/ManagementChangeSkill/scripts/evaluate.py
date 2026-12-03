@@ -510,10 +510,62 @@ def render(ev: dict) -> str:
     return "\n".join(A) + "\n"
 
 
+def history(base: Path) -> int:
+    """The ownership checks of every year of a multi-year run, in one page
+    (`PROMOTER_CHANGE_<n>Y_EVAL.md`); each year's own evaluation is written
+    beside its run. Returns the number of hard failures."""
+    home = AZ.OUT_DIR
+    rows, hard = [], 0
+    try:
+        for d in sorted((p for p in base.glob("year_to_*") if (p / "management_change_latest.json").exists()), reverse=True):
+            AZ.set_out_dir(d)
+            ev = evaluate(json.loads(AZ.LATEST.read_text()))
+            # the seat is not read in a multi-year run: its checks do not apply
+            ev["hard_failures"] = [h for h in ev["hard_failures"] if not h.startswith("E1")]
+            (d / "MANAGEMENT_CHANGE_EVAL.md").write_text(render(ev))
+            (d / "_eval.json").write_text(json.dumps(ev, indent=1, default=str))
+            rows.append(ev)
+            hard += len(ev["hard_failures"])
+    finally:
+        AZ.set_out_dir(home)
+    A = [f"# Promoter change over {len(rows)} years — evaluation", "",
+         "Each year of the multi-year run is checked like the one-year run, on the ownership side: against NSE's shareholding register, the "
+         "open-offer filings, the documents themselves, and the price files. The MD / CEO checks (E4, E5, E7) do not apply — the seat is not "
+         "read in this run. Each year's full evaluation is in its own folder (`year_to_<date>/MANAGEMENT_CHANGE_EVAL.md`).", "",
+         "| Year read | E2 major promoter moves in the register: with a verdict | E3 companies with an open-offer filing: read as a change | "
+         "E8 ownership changes with names and quotes found | E9 timelines read; agree with the register | "
+         "E10 reported and trading | E11 both sides' final holding stated; route stated; group agrees with register | E12 timeline steps priced | Hard failures |",
+         "|---|---|---|---|---|---|---|---|---|"]
+    todo = []
+    for e in rows:
+        w = f"{e['window'][0]} → {e['window'][1]}"
+        A.append(f"| {w} | {e['E2']['with_verdict']} of {e['E2']['major_moves']} ({len(e['E2']['read_as_none'])} read as no change) | "
+                 f"{e['E3']['read_as_ownership_change']} of {e['E3']['companies_with_open_offer_filing']} | "
+                 f"{e['E8']['ownership_verified']} of {e['E8']['ownership']} | {e['E9']['read']} of {e['E9']['timelines']}; {e['E9']['agree_with_register']} agree, "
+                 f"{len(e['E9']['differ'])} differ | {e['E10']['reported_trading']} of {e['E10']['reported_companies']} | "
+                 f"{e['E11']['both_sides_stated']} of {e['E11']['changes']}; {e['E11']['route_stated']}; {e['E11']['agree_with_register']} agree, "
+                 f"{len(e['E11']['differ_from_register'])} differ | {e['E12']['priced']} of {e['E12']['timeline_rows']} | "
+                 f"{'; '.join(e['hard_failures']) or 'none'} |")
+        for chk, syms in (("E2 read as no change", e["E2"]["read_as_none_unreviewed"]), ("E3 open-offer filing not read as a change", e["E3"]["unreviewed"]),
+                          ("E9 timeline differs from the register", [x["symbol"] for x in e["E9"]["differ"] if not x.get("reviewed")]),
+                          ("E10 filing speaks of delisting", e["E10"]["unreviewed"]), ("E11 final holding or route", e["E11"]["unreviewed"]),
+                          ("E12 price differs from the second source", e["E12"]["unreviewed"])):
+            if syms:
+                todo.append(f"| {w} | {chk} | {', '.join(sorted(syms))} |")
+    A += ["", "## Listed for a person to read", ""]
+    A += (["| Year read | Check | Companies |", "|---|---|---|"] + todo) if todo else ["Nothing is waiting for review."]
+    (base / f"PROMOTER_CHANGE_{len(rows)}Y_EVAL.md").write_text("\n".join(A) + "\n")
+    print(json.dumps({"years": len(rows), "hard_failures": hard, "waiting_for_review": len(todo)}))
+    return hard
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=None)
+    ap.add_argument("--history", default=None, help="the folder of a multi-year run (analyze.py history): evaluate every year in it")
     args = ap.parse_args()
+    if args.history:
+        sys.exit(1 if history(Path(args.history)) else 0)
     if args.out:
         AZ.set_out_dir(Path(args.out))
     record = json.loads(AZ.LATEST.read_text())
