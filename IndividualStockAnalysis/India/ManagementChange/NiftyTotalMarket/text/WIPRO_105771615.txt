@@ -1,0 +1,96 @@
+February 28, 2024
+The Manager- Listing
+BSE Limited
+(BSE: 507685)
+The Manager- Listing
+National Stock Exchange of India Limited
+(NSE: WIPRO)
+The Market Operations
+NYSE: New York
+(NYSE: WIT)
+Dear Sir/Madam,
+Sub: Press Release
+Please find attached herewith copy of the Press Release which is being released today.
+Thanking you,
+For Wipro Limited
+GOPALAKRISHN Digitally signed by
+GOPALAKRISHNAN
+AN
+KOTHANDARAMAN
+KOTHANDARA Date: 2024.02.28
+15:41:48 +05'30'
+MAN
+
+G Kothandaraman
+General Manager - Finance
+
+Internal to Wipro
+
+
+Wipro Completes Major Cloud Transformation for ManpowerGroup
+EAST BRUNSWICK, N.J. | BENGALURU, India – Feb. 28, 2024: Wipro Limited (NYSE: WIT,
+BSE: 507685, NSE: WIPRO), a leading technology services and consulting company, today
+announced that it has completed the migration of ManpowerGroup's (NYSE: MAN) largest data
+centre in Europe to Microsoft Azure.
+Wipro FullStride Cloud facilitated the transformation to help simplify ManpowerGroup's business
+operations by moving this data centre to a shared services product platform. The project entailed
+migrating more than 150 mission critical IT applications across 15 countries in Europe onto the
+Azure platform. Services utilized include Azure SQL Database, Virtual Machines, Storage,
+Networking and Security.
+In addition, Wipro established governance frameworks covering security and compliance. By
+standardizing on the Azure platform, ManpowerGroup will gain an enterprise-grade foundation to
+drive innovation, scalability, and sustainability. The project will also improve resilience, security,
+and IT controls.
+Completed in under a year, the transition to a more efficient cloud-first environment will deliver
+improved sustainability benefits including a reduction of ManpowerGroup’s carbon footprint.
+Srini Pallia, Chief Executive Officer - Americas 1, Wipro Limited said, “The completion of a
+project of this magnitude is testament to our deep cloud expertise and our long-standing
+partnership with Microsoft. We are proud to support ManpowerGroup’s journey to a more efficient
+and sustainable business. This project is a great example of Wipro’s ethos, working together to
+help realise our clients’ ambitions.”
+Ganesh Ramakrishnan, Global Chief Information Officer, ManpowerGroup said, “This
+successful migration marks a pivotal moment in our journey to transform the way we deliver
+workforce solutions to our clients worldwide. With Wipro’s expertise, we’ve achieved a smooth
+transition to Azure, enhancing our agility and operational efficiency. This reinforces our
+commitment to excellence, drives growth, and enables us to bring services to market faster.”
+Deb Cupp, President, Americas, Microsoft said, “Microsoft Azure provides ManpowerGroup
+with a sustainable foundation for modernization and growth. Now, ManpowerGroup has the power
+to unlock innovation opportunities and adapt to changing market needs faster than ever before.”
+About Wipro Limited
+Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and
+consulting company focused on building innovative solutions that address clients’ most complex
+digital transformation needs. Leveraging our holistic portfolio of capabilities in consulting, design,
+engineering, and operations, we help clients realize their boldest ambitions and build future-ready,
+sustainable businesses. With nearly 240,000 employees and business partners across 65
+countries, we deliver on the promise of helping our customers, colleagues, and communities thrive
+in an ever-changing world. For additional information, visit us at www.wipro.com.
+
+
+Media Contact:
+Wipro Media Relations
+media-relations@wipro.com
+Forward-Looking Statements
+The forward-looking statements contained herein represent Wipro’s beliefs regarding future events, many
+of which are by their nature, inherently uncertain and outside Wipro’s control. Such statements include, but
+are not limited to, statements regarding Wipro’s growth prospects, its future financial operating results, and
+its plans, expectations and intentions. Wipro cautions readers that the forward-looking statements
+contained herein are subject to risks and uncertainties that could cause actual results to differ materially
+from the results anticipated by such statements. Such risks and uncertainties include, but are not limited
+to, risks and uncertainties regarding fluctuations in our earnings, revenue and profits, our ability to generate
+and manage growth, complete proposed corporate actions, intense competition in IT services, our ability to
+maintain our cost advantage, wage increases in India, our ability to attract and retain highly skilled
+professionals, time and cost overruns on fixed-price, fixed-time frame contracts, client concentration,
+restrictions on immigration, our ability to manage our international operations, reduced demand for
+technology in our key focus areas, disruptions in telecommunication networks, our ability to successfully
+complete and integrate potential acquisitions, liability for damages on our service contracts, the success of
+the companies in which we make strategic investments, withdrawal of fiscal governmental incentives,
+political instability, war, legal restrictions on raising capital or acquiring companies outside India,
+unauthorized use of our intellectual property and general economic conditions affecting our business and
+industry.
+Additional risks that could affect our future operating results are more fully described in our filings with the
+United States Securities and Exchange Commission, including, but not limited to, Annual Reports on Form
+20-F. These filings are available at www.sec.gov. We may, from time to time, make additional written and
+oral forward-looking statements, including statements contained in the company’s filings with the Securities
+and Exchange Commission and our reports to shareholders. We do not undertake to update any forwardlooking statement that may be made from time to time by us or on our behalf.
+
+

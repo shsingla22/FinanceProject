@@ -1,0 +1,1113 @@
+Date: July 28, 2022
+To
+BSE Limited
+P J Towers,
+Dalal Street,
+Mumbai – 400 001
+
+The National Stock Exchange of India Limited
+“Exchange Plaza”,
+Bandra – Kurla Complex,
+Bandra (E), Mumbai – 400 051
+
+Scrip Code: 541450
+
+Scrip Code: ADANIGREEN
+
+Dear Sir,
+Sub: Intimation under Regulation 30 of the SEBI (Listing Obligations and
+Disclosures Requirements) Regulations, 2015 – Compliance Certificate of Senior
+Secured Notes
+Please find attached herewith Compliance Certificate for the year ended March 31,
+2023 for Senior Secured Notes due 2024 by Adani Green Energy Limited in
+compliance with Note Trust Deed dated September 8, 2021.
+You are requested to take the same on your record.
+Thanking You
+Yours Faithfully,
+For, Adani Green Energy Limited
+signed by
+Pragnes Digitally
+Pragnesh Darji
+Date: 2023.07.28
+h Darji 22:03:36 +05'30'
+Pragnesh Darji
+Company Secretary
+
+Adani Green Energy Limited
+Adani Corporate House, Shantigram,
+Nr Vaishno Devi Circle, S G Highway
+Khodiyar, Ahmedabad 382 421
+Gujarat, India
+CIN: L40106GJ2015PLC082007
+
+Tel +91 79 2555 5555
+Fax +91 79 2555 5500
+investor.agel@adani.com
+www.adanigreenenergy.com
+
+Registered Office: Adani Corporate House, Shantigram, Nr. Vaishno Devi Circle,
+S G Highway, Khodiyar, Ahmedabad – 382 421, Gujarat, India
+
+
+COMPLIANCE CERTIFICATE
+(March 31, 2023)
+
+USD 750 million 4.375% 3 year Green Bond,
+Adani Green Energy Limited
+
+
+Contents
+1.Executive Summary of AGEL ................................................................................................... 2
+2.Operating & Financial performance including summary of covenant ............................. 7
+3.Information on compliance certitifcate and its workings………………………………………………….12
+Appendix-1 Form of Compliance Certificate.......................................................................... 12
+Appendix-2 Form of Certificate of Directors ......................................................................... 14
+Annexure 1 ................................................................................................................................... 15
+Annexure 2 ................................................................................................................................... 16
+Annexure 3 ................................................................................................................................... 17
+Annexure 4 .................................................................................................................................. 19
+Annexure 5 .................................................................................................................................. 20
+
+1
+
+
+1. Executive Summary of AGEL
+About the Company
+Adani Green Energy Limited (the Company / AGEL) is engaged in manufacturing
+electricity through Solar / Wind renewable source. The company generate its power
+through multiple location in India. The company has locked in growth capacity of ~
+20.4 GW under the long term PPA for 25 years with average tariff of INR 2.98/ kwh, out
+of which ~ 8.1 GW is already commissioned and able to supply electricity to various
+parties.
+Adani Green develops, builds, owns, operates, and maintains utility-scale gridconnected solar and wind projects. The electricity produced is supplied to central and
+state government entities and government-backed corporations with currently 86% of
+the capacity are backed by sovereign and sovereign equivalent counter parties.
+Contributing to India’s renewable energy dreams, the company is on track to achieve
+its target of 45 GW renewable energy capacity by 2030.
+1A. Ratings
+ AGEL has been assigned rating of Ba3 by Moody’s
+ AGEL has also been assigned rating of A+ by India Ratings and Research.
+1B. Growth overview with steadily increasing operating base thereby reducing the overall
+portfolio risk.
+I.
+
+Capacity Growth
+
+Operational Capacity (MW)
+
+9,0 00
+
+8,0 00
+
+7,0 00
+
+6,0 00
+
+5,0 00
+
+8,086
+
+4,0 00
+
+3,0 00
+
+1,918
+
+1,970
+
+2,545
+
+3,470
+
+Mar-18
+
+Mar-19
+
+Mar-20
+
+Mar-21
+
+2,0 00
+
+1,0 00
+
+5,410
+
+-
+
+II.
+6,0 00
+
+Mar-22
+
+Mar-23
+
+EBIDTA from power supply (INR. Crore)
+
+EBIDTA from power supply (INR Crore)
+
+5,0 00
+
+4,0 00
+
+5,538
+
+3,0 00
+
+2,0 00
+
+1,0 00
+
+-
+
+834
+
+Mar-18
+
+1,710
+
+1,859
+
+2,207
+
+Mar-19
+
+Mar-20
+
+Mar-21
+
+2
+
+3,508
+
+Mar-22
+
+Mar-23
+
+
+1C. Recent developments FY23I. AGEL added a massive 2,676 MW renewable capacity to its operational fleet in FY23
+ 2,140 MW solar-wind Hybrid plants in Rajasthan, (India’s first and World’s
+largest)
+ 325 MW wind power plant, the largest in Madhya Pradesh
+ 212 MW solar power plants in Rajasthan
+The company has also achieved Commercial Operation Date of SECI VII 130 MW wind
+power plant in May-2023.
+II. International Holding Company has invested USD 500 MN in AGEL
+ Abu Dhabi based International Holding Company PJSC (IHC), through its
+subsidiary, invested ~ USD 500 Mn as primary capital in AGEL.
+ This will be a long-term investment in India as the country is driving much
+innovation globally, including the green energy sector.
+ This enabled AGEL to deleverage the balance sheet, strengthen the credit rating
+profile and support future growth.
+1D. ESG Updates
+S.No.
+1
+
+Particulars
+Emission
+prevented
+
+2
+
+Job opportunities
+
+3
+
+Robotic module
+cleaning system
+
+4
+
+Net Water
+Neutral Certified
+Company
+
+5
+
+‘No Net Loss’ of
+Biodiversity
+
+6
+
+Sustainalytics
+ESG Risk Rating
+
+7
+
+Corporate Social
+Responsibility
+(CSR)
+
+Update
+13.5 Mn ton CO2 emissions avoided by AGEL in FY23
+AGEL provided 3,810 direct/ indirect job opportunities in FY23
+Implemented robotic module cleaning system for 1,550 MW of operational capacity which
+ensures ‘zero’ water usage for solar module cleaning. Additionally, the deployment of semiautomatic module cleaning system at some sites reduces the water requirement significantly
+Achieved water positive goal for plants with operating capacity of over 200 MW in April’23 ahead
+of the FY24-25 target. AGEL has been certified ‘Water Positive’ by DNV, an independent global
+assurance agency. The verification statement signifies that AGEL’s water conservation is greater
+than 1.12 times the water consumption.
+Adopted a technical standard, developed in association with Confederation of Indian
+Industry (CII) following IBBI principles and IUCN standard, to ensure ‘No Net Loss’ of biodiversity
+across all plants.
+Achieved sustainalytics ESG risk rating of ‘low risk’ with a score of 15.3, significantly better than
+global industry average of 32.9. AGEL has been ranked in the top 10 global players within the
+renewable energy (RE) sector.
+CSR Hub (consensus ESG rating)– Ranking of 97 percentiles, with consistent ranking above
+alternative energy industry average
+DJSI-S&P Global Corporate Sustainability Assessment - Scored 61/ 100, one of the best in Indian
+electric utility sector and significantly better than average world electric utility score of
+31/ 100
+MSCI – ESG rating of ‘A’
+ISS ESG – Prime band (B+), AGEL has been ranked in the top 10 global players within the RE
+sector.
+FTSE – ESG rating of 3.2 and constituent of ‘FTSE4Good’ index series.
+Formed a CSR Committee as one of its governance structure which monitors and undertakes
+site-wise CSR activities at all its project locations support with the centralized CSR team at
+Adani group. .
+Provided direct and indirect employment opportunities to local communities. The key areas of
+focus as part of the CSR outreach are: are::
+x
+Education
+x
+Sustainable livelihood development
+x
+Community infrastructure development
+x
+Environment conservation etc.
+Some of the activities undertaken include improving the infrastructure at local schools by
+providing furniture, developing new or repairing school buildings, providing the IT set-up,
+installing water filters, fans etc. Further, ensuring medicine and equipment supply to local
+hospitals and medical centers, installing solar street lights, building compound wall and parking
+sheds at community centers or hospitals, plantation of trees and deepening of local ponds,
+canals amongst several such activities have been undertaken.
+
+3
+
+
+Awards and Recognition
+x AGEL won leaders award at the sustainability 4.0 awards, conferred jointly by Frost &
+Sullivan and the energy & research institute. (TERI)
+x AGEL Won CII’s Climate Action Program (CAP) 2.0 Committed Award, signifies
+identification of primary risk, GHG management, targets decided and participatory
+culture at AGEL.
+x Conferred with the platinum environment award by Grow Care India in recognition of
+commitment and concern in environmental management.
+2. Operating & Financial performance including summary of covenant.
+
+2A.Performance of operational plants
+The combined performance of operational portfolio on aggregate basis is as below:
+
+Sale of Energy (in MN units)
+
+`
+
+Operational Capacity (in MW AC)
+5,410
+
+8,086
+
+`
+
+49%
+
+58%
+
+2603
+1,820
+
+9,426
+
+971
+
+647
+
+1,329
+
+4,763
+
+4,975
+
+FY22
+
+FY23
+
+FY22
+
+Hybrid
+
+Solar
+
+Solar
+
+14,880
+
+2140
+
+Wind
+
+10,457
+
+8,097
+
+FY23
+Wind
+
+Hybrid
+
+Operational performance stated above includes 110 mn units in FY22 and 617 mn units in FY23 for non-capitalized plants.
+
+x
+
+Operational Capacity increased by 49% to 8086 MW
+
+x
+
+Operationalized 2,140 MW solar–wind Hybrid power plants, India’s first and World’s largest, in
+Rajasthan.
+
+x
+
+Operationalized 325 MW Wind power plant in Madhya Pradesh.
+
+x
+
+Operationalized 212 MW Solar power plant in Rajasthan.
+
+x
+
+Sale of Energy increased by 58% to 14,880 mn units backed by robust capacity addition.
+
+4
+
+
+Solar Portfolio Performance
+
+CUF (AC)
+23.8%
+
+Sale of Energy (mn units)
+
+24.7%
+
+10,457
+
+`
+
+8,097
+
+29%
+
+FY22
+
+FY22
+
+FY23
+
+FY23
+
+Sale of Energy up by 29% on the back of:
+x Increase in effective operating capacity with SB Energy operational portfolio (1,700 MW)
+performance integrated from Q3 FY22 and 212 MW Commissioned in Rajasthan during FY
+23
+x 90 bps improvement in CUF
+Improved Capacity Utilization Factor (CUF) performance backed by:
+x Integration of SB Energy portfolio having CUF of 26.6% FY23
+x Consistent high plant availability of 99.6
+x 50 bps improvement in grid availability
+x Improved solar irradiation
+
+Wind Portfolio Performance
+
+30.8%
+
+CUF (AC)
+
+Sale of Energy (mn units)
+25.2%
+
+37%
+
+1,820
+
+`
+
+1,329
+
+FY22
+
+FY23
+
+FY22
+
+FY23
+
+Sale of Energy up by 37% on the back of Capacity increase from 497 MW to 971 MW Year
+on year (YoY).
+The reduction in CUF is primarily due to:
+x One off disruption in transmission line (force majeure) for 150 MW plant at Gujarat, which
+has now been restored fully. The impact of this in FY23 is ~0.6% of the annual generation
+of the overall operational capacity.
+x Lower wind speed
+
+5
+
+
+d
+
+Hybrid Portfolio Performance
+
+CUF (AC)
+
+Sale of Energy (mn units)
+35.50%
+
+2603
+
+29.9%
+2076
+25.1%
+
+527
+
+Solar
+
+
+
+
+Wind
+
+Hybrid
+
+Solar
+
+Wind
+
+Hybrid
+
+2,140 MW Solar – Wind Hybrid Projects operationalized in FY- 23:
+• Solar: 1980 MW
+• Wind: 868 MW
+High CUF of 35.5% backed by
+• Technologically advanced solar modules and wind turbine generators
+• High plant and grid availability.
+
+6
+
+
+2B. Financial Performance
+(All figures in INR Crore)
+
+EBITDA from Power Supply
+
+Revenue from Power Supply
+
+54%
+
+3,530
+
+3,783
+
+FY 22
+
+FY23
+
+FY 23
+
+Cash Profit
+
+EBITDA %
+
+72%
+
+91.6%
+
+`
+
+FY22
+
+91.8%
+
+5,538
+
+57%
+
+5,825
+
+3,192
+
+1,854
+
+FY 22
+
+x
+x
+
+x
+x
+
+FY 23
+
+FY22
+
+FY23
+
+The robust growth in revenues, EBITDA and Cash Profit is primarily driven by greenfield
+commissioning of 2,676 MW.
+The state-of-the-art Energy Network Operation Center (ENOC) enables real time monitoring of
+our entire renewable portfolio with information access to the minutest level and automated
+alerts. With the analytics driven O&M approach, the plant availability is maximized, enabling
+higher electricity generation and higher revenues. It also helps curtail O&M costs, in turn
+enabling high EBITDA margins.
+Further the receipt of INR. 748 crores (incl. late payment surcharge) for the 288 MW Kamuthi
+projects with tariff correction by Supreme Court order have boosted the revenues, EBITDA and
+cash profit and will have a recurring impact of ~ INR. 90 crore per annum.
+The Company has received a favorable Tariff Order from Appellate Tribunal for Electricity
+(APTEL) (AGEUPL - Jhansi 50 MW), Revenue of INR 63 Cr has been recognized in books as per
+revised tariff. Post favorable order from APTEL, SC admitted the appeal by UPPCL. SC directed
+discom to make Tariff difference payment along with LPS of INR. 82 Cr. in 4 installments (All 4
+installments received till date). However, future payments to be made at INR 5.07/kWh subject
+to outcome of appeal.
+EBITDA from Power Supply = Revenue from Power Supply + Carbon credit income (part of Other Operating Income) + prompt payment discount - Employee Benefit Expenses excluding
+overseas expenses – Other Expenses excluding loss on sale of assets and such one-off expenses
+Cash Profit = PAT + Depreciation + Deferred Tax + Exceptional Items + TOTAL Distribution (which is part of finance cost as per IndAS) -other non-cash adjustments.
+
+7
+
+
+2C. Power sale Customers undisputed receivable position as on 31-March-2023
+(INR Cr)
+Not Due
+
+Overdue
+
+Off Takers
+
+Total O/s
+
+31.Mar.23
+
+0-60 days
+
+61-90 days
+
+91-120 days
+
+121-180
+days
+
+>180 days
+
+31.Mar.23
+
+TANGEDCO
+
+183
+
+17
+
+-
+
+-
+
+-
+
+-
+
+200
+
+NTPC
+
+196
+
+0
+
+-
+
+-
+
+-
+
+-
+
+196
+
+SECI
+
+276
+
+0
+
+-
+
+-
+
+-
+
+-
+
+276
+
+KREDL
+
+124
+
+-
+
+-
+
+-
+
+-
+
+4
+
+128
+
+TSSPDCL
+
+22
+
+15
+
+-
+
+5
+
+12
+
+11
+
+65
+
+Others
+
+277
+
+30
+
+-
+
+-
+
+1
+
+Total
+
+1,078
+
+62
+
+-
+
+5
+
+13
+
+308
+15
+
+1,173
+
+Note:
+x Received from TANGEDCO on account of Tariff difference for Kamuthi projects INR
+748 Cr (INR 544 Cr towards tariff difference and INR 205 Cr towards LPS).
+x The above receivable does not include disputed receivable of INR 32 Cr & Non-power
+sale receivable of INR 1,039 Cr
+
+2D.Summary of Covenants: Adani Green Energy Limited has achieved following
+ratios:
+Summary of the Covenant (Trailing 12 Months)
+Sr No Particulars
+Cash Flow Coverage Ratio
+1
+(Refer Annexure: 1)
+2
+Net Senior Debt Sizing (Refer Annexure: 2)
+a) Discounted FCFE / Net Senior Debt
+(times)
+b) Net Senior Debt / Forecasted FCFE
+(times)
+Consolidated Net Debt/ Run Rate EBITDA
+3
+(Refer Annexure: 3)
+
+8
+
+Stipulated
+
+Mar-22
+
+Mar-23
+
+> 1.10
+
+2.90
+
+3.20
+
+> 1.6
+
+3.33
+
+3.36
+
+<5
+
+4.04
+
+2.20
+
+< 7.5
+
+6.53
+
+5.39
+
+
+3. Information on Compliance Certificate and Its Workings
+Dated: 28th July 2023
+
+To:
+CATALYST TRUSTEESHIP LIMITED (the “Security Trustee”)
+THE BANK OF NEW YORK MELLON, LONDON BRANCH (the “Note Trustee”)
+Note Holders for U.S. $ 750,000,000 Senior Secured Notes
+
+From:
+ADANI GREEN ENERGY LIMITED
+
+Dear Sirs,
+We refer to the Note Trust Deed. This is a Compliance Certificate given in respect of the
+Calculation Date occurring on 28th July 2023. Terms used in the Note Trust Deed shall have
+the same meaning in this Compliance Certificate.
+
+The Certificate is based on the following documents:
+1. Adani Green Energy Limited’s Consolidated and Standalone Financial Statements for 12
+months period ended on March 31, 2023.
+2. The Cash Flow Waterfall Mechanism as detailed in the Note Trust Deed
+3. Working annexures
+
+9
+
+
+3A. Computation of Specified Operating Account Waterfall
+We hereby make the Specified Operating Account Waterfall and distributable amount
+Calculation.
+Specified Operating Account Waterfall Calculation
+Particulars
+Opening cash balance (A)
+Deposits in the Specified Operating Account
+FCFE from Subsidiaries
+Power Sales collection of Lahori (12MW) Plant
+Other Receipts including Sale of Carbon Credit
+Sub Total (B)
+Withdrawal from the Specified Operating Account
+Operating Expenses
+Issue Expenses
+Interest Service
+Hedge Inflow
+Investment in FD
+Investment in Hedge Reserve
+Sub Total (C)
+Funds available for distribution (A + B - C)
+Funds Transferred to Development Capex Reserve
+Net Cash Available for transfer to Distribution Account
+
+INR Cr
+01-Apr-2022 to
+31-Mar-2023
+5
+
+INR Cr
+08-Sep-2021 to
+31-Mar-2022
+-
+
+1,546
+21
+151
+1,718
+
+766
+3
+52
+821
+
+(9)
+(5)
+(427)
+138
+(138)
+(106)
+(547)
+1,176
+(1,173)
+3
+
+(7)
+(54)
+(175)
+(106)
+(342)
+479
+(474)
+5
+
+We confirm that:
+(a) in accordance with the workings set out in the attached Annexure 1, the Cashflow
+Coverage Ratio for the Calculation Period ended on the relevant Calculation Date was
+3.20:1.
+(b) copies of the Accounts in respect of the Calculation Period are attached.
+(c) as at the Calculation Date, the aggregate amount for transfer to our Distributions Account
+in accordance with the Operating Account Waterfall is INR 3 Cr.
+(d) to the best of our knowledge having made due enquiry, no Default subsists.
+
+10
+
+
+3B. Details of Covenants
+Adani Green Energy Limited has achieved following ratios:
+Summary of the Covenant (Trailing 12 Months)
+Sr No
+Particulars
+Cash Flow Coverage Ratio (Refer
+1
+Annexure: 1)
+Net Senior Debt Sizing (Refer Annexure:
+2
+2)
+a) Discounted FCFE / Net Senior Debt
+b) Net Senior Debt / Forecasted FCFE
+Consolidated Net Debt/ Run Rate EBITDA
+(Refer Annexure: 3)
+
+3
+
+Cashflow Coverage Ratio
+2.90
+
+Stipulated
+
+Mar-22
+
+Sep-22
+
+Mar-23
+
+> 1.10
+
+2.90
+
+2.64
+
+3.20
+
+> 1.6
+
+3.33
+
+3.59
+
+3.36
+
+<5
+
+4.04
+
+2.98
+
+2.20
+
+< 7.5
+
+6.53
+
+5.93
+
+5.39
+
+Discounted FCFE / Net Senior
+Debt (times)
+
+3.20
+2.64
+
+3.33
+
+3.59
+
+3.36
+
+TTM Sep22
+
+Mar.23
+
+1.60
+
+1.10
+
+Minimum
+Stipulated
+
+TTM Mar- TTM Sep-22
+22
+
+Mar.23
+
+Minimum TTM MarStipulated
+22
+
+Net Senior Debt / Forecasted
+FCFE (times)
+5.00
+
+4.04
+
+Maximum
+Stipulated
+
+2.98
+
+TTM Mar- TTM Sep-22
+22
+
+Consolidated Net Debt /
+Run-Rate EBITDA
+7.50
+
+2.20
+
+Mar.23
+
+6.53
+
+Maximum TTM MarStipulated
+22
+
+5.93
+
+5.39
+
+TTM Sep22
+
+Mar.23
+
+Signed:
+For Adani Green Energy Limited
+(CIN: L40106GJ2015PLC082007)
+PHUNTSOK
+WANGYAL
+
+Digitally signed by
+PHUNTSOK WANGYAL
+Date: 2023.07.28 18:44:29
++05'30'
+
+_________________
+
+Chief Financial Officer
+Encl:
+1) Legal Form Compliance Certificate (Appendix 1)
+2) Covenant Calculations and working annexure
+3) Adani Green Energy Limited’s Consolidated and Stand-alone for Financial Statements
+12 months period ended on March 31, 2023.
+
+11
+
+
+Appendix-1 Form of Compliance Certificate
+To:
+
+Catalyst Trusteeship Limited
+810, 8th Floor, Kailash Building,
+26, Kasturba Gandhi Marg,
+New Delhi –110001
+The Bank of New York Mellon, London Branch
+One Canada Square, London E14 5AL,
+United Kingdom
+
+From: ADANI GREEN ENERGY LIMITED
+Dated: 28th July 2023
+
+Dear Sirs
+ADANI GREEN ENERGY LIMITED – Common Terms Deed dated 8th September 2021 (the
+“Common Terms Deed”)
+We refer to the Common Terms Deed. This is a Compliance Certificate given in respect of the
+Calculation Date occurring on 31st March 2023. Terms used in the Common Terms Deed shall
+have the same meaning in this Compliance Certificate.
+We confirm that:
+(a)
+
+as at the Calculation Date:
+i)
+
+the aggregate amount received by us from the Operating Entities and the Operating
+Projects for the Calculation Period ending on the Calculation Date in accordance
+with paragraph 2(n)(i) (Cash Flows from Operating Entities) of Schedule 3
+(Undertakings) is INR 1,718 Crores; and
+
+ii) we have deposited all such amounts into the Specified Operating Account;
+(b)
+
+as at the Calculation Date, the aggregate cash balance in our Specified Operating
+Account is INR 3 Cr;
+
+(c)
+
+in accordance with the workings set out in the attached Annexure 1, the Cash Flow
+Coverage Ratio for the Calculation Period ended on the Calculation Date was 3.20:1;
+
+(d)
+
+in accordance with the workings set out in the attached Annexure 2, as at the
+Calculation Date, the aggregate amounts set out under paragraphs 4(b)(i) and 4(b)(ii)
+(Net Senior Debt Sizing) of Schedule 3 (Undertakings) are 3.36 and 2.20, respectively;
+
+(e)
+
+we confirm that no Sweep Event has occurred.
+
+(f)
+
+in accordance with the workings set out in the attached Annexure 3, the Consolidated
+Net Debt to Run-Rate EBITDA Ratio for the Calculation Period ended on the Calculation
+Date was 5.39:1;
+
+12
+
+
+(g)
+
+we are in compliance with the Hedging Policy;
+
+(h)
+
+all withdrawals or transfers to the Distribution Account from our Specified Operating
+Account made by us during the Calculation Period ending on the Calculation Date have
+been made in compliance with the Operating Account Waterfall as at the Calculation
+Date;
+
+(i)
+
+the last available annual ESG report is attached at Annexure 4
+
+(j)
+
+14,880 Mn units have been generated during FY23 (Refer page no. 4 above); and
+
+(k)
+
+to the best of our knowledge having made due enquiry, no Default subsists.
+
+Signed:
+Chief Financial Officer
+signed by
+PHUNTSOK Digitally
+PHUNTSOK WANGYAL
+Date: 2023.07.28
+WANGYAL 18:44:44 +05'30'
+Adani Green Energy Limited
+
+13
+
+

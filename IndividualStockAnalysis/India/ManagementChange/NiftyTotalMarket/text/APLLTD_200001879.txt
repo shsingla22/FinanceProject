@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:59:55Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: APLLTD ; t: Alembic Pharmaceuticals Limited ; t: Alembic Limited ; t: Promoter ; t: 31-Mar-2022 ; t: Shreno Limited ; t: Promoter Group ; t: Nirayu Limited ; t: Paushak Limited ; t: Alembic City Limited ; t: Shreno Publications Limited ; t: Shreno Engineering Limited ; t: Chirayu Ramanbhai Amin ; t: Chirayu Ramanbhai Amin HUF ; t: Malika Chirayu Amin ; t: Pranav Chirayu Amin ; t: Barkha Pranav Amin ; t: Samira Pranav Amin ; t: Ranvir Pranav Amin ; t: Shaunak Chirayu Amin ; t: Krupa Shaunak Amin ; t: Naintara Shaunak Amin ; t: Inaaya Shaunak Amin ; t: Udit Chirayu Amin ; t: Tishya Udit Amin ; t: Viramya Packlight LLP ; t: Vidyanidhi Trust ; t: Arogyavardhini Society ; t: Utkarsh Vidyakendra ; t: Ujjwal Vidyalaya ; t: Uday Education Society ; t: Bhailal Amin General Hospital ; t: Laburnum Family Trust ; t: Virsad Family Trust ; t: Laksh Trust ; t: Grace Star Trust ; t: Gallup Trust ; t: Satori Trust ; t: CRA Family Trust
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36 ; v: 37 ; v: 38 ; v: 39 ; v: 40 ; v: 41 ; v: 42 ; v: 43 ; v: 44 ; v: 45

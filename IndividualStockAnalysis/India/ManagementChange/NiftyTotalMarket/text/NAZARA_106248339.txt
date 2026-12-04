@@ -1,0 +1,673 @@
+Nazara Technologies Limited
+Nazara
+
+TM
+
+May 26, 2025
+To,
+Listing Compliance Department
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street,
+Mumbai - 400 001.
+Scrip Code: 543280
+
+Listing Compliance Department
+National Stock Exchange of India Limited
+Exchange Plaza, Plot No. C/1. G Block,
+Bandra -Kurla Complex, Bandra (East),
+Mumbai- 400051.
+Scrip Symbol: NAZARA
+
+Dear Sir/Madam,
+Subject: Intimation of Investor Presentation for the Quarter and Year ended March 31, 2025
+In pursuance to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 as amended, please find enclosed herewith the Investor
+Presentation for the quarter & year ended March 31, 2025.
+This is for your information and records.
+Thanking you,
+Yours faithfully,
+For Nazara Technologies Limited
+Digitally signed by
+
+SHIVA
+ARUN SHIVA ARUN
+BHANDARI
+BHANDARI Date: 2025.05.26
+15:11:28 +05'30'
+
+Arun Bhandari
+Company Secretary & Compliance Officer
+Encl. As above
+
+India | Middle East | Africa | Europe
+Regd. Office: 51-54, Maker Chamber III, Nariman Point Mumbai - 400021. Tel. : +91-22-40330800 / 22810303 / 22813030
+Fax : +91-22-22810606 E-mail: info@nazara.com Website : www.nazara.com CIN : L72900MH1999PLC122970
+
+
+Investor Presentation
+Q4FY25 and FY25
+
+
+Safe Harbour
+This presentation and the accompanying slides (the “Presentation”), which have been prepared by Nazara Technologies Ltd. (the
+“Company”), have been prepared solely for information purposes and do not constitute any offer, recommendation or invitation to
+purchase or subscribe for any securities, and shall not form the basis or be relied on in connection with any contract or binding
+commitment whatsoever. No offering of securities of the Company will be made except by means of a statutory offering document
+containing detailed information about the Company.
+This Presentation has been prepared by the Company based on information and data which the Company considers reliable, but the
+Company makes no representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth,
+accuracy, completeness, fairness and reasonableness of the contents of this Presentation. This Presentation may not be all inclusive
+and may not contain all of the information that you may consider material. Any liability in respect of the contents of, or any omission
+from, this Presentation is expressly excluded.
+This presentation contains certain forward-looking statements concerning the Company’s future business prospects and business
+profitability, which are subject to a number of risks and uncertainties and the actual results could materially differ from those in such
+forward looking statements. The risks and uncertainties relating to these statements include, but are not limited to, risks and
+uncertainties regarding fluctuations in earnings, our ability to manage growth, competition (both domestic and international),
+economic growth in India and abroad, ability to attract and retain highly skilled professionals, time and cost over runs on contracts,
+our ability to manage our international operations, government policies and actions regulations, interest and other fiscal costs
+generally prevailing in the economy. The Company does not undertake to make any announcement in case any of these forwardlooking statements become materially incorrect in future or update any forward-looking statements made from time to time by or
+on behalf of the Company.
+2
+
+
+Nazara Delivers Record FY25, Sharpens Gaming Focus
+FY25 was a landmark year in Nazara’s evolution—marked by record profitability, bold consolidation, and a sharpening focus on a high-margin, core
+gaming strategy.
+We achieved our highest-ever EBITDA of INR 153.5 crores on revenues of INR 1,624 crores, with gaming delivering a 19.9% EBITDA margin, driven by
+disciplined execution and strong performance across key segments. This performance validates refocus on our gaming platform anchored in full
+control, IP ownership, and global ambition.
+During the year, we:
+•
+•
+•
+•
+•
+
+Acquired Fusebox establishing a stronghold in narrative based mobile gaming;
+Entered offline gaming with Funky Monkeys and Smaaash, creating a 360° gaming ecosystem;
+Took full ownership of Kiddopia enabling fungible cash flows and faster strategic execution;
+Made our largest investment to date in PokerBaazi, strengthening our leadership in skill based real money gaming.
+Acquired well known gaming IP C.A.T.S. and King of Thieves from ZeptoLab
+
+Our Centres of Excellence in UA, Analytics, and AI are rapidly coming online, embedding cross-group efficiencies and unlocking scale organically.
+As we look ahead, FY26 is poised to be a year of acceleration, with increasing contribution from high-margin gaming businesses expected to further
+strengthen profitability. We remain focused on building a sharper, and globally relevant gaming platform—defined by creativity, execution
+excellence, and strong IP ownership. With our growing presence across North America and Europe, strategic global acquisitions, and recognition
+among the world’s top gaming acquirers, Nazara is steadily making its mark on the global stage—not just as India’s gaming leader, but as a rising
+force in the global gaming ecosystem.
+Nitish Mittersain
+Joint MD and CEO
+3
+
+
+Financial Update: Record Annual EBITDA of INR 153.5 Cr; Q4 EBITDA Up 74% YoY
+(All figures in INR Crs)
+
+Q4FY25
+
+Q4FY24
+
+YoY
+
+FY25
+
+FY24
+
+YoY
+
+Revenue from operations
+
+520.2
+
+266.2
+
+95.4%
+
+1,623.9
+
+1,138.3
+
+42.7%
+
+Purchase, Content, event and web server
+Advertising and promotion
+
+164.5
+151.1
+
+109.2
+43.3
+
+548.5
+376.8
+
+470.3
+177.5
+
+Commission
+
+61.5
+
+16.4
+
+111.0
+
+68.6
+
+Employee benefits
+
+79.9
+
+44.2
+
+287.4
+
+186.0
+
+Others
+
+12.2
+
+23.8
+
+146.7
+
+107.9
+
+Total expenses
+
+469.2
+
+237.0
+
+1,470.5
+
+1,010.4
+
+EBITDA
+
+51.0
+
+29.3
+
+153.5
+
+127.9
+
+EBITDA%
+
+9.8%
+
+11.0%
+
+9.4%
+
+11.2%
+
+Impairment Loss
+
+16.5
+
+25.7
+
+31.8
+
+28.3
+
+Finance costs
+
+4.8
+
+0.8
+
+9.9
+
+6.8
+
+Depreciation and amortization
+
+37.4
+
+21.5
+
+117.7
+
+67.0
+
+Other income
+
+18.7
+
+37.7
+
+91.5
+
+79.6
+
+PBT before share of profit / (loss) from associate
+
+11.0
+
+19.0
+
+85.6
+
+105.5
+
+Tax write back/ (expenses)
+
+8.1
+
+0.1
+
+(15.3)
+
+(14.0)
+
+PAT before share of profit / (loss) from associate
+
+19.1
+
+19.1
+
+0.0%
+
+70.2
+
+91.5
+
+(23.3)%
+
+Share of profit / (loss) from associates
+PAT from continued operations
+Cash flow from operations (before tax paid)
+
+(5.4)
+13.7
+
+(2.0)
+17.1
+
+(20.0)%
+
+(7.7)
+62.5
+118.3
+
+(2.0)
+89.5
+131.4
+
+(30.1)%
+
+74.4%
+
+(41.8)%
+
+Note: Depreciation & Amortization expense has risen substantially due to amortization of acquired entities, mainly Freaks4U, S&T and Fusebox.
+
+20.0%
+
+(18.9)%
+
+4
+
+
+Financial Update: Core gaming margin at 21.4% in Q4FY25; eSports at 6.8%, Adtech at
+6.8%
+Gaming
+
+eSports
+
+Adtech
+
+Revenue: 156.4 Cr (+72% YoY)
+
+Revenue: 217.1 Cr (+47% YoY)
+
+Revenue: 147.9 Cr (+438% YoY)
+
+EBITDA: 33.4 Cr (+111% YoY)
+
+EBITDA: 14.8 Cr (-21% YoY)
+
+EBITDA: 10.1 Cr (+511% YoY)
+
+EBITDA Margin: 21.4%
+
+EBITDA Margin: 6.8%
+
+EBITDA Margin: 6.8%
+
+Intersegment Revenue : 1.2 Cr
+
+Consolidated
+(Pre-Unallocated Corporate Costs):
+Revenue: 520.2 Cr (+95% YoY)
+EBITDA : 58.3 Cr (+62% YoY)
+Margin : 11.2%
+
+Unallocated Corporate Costs : 7.2 Cr
+
+(All figures in INR Cr)
+
+Consolidated
+(Post-Unallocated Corporate Costs):
+Revenue: 520.2 Cr (+95% YoY)
+EBITDA : 51.0 Cr (+75% YoY)
+Margin : 9.8%
+
+5
+
+
+Financial Update: Core Gaming margin at 19.9% in FY25; eSports at 8.1%, Adtech at 5.7%
+Gaming
+
+eSports
+
+Adtech
+
+Revenue: 518.2 Cr (+27% YoY)
+
+Revenue: 763.4 Cr (+21% YoY)
+
+Revenue: 345.6 Cr (+233% YoY)
+
+EBITDA: 103.0 Cr (+27% YoY)
+
+EBITDA: 61.6 Cr (-2% YoY)
+
+EBITDA: 19.6 Cr (+137% YoY)
+
+EBITDA Margin: 19.9%
+
+EBITDA Margin: 8.1%
+
+EBITDA Margin: 5.7%
+
+Intersegment Revenue : 3.3 Cr
+
+Consolidated
+(Pre-Unallocated Corporate Costs):
+Revenue: 1,623.9 Cr (+43% YoY)
+EBITDA : 184.1 Cr (+21% YoY)
+Margin : 11.3%
+
+Unallocated Corporate Costs : 30.6 Cr
+
+(All figures in INR Cr)
+
+Consolidated
+(Post-Unallocated Corporate Costs):
+Revenue: 1,623.9 Cr (+43% YoY)
+EBITDA : 153.5 Cr (+20% YoY)
+Margin : 9.4%
+
+6
+
+
+Sustained growth in Revenue and EBITDA since IPO
+Annual Revenue
+
+3.6x;
+CAGR of 38%
+
+1,624
+
+454
+
+FY21
+
+FY25
+
+Annual EBITDA
+3.4x;
+CAGR of 36%
+
+153
+
+45
+
+FY21
+(All figures in INR Cr)
+
+FY25
+7
+
+
+Nazara 3.0 : A Gaming
+Platform, Built for Scale
+8
+
+
+Nazara 3.0: Multiple Growth Engines Across Gaming Segments
+
+Kids, US
+Focused, IAP,
+Subscription,
+Gamified
+Early Learning
+
+Kids and
+Adults, India
+Focused,
+Offline Gaming
+
+Adults, US
+Focused,
+IAP, Casual
+Gaming
+
+Adults, India
+Focused,
+Platform Fees,
+Skill based
+RMG
+
+Adults,
+Global focus,
+PC and
+Console
+based
+
+Kids+ Adults,
+Mobile,
+Advertising,
+Casual
+
+9
+
+
+Nazara 3.0: Acquisition of UK Based PC & Console Gaming Publisher Curve Games
+Curve Games is a leading London-based video game publisher focused on premium PC and console platforms,
+The company collaborates with third-party developers by providing financial backing, technical and creative support, and end-to-end publishing services—
+covering marketing, global distribution, and post-launch operations across PC, console, and mobile.
+Curve owns two internal studios IronOak Games (acquired in 2020), creators of the critically acclaimed For The King franchise and Runner Duck (acquired in
+2019), developers of the Bomber Crew series
+As of December 2024, Curve employs 55 staff across the UK and Canada, supported by 3 contractors. Its portfolio features successful titles such as For The King,
+Human: Fall Flat, Bomber Crew, Wobbly Life, Badlands Crew, and Dungeons of Hinterberg.
+This acquisition offers:
+o High-margin revenue streams
+o Cross-platform publishing expertise
+o A launchpad for Indian developers to reach global PC/console audiences
+Curve fits squarely into Nazara’s strategy to build a world-class, gaming-first platform. It enhances our global publishing capabilities, complements our mobile
+expertise, and opens up long-term opportunities for IP development across platforms—furthering our goal of creating enduring value across the gaming
+lifecycle.
+
+•
+•
+•
+•
+•
+
+•
+
+Financials
+!"#$%C'C()
+!"#"AB"
+012P4R
+89:;<=+>";:9"+=?@+A81PB
+
+•
+
+Select IPs from Curve Games..
+
+%*++
+%*+I
+%*+++++&DE)* ++++&E&)I ++++&-.)/
+++++6*T)- ++++66&)& ++++66T)T
+++++++6T)T ++++++6.)T ++++++TI)-
+
+Nazara has acquired 100% equity of Curve Digital
+Entertainment for an equity value of INR 247 crores
+(GBP 21.7 ) million in all cash deal.
+
+10
+
+
+Nazara 3.0: Nazara Expands into Offline Gaming to Build India’s Leading Family
+Entertainment Platform
+
+•
+
+•
+
+The resolution plan submitted by the company for acquisition of Smaaash Entertainment
+Private Limited, a company undergoing corporate insolvency resolution process under the
+insolvency and bankruptcy code, 2016, has been approved by the National Company Law
+Tribunal, Mumbai in May 2025
+In August 2024, Nazara said it received a letter of intent (LoI) for the acquisition of the firm
+as the committee of creditors (CoC) of Smaaash Entertainment approved the resolution
+plan submitted by Nazara.
+
+Why Offline?
+• High-touch experiences with strong recurring revenue streams
+• Diversification into non-digital monetization
+• Brand-building touchpoint to acquire new users across age groups
+• Synergy with Nazara IPs (e.g., WCC, Kiddopia, Bigg Boss) for hybrid online-offline engagement
+Position Nazara as a 360° gaming & entertainment powerhouse
+combining digital IPs with real-world experiential formats for kids, teens, and families.
+11
+
+
+Nazara 3.0: Deepening Ownership Across High-Value Businesses
+•
+100% Ownership of
+Key Subsidiaries
+
+Simplified Corporate
+Structure
+
+Direct IP purchase at
+listed parent to
+strengthen cash flow
+
+•
+
+•
+•
+
+The company is in the process of merging Paper Boat Apps into Nazara Technologies Limited
+This integration brings core gaming assets directly under the listed entity, allowing for greater operational
+efficiency and fungibility of cash flows across the group and leading to optimized tax and reinvestment flexibility.
+
+•
+
+Alongside acquiring companies, Nazara has added a strategic focus on directly acquiring high-value gaming
+intellectual properties (IPs)
+In FY25, it acquired two marquee IPs—C.A.T.S. and King of Thieves—from ZeptoLab, with ownership housed
+directly under the parent company, which brings direct cash flow into the listed parent
+
+•
+
+•
+Driving Synergies
+through COEs
+
+Nazara has acquired the remaining 48.42% stake in Paper Boat Apps (Kiddopia) for INR 300 crore, and increased
+its stake in Absolute Sports (Sportskeeda) to 100%
+As a result, all major subsidiaries are now wholly owned, empowering Nazara to drive more decisive and effective
+strategic leadership and streamline cash flow management
+
+•
+
+User Acquisition, Analytics, and AI Centres of Excellence are embedding best practices across group companies—
+driving synergies, operational efficiency, and accelerated innovation at scale
+Existing COEs in Finance, Tech, and M&A continue to streamline operations, enhance governance, and support
+strategic execution
+
+These actions allow Nazara to consolidate profits, reduce structural complexity, enable faster integration of businesses, and reinvest free
+cash flows from cash-generating businesses into long-term organic and inorganic growth opportunities.
+12
+
+
+Nazara 3.0: Unlocking Value Through Shared Centers of Excellence
+
+Analytics: Power data-driven decision-making across
+the Nazara group by creating unified data infrastructure,
+improving product and UA analytics, enabling predictive
+modelling, etc.
+
+Artificial Intelligence: Accelerate AI adoption across
+the group to reduce production costs, enhance
+personalisation, improve UA effectiveness, and build
+in-house alternatives to third party tools
+
+Technology: Standardize, scale, and futureproof game development and operations
+across group companies
+
+User Acquisition: Drive scalable, ROI-positive
+user growth across all Nazara group companies
+
+Growth: Scale organic and product-led
+growth across the gaming portfolio
+
+Human Resources: Centralize strategic HR
+initiatives by building a strong leadership pipeline,
+harmonizing people practices, enabling faster
+hiring, and fostering high performance culture
+
+Finance: Establish a best-in-class, scalable finance
+function across the Nazara group to drive
+financial discipline, compliance, planning rigor,
+and strategic support
+
+13
+
+
+Nazara 3.0: Strengthening Organic Growth Engines - New games launched
+•
+
+•
+
+•
+
+•
+
+•
+
+Fusebox Games, has released Big Brother:
+The Game, (iOS | Android) a narrativedriven mobile title based on Banijay
+Entertainment’s
+long-running
+realitytelevision format. The app is now available
+worldwide on iOS and Android
+Developed under licence from Banijay
+Rights, the global distributor of Big Brother,
+the game places players inside a virtual
+version of the Big Brother house
+The project extends Nazara Technologies’
+strategy of adapting established media
+properties for interactive markets
+Big Brother originated in the Netherlands in
+1999. In 2024 the format ran in 28 markets,
+including prime-time versions in the United
+Kingdom, Spain and Brazil, as well as longrunning annual editions in the United States
+and Italy
+Fusebox also has rights to ‘Big Boss’ game,
+which is slated to launch later in the year
+
+14
+
+

@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-07T13:51:18Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: SUNPHARMA ; t: Sun Pharmaceutical Industries Limited ; t: Mr. Dilip S. Shanghvi ; t: Promoter ; t: 31-Mar-2022 ; t: Shanghvi Finance Private Limited ; t: Promoter Group ; t: Aditya Medisales Limited ; t: Mr. Sudhir V. Valia ; t: Mrs.Vibha D. Shanghvi ; t: Mr. Aalok D. Shanghvi ; t: Ms. Vidhi D. Shanghvi ; t: Shanghvi Family & Friends Benefit Trust (Kumud S. Shanghvi and Dilip S. Shanghvi are Trustees) ; t: Mrs. Kumud S. Shanghvi ; t: Flamboyawer Finance Private Limited ; t: Sanghvi Properties Private Limited ; t: Gujarat Sun Pharmaceutical Industries Private Limited ; t: Mrs. Raksha S. Valia ; t: Person Acting in Concert (PAC) ; t: Unimed Investments Limited
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26

@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:55:47Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: JAYNECOIND ; t: Jayaswal Neco Industries Limited ; t: Shri Basant Lall Shaw ; t: Promoter ; t: 31-Mar-2022 ; t: Shri Arvind Jayaswal ; t: Shri Ramesh Jayaswal ; t: Smt. Nisha Jayaswal ; t: Smt. Rita Jayaswal ; t: Jayaswal Holdings Pvt. Ltd. ; t: Promoter Group ; t: Jayaswal Neco Power Pvt. Ltd. ; t: Jayaswal Neco Infrastructures Pvt. Ltd. ; t: Jayaswal Neco Steel and Mining Ltd. ; t: Apex Spinning Mills Pvt. Ltd. ; t: Avon Sales and Services Pvt. Ltd. ; t: Anurag Sales and Services Pvt. Ltd. ; t: Nine Star Plastic Packaging Services Pvt. Ltd. ; t: Jayaswal Neco Metallics Pvt. Ltd. ; t: Jayaswal Neco Energy Pvt. Ltd. ; t: Karamveer Impex Pvt. Ltd. ; t: Neco Valves and Pumps Pvt. Ltd. ; t: Neco Leasing and Finance Pvt. Ltd.
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29

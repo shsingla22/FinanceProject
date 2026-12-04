@@ -1,0 +1,1743 @@
+
+HO
+602, Floor 6, Raheja Titanium
+Western Express Highway, Geetanjali
+Railway Colony, Ram Nagar, Goregaon (E)
+Mumbai 400063, INDIA
+Tel: +91 22 6831 1600
+
+Independent Auditor’s Review Report on unaudited quarterly and year to date standalone financial
+results of the Company pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015
+
+The Board of Directors
+Thyrocare Technologies Limited
+1. We have reviewed the accompanying statement of unaudited standalone financial results of Thyrocare
+Technologies Limited (‘the Company’) for the quarter ended September 30, 2021, and half year ended
+September 30, 2021 and the year to-date results for the period April 01, 2021 to September 30, 2021
+(‘the Statement’) attached herewith, being submitted by the Company pursuant to the requirements of
+Regulation 33 of the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 as amended (‘ the Regulation’). This statement is the responsibility of
+the Company’s Management and has been approved by the Board of Directors. Our responsibility is to
+express a conclusion on the Statement based on our review.
+2. This Statement has been prepared by the Company’s Management in accordance with the recognition
+and measurement principles laid down in Ind AS 34 ‘Interim Financial Reporting’, prescribed under
+Section 133 of the Companies Act, 2013 read with relevant rules issued thereunder and other recognized
+accounting principles generally accepted in India.
+3. We conducted our review of the Statement in accordance with the Standard on Review Engagement
+(SRE) 2410, “Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity” issued by the Institute of Chartered Accountants of India. This standard requires that we plan
+and perform the review to obtain moderate assurance as to whether standalone financial results are
+free of material misstatements. A review consists of making inquiries, primarily of persons responsible
+for financial and accounting matters, and applying analytical and other review procedures. A review is
+substantially less in scope than an audit conducted in accordance with Standards on Auditing and
+consequently does not enable us to obtain assurance that we would become aware of all significant
+matters that might be identified in an audit. Accordingly, we do not express an audit opinion.
+4. Based on our review conducted as above, nothing has come to our attention that causes us to believe
+that the accompanying Statement of unaudited standalone financial results prepared in accordance with
+the recognition and measurement principles laid down in Ind AS 34, prescribed under Section 133 of the
+Companies Act, 2013 read with relevant rules issued thereunder and other recognized accounting
+principles generally accepted in India has not disclosed the information required to be disclosed in terms
+of the Regulation including the manner in which it is to be disclosed, or that it contains any material
+misstatement.
+
+Ahmedabad | Bengaluru | Chennai | Goa | Gurugram | Hyderabad | Kochi | Kolkata | Mumbai | Pune
+
+www.mska.in
+
+
+5. The Statement of the Company for the quarter and half year ended September 30, 2020, and financial
+year ended March 31, 2021, was reviewed / audited by predecessor auditor whose report dated October
+28, 2020, and May 8, 2021, respectively expressed an unmodified opinion on those Statements.
+Our conclusion is not modified in respect of this matter.
+
+For MSKA & Associates
+Chartered Accountants
+ICAI Firm Registration No.105047W
+signed
+Vaijayantim Digitally
+by Vaijayantimala
+ala Shripad Shripad Belsare
+Date: 2021.11.13
+Belsare
+18:19:06 +05'30'
+
+Vaijayantimala Belsare
+Partner
+Membership No.: 049902
+UDIN: 21049902AAAABU1102
+Place: Mumbai
+Date: November 13, 2021
+
+Head Office: 602, Floor 6, Raheja Titanium, Western Express Highway, Geetanjali Railway Colony, Ram Nagar, Goregaon (E), Mumbai 400063, INDIA, Tel: +91 22 6831 1600
+Ahmedabad | Bengaluru | Chennai | Goa | Gurugram | Hyderabad | Kochi | Kolkata | Mumbai | Pune
+www.mska.in
+
+
+THYROCARE TECHNOLOGIES LIMITED
+Registered Office: D/37-1, TTC Industrial Area, MIDC Turbhe, Navi Mumbai 400 703
+Corporate Office: D/37-3, TTC Industrial Area, MIDC Turbhe, Navi Mumbai 400 703
+Tel: (91 22) 2762 2762 | Fax: (91 22) 2768 2409
+Website: www.thyrocare.com
+E-mail: ramjee.d@thyrocare.com
+Corporate Identity Number: L85110MH2000PLC123882
+
+Statement of Unaudited Standalone Financial Results for the Quarter and Six Months Ended 30 September 2021
+(Rs. in crore)
+Particulars
+
+1 Revenue from operations
+2 Other Income
+3 Total income
+4 Expenses
+(a) Cost of materials consumed
+(b) Purchase of stock-in-trade
+(c) Changes in inventories of finished goods, work-inprogress and stock-in-trade
+(d) Employee benefits expense
+(e) Finance cost
+(f) Depreciation and amortisation expense
+(g) Other expenses
+Total Expenses
+5 Profit before exceptional items and tax (3 - 4)
+6 Exceptional Items
+7 Profit after exceptional items and before tax (5 - 6)
+8 Tax expense
+(a) Current tax
+(b) Deferred tax
+9 Profit for the period (7 - 8)
+10 Other comprehensive income (net of tax)
+(a) Items that will not be reclassified to profit or loss
+(b) Income tax relating to items that will not be reclassified
+to profit or loss
+11 Total comprehensive income for the period
+comprising of profit and other comprehensive income
+for the period (9 +10)
+12 Paid-up equity share capital (Face Value of Rs. 10/13 Other equity
+14 Earnings Per Share (of Rs. 10/- each) (not annualised):
+(a) Basic
+(b) Diluted
+
+Quarter ended
+Six months ended
+30 September 30 June 2021 30 September 30 September 30 September
+2021
+(Unaudited)
+2020
+2021
+2020
+(Unaudited)
+(Unaudited)
+(Unaudited)
+(Unaudited)
+168.74
+159.26
+148.54
+328.00
+202.94
+1.95
+2.67
+5.36
+4.62
+6.85
+170.69
+161.93
+153.90
+332.62
+209.79
+
+Year ended
+31 March 2021
+(Audited)
+474.27
+12.28
+486.55
+
+41.52
+1.30
+(0.41)
+
+51.39
+1.87
+(0.04)
+
+49.72
+0.66
+(0.24)
+
+92.91
+3.17
+(0.45)
+
+75.17
+1.01
+(0.42)
+
+159.18
+1.09
+0.28
+
+14.61
+0.61
+6.71
+24.48
+88.82
+
+13.40
+0.63
+5.80
+21.96
+95.01
+
+12.76
+0.22
+5.24
+23.96
+92.32
+
+28.01
+1.24
+12.51
+46.44
+183.83
+
+21.75
+0.42
+9.72
+34.24
+141.89
+
+56.79
+0.66
+21.08
+86.19
+325.27
+
+81.87
+81.87
+
+66.92
+66.92
+
+61.58
+61.58
+
+148.79
+148.79
+
+67.90
+67.90
+
+161.28
+161.28
+
+(22.38)
+1.07
+60.56
+
+(18.06)
+(0.48)
+48.38
+
+(15.92)
+0.11
+45.77
+
+(40.44)
+0.59
+108.94
+
+(18.02)
+0.31
+50.19
+
+(44.25)
+2.74
+119.77
+
+(0.07)
+0.02
+
+(0.21)
+0.05
+
+-
+
+(0.28)
+0.07
+
+-
+
+(1.89)
+0.48
+
+60.51
+
+48.22
+
+45.77
+
+108.73
+
+50.19
+
+118.36
+
+52.87
+
+52.87
+
+52.84
+
+52.87
+
+52.84
+
+52.87
+392.59
+
+11.45
+11.43
+
+9.15
+9.12
+
+8.67
+8.64
+
+20.60
+20.55
+
+9.51
+9.48
+
+22.66
+22.62
+
+Notes :
+1 The above standalone unaudited financial results of the Company were reviewed and recommended by the Audit Committee on 13 November 2021 and
+subsequently approved by the Board of Directors at its meeting held on 13 November 2021. The review report has been filed with stock exchange and is
+2 The above unaudited standalone financial results for the quarter and six months ended 30 September 2021 have been subjected to limited review by
+statutory auditors of the Company. The auditors have expressed an unmodified opinion in the limited reveiw report for the quarter and six months ended
+30 September 2021. Also the figures for the quarter and six months ended 30 September 2020 were only reviewed and not subjected to audit.
+3 These unaudited standalone financial results have been prepared in compliance with Ind AS as notified by the Ministry of Corporate Affairs and
+prescribed under Section 133 of the Companies Act, 2013, read with relevant rules issued thereunder and other accounting pronouncements generally
+accepted in India, to the extent applicable.
+4 Docon Technologies Private Limited [CIN : U72900KA2016PTC126436], a private limited company incorporated under the laws of India and having their
+registered office at #77/A, Industrial Layout, Kormangala, Bangalore, Karnataka 560034, India, (hereinafter referred to as the
+has entered
+into a share purchase agreement dated 25 June 2021 with the then promoters and promoter group shareholders (the
+Purchase
+or
+pursuant to which the Purchaser has agreed to acquire from these shareholder 3,49,72,999 Equity Shares of the Company representing 66.11% of
+the expanded voting share capital, completion of which is subject to the satisfaction of certain conditions precedent under the Share Purchase
+Agreement. The sale of such Equity Shares under the Share Purchase Agreement was proposed to be executed at a price of 1,300.00/- per Equity Share
+(the
+as an off-market trade. The Share Purchase Agreement also set forth the terms and conditions agreed between the Purchaser and these
+Shareholders, and their respective rights and obligations.
+Since the Purchaser had entered into an agreement to acquire voting rights in excess of 25.00% of the equity share capital and control over the Company,
+the Purchaser alongwith API Holdings Private Limited [CIN : U60100MH2019PTC323444], a private limited company incorporated under the laws of India
+and having their registered office at 902, 9th Floor, Raheja Plaza 1, B-Wing, Opposite R-City Mall, L.B.S. Marg, Ghatkopar West, Mumbai 400 086,
+Maharashtra, India, (hereinafter referred to as the
+made an Open Offer under Regulation 3(1) and Regulation 4 of the SEBI (SAST) Regulations. The
+Purchaser alongwith the PAC acquired additional 26,83,093 Equity Shares of the Company representing 5.11% of the expanded voting share capital, in
+Open Offer. Pursuant to the Open Offer and consummation of the transaction contemplated under the Share Purchase Agreement, the Purchaser took
+control over the Company and the Purchaser became the promoter of the Company including in accordance with the provisions of the SEBI (LODR)
+Regulations, w.e.f. 2 September 2021.
+
+
+5 During the quarter and six months ended 30 September 2021, the company has forfeited 5031 equity stock options and 10939 equity stock options,
+respectively, granted to employees under employees stock option schemes, on discontinuance of services of these employees.
+6 In accordance with Ind AS 108 'Operating Segments', segment information has been given in the consolidated financial results of the Company.
+7 Previous periods' figures have been regrouped/ reclassified wherever required, to make them comparable with the figure for the current period.
+By order of the Board
+For Thyrocare Technologies Limited
+CIN - L85110MH2000PLC123882
+
+Dharmil Sheth
+Director
+DIN - 06999772
+Mumbai, 13 November 2021
+
+
+Unaudited Standalone Statement of Assets and Liabilities as at 30 September 2021
+(Rs. in crore)
+Particulars
+
+A
+i
+(a)
+(b)
+(c)
+(d)
+(e)
+(e)
+(f)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital-work-in progress
+Investment property
+Other intangible assets
+Right of Use Assets
+Equity accounted investees
+Financial assets
+Investments
+Loans
+Other financial assets
+(g) Deferred tax assets (net)
+(h) Other tax assets
+(i) Other non-current assets
+ii Current assets
+(a) Inventories
+(b) Financial assets
+Investments
+Trade receivables
+Cash and cash equivalents
+Other bank balances
+Loans
+Others
+(c) Other current assets
+
+TOTAL ASSETS
+B
+i
+ii
+iii
+
+EQUITY
+Equity share capital
+Share application money pending allotment
+Other equity
+
+C LIABILITIES
+i Non-current liabilities
+(a) Financial liabilities
+Lease liabilities
+(b) Provisions
+ii Current liabilities
+(a) Financial liabilities
+Lease liabilities
+Trade payables
+
+Other financial liabilities
+(b) Current tax liabilities (net)
+(c) Provisions
+(b) Other current liabilities
+
+TOTAL EQUITY AND LIABILITIES
+
+As at
+30 September 2021
+(Unaudited)
+
+As at
+31 March 2021
+(Audited)
+
+106.37
+7.46
+1.10
+0.09
+36.23
+20.00
+
+95.37
+8.28
+1.12
+0.09
+22.57
+20.00
+
+150.34
+6.35
+15.52
+9.13
+11.53
+364.12
+
+150.34
+8.86
+3.55
+14.86
+9.67
+10.58
+345.29
+
+20.68
+
+22.16
+
+69.48
+109.35
+4.21
+0.45
+0.05
+0.86
+1.50
+206.58
+
+103.47
+44.29
+5.05
+2.62
+0.72
+1.95
+2.24
+182.50
+
+570.70
+
+527.79
+
+52.87
+0.03
+423.44
+476.34
+
+52.87
+392.59
+445.46
+
+18.48
+11.06
+29.54
+
+6.20
+13.44
+19.64
+
+5.22
+
+3.43
+
+0.68
+
+0.53
+
+14.08
+
+20.49
+
+23.16
+10.92
+1.52
+9.24
+64.82
+
+22.12
+2.57
+3.35
+10.20
+62.69
+
+570.70
+
+527.79
+
+* amount less than Rs. 1 Lakh
+By order of the Board
+For Thyrocare Technologies Limited
+CIN - L85110MH2000PLC123882
+
+Dharmil Sheth
+Director
+DIN - 06999772
+Mumbai, 13 November 2021
+
+
+Unaudited Standalone Statement of Cash Flows as at 30 September 2021
+(Rs. in crore)
+Particulars
+
+As at
+30 September 2021
+(unaudited)
+
+As at
+30 September 2020
+(unaudited)
+
+148.79
+
+67.93
+
+12.51
+(2.46)
+(0.19)
+5.22
+1.12
+1.24
+(0.37)
+17.07
+165.86
+1.69
+(70.28)
+3.18
+(1.93)
+(6.26)
+3.89
+(4.21)
+91.94
+(31.55)
+60.39
+
+9.72
+(1.56)
+(1.92)
+0.12
+0.20
+0.67
+0.42
+(1.11)
+6.54
+74.47
+(6.66)
+(25.12)
+(1.32)
+(0.68)
+(1.10)
+1.58
+1.23
+42.40
+(20.93)
+21.47
+
+(23.52)
+
+(15.12)
+
+0.04
+(51.00)
+87.46
+6.35
+0.09
+2.12
+0.37
+21.91
+
+2.31
+(58.00)
+50.57
+0.09
+0.06
+0.26
+(19.83)
+
+Share application (pending allotment)
+Payment towards principal portion of lease liabilities
+Payment towards interest portion of lease liabilities
+Dividend paid on equity shares
+Net cash used in financing activities (C)
+
+0.03
+(2.58)
+(1.27)
+(79.31)
+(83.13)
+
+0.00*
+(1.89)
+(0.45)
+(2.34)
+
+Net Increase / (Decrease) in Cash and cash equivalents ( A+B+C)
+Cash and cash equivalents at the beginning of the year
+Cash and cash equivalents at the end of the year
+
+(0.83)
+5.04
+4.21
+
+(0.72)
+4.88
+4.16
+
+A. Cash flows from operating activities
+Net profit before tax
+Adjustments for:
+Depreciation and amortisation
+Net (gain) on investments
+Loss/ (Profit) on sale of property, plant and equipment
+Unrealised loss on foreign exchange fluctuation
+Allowance for credit impaired
+Employee stock compensation expense
+Finance cost
+Interest income
+Operating profit before working capital changes
+Decrease/ (Increase) in Inventories
+(Increase) in Trade receivables
+Decrease/ (Increase) in Loans and advances
+(Increase) in Other assets
+(Decrease)/ Increase in Trade payables
+Increase in Other liabilities
+(Decrease)/ Increase in Provisions
+Cash generated from operations
+Net income tax refund / (paid)
+Net cash generated from operating activities (A)
+B. Cash flows from investing activities
+Purchase of property, plant and equipment, additions to capital
+work in progress and capital advances
+Proceeds from sale of property, plant and equipment
+Purchase of current investments
+Proceeds from sale of current investments
+Repayment of Loans by subsidiary
+Lease payments received from sub-leases
+Bank deposits
+Interest received
+Net cash used in investing activities (B)
+C. Cash flows from financing activities
+
+* amount less than Rs. 1 Lakh
+By order of the Board
+For Thyrocare Technologies Limited
+CIN - L85110MH2000PLC123882
+
+Dharmil Sheth
+Director
+DIN - 06999772
+Mumbai, 13 November 2021
+
+
+HO
+602, Floor 6, Raheja Titanium
+Western Express Highway, Geetanjali
+Railway Colony, Ram Nagar, Goregaon (E)
+Mumbai 400063, INDIA
+Tel: +91 22 6831 1600
+
+Independent Auditor’s Review Report on Consolidated Unaudited Quarterly and year to date financial
+results of the Group, and its Associate pursuant to the Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015
+
+The Board of Directors
+Thyrocare Technologies Limited
+1. We have reviewed the accompanying statement of consolidated unaudited financial results of Thyrocare
+Technologies Limited (‘the Holding Company’), its subsidiaries, (the Holding Company and its
+subsidiaries together referred to as the ‘Group’) and its share of the net profit & loss after tax and total
+comprehensive loss of its associate for the quarter ended September 30, 2021 and the year to-date
+results for the period from April 01 2021 to September 30, 2021 (‘the Statement’), being submitted by
+the Holding Company pursuant to the requirements of Regulation 33 of the Securities and Exchange
+Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended (‘the
+Regulations’). This statement is the responsibility of the Holding Company’s Management and has been
+approved by the Holding Company’s Board of Directors. Our responsibility is to express a conclusion on
+the statement based on our review.
+2. This Statement has been prepared by the Holding Company’s Management in accordance with the
+recognition and measurement principles laid down in Indian Accounting Standard 34 ‘Interim Financial
+Reporting’ (‘Ind AS 34’), prescribed under Section 133 of the Companies Act, 2013 read with relevant
+rules issued thereunder and other recognized accounting principles generally accepted in India.
+3. We conducted our review of the Statement in accordance with the Standard on Review Engagement
+(SRE) 2410, ‘Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity’ issued by the Institute of Chartered Accountants of India. This standard requires that we plan
+and perform the review to obtain moderate assurance as to whether the financial results are free of
+material misstatement. A review consists of making inquiries, primarily of persons responsible for
+financial and accounting matters, and applying analytical and other review procedures. A review is
+substantially less in scope than an audit conducted in accordance with Standards on Auditing and
+consequently does not enable us to obtain assurance that we would become aware of all significant
+matters that might be identified in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the SEBI under Regulation 33
+(8) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, to the
+extent applicable.
+
+Ahmedabad | Bengaluru | Chennai | Goa | Gurugram | Hyderabad | Kochi | Kolkata | Mumbai | Pune
+
+www.mska.in
+
+
+4. This Statement includes the results of the following entities:
+Sr. No
+
+Name of the Company
+
+Relationship with the Holding
+Company
+
+1
+
+Nueclear Healthcare Limited
+
+Subsidiary
+
+2
+
+Thyrocare Employees Stock Option Trust
+
+Subsidiary
+
+3
+
+Equinox Labs Private Limited
+
+Associate
+
+5. Based on our review conducted and procedures performed as stated in paragraph 3 above and based on
+the consideration of the review reports of the other auditor referred and management certified
+financials to in paragraph 6 and 7 below, nothing has come to our attention that causes us to believe
+that the accompanying Statement are prepared in accordance with the recognition and measurement
+principles laid down in Ind AS 34, prescribed under Section 133 of the Companies Act, 2013 read with
+relevant rules issued thereunder and other recognized accounting principles generally accepted in India
+has not disclosed the information required to be disclosed in terms of the Regulation including the
+manner in which it is to be disclosed, or that it contains any material misstatement.
+
+6. The consolidated unaudited financial results also include the Group’s share of net loss after tax of Rs.
+(0.19) crores and (0.47) and total comprehensive income of Rs. (0.19) crores and Rs. (0.47) crores for
+the quarter ended September 30, 2021, and for the period from April 1, 2021, to September 30, 2021,
+respectively, as considered in the consolidated unaudited financial results, in respect of one associate,
+whose unaudited interim standalone financial results have not been reviewed by us. These unaudited
+interim standalone financial results have been reviewed by other auditor whose reports have been
+furnished to us by the Management and our conclusion on the Statement, in so far as it relates to the
+amounts and disclosures included in respect of this, associate, is based solely on the reports of the other
+auditor and the procedures performed by us as stated in paragraph 3 above.
+Our conclusion on the Statement is not modified in respect of the above matters.
+7. The consolidated unaudited financial results include the interim financial information of one subsidiary
+which have not been reviewed by their auditor, whose interim financial information results reflect total
+assets of Rs. 0.005 crores as at September 30, 2021, and total revenue of Rs. Nil and Rs. Nil, total net
+profit/(loss) after tax of Rs. Nil and Nil, total comprehensive income / loss of Rs. Nil and Nil for the
+quarter ended September 30, 2021, and for the period from April 01, 2021, to September 30, 2021,
+respectively, and cash flows (net) of Rs. Nil for the period from April 01, 2021, to September 30, 2021,
+as considered in the consolidated unaudited financial results, based on their financial results which have
+not been reviewed by their auditor. According to the information and explanations given to us by the
+Management, these financial results are not material to the Group.
+Our conclusion on the Statement is not modified in respect of the above matter.
+
+Head Office: 602, Floor 6, Raheja Titanium, Western Express Highway, Geetanjali Railway Colony, Ram Nagar, Goregaon (E), Mumbai 400063, INDIA, Tel: +91 22 6831 1600
+Ahmedabad | Bengaluru | Chennai | Goa | Gurugram | Hyderabad | Kochi | Kolkata | Mumbai | Pune
+www.mska.in
+
+
+8. The Statement of the Group for the quarter ended September 30, 2020, and financial year ended March
+31, 2021, was reviewed / audited by predecessor auditor whose report dated October 28, 2020, and May
+8, 2021, respectively, expressed an unmodified opinion on those Statements.
+Our conclusion is not modified in respect of this matter.
+
+For MSKA & Associates
+Chartered Accountants
+ICAI Firm Registration No.105047W
+signed
+Vaijayantim Digitally
+by Vaijayantimala
+ala Shripad Shripad Belsare
+Date: 2021.11.13
+Belsare
+18:33:17 +05'30'
+
+Vaijayantimala Belsare
+Partner
+Membership No.: 049902
+UDIN: 21049902AAAABV8403
+Place: Mumbai
+Date: November 13, 2021
+
+Head Office: 602, Floor 6, Raheja Titanium, Western Express Highway, Geetanjali Railway Colony, Ram Nagar, Goregaon (E), Mumbai 400063, INDIA, Tel: +91 22 6831 1600
+Ahmedabad | Bengaluru | Chennai | Goa | Gurugram | Hyderabad | Kochi | Kolkata | Mumbai | Pune
+www.mska.in
+
+
+THYROCARE TECHNOLOGIES LIMITED
+Registered Office: D/37-1, TTC Industrial Area, MIDC Turbhe, Navi Mumbai 400 703
+Corporate Office: D/37-3, TTC Industrial Area, MIDC Turbhe, Navi Mumbai 400 703
+Tel: (91 22) 2762 2762 | Fax: (91 22) 2768 2409
+Website: www.thyrocare.com
+E-mail: ramjee.d@thyrocare.com
+Corporate Identity Number: L85110MH2000PLC123882
+
+Statement of Unaudited Consolidated Financial Results for the Quarter and Six Months Ended 30 September 2021
+(Rs. in crore)
+Particulars
+
+1 Revenue from operations
+2 Other Income
+3 Total income
+4 Expenses
+(a) Cost of materials consumed
+(b) Purchase of stock-in-trade
+(c) Changes in inventories of finished goods, work-inprogress and stock-in-trade
+(d) Employee benefits expense
+(e) Finance cost
+(f) Depreciation and amortisation expense
+(g) Other expenses
+Total Expenses
+
+Quarter ended
+Six months ended
+30 September 30 June 2021 30 September 30 September 30 September
+2021
+(Unaudited)
+2020
+2021
+2020
+(Unaudited)
+(Unaudited)
+(Unaudited)
+(Unaudited)
+176.21
+164.65
+153.25
+340.86
+209.52
+15.19
+10.49
+4.99
+25.68
+6.21
+191.40
+175.14
+158.24
+366.54
+215.73
+
+Year ended
+31 March
+2021
+(Audited)
+494.62
+12.43
+507.05
+
+42.72
+1.30
+(0.41)
+
+52.39
+1.87
+(0.04)
+
+50.43
+0.66
+(0.24)
+
+95.11
+3.17
+(0.45)
+
+76.22
+1.01
+(0.42)
+
+162.53
+1.09
+0.28
+
+15.02
+0.69
+8.16
+28.29
+95.77
+
+13.91
+0.62
+7.29
+25.29
+101.33
+
+13.10
+0.34
+7.64
+27.40
+99.33
+
+28.93
+1.31
+15.45
+53.58
+197.10
+
+22.32
+0.66
+14.61
+40.03
+154.43
+
+58.07
+0.87
+30.28
+101.40
+354.52
+
+5 Profit before exceptional items, share of profit/
+(loss) of associate and income tax (3 - 4)
+
+95.63
+
+73.81
+
+58.91
+
+169.44
+
+61.30
+
+152.53
+
+6 Exceptional Items
+7 Profit before share of profit/ (loss) of associate
+and income tax
+8 Share of profit/ (loss) of associate
+9 Profit before tax (7 - 8)
+10 Tax expense
+(a) Current tax
+(b) Deferred tax
+11 Profit for the period (9 - 10)
+12 Other Comprehensive income (net of tax)
+(a) Items that will not be reclassified to profit or loss
+(b) Income tax relating to items that will not be
+reclassified to profit or loss
+13 Total Comprehensive income for the period
+comprising Profit and other comprehensive
+income for the period (11 + 12)
+14 Paid-up equity share capital (Face Value of Rs.
+10/- each)
+15 Other equity
+16 Earnings Per Share (of Rs. 10/- each) (not
+annualised):
+(a) Basic
+(b) Diluted
+
+95.63
+
+73.81
+
+58.91
+
+169.44
+
+61.30
+
+152.53
+
+(0.19)
+95.44
+
+(0.29)
+73.52
+
+(0.05)
+58.86
+
+(0.48)
+168.96
+
+(0.31)
+60.99
+
+(0.07)
+152.46
+
+(22.38)
+4.67
+77.73
+
+(18.06)
+0.12
+55.58
+
+(15.92)
+0.11
+43.05
+
+(40.44)
+4.79
+133.31
+
+(18.02)
+0.31
+43.28
+
+(44.25)
+4.93
+113.14
+
+(0.09)
+0.03
+
+(0.22)
+0.05
+
+-
+
+(0.31)
+0.08
+
+-
+
+(1.87)
+0.48
+
+77.67
+
+55.41
+
+43.05
+
+133.08
+
+43.28
+
+111.75
+
+52.87
+-
+
+52.87
+-
+
+52.84
+-
+
+52.87
+-
+
+52.84
+-
+
+52.87
+374.40
+
+14.70
+14.67
+
+10.51
+10.48
+
+8.15
+8.13
+
+25.21
+25.15
+
+8.19
+8.17
+
+21.41
+21.37
+
+See accompanying note to the Financial Results
+
+
+Unaudited Consolidated Statement of Assets and Liabilities as at 30 September 2021
+(Rs. in crore)
+Particulars
+
+A
+i
+(a)
+(b)
+(c)
+(d)
+(e)
+(e)
+(f)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital-work-in progress
+Goodwill on consolidation
+Other intangible assets
+Right of use
+Equity accounted investees
+Financial assets
+Loans
+Other financial assets
+(g) Deferred tax assets (net)
+(h) Other tax assets
+(i) Other non-current assets
+ii Current assets
+(a) Inventories
+(b) Financial assets
+Investments
+Trade receivables
+Cash and cash equivalents
+Other bank balances
+Loans
+Others
+(c) Other current assets
+(d) Assets held for sale
+
+TOTAL ASSETS
+B
+i
+ii
+iii
+
+EQUITY
+Equity share capital
+Share application money pending allotment
+Other equity
+
+C LIABILITIES
+i Non-current liabilities
+(a) Financial liabilities
+Lease liabilities
+(b) Provisions
+(c) Deferred tax liabilities
+ii Current liabilities
+(a) Financial liabilities
+Lease liabilities
+Trade payables
+
+Other financial liabilities
+(b) Current tax liabilities (net)
+(c) Provisions
+(b) Other current liabilities
+
+TOTAL EQUITY AND LIABILITIES
+
+As at
+30 September 2021
+(Unaudited)
+
+As at
+31 March 2021
+(Audited)
+
+134.70
+7.46
+100.28
+0.89
+36.12
+20.62
+
+129.31
+8.28
+100.28
+0.97
+22.49
+21.10
+
+6.06
+8.03
+10.47
+4.18
+328.81
+
+2.89
+3.08
+5.63
+10.40
+3.23
+307.66
+
+21.32
+
+23.36
+
+104.82
+109.79
+6.11
+0.35
+0.05
+0.59
+1.76
+9.89
+254.68
+
+104.49
+44.68
+13.20
+2.53
+0.60
+6.07
+2.84
+40.36
+238.13
+
+583.49
+
+545.79
+
+52.87
+0.03
+429.52
+482.42
+
+52.87
+374.40
+427.27
+
+17.95
+11.22
+1.92
+31.09
+
+5.45
+13.58
+4.39
+23.42
+
+4.81
+
+3.04
+
+0.68
+
+0.53
+
+17.33
+
+24.48
+
+25.21
+10.92
+1.53
+9.50
+69.98
+
+23.43
+2.57
+3.39
+37.66
+95.10
+
+583.49
+
+545.79
+
+* amount less than Rs. 1 Lakh
+By order of the Board
+For Thyrocare Technologies Limited
+CIN - L85110MH2000PLC123882
+
+Dharmil Sheth
+Director
+DIN - 06999772
+Mumbai, 13 November 2021
+
+
+Unaudited Consolidated Statement of Cash Flows as at 30 September 2021
+(Rs. in crore)
+As at
+30 September 2021
+(unaudited)
+
+As at
+30 September 2020
+(unaudited)
+
+169.44
+
+61.29
+
+15.45
+(2.79)
+(18.91)
+0.48
+5.22
+(2.13)
+1.31
+1.12
+(0.47)
+(0.72)
+168.72
+2.04
+(70.12)
+3.44
+2.68
+(7.00)
+6.85
+(4.22)
+102.39
+(32.15)
+70.24
+
+14.61
+(1.60)
+(1.92)
+0.12
+0.31
+0.20
+0.65
+0.67
+(0.51)
+12.53
+73.82
+(6.36)
+(24.90)
+(0.99)
+(0.72)
+(0.55)
+1.02
+1.29
+42.61
+(20.51)
+22.10
+
+(26.10)
+
+(15.12)
+
+23.89
+4.25
+(85.00)
+87.46
+2.13
+0.47
+7.10
+
+2.31
+(59.00)
+50.58
+(0.01)
+0.33
+(20.91)
+
+Share application (pending allotment)
+
+0.03
+
+0.00*
+
+Payment towards principal portion of lease liabilities
+
+(2.54)
+
+(2.69)
+
+Payment towards interest portion of lease liabilities
+Dividend paid on equity shares
+Interest paid
+Net cash (used in) financing activities (C)
+
+(1.30)
+(79.31)
+(1.31)
+(84.43)
+
+(0.54)
+(3.23)
+
+Net Increase / (Decrease) in Cash and cash equivalents (A+B+C)
+Cash and cash equivalents at the beginning of the year
+Cash and cash equivalents at the end of the year
+
+(7.09)
+13.20
+6.11
+
+(2.06)
+8.71
+6.65
+
+Particulars
+
+A. Cash flows from operating activities
+Net profit before tax
+Adjustments for:
+Depreciation and amortisation
+Net (gain) on investments
+(Profit) on sale of property, plant and equipment
+Unrealised loss on foreign exchange fluctuation
+Share of profit in associate entity
+Allowance for credit impaired
+Profit on sale of business undertaking
+Finance cost
+Employee stock compensation expense
+Interest income
+Operating profit before working capital changes
+(Increase) in Inventories
+(Increase) in Trade receivables
+(Increase) in Loans and advances
+(Increase) in Other assets
+Increase in Trade payables
+Increase/ (Decrease) in Other liabilities
+Increase/ (Decrease) in Provisions
+Cash generated from operations
+Net income tax refund / (paid)
+Net cash flows generated from operating activities (A)
+B. Cash flows from investing activities
+Purchase of property, plant and equipment, additions to capital
+work in progress and capital advances
+Proceeds from sale of property, plant and equipment
+Proceeds from sale of business undertaking
+Purchase of current investments
+Proceeds from sale of current investments
+Bank deposits (having original maturity of more than 3 months)
+Interest received
+Net cash generated from investing activities (B)
+C. Cash flows from financing activities
+
+* amount less than Rs. 1 Lakh
+By order of the Board
+For Thyrocare Technologies Limited
+CIN - L85110MH2000PLC123882
+
+Dharmil Sheth
+Director
+DIN - 06999772
+Mumbai, 13 November 2021
+
+
+Notes:
+1 Based on the "management approach" as defined in IndAS 108 - Operating Segments, the Chief Operating Decision Maker evaluates the Group's
+Performance. The Company has identified business segments as its primary segments. The Company recognizes its diagnostic testing services
+activity and imaging services including manufacturing of radiopharmaceuticals activity as its primary business segments. Diagnostic testing
+services operations predominantly consists of providing laboratory testing services to its customers. Imaging services segment represents PET-CT
+scan and sale of radio pharmaceuticals used in imaging services. Others represents trading and other related business activities. The accounting
+principles used in the preparation of the financial statements are consistently applied to record revenue and expenditure in individual segments.
+
+Particulars
+
+Segment Revenue
+Diagnostic Testing Services
+Imaging Services
+Others
+Total
+Less : Intersegment Revenue
+Revenue from Operations
+Segment Results before tax and finance cost
+Diagnostic Testing Services
+Imaging Services
+Others
+Total
+Add : Unallocable income net off other
+unallocable
+Total Profit before exceptional items, share of loss
+of associate and income tax
+Exceptional items
+Share of profit/ (loss) of associate
+Profit before tax
+Segment assets
+Diagnostic Testing Services
+Imaging Services
+Others
+Unallocated
+Segment Liabilities
+Diagnostic Testing Services
+Imaging Services
+Others
+Unallocated
+
+Quarter ended
+Six months ended
+30 September 30 June 2021 30 September 30 September 30 September
+2021
+(Unaudited)
+2020
+2021
+2020
+(Unaudited)
+(Unaudited)
+(Unaudited)
+(Unaudited)
+
+(Rs. in crore)
+Year ended
+31 March
+2021
+(Audited)
+
+167.13
+7.47
+1.61
+176.21
+176.21
+
+156.94
+5.39
+2.31
+164.64
+164.64
+
+148.25
+4.71
+0.29
+153.25
+153.25
+
+324.07
+12.86
+3.93
+340.86
+340.86
+
+202.35
+6.58
+0.59
+209.52
+209.52
+
+472.87
+20.41
+1.34
+494.62
+494.62
+
+80.10
+0.29
+0.73
+81.12
+14.51
+
+64.30
+(0.85)
+0.48
+63.93
+9.87
+
+56.57
+(2.63)
+(0.02)
+53.92
+4.99
+
+144.40
+(0.56)
+1.21
+145.05
+24.39
+
+61.28
+(6.30)
+0.12
+55.10
+6.20
+
+149.30
+(9.03)
+0.08
+140.35
+12.18
+
+95.63
+
+73.80
+
+58.91
+
+169.44
+
+61.30
+
+152.53
+
+(0.19)
+95.44
+
+(0.29)
+73.51
+
+(0.05)
+58.86
+
+(0.48)
+168.96
+
+(0.31)
+60.99
+
+(0.07)
+152.46
+
+293.93
+34.77
+0.09
+254.52
+583.31
+
+246.15
+74.77
+0.43
+215.36
+536.71
+
+197.58
+95.14
+1.12
+229.97
+523.81
+
+293.93
+34.77
+0.09
+254.52
+583.31
+
+197.58
+95.14
+1.12
+229.97
+523.81
+
+206.55
+92.08
+0.10
+247.06
+545.79
+
+81.33
+6.88
+16.78
+104.99
+
+81.21
+37.74
+14.00
+132.95
+
+60.72
+35.16
+0.48
+5.96
+102.32
+
+81.33
+6.88
+16.78
+104.99
+
+60.72
+35.16
+0.48
+5.96
+102.32
+
+76.66
+34.94
+0.06
+6.87
+118.53
+
+2 The above unaudited consolidated financial results of the Company were reviewed and recommended by the Audit Committee on 13 November
+2021 and subsequently approved by the Board of Directors at its meeting held on 13 November 2021. The review report has been filed with stock
+3 The above unaudited consilidated financial results for the quarter and six months ended 30 September 2021 have been subjected to limited review
+by statutory auditors of the Company. The auditors have expressed an unmodified opinion in the limited reveiw report for the quarter and six months
+ended 30 September 2021. Also, the figures for the quarter and six months ended 30 September 2020 were only reviewed and not subjected to
+audit.
+4 These unaudited consolidated financial results have been prepared in compliance with Ind AS as notified by the Ministry of Corporate Affairs and
+prescribed under Section 133 of the Companies Act, 2013, read with relevant rules issued thereunder and other accounting pronouncement
+generally accepted in India, to the extent applicable.
+5 Docon Technologies Private Limited [CIN : U72900KA2016PTC126436], a private limited company incorporated under the laws of India and having
+their registered office at #77/A, Industrial Layout, Kormangala, Bangalore, Karnataka 560034, India, (hereinafter referred to as the
+has entered into a share purchase agreement dated 25 June 2021 with the then promoters and promoter group shareholders (the
+Purchase
+or
+pursuant to which the Purchaser has agreed to acquire from these shareholder 3,49,72,999 Equity Shares of the Company
+representing 66.11% of the expanded voting share capital, completion of which is subject to the satisfaction of certain conditions precedent under
+the Share Purchase Agreement. The sale of such Equity Shares under the Share Purchase Agreement was proposed to be executed at a price of
+1,300.00/- per Equity Share (the
+as an off-market trade. The Share Purchase Agreement also set forth the terms and conditions agreed
+between the Purchaser and these Shareholders, and their respective rights and obligations.
+Since the Purchaser had entered into an agreement to acquire voting rights in excess of 25.00% of the equity share capital and control over the
+Company, the Purchaser alongwith API Holdings Private Limited [CIN : U60100MH2019PTC323444], a private limited company incorporated under
+the laws of India and having their registered office at 902, 9th Floor, Raheja Plaza 1, B-Wing, Opposite R-City Mall, L.B.S. Marg, Ghatkopar West,
+Mumbai 400 086, Maharashtra, India, (hereinafter referred to as the
+made an Open Offer under Regulation 3(1) and Regulation 4 of the SEBI
+(SAST) Regulations. The Purchaser alongwith the PAC acquired additional 26,83,093 Equity Shares of the Company representing 5.11% of the
+expanded voting share capital, in Open Offer. Pursuant to the Open Offer and consummation of the transaction contemplated under the Share
+Purchase Agreement, the Purchaser took control over the Company and the Purchaser became the promoter of the Company including in
+accordance with the provisions of the SEBI (LODR) Regulations, w.e.f. 2 September 2021.
+
+
+6 During the quarter and six months ended 30 September 2021, the company has forfeited 5031 equity stock options and 10939 equity stock options,
+respectively, granted to employees under employees stock option schemes, on discontinuance of services of these employees.
+7 Previous periods' figures have been regrouped/ reclassified wherever required, to make them comparable with the figures for the current period.
+By order of the Board
+For Thyrocare Technologies Limited
+CIN - L85110MH2000PLC123882
+
+Dharmil Sheth
+Director
+DIN - 06999772
+Mumbai, 13 November 2021
+
+

@@ -1,0 +1,5452 @@
+@ LT/Mindtree
+April 27, 2023
+
+LTIM/SE/STAT/2023-24/20
+National Stock Exchange of India Limited,
+
+The BSE Limited,
+
+Exchange Plaza, Bandra-Kurla Complex,
+
+Phiroze Jeejeebhoy Towers,
+
+Bandra (E),
+
+Dalal Street,
+
+Mumbai - 400 051
+
+Mumbai - 400 001
+
+NSE Symbol: LTIM
+
+BSE Scrip Code: 540005
+
+Dear Sir(s)/Madam,
+Subject: Disclosure of Related Party Transactions pursuant to Regulation 23(9) of SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 ("Listing Regulations")
+
+This is to inform you that the disclosure of related party transactions in prescribed XBRL format
+under Regulation 23(9) of Listing Regulations for the half-year ended on March 31, 2023 has
+been submitted by the Company on April 27, 2023.
+Additionally, the same is also being submitted in a .pdf format, as enclosed.
+Please take the sa me on record.
+
+Thanking you,
+Yours faithfully,
+For LTIMindtree Limited
+
+~1Q__
+f~
+
+Chief Financial Officer
+
+Encl. As above
+
+LTIMindtree Limited
+(Formerly Larsen & Toubro 1nfotech Limited)
+
+Technology Tower 1, Gate No. 5, Saki Vihar Road, Powai, Mumbai - 400 072. India
+T + 22 6776 6776 F: + 22 4313 0997
+
+Registered Office : L&T House, Ballard Estate, Mumbai - 400 001.
+www.ltimindtree.com, E-mail: info@ltimindtree.com, CIN - L72900MH1996PLC104693
+LTIMindtree Limited is a subsidiary of Larsen & Toubro Limited
+
+
+Name of the Entity - LTIMindtree Limited (Formerly Larsen & Toubro Infotech Limited)
+Details of Related Party Transactions for the half year ended - 31.03.2023
+
+Additional disclosure of related party transactions - applicable only in case the related party transaction relates to loans, inter-corporate deposits,
+advances or investments made or given by the listed entity/subsidiary. These details need to be disclosed only once, during the reporting period when
+such transaction was undertaken.
+
+Sr. No.
+
+Details of the party (listed entity /subsidiary) entering into
+the transaction
+
+Sr No
+
+Name
+
+1 LTIMindtree Limited
+2 LTIMindtree Limited
+3 LTIMindtree Limited
+4 LTIMindtree Limited
+5 LTIMindtree Limited
+6 LTIMindtree Limited
+7 LTIMindtree Limited
+LTIMindtree Limited
+8
+9 LTIMindtree Limited
+10 LTIMindtree Limited
+LTIMindtree Limited
+11
+12 LTIMindtree Limited
+13 LTIMindtree Limited
+14 LTIMindtree Limited
+15 LTIMindtree Limited
+16 LTIMindtree Limited
+17 LTIMindtree Limited
+18 LTIMindtree Limited
+19 LTIMindtree Limited
+20 LTIMindtree Limited
+21 LTIMindtree Limited
+22 LTIMindtree Limited
+23 LTIMindtree Limited
+24 LTIMindtree Limited
+25 LTIMindtree Limited
+26 LTIMindtree Limited
+27 LTIMindtree Limited
+28 LTIMindtree Limited
+29 LTIMindtree Limited
+30 LTIMindtree Limited
+LTIMindtree Limited
+31
+LTIMindtree Limited
+32
+LTIMindtree Limited
+33
+LTIMindtree Limited
+34
+LTIMindtree Limited
+35
+LTIMindtree Limited
+36
+LTIMindtree Limited
+37
+LTIMindtree Limited
+38
+LTIMindtree Limited
+39
+LTIMindtree Limited
+40
+LTIMindtree Limited
+41
+LTIMindtree Limited
+42
+LTIMindtree Limited
+43
+LTIMindtree Limited
+44
+LTIMindtree Limited
+45
+LTIMindtree Limited
+46
+LTIMindtree Limited
+47
+LTIMindtree Limited
+48
+49 LTIMindtree Limited
+50 LTIMindtree Limited
+51 LTIMindtree Limited
+52 LTIMindtree Limited
+53 LTIMindtree Limited
+54 LTIMindtree Limited
+55 LTIMindtree Limited
+56 LTIMindtree Limited
+57 LTIMindtree Limited
+58 LTIMindtree Limited
+59 LTIMindtree Limited
+60 LTIMindtree Limited
+61 LTIMindtree Limited
+62 LTIMindtree Limited
+63 LTIMindtree Limited
+64 LTIMindtree Limited
+65 LTIMindtree Limited
+66 LTIMindtree Limited
+67 LTIMindtree Limited
+68 LTIMindtree Limited
+69 LTIMindtree Limited
+70 LTIMindtree Limited
+71 LTIMindtree Limited
+72 LTIMindtree Limited
+73 LTIMindtree Limited
+74 LTIMindtree Limited
+75 LTIMindtree Limited
+76 LTIMindtree Limited
+77 LTIMindtree Limited
+78 LTIMindtree Limited
+79 LTIMindtree Limited
+80 LTIMindtree Limited
+81 LTIMindtree Limited
+82 LTIMindtree Limited
+83 LTIMindtree Limited
+84 LTIMindtree Limited
+85 LTIMindtree Limited
+86 LTIMindtree Limited
+87 LTIMindtree Limited
+88 LTIMindtree Limited
+89 LTIMindtree Limited
+90 LTIMindtree Limited
+91 LTIMindtree Limited
+92 LTIMindtree Limited
+93 LTIMindtree Limited
+94 LTIMindtree Limited
+LTIMindtree Limited
+95
+96 LTIMindtree Limited
+97 LTIMindtree Limited
+98 LTIMindtree Limited
+99 LTIMindtree Limited
+100 LTIMindtree Limited
+LTIMindtree Limited
+
+In case monies are due to either party as a
+result of the transaction
+
+Details of the counterparty
+
+Details of the counterparty
+
+Relationship of the counterparty with the
+listed entity or its subsidiary
+
+Type of related
+party transaction
+
+Holding Company
+Joint venture of Holding Company
+Fellow Subsidiary
+Fellow Subsidiary
+Joint venture of Holding Company
+Fellow Subsidiary
+Fellow Subsidiary
+Fellow Subsidiary
+
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+
+Fellow Subsidiary
+Fellow Subsidiary
+Fellow Subsidiary
+
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+
+Fellow Subsidiary
+Fellow Subsidiary
+Fellow Subsidiary
+Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Holding Company
+
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Sale of goods or services
+Purchase of goods or services
+
+L&T Technology Services Limited
+
+Fellow Subsidiary
+
+Purchase of goods or services
+
+LTIMindtree South Africa (Pty) Limited
+
+Subsidiary
+
+Purchase of goods or services
+
+LTIMindtree Canada Limited
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+L&T Information Technology Services (Shanghai) Co. Limited
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+L&T Information Technology Spain, Sociedad Limitada
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+LTIMindtree, Sociedad De Responsabilidad Limitada De Capital
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+LTIMindtree Financial Services Technologies Inc
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+LTIMindtree Norge AS
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+Nielsen + Partner Unternehmensberater AG
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+Nielsen+Partner Pte. Ltd.
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+Nielsen&Partner Pty Ltd
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+LTIMindtree Middle East FZ-LLC
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+Wholly-owned Subsidiary
+
+Mindtree Software (Shanghai) Co., Ltd
+
+Wholly-owned Subsidiary
+
+Purchase of goods or services
+
+KPMG Assurance and Consulting Services LLP
+
+Director interested entity
+
+Purchase of goods or services
+
+Larsen & Toubro Limited
+L&T Technology Services Limited
+L&T Valves Limited
+LTIMindtree South Africa (Pty) Limited
+L&T MHI Power Boilers Private Limited
+LTIMindtree Canada Limited
+L&T Information Technology Services (Shanghai) Co. Limited
+L&T Information Technology Spain, Sociedad Limitada
+LTIMindtree Financial Services Technologies Inc
+LTIMindtree GMBH
+LTIMindtree LLC
+LTIMindtree, Sociedad De Responsabilidad Limitada De Capital
+Syncordis S.A.R.L, France
+LTIMindtree Norge AS
+Syncordis Software Services S.A., Luxembourg
+Nielsen + Partner Unternehmensberater GmbH
+Nielsen + Partner Unternehmensberater AG
+Nielsen+Partner Pte. Ltd.
+Nielsen&Partner Pty Ltd
+Lymbyc India solutions private Limited
+Powerupcloud technologies Private limited
+LTIMindtree Middle East FZ-LLC
+LTIMindtree UK Limited
+Cuelogic Technologies Private Limited
+Larsen & Toubro Limited
+L&T Technology Services Limited
+Larsen & Toubro (East Asia) SDN BHD.
+L&T Technology Services LLC
+L&T Metro Rail (Hyderabad) Ltd
+LTIMindtree South Africa (Pty) Limited
+LTIMindtree GMBH
+LTIMindtree, Sociedad De Responsabilidad Limitada De Capital
+L&T Information Technology Spain, Sociedad Limitada
+LTIMindtree Financial Services Technologies Inc
+L&T Information Technology Services (Shanghai) Co. Limited
+Syncordis Limited
+Syncordis S.A. Luxembourg
+LTIMindtree Norge AS
+Nielsen + Partner Unternehmensberater GmbH
+Nielsen + Partner Unternehmensberater AG
+Ruletronics Limited
+Powerupcloud technologies Private limited
+LTIMindtree Middle East FZ-LLC
+LTIMindtree UK Limited
+Cuelogic Technologies Private Limited
+Larsen & Toubro Limited
+LTIMindtree Middle East FZ-LLC
+
+Holding Company
+Fellow Subsidiary
+Fellow Subsidiary
+Subsidiary
+Joint venture of Holding Company
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Holding Company
+Fellow Subsidiary
+Fellow Subsidiary
+Fellow Subsidiary
+Fellow Subsidiary
+Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Holding Company
+Wholly-owned Subsidiary
+
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+
+Larsen & Toubro Limited
+L&T Metro Rail (Hyderabad) Ltd
+Larsen & Toubro Limited
+Larsen & Toubro Limited
+Larsen & Toubro Limited
+The Larsen & Toubro Officers & Supervisory Staff Provident Fund
+
+Holding Company
+Fellow Subsidiary
+Holding Company
+Holding Company
+Holding Company
+Post Employment Benefit Plan
+
+Any other transaction
+Any other transaction
+Any other transaction
+Purchase of fixed assets
+Any other transaction
+Any other transaction
+
+LTIMindtree Employees’ Group Gratuity Assurance Scheme
+
+Post Employment Benefit Plan
+
+Any other transaction
+
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged to
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Overheads Charged by
+Guarantee charges
+Corporate guarantee commission
+income
+Rent expense
+Rent expense
+Trademark fees
+Capital advance given
+Towards Employer’s contribution to
+provident fund trusts
+
+LTIMindtree Limited
+
+LTIMindtree Limited Employees Gratuity Fund Trust
+
+Post Employment Benefit Plan
+
+1,809
+1
+700
+10
+9
+0
+29
+
+Approved
+Approved
+Approved
+Approved
+Approved
+Approved
+Approved
+
+1,809
+1
+700
+10
+9
+0
+29
+
+-
+
+-
+
+Closing balance
+
+5
+28
+5
+
+Approved
+Approved
+Approved
+
+5
+28
+5
+
+-
+
+-
+
+(0)
+14
+(0)
+1
+131
+-
+
+Approved
+Approved
+Approved
+Approved
+Approved
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+(0)
+14
+(0)
+1
+131
+423
+53
+441
+558
+(13)
+34
+6
+240
+0
+131
+5
+17
+7
+352
+876
+
+-
+
+-
+
+70
+
+Approved
+
+70
+
+-
+
+-
+
+530
+
+Approved
+
+530
+
+-
+
+-
+
+15
+
+Approved
+
+15
+
+-
+
+-
+
+-
+
+NA
+
+1,863
+
+-
+
+-
+
+-
+
+NA
+
+135
+
+-
+
+-
+
+-
+
+NA
+
+22
+
+-
+
+-
+
+-
+
+NA
+
+19
+
+-
+
+-
+
+-
+
+NA
+
+43
+
+-
+
+-
+
+-
+
+NA
+
+411
+
+-
+
+-
+
+-
+
+NA
+
+8
+
+-
+
+-
+
+-
+
+NA
+
+35
+
+-
+
+-
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+-
+
+NA
+
+91
+
+-
+
+-
+
+-
+
+NA
+
+3
+
+-
+
+-
+
+-
+
+NA
+
+700
+
+-
+
+-
+
+-
+
+NA
+
+1,107
+
+-
+
+-
+
+-
+
+NA
+
+8
+
+-
+
+-
+
+66
+53
+24
+9
+10
+0
+63
+7
+0
+2
+8
+33
+8
+
+Approved
+Approved
+Approved
+Approved
+Approved
+Approved
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+Approved
+Approved
+Approved
+Approved
+Approved
+Approved
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+Approved
+
+66
+53
+24
+9
+10
+0
+37
+1
+0
+4
+2
+1
+6
+9
+15
+76
+0
+(1)
+0
+(1)
+(0)
+(0)
+1
+53
+(0)
+63
+7
+0
+2
+8
+33
+0
+0
+13
+0
+25
+3
+15
+26
+2
+6
+(0)
+0
+19
+133
+1
+8
+
+-
+
+-
+
+294
+29
+419
+1,270
+280
+
+NA
+Approved
+Approved
+Approved
+Approved
+Approved
+
+6
+294
+29
+419
+1,270
+280
+
+-
+
+-
+
+-
+
+NA
+
+822
+
+-
+
+-
+
+-
+
+NA
+
+379
+
+-
+
+Any other transaction
+
+-
+
+6
+34
+-
+
+NA
+Approved
+Approved
+NA
+
+3
+6
+34
+446
+
+-
+
+L&T Metro Rail (Hyderabad) Ltd
+L&T Finance Limited
+LTIMindtree Middle East FZ-LLC
+Larsen & Toubro Limited
+
+Fellow Subsidiary
+Fellow Subsidiary
+Wholly-owned Subsidiary
+Holding Company
+
+Any other transaction
+Interest received
+Loan repaid
+Any other transaction
+
+-
+
+Larsen & Toubro Limited
+
+Holding Company
+
+Any other transaction
+
+-
+
+NA
+
+-
+
+781
+
+1,194
+
+-
+
+NA
+
+-
+
+317
+
+678
+
+Towards Employer’s contribution to
+gratuity fund trusts
+Security Deposit paid
+
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+Remarks
+
+Details of the loans, inter-corporate deposits, advances or investments
+
+Nature (loan/ advance/
+intercorporate deposit/ investment
+
+Towards Employer’s contribution to
+gratuity fund trusts
+
+102
+
+103
+104 LTIMindtree Limited
+105 LTIMindtree Limited
+106 LTIMindtree Limited
+LTIMindtree Limited
+107
+LTIMindtree Limited
+108
+
+Value of transaction during the
+reporting period
+
+Purchase of goods or services
+
+101
+LTIMindtree Limited
+
+Remarks on approval by
+audit committee
+
+Purchase of goods or services
+
+LTIMindtree LLC
+LTIMindtree GMBH
+
+LTIMindtree UK Limited
+
+Value of the related party transaction
+as approved by the audit committee
+
+Opening balance
+
+Larsen & Toubro Limited
+L&T MHI Power Boilers Private Limited
+L&T Technology Services Limited
+L&T Valves Limited
+L&T Infrastructure Development Projects Limited
+L&T Investment Management Limited
+L&T Thales Technology Services Private Limited
+L&T Construction Equipment Limited (formerly known as L&T Construction
+Machinery Limited)
+L&T Finance Limited
+Nabha Power Limited
+L&T Realty Developers Limited
+(formerly known as L&T Construction Equipment Limited)
+L&T Metro Rail (Hyderabad) Ltd
+L&T GeoStructure Private Limited
+L&T Infrastructure Engineering Limited
+LTIMindtree South Africa (Pty) Limited
+LTIMindtree Financial Services Technologies Inc
+L&T Information Technology Spain, Sociedad Limitada
+LTIMindtree Canada Limited
+LTIMindtree GMBH
+LTIMindtree, Sociedad De Responsabilidad Limitada De Capital
+L&T Information Technology Services (Shanghai) Co. Limited
+LTIMindtree LLC
+LTIMindtree Norge AS
+Syncordis S.A.R.L, France
+Syncordis S.A. Luxembourg
+Syncordis Software Services S.A., Luxembourg
+Nielsen + Partner Unternehmensberater AG
+Nielsen+Partner Pte. Ltd.
+LTIMindtree Middle East FZ-LLC
+LTIMindtree UK Limited
+Larsen & Toubro Limited
+
+Wholly-owned Subsidiary
+
+Details of other related party
+transaction
+
+Interest Rate (%)
+
+Tenure
+
+Secured/
+unsecured
+
+Purpose for which the funds
+will be utilised by the
+ultimate recipient of funds (end usage)
+
+
+Additional disclosure of related party transactions - applicable only in case the related party transaction relates to loans, inter-corporate deposits,
+advances or investments made or given by the listed entity/subsidiary. These details need to be disclosed only once, during the reporting period when
+such transaction was undertaken.
+
+Sr. No.
+
+Details of the party (listed entity /subsidiary) entering into
+the transaction
+
+In case monies are due to either party as a
+result of the transaction
+
+Details of the counterparty
+Type of related
+party transaction
+
+Sr No
+
+Name
+LTIMindtree Limited
+
+Details of the counterparty
+
+Holding Company
+
+L&T Infrastructure Development Projects Limited
+
+Joint venture of Holding Company
+
+Any other transaction
+
+L&T-STEC JV Mumbai
+
+Joint operations of Holding Company
+
+Any other transaction
+
+L&T-MHI Power Boilers Private Limited
+
+Joint venture of Holding Company
+
+Any other transaction
+
+LTIMindtree Limited Employees Gratuity Fund Trust
+
+Post Employment Benefit Plan
+
+Any other transaction
+
+Trade payables and other liabilities
+
+LTIMindtree Employees’ Group Gratuity Assurance Scheme
+
+Post Employment Benefit Plan
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Holding Company
+
+Any other transaction
+
+Larsen & Toubro Limited
+L&T-MHI Power Boilers Private Limited
+
+Holding Company
+Joint venture of Holding Company
+
+Any other transaction
+Any other transaction
+
+The Larsen & Toubro Officers & Supervisory Staff Provident Fund
+
+Post Employment Benefit Plan
+
+Any other transaction
+
+Trade payables and other liabilities
+
+L&T Metro Rail (Hyderabad) Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Technology Services Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Thales Technology Services Private Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Valves Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Infrastructure Engineering Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Finance Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Geostructure Private Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Realty Developers Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Construction Equipment Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+L&T Technology Services Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+L&T Technology Services LLC
+
+Fellow Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Larsen & Toubro Kuwait Construction
+
+Fellow Subsidiary
+
+Any other transaction
+
+Larsen & Toubro Kuwait Construction
+
+Fellow Subsidiary
+
+Any other transaction
+
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+L&T Metro Rail (Hyderabad) Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+L&T Valves Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Larsen & Toubro (East Asia) SDN BHD.
+
+Fellow Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+L&T Metro Rail (Hyderabad) Limited
+L&T Finance Limited
+L&T Finance Limited
+KPMG Assurance and Consulting Services LLP
+
+Fellow Subsidiary
+Fellow Subsidiary
+Fellow Subsidiary
+Director interested entity
+
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+
+Security Deposits outstanding
+Investment in debt securities
+Interest accrued on investments
+Trade payables and other liabilities
+
+LTIMindtree GMBH
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+LTIMindtree Norge AS
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+LTIMindtree Middle East FZ-LLC
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+LTIMindtree UK Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+L&T Information Technology Services (Shanghai) Co. Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Syncordis S.A.R.L, France
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Syncordis S.A. Luxembourg
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Nielsen+Partner Pte. Ltd.
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Fellow Subsidiary
+
+Any other transaction
+
+Nielsen&Partner Pty Ltd
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Powerup Cloud Technologies Private Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Syncordis Software Services S.A., Luxembourg
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+LTIMindtree Financial Services Technologies Inc
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Nielsen + Partner Unternehmensberater AG
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Nielsen + Partner Unternehmensberater GmbH
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+LTIMindtree Canada Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+LTIMindtree LLC
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+LTIMindtree South Africa (Pty) Limited
+
+Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Syncordis Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Nielsen + Partner Unternehmensberater GmbH
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+L&T Information Technology Spain, Sociedad Limitada
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Nielsen+Partner Pte. Ltd.
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Nielsen&Partner Pty Ltd
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Powerup Cloud Technologies Private Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Mindtree Software (Shanghai) Co., Ltd (‘MSSCL’), Republic of China
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Lymbyc Solutions Private Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Cuelogic Technologies Private Limited
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+LTIMindtree, Sociedad De Responsabilidad Limitada De Capital Variable
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Trade payables and other liabilities
+
+LTIMindtree Middle East FZ-LLC
+Lymbyc Solutions Private Limited
+LTIMindtree Middle East FZ-LLC
+Mindtree Foundation
+
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Wholly-owned Subsidiary
+Entity with common key managerial
+person
+Entity with common key managerial
+person
+Entity with common key managerial
+person
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+
+Loan given o/s as on date
+Loan given o/s as on date
+Guarantee Given o/s as on date
+Corporate social responsibility expenses
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Nielsen & Partner Company Limited
+
+Bridgeweave Limited
+Mindtree Foundation
+L&T Technology Services (Shanghai) Co. Ltd
+
+Wholly-owned Subsidiary
+
+Any other transaction
+
+Value of transaction during the
+reporting period
+
+-
+
+NA
+
+-
+
+1,297
+
+46
+
+-
+
+NA
+NA
+
+-
+
+4,784
+113
+
+5,343
+113
+
+-
+
+NA
+
+-
+
+3
+
+3
+
+-
+
+NA
+
+-
+
+2
+
+2
+
+-
+
+NA
+
+-
+
+1
+
+-
+
+-
+
+NA
+
+-
+
+-
+
+(0)
+
+-
+
+NA
+
+-
+
+147
+
+369
+
+-
+
+NA
+
+-
+
+565
+
+577
+
+-
+
+NA
+
+-
+
+323
+
+353
+
+-
+
+NA
+
+-
+
+7
+
+8
+
+-
+
+NA
+
+-
+
+26
+
+103
+
+-
+
+NA
+
+-
+
+30
+
+57
+
+-
+
+NA
+
+-
+
+8
+
+2
+
+-
+
+NA
+
+-
+
+2
+
+3
+
+-
+
+NA
+
+-
+
+5
+
+25
+
+-
+
+NA
+
+-
+
+5
+
+-
+
+-
+
+NA
+
+-
+
+-
+
+-
+
+NA
+
+-
+
+0
+
+0
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+-
+
+NA
+
+-
+
+121
+
+298
+
+-
+
+NA
+
+-
+
+0
+
+0
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+-
+
+NA
+
+-
+
+-
+
+0
+
+-
+
+NA
+
+-
+
+-
+
+1
+
+-
+
+NA
+
+-
+
+-
+
+(3)
+
+-
+
+NA
+NA
+NA
+NA
+
+-
+
+0
+30
+1,446
+84
+
+(0)
+36
+696
+39
+
+-
+
+NA
+
+-
+
+70
+
+-
+
+-
+
+NA
+
+-
+
+625
+
+562
+
+-
+
+NA
+
+-
+
+102
+
+130
+
+-
+
+NA
+
+-
+
+33
+
+170
+
+-
+
+NA
+
+-
+
+356
+
+85
+
+-
+
+NA
+
+-
+
+45
+
+116
+
+-
+
+NA
+
+-
+
+14
+
+27
+
+-
+
+NA
+
+-
+
+261
+
+261
+
+-
+
+NA
+
+-
+
+-
+
+11
+
+-
+
+NA
+
+-
+
+-
+
+36
+
+-
+
+NA
+
+-
+
+-
+
+12
+
+-
+
+NA
+
+-
+
+10
+
+89
+
+-
+
+NA
+
+-
+
+141
+
+199
+
+-
+
+NA
+
+-
+
+6
+
+20
+
+-
+
+NA
+
+-
+
+1
+
+-
+
+-
+
+NA
+
+-
+
+304
+
+224
+
+-
+
+NA
+
+-
+
+3
+
+27
+
+-
+
+NA
+
+-
+
+1
+
+5
+
+-
+
+NA
+
+-
+
+18
+
+14
+
+-
+
+NA
+
+-
+
+-
+
+1
+
+-
+
+NA
+
+-
+
+49
+
+9
+
+-
+
+NA
+
+-
+
+60
+
+13
+
+-
+
+NA
+
+-
+
+36
+
+1
+
+-
+
+NA
+
+-
+
+12
+
+-
+
+NA
+
+-
+
+1
+
+4
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+-
+
+NA
+
+-
+
+2
+
+-
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+-
+
+37
+1,229
+28
+819
+
+51
+794
+28
+828
+
+-
+
+NA
+
+120
+
+-
+
+-
+
+-
+
+NA
+
+-
+
+37
+
+-
+
+-
+
+NA
+
+-
+
+47
+
+42
+
+-
+
+NA
+
+18
+
+-
+
+-
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+-
+
+NA
+
+-
+
+17
+
+-
+
+-
+
+NA
+
+-
+
+1
+
+1
+
+-
+
+NA
+NA
+NA
+NA
+
+49
+312
+-
+
+7
+1,381
+
+3
+1,092
+
+-
+
+NA
+
+-
+
+0
+
+0
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+Nature (loan/ advance/
+intercorporate deposit/ investment
+
+Closing balance
+
+0
+
+0
+
+Loan repaid
+
+L&T Technology Services (Shanghai) Co. Ltd
+
+Subsidiary of Ultimate Holding Company
+
+Interest paid
+
+L&T Technology Services (Shanghai) Co. Ltd
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+Loan taken outstanding on date
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Cuelogic Technologies INC
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Trade payables and other liabilities
+
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Middle East FZ-LLC
+L&T Technology services Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of Ultimate Holding Company
+
+Interest received
+Loan repaid
+Any other transaction
+Any other transaction
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+Loan given o/s as on date
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+
+Remarks
+
+Details of the loans, inter-corporate deposits, advances or investments
+
+Remarks on approval by
+audit committee
+
+Opening balance
+Any other transaction
+
+Larsen & Toubro Limited
+
+L&T Investment Management Limited
+
+Value of the related party transaction
+as approved by the audit committee
+
+Relationship of the counterparty with the
+listed entity or its subsidiary
+Capital commitment given (open and
+unexecuted)
+Guarantee given by on behlaf of the
+Company
+Security Deposits outstanding
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+Larsen & Toubro Limited
+
+109
+LTIMindtree Limited
+110
+111 LTIMindtree Limited
+LTIMindtree Limited
+112
+LTIMindtree Limited
+113
+LTIMindtree Limited
+114
+LTIMindtree Limited
+115
+LTIMindtree Limited
+116
+LTIMindtree Limited
+117
+LTIMindtree Limited
+118
+LTIMindtree Limited
+119
+LTIMindtree Limited
+120
+LTIMindtree Limited
+121
+LTIMindtree Limited
+122
+LTIMindtree Limited
+123
+LTIMindtree Limited
+124
+LTIMindtree Limited
+125
+LTIMindtree Limited
+126
+LTIMindtree Limited
+127
+LTIMindtree Limited
+128
+LTIMindtree Limited
+129
+LTIMindtree Limited
+130
+LTIMindtree Limited
+131
+LTIMindtree Limited
+132
+LTIMindtree Limited
+133
+LTIMindtree Limited
+134
+LTIMindtree Limited
+135
+136 LTIMindtree Limited
+137 LTIMindtree Limited
+138 LTIMindtree Limited
+LTIMindtree Limited
+139
+LTIMindtree Limited
+140
+LTIMindtree Limited
+141
+LTIMindtree Limited
+142
+LTIMindtree Limited
+143
+LTIMindtree Limited
+144
+LTIMindtree Limited
+145
+LTIMindtree Limited
+146
+LTIMindtree Limited
+147
+LTIMindtree Limited
+148
+LTIMindtree Limited
+149
+LTIMindtree Limited
+150
+LTIMindtree Limited
+151
+LTIMindtree Limited
+152
+LTIMindtree Limited
+153
+LTIMindtree Limited
+154
+LTIMindtree Limited
+155
+LTIMindtree Limited
+156
+LTIMindtree Limited
+157
+LTIMindtree Limited
+158
+LTIMindtree Limited
+159
+LTIMindtree Limited
+160
+LTIMindtree Limited
+161
+LTIMindtree Limited
+162
+LTIMindtree Limited
+163
+LTIMindtree Limited
+164
+LTIMindtree Limited
+165
+LTIMindtree Limited
+166
+LTIMindtree Limited
+167
+168 LTIMindtree Limited
+169 LTIMindtree Limited
+170 LTIMindtree Limited
+LTIMindtree Limited
+171
+LTIMindtree Limited
+172
+LTIMindtree Limited
+173
+L&T Information Technology Services (Shanghai) Co., Ltd
+174
+L&T Information Technology Services (Shanghai) Co., Ltd
+175
+L&T Information Technology Services (Shanghai) Co., Ltd
+176
+L&T Information Technology Services (Shanghai) Co., Ltd
+177
+Cuelogic Technologies Private Limited
+178
+179 LTIMindtree Financial Services Technologies Inc
+180 LTIMindtree Financial Services Technologies Inc
+181 LTIMindtree Financial Services Technologies Inc
+LTIMindtree Financial Services Technologies Inc
+182
+LTIMindtree Financial Services Technologies Inc
+183
+
+Details of other related party
+transaction
+
+Interest Rate (%)
+
+Tenure
+
+Secured/
+unsecured
+
+Purpose for which the funds
+will be utilised by the
+ultimate recipient of funds (end usage)
+
+
+Additional disclosure of related party transactions - applicable only in case the related party transaction relates to loans, inter-corporate deposits,
+advances or investments made or given by the listed entity/subsidiary. These details need to be disclosed only once, during the reporting period when
+such transaction was undertaken.
+
+Sr. No.
+
+Details of the party (listed entity /subsidiary) entering into
+the transaction
+
+In case monies are due to either party as a
+result of the transaction
+
+Details of the counterparty
+Type of related
+party transaction
+
+Sr No
+
+Name
+LTIMindtree Financial Services Technologies Inc
+
+Details of the counterparty
+L&T Technology services Limited
+
+Details of other related party
+transaction
+
+Value of transaction during the
+reporting period
+
+-
+
+NA
+
+-
+
+0
+
+0
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+-
+
+NA
+
+1
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+67
+0
+19
+
+0
+-
+
+0
+-
+
+-
+
+NA
+
+-
+
+16
+
+35
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+NA
+
+-
+
+0
+
+0
+
+-
+
+NA
+NA
+
+25
+
+9
+-
+
+10
+-
+
+-
+
+NA
+NA
+NA
+
+(0)
+0
+
+8
+-
+
+8
+-
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+-
+
+NA
+
+7
+
+-
+
+-
+
+-
+
+NA
+
+3
+
+-
+
+-
+
+-
+
+NA
+
+-
+
+-
+
+7
+
+-
+
+NA
+
+-
+
+0
+
+0
+
+-
+
+NA
+
+-
+
+-
+
+1
+
+-
+
+NA
+NA
+
+1
+1
+
+-
+
+-
+
+-
+
+NA
+NA
+
+1
+
+0
+-
+
+-
+
+-
+
+NA
+NA
+NA
+
+1
+0
+
+1
+-
+
+1
+-
+
+-
+
+NA
+
+10
+
+-
+
+-
+
+-
+
+NA
+
+-
+
+6
+
+-
+
+-
+
+NA
+NA
+
+2
+
+-
+
+3
+-
+
+-
+
+NA
+NA
+
+0
+
+1
+-
+
+0
+-
+
+-
+
+NA
+
+4
+
+-
+
+-
+
+-
+
+NA
+NA
+
+1
+
+2
+-
+
+2
+-
+
+-
+
+NA
+
+-
+
+-
+
+1
+
+-
+
+NA
+
+-
+
+2
+
+-
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+-
+
+NA
+NA
+
+1
+0
+
+-
+
+-
+
+-
+
+NA
+NA
+
+43
+
+5
+-
+
+5
+-
+
+-
+
+NA
+
+-
+
+17
+
+69
+
+-
+
+NA
+
+1
+
+-
+
+-
+
+-
+
+NA
+NA
+
+4
+
+3
+-
+
+12
+-
+
+-
+
+NA
+
+-
+
+-
+
+NA
+
+66
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+
+7
+17
+
+204
+-
+
+198
+-
+
+Trade receivables and unbilled
+receivables
+
+-
+
+NA
+
+-
+
+4
+
+24
+
+Overheads Charged to
+
+-
+
+NA
+NA
+
+3
+5
+
+-
+
+-
+
+-
+
+NA
+
+11
+
+-
+
+-
+
+-
+
+NA
+NA
+
+5
+
+3
+-
+
+11
+-
+
+-
+
+NA
+NA
+
+3
+
+1
+-
+
+2
+-
+
+-
+
+NA
+NA
+
+3
+
+3
+-
+
+6
+-
+
+-
+
+NA
+
+0
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+
+0
+0
+
+1
+-
+
+7
+-
+
+-
+
+NA
+NA
+
+10
+
+1
+-
+
+1
+-
+
+-
+
+NA
+NA
+
+0
+1
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+84
+1
+
+14
+56
+-
+
+27
+150
+-
+
+-
+
+NA
+
+-
+
+1
+
+2
+
+-
+
+NA
+NA
+NA
+NA
+
+11
+3
+4
+
+4
+-
+
+9
+-
+
+-
+
+NA
+NA
+
+1
+0
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+NA
+NA
+
+0
+3
+148
+
+4
+16
+274
+-
+
+1
+18
+262
+-
+
+-
+
+NA
+
+32
+
+-
+
+-
+
+Opening balance
+Any other transaction
+
+LTIMindtree Canada Limited
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+LTIMindtree Canada Limited
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Purchase of goods or services
+
+LTIMindtree Canada Limited
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+LTIMindtree Financial Services Technologies Inc
+LTIMindtree Financial Services Technologies Inc
+LTIMindtree Financial Services Technologies Inc
+LTIMindtree Financial Services Technologies Inc
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+Any other transaction
+Any other transaction
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+
+185
+186
+
+Syncordis S.A. Luxembourg
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Neilsen+PartnerUnternehmens AG
+Neilsen+PartnerUnternehmens AG
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Larsen & Toubro Limited
+Larsen & Toubro Limited
+Larsen & Toubro Limited
+
+Ultimate Holding Company
+Ultimate Holding Company
+Ultimate Holding Company
+
+Any other transaction
+Any other transaction
+Any other transaction
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Sale of goods or services
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Purchase of goods or services
+
+L&T Technology services Limited
+
+Subsidiary of Ultimate Holding Company
+
+Any other transaction
+
+L&T Information Technology Services (Shanghai) Co. Limited
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+L&T Information Technology Services (Shanghai) Co. Limited
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+L&T Information Technology Spain, Sociedad Limitada
+
+Subsidiary of LTIMindtree Limited
+
+Purchase of goods or services
+
+L&T Information Technology Spain, Sociedad Limitada
+L&T Information Technology Spain, Sociedad Limitada
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+LTIMindtree Financial Services Technologies Inc
+LTIMindtree Financial Services Technologies Inc
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+LTIMindtree Norge AS
+LTIMindtree Norge AS
+LTIMindtree Norge AS
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Purchase of goods or services
+
+LTIMindtree Norge AS
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+LTIMindtree Norge AS
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Canada Limited
+LTIMindtree Canada Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Any other transaction
+Purchase of goods or services
+
+Overheads Charged to
+Overheads Charged by
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Overheads Charged by
+Trade payables and other liabilities
+Overheads Charged to
+Overheads Charged by
+Trade receivables and unbilled
+receivables
+
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+Overheads Charged by
+
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Trade payables and other liabilities
+
+LTIMindtree South Africa (Pty) Limited
+LTIMindtree South Africa (Pty) Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Overheads Charged to
+Trade payables and other liabilities
+
+LTIMindtree South Africa (Pty) Limited
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Geeta Desai
+
+KMP of Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Trade receivables and unbilled
+receivables
+Directors sitting fee
+
+Pule Moiloa
+
+KMP of Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Directors sitting fee
+
+Lymbyc Solutions Inc, USA
+Lymbyc Solutions Inc, USA
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Overheads charged to
+Trade receivables and unbilled
+receivables
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary of LTIMindtree Limited
+
+Purchase of goods or services
+
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+LTIMindtree UK Limited
+
+Subsidiary of LTIMindtree Limited
+
+Purchase of goods or services
+
+LTIMindtree UK Limited
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+LTIMindtree UK Limited
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Sale of goods or services
+Any other transaction
+
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary of LTIMindtree Limited
+
+Purchase of goods or services
+
+Nielsen + Partner Unternehmensberater AG
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Purchase of goods or services
+
+Trade receivables and unbilled
+receivables
+
+Trade receivables and unbilled
+receivables
+Overheads Charged by
+Trade receivables and unbilled
+receivables
+
+Overheads Charged by
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Trade payables and other liabilities
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Overheads Charged by
+Trade payables and other liabilities
+
+Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Overheads Charged by
+Trade payables and other liabilities
+
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Purchase of goods or services
+
+Overheads Charged to
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Any other transaction
+
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Purchase of goods or services
+
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Interest on loan
+Any other transaction
+Loan given
+Loan
+Any other transaction
+Any other transaction
+
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Any other transaction
+Purchase of goods or services
+
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Interest received
+Loan
+Interest received
+Loan
+Sale of goods or services
+Purchase of goods or services
+
+Nature (loan/ advance/
+intercorporate deposit/ investment
+
+Interest Rate (%)
+
+Tenure
+
+Secured/
+unsecured
+
+2
+
+Loan given
+
+2.50%
+
+2 years
+
+Unsecured
+
+Working Capital
+
+-
+
+1
+
+Trade payables and other liabilities
+
+Nielsen+Partner Pte. Ltd.
+
+Nielsen + Partner Unternehmensberater AG
+
+Closing balance
+
+Purpose for which the funds
+will be utilised by the
+ultimate recipient of funds (end usage)
+
+Trade payables and other liabilities
+
+LTIMindtree Canada Limited
+
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Remarks
+
+Details of the loans, inter-corporate deposits, advances or investments
+
+Remarks on approval by
+audit committee
+
+Relationship of the counterparty with the
+listed entity or its subsidiary
+Subsidiary of Ultimate Holding Company
+
+184
+
+187
+188 LTIMindtree Canada Limited
+189 LTIMindtree Canada Limited
+190 LTIMindtree Canada Limited
+LTIMindtree Canada Limited
+191
+LTIMindtree Norge AS
+192
+LTIMindtree Norge AS
+193
+LTIMindtree UK Limited
+194
+195 LTIMindtree UK Limited
+LTIMindtree UK Limited
+196
+197 LTIMindtree UK Limited
+198 LTIMindtree UK Limited
+LTIMindtree UK Limited
+199
+LTIMindtree UK Limited
+200
+LTIMindtree UK Limited
+201
+LTIMindtree UK Limited
+202
+LTIMindtree UK Limited
+203
+LTIMindtree UK Limited
+204
+LTIMindtree UK Limited
+205
+206 LTIMindtree UK Limited
+LTIMindtree UK Limited
+207
+208 LTIMindtree UK Limited
+LTIMindtree UK Limited
+209
+210 LTIMindtree UK Limited
+211 LTIMindtree UK Limited
+LTIMindtree UK Limited
+212
+LTIMindtree UK Limited
+213
+LTIMindtree UK Limited
+214
+215 LTIMindtree UK Limited
+LTIMindtree UK Limited
+216
+217 LTIMindtree UK Limited
+LTIMindtree UK Limited
+218
+LTIMindtree UK Limited
+219
+220 LTIMindtree UK Limited
+LTIMindtree UK Limited
+221
+LTIMindtree UK Limited
+222
+LTIMindtree South Africa (Pty) Limited
+223
+LTIMindtree South Africa (Pty) Limited
+224
+225 Lymbyc Solutions Private Limited
+Lymbyc Solutions Private Limited
+226
+227 Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+228
+Syncordis S.A.R.L, France
+229
+Syncordis S.A.R.L, France
+230
+231 Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+232
+Syncordis Limited
+233
+Syncordis Limited
+234
+235 Syncordis Limited
+236 Syncordis Limited
+Syncordis Limited
+237
+Syncordis Limited
+238
+239 Syncordis Limited
+Syncordis Limited
+240
+Syncordis Limited
+241
+242 Syncordis Limited
+Syncordis Limited
+243
+244 Syncordis Limited
+Syncordis Limited
+245
+246 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+247
+Syncordis Software Services S.A., Luxembourg
+248
+249 Syncordis Software Services S.A., Luxembourg
+250 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+251
+252 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+253
+254 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+255
+256 Syncordis Software Services S.A., Luxembourg
+257 Syncordis Software Services S.A., Luxembourg
+258 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+259
+Syncordis Software Services S.A., Luxembourg
+260
+261 Syncordis Software Services S.A., Luxembourg
+262 Syncordis Software Services S.A., Luxembourg
+263 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+264
+265 Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+266
+267 Syncordis Software Services S.A., Luxembourg
+268 Syncordis Software Services S.A., Luxembourg
+269 Syncordis Software Services S.A., Luxembourg
+270 Syncordis Software Services S.A., Luxembourg
+271 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+272
+
+Value of the related party transaction
+as approved by the audit committee
+
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+Overheads Charged by
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+
+Trade receivables and unbilled
+receivables
+
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Overheads Charged by
+Overheads Charged to
+Overheads Charged to
+
+Trade receivables and unbilled
+receivables
+
+
+Additional disclosure of related party transactions - applicable only in case the related party transaction relates to loans, inter-corporate deposits,
+advances or investments made or given by the listed entity/subsidiary. These details need to be disclosed only once, during the reporting period when
+such transaction was undertaken.
+
+Sr. No.
+
+Details of the party (listed entity /subsidiary) entering into
+the transaction
+
+In case monies are due to either party as a
+result of the transaction
+
+Details of the counterparty
+Type of related
+party transaction
+
+Sr No
+
+Name
+
+273 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+274
+275 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+276
+277 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+278
+Syncordis S.A. Luxembourg
+279
+280 Syncordis S.A. Luxembourg
+281 Syncordis S.A. Luxembourg
+282 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+283
+284 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+285
+286 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+287
+288 Syncordis S.A. Luxembourg
+289 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+290
+291 Syncordis S.A. Luxembourg
+292 Syncordis S.A. Luxembourg
+293 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+294
+295 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+296
+297 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+298
+299 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+300
+301 Syncordis S.A. Luxembourg
+302 Syncordis S.A. Luxembourg
+303 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+304
+305 Syncordis S.A. Luxembourg
+306 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+307
+308 Syncordis S.A. Luxembourg
+Syncordis S.A. Luxembourg
+309
+LTIMindtree GMBH
+310
+LTIMindtree GMBH
+311
+LTIMindtree GMBH
+312
+313 LTIMindtree GMBH
+314 LTIMindtree GMBH
+315 LTIMindtree GMBH
+LTIMindtree GMBH
+316
+317 LTIMindtree GMBH
+LTIMindtree GMBH
+318
+Nielsen + Partner Unternehmensberater AG
+319
+320 Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+321
+322 Nielsen + Partner Unternehmensberater Gmbh
+323 Nielsen + Partner Unternehmensberater Gmbh
+324 Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+325
+326 Nielsen + Partner Unternehmensberater Gmbh
+327 Nielsen + Partner Unternehmensberater Gmbh
+328 Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+329
+330 Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+331
+332 Nielsen + Partner Unternehmensberater Gmbh
+333 Nielsen + Partner Unternehmensberater Gmbh
+334 Nielsen + Partner Unternehmensberater Gmbh
+335 Nielsen + Partner Unternehmensberater Gmbh
+336 Nielsen + Partner Unternehmensberater Gmbh
+337 Nielsen + Partner Unternehmensberater Gmbh
+338 Nielsen + Partner Unternehmensberater Gmbh
+339 Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+340
+Nielsen+Partner Pte. Ltd.
+341
+342 Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+343
+344 Nielsen+Partner Pte. Ltd.
+345 Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+346
+347 Nielsen+Partner Pte. Ltd.
+348 Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+349
+350 Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+351
+352 Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+353
+354 Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+355
+356 Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+357
+358 Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+359
+360 LTIMindtree Limited
+361 LTIMindtree Limited
+362 LTIMindtree Limited
+363 LTIMindtree UK Limited
+364 LTIMindtree Limited
+365 LTIMindtree Limited
+366 LTIMindtree Limited
+LTIMindtree Limited
+367
+LTIMindtree Limited
+368
+LTIMindtree Limited
+369
+LTIMindtree Limited
+370
+371 LTIMindtree Limited
+372 LTIMindtree Limited
+373 LTIMindtree Limited
+374 LTIMindtree Limited
+
+Details of the counterparty
+
+Any other transaction
+Any other transaction
+
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary of LTIMindtree Limited
+
+Purchase of goods or services
+
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Interest received
+Loan given
+Loan
+Purchase of goods or services
+
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Purchase of goods or services
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Any other transaction
+
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Interest received
+Loan
+Purchase of goods or services
+
+Syncordis S.A.R.L, France
+Syncordis S.A.R.L, France
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Purchase of goods or services
+
+Syncordis Software Services S.A., Luxembourg
+Syncordis Software Services S.A., Luxembourg
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Overheads Charged by
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+
+Overheads Charged to
+Overheads Charged by
+Trade receivables and unbilled
+receivables
+Overheads Charged to
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+Any other transaction
+
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Middle East FZ-LLC
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+L&T Information Technology Spain, Sociedad Limitada
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+LTIMindtree South Africa (Pty) Limited
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+LTIMindtree Norge AS
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+LTIMindtree Norge AS
+LTIMindtree UK Limited
+LTIMindtree UK Limited
+LTIMindtree UK Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Sale of goods or services
+Any other transaction
+
+LTIMindtree Canada Limited
+LTIMindtree Canada Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+
+Purchase of goods or services
+
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Overheads Charged by
+Trade payables and other liabilities
+
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Interest received
+Any other transaction
+
+Overheads Charged to
+Overheads Charged by
+
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Loan repaid
+Any other transaction
+Any other transaction
+Any other transaction
+
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+Nielsen+Partner Pte. Ltd.
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Interest received
+Loan repaid
+Any other transaction
+Loan
+Loan repaid
+Interest received
+Loan
+Sale of goods or services
+Purchase of goods or services
+
+Nielsen & Partner Company Limited
+
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+
+Nielsen&Partner Pty Ltd
+Nielsen&Partner Pty Ltd
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Nielsen&Partner Pty Ltd
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Loan
+Sale of goods or services
+Any other transaction
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+Any other transaction
+
+Syncordis Limited
+Syncordis Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+Nielsen & Partner Company Limited
+Nielsen & Partner Company Limited
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+LTIMindtree GMBH
+LTIMindtree GMBH
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Middle East FZ-LLC
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Sale of goods or services
+Any other transaction
+
+LTIMindtree Middle East FZ-LLC
+LTIMindtree Middle East FZ-LLC
+
+Value of transaction during the
+reporting period
+
+-
+
+NA
+
+10
+
+-
+
+-
+
+-
+
+NA
+NA
+
+0
+
+27
+-
+
+197
+-
+
+-
+
+NA
+NA
+
+14
+
+2
+-
+
+2
+-
+
+-
+
+NA
+
+-
+
+26
+
+42
+
+-
+
+NA
+NA
+NA
+NA
+
+15
+0
+96
+-
+
+-
+
+99
+
+-
+
+NA
+NA
+
+0
+1
+
+-
+
+-
+
+-
+
+NA
+NA
+
+0
+
+0
+-
+
+1
+-
+
+-
+
+NA
+NA
+NA
+
+0
+9
+15
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+12
+1
+-
+
+57
+87
+
+75
+98
+
+-
+
+NA
+NA
+
+16
+0
+
+-
+
+-
+
+-
+
+NA
+NA
+
+437
+
+9
+-
+
+15
+-
+
+-
+
+NA
+NA
+
+79
+2
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+2
+252
+-
+
+287
+410
+
+174
+655
+
+-
+
+NA
+NA
+NA
+
+16
+53
+5
+
+-
+
+-
+
+-
+
+NA
+NA
+
+0
+
+14
+-
+
+59
+-
+
+-
+
+NA
+
+-
+
+11
+
+-
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Any other transaction
+Any other transaction
+
+Closing balance
+
+Nature (loan/ advance/
+intercorporate deposit/ investment
+
+Interest Rate (%)
+
+Tenure
+
+Secured/
+unsecured
+
+Purpose for which the funds
+will be utilised by the
+ultimate recipient of funds (end usage)
+
+Loan given
+
+2.50%
+
+1 year
+
+Unsecured
+
+Working capital
+
+Loan given
+
+2.50%
+
+1 year
+
+Unsecured
+
+Working Capital
+
+Trade payables and other liabilities
+
+Interest received
+Loan given
+Loan
+Purchase of goods or services
+
+Syncordis Limited
+Syncordis Limited
+Syncordis Limited
+
+Remarks
+
+Details of the loans, inter-corporate deposits, advances or investments
+
+Remarks on approval by
+audit committee
+
+Opening balance
+
+Subsidiary of LTIMindtree Limited
+Subsidiary of LTIMindtree Limited
+
+Syncordis Limited
+Syncordis Limited
+Syncordis Limited
+Syncordis Limited
+
+Value of the related party transaction
+as approved by the audit committee
+
+Relationship of the counterparty with the
+listed entity or its subsidiary
+
+Nielsen + Partner Unternehmensberater AG
+Nielsen + Partner Unternehmensberater AG
+
+Nielsen+Partner Pte. Ltd.
+Nielsen+Partner Pte. Ltd.
+
+Details of other related party
+transaction
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+Trade receivables and unbilled
+receivables
+Trade payables and other liabilities
+
+-
+
+NA
+
+-
+
+0
+
+-
+
+Overheads Charged by
+Overheads Charged by
+
+-
+
+NA
+NA
+NA
+NA
+
+1
+10
+1
+
+0
+-
+
+1
+-
+
+-
+
+NA
+NA
+
+1
+
+11
+-
+
+3
+-
+
+-
+
+NA
+
+-
+
+-
+
+1
+
+-
+
+NA
+NA
+
+9
+0
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+0
+0
+0
+
+3
+-
+
+12
+-
+
+-
+
+NA
+NA
+NA
+NA
+
+1
+0
+
+5
+1
+-
+
+0
+-
+
+-
+
+NA
+NA
+
+2
+
+1
+-
+
+1
+-
+
+-
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+0
+30
+7
+2
+-
+
+1
+28
+17
+20
+-
+
+3
+20
+18
+-
+
+-
+
+NA
+
+1
+
+-
+
+-
+
+-
+
+NA
+NA
+
+3
+
+30
+-
+
+15
+-
+
+-
+
+NA
+NA
+NA
+
+2
+
+2
+40
+-
+
+0
+42
+-
+
+-
+
+NA
+NA
+NA
+
+0
+
+3
+-
+
+2
+-
+
+-
+
+NA
+NA
+
+3
+
+54
+-
+
+59
+-
+
+-
+
+NA
+NA
+
+0
+
+-
+
+3
+-
+
+-
+
+NA
+NA
+
+1
+
+-
+
+0
+-
+
+-
+
+NA
+NA
+
+0
+
+0
+-
+
+0
+-
+
+-
+
+NA
+NA
+
+1
+
+0
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+12
+0
+5
+44
+107
+45
+9
+
+-
+
+1
+-
+
+-
+
+NA
+
+96
+
+-
+
+-
+
+-
+
+NA
+
+172
+
+-
+
+-
+
+-
+
+NA
+
+229
+
+-
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+NA
+
+48
+0
+0
+0
+0
+
+-
+
+-
+
+Trade payables and other liabilities
+
+Trade receivables and unbilled
+receivables
+
+Trade payables and other liabilities
+
+Loan given o/s as on date
+Overheads Charged to
+Trade payables and other liabilities
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+
+Loan given o/s as on date
+
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+
+Trade receivables and unbilled
+receivables
+Overheads Charged by
+Overheads Charged to
+Trade payables and other liabilities
+
+Trade receivables and unbilled
+receivables
+Overheads charged by
+Trade payables and other liabilities
+Overheads Charged to
+Trade receivables and unbilled
+receivables
+Trade receivables and unbilled
+receivables
+Overheads Charged by
+Trade payables and other liabilities
+
+Mr. Nachiket Deshpande
+Mr. Anil Rander
+Mr. Tridib Barat
+Mr. Sudhir Chaturvedi
+Mr. Debashis Chatterjee
+Mr. Venugopal Lambu
+Mr. Vinit Ajit Teredesai
+Mr. Nachiket Deshpande
+
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Any other transaction
+
+Share Based Payments
+
+Mr. Sudhir Chaturvedi
+
+Key management personnel
+
+Any other transaction
+
+Share Based Payments
+
+Mr. Debashis Chatterjee
+
+Key management personnel
+
+Any other transaction
+
+Share Based Payments
+
+Mr. Vinit Ajit Teredesai
+
+Key management personnel
+
+Any other transaction
+
+Share Based Payments
+
+Mr. A. M. Naik
+Mr. S. N. Subrahmanyan
+Mr. Sanjeev Aga
+Mr. Sudip Banerjee
+
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+
+#REF!
+
+#REF!
+
+Share based payments are considered on employee stock
+options grant date
+Share based payments are considered on employee stock
+options grant date
+Share based payments are considered on employee stock
+options grant date
+Share based payments are considered on employee stock
+options grant date
+
+
+Additional disclosure of related party transactions - applicable only in case the related party transaction relates to loans, inter-corporate deposits,
+advances or investments made or given by the listed entity/subsidiary. These details need to be disclosed only once, during the reporting period when
+such transaction was undertaken.
+
+Sr. No.
+
+Details of the party (listed entity /subsidiary) entering into
+the transaction
+
+In case monies are due to either party as a
+result of the transaction
+
+Details of the counterparty
+Type of related
+party transaction
+
+Sr No
+375 LTIMindtree Limited
+376 LTIMindtree Limited
+377 LTIMindtree Limited
+378 LTIMindtree Limited
+379 LTIMindtree Limited
+380 LTIMindtree Limited
+381 LTIMindtree Limited
+382 LTIMindtree Limited
+383 LTIMindtree Limited
+384 LTIMindtree Limited
+385 LTIMindtree Limited
+386 LTIMindtree Limited
+387 LTIMindtree Limited
+388 LTIMindtree Limited
+389 LTIMindtree Limited
+390 LTIMindtree Limited
+391 LTIMindtree Limited
+
+Name
+
+Details of the counterparty
+Mrs. Aruna Sundararajan
+Mr. James Abraham
+Mr. Rajnish Kumar
+Mr. Vinayak Chatterjee
+Ms. Apurva Purohit
+Mr. Bijou Kurien
+Mr. Chandrasekaran Ramakrishnan
+Mr. A. M. Naik
+Mr. Sanjeev Aga
+Mr. Sudip Banerjee
+Mrs. Aruna Sundararajan
+Mr. James Abraham
+Mr. Rajnish Kumar
+Mr. Vinayak Chatterjee
+Ms. Apurva Purohit
+Mr. Bijou Kurien
+Mr. Chandrasekaran Ramakrishnan
+
+Details of other related party
+transaction
+
+Value of the related party transaction
+as approved by the audit committee
+
+Remarks on approval by
+audit committee
+
+Value of transaction during the
+reporting period
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+0
+0
+0
+0
+0
+0
+0
+16
+1
+0
+1
+1
+2
+1
+3
+3
+3
+
+Relationship of the counterparty with the
+listed entity or its subsidiary
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+Key management personnel
+
+Opening balance
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+Any other transaction
+
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+Directors sitting fee
+Commission
+Commission
+Commission
+Commission
+Commission
+Commission
+Commission
+Commission
+Commission
+Commission
+
+-
+
+-
+
+Nature (loan/ advance/
+intercorporate deposit/ investment
+
+Closing balance
+-
+
+Remarks
+
+Details of the loans, inter-corporate deposits, advances or investments
+
+Interest Rate (%)
+
+Tenure
+
+Secured/
+unsecured
+
+Purpose for which the funds
+will be utilised by the
+ultimate recipient of funds (end usage)
+
+

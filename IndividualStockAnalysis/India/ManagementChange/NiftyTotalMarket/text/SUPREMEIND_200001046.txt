@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:01:15Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: SUPREMEIND ; t: Supreme Industries Limited ; t: MAHAVEER PRASAD TAPARIA ; t: Promoter ; t: 31-Mar-2022 ; t: VIJAY KUMAR TAPARIA ; t: SHIVRATAN TAPARIA ; t: KUSUMDEVI TAPARIA ; t: SHRI BAJRANGLAL TAPARIA ; t: PRIYANKA DEVI TAPARIA ; t: KAMLESHDEVI TAPARIA ; t: VIVEK KUMAR TAPARIA ; t: VIREN VIVEK TAPARIA ; t: ANIKA VIVEKKUMAR TAPARIA ; t: AKSHAY VIVEKKUMAR TAPARIA ; t: Venktesh Investment And Trading Company Private Limited ; t: Promoter Group ; t: Jovial Investment And Trading Company PrivateLimited ; t: Boon Investment And Trading Company Private Limited ; t: PLATINUM PLASTIC AND INDUSTRIES PRIVATE LIMITED ; t: SPACE AGE CHEMPLAST PVT LTD ; t: SURAJ PACKAGING PRIVATE LIMITED
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28

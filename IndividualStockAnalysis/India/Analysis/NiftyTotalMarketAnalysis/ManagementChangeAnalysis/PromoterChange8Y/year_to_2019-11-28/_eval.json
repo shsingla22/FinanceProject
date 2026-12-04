@@ -1,0 +1,1167 @@
+{
+ "run_date": "2019-11-28",
+ "window": [
+  "2018-11-28",
+  "2019-11-28"
+ ],
+ "E1": {
+  "filings": 1882,
+  "by_status": {
+   "read": 1873,
+   "failed": 1,
+   "no-text": 8
+  },
+  "read_pct": 99.5,
+  "by_category": {
+   "Acquisition": {
+    "read": 30
+   },
+   "Allotment of Securities": {
+    "read": 35
+   },
+   "Amalgamation/Merger": {
+    "read": 70
+   },
+   "Analysts/Institutional Investor Meet/Con. Call Updates": {
+    "read": 1
+   },
+   "Appointment": {
+    "read": 1
+   },
+   "Bonus": {
+    "read": 1
+   },
+   "Buyback": {
+    "read": 10
+   },
+   "Change in Director(s)": {
+    "read": 1
+   },
+   "Changes in Shareholding": {
+    "read": 1
+   },
+   "Clarification": {
+    "read": 44
+   },
+   "Committee Meeting Updates": {
+    "read": 1
+   },
+   "Conversion": {
+    "read": 2
+   },
+   "Corporate Insolvency Resolution Process": {
+    "read": 3
+   },
+   "Credit Rating": {
+    "read": 3
+   },
+   "Delisting": {
+    "read": 1
+   },
+   "Disc. under Reg.30 of SEBI (SAST) Reg.2011": {
+    "read": 755
+   },
+   "Disclosure under SEBI Takeover Regulations": {
+    "read": 308
+   },
+   "Diversification/Disinvestment": {
+    "read": 4
+   },
+   "GDRs/GDS": {
+    "read": 1
+   },
+   "Interest Rates Updates": {
+    "read": 1
+   },
+   "Investor Presentation": {
+    "read": 1
+   },
+   "Issue of Securities": {
+    "read": 1
+   },
+   "Memorandum of Understanding/Agreements": {
+    "read": 1
+   },
+   "News Clarification": {
+    "read": 7
+   },
+   "Offer For Sale-Stock Exchange Mechanism": {
+    "read": 4
+   },
+   "Offer for sale": {
+    "read": 8
+   },
+   "Open Offer": {
+    "read": 69,
+    "failed": 1,
+    "no-text": 8
+   },
+   "Outcome of Board Meeting": {
+    "read": 13
+   },
+   "Post Offer Public Announcement": {
+    "read": 6
+   },
+   "Preferential issue": {
+    "read": 12
+   },
+   "Press Release": {
+    "read": 27
+   },
+   "Public Announcement - Delisting": {
+    "read": 1
+   },
+   "Public Announcement-Open Offer": {
+    "read": 11
+   },
+   "Purchase of Shares": {
+    "read": 1
+   },
+   "Raising of Funds": {
+    "read": 5
+   },
+   "Reply to Clarification Sought": {
+    "read": 38
+   },
+   "Scheme of Arrangement": {
+    "read": 88
+   },
+   "Shareholders meeting": {
+    "read": 3
+   },
+   "Trading Window": {
+    "read": 6
+   },
+   "Updates": {
+    "read": 295
+   },
+   "Voluntary Delisting": {
+    "read": 3
+   }
+  },
+  "unread": []
+ },
+ "E2": {
+  "major_moves": 1,
+  "with_verdict": 1,
+  "no_verdict": [],
+  "by_verdict": {
+   "dilution_only": 1
+  },
+  "read_as_none": [],
+  "read_as_none_unreviewed": [],
+  "rows": [
+   {
+    "symbol": "GODREJPROP",
+    "base": [
+     "2019-03-31",
+     70.83
+    ],
+    "latest": [
+     "2019-09-30",
+     64.45
+    ],
+    "change": -6.38,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 70.83% to 64.45% because the company allotted 2,26,29,310 new shares to qualified institutional buyers at \u20b9928 on 29 June 2019, raising \u20b92,100 crore. No promoter arrived or left. The promoter group still holds a majority.",
+    "reviewed": ""
+   }
+  ]
+ },
+ "E3": {
+  "companies_with_open_offer_filing": 11,
+  "read_as_ownership_change": 9,
+  "others": [
+   {
+    "symbol": "KPITTECH",
+    "verdict": "stake_change_no_control_change",
+    "what": "The KPIT Promoter Group (Proficient Finstock LLP, Kishor Patil and persons acting in concert) agreed to buy 25.50% from co-promoters National Engineering Industries and Central India Industries at \u20b943.95. The mandatory open offer drew only 10,769 shares. The sellers keep 3.00%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBILIFE",
+    "verdict": "stake_change_no_control_change",
+    "what": "Two promoters sold blocks through stock-exchange offers for sale. BNP Paribas Cardif offered up to 2.5 crore shares in June 2019 and State Bank of India offered up to 3.5 crore shares in September 2019. Nothing in the documents shows either ceasing to be a promoter.",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "KPITTECH",
+   "SBILIFE"
+  ]
+ },
+ "E4": {
+  "companies_with_transcripts": 678,
+  "seats_whose_roster_changed": 0,
+  "reported_by_skill": 0,
+  "not_reported": [],
+  "unreviewed": []
+ },
+ "E5": {
+  "company_seats_named_in_headlines": 1,
+  "reported_by_skill": 0,
+  "not_reported": [
+   {
+    "symbol": "CANFINHOME",
+    "group": "CEO/MD",
+    "headline": "Can Fin Homes Limited has informed the Exchange regarding Change in Director(s) of the company. This is to inform you that Smt P V Bharathi (DIN 06519925), Non-executive Promoter Director of our Compa",
+    "date": "2019-02-04",
+    "attachment": "",
+    "skill": "not a candidate",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "CANFINHOME"
+  ]
+ },
+ "E6": {
+  "management_filings_without_text": 9,
+  "companies": 6,
+  "with_a_seat_in_the_headline": 0,
+  "rows": [
+   {
+    "date": "2018-12-31",
+    "symbol": "AIIL",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Authum Investment & Infrastructure Ltd: Authom Investment &amp; Infrastructure Ltd -Public Announcement",
+    "read_status": "failed:http404",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2018/Authom%20Investment%20&amp;%20Infrastructure%20Ltd%20-Public%20Announcement_p.pdf"
+   },
+   {
+    "date": "2019-01-01",
+    "symbol": "AIIL",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Authum Investment & Infrastructure Ltd: DLOF-AIIL",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/jan-2019/DLOF-AIIL_p.pdf"
+   },
+   {
+    "date": "2019-01-01",
+    "symbol": "OLECTRA",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Olectra Greentech Limited: Olectra Greentech Limited - Post Offer Report",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/jan-2019/Olectra%20Greentech%20Limited%20-%20Post%20Offer%20Report_p.pdf"
+   },
+   {
+    "date": "2019-07-01",
+    "symbol": "NAM-INDIA",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Reliance Nippon Life Asset Management Limited: reliance nippon Offer Opening Ad_RNAM Open Offer_22 Jul 2019",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2019/reliance%20nippon%20Offer%20Opening%20Ad_RNAM%20Open%20Offer_22%20Jul%202019_p.pdf"
+   },
+   {
+    "date": "2019-08-01",
+    "symbol": "COFORGE",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 NIIT Technologies Limited: NIIT Technologies Ltd-IDC",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2019/NIIT%20Technologies%20Ltd-IDC_p.PDF"
+   },
+   {
+    "date": "2019-08-01",
+    "symbol": "KPITTECH",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 KPIT Technologies Limited: KPIT Open Offer - Post Offer Report",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2019/KPIT%20Open%20Offer%20-%20Post%20Offer%20Report_p.pdf"
+   },
+   {
+    "date": "2019-08-01",
+    "symbol": "NAM-INDIA",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Reliance Nippon Life Asset Management Limited: Post Offer Report_RNAM Open Offer_29 Aug 2019",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2019/Post%20Offer%20Report_RNAM%20Open%20Offer_29%20Aug%202019_p.pdf"
+   },
+   {
+    "date": "2019-08-01",
+    "symbol": "NAM-INDIA",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Reliance Nippon Life Asset Management Limited: Post Offer Ad_RNAM Open Offer_28 Aug 2019",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/aug-2019/Post%20Offer%20Ad_RNAM%20Open%20Offer_28%20Aug%202019_p.pdf"
+   },
+   {
+    "date": "2019-09-01",
+    "symbol": "EPL",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Essel Propack Limited: Essel Propack Limited Open Offer - Post Offer Report",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2019/Essel%20Propack%20Limited%20Open%20Offer%20-%20Post%20Offer%20Report_p.pdf"
+   }
+  ]
+ },
+ "E7": {
+  "labelled": 48,
+  "mechanical": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 11,
+   "tn": 37,
+   "recall": 0.0,
+   "precision": null
+  },
+  "final_list": {
+   "changes_labelled": 4,
+   "found": 0,
+   "missed": 4,
+   "recall": 0.0
+  },
+  "wrong": [
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "mechanical miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "final miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106845279",
+    "symbol": "GMMPFAUDLR",
+    "kind": "mechanical miss",
+    "note": "Group CFO resigned"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "mechanical miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "final miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106556628",
+    "symbol": "GREAVESCOT",
+    "kind": "mechanical miss",
+    "note": "CFO resigned; new Group CFO"
+   },
+   {
+    "ann_id": "106688626",
+    "symbol": "HINDPETRO",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) appointed CFO"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "mechanical miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "final miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106748308",
+    "symbol": "POWERGRID",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) assumed charge"
+   },
+   {
+    "ann_id": "106723783",
+    "symbol": "SAFARI",
+    "kind": "mechanical miss",
+    "note": "new CFO appointed (redesignation)"
+   },
+   {
+    "ann_id": "106528926",
+    "symbol": "TATACOMM",
+    "kind": "mechanical miss",
+    "note": "CFO appointed"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "mechanical miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "final miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106579463",
+    "symbol": "ZAGGLE",
+    "kind": "mechanical miss",
+    "note": "CFO resigned, interim CFO appointed"
+   }
+  ]
+ },
+ "E8": {
+  "seat_changes": 0,
+  "seat_verified": 0,
+  "ownership": 23,
+  "ownership_verified": 23,
+  "verified_pct": 100.0,
+  "unverified": [],
+  "buyers_profiled": 9,
+  "buyers_quote_verified": 9,
+  "judge_failures": []
+ },
+ "E9": {
+  "timelines": 23,
+  "read": 23,
+  "with_steps": 17,
+  "agree_with_register": 2,
+  "differ": [],
+  "rows": [
+   {
+    "symbol": "AIIL",
+    "read": true,
+    "legs": 2,
+    "steps": 17,
+    "shown": 6,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASTRAMICRO",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 4,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ATGL",
+    "read": true,
+    "legs": 3,
+    "steps": 11,
+    "shown": 4,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AUBANK",
+    "read": true,
+    "legs": 1,
+    "steps": 1,
+    "shown": 1,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "COFORGE",
+    "read": true,
+    "legs": 6,
+    "steps": 48,
+    "shown": 33,
+    "exchange_rows": 0,
+    "documents_say": 30.2,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EPL",
+    "read": true,
+    "legs": 3,
+    "steps": 16,
+    "shown": 6,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "FORTIS",
+    "read": true,
+    "legs": 3,
+    "steps": 19,
+    "shown": 11,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GABRIEL",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 4,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GESHIP",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 3,
+    "exchange_rows": 1,
+    "documents_say": 30.07,
+    "register_says": 30.07,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDBI",
+    "read": true,
+    "legs": 5,
+    "steps": 32,
+    "shown": 7,
+    "exchange_rows": 0,
+    "documents_say": 79.5,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "KARURVYSYA",
+    "read": true,
+    "legs": 1,
+    "steps": 1,
+    "shown": 1,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LINDEINDIA",
+    "read": true,
+    "legs": 3,
+    "steps": 42,
+    "shown": 5,
+    "exchange_rows": 0,
+    "documents_say": 75.03,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MRF",
+    "read": true,
+    "legs": 1,
+    "steps": 1,
+    "shown": 1,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAM-INDIA",
+    "read": true,
+    "legs": 4,
+    "steps": 22,
+    "shown": 13,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "read": true,
+    "legs": 1,
+    "steps": 1,
+    "shown": 1,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "read": true,
+    "legs": 5,
+    "steps": 20,
+    "shown": 9,
+    "exchange_rows": 0,
+    "documents_say": 26.04,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RECLTD",
+    "read": true,
+    "legs": 1,
+    "steps": 4,
+    "shown": 1,
+    "exchange_rows": 1,
+    "documents_say": 60.64,
+    "register_says": 60.64,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "REDINGTON",
+    "read": true,
+    "legs": 1,
+    "steps": 2,
+    "shown": 1,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "REFEX",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 3,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RENUKA",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 3,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SARDAEN",
+    "read": true,
+    "legs": 1,
+    "steps": 2,
+    "shown": 2,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUDARSCHEM",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 3,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "WELCORP",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 3,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   }
+  ]
+ },
+ "E10": {
+  "price_files_to": "2026-12-01",
+  "sessions": 5,
+  "reported_companies": 23,
+  "reported_trading": 23,
+  "reported_not_trading": [],
+  "listing_unknown": 0,
+  "left_out": [],
+  "delisting_language": [
+   {
+    "symbol": "COFORGE",
+    "filings": 2,
+    "first": "2019-04-12",
+    "passage": "inesses of the Target Company through arrangement / reconstruction, restructuring, buybacks, merger, demerger/delisting of the Equity Shares of the Target Company from the Stock Exchanges and/or sale of assets or undertakings, at a later date. The board of directors of",
+    "read_as": "stays listed",
+    "in_report": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EPL",
+    "filings": 1,
+    "first": "2019-05-01",
+    "passage": "inesses of the Target Company through arrangement/ reconstruction, restructuring, buybacks, merger, demerger/ delisting of the Equity Shares of the Target Company from the Stock Exchanges and/ or sale of assets or undertakings, at a later date. The Acquirer and/or PACs",
+    "read_as": "stays listed",
+    "in_report": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LINDEINDIA",
+    "filings": 16,
+    "first": "2018-11-01",
+    "passage": "Regulations and as disclosed in the Letter of Offer, the shareholders who had tendered their equity shares in Delisting Offer had been provided a period to withdraw their bid shares from January 30, 2019 to February 12, 2019. After February 12, 2019, bein",
+    "read_as": "stays listed",
+    "in_report": true,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": []
+ },
+ "E11": {
+  "changes": 23,
+  "both_sides_stated": 14,
+  "not_stated": [
+   "FORTIS",
+   "GABRIEL",
+   "GESHIP",
+   "NAM-INDIA",
+   "REDINGTON",
+   "REFEX",
+   "SARDAEN",
+   "SUDARSCHEM",
+   "WELCORP"
+  ],
+  "figure_not_in_record": [],
+  "route_stated": 23,
+  "no_route": [],
+  "agree_with_register": 0,
+  "differ_from_register": [
+   "RECLTD"
+  ],
+  "open_offer_mismatch": [],
+  "rows": [
+   {
+    "symbol": "AIIL",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 74.74,
+    "staying": "n/a",
+    "new_promoter_group": 74.74,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Block / bulk deal + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASTRAMICRO",
+    "status": "completed",
+    "outgoing": 2.93,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ATGL",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 37.4,
+    "staying": 37.4,
+    "new_promoter_group": 74.8,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AUBANK",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "COFORGE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 70.05,
+    "staying": "n/a",
+    "new_promoter_group": 70.05,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Block / bulk deal + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EPL",
+    "status": "completed",
+    "outgoing": 5.61,
+    "incoming": 51.0,
+    "staying": "n/a",
+    "new_promoter_group": 51.0,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "FORTIS",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": 31.1,
+    "staying": "n/a",
+    "new_promoter_group": 31.1,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GABRIEL",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GESHIP",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": 30.07,
+    "register_date": "2019-09-30",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDBI",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 51.0,
+    "staying": 46.46,
+    "new_promoter_group": 97.46,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "KARURVYSYA",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "LINDEINDIA",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 75.03,
+    "staying": 75.03,
+    "new_promoter_group": 150.06,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Parent acquired (indirect) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MRF",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAM-INDIA",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 75.0,
+    "new_promoter_group": 75.0,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Market sale / OFS + Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "OLECTRA",
+    "status": "completed",
+    "outgoing": 15.08,
+    "incoming": 50.01,
+    "staying": "n/a",
+    "new_promoter_group": 50.01,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RECLTD",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 52.63,
+    "staying": "n/a",
+    "new_promoter_group": 52.63,
+    "register": 60.64,
+    "register_date": "2015-12-31",
+    "gap": 8.01,
+    "in_record": true,
+    "routes": "Share purchase (buyout)",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "REDINGTON",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "REFEX",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RENUKA",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SARDAEN",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUDARSCHEM",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "WELCORP",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "FORTIS",
+   "GABRIEL",
+   "GESHIP",
+   "NAM-INDIA",
+   "RECLTD",
+   "REDINGTON",
+   "REFEX",
+   "SARDAEN",
+   "SUDARSCHEM",
+   "WELCORP"
+  ]
+ },
+ "E12": {
+  "timeline_rows": 265,
+  "priced": 241,
+  "future_dates": 0,
+  "no_price": 24,
+  "compared": 0,
+  "agree": 0,
+  "differ": [],
+  "second_source": "_all_daily_long.csv",
+  "actions": 8,
+  "actions_borne_out": 8,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 23,
+   "with_both_prices": 22,
+   "with_cagr": 22
+  },
+  "unreviewed": []
+ },
+ "hard_failures": []
+}

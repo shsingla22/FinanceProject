@@ -1,0 +1,2021 @@
+ATL/ SEC-21
+The Secretary,
+National Stock Exchange of India Ltd.,
+Exchange Plaza,
+Bandra-Kurla Complex,
+Bandra (E),
+Mumbai - 400 051
+
+February 2, 2022
+The Secretary,
+BSE Ltd.
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400001.
+
+Dear Sirs,
+Sub: Outcome of Board Meeting held on February 2, 2022
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“Listing
+Regulations”), we wish to inform you that the Board of Directors at its meeting held today, inter alia, considered and
+approved Un-audited Financial Results (Standalone and Consolidated) of the Company for the quarter/ nine months
+period ended December 31, 2021.
+Pursuant to Regulation 33 of the Listing Regulations, please find enclosed herewith the Un-audited financial results
+(consolidated & standalone) for the quarter/ nine months period ended December 31, 2021 and limited review reports
+for the said period issued by the Statutory Auditors of the Company.
+In terms of Regulation 47 of the Listing Regulations, the extract of the Un-audited Consolidated Financial Results for
+the quarter/ nine months period ended December 31, 2021 shall be published in the Newspapers.
+The full format of the financial results shall be available on the website of the Stock exchanges where equity shares of
+the Company are listed i.e. www.nseindia.com and www.bseindia.com and on Company’s website
+www.apollotyres.com.
+The meeting of the Board of Directors commenced at 4:00 PM and concluded at 6:15 PM.
+Kindly take the same on your record.
+Thanking you,
+Yours faithfully,
+For Apollo Tyres Ltd.
+(Seema Thapar)
+Company Secretary & Compliance Officer
+
+Registered Office: Apollo Tyres Ltd. 3rd Floor, Areekal Mansion, Panampilly Nagar, Kochi 682036, India
+CIN: L25111KL1972PLC002449, Tel No. + 91 484 4012046, Fax No. +91 484 4012048, Email:info.apollo@apollotyres.com
+
+
+UNAUDITED CONSOLIDATED FINANCIAL RESULTS
+FOR THE QUARTER AND NINE MONTHS ENDED DECEMBER 31, 2021
+Rs. Million
+QUARTER ENDED
+PARTICULARS
+
+31.12.2021
+
+30.09.2021
+
+NINE MONTHS ENDED
+
+31.12.2020
+
+31.12.2021
+
+31.12.2020
+
+(UNAUDITED)
+1 Revenue from operations
+2 Other income
+3 Total income (1 + 2)
+
+YEAR ENDED
+31.03.2021
+(AUDITED)
+
+57,074.70
+
+50,773.21
+
+51,946.62
+
+153,692.62
+
+123,713.04
+
+169.63
+
+288.91
+
+227.55
+
+863.04
+
+675.05
+
+173,969.99
+1,293.84
+
+57,244.33
+
+51,062.12
+
+52,174.17
+
+154,555.66
+
+124,388.09
+
+175,263.83
+
+4 Expenses
+(a) Cost of materials consumed
+
+26,654.76
+
+28,229.11
+
+20,876.24
+
+78,447.12
+
+46,629.38
+
+70,653.00
+
+(b) Purchases of stock-in-trade
+(c) Changes in inventories of finished goods, stock-in-trade
+and work-in-progress
+
+5,225.88
+
+5,712.80
+
+6,126.25
+
+16,414.54
+
+14,514.91
+
+20,093.43
+
+2,390.10
+
+(4,210.54)
+
+36.31
+
+(4,614.88)
+
+5,215.91
+
+3,198.66
+
+(d) Employee benefits expense
+
+6,432.27
+
+6,390.84
+
+6,826.22
+
+19,359.04
+
+18,429.48
+
+25,133.71
+
+(e) Finance costs
+
+1,082.86
+
+1,036.09
+
+1,048.79
+
+3,164.74
+
+3,387.68
+
+4,429.63
+
+(f) Depreciation and amortisation expense
+
+3,442.92
+
+3,396.77
+
+3,272.98
+
+10,243.36
+
+9,672.53
+
+13,149.52
+
+(g) Other expenses
+
+8,942.21
+
+8,270.92
+
+7,779.40
+
+24,609.38
+
+19,095.27
+
+26,916.55
+
+Total expenses
+
+54,171.00
+
+48,825.99
+
+45,966.19
+
+147,623.30
+
+116,945.16
+
+163,574.50
+
+3,073.33
+
+2,236.13
+
+6,207.98
+
+6,932.36
+
+7,442.93
+
+11,689.33
+
+0.49
+
+0.94
+
+0.04
+
+1.56
+
+0.08
+
+0.27
+
+3,073.82
+
+2,237.07
+
+6,208.02
+
+6,933.92
+
+7,443.01
+
+11,689.60
+
+5 Profit before share of profit in associate / joint venture,
+exceptional items and tax (3 - 4)
+6 Share of profit in associate / joint venture
+7 Profit before exceptional items and tax (5 + 6)
+8 Exceptional items
+
+5.13
+
+44.49
+
+55.37
+
+59.08
+
+6,064.84
+
+6,077.44
+
+3,068.69
+
+2,192.58
+
+6,152.65
+
+6,874.84
+
+1,378.17
+
+5,612.16
+
+(a) Current tax
+
+348.54
+
+365.85
+
+1,150.99
+
+1,084.71
+
+1,630.59
+
+2,247.47
+
+(b) Deferred tax
+
+484.71
+
+88.55
+
+563.60
+
+538.63
+
+(881.86)
+
+(137.44)
+
+Total tax expense
+
+833.25
+
+454.40
+
+1,714.59
+
+1,623.34
+
+748.73
+
+2,110.03
+
+2,235.44
+
+1,738.18
+
+4,438.06
+
+5,251.50
+
+629.44
+
+3,502.13
+
+a. Remeasurement of defined benefit plans
+
+10.00
+
+(16.50)
+
+11.47
+
+(131.34)
+
+34.42
+
+173.79
+
+ii. Income tax
+
+(3.49)
+
+5.77
+
+(4.01)
+
+45.90
+
+(12.03)
+
+(55.58)
+
+6.51
+
+(10.73)
+
+7.46
+
+(85.44)
+
+22.39
+
+118.21
+
+(1,476.40)
+
+(2,087.41)
+
+1,398.56
+
+(1,073.07)
+
+2,390.66
+
+980.23
+
+(127.24)
+
+165.48
+
+(214.82)
+
+(78.59)
+
+(197.07)
+
+25.51
+
+44.46
+
+(57.83)
+
+75.06
+
+27.46
+
+68.86
+
+(8.91)
+
+(1,559.18)
+
+(1,979.76)
+
+1,258.80
+
+(1,124.20)
+
+2,262.45
+
+996.83
+
+9 Profit before tax (7 - 8)
+10 Tax expense
+
+11 Profit for the period / year (9 - 10)
+12 Other comprehensive income / (loss)
+I
+
+i. Items that will not be reclassified to profit or loss
+
+II i. Items that will be reclassified to profit or loss
+a. Exchange differences in translating the financial statements of
+foreign operations
+b. Effective portion of gain / (loss) on designated portion of
+hedging instruments in a cash flow hedge
+ii. Income tax
+
+(1,552.67)
+
+(1,990.49)
+
+1,266.26
+
+(1,209.64)
+
+2,284.84
+
+1,115.04
+
+13 Total comprehensive income / (loss) for the period / year (11 + 12)
+
+Other comprehensive income / (loss) (I + II)
+
+682.77
+
+(252.31)
+
+5,704.32
+
+4,041.86
+
+2,914.28
+
+4,617.17
+
+14 Paid-up equity share capital (equity shares of Re 1 each)
+
+635.10
+
+635.10
+
+635.10
+
+635.10
+
+635.10
+
+635.10
+
+19,665.22
+
+20,714.26
+
+20,709.66
+
+19,665.22
+
+20,709.66
+
+20,711.18
+
+15 Paid up debt capital
+16 Reserves excluding revaluation reserves
+
+113,764.99
+
+17 Earnings per share (of Re 1 each) (not annualised)
+(a) Basic (Rs.)
+
+3.52
+
+2.74
+
+7.01
+
+8.27
+
+1.03
+
+5.68
+
+(b) Diluted (Rs.)
+
+3.52
+
+2.74
+
+7.01
+
+8.27
+
+1.03
+
+5.68
+
+(See accompanying notes to the financial results)
+
+Registered Office: Apollo Tyres Ltd. 3rd Floor, Areekal Mansion, Panampilly Nagar, Kochi 682036, India
+CIN: L25111KL1972PLC002449, Tel No. + 91 484 4012046, Fax No. +91 484 4012048,
+Email: info.apollo@apollotyres.com
+
+
+Segment wise Revenue, Results and Capital Employed
+Based on the "management approach" as defined in Ind-AS 108 - Operating Segments, the Chief Operating Decision Maker evaluates the Company's
+performance and allocates resources based on an analysis of various performance indicators by business segments. Accordingly, information has been
+presented along these business segments which have been defined based on the geographical presence of various entities:
+APMEA (Asia Pacific, Middle East and Africa)
+Europe
+Others
+APMEA segment includes manufacturing and sales operation through India and include entities in UAE, Thailand, Malaysia and South Africa. Europe segment
+includes manufacturing and sales operation through the entities in Europe. Others segment includes sales operations in Americas and all other corporate entities.
+The accounting principles used in the preparation of the consolidated financial statements are consistently applied in individual entities to prepare segment
+reporting.
+
+PARTICULARS
+1. Segment revenue
+APMEA
+Europe
+Others
+Total segment revenue
+Less: Inter segment revenue
+Segment revenue
+2. Segment results
+APMEA
+Europe
+Others
+Total segment results
+Less: Finance costs
+Profit before share of profit in associate / joint venture,
+exceptional items and tax
+Share of profit in associate / joint venture
+Less: Exceptional items
+Profit before tax
+3. Segment assets
+APMEA
+Europe
+Others
+Unallocable / eliminations
+Total segment assets
+4. Segment liabilities
+APMEA
+Europe
+Others
+Unallocable / eliminations
+Total segment liabilities
+5. Capital employed
+APMEA
+Europe
+Others
+Unallocable / eliminations
+Total capital employed
+
+Rs. Million
+CONSOLIDATED RESULTS
+QUARTER ENDED
+NINE MONTHS ENDED
+YEAR ENDED
+31.12.2021
+30.09.2021
+31.12.2020
+31.12.2021
+31.12.2020
+31.03.2021
+(UNAUDITED)
+(AUDITED)
+38,342.08
+19,824.00
+11,381.83
+69,547.91
+12,473.21
+57,074.70
+
+36,947.93
+14,801.62
+8,149.97
+59,899.52
+9,126.31
+50,773.21
+
+34,493.76
+17,878.60
+8,018.23
+60,390.59
+8,443.97
+51,946.62
+
+108,014.98
+48,696.40
+29,610.76
+186,322.14
+32,629.52
+153,692.62
+
+82,311.55
+42,709.86
+16,518.14
+141,539.55
+17,826.51
+123,713.04
+
+119,187.49
+56,754.17
+25,443.34
+201,385.00
+27,415.01
+173,969.99
+
+1,625.58
+2,336.06
+194.55
+4,156.19
+1,082.86
+
+2,060.77
+783.55
+427.90
+3,272.22
+1,036.09
+
+5,821.73
+1,181.94
+253.10
+7,256.77
+1,048.79
+
+5,481.73
+3,663.16
+952.21
+10,097.10
+3,164.74
+
+10,295.12
+0.50
+534.99
+10,830.61
+3,387.68
+
+14,694.81
+649.31
+774.84
+16,118.96
+4,429.63
+
+3,073.33
+0.49
+5.13
+3,068.69
+
+2,236.13
+0.94
+44.49
+2,192.58
+
+6,207.98
+0.04
+55.37
+6,152.65
+
+6,932.36
+1.56
+59.08
+6,874.84
+
+7,442.93
+0.08
+6,064.84
+1,378.17
+
+11,689.33
+0.27
+6,077.44
+5,612.16
+
+175,465.98
+85,245.51
+14,616.40
+275,327.89
+(9,481.43)
+265,846.46
+
+170,431.46
+86,933.43
+12,873.77
+270,238.66
+(7,981.90)
+262,256.76
+
+163,464.90
+89,841.82
+12,227.35
+265,534.07
+(6,901.98)
+258,632.09
+
+175,465.98
+85,245.51
+14,616.40
+275,327.89
+(9,481.43)
+265,846.46
+
+163,464.90
+89,841.82
+12,227.35
+265,534.07
+(6,901.98)
+258,632.09
+
+169,391.24
+85,019.88
+11,764.69
+266,175.81
+(5,542.05)
+260,633.76
+
+104,277.81
+45,187.30
+9,364.21
+158,829.32
+(9,233.18)
+149,596.14
+
+99,625.13
+47,024.93
+7,773.79
+154,423.85
+(7,734.64)
+146,689.21
+
+94,454.02
+51,396.02
+6,831.11
+152,681.15
+(6,777.48)
+145,903.67
+
+104,277.81
+45,187.30
+9,364.21
+158,829.32
+(9,233.18)
+149,596.14
+
+94,454.02
+51,396.02
+6,831.11
+152,681.15
+(6,777.48)
+145,903.67
+
+97,856.52
+47,506.59
+6,233.51
+151,596.62
+(5,394.17)
+146,202.45
+
+71,188.17
+40,058.21
+5,252.19
+116,498.57
+(248.25)
+116,250.32
+
+70,806.33
+39,908.50
+5,099.98
+115,814.81
+(247.26)
+115,567.55
+
+69,010.88
+38,445.80
+5,396.24
+112,852.92
+(124.50)
+112,728.42
+
+71,188.17
+40,058.21
+5,252.19
+116,498.57
+(248.25)
+116,250.32
+
+69,010.88
+38,445.80
+5,396.24
+112,852.92
+(124.50)
+112,728.42
+
+71,534.72
+37,513.29
+5,531.18
+114,579.19
+(147.88)
+114,431.31
+
+
+Additional disclosures as per Clause 52(4) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations,
+2015:
+
+S.NO. PARTICULARS
+(a)
+
+Outstanding redeemable preference shares (Rs. Million)
+
+(b)
+
+Debenture redemption reserve (Rs. Million)
+
+(c)
+
+Capital redemption reserve (Rs. Million)
+
+(d)
+
+QUARTER ENDED
+NINE MONTHS ENDED
+31.12.2021
+30.09.2021
+31.12.2020
+31.12.2021
+31.12.2020
+(UNAUDITED)
+-
+
+YEAR ENDED
+31.03.2021
+(AUDITED)
+-
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+44.40
+
+44.40
+
+44.40
+
+44.40
+
+44.40
+
+1,039.50
+44.40
+
+Securities premium (Rs. Million)
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+(e)
+
+Net worth (Rs. Million)
+
+116,250.32
+
+115,567.55
+
+112,728.42
+
+116,250.32
+
+112,728.42
+
+114,431.31
+
+(f)
+
+Net profit after tax (Rs. Million)
+
+2,235.44
+
+1,738.18
+
+4,438.06
+
+5,251.50
+
+629.44
+
+3,502.13
+
+(g)
+
+Basic earnings per share (Not annualised)
+
+3.52
+
+2.74
+
+7.01
+
+8.27
+
+1.03
+
+5.68
+
+(h)
+
+Diluted earnings per share (Not annualised)
+
+3.52
+
+2.74
+
+7.01
+
+8.27
+
+1.03
+
+5.68
+
+(i)
+
+Debt equity ratio (in times)
+[Total debt / equity]
+
+0.60
+
+0.55
+
+0.59
+
+0.60
+
+0.59
+
+0.56
+
+(j)
+
+Long term debt to working capital (in times)
+[Non-current borrowings including current maturities / Net
+working capital excluding current maturities]
+
+2.80
+
+3.42
+
+3.56
+
+2.80
+
+3.56
+
+2.69
+
+(k)
+
+Total debts to total assets ratio (in %)
+[(Non-current borrowings including current maturities + current
+borrowings) / Total assets]
+
+26.25%
+
+24.45%
+
+25.81%
+
+26.25%
+
+25.81%
+
+24.68%
+
+(l)
+
+Debt service coverage ratio (in times) #
+[(Profit after tax + interest expense + depreciation &
+amortisation expense + exceptional items + loss/(gain) on sale
+of fixed assets + share of loss/(profit) in associate/joint venture)
+/ (Gross interest + lease payment + repayment of non-current
+borrowings excluding pre-payments)]
+
+2.01
+
+2.34
+
+2.54
+
+2.01
+
+2.54
+
+2.79
+
+(m)
+
+Interest service coverage ratio (in times)
+[(Profit after tax + interest expense + depreciation &
+amortisation expense + exceptional items + loss/(gain) on sale
+of fixed assets + share of loss/(profit) in associate/joint venture)
+/ Gross interest]
+
+5.42
+
+5.11
+
+6.73
+
+5.12
+
+4.85
+
+5.14
+
+(n)
+
+Current ratio (in times)
+(Current assets / Current liabilities)
+
+1.11
+
+1.03
+
+1.19
+
+1.11
+
+1.19
+
+1.14
+
+(o)
+
+Bad debts to account receivable ratio (in %) #
+[Bad debts / Average trade receivables]
+
+0.22%
+
+0.21%
+
+0.32%
+
+0.22%
+
+0.32%
+
+0.23%
+
+(p)
+
+Current liability ratio (in %)
+[Current liabilities / Total liabilities]
+
+47.40%
+
+49.13%
+
+43.64%
+
+47.40%
+
+43.64%
+
+46.04%
+
+(q)
+
+Debtors turnover (in times) #
+[Revenue from operations / Average trade receivables]
+
+16.76
+
+15.20
+
+16.06
+
+16.76
+
+16.06
+
+14.99
+
+(r)
+
+Inventory turnover (in times) #
+[Revenue from operations / Average inventory]
+
+5.87
+
+6.04
+
+5.28
+
+5.87
+
+5.28
+
+5.33
+
+(s)
+
+Operating margin (in %)
+[(Profit before tax + depreciation & amortisation expense +
+interest expense + exceptional item + share of loss/(profit) in
+associate/joint venture - other income) / Revenue from
+operations]
+
+13.02%
+
+12.57%
+
+19.83%
+
+12.67%
+
+16.03%
+
+16.08%
+
+(t)
+
+Net profit margin (in %)
+[Profit after tax / Revenue from operations]
+
+3.92%
+
+3.42%
+
+8.54%
+
+3.42%
+
+0.51%
+
+2.01%
+
+#
+
+Based on TTM (Trailing Twelve Months)
+
+
+NOTES:
+1
+
+The listed non-convertible debentures (NCDs) issued by the Company aggregating to Rs. 19,700 Million as on December 31, 2021, are secured by
+a pari passu first charge by way of hypothecation on movable fixed assets of the Company, both present and future (except stocks and book
+debts). Except, out of these, Rs. 5,000 Million at 8.75% which are for 10 year bullet payment have also been given exclusive charge on the
+immovable property of the Company's Registered office at Kochi. The asset cover thereof exceeds 125% of the principal amount of the said NCDs.
+
+2
+
+The commercial papers of the Company, having face value of Rs. 2,000 Million, is outstanding as on December 31, 2021.
+
+3
+
+These financial results have been prepared in accordance with the recognition and measurement principles of applicable Indian Accounting
+Standards ('Ind AS') notified under the Companies (Indian Accounting Standards) Rules, 2015, as amended, as specified in section 133 of the
+Companies Act, 2013.
+
+4
+
+The Group has considered the possible effects that may result from the Covid 19 pandemic on the carrying amounts of property, plant and
+equipment, goodwill, intangibles, investments, inventories, receivables and other current assets. In developing the assumptions relating to the
+possible future uncertainties in the global economic conditions because of this pandemic, the management, as at the date of approval of these
+financial results, has used internal and external sources on the expected future performance of the Group. The management has performed
+sensitivity analysis on the assumptions used and based on current indicators of future economic conditions, expects that the carrying amount of
+these assets will be recovered and sufficient liquidity is available to fund the business operations for at least another 12 months. Given the
+uncertainties of the pandemic, the final impact on the Group’s assets in future may differ from that estimated as at the date of approval of these
+financial results, and the Group will continue to closely monitor any material changes to future economic conditions.
+
+5
+
+The Company and other subsidiaries in APMEA had carried out an employee re-organisation exercise for its employees. The amount (including
+foreign exchange) paid to the employees who opted for this scheme aggregated to Rs. 5.13 Million and Rs. 59.08 Million for the quarter and nine
+months ended December 31, 2021, has been disclosed as an exceptional item.
+
+6
+
+Previous period's figures have been regrouped / reclassified wherever necessary to correspond with the current period's classification / disclosure.
+
+7
+
+The above results were reviewed by the Audit Committee on February 1, 2022 and approved by the Board of Directors at its meeting held on
+February 2, 2022. The stand-alone and consolidated results of the Company have undergone limited review by the Statutory Auditors. The results
+of the certain overseas subsidiaries of the Company have been subjected to limited review by their respective Statutory Auditors.
+
+For and on behalf of the Board
+of Directors of Apollo Tyres Ltd
+
+Place: Gurugram
+Date: February 2, 2022
+
+ONKAR KANWAR
+CHAIRMAN & MANAGING DIRECTOR
+
+
+UNAUDITED STANDALONE FINANCIAL RESULTS
+FOR THE QUARTER AND NINE MONTHS ENDED DECEMBER 31, 2021
+Rs. Million
+QUARTER ENDED
+PARTICULARS
+
+NINE MONTHS ENDED
+
+31.12.2021
+
+30.09.2021
+
+31.12.2020
+(UNAUDITED)
+
+31.12.2021
+
+31.12.2020
+
+YEAR ENDED
+31.03.2021
+(AUDITED)
+
+1
+2
+
+Revenue from operations
+Other income
+
+37,916.98
+190.23
+
+36,497.10
+317.54
+
+34,190.28
+221.55
+
+106,613.59
+886.01
+
+81,038.30
+656.54
+
+117,334.01
+1,215.23
+
+3
+
+Total income (1 +2)
+
+38,107.21
+
+36,814.64
+
+34,411.83
+
+107,499.60
+
+81,694.84
+
+118,549.24
+
+4
+
+Expenses
+(a) Cost of materials consumed
+(b) Purchases of stock-in-trade
+(c) Changes in inventories of finished goods, stock-in-trade
+and work-in-progress
+(d) Employee benefits expense
+(e) Finance costs
+(f) Depreciation and amortisation expense
+(g) Other expenses
+
+22,620.00
+2,011.10
+
+24,716.29
+2,236.53
+
+18,165.62
+2,080.94
+
+68,027.80
+6,242.40
+
+40,723.85
+4,636.79
+
+62,383.17
+6,948.31
+
+1,820.93
+2,554.70
+951.01
+2,026.67
+5,460.14
+
+(2,348.86)
+2,599.96
+896.23
+1,950.79
+5,531.37
+
+(827.26)
+2,262.91
+893.22
+1,769.50
+5,180.42
+
+(2,022.62)
+7,778.07
+2,740.53
+5,901.46
+16,040.51
+
+1,767.22
+6,385.48
+2,938.78
+5,227.12
+12,787.73
+
+69.15
+9,109.01
+3,794.14
+7,133.77
+18,481.14
+
+37,444.55
+
+35,582.31
+
+29,525.35
+
+104,708.15
+
+74,466.97
+
+107,918.69
+
+662.66
+
+1,232.33
+
+4,886.48
+
+2,791.45
+
+7,227.87
+
+10,630.55
+
+5.08
+
+55.37
+
+12.68
+
+103.73
+
+110.16
+
+Total expenses
+5
+
+Profit before exceptional items and tax (3 - 4)
+
+6
+
+Exceptional items
+
+7
+
+Profit before tax (5 - 6)
+
+662.66
+
+1,227.25
+
+4,831.11
+
+2,778.77
+
+7,124.14
+
+10,520.39
+
+8
+
+Tax expense
+a. Current tax expense
+b. Deferred tax
+Total
+
+121.17
+49.58
+170.75
+
+218.36
+112.37
+330.73
+
+865.71
+611.39
+1,477.10
+
+500.75
+210.35
+711.10
+
+1,280.12
+864.06
+2,144.18
+
+1,904.39
+1,387.79
+3,292.18
+
+Profit for the period / year (7 - 8)
+
+491.91
+
+896.52
+
+3,354.01
+
+2,067.67
+
+4,979.96
+
+7,228.21
+
+10.00
+(3.49)
+6.51
+
+(16.50)
+5.77
+(10.73)
+
+11.47
+(4.01)
+7.46
+
+(131.34)
+45.90
+(85.44)
+
+34.42
+(12.03)
+22.39
+
+69.68
+(24.35)
+45.33
+
+(127.24)
+44.46
+(82.78)
+
+165.48
+(57.83)
+107.65
+
+(214.82)
+75.06
+(139.76)
+
+(78.59)
+27.46
+(51.13)
+
+(197.07)
+68.86
+(128.21)
+
+25.51
+(8.91)
+16.60
+
+(76.27)
+
+96.92
+
+(132.30)
+
+(136.57)
+
+(105.82)
+
+61.93
+
+415.64
+
+993.44
+
+3,221.71
+
+1,931.10
+
+4,874.14
+
+7,290.14
+
+635.10
+19,665.22
+
+635.10
+20,714.26
+
+635.10
+20,709.66
+
+635.10
+19,665.22
+
+635.10
+20,709.66
+
+635.10
+20,711.18
+94,059.29
+
+0.77
+0.77
+
+1.41
+1.41
+
+5.30
+5.30
+
+3.26
+3.26
+
+8.15
+8.15
+
+11.72
+11.72
+
+9
+
+10 Other comprehensive income/ (loss)
+I i. Items that will not be reclassified to profit or loss
+- Remeasurements of the defined benefit plans
+ii. Income tax
+II i. Items that will be reclassified to profit or loss
+- Effective portion of loss on designated portion of
+hedging instruments in a cash flow hedge
+ii. Income tax
+
+Other comprehensive income/ (loss) (I + II)
+
+11 Total comprehensive income for the period/ year (9 +
+10)
+12
+13
+14
+15
+
+Paid-up equity share capital (equity shares of Re 1 each)
+Paid-up debt capital
+Reserves excluding revaluation reserves
+Earnings per share (of Re 1 each) (not annualised)
+(a) Basic (Rs.)
+(b) Diluted (Rs.)
+(See accompanying notes to the financial results)
+
+-
+
+Registered Office: Apollo Tyres Ltd. 3rd Floor, Areekal Mansion, Panampilly Nagar, Kochi 682036, India
+CIN: L25111KL1972PLC002449, Tel No. + 91 484 4012046, Fax No. +91 484 4012048,
+Email: info.apollo@apollotyres.com
+
+
+Additional disclosures as per Clause 52(4) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015:
+
+S.No. Particulars
+(a)
+
+Outstanding redeemable preference shares (Rs. Million)
+
+(b)
+
+Debenture redemption reserve (Rs. Million)
+
+(c)
+
+Capital redemption reserve (Rs. Million)
+
+QUARTER ENDED
+NINE MONTHS ENDED YEAR ENDED
+31.12.2021 30.09.2021 31.12.2020 31.12.2021 31.12.2020
+31.03.2021
+(UNAUDITED)
+(AUDITED)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+1,039.50
+
+44.40
+
+44.40
+
+44.40
+
+44.40
+
+44.40
+
+44.40
+
+Securities premium (Rs. Million)
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+31,317.67
+
+Net worth (Rs. Million)
+
+94,433.86
+
+94,018.22
+
+92,309.61
+
+94,433.86
+
+92,309.61
+
+94,725.61
+
+491.91
+
+896.52
+
+3354.01
+
+2067.67
+
+4979.96
+
+7228.21
+
+Basic earnings per share (Not annualised)
+
+0.77
+
+1.41
+
+5.30
+
+3.26
+
+8.15
+
+11.72
+
+(h)
+
+Diluted earnings per share (Not annualised)
+
+0.77
+
+1.41
+
+5.30
+
+3.26
+
+8.15
+
+11.72
+
+(i)
+
+Debt equity ratio (in times)
+[Total debt / equity]
+
+0.52
+
+0.47
+
+0.46
+
+0.52
+
+0.46
+
+0.46
+
+(j)
+
+Long term debt to working capital (in times)
+[Non-current borrowings including current maturities / Net
+working capital excluding current maturities]
+
+5.52
+
+8.03
+
+3.75
+
+5.52
+
+3.75
+
+3.68
+
+(k)
+
+Total debts to total assets ratio (in %)
+[(Non-current borrowings including current maturities +
+current borrowings) / Total assets]
+
+24.87%
+
+23.02%
+
+22.99%
+
+24.87%
+
+22.99%
+
+22.68%
+
+(l)
+
+Debt service coverage ratio (in times) #
+[(Profit after tax + interest expense + depreciation &
+amortisation expense + exceptional items + loss/(gain) on
+sale of fixed assets) / (Gross interest + lease payment +
+repayment of non-current borrowings excluding prepayments)]
+
+2.21
+
+2.98
+
+2.75
+
+2.21
+
+2.75
+
+2.81
+
+(m)
+
+Interest service coverage ratio (in times)
+[(Profit after tax + interest expense + depreciation &
+amortisation expense + exceptional items + loss/(gain) on
+sale of fixed assets) / Gross interest]
+
+3.09
+
+3.48
+
+5.26
+
+3.31
+
+3.65
+
+3.93
+
+(n)
+
+Current ratio (in times)
+(Current assets / Current liabilities)
+
+0.97
+
+0.91
+
+1.26
+
+0.97
+
+1.26
+
+1.13
+
+(o)
+
+Bad debts to account receivable ratio (in %)
+[Bad debts / Average trade receivables]
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(p)
+
+Current liability ratio (in %)
+[Current liabilities / Total liabilities]
+
+48.11%
+
+50.83%
+
+40.57%
+
+48.11%
+
+40.57%
+
+44.67%
+
+(q)
+
+Debtors turnover (in times) #
+[Revenue from operations / Average trade receivables]
+
+20.86
+
+20.90
+
+22.25
+
+20.86
+
+22.25
+
+19.94
+
+(r)
+
+Inventory turnover (in times) #
+[Revenue from operations / Average inventory]
+
+6.73
+
+7.30
+
+5.74
+
+6.73
+
+5.74
+
+6.04
+
+(s)
+
+Operating margin (in %)
+[(Profit before tax + depreciation & amortisation expense +
+interest expense + exceptional item - other income) /
+Revenue from operations]
+
+9.10%
+
+10.31%
+
+21.43%
+
+9.89%
+
+18.19%
+
+17.34%
+
+(t)
+
+Net profit margin (in %)
+[Profit after tax / Revenue from operations]
+
+1.30%
+
+2.46%
+
+9.81%
+
+1.94%
+
+6.15%
+
+6.16%
+
+#
+
+Based on TTM (Trailing Twelve Months)
+
+(d)
+(e)
+
+(f)
+
+Net profit after tax (Rs. Million)
+
+(g)
+
+
+NOTES:
+
+1 The Company's operation comprises one business segment - Automobile Tyres, Automobile Tubes and Automobile Flaps.
+2 The listed non-convertible debentures (NCDs) issued by the Company aggregating to Rs. 19,700 Million as on December 31, 2021, are
+secured by a pari passu first charge by way of hypothecation on movable fixed assets of the Company, both present and future (except
+stocks and book debts). Except, out of these, Rs. 5,000 Million at 8.75% which are for 10 year bullet payment have also been given
+exclusive charge on the immovable property of the Company's Registered office at Kochi. The asset cover thereof exceeds 125% of the
+principal amount of the said NCDs.
+3 The commercial papers of the Company, having face value of Rs. 2,000 Million, is outstanding as on December 31, 2021.
+4 These financial results have been prepared in accordance with the recognition and measurement principles of applicable Indian Accounting
+Standards ('Ind AS') notified under the Companies (Indian Accounting Standards) Rules, 2015, as amended, as specified in section 133 of
+the Companies Act, 2013.
+5 The Company has considered the possible effects that may result from the Covid 19 pandemic on the carrying amounts of property, plant
+and equipment, investments, inventories, receivables and other current assets. In developing the assumptions relating to the possible
+future uncertainties in the global economic conditions because of this pandemic, the management, as at the date of approval of these
+financial results, has used internal and external sources on the expected future performance of the Company. The management has
+performed sensitivity analysis on the assumptions used and based on current indicators of future economic conditions, expects that the
+carrying amount of these assets will be recovered and sufficient liquidity is available to fund the business operations for at least another 12
+months. Given the uncertainties of the pandemic, the final impact on the Company’s assets in future may differ from that estimated as at the
+date of approval of these financial results, and the Company will continue to closely monitor any material changes to future economic
+conditions.
+6 The Company had carried out an employee re-organisation exercise for its employees. The amount paid to the employees who opted for
+this scheme aggregated to Nil and Rs 12.68 Million for the quarter and nine months ended December 31, 2021, has been disclosed as an
+exceptional item.
+7 Previous period's figures have been regrouped / reclassified wherever necessary to correspond with the current period's classification /
+disclosure.
+8 The above results were reviewed by the Audit Committee on February 1, 2022 and approved by the Board of Directors at its meeting held
+on February 2, 2022.
+
+For and on behalf of the Board
+of Directors of Apollo Tyres Limited
+
+Place: Gurugram
+Date: February 2, 2022
+
+ONKAR KANWAR
+CHAIRMAN & MANAGING DIRECTOR
+
+
+
+
+
+
+
+

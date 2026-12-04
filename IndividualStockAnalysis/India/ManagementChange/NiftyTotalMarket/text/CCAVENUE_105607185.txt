@@ -1,0 +1,1167 @@
+September 01, 2023
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai - 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza,
+Bandra Kurla Complex,
+Bandra (East),
+Mumbai - 400 051
+
+Company Code No.: 539807
+
+Company Symbol: INFIBEAM
+
+Dear Sir / Madam,
+Sub: Notice of 13th Annual General Meeting and Annual Report for the F.Y. 2022‐23
+As informed vide our letter dated August 08, 2023, the 13th Annual General Meeting (“AGM”) of the Company will
+be held on Tuesday, September 26, 2023 at 11.00 a.m. (IST) through Video Conferencing / Other Audio-Visual
+Means.
+Pursuant to Regulation 34 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ("Listing
+Regulations"), please find enclosed herewith the Annual Report of the Company for the Financial Year 2022-23
+along with the Notice convening 13th Annual General Meeting (“AGM”), which is being sent to the Members of the
+Company through electronic mode, who have registered their e-mail addresses with the Depositories/Company
+in compliance with relevant circulars issued by Ministry of Corporate Affairs and the Securities and Exchange
+Board of India.
+The Annual Report 2022-23 containing the Notice of the 13th AGM is also available on the website of the
+Company at www.ia.ooo.
+The Company is pleased to provide its members the facility to exercise their right to vote on the resolutions
+proposed to be passed at the AGM by electronic means. The date and time of remote e-voting facility are as
+under:
+Sr. No.
+1
+2
+3
+4
+
+Particular
+AGM date and time
+Cut-off date for e-voting
+E-voting start time
+E-voting end time
+
+Details
+Tuesday, September 26, 2023 at 11.00 a.m.
+Tuesday, September 19, 2023
+9.00 a.m. on Friday, September 22, 2023
+5:00 p.m. on Monday, September 25, 2023
+
+Request to kindly take the same on your records.
+Thanking you,
+Yours faithfully,
+For, Infibeam Avenues Limited
+signed by
+SHYAMAL Digitally
+SHYAMAL TRIVEDI
+Date: 2023.09.01
+TRIVEDI 19:35:03 +05'30'
+Shyamal Trivedi
+Sr. Vice President & Company Secretary
+Encl.: As above
+
+INFIBEAM AVENUES LIMITED
+Regd. Office: 28th Floor, GIFT Two Building, Block No. 56, Road-5C, Zone-5, GIFT CITY, Gandhinagar,
+Taluka & District - Gandhinagar – 382 355, CIN: L64203GJ2010PLC061366
+Tel: +91 79 67772204 | Fax: +91 79 67772205 | Email: ir@ia.ooo | Website: www.ia.ooo
+
+
+Securing Trust - Ensuring Future
+Annual Report 2022-23
+
+
+Table of Contents
+
+Overview
+Securing Trust - Ensuring Future
+
+01
+
+Highlights of FY23
+
+02
+
+Key Advantages
+
+05
+
+Seamlessly Integrated
+Omnichannel Payments
+
+06
+
+The All-In-One CCAvenue Payment
+Solutions to Simplify Business Payments
+
+07
+
+Chairman’s Letter to Shareholders
+
+16
+
+Corporate Governance Standards
+and Compliance
+
+18
+
+Statutory Reports
+
+Review by the Managing Director
+
+22
+
+Strategic Framework
+
+25
+
+Fintech Universe
+
+26
+
+Merchant Centric Business Model
+
+28
+
+Bank Centric Business Model
+
+40
+
+Revenue Model
+
+42
+
+Awards
+
+44
+
+Management Disscussion
+and Analysis
+
+45
+
+Financial Statements
+
+Management Discussion & Analysis
+
+45
+
+Standalone Financial Statements 150-228
+
+Corporate Information
+
+65
+
+Consolidated Financial Statements229-315
+
+Notice
+
+66
+
+Director’s Report
+
+80
+
+
+Overview
+
+Securing Trust - Ensuring Future
+In the ever-evolving realm of digital commerce
+within India, Infibeam Avenues emerges as a
+pioneering visionary, transcending conventional
+gateways to redefine the payments landscape.
+With an unwavering dedication to innovation,
+we have meticulously curated a diverse range of
+cutting-edge payment solutions and platforms
+that empower businesses and individuals
+nationwide.
+Our transformative journey beyond gateways
+commenced with a mission to bridge the divide
+between businesses and customers. Through
+meticulous craftsmanship, we have curated
+a comprehensive suite of payment solutions
+and platforms tailored to the unique needs of
+our diverse user base. From seamless mobile
+payments to secure e-commerce gateways, our
+solutions are intricately designed to simplify
+transactions, elevate customer experiences, and
+propel business growth.
+
+Infibeam Avenues Limited
+
+1
+
+
+Highlights of FY23
+
+2
+
+Annual Report 2022-23
+
+
+Overview
+
+Significant Rise in TPV:
+
+Expansion into Australia:
+
+Infibeam Avenues witnessed a substantial
+increase in transaction processing value (TPV) in
+the digital payments business, and a doubling
+of GMV in its largest ecommerce software
+implementation, the Government eMarketplace
+(GeM). TPV grew 52% YoY to ` 4.5 trillion
+($54 billion) during FY 2023.
+
+Infibeam Avenues established its wholly-owned
+subsidiary, Infibeam Avenues Australia Pty
+Limited, to tap into Australia’s growing digital
+payment market. The unique CCAvenue TapPay
+technology, converting smartphones into POS
+machines, will play a crucial role in the expansion.
+
+Stellar Growth in Merchants:
+
+Infibeam Avenues consolidated its international
+business by transferring its subsidiaries in
+Australia, the USA, and Saudi Arabia to its UAEbased subsidiary, Vavian International Ltd. This
+move allows the company to have a focused
+strategy to tap into these regions’ growing digital
+payment markets.
+
+The company’s merchants grew 61% YoY to 9.2
+million by the end of FY 2023. The average daily
+merchant addition was approximately 9,500
+in FY 2023 vs 8,750 in FY 2022.
+Licensing Achievements:
+Infibeam Avenues received two coveted licenses
+from the Reserve Bank of India (RBI). The
+company obtained a payment aggregator license
+(in-principal approval) to operate as the payment
+aggregator, while it also secured a perpetual
+license to operate as a Bharat BillPay Operating
+Unit (BBPOU) for bill payments.
+Launch of CCAvenue TapPay:
+Infibeam Avenues launched CCAvenue TapPay, an
+advanced omni-channel payment solution that
+can replace expensive, bulky and less portable,
+card-swiping POS machines with a smartphonebased app. The app received over 150,000
+downloads within six months of launch. This
+accelerated to over 300,000 by the end of June
+2023. The company aims to reach one million
+downloads by the end of FY24.
+Processing Central Bank Digital Currency
+(CBDC) Transactions:
+
+Consolidation of International Operations:
+
+Strategic Investments and Partnerships:
+Infibeam Avenues made strategic investment
+in software startup Vishko22 to develop
+omnichannel enterprise software products and
+services and partnered with Riyad Bank in Saudi
+Arabia and Oman’s Bank Dhofar SAOG to expand
+its digital payment services in GCC.
+Recognition and Awards:
+CCAvenue and Infibeam Avenues received several
+accolades and recognition, including being
+recognised as a Superbrand, winning awards
+for best use of technology and innovation, and
+receiving the Excellence in Technology award.
+Dividend Announcement:
+Infibeam Avenues announced a dividend of 5%
+to its shareholders, for the third year in a row,
+reflecting the company’s financial strength and
+commitment to rewarding its investors.
+
+CCAvenue became India’s first payment gateway
+player to process CBDC transactions for online
+retail merchants, further cementing its position as
+an innovative player in the digital payments.
+
+Infibeam Avenues Limited
+
+3
+
+
+Key Highlights of the Company
+
+INDIA’S
+FIRST
+
+4,447
+
+`
+
+ Listed fintech company
+ Retail Payment Aggregator
+ Enterprise e-Commerce Software Platform
+
+billion
+
+Total TPV (+ 52%)
+
+2,432
+
+`
+
+billion
+
+19,623
+
+`
+
+million
+
+Gross Revenue (+ 52%)
+
+3,284
+
+million
+
+Number of transactions (+ 21%)
+
+Total Payments TPV (+ 31%)
+
+`
+
+360
+
+million
+
+2,011
+
+`
+
+billion
+
+17,932
+
+million
+
+Payments Revenue (+ 58%)
+
+1,796
+
+`
+
+million merchants
+
+~9,500 avg. daily addition
+
+118
+
+`
+
+million
+
+1,691
+
+`
+
+1,363
+
+`
+
+EBITDA (+ 24%)
+
+PAT (+ 63%)
+
+55
+
+42
+
+713
+
+EBITDA as a % of Net Revenue
+
+%
+
+PAT as a % of Net Revenue
+
+Employees
+
+Net Revenue = Gross Revenue less Operating expenses (payment processing charges)
+
+4
+
+Annual Report 2022-23
+
+million
+
+Platforms Revenue (+ 6%)
+
+Net Revenue (+ 27%)
+
+%
+
+million
+
+BillAvenue Volume (+ 39%)
+
+GeM GMV (+ 88%)
+
+`
+
+9.2
+
+million
+
+
+Overview
+
+Key Advantages
+BUSINESS MODEL ADVANTAGE
+
+
+Agile and scalable fintech business
+model encompassing B2B omnichannel
+Digital Payments solutions (Payments),
+enterprise eCommerce Software Platforms
+(Platforms) and Lending solutions.
+
+
+
+Comprehensive merchant-centric and
+bank-centric approach
+
+
+
+Pan India presence with a digital inclusive
+approach
+
+
+
+Expanding across fintech ecosystem
+organically and inorganically.
+
+PRODUCT ADVANTAGES
+
+
+Comprehensive fintech portofolio
+covering full-stack payments and
+ecommerce platforms
+
+
+
+Product development organically as well
+as through inorganic acquisitions
+
+
+
+Brand equity developed through 20
+years of operations
+
+
+
+Fintech R&D backed by a team of 400+
+fintech experts.
+
+FINANCIAL ADVANTAGES
+
+
+Proven track record of consistent
+profitability
+
+
+
+5-year TPV CAGR of 74% to ` 4,447 billion
+in FY23 from ` 278 billion in FY18
+
+
+
+63% PAT growth in FY22
+
+
+
+Consistent improvement in core
+business’ RoE, RoCE and RoA
+
+
+
+Strong operating & free cash flows
+
+
+
+Zero debt
+
+LOCAL & GLOBAL ADVANTAGES
+
+
+Pan India presence
+
+
+
+Increasing presence in GCC
+
+
+
+Launching soon in USA, Australia
+
+
+
+Will expand in multiple countries in the
+next 3-5 years
+
+
+
+Targeting 12%-15% international
+contribution to Payment’s Net Revenue
+by FY28
+
+TECH & INFRASTRUCTURE CAPABILITIES
+Data Center Infrastructure segment includes state-of-the-art Tier III data center built in collaboration
+with Schneider and IBM at GIFT City, Gandhinagar. The centre has received Tier-III design certification
+from Uptime Institute and is built on resilient and high-speed processors. The Company will run the
+captive workload through this data centre and will also open additional capacity as public cloud with the
+following services: Infrastructure-as-a-Service (IaaS), Platform-as-a-Service (PaaS) (blockchain platform,
+e-commerce platform), Database-as-a-Service (DBaaS). The data centre business will offer storage as
+well as compute services. It will also provide domain infrastructure services under our ‘.OOO’ generic
+top-level domain (gTLD) and will also run our advertisement platform frameworks. This centre houses
+the first IBM LinuxONE in India to run public cloud services and is the first production-ready blockchain
+platform in India running on HyperLedger.
+
+Infibeam Avenues Limited
+
+5
+
+
+Seamlessly Integrated
+Omnichannel Payments
+In an era where consumer expectations are evolving
+at an unprecedented pace, the quest for a seamless
+integration between physical and digital realms
+has become paramount. Consumers today seek
+a harmonious experience that transcends the
+boundaries of traditional and online transactions.
+Enter the realm of omnichannel payments, a
+dynamic solution that bridges this gap by offering
+a unified, frictionless experience across various
+touchpoints. Whether it’s starting a purchase
+online and completing it in-store, or vice versa,
+omnichannel payments enable customers to
+navigate effortlessly between different platforms
+while enjoying consistent convenience and security.
+This convergence caters to modern shopping
+habits and deepens brand engagement, fostering
+loyalty through a holistic, user-centric approach that
+seamlessly melds the tangible and virtual dimensions
+of commerce.
+
+The Company, for this purpose, launched the world’s
+most advanced omnichannel payment app in July
+2022, with multiple ways of accepting payments and
+featuring India’s first pin-on-glass SoftPOS solution
+– CCAvenue TapPay. The contactless technology,
+an all-in-one mobile app, can turn smartphones
+into payment terminals that also give instant
+audio confirmation of payment receipt without
+any additional hardware, making it a no-/low-cost
+payment acceptance mechanism.
+RBI data reveals that more than 80 million credit card
+holders spent more than ₹ 1 trillion in each month
+of the financial year 2022-23, which has never been
+experienced before. The contribution of Credit and
+Debit cards spend between eCommerce (online) and
+POS (offline) in FY23 has remained almost equal at
+50%. And this contribution in first quarter of 202324 has remained in the same range, based on the
+Payment System Indicators data, released by RBI.
+
+The Company is entering offline to increase Digital Payments market share
+Almost equal contribution between PoS
+and Ecommerce in Card spends
+
+Credit and Debit card spends in FY24 is estimated to
+grow 15% YoY
+
+Years
+
+POS
+
+ECOMMERCE
+
+Years
+
+CC
+
+DC
+
+Total (` billion)
+
+FY201
+
+49%
+
+51%
+
+FY20
+
+51%
+
+49%
+
+1,435
+
+FY21
+
+44%
+
+56%
+
+FY21
+
+49%
+
+51%
+
+1,291
+
+FY22
+
+49%
+
+51%
+
+FY22
+
+57%
+
+43%
+
+1,703
+
+FY23
+
+48%
+
+52%
+
+FY23
+
+67%
+
+33%
+
+2,154
+
+FY242
+
+45%
+
+55%
+
+FY243
+
+67%
+
+33%
+
+2,477
+
+RBI’s Five months Payment System Indicators data
+RBI’s Q1 FY24 Payment System Indicators data
+3
+Extrapolated based on RBI’s Q1 FY24 Payment System Indicators data
+1
+2
+
+The company, in the last 20+ years of operational history, had no presence in offline. After a very successful
+two-decade journey in online payments and software platforms, the company is now entering offline digital
+payments for the connected consumers of tomorrow, presenting multiple opportunities for the company
+through its diverse portfolio of payments, platforms and lending solutions for the business community.
+The company has received an overwhelming response for its TapPay since launch. The number of merchants
+having CCAvenue TapPay on their mobile phones reached 150,000 by the end of March 2023, fifty thousand
+more than the targeted number. Also, by the end of June 2023, this number double to 300,000.
+The company also plans to take this product to international markets, starting with UAE, followed by other GCC
+markets and then various other international locations where the company will launch payments business.
+6
+
+Annual Report 2022-23
+
+
+Overview
+
+The All-In-One CCAvenue Payment
+Solutions to Simplify Business
+Payments
+
+India’s First Certified PinOn-Glass Solution
+
+Instant QR Code-based
+Payments
+
+
+
+Transforms merchants
+smartphone into a
+PoS terminal to accept
+contactless payments
+
+
+
+Offers secure and
+contactless payments
+with CCAvenue QR, UPI
+QR or Bharat QR codes
+
+
+
+Customers can tap their
+cards on merchant’s or
+their own NFC-enabled
+mobile phone
+
+
+
+Smartphone users can
+scan the code to pay
+conveniently via any
+UPI enabled app
+
+
+
+Frictionless In-App
+Transactions
+
+
+Provides seamless,
+secure and enhanced inapp payment experience
+to customers with
+CCAvenue’s mobile SDKs
+
+
+
+Facilitates smooth and
+easy integration of
+company’s payment
+solutions directly into
+business’ iOS or Android
+app
+
+First Indian Pin-OnGlass solution certified
+by Visa, MasterCard
+and RuPay that securely
+accepts transactions
+over ₹ 5000 - a
+complete game changer
+for big-ticket businesses
+Highly Secure Online
+Transactions
+
+
+Convenient IVRS-based
+Payments
+
+
+Allows to collect
+payments securely
+over the phone; does
+not require internet
+
+
+
+Provides swift and
+cost-effective means of
+payment acceptance
+
+
+
+Largest bouquet
+with multicurrency
+capability to accept
+payments in real-time
+on merchant’s website
+Comprehensive
+payment stack
+including all the major
+credit/debit cards,
+net banking, EMI, UPI,
+mobile wallets and
+more
+
+Custom Payment Links
+
+
+Allows selling online
+without a website via
+easy to use payment
+links
+
+
+
+Merchants can share
+links with customers
+via email, SMS or social
+media networks
+
+Infibeam Avenues Limited
+
+7
+
+
+Among the Leading
+Financial Technology Companies
+in India
+About Us
+Infibeam Avenues Limited (“Infibeam”) is
+among the leading financial technology
+(“Fintech”) companies in India offering digital
+infrastructure comprising omnichannel
+digital payment solutions (“Payments”), and
+Enterprise Software Platforms (“Platforms”)
+to merchants, institutions, enterprises
+and corporates. The company also offers
+merchants and banks lending solutions
+(“Finance”). Beyond its pan India presence,
+the company has footprints in GCC (UAE,
+Saudi Arabia, Oman) and USA. The Company
+has recently planned expansion in Australia.
+The company’s Digital Payment portfolio
+consists of payment acquiring (online
+and offline through a SoftPoS), payment
+
+issuance and remittances, and relevant
+infrastructure.
+The company processes online transactions
+for merchants across various industries
+in various sectors both in India and
+abroad. The company offers eCommerce
+marketplace infrastructure through a SaaS
+model to large enterprises with 3P capability
+under the Software Platforms business. The
+Company also offers various value-added
+web-based services to merchants under
+Payments and Platforms businesses. The
+company has launched lending solutions
+where it offers early settlement to payment
+merchants and will soon offer working
+capital loans and bill/invoice discounting
+from lending partners through its AI/ML
+based lending platform.
+
+IAL ONE-STOP-SHOP FOR MERCHANTS DIGITAL BUSINESS NEEDS
+Comprehensive bank grade technology solutions for merchants to do business online
+Payments Acquiring Infrastructure
+
+Growth
+
+Online Payments Gateway
+
+For Retail
+
+For Corporates
+
+For Banks
+
+CCAvenue Mobile App
+
+CCAvenue B2Biz
+
+CCAvenue PG Services
+
+Growth
+
+Platforms Infrastructure
+Large Enterprises
+
+Billers & Agents
+
+Hotels
+
+Merchants & Lenders
+
+Investments to Build Payment Ecosystem
+Growth
+
+8
+
+Go Payments
+Issuance + Domestic Remittance +
+Assisted Services
+
+Annual Report 2022-23
+
+Fable Fintech
+International Remittance
+
+NUE
+Payment Network
+
+
+Overview
+
+Our Global Footprints
+2020
+Forayed into the United States of
+America, one of the world’s largest
+digital payments market by revenue.
+The company will offer its vast
+araray of digital payment solutions
+to web and mobile-based small
+and medium enterprises (SME)
+largely operating in the online retail,
+education, hospitality and travel and
+tourism industry, apart from other
+industry verticals.
+
+2013
+Forayed into United Arab Emirates (UAE)
+through BuildaBazaar platform, to become one
+of the first Indian e-commerce player to go
+overseas
+
+2018
+Launched CCAvenue payments in UAE in 2018
+
+2020
+
+2019
+In August 2019,
+Infibeam Avenues
+partnered with Riyad
+Bank for digital
+payments solution and
+with this the company
+has made early inroads
+into Saudi Arabia’s digital
+payment space
+
+Infibeam Avenues
+collaborated with Bank
+Muscat, a largest financial
+services provider in the
+Sultanate of Oman.
+Infibeam Avenues also
+partnered with Bank Dhofar,
+Oman’s second largest
+financial services provider.
+Bank Dhofar SAOG to offer
+CCAvenue Payment Gateway
+Service to process online
+card transactions of various
+payment networks for Bank
+Dhofar SAOG and help the
+bank to authorise online
+payment for its customers.
+
+2022
+
+The company forayed into
+the Australian market to
+focus on online digital
+payments to operate as
+a payment processor, to
+provide services for Mobile
+Point of Sale (mPOS), Near
+Field Communication
+(NFC) and contactless card
+technology in the area of
+online payments and noncash transactions.
+
+Infibeam Avenues Limited
+
+9
+
+
+Pioneering Digital Payments,
+eCommerce Solutions,
+and Reaching Significant
+Milestones
+
+2000-2005
+
+2006-2010
+
+ India’s first retail PG, CCAvenue
+
+ First Indian PG to achieve
+PCI-DSS compliance
+
+ First PSP to provide net banking
+payment option
+ First to offer Invoice payments
+ First to go live with Verified By Visa
+& MasterCard SecureCode
+
+10
+
+Annual Report 2022-23
+
+ First to become a MasterCard
+Member Service Provider.
+ First to be certified by AmEx for
+global currency processing
+ Launched India’s first ecommerce
+techology platform for enterprise
+
+
+Overview
+
+2016-2020
+
+2011-2015
+
+2021-2023
+
+ first fintech to get listed on NSE
+and BSE
+
+ First online RuPay debit card
+transaction through CCAvenue
+
+ First RBI licensed optg unit to
+onboard billers & agents
+
+ First to offer Payments for social
+media platforms
+
+ Went Live with a large
+conglomerate to offer Platform &
+Payment
+
+ Exclusive contract with GeM
+
+ Launched cross-border payments
+platform; also used by 9 of India’s
+top 10 private banks
+
+ launched B2B payments
+ Launched payments in UAE, Saudi
+Arabia, Oman, USA
+
+ Launched payments in Australia
+ Offered card tokenisation in India
+for the safety of consumers’ data
+ Launched India’s first
+Pin-on-Glass solution targeting
+offline payments
+
+Infibeam Avenues Limited
+
+11
+
+
+Key Performance Indicators (Consolidated)
+Transaction Processing Value (TPV) (` in Billion)
+
+Transaction Volume
+
+(Million)
+
+FY23
+
+4,447
+
+FY23
+
+360
+
+FY22
+
+2,929
+
+FY22
+
+299
+
+FY21
+
+1,394
+
+FY21
+
+182
+
+FY20
+
+879
+
+FY20
+
+157
+
+Gross Revenue
+
+(` in Million)
+
+Net Revenue2
+
+(` in Million)
+
+FY23
+
+19,623
+
+FY23
+
+3,284
+
+FY22
+
+12,939
+
+FY22
+
+2,594
+
+FY21
+
+6,760
+
+FY21
+
+2,333
+
+FY20
+
+6,327
+
+FY20
+
+2,363
+
+EBITDA
+
+(` in Million)
+
+EBITDA margin on Net Revenue
+
+(%)
+
+FY23
+
+1,796
+
+FY23
+
+55%
+
+FY22
+
+1,450
+
+FY22
+
+56%
+
+FY21
+
+1,419
+
+FY21
+
+61%
+
+FY20
+
+1,512
+
+FY20
+
+64%
+
+12
+
+Annual Report 2022-23
+
+

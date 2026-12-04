@@ -1,0 +1,44 @@
+To,
+Listing Compliance Department,
+The National Stock Exchange of India Ltd.,
+(Through NEAPS)
+Symbol: EMIL
+Series: EQ
+ISIN: INE02YR01019
+
+Listing Compliance Department
+BSE Limited
+(Through BSE Listing Centre)
+Scrip Code: 543626
+
+Dear Sir/Madam,
+Sub: Regulation 30 read with Schedule III Part B of SEBI (LODR) Regulations, 2015.
+Pursuant to regulation 30 of the SEBI (LODR) 2015, Mr. Pavan Kumar Bajaj, Promoter of the
+Company has gifted 38,47,488 equity shares of the Company having face value Rs.10/- each to
+his daughter Ms. Isha Kalra, a member of the promoter group.
+We request that you kindly take the above information on record.
+Thanking You,
+For and on behalf of Electronics Mart India Limited
+
+RAJIV
+KUMAR
+
+Digitally signed by RAJIV KUMAR
+DN: c=IN, st=Telangana,
+2.5.4.20=603607f0553c6d4ca2fd3b4aaa03896c37
+ea7a9a30c9403b9221879aeae598cd,
+postalCode=500019, street=Nallagandla ,
+Lingampalli , Kv Rangareddy,
+pseudonym=a93aaacfd4f74273b1a8ec336dec75
+98,
+serialNumber=47b922c7bccc7032e4786af83016c
+952ee7c8ee416f0cdb4b8c49cdbf950dac2,
+o=Personal, cn=RAJIV KUMAR
+Date: 2024.02.17 18:24:00 +05'30'
+
+Rajiv Kumar
+Company Secretary and Compliance Officer
+Date: 17th February 2024
+Place: Hyderabad
+
+

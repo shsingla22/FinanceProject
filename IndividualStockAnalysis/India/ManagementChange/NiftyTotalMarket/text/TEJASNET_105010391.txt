@@ -1,0 +1,637 @@
+July 27, 2021
+The Secretary
+National Stock Exchange of India Ltd
+Exchange Plaza, C/1, Block G,
+Bandra Kurla Complex, Bandra (East)
+Mumbai – 400 051
+NSE Symbol: TEJASNET
+
+The Secretary
+BSE Limited
+P J Towers, Dalal Street,
+Fort, Mumbai – 400 001
+BSE Scrip Code: 540595
+
+Dear Sir/Madam,
+Re: Transcripts - Tejas Networks Limited Q1 FY22 Earnings Conference Call
+Please find enclosed the transcripts of the Q1 FY22 Earnings Conference Call held on
+July 21, 2021.
+This is for your kind information and record.
+Thanking you,
+Yours sincerely
+For Tejas Networks Limited
+
+N R Ravikrishnan
+General Counsel, Chief Compliance Officer
+& Company Secretary
+
+
+“Tejas Networks Limited
+Q1 FY2022 Earnings Conference Call”
+July 21, 2021
+
+ANALYST:
+
+MR. BHUPENDRA TIWARY - ICCI SECURITIES LIMITED
+
+MANAGEMENT: MR. SANJAY NAYAK – CHIEF EXECUTIVE OFFICER &
+MANAGING DIRECTOR - TEJAS NETWORKS LIMITED
+MR. ARNOB ROY – CHIEF OPERATING OFFICER &
+WHOLETIME DIRECTOR - TEJAS NETWORKS LIMITED
+MR. VENKATESH GADIYAR – CHIEF FINANCIAL
+OFFICER - TEJAS NETWORKS LIMITED
+DR. KUMAR N. SIVARAJAN – CHIEF TECHNOLOGY
+OFFICER - TEJAS NETWORKS LIMITED
+
+
+Tejas Networks Limited
+July 21, 2021
+
+Moderator:
+
+Ladies and gentlemen, good day and welcome to Q1 FY2022 Earnings Conference Call of
+Tejas Network, hosted by ICICI Securities Limited. As a reminder, all participant lines' will
+be in the listen-only mode and there will be an opportunity for you to ask questions after the
+presentation concludes. Should you need assistance during the conference call, please signal
+an operator by pressing “*” then “0” on your touchtone phone. Please note that this
+conference is being recorded. I now hand the conference over to Mr. Bhupendra Tiwary
+from ICICI Securities Limited. Thank you and over to you Sir!
+
+Bhupendra Tiwary:
+
+Good evening everyone. On behalf of ICICI Securities, we welcome you to Q1 FY2022
+results conference call of Tejas Networks Limited. From the management, we have Mr.
+Sanjay Nayak, who is CEO and Managing Director; Mr. Arnob Roy, who is COO and
+Wholetime Director; Mr. Venkatesh Gadiyar, CFO and Dr. Kumar N. Sivarajan, who is
+Chief Technology Officer. We will begin with the opening commentary by the management
+post which will have the question and answer session. Without much ado, I will hand over
+to the management. Over to you Sanjay! Thank you.
+
+Sanjay Nayak:
+
+Thank you Bhupendra, and good evening everybody. This is Sanjay Nayak and thank you
+for joining the earnings call. We had uploaded our earnings presentation on our website, I
+hope, you had a chance to download it or look at it because we would be following the flow
+from that presentation.
+I am on the first slide, which talks about the Q1 FY2022 updates. On the financial side, our
+net revenues were of 144.3 Crores, which was a year-on-year increase of 86%
+corresponding to last year. Our PBT was 8.3 Crores versus the loss of 9.8 Crores last year,
+we actually had fairly good bookings and our order book has increased to 701 Crores and
+the majority of the new orders actually came from India Private and international. Our
+cash and cash equivalents decreased to 312 Crores and Venkatesh would explain in a short
+while on that side.
+In terms of the sales update, the India government business was slow as I mentioned earlier,
+and even in terms of new bookings. So while we have won a whole bunch of tenders those
+orders have not yet happened and because of the COVID restrictions in Q1 in large parts of
+India some of those projects have not been executed as yet. We are also participating with
+our new wireless product, which is the 4G base station, in the BSNL tender. We are
+currently at the proof of concept stage where our products are being fielded by multiple
+system integration partners who would be using our base stations and radio product for the
+entire solution, that trial has started and expected to continue for the next four months.
+
+Page 2 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+On the India Private side we have seen a fairly strong revenue growth, 101% year-on-year,
+and in addition the order book was also fairly healthy in terms of the new orders that we got
+from the India Private segment. A lot of this was really based on the new application wins
+that we won last fiscal year both on the GPON products which is fiber to the home, as well
+as the backbone capacity expansion based on the DWDM and OTN products, which are
+used in the metro networks for all the tier one operators.
+On the international side, the growth momentum continues from last year and again we had
+82% year-on-year growth and on our overall basis international was 52% of our total
+revenues which is a higher percentage compared to last year when on an annualized basis
+international was 40% of total. We also got six new customer wins, two in Asia, two in
+Africa and two in America.
+On the supply chain side, I am sure a lot of you have been reading about the global shortage
+and constraints in the semiconductor industry. We got an early indication at the beginning
+of this calendar year and we have been managing the challenges of this current situation by
+placing advance component orders with all our critical suppliers for long lead-time items
+and making sure that we can secure our next quarter requirements.
+Of course, this did require a little bit of committing additional cash which is part of the
+reason for our work-in-capital to be higher and the cash positions to be lower. Secondly
+there has also been a little bit of cost increase by certain suppliers, but luckily for us
+because the international business was more than half of our revenues we were able to
+absorb most of those cost increases because of higher realization internationally and as a
+result our growth margins have almost been at a steady state level, that is kind of the quick
+summary of the health of the business.
+I would now request Venkatesh to go through the next few slides on finance and then I will
+come back and give a deeper commentary on the sales and the business on an overall basis.
+Venkatesh Gadiyar:
+
+Thank you Sanjay. Good evening everyone. You are on the financial update slide. Before I
+begin commenting on this, I would like to inform you that Q1 of FY2021 was an exception
+due to COVID-19 and a year-on-year comparison should be viewed accordingly.
+The net revenues for the quarter Q1 FY2022, was the 144.3 Crores. We saw a year-on-year
+increase of 86.4%. In this quarter, we had just a breakeven in terms of our EBIT which was
+1.2 Crores for the quarter. On a PBT level we had 8.3 Crores and on a PAT basis we have
+7.6 Crores and the basic EPS was 0.81 paisa per share.
+
+Page 3 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+We are on our key financial indicators; we had a net cash outflow from our operating cash
+flow of 32 Crores and the networth has been increased to 1146 Crores. Inventory was
+decreased to 201 Crores by means of decrease on a quarter-on-quarter basis by 13 Crores
+while our focus is to consume the inventory on a quarter-on-quarter basis; however, due to
+the global semiconductor shortage, we are stocking up long lead components to avoid any
+supply chain disruptions that is one of the reasons, we have to make the payment to some of
+the vendors in advance or on time to secure our inventory on time.
+Second thing our trade receivable has increased to 447 Crores which saw an increase of 33
+Crores on a last quarter and two things; one, is the delayed payments from our few
+customers due to the COVID lockdown and second one, the payments received from BSNL
+was coming in a slow pace. During the quarter we had collected about 15 Crores from the
+BSNL and we do expect to collect something more in the coming quarters.
+The working capital was increased by 55 Crores in this quarter primarily due to higher
+payments to the component suppliers coupled with the delayed collections from the few
+customers which has resulted in the higher working capital and we do expect to normalize
+the working capital over the next few quarters. Of course, the combination of both the
+delayed payment and the higher payments to the vendor has resulted in the cash outflow,
+has resulted in 52 Crores of decrease in the cash and cash equivalent. As of June 30, 2021
+our cash position was around 312 Crores and we have continued to be a debt-free company
+and we have a strong balance sheet which can support the growth of our future goals.
+Now I will hand over to Sanjay.
+Sanjay Nayak:
+
+Thank you Venkatesh for giving the financial update. I am on the next slide in terms of
+revenues by segments. This chart on the left hand side is our annualized revenues by the
+three categories that we track which is India Government, India Private and International
+and on the chart on the right-hand side are the corresponding numbers for Q1 of this year.
+As you can see that International contributed around 52% of the total revenues, India
+Private contributed around 35% and India Government was 13% of total. So if you really
+see on the whole the run-rate business was really 87% of total in Q1 and on an annualized
+basis if I were to look at the corresponding quarter last year it is around 89.3% growth.
+The India Government business was slow as I mentioned earlier because the project
+execution although we have lots of orders the project execution on the ground was
+definitely impacted by the COVID situation. In terms of the new orders that we got in Q1, a
+majority of them, around 95% of the new orders that we got in Q1, were from Private and
+
+Page 4 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+International and only 5% came from the Government. Although we have won a whole
+bunch of government tenders where we are L1 those orders should come in terms of
+purchase orders to us during the current quarter.
+Overall, I could say that we had targeted to make our run-rate business a lot more robust
+and lot more predictable and we are continuing to head in that direction and the Indian
+government business will of course be lumpy in nature and as and when the tenders come
+and we continue to get orders we should be able to execute that effectively as well.
+Going down a little bit further in terms of the situation in India let me start off with the
+government again on an overall basis. One thing which is a new product that we have not
+spoken earlier is the 4G Wireless Radio Access Network which is commonly called the 4G
+base station. So we have been investing in that technology for last many years and that
+product is being positioned as a part of a fully Indian solution where all aspects of the
+solution hardware, software, etc., from access to the core are Indian. For the BSNL’s 4G
+tender, the proof of concept testing is underway so two system integration partners have bid
+our products in that tender for more than the total value of the tenders is going to be fairly
+large.
+Second item you would have read in the newspapers even today morning that government
+has approved additional budget of 19000 plus Crores for extending BharatNet to villages as
+a part of the BharatNet Phase 3 program under a public private partnership program. The
+global tender has been released today. Again, we believe we should have a significant play
+as and when these things come to the execution stage and these would be executed by
+telecom operators or other service providers who would potentially be executing this project
+and then buying the equipment of the kind that we do.
+The third is that in addition to building the wireless portion of the 4G network, BSNL also
+has to upgrade its optical backbone and access networks which requires wireline products of
+the type that we have. There will be fairly large value tenders, which are likely to be issued
+by BSNL in the second half of this year, for building higher capacity networks to backhaul
+traffic from their wireless networks. So considering all of these opportunities together there
+is a fairly large volume of business available from BSNL this year. Of course all of that
+would be under the Make in India program.
+Second bullet I want to talk about is all the initiatives with respect to Atmanirbhar Bharat
+and how they affect our company. So we have submitted the performance linked incentive
+application the PLI application for telecom and networking equipment category as was
+required by end of June. They would be shortlisting the companies and announcing them
+
+Page 5 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+sometime in the month of August. We do believe that our application meets the required
+requirements and we would look forward to how that pans out in terms of approval.
+The second regulation which has come into play from June 15, 2021 where Government of
+India has mandated that only secured telecom equipment can be deployed in any network
+whether public or private or cable or ISP or any kind and every company has to apply under
+the National Security Secretariat. We already applied for our products and we believe that
+our product should be approved as secured telecom product whereas products from certain
+countries probably will not be getting that green signal.
+On the critical infrastructure segment, this is a part of our business which is seeing lots of
+tenders and it is almost a run-rate business. So there has been again like in previous quarters
+lots of tender wins in Q1 and we should be expecting orders from that. In addition, RailTel
+and PowerGrid do have a few large tenders that are on the anvil which should be tendered
+in Q2 or Q3. Again these are under the Make in India program and they are our
+longstanding customers. Thus we believe that if you take the entire India government as a
+funnel, there are significant business opportunities which are available to us and likely to
+fructify as the year progresses. Some of these will be executed this financial year and a lot
+of that given where we are could be for next financial year.
+In terms of the India Private this has been a sector that we have been very happy about in
+terms of the progress that we have been making over the last few quarters. In the previous
+quarters we have been announcing different application wins that is fiber to the home, metro
+capacity expansion and all of these with tier one operators and as a part of their mainline
+network requirements. So we are very happy to say that some of that has started to flow in
+the form of business. The metro capacity expansion projects have started to give us good
+order inflow as well as the revenues and this is for both 4G expansion as well as in
+preparation for 5G in the future.
+The fiber to the home rollouts which is another set of applications where we have been
+selected by all the major operators that has still been slow in terms of our own revenues and
+our own integration into their systems but we do expect that we are at the tail-end of that
+process now and starting from second half we should start seeing increased order flow from
+the FTTF and the GPON applications from the two major operators that we have.
+There is another business that we have started in this quarter that which I think I mentioned
+in the earlier earnings call that a lot of the fiber to the home rollouts or home broadband has
+been given by smaller ISPs and there are more than 100 such ISPs in the country. We can
+call them tier 2 or tier 3 ISPs which are local operators, some of them are cable operators
+
+Page 6 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+who are morphing into Internet service providers, but they also are now buying GPON
+equipment to offer broadband service to their customers. So we are attacking that market
+which is about as big as the other two telcos if you take the whole market in India it would
+be divided between the two large telcos taking around 65% and maybe around 30% of the
+market would be with the smaller guys. So we are targeting those as well using a channel
+approach so rather than going to each and every one of them directly we are appointing
+distribution channels, system integrators who are in a local state wise and region wise
+specialists in these kinds of things. The first set of distributors have been signed they have
+started to give us initial orders and we do expect that this part will also become almost a
+run-rate business going forward and it can be a fairly good business for us. Overall, I would
+say that India Private possibly could be one of the fastest growing segments among the
+three segments of our business during the year.
+Coming back to the next slide on the International again we have four regions that we are
+focusing on. Africa and Middle East region is the one which did extremely well last year
+and it is continuing to do well this year, if indication of new order flows and the revenues
+for quarter one is any indicator. We continue to see a lot more repeat business from our
+existing tier one customers for our WDM products with 100G/200G support for their high
+capacity backbone networks so we are doing extremely well there. Basically what is
+happening in Africa is that all the major carriers are upgrading their network capacities to
+address the higher bandwidth demand from web scale companies who are setting up large
+data centers in Africa and also for their impending 5G rollouts.
+Clearly because of the geopolitical concerns they are diversifying their customer base and
+there is a requirement for many of them, especially if the end customer is a US company, to
+give them bandwidth on trusted equipment. So overall I would say Africa is continuing to
+do very well and we expect this year will be a good year for Africa as well.
+South and Southeast Asia once again has been a territory that we have been operating in for
+a while and we had good success last year. Our fixed wireless access product, for which we
+had won a large network last year, and fiber to the home product for broadband rollouts are
+again the applications where we are doing well and continue to see good traction from this
+region and we expect decent growth this year in this segment as well.
+Americas was a region that did not deliver us the expected results last year; however, we are
+continuing to focus and have been investing into the region with a direct sales force team. I
+am happy to say that we are starting to see that region turning the corner. So we started to
+get some good orders initially. We have also seen some initial success I would say, not
+large success yet. In terms of fiber to the home rollout in rural carriers who are using the
+
+Page 7 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+very large amount of US government funding available for rural broadband rollouts it is
+tens of billions of dollars of funding which is available and we have started to get a little bit
+of success in that market.
+Mexico did not perform up to the mark last year but this year we see the business
+momentum picking up and overall I expect that in terms of the revenue impact America
+should see a decent revenue contribution during the second half of the year.
+Europe and CIS countries we started late last year in terms of hiring some local sales people
+both in Europe as well as in Russia so they have started to do a good amount of branding
+and positioning of the company's products among multiple operators. So I would still say
+that we are in a business development mode although we have responded to a lot of RFPs
+and there are pretty decent sales engagements primarily again for FTTH and DWDM
+products. So I would again expect that Europe and CIS meaningfully should start
+contributing in the second half of the year.
+Overall, if I were to look at the International we had good growth in the last financial year
+and if the Q1 is an indication of things, we expect to continue on a similar growth
+momentum in the current year as well. Of course, with a larger revenue base the numbers
+will get moderated to some extent but at least from a growth and directional angle we do see
+positive signs on the international side as well.
+The next slide is just a recap of the applications where we are winning just to make sure that
+everything that I said is seen in the right context. So on the access side now we have two
+sets of products; one, is the wireline product which is the GPON and the Carrier Ethernet
+and other products in that same category. With the launch of our LTE base station, which is
+a 4G product which will in future be upgraded to 5G as well, now we also have a wireless
+broadband play in that segment of the business and that basically opens up a relatively large
+market opportunity for us as well. The BSNL tender is one large such opportunity that we
+are working on and we are going to be closely monitoring how that proof of concept and
+everything else goes.
+On the metro side, there is a strong demand for capacity expansion on 100G, 200G, 400G
+and 600G DWDM technologies. This is pretty much state-of-the-art in terms of the speeds
+compared to anybody else in the world we are again very happy to say that this has been the
+growth driver in Q1 both within India as well as outside of India in terms of private
+operators and large carriers who are now trusting our products in expanding their metro
+networks. Metro expansion is really a big area with a lot of growth potential. Also with 5G
+coming in and driving a lot more bandwidth, metro networks have to be upgraded to very
+
+Page 8 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+high capacities and we are well designed into that segment of the business especially with
+DWDM as well as OTN technologies.
+OTN technology again just for simplifying it for many of you is a low latency technology
+and for 5G you need low latency networks. I would say we have a fairly strong portfolio of
+OTN products which is again helping us win in many tier one customers both in India and
+outside.
+The last part is really the critical infrastructure which is the switches, routers as well as the
+transport and other elements that companies like rail, oil, power, gas, smart cities,
+surveillance and all of those things need and that again is another segment where we have
+been doing quite well. Of course, the last segment is more security sensitive so there are
+many Make in India and security sensitive tenders where we do get a significant benefit as
+an Indian company.
+Overall, we continue to focus on R&D and if you see our investments on an absolute basis
+last year, year before or even this year we continue to believe that it is important for us to
+make sure that our products stay competitive and we are relevant to our customers on the
+basis of our technology strengths rather than just being there because of our incumbency.
+So we are generally continuing to get ahead in the game and many other technology areas
+not just for India but for any other market in the world.
+I am coming now to the last slide just summarizing and then we will open it up for
+questions and answers. Really in summary I would say we are on track so last year was a
+good growth year but we must acknowledge that we are not yet there in terms of where our
+revenues were two-three years back and our first target is to head in that direction. I would
+say we are heading in the right direction with a solid financial performance in Q1. We had
+good revenue growth from run-rate customers which is important because the previous
+cycle of our growth was built on a lot of government business, which is good business
+which we will of course take when it comes, but our foundation of the run-rate customers
+now is rock solid and we feel that that is a direction which makes the company a little bit
+more predictable in terms of financial outcomes.
+The new order inflow continues to be good, so while we had good growth in terms of
+revenues I think we have actually got a better growth in terms of order book as well as new
+customer wins so we actually are optimistic about continuing to win a lot more business,
+from existing customers and of course from new customers as well.
+
+Page 9 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+Our focus on International business is yielding positive results so if you see over the last
+four, five, six, quarters continually now we have built up a good base for international. In
+fact this quarter international was more than around 52% of total which gives us a sense of
+geographical diversification so that we do not again get into a situation where
+overdependence on India caused a little bit of a turbulence in our numbers. And of course in
+India, which is going to be one of the most hotly contested and a large growth market for all
+the reasons that we described earlier, we do see clear opportunities to increase our market
+share and sooner or later our increased market share will start showing up in different
+reports, etc. The global semiconductor shortage has been a challenge for everybody. The
+only thing we have been able to do is monitor the situation closely, make early enough
+investments to secure components even if it means paying a little bit more but make sure
+that our supply chain continues to run smoothly. We have done an okay job in Q1 I would
+say. It is not as good as we would have liked it to be but I am pretty sure that in Q2, Q3, Q4
+we should be able to do better than that. As Venkatesh mentioned earlier although our cash
+position did decrease to some extent, but we still have a very healthy balance sheet and with
+the receivables and the other things that he said would be normalizing in a couple of
+quarters, we should again be in a fairly healthy cash generating situation. So overall I would
+say Q1 has been a good start, we seem to be on track and as the year progresses we will be
+happy to share more details about our progress with all of you. At this point, I will pause
+and maybe we can open it up for questions from all the listeners.
+Moderator:
+
+Thank you very much. We will now begin the question and answer session. The first
+question is from the line of Mukul Garg from Motilal Oswal Financial Services. Please go
+ahead.
+
+Mukul Garg:
+
+Thanks. Sanjay, I would probably start with the last comment which you made about doing
+an okay job in Q1 and expecting better in the Q2 to Q4 so just a bit of a clarification around
+the Q1 can you quantify the impact of a lockdown and chip shortage on both revenues and
+margins and the impact of advanced payments on working capital?
+
+Sanjay Nayak:
+
+I would say that internally we always have a baseline and an upside number that we would
+like to do so of course we hit the baseline number. If you see the order book that we started
+the year was around 679 Crores so we had enough orders to execute both in Q1, Q2 and so
+on. So it was really a function of three things actually. One was a component supply chain
+disruption and by the way despite the best planning any company in the world would
+always have some last minute surprises so did we. So we could have done more revenues
+but that was one issue. The second related issue by the way was fact that for some of the
+inventory that we had built customers could not come to Bengaluru for doing the final
+acceptance and testing because till around the June 20, 2021, there was a lockdown in
+
+Page 10 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+Bengaluru and because of all the travel restrictions there were certain amount of things that
+could not happen. So we cannot exactly quantify how much more we could have done
+because we really do not look at things on a quarterly basis. So, on an annualized basis we
+believe that any turbulence from Q1 will get normalized as the year progresses. So in that
+sense, yes we could have done a lot more but it is really irrelevant at this stage because we
+are looking at the order book which is starting with Q2. And I must mention that might also
+clarify some of the things that out of the 701 Crores of order book that we have around 50%
+of that we expect to revenue in the remaining three quarters of the year which gives you a
+decent sense of things that we can ship if we have all the things in our hand today. So that is
+one point. Coming back to what is the impact on margins and working capital, I think yes
+there have been cost increases on certain components not just for us but for everybody in
+the world. There was a price to secure this component by paying a certain amount of fees
+which we paid like anybody else in the world. But despite that the fact that we have been
+able to hold on to our gross margins almost around at a plus-minus 100 basis points of what
+we usually do gives us comfort. There will always be a little bit of a quarterly turbulence in
+terms of any particular customer, India versus international blend or some tactical increase
+in component pricing but on an overall blended basis we feel comfortable that in Q1 and for
+the rest of the year we should be able to hold our margins at the normal level that we have
+been able to do in the past.
+Mukul Garg:
+
+In terms of again coming to margins, this quarter the depreciation was the highest percent of
+revenue after FY2020 when we took an impairment how should we see this going forward
+will it remain in this current quarter’s run-rate or that much would it get back to what we
+saw in FY2021 and finally if you can just kind of clarify on the PLI side, so what capital
+commitment would you be making given that they have this requirement of at least 100
+Crores investment?
+
+Sanjay Nayak:
+
+Let me start with the last question first because there is a whole stack of questions I
+remember the last in first. The PLI requirement for the category that we are eligible for was
+a minimum investment of INR 100 Crores so all I can tell you is that of course our
+application is for more than INR 100 Crores over a five year period. Since it is a
+confidential piece of document with the government, it is not appropriate for me to give the
+exact number but we are meeting the required investment threshold. Coming back to the
+second question that we had on the gross profit, I think we are as I said almost at a steady
+state level. If you see our results these last two to three years or on a quarterly basis we are
+at about plus, minus 100 basis points of where we are, if you take it net of manpower and of
+all the material costs, at around 40% gross profit. And I think we are around the same
+number this year. I do not think materially anything has changed so as we said in the past
+with the combination of International to India business blend, a particular kind of early
+
+Page 11 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+customer versus late customer and of course a little bit of a near-term turbulence in terms of
+component pricing we have been able to integrate all of these together without any material
+impact on our gross margins.
+Mukul Garg:
+
+It was talking about the depreciation now maybe Venkatesh can highlight why it jumped up
+to it?
+
+Sanjay Nayak:
+
+Depreciation, I do not think, we had anything his point is, is there any unusual depreciation?
+
+Venkatesh Gadiyar:
+
+No, this time the depreciation was on account of the normal capitalization what we do in
+terms of our tangible assets and intangible assets with respect to the product development.
+There was no impairment has been done this time.
+
+Sanjay Nayak:
+
+Yes, there is no impairment at all.
+
+Venkatesh Gadiyar:
+
+Nothing, it is basically compared to last quarter it went up by 2 Crores with respect to
+depreciation and amortization cost.
+
+Mukul Garg:
+
+Thank you. I will come back into the queue.
+
+Moderator:
+
+Thank you. The next question is from the line of Ashwini Agarwal from Ashmore
+Investments Management. Please go ahead.
+
+Ashwini Agarwal:
+
+Sanjay, congratulations. I think the numbers look quite respectable given all the challenges
+you faced on the lockdown and on execution of orders in India as well as overseas. So my
+question is that one is the receivables profile of government orders. So from your opening
+remarks obviously you have a very, very big play coming up in engaging with the
+government both on the 4G side as well as various other programs relating to RailTel and
+PowerGrid and so on. So I just want to understand that does it worry you that if your
+revenue skew again goes back from current 17% government to whatever 30%, 40%,
+government one and a half years from now your receivables will again go out of whack or is
+there any protection that you are seeing in the tenders are you participating in which
+protects you against delayed payments, I mean, how do you think about receivables
+challenge?
+
+Sanjay Nayak:
+
+Certainly, thanks Ashwini. First of all let me also clarify one thing that actually speaking
+other than the BSNL one particular project which is BharatNet phase one for which
+payments got stuck otherpayments we have not had any challenges in terms of receivables
+being out of whack from a government point of view. Coming back to your answer RailTel,
+
+Page 12 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+PowerGrid, all these guys are actually our longstanding customers and we have never had
+any payment issues with any of them. So in that sense I do not see any cause of worry that
+our working capital or receivables will go up. Even on BSNL by the way except for this
+particular tranche of payments we have done business with them for 15 years before
+probably 3000 Crores, 4000 Crores of cumulative revenues and probably less than 1% or
+2% of receivables we have not received from BSNL during the period of time. We almost
+collected everything and almost everything on time. So I would say that BSNL in particular
+is the only one which we have to worry about because if they have a fairly large capital
+outlay there has to be a backup available to them, for them to be able to pay. The only thing
+I can mention which I said in my commentary as well is that for the very large projects we
+have a few system integrators ahead of us who will be bidding our products in that sense
+technically our customers will not be BSNL, our customers will be those system integrators.
+As far as PowerGrid and RailTel and those accounts are concerned we absolutely have no
+issues in terms of collections. My sense is that if, and which is what Venkatesh mentioned
+that in about two quarters from now including BSNL where we hope we should be able to
+make more progress with some of the new developments there we think that our working
+capital should come to more of a normalized basis and the receivables will also come down
+so in that sense I am not too concerned. Because even if you see the BharatNet phase 3 will
+be under the PPP program so our customer again will not be government it could be a telco,
+it could be a large passive infrastructure company who is building that network or a system
+integrator of repute whom we have been doing business with so technically speaking we
+would be insulated from a lot of that. I would not worry about it. The other thing which I
+would want to mention is that the way we are building the business this time around is to
+make sure that the government business should only serve as an upside. It can be on top of
+what our baseline business is which is the run-rate business and we would of course
+welcome it but that should not become the basis for all our expenses and investments so that
+is definitely something we will continue to monitor very closely.
+Ashwini Agarwal:
+
+Thank you so much. That was very helpful. The other question I had was that when you
+look at your order book you mentioned that 50% of this order book you expect to execute
+over the next three quarters and you roughly received INR 200 Crores worth of new orders
+give or take in Q1 in many other businesses and pardon my ignorance on this. Many other
+businesses, we see that people like yourself they are able to build order books which
+provide visibility over six or eight quarters or even twelve quarters, I mean, are there
+something that is reasonable to aspire for or in your business that does not really happen
+and it is pretty much cook and eat all the time?
+
+Sanjay Nayak:
+
+Actually speaking it is a good point you raised and maybe this is a good time to kind of give
+you clarity on that. The way our business is, the most repeatable business that we get which
+
+Page 13 of 24
+
+
+Tejas Networks Limited
+July 21, 2021
+is the recurring business from existing customers or which we also call run-rate customers,
+typically the order book only stays for at most one quarter or the quarter boundary really.
+So let’s say the order came late in the quarter so we would not ship it that quarter. For
+example, international customers we revenue whatever is the backlog in hand maybe 90%
+of that in the next few quarters, India Private probably we do 80% of that in the next one or
+two quarters. It is only the government business which is the project kind of business which
+gives you all the backlog. So in a sense the only part of the order book which could last six
+or eight quarters is the government business for us. Because these projects typically involve
+some system integration, digging, laying a fiber and then putting electronics and running
+the end-to-end network. So these are the kinds of orders which give you a large backlog but
+in a sense I would say I would be happier to have a backlog that gets consumed on a
+recurring basis because the stickiness of those customers, the longevity of those customers
+is much higher. So in that sense not having a large order backlog does not bother us at all.
+By the way, we work on forecasts from many of our India Private and International
+customers where they could potentially give us the order in the first week of the quarter and
+the order is actually executed by the end of the quarter so there will be no backlog to begin
+with no backlog to end with and those are actually the best customers that we have. So the
+nature of our business is that just having a very large backlog does not necessarily mean
+much whereas rate contracts with run-rate customers where they are giving us recurring
+business means a lot more. And that is the reason when I was highlighting in my
+commentary earlier that 87% or 88% of our revenues basically come from run-rate or
+existing customers that is actually a sign of a healthier business for us.
+Ashwini Agarwal:
+
+Thank you so much for that clarification it is very helpful, and last for Venkatesh probably
+how much is the amount which is still outstanding with BSNL?
+
+Venkatesh Gadiyar:
+
+Currently, during this quarter we had collected about 15 Crores from BSNL after that the
+outstanding amount was 120 Crores of which about the 70 Crores is the retention.
+
+Ashwini Agarwal:
+
+So what you need to receive over and above is just about 50 Crores.
+
+Venkatesh Gadiyar:
+
+About 50 Crores yes, which is already due we should have collected. Yes, and we are also
+trying to collect the outstanding in one or two quarters also.
+
+Ashwini Agarwal:
+
+This is great. Thank you so much, all the best guys.
+
+Moderator:
+
+Thank you. The next question is from the line of Pratik Kedia from Kedia Securities Private
+Limited. Please go ahead.
+
+Page 14 of 24
+
+

@@ -1,0 +1,1776 @@
+May 5, 2023
+BSE Limited
+Department of Corporate Services,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai – 400 001
+
+National Stock Exchange of India Limited
+The Listing Department,
+Exchange Plaza,
+Bandra Kurla Complex,
+Mumbai – 400 051
+
+Scrip Code: 543396
+
+Symbol: PAYTM
+
+Sub.:
+
+Earning Release
+
+Dear Sir / Ma’am,
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, please find enclosed copy of Earning Release for the quarter and year ended March 31, 2023.
+The Earning Release will also be hosted on the Company's website viz. www.paytm.com.
+Kindly take the same on record.
+Thanking you
+Yours Sincerely,
+For One 97 Communications Limited
+signed by
+MADHU Digitally
+MADHUR DEORA
+Date: 2023.05.05
+R DEORA 21:16:40 +05'30'
+
+Madhur Deora
+Executive Director, President and Group CFO
+Encl.: As Above
+
+One 97 Communications Limited
+
+Corporate Office - One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida-201304
+
+compliance.officer@paytm.com
+
+T: +91120 4770770 F: +91120 4770771 CIN: L72200DL2000PLC108985
+
+www.paytm.com
+
+Registered Office - 136, First Floor, Devika Tower, Nehru Place, New Delhi-110019
+
+
+Q4 FY 2023 Earnings Release
+
+Earnings
+Release
+
+for quarter & year
+ending March 2023
+
+5 May 2023
+
+
+Q4 FY 2023 Earnings Release
+
+Paytm earns ₹7,990 Cr revenues in FY 2023, up 61% YoY
+•
+
+For Q4 FY 2023, revenue up 51% YoY at ₹2,334 Cr
+
+•
+
+UPI incentive of ₹49 crore for Q4. Total UPI incentive for year at ₹182 Cr (up 102% YoY) recorded in this
+quarter
+
+•
+
+Q4 EBITDA before ESOP (Including full year UPI incentive) of ₹234 Cr, improved by ₹602 Cr YoY
+
+•
+
+Q4 EBITDA before ESOP (including UPI Incentive applicable for this quarter only) of ₹101 Cr, improved by
+₹469 Cr YoY
+
+FY 2023: Landmark year during which we achieved operating profitability goal
+Our 61% YoY revenue growth for FY 2023 was driven by payments monetization and growing scale of our loan
+distribution business. Our contribution margin improved from 30% in FY 2022 to 49% in FY 2023, due to improved
+payments profitability, and growth in high margin loan distribution business. During second half of this year, we achieved
+operational profitability (EBITDA before ESOP) and we believe we can continue our growth momentum and improve our
+profitability further. We have made significant investments towards sales manpower, improvement of technology
+platform, marketing spends etc., which will help us carry this momentum.
+FY 2023 EBITDA before ESOP improved by ₹1,342 Cr YoY
+
+FY 2023 Revenue growth of 61% YoY
+₹7,990 Cr
+
+FY 2021
+
+FY 2022
+
+FY 2023
+
+61% YoY
+₹(176) Cr
+
+₹4,974 Cr
+
+₹2,802 Cr
+Improvement of
+₹1,342 Cr YoY
+FY 2021
+
+FY 2022
+
+FY 2023
+
+₹(1,655) Cr
+
+₹(1,518) Cr
+
+Q4 FY 2023: Exiting FY 2023 with momentum in profitability
+For Q4 FY 2023, we clocked 51% YoY revenue growth, led by increase in GMV, higher merchant subscription revenues,
+and growth of loans distributed through our platform. Including current quarter’s UPI incentive only, Q4 FY 2023 revenue
+growth was 43% YoY and contribution margin was 52%, versus 35% in Q4 FY 2022. Q4 EBITDA before ESOP, excluding
+₹133 Cr UPI Incentive pertaining to 9M FY 2023, was ₹101 Cr, an improvement of ₹469 Cr YoY.
+EBITDA before ESOP improved by ₹602 Cr YoY;
+Margin improvement of +34% YoY
+₹234 Cr
+
+Revenue growth of 51% YoY
+
+10%
+
+51% YoY
+
+₹2,334 Cr
+₹133 Cr
+₹2,062 Cr
+₹1,914 Cr
+
+₹1,680 Cr
+₹1,541 Cr
+
+₹133 Cr
+
+₹31 Cr
+
+₹101 Cr
+
+Dec-22
+
+Mar-2 3
+
+(9%)
+
+(16%)
+₹2,201
+Cr
+
+2%
+
+₹(166) Cr
+(24%)
+₹(275) Cr
+₹(368) Cr
+
+Mar-2 2
+Mar-22
+
+Jun-22
+
+Total Revenue
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+UPI incentives for Q1-Q3 FY 2023
+
+Jun-2 2
+
+Se p-22
+
+EBITDA before ESOP
+
+Margin (%)
+
+UPI incentives for Q1 – Q3 FY 2023
+
+2
+
+
+Q4 FY 2023 Earnings Release
+
+Expanding platform – rapidly growing & engaged consumer and merchant base
+Our two-sided platform across consumers and merchants continued to expand, along with growing user engagement.
+Average Monthly Transacting Users (MTU) for Q4 FY 2023 grew by 27% YoY to 9.0 Cr as adoption of mobile payments
+for consumers and merchants in India continues. Subscription services for payment devices, such as Soundbox and POS
+machine, is also witnessing strong adoption, with 68 Lakh merchants paying us subscriptions as of March 2023, more
+than doubling from 29 Lakh as of March 2022. We continued to witness sustained growth in Gross Merchandise Value
+(GMV), which stood at ₹3.62 Lakh Cr for Q4 FY 2023, an increase of 40% YoY.
+Our loan distribution business continued to scale, in partnership with our lending partners. In Q4 FY 2023, across our
+three product offerings (Paytm Postpaid, Personal Loans, and Merchant Loans), loans amounting to ₹12,554 Cr were
+distributed through the Paytm platform. As of March 2023, 95 lakh borrowers have taken a loan through our platform.
+With low penetration rates currently for each our loan distribution products, we see a long runway for growth in this
+business. Device subscriptions offer an attractive cross-sell opportunity for merchant lending, while Postpaid customers
+are an upsell opportunity to personal loans and credit cards.
+
+Unit
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+YoY %
+
+Cr
+
+7.1
+
+7.5
+
+8.0
+
+8.5
+
+9.0
+
+27%
+
+Gross Merchandise Value
+
+₹ Lakh Cr
+
+2.59
+
+2.96
+
+3.18
+
+3.46
+
+3.62
+
+40%
+
+Merchant Subscriptions
+
+Lakh
+
+29
+
+38
+
+48
+
+58
+
+68
+
+134%
+
+Number of loans distributed
+
+Lakh
+
+65
+
+85
+
+92
+
+105
+
+119
+
+82%
+
+Value of loans distributed
+
+₹ Cr
+
+3,553
+
+5,554
+
+7,313
+
+9,958
+
+12,554
+
+253%
+
+Average MTU
+
+Capitalizing on Our Growth Potential with Innovative Products
+As we step into the new fiscal year of 2024, we are excited by the long term potential for revenue growth and
+profitability across payment and lending businesses. The growth of UPI and other mobile payment methods
+presents a wealth of untapped opportunities. We are prepared to capitalise on these opportunities by bringing
+innovative products to our customers. Since the launch of our UPI Lite platform February 2023, we have already
+onboarded 55 lakh customers. NPCI's wallet interoperability guidelines will allow Full KYC Paytm Wallet to be
+universally acceptable on all UPI QRs and online merchants.
+We believe India has potential of at least 10 Cr merchants and more than 50 Cr payment users in the near future.
+Considering this large scale of opportunity, and our ability to monetise our customer base, we will continue to
+invest in consumer marketing and expand merchant acquiring sales teams. With addition of nearly 9,000 members,
+our sales team now has more than 28,000 members, and caters to nearly 550 towns and cities.
+Our payments business is our acquisition engine which brings customers to our platform. We monetise these
+customers by cross selling various financial & commerce services. In India, the penetration of consumer credit,
+especially products like Personal loans, Merchant loans, and small ticket consumption credit (Postpaid and Credit
+Card) remains low, providing us with ample opportunity for leveraging our platform by working with lending partners
+in distributing such products. We have partnered with large NBFCs and Banks and we continue to focus on quality
+of loans distributed through our platform. We currently have 7 lending partners and we aim to onboard 3-4 partners
+in FY 2024.
+
+
+Q4 FY 2023 Earnings Release
+
+Technology platform upgrade to enable 10x growth in payments
+We made significant improvements on the technology front with launch of our new technology platform in
+March of this year. The new platform is a full stack 100% indigenous development. This cutting-edge
+platform will enhance customer experience through better success rate, speed and security. The new
+platform makes us future ready with regards to volumes as it is capable of carrying out 10 times more
+transactions than our current scale. We have built new operational risk and fraud management
+systems which are equipped to cater to India's payment growth. With this platform, Paytm is well placed to
+handle fast growing digital payments opportunities in the country.
+The development of this grounds-up platform was done in-house, and shows our prowess in technology
+development. This also proves that India has capability to build scalable world-class technology software of
+scale. With this powerful technology stack at our disposal, we are confident that we are well positioned to
+leverage the rapidly evolving opportunities in the mobile payments landscape of the country.
+
+
+Q4 FY 2023 Earnings Release
+
+Key Metrics for the quarter ending March 2023 (Q4 FY 2023)
+
+Revenue from Operations
+Led by growth in payments & loan distribution business. In Q4 FY 2023,
+we recorded UPI incentive of ₹182 Cr for FY 2023, of which ₹49 Cr
+pertains to Q4 FY 2023. Including current quarter’s UPI incentive only,
+
+₹ 2,334 Cr
+51% YoY
+
+revenue growth was 43%.
+
+₹ 1,283 Cr
+
+Contribution Profit
+Including UPI incentive for current quarter only, margin increased to
+52% from 35% in Q4 FY 2022.
+
+EBITDA before ESOP
+Margin improved to 10% of revenues from (24%) of
+revenues YoY. Including UPI incentive for the current
+quarter only, margin improved to 5%, on account of
+expansion of contribution profit and operating leverage,
+even with continued investments made for future
+growth.
+
+138% YoY
+
+Including full year
+UPI incentive
+received during
+the quarter
+
+Including UPI
+incentive for
+current quarter
+only
+
+Merchant Subscriptions (including devices)
+Our leadership in payment monetization continues. Added 10 lakh
+new subscriptions in last quarter.
+
+Loans Distributed through Paytm
+As of March 2023, our lending partners have distributed loans through
+our platform to 95 Lakh Paytm consumers and merchants. Paytm
+active user base continues to present significant upsell opportunities.
+
+₹ 234 Cr
+₹602 Cr YoY
+
+₹ 101 Cr
+₹469 Cr YoY
+
+68 Lakh
+134% YoY
+
+₹ 12,554 Cr
+253% YoY
+
+
+Q4 FY 2023 Earnings Release
+
+Financial Update for quarter ending March 2023 (Q4 FY 2023)
+Payment Services: Leadership in payment monetization with improving profitability
+Our payment business continues to scale led by increase
+in GMV, and higher subscription revenue. In Q4 FY 2023,
+
+Payment Services Revenue
+
+payments revenue grew by 41% YoY to ₹1,467 Cr.
+
+(in ₹ Cr)
+
+Including current quarter’s UPI incentive only, payment
+
+(Qtr ending)
+41% YoY
+
+revenue grew 28% YoY.
+Quarter ending, in ₹ Cr
+
+Mar-22
+
+Mar-23 YoY %
+
+Payments Revenues
+
+1,041
+
+1,467
+
+Less: UPI incentive for 9M FY 2023
+
+NA
+
+(133)
+
+Like-for-like Payments Revenue
+
+1,041
+
+1,334
+
+₹1,467 Cr
+
+₹1,188 Cr ₹1,197 Cr
+
+41%
+₹1,041 Cr
+
+₹1,075 Cr
+
+28%
+
+Note: Q4 FY 2023 revenue includes ₹182 Cr of UPI
+incentive for FY 2023, of which ₹133 Cr pertains to the
+prior three quarters. In Q4 FY 2022, we recorded UPI
+incentive accruing for that quarter only.
+For FY 2023, payment revenue grew 44% to ₹4,928 Cr.
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+Improved payments profitability
+Payments profitability further improved with Q4 FY 2023 net
+
+GMV (in ₹ Lakh Cr)
+
+payment margin expanding 158% YoY to ₹687 Cr. Including
+
+(Qtr ending)
+38% YoY
+
+only current quarter’s UPI incentive only, net payments margin
+
+3.2
+
+3.0
+
+for Q4 FY 2023 was ₹554 Cr, up 107% YoY.
+1. Payment Processing Margin: Q4 FY 2023 GMV grew
+
+3.5
+
+3.6
+
+Dec-22
+
+Mar'23
+
+2.6
+
+40% YoY to ₹3.6 Lakh Cr. For FY 2023 and Q4 FY 2023,
+payment processing margin was at the higher end of 7-9bps
+range (of GMV) as indicated in December 2022. With rising UPI
+share, we expect payment processing margin to stabilize at 57 bps over long term.
+2. Subscription Charges: As of March 2023, merchant
+subscriptions were 68 Lakh, increasing 39 Lakh YoY. We see
+
+Mar'22
+
+Jun-22
+
+Sep-22
+
+sustained traction and earn more than ₹100 per month per
+device.
+Quarter ending, in ₹ Cr
+
+Mar-22 Mar-23
+
+YoY %
+
+Payments Revenues
+
+1,041
+
+1,467
+
+41%
+
+Less: Payment Processing Charges
+
+774
+
+780
+
+1%
+
+Net Payments Margin
+
+266
+
+687
+
+158%
+
+Less: UPI incentive for 9M FY 2023
+
+NA
+
+(133)
+
+Like-for-like Net Payments Margin
+
+266
+
+554
+
+Merchant Subscriptions (including Devices)
+(in Lakh)
+
+(Qtr ending)
+68
+
+39 Lakh
+58
+48
+38
+
+107%
+
+29
+
+FY 2023 net payments margin increased 2.9x to ₹1,970 Cr,
+demonstrating profitability of payment business despite higher
+share of UPI. Improvement in net payments margin was a result
+of a) better rates from banks due to increase in our scale, b)
+increased adoption of device merchants and c) account level
+rationalization.
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+
+Q4 FY 2023 Earnings Release
+
+Financial Services and Others: Perfect product market fit for small, digital credit
+Our loan distribution & collection platform leverages the
+
+Revenue: Financial Services and Others
+
+payment ecosystem to facilitate our lending partners to
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+distribute loans & collect the same. In Q4 FY 2023,
+
+183% YoY
+
+revenue for financial services and others grew 183% YoY
+to ₹475 Cr. The growth in revenue was primarily driven
+
+349
+
+by 253% YoY growth in the value of loans distributed.
+271
+
+For FY 2023, revenue from Financial Services and Others
+jumped 252% in FY 2023 to ₹1,540 Cr, from ₹437 Cr in
+FY 2022. This was largely on account of 364% increase
+
+475
+
+446
+
+168
+
+in the value of loans distributed through our platform.
+Loan Distribution & Collection
+In Q4 FY 2023, the number of loans distributed through
+our platform grew to 1.2 Cr, a growth of 82% YoY. The
+value of loans distributed grew to ₹12,554 Cr, a growth
+of 253% YoY.
+We believe there is long runway for growth as our
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+Value of Loans Distributed through Paytm
+(in ₹ Cr)
+
+(Qtr ending)
+12,554
+
+253% YoY
+
+payments consumer and merchant base offers a large
+9,958
+
+addressable market. In FY 2023, the number of loans
+distributed through our platform grew 163% to 4.0 Cr.
+
+7,313
+
+Total number of unique borrowers who have taken a
+5,554
+
+loan through our platform has increased by 49 Lakh in
+FY 2023 to 95 Lakh. This growing borrower base offers
+
+3,553
+
+us tremendous upsell and lifecycle benefits. We have
+partnered with 7 banks and NBFCs across all our
+products.
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+0.9
+
+1.0
+
+1.2
+
+# of Loans (Cr)
+0.7
+
+0.8
+
+Value of Loans: Postpaid
+
+Paytm Postpaid
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+The number of Postpaid Loans distributed grew 86%
+
+211% YoY
+
+6,794
+
+YoY in Q4 FY 2023, while the value of Postpaid Loans
+5,202
+
+grew 211% YoY. Total number of unique user base base
+has crossed 86 lakh customers. Merchant acceptance
+continues to grow, and Paytm Postpaid is now accepted
+by 1.9 Cr online and offline merchants, which has grown
+rapidly from 35 Lakh in Q4 FY 2022. Our large Postpaid
+
+3,383
+
+4,050
+
+2,183
+
+customer base also provides cross-sell opportunities for
+Personal Loans and Credit Cards.
+Penetration1 for Postpaid is at 4.3% of MTU.
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+0.9
+
+1.0
+
+1.2
+
+# of Loans (Cr)
+0.6
+
+0.8
+
+Note - The MDR from merchants on Paytm Postpaid and the revenues from our credit card partnerships is not recorded in Revenue from Financial
+Services and Others. MDR is recorded in Payment Services, whereas revenue from our credit card partnerships is recorded in Cloud revenues.
+1
+Calculation of penetration for Postpaid: Avg monthly number of loans in a quarter as a % of that quarter’s avg MTU
+
+
+Q4 FY 2023 Earnings Release
+
+Personal Loans
+The number of Personal Loans distributed grew 193%
+
+Value of Loans: Personal Loans
+(in ₹ Cr).
+
+(Qtr ending)
+
+YoY in Q4 FY 2023, while the value of Personal Loans
+
+3,447
+
+4x YoY
+
+grew 328% YoY to ₹3,447 Cr. Average ticket size is
+
+2,931
+
+~₹130,000 with average tenure of 15 months. Cross-sell
+from Postpaid continues to see traction with over 40%
+
+2,055
+
+of personal loans distributed in Q4 FY 2023 to existing
+1,344
+
+Paytm Postpaid users. Penetration1 for Personal loans is
+at 0.9% of MTU.
+
+805
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+1.9
+
+2.4
+
+2.7
+
+# of Loans (Lakh)
+0.9
+
+Merchant Loans
+
+1.3
+
+Value of Loans: Merchant Loans
+(in ₹ Cr).
+
+The number of Merchant Loans distributed grew 258%
+
+(Qtr ending)
+2,313
+
+4x YoY
+
+YoY in Q4 FY 2023, while the value of Merchant Loans
+
+1,825
+
+grew 309% YoY to ₹2,313 Cr. More than 85% of value
+distributed this quarter was to merchants with a
+deployed Paytm payment device. Average ticket size is
+
+1,208
+
+~₹170,000 with average tenure of 13 months. We are
+also seeing healthy pickup in repeat loans with 45% of
+distribution to merchants who have taken a loan before.
+
+827
+565
+
+More than 85% of loan value distributed is to merchants
+with a deployed Paytm device.
+Penetration1 for Merchant Loans is 5.9% of device
+merchants.
+
+Mar-22
+
+Jun-22
+
+Dec-22
+
+Mar-23
+
+0.8
+
+1.2
+
+1.4
+
+# of Loans (Lakh)
+0.4
+
+0.6
+
+Calculation of penetration
+Personal Loans: Number of loans distributed in last 12 months as a % of avg MTU in Q4 FY 2023;
+Merchant loans: Number of loans distributed in last 12 months as % of devices deployed at end of Q4 FY 2023
+1
+
+Sep-22
+
+
+Q4 FY 2023 Earnings Release
+
+Commerce & Cloud: Monetizing Paytm app traffic by providing marketing services
+to other businesses
+In our Commerce and Cloud segment, we continue to
+
+Revenue: Commerce and Cloud Services
+
+monetize Paytm app traffic by providing marketing services
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+to our merchants. In Q4 FY 2023, Commerce & Cloud
+23% YoY
+
+revenue grew by 23% YoY. In FY 2023, commerce and
+cloud revenue grew by 38% to ₹1,520 Cr.
+Commerce
+Our commerce business include travel, movie,
+entertainment ticketing, deals and gift vouchers. Q4 FY
+
+320
+
+331
+
+377
+
+growth versus GMV is largely on account of seasonally high
+volume of events in the entertainment business, which has
+
+392
+
+235
+193
+
+252
+
+103
+
+139
+
+125
+
+Mar-22
+
+Jun-22
+
+Sep-22
+
+217
+
+2023 Commerce GMV grew 22% YoY to ₹2,185 Cr while
+revenue grew by 63% YoY to ₹168 Cr. Faster revenue
+
+420
+
+Commerce Services
+
+high take-rates but also higher direct costs. This has
+
+225
+
+185
+
+168
+
+Dec-22
+
+Mar-23
+
+Cloud Services
+
+resulted in take rate inching to 8%. Excluding events
+business, take rate was stable within our guided range of 56%. FY 2023 revenue was ₹615 Cr, a growth of 65% YoY.
+Cloud
+Cloud business include advertising, co-branded credit
+cards, marketing cloud, and loyalty business. As of March
+2023, we have 5.9 Lakh activated cards, an increase of 1.4
+Lakh cards in the quarter. Q4 FY 2023 revenue for Cloud
+business grew by 4% YoY to ₹225 Cr, as growth in credit
+card distribution was offset by weakness in marketing
+cloud. We see cross-sell opportunities from our existing
+user base who have taken loans through our platform. FY
+2023 cloud revenue was up 24% YoY to ₹905 Cr.
+
+Contribution Profit led by growth in net payments margin & loan distribution revenues
+Our Q4 FY 2023 contribution profit of ₹1,283 Cr represents
+a growth of 138% YoY. Contribution margin improved to
+
+Contribution Profit
+
+55% from 35% a year ago. Including current quarter’s UPI
+
+(in ₹ Cr).
+
+(Qtr ending)
+138% YoY
+
+incentive only, contribution profit was ₹1,150 Cr, implying
+
+1,283
+
+52% contribution margin.
+1,048
+
+For FY 2023, the contribution profit at ₹3,900 Cr represents
+a growth of 160%. Contribution margin improved to 49%
+726
+
+from 30% a year ago.
+Payment processing charges were ₹780 Cr in Q4 FY
+2023 (up 1% YoY and 6% QoQ).
+
+843
+
+539
+35%
+
+43%
+
+44%
+
+Jun-22
+
+Sep-22
+
+51%
+
+55%
+
+Dec-22
+
+Mar-23
+
+Promotional cashbacks and incentives were ₹78 Cr, or
+2.0 bps of GMV for Q4 FY 2023.
+Other direct expenses were ₹193 Cr, 75% higher YoY on
+account of expenses associated with high volume in events
+business and higher collection costs due to the growth of
+lending business.
+
+Mar-22
+
+Contribution Profit
+
+Contribution Margin (% of revenue)
+
+
+Q4 FY 2023 Earnings Release
+
+Indirect Expenses down to 45% of revenues driven by operating leverage
+In Q4 FY 2023, indirect expenses (as a % of revenues),
+
+Indirect Expenses
+
+declined to 45%. However, excluding prior quarters’ UPI
+
+16% YoY
+
+incentive from the revenue base, indirect expenses were
+48% of revenue. Indirect Expenses (excluding ESOP
+cost) has increased 3% QoQ and 16% YoY to ₹1,049 Cr
+
+1,001
+
+907
+
+for Q4 FY 2023.
+For FY 2023, we invested in marketing, sales employee
+
+(Qtr ending)
+1,049
+
+1,016
+
+1,010
+
+60%
+
+59%
+
+53%
+
+and strengthening of the tech platform. With sharper
+
+49%
+
+45%
+
+revenue growth, indirect cost as % of revenue declined
+to 51%, from 61% in FY 2022.
+•
+
+For Q4 FY 2023, cost of building the platform
+
+Mar-22
+
+(defined as employee cost excluding cost of sales
+
+Jun-22
+Sep-22
+Indirect Expenses (₹ Cr)
+
+Dec-22
+Mar-23
+As % of revenues
+
+staff), was ₹427 Cr, increasing 22% YoY. For the next
+quarter, we expect employee cost to increase due to
+annual appraisals.
+•
+
+Cost of expanding the platform, which is defined as
+
+(in ₹ Cr)
+
+Mar-22
+
+Dec-22
+
+Mar-23
+
+Cost of building platform:
+Employee (excluding sales)
+
+351
+
+406
+
+427
+
+Cost of expanding platform:
+
+282
+
+313
+
+313
+
+Marketing
+
+131
+
+136
+
+127
+
+Sales employees
+
+151
+
+178
+
+186
+
+marketing costs and sales employee cost, stood at
+₹313 Cr, flat YoY. We continue to make investments
+in marketing and sales, to expand our platform of
+customer and merchants, as we have been able to
+monetize our existing customer base.
+•
+
+•
+
+Software, Cloud, and Data Center costs were ₹188
+Cr, up 25% YoY.
+
+Software & Cloud expenses
+
+151
+
+171
+
+188
+
+In Q4 FY 2023, our Other Indirect costs at ₹121 Cr,
+
+Other indirect expenses
+
+122
+
+126
+
+121
+
+down 1% YoY.
+
+Total Indirect Expenses
+
+906
+
+1,016
+
+1,049
+
+
+Q4 FY 2023 Earnings Release
+
+Continuous improvement in EBITDA before ESOP
+
+We continue to see sharp and consistent improvement
+
+Higher Contribution Margin + Better Operating
+
+in profitability due to strong revenue growth,
+
+Leverage = Improved Profitability
+
+increasing contribution margin and operating leverage.
+In Q4 FY 2023, our EBITDA before ESOP was ₹234 Cr
+
+73%
+65%
+
+as compared to (₹368 Cr) in Q4 FY 2022 and ₹31 Cr in
+
+63%
+
+Q3 FY 2023. Including current quarter’s UPI incentive
+
+58%
+
+59%
+
+60%
+
+53%
+
+51%
+
+55%
+
+49%
+
+45%
+
+only, EBITDA before ESOP was ₹101 Cr for Q4 FY
+2023. EBITDA before ESOP margin improved to 10%
+
+43%
+
+of revenues in Q4 FY 2023 from (24%) of revenues in
+Q4 FY 2022. Including UPI incentive for current quarter
+only, EBITDA before ESOP margin was 5%.
+
+21%
+
+27%
+
+31%
+
+44%
+
+35%
+
+24%
+
+For the full year FY 2023, our EBITDA before ESOP
+was (₹176) Cr as compared to (₹1,518 Cr) in FY 2022.
+
+Mar-21 Jun-21 Sep-21 Dec-21 Mar-22 Jun-22 Sep-22 Dec-22 Mar-23
+
+EBITDA before ESOP margin improved to (2%) of
+
+Contribution Margin
+
+revenues in FY 2023 from (31%) of revenues in FY
+
+Indirect expenses as % of revenues
+
+2022 and (59%) of revenues in FY 2021.
+Net Income for Q4 FY 2023 was (₹168 Cr), an
+improvement of ₹595 Cr YoY.
+
+EBITDA before ESOP Margin
+As a % of revenues
+
+(Qtr ending)
+
+Mar-21 Jun-21 Sep-21 Dec-21 Mar-22 Jun-22 Sep-22 Dec-22 Mar-22
+
+Capex driven by device rollout
+
+10%
+2%
+
+We are investing in rollout of our Soundbox and POS
+devices which constitutes a large portion of our capex.
+For FY 2023, capex was ₹712 Cr as compared to ₹504
+
+(9%)
+
+Cr in FY 2022. Increase in capex was largely due to
+
+(16%)
+
+higher device deployment during the year.
+
+(27%)
+
+We depreciate our devices in 2-3 years.
+
+(37%) (39%)
+
+Corresponding to increase in device rollout,
+depreciation & amortization for FY 2023 increased to
+₹485 Cr from ₹247 Cr in FY 2022.
+
+(51%)
+
+(24%)
+
+
+Q4 FY 2023 Earnings Release
+
+Cash Balance & Share Buyback
+We are well funded considering net cash balance and improving profitability. As of quarter ending March 2023, we
+have ₹8,275 Cr as cash balances as compared to ₹9,271 Cr as on March 2022. We completed buy-back of 1.56 Cr
+shares by utilizing ₹850 Cr of cash, implying average purchase price of ₹545 per share. Including buyback tax and
+other transaction costs, the total outlay towards buy-back was ₹1,056 Cr. While we purchased 15 lakh shares by
+utilizing ₹68 Cr cash in the December 2022 quarter, we purchased 1.41 Cr shares by utilizing ₹782 Cr cash in
+March 2023 quarter. Effectively, our outstanding share count as on March 2022 has reduced to 63.4 Cr, from 64.9
+Cr prior to buy-back.
+
+Update on Reserve Bank of India direction to Paytm Payments Services Limited (PPSL)
+RBI vide its letter dated March 23, 2023 said that PPSL can continue with the Online Payment Aggregation
+business, while it awaits approval from Government of India (‘GoI’) for past investment from One97
+Communications Ltd. (OCL) into PPSL as per FDI Guidelines.
+As per RBI’s letter, on receipt of approval from GoI, PPSL will have fifteen days to submit the application seeking
+authorisation for PPSL to operate as an online PA. However, if any adverse decision is taken by the GoI, then the
+same shall be informed to RBI immediately. During this process, PPSL can continue with its online payment
+aggregation business for existing partners, without onboarding any new merchants.
+This continues to have no material impact on our business and revenues, since the communication from RBI is
+applicable only to onboarding of new online merchants and we can continue to provide payment services to our
+existing online merchants.
+
+Update on Reserve Bank of India direction to our associate company Paytm Payments Bank
+Limited (PPBL)
+Our associate company, PPBL, continues to work towards implementing various recommendations of RBI as part
+of the IT review undertaken earlier during FY2023. A significant part of implementation has been completed and
+submitted further for validation.
+
+
+Q4 FY 2023 Earnings Release
+
+Key Metrics for the full year ending March 2023 (FY 2023)
+
+Revenue from Operations
+Led by growth in payments & loan distribution business
+
+₹7,990 Cr
+61% YoY
+
+Contribution Profit
+Improved to 49% of revenue in FY 2023 from 30% in FY 2022, driven
+by improvement in payments profitability, and growth of high margin
+
+₹3,900 Cr
+160% YoY
+
+businesses, such as loan distribution
+
+EBITDA before ESOP
+Achieved break even at EBITDA before ESOP costs 3 quarter ahead of
+
+₹(176) Cr
+
+guidance, due to sustained improvement in contribution profit and
+operating leverage. This is despite continued investments for long-term
+growth.
+
+Merchant Subscriptions (including devices)
+Our leadership in payment monetization continues. Added 39 lakh
+new subscriptions in last year.
+
+Loans Distributed through Paytm
+As of March 2023, our lending partners have distributed loans through our
+platform to 95 Lakh Paytm consumers and merchants. Paytm active user
+base continues to present significant upsell opportunities.
+
+Improvement of
+₹1,342 Cr YoY
+
+68 Lakh
+134% YoY
+
+₹35,378 Cr
+357% YoY
+
+
+Q4 FY 2023 Earnings Release
+
+Summary of Consolidated Financial Performance
+Quarter Ended
+Particulars (in ₹ Cr)
+
+Payments & Financial Services
+
+Mar-23
+(Audited)
+
+Mar-22
+(Audited)
+
+Y-o-Y
+
+Year Ended
+Dec-22
+(Unaudited)
+
+Q-o-Q
+
+Mar-23
+(Audited)
+
+Mar-22
+(Audited)
+
+Y-o-Y
+
+1,918
+
+1,209
+
+59%
+
+1,599
+
+20%
+
+6,385
+
+3,858
+
+66%
+
+Payment Services to Consumers
+
+524
+
+469
+
+12%
+
+513
+
+2%
+
+2,105
+
+1,528
+
+38%
+
+Payment Services to Merchants
+
+918
+
+572
+
+61%
+
+640
+
+43%
+
+2,739
+
+1,892
+
+45%
+
+Financial Services and Others
+
+475
+
+168
+
+183%
+
+446
+
+7%
+
+1,540
+
+437
+
+252%
+
+Commerce & Cloud Services
+
+392
+
+320
+
+23%
+
+420
+
+(7)%
+
+1,520
+
+1,105
+
+38%
+
+Commerce
+
+168
+
+103
+
+63%
+
+185
+
+(9)%
+
+615
+
+374
+
+65%
+
+Cloud
+
+225
+
+217
+
+4%
+
+235
+
+(4)%
+
+905
+
+731
+
+24%
+
+Other Operating Revenue
+
+25
+
+12
+
+105%
+
+44
+
+(44)%
+
+86
+
+12
+
+615%
+
+Revenue from Operations
+
+2,334
+
+1,541
+
+51%
+
+2,062
+
+13%
+
+7,990
+
+4,974
+
+61%
+
+Payment processing charges
+
+780
+
+774
+
+1%
+
+738
+
+6%
+
+2,958
+
+2,754
+
+7%
+
+0.22%
+
+0.30%
+
+(8 bps)
+
+0.21%
+
+1 bps
+
+0.22%
+
+0.32%
+
+(10 bps)
+
+Promotional cashback & incentives
+
+78
+
+118
+
+(34)%
+
+91
+
+(14)%
+
+502
+
+378
+
+33%
+
+Other Expenses
+
+193
+
+110
+
+75%
+
+186
+
+4%
+
+630
+
+344
+
+83%
+
+Total Direct Expenses
+
+1,051
+
+1,002
+
+5%
+
+1,015
+
+4%
+
+4,090
+
+3,476
+
+18%
+
+Contribution Profit
+
+1,283
+
+539
+
+138%
+
+1,048
+
+23%
+
+3,900
+
+1,498
+
+160%
+
+Contribution Margin %
+
+55%
+
+35% 2,000 bps
+
+51% 418 bps
+
+49%
+
+30% 1,870 bps
+
+Marketing
+
+127
+
+131
+
+(3)%
+
+136
+
+(7)%
+
+574
+
+477
+
+20%
+
+Employee cost (Excl ESOPs)
+
+614
+
+502
+
+22%
+
+584
+
+5%
+
+2323
+
+1623
+
+43%
+
+Software, cloud and data center
+
+188
+
+151
+
+25%
+
+171
+
+10%
+
+694
+
+500
+
+39%
+
+Other indirect expenses
+
+121
+
+122
+
+(1)%
+
+126
+
+(4)%
+
+485
+
+416
+
+17%
+
+EBITDA before ESOP expense
+
+234
+
+(368)
+
+(164)%
+
+31
+
+648%
+
+(176)
+
+(1,518)
+
+(88)%
+
+Margin %
+
+10%
+
+(24)%
+
+3391 bps
+
+2% 851 bps
+
+(2)%
+
+(31)% 2,832 bps
+
+As % of GMV
+
+Indirect Expenses
+
+

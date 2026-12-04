@@ -1,0 +1,921 @@
+Biocon Limited
+20th KM, Hosur Road
+Electronic City
+Bangalore 560 100, India
+T 91 80 2808 2808
+F 91 80 2852 3423
+CIN : L24234KA1978PLC003417
+
+www.biocon.com
+
+BIO/SECL/TG/2026-27/41
+July 15, 2026
+To,
+The Manager
+BSE Limited
+Department of Corporate Services
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Mumbai – 400 001
+Scrip Code – 532523
+
+To,
+The Manager
+National Stock Exchange of India Limited
+Corporate Communication Department
+Exchange Plaza, Bandra Kurla Complex
+Mumbai – 400 051
+Scrip Symbol – Biocon
+
+Dear Sir/Madam,
+Subject: Notice of the 48th Annual General Meeting and Integrated Annual Report for the Financial Year 2025-26
+This is further to our letter dated May 07, 2026, intimating that the 48th Annual General Meeting (‘AGM’) of the
+Company will be held on Thursday August 06, 2026 at 3:30 P.M. (IST) through Video Conferencing (‘VC’) / Other
+Audio Visual Means (‘OAVM’) in compliance with applicable provisions of the Companies Act, 2013 (‘the Act’) and
+rules made thereunder, the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (‘SEBI Listing Regulations’) read with all applicable circulars on the matter issued
+by the Ministry of Corporate Affairs (‘MCA’) and the Securities and Exchange Board of India (‘SEBI’).
+Pursuant to the provisions of Regulation 30 and 34 of the SEBI Listing Regulations, please find enclosed the Notice
+of 48th AGM and Integrated Annual Report (BRSR, GRI & ESG Data Book FY 26 is a supplement to the Integrated
+Annual Report) of the Company for the Financial Year 2025-26. The same are also made available on the website of
+the Company at www.biocon.com.
+In compliance with the applicable Circulars issued by MCA and SEBI Listing Regulations, the Notice of the 48th AGM
+along with the Integrated Annual Report for the Financial Year 2025-26 are being sent only through electronic mode
+to those Members whose e-mail IDs are registered with the Registrar and Share Transfer Agents (‘RTA’) (in case of
+shares held in physical form) or with Depository Participants (‘DPs’) (in case of shares held in demat form). Further,
+pursuant to Regulation 36(1)(b) of SEBI Listing Regulations, the Company has also sent letter containing the weblink along with the path and QR Code to access the Notice of the 48th AGM and Integrated Annual Report of the
+Company for Financial Year 2025-2026, to those Members who have not registered their e-mail IDs with the RTA or
+with the DPs. Copy of the said letter is enclosed herewith.
+Request you to kindly take the above intimation on record.
+Thanking You,
+Yours faithfully,
+For Biocon Limited
+signed by
+RAJESH U Digitally
+RAJESH U SHANOY
+2026.07.15
+SHANOY Date:
+14:53:45 +05'30'
+
+_______________
+Rajesh U. Shanoy
+Company Secretary and Compliance Officer
+ICSI Membership Number: A16328
+Enclosed: Information at a Glance, Integrated Annual Report (BRSR, GRI & ESG Data Book FY 26 being supplement
+to the Integrated Annual Report), 48th AGM Notice and Letter sent to Members pursuant to Regulation 36(1)(b) of
+SEBI Listing Regulations.
+
+
+48th Annual General Meeting of Biocon Limited - Information at a Glance
+S. No.
+1
+2
+
+Particulars
+Day, Date and Time of the AGM
+Mode
+
+3
+
+Link for participating in the AGM through
+VC/OAVM
+Helpline number for VC participation and
+e-voting
+Email IDs for any assistance or support
+for VC participation and e-voting
+Cut-off date for e-voting
+E-voting start time and date
+E-voting end time and date
+E-Voting website
+Speaker Registration for AGM
+
+4
+5
+6
+7
+8
+9
+10
+
+11
+12
+13
+
+Record date for Final dividend for
+Financial Year 2025-26
+Payment date for Final dividend for
+Financial Year 2025-26
+Registrar and Share Transfer Agent
+(‘RTA’) contact details
+
+Details
+Thursday, August 06, 2026 at 3:30 PM (IST)
+Video Conference (‘VC’) and Other Audio-Visual Means
+(‘OAVM’)
+https://emeetings.kfintech.com/
+1800-309-4001 & 040-6716 2222
+einward.ris@kfintech.com, evoting@kfintech.com
+Thursday, July 30, 2026
+9:00 AM (IST) on Saturday, August 01, 2026
+5:00 PM (IST) on Wednesday, August 05, 2026
+https://evoting.kfintech.com/
+Please visit https://emeetings.kfintech.com and click on
+‘Speaker Registration’. The registration will remain open only
+during the remote e-voting period
+Friday, July 03, 2026
+On or before Thursday, August 20, 2026
+D Suresh Babu
+(Unit: Biocon Limited)
+KFin Technologies Limited,
+Selenium Tower B, Plot 31-32,
+Gachibowli, Financial District, Nanakramguda,
+Hyderabad - 500 032
+
+
+Integrated Annual Report FY 2026
+
+SCIENCE FOR PEOPLE
+ADVANCING IMPACT
+
+
+SCIENCE
+FOR PEOPLE
+
+ADVANCING
+IMPACT
+
+
+At Biocon, we have always believed that
+science must serve a larger purpose.
+Scientific discovery is important, but discovery alone is never enough.
+The true value of science lies in its ability to address human needs,
+improve lives, and create equitable access to innovation. In healthcare,
+success cannot be measured solely by scientific breakthroughs. It must
+be measured by the difference those breakthroughs make in the lives
+of patients and communities around the world.
+This belief has guided Biocon from the very beginning.
+Over the decades, we have focused our efforts on some of the world’s
+most pressing healthcare challenges – diabetes, cancer, autoimmune
+diseases and other chronic conditions that place an enormous burden
+on patients, families and healthcare systems. Our goal has been
+innovation with purpose: making advanced therapies accessible,
+affordable and available to those who need them the most.
+Many of our achievements reflect this commitment. We
+commercialized India’s first recombinant human insulin developed
+using our proprietary Pichia pastoris technology. We introduced
+the world’s first biosimilar Trastuzumab, expanding access to an
+advanced breast cancer therapy. We became the first company to
+secure interchangeable biosimilar status in the United States for
+Insulin Glargine, followed by Insulin Aspart. Our Made-in-India Insulin
+Glargine reached patients in Japan. We secured the first approval for
+generic Liraglutide in the UK.
+These milestones are more than scientific firsts. They represent
+opportunities created for patients who might otherwise have been
+denied access to life-changing therapies.
+Achieving this requires much more than scientific excellence. It
+requires clarity of purpose, the courage to challenge convention,
+the discipline to focus on unmet needs, and the ability to translate
+complex science into high-quality, scalable and affordable solutions. It
+also demands a deep commitment to manufacturing excellence and
+global delivery, ensuring that innovation reaches patients wherever
+they are.
+As healthcare systems worldwide grapple with the growing burden of
+chronic diseases, rising costs and persistent inequalities in access, the
+need for purposeful innovation has never been greater.
+The future will not belong solely to those who pioneer scientific
+breakthroughs. It will belong to those who can ensure that such
+breakthroughs reach millions of people reliably, affordably and at
+scale.
+That has been Biocon’s mission for nearly five decades.
+And it remains our guiding purpose today.
+
+
+20
+26
+
+Financial
+Highlights
+
+FY
+
+AT A G L A N C E
+
+Total
+income
+
+H 172,695
+
+million,
+(USD 1.96 billion)
+
+Growth 14%
+
+Biosimilars: D 104,312 million,
+(USD 1.18 billion)
+Growth 16%
+Generics: D 31,681 million,
+(USD 359 million)
+Growth 17%
+CRDMO: D 37,387 million,
+(USD 423 million)
+Growth 3%
+EBITDA: D 37,978 million,
+(USD 430 million)
+Growth 25%
+EBITDA margin: 22%
+Gross R&D investment: D 9,821 million,
+(USD 111 million)
+Profit for the year**: D 3,856 million,
+(USD 44 million)
+EPS: D 2.82
+Note: Growth calculated on a like-to-like basis after adjusting for upsides from
+generic Lenalidomide exclusivity sales and divestment of Branded Formulations
+India business in FY25
+** Profit attributable to shareholders of the Company
+
+Business
+Revenue
+Contribution
+
+02
+
+Biocon Limited Integrated Annual Report FY 2026
+
+Generics
+18%
+Biosimilars
+60%
+CRDMO
+22%
+
+
+N O N - F I N A N C I A L HIGHLIGHTS
+Environmental
+
+258,420 tCO2e
+Total GHG emission
+reduction (Scope 1&2)
+
+73%*
+Renewable power
+
+75%
+Water recycled
+or reused
+
+92%
+Waste disposed
+through circularity
+
+Social
+
+9,725
+Employees
+
+28%
+Women representation
+in workforce (excluding
+contractors)
+
+23 million+
+Patients benefited through
+Generics & Biosimilars
+
+D 350.7 million
+Corporate Social Responsibility
+(CSR) spending
+
+*India operations; Global operations: 62%
+
+347, 747
+Beneficiaries of
+CSR initiatives
+
+45,671
+
+Governance
+
+33%
+Board diversity – Women
+on Board
+
+100%
+Employees covered
+by mandatory Code of
+Conduct training
+
+Zero
+Cybersecurity breaches or
+threats reported
+
+Zero
+Consumer complaints
+received about data privacy
+and cybersecurity
+
+Zero
+Cases of confirmed
+corruption & bribery
+
+Patient visits at eLAJ
+smart clinics
+
+698,056
+Total training hours
+for employees
+
+157
+Students graduated
+from Biocon Academy
+Note: Non-financial highlights exclude Syngene data, except for CSR expenditure.
+
+SCIENCE FOR PEOPLE. ADVANCING IMPACT
+
+03
+
+
+ABOUT
+
+THE REPORT
+
+Our approach to reporting
+Biocon’s Integrated Annual Report
+for FY26 reflects our steadfast
+commitment to integrated thinking
+and transparent value creation, in
+alignment with the theme “Science
+for People, Advancing Impact.” This
+report is a result of the structured and
+collaborative process, and articulates
+our strategic priorities, business
+performance, and sustainability
+ambitions in a unified narrative.
+The report has been developed by
+a cross-functional team of subject
+matter experts across Biocon’s
+business segments. It is shaped
+by strategic inputs and aligned
+with globally recognized reporting
+frameworks, including the Integrated
+Reporting (<IR>) framework, to ensure
+consistency, relevance, and a forwardlooking perspective.
+Board-level committees provide
+oversight to ensure comprehensive
+coverage of financial, environmental,
+social, and governance aspects. The
+report undergoes a rigorous multi-
+
+04
+
+stage review process, including
+evaluations by executive leadership,
+board members, and independent
+third-party assurance providers. Final
+approval is granted by the Board,
+reinforcing Biocon’s commitment to
+transparent disclosure, stakeholder
+confidence, and high standards in
+corporate reporting.
+
+Key enablers of value
+creation
+Our integrated value creation
+framework draws on the six capitals –
+Financial, Manufacturing, Intellectual,
+Human, Natural, and Social &
+Relationship – to generate sustainable
+impact. These capitals form the
+foundation of our strategic priorities:
+the core drivers that define our goals
+and guide our actions.
+
+Reporting period
+This Integrated Report is published
+annually, with the previous edition
+released on July 14, 2025. The current
+report covers the financial and nonfinancial information from the period
+of April 1, 2025 to March 31, 2026.
+
+Biocon Limited Integrated Annual Report FY 2026
+
+Scope and boundary
+This report covers the global operations
+of Biocon Limited, encompassing the
+Generics, Biosimilars and Novel Biologics
+segments; and Syngene International
+Limited, focused on Contract Research,
+Development and Manufacturing
+Services. It includes their respective joint
+ventures, subsidiaries, and acquisitions.
+The reporting boundary is further
+extended to capture external factors that
+influence the Group’s ability to create
+long-term value.
+The ESG disclosures in this report
+include Biocon’s operational and
+office locations globally, focusing on
+key environmental indicators such as
+carbon emissions, energy consumption,
+water usage, waste management,
+and biodiversity preservation. Social
+performance is reflected through data
+on employee well-being, diversity and
+inclusion, community engagement,
+and adherence to ethical governance
+practices. Unless specifically mentioned,
+the report does not include data from
+external entities such as suppliers.
+
+
+Frameworks, guidelines and standards
+International Integrated Reporting Council (IIRC) Framework – ‘in accordance’
+Global Reporting Initiative (GRI) – ‘with reference’
+
+Aligned to:
+
+United Nations Global
+Compact (UNGC) Principles
+
+United Nations Sustainable
+Development Goals (SDGs)
+
+SEBI’s Business Responsibility and
+S&P Global Dow Jones
+Sustainability Reporting (BRSR) framework Sustainability Indices (DJSI)
+
+Financial and statutory information complies with:
+ Companies Act, 2013
+ Indian Accounting Standards
+ SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)
+
+Restatement of information
+
+External assurance
+
+Restatements, where applicable, have
+been disclosed through explanatory
+notes in the respective sections of
+the report.
+
+To ensure the credibility and transparency
+of our non-financial disclosures, Biocon
+engaged Deutsch Quality Systems (India)
+Private Limited to conduct an independent
+assurance of the non-financial portion
+of our Integrated Annual Report and its
+Environmental, Social, and Governance
+(ESG) Data Book for the reporting period
+April 1, 2025 to March 31, 2026.
+
+Responsibility statement
+The Integrated Annual Report for
+FY26 provides a holistic overview
+of the Group’s financial and
+non-financial performance. It
+reflects the dedication to delivering
+sustainable value to all stakeholders
+through transparent and accountable
+reporting. The Board of Directors
+confirms that this report has been
+prepared under the guidance of the
+senior leadership team, with inputs
+from key business functions to ensure
+accuracy and integrity in disclosures.
+Certain statements within this report
+are forward-looking in nature, based
+on the current understanding of
+market position, financial health,
+strategic direction, and operational
+goals. These are founded on
+present expectations, reasonable
+assumptions, and projected trends,
+but are subject to risks, uncertainties,
+and external factors that may cause
+actual results to differ materially.
+There is no obligation to publicly
+update any forward-looking
+statements, whether due to
+new information, future events,
+or otherwise.
+
+Reporting cycle
+Annual
+
+Reporting period
+April 1, 2025, to March 31, 2026
+
+Independent audit firm
+
+The assurance provider has issued a Limited
+Level Assurance for the non-financial
+disclosures in the Integrated Annual
+Report and conformity with requirements
+of reporting frameworks, specifically the
+Integrated Reporting (<IR>) framework
+of the International Integrated Reporting
+Council (IIRC) (‘in accordance’) and Global
+Reporting Initiative (GRI) standards
+(‘with reference’).
+Reasonable Level Assurance has been
+provided for the ESG Data Book and
+verification of BRSR (Business Responsibility
+and Sustainability Reporting) data, including
+the nine core Indicators of the BRSR.
+The exercise was carried out following the
+requirements of the AA1000 Assurance
+Standard (AA1000AS v3), applying a Type
+2 assurance encompassing the AA1000
+Accountability Principles of Inclusivity,
+Materiality, Responsiveness, and Impact. The
+detailed assurance statement is provided
+within the FY26 BRSR & ESG Data Book.
+Additionally, our financial statements have
+been independently audited by B S R & Co.
+LLP as of May 07, 2026.
+
+Deutsch Quality Systems (India)
+Private Limited
+
+BRSR FY26
+https://www.biocon.com/
+docs/Biocon_BRSR_GRI_ESG_
+Databook_2026.pdf
+
+Feedback
+For Shareholders
+Company Secretary
+co.secretary@biocon.com
+For Institutional Investors,
+Brokerage Firms and
+Financial Analysts
+Head, Investor Relations
+investor.relations@biocon.com
+For Media & Others
+Global Head of Brand,
+Marketing and Corporate
+Communications
+media@biocon.com
+
+SCIENCE FOR PEOPLE. ADVANCING IMPACT
+
+05
+
+
+SDG
+
+UNSDG Goal
+
+UNSDG Impact Overview - FY26
+
+SDG 1
+
+No Poverty
+
+ 347,747 individuals benefited through CSR projects in India
+ ~4,500 patients across multiple therapeutic areas impacted positively through our
+continued partnerships with Direct Relief and Insulin for Life
+
+SDG 3
+
+Good Health and Wellbeing
+
+ 6.5+ million patients benefited through biosimilars
+ 16.5+ million patients benefited through Generic Formulations & APIs
+ 33 Generic Formulations launches
+ 57 launches from biosimilars portfolio worldwide
+
+SDG 4
+
+Quality Education
+
+ 165 students trained, including 117 women (71% of total)
+
+SDG 5
+
+Gender Equality
+
+ 28% women's representation in workforce (excluding contractors)
+ Board diversity: Biocon Limited: 33%; Biocon Biologics: 25%; Syngene: 50%
+
+SDG 6
+
+Clean Water and Sanitation
+
+ Water recycled or reused: Generics: 74%; Biosimilars: 76%; Syngene: 64%
+
+SDG 7
+
+Affordable and Clean Energy  Renewable power in India operations: Generics: 61%; Biosimilars: 56%; Syngene: 92%
+
+SDG 8
+
+Decent Work and Economic
+Growth
+
+ 14% increase in consolidated revenue
+ C9,196 million Economic Value Retained (Generics)
+ C21,382 million Economic Value Retained (Biosimilars)
+ 2,203 people added to the total workforce
+ Average training hours per employee: Generics: 76, Biosimilars: 69, Syngene: 62
+ C35,080 million invested in employee benefits and well-being initiatives
+
+SDG 9
+
+Industry, Innovation and
+Infrastructure
+
+ 10% of revenues invested in R&D by Generics business
+ 5 patents obtained by Generics business
+ 6% of revenues invested in R&D by Biosimilars business
+ 10 patents obtained by Biosimilars business
+ Malaysia facility expansion underway - to double insulin Drug Substance & Drug
+Product capacity
+ C19,117 million spent on capital expenditure
+ Secured Syngene’s first global Phase 3 clinical trial, enhancing credentials in late stage
+clinical development
+
+SDG 10
+
+Reduced Inequalities
+
+ C350.7 million spent on CSR programs
+ 45,671 patient visits at Biocon Foundation-run eLAJ Smart Clinics
+
+SDG 11
+
+Sustainable Cities and
+Communities
+
+ Biocon Hebbagodi Metro Station inaugurated (Yellow Line) - C650 million commitment;
+~50,000-60,000 daily passengers
+
+SDG 12
+
+Responsible Consumption
+and Production
+
+ MyMediSafe Take Back Program, an initiative by Biocon Malaysia to enable safe collection
+and disposal of expired and unused medicines, reached 16 community pharmacies across
+Johor and introduced used insulin pen collection
+
+SDG 13
+
+Climate Action
+
+ Reduction in GHG emissions (Scope 1 & 2): Generics: 100,890 tCO2e;
+Biosimilars: 157,530 tCO2e; Syngene: 1,851 tCO2e
+
+SDG 15
+
+Life on Land
+
+ Waste disposed through circularity: Generics: 91%; Biosimilars: 92.6%; Syngene: 92%
+ All India sites for our Biosimilars business achieved Zero Waste to Landfill (ZWTL)
+Certification and Syngene maintained its ZWTL status
+ Trees planted in FY26: Generics: 4,800 (including 190 endangered species);
+Biosimilars: 6,520; Syngene: 500
+
+SDG 17
+
+Partnerships for the Goals
+
+ Expanded strategic collaboration with Civica through a multi-year agreement that enabled
+the launch of Insulin Glargine in California under the CalRx initiative, advancing access to
+affordable insulin
+
+06
+
+Biocon Limited Integrated Annual Report FY 2026
+
+
+Contents
+
+14
+
+Chairperson’s
+Message
+
+About Biocon
+
+09
+30
+
+18
+
+CEO & MD’s
+Message
+
+30 Board of Directors
+36 Governance, Ethics and
+Compliance
+46 Executive Committee
+47 Our Global Reach
+48 Our Sustainability Strategy
+60 Value Creation Model
+
+FY26 marked a bold step
+forward with the full integration
+of Biocon Biologics Limited
+into Biocon Limited. This
+is a significant structural
+move that simplifies our
+organizational architecture
+and strengthens our ability to
+operate as a more unified global
+biopharmaceutical enterprise.
+
+As the only company globally
+with both biosimilar insulins
+and generic GLP-1s, Biocon is
+uniquely placed to serve people
+with diabetes across the entire
+continuum of care. Additionally,
+we are focused on therapy areas
+across oncology, ophthalmology
+and autoimmune disorders with
+our industry leading portfolio of
+biosimilars.
+
+62
+
+185
+
+62 Financial Capital
+
+98 Human Capital
+
+STATUTORY REPORTS
+
+72 Manufacturing Capital
+
+120 Natural Capital
+
+90 Intellectual Capital
+
+154 Social & Relationship Capital
+
+Includes Board’s Report,
+Management Discussion
+& Analysis, and Corporate
+Governance report – providing
+transparency, business insights,
+and mandatory disclosures.
+
+268
+FINANCIAL STATEMENTS
+Includes audited standalone
+and consolidated financial
+statements, providing a
+comprehensive view of the
+Group’s financial performance
+and position in FY26.
+
+SCIENCE FOR PEOPLE. ADVANCING IMPACT
+
+07
+
+
+08
+
+Biocon Limited Integrated Annual Report FY 2026
+
+
+ABOUT
+
+BIOCON
+Guided by our purpose to make healthcare more
+accessible and affordable, Biocon has built a diversified
+biopharmaceutical business powered by scientific
+excellence, deep development expertise and world-class
+manufacturing capabilities.
+The integration of Biocon Biologics into Biocon Limited
+in FY26 represents the next chapter in our evolution.
+This has positioned us as a global medicines company
+with complementary products and services businesses,
+enabling us to more comprehensively address some of
+the world’s most pressing healthcare needs.
+Our integrated products business brings together a
+differentiated portfolio of biosimilars, insulins, complex
+generics and peptides, including GLP-1 therapies, under
+a single platform. Complementing this is our services
+business, anchored by our listed subsidiary Syngene
+International Limited, which continues to deliver end-toend research, development and manufacturing solutions
+to global life sciences partners.
+The successful execution of this integration, together
+with continued operational and strategic progress across
+our businesses, has created a stronger platform for
+sustainable growth, greater global impact and long-term
+value creation.
+
+SCIENCE FOR PEOPLE. ADVANCING IMPACT
+
+09
+
+
+Biosimilars
+
+The Biosimilars business
+delivered broad-based
+progress, expanding its
+portfolio, strengthening
+go-to-market execution,
+enhancing its global
+footprint, and improving
+profitability, positioning it
+for its next growth phase.
+The year saw new launches
+across major markets, including
+biosimilar Ustekinumab,
+biosimilar Aflibercept and
+biosimilar Denosumab.
+The oncology franchise
+continued to perform strongly,
+with biosimilar Trastuzumab
+and biosimilar Pegfilgrastim
+sustaining leadership positions
+across key geographies.
+We made significant progress on
+the expansion of the Malaysia
+facility, which will double
+our capacity for both Drug
+Substance and Drug Product.
+
+10
+
+Biocon Limited Integrated Annual Report FY 2026
+
+FY26 Highlights
+Delivered consistent double-digit revenue
+growth with expanding EBITDA margins, driven
+by operating leverage and an improving product
+market mix.
+Our insulin franchise and our biosimilar
+Adalimumab each surpassed USD 250 million in
+global revenues.
+The launch of our Denosumab biosimilars for
+oncology and bone health expanded our global
+biosimilar portfolio to 12 commercialized
+products, marking another important milestone
+in our growth.
+Launched Kirsty™ (biosimilar Insulin Aspart) as
+the first and only interchangeable rapid acting
+insulin in the U.S.
+Expanded our strategic collaboration with Civica
+through a multi-year agreement that enabled
+the launch of Insulin Glargine in California
+under the CalRx initiative, advancing access to
+affordable insulin.
+
+
+Generics
+
+The Generics business continued to
+execute its strategy of building scale
+in complex generics and peptides,
+with a sharp focus on GLP-1 therapies
+addressing the growing global burden
+of diabetes and obesity. The year
+was defined by portfolio expansion,
+sustained regulatory progress
+and the operationalization of new
+capacities, positioning the business for
+accelerated growth.
+
+FY26
+Highlights
+
+We launched generic Liraglutide across
+several European countries through both
+partner led and direct routes. In parallel,
+the business commenced global filings for
+generic Semaglutide across key geographies.
+The commissioning of the oral solid dosage
+facility in Cranbury, New Jersey, enhanced
+supply resilience for the U.S. market.
+
+Launched generic Liraglutide across
+key European markets and secured
+U.S. approval.
+
+Successfully commissioned and initiated
+commercial supplies from the Cranbury,
+New Jersey oral solid dosage (OSD) facility.
+
+Received regulatory approvals for key
+generic injectable and oral formulations
+in the U.S., strengthening the near and
+mid-term pipeline.
+
+Secured clearances for our formulation and
+API manufacturing facilities in India and
+the U.S. from regulatory authorities in the
+U.S. and Brazil.
+
+Filed generic Semaglutide for
+approval across several regulated and
+emerging markets.
+
+SCIENCE FOR PEOPLE. ADVANCING IMPACT
+
+11
+
+

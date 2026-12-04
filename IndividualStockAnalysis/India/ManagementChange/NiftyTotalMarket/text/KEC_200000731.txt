@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:55:55Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: KEC ; t: KEC International Limited ; t: Swallow Associates LLP ; t: Promoter Group ; t: 31-Mar-2022 ; t: Summit Securities Limited ; t: Instant Holdings Limited ; t: Sudarshan Electronics & T.V. Limited ; t: Sofreal Mercantrade Pvt Ltd ; t: Stel Holdings Limited ; t: Carniwal Investments Limited ; t: RPG Ventures Limited ; t: Chattarpati Apartments LLP ; t: Atlantus Dwellings & Infrastructure LLP ; t: Malabar Coastal Holdings LLP ; t: Vayu Udaan Aircraft LLP ; t: Ektara Enterprises LLP ; t: Harsh Vardhan Goenka (Trustee of Stellar Energy Trust) ; t: Harsh Vardhan Goenka (Trustee of Nucleus Life Trust) ; t: Harsh Vardhan Goenka (Trustee of Secura India Trust) ; t: Harsh Vardhan Goenka (Trustee of Prism Estates Trust) ; t: Harsh Vardhan Goenka (Trustee of Ishaan Goenka Trust) ; t: Harsh Vardhan Goenka (Trustee of Navya Goenka Trust) ; t: Anant Vardhan Goenka (Trustee of AVG Family Trust) ; t: Harsh Vardhan Goenka ; t: Promoter ; t: Mala Goenka ; t: Anant Vardhan Goenka ; t: Radha Goenka ; t: Anant Vardhan Goenka (Trustee of RG Family Trust)
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36

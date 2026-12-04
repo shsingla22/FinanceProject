@@ -1,0 +1,2641 @@
+@ L&T Financial Services
+October 20, 2022
+National Stock Exchange of India Limited
+Exchange Plaza,
+Plot No. C/1, G Block,
+Bandra - Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+
+BSE Limited
+Corporate Relations Department,
+1st Floor, New Trading Ring,
+P. J. Towers, Dalal Street,
+Mumbai - 400 001.
+
+Symbol: L&TFH
+
+Security Code No.: 533519
+
+Kind Attn: Head – Listing Department / Dept of Corporate Communications
+Sub: Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year
+ended September 30, 2022
+Dear Sir / Madam,
+Pursuant to Regulation 33, Regulation 52 and Regulation 30 read with Para A of Part A of Schedule III
+of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”)
+and other regulations, if applicable, we hereby inform the exchanges that the Board of Directors (“Board”)
+of the Company at its meeting held on October 20, 2022 has, inter alia, approved the Unaudited Financial
+Results (Consolidated and Standalone) of the Company for the quarter and half year ended September
+30, 2022.
+Further, in accordance with Regulation 33(3)(b) of the Listing Regulations, the Company has submitted,
+in addition to Standalone Financial Results, Consolidated Financial Results of the Company to the
+Exchanges. Accordingly, please find enclosed Unaudited Financial Results (Consolidated and
+Standalone) for the quarter and half year ended September 30, 2022 along with Limited Review
+Report of Statutory Auditors and press release in this connection. Also, in accordance with Regulation
+47(1)(b) of the Listing Regulations, the Company would be publishing the Unaudited Consolidated
+Financial Results for the quarter and half year ended September 30, 2022 in the newspapers.
+The Board Meeting commenced at 5.32 p.m. and concluded at 6.15 p.m.
+We request you to take the aforesaid on records.
+Thanking you,
+Yours faithfully,
+For L&T Finance Holdings Limited
+
+APURVA NEERAJ
+RATHOD
+
+Digitally signed by APURVA NEERAJ RATHOD
+DN: c=IN, postalCode=400104, st=MAHARASHTRA,
+l=MUMBAI, o=Personal,
+serialNumber=f9461c39adfdc685a3289d02b52bac13f0f7b33
+7cbf84e3b57741896417b34c2,
+pseudonym=f9c15effd25a406d88284e294580fca8,
+2.5.4.20=1500473670933a84d20190cae9b073e4b412cf0c1c5
+8819f5b451162270cc4ae, email=APURVAR@LTFS.COM,
+cn=APURVA NEERAJ RATHOD
+Date: 2022.10.20 18:26:44 +05'30'
+
+Apurva Rathod
+Company Secretary and Compliance Officer
+Encl: As above
+
+L&T Finance Holdings Limited
+Registered Office
+Brindavan, Plot No. 177, C.S.T Road
+Kalina, Santacruz (East)
+Mumbai 400 098, Maharashtra, India
+CIN : L67120MH2008PLC181833
+
+T+91226212 5000
+F +91 22 6212 5553
+E igrc@ltfs.com
+
+www.ltfs.com
+
+
+kkc & associates lip
+chartered accountants
+(formerly Khimji Kunverji & Co LLP)
+
+Independent Auditor's review report on unaudited consolidated quarterly financial results of L& T Finance
+Holdings Limited under Regulation 33 and Regulation 52(4) read with Regulation 63 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended
+To
+
+The Board of Directors of
+L& T Finance Holdings Limited
+Introduction
+1.
+
+We have reviewed the accompanying statement of unaudited consolidated financial results of L&T
+Finance Holdings Limited ('the Parent' or 'the Company') and its subsidiaries (the Parent and its
+subsidiaries together referred to as 'the Group') for the quarter ended 30 September 2022 and year to
+date results for the period from 1 April 2022 to 30 September 2022 ('the Statement'), being submitted by
+the Parent pursuant to the requirements of Regulation 33 and Regulation 52(4) read with Regulation 63
+the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ('Listing
+Regulations') .
+
+2.
+
+This Statement, which is the respons ibility of the Parent's Management and approved by the Board of
+Directors of the Company, has been prepared in accordance with the recognition and measurement
+principles laid down in the Indian Accounting Standard ('Ind AS') 34 'Interim Financial Reporting'
+prescribed under section 133 of the Companies Act, 2013, the circulars, guidelines and directions issued
+by Reserve Bank of India ('RBI') from time to time ('RBI guidelines') and other accounting principles
+generally accepted in India and in compliance with Regulation 33 and Regulation 52(4) read with
+Regulation 63 of the Listing Regu lations. Our responsibil ity is to express a conclusion on the Statement
+based on our review.
+
+Scope of Review
+3.
+
+We conducted our review in accordance with the Standard on Review Engagements ('SRE') 2410, 'Review
+of Interim Financial Information Performed by the Independent Auditor of the Entity' issued by the
+Institute of Chartered Accountants of India. This standard requires that we plan and perform the review
+to obtain moderate assurance as to whether the Statement is free of material misstatement. A review is
+limited primarily to inquiries of company personnel and analytical procedures applied to financial data
+and thus provides less assurance than an audit. We have not performed an audit and accordingly, we do
+not express an audit opinion.
+We also performed procedures in accordance with the circular Issued by the SEBI under Regulation 33(8)
+of the Listing Regulations, as amended, to the extent applicable.
+
+4.
+
+The Statement includes the result of the following entities:
+Name of the entity
+
+Relationship
+
+L& T Finance Holdings Limited
+
+Parent
+
+L&T Financial Consultants Limited
+
+Subsidiary
+
+L& T Finance Limited
+
+Subsidiary
+
+Sunshine Tower, Level 19, Senapati Ba pat Marg, Elphinstone Road, Mumbai 400013, India
+T: +9122 6143 7333 E: info@kkcllp.in W: www.kkcllp.in LLPIN: AAP-2267
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+kkc & associates Up
+chartered accountants
+(formerly Khimji Kunverji & Co LLP)
+
+Name of the entity
+
+Relationship
+
+L&T Mutual Fund Trustee Limited
+
+Subsidiary
+
+L&T Infra Credit Limited
+
+Subsidiary
+
+L&T Investment Management Limited
+
+Subsidiary
+
+L&T Infra Investment Partners Advisory Private Limited
+
+Subsidiary
+
+Mudit Cement Private Limited
+
+Subsidiary
+
+L&T Infra Investment Partners Trustee Private Limited
+
+Subsidiary
+
+L&T Infra Investment Partners Fund
+
+Subsidiary
+
+Conclusion
+
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above and based on
+the consideration of the other auditors referred to in paragraph 6 below, nothing has come to our
+attention that causes us to believe that the accompanying Statement prepared in accordance with the
+applicable Ind AS and other recognized accounting practices and policies has not disclosed the
+information required to be disclosed in terms of Regulation 33 and Regulation 52(4) read with Regulation
+63 of the Listing Regulations, includ ing the manner in which it is to be disclosed, or that it contai ns any
+material misstatement or that it has not been prepared in accordance with the relevant prudential no rms
+issued by the Reserve Bank of India in respect of income recognition, asset classification, provisioning
+and other related matters.
+
+Other Matters
+
+6.
+
+We did not review the financial resu lts of seven subsidiaries included in the Statement, whose financial
+results, reflect total assets of Rs. 1,07,375.02 Crores as at 30 September 2022 and total revenues of Rs.
+3,233.37 Crores and Rs. 6,308.62 Crores, total net profit after tax of Rs. 433.59 Crores and Rs. 666. 79 Crores
+and total comprehensive income of Rs. 429.12 Crores and of Rs. 692.80 Crores for the quarter ended 30
+September 2022 and for the period from 1 April 2022 to 30 September 2022 respectively, and cash
+outflows (net) of Rs. 2,521.78 Crores for the period from 1 April 2022 to 30 September 2022, as considered
+in the Statement. These financial results have been reviewed by other auditors whose reports have been
+furnished to us by the Management and our conclusion on the Statement, in so far as it relates to the
+amounts and disclosures included in respect of these subsidiaries, is based solely on the reports of the
+other aud itors and the procedures performed by us as stated in paragraph 3 above.
+Our conclusion on the Statement is not modified in respect of the above matter.
+
+Sunshine Tower, Level 19, Senapati Ba pat Marg, Elphinstone Road, Mumbai 400013, India
+T: +9122 6143 7333 E: info@kkcllp.in W: www.kkcllp.in LLPIN: AAP-2267
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+kkc & associates lip
+chartered accountants
+(formerly Khimji Kunverji & Co LLP)
+
+7.
+
+The Statement includes the financial results of two subsidiaries which have not been reviewed/audited
+by their auditors, whose financial results reflect total assets of Rs. 396.28 Crores as at 30 September 2022
+and total revenue of Rs. 0.04 Crores and Rs. 0.07 Crores, total net loss after tax of Rs. 1.89 Crores and Rs.
+3.94 Crores and total comprehensive loss of Rs. 1.89 Crores and Rs. 3.94 Crores for the quarter ended 30
+September 2022 and for the period from 1 April 2022 to 30 September 2022 respectively, and cash inflows
+(net) of Rs. 0.01 Crores for the period from 1 April 2022 to 30 September 2022 as considered in the
+Statement. According to the information and explanations given to us by the Management, these
+financial results are not material to the Group.
+Our conclusion on the Statement is not modified in respect of the above matter.
+
+For KKC & Associates LLP
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+Firm Registration Number: 105146W/W100621
+
+Hasmukh B Dedhia
+Partner
+ICAI Membership No: 033494
+UDIN: 22033494BAJUWA9239
+Place: Mumbai
+Date: 20 October 2022
+
+Sunshine Tower, Level 19, Senapati Ba pat Marg, Elphinstone Road, Mumbai 400013, India
+T: +9122 6143 7333 E: info@kkcllp.in W: www.kkcllp.in LLPIN: AAP-2267
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+L&T FI NANCE HOL DI NGS LIM ITED
+CIN. L6712 0M H2008 PLC l 81833
+Regd. Office : Brindavan, Plot No. 177, C.S.T. Road, Ka li na, Santacruz (East), Mum bai - 400 098, Maharasht ra, India
+Website: www.ltfs.com
+Email: ig rc @ltfs.co m Pho ne : +9122 621 2 5000 Fax: +9 1 2262 12 5553
+(t in C ror e)
+
+STATEMENT OF CONSOLIDAT E D FINANC IAL RESULTS FO R T HE QUARTER AN D S IX MO NTHS EN DED SEPTEMBE R 30, 2022
+
+Quarter ended
+Particulars
+
+Sr . No.
+
+(i)
+(ii)
+(iii)
+(iv)
+(v )
+(I)
+(II)
+(Ill)
+(i)
+(ii)
+(iii)
+(iv)
+(v)
+(vi)
+(vii)
+(viii)
+(IV)
+(V)
+(\1)
+(VII)
+(VIII)
+
+Continuing operations
+Revenue from operations
+Interest income
+Dividend income
+Rental income
+Fees and commission income
+Net gain on fair value changes
+Total revenue from operations
+Other income
+Total income (l+11)
+Expense~
+
+Finance costs
+
+Fees and commission expenses
+Net loss on fair value changes
+Net loss on derecognition of financial instruments under amortised cost category
+Impainnent on financial instruments
+Employee benefits expense
+Depreciation, amortisation and impainnent
+Other ex penses
+Total expenses
+Profit before exceptional items and tax (Ill-IV)
+Exceptional items
+Profit before tax (V+VI)
+Tax expense :
+( I)
+Current tax
+Deferred tax
+(2)
+(IX) Profit after tax from continuing operations (VII-VIII)
+(X)
+Add: Share in profit of associate company
+(XI) Profit after tax from continuing operations and share in profit of associate compa ny
+Discontinued operations (refer note 7)
+(XII) Profit before tax from discontinued operations
+(XIII) Tax expense from discontinued operations
+(XIV) Profit after tax from discontinued operations (XII-XIII)
+(XV) Net profit after lax from total operations for the period/year (XI+XIV) (XVI ) Profit for the period/year attributable to:
+Owners of the company
+Non-controlling interest
+(XVII) Other comprehensive income
+A (i) Items that will not be reclassified to profit or loss (net of tax)
+(a) Remeasurements of the defrned benefit plans
+(b) Equity instruments through other comprehensive income
+B (i) Items that may be reclassified to profit or loss (net of tax)
+(a) Debt instruments through other comprehensive income
+(b) The effective portion of gains and loss on hedging instruments in a cash flow hedge
+(c) Ex change differences in translating the frnancial statements of foreign operations (net)
+Other comprehensive income for the period/year attributable to:
+Owners of the company
+Non-controlling interest
+(XVIII) Total comprehensive income (XV+XVII)
+Total comprehensive income for the period/year attributable to:
+Owners of the company
+Non-controlling interest
+(XIX) Paid-up equity share cap ital (face _value of~ IO eac h) (refer note 6)
+(XX) Other equity
+(XXI) Earnings per share (*not annualised) :
+Continuing operations :
+(a) Basic(~)
+(b) Diluted (~)
+Discontinued operations :
+Basic( ~)
+(a)
+(b) Diluted (~)
+Total operations :
+(a) Basic(~)
+(b) Diluted(~)
+
+September 30,
+2022
+(U naudited)
+
+June 30,
+2022
+(U naudited)
+
+Six months ended
+September 30,
+2021
+(U naudited)
+
+September 30,
+2022
+(U naud ited)
+
+Se ptember 30,
+2021
+(Unaudited)
+
+Year ended
+Ma rch 31,
+202 2
+(Audited)
+
+3,086 .1 9
+0.02
+1.30
+46.53
+4 06
+3, 138. 10
+119 .26
+3,257.36
+
+2,946.59
+0.0 1
+1.37
+33 .90
+6.53
+2,988.40
+147.40
+3, 135.80
+
+2,902 .79
+0.0 1
+2.04
+5 1.62
+1.94
+2,958.40
+83. 16
+3,041.56
+
+6,032.78
+0.03
+2.67
+80.43
+10.5 9
+6, 126.50
+266.66
+6,393. 16
+
+5,9 1 I.OS
+0.02
+4.27
+93.86
+2.97
+6,012. 17
+145. 10
+6, 157.27
+
+11 ,704.1 7
+0. 18
+7.92
+2 10.2 1
+7.22
+I 1,929.70
+393.8 5
+12,323.55
+
+1,438 .46
+0.26
+111.73
+59.52
+405 .28
+342.09
+27.09
+3 17.38
+2,701.81
+555.55
+
+1,41 3.20
+0.27
+59.64
+72.99
+666 .3 1
+296.9 1
+27.35
+292 .35
+2,829.02
+306.78
+
+1,445.41
+0.27
+663.67
+75.82
+43 .46
+261.71
+27.99
+267.38
+2,785.71
+255.85
+
+2,85 1.66
+0. 53
+17 1.37
+132 .51
+1,07 1.59
+639 .00
+54.44
+609.73
+5,530.83
+862.33
+
+2,95 4.94
+0.54
+746. 14
+108 .11
+834.92
+529.25
+50.58
+498.15
+5,722.63
+434.64
+
+5,753.79
+1.06
+1,089. 11
+285.0 1
+1,709. 17
+1,094.84
+102 .64
+1,065 .08 .
+11, 100.70
+1,222.85
+
+555.55
+
+306.78
+
+255.85
+
+862.33
+
+434.64
+
+1,222.85
+
+23 1.84
+(36. 60)
+360.31
+
+39 .2 1
+45 .92
+221.65
+
+(246.8 1)
+330.04
+172.62
+
+271.05
+9 .32
+581.96
+
+4 1.38
+90.71
+302.55
+
+210.89
+162.73
+849.23
+
+360.31
+
+221.65
+
+172 .62
+
+581.96
+
+302.55
+
+849.23
+
+57.06
+11.80
+45.26
+405.57
+
+49. 17
+9.65
+39.52
+261.17
+
+63 .47
+13.10
+50.37
+222 .99
+
+106.23
+2 1.45
+84.78
+666.74
+
+122.56
+25. 10
+97.46
+400.01
+
+25 1.96
+51.95
+200.01
+1,049.24
+
+406.43
+(0.86)
+(55.93)
+
+262. 10
+(0.93)
+(29.86)
+
+224.03
+(1.04)
+(5.93)
+
+668.53
+(1.79)
+(85.79)
+
+40 1.88
+( 1.87)
+22.20
+
+1,070. 11
+(20.87)
+64.13
+
+(0. 17)
+
+( 1.46)
+
+(0. 14)
+
+(1.63)
+
+(2.03)
+
+0.67
+
+(4.83)
+(50.93)
+
+( 16.24)
+( 12. 16)
+
+28.69
+(3 4.48)
+
+(2 1.07)
+(63.09)
+
+28.70
+(4.47)
+
+21.84
+41.62
+
+(55.93)
+
+(29.86)
+
+(5.93)
+
+(85.79)
+
+22.20
+
+64.13
+
+349.64
+
+231.31
+
+21 7. 06
+
+580.95
+
+422.21
+
+1, 11 3.37
+
+350.50
+(0.8 6)
+2,4 76.02
+
+23 2.24
+(0.93)
+2,474.90
+
+2 18.10
+( 1.04)
+2,472.88
+
+582 . 74
+( 1.79)
+2,476.02
+
+424.08
+(1.87)
+2,472.88
+
+1, 134.24
+(20.87)
+2,474.04
+17,473.66
+
+• 1.46
+*1.45
+
+*0.9 1
+*0.9 1
+
+•Q.7 1
+*0.70
+
+*2.36
+*2.35
+
+• 1.24
+
+*l.23
+
+3.52
+3.5 1
+
+*0. 18
+*0. 18
+
+*0.1 6
+*0. 16
+
+•0.20
+•0.20
+
+*0.34
+*0.34
+
+*0.39
+*0.39
+
+0.8 1
+0.8 1
+
+* 1.64
+• 1.63
+
+*1.07
+*1.07
+
+*0.9 1
+*0.90
+
+*2. 70
+*2.69
+
+*1.63
+*1.62
+
+4.33
+4.32
+
+
+Notes:
+Consolidated statement of assets and liabilities as at September 30, 2022
+(tin Cro r e)
+
+Particulars
+
+As at
+September 30,
+2022
+(Unaudited)
+
+As al
+Ma rch 31,
+2022
+(Audited)
+
+ASSETS:
+(I)
+
+Financial assets
+
+(a)
+(b)
+(c)
+(d)
+
+Cash and cash equivalents
+Bank balance other than (a) above
+Derivative financial instruments
+Receivables
+(i) Trade receivables
+(ii) Other receivables
+Loans
+Investments
+Other financial assets
+
+2,443.97
+4,117.68
+204.64
+
+4,9 15.98
+3,054.44
+207.12
+
+5.27
+172.04
+85,237.43
+11 , 134.83
+96.47
+
+15.92
+47.76
+82,469.44
+11 ,916.94
+93.31
+
+(I)
+(g)
+(h )
+(i)
+
+Non-financial assets
+Current tax assels (net)
+Deferred tax assets (net)
+Investment property
+Property, plant and equipment
+Intangible assets under development
+Goodwill
+Other intangible assets
+Right of use asset
+Other non-fmancial assets
+
+797.58
+1,458.04
+311.68
+36.03
+9.91
+13.40
+120.43
+38.88
+686.02
+
+695.99
+1,444.57
+324.18
+23.98
+2 1.8 1
+13.40
+11 6.02
+31.23
+682.68
+
+(3)
+
+Group of asset classified as held for sale
+
+770.97
+
+827.4 1
+
+(e)
+(l)
+(g)
+
+(2)
+(a)
+(b)
+(c)
+(d)
+(e)
+
+1,07,655.27
+
+TOTAL - ASSETS
+
+1,06,902.18
+(ti n Crore)
+
+Particulars
+
+(1 )
+(a)
+
+(b)
+
+As al
+September 30,
+2022
+(Unaudited)
+
+As at
+
+March 31,
+2022
+(Audited)
+
+LIABILITIES
+Financial liabilities
+Derivative financial instruments
+Trade payables
+
+146.32
+1.32
+649.47
+
+0.19
+432.43
+
+39,968.82
+41 ,916.0 1
+3,457.71
+44.39
+475 .61
+
+6.49
+42.194.10
+39.323.82
+3.683.32
+35.53
+672.26
+
+(d)
+
+Non financial liabilities
+Current tax liabilities (net)
+Provisions
+Deferred tax liabilities (net)
+Other non-fmancial liabilities
+
+246.43
+34.40
+21.89
+34.23
+
+235.45
+28.15
+21.80
+56.1 3
+
+(3)
+
+Group of liabilities classified as held for sale
+
+49.22
+
+84.98
+
+(4)
+
+(b)
+
+EQUITY
+Equity share capital
+Other equity
+
+2,476.02
+17,955.39
+
+2,474.04
+17,473.66
+
+(5)
+
+Non-controlling interest
+
+178.04
+
+179.83
+
+1,07,655.27
+
+1,06,902.18
+
+(i) Total outstanding dues of micro enterprises and small enterprises
+(ii) Total outstanding dues of creditors other than micro enterprises and small enterprises
+(c)
+
+(d)
+
+(e)
+(I)
+(g)
+
+(h)
+
+(2)
+(a)
+
+(b)
+(c)
+
+(a)
+
+Other payables
+
+(i) Total outstanding dues of micro enterprises and small enterprises
+(ii) Total outstanding dues of creditors other than micro enterprises and small enterprises
+Debt securities
+Borrowings (other than debt securities)
+Subordinated liabilities
+Lease -liability
+Other financial liabilities
+
+TOTAL - LIABILITIES AND EQUITY
+
+
+Statement of Consolidated Cash Flows for the six months ended September 30, 2022
+
+September 30,
+2022
+(Unaudited)
+
+(tin Crore)
+Six months
+ended
+September 30,
+2021
+(U naudited)
+
+862.33
+106.23
+
+434.64
+122.56
+
+54.81
+(0.02)
+52.6 1
+108. 17
+132.51
+1,071.59
+17.54
+
+51.32
+(0.04)
+237.3 1
+495. 13
+108. 11
+834.92
+7.23
+
+Operating profit before working capital changes
+Changes in working capital
+
+2,405.77
+
+2,291.18
+
+Increase in fmancial and non-financial assets
+Increase in fmancial and non-financial liabilities
+
+(58. 16)
+330.64
+
+( 1, 102.00)
+466.36
+
+(391.63)
+(4,025 .48)
+(1,738.86)
+
+( 197.76)
+5,545.92
+7,003.70
+
+11.51
+3,623.02
+
+0.54
+1,10734
+
+(64.22)
+( 1,266.20)
+(2,975.87)
+(671.76)
+
+(39.52)
+(3,209.48)
+(2,384.06)
+(4,525.18)
+
+7.25
+10,2 18.1 8
+
+9.84
+6,895.70
+
+Six months
+ended
+
+Particulars
+
+A. Cash flow from operating activities
+Profit before tax from :
+
+Continued operations
+Discontinued operations
+Adjustment fo r:
+
+Depreciation, amortisation and impainnent
+Loss on sale of property, plant and equipment (net)
+Net fair value loss on loan asset
+Net fair value loss/ (gain) on financial instruments
+Net loss on derecognition of financial instruments under amortised cost category
+Impainnent on financial instruments
+Share based payment to employees
+
+Cash generated from operations
+
+Direct taxes paid
+Loans repaid (net of disbursement)
+Net cash flow (used in) / generated from operating activities (A)
+B. Cash flows from investing activities
+Add: Inflow from investing activities
+
+Proceeds from sale of property, plant and equipment
+Proceed from sale of investments
+Less: Outflow from investing activities
+
+Purchase of property, plant and equipment and Intangible assets (including under development)
+Investment in other bank balances
+Purchase of investments
+Net cash flow used in investing activities (8)
+C. Cash flows from financing activities
+Add: Inflow from financing activities
+
+Proceeds from issue of share capital including security premiwn
+Proceeds from borrowings
+Less: Outflow from financing activities
+
+Payment to non-controlling interests
+Share issue expenses
+Dividend paid (including dividend distribution tax)
+Repayment of borrowing
+Redeinption of preference shares
+
+1.72
+(0. 15)
+
+Net cash used in financing activities (C)
+
+(123.8 1)
+(10,126.06)
+(35.75)
+(60.19)
+
+Net decrease in cash and cash equh1 alents (A+B+C)
+
+(2,470.81)
+
+(1,985.11)
+
+Cash and cash equivalents as at beginning of the period
+Less: Cash and cash equivalents for discontinued operations (assets held for sale)
+Cash and cash equiva lents as at end of the period
+
+4,9 15.98
+(1.20)
+2,443.97
+
+6,947.79
+( 1.51 )
+4,96Ll7
+
+( 11 ,370.74)
+(4,463.63)
+
+These consolidated financial results have been prepared in accordance with the recognition and measurement principles of Indian Accounting Standard ("Ind AS") prescribed under section 133 of the
+Companies Act 2013 (the "Ad") read with rele·vant rules issued thereunder and the other accounting principles generally accepted in lndia.
+4
+
+These consolidated financials results have been reviewed by the Audit Committee and approved by the Board of Directors at its meeting held on October 20, 2022. The Statutory Auditor of the Company
+has carried out a Limited Rev iew of the aforesaid results.
+The Company reports q\lllrterly financial results of the group on a consolidated basis, pursuant to Regulation 33 of the SEBI (Listin g Obligations and Disclosure Requirements) Regulations, 2015 as
+amended read with circular dated July 5, 2016. The standalone financial results are available on the website of the Company at www.ltfs.com, the website of BSE Limited ("BSE") at www.bseindia.com
+and on the website of National Stock Exchange of lndia Limited ("NSE") at www.nseindia.com. The specified items of the standalone financial results of the Company for the quarter and six months ended
+September 30, 2022 are given below.
+(tin Crore)
+
+Particulars
+
+Total income
+Profit/(loss) before tax
+Profit/(loss) after tax
+Total comprehensive income
+
+September 30,
+2022
+(Unaudited)
+113 .85
+376.55
+326. 18
+274.73
+
+Quarter ended
+June 30,
+2022
+(Unaudited)
+
+23.11
+16.21
+6.03
+(5 4.32)
+
+Six months ended
+September 30,
+2021
+(Unaudited)
+
+26.72
+(5.66)
+( 19.03)
+(18 .97)
+
+September 30,
+
+2022
+(Unaudited)
+136.96
+392.76
+332.2 1
+220.41
+
+Year ended
+
+September 30,
+2021
+(Unaudited)
+
+58. 18
+(8.0 1)
+(21.38)
+(21.33)
+
+March 31,
+2022
+(Audited)
+
+350.46
+254.43
+218.18
+220.60
+
+6
+
+The Company, during the quarter and six months ended September 30, 2022 has allotted 11 ,12,627 and 19,8 1,5 13 equity shares respectively of t!O each, full y paid up, on exercise of options by
+employees, in accordance with the Company's Employee Stock Option Scheme(s).
+
+7
+
+The Company has entered into a definitive agreement with HSBC Asset Management (India) Private Limited (" HSBC AMC") on December 23 , 2021 to sell 100% equity shares of L&T Investment
+Management Limited (" LTIM"), a wholly owned subsidiary of the Company, which is the invesbnent manager of L&T Mutual Fune!, for an aggregate purchase consideration of USD 425 million (subject
+to adjustments as set out in the definitive agreement). In addition, the Company will also be entitled to surplus cash balance available with LTIM in excess of regulatory and investment capital
+requirements until the completion of the acquisition. Cash, cash equiva lents and liquid investments in the books of LTIM as on September 30, 2022 is t 133. 15 Crs. SEBI vide its letter dated October 11,
+2022 and October 14, 2022 has granted its no objection to LTIM for the said transaction. Accordingly, as required by Ind-AS 105 , LTIM has been presented in the aforesaid financial results as "NonCWTent Assets held for sale and discontinued operations".
+
+
+The Group has taken necessary steps to comply with the norms/changes for regulatory reporting, with effect from October 01 , 2022 as clarified vide RBI circular dated November 12, 2021 read with
+circular dated February 15, 2022. These changes have no impact on the financial results for the quarter and six months ended September 30, 2022.
+9
+
+The Reserve Bank of India vide its press release dated September 30, 2022 has categorised wholly owned subsidiary of the Compaoy, L&T Finance Limited in the Upper layer wider Scale Based
+Regulation (SBR) for NBFCs. The Company and another subsidiary, L&T Infra Credit Limited, have been categorised in the Middle layer vide Scale Based Regulation, a revised regulatory framework
+issued by RBI for NBFCs on October 22, 2021. The group is taking necessary steps for complying with the requirements of SBR as applicable.
+
+IO
+
+Consolidated segment wise revenue, result, total assets and total liabilities in terms of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended.
+(fin Crore)
+
+Particulars
+
+Sr. No.
+
+September 30,
+2022
+<Unaudited)
+
+Quarter ended
+June 30,
+2022
+(Unaudited)
+
+Six months ended
+September 30, September 30,
+2022
+2021
+(Unaudited)
+(Unaudited)
+
+September 30,
+2021
+(Unaudited)
+
+2,029.42
+1,060.41
+31.17
+226.02
+3,347.02
+(92 .84)
+(116.08)
+3,138.10
+
+1,860.84
+1,068.23
+40.55
+123.15
+3,092.77
+(83.72)
+(20.65)
+2,988.40
+
+1,621.97
+1,242 .00
+51.52
+170. 12
+3,085.61
+(98.71)
+(28.50)
+2,958.40
+
+3,890.26
+2,128.64
+71.71
+349.18
+6,439.79
+(176.56)
+(136.73)
+6,126.50
+
+3,298.42
+2,518.82
+111.38
+331.46
+6,260.08
+(187.35)
+(60.56)
+6,012. 17
+
+6,764.79
+4,807.72
+213.99
+892.65
+12,679.15
+(390.68)
+(358.77)
+11,929.70
+
+437.32
+123.52
+(31.80)
+83.57
+612.61
+(57.06)
+555.55
+
+258.54
+58.04
+(48.40)
+87.77
+355.95
+(49.17)
+306.78
+
+230.14
+11.76
+(13.92)
+91.34
+319.32
+(63.47)
+255.85
+
+695 .86
+181.56
+(80.20)
+171.34
+968.56
+(106.23)
+862.33
+
+289.32
+204.24
+(122.72)
+186.36
+557.20
+(122.56)
+434.64
+
+991.90
+413.46
+(302.54)
+371.99
+1,474.81
+(251.96)
+1,222.85
+
+55,330.02
+46,264.44
+2, 112.97
+12,612.55
+1,16,319.98
+(10,939.85)
+1,05,380.13
+2,275.14
+1,07,655.27
+
+49,418.02
+47,952.06
+2,176.51
+12,834.58
+1,12,381.17
+(10,900.17)
+1,01,481.00
+2,178.90
+1,03,659.90
+
+44,002.21
+53,068.79
+2,930.24
+13,884.92
+1,13,886.16
+(10,912.90)
+1,02,973.26
+2,361.90
+1,05,335.16
+
+55,330.02
+46,264.44
+2,112.97
+12,612.55
+1,16,319.98
+(10,939.85)
+1,05,380.13
+2,275.14
+1,07,655.27
+
+44,002.2 1
+53 ,068.79
+2,930.24
+13,884.92
+1,13,886.16
+(10,912.90)
+1,02,973.26
+2,361.90
+1,05,335.16
+
+47,511.61
+52,873.30
+2,436.75
+12,830.99
+1,15,652 .65
+(10,906.45)
+1,04,746.20
+2,155.98
+1,06,902.18
+
+46,493.56
+39,423.86
+1,775.35
+443.87
+88,136.64
+(1 , 181.10)
+86,955.54
+268.32
+87,223.86
+
+41 ,352.09
+40,680.24
+1,82 1.11
+370.76
+84,224.20
+(1,016.63)
+83,207.57
+259.30
+83,466.87
+
+37,245.34
+45,484.27
+2,479.40
+1,560.70
+86,769.71
+(1,006.40)
+85,763.31
+357.65
+86,120.96
+
+46,493.55
+39,423.86
+1,775.35
+443.87
+88,136.63
+(1,181.10)
+86,955.53
+268.32
+87,223.85
+
+37,245.34
+45 ,484.27
+2,479.40
+1,560.70
+86,769.71
+(1,006.40)
+85,763.31
+357.65
+86,120.96
+
+40,113.33
+45 ,176.49
+2,057.14
+428.06
+87,775.02
+(1,082.04)
+86,692.98
+261.50
+86,954.48
+
+Year ended
+March 31,
+2022
+(Audited)
+
+Gross segment revenue
+(a)
+
+Retail business
+
+(b)
+(c)
+(d)
+
+Wholesale business
+Defocused business
+Others
+Total
+Less: Revenue of discontinued operations (refer note 7)
+Less: Inter segment revenue
+Segment revenue from continuing operations
+Segment result
+
+(a)
+(b)
+(c)
+(d)
+
+(a)
+
+(b)
+(c)
+(d)
+
+Retail business
+Wholesale business
+Defocused business
+Others
+Total
+Less: Results of discontinued operations (refer note 7)
+Profit before tax from continuing operations (including exceptional items)
+Segment assets
+Retail business
+Wholesale business
+
+Defocused business
+Others•
+Sub total
+
+Less: Inter segment assets
+(e)
+
+Segment assets
+Unallocated
+Total assets
+Segment liabilities **
+
+(a)
+(b)
+(c)
+(d)
+
+Retail business
+Wholesale business
+
+Defocused business
+Others•
+Sub total
+
+Less: Inter segment liabilities
+(e)
+
+Segment liabilities
+Unallocated
+Total liabilities
+
+• Includes group of assets and babthlles classified as held for sale
+
+•• lncluding non controlling interest
+(i)
+
+The Group has reported segment information as per Indian Accounting Standard I08 "Operating Segments" (Ind AS I08) read with SEB! circular dated July 5, 2016. The identification of operating
+
+segments is consistent with performance assessment and resource allocation by the management.
+(ii)
+
+Segment composition :
+Retail Finance comprises of Farmer Finaoce (Farm Equipment Finaoce aod Agri Allied Finance), Rural Business Finance (Micro Finance Loans and Rural Business loans), Urban Finance (Two wheeler
+Finance, Consumer Loaos, Retail Housing Loans and Loans against Property), SME Loans and Retail Portfolio Acquisitions.
+Wholesale fmance comprises of Real Estate Finaoce aod Infrastructure finance.
+Defocused Business comprises of Structured Corporate Loans, Debt Capital Market and other discontinued products.
+
+Others comprises of Asset Management, etc.
+Unallocated represents tax assets and tax liabilities.
+(iii)
+
+The Group has changed its composition of reportable segments to Retail Finance and Wholesale finance from Rural Finance, Housing Finance and Infrastructure Finance effective from April I, 2022 .
+Consequently, the Group has restated the corresponding items of segment information for previous periods/year to make them comparable with those of current period.
+
+
+11
+
+The statement includes the results for the quarter ended September 30, 2022 and September 30, 2021 being the balancing figure of the published year to date figures upto the six months and first quarter of
+the respective fmancial year, which were subject to limited review by the statut0I)' auditor of the company.-
+
+12
+
+Previous periods/year figures have been regrouped/reclassified to make them comparable with those of current period.
+
+For and on behalf of the Board of Directors
+L&T Finance Holdings Limited
+
+Dinanath Dubhash i
+Managing Dir~c r & Chief Executive Officer
+(.!:'., DIN :03545900
+~
+
+Place: Mwnbai
+Date : October 20, 2022
+
+
+L&T FINANCE HOLDINGS LIMITED
+CIN. L67120MH2008PLC181833
+Regd. Office : Brindavan, Plot No. 177, C.S.T. Road, Kalina, Santacruz (East), Mumbai - 400 098, Maharashtra, India
+Website: www.ltfs.com
+Email: igrc@ltfs.com Phone: +91 22 6212 5000 Fax: +91 22 6212 5553
+Annexure 1:
+Disclosure in compliance with · Regulations 52(4) of of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 as amended, for the six months ended September 30, 2022
+Sr.No.
+
+l
+2
+3
+
+Debt service coverage ratio :
+
+4
+5
+6
+7
+8
+9
+10
+(a)
+(b)
+11
+
+Ratio (Consolidated)
+4.24
+
+Particular
+Debt - Equity Ratio 1 :
+
+Not Applicable
+Not Applicable
+
+Interest service coverage ratio:
+Outstanding redeemable preference share (quantity)
+Outstanding redeemable preference share (~ in crore)
+Capital redemption reserve(~ in crore)
+Debenture redemption reserve(~ in crore)
+
+1,00,02,198
+318.15
+68.85
+Nil
+20,150.62
+
+Net worth(~ in crore)2 :
+Net profit after tax(~ in crore)
+Earnings per equity share :
+Basic (~) (* not annualised)
+Diluted(~) (* not annualised)
+
+666.74
+
+Current ratio 3 :
+
+*2.70
+*2.69
+Not Applicable
+
+12
+
+Long term debt to working capitai3:
+
+Not Applicable
+
+13
+
+Bad debts to Account receivable ratio 3 :
+
+Not Applicable
+
+14
+
+Current liability ratio 3 :
+
+Not Applicable
+
+15
+
+Total debts to total assets4 :
+
+16
+
+Debtors tumover3 :
+
+Not Applicable
+
+17
+
+Inventory tumover3 :
+
+Not Applicable
+
+18
+
+Operating margin 3 :
+
+Not Applicable
+10.43%
+
+0.79
+
+19
+
+Net profit margin 5:
+
+20
+(i)
+
+Sector specific equivalent ratios
+Capital Ratio (%)3 :
+
+Not Applicable
+
+(ii)
+
+Leverage Ratio 3 :
+
+Not Applicable
+
+(iii)
+
+Liquidity coverage ratio 3
+
+Not Applicable
+
+(iv)
+
+CRAR(%)3
+
+Not Applicable
+
+(iv)
+
+Gross Stage 3 (% )3
+
+Not Applicable
+
+(v)
+
+Net Stage 3 (%)3
+
+Not Applicable
+
+Note:
+1
+2
+3
+4
+5
+
+Debt-equity ratio= (Debt securities+ Borrowings ( other than debt securities)+ Subordinated liabilities) / Networth.
+Netwoth is calculated as defined in section 2(57) of Companies Act 2013.
+The Company is registered under the Reserve Bank oflndia Act, 1934 as Non-Banking Financial Company, hence these
+ratios are generally not applicable at consolidated level.
+Total debts to total assets = (Debt securities + Borrowings (other than debt securities) + Subordinated liabilities) / total
+assets.
+Net profit margin= Net profit after tax / total income.
+
+0,SSOC'/
+
+~ ~ M 1$>,...
+hartered Cl) }
+i ~ Accountants (/)
+c.,
+
+~
+
+oo/;
+
+®
+
+iF
+
+~
+
+® ii}
+
+.~
+
+;::
+
+~'b
+
+-*
+
+
+kkc & associates Up
+chartered accountants
+(formerly Khimji Kunverji & Co LLP)
+
+Independent Auditor's review report on unaudited standalone quarterly financial results of L& T Finance Holdings Limited
+under Regulation 33 and Regulation 52(4) read with Regulation 63 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+To
+The Board of Directors of
+L&T Finance Holdings Limited
+
+Introduction
+1.
+
+We have reviewed the accompanying statement of unaudited standalone financial results of L&T Finance Holdings
+Limited ('the Company') for the quarter ended 30 September 2022 and year to date results for the period from 1 April
+2022 to 30 September 2022('the Statement'), being submitted by the Company pursuant to the requirements of
+Regulation 33 and Regulation 52(4) read with Regulation 63 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended ('Listing Regulations').
+
+2.
+
+This Statement, which is the responsibility of the Company's Management and approved by the Board of Directors of
+the Company, has been prepared in accordance with the recognition and measurement principles laid down in the
+Indian Accounting Standard ('Ind AS'} 34 'Interim Financial Reporting' specified in section 133 of the Companies Act,
+2013, the circulars, guidelines and directions issued by Reserve Bank of India ('RBI') from time to time ('RBI
+guidelines') and other accounting principles generally accepted in India and in compliance with Regulation 33 and
+Regulation 52(4) read with Regulation 63 of the Listing Regulations. Our responsibility is to express a conclusion on
+the Statement based on our review.
+
+Scope of Review
+3.
+
+We conducted our review in accordance with the Standard on Review Engagements ('SRE') 2410, 'Review of Interim
+Financial Information Performed by the Independent Auditor of the Entity' issued by the Institute of Chartered
+Accountants of India. This standard requires that we plan and perform the review to obtain moderate assurance as
+to whether the Statement is free of material misstatement. A review is limited primarily to inquiries of company
+personnel and analytical procedures applied to financial data and thus provides less assurance than an audit. We
+have not performed an audit and accordingly, we do not express an audit opinion.
+
+Conclusion
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to believe that the
+accompanying Statement prepared in accordance with the applicable Ind AS and other recognized accounting
+practices and policies has not disclosed the information required to be disclosed in terms of Regulation 33 and
+Regulation 52(4) read with Regulation 63 of the Listing Regulations, including the manner in which it is to be
+disclosed, or that it contains any material misstatement or that it has not been prepared in accordance with the
+relevant prudential norms issued Reserve Bank of India in respect of income recognition, asset classification,
+provisioning and other related matters.
+
+For KKC & Associates LLP
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+Firm Registration Number: 105146W/W100621
+
+·~~
+Hasmukh B Dedhia
+Partner
+ICAI Membership No: 033494
+UDIN: 22033494BAJTZU9182
+Place: Mumbai
+Date: 20 October 2022
+
+Sunshine Tower, Level 19, Senapati Ba pat Marg, Elphinstone Road, Mumbai 400013, India
+T: +9122 6143 7333 E: info@kkcllp.in W: www.kkcllp.in LLPIN: AAP-2267
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+L&T FINANCE HOLDINGS LIMITED
+CIN. L67120MH2008PLCl81833
+Regd. Office: Brindavan, Plot No. 177, C.S.T. Road, Kalina , Santacruz (East), Mumbai - 400 098, Maharashtra , India
+
+Website: www.ltfs.com
+
+Email: igrc@;ltfs.com
+
+Phone: +91226212 5000
+
+Fax: +91226212 5553
+(fin Crore)
+
+Sr.
+No.
+
+Particulars
+
+STATEMENT OF STANDALONE FINANCIAL RES UL TS FOR THE QUARTER AND SIX MONTHS ENDED SEPTEMBER 30, 2022
+Quarter ended
+Six months ended
+June 30,
+September 30,
+September 30,
+September 30,
+September 30,
+2022
+2022
+2021
+2022
+2021
+(Unaudited)
+(Unaudited)
+(Unaudited)
+(Unaudited)
+(Unaud ited)
+
+Year Ended
+March 31 ,2022
+(Audited)
+
+Revenue from operations
+
+(i)
+(ii)
+(iii)
+
+Interest income
+Dividend income
+Net gain on fair value changes
+
+([) Total revenue from operations
+(II) Other income
+(Ill) Total income (1+11)
+
+(i)
+(ii)
+(iii)
+
+Expenses
+Finance costs
+lmpainnent on financial instruments
+Employee benefits expenses
+Depreciation, amortization and impainnent
+Other expenses
+
+(iv)
+(v)
+(IV) Total expenses
+(V) Profit / (Loss) before exceptional items and tax (Ill-IV)
+(VI) Exceptional items (refer note 5)
+(VII) Profit / (Loss) before tax (V+VI)
+(VIII) Tax expense:
+(I)
+Current tax
+
+(2)
+Deferred tax
+(IX) Profit / (Loss) for the period/ year (VII-VIII)
+(X) Other comprehensive income-(A) Items that will not be reclassified to profit or loss
+Remeasurements oftbe defined benefit plans (net of tax)
+(B) Items that will be reclassified to profit or loss
+
+The effective portion of gains and loss on hedging instruments in a
+cash flow hedge (net of tax)
+(XI) Total comprehensive income (IX+X)
+(XII) Paid-up equity share capital (Face value of~ I0/- each) (refer note 3)
+(XIII) Other equity
+(XIV) Earnings per equity share (*not annualised):
+(a) Basic(~)
+
+(b)
+
+Diluted(~)
+
+22.31
+88. 14
+0.67
+111.12
+2.73
+113.85
+
+20.05
+
+24.11
+
+42.36
+88.14
+0.67
+
+51.96
+
+84.05
+251.82
+
+20.05
+3.06
+23.11
+
+24.11
+2.61
+26.72
+
+131.17
+
+51.96
+6. 22
+58.18
+
+335.87
+14.59
+350.46
+
+2.11
+0.03
+2.73
+0. 10
+15.33
+20.30
+93.55
+283.00
+376.55
+
+2.10
+3.09
+0.09
+1.62
+6.90
+16.21
+
+27.71
+(0.04)
+2.63
+0.10
+1.98
+32.38
+(5.66)
+
+56.06
+(0.09)
+6.28
+0. 19
+3.75
+66.19
+(8.01)
+
+73.49
+0.02
+14.70
+0.37
+7.45
+96.03
+254.43
+
+16.21
+
+(5.66)
+
+4.21
+0.03
+5.82
+0.19
+16.95
+27.20
+109.76
+283.00
+392.76
+
+(8.01)
+
+254.43
+
+50.37
+
+10.1 8
+
+13.37
+
+60.55
+
+13.37
+
+326.18
+
+6.03
+
+(19.03)
+
+332.21
+
+(21.38)
+
+36.40
+(0. 15)
+218.18
+
+(0.03)
+
+0.03
+
+0.06
+
+0.05
+
+0.11
+
+(51.42)
+
+(60.38)
+
+274.73
+2.476.02
+
+(54.32)
+2,474.90
+
+(18.97)
+2,472.88
+
+220.41
+2,476.02
+
+(21.33)
+2,472.88
+
+220.60
+2,474.04
+8,797.09
+
+•1.32
+
+•0.02
+
+•(0.08)
+
+•1.34
+
+*(0.09)
+
+0.88
+
+• 1.31
+
+•0.02
+
+*(0.08)
+
+•1.34
+
+•(0.09)
+
+0.88
+
+As at September
+30 2022
+(Unaudited)
+
+('!' in Crore)
+As at March
+31 2022
+(Audited)
+
+( I 11.80)
+
+Notes:
+Statement of assets and liabilities as at September 30, 2022
+
+Particulars
+
+(I)
+
+(a)
+(b)
+(c)
+(d)
+
+(e)
+(f)
+(g)
+(2)
+(a)
+(b)
+(c)
+(d)
+(3)
+
+(I)
+
+(a)
+
+ASSETS
+Financial assets
+Cash and cash equivalents
+Bank balance other than (a) above
+
+141.65
+30.56
+
+Derivative financial instruments
+Receivables
+(i) Trade receivables
+(ii) Other receivables
+Loans
+Investments
+Other financial assets
+
+12.46
+1,32 1.02
+9.367.79
+3.68
+
+Non-financial assets
+Current tax assets (net)
+Deferred tax assets (net)
+Property, plant and equipment
+
+Other non-fmancial assets
+Group(s) of assets classified as held for sale
+TOTAL - ASSETS
+LIABILITIES AND EQUITY
+LIABILITIES
+Financial liabilities
+Derivative financial instruments
+(i)
+Payables
+(i) Trade payables
+(i) Total outstanding dues of micro enterprises and small enterprises
+(ii) Total outstanding dues of creditors other than micro enterprises and small enterprises
+(ii) Other payables
+(i) Total outstanding dues of micro enterprises and small enterprises
+(ii) Total outstanding dues of creditors other than micro enterprises and small enterprises
+
+22.45
+37.28
+0.37
+1.28
+
+141.20
+30.21
+3.08
+
+1, 150.25
+9,202.12
+3.27
+25.17
+0.56
+0.60
+
+760.56
+
+867.56
+
+11,699.10
+
+11,424.02
+
+146.32
+
+3. 10
+
+3.83
+
+13.29
+5.00
+103.94
+7.00
+
+7.29
+5.00
+99.82
+7.45
+
+26.23
+0.92
+0.78
+
+26.23
+1.00
+0.32
+1.95
+
+Other equity
+
+2,476.02
+8,916.50
+
+2,474.04
+8,797.09
+
+TOTAL - LIABILITIES AND EQUITY
+
+11,699.10
+
+11,424.02
+
+(b)
+(c)
+(d)
+
+Borrowings (other than debt securities)
+Subordinated liabilities
+Other financial liabilities
+
+(2)
+(a)
+(b)
+(c)
+(d)
+
+Non financial liabilities
+Current tax liabilities (net)
+
+(3)
+(a)
+(b)
+
+EQUITY
+
+Provisions
+Deferred tax Liabilities (net)
+Other non-financial liabilities
+Equity share capital
+
+5.79
+136.96
+
+2.31
+
+
+L&T FINANCE HOLDINGS LI MITED
+CIN. L67120MH2008PLCI81833
+Regd. Office: Brindavan, Plot No. 177, C.S.T. Road, Kalina, Santac ruz (East), Mumbai - 400 098, Maharashtra, India
+Website: www.llfs.com
+Email: ig rc@;llfs.com Phone: +9 122 6212 5000 Fax: +9 122621 2 5553
+Statement of Cash Flows for the six months ended September 30, 2022
+
+Particulars
+
+(fi n Crore)
+Six months ended
+September 30,
+Se ptember 30,
+2022
+2021
+(U naudited)
+(Unaudited)
+
+Cash flow from operating activities
+
+392.76
+
+(8.0 1)
+
+0.19
+0.03
+0.95
+0.05
+0. 14
+(0.67)
+(283.00)
+110.45
+
+0.19
+(0.09)
+2.85
+0.07
+0.13
+
+Net cash (used in) / generated from operating activities (A)
+
+(183.67)
+(37.96)
+9.07
+55.06
+(47 .05)
+(57.83)
+(104.88)
+
+468.47
+0.35
+42.00
+(1.33)
+504.63
+( 13.63)
+491.00
+
+Cash flow from investing activities
+Purchase of Investments
+Proceeds from reduction of equity capital of subsidiary's invesunent
+Change in other bank balance not available for itmnediate use
+Net cash generated from / (used in) investing activities (B)
+
+(165.00)
+390.00
+(0.48)
+224.52
+
+(0.29)
+(0.29)
+
+Profit / (loss) before tax
+Adjustments for:
+
+Depreciation, amortisation and i.mpainnent
+Impainnent on fmancial instruments
+Share based payment to employees
+Contribution to gratuity
+Contribution to superannuat ion fund
+Net gain on fair value changes
+Gain from reduction of equity capital of subsidiary's investment
+Operating profit / (loss) before working capital changes
+
+Changes'ill. working capital:
+Decrease / (increase) in financial assets
+Decrease / (increase) in non-financial assets
+
+Increase in financial liabilities
+Increase in non-financial liabilities
+Cash (used in) / generated from operations
+Net income tax paid
+
+Cash flow from financing activities
+Proceeds from issue of equity shares including securities premiwn
+Share issue expenses
+Dividend paid
+Repayment of borrowings
+Net cash used in financing activities (C)
+
+4.56
+
+(4.86)
+
+7.16
+(0. 15)
+
+( 123.75)
+(119.19)
+
+(647.99)
+(640.98)
+
+0.45
+
+(150.27)
+
+Cash and cash equivalent at the beginning of the period
+
+141.20
+
+1,398.10
+
+Cash and cash equivalents at the end of the period
+
+141.65
+
+1,247.83
+
+Net increase / (decrease) in cash and cash equivalents (A+B+C)
+
+- These financial resuhs have·been prepared in accordance with the recognition and measurement principles of lndian Accounting Standard ("Ind AS") prescribed under section 133 of the Companies
+Act 2013 (the "Act") read with relevant rules issued thereunder and the other accounting principles generally accepted in India.
+The above results have been reviewed by the Audit C01mnittee and approved by the Board of Directors at its meeting held on October 20, 2022. The Statutory Auditor of the Company has carried
+out a limited review of the aforesaid results.
+The Company, during the quarter and six months ended September 30, 2022 has allotted 11, 12,627 and 19,81 ,513 equi ty shares respectively of , IO eac h, full y paid up, on exercise of options by
+employees, in accordance with the Company's Employee Stock Option Scheme(s).
+4
+
+The Company has entered into a definitive agreement with HSBC Asset Management (India) Private Limited (" HSBC AMC") on December 23, 2021 to sell 100% equity shares ofL&T lnvesunent
+Management Limited ("L TIM"), a wholly owned subsidiary of the Company, which is the investment manager of L&T Mutual Fund, for an aggregate purchase consideration of USD 425 million
+(subject to adjustments as set out in the definitive agreement). In addition, the Company will also be entitled to surplus cash balance available with LTIM in excess of regulatory and investment
+capital requirements until the completion of the acquisition. Cash, cash equivalents and liquid investments in the books of LTIM as on September 30, 2022 is , 133.15 Crore. SEBI vide its letter
+dated October 11 , 2022 and October 14, 2022 has granted its no objection to LTIM for the said transaction. Accordingly, as required by Ind-AS l05 , LTIM has been presented in the aforesaid
+finanC1al results as "Non-Current Assets held for sale and discontinued operations"
+
+Exceptional item dw-ing the quarter ended September 30, 2022 represents gain of { 283 crore on the reduction of 3, 12,00,000 (Three Crore Twelve Lak.h) ful ly paid up equity shares of face value of
+~ IOeach of the wholly owned subsidiary company, L&T Investment Management Limited pursuant to the order of National Company Law Tribunal, Mwnbai Bench dated July 8, 2022 sanctioning
+the said capital reduction scheme and letter of Registrar of Companies dated Aub'USt 18, 2022 approving Fonn INC-28.
+6
+7
+
+The main business of the Company is investment activity. As such, there are no separate reportable segments as per the Ind AS !08 on Operating Segment.
+The statement includes the results for the quarter ended September 30, 2022 and September 30, 2021 being the,balancing fi&'Ure of the published year to date figures upto the six months and first
+
+quarter of the respective financials years, wh~ch were subject to limited review by the statutory auditors of the company.
+Infonnation as required by Regulations 52(4) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended, is attached as Annexure I.
+
+
+L&T FINANCE HOLDINGS LIMITED
+CIN. L67120MH2008PLCI81833
+Regd. Office: Brindavan, Plot No. 177, C.S.T. Road, Kalina, Santacruz (East), Mumbai - 400 098, Maharashtra, India
+Website: www.Itfs.com
+Email: igrc@;ltfs.com Phone: +91 22 6212 5000 Fax: +91 22 6212 5553
+9
+
+Security cover available is not applicable to the Company as there are no outstanding secured non convertible debt securities as on September 30, 2022
+
+10
+
+Previous period/year figures have been regrouped/reclassified to make them comparable with those of current period.
+For and on behalf of the Board of Directors
+
+L&T FINANCE HOLDINGS LIMiiED
+
+anaging D
+@,(DfN : 0354
+Place : Mwnbai
+Date : Oct 20, 2022
+
+
+L&T FINANCE HOLDINGS LIMITED
+CIN. L67l20MH2008PLC181833
+Regd. Office: Brindavan, Plot No. 177, C.S.T. Road, Kalina, Santacruz (East), Mumbai - 400 098, Maharashtra, India
+Email: igrc@ltfs.com Phone: +91 22 6212 5000 Fax: +91 22 6212 5553
+Website: www.ltfs.com
+Annexure I:
+Disclosure in compliance with Regulations 52(4) of of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+as amended, for the six months ended September 30, 2022
+Sr. No.
+I
+Debt - Equity Ratio 1 :
+2
+3
+4
+5
+6
+
+7
+8
+9
+10
+(a)
+(b)
+11
+
+Ratio
+0.01
+
+Particular
+
+Debt service coverage ratio :
+Interest service coverage ratio :
+Outstanding redeemable preference share (quantity)
+Outstanding redeemable preference share (~ in er)
+Capital redemption reserve(~ in crore)
+Debenture redemption reserve(~ in crore)
+Net worth(~ in crore/ :
+Net profit after tax (~ in crore)
+Earnings per equity share :
+Basic (~) (* not annualised)
+Diluted(~)(* not annualised)
+
+Not Applicable
+Not Applicable
+1,00,00,000
+100.00
+Nil
+Nil
+11 ,220.16
+332.21
+
+* 1.34
+
+Current ratio 3 :
+
+* 1.34
+Not Applicable
+
+12
+
+Long term debt to working capital 3 :
+
+Not Applicable
+
+13
+
+Bad debts to Account receivable ratio 3 :
+
+Not Applicable
+
+14
+
+Current liability ratio3 :
+
+Not Applicable
+
+15
+
+Total debts to total assets4:
+
+16
+
+Debtors turnover3 :
+
+Not Applicable
+
+17
+
+Inventory turnover3 :
+
+Not Applicable
+Not Applicable
+
+18
+
+Operating margin 3 :
+
+19
+
+Net profit margin 5 :
+
+20
+{i)
+
+Capital Ratio (%)6 :
+
+(ii)
+
+Leverage Ratio
+
+Note:
+1
+2
+3
+4
+5
+6
+7
+
+0.01
+
+79.11%
+
+Sector specific equivalent ratios
+96.66%
+
+7:
+
+0.04
+
+Debt-equity ratio= (Debt securities+ Borrowings (other than debt securities)+ Subordinated liabilities)/ Networth.
+Networth is calculated as defined in section 2(57) of Companies Act 2013.
+The Company is registered under the Reserve Bank oflndia Act, 1934 as Non-Banking Financial Company, hence these ratios are
+generally not applicable.
+Total debts to total assets= (Debt securities+ Borrowings (other than debt securities)+ Subordinated liabilities) / total assets.
+Net profit margin= Net profit after tax / total income.
+Capital ratio= Adjusted net worth/ Risk weighted assets, calculated as per applicable RBI guidelines
+Leverage ratio= Outside liabilities/ Adjusted networth, calculated as per applicable RBI guidelines
+
+

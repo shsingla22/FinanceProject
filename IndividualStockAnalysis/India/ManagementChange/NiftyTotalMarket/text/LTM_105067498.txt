@@ -1,0 +1,1356 @@
+LTI/SE/STAT/2021-22/70
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra-Kurla Complex
+Bandra (E), Mumbai - 400 051
+NSE Symbol: LTI
+
+September 8, 2021
+The BSE Limited,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Mumbai - 400 001
+BSE Scrip Code: 540005
+
+Dear Sirs,
+Subject: Update on Scheme of Amalgamation between Syncordis Software Services
+India Private Limited and Ruletronics Systems Private Limited with
+Larsen & Toubro Infotech Limited (‘the Company’)
+In continuation to our previous disclosures vide letter no. LTI/SE/STAT/2020-21/55 dated October 20,
+2020 and letter no. LTI/SE/STAT/2020-21/64 dated November 13, 2020, we wish to inform you that
+the Hon’ble National Company Law Tribunal, Mumbai Bench vide its order dated July 16, 2021 has
+sanctioned the Scheme of Amalgamation between Syncordis Software Services India Private Limited
+and Ruletronics Systems Private Limited (“Transferor Companies”), wholly owned subsidiaries, with
+the Company (“Transferee Company”) and their respective shareholders (“Scheme of
+Amalgamation”). The Company received the certified true copy of the order on September 6, 2021
+and to make the Scheme of Amalgamation effective, the Company has filed the same with Registrar
+of Companies, Mumbai today on September 8, 2021.
+The Appointed date of the Scheme is April 1, 2021.
+We request you to kindly take the above information on record.
+Thanking You,
+Yours sincerely,
+For Larsen & Toubro Infotech Limited
+
+Manoj
+Durganath Koul
+
+Digitally signed by Manoj Durganath Koul
+DN: c=IN, o=Personal,
+pseudonym=6a0c5a6190bc1e15a1fc3b07477a3bd9e90224eb1
+4d07e2ee7fbf5cc725301a3,
+2.5.4.20=83c2be2787a07fc24a8935e8db87901508b097b7e1edb
+3231a4981649b23c091, postalCode=411014,
+st=MAHARASHTRA,
+serialNumber=304d3a459759d31c13fcc9b1848c624590e81da2
+32f1d54394030b9a893caa50, cn=Manoj Durganath Koul
+Date: 2021.09.08 20:24:27 +05'30'
+
+Manoj Koul
+Company Secretary & Compliance Officer
+Membership No.: ACS 16902
+Encl: As above
+
+Larsen & Toubro Infotech Ltd.
+Technology Tower 1, Gate No.5, Saki Vihar Road, Powai, Mumbai-400072, India
+T +91 22 6776 6776 | F +91 22 2858 1130
+Registered Office: L&T House, Ballard Estate, Mumbai 400 001, India
+www.Lntinfotech.com | E-mail: info@Lntinfotech.com | CIN: L72900MH1996PLC104693
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - 5
+
+C.P.(CAA)/36/MB/2021
+IN
+C.A. (CAA)/1137/MB/2020
+
+In
+
+the
+
+matter
+
+of
+
+the
+
+Companies
+
+Act, 2013; and In the matter of Sections
+230 to 232 of the Companies Act, 2013
+and other applicable provisions of the
+Companies Act, 2013 and rules framed
+thereunder
+and
+In
+
+the
+
+matter
+
+Amalgamation
+
+of
+
+Scheme
+
+of
+
+of Syncordis Software
+
+Services India Private Limited
+having CIN U72900MH2015FTC340700
+("Tr ansferor Company 1 ")
+and
+Ruletronics Systems Private Limited
+having CIN U72200MH2014PTC341550
+("Transferor Company 2")
+with
+
+\
+
+Larsen & Toubro Infotech Limited
+having CIN L72900MH1996PLC104693
+("Transferee Company")
+and
+
+their
+
+("Scheme")
+
+respective
+
+shareholders
+
+'
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+Syncordis Spftware Services India Private )
+Limited, a Company incorporated under the )
+provisions of the Companies Act, 2013 having )
+its
+
+registered
+
+office
+
+at,
+
+Ground
+
+Floor,
+
+)
+
+Technology Tower - I, Gate No.5, Near Saki )
+Vihar
+
+Road,
+
+Powai,
+
+Mumbai
+
+-
+
+400072,
+
+Maharashtra, India
+
+Ruletronics
+
+) ...Transferor
+
+Company
+
+1 /First
+
+Petitioner Company
+
+Systems
+
+Private
+
+Limited,
+
+a )
+
+Company incorporated under the provisions
+of the Companies Act,
+
+2013
+
+)
+
+having its )
+
+registered office at, Ground Floor, Technology )
+Tower - I, Gate No.5, Near Saki Vihar Road,
+
+) ...Transferor Company 2/ Second
+
+Powai, Mumbai - 400072, Maharashtra, India Petitioner Company
+
+Larsen & Toubro Infotech Limited, a Company )
+incorporated under the provisions of the )
+Companies Act, 1956 having its registered
+
+)
+
+office at L&T House, Ballard Estate, Mumbai ) .. .Transferee
+400001 Maharashtra, India
+
+Company/
+
+Petitioner Company
+
+The First Petitioner Company, the Second Petitioner Company and the
+Third Petitioner Company are collectively known as "Petitioners
+Companies".
+
+Order Pronounced on: 16.07.2021
+Coram:
+Hon'ble Smt. Suchitra Kanuparthi:
+
+Member (Judicial) ·
+
+Hon'ble Shri. Chandra Bhan Singh:
+
+Member (Technical)
+
+Appearances (via. videoconferencing) :
+2
+
+Third
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/ MB/2020
+
+For the Petitioners:
+
+Mr. Ajit Singh Tawar, a/w Mr. VikC!S
+Aga rwal and Ms. M Swati i/b Lega Logic
+Consulting,
+
+Advocates
+
+for
+
+Petitioners.
+For the Regional Director:
+
+Ms. Rupa Sutar.
+
+Per: Suchitra Kanuparthi, Member (J)
+
+ORDER
+
+1.
+
+This Court is convened through videoconferencing today.
+
+2.
+
+Heard the Learned Counsel for the Petitioner Companies. No objector
+
+has come before th is Tribunal to oppose the Scheme and nor has any party
+controverted any averments made in the Petition.
+
+3.
+
+The sanction of this Tribunal is sought under Sections 230 to 232 of
+
+the Companies Act, 2013 and other applicable provisions of the Companies
+Act, 2013 and rules framed thereunder, to the Scheme of Amalgamation of
+Syncordis
+
+Software
+
+Services
+
+Ind ia
+
+Private
+
+Limited
+
+having
+
+CIN
+
+U72900MH2015FTC340700 ("Transferor Company 1") and Ruletronics
+Systems
+
+Private
+
+Lim ited
+
+having
+
+CIN
+
+U72200MH2014PTC341550
+
+("Transferor Company 2") with Larsen & Toubro Infotech Limited having
+CIN
+
+L72900MH1996PLC104693
+
+("Transferee
+
+Company")
+
+and
+
+their
+
+respective shareholders ("Scheme").
+4.
+
+The Transferor Company 1 and Transferor Company 2 are wholly
+
+owned subsidiaries of the Transferee Company.
+
+5.
+
+The Learned Counsel for the Petitioner Companies submits that the
+
+First Petitioner Company is engaged in the business of software designing,
+
+3
+
+the
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+development, offers its clients a unique range of implementation and
+production support services, including customised services; the Second
+Petitioner Company is engaged in the business to provide innovative,
+strategic, cost effective end-to-end business process management and
+customer relationship management solutions and help organizations to
+build software solutions and products and; the Third Petitioner Company is
+engaged in the business of global technology consulting and digital
+solutions.
+
+6.
+
+The Petitioner Companies have approved the Scheme by passing the ·
+
+Board Resolutions in their respective board meetings held on 28.09.2020 for
+the First and Second Petitioner Company and 20.10.2020 for the Third
+Petitioner Company which are annexed to the Joint Company Scheme
+Petition and thereafter they have approached the Tribunal for sanction of
+the Scheme.
+
+7.
+
+The Learned Counsel for the Petitioner Companies submits that the
+
+Petition has been filed in consonance with the order dated 04.12.2020
+passed by this Tribunal in C.A.(CAA)/1137/MB/2020.
+
+8.
+
+The Learned Counsel for the Petitioner Companies submits that the
+
+Petitioner Companies have complied with all requirements as per directions
+of this Tribunal and they have filed necessary affidavits of compliance in
+this Tribunal. Moreover, the Petitioner Companies undertake to comply with
+all the statutory requirements, if any, as required under the Companies Act,
+2013 and the rules made thereunder whichever is applicable. The said
+undertaking is accepted by the Petitioner Companies.
+
+9.
+
+The Learned Counsel for the Petitioner Companies submits that the
+
+rationale· mentioned in the Scheme is as under:
+
+4
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+The reasons and circumstances leading to and justifying the Scheme of
+Amalgamation of the Transferor Companies with Transferee Company,
+which make it beneficial for all concerned, including the members of
+Transferor Companies and Transferee Company, are as follows:
+
+a. The Transferor Companies and the Transferee Company are operating
+in complementary /similar line of business and can be conveniently
+combineq for mutual benefit as this would increase the profitability of
+the Transferee Company. The Transferee Company and the Transferor
+Companies are in the Information Technology services business which
+can be carried out more efficiently as one amalgamated entity. The
+Transferor Company
+
+1 is engaged
+
+in
+
+providing
+
+core
+
+banking
+
+implementation services which will help the Transferee Company
+expand its core banking implementation capabilities. The Transferor
+Company 2 is a gold implementation partner of Pega Systems, leader
+in Intelligent Business Process Management, Customer Relationship
+Management and Process Automation which will help the Transferee
+Company to strengthen its rapidly growing digital business.
+
+b. The proposed amalgamation will help pool and combine finances and
+resources
+
+into
+
+one
+
+consolidated
+
+entity
+
+which
+
+will
+
+result
+
+in
+
+administrative and operations rationalization, organization efficiencies,
+optimal utilization of various resources, overheads and other expenses
+and better compliance management.
+
+c. The proposed amalgamation will help the Transferee Company to
+achieve financial strength and flexibility aiding in achieving economies
+of scale, more focused operational efforts, standardization and
+simplification of business processes and productivity improvements.
+
+s
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+d. The proposed amalgamation will help the Transferee Company to
+enhance its reach to serve customers better thereby leading to
+increased business opportunities and its net worth.
+
+e. The proposed amalgamation will reduce management overlaps, as two
+of the Key Managerial Personnel of the Transferee Company are
+Directors in the Transferor Companies, which will improve efficiency in
+managing companies.
+
+f.
+
+Elim ination
+
+of multiple
+
+entities
+
+will
+
+help
+
+in
+
+streamlining
+
+the
+
+organization structure of the Transferee Company and the proposed
+amalgamation will prevent cost duplication and will result in synergies
+in operations which would increase the operational efficiency and
+integration of business functions.
+
+g. The proposed amalgamation is commercially and economically viable,
+feasible, fair and reasonable and is in the interest of the Transferor
+Companies,
+
+the
+
+Transferee
+
+Company
+
+and
+
+their
+
+respective
+
+stakeholders.
+
+10.
+
+The Regional Director, Western Region, Mumbai has filed his report
+
+dated 09.06.2021, in this Tribunal. I n his report in paragraph IV (a) to (I),
+the Regional Director has stated its observations and the Petitioner
+Companies filed an affidavit in rejoinder dated 11.06.2021 in response to
+the Report of the Regional Director. The observations of the Regional
+Director and the response to each observation by the Petitioner Companies
+is given below in the tabulated format:
+
+Sr.
+
+Observations
+
+No. the
+
+of Response by the Petitioner Companies
+
+R.e gional
+
+Director
+6
+
+
+IN THE NATIONAL COMPANY LAW TRI BUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+a.
+
+In
+
+addition
+
+to In so far as observation made in paragraph IV (a) of the
+
+compliance of AS- Report of the Regional Director is concerned, the Petitioner
+14 (IND AS-103),
+
+Companies undertake that it shall pass necessary accounting
+
+Tran~feree
+
+entries in connection with the Scheme as per AS-14 (IND AS-
+
+the
+
+Company
+
+shall
+
+103) as well as comply with other applicable Accounting
+
+pass
+
+such Standards to the extent applicable
+
+accounting entries
+which
+
+are
+
+necessary
+
+in
+
+connection
+
+with
+
+the
+
+scheme
+
+to
+
+comply w ith other
+applicable
+Accounting
+Standards such as
+AS-5 (IND AS-8)
+etc.
+b.
+
+As
+
+per
+
+Part -II- In so far as observation made in paragraph IV (b) of the
+
+Definitions Clause Report of Regional Director is concerned, the Petitioner
+A(A-2), & A(A-5)
+
+Companies clarify that Scheme shall be effective from the
+
+of the Scheme.
+
+Appointed Date which is a specific date i.e. 01.04.2021 and
+
+"Appointed
+
+Date" Effective Date (shall be t he last of the dates on which the
+
+shall
+
+mean certified or authenticated copies of the orders of this Hon'ble
+
+01.04.2021
+
+or NCLT sanctioning the Scheme along with e-form INC-28 are
+
+such other date(s) filed w ith the Registrar of Companies/Ministry of Corporate
+as
+
+the
+
+National Affairs by the Petitioner Companies), is provided more from
+
+Company
+
+Law an operation purpose and described under Part C of the
+
+Tribunal
+
+at Scheme Hence, the Scheme is in compliance w ith Section
+
+Mumbai,
+
+232(6) read with circular no. F. No. 7/12/2019/CL-1 dated
+
+Maharashtra
+such
+
+or 21.08.2019 issued by the Ministry of Corpor ate Affairs.
+other
+7
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+Appropriate
+Authority
+
+may
+
+approve;
+
+"Effective
+
+Date"
+
+means the last of
+the dates on which
+the
+
+certified
+
+or
+
+authenticated
+copies
+
+of
+
+the
+
+orders
+
+of
+
+the
+
+National Company
+Law
+
+Tribunal,
+
+Mumbai
+sanctioning
+
+the
+
+Scheme are filed
+with the Registrar
+of Companies by
+the ·
+
+Transferor
+
+Companies and by
+the
+
+Transferee
+
+Company.
+
+Any
+
+reference
+
+jn
+
+this
+
+scheme
+
+to
+
+the
+
+" date
+
+of
+
+coming
+
+into effect of this
+scheme"
+
+or
+
+"effectiveness
+
+of
+
+this
+
+or
+
+Scheme"
+
+"Scheme
+
+taking
+
+8
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAIBENCH,COURT-V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+effect" shall mean
+Effective Date.
+
+In this regard, it is
+submitted
+
+that
+
+section 232(6) of
+the
+
+Companies
+
+Act,
+
+2013
+
+that the
+
+states
+scheme
+
+under this section
+shall
+
+clearly
+
+indicate
+
+an
+
+appointed
+
+date
+
+from which it shall
+be
+
+effective
+
+and
+
+the Scheme shall
+be deemed to be
+effective from such
+date
+
+and
+
+not
+
+a
+
+date
+
+subsequent
+
+to the appointed
+date.
+
+However,
+
+this aspect may be
+decided
+
+by
+
+the
+
+Hon'ble
+
+Tribunal
+
+taking into account
+its
+
+inherent
+
+powers.
+
+Further,
+
+the
+
+petitioners may be
+9
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 I N
+
+C.A. (CAA)/1137/MB/2020
+
+asked
+
+to
+
+comply
+
+with
+
+the
+
+requirements and
+clarified
+
+vi de
+
+circular no. F. No.
+7/
+
+12/2019/CL-1
+
+I
+
+dated 21.08.2019
+issued
+
+by
+
+the
+
+Ministry
+
+of
+
+Corporate Affairs.
+
+c.
+
+The
+
+Hon'ble In so far as observation made in paragraph IV (c) of the
+
+Tribunal
+
+may Report of Regional Director is concerned, the Petitioner
+
+k indly
+
+seek
+
+the Companies state that by an order dated 04.12.2020 by
+
+undertaking
+
+that Hon'ble NCLT in C.A.(C.A.A.)/1137/MB/2020, the meetings
+
+this
+
+Scheme
+
+is of the Equity Shareholders and Secured & Unsecured
+
+approved
+
+by
+
+the Creditors of the Petitioner Companies were dispensed with,
+
+requisite
+
+majority in view of the following facts:
+
+of members and All the Equity Shareholders of the Transferor Companies
+cred itors
+
+as
+
+per have provided their consent for dispensing the requirement
+
+Section 230(6) of of shareholders meetings by way of consent affidavits which
+the
+
+Act
+
+in were produced before th is Hon'ble NCLT.
+
+meetings duly held a)
+
+The
+
+meetings of the Secured
+
+Creditors
+
+of the
+
+in terms of Section
+
+Transferor Companies were not required to be held as
+
+230(1) read with
+
+there were
+
+subsection (3) to
+
+Companies.
+
+(5) of Section 230 b)
+
+no Secured
+
+Creditors in the Transferor
+
+The present Scheme of Amalgamation is between the
+
+of the Act and the
+
+Transferor Companies with the Transferee Company and
+
+Minutes
+
+thereof
+
+their respective shareholders as contemplated under the
+
+are
+
+placed
+
+provisions of Section 230(1)(b) of the Companies Act 2013
+
+the
+
+and not in accordance as per Section 230(1)(a) of the
+
+duly
+
+before
+Tribunal.
+
+Companies Act 2013.
+10
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+c)
+
+The
+
+Transferor
+
+subsidiaries
+
+of
+
+the
+
+Companies
+
+are
+
+wholly
+
+Transferee
+
+Company,
+
+owned
+and
+
+no
+
+reconstruction or arrangement" is proposed between the
+shareholders or creditors of the Transferor Companies with
+the Transferee Company and thus, it does not require to
+hold either shareholders' meeting or creditors' meeting for
+approval of the proposed Scheme in view of ratio laid down
+by this NCLT in CSA No 243 of 2017 in the matter of
+Housing Development Finance Corporation Limited.
+Accordingly, the Petitioner Companies further state that
+since meetings of the Shareholders and Creditors were
+dispensed with, the placing of the minutes before this
+Hon'ble NCLT would not arise.
+
+11
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+d.
+
+Hon'ble NCLT may In so far as observation made in paragraph IV (d) of the
+kindly
+
+direct
+
+the Report of Regional Director is concerned, the Petitioner
+
+petitioners to file Companies undertake that Scheme enclosed to Company
+an affidavit to the Scheme Application and Company Scheme Petition, are one
+extent
+
+thgt
+
+the and same and there are no discrepancy/any change/changes
+
+Scheme
+
+enclosed made between the Company Scheme Application filed on
+
+to
+
+Company 12.11.2020 and the · Company Scheme Petition filed on
+
+Application
+
+&
+
+22.01.2021, except the changes in the issued, subscribed
+
+Company Petition,
+
+and paid-up share capital of the Transferee Company
+
+are one and same pursuant to the Employee Stock Option Scheme 2015 of the
+and
+
+there
+
+is no Transferee Company, given as under:
+
+discrepancy/any
+change/changes
+are
+
+made,
+
+changes
+
+if
+
+for
+
+Particulars
+
+As
+
+any,
+
+on As
+
+12.11.2020
+
+22.01.2021
+
+liberty be given to
+ISSUED CAPITAL
+
+Government to file
+
+Equity
+
+further
+
+Shares of Re.
+
+any required;
+
+if
+
+this Affidavit
+in Reply
+
+Central
+
+report
+
+on As on date of
+
+17,45,97,756 17,46,96,508 174,762,328
+
+1/- each
+SUBSCRIBED AND PAID-UP CAPITAL
+Equity
+
+17,45,97, 756 17,46,96,508 174, 762,328
+
+shares of Re.
+1/- each fully
+paid-up
+
+as
+
+detailed
+herein
+TOTAL
+
+17,45,97, 756 17,46,96,508 174, 762,328
+
+Notes:
+
+12
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAIBENCH,COURT-V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+1.
+
+Between Company Scheme Application and Company
+Scheme Petition, the Transferee Company allotted 45,832
+(Forty-Five Thousand Eight Hundred and Thirty-Two) and
+52,920 (Fifty-Two Thousand Nine Hundred and Twenty )
+equity shares of face value of Re. 1/- each under the
+Employee Stock Option Scheme 2015, on 04.12.2020 and
+19.01.2021, respectively.
+
+2.
+
+Between the Company Scheme Petition and filing of
+affidavit in reply to Regional Director's report dated
+11.06.2021, the Transferee Company allotted 54,100
+(Fifty-Four Thousand One Hu ndred) and 11,720 (Eleven
+T housand Seven Hundred and . Twenty) equity shares of
+face value of Re. 1/- each under the Employee Stock
+Option Scheme 2015, on 22.03.2021 and 04.05.2021,
+respectively.
+
+e.
+
+Petitioners In so far as observation made in paragraph IV (e) of the
+
+The
+
+under provisions of Report of Regional Director is concerned, the Petitioner
+section 230(5) of Companies undertake that it has served notices dated
+the
+
+Companies 06.01.2021 and 19.05.2021 under Section 230(5) of the
+
+Act, 2013 have to Companies Act, 2013, to all concerned authorities which are
+serve
+
+notices
+
+to likely to be affected by the Scheme of Amalgamation.
+
+concerned
+
+Further, the approval of the Scheme by this Hon'ble NCLT
+
+authorities
+
+which will not deter such authorities to deal with any of the issues
+
+are
+
+to
+
+likely
+
+affected
+
+be arising after giving effect to the Scheme. The decision of such
+by authorities shall be binding on the Petitioner Companies.
+
+Amalgamation.
+Further,
+
+the
+
+approval
+
+of
+
+the
+
+scheme
+
+by
+
+this
+
+Hon'ble
+
+Tribunal
+13
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+MUMBAI BENCH, COURT - V
+C.P. (CAA)/36/MB/2021 IN
+C.A. (CAA)/1137/MB/2020
+
+may
+
+deter
+
+not
+
+such authorities to
+deal with any of
+the issues arising
+after giving effect
+to the scheme. The
+decision
+
+of
+
+such
+
+Authorities
+binding
+
+is
+
+on
+
+the
+
+Petitioner
+Company(s).
+f.
+
+Petitioner
+
+In so far as observation made in paragraph IV (f) of the
+
+Company have to
+
+Report of Regional Director is concerned, the Transferee
+
+to Company undertakes to comply with Section 232(3)(i) of the
+
+undertake
+comply
+
+with
+
+section
+
+Companies Act, 2013, pursuant to amalgamation of the
+
+232(3)(i) Transferor Companies,
+
+the fees,
+
+if any, paid by the
+
+of Companies Act, Transferor Companies on its Authorized Capital shall be set2013,
+
+where the off against any fees payable by the Transferee Company on
+its Authorized Capital subsequent to the amalgamation and
+
+transferor
+
+is shall comply to the provisions of the said Section.
+
+company
+
+dissolved, the fee,
+if any, paid by the
+transferor
+company
+
+on
+
+authorised
+
+capital
+
+shall
+
+set-off
+
+be
+
+its
+
+against
+
+any
+
+fees
+
+payable
+
+by
+
+the
+
+on
+
+its
+
+transferee
+company
+
+authorised capital
+
+14
+
+

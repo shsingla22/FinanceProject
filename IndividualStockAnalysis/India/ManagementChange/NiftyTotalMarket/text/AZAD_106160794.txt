@@ -1,0 +1,816 @@
+The information in this Preliminary Placement Document is not complete and may be changed. The Issue is meant only for Eligible QIBs under Chapter VI of the SEBI ICDR Regulations, on a private placement basis and is not an offer to the public
+or to any other class of investors to purchase the Equity Shares. This Preliminary Placement Document is not an offer to sell any Equity Shares and is not soliciting an offer to subscribe to or buy the Equity Shares in any jurisdiction where such offer,
+sale or subscription is not permitted. This Preliminary Placement Documents is being issued for the sole purpose of information or discussion relating to the Equity Shares that may be Allotted pursuant to the Placement Document.
+
+Preliminary Placement Document
+Subject to completion
+Not for circulation and strictly confidential
+Serial Number: ____
+
+AZAD ENGINEERING LIMITED
+Registered and Corporate Office: 90/C, 90/D, Phase-1, I.D.A. Jeedimetla, Hyderabad 500 055, Telangana, India
+Contact Person: Ful Kumar Gautam, Company Secretary and Compliance Officer
+E-mail: cs@azad.in; Website: www.azad.in; Telephone: +91 40 2309 7007
+Corporate Identity Number: U74210TG1983PLC004132
+Azad Engineering Limited (“Company”) was originally incorporated as ‘Azad Engineering Private Limited’ at Hyderabad, Telangana, as a private limited company under the Companies Act,
+1956, pursuant to the certificate of incorporation dated September 14, 1983, issued by Registrar of Companies, Andhra Pradesh at Hyderabad. Subsequently, the name of our Company was
+changed to ‘Azad Engineering Limited’ pursuant to the conversion of our Company from a private limited company to a public limited company and a fresh certificate of incorporation dated
+September 5, 2023, was issued by the Registrar of Companies, Telangana at Hyderabad (“RoC”). For further details of our Company, see “General Information” and “Organizational Structure”
+on pages 302 and 242, respectively.
+Issue of up to [●] equity shares of face value of ₹2 each (the “Equity Shares”) at a price of ₹[●] per Equity Share, including a premium of ₹[●] per Equity Share (the “Issue Price”), aggregating
+up to ₹[●] million (the “Issue”). For further details, see “Summary of the Issue” on page 31.
+THIS ISSUE IS BEING UNDERTAKEN IN RELIANCE UPON CHAPTER VI OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (ISSUE OF CAPITAL AND
+DISCLOSURE REQUIREMENTS) REGULATIONS, 2018, AS AMENDED (THE “SEBI ICDR REGULATIONS”) AND SECTION 42 OF THE COMPANIES ACT, 2013 (THE
+“COMPANIES ACT”), READ WITH RULE 14 OF THE COMPANIES (PROSPECTUS AND ALLOTMENT OF SECURITIES) RULES, 2014, AS AMENDED (THE “PAS RULES”)
+AND OTHER APPLICABLE PROVISIONS OF THE COMPANIES ACT AND THE RULES MADE THEREUNDER, EACH AS AMENDED
+The Equity Shares of our Company are listed on the National Stock Exchange of India Limited (“NSE”) and the BSE Limited (“BSE”, and together with NSE, the “Stock Exchanges”). The
+closing price of the outstanding Equity Shares on BSE and NSE as on February 24, 2025, was ₹1,316.95 and ₹1,317.10 per Equity Share, respectively. Our Company has received in-principle
+approvals under Regulation 28(1)(a) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (“SEBI Listing
+Regulations”), for listing of the Equity Shares to be issued pursuant to the Issue from BSE and NSE each dated February 25, 2025. Our Company shall make applications to the Stock Exchanges
+for obtaining the final listing and trading approvals for the Equity Shares to be issued pursuant to the Issue. The Stock Exchanges assume no responsibility for the correctness of any statements
+made, opinions expressed, or reports contained herein. Admission of the Equity Shares to be issued pursuant to the Issue for trading on the Stock Exchanges should not be taken as an indication
+of the merits of our Company or of the Equity Shares.
+OUR COMPANY HAS PREPARED THIS PRELIMINARY PLACEMENT DOCUMENT SOLELY FOR PROVIDING INFORMATION IN CONNECTION WITH THE ISSUE.
+The information on the website of our Company or any website directly or indirectly linked to the website of our Company or the websites of the Book Running Lead Managers (as defined
+hereinafter) and their respective affiliates, does not constitute or form part of this Preliminary Placement Document, and prospective investors should not rely on such information contained in, or
+available through, any such websites for their investment in this Issue. A copy of this Preliminary Placement Document (which includes disclosures prescribed under Form PAS-4 (as defined
+hereafter) has been delivered to the Stock Exchanges and a copy of the Placement Document (which shall also include disclosures prescribed under Form PAS-4) will be delivered to the Stock
+Exchanges. Our Company shall also make the requisite filings with the RoC, within the stipulated period as prescribed under the Companies Act and the PAS Rules, each as amended. This
+Preliminary Placement Document has not been reviewed by the Securities and Exchange Board of India (“SEBI”), the Stock Exchanges, the RoC or any other regulatory or listing authority and is
+intended only for use by Eligible QIBs (as defined hereinafter). This Preliminary Placement Document has not been and will not be filed as a prospectus with the RoC, will not be circulated or
+distributed to the public in India or any other jurisdiction, and will not constitute a public offer in India or any other jurisdiction.
+THE ISSUE AND THE DISTRIBUTION OF THIS PRELIMINARY PLACEMENT DOCUMENT IS BEING MADE TO ELIGIBLE QIBS (AS DEFINED HEREINAFTER) IN
+RELIANCE UPON SECTION 42 OF THE COMPANIES ACT, AND OTHER APPLICABLE PROVISIONS OF THE COMPANIES ACT AND THE RULES MADE THEREUNDER
+AND CHAPTER VI OF THE SEBI ICDR REGULATIONS. THIS PRELIMINARY PLACEMENT DOCUMENT IS PERSONAL TO EACH PROSPECTIVE INVESTOR AND
+ONLY ELIGIBLE QIBS ARE ELIGIBLE TO INVEST IN THIS ISSUE. THE ISSUE DOES NOT CONSTITUTE AN OFFER OR INVITATION OR SOLICITATION OF AN OFFER
+TO THE PUBLIC OR TO ANY OTHER PROSPECTIVE INVESTOR OR CLASS OR CATEGORY OF INVESTORS WITHIN OR OUTSIDE INDIA OTHER THAN ELIGIBLE
+QIBs. THIS PRELIMINARY PLACEMENT DOCUMENT SHALL BE CIRCULATED ONLY TO SUCH ELIGIBLE QIBs WHOSE NAMES ARE RECORDED BY OUR COMPANY
+PRIOR TO MAKING AN INVITATION TO SUBSCRIBE TO THE EQUITY SHARES.
+YOU MAY NOT AND ARE NOT AUTHORISED TO (1) DELIVER THIS PRELIMINARY PLACEMENT DOCUMENT TO ANY OTHER PERSON; OR (2) REPRODUCE THIS
+PRELIMINARY PLACEMENT DOCUMENT IN ANY MANNER WHATSOEVER; OR (3) RELEASE ANY PUBLIC ADVERTISEMENT OR UTILISE ANY MEDIA,
+MARKETING OR DISTRIBUTION CHANNELS OR AGENTS TO INFORM THE PUBLIC AT LARGE ABOUT THE ISSUE. ANY DISTRIBUTION OR REPRODUCTION OF
+THIS PRELIMINARY PLACEMENT DOCUMENT IN WHOLE OR IN PART IS UNAUTHORISED. FAILURE TO COMPLY WITH THIS INSTRUCTION MAY RESULT IN
+VIOLATION OF THE COMPANIES ACT, SEBI ICDR REGULATIONS OR OTHER APPLICABLE LAWS OF INDIA AND OF OTHER JURISDICTIONS.
+INVESTMENTS IN EQUITY SHARES INVOLVE A HIGH DEGREE OF RISK AND PROSPECTIVE INVESTORS SHOULD NOT INVEST IN THE ISSUE UNLESS THEY ARE
+PREPARED TO TAKE THE RISK OF LOSING ALL OR PART OF THEIR INVESTMENT. PROSPECTIVE INVESTORS ARE ADVISED TO CAREFULLY READ THE
+SECTION “RISK FACTORS” ON PAGE 40, BEFORE MAKING AN INVESTMENT DECISION RELATING TO THE ISSUE. EACH PROSPECTIVE INVESTOR IS ADVISED
+TO CONSULT ITS OWN ADVISORS ABOUT THE PARTICULAR CONSEQUENCES OF AN INVESTMENT IN THE EQUITY SHARES TO BE ISSUED PURSUANT TO THIS
+PRELIMINARY PLACEMENT DOCUMENT AND THE PLACEMENT DOCUMENT. PROSPECTIVE INVESTORS SHOULD CONDUCT THEIR OWN DUE DILIGENCE ON
+THE EQUITY SHARES AND OUR COMPANY. IF YOU DO NOT UNDERSTAND THE CONTENTS OF THIS PRELIMINARY PLACEMENT DOCUMENT AND/OR THE
+PLACEMENT DOCUMENT, YOU SHOULD CONSULT AN AUTHORISED FINANCIAL ADVISOR AND/OR LEGAL ADVISOR.
+Invitations, offers and sales of Equity Shares to be issued pursuant to the Issue shall only be made pursuant to this Preliminary Placement Document with the Application Form and the Placement
+Document and the Confirmation of Allocation Note (each as defined hereinafter). This Preliminary Placement Document and the Placement Document relate to an issue made to Eligible QIBs
+under Chapter VI of the SEBI ICDR Regulations and no offer is being made to the public or any other class of investors. For further details, see “Issue Procedure” on page 258. The distribution
+of this Preliminary Placement Document or the disclosure of its contents without our Company’s prior consent, to any person, other than Eligible QIBs and persons retained by Eligible QIBs to
+advise them with respect to their purchase of Equity Shares, is unauthorised and prohibited. Each prospective investor, by accepting delivery of this Preliminary Placement Document, agrees to
+observe the foregoing restrictions and to make no copies of this Preliminary Placement Document or any documents referred to in this Preliminary Placement Document.
+The Equity Shares offered in the Issue have not been and will not be registered under the United States Securities Act of 1933, as amended (“U.S. Securities Act”), or any other applicable state
+securities laws of the United States and, unless so registered may not be offered, sold or delivered within the United States except pursuant to an exemption from, or in a transaction not subject to,
+the registration requirements of the U.S. Securities Act and applicable state securities laws. Accordingly, the Equity Shares are being offered and sold only outside the United States in “offshore
+transactions”, as defined in and in reliance on Regulation S under the U.S. Securities Act (“Regulation S”) and the applicable laws of the jurisdictions where those offers and sales are made. See
+“Selling Restrictions” on page 273 for information about eligible offerees for the Issue and “Purchaser Representations and Transfer Restrictions” on page 281 for information about transfer
+restrictions that apply to the Equity Shares sold in the Issue.
+This Preliminary Placement Document is dated February 25, 2025.
+BOOK RUNNING LEAD MANAGERS
+
+ICICI Securities Limited
+
+Goldman Sachs (India) Securities Private Limited
+
+SBI Capital Markets Limited
+
+
+TABLE OF CONTENTS
+NOTICE TO INVESTORS ....................................................................................................................................................... 1
+REPRESENTATIONS BY INVESTORS ................................................................................................................................ 5
+OFFSHORE DERIVATIVE INSTRUMENTS ..................................................................................................................... 11
+DISCLAIMER CLAUSE OF THE STOCK EXCHANGES ............................................................................................... 13
+PRESENTATION OF FINANCIAL AND OTHER INFORMATION .............................................................................. 14
+INDUSTRY AND MARKET DATA ...................................................................................................................................... 17
+FORWARD-LOOKING STATEMENTS ............................................................................................................................. 19
+ENFORCEMENT OF CIVIL LIABILITIES ....................................................................................................................... 21
+EXCHANGE RATES INFORMATION ............................................................................................................................... 22
+DEFINITIONS AND ABBREVIATIONS ............................................................................................................................. 24
+SUMMARY OF BUSINESS ................................................................................................................................................... 30
+SUMMARY OF THE ISSUE .................................................................................................................................................. 31
+SELECTED FINANCIAL INFORMATION OF OUR COMPANY .................................................................................. 33
+RELATED PARTY TRANSACTIONS ................................................................................................................................. 39
+RISK FACTORS ..................................................................................................................................................................... 40
+MARKET PRICE INFORMATION ..................................................................................................................................... 78
+USE OF PROCEEDS .............................................................................................................................................................. 81
+CAPITALISATION STATEMENT....................................................................................................................................... 89
+CAPITAL STRUCTURE ........................................................................................................................................................ 90
+DIVIDENDS ............................................................................................................................................................................. 94
+FINANCIAL STATEMENTS................................................................................................................................................. 95
+OUR BUSINESS ...................................................................................................................................................................... 96
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF
+OPERATIONS ....................................................................................................................................................................... 130
+INDUSTRY OVERVIEW ..................................................................................................................................................... 158
+ORGANIZATIONAL STRUCTURE .................................................................................................................................. 242
+BOARD OF DIRECTORS AND SENIOR MANAGEMENT ........................................................................................... 243
+SHAREHOLDING PATTERN OF OUR COMPANY ...................................................................................................... 254
+ISSUE PROCEDURE............................................................................................................................................................ 258
+PLACEMENT AND LOCK-UP ........................................................................................................................................... 271
+SELLING RESTRICTIONS................................................................................................................................................. 273
+PURCHASER REPRESENTATIONS AND TRANSFER RESTRICTIONS ................................................................. 281
+THE SECURITIES MARKET OF INDIA .......................................................................................................................... 283
+DESCRIPTION OF THE EQUITY SHARES .................................................................................................................... 287
+TAXATION ............................................................................................................................................................................ 290
+LEGAL PROCEEDINGS ..................................................................................................................................................... 295
+OUR STATUTORY AUDITORS ......................................................................................................................................... 301
+GENERAL INFORMATION ............................................................................................................................................... 302
+PROPOSED ALLOTTEES IN THE ISSUE ....................................................................................................................... 303
+DECLARATION ................................................................................................................................................................... 304
+SAMPLE APPLICATION FORM ....................................................................................................................................... 307
+
+
+NOTICE TO INVESTORS
+Our Company has furnished and accepts full responsibility for all the information contained in this Preliminary Placement
+Document and confirms that to the best of its knowledge and belief, having made all reasonable enquiries, this Preliminary
+Placement Document contains all information with respect to our Company, our Subsidiaries and the Equity Shares, which
+is material in the context of the Issue. The statements contained in this Preliminary Placement Document relating to our
+Company, our Subsidiaries and the Equity Shares are, in all material respects, true, accurate and not misleading, and the
+opinions and intentions expressed in this Preliminary Placement Document with regard to our Company, our Subsidiaries
+and the Equity Shares are honestly held, have been reached after considering all relevant circumstances and are based on
+reasonable assumptions and information presently available to our Company. There are no other facts in relation to our
+Company, our Subsidiaries and the Equity Shares, the omission of which would, in the context of the Issue, make any
+statement in this Preliminary Placement Document misleading in any material respect. Further, our Company has made all
+reasonable enquiries to ascertain such facts and to verify the accuracy of all such information and statements. Unless
+otherwise stated, all information in this Preliminary Placement Document is provided as of the date of this Preliminary
+Placement Document and neither our Company, our Subsidiaries nor the Book Running Lead Managers has any obligation
+to update such information to a later date.
+The information contained in this Preliminary Placement Document has been provided by our Company and from other
+sources identified herein. ICICI Securities Limited, Goldman Sachs (India) Securities Private Limited and SBI Capital
+Markets Limited (together, the “Book Running Lead Managers” or the “BRLMs”) have not separately verified all of the
+information contained in this Preliminary Placement Document (financial, legal or otherwise). Accordingly, neither the
+BRLMs nor any of their respective shareholders, employees, counsels, officers, directors, representatives, agents,
+associates or affiliates make any express or implied representation, warranty or undertaking, and no responsibility or
+liability is accepted by the BRLMs and/or any of its respective shareholders, employees, counsels, officers, directors,
+representatives, agents, associates or affiliates as to the accuracy or completeness of the information contained in this
+Preliminary Placement Document or any other information (financial, legal or otherwise) supplied in connection with our
+Company, our Subsidiaries and the Equity Shares or distribution of this Preliminary Placement Document. Each person
+receiving this Preliminary Placement Document acknowledges that such person has not relied either on the BRLMs or on
+any of their respective shareholders, employees, counsels, officers, directors, representatives, agents, associates or affiliates
+in connection with such person’s investigation of the accuracy of such information or such person’s investment decision,
+and each such person must rely on its own examination of us and the merits and risks involved in investing in the Equity
+Shares issued pursuant to the Issue.
+No person is authorised to give any information or to make any representation not contained in this Preliminary Placement
+Document and any information or representation not so contained must not be relied upon as having been authorised by or
+on behalf of our Company or by or on behalf of the BRLMs. The delivery of this Preliminary Placement Document at any
+time does not imply that the information contained in it is correct as of any time subsequent to its date.
+The Equity Shares offered in the Issue have not been and will not be registered under the U.S. Securities Act or any other
+applicable state securities laws of the United States and, unless so registered, may not be offered, sold or delivered within
+the United States except pursuant to an exemption from, or in a transaction not subject to, the registration requirements of
+the U.S. Securities Act and applicable state securities laws. Accordingly, the Equity Shares offered in this Issue are being
+offered and sold only outside the United States, in “offshore transactions”, as defined in and in reliance on Regulation S
+and the applicable laws of the jurisdiction where those offers and sales are made. The Equity Shares are transferable only
+in accordance with the restrictions described under the sections “Selling Restrictions” and “Purchaser Representations and
+Transfer Restrictions” on pages 273 and 281, respectively.
+The distribution of this Preliminary Placement Document or the disclosure of its contents without the prior consent of our
+Company to any person, other than Eligible QIBs whose names are recorded by our Company prior to the invitation to
+subscribe to the Issue in consultation with the BRLMs or their respective representatives, and those retained by Eligible
+QIBs to advise them with respect to their purchase of the Equity Shares, is unauthorised and prohibited. Each prospective
+investor, by accepting delivery of this Preliminary Placement Document, agrees to observe the foregoing restrictions and
+not further distribute or make any copies of this Preliminary Placement Document or any documents referred to in this
+Preliminary Placement Document.
+The Equity Shares offered in the Issue have not been approved, disapproved or recommended by the securities
+authority or any other regulatory authority of any jurisdiction, including SEBI. No authority has passed on or
+endorsed the merits of the Issue or the accuracy or adequacy of this Preliminary Placement Document. Any
+representation to the contrary is a criminal offence in certain jurisdictions.
+
+1
+
+
+The distribution of this Preliminary Placement Document and the issue of the Equity Shares offered in the Issue may be
+restricted in certain countries or jurisdictions by applicable laws. As such, this Preliminary Placement Document does not
+constitute and may not be used for or in connection with, an offer or solicitation by anyone in any country or jurisdiction
+in which such offer or solicitation is not authorised or to any person to whom it is unlawful to make such offer or solicitation.
+In particular, except for in India, no action has been taken by our Company and the BRLMs that would permit an offering
+of the Equity Shares or distribution of this Preliminary Placement Document in any country or jurisdiction, where action
+for that purpose is required. The Equity Shares offered in the Issue, may not be offered or sold, directly or indirectly, and
+neither this Preliminary Placement Document nor any offering material issued in connection with the Issue may be
+distributed or published in or from any country or jurisdiction, except under circumstances that will result in compliance
+with any applicable rules and regulations of any such country or jurisdiction. In particular, the Equity Shares offered in the
+Issue have not been and will not be registered under the U.S. Securities Act or the securities laws of any state of the United
+States and may not be offered or sold in the United States, except pursuant to an exemption from, or in a transaction not
+subject to, the registration requirements of the U.S. Securities Act and any applicable U.S. state securities laws. The Equity
+Shares offered in the Issue are being offered and sold only outside the United States in “offshore transactions” as defined
+in and in reliance on Regulation S and the applicable laws of the jurisdictions where those offers and sales are made. For a
+description of the restrictions applicable to the offer and sale of the Equity Shares offered in the Issue in certain other
+jurisdictions, see “Selling Restrictions” beginning on page 273. Further, see “Purchaser Representations and Transfer
+Restrictions” beginning on page 281 for information about transfer restrictions that apply to the Equity Shares sold in the
+Issue.
+In making an investment decision, the prospective investors must rely on their own examination of our Company, our
+Subsidiaries, the Equity Shares and the terms of the Issue, including the merits and risks involved. Prospective investors
+should not construe the contents of this Preliminary Placement Document as legal, business, tax, accounting, or investment
+advice and should consult their own counsels and advisors as to business, investment, legal, tax, accounting and related
+matters concerning the Issue. In addition, our Company and the BRLMs are not making any representation to any investor,
+purchaser, offeree or subscriber of the Equity Shares in relation to this Issue regarding the legality of an investment in the
+Equity Shares by such investor, purchaser, offeree or subscriber under applicable legal, investment or similar laws or
+regulations. The prospective investors of the Equity Shares should conduct their own due diligence on the Equity Shares
+and our Company.
+Each Bidder, investor, purchaser, offeree or subscriber of the Equity Shares in the Issue is deemed to have acknowledged,
+represented and agreed that it is an Eligible QIB and is eligible to invest in India and in our Company under applicable law,
+including Chapter VI of the SEBI ICDR Regulations, Sections 42 and 62 of the Companies Act read with Rule 14 of the
+PAS Rules, and other provisions of the Companies Act, and that it is not prohibited by SEBI or any other regulatory,
+statutory or judicial authority in India or any other jurisdiction from buying, selling or dealing in securities including the
+Equity Shares or otherwise accessing the capital markets in India. Each investor, purchaser, offeree or subscriber of the
+Equity Shares in the Issue also acknowledges that it has been afforded an opportunity to request from our Company and
+review information relating to our Company and the Equity Shares.
+This Preliminary Placement Document does not purport to contain all the information that any Eligible QIB may require.
+Further, this Preliminary Placement Document has been prepared for information purposes to this Issue only and upon the
+express understanding that it will be used for the purposes set forth herein.
+Neither our Company nor the Book Running Lead Managers undertake to update the Placement Document to reflect
+subsequent events after the date of the Placement Document and thus it should not be relied upon with respect to such
+subsequent events without first confirming the accuracy or completeness with our Company. Neither the delivery of this
+Preliminary Placement Document nor any issue of Equity Shares made hereunder shall, under any circumstances, constitute
+a representation or create any implication that there has been no change in the affairs of our Company since the date hereof.
+Neither our Company nor the BRLMs are liable for any amendment or modification or change to applicable laws or
+regulations, which may occur after the date of this Preliminary Placement Document. QIBs are advised to make their
+independent investigations and satisfy themselves that they are eligible to apply. QIBs are advised to ensure that any single
+application from them does not exceed the investment limits or maximum number of Equity Shares that can be held by
+them under applicable law or regulation or as specified in this Preliminary Placement Document. Further, QIBs are required
+to satisfy themselves that their Bids would not eventually result in triggering a tender offer under the SEBI Takeover
+Regulations and the QIB shall be solely responsible for compliance with the provisions of the SEBI Takeover Regulations,
+SEBI Insider Trading Regulations and other applicable laws, rules, regulations, guidelines and circulars.
+This Preliminary Placement Document contains summaries of certain terms of certain documents, which summaries are
+qualified in their entirety by the terms and conditions of such document.
+
+2
+
+
+The information on our Company’s website, viz., www.azad.in, any other website directly or indirectly linked to the
+website of our Company or on the website of the BRLMs or any of their respective affiliates or agents, other than this
+Preliminary Placement Document, does not and shall not constitute nor form part of this Preliminary Placement Document.
+Prospective investors should not rely on such information contained in, or available through, any such websites.
+Our Company agrees to comply with any undertakings given by it from time to time in connection with the Equity Shares
+to the Stock Exchanges and, without prejudice to the generality of foregoing, shall furnish to the Stock Exchanges all such
+information as the rules of the Stock Exchanges may require in connection with the listing of the Equity Shares on the
+Stock Exchanges.
+
+3
+
+
+NOTICE TO INVESTORS IN CERTAIN OTHER JURISDICTIONS
+This Preliminary Placement Document is not an offer to sell securities and is not soliciting an offer to subscribe to or buy
+securities in any jurisdiction where such offer, solicitation, sale or subscription is not permitted. For information relating
+to investors in certain other jurisdictions, see “Selling Restrictions” and “Purchaser Representations and Transfer
+Restrictions” on pages 273 and 281, respectively.
+
+4
+
+
+REPRESENTATIONS BY INVESTORS
+References herein to “you” or “your” in this section are to the prospective investors in the Issue. By Bidding for and/or
+subscribing to any Equity Shares under this Issue, you are deemed to have represented, warranted, acknowledged, and
+agreed to contents set forth in “Notice to Investors”, “Selling Restrictions” and “Purchaser Representations and Transfer
+Restrictions” on pages 1, 273 and 281, respectively and have represented, warranted and acknowledged to and agreed to
+our Company and the BRLMs, as follows:
+•
+
+Your decision to subscribe to the Equity Shares to be issued pursuant to the Issue has not been made based on any
+information relating to our Company or its Subsidiaries, which is not set forth in this Preliminary Placement
+Document;
+
+•
+
+You are a “Qualified Institutional Buyer” as defined in Regulation 2(1)(ss) of the SEBI ICDR Regulations and
+not excluded pursuant to Regulation 179(2)(b) of the SEBI ICDR Regulations, having a valid and existing
+registration under applicable laws and regulations of India, and undertake to (i) acquire, hold, manage or dispose
+of any Equity Shares that are Allotted to you in accordance with Chapter VI of the SEBI ICDR Regulations, the
+Companies Act, and all other applicable laws; and (ii) comply with the SEBI ICDR Regulations, the Companies
+Act and all other applicable laws, including any reporting obligations, making necessary filings, if any, in
+connection with the Issue or otherwise accessing capital markets;
+
+•
+
+You are eligible to invest in India under applicable law, including the FEMA Rules (as defined hereinafter) and
+any notifications, circulars or clarifications issued thereunder, and have not been prohibited by SEBI, RBI or any
+other regulatory authority, statutory authority or otherwise, from buying, selling, or dealing in securities or
+otherwise in relation to accessing capital markets in India;
+
+•
+
+If you are not a resident of India, but are an Eligible QIB, (i) you are a foreign portfolio investor, and you confirm
+that you are an Eligible FPI as defined in this Preliminary Placement Document, you have a valid and existing
+registration with SEBI under the applicable laws in India, and can participate in the Issue only under Schedule II
+of the FEMA Rules, or (ii) a multilateral or bilateral development financial institution. You will make all necessary
+filings with appropriate regulatory authorities, including RBI, as required pursuant to applicable laws. You have
+not been prohibited by SEBI or any other regulatory authority, from buying, selling or dealing in securities or
+otherwise accessing the capital markets. Additionally, you are aware that, in terms of the SEBI FPI Regulations,
+you are not permitted to acquire 10.00% or more of the post-Issue Equity Share capital of our Company;
+
+•
+
+You are aware that in terms of the FEMA Rules, the total holding by each FPI including its investor group (which
+means multiple entities registered as FPIs and directly or indirectly having common ownership of more than
+50.00% or common control) shall be below 10.00% of the total paid-up Equity Share capital of our Company on
+a fully diluted basis and the total holdings of all FPIs put together shall not exceed the sectoral cap applicable to
+the sector in which our Company operates. In terms of the FEMA Rules, for calculating the total holding of FPIs
+in a company, holding of all registered FPIs shall be included. Hence, Eligible FPIs may invest in such number of
+Equity Shares in this Issue such that (i) the individual investment of the FPI and its investor group in our Company
+does not exceed 10.00% of the post-Issue paid-up Equity Share capital of our Company on a fully diluted basis
+and (ii) the aggregate investment by FPIs in our Company does not exceed the sectoral cap applicable to our
+Company. In case the holding of an FPI together with its investor group increases to 10.00% or more of the total
+paid-up Equity Share capital, on a fully diluted basis, such FPI together with its investor group shall divest the
+excess holding within a period of five trading days from the date of settlement of the trades resulting in the breach.
+If however, such excess holding has not been divested within the specified period of five trading days, the entire
+shareholding of such FPI together with its investor group will be re-classified as FDI, subject to the conditions as
+specified by SEBI and the RBI in this regard and compliance by our Company and the investor with applicable
+reporting requirements and the FPI and its investor group will be prohibited from making any further portfolio
+investment in our Company under the SEBI FPI Regulations. Since FVCIs are not permitted to participate in the
+Issue, you confirm that you are not an FVCI;
+
+•
+
+You will provide the information as required under the provisions of the Companies Act, the PAS Rules, the
+applicable provisions of the SEBI ICDR Regulations and any other applicable rules for record keeping by our
+Company, including your name, nationality, complete address, phone number, e-mail address, permanent account
+number (if applicable) and bank account details and such other details as may be prescribed or otherwise required
+even after the closure of the Issue and the list of Eligible QIBs including the aforementioned details shall be filed
+with the RoC and SEBI, as may be required under the Companies Act and other applicable laws;
+
+5
+
+
+•
+
+If you are Allotted Equity Shares, pursuant to the Issue, you shall not, for a period of one year from the date of
+Allotment, sell the Equity Shares so acquired except on the Stock Exchanges. Further, additional restrictions apply
+if you are within the United States and certain other jurisdictions. For further details in this regard, see “Selling
+Restrictions” and “Purchaser Representations and Transfer Restrictions” on pages 273 and 281, respectively;
+
+•
+
+You represent that you are not an affiliate of our Company or the BRLMs or a person acting on behalf of such
+affiliate;
+
+•
+
+You are aware that this Preliminary Placement Document and the Placement Document has not been and will not
+be filed as a prospectus with the RoC under the Companies Act, the SEBI ICDR Regulations or under any other
+law in force in India and, no Equity Shares will be offered in India or overseas to the public or any members of
+the public in India or any other class of investors, other than Eligible QIBs. This Preliminary Placement Document
+(which includes disclosures prescribed under Form PAS-4) has not been reviewed or affirmed by the RBI, SEBI,
+the Stock Exchanges, the RoC or any other regulatory or listing authority and is intended only for use by Eligible
+QIBs;
+
+•
+
+You confirm that neither is your investment as an entity of a country which shares land border with India nor is
+the beneficial owner of your investment situated in or a citizen of such country (in each which case, investment
+can only be through the Government approval route), and that your investment is in accordance with consolidated
+FDI Policy and Press Note No. 3 (2020 Series), dated April 17, 2020, issued by the Department for Promotion of
+Industry and Internal Trade, Government of India, and Rule 6 of the FEMA Rules;
+
+•
+
+This Preliminary Placement Document has been filed, and the Placement Document will be filed, with the Stock
+Exchanges for record purposes only and this Preliminary Placement Document and the Placement Document will
+be displayed on the websites of our Company and the Stock Exchanges;
+
+•
+
+You are permitted to subscribe for and acquire the Equity Shares under the laws of all relevant jurisdictions that
+apply to you and that you have fully observed such laws and you have necessary capacity, have obtained all
+necessary consents, governmental or otherwise, and authorisations, as may be required and complied and shall
+comply with all necessary formalities, to enable you to participate in the Issue and to perform your obligations in
+relation thereto (including, without limitation, in the case of any person on whose behalf you are acting, all
+necessary consents and authorisations to agree to the terms set out or referred to in this Preliminary Placement
+Document), and will honour such obligations;
+
+•
+
+You are aware that, our Company, the BRLMs or any of their respective shareholders, directors, officers,
+employees, counsels, representatives, agents or affiliates are not making any recommendations to you or advising
+you regarding the suitability of any transactions it may enter into in connection with the Issue and your
+participation in the Issue is on the basis that you are not, and will not, up to the Allotment, be a client of the
+BRLMs. The BRLMs or any of its shareholders, directors, officers, employees, counsels, representatives, agents
+or affiliates do not have any duties or responsibilities to you for providing the protection afforded to their clients
+or customers or for providing advice in relation to the Issue and are not in any way acting in any fiduciary capacity;
+
+•
+
+You confirm that, either: (i) you have not participated in or attended any investor meetings or presentations by
+our Company or its agents with regard to our Company, the Equity Shares or the Issue (the “Company
+Presentations”); or (ii) if you have participated in or attended any Company Presentations: (a) you understand
+and acknowledge that the BRLMs may not have knowledge of the statements that our Company or its agents may
+have made at such Company Presentations and is therefore, unable to determine whether the information provided
+to you at such Company Presentations may have included any material misstatements or omissions, and,
+accordingly you acknowledge that the BRLMs has advised you not to rely in any way on any information that
+was provided to you at such Company Presentations, and (b) you confirm that you have not been provided any
+material or information including price sensitive information that was not publicly available;
+
+•
+
+Your decision to subscribe to the Equity Shares to be issued pursuant to the Issue has not been made on the basis
+of any information relating to us, which is not set forth in this Preliminary Placement Document;
+
+•
+
+You are subscribing to the Equity Shares to be issued pursuant to the Issue in accordance with applicable laws
+and by participating in this Issue, you are not in violation of any applicable law, including but not limited to the
+SEBI Insider Trading Regulations, the Securities and Exchange Board of India (Prohibition of Fraudulent and
+Unfair Trade Practices relating to Securities Market) Regulations, 2003, as amended, and the Companies Act;
+
+6
+
+
+•
+
+You understand that the Equity Shares issued pursuant to the Issue shall be subject to the provisions of the
+Memorandum of Association and Articles of Association of our Company and will be credited as fully paid and
+will rank pari passu in all respects with the existing Equity Shares including the right to receive dividend and
+other distributions declared;
+
+•
+
+All statements other than statements of historical fact included in this Preliminary Placement Document,
+including, without limitation, those regarding our financial position, business strategies, plans and objectives of
+management for future operations (including development plans and objectives relating to our Company’s
+business), are forward-looking statements. You acknowledge that, such forward-looking statements involve
+known and unknown risks, uncertainties and other important factors that could cause actual results to be materially
+different from future results, performance or achievements expressed or implied by such forward-looking
+statements. You acknowledge that such forward-looking statements are based on numerous assumptions regarding
+our Company’s present and future business strategies and environment in which we will operate in the future. You
+agree not to place undue reliance on forward-looking statements, which speak only as at the date of this
+Preliminary Placement Document. You acknowledge that neither our Company nor the BRLMs or any of their
+respective shareholders, directors, officers, employees, counsels, representatives, agents or affiliates assume any
+responsibility to update any of the forward-looking statements contained in this Preliminary Placement Document;
+
+•
+
+You are aware and understand that the Equity Shares are being offered only to Eligible QIBs on a private
+placement basis and are not being offered to the general public or any other category of investors other than
+Eligible QIBs, and the Allotment of the same shall be at the discretion of our Company, in consultation with the
+BRLMs;
+
+•
+
+You are aware that in terms of the requirements of the Companies Act, upon Allocation, our Company will be
+required to disclose names and percentage of post-Issue shareholding of the proposed Allottees in the Placement
+Document. However, disclosure of such details in relation to the proposed Allottees in the Placement Document
+will not guarantee Allotment to them, as Allotment in the Issue shall continue to be at the sole discretion of our
+Company, in consultation with the BRLMs;
+
+•
+
+You are aware that if you are Allotted more than 5.00% of the Equity Shares in the Issue, our Company shall be
+required to disclose your name and the number of the Equity Shares Allotted to you to the Stock Exchanges and
+the Stock Exchanges will make the same available on their website and you consent to such disclosures;
+
+•
+
+You have been provided a serially numbered copy of this Preliminary Placement Document and have read it in its
+entirety, including in particular, “Risk Factors” on page 40;
+
+•
+
+In making your investment decision, you have (i) relied on your own examination of our Company, our
+Subsidiaries and the Equity Shares and the terms of the Issue, including the merits and risks involved, (ii) made
+and continue to make your own assessment of our Company, our Subsidiaries and the Equity Shares and the terms
+of the Issue based solely on and in reliance of the information contained in this Preliminary Placement Document
+and no other disclosure or representation by our Company or any other party, (iii) consulted your own independent
+counsels and advisors or otherwise have satisfied yourself concerning, without limitation, the effects of local laws
+(including tax laws), (iv) received all information that you believe is necessary or appropriate in order to make an
+investment decision in respect of our Company, our Subsidiaries and the Equity Shares, and (v) relied upon your
+own investigation and resources in deciding to invest in the Issue;
+
+•
+
+Neither our Company, the BRLMs nor any of their respective shareholders, directors, officers, employees,
+counsels, representatives, agents or affiliates have provided you with any tax advice or otherwise made any
+representations regarding the tax consequences of purchase, ownership and disposal of the Equity Shares
+(including but not limited to the Issue and the use of the proceeds from the Equity Shares). You will obtain your
+own independent tax advice from a reputable service provider and will not rely on our Company, the BRLMs or
+any of their respective shareholders, directors, officers, employees, counsels, representatives, agents or affiliates,
+when evaluating the tax consequences in relation to the Equity Shares (including, in relation to the Issue and the
+use of proceeds from the Equity Shares). You waive, and agree not to assert any claim against, our Company, the
+BRLMs or any of their respective shareholders, directors, officers, employees, counsels, representatives, agents
+or affiliates, with respect to the tax aspects of the Equity Shares or as a result of any tax audits by tax authorities,
+wherever situated;
+
+•
+
+You are an investor who is seeking to purchase the Equity Shares for your own investment and not with a view to
+distribution. You are a sophisticated investor and have such knowledge and experience in financial, business and
+7
+
+
+investment matters as to be capable of evaluating the merits and risks of an investment in the Equity Shares. You
+are experienced in investing in private placement transactions of securities of companies in a similar nature of
+business, similar stage of development and in similar jurisdictions. You and any accounts for which you are
+subscribing for the Equity Shares (i) are each able to bear the economic risk of your investment in the Equity
+Shares, (ii) will not look to our Company and/or the BRLMs or any of their respective shareholders, directors,
+officers, employees, counsels, advisors, representatives, agents or affiliates for all or part of any such loss or losses
+that may be suffered in connection with the Issue, including losses arising out of non-performance by our
+Company of any of its respective obligations or any breach of any representations and warranties by our Company,
+whether to you or otherwise, (iii) are able to sustain a complete loss on the investment in the Equity Shares, (iv)
+have no need for liquidity with respect to the investment in the Equity Shares, (v) have no reason to anticipate any
+change in your or their circumstances, financial or otherwise, which may cause or require any sale or distribution
+by you or them of all or any part of the Equity Shares; and (vi) are seeking to subscribe to the Equity Shares in
+the Issue for your own investment and not with a view to resell or distribute. You are aware that investment in
+Equity Shares involves a high degree of risk and that the Equity Shares are, therefore, a speculative investment;
+•
+
+If you are acquiring the Equity Shares for one or more managed accounts, you represent and warrant that you are
+authorised in writing, by each such managed account to acquire such Equity Shares for each managed account
+and hereby make the representations, warranties, acknowledgements, undertakings and agreements herein for and
+on behalf of each such account, reading the reference to “you” to include such accounts;
+
+•
+
+You are not a ‘promoter’ (as defined under the Companies Act and the SEBI ICDR Regulations) of our Company
+and are not a person related to our Promoter, either directly or indirectly and your Bid does not directly or
+indirectly represent our ‘Promoter’, or ‘Promoter Group’ (as defined under the SEBI ICDR Regulations) of our
+Company or persons or entities related to our Promoter;
+
+•
+
+You have no rights under a shareholders’ agreement or voting agreement entered into with our Promoter or
+members of the Promoter Group or persons related to the Promoter, no veto rights or right to appoint any nominee
+director on our Board, other than the rights acquired, if any, in the capacity of a lender not holding any Equity
+Shares (a QIB who does not hold any Equity Shares and who has acquired the said rights in the capacity of a
+lender shall not be deemed to be a person related to our Promoter);
+
+•
+
+You agree in terms of Section 42 of the Companies Act and Rule 14 of the PAS Rules, that our Company shall
+make necessary filings with the RoC as may be required under the Companies Act;
+
+•
+
+You will have no right to withdraw your Application Form or revise your Bid downwards after the Bid/Issue
+Closing Date (as defined hereinafter);
+
+•
+
+You are eligible to Bid for and hold the Equity Shares so Allotted, together with any Equity Shares held by you
+prior to the Issue. Further, you confirm that your aggregate holding after the Allotment of the Equity Shares shall
+not exceed the level permissible as per any applicable law;
+
+•
+
+The Bid made by you would not result in triggering an open offer under the SEBI Takeover Regulations (as
+defined hereinafter) and you shall be solely responsible for compliance with all other applicable provisions of the
+SEBI Takeover Regulations;
+
+•
+
+The aggregate number of Equity Shares Allotted to you under the Issue, together with other Allottees that belong
+to the same group or are under common control as you, pursuant to the Allotment under the Issue shall not exceed
+50.00% of the Issue Size. For the purposes of this representation:
+
+•
+
+(a)
+
+Eligible QIBs “belonging to the same group” shall mean entities where (a) any of them controls, directly
+or indirectly, through its subsidiary or holding company, not less than 15.00% of the voting rights in the
+other; (b) any of them, directly or indirectly, by itself, or in combination with other persons, exercise
+control over the others; or (c) there is a common director, excluding nominee and independent directors,
+amongst an Eligible QIBs, its subsidiary or holding company and any other Eligible QIB; and
+
+(b)
+
+‘Control’ shall have the same meaning as is assigned to it by Regulation 2(1)(e) of the SEBI Takeover
+Regulations;
+
+You shall not undertake any trade in the Equity Shares credited to your beneficiary account until such time that the
+final listing and trading approvals for such Equity Shares are issued by the Stock Exchanges;
+
+8
+
+
+•
+
+You are aware that (i) applications for in-principle approval, in terms of Regulation 28(1)(a) of the SEBI Listing
+Regulations, for listing and admission of the Equity Shares to be issued pursuant to the Issue and for trading on the
+Stock Exchanges, were made and an in-principle approval has been received by our Company from each of the Stock
+Exchanges, and (ii) the application for the final listing and trading approval will be made only after Allotment. There
+can be no assurance that the final listing and trading approvals for listing of the Equity Shares to be issued pursuant to
+this Issue will be obtained in time or at all. Neither our Company nor the BRLMs nor any of their respective
+shareholders, directors, officers, employees, counsels, representatives, agents or affiliates shall be responsible for any
+delay or non-receipt of such final listing and trading approvals or any loss arising from such delay or non-receipt;
+
+•
+
+You are aware and understand that the BRLMs has entered into a Placement Agreement with our Company whereby
+the BRLMs has, subject to the satisfaction of certain conditions set out therein, severally and not jointly, undertaken
+to use their reasonable efforts to procure subscription for the Equity Shares on the terms and conditions set forth
+therein;
+
+•
+
+You understand that the contents of this Preliminary Placement Document are exclusively the responsibility of our
+Company, and that neither the BRLMs nor any person acting on their behalf or any of the counsels or advisors to the
+Issue has or shall have any liability for any information, representation or statement contained in this Preliminary
+Placement Document or any information previously published by or on behalf of our Company and will not be liable
+for your decision to participate in the Issue based on any information, representation or statement contained in this
+Preliminary Placement Document or otherwise. By accepting a participation in the Issue, you agree to the same and
+confirm that the only information you are entitled to rely on, and on which you have relied in committing yourself to
+acquire the Equity Shares is contained in this Preliminary Placement Document, such information being all that you
+deem necessary to make an investment decision in respect of the Equity Shares, you have neither received nor relied
+on any other information, representation, warranty or statement made by, or on behalf of the BRLMs or our Company
+or any other person, and the BRLMs or our Company or any of their respective affiliates, including any view,
+statement, opinion or representation expressed in any research published or distributed by them and the BRLMs and
+their respective affiliates will not be liable for your decision to accept an invitation to participate in the Issue based on
+any other information, representation, warranty, statement or opinion;
+
+•
+
+You understand that the BRLMs or any of their respective shareholders, directors, officers, employees, counsels,
+representatives, agents or affiliates do not have any obligation to purchase or acquire all or any part of the Equity
+Shares purchased by you in the Issue or to support any losses directly or indirectly sustained or incurred by you for
+any reason whatsoever in connection with the Issue, including the non- performance by our Company or any of its
+obligations or any breach of any representations or warranties by our Company, whether to you or otherwise;
+
+•
+
+You are able to purchase the Equity Shares in accordance with the restrictions described in “Selling Restrictions” on
+page 273 and you have made, or are deemed to have made, as applicable, the representations, warranties,
+acknowledgements, undertakings and agreements in “Selling Restrictions” on page 273;
+
+•
+
+You understand and agree that the Equity Shares are transferable only in accordance with the restrictions described in
+“Purchaser Representations and Transfer Restrictions” on page 281 and you have made, or are deemed to have made,
+as applicable, the representations, warranties, acknowledgements, undertakings and agreements in “Purchaser
+Representations and Transfer Restrictions” on page 281;
+
+•
+
+You understand that the Equity Shares have not been and will not be registered under the U.S. Securities Act or any
+state securities laws of the United States and unless so registered, may not be offered, sold or delivered within the
+United States, except in reliance on an exemption from, or in a transaction not subject to, the registration requirements
+of the U.S. Securities Act and any applicable U.S. state securities laws;
+
+•
+
+You are outside the United States, and you are subscribing for the Equity Shares in an “offshore transaction” as defined
+in and in reliance on Regulation S, and are not our Company’s or the BRLMs’ affiliate or a person acting on behalf of
+such an affiliate.
+
+•
+
+You are not acquiring or subscribing for the Equity Shares as a result of any “directed selling efforts” (as defined in
+Regulation S of the U.S. Securities Act) and you understand and agree that offers and sales are being made in reliance
+on an exemption to the registration requirements of the U.S. Securities Act.
+
+•
+
+You agree that any dispute arising in connection with the Issue will be governed by and construed in accordance with
+the laws of Republic of India, and the court(s) in Hyderabad, India shall have exclusive jurisdiction to settle any
+9
+
+
+disputes which may arise out of or in connection with this Preliminary Placement Document and the Placement
+Document;
+•
+
+Each of the representations, warranties, acknowledgements and agreements set out above shall continue to be true and
+accurate at all times up to and including the Allotment, listing and trading of the Equity Shares in the Issue;
+
+•
+
+You agree to indemnify and hold our Company, the BRLMs and their respective directors, officers, employees,
+affiliates, associates, controlling persons and representatives harmless from any and all costs, claims, liabilities and
+expenses (including legal fees and expenses) arising out of or in connection with any breach of the foregoing
+representations, warranties, acknowledgements, agreements and undertakings made by you in this Preliminary
+Placement Document. You agree that the indemnity set out in this paragraph shall survive the resale of the Equity
+Shares by, or on behalf of, the managed accounts;
+
+•
+
+You will make the payment for subscription to the Equity Shares pursuant to this Issue from your own bank account.
+In case of joint holders, the monies shall be paid from the bank account of the person whose name appears first in the
+application;
+
+•
+
+You acknowledge that this Preliminary Placement Document does not, and the Placement Document shall not confer
+upon or provide you with any right of renunciation of the Equity Shares offered through the Issue in favour of any
+person;
+
+•
+
+You are aware and understand that you are allowed to place a Bid for Equity Shares. Please note that submitting a Bid
+for Equity Shares should not be taken to be indicative of the number of Equity Shares that will be Allotted to a
+successful Bidder. Allotment of Equity Shares will be undertaken by our Company, in its absolute discretion, in
+consultation with the BRLMs;
+
+•
+
+You represent that you are not an affiliate of our Company or the BRLMs or a person acting on behalf of such affiliate.
+However, affiliates of the BRLMs, which are Eligible FPIs, may purchase, to the extent permissible under law, the
+Equity Shares in the Issue, and may issue Offshore Derivative Instruments in respect thereof. For further details, see
+“Offshore Derivative Instruments” on page 11;
+
+•
+
+Our Company, the BRLMs, their respective affiliates, directors, counsels, officers, employees, shareholders,
+representatives, agents, controlling persons and others will rely on the truth and accuracy of the foregoing
+representations, warranties, acknowledgements and undertakings, and are irrevocable. It is agreed that if any of such
+representations, warranties, acknowledgements and undertakings are no longer accurate, you will promptly notify our
+Company and the BRLMs; and
+
+•
+
+You will make all necessary filings with appropriate regulatory authorities, including the RBI, as required pursuant to
+applicable laws.
+
+10
+
+
+OFFSHORE DERIVATIVE INSTRUMENTS
+Subject to compliance with all applicable Indian laws, rules, regulations, guidelines and approvals in terms of Regulation
+21 of the SEBI FPI Regulations and the SEBI circular dated November 5, 2019 on operational guidelines for FPIs,
+designated depository participants and eligible foreign investors (the “FPI Operational Guidelines”), an Eligible FPI
+including the affiliates of the BRLMs, who are registered as Category I FPIs can issue, subscribe to or otherwise deal in
+offshore derivative instruments (as defined under the SEBI FPI Regulations as any instrument, by whatever name called,
+which is issued overseas by a FPI against securities held by it in India, as its underlying, and all such offshore derivative
+instruments are referred to herein as “Offshore Derivative Instruments”), and persons who are eligible for registration as
+Category I FPIs can subscribe to or deal in such Offshore Derivative Instruments provided that in the case of an entity that
+has an investment manager who is from the Financial Action Task Force member country, such investment manager shall
+not be required to be registered as a Category I FPI. The above-mentioned Category I FPIs may receive compensation from
+the purchasers of such instruments. In terms of Regulation 21 of SEBI FPI Regulations, Offshore Derivative Instruments
+may be issued only by such persons who are registered as Category I FPIs and they may be issued only to persons eligible
+for registration as Category I FPIs subject to exceptions provided in the SEBI FPI Regulations and compliance with ‘know
+your client’ requirements, as specified by SEBI and subject to payment of applicable regulatory fee and in compliance with
+such other conditions as may be specified by SEBI. An Eligible FPI shall also ensure that no transfer of any instrument
+referred to above is made to any person unless such FPIs are registered as Category I FPIs and such instrument is being
+transferred only to person eligible for registration as Category I FPIs subject to requisite consents being obtained in terms
+of Regulation 21 of SEBI FPI Regulations. Offshore Derivative Instruments have not been and are not being offered or
+sold pursuant to this Preliminary Placement Document and the Placement Document. This Preliminary Placement
+Document does not contain any information concerning Offshore Derivative Instruments or the issuer(s) of any Offshore
+Derivative Instruments, including, without limitation, any information regarding any risk factors relating thereto.
+Subject to certain relaxations provided under Regulation 22(4) of the SEBI FPI Regulations, the investment by a single
+FPI including its investor group (multiple entities registered as FPIs and directly or indirectly, having common ownership
+of more than 50.00% or common control,) is not permitted to be 10.00% or more of our post- Issue Equity Share capital
+on a fully diluted basis. SEBI has issued the FPI Operational Guidelines, to facilitate implementation of the SEBI FPI
+Regulations. In terms of such FPI Operational Guidelines, the above-mentioned restrictions shall also apply to subscribers
+of Offshore Derivative Instruments and two or more subscribers of Offshore Derivative Instruments having common
+ownership, directly or indirectly, of more than 50.00% or common control shall be considered together as a single
+subscriber of the Offshore Derivative Instruments. Further, in the event a prospective investor has investments as an FPI
+and as a subscriber of Offshore Derivative Instruments, these investment restrictions shall apply on the aggregate of the
+FPI investments and Offshore Derivative Instruments position held in the underlying company.
+Further, in accordance with Press Note No. 3 (2020 Series), dated April 17, 2020, issued by the Department for Promotion
+of Industry and Internal Trade, Government of India, investments where the entity is of a country which shares land border
+with India or where the beneficial owner of the Equity Shares is situated in or is a citizen of a country which shares land
+border with India, can only be made through the Government approval route, as prescribed in the FDI Policy and FEMA
+Rules. These investment restrictions shall also apply to subscribers of Offshore Derivative Instruments.
+Affiliates of the BRLMs which are Eligible FPIs may purchase, to the extent permissible under law, the Equity Shares in
+the Issue, and may issue Offshore Derivative Instruments in respect thereof. Any Offshore Derivative Instruments that may
+be issued are not securities of our Company and do not constitute any obligation of, claims on or interests in our Company.
+Our Company has not participated in any offer of any Offshore Derivative Instruments, or in the establishment of the terms
+of any Offshore Derivative Instruments, or in the preparation of any disclosure related to any Offshore Derivative
+Instruments. Any Offshore Derivative Instruments that may be offered are issued by, and are the sole obligations of, third
+parties that are unrelated to our Company. Our Company and the BRLMs do not make any recommendation as to any
+investment in Offshore Derivative Instruments and do not accept any responsibility whatsoever in connection with any
+Offshore Derivative Instruments. Any Offshore Derivative Instruments that may be issued are not securities of the BRLMs
+and do not constitute any obligations of or claims on the BRLMs.
+Bidders interested in purchasing any Offshore Derivative Instruments have the responsibility to obtain adequate
+disclosures as to the issuer(s) of such Offshore Derivative Instruments and the terms and conditions of any such
+Offshore Derivative Instruments from the issuer(s) of such Offshore Derivative Instruments. Neither SEBI nor any
+other regulatory authority has reviewed or approved any Offshore Derivative Instruments, or any disclosure related
+thereto. Bidders are urged to consult their own financial, legal, accounting and tax advisors regarding any
+contemplated investment in Offshore Derivative Instruments, including whether Offshore Derivative Instruments
+are issued in compliance with applicable laws and regulations.
+
+11
+
+
+Also see “Selling Restrictions” and “Purchaser Representations and Transfer Restrictions” on pages 273 and 281,
+respectively.
+
+12
+
+
+DISCLAIMER CLAUSE OF THE STOCK EXCHANGES
+As required, a copy of this Preliminary Placement Document has been submitted to each of the Stock Exchanges. The
+Stock Exchanges do not in any manner:
+(1)
+
+warrant, certify or endorse the correctness or completeness of the contents of this Preliminary Placement
+Document; or
+
+(2)
+
+warrant that the Equity Shares to be issued pursuant to the Issue will be listed or will continue to be listed on the
+Stock Exchanges; or
+
+(3)
+
+take any responsibility for the financial or other soundness of our Company, our Subsidiaries, our Promoter, our
+management or any scheme or project of our Company.
+
+It should not, for any reason, be deemed or construed to mean that this Preliminary Placement Document has been cleared
+or approved by the Stock Exchanges. Every person who desires to apply for or otherwise acquire any Equity Shares may
+do so pursuant to an independent inquiry, investigation and analysis and shall not have any claim against the Stock
+Exchanges whatsoever, by reason of any loss which may be suffered by such person consequent to or in connection with,
+such subscription/ acquisition, whether by reason of anything stated or omitted to be stated herein, or for any other reason
+whatsoever.
+
+13
+
+

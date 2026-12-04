@@ -1,0 +1,1579 @@
+May 5, 2023
+BSE Limited
+Department of Corporate Services,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai - 400 001
+
+National Stock Exchange of India Limited
+The Listing Department,
+Exchange Plaza,
+Bandra Kurla Complex,
+Mumbai - 400 051
+
+Scrip Code: 543396
+
+Symbol: PAYTM
+
+Sub.:
+
+Outcome of Board Meeting - Financial Results for the quarter and year ended March 31, 2023
+
+Dear Sir/ Ma’am,
+In continuation to our earlier letter dated April 28, 2023 and in terms of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 ("SEBI Listing Regulations"), we wish to inform
+you that the Board of Directors of the Company at their meeting held today i.e. May 5, 2023 have, interalia, considered and approved the audited standalone & consolidated financial results ("Financial Results")
+of the Company for the quarter and year ended March 31, 2023 and have taken on record the Auditors’
+Report thereon.
+In compliance with Regulation 30 of the SEBI Listing Regulations, we are enclosing herewith the Financial
+Results along with the Auditors’ Report thereon, for the quarter and year ended March 31, 2023.
+We would like to declare that Price Waterhouse Chartered Accountants LLP, Statutory Auditors of the
+Company have issued an unmodified audit reports on the Financial Results of the Company for the financial
+year ended March 31, 2023.
+The Board meeting commenced at 7:19 p.m. and concluded at 8:50 p.m.
+The aforesaid details will also be hosted on the Company's website viz. www.paytm.com.
+Kindly take the same on record.
+Thanking you
+Yours Sincerely,
+For One 97 Communications Limited
+signed by
+MADHU Digitally
+MADHUR DEORA
+2023.05.05
+R DEORA Date:
+21:09:51 +05'30'
+
+Madhur Deora
+Executive Director, President and Group CFO
+Encl.: As Above
+
+One 97 Communications Limited
+
+Corporate Office - One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida-201304
+
+compliance.officer@paytm.com
+
+T: +91120 4770770 F: +91120 4770771 CIN: L72200DL2000PLC108985
+
+www.paytm.com
+
+Registered Office - 136, First Floor, Devika Tower, Nehru Place, New Delhi-110019
+
+
+Price Waterhouse Chartered Accountants LLP
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+
+One Skymark, Tower-D, Plot No. H-10B
+Sector-98, Naida 201304, Uttar Pradesh
+Report on the Audit of the Consolidated Financial Results
+Opinion
+1.
+
+We have audited the Statement of Consolidated Audited Financial Results of One 97 Communications
+Limited (hereinafter referred to as the 'Holding Company") and its subsidiaries (Holding Company and
+its subsidiaries together referred to as "the Group"), its associate companies and joint ventures (Refer
+paragraph 2(i) below) for the year ended March 31, 2023 and the Consolidated Statement of Assets and
+Liabilities and the Consolidated Statement of Cash Flows as at and for the year ended on that date
+(together referred as "Consolidated Financial Results"), attached herewith, being submitted by the
+Holding Company pursuant to the requirement of Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended ('Listing Regulations'), which have been
+initialed by us for identification purposes.
+
+2. In our opinion and to the best of our information and according to the explanations given to us and based
+on the consideration of reports of other auditors on separate audited financial statements/ financial
+information of the subsidiaries, associates and joint ventures, the aforesaid consolidated financial
+results:
+i.
+include the annual financial results of the entities listed in Annexure 1
+ii.
+are presented in accordance with the requirements of Regulation 33 of the Listing Regulations
+in this regard; and
+m.
+give a true and fair view in conformity with the recognition and measurement principles laid
+down in the applicable accounting standards prescribed under Section 133 of the Companies
+Act, 2013 (the "Act") and other accounting principles generally accepted in India, of loss and
+other comprehensive income and other financial information of the Group, its associates and
+joint ventures for the year ended March 31, 2023 and the Consolidated Statement of Assets and
+Liabilities and the Consolidated Statement of Cash Flows as at and for the year ended on that
+date.
+Basis for Opinion
+
+3. We conducted our audit in accordance with the Standards on Auditing (SAs) specified under
+Section 143(10) of the Act and other applicable authoritative pronouncements issued by the
+Institute of Chartered Accountants of India. Our responsibilities under those Standards are further
+described in the 'Auditor's Responsibilities for the Audit of t he Consolidated Financial Results'
+section of our report. We are independent of the Group, its associates and joint ventures in
+accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India
+together with the ethical requirements that are relevant to our audit of the financial statements
+under the provisions of the Act and the Rules thereunder, and we have fulfilled our other ethical
+responsibilities in accordance with these requirements and the Code of Ethics. We believe that the
+audit evidence obtained by us and other auditors in terms of their reports referred to in paragraph
+13 of the "Other Matter" section below, other than the unaudited financial statements/ financial
+information as certified by the management and referred to in paragraph 14 of the "Other Matters"
+section below is sufficient and appropriate to provide a basis for our opinion.
+
+Price Waterhouse Chartered Accountants LLP, Build ing No. 8, 8 th Floor, Tower - B, DLF Cyber City, Gurugram - 122 002
+T: + 91 (124) 4620000, F: +91 (124) 4620620
+Registered office and Head office: 11-A, Vishnu Digam ber Marg. Suchela Bhawan, Gate No 2, 1st Floor, New Delhi - 11 0002
+Price W aterhouse (a Partnership Firm) con verted in to Price Waterho use Chartered Accountants LLP (a Limited Liabili ty Partnership w ith LLP iden ti ty no: LLPIN AAC -5001 )
+
+w ilh e ffect from July 25, 20 14. Post ils conversion to Price Wa terhouse Chartered Accountants LLP, its ICAI registration number is 0127 54N/N50001 6 (ICAI registration
+num b er before conversi o n w as 012 754N)
+
+
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+Report on the Audit of the Consolidated Financial Results
+Page 2 of7
+
+Emphasis of Matter
+
+4. We draw your attention to Note 7(a) to the Consolidated Financial Results, relating to one of the
+Subsidiary Company, which describes that the Subsidiary Company's application for authorization to set
+up Payment System ('PA application'), to the Department of Payment and Settlement Systems, Reserve
+Bank of India("RBI"), was returned. The Subsidiary Company has further been advised by the RBI to
+resubmit its application after the receipt of approval from the Government of India ('Gal'), on past
+downward investment from One 97 Communications Limited (the holding company), in compliance
+with Foreign Direct Investment (FDI) Guidelines. If Gal does not provide such approval, the Subsidiary
+Company has been directed to inform RBI immediately. The response to the Subsidiary Company's
+application to the Gal for the aforesaid approval, is presently awaited.
+Our opinion is not modified in respect of the above matter.
+5. The following emphasis of matter paragraph has been included in the independent auditor's report dated
+April 22, 2023 issued by independent firm of chartered accountants on the audit of the Special Purpose
+Ind AS Financial Information of Paytm Payments Bank Limited which has been reported as under:
+"Attention is drawn to note no. 2( e) regarding the receipt of the Comprehensive Systems IT Audit (RBI)
+report during the year recommending strengthening of IT outsourcing processes and operational risk
+management, including KYC/AML at the Bank. The Bank's compliance to the RBI's report is currently
+being validated by the RBI. Our conclusion is not modified in respect of above matter."
+Note 2(e) referred above corresponds to Note 7(b) to the Consolidated Financial Results.
+Board of Directors' Responsibilities for the Consolidated Financial Results
+
+6. These Consolidated financial results have been prepared on the basis of the consolidated annual
+financial statements. The Holding Company's Board of Directors are responsible for the preparation and
+presentation of these consolidated financial results that give a true and fair view of the loss and other
+comprehensive income and other financial information of the Group including its associates and joint
+ventures and the Consolidated Statement of Assets and Liabilities and the Consolidated Statement of
+Cash Flows in accordance with the recognition and measurement principles laid down in the Indian
+Accounting Standards prescribed under Section 133 of the Act read with relevant rules issued thereunder
+and other accounting principles generally accepted in India and in compliance with Regulation 33 of the
+Listing Regulations. The respective Board of Directors of the companies included in the Group and of its
+associates and joint ventures are responsible for maintenance of adequate accounting records in
+accordance with the provisions of the Act, for safeguarding of the assets of the Group and its associates
+and joint ventures and for preventing and detecting frauds and other irregularities; selection and
+application of appropriate accounting policies; making judgments and estimates that are reasonable and
+prudent; and the design, implementation and maintenance of adequate internal financial controls, that
+were operating effectively for ensuring accuracy and completeness of the accounting records, relevant to
+the preparation and presentation of the consolidated financial statements that give a true and fair view
+and are free from material misstatement, whether due to fraud or error, which have been used for the
+purpose of preparation of the consolidated financial results by the Directors of the Holding Company,
+as aforesaid.
+7. In preparing the consolidated financial results, the respective Board of Directors of the companies
+included in the Group and of its associates and joint ventures are responsible for assessing the ability of
+the Group and its associates and joint ventures to continue as a going concern, disclosing, as applicable,
+matters related to going concern and using the going concern basis of accounting unless the respective
+Board of Directors either intends to liquidate the Group and its associates and joint ventures or to cease
+operations, or has no realistic alternative but to do so.
+
+
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+Report on the Audit of the Consolidated Financial Results
+Page3 of?
+
+8. The respective Board of Directors of the companies included in the Group and of its associates and joint
+ventures are responsible for overseeing the financial reporting process of the Group and of its associates
+and joint ventures.
+Auditor's Responsibilities for the Audit of the Consolidated Financial Results
+
+9. Our objectives are to obtain reasonable assurance about whether the consolidated financial results as a
+whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's
+report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a
+guarantee that an audit conducted in accordance with SAs will always detect a material misstatement
+when it exists. Misstatements can arise from fraud or error and are considered material if, individually
+or in the aggregate, they could reasonably be expected to influence the economic decisions of users
+taken on the basis of these consolidated financial results.
+10. As
+
+part of an audit in accordance with SAs, we exercise professional judgm~nt and maintain
+professional skepticism throughout the audit. We also:
+•
+
+Identify and assess the risks of material misstatement of the consolidated financial results, whether
+due to fraud or error, design and perform audit procedures responsive to those risks, and obtain
+audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of not
+detecting a material misstatement resulting from fraud is higher than for one resulting from error,
+as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override
+of internal control.
+
+•
+
+Obtain an understanding of internal control relevant to the audit in order to design audit
+procedures that are appropriate in the circumstances. Under Section 143(3)(i) of the Act, we are
+also responsible for expressing our opinion on whether the company has adequate internal
+financial controls with reference to financial statements in place and the operating effectiveness of
+such controls. (Refer paragraph 17 below)
+
+•
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures made by the Board of Directors.
+
+•
+
+Conclude on the appropriateness of the Board of Directors use of the going concern basis of
+accounting and, based on the audit evidence obtained, whether a material uncertainty exists related
+to events or conditions that may cast significant doubt on the ability of the Group and its associates
+and joint ventures to continue as a going concern. If we conclude that a material uncertainty exists,
+we are required to draw attention in our auditor's report to the related disclosures in the
+consolidated financial results or, if such disclosures are inadequate, to modify our opinion. Our
+conclusions are based on the audit evidence obtained up to the date of our auditor's report.
+However, future events or conditions may cause the Group and its associates and joint ventures to
+cease to continue as a going concern.
+
+•
+
+Evaluate the overall presentation, structure and content of the consolidated financial results,
+including the disclosures, and whether the consolidated financial results represent the underlying
+transactions and events in a manner that achieves fair presentation.
+
+•
+
+Obtain sufficient appropriate audit evidence regarding the financial results/financial information
+of the entities within the Group and its associates and joint ventures to express an opinion on the
+consolidated financial results. We are responsible for the direction, supervision and performance
+of the audit of financial information of such entities included in the consolidated financial results
+of which we are the independent auditors. For the other entities included in the consolidated
+financial results, which have been audited by other auditors, such other auditors remain
+
+
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+Report on the Audit of the Consolidated Financial Results
+Page4 of7
+
+responsible for the direction, supervision and performance of the audits carried out by them. We
+remain solely responsible for our audit opinion.
+11. We communicate with those charged with governance of the Holding Company and such other entities
+
+included in the consolidated financial results of which we are the independent auditors regarding,
+among other matters, the planned scope and timing of the audit and significant audit findings,
+including any significant deficiencies in internal control that we identify during our audit. We also
+provide those charged with governance with a statement that we have complied with relevant ethical
+requirements regarding independence, and to communicate with them all relationships and other
+matters that may reasonably be thought to bear on our independence, and where applicable, related
+safeguards.
+12. We also performed procedures in accordance with the circular issued by the SEBI under Regulation
+33(8) of the Listing Regulations, as amended, to the extent applicable.
+
+Other Matters
+13. We did not audit the financial statements/ financial information of 12 subsidiaries included in the
+
+consolidated financial results, whose financial statements/ financial information reflect total assets of
+INR 19,947 million and net assets of INR 14,533 million as at March 31, 2023, total revenues of INR
+6,196 million, total profit after tax of INR 240 million, and total comprehensive income of INR 1,135
+million for the year ended March 31, 2023, and cash inflows (net) of INR 1,208 million for the year
+ended March 31, 2023, as considered in the consolidated financial results. The consolidated financial
+results also include the Group's share of net profit after tax of INR 13 million and total comprehensive
+income of INR 128 million for the year ended March 31, 2023, as considered in the consolidated
+financial results, in respect of 2 associates and 1 joint venture, whose financial statements/ financial
+information have not been audited by us. These financial statements/ financial information have been
+audited by other auditors whose reports have been furnished to us by the Management and our opinion
+on the consolidated financial results, in so far as it relates to the amounts and disclosures included in
+r~spect of these subsidiaries, associates and joint venture, is based solely on the reports of the other
+auditors and the procedures performed by us as stated in paragraph 12 above.
+14. The consolidated financial results includes the unaudited financial statements/ financial information
+of 11 subsidiaries, whose financial statements/ financial information reflect total assets of INR 393
+million and net assets of INR (- )63 million as at March 31, 2023, total revenue of INR 404 million, total
+loss after tax of INR 13 million, and total comprehensive loss of INR 13 million for the year ended March
+31, 2023, and cash inflows (net) of INR 21 million for the year ended March 31, 2023, as considered in
+
+the consolidated financial results. The consolidated financial results also includes the Group's share of
+net loss after tax of INR 5 million and total comprehensive loss of INR 5 million for the year ended
+March 31, 2023, as considered in the consolidated financial results, in respect of 6 associates and 1 joint
+venture, whose financial statements/ financial information have not been audited by us. These financial
+statements/ financial information are unaudited and have been furnished to us by the Management
+and our opinion on the consolidated financial results, in so far as it relates to the amounts and
+disclosures included in respect of these subsidiaries, associates and joint venture, is based solely on
+such unaudited financial statements/ financial information. In our opinion and according to the
+information and explanations given to us by the Management, these financial statements/ financial
+information are not material to the Group.
+15. Our opinion on the Consolidated Financial Results is not modified in respect of the above matters with
+
+respect to our reliance on the work done and the reports of the other auditors and the financial
+information certified by the management.
+
+
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+Report on the Audit of the Consolidated Financial Results
+Page5of7
+
+16. The Consolidated Financial Results include the results for the quarter ended March 31, 2023 being the
+balancing figures between the audited figures in respect of the full financial year and the published
+unaudited year to date figures up to the third quarter of the current financial year which were subject
+to limited review by us.
+17. The Consolidated Financial Results dealt with by this report have been prepared for the express purpose
+of filing with stock exchanges. These results are based on and should be read with the audited
+consolidated financial statements of the group, its associates and joint ventures, for the year ended
+March 31, 2023 on which we have issued an unmodified audit opinion vide our report dated May 5,
+2023.
+For Price Waterhouse Chartered Accountants LLP
+Firm Registration Number: 012754N/N500016
+
+Place: Gurugram
+Date: May 5, 2023
+
+Amitesh Dutta
+Partner
+Membership Number: 058507
+UDIN: 23058507BGYAXV3265
+
+
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+Report on the Audit of the Consolidated Financial Results
+Page 6 of7
+
+Annexuret
+List of entities
+SI.No.
+A.
+1
+2
+3
+4
+
+5
+
+6
+
+7
+8
+
+g
+10
+11
+
+12
+13
+14
+15
+
+B.
+1
+2
+~
+
+4
+
+s
+6
+
+7
+8
+
+g
+10
+11
+
+12
+1~
+14
+
+c.
+1
+2
+
+3
+4
+5
+6
+
+7
+8
+
+Name of the Company
+Subsidiaries (Direct)
+One g7 Communications India Limited
+Wasteland Entertainment Private Limited
+Mobiquest Mobile Technologies Private Limited ('MQ')
+Urja Money Private Limited ('Urja')
+Little Internet Private Limited ('Little')
+Paytm Entertainment Limited
+Pavtm Money Limited
+Orbgen Technologies Private Limited
+Pavtm Services Private Limited (Formerly known as Balance Technology Private Limited)
+Pavtm Payments Services Limited
+Pavtm Insurance Broking Private Limited
+Oneg7 Communications Nigeria Limited
+One97 Communications FZ-LLC
+One97 Communications Singapore Private Limited ('OCSPL')
+One97 USA Inc.
+Subsidiaries (Indirect)
+One97 Communications Rwanda Private Limited (subsidiary of OCSPL)
+One97 Communications Tanzania Private Limited (subsidiary of OCSPL)
+Oneg7 Communications Bangladesh Private Limited (subsidiary of OCSPL)
+Oneg7 Uganda Limited (subsidiary of OCSPL)
+Oneg7 Ivory Coast SA (subsidiary of OCSPL)
+Oneg7 Benin SA (subsidiary of OCSPL)
+Pavtm Labs Inc. (subsidiary of OCSPL)
+Oneg7 Communications Malaysia Sdn. Bhd. (subsidiary of OCSPL)
+One Nine Seven Communication Nepal Private Limited (subsidiary of OCSPL)
+One Nine Seven Digital Solutions Limited (subsidiary of OCSPL)
+One Nine Seven Communications Saudi Arabia For Communication and Information
+Technology (subsidiary of OCSPL)
+Xceed IT Solution Private Limited (subsidiary of MO)
+Nearbuy India Private Limited (subsidiary of Little)
+Fincollect Services Private Limited (subsidiary of Uria)
+Associates (Direct)
+Paytm Payments Bank Limited
+Paytm Insuretech Private Limited (Formerly known as QoRQL Private Limited)
+Paytm General Insurance Limited
+Paytm Life Insurance Limited
+Paytm Financial Services Limited
+Infinity Transoft Solution Private Limited
+Eatgood Technologies Private Limited
+Socomo Technologies Private Limited
+
+
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+Report on the Audit of the Consolidated Financial Results
+Page7of7
+
+D.
+1
+2
+
+E.
+1
+2
+
+3
+
+Associates (Indirect)
+Foster Payment Networks Private Limited (subsidiarv of Pavtm Financial Services Limited)
+Admirable Software Limited (subsidiarv of Pavtm Financial Services Limited)
+Joint Ventures of Paytm Entertainment limited (Indirect)
+First Games Technology Private Limited (Formerly known as Paytm First Games Private
+Limited)
+First Games Singapore Pte. Ltd. (formerly known as Paytm First Games Singapore Pte. Ltd.)
+(wholly owned subsidiary of First Games Technology Private Limited (formerly known as
+Paytm First Games Private Limited))
+Paytm Technology (Beijing) Co., Ltd. (w~olly owned subsidiary of First Games Technology
+Private Limited (formerly known as Pavtm First Games Private Limited))
+
+
+One 97 Communications Limited
+CIN: L 72200DL2000PLC !08985
+Registered Office: Fil'St Floor, Devika Towe1·, Nehru Place, New Delh.i 110019, India; Tel: +91 l l 2628 0280; Website: www.paytm.com
+Corporate Office: Paytm Co111orate Office, One Skymerk, Tower-D, Plot No. H-108, Sector-98, Noida 201304, UUe1· Pradesh, India, Tel: +91 120 4770770;
+E-mail: compliance.officer@payhn.com; Fa:x: +91120 4770771
+Statement of Consolidated Audited Financial Results for lhe year ended March 31, 2023
+Ouarter Ended
+
+I Decembe1· 31 2022 I
+7
+(Unaudited}
+I
+I
+I
+
+Mardi 31 2023
+/Audited I
+Referoote2
+
+Particulars
+
+l ncumc=
+Rc\~nlii: from ope1alions
+Or.her 1nc:ome
+Ta1 11l Income
+
+IAma unu U1 INR Mllllon untco oth~l"YliU: .i tatcd)
+I
+Year Ended
+l Man:h 31 2023 I Man:h 31 2022
+7
+(i\udiled)
+(Audited!
+I
+
+March 31 2022
+li\wlil<dl
+Rerer nole 2
+
+23,345
+1,301
+24,646
+
+20,622
+780
+2 1 402
+
+15,409
+1,075
+
+7,803
+2,045
+9,769
+1,880
+1,598
+71
+3,139
+26,305
+
+I
+
+I
+
+49,742
+2,901
+
+16 ,◄ IW
+
+79,903
+4,097
+8!,1100
+
+Sl ,&•l
+
+7,378
+2 263
+9,456
+1,709
+1,240
+54
+3,123
+25,123
+
+7,742
+2,489
+R,6J4
+1,511
+951
+70
+2 323
+23,720
+
+29,577
+I0,764
+37,783
+6,939
+4,853
+233
+11,155
+IOJ,304
+
+27.538
+8.554
+24,319
+4,999
+2,473
+394
+7,734
+76,011
+
+(1,659)
+
+(3,821)
+
+(7,236)
+
+(17,304)
+
+(23,368)
+
+LnH before exceptional items and fax
+
+(23)
+(1,682)
+
+50
+(3,771)
+
+(383)
+(7,619)
+
+(125)
+(17,429)
+
+(459)
+(23,827)
+
+l1.'\:~p110,nAJ items##
+Lo:n Mfore tax
+
+(1,682)
+
+(3,771)
+
+(7,619)
+
+(17,429)
+
+(24)
+(23,851)
+
+4
+(7)
+
+169
+(19)
+150
+
+38
+(32)
+6
+
+351
+(15)
+336
+
+151
+(38)
+Il l
+
+fl 675)
+
+(3,921)
+
+17 625)
+
+(17 765)
+
+123 964)
+
+10
+(120)
+128
+
+(3)
+2.074
+
+(5)
+9,376
+
+(41)
+902
+128
+
+(21)
+9,376
+
+(32)
+f14)
+
+964
+3 035
+
+186
+9 557
+
+l.093
+2 082
+
+194
+9.549
+
+fl 6891
+
+1886)
+
+I 932
+
+(15 683)
+
+(14,415)
+
+(1,684)
+9
+11 r,H1
+
+(3,920)
+(I)
+ll.9211
+
+(7,614)
+
+(23,929)
+(35)
+
+17,G~)
+
+(17,759)
+(6)
+(17.7(,5)
+
+/2] %!)
+
+(14)
+
+.
+
+3,035
+
+lJ.557
+
+2,082
+
+9,549
+
+(1 4 )
+
+3Jl3.5
+
+9.557
+
+2.082
+
+9,549
+
+(15,677)
+
+E:spi::tUO
+
+l'rcymelll processing charges
+M~l.t.tfng and promolional expenses
+Em11lu,.•ee benefits expenseli'
+Son,..rnre, cloud and dale cenlre expenses
+Dcpic:efo1lon and amortization expense
+Fill QllCt CO(lS
+
+Othct expenses
+Toul expenses
+
+....
+
+berOl-e share or profit/ (loss) or associates/ joint venh.11-es, exceptional items and tax
+
+'Sh rue oFprofi.1/ (loss) or associates/ joint venlures
+
+.
+
+Income Ta:1 npense
+Currenl lax
+Deferred la-x expense/ (credil)
+Total Tax expense
+
+Loll fbr llu:: I'' 1iod I yea.r
+
+(11)
+
+Other comprehensive income
+Items that will not be reclassified to profit or loss in subsequent period/ year
+Re-measurement gains/ (losses) on defined benefit plans
+Changes in fair value of equity instruments at FVTOCT (Refer nole K)
+Share of olher comprehensive income of associates/ joinL venlures
+Items that may be reclassified lo prolit or loss in subsequent period/ year
+Exchange difTerences 011 LrW1slalio11 of foreign operalions
+Total other 1:omprehensive income/ (loss) ror the pe1iod / year
+Total comprehensive income/ (loss) for the period / year
+Loss for the period / year
+Allribulable Lo:
+Owners oflhe parenl
+Non-controlling inleresls
+Other comprehensive income for the period/ year
+Auributable lo:
+O,,vners of the parent
+Non-controlling interests
+Total 1:ompnhensive income/(loss) fo1· the period/ year
+Auribulable to:
+O,,rners of the parenl
+Non-controlling inlerests
+
+Pai d up 'f:qultJ i h:1tt caplhal
+Face value or the share (INR)
+Other equity
+Eamings per share (INR pea· sha1-e or INR l each) (not annu.111ised ror qua11cn)
+Basic
+Diluted
+
+#includes Share based payment expenses
+##includes Tmpainnent of Goodwill
+See accompanying noles lo Lhe Consolidated Audited Financial Results
+
+.
+
+Arnounl be.Im, roundms
+
+an nonm 11tfop1t'd b)' lhci Group
+
+(1,698)
+
+.
+
+(ll)
+
+.
+
+(885)
+(I)
+
+1,943
+
+~
+
+fll\
+
+(Gl
+
+(14,380)
+(35)
+
+(1,C,l\~)
+
+18861
+
+1.9)2
+
+Cl5 r,"11
+
+04 415
+
+634
+I
+
+648
+1
+
+649
+I
+
+634
+I
+129.522
+
+649
+I
+140.867
+
+(3)
+(3)
+
+(6)
+(6)
+
+(12)
+(12)
+
+(27)
+(27)
+
+(]8)
+
+3,633
+
+3,622
+
+3,615
+
+14,558
+
+.
+
+(38)
+
+8,093
+(24)
+
+
+One 97 Communications Limited
+
+Particulars
+
+Consolidated Statement of Assets and Liabilities as at March 31, 2023
+(Amo unls in INR MIiiion, unless otherwise slated)
+As at
+As at
+March 31 2023
+March 31 2022
+(Audited
+Audited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-use-assets
+Capital work-in-progress
+Goodwill
+Other intangible assets
+Intangible assets under development
+Financial assets
+Investment in joint ventures
+Investment in associates
+Othe1· investments
+Loans
+Other financial assets
+Current tax assets
+Deferred tax assets
+Other non-current assets
+Total Non-Current Assets
+
+443
+469
+42
+
+5,616
+2,945
+102
+443
+135
+18
+
+2,518
+13,247
+1,507
+1,237
+5,769
+85
+3,202
+39,767
+
+2,233
+10,062
+1,362
+42,131
+4,317
+70
+3,032
+72,466
+
+Cunent assets
+Financia l assets
+Other investments
+Trade receivables
+Cash and cash equivalents
+Bank balances other than cash and cash equivalents
+Loans
+Other financial assets
+Other current assets
+Total Current Assets
+
+11,206
+12,528
+33,120
+37,275
+57
+33,427
+12,278
+139,891
+
+7,464
+13,790
+38,230
+514
+32,295
+15,157
+107,450
+
+TOTAL ASSETS
+
+179,658
+
+179,91 6
+
+634
+129,522
+130,156
+(227)
+129,929
+
+649
+140,867
+141,516
+(221)
+141,295
+
+1,876
+2,367
+617
+4,860
+
+1,822
+2
+3,165
+307
+5,296
+
+8,293
+2,883
+72
+
+EQUITY AND LIABILITIES
+EQUITY
+Equity share capital
+Other equity
+Equity attributable to owners of the parent
+No1Hontrolling interests
+Total Equity
+LIABILITIES
+Non-current liabilities
+Financial liabilities
+Lease liabilities
+Deferred tax liabilities
+Contract liabilities
+Provisions
+Tolal Non-Current Liabilities
+
+urrc,nl liabilities
+Financinl liabilities
+Borrowings
+Lease liabilities
+Trade payables
+(a) Total Outstanding dues of micro and small enterprises
+(b) Total Outstanding dues other than (a) above
+Other financial liabilities
+Contract liabilities
+Other current liabi Iities
+Provisions
+Total Current Liabilities
+
+20
+337
+
+392
+
+417
+8,172
+27,586
+2,573
+4,189
+1,575
+44,869
+
+229
+7,285
+18,005
+2,076
+4,514
+823
+33,325
+
+Total Liabilities
+
+49,729
+
+38,621
+
+TOTAL EQUITY AND LIABILITIES
+
+179,658
+
+179,916
+
+See accompanying notes to the Conso lidat
+
+
+One 97 Communications Limited
+
+Particulars
+
+Consolidated Statement of Cash Flows for year ended March 31, 2023
+1/\mnunts in INR l\1illion unlu• othrrwi,;e • latedl
+I
+For the veer ended
+I
+Marrh31 2023
+I
+March 31 2022
+I
+I Audited\
+I
+I Audited!
+
+Cash flow from operatine activities:
+Loss before tax
+Depreciation and amortization expense
+Jnterest income
+Interest Income on WlwindinA of discount - financial assets measured at amortized cost
+Jnterest on borrowing at amortized cost
+Interest and finance char)l.es on lease liabilities
+Gain/ (loss) on lease tenninalion/ modification (net)
+Trade receivables/ advances written off
+Provision for advances
+Loss allowance for financial assets
+Liabilities no Jon.u.er required written back
+Properly, plant and equipment and intangible assets wrilten off
+Impairment of goodwill
+Share based payment expenses
+Provision for employee incentive
+Share of result of associates/ joint ventures
+Fair value gain on financial insh11JT1ents measwed at FVTPL (net)
+Profit on sale of property, plant and equipment (net)
+Optr111i11e loss before workine capital chanees
+WorkinJ.t capital adjustments:
+Increase/(decrease) in trade payables
+Increase/(decrease} in provisions
+Increase /(decrease) in other current liabilities and contract liabilities
+Jncrease/{decrease) in other financial liabilities
+(lncreaseYdecrease in trade receivables
+(lncrease)/decrease in other financial assets
+(lncrease)/decrease in other current and non-current assets
+C11.1 h ~enerated from/ (used in) operations
+Ta, paid, net ofrefunds
+Net cash inflow/ (outtlow) from operatine activities (A)
+
+C9..!l h flow from/ {used in) investin1 activities
+Purchase: of property, plant and equipment and intangible assets
+Proceeds from sale of property, plant and equipment
+lnvc:suncnt in fixed and other deposits with bank
+Maturity of bank deposits
+Proceeds from repayment of inter corporate loans
+Inter corporate loans given
+Proceeds from sale of non-current investments
+Payment for purchase of non-current investments
+Proceeds from sale of current invesbnenls
+Payment for pw·chase of current investments
+Interest received
+Net cash inflow/ (outtlow) from invostine activities (B)
+
+(17,429)
+4, 853
+(2,778)
+(41 l)
+I
+198
+15
+143
+73
+794
+(92)
+17
+
+(23,85 1)
+2,473
+(2, 518)
+
+14,558
+(4)
+125
+(609)
+1251
+
+24
+8,093
+15
+459
+(215)
+r7l
+
+(571)
+
+I 14,365)
+
+1,090
+981
+(626)
+9,415
+(S.539)
+(1,267)
+2 4 35
+5,918
+'I 762•
+4 156
+
+1,481
+434
+1.412
+13,338
+(3,192)
+(9,187)
+18051
+(10,884)
+II 4791
+112 3631
+
+(7,052)
+85
+(57,876)
+99,248
+483
+(10)
+(1 ,226)
+351,192
+(361,669)
+3 080
+
+(5,071)
+27
+(96.322)
+43,206
+908
+( 1,653)
+13
+(261)
+85,696
+(84,204)
+2 775
+
+26255
+
+IS4 8861
+
+7
+
+83,067
+(1,401)
+
+-
+
+(92)
+
+294
+86
+(3)
+391
+62
+432
+( 19)
+
+II
+
+Cash flow from/ (used in) financine activities
+'Proceeds from issue ofsha1es (including secw·ities premiwn)
+Share issue expenses
+Buy-back of equity sha, es (includin,11, transaction cost)
+Tax on buy-back of equity shares
+Share application money received dw ing the year (pending allotment)
+Net chanj!,e in working capital demand loan
+Received on recharJ.!.e ofESOP cost to associates
+Interest paid
+l)riucipnl elements of lease payments
+IN•t cash inflow/ (outtlow) from finenrine activities (C)
+
+111 1131
+
+/3161
+8U 535
+
+INcl increase/ (decrease) in cash and cash equivalents (A+B+C)
+
+19,288
+
+13,286
+
+Cns:h and cash equivalents at the beginning of the year
+
+13,789
+
+454
+
+E ffott of exchange diffe1 ences on restatement of fm eign cw1·ency cash and cash equivalents
+CIUh and cash equivalents al the end or the year
+
+Cash and cash eouivalents as oer above comorises of followim~
+Cash on hand
+Bala,1ce with banks
+- On cWTent accow1ts
+- Deposits with original maturity ofless than 3 months
+Cash and cash equivalents
+Bank overdraft
+Cash and cash equivalents for the purpose of statement of cash flows
+• Amount below row1dmg off nonns adopted by the Group
+
+(8,584)
+(1 ,977)
+I
+
+-
+
+-
+
+.
+
+(435)
+
+69
+(199)
+
+4401
+
+1
+
+(380)
+
+23
+
+49
+
+JJ IOO
+
+13 789
+
+Marth 31, 2023
+
+.
+
+March 31, 2022
+
+27,390
+5 730
+33,120
+/20\
+33,100
+
+12,742
+I 048
+13,790
+
+•
+
+(1l
+
+13,789
+
+
+One 97 Communications Limited
+Notes to the Consolidated Audited Financial Results
+I.
+
+The Statement of Consolidated Audited Financial Results has been prepared in accordance with the recognition and measurement
+principles laid down in the applicable accounting standards prescribed under Section 133 of the Companies Act, 2013 (the "Act")
+and other accounting principles generally accepted in India and presented in accordance with the requirements of Regulation 33
+of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, ('Listing Regulations'). The Statement of
+Consolidated Audited Financial Results of the Company and its subsidiaries (collectively "the Group") and its interest in associates
+and joint ventures have been reviewed by the Audit Committee and approved by the Board of Directors of the Company in their
+meetings held on May 4, 2023 and May 5, 2023, respectively.
+
+2.
+
+The Statement includes the results for the quarter ended March 31, 2023 and March 31, 2022, being the balancing figure between
+audited figures in respect of the full financial year and the published unaudited year to date figures up to the third quarter of the
+respective financial years which were subject to limited review.
+
+3.
+
+The Group is engaged in different business units, including payment and financial services, commerce and cloud services and the
+Board of Directors (Chief Operating Decision Maker "CODM") reviews the information at the revenue level and does not allocate
+operating costs and expenses, assets and liabilities across business units, as the CODM does not use such information to allocate
+resources or evaluate the performance of the business units. Allocation of resources and assessment of financial performance is
+done at the consolidated level. The way the CODM reviews the performance, management of the Group has concluded that the
+Group constitutes a single segment as per Ind AS I 08 'Operating Segments'. Hence, no separate disclosure is required for segments.
+
+4.
+
+As of March 31, 2023, the Holding Company has certain foreign currency receivable balances aggregating to INR 374 million
+outstanding beyond the stipulated time period permitted under the RBI Master Direction on Export of Goods and Services vide
+FED Master Direction No. 16/2015-16 dated January I, 2016 (as amended), issued by the Reserve Bank of India (RBl).The
+Holding Company had applied to the Authorised Dealer Bank for extension of time for realisation of these amounts and the
+approval has been received.
+
+5.
+
+The Board of Directors at its meeting held on December 13, 2022 had approved buy-back of equity shares amounting to INR 8,500
+million (Maximum buy-back size, excluding transaction costs and tax on buy-back) at a price not exceeding INR 810 per equity
+share (Maximum buy-back price). The buy-back was offered to the equity shareholders of the Company under the open market
+route through the stock exchanges.
+The buyback of equity shares commenced on December 21, 2022 and was completed on February 13, 2023. During this period,
+the Company had bought back 15,566,746 Equity Shares at an average price ofINR 545.93 per Equity Share aggregating to INR
+8,498 million (99.98% of the Maximum Buyback Size) and subsequently these shares have been extinguished.
+Consequent to the said buy-back, the equity share capital has been reduced by INR 16 million and an equivalent amount has been
+transferred from securities premium account to capital redemption reserve. Further, INR 10,545 million has been debited to the
+securities premium account on account of premium on shares bought back, related transaction costs and related taxes.
+
+
+One 97 Communications Limited
+Notes to the Consolidated Audited Financial Results
+6.
+
+During the year ended March 31, 2022, the Company had completed its initial public offer (IPO) of 85,116,278 equity shares of
+face value of INR I each at an issue price of INR 2,150 per share, comprising fresh issue of 38,604,651 shares and offer for sale
+of 46,511,627 shares by selling shareholders. The equity shares of the Company were listed on National Stock Exchange of India
+Limited (NSE) and BSE Limited (BSE) on November 18, 2021.
+The Company had incurred TNR 4, 115 million as IPO related expenses and allocated such expenses between the Company TNR
+1,866 million and selling shareholders lNR 2,249 million. Such amounts were allocated based on agreement between the Company
+and selling shareholders and in propo11ion to the total proceeds of the IPO. Out of Company's share of expenses of TNR 1,866
+million, INR 1,401 million had been adjusted to securities premium.
+Details of utilisation of net lPO Proceeds ofINR 81,134 million, are as follows:
+
+s.
+
+Objects of the issue
+
+No
+
+I
+
+2
+
+3
+
+Growing and strengthening our Paytm ecosystem, including
+through acquisition and retention of consumers and merchants
+and providing them with greater access to technology and
+financial services
+i) Marketirn.! and oromotional exoenses
+ii) Expanding our merchant base and deepening our partnership
+with our merchants
+iii) Strengthening and expanding our technology powered
+payments platform
+Total (A)
+Investing in new business initiatives, acquisitions and strategic
+partnerships
+i) Investments in new business initiatives
+a) Payment Services
+b) Commerce and cloud services
+c) Financial Services
+ii) Investments in acauisitions and strategic oartnerships
+Total (B)
+
+Amount as
+proposed in
+Offer
+Document
+
+(Amount in INR Million)
+Amount
+Amount UnUtilised up to
+utilised as on
+March 31,
+March 31,
+2023
+2023
+
+5,985
+12,967
+43,000
+
+10,722
+13,326
+
+43,000
+
+32,278
+
+10,722
+
+20,000
+
+-
+
+20,000
+
+General coroorate ourooses
+Total (C)
+
+18 134
+18,134
+
+7 849
+7,849
+
+10.285
+10,285
+
+Total (A+B+Cl
+
+81,134
+
+40.127
+
+41,007
+
+20,000
+
+20,000
+
+Net IPO proceeds which were un-utilised as at March 3 I, 2023 were temporarily invested in deposits with scheduled commercial
+banks and in monitoring agency account.
+
+
+One 97 Communications Limited
+Notes to the Consolidated Audited Financial Results
+7.
+
+Notes given by the subsidiary and associate in their respective Financial Statements/Information:
+a) Paytm Payments Services Limited (Subsidiary):
+"The Company filed an application for authorization to set up Payment System ('PA application') under sub-section (I) of Section
+5 of the Payment and Settlement Systems Act, 2007 with the Department of Payment and Settlement Systems, Reserve Bank of
+India ("RBI") on January 8, 2021, in response to which, the Company received a letter from the RBI on November 25, 2022. As
+per the letter, the Company was required to obtain necessary approval for past downward investment from its parent company,
+One 97 Communications Limited ("OCL"), in compliance with Foreign Direct Investment ("FDI") Guidelines and resubmit the
+PA application within 120 calendar days. Pursuant to the aforesaid, the Company had applied to the requisite government
+authorities seeking approval for the past downward investment made by OCL on December 14, 2022, which is still under process.
+Further, the Company has received an extension of time from RBI, vide its letter dated March 23, 2023, for resubmission of the
+application. As per RBI's letter, the Company can continue with the online payment aggregation business, while it awaits approval
+from Government of India ('GoI') for past downward investment from OCL into the Company and needs to resubmit the PA
+application within 15 days ofreceipt of the approval from GoI and to inform RBI immediately, if any adverse decision is taken by
+the Gol.
+The RBI has directed the Company not to onboard new merchants. Management has assessed that this does not have a material
+impact on our business and revenues since the communication from RBI is applicable only to onboarding of new merchants."
+b) Paytm Payments Bank Limited (Associate):
+"During FY2022, pursuant to a supervisory process, RBI directed the Bank to stop the onboarding ofnew customer's w.e.f. March
+11, 2022. During FY2023, RBI appointed an external auditor for conducting a comprehensive systems audit of the Bank. On
+October 21, 2022 the Bank received the final report thereof from RBI outlining the need for continued strengthening of IT
+outsourcing processes and operational risk management, including KYC/AML at the Bank. Pursuant to a supervisory engagement
+thereafter, RBI recommended remediating action steps (including further steps to be taken by the Bank) in a time bound manner.
+The Bank has completed the compliance to these instructions of RBI and the same is currently being validated by RBI."
+
+8.
+
+Changes in fair value of equity instruments at FVTOCI represents the fair value gain and related foreign exchange component on
+investments in stock acquisition rights of Pay Pay Corporation which are held by a subsidiary company.
+
+For and on behalf of Board of Directors of
+One 97 Communications Limited
+
+Vijay Shekhar Sharma
+Chairman, Managing Director and CEO
+Place: New Delhi
+Date: May 5, 2023
+
+
+Price Waterhouse Chartered Accountants LLP
+INDEPENDENT AUDITOR'S REPORT
+To the Board of Directors of One 97 Communications Limited
+
+One Skymark, Tower-D, Plot No. H-10B
+Sector-98, Noida 201304, Uttar Pradesh
+Report on the Audit of the Standalone Financial Results
+Opinion
+1.
+
+We have audited the Statement of Standalone Audited Financial Results of One 97 Communications
+Limited (hereinafter referred to as the 'Company") for the year ended March 31, 2023 and the Standalone
+Statement of Assets and Liabilities and the Standalone Statement of Cash Flows as at and for the year
+ended on that date (together referred as "Standalone Financial Results"), attached herewith, being
+submitted by the Company pursuant to the requirement of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended ('Listing Regulations'), which
+have been initialed by us for identification purposes.
+
+2. In our opinion and to the best of our information and according to the explanations given to us, the
+aforesaid standalone financial results:
+1.
+
+are presented in accordance with the requirements of Regulation 33 of the Listing Regulations in
+this regard; and
+
+11.
+
+give a true and fair view in conformity with the recognition and measurement principles laid down
+in the applicable accounting standards prescribed under Section 133 of the Companies Act, 2013
+(the "Act") and other accounting principles generally accepted in India, of loss and other
+comprehensive income and other financial information of the Company for the year ended March
+31, 2023 and the Standalone Statement of Assets and Liabilities and the Standalone Statement of
+Cash Flows as at and for the year ended on that date.
+
+Basis for Opinion
+
+3. We conducted our audit in accordance with the Standards on Auditing (SAs) specified under Section
+143(10) of the Act and other applicable authoritative pronouncements issued by the Institute of
+Chartered Accountants of India. Our responsibilities under those Standards are further described in the
+'Auditor's Responsibilities for the Audit of the Standalone Financial Results' section of our report. We
+are independent of the Company in accordance with the Code of Ethics issued by the Institute of
+Chartered Accountants of India together with the ethical requirements that are relevant to our audit of
+the financial statements under the provisions of the Act and the Rules thereunder, and we have fulfilled
+our other ethical responsibilities in accordance with these requirements and the Code of Ethics. We
+believe that the audit evidence obtained by us is sufficient and appropriate to provide a basis for our
+opinion.
+
+Price Waterhouse Chartered Accountants LLP, Building No. 8, 8th Floor, Tower - B, DLF Cyber City, Gurugram - 122 002
+T: +91 (124) 4620000, F: +91 (124) 4620620
+Regi stered office and Head o ffi ce : 11 -A, Vishnu Dig amber Marg, Sucheta Bhawan, Gate No 2, 1st Floor, New Delhi - 110002
+Price Waterhouse (a Partnership Firm) converted into Pri ce Waterh ouse Ch artered Ac count ants LLP (a Limited Liability Parlnership wilh LLP identity no: LLPIN AAC-5001)
+with effect from July 25, 2014 . Post its conversio n to Pri ce Waterhouse Ch artered Account ants LLP, its ICAI re gistration number is 012 754N/N5 00016 (I CAI regi stration
+number before con version was 0 12754N)
+
+

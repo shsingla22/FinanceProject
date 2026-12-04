@@ -1,0 +1,1002 @@
+zensarTM
+Date: July 20, 2023
+BSE Limited
+Corporate Service Department,
+01st Floor, P. J. Towers,
+Dalal Street,
+Mumbai 400 001
+
+The National Stock Exchange of India Ltd.
+Exchange Plaza, 03rd floor,
+Plot No. C/1, ‘G’ block,
+Bandra Kurla Complex, Bandra (E),
+Mumbai 400 051
+
+Fax: (022) 2272 2039/2272 3121
+
+Fax: (022) 26598237/26598238
+
+Scrip ID: ZENSARTECH
+Scrip Code: 504067
+
+Symbol: ZENSARTECH
+Series: EQ
+
+Subject: Outcome of Board Meeting held on July 20, 2023
+Dear Sir/Madam,
+This is to inform you that the Board of Directors (Board) of the Company at its meeting held today, which
+commenced at 11:00 AM (IST) and concluded at 02:33 PM (IST), inter-alia , unanimously approved/
+consented to/took on record, the following:
+•
+•
+
+Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended
+June 30, 2023, and Limited Review report thereon. Copy of the same, is enclosed herewith.
+In-principle approval for exploring voluntary winding up of Zensar Technologies GmbH, Germany, a
+step- down subsidiary of the Company, for the purpose of achieving leaner organisation structure.
+There would not be any material impact on the financials or operations of the Company due to the
+said winding up.
+
+This is for your information.
+Thanking you,
+Yours sincerely,
+For Zensar Technologies Limited
+signed by
+GAURAV Digitally
+GAURAV TONGIA
+2023.07.20
+TONGIA Date:
+14:34:10 +05'30'
+
+Gaurav Tongia
+Company Secretary
+
+Encl.: As above
+
+An ~» RPG Company
+CIN: L72200PN1963PLC012621
+
+www.zensar.com
+
++(20) 6607 4000, 2700 4000
+
+investor@zensar.com
+
++(20) 6605 7888
+
+Zensar Technologies Limited, Zensar Knowledge
+Park, Plot No. 4, MIDC Kharadi, Off Nagar Road,
+Pune 411014
+
+
+SR BC & CO LLP
+Chartered Accountants
+
+Gro und FInn,
+Panchshrl Tel11 Park. Yerwada
+<Near Don Bosco School l
+Pune · 411 006. Indra
+Tel : ➔ 91 20 6603 6000
+
+Independent Auditor's Review Report on the Quarterly Unaudited Standalone Financial Results of the Company
+Pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015,
+as amended
+Review Report to
+The Board of Directors
+Zensar Technologies Limited
+1.
+
+We have reviewed the accompanying statement of unaudited standalone financial results of Zensar
+Technologies Limited (the '·C ompany" ) for the quarter ended June 30, 2023 (the " Statement" ) attached
+herewith, being submitted by the Company pursuant to the requirements of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements ) Regulations, 2015, as amended (the "Listing Regulations").
+
+2.
+
+The Company's Management is responsible for the preparation of the Statement in accordance with the
+recognition and measurement principles laid down in Indian Accounting Standard 34, (Ind AS 34) " Interim
+Financial Reporting'' presc ribe d under Secti o n 133 of the Companies Act, '.2013 as amended, read with relevant
+
+rules issued thereunder and other accounting principles generally accepted in India and in compliance with
+Regulation 33 of the Listing Regulations. The Statement has been approved by the Company's Board of
+Directors. Our responsibility is to express a conclusion on the Statement based on our review.
+3.
+
+We conducted our review of the Staten1ent in accordance with the Standard on Review Engagements
+(SRE) 24 I 0, " Review of Interim Financial Information Performed by the Independent Auditor of the Entity"
+issued by the Institute of Chaitered Accountants of India. This standard requires that we plan and perform the
+review to obtain moderate assurance as to whether the Statement is free of material misstatement. A review of
+interim financial information consists of making inquiries, primarily of persons responsible for financial and
+accounting matters, and applying analytical and other review procedures. A review is substantially less in
+scope than an audit conducted in accordance with Standards on Auditing and consequently does not enable us
+to obtain assurance that we would become aware of all significant matters that might be identified in an audit.
+Accordingly , we do not express an audit opinion.
+
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to believe that the
+accompanying Statement, prepared in accordance with the recognition and measurement principles laid down
+in the aforesaid Indian Accounting Standards ('Ind AS ') specified under Section 133 of the Companies
+Act, 1013 as amended, read with relevant rules issued thereunder and other accounting principles generally
+accepted in India, has not disclosed the information required to be disclosed in terms of the Listing
+Regulations, including the manner in which it is to be disclosed, or that it contains any material m isstatement.
+
+For S R B C & CO LLP
+er: 324982E/E300003
+
+Membership No.: 501160
+U DI
+
+: 13501160BGYHCY4l35
+
+Mumbai
+July 10, 2023
+
+SR 8 l & LO LLP rt L1•n1l••O L1,1b1!1t~ P,1flnPr',l11p with LLP ldf'nlily No. AAB 4318
+Reol1 Oll1c1, ~ .. (,.ir.,. 11 r,1reet. Block 'B' 3rd tloor. 11-0,~dt.1 700 Olb
+
+
+Zensar Technologies Limited
+Registered Office : Zensar Knowledge Park, Kharadi, Plot # 4 , MIDC, Off Nagar Road, Pune - 411014, India. CIN: L72200PN1963PLC012621
+
+Statement of Standalone Unaudited Financial Results for the Quarter ended June 30, 2023
+
+Amount in INR Mn.
+
+Particulars
+
+30-Jun-2023
+
+Quarter Ended
+31-Mar-2023
+
+30-Jun-2022
+
+Year Ended
+31-Mar-2023
+
+Unaudited
+
+Audited
+
+Unaudited
+
+Audited
+
+1
+2
+3
+
+Revenue from operations
+Other income (net)
+Total Income
+
+4,892
+755
+5,647
+
+4,770
+817
+5,587
+
+4,354
+169
+4,523
+
+18,234
+1,517
+19,751
+
+4
+
+Expenses
+a. Purchase of traded goods
+b. Employee benefits expense
+c. Subcontracting costs
+d. Finance costs
+e. Depreciation, amortisation and impairment expense
+f. Other expenses
+Total expenses
+
+3,158
+52
+41
+163
+398
+3,812
+
+(1)
+3,143
+29
+43
+71
+463
+3,748
+
+3,025
+57
+48
+239
+391
+3,760
+
+19
+12,800
+187
+180
+755
+1,776
+15,717
+
+5
+
+Profit before tax (3-4)
+
+1,835
+
+1,839
+
+763
+
+4,034
+
+6
+
+Tax expense
+a. Current tax
+b. Deferred tax
+
+347
+0
+
+322
+(1)
+
+207
+7
+
+942
+8
+
+1,488
+
+1,518
+
+549
+
+3,084
+
+11
+89
+100
+
+73
+49
+122
+
+69
+52
+121
+
+99
+10
+109
+
+1,588
+
+1,640
+
+670
+
+3,193
+
+453
+
+453
+
+453
+
+453
+
+7
+8
+
+Net Profit for the period (5-6)
+Other comprehensive income/(loss), net of income tax
+
+A. Items that will not be reclassified to profit or loss
+B. Items that will be reclassified to profit or loss
+Total other comprehensive income/(loss), net of income tax
+9
+
+Total comprehensive income for the period (7+8)
+
+10
+
+Paid-up equity share capital (Face value INR 2 each)
+
+11
+
+Other equity excluding Revaluation Reserves as per balance
+sheet
+
+12
+
+Earnings Per Share (Face value INR 2 each) (not
+annualised):
+a) Basic
+b) Diluted
+
+22,574
+
+6.57
+6.51
+
+6.71
+6.67
+
+2.43
+2.40
+
+13.62
+13.55
+
+Notes :
+1 These unaudited results have been prepared in accordance with the recognition and measurement principles laid down in the Indian
+Accounting Standard 34 “Interim Financial Reporting”(“Ind AS 34”), prescribed under Section 133 of the Companies Act, 2013 read with
+relevant rules issued there under as amended from time to time. The above financial results were reviewed and recommended by the
+Audit Committee and taken on record by the Board of Directors at their meeting held on 20 July 2023.
+2 The Company publishes these standalone financial results along with the consolidated financial results. In accordance with Ind AS 108,
+Operating Segments, the Company has disclosed the segment information in the consolidated financial results.
+3 Figures for the quarter ended March 31, 2023 are the balancing figures between audited figures in respect of the full financial year and
+published year to date figures upto the third quarter of the respective financial year.
+
+\
+
+For and on behalf of the Board
+
+Mumbai
+Date: 20 July 2023
+
+Manish Tandon
+CEO and Managing Director
+DIN:07559939
+
+
+SR BC & CO LLP
+
+Ground Fl<l<H
+Panc.hsh,I 1eLI, Park. Yerwada
+c Near Don Bosco School l
+PunP · 41 1 006, Ind ia
+
+Chartered Accountants
+
+Tel
+
++91 20 6603 6000
+
+Independent Auditor's Review Report on the Quarterly Unaudited Consolidated Financial Results of the
+Company Pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended
+Review Report to
+The Board of Directors
+Zensar Technologies Limited
+I.
+
+We have reviewed the accompanying Statement of Unaudited Consolidated Financial Results of Zensar
+Technologies Limited (the " Holding Company " ) and its subsidiaries (the Holding Company and its subsidiaries
+together referred to as "the Group" ) for the quarter ended .June 30, 2023 (the " Statement") attached herewith , being
+submitted by the Holding Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations
+and Disclosure Requirements) Reg ulations, 2015, as amended (the "Listing Regulations" ).
+
+2.
+
+The Holding Company's Management is responsible for the preparation of the Statement in accordance with the
+recognition and measurement principles laid down in Indian Accounting Standard 34, (Ind AS 34) " Interim
+Financial Reporting·· prescribed under Section 133 of the Companies Act, 2 0 13 as amended, read with relevant
+rules issued thereunder and other accounting principles generally accepted in India and in compliance with
+Regulation 33 of the Listing Regulations. The Statement has been approved by the Holding Company ' s Board of
+Directors . Our responsibility is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements (SRE ) 241 0,
+--Review of Interim Financial Information Performed by the Independent Auditor of the Entity" issued by the
+Institute of Chartered Accountants of India . This standard requires that we plan and perform the review to obtain
+moderate assurance as to whether the Statement is free of material misstatement. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting matters,
+and applying analytical and other review procedures. A review is substantially less in scope than an audit conducted
+in accordance with Standards on Auditing and co nsequently does not enable us to obtain assurance that we would
+become aware of all significant matters that might be identified in an audit. Accordingly, we do not express an
+audit opinion.
+We also performed procedures in accordance with the Circular No. CIR/C FD/CMD 1/44/2019 dated March 29,
+2019 issued by the Securities and Exchange Board of India under Regulation 33(8) of the Listing Regulations, to
+the extent applicable.
+
+4.
+
+The Statement includes the results of entities as mentioned in the Annexure I.
+
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above, nothing has come to our
+attention that causes us to believe that the accompanying Statement, prepared in accordance with recognition and
+measurement principles laid down in the aforesaid Indian Accounting Standards (' Ind AS' ) specified under Section
+133 of the Companies Act. 2013 , as amended , read with relevant rules issued thereunder and other accounting
+principles generally accep~ed in India, has not disclosed the information required to be disclosed in terms of the
+Listing Regulations, incIJding the manner in which it is to be disclosed, or that it contains any material
+misstatement.
+
+For S R B C & CO LLP
+. 324982E/ E300003
+
+per rid
+Partner
+Membership No.: 501160
+UDIN: 23501160BGYHCZl946
+Mumbai
+July 20, 2023
+
+s R R { g ro L l P, d L 1m1t, fl L 1,1b1l1I f PartnNc;h,p w1th LI p ld<'n!d y No. AAB 43 18
+li'l'Ql1. utltrP
+
+.!. .. , L m -i•
+
+trt1et, Biol~
+
+·e 3rd flovr. t\ol~,itJ 700 016
+
+
+SR BC & CO LLP
+Chartered Accountants
+
+Annexure I
+Independent Auditor's Review Report on the Quarterly Unaudited Consolidated Financial Results of the
+Company
+List of entities whose financial results are included in the Statement along with Holding Company
+Sr No.
+I.
+2
+
+3.
+4.
+5.
+6.
+7.
+
+8.
+9.
+10.
+
+I I.
+12.
+13.
+14.
+
+Name of entity
+Zensar Technologies Inc. USA
+Zensar Technologies (U K ) Limited, United Kingdom
+Zensar (Africa) Holdings Proprietary Limited, South Africa
+Zensar (South Africa) Propri eta ry Limited, South Africa
+Zensar Technologies (Singapo re) Pte L imited, Singapore
+Foo lproof Limited, United K ingdom
+Foolproof(SG) Pte Limited , S ingapo re
+Keystone Logic Mexico, S. DE R.L. D E C. V, Mexico
+Zensar Technologies Gmbh, German y
+Zensar Technologies (Can ada) Inc., C an ada
+Zensar Information Techno log ies B. V., Netherlands
+Zensar C olombia S A S, Colo mbi a
+M3bi LLC, USA
+M3bi India Private Limited , India
+
+
+Zensar Technologies Limited
+Registered Office : Zensar Knowledge Park, Kharadi, Plot # 4 , MIDC, Off Nagar Road, Pune - 411014, India. CIN: L72200PN1963PLC012621
+
+Statement of Consolidated Unaudited Financial Results for the Quarter ended June 30, 2023
+Amount in INR Mn.
+
+Particulars
+
+30-Jun-2023
+
+Quarter Ended
+31-Mar-2023
+
+30-Jun-2022
+
+Year Ended
+31-Mar-2023
+
+Unaudited
+
+Audited
+
+Unaudited
+
+Audited
+
+1
+2
+3
+
+Revenue from operations
+Other income (net)
+Total Income
+
+12,272
+284
+12,556
+
+12,126
+272
+12,398
+
+12,034
+213
+12,247
+
+48,482
+1,028
+49,510
+
+4
+
+Expenses
+a. Purchase of traded goods
+b. Employee benefits expense
+c. Subcontracting costs
+d. Finance costs
+e. Depreciation, amortisation and impairment expense
+f. Other expenses
+Total expenses
+
+10
+7,658
+1,474
+60
+423
+829
+10,454
+
+60
+7,988
+1,465
+63
+351
+855
+10,782
+
+472
+7,401
+1,987
+64
+490
+813
+11,227
+
+1,322
+31,230
+7,055
+279
+1,830
+3,353
+45,069
+
+5
+6
+
+Profit before tax (3-4)
+Tax expense
+a. Current tax
+b. Deferred tax
+
+2,102
+
+1,616
+
+1,020
+
+4,441
+
+696
+(156)
+
+793
+(369)
+
+324
+(55)
+
+1,567
+(402)
+
+7
+
+Net Profit for the period (5-6)
+
+1,562
+
+1,192
+
+751
+
+3,276
+
+8
+
+Net Profit attributable to:
+- Owners
+- Non-controlling interests
+
+1,562
+-
+
+1,192
+-
+
+751
+-
+
+3,276
+-
+
+11
+143
+154
+
+81
+87
+168
+
+70
+117
+187
+
+121
+480
+601
+
+10 Total comprehensive income for the period (7+9)
+
+1,716
+
+1,360
+
+938
+
+3,877
+
+11 Total comprehensive income attributable to:
+- Owners
+- Non-controlling interests
+
+1,716
+-
+
+1,360
+-
+
+938
+-
+
+3,877
+-
+
+12 Paid-up equity share capital (Face value INR 2 each)
+
+453
+
+453
+
+453
+
+9
+
+Other comprehensive income/(loss), net of income tax
+
+A. Items that will not be reclassified to profit or loss
+B. Items that will be reclassified to profit or loss
+Total other comprehensive income/(loss), net of income tax
+
+13 Other equity excluding Revaluation Reserves as per balance
+sheet
+14 Earnings Per Share (Face value INR 2 each) (not annualised):
+a) Basic
+b) Diluted
+
+453
+29,309
+
+6.90
+6.84
+
+5.27
+5.24
+
+3.32
+3.29
+
+14.47
+14.40
+
+30-Jun-2023
+Unaudited
+
+Quarter Ended
+31-Mar-2023
+Audited
+
+30-Jun-2022
+Unaudited
+
+Year Ended
+31-Mar-2023
+Audited
+
+Digital and Application Services
+Digital Foundation Services
+
+10,023
+2,249
+
+10,018
+2,108
+
+9,889
+2,145
+
+39,445
+9,037
+
+Revenue From Operations
+
+12,272
+
+12,126
+
+12,034
+
+48,482
+
+Segment Results
+Digital and Application Services
+Digital Foundation Services
+
+1,769
+602
+
+1,580
+451
+
+1,237
+182
+
+5,255
+1,429
+
+Segment Results
+
+2,371
+
+2,031
+
+1,419
+
+6,684
+279
+
+Segmental reporting for the Quarter ended June 30, 2023
+Segment results
+Segment Revenue
+
+Less: Finance costs
+
+60
+
+63
+
+64
+
+Less: Unallocable expenditure net of unallocable income
+
+209
+
+352
+
+335
+
+1,964
+
+2,102
+
+1,616
+
+1,020
+
+4,441
+
+Profit before tax
+
+
+Segment Assets & Liabilities
+1
+
+31-Mar-2023
+
+30-Jun-2022
+
+Unaudited
+
+Audited
+
+Unaudited
+
+Segment Assets
+Trade Receivables
+Digital and Application Services
+Digital Foundation Services
+
+2
+
+30-Jun-2023
+
+Total Trade Receivables
+
+5,636
+1,636
+7,272
+
+5,937
+1,361
+7,298
+
+5,858
+1,830
+7,688
+
+Unbilled Revenue
+Digital and Application Services
+Digital Foundation Services
+Total Unbilled Revenue
+
+2,991
+320
+3,311
+
+2,614
+402
+3,016
+
+2,901
+349
+3,250
+
+Goodwill
+Digital and Application Services
+Digital Foundation Services
+Total Goodwill
+
+5,915
+1,546
+7,461
+
+5,910
+1,544
+7,454
+
+5,710
+1,486
+7,196
+
+Unallocable Assets
+
+26,225
+
+23,442
+
+21,366
+
+TOTAL ASSETS
+
+44,269
+
+41,210
+
+39,500
+
+340
+108
+448
+
+250
+146
+396
+
+171
+222
+393
+
+12,274
+
+11,052
+
+11,256
+
+Segment Liabilities
+Unearned Revenue
+Digital and Application Services
+Digital Foundation Services
+Total Unearned Revenue
+Unallocable Liabilities
+
+TOTAL LIABILITIES
+12,722
+11,448
+11,649
+Notes :
+1 These unaudited results have been prepared in accordance with the recognition and measurement principles laid down in the Indian
+
+Accounting Standard 34 “Interim Financial Reporting”(“Ind AS 34”), prescribed under Section 133 of the Companies Act, 2013 read
+with relevant rules issued there under as amended from time to time. The above financial results were reviewed and recommended
+by the Audit Committee and taken on record by the Board of Directors at their meeting held on 20 July 2023.
+2 Results of Zensar Technologies Limited on a standalone basis are hosted on its website www.zensar.com.
+Standalone Financial Information
+Quarter Ended
+Particulars
+
+Revenue from operations
+Profit before tax
+Net profit for the period
+
+Year Ended
+
+30-Jun-2023
+
+31-Mar-2023
+
+30-Jun-2022
+
+31-Mar-2023
+
+Unaudited
+
+Audited
+
+Unaudited
+
+Audited
+
+4,892
+1,835
+1,488
+
+4,770
+1,839
+1,518
+
+4,354
+763
+549
+
+18,234
+4,034
+3,084
+
+3 Figures for the quarter ended March 31, 2023 are the balancing figures between audited figures in respect of the full financial year
+
+and published year to date figures upto the third quarter of the respective financial year.
+
+~
+
+For and on behalf of the Board
+
+Mumbai
+Date: 20 July 2023
+
+Manish Tandon
+CEO and Managing Director
+DIN:07559939
+
+

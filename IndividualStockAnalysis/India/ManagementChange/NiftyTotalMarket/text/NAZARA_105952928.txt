@@ -1,0 +1,1564 @@
+Nazara Technologies Limited
+Nazara
+
+TM
+
+August 13, 2024
+To,
+Listing Compliance Department
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street,
+Mumbai - 400 001.
+Scrip Code: 543280
+
+Listing Compliance Department
+National Stock Exchange of India Limited
+Exchange Plaza, Plot No. C/1. G Block,
+Bandra -Kurla Complex, Bandra (East),
+Mumbai- 400051.
+Scrip Symbol: NAZARA
+
+Subject: Outcome of Board Meeting held on Tuesday, August 13, 2024
+Reference - Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended (“Listing Regulations”)
+Dear Sir/Madam,
+Further to our intimation dated August 08, 2024 and pursuant to Regulation 30 and 33 of Listing Regulations,
+we wish to inform you that the Board of Directors of Nazara Technologies Limited (“the Company”) at its
+meeting held today i.e. Tuesday, August 13, 2024, inter-alia, considered and approved:
+1. The Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter ended
+June 30, 2024 and took note of the Limited Review Report issued by the Statutory Auditors on the
+Unaudited Consolidated and Standalone Financial Results of the Company for the quarter ended June
+30, 2024.
+The copy of the said Unaudited Consolidated and Standalone Financial Results of the Company as
+approved by the Board of Directors together with the Limited Review Reports thereon for the quarter
+ended June 30, 2024 is enclosed herewith as Annexure A.
+2. Appointment of Mr. Vivek Chopra (DIN: 10240558) as an Additional Director (Non-Executive NonIndependent) of the Company with effect from August 13, 2024, to hold office upto the date of the
+ensuing Annual General Meeting of the Company, and thereafter, subject to approval of the Members
+of the Company, as a Non-Executive and Non-Independent Director, liable to retire by rotation.
+3. Accepted and took note of resignation of Ms. Varsha Vyas from the position of Company Secretary and
+Compliance Officer (Key Managerial Personnel) of the Company with effect from close of business
+hours on August 20, 2024.
+4. Approved the appointment of Mr. Krunal Wala (Membership No. A42515), Deputy Company Secretary,
+as the Interim Compliance Officer of the Company in accordance with Regulation 6 of the Listing
+Regulations, with effect from August 21, 2024, until the Board appoints a regular Company Secretary
+and Compliance Officer.
+The details in relation to the above point nos. 2, 3 & 4, as required under the Listing Regulations read
+with the SEBI Circular No. SEBI/HO/CFD-PoD1/P/CIR/2023/123 dated July 13, 2023, is enclosed
+herewith as Annexure B and the resignation letter received for Ms. Varsha Vyas is enclosed herewith
+as Annexure C.
+
+India | Middle East | Africa | Europe
+Regd. Office: 51-54, Maker Chamber III, Nariman Point Mumbai - 400021. Tel. : +91-22-40330800 / 22810303 / 22813030
+Fax : +91-22-22810606 E-mail: info@nazara.com Website : www.nazara.com CIN : L72900MH1999PLC122970
+
+
+Nazara Technologies Limited
+Nazara
+
+TM
+
+5. Updated list of Key Managerial Personnel (“KMP”) of the Company authorised to determine and
+disseminate the materiality of events as prescribed under Regulation 30(5) of the Listing Regulations,
+enclosed as Annexure D, consequent upon resignation of Ms. Varsha Vyas.
+The meeting of the Board of Directors of the Company commenced at 6:00 P.M. and concluded at 6:55 P.M.
+The above can be accessed on the website of the Company at the link www.nazara.com.
+This is for your information and records.
+Yours faithfully,
+For Nazara Technologies Limited
+Digitally signed by
+
+VARSHA
+VARSHA VALLABH VYAS
+2024.08.13 19:08:40
+VALLABH VYAS Date:
++05'30'
+
+Varsha Vyas
+Company Secretary & Compliance officer
+Encl. As above
+
+India | Middle East | Africa | Europe
+Regd. Office: 51-54, Maker Chamber III, Nariman Point Mumbai - 400021. Tel. : +91-22-40330800 / 22810303 / 22813030
+Fax : +91-22-22810606 E-mail: info@nazara.com Website : www.nazara.com CIN : L72900MH1999PLC122970
+
+
+Annexure A
+
+Walker Chandiok & Co LLP
+Unit No – 1, 10th Floor,
+My Home Twitza, APIIC,
+Hyderabad Knowledge City,
+Raidurg (Panmaktha) Village,
+Serilingampally Mandal,
+Ranga Reddy District,
+Hyderabad – 500 081
+Telangana
+T +91 40 4859 7178
+F +91 40 6630 8230
+
+Independent Auditor’s Review Report on Consolidated Unaudited Quarterly Financial Results and Year to Date
+Results of the Company pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (as amended)
+To the Board of Directors of Nazara Technologies Limited
+1.
+
+We have reviewed the accompanying statement of unaudited consolidated financial results (‘the Statement’) of Nazara
+Technologies Limited (‘the Holding Company’) and its subsidiaries (the Holding Company and its subsidiaries together
+referred to as ‘the Group’), its associates and joint venture (refer Annexure 1 for the list of subsidiaries, associates and
+joint venture included in the Statement) for the quarter ended 30 June 2024 being submitted by the Holding Company
+pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (as amended) (‘Listing Regulations’).
+
+2.
+
+This Statement, which is the responsibility of the Holding Company’s management and approved by the Holding
+Company's Board of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in Indian Accounting Standard 34, Interim Financial Reporting (‘Ind AS 34’), prescribed under section 133 of the
+Companies Act, 2013 (‘the Act’), and other accounting principles generally accepted in India and is in compliance with
+the presentation and disclosure requirements of Regulation 33 of the Listing Regulations. Our responsibility is to
+express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements (SRE) 2410,
+Review of Interim Financial Information Performed by the Independent Auditor of the Entity, issued by the Institute of
+Chartered Accountants of India. A review of interim financial information consists of making inquiries, primarily of
+persons responsible for financial and accounting matters, and applying analytical and other review procedures. A review
+is substantially less in scope than an audit conducted in accordance with the Standards on Auditing specified under
+section 143(10) of the Act, and consequently, does not enable us to obtain assurance that we would become aware of
+all significant matters that might be identified in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the SEBI Circular CIR/CFD/CMD1/44/2019 dated 29 March 2019
+issued by the SEBI under Regulation 33 (8) of the Listing Regulation, to the extent applicable.
+
+4.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above and upon consideration of
+the review reports of other auditors referred to in paragraph 5 below, nothing has come to our attention that causes us
+to believe that the accompanying Statement, prepared in accordance with the recognition and measurement principles
+laid down in Ind AS 34, prescribed under section 133 of the Act, and other accounting principles generally accepted in
+India, has not disclosed the information required to be disclosed in accordance with the requirements of Regulation 33
+of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended), including the manner
+in which it is to be disclosed, or that it contains any material misstatement.
+
+Chartered Accountants
+Offices in Bengaluru, Chandigarh, Chennai, Dehradun, Gurugram, Hyderabad, Kochi, Kolkata, Mumbai, New Delhi, Noida and Pune
+
+Walker Chandiok & Co LLP is registered
+with limited liability with identification
+number AAC-2085 and has its registered
+office at L-41, Connaught Circus, Outer
+Circle, New Delhi, 110001, India
+
+
+5.
+
+We did not review the interim financial information of thirteen subsidiaries included in the Statement, whose financial
+information (before eliminating intercompany transactions) reflects total revenues of ₹ 5,173 lakhs, total net loss after
+tax of ₹ 483 lakhs, total comprehensive loss of ₹ 483 lakhs, for the quarter ended on 30 June 2024. The Statement
+also includes the Group’s share of net loss after tax of ₹ 67 lakhs and total comprehensive loss of ₹ 67 lakhs, for the
+quarter ended on 30 June 2024, as considered in the Statement, in respect of one associate, whose interim financial
+information have not been reviewed by us. This interim financial information has been reviewed by other auditors whose
+review reports have been furnished to us by the management, and our conclusion in so far as it relates to the amounts
+and disclosures included in respect of these subsidiaries and associate is based solely on the review reports of such
+other auditors and the procedures performed by us as stated in paragraph 3 above.
+Our conclusion is not modified in respect of this matter with respect to our reliance on the work done by and the reports
+of the other auditors.
+
+6.
+
+The Statement includes the interim financial information of five subsidiaries, which have not been reviewed by their
+auditors, whose interim financial information (before eliminating intercompany transactions) reflects total revenues of ₹
+191 lakhs, net profit after tax of ₹ 41 lakhs, total comprehensive income of ₹ 41 lakhs for the quarter ended 30 June
+2024. The Statement also includes the Group’s share of net profit after tax of ₹ 0 lakh, and total comprehensive loss of
+₹ 0 lakhs for the quarter ended on 30 June 2024, in respect of one associate and one joint venture, based on their
+interim financial information, which have not been reviewed by their auditors, and have been furnished to us by the
+Holding Company’s management. Our conclusion on the Statement, in so far as it relates to the amounts and
+disclosures included in respect of these subsidiaries, associate and joint venture, are based solely on such unreviewed
+interim financial information. According to the information and explanations given to us by the management, this interim
+financial information are not material to the Group.
+Our conclusion is not modified in respect of this matter with respect to our reliance on the financial information certified
+by the Board of Directors.
+
+For Walker Chandiok & Co LLP
+Chartered Accountants
+Firm Registration No: 001076N/N500013
+signed
+NIKHIL Digitally
+by NIKHIL VAID
+Date: 2024.08.13
+VAID 18:47:21 +05'30'
+
+Nikhil Vaid
+Partner
+Membership No. 213356
+UDIN: 24213356BKEYAM5253
+Place: Hyderabad
+Date: 13 August 2024
+
+Chartered Accountants
+
+
+Annexure 1
+List of entities included in the Statement
+Sr.
+No.
+
+Particulars
+Subsidiaries (including Step down subsidiaries)
+
+1
+
+Nazara Technologies FZ LLC
+
+2
+3
+
+Nazara Pte Ltd
+Nazara Pro Gaming Private Limited
+
+4
+5
+
+Nextwave Multimedia Private Limited
+Nodwin Gaming Private Limited
+
+6
+7
+
+HalaPlay Technologies Private Limited
+Absolute Sports Private Limited
+
+8
+9
+
+Paper Boat Apps Private Limited
+Crimzoncode Technologies Private Limited
+
+10
+11
+
+Open Play technologies Private Limited
+Datawrkz Business Solutions Private Limited
+
+12
+13
+
+Nazara Technologies - Mauritius
+Nzmobile Kenya Limited
+
+14
+15
+
+Kiddopia Inc.
+Pro Football Network Inc
+
+16
+17
+
+19
+
+Nodwin Gaming International Limited
+Unpause Entertainment Private Limited
+Nodwin Gaming MENA FZ-LLC (formerly known as Publishme
+Global FZ LLC)
+Arrakis Tanitim Organizasyon Pazarlama San. tic. A.S.
+
+20
+21
+
+Nodwin Gaming International Pte. Limited
+Rusk Distribution Private Limited
+
+22
+23
+
+Superhero Brands Private Limited
+Comic Con India Private Limited
+
+24
+25
+
+Mediawrkz Inc.
+Mediawrkz Pte Ltd.
+
+26
+27
+
+Wildworks Inc.
+Wildworks Hold co.
+
+28
+29
+30
+31
+
+SportsKeeda Inc
+Branded Pte Ltd
+Ninja Global FZCO (w.e.f. 7 June 2024)
+Ninja Espor Prodi.iksiyon Anonim $irketi (w.e.f. 7 June 2024)
+
+32
+33
+
+Brandscale Innovations Private Limited
+Moonglabs Technologies Private Limited
+
+34
+
+Sports Unity Private Limited
+
+18
+
+Associates
+
+Joint Venture
+
+Chartered Accountants
+
+
+Nazara Technologies Limited
+CIN : L72900MH1999PLC122970
+Registered office: Maker Chambers 3, 51-54, Narlman Point, Mumbai, Maharashtra 400021
+Website: www.nazara.com; Email: info@nazara.com; Tel.: +91-22-40330800; Fax : +91-22-22810606
+STATEMENT OF UNAUDITED CONSOLIDATED FINANCIAL RESULT FOR THE QUARTER ENDED JUNE 30, 2024
+
+(Amounts in ( lakh, except share and per share data, unless otherwise stated)
+June 30, 2024
+(Unaud ited)
+
+Quarter ended
+March 31, 2024
+(Unaudited)
+(refer note 3)
+
+June 30, 2023
+(Unaudited)
+
+Year ended
+March 31 , 2024
+(Audited)
+
+INCOME
+Revenue from operations
+Other Income
+Total Income{()
+
+25,008
+2,557
+27,565
+
+26,621
+3,769
+30,390
+
+25,443
+1,174
+26,617
+
+113,828
+7,963
+121,791
+
+EXPENSES
+Purchase or stock in trade
+Change In Inventories or stock in trade
+Content, event and web server
+Advertising an d business promotion
+Commission
+Employee benefrt expenses
+Finance costs
+Depreciation and amortisation
+Impairment expenses
+Other expenses
+Total expenses (Ill
+
+36
+(11)
+8,474
+4,088
+1,631
+5,127
+57
+1,520
+2
+3,171
+24,095
+
+212
+128
+10,580
+4,329
+1,636
+4,421
+82
+2,150
+2,566
+2,392
+28,496
+
+1,027
+32
+7,979
+4.570
+1,368
+4,535
+128
+1,521
+2.623
+23,790
+
+9,193
+( 1,165)
+39,001
+17,752
+6,864
+18,600
+680
+6,699
+2,830
+10,792
+111,246
+
+3,470
+
+1,894
+
+2,827
+
+10,545
+
+(67)
+
+(201)
+
+v Protlt before tax (lll+IVI
+
+3,403
+
+1,693
+
+2.827
+
+10,344
+
+VI Tax expense
+Curren t tax
+Taxes for earier period
+Deferred tax (credit)
+
+1,263
+16
+(238)
+
+725
+280
+(1,017)
+
+1,108
+14
+
+(381 )
+
+4,077
+(54)
+(2,625)
+
+1,041
+
+(12)
+
+741
+
+1,398
+
+2,362
+
+1.705
+
+2,086
+
+8,946
+
+(0)
+
+(1,687)
+
+(0)
+
+(1,687)
+
+2.362
+
+18
+
+2.086
+
+7.475
+
+(2)
+(4)
+(192)
+
+38
+5
+983
+
+(2)
+(2)
+( 1,037)
+
+15
+(5)
+251
+
+Particulars
+
+Ill Profit before s hare of loss of joint venture and associates and tax (I. lJl
+IV
+
+Share or net (loss) of associates and joint venture accounted for using the equity
+method
+
+Total tax expenses I (credi t) (VI)
+VII Profit for the period I year from continuing operations (V-VI)
+VIII DlsconUnued operations
+Profit I ~oss) from discontinued operations
+Tax expense of discontinued operations
+(Loss ) for the period I year from discontinued operations (VIII)
+IX
+
+Profit ror the period I year (Vll+VIIII
+
+x Other comprehensive Income
+
+(a) Items that wil not be reclassified to profit and loss (net or taxes)
+(b) Item that will be reciassifted to profrt and loss (net or taxes)
+(c) Exchange differences upon translation or foreign operations (net of taxes)
+
+7
+
+(201 )
+
+(1.471)
+
+(1 ,471 )
+
+(198)
+
+1,026
+
+(1,041)
+
+261
+
+XI Total c omprehensive Income for the period I year (IX+Xl
+
+2,164
+
+1,044
+
+1,045
+
+7.736
+
+XII Net profit attributable to:
+• Equity shareholders of the Company
+• Non-conlfoling Interest
+
+2,263
+
+99
+
+835
+870
+
+1,950
+136
+
+7, 129
+1,818
+
+XIII Toto! comprehensive Income attributable to:
+• Equity shareholders of the Company
+• Non-controllng Interest
+
+2,168
+(4)
+
+1,838
+894
+
+930
+115
+
+7,368
+1,840
+
+(0)
+
+(1,687)
+
+3,062
+
+3,062
+
+Other comprehensive income I (loss) (X)
+
+XIV Net profit from discontinued operaUons attributable to:
+• Equity shareholders of the Company
+• Non-conlfollng interest
+
+xv Paid-up equity share capital (face value oft' 4 each)
+
+(1,471 )
+
+2,647
+
+XVI Other equity (revaluation reserve: t' NII)
+XVII Earni ngs per share for continuing operati ons (of face value t' 4 each) (not annualised)
+(a) Basic (In t )
+(b) Diluted (in ' )
+
+3,062
+196,798
+
+2.96
+2.96
+
+1.12
+1.1 2
+
+(0.00)
+(0.00)
+
+(2.27)
+(2.27)
+
+2.95
+2.95
+
+10.28
+10.28
+
+xvm Earni ngs per s hare for di sconti nued operations (of f ace value t' 4 each) (not annualised)
+(a) Basic (in { )
+(bl Diluted (in t )
+See accompanying notes to the consolidated financial results
+
+(2.12)
+(2.12)
+
+
+Nazara Technologies Limited
+CIN : L72900MH1999PLC122970
+Registered office: Maker Chambers 3, 51-54, Narlman Point, Mumbai, Maharashtra 400021
+Website: www.na.zara.com; Email: lnfo@nazara.com; Tel.: +91-22-40330800; Fax: +91-22-22810606
+STATEMENT OF UNAUDITED CONSOLIDATED FINANCIAL RESULT FOR THE QUARTER ENDED JUNE 30, 2024
+
+Partlculars
+Segment Revenue
+( a) Gaming
+(b) eSports
+(c) Adtech
+
+(Amounts In f /akh, eKcept share and per share data, unless otherwise stated)
+Quarter ended
+Year ended
+June 30, 2023
+March 31, 2024
+March 31, 2024
+June 30, 2024
+(Unaudited)
+(Audited)
+(Unaudited)
+(Unaudited)
+refer note 3
+
+10,952
+11,784
+2.707
+
+40,639
+63,171
+10,374
+
+9,281
+13,187
+2,567
+
+9,103
+14,8 17
+2,749
+
+(27)
+
+(48)
+
+Revenue from oeeratlons Ill
+
+25,008
+
+26,621
+
+25,443
+
+1,13,828
+
+Segment Results
+(a) Gaming
+(b) eSporls
+(c) Ad tech
+
+696
+1,3 19
+(262)
+
+(1 .845)
+882
+(181)
+
+1,846
+631
+(161)
+
+2,258
+3,705
+(601)
+
+Segment Results 1111
+
+1,753
+
+11,144!
+
+2,316
+
+5,362
+
+(838)
+2,555
+
+(579)
+3,617
+
+(603)
+1,114
+
+(2,548)
+7,731
+
+(67)
+
+(201 )
+
+3,403
+
+1,693
+
+2,827
+
+10,344
+
+34,335
+52,572
+15.730
+
+34,119
+48,902
+15,540
+
+40,242
+41,463
+14 ,160
+
+34,119
+48,902
+15,540
+
+Inter segment revenue
+
+Unallocated expense
+Other Income
+Share of net (loss) or associates and joint venture accout1ted for using the
+equity method
+
+Ill Profit before tax
+
+rv Segment Assets
+(a) Gaming
+(b) eSports
+(c) Ad tech
+
+(356)
+
+(201 )
+
+1,02,637
+
+98,561
+
+95,865
+
+98,561
+
+1,76,585
+
+1,77,61 7
+
+74,3 10
+
+1,77,6 17
+
+2,79,222
+
+2,76,178
+
+1,70,175
+
+2,76,178
+
+10,525
+16,828
+8,732
+
+10.385
+19.559
+7,999
+
+10,891
+14,830
+6,072
+
+10,385
+19,559
+7.999
+
+36,085
+
+37,943
+
+31,793
+
+37,943
+
+7,369
+
+4,780
+
+6,374
+
+4,780
+
+Total llabllities
+
+43,454
+
+42,723
+
+38,167
+
+42,723
+
+VI Capi tal employed
+(a) Gaming
+(b) eSports
+(c) Ad tech
+(d) Unallocated
+
+23,8 10
+35,744
+6,998
+1,69,216
+
+23,734
+29,343
+7,541
+1,72,837
+
+29,351
+26,633
+8,088
+67,936
+
+23,734
+29,343
+7,541
+1,72,837
+
+Caeital emelo~ed
+
+2,35,768
+
+2,33,455
+
+1,32,008
+
+2,33,455
+
+Total segment assets
+
+Unallocated assets
+Total assets
+
+v Segment Llabllltles
+(a) Gaming
+(b) eSports
+(c) Ad tech
+Total segment llabllltles
+Unallocated liabilities
+
+
+Not e to t he Consolidated Financial Results:
+The StatemenUresuks of Nazara Technologies Limited (the "Company" or "Holding Company") and its subsidiaries (referred to as 'ihe Group") together
+wllh associates and Joint venture. have been prepared in accordance 'Mlh the recognttlon and measurement principles of appicabte Indian Accounting
+Standards ("Ind AS•) notified under lhe Companies (Indian Accounting Standards) Rules, 2015 (as amended). as prescribed under section 133 of the
+Companies Act 2013 and in terms of Regulation 33 or the SEBI (Listing Obligations and Disclosure Requirements) 2015, as amended.
+2
+
+The above resutts were reviewed and approved by the audit Committee and by the Board of Directors at their respective meetings held on August 13,
+
+3
+
+The figures of the quarter ended March 31 , 2024 represent the balancing figures between audited figures in respect ol the full financi al year ended March
+31 , 2024 and the unaudited published year-to-date figures upto December 31 , 2023 which were subjected to llmtted review.
+
+4
+
+Key events during the quarter :
+a) Nodwln Singapore has acquired 100% of the share capital or Ninja Global FZ Co through secondary purchase from the Seller on June 7. 2024 for a total
+purchase consideration of USO 3.57 million (equivalent to f 2,980 lakhs). Consideration has been discharged as follows • (a) partly by way of cash
+consideration or USO t.32 million (equivalent to , 1.102 lakhs) and (b) balance USO 2.25 miUlon (equlvalenl to , 1,878 lakhs) by way of issuance of
+preference shares of Nodwln Singapore.
+b) Nextwave Muttimedia Private Limited on April 04, 2024 has completed the acquisition of Intellectual Property Rights pertaining to the "UTP • Ultimate Teen
+Patti" casual freemium card game I software and associated trademarks from U Games Private Limited for an aggregate consideration of f 100 lakhs in
+cash.
+c)
+
+5
+
+SportsKeeda Inc. on June 19, 2024 has completed the acquisition of Intellectual Property Rights, Including but not limtted to domain rights, trademarks,
+content, website, software codes, etc .. of · soap Centrar ("IP Assets") from the seller for an aggregate consideration of USO 1.4 miltion (equivalent to
+approximately, 1.167 lakhs). in cash.
+Key subsequent events :
+
+a) The Holding Company has entered into a Share Purchase Agreement dated July 19,2024 with the founding shareholders and PaperBoat Apps Private
+Limited ("Paper Boal') to purchase remainder or 48.42% or the equity share capital of PaperBoat for a total cash consideration of , 30,000 lakhs. 1n three
+tranches within a period of 6 months. Upon the completion of the aforesaid acquisition, Paper Boat shall become a wholly-owned subsidiary of the Holding
+Company.
+b) Nodwin Singapore, has acquired additional 43.49% of the capital stocks of Freaks 4U Gaming GMBH ('Freaks') for a consideration of GBP 23.45 minion
+(equivalent to f 21, 192 lakhs) by way of issuance and aUotment of 132,446 Class A Preference shares of Nodwin Singapore. Pursuant to this, Nodwin
+Singapore holds 57% and Freaks becomes a Subsidiary of lhe Group.
+c) SportsKeeda Inc. on August 06, 2024 has entered into asset acquisition agreement with Dehias Gaming LLC and tts Founder for acquisition of all the
+Intellectual Property Rights including but not timited to Domain Rights, trademark, content. website, software codes etc. for an aggregate consideration of
+USO 0.9 mltfion (equivalent to f 757 lakhs) to be paid in cash.
+d) Board or Directors, on Augut 08, 2024, has granted In-principal approval to Nazara Technologies UK Limited, a wholly-owned subsidiary of the Holding
+Company, for the proposed acquisition of 100% of the Issued share capital of Fusebox Games Ltd from Hs existing shareholders and founders lor an
+aggregate consideration not exceeding USO 27.2 million ( equivalent to f 22,820 lakhs). to be paid in cash, in one or more tranches.
+6
+
+The above results are available on the Company's website www.nazara.com and also on the website of BSE (www.bseindia.com) and NSE
+(www.nseindia.com). where the shares of the Company are listed.
+
+7
+
+Previous year I period numbers have been regrouped or reclassified, wherever necessary to correspond with the current period I quarter classification or
+disclosure.
+For and on behalf of the Board of Directors
+
+;L~J~~
+Place: Mumbai
+Date: August 13, 2024
+
+Nltish Mittersaln
+Joint M an aging Direct or & CEO
+DIN: 02347434
+
+
+Walker Chandiok & Co LLP
+Unit No – 1, 10th Floor,
+My Home Twitza, APIIC,
+Hyderabad Knowledge City,
+Raidurg (Panmaktha) Village,
+Serilingampally Mandal,
+Ranga Reddy District,
+Hyderabad – 500 081
+Telangana
+T +91 40 4859 7178
+F +91 40 6630 8230
+
+Independent Auditor’s Review Report on Standalone Unaudited Quarterly Financial Results and Year to Date
+Results of the Company pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (as amended)
+To the Board of Directors of Nazara Technologies Limited
+1.
+
+We have reviewed the accompanying statement of standalone unaudited financial results (‘the Statement’) of Nazara
+Technologies Limited (‘the Company’) for the quarter ended 30 June 2024 being submitted by the Company pursuant
+to the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+(as amended) (‘Listing Regulations’).
+
+2.
+
+The Statement, which is the responsibility of the Company’s management and approved by the Company’s Board of
+Directors, has been prepared in accordance with the recognition and measurement principles laid down in Indian
+Accounting Standard 34, Interim Financial Reporting (‘Ind AS 34’), prescribed under section 133 of the Companies Act,
+2013 (‘the Act’), and other accounting principles generally accepted in India and is in compliance with the presentation
+and disclosure requirements of Regulation 33 of the Listing Regulations. Our responsibility is to express a conclusion
+on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements (SRE) 2410,
+Review of Interim Financial Information Performed by the Independent Auditor of the Entity, issued by the Institute of
+Chartered Accountants of India. A review of interim financial information consists of making inquiries, primarily of
+persons responsible for financial and accounting matters, and applying analytical and other review procedures. A review
+is substantially less in scope than an audit conducted in accordance with the Standards on Auditing specified under
+section 143(10) of the Act, and consequently, does not enable us to obtain assurance that we would become aware of
+all significant matters that might be identified in an audit. Accordingly, we do not express an audit opinion.
+
+Chartered Accountants
+Offices in Bengaluru, Chandigarh, Chennai, Dehradun, Gurugram, Hyderabad, Kochi, Kolkata, Mumbai, New Delhi, Noida and Pune
+
+Walker Chandiok & Co LLP is registered
+with limited liability with identification
+number AAC-2085 and has its registered
+office at L-41, Connaught Circus, Outer
+Circle, New Delhi, 110001, India
+
+
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to believe that the
+accompanying Statement, prepared in accordance with the recognition and measurement principles laid down in Ind
+AS 34, prescribed under section 133 of the Act, and other accounting principles generally accepted in India, has not
+disclosed the information required to be disclosed in accordance with the requirements of Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended), including the manner in which it
+is to be disclosed, or that it contains any material misstatement.
+
+For Walker Chandiok & Co LLP
+Chartered Accountants
+Firm Registration No: 001076N/N500013
+
+NIKHIL
+VAID
+
+Digitally signed
+by NIKHIL VAID
+Date: 2024.08.13
+18:47:52 +05'30'
+
+Nikhil Vaid
+Partner
+Membership No. 213356
+UDIN: 24213356BKEYAN5250
+Place: Hyderabad
+Date: 13 August 2024
+
+Chartered Accountants
+
+
+.
+J
+
+Nazara Technologies 1,.imited
+CIN : L72900MH1999PLC122970
+Registered office: Maker Chambers Ill, 51-54, Nariman Point, Mumbai, Maharashtra 400021
+Website: www.nazara.com; Email: info@nazara.com; Tel.: +91-22-40330800; Fax: +91-22-22810606
+STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS FOR THE QUARTER ENDED JUNE 30, 2024
+(Amounts in ~ lakh, except share and per share data. unless othe,wise stated)
+·
+Quarter ended
+Year ended
+June 30,
+March 31 ,
+June 30,
+March 31 ,
+2024
+2024
+2023
+2024
+(Unaudited)
+(Unaudited)
+(Audited)
+(Unaudited)
+Refer note 3
+INCOME
+Revenue from operations
+Other income
+Total Income (II
+
+799
+1 904
+
+648
+1 759
+2.407
+
+475
+663
+1,138
+
+2,331
+4 456
+6,787
+
+45
+272
+646
+14
+59
+
+59
+59
+461
+23
+68
+271
+941
+
+228
+451
+2,041
+152
+24 0
+11,571
+1,302
+15,985
+
+II EXPENSES
+Content and server cost
+Advertising expenses
+Employee benefits expense
+Finance costs
+Depreciation and amortisation
+Impairment losses
+Other expenses
+Total expenses (II)
+
+437
+1,473
+
+60
+171
+492
+16
+60
+11,458
+347
+12,604
+
+Ill Profit I llossl before tax CHI\
+
+1.230
+
+110, 197)
+
+197
+
+19,198}
+
+239
+14
+299
+552
+
+IV Tax expense
+Current tax
+Taxes for earlier years
+Deferred tax expense
+Total tax expense IIVl
+
+200
+
+127
+
+67
+267
+
+21 1
+338
+
+20
+14
+10
+44
+
+v Profit I llossl for the period I year 1111-IVl
+
+963
+
+[10,535)
+
+153
+
+19,750)
+
+14)
+
+5
+
+13}
+
+(4)
+
+11
+
+(3)
+
+7
+15}
+2
+
+959
+
+(10,524}
+
+150
+
+19,748}
+
+3,062
+
+3,062
+
+2,647
+
+3,062
+
+VI Other comprehensive income I (loss)
+Item that will not be reclassified to the statement of profit and loss (net of tax)
+Item that will be reclassified to the statement of profit and loss {net of taxi
+Other comprehensive income I (loss) for the period I year, net of tax (VI)
+VII Total comprehensive income I {loss) for the period I year CY+Vll
+VIII Paid-up equity share capital (face value , 4 each)
+
+6
+
+157,243
+
+IX Other equity (revaluation reserve : Nil)
+Earnings per equity share (face value of, 4 per share each) (not annualised)
+Basic
+Diluted
+
+See accompanying notes to the standalone financial results
+
+1.26
+1.26
+
+(14.17)
+(14.17)
+
+0. 23
+0. 23
+
+(14.07)
+(14.07)
+
+
+Note to the Standalone financial results:
+The statemenVresutts of Nazara Technologies Limited ( "the Company" ) have been prepared in accordance with the recognition and
+measurement principles of applicable Indian Accounting Standards ('Ind AS") notified under the Companies (Indian Accounting Standards)
+Rules. 20.1 5 (as amended), as prescribed under section 133 of the Companies Act 2013 .and in terms of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) 2015. as amended.
+2 The above results were reviewed and approved by the Audit Committee and by the Board of Directors at their respective meetings held on 02
+August 2024.
+3 The figures of the quarter ended March 31 , 2024 represent the balancing figures between audited figures In respect of the full financial year
+ended March 31, 2024 and the unaudited published year-to-dale figures upto December 31 , 2023 which were subjected to limited review.
+4 The Company has disclosed the segment details in its consolidated financial results in compliance of provisions of Indian Accounting Standard
+(Ind AS) 108 - Operating Segments.
+5 Subsequent events:
+al Nazara has entered into a Share Purchase Agreement dated July 19,2024 with the founding shareholders and Paper Boat Apps Private
+Limited ("Paper Boat") to purchase remainder of 48.42% of the equity share capital of Paper Boat for a total cash consideration of f 30,000
+lakhs. in three tranches within a period of 6 months. Upon the completion of the aforesaid acquisition, Paper Boat shall become a whollyowned subsidiary of the Company.
+6 The above results are available on the Company's website www.nazara.com and also on the website of BSE (www.bseindia.com) and NSE
+(www.nselndia.com), where the sha.res of the Company are listed.
+For and on behalf of the Board of Directors of
+
+"rl~-;:
+Place: Mumbai
+Date: August 13, 2024
+
+Nltlsh Mlttersaln
+Joint Managing Director & CEO
+DIN: 02347434
+
+
+Nazara Technologies Limited
+Nazara
+
+TM
+
+Annexure B
+The details as required under the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended (“Listing Regulations”) read with the SEBI
+Circular No. SEBI/HO/CFD-PoD1/P/CIR/2023/123 dated July 13, 2023 is as under:
+Sr.
+No.
+1
+2
+
+3
+
+Particulars
+Name
+Reason for change, viz,
+appointment,
+resignation,
+removal,
+death or otherwise
+
+Date of Appointment /
+cessation (as applicable)
+& terms of appointment
+
+Description
+Mr. Vivek Chopra
+Based on the recommendations
+of
+the
+Nomination,
+Remuneration
+and
+Compensation Committee, the
+Board of Directors of the
+Company at its Meeting held
+today i.e. August 13, 2024, inter
+alia considered and approved the
+appointment of Mr. Vivek
+Chopra (DIN: 10240558) as an
+Additional
+Director
+(NonExecutive Non-Independent) of
+the Company with effect from
+August 13, 2024 to hold office
+up to the date of the ensuing
+Annual General Meeting of the
+Company, and thereafter, subject
+to the approval of the Members
+of the Company, as a NonExecutive and Non-Independent
+Director, liable to retire by
+rotation. Further, Mr. Vivek
+Chopra is associated as a
+Executive
+Director
+–
+Investments of Plutus Wealth
+Management LLP directly holds
+13.21% of the company at
+present.
+Appointed with effect from
+August 13, 2024
+Term of Appointment:
+
+Ms. Varsha Vyas
+Resignation from the
+position
+of
+the
+Company Secretary &
+Compliance Officer of
+the Company (Key
+Managerial Personnel)
+with effect from close
+of business hours on
+August 20, 2024 to
+pursue
+career
+opportunity outside the
+Company.
+
+Mr. Krunal Wala
+Appointment as Interim
+Compliance Officer of
+the Company with effect
+from August 21, 2024.
+
+Cessation with effect
+from the closure of
+business hours on
+August 20, 2024.
+
+Appointed with effect
+from August 21, 2024.
+
+Not Applicable
+
+Mr. Krunal Wala holds a
+Bachelor's degree in
+Commerce and is an
+
+He will hold office as an
+Additional Director upto the date
+of the ensuing Annual General
+Meeting of the Company, and
+thereafter, subject to the
+approval of the Members of the
+Company, as a Non-Executive
+and Non-Independent Director,
+liable to retire by rotation.
+4
+
+Brief profile (in case of
+appointment)
+
+Mr. Vivek Chopra brings with
+him rich experience of over 15
+years in the field of consulting,
+
+India | Middle East | Africa | Europe
+Regd. Office: 51-54, Maker Chamber III, Nariman Point Mumbai - 400021. Tel. : +91-22-40330800 / 22810303 / 22813030
+Fax : +91-22-22810606 E-mail: info@nazara.com Website : www.nazara.com CIN : L72900MH1999PLC122970
+
+
+Nazara Technologies Limited
+Nazara
+
+TM
+
+corporate strategy and investing.
+He has played an instrumental
+role in multiple large-scale
+business transformation journeys
+helping them enhance revenue,
+profitability and processes. He is
+currently working as Executive
+Director - Investments with
+Plutus Wealth Management LLP
+and assists portfolio companies
+in implementation of strategic
+initiatives
+for
+sustainable
+growth, improving profitability
+and guiding companies to scale
+up and optimising performances.
+He also serves as non-executive
+director on the boards of Edterra
+Edventures Private Limited and
+Provogue (India) Limited.
+
+Associate Member of the
+Institute of Company
+Secretaries of India
+(Membership
+No.
+A42515). He has over
+seven
+years
+of
+experience in secretarial
+and listed compliance
+functions and is currently
+serving as the Deputy
+Company Secretary of
+the Company since
+February 6, 2024. Prior
+to this, he was the
+Company Secretary and
+Compliance Officer at
+Bhageria
+Industries
+Limited.
+
+Before joining Plutus, Mr. Vivek
+served as the CEO of Phab, a
+brand focused on creating
+affordable health snacks, and the
+COO of Havmor Ice Cream
+Limited. Prior to these roles, he
+was consulting with Accenture
+Strategy, where he worked with
+CXOs in the consumer goods
+and automotive industries.
+After completing a Bachelor of
+Arts with Honours in Economics
+from Shri Ram College of
+Commerce, Delhi, he completed
+his PGDM from IIM – Indore.
+5
+
+6
+
+Disclosure
+of
+relationships between
+directors (in case of
+appointment
+of
+a
+director)
+Information as required
+pursuant
+to
+BSE
+Circular with ref. no.
+LIST/ COMP/ 14/201819 and the National
+Stock Exchange of India
+Ltd
+with
+ref.
+no.NSE/CML/2018/24,
+dated June 20, 2018.
+
+Mr. Vivek Chopra is not inter-se
+related to any other Director of
+the Company
+
+Not Applicable
+
+Not Applicable
+
+Mr. Vivek Chopra is not
+debarred from holding the office
+of director on account of any
+order of SEBI or any other such
+authority.
+
+Not Applicable
+
+Not Applicable
+
+India | Middle East | Africa | Europe
+Regd. Office: 51-54, Maker Chamber III, Nariman Point Mumbai - 400021. Tel. : +91-22-40330800 / 22810303 / 22813030
+Fax : +91-22-22810606 E-mail: info@nazara.com Website : www.nazara.com CIN : L72900MH1999PLC122970
+
+
+Annexure C
+
+August 13, 2024
+To
+Mr. Nitish Mittersain,
+Joint Managing Director & CEO,
+Nazara Technologies Limited
+Mumbai
+
+Sub: Resignation from the position of Company Secretary and
+Compliance Officer of the Company
+Respected Sir,
+This is to inform you that I hereby tender my resignation as a Company Secretary
+and Compliance Officer of the Company (Key Managerial Personnel) to pursue
+career opportunity outside the Company with effect from close of business hours
+on August 20, 2024.
+I am sincerely thankful to you, the entire Board of Directors and the Chief
+
+Financial Officer for giving me an opportunity to serve the Company as Company
+Secretary & Compliance Officer and for all the unwavering support extended during
+my tenure.
+I further request the Company to file the necessary forms with the Registrar of
+
+Companies, Ministry of Corporate Affairs within prescribed timelines to give effect
+to this resignation.
+I wish you and the Company all the best for all its future endeavours.
+
+Thanking you,
+Yours faithfully
+
+ha
+as
+CS Membership no. A57238)
+
+-
+
+

@@ -1,0 +1,2116 @@
+August 23, 2023
+To,
+National Stock Exchange of India Limited
+(NSE: RATEGAIN)
+Subject:
+
+BSE Limited
+(BSE: 543417)
+
+Business Responsibility and Sustainability Report for FY 2023
+
+Dear Sir/Ma’am,
+In compliance with Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, please find attached herewith the Business Responsibility and
+Sustainability Report forming part of the Annual Report of the Company for FY 2022-23.
+Please take above information on record
+Yours faithfully,
+For RateGain Travel Technologies Limited
+
+(Thomas P. Joshua)
+Vice President – Legal & Company Secretary
+Memb. No.: F9839
+Encl.: As above
+
+
+Business Responsibility and Sustainability
+Report (BRSR)
+Section A: General Disclosures
+I.
+
+Details
+
+1.
+
+Corporate Identity Number (CIN) of
+the Listed Entity
+
+L72900DL2012PLC244966
+
+2.
+
+Name of the Listed Entity
+
+RateGain Travel Technologies Limited
+
+3.
+
+Year of incorporation
+
+November 16, 2012
+
+4.
+
+Registered office address
+
+M-140, Greater Kailash, Part-II, New Delhi - 110048
+
+5.
+
+Corporate address
+
+4th Floor, Tower A, Club 125, Plot No. 3,4,5,
+Sector – 125, Noida – 201301
+
+6.
+
+E-mail
+
+companysecretary@rategain.com
+
+7.
+
+Telephone
+
++91-120-5057000
+
+8.
+
+Website
+
+https://rategain.com/
+
+9.
+
+Date of Start of Financial Year
+
+Start Date
+
+End Date
+
+Financial Year
+
+01-04-2022
+
+31-03-2023
+
+Previous Year
+
+01-04-2021
+
+31-03-2022
+31-03-2021
+
+Prior To Previous Year
+
+01-04-2020
+
+10.
+
+Name of the Stock Exchange(s) where
+shares are listed
+
+National Stock Exchange of India Ltd (‘NSE’) and
+BSE Ltd. (‘BSE’)
+
+11.
+
+Paid-up Capital
+
+INR 10,83,17,192
+
+12.
+
+Name and contact details (telephone, email address) of the person who may be contacted in case of any
+queries on the BRSR report
+Name Of Contact Person
+
+Mr. Thomas P. Joshua
+Company Secretary & Compliance Officer
+
+Contact Number Of Contact Person
+
++91-120 5057000
+
+Email Of Contact Person
+
+companysecretary@rategain.com
+
+13.
+
+Reporting boundary
+
+Standalone basis
+
+II.
+
+Products/Services
+
+14. Details of business activities (accounting for 90% of the turnover):
+
+116
+
+S. No. Description of main activity
+
+Description of business activity
+
+% of turnover
+
+1.
+
+Computer programming, consultancy, and
+related activities
+
+100
+
+Information and communication
+
+RateGain Travel Technologies Ltd
+
+
+Statutory Reports
+
+Corporate Overview
+
+Financial Statements
+
+15. Products/Services sold by the entity (accounting for 90% of the entity’s Turnover):
+S. No. Product/Service
+
+NIC Code
+
+% of total
+Turnover
+contributed
+
+1.
+
+DaaS solutions are used by revenue managers, to ensure that the
+travelers get the right offer on their preferred device and hotels can
+rank higher on OTAs as well as get more bookings. The company’s
+products under Dass portfolio are AirGain, CarGain, Demand.AI,
+Optima, Parity + and Rev.AI
+
+62099
+
+28.64%
+
+2.
+
+Distribution solutions are used by property owners to
+communicate the availability, rates, inventory, and content from the
+accommodation providers to the OTAs. The Company’s products
+under distribution portfolio are Content AI and RezGain.
+
+62099
+
+34.38%
+
+3.
+
+Martech solutions are end-to-end digital marketing suite for hotels
+which combines the power of real-time insights using AI. The
+Company’s products under Martech portfolio are BCV, MHS and
+Engage.AI
+
+62099
+
+36.98%
+
+III. Operations
+16. Number of locations where plants and/or operations/offices of the entity are situated:
+Location
+
+Number of plants
+
+Number of offices
+
+Total
+
+National
+
+Not Applicable
+
+2
+
+2
+
+International
+
+Not Applicable
+
+7
+
+7
+
+17. Markets served by the entity:
+a)
+
+b)
+		
+c)
+
+Number of locations
+Location
+
+Number
+
+National (No. of States)
+
+27 states
+
+International (No. of Countries)
+
+23 countries
+
+What is the contribution of exports as a percentage of the total turnover of the entity?
+The contribution of exports as a percentage of the total turnover of the entity is 96.82%.
+Brief on types of customers
+
+		The Company serves both travel and non-travel customer segments globally with services like
+revenue management, pricing, marketing, and distribution. The customer segments include airlines,
+car rentals, cruise lines, online travel agencies (OTAs), travel management companies form the travel
+customer segment, and global hotel chains and Global Fortune companies form the non-travel
+customer segment.
+
+IV. Employees
+18. Details as at the end of Financial Year:
+a)
+
+Employees and workers (including differently abled):
+S. No
+
+Particulars
+
+Total (A)
+
+Male
+No. (B)
+
+Female
+% (B/A)
+
+No. (C)
+
+% (C/A)
+
+Employees
+1.
+
+Permanent (D)
+
+2.
+
+Other than Permanent (E)
+
+3.
+
+Total employees (D + E)
+
+460
+
+380
+
+82.61%
+
+80
+
+17.39%
+
+26
+
+20
+
+76.92%
+
+6
+
+23.08%
+
+486
+
+400
+
+82.30%
+
+86
+
+17.70%
+
+		
+Note: The Company does not employ or engage with ‘worker’, as defined in the guidance note on BRSR,
+issued by SEBI.
+Annual Report 2022-23
+
+117
+
+
+b)
+
+Differently abled Employees and workers:
+S. No Particulars
+
+Male
+
+Total (A)
+
+No. (B)
+
+Female
+% (B/A)
+
+No. (C)
+
+% (C/A)
+
+Differently-abled employees
+1.
+
+Permanent (D)
+
+0
+
+2.
+
+Other than Permanent (E)
+
+0
+
+3.
+
+Total differently abled
+employees (D + E)
+
+0
+
+Not Applicable
+
+Differently-abled workers
+4.
+
+Permanent (F)
+
+0
+
+5.
+
+Other than Permanent (G)
+
+0
+
+6.
+
+Total differently abled
+workers (F + G)
+
+0
+
+Not Applicable
+
+		Note: The Company does not employ or engage with ‘worker’, as defined in the guidance note on BRSR,
+issued by SEBI.
+
+19. Participation/Inclusion/Representation of women
+No. and percentage of Females
+
+Total (A)
+
+No. (B)
+
+% (B / A)
+
+Board of Directors
+
+6
+
+2
+
+33.33%
+
+Key Management Personnel
+
+3
+
+0
+
+0.00%
+
+20. Turnover rate for permanent employees and workers
+FY 2022-23 (Turnover
+rate in current FY)
+
+FY 2021-22 (Turnover
+rate in current FY)
+
+FY 2020-21 (Turnover
+rate in current FY)
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+14%
+
+8%
+
+21%
+
+16%
+
+7%
+
+22%
+
+19%
+
+13%
+
+32%
+
+Permanent Employees
+
+	Note: The Company does not employ or engage with ‘worker’, as defined in the guidance note on BRSR, issued by SEBI
+
+V.
+
+Holding, Subsidiary and Associate Companies (Including Joint Ventures)
+
+21. (a) Names of holding / subsidiary / associate companies / joint ventures
+S. No.
+
+118
+
+Name of the
+holding/ subsidiary/
+associate companies/
+joint ventures (A)
+
+% of shares Does the entity indicated
+Indicate whether
+at column A, participate in
+held by
+holding/ Subsidiary/
+the Business Responsibility
+listed
+Associate/ Joint Venture
+initiatives of the listed
+entity
+entity? (Yes/No)
+
+1.
+
+RateGain
+Technologies Limited (UK)
+
+Subsidiary
+
+100
+
+Yes
+
+2.
+
+RateGain
+Technologies Spain, S.L.
+
+Subsidiary
+
+100
+
+Yes
+
+3.
+
+RateGain
+Technologies Inc. (US)
+
+Subsidiary
+
+100
+
+Yes
+
+4.
+
+BCV Social LLC (US)
+
+Subsidiary
+
+100
+
+Yes
+
+5.
+
+Myhotelshop GmbH
+
+Subsidiary
+
+100
+
+Yes
+
+6.
+
+Myhotelshop S.L.
+
+Subsidiary
+
+100
+
+No
+
+7.
+
+RateGain
+Technologies LLC (UAE)
+
+Subsidiary
+
+100
+
+Yes
+
+8.
+
+RateGain Adara Inc.
+
+Subsidiary
+
+100
+
+Yes
+
+RateGain Travel Technologies Ltd
+
+
+Statutory Reports
+
+Corporate Overview
+
+Financial Statements
+
+VI. CSR Details
+22. CSR Details
+Whether CSR is applicable as per section 135 of Companies Act, 2013
+
+Yes
+
+Turnover (in `)
+
+1,13,27,55,434
+
+Net worth (in `)
+
+6,57,86,94,939
+
+VII. Transparency and Disclosures Compliances
+23.	Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on
+Responsible Business Conduct:
+Stakeholder
+group from
+whom
+complaint is
+received
+
+Grievance Redressal
+Mechanism in Place (Yes/No)
+if Yes, then provide web-link
+for grievance redress policy
+
+Communities
+
+Yes
+
+FY 2022-23
+
+FY 2021-22
+
+Number of Number of Remarks Number of Number of Remarks
+complaints complaints
+complaints complaints
+filed during pending
+filed during pending
+the year
+resolution
+the year
+resolution
+at close of
+at close of
+the year
+the year
+Nil
+
+Nil
+
+NA
+
+Nil
+
+Nil
+
+NA
+
+As a provider of SaaS services,
+RateGain’s business primarily has
+limited exposure to vulnerable
+sections of the community.
+Nonetheless, the company remains
+steadfast in its commitment to
+Corporate Social Responsibility
+(CSR) endeavors. To carry out these
+initiatives, RateGain partners with
+credible NGOs that boast a proven
+track record in their respective
+fields and have established effective
+feedback and grievance systems
+within the communities they
+serve. Leveraging these feedback
+mechanisms, the NGOs can discern
+the areas that require focus and
+direction, aligning CSR efforts with
+the genuine needs and aspirations
+of the community. Through these
+purposeful initiatives, RateGain
+strives to create a positive impact
+and actively contribute to the
+welfare and overall development
+of society. For further information,
+please refer the company’s
+comprehensive CSR Policy at https://rategain.com/pdf/
+governance/CSR-policy.pdf
+
+Annual Report 2022-23
+
+119
+
+
+Stakeholder
+group from
+whom
+complaint is
+received
+
+Grievance Redressal
+Mechanism in Place (Yes/No)
+if Yes, then provide web-link
+for grievance redress policy
+
+Investors
+(other than
+shareholders)
+
+Yes
+
+FY 2022-23
+
+FY 2021-22
+
+Number of Number of Remarks Number of Number of Remarks
+complaints complaints
+complaints complaints
+filed during pending
+filed during pending
+the year
+resolution
+the year
+resolution
+at close of
+at close of
+the year
+the year
+Nil
+
+Nil
+
+NA
+
+Nil
+
+Nil
+
+NA
+
+Nil
+
+Nil
+
+NA
+
+Nil
+
+Nil
+
+NA
+
+3
+
+0
+
+These
+complaints
+were about
+working
+conditions
+and have
+been
+addressed.
+There were
+no
+concerns/
+complaints
+raised
+under the
+Whistle
+Blower
+Policy
+and/or
+POSH.
+
+1
+
+0
+
+A POSH
+related
+complaint
+was raised
+and this has
+been duly
+addressed
+
+RateGain’s Whistle Blower Policy,
+which can be accessed here:
+https://rategain.com/
+pdf/governance/
+Whistle-Blower-Policy.pdf
+outlines the procedure and channels
+for addressing grievances, ensuring
+transparency and accountability.
+Additionally,
+the
+Investor
+Relations Department proactively
+monitors and is readily available
+to address any concerns raised by
+investors, underscoring RateGain’s
+commitment to fostering a
+trustworthy
+and
+responsive
+relationship with its stakeholders.
+
+Shareholders
+
+Yes
+RateGain’s Whistle Blower Policy
+captures the procedure and
+channels for addressing grievances,
+making it accessible and available
+to all stakeholders.
+https://rategain.com/pdf/
+governance/Whistle-Blower-Policy.
+pdf
+The shareholders can also raise
+concerns directly with Stock
+Exchange(s),
+SEBI
+(SCORES)
+and through Registrar & Share
+Transfer Agent.
+
+Employees
+and workers
+
+Yes
+RateGain’s Whistle Blower Policy
+serves as a comprehensive guide,
+outlining the procedure and
+channels for addressing grievances.
+Accessible to all, this policy provides
+transparency and ensures that
+concerns are handled effectively
+and responsibly.
+https://rategain.com/pdf/
+governance/Whistle-Blower-Policy.
+pdf
+RateGain’s
+detailed
+POSH
+(Prevention of Sexual Harassment)
+policy provides a secure mechanism
+to raise grievances around workplace
+sexual harassment, ensuring a safe
+and inclusive environment.
+Additionally,
+employees
+can
+raise
+complaints
+regarding
+operational
+aspects
+through
+the internal ticketing tool to the
+respective department.
+
+120
+
+RateGain Travel Technologies Ltd
+
+
+Statutory Reports
+
+Corporate Overview
+
+Stakeholder
+group from
+whom
+complaint is
+received
+
+Grievance Redressal
+Mechanism in Place (Yes/No)
+if Yes, then provide web-link
+for grievance redress policy
+
+Financial Statements
+
+FY 2022-23
+
+FY 2021-22
+
+Number of Number of Remarks Number of Number of Remarks
+complaints complaints
+complaints complaints
+filed during pending
+filed during pending
+the year
+resolution
+the year
+resolution
+at close of
+at close of
+the year
+the year
+
+Also,
+Leena
+AI
+effectively
+handles
+employees’
+feedback
+through
+an
+interactive
+and
+user-friendly chatbot interface.
+The advanced natural language
+processing capabilities categorize
+feedback accurately, providing
+valuable insights for data-driven
+decision-making. This fosters a
+culture of open communication
+and enables impactful changes
+to enhance employee satisfaction
+and productivity.
+Customers
+
+Yes
+
+35,168
+
+441
+
+See
+details
+shared
+under
+Principle 9,
+Question 3
+
+31,288
+
+267
+
+See
+details
+shared
+under
+Principle 9,
+Question 3
+
+Nil
+
+Nil
+
+NA
+
+Nil
+
+Nil
+
+NA
+
+RateGain’s multichannel approach
+ensures a harmonious handling of
+customer grievances by blending
+proactive and reactive measures
+seamlessly. Through frequent Net
+Promoter Score (NPS) outreach,
+the company gains valuable
+insights into customer concerns
+and challenges, showing an
+unwavering
+commitment
+to
+customer satisfaction.
+Additionally,
+RateGain’s
+dedicated
+feedback
+system
+captures
+complaints
+and
+feedback
+from
+customers,
+highlighting their dedication to
+continuous improvement and
+unparalleled service.
+Value Chain
+Partners
+
+Yes
+RateGain adopts a balanced
+approach, utilizing both proactive
+and
+reactive
+measures
+to
+understand and address supplier/
+partner grievances. Frequent NPS
+outreach enables the company
+to grasp their concerns and
+challenges, while a dedicated
+feedback system gathers any
+complaints from this group.
+
+Annual Report 2022-23
+
+121
+
+
+24. Overview of the entity’s material responsible business conduct issues
+	Please indicate material responsible business conduct and sustainability issues pertaining to environmental
+and social matters that present a risk or an opportunity to your business, rationale for identifying the same,
+approach to adapt or mitigate the risk along-with its financial implications, as per the following format
+S. No.
+
+Material issue
+identified
+
+Indicate
+Rationale for identifying
+whether risk
+the risk opportunity
+or opportunity
+(R/O)
+
+1.
+
+Data Security
+and CyberSecurity
+
+Risk
+
+Cyber-attacks pose a a)	Developing applications Negative
+significant
+threat
+for
+that address all known Implications
+RateGain’s
+operations
+vulnerabilities.
+and importantly, for the
+b)	Conduct extensive VAPT
+company’s
+customers
+(Vulnerability Assessment
+using RateGain products.
+and Penetration Testing)
+Such an exposure could
+of
+the
+applications
+lead
+to
+reputational
+before releasing them for
+loss and poor customer
+customer use.
+relationships.
+
+2.
+
+Regulatory
+Compliance
+
+Risk
+
+In
+the
+ESG a)	RateGain has a dedicated Negative
+in-house
+compliance Implications
+(Environmental,
+Social,
+team
+that
+manages
+and
+Governance)
+compliance globally.
+landscape
+in
+India,
+a multitude of new
+regulations
+and b)	
+RateGain also engages
+guidelines have been
+with specialist consultants
+introduced,
+alongside
+across the globe who
+updates
+to
+existing
+support the company
+ones, aiming to enhance
+in adhering to countrycompliance. As RateGain
+specific compliance and
+operates
+in
+multiple
+regulatory requirements.
+geographies,
+adhering
+to the ever-changing
+and
+numerous
+laws,
+regulations, and local
+statutes worldwide can
+be
+challenging.
+This
+complexity poses a risk
+of non-compliance in
+the regions of operation,
+underscoring
+the
+necessity for a proactive
+and robust approach
+to ensure adherence to
+the evolving regulatory
+landscape.
+
+122
+
+RateGain Travel Technologies Ltd
+
+In case of risk, approach to
+adapt or mitigate
+
+Financial
+implications
+of the risk or
+opportunity
+(Indicate positive
+or negative
+implications)
+
+
+Corporate Overview
+
+S. No.
+
+Material issue
+identified
+
+Indicate
+Rationale for identifying
+whether risk
+the risk opportunity
+or opportunity
+(R/O)
+
+3.
+
+Climate Change
+
+Risk &
+Opportunity
+
+Risk - Climate change
+risks
+are
+increasingly
+manifesting in RateGain’s
+business and its clients’
+businesses as strategic
+risks, physical risks and
+transitional
+(market
+and compliance) risks,
+which if not managed
+adequately, can affect
+the company’s operations
+and profitability.
+
+Statutory Reports
+
+Financial Statements
+
+In case of risk, approach to
+adapt or mitigate
+
+Financial
+implications
+of the risk or
+opportunity
+(Indicate positive
+or negative
+implications)
+
+Actively integrating ESG in the Negative
+Company’s business decisions and Positive
+and designing the Company’s Implications
+operations
+and
+business
+activities aligned with climate
+action.
+
+Opportunity - RateGain’s
+clients are from the travel
+and tourism industry,
+which
+is
+a
+carbonintensive business, by
+its very nature. With
+due
+consideration
+to
+this reality, the clients
+have already integrated
+climate actions in their
+strategic
+roadmaps
+in the near, medium
+and long-term. These
+roadmaps require them
+to revisit their operations
+and
+customer-facing
+offerings. RateGain can
+position itself as an ideal
+enabler for its clients as
+their trusted IT partner.
+4.
+
+Waste
+Management
+
+Risk
+
+Managing the E-waste is Collect and provide E-waste Negative
+an important component to
+a
+responsible
+waste Implications
+of
+RateGain’s
+waste management company
+management
+process.
+Disposing them in an
+environmental-friendly
+manner is considered
+critical for RateGain.
+
+5.
+
+Health and
+Safety
+
+Risk
+
+The health and safety of a)	Conduct
+awareness Negative
+the Company’s teams
+programs
+on
+mental Implications
+as well as their physical,
+health and well-being
+emotional, and mental
+b)	Carry
+out
+awareness
+well-being is critical to
+program on workplace
+keeping them motivated,
+safety
+driving their productivity,
+and influencing their c)	Conduct fire drills at
+retention.
+regular intervals
+
+6.
+
+Talent
+Acquisition
+and Retention
+
+Opportunity
+
+RateGain’s
+employees Not Applicable
+are the key contributors
+to value creation. It
+is essential to recruit
+qualified individuals as
+well as provide necessary
+training
+to
+upskill
+themselves to meet the
+clients’ requirements.
+
+Positive
+Implications
+
+Annual Report 2022-23
+
+123
+
+
+S. No.
+
+Material issue
+identified
+
+Indicate
+Rationale for identifying
+whether risk
+the risk opportunity
+or opportunity
+(R/O)
+
+7.
+
+Product
+Designing &
+Development
+
+Opportunity
+
+In line with the travel Not Applicable
+and tourism industry’s
+Net
+Zero
+transition
+commitments by 2050,
+the potential ability of
+RateGain’s
+products
+to enable its clients’
+interests in sustainability
+transitions will also be
+explored.
+
+Positive
+Implications
+
+8.
+
+Board Structure
+and Leadership
+
+Opportunity
+
+ESG holds a central Not Applicable
+position in RateGain’s
+strategy, with a strong
+emphasis on integrating it
+across the entire strategic
+roadmap.
+To
+ensure
+success, the company
+recognizes the vital role
+of strong leadership and
+board-level
+oversight.
+A well-defined plan of
+action, driven from the
+top, will be implemented
+to effectively propel ESG
+initiatives forward.
+
+Positive
+Implications
+
+9.
+
+Protection
+and energy
+conservation
+
+Opportunity
+
+The
+Company
+being Not Applicable
+SaaS solutions provider
+for
+the
+travel
+and
+hospitality industry, the
+business operation of the
+Company is not energyintensive. As a responsible
+corporate citizen, it makes
+conscious efforts towards
+energy
+management
+and conservation thereby
+reducing
+its
+energy
+consumption.
+
+Positive
+Implications
+
+10.
+
+CSR Activities
+
+Opportunity
+
+RateGain’s CSR approach Not Applicable
+is geared towards making
+a positive impact on
+environmental indicators
+while
+also
+creating
+meaningful
+social
+change. Through the
+Company’s CSR initiatives,
+it aims to contribute
+to
+environmental
+sustainability
+while
+simultaneously focusing
+on
+fostering
+social
+impact. By engaging with
+the community, RateGain
+has
+the
+opportunity
+to shape and improve
+livelihoods, making a
+tangible difference in the
+lives of those it serves.
+
+Positive
+Implications
+
+124
+
+RateGain Travel Technologies Ltd
+
+In case of risk, approach to
+adapt or mitigate
+
+Financial
+implications
+of the risk or
+opportunity
+(Indicate positive
+or negative
+implications)
+
+
+Statutory Reports
+
+Corporate Overview
+
+Financial Statements
+
+Section B: Management and Process Disclosures
+This section is Aimed at helping Businesses Demonstrate the Structures, Policies and Processes
+put in place towards adopting the NGRBC Principles and Core Elements.
+P1
+
+Businesses should conduct and govern themselves with integrity in a manner that is ethical,
+transparent and accountable
+
+P2
+
+Businesses should provide goods and services in a manner that is sustainable and safe
+
+P3
+
+Businesses should respect and promote the well-being of all employees, including those in
+their value chains
+
+P4
+
+Businesses should respect the interests of and be responsive towards all its stakeholders
+
+P5
+
+Businesses should respect and promote human rights
+
+P6
+
+Businesses should respect, protect and make efforts to restore the environment
+
+P7
+
+Businesses when engaging in influencing public and regulatory policy, should do so in a manner that
+is responsible and transparent
+
+P8
+
+Businesses should promote inclusive growth and equitable development
+
+P9
+
+Businesses should engage with and provide value to their consumers in a responsible manner
+
+Disclosure Questions
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+1a.	Whether your entity’s policy/policies
+cover each principle and its core
+elements of the NGRBCs.
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+1b.	Has the policy been approved by
+the Board?
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Policy and management processes
+
+1c.	Web Link of the Policies, if available
+
+RateGain has captured relevant policies against these principles,
+and published the same on its website. These policies (listed below)
+can be found at https://rategain.com/about-us/governance/
+•
+
+RateGain Familiarization Programme
+
+•
+
+Anti-corruption or anti-bribery policy
+
+•
+
+Code of Conduct for Board and Senior Management Personnel
+
+•
+
+Policy on Related Party Transactions
+
+•
+
+Policy on Board Diversity
+
+•
+
+Code for Independent Directors
+
+•
+
+CSR Policy
+
+•
+
+Whistleblower policy
+
+•
+
+Risk Management Policy
+
+•
+
+Anti-Competitive Conduct Policy
+
+Further, the company provides its Employees’ related Policies
+and HR policies, which are available to all employees through the
+Intranet platform.
+2.	Whether the entity has translated
+the policy into procedures. (Yes/No)
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+3.	Do the enlisted policies extend to
+your value chain partners? (Yes/No)
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+4.	Name
+of
+the
+national
+and RateGain is a Payment Cards Industry(PCI)-certified enterprise.
+international codes/ certifications The company is aiming to undergo industry-recognized
+/
+labels/
+standards
+(e.g. certification during the year on cybersecurity.
+Forest
+Stewardship
+Council,
+Fairtrade,
+Rainforest
+Alliance,
+Trustee) standards (e.g. SA 8000,
+OHSAS, ISO, BIS) adopted by your
+entity and mapped to each principle.
+
+Annual Report 2022-23
+
+125
+
+
+Disclosure Questions
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+5.	Specific commitments, goals and RateGain’s management has committed to integrating ESG
+targets set by the entity with defined principles across the enterprise. Leveraging past efforts, the
+timelines, if any.
+company aims to scale up its ESG agenda by engaging stakeholders
+consistently. Conducting an extensive Materiality Assessment,
+RateGain will build a robust ESG framework as the foundation for
+its future roadmap.
+6.	Performance of the entity against Considering that the company is in the planning and strategizing
+the specific commitments, goals phase, its performance against the targets set during the year
+and targets along-with reasons in should ideally be compared in the subsequent years.
+case the same are not met.
+Governance, leadership and oversight
+7.	Statement by director responsible Today, ESG is at the heart of the business across the industry.
+for the business responsibility report, RateGain has taken this into complete cognizance and decided to
+highlighting ESG related challenges, take bold steps in that direction. With growing investor interest in
+ESG practices and heightened attention from regulatory authorities,
+targets and achievements
+we are viewing ESG as a strategic imperative. Our global presence
+across markets like the US, Europe, Middle-East and others means
+that we are expected to support a diverse set of client expectations
+depending on geographical mandates.
+We are cognizant that the travel and tourism industry contributes
+significantly to global carbon footprint today. There are efforts
+underway at our clients’ end to reduce their overall footprint and
+we are aligned internally to support them along this journey.
+Within our operations, we are in the middle of our transformation
+into an efficient-enterprise by optimizing our IT practices and
+products. Considering our clients are marquee names in the
+industry and have global operations, we need to ensure that our
+projects are not disruptive, to say the least.
+Our commitment to employee welfare, across the RateGain
+enterprise, continues to remain strong. We will be enhancing this
+further with a holistic employee engagement plan, embedding
+facets of sustainability into the engagement experience.
+We have institutionalized governance mechanisms to ensure
+a rigorous and robust framework driving compliance, data
+management, ethical practices and stringent controls.
+Our implementation of RegTech system has only bolstered this
+further, ensuring a zero-slippage tolerance.
+During FY 2023-24, we will be executing a holistic materiality
+assessment to identify the material ESG topics for our internal
+and external stakeholders. We believe this year will lay the strong
+foundation for us to implement and scale our sustainability
+strategy. Our management is strongly committed to make ESG
+integral to our activities across the enterprise.
+8.	Details of the highest authority Mr. Bhanu Chopra (Chairman & Managing Director)
+responsible for implementation
+and oversight of the Business
+Responsibility policy (ies).
+
+126
+
+RateGain Travel Technologies Ltd
+
+
+Statutory Reports
+
+Corporate Overview
+
+Disclosure Questions
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+Financial Statements
+
+P6
+
+P7
+
+P8
+
+P9
+
+9.	Does the entity have a specified Mr. Bhanu Chopra, the Chairman & Managing Director of RateGain,
+Committee of the Board/ Director assumes the crucial role of decision-making on sustainability
+responsible for decision making matters. His involvement extends to being a Member of the
+on sustainability related issues? Stakeholder’s Relationship Committee (SRC) and Risk Management
+Committee (RMC), as well as holding the position of Chairman for
+(Yes/No). If yes, provide details.
+Corporate Social Responsibility (CSR). These Committees diligently
+adhere to industry best practices on governance and sustainability,
+effectively implementing key sustainability strategies and policies.
+Guided by a profound commitment to empowering clients,
+RateGain’s business plan centers around positively influencing
+people and communities while ensuring sustainable operations.
+The company envisions a future that fosters sustainability not only
+for itself but for everyone associated with it, a vision passionately
+pursued under Mr. Bhanu Chopra’s leadership.
+10. Details of Review of NGRBCs by the Company:
+Subject for Review
+
+Frequency (Annually/ Half yearly/
+Quarterly/ Any other - please specify)
+
+Indicate whether review
+was undertaken
+by Director / Committee of the Board /
+Any other Committee
+
+P1 P2 P3 P4 P5 P6 P7 P8 P9 P1 P2 P3 P4 P5 P6 P7 P8 P9
+Performance against RateGain adheres to a stringent governance practice that includes periodic
+above policies and assessments to evaluate performance against all policies. These assessments help
+the company gauge its alignment with the established principles. Subsequent to the
+follow up action
+evaluations, proactive follow-up actions are taken to address any areas of improvement,
+ensuring continual alignment with the set standards and principles.
+Compliance with
+statutory requirements
+of relevance to the
+principles, and,
+rectification of any
+non-compliances
+
+The Company places paramount importance on compliance, treating it as the
+cornerstone of its operations. Adhering to a profound commitment to its guiding
+principles, RateGain ensures unwavering adherence to all relevant statutory
+requirements. This diligent approach stands as a testament to the company’s
+unwavering dedication to upholding ethical standards and regulatory obligations,
+fostering trust and confidence among stakeholders.
+
+11.	Has the entity carried out independent assessment/ evaluation of the working of its policies by an
+external agency? (Yes/ No) If yes, provide the name of the agency.
+	RateGain has not undergone external agency assessments of its policies thus far. However, in response to
+the recently announced SEBI mandate requiring third-party assurance of the Business Responsibility and
+Sustainability Reporting (BRSR) Core, the company is proactively preparing itself for such assessments
+and evaluations. This proactive approach highlights RateGain’s commitment to transparency and
+accountability, ensuring its alignment with the evolving regulatory landscape and industry best practices.
+12. If answer to question (1) above is “No” i.e. not all Principles are covered by a policy, reasons to be stated:
+Question
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+Annual Report 2022-23
+
+127
+
+The entity does not consider the Principles material to its
+business (Yes/No)
+The entity is not at a stage where it is in a position to formulate
+and implement the policies on specified principles (Yes/No)
+The entity does not have the financial or/human and technical
+resources available for the task (Yes/No)
+
+NA
+
+It is planned to be done in the next financial year (Yes/No)
+Any other reason (please specify)
+
+
+Section C : Principle wise Performance Disclosure
+This section is aimed at helping entities demonstrate their performance in integrating the Principles and
+Core Elements with key processes and decisions. The information sought is categorized as “Essential” and
+Leadership”. While the essential indicators are expected to be disclosed by every entity that is mandated to
+file this report, the leadership indicators may be voluntarily disclosed by entities which aspire to progress to a
+higher level in their quest to be socially, environmentally and ethically responsible.
+
+PRINCIPLE 1
+Businesses should conduct and govern themselves with integrity, and in a manner
+that is Ethical, Transparent and Accountable.
+ESSENTIAL INDICATORS
+1.	Percentage coverage by training and awareness programmes on any of the Principles during the
+financial year:
+Since RateGain does not staff any workers, the section below provides details only for its employees.
+Segment
+
+Board of Directors
+
+Total number
+of training and
+awareness
+programmes held
+
+Topics / principles covered under
+the training and its impact
+
+Percentage
+of persons
+in respective
+category covered
+by the awareness
+programmes
+
+4
+
+As part of its commitment to continuous improvement
+and effective governance, RateGain conducts regular
+training sessions for its directors. These sessions cover
+various crucial aspects, including business models, risk
+minimization procedures, compliance management,
+recent trends in technology, changes in the domestic
+and overseas industry scenario, and the Company’s
+business performance. The objective is to ensure that
+all directors are well-informed and aligned with the
+organization’s strategies and goals.
+
+100%
+
+Furthermore, to maintain legal compliance and
+keep the directors updated on regulatory changes,
+RateGain organizes presentations on significant
+amendments in Corporate and other allied laws. By
+equipping its directors with up-to-date knowledge,
+RateGain ensures a well-prepared leadership team
+that can navigate the evolving business landscape
+effectively, making informed decisions that contribute
+to the Company’s continued success.
+Key Managerial
+Personnel
+
+4
+
+RateGain conducts regular training for Key Managerial
+Personnel(s) (KMPs) on various aspects, including
+business models, risk minimization, compliance,
+technology trends, industry changes, and business
+performance.
+Presentations
+on
+significant
+amendments in Corporate and allied laws keep them
+updated on legal changes and governance standards.
+
+100%
+
+Employees other
+than BoD and
+KMPs
+
+61
+
+During induction all new employees are trained on
+various policies like Whistleblower Policy, Prevention
+of Sexual Harassment of Women at workplace (POSH)
+etc. Further, Company keeps on organizing session(s)
+on Autism Awareness, Breast Cancer Awareness,
+CSR Activities, Financial Awareness, Health & Safety,
+POSH Product Awareness, Training Stakeholder
+Management, Thalassemia Awareness, etc
+
+100%
+
+Note: The Company does not employ or engage with ‘worker’, as defined in the guidance note on BRSR, issued by SEBI
+128
+
+RateGain Travel Technologies Ltd
+
+
+Statutory Reports
+
+Corporate Overview
+
+Financial Statements
+
+2.	Details of fines / penalties /punishment/ award/ compounding fees/ settlement amount paid in
+proceedings (by the entity or by directors / KMPs) with regulators/ law enforcement agencies/ judicial
+institutions, in the financial year, in the following format (Note: the entity shall make disclosures
+on the basis of materiality as specified in Regulation 30 of SEBI (Listing Obligations and Disclosure
+Obligations) Regulations, 2015 and as disclosed on the entity’s website):
+Monetary
+NGRBC
+Principle
+
+Name of the regulatory/
+enforcement agencies/
+judicial institutions
+
+Amount
+(In INR)
+
+Brief of
+the Case
+
+Has an appeal
+been preferred?
+(Yes/No)
+
+Penalty/ Fine
+Settlement
+
+Nil
+
+Compounding fee
+Non-Monetary
+NGRBC
+Principle
+
+Name of the regulatory/
+enforcement agencies/ judicial
+institutions
+
+Imprisonment
+
+Brief of
+the Case
+
+Has an appeal
+been preferred?
+(Yes/No)
+
+Nil
+
+Punishment
+
+3.	Of the instances disclosed in Question 2 above, details of the Appeal/ Revision preferred in cases
+where monetary or non-monetary action has been appealed.
+Case Details
+
+Name of the regulatory/ enforcement agencies/ judicial institutions
+Not Applicable
+
+4.	Does the entity have an anti-corruption or anti-bribery policy? If yes, provide details in brief and if
+available, provide a web-link to the policy.
+	Yes, the Company strictly adheres to its anti-corruption and anti-bribery policy. As per this policy, neither
+the company nor its employees shall engage in any illegal payments, gifts, or benefits to gain business
+advantages. The company is dedicated to promoting fair, ethical, and transparent business conduct in all
+its operations. Effective systems are in place to counter bribery, ensuring compliance with all relevant laws,
+both domestic and foreign. This commitment extends to preventing, deterring, and detecting any corrupt
+business practices, whether involving public or private sector officials, customers, or suppliers. The company
+upholds professionalism, fairness, and integrity in all its business dealings worldwide. The policy is available
+on the company website at https://rategain.com/pdf/governance/Anti-Bribery.pdf.
+5.	Number of Directors/KMPs/employees/workers against whom disciplinary action was taken by any
+law enforcement agency for the charges of bribery/ corruption:
+
+Directors
+KMPs
+Employees
+
+FY 2022-23
+Nil
+Nil
+Nil
+
+FY 2021-22
+Nil
+Nil
+Nil
+
+Note: The Company does not employ or engage with ‘worker’, as defined in the guidance note on BRSR, issued by SEBI
+
+6.
+
+Details of complaints with regard to conflict of interest:
+FY 2022-23
+Number
+Remarks
+Number of complaints received in relation to issues of
+Conflict of Interest of the Directors
+Number of complaints received in relation to issues of
+Conflict of Interest of the KMPs
+
+FY 2021-22
+Number
+Remarks
+
+Nil
+
+NA
+
+Nil
+
+NA
+
+Nil
+
+NA
+
+Nil
+
+NA
+
+Annual Report 2022-23
+
+129
+
+

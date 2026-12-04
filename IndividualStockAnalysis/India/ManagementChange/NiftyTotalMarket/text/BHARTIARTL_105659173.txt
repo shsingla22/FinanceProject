@@ -1,0 +1,4331 @@
+bharti
+October 31, 2023
+National Stock Exchange of India Limited
+Exchange Plaza, C-1 Block G
+Sandra Kurla Complex, Sandra (E)
+Mumbai -400051 , India
+Symbol: BHARTIARTL/ AIRTELPP
+BSE Limited
+Phiroze Jeejeebhoy Towe rs
+Dalal Street, Mumbai - 400001 , India
+Scrip Code: 532454/ 890157
+Sub: Quarterly report for the second quarter (02) ended September 30, 2023
+
+Dear Sir/ Madam,
+Pursuant to Regulation 30 and other appl icable provisions of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, we are enclosing herewith the quarterly
+report for the second quarter (Q2) ended September 30, 2023 being released by the
+Company.
+Kindly take the same on record.
+Thanking you ,
+Sincerely yours,
+For Bharti Airtel
+
+Lil:,
+
+~ Rohit Kris an Puri
+
+Dy. Company Secretary & Compliance Officer
+
+Bharti Airtel Limited
+(a Bharti Enlerprise)
+Regd. Office: Airtel Genier, Plot No. 16, Udyog Vlhar, Phase-IV, Gurugram- 122015, India
+Corporate Office: Bharti Crescent, 1, Nelson Mandela Road, Vas,m1 Kunj, Phase II, New Del/11 •1 10 070, India
+T. : 4•91-124-4222222, F.: +91- 124-4248063, Email Id: compllance.ofITcer@bharti.in, www.airtel.in
+CIN: L74899HR1995PLC095967
+
+
+
+Supplemental Disclosures
+Safe Harbor: - Some information in this report may contain forward-looking
+statements. We have based these forward-looking statements on our current
+beliefs, expectations and intentions as to facts, actions and events that will or
+may occur in the future. Such statements generally are identified by forwardlooking words such as “believe,” “plan,” “anticipate,” “continue,” “estimate,”
+“expect,” “may,” “will” or other similar words.
+A forward-looking statement may include a statement of the assumptions or
+basis underlying the forward-looking statement. We have chosen these
+assumptions or basis in good faith, and we believe that they are reasonable
+in all material respects. However, we caution you that forward-looking
+statements and assumed facts or basis almost always vary from actual results,
+and the differences between the results implied by the forward-looking
+statements and assumed facts or basis and actual results can be material,
+depending on the circumstances. You should also keep in mind that any
+forward-looking statement made by us in this report or elsewhere speaks only
+as of the date on which we made it. New risks and uncertainties come up from
+time to time, and it is impossible for us to predict these events or how they
+may affect us. We have no duty to, and do not intend to, update or revise the
+forward-looking statements in this report after the date hereof. In light of these
+risks and uncertainties, any forward-looking statement made in this report or
+elsewhere may or may not occur and has to be understood and read along
+with this supplemental disclosure.
+General Risk: - Investment in equity and equity related securities involve a
+degree of risk and investors should not invest any funds in this Company
+without necessary diligence and relying on their own examination of Bharti
+Airtel, along with the equity investment risk which doesn't guarantee capital
+protection.
+Convenience translation: - We publish our financial statements in Indian
+Rupees. All references herein to “Indian Rupees” and “Rs” are to Indian
+Rupees and all references herein to “US dollars” and “US$” are to United
+States dollars. Translation of income statement items have been made from
+Indian Rupees to United States dollars (unless otherwise indicated) using the
+respective quarter average rate. Translation of Statement of financial position
+items have been made from Indian Rupees to United States dollars (unless
+otherwise indicated) using the closing rate. The rates announced by the
+Reserve Bank of India are being used as the Reference rate for respective
+translations. All amounts translated into United States dollars as described
+above are provided solely for the convenience of the reader, and no
+representation is made that the Indian Rupees or United States dollar amounts
+referred to herein could have been or could be converted into United States
+dollars or Indian Rupees respectively, as the case may be, at any particular
+rate, the above rates or at all. Any discrepancies in any table between totals
+and sums of the amounts listed are due to rounding off.
+Functional Translation: - Africa financials reported in the quarterly report are
+in its functional currency i.e. US$ (Refer “Section 10 Key Accounting Policies
+as per Ind-AS”). South Asia financials reported in the quarterly report are in its
+presentation currency i.e. Rs.
+Use of Certain Non-GAAP measures: - This result announcement contains
+certain information on the Company’s results of operations and cash flows that
+have been derived from amounts calculated in accordance with Indian
+Accounting Standards (Ind-AS), but are not in themselves Ind-AS measures.
+They should not be viewed in isolation as alternatives to the equivalent IndAS measures and should be read in conjunction with the equivalent Ind-AS
+measures.
+Further, disclosures are also provided under “7.3 Use of Non - GAAP
+Financial Information” on page 34
+Others: In this report, the terms “we”, “us”, “our”, “Bharti”, or “the Company”,
+unless otherwise specified or the context otherwise implies, refer to Bharti
+Airtel Limited (“Bharti Airtel”) and its subsidiaries, Bharti Airtel Services
+Limited, Bharti Hexacom Limited, Bharti Telemedia Limited, Airtel Limited
+(Incorporated w.e.f. March 16, 2021), Nxtra Data Limited, Airtel Digital Limited
+(formerly known as Wynk Limited), Indo Teleports Limited (formerly known as
+Bharti Teleports Limited), OneWeb Telecommunications India Private Limtied
+(Acquired w.e.f. April 13, 2021), Bharti Airtel (France) SAS, Bharti Airtel (Hong
+Kong) Limited, Bharti Airtel (Japan) Private Limited, Bharti Airtel (UK) Limited
+, Bharti Airtel (USA) Limited, Bharti Airtel International (Mauritius) Limited ,
+Bharti Airtel International (Netherlands) B.V., Bharti Airtel Lanka (Private)
+Limited, Bharti International (Singapore) Pte Ltd , Network i2i Limited., Airtel
+(Seychelles) Limited, Airtel Congo S.A, Airtel Gabon S.A., Airtel Madagascar
+S.A., Airtel Malawi plc, Airtel Mobile Commerce B.V., Airtel Mobile Commerce
+
+Holdings B.V., Airtel Mobile Commerce (Kenya) Limited, Airtel Mobile
+Commerce Limited, Airtel Mobile Commerce Madagascar S.A., Airtel Mobile
+Commerce (Rwanda) Limited, Airtel Mobile Commerce (Seychelles) Limited,
+Airtel Mobile Commerce Tanzania Limited, Airtel Mobile Commerce Tchad
+S.A, Airtel Mobile Commerce Uganda Limited, Airtel Mobile Commerce
+Zambia Limited , Airtel Money (RDC) S.A., Airtel Money Niger S.A., Airtel
+Money S.A. , Airtel Networks Kenya Limited, Airtel Networks Limited, Airtel
+Networks Zambia plc, Airtel Rwanda Limited, Airtel Tanzania plc, Airtel Tchad
+S.A., Airtel Uganda Limited, Bharti Airtel Africa B.V., Bharti Airtel Chad
+Holdings B.V. , Bharti Airtel Congo Holdings B.V., Bharti Airtel Developers
+Forum Limited, Bharti Airtel Gabon Holdings B.V. , Bharti Airtel Kenya B.V.,
+Bharti Airtel Kenya Holdings B.V., Bharti Airtel Madagascar Holdings B.V. ,
+Bharti Airtel Malawi Holdings B.V. , Bharti Airtel Mali Holdings B.V., Bharti
+Airtel Niger Holdings B.V. , Bharti Airtel Nigeria B.V. , Bharti Airtel Nigeria
+Holdings II B.V. , Bharti Airtel RDC Holdings B.V. , Bharti Airtel Services B.V.
+, Bharti Airtel Tanzania B.V., Bharti Airtel Uganda Holdings B.V., Bharti Airtel
+Zambia Holdings B.V., Celtel (Mauritius) Holdings Limited, Airtel Congo (RDC)
+S.A., Celtel Niger S.A., Channel Sea Management Company (Mauritius)
+Limited, Congo RDC Towers S.A., Indian Ocean Telecom Limited,
+Madagascar Towers S.A., Malawi Towers Limited, Mobile Commerce Congo
+S.A., Montana International, Partnership Investments S.a.r.l, Société
+Malgache de Téléphone Cellulaire S.A., Bharti Airtel Rwanda Holdings Limited
+, Airtel Money Transfer Limited, Airtel Money Tanzania Limited , Airtel Mobile
+Commerce (Nigeria) Limited , Bharti Airtel International (Mauritius)
+Investments Limited , Airtel Africa Mauritius Limited, Bharti Airtel Holding
+(Mauritius) Limited, Bharti Airtel Overseas (Mauritius) Limited, Airtel Africa Plc,
+Airtel Mobile Commerce Nigeria B.V., Bharti Airtel Employees Welfare Trust,
+Airtel Mobile Commerce (Seychelles) B.V. , Airtel Mobile Commerce Congo
+B.V., Airtel Mobile Commerce Kenya B.V., Airtel Mobile Commerce
+Madagascar B.V., Airtel Mobile Commerce Malawi B.V. , Airtel Mobile
+Commerce Rwanda B.V. , Airtel Mobile Commerce Tchad B.V., Airtel Mobile
+Commerce Uganda B.V. , Airtel Mobile Commerce Zambia B.V., Airtel
+International LLP , Network I2I (Kenya) Limited ((incorporated w.e.f. July 3,
+2019), Airtel Money Trust, Airtel Mobile Commerce DRC B.V. Airtel Mobile
+Commerce Gabon B.V., Airtel Mobile Commerce Niger B.V., Airtel Money
+Kenya Limited, Network I2I (UK) Limited (incorporated w.e.f. May 19, 2020),
+The Airtel Africa Employee Benefit Trust (May 14, 2020), Airtel Money Trust,
+Airtel Digital Services Holdings B.V. (incorporated on November 12, 2020),
+Airtel Africa Services (UK) Limited (incorporated on 2 November 2020), Airtel
+Mobile Commerce Services Limited (incorporated on 24 March 2021), Airtel
+Africa Telesonic Holdings B.V. (incorporated on 29 June 2021) and Airtel
+Africa Telesonic B.V. (incorporated on 29 June 2021), SmartCash Payment
+Service Bank Limited (incorporated on November 30, 2021), Airtel Africa
+Telesonic Holdings Limited (incorporated on Oct 6, 2021), Airtel Africa
+Telesonic Limited (incorporated on Oct 6, 2021), Airtel Congo Telesonic
+Holdings (UK) Limited, Airtel DRC Telesonic Holdings (UK) Limited , Airtel
+Gabon Telesonic Holdings (UK) Limited , Airtel Kenya Telesonic Holdings
+(UK) Limited , Airtel Madagascar Telesonic Holdings (UK) Limited, Airtel (M)
+Telesonic Holdings (UK) Limited , Airtel Niger Telesonic Holdings (UK) Limited
+, Airtel Nigeria Telesonic Holdings (UK) Limited, Airtel Rwanda Telesonic
+Holdings (UK) Limited , Airtel Seychelles Telesonic Holdings (UK) Limited ,
+Airtel Tanzania Telesonic Holdings (UK) Limited, Airtel Uganda Telesonic
+Holdings (UK) Limited , Airtel Zambia Telesonic Holdings (UK) Limited , Airtel
+Tchad Telesonic Holdings (UK) Limited, Airtel (M) Telesonic Limited, Airtel
+Kenya Telesonic Limited, Airtel Nigeria Telesonic Limited, Airtel Rwanda
+Telesonic Limited, Airtel Telesonic Uganda Limited, Airtel Zambia Telesonic
+Limited, Airtel (Seychelles) Telesonic Limited, Nxtra Africa Data Holdings
+Limited, Nxtra Congo Data Holdings (UK) Limited, Nxtra DRC Data Holdings
+(UK) Limited, Nxtra Gabon Data Holdings (UK) Limited, Nxtra Kenya Data
+Holdings (UK) Limited, Airtel Mobile Commerce Tanzania B.V., Nxtra Nigeria
+Data Holdings (UK) Limited, Airtel Congo RDC Telesonic S.A.U., Nxtra Africa
+Data (Nigeria) Limited, MAWEZI RDC S.A., HUGHES GLOBAL EDUCATION
+INDIA PRIVATE LIMITED, HCIL COMTEL PRIVATE LIMITED, Airtel Gabon
+Telesonic S.A., Nxtra Africa Data (Kenya) Limited, Airtel Money Trust Fund ,
+The Registered Trustees of Airtel Money Trust Fund.
+Disclaimer: - This communication does not constitute an offer of securities for
+sale in the United States. Securities may not be sold in the United States
+absent registration or an exemption from registration under the U.S. Securities
+Act of 1933, as amended. Any public offering of securities to be made in the
+United States will be made by means of a prospectus and will contain detailed
+information about the Company and its management, as well as financial
+statements.
+
+Page 1 of 59
+
+
+TABLE OF CONTENTS
+Section 1
+
+Bharti Airtel – Performance at a glance
+
+3
+
+Section 2
+
+Bharti Airtel - An Introduction
+
+6
+
+Section 3
+
+Financial Highlights as per Ind-AS
+
+3.1
+
+Consolidated - Summary of Consolidated Financial Statements
+
+7
+
+3.2
+
+Region wise - Summary of Statement of Operations
+
+9
+
+3.3
+
+Segment wise - Summary of Statement of Operations
+
+12
+
+3.4
+
+Region wise & Segment wise - Investment & Contribution
+
+15
+
+Section 4
+
+Operating Highlights
+
+17
+
+Section 5
+
+Management Discussion & Analysis
+
+20
+
+5.1
+
+India & SA
+
+20
+
+5.2
+
+Africa
+
+21
+
+5.3
+
+Share of Associates / Joint Ventures
+
+22
+
+5.4
+
+Result of Operation
+
+23
+
+5.5
+
+Three Line Graph
+
+26
+
+Section 6
+
+Stock Market Highlights
+
+27
+
+Section 7
+
+Detailed Financial and Related Information
+
+29
+
+Section 8
+
+Region wise Cost Schedules
+
+35
+
+Section 9
+
+Trends and Ratio Analysis
+
+38
+
+Section 10
+
+Key Accounting Policies as per Ind-AS
+
+50
+
+Section 11
+
+Glossary
+
+55
+
+Page 2 of 59
+
+
+SECTION 1
+PERFORMANCE AT A GLANCE
+Consolidated
+Particulars
+
+Unit
+
+Full Year Ended
+2021
+
+2022
+
+Quarter Ended
+2023
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Operating Highlights
+Total Customer Base
+
+000’s
+
+469,864
+
+489,729
+
+518,446
+
+501,495
+
+510,801
+
+518,446
+
+528,970
+
+540,161
+
+Total Minutes on Netw ork
+
+Mn Min
+
+3,963,458
+
+4,515,214
+
+4,818,734
+
+1,180,202
+
+1,203,481
+
+1,244,566
+
+1,275,407
+
+1,280,559
+
+Netw ork Tow ers
+
+Nos
+
+244,504
+
+268,848
+
+309,054
+
+286,570
+
+295,779
+
+309,054
+
+318,888
+
+330,907
+
+Total Employees
+
+Nos
+
+18,017
+
+18,817
+
+21,575
+
+20,882
+
+21,320
+
+21,575
+
+21,723
+
+22,178
+
+No. of countries of operation
+
+Nos
+
+18
+
+17
+
+17
+
+17
+
+17
+
+17
+
+17
+
+17
+
+Population Covered
+
+Bn
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+Total revenues
+
+Rs Mn
+
+1,006,158
+
+1,165,469
+
+1,391,448
+
+345,268
+
+358,044
+
+360,090
+
+374,400
+
+370,438
+
+EBITDA
+
+Rs Mn
+
+461,387
+
+581,103
+
+717,330
+
+177,212
+
+186,007
+
+188,067
+
+197,461
+
+196,650
+
+EBIT
+
+Rs Mn
+
+166,177
+
+248,531
+
+352,229
+
+87,622
+
+92,599
+
+93,874
+
+100,790
+
+99,294
+
+Cash profit from operations before
+Derivative & Exchange Fluctuations
+
+Rs Mn
+
+315,852
+
+423,645
+
+553,596
+
+136,683
+
+144,366
+
+145,319
+
+152,595
+
+152,374
+
+Profit before tax
+
+Rs Mn
+
+22,586
+
+107,845
+
+172,305
+
+42,653
+
+43,591
+
+50,140
+
+52,692
+
+55,100
+
+Net income
+
+Rs Mn
+
+(150,835)
+
+42,549
+
+83,459
+
+21,452
+
+15,882
+
+30,056
+
+16,125
+
+13,407
+
+Capex
+
+Rs Mn
+
+241,685
+
+256,616
+
+341,947
+
+70,469
+
+93,136
+
+114,360
+
+104,858
+
+92,061
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+Rs Mn
+
+219,702
+
+324,487
+
+375,384
+
+106,742
+
+92,872
+
+73,707
+
+92,603
+
+104,589
+
+Net Debt
+
+Rs Mn
+
+1,485,076
+
+1,603,073
+
+2,131,264
+
+2,096,419
+
+2,097,311
+
+2,131,264
+
+2,077,290
+
+2,070,158
+
+Shareholder's Equity
+
+Rs Mn
+
+589,527
+
+665,543
+
+775,629
+
+728,530
+
+741,199
+
+775,629
+
+768,667
+
+774,843
+
+Total Revenue 1
+
+US$ Mn
+
+13,538
+
+15,673
+
+17,313
+
+4,322
+
+4,358
+
+4,377
+
+4,557
+
+4,491
+
+EBITDA 1
+
+US$ Mn
+
+6,208
+
+7,815
+
+8,925
+
+2,218
+
+2,264
+
+2,286
+
+2,403
+
+2,384
+
+EBIT 1
+
+US$ Mn
+
+2,236
+
+3,342
+
+4,383
+
+1,097
+
+1,127
+
+1,141
+
+1,227
+
+1,204
+
+US$ Mn
+
+4,250
+
+5,697
+
+6,888
+
+1,711
+
+1,757
+
+1,766
+
+1,857
+
+1,847
+668
+
+Consolidated Financials (Rs Mn)
+
+Consolidated Financials (US$ Mn)
+
+Cash profit from operations before
+Derivative & Exchange Fluctuations 1
+Profit before Tax
+
+1
+
+US$ Mn
+
+304
+
+1,450
+
+2,144
+
+534
+
+531
+
+609
+
+641
+
+Net income 1
+
+US$ Mn
+
+(2,029)
+
+572
+
+1,038
+
+269
+
+193
+
+365
+
+196
+
+163
+
+Capex 1
+
+US$ Mn
+
+3,252
+
+3,451
+
+4,255
+
+882
+
+1,134
+
+1,390
+
+1,276
+
+1,116
+
+Operating Free Cash Flow (EBITDA - Capex) US$ Mn
+
+2,956
+
+4,364
+
+4,671
+
+1,336
+
+1,130
+
+896
+
+1,127
+
+1,268
+
+Net Debt 2
+
+US$ Mn
+
+20,237
+
+21,117
+
+25,896
+
+25,608
+
+25,335
+
+25,896
+
+25,322
+
+24,918
+
+Shareholder's Equity 2
+
+US$ Mn
+
+8,033
+
+8,767
+
+9,424
+
+8,899
+
+8,953
+
+9,424
+
+9,370
+
+9,327
+
+EBITDA Margin
+
+%
+
+45.9%
+
+49.9%
+
+51.6%
+
+51.3%
+
+52.0%
+
+52.2%
+
+52.7%
+
+53.1%
+
+EBIT Margin
+
+%
+
+16.5%
+
+21.3%
+
+25.3%
+
+25.4%
+
+25.9%
+
+26.1%
+
+26.9%
+
+26.8%
+
+Net Profit Margin
+
+%
+
+-15.0%
+
+3.7%
+
+6.0%
+
+6.2%
+
+4.4%
+
+8.3%
+
+4.3%
+
+3.6%
+
+Net Debt to Funded Equity Ratio
+
+Times
+
+2.52
+
+2.41
+
+2.75
+
+2.88
+
+2.83
+
+2.75
+
+2.70
+
+2.67
+
+Net Debt to EBITDA (Annualised)
+
+Times
+
+3.22
+
+2.76
+
+2.97
+
+2.96
+
+2.82
+
+2.83
+
+2.63
+
+2.63
+
+Interest Coverage ratio
+
+Times
+
+3.62
+
+4.36
+
+5.01
+
+5.06
+
+4.97
+
+5.04
+
+4.98
+
+5.04
+
+Return on Shareholder's Equity (Post Tax)
+
+%
+
+-22.2%
+
+6.8%
+
+11.6%
+
+9.3%
+
+10.0%
+
+11.0%
+
+10.8%
+
+9.8%
+
+Return on Shareholder's Equity (Pre Tax)
+
+%
+
+-4.8%
+
+14.4%
+
+16.7%
+
+15.9%
+
+16.4%
+
+15.9%
+
+14.1%
+
+14.0%
+
+Return on Capital employed (Annualised)
+
+%
+
+7.4%
+
+10.3%
+
+12.3%
+
+12.3%
+
+11.9%
+
+11.9%
+
+12.8%
+
+12.8%
+
+Market Capitalization
+
+Rs Bn
+
+2,841
+
+4,303
+
+4,320
+
+4,607
+
+4,659
+
+4,320
+
+5,092
+
+5,402
+
+Market Capitalization
+
+US$ Bn
+
+38.7
+
+56.7
+
+52.5
+
+56.3
+
+56.3
+
+52.5
+
+62.1
+
+65.0
+
+Enterprise Value
+
+Rs Bn
+
+4,326
+
+5,906
+
+6,451
+
+6,704
+
+6,756
+
+6,451
+
+7,169
+
+7,472
+
+EV / EBITDA
+
+Times
+
+9.38
+
+10.16
+
+8.99
+
+9.46
+
+9.08
+
+8.58
+
+9.08
+
+9.50
+
+PE Ratio
+
+Times
+
+(18.71)
+
+95.33
+
+48.92
+
+65.80
+
+59.82
+
+48.92
+
+57.79
+
+67.66
+
+Key Ratios
+
+Valuation Indicators
+
+Note 1: Average exchange rates used for Rupee conversion to US$ is (a) Rs 74.32 for the financial year ended March 31, 2021 (b) Rs 74.36 for the financial year ended March 31, 2022
+(c) Rs 80.37 for the financial year ended March 31, 2023 (d) Rs 79.88 for the quarter ended September 30, 2022 (e) Rs 82.16 for the quarter ended December 31, 2022 (f) Rs 82.28 for
+the quarter ended March 31, 2023 (g) Rs 82.16 for the quarter ended June 30, 2023 (h) Rs 82.49 for the quarter ended September 30, 2023 based on the RBI Reference rate.
+Note 2: Closing exchange rates used for Rupee conversion to US$ is (a) Rs 73.39 for the financial year ended March 31, 2021 (b) Rs 75.92 for the financial year ended March 31, 2022 (c)
+Rs 82.30 for the financial year ended March 31, 2023 (d) Rs 81.87 for the quarter ended September 30 ,2022 (e) Rs 82.78 for the quarter ended December 31 ,2022 (f) Rs 82.30 for the
+quarter ended March 31 ,2023 (g) Rs 82.04 for the quarter ended June 30 ,2023 (h) Rs 83.08 for the quarter ended September 30 ,2023 being the RBI Reference rate.
+Note 3: All financial and non-financial information excludes the consolidation impact of erstwhile Bharti Infratel Ltd. (now, Indus Towers Ltd.)
+
+Page 3 of 59
+
+
+India SA
+Particulars
+
+Unit
+
+Full Year Ended
+2021
+
+2022
+
+Quarter Ended
+2023
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Operating Highlights
+Total Customer Base
+
+000’s
+
+351,672
+
+361,301
+
+378,398
+
+366,835
+
+372,299
+
+378,398
+
+385,867
+
+392,495
+
+Total Minutes on Netw ork
+
+Mn Min
+
+3,640,577
+
+4,136,547
+
+4,379,611
+
+1,071,200
+
+1,089,629
+
+1,131,510
+
+1,155,743
+
+1,154,816
+
+Netw ork Tow ers
+
+Nos
+
+219,136
+
+240,051
+
+277,508
+
+256,421
+
+265,046
+
+277,508
+
+286,662
+
+297,763
+
+Total Employees
+
+Nos
+
+14,491
+
+15,060
+
+17,575
+
+16,978
+
+17,390
+
+17,575
+
+17,651
+
+18,097
+
+No. of countries of operation
+
+Nos
+
+4
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+Total revenues
+
+Rs Mn
+
+726,980
+
+824,877
+
+981,192
+
+243,930
+
+250,301
+
+253,207
+
+264,568
+
+270,772
+
+EBITDA
+
+Rs Mn
+
+328,410
+
+409,117
+
+510,052
+
+125,915
+
+131,540
+
+133,888
+
+141,430
+
+145,492
+
+EBIT
+
+Rs Mn
+
+84,222
+
+132,030
+
+210,976
+
+51,908
+
+55,925
+
+57,770
+
+62,873
+
+64,396
+
+Cash profit from operations before
+Derivative & Exchange Fluctuations
+
+Rs Mn
+
+214,015
+
+281,655
+
+386,081
+
+92,905
+
+101,609
+
+100,482
+
+105,691
+
+115,525
+
+Profit before tax
+
+Rs Mn
+
+(15,266)
+
+22,260
+
+80,700
+
+16,321
+
+21,265
+
+31,097
+
+32,941
+
+38,666
+
+Net income
+
+Rs Mn
+
+(151,773)
+
+18,450
+
+50,038
+
+10,292
+
+10,020
+
+21,359
+
+22,650
+
+11,867
+
+Capex
+
+Rs Mn
+
+196,256
+
+207,725
+
+281,547
+
+56,970
+
+81,058
+
+90,417
+
+93,355
+
+77,873
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+Rs Mn
+
+132,154
+
+201,391
+
+228,505
+
+68,946
+
+50,482
+
+43,470
+
+48,075
+
+67,619
+
+Net Debt
+
+Rs Mn
+
+1,226,050
+
+1,370,589
+
+1,841,125
+
+1,828,076
+
+1,797,629
+
+1,841,125
+
+1,804,835
+
+1,793,825
+
+Shareholder's Equity
+
+Rs Mn
+
+617,915
+
+679,259
+
+774,900
+
+733,096
+
+742,269
+
+774,900
+
+792,422
+
+801,548
+
+Total Revenue 1
+
+US$ Mn
+
+9,781
+
+11,093
+
+12,208
+
+3,054
+
+3,047
+
+3,077
+
+3,220
+
+3,283
+
+EBITDA 1
+
+US$ Mn
+
+4,419
+
+5,502
+
+6,346
+
+1,576
+
+1,601
+
+1,627
+
+1,721
+
+1,764
+
+EBIT 1
+
+US$ Mn
+
+1,133
+
+1,776
+
+2,625
+
+650
+
+681
+
+702
+
+765
+
+781
+
+US$ Mn
+
+2,880
+
+3,788
+
+4,804
+
+1,163
+
+1,237
+
+1,221
+
+1,286
+
+1,401
+
+India SA Financials (Rs Mn)
+
+India SA Financials (US$ Mn)
+
+Cash profit from operations before
+Derivative & Exchange Fluctuations 1
+1
+
+US$ Mn
+
+(205)
+
+299
+
+1,004
+
+204
+
+259
+
+378
+
+401
+
+469
+
+Net income 1
+
+US$ Mn
+
+(2,042)
+
+248
+
+623
+
+129
+
+122
+
+260
+
+276
+
+144
+
+Capex 1
+
+Profit before Tax
+
+US$ Mn
+
+2,641
+
+2,794
+
+3,503
+
+713
+
+987
+
+1,099
+
+1,136
+
+944
+
+Operating Free Cash Flow (EBITDA - Capex) US$ Mn
+
+1,778
+
+2,708
+
+2,843
+
+863
+
+614
+
+528
+
+585
+
+820
+
+Net Debt 2
+
+US$ Mn
+
+16,707
+
+18,054
+
+22,371
+
+22,330
+
+21,715
+
+22,371
+
+22,001
+
+21,592
+
+Shareholder's Equity 2
+
+US$ Mn
+
+8,420
+
+8,948
+
+9,415
+
+8,955
+
+8,966
+
+9,415
+
+9,659
+
+9,648
+
+EBITDA Margin
+
+%
+
+45.2%
+
+49.6%
+
+52.0%
+
+51.6%
+
+52.6%
+
+52.9%
+
+53.5%
+
+53.7%
+
+EBIT Margin
+
+%
+
+11.6%
+
+16.0%
+
+21.5%
+
+21.3%
+
+22.3%
+
+22.8%
+
+23.8%
+
+23.8%
+
+Net Profit Margin
+
+%
+
+-20.9%
+
+2.2%
+
+5.1%
+
+4.2%
+
+4.0%
+
+8.4%
+
+8.6%
+
+4.4%
+
+Net Debt to EBITDA (Annualised)
+
+Times
+
+3.73
+
+3.35
+
+3.61
+
+3.63
+
+3.42
+
+3.44
+
+3.19
+
+3.08
+
+Interest Coverage ratio
+
+4.78
+
+Key Ratios
+
+Times
+
+3.14
+
+3.71
+
+4.47
+
+4.48
+
+4.48
+
+4.60
+
+4.58
+
+Return on Shareholder's Equity (Post Tax)
+
+%
+
+-20.8%
+
+2.8%
+
+6.9%
+
+4.5%
+
+5.1%
+
+6.6%
+
+8.2%
+
+8.3%
+
+Return on Shareholder's Equity (Pre Tax)
+
+%
+
+-9.8%
+
+4.5%
+
+8.6%
+
+6.4%
+
+7.1%
+
+8.2%
+
+10.2%
+
+10.8%
+
+Return on Capital employed (Annualised)
+
+%
+
+4.3%
+
+6.4%
+
+8.5%
+
+8.4%
+
+8.3%
+
+8.5%
+
+9.1%
+
+9.4%
+
+Note 1: Average exchange rates used for Rupee conversion to US$ is (a) Rs 74.32 for the financial year ended March 31, 2021 (b) Rs 74.36 for the financial year ended March 31, 2022 (c)
+Rs 80.37 for the financial year ended March 31, 2023 (d) Rs 79.88 for the quarter ended September 30, 2022 (e) Rs 82.16 for the quarter ended December 31, 2022 (f) Rs 82.28 for the quarter
+ended March 31, 2023 (g) Rs 82.16 for the quarter ended June 30, 2023 (h) Rs 82.49 for the quarter ended September 30, 2023 based on the RBI Reference rate.
+Note 2: Closing exchange rates used for Rupee conversion to US$ is (a) Rs 73.39 for the financial year ended March 31, 2021 (b) Rs 75.92 for the financial year ended March 31, 2022 (c) Rs
+82.30 for the financial year ended March 31, 2023 (d) Rs 81.87 for the quarter ended September 30 ,2022 (e) Rs 82.78 for the quarter ended December 31 ,2022 (f) Rs 82.30 for the quarter
+ended March 31 ,2023 (g) Rs 82.04 for the quarter ended June 30 ,2023 (h) Rs 83.08 for the quarter ended September 30 ,2023 being the RBI Reference rate.
+Note 3: All financial and non-financial information excludes the consolidation impact of erstwhile Bharti Infratel Ltd. (now, Indus Towers Ltd.)
+
+Page 4 of 59
+
+
+Africa
+Particulars
+
+Unit
+
+Full Year Ended
+
+Quarter Ended
+
+2021
+
+2022
+
+2023
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Operating Highlights
+Total Customer Base
+
+000’s
+
+118,192
+
+128,428
+
+140,048
+
+134,660
+
+138,502
+
+140,048
+
+143,103
+
+147,666
+
+Total Minutes on Netw ork
+
+Mn Min
+
+322,881
+
+378,667
+
+439,123
+
+109,002
+
+113,852
+
+113,056
+
+119,663
+
+125,743
+
+Netw ork Tow ers
+
+Nos
+
+25,368
+
+28,797
+
+31,546
+
+30,149
+
+30,733
+
+31,546
+
+32,226
+
+33,144
+
+Total Employees
+
+Nos
+
+3,526
+
+3,757
+
+4,000
+
+3,904
+
+3,930
+
+4,000
+
+4,072
+
+4,081
+
+No. of countries of operation
+
+Nos
+
+14
+
+14
+
+14
+
+14
+
+14
+
+14
+
+14
+
+14
+
+Total revenues
+
+Rs Mn
+
+288,633
+
+350,612
+
+422,664
+
+104,452
+
+110,877
+
+110,315
+
+113,168
+
+102,768
+
+EBITDA
+
+Rs Mn
+
+132,980
+
+172,071
+
+207,281
+
+51,252
+
+54,468
+
+54,180
+
+56,031
+
+51,158
+
+EBIT
+
+Rs Mn
+
+81,957
+
+116,586
+
+141,255
+
+35,669
+
+36,674
+
+36,104
+
+37,917
+
+34,898
+
+Cash profit from operations before
+Derivative & Exchange Fluctuations
+
+Rs Mn
+
+108,354
+
+148,527
+
+175,554
+
+43,564
+
+46,355
+
+44,664
+
+46,726
+
+42,323
+
+Profit before tax
+
+Rs Mn
+
+50,289
+
+86,289
+
+82,569
+
+18,865
+
+23,370
+
+19,126
+
+20,530
+
+19,131
+
+Net Income Reported
+
+Rs Mn
+
+25,170
+
+46,895
+
+53,311
+
+10,600
+
+14,126
+
+16,080
+
+(13,984)
+
+9,518
+
+Less: NCI And Others
+Net income
+Capex
+
+Rs Mn
+Rs Mn
+Rs Mn
+
+11,339
+13,831
+45,429
+
+20,778
+26,117
+48,891
+
+23,671
+29,640
+60,400
+
+4,845
+5,754
+13,500
+
+6,245
+7,880
+12,077
+
+7,093
+8,987
+23,943
+
+(6,103)
+(7,881)
+11,503
+
+4,190
+5,329
+14,188
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+Rs Mn
+
+87,551
+
+123,180
+
+146,881
+
+37,752
+
+42,390
+
+30,237
+
+44,528
+
+36,970
+
+Net Debt
+
+Rs Mn
+
+259,026
+
+232,484
+
+290,138
+
+268,343
+
+299,683
+
+290,138
+
+272,455
+
+276,333
+
+Shareholder's Equity
+
+Rs Mn
+
+141,695
+
+157,384
+
+168,944
+
+159,356
+
+162,700
+
+168,944
+
+135,168
+
+132,033
+
+Total Revenue 1
+
+US$ Mn
+
+3,883
+
+4,715
+
+5,259
+
+1,308
+
+1,350
+
+1,341
+
+1,377
+
+1,246
+
+EBITDA 1
+
+US$ Mn
+
+1,789
+
+2,314
+
+2,579
+
+641
+
+663
+
+658
+
+682
+
+620
+
+EBIT 1
+
+US$ Mn
+
+1,103
+
+1,568
+
+1,758
+
+446
+
+446
+
+439
+
+462
+
+423
+
+US$ Mn
+
+1,458
+
+1,997
+
+2,184
+
+545
+
+564
+
+543
+
+569
+
+513
+
+Africa Financials (Rs Mn)
+
+Africa Financials (US$ Mn)
+
+Cash profit from operations before
+Derivative & Exchange Fluctuations 1
+Profit before Tax
+
+1
+
+US$ Mn
+
+677
+
+1,160
+
+1,027
+
+236
+
+285
+
+232
+
+250
+
+232
+
+Net Income Reported
+
+US$ Mn
+
+339
+
+631
+
+663
+
+133
+
+172
+
+195
+
+(170)
+
+115
+
+Less: NCI And Others
+
+US$ Mn
+
+153
+
+279
+
+295
+
+61
+
+76
+
+86
+
+(74)
+
+51
+
+Net income 1
+
+US$ Mn
+
+186
+
+351
+
+369
+
+72
+
+96
+
+109
+
+(96)
+
+65
+
+Capex 1
+
+US$ Mn
+
+611
+
+657
+
+752
+
+169
+
+147
+
+291
+
+140
+
+172
+
+Operating Free Cash Flow (EBITDA - Capex) US$ Mn
+
+1,178
+
+1,657
+
+1,828
+
+472
+
+516
+
+367
+
+542
+
+448
+
+Net Debt 2
+
+US$ Mn
+
+3,530
+
+3,062
+
+3,525
+
+3,278
+
+3,620
+
+3,525
+
+3,321
+
+3,326
+
+Shareholder's Equity 2
+
+US$ Mn
+
+1,931
+
+2,073
+
+2,053
+
+1,947
+
+1,965
+
+2,053
+
+1,648
+
+1,589
+
+EBITDA Margin
+
+%
+
+46.1%
+
+49.1%
+
+49.0%
+
+49.1%
+
+49.1%
+
+49.1%
+
+49.5%
+
+49.8%
+
+EBIT Margin
+
+%
+
+28.4%
+
+33.3%
+
+33.4%
+
+34.1%
+
+33.1%
+
+32.7%
+
+33.5%
+
+34.0%
+
+Net Profit Margin
+
+%
+
+4.8%
+
+7.4%
+
+7.0%
+
+5.5%
+
+7.1%
+
+8.1%
+
+-7.0%
+
+5.2%
+
+Net Debt to EBITDA (Annualised)
+
+Times
+
+1.95
+
+1.35
+
+1.40
+
+1.31
+
+1.38
+
+1.34
+
+1.22
+
+1.35
+
+Interest Coverage ratio
+
+Key Ratios
+
+Times
+
+5.86
+
+7.46
+
+7.11
+
+7.39
+
+6.74
+
+6.61
+
+6.38
+
+5.99
+
+Return on Shareholder's Equity (Post Tax)
+
+%
+
+13.1%
+
+17.5%
+
+18.2%
+
+17.4%
+
+17.8%
+
+17.9%
+
+9.7%
+
+10.7%
+
+Return on Shareholder's Equity (Pre Tax)
+
+%
+
+20.7%
+
+34.6%
+
+27.9%
+
+31.0%
+
+30.4%
+
+26.9%
+
+15.2%
+
+17.3%
+
+Return on Capital employed (Annualised)
+
+%
+
+16.4%
+
+22.9%
+
+25.4%
+
+26.3%
+
+25.2%
+
+24.0%
+
+26.8%
+
+26.6%
+
+Note 1: Average exchange rates used for Rupee conversion to US$ is (a) Rs 74.32 for the financial year ended March 31, 2021 (b) Rs 74.36 for the financial year ended March 31, 2022 (c) Rs 80.37
+for the financial year ended March 31, 2023 (d) Rs 79.88 for the quarter ended September 30, 2022 (e) Rs 82.16 for the quarter ended December 31, 2022 (f) Rs 82.28 for the quarter ended March
+31, 2023 (g) Rs 82.16 for the quarter ended June 30, 2023 (h) Rs 82.49 for the quarter ended September 30, 2023 based on the RBI Reference rate.
+Note 2: Closing exchange rates used for Rupee conversion to US$ is (a) Rs 73.39 for the financial year ended March 31, 2021 (b) Rs 75.92 for the financial year ended March 31, 2022 (c) Rs 82.30
+for the financial year ended March 31, 2023 (d) Rs 81.87 for the quarter ended September 30 ,2022 (e) Rs 82.78 for the quarter ended December 31 ,2022 (f) Rs 82.30 for the quarter ended March
+31 ,2023 (g) Rs 82.04 for the quarter ended June 30 ,2023 (h) Rs 83.08 for the quarter ended September 30 ,2023 being the RBI Reference rate.
+
+Page 5 of 59
+
+
+SECTION 2
+BHARTI AIRTEL - AN INTRODUCTION
+2.1 Introduction
+We are one of the world’s leading providers of telecommunication
+services with presence in 17 countries representing India, Sri
+Lanka, 14 countries in Africa and Joint Ventures in Bangladesh. As
+per United Nations data published on January 01, 2013, the
+population of these 17 countries represents around 24% of the
+world’s population.
+We provide telecom services under wireless and fixed line
+technology, national and international long distance connectivity
+and Digital TV; and complete integrated telecom solutions to our
+enterprise customers. All these services are rendered under a
+unified brand “airtel”. ‘Airtel Money’ (known as ‘Airtel Payments
+Bank’ in India) extends our product portfolio to further our financial
+inclusion agenda and offers convenience of payments and money
+transfers on mobile phones over secure and stable platforms in
+India, and across all 14 countries in Africa. The Company also has
+investments in Tower Infrastructure pertaining to telecom
+operations through its joint venture entity.
+The shares of Bharti Airtel Ltd are listed on the Indian Stock
+Exchanges, NSE & BSE.
+2.2
+
+Business Divisions
+
+2.2.1 India & South Asia – We follow a segmented approach for
+our operations in India with clear focus on retail and corporate
+customers.
+B2C Services:
+Mobile Services (India) –We offer postpaid, pre-paid, roaming,
+internet and other value added services. Our distribution channel
+is spread across 1.2 Mn outlets with network presence in 7,916
+census and 806,201 non-census towns and villages in India
+covering approximately 96.0% of the country’s population.
+Our services are spread across the country offering high-speed
+internet access and a host of innovative services like Mobile TV,
+video calls, live-streaming videos, gaming, buffer-less HD video
+streaming and multi-tasking capabilities to our customers.
+Our national long distance infrastructure provides a pan-India
+reach with 415,903 RKms of optical fiber.
+Homes Services – The Company provides fixed-line telephone
+and broadband services for homes in 1,239 cities (including LCOs)
+pan-India. The product offerings include high-speed broadband on
+copper and fiber and voice connectivity, up to the speeds of 1 Gbps
+for the home segment.
+Digital TV Services – Our Direct-To-Home (DTH) platform offers
+both standard and high definition (HD) digital TV services with 3D
+capabilities and Dolby surround sound. We currently offer a total of
+707 channels including 86 HD channels (including 1 HD SVOD
+services), 60 SVOD services, 4 international channels and 4
+interactive services.
+B2B Services:
+
+solution provider for fixed-line voice (PRIs), data and other
+connectivity solutions like MPLS, VoIP, SIP trucking. Additionally,
+the Company offers solutions to businesses Audio, Video, Web
+Conferencing, Airtel IQ and CPaaS. Cloud portfolio is also an
+integral part of its office solutions suite, which offers Storage,
+compute, Microsoft office 365, ecommerce package through
+shopify and CRM packages on a pay as you go model.
+Along with voice, data and video, our services also include network
+integration, data centers, managed services, enterprise mobility
+applications and digital media. Airtel Business provides ‘One
+solution, bill, support, face’ experience to our customers.
+We offer global services in both voice and data including VAS
+services like International Toll Free Services and SMS hubbing.
+Our strategically located submarine cables and satellite network
+enable our customers to connect across the world including hardto-reach areas. Our global network runs across 400,000 Rkms+
+(including IRU), covering 50 countries and 5 continents.
+South Asia – South Asia represents our operations in Sri Lanka
+and Bangladesh. In Sri Lanka, we operate across 25 administrative
+districts with distribution network of over 52K retailers across the
+country. Our 4G & 2G services are present across major towns in
+Sri Lanka. In Bangladesh, we operate through our joint venture
+entity Robi Axiata Ltd. Robi Axiata Limited is a joint venture
+between Axiata Group Berhad, of Malaysia and Bharti Airtel
+Limited. Pursuant to IPO of Robi Axiata Limited, our shareholding
+is 28.18% w.e.f. December 10, 2020.
+2.2.2
+Africa
+Our subsidiary, Airtel Africa plc is present in 14 countries across
+Africa, namely: Nigeria, Chad, Congo B, Democratic Republic of
+Congo, Gabon, Madagascar, Niger, Kenya, Malawi, Seychelles,
+Tanzania, Uganda, Zambia and Rwanda. We offer post-paid, prepaid, roaming, internet services, content, media & entertainment,
+and corporate solutions. 3G, 4G data and m-Commerce (Mobile
+Money) are the next growth engines for the Company in Africa. We
+offer 3G/4G services and Mobile Money across all 14 countries.
+Airtel Africa plc is listed on London Stock Exchange (LSE) and
+Nigeria Stock Exchange (NSE).
+2.3
+
+Partners
+
+SingTel, our strategic equity partner, has made one of their largest
+investments outside Singapore with us. This partnership has
+enabled us to expand and further enhance the quality of services
+to our customers. We also pioneered the outsourcing business
+model with long term strategic partnership in all areas including
+network equipment, information technology and call center. We
+partnered with global leaders who share our drive for co-creating
+innovative and tailor made solutions. To name a few, our strategic
+partners include Ericsson, Nokia Siemens Networks (NSN),
+Huawei, Cisco, IBM, Avaya, ZTE, etc.
+
+Airtel Business – We are India’s leading and most trusted provider
+of ICT services with a diverse portfolio of services to enterprises,
+governments, carriers and small and medium business. For small
+and medium business, Airtel is a trusted
+
+Page 6 of 59
+
+
+SECTION 3
+FINANCIAL HIGHLIGHTS
+The financial results presented in this section are compiled based on the audited consolidated financial statements prepared in accordance with
+Indian Accounting Standards (Ind-AS) and the underlying information.
+Detailed financial statements, analysis & other related information is attached to this report (page 29 - 32). Also, kindly refer to Section 7.3 - use of Non - GAAP
+financial information (page 34) and Glossary (page 55) for detailed definitions.
+
+3.1 Consolidated - Summary of Consolidated Financial Statements
+3.1.1 Consolidated Summarized Statement of Operations (net of inter segment eliminations)
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Y-o-Y
+Grow th
+
+Sep-23
+
+Sep-22
+
+345,268
+
+7%
+
+744,838
+
+673,314
+
+11%
+
+177,212
+
+11%
+
+394,110
+
+343,256
+
+15%
+
+Sep-23
+
+Sep-22
+
+Total revenues
+
+370,438
+
+EBITDA
+
+196,650
+
+Y-o-Y
+Grow th
+
+EBITDA / Total revenues
+
+53.1%
+
+51.3%
+
+1.8 pp
+
+52.9%
+
+51.0%
+
+1.9 pp
+
+EBIT
+
+99,294
+
+87,622
+
+13%
+
+200,084
+
+165,756
+
+21%
+
+Finance cost (net)
+
+50,055
+
+48,539
+
+3%
+
+104,050
+
+92,378
+
+13%
+
+Share of results of Joint Ventures/Associates
+
+5,860
+
+3,567
+
+64%
+
+11,759
+
+5,195
+
+126%
+
+Profit before tax
+
+55,100
+
+42,653
+
+29%
+
+107,792
+
+78,574
+
+37%
+
+Income tax expense
+
+16,756
+
+14,523
+
+15%
+
+31,216
+
+27,359
+
+14%
+
+Profit after tax (before exceptional items)
+Non Controlling Interest (NCI)
+Net income (before exceptional items)
+Exceptional Items (net of tax & NCI)
+Net incom e (after exceptional item s)
+
+38,343
+8,745
+29,598
+16,190
+13,407
+
+28,130
+7,607
+20,522
+(930)
+21,452
+
+36%
+15%
+44%
+1842%
+-37%
+
+76,576
+17,958
+58,618
+29,086
+29,532
+
+51,215
+15,521
+35,695
+(1,828)
+37,521
+
+50%
+16%
+64%
+1692%
+-21%
+
+Capex
+
+92,061
+
+70,469
+
+31%
+
+196,918
+
+134,451
+
+46%
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+104,589
+
+106,742
+
+-2%
+
+197,192
+
+208,805
+
+-6%
+
+Cumulative Investments
+
+4,982,948
+
+4,793,171
+
+4%
+
+4,982,948
+
+4,793,171
+
+4%
+
+Page 7 of 59
+
+
+3.1.2 Consolidated Summarized Statement of Financial Position
+
+Particulars
+
+As at
+
+Amount in Rs Mn
+As at
+
+Sep 30, 2023
+
+Sep 30, 2022
+
+Non-current assets
+
+3,841,033
+
+3,711,495
+
+Current assets
+
+579,928
+
+532,391
+
+Total assets
+
+4,420,961
+
+4,243,886
+
+Non-current liabilities
+
+2,070,961
+
+2,071,104
+
+Current liabilities
+
+1,315,908
+
+1,167,187
+
+Total liabilities
+
+3,386,869
+
+3,238,291
+
+Equity
+
+774,843
+
+728,530
+
+Non controlling interests
+
+259,249
+
+277,065
+
+Total Equity & Non Controlling Interests
+
+1,034,092
+
+1,005,595
+
+Total Equity and liabilities
+
+4,420,961
+
+4,243,886
+
+Assets
+
+Liabilities
+
+Equity & Non Controlling Interests
+
+Page 8 of 59
+
+
+3.2
+
+Region wise - Summary of Consolidated Financial Statements
+
+3.2.1 Summarized Statement of Operations (net of inter segment eliminations)
+Quarter Ended:
+
+Particulars
+Total revenues
+EBITDA
+
+Amount in Rs Mn, except ratios
+Quarter Ended Sep 2022
+
+Quarter Ended Sep 2023
+India SA
+270,772
+145,492
+
+Africa
+102,768
+51,158
+
+Eliminations/Others
+(3,102)
+0
+
+Total
+370,438
+196,650
+
+India SA
+243,930
+125,915
+
+Africa
+104,451
+51,252
+
+Eliminations/Others
+(3,112)
+45
+
+Total
+345,268
+177,212
+
+EBITDA / Total revenues
+
+53.7%
+
+49.8%
+
+53.1%
+
+51.6%
+
+49.1%
+
+EBIT
+Profit before tax
+Income tax expense
+
+64,396
+38,666
+8,231
+
+34,898
+19,131
+7,756
+
+(0)
+(2,697)
+770
+
+99,294
+55,100
+16,756
+
+51,908
+16,321
+4,085
+
+35,669
+18,865
+8,695
+
+45
+7,467
+1,743
+
+87,622
+42,653
+14,523
+
+51.3%
+
+Profit after tax (before exceptional items)
+
+30,436
+
+11,375
+
+(3,467)
+
+38,343
+
+12,235
+
+10,170
+
+5,724
+
+28,130
+
+Non Controlling Interest (NCI)
+Net income (before exceptional items)
+Exceptional Items (net of tax & NCI)
+
+2,378
+28,057
+16,190
+
+6,046
+5,329
+0
+
+321
+(3,788)
+0
+
+8,745
+29,598
+16,190
+
+1,943
+10,292
+0
+
+5,345
+4,825
+(930)
+
+319
+5,405
+0
+
+7,607
+20,522
+(930)
+
+Net incom e (after exceptional item s)
+
+11,867
+
+5,329
+
+(3,788)
+
+13,407
+
+10,292
+
+5,754
+
+5,405
+
+21,452
+
+Capex
+Operating Free Cash Flow (EBITDA Capex)
+Cumulative Investments
+
+77,873
+
+14,188
+
+0
+
+92,061
+
+56,970
+
+13,500
+
+0
+
+70,469
+
+67,619
+
+36,970
+
+0
+
+104,589
+
+68,946
+
+37,752
+
+45
+
+106,742
+
+4,328,778
+
+654,170
+
+0
+
+4,982,948 4,073,777
+
+719,394
+
+0
+
+4,793,171
+
+Page 9 of 59
+
+
+Six Month Ended:
+
+Particulars
+Total revenues
+EBITDA
+EBITDA / Total revenues
+
+EBIT
+Profit before tax
+Income tax expense
+Profit after tax (before exceptional
+items)
+Non Controlling Interest
+Net incom e (before exceptional
+item s)
+Exceptional Items (net of tax and NCI)
+Net incom e (after exceptional
+item s)
+Capex
+Operating Free Cash Flow (EBITDA Capex)
+Cumulative Investments
+
+Amount in Rs Mn, except ratios
+Six Months Ended Sep 2022
+
+Six Months Ended Sep 2023
+India SA
+535,340
+286,922
+
+Africa
+215,936
+107,189
+
+Eliminations/Others
+(6,438)
+0
+
+Total
+744,838
+394,110
+
+India SA
+477,684
+244,624
+
+Africa
+201,473
+98,632
+
+Eliminations/Others
+(5,843)
+(0)
+
+Total
+673,314
+343,256
+
+53.6%
+
+49.6%
+
+52.9%
+
+51.2%
+
+49.0%
+
+127,269
+71,607
+16,057
+
+72,815
+39,661
+14,676
+
+(0)
+(3,476)
+483
+
+200,084
+107,792
+31,216
+
+97,281
+28,338
+5,963
+
+68,475
+40,073
+17,857
+
+(0)
+10,162
+3,539
+
+165,756
+78,574
+27,359
+
+51.0%
+
+55,550
+
+24,985
+
+(3,959)
+
+76,576
+
+22,375
+
+22,216
+
+6,623
+
+51,215
+
+4,843
+
+12,914
+
+201
+
+17,958
+
+3,716
+
+11,271
+
+533
+
+15,521
+
+50,707
+
+12,071
+
+(4,160)
+
+58,618
+
+18,659
+
+10,945
+
+6,091
+
+35,695
+
+16,190
+
+14,623
+
+(1,727)
+
+29,086
+
+0
+
+(1,827)
+
+0
+
+(1,827)
+
+34,517
+
+(2,552)
+
+(2,432)
+
+29,532
+
+18,659
+
+12,772
+
+6,089
+
+37,521
+
+171,228
+
+25,691
+
+0
+
+196,918
+
+110,071
+
+24,380
+
+0
+
+134,451
+
+115,694
+
+81,498
+
+(0)
+
+197,192
+
+134,553
+
+74,253
+
+(1)
+
+208,805
+
+4,328,778
+
+654,170
+
+0
+
+4,982,948 4,073,777
+
+719,394
+
+0
+
+4,793,171
+
+Page 10 of 59
+
+
+3.2.2 Region wise Summarized Statement of Financial Position
+
+Amount in Rs Mn
+
+India SA
+
+As at Sep 30, 2023
+Eliminations/Others
+Africa
+
+Assets
+Non-current assets
+Current assets
+Total assets
+
+3,341,528
+414,945
+3,756,473
+
+656,884
+173,700
+830,584
+
+(157,379)
+(8,717)
+(166,096)
+
+3,841,033
+579,928
+4,420,961
+
+Liabilities
+Non-current liabilities
+Current liabilities
+Total liabilities
+
+1,796,498
+1,014,654
+2,811,152
+
+273,530
+309,545
+583,075
+
+933
+(8,291)
+(7,358)
+
+2,070,961
+1,315,908
+3,386,869
+
+Equity & Non Controlling Interests
+Equity
+Non controlling interests
+Total Equity & Non Controlling Interests
+
+801,548
+143,773
+945,321
+
+132,033
+115,476
+247,509
+
+(158,738)
+(158,738)
+
+774,843
+259,249
+1,034,092
+
+Total Equity and liabilities
+
+3,756,473
+
+830,584
+
+(166,096)
+
+4,420,961
+
+Particulars
+
+-
+
+Total
+
+Page 11 of 59
+
+
+3.3
+
+Segment wise Summarized Statement of Operations 1
+
+3.3.1 India & South Asia
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Total revenues
+
+270,772
+
+243,930
+
+11%
+
+535,340
+
+477,684
+
+12%
+
+EBITDA
+
+145,492
+
+125,915
+
+16%
+
+286,922
+
+244,624
+
+17%
+
+EBITDA / Total revenues
+
+53.7%
+
+51.6%
+
+2.1 pp
+
+53.6%
+
+51.2%
+
+2.4 pp
+
+EBIT
+
+64,396
+
+51,908
+
+24%
+
+127,269
+
+97,281
+
+31%
+
+Capex
+
+77,873
+
+56,970
+
+37%
+
+171,228
+
+110,071
+
+56%
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+67,619
+
+68,946
+
+-2%
+
+115,694
+
+134,553
+
+-14%
+
+Return on Capital Employed (Annualised)%
+
+9.4%
+
+8.4%
+
+1 pp
+
+9.3%
+
+8.3%
+
+1 pp
+
+4,328,778
+
+4,073,777
+
+6%
+
+4,328,778
+
+4,073,777
+
+6%
+
+Cumulative Investments
+3.3.2 India
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Sep-23
+
+Y-o-Y
+Grow th
+
+Sep-22
+
+Total revenues
+
+269,947
+
+243,333
+
+11%
+
+533,694
+
+476,522
+
+12%
+
+EBITDA
+
+145,612
+
+126,056
+
+16%
+
+287,154
+
+244,873
+
+17%
+
+EBITDA / Total revenues
+
+53.9%
+
+51.8%
+
+2.1 pp
+
+53.8%
+
+51.4%
+
+2.4 pp
+
+EBIT
+
+64,904
+
+52,360
+
+24%
+
+128,260
+
+98,132
+
+31%
+
+Capex
+
+77,783
+
+56,840
+
+37%
+
+171,051
+
+109,719
+
+56%
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+67,829
+
+69,217
+
+-2%
+
+116,103
+
+135,154
+
+-14%
+
+Cumulative Investments
+
+4,291,087
+
+4,037,181
+
+6%
+
+4,291,087
+
+4,037,181
+
+6%
+
+B2C Services
+3.3.3 Mobile Services (India) – comprises of Mobile Services and Network Groups building / providing fiber connectivity.
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Total revenues
+
+209,521
+
+188,823
+
+11%
+
+413,445
+
+370,227
+
+12%
+
+EBITDA
+
+115,039
+
+98,736
+
+17%
+
+226,704
+
+191,403
+
+18%
+
+EBITDA / Total revenues
+
+54.9%
+
+52.3%
+
+3 pp
+
+54.8%
+
+51.7%
+
+3 pp
+
+EBIT
+
+46,777
+
+36,386
+
+29%
+
+91,967
+
+67,327
+
+37%
+
+Capex
+
+56,856
+
+38,452
+
+48%
+
+135,146
+
+74,538
+
+81%
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+58,183
+
+60,284
+
+-3%
+
+91,559
+
+116,865
+
+-22%
+
+Cumulative Investments
+
+3,440,834
+
+3,251,227
+
+6%
+
+3,440,834
+
+3,251,227
+
+6%
+
+Note 1: Pursuant to merger of Telesonic Networks Limited with Bharti Airtel Limited, segment financials for prior periods have been restated for like to like comparison.
+
+Page 12 of 59
+
+
+3.3.4 Homes Services
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Total revenues
+
+12,207
+
+9,899
+
+23%
+
+23,828
+
+19,164
+
+24%
+
+EBITDA
+
+6,073
+
+4,918
+
+24%
+
+11,934
+
+9,796
+
+22%
+
+EBITDA / Total revenues
+
+49.8%
+
+49.7%
+
+0.1 pp
+
+50.1%
+
+51.1%
+
+-1 pp
+
+EBIT
+
+2,895
+
+2,179
+
+33%
+
+5,747
+
+3,933
+
+46%
+
+Capex
+
+7,569
+
+5,996
+
+26%
+
+12,565
+
+12,746
+
+-1%
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+(1,496)
+
+(1,078)
+
+-39%
+
+(631)
+
+(2,950)
+
+79%
+
+Cumulative Investments
+
+146,821
+
+132,149
+
+11%
+
+146,821
+
+132,149
+
+11%
+
+3.3.5 Digital TV Services
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Y-o-Y
+Grow th
+
+Sep-23
+
+Sep-22
+
+7,288
+
+3%
+
+14,918
+
+14,770
+
+1%
+
+4,352
+
+-3%
+
+8,476
+
+9,131
+
+-7%
+
+56.1%
+
+59.7%
+
+-3.7 pp
+
+56.8%
+
+61.8%
+
+-5 pp
+
+374
+
+785
+
+-52%
+
+1,340
+
+2,208
+
+-39%
+
+Capex
+
+3,755
+
+3,054
+
+23%
+
+7,598
+
+5,524
+
+38%
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+457
+
+1,298
+
+-65%
+
+878
+
+3,608
+
+-76%
+
+130,348
+
+126,965
+
+3%
+
+130,348
+
+126,965
+
+3%
+
+Sep-23
+
+Sep-22
+
+Total revenues
+
+7,515
+
+EBITDA
+
+4,212
+
+EBITDA / Total revenues
+
+EBIT
+
+Cumulative Investments
+
+Y-o-Y
+Grow th
+
+B2B Services
+3.3.6 Airtel Business
+
+Particulars
+
+Amount in Rs Mn, except ratios
+Six Months Ended
+
+Quarter Ended
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Sep-23
+
+Sep-22
+
+Y-o-Y
+Grow th
+
+Total revenues
+
+51,100
+
+46,646
+
+10%
+
+EBITDA
+
+20,578
+
+18,146
+
+13%
+
+101,645
+
+90,302
+
+13%
+
+40,557
+
+35,091
+
+EBITDA / Total revenues
+
+40.3%
+
+38.9%
+
+16%
+
+1.4 pp
+
+39.9%
+
+38.9%
+
+EBIT
+
+15,287
+
+13,246
+
+1 pp
+
+15%
+
+30,071
+
+25,505
+
+18%
+
+Capex
+
+9,603
+
+Operating Free Cash Flow (EBITDA - Capex)
+
+10,975
+
+9,338
+
+3%
+
+15,743
+
+16,913
+
+-7%
+
+8,809
+
+25%
+
+24,814
+
+18,180
+
+36%
+
+Cumulative Investments
+
+306,321
+
+273,768
+
+12%
+
+306,321
+
+273,768
+
+12%
+
+Page 13 of 59
+
+

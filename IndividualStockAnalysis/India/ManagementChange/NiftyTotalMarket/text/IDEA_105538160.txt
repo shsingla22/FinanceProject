@@ -1,0 +1,1824 @@
+24 June, 2023
+National Stock Exchange of India Limited
+“Exchange Plaza”,
+Bandra - Kurla Complex,
+Bandra (E),
+Mumbai – 400 051
+
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400 001
+
+Dear Sirs,
+Sub: Business Responsibility & Sustainability Report for the Financial Year 2022-23
+Ref: “Vodafone Idea Limited” (IDEA / 532822)
+Pursuant to Regulation 34(2)(f) of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, we are submitting herewith the Business Responsibility &
+Sustainability Report which forms part of the Annual Report for the Financial Year 2022-23.
+We request you to kindly take the above in your records and consider it as compliance as per Listing
+Regulations.
+Thanking you,
+Yours truly,
+For Vodafone Idea Limited
+
+Pankaj
+Kapdeo
+
+Digitally signed by Pankaj Kapdeo
+DN: c=IN, o=Personal,
+2.5.4.20=77aeb1df2be7768c88b40
+51c119abd8e22701103a29d8dcef
+2b4970cccf9629e,
+postalCode=400706,
+st=Maharashtra,
+serialNumber=2271b6b5a833f4d6
+fa09723e833b9c352a7ce8922208f
+a534100b9c48400e0a1, cn=Pankaj
+Kapdeo
+Date: 2023.06.24 22:13:23 +05'30'
+
+Pankaj Kapdeo
+Company Secretary
+Encl: As above
+
+
+Directors’
+Report
+
+Management Discussion
+and Analysis Report
+
+Corporate
+Governance Report
+
+Business Responsibility
+and Sustainability Report
+
+Financial
+Statements
+
+BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT
+Introduction to Business Responsibility and Sustainability Report (BRSR)
+Disclosure requirements have leapfrogged globally in the last decade, holding companies accountable for their identification
+of Environment, Social and Governance (ESG) responsibilities and their transparent incorporation in annual disclosures.
+In line with these global developments, the Securities and Exchange Board of India (SEBI), in its continued efforts to
+enhance disclosures on ESG standards, introduced new requirements for sustainability reporting by listed companies. The
+new reporting format named, Business Responsibility and Sustainability Report (BRSR), aims to establish links between
+the financial results of a business with its ESG performance.
+
+SEBI has mandated that the BRSR will be applicable to the top 1,000 listed entities
+(by market capitalization) for reporting on a voluntary basis for Financial Year 2021–22
+and on a mandatory basis from Financial Year 2022–23.
+
+ANNUAL REPORT 2022-23
+
+99
+
+
+VODAFONE IDEA LIMITED
+
+Section A: General Disclosures
+I.
+
+Details of the Listed Entity
+1.
+
+Corporate Identity Number (CIN) of the L32100GJ1996PLC030976
+Company
+
+2.
+
+Name of the Listed Entity
+
+Vodafone Idea Limited
+
+3.
+
+Year of Incorporation
+
+1995
+
+4.
+
+Registered Office Address
+
+Suman Tower, Plot No. 18, Sector 11,
+Gandhinagar - 382011, (Gujarat)
+
+5.
+
+Corporate Address
+
+Birla Centurion, 10th Floor, Century Mills Compound,
+Pandurang Budhkar Marg, Worli, Mumbai - 400030 (Maharashtra)
+
+6.
+
+E-mail
+
+shs@vodafoneidea.com
+
+7.
+
+Telephone
+
+079-66714000
+
+8.
+
+Website
+
+www.myvi.in
+
+9.
+
+Financial Year for which reporting is being 2022-23
+done
+
+10. Name of the Stock Exchange(s) where 1. National Stock Exchange of India Limited
+shares are listed
+2. BSE Limited
+
+II.
+
+11. Paid-up Capital
+
+` 486,796,892,050/-
+
+12. Name and Contact Details (telephone,
+email address) of the person who may be
+contacted in case of any queries on the
+BRSR report
+
+Mr. P. Balaji
+Chief Regulatory & Corporate Affairs Officer
+Tel : 9594004000
+p.balaji@vodafoneidea.com
+
+13. Reporting Boundary
+
+Report is done on a standalone basis
+
+Products/ Services
+
+14. Details of business activities: (accounting for 90% of the turnover)
+Sr.
+no.
+
+Description of the main activity
+
+Description of business activity
+
+1.
+
+Information and Communication
+
+Wired, wireless or satellite
+telecommunication activities
+
+% of turnover of the
+entity
+100%
+
+15. Products/ Services sold by the entity: (accounting for 90% of the entity’s Turnover)
+Sr.
+no.
+
+Product/Service
+
+1.
+
+Wireless Telecommunication Activities
+• Activities of Internet access by the operator of the wireless
+infrastructure
+
+NIC Code
+
+% of total turnover
+contributed
+
+612
+
+­99%
+
+611
+
+1%
+
+• Activities of maintaining and operating cellular and other
+telecommunication networks
+2.
+
+Wired Telecommunication Activities
+• Activities of basic telecom services: telephone, telex and telegraph
+• Activities of providing internet access by the operator of the wired
+infrastructure
+
+100
+
+
+Directors’
+Report
+
+III.
+
+Management Discussion
+and Analysis Report
+
+Business Responsibility
+and Sustainability Report
+
+Corporate
+Governance Report
+
+Financial
+Statements
+
+Operations
+
+16. Number of locations where plants and/or operations/offices of the entity are situated:
+Location
+
+Number of plants
+
+Number of offices
+
+Total
+
+National
+
+0
+
+19
+
+19
+
+International
+
+0
+
+0
+
+0
+
+17. Markets served by the entity
+a.
+
+Number of locations:
+Locations
+
+b.
+
+Number
+
+National (No. of States)
+
+28 States + 8 Union Territories
+
+International (No. of Countries)
+
+Not Applicable
+
+What is the contribution of exports as a percentage of the total turnover of the entity?
+8.05 %
+
+c.
+
+A brief on types of customers
+Vodafone Idea Limited (VIL) serves all sections of consumers ranging from New Consumer Classification System
+(NCCS), Urban Metro Dwellers to NCCS and Rural consumers, across the length and breadth of the country.
+
+IV.
+
+Employees:
+
+18. Details as at March 31, 2023:
+a.
+
+Employees and Workers (including differently abled):
+Sr. Particulars
+Total
+No.
+(A)
+Employee
+1
+Permanent (D)
+9,370
+2
+Other than Permanent (E)
+6,234
+3
+Total Employees (D + E)
+15,604
+Workers
+4
+Permanent (F)
+5
+Other than Permanent (G)
+6
+
+b.
+
+No. (B)
+7,706
+4,415
+12,121
+
+Male
+% (B/A)
+82%
+71%
+78%
+
+Female
+No. (C)
+% (C/A)
+1,664
+1,819
+3,483
+
+18%
+29%
+22%
+
+VIL does not have any workers.
+
+Total Workers (F + G)
+
+Differently abled Employees and Workers:
+Sr. Particulars
+No.
+Differently Abled Employees
+1 Permanent (D)
+2 Other than Permanent (E)
+3 Total Employees (D + E)
+Differently Abled Workers
+4 Permanent (F)
+5 Other than Permanent (G)
+6 Total Workers (F + G)
+
+Total
+(A)
+3
+3
+
+Male
+No. (B)
+% (B/A)
+3
+3
+
+100%
+100%
+
+Female
+No. (C)
+% (C/A)
+-
+
+0%
+0%
+
+None
+
+ANNUAL REPORT 2022-23
+
+101
+
+
+VODAFONE IDEA LIMITED
+
+19. Participation/Inclusion/Representation of women:
+Total
+
+No. and Percentage of Females
+
+(A)
+
+No. (B)
+
+% (B / A)
+
+Board of Directors
+
+12
+
+1
+
+8.33%
+
+Key Management Personnel (KMP)
+
+3
+
+0
+
+0%
+
+20. Turnover rate for Permanent Employees and Workers (Disclose trends for the past 3 years)
+
+Permanent Employees
+
+Financial Year 2022-23
+
+Financial Year 2021-22
+
+Financial Year 2020-21
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+23.8%
+
+24.2%
+
+23.9%
+
+26.0%
+
+26.7%
+
+26.1%
+
+28.9%
+
+34.8%
+
+29.7%
+
+Permanent Workers
+V.
+
+Not Applicable
+
+Holding, Subsidiary and Associate Companies (including Joint Ventures) -
+
+21. Names of Holding/Subsidiary/Associate Companies/Joint Ventures
+S.
+No.
+
+Name of the Holding/
+Subsidiary/Associate
+Companies/Joint
+Ventures (A)
+
+Indicate whether
+Holding/Subsidiary/
+Associate/Joint
+Venture
+
+% of shares held by
+Listed Entity
+
+Does the entity
+indicated at column
+A, participate in the
+Business Responsibility
+Initiatives of the Listed
+Entity?
+(Yes/No)
+
+Refer to the section “Salient features of the Financial Statement of Subsidiaries, Associates and Joint Ventures
+for the year ended March 31, 2023, pursuant to Section 129 (3) of the Companies Act, 2013” forming part of this
+Annual Report.
+VI.
+
+CSR Details:
+
+22 (i) Whether CSR is applicable as per section 135 of Companies Act, 2013 : No
+(ii) Turnover (in `): 419,171 Mn
+(iii) Net worth (in `): (738,388) Mn
+
+102
+
+
+Directors’
+Report
+
+Management Discussion
+and Analysis Report
+
+Corporate
+Governance Report
+
+Business Responsibility
+and Sustainability Report
+
+Financial
+Statements
+
+VII. Transparency and Disclosures Compliances 23. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on
+Responsible Business Conduct:
+Stakeholder
+Grievance Redressal Mechanism in
+group from whom
+Place
+complaint is
+(Yes/No)
+received
+(If yes, then provide web-link for
+grievance redress policy)
+
+Financial Year (2022-23)
+
+Financial Year (2021-22)
+
+Number of
+complaints
+filed during
+the year
+
+Number of
+complaints
+pending
+resolution at
+close of the
+year
+
+Remarks
+
+Number of
+complaints
+filed during
+the year
+
+Number of
+complaints
+pending
+resolution
+at close of
+the year
+
+Remarks
+
+Several mechanisms to addressing
+grievances of communities and
+beneficiaries have been established
+across our programs. Using a wide
+variety of channels, we actively
+seek feedback, suggestions and
+complaints and resolve them in
+pre-defined turnaround time. E.g.,
+in Smart Agri programme, we have
+dedicated helpline, WhatsApp Group
+etc. Through these channels, farmers
+are able to resolved their issues and
+also get expert guidance on increasing
+their productivity and farm income.
+In Connecting for Good programme,
+beneficiaries can raise their concerns
+through emails, chat and during regular
+interactions with our partners. In
+Scholarship programme, beneficiaries
+are able to reach out to our multilingual support team and can also
+raise their concerns through Chatbot.
+Additionally, beneficiaries can raise
+their concerns using social media
+channels which are responded to
+within well-defined timeframe. In
+Jigyasa programme, our field team
+comprising of state-level coordinators
+and school-level mentors resolve
+grievances of students and teachers
+by providing them support and training
+as needed.
+
+0
+
+0
+
+VIL has established
+several mechanisms for
+addressing grievance of
+beneficiaries of various
+programmes. Using a wide
+variety of channels, the
+Foundation actively seeks
+feedback, suggestions
+and complaints as well as
+resolves them in a predefined turnaround time
+
+0
+
+0
+
+VIL has
+established several
+mechanisms
+for addressing
+grievance of
+beneficiaries
+of various
+programmes. Using
+a wide variety
+of channels, the
+Foundation actively
+seeks feedback,
+suggestions and
+complaints as well
+as resolves them
+in a pre-defined
+turnaround time
+
+Shareholders
+
+Yes
+
+94
+
+0
+
+To redress investor
+grievances, the
+Company has a
+dedicated email ID
+shs@vodafoneidea.
+com to which investors
+may send complaints.
+
+111
+
+1
+
+To redress investor
+grievances, the
+Company has a
+dedicated email ID
+shs@vodafoneidea.
+com to which
+investors may send
+complaints.
+
+Investors
+(Other than
+shareholders)
+
+Investors and shareholders have
+access to Company Secretary through
+a dedicated email id to report any
+concerns or grievances
+
+0
+
+0
+
+-
+
+0
+
+0
+
+-
+
+Communities
+
+ANNUAL REPORT 2022-23
+
+103
+
+
+VODAFONE IDEA LIMITED
+
+Stakeholder
+Grievance Redressal Mechanism in
+group from whom
+Place
+complaint is
+(Yes/No)
+received
+(If yes, then provide web-link for
+grievance redress policy)
+
+Employees &
+Workers
+
+VIL has a detailed and comprehensive
+grievance redressal mechanism for
+employees and workers
+
+Customers
+
+Yes
+
+Financial Year (2022-23)
+
+Number of
+complaints
+filed during
+the year
+
+Number of
+complaints
+pending
+resolution at
+close of the
+year
+
+Remarks
+
+Number of
+complaints
+filed during
+the year
+
+Number of
+complaints
+pending
+resolution
+at close of
+the year
+
+Remarks
+
+7
+
+0
+
+-
+
+10
+
+0
+
+-
+
+15,042,925
+
+7,857
+
+Vi adheres to TRAI Policy
+of grievance redressal.
+Customer can register
+complaints through
+different modes (CC,
+Store, App, Website,
+Email, DoT/TRAI/PG
+Portal etc.). Customer
+receives the Service
+Request Number via
+SMS along with TAT at
+the time of complaint
+registration. Complaint is
+resolved by the Central
+Back Office Team as
+per the pre-defined
+TAT, and the resolution
+is communicated via
+SMS/Call. In case
+the customers are
+not satisfied with the
+resolution, they have the
+option to appeal within 30
+days of the resolution.
+
+21,786,207
+
+17,487
+
+Vi adheres to TRAI
+Policy of grievance
+redressal. Customer
+can register
+complaints through
+different modes
+(CC, Store, App,
+Website, Email,
+DoT/TRAI/PG Portal
+etc.). Customer
+receives the Service
+Request Number
+via SMS along
+with TAT at the
+time of complaint
+registration.
+Complaint is
+resolved by the
+Central Back Office
+Team as per the
+pre-defined TAT,
+and the resolution is
+communicated via
+SMS/Call. In case
+the customers are
+not satisfied with the
+resolution, they have
+the option to appeal
+within 30 days of
+the resolution.
+
+0
+
+0
+
+-
+
+0
+
+0
+
+-
+
+https://www.trai.gov.in/ consumerinfo/telecom/ grievance-redressalmechanism
+
+Value Chain
+Partners
+
+VIL has a stringent process to record
+grievances from value chain partners
+which include contractors, suppliers,
+channel partners, vendors, business
+associates, among other value chain
+partners
+https:// vodafoneidea.
+integritymatters.in (Access code:
+VODAFONEIDEA)
+
+104
+
+Financial Year (2021-22)
+
+
+Directors’
+Report
+
+Management Discussion
+and Analysis Report
+
+Corporate
+Governance Report
+
+Business Responsibility
+and Sustainability Report
+
+Financial
+Statements
+
+24. Overview of the entity’s material responsible business conduct issues
+Please indicate material responsible business conduct and sustainability issues pertaining to environmental and social
+matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt
+or mitigate the risk along-with its financial implications, as per the following format:
+Sr. Material issue
+No. Identified
+
+Indicate
+Whether
+Risk or
+Opportunity
+
+1.
+
+Climate Change
+
+Risk
+
+2.
+
+Customer Privacy
+
+Risk
+
+3.
+
+Data Security
+
+Risk
+
+4.
+
+Quality of Network
+Infrastructure
+
+Risk
+
+Rationale for identifying Risk / Opportunity
+
+In case of risk, approach to Financial
+adapt or mitigate
+implications
+of the risk or
+opportunity
+(Indicate
+positive or
+negative
+implications)
+There is a need to keep a watch on emerging • C r e a t i n g a s t r u c t u r e d
+Negative
+regulations within the telecom sector and globally governance framework to
+on climate change (India has taken a Net Zero target oversee climate change related
+by 2070 because of the UNFCCC negotiations in issues.
+the COP), which focus on clean technologies and • Designating a Sustainability/
+renewable energy. Climate change-related extreme ESG committee to overlook all
+weather events can destroy network infrastructure the risks, mitigation measures
+and disrupt supply chains, posing threats to VIL.
+and contingency plans for, if
+there is a risk.
+Instances of usage and selling of consumer data / • Conducting customer privacy
+Negative
+data privacy breaches are leading to rising privacy audits regularly
+concerns. It is important for VIL to communicate • Posting privacy policies on
+transparently about the policies regarding the Company’s website
+quantity, kind, and use of consumer data that is
+• Disciplinary action in case of
+provided to third parties
+breaches
+• Creating stringent measures to
+ensure customer privacy
+Recent instances of cyberattacks on communications • Conducting data security audits
+Negative
+infrastructure serves as a reminder for the need regularly.
+to constantly monitor, review and update network • Drafting data security policies
+security processes and safeguards. Data security
+• Minimizing data retention
+concerns can affect customer acquisition and
+retention, decrease market share and decrease the • Disciplinary action in cases of
+demand for VIL services. Data loss can result in the data breaches.
+unintentional disclosure of private information, which
+could result in non-compliance, legal ramifications
+and damage to our brand’s reputation.
+Network infrastructure is vulnerable to technological • Conducting regular quality
+failure which can be caused by either human mistake checks.
+or natural disasters, which can affect the quality of • Recording the number of
+VIL’s services. Rapid technological advancements in complaints in cases of failure.
+the IT industry makes it necessary for VIL to make
+technological upgrades that are necessary to satisfy
+growing client demand for stronger and better
+network connectivity. Failure to do so could adversely
+affect VIL’s business and market share
+
+Negative
+
+ANNUAL REPORT 2022-23
+
+105
+
+
+VODAFONE IDEA LIMITED
+
+Sr. Material issue
+No. Identified
+
+Indicate
+Whether
+Risk or
+Opportunity
+
+5.
+
+Talent Attraction
+and Development
+
+Opportunity
+
+6.
+
+Increasing
+Activism
+
+Risk
+
+7
+
+Competitive
+Behavior
+
+Opportunity
+
+8
+
+Diversity, Equity
+and Inclusion
+
+Opportunity
+
+Rationale for identifying Risk / Opportunity
+
+In case of risk, approach to Financial
+adapt or mitigate
+implications
+of the risk or
+opportunity
+(Indicate
+positive or
+negative
+implications)
+An organisation with talented employees presents an
+Positive
+opportunity for VIL to promote innovation, improve
+service delivery and enhance customer satisfaction.
+As we evolve from a traditional telecom entity to a
+digital enterprise, our ability to attract and upskill
+talent will be critical to improve our business
+performance and increase market share.
+Negative
+Increased activism and changing perceptions • Engaging through industry body
+around radiation from 5G roll-out has the potential to create awareness amongst
+to disrupt network roll-out plans. A possibility exist public at large
+where societal pressure could prompt various State
+Government to put restrictions on creating network
+infrastructure, thereby increasing costs to service
+providers.
+Social disturbances or geopolitical changes can
+lead to targeted attacks (physical or cyber) on the
+telecom network infrastructure (being a critical utility
+of national importance) thereby adversely impacting
+customer service and resulting in higher network
+operating cost for VIL.
+A healthy competition between different telecom • Creating short-term, midcompanies results in every company trying to get term, and long-term response
+a technological edge to acquire more market share strategies to ensure Company’s
+and a bigger customer base.
+capability to handle an
+emergency or a fast-changing
+situation.
+• Deploying new or updated risk
+frameworks and guidelines.
+Diversity and Inclusion can help in strengthening
+the organization’s decision making and image in the
+industry. Companies that are diverse and inclusive
+are better at responding to challenges, accumulating
+top talent and meeting the needs of their customers.
+Other benefits of diversity and inclusion are:
+
+Positive
+
+Positive
+
+• Improving the quality of decision making.
+• Increasing customer insight and innovation.
+9
+
+106
+
+Technological /
+Network Security
+Risk
+
+Risk
+
+• Driving employee motivation and satisfaction.
+The National Security directive on Telecommunications VIL is regularly monitoring Negative
+– has been put into effect from June 15, 2021. The compliances and changing
+evaluation process is slow, with some decisions l e g i s l a t i o n s t o e n s u r e
+on trusted sources/products communicated by compliances.
+authorities. Exemptions given are for a limited
+duration with some products/projects put into the
+evaluation process, which creates uncertainty &
+prevents long term planning. The concern with regard
+to Chinese vendors is evident.
+
+
+Directors’
+Report
+
+Management Discussion
+and Analysis Report
+
+Business Responsibility
+and Sustainability Report
+
+Corporate
+Governance Report
+
+Financial
+Statements
+
+Section B: Management and Process Disclosures
+The National Guidelines for Responsible Business Conduct (NGRBC) as prescribed by the Ministry of Corporate Affairs
+advocates nine principles referred as P1-P9 as given below:
+P1
+
+Businesses should conduct and govern themselves with integrity in a manner that is ethical, transparent and
+accountable
+
+P2
+
+Businesses should provide goods and services in a manner that is sustainable and safe
+
+P3
+
+Businesses should respect and promote the well-being of all employees, including those in their value chains
+
+P4
+
+Businesses should respect the interests of and be responsive towards all its stakeholders
+
+P5
+
+Businesses should respect and promote human rights
+
+P6
+
+Businesses should respect, protect and make efforts to restore the environment
+
+P7
+
+Businesses when engaging in influencing public and regulatory policy, should do so in a manner that is responsible
+and transparent
+
+P8
+
+Businesses should promote inclusive growth and equitable development
+
+P9
+
+Businesses should engage with and provide value to their consumers in a responsible manner
+
+Disclosure
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+1. a. Whether your entity’s policy/
+policies cover each principle and its
+core elements of the NGRBCs.
+(Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+b. Has the policy been approved by the Board?
+(Yes/No)
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Policy and Management Processes
+
+c. Web Link of the Policies, if available
+2. Whether the entity has translated
+the policy into procedures.
+(Yes / No)
+
+https://www.myvi.in/investors/corporate-goverance
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+Y
+
+3. Do the enlisted policies extend Yes, all the enlisted policies extend to our value chain partners wherever
+t o y o u r v a l u e c h a i n p a r t n e r s ? required. The extension to value chain partners across policies is mentioned
+(Yes/No)
+within each policy drafted and uploaded on our website:
+https://www.myvi.in/investors/corporate-goverance
+The policies that VIL has adopted are in conformity with relevant national
+and international standards, wherever statutorily applicable. The policies are
+compliant with the NGRBCs issued by the Ministry of Corporate Affairs and
+are drafted after taking into consideration the best practices adopted across
+the industry.
+4. Name of the national and international
+codes/certifications/labels/ standards
+(e.g., Forest Stewardship Council, Fairtrade,
+Rainforest Alliance, Trusted) standards (e.g.,
+SA 8000, OHSAS, ISO, BIS) adopted by your
+entity and mapped to each principle.
+
+——
+
+ANNUAL REPORT 2022-23
+
+107
+
+
+VODAFONE IDEA LIMITED
+
+Disclosure
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+5. Specific commitments, goals and targets Vodafone Idea is continuing its sustainability journey with special focus
+set by the entity with defined timelines, if on energy efficiency and emission reduction. This ultimately furthers VIL’s
+any.
+commitment to addressing global environmental issues such as climate
+change and global warming. The emission levels of the Network is being
+tracked annually as per DoT guidelines. More than 1000 tower co-owned
+sites are exclusive solar energy solutions.
+6. Performance of the entity against the
+specific commitments, goals and targets
+along-with reasons in case the same are
+not met.
+
+Currently, VIL does not have specific goals and commitments, however,
+Company gives importance to ESG aspects across business operations
+
+Governance, leadership and oversight
+7. Statement by Director responsible for the Business Responsibility Report, highlighting ESG related
+challenges, targets and achievements.
+VIL understands the growing impetus of Sustainable Development and is aware of our responsibilities towards the
+stakeholders. Our business shares passion and common objectives with that of Environment, Social and Governance (ESG)
+and will continue exploring and implementing the best practices which will work to make a positive impact in the world at
+large. Our vision is to create world class digital experiences to connect and inspire every Indian to build a better tomorrow.
+We will achieve this when we serve our customers, build inspired teams, show the highest standards of governance and
+compliance, and leverage technology and purposeful innovation to catalyze social prosperity.
+We are strongly committed to environmental leadership and in the last year we have been able to reduce diesel consumption
+for power generation, which has resulted in carbon footprint reduction across 13,000 sites. We continued to adopt
+environmentally sustainable practices in our business transactions with the same foundational objectives laid down as
+part of VIL’s Energy and Carbon Management Policy that include considering Energy Performance when operating VIL’s
+infrastructure and encouraging our Infrastructure Provider partners to adopt low carbon operations. Also telecom hardware
+procurement at VIL comprises of low power consuming telecom hardware.
+VIL is also committed to continually improve Health, Safety and Well Being (HSW) practices, with the aim of providing and
+maintaining a safe and healthy work environment for all our stakeholders and employees including contractors, business
+partners, service providers, visitors and communities in general. We at VIL believe that all injuries and occupational illnesses
+can be prevented, HSW is business imperative, and no business is worth doing that puts people at risk and consultation
+& employee involvement is essential to building commitment to HSW.
+Our strategies and growth plans accounts ESG aspects to make sure that we operate in a responsible environment and
+create value for our customers and stakeholders. We have already started towards a long-term and revolutionary path of
+becoming an energy-self-sufficient-nation while benefiting the society and the environment. VIL has complete faith in
+its targets and roadmaps to grow in a sustainable manner.
+8. Details of the highest authority responsible Mr. Akshaya Moondra
+for implementation and oversight of the Chief Executive Officer
+akshaya.moondra@vodafoneidea.com
+Business Responsibility policy (ies).
+9. Does the entity have a specified Committee
+of the Board/ Director responsible for decision
+making on sustainability related issues?
+(Yes / No). If yes, provide details.
+
+108
+
+At present VIL has no specific Committee responsible for decision making on
+sustainability related issues. However, there is a group of SPOCs from different
+functions who meet on regular basis to discuss about the sustainability
+related issues.
+
+
+Directors’
+Report
+
+Management Discussion
+and Analysis Report
+
+Business Responsibility
+and Sustainability Report
+
+Corporate
+Governance Report
+
+Financial
+Statements
+
+10. Details of Review of NGRBCs by the Company:
+Subject for Review
+
+Indicate whether review was
+Frequency (Annually/ Half
+undertaken by Director /
+yearly/ Quarterly/ Any other –
+Committee of the Board/
+please specify)
+Any other Committee
+P1 P2 P3 P4 P5 P6 P7 P8 P9 P1 P2 P3 P4 P5 P6 P7 P8 P9
+
+Performance against above policies and
+follow up action
+
+Review undertaken by concerned
+departments.
+
+Quarterly
+
+Compliance with statutory requirements
+of relevance to the principles and
+rectification of any non-compliances
+
+Review undertaken by concerned
+departments.
+
+Quarterly
+
+11. Has the entity carried out independent
+assessment/ evaluation of the working of
+its policies by an external agency? (Yes/
+No). If yes, provide name of the agency.
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+No
+12. If answer to question (1) above is “No” i.e., not all Principles are covered by a policy, reasons to be stated:
+Questions
+P1 P2 P3 P4 P5 P6 P7 P8 P9
+The entity does not consider the principles material to its business (Yes/No)
+The entity is not at a stage where it is in a position to formulate and implement the policies on specified principles (Yes/No)
+The entity does not have the financial or/human and technical resources available for the task (Yes/No)
+It is planned to be done in the next Financial Year (Yes/No)
+Any other reason (please specify)
+Table 1- Weblinks of the Policies aligned to NGRBC Principles
+P1
+P2
+P3
+P4
+P5
+
+Ethics, Transparency and Accountability: Businesses should conduct and govern
+themselves with integrity and in a manner that is Ethical, Transparent and Accountable
+Product Lifecycle Sustainability: Businesses should provide goods and services in a
+manner that is sustainable and safe
+Employee Well-being: Businesses should respect and promote the well-being of all
+employees, including those in their value chains
+Stakeholder Engagement: Businesses should respect the interests of and be
+responsive to all its stakeholders
+Promoting Human Rights: Businesses should respect and promote human rights
+
+P6
+
+Protection of Environment: Businesses should respect and make efforts to protect
+and restore the environment
+
+P7
+
+Responsible Policy Advocacy: Businesses, when engaging in influencing public and
+regulatory policy, should do so in a manner that is responsible and transparent
+Support Inclusive Growth: Businesses should promote inclusive growth and equitable
+development
+Providing Customer Value: Businesses should engage with and provide value to their
+consumers in a responsible manner
+
+P8
+P9
+
+Code of Conduct
+Speak Up Policy
+Energy and Carbon
+Management Policy
+Code of Conduct
+Privacy Policy
+Code of Conduct
+Privacy Policy
+HSW Policy
+Code of Conduct
+Energy and Carbon
+Management Policy
+Code of Conduct
+Code of Conduct
+Code of Conduct
+
+ANNUAL REPORT 2022-23
+
+109
+
+
+VODAFONE IDEA LIMITED
+
+SECTION C: Principle wise Performance Disclosure
+This section is aimed at helping entities demonstrate their performance in integrating the Principles and Core Elements with
+key processes and decisions. The information sought is categorized as “Essential” and “Leadership”. While the essential
+indicators are expected to be disclosed by every entity that is mandated to file this report, the leadership indicators may
+be voluntarily disclosed by entities which aspire to progress to a higher level in their quest to be socially, environmentally
+and ethically responsible.
+Principle 1: Businesses should conduct and govern themselves with integrity and in a manner that is
+Ethical, Transparent and Accountable.
+Essential Indicators
+1.
+
+Percentage coverage by training and awareness programmes on any of the principles during the Financial Year:
+
+Segment
+
+Board of
+Directors
+Key Managerial
+Personnel
+Employees other
+than BOD and
+KMPs
+
+Total number of
+training and awareness
+programmes held
+
+Topics / principles covered under
+the training and its impact
+
+NA
+
+NA
+
+% age of persons in
+respective category
+covered by the
+awareness programmes
+NA
+
+NA
+
+NA
+
+NA
+
+Overall - 99 % coverage
+Internal ILT / VILT on people
+development - 9000 employees covered
+Gyanodaya - Leadership development
+programs - 136 employees covered
+GVC - online courses and videos 8,57,249 completions
+Not applicable as VIL does not have any workers
+
+Internal ILT / VILT - 191
+Gyanodaya programs - 20
+GVC Courses & Videos 16,666
+
+Workers
+2.
+
+Details of Fines/Penalties/Punishment/Award/Compounding Fees/Settlement Amount paid in
+proceedings (by the Entity or by Directors/KMPs) with Regulators/Law Enforcement Agencies/Judicial
+Institutions in the Financial Year.
+Monetary
+NGRBC Principle
+
+Name of the Regulatory/
+Enforcement agencies/
+Judicial institution
+
+Amount
+(In `)
+
+Brief of the
+Case
+
+Has an appeal
+been preferred?
+(Yes / No)
+
+Penalty/ Fine
+
+0
+
+0
+
+0
+
+0
+
+No
+
+Settlement
+
+0
+
+0
+
+0
+
+0
+
+No
+
+Compounding Fee
+
+0
+
+0
+
+0
+
+0
+
+No
+
+Amount
+(In `)
+
+Brief of the
+Case
+
+Has an appeal
+been preferred?
+(Yes / No)
+
+Non-Monetary
+NGRBC Principle
+
+Name of the Regulatory/
+Enforcement Agencies/
+Judicial institution
+
+Imprisonment
+
+0
+
+Punishment
+Of the instances disclosed in above
+Question, details of the Appeal/ Revision
+preferred in cases where monetary or
+non-monetary action has been appealed
+110
+
+Case Details
+
+Name of the Regulatory/Enforcement
+Agencies/Judicial Institutions
+Not applicable
+
+
+Directors’
+Report
+
+Management Discussion
+and Analysis Report
+
+Corporate
+Governance Report
+
+Business Responsibility
+and Sustainability Report
+
+Financial
+Statements
+
+3.
+
+Does the entity have an anti-corruption or anti-bribery policy? If yes, provide details in brief and if
+available, provide a web-link to the policy.
+
+•
+
+Yes, VIL upholds the highest standards of integrity and transparency through its Code of Conduct (CoC). The same
+can be accessed at “Code of Conduct”. VIL has a robust anti-bribery and anti-corruption policy embedded within the
+Code of Conduct. As per the Code, any Director, full and part-time employees, subsidiaries and any other authorized
+representative of VIL should endeavour to deal fairly across all interactions and routine business activities. As per the
+policy, employees and their relatives are not permitted to offer or receive bribes in the form of gifts, cash, facilities,
+or any other manner, either directly or indirectly.
+
+•
+
+The policy also provides guidelines on due diligence to be exercised at the time of selecting firms/entities for doing
+business, to avoid risks of bribery and corruption.
+
+•
+
+Training on Anti-Corruption and Anti-Bribery: VIL employees are required to undergo an annual refresher training on
+the policy to acknowledge their understanding and commit to adhering to the defined guidelines.
+
+•
+
+Monitoring and Redressal of Corruption cases: VIL has provided a whistle-blower mechanism to all employees and
+third parties to report any concerns associated with unethical business practices, including corruption and bribery.
+
+•
+
+VIL has a formal procedure to investigate and address any complaint on bribery/ corruption and takes suitable
+disciplinary action in accordance with its Consequence Management Policy. Such misconduct is periodically reported
+to the Audit Committee of the Board. Disciplinary actions can include penalties, legal action and even termination of
+employment or business contract, depending upon severity of the breach.
+
+The anti-bribery policy forms part of the CoC and reiterates that VIL does not tolerate any kind of facilitation payments. All
+business partners are also expected to follow similar standards of ethics when conducting business with VIL. Every vendor
+/ supplier contract and purchase order include clauses on ethical purchase, bribery and corruption.
+4.
+
+5.
+
+6.
+
+Number of Directors/KMPs/Employees/Workers against whom disciplinary action was taken by any Law
+Enforcement Agency for the charges of bribery/ corruption:
+Financial Year 2022-23
+
+Financial Year 2021-22
+
+Directors
+
+0
+
+0
+
+KMPs
+
+0
+
+0
+
+Employees
+
+0
+
+0
+
+Workers
+
+0
+
+0
+
+Financial Year 2022 – 23
+
+Financial Year 2021 - 22
+
+Number of complaints received in relation to
+issues of Conflict of Interest of the Directors.
+
+0
+
+0
+
+Number of complaints received in relation to
+issues of Conflict of Interest of the KMPs.
+
+0
+
+0
+
+Details of complaints with regard to conflict of interest:
+
+Provide details of any corrective action taken or underway on issues related to Fines/Penalties/Action
+taken by Regulators/Law Enforcement Agencies/Judicial Institutions, on cases of corruption and conflicts
+of interest.
+Not applicable, since no fines, penalties or actions were imposed by regulatory, law enforcement or judicial authorities
+on cases related to corruption and conflicts of interest.
+
+ANNUAL REPORT 2022-23
+
+111
+
+
+VODAFONE IDEA LIMITED
+
+Leadership Indicators
+1.
+
+2.
+
+Awareness programmes conducted for value chain partners on any of the principles during the Financial Year:
+Total number of awareness
+programmes held
+
+Topics / principles covered
+under the training
+
+Percentage of value chain
+partners covered (by value
+of business done with such
+partners) under the awareness
+programmes
+
+2
+
+VIL Health and Safety norms to all
+High-Risk suppliers
+
+100%
+
+Does the entity have processes in place to avoid/ manage conflict of interests involving members of
+the Board? (Yes/No) If yes, provide details of the same.
+Yes, as part of the Governance ecosystem, VIL has adopted robust systems to manage conflict of interests. The
+Code of Conduct requires Board Members to avoid situations that present a potential or actual conflict between their
+interest and the interest of VIL.
+If anyone from our entity finds themselves in a position where their personal and business interests potentially came
+into conflict, they are required to declare, obtain approval and register these potential conflicts of interests. To help
+them decide whether they are facing a conflict of interest, they can imagine themselves explaining their actions to
+friends, a colleague or the media and consider whether they would feel comfortable. VIL’s Code of Conduct covers
+guidelines related to Conflict of Interest. It is applicable to all Board of Directors and employees. It provides guidelines
+for avoiding any conflict of interest, both actual or apparent, and the mechanism to report any such situations that
+may give rise to a potential conflict.
+Vodafone Idea’s Related Party Transactions Policy is also present among VIL which intends to ensure that proper
+reporting, approval and disclosure processes are in place for all transactions between VIL and related parties. The Policy
+disallows the concerned or interested Director to participate in any discussion or approve contracts or arrangements
+with related parties, to avoid potential conflicts of interest.
+
+Principle 2: Businesses should provide goods and services in a manner that is sustainable and safe.
+Essential indicators
+1.
+
+Percentage of R&D and Capital Expenditure (CAPEX) Investments in specific technologies to improve
+the environmental and social impacts of product and processes to total R&D and Capex Investments
+made by the entity, respectively.
+Financial Year
+2022-23
+R&D
+Capex
+
+2.
+
+a.
+
+Financial Year
+2021-22
+
+Details of improvements in
+environmental and social impacts
+
+Not Recorded
+
+Not Applicable
+
+Does the entity have procedures in place for sustainable sourcing?
+Yes, 100% suppliers are onboarded in VIL, based on evaluation carried out by the Commercial function by collection
+of supplier data, analysis of the data, checking financial stability, visits to the supplier facilities, assessment as
+per process & ratings on questionnaires and cross reference from the Customers. Vendor must be compliant
+with all VIL policies like Code of Conduct, Anti-Bribery, Economic Sanctions & Trade Controls, Data Privacy
+& Protection Policy, Business Resilience, Information Security Policy and Health, Safety and Wellbeing Policy.
+Supplier must submit policy acceptance before vendor onboarding in system.
+
+b.
+		
+112
+
+If yes, what percentage of inputs were sourced sustainably?
+100% of the inputs were sourced sustainably
+
+

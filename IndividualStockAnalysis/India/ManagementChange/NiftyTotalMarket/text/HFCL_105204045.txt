@@ -1,0 +1,183 @@
+HFCL Limited
+
+El
+
+(formerly Himachal Futuristic Communications Ltd.)
+8, Commercial Complex, Masjid Moth, Greater Kailash - II,
+New Delhi - 110048, India
+Tel
+: (+91 11) 3520 9400, 3520 9500 Fax: (+9111) 3520 9525
+Web : www.hfcl.com
+Email
+secretarial@hfcl.com
+
+HFCL GROUP
+
+January 12, 2022
+
+HFCL/SEC/21-22
+
+The BSE Ltd.
+1st Floor, New Trading Wing, Rotunda Building
+Phiroze Jeejeebhoy Towers, Dalal Street, Fort
+Mumbai - 400001
+corp.relations@bseindia.com
+Security Code No.: 500183
+RE:
+
+The National Stock Exchange of India Ltd.
+Exchange Plaza, $th Floor, C - 1, Block G
+Bandra - Kurla Complex, Bandra (E)
+Mumbai - 400051
+cmlist@nse.co.in
+Security Code No.: HFCL
+
+Intimation under Regulation 30 read with Schedule Ill to the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015.
+
+Subject: Press Release: HFCL Chooses CommAgility 5G Software for Indoor Small Cells.
+
+Dear Sir(s)/ Madam,
+
+We are pleased to announce to all our stakeholders that HFCL Limited has chosen CommAgil ity as its key
+technology partner and shall use its SG new radio (NR) software in its SG indoor small cells.
+
+The Company is investing in building a complete portfolio of products for SG Radio Access Network and
+SG Transport. This includes 8T8R/32T32R Macro RU, Indoor /Outdoor Small Cell, Cell Site Router and
+Aggregation Routers for fronthaul, midhaul and backhaul.
+
+We are also enclosing a Press Release in this connection.
+We request to take the above information on your records and disseminate the same on your respective
+websites.
+Thanking you.
+Yours faithfully,
+
+(Manoj Baid)
+Senior Vice-President (Corporate) &
+Company Secretary
+Encl.: Press Release.
+
+Regd. Office & Works: 8, Electronics Complex, Chambaghat, Solan-173 213 (H.P.) Tel.: (01792) 230644, 230645, 230647, Fax: (01792) 231902
+Corporate Identity Number: L64200HP1987PLC007466
+
+
+~ Wireless
+
+~ Telecom Group
+HFCL Chooses CommAgility SG Software for Indoor Small Cells
+Delhi, India and Parsippany, New Jersey, USA - January 12, 2022 - HFCL Limited (NSE: HFCL &
+BSE:500183) and Wireless Telecom Group, Inc. (NYSE American: WTT) announced today that
+telecom innovator HFCL has chosen CommAgility's SG new radio (NR) software for use in its
+SG indoor small cells. HFCL is using CommAgility's flexible, configurable SG NR physical layer
+(PHY) and Digital Front-End (DFE) software for deployment across consumer, enterprise and
+industry verticals. As part of CommAgility's implementation, the Company is providing support
+services to install its software with HFCL's baseband and RF hardware.
+HFCL is investing in building a complete portfolio of products for SG Radio Access Network and
+SG Transport. This includes 8T8R/32T32R Macro RU, Indoor/Outdoor Small Cell, Cell Site
+Router and Aggregation Routers for fronthaul, midhaul and backhaul.
+"CommAgility is a key technology partner for HFCL," said Mr. Mahendra Nahata, Managing
+Director at HFCL. "We selected CommAgility due to the flexibility, features, and performance
+of its PHY software, as well as its proven track record in 4G and SG applications.
+CommAgility provides the L1 PHY which is a critical module of our SG Indoor Small Cell. Its indepth understanding of NXP's baseband platforms and its strong partnership with NXP are
+crucial to enable a highly optimized L1 PHY running on NXP's baseband platform," added Mr.
+Mahendra Nahata.
+"We're delighted that HFCL have chosen our SG NR software - we look forward to working
+closely with them and supporting their innovative approach to SG infrastructure," said Edward
+Young, Senior Vice President and Managing Director at CommAgility. "As one of India's largest
+integrated telecom network providers, they have an opportunity to shape the next generation
+of wireless systems."
+As part of its SG Radio Access Network (RAN) portfolio, HFCL is investing in building a portfolio
+of SG Small Cell products that include both Indoor and Outdoor as well as FRl and FR2
+frequency bands. HFCL will benefit from CommAgility PHY software that supports this range of
+SG small cell products, allowing HFCL maximum design, development and deployment
+flexibility. As the 3GPP specifications evolve, HFCL will also benefit from the continuous
+innovation of CommAgility to evolve the PHY to meet new customer requirements.
+
+J.
+
+ll\✓_)
+
+()'v
+LL
+
+
+CommAgility is supplying its SmallCellPHY-5G software, which provides a 5G base station, or
+gNodeB, implementation of the physical layer. The software is highly configurable with a modular
+architecture and is tailored for use with NXP Layerscape® wireless SoC devices.
+
+-END-
+
+About HFCL
+
+HFCL Limited is a leading technology enterprise engaged in manufacturing of high-end Transmission
+and Access Equipment, Optical Fiber, Optical Fiber Cables (OFC) and is specialized in setting up
+modern communication network for Telecom Service Providers, Railways and Defence.
+The Company has state-of-the-art Optical Fiber and Optical Fiber Cable manufacturing plants at
+Hyderabad, Optical Fiber Cable manufacturing plant in Goa and in its subsidiary i.e. HTL Limited at
+Chennai along with FRP and ARP Rod manufacturing plant in its subsidiary at Hosur.
+The Company's in-house Centre for Excellence in Research located at Gurgaon & Bengaluru along
+with invested R&D Houses and other collaborators at different locations in India and abroad,
+innovate futuristic range of technology products and solutions. Some of the newly developed
+products through R&D are Wi-Fi Systems, Unlicensed Band Radios, Switches, Electronic Fuses,
+Electro optic devices, and Video Management Systems. There is a suite of products under
+development, which include Software Defined Radios, Routers, PON, 5G Transport and Radio
+products, Wi-Fi 6 access points, Point-to-multipoint Radios and Ground Surveillance Radars among
+others.
+Visit www.hfcl.com for more information .
+For further details please contact:
+HFCL Limited
+
+Manoj Baid/Amit Agarwal
+Email:
+manoj.baid@hfcl.com
+amit.agarwal@hfcl.com
+Contact: 011 3520 9400
+Adfactors PR
+
+Poonam Saney Makhija/ Shivangi Sinha
+Email:
+poonam.saney@adfactorspr.com
+shivangi.sinha@adfactorspr.com
+Contact: 9819004968/ 9836643500
+
+
+About Wireless Telecom Group
+Wireless Telecom Group, Inc., comprised of Boonton, CommAgility, Holzworth, Microlab, and
+Noisecom, is a global designer and manufacturer of advanced RF and microwave components,
+modules, systems, and instruments. Serving the wireless, telecommunication, satellite, military,
+aerospace, semiconductor, and medical industries, Wireless Telecom Group products enable
+innovation across existing and emerging wireless technologies. With a product portfolio including
+peak power meters, signal generators, phase noise analyzers, signal processing modules, 5G and
+LTE PHY/stack software, power splitters and combiners, GPS repeaters, public safety components,
+noise sources, and programmable noise generators, Wireless Telecom Group supports the
+development, testing, and deployment of wireless technologies around the globe.
+
+Wireless Telecom Group, lnc.'s website address is wirelesstelecomgroup.com . Except for
+historical information, the matters discussed in this news release may be considered "forwardlooking" statements within the meaning of Section 27 A of the Securities Act of 1933, as
+amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Such
+statements include declarations regarding the intent, belief, or current expectations of the
+Company and its management. Prospective investors are cautioned that any such forwardlooking statements are not guarantees of future performance and involve a number of risks and
+uncertainties that could materially affect actual results . Such risks and unce rtainties are
+identified in the Company's reports and registration statements filed with the Securities and
+Exchange Commission, including its Annual Report on Form 10-K for the year ended December
+31, 2020.
+Investor Contact
+Andrew M. Berger
+Managing Director
+SM Berger& Company
+(216) 464-6400
+andrew@smberger.com
+
+Marketing Contact
+Nick Daines
+nick@lumenpr.com
+Tel: +44 (0) 115 8412109
+Mobile: +44 (0) 7958 534731
+Wireless Telecom Group Inc.
+25 Eastmans Road
+Parsippany, NJ 07054
+Tel: (973) 386-9696
+Fax: (973) 386-9191
+www.wtcom.com
+
+

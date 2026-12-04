@@ -1,0 +1,956 @@
+A
+August 28, 2023
+1) National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra Kurla Complex, Bandra (E),
+Mumbai – 400 051
+Scrip Symbol: KFINTECH
+
+CS&G/STX/SQ2023/27
+2) BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400 001
+Scrip Code: 543720
+
+Sub. :
+
+Submission of Annual Report for the Financial Year 2022-23 including the Notice of
+the 6th Annual General Meeting of the Company
+
+Ref.
+
+Regulation 34 of the LODR Regulations
+
+:
+
+Dear Sir / Madam,
+Further to our letter reference no. CS&G/STX/JQ2023/33 dated June 23, 2023 and letter reference no.
+CS&G/STX/SQ2023/10 dated July 28, 2023, pursuant to Regulation 34 and other applicable
+provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (“LODR Regulations”), please find enclosed herewith the Annual
+Report for the Financial Year 2022-23 including the Notice of the 6th Annual General Meeting of the
+Company (“AGM”).
+The 6th AGM of the Company will be held on Monday, September 25, 2023 at 03:00 p.m. IST
+through Video Conferencing / Other Audio-Visual means.
+In compliance with the General Circular No. 10/2022 dated December 28, 2022, other Circulars
+issued by the Ministry of Corporate Affairs (“MCA Circulars”), and Master Circular No. SEBI/HO/
+CFD/PoD2/CIR/P/2023/120 dated July 11, 2023, issued by SEBI, the Annual Report for the Financial
+Year 2022-23 including the Notice of the AGM along with the instructions regarding e-voting is being
+sent by electronic mode only to those members whose names appear in the Register of Members / list
+of Beneficial Owners, maintained by the Depositories as on Friday, August 25, 2023, and whose
+e-mail ids are registered with the Registrar and Transfer Agent / Depository Participants.
+The details such as manner of registering / updating e-mail ids, procedure for remote e-voting and
+joining the AGM through VC facility and e-voting thereat have been set out in the Notice of the
+AGM.
+Members whose names appear in the Register of Members / list of Beneficial Owners, maintained by
+the Depositories as on Monday, September 18, 2023, being the cut-off date, are entitled to vote on the
+resolutions set out in the Notice of the AGM and attend the AGM.
+The Company has engaged the services of National Securities Depository Limited as the agency to
+provide the e-voting facility. The remote e-voting period will commence on Friday, September 22,
+2023, 09:00 a.m. IST and will end on Sunday, September 24, 2023, 05:00 p.m. IST. In addition, the
+facility for voting through e-voting system shall also be made available during the AGM.
+
+CIN: L72400TG2017PLC117649
+compliance.corp@kfintech.com
+
+
+This is for your information and records.
+Thanking you,
+Yours faithfully,
+For KFin Technologies Limited
+Digitally signed by
+ALPANA
+ALPANA UTTAM
+KUNDU
+UTTAM
+Date: 2023.08.28
+KUNDU
+15:45:16 +05'30'
+Alpana Kundu
+Company Secretary and Compliance Officer
+ICSI Membership No.: F10191
+Encl.: a/a
+
+
+Future
+forward
+
+Technology-led | Innovation-inspired | Future-ready
+WWW.KFINTECH.COM
+
+Annual Report
+
+FY 2022-23
+
+
+ANNUAL REPORT 2022-23
+
+THE CONTENTS
+Corporate overview
+
+Statutory reports
+
+Theme introduction
+
+01
+
+Management Discussion and Analysis
+
+36
+
+Thank you! for believing in us!
+
+02
+
+Board’s Report
+
+60
+
+Chairman’s message
+
+03
+
+Corporate Governance Report
+
+77
+
+MD & CEO’s message
+
+06
+
+Business Responsibility and Sustainability Report
+
+96
+
+About the company
+
+10
+
+Product and service offering
+
+14
+
+Financial statements
+
+Business model
+
+17
+
+Independent Auditor's Report (Standalone)
+
+122
+
+Customer relations
+
+18
+
+Standalone Financial Statements
+
+132
+
+Technology infrastructure
+
+20
+
+Independent Auditor's Report (Consolidated)
+
+197
+
+Human resources
+
+22
+
+Consolidated Financial Statements
+
+206
+
+Corporate social responsibility
+
+28
+
+Key performance indicators
+
+30
+
+Salient features of financial statements of
+subsidiaries and associate companies
+
+277
+
+Board of Directors
+
+32
+
+Leadership team
+
+35
+
+Notice of Annual General Meeting
+
+280
+
+Revenue
+
+` 7,200 Million
+12.59%
+
+EBITDA
+
+` 2,980 Million
+3.54%
+
+AAUM serviced
+
+`12,804 Billion
+6.96%
+
+To get this report
+online and for any
+other information,
+log on to:
+www.kfintech.com
+
+PAT
+
+` 1,957 Million
+31.77%
+
+229 Million
+
+Folios served (119 million in
+investor solutions and 110 million
+in issuer solutions)
+
+
+Future
+forward
+Technology-led I Innovation-inspired I
+Future-ready
+
+As the world embraces digital transformation, with the
+financial sector at its helm, we are poised to take the big leap
+forward and shape our future.
+
+At KFin Technologies Limited (KFintech), we have established
+ourselves as a cornerstone within the capital market
+ecosystem, leveraging the solid foundation built over the last
+many years.
+We have built a solid portfolio of products and services that
+are powered by cutting-edge technology, and capable of
+efficiently servicing multiple asset classes in India and globally.
+We have created a knowledgeable and skilled team who bring
+in unparalleled expertise.
+We have cultivated long-standing relations with customers,
+and in many ways participated in shaping the future of capital
+market industry with path defining initiatives.
+Our efforts have earned us a leading position in the market.
+
+Marching ahead on this journey, we recently completed our
+initial public offer (IPO) to unlock further potential and unleash
+greater value creation for all stakeholders. Furthermore,
+we made critical strategic investments to strengthen
+our presence in new lines of business and reinforce our
+technology capabilities.
+True to our vision, we seek to remain the trusted technology
+partner to all financial service providers.
+As we expand our business across geographies and asset
+classes, existing and newer, we are committed to delivering
+comprehensive end-to-end technology services to ensure our
+client’s success and growth.
+
+We will empower them by staying
+technology-led, innovation-inspired,
+and future-ready.
+
+
+Thank You!
+for believing in us!
+We are grateful for the trust and confidence that investors have reposed
+on us, as evident in our public issue getting oversubscribed by 2.99 times
+(excluding the Anchor Investor Portion)*.
+The issue, an Offer for Sale by promoters, General Atlantic Singapore
+Fund Pte. Limited, is a major milestone in our journey. The overwhelming
+response gives us encouragement and motivation to build on our market
+leading position across the diversity of our businesses and take KFintech to
+greater heights and create long-term wealth for all.
+Thank you.
+
+02
+
+Issue Size
+
+The Offer was subscribed to the extent of
+
+` 15,000 Million
+
+2.99 times
+
+*Source: NSE and BSE; Listed on December 29, 2022
+
+(excluding the Anchor Investor Portion)*
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+Chairman’s message
+
+Vishwanathan Mavila Nair
+Chairperson and Non-Executive Director
+
+Dear Stakeholders,
+It gives me immense pleasure to present our first annual report
+post public listing. I express my heartfelt gratitude to all the
+shareholders for the faith shown in our business model and
+vision. Your support has made our offer for sale successful. It
+is a momentous occasion for us, and would be pivotal in our
+next phase of growth and expansion.
+The recent times have been eventful for the capital market
+ecosystem, marked by sustained disruptions from new
+technology introductions, innovations in asset classes and
+increased volatilities. Yet, backed by our technology excellence
+and market knowledge, we continued to grow our market
+leading position and emerged stronger. The strength and
+enthusiasm to do this and beyond, is driven by the trust
+bestowed upon us by each one of you. We are delighted to
+have you as partners in our endeavors and remain committed
+to delivering value sustainably over the long term.
+
+Built on a solid foundation
+KFintech is a young, dynamic and enterprising entity with
+technology and innovation at core. Starting with a humble
+beginning by providing issuer solutions, our team has
+exhibited great vigor to expand operations beyond boundaries
+and traditional asset classes. Our business today spans Investor
+Solutions covering domestic mutual funds, international
+investor solutions in Southeast Asia and beyond, alternatives
+and wealth management, and pension services. We offer
+Issuer Solutions to corporates in India. We also operate a
+center of excellence for one of the world’s largest registrars to
+provide outsourcing solutions services in mortgage, legal, F&A,
+and transfer agency through Global Business Services.
+Our journey thus far has been fulfilling with several
+milestones. Allow me to highlight a few accomplishments.
+We are the largest investor solutions provider and registrar
+and transfer agent (RTA) in India and amongst the largest
+Annual Report 2022-23
+
+03
+
+
+globally, handling nearly 230 million folios between mutual
+funds and equity. Our value delivery excellence has resulted
+in 15 out of the last 22 new asset management companies in
+India, choosing us to manage their operations. With this, we
+are today the largest service provider to domestic mutual fund
+industry in India and have 26 out of the 45 asset management
+companies as our clients. We take pride in serving four of the
+top 10 AMCs (by size) and six of the top 7 fastest growing
+AMCs (by percentage).
+In the Issuer Solutions business, we are market leaders with
+an impressive 47% market share by market cap of NSE 500
+companies. With over 5,300 corporate clients, including
+unlisted and listed companies, we have solidified our position
+as a trusted partner. We hold the distinction of being the
+first and the only investor solution provider in India having
+international operations.
+
+Orchestrating new engines of growth
+Domestic mutual fund investor solutions and issuer solutions
+have traditionally been our key growth drivers. However,
+in cognizance of the rising significance of financial services
+we have strategically expanded beyond. We have carefully
+and purposefully set-up new growth engines in high growth
+potential areas. This includes expanding internationally and
+diversifying to newer asset classes of alternatives, pensions,
+private retirement schemes and bond markets.
+These younger business areas are registering faster growth,
+helping us reduce dependency on the larger businesses. The
+progress made in the international investor solutions business,
+alternative and wealth management, and pensions services
+has been encouraging. We have expanded our client base
+across these new segments on the back of strong business
+development efforts and wins from our recently started GIFT
+City operations. We have also expanded beyond Asia by
+securing our first client in Canada, leveraging the strength of
+our recently acquired fund administration platform company,
+Hexagram. Our international operations now span across
+
+Domestic Mutual Funds
+
+15
+
+Issuer Solutions
+
+22 47%
+
+won
+of last
+new AMCs as clients
+
+market share by market
+capitalisation of NSE 500
+companies
+
+Hong Kong, Malaysia, Philippines, Indonesia and Canada with
+Thailand and Singapore soon to commence operations.
+Overall, in FY 2022-23, the international and other investor
+solutions businesses grew by 34.69%. The share of nonmutual fund revenues stood at nearly 31%, up from 28% in
+the previous year.
+
+Differentiating with technology
+We have been an innovative company, and attribute our
+success to the differentiation and robust operating model
+that we have been able to create through it. Our modern
+technology stacks are setting new benchmarks in service
+offerings, and are scalable, cloud-ready with multi-geography
+suitability. Additionally, we have developed over 20 valueadded products and services in the last 4 years, including
+two new launches in FY 2022-23. Many of these offerings
+are industry-first and sector-agnostic, providing enhanced
+customer experience and optimizing operational efficiency
+and costs, thus assisting our client’s growth. We are effectively
+monetizing them directly or indirectly through cross-selling
+and up-selling opportunities.
+We are proud to have been honored with the prestigious AsiaPacific Stevie Award in the gold category for innovation and
+digital transformation work in the financial services space. The
+award is in context of our groundbreaking efforts to digitally
+transform the IPO subscription model during management
+of India’s largest IPO ever, of LIC of India. During the process,
+we successfully created several platinum standards in terms of
+technological solutions.
+
+Being a purposeful organization
+We are proud to have been honored with the
+prestigious Asia-Pacific Stevie Award in the gold
+category for innovation and digital transformation
+work in the financial services space. The award is in
+context of our groundbreaking efforts to digitally
+transform the IPO subscription model during
+management of India’s largest IPO ever, of LIC of India.
+
+04
+
+KFin Technologies Limited
+
+We are aware of our responsibilities and ensure operating with
+a clear sense of purpose in full compliance to ESG standards.
+Our dedicated efforts have won us the coveted overall
+rating of ESG-RISK A for the period ended March 31, 2022
+(assessment for FY 2022-23 is in progress). This positions us
+as the best company in our industry, among the 19 issuers,
+and the second-best company overall among the 616 issuers.
+The rating establishes our leadership in ESG practice and in
+managing material risks.
+
+
+CORPORATE OVERVIEW
+
+Board independence, business ethics and data privacy
+& security are areas where we have excelled. On the
+environmental front, we have reduced GHG emissions
+through energy efficiency measures alongside ensuring
+effective waste and water management. On the social pillar,
+we have steadily progressed towards becoming an employer
+of choice with efforts around equal opportunity, safety and
+training and development. We collaborate with institutions
+including schools and colleges to support youth in education,
+innovation, technical skillset, financial literacy, fine arts,
+restoring bio-diversity etc. On the governance pillar, we
+have worked diligently towards enhancing ethical practices,
+compliances, transparency and accountability, and protecting
+the rights of our stakeholders.
+We remain committed to continually improve ESG practices,
+and secure our long-term sustainability.
+
+Powering long-term growth
+We see significant opportunities both in India and our
+International markets. Indian economy is rapidly growing, with
+rising per capita income, increasing financial awareness and
+interests from global investors. This has increased activities
+in the capital market ecosystem, and we see continued
+expansion and financialization.
+The international markets where we have established a
+presence offer even more exciting prospects. The overall
+assets under management in the South-East Asia market is
+double that of India’s, with limited third-party service providers
+at scale and a growing affinity for outsourcing services like
+transfer agency and fund administration together. The capital
+markets here are equally attractive and expected to witness
+traction. The global fund administration market is poised
+for significant growth driven by expansion of the global
+alternative segment. With increasing product complexity
+and globalization, along with the need to adhere to complex
+regulatory changes and meet demand for automation
+and real-time information, the role of third-party fund
+administrators like KFintech shall become increasingly crucial.
+We are determined to grow, supported by our solid
+established business model and best-in-class technology
+platforms, products, and people. As market leaders, we
+also understand our responsibilities and remain committed
+to enabling a healthy capital market ecosystem across our
+regions of presence, to benefit all stakeholders including our
+customers, the distribution channels and the investors.
+We are confident of the long term, and will continue to
+invest in technology, processes, business development
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+As market leaders, we also understand our
+responsibilities and remain committed to
+enabling a healthy capital market ecosystem
+across our regions of presence, to benefit all
+stakeholders including our customers, the
+distribution channels and the investors.
+
+and attracting the right talent to further strengthen our
+performance. We will continue to explore organic and
+inorganic growth opportunities, adding value for our clients
+and investors. We have a proven track record of undertaking
+strategic acquisitions and effectively integrating and growing
+them. Last year, we acquired Hexagram, a specialist in fund
+administration solutions. Since then, we have enhanced its
+portfolio to offer end-to-end fund administration. It helped us
+win new clients in India and global markets and positioned us
+as a preferred global fund administrator.
+Continuing the journey, we made two new strategic
+acquisitions. In March 2023, we have invested for a minority
+stake in Fintech Products and Solutions India Private Limited
+that runs the TSP, MoneyOne, and is the licensed owner of
+OneMoney, India’s first Account Aggregator (AA) with over
+40% market share. In April 2023, we also acquired 100%
+stake in WebileApps (India) Private Limited to accelerate our
+product development in SaaS and PaaS models, deepen our
+technology finesse in cloud, artificial intelligence, machine
+learning, UI/UX and mobility solutions
+
+Closing message
+On behalf of the entire Board, I once again thank all the
+shareholders for believing in us. I extend my gratitude to our
+customers for choosing us as partners and our employees who
+have been at the forefront to ensure our success. I also thank
+the regulators, government, capital market participants and
+industry peers, and reaffirm our commitment to collaborate
+in driving the growth of the capital market ecosystem and
+promoting thought leadership.
+We remain dedicated to creating long-term value for all our
+stakeholders including shareholders, customers, employees,
+Government, and the society. We earnestly seek your
+sustained support for a better tomorrow.
+Warm regards,
+Vishwanathan Mavila Nair
+Chairperson and Non-Executive Director
+
+Annual Report 2022-23
+
+05
+
+
+MD & CEO’s message
+
+Sreekanth Nadella
+Managing Director and CEO
+
+Dear Stakeholders,
+I am delighted to report our performance for the year through
+this maiden annual report as a listed entity. At the outset,
+I thank all investors for the overwhelming confidence shown in
+our growth story and responding enthusiastically to our offer
+for sale of equity shares aggregating `15,000 million. Your
+support has been truly remarkable and motivates us to ascend
+to greater heights.
+FY 2022-23 has been an outstanding year. Even as we got
+busy with getting the Company listed, we maintained sharp
+focus on business to deliver resounding performance, meeting
+the expectations and aspirations of our valued shareholders.
+More importantly, we diligently executed several strategic
+plans that lay the foundation for a stronger, reliable and
+profitable growth in the years to come.
+
+06
+
+KFin Technologies Limited
+
+Operating in a volatile market
+The overall operating environment in FY 2022-23 was
+challenging. Heightened fears of the world going into
+recession along with rising inflation and interest rates, resulted
+in a highly volatile market. Overall, the mutual fund AAUM
+grew 5.55% compared to a strong growth of 19.56% in
+the previous year. Through the year, the markets witnessed
+sustained increase in equity AUM and SIP retail channel
+inflows, which are stickier and efficient routes, indicating the
+growing trust of investors in India's equity and capital markets.
+The other asset classes also increased including alternative
+investment funds and pensions.
+In the global context, the markets in South-East Asia were
+reasonably tepid, underpinned by mark-to-market erosion in
+the stock markets.
+
+
+CORPORATE OVERVIEW
+
+All-round performance with market share gains
+Despite market volatility, we have delivered a resilient
+performance in FY 2022-23, supported by our solid and
+diversified business model. Revenue from operations for the
+year grew by 12.59% to `7,200.27 million. EBITDA grew by
+3.54% to `2,980.36 million with a margin of 41.39% which is
+well within our defined sustainable range. PAT grew stronger
+by 31.77% to `1,957.36 million with a margin of 27.18%.
+We saw secular growth across all our segments. Our primary
+domestic mutual funds investor solutions business continued
+to outperform the industry AAUM growth. Revenue from
+the segment grew by 8.08% to `4,972.25 million driven by
+higher equity mix in the overall AAUM and faster growth
+delivered by our clients’ portfolio. We gained market share
+in the overall AAUM which improved by 42 basis point to
+~32%. Our equity market share was stable at ~35% driven
+by a strong 23.39% growth in the retail SIP book inflows of
+our clients. SIP monthly inflows market share was at 41% in
+March 2023, a leading indicator for growth in equity AAUM
+market share. 44% of the live SIP’s investor accounts are with
+KFintech’s clients.
+The issuer solution business delivered a solid 28.14% growth
+in revenues to `1,132.96 million driven by strong retail
+participation and folios growth. We added 593 corporate
+clients, taking our total count to 5,363, and improving our
+market share by 140 basis points to 38% among NSE500
+companies. The number of folios managed by us increased
+by 7.50 million to 110 million resulting in a 230-basis point
+improvement in market share to 42% among NSE500
+companies, based on market capitalisation as on March 31,
+2023. We also had the privilege of managing India’s largest
+initial public offer (IPO) of Life Insurance Corporation of India
+besides nine other mainboard IPOs during the year.
+The international and other investor solutions segment
+which comprises younger businesses, grew at a faster
+pace, registering a 34.69% growth in revenues to
+`657.35 million.
+The journey in the international market has been encouraging.
+We started with barely eight clients and providing Registrar
+& Transfer agents (RTA) solutions in 2016. As on March 31,
+2023, we have grown to 40 clients, and emerged as a
+preferred technology partner for RTA solutions and also
+provide fund administration solutions. Revenue grew
+10x during this period. We currently operate in Malaysia,
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+We saw secular growth across all our segments.
+Revenue from operations for the year grew by
+12.59% to ` 7,200.27 million. PAT grew stronger
+by 31.77% to ` 1,957.36 million with a margin
+of 27.18%.
+
+Hongkong, Philippines, Canada, Middle East, GIFT City (India)
+and will soon start in Singapore followed by Thailand.
+FY 2022-23 was a tough year for international business, with
+mark-to-market losses in South-East Asia and resulting decline
+in AUM managed by our clients. However, we protected
+our revenue supported by minimum fee structure in our
+international contracts. We went live with GIFT City operations
+to service global alternative funds and secured a maiden
+contract in Canada where services have been started. We have
+also received in-principle regulatory clearance from Thailand’s
+Securities & Exchange Commission and expect to commence
+operations soon, once we receive the approval from Indian
+regulators. Moving into FY 2023-24, we are excited about the
+growth in this segment as we aspire to expand our services in
+future to service large asset managers and newer geographies
+including the United States and Europe, leveraging our fund
+administration capabilities.
+The alternatives & wealth management business delivered
+strong results. With 143 additions, the number of funds
+serviced by KFintech grew by 53.36%, helping us to improve
+our market share to 37% as compared to 30% last year.
+The assets under management grew by 21.80%. We also
+launched our GIFT City operations and hold the largest market
+share, managing 13 alternative funds. We won the first
+wealth management client for our Datalake platform and also
+expanded the scope of our state-of-the-art digital onboarding
+platform to include wealth management clients. We are
+confident of this segment as we continue to invest in business
+development efforts, technology and delivery excellence to
+acquire large global funds in India and abroad.
+The acquisition of Hexagram Fintech Private Limited in
+February 2022, has enhanced our capabilities. We are
+now among the very few entities from India having fund
+administration capabilities for servicing multi-asset, multigeography and multi-currency global fund managers.
+
+Annual Report 2022-23
+
+07
+
+
+Hexagram independently services 27 clients in India and
+abroad besides enabling acquisition and servicing of
+alternative clients across geographies.
+In national pension services, we are the second largest
+central record keeping agency in India and continue to
+outgrow industry. During the year, we achieved 27.99%
+growth in subscriber base to service 0.96 million subscribers,
+translating to a market share of over 7% on the overall
+subscriber base. In the corporate segment, we launched a
+new product “Futu`” and added 512 new corporate clients.
+It has also been an eventful year as we completed the phase
+1 transition of subscribers from Madhya Pradesh state
+government to our platform. We are currently re-architecting
+our channel partner platform to empower our point-ofpresence partners with seamless technology and features.
+With subscriber-first approach and digital focus, we will
+continue to gain market share by acquiring through all citizen
+channel, winning corporate clients and collaborating with the
+state governments.
+
+Venturing the buoyant account aggregation space
+We are optimistic about potential of the novel account
+aggregator space and the underlying technology. Driven by
+the Government of India’s intent to expand a data-driven
+economy around financial services and ensure financial
+inclusion, it can transform the way Indian consumers borrow
+and avail financial advice. Today, we are managing around
+229 million investor folios across our investor and issuer
+solutions in India which can, with consumer consent, enter
+the account aggregator ecosystem to avail different kinds of
+financial services.
+
+Our infrastructure is future-ready and
+scalable, handling an average 1.5 million
+daily transactions with headroom for
+more. We have leveraged our technology
+capabilities supported by a dedicated team
+to launch over 20 products in the last 4 years
+to provide value-added services (VAS) to our
+customers, including two new launches in
+FY 2022-23.
+
+08
+
+KFin Technologies Limited
+
+Today, we are managing 229 million investor
+folios across our investor and issuer solutions
+in India which can, with consumer consent,
+enter the account aggregator ecosystem to
+avail different kinds of financial services.
+Aligned to this, we have acquired a 25.63%
+stake in FPSIPL, the licensed owner of India's
+first account aggregator with over 40%
+market share.
+
+Aligned to this, we have acquired a 25.63% stake in Fintech
+Products and Solutions India Private Limited (FPSIPL). It offers
+technology service provider (TSP) services, under the brand
+“MoneyOne”, and is the licensed owner of India’s first
+account aggregator, under the brand “OneMoney”, with over
+40% market share. FPSIPL has already onboarded most of the
+marquee banks, NBFCs and fintechs as financial information
+providers and users.
+
+Reinforcing technology edge
+Technology and innovation are key enablers for KFintech.
+We are continuously investing in new talent and capabilities
+to help our clients grow and enhance our operational
+efficiency. We have modern technology stacks and provide
+data-driven technology solutions in a highly secured and fully
+compliant environment. These enable us to deliver excellence
+in operations across all business lines. Our infrastructure is
+future-ready and scalable, handling an average 1.5 million
+daily transactions with headroom for more.
+We have leveraged our technology capabilities supported by
+a dedicated team to launch over 20 products in the last 4
+years to provide value-added services (VAS) to our customers,
+including two new launches in FY 2022-23. These services
+empower customers with data-driven decisions to enhance
+business outcomes and provide us with new revenue streams.
+In the past year, VAS accounted for 5.29% of our total
+revenue. Our aim is to enhance its contribution by extending
+offerings to a larger pool of clients across geographies.
+
+
+CORPORATE OVERVIEW
+
+In April 2023, we have acquired 100% equity stake in a
+Hyderabad-based product development and design company,
+WebileApps (India) Private Limited, which specializes in
+UI/UX, artificial intelligence, machine learning, mobility
+solutions and other products development. We intend to
+leverage its competencies to accelerate our technology and
+product development.
+
+Focused market growth strategy
+KFintech has come a long way establishing multi-geography
+and multi-asset operations, with market leading positions
+and a well-diversified business model. Looking ahead, we see
+significant growth opportunities across our business segments.
+Our aim is to continually enhance and sustain our leadership
+position taking the advantage of financialization of the Indian
+economy and expanding footprints to new geographies
+by becoming a technology partner of choice for the global
+asset managers.
+ESG will be an important focus area in our journey ahead.
+We have one of the most evolved governance mechanisms
+with robust policies for ethical practices, transparency and
+accountability, to safeguard interests of all our stakeholders.
+As a technology solutions provider to global financial
+institutions, we handle large volumes of data and have
+implemented stringent data privacy & security policies and
+processes to ensure a highly reliable operation. We have a
+BitSight score of 800 as on March 31, 2023.
+Highly skilled and engaged team are instrumental to growth
+and long-term success. We are proud to have some of the
+best minds working with us and have also augmented our
+senior management to take forward business strategy. We run
+multiple training and development programs to assist their
+career development in alignment to organizational goals. We
+have also introduced various people-friendly policies to create
+an engaging workplace and ensure higher retention.
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+ESG will be an important focus area in
+our journey ahead. We have one of the
+most evolved governance mechanisms
+with robust policies for ethical practices,
+transparency and accountability, to
+safeguard interests of all our stakeholders.
+As a technology solutions provider
+to global financial institutions, we
+handle large volumes of data and have
+implemented stringent data privacy &
+security policies and processes to ensure
+a highly reliable operation. We have a
+BitSight score of 800 as on March 31, 2023.
+
+Closing message
+I thank all our stakeholders for their continued support
+and confidence in us. I thank our regulators for creating an
+enabling environment where all participants can thrive, the
+shareholders for the trust put in us and the customers for
+believing in us.
+The last few years including FY 2022-23 have been wonderful.
+We are young and brimming team full of energy to build
+a globally relevant organization. I believe that the coming
+decade belongs to India and KFintech is well poised to be part
+of it. KFintech team remains committed to achieving greater
+heights and maximize value for all its stakeholders.
+Warm regards,
+Sreekanth Nadella
+Managing Director and CEO
+
+While our operation has minimal environmental impact,
+we understand the risks that climate change poses. We
+have accordingly implemented practices for efficient use of
+resources like energy and water and effectively disposing
+of wastes.
+
+Annual Report 2022-23
+
+09
+
+
+About the company
+
+KFin Technologies:
+Transforming financial
+services globally
+We are a globally renowned financial services platform with technology
+at the forefront. We specialize in providing comprehensive services and
+solutions to the capital markets ecosystem, including asset managers and
+corporate issuers across asset classes in India and worldwide.
+Powered by our deep knowledge of capital markets and an innovationdriven culture, we have curated an impressive portfolio of technologydriven products, solutions and platforms, that sets us apart in
+the industry.
+About us
+We are a leading technology-driven financial services platform with over three decades
+of experience. Our focus on technological advancement and innovation has earned
+us a reputation as a reliable provider of comprehensive solutions to capital markets
+ecosystem worldwide.
+We began with providing issuer solutions, and have grown to become the largest player,
+serving top-tier clients. We then expanded into the domestic mutual fund business,
+establishing ourselves as a preferred service provider to 26 out of 45 AMCs, led by our
+technological superiority. Concurrently, we made strides in the alternative and wealth
+management space, continually expanding fund portfolio and gaining market share.
+In 2016, we went international, acquiring a leading German bank’s captive unit in Malaysia,
+and in 2017 we also became the central record keeping agency for National Pension Services
+in India. Year 2018 was a pivotal moment with General Atlantic, a leading private equity
+player, acquiring a controlling stake in our company. This started a transformative phase with
+focus on innovation, technology and efficiency, allowing us to broaden product suite, diversify
+and grow geographically.
+In 2019, we acquired the investor solutions business from Sundaram BNP Paribas Fund Services
+which enabled us to add 2 AMC and 20 alternative funds as clients. In 2022, we acquired
+Hexagram Fintech Private Limited, strengthening our position in the fund administration
+including fund accounting space, and enabling us to serve multi-asset, multi-geography, and
+multicurrency asset managers globally. In 2023, we entered the novel account aggregator
+business by investing for minority stake in MoneyOne and acquired 100% stake in WebileApps
+India to foster our digital transformative journey.
+With our recent listing on the NSE and BSE, we solidified our presence in the market. Today,
+we have market leading positions in investor and issuer solutions, international business,
+alternative and wealth management and pension services. Through our technology-driven
+products, solutions and platforms, we are empowering our asset management clients,
+enabling them focus on core business functions whilst entrusting bulk of operational activities
+to us. We remain committed to technological advancement, innovation, and global expansion,
+and position ourselves as a frontrunner in the financial services industry.
+
+10
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+ETHOS
+Vision
+Our vision is to be the trusted technology
+partner to all financial service providers.
+As we expand our business to newer
+geographies and asset classes, we aim to
+provide end-to-end tech services to all types
+of financial institutions.
+
+Values
+Our core values are designed and
+internalized to shape the culture and define
+the character of our organization. Our
+converging set of core values is our north
+star guiding how we act and how we make
+decisions. We are, forever, committed to the
+cause and always act with integrity and in
+compliance with the law.
+Values that signify KFintech's
+unwavering commitment to all
+its stakeholders:
+• Client Success: Deliver to Delight
+• Respect for People: Value and Celebrate
+individuality and togetherness
+• Innovate and be exceptional: Challenge
+the paradigm
+• Will and Skill to win: Foster the culture to
+Win and Wanting to Win
+• Lead with integrity and live by
+compliance: Think and Act based
+on values
+• Unhinged Accountability: We are
+that passionate
+• Evolve, on demand: Nimble and fluid,
+stay ahead of the game
+
+Annual Report 2022-23
+
+11
+
+

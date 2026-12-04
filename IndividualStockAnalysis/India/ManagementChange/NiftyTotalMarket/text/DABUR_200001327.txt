@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:01:19Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: DABUR ; t: Dabur India Limited ; t: Gauri Tandon ; t: Promoter ; t: 31-Mar-2022 ; t: Minnie Burman ; t: A. C. Burman (HUF) ; t: Shivani Burman ; t: Indira Burman ; t: Asha Burman ; t: Anand Chand Burman ; t: Chetan Burman ; t: Pradip Burman (HUF) ; t: Pradip Burman ; t: Monica Burman ; t: Eishana Burman ; t: Saket Burman ; t: Vivek Chand Burman ; t: Amit Burman (HUF) ; t: Mohit Burman ; t: VIC Enterprises Pvt. Ltd. ; t: Puran Associates Pvt. Ltd. ; t: Ratna Commercial Enterprises Pvt. Ltd. ; t: Gyan Enterprises Pvt. Ltd. ; t: Chowdry Associates ; t: Milky Investment & Trading Company ; t: Sahiwal Investment & Trading Company ; t: Burmans Finvest Private Limited ; t: Windy Investments Private Limited ; t: M. B. Finmart Pvt. Ltd.
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36

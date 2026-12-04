@@ -1,0 +1,441 @@
+June 5, 2023
+BSE Limited
+Department of Corporate Services,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai - 400 001
+
+National Stock Exchange of India Limited
+The Listing Department,
+Exchange Plaza,
+Bandra Kurla Complex,
+Mumbai - 400 051
+
+Scrip Code: 543396
+
+Symbol: PAYTM
+
+Sub.: Update on the operating performance
+Dear Sir/ Ma’am,
+In accordance with the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended, please find enclosed herewith an update on the operating performance of the
+Company for May 2023.
+The aforesaid details will also be hosted on the Company's website viz. www.paytm.com.
+Kindly take the same on record.
+Thanking you
+Yours Sincerely,
+For One 97 Communications Limited
+signed by
+MADHUR Digitally
+MADHUR DEORA
+Date: 2023.06.05
+DEORA 07:22:07 +05'30'
+
+Madhur Deora
+Executive Director, President & Group CFO
+Encl.: As above
+
+One 97 Communications Limited
+
+Corporate Office - One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida-201304
+
+compliance.officer@paytm.com
+
+T: +91120 4770770
+
+www.paytm.com
+
+Registered Office - 136, First Floor, Devika Tower, Nehru Place, New Delhi-110019
+
+F: +91120 4770771
+
+CIN: L72200DL2000PLC108985
+
+
+Paytm Operating Performance Update (for the month of May 2023)
+Continued growth in payments and loan distribution business: Leadership in offline
+payments strengthens with 75 lakh devices deployed; disbursements of Rs 5,502 Cr ($666
+million) in the month of May 2023 through Paytm platform.
+• Continued expansion of consumer base with average monthly transacting users (MTU) at 9.2
+crore for quarter to date (average for April & May 2023), up 24% YoY
+• Our leadership in payment monetization continues, as subscription devices for payment
+devices like Soundbox and POS machines continue to see increased acceptance by
+merchants. Number of merchants paying subscription for payment devices has reached 75
+lakh as of May 2023, an increase of 4 lakh devices in the month
+• Merchant Payment Volumes (GMV) for quarter to date (for April & May 2023) stood at Rs 2.65
+Lakh Cr ($32.1 billion), YoY growth of 35%
+• Continued scale in our loan distribution business with disbursements of Rs 9,618 Cr ($1.2
+billion, YoY growth of 169%) and 85 lakh loans (YoY growth of 54%) distributed in the
+quarter to date (for April & May 2023)
+
+Average Monthly Transacting Users (MTU) for quarter to date (avg for Apr & May)
+# Crore
+100
+
+YoY growth: 24%
+
+9.2
+
+90
+80
+
+7.4
+
+Robust growth in MTU: The Paytm Super App
+
+70
+60
+
+continues to see growing consumer engagement
+
+50
+
+with the average MTU for the quarter to date (for
+
+40
+
+April & May) at 9.2 crore, registering a growth of
+24% YoY.
+
+30
+20
+10
+0
+Avg of Apr'22 - May'22
+
+Avg of Apr'23 - May'23
+
+Total Subscription Merchants (Payment Devices) for quarter to date (as of May)
+# Lakh
+
+YoY growth: 118%
+
+8
+
+75
+
+New
+
+milestone
+
+in
+
+offline
+
+payments
+
+7
+
+leadership: We continue to strengthen our
+
+6
+
+leadership in offline payments, with 75 lakh
+
+5
+
+merchants now paying subscription for payment
+
+4
+
+devices, an increase of 4 lakh in the month of
+
+34
+
+May 2023. With our subscription as a service
+
+3
+
+model, the strong adoption of devices drives
+
+2
+
+subscription
+
+1
+
+revenues
+
+and
+
+higher
+
+payment
+
+volumes, while increasing the funnel for our
+
+0
+As of May'22
+
+As of May'23
+
+merchant loan distribution.
+
+1
+
+
+Gross Merchandise Value (GMV) for quarter to date (for Apr + May)
+INR Lakh Cr
+
+YoY growth: 35%
+
+3
+
+2.65
+
+Consistent
+
+growth
+
+in
+
+total
+
+merchant
+
+payments volume: The total merchant GMV
+
+3
+
+processed through our platform for quarter to
+
+1.96
+
+2
+2
+
+date (for Apr & May) was Rs 2.65 Lakh Cr ($32.1
+billion), marking a YoY growth of 35%. Our focus
+
+1
+
+over the past few quarters continues to be on
+payment volumes that generate profitability for
+
+1
+
+us, either through net payments margin or from
+
+0
+Apr'22 + May'22
+
+Apr'23 + May'23
+
+direct upsell potential.
+
+Value and Number of loans disbursed through Paytm (for Apr + May)
+12,000
+Value of
+loans
+10,000
+(INR Cr)
+
+YoY growth: 169%
+
+9,618
+
+Our loan distribution business (in partnership with
+large lenders) continues to witness robust growth
+
+8,000
+
+with total disbursements through our platform for
+
+6,000
+
+the quarter to date (for Apr & May) growing 169%
+
+3,576
+
+4,000
+
+YoY to Rs 9,618 Cr ($1.2 billion).
+As we had previously shared in April, one of our
+
+2,000
+
+partners
+
+0
+Apr'22 + May'22
+YoY growth: 54%
+
+90 Number of
+80 loans
+(Lakh)
+70
+60
+
+Loan distribution business continues to scale:
+
+for
+
+the
+
+merchant
+
+loan
+
+distribution
+
+Apr'23 + May'23
+
+undertook a comprehensive technology systems
+upgrade at their end, which had an impact
+
+85
+
+particularly on loan upsell to existing merchants of
+that partner.
+The system upgrade is now done and our partner
+
+55
+
+50
+
+has resumed disbursing merchant loans, with
+
+40
+
+some pent-up demand from April being met in
+
+30
+
+May.
+
+20
+
+We continue to see growth in distribution of
+
+10
+
+Postpaid and Personal Loans. We have partnered
+
+0
+Apr'22 + May'22
+
+Apr'23 + May'23
+
+with large NBFCs and Banks and we continue to
+focus on quality of loans distributed through our
+platform. We currently have 7 lending partners and
+we aim to onboard 3-4 partners in FY 2024.
+
+2
+
+
+Operational KPIs – Quarterly trends
+Operational KPIs
+
+Units
+
+Avg MTU (average for the quarter)
+
+Quarter Ended
+Mar-22
+
+Jun-22
+
+Sep-22
+
+Dec-22
+
+Mar-23
+
+% YoY
+
+Crore
+
+7.1
+
+7.5
+
+8.0
+
+8.5
+
+9.0
+
+27%
+
+Subscription Merchants (cumulative payment
+devices as of end of the quarter)
+
+Lakh
+
+29
+
+38
+
+48
+
+58
+
+68
+
+134%
+
+GMV (cumulative for the quarter)
+
+INR
+Lakh Cr
+
+2.59
+
+2.96
+
+3.18
+
+3.46
+
+3.62
+
+40%
+
+Value of loans (cumulative for the quarter)
+
+INR Cr
+
+3,553
+
+5,554
+
+7,313
+
+9,958
+
+12,554
+
+253%
+
+Number of loans (cumulative for the quarter)
+
+Lakh
+
+65
+
+85
+
+92
+
+105
+
+119
+
+82%
+
+Note: As we had previously mentioned in our Q4 FY 2023 Earnings Presentation, we will discontinue monthly disclosures of operating
+metrics starting September 2023, given our business model is established and has achieved scale. However, we will continue with the
+disclosures on a quarterly basis.
+
+Notes:
+1.Our operating currency is in INR, numbers shown in USD are purely for illustrative and convenience purposes and calculated using an
+exchange rate of $1 = INR 82.7 (as of end of May)
+2.GMV is defined as the value of total payments made to merchants through transactions on our app, through Paytm payment instruments or
+through our payment solutions, over a period. It excludes any consumer-to-consumer payment services such as money transfers
+3.MTU: Monthly Transacting User or unique users with at least one successful transaction in a particular calendar month
+4.Total loans disbursed by financial institution partners through our platform include both consumer loans and merchant loans, and excludes
+the number and the value of loans sourced by third parties through advertising on our platform, and aggregation of EMIs on our POS devices
+3
+
+

@@ -1,0 +1,1301 @@
+eClerx/SECD/SE/2021/062
+September 8, 2021
+BSE Limited
+Corporate Relationship Department,
+Phiroze Jeejeebhoy Towers,
+25th Floor, Dalal Street,
+Fort, Mumbai - 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza, Plot No. C/1,
+Block G, Bandra - Kurla Complex
+Bandra (East),
+Mumbai – 400 051
+
+Dear Sir/Madam,
+Reg:
+
+eClerx Sustainability Report FY 21
+
+Scrip Code: BSE ‐ 532927
+NSE – ECLERX
+eClerx Services Limited (‘the Company’) is pleased to voluntarily submit its first Sustainability report
+(‘the Report’) with Stock Exchanges.
+This report elucidates our approach towards Environment, Social and Governance related matters
+and presenting our efforts for sustainable development and inclusive growth. This report also
+highlights our efforts taken to strike a balance between maximizing our business potential while
+integrating a sustainability vision into our long-term strategic plan in a way that creates lasting value
+to build trust amongst our key stakeholders.
+The Report is also being uploaded on the website of the Company viz. www.eclerx.com.
+This is for your information and record.
+Thanking you,
+Yours truly,
+For eClerx Services Limited
+Digitally signed by
+
+pratik.bha pratik.bhanushali@ec
+lerx.com
+nushali@e DN:
+cn=pratik.bhanushali
+@eclerx.com
+clerx.com Date: 2021.09.08
+19:30:54 +05'30'
+
+Pratik Bhanushali
+Company Secretary & Compliance Officer
+F8538
+Encl: A/a
+
+
+2020-21
+
+eClerx
+SUSTAINABILITY
+REPORT FY21
+
+www.eClerx.com
+
+
+SUSTAINABILITY REPORT FY21
+
+TABLE OF CONTENTS
+01
+
+INDEX
+
+02
+
+CORPORATE OVERVIEW
+
+03
+
+CHAIRMAN’S INTRODUCTION
+
+04
+
+ABOUT OUR ESG STRATEGY
+
+05
+
+KEY PERFORMANCE INDICATORS
+
+06
+
+MATERIAL ISSUES / OUR PRIORITIES
+
+07
+
+ENGAGEMENT WITH STAKEHOLDER GROUPS
+
+08
+
+SELECTED SDGs
+
+09
+
+ENVIRONMENT
+i.
+
+ENERGY CONSUMPTION / SAVING
+
+ii.
+
+RENEWABLE ENERGY
+
+iii.
+
+CARBON FOOTPRINT – CLIMATE FIRST SERVICE DESIGN
+
+iv.
+
+WATER CONSUMPTION
+
+v.
+
+WASTE MANAGEMENT
+A)
+
+REDUCING PLASTIC WASTE
+
+B)
+
+USING RECYCLED OR BIODEGRADABLE MATERIAL
+
+C)
+
+REDUCING FOOD WASTAGE
+
+ECLERX SERVICES LIMITED
+
+1
+
+
+SUSTAINABILITY REPORT FY21
+
+TABLE OF CONTENTS
+10
+
+SOCIAL
+i.
+
+EMPLOYMENT MODEL – FULLTIME VS. CONTRACTORS
+
+ii.
+
+EMPLOYEE HEALTH & SAFETY
+
+iii.
+
+DIVERSITY
+
+iv.
+
+EDUCATION & UPSKILLING (EMPLOYEES & YOUTH)
+
+v.
+
+FIGHTING POVERTY – EMPLOYMENT GENERATION &
+VOCATIONAL TRAINING
+
+11
+
+GOVERNANCE
+i.
+
+BOARD STRUCTURE & DIVERSITY
+
+ii.
+
+RESPONSIBLE TAXPAYER
+
+iii.
+
+COMPENSATION RATIOS
+
+iv.
+
+TRAINING ON INSIDER TRADING REGULATION & ANTI-BRIBING
+
+v.
+
+SPECIAL FRAUD RISK RELATED TRAINING
+
+vi
+
+ROBUST COMPLIANCE
+
+vii.
+
+TRANSPARENT COMMUNICATION
+
+viii.
+
+DATA MANAGEMENT / SAFETY
+
+ix.
+
+RESPONSIBLE PROCUREMENT & DISPOSAL
+
+x.
+
+RESPONSIBILITY FOR ESG INITIATIVES
+
+xi.
+
+APPROACH TO CONTINUOUS IMPROVEMENT –
+EXTERNAL SUPPORT / AUDIT
+
+12
+
+SUSTAINABILITY AT PERSONIV
+
+Disclaimer: This Annual Report contains forward-looking information to enable investors to comprehend the Company’s prospects and make
+informed investment decisions. This report and other statements – written and oral – that we periodically make contain forward-looking statements
+that set out anticipated results based on the management’s plans and assumptions. We have tried, wherever possible, to identify such statements
+by using words such as ‘anticipate,’ ‘estimate,’ ‘expects,’ ‘projects,’ ‘intends,’ ‘plans,’ ‘believes,’ and words of similar substance in connection with
+any discussion of future performance. We cannot guarantee that these forward-looking statements will be realised, although we believe we have
+been prudent in assumptions. The achievement of results is subject to risks, uncertainties, and assumptions. Should known or unknown risks or
+uncertainties materialise or should underlying assumptions prove inaccurate, actual results could vary materially from those anticipated, estimated,
+or projected. We undertake no obligation to publicly update any forward-looking statements, whether as a result of new information, future events,
+or otherwise.
+eClerx is a registered trademark of eClerx Services Limited.
+
+ECLERX SERVICES LIMITED
+
+2
+
+
+SUSTAINABILITY REPORT FY21
+
+CORPORATE
+
+OVERVIEW
+
+eClerx provides business process
+management, automation and analytics
+services to a number of Fortune 2000
+enterprises, including some of the world’s
+leading financial services, communications,
+retail, fashion, media & entertainment,
+manufacturing, travel & leisure and
+technology companies.
+Incorporated in 2000, eClerx is today traded
+on both the Bombay Stock Exchange
+and NSE. The firm employs 13,000 people
+across Australia, Canada, Germany, India,
+Italy, Netherlands, Philippines, Singapore,
+Thailand, UK, and the USA.
+
+ECLERX SERVICES LIMITED
+
+3
+
+
+SUSTAINABILITY REPORT FY21
+
+CHAIRMAN’S
+INTRODUCTION
+eClerx has always cared deeply about its people, the environment and the communities within
+which it operates. This has manifested in initiatives such as CSR which the firm started as a private
+company well before this rightfully became a regulation under the Companies Act of 2014, and
+more recently, a number of “green practices” focused on reducing the firm’s environmental
+footprint. Our ESG initiatives arise from our desire to do the best for all our stakeholders – our
+people, our clients, our suppliers and our investors. Our young cohort of employees represent our
+collective future and they are each vested in environmental issues and sustainability, as well as in
+working in a learning, open and inclusive community. Our investors - who have always rated the
+firm highly for its standards of corporate governance - are now increasingly caring about our ESG
+practices, and our our global clients have started on their own net-zero and sustainability journeys.
+We have also had an opportunity to communicate our ESG priorities to our supplier community,
+ensuring a meeting of minds on key beliefs.
+The past year has been a back-to-school of sorts for all of us - one complete with lessons in
+overcoming adversity, and in human adaptability and tenacity. Whilst caring deeply about people
+is at the heart of eClerx, COVID has challenged us to step up our game to ensure employee wellbeing whilst continuing our focus on business continuity and client satisfaction. Of course, the
+global pandemic reminds us of the fragility of the ecosystem we live in, and never has our focus
+on our ESG initiatives been as important as it is today. We are confident that our EPIC firm values
+- Excellence, People, Integrity and Client - will empower us to build a better and more sustainable
+tomorrow, and we remain committed to implementing an effective set of ESG practices. We intend
+to formally report on these initiatives in a Sustainability Report to stakeholders, making us one of
+the first mid-cap listed companies in our sector to do so.
+We thank you for your continued support.
+Yours Truly
+
+Pradeep Kapoor
+Chairman
+
+ECLERX SERVICES LIMITED
+
+4
+
+
+SUSTAINABILITY REPORT FY21
+
+ABOUT OUR ESG STRATEGY
+At eClerx, our effort has been to strike a balance between maximizing our business potential while integrating a sustainability
+vision into our long-term strategic plan in a way that creates lasting value to build trust amongst our key stakeholders. As a
+responsible corporate citizen, our continued endeavor will be on:
+•
+
+Prudent use of natural resources leading to a sustainable future for our stakeholders
+
+•
+
+Providing a safe, engaging, and enriching environment promoting diversity and inclusion to our people, our key asset; and
+
+•
+
+Continuous improvement in our governance practices, transparency, and maintaining data privacy
+
+We initiated our effort a few years ago with an aim to become a company espousing ESG guidelines and we have already
+made a small yet noticeable impact on the environment and society. We have aligned our ESG strategy on 10 out of the 17
+Sustainable Development Goals defined by UNDP:
+•
+
+Focusing on energy-saving initiatives, such as moving to motion-sensing LED lighting, energy-efficient climate control, and
+reduction in computing infrastructure needs through better design, have shown positive ramifications on waste and landfill
+reduction in the company.
+
+•
+
+Focusing on recyclable paper for use in the office, reusable stationery materials, discontinuation of plastic cups, increasing
+awareness on food wastage, and installing solar panels under our CSR projects are some of the other measures that have
+started.
+
+•
+
+Deploying a comprehensive approach to reducing GHG emissions, use of water and reduction of waste generation; our focus
+areas of environmental sustainability include transitioning towards low emission technology, increasing the renewable energy
+mix, water stewardship, responsible waste management, air quality management.
+
+•
+
+Committing to growth without compromising the sustenance needs of the future generations, we have made Sustainability a
+way of life, introducing a complete ban of single-use plastic across all offices
+
+•
+
+Nurturing our employees through a positive work environment that will empower them to support the community; our
+Knowledge Management Program that started in 2005 has grown into an inhouse university to train and reskill our employees
+to anticipate and address emerging needs of our clients; our CSR programs target educating the youth, vocational training,
+and helping marginalized communities and children
+
+•
+
+Focusing on goverance - we have robust policies across the board to comply with the laws of the land in spirit, with appropriate
+checks and balances along with zero tolerance for non-compliance; training for the prohibition of insider trading and antibribery measures and a specific fraud risk-related training.
+
+ECLERX SERVICES LIMITED
+
+5
+
+
+SUSTAINABILITY REPORT FY21
+
+KEY PERFORMANCE INDICATORS
+Unless stated otherwise, these metrics pertain to eClerx’s India entity and its operations in Chandigarh, Mumbai and Pune. FY21
+metrics are heavily influenced by pandemic situation requiring work from home for almost all of our staff and hence might
+significantly change in future reporting years.
+
+NO.
+
+Metrics
+
+FY21
+
+FY20
+
+ENVIRONMENT
+1.
+
+All (one-time / multiple use) plastic in KGS
+
+0
+
+97.74*
+
+2.
+
+Non-recyclable paper usage (tons)
+
+3.95
+
+33.33
+
+3.
+
+Paper based invoice processing (%)
+
+57
+
+59
+
+4.
+
+Electricity Consumption (units per day per-employee)
+
+2.6
+
+3.5
+
+5.
+
+Non-recycled Paper Consumption (grams per employee per day)
+
+1
+
+11
+
+6.
+
+Non-drinking Water Consumption (litres per employee per day)
+
+0.22
+
+14.28
+
+7.
+
+Non-drinking waste water recycled %
+
+100%
+
+100%
+
+8.
+
+Scope 1 CO2 Emissions in Metric Tonnes (from company arranged
+transport)
+
+1163
+
+3319
+
+9.
+
+Scope 2 CO2 Emissions in Metric Tonnes (from electricity)
+
+5503
+
+7534
+
+10.
+
+Scope 3 CO2 Emissions (from business Travel) in Metric Tonnes
+
+32
+
+1735
+
+11.
+
+Total Scope 1-2-3 CO2 Emission
+
+6698
+
+12587
+
+12.
+
+CO2 Emissions prevented in Metric Tonnes for US Clients
+
+8500
+
+6500
+
+13.
+
+% of our revenue from non-fossil fuel sector clients
+
+100
+
+100
+
+14.
+
+% of employees working remotely
+
+97.5
+
+2.5
+
+15.
+
+% Office space under LEED
+
+65%
+
+67%
+
+16.
+
+% of renewable energy usage for electricity
+
+4%
+
+3%
+
+17.
+
+IT waste recycled through certified agencies (tons)
+
+3.6
+
+9
+
+18.
+
+Hazardous waste or ozone depleting Emissions released in
+environment via core business operations
+
+Nil
+
+Nil
+
+19.
+
+Activities negatively affecting biodiversity-sensitive areas
+
+Nil
+
+Nil
+
+*Reduced to Zero by end of FY20
+
+ECLERX SERVICES LIMITED
+
+6
+
+
+SUSTAINABILITY REPORT FY21
+
+SOCIAL
+1.
+
+Gender Diversity (overall)
+
+F (34.9%)
+
+F (32%)
+
+2.
+
+Gender Diversity (managerial level)
+
+F (21.9%)
+
+F (20.3%)
+
+3.
+
+Gross Direct Jobs (fresher) created
+
+1,996
+
+1,682
+
+4.
+
+% of hiring done through channels accessible to all
+
+49
+
+63
+
+5.
+
+Gross Training hours for Employee skilling in Million hours
+
+2.29
+
+1.71
+
+6.
+
+Number of workplace Injuries
+
+Nil
+
+Nil
+
+7.
+
+% of workforce covered by Government Social Security
+
+49%
+
+51%
+
+8.
+
+% of workforce covered by Government or Private Healthcare
+
+100%
+
+100%
+
+9.
+
+% of workforce covered by Retiral benefits
+
+100%
+
+100%
+
+10.
+
+% of office locations with access to doctor and emergency vehicle
+
+100%
+
+100%
+
+11.
+
+% of Employees with any kind of monetary bond or restriction to
+join or form unions
+
+None
+
+None
+
+12.
+
+Declaration under Modern Slavery Act (UK)
+
+Yes
+
+Yes
+
+13.
+
+% of the total workforce who received regular performance and
+career development review
+
+100%
+
+100%
+
+14.
+
+% of employees covered by spot reward scheme and team
+engagement programs
+
+100%
+
+100%
+
+15.
+
+% of people having access to health (including mental
+health) counselling
+
+100%
+
+100%
+
+16.
+
+% of contracted supplier staff covered under minimum wages
+
+100%
+
+100%
+
+17.
+
+% of contracted supplier staff having access to healthcare
+and pension
+
+100%
+
+100%
+
+18.
+
+Employee attrition %
+
+24.25
+
+38.56
+
+19.
+
+Lives Touched (through CSR)
+
+20,821
+
+15,243
+
+20.
+
+Employee Volunteer (Hours for CSR)
+
+5,953
+
+20,709
+
+ECLERX SERVICES LIMITED
+
+7
+
+
+SUSTAINABILITY REPORT FY21
+
+GOVERNANCE
+1.
+
+Board size
+
+9
+
+8
+
+2.
+
+Average age of Directors in years
+
+53.77
+
+54.68
+
+3.
+
+Ratio of Independent Directors to total Board (%)
+
+77.78
+
+75.00
+
+4.
+
+Board Meeting Attendance Average (%)
+
+98.44
+
+97.50
+
+5.
+
+% Directors by Nationality – Indian
+
+55.56
+
+62.50
+
+6.
+
+% Directors by Nationality - US & UK
+
+44.44
+
+37.50
+
+7.
+
+% of Special Resolutions approved by Shareholders
+
+100
+
+100
+
+8.
+
+Ratio of Executive Director Pay to Average Employee Pay (India)
+
+78
+times
+
+70
+times
+
+9.
+
+Number of Women Independent Directors
+
+1
+
+1
+
+10.
+
+Separate post Chairman and CEO
+
+Yes
+
+Yes
+
+11.
+
+Independent Director as Chairperson
+
+Yes
+
+Yes
+
+12.
+
+Number of breaches of the Code of Ethics
+
+Nil
+
+Nil
+
+13.
+
+Number of incidents reported through the whistleblowing procedure
+
+Nil
+
+Nil
+
+14.
+
+% of all operational sites with an information security management
+system (ISMS) certified to ISO 27000
+
+100
+
+100
+
+15.
+
+% of staff trained on anti-bribery and corruption policies
+
+96.70
+
+94.50
+
+16.
+
+% of employees with completed Background checks
+
+98
+
+97
+
+17.
+
+% of suppliers confirming to company’s ESG principles
+
+55
+
+Nil
+
+18.
+
+% of vendor Spend decision under Dual Approval
+
+100
+
+100
+
+19.
+
+% of revenue from Government or weapons sector
+
+Nil
+
+Nil
+
+20.
+
+Unplanned auditor rotation / resignation
+
+Nil
+
+Nil
+
+21.
+
+Total Taxes paid globally in INR Crore
+
+100.43
+
+59.02
+
+22.
+
+Violations of UN Global Compact principles and Organisation for
+Economic Cooperation and Development (OECD) Guidelines for
+Multinational Enterprises
+
+Nil
+
+Nil
+
+23.
+
+Shareholder Distribution in INR Crore
+
+112.90
+
+259.99
+
+ECLERX SERVICES LIMITED
+
+8
+
+
+SUSTAINABILITY REPORT FY21
+
+MATERIAL ISSUES /
+OUR PRIORITIES
+Stakeholder interactions with various groups to identify key
+material issues to each stakeholder. Customer satisfaction
+surveys, employee surveys, first-hand feedback from investors,
+and discussions with internal and external stakeholders
+serve as formal inputs in prioritizing the identified issues to
+each of the stakeholder groups. For this report, stakeholders
+include, Internal – Management, employees whereas external
+stakeholders include shareholders, vendors and community
+around us.
+After the detail exercise, management deliberates different
+issues and creates a materiality metrics to understand and
+prioritize most important issues to our stakeholders which
+has the potential for significant economic, environmental,
+and social impacts on eClerx’s business and its stakeholders.
+
+ECLERX SERVICES LIMITED
+
+9
+
+
+SUSTAINABILITY REPORT FY21
+
+These are listed below:
+Material Topics
+Material
+Issues
+
+Why?
+
+What?
+
+Who?
+
+Robust Corporate governance
+practices take into account
+stakeholder concerns, builds trust
+and accountability, drives fiscal
+behaviour consistent with stakeholder
+expectation, and helps an organisation
+achieve its full potential.
+
+• Enterprise wide risk
+framework; Code of Conduct
+
+Internal
+
+Business
+Sustainability
+
+A financially strong business that
+adapts to changing customer industry
+landscape to remain relevant to
+customers and profitably grow its
+revenues is essential to meet longer
+term expectations of stakeholders.
+
+• Financial performance
+
+Talent
+Management
+
+The company's ability to attract,
+nurture and retain talent is critical to
+business success.
+
+• Headcount growth; people
+centric policies; diversity and
+equal opportunity; training
+and education
+
+Corporate
+Governance
+
+• Additional aspects:
+Independence of the
+board; avoidance of conflict
+of interest; independent
+audits, fiscal prudence;
+transparency; ethical
+behaviour and compliance
+
+Internal
+
+• Additional aspects: growth
+in new sales; business
+agility; staying relevant to
+customers; tech enablement
+of processes; growth in cash
+generation and giving it back
+to shareholders
+
+Internal
+
+• Additional aspects: talent
+retention; transparent
+communication; employee
+engagement; health
+and safety
+• Employees demonstrating
+ownership, accountability
+and purpose
+
+Responsibility
+towards
+Communities
+
+Business has to be rooted
+in society and serve its
+interests. Businesses that work for local
+communities that they operate in can
+create longer term value.
+
+• Hiring locally
+
+Environmental
+Impact
+
+All businesses share the same planet
+and have access to more or less
+same resources. Good environmental
+practices result in better operational
+efficiency and helps in engaging
+meaningfully with employees and
+other stakeholders.
+
+• GHG emissions; energy
+efficiency; water
+management; waste and
+landfill reduction; protecting
+biodiversity
+
+External
+
+• Additional aspects: job
+creation; taxes paid;
+education and skill
+development for employees
+and other underprivileged
+alike; health and wellness;
+climate consciousness
+
+External
+
+ECLERX SERVICES LIMITED
+
+10
+
+
+SUSTAINABILITY REPORT FY21
+
+ENGAGEMENT WITH
+STAKEHOLDERS GROUPS
+eClerx engages with stakeholders – internal and external on a continuous basis to develop a materiality matrix and continues
+to update the matrix. This leads to better long-term policy formulations and decision making. The continuous engagement
+allows us to keep track of our sustainable strategy and undertake necessary course corrections wherever required.
+Following is our key stakeholder interaction framework along with the topics of significance to each group:
+
+Stakeholder Engagement Approach
+Stakeholder
+
+Who?
+
+When?
+
+Material Topics
+
+Customers
+
+Client Engagement
+Teams
+Operations Teams
+
+Relationship meetings and
+consultative reviews; quarterly and
+monthly business reviews; customer
+visits; responses to RFIs/RFPs;
+mailers; solution sheets
+
+Senior Management
+
+Continuous: eClerx website; social
+media (LinkedIn)
+
+Investments and
+capabilities in intelligent
+automation; productivity
+improvements; tech
+enablement of
+processes; quality of
+work; data privacy
+and confidentiality;
+measurement of solution
+ROI
+
+Annual: Annual performance reviews,
+Executive customer connects
+
+Employees
+
+Resource Management
+Group
+Senior Management
+
+As needed: Meet the Manager;
+offsites; operations reviews; video
+conferences; audio conference calls;
+one-on-one counselling
+Quarterly: Synapse (in-house
+magazine)
+Continuous: eClerx website;
+Insight; Chatbot; Suggestion box
+Annual: PULSE (employee
+feedback survey); spot rewards,
+team entertainment, long-service
+awards
+
+Shareholders
+
+Investor Relations
+Company Secretary
+Senior Management
+
+As needed: Press releases
+and Investor conferences;
+in-person meetings; non-deal
+roadshows; conference calls
+Quarterly: Financial statements
+in Ind AS; earnings call; exchange
+notifications
+Continuous: Investors page on the
+eClerx website
+Annual: Annual General Meeting;
+Annual Report
+
+Transparent
+communication;
+employee engagement;
+health and safety;
+comfortable workplace;
+diversity; team working;
+learning opportunities;
+performance feedback;
+career development;
+short, medium and long
+term incentives, talent
+retention
+
+Financial sustainability;
+corporate governance:
+Independence of the
+Board, transparency
+in communication;
+ethical behaviour and
+compliance, social
+and environmental
+sustainability, growth
+in new sales; business
+agility; growth in cash
+generation and giving it
+back to shareholders
+
+ECLERX SERVICES LIMITED
+
+11
+
+
+SUSTAINABILITY REPORT FY21
+
+Academia
+
+Recruiting
+Firms; Vendors
+
+Resource Management
+Group
+Senior Management
+
+Continuous: eClerx website, guest
+lectures, continuous education
+program
+
+Resource Management
+Group
+
+One-time: RFQs / RFPs;
+onboarding process
+
+Business Units
+
+As needed: Transactional
+meetings; periodic reviews
+
+Procurement
+
+Partners &
+Collaborators
+
+As needed: Pre-placement talks
+
+Client Engagement
+Teams
+
+As needed: Meetings / calls; visits;
+attending partner events, co-creation
+Monthly: Conference calls
+Quarterly: Business reviews
+
+Industry Bodies
+
+Finance
+Senior Management
+
+As needed: Conferences and
+seminars; working council meetings;
+surveys
+Annual: Conferences; summits
+
+Governments;
+NGOs; Local
+Communities;
+Society
+
+Finance Teams
+CSR Team
+Senior Management
+
+As needed: Project meetings;
+reviews; calls and meetings; surveys;
+consultative sessions; due diligence;
+conferences and seminars; press
+releases
+Continuous: eClerx website
+
+Job creation; curriculum
+enhancement; internship
+opportunities
+
+Talent acquisition;
+ethical behavior; fair
+business practices;
+creditworthiness;
+business continuity
+
+Value-addition to
+customer; ethical
+behavior; fair business
+practices; governance;
+Investments and
+capabilities in
+intelligent automation;
+creditworthiness
+Financial stability;
+governance; ethics and
+compliance; fair
+business practices
+
+Financial stability quality
+of work; data privacy, and
+security, ethical behavior;
+fair business practies;
+good governance; ethics
+and compliance; social
+and environmental
+responsibility; job
+creation; taxes paid;
+education and skill
+development; climate
+consciousness, energy
+efficiency; water
+management;
+waste and landfill
+reduction; protecting
+biodiversity
+
+ECLERX SERVICES LIMITED
+
+12
+
+
+SUSTAINABILITY REPORT FY21
+
+SELECTED SDGs
+Achievements and growth aside, philanthropy
+continues to be at the core of eClerx. With a vision of
+being a responsible company, at eClerx we place a
+great deal of value on the role our organization and
+employees can play in helping the communities we
+live and work to grow.
+Today, eClerx is directly working on 10 of the 17
+Sustainable Development Goals. All United Nations
+Member States adopted these goals in 2015 as a
+universal call to action to end poverty, protect the
+planet and ensure that all people enjoy peace and
+prosperity by 2030.
+
+ECLERX SERVICES LIMITED
+
+13
+
+

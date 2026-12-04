@@ -1,0 +1,1686 @@
+13th February, 2024
+National Stock Exchange of India Limited
+BSE Limited
+Scrip Code –
+National Stock Exchange of India Limited: SIEMENS EQ
+BSE Limited: 500550
+Information pursuant to the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (“Listing Regulations”)
+Dear Sir / Madam,
+Pursuant to Regulation 30, 33 and other applicable Regulations of the Listing Regulations, this
+is to inform you that the Board of Directors of the Company at its Meeting held today, inter-alia,
+approved the Un-audited Financial Results (Standalone and Consolidated) (with limited review)
+for the first quarter ended 31st December, 2023 (copy enclosed).
+Please find enclosed the Press Release issued by the Company in this regard.
+The Board Meeting commenced at 11.34 a.m. and concluded at 1.50 p.m.
+Kindly take the same on record.
+Yours faithfully,
+For Siemens Limited
+KETAN
+NANDKISHOR
+THAKER
+
+Digitally signed by KETAN
+NANDKISHOR THAKER
+Date: 2024.02.13 13:53:40
++05'30'
+
+Ketan Thaker
+Company Secretary
+Encl.: as above
+
+Siemens Limited
+Management: Sunil Mathur
+CIN: L28920MH1957PLC010839
+
+Birla Aurora, Level 21, Plot No. 1080,
+Dr. Annie Besant Road, Worli,
+Mumbai – 400030
+India
+
+Tel.: +91 22 6251 7000
+Website: www.siemens.co.in
+E-mail- CorporateSecretariat.in@siemens.com
+
+Registered Office: Birla Aurora, Level 21, Plot No. 1080, Dr. Annie Besant Road, Worli, Mumbai – 400030. Telephone +91 22 6251 7000. Fax +91 22 24362403.
+Sales Offices: Ahmedabad, Bengaluru, Bhopal, Bhubaneswar, Chandigarh, Chennai, Coimbatore, Gurgaon, Hyderabad, Jaipur, Jamshedpur, Kharghar, Kolkata,
+Lucknow, Kochi, Mumbai, Nagpur, Navi Mumbai, New Delhi, Puducherry, Pune, Vadodara, Visakhapatnam.
+
+
+14th Floor, Central B Wing and North C Wing
+Nesco IT Park 4, Nesco Center
+Western Express Highway
+Goregaon (East), Mumbai - 400 063, India
+Telephone: +91 (22) 6257 1000
+Fax: +91 (22) 6257 1010
+
+BS R & Co. LLP
+Chartered Accountants
+
+Limited Review Report on unaudited standalone financial results of Siemens Limited
+for the quarter ended 31 December 2023 pursuant to Regulation 33 of Securities and
+Exchange Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended
+To the Board of Directors of Siemens Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited standalone financial results of Siemens
+Limited (hereinafter referred to as "the Company") for the quarter ended 31 December 2023 ("the
+Statement").
+
+2.
+
+This Statement, which is the responsibility of the Company's management and approved by its Board
+of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in Indian Accounting Standard 34 "Interim Financial Reporting" ("ln·d AS 34"), prescribed under
+Section 133 of the Companies Act, 2013, and other accounting principles generally accepted in India
+and in compliance with Regulation 33 of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended ("Listing Regulations") .
+Our responsibility is to issue a report on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 "Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity", issued by the Institute of Chartered Accountants of India . A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+
+4.
+
+Attention is drawn to the fact that the figures for the three months ended 30 September 2023 as
+reported in the Statement are the balancing figures between audited figures in respect of the full
+previous financial year and the published year to date figures up to the third quarter of the previous
+financial year. The figures up to the end of the third quarter of previous financial year had only been
+reviewed and not subjected to audit.
+
+5.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to believe
+that the accompanying Statement, prepared in accordance with the recognition and measurement
+principles laid down in the aforesaid Indian Accounting Standard and other accounting principles
+generally accepted in India, has not disclosed the information required to be disclosed in terms of
+Regulation 33 of the Listing Regulations, including the manner in which it is to be disclosed , or that it
+contains any material misstatement.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm's Registration No.:101248W/W-100022
+
+Farhad Bamji
+Partner
+Mumbai
+13 February 2024
+
+Membership No.: 105234
+UDIN:24105234BKCLKH7121
+Registered Office:
+
+B S R & Co. (a partnership firm with Registration No. BA61223) converted Into BS R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB·8 181 ) with etrect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco rr Park 4, Nesco
+Center, Western Express Highway, Goregaon (East}, Mumbai. 400063
+
+
+SIEMENS
+Statement of Standalone unaudited financial results for the quarter ended 31 December 2023
+(Rs . in millions)
+Year ended
+
+Quarter ended
+No.
+
+1
+
+Particulars
+
+Revenue from operations
+a) Revenue from contracts with customers
+b) Other operating revenue
+Total revenue from operations (a+b)
+
+31 December
+
+30 September
+
+31 December
+
+30 September
+
+2023
+(Unaudited)
+
+2023
+(Audited)
+(Refer note 3)
+
+2022
+(Unaudited)
+
+2023
+(Audited)
+
+43,947
+411
+44,358
+
+52,970
+845
+53,815
+
+35,962
+491
+36,453
+
+177,007
+2,644
+179,651
+
+2
+
+Other income
+
+1,557
+
+1,393
+
+949
+
+5,487
+
+3
+
+Total income
+
+45,915
+
+55,208
+
+37,402
+
+185,138
+
+10,775
+14,715
+(4,721)
+
+9,279
+13,258
+2,927
+
+7,950
+14,170
+(3,420)
+
+34,517
+55,673
+(2,964)
+
+9,594
+5,195
+29
+541
+3,570
+
+12,056
+4,734
+45
+543
+5,249
+
+5,807
+4,518
+50
+515
+1,936
+
+36,271
+18,531
+203
+2,235
+15,221
+
+Total expenses
+
+39,698
+
+48,091
+
+31,526
+
+159,687
+
+Profit before tax for the period (3-4)
+
+6,217
+
+7,117
+
+5,876
+
+25,451
+
+1,601
+(18)
+1,583
+
+1,881
+(104)
+1,777
+
+1,395
+105
+1,500
+
+6,683
+(345)
+6,338
+
+4,634
+
+5,340
+
+4,376
+
+19,113
+
+37
+
+81
+
+(156)
+
+(1,494)
+
+(9)
+
+(20)
+
+39
+
+376
+
+75
+(19)
+
+(224)
+56
+
+3
+(1)
+
+(198)
+50
+
+84
+
+(107)
+
+(115)
+
+(1,266)
+
+4,718
+
+5,233
+
+4,261
+
+17,847
+
+712
+
+712
+
+712
+
+712
+
+4
+
+5
+6
+
+Expenses
+a) Cost of materials consumed
+b) Purchases of stock-in-trade
+c) Changes in inventories of finished goods, work-in-progress and
+stock-in-trade
+d) Project bought outs and other direct costs
+e) Employee benefits expense
+f) Finance costs
+g) Depreciation and amortisation expense
+h) Other expenses, net
+
+Tax expense
+
+a) Current tax
+b) Deferred tax expense/ (credit)
+
+7
+8
+
+Net Profit after tax for the period (5-6)
+Other comprehensive (loss)/ income
+a) Items that will not be reclassified to profit or loss
+Re-measurement of defined benefit plans, net
+
+Income tax effect
+b) Items that will be reclassified to profit or loss
+Fair value changes on derivatives designated as cash flow hedges, net
+Income tax effect
+Total other comprehensive income I (loss)
+9
+
+Total comprehensive income (including other comprehensive income/
+(loss)) [7+8]
+
+10
+
+Paid-up equity share capital
+(Face Value of equity shares : Rs. 2 each fully paid up)
+
+11
+
+Other Equity
+
+12
+
+Earnings Per Share (EPS) of Rs. 2 each (in Rupees) ••
+- Basic and diluted EPS
+•• not annualised except year end EPS
+
+129,533
+
+13.02
+
+15.00
+
+12.29
+
+53.67
+
+
+SIEMENS
+Segmentwise Revenue, Results, Assets & Liabilities for the quarter ended 31 December 2023
+(Rs . in millions)
+
+Standalone
+Quarter ended
+
+Year ended
+
+31 December
+
+30 September
+
+31 December
+
+30 September
+
+2023
+(Unaudited)
+
+2023
+(Audited)
+(Refer note 3)
+
+2022
+(Unaudited)
+
+2023
+(Audited)
+
+1. Segment Revenue
+Energy
+Smart Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies•
+Others
+
+11,454
+15,058
+6,168
+10,379
+2,219
+161
+45,439
+
+18,467
+17,286
+6,668
+9,459
+2,444
+332
+54,656
+
+11 ,601
+11,888
+3,449
+7,789
+2,404
+233
+37,364
+
+60,803
+56,627
+19,832
+35,229
+9,547
+1,172
+183,210
+
+Less : Inter segment revenue
+
+1,081
+
+841
+
+911
+
+3,559
+
+44,358
+
+53,815
+
+36,453
+
+179,651
+
+Energy
+Smart Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies'
+Others
+
+1,251
+1,635
+334
+1,313
+142
+14
+
+2,19 1
+2, 142
+87
+1,088
+259
+2
+
+1,331
+1,214
+(5)
+2,092
+335
+10
+
+6,873
+6,587
+533
+5,035
+1,097
+42
+
+Profit from operations
+
+4,689
+
+5,769
+
+4,977
+
+20,167
+
+Add :
+a) Other Income
+
+1,557
+
+1,393
+
+949
+
+5,487
+
+Total revenue from operations
+2. Segment Res ults
+
+Less :
+
+29
+
+45
+
+50
+
+203
+
+6,217
+
+7,117
+
+5,876
+
+25,451
+
+46,164
+51 ,594
+18,140
+16,454
+2,102
+1,765
+136,219
+
+43,797
+48,159
+15,068
+11,575
+2,042
+1,839
+122,480
+
+39,386
+47,551
+13,526
+12,561
+1,881
+2,790
+117,695
+
+43,79i'.
+48,159
+15,068
+11,575
+2,042
+1,839
+122,480
+
+Unalloca ted (including cash and bank balances)
+Assets classified as held for sale
+
+86,989
+371
+
+92,186
+371
+
+78,894
+
+-
+
+92,186
+371
+
+Total Assets
+
+223 ,579
+
+215,037
+
+196,589
+
+215,037
+
+36,926
+20,516
+11,805
+8,091
+2,658
+1,134
+81,130
+
+36,459
+19,515
+10,316
+7,020
+2,853
+1,290
+77,453
+
+30,763
+19,315
+8,465
+6,702
+2,677
+1,531
+69,453
+
+36,459
+19,515
+10,316
+7,020
+2,853
+1,290
+77,453
+
+Unallocated
+Liabilities classified as held for sale
+
+6,631
+855
+
+6,458
+881
+
+6,996
+
+-
+
+6,458
+881
+
+Total Liabilities
+
+88,616
+
+84,792
+
+76,449
+
+84,792
+
+a) Finance costs
+Profit before tax
+3. Segment Assets
+
+Energy
+Sma rt Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies'
+Others
+Total Segment Assets
+
+4. Segment Liabilities
+Energy
+Smart Infrastructure
+Mobility
+Digital Industrie s
+Portfolio Companies•
+Others
+Total Segment Liabilities
+
+• During the quarter ended 31 December 2023, there has been a reorganisation in Digital Industri es segment. Due to which the Low Voltage motors business is
+reported under Portfolio Companies segment.
+Accordingly the comparative figures for the previous periods have been restated .
+
+
+Notes:
+
+During the previous year, on 1 July 2023, the Company acquired Electric Vehicle division of Mass-Tech Controls Private Limited for a cash
+consideration of Rs. 380 million, subject to adjustments mutually agreed between the parties to the transaction .
+The fair value of assets and liabilities acquired have been determined provisionally in accordance with IND AS 103 'Business Combinations'. The
+purchase price has been provisionally allocated to the assets acquired and liabilities assumed based on the estimated fair values at the date of
+acquisition. The excess of the purchase price over the fair value of the net assets acquired has been allocated to goodwill. The Company believes
+that the information provides a reasonable basis for estimating the fair values of assets and liabilities acquired, but the potential for measurement
+period adjustments exists based on a continuing review of matters related to the acquisition. The purchase price allocation is expected to be
+completed within one year.
+Details of purchase consideration, the net assets acquired and provisional goodwill are as follows:
+
+Particulars
+
+Purchase consideration
+Less: Purchase price adjustments
+Net Purchase Consideration
+Less: Fair Value of Net identifiable assets acquired
+Provisional goodwill
+
+(Rs. in millions)
+As on
+As on
+31 December 30 September
+2023
+2023
+380
+380
+(12)
+(1)
+368
+379
+41
+47
+332
+327
+
+2
+
+On 7 February 2024, a wholly owned subsidiary, Siemens Energy India Limited, has been incorporated. Arising from the Board of Directors
+authorisation on 18 December 2023 to the Company's management, to commence exploratory steps as may be required to examine a potential
+demerger of the Company's energy business.
+
+3
+
+The figures for the quarter ended 30 September 2023 are the balancing figures between the audited figures in respect of the full financial year and
+the unaudited nine months figures as reported by the Company.
+
+4
+
+The above Standalone financial results were reviewed and approved by the Audit Committee and Board of Directors at their meetings held on
+13 February 2024.
+
+Sunil Mathur
+
+Managing Director and Chief Executive Officer
+Place : Mumbai
+Date : 13 February 2024
+Siemens Limited
+Registered office: Birla Aurora, Level 21, Plot No. 1080, Dr. Annie Besant Road, W orli, Mumbai - 400030
+Corporate Identity Number: L28920MH1957PLC010839
+Tel.: +91 22 6251 7000; Fax: +91 22 2436 2404
+Email/ Contact: Corporate-Secretariat.in@siemens.com / www.siemens.co.in/contact
+Website: www.siemens.co.in
+
+
+14th Floor, Central B Wing and North C Wing
+Nesco IT Park 4, Nesco Center
+Western Express Highway
+Goregaon (East), Mumbai - 400 063, India
+Telephone: +91 (22) 6257 1000
+Fax: +91 (22) 6257 1010
+
+BS R & Co. LLP
+Chartered Accountants
+
+Limited Review Report on unaudited consolidated financial results of Siemens
+Limited for the quarter ended 31 December 2023 pursuant to Regulation 33 of
+Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+To the Board of Directors of Siemens Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited consolidated financial results of
+Siemens Limited (hereinafter referred to as "the Parent"), and its subsidiaries (the Parent and its
+subsidiaries together referred to as "the Group") and its share of the net profit after tax and total
+comprehensive income of its associate for the quarter ended 31 December 2023 ("the Statement"),
+being submitted by the Parent pursuant to the requirements of Regulation 33 of the Securities and
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended ("Listing Regulations").
+
+2.
+
+This Statement, which is the responsibility of the Parent's management and approved by the Parent's
+Board of Directors, has been prepared in accordance with the recognition and measurement
+principles laid down in Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind AS 34"),
+prescribed under Section 133 of the Companies Act, 2013, and other accounting principles generally
+accepted in India and in compliance with Regulation 33 of the Listing Regulations . Our responsibility
+is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 "Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity", issued by the Institute of Chartered Accountants of India . A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the Securities and Exchange
+Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable.
+
+4.
+
+The Statement includes the results of the following entities:
+
+Name of component
+
+Relationship
+
+Siemens Rail Automation Private Limited
+
+Wholly owned subsidiary
+
+C&S Electric Limited
+
+Subsidiary
+
+Sunsole Renewables Private Limited
+
+Associate
+
+5.
+
+Attention is drawn to the fact that the figures for the three months ended 30 September 2023 as
+reported in the Statement are the balancing figures between audited figures in respect of the full
+previous financial year and the published year to date figures up to the third quarter of the previous
+financial year. The figures up to the end of the third quarter of previous financial year had only been
+reviewed and not subjected to audit.
+
+Registered Offtce:
+B S R & Co. (a partnership firm with Registration No. BA61 223) converted Into B S R & Co. LLP (a
+Limited Liability Partn ership with LLP Regislration No. AAB-8 181) with effect from Ociober 14, 201 3
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (Eas1), Mumbai - 400063
+
+Page 1 of 2
+
+l
+
+
+BS R & Co. LLP
+Limited Review Report (Continued)
+Siemens Limited
+6.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above and based
+on the consideration of the review report of the other auditor referred to in paragraph 7 below, nothing
+has come to our attention that causes us to believe that the accompanying Statement, prepared in
+accordance with the recognition and measurement principles laid down in the aforesaid Indian
+Accounting Standard and other accounting principles generally accepted in India, has not disclosed
+the information required to be disclosed in terms of Regulation 33 of the Listing Regulations, including
+the manner in which it is to be disclosed, or that it contains any material misstatement.
+
+7.
+
+We did not review the interim financial results of one subsidiary included in the Statement, whose
+interim financial results reflects total revenues (before consolidation adjustments) of Rs . 3,790.80
+million, total net profit after tax (before consolidation adjustments) of Rs. 377.53 million and total
+comprehensive income (before consolidation adjustments) of Rs. 377 .53 million, for the quarter ended
+31 December 2023, as considered in the Statement. This interim financial results has been reviewed
+by other auditor whose report has been furnished to us by the Parent's management and our
+conclusion on the Statement, in so far as it relates to the amounts and disclosures included in respect
+of this subsidiary, is based solely on the report of the other auditor and the procedures performed by
+us as stated in paragraph 3 above.
+Our conclusion is not modified in respect of this matter.
+
+8.
+
+The Statement includes the interim financial results of one subsidiary which has not been reviewed,
+whose interim financial results reflect total revenues (before consolidation adjustments) of Rs. 592.42
+million, total net profit after tax (before consolidation adjustments) of Rs. 151.57 million and total
+comprehensive income (before consolidation adjustments) of Rs. 151.57 million, for the quarter ended
+31 December 2023, as considered in the Statement. The Statement also includes the Group's share
+of net profit after tax of Rs . 0.14 million and total comprehensive income of Rs . 0.14 million, for the
+quarter ended 31 December 2023 as considered in the Statement, in respect of one associate, based
+on its interim financial results which has not been reviewed. According to the information and
+explanations given to us by the Parent's management, these interim financial results are not material
+to the Group.
+Our conclusion is not modified in respect of this matter.
+For B S R & Co. LLP
+
+Chartered Accountants
+
+Firm's Registration No.:101248W/W-100022
+
+Farhad Bamji
+
+Partner
+
+Mumbai
+13 February 2024
+
+Membership No.: 105234
+UDIN:24105234BKCLKl8195
+
+Page 2 of 2
+
+
+SIEMENS
+Statement of Consolidated unaudited financial results for the quarter ended 31 December 2023
+(Rs. in millions)
+Year ended
+
+Quarter ended
+No.
+
+Particulars
+
+Revenue from operations
+a) Revenue from contracts with customers
+b) Other operating revenue
+Total revenue from operations (a+b)
+
+31 December
+
+30 September
+
+31 December
+
+30 September
+
+2023
+(Unaudited)
+
+2023
+(Audited)
+(Refer note 3)
+
+2022
+(Unaudited)
+
+2023
+(Audited)
+
+47,813
+439
+48,252
+
+57,210
+867
+58,077
+
+39,636
+515
+40,151
+
+192,792
+2,746
+195,538
+
+2
+
+Other income
+
+1,641
+
+1,455
+
+1,017
+
+4,962
+
+3
+
+Total income
+
+49,893
+
+59 ,532
+
+41,168
+
+200,500
+
+Expenses
+a) Cost of materials consumed
+b) Purchases of stock-in-trade
+c) Changes in inventories of finished goods, work-in-progress and
+stock-in-trade
+
+13,258
+14,389
+(4,904)
+
+11,525
+13,035
+3,443
+
+10,157
+14,034
+(3,469)
+
+44,056
+54,870
+(2,911)
+
+d) Project bought outs and other direct costs
+e) Employee benefits expense
+f) Finance costs
+g) Depreciation and amortisation expense
+h) Other expenses, net
+
+10,001
+5,635
+34
+785
+3,912
+
+13,024
+5,141
+49
+786
+4,907
+
+5,980
+4,963
+37
+761
+2,494
+
+37,811
+20,130
+228
+3,208
+16,710
+
+Total expenses
+
+43,110
+
+51,910
+
+34,957
+
+174,102
+
+5
+
+Profit before share of profit/ (loss) of associate (3-4)
+
+6,783
+
+7,622
+
+6,211
+
+26,398
+
+6
+
+Share of profit/ (loss) of associate
+
+7
+
+Profit before tax for the period (5+6)
+
+4
+
+8
+
+9
+10
+
+(1)
+
+6,783
+
+7,621
+
+6,211
+
+26,397
+
+1,807
+(81)
+
+1,726
+
+2,019
+(114)
+1,905
+
+1,542
+42
+1,584
+
+7,336
+(558)
+6,778
+
+5,057
+
+5,716
+
+4,627
+
+19,619
+
+Other comprehensive income I (loss)
+a) Items that will not be reclassified to profit or loss
+Re-m easurement of defined benefit plans, net
+Income tax effect
+
+37
+(9)
+
+65
+(17)
+
+(156)
+39
+
+(1,511)
+380
+
+b) Items that will be reclassified to profit or loss
+Fair value changes on derivative designated as cas h flow hedges, net
+Income tax effect
+
+75
+(19)
+
+(224)
+56
+
+3
+(1)
+
+(198)
+50
+
+84
+
+(120)
+
+(115)
+
+(1,279)
+
+5,141
+
+5,596
+
+4,512
+
+18,340
+
+5,054
+3
+
+5,713
+3
+
+4,627
+
+19,609
+10
+
+84
+
+(120)
+
+(115)
+
+(1,279)
+
+5,138
+3
+
+5,593
+3
+
+4,512
+
+18,330
+10
+
+712
+
+712
+
+712
+
+712
+
+Tax expense
+a) Current tax
+b) Deferred tax expense/ (credit)
+
+Net Profit after tax for the period (7-8)
+
+Total other comprehensive income/ (loss)
+11
+
+(1)
+
+Total comprehensive income (including other comprehensive
+income/(loss)) [9+10]
+Profit for the period attributable to:
+- Owners of the Company
+- Non controlling interest
+Other comprehensive income/ (loss) attributable to:
+- Owners of the Company
+- Non controlling interest
+Total comprehensive income (including other comprehensive
+income / (loss)) attributable to:
+- Owners of the Company
+- Non controlling interest
+
+12
+·s: Rs. 2 each fully paid up)
+13
+14 .
+
+130,159
+of Rs. 2 each (in Rupees) ..
+16.05
+
+12.99
+
+55.09
+
+
+SIEMENS
+Segmentwise Revenue, Results, Assets & Liabilities for the quarter ended 31 December 2023
+(Rs. in millions)
+
+Consolidated
+Quarter ended
+
+Year ended
+
+31 December
+
+30 September
+
+31 December
+
+30 September
+
+2023
+(Unaudited)
+
+2023
+(Audited)
+(Refer note 3)
+
+2022
+(Unaudited)
+
+2023
+(Audited)
+
+1. Segment Revenue
+11,454
+18,523
+6,597
+10,3_
+79
+2,219
+161
+
+18,467
+21,092
+7, 124
+9,459
+2,444
+332
+
+11,601
+15,197
+3,838
+7,789
+2,404
+233
+
+60,803
+70,744
+21,602
+35,229
+9,547
+1,172
+
+49,333
+
+58,918
+
+41,062
+
+199,097
+
+1,081
+
+84 1
+
+911
+
+3,559
+
+48,252
+
+58,077
+
+40,151
+
+195,538
+
+Energy
+Smart Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies'
+Others
+
+1,251
+1,964
+492
+1,313
+142
+14
+
+2,191
+2,439
+236
+1,088
+259
+2
+
+1,331
+1,328
+135
+2,092
+335
+10
+
+6,873
+7,450
+1,166
+5,035
+1,097
+42
+
+Profit from operations
+
+5,176
+
+6,215
+
+5,231
+
+21,663
+
+1,641
+
+1,455
+
+1,017
+
+4,962
+
+Energy
+Smart Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies'
+Others
+
+Less : Inter segment revenue
+Total revenue from operations
+2. Segment Results
+
+Add:
+a) Other Income
+Less:
+a) Finance costs
+Profit before tax
+3. Segment Assets
+Energy
+Smart Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies'
+Others
+Total Segment Assets
+
+34
+
+49
+
+37
+
+228
+
+6,783
+
+7,621
+
+6,211
+
+26,397
+
+46, 164
+57,124
+21,848
+16,454
+2,102
+1,765
+
+43, 797
+51,902
+18,938
+11 ,575
+2,042
+1,839
+
+39 ,386
+51,348
+16,954
+12,561
+1,881
+2, 790
+
+43,797
+51,902
+18,938
+11,575
+2,042
+1,839
+
+145,457
+
+130,093
+
+124,920
+
+130,093
+92,186
+
+Unallocated (i ncluding cash and bank balances)
+Assets classi fi ed as held for sale
+
+86,989
+371
+
+92,186
+371
+
+78,894
+
+Total Assets
+
+232,817
+
+222,650
+
+203,814
+
+222,650
+
+36,926
+25,610
+14,813
+8,091
+2,658
+1,134
+
+36,459
+23,644
+13,088
+7,020
+2,853
+1,290
+
+30 ,763
+22,296
+11,143
+6,702
+2,677
+1,531
+
+36,459
+23,644
+13,088
+7,020
+2,853
+1,290
+
+89,232
+
+84,3 54
+
+75,112
+
+84,354
+
+Unallocated
+Liabilities classified as held for sale
+
+6,63 1
+
+6,458
+
+6,996
+
+6,458
+
+855
+
+881
+
+-
+
+881
+
+Total Liabilities
+
+96 ,718
+
+91 ,693
+
+82,108
+
+91,693
+
+4. Segment Liabilities
+Energy
+Smart Infrastructure
+Mobility
+Digital Industries
+Portfolio Companies'
+Others
+Total Segment Liabilities
+
+-
+
+371
+
+
+Notes:
+
+During the previous year, on 1 July 2023, the Holding Company acquired Electric Vehicle division of Mass-Tech Controls Private Limited for a
+cash consideration of Rs. 380 million, subject to adjustments mutually agreed between the parties to the transaction.
+The fair value of assets and liabilities acquired have been determined provisionally in accordance with IND AS 103 'Business Combinations'. The
+purchase price has been provisionally allocated to the assets acquired and liabilities assumed based on the estimated fair values at the date of
+acquisition. The excess of the purchase price over the fair value of the net assets acquired has been allocated to goodwill. The Group believes
+that the information provides a reasonable basis for estimating the fair values of assets and liabilities acquired, but the potential for measurement
+period adjustments exists based on a continuing review of matters related to the acquisition. The purchase price allocation is expected to be
+completed within one year.
+Details of purchase consideration, the net assets acquired and provisional goodwill are as follows:
+
+Particulars
+
+Purchase consideration
+Less: Purchase price adjustments
+Net Purchase Consideration
+Less: Fair Value of Net identifiable assets acquired
+Provisional !lOodwill
+
+(Rs. in millions)
+As on
+As on
+31 December
+30 September
+2023
+2023
+380
+380
+(12)
+(1)
+379
+368
+41
+47
+327
+332
+
+2
+
+On 7 February 2024, a wholly owned subsidiary, Siemens Energy India Limited, has been incorporated . Arising from the Board of Directors
+authorisation on 18 December 2023 to the Holding Company's management, to commence exploratory steps as may be required to examine a
+potential demerger of the Holding Company's energy business.
+
+3
+
+The figures for the quarter ended 30 September 2023 are the balancing figures between the audited figures in respect of the full financial year
+and the unaudited nine months figures as reported by the Group.
+
+4
+
+The above Consolidated financial results were reviewed and approved by the Audit Committee and Board of Directors at their meetings held on
+13 February 2024.
+For Siemens Limited
+
+Sunil Mathur
+Place : Mumbai
+Managing Director and Chief Executive Officer
+Date : 13 February 2024
+Siemens Limited
+Registered office : Birla Aurora, Level 21, Plot No. 1080, Dr. Annie Besant Road, Worli, Mumbai - 400030
+Corporate Identity Number: L28920MH1957PLC010839
+Tel. : +91 22 6251 7000; Fax: +91 22 2436 2404
+Email/ Contact : Corporate-Secretariat.in@siemens.com / www.siemens .co.in/contact
+
+Website: www.siemens .co.in
+
+
+Press
+Mumbai, February 13, 2024
+
+Siemens Limited announces a 22% increase in Revenue
+at 14% PBT (as a % of Revenue) in Q1 FY 2024 results
+Strong double-digit profitable revenue growth across businesses
+For the first quarter of Financial Year 2024 ended December 31, 2023, Siemens Limited registered
+Revenue at Rs. 4,395 crore (a 22% increase over the same quarter in the preceding year). The
+Company received New Orders of Rs. 5,971 crore, a 10% increase over the same period last year.
+Profit after Tax stood at Rs. 463 crore (11% of Revenue). The first quarter of Fiscal Year 2023 included
+significant gain of Rs. 103 crore due to positive effects of foreign exchange and commodities.
+Sunil Mathur, Managing Director and Chief Executive Officer, Siemens Limited, said, “While strong
+Revenues came in from our Digital Industries, Smart Infrastructure and Mobility businesses, our Order
+Income growth came from our Energy business driven primarily by our Transmission business. There
+was a decline in New Orders in our Digital Industries Automation business on account of destocking
+following normalization in demand. We expect this to normalize from Q3 onwards. Capex demand
+across segments, largely driven by Capex spending in Public Infrastructure, continues to be good.
+Private Capex is also beginning to pick up.”
+Sunil Mathur further added, “We would like to wish our current CFO, Dr. Daniel Spindler, well as he
+moves on to take a Senior Management role with Siemens AG and thank him for his contribution to
+Siemens Limited. We would like to welcome his successor, Wolfgang Wrumnig, in his new role as
+CFO of the Company.”
+
+Siemens Limited
+Birla Aurora, Level 21, Plot No. 1080, Dr. Annie Besant Road,
+Worli, Mumbai – 400030, India
+Tel. : (022) 6251 7000
+Head, Communications: Ramya Rajagopalan
+Corporate Identity Number: L28920MH1957PLC010839
+Reference number: CM/PR/1/CORP 02 2024
+
+
+Contact for journalists:
+
+Siemens Limited, Media Relations
+Bijesh Kamath / Shahzad Bagwan, phone: +91 22 6251 7000
+E-mail: bijesh.kamath@siemens.com/ shahzad.bagwan@siemens.com
+Follow Siemens India on Twitter: www.twitter.com/siemensindia
+Siemens Limited is a technology company focused on industry, infrastructure, transport as well as transmission and generation of electrical
+power. From more resource-efficient factories, resilient supply chains, and smarter buildings and grids, to cleaner and more comfortable
+transportation, the company creates technology with purpose adding real value for customers. By combining the real and the digital worlds,
+Siemens empowers its customers to transform their industries and markets, to transform the everyday for people. Siemens Limited is the
+flagship listed company of Siemens AG in India. As of September 30, 2023, Siemens Limited had Revenue from continuing operations of
+Rs. 17,701 crore and 8,888 employees. Further information is available on the Internet at www.siemens.co.in.
+Forward-looking statements: “This document contains forward-looking statements based on beliefs of Siemens' management. The words
+'anticipate', ‘believe’, ‘estimate’, ‘forecast’, ‘expect’, ‘intend’, ‘plan’, ‘should’, and ‘project’ are used to identify forward looking statements.
+Such statements reflect the company's current views with respect to the future events and are subject to risks and uncertainties. Many
+factors could cause the actual result to be materially different, including, amongst others, changes in the general economic and business
+conditions, changes in currency exchange rates and interest rates, introduction of competing products, lack of acceptance of new products
+or services, and changes in business strategy. Actual results may vary materially from those projected here. Siemens does not intend to
+assume any obligation to update these forward-looking statements.”
+
+

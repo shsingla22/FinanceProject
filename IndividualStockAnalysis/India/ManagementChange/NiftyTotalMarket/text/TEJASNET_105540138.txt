@@ -1,0 +1,720 @@
+June 27, 2023
+The Secretary
+National Stock Exchange of India Ltd
+Exchange Plaza, C/1, Block G,
+Bandra Kurla Complex, Bandra (East)
+Mumbai – 400 051
+NSE Symbol: TEJASNET
+
+The Secretary
+BSE Limited
+P J Towers,
+Dalal Street,
+Mumbai – 400 001
+BSE Scrip Code: 540595
+
+Dear Sir/Madam,
+Re: Transcripts of the 23rd Annual General Meeting
+Please find enclosed the transcript of the 23rd Annual General Meeting of the Company held
+on June 20, 2023.
+Kindly take the above information on record.
+Yours sincerely
+For Tejas Networks Limited
+signed by
+RANGACHARI Digitally
+RANGACHARI RAVIKRISHNAN
+2023.06.27 22:40:46
+RAVIKRISHNAN Date:
++05'30'
+
+N R Ravikrishnan
+General Counsel, Chief Compliance Officer
+& Company Secretary
+
+
+“Tejas Networks Limited”
+23rd Annual General Meeting
+June 20, 2023
+
+Management:
+
+Mr. N. Ganapathy Subramaniam – Chairman
+Mr. Chandrashekhar Bhaskar Bhave – Independent Director and
+Chairman, Audit Committee
+Mr. P. R. Ramesh – Independent Director, Chairman, Risk
+Management Committee and NRC.
+Shri. A. S. Lakshminarayanan – Non-Executive and Non-Independent
+Director.
+Mrs. Alice G. Vaidyan – Independent Director
+Professor Bhaskar Ramamurthi – Independent Director, Chairman,
+Stakeholders Relationship Committee
+Mr. Sanjay Nayak – Chief Executive Officer and Managing Director
+Mr. Anand Athreya – Chief Executive Officer and Managing Director
+Designate
+Mr. Arnob Roy – Chief Operating Officer and Executive Director
+Mr. Venkatesh Gadiyar – Chief Financial Officer
+Mr. N. R. Ravikrishnan – Company Secretary
+Mr. Darshan – Messrs. Price Waterhouse, Chartered Accountants, LLP
+Mr. Niraj – Internal Auditor, Singhvi Dev and Unni, LLP
+Mr. C. Dwarakanath – Secretarial Auditor, Practicing Company
+Secretaries
+Mr. Krishna Murthy – Cost Auditor, GNV and Associates
+
+Page 1 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+
+Moderator:
+
+Dear shareholders, good afternoon and very warm welcome to the 23rd Annual General Meeting
+of Tejas Networks Limited through video conferencing or other audio-visual facilities. As a
+reminder, for the smooth conduct of the meeting, the shareholders will be in the mute mode and
+audio and video will be opened when they will speak at the AGM as per the pre-registration.
+Please note that, for the requirements, the proceedings of the Annual General Meeting will be
+recorded and available on the website of the company. I now hand over the proceedings to Mr.
+N. Ganapathy Subramaniam, Chairman of Tejas Networks Limited. Over to you, sir.
+
+N G Subramaniam:
+
+Thank you, moderator. Good afternoon, everyone. I welcome the shareholders to the 23rd
+Annual General Meeting. Hope all of you are doing great. This meeting is being held through
+video conference in accordance with the circular issued by the Ministry of Corporate Affairs and
+SEBI. Participation of shareholders through video conference is being reckoned for the purpose
+of quorum as per the circulars issued by the MCA and SEBI. The quorum being present, I call
+this meeting to order.
+Before we start the main proceedings of the meeting, I take great pleasure in introducing my
+fellow directors who are joining this Annual General Meeting through video conference. Firstly,
+Mr. Chandrashekhar Bhaskar Bhave, Independent Director and Chairman, Audit Committee.
+Mr. P. R. Ramesh, Independent Director, Chairman, Risk Management Committee and NRC.
+Shri. A. S. Lakshminarayanan, Non-Executive and Non-Independent Director. Mrs. Alice G.
+Vaidyan, Independent Director. Professor Bhaskar Ramamurthi, Independent Director,
+Chairman, Stakeholders Relationship Committee. Sanjay Nayak, MD and CEO. Anand Athreya,
+CEO and MD Designate. Arnob Roy, COO and Executive Director. Mr. Venkatesh Gadiyar,
+Chief Financial Officer and Mr. N. R. Ravikrishnan, Company Secretary. I confirm that the
+Chairperson of Audit Committee, Mr. Chandrashekhar Bhaskar Bhave and Chairperson of the
+Stakeholders Relationship Committee, Professor Bhaskar Ramamurthi are present for the
+meeting through the video conference.
+I also confirm that the statutory auditors, Mr. Darshan from Messrs. Pricewaterhouse, Chartered
+Accountants, LLP. Internal Auditor, Mr. Niraj from Singhvi Dev and Unni, LLP. Secretarial
+Auditor, Mr. C. Dwarakanath, Practicing Company Secretary. Cost Auditor, Krishna Murthy,
+GNV and Associates are present for the meeting through video conference. I now request the
+Company Secretary, Mr. N. R. Ravikrishnan to provide general instructions to the shareholders
+regarding participation in this Annual General Meeting. Over to you, Ravi.
+
+N R Ravikrishnan:
+
+Thank you. Good morning, good afternoon and good evening wherever you are. Shareholders
+may note that this Annual General Meeting is being held through video conference in accordance
+with the Companies Act and Circulars issued by the Ministry of Corporate Affairs in SEBI.
+Facility for joining this meeting through video conference or other audio-visual means is made
+available for the shareholders. The Company also provided webcast facility to view the live
+proceedings of this Annual General Meeting on the Company's website.
+
+Page 2 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+
+The register of directors and key managerial personnel and register of contracts or arrangements
+has been made available electronically for inspection by the shareholders during the AGM.
+Shareholders
+
+seeking
+
+to
+
+inspect
+
+such
+
+documents
+
+can
+
+send
+
+the
+
+request
+
+to
+
+agm@tejasnetworks.com. As the AGM is being held through video conference, the facility for
+appointment of proxies by the shareholders is not applicable and hence a proxy register for
+inspection is not available. The Company has received requests from few shareholders to register
+themselves as speakers at the meeting.
+Accordingly, the floor will be open for the shareholders to ask questions or express their views.
+The moderator will facilitate this session once the Chairman opens the floor for questions and
+answers. It may be noted that the Company reserves the right to limit the number of shareholders
+asking questions depending upon the availability of the time at the AGM. The Company has
+provided the facility to cast votes electronically on all resolutions set forth in the notice.
+Shareholders who have not cast their votes yet electronically and who are not participating in
+this meeting will have an opportunity to cast their votes during the meeting or through e-voting
+system provided by NSDL.
+Shareholders can click the vote tab on the video screen to avail this feature. Shareholders are
+requested to refer to the instructions provided in the notice or appearing on the video conference
+page for a seamless participation through video conference. In case shareholders face any
+difficulty, they may reach out on the helpline numbers. Shareholders may kindly note that the
+AGM is recorded. Thank you very much.
+N G Subramaniam:
+
+Thank you, Ravi. The Company has taken all feasible efforts under the current circumstances to
+enable shareholders to participate through video conference and vote at the AGM. I thank all the
+shareholders, colleagues on the Board, auditors and the management team for joining this
+meeting over video conference.
+
+Moderator:
+
+Thank you. I now request Mr. N. Ganapathy Subramaniam, Chairman, to address the
+shareholders. Over to you, sir.
+
+N G Subramaniam:
+
+Dear shareholders, good afternoon. As your chairperson, I take pleasure in welcoming you all
+to the Company's 23rd Annual General Meeting. On behalf of the Board of Directors and
+everyone at Tejas Networks Limited., I would like to thank you for the trust and confidence that
+you have placed and look forward to your continued support to the Board of Directors and the
+management. The annual report for the year ended 31st March 2023, along with the Director's
+report and audited annual accounts of the Company have been shared with you and may I request
+that these be taken as read.
+I would now like to outline the salient aspects of your Company's financial and operational
+performance for the financial year 2022-23 and I will also follow it up with an overview of the
+overall business environment for your Company. Let me first cover the performance highlights.
+During FY23, we successfully navigated several supply chain challenges, continued our
+
+Page 3 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+investments in the wireless product development and successfully participated in the proof of
+concept phase of BSNL 4G, 5G opportunity.
+The summary of our FY23 financial performance on a consolidated basis is as follows. Net
+revenue was at INR919.6 crores and year-on-year growth of 67%. The loss after tax was
+INR36.4 crores. Net working capital increased to INR935 crores, mainly due to increased
+inventory levels. Our order book at the year-end was INR1,934 crores, mainly driven by optical
+product wins. INR1,306 crores in cash and cash equivalents with no debt. During the year, we
+significantly expanded our manufacturing capacity by signing up four new EMS partners in
+India.
+So that we not only are geared to successfully execute the orders on hand, but also lay the
+foundation to scale our business for the coming years. Your company has also been declared
+eligible under the design-linked PLI scheme and our investment outlay under this scheme for
+this period is expected to be INR750 crores. The integration of Saankhya Labs with Tejas is
+progressing well in line with our strategic transformation agenda.
+The transformation would lead to your company becoming a telecom OEM of significance by
+A. building reliable and high-performing telecom equipment B. the products are differentiated
+by being software-driven and C. with a strong sense of innovation towards our sustainability
+goals. Becoming a global telecom OEM requires deep expertise in multiple domains, a strong
+product management function, commitment to international standards, both for contribution and
+to adoption, and a long-term investment outlook with solid customer endorsements.
+I am pleased to inform you that your company is maturing in all these dimensions. We continued
+our research and innovation journey during the FY23. As of March 31, 2023, Tejas and
+Saankhya had cumulatively filed 445 global patent applications and owned a rich portfolio of
+330 plus semiconductor-related IPs. You will also be happy to know that your company has
+developed a comprehensive portfolio of end-to-end optical, GPON, and 4G, 5G products. These
+products have been installed internationally and have garnered numerous global awards for
+innovation.
+Our flagship product, TJ1400UCB, was selected as the broadband innovation of the year at the
+6th Mobile Breakthrough Awards in California, USA from over 2,700 nominations. TJ1400UCB
+was also recognized as the best Made-in-India telecom innovation at the 2022 India Mobile
+Congress. TJ1400UCB is a unique product that converges multiple functions such as 4G/5G
+RAN, GPON/XGSPON, OLT for fiber broadband access and MPLS-TP/MPLS-based 4G, 5G
+backhaul in a compact shelf. Moving on to our people and community, as an R&D driven
+company, hiring and retaining premier technical talent is critical to the company’s long-term
+success.
+In FY23, we continue to accelerate hiring across all key functions to support our growth plans.
+As of 31st March 2023, on a standalone basis, the company had 1,305 employees on its rolls,
+which is a 41% increase over the last fiscal. Over 60% of the employees are in R&D. As an
+environmentally responsible company, we are committed to adopting global best practices in
+environmental, social and governance areas and ensure long-term value creation for all the
+
+Page 4 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+stakeholders. We have plans to use full solar power generation for our manufacturing facility in
+Bangalore, which we hope to commission during the current financial year.
+Let me move on to give you some business outlook for the next 12 to 18 months. I would like
+to take this opportunity to provide you an update firstly on the progress we have made in our
+trials with Bharat Sanchar Nigam Limited for our 4G, 5G radios. These products have undergone
+rigorous testing in real network environments, focusing on critical key performance indicators
+such as coverage, capacity and experience. As a consortium partner, we are actively contributing
+to the development of one of the most advanced 4G, 5G mobile networks in the country.
+The future of networks is largely expected to be non-proprietary and programmable. That will
+make the network intelligent on the edge and that opens up a lot of possibilities. This will also
+disaggregate the network elements and innovations such as Open RAN will gain further ground.
+Our investments and resulting product architecture is keeping some of these advancements in
+mind. Telcos and enterprises worldwide are re-looking at alternative products for making their
+network intelligent, secured and reliable with a tremendous focus on return on investment,
+ability to personalize and bundle products and services.
+All these will certainly create international opportunities for your company that will enable Tejas
+to gain global economies of scale to compete effectively in India and abroad. The company
+needs to do this with a lot of responsibilities and this is no doubt going to put enormous onus on
+the Tejas team and we are fully prepared to scale up our operations on multiple fronts. On behalf
+of the Board of Directors of Tejas Networks, I would like to extend our heartfelt gratitude to the
+respective governments, Department of Telecommunications, nodal agencies in India and
+abroad for their support.
+Our appreciation also goes out to our valued customers, passionate employees, supportive
+shareholders, reliable suppliers and our bankers for their diligence. I would also like to record
+my appreciation for my fellow directors for their valuable guidance to me and the company. A
+special thanks to Ambassador Madam Leela Ponnappa who had been your director for a long
+time and just earlier in the year retired as a director of your company. We are genuinely thrilled
+about our prospects and as we execute on our strategy, we are confident of delivering positive
+outcomes for all our stakeholders in the years to come. Thank you.
+Moderator:
+
+Thank you, sir. I now request Mr. Sanjay Nayak, CEO and MD to address the shareholders with
+a presentation. Over to you, sir. Thank you.
+
+Sanjay Nayak:
+
+First of all, thank you for, Chairman sir, to give the overall view of the company and the future
+that lies ahead of us. I will take you through some of the salient accomplishments of last year,
+the foundation that we have created for future and how do we perceive the future for us. In terms
+of FY23, I think it was a solid year of performance. In all dimensions, I think we did very well.
+We had the highest ever net revenues of INR920 crores, which was a year-over-year growth of
+67%.
+And more importantly, we delivered four consecutive quarters of Q-on-Q as well as Y-on-Y
+growth. And we also successfully navigated the global chip shortage, which was affecting many
+
+Page 5 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+players in the electronics industry. In terms of focus, the company wanted to really make sure
+that we used the year to create a solid platform, and we really invested a lot of our profits back
+into the business in terms of generating the growth momentum as well as building the capabilities
+for future. In terms of the order book, which was a good indication of the competitiveness of our
+products and the success we are having in terms of customers, we again had a year-over-year
+growth of 65%.
+And primarily, as our Chairman had pointed out, it was on the back of optical and data
+networking products that we have in the company. We also had the highest ever single purchase
+order of INR696 crores that we won during the year, and that was for one of the router products
+that we have done for a Pan India rollout. We also had a successful engagement with our
+customers and completed the proof of concept as well as the initial supplies for 200 sites for a
+Pan India 4G network. And that, again, as our Chairman had pointed out, is very, very complex
+technologies, and your company came out with flying colors in terms of meeting all the critical
+performance criteria.
+As a part of the consortium that we are building the BSNL, we will be supplying the radio
+equipment or the radio base stations for both 4G and 5G for the entire 100,000-site project,
+which is expected to be rolled out or completed within the next 18 to 24 months. We are also
+among the first companies and among the largest applicants of the design-linked PLI scheme of
+the Government of India, and again, we have made a INR750 crores commitment in terms of
+capex, which includes R&D.
+And I am again very pleased to say that the first-year criteria or the eligibility conditions for
+both investments as well as revenues were met by your company, and we will be applying for
+getting the incentives in the coming quarters. From a balance sheet perspective, thanks to the
+investments from the Tata Sons, which is Panatone Finvest, we have a very strong balance sheet.
+We have 1,306 crores of cash and cash equivalents, no debt, and that gives us a very, very solid
+financial foundation to be able to scale up our business and achieve the success that we are
+looking forward to in the coming years.
+So if you really see what we did at the next level in terms of commitment to the growth and
+commitment to the future, we really built a very solid platform for growth. Manpower, R&D,
+our team, our technology, that is really a core of our company, and we have really continued to
+invest in R&D. We now have 1,305 employees, which is a 41% year-on-year growth, and on top
+of that we also have additional around 150 employees working in our subsidiary Saankhya Labs.
+And R&D was around 28% of our total overall expenses in terms of revenues, and which is
+among the highest among all listed companies in the country.
+We also set up that we need to hire very, very high-quality talent for our R&D teams on a
+continual basis because we have a lot of exciting projects and commitments to complete, and we
+have set up a Tejas Academy, which is basically a boot camp where we hire exceptionally
+talented people, put them into a very, very strong training environment on real-life projects so
+that they can come in and start working and contributing to projects as early as within a quarter
+of joining in.
+
+Page 6 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+And we have again been focusing on IPR and patents, and we have 445 patents between Tejas
+and Saankhya. We expanded our product portfolio during the year. The advanced IP/MPLS
+routing products were released to the market, and that led to one of the largest wins that I talked
+about a few minutes back. Our 4G, 5G, multiband, high-powered radios and base stations were
+again released in record time, and again, the time it takes to mature and develop these complex
+products, I'm very proud to say that your company has done in a very short period of time
+compared to what other global players have taken over the years.
+We also upgraded our FTTX portfolio for multipon and software as a service for certain kind of
+customers so that our XPON applications can get a much wider market appeal. While a lot of
+business is coming in, a lot of orders are flowing in, we needed to make sure that we scale up
+our manufacturing operations to be able to deliver significantly larger volumes of products that
+we have ever done in the past.
+And in that aspect, we have had a very asset-light model of manufacturing, so we have signed
+up four new EMS partners who are contract manufacturers, both spread between south as well
+as north of India from a geographical diversity point of view, and we are very confident that
+whatever capacity that we need to scale up to fulfil our customer commitments, we have already
+built that. On top of that, we have really re-engineered a lot of internal processes and are working
+with external partners to make sure that our efficiency of overall supply chain improves quite
+significantly, including that of cost reductions, because we wanted to make sure that from last
+year we are able to improve our margins this year as well.
+We have also taken advanced inventory actions, because there are still certain components which
+have long lead times, and we have covered for that. Again, the objective being that whatever
+customer commitments we have, we should be able to meet them comfortably. And internally
+in Bangalore, we are setting up a new manufacturing production and warehousing capabilities
+in the existing campus where we currently have, and that will allow us to make sure that for the
+next few years we have enough capacity in-house to be able to do all the kind of system assembly
+and manufacturing that is required.
+And again, we acquired Saankhya Labs last year. The amalgamation process is going on. The
+5G teams have already been integrated and are working extremely well together. We are also
+getting a lot more products which are in the adjacent areas, such as broadcast, direct to mobile,
+as well as satellite IoT, and we are quite excited about the in-house chip design capabilities that
+have also come along with the acquisition of Saankhya. If you see this chart, it is a very
+interesting chart in terms of the different elements of a product that go in building a telecom
+network.
+So if you really see, we are covered on all the bases, whether it is optical transmission, wireless,
+as well as satellites. So if you see on the left-hand side, we are doing 4G and 5G base stations,
+which is the, you know, which is the radios that go in building a wireless network, along with
+all the FTTX technologies. So when you are having a high-speed broadband at your home or in
+the office, you are using GPON and XGSPON technology, so we have that. And of course, the
+traditional Ethernet and Fast Ethernet or Gigabit Ethernet technologies we have.
+
+Page 7 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+So any form of access, whether wireline, wireless, or satellite, is something that we already have
+in the company. The transport architecture, which is for metros, as well as high-capacity
+backbones, was something which has been a strong point of the company, and we've been
+continuing to augment that to make sure that we are state-of-the-art from going up to 600 gig of
+lambda and going further in the years to come. Net-net, all of this positions us in a very unique
+position that there are only a handful of companies in the world who have such a rich portfolio
+of products which can be used to build end-to-end telecom networks.
+Additionally, as our chairman had pointed out, the world needs today a lot of trusted telecom
+products. And I think with the kind of capabilities we have built in, the kind of investments we
+have made, both in the wireline side as well as wireless side, we have a very, very mature and
+very exhaustive portfolio of telecom products that can be used to build trusted networks. Another
+effect of all the R&D investments we've been making and made during the last fiscal year is an
+addressable market on a worldwide basis which is around $67 billion in 2022 and expected to
+go to around $86.6 billion in 2028, out of which the wireless will be from $45 billion going to
+$50 billion, and wireline, which is where we have quite a good mature product, is going to grow
+from $22 billion to $36 billion.
+So naturally, as you can see from a strategy point of view, our objective is that the matured
+wireline products that we have today, we need to go and get a lot more percentage of market
+share worldwide, and wireless products, as we start getting more traction in India with the rollout
+that are visible, we should be able to again go after the large addressable market that we have
+around the world. The next slide just kind of gives you a quick summary of what does this
+foundation really mean in terms of success of a company, because in our industry, the entry
+barriers are very high.
+And for our company, we have really done a lot of things over the years, which have really
+become a rock solid foundation. So cumulatively, we have done more than 9,000 crores of sales
+with 3,000 crores international, we have equipment in more than 75 countries, and more than
+500 networks. We are market leaders in the GPON area. And I'm very confident in the years to
+come, there'll be a few more areas of technology where we'll easily get into top 10. We have
+now a rich portfolio of technology from optical transmission to broadband access to switches,
+routers, 4G and 5G radios.
+And of course, all our products are award winning. I mean, as our chairman had pointed out, we
+really have focused on innovation. And we have more than 50 products of different kinds, 3
+million lines of code, 30 prestigious awards that have won for our products. More than 60% of
+our team is in R&D, that gives you the kind of commitment we have. And again, by filing patents
+and all the things that we have, and a unique software defined hardware architecture, which
+allows us to build products much faster, mature them much faster by using a common technology
+architecture is something that your company has a very, very strong foundation.
+Our team remains our strength. And when I say our team, it's not just the R&D, but R&D, supply
+chain, sales, support, these are all things which are required to be a well-rounded company on a
+global arena. And I'm very confident that the processes and systems are in place. And from a
+shareholder value creation, as you know, we are the first deep tech product company, which
+
+Page 8 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+went from being a startup to an IPO. And since our IPO, our market cap has, you know, grown
+more than four times. And that again, you know, shows our commitment to building shareholder
+and all stakeholder value.
+Net-net, we clearly see an opportunity to build a global telecom and networking OEM from India
+for the world. A couple of other things, since we are talking about the world, is that it's very
+important for us to make sure that our brand is recognized worldwide, customers feel
+comfortable doing business, customers feel excited of doing business with a company like Tejas,
+because of the innovation, because of the strength, because of our success in India, which is
+probably world's toughest market in terms of winning new business.
+So we have been participating in all the global events and got tremendous response during the
+last year, whether it be the Mobile World Congress in Barcelona, the Indian Mobile Congress in
+New Delhi, or all the trade shows in US, Africa, and many other parts of the world. And again,
+in terms of awards, I think when global, you know, foundations and agencies recognize what we
+have done, it gives us a lot of encouragement that we are on the right track.
+And we really won a lot of awards, both for Tejas as well as Saankhya from the broadband
+innovation of the year to the best Indian product at Indian Mobile Congress, the Technovision
+Award from Indian Semiconductor Association, Telecom Person of the Year Award from Voice
+and Data, the Pathbreaker of the Year Award from Dataquest, and our Saankhya team also won
+very, very prestigious award like the Mark Richer Medal, Industry Medal from ATSC
+Corporation in the US, the Hall of Fame 2022 from TSDSI, and the CEO Award World
+Marketing Congress.
+So this again gives us a good comfort and sense that we are all heading in the right direction,
+and the world is starting to look up at the potential of Tejas as a global company. In terms of the
+fundamental growth drivers for the business, which keep us quite excited, number one is really
+the 4G and 5G rollouts which are happening around the world. While India had some success in
+5G in terms of initial rollouts, I'm pretty sure that there's a long runway, there are a lot of new
+use cases which will come up.
+There are many, many other markets in the world, which are starting to go on the 5G journey
+and finding the right use cases, and I'm very confident that our company will be ready with our
+products and be able to address those markets. 4G is still a very, very relevant technology for
+many applications around the world, and many markets are still finding that 4G is possibly a
+very attractive technology from getting the customer experience as well as making a financial
+success out of the networks, and we are very confident that in those areas, all the deployment,
+both from wireless side as well as the backhaul that you will need because the amount of data
+that will be generated on the networks will be very high, will create a new capex cycle on
+wireline and wireless, which we are excited about.
+Number two, as you all know, we are all used to now getting a higher and higher amount of
+bandwidth at our homes and our offices, which basically creates a need for technology like
+GPON, which many of you have at your homes, and if not, it will be going there soon. For
+example, India only has less than 10 or 15% broadband penetration, and over the next few years,
+
+Page 9 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+it is expected to go to about 30% to 35%. So that again presents a very large growth opportunity
+for us.
+The third interesting thing happening around the world, especially from an international market
+perspective, is what we call the rip and replace opportunity. Many countries in the western world
+and many other parts of the world have realized that telecom infrastructure is a very critical asset
+that needs to be only built on trusted products. So there is a mandate by various governments
+around the world where they are asked to rip and replace equipment from certain countries and
+replace it by trusted telecom products. India as a country over the years has earned a lot of respect
+worldwide for creating such products, and we are very confident that this gives us a large
+customer pool in many, many markets.
+Another aspect where our company has been seeing a lot of success and we are among the global
+leaders in this space is the utility segments, the networks of rail, power, oil and gas, defence,
+smart cities, safe cities. This again, the backbone of all of these applications is a very robust and
+trusted telecom infrastructure. The utility networks typically are a little bit slow to move in terms
+of transitioning to new technologies, and again we have all the technologies available to address
+this very, very high growth segments around the world.
+And last and very, very important from another angle is the home market. India is among the
+largest home market in the world for telecom, and the focus of government for being
+Atmanirbhar in telecom products is something that is very, very good for our company and we
+are playing a very critical role in helping India achieve the mission of being Atmanirbhar in
+terms of telecom products.
+In terms of the big picture in the strategy, and this is something we have been sharing, so our
+vision is very simple, to create a global scale telecom and networking product company from
+India. There are three pillars of our strategy. First is the products. We have to create state-ofthe-art products for building end-to-end networks, whether we do it with augmentation of inhouse talent or through external acquisition, both of those options we have been doing and will
+continue to do so.
+Sales strategy, we got to use India's large home market and we have seen around the world all
+successful global OEMs over the last 25 years have leveraged their home market success to go
+global, and I think with we being in India and getting the economies of scale is something that
+we are very excited about and we are well on track to achieve that. International markets I already
+talked about that there is a market pull for trusted telecom products and we have a very wide
+range of products that can help us achieve that.
+And last part of the strategy is really to have rock-solid operational capabilities. We should be
+able to manufacture at scale, at cost, with highest quality and in time, and the schemes like PLI
+scheme that we have from Government of India definitely make us a lot more competitive in
+terms of manufacturing within the country and we believe that we have made enough
+investments and will continue to do so, both in terms of facilities, people, processes, so that we
+are able to scale up and do that.
+
+Page 10 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+So in terms of our FY ’25 or ‘24 goals, we really want to make sure that we execute on the
+significant portion of the order book that we started the year with. We are already seeing a lot of
+new orders, especially for the BSNL Pan India 4G network which will again be rolled-out in the
+next 18 months to 24 months. And we want to really start planting a lot more seeds aggressively
+for the international expansion of our products which are already matured and really use the Tata
+brand and the global relationships to get that and make sure that we continue to invest in R&D,
+supply chain and sales and support teams, so that as our business grows, we are ready to execute
+that success.
+In summary, I really see an extremely exciting future for our company. FY ‘23 was a fantastic
+year in terms of growth. Our healthy order book in terms of the business that we won and the
+business that we will be getting soon in terms of the new orders gives us a very good revenue
+momentum for not only FY ’24 but for FY ‘25 as well. Our product portfolio has been expanded,
+especially with the introduction of 4G, 5G RAN and the IP/MPLS router that we added last year.
+And we have also scaled up our R&D as well as manufacturing capacity to be able to deliver on
+what we have. And last but not the least, you need a lot of cash and strong balance sheet to do
+that and we have already got that with the association and the investment from the Tata Sons
+and Tata Group.
+And I am again very happy to say that, as you may have heard and seen, I have also announced
+my retirement from the board of the company. But this transition has been very smooth. Over
+the last one quarter, I have been working with Anand who has joined us on April 1, and we are
+trying to make sure that the transition of the company, the leadership happens very smoothly.
+And at this point in time, I also want to thank all the investors, all the shareholders, all the Board
+of Directors, current as well as past, all the employees, management, everybody that I have
+worked with and everybody who has put a lot of trust and confidence in me.
+And it has been a pride and a privilege to lead Tejas over the last 23 years. And under the able
+guidance of the Tata Group, led by our Chairman, NGS, I am very, very excited, confident that
+our company is poised for a lot of success and a lot of growth and we will become an iconic
+company in the times to come. And we will clearly make sure that from India we created a
+world-class OEM which is not just successful for India but for the world. Thank you very much.
+N G Subramaniam:
+
+Thank you Sanjay for a comprehensive coverage on the company's performance, strategy, vision
+and the goals that you have set for us for FY ‘24. On behalf of my fellow Directors and everyone
+at Tejas and our shareholders, I would like to take this opportunity to recognize the outstanding
+contribution made by Mr. Sanjay Nayak during his tenure of 23 years with Tejas Networks. And
+on the same count, I also take the opportunity to welcome Anand Atreya as someone who is
+stepping into Sanjay's shoes with your consent, with your concurrence and approvals. All the
+best to both of them for their future.
+I now request Ravi, Company Secretary, to provide a summary of the auditor's report.
+
+N R Ravikrishnan:
+
+The Statutory Auditors, M/s. Price Waterhouse & Co Chartered Accountant LLP and the
+Secretary Auditors, Mr. C. Dwaraknath, Practicing Company Secretary has expressed
+unqualified opinion in the respective audit reports for the financial year 2022-23. There were no
+
+Page 11 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+qualifications, observations or adverse comments on the financial statements on matters which
+have any material bearing on the functioning of the company. The Statutory Auditors' Report on
+standalone financial statements and consolidated financial statements are available in the annual
+report. The Secretary Auditor's report is also enclosed as Annexure V to the Board's report of
+the annual report. Thank you, Mr. Chairman.
+N G Subramaniam:
+
+Thank you, Ravi. As the notice is already circulated to all the shareholders, with the consent of
+the shareholders, I take the notice convening the meeting as read. Before we proceed, I am
+pleased to bring to your notice that as required under the Companies Act 2013, the company had
+provided you all the facility to cast your vote electronically on all resolutions set forth in the
+notice. Shareholders who have not cast their vote electronically and who are participating in this
+meeting will have an opportunity to cast your votes through the e-voting system provided by
+NSDL. Shareholders may please note that there will be no voting by show of hands. Further,
+shareholders can seek clarifications and or offer comments on items of business, if any.
+The results of the AGM resolutions shall be declared not later than two working days from the
+conclusion of the AGM of the company. We now take up the resolutions as set forth in the notice.
+The floor will be open for any questions by shareholders after all the resolutions are tabled.
+Item number one, adoption of audited standalone financial statements. The audited standalone
+financial statements of the company for the financial year ended 31, March 2023, together with
+the reports of the Board of Directors and auditors thereon.
+Item number two, adoption of audited consolidated financial statements. The audited
+consolidated financial statements of the company and its subsidiaries for the financial year ended
+March 31, 2023, together with the report of the auditors thereon.
+May I request my fellow Director, Professor Bhaskar Ramamurthi to call out the item number
+three, please.
+
+Bhaskar Ramamurthi:
+
+Thank you. Item number three, appointment of N. Ganapathy Subramaniam, DIN number
+07006215 as a Director liable to retire by rotation of the company.
+
+N G Subramaniam:
+
+Thank you, Professor Ramamurthi. Item number four, appointment of Alice G Vaidyan, DIN
+number 07394437 as a Non-Executive Independent Director of the company.
+Item number five, appointment of Mr. Anand S. Athreya, DIN number 10118880 as a Director
+of the company.
+Item number six, appointment of Anand S. Athreya, DIN number 10118880 as Executive
+Director, Managing Director and CEO designated from April 21, 2023 to June 20, 2023 and as
+Managing Director and CEO from June 21, 2023 till April 20, 2028.
+Item number seven, material related party transactions with Tata Communications Limited, a
+related party of the company. The proposal is to approve the entering of the material related
+party transactions with Tata Communications Limited, a related party of the company subject to
+a maximum of INR500 crores to be entered for the financial year 2023-‘24.
+
+Page 12 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+Item number eight, material related party transactions with Tata Consultancy Services Limited,
+a related party of the company. The proposal is to approve the entering of the material related
+party transactions with Tata Consultancy Services Limited, a related party of the company
+subject to a maximum of INR15,000 crores to be entered for the financial year 2023-‘24.
+Item number nine, ratification of the remuneration of cost auditors.
+Item number 10, appointment of branch auditors. The text of the resolutions along with the
+explanatory statement is provided in the notice circulated to the shareholders.
+May I request the Company Secretary to take the proceedings forward.
+N R Ravikrishnan:
+
+Dear shareholders, thank you for joining our 23rd AGM today and for taking time to participate
+in today's AGM. Before we go live with the question-and-answer-session, here are some points
+to note for your convenience. Kindly turn on your video and when you are projected on the
+broadcast screen, unmute yourself and proceed to ask the questions. Please mention your name
+fully and number and location from where you are joining. Each shareholder has two minutes
+for the questions. To order the petitions, the board can respond to all questions at the end. Once
+when you have asked the questions, you can log off and continue to watch the proceedings.
+Thank you.
+
+Moderator:
+
+Thank you, sir. Ladies and gentlemen, we will now begin with the question-and-answer-session.
+Request everyone to please remain connected. While the speaker shareholders assemble. We
+take the first question from speaker shareholder, Mr. Arun Kumar Boppana. We request you to
+accept the prompt on your screen and unmute your audio and video and you may proceed with
+your question.
+
+Arun Boppana:
+
+Namaskar to everybody there. Good afternoon, everybody. Sir, ours is a networking company
+and communication company. There is hardly any networking from the Secretarial Department
+or communication. I would have been happy had somebody called me from the Secretarial
+Department asking for my questions or giving my speaker serial number and etcetera. Nobody
+called. I think they must watch our Tata Elxsi meeting. I think Cauveri Sriram does it excellently.
+Because I found something missing. Tata's name is missing before the Tejas and Tata's culture
+also.
+We have treated with so much -- we are pampered so much, NGS sir, you know that. You have
+been seeing me in Bombay for the past 20 years. We expect the same pampering. I will never
+ask any Favor from you. Sanjay Nayak’s speech was fantastic, as good as Narendra bhai Modi’s
+so powerful. I am proud of it. Thank you, Sanjay, for all your services. I welcome Anand too.
+An AGM is a perfect place for all of us to share our experiences and be happy with a lot of
+smiles. It is not that we complain about anything. But this kind of networking and
+communication is important in Tata companies. Compliments for developing and manufacturing
+India. I think Modi sir will be too happy. A strong emphasis on R&D investments in cutting
+edge technology and for innovative solutions. And for customizing offerings to meet specific
+customer requirements. Addressing unique challenges for India, which there are plenty.
+
+Page 13 of 26
+
+
+Tejas Networks Limited
+June 20, 2023
+And my question, sir. Digital India, Bharat Net, our USP and optical network solutions. How
+favourable is it for Tejas? Because Indian economy is growing with a lot of opportunities. Your
+comments on that. And with economic survey forecast, our healthy GDP of 6.8%. How does
+Tejas use the digital mission transformation to stay competitive and adapt to evolving
+technologies?
+In today's world of scams and cybercrimes, sir, regulations are required to avoid. But
+cybercriminals are ruthless, shameless and faceless too. Can Tejas help the victims of
+cybercrimes? And what are the investments for cyber security? Plans to explore uncharted
+territories? Are we doing enough? Staying at the forefront of these emerging technologies and
+investing in R&D for various segments in telecom sector. And to stay competitive with advanced
+technologies too.
+How does Tejas use AI, Machine Learning, 5G for intelligent solutions across businesses? What
+are Tejas plans in emerging markets such as Southeast Asia, Africa, etcetera? What are Tejas
+plans for skill mismatch with new age courses like coding, AI, robotics? What are plans for
+telemedicine, patient monitoring for health care solutions for good outcomes? How does Tejas
+provide efficient, scalable, cost-effective solutions for high speed transmission and growing
+bandwidth demand for usability and accessibility?
+How is Tejas prepared for domestic and international competition in terms of market share and
+pricing? Tejas plans for the automated cars, advanced driver assistance systems for seamless
+connectivity and communication. What is the specialization designing and manufacturing of
+optical network products? And Tejas plans to improve further broadcasting engineering. Video
+streaming is important because I think video streaming is going to be the order of the day for
+AGMs with multi-screen solutions too. Will Tejas stay to provide cost-effective networking
+solutions with leverage on optical network, offering competitive pricing without compromising
+on quality or performance? And what are plans to make products attractive to service providers
+in emerging markets?
+In conclusion, sir, the potential is huge. We are merely scratching the surface of the potential. I
+wish Tejas all the best and next AGM, I'm sure Tata's name will be there with the Tata’s culture.
+Thank you very much. Namaskaram.
+N G Subramaniam:
+
+Thank you, sir.
+
+Moderator:
+
+Thank you. We take the next question from speaker shareholder, Mr. Vivek N. Mr. Vivek, kindly
+unmute your audio and you may proceed with your question.
+
+Vivek N:
+
+Thank you very much for this opportunity. At this juncture, we are privileged to be led by the
+management that we have at Tejas Networks. A special mention for Mr. Sanjay's contribution
+over the years to build it to a company that we are very proud of as Indians and to Mr. Anand
+for the journey ahead. I'd like to address Mr. NGS, your statements are always a rallying call for
+what this company and this industry should be for India. You mentioned that we would like to
+see this company Tejas as a top 5 company globally in the telecom OEM telecom space.
+
+Page 14 of 26
+
+

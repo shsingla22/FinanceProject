@@ -1,0 +1,953 @@
+7th November, 2023
+National Stock Exchange of India
+Limited
+Listing Department, Exchange Plaza,
+5th Floor, Plot No. C/1, G Block,
+Bandra Kurla Complex, Bandra (E)
+Mumbai- 400051
+Symbol: BALRAMCHIN
+
+BSE Limited
+The Corporate Relationship Department
+1st Floor, New Trading Wing,
+Rotunda Building, Phiroze Jeejeebhoy
+Tower,
+Dalal Street, Fort,
+Mumbai- 400001
+Scrip Code: 500038
+
+Dear Sir/ Madam,
+Sub: Communication to the Shareholders regarding Tax Deduction at Source on
+Dividend payout
+Pursuant to the amendments introduced in the Income-tax Act, 1961 vide Finance Act,
+2020, w.e.f. April 1, 2020, the Company is required to deduct tax at source at the time of
+payment of interim dividend for the Financial Year 2023-2024 as approved by the Board
+of Directors at their meeting held on 7th November, 2023. In view of the same, please
+find enclosed herewith an email communication as sent to the shareholders having their
+email address registered with the Company/Depositories explaining the process on
+withholding tax pertaining to Interim Dividend to be paid to the shareholders.
+The aforesaid email communication is also available at the website of the Company at
+www.chini.com.
+Thanking you,
+Yours faithfully,
+For Balrampur Chini Mills Limited
+
+MANOJ
+AGARWAL
+
+Digitally signed
+by MANOJ
+AGARWAL
+Date: 2023.11.07
+19:26:28 +05'30'
+
+Manoj Agarwal
+Company Secretary and Compliance Officer
+
+
+CIN: L15421WB1975PLC030118
+Registered Office: FMC Fortuna, 2nd Floor, 234/3A, A.J.C. Bose Road, Kolkata - 700 020
+Tel: +91 33 2287 4749; Fax: +91 33 2283 4487;
+Email: secretarial@bcml.in; Website: www.chini.com
+Contact Person: Mr. Manoj Agarwal, Company Secretary and Compliance Officer
+
+07-11-2023
+Dear Shareholder,
+Ref: Folio / DP Id & Client Id No:
+Sub: Interim Dividend 2023-2024 - Communication on Tax Deduction at Source (TDS) on Dividend
+payout.
+We hope this communique finds you safe and in good health.
+The Board of Directors of Balrampur Chini Mills Limited ('the Company') in their meeting held on 7th
+November, 2023 has approved the interim dividend of INR 3.00/- per equity share for the Financial Year
+2023-24. The Record date for the Interim Dividend is fixed as 20th November, 2023.
+Pursuant to the amendments introduced in the Income-tax Act, 1961 ('the Act') vide Finance Act, 2020,
+w.e.f. April 1, 2020, the Company is required to withhold taxes at the prescribed rates on the dividend paid
+to its shareholders.
+No tax will be deducted on payment of dividend to the resident individual shareholders if the total
+dividend, paid during Financial year ('FY') 2023-24, does not exceed INR 5,000/-.
+The withholding tax rate would vary depending on the residential status, category of the shareholder and is
+subject to provision of requisite declarations / documents received by the Company.
+A. RESIDENT SHAREHOLDERS:
+1. Tax deductible at source for Resident Shareholders (other than resident individual shareholders
+receiving dividend not exceeding INR 5,000 during the FY 2023-24):
+
+S No.
+
+Particular
+
+Withholding tax rate
+
+Declaration / documents
+required
+
+1
+
+Valid PAN1 updated with the
+Depository Participant in case
+shares
+are
+held
+in
+dematerialized
+form;
+or
+Registrar and Transfer Agent
+('RTA') in case shares are held
+
+10%
+
+-
+
+
+in physical form and no
+exemption
+sought
+by
+Shareholder
+
+Not applicable
+
+2
+
+No / Invalid PAN / Inoperative
+PAN with the Depository
+Participant in case shares are
+held in dematerialized form;
+or RTA in case shares are held
+in physical form and no
+exemption
+sought
+by
+Shareholder
+
+3
+
+Availability of lower/nil tax Rate specified in Lower tax
+deduction certificate issued withholding
+certificate
+by Income Tax Department obtained from Income Tax
+u/s 197 of the Act.
+Department
+
+Note: In case of a shareholder
+being resident individual
+eligible for obtaining Aadhaar
+Number have not linked the
+Aadhar Number allotted with
+its PAN by June 30, 2023,
+such PAN would be treated as
+inoperative for the provisions
+of deduction of TDS.
+
+20%
+
+
+
+Copy of PAN card
+
+
+
+Copy of lower tax
+withholding certificate
+obtained from Income
+Tax Department
+
+1
+
+As per section 139AA of the IT Act, every person who has been allotted a PAN and who is eligible to obtain
+Aadhaar, shall be required to link the PAN with Aadhaar, except person exempted as per Notification No.
+37/2017. In case of failure to comply to this, the PAN allotted shall be deemed to be inoperative and tax
+shall be deducted at higher rates as prescribed under the IT Act.
+2. "Nil" Tax Deductible at Source on dividend payment to Resident Shareholders if the Shareholders submit
+documents mentioned in table below with the Company/ RTA:
+S No.
+
+1
+
+2
+
+Particular
+
+Shareholder submitting Form 15G/ 15H
+
+Shareholders to whom section 194 of the Act
+does not apply such as Insurance companies,
+eg. LIC, GIC, Business Trust (REIT, InVIT) etc.
+
+Declaration / documents required
+
+
+Copy of PAN card (refer to the Notes
+below)
+
+
+
+Declaration in Form No. 15G
+(applicable to an individual who is less
+than 60 years) / Form 15H, available at
+the end of this communication)
+
+
+
+Copy of PAN card
+
+
+
+Self-declaration (Please download the
+Link given as Annexure-1, at the end of
+this communication), along with
+adequate documentary evidence (e.g.,
+registration certificate), to the effect
+
+
+that the no tax withholding is required
+as per provisions of section 194 of the
+Act.
+
+3
+
+4
+
+5
+
+Shareholder covered u/s 196 of the Act such
+as Government, RBI, Mutual Funds specified
+u/s 10(23D), corporations established by
+Central Act and exempt from Income Tax.
+
+
+
+Copy of PAN card
+
+
+
+Self-declaration (Please download the
+Link given as Annexure-1, at the end of
+this communication), along with
+adequate documentary evidence,
+substantiating applicability of 196 of
+the Act.
+
+
+
+Copy of PAN card
+
+
+
+Self-declaration (Please download the
+Link given as Annexure-1, at the end of
+this communication) that AIF's income
+is exempt under Section 10 (23FBA) of
+the Act and they are governed by SEBI
+regulations as applicable to Category I
+or Category II AIFs, along with copy of
+registration certificate.
+
+
+
+Copy of PAN card
+
+
+
+Self-declaration by shareholders under
+section 197A of the Income Tax Act,
+1961 (Format enclosed in Annexure-1)
+for availing the NIL tax rate deduction
+on dividend payment under the Income
+Tax Act, 1961
+
+
+
+Self-declaration by individual Sikkimese
+resident shareholder covered under
+section 10(26AAA) of the Income Tax
+Act, 1961 (Format enclosed in
+Annexure 2) for availing the NIL tax
+rate deduction on dividend payment
+
+
+
+Copy of the lower tax withholding
+certificate obtained from Income Tax
+Department (except those covered by
+Circular 18/2017)
+
+Category I and II Alternative Investment Fund
+(AIF)
+
+Any other entity exempt from withholding tax
+including the provisions of section 197A of the
+Act (including those mentioned in Circular No.
+18/2017 issued by CBDT)
+
+
+B. NON-RESIDENT SHAREHOLDERS:
+Tax deductible at source for non-resident shareholders:
+S No.
+1
+
+Category
+
+Withholding tax rate
+
+Foreign Institutional Investors 20% (plus applicable surcharge
+(FIIs) / Foreign Portfolio and cess) or tax treaty rate
+Investors (FPIs)
+whichever is beneficial
+
+Declaration / documents
+required
+
+
+Copy of PAN# card (if
+available)
+
+
+
+Copy of Tax Residency
+certificate issued by
+revenue authority of
+country of residence of
+shareholder for the
+financial year 2023 and
+financial year 2024
+(covering the period
+from April 1, 2023 to
+March 31, 2024)
+
+
+
+Electronically
+generated Form 10F
+
+
+
+Self-declaration by the
+non-resident
+shareholder of having
+no
+permanent
+establishment / Fixed
+base or place of
+business / Business
+Connection/ Place of
+Effective
+Management/benefici
+al ownership, in India
+in accordance with the
+applicable
+DTAA
+(pertaining to FY 202324) (Refer Annexure 3)
+(Note: Application of
+beneficial Tax Treaty
+Rate shall depend
+upon
+the
+completeness
+and
+satisfactory review by
+the Company of the
+documents submitted
+by the non-resident
+shareholders. In case
+
+
+the documents are
+found
+to
+be
+incomplete,
+the
+Company reserves the
+right to not consider
+the tax rate prescribed
+under the tax treaty).
+
+2
+
+3
+
+Alternative Investment Fund - 10% (plus applicable surcharge
+Category
+III
+located
+in and cess)
+International Financial Services
+Centre
+
+
+
+Copy of PAN card (if
+available)
+
+
+
+Self-declaration
+(Please download the
+Link
+given
+as
+Annexure-4, at the end
+of this communication)
+along with adequate
+documentary evidence
+substantiating
+the
+nature of the entity
+
+
+
+Declaration in Form
+10F
+
+Other
+Nonresident 20% (plus applicable surcharge To avail beneficial rate of tax
+shareholders (except those and cess) or tax treaty rate treaty
+following
+tax
+who are tax residents of whichever is beneficial
+documents
+would
+be
+Notified Jurisdictional Area)
+required:
+1. Copy of PAN card (if
+available)
+2. Copy of Tax Residency
+certificate issued by
+revenue authority of
+country of residence of
+shareholder for the
+financial year 202324(covering the period
+from April 1, 2023 to
+March 31, 2024)
+3. Self-Declaration
+Form 10F
+
+in
+
+Self-declaration
+for
+no
+permanent establishment /
+fixed
+base
+/
+business
+connection in India, place of
+effective
+management,
+
+
+beneficial ownership and
+eligibility to avail tax treaty
+benefit [on shareholder's
+letterhead] (Format enclosed
+in
+Annexure
+3).
+(Note:
+Application
+of
+beneficial Tax Treaty Rate
+shall depend upon the
+completeness
+and
+satisfactory review by the
+Company of the documents
+submitted by the nonresident shareholders. In case
+the documents are found to
+be incomplete, the Company
+reserves the right to not
+consider
+the
+tax
+rate
+prescribed under the tax
+treaty).
+
+4
+
+5
+
+Non-Resident
+Shareholders
+who are tax residents of
+Notified Jurisdictional Area as
+defined u/s 94A(1) of the Act
+
+NA
+30%
+
+Sovereign Wealth funds and
+Pension funds notified by
+Central
+Government
+u/s
+10(23FE) of the Act
+
+NIL
+
+6
+
+Subsidiary of Abu Dhabi
+Investment Authority (ADIA) as
+prescribed
+under
+section
+10(23FE) of the Act.
+
+NIL
+
+
+
+Copy
+of
+the
+notification issued by
+CBDT
+substantiating
+the applicability of
+section 10(23FE) of the
+Act issued by the
+Government of India.
+
+
+
+Self-Declaration
+(Format enclosed in
+Annexure 5 and 6) that
+the
+conditions
+specified in section
+10(23FE) have been
+complied with
+
+Self-Declaration
+(Format
+enclosed in Annexure 7)
+substantiating the fulfillment
+of conditions prescribed
+under section 10(23FE) of the
+Act
+
+
+7
+
+Availability of Lower/NIL tax Rate specified in Lower tax Copy of the lower tax
+deduction certificate issued by withholding
+certificate withholding
+certificate
+Income Tax Department u/s obtained from Income Tax obtained from Income Tax
+195 or 197 of the Act
+Department
+Department
+
+#In case PAN is not updated with the Company's RTA or depository; or PAN is not available; and information
+sought in the declaration are not provided, higher rate of withholding tax as per section 206AA shall be
+applied.
+Notes:
+
+
+The aforesaid documents such as Form 15G/ 15H, documents under section 196, 197A, FPI
+Registration Certificate, Tax Residency Certificate, Lower Tax certificate etc. can be uploaded on
+the link https://ris.kfintech.com/form15, on or before 20th November, 2023 (the record date) to
+enable the Company to determine the appropriate withholding tax rate applicable. In case where
+copy of documents (such as, PAN card, Aadhaar Card, Registration certificate, etc.) is provided, the
+copy should be self-attested by the Shareholder or its authorized signatory. Any communication in
+relation to tax rate determination/deduction received post the record date shall not be
+considered.
+
+
+
+The Company will issue soft copy of the TDS certificate to its shareholders through email registered
+with the Company / RTA post payment of the dividend. Shareholders will be able to download the
+tax
+credit
+statement
+from
+the
+Income
+Tax
+Department's
+website
+https://incometaxindiaefiling.gov.in (refer to Form 26AS).
+
+
+
+Determination of withholding tax rate is subject to necessary verification by the Company of the
+shareholder details as available with the RTA in case shares are held in physical form; or depository
+participant in case shares are held in dematerialized form as on the Record Date, and other
+documents available with the Company / RTA. Shareholders holding shares under multiple accounts
+under different residential status / category and single PAN, may note that, higher of the tax rate as
+applicable to different residential status/ category will be considered for their entire shareholding
+under different accounts.
+
+
+
+The documents furnished by the shareholders (such as Form 15G/15H, TRC, Form 10F, Self-Attested
+Declaration etc.) shall be subject to review and examination by the Company/RTA before granting
+any beneficial rate or NIL Rate. The Company reserves the right to reject the documents in case of
+any discrepancies or the documents are found to be incomplete.
+
+
+
+Additionally, in case a resident shareholder or a non-resident shareholder having a PE in India
+qualifies as a "specified person" as per section 206AB of the Act, higher rate of TDS as per section
+206AB of the Act shall be applied. In this respect, the company reserves the right to independently
+verify whether the shareholder qualifies as a "specified person" as per section 206AB of the Act
+from the utility released by the income-tax authority and apply TDS at a higher rate as applicable.
+In case you are a non-resident shareholder (even if individual, company, firm, trust or any other type
+of entity), request you to provide a NO PE declaration which allows the Company to take a wellevaluated position on non-applicability of the said section 206AB of the Act.
+
+
+
+After receipt of any of the above declarations, if the Company/RTA basis its independent
+assessment, finds any information that is contrary to the declarations received by it, the Company
+reserves right to rely on the results of its independent assessment and make a deduction of taxes at
+
+
+a higher rate as per applicable provisions of the Act.
+
+
+In case withholding tax is deducted at a higher rate, an option is still available with the
+shareholder to file the return of income and claim an appropriate refund. No claim shall lie against
+Company for any taxes deducted by the Company.
+
+
+
+In the event of any income tax demand (including interest, penalty, etc.) arising from any
+misrepresentation, inaccuracy or omission of information provided by the shareholder, the
+shareholder will be responsible to indemnify the Company and also, provide the Company with all
+information / documents and co-operation in any tax proceedings.
+
+
+
+Kindly note that a declaration must be filed with the Company where the whole or any part of the
+dividend income is assessable, under the provisions of the Act, in the hands of a person other than
+the shareholder in accordance with Rule 37BA(2) of the Income-tax Rules, 1962. The declaration
+must consist of Name, address, PAN of the person to whom credit is to be given and proportion of
+credit to be given in respect of dividend income. In case the Company does not receive such
+declaration before the stipulated timelines, it reserves the right to reject such declaration. Further,
+the company will withhold taxes as per the stipulated tax laws prevalent at the time of deduction of
+taxes.
+
+
+
+In case of any discrepancy in documents submitted by the shareholder, the Company will deduct tax
+at higher rate as applicable, without any further communication in this regard.
+
+
+
+The Resident Non-Individual members such as Insurance Companies, Mutual Funds, Alternative
+Investment Fund (AIF) and other domestic financial institutions established in Indian and NonResident Non-Individual Members such as Foreign Portfolio Investors may submit the relevant
+forms, declarations and documents through their respective custodians who are registered with
+NSDL for tax services, on or before the aforesaid timelines.
+
+This Communication is not exhaustive and does not purport to be a complete analysis or listing of all
+potential tax consequences in the matter of dividend payment. Shareholders should consult their tax
+advisors for requisite action to be taken by them.
+
+Thanking you,
+For Balrampur Chini Mills Limited
+Sd/Manoj Agarwal
+Company Secretary and Compliance Officer
+Click here Form 15 G
+Click here Form 15 H
+Click here Annexure 1 - Declaration for Resident Shareholder
+(To be declared by resident shareholder for availing the NIL tax rate deduction on dividend payment under
+the Income Tax Act, 1961)
+Click here Annexure 2 - Declaration for Resident Shareholder
+
+
+(To be declared by individual Sikkimese resident shareholder covered under section 10(26AAA) of the
+Income Tax Act, 1961 for availing the NIL tax rate deduction on dividend payment)
+Click here Annexure 3 - Declaration for Foreign Institutional Investors / Foreign Portfolio Investors
+Click here Annexure 4 - Declaration for Alternative Investment Fund - Category III Located In
+International Financial Services Centre
+Click here Annexure 5 - Declaration for Sovereign Wealth Funds
+(To be declared by non-resident shareholder as prescribed under section 10(23FE) of the Income-tax Act,
+1961 for NIL deduction on payment of dividend)
+Click here Annexure 6 - Declaration for Pension Funds
+(To be declared by non-resident shareholder as prescribed under section 10(23FE) of the Income-tax Act,
+1961 for NIL deduction on payment of dividend)
+Click here Annexure 7 - Declaration for Wholly Owned Subsidiary of Abu Dhabi Investment Authority
+This is a system generated Email. Please do not reply to this Email.
+
+
+INCOME-TAX RULES, 1962
+
+FORM NO. 15G
+See section 197A(1), 197A(1A) and rule 29C]
+Declaration under section 197A(1) and section 197A(1A) to be made by an
+individual or a person (not being a company or firm) claiming certain
+incomes without deduction of tax
+1
+
+[
+
+PART I
+1. Name of Assessee (Declarant)
+3. Status2
+
+2. PAN of the Assessee1
+
+4. Previous year(P.Y.)3
+(for which declaration is being made)
+
+5. Residential Status4
+
+6. Flat/Door/Block No.
+
+7. Name of Premises
+
+8. Road/Street/Lane
+
+10. Town/City/District
+
+11. State
+
+12. PIN
+
+14. Telephone No. (with STD
+Code) and Mobile No.
+
+9. Area/Locality
+13. Email
+
+15 (a) Whether assessed to tax under the
+Income-tax Act, 19615:
+
+Yes
+
+No
+
+(b) If yes, latest assessment year for which assessed
+16. Estimated income for which this declaration
+is made
+
+17. Estimated total income of the P.Y. in which
+income mentioned in column 16 to be included6
+
+18. Details of Form No. 15G other than this form filed during the previous year, if any7
+Total No. of Form No. 15G filed
+
+Aggregate amount of income for which Form No.15G filed
+
+19. Details of income for which the declaration is filed
+Sl.
+No.
+
+Identification number of relevant
+investment/account, etc.8
+
+Nature of income
+
+Section under which tax
+is deductible
+
+Amount of income
+
+...............................................................
+
+Declaration/Verification
+
+Signature of the Declarant 9
+10
+
+*I/We............................................................... do hereby declare that to the best of *my/our knowledge and belief what is stated above is correct, complete and is truly stated. *I/We declare that
+the incomes referred to in this form are not includible in the total income of any other person
+under sections 60 to 64 of the Income-tax Act, 1961. *I/We further declare that the tax *on
+my/our estimated total income including *income/incomes referred to in column 16 *and
+aggregate amount of *income/incomes referred to in column 18 computed in accordance
+with the provisions of the Income-tax Act, 1961, for the previous year ending on ..............................
+relevant to the assessment year .............................. will be
+
+nil. *I/We also declare that *my/our
+
+*income/incomes referred to in column 16 *and the aggregate amount of *income/incomes
+referred to in column 18 for the previous year ending on .............................. relevant to the
+assessment year .............................. will not exceed the maximum amount which is not chargeable to income-tax.
+
+Place: ........................................
+Date: ........................................
+
+...............................................................
+Signature of the Declarant 9
+
+1. Substituted by IT (Fourteenth Amdt.) Rules 2015, w.e.f. 1-10-2015. Earlier Form No. 15G was
+inserted by the IT (Fifth Amdt.) Rules, 1982, w.e.f. 21-6-1982 and later on amended by the
+IT (Fifth Amdt.) Rules, 1989, w.r.e.f. 1-4-1988, IT (Fourteenth Amdt.) Rules, 1990, w.e.f.
+20-11-1990 and IT (Twelfth Amdt.) Rules, 2002, w.e.f. 21-6-2002 and substituted by the IT
+(Eighth Amdt.) Rules, 2003, w.e.f. 9-6-2003 and IT (Second Amdt.) Rules, 2013, w.e.f. 19-2-2013.
+
+
+1FORM NO. 15H
+[See section 197A(1C) and rule 29C]
+Declaration under section 197A(1C) to be made by an individual who is of the age of sixty
+years or more claiming certain incomes without deduction of tax.
+PART I
+1. Name of Assessee (Declarant)
+2. Permanent Account
+3. Date of
+Number or Aadhaar
+Birth2(DD/MM/YYYY)
+1
+Number of the Assessee
+4. Previous year(P.Y.)3 (for
+which declaration is being made)
+7. Road/Street/Lane
+11. PIN
+
+5. Flat/Door/Block No.
+
+8. Area/Locality
+
+12. Email
+
+6. Name of Premises
+
+9. Town/City/District
+
+10. State
+
+13. Telephone No. (with STD Code) and Mobile No.
+
+14 (a) Whether assessed to tax4:
+(b) If yes, latest assessment year for which assessed
+15. Estimated income for which this declaration is made
+16. Estimated total income of the P.Y. in which income
+mentioned in column 15 to be included5
+
+Yes
+
+No
+
+17. Details of Form No.15H other than this form filed for the previous year, if any6
+Total No. of Form No.15H filed Aggregate amount of income for which Form No.15H filed
+18. Details of income for which the declaration is filed
+Nature of income
+Sl.
+Identification number of
+No.
+relevant
+investment/account, etc.7
+
+Section under
+which tax is
+deductible
+
+Amount of
+income
+
+............................................................
+Signature of the Declarant
+________________________
+1. Substituted by the IT (Fourteenth Amdt.) Rules, 2015, w.e.f. 1-10-2015. Earlier Form No. 15H was amended
+by the IT (Fifth Amdt.) Rules, 1982, w.e.f. 21-6-1982, IT (Fifth Amdt.) Rules, 1989, w.r.e.f. 1-4-1988, IT
+(Fourteenth Amdt.) Rules, 1990, w.e.f. 20-11-1990, IT (Twelfth Amdt.) Rules, 1992, w.e.f. 1-6-1992, IT
+(Seventh Amdt.) Rules, 1995, w.e.f. 1-7-1995, IT (Thirty-second Amdt.) Rules, 1999, w.e.f. 19-11-1999, IT
+(Twelfth Amdt.) Rules, 2002, w.e.f. 21-6-2002, IT (Eighth Amdt.) Rules, 2003, w.e.f. 9-6-2003, IT
+(Fourteenth Amdt.) Rules, 2003, w.e.f. 1-8-2003 and IT (Second Amdt.) Rules, 2013, w.e.f. 19-2-2013.
+
+
+Declaration/Verification8
+I ....................................................... do hereby declare that I am resident in India within the
+meaning of section 6 of the Income-tax Act, 1961. I also hereby declare that to the best of my
+knowledge and belief what is stated above is correct, complete and is truly stated and that the
+incomes referred to in this form are not includible in the total income of any other person under
+sections 60 to 64 of the Income-tax Act, 1961. I further declare that the tax on my estimated total
+income including *income/incomes referred to in column 15 *and aggregate amount of
+*income/incomes referred to in column 17 computed in accordance with the provisions of the
+Income-tax Act, 1961, for the previous year ending on ..................................... relevant to the
+assessment year ..................................... will be nil.
+Place: ......................................
+Date: .......................................
+
+.................................................................
+Signature of the Declarant
+
+
+PART II
+[To be filled by the person responsible for paying the income
+referred to in column 15 of Part I]
+1. Name of the person responsible for paying
+2. Unique Identification No.9
+3. Permanent Account
+Number or Aadhaar
+Number of the person
+responsible for paying
+
+4. Complete Address
+
+6. Email
+
+7. Telephone No. (with STD Code) 8. Amount of income paid10
+and Mobile No.
+
+9. Date on which Declaration is received
+(DD/MM/YYYY)
+
+Place: .......................................
+Date: .......................................
+
+5. TAN of the person
+responsible for paying
+
+10. Date on which the income has been
+paid/credited (DD/MM/YYYY)
+
+...................................................................................
+Signature of the person responsible for paying the
+income referred to in column 15 of Part I
+
+*Delete whichever is not applicable.
+1. As per provisions of section 206AA(2), the declaration under section 197A(1C) shall be
+invalid if the declarant fails to furnish his valid Permanent Account Number or Aadhaar Number.
+2. Declaration can be furnished by a resident individual who is of the age of 60 years or more at
+any time during the previous year.
+3. The financial year to which the income pertains.
+4. Please mention “Yes” if assessed to tax under the provisions of Income-tax Act, 1961 for any
+of the assessment year out of six assessment years preceding the year in which the declaration is
+filed.
+5. Please mention the amount of estimated total income of the previous year for which the
+declaration is filed including the amount of income for which this declaration is made.
+6. In case any declaration(s) in Form No. 15H is filed before filing this declaration during the
+previous year, mention the total number of such Form No. 15H filed along with the aggregate
+amount of income for which said declaration(s) have been filed.
+7. Mention the distinctive number of shares, account number of term deposit, recurring deposit,
+National Savings Schemes, life insurance policy number, employee code, etc.
+8. Before signing the declaration/verification, the declarant should satisfy himself that the
+information furnished in this form is true, correct and complete in all respects. Any person
+making a false statement in the declaration shall be liable to prosecution under section 277 of the
+Income-tax Act, 1961 and on conviction be punishable—
+
+
+(i) in a case where tax sought to be evaded exceeds twenty-five lakh rupees, with rigorous
+imprisonment which shall not be less than six months but which may extend to seven years
+and with fine;
+(ii) in any other case, with rigorous imprisonment which shall not be less than three months but
+which may extend to two years and with fine.
+9. The person responsible for paying the income referred to in column 15 of Part I shall allot a
+unique identification number to all the Form No. 15H received by him during a quarter of the
+financial year and report this reference number along with the particulars prescribed in rule
+31A(4)(vii) of the Income-tax Rules, 1962 in the TDS statement furnished for the same quarter.
+In case the person has also received Form No.15G during the same quarter, please allot separate
+series of serial number for Form No.15H and Form No.15G.
+10. The person responsible for paying the income referred to in column 15 of Part I shall not
+accept the declaration where the amount of income of the nature referred to in section 197A(1C)
+or the aggregate of the amounts of such income credited or paid or likely to be credited or paid
+during the previous year in which such income is to be included exceeds the maximum amount
+which is not chargeable to tax after allowing for deduction(s) under Chapter VI-A, if any, or set
+off of loss, if any, under the head “income from house property” for which the declarant is
+eligible. For deciding the eligibility, he is required to verify income or the aggregate amount of
+incomes, as the case may be, reported by the declarant in columns 15 and 17.
+1[Provided that such person shall accept the declaration in a case where income of the assessee,
+who is eligible for rebate of income-tax under section 87A, is higher than the income for which
+declaration can be accepted as per this note, but his tax liability shall be nil after taking into
+account the rebate available to him under the said section 87A.]
+
+____________________
+1. Inserted by Income-tax (4th Amendment) Rules, 2019, w.e.f. 22-5-2019.
+
+

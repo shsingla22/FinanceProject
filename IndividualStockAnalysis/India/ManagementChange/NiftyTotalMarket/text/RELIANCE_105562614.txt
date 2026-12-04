@@ -1,0 +1,1665 @@
+July 21, 2023
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street
+Mumbai 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza, Plot No. C/1, G Block
+Bandra-Kurla Complex,
+Bandra (East)
+Mumbai 400 051
+
+Scrip Code:
+
+Trading Symbol: RELIANCE
+
+500325
+
+Dear Sirs,
+Sub:
+
+Media Release - Consolidated and Standalone Unaudited Financial Results for the
+quarter ended June 30, 2023
+
+In continuation of our letter of today’s date on Consolidated and Standalone Unaudited Financial
+Results for the quarter ended June 30, 2023, we attach a copy of Media Release being issued by
+the Company in this regard.
+The Consolidated and Standalone Unaudited Financial Results for the quarter ended June 30,
+2023, approved by the Board of Directors and the Media Release thereon will also be available
+on the Company’s website, ‘www.ril.com’.
+Thanking you,
+Yours faithfully,
+For Reliance Industries Limited
+signed by
+SAVITHRI Digitally
+SAVITHRI PAREKH
+2023.07.21
+PAREKH Date:
+19:45:22 +05'30'
+
+Savithri Parekh
+Company Secretary and
+Compliance Officer
+Encl.: as above
+Copy to:
+Luxembourg Stock Exchange
+35A boulevard Joseph II
+L-1840 Luxembourg
+
+Singapore Exchange Limited
+2 Shenton Way, #02- 02 SGX Centre 1,
+Singapore 068804
+
+Regd. Office: 3rd Floor, Maker Chambers IV, 222, Nariman Point, Mumbai- 400 021, India
+Phone #: +91-22-3555 5000, Telefax: +91-22-2204 2268. E-mail: investor.relations@ril.com, Website: www.ril.com
+CIN- L17110MH1973PLC019786
+
+
+Media Release
+21st July, 2023
+
+CONSOLIDATED RESULTS FOR QUARTER ENDED 30TH JUNE, 2023
+RECORD QUARTERLY CONSOLIDATED EBITDA AT ₹ 41,982 CRORE ($ 5.1 BILLION), UP 5.1% Y-o-Y
+RECORD QUARTERLY EBITDA FOR JIO PLATFORMS AT ₹ 13,116 CRORE, UP 14.8% Y-o-Y
+QUARTERLY EBITDA FOR RELIANCE RETAIL CROSSED ₹ 5,000 CRORE MARK
+JIO ACCELERATES ‘2G-MUKT BHARAT’ VISION WITH ‘JIOBHARAT’ PHONE PLATFORM
+ROBUST GROWTH IN RETAIL WITH EXPANDED PHYSICAL-DIGITAL FOOTPRINT WITH 314 MN TRANSACTIONS
+RIL ANNOUNCES DIVIDEND OF ₹ 9 /- PER SHARE
+
+CONSOLIDATED FINANCIAL HIGHLIGHTS
+(₹ in crore)
+
+#
+
+Sr.
+No.
+
+Particulars
+
+1Q
+FY24
+
+4Q
+FY23
+
+1Q
+FY23
+
+% chg.
+Y-o-Y
+
+FY23
+
+1
+
+Gross Revenue
+
+231,132
+
+238,957
+
+242,529
+
+(4.7)
+
+974,864
+
+2
+
+EBITDA
+
+41,982
+
+41,252
+
+39,935
+
+5.1
+
+153,920
+
+3
+
+Depreciation
+
+11,775
+
+11,452
+
+8,942
+
+31.7
+
+40,303
+
+4
+
+Finance Costs
+
+5,837
+
+5,819
+
+3,997
+
+46.0
+
+19,571
+
+5
+
+Profit Before Tax
+
+24,370
+
+23,981
+
+26,996
+
+(9.7)
+
+94,046
+
+6
+
+Tax Expenses
+
+6,112
+
+2,754
+
+7,591
+
+(19.5)
+
+20,376
+
+7
+
+Profit After Tax#
+
+18,258
+
+21,227
+
+19,405
+
+(5.9)
+
+73,670
+
+8
+
+Capital Expenditure*
+
+39,645
+
+44,413
+
+31,442
+
+-
+
+141,809
+
+9
+
+Outstanding Debt
+
+318,685
+
+313,966
+
+263,382
+
+-
+
+313,966
+
+10
+
+Cash & Cash Equivalents
+
+192,064
+
+188,200$
+
+205,727
+
+-
+
+188,200$
+
+Excluding Financial Services
+
+* Excluding amount incurred towards Spectrum and adjusted for Capital Advances.
+$
+
+Restated Cash & Cash Equivalents for Mar’23 reflects transfer of cash and liquid investments to Jio Financial Services
+Limited.
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 1 of 22
+
+
+Media Release
+Quarterly Performance (1Q FY24 vs 1Q FY23)
+• Gross Revenue was ₹ 231,132 crore ($ 28.2 billion), down 4.7% Y-o-Y, due to sharp decline in
+O2C revenues with 31% fall in crude oil prices. However, this is partially offset by continued growth
+in consumer businesses and increase in volumes from O2C and Oil & Gas business.
+• EBITDA increased by 5.1% Y-o-Y to ₹ 41,982 crore ($ 5.1 billion). EBITDA growth was led by
+consumer and upstream businesses, which offset decline in O2C earnings. O2C earnings were
+lower due to a sharp fall in fuel cracks from exceptionally high levels in 1Q FY23. Higher subscriber
+base and customer engagement led revenue and profitability growth for Digital Services. Retail
+earnings reflect expanded footprint and improved profitability with operating leverage. Higher
+production and realizations contributed to growth in Oil & Gas EBITDA.
+• Depreciation increased by 31.7% Y-o-Y to ₹ 11,775 crore ($ 1.4 billion) due to expanded asset
+base across all the businesses and higher network utilization in Digital Services business.
+• Finance costs increased by 46.0% Y-o-Y to ₹ 5,837 crore ($ 711 million) primarily due to higher
+interest rates and loan balances.
+• Tax Expenses of ₹ 6,112 crore ($ 745 million) in 1Q FY24 were lower on account of lower deferred
+tax in 1Q FY24.
+• Profit for the period declined by 5.9% Y-o-Y at ₹ 18,258 crore ($ 2.2 billion) on account of higher
+finance cost and increased depreciation.
+• The Capital Expenditure for the quarter ended June 30, 2023 was ₹ 39,645 crore ($ 4.8 billion).
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 2 of 22
+
+
+Media Release
+Commenting on the results, Mukesh D. Ambani, Chairman and Managing Director, Reliance
+Industries Limited said: “Reliance’s strong operating and financial performance this quarter
+demonstrates the resilience of our diversified portfolio of businesses that cater to demand across
+industrial and consumer segments.
+Jio’s wide range of quality offerings at affordable price points has enabled strong growth in subscriber
+base, which reflects in the financial performance of the digital services business. Accelerated roll-out
+of Jio’s True 5G services is propelling the nation’s digital transformation at an unprecedented pace.
+In another step towards democratizing internet in India, Jio launched the “JioBharat” Phone Platform,
+making internet technology accessible and affordable to every Indian.
+Retail business delivered robust growth, with fast-paced store additions and steady growth in footfalls.
+The contribution of Digital and New Commerce initiatives is scaling up, delivering value to consumers
+and providing synergistic benefits to merchant partners.
+O2C business delivered a resilient performance despite continuing global macro headwinds.
+Commencement of MJ field operations during the quarter will enhance India’s energy security, with
+total production from KGD6 block rising to ~30 MMSCMD in the coming months.
+The process of demerger of the financial services business – Jio Financial Services Limited – is on
+track with key approvals in place. I firmly believe that Jio Financial Services is uniquely positioned to
+foster financial inclusion in India.”
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 3 of 22
+
+
+Media Release
+CONSOLIDATED JIO PLATFORMS LIMITED (“JPL”)
+RECORD QUARTERLY REVENUE AT ₹ 30,640 CRORE, UP 11.3% Y-o-Y
+RECORD QUARTERLY EBITDA AT ₹ 13,116 CRORE, UP 14.8% Y-o-Y
+NETWORK LEADERSHIP DRIVES OVER 9 MILLION NET SUBSCRIBER ADDITIONS AND PER CAPITA DATA USAGE
+OF ~ 25GB / MONTH
+JIOFIBER DRIVES INDUSTRY GROWTH; 80% SHARE OF INCREMENTAL NET ADDS
+
+A. FINANCIAL RESULTS
+Sr.
+
+Particulars
+
+No.
+
+1Q
+
+4Q
+
+1Q
+
+% chg.
+
+FY24
+
+FY23
+
+FY23
+
+Y-o-Y
+
+(₹ in crore)
+FY23
+
+1
+
+Gross Revenue
+
+30,640
+
+29,871
+
+27,527
+
+11.3
+
+115,099
+
+2
+
+Revenue from
+
+26,115
+
+25,465
+
+23,467
+
+11.3
+
+98,099
+
+Operations
+3
+
+EBITDA
+
+13,116
+
+12,767
+
+11,424
+
+14.8
+
+48,721
+
+4
+
+Depreciation
+
+5,275
+
+5,093
+
+4,329
+
+21.9
+
+18,964
+
+5
+
+Finance Costs
+
+982
+
+1,014
+
+1,000
+
+(1.8)
+
+4,082
+
+6
+
+Share of Profit/(loss)
+
+(3)
+
+3
+
+(2)
+
+(50)
+
+(5)
+
+of Associates & JV
+7
+
+Tax Expenses
+
+1,758
+
+1,679
+
+1,563
+
+12.5
+
+6,546
+
+8
+
+Net Profit
+
+5,098
+
+4,984
+
+4,530
+
+12.5
+
+19,124
+
+Quarterly Performance (1Q FY24 vs 1Q FY23)
+•
+
+Operating revenue growth was driven by subscriber gains in connectivity business and scale-up
+of digital services.
+
+•
+
+Strong 14.8% Y-o-Y growth in EBITDA led by revenue increase with increased margins.
+
+•
+
+Depreciation increased due to higher network utilisation and incremental addition to gross block.
+
+•
+
+Finance Cost is lower due to repayment of short term loans in 1Q FY24.
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 4 of 22
+
+
+Media Release
+B. OPERATIONAL UPDATE
+Sr.
+No.
+1
+
+1Q
+
+4Q
+
+1Q
+
+% chg.
+
+FY24
+
+FY23
+
+FY23
+
+Y-o-Y
+
+Million
+
+448.5
+
+439.3
+
+419.9
+
+6.8
+
+439.3*
+
+₹ per subscriber
+
+180.5
+
+178.8
+
+175.7
+
+2.8
+
+178.8*
+
+Particulars
+
+UoM
+
+Customer
+
+FY23
+
+Base
+2
+
+ARPU
+
+per month
+3
+
+Data Traffic
+
+billion GB
+
+33.2
+
+30.3
+
+25.9
+
+28.3
+
+113.3
+
+4
+
+Voice Traffic
+
+trillion minutes
+
+1.34
+
+1.31
+
+1.25
+
+7.2
+
+5.06
+
+* for exit quarter
+
+•
+
+Jio continued to lead industry’s net subscriber addition with 9.2 million adds in 1Q FY24. Monthly
+churn also reduced to 1.8% during the quarter.
+
+•
+
+ARPU increased 2.8% Y-o-Y driven by better subscriber mix and ramp-up of wireline business.
+
+•
+
+5G adoption and FTTH ramp-up drives strong 28.3% Y-o-Y growth in data usage as monthly data
+traffic on Jio network crosses 11 Exabytes during 1Q FY24.
+
+•
+
+Sustained subscriber growth across mobility and wireline services led to revenue and EBITDA
+growth for the connectivity business. In addition, growth in digital services platform with newer
+services like Managed Video Broadcast and Cloud solutions, drives JPL consolidated revenue
+growth.
+
+C. STRATEGIC PROGRESS
+•
+
+Jio has deployed over 115,000 sites with ~690,000 5G cells covering more than 90% census
+towns and is leading in terms of both network availability and customer experience as evaluated
+by third-party technology and consumer research companies.
+
+•
+
+JioBharat Phone has been launched to accelerate the 2G-Mukt Bharat vision by enabling existing
+250 million feature phone users to transition towards internet-enabled phone. JioBharat leverages
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 5 of 22
+
+
+Media Release
+Jio’s device and network capabilities to deliver digital services on entry-level phones in
+partnership with other phone brands. JioBharat platform is ready for scale up with successful
+initial trial of 1 million devices. JioBharat is the lowest priced made in India internet-enabled phone
+with affordable and competitive monthly service plans.
+•
+
+Jio also launched JioDive which is a smartphone-based virtual reality (VR) headset. JioDive
+converts a phone into a 100-inch virtual theatre and enjoy 360-degree view of live sporting events.
+JioDive runs on JioImmerse application which has been built exclusively for Jio users to launch
+VR experiences across gaming, learning, entertainment, and wellness on the phone.
+
+•
+
+JPL powered the technology behind seamless 4K streaming and ads for Tata Indian Premier
+League 2023 on JioCinema. JPL’s tech stack scaled extremely well and delivered glitch free
+experience at record breaking concurrency and other viewership statistics.
+
+D. LEADERSHIP QUOTE
+Akash M Ambani, Chairman, Reliance Jio Infocomm Limited, said, “Jio continues to make rapid
+progress in rolling out its True5G network. Jio is on track to complete pan India 5G rollout before
+December 2023. The new JioBharat phone is another innovation by Jio combining network and
+device capabilities to help accelerate ‘2G-MUKT BHARAT’ vision and democratize internet. With
+these investments, Jio is embarking on a journey to accelerate growth momentum across
+connectivity and digital platforms over the coming years.”
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 6 of 22
+
+
+Media Release
+CONSOLIDATED RELIANCE RETAIL
+RECORD QUARTERLY REVENUE AT ₹ 69,948 CRORE, UP 19.5% Y-o-Y
+RECORD QUARTERLY EBITDA AT ₹ 5,139 CRORE, UP 33.9% Y-o-Y
+HIGHEST EVER FOOTFALL OF 249 MILLION ACROSS FORMATS; 555 NEW STORES OPENED
+
+A. FINANCIAL RESULTS
+Sr.
+No.
+
+Particulars
+
+1Q
+
+4Q
+
+1Q
+
+% chg.
+
+FY24
+
+FY23
+
+FY23
+
+Y-o-Y
+
+(₹ in crore)
+FY23
+
+1
+
+Gross Revenue
+
+69,948
+
+69,267
+
+58,554
+
+19.5
+
+260,364
+
+2
+
+Revenue from
+
+62,159
+
+61,559
+
+51,582
+
+20.5
+
+230,931
+
+4,896
+
+4,769
+
+3,897
+
+25.6
+
+17,609
+
+243
+
+145
+
+(60)
+
+505.0
+
+319
+
+Operations
+3
+
+EBITDA from
+Operations
+
+4
+
+Investment
+Income/(loss)
+
+5
+
+EBITDA
+
+5,139
+
+4,914
+
+3,837
+
+33.9
+
+17,928
+
+6
+
+Depreciation
+
+1,334
+
+1,188
+
+850
+
+56.9
+
+3,965
+
+7
+
+Finance Costs
+
+628
+
+573
+
+273
+
+130.0
+
+1,833
+
+8
+
+Tax Expenses
+
+729
+
+738
+
+653
+
+11.6
+
+2,949
+
+9
+
+Net Profit
+
+2,448
+
+2,415
+
+2,061
+
+18.8
+
+9,181
+
+Quarterly Performance (1Q FY24 vs 1Q FY23)
+•
+
+Business delivered a robust revenue of ₹ 69,948 crore, up by 19.5% Y-o-Y led by growth in
+Grocery, Consumer Electronics (excluding Devices) and Fashion & Lifestyle.
+
+•
+
+The business continues to maintain its strong track record of profit growth. Profits crossed a new
+milestone as business delivers an EBITDA of ₹ 5,139 crore, up by 33.9% Y-o-Y. EBITDA before
+Investment Income was at ₹ 4,896 crore, up by 25.6% Y-o-Y.
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 7 of 22
+
+
+Media Release
+•
+
+EBITDA margin from operations on net sales was at 7.9%, up +30 bps Y-o-Y driven by efficiencies.
+
+•
+
+Depreciation increased on account of higher asset base due to addition of new stores and supply
+chain infrastructure.
+
+•
+
+Higher Finance cost on account of increase in borrowings for business expansion.
+
+B. OPERATIONAL UPDATE
+Sr.
+
+1Q
+
+4Q
+
+1Q
+
+% chg.
+
+FY23
+
+Particulars
+
+UoM
+
+FY24
+
+FY23
+
+FY23
+
+Y-o-Y
+
+1
+
+Stores
+
+Number
+
+18,446
+
+18,040
+
+15,866
+
+16.3
+
+18,040
+
+2
+
+Area Operated
+
+Million Sq. ft.
+
+70.6
+
+65.6
+
+45.5
+
+55.2
+
+65.6
+
+3
+
+Store Footfalls
+
+Million
+
+249
+
+219
+
+175
+
+42.3
+
+780
+
+4
+
+Registered Customer Base
+
+Million
+
+267
+
+249
+
+208
+
+28.4
+
+249
+
+5
+
+Number of Transactions
+
+Million
+
+314
+
+294
+
+220
+
+42.7
+
+1,033
+
+No.
+
+Quarterly Performance (1Q FY24 vs 1Q FY23)
+•
+
+The business maintained its store opening trajectory with 555 new store openings.
+
+•
+
+With customers continuing to patronize our stores, the quarter recorded highest ever footfalls
+at 249 million across formats.
+
+•
+
+Digital Commerce and New Commerce businesses continued to grow and contributed 18% of
+revenue.
+
+•
+
+Towards the end of the quarter, completed Metro Cash and Carry India acquisition and
+initiatives are underway to integrate the business with Reliance Retail.
+
+Consumer Electronics
+•
+
+Consumer Electronics business, excluding devices, delivered 14% growth Y-o-Y.
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 8 of 22
+
+
+Media Release
+•
+
+The business drove consumer engagement through category-led promotions (Chill-Fest for AC,
+Boot-Up for laptop, IPL for TV) and regional festivities leading to broad based growth across
+categories.
+
+•
+
+resQ, the service organization, delivered robust growth and crossed a milestone of 1,000
+service centres.
+
+•
+
+Own brands/PBG business launched several new products across categories during the period.
+The business continues to expand its distribution reach with its merchant count growing by 2.4x
+Y-o-Y.
+
+•
+
+New Commerce continued its growth journey and expanded its merchant partner base by 71%
+Y-o-Y. Phones and large appliances notably did well.
+
+Fashion & Lifestyle
+•
+
+The business delivered a revenue growth of 15% Y-o-Y driven by pick up in store traffic and
+average bill value.
+
+•
+
+Consumer preferences continue to evolve particularly after social life and travel has resumed
+in a post COVID era. Business is curating the assortment to offer trendy and high-quality
+products to serve evolving consumer needs. Categories like smart casuals and athleisure are
+seeing strong growth.
+
+•
+
+Lingerie business saw steady performance with Amante and Clovia outperforming. The
+business strengthened product portfolio through several new launches with Athleisure, ribbed
+crop tops, Disney sleep & loungewear amongst notable ones.
+
+•
+
+AJIO reported another strong quarter with sustained improvement across operational metrics.
+The business added 2 million new customers during the period along with several new brand
+launches across categories.
+
+•
+
+Partner Brands business continues to lead luxury and premium segment with widest portfolio
+of brands. The business launched Pret-a-Manger, the iconic British chain, during the period
+known for its coffee, salads, sandwiches and more.
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 9 of 22
+
+
+Media Release
+•
+
+Jewellery business saw robust revenue growth on the back of growth across all town classes
+led by wedding season and regional festivals. Business launched several new collections of
+exquisite jewellery to serve its customers.
+
+•
+
+Urban Ladder continued its store expansion and further strengthened its merchandise offering.
+
+Grocery
+•
+
+Grocery business delivered another quarter of record performance, up 59% Y-o-Y, led by Smart
+and Smart Bazaar formats.
+
+•
+
+A strong customer proposition backed by impactful events (‘Public Holiday Sales’ event and
+regional promotions) drove growth in footfall and orders.
+
+•
+
+Non-food continues to grow rapidly with improving share in overall business.
+
+•
+
+The business capitalized on the summer season with an uptick in several related categories
+such as ice-creams, cold drinks, and seasonal fruits like mangoes.
+
+•
+
+Grocery New Commerce continues to evolve with the business operating model synergizing
+with Metro Cash and Carry India business to further bolster its value proposition.
+
+Consumer Brands
+•
+
+Consumer brands maintains its growth trajectory with all categories performing well.
+
+•
+
+The business is focusing on expanding distribution reach and engagement in General Trade
+channel, delivering 8x Y-o-Y revenue growth.
+
+•
+
+There was a sharp uptick in performance of the beverages category with sales growing 11x
+Y-o-Y led by Campa Cola gaining traction across the country.
+
+•
+
+During the quarter, the business launched Alan’s Bugles, an international corn chips brand, in
+partnership with General Mills and range of deodorants in partnership with Europer perfumes.
+
+JioMart
+•
+
+JioMart is on a sustained growth path as customers benefit from attractive value proposition
+and choice of wide array of products driving increase in traffic and average bill value.
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 10 of 22
+
+
+Media Release
+•
+
+The platform continues to focus on strengthening its catalogue with option count growing ~6x
+Y-o-Y and expanding its seller base which is up ~4x Y-o-Y.
+
+•
+
+JioMart has built a new marketing property, ‘Grand Shopping Carnival’ which has been well
+received by customers. The event drove a large base of incremental customers and witnessed
+doubling of electronics category share.
+
+C. LEADERSHIP QUOTE
+Isha M Ambani, Executive Director, Reliance Retail Ventures Limited, said “I am delighted to
+share that our financial performance in the quarter has been resilient and aligned with our
+business goals. The sustained growth across consumption baskets has further consolidated our
+position as a market leader. We continue to innovate and invest in our stores and digital platforms
+to make shopping more engaging for our customers."
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 11 of 22
+
+
+Media Release
+CONSOLIDATED OIL TO CHEMICALS (O2C)
+
+QUARTERLY REVENUE AT ₹ 133,031 CRORE ($ 16.2 BILLION), DOWN 17.7% Y-o-Y
+QUARTERLY EBITDA AT ₹ 15,271 CRORE ($ 1.9 BILLION), DOWN 23.2% Y-o-Y
+JIO-BP LAUNCHED PIONEERING FUEL-ECONOMY DIESEL (PAN INDIA) AND COMPRESSED BIOGAS (AT
+JAMNAGAR)
+JIO-BP PULSE CONTINUES TO EMERGE AS THE LARGEST CHARGING POINT OPERATOR (CPO) IN THE
+COUNTRY
+
+A. FINANCIAL RESULTS
+Sr.
+
+1Q
+
+4Q
+
+1Q
+
+% chg.
+
+(₹ in crore)
+FY23
+
+No.
+
+Particulars
+
+FY24
+
+FY23
+
+FY23
+
+Y-o-Y
+
+1
+
+Revenue
+
+133,031
+
+128,634
+
+161,715
+
+(17.7)
+
+594,650
+
+2
+
+Exports
+
+69,006
+
+78,851
+
+96,156
+
+(28.2)
+
+339,811
+
+3
+
+EBITDA
+
+15,271
+
+16,293
+
+19,888
+
+(23.2)
+
+62,075
+
+4
+
+Depreciation
+
+2,090
+
+2,099
+
+1,872
+
+11.6
+
+8,192
+
+Quarterly Performance (1Q FY24 vs 1Q FY23)
+•
+
+O2C segment delivered a resilient performance despite short-term macro challenges. Demand
+was impacted by destocking on recessionary fears and high interest rates, as well as slower than
+expected ramp-up in China markets. Y-o-Y comparisons are skewed due to historic high fuel
+cracks in 1Q FY23, with dislocation in energy markets.
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 12 of 22
+
+
+Media Release
+•
+
+Revenue for 1Q FY24 reduced by 17.7% Y-o-Y to ₹ 133,031 crore ($ 16.2 billion) primarily on
+account of sharp reduction in crude oil prices and lower price realisation of downstream products.
+This was partially offset by higher volumes.
+
+•
+
+EBITDA for 1Q FY24 reduced by 23.2% Y-o-Y to ₹ 15,271 crore ($ 1.9 billion) led by fall in
+transportation fuel cracks and lower downstream chemical margins. This was partially offset by
+operational flexibility, optimized feedstock cost and conducive fuel retailing environment.
+
+B. OPERATIONAL UPDATE
+Sr.
+No.
+
+UoM
+
+Particulars
+
+1Q
+
+4Q
+
+1Q
+
+% chg.
+
+FY24
+
+FY23
+
+FY23
+
+Y-o-Y
+
+FY23
+
+1
+
+Total Throughput
+
+MMT
+
+19.7
+
+19.8
+
+19.8
+
+(0.5)
+
+77.0
+
+2
+
+Production meant for
+
+MMT
+
+17.2
+
+17.1
+
+16.9
+
+1.8
+
+66.4
+
+Sale*
+* Production meant for Sale denotes Total Production adjusted for Captive Consumption
+
+•
+
+Impact of Cyclone Biparjoy was minimized by depleting inventory in the processing unit.
+
+•
+
+During the quarter, planned shutdown of FCC feed hydrotreater at Jamnagar and Dahej Cracker
+was completed.
+
+•
+
+Arbitrage feedstock sourcing was preferred and increased over regional crudes that were available
+at higher differentials.
+
+•
+
+ATF production was maximized with improved regrade.
+
+•
+
+Gasoline netback was maximized by supplying to US market to capture improved arbitrage with
+summer demand.
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 13 of 22
+
+
+Media Release
+•
+
+Aromatics production was optimized based on netback for alternate product (PX vs gasoline).
+
+•
+
+High gasifier availability was ensured to eliminate LNG sourcing and minimize energy cost by
+optimizing fuel mix.
+
+Business Environment
+•
+
+Global oil demand in 1Q FY24 rose by 2.8 mb/d Y-o-Y to 101.4 mb/d, due to higher demand mainly
+from China, Middle East, and Asia. Jet/Kero and gasoline posted strong demand growth Y-o-Y,
+while diesel demand remained flat.
+
+•
+
+Crude oil benchmarks fell Y-o-Y due to macro-economic headwinds on high interest rates and
+lower industrial activities in US and EU. Continued Russian oil supply despite EU ban and
+production cuts announced by OPEC+ countries did not impact production, keeping market in
+surplus in 1Q FY24. Dated Brent averaged $ 78.4 /bbl in 1Q FY24, lower by $ 35.5 /bbl Y-o-Y and
+by $ 2.9 /bbl Q-o-Q.
+
+•
+
+Global refinery throughput was higher by 1.9 mb/d Y-o-Y and fell by 0.1 mb/d Q-o-Q at 81.8 mb/d
+in 1Q FY24.
+
+•
+
+Quarterly domestic demand of HSD, MS & ATF increased by 8.1%, 6.8% and 13.3% Y-o-Y
+respectively.
+
+•
+
+India’s polymer and polyester demand during 1Q FY24 improved by 16% and 5% Y-o-Y
+respectively.
+
+Registered Office:
+Maker Chambers IV
+3rd Floor, 222, Nariman Point
+Mumbai 400 021, India
+
+Corporate Communications
+Maker Chambers IV
+9th Floor, Nariman Point
+Mumbai 400 021, India
+
+Telephone
+Telefax
+Internet
+CIN
+
+:
+:
+:
+:
+
+(+91 22) 2278 5000
+(+91 22) 2278 5185
+www.ril.com; investor.relations@ril.com
+L17110MH1973PLC019786
+Page 14 of 22
+
+

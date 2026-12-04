@@ -1,0 +1,754 @@
+AXIS/CO/CS/295/2021-22
+17th September, 2021
+Chief Manager,
+Listing & Compliance Department
+National Stock Exchange of India Limited
+Exchange Plaza, 5th Floor
+Plot No. C/1, “G” Block
+Bandra-Kurla Complex
+Bandra (E), Mumbai – 400 051
+
+The Deputy General Manager,
+Listing Department
+BSE Limited
+1st Floor, New Trading Ring,
+Rotunda Building
+P. J. Towers, ‘Dalal Street Fort,
+Mumbai – 400 001
+
+NSE Symbol: AXISBANK
+
+BSE Scrip Code : 532215
+
+Dear Sir(s),
+SUB.: DISCLOSURE UNDER REGULATION 30 READ WITH PARA A OF SCHEDULE III OF THE SECURITIES AND
+EXCHANGE BOARD OF INDIA (LISTING OBLIGATIONS AND DISCLOSURE REQUIREMENTS)
+REGULATIONS, 2015.
+Enclosed, please find herewith the presentation on “Digital Banking 2.0”.
+The same is uploaded on the website of the Bank at https://www.axisbank.com/docs/defaultsource/investor-presentations/digital-banking-presentation-sept-2021.pdf .
+You are requested to take note of above and arrange to bring it to the notice of all concerned.
+Thanking You.
+Yours Sincerely,
+For Axis Bank Limited
+
+Digitally signed by
+GIRISH
+GIRISH VASUDEVAN
+VASUDEVAN KOLIYOTE
+Date: 2021.09.17
+KOLIYOTE
+22:38:05 +05'30'
+
+Girish V. Koliyote
+Company Secretary
+Encl.: as above
+
+AXIS BANK
+Legal &CS: Axis House, Wadia International Centre, Pandurang Budhkar marg, Worli, Mumbai 400 025
+Registered Address: "Trishul" - 3rd Floor, Opp. Samartheswar Temple, Near Law Garden, Ellisbridge,
+Ahmedabad - 380006. Telephone No.: 079-26409322 Fax No.: 079-26409322
+CIN : L65110GJ1993PLC020769 Website: www.axisbank.com
+
+
+Digital Banking 2.0
+
+September 2021
+
+NSE: AXISBANK
+
+BSE: 532215
+
+LSE (GDR): AXB
+1
+
+
+National E-Summit & Awards
+
+1.
+
+15%
+
+14%
+
+4.6
+
+Market share in UPI
+transactions1
+
+Market share in Mobile
+transactions1
+
+App ratings
+(Apple store)
+
+In terms of volumes for Q1FY22
+
+2
+
+
+Digital Banking – Axis Bank’s “silent revolution”
+~74%
+
+67%
+
+69%
+
+60%
+
+57%
+
+4.6
+
+Digitally active
+Credit cards
+customers(Q1FY22) issued (Q1FY22)
+
+New SA
+acquisition1
+
+Fixed deposits
+opened4
+
+PL disbursed4
+
+New MF SIP
+sales (Q1FY22)
+
+Mobile App
+ratings
+
+14%
+
+90%
+
+300+
+
+Market share in
+mobile (Q1FY22) 2
+
+Digital
+transactions3
+
+65,000+ ~975
+Automated
+
+84%
+D2C products
+
+250+
+Transformation
+
+Capabilities
+
+1.
+3.
+
+15%
+
+Market share in
+Services on
+digital channels UPI (Q1FY22) 2
+
+Staff on BYOD~ processes (IA)
+
+Employee tool
+Journeys
+
+~850
+
+~150
+
+~75%
+
+PB
+
+120%
+
+~50
+
+Agile
+
+People
+dedicated to
+digital agenda
+
+In-house
+development
+team
+
+New hires from
+non-banking
+backgrounds
+
+Scale big data
+Hadoop
+clusters
+
+Lift of bank
+credit model
+GINI scores
+over bureau
+
+Apps on Cloud
+
+Enabled teams
+with CI/CD,
+micro-services
+architecture
+
+140 Mn
+
+4 Mn
+
+18%
+
+KTB5 Customer base
+
+Non Axis Bank customers using
+Axis Mobile & Axis Pay apps
+
+Contribution of KTB channels to
+overall sourcing of Cards (in Q1FY22)
+
+Digital tablet based account opening process for Q1FY22 2. by volume
+Based on all financial transactions by individual customers in Q1FY22 4. Digitally in Q1 FY22
+
+5. Known to Bank
+
+Top 3
+3
+
+
+Digital leadership and technology driven transformation are
+key pillars of our GPS strategy
+
+1
+
+Strengthen the organizational core and quality of our balance sheet
+significantly
+
+2
+
+Invest in technology capabilities to deliver on our Transformation plans
+
+3
+
+Act with relentless focus on making Axis digital
+
+4
+
+Build granularity across all our business segments to drive sustainable
+growth
+
+5
+
+Deliver strong operating performance with improvement in return metrics
+
+6
+
+Create significant value among our key subsidiaries
+
+4
+
+
+Our digital strategy is aligned with our GPS strategy
+A
+Reimagine Customer
+Proposition
+Digital-first products
+embedding design thinking
+End-to-end simplification of
+customer journeys
+
+Banking services integrated
+across partner ecosystems
+Omnichannel experience to
+differentiate customer experience
+and hyper personalization
+
+B
+Transform
+the Core
+
+C
+Build Future-ready
+Capabilities
+
+Ops excellence & institutionalization of
+data & tech enabled operating rhythm
+
+Data architecture 3.0; moving beyond
+analytical models to data engineering
+
+Twin-engine approach to build
+digital stack and modernize the core
+
+Integrating alternate, unconventional
+data for risk-moderated growth
+
+Modular, resilient technology with
+Cloud first architecture
+
+Digital workforce for digital
+consumers
+
+Proprietary in-house capabilities for
+accelerated design and go-to-market
+
+Creating a cutting edge, future ready
+workspace 2.0
+
+Next gen cyber security capabilities
+
+5
+
+
+OPEN: The operating system that drives every digital initiative
+in Axis Bank
+
+0-based redesign; customer centric, design led and 0-operations
+
+Proprietary in-house capabilities
+
+Ecosystems capable; built for all Axis and partner channels
+
+Numbers, Numbers, Numbers: Impact led and metrics driven
+
+6
+
+
+The OPEN philosophy underpins everything we do
+
+0-based redesign; customer
+centric, design led and 0-operations
+
+Playbook for agile, customer centric design for all teams
+to collaboratively change the Bank
+
+Proprietary in-house capabilities
+
+Building in-house capabilities on different elements such
+as design, experience centre, agile and AI centres-ofexcellence among others
+
+Ecosystems capable; built for all
+Axis and partner channels
+
+Dedicated Partnerships team and market beating API
+strategy to deliver the open ecosystems proposition
+
+Numbers, Numbers, Numbers:
+Impact led and metrics driven
+
+Organization-wide thrust on identification and tracking
+of outcomes as well as input metrics to drive Impact
+
+ Initiatives across all customer segments (retail, commercial, and corporate) and employees
+ Impact targeted across different stages of the customer lifecycle (acquisition, cross-sell and up-sell, lifecycle
+management and risk management)
+
+7
+
+
+We are working on 30+ initiatives to execute our digital strategy
+
+Maximus: OD FD, Auto loans, Personal loans
+Buy now Pay later, Home loan
+Acquisition partnerships: GPay, Airtel, Freecharge and
+many more expected
+
+Payments & Cards
+
+Partnerships with Flipkart, Vistara
+Maximus: Axis led acquisition
+End to End Digital Issuance of Cards
+
+CBG
+
+Outward remittance on
+mobile app
+Buy now, Pay Later
+Olive: Convert to EMI,
+CLI, card upgrade,
+instant loan
+
+Lifecycle management of all
+products on mobile app
+
+Olive: Convert to EMI, CLI,
+card upgrade, instant loan
+Card partnerships: Flipkart
+Card console
+
+Digital CA acquisition
+Digital Business Loan
+Lending on informational collateral: GST, POS
+
+Sankalp: Technology led sales effectiveness and credit process
+transformation
+
+Sankalp: Technology led sales effectiveness
+
+Corporate
+
+Project Neo: Journey re-imagination, nudges on the platform for product recommendations, enhanced API proposition and partnerships
+with Neobanks, aggregators etc. and SCF platform revamp
+GCG initiatives: e-NAM, e-freight, e-tendering & eauction, GeM procurement
+
+Internal
+employees
+
+Digital Collections initiatives: Recalibrated for
+theTest and learn post COVID normal
+
+Retail assets
+
+: Alternate data for customized credit and
+fraud models
+
+NTB acquisition for FDs
+
+Archetype based personalized
+automated journeys for priority
+segment
+
+Managing Ops risk: Early alignment with ctrl functions, fast track
+processes; and Tech risk: Controlled and automated testing
+
+Partnerships for SA acquisition
+
+Mobile and Internet Banking
+
+Pre-approved and e2e
+digital journeys for Bank
+and third party products:
+MFs, Digital Gold, Forex,
+PFM, credit cards, PL
+
+Risk management
+
+Branch of the Future
+
+LEAP: Digital journey for CASA opening
+
+Lifecycle management
+Thanos: Insurance marketplace
+
+Cross sell / Up sell
+Grab Deals: e-commerce
+marketplace
+
+Retail liabilities
+
+Acquisition
+
+Credit process
+automation
+to reduce TAT
+
+Siddhi: Analytics based tool for sales and managerial effectiveness to enable meaningful customer conversations
+Digitally assisted journeys for sourcing via tab: Acquisition, cross-sell and upsell
+(on-KYC), enabled by BYOD
+Sankalp: Reimagined loan origination and credit process simplification along with tools data and digital
+for sales force effectiveness
+
+Branch of the Future
+Saksham: branch portal for servicing
+Digitally assisted journeys for employees
+across onboarding, Covid Support, and day-today transactions
+
+Digitally assisted journeys to
+support collections: App that
+enables geo-tagging, route
+planning, prioritized lists
+
+Each of these journeys is further transformed based on the OPEN philosophy
+
+8
+
+
+Our digital strategy is aligned with our GPS strategy
+A
+Reimagine Customer
+Proposition
+Digital-first products embedding
+design thinking
+
+B
+Transform
+the Core
+
+C
+Build Future-ready
+Capabilities
+
+Ops excellence & institutionalization of
+data & tech enabled operating rhythm
+
+Data architecture 3.0; moving
+beyond analytical models to
+data engineering
+
+Twin-engine approach to build digital
+stack and modernize the core
+
+Integrating alternate,
+unconventional data for riskmoderated growth
+
+Banking services integrated
+across partner ecosystems
+
+Modular, resilient technology with
+cloud first architecture
+
+Digital workforce for
+digital consumers
+
+Omnichannel experience to
+differentiate customer experience &
+hyper personalization
+
+Proprietary in-house capabilities for
+accelerated design and go-to-market
+
+Creating a cutting edge, future
+ready workspace 2.0
+
+End-to-end simplification of
+customer journeys
+
+Next gen cyber security capabilities
+
+9
+
+
+Digital is an important customer acquisition engine for the
+Bank, which continues to achieve scale
+Where we were
+(Dec ’20)
+
+Latest update
+(Jun’ 21)
+
+Video KYC enabled Savings
+Accounts (non salaried)*
+
+10%
+
+~20%
+
+Video KYC enabled Savings
+Accounts (salaried)
+
+--
+
+9%
+
+Product
+Deposits
+
+Fixed Deposits (for
+existing and new
+customers)
+
+Assets
+
+1 Q3FY21
+
+71%
+
+1
+
+Personal Loans
+
+54%
+
+Credit card
+
+78%
+
+Credit Card
+– EMI conversion
+
+29%
+
+2 Q1FY22
+
+1
+
+1
+
+69%
+
+60%
+74%
+
+2
+
+2
+
+2
+
+72%
+
+*excluding NRIs, Government and trust accounts
+10
+
+
+Digital is an important customer acquisition engine for the
+Bank, which continues to achieve scale
+Product
+
+Where we were*
+(Dec ’20)
+
+Investments
+
+1 9MFY21
+
+Mutual Funds (new SIP sales)
+
+36%
+
+Public Provident Fund
+
+80%
+
+2 Q1FY22
+
+1
+
+Latest update*
+(Jun ’21)
+2
+
+57%
+95%
+
+* digital contribution to overall volumes
+11
+
+
+Our digital strategy is aligned with our GPS strategy
+A
+Reimagine Customer
+Proposition
+
+B
+Transform
+the Core
+
+C
+Build Future-ready
+Capabilities
+
+Digital-first products
+embedding design thinking
+
+Ops excellence & institutionalization of
+data & tech enabled operating rhythm
+
+Data architecture 3.0; moving beyond
+analytical models to data engineering
+
+End-to-end simplification of
+customer journeys
+
+Twin-engine approach to build digital
+stack and modernize the core
+
+Integrating alternate, unconventional
+data for risk-moderated growth
+
+Banking services integrated
+across partner ecosystems
+
+Modular, resilient technology with
+cloud first architecture
+
+Digital workforce for
+digital consumers
+
+Omnichannel experience to
+differentiate customer experience &
+hyper personalization
+
+Proprietary in-house capabilities for
+accelerated design and go-to-market
+
+Creating a cutting edge, future
+ready workspace 2.0
+
+Next gen cyber security capabilities
+
+12
+
+
+We continue to introduce and scale new products driven
+by our zero-based redesign philosophy
+Detailed further
+
+Our product portfolio
+
+New launches
+
+Buy Now Paylater
+
+GrabDeals
+
+Cards lifecycle
+
+Auto loan
+
+O/W Remittance
+
+Digital Gold
+
+Insurance 2.0
+
+ODFD
+
+0-operations based redesigned journey with customer at the centre, minimum to no data entry and all
+checks done by machines with automated underwriting
+13
+
+
+1: Buy Now Pay Later on Freecharge
+
+Customer clicks
+on paylater
+banner and can
+view details
+
+Customer
+provides basic
+personal details
+
+Insta onboarding, decisioning &
+activation – all in 3 steps in less
+than 3 minutes
+Also available for new-to-Bank
+customers
+Launched on the Bank’s
+proprietary Jarvis loan
+management platform
+Built in partnership with
+Freecharge – can be plugged in
+other platforms too
+
+Customer is
+shown offer and
+Terms and
+conditions
+
+Customer can
+view remaining
+and utilised limit
+at anytime
+
+15x growth in customers and 20x
+growth in transactions over last 3
+months
+
+14
+
+

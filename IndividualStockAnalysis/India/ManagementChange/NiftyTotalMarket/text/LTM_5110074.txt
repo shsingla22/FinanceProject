@@ -1,0 +1,4409 @@
+LTI/SE/STAT/2022-23/86
+National Stock Exchange of India Limited,
+Exchange Plaza, Bandra-Kurla Complex,
+Bandra (E), Mumbai - 400 051
+NSE Symbol: LTI
+
+October 31, 2022
+The BSE Limited,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Mumbai - 400 001
+BSE Scrip Code: 540005
+
+Dear Sir(s)/Madam,
+Subject: Disclosure of Related Party Transactions pursuant to Regulation 23(9) of SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”)
+This is to inform you that the disclosure of related party transactions in prescribed XBRL format
+under Regulation 23(9) of Listing Regulations for the half-year ended on September 30, 2022 has
+been submitted by the Company on October 29, 2022.
+Additionally, the same is also being submitted in a .pdf format, as enclosed.
+Please take the same on record.
+Thanking you,
+Yours faithfully,
+For Larsen & Toubro Infotech Limited
+
+Anilkuma
+r Rander
+
+Digitally signed by Anilkumar Rander
+DN: c=IN, o=Personal,
+pseudonym=e863fd145f1f3b01ec923c13bebe12
+c13abb8fe1134deb1f488d3e7bc99661f7,
+2.5.4.20=490a577bc4cd06ef9ca2ce304f8be8e64
+bada1a5fd9484aa0aeecf3c9adb143a,
+postalCode=400104, st=MAHARASHTRA,
+serialNumber=75baa0618abb564d3fb16b07228f
+9ddf4dea27f18f21a183534e2425f6ef2a4f,
+cn=Anilkumar Rander
+Date: 2022.10.31 14:21:21 +05'30'
+
+Anil Rander
+Chief Financial Officer
+Encl. As above
+
+Larsen & Toubro Infotech Ltd.
+Technology Tower 1, Gate No.5, Saki Vihar Road, Powai, Mumbai-400072, India
+T +91 22 6776 6776 | F +91 22 2858 1130
+Registered Office:L&T House, Ballard Estate, Mumbai 400 001, India
+www.Lntinfotech.com | E-mail: info@Lntinfotech.com | CIN: L72900MH1996PLC104693
+
+
+Name of the Entity - Larsen & Toubro Infotech Limited
+Details of Related Party Transactions for the half year ended - 30.09.2022
+Additional disclosure of related party transactions - applicable only in case the related party transaction relates to loans, inter-corporate deposits, advances or investments made or given by the listed entity/subsidiary. These details need to be disclosed only once,
+during the reporting period when such transaction was undertaken.
+Sr. No.
+
+Sr No
+
+Details of the party (listed entity /subsidiary) entering into the transaction
+
+Name
+
+Details of the counterparty
+
+PAN
+
+Details of the counterparty
+
+PAN
+
+Type of related
+party transaction
+
+Details of other related
+party transaction
+
+Value of the related
+party transaction as
+approved by the audit
+committee
+
+Remarks on approval by audit
+committee
+
+Value of
+transaction during
+the reporting
+period
+
+Relationship of the counterparty with
+the listed entity or its subsidiary
+
+In case monies are due to either party as a
+result of the transaction
+
+Opening balance
+
+1 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+Any other transaction
+
+Trademark fees
+
+237
+
+2 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+Any other transaction
+
+Rent expense
+
+284
+
+3 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+4 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+5 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+6 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Purchase of fixed
+assets
+Sale of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+28
+
+7 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+Any other transaction
+
+Overheads Charged by
+
+13
+
+8 Larsen & Toubro Infotech Limited
+
+L&T Metro Rail (Hyderabad) Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Rent expense
+
+3
+
+In case any financial indebtedness is incurred to make or give loans, inter-corporate deposits, advances
+or investments
+
+Closing balance
+
+Nature of indebtedness (loan/ issuance of
+debt/ any other etc.)
+
+237
+
+-
+
+-
+
+284
+
+-
+
+-
+
+Approved by Audit Committee
+Approved by Audit Committee
+
+Holding Company
+
+1,418
+
+1,418
+
+-
+
+-
+
+447
+
+321
+
+324
+
+49
+
+-
+
+-
+
+28
+
+-
+
+-
+
+13
+
+-
+
+3
+
+-
+
+Approved by Audit Committee
+447
+Approved by Audit Committee
+49
+Approved by Audit Committee
+Approved by Audit Committee
+-
+
+Approved by Audit Committee
+-
+
+Approved by Audit Committee
+9 Larsen & Toubro Infotech Limited
+
+L&T Infrastructure Development Projects Limited
+
+Joint venture of Holding Company
+
+L&T Technology Services LLC
+
+Fellow Subsidiary
+
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+0
+
+23 Larsen & Toubro Infotech Limited
+
+L&T Technology services Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+25
+
+24 Larsen & Toubro Infotech Limited
+
+Mindtree Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+10
+
+10 Larsen & Toubro Infotech Limited
+
+L&T Investment Management Limited
+
+Fellow Subsidiary
+
+11 Larsen & Toubro Infotech Limited
+
+L&T Technology services Limited
+
+Fellow Subsidiary
+
+12 Larsen & Toubro Infotech Limited
+
+L&T Finance Limited
+
+Fellow Subsidiary
+
+13 Larsen & Toubro Infotech Limited
+
+Mindtree Limited
+
+Fellow Subsidiary
+
+14 Larsen & Toubro Infotech Limited
+
+L&T Construction Equipment Limited
+
+Fellow Subsidiary
+
+15 Larsen & Toubro Infotech Limited
+
+L&T Metro Rail (Hyderabad) Limited
+
+Fellow Subsidiary
+
+16 Larsen & Toubro Infotech Limited
+
+L&T Valves Limited
+
+Fellow Subsidiary
+
+17 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro LLC
+
+Fellow Subsidiary
+
+18 Larsen & Toubro Infotech Limited
+
+L&T Technology services Limited
+
+19 Larsen & Toubro Infotech Limited
+
+Mindtree Limited
+
+Fellow Subsidiary
+
+20 Larsen & Toubro Infotech Limited
+
+KPMG Assurance and Consulting Services LLP
+
+Director interested entity
+
+21 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro (East Asia) Sdn. Bhd.
+
+Fellow Subsidiary
+
+22 Larsen & Toubro Infotech Limited
+
+Fellow Subsidiary
+
+5
+
+5
+
+3
+
+2
+
+Approved by Audit Committee
+0
+
+0
+
+0
+
+0
+
+Approved by Audit Committee
+75
+
+75
+
+-
+
+-
+
+Approved by Audit Committee
+17
+
+17
+
+1
+
+5
+
+224
+
+54
+
+166
+
+2
+
+1
+
+0
+
+1
+
+1
+
+Approved by Audit Committee
+224
+Approved by Audit Committee
+2
+Approved by Audit Committee
+1
+
+7
+
+Approved by Audit Committee
+1
+
+1
+
+-
+
+2
+
+Approved by Audit Committee
+1
+
+1
+
+0
+
+-
+
+493
+
+169
+
+96
+
+29
+
+-
+
+Approved by Audit Committee
+493
+Approved by Audit Committee
+29
+
+-
+
+Approved by Audit Committee
+167
+
+167
+
+6
+
+0
+
+1
+
+70
+
+Approved by Audit Committee
+0
+
+0
+
+Approved by Audit Committee
+0
+
+1
+
+-
+
+Approved by Audit Committee
+25
+
+-
+
+-
+
+10
+
+-
+
+-
+
+3
+
+-
+
+Approved by Audit Committee
+Approved by Audit Committee
+25 Larsen & Toubro Infotech Limited
+
+L&T Valves Limited
+
+Fellow Subsidiary
+
+26 Larsen & Toubro Infotech Limited
+
+L&T-Mhi Power Boilers Private Limited
+
+Joint venture of Holding Company
+
+Any other transaction
+
+Overheads Charged to
+
+0
+
+27 Larsen & Toubro Infotech Limited
+
+L&T Technology Services LLC
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+1
+
+28 Larsen & Toubro Infotech Limited
+
+L&T Technology services Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+0
+
+29 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro (East Asia) Sdn. Bhd.
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+3
+
+Any other transaction
+
+Overheads Charged to
+
+3
+
+-
+
+Approved by Audit Committee
+0
+
+0
+
+0
+
+Approved by Audit Committee
+1
+
+-
+
+0
+
+-
+
+-
+
+3
+
+-
+
+-
+
+0
+
+Approved by Audit Committee
+Approved by Audit Committee
+Approved by Audit Committee
+30 Larsen & Toubro Infotech Limited
+
+Mindtree Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+31 Larsen & Toubro Infotech Limited
+
+L&T Metro Rail (Hyderabad) Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+32 Larsen & Toubro Infotech Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+Subsidiary
+
+33 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Spain SL
+
+Subsidiary
+
+Overheads Charged to
+
+NA
+
+3
+
+3
+
+-
+
+-
+
+Approved by Audit Committee
+4
+
+-
+
+-
+
+387
+
+-
+
+141
+
+59
+
+4
+
+34
+
+Approved by Audit Committee
+
+65 Larsen & Toubro Infotech Limited
+
+Cuelogic Technologies Private Limited
+
+Subsidiary
+
+66 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Canada Limited
+
+Subsidiary
+
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Sale of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+67 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Services (Shanghai) Co. Ltd.
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+68 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Spain SL
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+69 Larsen & Toubro Infotech Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+70 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech GmbH
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+71 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech LLC
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+72 Larsen & Toubro Infotech Limited
+
+L&T Infotech S. De. Rl. De. Cv.
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+34 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Canada Limited
+
+Subsidiary
+
+35 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech GmbH
+
+Subsidiary
+
+36 Larsen & Toubro Infotech Limited
+
+L&T Infotech S. De. Rl. De. Cv.
+
+Subsidiary
+
+37 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Services (Shanghai) Co. Ltd.
+
+Subsidiary
+
+38 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech LLC
+
+Subsidiary
+
+39 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Norge AS
+
+Subsidiary
+
+40 Larsen & Toubro Infotech Limited
+
+Syncordis SARL, France
+
+Subsidiary
+
+41 Larsen & Toubro Infotech Limited
+
+Syncordis S.A. Luxembourg
+
+Subsidiary
+
+42 Larsen & Toubro Infotech Limited
+
+SYNCORDIS PSF S.A.
+
+Subsidiary
+
+43 Larsen & Toubro Infotech Limited
+
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary
+
+44 Larsen & Toubro Infotech Limited
+
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary
+
+45 Larsen & Toubro Infotech Limited
+
+Nielsen & Partner Pty. Ltd.
+
+Subsidiary
+
+46 Larsen & Toubro Infotech Limited
+
+Powerupcloud technologies Private limited
+
+Subsidiary
+
+47 Larsen & Toubro Infotech Limited
+
+LTI Middle East FZ-LLC
+
+48 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech UK Limited
+
+Subsidiary
+
+49 Larsen & Toubro Infotech Limited
+
+Cuelogic Technologies Private Limited
+
+Subsidiary
+
+50 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Canada Limited
+
+Subsidiary
+
+51 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Services (Shanghai) Co. Ltd.
+
+Subsidiary
+
+Subsidiary
+
+52 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Spain SL
+
+53 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech LLC
+
+Subsidiary
+
+54 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech GmbH
+
+Subsidiary
+
+Subsidiary
+
+55 Larsen & Toubro Infotech Limited
+
+L&T Infotech S. De. Rl. De. Cv.
+
+Subsidiary
+
+56 Larsen & Toubro Infotech Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+57 Larsen & Toubro Infotech Limited
+
+Syncordis Limited
+
+Subsidiary
+
+58 Larsen & Toubro Infotech Limited
+
+Syncordis S.A. Luxembourg
+
+Subsidiary
+
+59 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Norge AS
+
+Subsidiary
+
+Subsidiary
+
+60 Larsen & Toubro Infotech Limited
+
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary
+
+61 Larsen & Toubro Infotech Limited
+
+Nielsen & Partner Pty. Ltd.
+
+Subsidiary
+
+62 Larsen & Toubro Infotech Limited
+
+LTI Middle East FZ-LLC
+
+Subsidiary
+
+63 Larsen & Toubro Infotech Limited
+
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary
+
+64 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech UK Limited
+
+Subsidiary
+
+NA
+NA
+NA
+
+-
+
+NA
+NA
+
+730
+
+-
+
+-
+
+835
+
+642
+
+625
+
+NA
+NA
+NA
+NA
+
+2
+
+-
+
+-
+
+28
+
+10
+
+45
+
+NA
+NA
+NA
+NA
+
+2
+
+-
+
+217
+
+113
+
+-
+
+NA
+NA
+
+102
+
+NA
+NA
+
+6
+
+2
+
+14
+
+170
+
+157
+
+261
+
+NA
+NA
+NA
+NA
+
+2
+
+10
+
+7
+
+-
+
+6
+
+11
+
+8
+
+42
+
+60
+
+7
+
+25
+
+36
+
+1
+
+17
+
+12
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+392
+
+33
+
+903
+
+302
+
+356
+
+10
+
+114
+
+-
+
+1,645
+
+459
+
+325
+
+304
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+141
+
+-
+
+-
+
+37
+
+-
+
+49
+
+16
+
+18
+
+25
+
+-
+
+-
+
+275
+
+22
+
+37
+
+NA
+NA
+NA
+NA
+
+3
+
+NA
+NA
+NA
+NA
+NA
+NA
+
+8
+
+10
+
+-
+
+17
+
+NA
+NA
+
+-
+
+18
+
+0
+
+-
+
+-
+
+53
+
+-
+
+-
+
+48
+
+-
+
+-
+
+6
+
+-
+
+-
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+485
+
+-
+
+-
+
+0
+
+-
+
+-
+
+898
+
+-
+
+NA
+NA
+NA
+NA
+
+-
+
+NA
+NA
+
+0
+
+-
+
+37
+
+-
+
+-
+
+1
+
+-
+
+-
+
+1
+
+-
+
+-
+
+0
+
+4
+
+-
+
+-
+
+4
+
+-
+
+-
+
+2
+
+-
+
+-
+
+2
+
+-
+
+-
+
+9
+
+-
+
+14
+
+-
+
+0
+
+-
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+73 Larsen & Toubro Infotech Limited
+
+Syncordis SARL, France
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+-
+
+NA
+74 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Norge AS
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+-
+
+NA
+75 Larsen & Toubro Infotech Limited
+
+Cuelogic Technologies Private Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+76 Larsen & Toubro Infotech Limited
+
+Lymbyc Solutions Private Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+77 Larsen & Toubro Infotech Limited
+
+Nielsen & Partner Pty. Ltd.
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+-
+
+NA
+0
+
+0
+
+0
+
+NA
+1
+
+-
+
+-
+
+1
+
+-
+
+-
+
+0
+
+-
+
+NA
+78 Larsen & Toubro Infotech Limited
+
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+NA
+
+79 Larsen & Toubro Infotech Limited
+
+Powerupcloud technologies Private limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+80 Larsen & Toubro Infotech Limited
+
+Nielsen + Partner Unternehmensberater Gmbh
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+81 Larsen & Toubro Infotech Limited
+
+Nielsen+Partner Pte. Ltd.
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+-
+
+NA
+0
+
+1
+
+1
+
+NA
+0
+
+-
+
+-
+
+3
+
+-
+
+-
+
+8
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+11
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+2
+
+-
+
+-
+
+9
+
+-
+
+-
+
+4
+
+-
+
+-
+
+3
+
+-
+
+-
+
+2
+
+-
+
+-
+
+2
+
+-
+
+-
+
+124
+
+-
+
+1
+
+-
+
+NA
+82 Larsen & Toubro Infotech Limited
+
+LTI Middle East FZ-LLC
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+NA
+
+83 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech UK Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged to
+
+NA
+
+84 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Canada Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+85 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech GmbH
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+NA
+NA
+NA
+86 Larsen & Toubro Infotech Limited
+
+L&T Infotech S. De. Rl. De. Cv.
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+NA
+
+87 Larsen & Toubro Infotech Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+NA
+
+88 Larsen & Toubro Infotech Limited
+
+L&T Information Technology Services (Shanghai) Co. Ltd.
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+89 Larsen & Toubro Infotech Limited
+
+Syncordis Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+90 Larsen & Toubro Infotech Limited
+
+Syncordis S.A. Luxembourg
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+NA
+NA
+NA
+91 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech Norge AS
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+NA
+
+92 Larsen & Toubro Infotech Limited
+
+Nielsen + Partner Unternehmensberater AG
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+93 Larsen & Toubro Infotech Limited
+
+Powerupcloud technologies Private limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+94 Larsen & Toubro Infotech Limited
+
+LTI Middle East FZ-LLC
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+NA
+NA
+NA
+95 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Infotech UK Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+-
+
+NA
+96 Larsen & Toubro Infotech Limited
+
+Cuelogic Technologies Private Limited
+
+Subsidiary
+
+Any other transaction
+
+Overheads Charged by
+
+NA
+
+-
+
+NA
+97 Larsen & Toubro Infotech Limited
+
+LTI Middle East FZ-LLC
+
+Subsidiary
+
+Any other transaction
+
+98 Larsen & Toubro Infotech Limited
+99 Larsen & Toubro Infotech Limited
+100 Larsen & Toubro Infotech Limited
+101 Larsen & Toubro Infotech Limited
+
+LTI Middle East FZ-LLC
+Larsen & Toubro Infotech GmbH
+Larsen & Toubro Infotech Norge AS
+Cuelogic Technologies Private Limited
+
+Subsidiary
+Subsidiary
+Subsidiary
+Subsidiary
+
+102 Larsen & Toubro Infotech Limited
+103 Larsen & Toubro Infotech Limited
+104 Larsen & Toubro Infotech Limited
+
+Lymbyc Solutions Private Limited
+LTI Middle East FZ-LLC
+LTI Middle East FZ-LLC
+
+Subsidiary
+Subsidiary
+Subsidiary
+
+Sale of fixed assets
+Sale of fixed assets
+Sale of fixed assets
+Purchase of fixed
+assets
+Loan
+Loan
+Any other transaction
+
+105 Larsen & Toubro Infotech Limited
+106 Larsen & Toubro Infotech Limited
+107 Larsen & Toubro Infotech Limited
+
+Lymbyc Solutions Private Limited
+LTI Middle East FZ-LLC
+The Larsen & Toubro Officers & Supervisory Staff Provident Fund
+
+Subsidiary
+Subsidiary
+Post Employment Benefit Plan
+
+Interest received
+Interest received
+Any other transaction
+
+108 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+Any other transaction
+
+109 Larsen & Toubro Infotech Limited
+
+L&T Metro Rail (Hyderabad) Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+110 Larsen & Toubro Infotech Limited
+
+Larsen & Toubro Limited
+
+Holding Company
+
+Any other transaction
+
+111 Larsen & Toubro Infotech Limited
+
+L&T Finance Limited
+
+Fellow Subsidiary
+
+Interest received
+
+112 Larsen & Toubro Infotech Limited
+
+L&T Finance Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+113 Larsen & Toubro Infotech Limited
+
+L&T Finance Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Guarantee charges
+recovered from
+
+Guarantees given on
+behalf of
+
+Towards Employer’s
+contribution to provident
+fund trusts
+Security Deposit
+outstanding
+Security Deposit paid
+
+NA
+NA
+NA NA
+NA NA
+NA NA
+NA
+NA
+NA NA
+NA NA
+NA
+NA
+NA NA
+NA NA
+NA
+
+5
+
+-
+
+-
+
+10
+0
+0
+2
+
+-
+
+-
+
+-
+
+28
+1,145
+764
+
+28
+1,229
+819
+
+1
+24
+705
+
+255
+
+323
+
+-
+
+1
+
+NA
+NA
+
+1
+
+NA
+24
+
+24
+
+6
+
+30
+
+-
+
+3,115
+
+1,297
+
+Approved by Audit Committee
+Capital commitment
+given (open and
+unexecuted)
+
+NA
+
+Investment in debt
+securities
+Interest accrued on
+investments
+Trade receivables and
+unbilled receivables
+Trade receivables and
+unbilled receivables
+Trade receivables and
+unbilled receivables
+
+NA
+
+NA
+31
+
+31
+
+-
+
+-
+
+-
+
+996
+
+1,446
+
+-
+
+112
+
+84
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+0
+
+-
+
+140
+
+30
+
+-
+
+15
+
+-
+
+1
+
+-
+
+-
+
+29
+
+-
+
+-
+
+Approved by Audit Committee
+
+114 Larsen & Toubro Infotech Limited
+
+L&T-MHI Power Turbine Generators Private Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+115 Larsen & Toubro Infotech Limited
+
+LARSEN & TOUBRO KUWAIT CONSTRUCTION GENERAL
+CONTRACTING COMPANY, WITH LIMITED LIABILITY
+L&T-Sargent & Lundy Limited
+
+Fellow Subsidiary
+
+Any other transaction
+
+Joint venture of Holding Company
+
+Any other transaction
+
+116 Larsen & Toubro Infotech Limited
+117 Larsen & Toubro Infotech Limited
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+Subsidiary
+
+118 Larsen & Toubro Infotech Limited
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+Subsidiary
+
+119 Larsen & Toubro Infotech Limited
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+Subsidiary
+
+Sale of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+120 Larsen & Toubro Infotech Limited
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+Subsidiary
+
+Any other transaction
+
+NA
+NA
+NA
+NA
+NA
+NA
+
+0
+
+NA
+NA
+NA
+140
+Approved by Audit Committee
+15
+
+1
+
+Approved by Audit Committee
+Overheads Charged to
+
+1
+
+Overheads Charged by
+
+29
+
+Approved by Audit Committee
+Approved by Audit Committee
+121 Larsen & Toubro Infotech Limited
+
+Nielsen & Partner Company Limited
+
+Subsidiary
+
+Any other transaction
+
+122 Larsen & Toubro Infotech Limited
+
+Syncordis Limited
+
+Subsidiary
+
+Any other transaction
+
+123 Larsen & Toubro Infotech Limited
+124 Larsen & Toubro Infotech Limited
+
+Mr. Sanjay Jalona
+Mr. Nachiket Deshpande
+
+Key management personnel
+Key management personnel
+
+Remuneration
+Remuneration
+
+Trade receivables and
+unbilled receivables
+Trade receivables and
+unbilled receivables
+
+NA
+
+-
+
+2
+
+NA
+
+-
+
+31
+
+-
+
+NA
+NA NA
+NA NA
+
+19
+11
+
+-
+
+-
+
+2
+
+NA
+
+Details of other
+indebtedness
+
+Cost
+
+Tenure
+
+Details of the loans, inter-corporate deposits, advances or investments
+
+Nature (loan/ advance/
+intercorporate deposit/
+investment
+
+Interest Rate (%)
+
+Tenure
+
+Secured/
+unsecured
+
+Purpose for which the funds
+will be utilised by the
+ultimate recipient of funds (end usage)
+
+
+125 Larsen & Toubro Infotech Limited
+126 Larsen & Toubro Infotech Limited
+127 Powerup Cloud Technologies Private Limited
+
+Mr. Anil Rander
+Mr. Tridib Barat
+Larsen & Toubro Limited
+
+Key management personnel
+Key management personnel
+Ultimate Holding Company
+
+Remuneration
+Remuneration
+Any other transaction
+
+128 Cuelogic Technologies Private Limited
+
+Cuelogic Technologies INC
+
+129 Cuelogic Technologies Private Limited
+
+Cuelogic Technologies INC
+
+130 Nielsen + Partner Unternehmensberater Gmbh
+
+Larsen & Toubro Infotech GmbH
+
+Purchase of goods or
+services
+Sale of goods or
+services
+Any other transaction
+
+131 Nielsen + Partner Unternehmensberater AG
+
+LTI Middle East FZ-LLC
+
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Ultimate Holding
+Company
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Ultimate Holding Company
+
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+Any other transaction
+
+Trade receivables and
+unbilled receivables
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+132 Syncordis S.A.
+
+LTI Middle East FZ-LLC
+
+133 Syncordis Limited
+
+Larsen & Toubro Infotech UK Limited
+
+134 Larsen & Toubro Infotech UK Limited
+
+Syncordis S.A. Luxembourg
+
+135 Syncordis Limited
+
+Larsen & Toubro Infotech UK Limited
+
+136 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen & Partner Company Limited
+
+137 Nielsen+Partner Pte. Ltd.
+
+Nielsen & Partner Company Limited
+
+138 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen & Partner Company Limited
+
+139 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen & Partner Pty. Ltd.
+
+140 Nielsen+Partner Pte. Ltd.
+
+Nielsen & Partner Pty. Ltd.
+
+141 Nielsen + Partner Unternehmensberater AG
+
+Nielsen & Partner Pty. Ltd.
+
+142 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen & Partner Pty. Ltd.
+
+143 Nielsen+Partner Pte. Ltd.
+
+Nielsen & Partner Pty. Ltd.
+
+144 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen + Partner Unternehmensberater AG
+
+145 Nielsen+Partner Pte. Ltd.
+
+Nielsen + Partner Unternehmensberater AG
+
+146 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen + Partner Unternehmensberater AG
+
+147 Nielsen+Partner Pte. Ltd.
+148 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen+Partner Pte. Ltd.
+
+149 Nielsen + Partner Unternehmensberater Gmbh
+
+Nielsen & Partner Pty. Ltd.
+
+150 Syncordis France SARL
+
+Nielsen + Partner Unternehmensberater AG
+
+151 Syncordis S.A. Luxembourg
+
+Nielsen + Partner Unternehmensberater AG
+
+152 Syncordis S.A. Luxembourg
+
+Nielsen + Partner Unternehmensberater AG
+
+153 Syncordis S.A. Luxembourg
+
+Nielsen + Partner Unternehmensberater AG
+
+154 Syncordis PSF S.A.
+
+Nielsen + Partner Unternehmensberater AG
+
+155 Syncordis Limited
+
+Nielsen + Partner Unternehmensberater AG
+
+156 Syncordis S.A. Luxembourg
+
+Nielsen & Partner Company Limited
+
+157 Syncordis PSF S.A.
+
+Nielsen & Partner Company Limited
+
+158 Syncordis France SARL
+
+Nielsen+Partner Pte. Ltd.
+
+159 Syncordis S.A. Luxembourg
+
+Nielsen+Partner Pte. Ltd.
+
+160 Syncordis PSF S.A.
+
+Nielsen+Partner Pte. Ltd.
+
+161 Syncordis PSF S.A.
+
+Nielsen+Partner Pte. Ltd.
+
+162 Syncordis PSF S.A.
+
+Nielsen+Partner Pte. Ltd.
+
+163 Syncordis Limited
+
+Nielsen+Partner Pte. Ltd.
+
+164 Syncordis S.A. Luxembourg
+
+Nielsen & Partner Pty. Ltd.
+
+165 Syncordis S.A. Luxembourg
+
+Nielsen & Partner Pty. Ltd.
+
+166 Syncordis PSF S.A.
+
+Nielsen & Partner Pty. Ltd.
+
+167 Syncordis France SARL
+
+Nielsen + Partner Unternehmensberater Gmbh
+
+168 Syncordis S.A. Luxembourg
+
+Nielsen + Partner Unternehmensberater Gmbh
+
+169 Syncordis S.A. Luxembourg
+170 Syncordis PSF S.A.
+
+Nielsen + Partner Unternehmensberater Gmbh
+Nielsen + Partner Unternehmensberater Gmbh
+
+171 Syncordis PSF S.A.
+
+Nielsen + Partner Unternehmensberater Gmbh
+
+172 Syncordis Limited
+
+Nielsen + Partner Unternehmensberater Gmbh
+
+173 Syncordis S.A. Luxembourg
+
+Syncordis SARL, France
+
+174 Syncordis S.A. Luxembourg
+
+Syncordis SARL, France
+
+175 Syncordis S.A. Luxembourg
+
+Syncordis SARL, France
+
+176 Syncordis S.A. Luxembourg
+
+Syncordis SARL, France
+
+177 Syncordis PSF S.A.
+
+Syncordis SARL, France
+
+178 Syncordis PSF S.A.
+
+Syncordis SARL, France
+
+179 Syncordis PSF S.A.
+
+Syncordis SARL, France
+
+180 Syncordis PSF S.A.
+
+Syncordis SARL, France
+
+181 Syncordis Limited
+
+Syncordis PSF S.A.
+
+182 Syncordis S.A. Luxembourg
+
+Syncordis PSF S.A.
+
+183 Syncordis S.A. Luxembourg
+184 Syncordis S.A. Luxembourg
+
+Syncordis PSF S.A.
+Syncordis PSF S.A.
+
+185 Syncordis S.A. Luxembourg
+
+Syncordis PSF S.A.
+
+186 Syncordis PSF S.A.
+
+Syncordis S.A. Luxembourg
+
+187 Syncordis S.A. Luxembourg
+
+Syncordis Limited
+
+188 Syncordis S.A. Luxembourg
+
+Syncordis Limited
+
+189 Syncordis S.A. Luxembourg
+
+Syncordis Limited
+
+190 Larsen & Toubro Infotech Gmbh
+
+L&T Information Technology Spain Sl
+
+191 Larsen & Toubro Infotech Gmbh
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+192 Larsen & Toubro Infotech Gmbh
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+193 Larsen & Toubro Infotech Gmbh
+
+Larsen & Toubro Infotech Norge AS
+
+194 Larsen & Toubro Infotech Gmbh
+
+LARSEN & TOUBRO INFOTECH UK LIMITED
+
+195 Larsen & Toubro Infotech UK Limited
+
+L&T Technology services Limited
+
+196 Larsen & Toubro Infotech UK Limited
+
+Neilsen+PartnerUnternehmens AG
+
+197 Larsen & Toubro Infotech UK Limited
+
+Larsen & Toubro Limited
+
+198 Larsen & Toubro Infotech UK Limited
+
+L&T Information Technology Services (Shanghai) Co. Ltd.
+
+199 Larsen & Toubro Infotech UK Limited
+
+L&T Information Technology Spain Sl
+
+200 Larsen & Toubro Infotech UK Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+201 Larsen & Toubro Infotech UK Limited
+
+Larsen & Toubro Infotech Norge AS
+
+202 Larsen & Toubro Infotech UK Limited
+
+Larsen & Toubro Infotech Norge AS
+
+203 Larsen & Toubro Infotech UK Limited
+
+LTI Middle East FZ-LLC
+
+204 Larsen & Toubro Infotech UK Limited
+
+Larsen & Toubro Infotech Canada Limited
+
+205 Larsen & Toubro Infotech UK Limited
+
+Larsen & Toubro Infotech Canada Limited
+
+206 Larsen & Toubro Infotech UK Limited
+
+Larsen And Toubro Infotech South Africa (Pty) Limited
+
+207 Larsen & Toubro Infotech UK Limited
+
+Mindtree Limited
+
+208 Larsen & Toubro Infotech UK Limited
+209 L&T Information Technology Services (Shanghai) Co., Ltd
+
+Sudhir Chaturvedi
+L&T Technology Services (Shanghai) Co. Ltd
+
+210 L&T Information Technology Services (Shanghai) Co., Ltd
+
+L&T Technology services Limited
+
+211 L&T Infotech Financial Services Technologies Inc
+
+LTI Middle East FZ-LLC
+
+Sale of goods or
+services
+Sale of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged by
+
+Overheads Charged to
+
+Any other transaction
+
+Trade receivables and
+unbilled receivables
+Overheads Charged by
+
+Any other transaction
+
+Overheads Charged to
+
+Sale of goods or
+services
+Loan
+Any other transaction
+Sale of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Trade payables and other
+liabilities
+
+Loan
+Any other transaction
+
+Overheads Charged to
+
+Sale of goods or
+services
+Loan
+Any other transaction
+
+Overheads Charged by
+
+Loan
+Loan
+Sale of goods or
+services
+Sale of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Sale of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Purchase of goods or
+services
+Loan
+Purchase of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged by
+
+Sale of goods or
+services
+Any other transaction
+Any other transaction
+
+Overheads Charged by
+
+Any other transaction
+
+Trade payables and other
+liabilities
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged by
+
+Any other transaction
+
+Overheads Charged to
+
+Interest received
+Loan
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Purchase of goods or
+services
+Sale of goods or
+services
+Loan
+Any other transaction
+
+Overheads Charged by
+
+Sale of goods or
+services
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged by
+
+Loan
+Interest received
+Loan
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Any other transaction
+
+Trade payables and other
+liabilities
+Trade payables and other
+liabilities
+Trade receivables and
+unbilled receivables
+Overheads Charged by
+
+Any other transaction
+
+Overheads Charged by
+
+Any other transaction
+Any other transaction
+
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged by
+
+219 L&T Infotech Financial Services Technologies Inc.
+
+L&T Technology services Limited
+
+Any other transaction
+
+Overheads Charged to
+
+220 Larsen & Toubro Infotech Limited
+
+Mr. A. M. Naik
+
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Ultimate Holding
+Company
+Key management personnel
+Subsidiary of Ultimate Holding
+Company
+Subsidiary of Ultimate Holding
+Company
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Ultimate Holding
+Company
+Subsidiary of Ultimate Holding
+Company
+Subsidiary of Ultimate Holding
+Company
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Larsen & Toubro Infotech
+Limited
+Subsidiary of Ultimate Holding
+Company
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+221 Larsen & Toubro Infotech Limited
+
+Mr. Sanjeev Aga
+
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+222 Larsen & Toubro Infotech Limited
+
+Mr. Sudip Banerjee
+
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+223 Larsen & Toubro Infotech Limited
+
+Mrs. Aruna Sundararajan
+
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+224 Larsen & Toubro Infotech Limited
+
+Mr. James Abraham
+
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+225 Larsen & Toubro Infotech Limited
+
+Mr. Rajnish Kumar
+
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+226 Larsen & Toubro Infotech Limited
+
+Mr. Vinayak Chatterjee
+
+Key management personnel
+
+Any other transaction
+
+Directors sitting fee
+
+227 Larsen & Toubro Infotech Limited
+
+Mr. A. M. Naik
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+228 Larsen & Toubro Infotech Limited
+
+Mr. Sanjeev Aga
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+229 Larsen & Toubro Infotech Limited
+
+Mr. Sudip Banerjee
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+230 Larsen & Toubro Infotech Limited
+
+Mrs. Aruna Sundararajan
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+231 Larsen & Toubro Infotech Limited
+
+Mr. James Abraham
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+232 Larsen & Toubro Infotech Limited
+
+Mr. Rajnish Kumar
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+233 Larsen & Toubro Infotech Limited
+
+Mr. Vinayak Chatterjee
+
+Key management personnel
+
+Any other transaction
+
+Commission
+
+234 Lymbyc Solutions Private Limited
+
+Lymbyc Solutions Inc, USA
+
+Overheads Charged to
+
+Satyakam Mohanty
+
+Any other transaction
+
+Earnout payments
+
+236 Larsen & Toubro Infotech Limited
+
+Nikhil Ambekar
+
+Subsidiary of Larsen & Toubro Infotech
+Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+KMP of Subsidiary of Larsen & Toubro
+Infotech Limited
+
+Any other transaction
+
+235 Larsen & Toubro Infotech Limited
+
+Any other transaction
+
+Earnout payments
+
+Any other transaction
+
+Earnout payments
+
+212 L&T Infotech Financial Services Technologies Inc
+
+LTI Middle East FZ-LLC
+
+213 Larsen & Toubro Infotech Norge AS
+
+L&T Technology services Limited
+
+214 Larsen & Toubro Infotech Canada Limited
+
+L&T Technology services Limited
+
+215 Larsen & Toubro Infotech Canada Limited
+
+L&T Technology services Limited
+
+216 Larsen & Toubro Infotech Canada Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+217 Larsen & Toubro Infotech Canada Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+218 Larsen & Toubro Infotech Canada Limited
+
+L&T Infotech Financial Services Technologies Inc
+
+237 Larsen & Toubro Infotech Limited
+
+Vikrant Labde
+
+238 Larsen & Toubro Infotech UK Limited
+
+Mr. Srinivas Rao Veluvali
+
+239 L&T Infotech Financial Services Technologies Inc
+
+Ms. Tina Allan
+
+240 Larsen & Toubro Infotech Limited
+
+Mr. Harsh Naidu
+
+241 Larsen & Toubro Infotech Limited
+
+Mr. Alekh Gupta
+
+242 Larsen & Toubro Infotech Limited
+
+Mr. Satyakam Mohanty
+
+243 Larsen & Toubro Infotech Limited
+
+Mr. Sandip Ganguly
+
+244 Larsen & Toubro Infotech Limited
+
+Mr. Ankit Garg
+
+245 Larsen & Toubro Infotech Limited
+
+Mr. Nikhil Ambekar
+
+246 Larsen & Toubro Infotech Limited
+
+Mr. Vikrant Labde
+
+247 Syncordis S.A. Luxembourg
+
+Mr.Guillaume Desjonqueres
+
+248 SYNCORDIS PSF S.A.
+
+Mr. Pierre Hoet
+
+249 Larsen & Toubro Infotech Limited
+
+Mr. Sarabjit Deb
+
+250 Nielsen + Partner Unternehmensberater Gmbh
+
+Mr. Manuel Brunckhorst
+
+251 Nielsen+Partner Pte. Ltd.
+
+Mr. Muraleetharan
+
+252 Larsen & Toubro Infotech Limited
+
+Mr. Aniruddha Malviya
+
+253 Larsen And Toubro Infotech South Africa (Pty) Limited
+
+Geeta Desai
+
+254 Larsen And Toubro Infotech South Africa (Pty) Limited
+
+Pule Moiloa
+
+Purchase of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Purchase of goods or
+services
+Any other transaction
+Any other transaction
+
+Overheads Charged to
+Trade receivables and
+unbilled receivables
+
+Remuneration
+Loan
+Any other transaction
+
+Trade payables and other
+liabilities
+
+Interest received
+Loan
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged to
+
+Purchase of goods or
+services
+Sale of goods or
+services
+Any other transaction
+
+Overheads Charged to
+
+Any other transaction
+
+Overheads Charged by
+
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Remuneration
+Any other transaction
+
+Directors sitting fee
+
+Any other transaction
+
+Directors sitting fee
+
+NA NA
+NA NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+6
+4
+0
+
+-
+
+1
+
+20
+
+7
+
+-
+
+0
+
+-
+
+0
+
+7
+0
+
+-
+
+0
+
+13
+
+-
+
+11
+
+69
+
+102
+
+204
+
+8
+
+2
+-
+
+9
+-
+
+0
+
+5
+
+5
+
+9
+
+27
+
+30
+
+-
+
+1
+
+1
+
+1
+
+-
+
+5
+
+-
+
+3
+
+-
+
+2
+3
+
+-
+
+2
+
+1
+
+-
+
+46
+
+40
+
+1
+
+8
+
+1
+
+1
+
+2
+
+3
+
+-
+
+29
+
+28
+
+5
+
+49
+
+54
+
+-
+
+18
+
+17
+
+-
+
+21
+
+20
+
+22
+
+3
+
+17
+
+5
+
+27
+
+54
+12
+
+-
+
+4
+
+-
+
+-
+
+1
+
+0
+
+1
+
+5
+
+1
+
+4
+
+0
+
+2
+
+0
+
+1
+
+2
+1
+
+7
+
+7
+
+3
+
+8
+
+17
+
+26
+
+5
+
+10
+
+14
+
+2
+
+-
+
+56
+
+-
+
+3
+
+56
+0
+
+0
+
+-
+
+1
+
+10
+
+1
+
+2
+
+38
+
+57
+
+-
+
+11
+
+11
+
+-
+
+1
+
+-
+
+-
+
+91
+
+87
+
+7
+
+-
+
+-
+
+0
+
+-
+
+3
+
+301
+
+41
+
+287
+
+35
+
+-
+
+-
+
+5
+
+-
+
+17
+
+-
+
+-
+
+274
+
+-
+
+274
+
+2
+
+-
+
+-
+
+-
+
+426
+
+410
+
+6
+
+49
+
+14
+
+0
+-
+
+0
+
+-
+
+0
+
+11
+
+24
+
+11
+
+3
+
+4
+
+-
+
+5
+
+8
+
+0
+
+0
+
+0
+
+0
+
+1
+
+0
+
+1
+
+0
+
+1
+
+0
+
+9
+
+-
+
+2
+0
+-
+
+288
+
+1,089
+
+1,366
+
+0
+
+0
+
+0
+-
+
+0
+-
+
+1
+
+-
+
+0
+16
+-
+
+3
+
+0
+
+-
+
+0
+
+0
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+0
+
+-
+
+-
+
+5
+
+-
+
+-
+
+1
+
+-
+
+-
+
+0
+
+-
+
+-
+
+1
+
+-
+
+-
+
+1
+
+-
+
+-
+
+1
+
+-
+
+1
+
+-
+
+0
+
+Working Capital
+
+Loan
+
+5.20%
+
+1.5 years
+
+Unsecured
+
+Working Capital
+
+1
+14
+
+-
+
+20
+
+Unsecured
+
+2
+
+1
+-
+
+30
+
+3 months
+
+2
+
+17
+
+26
+
+0
+
+4.35%
+
+1
+-
+
+0
+
+0
+
+Loan
+
+0
+1
+
+2
+
+-
+
+Working Capital
+
+-
+
+1
+
+57
+17
+
+Unsecured
+
+6
+
+-
+
+4
+
+2 years
+
+0
+
+-
+
+0
+
+1.50%
+
+0
+
+0
+
+2
+
+Loan
+
+-
+
+-
+
+0
+
+Working Capital
+
+4
+16
+
+19
+
+Unsecured
+
+-
+
+11
+
+-
+
+2 years
+
+-
+
+4
+
+-
+
+1.50%
+
+1
+9
+-
+
+16
+
+-
+
+Loan
+
+4
+
+0
+
+0
+
+Working Capital
+
+-
+
+-
+
+3
+
+4
+
+Unsecured
+
+0
+
+0
+
+4
+
+2 years
+
+1
+
+2
+
+1
+
+-
+
+1.50%
+
+0
+
+0
+
+2
+
+13
+
+Loan
+
+3
+-
+
+4
+
+5
+
+34
+
+-
+
+-
+
+24
+
+-
+
+-
+
+24
+
+-
+
+-
+
+2
+
+-
+
+-
+
+13
+
+-
+
+-
+
+24
+
+-
+
+-
+
+7
+
+-
+
+-
+
+5
+
+-
+
+-
+
+4
+
+-
+
+-
+
+3
+
+-
+
+-
+
+2
+
+-
+
+-
+
+2
+
+-
+
+-
+
+41
+
+-
+
+-
+
+12
+
+-
+
+-
+
+15
+
+-
+
+-
+
+15
+
+-
+
+-
+
+12
+
+-
+
+-
+
+4
+
+-
+
+-
+
+0
+
+-
+
+-
+
+1
+
+-
+
+-
+
+

@@ -1,0 +1,2309 @@
+January 31, 2024
+National Stock Exchange of India Ltd. (Stock Code: DRREDDY-EQ)
+BSE Ltd. (Stock Code: 500124)
+New York Stock Exchange Inc. (Stock Code: RDY)
+NSE IFSC Ltd. (Stock Code: DRREDDY)
+Dear Sir/Madam,
+Sub: Form 6-K for the quarter ended December 31, 2023, filed with United States Securities and
+Exchange Commission
+This is to inform you that the Company has filed its unaudited condensed consolidated interim financial
+statements prepared under IFRS in Form 6-K for the quarter ended December 31, 2023, with the United
+States Securities and Exchange Commission. A copy of the Form 6- K is attached. The Form 6-K is
+also available on the Company's website, www.drreddys.com.
+This is for your information and records.
+Thanking you.
+Yours faithfully,
+For Dr Reddy’s Laboratories Limited
+KUMAR
+RANDHIR
+SINGH
+
+Digitally signed by
+KUMAR RANDHIR
+SINGH
+Date: 2024.01.31
+17:28:41 +05'30'
+
+K Randhir Singh
+Company Secretary, Compliance Officer & Head-CSR
+Encl: as above
+
+
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+Form 6-K
+REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13A-16 OR 15D-16
+UNDER THE SECURITIES EXCHANGE ACT OF 1934
+For the Quarter Ended December 31, 2023
+Commission File Number 1-15182
+
+DR. REDDY’S LABORATORIES LIMITED
+(Translation of registrant’s name into English)
+8-2-337, Road No. 3, Banjara Hills
+Hyderabad, Telangana 500 034, India
++91-40-49002900
+(Address of principal executive office)
+Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F.
+Form 20-F x
+
+Form 40-F ¨
+
+Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1):
+Yes ¨
+
+No x
+
+Note: Regulation S-T Rule 101(b)(1) only permits the submission in paper of a Form 6-K if submitted solely to provide an attached annual report to security
+holders.
+Indicate by check mark if the registrant is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(7):
+Yes ¨
+
+No x
+
+Note: Regulation S-T Rule 101(b)(7) only permits the submission in paper of a Form 6-K if submitted to furnish a report or other document that the
+registrant foreign private issuer must furnish and make public under the laws of the jurisdiction in which the registrant is incorporated, domiciled or legally
+organized (the registrant’s “home country”), or under the rules of the home country exchange on which the registrant’s securities are traded, as long as the
+report or other document is not a press release, is not required to be and has not been distributed to the registrant’s security holders, and, if discussing a
+material event, has already been the subject of a Form 6-K submission or other Commission filing on EDGAR.
+
+
+QUARTERLY REPORT
+Quarter Ended December 31, 2023
+Currency of Presentation and Certain Defined Terms
+In this Quarterly Report, references to “$” or “U.S.$” or “dollars” or “U.S. dollars” are to the legal currency of the United States and references to
+“Rs.” or “rupees” or “Indian rupees” or “INR” are to the legal currency of India, references to “MXN” are to the legal currency of Mexico, references to
+“ZAR” are to the legal currency of South Africa, references to “UAH” are to the legal currency of Ukraine, references to “GBP” are to the legal currency
+of the United Kingdom, references to “RUB” or “rouble” or “ruble” are to the legal currency of the Russian Federation, references to “EUR” or “euros”
+are to the legal currency of the European Union and references to “CAD” are to the legal currency of Canada. Our unaudited condensed consolidated
+interim financial statements are presented in Indian rupees and are prepared in accordance with International Accounting Standard 34, “Interim Financial
+Reporting” (“IAS 34”). Convenience translation into U.S. dollars with respect to our unaudited condensed consolidated interim financial statements is
+also presented. References to a particular “fiscal” year are to our fiscal year ended March 31 of such year. References to “ADSs” are to our American
+Depositary Shares. All references to “IAS” are to the International Accounting Standards, to “IASB” are to the International Accounting Standards Board,
+to “IFRS” are to International Financial Reporting Standards as issued by the IASB, to “SIC” are to the Standing Interpretations Committee and to
+“IFRIC” are to the International Financial Reporting Interpretations Committee. References to “FVTOCI” are to fair value through other comprehensive
+income and to “FVTPL” are to fair value through profit and loss.
+References to “U.S. FDA” are to the United States Food and Drug Administration, to “ANDS” are to Abbreviated New Drug Submissions, to “NDAs”
+are to New Drug Applications, and to “ANDAs” are to Abbreviated New Drug Applications.
+References to “U.S.” or “United States” are to the United States of America, its territories and its possessions. References to “India” are to the
+Republic of India. References to “EU” are to the European Union. All references to “we”, “us”, “our”, “DRL”, “Dr. Reddy’s” or the “Company” shall
+mean Dr. Reddy’s Laboratories Limited and its subsidiaries. “Dr. Reddy’s” is a registered trademark of Dr. Reddy’s Laboratories Limited in India. Other
+trademarks or trade names used in this Quarterly Report are trademarks registered in the name of Dr. Reddy’s Laboratories Limited or are pending before
+the respective trademark registries, unless otherwise specified. Market share data is based on information provided by IQVIA Holdings Inc. (formerly
+Quintiles IMS Holdings Inc.) (“IQVIA”), a provider of market research to the pharmaceutical industry, unless otherwise stated.
+Our unaudited condensed consolidated interim financial statements are presented in Indian rupees and translated into U.S. dollars for the convenience
+of the reader. Except as otherwise stated in this report, all convenience translations from Indian rupees to U.S. dollars are at the certified foreign exchange
+rate of U.S.$1.00 = Rs.83.19, as published by Federal Reserve Board of Governors on December 29, 2023. No representation is made that the Indian
+rupee amounts have been, could have been or could be converted into U.S. dollars at such a rate or any other rate. Any discrepancies in any table between
+totals and sums of the amounts listed are due to rounding.
+Our main corporate website address is https://www.drreddys.com. Information contained in our website, www.drreddys.com, is not part of this
+Quarterly Report and no portion of such information is incorporated herein.
+Forward-Looking Statements and Risk Factor Summary
+In addition to historical information, this quarterly report contains certain forward-looking statements within the meaning of Section 27A of the
+Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended (the “Exchange Act”). In addition to statements
+which are forward-looking by reason of context, the words “may”, “will”, “should”, “expects”, “plans”, “intends”, “anticipates”, “believes”, “estimates”,
+“predicts”, “potential”, or “continue” and similar expressions identify forward-looking statements. The forward-looking statements contained herein are
+subject to certain risks and uncertainties that could cause actual results to differ materially from those reflected in the forward-looking statements. Factors
+that might cause such a difference include, but are not limited to, risks relating to:
+•
+
+our business and operations in general, including: our ability to develop and commercialize additional pharmaceutical products; manufacturing or
+quality control problems, which may damage our reputation for quality production and require costly remediation; interruptions in our supply chain;
+disruptions of our or third party information technology systems or breaches of our data security or other cyber-attacks; the failure to recruit or retain
+key personnel; significant sales to a limited number of customers in our U.S. market; our ability to successfully bid for suitable acquisition targets or
+licensing opportunities, or to consummate and integrate acquisitions;
+2
+
+
+•
+
+in our generics medicines business: consolidation of our customer base and commercial alliances among our customers; the increase in the number of
+competitors targeting generic opportunities and seeking U.S. market exclusivity for generic versions of significant products; price erosion relating to
+our generic products, both from competing products and increased regulation; delays in launches of new generic products; efforts of pharmaceutical
+companies to limit the use of generics including through legislation and regulations; the difficulty and expense of obtaining licenses to proprietary
+technologies; returns, allowances and chargebacks; and investigations of the calculation of wholesale prices;
+
+•
+
+compliance, regulatory and litigation matters, including: uncertainties regarding actual or potential legal proceedings; costs and delays resulting from
+the extensive governmental regulation to which we are subject; the effects of reforms in healthcare regulation and reductions in pharmaceutical
+pricing, reimbursement and coverage; governmental investigations into selling and marketing practices; potential liability for patent infringement;
+product liability claims; increased government scrutiny of our patent settlement agreements; failure to comply with complex Medicare and Medicaid
+reporting and payment obligations; and environmental risk;
+
+•
+
+current challenges associated with conducting business globally, including uncertainty regarding the duration of military conflict between Russia and
+Ukraine, its magnitude and its adverse effects or economic instability, major hostilities or terrorism;
+
+•
+
+other financial and economic risks, including: our exposure to currency fluctuations and restrictions as well as credit risks; potential impairments of
+our intangible assets; potential significant increases in tax liabilities; and the effect on our overall effective tax rate of the termination or expiration of
+governmental programs or tax benefits, or of a change in our business;
+
+•
+
+compliance matters, including lapses by our U.S. or overseas employees, third-party distributors or marketing and distribution agents in complying
+with the U.S. Foreign Corrupt Practices Act and other worldwide anti-bribery laws, which could result in adverse consequences to us, including
+without limitation causing us to be subject to injunctions or limitations on future conduct, to be required to modify our business practices and
+compliance programs and/or to have a compliance monitor imposed on us, or to suffer other criminal or civil penalties or adverse impacts, including
+lawsuits by private litigants or investigations and fines imposed by local authorities;
+
+•
+
+risks of reputational damage and other adverse effects in the event of inadequate performance and management of environmental, social and
+governance (“ESG”) and climate change topics; and
+
+•
+
+those discussed in the sections titled “risk factors” and “operating and financial review and prospects” in our most recent Annual Report on Form 20-F
+for the fiscal year ended March 31, 2023 and in the section titled “operating and financial review, trend information” in this quarterly report.
+
+Readers are cautioned not to place undue reliance on these forward-looking statements, which reflect management’s analysis and assumptions only as of
+the date hereof. In addition, readers should carefully review the other information in this quarterly report, in our most recent Annual Report on Form 20-F
+for the year ended March 31, 2023 and in our periodic reports and other documents filed with and/or furnished to the SEC from time to time.
+3
+
+
+TABLE OF CONTENTS
+ITEM 1. FINANCIAL STATEMENTS
+
+5
+
+ITEM 2. OPERATING AND FINANCIAL REVIEW, TREND INFORMATION
+
+38
+
+ITEM 3. LIQUIDITY AND CAPITAL RESOURCES
+
+48
+
+ITEM 4. OTHER MATTERS
+
+50
+
+ITEM 5. EXHIBITS
+
+50
+
+SIGNATURES
+
+51
+
+EXHIBIT 99.1: REVIEW REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+4
+
+
+ITEM 1. FINANCIAL STATEMENTS
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+UNAUDITED CONDENSED CONSOLIDATED INTERIM STATEMENTS OF FINANCIAL POSITION
+(in millions, except share and per share data)
+
+Particulars
+
+Note
+
+ASSETS
+Current assets
+Cash and cash equivalents
+Other investments
+Trade and other receivables
+Inventories
+Derivative financial instruments
+Tax assets
+Other current assets
+Total current assets
+Non-current assets
+Property, plant and equipment
+Goodwill
+Other intangible assets
+Investment in equity accounted investees
+Other investments
+Deferred tax assets
+Other non-current assets
+Total non-current assets
+Total assets
+LIABILITIES AND EQUITY
+Current liabilities
+Trade and other payables
+Short-term borrowings
+Long-term borrowings, current portion
+Provisions
+Tax liabilities
+Derivative financial instruments
+Other current liabilities
+Total current liabilities
+Non-current liabilities
+Long-term borrowings
+Deferred tax liabilities
+Provisions
+Other non-current liabilities
+Total non-current liabilities
+Total liabilities
+Equity
+Share capital
+Treasury shares
+Share premium
+Share-based payment reserve
+Capital redemption reserve
+Debenture redemption reserve
+Special economic zone re-investment reserve
+Retained earnings
+Other components of equity
+Total equity
+Total liabilities and equity
+
+As of
+December 31, 2023
+
+March 31, 2023
+
+91
+782
+943
+731
+4
+35
+283
+2,867
+
+Rs.
+
+7,535
+65,015
+78,417
+60,796
+296
+2,906
+23,512
+238,477
+
+Rs.
+
+875
+52
+444
+51
+49
+131
+14
+1,615
+4,482
+
+Rs.
+
+72,795
+4,287
+36,905
+4,218
+4,115
+10,917
+1,128
+134,365
+372,842
+
+Rs.
+
+374
+148
+16
+64
+50
+4
+468
+1,125
+
+Rs.
+
+31,113
+12,343
+1,356
+5,333
+4,174
+312
+38,969
+93,600
+
+Rs.
+
+74
+12
+1
+50
+137
+1,262
+
+Rs.
+
+6,152
+989
+61
+4,190
+11,392
+104,992
+
+Rs.
+
+December 31, 2023
+Convenience translation
+(See Note 2(d))
+
+4
+5
+6
+7
+
+U.S.$
+
+8
+U.S.$
+9
+10
+11
+
+U.S.$
+
+5
+8
+U.S.$
+U.S.$
+
+U.S.$
+13
+13
+
+12
+U.S.$
+13
+
+U.S.$
+
+12
+U.S.$
+U.S.$
+14
+14
+
+U.S.$
+
+U.S.$
+U.S.$
+
+Rs.
+
+Rs.
+Rs.
+
+Rs.
+
+Rs.
+Rs.
+
+10 Rs.
+(12)
+129
+17
+2
+9
+3,030
+34
+3,220 Rs.
+4,482 Rs.
+
+Rs.
+
+Rs.
+Rs.
+
+Rs.
+
+66,462
+4,245
+30,849
+4,702
+660
+7,196
+800
+114,914
+321,854
+
+26,444
+7,390
+4,804
+5,454
+2,144
+137
+39,472
+85,845
+
+Rs.
+Rs.
+
+1,278
+833
+59
+2,848
+5,018
+90,863
+
+834 Rs.
+(1,012)
+10,722
+1,444
+173
+762
+252,078
+2,849
+267,850 Rs.
+372,842 Rs.
+
+833
+(1,269)
+9,688
+1,652
+173
+380
+886
+215,593
+3,055
+230,991
+321,854
+
+The accompanying notes form an integral part of these unaudited condensed consolidated interim financial statements.
+
+5
+
+5,779
+56,018
+72,485
+48,670
+1,232
+2,687
+20,069
+206,940
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+UNAUDITED CONDENSED CONSOLIDATED INTERIM INCOME STATEMENTS
+(in millions, except share and per share data)
+
+Particulars
+
+Note
+
+Revenues
+Cost of revenues
+Gross profit
+Selling, general and
+administrative expenses
+Research and development
+expenses
+Impairment of non-current
+assets
+Other (income)/expense, net
+Total operating expenses
+Results from operating
+activities (A)
+Finance income
+Finance expense
+Finance income/(expense),
+net (B)
+Share of profit of equity
+accounted investees, net of tax
+(C)
+Profit before tax [(A)+(B)+
+(C)]
+Tax expense, net
+Profit for the period
+Earnings per share:
+Basic earnings per share of
+Rs.5/- each
+Diluted earnings per share of
+Rs.5/- each
+
+15
+
+For the nine months
+ended December 31,
+2023
+
+2023
+Convenience
+translation
+(See Note 2(d))
+U.S.$
+2,504
+1,036
+1,468
+
+Rs.
+
+208,334
+86,210
+122,124
+
+For the three months
+ended December 31,
+2023
+2022
+
+2022
+
+Rs.
+
+182,911
+79,565
+103,346
+
+Rs.
+
+72,148
+29,945
+42,203
+
+Rs.
+
+67,700
+27,607
+40,093
+
+682
+
+56,725
+
+50,034
+
+20,228
+
+17,981
+
+192
+
+15,996
+
+14,015
+
+5,565
+
+4,821
+
+2
+(43)
+834
+
+176
+(3,543)
+69,354
+
+159
+(5,626)
+58,582
+
+110
+(967)
+24,936
+
+134
+732
+23,668
+
+634
+49
+(13)
+
+52,770
+4,090
+(1,118)
+
+44,764
+3,128
+(1,074)
+
+17,267
+1,357
+(394)
+
+16,425
+279
+(418)
+
+36
+
+2,972
+
+2,054
+
+963
+
+(139)
+
+1
+
+112
+
+294
+
+27
+
+60
+
+U.S.$
+
+671
+159
+512
+
+Rs.
+
+55,854
+13,240
+42,614
+
+Rs.
+
+47,112
+11,637
+35,475
+
+Rs.
+
+18,257
+4,468
+13,789
+
+Rs.
+
+16,346
+3,875
+12,471
+
+U.S.$
+
+3.08
+
+Rs.
+
+256.17
+
+Rs.
+
+213.69
+
+Rs.
+
+82.81
+
+Rs.
+
+75.09
+
+U.S.$
+
+3.07
+
+Rs.
+
+255.68
+
+Rs.
+
+213.24
+
+Rs.
+
+82.68
+
+Rs.
+
+74.95
+
+16
+
+17
+17
+
+18
+
+The accompanying notes form an integral part of these unaudited condensed consolidated interim financial statements.
+6
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+UNAUDITED CONDENSED CONSOLIDATED INTERIM STATEMENTS OF COMPREHENSIVE INCOME
+(in millions, except share and per share data)
+
+Particulars
+
+For the nine months
+ended December 31,
+2023
+
+2023
+Convenience
+translation
+(See Note 2(d))
+U.S.$
+512
+
+Profit for the period
+Other comprehensive income/(loss)
+Items that will not be reclassified subsequently
+to the consolidated income statement:
+Changes in the fair value of financial
+instruments
+U.S.$
+Tax impact on above items
+Total of items that will not be reclassified
+subsequently to the consolidated income
+statement
+U.S.$
+Items that will be reclassified subsequently to
+the consolidated income statement:
+Changes in the fair value of financial
+instruments
+U.S.$
+Foreign currency translation adjustments
+Effective portion of changes in fair value of cash
+flow hedges, net
+Tax impact on above items
+Total of items that will be reclassified
+subsequently to the consolidated income
+statement
+U.S.$
+Other comprehensive income/(loss) for the
+period, net of tax
+U.S.$
+Total comprehensive income for the period
+U.S.$
+
+For the three months
+ended December 31,
+2023
+2022
+
+2022
+
+Rs.
+
+42,614
+
+Rs.
+
+0
+-
+
+Rs.
+
+24
+-
+
+0
+
+Rs.
+
+24
+
+0
+-
+
+Rs.
+
+35,475
+
+Rs.
+
+13,789
+
+Rs.
+
+12,471
+
+Rs.
+
+(734) Rs.
+(57)
+
+140
+-
+
+Rs.
+
+(60)
+(57)
+
+Rs.
+
+(791) Rs.
+
+140
+
+Rs.
+
+(117)
+
+4 Rs.
+(9)
+
+(9) Rs.
+1,147
+
+4
+1,040
+
+Rs.
+
+(7)
+804
+
+(2,269)
+649
+
+(395)
+78
+
+(3)
+1
+
+(279)
+69
+
+1,302
+(599)
+
+(3) Rs.
+
+(215) Rs.
+
+(482) Rs.
+
+727
+
+Rs.
+
+1,500
+
+(2) Rs.
+510 Rs.
+
+(191) Rs.
+42,423 Rs.
+
+(1,273) Rs.
+34,202 Rs.
+
+867
+14,656
+
+Rs.
+Rs.
+
+1,383
+13,854
+
+The accompanying notes form an integral part of these unaudited condensed consolidated interim financial statements.
+
+7
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+UNAUDITED CONDENSED CONSOLIDATED INTERIM STATEMENTS OF CHANGES IN EQUITY
+(in millions, except share and per share data)
+
+Balance as of
+April 1, 2023
+(A)
+Rs.
+Profit for the
+period
+Net change in
+fair value of
+equity and debt
+instruments
+Foreign currency
+translation
+adjustments
+Effective portion
+of changes in fair
+value of cash
+flow hedges, net
+of tax benefit of
+Rs.69
+Total
+comprehensive
+income (B)
+Rs.
+Issue of equity
+shares on
+exercise of
+options
+Share-based
+payment expense
+Dividend paid
+Total
+transactions (C) Rs.
+Transfer from
+special economic
+zone reinvestment
+reserve on
+utilization
+Rs.
+Transfer from
+debenture
+redemption
+reserve
+Total transfers
+(D)
+Rs.
+Balance as of
+December 31,
+2023 [(A)+(B)+
+(C)+(D)]
+Rs.
+Convenience
+translation (See
+note 2(d))
+U.S.$
+
+Balance as of
+April 1, 2022
+(A)
+Rs.
+Profit for the
+period
+Net change in
+fair value of
+equity and debt
+instruments
+Foreign currency
+translation
+adjustments, net
+of tax expense of
+Rs.48
+Effective portion
+of changes in fair
+value of cash
+flow hedges, net
+of tax benefit of
+Rs.697
+Actuarial loss on
+postemployment
+benefit
+obligations, net
+of tax expense of
+Rs.57
+Total
+comprehensive
+income (B)
+Rs.
+Issue of equity
+shares on
+exercise of
+options
+Share-based
+payment expense
+Dividend paid
+Total
+transactions (C) Rs.
+Transfer from
+special economic
+zone reinvestment
+reserve on
+utilization
+Rs.
+Total transfers
+(D)
+Rs.
+Balance as of
+December 31,
+2022 [(A)+(B)+
+(C)+(D)]
+Rs.
+
+Share
+capital
+
+Share
+premium
+
+Treasury
+shares
+
+Sharebased
+payment
+reserve
+
+Fair value
+reserve(1)
+
+Foreign
+currency
+translation
+reserve
+
+Hedging
+reserve
+
+Capital
+redemption
+reserve
+
+Special
+economic
+zone reinvestment
+reserve(2)
+
+Debenture
+redemption
+reserve (3)
+
+Actuarial
+gains
+/(losses)
+
+833 Rs.
+
+9,688 Rs.
+
+(1,269) Rs.
+
+1,652 Rs.
+
+(2,425) Rs.
+
+5,733 Rs.
+
+284 Rs.
+
+173 Rs.
+
+886 Rs.
+
+380 Rs.
+
+(537) Rs.
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+13
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(9)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(210)
+
+-
+
+-
+
+-
+
+-
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+13 Rs.
+
+(9) Rs.
+
+(210) Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+1
+
+1,034
+
+257
+
+(518)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+310
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1 Rs.
+
+1,034 Rs.
+
+257 Rs.
+
+(208) Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+(124) Rs.
+
+- Rs.
+
+- Rs.
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+834 Rs.
+
+10,722 Rs.
+
+(1,012) Rs.
+
+1,444 Rs.
+
+(2,412) Rs.
+
+5,724 Rs.
+
+74 Rs.
+
+173 Rs.
+
+10 U.S.$
+
+Share
+capital(4)
+
+129 U.S.$
+
+Share
+premium(4)
+
+(12) U.S.$
+
+Treasury
+shares(4)
+
+17 U.S.$
+
+Sharebased
+payment
+reserve
+
+(29) U.S.$
+
+Fair
+value
+reserve(1)
+
+69 U.S.$
+
+Foreign
+currency
+translation
+reserve
+
+1 U.S.$
+
+Hedging
+reserve
+
+2 U.S.$
+
+Capital
+redemption
+reserve
+
+-
+
+(380)
+
+-
+
+(124) Rs.
+
+(380) Rs.
+
+- Rs.
+
+762 Rs.
+
+- Rs.
+
+(537) Rs.
+
+9 U.S.$
+Special
+economic
+zone reinvestment
+reserve(2)
+
+- U.S.$
+
+Debenture
+redemption
+reserve (3)
+
+(6) U.S.
+
+Actuarial
+gains
+/(losses)
+
+832 Rs.
+
+9,280 Rs.
+
+(1,601) Rs.
+
+1,628 Rs.
+
+(1,701) Rs.
+
+4,835 Rs.
+
+835 Rs.
+
+173 Rs.
+
+755 Rs.
+
+304 Rs.
+
+(525) Rs.
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(743)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1,099
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(1,572)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(57)
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+(743) Rs.
+
+1,099 Rs.
+
+(1,572) Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+(57) Rs.
+
+1
+
+344
+
+156
+
+(354)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+376
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+1 Rs.
+
+344 Rs.
+
+156 Rs.
+
+22 Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+(506) Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+- Rs.
+
+(506) Rs.
+
+- Rs.
+
+- Rs.
+
+833 Rs.
+
+9,624 Rs.
+
+(1,445) Rs.
+
+1,650 Rs.
+
+(2,444) Rs.
+
+5,934 Rs.
+
+(737) Rs.
+
+173 Rs.
+
+249 Rs.
+
+304 Rs.
+
+(582) Rs.
+
+(1) Represents mark to market gain or loss on financial assets classified as fair value through other comprehensive income (“FVTOCI”). Depending on the
+
+(2)
+
+(3)
+
+(4)
+(5)
+
+category and type of the financial asset, the mark to market gain or loss is either reclassified to the income statement or to retained earnings upon
+disposal of the investment.
+The Company has created a Special Economic Zone (“SEZ”) Reinvestment Reserve out of profits of its eligible SEZ Units in accordance with the terms
+of Section 10AA(1) of the Indian Income Tax Act, 1961. The amount in the reserve is to be utilized by the Company to acquire plant and machinery in
+accordance with Section 10AA(2) of such Act and on utilization such amount would be transferred to retained earnings.
+The Company has created a Debenture Redemption Reserve out of profits of its subsidiary Aurigene Pharmaceutical Services Limited that issued
+debentures in accordance with the terms of Section 18(7)(iv) and 18(7)(v) AA(1) of the Companies (Share Capital and Debentures) Rules, 2014. This
+reserve is to be utilized by the Company for redemption of debentures. During the three months ended June 30, 2023, upon redemption of debentures
+the Company has recognized the same as a transfer from the Debenture Redemption Reserve to Retained earnings.
+Refer to Note 25 of these unaudited condensed consolidated interim financial statements “Merger of Dr. Reddy’s Holdings Limited into Dr. Reddy’s
+Laboratories Limited”.
+Represents gain on disposal of equity instrument classified as FVTOCI instrument re-classified to retained earnings.
+
+
+The accompanying notes form an integral part of these unaudited condensed consolidated interim financial statements.
+8
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+UNAUDITED CONDENSED CONSOLIDATED INTERIM STATEMENTS OF CASH FLOWS
+(in millions, except share and per share data)
+For the nine months ended December 31,
+2023
+2023
+2022
+Convenience
+translation (See
+Note 2(d))
+
+Particulars
+
+Cash flows from/(used in) operating activities:
+Profit for the period
+Adjustments for:
+Tax expense, net
+Fair value changes and profit on sale of financial instruments measured at FVTPL, net
+Depreciation and amortization
+Impairment of non-current assets
+Allowance for credit losses
+(Gain)/loss on sale or de-recognition of non-current assets, net (Refer to Note 16)
+Share of profit of equity accounted investees, net of tax
+Inventories write-down
+Foreign exchange gain, net
+Interest (income)/expense, net
+Dividend income
+Equity settled share-based payment expense
+Changes in operating assets and liabilities:
+Trade and other receivables
+Inventories
+Trade and other payables
+Other assets and other liabilities, net
+Cash generated from operations
+Income tax paid, net
+Net cash from operating activities
+Cash flows from/(used in) investing activities:
+Expenditures on property, plant and equipment
+Proceeds from sale of property, plant and equipment
+Expenditures on other intangible assets
+Proceeds from sale of other intangible assets
+Investments in associates
+Purchase of other investments
+Proceeds from sale of other investments
+Dividend received from equity accounted investees
+Interest and dividend received
+Net cash used in investing activities
+Cash flows from/(used in) financing activities:
+Proceeds from issuance of equity shares (including treasury shares)
+Proceeds/(repayment) of short-term borrowings, net
+Repayment of long term borrowings
+Proceeds from long term borrowings
+Payment of principal portion of lease liabilities
+Dividend paid
+Interest paid
+Net cash used in financing activities
+Net increase/(decrease) in cash and cash equivalents
+Effect of exchange rate changes on cash and cash equivalents
+Cash and cash equivalents at the beginning of the period
+Cash and cash equivalents at the end of the period (Refer to Note 4 for details)
+
+U.S.$
+
+512
+
+Rs.
+
+42,614
+
+Rs.
+
+159
+(28)
+134
+2
+3
+(11)
+(1)
+29
+(5)
+(6)
+4
+
+13,240
+(2,367)
+11,128
+176
+264
+(916)
+(112)
+2,417
+(395)
+(513)
+310
+
+11,637
+(323)
+9,447
+159
+106
+68
+(294)
+4,092
+(475)
+368
+-*
+376
+
+U.S.$
+
+(74)
+(175)
+60
+(20)
+582
+(174)
+408 Rs.
+
+(6,137)
+(14,543)
+4,958
+(1,698)
+48,426
+(14,513)
+33,913 Rs.
+
+(8,238)
+(2,533)
+407
+(4,060)
+46,212
+(7,016)
+39,196
+
+U.S.$
+
+(134)
+12
+(120)
+0
+0
+(1,264)
+1,142
+5
+11
+(348) Rs.
+
+(11,159)
+1,011
+(9,993)
+21
+(12)
+(105,174)
+95,018
+445
+910
+(28,933) Rs.
+
+(8,741)
+56
+(6,377)
+(87,707)
+76,614
+555
+(25,600)
+
+9
+62
+(46)
+46
+(11)
+(80)
+(19)
+(39) Rs.
+21
+0
+69
+91 Rs.
+
+774
+5,118
+(3,800)
+3,800
+(881)
+(6,648)
+(1,593)
+(3,230) Rs.
+1,750
+6
+5,779
+7,535 Rs.
+
+147
+(15,569)
+(698)
+(4,979)
+(1,464)
+(22,563)
+(8,967)
+374
+14,852
+6,259
+
+U.S.$
+
+U.S.$
+
+* Rounded to the nearest million.
+The accompanying notes form an integral part of these unaudited condensed consolidated interim financial statements.
+
+9
+
+35,475
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+NOTES TO THE UNAUDITED CONDENSED CONSOLIDATED INTERIM FINANCIAL STATEMENTS
+(in millions, except share and per share data and where otherwise stated)
+1.
+
+Reporting entity
+
+Dr. Reddy’s Laboratories Limited (the “parent company”), together with its subsidiaries, joint ventures and associate (collectively, the “Company”), is a
+leading India-based pharmaceutical company headquartered and having its registered office in Hyderabad, Telangana, India. The Company offers a portfolio
+of products and services including active pharmaceutical ingredients (“APIs”), generics, branded generics, biosimilars, over the counter (“OTC”) products
+and pharmaceutical services.
+The Company’s principal research and development facilities are located in the states of Telangana and Andhra Pradesh in India, Cambridge in the
+United Kingdom; its principal manufacturing facilities are located in the states of Telangana, Andhra Pradesh and Himachal Pradesh in India, CuernavacaCuautla in Mexico and Mirfield in the United Kingdom; and its principal markets are in India, Russia, the United States, and Germany. The Company’s
+shares trade on the Bombay Stock Exchange, the National Stock Exchange, the NSE IFSC Limited in India and on the New York Stock Exchange in the
+United States.
+2.
+
+Basis of preparation of financial statements
+
+a) Statement of compliance
+These unaudited condensed consolidated interim financial statements (hereinafter referred to as the “interim financial statements”) are prepared in
+accordance with IAS 34, “Interim Financial Reporting” as issued by the International Accounting Standards Board (“IASB”). They do not include all of the
+information required for a complete set of annual financial statements and should be read in conjunction with the audited consolidated financial statements
+and related notes included in the Company’s Annual Report on Form 20-F for the fiscal year ended March 31, 2023. These interim financial statements were
+authorized for issuance by the Company’s Board of Directors on January 30, 2024.
+b) Accounting policy information
+The accounting policies applied by the Company in these interim financial statements are the same as those applied by the Company in its audited
+consolidated financial statements as of and for the year ended March 31, 2023 contained in the Company’s Annual Report on Form 20-F.
+Recent accounting pronouncements
+New Standards effective as on April 1, 2023
+Amendments to IAS 12, “Income Taxes” regarding assets and liabilities arising from a single transaction
+In May 2021, the IASB issued amendments to IAS 12, which narrow the scope of the initial recognition exception under IAS 12, so that it no longer
+applies to transactions that give rise to equal taxable and deductible temporary differences. The amendment will typically apply to transactions such as
+leases, for the lessee and decommissioning obligations.
+Accordingly, paragraphs 15 and 24 of IAS 12 were amended to include an additional condition where the initial recognition exemption is not applied.
+According to the amended guidance, a temporary difference that arises on initial recognition of an asset or liability is not subject to the initial recognition
+exemption if that transaction gave rise to equal taxable and deductible temporary differences and companies are required to recognize deferred tax on such
+transactions.
+These amendments are effective for annual reporting periods beginning on or after January 1, 2023. The amendment should be applied from the
+beginning of the earliest comparative period presented, with any cumulative effect recognized as an adjustment to retained earnings or other components of
+equity at that date. Accordingly, the Company implemented these amendments with effect from April 1, 2022.
+Prior to these amendments, the Company had recognized deferred tax on leases under the net approach for classification in the unaudited condensed
+consolidated statement of financial position.
+The adoption of these amendments did not have any material impact on these interim financial statements.
+10
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+NOTES TO THE UNAUDITED CONDENSED CONSOLIDATED INTERIM FINANCIAL STATEMENTS
+(in millions, except share and per share data and where otherwise stated)
+2.
+
+Basis of preparation of financial statements (continued)
+
+b) Accounting policy information (continued)
+Amendments to IAS 12 “Income Taxes”
+In May 2023, the IASB issued “International Tax Reform—Pillar Two Model Rules (Amendments to IAS 12)”, which amended IAS 12, “Income
+Taxes” to include affects arising from tax law enacted or substantively enacted to implement the Pillar Two model rules published by the Organization for
+Economic Co-operation and Development (“OECD”). The amendments give companies temporary relief from accounting for tax impacts arising from the
+OECD international tax reform. The amendments introduced:
+i.
+
+a temporary exception to the requirements to recognize and disclose information about tax impacts related to Pillar Two model rules; and
+
+ii. targeted disclosure requirements for affected entities.
+Companies can benefit from the temporary exception immediately but are required to provide the disclosures for annual reporting periods beginning on
+or after January 1, 2023. However, these disclosures are not required for any interim period ending on or before December 31, 2023.
+The Company believes that the potential impact of the amendments to IAS 12 Pillar Two Model Rules will depend on the adoption of Pillar Two
+models by the respective countries and any amendments made to their respective tax laws.
+Several other amendments and interpretations apply for the first time in the fiscal year ending March 31, 2024, but do not have any significant impact
+on these interim financial statements.
+c)
+
+Basis of measurement
+
+These interim financial statements have been prepared on the historical cost convention and on an accrual basis, except for the following material items
+in the statements of financial position:
+·
+
+derivative financial instruments are measured at fair value;
+
+·
+
+financial assets are measured either at fair value or at amortized cost, depending on the classification;
+
+·
+
+employee defined benefit assets/(liabilities) are recognized as the net total of the fair value of plan assets, adjusted for actuarial gains/(losses) and
+the present value of the defined benefit obligation;
+
+·
+
+long-term borrowings are measured at amortized cost using the effective interest rate method;
+
+·
+
+share-based payments are measured at fair value;
+
+·
+
+investments in joint ventures are accounted for using the equity method;
+
+·
+
+assets held for sale are measured at fair value;
+
+·
+
+assets acquired and liabilities assumed as part of business combinations are measured at fair value;
+
+·
+
+contingent consideration arising out of business combination are measured at fair value; and
+
+·
+
+right-of-use the assets are recognized at the present value of lease payments that are not paid at that date. This amount is adjusted for any lease
+payments made at or before the commencement date, lease incentives received and initial direct costs, incurred, if any.
+
+d) Convenience translation
+These interim financial statements have been prepared in Indian rupees. Solely for the convenience of the reader, these interim financial statements as of
+and for the nine months ended December 31, 2023 have been translated into U.S. dollars at the certified foreign exchange rate of U.S.$1.00 = Rs.83.19, as
+published by the Federal Reserve Board of Governors on December 29, 2023. No representation is made that the Indian rupee amounts have been, could
+have been or could be converted into U.S. dollars at such a rate or any other rate. Such convenience translation is not subject to review by the Company’s
+independent registered public accounting firm.
+e)
+
+Use of estimates and judgments
+
+The preparation of interim financial statements in conformity with International Financial Reporting Standards (“IFRS”) requires management to make
+judgments, estimates and assumptions that affect the application of accounting policies and the reported amounts of assets, liabilities, income and expenses.
+Actual results may differ from these estimates. In preparing these interim financial statements, the judgments made by management in applying the
+Company’s accounting policies and the key sources of estimation uncertainty were the same as those that applied to the audited consolidated financial
+statements as of and for the year ended March 31, 2023.
+11
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+NOTES TO THE UNAUDITED CONDENSED CONSOLIDATED INTERIM FINANCIAL STATEMENTS
+(in millions, except share and per share data and where otherwise stated)
+3.
+
+Segment reporting
+
+The Chief Operating Decision Maker (“CODM”) evaluates the Company’s performance and allocates resources based on an analysis of various
+performance indicators by operating segments. The CODM reviews revenue and gross profit as the performance indicator for all of the operating segments,
+and does not review the total assets and liabilities of an operating segment. The Company’s Chief Executive Officer (“CEO”) is currently the CODM of the
+Company. The CEO assumed the authority and responsibility for making decisions about resources to be allocated to various segments and assessing their
+performance.
+The Company’s reportable operating segments are as follows:
+·
+
+Global Generics;
+
+·
+
+Pharmaceutical Services and Active Ingredients (“PSAI”); and
+
+·
+
+Others*.
+
+Global Generics. This segment consists of the Company’s business of manufacturing and marketing prescription and over-the-counter finished
+pharmaceutical products ready for consumption by the patient, marketed under a brand name (branded formulations) or as generic finished dosages with
+therapeutic equivalence to branded formulations (generics). This segment includes the operations of the Company’s biologics business.
+Pharmaceutical Services and Active Ingredients. This segment primarily consists of the Company’s business of manufacturing and marketing active
+pharmaceutical ingredients and intermediates, also known as “API”, which are the principal ingredients for finished pharmaceutical products. Active
+pharmaceutical ingredients and intermediates become finished pharmaceutical products when the dosages are fixed in a form ready for human consumption
+such as a tablet, capsule or liquid using additional inactive ingredients. The Company also serves its customers with incremental value added products,
+including semi-finished and finished formulations, which are included in this segment. This segment also includes the Company’s pharmaceutical services
+business, which provides contract research services and manufactures and sells active pharmaceutical ingredients in accordance with the specific customer
+requirements.
+Others.* This segment consists of the Company’s other business operations which includes its wholly-owned subsidiaries, Aurigene Oncology Limited
+(“AOL”) (formerly Aurigene Discovery Technologies Limited) and SVAAS Wellness Limited (“SVAAS”), and the Company’s Proprietary Products
+business. AOL is a discovery stage biotechnology company developing novel and best-in-class therapies in the fields of oncology and inflammation. AOL
+works with established pharmaceutical and biotechnology companies through customized models of drug-discovery collaborations. SVAAS is in the
+business of providing digital healthcare and information technology enabled business support services. The Proprietary Products business focuses on the
+research and development of differentiated formulations and is expected to earn revenues arising out of monetization of such assets and subsequent
+royalties, if any.
+*As the revenues and gross profits of the former Proprietary Products segment were considerably lower than the quantitative thresholds mentioned in
+
+IFRS 8, “Operating Segments”, the Company determined that the Proprietary Products segment no longer qualified to be a reportable segment and
+consequently, effective April 1, 2022, the Company included the financial information relating to its former Proprietary Products segment in “Others”.
+The measurement of each segment’s revenues, expenses and assets is consistent with the accounting policies that are used in preparation of the
+Company’s consolidated financial statements.
+12
+
+
+DR. REDDY’S LABORATORIES LIMITED AND SUBSIDIARIES
+NOTES TO THE UNAUDITED CONDENSED CONSOLIDATED INTERIM FINANCIAL STATEMENTS
+(in millions, except share and per share data and where otherwise stated)
+3.
+
+Segment reporting (continued)
+
+Information about segments:
+Segments
+Revenues(1)
+
+For the nine months ended December 31, 2023
+Global Generics
+
+Rs.
+Gross profit
+Rs.
+Selling, general and
+administrative expenses
+Research and development
+expenses
+Impairment of non-current assets
+Other income, net
+Results from operating
+activities
+Finance income, net
+Share of profit of equity
+accounted investees, net of tax
+Profit before tax
+Tax expense
+Profit for the period
+Information about segments:
+Segments
+
+PSAI
+
+Others(2)
+
+184,262 Rs. 21,582 Rs.
+116,335 Rs. 4,569 Rs.
+
+Total
+
+2,490 Rs. 208,334
+1,220 Rs. 122,124
+
+For the nine months ended December 31, 2022
+Global Generics
+Rs.
+Rs.
+
+Rs. 7,839
+Rs. 2,306
+
+Rs.
+Rs.
+
+Others(2)
+
+159,511 Rs. 21,282 Rs.
+99,221 Rs. 2,752 Rs.
+
+Total
+
+2,118 Rs. 182,911
+1,373 Rs. 103,346
+
+56,725
+
+50,034
+
+15,996
+176
+(3,543)
+
+14,015
+159
+(5,626)
+
+Rs. 52,770
+2,972
+
+Rs. 44,764
+2,054
+
+112
+Rs. 55,854
+13,240
+Rs. 42,614
+
+294
+Rs. 47,112
+11,637
+Rs. 35,475
+
+For the three months ended December 31, 2023
+Global
+Generics
+PSAI
+Others(2)
+Total
+
+Revenues(1)
+Rs. 63,095
+Gross profit
+Rs. 39,075
+Selling, general and administrative expenses
+Research and development expenses
+Impairment of non-current assets
+Other (income)/expense, net
+Results from operating activities
+Finance income/(expense), net
+Share of profit of equity accounted investees,
+net of tax
+Profit before tax
+Tax expense
+Profit for the period
+
+PSAI
+
+1,214
+822
+
+For the three months ended December 31, 2022
+Global
+Generics
+PSAI
+Others(2)
+Total
+
+Rs. 72,148 Rs. 59,241
+Rs. 42,203 Rs. 38,255
+20,228
+5,565
+110
+(967)
+Rs. 17,267
+963
+27
+Rs. 18,257
+4,468
+Rs. 13,789
+
+Rs. 7,758
+Rs. 1,409
+
+Rs.
+Rs.
+
+701
+429
+
+Rs. 67,700
+Rs. 40,093
+17,981
+4,821
+134
+732
+Rs. 16,425
+(139)
+60
+Rs. 16,346
+3,875
+Rs. 12,471
+
+(1) Revenues for the nine months ended December 31, 2023 and 2022 do not include inter-segment revenues from the PSAI segment to the Global
+
+Generics segment, which amount to Rs.7,403 and Rs.4,975, respectively and from the PSAI segment to the Others segment, which amount to Rs.69 and
+Rs.128, respectively. Revenues for the three months ended December 31, 2023 and 2022 do not include inter-segment revenues from the PSAI segment
+to the Global Generics segment, which amount to Rs.2,537 and Rs.2,348, respectively and from the PSAI segment to the Others segment, which
+amount to Rs.14 and Rs.36, respectively.
+(2) As the revenues and gross profits of the Proprietary Products segment are considerably lower than the quantitative thresholds mentioned in IFRS 8,
+
+“Operating Segments”, the Company believes that Proprietary Products segment no longer qualifies to be a reportable segment and consequently,
+effective April 1, 2022, the Company included the financial information relating to the Proprietary Products segment in “Others”. The corresponding
+information relating to Proprietary Products segment for earlier periods has been restated to reflect the aforementioned change.
+13
+
+

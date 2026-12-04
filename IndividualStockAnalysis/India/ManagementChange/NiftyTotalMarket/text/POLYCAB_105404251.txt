@@ -1,0 +1,2333 @@
+POLYCAB INDIA LIMITED
+Polycab House, 771 Mogul Lane, Mahim (W), Mumbai – 400016
+CIN: L31300GJ1996PLC114183
+Tel : +91 22 2432 7070-74 Fax : +91 22 2432 7075
+Email: shares@polycab.com Website: www.polycab.com
+
+Date: 19th January 2023
+To
+Department of Corporate Services
+BSE Limited
+Phiroze Jeejeebhoy Towers, Dalal Street
+Mumbai – 400 001
+
+To
+Listing Department
+National Stock Exchange of India Limited
+C-1, G-Block, Bandra-Kurla Complex
+Bandra (E), Mumbai – 400 051
+
+Scrip Code: 542652 Scrip Symbol: Polycab
+ISIN:- INE455K01017
+Dear Sir / Madam
+Sub: Unaudited Interim Condensed (Standalone and Consolidated) Financial Statements for
+the quarter and nine months ended 31st December 2022
+With reference to the captioned subject, please find enclosed herewith the Unaudited Interim
+Condensed (Standalone and Consolidated) Financial Statements of the Company, along with Limited
+Review Reports for the quarter and nine months ended 31st December 2022 as approved by the Board
+of Directors at its Meeting held today i.e.19th January 2023.
+Kindly take the same on your record.
+
+Thanking you
+Yours Faithfully
+For Polycab India Limited
+MANITA
+CARMEN ALBERT
+GONSALVES
+
+Digitally signed by MANITA CARMEN ALBERT
+GONSALVES
+DN: c=IN, o=Personal, title=9350,
+pseudonym=eeabefe7dcd29bcd710c66132945
+b606726f3dc91bc9e11e89b71e80f4d3dc79,
+postalCode=400104, st=Maharashtra,
+serialNumber=e9923616fb581748338360a9dcc
+a7ddbef53792338962e492591c02f91606f5f,
+cn=MANITA CARMEN ALBERT GONSALVES
+Date: 2023.01.19 16:16:16 +05'30'
+
+________________________
+Manita Carmen A Gonsalves
+Company Secretary & Head Legal
+Membership No.: A18321
+Address: Polycab House, 771, Mogul Lane
+Mahim (West), Mumbai - 400 016
+
+Registered Office:
+Unit No.4, Plot No.105, Halol Vadodara Road
+Village Nurpura, Taluka Halol, Panchamahal, Gujarat-389350
+Tel : 2676- 227600 / 227700
+
+
+Unaudited Interim Condensed Consolidated
+Financial Statement
+31 December 2022
+
+
+a
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Financial Statements for the nine months period ended 31 December 2022
+Index
+Auditors' Review Report
+Balance Sheet
+Statement of Profit and Loss
+Statement of Changes in Equity
+Statement of Cash Flows
+Overview and notes to the financial statements
+A Overview
+1
+Corporate Information
+2A Basis of preparation
+2B Use of estimates and judgements
+2C Accounting policies
+2D Recent pronouncement
+B
+
+Notes to financial statements
+3 Property, plant and equipment
+4 Right of use assets
+5 Other intangible assets
+6 Investment
+7 Cash and cash equivalents
+8 Inventories
+9 Borrowings
+10 Trade payables
+11 Revenue from operations
+12 Other income
+13 Finance cost
+14 Other expenses
+15 Earnings per share
+16 Discontinued Operations
+17 Contingent liabilities and commitments
+18 Related party disclosure
+19 Segment Reporting
+20 Financial Instruments and Fair Value Measurement
+21 Financial Risk Management Objectives And Policies
+22 Hedging activity and derivatives
+23 Events after the reporting period
+24 Dividend
+25 Others
+
+Page No.
+1
+3
+4
+6
+7
+
+9
+9
+9
+9
+9
+
+10
+11
+11
+12
+12
+12
+12
+13
+14
+14
+15
+15
+15
+17
+18
+18
+20
+22
+23
+26
+27
+27
+27
+
+
+1
+
+
+2
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Balance Sheet as at 31 December 2022
+
+Notes
+
+(₹ million)
+As at
+31 Mar 22
+(Audited)
+
+As at
+31 Dec 22
+(Unaudited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right of use assets
+Other intangible assets
+Goodwill
+Investment accounted for using the equity method
+Financial assets
+(a) Trade receivables
+(b) Other financial assets
+Non-current tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+
+3
+3
+4
+5
+
+16,182.61
+5,177.91
+381.63
+162.51
+46.22
+63.71
+
+16,170.25
+3,754.50
+351.36
+183.40
+46.22
+92.63
+
+300.11
+52.85
+293.83
+0.09
+1,267.02
+23,928.50
+
+799.31
+166.52
+479.46
+0.09
+663.96
+22,707.70
+
+8
+
+26,058.50
+
+21,996.47
+
+6B
+
+14,812.13
+9,770.99
+1,352.83
+3,989.30
+106.53
+562.69
+3,405.09
+60,058.06
+83,986.56
+
+7,640.51
+12,963.94
+1,216.91
+2,854.27
+126.80
+504.54
+4,107.92
+51,411.36
+74,119.06
+
+1,497.07
+60,600.98
+62,098.05
+337.02
+62,435.07
+
+1,494.43
+53,942.98
+55,437.41
+250.70
+55,688.11
+
+9A
+
+48.29
+269.30
+240.18
+315.32
+311.61
+1,184.70
+
+29.74
+244.76
+207.05
+264.27
+271.84
+1,017.66
+
+9B
+
+1,379.21
+112.21
+
+801.61
+105.37
+
+766.59
+14,236.41
+903.53
+2,634.49
+229.95
+104.40
+20,366.79
+83,986.56
+-
+
+588.24
+11,587.06
+686.10
+3,231.59
+253.80
+159.52
+17,413.29
+74,119.06
+0.000410
+
+6A
+
+Current assets
+Inventories
+Financial assets
+(a) Investments
+(b) Trade receivables
+(c) Cash and cash equivalents
+(d) Bank balance other than cash and cash equivalents
+(e) Loans
+(f) Other financial assets
+Other current assets
+
+7
+
+Total assets
+
+EQUITY AND LIABILITIES
+Equity
+(a) Equity share capital
+(b) Other equity
+Non-controlling interests
+Liabilities
+Non-current liabilities:
+Financial liabilities
+(a) Borrowings
+(b) Lease liabilities
+Other non-current liabilities
+Provisions
+Deferred tax liabilities (net)
+Current liabilities:
+Financial liabilities
+(a) Borrowings
+(b) Lease liabilities
+(c) Trade payables
+Total outstanding dues of micro enterprises and small enterprises
+Total outstanding dues of creditors other than micro enterprises and small enterprises
+(d) Other financial liabilities
+Other current liabilities
+Provisions
+Current tax liabilities (net)
+
+10
+
+Total equity and liabilities
+Corporate information and summary of significant accounting policies
+1&2
+Contingent liabilities and commitments
+17
+Other notes to accounts
+18 to 25
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+sd/Bhavesh Dhupelia
+Partner
+Membership No. 042070
+
+Place: Mumbai
+Date: 19 January 2023
+
+For and on behalf of the Board of Directors of
+Polycab India Limited
+CIN : L31300GJ1996PLC114183
+
+sd/Inder T. Jaisinghani
+Chairman & Managing Director
+DIN : 00309108
+
+sd/Nikhil R. Jaisinghani
+Whole Time Director
+DIN : 00742771
+
+sd/Bharat A. Jaisinghani
+Whole Time Director
+DIN : 00742995
+
+sd/Gandharv Tongia
+Executive Director & CFO
+DIN : 09038711
+
+Place: Mumbai
+Date: 19 January 2023
+
+sd/Manita Gonsalves
+Company Secretary
+Membership No. A18321
+
+3
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Statement of Profit & Loss for nine months period ended 31 December 2022
+(₹ million)
+Notes
+
+INCOME
+Revenue from operations
+Other income
+Total income
+EXPENSES
+Cost of materials consumed
+Purchases of stock-in-trade
+Changes in inventories of finished goods, stock-in-trade and work-in-progress
+Project bought outs and subcontracting cost
+Employee benefits expense
+Finance costs
+Depreciation and amortisation expense
+Other expenses
+Total expenses
+Profit before share of profit/(loss) of joint venture
+Share of profit/(loss) of joint venture (net of tax)
+Profit before tax
+Income tax expenses
+Current tax
+Adjustment of tax relating to earlier periods
+Deferred tax (credit)/charge
+Total tax expense
+Profit for the period from continuing operations
+Profit before tax from discontinued operations
+Gain on disposal of discontinued operations (refer note 6)
+Tax expense on discontinued operations
+Profit for the period from discontinued operations
+Profit for the period
+Other comprehensive income
+Items that will not be reclassified to profit or loss
+Re-measurement gains / (losses) on defined benefit plans
+Income tax relating to items that will not be reclassified to Profit or Loss
+Items that will be reclassified to profit or loss
+Exchange difference on translation of foreign operations
+Effective portion of gains/ (losses) on hedging instrument in cash flow hedges
+Income tax relating to items that will be reclassified to Profit or Loss
+Other comprehensive income for the period, net of tax
+Total comprehensive income for the period, net of tax
+Profit/(loss) from continuing operations for the period attributable to:
+Equity shareholders of parent company
+Non controlling interests
+
+11
+12
+
+13
+14
+
+16
+
+Profit/(loss) from discontinued operations for the period attributable to:
+Equity shareholders of parent company
+Non controlling interests
+Other comprehensive Income attributable to:
+Equity shareholders of parent company
+Non controlling interests
+Total comprehensive Income attributable to:
+Equity shareholders of parent company
+Non controlling interests
+
+Three months
+period ended
+31 Dec 22
+(Unaudited)
+
+Three months
+period ended
+31 Dec 21
+(Unaudited)
+
+Nine months
+period ended
+
+Nine months
+period ended
+
+31 Dec 22
+(Unaudited)
+
+31 Dec 21
+(Unaudited)
+Restated
+
+37,151.82
+396.80
+37,548.62
+
+33,719.96
+216.49
+33,936.45
+
+97,840.97
+818.11
+98,659.08
+
+82,337.79
+730.99
+83,068.78
+
+26,138.62
+1,004.13
+30.16
+430.50
+1,132.29
+92.62
+524.52
+3,377.73
+32,730.57
+4,818.05
+(8.07)
+4,809.98
+
+25,493.36
+2,394.90
+(2,036.91)
+243.68
+1,025.47
+78.15
+511.09
+2,982.52
+30,692.26
+3,244.19
+2.64
+3,246.83
+
+68,582.00
+4,010.31
+(792.88)
+952.44
+3,381.17
+315.97
+1,557.04
+9,282.18
+87,288.23
+11,370.85
+(28.92)
+11,341.93
+
+63,458.46
+5,123.93
+(5,625.70)
+807.98
+3,015.99
+226.75
+1,512.63
+7,668.55
+76,188.59
+6,880.19
+(21.82)
+6,858.37
+
+1,186.42
+1.88
+13.34
+1,201.64
+3,608.34
+3,608.34
+
+752.90
+0.43
+9.79
+763.12
+2,483.71
+102.26
+817.22
+(241.63)
+677.85
+3,161.56
+
+2,792.37
+1.88
+9.33
+2,803.58
+8,538.35
+8,538.35
+
+1,723.71
+(30.12)
+(34.16)
+1,659.43
+5,198.94
+136.03
+817.22
+(232.72)
+720.53
+5,919.47
+
+8.93
+(2.15)
+
+22.91
+(5.76)
+
+6.05
+(1.42)
+
+(24.78)
+6.23
+
+7.99
+158.13
+(39.80)
+133.10
+3,741.44
+
+0.25
+59.02
+(13.02)
+63.40
+3,224.96
+
+8.74
+115.35
+(29.03)
+99.69
+8,638.04
+
+(0.91)
+51.74
+(13.02)
+19.26
+5,938.73
+
+3,576.47
+31.87
+3,608.34
+
+2,467.24
+16.47
+2,483.71
+
+8,452.00
+86.35
+8,538.35
+
+5,143.70
+55.24
+5,198.94
+
+-
+
+677.85
+677.85
+
+-
+
+720.53
+720.53
+
+133.13
+(0.03)
+133.10
+
+63.36
+0.04
+63.40
+
+99.72
+(0.03)
+99.69
+
+19.22
+0.04
+19.26
+
+3,709.60
+31.84
+3,741.44
+
+3,208.45
+16.51
+3,224.96
+
+8,551.72
+86.32
+8,638.04
+
+5,883.45
+55.28
+5,938.73
+
+This page is intentionally left blank
+
+4
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Statement of Profit & Loss for nine months period ended 31 December 2022
+Notes
+
+Three months
+period ended
+31 Dec 22
+
+Earnings per share (not annualised)
+15
+Continuing Operations
+Basic (₹)
+23.89
+Diluted (₹)
+23.82
+Discontinuing Operations
+Basic (₹)
+Diluted (₹)
+Continuing Operations and Discontinuing Operations
+Basic (₹)
+23.89
+Diluted (₹)
+23.82
+Weighted average equity shares used in computing earnings per equity share
+Basic
+14,96,76,771
+Diluted
+15,01,75,360
+Corporate information and summary of significant accounting policies
+1&2
+Contingent liabilities and commitments
+17
+Other notes to accounts
+18 to 25
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+
+sd/Bhavesh Dhupelia
+Partner
+Membership No. 042070
+Place: Mumbai
+Date: 19 January 2023
+
+Three months
+period ended
+31 Dec 21
+
+Nine months
+period ended
+31 Dec 22
+
+Nine months
+period ended
+31 Dec 21
+Restated
+
+16.52
+16.50
+
+56.50
+56.32
+
+34.47
+34.32
+
+4.54
+4.53
+
+-
+
+4.83
+4.81
+
+21.06
+21.03
+
+56.50
+56.32
+
+39.30
+39.13
+
+14,93,45,969
+14,95,69,796
+
+14,95,97,609
+15,00,78,917
+
+14,92,21,215
+14,98,90,263
+
+For and on behalf of the Board of Directors of
+Polycab India Limited
+CIN : L31300GJ1996PLC114183
+
+sd/Inder T. Jaisinghani
+Chairman & Managing Director
+DIN : 00309108
+
+sd/Nikhil R. Jaisinghani
+Whole Time Director
+DIN : 00742771
+
+sd/Bharat A. Jaisinghani
+Whole Time Director
+DIN : 00742995
+
+sd/Gandharv Tongia
+Executive Director & CFO
+DIN : 09038711
+
+Place: Mumbai
+Date: 19 January 2023
+
+sd/Manita Gonsalves
+Company Secretary
+Membership No. A18321
+
+5
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Statement of Changes in Equity for nine months period ended 31 December 2022
+A) Equity Share Capital
+
+(₹ million)
+
+31 Dec 22
+1,494.43
+2.64
+1,497.07
+
+Balance at the beginning of the period
+Issue of equity shares on exercise of employee stock options
+Balance at the end of the period
+B) Other Equity
+
+31 Mar 22
+1,491.19
+3.24
+1,494.43
+(₹ million)
+
+Attributable to owners of the Company
+Items of Other comprehensive
+income
+
+Reserves & Surplus
+Share application
+money pending
+allotment
+
+As at 1 Apr 2021
+Profit after tax for the nine months period ended
+Profit after tax from discontinued operations for the nine months period ended
+Items of OCI for the nine months period ended, net of tax
+Re-measurement gains / (losses) on defined benefit plans
+Exchange difference on translation of foreign operations
+Designated cash flow hedges
+Share-based payments to employees
+Exercise of employee stock option
+Amount received on exercise of employee stock options
+Acquisition of non-controlling interest
+Transfer on account of employee stock options not exercised
+Issue of equity shares on exercise of employee stock options
+Final equity dividend
+As at 31 December 2021
+Profit after tax for the three months
+Profit after tax from discontinued operations for the three months
+Items of OCI for the three months, net of tax
+Re-measurement gains / (losses) on defined benefit plans
+Exchange difference on translation of foreign operations
+Effective portion of gains/ (losses) on hedging instrument in cash flow hedges
+Shares Issued during the period
+Share-based payments to employees
+Transfer on account of employee stock options not exercised
+Exercise of employee stock option
+Amount received on exercise of employee stock options
+Issue of equity shares on exercise of employee stock options
+As at 31 Mar 2022
+Profit after tax for the nine months period ended
+Items of OCI for the nine months period ended, net of tax
+Re-measurement gains / (losses) on defined benefit plans
+Exchange difference on translation of foreign operations
+Effective portion of gains/ (losses) on hedging instrument in cash flow hedges
+Final equity dividend
+Share-based payments to employees
+Exercise of employee stock option
+Amount received on exercise of employee stock options
+Issue of equity shares on exercise of employee stock options
+As at 31 Dec 2022
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+
+Securities
+Premium
+
+General
+Reserve
+
+ESOP
+outstanding
+
+Retained
+Earnings
+
+4.96
+-
+
+7,318.10
+-
+
+614.00
+-
+
+286.92
+-
+
+37,824.28
+5,143.70
+720.53
+
+87.93
+108.20
+
+195.47
+7,513.57
+-
+
+117.80
+(87.93)
+(0.41)
+316.38
+-
+
+(18.55)
+3.10
+
+(198.14)
+2.95
+-
+
+0.41
+614.41
+-
+
+22.29
+24.68
+(41.94)
+7.98
+-
+
+41.38
+7,554.95
+-
+
+0.59
+615.00
+-
+
+107.67
+111.24
+(209.02)
+17.87
+
+206.38
+7,761.33
+
+615.00
+
+Effective portion
+of Cash Flow
+Hedges
+
+Total
+attributable
+to owners
+of the
+Company
+
+Foreign
+Currency
+translation
+reserve
+
+Attributable to
+Non Controlling
+Interest
+
+Total Other
+Equity
+
+-
+
+(0.05)
+-
+
+46,048.21
+5,143.70
+720.53
+
+188.29
+55.28
+-
+
+46,236.50
+5,198.98
+720.53
+
+(1,491.60)
+42,181.46
+3,221.54
+-
+
+38.72
+38.72
+-
+
+(0.91)
+(0.96)
+-
+
+(18.55)
+(0.91)
+38.72
+117.80
+108.20
+3.10
+(2.67)
+(1,491.60)
+50,666.53
+3,221.54
+-
+
+(24.87)
+218.70
+31.79
+-
+
+(18.55)
+(0.91)
+38.72
+117.80
+108.20
+(21.77)
+(2.67)
+(1,491.60)
+50,885.23
+3,253.33
+-
+
+50.04
+(0.59)
+(22.29)
+343.54
+-
+
+30.29
+45,433.29
+8,452.00
+
+(38.29)
+0.43
+-
+
+(11.25)
+(12.21)
+-
+
+30.29
+(11.25)
+(38.29)
+50.04
+24.68
+(0.56)
+53,942.98
+8,452.00
+
+(0.04)
+0.25
+250.70
+86.35
+
+30.25
+(11.25)
+(38.29)
+0.25
+50.04
+24.68
+(0.56)
+54,193.68
+8,538.35
+
+92.20
+(107.67)
+328.07
+
+4.63
+(2,094.49)
+51,795.43
+
+86.32
+86.75
+
+8.74
+(3.47)
+
+4.63
+8.74
+86.32
+(2,094.49)
+92.20
+111.24
+(2.64)
+60,600.98
+
+(0.03)
+337.02
+
+4.60
+8.74
+86.32
+(2,094.49)
+92.20
+111.24
+(2.64)
+60,938.00
+
+For and on behalf of the Board of Directors of
+Polycab India Limited
+CIN : L31300GJ1996PLC114183
+
+sd/Bhavesh Dhupelia
+Partner
+Membership No.
+042070
+
+sd/Inder T. Jaisinghani
+Chairman & Managing Director
+DIN : 00309108
+
+sd/Nikhil R. Jaisinghani
+Whole Time Director
+DIN : 00742771
+
+sd/Bharat A. Jaisinghani
+Whole Time Director
+DIN : 00742995
+
+Place: Mumbai
+Date: 19 January 2023
+
+sd/Gandharv Tongia
+Executive Director & CFO
+DIN : 09038711
+
+Place: Mumbai
+Date: 19 January 2023
+
+sd/Manita Gonsalves
+Company Secretary
+Membership No. A18321
+
+6
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Statement of Cash Flows for nine months period ended 31
+December 2022
+Nine months
+period ended
+31 Dec 22
+
+(₹ million)
+Nine months
+period ended
+31 Dec 21
+Restated
+
+11,341.93
+-
+
+6,858.37
+953.25
+
+28.92
+1,557.04
+(103.33)
+(3.26)
+(197.64)
+(335.86)
+(49.87)
+315.97
+92.20
+(73.17)
+(2.13)
+(95.28)
+76.61
+7.75
+12,559.88
+
+21.82
+(817.22)
+1,512.63
+4.55
+(3.97)
+(202.07)
+(156.54)
+6.74
+
+3,837.44
+(4,062.03)
+(87.83)
+616.10
+2,797.56
+642.76
+(563.97)
+15,739.91
+(2,663.75)
+13,076.16
+
+1,574.52
+(7,379.17)
+(415.52)
+(2,031.74)
+1,620.08
+(720.24)
+(386.18)
+490.21
+(2,400.66)
+(1,910.45)
+
+(3,641.64)
+(13.59)
+203.21
+(67,257.24)
+60,471.35
+(3,439.68)
+2,422.77
+3.08
+17.19
+154.01
+(11,080.54)
+
+(2,500.63)
+(1.13)
+64.10
+(66,969.74)
+69,804.77
+(2,201.31)
+2,483.10
+(117.12)
+1,464.85
+10.50
+(0.94)
+(24.95)
+159.04
+2,170.54
+
+111.24
+(117.39)
+9.97
+
+108.20
+(131.48)
+(128.64)
+
+A. CASH FLOWS FROM OPERATING ACTIVITIES
+Profit before tax from Continued operations
+Profit before tax from discontinued operations
+Adjustments for:
+Share of loss of joint ventures
+Gain on disposal of discontinued operations
+Depreciation and amortisation expense (Includes discontinuing operations)
+(Gain)/Loss on disposal of property, plant and equipment
+Gain on termination of lease
+Interest income on financial assets
+Gain on redemption of investment
+Fair valuation MTM of investment
+Finance cost
+Employees share based payment expenses
+Gain on fair valuation of financial assets
+Liabilities / provisions no longer required written back
+Impairment allowance for trade receivable considered doubtful
+Unrealised foreign exchange (gain)/loss
+Sundry advances written-off
+Operating profit before working capital changes
+Movements in working capital:
+Decrease in trade receivables
+Increase in inventories (net)
+Increase in financial assets (including contract assets)
+Decrease/(Increase) in non-financial assets
+Decrease in trade payables
+Decrease/(Increase) in financial liabilities and provisions
+Increase in non-financial liabilities (including contract liabilities)
+Cash generated from operations
+Income tax paid (net of refunds)
+Net cash generated from/(used in) operating activities (A)
+B. CASH FLOWS FROM INVESTING ACTIVITIES
+Purchase of property, plant and equipment (including CWIP)
+Purchase of other intangible assets
+Proceeds from sale of property, plant and equipment
+Payments to acquire mutual funds
+Proceeds from sale of mutual funds
+Bank deposits placed
+Bank deposits matured
+Investment made in equity shares of subsidiaries
+Proceeds from /(payment on) sale of discontinued operations (net)
+Loan given to related parties
+Loan repaid by/(given to) employees
+Loan repaid by/(given to) supplier
+Interest received
+Net cash (used in)/generated from investing activities (B)
+C. CASH FLOWS FROM FINANCING ACTIVITIES
+Amount received on exercise of employee stock options
+Payment of principal portion of lease liabilities
+Repayment of long term borrowings
+
+This page is intentionally left blank
+
+7
+
+226.75
+
+111.12
+(26.37)
+(4.45)
+(236.23)
+(35.85)
+15.93
+8,228.46
+
+
+Polycab India Limited
+Unaudited Interim Condensed Consolidated Statement of Cash Flows for nine months period ended 31
+December 2022
+Nine months
+period ended
+31 Dec 22
+
+C. CASH FLOWS FROM FINANCING ACTIVITIES
+Proceeds/(Repayment) of short term borrowings
+Interest and other finance cost paid
+Payment of dividends
+Net cash used in financing activities (C)
+Net decrease in cash and cash equivalents (A+B+C)
+Cash and cash equivalents at the beginning of the period
+Cash and cash equivalents at end of the period (Refer below note (c))
+
+(₹ million)
+Nine months
+period ended
+31 Dec 21
+Restated
+
+162.26
+(260.86)
+(2,094.49)
+(2,189.27)
+(193.65)
+1,216.89
+1,023.24
+
+(27.08)
+(213.47)
+(1,491.60)
+(1,884.07)
+(1,623.98)
+2,377.19
+753.21
+
+461.72
+887.53
+3.58
+1,352.83
+(329.59)
+1,023.24
+
+732.13
+17.02
+1.88
+2.18
+753.21
+753.21
+
+Supplemental Information
+
+(a) Cash and cash equivalents comprises of
+Balances with banks
+In current accounts
+Deposits with original maturity of less than 3 months
+Cash in hand
+Cheques in hand
+Cash and cash equivalents
+Cash Credit from banks (Secured)
+Cash and cash equivalents in Cash Flow Statement
+
+1&2
+Corporate information and summary of significant accounting policies
+17
+Contingent liabilities and commitments
+18 to 25
+Other notes to accounts
+The accompanying notes are an integral part of the unaudited interim condensed consolidated financial statements.
+
+As per our report of even date
+For B S R & Co. LLP
+Chartered Accountants
+ICAI Firm Registration No. 101248W/W-100022
+sd/Bhavesh Dhupelia
+Partner
+Membership No. 042070
+Place: Mumbai
+Date: 19 January 2023
+
+For and on behalf of the Board of Directors of
+Polycab India Limited
+CIN : L31300GJ1996PLC114183
+
+sd/Inder T. Jaisinghani
+Chairman & Managing Director
+DIN : 00309108
+
+sd/Nikhil R. Jaisinghani
+Whole Time Director
+DIN : 00742771
+
+sd/Bharat A. Jaisinghani
+Whole Time Director
+DIN : 00742995
+
+sd/Gandharv Tongia
+Executive Director & CFO
+DIN : 09038711
+
+Place: Mumbai
+Date: 19 January 2023
+
+sd/Manita Gonsalves
+Company Secretary
+Membership No. A18321
+
+8
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the nine months period ended 31
+December 2022
+1. Corporate information
+Polycab India Limited (the “Company”) (CIN - L31300GJ1996PLC114183) was incorporated as ‘Polycab Wires Private Limited’ on 10
+January 1996 at Mumbai as a private limited company under the Companies Act, 1956. The Company became a deemed public limited
+company under Section 43A(1) of the Companies Act, 1956, and the word ‘private’ was struck off from the name of the Company with effect
+from 30 June 2000. Thereafter, the Company was converted into a private limited company under section 43A(2A) of the Companies Act,
+1956, and the word ‘private’ was added in the name of the Company with effect from 15 June 2001. Subsequently, the Company was
+converted into a public limited company, the word ‘private’ was struck off from the name of the Company and consequently, a fresh certificate
+of incorporation dated 29 August 2018 was issued by the Registrar of Companies, National Capital Territory of Delhi and Haryana (“ROC”),
+recording the change of the Company’s name to ‘Polycab Wires Limited’. Thereafter, the name of the Company was changed from ‘Polycab
+Wires Limited’ to ‘Polycab India Limited’, and a fresh certificate of incorporation dated 13 October 2018 was issued by the ROC. The
+Consolidated Financial Statements relates to Polycab India Limited (‘the Parent Company’) along with its subsidiaries and joint ventures
+(collectively referred to as ‘the Group’).
+The registered office of the Parent Company is Unit 4, Plot Number 105, Halol Vadodara Road, Village Nurpura, Taluka Halol, Panchmahal,
+Gujarat 389350.
+The Group is the largest manufacturer of Wires and Cables in India and fast growing player in the Fast Moving Electrical Goods (FMEG)
+space. The Group is also in the business of Engineering, Procurement and Construction (EPC) projects. The Group owns 25 manufacturing
+facilities, located across the states of Gujarat, Maharashtra, Uttarakhand, Tamil Nadu and U.T. Daman.
+
+2. Summary of significant accounting policies
+A)
+
+Basis of preparation
+These unaudited interim condensed consolidated financial statements for the nine months ended 31 December 2022 (‘interim financial
+statements’) have been prepared in accordance with the accounting principles generally accepted in India, including the recognition and
+measurement principles laid down in Indian Accounting Standards (Ind AS) 34, Interim Financial Reporting as specified under section 133 of
+the Companies Act, 2013 (‘the Act’) read with relevant rules issued thereunder. Accordingly, the said interim financial statements do not
+include all the information required for a complete set of annual Ind AS financial statements and should be read in conjunction with the
+Group’s latest annual financial statements and related notes included in the Group’s Annual Report for the year ended 31 March 2022.
+However, selected explanatory notes are included to explain events and transactions that are significant for the understanding of the changes
+in the Group’s financial position and performance since the latest annual financial statements.
+All the amounts included in condensed financial statements are reported ₹ in million, except per share data and unless stated otherwise.
+The Board of Directors approved the Consolidated Financial Statements for the nine months period ended 31 December 2022 and authorised
+for issue on 19 January 2023.
+
+B)
+
+Use of estimates and judgements
+The preparation of the condensed financial statements requires the use of certain critical accounting estimates and judgements. It also
+requires the Management to exercise judgement in the process of applying the Group’s accounting policies. The areas where estimates are
+significant to the condensed financial statements, or areas involving a higher degree of judgement or complexity, are the same as those
+disclosed in the Group’s annual financial statements for the year ended 31 March 2022.
+
+C)
+
+Accounting policies
+The accounting policies adopted in the preparation of the interim financial statements are consistent with those followed in the preparation of
+the Group’s latest annual financial statements and related notes included in the Group’s Annual Report for the year ended 31 March 2022.
+
+D)
+
+Recent pronouncement
+Ministry of Corporate Affairs (“MCA”) notifies new standard or amendments to the existing standards under Companies (Indian Accounting
+Standards) Rules as issued from time to time. During nine months period ended 31 December 2022, MCA has not notified any new standards
+or amendments to the existing standards applicable to the Group.
+
+This page is intentionally left blank
+
+9
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the nine months period ended 31 December 2022
+3. Property, plant and equipment
+(₹ million)
+
+The changes in the carrying value of property, plant and equipment for the nine months period ended 31 December 2022 are as follows:
+
+Gross carrying value (at cost)
+As at 01 Apr 2022
+Additions
+Transfer
+Disposals/Adjustments
+As at 31 Dec 2022
+Accumulated depreciation
+As at 01 Apr 2022
+Depreciation charge for the period
+Disposals/Adjustment
+As at 31 Dec 2022
+Net carrying value
+As at 31 Dec 2022
+
+LeaseFurniture
+Plant and
+Electrical
+Office
+hold
+and
+Windmill Vehicles
+equipments installations
+equipments
+improve
+fixtures
+ments
+
+Total
+
+Capital
+Work in
+progress
+
+5.76
+0.13
+5.89
+
+25,736.23
+1,537.62
+(0.08)
+(113.48)
+27,160.29
+
+3,754.50
+2,383.80
+(960.39)
+5,177.91
+
+25.94
+4.57
+(4.67)
+25.84
+
+2.96
+0.49
+3.45
+
+9,565.98
+1,425.30
+(13.60)
+10,977.68
+
+-
+
+25.18
+
+2.44
+
+16,182.61
+
+Freehold
+land
+
+Buildings
+
+1,098.98
+8.37
+(26.21)
+1,081.14
+
+9,124.07
+577.72
+(82.86)
+9,618.93
+
+13,439.50
+799.03
+5.58
+(0.23)
+14,243.88
+
+1,043.47
+69.07
+1,112.54
+
+208.59
+9.34
+217.93
+
+464.95
+69.50
+(0.08)
+(0.45)
+533.92
+
+295.04
+295.04
+
+55.87
+4.46
+(5.58)
+(3.73)
+51.02
+
+-
+
+1,643.03
+255.08
+(10.45)
+1,887.66
+
+7,026.79
+1,021.51
+1.91
+8,050.21
+
+408.27
+67.35
+475.62
+
+91.40
+14.52
+105.92
+
+257.58
+49.93
+(0.39)
+307.12
+
+110.01
+11.85
+121.86
+
+1,081.14
+
+7,731.27
+
+6,193.67
+
+636.92
+
+112.01
+
+226.80
+
+173.18
+
+Gross carrying value (at cost)
+As at 01 Apr 2021
+Additions on account of acquisition through
+business combination
+Additions
+Transfer
+Transferred to discontinued operation
+Disposals/Adjustments
+As at 31 Mar 2022
+Accumulated depreciation
+As at 01 Apr 2021
+Additions on account of acquisition through
+business combination
+Depreciation charge for the year
+Transferred to discontinued operation
+Disposals/Adjustment
+As at 31 Mar 2022
+Net carrying value
+As at 31 Mar 2022
+
+Plant and
+Electrical
+equipments installations
+
+5,177.91
+(₹ million)
+
+The changes in the carrying value of property, plant and equipment for the year ended 31 March 2022 are as follows:
+LeaseFurniture
+Office
+hold
+and
+Windmill Vehicles
+equipments
+improve
+fixtures
+ments
+
+Capital
+Work in
+progress
+
+Freehold
+land
+
+Buildings
+
+1,321.15
+
+9,211.29
+
+13,851.23
+
+899.20
+
+215.02
+
+386.59
+
+295.04
+
+102.68
+
+3.44
+
+26,285.64
+
+990.50
+
+70.76
+(292.93)
+1,098.98
+
+630.64
+(716.17)
+(1.69)
+9,124.07
+
+1,358.05
+(1,665.57)
+(104.21)
+13,439.50
+
+240.44
+(96.17)
+1,043.47
+
+0.73
+17.82
+(23.70)
+(1.28)
+208.59
+
+3.25
+122.37
+(42.56)
+(4.70)
+464.95
+
+295.04
+
+6.33
+(4.18)
+(48.96)
+55.87
+
+2.32
+5.76
+
+3.98
+2,448.73
+(2,841.28)
+(160.84)
+25,736.23
+
+4,737.23
+(1,937.38)
+(31.76)
+(4.09)
+3,754.50
+
+-
+
+1,374.57
+
+5,866.31
+
+346.64
+
+77.87
+
+219.70
+
+94.30
+
+42.52
+
+2.56
+
+8,024.47
+
+-
+
+-
+
+343.56
+(74.84)
+(0.26)
+1,643.03
+
+1,364.60
+(152.10)
+(52.02)
+7,026.79
+
+84.93
+(23.30)
+408.27
+
+0.54
+19.48
+(5.85)
+(0.64)
+91.40
+
+3.08
+59.54
+(20.33)
+(4.41)
+257.58
+
+17.11
+(1.40)
+110.01
+
+8.87
+(0.67)
+(24.78)
+25.94
+
+0.40
+2.96
+
+3.62
+1,898.49
+(278.49)
+(82.11)
+9,565.98
+
+-
+
+1,098.98
+
+7,481.04
+
+6,412.71
+
+635.20
+
+117.19
+
+207.37
+
+185.03
+
+29.93
+
+2.80
+
+16,170.25
+
+3,754.50
+
+Total
+
+Notes:(a) Capital work in progress includes machinery in transit ₹ 181.43 million (31 March 2022 : ₹ Nil).
+(b) During the previous year, the Parent Company had acquired a new office premise in Mumbai. The fit-out process and occupation of the new premise is
+expected in the current year.
+(c) Assets pledged and Hypothecated against borrowings:
+There is a first pari passu charge by way of registered mortgage on specific immovable fixed assets at Halol and hypothecation of all movable fixed assets
+acquired on or after 01 April 2015.
+(d) For capital expenditures contracted but not incurred - refer note 17(B).
+
+This page is intentionally left blank
+
+10
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the nine months period ended 31 December 2022
+4. Right of use assets
+The changes in the carrying value of right of use assets for the nine months period ended 31 December 2022 are as follows:
+Category of ROU asset
+Leasehold Land
+Buildings
+Gross carrying value
+As at 01 Apr 2022
+41.74
+486.50
+Additions
+156.90
+Disposals/Adjustments
+(128.87)
+41.74
+514.53
+As at 31 Dec 2022
+Accumulated depreciation
+As at 01 Apr 2022
+1.42
+175.46
+0.41
+96.85
+Depreciation charge for the period
+Disposals/Adjustments
+(99.50)
+1.83
+172.81
+As at 31 Dec 2022
+Net carrying value
+39.91
+341.72
+As at 31 Dec 2022
+
+(₹ million)
+
+Total
+
+528.24
+156.90
+(128.87)
+556.27
+176.88
+97.26
+(99.50)
+174.64
+381.63
+(₹ million)
+
+The changes in the carrying value of right of use assets for the year ended 31 March 2022 are as follows:
+Category of ROU asset
+Leasehold Land
+Buildings
+Gross carrying value
+As at 01 Apr 2021
+Additions
+Disposals
+As at 31 Mar 2022
+Accumulated depreciation
+As at 01 Apr 2021
+Depreciation charge for the year
+Disposals
+As at 31 Mar 2022
+Net carrying value
+As at 31 Mar 2022
+
+Total
+
+41.78
+(0.04)
+41.74
+
+470.56
+194.23
+(178.29)
+486.50
+
+512.34
+194.23
+(178.33)
+528.24
+
+0.91
+0.51
+1.42
+
+170.43
+147.02
+(141.99)
+175.46
+
+171.34
+147.53
+(141.99)
+176.88
+
+40.32
+
+311.04
+
+351.36
+
+5. Intangible assets
+(₹ million)
+
+The changes in the carrying value of intangible assets for the nine months period ended 31 December 2022 are as follows:
+Technical
+Brand
+Knowhow
+Gross carrying value (at cost)
+As at 01 Apr 2022
+Additions
+As at 31 Dec 2022
+Accumulated amortization
+As at 01 Apr 2022
+Amortisation charge for the period
+As at 31 Dec 2022
+Net carrying value
+As at 31 Dec 2022
+
+Total
+
+218.85
+218.85
+
+46.35
+46.35
+
+109.82
+13.59
+123.41
+
+375.02
+13.59
+388.61
+
+85.20
+24.57
+109.77
+
+6.18
+3.49
+9.67
+
+100.24
+6.42
+106.66
+
+191.62
+34.48
+226.10
+
+109.08
+
+36.68
+
+16.75
+
+The changes in the carrying value of intangible assets for the year ended 31 March 2022 are as follows:
+Technical
+Knowhow
+Gross carrying value (at cost)
+As at 01 April 2021
+Additions on account of acquisition through business combination
+212.89
+Additions
+5.96
+Transferred to discontinued operation
+Disposals
+218.85
+As at 31 Mar 2022
+Accumulated amortization
+As at 01 April 2021
+Additions on account of acquisition through business combination
+60.78
+Amortisation charge for the year
+24.42
+Transferred to discontinued operation
+Disposals/ Adjustments
+85.20
+As at 31 Mar 2022
+Net carrying value
+133.65
+As at 31 Mar 2022
+
+11
+
+Computer
+Software
+
+162.51
+(₹ million)
+
+Brand
+
+Computer
+Software
+
+Total
+
+46.35
+46.35
+
+121.91
+1.70
+(9.93)
+(3.86)
+109.82
+
+168.26
+212.89
+7.66
+(9.93)
+(3.86)
+375.02
+
+1.54
+4.64
+6.18
+
+95.47
+12.73
+(4.10)
+(3.86)
+100.24
+
+97.01
+60.78
+41.79
+(4.10)
+(3.86)
+191.62
+
+40.17
+
+9.58
+
+183.40
+
+
+Polycab India Limited
+Notes to Unaudited Interim Condensed Consolidated Financial Statements for the nine months period ended 31 December 2022
+6. Investment
+A Non-current investments
+
+(₹ million)
+
+Face Value
+Per Unit
+Investments carried at cost (Unquoted)
+Investment in Equity Instruments of Joint Venture (Fully paid-up)
+Techno Electromech Private Limited
+Add: Share of profit / (loss) in current period
+
+₹ 10
+
+Number
+
+40,40,000
+
+31 Dec 22
+
+92.63
+(28.92)
+63.71
+
+Aggregate amount of unquoted investments - At cost
+
+Number
+
+31 Mar 22
+
+40,40,000
+
+118.18
+(25.55)
+92.63
+
+63.71
+
+92.63
+
+Note- The Board of Directors of the Parent Company at their meeting held on 18 October 2022 has approved the Scheme of Amalgamation between the Parent
+Company and Silvan Innovation Laboratories Private Limited, a wholly owned subsidiary of the Company on going concern basis. The Appointed Date of the
+Scheme is 1 April 2022. The Scheme will be given effect to on receipt of requisite regulatory approvals and consent from Shareholders and filing of such approvals
+with the ROC.
+Refer note 16 for non-current assets held for sale and discontinued operations.
+(₹ million)
+
+B Current Investments held for sale
+31 Dec 22
+Investments measured at FVTPL (Quoted)
+Investments in Liquid/ Overnight Mutual Funds
+
+31 Mar 22
+
+14,812.13
+14,812.13
+14,750.26
+14,812.13
+
+Aggregate amount of quoted investments - At cost
+Aggregate amount of quoted investments - At market value
+
+7,640.51
+7,640.51
+7,628.52
+7,640.51
+(₹ million)
+
+7. Cash and cash equivalents
+31 Dec 22
+Cash and cash equivalents (at amortised cost)
+Balances with banks
+In current accounts
+Deposits with original maturity of less than 3 months
+Cash in hand
+
+31 Mar 22
+
+461.72
+887.53
+3.58
+1,352.83
+
+1,048.72
+167.04
+1.15
+1,216.91
+
+31 Dec 22
+8,434.30
+2,491.24
+12,268.89
+1,413.24
+333.24
+333.77
+429.28
+354.54
+26,058.50
+
+31 Mar 22
+5,547.49
+2,208.54
+11,182.82
+1,893.49
+264.75
+282.55
+524.88
+91.95
+21,996.47
+
+31 Dec 22
+Gross/
+Carrying
+Value
+
+31 Mar 22
+Gross/
+Carrying
+Value
+
+There is no repatriation restriction with regard to cash and cash equivalents at the end of reporting period and prior periods.
+(₹ million)
+
+8. Inventories
+Raw materials
+Work-in-progress
+Finished goods
+Stock-in-trade
+Stores and spares
+Packing materials
+Scrap materials
+Project materials for long-term contracts
+Notes:(a) The above includes goods in transit of ₹ 825.90 million (31 Mar 2022 - ₹ 317.48 million)
+(b) Inventories are hypothecated with the bankers against working capital limits (refer note 9).
+
+9. Borrowings
+(₹ million)
+
+A Borrowings- non-current
+Rate of Interest
+
+Tenure
+end date
+
+15.6% fluctuating
+
+07 May 2029
+
+At amortised cost
+Rupee loan (secured)
+Indian rupee loan from HDFC Bank (i)
+Less: Current maturities of long-term borrowings
+
+75.88
+75.88
+(27.59)
+48.29
+
+65.91
+65.91
+(36.17)
+29.74
+
+(i) Rate of Interest is calculated at Weighted average rate of interest.
+
+Tenure end date is date of last EMI date of loan repayment schedule as on 07 May 2029.
+Notes:
+(a) The above loans are secured by way of
+(i) Charges with respect to above borrowing has been created in favour of security trustee. No separate charge created for each of the borrowing.
+(ii) Term Loan of Group's subsidiary Tirupati Reels Private Limited (TRPL) is secured against
+(a) hypothecation of inventories, trade receivables, plant and equipments and deposits with bank (amounting ₹ 24 million).
+(b) mortgage of collateral security of leasehold land.
+(c) personal guarantee of certain directors and their relative at their personal capacity.
+(₹ million)
+
+(b) Movement in borrowing for the nine months period ended 31 Dec 2022
+ECB
+As at 01 Apr 2022
+Add: Proceeds
+Less: Repayments
+As at 31 Dec 2022
+
+-
+
+12
+
+Rupee loan
+65.91
+13.76
+(3.79)
+75.88
+
+Total
+65.91
+13.76
+(3.79)
+75.88
+
+

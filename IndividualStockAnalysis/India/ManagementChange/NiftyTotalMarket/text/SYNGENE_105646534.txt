@@ -1,0 +1,1990 @@
+Ref: Syn/CS/SE/BM/2023-24/Oct/06
+
+Syngene International Limited
+Biocon SEZ, Biocon Park, Plot No. 2 &
+3, Bommasandra Industrial Area, IV
+Phase, Jigani Link Road, Bengaluru
+560 099, Karnataka, India
+T +91 80 6891 8000
+F +91 80 6891 8808
+CIN: L85110KA1993PLC014937
+www.syngeneintl.com
+
+October 17, 2023
+To,
+The Manager,
+BSE Limited
+Corporate Relationship Department
+Dalal Street, Mumbai – 400 001
+Scrip Code: 539268
+
+To,
+The Manager,
+National Stock Exchange of India Limited
+Corporate Communication Department
+Bandra (EAST), Mumbai – 400 051
+Scrip Symbol: SYNGENE
+
+Sub: Outcome of the Board Meeting
+Dear Sir/Madam,
+Pursuant to Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements),
+Regulations 2015, we wish to inform you that the Board of Directors at its meeting held today, have
+considered and approved the Un-audited financial results (standalone and consolidated) as per Indian
+Accounting Standards (Ind-AS) for the quarter and half year ended September 30, 2023. A copy of the
+unaudited financial results along with the Limited Review Reports is enclosed herewith.
+The above information will also be available on the website of the Company at www.syngeneintl.com.
+The Board Meeting commenced at 2:40 pm (IST) and concluded at 6.30 pm (IST).
+Kindly take the above information on record.
+Thanking You
+Yours faithfully,
+For SYNGENE INTERNATIONAL LIMITED
+
+PRIYADARSHI
+NI
+MAHAPATRA
+___________________
+
+Digitally signed by PRIYADARSHINI MAHAPATRA
+DN: c=IN, o=Personal,
+pseudonym=bc2eb3d598e4b4695dfab584d8c495
+4317f2c9b276b0ead69f4b6de415c5150d,
+2.5.4.20=3b3032863a60d6cf503dc962d0b81de07
+d5cef26229a00b5f723a1ef57ab0005,
+postalCode=751015, st=ODISHA,
+serialNumber=df67e39aa5435d22f718c22d0516d
+97afb1208536f4f1860285e06c72d0c9992,
+cn=PRIYADARSHINI MAHAPATRA
+Date: 2023.10.17 18:37:59 +05'30'
+
+Priyadarshini Mahapatra
+Company Secretary and Compliance Officer
+Enclosed:
+• Financial results (standalone and consolidated).
+• Limited Review Reports (standalone and consolidated)
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra, Bangalore - 560099
+
+STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS FOR THE QUARTER AND HALF YEAR ENDED 30 SEPTEMBER 2023
+Sl. No.
+
+1
+
+2
+
+Particulars
+
+3 months ended
+30 September 2023
+
+Preceding
+3 months ended
+30 June 2023
+
+(Unaudited)
+
+(Unaudited)
+
+Corresponding
+3 months ended in
+the previous year
+30 September 2022
+(Unaudited)
+
+(Rs. in million, except per share data)
+Year to date figures
+Year to date figures
+Previous year
+for the current period for the previous period
+ended
+ended
+ended
+31 March 2023
+30 September 2023
+30 September 2022
+(Unaudited)
+(Unaudited)
+(Audited)
+
+Income
+a) Revenue from operations
+
+8,307
+
+7,158
+
+7,681
+
+15,465
+
+14,126
+
+31,935
+
+b) Other Income
+Total Income
+
+210
+8,517
+
+229
+7,387
+
+154
+7,835
+
+439
+15,904
+
+309
+14,435
+
+709
+32,644
+
+2,353
+254
+1,906
+
+2,138
+33
+1,790
+
+2,182
+(192)
+2,003
+
+4,491
+287
+3,696
+
+4,284
+(682)
+3,806
+
+9,022
+(420)
+8,122
+
+Expenses
+a) Cost of chemicals, reagents and consumables consumed
+b) Changes in inventories of finished goods and work-in-progress
+c) Employee benefits expense
+d) Finance costs
+
+86
+
+61
+
+117
+
+147
+
+211
+
+452
+
+e) Depreciation and amortisation expense
+
+909
+
+887
+
+902
+
+1,796
+
+1,763
+
+3,591
+
+1,441
+
+1,412
+
+1,345
+
+2,853
+
+2,622
+
+5,450
+
+187
+
+151
+
+186
+
+338
+
+220
+
+418
+
+Total expenses
+
+7,136
+
+6,472
+
+6,543
+
+13,608
+
+12,224
+
+26,635
+
+3
+4
+
+Profit before tax and exceptional item (1-2)
+Exceptional item [refer note 4]
+
+1,381
+74
+
+915
+-
+
+1,292
+-
+
+2,296
+74
+
+2,211
+-
+
+6,009
+-
+
+5
+
+Profit before tax (3-4)
+
+1,307
+
+915
+
+1,292
+
+2,222
+
+2,211
+
+6,009
+
+6
+
+Tax expense
+Current tax
+
+228
+
+164
+
+213
+
+392
+
+367
+
+1,047
+
+Deferred tax
+
+63
+
+(2)
+
+64
+
+61
+
+97
+
+232
+
+Total tax expense
+
+291
+
+162
+
+277
+
+453
+
+464
+
+1,279
+
+1,016
+
+753
+
+1,015
+
+1,769
+
+1,747
+
+4,730
+
+(33)
+
+15
+
+(52)
+
+(18)
+
+(52)
+
+170
+
+7
+
+(3)
+
+12
+
+4
+
+12
+
+(37)
+
+(359)
+
+1,367
+
+(545)
+
+1,008
+
+(1,867)
+
+(1,444)
+
+f) Other expenses
+g) Foreign exchange fluctuation loss, net
+
+7
+
+Profit for the period / year (5-6)
+
+8
+
+Other comprehensive income
+(A) (i) Items that will not be reclassified to profit or (loss)
+(ii) Income tax relating to items that will not be reclassified to profit or (loss)
+(B) (i) Items that will be reclassified to profit or (loss)
+
+107
+
+(288)
+
+138
+
+(181)
+
+491
+
+339
+
+Other comprehensive income for the period / year, net of taxes
+
+(ii) Income tax relating to items that will be reclassified to profit or (loss)
+
+(278)
+
+1,091
+
+(447)
+
+813
+
+(1,416)
+
+(972)
+
+9
+10
+
+Total comprehensive income for the period / year (7+8)
+Paid-up equity share capital (Face value of Rs.10 each) [refer note 6]
+
+738
+4,020
+
+1,844
+4,020
+
+568
+4,014
+
+2,582
+4,020
+
+331
+4,014
+
+3,758
+4,014
+
+11
+
+Reserves excluding revaluation reserves as per balance sheet i.e. 'Other Equity'
+
+12
+
+Earnings per share (of Rs.10 each)
+a) Basic
+b) Diluted
+
+See accompanying notes to the financial results
+
+32,175
+(not annualised)
+2.53
+2.53
+
+(not annualised) (not annualised)
+1.88
+2.53
+1.87
+
+2.51
+
+(not annualised)
+4.41
+
+(not annualised)
+4.36
+
+(annualised)
+11.81
+
+4.40
+
+4.33
+
+11.72
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra, Bangalore - 560099
+
+STATEMENT OF UNAUDITED CONSOLIDATED FINANCIAL RESULTS FOR THE QUARTER ENDED AND HALF YEAR ENDED 30 SEPTEMBER 2023
+Sl. No.
+
+1
+
+2
+
+Particulars
+
+3 months ended
+30 September 2023
+
+Preceding
+3 months ended
+30 June 2023
+
+(Unaudited)
+
+(Unaudited)
+
+Corresponding
+3 months ended in
+the previous year
+30 September 2022
+(Unaudited)
+
+Year to date figures for
+the current period
+ended
+30 September 2023
+(Unaudited)
+
+(Rs. in million, except per share data)
+Year to date figures for Previous year ended
+the previous period
+31 March 2023
+ended
+30 September 2022
+(Unaudited)
+(Audited)
+
+Income
+a) Revenue from operations
+
+9,101
+
+8,081
+
+7,681
+
+17,182
+
+14,126
+
+31,929
+
+b) Other Income
+Total Income
+
+216
+9,317
+
+236
+8,317
+
+154
+7,835
+
+452
+17,634
+
+309
+14,435
+
+709
+32,638
+
+2,418
+254
+2,255
+
+2,194
+34
+2,154
+
+2,182
+(192)
+2,072
+
+4,612
+288
+4,409
+
+4,284
+(682)
+3,933
+
+9,022
+(420)
+8,417
+
+130
+
+105
+
+117
+
+235
+
+211
+
+452
+
+1,046
+
+1,021
+
+902
+
+2,067
+
+1,763
+
+3,665
+
+Expenses
+a) Cost of chemicals, reagents and consumables consumed
+b) Changes in inventories of finished goods and work-in-progress
+c) Employee benefits expense
+d) Finance costs
+e) Depreciation and amortisation expense
+f) Other expenses
+g) Foreign exchange fluctuation loss, net
+
+1,454
+
+1,425
+
+1,268
+
+2,879
+
+2,478
+
+5,148
+
+179
+
+155
+
+186
+
+334
+
+220
+
+418
+
+Total expenses
+
+7,736
+
+7,088
+
+6,535
+
+14,824
+
+12,207
+
+26,702
+
+3
+4
+
+Profit before tax and exceptional item (1-2)
+Exceptional item [refer note 4]
+
+1,581
+74
+
+1,229
+-
+
+1,300
+-
+
+2,810
+74
+
+2,228
+-
+
+5,936
+-
+
+5
+
+Profit before tax (3-4)
+
+1,507
+
+1,229
+
+1,300
+
+2,736
+
+2,228
+
+5,936
+
+6
+
+Tax expense
+Current tax
+
+298
+
+263
+
+213
+
+561
+
+371
+
+1,061
+
+Deferred tax
+
+44
+
+32
+
+67
+
+76
+
+98
+
+231
+
+342
+
+295
+
+280
+
+637
+
+469
+
+1,292
+
+1,165
+
+934
+
+1,020
+
+2,099
+
+1,759
+
+4,644
+
+(35)
+
+15
+
+(52)
+
+(20)
+
+(52)
+
+170
+
+7
+
+(3)
+
+12
+
+4
+
+12
+
+(37)
+
+(359)
+
+1,367
+
+(545)
+
+1,008
+
+(1,867)
+
+(1,444)
+
+Total tax expense
+7
+
+Profit for the period / year (5-6)
+
+8
+
+Other comprehensive income
+(A) (i) Items that will not be reclassified to profit or (loss)
+(ii) Income tax relating to items that will not be reclassified to profit or (loss)
+(B) (i) Items that will be reclassified to profit or (loss)
+
+107
+
+(288)
+
+138
+
+(181)
+
+491
+
+339
+
+Other comprehensive income for the period / year, net of taxes
+
+(280)
+
+1,091
+
+(447)
+
+811
+
+(1,416)
+
+(972)
+
+9
+10
+
+Total comprehensive income for the period / year (7+8)
+Paid-up equity share capital (Face value of Rs.10 each) [refer note 6]
+
+885
+4,020
+
+2,025
+4,020
+
+573
+4,014
+
+2,910
+4,020
+
+343
+4,014
+
+3,672
+4,014
+
+11
+
+Reserves excluding revaluation reserves as per balance sheet i.e. 'Other Equity'
+
+12
+
+Earnings per share (of Rs.10 each)
+a) Basic
+
+(not annualised)
+2.90
+
+(not annualised)
+2.33
+
+(not annualised)
+2.55
+
+(not annualised)
+5.23
+
+(not annualised)
+4.39
+
+(annualised)
+11.59
+
+2.90
+
+2.32
+
+2.53
+
+5.22
+
+4.36
+
+11.51
+
+(ii) Income tax relating to items that will be reclassified to profit or (loss)
+
+b) Diluted
+See accompanying notes to the financial results
+
+32,166
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra, Bangalore
+- 560099
+
+STANDALONE STATEMENT OF ASSETS AND LIABILITIES
+(Rs. in Million)
+Particulars
+
+As at
+30 September 2023
+
+As at
+31 March 2023
+
+(Unaudited)
+
+(Audited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right-of-use assets
+Investment property
+Other intangible assets
+Intangible assets under development
+Financial assets
+(i) Investments
+(i) Derivative assets
+(ii) Other financial assets
+Deferred tax assets (net)
+Income tax assets (net)
+Other non-current assets
+Total non-current assets
+
+20,831
+1,461
+917
+447
+179
+46
+
+21,403
+1,262
+558
+481
+158
+-
+
+4,481
+1,430
+747
+618
+1,483
+152
+32,792
+
+1,164
+841
+1,358
+795
+1,368
+249
+29,637
+
+3,153
+
+3,328
+
+Assets classified as Held for Sale [Refer note 5]
+Total current assets
+
+4,883
+3,505
+1,282
+7,448
+346
+1,061
+649
+22,327
+22,327
+
+8,244
+4,844
+721
+4,372
+460
+629
+955
+23,553
+5,290
+28,843
+
+Total assets
+
+55,119
+
+58,480
+
+Equity
+Equity share capital
+Other equity
+Total equity
+
+4,020
+34,327
+38,347
+
+4,014
+32,175
+36,189
+
+Liabilities
+Non-current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(ii) Derivative liabilities
+Provisions
+Other non-current liabilities
+Total non-current liabilities
+
+1,414
+738
+33
+343
+2,728
+5,256
+
+4,890
+513
+215
+417
+2,564
+8,599
+
+3,785
+207
+
+863
+120
+
+Liabilities directly associated with assets classified as held for sale [Refer note 5]
+Total current liabilities
+
+176
+2,311
+258
+589
+689
+128
+3,373
+11,516
+11,516
+
+166
+2,438
+377
+438
+481
+127
+6,563
+11,573
+2,119
+13,692
+
+Total equity and liabilities
+
+55,119
+
+58,480
+
+Current assets
+Inventories
+Financial assets
+(i) Investments
+(ii) Trade receivables
+(iii) Cash and cash equivalents
+(iv) Bank balances other than (iii) above [refer note 8]
+(v) Derivative assets
+(vi) Other financial assets
+Other current assets
+
+EQUITY AND LIABILITIES
+
+Current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(ii) Trade payables
+total outstanding dues of micro and small enterprises
+total outstanding dues of creditors other than micro and small enterprises
+(iii) Derivative liabilities
+(iv) Other financial liabilities
+Provisions
+Current tax liabilities (net)
+Other current liabilities
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra,
+Bangalore - 560099
+
+CONSOLIDATED STATEMENT OF ASSETS AND LIABILITIES
+
+Particulars
+
+As at
+30 September 2023
+(Unaudited)
+
+(Rs. in Million)
+As at
+31 March 2023
+(Audited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right-of-use assets
+Investment property
+Other intangible assets
+Intangible assets under development
+Financial assets
+(i) Investments
+(ii) Derivative assets
+(iii) Other financial assets
+Deferred tax assets (net)
+Income tax assets (net)
+Other non-current assets
+Total non-current assets
+
+23,706
+2,360
+3,110
+445
+203
+46
+
+23,834
+1,769
+2,169
+481
+185
+-
+
+478
+1,430
+804
+480
+1,497
+154
+34,713
+
+941
+841
+1,511
+696
+1,381
+249
+34,057
+
+Current assets
+Inventories
+Financial assets
+(i) Investments
+(ii) Trade receivables
+(iii) Cash and cash equivalents
+(iv) Bank balances other than (iii) above [refer note 8]
+(v) Derivative assets
+(vi) Other financial assets
+Other current assets
+Total current assets
+
+3,204
+
+3,328
+
+4,925
+4,188
+1,683
+7,498
+346
+980
+925
+23,749
+
+8,244
+5,293
+895
+4,422
+460
+552
+1,059
+24,253
+
+Total assets
+
+58,462
+
+58,310
+
+Equity
+Equity share capital
+Other equity
+Total equity
+
+4,020
+34,889
+38,909
+
+4,014
+32,166
+36,180
+
+Liabilities
+Non-current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(iii) Derivative liabilities
+Provisions
+Other non-current liabilities
+Total non-current liabilities
+
+1,414
+2,755
+33
+364
+2,728
+7,294
+
+4,890
+2,142
+215
+437
+2,564
+10,248
+
+EQUITY AND LIABILITIES
+
+Current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(ii) Trade payables
+total outstanding dues of micro and small enterprises
+total outstanding dues of creditors other than micro and small enterprises
+(iii) Derivative liabilities
+(iv) Other financial liabilities
+Provisions
+Current tax liabilities (net)
+Other current liabilities
+Total current liabilities
+
+3,785
+376
+
+863
+257
+
+206
+2,590
+258
+725
+735
+197
+3,387
+12,259
+
+166
+2,414
+377
+582
+510
+147
+6,566
+11,882
+
+Total equity and liabilities
+
+58,462
+
+58,310
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra, Bangalore - 560099
+STANDALONE STATEMENT OF CASH FLOWS
+Sl.
+No.
+
+Particulars
+
+1 Cash flows from operating activities
+Profit for the period/year
+Adjustments to reconcile profit after tax to net cash flows
+Depreciation and amortisation expense
+Loss on assets scrapped
+Provision for doubtful receivables
+Bad debts written off
+Share based compensation expense
+Interest expense
+Unrealised foreign exchange loss
+Net gain on sale of current investments
+Interest income
+Tax expenses
+Operating profit before working capital changes
+
+Six months ended
+30 September 2023
+
+Six months ended
+30 September 2022
+
+(Unaudited)
+
+(Unaudited)
+
+(Rs. in Million)
+Year ended
+31 March 2023
+
+(Audited)
+
+1,769
+
+1,747
+
+4,730
+
+1,796
+16
+34
+6
+(11)
+147
+34
+(70)
+(369)
+453
+3,805
+
+1,763
+36
+125
+211
+142
+(53)
+(257)
+464
+4,178
+
+3,591
+75
+(17)
+10
+214
+344
+245
+(106)
+(603)
+1,279
+9,762
+
+175
+1,338
+384
+(3,193)
+2,509
+(506)
+2,003
+
+(873)
+744
+(1,151)
+(1,662)
+1,236
+(530)
+706
+
+(1,534)
+71
+(791)
+2,213
+9,721
+(1,337)
+8,384
+
+2 Cash flows from investing activities
+Payment for acquisition of business, net of cash acquired
+Receipt from slump sale of business
+Purchase of property, plant and equipment
+Purchase of intangible assets
+Investment in equity shares
+Investment in bank deposits and inter corporate deposits and Other bank balances
+Redemption/ maturity of bank deposits and inter corporate deposits
+Interest received
+Proceeds from sale of current investments
+Purchase of current investments
+Net cash flow used in investing activities
+
+3,171
+(1,238)
+(98)
+(3,820)
+(4,714)
+5,390
+297
+12,603
+(11,672)
+(81)
+
+(1,946)
+(19)
+(3,700)
+6,005
+283
+7,677
+(8,480)
+(180)
+
+(182)
+(5,214)
+(117)
+(249)
+(11,282)
+8,759
+540
+17,169
+(16,306)
+(6,882)
+
+3 Cash flows from financing activities
+Proceeds from issue of equity shares
+Proceeds/ (repayments) from short term borrowings, net
+Repayment of lease liabilities (principal), net
+Dividend paid
+Interest paid
+Net cash flow used in financing activities
+
+6
+(624)
+(117)
+(503)
+(128)
+(1,366)
+
+(1,088)
+(30)
+(401)
+(141)
+(1,660)
+
+(2,581)
+(76)
+(401)
+(344)
+(3,402)
+
+556
+
+(1,134)
+
+(1,900)
+
+5
+
+115
+
+31
+
+721
+
+2,590
+
+2,590
+
+1,282
+
+1,571
+
+721
+
+Movements in working capital
+Decrease/ (increase) in inventories
+Decrease/ (increase) in trade receivables
+Decrease/ (increase) in other assets
+Increase/ (decrease) in trade payables, other liabilities and provisions
+Cash generated from operations
+Income taxes paid (net of refunds)
+Net cash flow generated from operating activities
+
+4 Net increase/ (decrease) in cash and cash equivalents (1+2+3)
+5 Effect of exchange difference on cash and cash equivalents held in foreign currency
+6 Cash and cash equivalents at the beginning of the period/year
+7 Cash and cash equivalents at the end of the period/year (4+5+6)
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra, Bangalore - 560099
+CONSOLIDATED STATEMENT OF CASH FLOWS
+Sl.
+No.
+
+Particulars
+
+1 Cash flows from operating activities
+Profit for the period/year
+Adjustments to reconcile profit after tax to net cash flows
+Depreciation and amortisation expense
+Loss on assets scrapped
+Provision for doubtful receivables
+Bad debts written off, net of write back
+Share based compensation expense
+Interest expense
+Unrealised foreign exchange loss
+Net gain on sale of current investments
+Interest income
+Tax expenses
+Operating profit before working capital changes
+
+Six months ended
+30 September 2023
+
+Six months ended
+30 September 2022
+
+(Rs. in Million)
+Year ended
+31 March 2023
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+2,099
+
+1,759
+
+4,644
+
+2,067
+16
+38
+6
+(4)
+235
+34
+(80)
+(372)
+637
+4,676
+
+1,763
+36
+125
+141
+211
+(53)
+(257)
+469
+4,194
+
+3,665
+75
+(17)
+10
+236
+345
+245
+(106)
+(604)
+1,292
+9,785
+
+124
+1,098
+312
+(2,831)
+3,379
+(623)
+2,756
+
+(873)
+754
+(1,151)
+(1,706)
+1,218
+(517)
+701
+
+(1,534)
+69
+(739)
+2,022
+9,603
+(1,368)
+8,235
+
+2 Cash flows from investing activities
+Payment for acquisition of business, net of cash acquired
+Purchase of property, plant and equipment
+Purchase of intangible assets
+Investment in equity shares
+Investment in bank deposits and inter corporate deposits and Other bank balances
+Redemption/ maturity of bank deposits and inter corporate deposits
+Interest received
+Proceeds from sale of current investments
+Purchase of current investments
+Net cash flow used in investing activities
+
+(2,269)
+(99)
+(40)
+(4,714)
+5,390
+299
+13,636
+(12,737)
+(534)
+
+(1,948)
+(19)
+(3,700)
+6,005
+283
+7,677
+(8,480)
+(182)
+
+(182)
+(5,066)
+(117)
+(29)
+(11,332)
+8,759
+540
+17,169
+(16,306)
+(6,564)
+
+3 Cash flows from financing activities
+Proceeds from issue of equity shares
+Proceeds/ (repayments) from short term borrowings, net
+Repayment of lease liabilities (principal), net
+Dividend paid
+Interest paid
+Net cash flow used in financing activities
+
+6
+(624)
+(103)
+(503)
+(215)
+(1,439)
+
+(1,088)
+(30)
+(401)
+(141)
+(1,660)
+
+(2,581)
+(98)
+(401)
+(345)
+(3,425)
+
+783
+
+(1,141)
+
+(1,754)
+
+5
+
+115
+
+31
+
+895
+
+2,618
+
+2,618
+
+1,683
+
+1,592
+
+895
+
+Movements in working capital
+Decrease/ (increase) in inventories
+Decrease/ (increase) in trade receivables
+Decrease/ (increase) in other assets
+Increase/ (decrease) in trade payables, other liabilities and provisions
+Cash generated from operations
+Income taxes paid (net of refunds)
+Net cash flow generated from operating activities
+
+4 Net increase/ (decrease) in cash and cash equivalents (1+2+3)
+5 Effect of exchange difference on cash and cash equivalents held in foreign currency
+6 Cash and cash equivalents at the beginning of the period/year
+7 Cash and cash equivalents at the end of the period/year (4+5+6)
+
+
+SYNGENE INTERNATIONAL LIMITED
+
+Notes :
+1
+
+The statements of unaudited standalone and consolidated financial results ("the Statements") of Syngene International Limited ('the
+Company') for the quarter and six months ended 30 September 2023 have been reviewed by the Audit Committee and approved by the
+Board of Directors of the Company at their meetings held on 17 October 2023. The above Statements have been subjected to limited
+review by the statutory auditor of the Company. The reports of the statutory auditor are unqualified. The Statements have been
+prepared in accordance with Indian Accounting Standards
+
+prescribed under Section 133 of the Companies Act, 2013 and in
+
+terms of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.
+2
+
+The consolidated financial results include the financial results of the Company - Syngene International Limited and the financial results of
+the following subsidiaries:
+i. Syngene USA Inc.
+ii. Syngene Scientific Solutions Limited
+iii. Syngene Manufacturing Solutions Limited
+The Company and the Subsidiaries are collectively referred to as 'the Group'. In addition to the above, the standalone and consolidated
+financial results also include the financial results in respect of Syngene Employees Welfare Trust.
+
+3
+
+The Group operates in a single segment of providing Contract Research and Manufacturing Services.
+
+4
+
+During the current quarter, the Company has incurred transaction costs of Rs 74 million relating to the acquisition of multi modal facility
+(Unit 3) from Stelis Biopharma Limited (SBL) and the same has been presented under Exceptional items in the financial results for the
+quarter and half year ended 30 September 2023.
+
+5
+
+Non-current assets held for sale :
+On 23 January 2023, the Company announced the decision of its Board of Directors to transfer the operations of the Company in
+Hyderabad under slump sale arrangement to Syngene Scientific Solutions Limited ("SSSL"), a Wholly owned subsidiary of the Company
+with effect from 01 April 2023. At 31 March 2023, the above transfer was classified as a disposal group held for sale. Given this was part
+of a group restructuring and transaction between parent and subsidiary, this did not have any impact on the consolidated financial
+statements of the Group from an accounting / presentation perspective.
+The following table summarises major class of the assets and liabilities classified as held for sale as at 31 March 2023:
+31 March 2023
+Assets
+Property, plant and equipment
+Right-of-use assets
+Working capital and others
+Assets held for sale
+
+2,491
+1,582
+1,217
+5,290
+
+Liabilities
+Lease liabilities
+Working capital and others
+Liabilities associated with assets held for sale
+
+1,743
+376
+2,119
+
+Net assets associated with disposal group
+
+3,171
+
+Effective 01 April 2023, the Company has transferred its operations in Hyderabad under slump sale arrangement to Syngene Scientific
+Solutions Limited ("SSSL"), a Wholly owned subsidiary of the Company.
+6
+
+On 26 April 2023, the Board of Directors of the Company have approved an allotment of 580,500 equity shares of Rs. 10/- (Rupees Ten
+each) of the Company to Syngene Employee Welfare Trust at face value pursuant to the
+approval at the Annual General
+Meeting on 24 July 2019 to allot fresh equity shares upto 1.67% of the paid-up equity capital of the Company in tranches for the purpose
+of implementation of the Syngene International Limited - Restricted Stock Unit Long Term Incentive Plan FY 2020.
+
+7
+
+On 26 April 2023, the Board of Directors recommended a final dividend of Rs. 1.25 per equity share of Rs. 10/- (comprising a regular
+dividend of Rs.0.5 per share and a special additional dividend of Rs. 0.75 per share to mark the 30th anniversary of the founding of the
+Company in November 1993). The shareholders approved the dividend in the Annual general meeting held on 26 July 2023.
+
+8
+
+On 04 July 2023, the Company's Board of Directors have entered into a binding term sheet, for acquiring Unit 3 biologics manufacturing
+facility in Bangalore, India, from Stelis Biopharma Limited (SBL). The Company will acquire Unit 3 on a slump sale basis for a gross value
+of Rs. 7,020 million. Subject to closing adjustments, the consideration for the transaction will be settled in cash. The transaction is
+expected to close within 90 days, subject to customary conditions, including receiving the required lender and regulatory approvals.
+Upon completion of the transaction, the site will add 20,000 litres of installed biologics drug substance manufacturing capacity for
+Syngene. The site has the potential for future expansion of up to a further 20,000 litres of biologics drug substance manufacturing
+During the quarter ended 30 September 2023, the Company signed the Business Transfer Agreement (BTA) with SBL and deposited Rs.
+3,950 million in an escrow account in terms of the said BTA. Accordingly, an amount of Rs. 3,950 million presented under Bank balances
+as at 30 September 2023 is restricted for use.
+
+For and on behalf of the Board of Directors of
+Syngene International Limited
+
+Place :- Bangalore
+Date :- 17 October 2023
+
+Kiran Mazumdar Shaw
+Chairperson
+
+
+Embassy Golf Links Business Park
+Pebble Beach, B Block, 3rd Floor
+No. 13/2, off Intermediate Ring Road
+Bengaluru - 560 071, India
+Telephone: +91 80 4682 3000
+Fax: +91 80 4682 3999
+
+B S R & Co. LLP
+Chartered Accountants
+
+Limited Review Report on unaudited standalone financial results of Syngene
+International Limited for the quarter ended 30 September 2023 and year to date
+results for the period from 01 April 2023 to 30 September 2023 pursuant to Regulation
+33 of Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+To the Board of Directors of Syngene International Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited standalone financial results of Syngene
+International Limited (hereinafter referred to as “the Company”) for the quarter ended 30 September
+2023 and year to date results for the period from 01 April 2023 to 30 September 2023 (“the
+Statement”) (in which are included interim financial information of its employee welfare trust).
+
+2.
+
+This Statement, which is the responsibility of the Company’s management and approved by its Board
+of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in Indian Accounting Standard 34 “Interim Financial Reporting” (“Ind AS 34”), prescribed under
+Section 133 of the Companies Act, 2013, and other accounting principles generally accepted in India
+and in compliance with Regulation 33 of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended (“Listing Regulations”).
+Our responsibility is to issue a report on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 “Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity”, issued by the Institute of Chartered Accountants of India. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to believe
+that the accompanying Statement, prepared in accordance with the recognition and measurement
+principles laid down in the aforesaid Indian Accounting Standard and other accounting principles
+generally accepted in India, has not disclosed the information required to be disclosed in terms of
+Regulation 33 of the Listing Regulations, including the manner in which it is to be disclosed, or that it
+contains any material misstatement.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.:101248W/W-100022
+
+G Prakash
+Partner
+Bengaluru
+17 October 2023
+
+Membership No.: 099696
+UDIN:23099696BGZIGZ5883
+
+Registered Office:
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+Page 1 of 1
+
+
+B S R & Co. LLP
+Chartered Accountants
+
+Embassy Golf Links Business Park
+Pebble Beach, B Block, 3rd Floor
+No. 13/2, off Intermediate Ring Road
+Bengaluru - 560 071, India
+Telephone: +91 80 4682 3000
+Fax: +91 80 4682 3999
+
+Limited Review Report on unaudited consolidated financial results of Syngene
+International Limited for the quarter ended 30 September 2023 and year to date
+results for the period from 01 April 2023 to 30 September 2023 pursuant to Regulation
+33 of Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+To the Board of Directors of Syngene International Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited consolidated financial results of
+Syngene International Limited (hereinafter referred to as “the Parent”), and its subsidiaries (the Parent
+and its subsidiaries together referred to as “the Group”) for the quarter ended 30 September 2023
+and year to date results for the period from 01 April 2023 to 30 September 2023 (“the Statement”),
+being submitted by the Parent pursuant to the requirements of Regulation 33 of the Securities and
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended ("Listing Regulations").
+
+2.
+
+This Statement, which is the responsibility of the Parent’s management and approved by the Parent’s
+Board of Directors, has been prepared in accordance with the recognition and measurement
+principles laid down in Indian Accounting Standard 34 “Interim Financial Reporting” (“Ind AS 34”),
+prescribed under Section 133 of the Companies Act, 2013, and other accounting principles generally
+accepted in India and in compliance with Regulation 33 of the Listing Regulations. Our responsibility
+is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 “Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity”, issued by the Institute of Chartered Accountants of India. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the Securities and Exchange
+Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable.
+
+4.
+
+The Statement includes the results of the following entities:
+
+(i) Syngene International Limited
+(ii) Syngene USA Inc.
+(iii) Syngene Scientific Solutions Limited
+(iv) Syngene Manufacturing Solutions Limited
+(v) Syngene Employee Welfare Trust
+
+Registered Office:
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+Page 1 of 2
+
+
+B S R & Co. LLP
+Limited Review Report (Continued)
+Syngene International Limited
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above, nothing
+has come to our attention that causes us to believe that the accompanying Statement, prepared in
+accordance with the recognition and measurement principles laid down in the aforesaid Indian
+Accounting Standard and other accounting principles generally accepted in India, has not disclosed
+the information required to be disclosed in terms of Regulation 33 of the Listing Regulations, including
+the manner in which it is to be disclosed, or that it contains any material misstatement.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.:101248W/W-100022
+
+G Prakash
+Partner
+Bengaluru
+17 October 2023
+
+Membership No.: 099696
+UDIN:23099696BGZIHA4801
+
+Page 2 of 2
+
+

@@ -1,0 +1,541 @@
+February 08, 2024
+The Secretary
+Listing Department,
+BSE Limited,
+1st Floor, Phiroze Jeejeebhoy Towers
+Dalal Street, Mumbai 400001
+Scrip Code: 540975
+
+The Manager,
+Listing Department,
+The National Stock Exchange of India Ltd
+Exchange Plaza, C-1, Block G
+Bandra Kurla Complex
+Bandra (East), Mumbai 400051
+Scrip Symbol: ASTERDM
+
+Dear Sir/Madam,
+Sub.: Disclosure under Regulation 30 read with Schedule III Part A Clause A of Sub-clause 17 (b) of the
+SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 (“LODR Regulations”)
+Ref: Announcement dated November 14, 2023 for receipt of a confidential complaint relating
+to Wahat Al Aman Home Healthcare LLC (“Wahat”), an overseas subsidiary of the
+Company
+This is in relation to the forensic investigation initiated by the Company in furtherance to the anonymous
+whistle blower complaint received by the Company relating to Wahat Al Aman Home Healthcare LLC
+(“Wahat”), an overseas subsidiary of the Company, which was intimated to Stock Exchange on November
+14, 2023, under Sub-Clause 17(a) of the subject mentioned regulation. The Company, on the instance of the
+Audit Committee, had engaged M/s. BDO UAE ("BDO") for undertaking the investigation in this regard. The
+investigation was aimed at assessing the veracity of the allegations raised in the whistle blower complaint
+and ensuring the integrity of Company's financial and operational practices.
+After a diligent and comprehensive audit process, the investigation was recently concluded and it is
+important to note that the findings do not have any further substantial impact on our financial statements
+or the overall financial health of the Company.
+The Company has retained provision of INR 54.62 crores created during the quarter ended 30 September
+2023 against trade receivables balance.
+The Investigation Report by BDO along with company's management comments were placed at the Board
+Meeting held on February 08, 2024. The same is attached herewith.
+We trust that this disclosure provides the necessary information regarding the investigation conducted by
+the Company and its outcomes. We assure that the Company remains dedicated to transparently addressing
+any challenges and upholding the highest standards of corporate governance.
+Details as required under LODR Regulations read with SEBI Circular No. SEBI/HO/CFD/CFD-PoD1/P/CIR/2023/123 dated July 13, 2023 (“SEBI Circular”) is attached as Annexure-I.
+Kindly take the above said information on record.
+Thank you
+For Aster DM Healthcare Limited
+Digitally signed by HEMISH
+
+HEMISH
+PURUSHOTTAM
+2024.02.08 20:57:19
+PURUSHOTTAM Date:
++05'30'
+
+Hemish Purushottam
+Company Secretary and Compliance Officer
+Enc: Forensic Audit Report of BDO
+
+
+ANNEXURE 1
+S. No.
+1.
+2.
+
+3.
+4.
+
+Particulars
+Actual amount involved in the fraud /default
+(if any);
+Actual impact of such fraud /default on the
+listed entity and its financials
+
+Corrective measures taken by the listed
+entity on account of such fraud/default
+Final forensic audit report (other than for
+forensic audit initiated by regulatory /
+enforcement agencies) on receipt by the
+listed entity along with comments of the
+management, if any.
+
+Description
+INR 54.62 Crores
+The Company has recognised a full provision
+against the trade receivables balance of INR
+54.62 Crores since it is in the process of
+compiling and evaluating evidence to establish
+recoverability of these receivables. On
+completion of the investigations, the Company
+will reassess if any further adjustments and
+disclosures are required.
+Corrective measures taken by entity is Provided
+in BDO report
+Enclosed as Annexure.
+
+
+Forensic Review of transactions of Wahat Al Aman Home Healthcare LLC
+
+Privileged and Confidential
+BDO UAE| February 2024
+
+Please note that the ensuing pages in the update are a summarized version of the final deliverable/report and should not be
+construed as a final deliverable/report from BDO UAE.
+
+
+1. SUMMARY OF OBSERVATIONS
+
+The summary is intended to provide a high-level overview of the observations resulting from our review based on the limited data / information provided by Wahat management. This summary
+should not be considered all inclusive and should be read in conjunction with the detailed observations in the Forensic Report dated 17 January 2024.
+
+
+NOTICE TO READER
+ This Summary Update (“Update”) has been prepared by BDO Chartered Accountants & Advisors (“BDO UAE”, or “we”, or “us”) for Addleshaw Godard (Middle East) LLP (“Addleshaw” or
+“Counsel”) and Aster DM Healthcare FZC (“Aster” or “Client”) to review the books of account and other related records including email communications of key employees of Wahat Al Aman
+Home Healthcare LLC (“Wahat” or “the Company” or “the management”) in accordance with the Engagement Letter dated 24 November 2023 (“Engagement Letter”). We understand that this
+Update has been procured in connection with contemplated legal proceedings by Aster in the DIFC Courts and is therefore subject to legal professional privilege.
+ This Update should be read in its entirety and in conjunction with the Forensic Report dated 17 January 2024 and no conclusions should be drawn on the basis of the observations or annexures
+read in isolation.
+
+ This Update is based on information received up to 21 December 2023, we may come across information that may have bearing on the findings and observations made in this Update subsequent
+to the submission of this Update. In circumstances where additional information may become available with respect to the engagement, we reserve the right to amend our Update accordingly.
+ We have relied on the information provided by the Client; the information was not independently verified by us for correctness and genuineness. Whilst we have taken reasonable steps to
+corroborate the information obtained, we cannot guarantee its reliability or completeness. For these reasons, this Update should be used for guidance purposes only. It should not form the sole
+basis for any decision as to a potential course of action without independent confirmation of its findings; nor should it be relied upon as preferred advice on assets/liabilities in question or the
+concerned entities and individuals to which it relates.
+
+ BDO UAE’s services did not constitute an engagement to provide audit, compilation, review, or attestation services, consequently, no assurance will be expressed. Any communications to the
+Client concerning the Client’s internal controls will require management’s independent assessment, as management is responsible for, among other things, establishing and maintaining
+effective internal control and for identifying the laws and regulations applicable to Client’s activities and ensuring compliance therewith.
+ The sufficiency of the work steps/ procedures is based on discussion and agreement with the management. We make no representation regarding the sufficiency of the procedures performed
+either for the purpose for which this engagement was sought or for any other.
+ Our Update is not intended to be, and shall not be construed to be, investment advice or legal, tax or accounting advice. The Client agrees that it will take to its counsel and advisers for legal,
+tax and accounting and other advice concerning any contemplated actions or other matters relating to the services.
+
+ In order to maintain confidentiality of the individuals identified during the review, we have employed abbreviations / redacted versions of such individuals.
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+3
+
+
+GLOSSARY
+Particulars
+
+Definition
+
+AED
+
+United Arab Emirates Dirham
+
+AC – FM
+
+Assistant Finance Manager of Wahat
+
+AUP
+
+Agreed Upon Procedures
+
+Daman
+
+National Health Insurance Company – Daman
+
+EBITDA
+
+Earnings before interest, taxes, depreciation, and amortization
+
+ERP / ERPNext
+
+Accounting software used by Wahat that reflects the reported
+numbers as per Financials
+
+FY
+
+Financial Year as per the audited financials of Wahat
+
+FY 2019
+
+Period from January 2019 to December 2019
+
+FY 2020
+
+Period from January 2020 to December 2020
+
+FY 2022
+
+Period from January 2021 to March 2022
+
+FY 2023
+
+Period from April 2022 to March 2023
+
+Manzil
+
+Manzil Healthcare Services
+
+MO – RCM
+
+Revenue Cycle Management and Operations Manager of Wahat
+
+NM – RCM
+
+Team Member from Revenue Cycle Management of Wahat
+
+VS – COO
+
+Erstwhile Chief Operating Officer of Wahat
+
+Wahat
+
+Wahat Al Aman Home Healthcare LLC
+
+YTD
+
+Year to Date
+
+YTD September
+2023
+
+Period from April 2023 to YTD September 2023
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+4
+
+
+1. SUMMARY OF OBSERVATIONS
+We noted inflated revenue of AED 23.02 Million i.e. ~7% of the total reported revenue of AED 331.20 Million during our review period. The breakup of total
+reported revenue is as follows:
+
+AED 11,498,952
+Other Revenue
+(4%)
+
+AED 4,861,035
+Manzil Revenue
+(1%)
+
+AED 291,812,587
+Daman Clemittance Revenue
+
+Daman Revenue
+
+AED 291.81 Million
+
+Inflated Daman
+Revenue
+
+AED 23.03 Million
+
+The inflated revenue was identified based on comparison of the
+Clemittance data vis-a-vis claim-wise file of the reported values.
+
+AED 23,029,810
+Inflated Daman
+Revenue
+(7%)
+
+Other Revenue
+
+Due to non-availability of invoice-wise tracking, we have traced
+the overall collections in the bank statements amounting to AED
+9.04 Million during the period FY 2019 to YTD September 2023.
+Refer Annexure 1 for year-wise break up of the unmapped revenue
+collection.
+
+AED 291,812,587
+Daman Revenue
+(88%)
+
+Manzil Revenue
+
+AED
+
+4.86 Million
+
+AED 410,504 is outstanding as at YTD September 2023 pertaining to
+FY 2022
+
+Total Reported Revenue
+331,202,384
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+AED 11.49 Million
+
+5
+
+
+1. SUMMARY OF OBSERVATIONS
+FY 2019 (January – December 2019)
+
+Key Points
+
+Inflated Daman Revenue
+▪ An inflation of AED 3.46 Million, i.e. 6% of the total reported
+Daman revenue amounting to AED 56.85 Million on account
+of excess, fictious and duplicate claims.
+
+ Based on email communications between VS - COO and
+erstwhile management of Wahat, we noted that VS - COO
+was entitled to receive a bonus payout of nine-times
+gross salary amounting to AED 448,635 for achieving the
+targeted EBITDA in FY 2019 and FY 2020 EBITDA. (Refer to
+(Refer to Annexure 4.A, Annexure 4.B and Annexure 4.C,
+Annexure 4.D, Annexure 4.E)
+
+Instances of altered submission documents for AUP review
+▪ Ten claim documents were submitted by MO - RCM to VS COO at the time of AUP review for FY 2019. Of these, we
+identified that three documents were altered by VS - COO at
+the time of submission for AUP review. Refer Annexure 2
+
+FY 2020 (January – December 2020)
+Inflated Daman Revenue
+▪ An inflation of AED 5.62 Million, i.e. 9% of the total reported
+Daman revenue amounting to AED 65.56 Million on account
+of excess and fictious claims.
+Instances of altered submission documents to Auditors
+▪ 12 claim documents were submitted by NM - RCM to VS - COO
+at the time of AUP review for FY 2020. Of these, we
+identified that two claim documents were altered by VS COO at the time of submission to auditors. Refer Annexure 3
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+6
+
+
+1. SUMMARY OF OBSERVATIONS
+FY 2022 (January 2021 – March 2022)
+
+Instances of Misrepresentation to Aster
+Management
+
+Inflated Daman Revenue
+▪ An inflation of AED 3.73 Million, i.e. 4% of the total reported
+Daman revenue amounting to AED 101.09 Million on account
+of excess and fictitious.
+
+ We also noted emails wherein VS - COO shared falsified
+information with Aster Management by altering emails sent
+to confirm Daman outstanding receivable position. (Refer
+Annexure 7.A and Annexure 7.B)
+
+Instances of altered submission documents to Auditors
+▪ Four claim documents were submitted by MO - RCM to VS COO at the time of audit of FY 2022. Of these, we identified
+that all the four documents were altered by VS - COO for
+onward submission to auditors. Refer Annexure 5.
+
+FY 2023 (April 2022- March 2023) and YTD Sept 2023
+Inflated Daman Revenue
+▪ An inflation of AED 10.21 Million, i.e. ~16% of the total
+reported Daman revenue amounting to AED 64.63 Million on
+account of excess and fictitious claims.
+Instances of altered submission documents to Auditors
+▪ 103 claim documents were submitted by MO - RCM to VS - COO.
+Of these, we identified that 31 documents were altered by VS COO at the time of submission to auditors. Refer Annexure 6.
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+7
+
+ A fake domain was created by VS - COO to prepare the
+falsified balance/payment confirmations from Daman.
+(Refer Annexure 8.A, Annexure 8.B, Annexure 8.C,
+Annexure 8.D)
+
+
+1. SUMMARY OF OBSERVATIONS
+Other Key Observations
+ Business expenses related to Wahat were incurred on VS - COO’s personal credit card and subsequently reimbursed to him. Out of
+the total claim of AED 390,530, we sampled ~84% amounting to AED 329,373 of the expenses for further review. We did not note
+any discrepancies for expense claims amounting to AED 320,320.
+ We have not received supporting documents for expenses amounting to AED 9,053. In the absence of supporting documents, we
+are unable to comment on the nature and business purpose of the following expense payments:
+o Car rental amounting to AED 4,240
+o Rhythm Massage amounting to AED 510
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+8
+
+
+AREAS OF IMPROVEMENT AND MANAGEMENT RESPONSES
+#
+
+Areas of Improvement
+
+Management Responses
+
+1
+
+Lack of a robust monthly reconciliation process between
+Clemittance and ERPNext, leaving room for discrepancies in
+reported revenues.
+
+Claim Reconciliation System (CRS) an integrated tool that captures the Claims submittance & Remittance to Government
+Portal – Shafafiya, as used in Abu Dhabi (that populates Clemittance Portal) for almost 90% of the Revenue i.e. Daman
+(Payor). We have initiated system-based revenue reconciliation between submission and reported revenue, which has
+been administered by the finance team.
+
+2
+
+Absence of integrated system for preparation of invoices for
+other revenue streams Cash and Corporate) and raising of
+manual invoices.
+
+The Company is bringing Cash and Corporate invoicing under Clemittance that allows automated review of the claims
+submitted. We are seeking regular confirmation from Corporates and Cash Reconciliation are carried out at regular
+basis.
+
+3
+
+Absence of recording invoice details and sales in the
+ERPNext system for other revenue streams, hindering
+effective receivables tracking.
+
+We are moving from ERP next to Oracle which shall ensure integration and recording of invoices thus supporting
+receivable tracking.
+
+4
+
+Lack of a defined policy for cash handling and other revenue.
+
+The Company has strengthened its controls through the segregation of responsibilities for Collection and Deposit. The
+Finance team oversees the daily deposits with the banks and their reconciliation with the Reported Revenue numbers.
+Currently, monthly Cash handling is INR 4-5 lacs/mnth.
+
+5
+
+Lack of a centralized system for accurate documentation of
+employee reimbursements, including bills and exception
+approvals.
+
+A clear definition of Delegation of Authority (DOA) has been established for approvals basis the amount and nature of
+business spend. Expenses are allowed to be claimed only with the Expense Supporting. A central Loss Prevention team
+conducts quality checks for process compliance and validation of claims submitted.
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+9
+
+
+2. ANNEXURES
+
+
+2. ANNEXURE 1
+Year-wise Breakdown of Collections Identified in the Bank Statement
+Amounts in AED
+
+Year
+
+Period
+
+Other Revenue
+
+Collections Identified
+
+2019
+
+January 2019 to December 2019
+
+1,182,341.00
+
+158,014.00
+
+1,024,327.00
+
+2020
+
+January 2020 to December 2020
+
+680,651.98
+
+416,653.00
+
+263,998.98
+
+2022
+
+January 2021 to March 2022
+(15 Months)
+
+2,258,501.79
+
+1,905,502.00
+
+352,999.79
+
+2023
+
+April 2022 to March 2023
+
+3,487,619.80
+
+3,289,164.00
+
+198,455.80
+
+YTD Sept 23
+
+April 2023 to YTD September 2023
+
+3,889,837.00
+
+3,273,081.00
+
+616,756.00
+
+11,489,951.57
+
+9,042,414.00
+
+2,456,537.57
+
+Total
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+11
+
+Unmapped Collections
+• Due to limited bank
+remitters details available
+for FY 19, FY 20 and Q1- 21,
+we were unable to identify
+collection amounting to AED
+1.64 Million
+
+
+2. ANNEXURE 2
+Revenue samples shared with AUP auditor for FY 2019 (1/3)
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+12
+
+
+2. ANNEXURE 2
+Revenue samples shared with AUP auditor for Agreed Upon Procedures for FY 2019 (2/3)
+
+Summary Update– Forensic Review of Wahat | Privileged and Confidential
+
+13
+
+

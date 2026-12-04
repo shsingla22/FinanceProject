@@ -1,0 +1,14 @@
+JAYANTA
+            Digitally signed by JAYANTA CHOUDHURY
+            DN: c=IN, o=PERSONAL, title=1523,
+            pseudonym=4e3c8bb8a2074974bb0614d7fc00f761,
+            2.5.4.20=a9ee9a419cdbf90d70de95ab279e5b99f9b7e8b754
+            68bf4c16e86895664d60e4, postalCode=731240, st=West
+
+
+CHOUDHURY
+            Bengal,
+            serialNumber=c6b959f054530783b7ad1f97fef929e3a57f5ad
+            790aee6d76842d4f62a547a23, cn=JAYANTA CHOUDHURY
+            Date: 2024.04.08 15:28:01 +05'30'
+

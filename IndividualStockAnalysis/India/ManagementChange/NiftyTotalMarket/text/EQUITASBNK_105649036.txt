@@ -1,0 +1,946 @@
+October 19, 2023
+National Stock Exchange of India Limited
+Exchange Plaza
+Bandra Kurla Complex
+Mumbai – 400 051
+
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street
+Mumbai – 400 001
+
+Symbol : EQUITASBNK
+
+Scrip Code : 543243
+
+Dear Sir
+Sub: Submission of Investors /Analysts presentation
+Pursuant to Regulation 30(2) and other applicable clauses of SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, please find enclosed the Investors presentation
+on the Unaudited Financial Results of the Bank for the quarter and half-year ended September
+30, 2023.
+The same is also available on the website of the Bank and can be accessed using the below link
+Click here
+Kindly take the above information on record.
+Thanking you,
+Yours faithfully,
+For Equitas Small Finance Bank Limited
+
+NATARAJAN
+RAMANATH
+AN
+
+Digitally signed by NATARAJAN RAMANATHAN
+DN: c=IN, o=Personal,
+pseudonym=b32c4ff5af64843e72b58ce60c353405
+,
+2.5.4.20=88b6d46570e69ab209245c40d75f3794dd
+2012661a3bfca662d2d60208e98631,
+postalCode=600075, st=TAMIL NADU,
+serialNumber=311be2c6d6a94657abc0c5f6d4144
+9126b6b956de629c31b0c1fb590e068c9e3,
+cn=NATARAJAN RAMANATHAN
+Date: 2023.10.19 19:21:36 +05'30'
+
+N Ramanathan
+Company Secretary
+Encl: a/a
+
+
+Investor Presentation
+Q2FY24
+
+BEYOND BANKING
+When you bank with us, you contribute towards a better society
+
+
+Disclaimer
+Disclaimer:
+The information in this document, including facts and figures, is being provided by Equitas Small Finance Bank Limited (the “Bank”) for informational purposes only and could be
+subject to change without notice. The information has also not been independently verified. No representation or warranty, express implied, is made as to the accuracy, completeness
+or fairness of the presentation and the information contained herein and no reliance should be placed on such information. The Bank or any other parties whose name appears herein
+shall not be liable for any statements made herein or any event or circumstances arising therefrom.
+This presentation or any part of it or the fact of its, form the basis of, or be relied on in connection with, any contract or commitment therefore. This document has not been and will
+not be reviewed or approved by any statutory or regulatory authority in India or any other jurisdiction or by any stock exchanges in India or elsewhere This document and the
+contents hereof are restricted for only the intended recipient(s). This document and the contents hereof should not be (forwarded or delivered or transmitted in any manner
+whatsoever, to any other person, other than the intended recipients(s) or reproduced in any manner whatsoever. Any forwarding, distribution or reproducing of this document in
+whole or in part is unauthorized.
+
+Forward Looking Statements:
+
+Certain statements in this document with words or phrases such as “ will”,“ etc. and similar expressions or variation of these expressions or those concerning our future prospects are
+forward looking statements. Actual results may differ materially from those suggested by the forward looking statements, due to a number of risks or uncertainties associated with
+the expectations. These risks and uncertainties include, but not limited to, our ability to successfully implement our strategies, change in government policies etc. The Bank may, from
+time to time, make additional written and oral forward looking statements, including statements contained in the Bank’s filings with the stock exchanges and our reports to
+shareholders.
+The Bank does not undertake to update any forward looking statements that may be made from time to time by or on behalf of the Bank.
+GNPA ,NNPA & Gross Advances across the presentation refers to GNPA, NNPA & Gross Advances including IBPC sold
+
+2
+
+
+Table of Contents
+1.
+
+Key Highlights
+
+2.
+
+Financial
+Performance
+
+3.
+
+Advances
+
+4.
+
+Liabilities &
+Branch Banking
+
+5.
+
+Digital Banking
+
+6.
+
+Financials
+
+3
+
+
+Key Highlights
+
+4
+
+
+Snapshot
+Operational
+
+18 States and UTs
+
+956 Banking Outlets
+356 ATMs*
+
+303 Business
+Correspondents
+
+21,862 employees
+
+Asset Offerings
+
+Liability Profile
+
+Financials
+
+Gross Advances:
+Rs. 31,229 Cr [Rs.22,779 Cr]
+SBL- 37%, VF - 25%,
+MFI- 19%, HF-11%
+MSE – 3%, NBFC – 3%
+
+Total Deposits:
+Rs. 30,839 Cr [Rs. 21,726 Cr]
+CASA – 34%, TD – 66 %
+
+Disbursements for Q2FY24:
+Rs. 4,961 Cr [Rs. 3,845 Cr]
+SBL – 30%, VF - 27%,
+MFI – 28%, HF- 10% ,
+MSE – 2%, NBFC – 1%
+
+Third Party Products:
+Premium Collected for Q2FY24
+Rs. 33 Cr [Rs. 35 Cr]
+Mutual Fund AUM
+Rs. 249 Cr [Rs. 206 Cr]
+
+Asset Quality:
+GNPA: 2.12% [3.82%]
+NNPA: 0.91% [1.93%]
+PCR: 57.72% [50.49%]
+
+Daily Average Cost of
+Funds for Q2FY24:
+7.21% [6.25%]
+SA – 6.17%, TD – 7.91%
+
+NIM for Q2FY24:
+8.43% [9.00%]
+
+Yield on Advances:
+17.41% for Q2FY24 [17.10%]
+
+CASA Ratio:
+34% [48.05%]
+
+RoA: Q2FY24 at 2.03% [1.60%]
+RoE: Q2FY24 at 14.62% [10.57%]
+
+PAT for Q2FY24:
+Rs. 198 Cr [Rs. 116 Cr]
+
+Shareholders funds
+CRAR –21.33%
+Tier I – 20.65%
+Tier II – 0.68%
+
+*Including 353 onsite and 3 offsite ATMs | Figures in [] represent Q2FY23 data
+
+5
+
+
+Key Highlights
+Key message
+•
+
+Sustained Credit growth with advances growing at 37% YoY and 6% QoQ
+
+•
+
+TD grows healthy at 82 % YoY supported by 58% YoY growth in retail TD; CASA remains flat as money moves towards TD
+
+•
+
+Bank sold Rs 162Crs of NPA assets to ARC during Q2FY24
+
+•
+
+Asset quality remains under control; made additional provisions of Rs 28.04 Crs during the quarter
+
+Profit & Loss
+•
+
+NII grew 26% YoY and 3% QoQ, Other income grew 40% YoY and 8% QoQ
+
+•
+
+Opex grew 24% YoY and 3% QoQ as the Bank continues to invest in technology & new products
+
+•
+
+PPoP grew 36% YoY. PPoP to assets stands at 3.38% for the quarter
+
+•
+
+PAT stood at Rs. 198 Crs for Q2FY24, growth of 70% YoY and 3.63 % QoQ
+
+•
+
+RoA and RoE for Q2FY24 stands at 2.03% and 14.62% respectively.
+
+6
+
+
+Highlights
+Asset Quality & Provisioning
+•
+
+GNPA improved by 170 bps YoY to 2.12% in Q2FY24 as compared to 3.82% in Q2FY23 and improved
+by 48 bps as compared to 2.60% in Q1FY24
+
+•
+
+NNPA improved by 102 bps YoY to 0.91 % in Q1FY24 as compared to 1.93% in Q2FY23 and improved
+by 21 bps QoQ as compared to 1.12% in Q1FY24
+
+•
+
+Additional provisions of Rs. 28.04 Crs made during the quarter to strengthen coverage.
+
+•
+
+Gross Slippages Stands at 3.47% for Q2 FY24
+
+Business Update
+•
+
+NR customers base across 100+ countries & NR TD book crossed Rs 1000 Crs during Q2FY24
+
+•
+
+InsurTech platform launched to provide customers with a enhanced digital insurance buying
+experience.
+
+•
+
+Added 29 banking outlets across states like Andhra Pradesh, Karnataka, Telangana. Majority of the
+outlets are asset centers.
+
+•
+
+Yield on disbursement further improves as lending rates across products increase.
+
+7
+
+
+Our Presence
+States
+
+Map not to scale
+
+Advances (%)
+
+Deposits (%)
+
+Andhra Pradesh
+
+2%
+
+3%
+
+Chandigarh
+
+-
+
+3%
+
+Chhattisgarh
+
+1%
+
+2%
+
+Delhi
+
+1%
+
+8%
+
+Gujarat
+
+5%
+
+5%
+
+Haryana
+
+2%
+
+Himachal Pradesh
+
+0.10%
+
+Karnataka
+
+11%
+
+9%
+
+Kerala
+
+0.10%
+
+1%
+
+Madhya Pradesh
+
+3%
+
+4%
+
+Maharashtra
+
+14%
+
+12%
+
+Pondicherry
+
+1%
+
+0.46%
+
+Punjab
+
+2%
+
+7%
+
+Rajasthan
+
+4%
+
+6%
+
+Tamil Nadu
+
+50%
+
+29%
+
+Telangana
+
+2%
+
+3%
+
+Uttar Pradesh
+
+1%
+
+Uttarakhand
+
+0.30%
+
+2%
+-
+
+5%
+
+27 Punjab
+1 Chandigarh
+30 Haryana
+68 Rajasthan
+
+. Districts present in | Branch network
+
+Himachal Pradesh 3
+
+Uttarakhand 1
+Delhi 14
+Uttar Pradesh 15
+
+60 Gujarat
+
+Madhya Pradesh 57
+Chhattisgarh 24
+
+152 Maharashtra
+
+106 Karnataka
+
+Telangana 20
+Andhra Pradesh 34
+Puducherry 4
+
+7 Kerala
+
+Tamil Nadu 333
+
+
+Financial Performance – Quarterly Trends
+
+9
+
+
+Key Ratios
+Daily Avg Cost of Funds
+
+6.61%
+6.25% 6.41%
+
+6.94%
+
+7.21%
+
+9.00% 9.01% 9.10% 8.76%
+
+8.43%
+
+RoA
+
+Cost to Assets
+
+Net Interest Margin (NIM)
+
+6.63%
+
+6.42% 6.42% 6.37%
+
+2.21% 2.28% 2.10% 2.03%
+
+6.10%
+1.60%
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Credit Cost
+
+GNPA & NNPA
+GNPA
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Provision Coverage Ratio
+
+RoE
+
+NNPA
+
+1.62%
+3.82%
+
+1.29%
+
+0.84%
+
+0.84% 0.83%
+
+56.90%
+
+3.46%
+2.60% 2.60%
+
+2.12%
+
+57.79% 57.72%
+
+14.94%
+
+15.52%
+
+14.54%14.62%
+
+10.57%
+50.49% 50.84%
+
+1.93% 1.73% 1.14% 1.12% 0.91%
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+Q2FY23 Q3FY23 Q4FY23 Q1FY24 Q2FY24
+
+10
+
+
+Income Evolution
+Net Income Evolution^ (Rs. Cr)
+
+610
+
+647
+
+115
+
+127
+
+Q2FY23
+
+Q3FY23
+NII
+
+743
+
+707
+
+PPoP / Assets (%)
+766
+3.33%
+
+215
+Q4FY23
+
+150
+Q1FY24
+
+3.62%
+
+3.79%*
+
+Q3FY23
+
+Q4FY23
+
+3.38%
+
+Q1FY24
+
+Q2FY24
+
+161
+Q2FY24
+
+Q2FY23
+
+Other Income (Net)
+
+Liability Fee Income (Rs .Cr)
+
+Other Income [Net] Contribution^ (%)
+
+19
+3.0 0%
+
+2.5 0%
+
+12
+
+2.58%
+
+2.0 0%
+
+3.42%
+
+13
+
+16
+
+23
+18
+12
+
+1.5 0%
+
+1.0 0%
+
+1.58%
+
+1.64%
+
+1.64%
+
+1.65%
+
+12
+
+11
+TPP Income
+
+0.5 0%
+
+15
+
+General & Other Income
+
+0.0 0%
+
+-0.50%
+
+Q2FY23
+
+Q3FY23
+
+Q4FY23
+
+Q1FY24
+
+^Other income Includes Rs 70 Crs Income from Sale to ARC in Q4FY23
+
+Q2FY24
+
+Q2FY23
+
+Q3FY23
+
+Q4FY23
+
+Q1FY24
+
+Q2FY24
+
+*Core PPoP – PPoP excluding income from sale to ARC
+
+11
+
+
+Opex evolution
+Rs. Cr
+
+Q2FY23
+
+Q3FY23
+
+Q4FY23
+
+Q1FY24
+
+Q2FY24
+
+Employee expenses
+
+275
+
+292
+
+304
+
+328
+
+332
+
+Other expenses (net of digital expenses)
+
+187
+
+182
+
+207
+
+224
+
+232
+
+Depreciation
+
+21
+
+21
+
+25
+
+29
+
+33
+
+Total Operating expenses
+
+483
+
+495
+
+536
+
+581
+
+597
+
+18,962
+
+20,005
+
+20,563
+
+20,996
+
+21,862
+
+No. of employees
+
+Cost to Income
+
+66.58%
+63.95%
+
+Q3FY23
+
+64.37%
+
+Q1FY24
+
+Q2FY24
+
+62.87%
+*
+
+Q2FY23
+
+65.05%
+
+58.09%
+
+Q4FY23
+
+* Including the Income from ARC Sale of Rs 70 Crs
+
+12
+
+
+Advances
+
+13
+
+
+Advances evolution
+Q2FY23
+
+Q3FY23
+
+Q4FY23
+
+Q1FY24
+
+Q2FY24
+
+YoY % Contribution %
+
+Micro Finance
+
+4,144
+
+4,600
+
+5,225
+
+5,626
+
+5,878
+
+42%
+
+19%
+
+Small Business Loans (SBL)
+
+8,725
+
+9,312
+
+10,083
+
+10,787
+
+11,550
+
+32%
+
+37%
+
+Housing Finance
+
+2,121
+
+2,463
+
+2,873
+
+3,206
+
+3,582
+
+69%
+
+11%
+
+Vehicle Finance
+
+5,641
+
+6,203
+
+6,971
+
+7,342
+
+7,777
+
+38%
+
+25%
+
+Used CV
+
+3,015
+
+3,226
+
+3,463
+
+3,540
+
+3,675
+
+22%
+
+12%
+
+New CV
+
+2,150
+
+2,404
+
+2,793
+
+2,960
+
+3,118
+
+45%
+
+10%
+
+Used Car
+
+476
+
+573
+
+715
+
+842
+
+984
+
+107%
+
+3%
+
+MSE Finance
+
+1,157
+
+1,172
+
+1,175
+
+1,093
+
+1,038
+
+-10%
+
+3%
+
+NBFC
+
+709
+
+872
+
+1,184
+
+1,178
+
+1,042
+
+47%
+
+3%
+
+Others†
+
+282
+
+293
+
+350
+
+369
+
+362
+
+28%
+
+1%
+
+22,779
+
+24,915
+
+27,861
+
+29,601
+
+31,229
+
+37%
+
+100%
+
+Rs Cr
+
+Gross Advances
+
+† Others includes loan-against-gold, unsecured business loans, overdrafts against fixed deposits ,staff loans and reverse repo of more than 14 days
+
+14
+
+

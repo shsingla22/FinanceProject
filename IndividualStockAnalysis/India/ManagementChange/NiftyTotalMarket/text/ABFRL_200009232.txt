@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-11T06:01:34Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: ABFRL ; t: Aditya Birla Fashion and Retail Limited ; t: Birla Group Holdings Private Limited ; t: Promoter ; t: 31-Mar-2022 ; t: Kumar Mangalam Birla ; t: Promoter Group ; t: Aditya Vikram Kumar Mangalam Birla HUF ; t: Neerja Birla ; t: Rajashree Birla ; t: Vasavadattta Bajaj ; t: IGH Holdings Private Limited ; t: Grasim Industries Limited ; t: Umang Commercial Company Private Limited ; t: Hindalco Industries Limited ; t: Pilani Investment and Industries Corporation Limited ; t: Birla Consultants Limited ; t: Birla Industrial Finance (India) Limited ; t: Birla Industrial Investments (India) Limited ; t: ABNL Investments Limited
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26

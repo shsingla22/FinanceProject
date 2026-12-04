@@ -1,0 +1,174 @@
+HFCL Limited
+
+\ ■
+
+(formerly Himachal Futuristic Communications Ltd.)
+
+8, Commercial Complex, Masjid Moth, Greater Kailash - 11,
+New Delhi -110048, India
+Tel
+: (+9111) 3520 9400, 3520 9500 Fax: (+9111) 3520 9525
+Web : www.hfcl.com
+Email
+secretarial@hfcl.com
+
+HFCL GROUP
+
+January 05, 2022
+
+HFCL/SEC/21-22
+
+The BSE Ltd.
+
+The National Stock Exchange of India Ltd.
+
+1 st Floor, New Trading Wing, Rotunda Building
+Phiroze Jeejeebhoy Towers, Dalal Street, Fort
+Mumbai - 400001
+corp.relations@bse indi a.com
+
+Exchange Plaza, 5 t h Floor, C - 1, Block G
+Bandra - Kurla Complex, Bandra (E)
+Mumbai - 400051
+cmlist@nse.co.in
+
+Security Code No.: 500183
+
+Security Code No.: HFCL
+
+RE:
+
+Intimation under Regulation 30 read with Schedule III to the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015.
+
+Subject: Press Release: HFCL powers its Network offerings with Al, joins hands with Aprecomm.
+Dear Sir(s)/ Madam,
+We are pleased to announce to all our stakeholders that HFCL Limited has announced powering its
+network offerings with Artificial Intelligence (Al) based Analytics, partnering with Aprecomm, the
+leading AI-powered Wi-Fi analytics technology provider.
+
+Having successfully deployed and tested the AI based solution in its PM-WAN! deployments, the Company
+now plans to integrate these analytics capabilities for a wider range of its products and solutions.
+
+We are also enclosing a Press Release in this connection.
+
+We request to take the above information on your records and disseminate the same on your respective
+websites.
+Thanking you.
+Yours faithfully,
+For HFCL Limited
+
+l•
+
+(Manoj Baid)
+
+-·
+
+Senior Vice-President (Corporate) &
+Company Secretary
+
+Encl.: Press Release.
+
+Regd. Office & Works: 8, Electronics Complex, Chambaghat, Solan-173 213 (H.P.) Tel.: (01792) 230644, 230645, 230647, Fax: (01792) 231902
+Corporate Identity Number: L64200HP1987PLC007466
+
+
+Press Release
+For immediate Release
+
+HFCL powers its Network offerings with Al, joins hands with Aprecomm
+New Delhi, January 5, 2022 - HFCL Limited (HFCL), leading tel~com equipment manufacturer and
+technology provider, has announced powering its network offerings with Artificial Intelligence (Al)
+based Analytics, partnering with Aprecomm, the leading Al-powered Wi-Fi analytics technology
+provider. Having successfully deployed and tested the Al based solution in its PM-WAN I deployments,
+the Company now plans to integrate these analytics capabilities for a wider range of its products and
+solutions. Henceforth, HFCL's entire 10 product portfolio will have seamlessly integrated Al-powered
+network analytics, enhancing the experience for network service providers as well as the end users.
+With enhanced Al powered analytics, HFCL's wireless solutions ensure a consistent and optimal
+wireless network performance by monitoring customer experience on a real time basis and
+automatically calibrate the Wi-Fi network parameters through its cloud management platform cNMS.
+The automatic network optimization in real time is achieved using Aprecomm's VWE Al engine duly
+integrated in all HFCL 10 Wi-Fi products.
+The network operators and administrators get a well-equipped dashboard covering a range of network
+parameter analytics including event analysis, deployment assist, measure user index, measure user
+experience through correlation, insights, etc. The newly added feature will help HFCL enable all their
+customers - Carrier, Enterprise, and Service Provider - to offer enhanced connectivity experience to
+millions of end users.
+HFCL has already deployed this solution in all its PM-WANI deployments, monitoring thousands of
+clients on daily basis and enabling any issue resolution with a click of a button. It has ensured enhanced
+Quality of experience (QoE) using Aprecomm Evolv engine, which provides Al suggestions to resolve
+deployment issues that otherwise require human intervention. HFCL plans to offer this Al solution to
+its existing customer for over 100K existing deployments and plans to make it available for all its new
+customers by default.
+Speaking about the collaboration Mr. Mahendra Nahata, Managing Director, HFCL said, "/ am elated
+
+with the partnership with Aprecomm. Integration of Aprecomm's Al-powered solutions to our platform
+enables HFCL to offer enhanced user experience with added reliability and security to our customers.
+This partnership will help us to build resilient networks for people worldwide in all kinds of
+deployments. We are looking forward to expand this integration to even our switching portfolio.
+11
+
+Mr. Jitendra Chaudhary, Executive President, HFCL commented, "We are glad to empower all our
+existing and future custom.ers with an added level of network experience, reliability and security with
+the Al based networking. We strongly believe this will bring a new revolution in quality of experience
+for end users."
+
+"Having reliable Internet connectivity has become extremely essential in today's world. Programs like
+PM-WAN/ are driving us closer to this dream. Network Intelligence and Self-Management will play vital
+roles with this Increased Connectivity. We are very pleased to partner with HFCL and bring this
+
+
+intelligence to their Wi-Fi portfolio and beyond", added Pramod Gummaraj, Co-Founder and CEO,
+Aprecomm.
+
+"Wi-Fi deployments are quite agile and are constantly changing, managing them has always posed the
+greatest challenge among enterprise networks. HFCL APs by integrating Aprecomm VWE is now able
+to correlate and curate terabytes of data on these networks, providing real-time insights and
+recommendations, making the customers Wi-Fi network more fluid." says Guharajan Sivakumar, CoFounder & CTO, Aprecomm.
+
+About HFCL
+
+HFCL Limited is a leading technology enterprise engaged in manufacturing of high-end Transmission
+and Access Equipment, Optical Fiber, Optical Fiber Cables (OFC) and is specialized in setting up modern
+communication network for Telecom Service Providers, Railways and Defence.
+The Company has state-of-the-art Optical Fiber and Optical Fiber Cable manufacturing plants at
+Hyderabad, Optical Fiber Cable manufacturing plant in Goa and in its subsidiary i.e. HTL Limited at
+Chennai along with FRP and ARP Rod manufacturing plant in its subsidiary at Hosur.
+The Company's in-house Centre for Excellence in Research located at Gurgaon & Bengaluru along with
+invested R&D Houses and other collaborators at different locations in India and abroad, innovate
+futuristic range of technology products and solutions. Some of the newly developed products through
+R&D are Wi-Fi Systems, Unlicensed Band Radios, Switches, Electronic Fuses, Electro optic devices, and
+Video Management Systems. There is a suite of products under development, which include Software
+Defined Radios, Routers, PON, 5G Transport and Radio products, Wi-Fi 6 access points, Point-tomultipoint Radios and Ground Surveillance Radars among others.
+Visit www.hfcl.com for more information .
+About Aprecomm
+
+Aprecomm is an industry game-changer with an Al-enabled Software Stack to understand Customer
+Wi-Fi Experience. Aprecomm offers cloud-based automated solutions to enhance Wi-Fi performance .
+
+For further details please contact:
+HFCL Limited
+
+Adfactors PR
+
+Manoj Baid/Amit Agarwal
+
+Poonam Saney Makhija/ Shivangi Sinha
+
+Email :
+
+Email:
+
+manoj.baid@hfcl.com
+
+poonam .saney@adfactorspr.com
+
+amit.agarwal@hfcl .com
+
+shivangi .sinha@adfactorspr.com
+
+Contact: 011 3520 9400
+
+Contact: 9819004968/ 9836643500
+
+

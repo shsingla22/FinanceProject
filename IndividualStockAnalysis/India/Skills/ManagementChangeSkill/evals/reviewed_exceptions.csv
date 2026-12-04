@@ -1,0 +1,83 @@
+check,symbol,note
+E5,ABFRL,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,GRASIM,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,RAYMOND,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,UNOMINDA,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,WIPRO,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,AFFLE,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,PRSMJOHNSN,"Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+E5,APARINDS,Read 2026-11-26: the filing text reads Chief Executive Officer of the Cable Solutions business; the exchange headline drops the division.
+E5,ASHAPURMIN,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,BAJAJELEC,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,BERGEPAINT,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,CRISIL,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,FORTIS,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,HDFCLIFE,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,MANYAVAR,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,OSWALPUMPS,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,SAFARI,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,SOBHA,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,STLTECH,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,V2RETAIL,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,VGUARD,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,RKFORGE,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,PARADEEP,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,RATEGAIN,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,JUBLPHARMA,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,BLS,"Read 2026-11-26: the same person re-appointed for a further term; the exchange headline says ""Appointment""."
+E5,CAMS,"Read 2026-11-26: a press release about MF Central, a joint venture — not the company's own seat."
+E5,KFINTECH,"Read 2026-11-26: a press release about MF Central, a joint venture — not the company's own seat."
+E5,EICHERMOT,"Read 2026-11-26: the seat is at VE Commercial Vehicles, a joint venture."
+E5,LATENTVIEW,Read 2026-11-26: the CFO withdrew his resignation and continues; no change.
+E5,LICI,"Read 2026-11-26: one of several Managing Directors serving under the chief executive (LIC's CEO & MD, SBI's Chairman)."
+E5,SBIN,"Read 2026-11-26: one of several Managing Directors serving under the chief executive (LIC's CEO & MD, SBI's Chairman)."
+E5,LTTS,Read 2026-11-26: the CFO was made Executive Director & CFO; he already held the CFO seat.
+E5,PRICOLLTD,Read 2026-11-26: the Managing Director became Chairman & Managing Director; he already held the MD seat.
+E5,PURVA,Read 2026-11-26: two headlines: (1) re-appointment of the same Managing Director; (2) the headline says Chief Financial Officer but the filing text appoints Mr. Amit Narain Ahuja as Chief Risk Officer — the exchange headline is wrong.
+E5,RCF,Read 2026-11-26: the Director (Finance) & CFO continues in the seat; a formal re-appointment.
+E5,SANOFI,Read 2026-11-26: the filing only reports government approval for an appointment that took effect before the window.
+E5,WELENT,Read 2026-11-26: the same Managing Director given an added interim role; the other seats named are divisions.
+E4,ACC,"Read 2026-11-26: the cement-business CFO moved on 22 November 2025 (Orient Cement filing of 21 November 2025), four days before the window opens; the filings in the window only list the successor."
+E4,AMBUJACEM,"Read 2026-11-26: the cement-business CFO moved on 22 November 2025 (Orient Cement filing of 21 November 2025), four days before the window opens; the filings in the window only list the successor."
+E4,AVALON,"Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+E4,AXISCADES,"Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+E4,PARADEEP,"Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+E4,SUBROS,"Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+E4,UCOBANK,"Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+E4,TEGA,"Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+E4,EXIDEIND,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,FORTIS,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,NH,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,KIMS,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,PPLPHARMA,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,LODHA,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,TRIVENI,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,REDINGTON,"Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+E4,IDEA,"Read 2026-11-26: the CEO changed on 19 August 2025 (filing of 14 August 2025), before the window."
+E4,INOXGREEN,"Read 2026-11-26: the roster read ""InoxGFL Group"" as a name; the same group CFO continues."
+E4,INOXWIND,"Read 2026-11-26: the roster read ""InoxGFL Group"" as a name; the same group CFO continues."
+E4,LEMONTREE,Read 2026-11-26: Kapil Sharma signs as Executive Director & CFO in filings of September to November 2026; the roster picked another person.
+E4,LOTUSDEV,Read 2026-11-26: Rakesh Gupta is named CFO in press releases through October 2026; Sanjay Kumar Jain is the CEO.
+E4,PRAJIND,Read 2026-11-26: the CFO was made Joint Managing Director & CFO; the Managing Director continues.
+E4,SBIN,Read 2026-11-26: one of several Managing Directors under the Chairman.
+E4,SONATSOFTW,Read 2026-11-26: the earlier call's roster put the CEO / MD in the CFO seat; the CFO named in the later call is the CFO in the filings throughout.
+E4,SUPRIYA,Read 2026-11-26: the earlier call's roster put the CEO / MD in the CFO seat; the CFO named in the later call is the CFO in the filings throughout.
+E4,SUNPHARMA,Read 2026-11-26: no filing in the window or the lead-in states a change of Managing Director; the hand-over predates the documents read. Not confirmed from a filing.
+E4,TBOTEK,"Read 2026-11-26: two joint Managing Directors, both continuing; the calls list one or the other."
+E4,DELHIVERY,"Read 2026-11-26: announced 5 November 2025, effective 1 January 2026 — a real change the first runs missed because the announcement predates the window; the lead-in filings are now read."
+E4,PCBL,"Read 2026-11-26: the Managing Director changed on 3 November 2025 (filing of that date), before the window; the December 2025 filing is the shareholders' approval of it."
+E5,RELAXO,"Read 2026-12-02: two promoter-family executives were re-designated Co-Chief Executive Officers from 1 April 2026; a joint seat, no outgoing chief executive named; the report lists a company's single chief executive."
+E10,JPPOWER,"Read 2026-12-02: the passage is from the resolution plan of Jaiprakash Associates, the former parent ('the Corporate Debtor shall stand delisted'); it is not about Jaiprakash Power Ventures, whose shares traded on NSE on 1 December 2026 (close 13.21)."
+E11,APLAPOLLO,"Read 2026-12-02: in progress; the 1.58% left with the other promoter-group members is 28.18% less the 26.38% being sold, worked out by the reading and marked so in the report; the register cannot show the change yet."
+E11,EDELWEISS,Read 2026-12-02: the filings on the reclassification request do not give the two leaving promoters' holdings; the report says 'not stated'.
+E11,IIFLCAPS,Read 2026-12-02: 51% is what Fairfax holds on completion of the purchase from the promoters (38.04% on 19 November 2026); the register row of 4 November 2026 still shows the earlier promoters alone (25.8%).
+E11,JSWDULUX,"Read 2026-12-02: the open offer was made in 2025, before the window whose filings are read; the documents of the window state its result (about 0.44% tendered)."
+E11,MANAPPURAM,"Read 2026-12-02: the open offer followed the March 2025 agreement, before the window; the new promoter group agrees with the register (41.66%)."
+E11,VIPIND,"Read 2026-12-02: the open offer followed the July 2025 agreement, before the window; the 2.32-point gap to the register is other promoter-group holders outside the two named (42.35% in total, as the basis line says)."
+E2,CHOLAFIN,Read 2026-12-03 (year to 2025-11-26): two promoter-group entities holding no shares asked to be reclassified; the holding only drifted across 50%. No change of owner.
+E2,WELCORP,Read 2026-12-03 (three years): the promoter holding drifts either side of 50% (49.77%–50.01%); the same promoters throughout.
+E2,JUSTDIAL,"Read 2026-12-03 (year to 2022-11-27): Reliance Retail Ventures took control on 1 September 2021, before the five years begin; nothing changed in the window."
+E2,ADVENZYMES,Read 2026-12-03 (year to 2022-11-27): fourteen minor promoter-group members holding 0.94% asked to be reclassified; the controlling promoters are unchanged and the holding slipped under 50%.
+E2,METROPOLIS,Read 2026-12-03 (year to 2022-11-27): the promoter holding drifted from 50.33% to 49.76%; nobody arrived or left.
+E2,JAMNAAUTO,Read 2026-12-03 (year to 2022-11-27): the Jauhar family held about 50% throughout; a gift inside the family and a pending transmission.
+E3,FORTIS,"Read 2026-12-03 (year to 2025-11-26): IHH Healthcare has been the promoter since 2018; the open offer of 2025 is the long-stalled one that followed that acquisition. Same controller: a stake change, not a new owner."

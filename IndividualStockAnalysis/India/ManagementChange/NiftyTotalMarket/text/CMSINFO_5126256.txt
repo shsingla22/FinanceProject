@@ -1,0 +1,853 @@
+CMSINFO/2211/008
+
+November 28, 2022
+
+To,
+BSE Limited
+Listing Department,
+1st Floor, PJ Towers,
+Dalal Street,
+Fort, Mumbai – 400 001
+Scrip Code: 543441
+
+National Stock Exchange of India Limited
+Listing Department,
+Exchange Plaza, C-1, Block-G,
+Bandra Kurla Complex, Bandra(East),
+Mumbai – 400 051
+Symbol: CMSINFO
+
+Sub: Submission of Postal Ballot Notice
+Dear Sir/Madam,
+With reference to the captioned subject and pursuant to Regulation 30 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations’), we herewith
+enclose a copy of Postal Ballot Notice along with the Explanatory Statement (" Postal Ballot Notice")
+dated November 28, 2022 seeking approval of Shareholders of the Company for amendment to the
+CMS employees stock option plan 2016, the CMS management stock option plan 2016, and the CMS
+CEO stock option plan, 2016 of the company. The Postal Ballot Notice is being sent to the
+Shareholders of CMS Info Systems Limited ("the Company") to seek approval by way of electronic
+voting ("e-voting") in respect of the special business as set out therein.
+In accordance with the applicable circulars of Ministry of Corporate Affairs (“MCA Circulars”) and
+provisions of Listing Regulations, the aforesaid Notice is being sent only by email to all the
+Shareholders of the Company who have registered their email addresses with the Depository(s)/
+Registrar and Share Transfer Agent ("RTA") or respective Depository Participants and whose names
+are recorded in the Register of Members / Beneficial Owners as on the Cut-off date i.e. Friday,
+November 25, 2022. During the e-voting period, members of the Company, holding shares either in
+physical form or in dematerialised form, as on the cut-off date i.e. Friday, November 25, 2022, may
+cast their votes electronically only through e-voting.
+The Company has engaged the services of National Securities Depository Limited (“NSDL”), for
+providing e-voting facility to its members and details of the calendar of events are as follows:
+Sr. No.
+1.
+
+2.
+3.
+4.
+5.
+6.
+
+Particulars/Events
+Cut-off date for determining the members
+eligible for e- voting and for determining
+members to whom Postal Ballot Notice will be
+sent
+Remote e-Voting Start Date
+Remote e-Voting Start Time
+Remote e-Voting End Date
+Remote e-Voting End Time
+Date on which Resolution will be deemed to be
+
+Dates/time
+Friday, November 25, 2022.
+
+Tuesday, November 29, 2022
+9.00 am IST
+Wednesday, December 28, 2022
+5.00 pm IST
+Wednesday, December 28, 2022
+
+Regd. Ofﬁce: T-151, 5th Floor, Tower No.10, Sector-11, railway station complex, CBD Belapur, Navi Mumbai- 400 614 | T: +91-22-4889 7400 | F: +91-22-4889 5177
+CMS Info Systems Limited |CIN: L45200MH2008PLC180479 | www.cms.com | E: contact@cms.com
+
+
+7.
+
+passed
+Date of declaration of the result by the On or before Friday, December 30,
+Chairperson/ person authorized by the 2022
+Chairperson
+
+The Notice is also available on the website of the Company at www.cms.com.
+You are requested to kindly take the same on your records.
+Thanking You,
+For CMS Info Systems Limited
+
+PRAVEEN
+SONI
+
+Digitally signed by
+PRAVEEN SONI
+Date: 2022.11.28
+22:13:47 +05'30'
+
+CS Praveen Soni
+Company Secretary & Compliance Officer
+(Membership No. FCS 6495)
+Encl: As above
+
+Regd. Ofﬁce: T-151, 5th Floor, Tower No.10, Sector-11, railway station complex, CBD Belapur, Navi Mumbai- 400 614 | T: +91-22-4889 7400 | F: +91-22-4889 5177
+CMS Info Systems Limited |CIN: L45200MH2008PLC180479 | www.cms.com | E: contact@cms.com
+
+
+CMS INFO SYSTEMS LIMITED
+Regd Off: T-151, Tower No. 10, Railway Station Complex, 5th Floor, Sector-11, CBD Belapur, Navi
+Mumbai – 400 614
+Tel: +91-22- 4889 7400 Email: investors@cms.com
+CIN: L45200MH2008PLC180479 Website: www.cms.com
+POSTAL BALLOT NOTICE
+[Pursuant to Section 110 of the Companies Act, 2013 read with Rule 20 and Rule 22 of the
+Companies (Management and Administration) Rules, 2014]
+Dear Member(s),
+NOTICE is hereby given that pursuant to the provisions of Sections 108, 110 and other applicable
+provisions, if any, of the Companies Act, 2013 (the "Act") including any statutory modification(s),
+clarification(s), substitution(s) or re-enactment(s) thereof for the time being in force, read with
+Rules 20 and 22 of the Companies (Management and Administration) Rules, 2014 (the "Rules") as
+amended, Secretarial Standard-2 on General Meetings (the "SS-2"), Regulation 44 of the Securities
+and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015
+(the "Listing Regulations"), guidelines prescribed by the Ministry of Corporate Affairs (the "MCA"),
+Government of India, for holding general meetings/conducting postal ballot process through evoting vide General Circular Nos. 14/2020 dated 8th April 2020, 17 /2020 dated 13th April 2020,
+22/2020 dated 15th June 2020, 33/2020 dated 28th September 2020, 39/2020 dated 31st
+December 2020, 10/2021 dated 23rd June 2021, 20/2021 dated 8th December, 2021 and 02/2022
+dated 5th May, 2022 (the "MCA Circulars") and any other applicable laws and regulations, the
+following Special resolution is proposed to be passed by the Members of CMS Info Systems Limited
+(the "Company") through Postal Ballot by way of voting through electronic means ("e- voting") only.
+In compliance with the provisions of Sections 108 and 110 of the Act, read with the Rule 20 and
+Rule 22 of the Companies (Management and Administration) Rules, 2014, the MCA Circulars and
+Regulation 44 of the Listing Regulations read with Circular dated December 9, 2020 issued by the
+Securities and Exchange Board of India on e-voting facility provided by Listed Entities as amended
+from time to time the Company is offering facility of e-voting to all the Members to enable them to
+cast their votes electronically only. For the purpose of e-voting, the Company has engaged the
+services of National Securities Depository Limited ('NSDL') and Members are requested to follow
+the procedure as stated in the notes for casting of votes by e-voting.
+The Board of Directors of the Company has appointed CS Mukesh Siroya (ICSI Membership No. FCS
+5682), M/s. M Siroya & Company, Practicing Company Secretaries, Mumbai as the Scrutinizer for
+conducting the Postal Ballot voting process through e-voting in a fair and transparent manner.
+The e-voting period commences from 9:00 A.M. (IST) on Tuesday, November 29, 2022 and ends at
+1
+
+
+5:00 P.M. (IST) on Wednesday, December 28, 2022. The Scrutinizer will submit the report to the
+Chairperson of the Company, or any person authorized by the Chairperson upon completion of the
+scrutiny of the votes cast through e-voting.
+The results of the Postal Ballot will be announced on or before Friday, December 30, 2022. The said
+results along with the Scrutinizer’s Report would be intimated to BSE Limited and National Stock
+Exchange of India Limited, where the Equity Shares of the Company are listed. Additionally, the
+results will also be uploaded on the Company’s website www.cms.com and on the website of NSDL
+www.evoting.nsdl.com
+SPECIAL BUSINESS
+Item no. 1: AMENDMENT TO THE CMS EMPLOYEES STOCK OPTION PLAN 2016, THE CMS
+MANAGEMENT STOCK OPTION PLAN 2016, AND THE CMS CEO STOCK OPTION PLAN, 2016 OF
+THE COMPANY
+To consider and if thought fit, to pass, the following resolution as a Special Resolution:
+“RESOLVED THAT in accordance with the provisions of Section 62 of the Companies Act, 2013 read
+with Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014 and all other applicable
+provisions, if any, of the Act and rules made there under (including any statutory modification(s) or
+re-enactment thereof) and Regulation 12(2) and all other applicable provisions, if any, of the
+Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity)
+Regulations, 2021, the CMS Employees Stock Option Plan 2016 (“Employees ESOP 2016”), the CMS
+Management Stock Option Plan 2016 (“Management ESOP 2016”), and the CMS CEO Stock Option
+Plan, 2016 (“CEO ESOP 2016”) as amended from time to time and pursuant to the recommendation
+of the Nomination and Remuneration Committee and approved by the Board, consent of the
+Shareholders of the Company be and is hereby accorded to amend the Employees ESOP 2016,
+Management ESOP 2016, and the CEO ESOP 2016 as under:
+A. Employees ESOP 2016
+Clause
+7.2(a)
+-
+
+Existing Provisions
+Proposed amended provisions
+Exercise of Options while in employment
+Prior to IPO, the Vested Options
+Prior to IPO, the Vested Options can be
+can be exercised by the Employees
+exercised by the Employees only upon
+only upon consummation of the
+consummation of the Liquidity Event.
+Liquidity Event.
+Where the Liquidity Event is a Listing,
+Where the Liquidity Event is a
+the Vested Options can be exercised
+Listing, the Vested Options can be
+within Two (2) years from the date of
+exercised within 1 year from the
+such Vesting or listing whichever is later.
+date of such Vesting or listing
+In other cases of Liquidity Event, the
+whichever is later. In other cases of
+Vested Options can be exercised within
+Liquidity Event, the Vested
+such period as may be prescribed by the
+Options can be exercised within
+NRC/Board in this regard.
+such period as may be prescribed
+by the Board in this regard.
+2
+
+
+7.2(b)
+Sr. No. 1
+
+Exercise of Options in case of Separation
+Vested Options
+Vested Options
+In case of resignation/ separation
+prior to a Liquidity Event
+(including Listing), all Vested
+Options as on the date
+of
+resignation / separation can be
+exercised by the Option Grantee
+only upon or in connection with
+the consummation of a Liquidity
+Event, within such period not
+being less than 30 working days as
+shall be specified by the Board at
+that time.
+After an IPO, all the Vested Options
+as on the date of resignation can be
+exercised by the Option Grantee
+before the date on which he is
+relieved or expiry of the Exercise
+Period whichever is earlier.
+
+In case of resignation/ separation prior
+to a Liquidity Event (including Listing),
+all Vested Options as on the date
+of
+resignation / separation can be
+exercised by the Option Grantee only
+upon or in connection with the
+consummation of a Liquidity
+Event,
+within such period not being less than 30
+working days as shall be specified by the
+Board at that time.
+After an IPO, all the Vested Options as on
+the date of resignation/separation can
+be exercised by the Option Grantee (a)
+before the date on which he/she is
+relieved; or (b) if such date of relieving
+falls on a date on which the exercise
+window is closed by the Company, then
+vested options can be exercised by
+option grantee only during duration of
+subsequent exercise window opened by
+the Company which falls immediately
+after the relieving date, whichever is
+later.
+
+B. Management ESOP 2016
+Clause
+7.2(a)
+-
+
+7.2(b)
+Sr. No. 1
+
+Existing Provisions
+Proposed amended provisions
+Exercise of Options while in employment
+Prior to IPO, the Vested Options can
+Prior to IPO, the Vested Options can be
+be exercised by the Option Grantee
+exercised by the Option Grantee only
+only upon consummation of the
+upon consummation of the Liquidity
+Liquidity Event.
+Event.
+Where the Liquidity Event is a
+Where the Liquidity Event is a Listing, the
+Listing, the Vested Options can be
+Vested Options can be exercised within
+exercised within 1 year from the
+Two (2) years from the date of such
+date of such Vesting or listing
+Vesting or listing whichever is later. In
+whichever is later. In other cases of
+other cases of Liquidity Event, the Vested
+Liquidity Event, the Vested Options
+Options can be exercised within such
+can be exercised within such period
+period as may be prescribed by the
+as may be prescribed by the Board
+NRC/Board in this regard.
+in this regard.
+Exercise of Options in case of Separation
+Vested Options
+Vested Options
+3
+
+
+In case of resignation/ separation
+prior to a Liquidity Event (including
+Listing), all Vested Options as on the
+date of resignation / separation can
+be exercised by the Option Grantee
+only upon or in connection with the
+consummation of a Liquidity Event,
+within such period not being less
+than 30 working days as shall be
+specified by the Board at that time.
+After an IPO, all the Vested Options
+as on the date of resignation can be
+exercised by the Option Grantee
+before the date on which he is
+relieved or expiry of the Exercise
+Period whichever is earlier.
+
+In case of resignation/ separation prior
+to a Liquidity Event (including Listing), all
+Vested Options as on the date of
+resignation / separation can be exercised
+by the Option Grantee only upon or in
+connection with the consummation of a
+Liquidity Event, within such period not
+being less than 30 working days as shall
+be specified by the Board at that time.
+After an IPO, all the Vested Options as on
+the date of resignation/separation can be
+exercised by the Option Grantee (a)
+before the date on which he/she is
+relieved; or (b) if such date of relieving
+falls on a date on which the exercise
+window is closed by the Company, then
+vested options can be exercised by option
+grantee only during duration of
+subsequent exercise window opened by
+the Company which falls immediately
+after the relieving date, whichever is later.
+
+C. CEO ESOP 2016
+Clause
+Schedule
+2
+
+Existing Provisions
+Exercise Period of the Vested
+Options from the date of
+occurrence of the event
+5 years from the date of Vesting or
+2 years from the date of Listing,
+whichever is later.
+
+Proposed amended provisions
+Exercise Period of the Vested Options
+from the date of occurrence of the event
+3 years from the date of Listing.
+
+RESOLVED FURTHER THAT the aforesaid amendment shall be applicable to all options granted as
+well as to be granted in future under the Employees ESOP 2016, the Management ESOP 2016, and
+the CEO ESOP 2016;
+RESOLVED FURTHER THAT all other terms and conditions of the Employees ESOP 2016, the
+Management ESOP 2016, and the CEO ESOP 2016 and all subsisting consents, authorizations and
+approvals granted from time to time, including resolutions passed by the Members and/or the Board
+and/or the Committee, with regard to implementation and administration of the Employees ESOP
+2016, the Management ESOP 2016, and the CEO ESOP 2016, shall remain unchanged and continue to
+be in force.
+RESOLVED FURTHER THAT for the purpose of giving effect to the above resolution the Nomination
+& Remuneration Committee or Board be and is hereby authorised on behalf of the Company to do all
+such acts, deeds, matters and things as it may, in its absolute discretion, deem necessary or desirable
+4
+
+
+for the said purpose and with power on behalf of the Company to settle all questions, difficulties or
+doubts that may arise in connection with the implementation of the resolution including but not
+limited to determination of eligibility or otherwise of employees of the Company or subsidiaries or
+any other grantees who continue to be covered by the Employees ESOP 2016, the Management ESOP
+2016, and the CEO ESOP 2016 for availing the benefits extended under the same.”
+By order of the Board of Directors
+For CMS Info Systems Limited
+Sd/CS Praveen Soni
+Company Secretary & Compliance Officer
+Membership No.: FCS 6495
+Place: Mumbai
+Date: November 28, 2022
+
+NOTES:
+1.
+The Explanatory Statement pursuant to the provisions of Sections 102 and 110 of the
+Companies Act, 2013 (‘the Act’) read with the Companies (Management and Administration)
+Rules, 2014 setting out all the material facts and reasons in respect of the business set out
+in the Postal Ballot Notice dated November 28, 2022 is annexed hereto and forms part of
+Postal Ballot Notice.
+2.
+
+In compliance with the provisions of Sections 102, 108 and 110 of the Act and Rule 20 and
+Rule 22 of the Companies (Management and Administration) Rules, 2014 (‘the Rules’),
+Regulation 44 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015 (‘Listing Regulations’), the Company is pleased to provide voting by electronic means
+(‘remote e-voting’) facility to the Members, to enable them to cast their votes electronically.
+The Company has appointed National Securities Depository Limited (‘NSDL’) for facilitating
+remote e-voting facility to its Members, as the authorized e-voting agency. As per Section
+110 and other applicable provisions of the Act read with Rule 22 of the Companies
+(Management and Administration) Rules, 2014, as amended and guidelines prescribed by
+the Ministry of Corporate Affairs for holding general meetings/ conducting postal ballot
+process, vide General Circulars No. 14/2020 dated April 8, 2020, No. 17/2020 dated April
+13, 2020, No. 22/2020 dated June 15, 2020, No. 33 /2020 dated September 28, 2020, No.
+39/2020 dated December 31, 2020, No. 10/2021 dated June 23, 2021, No. 20/2021 dated
+December 8, 2021 and No. 3/2022 dated May 5, 2022 (‘MCA Circulars’), this Notice is being
+sent only by e-mail to all the members whose e-mail IDs are registered with the Company,
+Depositories, Depository Participants (‘DP’), Registrar and Transfer Agent - Link Intime
+India Private Limited (‘Link Intime’) and whose name appear in the register of members/
+list of beneficial owners as on Friday, November 25, 2022 (‘Cut-off Date’). The physical copy
+of the Postal Ballot Notice is not being sent to the Members in compliance with the
+provisions of the applicable circulars. It is however, clarified that all members of the
+Company as on the Cut-off Date (including those members who may not have received this
+5
+
+
+Notice due to non-registration of their e-mail IDs with the Company or the Depository) shall
+be entitled to vote in relation to the resolution specified in this Notice in accordance with
+the process specified. Any person who is not a Member as on Cut-off date should treat the
+Postal Ballot Notice for information purpose only.
+3.
+
+Shareholders whose email IDs are not registered, are requested to contact the Depository
+or Link Intime at rnt.helpdesk@linkintime.co.in and send a request letter signed by all the
+Members along with self-attested copies of PAN Card and address proof to register their
+email ids. Shareholders may note that this notice is also available on the Company’s website
+at www.cms.com as well as on NSDL website at www.evoting.nsdl.com. The Company
+hereby requests all its members to register their email addresses, if not yet registered, to
+promote green initiative and to enable the Company to provide all communications to the
+members through email.
+
+4.
+
+For receiving copy of postal ballot notice electronically, the Members who have not yet
+registered their email addresses are requested to send an email to investors@cms.com by
+mentioning the Shareholder Name, Folio No./ DP ID and Client ID.
+
+5.
+
+In compliance with provisions of Sections 108 and 110 of the Act, read with Rules 20 and 22
+of the Companies (Management and Administration) Rules, 2014 and Regulation 44 of the
+Listing Regulations and the Secretarial Standards on General Meetings (‘SS-2’) issued by the
+Institute of Company Secretaries of India on General Meetings, the Company is pleased to
+provide e-voting facility to the Members to exercise their votes electronically and vote on
+the resolution through the e-voting service facility provided by NSDL.
+
+6.
+
+Members holding shares in dematerialized form are requested to intimate all changes
+pertaining to their bank details such as bank account number, name of the bank and branch
+details, MICR code and IFSC code, mandates, nominations, power of attorney, change of
+address, change of name, e-mail address, contact numbers, etc., directly to Link Intime.
+Changes intimated to the DP will then be automatically reflected in the Company’s database.
+Members holding shares in physical form are requested to intimate such changes to the
+Company’s Registrar and Transfer Agent, Link Intime India Private Limited at C-101, 1st
+Floor, 247 Park, Lal Bahadur Shastri Marg, Vikhroli (West), Mumbai - 400 083 quoting their
+folio number.
+
+7.
+
+Voting rights will be reckoned on the paid-up value of equity shares registered in the name
+of the Members on Friday, November 25, 2022. Only those Members whose names are
+recorded in the Register of Members of the Company or in the Register of Beneficial Owners
+maintained by the Depositories as on the Cut-off of Friday, November 25, 2022 date will be
+entitled to cast their votes.
+
+8.
+
+The documents referred to in Explanatory Statement will be available for inspection.
+Members seeking to inspect the same can send an email to investors@cms.com.
+
+6
+
+
+9.
+
+The e-voting period commences on from 9:00 A.M. (IST) on Tuesday, November 29, 2022
+and ends at 5:00 P.M. (IST) on Wednesday, December 28, 2022. During this period, Members
+of the Company, holding equity shares either in physical form or in dematerialized form, as
+on the Cut-Off date i.e. Friday, November 25, 2022, may cast their vote by e-voting. The evoting module shall be disabled by NSDL after the aforesaid date and time for voting. Once
+the vote on a resolution is cast by the Member, the Member shall not be allowed to change it
+subsequently. A Member cannot exercise his vote by proxy on Postal Ballot
+
+10.
+
+The Resolution, if passed by requisite majority, will be deemed to be passed on the last date
+specified for remote e-voting i.e. Wednesday, December 28, 2022. Further, the resolution
+passed through this postal ballot shall be deemed to have been passed by the members at a
+General Meeting.
+
+11.
+
+Instructions for Members for voting electronically are as under:
+
+How do I vote electronically using NSDL e-Voting system?
+The way to vote electronically on NSDL e-Voting system consists of “Two Steps” which are mentioned
+below:
+Step 1: Access to NSDL e-Voting system
+A)
+
+Login method for e-Voting for Individual shareholders holding securities in demat mode
+In terms of SEBI circular dated December 9, 2020 on e-Voting facility provided by Listed
+Companies, Individual shareholders holding securities in demat mode are allowed to vote
+through their demat account maintained with Depositories and Depository Participants.
+Shareholders are advised to update their mobile number and email Id in their demat
+accounts in order to access e-Voting facility.
+Login method for Individual shareholders holding securities in demat mode is given
+below:
+Type
+of Login Method
+shareholders
+Individual
+1. Existing IDeAS user can visit the e-Services website of NSDL Viz.
+Shareholders
+https://eservices.nsdl.com either on a Personal Computer or on a
+holding
+mobile. On the e-Services home page click on the “Beneficial Owner”
+securities in
+icon under “Login” which is available under ‘IDeAS’ section, this will
+demat mode
+prompt you to enter your existing User ID and Password. After
+with NSDL.
+successful authentication, you will be able to see e-Voting services
+under Value added services. Click on “Access to e-Voting” under eVoting services and you will be able to see e-Voting page. Click on
+company name or e-Voting service provider i.e. NSDL and you will be
+
+7
+
+
+re-directed to e-Voting website of NSDL for casting your vote during the
+remote e-Voting period.
+2. If you are not registered for IDeAS e-Services, option to register is
+available at https://eservices.nsdl.com Select “Register Online for
+IDeAS
+Portal”
+or
+click
+at
+https://eservices.nsdl.com/SecureWeb/IdeasDirectReg.jsp
+3. Visit the e-Voting website of NSDL. Open web browser by typing the
+following URL: https://www.evoting.nsdl.com/ either on a Personal
+Computer or on a mobile. Once the home page of e-Voting system is
+launched, click on the icon “Login” which is available under
+‘Shareholder/Member’ section. A new screen will open. You will have to
+enter your User ID (i.e. your sixteen digit demat account number hold
+with NSDL), Password/OTP and a Verification Code as shown on the
+screen. After successful authentication, you will be redirected to NSDL
+Depository site wherein you can see e-Voting page. Click on company
+name or e-Voting service provider i.e. NSDL and you will be
+redirected to e-Voting website of NSDL for casting your vote during the
+remote e-Voting period.
+4. Shareholders/Members can also download NSDL Mobile App “NSDL
+Speede” facility by scanning the QR code mentioned below for seamless
+voting experience.
+
+Individual
+Shareholders
+holding
+securities in
+demat mode
+with CDSL
+
+1. Existing users who have opted for Easi / Easiest, they can login through
+their user id and password. Option will be made available to reach eVoting page without any further authentication. The URL for users to
+login
+to
+Easi
+/
+Easiest
+are
+https://web.cdslindia.com/myeasi/home/login
+or
+www.cdslindia.com and click on New System Myeasi.
+2. After successful login of Easi/Easiest the user will be also able to see the
+E Voting Menu. The Menu will have links of e-Voting service provider
+i.e. NSDL. Click on NSDL to cast your vote.
+3. If the user is not registered for Easi/Easiest, option to register is
+available
+at
+https://web.cdslindia.com/myeasi/Registration/EasiRegistration
+4. Alternatively, the user can directly access e-Voting page by providing
+demat Account Number and PAN No. from a link in
+www.cdslindia.com home page. The system will authenticate the user
+8
+
+
+by sending OTP on registered Mobile & Email as recorded in the demat
+Account. After successful authentication, user will be provided links for
+the respective ESP i.e. NSDL where the e-Voting is in progress.
+
+Individual
+Shareholders
+(holding
+securities in
+demat mode)
+login through
+their
+depository
+participants
+
+You can also login using the login credentials of your demat account through
+your Depository Participant registered with NSDL/CDSL for e-Voting
+facility. upon logging in, you will be able to see e-Voting option. Click on eVoting option, you will be redirected to NSDL/CDSL Depository site after
+successful authentication, wherein you can see e-Voting feature. Click on
+company name or e-Voting service provider i.e. NSDL and you will be
+redirected to e-Voting website of NSDL for casting your vote during the
+remote e-Voting period.
+
+Important note: Members who are unable to retrieve User ID/ Password are advised to
+use Forget User ID and Forget Password option available at abovementioned website.
+Helpdesk for Individual Shareholders holding securities in demat mode for any
+technical issues related to login through Depository i.e. NSDL and CDSL.
+Login type
+Individual
+Shareholders
+holding securities in demat
+mode with NSDL
+Individual Shareholders
+holding securities in demat
+mode with CDSL
+
+B)
+
+Helpdesk details
+Members facing any technical issue in login can contact
+NSDL
+helpdesk
+by
+sending
+a
+request
+at
+evoting@nsdl.co.in or call at toll free no.: 1800 1020 990
+and 1800 22 44 30
+Members facing any technical issue in login can contact
+CDSL
+helpdesk
+by
+sending
+a
+request
+at
+helpdesk.evoting@cdslindia.com or contact at 02223058738 or 022-23058542-43
+
+Login Method for shareholders other than Individual shareholders holding securities
+in demat mode and shareholders holding securities in physical mode.
+How to Log-in to NSDL e-Voting website?
+1. Visit the e-Voting website of NSDL. Open web browser by typing the following URL:
+
+https://www.evoting.nsdl.com/ either on a Personal Computer or on a mobile.
+2. Once the home page of e-Voting system is launched, click on the icon “Login” which
+
+is available under ‘Shareholder/Member’ section.
+9
+
+
+3. A new screen will open. You will have to enter your User ID, your Password/OTP and
+
+a Verification Code as shown on the screen.
+Alternatively, if you are registered for NSDL eservices i.e. IDEAS, you can log-in at
+https://eservices.nsdl.com/ with your existing IDEAS login. Once you log-in to NSDL
+eservices after using your log-in credentials, click on e-Voting and you can proceed to
+Step 2 i.e. Cast your vote electronically.
+4. Your User ID details are given below:
+
+Manner of holding shares i.e. Demat Your User ID is:
+(NSDL or CDSL) or Physical
+a) For Members who hold shares in
+8 Character DP ID followed by 8 Digit
+demat account with NSDL.
+Client ID
+For example if your DP ID is IN300***
+and Client ID is 12****** then your user
+ID is IN300***12******.
+b) For Members who hold shares in
+16 Digit Beneficiary ID
+demat account with CDSL.
+For example if your Beneficiary ID is
+12************** then your user ID is
+12**************
+c) For Members holding shares in EVEN Number followed by Folio
+Physical Form.
+Number registered with the company
+For example if folio number is 001***
+and EVEN is 101456 then user ID is
+101456001***
+5. Password details for shareholders other than Individual shareholders are given
+
+below:
+a) If you are already registered for e-Voting, then you can user your existing
+password to login and cast your vote.
+6.
+
+If you are unable to retrieve or have not received the “Initial password” or have
+forgotten your password:
+a) Click on “Forgot User Details/Password?”(If you are holding shares in your
+demat account with NSDL or CDSL) option available on www.evoting.nsdl.com.
+b) Physical User Reset Password?” (If you are holding shares in physical
+mode) option available on www.evoting.nsdl.com.
+c) If you are still unable to get the password by aforesaid two options, you can
+send a request at evoting@nsdl.co.in mentioning your demat account
+number/folio number, your PAN, your name and your registered address etc.
+d) Members can also use the OTP (One Time Password) based login for casting
+the votes on the e-Voting system of NSDL.
+10
+
+
+7. After entering your password, tick on Agree to “Terms and Conditions” by selecting
+
+on the check box.
+8. Now, you will have to click on “Login” button.
+9. After you click on the “Login” button, Home page of e-Voting will open.
+
+Step 2: Cast your vote electronically on NSDL e-Voting system.
+How to cast your vote electronically on NSDL e-Voting system?
+1.
+2.
+3.
+4.
+
+5.
+6.
+7.
+vote.
+
+After successful login at Step 1, you will be able to see all the companies “EVEN” in
+which you are holding shares and whose voting cycle.
+Select “EVEN” of company for which you wish to cast your vote during the remote eVoting period.
+Now you are ready for e-Voting as the Voting page opens.
+Cast your vote by selecting appropriate options i.e. assent or dissent, verify/modify the
+number of shares for which you wish to cast your vote and click on “Submit” and also
+“Confirm” when prompted.
+Upon confirmation, the message “Vote cast successfully” will be displayed.
+You can also take the printout of the votes cast by you by clicking on the print option
+on the confirmation page.
+Once you confirm your vote on the resolution, you will not be allowed to modify your
+
+General Guidelines for Members
+1.
+
+Institutional members (i.e. other than individuals, HUF, NRI etc.) are required to send scanned
+copy (PDF/JPG Format) of the relevant Board Resolution/Authority letter, etc. with attested
+specimen signature of the duly authorized signatory (ies) who are authorized to vote, to the
+Scrutinizer by e-mail to siroyam@gmail.com. Please mention the e-mail ID of Scrutinizer with
+a copy marked to evoting@nsdl.co.in.
+It is strongly recommended not to share your password with any other person and take utmost
+care to keep your password conﬁdential. Login to the e-voting website will be disabled upon
+ﬁve unsuccessful attempts to key in the correct password. In such an event, you will need to go
+through the “Forgot User Details/Password?” or “Physical User Reset Password?” option
+available on www.evoting.nsdl.com to reset the password.
+
+2.
+
+In case of any queries, you may refer the Frequently Asked Questions (FAQs) for Members and
+e-voting user manual for Members available at the download section of
+www.evoting.nsdl.com or call on toll free no.: 1800-222-990 or send a request at
+evoting@nsdl.co.in.
+11
+
+
+Process for those members whose email ids are not registered with the depositories for
+procuring user id and password and registration of e mail ids for e-voting for the resolution
+set out in this notice:
+1. In case shares are held in physical mode please provide Folio No., Name of shareholder,
+scanned copy of the share certificate (front and back), PAN (self-attested scanned copy of
+PAN card), AADHAR (self-attested scanned copy of Aadhar Card) by email to
+investors@cms.com
+2. In case shares are held in demat mode, please provide DPID-CLID (16 digit DPID + CLID or
+16 digit beneficiary ID), Name, client master or copy of Consolidated Account statement,
+PAN (self-attested scanned copy of PAN card), AADHAR (self-attested scanned copy of
+Aadhar Card) to investors@cms.com. If you are an Individual shareholders holding
+securities in demat mode, you are requested to refer to the login method explained at step
+1 (A) i.e. Login method for e-Voting for Individual shareholders holding securities in
+demat mode.
+3. Alternatively shareholder/members may send a request to evoting@nsdl.co.in for
+procuring user id and password for e-voting by providing above mentioned documents.
+
+12
+
+
+EXPLANATORY STATEMENT
+Pursuant to Section 102 of the Companies Act, 2013 ("Act")
+The following Explanatory Statement sets out all material facts relating to the special business mentioned
+in the accompanying Notice dated November 28, 2022.
+The Company has framed the CMS Employees Stock Option Plan 2016 (“Employees ESOP 2016”), the CMS
+Management Stock Option Plan 2016 (“Management ESOP 2016”), and the CMS CEO Stock Option Plan,
+2016 (“CEO ESOP 2016”) in line with the Securities and Exchange Board of India (Share Based Employee
+Benefits and Sweat Equity) Regulations, 2021. It is now proposed to amend the Employees ESOP 2016,
+Management ESOP 2016, and the CEO ESOP 2016 (collectively referred hereinafter as “Schemes”) as under:
+
+A. Employees ESOP 2016
+Clause
+7.2(a)
+-
+
+7.2(b)
+Sr. No. 1
+
+Existing Provisions
+Proposed amended provisions
+Exercise of Options while in employment
+Prior to IPO, the Vested Options
+Prior to IPO, the Vested Options can be
+can be exercised by the Employees
+exercised by the Employees only upon
+only upon consummation of the
+consummation of the Liquidity Event.
+Liquidity Event.
+Where the Liquidity Event is a Listing,
+Where the Liquidity Event is a
+the Vested Options can be exercised
+Listing, the Vested Options can be
+within Two (2) years from the date of
+exercised within 1 year from the
+such Vesting or listing whichever is later.
+date of such Vesting or listing
+In other cases of Liquidity Event, the
+whichever is later. In other cases of
+Vested Options can be exercised within
+Liquidity Event, the Vested
+such period as may be prescribed by the
+Options can be exercised within
+NRC/Board in this regard.
+such period as may be prescribed
+by the Board in this regard.
+Exercise of Options in case of Separation
+Vested Options
+Vested Options
+In case of resignation/ separation
+prior to a Liquidity Event
+(including Listing), all Vested
+Options as on the date
+of
+resignation / separation can be
+exercised by the Option Grantee
+only upon or in connection with
+the consummation of a Liquidity
+Event, within such period not
+being less than 30 working days as
+shall be specified by the Board at
+that time.
+
+13
+
+In case of resignation/ separation prior
+to a Liquidity Event (including Listing),
+all Vested Options as on the date
+of
+resignation / separation can be
+exercised by the Option Grantee only
+upon or in connection with the
+consummation of a Liquidity
+Event,
+within such period not being less than 30
+working days as shall be specified by the
+Board at that time.
+After an IPO, all the Vested Options as on
+the date of resignation/separation can
+
+

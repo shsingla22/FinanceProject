@@ -1,0 +1,220 @@
+PFL/2023
+
+July 03, 2023
+
+To
+BSE Ltd.
+Floor No. 25,
+Phiroze Jeejeebhoy Tower,
+Dalal Street,
+Mumbai – 400 001
+
+National Stock Exchange of India Ltd.,
+Exchange Plaza,
+Bandra-Kurla Complex,
+Bandra (E),
+Mumbai – 400 051
+
+BSE Scrip Code: 500368
+
+NSE Symbol: PATANJALI
+
+Dear Sir/Madam,
+Sub.: Details of Equity Shares Re-materialized/De-materialized during the month of
+June, 2023
+Kindly find enclosed herewith the detail of equity shares re-materialized/ dematerialized with
+National Securities Depository Limited (NSDL) and Central Depository Services (India) Limited
+(CDSL) during the month of June, 2023, for your records.
+
+Thanking you,
+For Patanjali Foods Limited
+(Formerly known as Ruchi Soya Industries Limited)
+
+Ramji
+Lal
+Gupta
+
+Digitally signed
+by Ramji Lal
+Gupta
+Date:
+2023.07.03
+11:55:17 +05'30'
+
+Ramji Lal Gupta
+Company Secretary
+Encl.: As above
+
+Regd. Office : 616, Tulsiani Chambers, Nariman Point, Mumbai – 400021, Maharashtra
+Phone : 022 22828172/69061600, E-mail : corporate@patanjalifoods.co.in, www.patanjalifoods.com
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 03/07/2023
+
+REGISTER OF DEMAT REQUESTS (NSDL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO. DP ID. CLIENT ID
+QTY-RECD S.NO. FOLIO CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS
+QTY-DEMT
+S.NO. RECT.DATE
+DR DATE FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------258 16/06/2023 10000000044928 IN306114 21001304
+5
+1
+78
+468472
+5
+1 10/06/2023
+06/06/2023 00000095
+DEVENDRA AGRAWAL
+-----------------------------------------------------------------------------------------------------------------------------------260 23/06/2023 10000000064470 IN300749 10468718
+1
+1
+358
+8794887948
+1
+2 17/06/2023
+14/06/2023 00000405
+MAYUR JAMNADAS VORA
+HARSHA MAYUR VORA
+-----------------------------------------------------------------------------------------------------------------------------------261 23/06/2023 10000000068994 IN301604 13004907
+1
+1
+659
+107774107774
+1
+3 22/06/2023
+20/06/2023 00000721
+MR BABU KUTTY P
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+3
+
+No. of Inward Certificates
+
+:
+
+3
+
+Shr/Deb in Deed
+
+:
+
+7
+
+Shr/Deb in Cert Entered
+
+:
+
+7
+
+====================================================================================================================================
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 03/07/2023
+
+REGISTER OF DEMAT REQUESTS (CDSL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO.
+DP ID CLIENT ID
+QTY-RECD S.NO. FOLIO
+CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS QTY-DEMT
+S.NO. RECT.DATE
+DR DATE
+FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------139 02/06/2023
+10776606
+20600 1202060001331185
+5
+1
+282
+22032207
+5
+1 24/05/2023 23/05/2023
+00000316
+JIGNA THAKKAR
+-----------------------------------------------------------------------------------------------------------------------------------140 02/06/2023
+10782057
+79200 1307920000263448
+7
+1
+1170
+111301111307
+7
+2 01/06/2023 27/05/2023
+00001248
+MRS K SANTHAKUMARI
+-----------------------------------------------------------------------------------------------------------------------------------141 23/06/2023
+10804693
+36000 1203600002945051
+5
+1
+2324
+119325119329
+5
+3 17/06/2023 15/06/2023
+00002560
+DIPAKKUMAR NAGINDAS MEHTA
+-----------------------------------------------------------------------------------------------------------------------------------142 23/06/2023
+10804766
+34200 1203420000028137
+30
+1
+1413
+113108113137
+30
+4 17/06/2023 15/06/2023
+00002557
+SHABBIRHUSEIN FAIZULLABHAI ZAVERI
+-----------------------------------------------------------------------------------------------------------------------------------143 23/06/2023
+10803325
+89400 1208940003429431
+7
+1
+644
+107688107694
+7
+5 20/06/2023 14/06/2023
+00000704
+BIRENDRA KUMAR JAJODIA
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+5
+
+No. of Inward Certificates
+
+:
+
+5
+
+Shr/Deb in Deed
+
+:
+
+54
+
+Shr/Deb in Cert Entered
+
+:
+
+54
+
+

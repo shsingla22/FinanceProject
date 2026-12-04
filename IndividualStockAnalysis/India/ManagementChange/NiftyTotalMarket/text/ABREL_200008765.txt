@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-08T12:37:21Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: CENTURYTEX ; t: Century Textiles & Industries Limited ; t: PILANI INVESTMENT AND INDUSTRIES CORPORATION LIMITED ; t: Promoter ; t: 31-Mar-2022 ; t: IGH HOLDINGS PRIVATE LIMITED ; t: Promoter Group ; t: ADITYA MARKETING & MANUFACTURING PRIVATE LIMITED ; t: PRAKASH EDUCATIONAL SOCIETY ; t: BIRLA EDUCATIONAL INSTITUTION ; t: PADMAVATI INVESTMENT PRIVATE LIMITED ; t: SHRI BASANT KUMAR BIRLA
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18

@@ -1,0 +1,200 @@
+PFL/2024
+
+March 02, 2024
+
+To
+BSE Ltd.
+Floor No. 25,
+Phiroze Jeejeebhoy Tower,
+Dalal Street,
+Mumbai – 400 001
+
+National Stock Exchange of India Ltd.,
+Exchange Plaza,
+Bandra-Kurla Complex,
+Bandra (E),
+Mumbai – 400 051
+
+BSE Scrip Code: 500368
+
+NSE Symbol: PATANJALI
+
+Dear Sir/Madam,
+Sub.: Details of Equity Shares De-materialized during the month of February, 2024
+Kindly find enclosed herewith the detail of equity shares dematerialized with National Securities
+Depository Limited (NSDL) and Central Depository Services (India) Limited (CDSL) during the
+month of February, 2024, for your records.
+
+Thanking you,
+For Patanjali Foods Limited
+(Formerly known as Ruchi Soya Industries Limited)
+
+Ramji Digitally signed
+by Ramji Lal
+Gupta
+Lal
+Date: 2024.03.02
+Gupta 17:15:14 +05'30'
+Ramji Lal Gupta
+Company Secretary
+Encl.: As above
+
+Regd. Office : 616, Tulsiani Chambers, Nariman Point, Mumbai – 400021, Maharashtra
+Phone : 022 22828172/69061600, E-mail : corporate@patanjalifoods.co.in, www.patanjalifoods.com
+
+
+PATANJALI FOODS LIMITED
+DATE : 01/03/2024
+REGISTER OF DEMAT REQUESTS (NSDL)
+PAGE : 1
+----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO. DP ID. CLIENT ID
+QTY-RECD S.NO. FOLIO CERTIFICATE NUMBERS
+DISTINCTIVE
+NUMBERS
+QTY-DEMT
+S.NO. RECT.DATE
+DR DATE FOLIO / NAME /JOINT NAME(S) & ADDRESS
+----------------------------------------------------------------------------------------------------------------------------------289 20/02/2024 10000000134063 IN300450 10103508
+5
+1
+1014
+110194110198
+5
+1 12/02/2024
+06/02/2024 00001087
+JANARDHAN N KINI
+----------------------------------------------------------------------------------------------------------------------------------290 28/02/2024 10000000282809 IN300214 25523479
+5
+1
+590
+9229792301
+5
+2 21/02/2024
+20/02/2024 00002569
+DIPAK CHHOTALAL SHAH
+----------------------------------------------------------------------------------------------------------------------------------291 28/02/2024 10000000289506 IN300513 83714841
+28
+1
+946
+109757109784
+28
+3 27/02/2024
+23/02/2024 00002570
+MANJU LATA NOWAL
+----------------------------------------------------------------------------------------------------------------------------------=================================================================================================================
+===================
+S U M M A R Y
+=============
+
+
+No. of Inward Deeds
+
+:
+
+3
+
+No. of Inward Certificates
+
+:
+
+3
+
+Shr/Deb in Deed
+
+:
+
+38
+
+Shr/Deb in Cert Entered
+
+:
+
+38
+
+=================================================================================================================
+===================
+
+
+PATANJALI FOODS LIMITED
+DATE : 01/03/2024
+REGISTER OF DEMAT REQUESTS (CDSL)
+PAGE : 1
+----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO.
+DP ID CLIENT ID
+QTY-RECD S.NO. FOLIO
+CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS QTY-DEMT
+S.NO. RECT.DATE
+DR DATE
+FOLIO / NAME /JOINT NAME(S) & ADDRESS
+----------------------------------------------------------------------------------------------------------------------------------170 08/02/2024
+11076410
+23400 1302340000618519
+4
+1
+909
+109466109469
+4
+1 02/02/2024 31/01/2024
+00000980
+GAYATREE TENDULKAR
+GURUNATH TENDULKAR
+----------------------------------------------------------------------------------------------------------------------------------171 08/02/2024
+11080692
+23400 1302340000633742
+1
+1
+911
+109471109471
+1
+2 05/02/2024 03/02/2024
+00000982
+MR GURUNATH SHYAMSUNDER TENDULKAR
+GAYATREE TENDULKAR
+----------------------------------------------------------------------------------------------------------------------------------172 28/02/2024
+11094636
+81601 1208160130533728
+19
+1
+2155
+118081118099
+19
+3 22/02/2024 15/02/2024
+00002276
+MR STEPHEN W R D SOUZA
+----------------------------------------------------------------------------------------------------------------------------------=================================================================================================================
+===================
+S U M M A R Y
+
+
+=============
+No. of Inward Deeds
+
+:
+
+3
+
+No. of Inward Certificates
+
+:
+
+3
+
+Shr/Deb in Deed
+
+:
+
+24
+
+Shr/Deb in Cert Entered
+
+:
+
+24
+
+=================================================================================================================
+===================
+
+

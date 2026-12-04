@@ -1,0 +1,1395 @@
+Date: May 20, 2023
+BSE Limited
+Floor 25, P J Towers,
+Dalal Street,
+Mumbai – 400 001
+India
+
+National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra Kurla Complex,
+Bandra (E), Mumbai – 400 051
+India
+
+Scrip Code: 543529
+
+Symbol: DELHIVERY
+
+Sub:
+
+Updated Presentation of Earnings Conference Call of Delhivery Limited ("the Company")
+
+Dear Sir/ Madam,
+In furtherance to our earlier communication dated May 20, 2023 and pursuant to the provisions of the
+Regulation 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015,
+(“LODR”), we hereby attach an updated copy of presentation on the Audited Financial Results of the
+Company for the quarter and year ended March, 2023.
+We wish to mention that there is one change on slide 15 from the earlier presentation where the PTL
+Freight tonnage for FY21 was mentioned on a pro forma basis (Delhivery plus SpotOn tonnage for FY21).
+It has been changed to reported basis in-line with the PTL Freight revenue for FY21.
+The aforesaid disclosure will also be hosted on the Company's
+https://www.delhivery.com/investor-relations/ as per the provisions of the LODR.
+You are requested to take the above on records.
+Thanking you,
+Yours faithfully,
+For Delhivery Limited
+SUNIL
+KUMAR
+BANSAL
+
+Digitally signed
+by SUNIL
+KUMAR BANSAL
+Date: 2023.05.20
+18:56:36 +05'30'
+
+Sunil Kumar Bansal
+Company Secretary & Compliance Officer
+Membership No: F4810
+Place: Gurugram
+Encl: As above
+
+website
+
+at
+
+
+Earnings Presentation
+Q4 FY23
+
+
+Safe harbour and disclaimer
+This Presentation is prepared by Delhivery Limited (“Company”) and is for information purposes only without regards to specific objectives, financial situations or needs of any particular person and nothing in it shall be
+construed as an invitation, offer, solicitation, recommendation or advertisement in respect of the purchase or sale of any securities of the Company or any affiliates in any jurisdiction or as an inducement to enter into
+investment activity and no part of it shall form the basis of or be relied upon in connection with any contract or commitment or investment decision whatsoever. This Presentation does not take into account, nor does it
+provide any tax, legal or investment advice or opinion regarding the specific investment objectives or financial situation of any person. This Presentation and its contents are confidential and proprietary to the Company
+and/or its affiliates and no part of it or its subject matter be used, reproduced, copied, distributed, shared, or disseminated, directly or indirectly, to any other person or published in whole or in part for any purpose, in any
+manner whatsoever.
+Certain statements in this communication may be ‘forward looking statements’ within the meaning of applicable laws and regulations. These forward-looking statements involve a number of risks, uncertainties and other
+factors that could cause actual results to differ materially from those suggested by the forward-looking statements. Important developments that could affect the Company’s operations include changes in the industry
+structure, significant changes in political and economic environment in India and overseas, tax laws, labour laws, import duties, litigation and labour relations etc.
+Investment in equity and equity related securities involve a degree of risk and investors should not invest any funds in this Company without necessary diligence and relying on their own examination of Delhivery Limited
+along with the equity investment risk which doesn't guarantee capital protection.
+
+2
+
+
+Positive momentum continues
+
+3
+
+
+ss
+India’s largest integrated logistics platform(1)
+₹1,860 Cr
+
+2.0%
+
+0.3%
+
+Q4 FY23 revenue from services
+
+QoQ growth rate(2)
+
+Adjusted EBITDA margin
+
+(Q4 FY23 vs Q3 FY23)
+
+180 Mn
+
+318K Tons
+
+(5.6% QoQ growth)
+Express parcels shipped in Q4 FY23
+/ Crossed 2.1 Bn shipments since inception
+
+(23.4% QoQ growth)
+
+27K+
+
+57%
+
+₹5,508 Cr
+
+Active customers(4,5)
+
+Revenue from customers
+
+Cash and cash equivalents(3,6)
+
+z
+
+PTL freight handled in Q4 FY23
+
+18,540
+Pin-codes covered(3)
+
+/ 3.4 Mn+ tons shipped since FY19
+
+using two or more services(5))
+
+(1)
+(2)
+(3)
+
+As per RedSeer report basis FY21 revenue
+Growth rate of revenue from services (excluding revenue from traded goods)
+As of March 31, 2023
+
+(4)
+(5)
+(6)
+
+Active customers for a quarter are those customers on whom an invoice was raised at least once during such quarter
+For Q4 FY23
+Excludes ₹131 Cr of accrued interest on deposits
+
+4
+
+
+Key operating metrics
+As of end of / for the period
+FY22(1)
+
+Q3 FY23
+
+Q4 FY23
+
+Pin-code reach(2)
+
+18,074
+
+18,510
+
+18,540
+
+Countries served
+
+220+
+
+220+
+
+220+
+
+No. of active customers(3)
+
+23,613
+
+26,845
+
+27,253
+
+Infrastructure (in million sq. ft.)
+
+18.15
+
+17.89
+
+17.99
+
+Gateways
+
+123
+
+92
+
+94
+
+Automated sort centers
+
+21
+
+22
+
+24
+
+Processing centers
+
+178
+
+172
+
+174
+
+Express delivery centers
+
+2,961
+
+2,751
+
+2,880
+
+Freight service centers
+
+267
+
+150
+
+141
+
+Team size(4)
+
+60,373
+
+52,789
+
+57,307
+
+Partner centers(constellation/BAs)
+
+1,224
+
+1,322
+
+1,175
+
+Partner agents(5)
+
+34,360
+
+33,088
+
+34,987
+
+Fleet size – daily average
+
+9,120
+
+11,703
+
+11,105
+
+Revenue/sq.ft. (₹,Transportation)(6)
+
+5,089
+
+5,096
+
+5,137
+
+Revenue/sq.ft. (₹, Warehousing)(7)
+
+495
+
+545
+
+636
+
+(1) Figures and calculations for FY22 on proforma basis
+(2) Out of 19,300 Pin-codes as per India Post
+(3) Active Customers for a quarter are those customers on whom an invoice was raised at least once during such quarter. Active Customers for a period are calculated as the average number of Active Customers for each of the quarters in the period
+(4) Includes permanent employees and contractual workers (excluding partner agents, daily wage manpower and security guards) as of the last day of the relevant period
+(5) Count of last mile delivery partner agents in the last month of the relevant period
+(6) Derived by dividing annualized Express Parcel + PTL freight revenue by total logistics area excluding warehousing area; annualized for Q3 & Q4 FY23
+(7) Derived by dividing annualized revenue from warehousing segment of Supply Chain Services by weighted average warehousing area for the year; annualized for Q3 & Q4 FY23
+
+5
+
+
+Quarterly highlights
+1
+
+Express Business: ~ 10 Mn higher shipments in Q4 than a seasonally strong Q3 helped in further consolidation of
+our market leadership; 17% shipment volume growth in Q4 YoY ex-Shopee
+
+2
+
+PTL Business: robust Q4 FY23 ensures we start FY24 with a strong momentum in volume growth & superior service
+levels
+Q4 FY22(1)
+
+Q3 FY23
+
+Q4 FY23
+
+Tonnage (‘000 Tons)
+
+456
+
+258
+
+318
+
+Network Service Level(2)
+
+89%
+
+86%
+
+93%
+
+Short shipments(2)
+
+0.08%
+
+0.20%
+
+0.05%
+
+Network Speed(3)
+
+4.3
+
+5.3
+
+4.3
+
+PTL business
+
+3
+
+(1)
+(2)
+(3)
+
+3rd consecutive quarter of improvement in profitability:
+a
+
+Operating Leverage continues to play out with increase in Express and PTL volumes
+
+b
+
+Pricing revisions carried out with low-margin customers, expected to continue in Q1 & Q2 FY24
+
+c
+
+Opened up our internal and third-party demand to brokers and fleet owners through our Full Truckload Exchange
+(Orion) leading to pricing benefits in long-haul and short-haul trucking
+
+Sum of Delhivery and SpotOn for tonnage and weighted average for other metrices
+Weighted average of daily numbers during the period
+Average number of days to deliver shipments
+
+6
+
+
+Q4 FY23 performance
+Revenue from services(1)
+(₹ Cr)
+
+10%
+5%
+
+23%
+
+Express Parcel shipments
+
+Express Parcel revenue
+
+(₹ Cr)
+
+YoY: (10%)
+
+1,232
+161
+
+QoQ: 2%
+
+2,072
+
+Shopee
+contribution in Q4
+FY22 ~ ₹ 161 Cr /
+23 Mn
+
+1,822
+
+1,860
+
+10%
+6%
+
+10%
+6%
+
+15%
+
+18%
+
+YoY: (4%)
+QoQ: (2%)
+1,200
+1,177
+
+1,071
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+170
+
+180
+
+Q3 FY23
+
+Q4 FY23
+
+176
+23
+
+482
+
+Q4 FY22
+(‘000 Tons)
+
+YoY: (32%)
+
+63%
+
+QoQ: 6%
+
+PTL freight tonnage
+
+(₹ Cr)
+66%
+
+YoY: 2%
+
+153
+
+PTL freight revenue
+
+59%
+
+(Mn)
+
+YoY: (30%)
+
+456
+
+QoQ: 19%
+
+QoQ: 23%
+318
+
+328
+Q4 FY22
+
+Q3 FY23
+
+Express Parcel
+
+PTL
+
+TL
+
+277
+
+Q4 FY23
+
+SCS
+
+258
+
+Cross Border
+
+(1)
+Revenue from services excludes revenue from traded goods
+Note: Due to rounding off, totals may not correspond with the sum of the separate figures
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+7
+
+
+Q4 FY23 performance
+Revenue from services(1)
+(₹ Cr)
+
+Supply Chain Services revenue
+
+TL revenue
+
+(₹ Cr)
+
+YoY: (10%)
+
+(₹ Cr)
+
+YoY: 7%
+
+YoY: (6%)
+QoQ: 6%
+
+QoQ: 2%
+
+2,072
+10%
+5%
+
+23%
+
+200
+
+QoQ: 8%
+
+1,822
+
+1,860
+
+10%
+6%
+
+10%
+6%
+
+15%
+
+18%
+
+102
+
+102
+
+109
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+Q4 FY22
+
+178
+
+188
+
+Q3 FY23
+
+Q4 FY23
+
+Cross Border Services revenue
+
+(₹ Cr)
+59%
+
+66%
+
+YoY: 4%
+
+63%
+
+QoQ: (14%)
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+54
+
+Express Parcel
+
+PTL
+
+TL
+
+SCS
+
+66
+
+57
+
+Cross Border
+
+(1)
+Revenue from services excludes revenue from traded goods
+Note: Due to rounding off, totals may not correspond with the sum of the separate figures
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+8
+
+
+Adjusted EBITDA
+Adjusted EBITDA(1)
+(₹ Cr)
+
+81
+
+(217)
+
+(125)
+
+(67)
+
+6
+
+(188)
+
+(253)
+
+(253)
+
+72
+
+(404)
+
+3.9%
+
+1.0%
+
+0.3%
+
+(3.7%)
+(5.6%)
+(6.9%)
+
+(7.0%)
+(9.1%)
+(11.3%)
+
+(12.5%)
+Q4 FY22
+
+Q1 FY23
+
+Q2 FY23
+
+Quarterly
+
+(1)
+
+FY22 figures are on proforma basis
+
+Q3 FY23
+
+Q4 FY23
+
+FY19
+
+FY20
+
+FY21
+
+FY22
+
+FY23
+
+Yearly
+
+9
+
+
+Adjusted EBITDA
+₹ Cr
+
+Service EBITDA refers to
+cash EBITDA generated
+after accounting for direct
+variable and fixed costs of
+operations, excluding
+corporate overheads
+
+Q4 FY22
+
+Q1 FY23
+
+Q2 FY23
+
+Q3 FY23
+
+Q4 FY23
+
+FY21
+
+FY22(1)
+
+FY23
+
+Revenue from customers(2)
+
+2,072
+
+1,746
+
+1,796
+
+1,824
+
+1,860
+
+3,647
+
+7,241
+
+7,225
+
+Service EBITDA
+
+282
+
+(6)
+
+86
+
+139
+
+205
+
+136
+
+756
+
+422
+
+Service EBITDA margin
+
+13.6%
+
+(0.3%)
+
+4.8%
+
+7.6%
+
+11.0%
+
+3.7%
+
+10.4%
+
+5.8%
+
+Less: Corporate overheads(3)
+
+201
+
+211
+
+210
+
+206
+
+200
+
+389
+
+684(3)
+
+826
+
+Corp. overheads (% of
+revenue)
+
+9.7%
+
+12.1%
+
+11.7%
+
+11.3%
+
+10.7%
+
+10.7%
+
+9.4%
+
+11.4%
+
+Adjusted EBITDA
+
+81
+
+(217)
+
+(125)
+
+(67)
+
+6
+
+(253)
+
+72
+
+(404)
+
+Adjusted EBITDA margin
+
+3.9%
+
+(12.5%)
+
+(7.0%)
+
+(3.7%)
+
+0.3%
+
+(6.9%)
+
+1.0%
+
+(5.6%)
+
+Note: Due to rounding off, totals may not correspond with the sum of the separate figures
+(1)
+FY22 figures are on proforma basis, FY21 are on reported basis
+(2)
+Includes revenue from services and traded goods
+(3)
+Certain reclassifications were undertaken in corporate cost since Q1 FY23 and hence prior period figures are not fully comparable
+
+10
+
+
+Q4 FY23: Drivers of adjusted EBITDA movements
+vs Q3 FY23
+₹ Cr
+Q3 FY23 Adjusted EBITDA (A)
+Incremental revenue in Transport (Express and PTL)
+
+Remarks
+(67)
+29
+Incremental GM in transport businesses continues to be >50%
+Continued efforts that increased gross profit in Q4 FY23:
+a) Sourcing of market fleet through Axle app enabled bidding
+b) Rationalizing business with less profitable customers
+c) Improved capacity utilisation
+d) Ongoing cost optimization measures and improvement in weight
+capture coverage
+
+(+) Incremental gross profit in Transport (B1)
+
+41
+
+(+) Decrease in Transport fixed costs (B2)
+
+9
+
+Total increase in Transport service EBITDA (C = B1+B2)
+
+50
+
+(+) Change in service EBITDA of non-transport businesses (D)
+
+17
+
+Q3 FY23 was impacted by a ₹ 12Cr provision in SCS
+
+(+) Decrease in Corporate overheads (E)
+
+6
+
+Q3 FY23 had an annual incentive payment of ₹4 Cr
+
+Total increase in Q4 FY23 (F=C+D+E)
+
+73
+
+Q4 FY23 Adjusted EBITDA (A+F)
+
+6
+
+Note: Due to rounding off, totals may not correspond with the sum of the separate figures
+
+11
+
+
+Improvement in key costs – Q4 vs Q3
+₹ Cr
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+FY21
+
+FY22
+
+FY23
+
+Freight, Handling and Servicing Cost(1)
+
+1,502
+
+1,409
+
+1,372
+
+2,778
+
+4,980
+
+5,669
+
+% of Revenue from services(2)
+
+72.5%
+
+77.4%
+
+73.8%
+
+76.4%
+
+74.4%
+
+78.5%
+
+724
+
+608
+
+616
+
+1,328
+
+2,398
+
+2,517
+
+35.0%
+
+33.4%
+
+33.1%
+
+36.5%
+
+35.8%
+
+34.8%
+
+222
+
+213
+
+206
+
+473
+
+751
+
+893
+
+10.7%
+
+11.7%
+
+11.1%
+
+13.0%
+
+11.2%
+
+12.4%
+
+419
+
+397
+
+384
+
+680
+
+1,355
+
+1,523
+
+20.2%
+
+21.8%
+
+20.6%
+
+18.7%
+
+20.2%
+
+21.1%
+
+47
+
+72
+
+65
+
+104
+
+153
+
+269
+
+2.3%
+
+4.0%
+
+3.5%
+
+2.9%
+
+2.3%
+
+3.7%
+
+22
+
+23
+
+21
+
+58
+
+79
+
+91
+
+1.0%
+
+1.3%
+
+1.2%
+
+1.6%
+
+1.2%
+
+1.3%
+
+39
+
+41
+
+37
+
+72
+
+123
+
+168
+
+1.9%
+
+2.3%
+
+2.0%
+
+2.0%
+
+1.8%
+
+2.3%
+
+10
+
+5
+
+6
+
+12
+
+23
+
+25
+
+0.5%
+
+0.2%
+
+0.3%
+
+0.3%
+
+0.3%
+
+0.3%
+
+8
+
+3
+
+4
+
+14
+
+28
+
+19
+
+0.4%
+
+0.2%
+
+0.2%
+
+0.4%
+
+0.4%
+
+0.3%
+
+10
+
+48
+
+32
+
+36
+
+71
+
+163
+
+0.5%
+
+2.7%
+
+1.7%
+
+1.0%
+
+1.1%
+
+2.3%
+
+Line haul expenses
+% of revenue
+Contractual manpower expenses
+% of revenue
+Vehicle rental expenses
+% of revenue
+Rent
+% of revenue
+Security expenses
+% of revenue
+
+Power, fuel & water charges
+% of revenue
+Packing material
+% of revenue
+Stores and spares
+
+% of revenue
+Lost shipment expense (net)
+% of revenue
+
+(1)
+(2)
+
+FY22 on reported basis
+Breakup as per notes to accounts
+
+12
+
+
+Adjusted EBITDA Bridge
+Adjusted EBITDA(1)
+₹ Cr
+
+Q4 FY22
+
+Q3 FY23
+
+Q4 FY23
+
+FY22
+
+FY23
+
+Total revenue from customers
+
+2,072
+
+1,824
+
+1,860
+
+7,241
+
+7,225
+
+Less: Freight handling and servicing cost
+
+1,502
+
+1,410
+
+1,372
+
+5,240
+
+5,669
+
+Less: Purchase of traded goods
+
+0
+
+0
+
+0
+
+175
+
+0
+
+Less: Change in inventory of traded goods
+
+0
+
+2
+
+0
+
+(3)
+
+2
+
+Less: Employee benefit expense
+
+341
+
+340
+
+357
+
+1,362
+
+1,400
+
+Less: Other expenses
+
+166
+
+145
+
+117
+
+610
+
+605
+
+Add: Fair value loss on investments at fair value
+through profit or loss
+
+0
+
+0
+
+(17)
+
+0
+
+(2)
+
+Reported EBITDA
+
+63
+
+(72)
+
+(4)
+
+(143)
+
+(452)
+
+Add: Share based payment expenses
+
+92
+
+67
+
+73
+
+320
+
+289
+
+Accounting expenses towards ESOPs already granted
+
+Add: One time bonus
+
+0
+
+0
+
+0
+
+178
+
+0
+
+One-time discontinued expense on account of certain
+employee payments
+
+Add: IPO expense
+
+0
+
+0
+
+0
+
+0
+
+16
+
+IPO related non-operating expenses
+
+Less: Actual lease rent paid
+
+74
+
+62
+
+64
+
+284
+
+258
+
+Actual cash rent paid on leased properties recognized
+under Ind AS 116
+
+Adjusted EBITDA
+
+81
+
+(67)
+
+6
+
+72
+
+(404)
+
+Note: Due to rounding off, totals may not correspond with the sum of the separate figures
+(1)
+FY22 figures are on proforma basis
+
+Remarks
+
+Non-cash expense/(gain) due to mark to market of shortterm financial investments included in other expenses
+
+13
+
+
+Appendix
+
+14
+
+

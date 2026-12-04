@@ -1,0 +1,112 @@
+October 19, 2023
+National Stock Exchange of India Limited
+Exchange Plaza, C-1 Block G
+Bandra Kurla Complex, Bandra (E)
+Mumbai – 400051, India
+Symbol: BHARTIARTL/ AIRTELPP
+BSE Limited
+Phiroze Jeejeebhoy Towers
+Dalal Street, Mumbai – 400001, India
+Scrip Code: 532454/ 890157
+Sub: Press Release
+Dear Sir/ Ma’am,
+We are enclosing herewith a press release dated October 19, 2023 titled ‘Airtel in
+partnership with Ericsson successfully tests India’s first RedCap technology on its 5G
+network’ being issued by the Company.
+Kindly take the same on record.
+Thanking you,
+Sincerely Yours,
+For Bharti Airtel Limited
+
+ROHIT
+KRISHAN
+PURI
+
+Digitally signed by
+ROHIT KRISHAN
+PURI
+Date: 2023.10.19
+13:32:49 +05'30'
+
+Rohit Krishan Puri
+Dy. Company Secretary & Compliance Officer
+
+Bharti Airtel Limited
+(a Bharti Enterprise)
+Regd. Office: Airtel Center, Plot No. 16, Udyog Vihar, Phase-IV, Gurugram – 122015, India
+Corporate Office: Bharti Crescent, 1, Nelson Mandela Road, Vasant Kunj, Phase II, New Delhi - 110 070, India
+T.: +91-124-4222222, F.: +91-124-4248063, Email id: compliance.officer@bharti.in, www.airtel.com
+CIN: L74899HR1995PLC095967
+
+
+Airtel in partnership with Ericsson successfully tests India’s first RedCap
+technology on its 5G network
+ Reduced Capability (RedCap) solution will bring down complexity and extend the battery life of
+
+devices while delivering higher data speeds
+New Delhi, October 19, 2023: Bharti Airtel (Airtel), India's premier communications solutions
+provider and Ericsson (NASDAQ: ERIC) today announced the successful testing of Ericsson’s pre‐
+commercial Reduced Capability (RedCap) software on the Airtel 5G network. Carried out in
+collaboration with Qualcomm Technologies, Inc. using its 5G RedCap test module, the testing on
+5G TDD network represents the first implementation and validation of RedCap in India.
+Ericsson RedCap is a new radio access network (RAN) software solution that creates new 5G use
+cases and enables more 5G connections from devices such as smartwatches, other wearables,
+and industrial sensors and AR/VR devices.
+RedCap is the next evolution of 5G technology to cater for the use cases that are not yet best
+served by current new radio (NR) specifications. Compared to LTE device category 4, RedCap
+offers similar data rates with improved latency, device energy efficiency and spectrum efficiency.
+There is also the potential to support 5G NR features such as enhanced positioning and network
+slicing.
+Commenting on the testing, Randeep Sekhon, CTO, Bharti Airtel says, “At Airtel we are
+constantly pushing the boundaries on technological innovations to find ways to enhance customer
+experience. The successful testing of RedCap technology on our network will enable futuristic IoT
+broadband adoption for devices including wearables and industrial sensors in a way that is both
+cost and energy efficient. RedCap’s broader applicability, will further our innovation agenda to
+bring out newer applications for consumers, industries and enterprises.”
+Sandeep Hingorani, Head of Network Solutions for Customer Unit Bharti at Ericsson states,
+“With our customers like Airtel continuously investing in network capabilities to seize the
+opportunities offered by 5G, the commercialization of RedCap capabilities will enable them to
+grow their consumer business and enable new industry applications, all while improving network
+performance and energy efficiency.”
+Ericsson RedCap will open up a new world of possibilities for communications service providers,
+allowing for the introduction of services beyond enhanced mobile broadband (eMBB) on 5G
+standalone architecture, broadening the ecosystem and offering new monetization opportunities
+in both the consumer and industrial spaces.
+RedCap can effectively scale down the complexity, size and capabilities of device platforms to
+offer cost‐efficient integration into devices such as smartwatches and industrial sensors. This
+
+
+approach facilitates diverse use cases that may not always require the high‐performance
+capabilities of current 5G technology. Some consumer applications that can benefit from RedCap
+are wearables and augmented reality/virtual reality. Industrial applications include video
+monitoring and inventory management. For Bharti Airtel, RedCap can also improve operational
+efficiencies with optimized cost structures accelerating the industry 4.0 transformation with 5G
+private networks.
+NOTES TO EDITORS
+Ericsson Reduced Capability (RedCap)
+FOLLOW US:
+Subscribe to Ericsson press releases here
+Subscribe to Ericsson blog posts here
+https://www.twitter.com/ericsson
+https://www.facebook.com/ericsson
+https://www.linkedin.com/company/ericsson
+
+MORE INFORMATION AT:
+Ericsson Newsroom
+
+ABOUT AIRTEL:
+Headquartered in India, Airtel is a global communications solutions provider with over 480 Mn customers in 17 countries across South Asia and
+Africa. The company ranks amongst the top three mobile operators globally and its networks cover over two billion people. Airtel is India’s
+largest integrated communications solutions provider and the second largest mobile operator in Africa. Airtel’s retail portfolio includes high
+speed 4G/4.5G mobile broadband, Airtel Xstream Fiber that promises speeds up to 1 Gbps with convergence across linear and on-demand
+entertainment, streaming services spanning music and video, digital payments and financial services. For enterprise customers, Airtel offers a
+gamut of solutions that includes secure connectivity, cloud and data centre services, cyber security, IoT, Ad Tech and cloud-based
+communication. For more details visit www.airtel.com/
+ABOUT ERICSSON:
+Ericsson enables communications service providers and enterprises to capture the full value of connectivity. The company’s portfolio spans the
+following business areas: Networks, Cloud Software and Services, Enterprise Wireless Solutions, Global Communications Platform, and
+Technologies and New Businesses. It is designed to help our customers go digital, increase efficiency and find new revenue streams. Ericsson’s
+innovation investments have delivered the benefits of mobility and mobile broadband to billions of people globally. Ericsson stock is listed on
+Nasdaq Stockholm and on Nasdaq New York. www.ericsson.com
+
+

@@ -1,0 +1,1826 @@
+A
+August 28, 2023
+1) National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra Kurla Complex, Bandra (E),
+Mumbai – 400 051
+Scrip Symbol: KFINTECH
+
+CS&G/STX/SQ2023/28
+2) BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400 001
+Scrip Code: 543720
+
+Sub. :
+
+Submission of Business Responsibility and Sustainability Report for the Financial
+Year 2022-23
+
+Ref.
+
+Regulation 34 of the LODR Regulations
+
+:
+
+Dear Sir / Madam,
+Pursuant to Regulation 34 and other applicable provisions of the Securities and Exchange Board of
+India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“LODR Regulations”),
+please find enclosed herewith the Business Responsibility and Sustainability Report for the Financial
+Year 2022-23 (“BRSR”).
+The BRSR also forms a part of the Annual Report for the Financial Year 2022-23 as submitted vide
+our letter reference no. CS&G/STX/SQ2023/27 dated August 28, 2023.
+This is for your information and records.
+Thanking you,
+Yours faithfully,
+For KFin Technologies Limited
+signed by
+ALPANA Digitally
+ALPANA UTTAM
+KUNDU
+UTTAM
+Date: 2023.08.28
+KUNDU
+15:46:07 +05'30'
+Alpana Kundu
+Company Secretary and Compliance Officer
+ICSI Membership No.: F10191
+
+Encl.: a/a
+
+CIN: L72400TG2017PLC117649
+compliance.corp@kfintech.com
+
+
+Business Responsibility and Sustainability Report (BRSR)
+SECTION A: GENERAL DISCLOSURES
+I. Details of the listed entity
+1.
+2.
+3.
+4.
+
+5.
+
+6.
+7.
+8.
+9.
+10.
+11.
+
+12.
+
+13.
+
+Corporate Identity Number (CIN) of the Company
+Name of the Listed Entity
+Year of incorporation
+Registered office address
+
+L72400TG2017PLC117649
+KFin Technologies Limited
+2017
+Selenium, Tower B, Plot No- 31 & 32, Financial District,
+Nanakramguda, Serilingampally, Hyderabad, Rangareddi
+500032, Telangana, India
+Corporate address
+Selenium, Tower B, Plot No- 31 & 32, Financial District,
+Nanakramguda, Serilingampally, Hyderabad, Rangareddi500032, Telangana, India
+E-mail
+compliance.corp@kfintech.com
+Telephone
++91 40 7961 5565
+Website
+www.kfintech.com
+Financial year for which reporting is being done
+1st April, 2022 to 31st March, 2023
+Name of the Stock Exchange(s) where shares
+BSE Limited (BSE) & National Stock Exchange of India Limited
+are listed
+(NSE)
+Paid-up Capital
+` 1,692,286,990 divided into:
+a)	169,228,699 Equity Shares of face value ` 10 each and
+b) 1,000 Preference Shares of face value ` 200 each
+Name and contact details (telephone, email address) Mr. Vivek Narayan Mathur
+Chief Financial Officer
+of the person who may be contacted in case of any
++91 40 7961 5565
+queries on the BRSR report
+compliance.corp@kfintech.com
+Reporting boundary - Are the disclosures under this The disclosures made in this report are made on Standalone
+report made on a standalone basis (i.e., only for basis and pertain only to KFin Technologies Limited.
+the entity) or on a consolidated basis (i.e., for the
+entity and all the entities which form a part of its
+consolidated financial statements, taken together)
+
+II. Products/services
+14. Details of business activities (accounting for 90% of the turnover):
+S. No Description of Main Description of Business Activity
+Activity
+1.
+Fund Administrator and Technology driven financial services platform providing comprehensive
+Qualified Registrar and services and solutions to the capital markets ecosystem including asset
+managers and corporate issuers across asset classes in India and other
+Transfer Agent
+global locations. We are also a Central Recordkeeping Agency for the
+National Pension Scheme in India
+
+% of Turnover
+of The Entity
+94%
+
+15. Products/Services sold by the entity (accounting for 90% of the entity’s Turnover):
+S. No Product/Service
+1.
+Service
+
+96
+
+Description of Business Activity
+Fund Administrator and Qualified
+Registrar and Transfer Agent
+
+KFin Technologies Limited
+
+NIC Code
+62099
+
+% of total Turnover contributed
+94%
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+III. Operations
+16. Number of locations where plants and/or operations/offices of the entity are situated:
+Location
+National
+International
+
+Number of plants
+NA
+NA
+
+Number of offices
+182 (Front Offices), two middle offices and two back offices
+1
+
+Total
+186
+1
+
+17. Markets served by the entity:
+a.
+
+Number of locations
+Locations
+National (No. of States)
+International (No. of Countries)
+
+b.
+
+Number
+27
+11
+
+What is the contribution of exports as a percentage of the total turnover of the entity?
+Exports contribute a total of 8.80% of the total turnover.
+
+c.
+
+A brief type of customers
+
+	The Company is a fund administrator and qualified registrar and transfer agent service provider. As such, the Company serves
+various types of customers across different sectors. Some of the key customer segments of the Company are:
+i.	
+Mutual Funds: KFin Technologies provides registrar and transfer agent services and other value added digital solutions
+to mutual funds. Mutual fund companies outsource their investor servicing activities, such as record-keeping, transaction
+processing, and customer support, to KFin Technologies.
+ii.	
+Alternative Investment Funds: It caters to AIFs by offering comprehensive investor servicing solutions. These services
+include handling investor onboarding, investor inquiries, managing fund distribution, maintaining investor records, fund
+administration and facilitating various transactions.
+iii.
+
+Corporates: It works with corporates to provide them with end-to-end shareholder services. This involves managing
+the entire lifecycle of a shareholder, including share transfers, dividend payments, and handling corporate actions like
+buy-backs, open offers, bonus issues, etc. In addition, it also offers other value added services as a platform offering like
+conducting e-AGM, e-Voting, etc.
+
+iv.	
+Pension Subcribers: It has a registration to act as Central Recordkeeping Agency (“CRA”) with the Pension Fund
+Regulatory and Development Authority. The key activities of CRA are Issue & dispatch of unique Permanent Retirement
+Account Number, receive instructions from subscribers through CRA System / NPSCAN, monitor subscribers’ contributions
+and instructions and transmit the information to the relevant Pension Fund Managers, providing various subscriber
+maintenance services, interact and coordinate with other NPS stakeholders etc. .
+
+IV. Employees
+18. Details as at the end of Financial Year:
+a.
+
+Employees and workers including differently abled
+S. No. Particulars
+
+1.
+2.
+3.
+
+Permanent (D)
+Other than Permanent (E)
+Total employees (D + E)
+
+Total
+(A)
+
+Male
+No. (B)
+
+EMPLOYEES
+5,127
+3,879
+513
+340
+5,640
+4,219
+
+Female
+
+% (B / A)
+
+No. (C)
+
+% (C / A)
+
+76%
+68%
+75%
+
+1,248
+173
+1,421
+
+26%
+34%
+25%
+
+Annual Report 2022-23
+
+97
+
+
+*The Company does not employ any workers as it’s a service-based company.
+
+b.
+
+Differently abled employees and workers
+S. No Particulars
+
+Total
+(A)
+
+Male
+No. (B)
+
+Female
+
+% (B / A)
+
+No. (C)
+
+% (C / A)
+
+100%
+66.67%
+78.57%
+
+Nil
+3
+3
+
+0%
+33.33%
+21.43%
+
+DIFFERENTLY ABLED EMPLOYEES
+1.
+2.
+3.
+
+Permanent (D)
+Other than Permanent (E)
+Total differently abled employees (D + E)
+
+5
+9
+14
+
+5
+6
+11
+
+19. Participation/Inclusion/Representation of women
+No. and percentage of Females
+
+Total
+(A)
+
+No. (B)
+
+% (B / A)
+
+Board of Directors
+
+9
+
+1
+
+11%
+
+Key Management Personnel
+
+3
+
+1
+
+33.33%
+
+20. Turnover rate for permanent employees and workers
+FY 2022-23
+
+Permanent Employees (%)
+
+FY 2021-22
+
+FY 2020-21
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+33%
+
+42%
+
+35%
+
+39%
+
+48%
+
+41%
+
+23%
+
+26%
+
+24%
+
+V. Holding, Subsidiary and Associate Companies (including joint ventures)
+21. (a) Names of holding / subsidiary / associate companies / joint ventures
+Does the entity indicated
+% Of
+shares held at column A, participate in
+by listed the Business Responsibility
+initiatives of the listed
+entity
+entity? (Yes/No)
+
+S. No. Name of the holding / subsidiary /
+associate companies / joint ventures
+
+Indicate whether
+holding/ Subsidiary/
+Associate/ Joint
+Venture
+
+1
+
+KFin Services Private Limited
+
+Wholly-owned subsidiary
+
+100%
+
+No
+
+2
+
+KFin Technologies (Bahrain) W.L.L.
+
+Wholly-owned subsidiary
+
+100%
+
+No
+
+3
+
+KFin Technologies (Malaysia) SDN. BHD
+
+Wholly-owned subsidiary
+
+100%
+
+No
+
+4
+
+Hexagram Fintech Private Limited
+
+Wholly-owned subsidiary
+
+100%
+
+No
+
+5
+
+Hexagram Fintech SDN. BHD.
+
+Wholly-owned stepdown
+subsidiary
+
+100%
+
+No
+
+6
+
+KFin Global Technologies (IFSC) Limited
+
+Wholly-owned subsidiary
+
+100%
+
+No
+
+7
+
+Fintech Products and Solutions India
+Private Limited
+
+Associate
+
+25.63%
+
+No
+
+VI. CSR Details
+22. i. Whether CSR is applicable as per section 135 of Companies Act, 2013: Yes
+ii.
+
+Turnover: ` 6,247.09 million as on March 31, 2022
+
+iii.
+
+Net Worth: ` 6,186.98 million* as on March 31, 2022
+
+* excludes capital reserve, capital redemption reserves and share based payment reserves.
+
+98
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+VII. Transparency and Disclosures Compliances
+23.	Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on
+Responsible Business Conduct:
+Stakeholder
+group from
+whom
+complaint is
+received
+
+FY 2022-23
+
+Grievance
+Redressal
+Mechanism in
+Place (Yes/No)
+
+FY 2021-22
+
+Remarks
+Number of
+Number of
+(If Yes, then
+complaints
+provide web-link complaints
+for grievance filed during pending resolution
+the year at close of the year
+redress policy)
+
+Number of
+complaints
+filed during
+the year
+
+Remarks
+Number of
+complaints
+pending resolution
+at close of the year
+
+Communities Yes. The company has a CSR committee and established an internal system to actively monitor the execution
+of their Corporate Social Responsibility (CSR) projects and address the needs and concerns of the beneficiary
+community.
+Not Applicable. The Company has no borrowings and has only shareholders which include both individual
+Investors
+and entities.
+(other than
+shareholders)
+Shareholder
+
+Employees
+
+Yes. The investors can reach out to the Head of Investor Relations either through post or can email
+their concerns on investorrelations@kfintech.com. Details are available on the Company’s website
+ttps://investor.kfintech.com/.
+Further, the shareholders can reach write to/ contact the Registrars or Share Transfer Agents on
+investor@bigshareonline.com. They can alternatively call them and can access their website for any queries.
+Details are available on the Company’s website https://investor.kfintech.com/.
+Yes
+
+3
+
+0
+
+N.A.
+
+3
+
+0
+
+N.A.
+
+Customers
+
+Yes. The Company conducts regular meetings with its customers at various levels to gain insights into their
+requirements, gather feedback, and receive suggestions. These meetings are scheduled at predetermined
+intervals.
+
+Value Chain
+Partners
+
+Yes. The Company maintains regular interactions with key stakeholders in its value chain. The company
+facilitates effective communication through dedicated digital platforms, enabling them to understand any
+grievances, receive feedback, and address their concerns.
+
+Other (please
+specify)
+
+Not Applicable.
+
+24. Overview of the entity’s material responsible business conduct issues
+	Please indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters
+that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk
+along-with its financial implications, as per the following format
+
+Annual Report 2022-23
+
+99
+
+
+100
+
+S. No. Material
+issue
+identified
+
+Rationale for identifying In case of risk, approach Financial implications of
+Indicate
+the risk / opportunity
+to adapt or mitigate
+the risk or opportunity
+whether
+(Indicate Positive or
+risk or
+negative implications)
+opportunity
+(R/O)
+
+1.
+
+Carbon
+Footprint
+and Climate
+Change
+
+Risk and
+Opportunity
+
+High energy consumption Shift to renewable energy Energy efficiency measures
+by
+the
+company's sources for powering data can reduce operational
+operations
+and
+data centers and other facilities, costs by lowering energy
+centers may contribute to reducing carbon emissions consumption and related
+greenhouse gas emissions, and energy consumption. expenses.
+which can have a negative Implement energy-efficient
+such
+as
+impact on the environment, technologies,
+exacerbate climate change, efficient cooling systems
+resource depletion and and server virtualization,
+to
+minimize
+energy
+increased pollution.
+consumption.
+
+2.
+
+Electronic
+Waste
+
+Risk
+
+The disposal of electronic The Company has approved Investment in disposal
+waste generated by the & well established Waste practices followed.
+Policy
+company's operations, such Management
+as outdated IT equipment, (e-waste), wherein, we
+can
+have
+adverse engaged vendors who has
+environmental effects if not the capability for proper
+disposal of e-waste.
+managed properly.
+
+3.
+
+Data Privacy
+and Security
+
+Risk
+
+investment
+As a QRTA, the Company Strengthen data protection Increased
+including in robust controls can
+handles sensitive customer measures,
+data.
+Ensuring
+robust encryption, access controls, enhance the company's
+data privacy and security and employee training reputation, customer trust,
+measures is crucial to programs, to mitigate the and client acquisition.
+maintaining customer trust risk of data breaches.
+and complying with relevant
+regulations.
+
+4.
+
+Opportunity
+Workforce
+Diversity and
+Inclusion
+
+initiatives None.
+Promoting diversity and Implement
+inclusion
+within
+the to foster a diverse and
+company can enhance inclusive workplace, such
+innovation,
+productivity, as recruitment strategies,
+and
+overall
+business employee resource groups,
+performance. Failing to and training programs.
+address these issues may
+lead to reputational damage
+and hinder talent acquisition
+and retention.
+
+5.
+
+Employee
+Well-being
+
+Providing a safe and healthy Prioritize employee well- Improving
+employee
+work environment, work- being through initiatives like well-being and creating
+life balance, and employee flexible work arrangements, an
+inclusive
+work
+development opportunities mental health support, and environment can enhance
+are essential for employee professional development productivity,
+reduce
+satisfaction,
+productivity, opportunities.
+turnover, and attract top
+and overall organizational
+talent.
+success.
+
+Risk and
+Opportunity
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+SECTION B: MANAGEMENT AND PROCESS DISCLOSURE
+This section is aimed at helping businesses demonstrate the structures, policies and processes put in place towards adopting the
+NGRBC Principles and Core Elements.
+Disclosure Questions
+P1
+P2
+P3
+P4
+P5
+P6
+P7
+P8
+P9
+Policy and Management Process
+1. (a)	
+Whether your entity’s policy/policies
+cover each principle and its core
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+elements of the NGRBCs. (Yes/No)
+(b)	Has the policy been approved by the
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+No
+Yes
+Yes
+Board? (Yes/No)
+(c)	Web Link of the Policies,
+1.	Code of Conduct for Directors and Senior Management - https://investor.
+if available
+kfintech.com/wp-content/uploads/2022/07/KFintech_Code-of-Conductfor-Directors-and-Senior-Management.pdf
+2.	
+Corporate Social Responsibility (CSR) Policy - https://investor.kfintech.
+com/wp-content/uploads/2022/11/KFintech_CSR-Policy.pdf
+3.	
+Policy on Board Diversity - https://investor.kfintech.com/wp-content/
+uploads/2022/07/KFintech_Policy-on-Board-Diversity.pdf
+4.	
+Whistle Blower and Vigil Mechanism Policy - https://investor.kfintech.
+com/wp-content/uploads/2022/07/KFintech_Whistle-Blower-and-VigilMechanism-Policy.pdf
+5.	
+Information Security Policy - https://investor.kfintech.com/wp-content/
+uploads/2022/11/Information-Security-Policy.pdf
+2.	Whether the entity has translated the policy
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+Y
+into procedures
+3.	Do the enlisted policies extend to your value
+Y
+Y
+Y
+Y
+Y
+Y
+N.A.
+Y
+Y
+chain partners? (Yes/No)
+4.	
+Name of the national and international While there are no specific national or international standards mandated for
+codes/certifications/labels/ standards (e.g. the formulated policies, the policies of KFin Technologies Limited comply with
+Forest Stewardship Council, Fairtrade, relevant regulatory requirements, wherever applicable. The Information Security
+Rainforest Alliance, Trustea) standards (e.g. Management system policies align with the ISO/IEC 27001:2013 standards. The
+SA 8000, OHSAS, ISO, BIS) adopted by your Company has renewed its ISO 9001:2015 certification for its state-of-the-art
+Quality Management System. Also it has renewed its SOC 1 Type 2 certification
+entity and mapped to each principle.
+for FY 2022-23 to reflects its commitment to maintain the highest standard of
+data security and operational excellence.
+5.	
+Specific commitments, goals, and targets The Company thrives on technology to digitise and drive automations across
+set by the entity with defined timelines, if most of its processes to ensure operational efficiencies and delivery excellence.
+As such, our goal is to invest in new products and digital platforms for different
+any.
+asset classes to drive paperless transactions.
+We have been actively taking conscious efforts to replace our existing equipment
+systems across infrastructure with energy efficient equipment.
+6.	
+Performance of the entity against the The Company has active steering committees for strategic functions which
+specific commitments, goals and targets meet on a periodic basis to review and discuss internal control, processes and
+along-with reasons in case the same are governance.
+not met.
+
+Annual Report 2022-23
+
+101
+
+
+Disclosure Questions
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+Government Leadership and oversight
+7.	
+Statement by director responsible for the Refer to the message of Mr. Sreekanth Nadella (CEO and MD) in the Annual
+business responsibility report, highlighting Report
+ESG related challenges, targets and
+achievements (listed entity has flexibility
+regarding the placement of this disclosure)
+8.	Details of the highest authority responsible Mr. Sreekanth Nadella, CEO and MD
+for implementation and oversight of the
+Business Responsibility policy (ies).
+9.	Does the entity have a specified Committee The Company has Corporate Social Responsibility Committee, for details refer
+of the Board/ Director responsible for to the Corporate Governance Report in the Annual Report
+decision making on sustainability related
+issues? (Yes / No). If yes, provide details.
+
+10. Details of review of NGRBCs by the Company:
+Subject for review
+
+Indicate whether review was
+undertaken by the Director/Committee
+of the Board/Any other Committee
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+Frequency
+(Annually/ Half-yearly/ Quarterly/ Any
+other – please specify)
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+Performance against above Board and its committees periodically review the policies and evaluate the performance of
+policies and follow up action the Company against the NGRBC principles to the extent applicable and possible.
+Compliance with statutory The Company follows strict compliance practices which ensure that statutory requirements
+requirements of relevance to are complied with at all times.
+the principles and rectification
+of any non – compliance
+
+11.	Has the entity carried out independent assessment/ evaluation of the working of its policies by an
+external agency? (Yes/No). If yes, provide the name of the agency.
+	The Company conducts external audits periodically to comply with regulatory and statutory requirements. However, it has not
+yet conducted a specific independent audit on the National Guidelines on Responsible Business Conduct principles.
+
+12.	If answer to question (1) above is “No” i.e., not all Principles are covered by a policy, reasons to be
+stated:
+Not applicable
+
+102
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+SECTION C: PRINCIPLE WISE PERFORMANCE DISCLOSURE
+This section is aimed at helping entities demonstrate their performance in integrating the Principles and Core Elements with key
+processes and decisions. The information sought is categorized as “Essential” and “Leadership”. While the essential indicators are
+expected to be disclosed by every entity that is mandated to file this report, the leadership indicators may be voluntarily disclosed by
+entities which aspire to progress to a higher level in their quest to be socially, environmentally and ethically responsible.
+
+PRINCIPLE 1 Businesses should conduct and govern themselves with integrity, and in a manner that is
+Ethical, Transparent and Accountable.
+ESSENTIAL INDICATORS
+1.	Percentage coverage by training and awareness programmes on any of the principles during the
+financial year:
+	The Company has the plan in place to provide the above training in the financial year 2023-24; however
+the Company provides training related to code of conduct which, inter-alia, includes some of human
+rights, compliance, etc.
+2.	
+Details of fines / penalties /punishment/ award/ compounding fees/ settlement amount paid in
+proceedings (by the entity or by directors / KMPs) with regulators/ law enforcement agencies/ judicial
+institutions, in the financial year, in the following format (Note: the entity shall make disclosures on the
+basis of materiality as specified in Regulation 30 of SEBI (Listing Obligations and Disclosure Obligations)
+Regulations, 2015 and as disclosed on the entity’s website):
+Monetary
+Amount (₹)
+Name of the regulatory NGRBC Principle
+/ enforcement agencies
+/ judicial institutions
+Penalty/Fine
+N.A.
+N.A.
+N.A.
+Settlement
+SEBI
+` 9.12 million
+Compounding Fee
+N.A.
+N.A.
+N.A.
+
+Imprisonment
+Punishment
+
+Non-Monetary
+NGRBC Principle
+Brief of the
+Name of the
+case
+regulatory/
+enforcement agencies/
+judicial institutions
+N.A.
+N.A.
+N.A.
+N.A.
+N.A.
+N.A.
+
+Brief of the
+Case
+N.A.
+See note below
+N.A.
+
+Has an appeal
+been preferred?
+(Yes/No)
+N.A.
+No
+N.A.
+
+Has an appeal been preferred?
+(Yes/No)
+
+N.A.
+N.A.
+
+	Note: The Company received a Show Cause Notice (“SCN”) from SEBI related to its issuer services business. SEBI pointed out
+certain observations. It was an industry issue due to various regulatory changes brought in by SEBI in short period of time. To
+conclude the matter early, KFintech decided to settle the matter with SEBI and move on. Accordingly, SEBI issued a settlement
+order dated November 4, 2022 (“the Order”). It is to be noted that the Order issued by the SEBI clearly states that the proposal
+of KFintech to settle the matter was without admitting or denying the findings of fact and conclusions of law, through a
+settlement order.
+
+Annual Report 2022-23
+
+103
+
+
+3.	Of the instances disclosed in Question 2 above, details of the Appeal/ Revision preferred in cases where
+monetary or non-monetary action has been appealed.
+None
+
+4.	Does the entity have an anti-corruption or anti-bribery policy? If yes, provide details in brief and if
+available, provide a web-link to the policy.
+	The Company has a Code of conduct and Business Ethics Policy in place with states that, no employee within the organization
+shall be involved in offering or receiving any bribe. The Company monitors these incidents. The Company also takes into
+consideration that its vendors and suppliers are not involved in any corruption and bribery activities.
+	The policy also states that employees are not allowed to exchange gifts unless it is approved from the Head of Human
+Resource. Gifts which are exchanged with clients are documented in a Gift Register by the Human Resource Department.
+
+5.	Number of Directors/KMPs/employees/workers against whom disciplinary action was taken by any
+law enforcement agency for the charges of bribery/ corruption:
+None
+
+6.
+
+Details of complaints regarding conflict of interest:
+FY 2022-23
+Number
+
+FY 2021-22
+
+Remark
+
+Number
+
+Number of complaints received in relation to
+issues of Conflict of Interest of the Directors
+
+Not Applicable
+
+Number of complaints received in relation to
+issues of Conflict of Interest of the KMPs
+
+Not Applicable
+
+Remark
+
+7.	Provide details of any corrective action taken or underway on issues related to fines / penalties /
+action taken by regulators/ law enforcement agencies/ judicial institutions, on cases of corruption and
+conflicts of interest.
+Not Applicable.
+
+LEADERSHIP INDICATORS
+1.	Awareness programmes conducted for value chain partners on any of the principles during the financial
+year.
+None
+
+2.	Does the entity have processes in place to avoid/ manage conflict of interests involving members of the
+Board? (Yes/No) If yes, provide details of the same.
+	Yes, the organization has a policy for Code of Conduct For Directors and Senior Management, which states that all the
+members of the board shall exercise their duties objectively and constructively, upholding the ethics of the organization. The
+Company further expects each director to safeguard the interests of all the stakeholders by balancing conflicting interests
+amongst stakeholder and themselves.
+	This policy reflects KFintech’s strict adherence to maintain good faith in order to achieve benefits of its members, employees,
+shareholders, community and the environment.
+
+104
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+PRINCIPLE 2 Businesses should provide goods and services in a manner that is sustainable and safe
+ESSENTIAL INDICATORS
+1.	Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the
+environmental and social impacts of product and processes to total R&D and capex investments made
+by the entity, respectively.
+None, considering the nature of business that the Company is into.
+
+2.
+
+(a) Does the entity have procedures in place for sustainable sourcing? - Yes
+(b) If yes, what percentage of inputs were sourced sustainably?
+
+		KFin Technologies Limited sources most of its electronic devices such as laptops, servers, desktops, etc. from partners who
+are sourcing their products sustainably.
+
+3.	Describe the processes in place to safely reclaim your products for reusing, recycling and disposing
+at the end of life, for (a) Plastics (including packaging) (b) E-waste (c) Hazardous waste and (d) other
+waste.
+Type of Product
+Plastics
+E waste
+Hazardous Waste
+Other Waste
+
+Process
+Plastic waste is collected and handed over to municipal/ government agencies for its recycle/ disposal.
+In compliance with the Waste Management Policy adopted by the Company and done through
+approved recyclers.
+Not Applicable. No hazardous waste is generated due to the nature of business.
+In compliance with the Waste Management Policy adopted by the Company and done through
+approved recyclers.
+
+4.	Whether Extended Producer Responsibility (EPR) is applicable to the entity’s activities (Yes / No). If
+yes, whether the waste collection plan is in line with the Extended Producer Responsibility (EPR) plan
+submitted to Pollution Control Boards? If not, provide steps taken to address the same.
+Not Applicable
+
+LEADERSHIP INDICATORS
+1.	
+Has the entity conducted Life Cycle Perspective / Assessments (LCA) for any of its products (for
+manufacturing industry) or for its services (for service industry)? If yes, provide details in the following
+format?
+Not applicable owing to the nature of business.
+
+2.	If there are any significant social or environmental concerns and/or risks arising from production or
+disposal of your products / services, as identified in the Life Cycle Perspective / Assessments (LCA) or
+through any other means, briefly describe the same along-with action taken to mitigate the same.
+Not applicable.
+
+3.	Percentage of recycled or reused input material to total material (by value) used in production (for
+manufacturing industry) or providing services (for service industry).
+Not applicable.
+
+4.	Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused,
+recycled, and safely disposed, as per the following format:
+Not applicable
+
+5.	Reclaimed products and their packaging materials (as percentage of products sold) for each product
+category.
+Not applicable.
+
+Annual Report 2022-23
+
+105
+
+
+PRINCIPLE 3 Businesses should respect and promote the well-being of all employees, including those in
+their value chains
+ESSENTIAL INDICATORS
+1. (a) Details of measures for the well-being of employees:
+% of Employees covered
+Category
+
+Total
+(A)
+
+Health insurance
+care facilities
+
+Accident
+insurance
+
+Maternity
+Benefits
+
+Paternity
+benefits
+
+No. (B) (B/A) % No. (C) (C/A) % No. (D) (D/A) % No. (E)
+
+Day care facilities
+
+(E/A) %
+
+No. (F)
+
+(F/A) %
+
+100%
+
+3,879
+
+100%
+
+Permanent Employees
+Male
+
+3,879
+
+3,879
+
+100%
+
+3,879
+
+100%
+
+-
+
+0%
+
+3,879
+
+Female
+
+1,248
+
+1,248
+
+100%
+
+1,248
+
+100%
+
+1,248
+
+100%
+
+-
+
+0%
+
+1,248
+
+100%
+
+Total
+
+5,127
+
+5,127
+
+100%
+
+5,127
+
+100%
+
+1,248
+
+24%
+
+3,879
+
+76%
+
+5,127
+
+100%
+
+Other than Permanent Employees
+Male
+
+339
+
+339
+
+100%
+
+339
+
+100%
+
+-
+
+0%
+
+-
+
+0%
+
+-
+
+0%
+
+Female
+
+174
+
+174
+
+100%
+
+174
+
+100%
+
+174
+
+100%
+
+-
+
+0%
+
+-
+
+0%
+
+Total
+
+513
+
+513
+
+100%
+
+513
+
+100%
+
+174
+
+34%
+
+-
+
+0%
+
+-
+
+0%
+
+(b) Details of measures for the well-being of workers:
+		The company does not employ any workers.
+
+2.
+
+Details of retirement benefits, for Current FY and Previous Financial Year.
+Benefits
+
+FY 2022-23
+No. of
+employees
+covered as
+a % of total
+employees
+
+3.
+
+FY 2021-22
+
+No. of workers Deducted and
+deposited with
+covered as
+the authority
+a % of total
+(Y/N/N.A.)
+workers
+
+No. of
+employees
+covered as
+a % of total
+employees
+
+No. of workers Deducted and
+deposited with
+covered as
+the authority
+a % of total
+(Y/N/N.A.)
+workers
+
+PF
+
+100%
+
+N.A.
+
+Yes
+
+100%
+
+N.A.
+
+Yes
+
+Gratuity
+
+100%
+
+N.A.
+
+Yes
+
+100%
+
+N.A.
+
+Yes
+
+ESI
+
+52%
+
+N.A.
+
+Yes
+
+58%.
+
+N.A.
+
+Yes
+
+Others (please
+Specify)
+
+N.A.
+
+N.A.
+
+N.A.
+
+N.A.
+
+N.A.
+
+N.A.
+
+Accessibility of Workplace-
+
+	
+Are the premises / offices of the entity accessible to differently abled employees and workers, as per the
+requirements of the Rights of Persons with Disabilities Act, 2016? If not, whether any steps are being taken by the
+entity in this regard.
+	Yes, the premises/offices of the entity are accessible to differently abled employees and workers, as per the requirements of the
+Rights of Persons with Disabilities Act, 2016
+
+4.	Does the entity have an equal opportunity policy as per the Rights of Persons with Disabilities Act,
+2016? If so, provide a web-link to the policy.
+	Yes, the entity has a Code of Conduct policy which mandates all the employees to conduct themselves with a high degree
+of professional ethics, fairness and transparency. The organization does not discriminate any employee on the basis of caste,
+creed, race, gender or sexual identity.
+
+106
+
+KFin Technologies Limited
+
+
+CORPORATE OVERVIEW
+
+5.
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+Return to work and Retention rates of permanent employees and workers that took parental leave.
+Permanent employees
+Return to Work Rate
+Retention Rate
+100.00%
+80.65%
+99.31%
+70.14%
+99.66%
+75.40%
+
+Male
+Female
+Total
+*The company does not have any permanent workers.
+
+6.	Is there a mechanism available to receive and redress grievances for the following categories of
+employees and workers? If yes, give details of the mechanism in brief.
+If yes, give details of the mechanism in brief (Yes/No)
+Permanent workers
+Not Applicable
+Other than Permanent workers
+Not Applicable
+Permanent Employees
+Yes, Employees can report any incident about workplace issues like financial and auditing
+concerns, Sexual harassment, theft, substance abuse, ethics violation, Workplace violence
+unsafe conditions etc by visiting www.convercent.com/report. The platform helps the
+Company to keep a track of the grievances raised by employees around multiple issues
+Other than permanent Employees and resolve them in a timely manner.
+
+7.
+
+Membership of employees and worker in association(s) or Unions recognised by the listed entity:
+
+	
+The Company does not have any employee’s association. However, the company acknowledges and respects the right to
+freedom of association, and it does not discourage or impede collective bargaining.
+
+8.
+
+Details of training given to employees and workers:
+Category
+Total
+(A)
+
+Male
+Female
+Total
+
+9.
+
+3,879
+1,248
+5,127
+
+FY 2022-23
+FY 2021-22
+On skill
+On skill
+Total (D) On health and
+On health and
+upgradation
+upgradation
+safety/ wellness
+safety/ wellness
+measures
+measures
+No. (B) % (B/A) No. (C) % (C/A)
+No. (E) % (E/D) No. (F) % (F/D)
+Employees
+990
+25.5%
+2,625
+67.70%
+4,033
+The Company started maintaing the
+350
+28%
+922
+73.90%
+1,301
+respective datasets starting from
+FY 2022-23
+1,340
+26.1%
+3,547
+69.20%
+5,334
+
+Details of performance and career development reviews of employees:
+Category
+
+Male
+Female
+Total
+
+Total (A)
+
+FY 2022-23
+No.(B)
+
+% (B/A)
+
+Total(C)
+
+FY 2021-22
+No.(D)
+
+% (D/C)
+
+3,879
+1,248
+5,127
+
+3,542
+1,120
+4,662
+
+Permanent Employees
+91%
+90%
+91%
+
+4,033
+1,301
+5,334
+
+3,021
+909
+3,930
+
+75%
+70%
+73%
+
+10. Health and safety management system:
+(a)	Whether an occupational health and safety management system has been implemented by the
+entity? (Yes/ No). If yes, the coverage of such a system?
+		There are no significant occupational health and safety risks associated with the operations considering the nature of
+business. However, the Company is committed to provide safe working conditions to all employees at all times and
+ensures effectiveness of the same.
+
+Annual Report 2022-23
+
+107
+
+
+(b)	What are the processes used to identify work-related hazards and assess risks on a routine and
+non-routine basis by the entity?
+		Regular fire drills are conducted at the company's operating premises to assess and mitigate risks. Employees receive first
+aid training to effectively identify and handle any unforeseen situations. Additionally, employees provide feedback on
+various safety and health considerations, ensuring a collaborative approach towards maintaining a secure and healthy
+work environment.
+
+(c)	
+Whether you have processes for workers to report the work-related hazards and to remove
+themselves from such risks. (Y/N)
+		Due to the nature of the business, employees are not exposed to any occupational hazards. However, the company
+still conducts fire drills and provides trainings to ensure that employees are equipped with strategies to safely remove
+themselves from any potential hazards.
+
+(d)	Do the employees/ workers of the entity have access to non-occupational medical and healthcare
+services? (Yes/ No)
+		Yes
+
+11. Details of safety related incidents, in the following format:
+Safety Incident/Number
+Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked)
+Total recordable work-related injuries
+No. of fatalities
+High consequence work-related injury or ill-health (excluding fatalities)
+
+Category
+Permanent
+Employees
+
+FY 2022-23
+None
+None
+None
+None
+
+FY 2021-22
+None
+None
+None
+None
+
+12. Describe the measures taken by the entity to ensure a safe and healthy workplace.
+	Ensuring a safe and healthy workplace is inevitable for KFintech. We have implemented various measures to achieve this goal.
+Here are some common measures taken by KFintech to ensure a safe and healthy workplace:
+1.	Safety Policies and Procedures: KFintech establishes comprehensive EHS policy and SOPs that outline guidelines and
+protocols for employees to follow. These policies cover areas such as security, access control, emergency response and
+reporting to ensure the safety of employees.
+2.	Risk Assessments: Regular risk assessments are conducted to identify potential threats in the workplace. This involves
+evaluating the workplace environment, equipment, and processes to employee health and safety. Accordingly,
+KFintech has covered risk assessment under crises management and business continuity program in Admin manual.
+3.	Safety Equipment and Facilities: KFintech provide necessary safety equipment and facilities to protect employees. This
+may include personal protective equipment like gloves and advanced equipment for technicians. Entities also ensure the
+availability of safety features in the workplace, such as firefighting sprinklers, fire extinguishers, emergency exits, and
+properly maintained equipment.
+4.	Incident Reporting and Investigation: Entities establish clear procedures for employees to report incidents, accidents,
+and near-misses, named as root cause analysis (RCA). This encourages a proactive approach to safety and allows the
+entity to investigate the causes, identify trends, and take corrective actions to prevent similar incidents in the future.
+	Implementing these measures, KFintech demonstrates their commitment to providing a safe and healthy workplace, fostering
+employee well-being, and minimizing risks to employees' health and safety.
+
+13. Number of Complaints on the following made by employees and workers:
+Filed during
+the year
+Working Conditions
+Health & Safety
+
+108
+
+KFin Technologies Limited
+
+0
+0
+
+FY 2022-23
+Pending
+resolution at
+the end of year
+0
+0
+
+Remarks
+
+Filed during
+the year
+
+None
+None
+
+0
+0
+
+FY 2021-22
+Pending
+resolution at
+the end of year
+0
+0
+
+Remarks
+
+None
+None
+
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+14. Assessments for the year:
+% of your plants and offices that were assessed (by entity or statutory
+authorities or third parties)
+Health and safety practices
+
+None. There were no assessments conducted during the year on these lines.
+
+Working Conditions
+
+15.	Provide details of any corrective action taken or underway to address safety-related incidents (if any)
+and on significant risks / concerns arising from assessments of health & safety practices and working
+conditions.
+Being a service-based industry, there were no safety related incidents reported.
+
+LEADERSHIP INDICATORS
+1.	Does the entity extend any life insurance or any compensatory package in the event of death of
+Employees (Y/N)
+Yes.
+
+2.	Provide the measures undertaken by the entity to ensure that statutory dues have been deducted and
+deposited by the value chain partners.
+	The company ensures that any applicable statutory payments related to transactions within its scope are deducted and
+deposited in compliance with regulatory requirements. This process is also subject to review during both internal and statutory
+audits. The company expects its partners in the value chain to adhere to business responsibility principles and uphold the values
+of transparency and accountability.
+
+3.	Provide the number of employees / workers having suffered high consequence work- related injury /
+ill-health / fatalities (as reported in Q11 of Essential Indicators above), who have been are rehabilitated
+and placed in suitable employment or whose family members have been placed in suitable employment:
+Total no. of affected employees/
+workers
+
+No. of employees/workers that are rehabilitated
+and placed in suitable employment or whose family
+members have been placed in suitable employment
+
+FY 2022-23
+
+FY 2021-22
+
+FY 2022-23
+
+FY 2021-22
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Employees
+
+4.	Does the entity provide transition assistance programs to facilitate continued employability and the
+management of career endings resulting from retirement or termination of employment? (Yes/ No)
+Yes
+
+5.
+
+Details on assessment of value chain partners:
+% of value chain partners (by value of business done with such partners) that were assessed
+Health and safety practices
+Working Conditions
+
+None. No assessments were conducted in the reporting period.
+
+6.	Provide details of any corrective actions taken or underway to address significant risks / concerns
+arising from assessments of health and safety practices and working conditions of value chain partners.
+Not Applicable.
+
+Annual Report 2022-23
+
+109
+
+

@@ -1,0 +1,60 @@
+AIL/SE/2023-24
+
+November 23, 2023
+
+To
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Mumbai 400 001
+
+National Stock Exchange of India Ltd
+Exchange Plaza, 5th Floor, Plot No. C-l, G
+Block, Bandra Kurla Complex, Bandra
+(East), Mumbai - 400 051
+
+Scrip Code: 542752
+
+Symbol: AFFLE
+
+Dear Sir/Madam,
+Sub: Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (“SEBI Listing Regulations”)
+Further to our letter dated November 17, 2023, where the Company had intimated filing of 5 patents in
+India, this is to inform that the Company has additionally filed 10 new patents in India on November
+22, 2023, the details of which are as below:
+1. Systems and methods for transferring personalized Machine Learning / Artificial Intelligence
+(AI) models and data
+2. Systems and methods for integrating models with coordinators and AI agents in a marketplace
+environment
+3. Secure data destruction and transfer system with enhanced agent enclave for safeguarding
+stored decisions and inferences and method thereof
+4. Systems and methods for detecting fraud through AI agent testing
+5. Systems and methods for assessing duplicate AI agents based on complexity, personalization,
+and training
+6. Systems and methods for registry of AI agents
+7. System and method for providing consolidated training, heartbeat validation and error
+minimization approach to AI agents
+8. Method and system for progressive training, heartbeat validation, and error minimization in
+intelligent agent systems for predictive purchasing and behavior mimicry
+9. Systems and methods for transferring AI agents
+10. Systems and methods for categorizing and managing personal data storage using AI agents
+Submitted for your information and records.
+Thanking You,
+Yours Faithfully,
+For Affle (India) Limited
+Digitally signed by
+
+PARMITA
+PARMITA
+CHOUDHURY
+CHOUDHURY Date: 2023.11.23
+13:00:54 +05'30'
+
+Parmita Choudhury
+Company Secretary & Compliance Officer
+Affle (India) Limited
+Regd. Office | A47 Lower Ground Floor, Hauz Khas, Off Amar Bhawan, New Delhi-110016
+Communication Office |3rd Floor, Tower-B, Awfis Unitech Cyber Park, Sector – 39, Gurugram-122002, Haryana
+(P) 0124-4598749 (W) www.affle.com CIN: L65990DL1994PLC408172
+
+

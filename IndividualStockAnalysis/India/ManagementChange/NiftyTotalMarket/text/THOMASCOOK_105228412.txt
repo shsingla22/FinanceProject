@@ -1,0 +1,2371 @@
+3rd February, 2022
+The Manager,
+Listing Department
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400 001
+Scrip Code: 500413
+
+The Manager,
+Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza, 5th Floor, Plot No. C/1,
+G Block, Bandra-Kurla Complex, Bandra (E),
+Mumbai – 400 051
+Scrip Code: THOMASCOOK
+
+Fax No.: 2272 2037/39/41/61
+
+Fax No.: 2659 8237/38
+
+Dear Sir/ Madam,
+Ref: Outcome of Board Meeting in accordance with the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015
+Pursuant to Regulation 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('Listing
+Regulations'), this is to inform you that the Board of Directors at their meeting held on the even date have interalia
+considered and approved the following:
+A. Unaudited Standalone and Consolidated Financial Results for the quarter ended 31st December, 2021 together
+with the respective Limited Review Reports.
+B. Conversion of 30,27,20,000 Optionally Convertible Cumulative Redeemable Preference Shares of Rs. 10/- each
+(OCCRPS) into 6,40,00,000 equity shares of Re. 1/- each at the approved rate of Rs. 47.30 per equity share in
+accordance with the terms of the issue and applicable SEBI Regulations. Upon conversion, the promoter equity
+shareholding would increase to 70.58 % from the present 65.60%.
+The Meeting commenced at 15:30 hours and concluded at 18:45 hours.
+This is for your information and records.
+Thank you,
+Yours faithfully
+For Thomas Cook (India) Limited
+Digitally signed
+
+AMIT
+by AMIT
+JYOTINDR JYOTINDRA
+PAREKH
+2022.02.03
+A PAREKH Date:
+18:54:53 +05'30'
+
+Amit J. Parekh
+Company Secretary & Compliance Officer
+Encl.: a/a
+
+
+B S R & Co. LLP
+Chartered Accountants
+14th Floor, Central B Wing and North C Wing,
+Nesco IT Park 4, Nesco Center,
+Western Express Highway, Goregaon (East),
+Mumbai - 400 063, India
+
+Telephone: +91 22 6257 1000
+Fax:
++91 22 6257 1010
+
+Limited Review Report on unaudited standalone financial results of Thomas
+Cook (India) Limited for the quarter ended 31 December 2021 and year-to-date
+results for the period from 1 April 2021 to 31 December 2021 pursuant to
+Regulation 33 of Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015
+
+To the Board of Directors of Thomas Cook (India) Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited standalone financial results of Thomas
+Cook (India) Limited (“the Company”) for the quarter ended 31 December 2021 and year-to-date
+results for the period from 1 April 2021 to 31 December 2021 (“the Statement”).
+
+2.
+
+This Statement, which is the responsibility of the Company’s management and approved by the Board
+of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in Indian Accounting Standard 34 “Interim Financial Reporting” (“Ind AS 34”), prescribed under
+Section 133 of the Companies Act, 2013, and other accounting principles generally accepted in India
+and in compliance with Regulation 33 of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015. Our responsibility is to issue a report
+on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 “Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity” issued by the Institute of Chartered Accountants of India. This standard requires that we plan
+and perform the review to obtain moderate assurance as to whether the Statement is free of material
+misstatement. A review is limited primarily to inquiries of company personnel and analytical
+procedures applied to financial data and thus provides less assurance than an audit. We have not
+performed an audit and accordingly, we do not express an audit opinion.
+
+4.
+
+Based on our review conducted as above , nothing has come to our attention that causes us to believe
+that the accompanying Statement, prepared in accordance with applicable accounting standards and
+other recognised accounting practices and policies has not disclosed the information required to be
+disclosed in terms of Regulation 33 of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015 including the manner in which it is to be disclosed,
+or that it contains any material misstatement.
+
+5.
+
+We draw attention to Note 9 to the unaudited standalone financial results, which describes the
+economic and social consequences the entity is facing as a result of COVID-19 which is impacting
+supply chains / consumer demand.
+Our conclusion is not modified in respect of this matter.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.:101248W/W-100022
+Digitally signed by BHAVESHKUMAR
+BHAVESHKUMAR
+HARSHADKUMAR DHUPELIA
+HARSHADKUMAR DHUPELIA Date: 2022.02.03 18:40:49 +05'30'
+
+Mumbai
+03 February 2022
+
+Bhavesh Dhupelia
+Partner
+Membership No.: 042070
+UDIN:22042070AAGBOX1644
+
+Registered Office:
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+
+THOMAS COOK (INDIA) LIMITED
+Regd Office: Thomas Cook Building
+Dr. D.N. Road, Fort, Mumbai, 400 001
+CIN: L63040MH1978PLC020717
+Tel No: +91 22 4242 7000 Fax No: +91 22 2302 2864
+Email: sharedept@thomascook.in
+
+Statement of Unaudited Standalone Results for the Quarter and Nine Month Ended 31 December 2021
+(Rupees in Lakhs)
+Standalone
+Sr.
+No.
+
+1
+
+Particulars
+
+Quarter ended
+31 Dec 2021
+
+Quarter ended
+30 Sep 2021
+
+Quarter ended
+31 Dec 2020
+
+Nine Month ended
+31 Dec 2021
+
+Nine Month ended
+31 Dec 2020
+
+Year ended
+31 March 2021
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+Income from operations
+(a) Income from operations (net)
+(b) Other income (Refer note 5)
+
+11,242.0
+872.0
+
+4,965.0
+3,100.2
+
+3,868.7
+3,156.6
+
+20,637.9
+7,252.4
+
+12,356.8
+9,977.2
+
+18,712.9
+13,148.9
+
+Total income
+
+12,114.0
+
+8,065.2
+
+7,025.3
+
+27,890.3
+
+22,334.0
+
+31,861.8
+
+Expenses
+(a) Cost of services
+(b) Employee benefits expense
+(c) Finance cost
+(d) Depreciation and amortisation expense
+(e) Other expenses
+
+7,839.0
+2,991.0
+519.7
+632.4
+2,719.1
+
+3,050.8
+4,168.6
+437.6
+589.9
+2,310.5
+
+1,283.9
+3,102.4
+442.5
+707.3
+3,497.7
+
+14,063.0
+11,859.5
+1,309.1
+1,825.9
+7,301.7
+
+2,389.8
+10,352.3
+1,587.7
+2,233.8
+8,428.8
+
+5,954.7
+14,245.7
+2,123.7
+2,881.4
+12,292.1
+
+Total expenses
+
+14,701.2
+
+10,557.4
+
+9,033.8
+
+36,359.2
+
+24,992.4
+
+37,497.6
+
+3
+
+Profit / (Loss) from operations before exceptional
+items (1 - 2)
+
+(2,587.2)
+
+(2,492.2)
+
+(2,008.5)
+
+(8,468.9)
+
+(2,658.4)
+
+(5,635.8)
+
+4
+
+Exceptional items
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+5
+
+Profit / (Loss) before tax (3 +/- 4)
+
+(2,587.2)
+
+(2,492.2)
+
+(2,008.5)
+
+(8,468.9)
+
+(2,658.4)
+
+(5,635.8)
+
+6
+
+Tax expense
+a) Current tax
+b) Deferred tax (net of MAT credit entitlement)
+Total tax expense
+
+61.3
+(676.5)
+(615.2)
+
+(1,350.9)
+(1,350.9)
+
+(1,334.6)
+(1,334.6)
+
+61.3
+(3,790.0)
+(3,728.7)
+
+(2,512.0)
+(2,512.0)
+
+(4,186.1)
+(4,186.1)
+
+(1,972.0)
+
+(1,141.3)
+
+(673.9)
+
+(4,740.2)
+
+(146.4)
+
+(1,449.7)
+
+(A) Items that will not be reclassified to profit or
+loss
+a) Remeasurements of post-employment
+benefit obligations
+(b) Income tax relating to items that will
+not be reclassified to profit or loss
+
+(59.2)
+
+(19.7)
+
+(23.6)
+
+(98.8)
+
+(238.5)
+
+(365.4)
+
+20.7
+
+6.9
+
+8.2
+
+34.5
+
+83.4
+
+127.7
+
+(B) Items that will be reclassified to profit or loss
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total other comprehensive income, net of income
+tax
+
+(38.5)
+
+(12.8)
+
+(15.4)
+
+(64.3)
+
+(155.1)
+
+(237.7)
+
+2
+
+7
+8
+
+Net Profit / (Loss) for the period (5 - 6)
+Other comprehensive income, net of income tax
+
+9
+
+Total comprehensive income for the period
+(7 +/- 8)
+
+(2,010.5)
+
+(1,154.1)
+
+(689.3)
+
+(4,804.5)
+
+(301.5)
+
+(1,687.4)
+
+10
+
+Paid-up equity share capital - Face value of Re. 1
+each
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+11 Other Equity
+12
+
+13
+
+1,83,001.4
+
+Earnings per share before exceptional Items (of
+Re. 1 each) (not annualised):
+(a) Basic
+(b) Diluted
+
+(0.84)
+(0.84)
+
+(0.62)
+(0.62)
+
+(0.18)
+(0.18)
+
+(2.22)
+(2.22)
+
+(0.04)
+(0.04)
+
+(0.39)
+(0.39)
+
+Earnings per share (of Re. 1 each) (not
+annualised):
+(a) Basic
+(b) Diluted
+
+(0.84)
+(0.84)
+
+(0.62)
+(0.62)
+
+(0.18)
+(0.18)
+
+(2.22)
+(2.22)
+
+(0.04)
+(0.04)
+
+(0.39)
+(0.39)
+
+Digitally signed
+
+MADHAVAN by MADHAVAN
+KARUNAKARAN
+KARUNAKAR MENON
+AN MENON Date: 2022.02.03
+18:25:28 +05'30'
+
+signed by
+MAHESH Digitally
+MAHESH
+CHANDRA CHANDRAN IYER
+Date: 2022.02.03
+N IYER
+18:29:29 +05'30'
+
+
+THOMAS COOK (INDIA) LIMITED
+Regd Office: Thomas Cook Building
+Dr. D.N. Road, Fort, Mumbai 400001
+CIN: L63040MH1978PLC020717
+Tel No: +91 22 4242 7000 Fax No: +91 22 2302 2864
+Email: sharedept@thomascook.in
+
+Unaudited Standalone Segment Results for the Quarter and Nine Month Ended 31 December 2021
+(Rupees in Lakhs)
+Standalone
+
+Particulars
+
+Quarter ended
+31 Dec 2021
+
+Quarter ended
+30 Sep 2021
+
+Quarter ended
+31 Dec 2020
+
+Nine Month ended
+31 Dec 2021
+
+Nine Month ended
+31 Dec 2020
+
+Year ended
+31 March 2021
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+1 Segment revenue
+(a) Financial services
+(b) Travel and related services
+
+2,975.0
+8,267.0
+
+2,336.5
+2,628.6
+
+2,341.0
+1,527.7
+
+6,724.4
+13,913.5
+
+7,789.1
+4,567.7
+
+10,473.7
+8,239.2
+
+Revenue from operations
+
+11,242.0
+
+4,965.1
+
+3,868.7
+
+20,637.9
+
+12,356.8
+
+18,712.9
+
+377.3
+(1,190.0)
+
+(165.6)
+(2,351.3)
+
+127.1
+(2,853.8)
+
+(761.4)
+(5,914.0)
+
+1,303.3
+(6,172.9)
+
+1,772.1
+(9,712.8)
+
+Total
+Less: Interest and finance expenses
+: Common expenditure net of income
+
+(812.7)
+519.7
+1,254.8
+
+(2,516.9)
+437.6
+(462.7)
+
+(2,726.7)
+442.5
+(1,160.8)
+
+(6,675.4)
+1,309.1
+484.4
+
+(4,869.6)
+1,587.7
+(3,798.9)
+
+(7,940.7)
+2,123.7
+(4,428.6)
+
+Profit / (Loss) before exceptional items and tax
+Add: Exceptional items
+Profit / (Loss) from ordinary activities before tax
+
+(2,587.2)
+(2,587.2)
+
+(2,491.8)
+(2,491.8)
+
+(2,008.5)
+(2,008.5)
+
+(8,468.9)
+(8,468.9)
+
+(2,658.4)
+(2,658.4)
+
+(5,635.8)
+(5,635.8)
+
+44,523.7
+32,232.8
+2,11,995.0
+
+35,483.3
+29,658.9
+2,05,527.2
+
+44,902.1
+36,346.2
+1,51,890.9
+
+44,523.7
+32,232.8
+2,11,995.0
+
+44,902.1
+36,346.2
+1,51,890.9
+
+35,797.2
+30,532.0
+2,09,565.5
+
+2,88,751.5
+
+2,70,669.3
+
+2,33,139.2
+
+2,88,751.5
+
+2,33,139.2
+
+2,75,894.7
+
+46,875.2
+20,278.3
+42,681.3
+
+40,838.5
+18,945.9
+28,934.8
+
+45,368.4
+20,917.7
+22,494.0
+
+46,875.2
+20,278.3
+42,681.3
+
+45,368.4
+20,917.7
+22,494.0
+
+44,744.7
+20,164.5
+24,201.3
+
+1,09,834.8
+
+88,719.2
+
+88,780.1
+
+1,09,834.8
+
+88,780.1
+
+89,110.5
+
+2 Segment results
+Profit before taxation and interest
+(a) Financial services
+(b) Travel and related services
+
+3 Segment assets
+(a) Financial services
+(b) Travel and related services
+Add: common assets
+Total
+4 Segment liabilities
+(a) Financial services
+(b) Travel and related services
+Add: common liabilities
+Total
+Notes:
+1 Composition of Business Segments :
+Financial Services- Includes wholesale & retail purchase and sale of foreign currencies and paid documents.
+Travel and Related Services- Includes tour operations, travel management, visa services and travel insurance and related services.
+
+For Thomas Cook (India) Limited
+Digitally signed
+
+MADHAVAN by MADHAVAN
+KARUNAKARAN
+KARUNAKAR MENON
+AN MENON Date: 2022.02.03
+18:25:44 +05'30'
+
+Madhavan Menon
+Managing Director
+Place : Mumbai
+Date : 03 February 2022
+
+signed by
+BHAVESHKUMAR Digitally
+BHAVESHKUMAR
+HARSHADKUMAR HARSHADKUMAR DHUPELIA
+Date: 2022.02.03 18:42:21
+DHUPELIA
++05'30'
+
+signed
+MAHESH Digitally
+by MAHESH
+CHANDR CHANDRAN IYER
+Date: 2022.02.03
+AN IYER 18:29:46 +05'30'
+
+Mahesh Iyer
+Executive Director and Chief Executive Officer
+
+
+Notes to the Financial Results
+1. The statement of standalone financial results ("the Statement") of Thomas Cook (India) Limited
+which includes the financial information of Thomas Cook (India) Limited Employee Trust ("the
+Company") for the quarter and nine months ended 31 December 2021 has been reviewed by the
+Audit Committee and thereafter approved by the Board of Directors in the meeting held on 03
+February 2022.
+2. The figures for the quarter and nine months ended 31 December 2021 were subjected to "Limited
+Review” by the Statutory Auditors of the Company. The review report of the Statutory Auditors
+is being filed with Stock Exchanges and is also available on the Company's website
+www.thomascook.in.
+3. These financial results have been prepared in accordance with Indian Accounting Standards (''Ind
+AS'') prescribed under Section 133 of the Companies Act, 2013 read with the relevant rules
+thereunder as amended from time to time and in terms of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations).
+4. Pursuant to the provisions of the Listing Regulations, the Company will publish unaudited
+consolidated financial results in the newspapers. However, the unaudited standalone financial
+results of the Company will be made available on the Company's website www.thomascook.in
+and also on the website of BSE (www.bseindia.com) and NSE (www.nseindia.com).
+5. During the quarter ended 31 December 2019, the Company formed Thomas Cook Employee
+Benefit Trust, which subscribed 7,356,122 shares of the Company for Rs. 11,048.8 lakhs out of
+the loan received from the Company. EPS is calculated after reducing the equity shares of the
+Company held by the Trust. Pursuant to the approval of the National Company Law Tribunal to
+the Composite Scheme of Arrangement and Amalgamation between Thomas Cook (India)
+Limited and various other companies (the "Scheme"), the Trust received 1,389,571 shares of
+Quess Corp Limited ("QCL"). Out of 1,389,571 shares received 3,841 shares, 71,320 shares, Nil
+shares, 96,009 shares, Nil shares and 38,885 shares were transferred to the employees on exercise
+of options during the quarter ended 31 December 2021, 30 September 2021, 31 December 2020,
+nine months ended 31 December 2021, 31 December 2020 and year ended 31 March 2021
+respectively.
+Mark-to-Market ("MTM") gain / (loss) on such shares of Rs (751.2 lakhs), Rs 1,236.5 lakhs, Rs
+1,864.8, Rs. 2,069.8 lakhs, Rs 4,636.3 lakhs and Rs 6,689.3 lakhs are included in other income
+for the quarter ended 31 December 2021, 30 September 2021, 31 December 2020, nine months
+ended 31 December 2021, 31 December 2020 and year ended 31 March 2021, respectively.
+
+Digitally signed by
+
+MADHAVAN MADHAVAN
+KARUNAKAR KARUNAKARAN
+MENON
+AN MENON Date: 2022.02.03
+18:26:00 +05'30'
+
+signed
+MAHESH Digitally
+by MAHESH
+CHANDRA CHANDRAN IYER
+Date: 2022.02.03
+N IYER
+18:30:03 +05'30'
+
+
+6. During the quarter and nine months ended 31 December 2021, 20,350 and 508,339 shares
+respectively were vested in accordance with Employee Stock Option Schemes ("ESOP").
+Further, there was no fresh grant of stock options during the period.
+
+7. During the year ended 31 March 2020, pursuant to the approval of the National Company Law
+Tribunal and the Scheme between Thomas Cook (India) Limited and its current and erstwhile
+subsidiaries/associates, the Company filed the application for adjudication for the stamp duty on
+the Scheme with the Revenue office being the Collector of Stamps Enf-2, Mumbai under the
+Additional Controller of Stamps Mumbai. The Collector of Stamps Enf-2 has adjudicated a duty
+of Rs. 2,500.0 lakhs and imposed a penalty of Rs. 250.0 lakhs. The Company has provided for
+stamp duty of Rs. 2,500.0 lakhs and has charged to the Statement of Profit and Loss as an
+exceptional item for the year ended 31 March 2020. The Company filed an appeal with the Chief
+Controlling Revenue Authority, Pune (CCRA), disputing the duty amount calculation and the
+penalty. At an interim hearing, the CCRA directed to deposit 10% of the total demand or Rs.
+250.0 lakh, whichever is less. Upon the relevant payment, the CCRA granted an ad-interim relief
+of stay from any proceedings until the outcome of further hearing. The hearing took place on 06
+July 2021 and the Company is awaiting order on the same.
+8. Pursuant to the approval of shareholders at the Extra Ordinary General Meeting of the Company
+held on 26 March 2021, the duly authorised Sub-Committee of the Board of Directors had
+approved the Preferential Issue of 435,657,000 Optionally Convertible Cumulative Redeemable
+Preference Shares (OCCRPS/ Preference Shares) of Rs. 10 each for cash at par aggregating to Rs.
+435.6 crores to Fairbridge Capital (Mauritius) Limited, promoter of the Company, on a private
+placement basis. The Company received the Share Application Money on 30 March 2021 and
+allotted the Preference Shares on 2 April 2021 in the prescribed manner. The Company has partly
+utilised the proceeds of OCCRPS towards general corporate purpose and repayment of debt of the
+Company and its overseas subsidiaries in accordance with the Letter of Offer.
+The Board, at its meeting held on even date, approved the conversion of 302,720,000 Optionally
+Convertible Cumulative Redeemable Preference Shares of Rs. 10/- each (OCCRPS) into
+64,000,000 equity shares of Re. 1/- each at the approved rate of Rs. 47.30 per equity share in
+accordance with the terms of the issue and applicable SEBI Regulations. Upon conversion, the
+promoter equity shareholding would increase to 70.58% from the present 65.60%.
+9. The lockdowns and restrictions imposed from time to time on various activities due to COVID–
+19 pandemic have posed challenges to all the businesses of the Company and its subsidiaries and
+associates. While the successive waves of the pandemic have caused serious hindrance to the
+business in India and abroad, the Company has been able to restart some of its businesses in the
+foreign exchange and domestic ticketing & leisure travel segments in India. The Company
+expects operations to normalise in a phased manner as source and destination market open up.
+The Company has assessed the impact of COVID-19 on the carrying amount of its assets and
+revenue recognition. The Company, based on current estimates and information, expects the
+carrying amount of these assets to be recovered.
+Digitally signed by
+
+MADHAVAN MADHAVAN
+KARUNAKAR KARUNAKARAN
+MENON
+AN MENON Date: 2022.02.03
+18:26:23 +05'30'
+
+signed
+MAHESH Digitally
+by MAHESH
+CHANDR CHANDRAN IYER
+Date: 2022.02.03
+AN IYER 18:30:20 +05'30'
+
+
+The Company has also assessed the impact for existing and anticipated effects of COVID-19 on
+the future cash flow projections on the basis of significant assumptions as per the available
+information. The Company has undertaken various cost saving initiatives to maximise operating
+cash flows and conserve cash position in the given situation. The Company has raised funds
+through issuance of Optionally Convertible Cumulative Redeemable Preference Shares and has
+sufficient liquidity to meet its commitments. Thomas Cook (India) group has availed loan under
+Emergency Credit Line Guarantee Scheme during the quarter. In addition to this, funds are
+expected to be generated from the operating activities as business picks up and stabilises.
+Based on aforesaid assessment, Management believes that as per estimates made conservatively,
+the Company will continue as a going concern. The Company continues to monitor any material
+changes to its COVID‐19 impact assessment, resulting from the future economic conditions and
+future uncertainty, if any.
+
+For Thomas Cook (India) Limited
+
+Digitally signed by
+
+MADHAVAN MADHAVAN
+KARUNAKARAN
+KARUNAKAR MENON
+AN MENON Date: 2022.02.03
+18:26:38 +05'30'
+
+Madhavan Menon
+Managing Director
+signed
+MAHESH Digitally
+by MAHESH
+IYER
+CHANDR CHANDRAN
+Date: 2022.02.03
+AN IYER 18:30:40 +05'30'
+
+Place: Mumbai
+Date: 03 February 2022
+
+Mahesh Iyer
+Executive Director and Chief Executive Officer
+
+signed by
+BHAVESHKUMAR Digitally
+BHAVESHKUMAR
+HARSHADKUMA HARSHADKUMAR DHUPELIA
+Date: 2022.02.03 18:43:05
+R DHUPELIA
++05'30'
+
+
+B S R & Co. LLP
+Chartered Accountants
+14th Floor, Central B Wing and North C Wing,
+Nesco IT Park 4, Nesco Center,
+Western Express Highway, Goregaon (East),
+Mumbai - 400 063, India
+
+Telephone: +91 22 6257 1000
+Fax:
++91 22 6257 1010
+
+Limited Review Report on unaudited sonl ofidated cinansiaf rel uftl ocThomal
+Cook (India) Limited cor the quarter ended 31 Desember 2021 and year-to-date
+rel uftl cor the period crom 1 Aprif 2021 to 31 Desember 2021 purl uant to
+Regufation 33 oc Sesuritiel and Exshange Board oc India (Lil ting Obfigationl
+and Dil sfol ure Requirementl ) Regufationl , 2015, al amended
+
+To the Board oc Direstorl oc Thomal Cook (India) Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited consolidated financial results of
+Thomas Cook (India) Limited (“the Parent”), and its subsidiaries (the Parent and its subsidiaries
+together referred to as “the Group”) and its share of the net loss after tax and total comprehensive
+loss of its associates for the quarter ended 31 December 2021 and year-to-date results for the period
+from 1 April 2021 to 31 December 2021 (“the Statement”), being submitted by the Parent pursuant to
+the requirements of Regulation 33 of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, as amended (‘Listing Regulations’).
+
+2.
+
+This Statement, which is the responsibility of the Parent’s management and approved by the Parent’s
+Board of Directors, has been prepared in accordance with the recognition and measurement
+principles laid down in Indian Accounting Standard 34 “Interim Financial Reporting” (“Ind AS 34”),
+prescribed under Section 133 of the Companies Act, 2013, and other accounting principles generally
+accepted in India and in compliance with Regulation 33 of the Listing Regulations. Our responsibility
+is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 “Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity”, issued by the Institute of Chartered Accountants of India. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the Securities and Exchange
+Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable.
+
+4.
+
+The Statement includes the results of the following entities mentioned in Annexure I to the Statement:
+
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above and based
+on the consideration of the review reports of the other auditors referred to in paragraph 7 below,
+nothing has come to our attention that causes us to believe that the accompanying Statement,
+prepared in accordance with the recognition and measurement principles laid down in the aforesaid
+Indian Accounting Standard and other accounting principles generally accepted in India, has not
+disclosed the information required to be disclosed in terms of Regulation 33 of the Listing Regulations,
+including the manner in which it is to be disclosed, or that it contains any material misstatement.
+
+6.
+
+We draw attention to Note 12 to the unaudited consolidated financial results, which describes the
+economic and social consequences the Group are facing as a result of COVID-19 which is impacting
+supply chains / consumer demand.
+Our conclusion is not modified in respect of this matter.
+
+Registered Office:
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+
+B S R & Co. LLP
+
+7.
+
+We did not review the interim financial information/ financial results of 4 subsidiaries included in the
+Statement, whose interim financial information/ financial results reflect total revenues of Rs. 5,715.6
+lakhs and Rs.8,862.3 lakhs , total net loss (net) after tax of Rs.859.0 lakhs and Rs.4,061.1 lakhs and
+total comprehensive loss (net) of Rs. 860.0 lakhs and Rs. 4,068.1 lakhs, for the quarter ended 31
+December 2021 and for the period from 1 April 2021 to 31 December 2021 respectively, before giving
+effect to consolidation adjustments,, as considered in the unaudited consolidated financial results.
+These interim financial information/ financial results have been reviewed by other auditors whose
+reports have been furnished to us by the Parent’s management and our conclusion on the Statement,
+in so far as it relates to the amounts and disclosures included in respect of these subsidiaries, is
+based solely on the reports of the other auditors and the procedures performed by us as stated in
+paragraph 3 above.
+Our conclusion is not modified in respect of this matter.
+
+8.
+
+The Statement includes the interim financial information/ financial results of 43 subsidiaries which
+have not been reviewed, whose interim financial information/ financial results reflect total revenues of
+Rs.5,005.8 lakhs and Rs.10,481.4 lakhs, total net loss (net) after tax of Rs.977.5 lakhs and Rs.5,011.2
+lakhs and total comprehensive loss (net) of Rs.982.7 lakhs and Rs.5,017.0 lakhs, for the quarter
+ended 31 December 2021 and for the period from 01 April 2021 to 31 December 2021, respectively,
+before giving effect to consolidation adjustments, as considered in the Statement. The Statement also
+includes the Group’s share of net loss after tax (net) of Rs.22.9 lakhs and Rs.27.5 lakhs and total
+comprehensive loss (net) of Rs.22.9 lakhs and Rs.27.5 lakhs, for the quarter ended 31 December
+2021 and for the period from 01 April 2021 to 31 December 2021, respectively, before giving effect to
+consolidation adjustments as considered in the unaudited consolidated financial results, in respect of
+3 associates, based on their interim financial information/ financial results which have not been
+reviewed. According to the information and explanations given to us by the Parent’s management,
+these interim financial information/ financial results are not material to the Group.
+Our conclusion is not modified in respect of this matter.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.:101248W/W-100022
+BHAVESHKUMAR
+HARSHADKUMAR
+DHUPELIA
+
+Mumbai
+03 February 2022
+
+Digitally signed by
+BHAVESHKUMAR
+HARSHADKUMAR DHUPELIA
+Date: 2022.02.03 18:44:07 +05'30'
+
+Bhavel h Dhupefia
+Partner
+Membership No.: 042070
+UDIN:22042070AAGBHI4102
+
+
+B S R & Co. LLP
+
+Annexure I
+List of entities included in unaudited consolidated financial results.
+Sr.No
+
+Name of Entity
+
+Relationship
+
+1
+
+Asian Trails (M) SDN BHD
+
+Subsidiary
+
+2
+
+Asian Trails (Vietnam) Company Limited
+
+Subsidiary
+
+3
+
+Asian Trails Company Limited
+
+Subsidiary
+
+4
+
+Asian Trails Holding Limited
+
+Subsidiary
+
+5
+
+Asian Trails Tours Limited
+
+Subsidiary
+
+6
+
+AT Lao Company Limited
+
+Subsidiary
+
+7
+
+Australian Tours Management Pty. Ltd
+
+Subsidiary
+
+8
+
+Borderless Travel Services Limited
+
+Subsidiary
+
+9
+
+Horizon Travel Services LLC (USA)
+
+Subsidiary
+
+10
+
+Indian Horizon Marketing Services Limited
+
+Subsidiary
+
+11
+
+Jardin Travel Solutions Limited
+
+Subsidiary
+
+12
+
+Kuoni Australia Holding Pty. Ltd.
+
+Subsidiary
+
+13
+
+Asian Trails International Travel Services (Beijing) Ltd
+(formerly known as Kuoni Destination Management
+(Beijing) Limited)
+
+Subsidiary
+
+14
+
+Kuoni Private Safaris (Pty.) Limited
+
+Subsidiary
+
+15
+
+Kuoni Private Safaris Namibia (Pty.) Limited
+
+Subsidiary
+
+16
+
+Luxe Asia (Private) Limited
+
+Subsidiary
+
+17
+
+Private Safaris (East Africa) Limited
+
+Subsidiary
+
+18
+
+PT. Asian Trails Limited
+
+Subsidiary
+
+19
+
+SITA World Travel (Nepal) Private Ltd
+
+Subsidiary
+
+20
+
+SITA World Travel Lanka (Private) Limited
+
+Subsidiary
+
+21
+
+SOTC Travel Limited (formerly known as SOTC Travel
+Private Limited)
+
+Subsidiary
+
+22
+
+Travel Corporation (India) Limited (formerly known as
+SOTC Travel Management Limited)
+
+Subsidiary
+
+23
+
+TC Tours Limited
+
+Subsidiary
+
+24
+
+TC Visa Services (India) Limited
+
+Subsidiary
+
+25
+
+Thomas Cook (Mauritius) Holding Company Limited
+
+Subsidiary
+
+
+B S R & Co. LLP
+
+26
+
+Thomas Cook (Mauritius) Holidays Limited
+
+Subsidiary
+
+27
+
+Thomas Cook (Mauritius) Operations Company Limited
+
+Subsidiary
+
+28
+
+Thomas Cook Lanka (Private) Limited
+
+Subsidiary
+
+29
+
+Travel Circle International (Mauritius) Limited
+
+Subsidiary
+
+30
+
+Travel Circle International Limited (Formerly known as
+Luxe Asia Travel (China) Limited)
+
+Subsidiary
+
+31
+
+Asian Trails Limited
+
+Subsidiary
+
+32
+
+Chang Som Limited
+
+Subsidiary
+
+33
+
+Desert Adventures Tourism LLC
+
+Subsidiary
+
+34
+
+Gulf Dunes LLC
+
+Subsidiary
+
+35
+
+Gulf Dunes Tourism LLC
+
+Subsidiary
+
+36
+
+Muscat Desert Adventure Tourism LLC
+
+Subsidiary
+
+37
+
+Reem Tours & Travel LLC
+
+Subsidiary
+
+38
+
+Sterling Holiday Resorts (Kodaikanal) Limited
+
+Subsidiary
+
+39
+
+Sterling Holiday Resorts Limited
+
+Subsidiary
+
+40
+
+Sterling Holidays (Ooty) Limited
+
+Subsidiary
+
+41
+
+Nature Trails Resorts Private Limited
+
+Subsidiary
+
+42
+
+DEI Holdings Limited
+
+Subsidiary
+
+43
+
+Digiphoto Entertainment Imaging LLC (UAE)
+
+Subsidiary
+
+44
+
+D E I General Trading LLC
+
+Subsidiary
+
+45
+
+Digiphoto Electronics Repairing LLC
+
+Subsidiary
+
+46
+
+Digiphoto Entertainment Imaging Pte Limited
+
+Subsidiary
+
+47
+
+Digiphoto Entertainment Imaging SDN. BHD
+
+Subsidiary
+
+48
+
+PT. Digiphoto Imaging Indonesia
+
+Subsidiary
+
+49
+
+Digiphoto Entertainment Imaging Co. Ltd
+
+Subsidiary
+
+50
+
+Digiphoto Entertainment Imaging Limited
+
+Subsidiary
+
+51
+
+Digiphoto Imaging (Macau) Limited
+
+Subsidiary
+
+52
+
+Digiphoto Entertainment Image (Shanghai) Co. Limited
+
+Subsidiary
+
+53
+
+Digiphoto SAE
+
+Subsidiary
+
+
+B S R & Co. LLP
+
+54
+
+DEI Solutions Limited
+
+Subsidiary
+
+55
+
+Digiphoto Entertainment Imaging LLC (USA)
+
+Subsidiary
+
+56
+
+BDC Digiphoto Imaging Solutions Private Limited
+
+Subsidiary
+
+57
+
+ATC Travel Services (Beijing) Limited
+
+Subsidiary
+
+58
+
+Asian Trails Singapore Pte. Ltd
+
+Subsidiary
+
+59
+
+Desert Adventures Tourism Limited
+
+Subsidiary
+
+60
+
+Thomas Cook IN Destination Management (Thailand)
+Limited
+
+Subsidiary
+
+61
+
+AlliedTPro Travel Canada Ltd
+
+Subsidiary
+
+62
+
+TCI-Go Vacation India Private Limited
+
+Associate
+
+63
+
+Traveljunkie Solutions Private Limited
+
+Associate
+
+64
+
+Panorama Destination (Vietnam) JV Ltd
+
+Associate
+
+Digitally signed by
+
+BHAVESHKUMAR BHAVESHKUMAR
+HARSHADKUMAR HARSHADKUMAR
+DHUPELIA
+Date: 2022.02.03 18:46:17
+DHUPELIA
++05'30'
+
+
+THOMAS COOK (INDIA) LIMITED
+Regd Office: Thomas Cook Building
+Dr. D.N. Road, Fort, Mumbai, 400 001
+CIN: L63040MH1978PLC020717
+Tel No: +91 22 4242 7000 Fax No: +91 22 2302 2864
+Email: sharedept@thomascook.in
+
+Statement of Unaudited Consolidated Results for the Quarter and Nine Months Ended 31 December 2021
+(Rupees in Lakhs)
+Consolidated
+Sr.
+No.
+
+Particulars
+
+Quarter ended
+31 December 2021
+(Unaudited)
+
+1
+
+Quarter ended
+Quarter ended
+30 September 2021 31 December 2020
+(Unaudited)
+
+(Unaudited)
+
+Nine Months ended
+31 December 2021
+
+Nine Months ended
+31 December 2020
+
+Year ended
+31 March 2021
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+Income from operations
+(a) Income from operations
+(b) Other income (refer note 5)
+
+74,809.2
+215.5
+
+33,006.7
+2,125.4
+
+23,647.1
+3,494.5
+
+136,618.5
+5,109.4
+
+43,767.9
+10,642.0
+
+79,500.0
+15,074.0
+
+Total income from operations
+
+75,024.7
+
+35,132.1
+
+27,141.6
+
+141,727.9
+
+54,409.9
+
+94,574.0
+
+Expenses
+(a) Cost of services
+(b) Employee benefits expense
+(c) Finance cost
+(d) Depreciation and amortisation expense
+(e) Other expenses
+
+50,808.3
+14,467.4
+1,647.9
+3,305.5
+8,439.6
+
+19,575.0
+14,707.7
+1,607.8
+3,273.1
+6,967.5
+
+11,728.0
+11,849.0
+1,412.6
+3,646.9
+7,438.4
+
+89,105.4
+43,786.5
+4,433.0
+9,791.4
+21,726.9
+
+16,320.7
+36,669.0
+4,657.1
+11,490.0
+20,107.1
+
+34,805.2
+49,432.6
+6,220.6
+14,804.6
+30,582.2
+
+Total expenses
+
+78,668.7
+
+46,131.1
+
+36,074.9
+
+168,843.2
+
+89,243.9
+
+135,845.2
+
+3
+
+(Loss) from operations before exceptional items (1 - 2)
+
+(3,644.0)
+
+(10,999.0)
+
+(8,933.3)
+
+(27,115.3)
+
+(34,834.0)
+
+(41,271.2)
+
+4
+
+Exceptional items (refer note 6)
+
+-
+
+-
+
+5
+
+(Loss) before tax (3 +/- 4)
+
+(3,644.0)
+
+(10,999.0)
+
+(8,933.3)
+
+6
+
+Tax expense
+a) Current tax
+b) Deferred tax
+Total tax expense
+
+141.4
+(1,349.2)
+(1,207.8)
+
+8.9
+(2,481.2)
+(2,472.3)
+
+(Loss) for the period (5 - 6)
+
+(2,436.2)
+
+(8,526.8)
+
+2
+
+7
+8
+
+Share of Profit / (loss) of associates (net of income tax)
+
+9
+
+(Loss) for the period (7 +/- 8)
+
+10 Other comprehensive income, net of income tax
+A. Items that will not be reclassified to profit or loss
+a) Remeasurements of post-employment benefit obligations
+
+-
+
+(372.6)
+
+(27,115.3)
+
+(34,834.0)
+
+(41,643.8)
+
+124.7
+(2,441.3)
+(2,316.6)
+
+160.9
+(6,943.6)
+(6,782.7)
+
+80.7
+(7,458.4)
+(7,377.7)
+
+117.8
+(12,243.6)
+(12,125.8)
+
+(6,616.7)
+
+(20,332.6)
+
+(27,456.3)
+
+(29,518.0)
+
+(22.9)
+
+9.5
+
+(7.0)
+
+(27.5)
+
+(39.5)
+
+(1.6)
+
+(2,459.1)
+
+(8,517.2)
+
+(6,623.7)
+
+(20,360.1)
+
+(27,495.8)
+
+(29,519.6)
+
+(66.6)
+
+(47.3)
+
+1,187.9
+
+(115.7)
+
+905.4
+
+1,155.4
+
+b) Changes in revaluation surplus
+
+-
+
+-
+
+-
+
+-
+
+-
+
+10,057.3
+
+c) Income tax relating to items that will not be reclassified to
+profit or loss
+
+20.8
+
+13.4
+
+(10.3)
+
+35.9
+
+76.6
+
+(1,997.0)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+d) Share of other comprehensive income of equity accounted
+investees (net of income tax)
+B. Items that will be reclassified to profit or loss
+
+-
+
+-
+
+(146.6)
+
+554.7
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(192.4)
+
+520.8
+
+286.6
+
+551.8
+
+(1,094.3)
+
+7,407.0
+
+(2,651.5)
+
+(7,996.4)
+
+(6,337.1)
+
+(19,808.3)
+
+(28,590.1)
+
+(22,112.6)
+
+Net Profit/(Loss) attributable to:
+- Owners
+- Non-controlling interests
+
+(2,315.0)
+(144.1)
+
+(7,411.6)
+(1,105.6)
+
+(5,934.8)
+(688.9)
+
+(18,069.6)
+(2,290.5)
+
+(24,377.4)
+(3,118.4)
+
+(25,411.1)
+(4,108.5)
+
+Total comprehensive income attributable to:
+- Owners
+- Non-controlling interests
+
+(2,504.8)
+(146.7)
+
+(6,890.8)
+(1,105.5)
+
+(5,635.5)
+(701.6)
+
+(17,515.1)
+(2,293.2)
+
+(25,459.0)
+(3,131.1)
+
+(18,099.0)
+(4,013.6)
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+3,782.8
+
+3,782.8
+189,140.2
+
+(0.94)
+(0.94)
+
+(2.31)
+(2.31)
+
+(1.60)
+(1.60)
+
+(5.80)
+(5.80)
+
+(6.57)
+(6.56)
+
+(6.75)
+(6.75)
+
+(0.94)
+(0.94)
+
+(2.31)
+(2.31)
+
+(1.60)
+(1.60)
+
+(5.80)
+(5.80)
+
+(6.57)
+(6.56)
+
+(6.83)
+(6.83)
+
+a) Exchange differences in translating the financial statements
+of foreign operations
+b) Share of other comprehensive income of equity accounted
+investees (net of income tax)
+Total other comprehensive income, net of income tax
+11 Total comprehensive income for the period (9 +/- 10)
+
+12 Paid-up equity share capital - Face value of Re. 1 each
+13 Other equity
+
+-
+
+-
+
+-
+
+-
+
+(891.0)
+
+631.6
+
+(2,076.3)
+
+(1,808.7)
+
+-
+
+14 Earnings per share before exceptional items (of Re. 1 each) (not
+annualised):
+(a) Basic
+(b) Diluted
+15 Earnings per share after exceptional items (of Re. 1 each) (not
+annualised):
+(a) Basic
+(b) Diluted
+
+Digitally signed
+
+MADHAVAN by MADHAVAN
+KARUNAKARAN
+KARUNAKAR MENON
+AN MENON Date: 2022.02.03
+18:27:03 +05'30'
+
+signed by
+BHAVESHKUMAR Digitally
+BHAVESHKUMAR
+HARSHADKUMAR HARSHADKUMAR DHUPELIA
+Date: 2022.02.03 18:45:01
+DHUPELIA
++05'30'
+
+signed
+MAHESH Digitally
+by MAHESH
+CHANDR CHANDRAN IYER
+Date: 2022.02.03
+AN IYER 18:31:02 +05'30'
+
+
+THOMAS COOK (INDIA) LIMITED
+Regd Office: Thomas Cook Building
+Dr. D.N. Road, Fort, Mumbai 400001
+CIN: L63040MH1978PLC020717
+Tel No: +91 22 4242 7000 Fax No: +91 22 2302 2864
+Email: sharedept@thomascook.in
+Unaudited Consolidated Segment Results for the Quarter and Nine Months Ended 31 December 2021
+
+(Rupees in Lakhs)
+Consolidated
+
+Particulars
+
+Quarter ended
+Quarter ended
+Quarter ended
+31 December 2021 30 September 2021 31 December 2020
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+Nine Months ended
+31 December 2021
+
+Nine Months ended
+31 December 2020
+
+Year ended
+31 March 2021
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+1 Segment revenue
+(a) Financial services
+(b) Travel and related services
+(c) Vacation ownership and resorts business
+(d) Digiphoto imaging services
+Revenue from operations
+
+3,268.5
+46,373.0
+9,529.7
+15,638.0
+74,809.2
+
+2,458.7
+15,358.2
+6,180.8
+9,009.0
+33,006.7
+
+2,434.0
+9,621.3
+5,112.8
+6,479.0
+23,647.1
+
+7,230.7
+77,616.6
+19,857.0
+31,914.2
+136,618.5
+
+8,064.6
+16,021.7
+8,640.3
+11,041.3
+43,767.9
+
+10,836.2
+34,890.4
+17,167.0
+16,606.4
+79,500.0
+
+2 Segment results
+Profit before taxation and interest
+(a) Financial services
+(b) Travel and related services
+(c) Vacation ownership and resorts business
+(d) Digiphoto imaging services
+Total
+Less: Interest and finance expenses
+: Common expenditure
+(Loss) before exceptional items and tax
+Add: Exceptional Items
+(Loss) before tax
+
+456.0
+(3,551.6)
+2,578.3
+736.2
+218.9
+1,647.9
+2,215.0
+(3,644.0)
+(3,644.0)
+
+(270.2)
+(8,468.8)
+1,058.6
+(1,082.5)
+(8,762.9)
+1,607.8
+628.6
+(10,999.3)
+(10,999.3)
+
+97.9
+(7,313.1)
+259.7
+(772.0)
+(7,727.5)
+1,412.6
+(206.8)
+(8,933.3)
+(8,933.3)
+
+(869.7)
+(20,471.1)
+3,946.8
+(1,450.6)
+(18,844.6)
+4,433.0
+3,837.7
+(27,115.3)
+(27,115.3)
+
+1,054.8
+(24,657.8)
+(2,501.1)
+(3,605.9)
+(29,710.0)
+4,657.1
+466.9
+(34,834.0)
+(34,834.0)
+
+1,410.7
+(31,132.9)
+772.9
+(4,934.2)
+(33,883.5)
+6,220.5
+1,167.2
+(41,271.2)
+(372.6)
+(41,643.8)
+
+3 Segment assets
+(a) Financial services
+(b) Travel and related services
+(c) Vacation ownership and resorts business
+(d) Digiphoto imaging services
+Add: Common assets
+Total
+
+47,767.2
+128,397.2
+129,373.7
+33,430.8
+130,946.0
+469,914.9
+
+38,078.1
+119,053.4
+128,352.3
+30,578.6
+131,366.5
+447,428.9
+
+48,073.8
+131,091.6
+126,308.3
+27,551.0
+106,367.4
+439,392.1
+
+47,767.2
+128,397.2
+129,373.7
+33,430.8
+130,946.0
+469,914.9
+
+48,073.8
+131,091.6
+126,308.3
+27,551.0
+106,367.4
+439,392.1
+
+38,617.9
+122,239.6
+130,415.0
+27,117.3
+157,966.1
+476,355.9
+
+4 Segment liabilities
+(a) Financial services
+(b) Travel and related services
+(c) Vacation ownership and resorts business
+(d) Digiphoto imaging services
+Add: Common liabilities
+Total
+
+48,074.7
+97,833.3
+92,236.4
+18,605.9
+44,643.3
+301,393.6
+
+41,200.0
+94,517.1
+93,440.8
+16,045.0
+30,036.3
+275,239.2
+
+46,042.9
+111,273.4
+105,260.0
+12,126.6
+23,377.3
+298,080.2
+
+48,074.7
+97,833.3
+92,236.4
+18,605.9
+44,643.3
+301,393.6
+
+46,042.9
+111,273.4
+105,260.0
+12,126.6
+23,377.3
+298,080.2
+
+45,268.8
+107,027.8
+96,323.9
+12,013.2
+24,123.6
+284,757.3
+
+* Refer note 7 of results
+Notes:
+1 Composition of business segments :
+Financial services- Includes wholesale & retail purchase and sale of foreign currencies and paid documents.
+Travel and related services- Includes tour operations, travel management, visa services and travel insurance and related services.
+Vacation ownership and resorts business- Includes the time share business.
+Digiphoto imaging services - Includes turnkey imaging solutions and related services
+
+For Thomas Cook (India) Limited
+Digitally signed by
+
+MADHAVAN MADHAVAN
+KARUNAKAR KARUNAKARAN
+MENON
+AN MENON Date: 2022.02.03
+18:27:23 +05'30'
+
+Place : Mumbai
+
+Madhavan Menon
+Managing Director
+
+Digitally signed by
+MAHESH
+MAHESH
+CHANDRAN CHANDRAN IYER
+Date: 2022.02.03
+IYER
+18:31:24 +05'30'
+
+Mahesh Iyer
+Executive Director and Chief Executive Officer
+
+
+Notes to the Financial Results
+1. The statement of consolidated financial results ("the Statement") of Thomas Cook (India) Limited
+("the Company") which includes financial information of Thomas Cook (India) Employee Trust
+including its subsidiaries (collectively known as "the Group") and its associates for the quarter
+and nine months ended 31 December 2021 has been reviewed by the Audit Committee and
+thereafter approved by the Board of Directors in the meeting held on 03 February 2022. The
+consolidated figures above include figures of subsidiaries and associates as mentioned in
+Appendix 1 to the auditors' report.
+2. The figures for the quarter and nine month ended 31 December 2021 were subjected to "Limited
+Review" by the Statutory Auditors of the Company. The review report of the Statutory Auditors
+is being filed with Stock Exchanges and is also available on the Company's website
+www.thomascook.in.
+3. These financial results have been prepared in accordance with Indian Accounting Standards (''Ind
+AS'') prescribed under Section 133 of the Companies Act, 2013 read with the relevant rules
+thereunder as amended from time to time and in terms of Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations).
+4. Pursuant to the provisions of the Listing Regulations, the Company will publish unaudited
+consolidated financial results in the newspapers. However, the unaudited standalone financial
+results of the Company will be made available on the Company's website www.thomascook.in
+and also on the website of BSE (www.bseindia.com) and NSE (www.nseindia.com).
+5. During the quarter ended 31 December 2019, the Company formed Thomas Cook Employee
+Benefit Trust, which subscribed 7,356,122 shares of the Company for Rs. 11,048.8 lakhs out of
+the loan received from the Company. EPS is calculated after reducing the equity shares of the
+Company held by the Trust. Pursuant to the approval of the National Company Law Tribunal to
+the Composite Scheme of Arrangement and Amalgamation between Thomas Cook (India)
+Limited and various other companies (the "Scheme"), the Trust received 1,389,571 shares of
+Quess Corp Limited ("QCL"). Out of 1,389,571 shares received 3,841 shares, 71,320 shares, Nil
+shares, 96,009 shares, Nil shares and 38,885 shares were transferred to the employees on exercise
+of options during the quarter ended 31 December 2021, 30 September 2021, 31 December 2020,
+nine month ended 31 December 2021, 31 December 2020 and year ended 31 March 2021
+respectively.
+Mark-to-Market ("MTM") gain / (loss) on such shares of Rs (751.2 lakhs), Rs 1,236.5 lakhs, Rs
+1,864.8, Rs. 2,069.8 lakhs, Rs 4,636.3 lakhs and Rs 6,689.3 lakhs are included in other income
+for the quarter ended 31 December 2021, 30 September 2021, 31 December 2020, nine month
+ended 31 December 2021, 31 December 2020 and year ended 31 March 2021, respectively
+
+Digitally signed
+
+MADHAVAN by MADHAVAN
+KARUNAKARAN
+KARUNAKAR MENON
+AN MENON Date: 2022.02.03
+18:27:38 +05'30'
+
+signed
+MAHESH Digitally
+by MAHESH
+CHANDR CHANDRAN IYER
+Date: 2022.02.03
+AN IYER 18:31:42 +05'30'
+
+

@@ -1,0 +1,1442 @@
+January 19, 2024
+BSE Limited
+Department of Corporate Services,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai - 400 001
+
+National Stock Exchange of India Limited
+The Listing Department,
+Exchange Plaza,
+Bandra Kurla Complex,
+Mumbai - 400 051
+
+Scrip Code: 543396
+
+Symbol: PAYTM
+
+Sub.: Disclosures under Regulation 30 and 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 – Outcome of the Board Meeting dated January 19, 2024
+Dear Sir/ Ma’am,
+In continuation to our earlier letter dated January 05, 2024, and in terms of Regulation 30 and 33 of the
+SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI Listing Regulations”), we
+wish to inform you that the Board of Directors of the Company at its meeting held today i.e., January 19,
+2024, have inter alia, considered and approved the Unaudited Standalone and Consolidated Financial
+Results ("Financial Results") of the Company for the quarter and nine months ended December 31, 2023,
+and have taken on record limited review reports issued by the Statutory Auditors.
+A copy of the Financial Results along with the limited review reports issued by the Statutory Auditors is
+enclosed herewith.
+The Board meeting commenced at 02:50 p.m. (IST) and concluded at 04:35 p.m. (IST).
+The aforesaid disclosure will also be hosted on the Company's website viz. www.paytm.com.
+Kindly take the same on record.
+Thanking you
+Yours Sincerely,
+For One 97 Communications Limited
+Digitally signed by
+
+SUNIL KUMAR SUNIL KUMAR BANSAL
+Date: 2024.01.19
+BANSAL
+16:38:57 +05'30'
+
+Sunil Kumar Bansal
+Company Secretary & Compliance Officer
+Encl. As Above
+
+One 97 Communications Limited
+
+Corporate Office - One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida-201304
+
+compliance.officer@paytm.com
+
+T: +91120 4770770
+
+www.paytm.com
+
+Registered Office - 136, First Floor, Devika Tower, Nehru Place, New Delhi-110019
+
+F: +91120 4770771
+
+CIN: L72200DL2000PLC108985
+
+
+S.R. BATLIBOI & ASSOCIATES LLP
+Chartered Accountants
+
+67. Institutional Arca
+Sector 44, Gurugram • 122 003
+I laryana. India
+Tel; 1971246816000
+
+Independent Auditor's Review Report on the Quarterly and Year to Date Unaudited Consolidated
+Financial Results of the Company Pursuant to the Regulation 33 of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, as amended
+Review Report to
+The Board of Directors
+One 97 Communications Limited
+One Skymark, Tower-D, Plot No. H-10B
+Sector-98, Naida 201304, Uttar Pradesh
+
+1. We have reviewed the accompanying Statement of Unaudited Consolidated Financial Results of
+One 97 Communications Limited (the "Holding Company") and its subsidiaries (the Holding
+Company and its subsidiaries together referred to as "the Group"), its associates and joint
+ventures for the quarter ended December 31, 2023 and for the period from Apri l 01. 2023 to
+December 31, 2023 (the "Statement") attached herewith, being submitted by the Holding
+Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, as amended (the "Listing Regulations").
+2. The Holding Company's Management is responsible for the preparation of the Statement in
+accordance wit h the recognition and measurement principles laid down in Indian Accounting
+Standard 34, (Ind AS 34) " Interim Financial Reporti ng" prescribed under Section 133 of the
+Companies Act, 2013 as amended, read with relevant rules issued thereunder and other
+accounting principles generally accepted in India and in compliance with Regulation 33 of the
+Listing Regulations. The Statement has been approved by the Holding Company's Board of
+Directors. Our responsibility is to express a conclusion on the Statement based on our review.
+3. We conducted our review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 241 0, "Review of Interim Financial Information Performed by the
+Independent Auditor of the Entity" issued by the Institute of Chartered Accountants of India.
+This standard requires that we plan and perform the review to obtain moderate assurance as to
+whether the Statement is free of material misstatement. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and
+accounting matters, and applying analytical and other review procedures. A review is
+substantially less in scope than an audit conducted in accordance with Standards on Auditing
+and consequently does not enable us to obtain assurance that we would become aware of all
+significant matters that might be identified in an audit. Accordingly, we do not express an audit
+opinion.
+
+
+S.R. BATLIBOI & ASSOCIATES LLP
+Chartered Accountants
+
+We also performed procedures in accordance with tile Circular No. CIR/CFD/CMD1 / 44/2019
+dated March 29, 2019 issued by the Securities and Exchange Board of India under Regulation
+33 (8) of the Listing Regulations, to the extent applicable.
+4. The Statement includes the results of the entities listed in Annexure A
+5. Based on our review conducted and procedures performed as stated in paragraph 3 above and
+based on the consideration of the review reports of other auditors referred to in paragraph 7
+below, nothing has come to our attention that causes us to believe that the accompanying
+Statement, prepared in accordance with recognition and measurement principles laid down in
+the aforesaid Indian Accounting Standards ('Ind AS') specified under Section 133 of the
+Companies Act, 2013, as amended, read with relevant rules issued thereunder and other
+accounting principles generally accepted in India, has not disclosed the information required to
+be disclosed in terms of the Listing Regulations, including the manner in which it is to be
+disclosed, or that it contains any material misstatement.
+
+6. Emphasis of Matter
+We draw attention to Note 7(a) t o t he Financial Results which describes t hat t he Company's
+subsidiary application for authorization to set up Payment Syst em, to the Depart ment of
+Payment and Settlement Systems, Reserve Bank of India (" RBI"), is in process due t o the
+reasons stated in the said note. Accordingly, no adjustment has been made by the
+management in t hese Unaudited consolidated financial results. Our conclusion is not modified
+in respect of this matter.
+
+We draw attention to Note 7(b) to the Financial Results regarding progress on the
+Comprehensive Systems IT Audit (RBI) report received during the year ended March 31, 2023,
+recommending strengthening of KYC/AML at the Paytm Payments Bank Limited, an Associate
+of the Company. A penalty as stated in the said note has been levied by the RBI and the
+supervisory engagement with the RBI is still in progress in respect of communications received
+in October'2023, restrictions imposed on the onboarding of new customers since March 11,
+2022 and compliance with related remedial actions. Our conclusion is not modified in respect
+of this matter.
+
+
+5.R. BATLIBOI & ASSOCIATES LLP
+Chartered Accountants
+
+7. The accompanying Statement includes the unaudited interim financial results and other
+financial information, in respect of:
+•
+
+•
+
+4 subsidiaries, whose unaudited interim financial results include total revenues of Rs
+1,288 million and Rs 2,709 million, total net loss a~er tax of Rs. 7 4 million and Rs. 427
+million, total comprehensive profit /(loss) of Rs. 176 million and Rs. (1,039) million, for
+the quarter ended December 31, 2023 and the period ended on that date respectively,
+as considered in the Statement which have been reviewed by their respective
+independent auditors.
+1 associate, whose unaudited interim financial results include Group's share of net loss
+of Rs. 23 million and Rs. 141 million and Group's share of total comprehensive loss of
+Rs. 23 million and Rs. 146 million for the quarter ended December 31, 2023 and for the
+period from April 01, 2023 to December 31, 2023 respectively, as considered in the
+Statement whose interim financial results, other financial information have been
+reviewed by their respective independent auditors.
+
+The independent auditor's reports on interim financial results of these entities have been
+furnished to us by the Management and our conclusion on the Statement, in so far as it relates
+to the amounts and disclosures in respect of these subsidiaries, joint ventures and associates is
+based solely on the report of such auditors and procedures performed by us as stated in
+paragraph 3 above.
+8. The accompanying Statement includes unaudited interim financial results and other unaudited
+financi al information in respect of:
+•
+
+•
+
+13 subsidiaries, whose interim financial results reflect total revenues of Rs 119 million
+and Rs 306 million, total net profit after tax of Rs. 40 million and Rs. 32 million, total
+comprehensive income of Rs. 39 million and Rs. 30 million, for the quarter ended
+December 31, 2023 and the period ended on that date respectively.
+9 associates, whose interim financial results includes the Group's share of net loss of Rs.
+9 million and Rs 8 million and Group's share of total comprehensive loss of Rs. 9 million
+and Rs. 8 million for the quarter ended December 31 , 2023 and for the period ended on
+that date respectively.
+
+The unaudited interim financial results and other unaudited financial information of the these
+subsidiaries, joint ventures, and associates have not been reviewed by their auditors and have
+been approved and furnished to us by the Management and our conclusion on the Statement,
+in so far as it relates to the affairs of these subsidiaries, joint ventures and associates, is based
+solely on such unaudited interim financial results and other unaudited financial information.
+According to the information and explanations given to us by the Management, these interim
+financial results are not material to the Group.
+
+
+S.R. BATLIBOI & A SSOCIATES LLP
+Chartered Accountants
+
+Our conclusion on the Statement in respect of matters stated in para 7 and 8 above is not
+modified with respect to our reliance on the work done and the reports of the other auditors and
+the financial results/financial information certified by the Management.
+
+9. The Ind AS financial information of the Group, its associates and joint ventures for the quarter
+ended June 30, 2023, corresponding quarter and period ended December 31, 2022, included
+in these consolidated Ind AS financial results, were reviewed by the predecessor auditor, who
+expressed an unmodified conclusion on those consolidated financial results on July 21, 2023
+and February 03, 2023 respectively and the Ind AS consolidated financial statements of the
+Group, its associates andjoint ventures for the year ended March 31, 2023, were audited by
+predecessor auditor, who expressed an unmodified opinion on those consolidated financial
+statements on May 05, 2023.
+
+For S.R. BATLIBOI & ASSOCIATES LLP
+
+Chartered Accountants
+ICAI Firm registration number: 101049W/E300004
+
+per Yogender Seth
+
+Partner
+Membership No.: 094524
+
+UDIN:24094524BKFOSQ2429
+Place: Gurugram
+Date: January 19, 2024
+
+
+S.R. BATLIBOI & ASSOCIATES LLP
+Chartered Accountants
+
+Annexure - A
+List of Entities
+
+I. Subsidiaries (Direct)
+
+1. One97 Communications India Limited
+2. Wasteland Entertainment Private Limited
+3. Mobiquest Mobile Technologies Private Limited ('MO')
+4. U,ja Money Private Limited ('Urja')
+5. Little Internet Private Limited ('Little')
+6. Paytm Entertainment Limited
+7. Paytm Money Limited
+8. Orbgen Technologies Private Limited
+9. Paytm Services Private Limited
+10. Paytm Payments Services Limited
+11. Paytm Insurance Broking Private Limited
+12. One97 Communications Nigeria Limited
+13. One97 Communications FZ-LLC
+14. One97 Communications Singapore Private Limited ('OCSPL')
+15.0ne97 USA Inc.
+II. Subsidiaries (Indirect)
+1.
+2.
+3.
+4.
+5.
+6.
+
+One97 Communications Rwanda Private Limited (subsidiary of OCSPL)
+One97 Communications Tanzania Private Limited (subsidia ry of OCSPL)
+One97 Communications Bangladesh Private Limited (subsidiary of OCSPL)
+One97 Uganda Limited (subsidiary of OCSPL)
+One97 Ivory Coast SA (subsidiary of OCSPL)
+One97 Benin SA (subsidiary of OCSPL)
+7. Paytm Labs Inc. (subsidiary of OCSPL)
+8. One97 Communications Malaysia Sdn. Bhd. (subsidiary of OCSPL)
+9. One Nine Seven Communication Nepal Private Limited (subsidiary of OCSPL)
+10. One Nine Seven Digital Solutions Limited (subsidiary of OCSPL)
+11 . One Nine Seven Communications Saudi Arabia For Communication and Information
+Technology (subsidiary of OCSPL)
+1 2. Xceed IT Solution Private Limited (subsidiary of MO)
+1 3. Nearbuy India Private Limited (subsidiary of Little)
+14. Fincollect Services Private Limited (subsidiary of Urja)
+
+
+5.R. BATLIBOI & ASSOCIATES LLP
+Chartered Ac:c:ountants
+
+Ill. Associates (Direct)
+1 . Paytm Payments Bank Limited
+2. Paytm lnsuretech Private Limited (Formerly known as QoRQL Private Limited)
+3. Paytm General Insurance Limited
+4. Paytm Life Insurance Limited
+5. Paytm Financial Services Limited ('PFSL')
+6. Infinity Transoft Solution Private Limited
+7. Eatgood Technologies Private Limited
+8. Socomo Technologies Private Limited
+
+IV. Associates (Indirect)
+1. Foster Payment Networks Private Limited (subsidiary of PFSL)
+2. Admirable Software Limited (subsidiary of PFSL)
+
+V. Joint Ventures of Paytm Entertainment limited (Indirect)
+1. First Games Technology Private Limited (Formerly known as Payt m First Games Private
+Limited) ('FG')
+2. First Games Singapore Pte. Ltd. (formerly known as Paytm First Games Singapore Pte.
+Ltd.) (wholly owned subsidiary of FG)
+3. Bluefield Technology Beijing Co. Ltd. (formerly known as Paytm Technology Beijing Co.
+Ltd.) (wholly owned subsidiary of FG)
+
+
+OM 97 Communif•lion.. Limiltd
+Cl!<: L7?lOODLlOO0PLC108985
+
+Rtgi.~tcrcd Office: Firs:1 Aoor. Oc,,i5'a To"u , N<'hN Ph•C'<', NcwO~lhi 110019, lodi.11: TC'I: +91 II 2628 0280: WC'b.si1c: "'"~•,1u1ytnuoo1
+Con>0r1m· Offict : Pay1m Corporitt OffiC'(', One Skr ffl.llrk. T owe r -D. Plot i'fo. H- HIB. S«ror-98. Noid11 ?OIJOil. Unar Pr1dtsh. lndi111. Tel: -+91 120 4770770;
+E-,u•il: C'om1.ii11ntt.OrriC't r{g.1la)'HU.C'0"1: Fu: +91 120 4770771
+
+St11t mtn1 or Unaudited Consolidim•d Fl.l1uri:i1! Results (ot 1hc qu• ncl' uid nioc nwoths (•1ldrd Dt•ct mbtt 3 1, 2023
+I
+
+I
+I
+
+Pimicul11~
+
+Ouancr Endtd
+O« cmhcr JI, 202J I $cplcm~r J0.10.23 I
+m n,ooit<dl
+(Una1.1di1,d)
+I
+I
+
+I
+Occcmhcr jJ, 2IJ2Z
+
+(Un1rndilNI)
+
+I
+I
+
+CAmounL'I in INR M illion unless 01hc-nfi~ Sla tl-d)
+I
+Nint Months £ndC'.d
+Vt':11r Ended
+Occcmhcr 31, 2023 I Dl"<'Cmhcr 31. 2022 I
+Much JI. 2023
+
+I
+
+(Unaudiml)
+
+I
+
+(Unaudited)
+
+(Audi1<d)
+
+lnN'lmt"
+
+Rt'\'Cnuc rrom opcr.1tioru
+
+28.S0S
+
+2S,li6
+
+20,622
+
+77, 107
+
+S6,SS8
+
+7'J,?OJ
+
+Other income
+Toi• I inoomt
+
+1.486
+
+1.439
+26,62:'-
+
+780
+
+• IS i
+
+29,991
+
+21,1102
+
+81.l!'ll
+
+2796
+:'-9J~4
+
+>14,000
+
+7.J78
+2.263
+
+• (1'17
+
+£ x1lt.nses
+Payment processing charges
+Mat~Clu~and Ptom0Cioo.il C'.l\pcnscs
+f.mplo)tt bcnclits c>:.pcnscii
+Soti,,'W'C, doud 1100 d.,1:1 ecru.rt c-~pcnscs
+
+OC'pcce:i:ltion artd tmoJtit.:uion c~pcnsc
+Fan:ana- costs
+O1hcre.x~s
+
+Total t>.l)t"dst5
+
+9,822
+2.7S2
+11.872
+1,704
+2,009
+S4
+3 950
+32,16.l
+
+8,167
+2.528
+11.91S
+I.SSJ
+1,801
+70
+JJJJ
+29.J67
+
+3 123
+
+2S,6S5
+7.93}
+34.348
+4.807
+S,401
+19 1
+106%
+
+l~.223
+
+21,774
+8,719
+28.014
+5.0S9
+
+29,~77
+
+89,5.ll
+
+1(,2
+8016
+74.9'' 9
+
+10,764
+37,783
+6,9)9
+•.853
+2J3
+11 155
+IOI.J04
+
+(3,821)
+
+(8.l7J)
+
+(15.645)
+
+(17.J0•)
+
+.IO
+(3,771)
+
+1110\
+(8.48Jl
+
+flOll
+( IS,747)
+
+(17,429)
+
+9.•S6
+1,709
+
+1.240
+54
+
+J.255
+
+Loss h1:rort .'-hart ofltlSs ohswci.alt's / j oi;n ''C'.n turo., C'Jt'<'111ion11I ite ms a nd IH
+
+(2,172)
+
+(2,742)
+
+Share of prolitl(loss) o( associates / joint ,,cn1u.n-s
+Los~ before.- t":'.llttt>tiorud items •ntl hU:
+
+(381
+(2,llO)
+
+9
+( l,7JJ)
+
+&ocplion:il items (rcfor note 4)
+Luss bC'fort hU
+
+(1,210)
+
+(l..790)
+
+(3,771 1
+
+(57)
+(8S<0I
+
+CIS.747)
+
+(17.429)
+
+15
+181
+7
+
+12 1
+6
+127
+
+169
+<191
+ISO
+
+192
+(141
+178
+
+347
+141
+343
+
+J.16
+
+12.?17\
+
+tl.917\
+
+l"l O?U
+
+18,718\
+
+116 090\
+
+11 7 7t;~l
+
+(51)
+1,022
+
+?02
+
+{S)\
+
+<115)
+
+htrome Tiu u ocnst
+Cwrcnt ~x
+Dertmd lax cxprnsc./ (trtdit)
+
+1"otal Tu C'.J:lttn;;t
+Loss ror the 11c..-iod / )'<'ar
+
+351
+(15)
+
+Othtr (Of'nlH"Chtffllivt' il)('Ol'Ue/t'losd
+l lt l'll!l lhlll "ill no1 ht• rtdu slr.cd 10 oro fi1 or los~ insubsec1ut"nt oc riod /.>car
+Rc •n,e;,,$1,&r·cmcn1 los.s on dcfin«I bcnc:f'i1 plans
+
+(31)
+
+(3)
+
+(Jl
+
+( 100)
+
+Ch.lqgcs m f":ur value o(cquny mstrum:nts al FVTOCI (Rcrcr nocc: 6)
+Share oroth:r conuch:nsi,"C ihCOme or associ3lCS I ioin, \'CMhU"CS
+Income t:u rebtin~ to re-mc:1.surerncn1 losses on defined benefit plons
+
+2SJ
+I
+3
+
+(113)
+
+l,07'
+
+(608)
+
+lltms duu ma,• be t'('('h1ssified rn 1>l'Ofi1 or loss in substf1utnt 1wrlod I yeat
+Exdunge diO"crcnc:cs on 1ransl:i1ion orr0<cign OC)('t3tions
+Tot• I otht r com1,rthc1~i,·t inromc/ (loss) for lhc ptriod / yc.-r
+
+41l
+639
+
+40
+
+9(,..
+
+325
+
+{77\
+
+3 03~
+
+13K6\
+
+1.125
+20%
+
+2011?
+
+fl 57SI
+
+119941
+
+"""'
+
+(910-4'\
+
+{IJ 994'
+
+moo,
+
+(2.198)
+
+(2.905)
+
+(3.9201
+
+(8.673)
+
+(16.0751
+
+{17.7l91
+
+(I?)
+
+{12)
+(2,917)
+
+(11
+
+145)
+
+(IS)
+
+(6\
+
+{),921\
+
+(8.7181
+
+(160')()1
+
+(17.765\
+
+639
+
+.
+
+(77)
+
+3.035
+
+(386)
+
+2,096
+
+.
+
+2.082
+
+639
+
+/77)
+
+3 035
+
+(386)
+
+2,0\16
+
+.2082
+
+{15,683)
+
+Tolal com1In.-hrns-in:- loss for fb(• 1Jtriod / yrar
+
+( I)
+
+(41)
+
+128
+
+(S)
+2
+
+um
+
+l.u$S (or lbe l)('riod / \'nr
+
+Attributable lO:
+Owners oft/,c pnra'II
+Non.wnuolhng mlm:sts
+
+{2,217)
+Othtr (om1>r( hcnsh·c Jl)(:omd(loss) for IM O'-riod / yf'ar
+
+A1trib\Ublc lO:
+Ch\'t'ICl"l oflhc p.i.rcm
+Noo-con1rolhng i111Cte5l5
+
+Total com1lrthc1t~h·e loss ror 1hr ptriod I ,·e-•r
+Aunbuiablc 10:
+Owncn oft.he parent
+Nono(!Qn1rollini1 imcrescs
+
+Paid up w_iui1v srullre tanital
+Fate ,·11luc- of 1hc j hart (INRI
+
+(2.982)
+
+(!85)
+
+(19\
+
+{12\
+
+!I.Sn\
+
+12.9941
+
+Ill
+<8861
+
+(9,059)
+14Sl
+(9. 104)
+
+(13,979)
+flll
+{13.9'.>4)
+
+635
+
+6JS
+I
+
+648
+
+()35
+
+I
+
+I
+
+648
+I
+
+634
+I
+129.522
+
+(l,5S9)
+
+I
+
+0tht.r t'QUily
+
+(IS.677)
+l6l
+
+Eamints t>er shllrt (no1 snnu:11lktd)
+B.u,i:
+
+(J)
+
+(14)
+
+(61
+
+(HJ
+
+(ZS)
+(25)
+
+(27)
+
+(J)
+
+(5)
+(S)
+
+(6)
+
+Dilu~
+
+J,7&5
+
+3,846
+
+J,622
+
+11.398
+
+l0,925
+
+14,Sl8
+
+tf1ocludcs Shtlrc based po,~-.:m e!t.pcnscs
+
+Stt- tc~nying notes 10 1hc Unaudited Consolidated Fina11Ci:II Results
+• An'IOW'II below tound1ng ofr n0tnl$ o.doptcd by the Gtoup
+
+S.R. Ballibol 1Assodates LLP, Gllugra
+
+'°' kklntificatlon
+
+(27)
+
+
+One 97 Communications Limited
+Notes to the Unaudited Consolidated Financial Results
+I.
+
+The Statement of Unaudited Consolidated Financial Results has been prepared in accordance with the recognition and measurement
+principles laid down in the applicable accounting standards prescribed under Section 133 of the Companies Act, 20 I3 (the "Act" )
+and other accounting principles generally accepted in India and presented in accordance witl1 the requirements of Regulation 33 of
+the SEBI ( Listing Obligations and Disclosure Requirements) Regulations, 2015, ('Listing Regulations'). The Statement of
+Unaudited Consolidated Financial Results of the Company and its subsidiaries (collectively "the Group") and its interest in associates
+and joint ventures have been reviewed by the Audit Committee and approved by the Board of Directors of the Company in their
+respective meetings held on January 19, 2024. The Statutory Auditors of the Company have carried out Limited Review of the
+aforesaid results.
+
+2.
+
+The Group is engaged in different business units, including payment and financial services, commerce and cloud services and the
+Board of Directors (Chief Operating Decision Maker "CODM") reviews the information at the revenue level and does not allocate
+operating costs and expenses, assets and liabilities across business units, as the CODM does not use such information to allocate
+resources or evaluate the performance of the business units. Allocation ofresources and assessment of financial performance is done
+at the consolidated level. The way the CODM reviews the performance, management of the Group has concluded that the Group
+constitutes a single segment as per Ind AS 108 'Operating Segments'. Hence, no separate disclosure is required for segments.
+
+3.
+
+During the previous year, the Board of Directors at its meeting held on December 13, 2022 had approved buy-back of equity shares
+amounting to INR 8,500 million (Maximum buy-back size, excluding transaction costs and tax on buy-back) at a price not exceeding
+INR 810 per equity share (Maximum buy-back price). The buy-back was offered to the equity shareholders of the Company under
+the open market route through the stock exchanges.
+The buyback of equity shares commenced on December 21, 2022 and was completed on February I 3, 2023. Accordingly, during
+this period, the Company had bought back 15,566,746 Equity Shares at an average price oflNR 545.93 per Equity Share aggregating
+to INR 8,498 mrnion (99.98% of the Maximum Buyback Size) and subsequently these shares have been extinguished.
+Consequent to the said buy-back, the equity share capital had been reduced by INR 16 million and an equivalent amount had been
+transferred from securities premium account to capital redemption reserve. Further, IN R 10,545 million had been debited to the
+securities premium account on account of premium on shares bought back, related transaction costs and related taxes.
+
+4.
+
+Exceptional item for the quarter ended September 30, 2023 represents amounts provided for due to voluntary insolvency proceeding
+admitted for one of Company's customer.
+
+S.R. Batlibol 1Assoclates U P , ~
+f04' Identification
+
+
+One 97 Communications Limited
+N otes to the Unaudited Consolidated Financial Results
+5.
+
+D etails of utilisation of net I nitial Public Offer (IPO) proceeds of TNR 81,194 million, are as follows:
+{Amounts in rNR Million)
+
+s.
+
+Objects of the issue
+
+No
+
+I
+
+Grow ing and strengthening our Paytm ecosystem, including
+through acquisition and retention of consumers and merchants
+and providing them with greater access to technology and
+financial services
+i) Marketing and promotional expenses
+ii) Expanding our merchant base and deepening our partnership
+with our merchants
+iii) Strengthening and expanding our technology powered
+payments platform
+
+Total (A)
+2
+
+Investing in new business initiatives, acquisitions and strategic
+partnerships
+i) Investments in new business initiatives
+a) Payment Services
+b) Commerce and cloud services
+c) Financial Services
+ii) Investments in acquisitions and strategic partnerships
+
+Total (B)
+3
+
+Amount as
+proposed in
+Offer
+Document
+
+Amount
+Utilised up to
+December 31,
+2023
+
+Amount UnutiJised as on
+December 31,
+2023
+
+7,615
+17,217
+
+-
+
+43,000
+18, 168
+
+43,000
+
+43,000
+
+-
+
+-
+
+20,000
+
+-
+
+20,000
+
+20,000
+
+20,000
+
+-
+
+General corporate purposes*
+
+18, 194
+
+18,194
+
+Total (C)
+
+18, 194
+
+18, 194
+
+-
+
+Total (A+B+C)
+
+81,194*
+
+6 1,194
+
+20,000
+
+* During the quarter ended June 30, 2023, un-utilised IPO issue expenses ofINR 60 million has been transferred to net lPO proceeds,
+thereby increasing it from INR 8 I , 134 mill ion to INR 81,194 mi Ilion and earmarked for general corporate purposes in accordance
+with the Objects of the Offer.
+Net !PO proceeds which were un-utilised as at December 31 , 2023 were temporarily invested in deposits with scheduled commercial
+banks and in monitoring agency account.
+6.
+
+Changes in fair value of equity instruments at FVTOCI represents the fair value gain and related foreign exchange component on
+investments in stock acquisition rights of Pay Pay Corporation which are held by a subsidiary company.
+
+S.R. BaHibol iAssodates UP, Gooqa
+
+for Identification
+
+
+One 97 Communications Limited
+Notes to the Unaudited Consolidated Financial Results
+7.
+
+Notes given by the subsidiary and associate in their respective Unaudited Special Purpose Interim Condensed Financial
+Statements/Information:
+a) Paytm Payments Services Limited (Subsidiary):
+"The Company filed an application for authorization to set up Payment System ('PA application' ) under sub-section (1) of Section
+5 of the Payment and Settlement Systems Act, 2007 with the Department of Payment and Settlement Systems, Reserve Bank of
+India ("RBI ") on January 8, 2021 , in response to which, the Company received a letter from the RBI on November 25, 2022. As per
+the letter, the Company was required to obtain necessary approval for past downward investment from its parent company, One 97
+Communications Limited ("OCL"), in compliance with Foreign Direct Investment ("FDI") Guidelines and resubmit the PA
+application within 120 calendar days. Pursuant to the aforesaid, the Company had applied to the requisite government authorities
+seeking approval for the past downward investment made by OCL on December 14, 2022, which is still under process.
+Further, the Company had received an extension of time from RBI , vide its letter dated March 23, 2023, for resubmission of the
+application. As per RB l's letter, the Company can continue with the on line payment aggregation business (except that the Company
+cannot onboard new merchants), while it awaits approval from Government of India ('Go!') for past downward investment from
+OCL into the Company and needs to resubmit the PA application within 15 days of receipt of the approval from Go! and to inform
+RBI immediately, if any adverse decision is taken by the Gol.
+Management has assessed that this does not have a material impact on the financial results and the business and revenues since the
+communication from R.81 is applicable only to onboarding of new merchants. Accordingly, no adjustment has been made in these
+financial results."
+b) Paytm Payments Bank Limited (Associate):
+" During FY2022, pursuant to a supervisory process, RBl directed the Bank to stop the onboarding of new customer's w.e.f. March
+11 , 2022. During FY 2023, RBI appointed an external auditor for conducting a comprehensive systems audit of the Bank. On
+October 21 , 2022 the Bank received the final report thereof from RBI outli ning d1e need for continued strengthening of IT
+outsourcing processes and operational risk management, including K YC/ AM L at the Bank. Pursuant to a supervisory engagement
+thereafter, RBI recommended remediating action steps (including further steps to be taken by the Bank) in a time bound manner.
+The Bank has submitted the compliance to d1ese instructions of RBI.
+Further, the Bank as per RBl's communication received in October 2023, is continuously engaged with RBI in closing out of all
+persisting deficiencies. The Bank is in the process ofcomplying with all remedial actions with respect to the supervisory engagement
+with the RBI in respect of the above commun ication and restrictions imposed on on-boarding of new customers since March 11,
+2022.
+The RBI has levied a penalty amounting to Rs. 5.39 Crores on the Bank in respect of above vide RBI order dated October 12, 2023."
+
+8.
+
+Previous year ended March 31 , 2023, quai1er ended June 30, 2023 and quarter and nine months ended December 31, 2022 results
+have been audited/reviewed by a firm of Cha11ered Accountants other than S.R. Batliboi & Associates LLP.
+
+For and on behalf of Board of Directors of
+O ne 97 Communicaf
+0~
+
+S.R. Ballibol 1Assoclates LLP, ~
+fOf Identification
+
+Vija
+Chairman, Managing Director and CEO
+Place: Gurugram
+Date: January 19, 2024
+
+
+S.R. BATLIBOl&ASSOCIATES LLP
+Chartered Accountants
+
+6 7, Institutional Arca
+Sector 44, Gurugram - 122 003
+Haryana , India
+Tcl: +9 11246816000
+
+Independent Auditor's Review Report on the Quarterly and Year to Date Unaudited [Standalone]
+Financial Results of the Company Pursuant to the Regulation 33 of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, as amended
+Review Report to
+The Board of Directors
+One 97 Communications Limited
+One Skymark, Tower-D, Plot No. H-10B
+Sector-98, Noida 201304, Uttar Pradesh
+
+1.
+
+We have reviewed the accompanying statement of unaudited standalone financial results of
+One 97 Communications Limited (the "Company") for the quarter ended December 31,
+2023 and for the period from April 01, 2023 to December 31, 2023 (the "Statement")
+attached herewith, be ing submitted by the Company pursua nt to t he requirements of
+Regulation 33 of the SEBI (Listi ng Obligations and Disc losu re Requirements)
+Regul ations, 2015 , as amended (the "Listi ng Regulations" ),
+
+2.
+
+The Company's Management is responsible for the preparation of t he Statement in
+accordanc e with th e recognition and measurement principl es laid down in Indian Accounting
+Standard 34, (Ind AS 34) "Interim Financi al Reporting" prescribed under Section 13 3 of the
+Companies Act, 201 3 as amended, rea d with relevant rul es issued thereunder and ot her
+accounting principles generally accept ed in India and in compliance wit h Regu lation 33 of
+th e Listing Regul ation s. The St atement has been approved by t he Company's Board of
+Directors. Our responsibil ity is to ex press a conclusi on on the Statement based on our
+review.
+
+3,
+
+We conducted ou r review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 2410, "Review of Interim Fi nancial Information Performed by t he
+Independent Auditor of the Entity" issued by t he Institute of Chartered Accountants of Ind ia.
+Th is standard requires that we plan and perform the review to obtain moderate assurance
+as to whether the Statement is free of material misstatement, A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and
+accounting matters, and applying analytical and other review procedures, A review is
+substantially less in scope tha n an audit conducted in accordance with Standards on Auditing
+and consequently does not enable us to obta in assurance that we would become aware of
+all significant matters that might be identified in an audit, Accordingly, we do not express an
+aud it opinion.
+
+
+S.R. BATLIBOI & A SSOCIATES LLP
+Chartered Account ants
+
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us
+to believe that the accompanying Statement prepared in accordance with the recognition
+and measurement principles laid down in the aforesaid Indian Accounting Standards ('Ind
+AS') specified under Section 133 of the Companies Act 2013 as amended, read with
+relevant rules issued thereunder and other accounting principles generally accepted in India,
+has not disclosed the information required to be disclosed in terms of the Listing
+Regulations, including the manner in which it is to be disclosed, or that it contains any
+material misstatement.
+
+5.
+
+The Ind AS financial information of the Company for the quarter ended June 30, 2023,
+corresponding quarter and period ended December 31, 2022, included in these standalone
+Ind AS financial results, were reviewed by the predecessor auditor who expressed an
+unmodified conclusion vide their report dated July 21, 2023 and February 03, 2023
+respectively, and the Ind AS financial statements of the Company for the year ended March
+31, 2023, were audited by predecessor auditor who expressed an unmodified opinion on
+those financial statements on May 05, 2023.
+
+For S.R. BATLIBOI & ASSOCIATES LLP
+
+Chartered Accountants
+ICAI Firm registration number: 101049W/E300004
+
+per Yogender Seth
+
+Partner
+Membership No.: 094524
+
+UDIN: 24094524BKFOSP3435
+Place: Gurugram
+Date: January 19, 2024
+
+
+One 97 Com munications Limiled
+CIN: L72200DL2000PLCI08985
+Registered Office: First Floor, Devika Tower, Nehru Place, New Delhi 110019, l.ndia ; Tel: +91 11 2628 0280; Websile: www.paytm.com
+Corporate Office: Paytm Corporate Office, One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida 201304, Uttar Pradesh, lndia, Tel: +91 120 4770770;
+E-maiJ: compliance.officer@paytm.com ; Fax: +91 120 4770771
+Statement of Unaudited Sta nd alone Financial Results for the quarter and nine months ended December 31, 2023
+I
+
+PartiCH lars
+
+I
+
+I
+
+(Amounts in INR Million, unless otherwise stated)
+Yea r Ended
+Quarter Ended
+Nine Months Ended
+I
+I
+March 31, 2023
+December 31, 2023 I Sentember 30, 2023 I December 31, 2022 I December31 , 2023 I December 3 I, 2022 I
+(Una udited)
+(Una udited)
+(Unaudited)
+(U naudited)
+(Unaudited)
+(Aud;ted)
+I
+I
+I
+I
+I
+
+Income
+Reven ue from operations
+Other income
+Tota l in co me
+
+2 1,3 79
+1,406
+22,785
+
+19,803
+1,3 07
+21,110
+
+15,739
+803
+16,542
+
+59,628
+3,987
+63,615
+
+42 ,237
+2,674
+44,911
+
+60,277
+3,994
+64,27 1
+
+Expens es
+Payment processing charges
+Marketing and promotiona l expenses
+Emp loyee benefi ts expense#
+Softwa re, cloud and data centre expenses
+Depreciation and amortization expense
+Finance COSlS
+Other expenses
+Tota l expenses
+
+5,3 17
+2,366
+10,427
+1,537
+1,969
+51
+3,654
+25,3 21
+
+4,773
+2,220
+10,5 06
+
+4,4 10
+2,088
+8,322
+
+1,460
+
+1,600
+
+1, 196
+52
+2,902
+20,570
+
+12,48 1
+7,920
+23,972
+4,799
+3, 11 9
+154
+8,662
+61,107
+
+17, 140
+9,5 16
+32,584
+
+1,765
+67
+3,499
+24,290
+
+14,584
+6,933
+30,640
+4,287
+5,292
+183
+10,720
+72,639
+
+Loss before exceptional ilems
+
+(2,536)
+
+(3 ,180)
+
+(4,028)
+
+(9,024)
+
+(16, 196)
+
+( 17,928)
+
+(2,536)
+
+(57)
+(3,237)
+
+(329)
+(4,357)
+
+(77)
+(9,101)
+
+(329)
+(1 6,525)
+
+(630)
+(18,558)
+
+(29)
+/29)
+
+(9)
+(9)
+
+4
+4
+
+(94)
+(94)
+
+(35)
+135)
+
+(23
+(23'
+
+(2 565)
+
+/3 246)
+
+(4 353)
+
+/9 195)
+
+(1 6 560)
+
+/ 18 58 1
+
+Paid up equity share capital
+Face value of the share (INR)
+Other eq ui ty
+Earnings per share (not annualised)
+Basic
+Diluled
+
+635
+I
+
+635
+I
+
+648
+I
+
+635
+I
+
+648
+I
+
+634
+I
+122,233
+
+(4)
+(4)
+
+(5)
+(5 )
+
+(7)
+(7)
+
+( 14)
+(14)
+
+(25)
+(25)
+
+(29)
+(29)
+
+#includes Sha re based paymen t expe nses
+
+3,589
+
+3,624
+
+3,535
+
+10,793
+
+10,359
+
+13,799
+
+Exceptional i1ems (refer note 4)
+Loss for the period / yea r
+
+6 ,545
+
+4,696
+2 19
+11,499
+82,199
+
+Other comprehensive in come/(loss)
+Hems that will not be reclassified lo profit or loss in subseq uent period / year
+Re-measurement gain/ (loss) on defined benefi t plans
+Tota l other comprehensive income/ (loss) for the period / year
+Tota l comprehensive loss for the period / year
+
+See accompanying notes to the Unaudited Standalone Financia l Results
+
+SJt BcJt!lbo! !.Associates L:lP; ~
+for klentibUon
+
+
+One 97 Communications Limited
+Notes to the Unaudited Standalone Financial Results
+1.
+
+The Statement of Unaudited Standalone Financial Results has been prepared in accordance with the recognition and measurement
+principles laid down in the applicable accounting standards prescribed under Section 133 of the Companies Act, 2013 (the "Act")
+and other accounting principles generally accepted in India and presented in accordance with the requirements of Regulation 33 of
+the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, (' Listing Regulations') . The Statement of
+Unaudited Standalone Financial Results of the Company have been reviewed by the Audit Committee and approved by the Board
+of Directors of the Company in their respective meetings held on January 19, 2024. The Statutory Auditors of the Company have
+carried out Limited Review of the aforesaid results.
+
+2.
+
+The Company is engaged in different business units, including payment and financial services, commerce and cloud services and
+the Board of Directors (Chief Operating Decision Maker "CODM") reviews the information at the revenue level and does not
+allocate operating costs and expenses, assets and liabi]jties across business units, as the CODM does not use such information to
+allocate resources or evaluate the performance of the business units. The way the CODM reviews the performance, management of
+the Company has concluded that it constitutes a single segment as per Ind AS 108 'Operating Segments'. Hence, no separate
+disclosure is required for segments.
+
+3.
+
+During the previous year, the Board of Directors at its meeting held on December 13, 2022 had approved buy-back of equity shares
+amounting to INR 8,500 million (Maximum buy-back size, excluding transaction costs and tax on buy-back) at a price not exceeding
+INR 810 per equity share (Maximum buy-back price). The buy-back was offered to the equity shareholders of the Company under
+the open market route through the stock exchanges.
+The buyback of equity shares commenced on December 21 , 2022 and was completed on February 13, 2023. Accordingly, during
+this period, the Company had bought back 15,566,746 Equity Shares at an average price ofINR 545.93 per Equity Share aggregating
+to INR 8,498 million (99.98% of the Maximum Buyback Size) and subsequently these shares have been extinguished.
+Consequent to the said buy-back, the equity share capital had been reduced by INR 16 million and an equivalent amount had been
+transferred from securities premium account to capital redemption reserve. Further, INR I 0,545 million had been debited to the
+securities premium account on account of premium on shares bought back, related transaction costs and related taxes.
+
+4.
+
+Exceptional item for the nine months period ended December 31 , 2023 , comprises of INR 57 million for the quarter ended
+September 30, 2023, towards provisions made for voluntary insolvency proceeding admitted for one of Company ' s customer and
+INR 20 million for the quarter ended June 30, 2023, towards provision recognised for impairment of investment in associate and
+subsidiaries. Amount of INR 329 million for the quarter and nine months ended December 31, 2022, and INR 630 million for the
+year ended March 31 2023 pertains to provision recognised for impairment of investment in associate and subsidiaries.
+
+S.A. Bat!lbol !ohsodates Ll.P, ~
+
+for ldenlifka11on
+
+

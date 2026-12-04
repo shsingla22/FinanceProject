@@ -1,0 +1,3416 @@
+SEC/SE/033/2023-24
+Date: July 14, 2023
+To
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra Kurla Complex,
+Bandra(E),
+Mumbai -400051
+NSE Symbol- DATAPATTNS
+
+Sub:
+
+To
+BSE Limited
+25th Floor, P.J. Towers,
+Dalal Street,
+Mumbai- 400 001
+Company Code: 543428
+
+Business Responsibility and Sustainability Report for the FY 2022-23
+
+Dear Sir/Madam,
+In terms of the requirements of Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended, please find enclosed herewith, Business Responsibility and
+Sustainability Report (“BRSR”) of the Company for the Financial Year 2022-23. The BRSR also forms the part
+of the Annual Report for the Financial Year 2022-23, which was submitted to the stock exchanges today i.e.
+on July 14, 2023.
+We request you to take the above on record and oblige.
+Thanking You.
+For Data Patterns (India) Limited
+
+R
+Digitally
+PRAKA signed by R
+SH PRAKASH
+Prakash R
+Company Secretary and Compliance Officer
+Membership No.A34652
+
+Encl: As above
+
+
+Business Responsibility and
+Sustainability Reporting
+SECTION A - GENERAL DISCLOSURE
+I. Details of the listed entity/ Company Details
+Particulars
+Details to be filled
+
+Sr
+No
+1
+2
+3
+4
+
+Corporate Identity Number (CIN) of the Listed Entity
+Name of the Listed Entity
+Year of incorporation
+Registered office address
+
+5
+
+Corporate address
+
+6
+7
+8
+9
+10
+
+E-mail
+Telephone
+Website
+Financial year for which reporting is being done
+Name of the Stock Exchange(s) where shares are
+listed
+Paid-up Capital
+
+11
+12
+
+Name and contact details (telephone, email address)
+of the person who may be contacted in case of any
+queries on the BRSR report
+
+13
+
+Reporting boundary - Are the disclosures under
+this report made on a standalone basis (i.e. only for
+the entity) or on a consolidated basis (i.e. for the
+entity and all the entities which form a part of its
+consolidated financial statements, taken together).
+
+L72200TN1998PLC061236
+DATA PATTERNS (INDIA) LIMITED
+1998
+H-9, Fourth Main Road, SIPCOT IT Park,
+Siruseri, Chennai – 603103
+H-9, Fourth Main Road, SIPCOT IT Park,
+Siruseri, Chennai - 603103
+investorgrievance@datapatterns.co.in
++91-44-47414000
+https://www.datapatternsindia.com
+2022-23
+a) National Stock Exchange of India Limited and
+b) BSE Limited
+Rs. 11,19,67,938/- consisting of 5,59,83,969 fully paid-up
+equity shares of Rs. 2/- each.
+Mr. S Thomas Mathuram,
+Senior Vice President - Business Development,
+Ph: 044 4741 4000
+investor.relations@datapatterns.co.in
+Standalone basis.
+
+II. Products / services
+14
+
+Details of business activities (accounting for 90% of the turnover)
+Sl.
+
+Description of Main Activity
+
+Description of Business Activity
+
+% of Turnover of the
+
+No.
+1.
+
+entity
+Manufacturing
+
+Manufacture of measuring, testing,
+
+45.15%
+
+navigating and control equipment
+2.
+
+Manufacturing
+
+Manufacture of air and spacecraft and
+
+25.44%
+
+related machinery
+3.
+
+Manufacturing
+
+Technical testing and analysis
+
+17.99%
+
+4.
+
+Manufacturing
+
+Other telecommunications activities
+
+3.69%
+
+Total
+15
+
+92.27%
+
+Products/Services sold by the entity (accounting for 90% of the entity’s Turnover):
+Sr
+
+Product/Service
+
+NIC Code
+
+% of total Turnover
+
+No
+
+contributed
+
+1
+
+Radar and Radar Processor
+
+26515
+
+45.15%
+
+2
+
+Avionics and Electronic Warefare
+
+30305
+
+25.44%
+
+3
+
+Automatic Test Equipments
+
+71200
+
+17.99%
+
+4
+
+Communications
+
+61900
+
+3.69%
+
+Total
+
+78
+
+92.27%
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+CORPORATE OVERVIEW
+
+III. Operations
+16
+
+Number of locations where plants and/or operations/offices of the entity are situated:
+Location
+
+Number of offices
+
+Total
+
+1
+
+4
+
+5
+
+International
+
+-
+
+-
+
+-
+
+STATUTORY REPORTS
+
+17
+
+Number of plants
+
+National
+
+Markets served by the entity
+a. No of locations
+Location
+
+Number
+
+National (No of states)
+
+10
+
+International (No. of countries)
+
+4
+
+15.96 %
+c. A brief on types of customers
+	 The customers of the Company are related to defense industries. The Company operates in defence and aerospace
+related products for its customers. Majority of its customers are either Government or Public Sector Undertakings.
+IV. Employees
+18
+
+Details as at the end of Financial Year:
+a. Employees and workers (including differently abled):
+Sr.
+
+Particulars
+
+Total (A)
+
+Male
+No. (B)
+
+No
+
+Female
+% (B / A)
+
+No. (C)
+
+% (C / A)
+
+Employees
+1
+
+Permanent (D)
+
+826
+
+737
+
+89%
+
+89
+
+11%
+
+2
+
+Other than Permanent (E)
+
+121
+
+92
+
+76%
+
+29
+
+24%
+
+Total employees (D + E)
+
+947
+
+829
+
+88%
+
+118
+
+12%
+
+Workers
+1
+
+Permanent (F)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2
+
+Other than Permanent (G)
+
+17
+
+17
+
+100%
+
+-
+
+-
+
+Total Workers (F + G)
+
+17
+
+17
+
+100%
+
+-
+
+-
+
+b Differently abled Employees and workers
+Sr. No
+
+Particulars
+
+Total (A)
+
+Male
+No. (B)
+
+Female
+% (B / A)
+
+No. (C)
+
+% (C / A)
+
+-
+
+-
+
+-
+
+Differently Abled Employees
+1
+
+Permanent (D)
+
+-
+
+-
+
+2
+
+Other than Permanent (E)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total employees (D + E)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Differently Abled Workers
+1
+
+Permanent (F)
+
+2
+
+Other than Permanent (G)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total Workers (F + G)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+-
+
+-
+
+79
+
+FINANCIAL SECTION
+
+b. What is the contribution of exports as a percentage of the total turnover of the entity?
+
+
+19
+
+Participation/Inclusion/Representation of women
+Particulars
+
+Total (A)
+
+No and % of Female
+No. (B)
+
+% (B / A)
+
+Board of Directors
+
+8
+
+2
+
+25%
+
+Key Management Personnel
+
+2
+
+1
+
+50%
+
+20
+
+Turnover rate for permanent employees and workers
+Turnover
+
+FY 2022-2023
+
+FY 2021-2022
+
+FY 2020-2021
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Male
+
+Female
+
+Total
+
+Permanent employees
+
+10.23%
+
+1.75%
+
+11.98%
+
+14.32%
+
+2.68%
+
+16.99%
+
+9.81%
+
+2.37%
+
+12.18%
+
+Permanent workers
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+46.15%
+
+-
+
+46.15%
+
+V. Holding, Subsidiary and Associate Companies (including joint ventures)
+21
+
+Names of holding / subsidiary / associate companies / joint ventures
+
+Sr.
+
+Name of the holding /
+
+Indicate whether
+
+% of shares
+
+Does the entity indicated at column A,
+
+No
+
+subsidiary / associate
+
+holding/ Subsidiary/
+
+held by
+
+participate in the Business Responsibility
+
+companies / joint
+
+Associate/ Joint
+
+listed
+
+initiatives of the listed entity? (Yes/No)
+
+ventures (A)
+
+Venture
+
+entity
+
+Nil
+
+NA
+
+NA
+
+NA
+
+VI. CSR Details
+22
+
+(i) Whether CSR is applicable as per section 135 of Companies Act, 2013: (Yes/No)
+
+Yes
+
+(ii) Turnover (Rs. In Cr.)
+
+453.45
+
+(iii) Net worth (Rs. In Cr.)
+
+1167.07
+VII. Transparency and Disclosures Compliances
+
+23
+
+Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on
+Responsible Business Conduct:
+
+Stakeholder
+group from whom
+complaint is
+received
+
+Grievance Redressal Mechanism in Place
+(Yes/No)(If Yes, then provide web-link for
+grievance redress policy)
+
+Communities
+
+Yes. https://www.datapatternsindia.
+
+FY 2022-23
+Number of Number of
+complaints complaints
+filed during
+pending
+the year resolution at
+close of the
+year
+
+FY2021-22
+Remarks
+
+Number of
+complaints
+filed during
+the year
+
+Remarks
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+com/contact.php
+Investors
+
+Yes. https://www.datapatternsindia.
+
+(other than
+
+com/contact.php
+
+shareholders)
+Shareholders
+
+Yes. https://www.datapatternsindia.
+com/contact.php
+
+Employees
+
+Yes. Hosted on Intranet of the
+
+and workers
+
+Company
+
+Customers
+
+Yes. https://www.datapatternsindia.
+com/contactus/customerservice.php
+
+Value chain
+
+Yes. Covered as part of their
+
+partners
+
+engagement documents
+
+Other (please
+
+NA
+
+specify)
+
+80
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+Overview of the entity’s material responsible business conduct issues
+
+Sr.
+
+Material issue
+
+Indicate
+
+Rationale for
+
+In case of risk, approach
+
+Financial implications
+
+No.
+
+identified
+
+whether
+
+identifying
+
+to adapt or mitigate
+
+of the risk or
+
+the risk /
+
+opportunity (Indicate
+
+opportunity
+
+positive or negative
+
+(R/O)
+1
+
+Stack
+
+Risk
+
+implications)
+Air Pollution
+
+Emission
+
+Effective maintenance /
+
+Negative
+
+monitoring of emission
+and control its limits
+
+2
+
+Use of Lead
+
+Risk
+
+Depletion of
+
+Optimum use and
+
+Positive
+
+resources &
+
+monitoring consumption
+
+Respiratory
+
+& Use of PPE
+
+Generation
+
+Risk
+
+Ill effect due to
+
+Formal storage and
+
+hazardous waste
+
+disposal methods
+
+Exposure
+
+Restrict through access
+
+agency entry
+
+to electrical
+
+control
+
+to restricted
+
+hazards
+
+of hazardous
+
+FINANCIAL SECTION
+
+Issues
+3
+
+Negative
+
+waste
+4
+
+External
+
+Risk
+
+Negative
+
+area
+
+SECTION B - MANAGEMENT AND PROCESS DISCLOSURE
+Sr.
+
+Policy and Management Process
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+Whether your entity’s policy/policies cover each principle
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+No
+1.a
+
+and its core elements of the NGRBCs. (Yes/No)
+1.b
+
+Has the policy been approved by the Board? (Yes/No)1
+
+Yes
+
+1.c
+
+Web Link of the Policies, if available
+
+Wherever mandated by the applicable laws, rules and
+regulations, the policies have been uploaded in the website
+of the Company at https://www.datapatternsindia.com/
+investors/policies.php . All other policies are available in
+the intranet of the Company.
+
+2
+
+Whether the entity has translated the policy into
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+procedures. (Yes / No)
+3
+
+Do the enlisted policies extend to your value chain
+partners? (Yes/No)
+
+2
+
+4
+
+Name of the national and international codes/
+
+The Policies of the Company are framed in line with the
+
+certifications/labels/ standards (e.g. Forest Stewardship
+
+following certifications as applicable:
+
+Council, Fairtrade, Rainforest Alliance, Trustea) standards ISO 14001:2015 - Environmental Management Systems
+(e.g. SA 8000, OHSAS, ISO, BIS) adopted by your entity
+ISO 45001: 2018- Occupational Health & Safety
+and mapped to each principle.
+
+Management Systems
+ISO 9000:2015 - Quality management systems
+AS 9100D: Quality Management System
+
+5
+
+Specific commitments, goals and targets set by the entity Please refer to letter to shareholders from Ms. Rekha
+with defined timelines, if any.
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+STATUTORY REPORTS
+
+risk or
+opportunity
+
+CORPORATE OVERVIEW
+
+24
+
+Murthy Rangarajan, Whole-time Director at Page 10
+
+81
+
+
+Sr.
+
+Policy and Management Process
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+No
+6
+
+Performance of the entity against the specific
+commitments, goals and targets along-with reasons in
+case the same are not met.
+
+Nil
+
+Note: 1 Wherever mandated by the applicable laws, rules and regulations, the policies have been approved by the Board. In
+other cases, the policy is approved by Management of the Company
+2
+
+Sr.
+No
+
+The Policies governing external persons were extended to Value Chain Partners as applicable
+Governance, leadership and oversight
+
+Details
+
+7
+
+Statement by director responsible for the business Please refer to letter to Shareholders from
+responsibility report, highlighting ESG related challenges, Ms. Rekha Murthy Rangarajan, Whole-time Director at
+targets and achievements (listed entity has flexibility Page 10
+regarding the placement of this disclosure)
+
+8
+
+Details of the highest authority responsible for Ms. Rekha Murthy Rangarajan,
+implementation and oversight of the Business Whole-time Director
+Responsibility policy (ies).
+
+9
+
+Does the entity have a specified Committee of the Board/ Yes. The Director responsible for decision making on
+Director responsible for decision making on sustainability susbtinability related issues:
+related issues? (Yes / No). If yes, provide details.
+Ms. Rekha Murthy Rangarajan,
+Whole-time Director
+
+10.
+
+Details of Review of NGRBCs by the Company:
+Subject of review
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Performance against above policies and follow up action
+Indicate whether review was undertaken by Director /
+Committee of the Board/ Any other Committee
+Frequency (Annually/ Half yearly/ Quarterly/ Any other –
+please specify)
+
+Annual
+
+Compliance with statutory requirements of relevance to the
+principles, and, rectification of any non-compliances
+Indicate whether review was undertaken by Director /
+Committee of the Board/ Any other Committee
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Frequency (Annually/ Half yearly/ Quarterly/ Any other –
+please specify)
+11
+
+Yes
+Annual
+
+Has the entity carried out independent assessment/ While the Company has not carried out an independent
+evaluation of the working of its policies by an external audit of the policies, the policies are periodically
+agency? (Yes/No). If yes, provide name of the agency.
+reviewed as part of various management systems by
+the respective certification bodies auditors (EHS, ISO,
+AS, ISMS) and Internal Auditors. The policies relating to
+statutory compliances are reviewed by Internal Auditors,
+Statutory Auditors and Secretarial Auditors.
+
+12. If answer to question (1) above is “No” i.e. not all Principles are covered by a policy, reasons to be stated:
+Questions
+
+P1
+
+P2
+
+P3
+
+P4
+
+P5
+
+P6
+
+P7
+
+P8
+
+P9
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+It is planned to be done in the next financial year (Yes/No)
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+Any other reason (please specify)
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+NA
+
+The entity does not consider the Principles material to its
+business (Yes/No)
+The entity is not at a stage where it is in a position to formulate
+and implement the policies on specified principles (Yes/No)
+The entity does not have the financial or/human and technical
+resources available for the task (Yes/No)
+
+82
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+CORPORATE OVERVIEW
+
+PRINCIPLE 1
+Businesses should conduct and govern themselves with integrity,
+and in a manner that is Ethical, Transparent and Accountable
+1.
+
+Percentage coverage by training and awareness programs on any of the Principles during the financial year:
+Total number
+
+Topics / principles covered
+
+% age of persons in
+
+of training and
+
+under the training and its
+
+respective category covered
+
+awareness
+
+impact
+
+by the awareness programs
+
+programs held
+Board of Directors
+
+During the year, the Board and KMPs were engaged
+
+100%
+
+Key Managerial Personnel
+
+in various updates pertaining to business, regulatory,
+
+100%
+
+STATUTORY REPORTS
+
+Segment
+
+safety, ESG matters, etc. These topics provided
+insights on the said Principles.
+15
+
+BoD and KMPs
+
+Ethics, Human Rights, Skill
+
+27%
+
+Upgradation and Health and
+Safety
+
+Workers
+
+-
+
+NA
+
+Nil
+
+2.	Details of fines / penalties /punishment/ award/ compounding fees/ settlement amount paid in proceedings (by the
+entity or by directors / KMPs) with regulators/ law enforcement agencies/ judicial institutions, in the financial year, in
+the following format (Note: the entity shall make disclosures on the basis of materiality as specified in Regulation 30
+of SEBI (Listing Obligations and Disclosure Obligations) Regulations, 2015 and as disclosed on the entity’s website):
+Monetary
+Particulars
+
+NGRBC
+
+Name of the regulatory/
+
+Amount
+
+Brief of
+
+Has an appeal been
+
+Principle
+
+enforcement agencies/
+
+(In INR)
+
+the Case
+
+preferred? (Yes/No)
+
+judicial institutions
+Penalty/ Fine
+
+NA
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Settlement
+
+NA
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Compounding fee
+
+NA
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Particulars
+
+NGRBC
+
+Name of the regulatory/ enforcement
+
+Brief of
+
+Has an appeal been
+
+Principle
+
+agencies/ judicial institutions
+
+the Case
+
+preferred? (Yes/No)
+
+Imprisonment
+
+NA
+
+Nil
+
+Nil
+
+Nil
+
+Punishment
+
+NA
+
+Nil
+
+Nil
+
+Nil
+
+Non-Monetary
+
+3.	Of the instances disclosed in Question 2 above, details of the Appeal/ Revision preferred in cases where monetary or
+non-monetary action has been appealed.
+Case Details
+
+Name of the regulatory/ enforcement agencies/ judicial institutions
+
+Nil
+
+Nil
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+83
+
+FINANCIAL SECTION
+
+Employees other than
+
+
+4	Does the entity have an anti-corruption or anti-bribery policy? If yes, provide details in brief and if available, provide
+a web-link to the policy.
+	Yes. The Anti-corruption or anti-bribery is covered as part of the Business conduct policy of the Company. The Company
+is committed to doing business ethically and believes that bribery and other corrupt practices are wrong and totally
+unacceptable. All employees and associated persons are prohibited from offering, providing, authorizing, requesting or
+receiving a bribe or anything that may be construed as a bribe. This includes compliance with all laws, domestic and
+foreign, prohibiting improper payments, gifts or inducements of any kind to and received from any person, including
+officials in the private or public sector, customers and suppliers. The Business Conduct Policy is hosted in the intranet
+of the Company.
+5.	Number of Directors / KMPs / employees / workers against whom disciplinary action was taken by any law
+enforcement agency for the charges of bribery / corruption:
+Particulars
+
+FY 2022-23
+
+FY 2021-22
+
+Directors
+
+Nil
+
+Nil
+
+KMPs
+
+Nil
+
+Nil
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+Nil
+
+Nil
+
+6.
+
+Details of complaints with regard to conflict of interest:
+Particulars
+
+FY 2022-23
+Number
+
+Number of complaints received in
+
+FY 2021-22
+
+Remarks
+
+Number
+
+Remarks
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+Nil
+
+relation to issues of Conflict of Interest
+of the Directors
+Number of complaints received in
+relation to issues of Conflict of Interest
+of the KMPs
+7	Provide details of any corrective action taken or underway on issues related to fines / penalties / action taken by
+regulators/ law enforcement agencies/ judicial institutions, on cases of corruption and conflicts of interest.
+Not Applicable
+
+PRINCIPLE 2
+Businesses should provide goods and services in a manner that is sustainable and safe
+1.	Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental
+and social impacts of product and processes to total R&D and capex investments made by the entity, respectively.
+Current Financial
+
+Previous Financial
+
+Details of improvements in environmental
+
+Year
+
+Year
+
+and social impacts
+
+R&D
+
+-
+
+-
+
+Nil
+
+Capex
+
+2.88%
+
+0.32%
+
+Refer conservation of energy section of Directors’ Report
+
+2.a Does the entity have procedures in place for sustainable sourcing? (Yes/No)
+Yes
+2.b If yes, what percentage of inputs were sourced sustainably?
+	100%. The inputs are sourced in accordance with ISO 14001 Environmental Management System and ISO 45001
+Occupational Health and Safety Management System
+
+84
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+for (a) Plastics (including packaging) (b) E-waste (c) Hazardous waste and (d) other waste.
+Reusing:
+
+CORPORATE OVERVIEW
+
+3	Describe the processes in place to safely reclaim your products for reusing, recycling and disposing at the end of life,
+
+a.	Corrosion Identified components (due to aging) to be used after Tinning process based on the advice from Technical
+
+b.	Refurbished Inventory (Components removed from our product at various stage with no defect recommended by
+technical experts for further usage) is being maintained separately and issued for internal testing / assessment .
+Disposal:
+a.	Periodic verification and assessment of the inventory is carried out and materials nearing expiry date are removed
+
+STATUTORY REPORTS
+
+experts.
+
+from stock and disposed through an approved process for the disposal of scarp.
+
+norms, supported with Destruction certificate
+c.	General wastes Like Carton Boxes / Iron / Aluminum and other wastes are disposed off at regular Intervals.
+d.	For Hazardous and e-waste : Agreement is being signed with the eligible vendors on yearly basis in Compliance to
+ISO 14001 Environmental Management System & ISO 45001 Occupational Health and Safety Management System
+4	Whether Extended Producer Responsibility (EPR) is applicable to the entity’s activities (Yes / No). If yes, whether the
+waste collection plan is in line with the Extended Producer Responsibility (EPR) plan submitted to Pollution Control
+Boards? If not, provide steps taken to address the same.
+	No. The Company do not produce or import any plastic packagings items. The Company design and manufactures few
+specialised defence products. There is no specific plastic, electrical and electronic product manufactured where EPR is
+applicable under E-Waste Management. However, the Company is evaluating implementation of EPR for certain areas
+of business. The same will be reviewed and implemented, if required.
+
+PRINCIPLE 3
+Businesses should respect and promote the well-being of all employees, including those in their value chains
+1.a Details of measures for the well-being of employees:
+Category 1.a
+
+% of employees covered by
+Total
+
+Health insurance
+
+(A)
+
+Accident
+
+Maternity
+
+Paternity
+
+Day Care
+
+insurance
+
+benefits
+
+Benefits
+
+facilities
+
+Number
+
+%
+
+Number
+
+%
+
+Number
+
+%
+
+Number
+
+%
+
+Number
+
+%
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+Permanent Employees
+Male
+
+737
+
+737
+
+100.00%
+
+737
+
+100.00%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Female
+
+89
+
+89
+
+100.00%
+
+89
+
+100.00%
+
+89
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+826
+
+826
+
+100.00%
+
+826
+
+100.00%
+
+89
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+Other than Permanent Employees
+Male
+
+92
+
+92
+
+100.00%
+
+92
+
+100.00%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Female
+
+29
+
+29
+
+100.00%
+
+29
+
+100.00%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+121
+
+121
+
+100.00%
+
+121
+
+100.00%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+85
+
+FINANCIAL SECTION
+
+b.	E-Waste items are disposed off yearly twice to Authorized Vendors (Approved by Pollution Control Board) as per EHS
+
+
+1.b Details of measures for the well-being of workers:
+Category 1.b
+
+% of workers covered by
+Total
+
+Health insurance
+
+(A)
+
+Accident
+
+Maternity
+
+Paternity
+
+Day Care
+
+insurance
+
+benefits
+
+Benefits
+
+facilities
+
+Number
+
+%
+
+Number
+
+%
+
+Number
+
+%
+
+Number
+
+%
+
+Number
+
+%
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+(B)
+
+(B / A)
+
+Permanent Workers
+Male
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Female
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Male
+
+17
+
+17
+
+100%
+
+17
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Female
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+17
+
+17
+
+100%
+
+17
+
+100%
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Other than Permanent Workers
+
+2
+
+Details of retirement benefits, for Current FY and Previous Financial Year
+Benefits
+
+FY 2022-23
+
+FY 2021-22
+
+No. of
+
+No. of workers
+
+Deducted and
+
+No. of
+
+No. of workers
+
+Deducted and
+
+employees
+
+covered as
+
+deposited with
+
+employees
+
+covered as
+
+deposited with
+
+covered as
+
+a % of total
+
+the authority
+
+covered as
+
+a % of total
+
+the authority
+
+a % of total
+
+workers
+
+(Y/N/N.A.)
+
+a % of total
+
+workers
+
+(Y/N/N.A.)
+
+employees
+
+employees
+
+PF
+
+85.32%
+
+-
+
+Y
+
+88.95%
+
+11.76%
+
+Y
+
+Gratuity
+
+87.22%
+
+-
+
+Y
+
+91.16%
+
+11.76%
+
+Y
+
+ESI
+
+5.81%
+
+-
+
+Y
+
+16.02%
+
+11.76%
+
+Y
+
+3	Accessibility of workplaces - Are the premises / offices of the entity accessible to differently abled employees and
+workers, as per the requirements of the Rights of Persons with Disabilities Act, 2016? If not, whether any steps are
+being taken by the entity in this regard.
+	Yes. The Company has necessary infrastructure in place to make the workplaces accessible to differently abled
+employees, workers and visitors. Such infrastructural arrangements include without limitation, easily accessible sites
+and building entrances, easily operated doors, sufficient illuminated wide corridors etc.,
+4	Does the entity have an equal opportunity policy as per the Rights of Persons with Disabilities Act, 2016? If so,
+provide a web-link to the policy.
+	Yes. The equal opportunity policy forms part of the Business Conduct Policy and the same is hosted on the intranet of
+the Company.
+5
+
+Return to work and Retention rates of permanent employees and workers that took parental leave.
+Gender
+
+Permanent Employees
+
+Permanent Workers
+
+Return to work rate
+
+Retention Rate
+
+Return to work rate
+
+Retention Rate
+
+Male
+
+NA
+
+NA
+
+NA
+
+NA
+
+Female
+
+100%
+
+NA
+
+NA
+
+NA
+
+Total
+
+100%
+
+-
+
+-
+
+-
+
+86
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+worker? If yes, give details of the mechanism in brief.
+Category
+
+Yes/No (If Yes, then give details of the mechanism in brief)
+Yes
+
+Other than Permanent Workers
+
+Yes
+
+Permanent Employees
+
+Yes
+
+Other than Permanent Employees
+
+Yes
+
+	The Company has Grievance Handling Policy in place, wherein the employees and workers can send in their grievances
+
+STATUTORY REPORTS
+
+Permanent Workers
+
+CORPORATE OVERVIEW
+
+6	Is there a mechanism available to receive and redress grievances for the following categories of employees and
+
+to the dedicated e-mail being used for this purpose. The same is reviewed by the Whole-Time Director on periodic basis
+as per the policy. The Grievance will be address as per the process laid down in the policy.
+Membership of employees and worker in association(s) or Unions recognised by the listed entity:
+Category
+
+FY 2022-23
+Total
+
+FY 2021-22
+
+No. of employees /
+
+%
+(B/A)
+
+Total
+
+No. of employees /
+
+%
+(D/C)
+
+employees
+
+workers in respective
+
+employees
+
+workers in respective
+
+/ workers in
+
+category, who are part
+
+/ workers in
+
+category, who are part
+
+respective
+
+of association(s) or
+
+respective
+
+of association(s) or
+
+category
+
+Union
+
+category
+
+Union
+
+(A)
+
+(B)
+
+(C)
+
+(D)
+
+Permanent Employees
+Male
+
+737
+
+-
+
+-
+
+587
+
+-
+
+-
+
+Female
+
+89
+
+-
+
+-
+
+73
+
+-
+
+-
+
+Total
+
+826
+
+-
+
+-
+
+660
+
+-
+
+-
+
+Permanent Workers
+Male
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+Female
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+8
+
+Details of training given to employees and workers:
+Category
+
+FY 2022-23
+Total (A)
+
+On Health and safety
+
+FY 2021-22
+On Skill upgradation
+
+Total (E)
+
+On Health and safety
+
+measures
+No (B)
+
+On Skill upgradation
+
+measures
+
+% (B/A)
+
+No (C)
+
+% (C/A)
+
+No (D)
+
+% (E/D)
+
+No (F)
+
+% (F/D)
+
+Permanent Employees
+Male
+
+737
+
+144
+
+19.54%
+
+212
+
+29%
+
+587
+
+101
+
+17.21%
+
+627
+
+107%
+
+Female
+
+89
+
+23
+
+25.84%
+
+14
+
+16%
+
+73
+
+17
+
+23.29%
+
+120
+
+164%
+
+Total
+
+826
+
+167
+
+20.22%
+
+226
+
+27%
+
+660
+
+118
+
+17.88%
+
+747
+
+113%
+
+Male
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+-
+
+-
+
+Female
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+-
+
+-
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+-
+
+-
+
+Permanent Workers
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+87
+
+FINANCIAL SECTION
+
+7
+
+
+9
+
+Details of performance and career development reviews of employees and worker:
+Category
+
+FY 2022-23
+Total
+
+No.
+
+(A)
+
+(B)
+
+FY 2021-22
+% (B/A)
+
+Total
+
+No.
+
+(C)
+
+(D)
+
+% (D/C)
+
+Permanent Employees
+Male
+
+737
+
+321
+
+44%
+
+587
+
+289
+
+49%
+
+Female
+
+89
+
+26
+
+29%
+
+73
+
+28
+
+38%
+
+Total
+
+826
+
+347
+
+42%
+
+660
+
+317
+
+48%
+
+Permanent Workers
+Male
+
+-
+
+-
+
+-
+
+2
+
+2
+
+100%
+
+Female
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+10
+
+Health and safety management system
+a. 
+Whether an occupational health and safety management system has been implemented by the entity?
+(Yes/ No). If yes, the coverage such system?
+
+		Yes, occupational health and safety management system has been implemented by the entity as an intergrated
+management system combining both ISO 14001 & 45001 (EHS). It covers the entire operations covering the
+manufacturing facilities and offices. The management systems have been implemented in accordance with these
+Standards. EHS Management System defines the mandatory requirements for the systematic management and
+execution within the organisation. The Company’s Integrated EHS Management System is accredited by international
+certification bodies.						
+b.	What are the processes used to identify work-related hazards and assess risks on a routine and non-routine
+basis by the entity?
+		The Company has a procedure in place to establish, implement & maintain a documented procedure for ongoing
+identification of the hazards, assessment of risks, and the implementation of necessary control measure
+		The procedure is based on six step risk assessment:
+		
+
+• Classify Work Activities
+
+		
+
+• Identify Hazards
+
+		
+
+• Determine Risks
+
+		
+
+• Decide if Risk is Tolerable
+
+		
+
+• Prepare Risk Control Action Plan
+
+		
+
+• Review adequacy of action plan
+
+		
+
+and the same is the key driver for controlling the hazardous risk.
+
+		All relevant stakeholders and EHS team members are involved in risk assessments and the risk management
+process, Risk Assessments & Safe Work Method Statement are developed and approved prior to starting any work
+activity. All identified risks and risk mitigation plans are documented, approved and communicated to all relevant
+parties involved in the activity. This is periodically audited by the trained internal auditors and by acrreditation bodies.
+c.	Whether you have processes for workers to report the work related hazards and to remove themselves from such
+risks. (Y/N)
+		Yes
+d.	Do the employees/ worker of the entity have access to non-occupational medical and healthcare services?
+(Yes/ No)
+		Yes.
+
+88
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+CORPORATE OVERVIEW
+
+11. Details of safety related incidents, in the following format:
+Safety Incident/Number
+
+Category
+
+Lost Time Injury Frequency Rate (LTIFR)
+(per one million-person hours worked)
+
+No. of fatalities
+
+High consequence work-related injury or illhealth (excluding fatalities)
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+Nil
+
+Nil
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+Nil
+
+Nil
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+Nil
+
+Nil
+
+Employees
+
+Nil
+
+Nil
+
+Workers
+
+Nil
+
+Nil
+
+FINANCIAL SECTION
+
+12
+
+FY 2021-22
+
+STATUTORY REPORTS
+
+Total recordable work-related injuries
+
+FY 2022-23
+
+Describe the measures taken by the entity to ensure a safe and healthy work place.
+
+	As a part of the EHS Intergrated Management system, the safe and healthy work place is ensured through periodic
+reviews through:
+a) Internal Audit
+b) External audit by acrredition bodies
+c) Reivew of risks and objectives in the management reviews
+d) Incident Management Process
+e) Near miss management process
+	The Company also has a Safety Committee in place, which is represented by management and worker, wherein the
+workers gets an opportunity to express their safety related concerns.
+13
+
+Number of Complaints on the following made by employees and workers:
+Category
+
+FY 2022-23
+Filed during
+
+Pending resolution
+
+the year
+
+at the end of year
+
+Working conditions
+
+Nil
+
+Nil
+
+Health and Safety
+
+Nil
+
+Nil
+
+14
+
+FY 2021-22
+Remarks Filed during
+
+Pending resolution
+
+Remarks
+
+the year
+
+at the end of year
+
+-
+
+Nil
+
+Nil
+
+-
+
+-
+
+Nil
+
+Nil
+
+-
+
+Assessments for the year
+Category
+
+% of your plants and offices that were assessed
+(by entity or statutory authorities or third parties)
+
+Health and safety practices
+
+100%
+
+Working Conditions
+
+100%
+
+15	Provide details of any corrective action taken or underway to address safety-related incidents (if any) and on
+significant risks / concerns arising from assessments of health & safety practices and working conditions.
+NA
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+89
+
+
+PRINCIPLE 4
+Businesses should respect the interests of and be responsive to all its stakeholders
+1
+
+Describe the processes for identifying key stakeholder groups of the entity.
+
+	Our stakeholder groups are those which are directly or indirectly impacted by the Company or can impact our value
+creation in the short, medium or long term. We believe in building mutual trust-based relationship with our stakeholders
+and understanding their priorities in creating shared value. In line with its business model, the Company has identified
+stakeholders group.
+2	List of stakeholder groups identified as key for your entity and the frequency of engagement with each stakeholder
+group.
+Stakeholder
+Group
+
+Customers
+
+Whether
+identified as
+Vulnerable &
+Marginalized
+Group (Yes/No)
+No
+
+Channels of communication
+(Email, SMS, Newspaper,
+Pamphlets, Advertisement,
+Community Meetings, Notice
+Board, Website), Other
+
+Frequency of
+engagement
+(Annually/ Half
+yearly/ Quarterly
+/ others – please
+specify)
+
+Email, Website, Letters,
+
+Half Yearly
+
+meeting and Telephone
+
+Purpose and scope of
+engagement including
+key topics and concerns
+raised during such
+engagement
+Quality, price, & delivery
+of products and services,
+proper communication
+
+End users
+
+No
+
+Email, Website, Letters,
+
+As and when
+
+Product performance /
+
+meeting and Telephone
+
+required
+
+ease of use / reliability /
+safety / maintainability
+
+Employees
+
+No
+
+Email, Website, Letters,
+
+As and when
+
+meeting, Notice Board,
+
+required
+
+Intranet and Telephone
+
+Good work environment/
+job security / health /
+safety / training / Career
+path, recognition and
+reward
+
+Management
+
+No
+
+Email, Website, meeting,
+
+As and when
+
+Growth in sales &
+
+Intranet and Telephone
+
+required
+
+profitability / efficiency
+& effectiveness of
+operations
+
+Leadership/share
+
+No
+
+holders
+
+Email, Website, Newspaper,
+
+As and when
+
+Profitability / return on
+
+Letters, meeting, Intranet and
+
+required
+
+investment / growth
+
+Telephone
+
+in market value of
+organization
+
+External providers
+of product and
+
+No (Except for
+
+Email, Website, meeting,
+
+As and when
+
+MSME)
+
+Letters, and Telephone
+
+required
+
+Prompt payment,
+Increase scope and
+
+services (service
+
+volume of purchases/
+
+providers /
+
+long-term contractual
+
+transporters)
+
+arrangements /
+information on future
+requirements.
+
+Legal authorities
+(govt.)
+
+No
+
+Email, Website, meeting,
+
+As and when
+
+Letters and Telephone
+
+required
+
+Compliance with
+applicable requirements
+and industry standards /
+submission of reports.
+
+90
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+
+Channels of communication
+(Email, SMS, Newspaper,
+Pamphlets, Advertisement,
+Community Meetings, Notice
+Board, Website), Other
+
+Frequency of
+engagement
+(Annually/ Half
+yearly/ Quarterly
+/ others – please
+specify)
+
+Purpose and scope of
+engagement including
+key topics and concerns
+raised during such
+engagement
+
+No
+
+Email, Website, meeting,
+
+As and when
+
+Environmental protection
+
+Letters and Telephone
+
+required
+
+/ Ethical behavior /
+
+Government &
+community
+
+growth in business
+and taxes to build
+infrastructure to support
+
+STATUTORY REPORTS
+
+Whether
+identified as
+Vulnerable &
+Marginalized
+Group (Yes/No)
+
+CORPORATE OVERVIEW
+
+Stakeholder
+Group
+
+community services,
+activities and institutions.
+No
+
+Neighbors
+
+Yes
+
+Email, Website, meeting,
+
+As and when
+
+Good financial
+
+Letters and Telephone
+
+required
+
+performance
+
+Email, Website, meeting,
+
+As and when
+
+No complaints relating
+
+Notice Board and Telephone
+
+required
+
+to: noise, parking, health
+and safety, pollution,
+waste, employment
+
+PRINCIPLE 5
+Businesses should respect and promote human rights
+1.	Employees and workers who have been provided training on human rights issues and policy(ies) of the entity, in the
+following format:
+Category
+
+FY 2022-23
+
+FY 2021-22
+
+Total
+
+No. of employees /
+
+(A)
+
+workers covered (B)
+
+% (B/A)
+
+Total
+
+No. of employees /
+
+(C)
+
+workers covered (D)
+
+% (D/C)
+
+Employees
+Male
+
+737
+
+101
+
+13.70%
+
+587
+
+101
+
+17.21%
+
+Female
+
+89
+
+17
+
+19.10%
+
+73
+
+7
+
+9.59%
+
+Total
+
+826
+
+118
+
+14.29%
+
+660
+
+108
+
+16.36%
+
+Workers
+Male
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+Female
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Total
+
+-
+
+-
+
+-
+
+2
+
+-
+
+-
+
+Data Patterns (India) Limited | Annual Report 2022-23
+(Formerly known as Indus Teqsite Private limited)
+
+91
+
+FINANCIAL SECTION
+
+Bank / finance
+
+

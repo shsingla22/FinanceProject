@@ -1,0 +1,2087 @@
+October 31, 2022
+BSE Limited
+
+The National Stock Exchange of India Limited
+
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Mumbai-400001
+
+Exchange Plaza, C-1, Block – G, Bandra Kurla Complex,
+Bandra (E), Mumbai-400051
+
+Ref: Indus Towers Limited (534816 / INDUSTOWER)
+Sub: Revised quarterly report on the results of Indus Towers Limited (“the Company”) for the second
+quarter (Q2) and half year ended September 30, 2022
+Dear Sir/ Madam,
+On October 27, 2022, the Company had published and submitted to the Stock Exchanges its quarterly report
+w.r.t. the results for the second quarter and half year ended September 30, 2022. This is regarding the paragraph
+‘Govt stake in VIL’ under ‘Section 5 – Management Discussion and Analysis’ on page number 14 of the said
+report. Since the Company is not required to make any disclosures on this matter, the Company is hereby
+correcting the aforesaid quarterly report by deleting the aforesaid paragraph titled ‘Govt stake in VIL’ which
+was incorporated erroneously.
+The updated quarterly report is submitted for your record.
+Thanking you,
+Yours faithfully,
+For Indus Towers Limited
+(formerly Bharti Infratel Limited)
+
+SAMRIDHI RODHE
+2022.10.31 23:24:50 +05'30'
+Samridhi Rodhe
+Company Secretary
+
+Indus Towers Limited
+(formerly Bharti lnfratel Limited)
+Registered & Corporate Office: Building No. 10, Tower A, 4th Floor, DLF Cyber City, Gurugram-122002, Haryana I Tel: +91 -124-4296766 Fax: +91124 4289333
+CIN: L64201HR2006PLC073821 I Email: compliance.officer@industowers.com I www.industowers.com
+
+
+Quarterly report on the results for the second quarter and half year ended September 30, 2022
+Indus Towers Limited
+(Formerly Bharti Infratel Limited)
+Building No. 10, Tower A, 4th Floor, DLF Cyber City, Gurugram, Haryana – 122002
+
+October 27, 2022
+The financial statements included in this quarterly report fairly present in all material respects the financial position, results of operations,
+cash flow of the Company as of and for the periods presented in this report.
+
+
+Supplemental Disclosures
+Safe Harbor: - Some information in this report may contain
+forward-looking statements. We have based these forwardlooking statements on our current beliefs, expectations and
+intentions as to facts, actions and events that will or may occur
+in the future. Such statements generally are identified by
+forward-looking words such as “believe,” “plan,” “anticipate,”
+“continue,” “estimate,” “expect,” “may,” “will” or other similar
+words.
+
+Use of Certain Non GAAP measures: - This result
+announcement contains certain information on the Company’s
+results of operations and cash flows that have been derived
+from amounts calculated in accordance with Indian Accounting
+Standards (IND AS) i.e. Non-GAAP measures. They should not
+be viewed in isolation as alternatives to the equivalent IND AS
+measures and should be read in conjunction with the equivalent
+IND AS measures.
+
+A forward-looking statement may include a statement of the
+assumptions or basis underlying the forward-looking statement.
+We have chosen these assumptions or basis in good faith, and
+we believe that they are reasonable in all material respects.
+However, we caution you that forward-looking statements and
+assumed facts or bases almost always vary from actual results,
+and the differences between the results implied by the forwardlooking statements and assumed facts or bases and actual
+results can be material, depending on the circumstances. You
+should also keep in mind that any forward-looking statement
+made by us in this report or elsewhere speaks only as of the
+date on which we made it. New risks and uncertainties come up
+from time to time, and it is impossible for us to predict these
+events or how they may affect us. We have no duty to, and do
+not intend to, update or revise the forward-looking statements in
+this report after the date hereof. In light of these risks and
+uncertainties, any forward-looking statement made in this report
+or elsewhere may or may not occur and has to be understood
+and read along with this supplemental disclosure.
+
+Further, disclosures are also provided under “Use of Non –
+GAAP financial information” on page 25
+
+General Risk: - Investment in equity and equity related
+securities involves a degree of risk and investors should not
+invest any funds in this Company without necessary diligence
+and relying on their own examination of Indus Towers Limited;
+along with the equity investment risk which doesn't guarantee
+capital protection.
+
+Others: In this report, the term “Indus Towers” or “Indus” or “the
+Company” refers to Indus Towers Limited (formerly Bharti
+Infratel Limited).
+With effect from January 2015, Indus Towers Employees
+Welfare Trust (formerly Bharti Infratel Employees Welfare Trust)
+(incorporated for allotment of shares to employees as part of
+Employee Stock Option Plan) has been included as part of the
+Company. With effect from September 2015, Smartx Services
+Ltd. (incorporated on September 21, 2015 as a wholly owned
+subsidiary) has been included as a part of the Company.
+Disclaimer: - This communication does not constitute an offer
+of securities for sale in the United States. Securities may not be
+sold in the United States absent registration or an exemption
+from registration under the U.S. Securities Act of 1933, as
+amended. Any public offering of securities to be made in the
+United States will be made by means of a prospectus and will
+contain detailed information about the Company and its
+management, as well as financial statements.
+
+
+TABLE OF CONTENTS
+Section A
+
+Consolidated Results
+
+4
+
+Section 1
+
+Indus Towers – Performance at a glance
+
+5
+
+Section 2
+
+An Overview
+
+6
+
+Section 3
+
+Financial Highlights
+
+3.1
+
+Summarised Statement of Operations
+
+11
+
+3.2
+
+Summarised Statement of Balance Sheet
+
+11
+
+Section 4
+
+Operating Highlights
+
+12
+
+Section 5
+
+Management Discussion & Analysis
+
+5.1
+
+Key Industry Developments
+
+13
+
+5.2
+
+Key Company Developments
+
+14
+
+5.3
+
+Results of Operations
+
+16
+
+5.4
+
+Three Line Graph
+
+17
+
+Section 6
+
+Stock Market Highlights
+
+18
+
+Section 7
+
+Detailed Financial and Related Information
+
+20
+
+Section 8
+
+Trends & Ratios
+
+27
+
+Section B
+
+Standalone and Consolidated IND AS Financial Statements
+
+33
+
+Section 9
+
+Financial Highlights
+
+34
+
+Section C
+
+Key Accounting Policies and Glossary
+
+36
+
+Section 10
+
+Basis of Preparation and Key Accounting Policies as per IND AS
+
+37
+
+Section 11
+
+Glossary
+
+56
+
+Page 3 of 60
+
+
+Section A
+Consolidated Results
+
+The Company has adopted Indian Accounting Standards (IND AS) w.e.f. April 1, 2016
+with transition date being April 1, 2015 in accordance with the requirements under
+Section 133 of the Companies Act, 2013. Accordingly, the consolidated financial
+statements under IND AS includes the subsidiary ‘Smartx Services Limited’ and the
+controlled trust “Indus Tower Employee Welfare Trust” (formerly Bharti Infratel
+Employees Welfare Trust) and share of Joint Venture “Erstwhile Indus Towers Limited
+(ceased to exist and merged into the company w.e.f. November 19, 2020)” on the basis
+of Equity method of consolidation.
+Section A includes Proforma unaudited consolidated financial results ('Proforma
+results') prepared assuming merger was effective from April 1, 2018 and hence,
+considered the effect of merger since then as per pooling of interest method in
+accordance with Appendix C of Ind AS 103. The consideration given to the
+shareholders, cancellation of Investment of Infratel in erstwhile Indus and recording of
+assets, liabilities and reserves at carrying value of erstwhile Indus has been considered
+in these results for all the periods presented. Hence, the results include the combined
+operation of Infratel and erstwhile Indus on line by line basis and line by line
+consolidation for its subsidiary and the controlled trust.
+
+Page 4 of 60
+
+
+Section-1
+INDUS TOWERS – PERFORMANCE AT A GLANCE 3
+Particulars
+
+Full Year Ended2
+
+UNITS
+
+Quarter Ended2
+
+2020
+
+2021 5
+
+2022
+
+Sep 2021
+
+Dec 2021
+
+Mar 2022
+
+Jun 2022
+
+Sep 2022
+
+Consolidated Operating Highlights
+Total Towers 6
+
+Nos
+
+1,69,002
+
+1,79,225
+
+1,85,447
+
+1,83,462
+
+1,84,748
+
+1,85,447
+
+1,86,474
+
+1,87,926
+
+Total Co-locations 6&7
+Average Sharing factor
+
+Nos
+
+3,11,111
+
+3,22,438
+
+3,35,791
+
+3,32,551
+
+3,35,106
+
+3,35,791
+
+3,36,382
+
+3,38,128
+
+Times
+
+1.85
+
+1.82
+
+1.80
+
+1.81
+
+1.81
+
+1.81
+
+1.81
+
+1.80
+
+Closing Sharing factor
+
+Times
+
+1.84
+
+1.80
+
+1.81
+
+1.81
+
+1.81
+
+1.81
+
+1.80
+
+1.80
+
+Sharing Revenue per Tower per month
+
+Rs
+
+78,855
+
+78,345
+
+80,467
+
+77,807
+
+79,609
+
+85,445
+
+75,688
+
+84,841
+
+Sharing Revenue per Sharing Operator per month
+
+Rs
+
+41,647
+
+42,357
+
+44,264
+
+42,807
+
+43,904
+
+47,148
+
+41,879
+
+47,093
+
+Revenue 1
+
+Rs Mn
+
+2,55,624
+
+2,56,729
+
+2,77,172
+
+68,765
+
+69,274
+
+71,163
+
+68,973
+
+79,666
+
+EBITDA1
+
+Rs Mn
+
+1,27,239
+
+1,32,575
+
+1,49,429
+
+36,405
+
+37,041
+
+40,698
+
+23,222
+
+28,124
+
+EBIT1
+Finance Cost (Net)
+
+Rs Mn
+
+73,158
+
+77,575
+
+95,755
+
+23,072
+
+23,743
+
+26,971
+
+9,226
+
+15,045
+
+Rs Mn
+
+11,953
+
+14,021
+
+14,973
+
+3,665
+
+3,793
+
+3,747
+
+3,720
+
+3,924
+
+Profit before Tax
+
+Rs Mn
+
+63,982
+
+66,537
+
+84,307
+
+20,334
+
+20,889
+
+24,314
+
+6,431
+
+11,750
+
+Financials
+
+Profit after Tax
+
+Rs Mn
+
+50,270
+
+49,751
+
+63,731
+
+15,585
+
+15,708
+
+18,285
+
+4,773
+
+8,718
+
+Capex
+
+Rs Mn
+
+31,764
+
+35,868
+
+29,287
+
+8,302
+
+7,107
+
+6,348
+
+7,601
+
+7,937
+
+-of Which Maintenance & General Corporate Capex
+
+Rs Mn
+Rs Mn
+
+7,848
+
+7,181
+
+7,987
+
+1,851
+
+2,226
+
+1,582
+
+2,274
+
+2,050
+
+70,653
+
+71,240
+
+91,620
+
+21,089
+
+22,786
+
+27,336
+
+8,069
+
+12,770
+
+Adjusted Fund From Operations(AFFO)1
+
+Rs Mn
+
+94,570
+
+99,927
+
+1,12,920
+
+27,540
+
+27,667
+
+32,102
+
+13,396
+
+18,657
+
+Free Cash Flow
+Total Capital Employed
+
+Rs Mn
+Rs Mn
+
+27,900
+
+47,952
+
+30,160
+
+4,110
+
+1,112
+
+22,320
+
+5,509
+
+(4,657)
+
+3,48,855
+
+3,51,671
+
+3,92,442
+
+3,76,839
+
+3,94,780
+
+3,92,442
+
+3,89,517
+
+4,04,554
+
+Net Debt / (Net Cash) with Lease Liabilities
+
+Rs Mn
+
+1,71,774
+
+1,92,901
+
+1,70,937
+
+1,88,818
+
+1,91,351
+
+1,70,937
+
+1,93,226
+
+1,99,805
+
+Net Debt / (Net Cash) without Lease Liabilities
+
+Rs Mn
+
+42,499
+
+58,782
+
+28,545
+
+51,823
+
+50,788
+
+28,545
+
+52,630
+
+57,295
+
+Shareholder's Equity
+
+Rs Mn
+
+1,77,081
+
+1,58,770
+
+2,21,505
+
+1,88,021
+
+2,03,429
+
+2,21,505
+
+1,96,291
+
+2,04,749
+
+EBITDA Margin1
+
+%
+
+49.8%
+
+51.6%
+
+53.9%
+
+52.9%
+
+53.5%
+
+57.2%
+
+33.7%
+
+35.3%
+
+EBIT Margin1
+
+%
+
+28.6%
+
+30.2%
+
+34.5%
+
+33.6%
+
+34.3%
+
+37.9%
+
+13.4%
+
+18.9%
+
+Net Profit Margin1
+
+%
+
+19.7%
+
+19.4%
+
+23.0%
+
+22.7%
+
+22.7%
+
+25.7%
+
+6.9%
+
+10.9%
+
+Times
+Times
+
+1.35
+10.64
+
+1.46
+9.46
+
+1.14
+9.98
+
+1.33
+9.49
+
+1.34
+9.62
+
+1.14
+9.98
+
+1.41
+9.20
+
+1.55
+8.50
+
+Return on Capital Employed Pre Tax (LTM)3
+
+%
+
+21.9%
+
+22.1%
+
+25.7%
+
+23.8%
+
+24.5%
+
+25.7%
+
+22.0%
+
+19.2%
+
+Return on Shareholder's Equity Pre Tax (LTM)3
+
+%
+
+37.6%
+
+39.6%
+
+44.34%
+
+40.9%
+
+39.3%
+
+44.3%
+
+39.0%
+
+32.3%
+
+Return on Shareholder's Equity Post tax (LTM)3
+
+%
+
+29.6%
+
+29.6%
+
+33.52%
+
+30.9%
+
+29.8%
+
+33.5%
+
+29.5%
+
+24.2%
+
+Market Capitalization 4
+
+Rs Bn
+
+431
+
+660
+
+598
+
+832
+
+669
+
+598
+
+564
+
+532
+
+Enterprise Value4
+
+Rs Bn
+
+603
+
+853
+
+769
+
+1021
+
+861
+
+769
+
+757
+
+732
+
+EV / EBITDA3&4
+
+Times
+
+4.74
+
+6.44
+
+5.15
+
+7.19
+
+6.02
+
+5.15
+
+5.51
+
+5.67
+
+EPS (Diluted)4
+
+Rs
+
+18.65
+
+18.46
+
+23.66
+
+5.79
+
+5.83
+
+6.79
+
+1.77
+
+3.24
+
+Operating Free Cash Flow 1
+
+Key Ratios
+
+Net Debt / (Net Cash) with Lease Liabilities to EBITDA (LTM)3
+Interest Coverage ratio (LTM)3
+
+Valuation Indicators
+
+Times
+8.58
+13.27
+9.39
+14.60
+11.32
+9.39
+10.36
+11.21
+PE Ratio 4
+1. Revenue, EBITDA, EBIT, Operating free cash flow and Adjusted Fund from Operations (AFFO) are excluding other income. Further, EBITDA, EBIT and Net profit
+margins have been computed on revenue excluding other income.
+2. Previous periods’ figures have been regrouped/ rearranged wherever necessary to conform to current period classifications.
+3. With the adoption of Ind AS 116 definition for Financial KPIs – ‘Operating Free Cash Flow’ and ‘Adjusted Fund From Operations’; Key Ratios – ‘Net Debt / (Net Cash)
+with Lease Liabilities to EBITDA’, ‘Interest Coverage Ratio’, ‘Return on Capital Employed Pre Tax’, ‘Return on Shareholder’s Equity Pre Tax / Post Tax’ and Valuation
+Indicators – ‘EV/EBITDA’ have been revised. Refer Section 11- Glossary for previous and revised definitions.
+4. Valuation Indicators for periods prior to quarter ending December 31, 2020 are revised based on current outstanding share capital to make the data comparable.
+5. The impact on account of alignment of accounting practices and estimates for the Company of Rs 123 million (net of tax) which has been charged to Consolidated
+Statement of Profit and Loss for the quarter ended December 31, 2020.
+6. Reporting of towers & colocations has been changed from notice basis to actual exit basis w.e.f. 1st July 2021. During the consolidation phase of the telecom industry,
+Indus had adopted a conservative approach in December 2018 of reporting exits basis notices received vis-à-vis the earlier method of reporting basis actual exits.
+Now with the stabilization in the industry and reducing trend of exits, Indus has moved back to the earlier approach of reporting churn based on actual exits to represent
+actual colocations billed. This has resulted in one-time addition of 3,630 colocations in closing base for the quarter ended September 30, 2021.
+7. Total colocations excludes Lean products, net additions thereof during the quarter aggregates to 1,535 (Previous Quarter 1,021).
+
+Page 5 of 60
+
+
+Section 2
+AN OVERVIEW
+2.1 Industry Overview
+The Indian telecommunications industry is one of the
+most competitive globally. The focus of Indian
+operators in the last ten years or so has been to
+develop
+an
+affordable
+mass
+market
+telecommunications service model which allows for
+service availability across India’s urban and rural areas
+at affordable prices. A strong focus on optimization of
+operational expenses through the outsourcing of noncore areas, process innovation, cost-to-serve
+alignment and strategic partnerships has also resulted
+in steady growth of the tower industry. It is more
+economical for operators to lease towers from tower
+companies rather than build them for captive use.
+Infrastructure sharing is effective in optimizing the
+utilization of available resources and helps to bring
+down the cost of providing telecommunications
+services. With the reduction in overall tariffs and
+restrictions placed by various local regulatory bodies
+on the installation of telecom towers, infrastructure
+sharing amongst service providers has become the
+norm in the Indian telecommunications industry in the
+last decade.
+Tower companies provide the entire range of tower
+infrastructure that
+is required by
+wireless
+telecommunications service providers to offer mobile
+telephony services to their subscribers. Tower
+infrastructure refers to equipment such as towers,
+shelters, power regulation equipment, battery banks,
+diesel generator sets (DG sets), air conditioners, fire
+extinguishers and a security cabin, required at a site
+where such towers are installed.
+Traditionally, tower companies provided two types of
+towers – Ground Based Towers (GBTs) and Roof Top
+Towers (RTTs). Space limitations on each site and
+overall limited availability of land for tower installation
+have expanded the traditional tower products to
+Ground Based Mast (GBMs) that occupy less space
+relative to GBTs and RTTs.
+Apart from the above traditional products, tower
+companies are now also providing innovative solutions
+like smart poles, microsites, fiberized connectivity,
+feather sites, small cells etc. This is keeping in mind
+the demands of technologies such as 4G currently and
+technologies such as 5G, etc. in the future. These
+newer products are expected to not only provide high
+
+coverage and capacity within a limited area, but also
+enhance aesthetic look of the city.
+There are two kinds of infrastructure that constitute a
+telecom tower:
+
+
+
+Active Infrastructure: Radio antenna, BTS/cell site,
+cables, Fibre POP’s etc. that are owned and supplied
+by telecom operators
+Tower Infrastructure: Steel tower, shelter room, DG
+set, power regulation equipment, battery bank, security
+cabin etc. that supports active infrastructure. These are
+owned by tower companies.
+Telecommunication sector is playing a pioneer role in
+fulfilling Government mission of Digital India and will
+also have an enabling role in India’s journey to Digital
+Economy and Industry 4.0. Infrastructure Providers
+(IP1) has empowered the Telecommunication Service
+Providers (TSPs) by providing affordable shareable
+passive infrastructure. The TSPs leverage the
+shareable passive infrastructure not only to quickly
+rollout out their network but also enjoyed the benefit of
+cost efficiency which enables to provide affordable
+services to consumers. In the India Digital Economy
+and Industry 4.0 enablement, it is visualized that
+Infrastructure Provider has a more contributing role to
+play. This can happen when the Infrastructure
+providers start providing active network sharing along
+with passive infrastructure. 5G network will require
+large transmission capacities and more number of sites
+as 5G network is planned in 3.6 GHz, higher band and
+millimeter wave. This will call for huge investment by
+TSPs and may become a barrier for Pan India
+deployment and affordable services. IP1 can play an
+effective role by providing shared Transport Network
+and shared RAN (Radio Access Network). This will
+facilitate TSPs to focus on the core networks and its
+core businesses and leverage operational efficiency of
+IP1 in active network sharing. BEREC (Body of
+European Regulators for Electronics Communications)
+report conveys that active sharing has the potential to
+reduce the Capex by 33-35% and Opex by 25-33%.
+IP1 can provide active network sharing and extend the
+sharing efficiency to active infrastructure as well.
+Government of India has acknowledged the critical role
+played by IP1 for the success of Telecom sector and
+intends IP1 to play an enhanced role in the times to
+come as captured in National Digital Communication
+Policy 2018 (NDCP 2018) with proper regulatory
+frame-work by Department of Telecommunication
+(DoT).
+
+Page 6 of 60
+
+
+Average specifications for these are summarized in the
+following table:
+Particulars
+
+GBT
+
+RTT
+
+GBM
+
+Space
+Requirement
+(Sq.ft)
+Height (m)
+
+2,500 4,000
+
+3001000
+
+100 500
+
+30-50
+
+6-21
+
+Occupancy
+Capacity
+(Colocations)
+
+2-4
+
+2-4
+
+2440
+1-3
+
+Smart
+Pole
+50-100
+
+Feather
+Site
+80-150
+
+12
+
+3-9
+
+1-2
+
+1-2
+
+2.2 Company Overview
+
+Smart Pole
+
+Indus Towers Limited (formerly Bharti Infratel Limited)
+is a provider of tower and related infrastructure sharing
+services.
+Indus Towers has been formed following the
+amalgamation of erstwhile Indus Towers which was
+operating in 15 telecom circles with pre-merger Bharti
+Infratel which was operating in 11 telecom circles.
+Erstwhile Indus Towers was established as a joint
+venture in 2007, originally between Bharti Airtel,
+Vodafone India and Idea Cellular. The holdings
+underwent few changes over the years and as on 30th
+September 2020, Bharti Infratel, Vodafone Group Plc
+and Vodafone Idea held shareholding interest of 42%,
+42% and 11.15% respectively in Indus. The balance
+4.85% was held by P5 Asia Holding Investments
+(Mauritius) Limited (Providence).
+Following the merger, Indus Towers is one of the
+largest tower infrastructure providers in the country and
+globally. The business of Indus Towers is to acquire,
+build, own, operate and maintain tower and related
+infrastructure. Indus provides access to their towers
+primarily to wireless telecommunications service
+providers on a shared basis, under long-term
+contracts. Indus Towers caters to all wireless
+telecommunication service providers in India.
+Indus has a nationwide presence with operations in all
+22 telecommunications Circles in India. As of
+September 30, 2022, Indus owned and operated
+187,926 towers with 338,128 co-locations with an
+average sharing factor of 1.80.
+Indus Towers has ongoing Master Services
+Agreements (MSAs) with its customers. The MSAs are
+long-term contracts which set out the terms on which
+access is provided to the Company’s towers, with all
+service providers being offered substantially the same
+terms and receiving equal treatment at towers where
+they have installed their active infrastructure. Under the
+MSAs, Indus enters into service contracts in respect of
+individual towers. The MSAs and service contracts
+govern Indus’ relationship with its customers, the
+services provided, and the applicable charges and
+incorporate annual escalation clauses in respect of the
+applicable charges. This provides stability to the
+Company’s business and provides visibility with regard
+to future revenues.
+Page 7 of 60
+
+
+Towers in the 15 specified telecommunications Circles
+that Indus operated in, (b) develop, construct or
+acquire
+any
+tower
+in
+the
+15
+specified
+telecommunications Circles that Indus Towers
+operated in and (c) directly or indirectly procure orders
+from or do business with any entity that has been a
+customer of Indus Towers during the previous two-year
+period in competition with the business of Indus in the
+15 specified telecommunications Circles that Indus
+Towers operated in. On the basis of the relationship as
+described above, pre-merger Bharti Infratel and
+erstwhile Indus Towers did not compete with each
+other in any telecommunications Circle, they did not
+have any conflicts of interest in this regard and were
+able to work closely with each other and benefit from
+the synergies generated by the nationwide coverage
+and large scale of their operations.
+
+Merger of erstwhile Indus Towers with pre-merger
+Bharti Infratel
+History of Erstwhile Indus Towers
+In order to capitalize on the opportunities for tower
+sharing in the Indian telecommunications market,
+Bharti Airtel, Vodafone India and Idea Cellular agreed
+to establish Indus Towers as an independently
+managed joint venture that provides non-discriminatory
+shared
+tower
+services
+to
+all
+wireless
+telecommunications service providers. In furtherance
+of this joint venture, the parties also agreed to
+contribute certain identified towers to Indus Towers
+and to use the services of Indus Towers in the first
+instance for any new rollout of telecommunications
+towers or co-locations in 15 telecommunications
+circles. In this context, erstwhile Indus Towers was
+incorporated in November 2007 and Bharti Airtel,
+Bharti Infratel, Vodafone India (certain of its
+subsidiaries), Idea Cellular and Idea Cellular
+Infrastructure entered into the Indus Share Holders
+Agreement (SHA) to govern their relationship with
+respect to Indus Towers and its day-to-day operations
+and the Framework Agreement, which set out among
+other things, the basis on which towers were to be
+contributed to Indus Towers by the respective parties.
+In accordance with the Framework Agreement, Bharti
+Infratel, Vodafone Group Plc and Vodafone Idea held
+a 42%, 42% and 16% shareholding interest in Indus
+Towers, respectively. During the quarter ended March
+2017, Aditya Birla Telecom transferred 4.85% of its
+stake in Indus Towers to P5 Asia Holding Investment
+(Mauritius) Limited. As on 30th September 2020, Bharti
+Infratel, Vodafone India and Vodafone Idea held
+shareholding interest of 42%, 42% and 11.15%
+respectively in Indus Towers.
+The Indus SHA provided that Indus could not carry on
+business in the 7 telecommunications circles in which
+pre-merger Bharti Infratel operated in, exclusive of
+Indus Towers. Similarly, subject to certain exceptions,
+the joint venture partners were not permitted to, among
+other things (a) compete with the business of Indus
+
+On April 25, 2018, Indus Towers Limited (formerly
+Bharti Infratel Limited) (‘the Company or Transferee
+Company’) and its Joint Venture Company erstwhile
+Indus Towers Limited (‘erstwhile Indus or Transferor
+Company’) and their respective shareholders and
+creditors entered into a scheme of amalgamation and
+arrangement (under section 230 to 232 and other
+applicable provisions of the Companies Act, 2013)
+(‘Scheme’) to create a pan-India tower company
+operating across all 22 telecom service areas. Since
+then, the Scheme has received requisite regulatory
+approvals including approval from National Company
+Law Tribunal (NCLT), Chandigarh vide its order dated
+May 31, 2019 read with its order dated October 22,
+2020.
+The Company had filed certified copy of the NCLT
+order with the Registrar of Companies on November
+19, 2020 to make the Scheme effective (Effective
+Date). Upon the Scheme becoming effective, the
+Transferor Company stood dissolved without being
+wound-up and amalgamated into the Company on a
+going concern basis.
+Vodafone Idea had elected to receive cash pursuant to
+the right available to certain shareholders as per the
+Scheme. Pursuant to the same, Vodafone Idea
+received cash consideration of Rs. 37,642 (inclusive of
+41 Mn paid after effective date of merger) million for its
+11.15% shareholding in erstwhile Indus Towers. The
+said transaction was executed and completed on
+November 19, 2020.
+For their 42% and 4.85% shareholding in erstwhile
+Indus Towers, Vodafone Group Plc. (through its
+indirect wholly owned subsidiaries) and P5 Asia
+Holding Investments (Mauritius) Limited (Providence)
+were allotted 757,821,804 and 87,506,900 equity
+shares aggregating to 28.12% and 3.25% respectively
+in the post-issue share capital of the Company.
+Accordingly, the paid-up equity share capital of the
+Company stands increased to Rs.26,949,369,500
+Page 8 of 60
+
+
+divided into 2,694,936,950 Equity Shares of Rs.10/each fully paid-up. Bharti Airtel along with its wholly
+owned subsidiary Nettle Infrastructure Investments
+Limited held 36.73% in the post-issue share capital of
+the Company following the above allotment
+consequently, the company cease to be subsidiary of
+Bharti Airtel Limited. On December 2, 2020 and
+December 28, 2020, Bharti Airtel through Nettle
+Infrastructure Investments Limited acquired additional
+~4.94% and ~0.06% through the open market, taking
+its holding to 41.73% in the Company.
+
+Alternate Energy
+Measures
+
+Upon implementation of the Scheme and allotment of
+shares to indirect wholly owned subsidiaries of
+Vodafone Group Plc., in addition to existing promoters
+(representing Bharti Airtel Limited along with its wholly
+owned subsidiary Nettle Infrastructure Investments
+Limited), the aforesaid indirect wholly owned
+subsidiaries of Vodafone Group Plc. have also been
+classified as promoters of the Company.
+
+The Company has initiated various programs like
+getting out of air-conditioners, Shut DG, Green
+sites/ZEN, energy efficacy enhancement programs
+which are primarily based on ideas aimed at minimizing
+energy dependency and thereby, carbon footprint
+reduction. These programs promote (a) improving
+energy efficiency of tower infrastructure equipment, (b)
+use of renewable/alternate energy resources, and (c)
+reduction of equipment load on tower infrastructure
+equipment.
+
+As on September 30, 2022, Bharti Airtel Limited along
+with its wholly owned subsidiary Nettle Infrastructure
+Investments Limited held 47.95% shares and
+Vodafone Group Plc. through its indirect wholly owned
+subsidiary companies held 21.05% shares in the
+Company.
+
+
+
+Solar & RESCO Sites: As of September 30, 2022,
+we operate ~1,491 solar-powered & Solar RESCO
+sites across the network on a consolidated basis,
+which helps in reducing noise and emissions from
+DG sets and also in reducing dependency on
+diesel, thereby contributing towards better energy
+security. We have partnered with Renewable
+Energy Service Companies in our efforts towards
+powering our towers using solar energy along with
+community power development, in rural areas of
+select states of the country.
+
+
+
+Adoption of high efficiency power system as a part
+of standard configuration for new tower
+deployment to ensure effective utilization of grid
+power supply on the towers.
+
+
+
+Focus remains unbated towards enhancing
+electrification for all our sites.
+
+
+
+Continued usage of advanced storage helps to
+sustain our ZEN vision.
+
+
+
+Comprehensive program to ensure zero diesel
+consumption at our tower sites. As of September
+30, 2022, we operate ~70,391 green towers
+across our network.
+
+
+
+Other green alternatives like fuel cell, wind
+turbines, gas gensets keep on getting evaluated
+and added to the portfolio.
+
+
+
+Conversion of Indoor sites to Outdoor or getting
+out of air conditioner helps in overall reduction in
+energy demand as well as supports energy
+initiative execution.
+
+
+
+We have installed Solar at Non EB sites in tough
+terrains of Leh – Solar roof of our country, thereby
+
+Future visibility on revenues & cash flows
+
+
+
+A leading telecommunications infrastructure
+operator in India, with large scale, nationwide
+operations in an industry which creates some
+entry barriers.
+Extensive presence in all telecommunications
+Circles with strong growth potential as data
+consumption and data users/devices continue to
+increase.
+
+
+
+Long term contracts with leading wireless
+telecommunications service providers in India,
+providing visibility on future revenues.
+
+
+
+The estimated weighted average remaining life of
+service
+contracts
+entered
+into
+with
+telecommunications service providers, as on
+September 30, 2022 is 5.98 Years.
+
+
+
+Comprehensive deployment and operational
+experience
+supported
+by
+well-developed
+processes, systems and IT infrastructure.
+
+Conservation
+
+Some of the key initiatives taken so far are:
+
+Please visit our website for more disclosures pertaining
+to the Scheme of Amalgamation.
+
+
+
+Energy
+
+We believe that a healthy environment is a prerequisite
+for progress, contributing to the well-being of society,
+our people and our business, and serving as the
+foundation for a sustainable and strong economy. In
+line with the vision of being known for Environmental
+Friendliness, the Company continues to deploy people,
+ideas and capital to help find effective solutions to
+environmental issues.
+
+Together, the promoters owned 69% of the Company
+as on September 30, 2022.
+
+Indus Towers has assured future revenues and cash
+flows because of the following key competitive
+strengths:
+
+and
+
+Page 9 of 60
+
+
+reducing carbon emissions as well as reducing our
+Opex costs.
+
+
+We have initiated deployment of Lithium and
+VRLA combination using state of the art HSBTS
+switch, the same shall enable reduction in diesel
+costs and emissions while using economics and
+charging characteristics of VRLA and Lithium
+batteries.
+
+We believe that these renewable energy solutions,
+advanced storage initiatives, energy efficiency
+measures and load optimization methods will continue
+to have long-term benefits to our business, securing us
+against rising power and fuel costs as well as reducing
+the environmental impact of our operations.
+For Operating highlights and details refer Page no. 12.
+
+Page 10 of 60
+
+
+Section 3
+FINANCIAL HIGHLIGHTS
+The financial highlights are prepared from audited consolidated financial results represent results of ‘the Group’ which
+comprises of the Company, its subsidiary ‘Smartx Services Limited’ and its controlled trust ‘Indus Towers Employees
+Welfare Trust’ prepared as per Ind AS 110 on Consolidated Financial Statements, Ind AS 111 on Joint Arrangements
+and Ind AS 28 on Investment in Associates and Joint Venture.
+Detailed financial statements, analysis & other related information is attached to this report (Page 20). Also, kindly refer to section 7.3 – use of Non GAAP
+financial information (Page 25) and Glossary (Page 56) for detailed definitions.
+
+3.1. Summarized Consolidated Statement of Operations
+Quarter Ended
+Particulars
+
+Sep-22
+
+Sep-21
+
+Revenue 1
+
+79,666
+
+68,765
+
+EBITDA1
+EBITDA Margin
+EBIT1
+Other Income
+Finance cost (Net)
+Profit before tax
+Income Tax Expense
+Profit after Tax
+Capex
+
+28,124
+35.3%
+15,045
+629
+3,924
+11,750
+3,032
+8,718
+7,937
+
+Operating Free Cash Flow1
+Adjusted Fund From Operations(AFFO)1
+Free Cash Flow
+Cumulative Investments
+
+12,770
+18,657
+(4,657)
+5,83,640
+
+36,405
+52.9%
+23,072
+927
+3,665
+20,334
+4,749
+15,585
+8,302
+21,089
+27,540
+4,110
+5,75,689
+
+Y-on-Y
+Growth
+15.9%
+
+Amount in Rs mn, except ratios
+Half Year Ended
+Y-on-Y
+Sep-22
+Sep-21
+Growth
+8.7%
+1,48,639
+1,36,735
+
+-22.7%
+-34.8%
+-32.1%
+7.1%
+-42.2%
+-36.2%
+-44.1%
+-4.4%
+-39.4%
+-32.3%
+-213%
+1.4%
+
+51,346
+34.5%
+24,271
+1,554
+7,644
+18,181
+4,690
+13,491
+15,538
+20,839
+32,053
+852
+5,83,640
+
+71,690
+52.4%
+45,041
+1,496
+7,433
+39,104
+9,366
+29,738
+15,832
+41,498
+53,151
+6,728
+5,75,689
+
+-28.4%
+-46.1%
+3.9%
+2.8%
+-53.5%
+-49.9%
+-54.6%
+-1.9%
+-49.8%
+-39.7%
+-87.3%
+1.4%
+
+1. Revenue, EBITDA, EBIT, Operating free cash flow and Adjusted Fund from Operations (AFFO) are excluding other income.
+
+3.2. Summarized Statement of Consolidated Financial Position
+
+As at
+Sep 30, 2022
+
+Amount in Rs. mn
+As at
+Mar 31, 2022
+
+Total Equity
+
+26,949
+1,77,800
+2,04,749
+
+26,949
+1,94,556
+2,21,505
+
+Liabilities
+Non-current liabilities
+Current liabilities
+
+1,58,788
+1,06,824
+
+1,69,902
+88,269
+
+2,65,612
+
+2,58,171
+
+4,70,361
+
+4,79,676
+
+Assets
+Non-current assets
+Current assets
+
+3,64,030
+1,06,331
+
+3,56,563
+1,23,113
+
+Total assets
+
+4,70,361
+
+4,79,676
+
+Particulars
+Shareholder's Fund
+Share capital
+Other Equity
+
+Total liabilities
+Total Equity and liabilities
+
+Page 11 of 60
+
+
+Section 4
+OPERATING HIGHLIGHTS
+The financial figures are based on audited consolidated financial results represent results of ‘the Group’ which
+comprises of the Company, its subsidiary ‘Smartx Services Limited’ and its controlled trust ‘Indus Towers Employees
+Welfare Trust’ prepared as per Ind AS 110 on Consolidated Financial Statements, Ind AS 111 on Joint Arrangements
+and Ind AS 28 on Investment in Associates and Joint Venture.
+4.1 Tower and Related Infrastructure Services
+Parameters
+
+Unit
+
+Total Towers 1
+Total Co-locations 1&2
+Key Indicators
+Average Sharing Factor
+Closing Sharing Factor
+Sharing Revenue per Tower p.m
+Sharing Revenue per Sharing Operator p.m
+
+Nos
+Nos
+
+Sep 30,
+2022
+1,87,926
+
+Jun 30,
+2022
+1,86,474
+
+3,38,128
+
+3,36,382
+
+1.80
+1.80
+84,841
+47,093
+
+1.81
+1.80
+75,688
+41,879
+
+Times
+Times
+Rs
+Rs
+
+Q-on-Q
+Growth
+1,452
+1,746
+
+12.1%
+12.4%
+
+Sep 30,
+2021
+1,83,462
+
+Y-on-Y
+Growth
+4,464
+
+3,32,551
+
+5,577
+
+1.81
+1.81
+77,807
+42,807
+
+9.0%
+10.0%
+
+1 Reporting of towers & colocations has been changed from notice basis to actual exit basis w.e.f. 1st July 2021. During the consolidation phase of
+the telecom industry, Indus had adopted a conservative approach in December 2018 of reporting exits basis notices received vis-à-vis the earlier
+method of reporting basis actual exits. Now with the stabilization in the industry and reducing trend of exits, Indus has moved back to the earlier
+approach of reporting churn based on actual exits to represent actual colocations billed. This has resulted in one-time addition of 3,630 colocations in
+closing base for the quarter ended September 30, 2021.
+2 Total colocations excludes Lean products, net additions thereof during the quarter aggregates to 1,535 (Previous Quarter 1,021).
+
+4.2 Human Resource Analysis
+Parameters
+Total On Roll Employees
+Number of Towers per Employee
+Personnel Cost per Employee per month
+Revenue per Employee per month
+
+Unit
+Nos
+Nos
+Rs
+Rs
+
+Sep 30,
+2022
+3,163
+59
+2,04,461
+83,23,251
+
+Jun 30,
+2022
+3,218
+58
+1,89,092
+71,11,352
+
+Q-on-Q
+Growth
+(55)
+1.7%
+8.1%
+17.0%
+
+Sep 30,
+2021
+3,271
+56
+1,85,990
+69,20,793
+
+Y-on-Y
+Growth
+(108)
+5.4%
+9.9%
+20.3%
+
+4.3 Residual Lease Period and Future Minimum Lease Receivable
+
+Parameters
+Average Residual Service Contract Period
+Minimum Lease Payment Receivable
+
+Unit
+Yrs.
+Rs. Mn
+
+Sep 30,
+2022
+5.98
+9,36,519
+
+Page 12 of 60
+
+
+Section 5
+MANAGEMENT DISCUSSION AND ANALYSIS
+
+5.1 Key Industry Developments
+1.
+
+for auction. Out of the total acquisitions made, Jio
+acquired 24,740 MHz of 5G airwaves at a cost of
+Rs 88,078 Crs. Airtel bought 19,868 MHz of bandwidth worth Rs 43,084 Crs while VIL spent Rs
+18,799 Crs to buy 6,228 MHz of airwaves. The
+top two operators have also announced their
+rollout plans. Airtel has already rolled out 5G in
+eight major cities and is planning a pan-India
+rollout by March 2024. Jio has rolled out its 5G
+services in five major cities and announced its
+plan for a pan-India rollout by December 2023.
+
+Telecom Sector Overview
+As on 31st Aug 2022, the total wireless subscriber
+base stood at 1,149.1 Mn of which 627.1 Mn
+subscribers were in urban areas and 522.0 Mn
+subscribers were in rural areas. In terms of
+telecom service providers, private sector (Bharti
+Airtel, Reliance Jio, Vodafone Idea) accounted for
+90.2% of the market share compared to 9.8% of
+PSUs (MTNL, BSNL).
+
+As per Ericsson Mobility Report, 5G subscriptions
+globally grew by 70 million in the June quarter to
+690 million. Total 5G subscriptions are expected
+to reach 4.4 billion by the end of 2027. In India,
+5G is expected to account for almost 40 per cent
+of overall mobile subscriptions (estimated to be
+around 500 million) by 2027. Additionally, the
+number of commercial 5G service providers also
+increased from 210 in March 2022 to 218 in June
+2022.
+
+The Government of India continued to take steps
+to simplify and accelerate the deployment of
+telecom infrastructure in the country, with the aim
+to achieve a swift rollout of 5G services. Following
+launch of “GatiShakti Sanchar” portal, the
+Government has also notified RoW (Amendment)
+Rules, 2022 and released draft Telecom Bill to
+enable seamless rollout of telecommunication
+services based on emerging technologies.
+Under the recently notified Right of Way
+(Amendment) Rules, 2022, street furniture can be
+used to deploy small cells at a nominal cost. The
+ability to use street furniture is important from a
+5G perspective, as telecom infrastructure needed
+to facilitate 5G would be in the form of much
+leaner structures and in large quantity. As per
+RoW (Amendment) Rules, 2022, licensees can
+deploy telegraph infrastructure over any private
+property and shall not require any approval from
+the concerned authority but shall submit an
+intimation prior to commencement of such
+establishment. Realizing the need to restructure
+the legal framework to enforce adoption and
+implementation of the RoW Rules, seamless
+deployment of digital infrastructure, security etc.,
+the Government is taking all necessary actions.
+The Government is also considering amending
+the existing regulatory framework for the
+telecommunication sector which is based on the
+Indian Telegraph Act, 1885. Draft Telecom Bill
+has been released and the Government has
+sought comments from the industry. The bill
+proposes changes in the existing policies and
+new provisions such as waiving off fees, charges
+and penalty of any Company if required to protect
+the interest of consumers or ensure fair
+competition.
+2.
+
+3.
+
+Customer Updates
+Bharti Airtel
+Singtel stake sale: In August 2022, Singtel
+announced its plan to sell 3.33% stake in Bharti
+Airtel to Bharti Telecom Ltd (BTL) for Rs. 12,860
+Crs. After completion of the stake sale, BTL will
+own 38.75% in Airtel, up from 35.4%. Singtel’s
+effective holding in Bharti Airtel will decrease to
+29.7% from 31.4%. Its reduced holding in Airtel
+will include a 19.2% (up from 17.5%) indirect
+stake through BTL and a 10.5% (down from
+13.9%) direct stake. Mittal family’s effective stake
+in Airtel – direct and through BTL – will rise to
+25.6% from the current 23.9 % level. Singtel
+indicated that transaction is set to crystallize a
+S$0.6 Bn gain on divestment.
+5G in NSA mode: Bharti Airtel’s 5G services are
+set to be rolled out using the Non-Standalone
+Architecture (NSA) mode. As per the Company,
+the NSA mode allows it to use existing 4G
+technology at no extra cost since it already has
+the radios and the spectrum that is live on its
+network. It has been accumulating a large pool of
+mid-band spectrum over the past few years,
+which is going to provide the uplink for 5G, with
+the 3.5 GHz spectrum acquired in the latest
+auctions to provide the downlink.
+
+5G Update
+Reliance Jio
+The 5G auction in July-August saw an active
+participation from the operators, with the
+acquisition of a total of 51,226 MHz of spectrum
+across bands, out of a total of 72,098 MHz put up
+
+Jio’s 5G partnerships: In August 2022, Jio
+announced that it was working with telecom gear
+makers Ericsson, Nokia, Samsung and Cisco to
+Page 13 of 60
+
+
+deploy the 5G network in the country. It also
+stated that it was working with Google to develop
+an ultra-affordable smartphone, with Microsoft to
+expand the Azure ecosystem cloud-enabled
+business applications and solutions for SMEs,
+and with Intel for cloud scale data centers and 5G
+edge locations.
+
+corporate guarantee provided by them which
+could be triggered in certain situations and events
+in the manner agreed between the parties. This is
+however not adequate to cover the total
+outstanding of VIL.
+
+5G in SA mode: Jio has decided to rollout its 5G
+services in the Standalone (SA) mode. As per the
+Company, SA has zero-dependency on its 4G
+network and will help it deliver new and powerful
+services such as low latency connectivity,
+massive machine-to-machine communication,
+5G voice, edge computing and network slicing,
+and metaverse. In addition to the 3500 MHz midband, and the 26 GHz millimeter-wave band for
+ultra-high capacity, Jio has acquired the 700 MHz
+low-band spectrum which it claims is essential for
+deep indoor coverage.
+
+The Board in its meeting held on July 27, 2022
+took note of the resignation of Mr. Bimal Dayal,
+MD & CEO. The effective date of his resignation
+was September 17, 2022.
+
+2.
+
+3.
+
+Update on Key Managerial Personnel
+
+Change in Promoter’s Holdings
+
+As on September 30, 2022, Bharti Airtel Limited
+along with its wholly owned subsidiary Nettle
+Infrastructure Investments Limited held 47.95%
+shares and Vodafone Group Plc. through its
+indirect wholly owned subsidiary companies held
+21.05% shares in the Company.
+
+Vodafone Idea (VIL)
+4.
+VIL 5G launch: VIL has stated that its 5G rollout
+will depend on various factors such as evolution
+of use cases, demand from customers, capacity
+requirement as well as competitive dynamics.
+The Company also highlighted that it would
+leverage its strong presence in rural India, its
+enterprise customers and tech partners, as well
+as the global experience of Vodafone Group for
+progressively rolling out its 5G network and
+services in the coming period, without mentioning
+any specific timelines for the rollout.
+5.2 Key Company updates
+1. Update on Pledge
+During the quarter ended March 31, 2022, the
+Security Arrangement provided by Vodafone
+Group Plc. (“Vodafone Promoter Group”) was
+modified, inter-alia, to allow them to dispose of all
+the Primary Pledged Shares and use the
+proceeds thereof to participate in issue of new
+shares by Vodafone Idea Limited (VIL) which
+would be further utilised by VIL exclusively for
+repaying the outstanding dues with the Company.
+As disclosed in the last quarter, on July 25, 2022,
+Vodafone Promoter Group infused the residual
+sale proceeds equivalent to Rs.4,362.10 Mn in
+Vodafone Idea Limited (VIL) and the same has
+been utilized by VIL towards repayment of its
+outstanding dues with the Company.
+
+Awards & Recognitions
+
+Indus becomes the first company in India to
+receive CII-WAREX Titanium rating for five
+warehouses - CII Institute of Logistics has
+conferred Indus Towers accreditation for WAREX
+Excellence and Certification. Indus is the only
+company in India to have received five Titaniumrated and one Platinum-rated certification.
+Indus Delhi Circle Wins Award at the ISQ
+Convention 2022 - Delhi Circle won the 2nd
+Prize on Process Excellence Project at the Indian
+Society for Quality (ISQ) TOPS Convention, NCR
+Chapter. The innovative project was on reducing
+complaints about repaired assets. Over 50
+companies across industries participated in the
+competition.
+Indus Karnataka Circle Wins the Special Jury
+Award - Karnataka Circle has won the Special
+Jury Award at the Team Oriented Problem
+Solving (TOPS) Convention, which was
+organized by the Indian Society for Quality Bengaluru Chapter. Name of project was HPSC
+Sites TAT Improvement and Capex Reduction.
+Indus wins 3 awards at 14th ELSC Leadership
+Awards - Indus has been declared winners in the
+following three categories:
+
+
+Further the Company has also received monthly
+committed amounts from VIL till the date agreed
+i.e. July 15, 2022.
+
+Outstanding Digital Transformation in
+Supply
+Chain – Digital
+Invoicing
+Initiative
+
+
+
+The Company, subject to the terms and
+conditions agreed between the parties, has a
+secondary pledge over Vodafone Group’s
+remaining shares held in the Company and a
+
+Warehouse Innovation / Initiative of the
+Year – WAREX certifications across
+warehouses
+
+
+
+Best
+Procurement
+Transformation – Centralizing GBPA &
+Automating PO Process
+Page 14 of 60
+
+

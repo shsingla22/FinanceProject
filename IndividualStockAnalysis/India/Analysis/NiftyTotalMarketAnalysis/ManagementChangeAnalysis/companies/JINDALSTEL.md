@@ -1,0 +1,79 @@
+*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+
+## JINDALSTEL — Jindal Steel Ltd.
+
+**MD / CEO change**
+
+### 1. What is changing
+
+| Seat | Outgoing | Incoming | Status | First said on |
+|---|---|---|---|---|
+| **Additional Director and Managing Director** | — (new seat) | Vidya Rattan Sharma (external; from 2026-07-24) | effective | 2026-07-24 |
+
+- **Why the holder is leaving, in the filing's words:** “not stated”
+- In the documents: “Mr. Vidya Rattan Sharma has been appointed as Additional Director and Managing Director of the Company, subject to the approval of the shareholders.” — [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026180707_STX240626.pdf) · [2026-07-24 Appointment](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026181123_STX240626.pdf) · [2026-07-24 Appointment](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026182821_STX240626.pdf) · +1 more
+
+*All 11 filing(s) read for the seats:* [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026180707_STX240626.pdf) · [2026-07-24 Appointment](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026181123_STX240626.pdf) · [2026-07-24 Appointment](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026182821_STX240626.pdf) · [2026-07-24 Appointment](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026193743_STX240626.pdf) · [2026-07-24 Appointment](https://nsearchives.nseindia.com/corporate/JINDALSTEL_24072026193944_STX240626.pdf) · [2025-10-28 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/JINDALSTEL_28102025175132_Binder2_signed.pdf) · +5 more
+
+### 2. Financials — the last three years
+
+| | Mar 2024 | Mar 2025 | Mar 2026 |
+|---|---:|---:|---:|
+| Sales (₹ cr) | 50,354 | 50,129 | 53,225 |
+| Sales growth (%) | -5.4 | -0.4 | 6.2 |
+| Operating profit (₹ cr) | 10,202 | 9,488 | 9,644 |
+| Operating profit margin (%) | 20.3 | 18.9 | 18.1 |
+| PAT (₹ cr) | 5,943 | 2,846 | 3,361 |
+| PAT growth (%) | 49.5 | -52.1 | 18.1 |
+| PAT margin (%) | 11.8 | 5.7 | 6.3 |
+| EPS (₹) | 58.2 | 27.6 | 33.0 |
+| Cash from operations (₹ cr) | 6,008 | 10,824 | 7,204 |
+| Free cash flow (₹ cr) | -2,418 | 334 | -2,343 |
+| ROCE (%) | 13.0 | 11.0 | 10.0 |
+| ROE (%) | 13.4 | 6.0 | 6.6 |
+| Borrowings (₹ cr) | 16,472 | 18,406 | 22,610 |
+| Debt / equity (x) | 0.4 | 0.4 | 0.4 |
+| Working-capital days | -21.0 | -35.0 | 3.0 |
+
+*Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/JINDALSTEL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
+
+**Share price since the announcement:** ₹1,211.10 on 2026-02-19 (the close before) → ₹1,114.80 on 2026-11-26: **-8.0%**; Nifty 500 +3.4% over the same days. Unadjusted closes from the NSE bhavcopy.
+
+### 3. Track record — the outgoing management
+
+No outgoing person or owner is named (a new seat, or the documents do not say).
+
+### 4. Track record — the incoming management
+
+**Vidya Rattan Sharma** — Additional Director and Managing Director. from: external; experience: four decades; qualifications: Degree in Mechanical Engineering from S.M. Hindu Edu. Inst. and an MBA from the College of Applied Science, UK.
+
+The filing's own profile: “He brings four decades of international leadership experience in the steel, power, metal and cement sectors. He previously served as the Managing Director of Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) from 2019 to 2022 and, before that, as the Deputy Managing Director & Chief Executive Officer of the Company from 2010 to 2014.”
+
+| Earlier role | Company | From | To |
+|---|---|---|---|
+| Managing Director | Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) | 2019 | 2022 |
+| Group Chief Executive Officer | AK Steel/KTM Group | 2014 | 2019 |
+| Deputy Managing Director & Chief Executive Officer | Jindal Steel Limited (formerly known as Jindal Steel & Power Ltd.) | 2010 | 2014 |
+| Joint Managing Director and Executive Director | Bhushan Power & Steel | — | — |
+| Executive Director | Ispat Industries | — | — |
+
+### 5. On the calls
+
+3 passage(s) from 2 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
+
+#### Nov 2025 — about the seat
+
+**From the prepared remarks**
+
+> **Vishal Chandak:** Thank you very much, Vikash, for hosting us. Ladies and gentlemen, good afternoon, and welcome to the Q2FY26 earnings briefing for Jindal Steel Limited. We have with us senior management of Jindal Steel. We have Mr. Sabyasachi Bandyopadhyay, Whole Time Director; Mr. Pankaj Malhan, Executive Director; Mr. Sunil Agrawal, CFO. I am also happy to introduce to everyone our new CEO. So please join me in welcoming Mr. Gautam Malhotra, who has been appointed as the CEO of Jindal Steel. Gautam Sir brings in about 2 decades of experience across operations, supply chain, sales, mar keting, strategy, finance, M&A. He holds an MBA with hono urs from Manchester Business School, University of Manchester, U.K., with additional specializations in operations and strategy from Indiana University in U.S., as well as from IIM Ahmedabad. He earned his BE, Computer Engineering, from University of Pune. It ’s pertinent to note that he has been associated with the company since May 2024 and has since worked closely with the business in all the areas, including mining, production, HR, logistics, tec hnology, AI adoption and sales. Over the past 1.5 years, he has played pivotal roles in strengthening the company ’s commercial value chain along with sales and marketing teams, logistics, IT and HR. He ’s been particularly focused on sales generation, go -to-market strategy, logistics support and HR development and commercial functions. And lastly, I would also remind that we are also joined by our Head of Flat Produ cts division, Mr. S.K. Pradhan. With this, I would hand over to Gautam Sir for his opening remarks. Over to you, Sir.
+
+#### Jul 2026 — about the seat
+
+**From the prepared remarks**
+
+> **Vishal Chandak:** Kumar served as CEO of the Aluminium business of Vedanta prior to joining Jindal Steel. He has also had a distinguished career at Tata Steel in various leadership roles. Lastly, I am equally pleased to introduce Mr. Sandeep Modi, our Chief Financial Officer. Mr. Modi is an accomplished finance leader with over two decades of experience across the metals, mining, and power sectors. A Chartered Accountant and a Master of Commerce , he possesses Jindal Steel Limited July 25, 202 6 extensive expertise in corporate finance, business strategy, treasury, taxation, commercial operations, capital markets, investor relations, and M&A, among other critical areas. […] V.R. Sharma, Mr. Rajiv Kumar, and Mr. Sandeep Modi. With that, I will now hand over the floor to Mr. Sharma for his opening remarks. Over to you, sir.
+
+**From the prepared remarks**
+
+> **Vidya Ratan Sharma:** And this strongest team consists of Mr. Rajiv Kumar, he is a veteran in steel industry, he has an experience of more than 35 years, he worked in Tata Steel and also, he has worked in Vedanta as a CEO. Then we have Mr. Sandeep Modi . He came from Vedanta and is a Chartered Accountant with a master’s degree in commerce . He has joined us as the CFO, bringing with him a very good experience to lead the financ e team and manage the financial function . Then we have a very good team available . We have recently hired a CHRO, Mr. Sukhjit S Pasricha. […] So, I think we'll be in a position to control the cost also, which will add to the EBITDA. Then the next is we have already discussed with our bankers, we have negotiated very good rate of interest, a very good deal, the lowest one, and the financial cost, borrowing cost will also come down in times to come. And this what Mr. Sandeep Modi is on it and he is doing it. Then as far as the inventory is concerned, we are well within the limit. We have less than 10 or 11 days of total production as an in ventory, so which is I would say very lean and best in the industry available today. Then the product mix what we have, tha t is one of the best in the world I would say because we are the only company who makes long products, flat products, and the specialty flat products like plates and the quenched and tempered plates.
+

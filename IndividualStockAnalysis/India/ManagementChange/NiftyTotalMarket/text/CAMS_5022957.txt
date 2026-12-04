@@ -1,0 +1,92 @@
+28th April 2022
+BSE Limited,
+Phiroze Jeejeebhoy Towers,
+Dalal Street
+Mumbai 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza, 5th floor, Plot No. C/1,
+G Block, Bandra Kurla Complex, Bandra
+(East), Mumbai 400 051
+
+Scrip Code: 543232
+
+Trading Symbol: CAMS
+
+Dear Sir / Madam,
+Sub: Press Release – CAMSfinserv collaborates with Microsoft India to develop
+Account Aggregator marketplace in India
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, enclosed herewith is a Press Release issued by the Company on the cited
+subject, content of which is self-explanatory.
+We request to take the above on records.
+
+Thanking you,
+Yours faithfully,
+For Computer Age Management Services Limited
+Manikandan
+Gopalakrishnan
+
+Digitally signed by Manikandan Gopalakrishnan
+DN: cn=Manikandan Gopalakrishnan c=IN o=Personal
+Reason: I am approving this document
+Location:
+Date: 2022-04-28 10:55+05:30
+
+G Manikandan
+Company Secretary and Compliance Officer
+
+
+CAMSfinserv collaborates with Microsoft India to develop Account Aggregator
+marketplace in India
+Initiative aims at enabling a connected financial ecosystem for customers
+Chennai, 28 April 2022: CAMSfinserv is working with Microsoft India to develop a robust
+technology foundation for the Account Aggregator (AA) marketplace in India, to accelerate digital
+transformation in areas such as credit lending, investment advisory and personal finance
+management. CAMSfinserv and Microsoft will work jointly to empower the Account Aggregator
+ecosystem by developing the digital capabilities necessary for stakeholders to seamlessly
+collaborate with each other, and drive inclusive financial growth in India.
+CAMSfinserv is one of the first licensees to launch the path-breaking Account Aggregator services
+envisioned for consent-based data aggregation and sharing. Running on the Microsoft Azure
+cloud platform, CAMSfinserv’s AA offering will assure users with stringent commitments on
+uptime and speed of delivery while benefitting from Microsoft’s industry-aligned solutions
+supplemented by its strong R&D and product engineering capabilities. CAMSfinserv AA will adopt
+some of the most stringent standards of privacy, security and data delivery standards that are
+envisioned by the regulator by integrating Microsoft’s security suite with the core architecture.
+Expanding on this initiative, Anuj Kumar, Managing Director CAMS, said “We have been the
+financial infrastructure for the Indian Mutual Fund industry and have over two decades of
+experience serving investors and the complex ecosystem while scaling up to build a market-share
+of over 70% in this arena. The Account Aggregator model represents a brand-new opportunity to
+make a difference to the rapid financialization taking place in the country. Our relationship with
+Microsoft is a natural outcome of this quest to deliver gold standards as the Account Aggregator
+space expands and gains relevance.”
+Commenting on the alliance with CAMSfinserv, Sashi Sreedharan, Managing Director
+Microsoft India said, “We look forward to working with CAMSfinserv to use their financial sector
+expertise while utilizing the power of Microsoft Azure to break down data silos and enhance
+customer experiences through comprehensive automation in areas such as credit lending,
+investment advice and personal finance management. As technology enables the BFSI industry to
+reimagine every aspect of their services, we are pleased for this opportunity to contribute towards
+this initiative in driving inclusive financial growth in India.”
+CAMSfinserv and Microsoft will collaborate to sharpen the Account Aggregator value proposition
+and reduce the time-to-market for new capabilities as they jointly pursue opportunities in the BFSI
+sector to build the adoption of AA. The ongoing technology roadmap will support CAMSfinserv’s
+Next Generation Product Portfolio and modernize the product engineering with Microsoft’s
+DevOps and power platform solution stack.
+
+
+About CAMSfinserv
+
+CAMSfinserv NBFC- AA, licensed by RBI for Account Aggregator platform, was launched in September 2021
+with the participation of five Banks. CAMSfinserv mobile app for consumers on Playstore has garnered
+the highest downloads. In combination with TSP solution Finduit from group company Sterling Software,
+CAMSfinserv offers seamless experience to enterprises on-boarding the AA platform.
+CAMSfinserv is a wholly owned subsidiary of CAMS (Computer Age Management Services Ltd.) the leading
+fintech infrastructure provider and India’s largest registrar and transfer agent of mutual funds with an
+aggregate market share of approximately 70%. CAMS’s Mutual Fund clients include all top five Mutual
+Funds as well as ten of the fifteen largest funds. The Company is the market leading service partner to
+Alternative Investment Funds and Portfolio Managers with full-stack digital and fund administration
+services. CAMS is the primary payments aggregator for Mutual Funds, large NBFCs & Insurers. Services to
+Insurance companies and eInsurance services are provided via the subsidiary CAMSRep. The company has
+recently launched the Central Record-keeping services for National Pension System.
+
+

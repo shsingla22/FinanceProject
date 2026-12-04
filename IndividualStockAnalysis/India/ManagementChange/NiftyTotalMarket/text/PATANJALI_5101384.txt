@@ -1,0 +1,198 @@
+PFL/2022
+
+October 6, 2022
+
+To,
+Listing Department,
+BSE Ltd.
+PJ Tower, Dalal Street,
+Mumbai-400001
+Scrip Code: 500368
+National Stock Exchange of India Ltd.
+“Exchange Plaza”
+Bandra Kurla Complex, Bandra (E)
+Mumbai – 400 051
+Scrip Code: PATANJALI
+Dear Sir/Madam,
+Sub.: Details of Equity Shares Re-materialized / De-materialized during the month of September, 2022
+Kindly find enclosed herewith the details of equity shares re-materialized / dematerialized with National
+Securities Depository Limited (NSDL) and Central Depository Services (India) Limited (CDSL) during the
+month of September, 2022, for your records.
+Thanking you,
+For Patanjali Foods Limited
+(Formerly known as Ruchi Soya Industries Limited)
+
+Ramji Digitally signed
+by Ramji Lal
+Gupta
+Lal
+Date: 2022.10.06
+Gupta 17:59:57 +05'30'
+Ramji Lal Gupta
+Company Secretary
+Encl.: As above
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 04/10/2022
+
+REGISTER OF DEMAT REQUESTS (CDSL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO.
+DP ID CLIENT ID
+QTY-RECD S.NO. FOLIO
+CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS QTY-DEMT
+S.NO. RECT.DATE
+DR DATE
+FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------109 09/09/2022
+10436596
+10907 1201090700354326
+9
+1
+1527
+114019114027
+9
+1 05/09/2022 26/08/2022
+00001621
+MR PRAKASHCHANDRA MOHANLAL AMIN
+MAHENDRAKUMAR MOHANLAL AMIN
+-----------------------------------------------------------------------------------------------------------------------------------110 26/09/2022
+10462720
+10907 1201090700038060
+9
+1
+993
+110067110075
+9
+2 20/09/2022 16/09/2022
+00001065
+MR JAYANTILAL MOHANLAL AMIN
+RASILABEN JAYANTILAL AMIN
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+2
+
+No. of Inward Certificates
+
+:
+
+2
+
+Shr/Deb in Deed
+
+:
+
+18
+
+Shr/Deb in Cert Entered
+
+:
+
+18
+
+====================================================================================================================================
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 04/10/2022
+
+REGISTER OF DEMAT REQUESTS (NSDL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO. DP ID. CLIENT ID
+QTY-RECD S.NO. FOLIO CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS
+QTY-DEMT
+S.NO. RECT.DATE
+DR DATE FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------209 09/09/2022 10000000244976 IN303028 76044000
+4
+1
+882
+109316109319
+4
+1 01/09/2022
+25/08/2022 00000950
+GULAB DEVI KOTHARI
+-----------------------------------------------------------------------------------------------------------------------------------210 09/09/2022 10000000009780 IN300386 10209175
+69
+1
+2362
+119499119526
+28
+2 02/09/2022
+29/08/2022 00002492
+2
+704
+108050108058
+9
+3- 4
+698699
+107983108014
+32
+TOTAL:
+69
+MR VISTASP BURJOR SOPARIWALLA
+BURJOR BERAMJI SOPARIWALLA
+BANOO BURJOR SOPARIWALLA
+-----------------------------------------------------------------------------------------------------------------------------------211 09/09/2022 10000000020818 IN301557 11129642
+5
+1
+1288
+112206112210
+5
+3 08/09/2022
+06/09/2022 00001373
+MADHUKAR SHYAM GUPTA
+-----------------------------------------------------------------------------------------------------------------------------------212 09/09/2022 10000000246008 IN303028 73353554
+9
+1
+705
+108059108067
+9
+4 09/09/2022
+08/09/2022 00000768
+MR BURJOR B SOPARIWALLA
+BANOO B SOPARIWALLA
+ABAN JEREER KALYANIWALA
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+4
+
+No. of Inward Certificates
+
+:
+
+7
+
+
+Shr/Deb in Deed
+
+:
+
+87
+
+Shr/Deb in Cert Entered
+
+:
+
+87
+
+====================================================================================================================================
+
+

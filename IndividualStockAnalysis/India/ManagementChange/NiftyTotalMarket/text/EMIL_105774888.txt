@@ -1,0 +1,53 @@
+To,
+Listing Compliance Department,
+The National Stock Exchange of India Ltd.,
+(Through NEAPS)
+
+Listing Compliance Department
+BSE Limited
+(Through BSE Listing Centre)
+
+Symbol: EMIL
+
+Scrip Code: 543626
+
+Series: EQ
+ISIN: INE02YR01019
+
+Dear Sir/Madam,
+Sub: Regulation 30 read with Schedule III Part B of SEBI (LODR) Regulations, 2015.
+Pursuant to regulation 30(4) of the SEBI (LODR) 2015, this is to inform that Electronics Mart
+India Limited has commenced the commercial operations of a new Multi Brand Store under
+the brand name ‘BAJAJ ELECTRONICS’ on 02nd March 2024 at the following location in
+Telangana: 6-1-35/A, Suryapet Main Road, Jangaon, Telangana – 506167
+9,500 Square feet
+
+Address
+Area
+
+We request that you kindly take the above information on record.
+Thanking You,
+For and on behalf of Electronics Mart India Limited
+
+RAJIV
+KUMAR
+
+Digitally signed by RAJIV KUMAR
+DN: c=IN, st=Telangana,
+2.5.4.20=603607f0553c6d4ca2fd3b4aaa03896c3
+7ea7a9a30c9403b9221879aeae598cd,
+postalCode=500019, street=Nallagandla ,
+Lingampalli , Kv Rangareddy,
+pseudonym=a93aaacfd4f74273b1a8ec336dec75
+98,
+serialNumber=47b922c7bccc7032e4786af83016c
+952ee7c8ee416f0cdb4b8c49cdbf950dac2,
+o=Personal, cn=RAJIV KUMAR
+Date: 2024.03.02 18:38:07 +05'30'
+
+Rajiv Kumar
+Company Secretary and Compliance Officer
+Date: 02nd March 2024
+Place: Hyderabad
+
+

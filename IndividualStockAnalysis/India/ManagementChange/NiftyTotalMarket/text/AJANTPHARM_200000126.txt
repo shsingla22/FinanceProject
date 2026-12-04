@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:56:21Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: AJANTPHARM ; t: Ajanta Pharma Limited ; t: Yogesh M Agrawal, trustee of Yogesh Agrawal Trust ; t: Promoter ; t: 31-Mar-2022 ; t: Rajesh M Agrawal, trustee of Rajesh Agrawal Trust ; t: Ravi P Agrawal, trustee Ravi of Agrawal Trust ; t: Ravi P. Agrawal ; t: Aayush M Agrawal, trustee of Aayush Agrawal Trust ; t: Aayush M. Agrawal ; t: Ganga Exports, a partnership firm represented by its partners viz., Yogesh Agrawal, Rajesh Agrawal & Ravi Agrawal ; t: Promoter Group ; t: Gabs Investments Pvt. Ltd ; t: Mannalal B Agrawal
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20

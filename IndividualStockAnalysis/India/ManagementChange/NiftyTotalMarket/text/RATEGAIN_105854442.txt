@@ -1,0 +1,2034 @@
+May 21, 2024
+To,
+National Stock Exchange of India Limited
+(NSE: RATEGAIN)
+
+BSE Limited
+(BSE: 543417)
+
+Subject: Outcome of the Board Meeting held on May 21, 2024
+Dear Sir/Ma’am,
+Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015 (‘Listing Regulations’), we wish to inform you that the Board of Directors of the Company in their
+meeting held today i.e., Tuesday, May 21, 2024, have inter-alia considered and approved the following
+matter:
+1) Audited (Standalone and Consolidated) Financial Results (‘Financial Results’) of the Company for the
+Quarter and Financial Year ended March 31, 2024. The Financial Results are also being disseminated
+on the Company’s website at https://investors.rategain.com.
+Pursuant to Regulation 30 and 33 of the Listing Regulations, we are enclosing herewith the following:
+(a) Financial Results of the Company for the Quarter and Financial Year ended March 31, 2024.
+(b) Audit Report on the Financial Results of the Company for the Quarter and Financial Year ended
+March 31, 2024.
+(c) Declaration regarding audit report(s) with an unmodified opinion thereupon.
+The Board Meeting commenced at 01:15 p.m. and concluded at 2:05 p.m.
+Please take the above information on record.
+Yours faithfully,
+For RateGain Travel Technologies Limited
+Digitally signed by
+
+THOMAS
+THOMAS PHILIP JOSHUA
+2024.05.21
+PHILIP JOSHUA Date:
+14:11:05 +05'30'
+
+(Thomas P. Joshua)
+Vice President – Legal & Company Secretary
+Memb. No.: F9839
+Encl.: As above
+
+
+RateGain Travel Technologies Limited
+CIN : L72800DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+Statement of consolidated assets and liabilities
+(in ¥ million, except for share data and if otherwise stated)
+
+Particulars
+
+s
+
+Sy
+
+31 March 2024
+
+31 March 2023
+
+(Audited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-use assets
+Goodwill
+Other intangible assets
+
+(Audited)
+
+66.86
+147.16
+1,762.08
+1,667.82
+
+63.08
+-166.50
+1,737.28
+1,991.18
+
+Income lax assets (net)
+Deferred tax assets (net)
+
+22619
+5.47
+16.16
+
+5.02
+205.86
+
+238.61
+19.75
+
+Other non-current assets
+Total non-current assets (A)
+
+55.32
+4,176.69
+
+9.44
+4,406.12
+
+Intangible assets under development
+
+18.75
+
+Financial assets
+
+Investments
+Loans
+Other financial assets
+
+Current assets
+Financial assets
+Investments
+
+14.26
+
+853
+157.49
+
+Trade receivables
+Cash and cash equivalents
+Bank balances other than cash and cash equivalents
+
+2,050.02
+2,675.04
+123726
+
+1,663.48
+
+1,160.13
+
+Loans
+Other financial assets
+
+12.38
+5,265.70
+
+3.93
+37.78
+
+Other current assets
+
+15607.83
+999.30
+1,015.28
+
+320.50
+
+22245
+
+Total current assets (B)
+
+13,133.38
+
+5,046.70
+
+Total assets (A+B)
+
+17,310.07
+
+9,452.82
+
+EQUITY AND LIABILITIES
+
+Equity
+Equity share capital
+Other equity
+Total equity (C)
+
+17.78
+
+108.32
+
+14,386.83
+14,504.71
+
+6,980.12
+7,007.44
+
+Lease liablltes
+Other financial liabillies
+Provisions
+
+138.41
+3965
+57.95
+
+14033
+152.78
+3438
+
+Other non-current liabilities
+
+0.54
+
+LIABILITES
+Non-current liabilities
+Financial liabilities
+
+Deferred tax liabilities (net)
+
+9214
+
+Total non-current liabilities (D)
+
+93.57
+1.21
+
+328.69
+
+422.27
+
+2820
+
+36.58
+
+. total outstanding dues of micro enterprises and small
+enterprises
+
+4.06
+
+7.00
+
+ii. total outstanding dues of creditors other than micro
+
+798.65
+
+815.65
+
+43237
+82020
+20.75
+a72.44
+2476.67
+
+33391
+677.24
+13.21
+1952
+183341
+
+2,805.36
+
+2,355.38
+
+17,310.07
+
+9,452.82
+
+Financial liabiliies
+Lease liabilities
+Trade payables
+
+enterprises and small enterprises
+
+Other financial iabilties
+Other current liabilies
+Provisions
+Income tax liablites (net)
+Total current liabllities ()
+
+2oGain
+
+Total liabilities (F= D+E)
+Total equity and liabilities (G+F)
+
+}ﬁ
+
+()7
+
+*
+
+)
+
+)
+
+1)
+
+g
+
+st
+
+SIGNED FOR
+
+IDENTIFICATION
+PURPOSES
+
+
+RateGaln Travel Tochnologios Limited
+CIN: L72900DL2012PLC244966
+Regd, Office: M-140, Greater Kailash PartI| New Delhi DL 110048
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 50 7000
+‘Statement of consolidated financial results
+
+Pertletare
+
+Quarter ended
+31 December 2023
+(Unaudited)
+
+31 March 2024
+{refer note 3)
+
+{in T mitlion, except for share data and if othorwise stated)
+
+31 March 2023
+(refer note 3)
+
+31 March 2024
+(Audited)
+
+Year ended
+
+31 March 2023
+(Audited)
+
+1 Income
+Revenue from operations
+Other income
+Total income
+
+255610
+210.47
+2,760.57
+
+252019
+108.70
+2,628.89
+
+182932
+47.97
+1,877.29
+
+957031
+415,65
+5,985.86
+
+565120
+199,52
+585060
+
+2 Expenses
+Employee benefits expanse
+Finance costs
+Depreciation and amortisation expense
+Other expenses
+Total expenses
+
+965,06
+215
+9534
+1,050.51
+2,114.06
+
+101144
+353
+97.5
+996.45
+2,108.65
+
+767,63
+345
+108.11
+73973
+1,618.82
+
+2790.07
+13,68
+410.42
+3,873.99
+8,097.14
+
+2,627.66
+1541
+35014
+227121
+5,178.02
+
+3 Profit before tax (1-2)
+
+664,51
+
+52024
+
+26847
+
+1,888.72
+
+67268
+
+4 Taxexpense
+Current tax
+Deferrod tax charge/(crodit)
+Total tax expensel(credit)
+
+173,83
+(19.56)
+154,27
+
+1520
+0.80
+#16.00
+
+2840
+(107.80)
+(75.40)
+
+48076
+(45.97)
+4347
+
+9743
+(108.56)
+(11.43)
+
+& Profit
+for the periodiyear (3-4)
+
+50024
+
+40424
+
+337.87
+
+1,463.93
+
+68401
+
+6 Other comprehensive income/(loss)
+() hem that wil not be reclessified o proftor loss
+- Remeasurement of the defined benefit plan
+- Income tax rolafing to theso items
+(i) tem that may be reclassified to proftor loss.
+- Exchange difforences an translation of oreign operations
+
+(12.79)
+320
+
+©64)
+o7
+
+@14)
+054
+
+(14.66)
+360
+
+258)
+070
+
+©71)
+
+3830
+
+(@.70)
+
+62,67
+
+126,64
+
+Total other comprehensive income/(loss) (i) + (i
+
+Ti6.29)
+
+378
+
+(39.30)
+
+5160
+
+1276
+
+7 Total comprehensive income for the perlodiyear (5 + 6)
+
+484,00
+
+442,07
+
+208,67
+
+150663
+
+80777
+
+8 Total comprehensive income for the periodiyear (7)
+Attibutable to
+‘Owners of he Holding Gompany
+
+484,00
+
+44207
+
+20867
+
+1,606.63
+
+80777
+
+48400
+
+442,07
+
+20867
+
+1,505.63
+
+80777
+
+9 Profit for the periodiyear (5)
+Attibitabla to
+‘Owners af the Holding Gompany
+
+50024
+50024
+
+40424
+40424
+
+337.87
+33787
+
+1,463.93
+145393
+
+68401
+68401
+
+10 Othor comprahansiva incomel(loss) for the periodiyoar (6)
+Attibutable to
+Owners of the Holding Gompany
+
+(16.24)
+(16.24)
+
+7.8
+3783
+
+(38.30)
+(29.20)
+
+51.60
+51.60
+
+12376
+12376
+
+1 Paid-up share capital (par value
+of #1- each fully pald)
+
+117.78
+
+1781
+
+108.32
+
+12 Other equity
+13 Eamings/(loss) per equity share (EPSILPS)
+Basic
+Diluted
+
+Not annualised
+
+425
+420
+
+Not annualised
+
+Not annualised
+358
+
+3t
+
+1778
+
+10832
+
+14,3859
+
+6.989.12
+
+13.01
+12,04
+
+633
+620
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+
+|\
+f
+
+RateGain Travel Technologies Limited
+CIN : L72900DL2012PL.C244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+Statement of consolidated cash flow
+(in ¥ million, except for share data and if otherwise stated)
+
+Particulars
+
+At
+
+Ax &t
+
+31 March 2024
+
+31 March 2023
+
+(Audited)
+
+(Audited)
+
+Cash flows from Operating activities
+Profit before tax
+| Adjustments for:
+Depreciation and amortisation expense
+Finance cost
+
+1,888.72
+
+672.58
+
+410.42
+13.47
+
+358.14
+14.34
+
+Trade and other receivables written off
+Allowance for expected credit loss
+
+29.41
+82.74
+
+81.65
+28.59
+
+Employee stock option expense
+
+Net gain on current investments measured at FVTPL
+
+51.37
+
+46.94
+
+(2.21)
+
+(10.38)
+
+Interest income
+
+(400.32)
+
+(165.77)
+
+Unrealised foreign exchange loss/(profit)
+
+(19.74)
+
+(86.01)
+
+(0.29)
+2,048.63
+
+(0.98)
+969.10
+
+Increase in trade receivables
+Decrease in financial assets
+(Increase)/ Decrease in loans
+
+(519.06)
+35.85
+(13.89)
+
+(265.49)
+203.94
+0.74
+
+Increase in other financial liabilities
+Increase/ (Decrease) in other liabilities
+
+156.28
+128.33
+
+44.59
+(166.68)
+
+Sundry balances written back
+Gain on termination of lease
+
+Gain on sale of property, plant and equipment (net)
+Operating profit before working capital changes and other adjustments
+Working capital adjustments:
+
+Increase in other assets
+Decrease in trade payable
+
+Increase in provisions
+
+(4.68)
+(0.26)
+
+(149.41)
+(28.96)
+
+-
+
+(47.47)
+(106.90)
+
+16.45
+
+4.88
+
+Cash generated from operating activities post working capital changes
+
+1,674.22
+
+(156.12)
+
+636.71
+
+(117.53)
+
+Net cash generated from operating activities
+
+1,578.70
+
+519.78
+
+(37.27)
+0.96
+
+(44.22)
+2.33
+
+(490.00)
+498.26
+(2,158.37)
+1,761.42
+(7,922.08)
+2,580.08
+
+(1,924.25)
+2,326.28
+(3,119.22)
+2,975.47
+(6,614.93)
+7,709.68
+
+Interest income
+
+260.32
+
+182.82
+
+Deferred consideration paid related to earlier acquisition
+Consideration paid for acquisition of business
+
+Net cash generated from/(used in) investing activities
+
+(172.74)
+=
+
+(5,679.40]
+
+(141.55)
+(1,224.99)
+
+Financing activities
+Proceeds from issue of equity instruments
+
+6,016.59
+
+2173
+
+Income tax paid/refund net
+
+Investing activities
+
+Purchase of property, plant and equipment, intangible assets and Right-of-use of assets
+Proceeds from sale of property, plant and equipment
+Investments in mutual funds
+Proceeds from sale of investments in mutual funds
+Investments in bonds
+Proceeds from sale of investments in bonds
+Investments in bank deposits
+Proceeds from maturity of bank deposits
+
+Security deposit given
+
+Treasury shares purchased through ESOP trust
+
+S
+
+(50.00)
+
+(1.61)
+
+12587
+
+-
+
+Repayment of principal portion of lease liabiliies
+Share issue expenses
+
+(23.10)
+(116.22)
+
+(24.40)
+=
+
+Finance cost paid on lease liabilities
+
+(13.26)
+
+(14.15)
+
+Finance cost paid
+
+(0.21)
+
+(0.19)
+
+Net cash generated from/(used in) financing activities
+Net increase in cash and cash equivalents
+Net foreign exchange difference
+
+5,813.80
+1,652.50
+23.24
+
+(17.01)
+627.98
+30.34
+
+Cash and cash equivalents at year end
+
+2,675.04
+
+999.30
+
+Cash and cash equivalents at the beginning of the year
+
+999.30
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+340.98
+
+
+RateGain Travel Technologies Limited
+
+CIN : L72900DL2012PLC244966
+
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+Statement of standalone assets and lial
+
+es
+
+(in % million, except for sharo data and if othorwise stated)
+As at
+As at
+Particulars
+
+31 March 2024
+
+31 March 2023
+
+(Audited)
+
+(Audited)
+
+ASSETS
+
+Non-current assets
+Property, plant and equipment
+
+28.96
+
+22.24
+
+Right-of-use assets
+Other intangible assets
+
+112.72
+461
+
+132.72
+4.30
+
+3711.27
+
+2,200.97
+
+Intangible assets under development
+Financial assets
+Investments
+Loans
+
+1875
+
+547
+
+14.26
+-
+
+Other financial assets
+Income tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+Total non-current assets (A)
+
+16.49
+5.00
+37.60
+4.30
+3,945.17
+
+22.95
+4.74
+30.30
+6.07
+2,438.55
+
+Current assets
+Financial assets
+Investments
+Trade receivables
+Cash and cash equivalents
+
+1,563.48
+554.26
+649.42
+
+1,160.13
+208.14
+109.47
+
+1,237.26
+8.21
+5,357.56
+
+1,015.28
+1,804.31
+99.36
+
+Total current assets (B)
+
+9,618.64
+
+4,536.17
+
+Total assets (A+B)
+
+13,463.81
+
+6,974.72
+
+117.78
+12,790.27
+
+108.32
+6,470.28
+
+12,908.05
+
+6,678.60
+
+LIABILITES
+Non-current liabllities
+Financial liabilities
+Lease liabilities
+Provisions
+
+118.55
+57.95
+
+119.60
+34.38
+
+Total non-current liabilities (D)
+
+176.50
+
+153.98
+
+12.30
+
+21.39
+
+4.06
+
+7.00
+
+Bank balances other than cash and cash equivalents
+Loans
+Other financial assets
+
+Other current assets
+
+148.45
+
+139.48
+
+EQUITY AND LIABILITIES
+Equity
+
+Equity share capital
+Other equity
+
+Total equity (C)
+
+Current liabilities
+Finandial liabilities
+Lease liabilities
+Trade payables
+i. total outstanding dues of micro enterprises and small
+enterprises
+ii. total outstanding dues of creditors other than micro
+enterprises and small enterprises
+Other financial liabilities
+Other current liabilities.
+Provisions
+Income tax liabilities (net)
+Total current liabilities (E)
+
+42.04
+
+44.33
+
+227.20
+44.62
+20.75
+28.29
+379.26
+
+106.48
+48.94
+13.21
+079
+242.14
+
+Total liahilities (F=D+E)
+
+555.76
+
+396.12
+
+13,463.81
+
+6,974.72
+
+Total equity and liabilities (G+F)
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+
+RateGaln Travel Technologies Limited
+CIN: L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-Il New Delhi DL 110045
+Wobsito: www.ratogain.com; Email: compliance@rategain.com; Telophona: 0120 505 7000
+‘Statement of standalone financial results
+
+[Eem—
+1 Income
+Revanuo from operalions
+Other income
+Total income
+
+‘Quartor onded
+31 March 2024__|_31 December 2023
+(refer note 3)
+(Unaudited)
+
+(in € million, except for share data and if otherwise stated)
+Vear onded
+31 March 2023
+31 March 2024
+31 March 2023
+(refer note 3)
+(Audited)
+(Audited)
+
+49271
+194,59
+677.30
+
+46529
+140.46
+605,76
+
+31766
+5969
+37735
+
+173392
+47836
+2,21228
+
+113276
+21083
+1,361.69
+
+328,66
+204
+.97
+9434
+43301
+
+319.06
+303
+502
+5359
+380.70
+
+24105
+314
+659
+144,08
+39496
+
+124247
+1235
+2976
+333,85
+161843
+
+897,80
+1373
+2280
+32406
+1,260.39
+
+3 Profithloss) before tax (1-2)
+4 Taxexpense
+Current tax
+Deferred lax chargel(credil)
+Total tax expensel{credit)
+& Profitiloss) for the periodiyear (3 -4)
+6 Other comprehensive incomel(loss)
+() ltem that will not be reclassified to profit or loss
+- Remeasurement of the defined beneit plan
+- Income tax relating o these lems
+Total other comprehensive income(loss)
+
+24349
+
+22505
+
+7.60)]
+
+94,15
+
+.20
+
+6619
+(204)
+6445
+17934
+
+8527
+3.39
+5066
+
+044
+.21)
+(©77)
+(16.84)
+
+15907
+361)
+18546
+43868
+
+2801
+.18)
+2583
+5737
+
+(1273
+320
+©.:69)
+
+(064)
+017
+0.7
+
+(2.14)
+054
+(1.60)
+
+(14.66)|
+369
+(10.97)|
+
+(258)
+070
+(1.69]
+
+7 Total comprehensive incomef(loss) for the periodiyear (5 + )
+
+69,01
+
+16592
+
+(i8.49)
+
+2772
+
+5549
+
+8 Pald-up share capital (par value of €1/- each fully paid)
+9 Other equity
+10 Eamings | (loss) per equity share (EPSILPS)
+Basic
+Diluted
+
+1778
+
+1781
+
+108.32
+
+117.78
+1279027
+
+108.32
+647028
+
+382
+387
+
+053
+053
+
+2 Expenses
+Employoo benefils oxpanse
+Finance cosls
+Depreciation and amortisation expense
+Other expenses
+Total expenses
+
+Not annualised
+
+1.52
+1.50
+
+Not annualised
+
+148
+147
+
+Not annualised
+(16
+©.16)
+
+SIGNED FoR
+IDENTIFICATION
+PURPOSES
+
+
+RateGain Travel Technologies Limited
+CIN: L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Partl New Delhi DL 110048
+Website: www.rategain.com; Email: compliance@ratogain.com; Telephone: 0120 505 7000
+Statement of standalone cash flow
+
+(in % million, except for sharo data and if otherwise stated)
+
+Particulars
+Cash flows from Operaling acti
+
+Proft before tax
+Adjustments for.
+Depreciation and amrisation expense
+Financa cost
+Employee stock opion expense
+“Trade and olher recaivables writen off
+‘Allowance for expected credit loss.
+
+Net gain on current invesiments measured at FVTPL
+Interest income
+Unrealised foreign exchange lass/(profit)
+
+(Gain on sale of property, plant and equipment (net)
+
+Asat
+31 March 2024
+
+Asat
+31 March 2023
+
+(Audited)
+
+{Audited)
+
+59415
+2376
+1216
+47.08
+:
+7.88
+@21)
+
+(446.76)
+(0.26)|
+(0.29)|
+
+20
+280
+1295
+3124
+417
+(1.08)]
+(1038)
+
+(206.41)
+(0.58)
+
+(0.28)|
+
+Working capital adjusiments:
+Increase in trade receivables
+(Increase) Decrease in loans
+Decrease n finandial assols
+
+24151
+
+(55.04)
+
+(354.00)|
+
+(101.40))
+
+Increase in other assets.
+
+(7.20)
+
+Operating profiti(loss) befare working capital changes and other adjustments
+
+(@75)
+7303
+
+Decrease in trade payable
+Increase in other financial liabilities
+Decrease in other liabilities
+Increase in provisions
+Cash generated from/{used in) operating activities post working capital changes
+
+Income tax paidirefund net
+Net cash used in operating activities
+
+Investing activities
+
+|Purchase of property, plant and equipment, intangible assets and Right -of-use assels
+Praceeds from sale of property, plant and equipment
+
+074
+2745
+
+(74.42)
+
+(497)
+
+(141.78)|
+
+120.72
+(4.32)]
+16.45
+71.47|
+
+273
+(28.27))
+4.88
+(165.19)]
+
+(131.89)
+160.36)
+
+(28.72)
+193.89)|
+
+(21.61)
+
+(26.81)
+
+Investment in equily instruments
+
+062
+
+(1,62273)
+
+233
+
+Investments in mutual funds
+Proceeds from sale of investments in mutual funds.
+Loans given/receipt to related parties
+Investments in bonds
+Proceeds from sale of invesiments in bonds
+Proceeds from maturity of bank deposits
+
+(490.00)|
+498.26
+1,800.38
+(2,158.39)|
+1,761.42
+2,580.08
+
+(1,924.25),
+2,326.28
+(1,318.97)
+(3,119.22)]
+2,975.47
+7,709.68
+
+Financing activities
+[Proceeds from issue of equity instruments
+
+6,016.59
+
+21.74
+
+invastments in baric deposits
+Security deposits given
+Interest income
+Not cash gnerated from(used in) investing activties
+Treasury shares purchased though ESOP trust
+Repayment
+of principal portion
+of lease liabi
+Share issue expensos
+Finance cost paid on leass labltes
+
+(7.922.08)
+5
+24827
+TE227.76)
+
+=
+
+(6614.93)
+(161)
+20682
+714.79)
+
+Net cash generated from financing activities
+
+(5000)
+(10.14)
+(116.22)
+(1216)
+
+5,828.07|
+
+f
+(1296)
+
+Net increase in cash and cash equivalents
+Cash and cash equivalents at the beginning of the year
+
+539.95
+100.47
+
+2148
+88.01
+
+Cash and cash equivalents at year end
+
+045.42]
+
+(8.28)
+0.50
+
+10947
+
+CAAND/gR
+
+*
+
+RPOSEs
+
+
+Notes to Standalone and Consolidated Financial Results for the quarter and year ended 31 March 2024
+:
+l
+
+:
+
+:
+1
+x
+l
+l
+|
+
+:
+‘
+
+1 In tems of Regulation 33 of the SEBI (Listing Obligations and Disclosure Recuirements) 2015, as amended, these standalone and consoldated financial results
+(“financial results") for the year ended 31 March 2024 have been audited and recommended for approval by the Audit Commitee and accordingly have been
+approved by the Board of Direclors of RateGain Travel Technalogios Limit d (‘the Company’) al their respective moetings held on 21 May 2024. The statutory
+auditors have audited the annual financals results,
+These financial resulls have been prepared in accordance with the recognition and measurement principles of applicable Indian Accounting Standard (Ind AS')
+nolified under the Companies (Indian Accounling Standards) Rules, 2015 as specified in section 133 of the Companies Act, 2013 (read wilh SEBI Gircular
+CIRICFDIFAC/52/2016 dated 05 July 2016 and other recognised accounting practices and palicles).
+
+‘The figures for the quarter ended 31 March 2024 and 31 March 2023 are the balancing figures between audited figures for the full financial year and the reviewed
+year-to-date figures upto the third quarterof the respective financial year.
+
+During the quarter ended 31 December 2021, the Company completed its Iitial Public Offer (1PO") of 31,441,282 Equily shares (includes Equity sharos of 129,870
+reserve for Employees at discounted rate) of Face value of € 1/- each (‘equily shares") for cash at a price of Z 425/-per Equiy Share (including a share premium of 2
+424/- par Equily Share) aggregating to €13,357.35 milion, This comprises of iresh issue of 8,835,752 equily shares aggregaling up (o € 3,750 millon (the "fresh
+issue) and an Offer for Sale of 22,605,530 equily shares aggregating to 29,607.35 millan. Tha equiy shares of the Company gol listed wilh BSE Limited and
+National Stock Exchange of India Limited on 17 December 2021,
+The ullisation of he iniial public offer proceeds is summarised below:
+
+Object of the issue as per prospectus
+
+:
+
+Utilisation | Total utilised upto
+plannod as por | 31 March 2024
+prospectus
+—
+p—
+5
+262.00
+262,00
+800,00
+800.00
+500.00
+500.00
+
+(in € milion)
+t pending for
+ation as at
+31 March 2024
+
+[Repaymentprepayment of indebtedness avaled by RateGaln UK, one of our Subsidiaries, from
+Siicon Valley Bank
+[Payment of deferred consideration for DHISGO acquisiton
+B
+Strategic invesiments, acquisiions and inorganic growth
+Investment in technalogy innovation, ariicial inteligence and other organic growih inflalives
+Migration and usage of our services from sef-managed Data Centerto Amazon Web Services
+Cloud
+il
+e ol
+218.95
+[General corporate purposes
+75484
+754,66
+(XD}
+“The unuliised proceeds has been temporarlly invastadiparkad in bank account and fixed deposits.
+5 During the quarter ended 31 December 2023, the Gompany has raised maney by the way of Qualiied Institutions Placement (QIP') and alloted 9,331,259 equity
+shares of face value ¥ 1 each lo the eligible qualfied institutional buyars at @ price of ¥ 643 per aquily shares (including a premium of ¥ 642 per equily share)
+aggregating to ¥ 6,000 millon. The Issue was made in accordance SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018.
+Expenses incurred in relation to QIP amounting ¥ 116.22 million (net of taxes) have been adjusted from Securilies Premium Account. As per the placement
+document, QIP praceeds are to be uised for Stralegic investments, acquisiton and inorganic growth. As on 31 March 2024, 100% of QIP's net proceeds were
+unutiised and were temporarily parked! invested in deposits.
+‘The Company's/Group's business activiy falls within a single segment, which is providing innovative solutions to help clients in the hospiality and travel industry to
+achieve their business goals, in lerms of Ind AS 108-Segment Reporting.
+
+During the quarter ended 31 March 2024, 50,891 (for the year ended 31 March 2024, 245,094) Employee Stack Oplions ("options") have been exercised by the
+employees under the Employee Slock Option Scheme (ESOS) 2015, Employes Stock Option Scheme (ESOS) 2018 and Employee Stock Appreclation Rights
+(ESARS) 2022
+The figures of the previaus periodiyear have been regroupedie-classified to render them comparable within the figures of the current periodiyear. The impact of such
+regroupediie-classified is not material,
+For and on behalf
+of Board of Directors of RateGain Travel
+Technologies Limited
+
+Date: 21 May 2024
+Placo:
+Noida
+
+Bhanu Chopra
+Managing Director
+
+
+Walker Chandiok & Co LLP
+Walker Chandiok & Co LLP
+L 41, Connaught Circus,
+Outer Circle,
+New Delhi— 110 001
+India
+T+9111 45002219
+F+91 11 42787071
+
+Independent Auditor’s Report on Standalone Annual Financial Results of the Company Pursuant to
+the Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+(as amended)
+
+To the Board of Directors of RateGain Travel Technologies Limited
+
+Opinion
+1.
+
+2.
+
+We have audited the accompanying standalone annual financial results (‘the Statement’) of RateGain
+Travel Technologies Limited (‘the Company’) for the year ended 31 March 2024, attached herewith, being
+submitted by the Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations
+and Disclosure Requirements) Regulations, 2015 (as amended) (‘Listing Regulations’).
+In our opinion and to the best of our information and according to the explanations given to us, the
+
+Statement:
+(i)
+
+presents financial
+Regulations; and
+
+results
+
+in accordance
+
+with
+
+the
+
+requirements
+
+of Regulation
+
+33
+
+of the
+
+Listing
+
+(i) gives a true and fair view in conformity with the recognition and measurement principles laid down in
+the applicable Indian Accounting Standards (‘Ind AS’) specified under section 133 of the Companies
+Act, 2013 (‘the Act'), read with the Companies (Indian Accounting Standards) Rules, 2015, and other
+accounting principles generally accepted in India, of the standalone net profit after tax and other
+comprehensive loss and other financial information of the Company for the year ended 31 March
+2024.
+Basis for Opinion
+3. We conducted our audit in accordance with the Standards on Auditing specified under section 143(10)
+of the Act.
+Our responsibilities under those standards are further described in the Auditor's
+Responsibilities for the Audit of the Statement section of our report. We are independent of the Company
+in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India (‘the
+ICAI') together with the ethical requirements that are relevant to our audit of the financial results under
+the provisions of the Act and the rules thereunder, and we have fulfilled our other ethical responsibilities
+in accordance with these requirements and the Code of Ethics. We believe that the audit evidence
+obtained by us, is sufficient and appropriate to provide a basis for our opinion.
+
+Chattered Accountants
+Offcos in Bengakuy, Chandigaah, Chenna, Gurugram, Hyderaba, Koch,Kolkla, Mumbai, New D, Noida and Pune.
+
+Walker Chandiok & Co LLP is rogistered with
+limited liabilty with identification number AAC2085 znd il registered office at L-41 Connaught
+Circus, New Delhi, 110001, India
+
+
+Walker Chandiok &Co LLP
+
+Responsibilities of Management and Those Charged with Governance for the Statement
+
+4,
+
+This Statement has been prepared on the basis of the standalone annual financial statements and
+has been approved by the Company's Board of Directors. The Company's Board of Directors is
+responsible for the preparation and presentation of the Statement that gives a true and fair view of the
+net profit and other comprehensive loss and other financial information of the Company in accordance
+with the Ind AS specified under section 133 of the Act, read with the Companies (Indian Accounting
+Standards) Rules, 2015 and other accounting principles generally accepted in India, and in
+compliance with Regulation 33 of the Listing Regulations. This responsibility also includes
+maintenance of adequate accounting records in accordance with the provisions of the Act for
+safeguarding of the assets of the Company and for preventing and detecting frauds and other
+irregularities; selection and application of appropriate accounting policies; making judgments and
+estimates that are reasonable and prudent; and design, implementation and maintenance of adequate
+internal financial controls that were operating effectively for ensuring the accuracy and completeness
+of the accounting records, relevant to the preparation and presentation of the Statement that gives a
+true and fair view and is free from material misstatement, whether due to fraud or error.
+In preparing the Statement, the Board of Directors is responsible for assessing the Company's ability
+to continue as a going concern, disclosing, as applicable, matters related to going concern, and using
+the going concern basis of accounting unless the Board of Directors either intends to liquidate the
+Company or to cease operations, or has no realistic alternative but to do so
+
+6.
+
+The Board of Directors is also responsible for overseeing the Company’s financial reporting process.
+
+Auditor’s Responsibilities for the Audit of the Statement
+7.
+
+Our objectives are to obtain reasonable assurance about whether the Statement as a whole is free
+from material misstatement, whether due to fraud or error, and to issue an auditor's report that
+includes our opinion. Reasonable assurance is a high level of assurance but is not a guarantee that
+an audit conducted in accordance with Standards on Auditing, specified under section 143(10) of the
+Act, will always detect a material misstatement when it exists. Misstatements can arise from fraud or
+error and are considered material if, individually or in the aggregate, they could reasonably be
+expected to influence the economic decisions of users taken on the basis of this Statement.
+As part of an audit in accordance with the Standards on Auditing, specified under section 143(10) of
+the Act, we exercise professional judgment and maintain professional skepticism throughout the audit.
+
+We also:
+o
+
+Identify and assess the risks of material misstatement of the Statement, whether due to fraud or
+error, design and perform audit procedures responsive to those risks, and obtain audit evidence
+that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a
+material misstatement resulting from fraud is higher than for one resulting from error, as fraud
+may involve collusion, forgery, intentional omissions, misrepresentations, or the override of
+
+internal control;
+
+o
+
+Obtain an understanding of internal control relevant to the audit in order to design audit
+procedures that are appropriate in the circumstances. Under section 143(3) (i) of the Act, we are
+also responsible for expressing our opinion on whether the Company has in place an adequate
+internal financial controls with reference to financial statements and the operating effectiveness
+
+of such controls;
+
+Chartered Accountants
+
+o
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures made by the Board of Directors;
+
+s
+
+Conclude on the appropriateness of the Board of Directors’ use of the going concern basis of
+accounting and, based on the audit evidence obtained, whether a material uncertainty exists
+related to events or conditions that may cast significant doubt on the Company’s ability to continue
+
+
+Walker Chandiok &Co LLP
+as a going concern. If we conclude that a material uncertainty exists, we are required to draw
+attention in our auditor's report to the related disclosures in the Statement or, if such disclosures
+are inadequate, to modify our opinion. Our conclusions are based on the audit evidence obtained
+up to the date of our auditor's report. However, future events or conditions may cause the
+Company to cease to continue as a going concern; and
+o
+
+9.
+
+Evaluate the overall presentation, structure and content of the Statement, including the
+disclosures, and whether the Statement represents the underlying transactions and events in a
+manner that achieves fair presentation.
+
+We communicate with those charged with governance regarding, among other matters, the planned
+scope and timing of the audit and significant audit findings, including any significant deficiencies in
+internal control that we identify during our audit.
+
+10. We also provide those charged with governance with a statement that we have complied with relevant
+ethical requirements regarding independence, and to communicate with them all relationships and
+other matters that may reasonably be thought to bear on our independence, and where applicable,
+related safeguards.
+
+Other Matters
+11. The Statement includes the standalone financial results for the quarter ended 31 March 2024, being
+the balancing figures between the audited figures in respect of the full financial year and the published
+unaudited year-to-date figures up to the third quarter of the current financial year, which were subject
+to limited review by us.
+
+For Walker Chandiok & Co LLP
+Chartered Accountants
+Firm Registration No.:
+
+Ashish Gupta
+
+Partner
+Membership No. 504662
+UDIN: 24504662BKGECU1852
+
+Place: New Delhi
+Date: 21 May 2024
+
+Chartered Accountants
+
+
+Walker Chandiok &Co LLP
+
+Walker Chandiok & Go LLP
+L 41, Connaught Gircus,
+Outer Circle,
+New Delhi - 110 001
+India
+T+9111 45002219
+F+91 11 42787071
+
+Independent Auditor’s Report on Consolidated Annual Financial Results of the Company Pursuant to the
+Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as
+amended)
+To the Board of Directors of RateGain Travel Technologies Limited
+Opinion
+We have audited the accompanying consolidated annual financial results (‘the Statement’) of RateGain Travel
+Technologies Limited (‘the Holding Company’) and its subsidiaries (the Holding Company and its subsidiaries
+together referred to as 'the Group’), for the year ended 31 March 2024, attached herewith, being submitted by the
+Holding Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (as amended) (‘Listing Regulations').
+. In our opinion and to the best of our information and according to the explanations given to us and based on the
+consideration of the reports of other auditors on separate audited financial statements of the subsidiaries as referred
+to in paragraph 12 below, the Statement:
+(i)
+
+includes the annual financial results of the entities listed in Annexure 1;
+
+(ii) presents financial results in accordance with the requirements of Regulation 33 of the Listing Regulations; and
+(iii) gives a true and fair view in conformity with the recognition and measurement principles laid down in the
+applicable Indian Accounting Standards (‘Ind AS’) prescribed under section 133 of the Companies Act, 2013
+(‘the Act’) read with the Companies (Indian Accounting Standards) Rules, 2015, and other accounting principles
+generally accepted in India, of the consolidated net profit after tax and other comprehensive income and other
+financial information of the Group for the year ended 31 March 2024.
+
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing specified under section 143(10) of the Act.
+Qur responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the
+Statement section of our report. We are independent of the Group in accordance with the Code of Ethics issued by
+the Institute of Chartered Accountants of India (‘the ICAI') together with the ethical requirements that are relevant to
+our audit of the financial results under the provisions of the Act, and the rules thereunder, and we have fulfilled our
+other ethical responsibilities in accordance with these requirements and the Code of Ethics. We believe that the
+audit evidence obtained by us together with the audit evidence obtained by the other auditors in terms of their reports
+referred to in paragraph 12 of the Other Matter section below, is sufficient and appropriate to provide a basis for our
+opinion.
+cma*
+
+IO
+
+¢,
+
+Charered Accountants
+Ofices I Bongaluu, Ghandigart, Ghennal, Gurugrem, Hydesahad, Koch, Koketa, Mumbal, Now Del, Noida anc Puno
+
+Walker Chandiok & Co LLP is registered wilh limited
+Hiabiity with identication number AAC-2085 and ils
+registered office at L-41 Connaught Circus, New
+Delh, 110001, India
+
+
+Walker Chandiok &Co LLP
+Responsibilities of Management and Those Charged with Governance for the Statement
+
+The Statement, which is the responsibility of the Holding Company's management and has been approved by the
+Holding Company's Board of Directors, has been prepared on the basis of the consolidated annual financial
+statements. The Holding Company'’s Board of Directors is responsible for the preparation and presentation of the
+Statement that gives a true and fair view of the consolidated net profit and other comprehensive income, and other
+financial information of the Group in accordance with the Ind AS prescribed under section 133 of the Act read with
+the Companies (Indian Accounting Standards) Rules, 2015 and other accounting principles generally accepted in
+India and in compliance with Regulation 33 of the Listing Regulations. The Holding Company’s Board of Directors
+is also responsible for ensuring accuracy of records including financial information considered necessary for the
+preparation of the Statement. Further, in terms of the provisions of the Act, the respective Board of Directors of the
+companies included in the Group , are responsible for maintenance of adequate accounting records in accordance
+with the provisions of the Act, for safeguarding of the assets of the Group and for preventing and detecting frauds
+and other irregularities; selection and application of appropriate accounting policies; making judgments and
+estimates that are reasonable and prudent; and design, implementation and maintenance of adequate internal
+financial controls, that were operating effectively, for ensuring the accuracy and completeness of the accounting
+records, relevant to the preparation and presentation of the financial results, that give a true and fair view and are
+
+free from material misstatement, whether due to fraud or error. These financial results have been used for the
+purpose of preparation of the Statement by the Directors of the Holding Company, as aforesaid.
+In preparing the Statement, the respective Board of Directors of the companies included in the Group are responsible
+for assessing the ability of the Group to continue as a going concern, disclosing, as applicable, matters related to
+going concern and using the going concern basis of accounting, unless the respective Board of Directors either
+intends to liquidate the Group or to cease operations, or has no realistic alternative but to do so
+Those respective Board of Directors are also responsible for overseeing the financial reporting process of the
+companies included in the Group.
+Auditor’s Responsibilities for the Audit of the Statement
+
+Our objectives are to obtain reasonable assurance about whether the Statement as a whole is free from material
+misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable
+assurance is a high level of assurance but is not a guarantee that an audit conducted in accordance with Standards
+on Auditing specified under section 143(10) of the Act will always detect a material misstatement, when it exists.
+Misstatements can arise from fraud or error, and are considered material if, individually, or in the aggregate, they
+could reasonably be expected to influence the economic decisions of users taken on the basis of this Statement.
+As part of an audit in accordance with the Standards on Auditing specified under section 143(10) of the Act, we
+exercise professional judgment and maintain professional skepticism throughout the audit. We also:
+o
+
+ldentify and assess the risks of material misstatement of the Statement, whether due to fraud or error, design
+and perform audit procedures responsive to those risks, and obtain audit evidence that is sufficient and
+appropriate to provide a basis for our opinion. The risk of not detecting a material misstatement resulting from
+fraud is higher than for one resulting from error, as fraud may involve collusion, forgery, intentional omissions,
+misrepresentations, or the override of internal control;
+
+o
+
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures that are
+appropriate in the circumstances. Under section 143(3) (i) of the Act, we are also responsible for expressing
+our opinion on whether the Holding Company has adequate internal financial controls with reference to financial
+statements in place and the operating effectiveness of such controls;
+
+o
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates and
+related disclosures made by the Board of Directors;
+
+s
+
+Conclude on the appropriateness of Board of Directors's use of the going concern basis of accounting and,
+based on the audit evidence obtained, whether a material uncertainty exists related to events or conditions that
+may cast significant doubt on the ability of the Group to continue as a going concern. If we conclude that a
+material uncertainty exists, we are required to draw attention in our auditor's report to the related disclosures
+in the Statement or, if such disclosures are inadequate, to modify our opinion. Our conclusi
+are based on
+the audit evidence obtained up to the date of our auditor's report. However, future everis
+ti
+cause the Group to cease to continue as a going concern;
+
+Chartered Accountants
+
+A
+
+
+Walker Chandiok &Co LLP
+
+9.
+
+«
+
+Evaluate the overall presentation, structure and content of the Statement, including the disclosures, and
+whether the Statement represents the underlying transactions and events in a manner that achieves fair
+presentation; and
+
+o
+
+Obtain sufficient appropriate audit evidence regarding the financial statements of the entities within the Group,
+to express an opinion on the Statement. We are responsible for the direction, supervision and performance of
+the audit of financial information of such entities included in the Statement, of which we are the independent
+auditors. For the other entities included in the Statement, which have been audited by the other auditors, such
+other auditors remain responsible for the direction, supervision and performance of the audits carried out by
+them. We remain solely responsible for our audit opinion.
+
+We communicate with those charged with governance of the Holding Company regarding, among other matters,
+the planned scope and timing of the audit and significant audit findings, including any significant deficiencies in
+
+internal control that we identify during our audit.
+10.
+
+We also provide those charged with governance with a statement that we have complied with relevant ethical
+requirements regarding independence, and to communicate with them all relationships and other matters that may
+reasonably be thought to bear on our independence, and where applicable, related safeguards.
+
+11. We also performed procedures in accordance with SEBI Circular CIRICFD/CMD1/44/2019 dated 29 March 2019,
+issued by the SEBI under Regulation 33 (8) of the Listing Regulations, to the extent applicable.
+
+Other Matters
+12. We did not audit the annual financial statements of 2 subsidiaries included in the Statement, whose financial
+information reflects total assets of Z 3,044.17 million as at 31 March 2024, total revenues of ¥ 3,540.92 million, total
+111.92
+net profit after tax of Z 554.65 million, total comprehensive income of ¥ 654.65 million and cash inflows of
+have
+statements
+financial
+annual
+These
+million for the year ended on that date, as considered in the Statement.
+our
+and
+management,
+the
+by
+us
+to
+furnished
+been
+have
+reports
+audit
+whose
+been audited by other auditors and
+opinion in so far as it relates to the amounts and disclosures included in respect of these subsidiaries is based solely
+on the audit reports of such other auditors and the procedures performed by us as stated in paragraph 11 above.
+
+Our opinion is not modified in respect of this matter with respect to our reliance on the work done by and the reports
+
+of the other auditors.
+13. The Statement includes the consolidated financial results for the quarter ended 31 March 2024, being the balancing
+figures between the audited consolidated figures in respect of the full financial year and the published unaudited
+year-to-date consolidated figures up to the third quarterof the current financial year, which were subject to limited
+review by us.
+
+For Walker Chandiok & Co LLP
+Chartered Accountan
+
+Firm Registratio001076N/N500013
+
+W
+hish
+
+Gupta
+
+Partner
+Membership No. 504662
+UDIN: 24504662BKGECT1723
+
+Place: New Delhi
+Date: 21 May 2024
+
+Chartored Accountants
+
+
+Walker Chandiok &Co LLP
+
+Annexure 1
+List of entities included in the Statement
+Name of Holding Company
+1. RateGain Travel Technologies Limited
+
+CoNOaR®N S
+
+Name of Subsidiary Company
+. RateGain Technologies Limited, UK
+. RateGain Spain, S.L.
+RateGain Technologies Inc, USA
+
+. BCV Social LLC
+Myhotelshop Gmbh
+. Myhotelshop S.L. (up to 25 October 2023)
+
+. RateGain Adara Inc., USA
+. RateGain Technologies LLC, Sharjah, UAE
+. RateGain Adara Japan GK (w.e.f 17 November 2023)
+
+Chartered Accountants
+
+
