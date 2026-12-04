@@ -6,49 +6,49 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Mekima Corporation, a promoter-group member holding 4.49%, was reclassified from promoter group to public with NSE and BSE approval on 6 August 2021. Promoter-group holding fell from 59.62% to 55.13%. The remaining promoters are unchanged and nobody arrived.
+**Ownership — A promoter leaves; no new one arrives.** Mekima Corporation, a promoter-group member holding 4.49%, was reclassified from promoter to public category after both exchanges approved it on 6 August 2021. Promoter holding fell from 59.62% to 55.13%. The remaining promoters still control the company.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Mekima Corporation | other | 4.49% | 4.49% (now classified as public) |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Mekima Corporation: **4.49%**, kept as a public shareholder; Staying promoter — Remaining promoter and promoter group of HEG Limited: **55.13%**. *Basis: Post-reclassification, on NSE and BSE approval received 6 August 2021; Mekima's shares counted as public.*
+**Final shareholding:** Outgoing promoter — Mekima Corporation: **4.49%**, kept as a public shareholder; Staying promoter — Remaining promoter and promoter group: **55.13%**. *Basis: Post-reclassification, on BSE and NSE approval received 6 August 2021; Mekima's shares now count as public.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Mekima Corporation asked to be reclassified from promoter group to public. The board approved on 12 November 2020, the company applied to the exchanges on 17 March 2021, and NSE and BSE approved on 6 August 2021. No share sale is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Mekima Corporation asked to be reclassified from promoter group to public. The board approved it on 12 November 2020, the company applied on 17 March 2021, and NSE and BSE approved on 6 August 2021. No share sale is stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Mekima Corporation, a promoter-group member holding 4.49%, was reclassified from promoter group to public with NSE and BSE approval on 6 August 2021. Promoter-group holding fell from 59.62% to 55.13%. The remaining promoters are unchanged and nobody arrived.
+**What is happening:** Mekima Corporation, a promoter-group member holding 4.49%, was reclassified from promoter to public category after both exchanges approved it on 6 August 2021. Promoter holding fell from 59.62% to 55.13%. The remaining promoters still control the company.
 
 - **Leaving as promoter:** Mekima Corporation, 4.49% → 4.49% (kept, now as a public shareholder)
-- **Staying as promoter:** Remaining promoter and promoter group of HEG Limited, 55.13% → 55.13%
+- **Staying as promoter:** Remaining promoter and promoter group, 55.13% → 55.13%
 - **Arriving as promoter:** nobody
-- **Control:** Promoter and promoter group holding 59.62%, including Mekima Corporation → Remaining promoter and promoter group holding 55.13%; Mekima Corporation now public
+- **Control:** Promoter and promoter group, holding 59.62% → The same promoter and promoter group without Mekima Corporation, holding 55.13%
 
-**Final shareholding:** Outgoing promoter — Mekima Corporation: **4.49%**, kept as a public shareholder; Staying promoter — Remaining promoter and promoter group of HEG Limited: **55.13%**. *Basis: Post-reclassification, on NSE and BSE approval received 6 August 2021; Mekima's shares counted as public.*
+**Final shareholding:** Outgoing promoter — Mekima Corporation: **4.49%**, kept as a public shareholder; Staying promoter — Remaining promoter and promoter group: **55.13%**. *Basis: Post-reclassification, on BSE and NSE approval received 6 August 2021; Mekima's shares now count as public.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Mekima Corporation asked to be reclassified from promoter group to public. The board approved on 12 November 2020, the company applied to the exchanges on 17 March 2021, and NSE and BSE approved on 6 August 2021. No share sale is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Mekima Corporation asked to be reclassified from promoter group to public. The board approved it on 12 November 2020, the company applied on 17 March 2021, and NSE and BSE approved on 6 August 2021. No share sale is stated.
 
 **Share price since the announcement:** ₹705.00 (2020-11-13); ₹141.00 in today's shares → ₹331.80 on 2026-12-01: **+15.2% a year**† (+135.3% in 6.0 years); Nifty 500 +15.0% a year (+133.4%). Price only, dividends not included. Allows for: FVSPLT FRM RS 10 TO RS 2 on 2024-10-18. † DEMERGER on 2026-09-07 fell in between: the two prices are not directly comparable.
 
-> **Small holding.** The promoter who left held only 4.49% of the company; the promoter who stays — Remaining promoter and promoter group of HEG Limited, 55.13% → 55.13% — is unchanged. Control after: Remaining promoter and promoter group holding 55.13%; Mekima Corporation now public.
+> **Small holding.** The promoter who left held only 4.49% of the company; the promoter who stays — Remaining promoter and promoter group, 55.13% → 55.13% — is unchanged. Control after: The same promoter and promoter group without Mekima Corporation, holding 55.13%.
 
-**How it was structured:** Single leg: a reclassification, with no shares sold or issued. The board approved Mekima Corporation's request on 12 November 2020, the company applied to the exchanges on 17 March 2021, and NSE and BSE approved on 6 August 2021. Mekima's 4.49% moved from promoter group to public, cutting promoter holding from 59.62% to 55.13%.
+**How it was structured:** Single leg, no shares traded. Mekima Corporation, a promoter-group member holding 1,732,389 shares (4.49%), asked to be reclassified as a public shareholder. The board approved on 12 November 2020, the company applied to the exchanges on 17 March 2021, and both approved on 6 August 2021. Promoter holding fell from 59.62% to 55.13%; public rose to 44.87%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Mekima Corporation (promoter group) | Mekima Corporation (public shareholder) | 1,732,389 | 4.49% | — | — | completed |
+| reclassification of promoters | Mekima Corporation (promoter group) | Mekima Corporation (public category) | 1,732,389 | 4.49% | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-11-12 | Board approved Mekima Corporation's request to move from promoter group to public, subject to shareholder and exchange approval. | — | — | ₹719.05 | +0.6% | — | — | — | — | Board outcome, 13 Nov 2020 |
-| 2021-03-17 | The company applied to NSE and BSE to reclassify Mekima Corporation from promoter group to public. | — | — | ₹1,543.55 | −3.7% | +114.7% | — | — | — | Approval intimation, 6 Aug 2021 |
-| 2021-03-18 | The company's intimation that it had submitted the reclassification application was published by the exchange. | — | — | ₹1,564.40 | +1.4% | +1.4% | — | — | — | Exchange update, 18 Mar 2021 |
-| 2021-08-06 | NSE and BSE approved the reclassification; Mekima Corporation's 1,732,389 shares (4.49%) are now counted as public. **Control: Remaining promoter and promoter group.** | — | — | ₹2,365.55 | +0.0% | +51.2% | — | 55.13% | 55.13% | Approval intimation, 6 Aug 2021 |
-| 2021-09-30 | The quarter-end shareholding register showed promoter and promoter group holding at 55.13%. | — | — | ₹2,248.00 | −2.8% | −5.0% | — | 55.13% | 55.13% | NSE shareholding register, Sep 2021 |
+| 2020-11-12 | Board approved Mekima Corporation's request to move from promoter group to public, subject to member, exchange and regulatory approvals. | — | — | ₹719.05 | +0.6% | — | — | — | — | Board outcome filing, 13 Nov 2020 |
+| 2021-03-17 | The company filed its application with NSE and BSE to reclassify Mekima Corporation from promoter group to public. | — | — | ₹1,543.55 | −3.7% | +114.7% | — | — | — | Exchange intimation, 6 Aug 2021 |
+| 2021-03-18 | The company informed the exchange that the reclassification application for Mekima Corporation had been submitted. | — | — | ₹1,564.40 | +1.4% | +1.4% | — | — | — | Exchange intimation, 18 Mar 2021 |
+| 2021-08-06 | NSE and BSE both approved the reclassification; Mekima Corporation's 1,732,389 shares (4.49%) moved from promoter to public category. | — | — | ₹2,365.55 | +0.0% | +51.2% | — | 55.13% | 55.13% | Exchange intimation, 6 Aug 2021 |
+| 2021-09-30 | The quarter-end shareholding register showed promoter and promoter group holding at 55.13%. | — | — | ₹2,248.00 | −2.8% | −5.0% | — | 55.13% | 55.13% | NSE shareholding register, 30 Sep 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹2,248.00 | −2.8% | −5.0% | — | — | **55.13%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹714.55 on 2020-11-11, the last close before the first step → ₹331.80 on 2026-12-01: **+132.2%** (Nifty 500 +134.1% over the same days).†
@@ -57,9 +57,9 @@
 
 *† DEMERGER on 2026-09-07 fell between these two prices: they are not directly comparable.*
 
-**Before:** Promoter and promoter group held 59.62% (23,010,031 shares), including Mekima Corporation's 4.49% (1,732,389 shares). Public shareholders held 40.38% (15,585,475 shares).
+**Before:** Promoter and promoter group, including Mekima Corporation (4.49%), held 23,010,031 shares (59.62%). Public shareholders held 15,585,475 shares (40.38%).
 
-**After:** Remaining promoter and promoter group hold 55.13% (21,277,642 shares). Public shareholders hold 44.87% (17,317,864 shares), including Mekima Corporation's 4.49%.
+**After:** Promoter and promoter group hold 21,277,642 shares (55.13%). Public shareholders hold 17,317,864 shares (44.87%), including Mekima Corporation's 1,732,389 shares (4.49%).
 
 - In the documents: “Consequent to the above said approval for reclassification, Mekima Corporation will not be part of Promoter Group of the Company.”
 

@@ -15,7 +15,7 @@
 | E9 Ownership timelines vs NSE's register | 38 of 39 read step by step; 38 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 34, differs at 0 |
 | E10 Listed and trading | 39 of 39 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 1 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
 | E11 Final holdings and the route of acquisition | 34 of 39 ownership changes state the final holding of every side; 39 state the route; the new promoter group agrees with NSE's register (within two points) at 29, differs at 2; a route of 'open offer' and an open-offer filing disagree at 2; 10 companies not yet reviewed |
-| E12 Share prices beside the timelines | 742 of 742 dated steps carry a price (0 are dates after the last price file, 0 others have none); 60 session closes compared with a second source (_all_daily_long.csv): 60 agree within 1%, 0 differ; 8 of 8 splits and bonuses borne out by the price on the ex-date; 39 of 39 changes have the announcement and present price (0 companies not yet reviewed) |
+| E12 Share prices beside the timelines | 757 of 757 dated steps carry a price (0 are dates after the last price file, 0 others have none); 60 session closes compared with a second source (_all_daily_long.csv): 60 agree within 1%, 0 differ; 8 of 8 splits and bonuses borne out by the price on the ex-date; 39 of 39 changes have the announcement and present price (0 companies not yet reviewed) |
 
 **Hard failures:** none.
 
@@ -56,7 +56,7 @@
 | **EMBDL** | 0.0% (2024-09-30) → 42.66% (2025-09-30) | +42.66 | above 25%, from nil | change_of_control | The company had no promoter. NAM Estates, an Embassy Group entity, merged into it under a scheme effective January 24, 2025. Jitendra Virwani, Aditya Virwani and Embassy… | — |
 | **ORIENTCEM** | 37.9% (2024-09-30) → 72.66% (2025-09-30) | +34.76 | above 50% | change_of_control | Ambuja Cements, an Adani Group company, bought the CK Birla promoter group's entire stake and shares from certain public shareholders on 22 April 2025, taking sole contr… | — |
 | **APTUS** | 53.91% (2024-09-30) → 23.87% (2025-09-30) | -30.04 | below 50%, below 25% | promoter_exit | WestBridge Crossover Fund, a promoter, sold 13.26% in June 2025 and its remaining 16.19% on the exchange on 4 September 2025, taking its holding to nil. Its group trusts… | — |
-| **RELIGARE** | 0.0% (2024-09-30) → 25.83% (2025-09-30) | +25.83 | above 25%, from nil | change_of_control | Religare had no identifiable promoter. The Burman Group, a 21.10% public shareholder, completed its open offer in February 2025, took its stake to 25.16%, acquired contr… | — |
+| **RELIGARE** | 0.0% (2024-09-30) → 25.83% (2025-09-30) | +25.83 | above 25%, from nil | change_of_control | Religare had no identifiable promoter. Four Burman Group companies, already public shareholders with about 21%, completed their open offer in February 2025, took their h… | — |
 | **NAZARA** | 10.05% (2024-09-30) → 35.46% (2025-09-30) | +25.41 | above 25% | new_co_promoter | Axana Estates LLP subscribed to a 5.40% preferential issue at ₹990, which triggered a 26% open offer with Plutus Wealth Management LLP. After the offer the acquirers wer… | — |
 | **EPL** | 51.47% (2024-09-30) → 26.4% (2025-09-30) | -25.07 | below 50% | stake_change_no_control_change | Blackstone's vehicle Epsilon BidCo sold 24.9% of EPL to Indorama Netherlands B V (Indorama Ventures) under a share purchase agreement. Blackstone remains the promoter wi… | — |
 | **CLEAN** | 74.97% (2024-09-30) → 50.97% (2025-09-30) | -24.00 | — | stake_change_no_control_change | A faction of the Boob family, six promoters, sold 24.0% of the capital in August 2025. Promoter holding fell from 74.97% to 50.97%. The sellers remain promoters with sma… | — |
@@ -82,7 +82,7 @@
 | **MOTHERSON** | 58.13% (2024-09-30) → 48.58% (2025-09-30) | -9.55 | below 50% | promoter_exit | Sumitomo Wiring Systems and its group entity H. K. Wiring Systems were reclassified from promoter and promoter group to public on 7 May 2025. They kept their 9.53% share… | — |
 | **PFOCUS** | 69.87% (2024-09-30) → 60.8% (2025-09-30) | -9.07 | — | promoter_exit | Monsoon Studio Private Limited, a promoter-group entity, was reclassified to public after the exchanges gave no-objection on 2 September 2025. The Malhotra promoters rem… | — |
 | **STARCEMENT** | 66.47% (2024-09-30) → 57.59% (2025-09-30) | -8.88 | — | stake_change_no_control_change | The promoter group led by Sajjan Bhajanka sold 9.06% of the capital on the open market, and bought 0.31%. UltraTech Cement acquired 8.42% on the open market as a non-pro… | — |
-| **TI** | 40.14% (2024-09-30) → 31.5% (2025-11-20) | -8.64 | — | dilution_only | The promoter-and-group holding fell from 40.14% to 31.5% while the promoters disclosed no sales or purchases. This points to dilution from new shares issued by the compa… | — |
+| **TI** | 40.14% (2024-09-30) → 31.5% (2025-11-20) | -8.64 | — | dilution_only | The company issued 1.438 crore new shares on 29 September 2025 and 3.7715 crore more on 20 November 2025 when non-promoter warrant holders converted. All allottees were… | — |
 | **360ONE** | 14.78% (2024-10-29) → 6.26% (2025-09-30) | -8.52 | — | promoter_exit | Promoters Nirmal Jain and Venkataraman Rajamani, with sixteen related promoter-group entities, were reclassified from promoter to public on 5 May 2025. Their shares simp… | — |
 | **GVT&D** | 59.38% (2024-09-30) → 51.0% (2025-09-30) | -8.38 | — | stake_change_no_control_change | Promoter Grid Equipments Private Ltd sold 8.38% of the capital, disclosed on 2024-11-29. Promoter-group holding fell from 59.38% to 51.0% and stayed there through Septem… | — |
 | **ONESOURCE** | 37.77% (2024-12-01) → 29.77% (2025-09-30) | -8.00 | — | stake_change_no_control_change | Promoter Tenshi Pharmaceuticals sold 3.49% in the open market, disclosed on 4 February 2025, and held 34.28% afterwards. The promoter-group holding fell from 37.77% to 2… | — |
@@ -327,7 +327,7 @@ The reading is shown the register's quarter-end figures, so agreement here confi
 | **ORIENTCEM** | 4 | 21 | 10 | 12 | 72.66% | 72.66% | 0.0 | — |
 | **PFOCUS** | 3 | 11 | 8 | 6 | 60.8% | 60.8% | 0.0 | — |
 | **RBLBANK** | 3 | 12 | 4 | 2 | — | 0% | — | — |
-| **RELIGARE** | 3 | 36 | 5 | 4 | 25.83% | 25.83% | 0.0 | — |
+| **RELIGARE** | 4 | 51 | 5 | 4 | 25.83% | 25.83% | 0.0 | — |
 | **RKFORGE** | 1 | 3 | 2 | 1 | — | 43.13% | — | — |
 | **SAMMAANCAP** | 4 | 16 | 9 | 2 | — | 0% | — | — |
 | **SANOFICONR** | 4 | 24 | 13 | 6 | 71.27% | 71.27% | 0.0 | — |
@@ -383,7 +383,7 @@ Each ownership change states what the outgoing and the new promoter hold at the 
 | **ORIENTCEM** | completed | 0% | 72.66% | — | 72.66% | 72.66% (2025-09-30) | 0.0 | yes | Share purchase (buyout) + Open offer | no ≠ route | — |
 | **PFOCUS** | completed | not stated | — | 60.8% | 60.8% | 60.8% (2025-09-30) | 0.0 | — | Reclassification | no | — |
 | **RBLBANK** | in progress | — | 60% | — | 60% | 0.0% (2025-09-30) | — | yes | Preferential issue + Open offer | yes | — |
-| **RELIGARE** | completed | — | 25.83% | — | 25.83% | 25.83% (2025-09-30) | 0.0 | yes | Block / bulk deal + Open offer + Preferential issue | yes | — |
+| **RELIGARE** | completed | — | 25.83% | — | 25.83% | 25.83% (2025-09-30) | 0.0 | yes | Block / bulk deal + Open offer | yes | — |
 | **RKFORGE** | in progress | 3.59% | — | 39.54% | 39.54% | 43.13% (2025-09-30) | — | yes | Reclassification | no | — |
 | **SAMMAANCAP** | in progress | — | 41.2% | — | 41.2% | 0.0% (2025-09-30) | — | yes | Preferential issue + Warrants / convertibles + Open offer | yes | — |
 | **SANOFICONR** | completed | 0% | 71.27% | — | 71.27% | 71.27% (2025-09-30) | 0.0 | yes | Parent acquired (indirect) + Open offer | no ≠ route | — |

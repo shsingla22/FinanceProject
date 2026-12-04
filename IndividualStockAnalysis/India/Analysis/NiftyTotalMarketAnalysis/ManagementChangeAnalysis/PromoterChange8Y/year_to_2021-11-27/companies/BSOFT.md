@@ -6,35 +6,35 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** On 2020-12-09 Birlasoft said it had received approval to reclassify certain shareholders from the Promoter and Promoter Group category to the Public category. The filings do not name them or their stake. The remaining promoter group held 40.66% at 2021-09-30.
+**Ownership — A promoter leaves; no new one arrives.** On 9 December 2020 the company reported that approval had been received to reclassify certain shareholders from the Promoter and Promoter Group category to Public. The application had been made in September 2020. The remaining promoter group held 40.66% at 30 September 2021.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | not stated (shareholders reclassified from promoter group to public) | other | — | — |
+| Outgoing | not stated (shareholders reclassified from Promoter and Promoter Group to Public) | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — not stated: not stated; Staying promoter — Remaining promoter and promoter group: **40.66%**. *Basis: Exchange shareholding register as of 2021-09-30, after the reclassification approval.*
+**Final shareholding:** Outgoing promoter — not stated: not stated; Staying promoter — Remaining promoter and promoter group: **40.66%**. *Basis: Exchange shareholding register as at 30 September 2021, after the reclassification approval.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Certain shareholders left the promoter group by reclassification to the Public category under Regulation 31A. The company applied to BSE and NSE on 2020-09-17 and reported approval on 2020-12-09. No sale, buyer or price is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Certain shareholders left the promoter group by reclassification to the public category under Regulation 31A. The company applied to BSE and NSE on 17 September 2020 and reported approval on 9 December 2020. Their names and stakes are not stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** On 2020-12-09 Birlasoft said it had received approval to reclassify certain shareholders from the Promoter and Promoter Group category to the Public category. The filings do not name them or their stake. The remaining promoter group held 40.66% at 2021-09-30.
+**What is happening:** On 9 December 2020 the company reported that approval had been received to reclassify certain shareholders from the Promoter and Promoter Group category to Public. The application had been made in September 2020. The remaining promoter group held 40.66% at 30 September 2021.
 
 - **Leaving as promoter:** not stated
 - **Staying as promoter:** Remaining promoter and promoter group, 40.66%
 - **Arriving as promoter:** nobody
-- **Control:** not stated → Remaining promoter group, 40.66% (names not stated)
+- **Control:** Promoter and promoter group (names not stated) → Remaining promoter and promoter group, 40.66% (names not stated)
 
-**Final shareholding:** Outgoing promoter — not stated: not stated; Staying promoter — Remaining promoter and promoter group: **40.66%**. *Basis: Exchange shareholding register as of 2021-09-30, after the reclassification approval.*
+**Final shareholding:** Outgoing promoter — not stated: not stated; Staying promoter — Remaining promoter and promoter group: **40.66%**. *Basis: Exchange shareholding register as at 30 September 2021, after the reclassification approval.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Certain shareholders left the promoter group by reclassification to the Public category under Regulation 31A. The company applied to BSE and NSE on 2020-09-17 and reported approval on 2020-12-09. No sale, buyer or price is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Certain shareholders left the promoter group by reclassification to the public category under Regulation 31A. The company applied to BSE and NSE on 17 September 2020 and reported approval on 9 December 2020. Their names and stakes are not stated.
 
 **Share price since the announcement:** ₹194.00 (2020-09-17) → ₹301.05 on 2026-12-01: **+7.3% a year** (+55.2% in 6.2 years); Nifty 500 +16.2% a year (+153.5%). Price only, dividends not included.
 
-**How it was structured:** A single leg: reclassification of certain shareholders from the Promoter and Promoter Group category to the Public category. Birlasoft applied to BSE and NSE on 2020-09-17 and said on 2020-12-09 that approval was received. No sale, issue or transfer of shares is stated. The remaining promoter group held 40.66% at 2021-09-30.
+**How it was structured:** A single leg: reclassification of certain shareholders from the Promoter and Promoter Group category to Public. The application went to BSE and NSE in September 2020 and approval was reported on 9 December 2020. The documents state no transfer of shares. The remaining promoter group held 40.66% at 30 September 2021.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -42,16 +42,16 @@
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-09-17 | Birlasoft told the exchange it had applied to BSE and NSE to reclassify certain promoter-group shareholders as public. | — | — | ₹194.00 | −2.9% | — | — | — | — | Exchange update, 17 Sep 2020 |
-| 2020-12-09 | Birlasoft said it had received approval to reclassify the shareholders from Promoter and Promoter Group to Public. | — | — | ₹206.25 | +2.6% | +6.3% | — | — | — | Exchange update, 9 Dec 2020 |
-| 2021-09-30 | The NSE shareholding register showed the promoter and promoter group holding 40.66% at the quarter end. | — | — | ₹409.65 | −0.1% | +98.6% | — | 40.66% | 40.66% | NSE shareholding register, 30 Sep 2021 |
+| 2020-09-17 | Birlasoft reported applying to BSE and NSE to reclassify certain shareholders from Promoter and Promoter Group to Public. | — | — | ₹194.00 | −2.9% | — | — | — | — | Exchange update, 17 September 2020 |
+| 2020-12-09 | Birlasoft reported that approval had been received to reclassify the shareholders from Promoter and Promoter Group to Public. | — | — | ₹206.25 | +2.6% | +6.3% | — | — | — | Exchange update, 9 December 2020 |
+| 2021-09-30 | The promoter and promoter group held 40.66% at the quarter end. | — | — | ₹409.65 | −0.1% | +98.6% | — | 40.66% | 40.66% | NSE shareholding register, 30 September 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹409.65 | −0.1% | +98.6% | — | — | **40.66%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹199.70 on 2020-09-16, the last close before the first step → ₹301.05 on 2026-12-01: **+50.8%** (Nifty 500 +151.7% over the same days).
 
-**Before:** Not stated. The filings do not give the promoter group's or the public's holding before the reclassification, nor name the shareholders reclassified or their stake.
+**Before:** Promoter and promoter group, names and percentages not stated; public holding not stated.
 
-**After:** Remaining promoter and promoter group: 40.66% at 2021-09-30 (names not stated). Reclassified shareholders now count as public; their stake and the public's total are not stated.
+**After:** Remaining promoter and promoter group held 40.66% at 30 September 2021 (names not stated). The reclassified shareholders are counted as public; their holding is not stated.
 
 - In the documents: “BIRLASOFT LIMITED has informed the Exchange regarding 'Intimation of approval received for re-classification of shareholders of Birlasoft Limited ( the Company ) from the Promoter and Promoter Group category to the Public category under Regulations 30 and 31A of the Securities and Exchange Board of India (Listing Obligations Disclosure Requirements) Regulations, 2015 ( Listing Regulations ).'.”
 
@@ -85,7 +85,7 @@
 
 ### 3. Track record — the outgoing management
 
-**not stated (shareholders reclassified from promoter group to public)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**not stated (shareholders reclassified from Promoter and Promoter Group to Public)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

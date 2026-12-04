@@ -6,83 +6,88 @@
 
 ### 1. What is changing
 
-**Ownership — New co-promoter beside the existing one.** Reliance New Energy Solar, a wholly owned subsidiary of Reliance Industries, agreed on 10 October 2021 to acquire 40% of the company through a preferential issue, purchases from the promoters and an open offer. Shapoorji Pallonji and Khurshed Daruvala remain promoters alongside Reliance.
+**Ownership — New co-promoter beside the existing one.** Reliance New Energy Solar, a wholly owned subsidiary of Reliance Industries, agreed on 10 October 2021 to take 40% of the company through a preferential issue, purchases from the promoters and an open offer. Shapoorji Pallonji and Khurshed Daruvala remain promoters alongside it.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
 | Incoming | Reliance New Energy Solar Limited | strategic buyer | — | 40.00% |
 
-**Final shareholding:** New promoter — Reliance Industries (Reliance New Energy Solar Limited): **40%** on completion; Staying promoter — Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Daruvala family (Khurshed Daruvala; Kainaz Khurshed Daruvala): **26.48%** (was 68.46%) on completion. *Basis: On completion, of emerging voting capital, assuming nil open-offer acceptance; 26.48% covers the two sellers only.*
+**Final shareholding:** New promoter — Reliance Industries (Reliance New Energy Solar Limited): **40%** on completion; Staying promoter — Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Daruvala family (Khurshed Yazdi Daruvala; Kainaz Khurshed Daruvala): **34.1%** (was 68.46%) on completion. *Basis: On completion, of Emerging Voting Capital, assuming nil open-offer acceptance; staying figure derived as the remainder.*
 
-**How the stake was acquired:** Preferential issue + Share purchase (buyout) + Open offer — Reliance will subscribe to 2,93,33,333 new shares (15.46%) at ₹375, then buy 1,84,00,000 shares (9.70%) from Shapoorji Pallonji at ₹375. It has made an open offer for 25.90% at ₹375, and will buy further promoter shares as needed to reach 40%.
+**How the stake was acquired:** Preferential issue + Share purchase (buyout) + Open offer — Reliance New Energy Solar will subscribe to 15.46% in a preferential issue at ₹375, buy 9.70% from Shapoorji Pallonji at ₹375, and make an open offer for 25.90% at ₹375. It then buys further promoter shares as needed to reach 40%.
 
-- mode: share purchase agreement · price ₹375 · deal value ₹1,100 crore preferential issue plus up to ₹1,745.40 crore share purchase; open offer up to ₹1,842.65 crore · control does not change
-- Open offer: price ₹375.00, size 25.90% of emerging voting capital, status announced
-- Management changing with it: Board to be reconstituted to 11 directors: two Reliance nominees, two seller nominees (one seller nominee resigns), four new independent directors beside three existing. Khurshed Daruvala continues as Chairman.
+- mode: preferential issue · price ₹375 · deal value ₹1,100 crore preferential issue plus up to ₹1,745.40 crore share purchase; open offer up to ₹1,842.65 crore · control does not change
+- Open offer: price ₹375.00, size 25.90%, status announced
+- Management changing with it: Board to be reconstituted to 11 directors: two Reliance nominees, four new independent directors, one seller nominee resigns and two continue. Khurshed Daruvala will continue as Chairman.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Reliance New Energy Solar, a wholly owned subsidiary of Reliance Industries, agreed on 10 October 2021 to acquire 40% of the company through a preferential issue, purchases from the promoters and an open offer. Shapoorji Pallonji and Khurshed Daruvala remain promoters alongside Reliance.
+**What is happening:** Reliance New Energy Solar, a wholly owned subsidiary of Reliance Industries, agreed on 10 October 2021 to take 40% of the company through a preferential issue, purchases from the promoters and an open offer. Shapoorji Pallonji and Khurshed Daruvala remain promoters alongside it.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited), was 50.58%; Daruvala family (Khurshed Daruvala), was 9.77%; Daruvala family (Kainaz Khurshed Daruvala), was 8.11%
+- **Staying as promoter:** Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited), 50.58% → 26.48%; Daruvala family (Khurshed Yazdi Daruvala), 9.77% → 26.48%; Daruvala family (Kainaz Khurshed Daruvala), was 8.11%
 - **Arriving as promoter:** Reliance Industries (Reliance New Energy Solar Limited), 40%
-- **Control:** Shapoorji Pallonji Group and Khurshed Daruvala → Reliance Industries as co-promoter with Shapoorji Pallonji Group and Khurshed Daruvala
+- **Control:** Shapoorji Pallonji Group and Khurshed Daruvala → Reliance (40%) as co-promoter alongside Shapoorji Pallonji Group and Khurshed Daruvala
 
-**Final shareholding:** New promoter — Reliance Industries (Reliance New Energy Solar Limited): **40%** on completion; Staying promoter — Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Daruvala family (Khurshed Daruvala; Kainaz Khurshed Daruvala): **26.48%** (was 68.46%) on completion. *Basis: On completion, of emerging voting capital, assuming nil open-offer acceptance; 26.48% covers the two sellers only.*
+**Final shareholding:** New promoter — Reliance Industries (Reliance New Energy Solar Limited): **40%** on completion; Staying promoter — Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Daruvala family (Khurshed Yazdi Daruvala; Kainaz Khurshed Daruvala): **34.1%** (was 68.46%) on completion. *Basis: On completion, of Emerging Voting Capital, assuming nil open-offer acceptance; staying figure derived as the remainder.*
 
-**How the stake was acquired:** Preferential issue + Share purchase (buyout) + Open offer — Reliance will subscribe to 2,93,33,333 new shares (15.46%) at ₹375, then buy 1,84,00,000 shares (9.70%) from Shapoorji Pallonji at ₹375. It has made an open offer for 25.90% at ₹375, and will buy further promoter shares as needed to reach 40%.
+**How the stake was acquired:** Preferential issue + Share purchase (buyout) + Open offer — Reliance New Energy Solar will subscribe to 15.46% in a preferential issue at ₹375, buy 9.70% from Shapoorji Pallonji at ₹375, and make an open offer for 25.90% at ₹375. It then buys further promoter shares as needed to reach 40%.
 
 **Share price since the announcement:** ₹459.90 (2021-10-11) → ₹164.46 on 2026-12-01: **−18.1% a year** (−64.2% in 5.1 years); Nifty 500 +9.2% a year (+57.2%). Price only, dividends not included.
 
-**How it was structured:** Reliance first subscribes to a preferential issue of 29,333,333 new shares (15.46%). Simultaneously or within five business days it buys 18,400,000 shares (9.70%) from Shapoorji Pallonji. An open offer for 25.90% follows. Reliance then buys further promoter shares only as needed to reach 40.00%. All at ₹375; existing promoters stay.
+**How it was structured:** Reliance first subscribes 29,333,333 new shares (15.46%) at ₹375, diluting all holders. It simultaneously buys 18,400,000 shares (9.70%) from Shapoorji Pallonji. An open offer for up to 25.90% from the public follows. Shapoorji Pallonji and Khurshed Daruvala then sell whatever further shares bring Reliance to 40.00%. All three are promoters.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
 | preferential issue | Sterling and Wilson Solar | Reliance New Energy Solar | 29,333,333 | 15.46% | ₹375 | ₹1,100 crore | pending |
-| share purchase agreement | Shapoorji Pallonji (Tranche 1) | Reliance New Energy Solar | 18,400,000 | 9.7% | ₹375 | ₹690 crore | pending |
+| share purchase agreement | Shapoorji Pallonji | Reliance New Energy Solar | 18,400,000 | 9.7% | ₹375 | ₹690 crore | pending |
 | open offer | public shareholders | Reliance New Energy Solar | 49,137,420 | 25.9% | ₹375 | ₹1,842.65 crore | pending |
-| share purchase agreement | Shapoorji Pallonji, Khurshed Daruvala (Tranche 2) | Reliance New Energy Solar | 28,144,001 | 14.84% | ₹375 | ₹1,055.40 crore | pending |
+| share purchase agreement | Shapoorji Pallonji and Khurshed Daruvala | Reliance New Energy Solar | 28,144,001 | 14.84% | ₹375 | ₹1,055.40 crore | pending |
+| other | Reliance, then existing promoters | — | — | — | — | — | pending |
 
-*Still pending:* preferential issue (Reliance New Energy Solar): waits on Shareholder vote, CCI approval, exchange in-principle approval; share purchase agreement (Reliance New Energy Solar): waits on CCI approval and completion of the preferential issue; open offer (Reliance New Energy Solar): waits on CCI approval; SEBI observations; tendering period; share purchase agreement (Reliance New Energy Solar): waits on Open offer result; within five business days after.
+*Still pending:* preferential issue (Reliance New Energy Solar): waits on Shareholder, CCI and exchange in-principle approvals; share purchase agreement (Reliance New Energy Solar): waits on CCI approval; completes with the preferential allotment; open offer (Reliance New Energy Solar): waits on CCI approval; tendering tentatively 7–21 December 2021; share purchase agreement (Reliance New Energy Solar): waits on Open offer result; sellers' split not yet intimated; other (): waits on Only if public holding falls below 25%.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2021-09-02 | Reliance Industries' board resolved to provide financial support to Reliance New Energy Solar. | — | — | ₹331.55 | +5.4% | — | 0% | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-09-02 | Reliance Industries' board resolved to provide financial support to Reliance New Energy Solar. | — | — | ₹331.55 | +5.4% | — | — | — | — | Detailed Public Statement, 18 Oct 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹400.00 | −3.5% | +20.6% | — | — | **69.36%** | *NSE shareholding register* |
-| 2021-10-10 | Sterling and Wilson Solar's board approved issuing 29,333,333 shares to Reliance at ₹375 and called an EGM for 2 November. **Control: Shapoorji Pallonji Group and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 69.36% | 69.36% | Board meeting outcome, 10 Oct 2021 |
-| 2021-10-10 | Reliance signed the share subscription agreement and the share purchase agreement with Shapoorji Pallonji and Khurshed Daruvala. **Control: Shapoorji Pallonji Group and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 69.36% | 69.36% | Board meeting outcome, 10 Oct 2021 |
-| 2021-10-10 | Reliance made the public announcement of a mandatory open offer for up to 49,137,420 shares at ₹375. **Control: Shapoorji Pallonji Group and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 69.36% | 69.36% | Public Announcement, 10 Oct 2021 |
-| 2021-10-10 | Reliance Industries' board set aside the funds Reliance New Energy Solar needs for the open offer. **Control: Shapoorji Pallonji Group and Khurshed Daruvala.** | — | — | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 69.36% | 69.36% | Detailed Public Statement, 18 Oct 2021 |
-| 2021-10-10 | Reliance Ventures agreed to lend ₹750 crore to Sterling and Wilson Private Limited, disbursed only after the preferential issue and Tranche 1. **Control: Shapoorji Pallonji Group and Khurshed Daruvala.** | — | — | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 69.36% | 69.36% | Detailed Public Statement, 18 Oct 2021 |
-| 2021-10-11 | Reliance opened the open-offer escrow account with Axis Bank and deposited ₹259.27 crore in cash. | — | — | ₹459.90 | +5.7% | +15.0% | 0% | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2021-10-11 | The company sent the exchanges the notice of the 2 November EGM to approve the preferential issue. | — | ₹375 | ₹459.90 | +5.7% | +15.0% | 0% | — | — | EGM notice, 11 Oct 2021 |
-| 2021-10-18 | The detailed public statement for the open offer was published in newspapers and filed with the exchanges. | — | ₹375 | ₹444.90 | +1.4% | −3.3% | 0% | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2021-10-26 | Tentative last date for filing the draft letter of offer with SEBI. | — | — | ₹420.95 | +5.2% | −5.4% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2021-11-02 | EGM scheduled to vote on the special resolution for the preferential issue to Reliance; the result is not stated. | — | ₹375 | ₹444.35 | +0.1% | +5.6% | — | — | — | EGM notice, 11 Oct 2021 |
-| 2021-11-11 | Tentative last date for a public announcement of any competing offer. | — | — | ₹437.85 | −0.2% | −1.5% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2021-11-13 | The company's results press release restated the 40% Reliance deal and the ₹1,100 crore inflow; no completion was reported. | — | — | ₹414.35 (next session, 2021-11-15) | −4.4% | −5.4% | — | — | — | Press release, 13 Nov 2021 |
-| 2021-11-18 | Tentative last date for SEBI's observations on the draft letter of offer. | — | — | ₹399.05 | −2.9% | −3.7% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-10-01 | This was the relevant date for pricing the preferential issue under the SEBI ICDR Regulations. | — | ₹375 | ₹403.95 | +1.0% | +1.0% | — | — | — | EGM notice, 11 Oct 2021 |
+| 2021-10-10 | The company's board approved issuing 29,333,333 shares to Reliance New Energy Solar and called an EGM for 2 November 2021. **Control: Shapoorji Pallonji and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +13.8% | 0% | 50.58% | — | Board meeting outcome, 10 Oct 2021 |
+| 2021-10-10 | The company, Reliance New Energy Solar, Shapoorji Pallonji and Khurshed Daruvala signed the share subscription agreement. **Control: Shapoorji Pallonji and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +13.8% | 0% | 50.58% | — | Board meeting outcome, 10 Oct 2021 |
+| 2021-10-10 | Reliance New Energy Solar signed the share purchase agreement with Shapoorji Pallonji and Khurshed Daruvala. **Control: Shapoorji Pallonji and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +13.8% | 0% | 50.58% | — | Public Announcement, 10 Oct 2021 |
+| 2021-10-10 | Reliance announced a mandatory open offer for up to 49,137,420 shares, the entire public holding. **Control: Shapoorji Pallonji and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +13.8% | 0% | 50.58% | — | Public Announcement, 10 Oct 2021 |
+| 2021-10-10 | Reliance Ventures agreed to lend ₹750 crore to Sterling and Wilson Private Limited, secured partly by Kainaz Daruvala's pledged shares. | — | — | ₹459.90 (next session, 2021-10-11) | +5.7% | +13.8% | 0% | 50.58% | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-10-11 | Reliance New Energy Solar opened the open-offer escrow account with Axis Bank and deposited ₹259.27 crore in cash. | — | — | ₹459.90 | +5.7% | +13.8% | 0% | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-10-11 | The company filed the notice of the EGM that will vote on the preferential issue. | — | ₹375 | ₹459.90 | +5.7% | +13.8% | 0% | — | — | EGM notice, 11 Oct 2021 |
+| 2021-10-18 | The detailed public statement for the open offer was published in newspapers. | — | ₹375 | ₹444.90 | +1.4% | −3.3% | 0% | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-10-26 | This was the cut-off date for voting at the EGM and the tentative last date to file the draft letter of offer. | — | — | ₹420.95 | +5.2% | −5.4% | — | — | — | EGM notice, 11 Oct 2021 |
+| 2021-11-02 | The EGM was scheduled to vote on the preferential issue by special resolution; the result is not stated. | — | ₹375 | ₹444.35 | +0.1% | +5.6% | — | — | — | EGM notice, 11 Oct 2021 |
+| 2021-11-11 | This was the tentative last date for any competing open offer. | — | — | ₹437.85 | −0.2% | −1.5% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-11-13 | The company's results press release described the Reliance deal as still to bring ₹1,100 crore into the company. | — | — | ₹414.35 (next session, 2021-11-15) | −4.4% | −5.4% | — | — | — | Press release, 13 Nov 2021 |
+| 2021-11-18 | This is the tentative last date for SEBI's observations on the draft letter of offer. | — | — | ₹399.05 | −2.9% | −3.7% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
 | 2021-11-18 | *Kainaz Khurshed Daruvala (promoter) acquired via inter-se transfer, trades of 23-DEC-2020 to 23-DEC-2020* *— holds 8.11% after* | 8.11% of the capital | — | ₹399.05 | −2.9% | −3.7% | — | — | — | *Reg 29 disclosure* |
 | 2021-11-18 | *Khurshed Yazdi Daruvala (promoter) sold via inter-se transfer, trades of 23-DEC-2020 to 23-DEC-2020* *— holds 17.63% after* | 8.11% of the capital | — | ₹399.05 | −2.9% | −3.7% | — | — | — | *Reg 29 disclosure* |
 | 2021-11-18 | *Khurshed Yazdi Daruvala (promoter) sold via others, trades of 19-MAR-2021 to 19-MAR-2021* *— holds 14.76% after* | 1% of the capital | — | ₹399.05 | −2.9% | −3.7% | — | — | — | *Reg 29 disclosure* |
 | 2021-11-18 | *Khurshed Yazdi Daruvala (promoter) sold via others, trades of 31-MAR-2021 to 31-MAR-2021* *— holds 9.77% after* | 4.99% of the capital | — | ₹399.05 | −2.9% | −3.7% | — | — | — | *Reg 29 disclosure* |
-| 2021-11-30 | Tentative last date for dispatching the letter of offer to public shareholders. | — | — | ₹399.70 | +4.5% | +0.2% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2021-12-07 | Tentative opening date of the open offer tendering period. | — | ₹375 | ₹386.65 | −1.2% | −3.3% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2021-12-21 | Tentative closing date of the open offer tendering period. | — | ₹375 | ₹378.00 | +0.2% | −2.2% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2022-01-04 | Tentative last date for accepting or rejecting tendered shares and paying public shareholders. | — | ₹375 | ₹383.50 | −0.7% | +1.5% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
-| 2022-01-11 | Tentative last date for publishing the post-offer public announcement. | — | — | ₹376.20 | −0.5% | −1.9% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-11-23 | This is the tentative identified date for deciding who is sent the letter of offer. | — | — | ₹412.45 | +2.8% | +3.4% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-11-30 | This is the tentative last date to dispatch the letter of offer to public shareholders. | — | — | ₹399.70 | +4.5% | −3.1% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-12-03 | This is the tentative last date for the independent directors' recommendation on the open offer. | — | — | ₹396.95 | +0.1% | −0.7% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-12-06 | This is the tentative last date to raise the offer price or size, and the date of the offer-opening advertisement. | — | ₹375 | ₹391.55 | −1.4% | −1.4% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-12-07 | The open offer's tendering period is tentatively scheduled to open. | — | ₹375 | ₹386.65 | −1.2% | −1.2% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2021-12-21 | The open offer's tendering period is tentatively scheduled to close. | — | ₹375 | ₹378.00 | +0.2% | −2.2% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2022-01-04 | This is the tentative last date to pay for accepted shares or return rejected ones. | — | ₹375 | ₹383.50 | −0.7% | +1.5% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
+| 2022-01-11 | This is the tentative last date for the post-offer public announcement. | — | — | ₹376.20 | −0.5% | −1.9% | — | — | — | Detailed Public Statement, 18 Oct 2021 |
 
 **Share price over the change:** ₹314.60 on 2021-09-01, the last close before the first step → ₹164.46 on 2026-12-01: **−47.7%** (Nifty 500 +66.6% over the same days).
 
-**Before:** Shapoorji Pallonji 50.58%, Khurshed Daruvala 9.77%, Kainaz Daruvala 8.11%; promoter and group 69.36% in total at 30 September 2021. Reliance nil. Public shareholders held 49,137,420 shares; percentage not stated.
+**Before:** Shapoorji Pallonji 50.58%; Khurshed Daruvala 9.77%; Kainaz Daruvala 8.11%; promoter group in total 69.36% at 30 September 2021; Reliance nil; public 49,137,420 shares, percentage not stated.
 
-**After:** On completion Reliance holds 40.00% if nothing is tendered, with the two sellers at 26.48% together. Full acceptance gives Reliance 51.07% before any sell-down. Other holdings not stated.
+**After:** On completion Reliance holds 40.00% (75,877,334 shares). Shapoorji Pallonji and Khurshed Daruvala together hold 26.48% if nobody tenders in the open offer. Kainaz Daruvala and the public: not stated.
 
-**Still to come:** EGM result (2 Nov 2021), CCI and exchange approvals, allotment and Tranche 1; open offer tentatively 7–21 Dec 2021, payment by 4 Jan 2022; then Tranche 2, promoter classification and any minimum-public-shareholding sell-down.
+**Still to come:** EGM result (2 November 2021), CCI and exchange approvals; allotment with tranche 1 purchase, making Reliance a promoter; open offer tentatively 7–21 December 2021, payment by 4 January 2022; remaining promoter sale after the offer period.
 
-- In the documents: “Post allotment, Reliance New Energy Solar Limited will be one of the Promoters of the Company.”
+- In the documents: “Pursuant to the acquisition of Equity Shares of the Company by Reliance New Energy Solar Limited in terms of the SSA and SPA, Reliance New Energy Solar Limited will be one of the promoters of the Company in accordance with the applicable law.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 69.36% (2021-09-30)
 **Reg 29 disclosures in the window:** promoters sold 14.1% and bought 8.11%.
@@ -123,38 +128,37 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 The incoming owner, read in full from the ownership documents:
 
-- **Beside them, staying as promoter:** Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited), was 50.58%; Daruvala family (Khurshed Daruvala), was 9.77%; Daruvala family (Kainaz Khurshed Daruvala), was 8.11%
-- **Control after:** Reliance Industries as co-promoter with Shapoorji Pallonji Group and Khurshed Daruvala
-- **Who they are:** A solar-equipment and renewable-project company incorporated on 7 June 2021, unlisted and with no revenue yet. It is a wholly owned subsidiary of Reliance Industries, India's largest private-sector company by market capitalisation, spanning refining, petrochemicals, retail and telecom.
-- **Who controls them:** Reliance Industries Limited owns 100%. Reliance's promoter group is led by Mukesh Ambani and family; their stake in Reliance is not stated.
+- **Beside them, staying as promoter:** Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited), 50.58% → 26.48%; Daruvala family (Khurshed Yazdi Daruvala), 9.77% → 26.48%; Daruvala family (Kainaz Khurshed Daruvala), was 8.11%
+- **Control after:** Reliance (40%) as co-promoter alongside Shapoorji Pallonji Group and Khurshed Daruvala
+- **Who they are:** An unlisted company incorporated on 7 June 2021 to make solar photovoltaic equipment (polysilicon, wafers, cells, modules) and implement renewable projects. It has no revenue yet and is the new-energy arm of Reliance Industries, India's largest private-sector company by market capitalisation.
+- **Who controls them:** Reliance Industries Limited owns 100%. Reliance Industries' promoters are Mukesh Ambani, his family and their group entities; their stake is not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **Size:** The acquirer had net worth of ₹397.01 crore and no revenue at 6 August 2021. Parent Reliance Industries had FY2021 consolidated revenue of ₹4,86,326 crore and net worth of ₹5,87,999 crore.
+- **Size:** The acquirer's net worth was ₹397.01 crore at 6 August 2021, with no revenue. Parent Reliance Industries had FY2021 consolidated revenue of ₹4,86,326 crore and net worth of ₹5,87,999 crore.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
-| Acquirer, 7 June to 6 August 2021 | nil | loss of ₹3.00 crore | ₹397.01 crore |
-| Reliance Industries consolidated, Q1 FY2022 (unaudited) | ₹1,44,372 crore | ₹13,806 crore | — |
-| Reliance Industries consolidated, FY2021 | ₹4,86,326 crore | ₹53,739 crore | ₹5,87,999 crore |
-| Reliance Industries consolidated, FY2020 | ₹6,12,437 crore | ₹39,880 crore | ₹3,71,570 crore |
-| Reliance Industries consolidated, FY2019 | ₹5,83,094 crore | ₹39,837 crore | ₹3,24,646 crore |
+| 7 June to 6 August 2021 (acquirer, audited) | nil | loss of ₹3.00 crore | ₹397.01 crore |
+| FY2021 (Reliance Industries, consolidated) | ₹4,86,326 crore | ₹53,739 crore | ₹5,87,999 crore |
+| FY2020 (Reliance Industries, consolidated) | ₹6,12,437 crore | ₹39,880 crore | ₹3,71,570 crore |
+| FY2019 (Reliance Industries, consolidated) | ₹5,83,094 crore | ₹39,837 crore | ₹3,24,646 crore |
 
-- **What else they own:** Reliance Ventures Limited (NBFC); Alok Industries (joint control); Petroleum refining, marketing and petrochemicals; Hydrocarbon exploration and production; Retail; Telecom and digital services
-- **Their record:** The acquirer is four months old with no operating record. Reliance Industries, incorporated in 1973, is listed on BSE and NSE with GDRs in Luxembourg. It took joint control of Alok Industries in 2020 with JM Financial ARC; how that went is not stated.
-- **Why they are buying:** Reliance wants Sterling and Wilson's solar engineering talent, project-management skills and global presence as the EPC arm of its solar value chain, supporting its goal of up to 100 GW of solar in India by 2030.
-- **What they plan for the company:** Support management and expand the EPC and O&M businesses in India and abroad, with preference on Reliance's captive renewable projects. It reserves the right to restructure, merge or sell assets. Listing stays, with a sell-down to keep 25% public float.
-- **Board and management changing with it:** The board becomes 11 directors: two Reliance nominees, two nominees of the existing promoters (one resigns), and seven independents, four of them new. Khurshed Daruvala continues as Chairman. Nominee names and any CEO or CFO change are not stated.
-- **Stake and price:** 40% of enlarged capital (7.59 crore shares), up to 51.07% before sell-down if the open offer is fully tendered. ₹375 a share versus a 60-day average of ₹346.69; about ₹2,845 crore for 40%.
-- **How it is paid for:** All cash, funded by Reliance Industries from internal accruals; ₹259.27 crore has been deposited in escrow with Axis Bank.
-- **Approvals:** The company's board approved the preferential issue on 10 October 2021. Still pending in the documents: Competition Commission approval, the shareholders' special resolution at the 2 November 2021 EGM, and stock-exchange in-principle approval.
-- **Concerns the documents disclose:** No litigation or SEBI bar is stated. Reliance Ventures will lend ₹750 crore to the sellers' affiliate Sterling and Wilson Private Limited, secured by a pledge of Kainaz Daruvala's company shares and property mortgages.
-- **What the documents do not say:** The promoters' stake in Reliance, the acquirer's own solar track record, names of its board nominees, whether approvals came and the offer closed, and the final shareholding.
-- **In the documents:** “We welcome SWSL as a strategic partner towards building our New Energy platform.”
+- **What else they own:** Reliance Ventures Limited (NBFC); Alok Industries (joint control); Petroleum refining, marketing and petrochemicals; Hydrocarbon exploration and production; Retail; Digital and telecommunication services
+- **Their record:** The acquirer is four months old with no operating record. Parent Reliance Industries dates from 1973, is listed on BSE and NSE, and took joint control of Alok Industries in 2020. How its earlier acquisitions went, and any solar record, is not stated.
+- **Why they are buying:** Reliance wants Sterling and Wilson's engineering talent and project-execution skills as the EPC and O&M part of its solar value chain, supporting its commitment to establish and enable up to 100 GW of solar energy in India by 2030.
+- **What they plan for the company:** Support management and expand the EPC and O&M businesses in India and globally, with preference given to the company for Reliance's captive renewable projects. It reserves the right to restructure, merge or sell assets later. Delisting and dividend are not stated.
+- **Board and management changing with it:** The board becomes 11 directors: two Reliance nominees, two sellers' nominees (one existing seller nominee resigns) and seven independents, four of them new. Khurshed Daruvala continues as Chairman. Nominee names and any CEO or CFO change are not stated.
+- **Stake and price:** 40% of the enlarged capital (7,58,77,334 shares) at ₹375 per share, against a 60-day average market price of ₹346.69. That includes ₹1,100 crore of new shares. The open offer covers up to 25.90%, worth ₹1,843 crore.
+- **How it is paid for:** Paid in cash, backed by Reliance Industries' internal accruals. ₹259.27 crore has been deposited in escrow with Axis Bank. No acquisition debt is stated.
+- **Approvals:** The company's board approved the share issue on 10 October 2021. Still pending are Competition Commission approval, the shareholders' special resolution at the 2 November 2021 meeting, stock-exchange in-principle approval and SEBI's observations on the offer letter.
+- **Concerns the documents disclose:** No SEBI prohibition on the acquirer or its parent. Reliance Ventures will lend ₹750 crore to the sellers' affiliate, secured by a pledge of Kainaz Daruvala's shares. Public shareholding may fall below 25%, forcing a sell-down.
+- **What the documents do not say:** The names of Reliance's nominee directors, its own solar execution record, how much captive EPC work it will award, and whether it intends to go beyond 40%.
+- **In the documents:** “The shares of the Acquirer are not listed on any stock exchange in India or abroad.”
 
 *Nobody is leaving as promoter.*
 *The company:* Mar 2026: sales ₹6,302 cr (+107.6%), operating margin 4.2%, PAT ₹86.0 cr (+140.8%), ROE 13.3%.
 *Documents:* [2021-11-13 Press Release](https://nsearchives.nseindia.in/corporate/SWSOLAR_13112021143059_PressRelease.pdf) · [2021-10-18 Public Announcement-Open Offer](https://nsearchives.nseindia.in/corporate/SWSOLAR_18102021154136_sterling.pdf) · [2021-10-11 Open Offer](https://nsearchives.nseindia.in/corporate/SWSOLAR_11102021095336_Public_AnnouncementSWSL.pdf) · +4 more · [full detail](companies/SWSOLAR.md)
 
-What the documents say about them: “Unlisted wholly owned subsidiary of Reliance Industries Limited, incorporated on 7 June 2021 to manufacture solar photovoltaic equipment and implement renewable energy projects. It belongs to the Reliance Group.”
+What the documents say about them: “Unlisted wholly owned subsidiary of Reliance Industries Limited, incorporated on 7 June 2021 for solar photovoltaic equipment manufacturing and renewable energy projects; belongs to the Reliance Group.”
 
 ### 5. On the calls
 

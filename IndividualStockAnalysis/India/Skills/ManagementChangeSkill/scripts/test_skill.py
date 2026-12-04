@@ -453,10 +453,11 @@ def test_run_end_to_end_with_a_fake_judge(tmp_path, monkeypatch, statements):
     assert "| FY2026 | Rs 900 crore | Rs 80 crore | Rs 500 crore |" in md
     # section 1's row: the kind of change; the outgoing promoter and its final holding; the new promoter and its final holding
     # (each by its ultimate owner, the vehicle in brackets); how the stake was acquired; who stays; the register; the status
-    assert "| Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | How the stake was acquired |" in md
+    assert ("| Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | Staying promoter | "
+            "Promoter group (NSE register) | Status | Share price at announcement | Present share price | Return till today | CAGR | How the change happened |") in md
     assert ("| **OTHER** — Other Ltd. | New controlling owner | the Old family (Old Promoter Holdings Private Limited) | **0%** (was 55%) on completion | "
-            "the Buyer family (Big Buyer Limited) | **55%** on completion | Share purchase (buyout) + Open offer | nobody | 55.0% → 0.0% | "
-            "in progress, first shown 2026-07-07 |") in md
+            "the Buyer family (Big Buyer Limited) | **55%** on completion | nobody | 55.0% → 0.0% | in progress, first shown 2026-07-07 | "
+            "— | — | — | — | **Share purchase from the promoter** (with Open offer) |") in md
     # and the same two things in the explanation under it
     assert ("**Final shareholding:** Outgoing promoter — the Old family (Old Promoter Holdings Private Limited): **0%** (was 55%) on completion; "
             "New promoter — the Buyer family (Big Buyer Limited): **55%** on completion. "
@@ -731,8 +732,9 @@ def test_a_promoter_who_stays_is_never_shown_as_leaving(tmp_path):
     c = {"symbol": "ASTERDM", "company": "Aster DM Quality Care Ltd.", "own": {"shareholding": {"base": ("2025-09-30", 40.39), "latest": ("2026-09-30", 53.79)}, "filings": []},
          "ownership": {**o, "mode": "scheme of arrangement", "announced_on": "2026-07-01"}, "financials": {}}
     row = AZ.ownership_list([c])[2]
-    assert ("| New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | Merger / scheme | "
+    assert ("| New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | "
             "the Moopen family (Dr. Azad Moopen and family): **24.08%** (was 40.39%) | 40.39% → 53.79% |") in row
+    assert row.endswith("| **Merger / scheme** |")
     block = "\n".join(AZ.structure_block(c))
     assert "- **Leaving as promoter:** nobody" in block and "- **Staying as promoter:** the Moopen family" in block
     # a promoter leaves and nobody arrives (EPL sold to the market; India Shelter's founder reclassified): a promoter exit
@@ -772,7 +774,7 @@ def test_a_promoter_leaving_with_a_small_holding_is_called_out(tmp_path):
     c = {"symbol": "INDIASHLTR", "company": "India Shelter Finance Corporation Ltd.", "own": {"shareholding": {}, "filings": []}, "ownership": o, "financials": {}}
     row = AZ.ownership_list([c])[2]
     assert "Promoter exit — **small holding: the leaving promoter held 1.45%**" in row
-    assert "| Anil Mehta | **1.44%** (was 1.45%), kept as a public shareholder | nobody | — | Promoter left by: Reclassification |" in row
+    assert "| Anil Mehta | **1.44%** (was 1.45%), kept as a public shareholder | nobody | — | WestBridge" in row and row.endswith("| **Reclassified as public** |")
     assert any("**How the promoter left:** Reclassification" in ln for ln in AZ.structure_block(c))
     akzo = [{"name": "Imperial Chemical Industries Limited", "ultimate_owner": "Akzo Nobel N.V."}, {"name": "Akzo Nobel Coatings International B.V.", "ultimate_owner": "Akzo Nobel N.V."}]
     assert AZ.owners_names(akzo) == "Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.)" and AZ.owners_names([]) == "nobody"
@@ -1029,9 +1031,10 @@ def test_the_price_at_the_announcement_the_present_price_and_the_cagr(tmp_path, 
         return {"symbol": sym, "company": f"{sym} Ltd.", "own": {"shareholding": {}, "filings": []}, "ownership": o, "financials": {}, "listing": {"as_of": "2026-11-26"}}
     a, y, old = co("CO", "2024-11-23"), co("YOUNG", "2026-06-01"), co("CO", "2019-01-10")
     rows = AZ.ownership_list([a, y, old])
-    assert rows[0].endswith("| Status | Share price at announcement | Present share price | Return since (CAGR) |")
-    assert rows[2].endswith("| ₹200.00 (2024-11-25); ₹100.00 in today's shares | ₹144.00 | **+20.0% a year** (+44.0% in 2.0 years) |")
-    assert rows[3].endswith("| ₹100.00 (2026-06-01) | ₹110.00 | +10.0% in 6 months (under a year: not annualised) |") and rows[4].endswith("| — | — | — |")
+    assert rows[0].endswith("| Status | Share price at announcement | Present share price | Return till today | CAGR | How the change happened |")
+    assert rows[2].endswith("| ₹200.00 (2024-11-25); ₹100.00 in today's shares | ₹144.00 | **+44.0%** in 2.0 years | +20.0% a year | **Other / not stated** |")
+    assert rows[3].endswith("| ₹100.00 (2026-06-01) | ₹110.00 | **+10.0%** in 6 months | under a year | **Other / not stated** |")
+    assert rows[4].endswith("| — | — | — | — | **Other / not stated** |")
     line = AZ.returns_line(a)
     assert line == ("**Share price since the announcement:** ₹200.00 (2024-11-25); ₹100.00 in today's shares → ₹144.00 on 2026-11-25: "
                     "**+20.0% a year** (+44.0% in 2.0 years); Nifty 500 +10.0% a year (+21.0%). Price only, dividends not included. "
@@ -1039,6 +1042,137 @@ def test_the_price_at_the_announcement_the_present_price_and_the_cagr(tmp_path, 
     assert line in AZ.structure_block(a) and AZ.returns_line(old) == ""
     tbl = AZ.returns_table([y, old, a])
     assert len(tbl) == 4 and tbl[2].startswith("| **CO** — CO Ltd. | New controlling owner | 2024-11-23 |")            # the dated return first; no price, no row
-    assert tbl[2].endswith("| ₹144.00 | +44.0% | **+20.0%** | +10.0% | +10.0 pts |") and tbl[3].endswith("| ₹110.00 | +10.0% | under a year | +10.0% (total) | — |")
+    assert tbl[2].endswith("| ₹144.00 | +44.0% | **+20.0%** | +10.0% | +10.0 pts | **Other / not stated** |")
+    assert tbl[3].endswith("| ₹110.00 | +10.0% | under a year | +10.0% (total) | — | **Other / not stated** |")
     csv_row = AZ.own_rows([a])[0]
     assert (csv_row["announcement_price"], csv_row["present_price"], csv_row["total_return_pct"], csv_row["cagr_pct"], csv_row["nifty500_cagr_pct"]) == (200.0, 144.0, 44.0, 20.0, 10.0)
+
+
+def test_a_large_preferential_allotment_puts_a_company_up_for_reading(tmp_path, monkeypatch):
+    """CG Power, November 2020: 817.8 million new shares went to Tube
+    Investments — control passed with no open offer, no word of 'promoter'
+    in the announcement and no register to show it. New shares on that scale
+    are themselves the signal: sized against the shares in issue, a tenth or
+    more of the company flags it; a small allotment does not."""
+    line = "CG Power and Industrial Solutions Limited has informed the Exchange regarding allotment of 817757010 securities pursuant to Preferential Issue at its meeting held on November 26, 2020"
+    assert M.preferential_allotment(line) == 817757010
+    assert M.preferential_allotment("The Committee allotted 68,728,522 fully paid-up equity shares of the Company on a preferential basis.") == 68728522
+    assert M.preferential_allotment("allotment of 20000 securities pursuant to Non Convertible Securities") == 0
+    assert M.preferential_allotment("allotment of 1,25,000 equity shares pursuant to exercise of stock options under the ESOP scheme") == 0
+    monkeypatch.setattr(T, "adjustment", lambda sym, a, b: {"factor": 1.0, "notes": [], "breaks": []})
+    issued = {"CGPOWER": 1575450059.0}
+    row = {"date": "2020-11-26", "symbol": "CGPOWER"}
+    assert AZ.big_allotment("CGPOWER", row, 817757010, issued) == {"date": "2020-11-26", "shares": 817757010, "pct": 51.9}
+    assert AZ.big_allotment("CGPOWER", row, 68728522, issued) is None and AZ.big_allotment("NOPE", row, 817757010, issued) is None
+    # a 2-for-1 split since then: today's count is twice what it was, so the same allotment was a larger part of the company
+    monkeypatch.setattr(T, "adjustment", lambda sym, a, b: {"factor": 0.5, "notes": [], "breaks": []})
+    assert AZ.big_allotment("CGPOWER", row, 157545006, issued)["pct"] == 20.0
+
+
+def test_the_archive_of_a_year_is_read_whole_not_one_line_at_a_time(tmp_path, monkeypatch):
+    """Where only the exchange's summaries are on file, the reading is given
+    every announcement of the company for the year that could bear on who
+    owns or runs it — the allotment, the acquirer's disclosure and the new
+    directors together — and none of the routine ones."""
+    rows = [
+        {"ann_id": "an1", "symbol": "CG", "date": "2020-09-07", "category": "Updates", "headline": "SEBI letter granting relaxation in relation to the proposed re-classification of promoters"},
+        {"ann_id": "an2", "symbol": "CG", "date": "2020-11-18", "category": "Disclosure under SEBI (PIT) Reg 2015", "headline": "information shared with Tube Investments of India Limited in connection with the potential investment in the Company"},
+        {"ann_id": "an3", "symbol": "CG", "date": "2020-11-26", "category": "Allotment of Securities", "headline": "allotment of 817757010 securities pursuant to Preferential Issue"},
+        {"ann_id": "an4", "symbol": "CG", "date": "2020-11-27", "category": "Trading Window", "headline": "closure of trading window"},
+        {"ann_id": "an5", "symbol": "CG", "date": "2020-12-21", "category": "Disclosure under SEBI Takeover Regulations", "headline": "Tube Investments of India Limited has submitted a disclosure under Regulation 10(6)"},
+        {"ann_id": "an6", "symbol": "CG", "date": "2020-12-01", "category": "Loss of Share Certificates", "headline": "loss of share certificates"},
+        {"ann_id": "an7", "symbol": "CG", "date": "2019-01-05", "category": "Updates", "headline": "an earlier year"},
+        {"ann_id": "777", "symbol": "CG", "date": "2020-11-26", "category": "Updates", "headline": "a filing from the feed, read with its attachment elsewhere"},
+        {"ann_id": "an8", "symbol": "OTHER", "date": "2020-11-26", "category": "Updates", "headline": "another company"}]
+    monkeypatch.setattr(M, "_ARCHIVE", None)
+    monkeypatch.setattr(M.MF, "read_csv", lambda p: rows if str(p).endswith("_history_index.csv.gz") else [])
+    got = M.archive_context("CG", "2020-06-01", "2020-12-31")
+    assert [x["date"] for x in got] == ["2020-09-07", "2020-11-18", "2020-11-26", "2020-12-21"]
+    assert "potential investment" in got[1]["text"] and M.archive_context("CG", "2022-01-01", "2022-12-31") == []
+    monkeypatch.setattr(M, "_ARCHIVE", None)
+
+
+def test_the_fallback_model_answers_only_when_the_main_one_is_at_its_limit(tmp_path, monkeypatch):
+    """A usage limit on the main reading model hands the question to the
+    fallback; the answer is cached under the main model's stamp (so what the
+    main model already read is never asked again) and says who answered. Any
+    other failure is not passed on."""
+    monkeypatch.setattr(J, "CACHE", tmp_path / "cache.json")
+    monkeypatch.setattr(J, "_MEM", None)
+    monkeypatch.setattr(J, "MODEL", "main-model")
+    monkeypatch.setattr(J, "FALLBACK", "other-model")
+    asked = []
+    def call(model, prompt):
+        asked.append(model)
+        if model == "main-model":
+            return 1, "", "You've hit your Main limit · resets Dec 6, 1pm (UTC). Switch to another model to continue."
+        return 0, '{"verdict": "none"}', ""
+    monkeypatch.setattr(J, "_call", call)
+    res = J.ask("X::own", "stamp1", "question", require=("verdict",))
+    assert res["status"] == "judged" and res["verdict"] == "none" and res["_model"] == "other-model" and asked == ["main-model", "other-model"]
+    assert J.ask("X::own", "stamp1", "question", require=("verdict",))["status"] == "cached" and len(asked) == 2
+    # a failure that is not a usage limit is reported, not passed on
+    monkeypatch.setattr(J, "_call", lambda model, prompt: (asked.append(model) or (1, "", "network unreachable")))
+    assert J.ask("Y::own", "stamp2", "question")["status"].startswith("judge failed: network unreachable") and asked[-1] == "main-model"
+    # no fallback named: the limit is reported as a failure
+    monkeypatch.setattr(J, "FALLBACK", "")
+    monkeypatch.setattr(J, "_call", call)
+    assert J.ask("Z::own", "stamp3", "question")["status"].startswith("judge failed")
+    monkeypatch.setattr(J, "_MEM", None)
+
+
+def test_each_change_says_how_it_happened_and_like_changes_sit_together(tmp_path, monkeypatch):
+    """One way per change — the one that decided it — beside the return, and
+    the table grouped by it: every preferential issue together, every
+    insolvency together. A median return per way sums the groups up."""
+    way = lambda routes, arriving=True: AZ.change_way({"routes": routes, "arriving": [{"name": "X"}] if arriving else []})   # noqa: E731
+    R = AZ.ROUTES
+    assert way(["open offer to public shareholders", "preferential issue of new shares"]) == "Preferential issue"            # RBL Bank, CG Power
+    assert way(["share purchase from the earlier promoter", "open offer to public shareholders"]) == "Share purchase from the promoter"
+    assert way(["block or bulk deal on the exchange", "open offer to public shareholders"]) == "Open offer / market purchases"
+    assert way(["insolvency resolution plan", "preferential issue of new shares"]) == "Insolvency resolution"
+    assert way(["acquisition of the parent company (indirect)", "open offer to public shareholders"]) == "Parent company acquired"
+    assert way(["merger or scheme of arrangement"]) == "Merger / scheme"
+    assert way(["block or bulk deal on the exchange", "reclassification of promoters as public"], False) == "Promoter sold on the market"
+    assert way(["share purchase from the earlier promoter"], False) == "Promoter sold in a private sale"
+    assert way(["reclassification of promoters as public"], False) == "Reclassified as public" and way([], False) == "Other / not stated"
+    assert set(AZ.WAYS) >= {way([r]) for r in R} | {way([r], False) for r in R}
+    o = {"routes": ["open offer to public shareholders", "preferential issue of new shares"], "arriving": [{"name": "Emirates NBD"}]}
+    assert AZ.way_cell(o) == "**Preferential issue** (with Open offer)"
+    def co(sym, routes, arriving=True):
+        return {"symbol": sym, "company": sym, "own": {"shareholding": {}}, "listing": {},
+                "ownership": {"verdict": "change_of_control" if arriving else "promoter_exit", "label": "x", "routes": routes,
+                              "arriving": [{"name": "A"}] if arriving else [], "leaving": [], "staying": []}}
+    cos = [co("INS1", ["insolvency resolution plan"]), co("PREF1", ["preferential issue of new shares"]), co("EXIT", ["reclassification of promoters as public"], False),
+           co("SPA", ["share purchase from the earlier promoter"]), co("INS2", ["insolvency resolution plan"]), co("PREF2", ["open offer to public shareholders", "preferential issue of new shares"])]
+    assert [c["symbol"] for c in AZ.by_way(cos)] == ["SPA", "PREF1", "PREF2", "INS1", "INS2", "EXIT"]
+    rows = AZ.ownership_list(cos)
+    assert [r.split(" — ")[0] for r in rows[2:]] == ["| **SPA**", "| **PREF1**", "| **PREF2**", "| **INS1**", "| **INS2**", "| **EXIT**"]
+    # the returns per way: medians, and how many beat the index
+    fake = {"SPA": {"total_pct": 50.0, "cagr_pct": 20.0, "index_cagr_pct": 10.0, "years": 2.0},
+            "PREF1": {"total_pct": 100.0, "cagr_pct": 40.0, "index_cagr_pct": 12.0, "years": 2.1},
+            "PREF2": {"total_pct": -10.0, "cagr_pct": -5.0, "index_cagr_pct": 8.0, "years": 2.0},
+            "INS1": {"total_pct": 5.0, "cagr_pct": None, "index_cagr_pct": None, "years": 0.5}}
+    monkeypatch.setattr(AZ, "returns_of", lambda c: fake.get(c["symbol"], {}))
+    tbl = AZ.returns_by_way(cos)
+    assert tbl[0].startswith("| How the change happened | Changes priced | Median return till today | Median CAGR |")
+    assert tbl[2] == "| **Share purchase from the promoter** | 1 | +50.0% | +20.0% a year (1 of a year or more) | +10.0 pts | 1 of 1 |"
+    assert tbl[3] == "| **Preferential issue** | 2 | +45.0% | +17.5% a year (2 of a year or more) | +7.5 pts | 1 of 2 |"
+    assert tbl[4] == "| **Insolvency resolution** | 1 | +5.0% | — (0 of a year or more) | — | 0 of 0 |" and len(tbl) == 5
+
+
+def test_the_md_ceo_table_carries_the_return_since_the_change(tmp_path, monkeypatch):
+    b = tmp_path / "bundles"
+    monkeypatch.setattr(T, "BUNDLES", b)
+    _bundle(b, dt.date(2024, 7, 1), {"CO": 100.0, "^IDX": 10000})
+    _bundle(b, dt.date(2026, 11, 25), {"CO": 121.0, "^IDX": 11000})
+    T.reset_price_caches()
+    c = {"symbol": "CO", "company": "Co Ltd.", "listing": {"as_of": "2026-11-26"}}
+    ch = {"seat": "MD & CEO", "outgoing": {"name": "A B", "reason": "retirement"}, "incoming": {"name": "C D", "effective": "2024-07-01", "from_where": "external"},
+          "status": "effective"}
+    row = AZ.chief_list([(c, ch)])
+    assert row[0].endswith("| Status | Share price then | Present share price | Return till today | CAGR |")
+    assert row[2].endswith("| 2024-07-01 | effective | ₹100.00 (2024-07-01) | ₹121.00 | **+21.0%** in 2.4 years | +8.3% a year |")
+    # announced, not yet in the seat: the return runs from the announcement
+    ch2 = {**ch, "incoming": {"name": "E F", "effective": "2027-01-01"}, "announced_on": "2024-07-01", "status": "announced, not yet effective"}
+    assert AZ.chief_list([(c, ch2)])[2].endswith("| ₹100.00 (2024-07-01) | ₹121.00 | **+21.0%** in 2.4 years | +8.3% a year |")

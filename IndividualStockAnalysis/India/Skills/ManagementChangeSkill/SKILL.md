@@ -226,6 +226,19 @@ both exchanges, so the NSE record is the complete one.
    price is also given in today's shares; a demerger in between is marked †.
    In the table (three columns), in each explanation, in the CSVs, and — in
    the multi-year report — as a table of every change ranked by CAGR.
+3h. **How the change happened, and like changes together** (`analyze.change_way`,
+   `way_cell`, `by_way`, `returns_by_way`). Every route the reading found is
+   reduced to the ONE way that decided the change: an insolvency plan, a
+   merger or scheme, the parent being bought come first; then, where a new
+   owner arrives, a preferential issue to it, a share purchase from the
+   promoter, an open offer or market purchases alone; where nobody arrives,
+   a sale on the market, a private sale, or reclassification alone. The
+   ownership table carries it in bold right after the return columns (the
+   other routes in brackets), and its rows are grouped by it — every
+   preferential issue together, every insolvency together. A summary table
+   gives, per way, the median return till today, the median CAGR and how
+   many beat the Nifty 500. The MD / CEO table carries the return since the
+   new chief took the seat (or since it was announced, before that).
 3e. **Still listed?** (`track.trading_statuses`, `analyze.listing_of`,
    `analyze.left_out`). Each company's last trade is read from the daily
    price files, following a changed symbol through its ISIN; the ownership
@@ -346,7 +359,20 @@ MGMT_NO_OCR=1 python3 ManagementChange/fetch_history.py --years 8 --stage sebi  
   offer, post-offer advertisement — are read in full.
 
 Years built this way have no shareholding register, Reg 29 feed or deals
-feed. A company is then put to the reading on one archived announcement that
+feed. Two things make up for it:
+
+- **A large preferential allotment is itself a signal** (`mgmt.preferential_allotment`,
+  `analyze.big_allotment`). New shares of a tenth or more of the company can
+  hand control to whoever takes them with no open offer and no word of
+  "promoter" in the announcement — CG Power's 817.8 million shares to Tube
+  Investments (Murugappa group) in November 2020, about 52% of the company.
+  The allotment is sized against today's shares in issue taken back through
+  the splits and bonuses since, and the company is put to the reading.
+- **The reading sees the company's whole year** (`mgmt.archive_context`):
+  every archived announcement that could bear on who owns or runs it — the
+  allotment, the acquirer's disclosure, the investment agreement, new
+  directors — not only the one line that tripped the detector, so it can
+  join them into one event. A company is then put to the reading on one archived announcement that
 speaks of an open offer, a reclassification or a promoter's sale. A promoter
 exit known only from such a summary, with no holding on file, is listed in
 its own table and not counted (`unsized_exit`).

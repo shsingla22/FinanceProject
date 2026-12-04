@@ -6,54 +6,54 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Societe CEAT d'Investissements En Asie S.A., SPF (SCIA), one of the promoters of CEAT, asked the company in March 2020 to reclassify it from Promoter and Promoter Group to Public. In October 2020 the company intimated the application for that reclassification.
+**Ownership — A promoter leaves; no new one arrives.** Societe CEAT d'Investissements en Asie S.A., SPF (SCIA), one of the promoters, asked CEAT to reclassify it from the promoter and promoter group category to public. An application for that reclassification was intimated to the exchange on 9 October 2020. No approval is shown.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Societe CEAT d'Investissements En Asie S.A., SPF | other | — | — |
+| Outgoing | Societe CEAT d'Investissements en Asie S.A., SPF | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Societe CEAT d'Investissements En Asie: not stated.
+**Final shareholding:** Outgoing promoter — Societe CEAT d'Investissements en Asie: not stated. *Basis: Reclassification applied for on 9 October 2020; approval not shown.*
 
-**How the promoter left:** Reclassification — SCIA requested reclassification from the Promoter and Promoter Group category to the Public category under Regulation 31A of the SEBI listing regulations. The company later intimated the application for reclassification. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrives. SCIA sent the company a request letter under Regulation 31A of the SEBI listing regulations to be reclassified from promoter and promoter group to public. An application for reclassification followed in October 2020. No sale of shares is stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Societe CEAT d'Investissements En Asie S.A., SPF (SCIA), one of the promoters of CEAT, asked the company in March 2020 to reclassify it from Promoter and Promoter Group to Public. In October 2020 the company intimated the application for that reclassification.
+**What is happening:** Societe CEAT d'Investissements en Asie S.A., SPF (SCIA), one of the promoters, asked CEAT to reclassify it from the promoter and promoter group category to public. An application for that reclassification was intimated to the exchange on 9 October 2020. No approval is shown.
 
-- **Leaving as promoter:** Societe CEAT d'Investissements En Asie
+- **Leaving as promoter:** Societe CEAT d'Investissements en Asie
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Promoter group including SCIA; other promoters not named → Remaining promoters, not named in the documents; SCIA to become public on approval
 
-**Final shareholding:** Outgoing promoter — Societe CEAT d'Investissements En Asie: not stated.
+**Final shareholding:** Outgoing promoter — Societe CEAT d'Investissements en Asie: not stated. *Basis: Reclassification applied for on 9 October 2020; approval not shown.*
 
-**How the promoter left:** Reclassification — SCIA requested reclassification from the Promoter and Promoter Group category to the Public category under Regulation 31A of the SEBI listing regulations. The company later intimated the application for reclassification. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrives. SCIA sent the company a request letter under Regulation 31A of the SEBI listing regulations to be reclassified from promoter and promoter group to public. An application for reclassification followed in October 2020. No sale of shares is stated.
 
 **Share price since the announcement:** ₹952.40 (2020-03-11) → ₹3,584.00 on 2026-12-01: **+21.8% a year** (+276.3% in 6.7 years); Nifty 500 +16.6% a year (+181.4%). Price only, dividends not included.
 
-**How it was structured:** This is a reclassification, not a sale of shares. SCIA, one of CEAT's promoters, asked in March 2020 to be moved from Promoter and Promoter Group to Public under Regulation 31A. CEAT intimated the reclassification application in October 2020. No share transfer, price or change in holdings is stated.
+**How it was structured:** One leg only: reclassification of promoters. SCIA, one of CEAT's promoters, asked CEAT to move it from the promoter and promoter group category to public. CEAT later intimated an application for that reclassification. No shares are shown changing hands; the documents state no holdings and show no approval.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
 | reclassification of promoters | SCIA (promoter category) | SCIA (public category) | — | — | — | — | pending |
 
-*Still pending:* reclassification of promoters (SCIA (public category)): waits on Outcome of the reclassification application; approvals not stated.
+*Still pending:* reclassification of promoters (SCIA (public category)): waits on approval of the reclassification application; none shown.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-03-11 | CEAT disclosed SCIA's request letter to be reclassified from Promoter and Promoter Group to Public under Regulation 31A. | — | — | ₹952.40 | −1.8% | — | — | — | — | Exchange update, 11 Mar 2020 |
-| 2020-10-09 | CEAT intimated the application for reclassification of SCIA from Promoter and Promoter Group to Public. | — | — | ₹1,000.80 | −0.6% | +5.1% | — | — | — | Exchange update, 9 Oct 2020 |
+| 2020-03-11 | CEAT told the exchange it had received SCIA's request to be reclassified from promoter and promoter group to public under Regulation 31A. | — | — | ₹952.40 | −1.8% | — | — | — | — | Exchange update, 11 March 2020 |
+| 2020-10-09 | CEAT intimated the exchange of the application to reclassify SCIA from promoter and promoter group to public. | — | — | ₹1,000.80 | −0.6% | +5.1% | — | — | — | Exchange update, 9 October 2020 |
 
 **Share price over the change:** ₹970.15 on 2020-03-09, the last close before the first step → ₹3,584.00 on 2026-12-01: **+269.4%** (Nifty 500 +180.9% over the same days).
 
-**Before:** SCIA was one of the promoters of CEAT. Its holding, the other promoters' holdings and the public holding are not stated.
+**Before:** SCIA was one of the promoters of CEAT. The other promoters are not named. Holdings of SCIA, the other promoters and the public: not stated.
 
-**After:** Not stated. If the reclassification is approved, SCIA would be classed as a public shareholder; holdings are not stated.
+**After:** On approval, SCIA would be classed as a public shareholder; the remaining promoters, not named, stay. Holdings: not stated.
 
-**Still to come:** The outcome of the reclassification application is not stated in the documents, and no expected date is given.
+**Still to come:** Approval of the reclassification application and SCIA's actual move to the public category. No approval is shown and no expected dates are stated.
 
 - In the documents: “The Company is in receipt of a request letter from Societe CEAT d Investissements En Asie S. A., SPF ( SCIA ), one of the Promoters of the Company, requesting the Company to reclassify it from Promoter and Promoter Group category to Public category in accordance with Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended.”
 
@@ -85,7 +85,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Societe CEAT d'Investissements En Asie S.A., SPF** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**Societe CEAT d'Investissements en Asie S.A., SPF** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

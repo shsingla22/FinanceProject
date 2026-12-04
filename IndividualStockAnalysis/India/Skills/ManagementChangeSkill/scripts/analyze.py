@@ -159,6 +159,7 @@ def _scan_job(row: dict) -> tuple[str, dict]:
     s = M.scan_filing(row)
     # keep only what the run needs: the flags and a few evidence lines
     return row["ann_id"], {"kmp_flags": s["kmp_flags"], "own_flags": s["own_flags"], "chars": s["chars"],
+                           "summary_rule": s.get("summary_rule", False), "allot": s.get("allot", 0),
                            "kmp": [{k: h[k] for k in ("seat", "event", "person", "lower", "unit", "snippet")} for h in s["kmp"][:6]],
                            "own": [{k: h[k] for k in ("rule", "snippet")} for h in s["own"][:6]]}
 
@@ -177,7 +178,8 @@ def scan_all(filings: list[dict], workers: int = 6) -> dict[str, dict]:
     vkey = J.stamp_of(version, *[r.pattern for r in M.OWN_RULES.values()], M.BOILER_RX.pattern, M.TARGET_RX.pattern)
     if cache.get("_version") != vkey:
         cache = {"_version": vkey}
-    todo = [r for r in filings if r["ann_id"] not in cache or (M.is_summary(r) and "summary_rule" not in cache[r["ann_id"]])]
+    todo = [r for r in filings if r["ann_id"] not in cache or (M.is_summary(r) and "summary_rule" not in cache[r["ann_id"]])
+            or ("allot" not in cache[r["ann_id"]] and re.search(r"preferential|allot", f"{r['category']} {r['headline']}", re.I))]
     if todo:
         log(f"[scan] {len(todo)} filings to read mechanically ({len(filings) - len(todo)} cached)")
         with cf.ProcessPoolExecutor(max_workers=workers) as ex:
@@ -212,6 +214,22 @@ STRONG_CALL_RX = re.compile(r"new\s+(?:c\.?e\.?o|c\.?f\.?o|m\.?d\b|managing|chie
                             r"designate|elect\b|stepp\w+\s+down|step\s+down|last\s+|final\s+|first\s+", re.I)
 
 
+BIG_ALLOTMENT_PCT = 10.0
+
+
+def big_allotment(sym: str, row: dict, shares: int, issued: dict[str, float]) -> dict | None:
+    """A preferential allotment that is a tenth or more of the company:
+    {'date', 'shares', 'pct'}. The shares are set against today's count
+    taken back through the splits and bonuses since (later issues make the
+    true share then larger, so the figure errs low)."""
+    now = issued.get(sym) or issued.get(T.symbol_on(sym, dt.date.today().isoformat()))
+    if not shares or not now:
+        return None
+    then = now * T.adjustment(sym, row["date"], dt.date.today().isoformat())["factor"]
+    pct = round(100 * shares / then, 1) if then else 0
+    return {"date": row["date"], "shares": shares, "pct": min(pct, 99.0)} if pct >= BIG_ALLOTMENT_PCT else None
+
+
 def build_candidates(today: dt.date, days: int = M.WINDOW_DAYS, only: set[str] | None = None,
                      workers: int = 6) -> dict[str, dict]:
     """{symbol: {'company', 'seat': {...}, 'own': {...}}} — everything the
@@ -226,6 +244,7 @@ def build_candidates(today: dt.date, days: int = M.WINDOW_DAYS, only: set[str] |
     moves = M.shareholding_moves(shp_rows, today, days)
     sast = M.sast_summary(M.MF.read_csv(M.MF.SAST), today, days)
     deals = M.deals_summary(M.MF.read_csv(M.MF.DEALS), today, M.shares_outstanding(today), days)
+    issued = M.shares_outstanding(None)                  # the shares in issue now, to size a preferential allotment against
     notes = defaultdict(list)
     start, end = M.window(today, days)
     for r in shp_rows:
@@ -237,13 +256,17 @@ def build_candidates(today: dt.date, days: int = M.WINDOW_DAYS, only: set[str] |
     out = {}
     for sym in symbols:
         rows = by_sym.get(sym, [])
-        seat_rows, own_rows = [], []
+        seat_rows, own_rows, allotments = [], [], []
         for r in rows:
             s = scans.get(r["ann_id"]) or {}
             if s.get("kmp_flags"):
                 seat_rows.append({**r, "flags": s["kmp_flags"], "hits": s.get("kmp", [])})
-            if s.get("own_flags") or r["category"] in OPEN_OFFER_CATEGORIES:
-                own_rows.append({**r, "flags": s.get("own_flags", []) + (["open_offer_filing"] if r["category"] in OPEN_OFFER_CATEGORIES else []),
+            big = big_allotment(sym, r, s.get("allot") or 0, issued)
+            if big:
+                allotments.append(big)
+            if s.get("own_flags") or r["category"] in OPEN_OFFER_CATEGORIES or big:
+                own_rows.append({**r, "flags": s.get("own_flags", []) + (["open_offer_filing"] if r["category"] in OPEN_OFFER_CATEGORIES else [])
+                                 + (["large_preferential_allotment"] if big else []),
                                  "hits": s.get("own", [])})
         ctext = M.call_text(sym)
         chits = M.call_hits(sym, today, text=ctext) if ctext else []
@@ -292,6 +315,11 @@ def build_candidates(today: dt.date, days: int = M.WINDOW_DAYS, only: set[str] |
             own_why.append("smaller moves in " + ", ".join(minor) + (" with ownership language in the filings or calls" if strong_text or own_calls else ""))
         if not own_why and len(own_calls) >= 2 and strong_text:
             own_why.append("ownership language on the calls and in the filings")
+        if allotments:
+            a = max(allotments, key=lambda x: x["pct"])
+            # new shares on this scale can hand control to whoever takes them — with no open offer, and before any register shows it
+            own_why.append(f"a preferential allotment of {a['shares']:,} shares on {a['date']} — about {a['pct']:g}% of the shares in issue: "
+                           "a possible new controlling holder or co-promoter")
         told = [r for r in own_rows if M.is_summary(r) and set(r["flags"]) & (set(M.OWN_STRONG) | set(M.SUMMARY_RULES))]
         if not own_why and told and not mv.get("base"):
             # an older year with no register to set it against: one archived announcement that says so is enough to read the company
@@ -302,7 +330,8 @@ def build_candidates(today: dt.date, days: int = M.WINDOW_DAYS, only: set[str] |
                     "own": {"candidate": bool(own_why), "why": own_why, "filings": own_rows, "calls": own_calls,
                             "shareholding": mv, "sast": {k: v for k, v in ss.items() if k != "rows"},
                             "sast_rows": (ss.get("rows") or [])[-25:], "deals": dd, "notes": notes.get(sym, [])[-3:],
-                            "minor": minor}}
+                            "minor": minor, "allotments": allotments,
+                            "archive": M.archive_context(sym, (dt.date.fromisoformat(start) - dt.timedelta(days=LEAD_DAYS)).isoformat(), end) if own_why else []}}
     return out
 
 
@@ -430,6 +459,15 @@ def own_prompt(c: dict, docs: str, calls: str, start: str, end: str) -> str:
     for cl in (o.get("deals") or {}).get("clients", [])[:6]:
         if abs(cl.get("net_sold_pct") or 0) >= 0.5:
             facts.append(f"Bulk / block deals · {cl['client']} · sold {cl.get('sold_pct')}% and bought {cl.get('bought_pct')}% of the shares outstanding")
+    for a in o.get("allotments") or []:
+        facts.append(f"Preferential allotment · {a['date']} · {a['shares']:,} new shares — about {a['pct']:g}% of the shares in issue (today's count taken "
+                     "back through splits and bonuses; an approximation). New shares on this scale can pass control to whoever was allotted them: "
+                     "find who that was in the documents and the archive below.")
+    archive = o.get("archive") or []
+    archive_block = ("THE EXCHANGE'S ARCHIVE OF THIS COMPANY'S ANNOUNCEMENTS (each line is the exchange's own summary of an announcement; the "
+                     "attachments were not read, so a line may say less than the filing did — read them together: an allotment, a disclosure by "
+                     "a named acquirer and new directors in the same weeks are one event):\n"
+                     + "\n".join(f"- {x['date']} · {x['category']}: {x['text']}" for x in archive) + "\n\n") if archive else ""
     return (
         f"You are reading the record of {c['company']} ({c['symbol']}) for an investor who tracks MANAGEMENT CHANGE "
         f"of the first kind: the PROMOTERS / OWNERS of the company changing. From the exchange facts and the complete "
@@ -501,6 +539,7 @@ def own_prompt(c: dict, docs: str, calls: str, start: str, end: str) -> str:
         '"announced_on": "<YYYY-MM-DD of the first filing or disclosure that shows it>", '
         '"quote": "<one verbatim sentence from the documents that states it; empty when only the exchange facts show it>"}\n\n'
         f"EXCHANGE FACTS:\n" + ("\n".join(f"- {x}" for x in facts) or "- (none)") + "\n\n"
+        + archive_block +
         f"THE FILINGS (newest first):\n{docs or '(no filing text carries ownership language)'}\n\n"
         + (f"PASSAGES FROM THE COMPANY'S EARNINGS CALLS:\n{calls}\n" if calls else "")
     )
@@ -1135,6 +1174,7 @@ def settle_own(c: dict, res: dict) -> dict:
         v = "change_of_control"
     hay = _flat(" ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(h["snippet"] for h in c["own"]["calls"])
                 + " " + " ".join(n for _, n in c["own"].get("notes") or [])
+                + " " + " ".join(x["text"] for x in c["own"].get("archive") or [])
                 + " " + " ".join(f"{r.get('acquirer', '')}" for r in c["own"].get("sast_rows") or [])
                 + " " + " ".join(cl["client"] for cl in (c["own"].get("deals") or {}).get("clients", [])))
     leaving, staying, arriving = _owners(res.get("leaving")), _owners(res.get("staying")), _owners(res.get("arriving"))
@@ -1185,7 +1225,8 @@ def settle_own(c: dict, res: dict) -> dict:
         return not ws or any(f" {w} " in f" {hay} " for w in ws[:3])
     n_ok = all(owner_in(n) for n in names)
     # a final holding the answer states is a figure of the record: in the filings' text, or the holders' own stakes, or nil
-    raw = " ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(n for _, n in c["own"].get("notes") or [])
+    raw = (" ".join(M.text_of(r) for r in c["own"]["filings"]) + " " + " ".join(n for _, n in c["own"].get("notes") or [])
+           + " " + " ".join(x["text"] for x in c["own"].get("archive") or []))
     def figure_in(side: str, xs: list[dict]) -> bool | None:
         f = out["final"][side]
         if not xs or f["pct"] is None:
@@ -2065,8 +2106,9 @@ def returns_table(own: list[dict]) -> list[str]:
     rows = [(c, returns_of(c)) for c in own]
     rows = [(c, r) for c, r in rows if r]
     rows.sort(key=lambda x: (x[1].get("cagr_pct") is None, -(x[1]["cagr_pct"] if x[1].get("cagr_pct") is not None else x[1]["total_pct"])))
-    A = ["| Company | Kind of change | Announced | Share price at announcement | Present share price | Total move | CAGR | Nifty 500 CAGR | CAGR over the index |",
-         "|---|---|---|---:|---:|---:|---:|---:|---:|"]
+    A = ["| Company | Kind of change | Announced | Share price at announcement | Present share price | Return till today | CAGR | Nifty 500 CAGR | "
+         "CAGR over the index | How the change happened |",
+         "|---|---|---|---:|---:|---:|---:|---:|---:|---|"]
     for c, r in rows:
         o = c["ownership"]
         mark = "†" if r.get("breaks") else ""
@@ -2074,21 +2116,83 @@ def returns_table(own: list[dict]) -> list[str]:
         A.append(f"| **{c['symbol']}** — {c['company']} | {o.get('kind') or o['label']} | {announced_day(c)} | {_then_cell(r)} | ₹{r['now'][1]:,.2f} | "
                  f"{_pct(r['total_pct'])}{mark} | {('**' + _pct(cagr) + '**' + mark) if cagr is not None else 'under a year'} | "
                  f"{_pct(idx) if idx is not None else (_pct(r['index_total_pct']) + ' (total)' if r.get('index_total_pct') is not None else '—')} | "
-                 f"{(format(cagr - idx, '+.1f').replace('-', '−') + ' pts') if cagr is not None and idx is not None else '—'} |")
+                 f"{(format(cagr - idx, '+.1f').replace('-', '−') + ' pts') if cagr is not None and idx is not None else '—'} | {way_cell(o)} |")
     return A
+
+
+# The way a change of promoters happened — one per change, so like ones can sit together. In display order.
+WAYS = ("Share purchase from the promoter", "Preferential issue", "Open offer / market purchases", "Parent company acquired",
+        "Merger / scheme", "Insolvency resolution", "Family transfer", "Rights issue",
+        "Promoter sold on the market", "Promoter sold in a private sale", "Reclassified as public", "Other / not stated")
+_WAY_ROUTES = {"Share purchase from the promoter": {"share purchase from the earlier promoter"},
+               "Preferential issue": {"preferential issue of new shares", "conversion of warrants or convertibles"},
+               "Open offer / market purchases": {"open offer to public shareholders", "block or bulk deal on the exchange"},
+               "Parent company acquired": {"acquisition of the parent company (indirect)"},
+               "Merger / scheme": {"merger or scheme of arrangement"}, "Insolvency resolution": {"insolvency resolution plan"},
+               "Family transfer": {"gift, inheritance or family settlement"}, "Rights issue": {"rights issue"},
+               "Promoter sold on the market": {"market sale or offer for sale by the promoter", "block or bulk deal on the exchange"},
+               "Promoter sold in a private sale": {"share purchase from the earlier promoter"},
+               "Reclassified as public": {"reclassification of promoters as public"}}
+
+
+def change_way(o: dict) -> str:
+    """The one way a change happened, from every route the reading found.
+    What decides control comes first: an insolvency plan, a merger, the
+    parent being bought; then, where a new owner arrives, new shares issued
+    to it before shares bought from the promoter, and those before an open
+    offer or market purchases on their own. Where nobody arrives, how the
+    promoter left: a sale on the market, a private sale, or reclassification
+    alone."""
+    r = set(o.get("routes") or [])
+    for way in ("Insolvency resolution", "Merger / scheme", "Parent company acquired"):
+        if r & _WAY_ROUTES[way]:
+            return way
+    if o.get("arriving"):
+        order = ("Preferential issue", "Share purchase from the promoter", "Open offer / market purchases", "Family transfer", "Rights issue")
+    else:
+        order = ("Promoter sold on the market", "Promoter sold in a private sale", "Family transfer", "Reclassified as public")
+    return next((w for w in order if r & _WAY_ROUTES[w]), "Other / not stated")
+
+
+def way_cell(o: dict) -> str:
+    """The way, in bold, with the other routes used beside it."""
+    way = change_way(o)
+    rest = [ROUTE_NAME[x] for x in o.get("routes") or [] if x not in _WAY_ROUTES.get(way, set())]
+    return f"**{way}**" + (f" (with {', '.join(rest)})" if rest else "")
+
+
+def by_way(own: list[dict]) -> list[dict]:
+    """The changes grouped by the way they happened, in WAYS order; the order within a group kept."""
+    return sorted(own, key=lambda c: WAYS.index(change_way(c["ownership"])))
+
+
+def _till_today(r: dict) -> str:
+    """The share's total move from the announcement to today, and over how long."""
+    if not r:
+        return "—"
+    span = f"{r['years']:.1f} years" if r["years"] >= 1 else f"{max(1, round(r['years'] * 12))} months"
+    return f"**{_pct(r['total_pct'])}**{'†' if r.get('breaks') else ''} in {span}"
+
+
+def _cagr_cell(r: dict) -> str:
+    if not r:
+        return "—"
+    return "under a year" if r.get("cagr_pct") is None else f"{_pct(r['cagr_pct'])} a year{'†' if r.get('breaks') else ''}"
 
 
 def ownership_list(own: list[dict]) -> list[str]:
     """Section 1's table: one short row per company — the kind of change,
     the outgoing promoter and what it holds at the end, the new promoter and
     what it holds at the end (each by its ultimate owner, the vehicle in
-    brackets), how the stake was acquired, who stays, the promoter group in
-    the exchange's register, and where it stands."""
+    brackets), who stays, the promoter group in the exchange's register,
+    where it stands, the share price then and now, the return till today,
+    and — beside it — the way the change happened. Rows are grouped by that
+    way: every preferential issue together, every insolvency together."""
     A = ["| Company | Kind of change | Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | "
-         "How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status | "
-         "Share price at announcement | Present share price | Return since (CAGR) |",
-         "|---|---|---|---|---|---|---|---|---|---|---:|---:|---|"]
-    for c in own:
+         "Staying promoter | Promoter group (NSE register) | Status | Share price at announcement | Present share price | "
+         "Return till today | CAGR | How the change happened |",
+         "|---|---|---|---|---|---|---|---|---|---:|---:|---:|---:|---|"]
+    for c in by_way(own):
         o = c["ownership"]
         mv = c["own"].get("shareholding") or {}
         hold = f"{mv['base'][1]}% → {mv['latest'][1]}%" if mv.get("base") else "—"
@@ -2103,13 +2207,35 @@ def ownership_list(own: list[dict]) -> list[str]:
             out_name = (_fit(before, 70) if known else "the earlier promoter") + " (not named in the filings read)"
             if mv.get("latest") and mv["latest"][1] == 0:
                 out_final = "**0%** (NSE register)"
+        status = ((f"in progress when last read ({o['status_as_of']})" if o.get("status_as_of") and o.get("status") == "in progress"
+                   else f"{o.get('status') or 'completed'}") + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "")
+                  + (" ⚠ names not matched in the filings read" if o.get("verified") is False else ""))
         A.append(f"| **{c['symbol']}** — {c['company']} | {kind} | {out_name} | {out_final} | "
-                 f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {routes_cell(o)} | "
-                 f"{staying_cell(o)} | {hold} | "                 + (f"in progress when last read ({o['status_as_of']})" if o.get("status_as_of") and o.get("status") == "in progress"
-                    else f"{o.get('status') or 'completed'}") + (f", first shown {_cell(o['announced_on'])}" if o.get("announced_on") else "")
-                 + (" ⚠ names not matched in the filings read" if o.get("verified") is False else "")
-                 + f" | {_then_cell(ret)} | {('₹' + format(ret['now'][1], ',.2f')) if ret else '—'} | {_return_cell(ret)} |")
+                 f"{names(o.get('arriving') or [])} | {final_cell(o, 'incoming')} | {staying_cell(o)} | {hold} | {status} | "
+                 f"{_then_cell(ret)} | {('₹' + format(ret['now'][1], ',.2f')) if ret else '—'} | {_till_today(ret)} | {_cagr_cell(ret)} | {way_cell(o)} |")
     return A
+
+
+def returns_by_way(own: list[dict]) -> list[str]:
+    """How the share did after each kind of change: per way, the number of changes, the median return till today and the
+    median CAGR beside the index's. A median, not an average: one stock that rose fifty-fold would carry an average."""
+    import statistics as st
+    rows = []
+    for way in WAYS:
+        rs = [returns_of(c) for c in own if change_way(c["ownership"]) == way]
+        rs = [r for r in rs if r]
+        if not rs:
+            continue
+        cg = [r for r in rs if r.get("cagr_pct") is not None]
+        over = [r["cagr_pct"] - r["index_cagr_pct"] for r in cg if r.get("index_cagr_pct") is not None]
+        rows.append(f"| **{way}** | {len(rs)} | {_pct(round(st.median(r['total_pct'] for r in rs), 1))} | "
+                    f"{(_pct(round(st.median(r['cagr_pct'] for r in cg), 1)) + ' a year') if cg else '—'} ({len(cg)} of a year or more) | "
+                    f"{(format(round(st.median(over), 1), '+.1f').replace('-', '−') + ' pts') if over else '—'} | "
+                    f"{sum(1 for r in cg if r.get('index_cagr_pct') is not None and r['cagr_pct'] > r['index_cagr_pct'])} of {len(over)} |")
+    if not rows:
+        return []
+    return ["| How the change happened | Changes priced | Median return till today | Median CAGR | Median CAGR over the Nifty 500 | Beat the index |",
+            "|---|---:|---:|---:|---:|---:|"] + rows
 
 
 def same_owner_list(same: list[dict]) -> list[str]:
@@ -2211,16 +2337,28 @@ def owner_analysis(c: dict, full: bool = False) -> list[str]:
 SEAT_NAME = {"CEO": "CEO", "MD": "Managing Director", "MD & CEO": "MD & CEO", "CMD": "Chairman & MD", "Executive Chairman": "Executive Chairman", "CFO": "CFO"}
 
 
+def _seat_returns(c: dict, ch: dict) -> str:
+    """The share from the day the new MD / CEO took over (or, before that, the day it was announced) to the latest close: four cells."""
+    upto = (c.get("listing") or {}).get("as_of") or dt.date.today().isoformat()
+    day = _event_date(ch)
+    if not day or day > upto:
+        day = (_date(ch.get("announced_on")) or _date(ch.get("when")) or dt.date(1, 1, 1)).isoformat()
+    r = T.returns_since(c["symbol"], day, upto) if day > "0001-01-01" else {}
+    return (f"{_then_cell(r)} | {('₹' + format(r['now'][1], ',.2f')) if r else '—'} | {_till_today(r)} | {_cagr_cell(r)}")
+
+
 def chief_list(rows: list[tuple[dict, dict]]) -> list[str]:
     """Section 3's table: short cells only — the seat by its plain name, a
     person and why they leave, a person and where they come from, the date."""
-    A = ["| Company | Seat | Outgoing | Why | Incoming | From | Date | Status |", "|---|---|---|---|---|---|---|---|"]
+    A = ["| Company | Seat | Outgoing | Why | Incoming | From | Date | Status | Share price then | Present share price | Return till today | CAGR |",
+         "|---|---|---|---|---|---|---|---|---:|---:|---:|---:|"]
     for c, ch in rows:
         o, i = ch["outgoing"], ch["incoming"]
         came = "; ".join(x for x in ("interim" if i.get("interim") else "", _clean(i.get("from_where"))) if x)
         status = {"effective": "effective", "announced, not yet effective": "announced"}.get(ch.get("status") or "", "seat vacant" if "vacant" in (ch.get("status") or "") else (ch.get("status") or "—"))
         A.append(f"| **{c['symbol']}** — {c['company']} | {SEAT_NAME.get(ch['seat'], ch['seat'])} | {o.get('name') or '— (new seat)'} | "
-                 f"{_clean(o.get('reason')) or '—'} | {i.get('name') or '— not named'} | {came or '—'} | {_event_date(ch) or '—'} | {status} |")
+                 f"{_clean(o.get('reason')) or '—'} | {i.get('name') or '— not named'} | {came or '—'} | {_event_date(ch) or '—'} | {status} | "
+                 + _seat_returns(c, ch) + " |")
     return A
 
 
@@ -2312,11 +2450,17 @@ def render_report(record: dict) -> str:
           "where nobody arrives, how the promoter left. A promoter who remains a promoter is shown as **staying**, never as outgoing. "
           "Each owner is named by who ultimately controls it (the sponsor, group, family or government), with the holding entity in "
           f"brackets. Where the promoter who left held less than {SMALL_HOLDING_PCT:g}% of the company, the row says so: the change is "
-          "real but small. The last three columns are **the share price at the announcement** (the close on the day the change was first "
-          "shown), **the present share price** (the latest close on file) and **the return between them** — the CAGR where a year or more "
-          "has passed, the plain move where it has not; price only, allowing for splits and bonuses. Under the table, each company's "
-          "explanation repeats the final shareholding, the route and the return in words, then the legs and the timeline.", ""]
+          "real but small. Then **the share price at the announcement** (the close on the day the change was first shown), **the present "
+          "share price** (the latest close on file), **the return till today** — the total move, with the CAGR beside it once a year has "
+          "passed; price only, allowing for splits and bonuses — and **how the change happened**: the way that decided it, in bold, with "
+          "any other routes used. The rows are grouped by that way — every share purchase from the promoter together, then every "
+          "preferential issue, open offer or market purchase, parent acquired, merger, insolvency; then, where nobody arrived, every "
+          "promoter who sold on the market, sold privately, or was reclassified. Under the table, each company's explanation repeats the "
+          "final shareholding, the route and the return in words, then the legs and the timeline.", ""]
     A += ownership_list(own) + [""]
+    if returns_by_way(own):
+        A += ["**Returns by the way the change happened** — the share from the announcement to the latest close, per way "
+              "(medians; price only):", ""] + returns_by_way(own) + [""]
     if same:
         A += ["**Not a change of owner — the same owner moved its holding between its own vehicles.** These were read, looked through to "
               "the ultimate owner, and are not counted above.", ""]
@@ -2713,6 +2857,19 @@ def unsized_exit(c: dict) -> bool:
                 and own.get("filings") and all(M.is_summary(r) for r in own["filings"]))
 
 
+def fallback_readings(records: list[dict]) -> list[str]:
+    """'SYMBOL (kind, year to …)' for every reading of these years that a fallback model answered."""
+    cache, out = J._cache(), []
+    for k, rec in enumerate(records):
+        suffix = "" if k == 0 else f"@{rec['meta']['window_to']}"
+        for c in rec["companies"]:
+            for kind, label in (("own", "ownership"), ("buyer", "incoming owner"), ("structure", "timeline")):
+                ans = (cache.get(f"{c['symbol']}::{kind}{suffix}") or {}).get("answer") or {}
+                if ans.get("_model") and ans["_model"] != J.MODEL:
+                    out.append(f"{c['symbol']} ({label}, year to {rec['meta']['window_to']}, {ans['_model']})")
+    return out
+
+
 def render_history(records: list[dict], merged: dict, years: int) -> str:
     ev, same, gone = merged["events"], merged["same"], merged["left_out"]
     unsized = merged.get("unsized") or []
@@ -2761,14 +2918,19 @@ def render_history(records: list[dict], merged: dict, years: int) -> str:
           "are not annualised. Price only: dividends are not included. Where a split or bonus came after the announcement the earlier price is "
           "also given in today's shares, and the return is worked on that; † marks a demerger in between, which makes the two prices not "
           "directly comparable.", ""]
+    A += ["**By the way the change happened**, all years together — the return from the announcement to the latest close (medians, so "
+          "that one stock's fifty-fold rise does not carry a group; price only):", ""] + returns_by_way(ev) + ["", "**Every change, best CAGR first:**", ""]
     A += returns_table(ev) + [""]
     A += ["## 1. Companies where the promoters changed", "",
           "Each row gives the **outgoing promoter** and what it holds at the end, the **new promoter** and what it holds at the end, **how the "
           "stake was acquired** (every route, in order; where nobody arrives, how the promoter left) and who is **staying**. Each owner is "
           f"named by who ultimately controls it, with the holding entity in brackets. A promoter who left holding under {SMALL_HOLDING_PCT:g}% "
           "is marked: the change is real but small. \"Promoter group (NSE register)\" is the register's figure at the start and the end of "
-          "that year. The last three columns are the share price at the announcement, the present share price and the return between them "
-          "(CAGR, with the total move).", ""]
+          "that year. Then the share price at the announcement, the present share price, **the return till today** (the total move, and "
+          "the CAGR beside it), and **how the change happened** — the way that decided it, in bold, with any other routes used. Within "
+          "each year the rows are grouped by that way: share purchases from the promoter together, then preferential issues, open offers "
+          "and market purchases, parent companies acquired, mergers, insolvency resolutions; then, where nobody arrived, promoters who sold "
+          "on the market, in a private sale, or were reclassified.", ""]
     for rec in records:
         w = (rec["meta"]["window_from"], rec["meta"]["window_to"])
         xs = by_w.get(w, [])
@@ -2838,6 +3000,9 @@ def render_history(records: list[dict], merged: dict, years: int) -> str:
           "a large deal); and any such filing whose index line itself speaks of promoters, control, an open offer or reclassification. A small "
           "promoter's reclassification that moved the register by less than a point and was filed under a silent headline can be missed there.",
           "- **Today's index members only.** A company that left the index or the exchange during the five years is not followed.",
+          *([f"- **Readings made by the fallback model.** The main reading model ({J.MODEL}) was at its usage limit for "
+             f"{len(fallback_readings(records))} readings, which {J.FALLBACK or 'another model'} made instead: "
+             + "; ".join(fallback_readings(records)) + "."] if fallback_readings(records) else []),
           "- **A company is followed under the symbols it carried** (NSE's list of symbol changes), in the filings, the registers and the prices.",
           "- **Final holdings and prices** are as the documents and the exchange state them; a holding is never estimated, and a date outside "
           "the price files is a dash.", ""]

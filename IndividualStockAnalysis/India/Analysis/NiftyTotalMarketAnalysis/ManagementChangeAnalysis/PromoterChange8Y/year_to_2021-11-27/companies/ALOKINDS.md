@@ -6,61 +6,63 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** On 14 December 2020 the company told the exchange it had received the approval letter for reclassification of shareholders under Regulation 31A. The summary does not name them; the attachment was not read. The promoter group held 75.0% at 30 September 2021.
+**Ownership — A promoter leaves; no new one arrives.** Control had already passed to Reliance Industries and JM Financial ARC under the NCLT-approved resolution plan in September 2020, before this period. Within the period, the exchange approved a reclassification of shareholders under Regulation 31A on 14 December 2020, presumably the erstwhile promoters becoming public. No new promoter arrived.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Shareholders reclassified under Regulation 31A (names not stated) | other | — | — |
+| Outgoing | Erstwhile promoters of Alok Industries (names not stated) | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Shareholders reclassified under Regulation 31A: not stated. *Basis: Reclassification approval letter reported on 14 December 2020; holdings of the reclassified shareholders not stated.*
+**Final shareholding:** Outgoing promoter — Erstwhile promoters of Alok Industries: not stated; Staying promoter — Reliance Industries; JM Financial: **75%**. *Basis: Promoter-and-group holding in the shareholding register as at 30 September 2021.*
 
-**How the promoter left:** Reclassification — Nobody arrived as a promoter in the period. The exchange approved the reclassification of shareholders under Regulation 31A. The filing summary does not say who was reclassified or how many shares they held.
+**How the promoter left:** Reclassification — The exchange issued an approval letter for reclassification of shareholders under Regulation 31A on 14 December 2020. The filing summary does not name them. Earlier, on 10 September 2020, 10,827 shares held by the promoters were cancelled under the resolution plan.
 
 - mode: reclassification of promoters · control does not change
-- Management changing with it: Before the period, on 14 September 2020, the Monitoring Committee reconstituted the Board under the NCLT-approved resolution plan and was then dissolved. No director names are stated.
+- Management changing with it: The board was reconstituted on 14 September 2020 under the resolution plan, before this period; a Manager and a CFO were appointed on 16 September 2020. The Company Secretary changed on 19 January 2021.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** On 14 December 2020 the company told the exchange it had received the approval letter for reclassification of shareholders under Regulation 31A. The summary does not name them; the attachment was not read. The promoter group held 75.0% at 30 September 2021.
+**What is happening:** Control had already passed to Reliance Industries and JM Financial ARC under the NCLT-approved resolution plan in September 2020, before this period. Within the period, the exchange approved a reclassification of shareholders under Regulation 31A on 14 December 2020, presumably the erstwhile promoters becoming public. No new promoter arrived.
 
-- **Leaving as promoter:** Shareholders reclassified under Regulation 31A
-- **Staying as promoter:** nobody
+- **Leaving as promoter:** Erstwhile promoters of Alok Industries
+- **Staying as promoter:** Reliance Industries; JM Financial
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated; promoter group held 75.0% at 30 September 2021
+- **Control:** Reliance Industries and JM Financial ARC, under the resolution plan → Reliance Industries and JM Financial ARC; promoter group holds 75.0%
 
-**Final shareholding:** Outgoing promoter — Shareholders reclassified under Regulation 31A: not stated. *Basis: Reclassification approval letter reported on 14 December 2020; holdings of the reclassified shareholders not stated.*
+**Final shareholding:** Outgoing promoter — Erstwhile promoters of Alok Industries: not stated; Staying promoter — Reliance Industries; JM Financial: **75%**. *Basis: Promoter-and-group holding in the shareholding register as at 30 September 2021.*
 
-**How the promoter left:** Reclassification — Nobody arrived as a promoter in the period. The exchange approved the reclassification of shareholders under Regulation 31A. The filing summary does not say who was reclassified or how many shares they held.
+**How the promoter left:** Reclassification — The exchange issued an approval letter for reclassification of shareholders under Regulation 31A on 14 December 2020. The filing summary does not name them. Earlier, on 10 September 2020, 10,827 shares held by the promoters were cancelled under the resolution plan.
 
 **Share price since the announcement:** ₹23.60 (2020-12-14) → ₹7.93 on 2026-12-01: **−16.7% a year** (−66.4% in 6.0 years); Nifty 500 +13.8% a year (+116.2%). Price only, dividends not included.
 
-**How it was structured:** The documents show an insolvency resolution plan approved by the NCLT Ahmedabad Bench, under which the Monitoring Committee reconstituted the Board and dissolved. The exchange then approved reclassification of certain shareholders under Regulation 31A. The shareholders, shares, prices and the acquirer are not stated.
+**How it was structured:** Under the NCLT-approved resolution plan, debt was converted into equity: 1,153,200,000 shares were allotted to Reliance Industries and 1,601,400,000 to JM Financial ARC, and 10,827 shares held by the erstwhile promoters were cancelled. The board was then reconstituted. The exchange later approved a reclassification of shareholders under Regulation 31A.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| insolvency resolution | — | — | — | — | — | — | completed |
-| reclassification of promoters | Shareholders reclassified under Regulation 31A | — | — | — | — | — | completed |
+| insolvency resolution | Alok Industries (debt conversion) | Reliance Industries | 1,153,200,000 | — | — | — | completed |
+| insolvency resolution | Alok Industries (debt conversion) | JM Financial ARC (trustee) | 1,601,400,000 | — | — | — | completed |
+| other | Erstwhile promoters (shares cancelled) | nobody (extinguished) | 10,827 | — | — | — | completed |
+| reclassification of promoters | — | — | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-09-14 | The Monitoring Committee reconstituted the Board under the NCLT-approved resolution plan and then stood dissolved. | — | — | ₹31.65 | +5.0% | — | — | — | — | Committee Meeting Updates, 15 Sep 2020 |
-| 2020-09-15 | The company disclosed the committee outcome; the reconstituted Board was to consider the June 2020 quarter results that day. | — | — | ₹33.20 | +4.9% | +4.9% | — | — | — | Committee Meeting Updates, 15 Sep 2020 |
-| 2020-12-14 | The company told the exchange it had received the approval letter for reclassification of shareholders under Regulation 31A. | — | — | ₹23.60 | −1.7% | −28.9% | — | — | — | Exchange update, 14 Dec 2020 |
-| 2021-09-30 | The promoter and promoter group held 75.0% at the quarter end, per the NSE shareholding register. | — | — | ₹23.80 | +0.0% | +0.8% | — | — | 75% | NSE shareholding register, 30 Sep 2021 |
+| 2020-09-10 | Monitoring Committee allotted debt-conversion shares to Reliance Industries and JM Financial ARC and cancelled 10,827 shares held by the promoters. | 2,754,600,000 shares | — | ₹28.75 | +4.9% | — | — | — | — | Allotment of Securities, 11 Sep 2020 |
+| 2020-09-14 | Monitoring Committee reconstituted the Board of Directors under the approved resolution plan and stood dissolved. | — | — | ₹31.65 | +5.0% | +10.1% | — | — | — | Committee Meeting Updates, 15 Sep 2020 |
+| 2020-09-15 | The reconstituted Board was to consider the unaudited results for the quarter ended 30 June 2020. | — | — | ₹33.20 | +4.9% | +4.9% | — | — | — | Committee Meeting Updates, 15 Sep 2020 |
+| 2020-12-14 | The company informed the exchange of the approval letter for reclassification of shareholders under Regulation 31A. | — | — | ₹23.60 | −1.7% | −28.9% | — | — | — | Updates, 14 Dec 2020 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹23.80 | +0.0% | +0.8% | — | — | **75.0%** | *NSE shareholding register* |
 
-**Share price over the change:** ₹30.15 on 2020-09-11, the last close before the first step → ₹7.93 on 2026-12-01: **−73.7%** (Nifty 500 +156.7% over the same days).
+**Share price over the change:** ₹27.40 on 2020-09-09, the last close before the first step → ₹7.93 on 2026-12-01: **−71.1%** (Nifty 500 +161.0% over the same days).
 
-**Before:** Not stated. The documents do not give the promoter or public holdings before the resolution plan.
+**Before:** Not stated. The documents give no holdings before the resolution-plan allotments, only that the promoters held 10,827 shares that were cancelled.
 
-**After:** The promoter group held 75.0% at 30 September 2021. The names of the promoters and the split with the public are not stated.
+**After:** Promoter and promoter group held 75.0% at 30 September 2021 (NSE shareholding register). The individual holdings of Reliance Industries, JM Financial ARC and the public are not stated.
 
 - In the documents: “Alok Industries Limited has informed the Exchange regarding 'Approval letter for Reclassification of shareholders under Regulation 31A of SEBI (LODR) Regulations, 2015'.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 75.0% (2021-09-30)
 
-*Filings read for the ownership:* 2020-12-14 Updates · 2020-09-15 Committee Meeting Updates
+*Filings read for the ownership:* 2020-12-14 Updates · 2020-09-15 Committee Meeting Updates · 2020-09-11 Allotment of Securities
 
 ### 2. Financials — the last three years
 
@@ -88,7 +90,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Shareholders reclassified under Regulation 31A (names not stated)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**Erstwhile promoters of Alok Industries (names not stated)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

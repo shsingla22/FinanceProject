@@ -4,7 +4,7 @@
 
 | | |
 |---|---:|
-| 1. Companies where the ownership is changing | **26** — 6 new controlling owner, 2 new co-promoter, 18 promoter exit; 12 in progress; 1 of them the exit of a promoter who held under 5% |
+| 1. Companies where the ownership is changing | **23** — 6 new controlling owner, 3 new co-promoter, 14 promoter exit; 8 in progress; 1 of them the exit of a promoter who held under 5% |
 | 3. MD / CEO changes | **0** at 0 companies |
 | 4. New MDs / CEOs analysed | **0** |
 
@@ -19,31 +19,36 @@ Each row gives the **outgoing promoter** and what it holds at the end (0% when i
 | Company | Kind of change | Outgoing promoter | Outgoing promoter's final holding | New promoter | New promoter's final holding | How the stake was acquired | Staying promoter | Promoter group (NSE register) | Status | Share price at announcement | Present share price | Return since (CAGR) |
 |---|---|---|---|---|---|---|---|---|---|---:|---:|---|
 | **AIIL** — Authum Investment & Infrastructure Ltd. | New controlling owner | nobody | — | Alpana S Dangi | **74.74%** | Block / bulk deal + Open offer | nobody | — | completed, first shown 2018-12-12 | — | — | — |
-| **COFORGE** — Coforge Ltd. | New controlling owner | NIIT Limited; Pawar family (Rajendra Singh Pawar and others); Thadani family (Vijay Kumar Thadani and others) | **0%** (was 30.2%) | Baring Private Equity Asia (Hulst B.V.) | **70.05%** | Share purchase (buyout) + Block / bulk deal + Open offer | nobody | — | completed, first shown 2019-04-06 | ₹1,301.70 (2019-04-08); ₹260.34 in today's shares | ₹2,082.00 | **+31.2% a year** (+699.7% in 7.7 years) |
+| **COFORGE** — Coforge Ltd. | New controlling owner | NIIT Limited; Pawar family; Thadani family | **0%** (was 30.2%) | Baring Private Equity Asia (Hulst B.V.) | **70.05%** | Share purchase (buyout) + Block / bulk deal + Open offer | nobody | — | completed, first shown 2019-04-08 | ₹1,301.70 (2019-04-08); ₹260.34 in today's shares | ₹2,082.00 | **+31.2% a year** (+699.7% in 7.7 years) |
 | **EPL** — EPL Ltd. | New controlling owner | Ashok Goel family (Ashok Goel Trust) | **5.61%** (was 56.61%), kept as a public shareholder | Blackstone (Epsilon Bidco Pte. Ltd.) | **51%** | Share purchase (buyout) + Open offer | nobody | — | completed, first shown 2019-04-22 | ₹132.55 (2019-04-22) | ₹234.81 | **+7.8% a year** (+77.1% in 7.6 years) |
-| **FORTIS** — Fortis Healthcare Ltd. | New controlling owner | Singh family (Malvinder Mohan Singh; Shivinder Mohan Singh and others); Harpal Singh; Abhishek Singh | not stated | IHH Healthcare Berhad (Northern TK Venture Pte. Ltd.) | **31.1%** | Preferential issue + Reclassification + Open offer | nobody | — | completed, first shown 2018-07-13 | ₹147.80 (2018-07-13) | ₹825.20 | **+22.8% a year** (+458.3% in 8.4 years) |
-| **OLECTRA** — Olectra Greentech Ltd. | New controlling owner | Trinity Infraventures Limited; Other members of promoter/promoter group | **15.08%** (was 26.05%), kept as a public shareholder | Megha Engineering & Infrastructures (MEIL Holdings Limited) | **50.01%** | Share purchase (buyout) + Preferential issue + Open offer | nobody | — | completed, first shown 2018-08-10 | ₹204.80 (2018-08-10) | ₹986.30 | **+20.8% a year** (+381.6% in 8.3 years) |
-| **RECLTD** — REC Ltd. | New controlling owner | nobody | — | PFC | not stated | Other | nobody | 60.64% → 60.64% | in progress, first shown 2018-12-11 | ₹102.65 (2018-12-11); ₹76.99 in today's shares | ₹300.10 | **+18.6% a year** (+289.8% in 8.0 years) |
-| **IDBI** — IDBI Bank Ltd. | New co-promoter | nobody | — | Life Insurance Corporation of India | **51%** | Preferential issue + Open offer | Government of India (President of India): **46.46%** (was 79.5%) | — | completed, first shown 2018-10-04 | ₹56.95 (2018-10-04) | ₹76.41 | **+3.7% a year** (+34.2% in 8.2 years) |
-| **ATGL** — Adani Total Gas Ltd. | New co-promoter | nobody | — | TOTAL S.A. (Total Holdings SAS) | **37.4%** on completion | Open offer + Share purchase (buyout) | Adani family: **37.4%** (was 73.99%) on completion | — | in progress, first shown 2019-10-14 | ₹150.75 (2019-10-14) | ₹549.65 | **+19.9% a year** (+264.6% in 7.1 years) |
-| **AUBANK** — AU Small Finance Bank Ltd. | Promoter exit | Unnamed promoter group members | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2018-12-12 ⚠ names not matched in the filings read | ₹615.25 (2018-12-12); ₹307.62 in today's shares | ₹981.50 | **+15.7% a year** (+219.1% in 8.0 years) |
+| **FORTIS** — Fortis Healthcare Ltd. | New controlling owner | Singh family (Malvinder Mohan Singh; Shivinder Mohan Singh and others) | not stated | IHH Healthcare Berhad (Northern TK Venture Pte. Ltd.) | **31.1%** | Preferential issue + Open offer | nobody | — | completed, first shown 2018-08-20 | ₹150.20 (2018-08-20) | ₹825.20 | **+22.8% a year** (+449.4% in 8.3 years) |
+| **OLECTRA** — Olectra Greentech Ltd. | New controlling owner | Trinity Infraventures; Other members of the promoter and promoter group | **15.08%** (was 26.05%), kept as a public shareholder | Megha Engineering & Infrastructures (MEIL Holdings Limited) | **50.01%** | Share purchase (buyout) + Preferential issue + Open offer | nobody | — | completed, first shown 2018-08-10 | ₹204.80 (2018-08-10) | ₹986.30 | **+20.8% a year** (+381.6% in 8.3 years) |
+| **RECLTD** — REC Ltd. | New controlling owner | Government of India (President of India) | **0%** (was 52.63%) | Power Finance Corporation | **52.63%** | Share purchase (buyout) | nobody | 60.64% → 60.64% | completed, first shown 2018-12-11 | ₹102.65 (2018-12-11); ₹76.99 in today's shares | ₹300.10 | **+18.6% a year** (+289.8% in 8.0 years) |
+| **IDBI** — IDBI Bank Ltd. | New co-promoter | nobody | — | Life Insurance Corporation of India | **51%** | Preferential issue + Open offer | Government of India (President of India): **46.46%** (was 79.5%) | — | completed, first shown 2018-08-08 | ₹62.25 (2018-08-08) | ₹76.41 | **+2.5% a year** (+22.7% in 8.3 years) |
+| **LINDEINDIA** — Linde India Ltd. | New co-promoter | nobody | — | Linde plc | **75.03%** | Parent acquired (indirect) + Open offer | Linde plc (The BOC Group Limited): **75.03%** (was 75%) | — | completed, first shown 2018-10-24 | ₹445.90 (2018-10-24) | ₹6,825.00 | **+40.0% a year** (+1430.6% in 8.1 years) |
+| **ATGL** — Adani Total Gas Ltd. | New co-promoter | nobody | — | TOTAL S.A. (Total Holdings SAS) | **37.4%** on completion | Open offer + Share purchase (buyout) | Adani family (Adani promoter group): **37.4%** (was 73.99%) on completion | — | in progress, first shown 2019-10-14 | ₹150.75 (2019-10-14) | ₹549.65 | **+19.9% a year** (+264.6% in 7.1 years) |
+| **AUBANK** — AU Small Finance Bank Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | nobody | — | completed, first shown 2018-12-12 | ₹615.25 (2018-12-12); ₹307.62 in today's shares | ₹981.50 | **+15.7% a year** (+219.1% in 8.0 years) |
 | **GABRIEL** — Gabriel India Ltd. | Promoter exit | Kuldip Chand Anand; Prem Anand | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2018-12-05 | ₹130.55 (2018-12-05) | ₹1,499.00 | **+35.7% a year** (+1048.2% in 8.0 years) |
-| **GOKEX** — Gokaldas Exports Ltd. | Promoter exit | Blackstone | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2018-11-05 | ₹76.15 (2018-11-05) | ₹782.20 | **+33.5% a year** (+927.2% in 8.1 years) |
-| **NAVINFLUOR** — Navin Fluorine International Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | nobody | — | completed, first shown 2019-02-08 | ₹601.95 (2019-02-08) | ₹10,609.00 | **+44.4% a year** (+1662.4% in 7.8 years) |
-| **REDINGTON** — Redington Ltd. | Promoter exit | Harrow Investment Holding Limited | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2019-08-02 | ₹105.00 (2019-08-02); ₹52.50 in today's shares | ₹319.10 | **+27.9% a year** (+507.8% in 7.3 years) |
+| **NAM-INDIA** — Nippon Life India Asset Management Ltd. | Promoter exit | Anil Ambani Reliance Group (Reliance Capital Limited) | not stated | nobody | — | Promoter left by: Market sale / OFS + Open offer + Share purchase (buyout) | Nippon Life Insurance: **75%** (was 42.88%) | — | completed, first shown 2019-05-23 | ₹234.50 (2019-05-23) | ₹984.70 | **+21.0% a year** (+319.9% in 7.5 years) |
+| **NAVINFLUOR** — Navin Fluorine International Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | Promoter | — | completed, first shown 2019-02-08 | ₹601.95 (2019-02-08) | ₹10,609.00 | **+44.4% a year** (+1662.4% in 7.8 years) |
+| **REDINGTON** — Redington Ltd. | Promoter exit | Harrow Investment Holding Limited | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2019-04-05 | ₹97.75 (2019-04-05); ₹48.88 in today's shares | ₹319.10 | **+27.8% a year** (+552.9% in 7.7 years) |
 | **REFEX** — Refex Industries Ltd. | Promoter exit | Jagdish Jain; Seema Jain | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2019-03-27 | ₹41.80 (2019-03-27); ₹8.36 in today's shares | ₹202.80 | **+51.4% a year** (+2325.8% in 7.7 years) |
-| **SONATSOFTW** — Sonata Software Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | nobody | — | completed, first shown 2018-10-22 | ₹306.45 (2018-10-22); ₹114.92 in today's shares | ₹230.21 | **+8.9% a year** (+100.3% in 8.1 years) |
-| **GESHIP** — Great Eastern Shipping Co. Ltd. | Promoter exit | Certain members of the promoter group | not stated | nobody | — | Promoter left by: Reclassification | Remaining promoters and promoter group: **30.07%** on completion | 30.07% → 30.07% | in progress, first shown 2019-04-24 | ₹286.40 (2019-04-24) | ₹1,627.30 | **+25.7% a year** (+468.2% in 7.6 years) |
-| **KARURVYSYA** — Karur Vysya Bank Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | nobody | — | in progress, first shown 2018-12-19 | ₹86.00 (2018-12-19); ₹71.67 in today's shares | ₹353.80 | **+22.2% a year** (+393.7% in 8.0 years) |
-| **KPITTECH** — KPIT Technologies Ltd. | Promoter exit | National Engineering Industries; Central India Industries | **3%** (was 28.5%), kept as a public shareholder on completion | nobody | — | Promoter left by: Share purchase (buyout) + Open offer | Shashishekhar Pandit and Kishor Patil (KPIT Promoter Group): **38.6%** (was 13.1%) on completion | — | in progress, first shown 2019-04-22 | ₹103.95 (2019-04-22) | ₹528.95 | **+23.8% a year** (+408.9% in 7.6 years) |
-| **MRF** — MRF Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | nobody | — | in progress, first shown 2019-11-18 | ₹64,393.55 (2019-11-18) | ₹132,945.00 | **+10.9% a year** (+106.5% in 7.0 years) |
-| **NAM-INDIA** — Nippon Life India Asset Management Ltd. | Promoter exit | Reliance Group (Reliance Capital Limited) | **10.59%** (was 42.88%), kept as a public shareholder on completion | nobody | — | Promoter left by: Market sale / OFS + Share purchase (buyout) + Open offer | Nippon Life Insurance: **75%** (was 42.88%) on completion | — | in progress, first shown 2019-05-23 | ₹234.50 (2019-05-23) | ₹984.70 | **+21.0% a year** (+319.9% in 7.5 years) |
-| **RENUKA** — Shree Renuka Sugars Ltd. | Promoter exit | Wilmar Sugar Holdings (Wilmar), after its completed open offer (not named in the filings read) | — | nobody | — | Reclassification | Wilmar | — | in progress, first shown 2019-01-21 | ₹10.80 (2019-01-21) | ₹18.89 | **+7.4% a year** (+74.9% in 7.9 years) |
-| **SARDAEN** — Sarda Energy and Minerals Ltd. | Promoter exit | Certain members of the promoter group | not stated | nobody | — | Promoter left by: Reclassification | Remaining promoters | — | in progress, first shown 2019-05-16 | ₹244.40 (2019-05-16); ₹24.44 in today's shares | ₹474.95 | **+48.2% a year** (+1843.3% in 7.5 years) |
-| **SUDARSCHEM** — Sudarshan Chemical Industries Ltd. | Promoter exit | Unnamed shareholders who requested reclassification under Regulation… | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | in progress, first shown 2019-02-11 ⚠ names not matched in the filings read | ₹301.00 (2019-02-11) | ₹1,088.10 | **+17.9% a year** (+261.5% in 7.8 years) |
-| **WELCORP** — Welspun Corp Ltd. | Promoter exit | Intech Metals SA | not stated | nobody | — | Promoter left by: Reclassification | nobody | — | in progress, first shown 2019-11-15 | ₹136.20 (2019-11-15) | ₹2,361.80 | **+49.9% a year** (+1634.1% in 7.0 years) |
-| **WELENT** — Welspun Enterprises Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | nobody | — | in progress, first shown 2019-11-15 | ₹77.55 (2019-11-15) | ₹713.20 | **+37.0% a year** (+819.7% in 7.0 years) |
+| **GESHIP** — Great Eastern Shipping Co. Ltd. | Promoter exit | Certain members of the promoter group | not stated | nobody | — | Promoter left by: Reclassification | Remaining promoter group | 30.07% → 30.07% | in progress, first shown 2019-04-24 | ₹286.40 (2019-04-24) | ₹1,627.30 | **+25.7% a year** (+468.2% in 7.6 years) |
+| **KARURVYSYA** — Karur Vysya Bank Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | Promoter and promoter group | — | in progress, first shown 2018-12-19 | ₹86.00 (2018-12-19); ₹71.67 in today's shares | ₹353.80 | **+22.2% a year** (+393.7% in 8.0 years) |
+| **MRF** — MRF Ltd. | Promoter exit | the earlier promoter (not named in the filings read) | — | nobody | — | Reclassification | Promoter and persons acting in concert | — | in progress, first shown 2019-11-18 | ₹64,393.55 (2019-11-18) | ₹132,945.00 | **+10.9% a year** (+106.5% in 7.0 years) |
+| **RENUKA** — Shree Renuka Sugars Ltd. | Promoter exit | Wilmar Sugar Holdings (Wilmar International) (not named in the filings read) | — | nobody | — | Reclassification | Wilmar International (Wilmar Sugar Holdings Pte. Ltd.) | — | in progress, first shown 2019-01-21 | ₹10.80 (2019-01-21) | ₹18.89 | **+7.4% a year** (+74.9% in 7.9 years) |
+| **SARDAEN** — Sarda Energy and Minerals Ltd. | Promoter exit | Certain members of the promoter group | not stated | nobody | — | Promoter left by: Reclassification | Promoter and persons acting in concert | — | in progress, first shown 2019-05-16 | ₹244.40 (2019-05-16); ₹24.44 in today's shares | ₹474.95 | **+48.2% a year** (+1843.3% in 7.5 years) |
+| **SUDARSCHEM** — Sudarshan Chemical Industries Ltd. | Promoter exit | Shareholders who requested reclassification | not stated | nobody | — | Promoter left by: Reclassification | Remaining promoter and persons acting in concert | — | in progress, first shown 2019-02-11 | ₹301.00 (2019-02-11) | ₹1,088.10 | **+17.9% a year** (+261.5% in 7.8 years) |
+| **WELCORP** — Welspun Corp Ltd. | Promoter exit | Intech Metals SA | not stated | nobody | — | Promoter left by: Reclassification | Welspun Group | — | in progress, first shown 2019-11-15 | ₹136.20 (2019-11-15) | ₹2,361.80 | **+49.9% a year** (+1634.1% in 7.0 years) |
 | **ASTRAMICRO** — Astra Microwave Products Ltd. | Promoter exit — **small holding: the leaving promoter held 2.93%** | K Murali Mohan; T. Sitarama Reddy; A S S R Reddy; Lakshmi Reddy Chittepu; Padmavathi Chittepu; Bhumireddy Lakshmi; Chandrasekara Reddy G; Subramanyam J; G Thulasi Devi; Venkatamma Chittepu; Narapu Reddy C V | **2.93%**, kept as a public shareholder | nobody | — | Promoter left by: Reclassification | nobody | — | completed, first shown 2019-05-08 | ₹80.10 (2019-05-08) | ₹1,762.00 | **+50.4% a year** (+2099.8% in 7.6 years) |
+
+**Not a change of owner — the same owner moved its holding between its own vehicles.** These were read, looked through to the ultimate owner, and are not counted above.
+
+| Company | The owner on both sides | From | To | Promoter holding (NSE register) | What moved |
+|---|---|---|---|---|---|
+| **JMFINANCIL** — JM Financial Ltd. | JM Financial promoter group (J.M. Financial & Investment Consultancy Services Private Limited) | — | — | — | On 29 March 2019 promoter entity J.M. Financial & Investment Consultancy Services, for itself and other acquirers, disclosed a proposed inter se transfer of shares among qualifying promoter-group persons. No outside owner arrived and no promoter left. The only other equity events were small ESOP allotments. |
+| **ULTRACEMCO** — UltraTech Cement Ltd. | Birla Group | — | — | — | Birla Group Holdings Private Limited filed a Regulation 10(6) takeover disclosure on 2019-07-15, which reports an acquisition exempt from an open offer. The size, seller and price are not stated. Nothing shows a new owner arriving or a promoter leaving; the company otherwise only allotted small ESOP lots. |
+| **WELENT** — Welspun Enterprises Ltd. | Welspun Group | — | — | — | Anjar Road Private Limited, a promoter company and shareholder, was amalgamated into Welspun Enterprises. On 1 August 2019 the company allotted 58,415,951 shares under the scheme, and Welspun Group Master Trust and Aryabhat Vyapar filed exempt-acquisition disclosures. |
 
 ### How each change was structured — the timelines
 
@@ -92,191 +97,189 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 #### COFORGE — Coforge Ltd.
 
-**What is happening:** Baring Private Equity Asia, through Hulst B.V., bought the 30.20% promoter stake of NIIT Limited and the Pawar and Thadani families at ₹1,394 a share. With market purchases and a 35% open offer it reached 70.05%. The old promoters sold out and sought reclassification as public.
+**What is happening:** Baring Private Equity Asia, through Hulst B.V., bought the 30.20% promoter stake from NIIT Limited and the Pawar and Thadani families at ₹1,394 a share, added market purchases and a 35% open offer, and ended with 70.05%. The old promoters sold out.
 
-- **Leaving as promoter:** NIIT Limited, 23.22% → 0%; Pawar family (Rajendra Singh Pawar, Neeti Pawar, R.S.), 3.49% → 0%; Thadani family (Vijay Kumar Thadani, Renuka Vijay Thadani, V.K.), 3.49% → 0%
+- **Leaving as promoter:** NIIT Limited, 23.22% → 0%; Pawar family, 3.49% → 0%; Thadani family, 3.49% → 0%
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** Baring Private Equity Asia (Hulst B.V.), 70.05%
 - **Control:** NIIT Limited with the Pawar and Thadani founder families → Baring Private Equity Asia through Hulst B.V. (sole)
 
-**Final shareholding:** Outgoing promoter — NIIT Limited; Pawar family (Rajendra Singh Pawar and others); Thadani family (Vijay Kumar Thadani and others): **0%** (was 30.2%); New promoter — Baring Private Equity Asia (Hulst B.V.): **70.05%**. *Basis: Expanded voting share capital, after open offer payment and market purchases up to 9 August 2019.*
+**Final shareholding:** Outgoing promoter — NIIT Limited; Pawar family; Thadani family: **0%** (was 30.2%); New promoter — Baring Private Equity Asia (Hulst B.V.): **70.05%**. *Basis: After the open offer closed on 26 July 2019 and market purchases to 9 August 2019; expanded voting capital.*
 
-**How the stake was acquired:** Share purchase (buyout) + Block / bulk deal + Open offer — Hulst B.V. bought 30.20% from NIIT Limited and the Pawar and Thadani families under three share purchase agreements at ₹1,394, completed on 17 May 2019. It bought 4.85% on the market at about ₹1,240 to ₹1,341. It then took 35.00% in the open offer at ₹1,394.
+**How the stake was acquired:** Share purchase (buyout) + Block / bulk deal + Open offer — Hulst B.V. bought 30.20% from NIIT Limited and the Pawar and Thadani families under three share purchase agreements at ₹1,394, completed on 17 May 2019. It bought 4.85% on the market at about ₹1,240 to ₹1,341, and 35.00% in the open offer at ₹1,394.
 
 **Share price since the announcement:** ₹1,301.70 (2019-04-08); ₹260.34 in today's shares → ₹2,082.00 on 2026-12-01: **+31.2% a year** (+699.7% in 7.7 years); Nifty 500 +12.8% a year (+151.7%). Price only, dividends not included. Allows for: FVSPLT FRM RS 10 TO RS 2 on 2025-06-04.
 
-**How it was structured:** Baring's Hulst B.V. signed three share purchase agreements on 6 April 2019 for the promoters' 30.20% at ₹1,394 (₹2,627 crore), triggering a mandatory open offer. It completed that purchase on 17 May 2019, bought 4.85% in the market, and took 35.00% in the open offer, raised from 26%. It ended with 70.05%; old promoters sought reclassification as public.
+**How it was structured:** Three share purchase agreements signed 6 April 2019 triggered a mandatory 26% open offer, later raised to 35%. Hulst B.V. (Baring) bought 30.20% from NIIT Limited and the Pawar and Thadani families on 17 May 2019, added 4.85% by market purchases, and took 35.00% in the open offer settled 9 August 2019, ending at 70.05%. The old promoters went to 0%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| share purchase agreement | NIIT Limited | Baring (Hulst B.V.) | 14,493,480 | 23.22% | ₹1,394 | — | completed |
-| share purchase agreement | Pawar family | Baring (Hulst B.V.) | 2,176,870 | 3.49% | ₹1,394 | — | completed |
-| share purchase agreement | Thadani family | Baring (Hulst B.V.) | 2,177,768 | 3.49% | ₹1,394 | — | completed |
-| other | open-market sellers | Baring (Hulst B.V.) | 3,026,985 | 4.85% | ₹1,239.91 | — | completed |
-| open offer | public shareholders | Baring (Hulst B.V.) | 21,846,963 | 35% | ₹1,394 | ₹3,045 crore | completed |
-| reclassification of promoters | NIIT Limited, Pawar, Thadani families | public category | — | — | — | — | pending |
+| share purchase agreement | NIIT Limited | Hulst B.V. (Baring) | 14,493,480 | 23.22% | ₹1,394 | ₹2,020 crore | completed |
+| share purchase agreement | Pawar family | Hulst B.V. (Baring) | 2,176,870 | 3.49% | ₹1,394 | ₹303 crore | completed |
+| share purchase agreement | Thadani family | Hulst B.V. (Baring) | 2,177,768 | 3.49% | ₹1,394 | ₹304 crore | completed |
+| other | open-market sellers | Hulst B.V. (Baring) | 3,026,985 | 4.85% | ₹1,239.91 | — | completed |
+| open offer | public shareholders | Hulst B.V. (Baring) | 21,846,963 | 35% | ₹1,394 | ₹3,045 crore | completed |
+| reclassification of promoters | NIIT Limited, Pawar and Thadani families | public category | — | — | — | — | pending |
 
-*Still pending:* reclassification of promoters (public category): waits on Decision on the application; outcome not stated.
+*Still pending:* reclassification of promoters (public category): waits on Stock exchange approval; outcome not stated.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-04-06 | Hulst B.V. signed three share purchase agreements with NIIT Limited, the Pawar family and the Thadani family for 18,848,118 shares. **Control: NIIT Limited with Pawar and Thadani families.** | — | ₹1,394 | ₹1,301.70 (next session, 2019-04-08) | −3.4% | — | 0% | 30.2% | 30.2% | Public Announcement, 6 Apr 2019 |
-| 2019-05-10 | Hulst B.V. bought shares in the open market. | 463,219 shares (0.74%) | ₹1,239.91 | ₹1,244.70 | +1.1% | −4.4% | — | 30.2% | 30.2% | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-13 | Hulst B.V. bought shares in the open market. | 128,000 shares (0.21%) | ₹1,250.11 | ₹1,248.95 | +0.3% | +0.3% | — | 30.2% | 30.2% | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-14 | Hulst B.V. bought shares in the open market. | 50,000 shares (0.08%) | ₹1,251.81 | ₹1,255.45 | +0.5% | +0.5% | — | 30.2% | 30.2% | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-15 | Hulst B.V. bought shares in the open market. | 63,000 shares (0.1%) | ₹1,260.82 | ₹1,260.00 | +0.4% | +0.4% | — | 30.2% | 30.2% | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-17 | Hulst B.V. completed the share purchase agreements off-market; four Baring nominees joined the board and Pawar, Thadani and Thakur resigned. **Control: Baring Private Equity Asia (Hulst B.V.).** | 18,848,118 shares (30.2%) | ₹1,394 | ₹1,262.65 | −0.5% | +0.2% | — | 0% | — | Letter of Offer, 8 Jul 2019 |
+| 2019-04-06 | Hulst B.V. signed three share purchase agreements to buy 30.20% from NIIT Limited and the Pawar and Thadani families. | — | ₹1,394 | ₹1,301.70 (next session, 2019-04-08) | −3.4% | — | 0% | 30.2% | 30.2% | Public Announcement, 6 Apr 2019 |
+| 2019-04-06 | A mandatory open offer was announced for up to 16,229,173 shares (26.00%) at ₹1,394, and the escrow agreement was signed. | — | ₹1,394 | ₹1,301.70 (next session, 2019-04-08) | −3.4% | — | 0% | 30.2% | 30.2% | Public Announcement, 6 Apr 2019 |
+| 2019-05-06 | Federal Cartel Office of Germany approval was received, completing the mandatory statutory approvals. | — | — | ₹1,259.55 | −0.6% | −3.2% | 0% | 30.2% | 30.2% | Letter of Offer, 8 Jul 2019 |
+| 2019-05-10 | Hulst bought shares on the open market. | 463,219 shares (0.74%) | ₹1,239.91 | ₹1,244.70 | +1.1% | −1.2% | — | 30.2% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-13 | Hulst bought shares on the open market. | 128,000 shares (0.21%) | ₹1,250.11 | ₹1,248.95 | +0.3% | +0.3% | — | 30.2% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-14 | Hulst bought shares on the open market. | 50,000 shares (0.08%) | ₹1,251.81 | ₹1,255.45 | +0.5% | +0.5% | — | 30.2% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-15 | Hulst bought shares on the open market. | 63,000 shares (0.1%) | ₹1,260.82 | ₹1,260.00 | +0.4% | +0.4% | — | 30.2% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-17 | The share purchase agreements completed off-market, so Hulst bought all 30.20% held by the selling promoters. **Control: Baring PE Asia (Hulst B.V.).** | 18,848,118 shares (30.2%) | ₹1,394 | ₹1,262.65 | −0.5% | +0.2% | — | 0% | — | Letter of Offer, 8 Jul 2019 |
 | 2019-05-17 | The board passed a resolution to reclassify the outgoing promoters as public shareholders. | — | — | ₹1,262.65 | −0.5% | +0.2% | — | 0% | — | Letter of Offer, 8 Jul 2019 |
-| 2019-05-20 | The company informed the exchange about the reclassification of its promoter and promoter group. | — | — | ₹1,268.60 | +0.5% | +0.5% | — | 0% | — | Exchange filing, 20 May 2019 |
-| 2019-05-20 | Hulst B.V. bought shares in the open market. | 23,879 shares (0.04%) | ₹1,272.00 | ₹1,268.60 | +0.5% | +0.5% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-21 | Hulst B.V. bought shares in the open market. | 123,113 shares (0.2%) | ₹1,285.25 | ₹1,292.35 | +1.9% | +1.9% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-22 | Hulst B.V. bought shares in the open market. | 98,100 shares (0.16%) | ₹1,279.84 | ₹1,284.00 | −0.7% | −0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-23 | Hulst B.V. bought shares in the open market. | 46,000 shares (0.07%) | ₹1,286.60 | ₹1,281.75 | −0.2% | −0.2% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-24 | Hulst B.V. bought shares in the open market. | 160,000 shares (0.26%) | ₹1,267.23 | ₹1,268.10 | −1.1% | −1.1% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-27 | Hulst B.V. bought shares in the open market. | 65,000 shares (0.1%) | ₹1,275.29 | ₹1,276.50 | +0.7% | +0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-28 | Hulst B.V. bought shares in the open market. | 170,168 shares (0.27%) | ₹1,270.31 | ₹1,267.50 | −0.7% | −0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-29 | Hulst B.V. bought shares in the open market. | 185,000 shares (0.3%) | ₹1,286.89 | ₹1,285.05 | +1.4% | +1.4% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-05-30 | Hulst B.V. bought shares in the open market. | 27,490 shares (0.04%) | ₹1,294.95 | ₹1,308.20 | +1.8% | +1.8% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-06 | Hulst B.V. bought shares in the open market. | 6,559 shares (0.01%) | ₹1,298.92 | ₹1,312.10 | +0.5% | +0.3% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-19 | Hulst B.V. bought shares in the open market. | 20,808 shares (0.03%) | ₹1,301.16 | ₹1,303.25 | −1.5% | −0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-20 | Hulst B.V. bought shares in the open market. | 33,190 shares (0.05%) | ₹1,303.94 | ₹1,310.20 | +0.5% | +0.5% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-21 | Hulst B.V. bought shares in the open market. | 214,432 shares (0.34%) | ₹1,307.44 | ₹1,307.90 | −0.2% | −0.2% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-21 | The company issued 57,360 shares to employees on exercise of stock options. | 57,360 shares | — | ₹1,307.90 | −0.2% | −0.2% | — | 0% | — | Letter of Offer, 8 Jul 2019 |
-| 2019-06-24 | Hulst B.V. bought shares in the open market. | 135,729 shares (0.22%) | ₹1,316.60 | ₹1,319.80 | +0.9% | +0.9% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-25 | Hulst B.V. bought shares in the open market. | 75,949 shares (0.12%) | ₹1,320.63 | ₹1,340.70 | +1.6% | +1.6% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-26 | Hulst B.V. bought shares in the open market. | 34,924 shares (0.06%) | ₹1,330.20 | ₹1,332.25 | −0.6% | −0.6% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-27 | Hulst B.V. bought shares in the open market. | 280,834 shares (0.45%) | ₹1,332.76 | ₹1,335.85 | +0.3% | +0.3% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-06-28 | Hulst B.V. bought shares in the open market, taking its total to 21,586,103 shares. | 332,591 shares (0.53%) | ₹1,341.31 | ₹1,345.10 | +0.7% | +0.7% | 34.58% | 0% | — | Offer Opening Announcement, 11 Jul 2019 |
-| 2019-07-15 | The open offer opened for tendering. | — | ₹1,394 | ₹1,345.80 | −0.1% | +0.1% | 34.58% | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-07-26 | The open offer closed; 23,553,334 shares were tendered and 21,846,963 were accepted. | — | ₹1,394 | ₹1,273.85 | −4.5% | −5.3% | 34.58% | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-08-08 | Hulst B.V. bought shares in the open market. | 130,000 shares (0.21%) | ₹1,251.34 | ₹1,276.45 | +3.0% | +0.2% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-08-09 | Hulst B.V. bought shares in the open market. | 159,000 shares (0.25%) | ₹1,291.21 | ₹1,300.10 | +1.9% | +1.9% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-08-09 | Open offer consideration was paid for the 21,846,963 accepted shares, taking Hulst B.V. to 43,722,066 shares. | 21,846,963 shares (35%) | ₹1,394 | ₹1,300.10 | +1.9% | +1.9% | 70.05% | 0% | 70.05% | Post Offer Advertisement, 16 Aug 2019 |
-| 2019-10-07 | The company told the exchange it had submitted the application to reclassify the old promoters' shareholding as public. | — | — | ₹1,384.60 | +0.3% | +6.5% | — | — | — | Exchange filing, 7 Oct 2019 |
+| 2019-05-20 | The company told the exchange about the reclassification of the promoter and promoter group. | — | — | ₹1,268.60 | +0.5% | +0.5% | — | 0% | — | Exchange filing, 20 May 2019 |
+| 2019-05-20 | Hulst bought shares on the open market. | 23,879 shares (0.04%) | ₹1,272.00 | ₹1,268.60 | +0.5% | +0.5% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-21 | Hulst bought shares on the open market. | 123,113 shares (0.2%) | ₹1,285.25 | ₹1,292.35 | +1.9% | +1.9% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-22 | Hulst bought shares on the open market. | 98,100 shares (0.16%) | ₹1,279.84 | ₹1,284.00 | −0.7% | −0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-23 | Hulst bought shares on the open market. | 46,000 shares (0.07%) | ₹1,286.60 | ₹1,281.75 | −0.2% | −0.2% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-24 | Hulst bought shares on the open market. | 160,000 shares (0.26%) | ₹1,267.23 | ₹1,268.10 | −1.1% | −1.1% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-27 | Hulst bought shares on the open market. | 65,000 shares (0.1%) | ₹1,275.29 | ₹1,276.50 | +0.7% | +0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-28 | Hulst bought shares on the open market. | 170,168 shares (0.27%) | ₹1,270.31 | ₹1,267.50 | −0.7% | −0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-29 | Hulst bought shares on the open market. | 185,000 shares (0.3%) | ₹1,286.89 | ₹1,285.05 | +1.4% | +1.4% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-05-30 | Hulst bought shares on the open market. | 27,490 shares (0.04%) | ₹1,294.95 | ₹1,308.20 | +1.8% | +1.8% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-06 | Hulst bought shares on the open market. | 6,559 shares (0.01%) | ₹1,298.92 | ₹1,312.10 | +0.5% | +0.3% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-19 | Hulst bought shares on the open market. | 20,808 shares (0.03%) | ₹1,301.16 | ₹1,303.25 | −1.5% | −0.7% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-20 | Hulst bought shares on the open market. | 33,190 shares (0.05%) | ₹1,303.94 | ₹1,310.20 | +0.5% | +0.5% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-21 | The company issued equity shares to employees who exercised stock options. | 57,360 shares | — | ₹1,307.90 | −0.2% | −0.2% | — | 0% | — | Letter of Offer, 8 Jul 2019 |
+| 2019-06-21 | Hulst bought shares on the open market. | 214,432 shares (0.34%) | ₹1,307.44 | ₹1,307.90 | −0.2% | −0.2% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-24 | Hulst bought shares on the open market. | 135,729 shares (0.22%) | ₹1,316.60 | ₹1,319.80 | +0.9% | +0.9% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-25 | Hulst bought shares on the open market. | 75,949 shares (0.12%) | ₹1,320.63 | ₹1,340.70 | +1.6% | +1.6% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-26 | Hulst bought shares on the open market. | 34,924 shares (0.06%) | ₹1,330.20 | ₹1,332.25 | −0.6% | −0.6% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-27 | Hulst bought shares on the open market. | 280,834 shares (0.45%) | ₹1,332.76 | ₹1,335.85 | +0.3% | +0.3% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-06-28 | Hulst made its last pre-offer market purchase. It now held 21,586,103 shares in total. | 332,591 shares (0.53%) | ₹1,341.31 | ₹1,345.10 | +0.7% | +0.7% | 34.58% | 0% | — | Offer opening PA, 11 Jul 2019 |
+| 2019-07-26 | The open offer closed. 23,553,334 shares were tendered against 21,846,963 sought. | — | ₹1,394 | ₹1,273.85 | −4.5% | −5.3% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-08-08 | Hulst bought shares on the open market. | 130,000 shares (0.21%) | ₹1,251.34 | ₹1,276.45 | +3.0% | +0.2% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-08-09 | Hulst bought shares on the open market. | 159,000 shares (0.25%) | ₹1,291.21 | ₹1,300.10 | +1.9% | +1.9% | — | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
+| 2019-08-09 | Open offer consideration was paid for 21,846,963 accepted shares, taking Hulst to 70.05%. | 21,846,963 shares (35%) | ₹1,394 | ₹1,300.10 | +1.9% | +1.9% | 70.05% | 0% | — | Post Offer Advertisement, 16 Aug 2019 |
 
-*13 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [COFORGE](companies/COFORGE.md).*
+*15 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [COFORGE](companies/COFORGE.md).*
 
 **Share price over the change:** ₹1,348.05 on 2019-04-05, the last close before the first step → ₹2,082.00 on 2026-12-01: **+672.2%** (Nifty 500 +150.4% over the same days).
 
 *The moves allow for: FVSPLT FRM RS 10 TO RS 2 on 2025-06-04. The prices shown are the closes as they traded on each date.*
 
-**Before:** NIIT Limited 23.22%, Pawar family 3.49%, Thadani family 3.49% (promoters 30.20%); public shareholders 69.80%; Baring nil. Percentages are of the expanded voting share capital.
+**Before:** NIIT Limited 23.22%, Pawar family 3.49%, Thadani family 3.49% (promoters, 30.20% in total); public shareholders 69.80%; Hulst B.V. (Baring) nil. Percentages are of the expanded voting share capital.
 
-**After:** Baring (Hulst B.V.) 70.05%; public shareholders 29.95%; NIIT Limited, Pawar family and Thadani family nil.
+**After:** Hulst B.V. (Baring PE Asia) 70.05%, in sole control; public shareholders 29.95%; NIIT Limited and the Pawar and Thadani families 0%.
 
-**Still to come:** Reclassification of NIIT Limited and the Pawar and Thadani families as public: application submitted 7 October 2019; decision and expected date not stated. Date of Baring's classification as promoter not stated.
+**Still to come:** The exchanges have not yet approved reclassifying the outgoing promoters as public; the application was filed 7 October 2019 and no outcome or expected date is stated. Hulst's formal classification as promoter is not stated.
 
 #### EPL — EPL Ltd.
 
-**What is happening:** Blackstone, through Epsilon Bidco Pte. Ltd., agreed on 22 April 2019 to buy up to 51% of Essel Propack from the Ashok Goel Trust and made a 26% open offer. The old promoters sought reclassification as public on 23 August 2019.
+**What is happening:** Blackstone, through Epsilon Bidco Pte. Ltd., agreed on 22 April 2019 to buy up to 51% of Essel Propack from the Ashok Goel Trust and made a 26% open offer. The offer closed in August 2019 and the Goel promoters sought reclassification as public.
 
 - **Leaving as promoter:** Ashok Goel family (Ashok Goel Trust), 56.61% → 5.61% (kept, now as a public shareholder)
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** Blackstone (Epsilon Bidco Pte. Ltd.), 51%
 - **Control:** Ashok Goel family, through the Ashok Goel Trust → Blackstone (sole), through Epsilon Bidco Pte. Ltd.
 
-**Final shareholding:** Outgoing promoter — Ashok Goel family (Ashok Goel Trust): **5.61%** (was 56.61%), kept as a public shareholder; New promoter — Blackstone (Epsilon Bidco Pte. Ltd.): **51%**. *Basis: Open-offer acceptances not stated; range runs from no tenders to full tender. Completion inferred from reclassification request.*
+**Final shareholding:** Outgoing promoter — Ashok Goel family (Ashok Goel Trust): **5.61%** (was 56.61%), kept as a public shareholder; New promoter — Blackstone (Epsilon Bidco Pte. Ltd.): **51%**. *Basis: Open-offer acceptances not stated; documents give incoming 51%–75% and outgoing 5.61%–7.70%.*
 
-**How the stake was acquired:** Share purchase (buyout) + Open offer — Epsilon Bidco agreed to buy up to 51.00% from the Ashok Goel Trust under a share purchase agreement at ₹134.00. It then offered to buy up to 26.00% from public shareholders at ₹139.19. The trust's sale shrinks so the total stays within 75%.
+**How the stake was acquired:** Share purchase (buyout) + Open offer — Epsilon Bidco agreed to buy up to 160,961,755 shares (51.00%) from the Ashok Goel Trust under a share purchase agreement at ₹134.00. It then made a mandatory open offer for up to 26.00% at ₹139.19. Its total holding is capped at 75%.
 
 **Share price since the announcement:** ₹132.55 (2019-04-22) → ₹234.81 on 2026-12-01: **+7.8% a year** (+77.1% in 7.6 years); Nifty 500 +12.9% a year (+152.6%). Price only, dividends not included.
 
-**How it was structured:** First, Blackstone's Epsilon Bidco agreed on 22 April 2019 to buy up to 51% from the Ashok Goel Trust at ₹134, cutting the Trust from 56.61% to 5.61%. Second, a mandatory open offer for 26% from public shareholders at ₹139.19. Blackstone's total is capped at 75%. Third, the Goel family seeks reclassification as public.
+**How it was structured:** Blackstone's Epsilon Bidco signed a share purchase agreement on 22 April 2019 to buy up to 51% from the Ashok Goel Trust at ₹134 a share. The signing triggered a mandatory 26% open offer to public shareholders at ₹139.19. After the offer closed, the Goel promoters asked to be reclassified as public, keeping 5.61%. Blackstone ends with 51%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| share purchase agreement | Ashok Goel Trust | Blackstone (Epsilon Bidco) | 160,961,755 | 51% | ₹134 | ₹2,156.89 crore | pending |
-| open offer | public shareholders | Blackstone (Epsilon Bidco) | 82,058,934 | 26% | ₹139.19 | ₹1,142.18 crore | pending |
-| reclassification of promoters | Ashok Goel Trust and affiliates | public category | — | 5.61% | — | — | pending |
+| share purchase agreement | Ashok Goel Trust | Blackstone (Epsilon Bidco) | 160,961,755 | 51% | ₹134 | ₹2,156.89 crore | completed |
+| open offer | public shareholders | Blackstone (Epsilon Bidco) | — | — | ₹139.19 | — | completed |
+| reclassification of promoters | Ashok Goel family (promoter) | public category | — | 5.61% | — | — | pending |
 
-*Still pending:* share purchase agreement (Blackstone (Epsilon Bidco)): waits on completion date not stated in the documents; open offer (Blackstone (Epsilon Bidco)): waits on result not stated; payment due by 27 August 2019; reclassification of promoters (public category): waits on approvals required under SEBI listing regulations.
+*Still pending:* reclassification of promoters (public category): waits on Regulation 31A approval; outcome not stated.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-04-22 | Epsilon Bidco signed the share purchase agreement with the Ashok Goel Trust and Ashok Goel for up to 160,961,755 shares. **Control: Ashok Goel family.** | — | ₹134 | ₹132.55 | +0.7% | — | 0% | 56.61% | — | Public Announcement, 22 April 2019 |
-| 2019-04-22 | JM Financial issued the public announcement of the mandatory open offer for up to 82,058,934 shares (26.00%). | — | ₹139.19 | ₹132.55 | +0.7% | — | 0% | 56.61% | — | Public Announcement, 22 April 2019 |
-| 2019-07-19 | SEBI issued its observations, and the letter of offer was dated, recording all anti-trust and foreign investment approvals as obtained. | — | ₹139.19 | ₹130.00 | +0.0% | −1.9% | — | — | — | Letter of Offer, 19 July 2019 |
-| 2019-07-29 | The open offer tendering period opened. | — | ₹139.19 | ₹133.20 | +0.2% | +2.5% | — | — | — | Letter of Offer, 19 July 2019 |
-| 2019-08-09 | The open offer tendering period closed; the number of shares tendered is not stated. | — | ₹139.19 | ₹119.75 | −5.2% | −10.1% | — | — | — | Letter of Offer, 19 July 2019 |
-| 2019-08-23 | The company told the exchange of a request to reclassify from the promoter and promoter group category to public. | — | — | ₹82.35 | +1.2% | −31.2% | — | — | — | Exchange filing, 23 August 2019 |
-| 2019-08-23 | The board approved recommending the reclassification of status as public under Regulation 31A. | — | — | ₹82.35 | +1.2% | −31.2% | — | — | — | Exchange filing, 23 August 2019 |
+| 2019-04-22 | Epsilon Bidco, the Ashok Goel Trust and Ashok Goel signed the SPA for up to 51% at ₹134 a share. **Control: Ashok Goel family.** | — | ₹134 | ₹132.55 | +0.7% | — | 0% | 56.61% | — | Public Announcement, 22 Apr 2019 |
+| 2019-04-22 | JM Financial released the public announcement of the 26% open offer at ₹139.19, and the escrow agreement was signed. | — | ₹139.19 | ₹132.55 | +0.7% | — | 0% | 56.61% | — | Public Announcement, 22 Apr 2019 |
+| 2019-07-29 | The tendering period opened for public shareholders. | — | ₹139.19 | ₹133.20 | +0.2% | +0.5% | — | — | — | Letter of Offer, 19 Jul 2019 |
+| 2019-08-09 | The tendering period closed. The number of shares tendered is not stated. | — | ₹139.19 | ₹119.75 | −5.2% | −10.1% | — | — | — | Letter of Offer, 19 Jul 2019 |
+| 2019-08-23 | The company received the Goel promoters' request to move from the promoter category to public under Regulation 31A. **Control: Blackstone.** | — | — | ₹82.35 | +1.2% | −31.2% | 51% | 5.61% | — | Exchange filing, 23 Aug 2019 |
+| 2019-08-23 | The board approved recommending that the Goel promoters be reclassified as public shareholders. | — | — | ₹82.35 | +1.2% | −31.2% | 51% | 5.61% | — | Exchange filing, 23 Aug 2019 |
 
 *10 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [EPL](companies/EPL.md).*
 
 **Share price over the change:** ₹131.70 on 2019-04-18, the last close before the first step → ₹234.81 on 2026-12-01: **+78.3%** (Nifty 500 +149.0% over the same days).
 
-**Before:** Ashok Goel Trust held 178,678,028 shares, 56.61% of expanded voting capital. Blackstone held nil. Holdings of other promoter group members and of the public are not stated.
+**Before:** Ashok Goel Trust (promoter) held 56.61% of the expanded capital (56.68% of issued capital). Other promoter group members' and the public's holdings: not stated. Blackstone held nil.
 
-**After:** Blackstone (Epsilon Bidco) 51% as sole promoter; Ashok Goel Trust 5.61%, seeking public status. Open offer result not stated; full acceptance would give Blackstone 75% and leave the Trust up to 7.70%.
+**After:** Blackstone (Epsilon Bidco) holds 51% and is the promoter. The Ashok Goel Trust keeps 5.61% as a public shareholder, pending reclassification. The rest of the public holding is not stated.
 
-**Still to come:** Open offer acceptance and payment by 27 August 2019 and post-offer advertisement by 4 September 2019. Approvals for the Goel family's reclassification as public; date not stated. Completion date of the share purchase is not stated.
+**Still to come:** Not confirmed in the documents: open offer result and payment (due by 27 Aug 2019), post-offer advertisement (by 4 Sep 2019), SPA completion date, Blackstone's classification as promoter, and approval of the Goel reclassification.
 
 #### FORTIS — Fortis Healthcare Ltd.
 
-**What is happening:** IHH Healthcare, through Northern TK Venture, took a controlling 31.1% stake by preferential allotment and became promoter. On 4 June 2019 the exchanges approved reclassifying the old Singh promoter group as public, leaving IHH's vehicle the only promoter. The 26% open offer is stalled by a Supreme Court order.
+**What is happening:** IHH Healthcare, through Northern TK Venture, took a controlling 31.1% stake by preferential allotment and was classified as promoter. On 4 June 2019 the exchanges approved reclassifying the Singh family promoters as public, leaving IHH the sole promoter. The open offer is stalled by a Supreme Court order.
 
-- **Leaving as promoter:** Singh family (Malvinder Mohan Singh); Singh family (Shivinder Mohan Singh); Singh family (Malvinder Mohan Singh Trust); Singh family (Fortis Healthcare Holdings Private Limited); Singh family (Malav Holdings Private Ltd); Singh family (RHC Holding Private Limited); Harpal Singh; Abhishek Singh
+- **Leaving as promoter:** Singh family (Malvinder, Shivinder) (Malvinder Mohan Singh); Singh family (Malvinder, Shivinder) (Shivinder Mohan Singh); Singh family (Malvinder, Shivinder) (Malvinder Mohan Singh – Trust); Singh family (Malvinder, Shivinder) (Harpal Singh); Singh family (Malvinder, Shivinder) (Abhishek Singh); Singh family (Malvinder, Shivinder) (Fortis Healthcare Holdings Private Limited); Singh family (Malvinder, Shivinder) (Malav Holdings Private Ltd); Singh family (Malvinder, Shivinder) (RHC Holding Private Limited)
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** IHH Healthcare Berhad (Northern TK Venture Pte. Ltd.), 31.1%
-- **Control:** The Singh family promoter group (Malvinder and Shivinder Singh) → IHH Healthcare Berhad, through Northern TK Venture Pte. Ltd. (sole promoter)
+- **Control:** The Singh family promoter group (Malvinder and Shivinder Singh) → IHH Healthcare Berhad through Northern TK Venture (sole promoter)
 
-**Final shareholding:** Outgoing promoter — Singh family (Malvinder Mohan Singh; Shivinder Mohan Singh and others); Harpal Singh; Abhishek Singh: not stated; New promoter — IHH Healthcare Berhad (Northern TK Venture Pte. Ltd.): **31.1%**. *Basis: After the preferential allotment of 13 November 2018; 26% open offer on hold, no shares acquired.*
+**Final shareholding:** Outgoing promoter — Singh family (Malvinder Mohan Singh; Shivinder Mohan Singh and others): not stated; New promoter — IHH Healthcare Berhad (Northern TK Venture Pte. Ltd.): **31.1%**. *Basis: After the preferential allotment of 13 November 2018, on expanded voting capital; open offer not completed.*
 
-**How the stake was acquired:** Preferential issue + Reclassification + Open offer — Northern TK Venture subscribed to 235,294,117 new shares, 31.1% of the expanded capital, from the company by preferential allotment at ₹170 per share. A mandatory open offer for a further 26% at ₹170 was halted by a Supreme Court status quo order. The old promoters were reclassified as public.
+**How the stake was acquired:** Preferential issue + Open offer — Northern TK Venture subscribed to 235,294,117 new shares, 31.1% of the expanded voting capital, from Fortis itself by preferential allotment at ₹170 on 13 November 2018. A mandatory open offer for a further 26% at ₹170 was halted by a Supreme Court status quo order.
 
-**Share price since the announcement:** ₹147.80 (2018-07-13) → ₹825.20 on 2026-12-01: **+22.8% a year** (+458.3% in 8.4 years); Nifty 500 +12.0% a year (+159.4%). Price only, dividends not included.
+**Share price since the announcement:** ₹150.20 (2018-08-20) → ₹825.20 on 2026-12-01: **+22.8% a year** (+449.4% in 8.3 years); Nifty 500 +11.5% a year (+146.4%). Price only, dividends not included.
 
-**How it was structured:** Fortis issued 235,294,117 new shares to IHH's Northern TK Venture at ₹170 by preferential allotment, giving it 31.1% and control. That triggered a mandatory open offer for a further 26% from public shareholders at ₹170, which is stalled by a Supreme Court status quo order. The Singh promoter group was then reclassified as public, leaving IHH's vehicle sole promoter.
+**How it was structured:** Fortis agreed to issue new shares to IHH's Northern TK Venture, so no existing holder sold. The preferential allotment of 235,294,117 shares (31.1%) at ₹170 made IHH the largest, controlling shareholder. That triggered a mandatory open offer for up to 26% more at ₹170, which the Supreme Court has stalled. The Singh family promoters were then reclassified as public.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| preferential issue | Fortis Healthcare | IHH (Northern TK Venture) | 235,294,117 | 31.1% | ₹170 | ₹4,000 crore | completed |
-| open offer | public shareholders | IHH (Northern TK Venture) | 197,025,660 | 26% | ₹170 | ₹3,349.44 crore | pending |
-| reclassification of promoters | Singh family promoter group | public category | — | — | — | — | completed |
+| preferential issue | Fortis Healthcare (new shares) | Northern TK Venture (IHH) | 235,294,117 | 31.1% | ₹170 | ₹4,000 crore | completed |
+| open offer | public shareholders | Northern TK Venture (IHH) | 197,025,660 | 26% | ₹170 | ₹3,349.44 crore | pending |
+| reclassification of promoters | Singh family promoter group | public shareholders | — | — | — | — | completed |
 
-*Still pending:* open offer (IHH (Northern TK Venture)): waits on Further Supreme Court or SEBI orders.
+*Still pending:* open offer (Northern TK Venture (IHH)): waits on Supreme Court status quo order of 14 Dec 2018.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-07-13 | Fortis board approved the preferential allotment to Northern TK Venture, subject to shareholder and regulatory approvals. | — | ₹170 | ₹147.80 | +3.9% | — | — | — | — | Letter of Offer, 5 Dec 2018 |
-| 2018-07-13 | Fortis and Northern TK Venture signed the share subscription agreement for 235,294,117 shares; the escrow agreement was also signed. | — | ₹170 | ₹147.80 | +3.9% | — | — | — | — | Letter of Offer, 5 Dec 2018 |
-| 2018-07-13 | Public announcement of the mandatory open offer for up to 197,025,660 shares (26%) was issued. | — | ₹170 | ₹147.80 | +3.9% | — | — | — | — | Letter of Offer, 5 Dec 2018 |
-| 2018-08-13 | Shareholders at the EGM approved the preferential issue, higher authorised capital, and reclassifying old promoters as public with the acquirer as promoter. | — | ₹170 | ₹145.05 | +3.0% | −1.9% | — | — | — | Letter of Offer, 5 Dec 2018 |
-| 2018-10-29 | The Competition Commission of India approved the transaction contemplated in the share subscription agreement. | — | — | ₹130.35 | +0.8% | −10.1% | — | — | — | Letter of Offer, 5 Dec 2018 |
-| 2018-11-13 | The preferential allotment was completed, making Northern TK Venture the largest shareholder with a controlling stake; four IHH nominees joined the board. **Control: IHH (Northern TK Venture).** | 235,294,117 shares (31.1%) | ₹170 | ₹141.70 | +1.5% | +8.7% | 31.1% | — | — | Letter of Offer, 5 Dec 2018 |
-| 2018-12-14 | The Supreme Court ordered status quo on the sale of the controlling stake in Fortis to IHH. | — | — | ₹141.45 | −6.7% | −0.2% | — | — | — | Offer announcement, 15 Dec 2018 |
-| 2018-12-15 | The acquirer announced that the open offer could not proceed on the letter of offer's timeline, pending further court or SEBI orders. | — | ₹170 | ₹137.05 (next session, 2018-12-17) | −3.1% | −3.1% | — | — | — | Offer announcement, 15 Dec 2018 |
-| 2018-12-17 | Fortis forwarded IHH's Bursa Malaysia announcement on the Supreme Court order and its implications for the open offer. | — | — | ₹137.05 | −3.1% | −3.1% | — | — | — | Exchange filing, 17 Dec 2018 |
-| 2018-12-18 | The tendering period was scheduled to open but could not proceed because of the Supreme Court order. | — | ₹170 | ₹136.15 | −0.7% | −0.7% | — | — | — | Offer announcement, 15 Dec 2018 |
-| 2019-01-01 | The tendering period was scheduled to close; the offer had not proceeded on this timeline. | — | ₹170 | ₹140.20 | −0.2% | +3.0% | — | — | — | Offer announcement, 15 Dec 2018 |
-| 2019-06-04 | BSE and NSE approved reclassifying the eight Singh-group promoters as public, leaving Northern TK Venture the only promoter. | — | — | ₹124.00 | −0.8% | −11.6% | 31.1% | — | 31.1% | Exchange filing, 4 Jun 2019 |
+| 2018-07-13 | Fortis and Northern TK Venture signed the share subscription agreement for 235,294,117 new shares at ₹170. | — | ₹170 | ₹147.80 | +3.9% | — | — | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-07-13 | The Fortis board approved the preferential allotment, subject to shareholder and regulatory approvals. | — | ₹170 | ₹147.80 | +3.9% | — | — | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-07-13 | The public announcement of the open offer was issued, and the escrow agreement was signed. | — | ₹170 | ₹147.80 | +3.9% | — | — | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-08-13 | An EGM approved the preferential allotment, the higher authorised capital, and the promoter reclassification after completion. | — | — | ₹145.05 | +3.0% | −1.9% | — | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-10-29 | The Competition Commission of India approved the transaction under the share subscription agreement. | — | — | ₹130.35 | +0.8% | −10.1% | — | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-11-09 | The acquirer deposited 100% of the open offer consideration in the escrow account. | — | — | ₹140.35 | −0.9% | +7.7% | — | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-11-13 | The preferential allotment was completed, making Northern TK Venture the largest, controlling shareholder, classified as promoter. **Control: IHH (Northern TK Venture).** | 235,294,117 shares (31.1%) | ₹170 | ₹141.70 | +1.5% | +1.0% | 31.1% | — | — | Letter of Offer, 5 Dec 2018 |
+| 2018-12-14 | The Supreme Court ordered status quo on the sale of the controlling stake in Fortis to IHH. | — | — | ₹141.45 | −6.7% | −0.2% | 31.1% | — | — | Offer announcement, 15 Dec 2018 |
+| 2018-12-15 | The acquirer announced that it could not proceed with the open offer on the scheduled timeline. | — | — | ₹137.05 (next session, 2018-12-17) | −3.1% | −3.1% | 31.1% | — | — | Offer announcement, 15 Dec 2018 |
+| 2018-12-17 | Fortis filed IHH's Bursa Malaysia announcement on the Supreme Court order and its effect on the offer. | — | — | ₹137.05 | −3.1% | −3.1% | 31.1% | — | — | Exchange filing, 17 Dec 2018 |
+| 2019-06-04 | BSE and NSE approved reclassifying eight Singh family promoter entities as public, leaving Northern TK Venture the sole promoter. | — | — | ₹124.00 | −0.8% | −9.5% | 31.1% | — | — | Exchange filing, 4 Jun 2019 |
 
-*11 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [FORTIS](companies/FORTIS.md).*
+*8 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [FORTIS](companies/FORTIS.md).*
 
 **Share price over the change:** ₹142.20 on 2018-07-12, the last close before the first step → ₹825.20 on 2026-12-01: **+480.3%** (Nifty 500 +158.5% over the same days).
 
-**Before:** The Singh family promoter group (Malvinder and Shivinder Singh, their trust and holding companies, Harpal Singh, Abhishek Singh) controlled Fortis; their holdings and the public's are not stated.
+**Before:** The Singh family promoters (Malvinder and Shivinder Singh and their entities) controlled Fortis. Their holding, and the public's, is not stated.
 
-**After:** IHH, through Northern TK Venture, holds 31.1% and is the sole promoter. The Singh group is reclassified as public; its holding and the public's are not stated.
+**After:** IHH (Northern TK Venture) holds 31.1% of the expanded capital and is the sole promoter. The Singh family is now classified as public; its holding is not stated.
 
-**Still to come:** The open offer for up to 197,025,660 shares (26.0%) at ₹170 has not opened. It waits on further Supreme Court or SEBI orders; no new dates are stated.
+**Still to come:** The open offer for up to 26.0% at ₹170 is still pending. It cannot proceed until the Supreme Court or SEBI issue further orders. No new dates are stated.
 
 #### OLECTRA — Olectra Greentech Ltd.
 
-**What is happening:** MEIL Holdings, a wholly owned subsidiary of Megha Engineering & Infrastructures, took control of Olectra from promoter Trinity Infraventures through a share purchase, a preferential issue of shares and warrants, and an open offer that closed in January 2019 with one share tendered.
+**What is happening:** MEIL Holdings, a wholly owned subsidiary of Megha Engineering & Infrastructures, took control of Olectra with 50.01% of the emerging capital. The open offer closed on 8 January 2019 with one share tendered. Trinity Infraventures keeps 14.45% and is to cease being promoter.
 
-- **Leaving as promoter:** Trinity Infraventures Limited, 25.42% → 14.45% (kept, now as a public shareholder); Other members of promoter/promoter group, 0.63% → 0.63% (kept, now as a public shareholder)
+- **Leaving as promoter:** Trinity Infraventures, 25.42% → 14.45% (kept, now as a public shareholder); Other members of the promoter and promoter group, 0.63% → 0.63% (kept, now as a public shareholder)
 - **Staying as promoter:** nobody
-- **Arriving as promoter:** Megha Engineering & Infrastructures (MEIL) (MEIL Holdings Limited), 50.01%
-- **Control:** Trinity Infraventures Limited and its promoter group → MEIL Holdings Limited (Megha Engineering & Infrastructures, MEIL group), sole
+- **Arriving as promoter:** Megha Engineering & Infrastructures (MEIL Holdings Limited), 50.01%
+- **Control:** Trinity Infraventures and its promoter group → MEIL Holdings (Megha Engineering & Infrastructures group), sole
 
-**Final shareholding:** Outgoing promoter — Trinity Infraventures Limited; Other members of promoter/promoter group: **15.08%** (was 26.05%), kept as a public shareholder; New promoter — Megha Engineering & Infrastructures (MEIL Holdings Limited): **50.01%**. *Basis: Fully diluted emerging share capital, including warrants, after the open offer closed on 8 January 2019.*
+**Final shareholding:** Outgoing promoter — Trinity Infraventures; Other members of the promoter and promoter group: **15.08%** (was 26.05%), kept as a public shareholder; New promoter — Megha Engineering & Infrastructures (MEIL Holdings Limited): **50.01%**. *Basis: After the open offer closed on 8 January 2019; on fully diluted emerging share capital, warrants included.*
 
-**How the stake was acquired:** Share purchase (buyout) + Preferential issue + Open offer — MEIL Holdings agreed to buy 1,00,00,000 shares (10.97%) from Trinity Infraventures at ₹100. The company allotted it 2,65,00,000 shares and 91,00,000 convertible warrants (39.04% together) at ₹175.30. The 26% open offer at ₹175.30 brought in one share.
+**How the stake was acquired:** Share purchase (buyout) + Preferential issue + Open offer — MEIL Holdings agreed to buy 10.97% from Trinity Infraventures at ₹100 a share. The company allotted it new shares (29.06%) and convertible warrants (9.98%) by preferential issue at ₹175.30. The 26% open offer at ₹175.30 brought one share.
 
 **Share price since the announcement:** ₹204.80 (2018-08-10) → ₹986.30 on 2026-12-01: **+20.8% a year** (+381.6% in 8.3 years); Nifty 500 +11.6% a year (+149.4%). Price only, dividends not included.
 
-**How it was structured:** On 10 August 2018 MEIL Holdings agreed to buy 10,000,000 shares from Trinity at ₹100 and to subscribe to 26,500,000 new shares at ₹175.30 plus 9,100,000 warrants, together 50.01% of the emerging capital. The shares and warrants were allotted on 10 October 2018. The mandatory 26% open offer at ₹175.30 drew one share. Trinity falls to 14.45%.
+**How it was structured:** On 10 Aug 2018 MEIL Holdings signed a deal to buy 10,000,000 shares from Trinity and agreed to subscribe for new Olectra shares and warrants. These agreements set off a mandatory open offer for 26%. On 10 Oct 2018 the shares and warrants were allotted. The offer closed on 8 Jan 2019 with one share accepted, leaving MEIL with 50.01%. Trinity drops to 14.45%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -284,274 +287,210 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 | preferential issue | Olectra Greentech | MEIL Holdings | 26,500,000 | — | ₹175.30 | — | completed |
 | warrants | Olectra Greentech | MEIL Holdings | 9,100,000 | — | — | — | pending |
 | open offer | public shareholders | MEIL Holdings | 1 | — | ₹175.30 | ₹175.30 | completed |
-| reclassification of promoters | Trinity and promoter group | public category | 13,747,515 | 15.08% | — | — | pending |
+| reclassification of promoters | Trinity and promoter group | public shareholders | — | 15.08% | — | — | pending |
 
-*Still pending:* warrants (MEIL Holdings): waits on conversion of warrants into shares; date not stated; reclassification of promoters (public category): waits on shareholder approval under LODR regulation 31A(5).
+*Still pending:* warrants (MEIL Holdings): waits on conversion into equity shares; timing not stated; reclassification of promoters (public shareholders): waits on shareholder approval under LODR regulation 31A(5).
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-08-10 | Olectra's board approved a preferential issue of 26,500,000 shares and 9,100,000 warrants to MEIL Holdings, subject to shareholder approval. **Control: Trinity Infraventures.** | — | ₹175.30 | ₹204.80 | +2.4% | — | 0% | 26.04% | 26.04% | Public Announcement, 10 Aug 2018 |
-| 2018-08-10 | MEIL Holdings signed a share purchase agreement with Trinity for 10,000,000 shares and a share subscription agreement with Olectra. | — | ₹100 | ₹204.80 | +2.4% | — | 0% | 26.04% | 26.04% | Public Announcement, 10 Aug 2018 |
-| 2018-08-13 | A physical copy of the public announcement was filed with SEBI. | — | — | ₹215.00 | +5.0% | +5.0% | 0% | — | — | Draft Letter of Offer |
-| 2018-09-10 | Olectra's shareholders approved the preferential issue of 26,500,000 shares and 9,100,000 warrants to MEIL Holdings. | — | — | ₹266.50 | +5.0% | +23.9% | — | — | — | Pre-Offer Advertisement, 22 Dec 2018 |
-| 2018-10-10 | The board allotted 26,500,000 shares to MEIL Holdings, held in escrow without voting rights until the open offer completed. | 26,500,000 shares | ₹175.30 | ₹195.95 | +5.0% | −26.5% | — | — | — | Pre-Offer Advertisement, 22 Dec 2018 |
-| 2018-10-10 | The board allotted 9,100,000 convertible warrants to MEIL Holdings, also kept in the escrow account. | 9,100,000 shares | — | ₹195.95 | +5.0% | −26.5% | — | — | — | Pre-Offer Advertisement, 22 Dec 2018 |
+| 2018-08-10 | MEIL Holdings signed the share purchase agreement with Trinity and the share subscription agreement with Olectra and Trinity. **Control: Trinity Infraventures.** | — | ₹100 | ₹204.80 | +2.4% | — | — | 26.04% | 26.04% | Public Announcement, 10 Aug 2018 |
+| 2018-08-10 | Olectra's board approved a preferential issue of 26,500,000 shares and 9,100,000 warrants to MEIL Holdings, subject to shareholder approval. | — | ₹175.30 | ₹204.80 | +2.4% | — | — | 26.04% | 26.04% | Public Announcement, 10 Aug 2018 |
+| 2018-08-13 | A physical copy of the public announcement was filed with SEBI, and the announcement was submitted to the exchange. | — | — | ₹215.00 | +5.0% | +5.0% | — | — | — | Draft Letter of Offer, 29 Aug 2018 |
+| 2018-09-10 | Shareholders approved the issue of 26,500,000 shares and 9,100,000 convertible warrants to MEIL Holdings. | — | — | ₹266.50 | +5.0% | +23.9% | — | — | — | Pre-Offer Advertisement, 22 Dec 2018 |
+| 2018-10-10 | The board allotted the shares and warrants to MEIL, held in escrow without voting rights until the offer completed. | 26,500,000 shares | ₹175.30 | ₹195.95 | +5.0% | −26.5% | — | — | — | Pre-Offer Advertisement, 22 Dec 2018 |
 | 2018-12-26 | The open offer's tendering period opened. | — | ₹175.30 | ₹200.10 | +1.6% | +2.1% | — | — | — | Post-Offer Advertisement, 12 Jan 2019 |
-| 2019-01-08 | The open offer closed with one share tendered against 23,706,992 sought. | — | ₹175.30 | ₹237.15 | −2.3% | +18.5% | — | — | — | Post-Offer Advertisement, 12 Jan 2019 |
-| 2019-01-11 | MEIL Holdings paid for the one share accepted in the open offer. **Control: MEIL Holdings (MEIL group).** | 1 share (negligible) | ₹175.30 | ₹228.05 | +0.9% | −3.8% | 50.01% | 15.08% | — | Post-Offer Advertisement, 12 Jan 2019 |
+| 2019-01-08 | The open offer closed with one share tendered by public shareholders. | — | ₹175.30 | ₹237.15 | −2.3% | +18.5% | — | — | — | Post-Offer Advertisement, 12 Jan 2019 |
+| 2019-01-11 | Payment was made for the one share accepted, completing the offer and leaving MEIL with 50.01% of emerging capital. **Control: MEIL Holdings.** | 1 share (Negligible) | ₹175.30 | ₹228.05 | +0.9% | −3.8% | 50.01% | 15.08% | — | Post-Offer Advertisement, 12 Jan 2019 |
+| 2019-01-17 | Yes Securities filed the open-offer result with the exchange. | — | — | ₹239.90 | −1.7% | +5.2% | — | — | — | Exchange filing, 17 Jan 2019 |
 
-*14 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [OLECTRA](companies/OLECTRA.md).*
+*11 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [OLECTRA](companies/OLECTRA.md).*
 
 **Share price over the change:** ₹199.95 on 2018-08-09, the last close before the first step → ₹986.30 on 2026-12-01: **+393.3%** (Nifty 500 +148.2% over the same days).
 
-**Before:** On the emerging capital of 91,180,737 shares: Trinity Infraventures 25.42% (including 5,400,000 Goldstone Power warrants), other promoter group 0.63%, promoters in total 26.04%. MEIL Holdings held nil. Public: not stated.
+**Before:** On emerging capital: Trinity 25.42%, other promoter group members 0.63%, promoters 26.04% in total. Public 34.91% before the offer. MEIL Holdings and Megha held nil.
 
-**After:** On the emerging capital: MEIL Holdings 50.01% (45,600,001, including 9,100,000 warrants), Trinity Infraventures 14.45%, other former promoter group members 0.63%, public shareholders 34.91%.
+**After:** MEIL Holdings 50.01% (45,600,001 shares, including 9,100,000 warrants), the sole controller. Trinity 14.45% and other former promoters 0.63%, both to become public. Public 34.91%.
 
-**Still to come:** Conversion of MEIL Holdings' 9,100,000 warrants; shareholder approval to reclassify Trinity and its group as public; SEBI no-objection to release Trinity's ₹88.19 crore deposit. No dates stated. Date of the share-purchase transfer is also not stated.
+**Still to come:** Shareholders must approve reclassifying Trinity and its group as public; date not stated. The 9,100,000 warrants are still to convert; timing not stated. Trinity's ₹88.19 crore deposit awaits SEBI's no-objection; date not stated.
 
 #### RECLTD — REC Ltd.
 
-**What is happening:** A news item said PFC would acquire REC and would not make an open offer to REC's minority shareholders. The exchange asked REC to clarify. REC replied on 2018-12-12, but the reply attachment was not read, so the acquisition is unconfirmed here.
+**What is happening:** The Government of India (President of India) sold its entire 52.63% shareholding in REC Limited to Power Finance Corporation Limited under a share purchase agreement. PFC disclosed the acquisition of 103,93,99,343 shares in March 2019 and became the majority owner.
 
-- **Leaving as promoter:** nobody
+- **Leaving as promoter:** Government of India (President of India), 52.63% → 0%
 - **Staying as promoter:** nobody
-- **Arriving as promoter:** PFC
-- **Control:** Existing promoter group (not named), 60.64% at 2015-12-31 → PFC, if the reported acquisition completes; not confirmed in the documents
+- **Arriving as promoter:** Power Finance Corporation, 52.63%
+- **Control:** Government of India (President of India) → Power Finance Corporation Limited (sole, 52.63%)
 
-**Final shareholding:** New promoter — PFC: not stated.
+**Final shareholding:** Outgoing promoter — Government of India (President of India): **0%** (was 52.63%); New promoter — Power Finance Corporation: **52.63%**. *Basis: PFC's Regulation 10(6) disclosure of the acquisition, filed 29 March 2019.*
 
-**How the stake was acquired:** Other — The documents do not say how PFC would acquire its stake, from whom, how much or at what price. They only cite a news headline that PFC would not make an open offer to REC's minority shareholders after the acquisition.
+**How the stake was acquired:** Share purchase (buyout) — PFC bought the Government of India's whole holding of 103,93,99,343 shares, 52.63% of REC's capital, from the President of India under a share purchase agreement. The price is not stated. PFC reported it under Regulation 10(6), and no open offer appears in the record.
 
 **Share price since the announcement:** ₹102.65 (2018-12-11); ₹76.99 in today's shares → ₹300.10 on 2026-12-01: **+18.6% a year** (+289.8% in 8.0 years); Nifty 500 +13.5% a year (+174.1%). Price only, dividends not included. Allows for: BONUS 1:3 on 2022-08-17.
 
-**How it was structured:** A news item reported that PFC would acquire REC and would not make an open offer to REC's minority shareholders. The exchange asked REC to clarify. REC replied, but the reply was not read, so the acquisition, its legs and its terms are not confirmed in the documents.
+**How it was structured:** The deal had a single leg, a share purchase agreement. Under it, the Government of India sold its entire 52.63% stake (1,039,399,343 shares) to Power Finance Corporation. PFC became REC's majority owner and only promoter, and the Government's direct holding fell to zero. The documents do not say whether an open offer to minority shareholders was made.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| other | — | PFC | — | — | — | — | pending |
-| open offer | public shareholders | PFC | — | — | — | — | lapsed or nil |
-
-*Still pending:* other (PFC): waits on confirmation by REC; terms not stated.
+| share purchase agreement | Government of India (President of India) | Power Finance Corporation (PFC) | 1,039,399,343 | 52.63% | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2015-12-31 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **60.64%** | *NSE shareholding register* |
-| 2018-12-11 | The exchange sought clarification from REC on news that PFC would not make an open offer after acquiring REC; response awaited. | — | — | ₹102.65 | +2.3% | — | — | — | — | News Clarification, 11 Dec 2018 |
+| 2019-03-01 | PFC disclosed buying the Government's 1,039,399,343 REC shares and became majority owner; exact day not stated. **Control: PFC.** | 1,039,399,343 shares (52.63%) | — | ₹137.30 | +0.7% | — | 52.63% | 0% | 52.63% | PFC acquisition disclosure, March 2019 |
 
-*1 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RECLTD](companies/RECLTD.md).*
+*3 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RECLTD](companies/RECLTD.md).*
 
-**Share price over the change:** ₹100.35 on 2018-12-10, the last close before the first step → ₹300.10 on 2026-12-01: **+298.7%** (Nifty 500 +176.5% over the same days).
+**Share price over the change:** ₹136.35 on 2019-02-28, the last close before the first step → ₹300.10 on 2026-12-01: **+193.5%** (Nifty 500 +170.8% over the same days).
 
 *The moves allow for: BONUS 1:3 on 2022-08-17. The prices shown are the closes as they traded on each date.*
 
-**Before:** Promoter and promoter group (not named) held 60.64% at 2015-12-31 per the NSE register. Public holding is not stated. Holdings just before the reported acquisition are not stated.
+**Before:** Government of India (President of India), the sole promoter, held 52.63%. The public's share is not stated in the documents.
 
-**After:** Not stated. PFC would become promoter and controller if the reported acquisition completes; its holding and the public's are not given in the documents.
-
-**Still to come:** Confirmation of the acquisition by REC, the agreement, price, approvals and completion are all not stated; no dates given. The news item said no open offer would be made to minority shareholders.
+**After:** Power Finance Corporation holds 52.63% as sole promoter and controls REC. The Government of India holds 0% directly. The public's share is not stated.
 
 #### IDBI — IDBI Bank Ltd.
 
-**What is happening:** Life Insurance Corporation of India raised its holding in IDBI Bank from 14.90% to 51% through preferential allotments and a mandatory open offer, and took control. The Government of India relinquished management control, did not tender, and was diluted from 79.50% to about 46.46%.
+**What is happening:** Life Insurance Corporation of India (LIC) took a 51% controlling stake in IDBI Bank through preferential allotments and an open offer, completed on 21 January 2019. The Government of India relinquished management control but kept its shares and did not tender in the offer.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** Government of India (President of India), 79.5% → 46.46%
 - **Arriving as promoter:** Life Insurance Corporation of India, 51%
-- **Control:** Government of India (President of India, 79.50%) → Life Insurance Corporation of India (51%); Government of India remains a large shareholder
+- **Control:** Government of India (President of India, 79.50%) → LIC with 51%; Government of India remains a large non-controlling holder
 
-**Final shareholding:** New promoter — Life Insurance Corporation of India: **51%**; Staying promoter — Government of India (President of India): **46.46%** (was 79.5%). *Basis: After the final preferential allotment on 21 January 2019, following the open offer that closed 8 January 2019.*
+**Final shareholding:** New promoter — Life Insurance Corporation of India: **51%**; Staying promoter — Government of India (President of India): **46.46%** (was 79.5%). *Basis: After 21 January 2019 allotment; Government figure derived from share counts; October 2019 allottees not stated.*
 
-**How the stake was acquired:** Preferential issue + Open offer — LIC held 14.90% after a preferential allotment on 4 October 2018 at ₹61.73. It was allotted 30.86% on 28 December 2018 at ₹60.73, acquired 0.73% in the open offer at ₹61.73, and was allotted a further 10.70% on 21 January 2019 at ₹60.73.
+**How the stake was acquired:** Preferential issue + Open offer — LIC held 14.90% as a public shareholder after a preferential allotment at ₹61.73 on 4 October 2018. IDBI Bank then allotted it 30.86% on 28 December 2018 and 10.70% on 21 January 2019 at ₹60.73. The open offer at ₹61.73 gave 0.73%.
 
-**Share price since the announcement:** ₹56.95 (2018-10-04) → ₹76.41 on 2026-12-01: **+3.7% a year** (+34.2% in 8.2 years); Nifty 500 +13.1% a year (+173.8%). Price only, dividends not included.
+**Share price since the announcement:** ₹62.25 (2018-08-08) → ₹76.41 on 2026-12-01: **+2.5% a year** (+22.7% in 8.3 years); Nifty 500 +11.6% a year (+148.8%). Price only, dividends not included.
 
-**How it was structured:** IDBI Bank issued new shares to LIC in three preferential allotments: 4 October 2018 (taking LIC to 14.90%), 28 December 2018 and 21 January 2019. LIC's mandatory 26% open offer at ₹61.73 drew only 0.73%. LIC reached 51.00% and took control; the Government did not tender and was diluted from 79.50% to about 46.46%.
+**How it was structured:** LIC first took a preferential allotment at ₹61.73 (7.98%→14.90%). The board's 4 Oct 2018 approval of a further preferential issue triggered a 26% open offer at ₹61.73. Government of India did not tender. LIC got 30.86% into escrow on 28 Dec, bought 0.73% in the offer, then 10.70% on 21 Jan 2019, reaching 51%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
 | preferential issue | IDBI Bank (new shares) | LIC | 339,897,328 | 4.4% | ₹61.73 | — | completed |
-| preferential issue | IDBI Bank (new shares) | LIC (via demat escrow) | 2,387,617,322 | 30.86% | ₹60.73 | ₹14,500 crore | completed |
+| preferential issue | IDBI Bank (new shares) | LIC (escrow demat account) | 2,387,617,322 | 30.86% | ₹60.73 | ₹14,500 crore | completed |
 | open offer | public shareholders | LIC | 56,682,182 | 0.73% | ₹61.73 | ₹349.90 crore | completed |
 | preferential issue | IDBI Bank (new shares) | LIC | 827,590,885 | 10.7% | ₹60.73 | — | completed |
-| reclassification of promoters | LIC as public shareholder | LIC as promoter | — | — | — | — | completed |
+| preferential issue | IDBI Bank (new shares) | — | 2,644,299,118 | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-10-04 | IDBI Bank allotted shares to LIC on a preferential basis, raising LIC's holding from 7.98% to 14.90%. **Control: Government of India.** | 339,897,328 shares (4.4%) | ₹61.73 | ₹56.95 | +2.3% | — | 14.9% | 79.5% | 79.5% | Letter of Offer; Post Offer Advertisement |
-| 2018-10-04 | LIC made the public announcement of a mandatory open offer for 2,041,512,929 shares, 26% of the fully diluted capital. | — | ₹61.73 | ₹56.95 | +2.3% | — | 14.9% | — | — | Public Announcement, 4 Oct 2018 |
-| 2018-12-28 | IDBI Bank allotted shares worth ₹14,500 crore to LIC, held in a demat escrow without voting rights until the offer period expired. | 2,387,617,322 shares (30.86%) | ₹60.73 | ₹61.45 | +0.5% | +7.9% | — | — | — | Addendum to Letter of Offer |
-| 2019-01-08 | The open offer closed; 56,683,372 shares were tendered against 2,041,512,929 sought. | — | ₹61.73 | ₹61.90 | +1.0% | +0.7% | — | — | — | Post Offer Advertisement, 24 Jan 2019 |
-| 2019-01-18 | LIC paid ₹349.90 crore for the shares accepted in the open offer, and the offer period expired. | 56,682,182 shares (0.73%) | ₹61.73 | ₹58.20 | −4.1% | −6.0% | — | — | — | Post Offer Advertisement, 24 Jan 2019 |
-| 2019-01-21 | IDBI Bank made the balance preferential allotment to LIC, taking LIC to 3,945,510,389 shares. **Control: LIC.** | 827,590,885 shares (10.7%) | ₹60.73 | ₹56.35 | −3.2% | −3.2% | 51% | 46.46% | — | Post Offer Advertisement; exchange facts |
+| 2018-10-04 | IDBI Bank allotted shares to LIC on a preferential basis, raising LIC from 7.98% to 14.90%. **Control: Government of India.** | 339,897,328 shares (4.4%) | ₹61.73 | ₹56.95 | +2.3% | — | 14.9% | — | — | Letter of Offer, 13 Dec 2018 |
+| 2018-11-07 | Shareholders approved the preferential issue, LIC's reclassification as promoter and changes to the articles by postal ballot. | — | — | ₹59.55 | +0.4% | +4.6% | — | — | — | Letter of Offer, 13 Dec 2018 |
+| 2018-12-28 | IDBI Bank allotted LIC shares for ₹14,500 crore, held in escrow without voting until the offer period ended. | 2,387,617,322 shares (30.86%) | ₹60.73 | ₹61.45 | +0.5% | +3.2% | — | — | — | Addendum to Letter of Offer, 29 Dec 2018 |
+| 2019-01-08 | Open offer closed with 56,683,372 shares tendered. | — | ₹61.73 | ₹61.90 | +1.0% | +0.7% | — | — | — | Post Offer Advertisement, 24 Jan 2019 |
+| 2019-01-18 | LIC paid for the shares accepted in the offer, and the offer period ended. | 56,682,182 shares (0.73%) | ₹61.73 | ₹58.20 | −4.1% | −6.0% | — | — | — | Post Offer Advertisement, 24 Jan 2019 |
+| 2019-01-21 | IDBI Bank made the final preferential allotment to LIC, taking LIC to 51.00%. **Control: LIC.** | 827,590,885 shares (10.7%) | ₹60.73 | ₹56.35 | −3.2% | −3.2% | 51% | — | — | Post Offer Advertisement, 24 Jan 2019 |
+| 2019-10-23 | IDBI Bank allotted 2,644,299,118 shares in a preferential issue; the filing does not name the allottees. | 2,644,299,118 shares | — | ₹30.70 | −0.5% | −45.5% | — | — | — | Exchange filing, 24 Oct 2019 |
 
-*28 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [IDBI](companies/IDBI.md).*
+*25 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [IDBI](companies/IDBI.md).*
 
 **Share price over the change:** ₹55.65 on 2018-10-03, the last close before the first step → ₹76.41 on 2026-12-01: **+37.3%** (Nifty 500 +167.7% over the same days).
 
-**Before:** At the October 2018 detailed public statement: Government of India 79.50% (promoter); LIC 14.90% as a public shareholder (7.98% before the 4 October allotment); other public shareholders 5.60%.
+**Before:** Government of India (President of India) 79.50% as promoter; LIC 14.90% and other public shareholders 5.60%. This is after LIC's 4 Oct 2018 allotment; LIC held 7.98% before it.
 
-**After:** LIC 51.00% (3,945,510,389 shares) with control; Government of India about 46.46%; public shareholders 2.54% (196,619,156 shares).
+**After:** LIC 51.00%, as controlling promoter. Government of India 46.46% (exchange data), no longer in control. Public 2.54% at the post-offer date. The filings do not say how the October 2019 allotment changed holdings.
 
-**Still to come:** Restoring minimum public shareholding within the SCRR timeline (date not stated); appointing LIC's board nominees after the offer period; possible restructuring of the mutual fund business. Effective date of LIC's promoter classification is not stated.
+**Still to come:** Public holding of 2.54% is below the minimum public shareholding, which the bank must restore within SEBI timelines. No date is stated. The date LIC was actually reclassified as promoter is not stated.
+
+#### LINDEINDIA — Linde India Ltd.
+
+**What is happening:** Linde AG, the ultimate parent of the promoter The BOC Group Limited, merged with Praxair under a new holding company, Linde plc, on 31 October 2018. Linde plc thereby indirectly acquired control of the 75% stake. The delisting offer failed and the mandatory open offer added 0.03%.
+
+- **Leaving as promoter:** nobody
+- **Staying as promoter:** Linde plc (The BOC Group Limited), 75% → 75.03%
+- **Arriving as promoter:** Linde plc, 75.03%
+- **Control:** Linde AG, through The BOC Group Limited → Linde plc (merged Linde AG and Praxair), through The BOC Group Limited
+
+**Final shareholding:** New promoter — Linde plc: **75.03%**; Staying promoter — Linde plc (The BOC Group Limited): **75.03%** (was 75%). *Basis: After the open offer closed on 17 September 2019; one holding, registered with BOC Group, ultimately owned by Linde plc.*
+
+**How the stake was acquired:** Parent acquired (indirect) + Open offer — Linde plc acquired about 92% of Linde AG by an all-stock exchange offer and merged a subsidiary into Praxair, indirectly acquiring The BOC Group Limited's 75% stake. The mandatory open offer for 25% at ₹478.40 then brought in 25,276 shares, or 0.03%.
+
+**Share price since the announcement:** ₹445.90 (2018-10-24) → ₹6,825.00 on 2026-12-01: **+40.0% a year** (+1430.6% in 8.1 years); Nifty 500 +13.7% a year (+183.4%). Price only, dividends not included.
+
+**How it was structured:** The Linde AG–Praxair merger under Linde plc completed on 31 Oct 2018. It indirectly moved control of The BOC Group's 75% stake to Linde plc, though no Linde India shares changed hands. A voluntary delisting offer then failed when the acquirer rejected the ₹2,025 discovered price. The mandatory open offer at ₹478.40 bought 25,276 shares and took the promoter to 75.03%.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---:|---:|---:|---:|---|
+| indirect acquisition (the parent changed hands) | Linde AG (parent of BOC Group) | Linde plc | 63,963,167 | 75% | — | — | completed |
+| other | public shareholders (delisting offer) | The BOC Group (Linde plc) | — | — | ₹2,025 | — | lapsed or nil |
+| open offer | public shareholders | The BOC Group (Linde plc) | 25,276 | 0.03% | ₹478.40 | ₹1.21 crore | completed |
+
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2018-10-31 | The global merger completes. Linde plc gains indirect control of BOC Group's 75% stake in Linde India. **Control: Linde plc.** | 63,963,167 shares (75%) | — | ₹440.40 | +7.1% | — | 75% | 75% | 75% | Detailed Public Statement, 8 Nov 2018 |
+| 2018-12-19 | The delisting escrow agreement is signed, backed by a ₹913.61 crore bank guarantee. | — | — | ₹673.45 | +0.3% | +52.9% | 75% | 75% | 75% | Delisting Public Announcement, 9 Jan 2019 |
+| 2019-01-15 | The reverse book-building bid period for the delisting offer opens. | — | — | ₹787.45 | +4.9% | +16.9% | 75% | 75% | 75% | Post Delisting Offer Announcement, 24 Jan 2019 |
+| 2019-09-17 | The open offer closes with 25,280 shares tendered. | — | ₹478.40 | ₹482.95 | −0.1% | −38.7% | 75% | 75% | 75% | Post-Offer Advertisement, 4 Oct 2019 |
+| 2019-09-30 | Payment is made for the 25,276 shares accepted, worth ₹1.21 crore in total. | 25,276 shares (0.03%) | ₹478.40 | ₹511.70 | +0.5% | +6.0% | 75.03% | 75.03% | 75.03% | Post-Offer Advertisement, 4 Oct 2019 |
+
+*37 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [LINDEINDIA](companies/LINDEINDIA.md).*
+
+**Share price over the change:** ₹411.10 on 2018-10-30, the last close before the first step → ₹6,825.00 on 2026-12-01: **+1560.2%** (Nifty 500 +181.9% over the same days).
+
+**Before:** The BOC Group (Linde AG group) held 63,963,167 shares (75.00%), of which 43.45% was beneficially owned by Linde Holdings Netherlands. Public shareholders held 25.00%.
+
+**After:** The BOC Group, now ultimately owned by Linde plc, holds 63,988,443 shares (75.03%). Public shareholders hold 21,295,780 shares (24.97%).
+
+**Still to come:** No further steps are stated. The offer documents commit the acquirer to cut any holding above the 75% maximum non-public shareholding within SCRR timelines; no date is stated.
 
 #### ATGL — Adani Total Gas Ltd.
 
-**What is happening:** Total Holdings SAS, a subsidiary of TOTAL S.A., agreed on 14 October 2019 to acquire 37.4% of Adani Gas through an open offer and a share purchase from Adani promoter entities. The Adani promoters stay, and a shareholders' agreement gives Total control alongside them.
+**What is happening:** Total Holdings SAS, of France's TOTAL group, agreed on 14 October 2019 to acquire 37.4% of Adani Gas through an open offer and a share purchase from Adani promoter entities. The Adani family stays as promoter, and Total becomes a co-promoter with joint control.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** Adani family (Adani Group) (S. B. Adani Family Trust and other Adani promoter entities), 73.99% → 37.4%
+- **Staying as promoter:** Adani family (Adani promoter group), 73.99% → 37.4%
 - **Arriving as promoter:** TOTAL S.A. (Total Holdings SAS), 37.4%
-- **Control:** The Adani family (Adani Group) → The Adani family and TOTAL jointly
+- **Control:** the Adani family → the Adani family and TOTAL jointly
 
-**Final shareholding:** New promoter — TOTAL S.A. (Total Holdings SAS): **37.4%** on completion; Staying promoter — Adani family: **37.4%** (was 73.99%) on completion. *Basis: On SPA closing and promoter sell-down within 12 months of open offer closing; staying figure is a ceiling.*
+**Final shareholding:** New promoter — TOTAL S.A. (Total Holdings SAS): **37.4%** on completion; Staying promoter — Adani family (Adani promoter group): **37.4%** (was 73.99%) on completion. *Basis: On SPA closing; Adani capped at 37.4% within 12 months of the open offer closing.*
 
-**How the stake was acquired:** Open offer + Share purchase (buyout) — Total first makes an open offer for up to 25.2% at ₹149.63. It then buys from the Adani promoter sellers, under the share purchase agreement, the balance needed to hold exactly 37.4%, at a mutually agreed price or the ₹149.63 default price.
+**How the stake was acquired:** Open offer + Share purchase (buyout) — Total first makes an open offer for up to 25.2% at ₹149.63. It then buys from the Adani promoter sellers under the share purchase agreement whatever balance takes it to exactly 37.4%, at a mutually agreed price or the default ₹149.63.
 
 **Share price since the announcement:** ₹150.75 (2019-10-14) → ₹549.65 on 2026-12-01: **+19.9% a year** (+264.6% in 7.1 years); Nifty 500 +14.6% a year (+163.8%). Price only, dividends not included.
 
-**How it was structured:** Total signed a share purchase agreement and a shareholders' agreement with the Adani promoters, triggering a mandatory open offer for up to 25.2% from the public. After the offer, Total buys from the Adani sellers whatever is needed to hold exactly 37.4%. Adani promoters must then sell down to at most 37.4% within 12 months.
+**How it was structured:** Total signed a share purchase agreement and a shareholders' agreement with Adani promoter entities on 14 Oct 2019, which triggered a mandatory open offer for 25.2%. The open offer runs first. Total then buys from the sellers whatever it needs to reach exactly 37.4%. Within 12 months the Adani promoters must cut their stake to no more than 37.4%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
 | open offer | public shareholders | Total Holdings SAS | 277,146,602 | 25.2% | ₹149.63 | ₹4,146.94 crore | pending |
-| share purchase agreement | Adani promoter sellers | Total Holdings SAS | 411,331,740 | 37.4% | ₹149.63 | ₹6,154.76 crore | pending |
-| other | Adani promoters | — | — | — | — | — | pending |
+| share purchase agreement | Adani promoter entities (six sellers) | Total Holdings SAS | 411,331,740 | 37.4% | ₹149.63 | ₹6,154.76 crore | pending |
+| other | Adani promoter signatories | Total Holdings SAS | — | — | — | — | pending |
 
-*Still pending:* open offer (Total Holdings SAS): waits on CCI approval, SEBI comments, tendering 6–19 Dec 2019; share purchase agreement (Total Holdings SAS): waits on CCI approval, open offer payment, lender consents, tax permission; other (): waits on SPA closing; within 12 months of offer closing.
+*Still pending:* open offer (Total Holdings SAS): waits on CCI approval; tendering 6–19 Dec 2019 (indicative); share purchase agreement (Total Holdings SAS): waits on CCI approval, open offer payment, lender consents, tax permissions; other (Total Holdings SAS): waits on Open offer closing (joint control, board seat, promoter status).
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-10-14 | Total and six Adani promoter sellers signed the share purchase agreement for up to 37.4%, less shares acquired in the offer. **Control: Adani family.** | — | ₹149.63 | ₹150.75 | +9.5% | — | 0% | 73.99% | — | Public Announcement, 14 Oct 2019 |
-| 2019-10-14 | Total, the Adani promoter signatories and Adani Gas signed the shareholders' agreement on management and joint control. | — | — | ₹150.75 | +9.5% | — | 0% | 73.99% | — | Public Announcement, 14 Oct 2019 |
-| 2019-10-14 | Citigroup made the public announcement of Total's open offer for up to 277,146,602 shares (25.2%). | — | ₹149.63 | ₹150.75 | +9.5% | — | 0% | 73.99% | — | Public Announcement, 14 Oct 2019 |
-| 2019-10-14 | Total signed the offer escrow agreement with Citibank and funded the escrow with cash and a bank guarantee. | — | — | ₹150.75 | +9.5% | — | 0% | 73.99% | — | Detailed Public Statement |
-| 2019-12-06 | Scheduled start of the tendering period for the open offer. | — | ₹149.63 | ₹150.65 | −1.1% | −0.1% | — | — | — | Draft Letter of Offer |
-| 2019-12-19 | Scheduled close of the tendering period for the open offer. | — | ₹149.63 | ₹151.10 | +0.2% | +0.3% | — | — | — | Draft Letter of Offer |
+| 2019-10-14 | Total signed the share purchase agreement with six Adani sellers and the shareholders' agreement with the Adani promoter signatories. **Control: Adani family.** | — | ₹149.63 | ₹150.75 | +9.5% | — | 0% | 73.99% | — | Public Announcement, 14 Oct 2019 |
+| 2019-10-14 | Public announcement of the mandatory open offer for up to 25.2% at ₹149.63, sent to the exchanges, SEBI and the company; escrow agreement signed. | — | ₹149.63 | ₹150.75 | +9.5% | — | 0% | 73.99% | — | Public Announcement, 14 Oct 2019 |
+| 2019-12-06 | Indicative opening of the open offer's tendering period. | — | ₹149.63 | ₹150.65 | −1.1% | −0.1% | — | — | — | Draft Letter of Offer, 25 Oct 2019 |
+| 2019-12-19 | Indicative close of tendering; under the shareholders' agreement, Total gains control and promoter status from this date. **Control: Adani family and TOTAL (planned).** | — | ₹149.63 | ₹151.10 | +0.2% | +0.3% | — | — | — | Draft Letter of Offer, 25 Oct 2019 |
 
-*10 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [ATGL](companies/ATGL.md).*
+*7 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [ATGL](companies/ATGL.md).*
 
 **Share price over the change:** ₹137.65 on 2019-10-11, the last close before the first step → ₹549.65 on 2026-12-01: **+299.3%** (Nifty 500 +164.7% over the same days).
 
-**Before:** Adani promoter sellers 73.99%: S. B. Adani Family Trust 56.35%, Adani Tradeline 9.05%, three Mauritius entities 2.75% each, Flourishing Trade 0.34%. Total nil. Public: not stated.
+**Before:** Six Adani sellers held 73.99%: S.B. Adani Family Trust 56.35%, Adani Tradeline 9.05%, three Mauritius entities 2.75% each, Flourishing Trade 0.34%. Total held nil. Public holding not stated.
 
-**After:** On SPA closing Total holds exactly 37.4%. Adani promoters must hold no more than 37.4% within 12 months of the offer closing. Public: not stated.
+**After:** On completion, Total will hold exactly 37.4% from the open offer and the share purchase together. The Adani promoters will hold at most 37.4%, with joint control. Public holding not stated.
 
-**Still to come:** CCI approval; tendering 6–19 Dec 2019; payment by 3 Jan 2020; Total gains control and promoter status on offer closing; SPA closing within 26 weeks after the offer period; Adani sell-down within 12 months. Dates indicative.
+**Still to come:** Per these documents, everything is still to come: CCI approval, the open offer (tendering 6–19 Dec 2019, indicative), the share purchase by the long-stop date (26 weeks after the offer closes), and the Adani sell-down to 37.4% within 12 months.
 
 #### AUBANK — AU Small Finance Bank Ltd.
 
-**What is happening:** The bank told the exchange that BSE and NSE had approved a reclassification of its promoter group. The summary does not name the persons reclassified or their stakes, and the attachment was not read.
-
-- **Leaving as promoter:** Unnamed promoter group members
-- **Staying as promoter:** nobody
-- **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
-
-> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
-
-**Final shareholding:** Outgoing promoter — Unnamed promoter group members: not stated. *Basis: Exchange approval of reclassification intimated on 12 December 2018.*
-
-**How the promoter left:** Reclassification — Certain promoter group members were reclassified, with approval from BSE and NSE. The summary does not say who they are, what they held, or whether any shares were sold.
-
-**Share price since the announcement:** ₹615.25 (2018-12-12); ₹307.62 in today's shares → ₹981.50 on 2026-12-01: **+15.7% a year** (+219.1% in 8.0 years); Nifty 500 +13.2% a year (+168.8%). Price only, dividends not included. Allows for: BONUS 1:1 on 2022-06-09.
-
-**How it was structured:** The only step disclosed is a reclassification of the promoter group. BSE and NSE approved it, and the bank informed the exchange on 12 December 2018. The persons reclassified, their stakes and any share transfer are not stated. No purchase, issue or open offer is disclosed.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Unnamed promoter group members | — | — | — | — | — | completed |
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-12-12 | The bank informed the exchange that BSE and NSE had approved a reclassification of its promoter group. | — | — | ₹615.25 | +3.3% | — | — | — | — | Exchange update, 12 Dec 2018 |
-
-**Share price over the change:** ₹595.65 on 2018-12-11, the last close before the first step → ₹981.50 on 2026-12-01: **+229.6%** (Nifty 500 +174.2% over the same days).
-
-*The moves allow for: BONUS 1:1 on 2022-06-09. The prices shown are the closes as they traded on each date.*
-
-**Before:** Not stated. The filing summary gives no holdings for the promoters, the promoter group or the public.
-
-**After:** Not stated. Unnamed promoter group members were reclassified with exchange approval; their holdings and the remaining promoter holding are not given.
-
-#### GABRIEL — Gabriel India Ltd.
-
-**What is happening:** NSE and BSE both approved, by letters dated 4 December 2018, the reclassification of two promoter shareholders, Kuldip Chand Anand and Prem Anand, under Regulation 31A. The filings do not state their stakes or name the remaining promoters. No new promoter arrived.
-
-- **Leaving as promoter:** Kuldip Chand Anand; Prem Anand
-- **Staying as promoter:** nobody
-- **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
-
-**Final shareholding:** Outgoing promoter — Kuldip Chand Anand; Prem Anand: not stated. *Basis: Reclassification approved by NSE and BSE on 4 December 2018; holdings not stated.*
-
-**How the promoter left:** Reclassification — Nobody arrived. Kuldip Chand Anand and Prem Anand ceased to be classed as promoters through reclassification under Regulation 31A, approved by NSE and BSE on 4 December 2018. The filings report no sale of shares.
-
-**Share price since the announcement:** ₹130.55 (2018-12-05) → ₹1,499.00 on 2026-12-01: **+35.7% a year** (+1048.2% in 8.0 years); Nifty 500 +13.2% a year (+168.6%). Price only, dividends not included.
-
-**How it was structured:** The only leg is a reclassification of promoters under Regulation 31A. NSE and BSE approved, by letters dated 4 December 2018, the reclassification of Kuldip Chand Anand and Prem Anand. The filings describe no sale, issue or transfer of shares. Their stakes and the remaining promoters are not stated.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Kuldip Chand Anand, Prem Anand | — | — | — | — | — | completed |
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-12-04 | NSE and BSE each issued a letter approving the reclassification of Kuldip Chand Anand and Prem Anand under Regulation 31A. | — | — | ₹131.50 | −1.8% | — | — | — | — | Exchange filings, 5–6 December 2018 |
-
-*2 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [GABRIEL](companies/GABRIEL.md).*
-
-**Share price over the change:** ₹133.95 on 2018-12-03, the last close before the first step → ₹1,499.00 on 2026-12-01: **+1019.1%** (Nifty 500 +165.7% over the same days).
-
-**Before:** Kuldip Chand Anand and Prem Anand were classified as promoter shareholders. Their stakes, the other promoters and the public holding are not stated.
-
-**After:** Kuldip Chand Anand and Prem Anand are reclassified under Regulation 31A with both exchanges' approval. Their holdings, the remaining promoters and the public holding are not stated.
-
-#### GOKEX — Gokaldas Exports Ltd.
-
-**What is happening:** BSE and NSE approved the reclassification of Blackstone FP Capital Partners (Mauritius) V-B from the promoter and promoter group category to public. The company disclosed this on 5 November 2018, shortly before the window opens. No new promoter is named.
-
-- **Leaving as promoter:** Blackstone
-- **Staying as promoter:** nobody
-- **Arriving as promoter:** nobody
-- **Control:** Blackstone (named as promoter) → not stated; no other promoter is named in the documents
-
-**Final shareholding:** Outgoing promoter — Blackstone: not stated. *Basis: Exchange approval of reclassification disclosed on 5 November 2018; holdings not stated.*
-
-**How the promoter left:** Reclassification — Nobody arrived. Blackstone FP Capital Partners (Mauritius) V-B left the promoter category by reclassification to public under Regulation 31A(5) of the SEBI listing regulations, approved by BSE and NSE. The documents do not state its shareholding or any sale.
-
-**Share price since the announcement:** ₹76.15 (2018-11-05) → ₹782.20 on 2026-12-01: **+33.5% a year** (+927.2% in 8.1 years); Nifty 500 +13.3% a year (+173.1%). Price only, dividends not included.
-
-**How it was structured:** The only step documented is a reclassification. BSE and NSE approved moving Blackstone FP Capital Partners (Mauritius) V-B from the promoter and promoter group category to public under Regulation 31A(5). No share transfer, price or holding is stated. No new promoter is named.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Blackstone (promoter category) | public category | — | — | — | — | completed |
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-11-05 | Company disclosed BSE and NSE approval to reclassify Blackstone FP Capital Partners (Mauritius) V-B from promoter to public. | — | — | ₹76.15 | +0.3% | — | — | — | — | Exchange disclosure, 5 November 2018 |
-
-**Share price over the change:** ₹75.90 on 2018-11-02, the last close before the first step → ₹782.20 on 2026-12-01: **+930.6%** (Nifty 500 +172.5% over the same days).
-
-**Before:** Blackstone FP Capital Partners (Mauritius) V-B was classified as promoter and promoter group; its holding and the public's holding are not stated.
-
-**After:** Blackstone is classified as public; its holding is not stated. No other promoter is named in the documents, and who controls the company is not stated.
-
-#### NAVINFLUOR — Navin Fluorine International Ltd.
-
-**What is happening:** On 8 February 2019 the company told the exchange that approval had been received for a re-classification under Regulation 31A of the SEBI listing regulations. The summary does not name who was re-classified or the size of their holding; the attachment was not read.
+**What is happening:** On 12 December 2018 the bank told the exchange that BSE and NSE had approved a reclassification of its promoter group. The attachment was not read, so the persons reclassified, their stakes and the remaining promoters are not stated.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**How the stake was acquired:** Reclassification — Nobody arrived. Approval was received for a re-classification under Regulation 31A. The summary does not say who was re-classified, what they held, or whether any shares were sold.
+**How the stake was acquired:** Reclassification — Nobody arrived. Unnamed members of the promoter group were reclassified, with approval from BSE and NSE intimated on 12 December 2018. The documents do not state who they were, what they held, or whether any shares were sold.
 
-**Share price since the announcement:** ₹601.95 (2019-02-08) → ₹10,609.00 on 2026-12-01: **+44.4% a year** (+1662.4% in 7.8 years); Nifty 500 +13.5% a year (+168.3%). Price only, dividends not included.
+**Share price since the announcement:** ₹615.25 (2018-12-12); ₹307.62 in today's shares → ₹981.50 on 2026-12-01: **+15.7% a year** (+219.1% in 8.0 years); Nifty 500 +13.2% a year (+168.8%). Price only, dividends not included. Allows for: BONUS 1:1 on 2022-06-09.
 
-**How it was structured:** The only step disclosed is a re-classification under Regulation 31A of the SEBI listing regulations, for which approval was received and intimated to the exchange on 8 February 2019. The documents do not name who was re-classified or the size of their holding. No transfer, issue or sale of shares is stated.
+**How it was structured:** BSE and NSE approved a reclassification of the bank's promoter group, which the bank intimated on 12 December 2018. No shares are stated to have changed hands. The persons reclassified, their stakes and the remaining promoters are not stated, because the attachment was not read.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -559,38 +498,155 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-02-08 | The company told the exchange that approval had been received for a re-classification under Regulation 31A. | — | — | ₹601.95 | −1.1% | — | — | — | — | Exchange update, 8 February 2019 |
+| 2018-12-12 | The bank informed the exchange that BSE and NSE had approved the reclassification of its promoter group. | — | — | ₹615.25 | +3.3% | — | — | — | — | Exchange update, 12 December 2018 |
+
+**Share price over the change:** ₹595.65 on 2018-12-11, the last close before the first step → ₹981.50 on 2026-12-01: **+229.6%** (Nifty 500 +174.2% over the same days).
+
+*The moves allow for: BONUS 1:1 on 2022-06-09. The prices shown are the closes as they traded on each date.*
+
+**Before:** Not stated.
+
+**After:** Not stated.
+
+#### GABRIEL — Gabriel India Ltd.
+
+**What is happening:** NSE and BSE, by letters dated 4 December 2018, approved the reclassification of two promoter shareholders, Kuldip Chand Anand and Prem Anand, under Regulation 31A. Their stakes are not stated. No new promoter arrived, and the filings show no other ownership change in the period.
+
+- **Leaving as promoter:** Kuldip Chand Anand; Prem Anand
+- **Staying as promoter:** nobody
+- **Arriving as promoter:** nobody
+- **Control:** not stated → not stated
+
+**Final shareholding:** Outgoing promoter — Kuldip Chand Anand; Prem Anand: not stated.
+
+**How the promoter left:** Reclassification — Nobody arrived. Kuldip Chand Anand and Prem Anand ceased to be classed as promoters through reclassification under Regulation 31A, approved by NSE and BSE by letters dated 4 December 2018. The documents do not state any sale of shares or their holdings.
+
+**Share price since the announcement:** ₹130.55 (2018-12-05) → ₹1,499.00 on 2026-12-01: **+35.7% a year** (+1048.2% in 8.0 years); Nifty 500 +13.2% a year (+168.6%). Price only, dividends not included.
+
+**How it was structured:** This was a reclassification of promoters under Regulation 31A, not a sale. NSE and BSE approved moving Kuldip Chand Anand and Prem Anand out of the promoter category. No shares changed hands and no new promoter arrived. The filings do not state their holdings or how the shares are classified after the change.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---:|---:|---:|---:|---|
+| reclassification of promoters | Kuldip Chand Anand; Prem Anand | — | — | — | — | — | completed |
+
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2018-12-04 | NSE approved reclassifying promoters Kuldip Chand Anand and Prem Anand under Regulation 31A, by letter and email. | — | — | ₹131.50 | −1.8% | — | — | — | — | Exchange filing, 5 Dec 2018 |
+| 2018-12-04 | BSE approved reclassifying promoters Kuldip Chand Anand and Prem Anand under Regulation 31A, by letter and email. | — | — | ₹131.50 | −1.8% | — | — | — | — | Exchange filing, 6 Dec 2018 |
+| 2018-12-05 | Gabriel India disclosed the NSE approval of the promoter reclassification to the stock exchanges. | — | — | ₹130.55 | −0.7% | −0.7% | — | — | — | Exchange filing, 5 Dec 2018 |
+| 2018-12-06 | Gabriel India disclosed the BSE approval, which completed the reclassification of both promoters. | — | — | ₹127.65 | −2.2% | −2.2% | — | — | — | Exchange filing, 6 Dec 2018 |
+
+**Share price over the change:** ₹133.95 on 2018-12-03, the last close before the first step → ₹1,499.00 on 2026-12-01: **+1019.1%** (Nifty 500 +165.7% over the same days).
+
+**Before:** Kuldip Chand Anand and Prem Anand were promoter shareholders. The filings do not state their holdings, the promoter group's total or the public's share.
+
+**After:** Kuldip Chand Anand and Prem Anand are no longer classified as promoters. The filings do not state anyone's holdings or who controls the company.
+
+#### NAM-INDIA — Nippon Life India Asset Management Ltd.
+
+**What is happening:** Reliance Capital, joint promoter with Nippon Life, gave up control. It sold shares in two offers for sale and sold the rest needed to Nippon Life under a share purchase agreement. Nippon Life, already a co-promoter, went from 42.88% to 75% and sole control.
+
+- **Leaving as promoter:** Anil Ambani Reliance Group (Reliance Capital Limited), was 42.88%
+- **Staying as promoter:** Nippon Life Insurance, 42.88% → 75%
+- **Arriving as promoter:** nobody
+- **Control:** Reliance Capital and Nippon Life jointly → Nippon Life Insurance Company (sole), holding 75%
+
+**Final shareholding:** Outgoing promoter — Anil Ambani Reliance Group (Reliance Capital Limited): not stated; Staying promoter — Nippon Life Insurance: **75%** (was 42.88%). *Basis: Nippon's completion of the 75% acquisition announced 30 September 2019; Reliance Capital's residual holding not stated.*
+
+**How the promoter left:** Market sale / OFS + Open offer + Share purchase (buyout) — Reliance Capital sold 7.89% and 2.86% to the market in offers for sale in May and June 2019. Nippon Life then bought 10.59% from the public in the open offer at ₹230, and the balance up to 75% from Reliance Capital under the share purchase agreement at ₹230.
+
+**Share price since the announcement:** ₹234.50 (2019-05-23) → ₹984.70 on 2026-12-01: **+21.0% a year** (+319.9% in 7.5 years); Nifty 500 +13.2% a year (+153.8%). Price only, dividends not included.
+
+**How it was structured:** Nippon Life and Reliance Capital signed an SPA on 23 May 2019, which triggered a mandatory open offer at ₹230. Reliance Capital then sold shares to the public in two offers for sale, and each sale enlarged the open offer. The open offer took Nippon Life to 53.46%. The SPA purchase then took it to 75% and sole control.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---:|---:|---:|---:|---|
+| offer for sale | Reliance Capital | public shareholders | 48,283,405 | — | — | — | completed |
+| offer for sale | Reliance Capital | public shareholders | 17,507,595 | — | — | — | completed |
+| open offer | public shareholders | Nippon Life | 64,815,152 | 10.59% | ₹230 | — | completed |
+| share purchase agreement | Reliance Capital | Nippon Life | — | — | ₹230 | — | completed |
+
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2019-05-20 | Nippon Life, IndusInd Bank and Morgan Stanley signed the escrow agreement for the open offer. **Control: Reliance Capital and Nippon Life jointly.** | — | — | ₹205.55 | +1.8% | — | 42.88% | — | — | Detailed Public Statement, 29 May 2019 |
+| 2019-05-23 | Nippon Life, Reliance Capital and the company signed the SPA at ₹230 per share, plus an agreement ending their shareholders' agreement. | — | ₹230 | ₹234.50 | +7.5% | +14.1% | 42.88% | 42.88% | — | Letter of Offer, 11 Jul 2019 |
+| 2019-05-23 | A public announcement launched a mandatory open offer for 89,951,818 shares (14.63% of expanded capital) at ₹230. | — | ₹230 | ₹234.50 | +7.5% | +14.1% | 42.88% | 42.88% | — | Letter of Offer, 11 Jul 2019 |
+| 2019-05-23 | A lender released its pledge on 8.66% of capital held by Reliance Capital, and Reliance Capital gave notice of its first offer for sale. | — | — | ₹234.50 | +7.5% | +14.1% | 42.88% | — | — | Letter of Offer, 11 Jul 2019 |
+| 2019-05-24 | Reliance Capital's first offer for sale opened, and Nippon Life deposited ₹281.89 crore in the open offer escrow account. | not stated (two-day total on 27 May) | — | ₹227.60 | −2.9% | −2.9% | 42.88% | — | — | Detailed Public Statement, 29 May 2019 |
+| 2019-05-27 | The first offer for sale ended with 48,283,405 shares sold, raising public holdings from 87,210,000 to 135,493,405 shares. | 48,283,405 shares | — | ₹222.85 | −2.1% | −2.1% | 42.88% | — | — | Letter of Offer, 11 Jul 2019 |
+| 2019-06-12 | Reliance Capital gave notice of a second offer for sale. | — | — | ₹217.65 | −1.0% | −2.3% | 42.88% | — | — | Letter of Offer, 11 Jul 2019 |
+| 2019-06-13 | Reliance Capital's second offer for sale opened. | not stated (two-day total on 14 June) | — | ₹215.75 | −0.9% | −0.9% | 42.88% | — | — | Letter of Offer, 11 Jul 2019 |
+| 2019-06-14 | The second offer for sale ended with 17,507,595 shares sold, lifting public holdings to 153,001,000 shares (25.00%). | 17,507,595 shares | — | ₹220.20 | +2.1% | +2.1% | 42.88% | — | — | Open offer announcement, 1 Jul 2019 |
+| 2019-07-23 | The tendering period for the open offer opened. | — | ₹230 | ₹227.50 | −0.0% | +3.3% | — | — | — | Letter of Offer, 11 Jul 2019 |
+| 2019-08-05 | The tendering period for the open offer closed. | — | ₹230 | ₹228.90 | +1.4% | +0.6% | — | — | — | Letter of Offer, 11 Jul 2019 |
+| 2019-08-27 | Nippon Life reported buying 64,815,152 shares through the open offer, reaching 53.46% and making the company its subsidiary. **Control: Nippon Life (company now its subsidiary).** | 64,815,152 shares (10.59%) | ₹230 | ₹257.00 | +2.4% | +12.3% | 53.46% | — | — | Company disclosure, 27 Aug 2019 |
+| 2019-08-28 | The post-offer public announcement was filed with the exchange. | — | — | ₹276.90 | +7.7% | +7.7% | 53.46% | — | — | Post Offer announcement, 28 Aug 2019 |
+
+*9 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [NAM-INDIA](companies/NAM-INDIA.md).*
+
+**Share price over the change:** ₹202.00 on 2019-05-17, the last close before the first step → ₹984.70 on 2026-12-01: **+387.5%** (Nifty 500 +159.9% over the same days).
+
+**Before:** Nippon Life 42.88% and Reliance Capital 42.88%, joint promoters with joint control. Public shareholders held 87,210,000 shares (% not stated).
+
+**After:** Nippon Life holds 75% and has sole control as sole promoter. Reliance Capital leaves as promoter (remaining stake not stated). Public holding not stated.
+
+**Still to come:** SPA completion date not stated (long stop 31 Dec 2019). Reliance Capital's reclassification as public shareholder, minimum public shareholding compliance and dropping the 'Reliance' brand are due; no dates stated.
+
+#### NAVINFLUOR — Navin Fluorine International Ltd.
+
+**What is happening:** On 8 February 2019 the company told the exchange that re-classification under Regulation 31A had been approved. The attachment was not read, so who was reclassified from promoter to public and what stake they held is not stated. No new promoter appears.
+
+- **Leaving as promoter:** nobody
+- **Staying as promoter:** Promoter
+- **Arriving as promoter:** nobody
+- **Control:** not stated → not stated; a promoter with PAC still filed disclosures in April 2019
+
+**Final shareholding:** Staying promoter — Promoter: not stated.
+
+**How the stake was acquired:** Reclassification — Nobody arrived. The leaving promoter or promoters, not named in the record, were reclassified under Regulation 31A, with approval intimated on 8 February 2019. The shares held and any sale are not stated.
+
+**Share price since the announcement:** ₹601.95 (2019-02-08) → ₹10,609.00 on 2026-12-01: **+44.4% a year** (+1662.4% in 7.8 years); Nifty 500 +13.5% a year (+168.3%). Price only, dividends not included.
+
+**How it was structured:** This was a single step: the exchange approved reclassifying some promoter(s) as public shareholders under Regulation 31A. The documents do not say who was reclassified or how big their stake was. No shares changed hands, no new promoter came in and the remaining promoter stayed.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---:|---:|---:|---:|---|
+| reclassification of promoters | — | public shareholders | — | — | — | — | completed |
+
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2019-02-08 | Company told the exchange that reclassification under Regulation 31A had been approved. | — | — | ₹601.95 | −1.1% | — | — | — | — | Exchange filing, 8 Feb 2019 |
 
 **Share price over the change:** ₹608.70 on 2019-02-07, the last close before the first step → ₹10,609.00 on 2026-12-01: **+1642.9%** (Nifty 500 +165.1% over the same days).
 
-**Before:** Not stated. The documents give no holdings for any promoter or for public shareholders.
+**Before:** Not stated. The documents give no promoter or public holdings before the reclassification.
 
-**After:** Not stated. The documents do not name who was re-classified or give any holding after the re-classification.
+**After:** Not stated. The reclassified holders now count as public shareholders. A promoter with persons acting in concert still filed disclosures in April 2019.
 
 #### REDINGTON — Redington Ltd.
 
-**What is happening:** Redington applied on 2 August 2019 to BSE and NSE to reclassify Harrow Investment Holding Limited from promoter to public. On 20 September 2019 it informed the exchange that the reclassification under Regulation 31A was approved.
+**What is happening:** Redington applied on 2 August 2019 to BSE and NSE to reclassify Harrow Investment Holding Limited from promoter to public. On 20 September 2019 it reported approval of the reclassification of promoter under Regulation 31A. No new promoter is shown arriving.
 
 - **Leaving as promoter:** Harrow Investment Holding Limited
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
-- **Control:** Harrow Investment Holding Limited was a named promoter → not stated
+- **Control:** Harrow Investment Holding Limited was a promoter; others not stated → not stated; Harrow Investment Holding Limited reclassified as public
 
-**Final shareholding:** Outgoing promoter — Harrow Investment Holding Limited: not stated.
+**Final shareholding:** Outgoing promoter — Harrow Investment Holding Limited: not stated. *Basis: After approval of the promoter reclassification reported on 20 September 2019.*
 
-**How the promoter left:** Reclassification — Harrow Investment Holding Limited was reclassified from promoter to public under Regulation 31A. The company applied to BSE and NSE on 2 August 2019 and reported approval on 20 September 2019. The filings do not state any sale of shares.
+**How the promoter left:** Reclassification — Nobody arrived. Harrow Investment Holding Limited left the promoter category by reclassification from promoter to public: the company applied to BSE and NSE on 2 August 2019 and reported approval on 20 September 2019. No sale of shares is stated.
 
-**Share price since the announcement:** ₹105.00 (2019-08-02); ₹52.50 in today's shares → ₹319.10 on 2026-12-01: **+27.9% a year** (+507.8% in 7.3 years); Nifty 500 +14.6% a year (+171.1%). Price only, dividends not included. Allows for: BONUS 1:1 on 2021-08-18.
+**Share price since the announcement:** ₹97.75 (2019-04-05); ₹48.88 in today's shares → ₹319.10 on 2026-12-01: **+27.8% a year** (+552.9% in 7.7 years); Nifty 500 +12.7% a year (+150.4%). Price only, dividends not included. Allows for: BONUS 1:1 on 2021-08-18.
 
-**How it was structured:** Harrow Investment Holding was reclassified from promoter to public under Regulation 31A. Redington applied to BSE and NSE on 2 August 2019 and reported approval on 20 September 2019. No share sale, issue or open offer is described; holdings are not stated. No promoter remains.
+**How it was structured:** This was a single step: Harrow Investment Holding Limited was reclassified from promoter to public under Regulation 31A. Redington applied to BSE and NSE on 2 August 2019 and reported the approval on 20 September 2019. No shares changed hands and no new promoter arrived. Holdings before and after are not stated.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Harrow Investment Holding | public shareholders | — | — | — | — | completed |
+| reclassification of promoters | Harrow Investment Holding (promoter) | public category | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-09-20 | Redington informed the exchange that the reclassification of promoter under Regulation 31A was approved. | — | — | ₹115.30 | +10.4% | — | — | — | — | Exchange update, 20 September 2019 |
+| 2019-09-20 | Redington reported approval of Harrow Investment Holding Limited's reclassification from promoter to public under Regulation 31A. | — | — | ₹115.30 | +10.4% | — | — | — | — | Exchange filing, 20 Sep 2019 |
 
 *1 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [REDINGTON](companies/REDINGTON.md).*
 
@@ -598,212 +654,169 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 *The moves allow for: BONUS 1:1 on 2021-08-18. The prices shown are the closes as they traded on each date.*
 
-**Before:** Harrow Investment Holding was a named promoter; its holding and the public's holding are not stated.
+**Before:** Harrow Investment Holding Limited was a promoter; its holding is not stated. Other promoters and the public holding are not stated.
 
-**After:** Harrow Investment Holding is classed as a public shareholder; no promoter remains. Holdings are not stated.
+**After:** Harrow Investment Holding Limited is classified as public, holding not stated. No promoter remains or arrives according to the documents. Who controls the company is not stated.
 
 #### REFEX — Refex Industries Ltd.
 
-**What is happening:** Promoters Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved it at the AGM held on 31 July, and the stock exchanges approved the reclassification by letter dated 25 March 2019.
+**What is happening:** Promoters Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved this at the AGM on 31 July 2018, and the stock exchanges approved the reclassification by letter dated 25 March 2019. No new promoter arrived.
 
 - **Leaving as promoter:** Jagdish Jain; Seema Jain
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**Final shareholding:** Outgoing promoter — Jagdish Jain; Seema Jain: not stated. *Basis: After stock exchange approval of the reclassification by letter dated 25 March 2019.*
+**Final shareholding:** Outgoing promoter — Jagdish Jain; Seema Jain: not stated. *Basis: After stock exchange approval of reclassification by letter dated 25 March 2019; holdings not stated.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders; shareholders approved at the AGM and the stock exchanges approved by letter dated 25 March 2019. Their shareholding is not stated.
+**How the promoter left:** Reclassification — Nobody arrived. Jagdish Jain and Seema Jain left the promoter group by reclassification as public shareholders, on their own application, approved by shareholders at the AGM of 31 July 2018 and by the stock exchanges on 25 March 2019. No sale is stated.
 
 **Share price since the announcement:** ₹41.80 (2019-03-27); ₹8.36 in today's shares → ₹202.80 on 2026-12-01: **+51.4% a year** (+2325.8% in 7.7 years); Nifty 500 +13.0% a year (+155.2%). Price only, dividends not included. Allows for: FVSPLT FRM RS 10 TO RS 2 on 2024-03-22.
 
-**How it was structured:** No shares changed hands in the documents. Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved it at the AGM on 31 July (year not stated). The stock exchanges approved it by letter dated 25 March 2019. Their holdings are not stated.
+**How it was structured:** A single leg: promoters Jagdish Jain and Seema Jain applied to be reclassified as public shareholders. Shareholders approved this at the AGM on 31 July 2018, and the stock exchanges approved it on 25 March 2019. No shares changed hands and no new promoter came in. Their holdings are not stated.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Jagdish Jain and Seema Jain | public shareholder category | — | — | — | — | completed |
+| reclassification of promoters | Jagdish Jain and Seema Jain (promoters) | public shareholders category | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-03-25 | The stock exchanges approved by letter the reclassification of Jagdish Jain and Seema Jain from promoters to public shareholders. | — | — | ₹44.20 | −0.5% | — | — | — | — | Exchange update, 27 March 2019 |
-| 2019-03-27 | Refex informed the exchange that the reclassification of Jagdish Jain and Seema Jain had been approved. | — | — | ₹41.80 | −5.0% | −5.4% | — | — | — | Exchange update, 27 March 2019 |
+| 2018-07-31 | Shareholders approved, at the AGM, reclassifying Jagdish Jain and Seema Jain from promoters to public shareholders. | — | — | ₹13.70 | +8.7% | — | — | — | — | Exchange disclosure, 27 March 2019 |
+| 2019-03-25 | The stock exchanges approved the reclassification of Jagdish Jain and Seema Jain as public shareholders by letter. | — | — | ₹44.20 | −0.5% | +222.6% | — | — | — | Exchange disclosure, 27 March 2019 |
+| 2019-03-27 | Refex disclosed to the exchange that the stock exchanges had approved the promoters' reclassification. | — | — | ₹41.80 | −5.0% | −5.4% | — | — | — | Exchange disclosure, 27 March 2019 |
 
-**Share price over the change:** ₹44.40 on 2019-03-22, the last close before the first step → ₹202.80 on 2026-12-01: **+2183.8%** (Nifty 500 +155.2% over the same days).
+**Share price over the change:** ₹12.60 on 2018-07-30, the last close before the first step → ₹202.80 on 2026-12-01: **+7947.6%** (Nifty 500 +152.1% over the same days).
 
 *The moves allow for: FVSPLT FRM RS 10 TO RS 2 on 2024-03-22. The prices shown are the closes as they traded on each date.*
 
-**Before:** Jagdish Jain and Seema Jain were classified as promoters; their holdings, any other promoters' holdings and the public holding are not stated.
+**Before:** Jagdish Jain and Seema Jain were classified as promoters. Their holdings, the promoter group total and the public holding are not stated.
 
-**After:** Jagdish Jain and Seema Jain are classified as public shareholders; their holdings are not stated. Remaining promoter holding and control are not stated.
-
-#### SONATSOFTW — Sonata Software Ltd.
-
-**What is happening:** On 2018-10-22, shortly before the period, Sonata Software told the exchange of an approval to reclassify promoters from the promoter and promoter group category to public. The summary does not name them or their stakes. No filing inside the period shows any further change.
-
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
-- **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
-
-**How the stake was acquired:** Reclassification — Promoters were reclassified from the promoter and promoter group category to the public category under Regulation 31A of the SEBI listing regulations. The summary does not name them, give their holdings, or say who gave the approval.
-
-**Share price since the announcement:** ₹306.45 (2018-10-22); ₹114.92 in today's shares → ₹230.21 on 2026-12-01: **+8.9% a year** (+100.3% in 8.1 years); Nifty 500 +13.7% a year (+182.7%). Price only, dividends not included. Allows for: BONUS 1:1 on 2023-12-12; BONUS 1:3 on 2022-09-08.
-
-**How it was structured:** The only step is a reclassification of promoters. On 2018-10-22 Sonata Software told the exchange of an approval to move promoters from the promoter and promoter group category to public. No shares are stated to have changed hands. The promoters concerned and their stakes are not stated.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | promoters (not named) | public category | — | — | — | — | pending |
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-10-22 | Sonata Software informed the exchange of an approval to reclassify promoters from promoter and promoter group to public. | — | — | ₹306.45 | −3.1% | — | — | — | — | Exchange update, 22 Oct 2018 |
-
-**Share price over the change:** ₹316.20 on 2018-10-19, the last close before the first step → ₹230.21 on 2026-12-01: **+94.2%** (Nifty 500 +180.6% over the same days).
-
-*The moves allow for: BONUS 1:1 on 2023-12-12; BONUS 1:3 on 2022-09-08. The prices shown are the closes as they traded on each date.*
-
-**Before:** Not stated. The documents do not name the promoters or give promoter or public holdings.
-
-**After:** Not stated. The promoters approved for reclassification would count as public; their names and stakes are not given.
-
-**Still to come:** Not stated. The filing does not say who gave the approval, whether further approvals are needed, or when the reclassification takes effect.
+**After:** Jagdish Jain and Seema Jain are now classified as public shareholders. Their holdings and the remaining promoter group holding are not stated. No new promoter came in.
 
 #### GESHIP — Great Eastern Shipping Co. Ltd.
 
-**What is happening:** Certain members of the promoter group asked to be reclassified into the public category. The board recommended this on 6 May 2019, and the company submitted the reclassification application on 3 September 2019. The filings do not name them or their stakes, and no approval is shown.
+**What is happening:** Certain members of the promoter group asked to be reclassified as public shareholders. The board recommended this on 6 May 2019 and the company filed the reclassification application on 3 September 2019. No approval is shown, and no new promoter arrived.
 
 - **Leaving as promoter:** Certain members of the promoter group
-- **Staying as promoter:** Remaining promoters and promoter group, 30.07%
+- **Staying as promoter:** Remaining promoter group
 - **Arriving as promoter:** nobody
-- **Control:** The promoter and promoter group (names not stated) → The remaining promoter and promoter group; no new controller shown
+- **Control:** Existing promoter group (members not named) → Remaining promoter group (members not named), once the reclassification is approved
 
-**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Remaining promoters and promoter group: **30.07%** on completion. *Basis: Promoter-and-group holding on 30 September 2019; reclassification not shown as approved, so it may still include the leavers.*
+**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Remaining promoter group: not stated. *Basis: Whole promoter group held 30.07% at 30 September 2019, with reclassification still pending.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Certain promoter group members requested reclassification into the public category in April 2019. The board recommended it on 6 May 2019, and the company submitted the application on 3 September 2019. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Certain promoter-group members requested reclassification into the public category in April 2019. The board recommended it on 6 May 2019 and the application was submitted on 3 September 2019. Their holdings and any share sale are not stated.
 
 **Share price since the announcement:** ₹286.40 (2019-04-24) → ₹1,627.30 on 2026-12-01: **+25.7% a year** (+468.2% in 7.6 years); Nifty 500 +12.8% a year (+150.3%). Price only, dividends not included.
 
-**How it was structured:** A single leg: reclassification of promoters, with no share transfer shown. Certain promoter-group members asked to move to the public category; the board recommended it on 6 May 2019, and the company submitted the application on 3 September 2019. Their shares would count as public holding. No approval is shown.
+**How it was structured:** This is a single leg: certain promoter-group members are being reclassified as public shareholders. They asked for it in April 2019, the board recommended it on 6 May 2019, and the company applied on 3 September 2019. No shares change hands. Only the label on the outgoing members' holdings moves from promoter to public. The remaining promoter group keeps control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | certain promoter group members | public category | — | — | — | — | pending |
+| reclassification of promoters | certain promoter group members | public shareholders | — | — | — | — | pending |
 
-*Still pending:* reclassification of promoters (public category): waits on approval of the reclassification application; none shown.
+*Still pending:* reclassification of promoters (public shareholders): waits on approval of the reclassification application.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-04-24 | The company told the exchange that certain promoter-group members had requested reclassification into the public category. | — | — | ₹286.40 | −1.2% | — | — | — | — | Exchange update, 24 April 2019 |
-| 2019-05-06 | The board recommended reclassifying certain members of the promoter group to the public category. | — | — | ₹278.80 | −0.8% | −2.6% | — | — | — | Board meeting outcome, 7 May 2019 |
-| 2019-09-03 | The company told the exchange that the application for reclassification of promoters had been submitted. | — | — | ₹239.95 | +0.0% | −13.9% | — | — | — | Exchange update, 3 September 2019 |
+| 2019-04-24 | The company disclosed requests from certain promoter-group members to be reclassified into the public category. **Control: Existing promoter group.** | — | — | ₹286.40 | −1.2% | — | — | — | — | Exchange update, 24 Apr 2019 |
+| 2019-05-06 | The board recommended reclassifying certain promoter-group members to the public category. | — | — | ₹278.80 | −0.8% | −2.6% | — | — | — | Board outcome, 7 May 2019 |
+| 2019-09-03 | The company submitted its application to reclassify certain promoter-group members as public shareholders. | — | — | ₹239.95 | +0.0% | −13.9% | — | — | — | Exchange update, 3 Sep 2019 |
 | 2019-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹280.20 | −1.1% | +16.8% | — | — | **30.07%** | *NSE shareholding register* |
 
 *1 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [GESHIP](companies/GESHIP.md).*
 
 **Share price over the change:** ₹289.90 on 2019-04-23, the last close before the first step → ₹1,627.30 on 2026-12-01: **+461.3%** (Nifty 500 +152.9% over the same days).
 
-**Before:** Promoter and promoter group, including the members seeking to leave: holding not stated. Public: not stated. Individual promoters' names and stakes: not stated.
+**Before:** The promoter and promoter group held 30.07% at 30 Sep 2019 (NSE). The public held the rest. The split by member, and the stake of those leaving, is not stated.
 
-**After:** Promoter and promoter group held 30.07% at 30 September 2019. Public holding and the leaving members' stakes: not stated. No new promoter or controller shown.
+**After:** Once approved, the leaving members' shares count as public and the remaining promoter group keeps control. The new promoter-group percentage is not stated.
 
-**Still to come:** Approval of the reclassification application submitted on 3 September 2019; no approval is shown and the expected date is not stated.
+**Still to come:** Approval of the 3 September 2019 reclassification application. No approval date or expected date is stated.
 
 #### KARURVYSYA — Karur Vysya Bank Ltd.
 
-**What is happening:** On 19 December 2018 Karur Vysya Bank made a Regulation 30 disclosure about re-classification of its Promoter and Promoter Group. Only the exchange's summary is available; it does not say who is being reclassified, their stakes, or whether the re-classification has been approved.
+**What is happening:** On 19 December 2018 the bank told the exchange about a re-classification of its promoter and promoter group. The attachment was not read, so who was reclassified and how much they held is not stated. Promoters still filed a disclosure in April 2019.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Promoter and promoter group
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**How the stake was acquired:** Reclassification — Nobody arrives. The bank disclosed a re-classification of its Promoter and Promoter Group under Regulation 30. The summary does not name the persons reclassified, their holdings, or the stage of approval.
+**Final shareholding:** Staying promoter — Promoter and promoter group: not stated.
+
+**How the stake was acquired:** Reclassification — Nobody arrived. The bank disclosed a re-classification of its promoter and promoter group on 19 December 2018. The persons reclassified, their holdings and whether approval was received are not stated in the summary.
 
 **Share price since the announcement:** ₹86.00 (2018-12-19); ₹71.67 in today's shares → ₹353.80 on 2026-12-01: **+22.2% a year** (+393.7% in 8.0 years); Nifty 500 +12.9% a year (+162.2%). Price only, dividends not included. Allows for: BONUS 1:5 on 2025-08-26.
 
-**How it was structured:** Karur Vysya Bank disclosed a re-classification of its Promoter and Promoter Group under Regulation 30. Only the exchange's summary is available. It does not say who is being reclassified, their stakes, or whether the re-classification has been approved. No share transfer, issue or open offer is described.
+**How it was structured:** A single leg: on 19 December 2018 Karur Vysya Bank told the exchange that its promoter and promoter group was being reclassified. The attachment was not read, so the documents do not say who was reclassified, how many shares were involved, or how holdings changed. Promoters still filed a disclosure in April 2019.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | — | — | — | — | — | — | pending |
+| reclassification of promoters | — | — | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-12-19 | Karur Vysya Bank informed the exchange under Regulation 30 about re-classification of its Promoter and Promoter Group. | — | — | ₹86.00 | +1.7% | — | — | — | — | Exchange summary, 19 December 2018 |
+| 2018-12-19 | Karur Vysya Bank told the exchange under Regulation 30 about a reclassification of its promoter and promoter group. | — | — | ₹86.00 | +1.7% | — | — | — | — | Exchange filing, 19 Dec 2018 |
 
 **Share price over the change:** ₹84.55 on 2018-12-18, the last close before the first step → ₹353.80 on 2026-12-01: **+402.1%** (Nifty 500 +164.2% over the same days).
 
 *The moves allow for: BONUS 1:5 on 2025-08-26. The prices shown are the closes as they traded on each date.*
 
-**Before:** Not stated.
+**Before:** Not stated. The filing summary gives no holdings for promoters or the public.
 
-**After:** Not stated.
+**After:** Not stated. Promoter and promoter group remain promoters and still filed a disclosure in April 2019. No holdings are given.
 
-**Still to come:** Not stated. The summary does not say whether the re-classification has been approved or what steps remain.
-
-#### KPITTECH — KPIT Technologies Ltd.
-
-**What is happening:** After the demerger from Birlasoft, promoters National Engineering Industries and Central India Industries agreed to sell 25.50% of their 28.50% to the KPIT founder promoters at ₹43.95. The founders' mandatory open offer drew only 10,769 shares. The founders reach 38.60%; the sellers keep 3.00%.
-
-- **Leaving as promoter:** National Engineering Industries, 26.61% → 3% (kept, now as a public shareholder); Central India Industries, 1.89% → 3% (kept, now as a public shareholder)
-- **Staying as promoter:** Shashishekhar Pandit and Kishor Patil (KPIT Promoter Group), 13.1% → 38.6%
-- **Arriving as promoter:** nobody
-- **Control:** KPIT founder promoters (13.10%) and the Sellers (28.50%), both promoters → KPIT founder promoters (Pandit, Patil, Proficient Finstock); Sellers keep 3.00% with limited rights
-
-**Final shareholding:** Outgoing promoter — National Engineering Industries; Central India Industries: **3%** (was 28.5%), kept as a public shareholder on completion; Staying promoter — Shashishekhar Pandit and Kishor Patil (KPIT Promoter Group): **38.6%** (was 13.1%) on completion. *Basis: After the open offer closed on 25 July 2019, counting the 25.50% purchase under the KEL Investment Agreement.*
-
-**How the promoter left:** Share purchase (buyout) + Open offer — Nobody arrives. The Sellers agreed to sell 25.50% (6,99,01,993 shares) to Proficient Finstock LLP and Kishor Patil for cash at ₹43.95 under the KEL Investment Agreement. They keep 3.00% under a put-call arrangement. The open offer at ₹66.50 added 10,769 shares.
-
-**Share price since the announcement:** ₹103.95 (2019-04-22) → ₹528.95 on 2026-12-01: **+23.8% a year** (+408.9% in 7.6 years); Nifty 500 +12.9% a year (+152.6%). Price only, dividends not included.
-
-**How it was structured:** First, the Birlasoft merger and demerger scheme gave Birlasoft Limited shareholders one KPIT share each, leaving founders at 13.10% and the Sellers at 28.50%. Second, the Sellers agreed to sell 25.50% to the founders at ₹43.95, keeping 3.00% under a put-call. Third, the mandatory 26% open offer at ₹66.50 drew 10,769 shares. Founders reach 38.60%.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| scheme of arrangement | KPIT Technologies (demerged company) | Birlasoft Limited shareholders | — | — | — | — | completed |
-| share purchase agreement | National Engineering, Central India Industries | Proficient Finstock and Kishor Patil | 69,901,993 | 25.5% | ₹43.95 | ₹307.22 crore | pending |
-| open offer | public shareholders | Proficient Finstock | 10,769 | 0% | ₹66.50 | ₹0.07 crore | completed |
-| other | National Engineering, Central India Industries | Proficient Finstock and Kishor Patil | 8,224,314 | 3% | — | — | pending |
-
-*Still pending:* share purchase agreement (Proficient Finstock and Kishor Patil): waits on Completion under the Investment Agreement; date not stated; other (Proficient Finstock and Kishor Patil): waits on Put-call exercise from an agreed date; not stated.
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-01-29 | Boards of erstwhile KPIT Technologies, Birlasoft (India) and KPIT Engineering approved the draft composite merger and demerger scheme. | — | — | — | — | — | — | — | — | Letter of Offer, 28 June 2019 |
-| 2018-01-29 | Founders and Sellers signed the KEL Investment Agreement for the sale of all Sellers' shares except a 3.00% residual. | — | ₹43.95 | — | — | — | — | — | — | Letter of Offer, 28 June 2019 |
-| 2018-08-29 | Shareholders approved the composite scheme. | — | — | — | — | — | — | — | — | Letter of Offer, 28 June 2019 |
-| 2018-11-29 | The NCLT approved the composite scheme by its order of this date. | — | — | — | — | — | — | — | — | Letter of Offer, 28 June 2019 |
-| 2019-01-15 | The composite scheme became effective. | — | — | — | — | — | — | — | — | Letter of Offer, 28 June 2019 |
-| 2019-01-29 | KPIT allotted one share for every Birlasoft Limited share held on the record date, as demerger consideration. | — | — | — | — | — | — | — | — | Letter of Offer, 28 June 2019 |
-| 2019-07-12 | The open offer tendering period opened. | — | ₹66.50 | ₹89.00 | +0.9% | — | 13.1% | 28.5% | — | Post Offer Advertisement, 30 July 2019 |
-| 2019-07-25 | The open offer tendering period closed with 10,769 shares tendered. | — | ₹66.50 | ₹81.55 | −4.1% | −8.4% | — | — | — | Post Offer Advertisement, 30 July 2019 |
-| 2019-07-30 | Consideration was paid for 10,769 accepted shares; the post-offer advertisement shows founders at 38.60% including the 25.50% agreement shares. **Control: KPIT founder promoters.** | 10,769 shares (0%) | ₹66.50 | ₹83.25 | +1.1% | +2.1% | 38.6% | 3% | — | Post Offer Advertisement, 30 July 2019 |
-
-*13 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [KPITTECH](companies/KPITTECH.md).*
-
-**Share price over the change:** ₹88.20 on 2019-07-11, the last close before the first step → ₹528.95 on 2026-12-01: **+499.7%** (Nifty 500 +156.2% over the same days).
-
-**Before:** KPIT founder promoter group 13.10%; National Engineering Industries 26.61% and Central India Industries 1.89% (Sellers 28.50%); public 56.34%; employee benefit trust 2.06%.
-
-**After:** KPIT founder promoter group 38.60%; Sellers 3.00% combined, with limited rights (split between them not stated); public 56.34%; employee benefit trust 2.06%.
-
-**Still to come:** Completion of the 25.50% sale under the Investment Agreement and its split between the acquirers: date not stated. Put-call on the Sellers' residual 3.00%: from an agreed date, not stated. Sellers' reclassification as public: date not stated.
+**Still to come:** Not stated. The documents describe no further steps.
 
 #### MRF — MRF Ltd.
 
-**What is happening:** MRF informed the exchange on 18 November 2019 of a request to reclassify a promoter as a public shareholder. The attachment was not read, so the promoter's name, stake and reason are not stated. No new promoter is shown arriving.
+**What is happening:** On 18 November 2019 MRF told the exchange of a request to reclassify a promoter as public. The summary does not name the promoter or the stake. No new promoter appears, and the remaining promoter group stays in place.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Promoter and persons acting in concert
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** The promoter group (names not stated) → The remaining promoter group (names not stated)
 
-**How the stake was acquired:** Reclassification — Nobody arrives. A promoter has requested reclassification as a public shareholder. The filing summary does not name the promoter or state the stake, and it does not show any approval or completion.
+**Final shareholding:** Staying promoter — Promoter and persons acting in concert: not stated. *Basis: Reclassification only requested on 18 November 2019; not yet approved.*
+
+**How the stake was acquired:** Reclassification — Nobody arrives. A promoter asked to be reclassified as a public shareholder; the request was filed with the exchange on 18 November 2019. The documents do not name the promoter, the stake held or any sale of shares.
 
 **Share price since the announcement:** ₹64,393.55 (2019-11-18) → ₹132,945.00 on 2026-12-01: **+10.9% a year** (+106.5% in 7.0 years); Nifty 500 +14.0% a year (+150.8%). Price only, dividends not included.
 
-**How it was structured:** MRF told the exchange it had received a request to reclassify a promoter as a public shareholder. No shares are shown changing hands; the step only changes how an existing holding is labelled. The promoter's name, stake and reason are not stated.
+**How it was structured:** A single leg: on 18 November 2019 MRF told the exchange that a promoter had asked to be reclassified as public. The filing does not name the promoter or give the stake. If approved, those shares would move from the promoter group to the public category. The remaining promoter group stays in control.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---:|---:|---:|---:|---|
+| reclassification of promoters | promoter (name not stated) | public shareholders | — | — | — | — | pending |
+
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2019-11-18 | MRF told the exchange that a promoter had requested reclassification from promoter to public. **Control: Remaining promoter group.** | — | — | ₹64,393.55 | +0.7% | — | — | — | — | Exchange filing, 18 Nov 2019 |
+
+**Share price over the change:** ₹63,950.50 on 2019-11-15, the last close before the first step → ₹132,945.00 on 2026-12-01: **+107.9%** (Nifty 500 +150.8% over the same days).
+
+**Before:** Promoter group (names and holdings not stated) controlled MRF. Public shareholding not stated.
+
+**After:** The remaining promoter group (names not stated) keeps control. The reclassified promoter's shares would count as public. Holdings not stated.
+
+**Still to come:** Board, shareholder and exchange approvals of the reclassification are not stated in the documents, and no dates are given.
+
+#### RENUKA — Shree Renuka Sugars Ltd.
+
+**What is happening:** On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The filing summary does not name who is reclassified or say whether it is approved. Wilmar Sugar Holdings, whose open offer completed before this period, remains the promoter.
+
+- **Leaving as promoter:** nobody
+- **Staying as promoter:** Wilmar International (Wilmar Sugar Holdings Pte. Ltd.)
+- **Arriving as promoter:** nobody
+- **Control:** Wilmar Sugar Holdings (Wilmar International) → Wilmar Sugar Holdings (Wilmar International)
+
+**Final shareholding:** Staying promoter — Wilmar International (Wilmar Sugar Holdings Pte. Ltd.): not stated.
+
+**How the stake was acquired:** Reclassification — Nobody arrived. The company disclosed a reclassification of promoter/promoter group under Regulation 31 of the SEBI (LODR) Regulations on 21 January 2019. The persons reclassified, their stakes and whether the reclassification is approved are not stated.
+
+**Share price since the announcement:** ₹10.80 (2019-01-21) → ₹18.89 on 2026-12-01: **+7.4% a year** (+74.9% in 7.9 years); Nifty 500 +13.2% a year (+164.9%). Price only, dividends not included.
+
+**How it was structured:** The documents describe only one step: a reclassification of the promoter/promoter group under Regulation 31, disclosed on 21 January 2019. The filing does not name who was reclassified or say whether it was approved. Wilmar Sugar Holdings, whose open offer finished before this period, stays the promoter and remains in control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -811,282 +824,165 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-11-18 | MRF informed the exchange of a request to reclassify a promoter as a public shareholder. | — | — | ₹64,393.55 | +0.7% | — | — | — | — | Exchange update, 18 November 2019 |
-
-**Share price over the change:** ₹63,950.50 on 2019-11-15, the last close before the first step → ₹132,945.00 on 2026-12-01: **+107.9%** (Nifty 500 +150.8% over the same days).
-
-**Before:** Not stated.
-
-**After:** Not stated.
-
-**Still to come:** Not stated; the documents give no outcome of the reclassification request and no expected dates.
-
-#### NAM-INDIA — Nippon Life India Asset Management Ltd.
-
-**What is happening:** Co-promoter Reliance Capital agreed on 23 May 2019 to sell its stake to existing co-promoter Nippon Life, which will hold 75% and take sole control. Reliance Capital also sold 10.75% through two offers for sale. Nippon's open offer lifted it to 53.46%; the share purchase is not yet shown completed.
-
-- **Leaving as promoter:** Reliance Group (Anil Ambani) (Reliance Capital Limited), 42.88% → 32.12% (kept, now as a public shareholder)
-- **Staying as promoter:** Nippon Life Insurance, 42.88% → 53.46%
-- **Arriving as promoter:** nobody
-- **Control:** Reliance Capital and Nippon Life jointly → Nippon Life Insurance (sole) on completion; already the 53.46% holding company
-
-**Final shareholding:** Outgoing promoter — Reliance Group (Reliance Capital Limited): **10.59%** (was 42.88%), kept as a public shareholder on completion; Staying promoter — Nippon Life Insurance: **75%** (was 42.88%) on completion. *Basis: On completion of the share purchase; outgoing figure derived from share counts, not stated in the documents.*
-
-**How the promoter left:** Market sale / OFS + Share purchase (buyout) + Open offer — Reliance Capital sold 7.89% and 2.86% to the market through offers for sale in May and June 2019. It agreed to sell Nippon Life enough shares at ₹230 to take Nippon to 75%. Nippon also bought 10.59% in the open offer at ₹230.
-
-**Share price since the announcement:** ₹234.50 (2019-05-23) → ₹984.70 on 2026-12-01: **+21.0% a year** (+319.9% in 7.5 years); Nifty 500 +13.2% a year (+153.8%). Price only, dividends not included.
-
-**How it was structured:** Nippon Life signed an agreement on 23 May 2019 to buy Reliance Capital's shares at ₹230 and reach 75%. Reliance Capital then sold 10.75% to the public through two offers for sale, falling to 32.12%. Nippon's mandatory open offer added 10.59%, taking it to 53.46%. The share purchase from Reliance Capital is still pending.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| share purchase agreement | Reliance Capital | Nippon Life | — | — | ₹230 | — | pending |
-| offer for sale | Reliance Capital | public shareholders | 48,283,405 | — | — | — | completed |
-| offer for sale | Reliance Capital | public shareholders | 17,507,595 | — | — | — | completed |
-| open offer | public shareholders | Nippon Life | 64,815,152 | 10.59% | ₹230 | — | completed |
-| reclassification of promoters | Reliance Capital | public category | — | — | — | — | pending |
-
-*Still pending:* share purchase agreement (Nippon Life): waits on SEBI, CCI, RBI, Japan approvals; long stop 31 Dec 2019; reclassification of promoters (public category): waits on Reliance Capital holding no shares; minimum public shareholding met.
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-05-23 | Nippon Life, Reliance Capital and the company signed the share purchase agreement taking Nippon to 75% at ₹230. **Control: Reliance Capital and Nippon Life jointly.** | — | ₹230 | ₹234.50 | +7.5% | — | 42.88% | 42.88% | — | Letter of Offer, 11 Jul 2019 |
-| 2019-05-23 | The pledge on Reliance Capital's 8.66% was released, so those shares fall within the share purchase. | — | — | ₹234.50 | +7.5% | — | 42.88% | 42.88% | — | Letter of Offer, 11 Jul 2019 |
-| 2019-05-24 | Reliance Capital's first offer for sale opened, running on 24 and 27 May under its 23 May notice. | — | — | ₹227.60 | −2.9% | −2.9% | 42.88% | — | — | Detailed Public Statement, 30 May 2019 |
-| 2019-05-27 | The first offer for sale closed; Reliance Capital sold 48,283,405 shares in all, lifting the public to 135,493,405 shares. | 48,283,405 shares | — | ₹222.85 | −2.1% | −2.1% | 42.88% | 34.99% | — | Detailed Public Statement, 30 May 2019 |
-| 2019-06-12 | Reliance Capital gave notice of a second offer for sale. | — | — | ₹217.65 | −1.0% | −2.3% | 42.88% | 34.99% | — | Letter of Offer, 11 Jul 2019 |
-| 2019-06-13 | The second offer for sale opened, running on 13 and 14 June. | — | — | ₹215.75 | −0.9% | −0.9% | 42.88% | — | — | Letter of Offer, 11 Jul 2019 |
-| 2019-06-14 | The second offer for sale closed; Reliance Capital sold 17,507,595 shares in all, lifting the public to 153,001,000 shares (25.00%). | 17,507,595 shares | — | ₹220.20 | +2.1% | +2.1% | 42.88% | 32.12% | — | Letter of Offer, 11 Jul 2019 |
-| 2019-07-23 | The open offer's tendering period opened. | — | ₹230 | ₹227.50 | −0.0% | +3.3% | 42.88% | 32.12% | — | Letter of Offer, 11 Jul 2019 |
-| 2019-08-05 | The open offer's tendering period closed. | — | ₹230 | ₹228.90 | +1.4% | +0.6% | — | 32.12% | — | Letter of Offer, 11 Jul 2019 |
-| 2019-08-27 | The company disclosed that Nippon Life acquired 64,815,152 shares in the open offer, making the company its subsidiary. **Control: Nippon Life (holding company); sole control on completion.** | 64,815,152 shares (10.59%) | ₹230 | ₹257.00 | +2.4% | +12.3% | 53.46% | 32.12% | — | Company update, 27 Aug 2019 |
-| 2019-08-28 | The post-offer public announcement was filed with the exchange. | — | — | ₹276.90 | +7.7% | +7.7% | 53.46% | 32.12% | — | Post-offer announcement, 28 Aug 2019 |
-
-*8 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [NAM-INDIA](companies/NAM-INDIA.md).*
-
-**Share price over the change:** ₹218.15 on 2019-05-22, the last close before the first step → ₹984.70 on 2026-12-01: **+351.4%** (Nifty 500 +152.6% over the same days).
-
-**Before:** Nippon Life 42.88% and Reliance Capital 42.88% as joint promoters; public shareholders 87,210,000 shares (percentage not stated).
-
-**After:** Nippon Life 53.46% now and 75% on completion of the share purchase; Reliance Capital 32.12% until then; public percentage after the open offer not stated.
-
-**Still to come:** Share purchase from Reliance Capital taking Nippon to 75%, after SEBI, CCI, RBI and Japanese approvals, by the 31 December 2019 long stop; then Reliance Capital's reclassification as public and rebranding away from 'Reliance'.
-
-#### RENUKA — Shree Renuka Sugars Ltd.
-
-**What is happening:** On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The attachment was not read, so the persons reclassified and their stakes are not stated. Wilmar Sugar Holdings had completed its open offer before this period.
-
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** Wilmar
-- **Arriving as promoter:** nobody
-- **Control:** Wilmar Sugar Holdings (Wilmar), after its completed open offer → Wilmar Sugar Holdings (Wilmar)
-
-**Final shareholding:** Staying promoter — Wilmar: not stated.
-
-**How the stake was acquired:** Reclassification — Nobody arrived in this period. The company disclosed a reclassification of promoter/promoter group under Regulation 31 of the SEBI (LODR) Regulations. The documents do not name who was reclassified or say what they held.
-
-**Share price since the announcement:** ₹10.80 (2019-01-21) → ₹18.89 on 2026-12-01: **+7.4% a year** (+74.9% in 7.9 years); Nifty 500 +13.2% a year (+164.9%). Price only, dividends not included.
-
-**How it was structured:** Wilmar had already completed its open offer and held control before this period. On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The attachment was not read, so the persons reclassified and their stakes are not stated. Wilmar remains promoter and in control.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| open offer | public shareholders | Wilmar | — | — | — | — | completed |
-| reclassification of promoters | — | — | — | — | — | — | completed |
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-07-02 | Atul Chaturvedi assumed charge as Executive Chairman, having been appointed upon completion of Wilmar's open offer. **Control: Wilmar.** | — | — | ₹12.90 | +0.0% | — | — | — | — | Exchange disclosure, 31 October 2018 |
-| 2018-10-30 | The Board and its Nomination and Remuneration Committee approved re-designation of Atul Chaturvedi as Executive Chairman, subject to necessary approvals. | — | — | ₹13.25 | −1.9% | +2.7% | — | — | — | Exchange disclosure, 31 October 2018 |
-| 2019-01-21 | The company disclosed a reclassification of promoter/promoter group under Regulation 31; the persons reclassified are not stated. | — | — | ₹10.80 | +0.9% | −18.5% | — | — | — | Exchange disclosure, 21 January 2019 |
-
-*1 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RENUKA](companies/RENUKA.md).*
+| 2018-07-02 | Atul Chaturvedi took charge as Executive Chairman once Wilmar Sugar Holdings' open offer was complete. **Control: Wilmar Sugar Holdings.** | — | — | ₹12.90 | +0.0% | — | — | — | — | Exchange filing, 31 Oct 2018 |
+| 2018-10-30 | The board and its nomination committee approved re-designating Atul Chaturvedi as Executive Chairman, subject to necessary approvals. | — | — | ₹13.25 | −1.9% | +2.7% | — | — | — | Exchange filing, 31 Oct 2018 |
+| 2019-01-21 | The company disclosed a reclassification of the promoter/promoter group under Regulation 31; the summary names no one. | — | — | ₹10.80 | +0.9% | −18.5% | — | — | — | Exchange filing, 21 Jan 2019 |
 
 **Share price over the change:** ₹12.90 on 2018-06-29, the last close before the first step → ₹18.89 on 2026-12-01: **+46.4%** (Nifty 500 +164.7% over the same days).
 
-**Before:** Wilmar was promoter and in control after its completed open offer. Holdings of Wilmar, other promoters and the public are not stated.
+**Before:** Wilmar Sugar Holdings was the promoter after its completed open offer. Holdings of each promoter and of the public are not stated.
 
-**After:** Wilmar remains promoter and in control. Holdings after the reclassification are not stated.
+**After:** Wilmar Sugar Holdings (Wilmar International) remains the promoter and in control. Holdings are not stated.
 
-**Still to come:** Necessary approvals for the Executive Chairman's re-designation; expected dates not stated. No further ownership steps are stated.
+**Still to come:** Not stated. The filings do not say whether the reclassification was approved or who it covers.
 
 #### SARDAEN — Sarda Energy and Minerals Ltd.
 
-**What is happening:** The company told the exchange that certain members of its promoter group are to be re-classified as public shareholders, and a board meeting on the matter followed. Only the exchange's summaries were available, so the names and stakes are not stated.
+**What is happening:** Certain members of the promoter group are being reclassified as public shareholders. The company disclosed the reclassification on 16 May 2019 and the board took it up at its meeting reported on 27 May 2019. No new promoter arrived. Names and stakes are not stated.
 
 - **Leaving as promoter:** Certain members of the promoter group
-- **Staying as promoter:** Remaining promoters
+- **Staying as promoter:** Promoter and persons acting in concert
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** The promoter and promoter group (names not stated) → The remaining promoter and promoter group (names not stated)
 
-**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Remaining promoters: not stated.
+**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Promoter and persons acting in concert: not stated.
 
-**How the promoter left:** Reclassification — Certain members of the promoter group are being re-classified as public shareholders. The filings do not say who they are, what they hold, or whether any shares were sold.
+**How the promoter left:** Reclassification — Nobody arrived. Certain members of the promoter group are leaving by being reclassified as public shareholders. The documents do not name them, give their shareholding, or say whether shareholder and exchange approvals were received.
 
 **Share price since the announcement:** ₹244.40 (2019-05-16); ₹24.44 in today's shares → ₹474.95 on 2026-12-01: **+48.2% a year** (+1843.3% in 7.5 years); Nifty 500 +13.7% a year (+163.0%). Price only, dividends not included. Allows for: FVSPLT FRM RS 10 TO RE 1 on 2023-08-04.
 
-**How it was structured:** Certain members of the promoter group are to be re-classified as public shareholders. No sale, issue or transfer of shares is described. The company informed the exchange, then a board meeting dealt with the matter. Names and stakes are not stated.
+**How it was structured:** The deal has one leg: certain members of the promoter group are being reclassified as public shareholders. No shares change hands and no new promoter arrives. The company disclosed the proposal on 16 May 2019, and the board took it up at a meeting reported on 27 May 2019. The documents do not state the names or stakes involved.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | certain promoter group members | public shareholders category | — | — | — | — | pending |
+| reclassification of promoters | Certain promoter group members | public shareholders | — | — | — | — | pending |
+
+*Still pending:* reclassification of promoters (public shareholders): waits on Exchange approval; the outcome is not stated.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-05-16 | The company informed the exchange about re-classification of certain promoter group members as public shareholders. | — | — | ₹244.40 | −3.7% | — | — | — | — | Exchange update, 16 May 2019 |
-| 2019-05-27 | The company reported the board meeting outcome on reclassifying promoter group members to the public category. | — | — | ₹278.65 | −0.9% | +14.0% | — | — | — | Board meeting outcome, 27 May 2019 |
+| 2019-05-16 | Sarda Energy told the exchange that certain promoter group members would be reclassified as public shareholders. **Control: Promoter and promoter group.** | — | — | ₹244.40 | −3.7% | — | — | — | — | Exchange update, 16 May 2019 |
+| 2019-05-27 | The board meeting outcome reported the reclassification of promoter group members to the public category. **Control: Remaining promoter and promoter group.** | — | — | ₹278.65 | −0.9% | +14.0% | — | — | — | Board meeting outcome, 27 May 2019 |
 
 **Share price over the change:** ₹253.70 on 2019-05-15, the last close before the first step → ₹474.95 on 2026-12-01: **+1772.1%** (Nifty 500 +164.7% over the same days).
 
 *The moves allow for: FVSPLT FRM RS 10 TO RE 1 on 2023-08-04. The prices shown are the closes as they traded on each date.*
 
-**Before:** Not stated. The documents do not give the holdings of the promoters, the promoter group or the public.
+**Before:** The promoter and promoter group, including the members being reclassified, controlled the company. The public held the rest. Neither holding is stated.
 
-**After:** Not stated. The outgoing members would count as public shareholders and the remaining promoters stay; no percentages are given.
+**After:** The remaining promoter and promoter group keep control. The reclassified members are counted as public shareholders. No holdings are stated.
 
-**Still to come:** Not stated. The documents do not say which approvals remain or whether the reclassification has taken effect.
+**Still to come:** The documents do not say whether the stock exchange has approved the reclassification or when it took effect. No dates are stated.
 
 #### SUDARSCHEM — Sudarshan Chemical Industries Ltd.
 
-**What is happening:** The Board approved requests from certain shareholders to reclassify their shareholding under Regulation 31A, at its meeting on 8 February 2019 and again as disclosed on 8 May 2019. The filings do not name the applicants or their stakes. No new promoter is mentioned.
+**What is happening:** The board approved requests from shareholders to be reclassified under Regulation 31A, first on 8 February 2019 and again in a filing of 8 May 2019. The summaries do not name the applicants or their stakes. No new promoter appears.
 
-- **Leaving as promoter:** Unnamed shareholders who requested reclassification under Regulation…
-- **Staying as promoter:** nobody
+- **Leaving as promoter:** Shareholders who requested reclassification
+- **Staying as promoter:** Remaining promoter and persons acting in concert
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** The promoter and persons acting in concert (not named) → The remaining promoter and persons acting in concert (not named)
 
-> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
+**Final shareholding:** Outgoing promoter — Shareholders who requested reclassification: not stated; Staying promoter — Remaining promoter and persons acting in concert: not stated.
 
-**Final shareholding:** Outgoing promoter — Unnamed shareholders who requested reclassification under Regulation…: not stated.
-
-**How the promoter left:** Reclassification — Nobody arrived. Certain shareholders asked for their shareholding to be reclassified under Regulation 31A, and the Board approved the requests. The filings do not say who they are, how much they hold, or whether any shares were sold.
+**How the promoter left:** Reclassification — Nobody arrives. Certain shareholders asked to have their shareholding reclassified under Regulation 31A, and the board approved the requests. The summaries do not give the applicants' names, their stakes, or whether shareholders and the exchange have approved.
 
 **Share price since the announcement:** ₹301.00 (2019-02-11) → ₹1,088.10 on 2026-12-01: **+17.9% a year** (+261.5% in 7.8 years); Nifty 500 +13.6% a year (+170.4%). Price only, dividends not included.
 
-**How it was structured:** Certain shareholders asked to have their shareholding reclassified under Regulation 31A. The Board approved the requests at its meeting on 8 February 2019, and a further disclosure of Board-approved requests followed on 8 May 2019. The filings name no applicants or stakes and describe no sale, issue or transfer of shares.
+**How it was structured:** The deal has one leg: some promoter shareholders asked to be reclassified from promoter to public under Regulation 31A. The board approved requests on 8 February 2019, and an 8 May 2019 filing reported approved requests again. No shares changed hands. The filings do not say who applied, what stakes they held, or whether the exchange approved the reclassification.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Unnamed shareholders seeking reclassification | — | — | — | — | — | pending |
+| reclassification of promoters | promoter shareholders who applied | public category | — | — | — | — | pending |
+
+*Still pending:* reclassification of promoters (public category): waits on exchange approval; status not stated in filings.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-02-08 | The Board approved requests received from shareholders for reclassification of their shareholding under Regulation 31A. | — | — | ₹301.80 | −3.4% | — | — | — | — | Board meeting outcome, 11 Feb 2019 |
-| 2019-02-11 | The company informed the exchange of the outcome of the 8 February Board meeting approving the reclassification requests. | — | — | ₹301.00 | −0.3% | −0.3% | — | — | — | Board meeting outcome, 11 Feb 2019 |
-| 2019-05-08 | The company informed the exchange of reclassification requests under Regulation 31A that the Board had approved. | — | — | ₹318.20 | −2.1% | +5.7% | — | — | — | Exchange update, 8 May 2019 |
+| 2019-02-08 | The board approved shareholders' requests to be reclassified from promoter under Regulation 31A. | — | — | ₹301.80 | −3.4% | — | — | — | — | Board meeting outcome, 11 Feb 2019 |
+| 2019-02-11 | The company told the exchange that the board approved the reclassification requests on 8 February 2019. | — | — | ₹301.00 | −0.3% | −0.3% | — | — | — | Board meeting outcome, 11 Feb 2019 |
+| 2019-05-08 | The company told the exchange about reclassification requests under Regulation 31A that the board had approved. | — | — | ₹318.20 | −2.1% | +5.7% | — | — | — | Exchange update, 8 May 2019 |
 
 **Share price over the change:** ₹312.55 on 2019-02-07, the last close before the first step → ₹1,088.10 on 2026-12-01: **+248.1%** (Nifty 500 +165.1% over the same days).
 
-**Before:** Not stated. The filings do not name the promoters, the applicants or the public shareholding, and give no percentages.
+**Before:** Promoter and persons acting in concert, including the applicants: holding not stated. Public: holding not stated.
 
-**After:** Not stated. The filings give no holdings after reclassification and mention no new promoter.
+**After:** Remaining promoter and persons acting in concert: holding not stated. The reclassified shareholders move to the public category: holding not stated. No new promoter.
 
-**Still to come:** Not stated. The filings mention no shareholder or stock exchange approval, no further steps and no expected dates.
+**Still to come:** Not stated. The filings do not show exchange approval of the reclassification or when it took effect.
 
 #### WELCORP — Welspun Corp Ltd.
 
-**What is happening:** Intech Metals SA, a shareholder and co-promoter of Welspun Corp, applied to be reclassified as a public shareholder. The Board approved the application on 18 November 2019, subject to regulatory approvals. No new promoter arrived.
+**What is happening:** Intech Metals SA, a shareholder and co-promoter, applied to be reclassified as a public shareholder. The board approved the application on 18 November 2019, subject to regulatory approvals. No new promoter arrived. The other promoters remain.
 
 - **Leaving as promoter:** Intech Metals SA
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Welspun Group
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Welspun Group promoters, with Intech Metals SA as co-promoter → Welspun Group promoters; Intech Metals SA to become a public shareholder
 
-**Final shareholding:** Outgoing promoter — Intech Metals SA: not stated. *Basis: Reclassification pending regulatory approvals; holdings not stated.*
+**Final shareholding:** Outgoing promoter — Intech Metals SA: not stated; Staying promoter — Welspun Group: not stated. *Basis: Reclassification approved by the board on 18 November 2019; regulatory approvals pending.*
 
-**How the promoter left:** Reclassification — Intech Metals SA applied to be reclassified from co-promoter to public shareholder. The Board approved the application on 18 November 2019, subject to regulatory approvals. An earlier Board approval of the same application was given on 5 September 2018.
+**How the promoter left:** Reclassification — Nobody arrived. Intech Metals SA is leaving the promoter group by reclassification as a public shareholder under Regulation 31A. The board approved its application on 18 November 2019, subject to regulatory approvals. No sale of its shares is stated.
 
 **Share price since the announcement:** ₹136.20 (2019-11-15) → ₹2,361.80 on 2026-12-01: **+49.9% a year** (+1634.1% in 7.0 years); Nifty 500 +13.9% a year (+150.8%). Price only, dividends not included.
 
-**How it was structured:** A single leg with no share transfer: Intech Metals, a co-promoter, applied to be reclassified as a public shareholder. The Board approved the application on 5 September 2018 and again on 18 November 2019, subject to regulatory approvals. Its holding moves from the promoter category to public; the number of shares and percentage are not stated.
+**How it was structured:** This was a single step: Intech Metals SA asked to be reclassified from co-promoter to public shareholder. The board approved the request on 5 September 2018 and approved it again on 18 November 2019, each time subject to regulatory approvals. No shares changed hands. Welspun Group promoters keep control. The filings do not state any holdings.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Intech Metals (promoter category) | Intech Metals (public category) | — | — | — | — | pending |
+| reclassification of promoters | Intech Metals SA (co-promoter) | public shareholders category | — | — | — | — | pending |
 
-*Still pending:* reclassification of promoters (Intech Metals (public category)): waits on appropriate regulatory approvals.
+*Still pending:* reclassification of promoters (public shareholders category): waits on regulatory approvals.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-09-05 | The Board approved Intech Metals' application to be reclassified as a public shareholder, subject to regulatory approvals. | — | — | ₹177.75 | +1.6% | — | — | — | — | Board meeting outcome, 6 Sep 2018 |
-| 2019-11-15 | Welspun Corp informed the exchange about the reclassification of Intech Metals from promoter to public category. | — | — | ₹136.20 | −1.3% | −23.4% | — | — | — | Exchange update, 15 Nov 2019 |
-| 2019-11-18 | The Board approved Intech Metals' application to be reclassified as a public shareholder, subject to regulatory approvals. | — | — | ₹134.15 | −1.5% | −1.5% | — | — | — | Exchange update, 18 Nov 2019 |
+| 2018-09-05 | The board approved Intech Metals SA's application to be reclassified as a public shareholder, subject to regulatory approvals. | — | — | ₹177.75 | +1.6% | — | — | — | — | Board outcome, 6 Sep 2018 |
+| 2019-11-15 | The company told the exchange about the reclassification of promoter Intech Metals SA to the public category. | — | — | ₹136.20 | −1.3% | −23.4% | — | — | — | Exchange update, 15 Nov 2019 |
+| 2019-11-18 | The board approved Intech Metals SA's reclassification application again, still subject to regulatory approvals. | — | — | ₹134.15 | −1.5% | −1.5% | — | — | — | Exchange update, 18 Nov 2019 |
 
 **Share price over the change:** ₹174.90 on 2018-09-04, the last close before the first step → ₹2,361.80 on 2026-12-01: **+1250.4%** (Nifty 500 +147.3% over the same days).
 
-**Before:** Intech Metals was a shareholder and co-promoter of Welspun Corp. Its holding, the other promoters' holdings and the public's holding are not stated.
+**Before:** Welspun Group promoters, with Intech Metals SA as co-promoter. Holdings: not stated.
 
-**After:** On completion, Intech Metals will be classed as a public shareholder rather than a promoter. No shares change hands. Holdings and control after the change are not stated.
+**After:** Welspun Group promoters remain in control. Intech Metals SA becomes a public shareholder. Holdings: not stated.
 
-**Still to come:** Regulatory approvals for the reclassification, and the reclassification taking effect. Expected dates are not stated.
-
-#### WELENT — Welspun Enterprises Ltd.
-
-**What is happening:** The company told the exchange on 15 November 2019 that it had received a request to reclassify promoters under Regulation 31A, and filed a further update on 18 November 2019. The filings do not name the promoters or their stake.
-
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
-- **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
-
-**How the stake was acquired:** Reclassification — Nobody arrives. A request was received to reclassify promoters under Regulation 31A of the SEBI listing regulations. The filings do not say who asked, what they hold, or whether the reclassification has been approved.
-
-**Share price since the announcement:** ₹77.55 (2019-11-15) → ₹713.20 on 2026-12-01: **+37.0% a year** (+819.7% in 7.0 years); Nifty 500 +13.9% a year (+150.8%). Price only, dividends not included.
-
-**How it was structured:** The only step disclosed is a reclassification of promoters under Regulation 31A. The company told the exchange on 15 November 2019 that it had received a request, and filed an update on 18 November 2019. The filings do not name the promoters, any share transfer, price or stake. No change in holdings is stated.
-
-| Leg | From | To | Shares | % of capital | Price | Value | Status |
-|---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | — | — | — | — | — | — | pending |
-
-| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-11-15 | Welspun Enterprises told the exchange it had received a request to reclassify promoters under Regulation 31A. | — | — | ₹77.55 | −2.3% | — | — | — | — | Exchange filing, 15 November 2019 |
-| 2019-11-18 | Welspun Enterprises filed a further update with the exchange on the reclassification of promoter. | — | — | ₹82.95 | +7.0% | +7.0% | — | — | — | Exchange filing, 18 November 2019 |
-
-**Share price over the change:** ₹79.35 on 2019-11-14, the last close before the first step → ₹713.20 on 2026-12-01: **+798.8%** (Nifty 500 +151.3% over the same days).
-
-**Before:** Not stated. The filings do not name the promoters or give the promoter or public holdings.
-
-**After:** Not stated. The filings do not give any holdings after the reclassification request.
-
-**Still to come:** Not stated. The filings do not say whether the reclassification was approved or what approvals remain.
+**Still to come:** Regulatory approvals for the reclassification. The documents give no expected date and no record of the reclassification being completed.
 
 #### ASTRAMICRO — Astra Microwave Products Ltd.
 
-**What is happening:** Eleven promoter-group persons holding 2.93% together asked to be reclassified as public shareholders. Members approved this at the AGM on 14 August 2019, and BSE and NSE approved it by letter dated 14 October 2019. No new promoter arrived.
+**What is happening:** Eleven promoter-group persons holding 2.93% together asked to be reclassified as public shareholders. Members approved this at the AGM on 14 August 2019, and BSE and NSE approved it on 14 October 2019. The remaining promoters are not named in the documents.
 
 - **Leaving as promoter:** K Murali Mohan, 0.95% → 0.95% (kept, now as a public shareholder); T. Sitarama Reddy, 1% → 1% (kept, now as a public shareholder); A S S R Reddy, 0.34% → 0.34% (kept, now as a public shareholder); Lakshmi Reddy Chittepu, 0.23% → 0.23% (kept, now as a public shareholder); Padmavathi Chittepu, 0.19% → 0.19% (kept, now as a public shareholder); Bhumireddy Lakshmi, 0.13% → 0.13% (kept, now as a public shareholder); Chandrasekara Reddy G, 0.06% → 0.06%; Subramanyam J, 0.03% → 0.03%; G Thulasi Devi, 0% → 0%; Venkatamma Chittepu, 0% → 0%; Narapu Reddy C V, 0% → 0%
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**Final shareholding:** Outgoing promoter — K Murali Mohan; T. Sitarama Reddy; A S S R Reddy; Lakshmi Reddy Chittepu; Padmavathi Chittepu; Bhumireddy Lakshmi; Chandrasekara Reddy G; Subramanyam J; G Thulasi Devi; Venkatamma Chittepu; Narapu Reddy C V: **2.93%**, kept as a public shareholder. *Basis: Shares as listed at the AGM of 14 August 2019; now held as public shareholders.*
+**Final shareholding:** Outgoing promoter — K Murali Mohan; T. Sitarama Reddy; A S S R Reddy; Lakshmi Reddy Chittepu; Padmavathi Chittepu; Bhumireddy Lakshmi; Chandrasekara Reddy G; Subramanyam J; G Thulasi Devi; Venkatamma Chittepu; Narapu Reddy C V: **2.93%**, kept as a public shareholder. *Basis: Shares held as public shareholders, per the AGM approval of 14 August 2019.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Eleven promoter-group persons holding 2,547,494 shares (2.93%) were reclassified from promoter group to public under Regulation 31A. The filings do not record any sale of their shares.
+**How the promoter left:** Reclassification — Nobody arrived. Eleven promoter-group persons holding 2,547,494 shares (2.93%) were reclassified from promoter group to public under Listing Regulation 31A. They requested it in May 2019, members approved it in August 2019, and BSE and NSE approved it in October 2019. No sale is stated.
 
 **Share price since the announcement:** ₹80.10 (2019-05-08) → ₹1,762.00 on 2026-12-01: **+50.4% a year** (+2099.8% in 7.6 years); Nifty 500 +13.4% a year (+159.6%). Price only, dividends not included.
 
 > **Small holding.** The promoter who left held only 2.93% of the company.
 
-**How it was structured:** Eleven promoter-group persons holding 2,547,494 shares (2.93%) asked to be reclassified as public shareholders. No shares were sold or issued. Members approved the request at the AGM on 14 August 2019. The company applied to BSE and NSE on 26 August 2019, and both approved by letter dated 14 October 2019. The eleven keep their shares as public shareholders.
+**How it was structured:** No shares changed hands. Eleven promoter-group persons holding 2,547,494 shares (2.93%) asked to be reclassified as public shareholders under Regulation 31A. Members approved at the AGM, the company applied to BSE and NSE, and both exchanges approved. The persons keep their shares, now counted as public holdings.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Eleven promoter-group persons | Same persons, as public shareholders | 2,547,494 | 2.93% | — | — | completed |
+| reclassification of promoters | Eleven promoter-group persons | public shareholders (same persons) | 2,547,494 | 2.93% | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-05-08 | The company told the exchange it had received requests from certain promoter-group persons to be reclassified as public. | — | — | ₹80.10 | −3.3% | — | — | — | — | Exchange update, 8 May 2019 |
-| 2019-08-14 | Members at the AGM approved reclassifying eleven promoter-group persons holding 2,547,494 shares (2.93%) as public shareholders. | — | — | ₹79.10 | +2.5% | −1.2% | — | 2.93% | — | Exchange update, 16 August 2019 |
-| 2019-08-26 | The company submitted the reclassification application to BSE and NSE under Regulation 31A. | — | — | ₹74.05 | +2.4% | −6.4% | — | — | — | Exchange update, 27 August 2019 |
-| 2019-10-14 | BSE and NSE approved the reclassification of the promoters by letter of this date. | — | — | ₹79.20 | +1.9% | +7.0% | — | — | — | Exchange update, 15 October 2019 |
+| 2019-05-08 | The company disclosed requests from certain promoter-group persons to be reclassified as public under Regulation 31A. | — | — | ₹80.10 | −3.3% | — | — | — | — | Exchange filing, 8 May 2019 |
+| 2019-08-14 | Members at the AGM approved reclassifying eleven promoter-group persons holding 2,547,494 shares (2.93%) as public. | — | — | ₹79.10 | +2.5% | −1.2% | — | 2.93% | — | Exchange filing, 16 Aug 2019 |
+| 2019-08-26 | The company submitted the reclassification application to BSE and NSE. | — | — | ₹74.05 | +2.4% | −6.4% | — | — | — | Exchange filing, 27 Aug 2019 |
+| 2019-10-14 | BSE and NSE approved the reclassification of the promoters as public shareholders. | — | — | ₹79.20 | +1.9% | +7.0% | — | — | — | Exchange filing, 15 Oct 2019 |
 
 **Share price over the change:** ₹82.80 on 2019-05-07, the last close before the first step → ₹1,762.00 on 2026-12-01: **+2028.0%** (Nifty 500 +156.6% over the same days).
 
-**Before:** Eleven promoter-group persons held 2.93% in total: T. Sitarama Reddy 1.00%, K Murali Mohan 0.95%, A S S R Reddy 0.34%, eight others 0.64% together. Other promoter and public holdings: not stated.
+**Before:** Eleven promoter-group persons held 2.93% together: T. Sitarama Reddy 1.00%, K Murali Mohan 0.95%, A S S R Reddy 0.34%, eight others 0.64%. Remaining promoters and public: not stated.
 
-**After:** The eleven keep their 2,547,494 shares (2.93%), now classified as public shareholders. Remaining promoter-group holding and total public holding: not stated.
+**After:** The eleven persons keep the same 2,547,494 shares (2.93%), now classed as public shareholders. Remaining promoter group and total public holding: not stated.
 
 ## 2. The incoming owners
 
@@ -1124,61 +1020,62 @@ For each company above: who the new owner or co-promoter is, who stands behind t
 
 ### COFORGE — Coforge Ltd.
 
-**Incoming owner: Baring Private Equity Asia (Hulst B.V.)** · ultimately Baring Private Equity Asia (Jean Salata) · New controlling owner · completed
+**Incoming owner: Baring Private Equity Asia (via Hulst B.V.)** · ultimately Baring Private Equity Asia (Jean Salata) · New controlling owner · completed
 
 - **Control after:** Baring Private Equity Asia through Hulst B.V. (sole)
-- **Who they are:** Hulst B.V. is a Dutch investment holding company incorporated in February 2016 with €1 of share capital and no earlier investments. It is the vehicle through which Baring Private Equity Asia's Fund VII, an Asian regional private-equity fund, bought control.
-- **Who controls them:** Kruisberg B.V. owns 100%; three Baring Asia Private Equity Fund VII partnerships control it, under a general partner wholly owned by Jean Eric Salata.
+- **Who they are:** Hulst B.V. is a Dutch investment holding company incorporated in February 2016, with share capital of EUR 1 and no previous investments. It is the vehicle through which Baring Private Equity Asia's Fund VII, an Asian regional private-equity fund, bought control.
+- **Who controls them:** Kruisberg B.V. owns 100% of Hulst; three Baring Asia Private Equity Fund VII partnerships control it, under a general partner 100% owned by Jean Eric Salata.
 - **Kind of owner:** private-equity or financial sponsor
-- **Size:** The three Fund VII partnerships have commitments of USD 5.36 billion (about ₹37,087 crore, April 2019); Hulst itself had negative net worth of USD 107,000 at December 2018.
+- **Size:** The three Fund VII partnerships have total and uncalled commitments of USD 5.36 billion (about ₹37,087 crore). Hulst itself had a negative net worth of USD 107 thousand at December 2018.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
 | CY2018 | — | loss of USD 107 thousand (about ₹73.7 lakh) | negative USD 107 thousand (about ₹73.7 lakh) |
 | CY2017 | — | USD 18 thousand (about ₹12.2 lakh) | — |
-| 26 Feb 2016 to 31 Dec 2016 | — | loss of USD 18 thousand (about ₹12.2 lakh) | negative USD 18 thousand (about ₹12.2 lakh) |
+| 26 Feb–31 Dec 2016 (unaudited) | — | loss of USD 18 thousand (about ₹12.2 lakh) | negative USD 18 thousand (about ₹12.2 lakh) |
 
-- **Their record:** Hulst has made no previous investments. The Fund VII partnerships were formed in 2018 and invest across industries throughout Asia, with portfolio companies ranging from job placement to car electronics. Earlier acquisitions, their outcomes and any listed companies they run are not stated.
-- **Why they are buying:** To take majority control of an IT solutions company focused on banking, insurance and travel, and to work with its management and employees to grow the business while continuing its existing activities.
-- **What they plan for the company:** Continue the IT business. It reserves the right to restructure, merge, demerge, sell assets, buy back shares or delist, but will not merge it with a Baring portfolio company for two years. The NIIT brand licence lasts 18 months.
-- **Board and management changing with it:** Four Baring nominees joined as non-executive directors on 17 May 2019: Hari Gopalakrishnan, Kenneth Tuck Kuen Cheong, Patrick John Cordes and Kirti Ram Hariharan. Rajendra Singh Pawar, Vijay Thadani and Arvind Thakur resigned. New CEO not stated.
-- **Stake and price:** 70.05% after the deal: 30.20% from the promoters and 35% in the open offer, both at ₹1,394 a share (7.67% above the 60-day average price), plus 4.85% bought in the market. Promoter purchase and open offer cost about ₹5,673 crore.
-- **How it is paid for:** Cash from the Baring funds' partners' capital and uncalled commitments; the full ₹3,045 crore open-offer amount was deposited in escrow. No debt or pledge mentioned.
-- **Approvals:** Indian competition (26 April 2019), German cartel office (6 May 2019) and US antitrust (19 April 2019) approvals were all received. The old promoters' reclassification application, filed October 2019, outcome not stated.
-- **Concerns the documents disclose:** None stated against the acquirer: the documents say Hulst and the Baring funds have not been barred by SEBI. The offer letter notes late takeover-code filings by the outgoing promoters, without details here.
-- **What the documents do not say:** Baring's named portfolio companies and past exits, how long it intends to hold, who will run the company as CEO, and whether any debt sits above Hulst.
+- **Their record:** Hulst has no record: it has made no earlier investments. The Fund VII partnerships were formed only in 2018 and invest across Asian industries, from job placement to car electronics, but no portfolio company, past deal outcome or listed company is named.
+- **Why they are buying:** A financial investment to take control of an IT solutions company focused on banking, insurance and travel. Baring says it will work with management and employees to grow the business and continue the existing activities.
+- **What they plan for the company:** Continue the current business. It reserves the right to restructure, merge, demerge, delist, sell assets, and the board may consider buybacks or dividends. No merger with a Baring portfolio company for two years. The NIIT brand licence lasts only 18 months.
+- **Board and management changing with it:** On 17 May 2019 four Baring nominees joined as non-executive directors: Hari Gopalakrishnan, Kenneth Cheong, Patrick Cordes and Kirti Ram Hariharan. Rajendra Singh Pawar, Vijay Thadani and Arvind Thakur resigned. Any new CEO or CFO is not stated.
+- **Stake and price:** 70.05% after the deal, at ₹1,394 a share, a 7.67% premium to the 60-day average price. The promoter stake cost about ₹2,627 crore and the open offer about ₹3,045 crore; 4.85% was bought in the market at ₹1,240–1,341.
+- **How it is paid for:** All cash from Fund VII partners' capital and uncalled commitments; the full open-offer amount of about ₹3,045 crore was deposited in escrow. No debt or pledge is mentioned.
+- **Approvals:** All obtained: US antitrust on 19 April 2019, Competition Commission of India on 26 April 2019, German Federal Cartel Office on 6 May 2019. The application to reclassify the old promoters as public was filed in October 2019.
+- **Concerns the documents disclose:** None against the acquirer: Hulst and the funds are not barred by SEBI. The letter of offer notes delayed takeover-regulation compliance by the outgoing promoters. The funds' financials are unaudited.
+- **What the documents do not say:** Baring's named portfolio companies and exit record, its intended holding period and exit route, whether acquisition debt sits above Hulst, and who will lead the company as CEO.
 - **In the documents:** “PAC 1, PAC 2 and PAC 3 collectively and indirectly control Kruisberg B.V. and the Acquirer.”
 
-*Leaving:* NIIT Limited, 23.22% → 0%; Pawar family (Rajendra Singh Pawar, Neeti Pawar, R.S.), 3.49% → 0%; Thadani family (Vijay Kumar Thadani, Renuka Vijay Thadani, V.K.), 3.49% → 0% — corporate parent.
+*Leaving:* NIIT Limited, 23.22% → 0%; Pawar family, 3.49% → 0%; Thadani family, 3.49% → 0% — corporate parent.
 *The company:* Mar 2026: sales ₹16,403 cr (+36.1%), operating margin 17.9%, PAT ₹1,745 cr (+86.4%), ROCE 24.0%.
 *Documents:* 2019-10-07 Updates · 2019-08-19 Post Offer Public Announcement · [2019-08-01 Open Offer](https://www.sebi.gov.in/sebi_data/commondocs/aug-2019/NIIT%20Technologies%20Ltd-%20Post%20Offer%20Adv_p.pdf) · +12 more · [full detail](companies/COFORGE.md)
 
 ### EPL — EPL Ltd.
 
-**Incoming owner: Blackstone (Epsilon Bidco Pte. Ltd.)** · ultimately Blackstone group funds · New controlling owner · completed
+**Incoming owner: Blackstone (via Epsilon Bidco Pte. Ltd.)** · ultimately Blackstone group · New controlling owner · completed
 
 - **Control after:** Blackstone (sole), through Epsilon Bidco Pte. Ltd.
-- **Who they are:** Epsilon Bidco is an unlisted Singapore investment-holding company, incorporated on 27 December 2017 and renamed in April 2019, with no operating business of its own. It is part of the Blackstone group and serves as the vehicle for buying Essel Propack.
-- **Who controls them:** Epsilon PledgeCo Pte. Ltd. owns 100%; it is indirectly controlled by Blackstone Capital Partners Asia L.P. and Blackstone Capital Partners (Cayman) VII L.P.
+- **Who they are:** Epsilon Bidco is a Singapore investment-holding company, incorporated in December 2017 and renamed in April 2019, that Blackstone's private-equity funds use to buy Essel Propack. It is unlisted, has no operating business and held no Essel shares before this deal.
+- **Who controls them:** Epsilon PledgeCo Pte. Ltd. owns 100%; it is indirectly controlled by two Blackstone funds, Blackstone Capital Partners Asia and Blackstone Capital Partners (Cayman) VII.
 - **Kind of owner:** private-equity or financial sponsor
-- **Size:** The acquirer had negative net worth of about ₹4 crore at December 2018. The backing funds had partners' capital of about ₹24,336 crore (Cayman VII) and ₹865 crore (Asia).
+- **Size:** At December 2018 the two Blackstone funds held partners' capital of USD 3,487 million (₹24,336 crore) and USD 124 million (₹865 crore); the acquirer's own net worth was negative.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
-| Acquirer, 27 Dec 2017 to 31 Dec 2018 | nil | loss of ₹4.03 crore (USD 0.6 million) | negative ₹4.03 crore (USD 0.6 million) |
-| Blackstone Capital Partners (Cayman) VII L.P., CY2018 | — | net loss ₹898 crore; net increase in partners' capital from… | partners' capital ₹24,336 crore (USD 3,486.9 million) |
-| Blackstone Capital Partners Asia L.P., CY2018 | — | net loss ₹210 crore; net increase in partners' capital from… | partners' capital ₹865 crore (USD 124.0 million) |
+| 27 Dec 2017 to 31 Dec 2018 (Epsilon Bidco) | — | loss of USD 0.6 million (₹4.0 crore) | negative USD 0.6 million (₹4.0 crore) |
+| CY2018 (Blackstone Capital Partners (Cayman) VII) | — | net loss of USD 128.7 million (₹898 crore) | USD 3,486.9 million (₹24,336 crore) partners' capital |
+| CY2017 (Blackstone Capital Partners (Cayman) VII) | — | net loss of USD 34.6 million (₹241 crore) | USD 319.6 million (₹2,230 crore) partners' capital |
+| CY2018 (Blackstone Capital Partners Asia) | — | net loss of USD 30.1 million (₹210 crore) | USD 124.0 million (₹865 crore) partners' capital |
 
-- **Their record:** Not stated. The documents give no earlier acquisitions, packaging experience or other listed companies. The acquirer dates from December 2017, and the two funds began investing in May 2016 and December 2017.
-- **Why they are buying:** To take majority ownership and control of Essel Propack and work with its management and employees to speed up growth in categories such as beauty, cosmetics and pharmaceuticals.
-- **What they plan for the company:** It will continue the existing tubes business and keep public shareholding at 25% or more. It reserves the right to restructure, merge, demerge, delist or sell assets later, and may consider buybacks or special dividends.
-- **Board and management changing with it:** Ashok Goel will leave the board and every role at completion, then provide transition support for five years, for which the company pays him ₹16 crore a year. Blackstone's nominee directors and any CEO or CFO change are not stated.
-- **Stake and price:** 51% from the Ashok Goel Trust at ₹134 a share (up to ₹2,157 crore), plus an open offer for 26% at ₹139.19 (up to ₹1,142 crore) against a 60-day average of ₹113.16. Total holding is capped at 75%.
-- **How it is paid for:** Cash, from capital committed by the two Blackstone funds; backed by a ₹189.2 crore IndusInd Bank guarantee and ₹11.4 crore cash escrow.
-- **Approvals:** Competition clearances in India, China, Austria, Bulgaria, Colombia, Germany, Kenya, Poland and Russia, plus German foreign-investment approval, are obtained. SEBI's observations came on 19 July 2019. The old promoters' reclassification as public is pending.
-- **Concerns the documents disclose:** None against the acquirer: no SEBI bar and no contingent liabilities. The company, not Blackstone, pays Ashok Goel ₹80 crore over five years. The acquirer may later encumber or sell company assets.
-- **What the documents do not say:** Blackstone's packaging track record, other holdings, intended holding period and exit, board nominees, any acquisition debt or share pledge, and the open offer's final acceptance.
-- **In the documents:** “The Acquirer is a part of the Blackstone group.”
+- **Their record:** Not stated beyond basics: the acquirer was formed in December 2017 and has no operating history; the two funds began investing in May 2016 and December 2017. No earlier acquisitions, outcomes or other listed companies are described.
+- **Why they are buying:** To take control of Essel Propack and, working with its management and employees, speed up growth in tube packaging across categories including beauty, cosmetics and pharmaceuticals.
+- **What they plan for the company:** It will continue the existing tube-packaging business, but reserves the right to restructure, merge, demerge, sell assets or delist later, and may propose buybacks or special dividends. Public shareholding will be kept at the 25% minimum if breached.
+- **Board and management changing with it:** Ashok Goel leaves the board and all roles at completion, then gives transition support for five years at ₹16 crore a year, paid by the company. Blackstone's nominee directors and any CEO or CFO change are not stated.
+- **Stake and price:** Up to 51% bought from the Ashok Goel Trust at ₹134 a share (up to ₹2,157 crore), plus a 26% open offer at ₹139.19 (up to ₹1,142 crore) against a 60-day average of ₹113.16; total holding capped at 75%.
+- **How it is paid for:** The two Blackstone funds committed the cash from their own capital; a ₹189 crore IndusInd Bank guarantee and ₹11.4 crore cash escrow back the offer.
+- **Approvals:** Obtained: Competition Commission of India, antitrust clearances in China, Austria, Bulgaria, Colombia, Germany, Kenya, Poland and Russia, German foreign-investment approval. The Goa lease no-objection was waived. Pending: reclassification of the Goel promoters as public.
+- **Concerns the documents disclose:** No SEBI bar or contingent liabilities are reported for the acquirer, a shell with ₹4 crore negative net worth. Blackstone gives no assurance about staying invested and keeps a delisting option.
+- **What the documents do not say:** Blackstone's total size, packaging track record and other portfolio companies; intended holding period and exit; board nominees; any acquisition debt or share pledge; final open-offer acceptances.
+- **In the documents:** “Following the completion of the Offer, the Acquirer intends to work with the management and employees of the Target Company to accelerate the Target Company’s growth across categories including beauty, cosmetics and pharmaceuticals.”
 
 *Leaving:* Ashok Goel family (Ashok Goel Trust), 56.61% → 5.61% — founder family.
 *The company:* Mar 2026: sales ₹4,763 cr (+13.1%), operating margin 20.3%, PAT ₹394 cr (+8.2%), ROCE 18.0%.
@@ -1188,74 +1085,94 @@ For each company above: who the new owner or co-promoter is, who stands behind t
 
 **Incoming owner: IHH Healthcare (via Northern TK Venture)** · ultimately IHH Healthcare Berhad · New controlling owner · completed
 
-- **Control after:** IHH Healthcare Berhad, through Northern TK Venture Pte. Ltd. (sole promoter)
-- **Who they are:** Northern TK Venture Pte. Ltd. is a Singapore private investment-holding company incorporated on 29 May 2017. It is the vehicle through which Malaysia's IHH Healthcare Berhad, a hospital group, holds its Fortis stake; Parkway Pantai Limited is its immediate parent.
-- **Who controls them:** IHH Healthcare Berhad owns it 100% indirectly, through Integrated Healthcare Holdings Limited and then Parkway Pantai Limited, each wholly owned.
+- **Control after:** IHH Healthcare Berhad through Northern TK Venture (sole promoter)
+- **Who they are:** Northern TK Venture Pte. Ltd. is a Singapore private company incorporated on 29 May 2017 whose only stated activity is investment holding. It is an indirect wholly owned subsidiary of IHH Healthcare Berhad, a Malaysian healthcare group listed on Bursa Malaysia.
+- **Who controls them:** Wholly owned by Parkway Pantai Limited, which is wholly owned by Integrated Healthcare Holdings Limited, itself wholly owned by IHH Healthcare Berhad; IHH's own shareholders are not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **Size:** Issued share capital of SGD 1,049,641,340 as at 4 December 2018; revenue, assets and net worth of the acquirer or IHH are not stated.
+- **Size:** Northern TK Venture's issued share capital was SGD 1,049,641,340 as at 4 December 2018; revenue, assets and net worth of the acquirer and of IHH are not stated.
 - **What else they own:** Parkway Pantai Limited; Integrated Healthcare Holdings Limited; Parkway Trust Management Limited; Pantai Hospital Kuala Lumpur
-- **Their record:** Not stated for the acquirer, which was formed only in 2017. Its director Dr Tan See Leng, IHH's Managing Director and CEO since January 2014, has over 27 years of healthcare experience; an IHH subsidiary manages the Singapore-listed Parkway Life REIT.
-- **Why they are buying:** To take a substantial shareholding with voting rights and control of Fortis, and to use the IHH group's operational expertise and financial strength to position the company for future growth and value creation.
-- **What they plan for the company:** No present intention to restructure, sell, lease or encumber material assets of Fortis or its subsidiaries for two years after the open offer, except in the ordinary course; any such move needs shareholder approval. Merger, delisting, name and dividend plans are not stated.
-- **Board and management changing with it:** Fortis's board approved four nominees of the acquirer and IHH as additional directors after the allotment; Dr Tan See Leng is one of them. Any change of CEO, MD or CFO is not stated.
-- **Stake and price:** 31.1% acquired by preferential allotment at ₹170 a share for about ₹4,000 crore; open offer for a further 26% at ₹170, worth up to about ₹3,349 crore. Premium to market is not stated.
-- **How it is paid for:** Paid in cash; 100% of the open-offer consideration was deposited in escrow on 9 November 2018. The source of the funds is not stated.
+- **Their record:** The acquirer itself was formed only in 2017 and has no stated operating record. Its director Dr Tan See Leng, IHH's Managing Director and CEO since January 2014, has over 27 years of healthcare experience. Earlier acquisitions and their outcomes are not stated.
+- **Why they are buying:** To take a substantial shareholding and voting rights together with control of Fortis, and to use the IHH group's operational expertise and financial strength to position Fortis for future growth and value creation for stakeholders.
+- **What they plan for the company:** No present intention to restructure, sell, lease or encumber material assets of Fortis or its subsidiaries for two years after the open offer, except in the ordinary course; any such move would need shareholder approval. Merger, delisting, name and dividend plans are not stated.
+- **Board and management changing with it:** The Fortis board approved four nominees of the acquirer and IHH as additional directors after the allotment; Dr Tan See Leng is one of them. The other names and any change of CEO, MD or CFO are not stated.
+- **Stake and price:** Holds 31.1% through 235,294,117 shares allotted at INR 170 each for about INR 4,000 crore. The open offer is for a further 26.0% at INR 170, up to about INR 3,349 crore. Premium to market is not stated.
+- **How it is paid for:** Paid in cash; 100% of the open offer consideration was deposited in escrow with HSBC on 9 November 2018. The source of the funds is not stated.
 - **Approvals:** Fortis shareholders approved on 13 August 2018, the Competition Commission on 29 October 2018, and both exchanges approved promoter reclassification on 4 June 2019. The open offer awaits further Supreme Court or SEBI directions.
-- **Concerns the documents disclose:** A Supreme Court order of 14 December 2018 directed status quo on the sale of the controlling stake to IHH, stalling the open offer. The acquirer and IHH are not barred by SEBI from dealing in securities.
-- **What the documents do not say:** IHH's revenue, profit, debt and own shareholders; its hospital footprint and past acquisition record; how the purchase was financed; and how or when the court case may be resolved.
+- **Concerns the documents disclose:** On 14 December 2018 the Supreme Court ordered status quo on the sale of the controlling stake to IHH, so the open offer cannot follow its timetable. SEBI has not barred the acquirer or IHH from dealing in securities.
+- **What the documents do not say:** IHH's revenue, profit, net worth and debt, its own controlling shareholders, its hospital network and acquisition history, the source of funds, and how or when the court stay will end.
 - **In the documents:** “The Acquirer and the PACs, with their operational expertise and financial strength, intend to position the Target Company for future growth and creation of value for its stakeholders.”
 
-*Leaving:* Singh family (Malvinder Mohan Singh); Singh family (Shivinder Mohan Singh); Singh family (Malvinder Mohan Singh Trust); Singh family (Fortis Healthcare Holdings Private Limited); Singh family (Malav Holdings Private Ltd); Singh family (RHC Holding Private Limited); Harpal Singh; Abhishek Singh — founder family.
+*Leaving:* Singh family (Malvinder, Shivinder) (Malvinder Mohan Singh); Singh family (Malvinder, Shivinder) (Shivinder Mohan Singh); Singh family (Malvinder, Shivinder) (Malvinder Mohan Singh – Trust); Singh family (Malvinder, Shivinder) (Harpal Singh); Singh family (Malvinder, Shivinder) (Abhishek Singh); Singh family (Malvinder, Shivinder) (Fortis Healthcare Holdings Private Limited); Singh family (Malvinder, Shivinder) (Malav Holdings Private Ltd); Singh family (Malvinder, Shivinder) (RHC Holding Private Limited) — founder family.
 *The company:* Mar 2026: sales ₹9,128 cr (+17.3%), operating margin 22.8%, PAT ₹1,064 cr (+31.5%), ROCE 13.0%.
 *Documents:* 2019-06-04 Updates · 2018-12-17 Updates · 2018-12-17 Public Announcement-Open Offer · +5 more · [full detail](companies/FORTIS.md)
 
 ### OLECTRA — Olectra Greentech Ltd.
 
-**Incoming owner: MEIL Holdings (Megha Engineering group)** · ultimately P. P. Reddy and P. V. Krishna Reddy · New controlling owner · completed
+**Incoming owner: MEIL Holdings (Megha Engineering group)** · ultimately P. Pitchi Reddy and P.V. Krishna Reddy · New controlling owner · completed
 
-- **Control after:** MEIL Holdings Limited (Megha Engineering & Infrastructures, MEIL group), sole
-- **Who they are:** MEIL Holdings is an unlisted Hyderabad investment holding company, incorporated in 2009, with no operating income of its own. Its parent, Megha Engineering & Infrastructures, is an unlisted contractor building irrigation, water, power, hydrocarbon and transport projects.
-- **Who controls them:** Megha Engineering & Infrastructures owns 100%; Megha is held 50.99% by Pitchi Reddy Pamireddy and 48.98% by Venkatakrishna Reddy Puritipati.
+- **Control after:** MEIL Holdings (Megha Engineering & Infrastructures group), sole
+- **Who they are:** MEIL Holdings is an unlisted investment holding company set up in Hyderabad in 2009. It is wholly owned by Megha Engineering & Infrastructures, an unlisted infrastructure contractor. Megha builds irrigation, water, power transmission, hydrocarbon, transport and building projects.
+- **Who controls them:** Megha Engineering owns 100% of MEIL Holdings. Megha is controlled by P. Pitchi Reddy (50.99%) and P.V. Krishna Reddy (48.98%).
 - **Kind of owner:** strategic buyer from another industry
-- **Size:** Parent Megha Engineering: total revenue about ₹18,729 crore, profit about ₹3,015 crore, net worth about ₹8,802 crore in FY2018. MEIL Holdings' paid-up capital is ₹163.65 crore.
+- **Size:** Megha (FY2018, limited review): revenue ₹18,729 crore, profit ₹3,015 crore, net worth about ₹8,802 crore. MEIL Holdings itself is a small holding company with ₹163.65 crore of paid-up capital.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
-| FY2018 (parent Megha Engineering, limited review) | ₹18,729 crore | ₹3,015 crore | ₹8,802 crore |
-| FY2017 (parent Megha Engineering) | ₹14,070 crore | ₹1,730 crore | ₹5,833 crore |
-| FY2016 (parent Megha Engineering) | ₹7,658 crore | ₹1,101 crore | ₹3,897 crore |
-| FY2015 (parent Megha Engineering) | ₹5,778 crore | ₹679 crore | ₹2,628 crore |
-| FY2018 (MEIL Holdings standalone, limited review) | — | loss of ₹0.36 crore | about ₹273 crore (source table is garbled) |
+| FY2015 (MEIL Holdings, consolidated) | ₹319.4 crore | ₹14.8 crore | — |
+| FY2016 (MEIL Holdings) | ₹5.2 crore | ₹5.1 crore | — |
+| FY2017 (MEIL Holdings) | ₹5.1 crore | ₹4.3 crore | — |
+| FY2018 (MEIL Holdings, limited review) | nil | loss of ₹0.36 crore | — |
+| FY2017 (Megha, parent) | ₹14,070 crore | ₹1,730 crore | ₹5,833 crore |
 
-- **Their record:** Megha was incorporated in 2006 and its founder chairman has 40 years of experience in engineering projects such as fabrication, irrigation and water supply. Neither Megha nor MEIL Holdings is listed. Earlier acquisitions, and any experience in electric vehicles or insulators, are not stated.
-- **Why they are buying:** To take a substantial shareholding and control of Olectra, and to expand its existing business by adding capacity and market reach under their own management.
-- **What they plan for the company:** Expand the existing business. No plan to sell material assets for two years outside the ordinary course or restructuring, and no adverse effect on employees or locations. Delisting, merger, name and dividend plans are not stated.
-- **Board and management changing with it:** No board change was proposed during the offer, but the acquirer reserved the right to nominate directors afterwards. None of its directors sat on Olectra's board. Any change of MD, CEO or CFO is not stated.
-- **Stake and price:** 50.01% of fully diluted capital for ₹724.07 crore: 1 crore shares from Trinity at ₹100, plus 2.65 crore new shares and 91 lakh warrants at ₹175.30. The open offer at ₹175.30 (60-day average ₹162.91) drew one share.
-- **How it is paid for:** Paid in cash; the acquirer and parent confirmed adequate resources, backed by a ₹4.5 crore cash escrow and a ₹103.90 crore YES Bank guarantee. Source of funds not stated.
-- **Approvals:** Olectra's shareholders approved the preferential issue on 10 September 2018 and SEBI gave its observations on 7 December 2018. No other statutory approval was needed. Reclassifying Trinity as public still needs shareholder approval.
-- **Concerns the documents disclose:** None against the acquirer or Megha; neither is barred by SEBI. SEBI flagged old takeover-rule breaches by the seller Trinity, which deposited ₹88.19 crore pending SEBI clearance; its Supreme Court appeal is pending.
-- **What the documents do not say:** Where the ₹724 crore came from, Megha's debt and order book, its other group companies, any electric-vehicle experience, who will run Olectra, and when the warrants convert.
-- **In the documents:** “Acquirer is engaged in the business to invest, acquire, hold, underwrite, sell/dispose of or otherwise deal in shares, stocks, debentures, debenture stocks, bonds, other securities etc.”
+- **Their record:** Megha was set up in 2006. Its founder chairman, P. Pitchi Reddy, has 40 years of experience in engineering projects. Neither company is listed. The documents describe no earlier acquisitions and no electric-vehicle or insulator experience.
+- **Why they are buying:** They want a large stake and control of Olectra so they can manage it directly. They plan to grow its business by adding capacity and selling into more of the market.
+- **What they plan for the company:** Grow capacity and market reach. Sell no material assets for two years, except in the ordinary course or a restructuring. No harm to staff or business locations. Cut their holding if public float falls below 25%. Nothing said on merger, delisting, name or dividends.
+- **Board and management changing with it:** No board change was proposed while the offer was open. MEIL may nominate directors afterwards. No change of CEO, MD or CFO is stated. None of MEIL's directors sat on Olectra's board.
+- **Stake and price:** MEIL ends with 50.01% (4.56 crore shares including 91 lakh warrants). It paid ₹100 a share for 1 crore of Trinity's shares and ₹175.30 a share for new shares and warrants, ₹724 crore in total. The offer price was 7.6% above the 60-day average of ₹162.91.
+- **How it is paid for:** Cash. Escrow held ₹4.5 crore in cash plus a ₹103.9 crore YES Bank guarantee, and an accountant certified that funds were adequate. Where the ₹724 crore comes from is not stated.
+- **Approvals:** Shareholders approved the preferential issue on 10 September 2018, and the shares were allotted on 10 October 2018. SEBI gave its comments on 7 December 2018. No statutory approvals were needed. Shareholders still had to approve reclassifying Trinity as a public shareholder.
+- **Concerns the documents disclose:** None about the acquirer: neither MEIL nor Megha is barred by SEBI. SEBI flagged old takeover-rule breaches by the seller, Trinity, which deposited ₹88.19 crore in escrow. Trinity's 2008 offer-price case is still before the Supreme Court.
+- **What the documents do not say:** Megha's debt, pledges and related-party dealings with Olectra. Its plans for buses, orders or new capital. Its experience running a listed or manufacturing company. Who will manage Olectra. The warrant conversion schedule.
+- **In the documents:** “They propose to expand the existing business activities of the Target Company by increasing capacity & market penetration through exercising effective management over it.”
 
-*Leaving:* Trinity Infraventures Limited, 25.42% → 14.45%; Other members of promoter/promoter group, 0.63% → 0.63% — corporate parent.
+*Leaving:* Trinity Infraventures, 25.42% → 14.45%; Other members of the promoter and promoter group, 0.63% → 0.63% — corporate parent.
 *The company:* Mar 2026: sales ₹2,312 cr (+28.3%), operating margin 14.3%, PAT ₹180 cr (+29.5%), ROCE 21.0%.
 *Documents:* 2019-01-17 Open Offer · [2019-01-01 Open Offer](https://www.sebi.gov.in/sebi_data/commondocs/jan-2019/Olectra%20Greentech%20Limited%20-%20Post%20Offer%20Public%20Announcement_p.pdf) · 2018-12-27 Open Offer · +8 more · [full detail](companies/OLECTRA.md)
 
 ### RECLTD — REC Ltd.
 
-**Incoming owner: PFC** · New controlling owner · in progress
+**Incoming owner: Power Finance Corporation Limited (PFC)** · New controlling owner · completed
 
-- **Control after:** PFC, if the reported acquisition completes; not confirmed in the documents
-- **Who they are:** The documents name PFC only as the reported acquirer of REC in a news item; they do not describe its business or standing. The acquisition itself is unconfirmed because REC's reply to the exchange was not read.
+- **Control after:** Power Finance Corporation Limited (sole, 52.63%)
+- **Who they are:** Power Finance Corporation Limited bought the Government of India's whole 52.63% stake in REC Limited and became its majority owner and only promoter. The documents do not describe PFC's business or standing.
 - **Kind of owner:** strategic buyer
-- **Why they are buying:** Not stated. The documents only refer to a news report that PFC would acquire REC; no rationale is given.
-- **Stake and price:** Not stated. The stake, price per share and deal value are not given; the news item said PFC would not make an open offer to REC's minority shareholders after the acquisition.
-- **Concerns the documents disclose:** The exchange sought clarification on 2018-12-11 about a news report that minority shareholders would get no open offer; REC replied on 2018-12-12, but the reply was not read.
-- **What the documents do not say:** Whether the deal is confirmed, the stake and price, PFC's finances and ownership, funding, approvals, its plans for REC, and why no open offer would be made.
-- **In the documents:** “The Exchange had sought clarification from the Company with respect to news item captioned- "PFC not to make open offer to RECs minority shareholders after acquisition".”
+- **Why they are buying:** not stated. The documents only say that the Government of India sold its entire 52.63% stake in REC to PFC under a share purchase agreement.
+- **What they plan for the company:** not stated. A December 2018 news report, which the exchange asked REC to clarify, said PFC would not make an open offer to REC's minority shareholders. REC's reply was not read.
+- **Board and management changing with it:** Director changes were filed on 6 and 7 March, 20 June and 5 September 2019, but the summaries do not link them to the ownership change.
+- **Stake and price:** PFC disclosed in March 2019 that it bought 103,93,99,343 REC shares, a 52.63% stake, from the Government of India. The price per share, premium and total deal value are not stated.
+- **Concerns the documents disclose:** In December 2018 the exchange asked REC to clarify a news report that PFC would not make an open offer to minority shareholders. The documents do not include REC's answer.
+- **What the documents do not say:** PFC's business, financials and who owns it; the price and how it was paid for; whether an open offer was required or exempted; and PFC's plans for REC, including a possible merger.
+- **In the documents:** “PFC not to make open offer to RECs minority shareholders after acquisition”
 
-*Nobody is leaving as promoter.*
+The incoming owner is itself in the universe (PFC) — its last three years:
+
+| | Mar 2024 | Mar 2025 | Mar 2026 |
+|---|---:|---:|---:|
+| Revenue (₹ cr) | 91,508 | 107,106 | 115,444 |
+| Revenue growth (%) | 18.0 | 17.0 | 7.8 |
+| Financing profit (₹ cr) | 33,573 | 38,603 | 42,848 |
+| Financing profit margin (%) | 36.7 | 36.0 | 37.1 |
+| PAT (₹ cr) | 26,461 | 30,514 | 33,625 |
+| PAT growth (%) | 24.9 | 15.3 | 10.2 |
+| PAT margin (%) | 28.9 | 28.5 | 29.1 |
+| EPS (₹) | 59.9 | 69.7 | 78.5 |
+| Cash from operations (₹ cr) | -97,820 | -92,269 | -4,504 |
+| Free cash flow (₹ cr) | -98,143 | -93,110 | -4,841 |
+| ROE (%) | 26.2 | 25.9 | 25.3 |
+
+- **Other companies in the universe where the exchange shows them disclosing a stake:** VEDL (61.95% after, 2024-06-24)
+
+*Leaving:* Government of India (President of India), 52.63% → 0% — government.
 *The company:* Mar 2026: revenue ₹59,584 cr (+5.7%), PAT ₹16,308 cr (+2.7%), ROE 19.2%.
 *Documents:* 2018-12-12 Reply to Clarification Sought · 2018-12-11 News Clarification · [full detail](companies/RECLTD.md)
 
@@ -1264,28 +1181,28 @@ For each company above: who the new owner or co-promoter is, who stands behind t
 **Incoming co-promoter: Life Insurance Corporation of India (LIC)** · ultimately Government of India · New co-promoter beside the existing one · completed
 
 - **Beside them, staying as promoter:** Government of India (President of India), 79.5% → 46.46%
-- **Control after:** Life Insurance Corporation of India (51%); Government of India remains a large shareholder
-- **Who they are:** India's state-owned life insurer, a statutory corporation set up under the Life Insurance Corporation Act, 1956 and registered with the insurance regulator. It is unlisted, belongs to no group, and held ₹27.9 lakh crore of policyholders' funds at March 2018.
-- **Who controls them:** The Central Government of India owns it wholly (100%) and provided its entire ₹100 crore paid-up capital.
-- **Kind of owner:** government
-- **Size:** FY2018 total income of ₹5,23,611 crore on the policyholders' account; policyholders' funds ₹27,90,916 crore and shareholders' funds ₹650 crore at March 2018.
+- **Control after:** LIC with 51%; Government of India remains a large non-controlling holder
+- **Who they are:** LIC is a statutory corporation set up in 1956 under the Life Insurance Corporation Act to sell life insurance. It is registered with the insurance regulator IRDA, its shares are not listed, and it says it belongs to no group. It already held 14.90% of IDBI Bank as a public shareholder.
+- **Who controls them:** The Central Government owns all of LIC and provided its entire paid-up capital of ₹100 crore.
+- **Kind of owner:** strategic buyer from another industry
+- **Size:** In FY2018 LIC's policyholders' account had total income of ₹5,23,611 crore. Policyholders' funds were ₹27,90,916 crore, and shareholders' funds were only ₹650 crore.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
-| FY2018 | ₹5,23,611.11 crore (total income, policyholders' account) | net income not applicable; valuation surplus ₹48,436.45… | ₹650.37 crore (shareholders' funds) |
-| FY2017 | ₹4,92,626.60 crore (total income, policyholders' account) | net income not applicable; valuation surplus ₹44,006.67… | ₹606.45 crore (shareholders' funds) |
-| FY2016 | ₹4,24,186.68 crore (total income, policyholders' account) | net income not applicable; valuation surplus ₹49,939.38… | ₹582.94 crore (shareholders' funds) |
+| FY2016 | ₹4,24,187 crore (total income, policyholders' account) | ₹49,939 crore valuation surplus (LIC reports no net profit) | ₹583 crore shareholders' funds |
+| FY2017 | ₹4,92,627 crore (total income, policyholders' account) | ₹44,007 crore valuation surplus (LIC reports no net profit) | ₹606 crore shareholders' funds |
+| FY2018 | ₹5,23,611 crore (total income, policyholders' account) | ₹48,436 crore valuation surplus (LIC reports no net profit) | ₹650 crore shareholders' funds |
+| Q1 FY2019 (to June 2018, unaudited) | ₹1,13,876 crore (total income, policyholders' account) | not stated (surplus is assessed at year end) | ₹652 crore shareholders' funds |
 
-- **What else they own:** IDBI Trusteeship Services Limited (29.84% stake)
-- **Their record:** Life insurer since its establishment under the 1956 Act. It has been an IDBI Bank shareholder since at least 2010, holding 7–15% before this deal. Earlier acquisitions and other listed companies it runs are not stated.
-- **Why they are buying:** To become a financial conglomerate offering all financial services under one umbrella, sell insurance through IDBI's branches, cut distribution and customer-acquisition costs, cross-sell, and deepen financial inclusion. IDBI's independent directors add that the stressed bank would benefit.
-- **What they plan for the company:** No sale of material assets for two years outside ordinary business; IDBI's mutual fund business may need restructuring; public shareholding (2.54% after the offer) must be raised to the minimum. Merger, delisting, name change and dividend are not stated.
-- **Board and management changing with it:** LIC's chairman becomes ex-officio non-executive chairman; LIC nominates the managing director & CEO, two deputy managing directors and one nominee director, effective after the offer period. No names given. Rakesh Sharma became MD & CEO on 10 October 2018.
-- **Stake and price:** 51% (394.55 crore shares). Preferential shares at ₹61.73 and ₹60.73, about ₹21,600 crore in all; open offer at ₹61.73, about 7% above the ₹57.66 sixty-day average, drew only 5.67 crore shares (₹350 crore).
-- **How it is paid for:** Cash from LIC's own financial resources; open offer secured by ₹126 crore escrow cash and a ₹1,335 crore HDFC Bank guarantee. Borrowing or pledge not stated.
-- **Approvals:** Obtained: insurance regulator (4 July 2018, with conditions), Government no-objection (6 August), IDBI shareholders (7 November), RBI (2 November, with conditions), Competition Commission (22 November), SEBI observations (7 December). None stated as pending.
-- **Concerns the documents disclose:** Three SEBI shareholding-disclosure lapses (2010, 2016, 2018) may attract liability. The officers' association writ was dismissed; an Allahabad writ and a Raipur suit were pending in December 2018. Public float fell to 2.54%.
-- **What the documents do not say:** The conditions attached by the insurance regulator and RBI, whether LIC must later reduce its stake, its solvency and capacity to fund further capital, and its nominees' names.
+- **Their record:** LIC has been in life insurance since 1956. It has held IDBI shares since at least 2010, when it owned 13.94%, and a 2016 allotment took it to 14.50%. The documents describe no earlier takeovers and no other listed companies it controls.
+- **Why they are buying:** LIC wants to become a financial conglomerate that offers every kind of financial product under one roof. It expects lower distribution and customer-acquisition costs, more cross-selling, wider financial inclusion and insurance sales through IDBI's branches.
+- **What they plan for the company:** LIC says it will not sell material IDBI assets for two years outside normal business. IDBI's mutual fund business may need restructuring, and public shareholding must be restored to the legal minimum. No merger, delisting or name change is stated.
+- **Board and management changing with it:** IDBI's articles were changed so that LIC's chairman becomes IDBI's non-executive chairman. LIC will also nominate the MD & CEO, two deputy MDs and one nominee director after the offer. Names are not stated.
+- **Stake and price:** LIC now holds 51% (394.6 crore shares). Open-offer price was ₹61.73, 7% above the 60-day average of ₹57.66; preferential shares cost ₹60.73. By our arithmetic the total is about ₹22,000 crore, including ₹14,500 crore of preferential shares.
+- **How it is paid for:** LIC paid in cash from its own resources. A ₹126 crore escrow deposit and a ₹1,335 crore HDFC Bank guarantee backed the offer. No debt or pledge is mentioned.
+- **Approvals:** Obtained: IRDA (July 2018, with conditions), Finance Ministry no-objection (August 2018), LIC board (September 2018), RBI (November 2018, with conditions), CCI (November 2018), IDBI shareholders (November 2018) and SEBI observations (December 2018). None are stated as pending.
+- **Concerns the documents disclose:** LIC may face SEBI action over three stake disclosures for 2010, 2016 and 2018 that it missed or got wrong. A suit in Raipur and a writ petition in Allahabad were pending. IDBI's public float falls below the legal minimum.
+- **What the documents do not say:** LIC's solvency, any conflict between policyholder money and bank losses, plans for further capital or a later stake cut, the conditions set by RBI and IRDA, and nominee names.
 - **In the documents:** “The Acquirer is wholly owned by the Central Government.”
 
 The incoming owner is itself in the universe (LICI) — its last three years:
@@ -1311,18 +1228,52 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 
 *Nobody is leaving as promoter.*
 *The company:* Mar 2026: revenue ₹29,020 cr (+0.4%), PAT ₹9,237 cr (+20.7%), ROE 13.5%.
-*Documents:* 2019-01-28 Open Offer · 2019-01-01 Open Offer · [2019-01-01 Open Offer](https://www.sebi.gov.in/sebi_data/commondocs/jan-2019/IDBI%20BANK%20LIMITED%20Post%20Offer%20Advertisement_p.pdf) · +15 more · [full detail](companies/IDBI.md)
+*Documents:* 2019-10-24 Allotment of Securities · 2019-01-28 Open Offer · 2019-01-01 Open Offer · +17 more · [full detail](companies/IDBI.md)
+
+### LINDEINDIA — Linde India Ltd.
+
+**Incoming co-promoter: Linde plc** · ultimately Linde plc; its shareholders not stated · New co-promoter beside the existing one · completed
+
+- **Beside them, staying as promoter:** Linde plc (The BOC Group Limited), 75% → 75.03%
+- **Control after:** Linde plc (merged Linde AG and Praxair), through The BOC Group Limited
+- **Who they are:** Linde plc is an Irish holding company set up in April 2017 to combine Linde AG and Praxair, two leading industrial gas companies. Its shares trade in New York and Frankfurt. It aims to be the global leader in industrial gases.
+- **Who controls them:** Linde plc is the top parent and no controlling shareholder is named. Its shareholders are former Linde AG and Praxair holders. Before the merger, nobody held over 10% of Praxair.
+- **Kind of owner:** strategic buyer in the same industry
+- **Size:** Linde plc's combined size is not stated. Praxair, which funded the offer, had 2017 sales of US$11.4 billion, net income of US$1.25 billion and equity of US$6.0 billion.
+
+| The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
+|---|---:|---:|---:|
+| FY2015 (Praxair, Inc., not Linde plc) | US$10,776 mn (₹79,505 crore) | US$1,547 mn (₹11,414 crore) | US$4,389 mn (₹32,382 crore) |
+| FY2016 (Praxair, Inc.) | US$10,534 mn (₹77,720 crore) | US$1,500 mn (₹11,067 crore) | US$5,021 mn (₹37,045 crore) |
+| FY2017 (Praxair, Inc.) | US$11,437 mn (₹84,382 crore) | US$1,247 mn (₹9,200 crore) | US$6,018 mn (₹44,401 crore) |
+| H1 2018 (Praxair, Inc.) | US$6,060 mn (₹44,711 crore) | US$942 mn (₹6,950 crore) | US$6,027 mn (₹44,467 crore) |
+
+- **What else they own:** Praxair, Inc. (100%); Linde AG (about 92%); Linde UK Holdings Limited; The BOC Group Limited; Linde Holdings Netherlands B.V.; Zamalight Holdco LLC
+- **Their record:** Linde plc is new, but its two halves are old. Praxair was founded in 1907 and listed in 1992. Linde AG dates from 1879. The Linde group bought this company, then BOC India, in September 2006. Linde India is the only listed Indian company named.
+- **Why they are buying:** Control of Linde India came with the global merger of Linde AG and Praxair. The stated aim was to combine Linde's technology with Praxair's efficient operations and create a global leader with a more balanced portfolio. Linde India itself was not a target.
+- **What they plan for the company:** The owner wanted full ownership and a delisting, but rejected the ₹2,025 price that public bids produced. It may restructure or merge the company later. Competition rules force sales of the Bellary plant, the Bellary Oxygen joint venture stake and two cylinder-filling stations. No other asset sales are planned for two years.
+- **Board and management changing with it:** The documents name no new directors and no change of managing director or CFO. The existing BOC nominees, Sanjiv Lamba (chairman) and Desiree Co Bacher, remain, with Moloy Banerjee as managing director. The owner may reshape the board.
+- **Stake and price:** The stake rose from 75.00% to 75.03% after only 25,276 shares were tendered, for about ₹1.21 crore. The offer price was ₹478.40, raised from ₹328.21 on SEBI's direction. The maximum offer size was ₹1,020 crore. No premium to market is stated.
+- **How it is paid for:** The offer was paid from Praxair's own cash: US$103 million in liquid investments. It was backed by a ₹10.2 crore cash escrow and a ₹166.8 crore Bank of America guarantee.
+- **Approvals:** India's competition regulator (CCI) cleared the merger on 6 September 2018, with divestments required. All statutory approvals for the offer were obtained. SEBI gave its observations on 14 August 2019. Shareholders and both exchanges approved the delisting, which then failed.
+- **Concerns the documents disclose:** SEBI rejected the owner's valuation and appointed its own valuer, whose fair price was 36% higher. The CCI ordered asset sales. Linde AG and Praxair had to stay separate until US divestitures finished. No SEBI trading bans are disclosed.
+- **What the documents do not say:** Missing items: Linde plc's combined revenue and debt, its India strategy, royalty and related-party terms, dividend policy, any overlap with Praxair's Indian business, and how the 0.03% stake above the 75% cap will be sold.
+- **In the documents:** “The key rationale of the Global Transaction is to bring together two leading companies in the global industrial gases industry, leveraging the proven strengths of each.”
+
+*Nobody is leaving as promoter.*
+*The company:* Mar 2026: sales ₹2,485 cr (-10.3%), operating margin 30.8%, PAT ₹455 cr (+4.8%), ROE 10.7%.
+*Documents:* 2019-10-10 Post Offer Public Announcement · [2019-10-01 Open Offer](https://www.sebi.gov.in/sebi_data/commondocs/oct-2019/Linde%20India%20Limited%20-%20Post%20Offer%20Ad_p.pdf) · [2019-09-01 Open Offer](https://www.sebi.gov.in/sebi_data/commondocs/sep-2019/Linde%20India%20Limited%20-%20Pre-Offer%20Ad_p.pdf) · +16 more · [full detail](companies/LINDEINDIA.md)
 
 ### ATGL — Adani Total Gas Ltd.
 
-**Incoming co-promoter: Total Holdings SAS (TOTAL group)** · ultimately TOTAL S.A., listed French energy group · New co-promoter beside the existing one · in progress
+**Incoming co-promoter: Total Holdings SAS (TOTAL group)** · ultimately TOTAL S.A., France (listed) · New co-promoter beside the existing one · in progress
 
-- **Beside them, staying as promoter:** Adani family (Adani Group) (S. B. Adani Family Trust and other Adani promoter entities), 73.99% → 37.4%
-- **Control after:** The Adani family and TOTAL jointly
-- **Who they are:** An unlisted French holding company, registered in 1955 and formerly called Elf Aquitaine, engaged in exploring for, processing and marketing hydrocarbons and mining products, plus some chemicals-related activities. It belongs to the TOTAL group, whose parent is listed in Paris, Brussels, London and New York.
-- **Who controls them:** TOTAL S.A., a listed French company, owns 100% of Total Holdings SAS directly; who owns TOTAL S.A. is not stated.
+- **Beside them, staying as promoter:** Adani family (Adani promoter group), 73.99% → 37.4%
+- **Control after:** the Adani family and TOTAL jointly
+- **Who they are:** Total Holdings SAS, formerly Elf Aquitaine, is an unlisted French holding company registered in 1955. It works in exploring, processing and marketing hydrocarbons and mining products, plus some chemicals. It belongs to the TOTAL group, an oil, gas, renewables, refining and fuel-marketing major.
+- **Who controls them:** TOTAL S.A. owns 100% directly; TOTAL S.A. is listed in Paris, Brussels, London and New York. Its own shareholders are not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **Size:** At 30 June 2019 the acquirer's own net worth was EUR 40,689 million (about ₹3.18 lakh crore); 2018 revenue was EUR 4,914 million and net income EUR 4,167 million.
+- **Size:** Net worth of EUR 42,895 million (about ₹3,35,620 crore) at 31 December 2018; 2018 revenue EUR 4,914 million and net income EUR 4,167 million, for the acquirer itself.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
@@ -1331,15 +1282,15 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 | CY2017 | EUR 7,409 million (about ₹57,970 crore) | EUR 5,254 million (about ₹41,108 crore) | EUR 42,079 million (about ₹3,29,235 crore) |
 | CY2016 | EUR 12,211 million (about ₹95,541 crore) | EUR 10,373 million (about ₹81,161 crore) | EUR 41,917 million (about ₹3,27,967 crore) |
 
-- **Their record:** Not stated beyond the basics: the acquirer was registered in 1955 and the TOTAL group operates four segments — exploration and production; integrated gas, renewables and power; refining and chemicals; marketing and services. Earlier acquisitions and their outcomes are not described.
-- **Why they are buying:** TOTAL sees India as one of the fastest-growing natural gas markets and calls the deal an investment opportunity that fits its strategy of building low-carbon businesses and integrating across the gas chain from production to the end customer.
-- **What they plan for the company:** The partners will develop a retail fuel distribution business inside the company, alongside its CNG stations, with the plan to be drawn up after closing. No current intention to sell or encumber assets outside the ordinary course. Delisting, merger and name change: not stated.
-- **Board and management changing with it:** Total may nominate one director when the open offer closes and two while it holds at least 26% (one between 15% and 26%); nobody has been named yet. Any change of CEO, MD or CFO is not stated.
-- **Stake and price:** Total will hold exactly 37.4% (41.13 crore shares) through an open offer for up to 25.2% plus a promoter share purchase, at ₹149.63 a share against a 60-day average of ₹148.52; up to about ₹6,155 crore in all.
-- **How it is paid for:** Cash from foreign funds; about ₹41.47 crore is deposited in escrow and Citibank has given a bank guarantee of about ₹489.70 crore. No debt or pledge is mentioned.
-- **Approvals:** Competition Commission of India approval is the only statutory approval required and is still pending. Consents from the company's and Indian Oil Adani Gas's lenders and a tax clearance for resident sellers are also conditions.
-- **Concerns the documents disclose:** None stated about the acquirer: it is not barred by SEBI and not a wilful defaulter. The offer can be withdrawn if competition approval is refused, and the promoter purchase price is still to be agreed.
-- **What the documents do not say:** TOTAL S.A.'s own group revenue, profit and market value; its existing Indian businesses and other ventures with Adani; its track record in city gas; the directors it will nominate; the Perpetual Loan Agreement terms.
+- **Their record:** Registered in France since 1955 and part of a group spanning exploration and production, integrated gas, renewables and power, refining and chemicals, and marketing. Other joint ventures with the Adani promoters are referred to but not named. Earlier acquisitions and their outcomes are not stated.
+- **Why they are buying:** TOTAL sees India as one of the fastest-growing natural gas markets. The stake fits its strategy of building low-carbon businesses and integrating along the gas chain from production to the end customer, and of supplying more gas to India.
+- **What they plan for the company:** Develop a retail fuel distribution business inside Adani Gas alongside its CNG stations, with no competing Adani-Total venture. No current intention to sell or encumber company assets outside ordinary business. Delisting, merger, name change and dividend policy are not stated.
+- **Board and management changing with it:** Total may nominate one director when the open offer closes, then two directors while it holds at least 26% (one between 15% and 26%); the Adani side gets the same. No nominee is identified yet. Changes of CEO, MD or CFO are not stated.
+- **Stake and price:** Total will hold exactly 37.4% (41.13 crore shares) through an open offer for up to 25.2% and a promoter purchase for the balance, at ₹149.63 a share against a 60-day average of ₹148.52. Value up to about ₹6,155 crore.
+- **How it is paid for:** Paid in cash from foreign funds; ₹41.47 crore cash is in escrow plus a Citibank guarantee of ₹489.70 crore. Any borrowing is not stated.
+- **Approvals:** Competition Commission of India approval is the one statutory approval required and is pending. Also needed: lender consents for Adani Gas and Indian Oil Adani Gas, and tax clearance for the resident sellers. SEBI comments on the draft offer letter are awaited.
+- **Concerns the documents disclose:** None stated against the acquirer: it is not barred by SEBI and not a wilful defaulter. Total can withdraw the offer if competition approval is refused, and gives no assurance about later investment or divestment decisions.
+- **What the documents do not say:** TOTAL S.A.'s group-level revenue and profit, its existing Indian businesses and joint ventures with Adani, its past acquisition record, the final negotiated promoter price, and who will run the company.
 - **In the documents:** “The Acquirer is a 100% direct subsidiary of TOTAL S.A., a listed company incorporated under the laws of the Republic of France and is part of the TOTAL group.”
 - **Other companies in the universe where the exchange shows them disclosing a stake:** SHRIRAMFIN (0.06% after, 2023-02-08)
 
@@ -1351,7 +1302,7 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
-- **Leaving as promoter:** Unnamed promoter group members
+- **Leaving as promoter:** nobody
 - **Staying as promoter:** nobody
 - **Control after:** not stated
 
@@ -1369,24 +1320,24 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 *The company:* Mar 2026: sales ₹4,667 cr (+14.9%), operating margin 9.4%, PAT ₹252 cr (+2.9%), ROE 18.4%.
 *Documents:* 2018-12-06 Updates · 2018-12-05 Updates · [full detail](companies/GABRIEL.md)
 
-### GOKEX — Gokaldas Exports Ltd.
+### NAM-INDIA — Nippon Life India Asset Management Ltd.
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
-- **Leaving as promoter:** Blackstone
-- **Staying as promoter:** nobody
-- **Control after:** not stated; no other promoter is named in the documents
+- **Leaving as promoter:** Anil Ambani Reliance Group (Reliance Capital Limited), was 42.88%
+- **Staying as promoter:** Nippon Life Insurance, 42.88% → 75%
+- **Control after:** Nippon Life Insurance Company (sole), holding 75%
 
-*The company:* Mar 2026: sales ₹3,988 cr (+3.2%), operating margin 8.9%, PAT ₹100 cr (-37.1%), ROCE 8.0%.
-*Documents:* 2018-11-05 Updates · [full detail](companies/GOKEX.md)
+*The company:* Mar 2026: sales ₹2,924 cr (+16.1%), operating margin 68.7%, PAT ₹1,529 cr (+18.9%), ROCE 44.0%.
+*Documents:* 2019-08-28 Post Offer Public Announcement · 2019-08-27 Updates · 2019-07-22 Open Offer · +9 more · [full detail](companies/NAM-INDIA.md)
 
 ### NAVINFLUOR — Navin Fluorine International Ltd.
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
-- **Control after:** not stated
+- **Staying as promoter:** Promoter
+- **Control after:** not stated; a promoter with PAC still filed disclosures in April 2019
 
 *The company:* Mar 2026: sales ₹3,314 cr (+41.1%), operating margin 32.6%, PAT ₹664 cr (+129.8%), ROCE 21.0%.
 *Documents:* 2019-02-08 Updates · [full detail](companies/NAVINFLUOR.md)
@@ -1397,7 +1348,7 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 
 - **Leaving as promoter:** Harrow Investment Holding Limited
 - **Staying as promoter:** nobody
-- **Control after:** not stated
+- **Control after:** not stated; Harrow Investment Holding Limited reclassified as public
 
 *The company:* Mar 2026: sales ₹119,162 cr (+20.0%), operating margin 2.0%, PAT ₹1,284 cr (-29.5%), ROCE 18.0%.
 *Documents:* 2019-09-20 Updates · 2019-08-02 Updates · [full detail](companies/REDINGTON.md)
@@ -1413,24 +1364,13 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 *The company:* Mar 2026: sales ₹2,277 cr (+0.8%), operating margin 15.9%, PAT ₹204 cr (+29.1%), ROE 13.6%.
 *Documents:* 2019-03-27 Updates · [full detail](companies/REFEX.md)
 
-### SONATSOFTW — Sonata Software Ltd.
-
-**No new owner arrives** · A promoter leaves; no new one arrives
-
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
-- **Control after:** not stated
-
-*The company:* Mar 2026: sales ₹10,701 cr (+5.4%), operating margin 6.9%, PAT ₹464 cr (+9.2%), ROCE 31.0%.
-*Documents:* 2018-10-22 Updates · [full detail](companies/SONATSOFTW.md)
-
 ### GESHIP — Great Eastern Shipping Co. Ltd.
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** Certain members of the promoter group
-- **Staying as promoter:** Remaining promoters and promoter group, 30.07%
-- **Control after:** The remaining promoter and promoter group; no new controller shown
+- **Staying as promoter:** Remaining promoter group
+- **Control after:** Remaining promoter group (members not named), once the reclassification is approved
 
 *The company:* Mar 2026: sales ₹5,409 cr (+1.6%), operating margin 58.2%, PAT ₹2,943 cr (+25.6%), ROCE 16.0%.
 *Documents:* 2019-09-03 Updates · 2019-05-07 Outcome of Board Meeting · 2019-04-24 Updates · [full detail](companies/GESHIP.md)
@@ -1440,52 +1380,30 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Promoter and promoter group
 - **Control after:** not stated
 
 *The company:* Mar 2026: revenue ₹11,074 cr (+14.4%), PAT ₹2,510 cr (+29.2%), ROE 17.8%.
 *Documents:* 2018-12-19 Updates · [full detail](companies/KARURVYSYA.md)
-
-### KPITTECH — KPIT Technologies Ltd.
-
-**No new owner arrives** · A promoter leaves; no new one arrives
-
-- **Leaving as promoter:** National Engineering Industries, 26.61% → 3% (kept, now as a public shareholder); Central India Industries, 1.89% → 3% (kept, now as a public shareholder)
-- **Staying as promoter:** Shashishekhar Pandit and Kishor Patil (KPIT Promoter Group), 13.1% → 38.6%
-- **Control after:** KPIT founder promoters (Pandit, Patil, Proficient Finstock); Sellers keep 3.00% with limited rights
-
-*The company:* Mar 2026: sales ₹5,842 cr (+19.9%), operating margin 21.1%, PAT ₹840 cr (+40.2%), ROE 23.7%.
-*Documents:* [2019-08-01 Open Offer](https://www.sebi.gov.in/sebi_data/commondocs/aug-2019/KPIT%20_POST%20OFFER%20PA_p.PDF) · 2019-07-11 Public Announcement-Open Offer · 2019-07-10 Updates · +7 more · [full detail](companies/KPITTECH.md)
 
 ### MRF — MRF Ltd.
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
-- **Control after:** not stated
+- **Staying as promoter:** Promoter and persons acting in concert
+- **Control after:** The remaining promoter group (names not stated)
 
 *The company:* Mar 2026: sales ₹28,152 cr (+11.9%), operating margin 14.5%, PAT ₹1,873 cr (-10.0%), ROCE 16.0%.
 *Documents:* 2019-11-18 Updates · [full detail](companies/MRF.md)
-
-### NAM-INDIA — Nippon Life India Asset Management Ltd.
-
-**No new owner arrives** · A promoter leaves; no new one arrives
-
-- **Leaving as promoter:** Reliance Group (Anil Ambani) (Reliance Capital Limited), 42.88% → 32.12% (kept, now as a public shareholder)
-- **Staying as promoter:** Nippon Life Insurance, 42.88% → 53.46%
-- **Control after:** Nippon Life Insurance (sole) on completion; already the 53.46% holding company
-
-*The company:* Mar 2026: sales ₹2,924 cr (+16.1%), operating margin 68.7%, PAT ₹1,529 cr (+18.9%), ROCE 44.0%.
-*Documents:* 2019-08-28 Post Offer Public Announcement · 2019-08-27 Updates · 2019-07-22 Open Offer · +9 more · [full detail](companies/NAM-INDIA.md)
 
 ### RENUKA — Shree Renuka Sugars Ltd.
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** Wilmar
-- **Control after:** Wilmar Sugar Holdings (Wilmar)
+- **Staying as promoter:** Wilmar International (Wilmar Sugar Holdings Pte. Ltd.)
+- **Control after:** Wilmar Sugar Holdings (Wilmar International)
 
 *The company:* Mar 2026: sales ₹9,169 cr (-15.9%), operating margin 0.2%, PAT ₹-792 cr (-164.0%), ROE 29.6%.
 *Documents:* 2019-01-21 Updates · 2018-10-31 Updates · [full detail](companies/RENUKA.md)
@@ -1495,8 +1413,8 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** Certain members of the promoter group
-- **Staying as promoter:** Remaining promoters
-- **Control after:** not stated
+- **Staying as promoter:** Promoter and persons acting in concert
+- **Control after:** The remaining promoter and promoter group (names not stated)
 
 *The company:* Mar 2026: sales ₹5,690 cr (+22.6%), operating margin 31.4%, PAT ₹1,109 cr (+58.0%), ROCE 17.0%.
 *Documents:* 2019-05-27 Outcome of Board Meeting · 2019-05-16 Updates · [full detail](companies/SARDAEN.md)
@@ -1505,9 +1423,9 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 
 **No new owner arrives** · A promoter leaves; no new one arrives
 
-- **Leaving as promoter:** Unnamed shareholders who requested reclassification under Regulation…
-- **Staying as promoter:** nobody
-- **Control after:** not stated
+- **Leaving as promoter:** Shareholders who requested reclassification
+- **Staying as promoter:** Remaining promoter and persons acting in concert
+- **Control after:** The remaining promoter and persons acting in concert (not named)
 
 *The company:* Mar 2026: sales ₹9,787 cr (+192.5%), operating margin 6.2%, PAT ₹41.0 cr (-31.7%), ROCE 5.0%.
 *Documents:* 2019-05-08 Updates · 2019-02-11 Outcome of Board Meeting · [full detail](companies/SUDARSCHEM.md)
@@ -1517,22 +1435,11 @@ The incoming owner is itself in the universe (LICI) — its last three years:
 **No new owner arrives** · A promoter leaves; no new one arrives
 
 - **Leaving as promoter:** Intech Metals SA
-- **Staying as promoter:** nobody
-- **Control after:** not stated
+- **Staying as promoter:** Welspun Group
+- **Control after:** Welspun Group promoters; Intech Metals SA to become a public shareholder
 
 *The company:* Mar 2026: sales ₹16,770 cr (+20.0%), operating margin 13.3%, PAT ₹1,620 cr (-14.8%), ROCE 23.0%.
 *Documents:* 2019-11-18 Updates · 2019-11-15 Updates · 2018-09-06 Outcome of Board Meeting · [full detail](companies/WELCORP.md)
-
-### WELENT — Welspun Enterprises Ltd.
-
-**No new owner arrives** · A promoter leaves; no new one arrives
-
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
-- **Control after:** not stated
-
-*The company:* Mar 2026: sales ₹3,615 cr (+0.9%), operating margin 20.6%, PAT ₹393 cr (+11.0%), ROCE 17.0%.
-*Documents:* 2019-11-18 Updates · 2019-11-15 Updates · [full detail](companies/WELENT.md)
 
 ### ASTRAMICRO — Astra Microwave Products Ltd.
 

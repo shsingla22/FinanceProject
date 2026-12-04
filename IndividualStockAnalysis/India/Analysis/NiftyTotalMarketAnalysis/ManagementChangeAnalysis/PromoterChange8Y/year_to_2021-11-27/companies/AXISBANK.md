@@ -6,58 +6,58 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Two promoters of Axis Bank asked to be reclassified as public, and the bank reported reclassifications on 29 April 2021 and 15 June 2021. The filings do not name them. Promoter SUUTI also offered up to 36,000,000 shares for sale in May 2021. Nobody arrived.
+**Ownership — A promoter leaves; no new one arrives.** Two promoters of Axis Bank asked to be reclassified from promoter to public; the bank reported reclassifications on 29 April 2021 and 15 June 2021. Promoter SUUTI also offered up to 36,000,000 shares for sale on 19-20 May 2021. Nobody arrived as a promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Promoter not named in the filings (request 2021-04-23, reclassified 2021-04-29) | other | — | — |
+| Outgoing | One of the promoters (name not stated; request of 23 April 2021) | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Promoter not named in the filings: not stated; Staying promoter — Remaining promoter group: **11.64%**. *Basis: Exchange shareholding register as at 30 September 2021.*
+**Final shareholding:** Outgoing promoter — One of the promoters: not stated; Staying promoter — Remaining promoter group: **11.64%**. *Basis: Exchange shareholding register as of 30 September 2021, after both reclassifications.*
 
-**How the promoter left:** Market sale / OFS + Reclassification — Nobody arrived. Promoter SUUTI offered up to 36,000,000 shares through the stock-exchange offer for sale on 19-20 May 2021 at a floor price of ₹680. Two promoters, not named in the filings, were reclassified from promoter to public in April and June 2021.
+**How the promoter left:** Market sale / OFS + Reclassification — Nobody arrived. SUUTI, a promoter, offered up to 36,000,000 shares through the stock exchange offer-for-sale window on 19-20 May 2021 at a floor price of ₹680. Two promoters, not named in the summaries, were reclassified from promoter to public in April and June 2021.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Two promoters of Axis Bank asked to be reclassified as public, and the bank reported reclassifications on 29 April 2021 and 15 June 2021. The filings do not name them. Promoter SUUTI also offered up to 36,000,000 shares for sale in May 2021. Nobody arrived.
+**What is happening:** Two promoters of Axis Bank asked to be reclassified from promoter to public; the bank reported reclassifications on 29 April 2021 and 15 June 2021. Promoter SUUTI also offered up to 36,000,000 shares for sale on 19-20 May 2021. Nobody arrived as a promoter.
 
-- **Leaving as promoter:** Promoter not named in the filings; Promoter not named in the filings
+- **Leaving as promoter:** One of the promoters; One of the promoters
 - **Staying as promoter:** Remaining promoter group, 11.64%
 - **Arriving as promoter:** nobody
-- **Control:** not stated; promoter group with a minority holding → not stated; remaining promoter group holds 11.64%, no new owner
+- **Control:** not stated; several promoters including SUUTI → not stated; remaining promoters hold 11.64%
 
-**Final shareholding:** Outgoing promoter — Promoter not named in the filings: not stated; Staying promoter — Remaining promoter group: **11.64%**. *Basis: Exchange shareholding register as at 30 September 2021.*
+**Final shareholding:** Outgoing promoter — One of the promoters: not stated; Staying promoter — Remaining promoter group: **11.64%**. *Basis: Exchange shareholding register as of 30 September 2021, after both reclassifications.*
 
-**How the promoter left:** Market sale / OFS + Reclassification — Nobody arrived. Promoter SUUTI offered up to 36,000,000 shares through the stock-exchange offer for sale on 19-20 May 2021 at a floor price of ₹680. Two promoters, not named in the filings, were reclassified from promoter to public in April and June 2021.
+**How the promoter left:** Market sale / OFS + Reclassification — Nobody arrived. SUUTI, a promoter, offered up to 36,000,000 shares through the stock exchange offer-for-sale window on 19-20 May 2021 at a floor price of ₹680. Two promoters, not named in the summaries, were reclassified from promoter to public in April and June 2021.
 
 **Share price since the announcement:** ₹671.35 (2021-04-23) → ₹1,410.40 on 2026-12-01: **+14.2% a year** (+110.1% in 5.6 years); Nifty 500 +13.2% a year (+100.3%). Price only, dividends not included.
 
-**How it was structured:** Two unnamed promoters asked to be reclassified as public; the bank reported reclassifications on 29 April 2021 and 15 June 2021. In between, promoter SUUTI offered up to 36,000,000 shares for sale on the exchange at a floor price of ₹680. No new owner arrived. The promoter group held 11.64% at 30 September 2021.
+**How it was structured:** Two promoters asked to be reclassified from promoter to public; the bank reported reclassifications on 29 April 2021 and 15 June 2021. Between them, promoter SUUTI offered up to 36,000,000 shares for sale on the exchange on 19-20 May 2021 at a floor price of ₹680. No new promoter arrived. Remaining promoters held 11.64% at 30 September 2021.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Promoter not named (first request) | public category | — | — | — | — | completed |
+| reclassification of promoters | One of the promoters (unnamed) | public category | — | — | — | — | completed |
 | offer for sale | SUUTI | public shareholders | 36,000,000 | — | ₹680 | — | completed |
-| reclassification of promoters | Promoter not named (second request) | public category | — | — | — | — | completed |
+| reclassification of promoters | One of the promoters (unnamed) | public category | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2021-04-23 | Axis Bank received a request from one of its promoters to be reclassified from promoter to public category. | — | — | ₹671.35 | +1.9% | — | — | — | — | Exchange update, 23 April 2021 |
+| 2021-04-23 | Axis Bank received a request from one of its promoters to be reclassified from promoter to public. | — | — | ₹671.35 | +1.9% | — | — | — | — | Exchange update, 23 April 2021 |
 | 2021-04-29 | Axis Bank informed the exchange of a reclassification from promoter category to public category. | — | — | ₹719.40 | +1.6% | +7.2% | — | — | — | Exchange update, 29 April 2021 |
-| 2021-05-19 | SUUTI announced an offer for sale of up to 36,000,000 shares, which opened and closed for non-retail investors. | — | ₹680 | ₹716.80 | +0.7% | −0.4% | — | — | — | Offer for sale notice, 19 May 2021 |
-| 2021-05-20 | The offer for sale opened and closed for retail investors. | — | ₹680 | ₹705.90 | −1.5% | −1.5% | — | — | — | Offer for sale notice, 19 May 2021 |
-| 2021-06-02 | Axis Bank received a request from one of its promoters to be reclassified from promoter to public category. | — | — | ₹737.00 | −1.1% | +4.4% | — | — | — | Exchange update, 2 June 2021 |
+| 2021-05-19 | SUUTI's offer for sale of up to 36,000,000 Axis Bank shares opened and closed for non-retail investors. | — | ₹680 | ₹716.80 | +0.7% | −0.4% | — | — | — | Offer for sale notice, 19 May 2021 |
+| 2021-05-20 | SUUTI's offer for sale opened and closed for retail investors. | — | ₹680 | ₹705.90 | −1.5% | −1.5% | — | — | — | Offer for sale notice, 19 May 2021 |
+| 2021-06-02 | Axis Bank received a request from one of its promoters to be reclassified from promoter to public. | — | — | ₹737.00 | −1.1% | +4.4% | — | — | — | Exchange update, 2 June 2021 |
 | 2021-06-15 | Axis Bank informed the exchange of a reclassification from promoter category to public category. | — | — | ₹750.90 | +2.0% | +1.9% | — | — | — | Exchange update, 15 June 2021 |
-| 2021-09-30 | The quarter-end shareholding register showed the promoter and promoter group holding 11.64%. | — | — | ₹766.55 | −2.0% | +2.1% | — | 11.64% | 11.64% | NSE shareholding register, 30 September 2021 |
+| 2021-09-30 | The promoter and promoter group held 11.64% of Axis Bank at the quarter end. | — | — | ₹766.55 | −2.0% | +2.1% | — | 11.64% | 11.64% | NSE shareholding register, September 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹766.55 | −2.0% | +2.1% | — | — | **11.64%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹658.70 on 2021-04-22, the last close before the first step → ₹1,410.40 on 2026-12-01: **+114.1%** (Nifty 500 +99.9% over the same days).
 
-**Before:** Not stated. The promoter group included SUUTI and the two promoters who asked to be reclassified; individual and public holdings before the change are not stated.
+**Before:** Several promoters including SUUTI; their individual holdings, the promoter group total and the public holding before the change are not stated.
 
-**After:** The remaining promoter group held 11.64% at 30 September 2021. Two promoters were reclassified as public. No new promoter arrived. The public holding is not stated.
+**After:** Remaining promoter group holds 11.64% at 30 September 2021. Two former promoters are now classed as public; their holdings and the public total are not stated.
 
 - In the documents: “Axis Bank Limited has informed the Exchange regarding 'Reclassification to Public category from Promoter category'.”
 
@@ -87,7 +87,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Promoter not named in the filings (request 2021-04-23, reclassified 2021-04-29)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**One of the promoters (name not stated; request of 23 April 2021)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

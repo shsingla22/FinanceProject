@@ -6,98 +6,97 @@
 
 ### 1. What is changing
 
-**Ownership — New controlling owner.** Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia through Lenexis Foodworks. It subscribed to new shares, bought the whole Everstone-backed promoter stake and completed a mandatory open offer. QSR Asia exited and was reclassified as public on 7 July 2026.
+**Ownership — New controlling owner.** Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia on 7 July 2026 through a preferential issue, a mandatory open offer and the purchase of Everstone-owned QSR Asia's entire stake. QSR Asia exited fully and was reclassified as public.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | QSR Asia Pte. Ltd. | private-equity sponsor | 11.26% | 0% |
-| Incoming | Lenexis Foodworks Private Limited | strategic buyer | — | 41.78% |
+| Incoming | Lenexis Foodworks Private Limited | strategic buyer | — | 41.78% (Inspira Global in total, almost all through Lenexis) |
 
-**Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures): **0%**; New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others): **41.78%**. *Basis: On completion 7 July 2026, after the open offer; 48.04% if all warrants are exercised.*
+**Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures): **0%** (was 11.26%); New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others): **41.78%**. *Basis: On closing, 7 July 2026, after the open offer; register shows 41.73% at 30 September 2026; warrants unexercised.*
 
-**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira's acquirers were allotted new shares at ₹70 on 2 June 2026, giving 18.07%, plus 8.57 crore warrants. The open offer at ₹70 plus ₹0.39 interest completed on 6 July. They then bought QSR Asia's 9.22% at ₹70 on 7 July, reaching 41.78%.
+**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira Global entities were allotted 18.07% in a preferential issue at ₹70 on 2 June 2026. They then took roughly 14.5% (derived) in the open offer at ₹70.39 including interest. On 7 July they bought QSR Asia's 9.22% at ₹70, reaching 41.78%.
 
-- mode: share purchase agreement · price ₹70 · deal value ₹2,235 crore · control changes
-- Open offer: price ₹70 plus ₹0.39 interest, size 26% of expanded voting share capital, status completed
-- Why the seller is selling, in their words: “Complete exit of QSR Asia Pte. Ltd., in line with its planned investment lifecycle.”
-- Management changing with it: Amit Manocha, Roshini Bakshi and Ajay Kaul resigned on 7 July 2026. Madhusudan Agrawal became Chairman and Aayush Agrawal a non-executive director. Rajeev Varman remains Group CEO.
+- mode: share purchase agreement · price ₹70 · deal value about ₹2,235 crore · control changes
+- Open offer: price ₹70.39 (₹70 plus ₹0.39 interest), size 26% of the expanded voting share capital, status completed
+- Why the seller is selling, in their words: “Complete exit in line with its planned investment lifecycle.”
+- Management changing with it: Amit Manocha and Roshini Bakshi resigned under the SPA and SSA; Ajay Kaul resigned for personal reasons. Madhusudan Agrawal became Chairman and Aayush Agrawal a director. Rajeev Varman continues as Group CEO.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia through Lenexis Foodworks. It subscribed to new shares, bought the whole Everstone-backed promoter stake and completed a mandatory open offer. QSR Asia exited and was reclassified as public on 7 July 2026.
+**What is happening:** Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia on 7 July 2026 through a preferential issue, a mandatory open offer and the purchase of Everstone-owned QSR Asia's entire stake. QSR Asia exited fully and was reclassified as public.
 
-- **Leaving as promoter:** Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0%
+- **Leaving as promoter:** Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0% → 0%
 - **Staying as promoter:** nobody
-- **Arriving as promoter:** Inspira Global (Agrawal family) (Lenexis Foodworks Private Limited), 41.78%; Inspira Global (Agrawal family) (Aayush Agrawal Trust, Inspira Foodworks Private Limited, Mr.)
-- **Control:** QSR Asia Pte. Ltd. (Everstone Capital), promoter with 11.26% → Inspira Global (Madhusudan and Aayush Agrawal), sole, through Lenexis Foodworks
+- **Arriving as promoter:** Inspira Global (Agrawal family) (Lenexis Foodworks Private Limited), 41.78%; Inspira Global (Agrawal family) (Aayush Agrawal Trust), 0%; Inspira Global (Agrawal family) (Inspira Foodworks Private Limited), 0%; Inspira Global (Agrawal family) (Aayush Madhusudan Agrawal), 0%; Inspira Global (Agrawal family) (Inspira Agro Trading LLC)
+- **Control:** QSR Asia Pte. Ltd. (Everstone Capital), with 11.26% → Inspira Global, the Agrawal family group (sole), with about 41.7%
 
-**Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures): **0%**; New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others): **41.78%**. *Basis: On completion 7 July 2026, after the open offer; 48.04% if all warrants are exercised.*
+**Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures): **0%** (was 11.26%); New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others): **41.78%**. *Basis: On closing, 7 July 2026, after the open offer; register shows 41.73% at 30 September 2026; warrants unexercised.*
 
-**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira's acquirers were allotted new shares at ₹70 on 2 June 2026, giving 18.07%, plus 8.57 crore warrants. The open offer at ₹70 plus ₹0.39 interest completed on 6 July. They then bought QSR Asia's 9.22% at ₹70 on 7 July, reaching 41.78%.
+**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira Global entities were allotted 18.07% in a preferential issue at ₹70 on 2 June 2026. They then took roughly 14.5% (derived) in the open offer at ₹70.39 including interest. On 7 July they bought QSR Asia's 9.22% at ₹70, reaching 41.78%.
 
 **Share price since the announcement:** ₹63.68 (2026-01-20) → ₹89.10 on 2026-12-01: +39.9% in 10 months (under a year: not annualised); Nifty 500 +5.7% over the same days. Price only, dividends not included.
 
-**How it was structured:** Lenexis first subscribed to 128,571,428 new shares and 85,714,285 warrants at ₹70, diluting QSR Asia from 11.26% to 9.22%. A mandatory open offer for up to 26% at ₹70.39 followed. Lenexis then bought QSR Asia's entire stake at ₹70, taking Inspira to 41.78% and Everstone to nil.
+**How it was structured:** Three legs, all at ₹70. First, RBA issued 128,571,428 new shares and 85,714,285 warrants to Inspira Global on 2 June 2026, diluting QSR Asia from 11.26% to 9.22%. Second, a mandatory open offer for up to 26% closed on 6 July. Third, Inspira bought QSR Asia's entire stake on 7 July, reaching 41.78% and control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| preferential issue | Restaurant Brands Asia | Inspira Global (Lenexis Foodworks) | 128,571,428 | 16.07% | ₹70 | ₹900 crore | completed |
-| warrants | Restaurant Brands Asia | Lenexis Foodworks | 85,714,285 | 10.71% | ₹70 | ₹600 crore | pending |
-| open offer | public shareholders | Inspira Global (Lenexis and co-acquirers) | — | — | ₹70.39 | — | completed |
-| share purchase agreement | Everstone (QSR Asia) | Inspira Global (Lenexis Foodworks) | 65,623,091 | 11.26% | ₹70 | ₹459.36 crore | completed |
-| reclassification of promoters | Everstone (QSR Asia, F&B Asia) | public category | — | 0% | — | — | completed |
+| preferential issue | Restaurant Brands Asia (new shares) | Inspira Global (mainly Lenexis Foodworks) | 128,571,428 | 16.07% | ₹70 | ₹900 crore | completed |
+| warrants | Restaurant Brands Asia (new warrants) | Lenexis Foodworks (Inspira Global) | 85,714,285 | 10.71% | ₹70 | ₹600 crore | pending |
+| open offer | public shareholders | Inspira Global acquirers | — | — | ₹70 | — | completed |
+| share purchase agreement | Everstone (QSR Asia) | Inspira Global (mainly Lenexis Foodworks) | 65,623,091 | 8.2% | ₹70 | ₹459.36 crore | completed |
+| reclassification of promoters | QSR Asia, F&B Asia Ventures | public category | — | — | — | — | completed |
 
-*Still pending:* warrants (Lenexis Foodworks): waits on Lenexis exercising within 18 months, paying ₹450 crore balance.
+*Still pending:* warrants (Lenexis Foodworks (Inspira Global)): waits on Lenexis converting within 18 months and paying 75% balance.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹76.97 | −1.1% | — | — | — | **11.27%** | *NSE shareholding register* |
-| 2026-01-20 | Board approved the preferential issue of shares and warrants to the Inspira acquirers, higher authorised capital and amended articles. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
-| 2026-01-20 | Securities subscription agreement with the company and share purchase agreement with QSR Asia and F&B Asia Ventures were signed. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
-| 2026-01-20 | Public announcement of a mandatory open offer for up to 208,061,717 shares, 26.00% of expanded voting capital. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Public Announcement, 20 Jan 2026 |
-| 2026-01-22 | Notice of the 13 February extraordinary general meeting was sent to shareholders. | — | — | ₹64.49 | +0.2% | +1.3% | — | — | — | EGM notice filing, 22 Jan 2026 |
-| 2026-01-28 | Detailed public statement for the open offer was published in newspapers. | — | ₹70 | ₹64.11 | −0.3% | −0.6% | — | — | — | Detailed Public Statement, 28 Jan 2026 |
-| 2026-02-03 | Board revised the proposed article amendments and special rights for the incoming promoters. | — | — | ₹63.32 | −0.1% | −1.2% | — | — | — | Board outcome, 3 Feb 2026 |
-| 2026-02-04 | Draft letter of offer was filed with SEBI. | — | — | ₹63.32 | +0.0% | +0.0% | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-02-06 | Corrigendum to the EGM notice gave extra preferential-issue details sought by BSE. | — | — | ₹64.28 | −0.0% | +1.5% | 0% | 11.26% | 11.26% | EGM corrigendum, 6 Feb 2026 |
-| 2026-02-13 | Shareholders' EGM voted on the preferential issue, higher authorised capital and new articles; the voting result is not stated. | — | — | ₹64.11 | +0.0% | −0.3% | — | — | — | EGM proceedings, 13 Feb 2026 |
-| 2026-02-18 | Last date for a competing open offer passed with no competing offer. | — | — | ₹63.83 | +0.0% | −0.4% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-01-20 | RBA's board approved the preferential issue of shares and warrants to Inspira Global, a higher authorised capital and new articles. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
+| 2026-01-20 | The subscription agreement with RBA and the share purchase agreement with QSR Asia were signed. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
+| 2026-01-20 | Inspira Global announced a mandatory open offer for up to 208,061,717 shares, 26.00% of expanded voting capital. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Public Announcement, 20 Jan 2026 |
+| 2026-01-22 | RBA sent shareholders the notice of an extraordinary general meeting called for 13 February 2026. | — | — | ₹64.49 | +0.2% | +1.3% | — | — | — | EGM notice, 22 Jan 2026 |
+| 2026-01-28 | The detailed public statement for the open offer, dated 27 January, was published in newspapers. | — | ₹70 | ₹64.11 | −0.3% | −0.6% | — | — | — | Detailed Public Statement, 28 Jan 2026 |
+| 2026-02-03 | The board revised the proposed changes to the articles and the special rights to be given to Inspira Global. | — | — | ₹63.32 | −0.1% | −1.2% | — | — | — | Board outcome, 3 Feb 2026 |
+| 2026-02-04 | The draft letter of offer for the open offer was filed with SEBI. | — | — | ₹63.32 | +0.0% | +0.0% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-02-06 | RBA issued a corrigendum to the EGM notice with added details of the preferential issue, as BSE had asked. | — | — | ₹64.28 | −0.0% | +1.5% | 0% | 11.26% | 11.26% | EGM corrigendum, 6 Feb 2026 |
+| 2026-02-13 | Shareholders voted at the EGM on the capital increase, preferential issue and new articles; the results were filed separately. | — | — | ₹64.11 | +0.0% | −0.3% | — | — | — | EGM proceedings, 13 Feb 2026 |
+| 2026-02-18 | The last date for a competing offer passed without any competing offer being made. | — | — | ₹63.83 | +0.0% | −0.4% | — | — | — | Letter of Offer, 26 May 2026 |
 | 2026-02-27 | BSE and NSE gave in-principle approval for the preferential issue of shares and warrants. | — | — | ₹63.55 | −0.1% | −0.4% | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-04-30 | SEBI issued its final observations on the draft letter of offer. | — | — | ₹65.36 | −0.8% | +2.9% | — | — | — | CCI approval filing, 20 May 2026 |
-| 2026-05-11 | SEBI extended the open offer timelines, subject to the acquirers paying interest to shareholders. | — | — | ₹67.07 | −1.5% | +2.6% | — | — | — | CCI approval filing, 20 May 2026 |
-| 2026-05-20 | Competition Commission of India approved the transaction. | — | — | ₹68.43 | +0.2% | +2.0% | — | — | — | CCI approval filing, 20 May 2026 |
-| 2026-05-22 | Identified date fixed the public shareholders to whom the letter of offer would be sent. | — | — | ₹67.70 | −0.3% | −1.1% | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-05-26 | Letter of offer was issued at ₹70 plus ₹0.39 interest per share. | — | ₹70.39 | ₹67.95 | −0.2% | +0.4% | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-06-02 | Fund Raising Committee allotted 128,571,428 new shares to Lenexis and the three co-acquirers. | 128,571,428 shares (16.07%) | ₹70 | ₹68.74 | +1.2% | +1.2% | — | 9.22% | 9.22% | Board outcome, 7 Jul 2026 |
-| 2026-06-02 | Lenexis was allotted 85,714,285 warrants, each convertible into one share within 18 months. | 85,714,285 shares | ₹70 | ₹68.74 | +1.2% | +1.2% | — | 9.22% | 9.22% | Board outcome, 7 Jul 2026 |
+| 2026-04-30 | SEBI issued its final observations on the draft letter of offer. | — | — | ₹65.36 | −0.8% | +2.9% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-11 | SEBI extended the open offer timelines, subject to the acquirers paying interest to tendering shareholders. | — | — | ₹67.07 | −1.5% | +2.6% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-20 | The Competition Commission of India approved the transaction, the last required statutory approval. | — | — | ₹68.43 | +0.2% | +2.0% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-22 | This was the identified date for fixing which public shareholders would be sent the letter of offer. | — | — | ₹67.70 | −0.3% | −1.1% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-05-26 | The letter of offer was issued, at ₹70 plus ₹0.39 interest per share, up to ₹1,464.55 crore in total. | — | ₹70 | ₹67.95 | −0.2% | +0.4% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-06-02 | RBA allotted 128,571,428 shares and 85,714,285 warrants to the Inspira Global acquirers, lifting paid-up capital to 711,447,715 shares. | 128,571,428 shares (16.07%) | ₹70 | ₹68.74 | +1.2% | +1.2% | — | 9.22% | 9.22% | Allotment intimation, 2 Jun 2026 |
 | 2026-06-02 | *Promoter-and-group holding at the quarter end (was 11.26%)* | — | — | ₹68.74 | +1.2% | +1.2% | — | — | **9.22%** | *NSE shareholding register* |
-| 2026-06-05 | Pre-offer advertisement and corrigendum for the open offer were published. | — | ₹70.39 | ₹68.71 | +0.3% | −0.0% | — | — | — | Pre-offer advertisement, 5 Jun 2026 |
-| 2026-06-08 | Open offer tendering period opened under the revised schedule, for up to 208,061,717 shares (26.00%). | — | ₹70.39 | ₹68.69 | −0.0% | −0.0% | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-06-19 | Open offer tendering period closed under the revised schedule. | — | ₹70.39 | ₹73.67 | +5.7% | +7.2% | — | — | — | Letter of Offer, 26 May 2026 |
-| 2026-07-06 | The open offer was completed; the number of shares acquired is not stated. | — | ₹70.39 | ₹74.58 | −1.5% | +1.2% | — | — | — | Reclassification filing, 7 Jul 2026 |
-| 2026-07-07 | QSR Asia's 65,623,090 shares and F&B Asia's one nominee share were transferred to the acquirers, closing the deal. **Control: Inspira Global (Agrawal family).** | 65,623,091 shares (11.26%) | ₹70 | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome, 7 Jul 2026 |
-| 2026-07-07 | The acquirers and Inspira Agro Trading became promoters; Madhusudan Agrawal became Chairman and Aayush Agrawal a director. **Control: Inspira Global (Agrawal family).** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome, 7 Jul 2026 |
-| 2026-07-07 | QSR Asia and F&B Asia Ventures were reclassified from promoter group to public; Everstone nominee directors resigned. **Control: Inspira Global (Agrawal family).** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Reclassification filing, 7 Jul 2026 |
-| 2026-07-09 | Post-offer advertisement dated 8 July was published; its figures are not legible in the filing. | — | ₹70.39 | ₹74.47 | +2.9% | +2.4% | — | — | — | Post-offer advertisement, 9 Jul 2026 |
+| 2026-06-05 | The pre-offer advertisement and corrigendum, dated 4 June, was published in newspapers. | — | ₹70 | ₹68.71 | +0.3% | −0.0% | — | — | — | Pre-offer advertisement, 5 Jun 2026 |
+| 2026-06-08 | The open offer tendering period was scheduled to open on this date. | — | ₹70 | ₹68.69 | −0.0% | −0.0% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-06-19 | The open offer tendering period was scheduled to close on this date. | — | ₹70 | ₹73.67 | +5.7% | +7.2% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-07-06 | The open offer was completed; the number of shares tendered and accepted is not stated. | — | ₹70 | ₹74.58 | −1.5% | +1.2% | — | — | — | Reclassification intimation, 7 Jul 2026 |
+| 2026-07-07 | QSR Asia's 65,623,090 shares and one nominee share held by F&B Asia Ventures were transferred to the Inspira Global acquirers. **Control: Inspira Global.** | 65,623,091 shares (11.26%) | ₹70 | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome, 7 Jul 2026 |
+| 2026-07-07 | Inspira Global's acquirers and Inspira Agro Trading became promoters; QSR Asia and F&B Asia Ventures were reclassified as public. **Control: Inspira Global.** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Reclassification intimation, 7 Jul 2026 |
+| 2026-07-07 | Three non-executive directors resigned; Madhusudan Agrawal became Chairman and Aayush Agrawal joined the board, and completion was announced. **Control: Inspira Global.** | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Press release, 7 Jul 2026 |
+| 2026-07-09 | The post-offer advertisement, dated 8 July, was published; its figures are not legible in the filing. | — | — | ₹74.47 | +2.9% | +2.4% | — | — | — | Post-offer advertisement, 9 Jul 2026 |
 | 2026-07-09 | *QSR Asia pte Ltd (promoter) sold via others, trades of 07-JUL-2026 to 07-JUL-2026* *— holds 0% after* | 9.22% of the capital | — | ₹74.47 | +2.9% | +2.4% | — | — | — | *Reg 29 disclosure* |
-| 2026-08-20 | AGM, chaired by Madhusudan Agrawal, voted on appointing both Agrawals as directors; the result is not stated. **Control: Inspira Global (Agrawal family).** | — | — | ₹105.21 | +4.1% | +41.3% | — | — | — | AGM proceedings, 20 Aug 2026 |
-| 2026-09-30 | Quarter-end shareholding register showed the promoter and promoter group at 41.73%. **Control: Inspira Global (Agrawal family).** | — | — | ₹91.58 | −0.4% | −13.0% | 41.73% | 0% | 41.73% | NSE shareholding register |
+| 2026-08-20 | The AGM voted on appointing Madhusudan Agrawal and Aayush Agrawal as directors; the results were filed separately. **Control: Inspira Global.** | — | — | ₹105.21 | +4.1% | +41.3% | — | — | — | AGM proceedings, 20 Aug 2026 |
+| 2026-09-30 | The quarter-end shareholding register showed the promoter and promoter group at 41.73%. | — | — | ₹91.58 | −0.4% | −13.0% | 41.73% | — | 41.73% | NSE shareholding register |
 | 2026-09-30 | *Promoter-and-group holding at the quarter end (was 9.22%)* | — | — | ₹91.58 | −0.4% | −13.0% | — | — | **41.73%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹77.79 on 2025-09-29, the last close before the first step → ₹89.10 on 2026-12-01: **+14.5%** (Nifty 500 +6.6% over the same days).
 
-**Before:** QSR Asia (Everstone) held 11.26% as sole promoter; F&B Asia Ventures held one share as its nominee. Public shareholders held 88.74%. Inspira Global held nil.
+**Before:** At 16 January 2026: QSR Asia (Everstone) 11.26%, including one share held by F&B Asia Ventures as nominee; public shareholders 88.74%; Inspira Global nil.
 
-**After:** Inspira Global held 41.78% at completion, mainly through Lenexis Foodworks; promoter group was 41.73% at 30 September 2026. Everstone holds 0% and is classed public. Public holding is not stated.
+**After:** Inspira Global, mainly through Lenexis Foodworks, 41.78% at completion on 7 July 2026; promoter group 41.73% at 30 September 2026; QSR Asia 0%, now public; public shareholders' total not stated.
 
-**Still to come:** Conversion of 85,714,285 warrants, exercisable in tranches within 18 months of the 2 June 2026 allotment, for a further ₹450 crore; full exercise would lift Inspira Global to 48.04%.
+**Still to come:** Conversion of the 85,714,285 warrants by Lenexis Foodworks, within 18 months of 2 June 2026, on paying the remaining ₹450 crore; full conversion would take Inspira Global to 48.04%. No date stated.
 
-- In the documents: “The Board also noted and took on record that on and from the Closing Date, the Acquirers and IATL have acquired control over the Company and shall be categorized as the ‘promoters’ of the Company; and the Sellers have ceased to be classified as the promoter and member of promoter group of the Company and stand re-classified to the ‘public’ category in accordance with the terms of the SPA, SSA and Regulation 31A of the SEBI Listing Regulations.”
+- In the documents: “Following the transaction, Inspira Global owns 41.78% of the Company.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 11.27% (2025-09-30) → 11.26% (2025-12-31) → 11.26% (2026-03-31) → 9.22% (2026-06-02) → 9.22% (2026-06-30) → 41.73% (2026-09-30)
 **Reg 29 disclosures in the window:** promoters sold 9.22% and bought 0.0%; outside acquirers at 10% or more: CTL Trusteeship Limited acting as Common Security Trustee for the benefit of the debenture trustee(s) of the Debentures and the respective Debenture holders 16.71% (2026-07-17).
 
-*Filings read for the ownership:* [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170235_FinalUpload.pdf) · [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170726_FinalUpload.pdf) · [2026-10-29 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBA_29102026171827_FinalUpload.pdf) · [2026-10-29 Change in Management](https://nsearchives.nseindia.com/corporate/RBA_29102026172143_FinalUpload.pdf) · [2026-10-29 Change in Management](https://nsearchives.nseindia.com/corporate/RBA_29102026172656_FinalUpload.pdf) · [2026-10-29 Acquisition](https://nsearchives.nseindia.com/corporate/RBA_29102026173242_FinalUpload.pdf) · +23 more
+*Filings read for the ownership:* [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170235_FinalUpload.pdf) · [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170726_FinalUpload.pdf) · [2026-10-29 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBA_29102026171827_FinalUpload.pdf) · [2026-10-29 Change in Management](https://nsearchives.nseindia.com/corporate/RBA_29102026172143_FinalUpload.pdf) · [2026-10-29 Change in Management](https://nsearchives.nseindia.com/corporate/RBA_29102026172656_FinalUpload.pdf) · [2026-10-29 Acquisition](https://nsearchives.nseindia.com/corporate/RBA_29102026173242_FinalUpload.pdf) · +25 more
 
 ### 2. Financials — the last three years
 
@@ -129,32 +128,32 @@
 
 ### 4. Track record — the incoming management
 
-**Lenexis Foodworks Private Limited** (strategic buyer) — the incoming owner. Holding after: 41.78%.
+**Lenexis Foodworks Private Limited** (strategic buyer) — the incoming owner. Holding after: 41.78% (Inspira Global in total, almost all through Lenexis).
 
 The incoming owner, read in full from the ownership documents:
 
-- **Control after:** Inspira Global (Madhusudan and Aayush Agrawal), sole, through Lenexis Foodworks
-- **Who they are:** Inspira Global is an Indian family group with interests in real estate, food and beverage, pharmaceuticals, luxury home products and clean energy. Its food arm, Lenexis Foodworks, runs 250+ Chinese Wok restaurants across 45+ cities, plus The Momo Co and Big Bowl.
-- **Who controls them:** Aayush Madhusudan Agrawal holds 97.94% of Lenexis Foodworks and is sole trustee of Aayush Agrawal Trust; the group is promoted with his father Madhusudan Agrawal.
+- **Control after:** Inspira Global, the Agrawal family group (sole), with about 41.7%
+- **Who they are:** Inspira Global is an Indian family group spanning real estate, food and beverage, pharmaceuticals, luxury home products and clean energy. Its food arm, Lenexis Foodworks, runs over 250 Chinese Wok, Big Bowl and The Momo Co outlets across more than 45 cities.
+- **Who controls them:** Inspira Global is promoted by Madhusudan Agrawal and his son Aayush Agrawal; their stakes in the acquiring entities are not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **Size:** Revenue, net worth and assets are not stated; Lenexis operates over 250 company-owned restaurants in more than 45 cities as of January 2026.
-- **What else they own:** Lenexis Foodworks (Chinese Wok, Momo Co, Big Bowl); Inspira Realty and Infra Private Limited; Inspira Foodworks Private Limited; Inspira Exim Enterprise Private Limited; Inspira Wafi Agro FZ-LLC; Inspira Agro Trading LLC
-- **Their record:** Lenexis has over a decade in quick-service restaurants and built Chinese Wok to 250+ outlets. Madhusudan Agrawal co-founded Ajanta Pharma and is its Vice Chairman, with four decades' experience. Earlier acquisitions and their outcomes are not stated.
-- **Why they are buying:** To deepen Inspira's presence in the fast-growing quick-service restaurant segment and its focus on consumer businesses, backed by conviction in India's long-term consumption story; it describes the deal as long-term value creation with patient capital.
-- **What they plan for the company:** No delisting intended. Keep the existing leadership, structure and Burger King brand; expand restaurants and invest in technology. Warrants could bring ₹450 crore more. Indonesia strategy is still being aligned; management wants Popeyes Indonesia in someone else's portfolio.
-- **Board and management changing with it:** Madhusudan Agrawal became Chairman and Aayush Agrawal a non-executive director on 7 July 2026; three non-executive directors resigned, two under the deal terms. Rajeev Varman remains Group CEO; Sumit Zaveri became India CEO from 1 November 2026.
-- **Stake and price:** 41.78% after the deal, rising to 48.04% if all warrants are exercised. Every leg was priced at ₹70 a share, about 10% above the 20 January 2026 close; total investment about ₹2,235 crore.
-- **How it is paid for:** Paid in cash; the acquirers confirmed firm financial arrangements, but the split between own funds and debt is not stated in these extracts.
-- **Approvals:** All obtained: shareholder approval at the 13 February 2026 EGM, stock exchange in-principle approval on 27 February, SEBI observations on 30 April and Competition Commission approval on 20 May 2026. None pending.
-- **Concerns the documents disclose:** No litigation or penalties stated; acquirers are not barred by SEBI. Competition approval delay added ₹0.39 a share interest. New promoters get special rights in the articles; then-director Ajay Kaul held 2% of Lenexis.
-- **What the documents do not say:** Lenexis's and Inspira's revenue, profit, debt and net worth; how the ₹2,235 crore was financed; any share pledges; the content of the special rights; shares tendered in the open offer.
-- **In the documents:** “Lenexis Foodworks is a leading quick service food company in India, dedicated to crafting exceptional culinary experiences through its restaurants across high streets and malls.”
+- **Size:** Revenue, assets and net worth are not stated; Lenexis operates over 250 outlets in more than 45 cities as of 2026.
+- **What else they own:** Lenexis Foodworks (Chinese Wok, Big Bowl, Momo Co); Ajanta Pharma (Madhusudan Agrawal co-founder, Vice Chairman); Inspira premium real estate business; Inspira luxury home products business; Inspira clean energy business; Inspira Agro Trading LLC, Dubai
+- **Their record:** Lenexis has over a decade in quick-service restaurants and grew Chinese Wok to 250-plus company-owned outlets. Madhusudan Agrawal has four decades' experience and co-founded listed Ajanta Pharma, where he is Vice Chairman. Earlier acquisitions and their outcomes are not stated.
+- **Why they are buying:** The group cites conviction in India's long-term consumption story and wants to deepen its consumer and quick-service restaurant presence, treating RBA as a long-term value-creation investment backed by patient capital.
+- **What they plan for the company:** No delisting is intended. Existing leadership, structure and Burger King and Popeyes franchises stay, and fresh equity funds restaurant expansion and technology. Indonesia strategy is still to be aligned with the new promoters; management wants Popeyes Indonesia moved out.
+- **Board and management changing with it:** Madhusudan Agrawal became Chairman and Aayush Agrawal a non-executive director on 7 July 2026; Everstone's nominees resigned. Rajeev Varman remains Group CEO; Sumit Zaveri became India CEO from 1 November 2026.
+- **Stake and price:** Inspira holds 41.78% after closing, rising to 48.04% if all warrants are exercised for a further ₹450 crore. The price was ₹70 per share, about 10% above the announcement-day close; total investment is about ₹2,235 crore.
+- **How it is paid for:** Everything is paid in cash; the source of the funds is not stated. Warrants are 25% paid (₹150 crore).
+- **Approvals:** All obtained: shareholder approval at the 13 February 2026 meeting, stock exchange in-principle approvals on 27 February, SEBI observations on 30 April and Competition Commission approval on 20 May 2026. None is stated as pending.
+- **Concerns the documents disclose:** None stated about the acquirers; both Agrawal directors are confirmed not debarred by SEBI. The open offer was delayed awaiting competition clearance, so interest of ₹0.39 per share was added.
+- **What the documents do not say:** Lenexis's and Inspira's revenue, profit, debt and net worth; how the ₹2,235 crore was funded; shares tendered in the open offer; details of the promoters' special rights.
+- **In the documents:** “Inspira Global is an established Indian group, promoted by Madhusudan Agrawal and Aayush Agrawal, with diversified interests spanning real estate, food and beverage, pharmaceuticals, luxury home products and clean energy.”
 
-*Leaving:* Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0% — private-equity sponsor. Why: Complete exit of QSR Asia Pte. Ltd., in line with its planned investment lifecycle.
+*Leaving:* Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0% → 0% — private-equity sponsor. Why: Complete exit in line with its planned investment lifecycle.
 *The company:* Mar 2026: sales ₹2,823 cr (+10.7%), operating margin 11.6%, PAT ₹-204 cr (+12.4%), ROE -28.3%.
-*Documents:* [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170235_FinalUpload.pdf) · [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170726_FinalUpload.pdf) · [2026-10-29 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBA_29102026171827_FinalUpload.pdf) · +26 more · [full detail](companies/RBA.md)
+*Documents:* [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170235_FinalUpload.pdf) · [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170726_FinalUpload.pdf) · [2026-10-29 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBA_29102026171827_FinalUpload.pdf) · +28 more · [full detail](companies/RBA.md)
 
-What the documents say about them: “Inspira Global's food and beverage platform, controlled by Aayush Madhusudan Agrawal (97.94%). A quick service restaurant operator with over 250 kitchens across more than 45 cities and brands Chinese Wok, Big Bowl and The Momo Co.”
+What the documents say about them: “Inspira Global's food and beverage arm, a quick service restaurant operator with 250+ Chinese Wok restaurants across 45+ cities, and brands Big Bowl and The Momo Co.”
 
 ### 5. On the calls
 

@@ -6,52 +6,60 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The company received a request to reclassify shareholding from the Promoter Group category to the Public category under Regulation 31A. The Board approved the request on 9 November 2020. The filings do not name the holders or the size of their stake.
+**Ownership — A promoter leaves; no new one arrives.** On 29 October 2020 the company disclosed a request to reclassify shareholding from the Promoter Group category to Public under Regulation 31A. The board approved the request on 9 November 2020. The filings do not name the holders or the stake.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | — | — | — | — |
+| Outgoing | not stated (promoter group shareholder(s) seeking reclassification) | other | — | — |
 | Incoming | — | — | — | — |
 
-**How the stake was acquired:** Reclassification — Promoter Group shareholder(s), not named in the filings, asked to be reclassified to the Public category under Regulation 31A. The Board approved the request. No sale of shares or price is stated.
+**Final shareholding:** Outgoing promoter — not stated: not stated; Staying promoter — Remaining promoters and promoter group: not stated.
+
+**How the promoter left:** Reclassification — Nobody arrives. Unnamed promoter group shareholder(s) asked to be reclassified from the Promoter Group category to Public under Regulation 31A, and the board approved the request. No sale of shares is mentioned, and the stake involved is not stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The company received a request to reclassify shareholding from the Promoter Group category to the Public category under Regulation 31A. The Board approved the request on 9 November 2020. The filings do not name the holders or the size of their stake.
+**What is happening:** On 29 October 2020 the company disclosed a request to reclassify shareholding from the Promoter Group category to Public under Regulation 31A. The board approved the request on 9 November 2020. The filings do not name the holders or the stake.
 
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Leaving as promoter:** not stated
+- **Staying as promoter:** Remaining promoters and promoter group
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Existing promoters and promoter group (not named) → Remaining promoters and promoter group (not named)
 
-**How the stake was acquired:** Reclassification — Promoter Group shareholder(s), not named in the filings, asked to be reclassified to the Public category under Regulation 31A. The Board approved the request. No sale of shares or price is stated.
+> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
+
+**Final shareholding:** Outgoing promoter — not stated: not stated; Staying promoter — Remaining promoters and promoter group: not stated.
+
+**How the promoter left:** Reclassification — Nobody arrives. Unnamed promoter group shareholder(s) asked to be reclassified from the Promoter Group category to Public under Regulation 31A, and the board approved the request. No sale of shares is mentioned, and the stake involved is not stated.
 
 **Share price since the announcement:** ₹104.25 (2020-10-29) → ₹559.30 on 2026-12-01: **+31.8% a year** (+436.5% in 6.1 years); Nifty 500 +16.4% a year (+152.8%). Price only, dividends not included.
 
-**How it was structured:** A promoter group shareholder asked to be reclassified to the public category under Regulation 31A. The company disclosed the request on 29 October 2020 and the Board approved it on 9 November 2020. The filings describe no sale, issue or transfer of shares; the holders and the size of their stake are not stated.
+**How it was structured:** This is a reclassification, not a sale. Members of the promoter group asked to be moved to the public category under Regulation 31A, and the board approved the request. No shares are stated to have changed hands. The holders and their stake are not stated. The remaining promoters keep control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | promoter group holders (not named) | public category | — | — | — | — | pending |
+| reclassification of promoters | Promoter group holders (not named) | Public category | — | — | — | — | pending |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-10-29 | The company informed the exchange it had received a request to reclassify shareholding from Promoter Group to Public under Regulation 31A. | — | — | ₹104.25 | −1.6% | — | — | — | — | Exchange announcement, 29 October 2020 |
-| 2020-11-09 | The Board approved the request to reclassify shareholding from the Promoter Group category to the Public category. | — | — | ₹119.85 | +11.4% | +15.0% | — | — | — | Board meeting outcome, 9 November 2020 |
+| 2020-10-29 | Elgi Equipments disclosed a request to reclassify shareholding from Promoter Group to Public under Regulation 31A. | — | — | ₹104.25 | −1.6% | — | — | — | — | Exchange announcement, 29 Oct 2020 |
+| 2020-11-09 | The board approved the request to reclassify the shareholding from Promoter Group to Public. | — | — | ₹119.85 | +11.4% | +15.0% | — | — | — | Board meeting outcome, 9 Nov 2020 |
 
 **Share price over the change:** ₹105.95 on 2020-10-28, the last close before the first step → ₹559.30 on 2026-12-01: **+427.9%** (Nifty 500 +151.7% over the same days).
 
-**Before:** Not stated. The filings give no holdings for the promoters, the promoter group or the public, and do not name the holders seeking reclassification.
+**Before:** Promoters and promoter group, including the holders seeking reclassification: not stated. Public: not stated.
 
-**After:** Not stated. The unnamed holders' shares would count as public rather than promoter group once reclassified; no percentages are given.
+**After:** Remaining promoters and promoter group: not stated. Public, including the reclassified holders once the reclassification takes effect: not stated.
 
-**Still to come:** Not stated. The filings do not say what further approvals the reclassification needs, nor give any expected dates or confirm that it has taken effect.
+**Still to come:** Not stated. The filings do not say what approvals remain after the board's approval, or when the reclassification takes effect.
 
-- In the documents: “Elgi Equipments Limited has informed the Exchange regarding 'Outcome of Board meeting approving the request received for reclassification of shareholding from Promoter Group category to Public category pursuant to Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.”
+- In the documents: “Intimation of request received for reclassification of shareholding from Promoter Group Category to Public Category pursuant to Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015”
 
 *Filings read for the ownership:* 2020-11-09 Updates · 2020-10-29 Updates
+
+> ⚠ A name or the quote above could not be matched to the documents mechanically — read the filing before relying on it.
 
 ### 2. Financials — the last three years
 
@@ -79,7 +87,7 @@
 
 ### 3. Track record — the outgoing management
 
-No outgoing person or owner is named (a new seat, or the documents do not say).
+**not stated (promoter group shareholder(s) seeking reclassification)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

@@ -6,56 +6,53 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The attachment was not read, so the persons reclassified and their stakes are not stated. Wilmar Sugar Holdings had completed its open offer before this period.
+**Ownership — A promoter leaves; no new one arrives.** On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The filing summary does not name who is reclassified or say whether it is approved. Wilmar Sugar Holdings, whose open offer completed before this period, remains the promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Staying promoter — Wilmar: not stated.
+**Final shareholding:** Staying promoter — Wilmar International (Wilmar Sugar Holdings Pte. Ltd.): not stated.
 
-**How the stake was acquired:** Reclassification — Nobody arrived in this period. The company disclosed a reclassification of promoter/promoter group under Regulation 31 of the SEBI (LODR) Regulations. The documents do not name who was reclassified or say what they held.
+**How the stake was acquired:** Reclassification — Nobody arrived. The company disclosed a reclassification of promoter/promoter group under Regulation 31 of the SEBI (LODR) Regulations on 21 January 2019. The persons reclassified, their stakes and whether the reclassification is approved are not stated.
 
 - mode: reclassification of promoters · control does not change
-- Management changing with it: Not stated for the reclassification. Earlier, Mr. Atul Chaturvedi became Executive Chairman from 2 July 2018 on completion of Wilmar's open offer; the board approved his re-designation on 30 October 2018.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The attachment was not read, so the persons reclassified and their stakes are not stated. Wilmar Sugar Holdings had completed its open offer before this period.
+**What is happening:** On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The filing summary does not name who is reclassified or say whether it is approved. Wilmar Sugar Holdings, whose open offer completed before this period, remains the promoter.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** Wilmar
+- **Staying as promoter:** Wilmar International (Wilmar Sugar Holdings Pte. Ltd.)
 - **Arriving as promoter:** nobody
-- **Control:** Wilmar Sugar Holdings (Wilmar), after its completed open offer → Wilmar Sugar Holdings (Wilmar)
+- **Control:** Wilmar Sugar Holdings (Wilmar International) → Wilmar Sugar Holdings (Wilmar International)
 
-**Final shareholding:** Staying promoter — Wilmar: not stated.
+**Final shareholding:** Staying promoter — Wilmar International (Wilmar Sugar Holdings Pte. Ltd.): not stated.
 
-**How the stake was acquired:** Reclassification — Nobody arrived in this period. The company disclosed a reclassification of promoter/promoter group under Regulation 31 of the SEBI (LODR) Regulations. The documents do not name who was reclassified or say what they held.
+**How the stake was acquired:** Reclassification — Nobody arrived. The company disclosed a reclassification of promoter/promoter group under Regulation 31 of the SEBI (LODR) Regulations on 21 January 2019. The persons reclassified, their stakes and whether the reclassification is approved are not stated.
 
 **Share price since the announcement:** ₹10.80 (2019-01-21) → ₹18.89 on 2026-12-01: **+7.4% a year** (+74.9% in 7.9 years); Nifty 500 +13.2% a year (+164.9%). Price only, dividends not included.
 
-**How it was structured:** Wilmar had already completed its open offer and held control before this period. On 21 January 2019 the company disclosed a reclassification of promoter/promoter group under Regulation 31. The attachment was not read, so the persons reclassified and their stakes are not stated. Wilmar remains promoter and in control.
+**How it was structured:** The documents describe only one step: a reclassification of the promoter/promoter group under Regulation 31, disclosed on 21 January 2019. The filing does not name who was reclassified or say whether it was approved. Wilmar Sugar Holdings, whose open offer finished before this period, stays the promoter and remains in control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| open offer | public shareholders | Wilmar | — | — | — | — | completed |
-| reclassification of promoters | — | — | — | — | — | — | completed |
+| reclassification of promoters | — | — | — | — | — | — | pending |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-07-02 | Atul Chaturvedi assumed charge as Executive Chairman, having been appointed upon completion of Wilmar's open offer. **Control: Wilmar.** | — | — | ₹12.90 | +0.0% | — | — | — | — | Exchange disclosure, 31 October 2018 |
-| 2018-10-30 | The Board and its Nomination and Remuneration Committee approved re-designation of Atul Chaturvedi as Executive Chairman, subject to necessary approvals. **Control: Wilmar.** | — | — | ₹13.25 | −1.9% | +2.7% | — | — | — | Exchange disclosure, 31 October 2018 |
-| 2018-10-31 | The company informed the exchange of the Board's 30 October 2018 decision on the Executive Chairman. **Control: Wilmar.** | — | — | ₹12.90 | −2.6% | −2.6% | — | — | — | Exchange disclosure, 31 October 2018 |
-| 2019-01-21 | The company disclosed a reclassification of promoter/promoter group under Regulation 31; the persons reclassified are not stated. **Control: Wilmar.** | — | — | ₹10.80 | +0.9% | −16.3% | — | — | — | Exchange disclosure, 21 January 2019 |
+| 2018-07-02 | Atul Chaturvedi took charge as Executive Chairman once Wilmar Sugar Holdings' open offer was complete. **Control: Wilmar Sugar Holdings.** | — | — | ₹12.90 | +0.0% | — | — | — | — | Exchange filing, 31 Oct 2018 |
+| 2018-10-30 | The board and its nomination committee approved re-designating Atul Chaturvedi as Executive Chairman, subject to necessary approvals. **Control: Wilmar Sugar Holdings.** | — | — | ₹13.25 | −1.9% | +2.7% | — | — | — | Exchange filing, 31 Oct 2018 |
+| 2019-01-21 | The company disclosed a reclassification of the promoter/promoter group under Regulation 31; the summary names no one. **Control: Wilmar Sugar Holdings.** | — | — | ₹10.80 | +0.9% | −18.5% | — | — | — | Exchange filing, 21 Jan 2019 |
 
 **Share price over the change:** ₹12.90 on 2018-06-29, the last close before the first step → ₹18.89 on 2026-12-01: **+46.4%** (Nifty 500 +164.7% over the same days).
 
-**Before:** Wilmar was promoter and in control after its completed open offer. Holdings of Wilmar, other promoters and the public are not stated.
+**Before:** Wilmar Sugar Holdings was the promoter after its completed open offer. Holdings of each promoter and of the public are not stated.
 
-**After:** Wilmar remains promoter and in control. Holdings after the reclassification are not stated.
+**After:** Wilmar Sugar Holdings (Wilmar International) remains the promoter and in control. Holdings are not stated.
 
-**Still to come:** Necessary approvals for the Executive Chairman's re-designation; expected dates not stated. No further ownership steps are stated.
+**Still to come:** Not stated. The filings do not say whether the reclassification was approved or who it covers.
 
 - In the documents: “Shree Renuka Sugars Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 � Reclassification of Promoter/Promoter Group under Regulation 31 of SEBI (LODR) Regulations, 2015'.”
 

@@ -6,56 +6,61 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The company applied to BSE and NSE to reclassify certain promoter and promoter group holders as public under Regulation 31A, and on 24 February 2020 reported that the stock exchanges had approved it. The filings do not name the holders or their stakes.
+**Ownership — A promoter leaves; no new one arrives.** The earlier promoter and promoter group asked to be reclassified as public under Regulation 31A. The company applied to BSE and NSE in December 2019 and the exchanges' approvals were intimated on 24 February 2020. No new promoter arrived in the period.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | — | — | — | — |
+| Outgoing | Earlier promoter and promoter group (names not stated) | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** . *Basis: Stock exchange approvals for reclassification intimated on 24 February 2020; holdings not stated.*
+**Final shareholding:** Outgoing promoter — Earlier promoter and promoter group: not stated; Staying promoter — Epsilon Bidco Pte Ltd: not stated. *Basis: After stock exchange approvals for reclassification intimated on 24 February 2020; percentages not stated.*
 
-**How the stake was acquired:** Reclassification — The leaving promoter or promoter group holders were reclassified from the promoter and promoter group category to public under Regulation 31A of the SEBI LODR, with approval from the stock exchanges. The filings do not state any sale of shares or name the holders.
+**How the promoter left:** Reclassification — Nobody arrived. The earlier promoter and promoter group left by reclassification as public under Regulation 31A: the board recommended it on 23 August 2019, the company applied to BSE and NSE in December 2019, and approvals were intimated on 24 February 2020.
 
 - mode: reclassification of promoters · control does not change
+- Management changing with it: Not stated as linked. Separately, Sudhanshu Vats became Managing Director & CEO from 16 April 2020 and Executive Director Vinay Mokashi resigned from 15 April 2020; five non-executive directors appointed 22 August 2019 were confirmed at the August 2020 AGM.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The company applied to BSE and NSE to reclassify certain promoter and promoter group holders as public under Regulation 31A, and on 24 February 2020 reported that the stock exchanges had approved it. The filings do not name the holders or their stakes.
+**What is happening:** The earlier promoter and promoter group asked to be reclassified as public under Regulation 31A. The company applied to BSE and NSE in December 2019 and the exchanges' approvals were intimated on 24 February 2020. No new promoter arrived in the period.
 
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Leaving as promoter:** Earlier promoter and promoter group
+- **Staying as promoter:** Epsilon Bidco Pte Ltd
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Epsilon Bidco Pte Ltd (inferred from its encumbrance disclosures) → Epsilon Bidco Pte Ltd (inferred); earlier promoter group now classed as public
 
-**Final shareholding:** . *Basis: Stock exchange approvals for reclassification intimated on 24 February 2020; holdings not stated.*
+> ⚠ Not fully verified: a name or the quote of this reading was not found in the text of the filings read — it rests on the exchange's registers. Read the filings before relying on it.
 
-**How the stake was acquired:** Reclassification — The leaving promoter or promoter group holders were reclassified from the promoter and promoter group category to public under Regulation 31A of the SEBI LODR, with approval from the stock exchanges. The filings do not state any sale of shares or name the holders.
+**Final shareholding:** Outgoing promoter — Earlier promoter and promoter group: not stated; Staying promoter — Epsilon Bidco Pte Ltd: not stated. *Basis: After stock exchange approvals for reclassification intimated on 24 February 2020; percentages not stated.*
+
+**How the promoter left:** Reclassification — Nobody arrived. The earlier promoter and promoter group left by reclassification as public under Regulation 31A: the board recommended it on 23 August 2019, the company applied to BSE and NSE in December 2019, and approvals were intimated on 24 February 2020.
 
 **Share price since the announcement:** ₹82.35 (2019-08-23) → ₹234.81 on 2026-12-01: **+15.5% a year** (+185.1% in 7.3 years); Nifty 500 +15.0% a year (+175.9%). Price only, dividends not included.
 
-**How it was structured:** The only step in the documents is a reclassification of certain promoter and promoter group holders as public under Regulation 31A. The board recommended it, the company applied to BSE and NSE, and the exchanges approved it. No shares are stated to have changed hands. The holders and their stakes are not stated.
+**How it was structured:** The only leg in the documents is a reclassification. The earlier promoter and promoter group asked to be classed as public under Regulation 31A. The board recommended it, the company applied to BSE and NSE, and the exchanges approved. No shares are stated to have moved. Epsilon Bidco stays as promoter.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | certain promoter group holders (unnamed) | public category | — | — | — | — | completed |
+| reclassification of promoters | earlier promoter and promoter group | public category | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-08-23 | The company reported a request to reclassify holders from promoter and promoter group to public under Regulation 31A. | — | — | ₹82.35 | +1.2% | — | — | — | — | Exchange update, 23 August 2019 |
-| 2019-08-23 | The company reported that its board approved recommending the reclassification to public status under Regulation 31A. | — | — | ₹82.35 | +1.2% | — | — | — | — | Exchange update, 23 August 2019 |
-| 2019-12-16 | The company reported that it had applied to BSE and NSE for approval of the reclassification. | — | — | ₹151.80 | −0.8% | +84.3% | — | — | — | Exchange update, 16 December 2019 |
-| 2020-02-24 | The company reported that the stock exchanges had approved the reclassification under Regulation 31A. | — | — | ₹190.70 | +1.6% | +25.6% | — | — | — | Exchange update, 24 February 2020 |
+| 2019-08-23 | The earlier promoter and promoter group asked to be reclassified from promoter to public under Regulation 31A. | — | — | ₹82.35 | +1.2% | — | — | — | — | Exchange filing, 23 Aug 2019 |
+| 2019-08-23 | The board approved recommending the reclassification of the earlier promoter group as public under Regulation 31A. | — | — | ₹82.35 | +1.2% | — | — | — | — | Exchange filing, 23 Aug 2019 |
+| 2019-12-16 | The company disclosed that it had applied to BSE and NSE for approval of the reclassification. | — | — | ₹151.80 | −0.8% | +84.3% | — | — | — | Exchange filing, 16 Dec 2019 |
+| 2020-02-24 | The company intimated that BSE and NSE had approved the reclassification under Regulation 31A. | — | — | ₹190.70 | +1.6% | +25.6% | — | — | — | Exchange filing, 24 Feb 2020 |
 
 **Share price over the change:** ₹81.35 on 2019-08-22, the last close before the first step → ₹234.81 on 2026-12-01: **+188.6%** (Nifty 500 +178.1% over the same days).
 
-**Before:** Not stated. The filings do not name the promoters or give any promoter or public holding.
+**Before:** Promoters were Epsilon Bidco and the earlier promoter and promoter group. The holdings of each, and of the public, are not stated.
 
-**After:** Not stated. Certain unnamed promoter and promoter group holders are now classified as public; their stakes and the remaining promoter holding are not given.
+**After:** Epsilon Bidco is the only promoter; the earlier promoter and promoter group are classed as public. Holdings are not stated.
 
 - In the documents: “Essel Propack Limited has informed the Exchange regarding 'Intimation about approvals received from the Stock Exchanges for reclassification under Regulation 31A of the SEBI LODR'.”
 
 *Filings read for the ownership:* 2020-02-24 Updates · 2019-12-16 Updates · 2019-08-23 Updates · 2019-08-23 Updates
+
+> ⚠ A name or the quote above could not be matched to the documents mechanically — read the filing before relying on it.
 
 ### 2. Financials — the last three years
 
@@ -81,7 +86,7 @@
 
 ### 3. Track record — the outgoing management
 
-No outgoing person or owner is named (a new seat, or the documents do not say).
+**Earlier promoter and promoter group (names not stated)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

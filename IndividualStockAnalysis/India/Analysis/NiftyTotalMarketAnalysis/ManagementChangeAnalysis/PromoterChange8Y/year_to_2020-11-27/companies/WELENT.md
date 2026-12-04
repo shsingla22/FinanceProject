@@ -6,35 +6,35 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Intech Metals S.A., a member of the promoter category, was reclassified from Promoter to Public. BSE and NSE approved the application on 22 June 2020. No new promoter arrived, and the filings do not show any change in who controls the company.
+**Ownership — A promoter leaves; no new one arrives.** Intech Metals S.A., a member of the promoter group, was reclassified from the Promoter category to the Public category. BSE and NSE approved the application on 22 June 2020. No new promoter arrived, and the documents do not show the remaining promoters changing.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Intech Metals S.A. | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Intech Metals S.A.: not stated. *Basis: After the exchanges approved the reclassification on 22 June 2020.*
+**Final shareholding:** Outgoing promoter — Intech Metals S.A.: not stated; Staying promoter — Welspun Group (Promoters of Welspun Enterprises Limited): not stated. *Basis: After the exchanges approved the reclassification on 22 June 2020; percentages not stated.*
 
-**How the promoter left:** Reclassification — Intech Metals S.A. asked to be reclassified under Regulation 31A. The company applied to the exchanges in April 2020. BSE and NSE approved the move from Promoter to Public category on 22 June 2020. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Intech Metals S.A. left the promoter category by reclassification as public under Regulation 31A. The request was received in November 2019, the application was submitted in April 2020, and BSE and NSE approved it on 22 June 2020.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Intech Metals S.A., a member of the promoter category, was reclassified from Promoter to Public. BSE and NSE approved the application on 22 June 2020. No new promoter arrived, and the filings do not show any change in who controls the company.
+**What is happening:** Intech Metals S.A., a member of the promoter group, was reclassified from the Promoter category to the Public category. BSE and NSE approved the application on 22 June 2020. No new promoter arrived, and the documents do not show the remaining promoters changing.
 
 - **Leaving as promoter:** Intech Metals S.A.
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Welspun Group (Promoters of Welspun Enterprises Limited)
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Welspun Group promoters → Welspun Group promoters, without Intech Metals S.A. in the promoter category
 
-**Final shareholding:** Outgoing promoter — Intech Metals S.A.: not stated. *Basis: After the exchanges approved the reclassification on 22 June 2020.*
+**Final shareholding:** Outgoing promoter — Intech Metals S.A.: not stated; Staying promoter — Welspun Group (Promoters of Welspun Enterprises Limited): not stated. *Basis: After the exchanges approved the reclassification on 22 June 2020; percentages not stated.*
 
-**How the promoter left:** Reclassification — Intech Metals S.A. asked to be reclassified under Regulation 31A. The company applied to the exchanges in April 2020. BSE and NSE approved the move from Promoter to Public category on 22 June 2020. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Intech Metals S.A. left the promoter category by reclassification as public under Regulation 31A. The request was received in November 2019, the application was submitted in April 2020, and BSE and NSE approved it on 22 June 2020.
 
 **Share price since the announcement:** ₹77.55 (2019-11-15) → ₹713.20 on 2026-12-01: **+37.0% a year** (+819.7% in 7.0 years); Nifty 500 +13.9% a year (+150.8%). Price only, dividends not included.
 
-**How it was structured:** Intech Metals asked to be reclassified from promoter to public. The company applied to the exchanges, and BSE and NSE approved on 22 June 2020. The filings show no shares changing hands, no new promoter and no change of control; only Intech Metals' category changed.
+**How it was structured:** A single leg: reclassification of Intech Metals from the Promoter category to the Public category under Regulation 31A. The documents show no shares sold, issued or transferred. Intech Metals' holding is now counted as public; the Welspun Group promoters remain promoters. No open offer or new promoter is shown.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -43,16 +43,17 @@
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2019-11-15 | Welspun Enterprises told the exchanges it had received a request for reclassification of promoters under Regulation 31A. | — | — | ₹77.55 | −2.3% | — | — | — | — | Exchange filing, 15 Nov 2019 |
-| 2019-11-18 | Welspun Enterprises filed a further update with the exchanges on the reclassification of promoter. | — | — | ₹82.95 | +7.0% | +7.0% | — | — | — | Exchange filing, 18 Nov 2019 |
-| 2020-04-08 | Welspun Enterprises informed the exchanges that it had submitted the application for reclassification of promoter. | — | — | ₹46.75 | +4.9% | −43.6% | — | — | — | Exchange filing, 8 Apr 2020 |
-| 2020-06-22 | BSE and NSE approved the reclassification of Intech Metals from promoter category to public category. | — | — | ₹62.95 | −1.9% | +34.6% | — | — | — | Exchange filing, 23 Jun 2020 |
-| 2020-06-23 | Welspun Enterprises informed the exchanges of the BSE and NSE approval, further to its letter dated 7 April 2020. | — | — | ₹67.15 | +6.7% | +6.7% | — | — | — | Exchange filing, 23 Jun 2020 |
+| 2019-11-18 | Welspun Enterprises filed a further update with the exchanges on the reclassification of a promoter. | — | — | ₹82.95 | +7.0% | +7.0% | — | — | — | Exchange filing, 18 Nov 2019 |
+| 2020-04-07 | Welspun Enterprises wrote to the exchanges about the reclassification; the later filing refers to this letter. | — | — | ₹44.55 | +5.0% | −46.3% | — | — | — | Exchange filing, 23 Jun 2020 |
+| 2020-04-08 | Welspun Enterprises informed the exchange that the application for reclassification of the promoter had been submitted. | — | — | ₹46.75 | +4.9% | +4.9% | — | — | — | Exchange filing, 8 Apr 2020 |
+| 2020-06-22 | BSE and NSE approved the reclassification of Intech Metals from the Promoter category to the Public category. **Control: Welspun Group promoters.** | — | — | ₹62.95 | −1.9% | +34.6% | — | — | — | Exchange filing, 23 Jun 2020 |
+| 2020-06-23 | Welspun Enterprises informed the exchanges that the reclassification had been approved. **Control: Welspun Group promoters.** | — | — | ₹67.15 | +6.7% | +6.7% | — | — | — | Exchange filing, 23 Jun 2020 |
 
 **Share price over the change:** ₹79.35 on 2019-11-14, the last close before the first step → ₹713.20 on 2026-12-01: **+798.8%** (Nifty 500 +151.3% over the same days).
 
-**Before:** Intech Metals was classified in the promoter category; its holding is not stated. Other promoters' and public shareholders' holdings are not stated.
+**Before:** Welspun Group promoters, with Intech Metals in the promoter group: holding not stated. Intech Metals: not stated. Public shareholders: not stated.
 
-**After:** Intech Metals is classified as a public shareholder; its holding is not stated. Promoter group and public holdings are not stated. No change of control is shown.
+**After:** Welspun Group promoters, without Intech Metals: holding not stated. Intech Metals, now counted as public: not stated. Public shareholders: not stated.
 
 - In the documents: “Further to our letter dated April 7, 2020, kindly note that BSE Limited and the National Stock Exchange of India Limited have approved the application for reclassification of Intech Metals S.A. from Promoter category to Public category on June 22, 2020.”
 

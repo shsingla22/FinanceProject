@@ -5,25 +5,25 @@
   "2021-11-27"
  ],
  "E1": {
-  "filings": 3410,
+  "filings": 3466,
   "by_status": {
-   "read": 3263,
+   "read": 3319,
    "failed": 61,
    "no-text": 86
   },
-  "read_pct": 95.7,
+  "read_pct": 95.8,
   "by_category": {
    "Acquisition": {
-    "read": 52
+    "read": 56
    },
    "Allotment of Securities": {
-    "read": 53
+    "read": 72
    },
    "Amalgamation/Merger": {
     "read": 47
    },
    "Analysts/Institutional Investor Meet/Con. Call Updates": {
-    "read": 5
+    "read": 6
    },
    "Change in Management": {
     "read": 3
@@ -78,18 +78,18 @@
     "no-text": 7
    },
    "Outcome of Board Meeting": {
-    "read": 209,
+    "read": 210,
     "no-text": 7
    },
    "Post Offer Public Announcement": {
     "read": 2
    },
    "Preferential issue": {
-    "read": 4,
+    "read": 14,
     "no-text": 1
    },
    "Press Release": {
-    "read": 270
+    "read": 272
    },
    "Press Release (Revised)": {
     "read": 1
@@ -111,11 +111,14 @@
     "read": 348,
     "no-text": 3
    },
-   "Trading Window": {
+   "Statement of deviation(s) or variation(s) under Reg. 32": {
     "read": 1
    },
+   "Trading Window": {
+    "read": 2
+   },
    "Updates": {
-    "read": 828,
+    "read": 845,
     "no-text": 7
    },
    "Voluntary Delisting": {
@@ -158,7 +161,7 @@
      "from nil"
     ],
     "verdict": "change_of_control",
-    "what": "Tejas Networks had no promoter and was professionally managed. Tata Sons' subsidiary Panatone Finvest bought blocks on the exchange, subscribed to a preferential issue of shares and warrants at \u20b9258, made a 26% open offer, and was classified as promoter on 29 October 2021.",
+    "what": "Tejas Networks had no promoter. Tata Sons, through its subsidiary Panatone Finvest, bought 24.8% in block deals, was allotted new shares and warrants at \u20b9258, and made a 26% open offer. On 29 October 2021 Panatone was classified as promoter with control.",
     "reviewed": ""
    },
    {
@@ -176,7 +179,7 @@
      "below 50%"
     ],
     "verdict": "dilution_only",
-    "what": "The company issued new shares by preferential allotment. ACRE 54 Trust and another, not a promoter, took 31.44%. The promoters, Apex Spinning Mills and others, also subscribed for 20.76%, yet the promoter holding fell from 70.98% to 49.48%. No promoter arrived or left.",
+    "what": "On 28 October 2021 the company allotted 33,23,65,181 new shares at \u20b928.80 to seven promoter-group companies and eleven ACRE trusts. The promoter group's holding fell from 70.98% to 49.48%. The ACRE trusts hold 31.44% and are disclosed as not a promoter.",
     "reviewed": ""
    },
    {
@@ -192,7 +195,7 @@
     "change": -19.21,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The Government of India, acting through the Ministry of Steel, sold 7.49% of NMDC's capital in July 2021. Its holding fell to 60.79%. It remains the promoter and majority owner, and nobody arrived as a promoter.",
+    "what": "The Government of India, the promoter acting through the Ministry of Steel, sold 7.49% of NMDC's capital, disclosed in July 2021. It still holds 60.79% and remains the promoter in control. Nobody arrived as a promoter and nobody left.",
     "reviewed": ""
    },
    {
@@ -210,7 +213,7 @@
      "below 25%"
     ],
     "verdict": "dilution_only",
-    "what": "The promoter-and-group holding fell from 32.72% on 2021-09-30 to 24.14% on 2021-10-07. Promoters reported no sales. Mutual funds acquired large stakes via 'Others', and a mid-quarter shareholding pattern was filed, which points to a share issue by the company. No filing text confirms this.",
+    "what": "The promoter group's holding fell from 32.72% on 30 September 2021 to 24.14% on 7 October 2021, while promoters reported selling 0.0%. SBI Mutual Fund and Nippon Life India AMC acquired 7.42% and 6.99% as non-promoters. This points to a share issue, though no filing states it.",
     "reviewed": ""
    },
    {
@@ -226,7 +229,7 @@
     "change": -8.01,
     "crossed": [],
     "verdict": "none",
-    "what": "The record shows no ownership change in the window. The only shareholding figure inside it is 52.63% promoter-and-group holding at 30 September 2021. The earlier figure, 60.64%, is from December 2015, and no filing carries ownership language.",
+    "what": "The record shows no change in REC's ownership during the window. The promoter group held 52.63% at 30 September 2021. The only ownership-related filing is a routine annual promoter disclosure under the takeover regulations as at 31 March 2021.",
     "reviewed": ""
    },
    {
@@ -242,7 +245,7 @@
     "change": -6.28,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "The promoter-and-group holding fell from 88.5% on 30 September 2021 to 82.22% on 18 November 2021. Promoters sold no shares; the company was carrying out a fund-raising share issue. Nobody arrived as a promoter and nobody left.",
+    "what": "Promoter-and-group holding fell from 88.5% on 30 September 2021 to 82.22% on 18 November 2021. This coincided with a fund-raising under the SEBI ICDR Regulations, described as proposed on 15 November 2021. Promoters disclosed no sales, and no promoter arrived or left.",
     "reviewed": ""
    },
    {
@@ -258,7 +261,7 @@
     "change": -6.01,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "Promoter-group holding fell from 64.44% to 58.44% by 16 March 2021 with no promoter sale disclosed, which points to a share issue by the company. In July 2021 six Godrej family trusts sold 2.52% and Godrej Industries bought 2.53%. Nobody arrived or left.",
+    "what": "The promoter group's holding fell from 64.44% to 58.44% when the company issued shares in a qualified institutional placement in March 2021. In July 2021 six Godrej family trusts sold 0.42% each while Godrej Industries acquired 2.53%, leaving the group at 58.43%.",
     "reviewed": ""
    },
    {
@@ -276,7 +279,7 @@
      "below 50%"
     ],
     "verdict": "dilution_only",
-    "what": "The promoter-and-group holding fell from 53.06% on 30 September 2021 to 47.58% on 22 October 2021. Promoters reported no sales or purchases, so the fall points to new shares being issued. No filing text explains the issue. Nobody arrived or left as a promoter.",
+    "what": "The promoter group's holding fell from 53.06% on 30 September 2021 to 47.58% on 22 October 2021. Promoters sold and bought 0.0% in the window, so the fall points to new shares being issued, not a sale. Nobody arrived or left as promoter.",
     "reviewed": ""
    },
    {
@@ -294,7 +297,7 @@
      "to nil"
     ],
     "verdict": "promoter_exit",
-    "what": "The promoters and promoter group of Religare Enterprises were reclassified into the public category after NSE and BSE approved it on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.",
+    "what": "The stock exchanges approved the re-classification of Religare's Promoters and Promoter Group into the public category on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.",
     "reviewed": ""
    }
   ]
@@ -306,13 +309,13 @@
    {
     "symbol": "PFOCUS",
     "verdict": "stake_change_no_control_change",
-    "what": "A2R Holdings, owned by promoter Namit Malhotra, agreed to buy 33.12% of Prime Focus from IDBI Trusteeship, which held shares pledged by Reliance Mediaworks Financial Services for Credit Suisse. A mandatory open offer followed. The Malhotra promoters still control, holding 70.02% by September 2021.",
+    "what": "The Malhotra promoters, through A2R Holdings, agreed to buy 33.12% from Credit Suisse's debenture trustee, shares pledged by Reliance Mediaworks Financial Services, and made a mandatory open offer. Promoter holding rose from 33.02% to 70.02%. The same family remains promoter and in control.",
     "reviewed": ""
    },
    {
     "symbol": "VEDL",
     "verdict": "stake_change_no_control_change",
-    "what": "Vedanta Resources and its subsidiaries, already the promoters, bought 4.98% in a December 2020 bulk deal and 10.07% from public shareholders in a voluntary open offer at \u20b9235. Promoter group holding rose from 55.11% to 65.18%. Control did not change.",
+    "what": "Vedanta Resources and its subsidiaries, already the promoters, made a voluntary open offer at \u20b9235 and bought 10.07% from public shareholders. Promoter group holding rose from 55.11% to 65.18%. A further inter-se transfer of up to 9% between promoter entities was notified in November 2021.",
     "reviewed": ""
    }
   ],
@@ -1190,25 +1193,25 @@
   "verified_pct": 96.3,
   "unverified": [
    {
-    "symbol": "AVANTIFEED",
+    "symbol": "CGPOWER",
     "seat": "ownership",
     "checks": {
      "names_in_record": false,
      "quote_in_documents": true,
-     "final_holdings_in_record": null
+     "final_holdings_in_record": true
     },
-    "quote": "Pursuant to applications received by the Company regarding the request for re-classification of certain promoter shareholders to 'Public' category, and the appr"
+    "quote": "CG Power and Industrial Solutions Limited has informed the Exchange regarding allotment of 817757010 securities pursuant to Preferential Issue at its meeting he"
    }
   ],
-  "buyers_profiled": 9,
-  "buyers_quote_verified": 9,
+  "buyers_profiled": 10,
+  "buyers_quote_verified": 10,
   "judge_failures": []
  },
  "E9": {
   "timelines": 27,
   "read": 27,
   "with_steps": 27,
-  "agree_with_register": 23,
+  "agree_with_register": 21,
   "differ": [],
   "rows": [
    {
@@ -1226,37 +1229,13 @@
    {
     "symbol": "ALOKINDS",
     "read": true,
-    "legs": 2,
+    "legs": 4,
     "steps": 4,
-    "shown": 2,
-    "exchange_rows": 1,
-    "documents_say": 75.0,
-    "register_says": 75.0,
-    "gap": 0.0,
-    "reviewed": ""
-   },
-   {
-    "symbol": "ARVIND",
-    "read": true,
-    "legs": 2,
-    "steps": 6,
     "shown": 3,
     "exchange_rows": 1,
-    "documents_say": 42.59,
-    "register_says": 42.59,
-    "gap": 0.0,
-    "reviewed": ""
-   },
-   {
-    "symbol": "AVANTIFEED",
-    "read": true,
-    "legs": 1,
-    "steps": 4,
-    "shown": 1,
-    "exchange_rows": 1,
-    "documents_say": 43.68,
-    "register_says": 43.68,
-    "gap": 0.0,
+    "documents_say": null,
+    "register_says": 75.0,
+    "gap": null,
     "reviewed": ""
    },
    {
@@ -1276,7 +1255,7 @@
     "read": true,
     "legs": 1,
     "steps": 3,
-    "shown": 1,
+    "shown": 2,
     "exchange_rows": 1,
     "documents_say": 40.66,
     "register_says": 40.66,
@@ -1293,6 +1272,18 @@
     "documents_say": 46.82,
     "register_says": 46.82,
     "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CGPOWER",
+    "read": true,
+    "legs": 2,
+    "steps": 3,
+    "shown": 3,
+    "exchange_rows": 1,
+    "documents_say": null,
+    "register_says": 52.7,
+    "gap": null,
     "reviewed": ""
    },
    {
@@ -1322,9 +1313,9 @@
    {
     "symbol": "ESCORTS",
     "read": true,
-    "legs": 5,
-    "steps": 28,
-    "shown": 11,
+    "legs": 4,
+    "steps": 27,
+    "shown": 12,
     "exchange_rows": 1,
     "documents_say": 36.59,
     "register_says": 36.59,
@@ -1335,8 +1326,8 @@
     "symbol": "HCG",
     "read": true,
     "legs": 6,
-    "steps": 30,
-    "shown": 10,
+    "steps": 31,
+    "shown": 8,
     "exchange_rows": 1,
     "documents_say": 68.41,
     "register_says": 68.41,
@@ -1348,7 +1339,7 @@
     "read": true,
     "legs": 1,
     "steps": 5,
-    "shown": 2,
+    "shown": 4,
     "exchange_rows": 1,
     "documents_say": 55.13,
     "register_says": 55.13,
@@ -1359,8 +1350,8 @@
     "symbol": "JKCEMENT",
     "read": true,
     "legs": 3,
-    "steps": 10,
-    "shown": 4,
+    "steps": 12,
+    "shown": 5,
     "exchange_rows": 1,
     "documents_say": 57.62,
     "register_says": 57.62,
@@ -1370,8 +1361,8 @@
    {
     "symbol": "JUSTDIAL",
     "read": true,
-    "legs": 5,
-    "steps": 21,
+    "legs": 4,
+    "steps": 22,
     "shown": 11,
     "exchange_rows": 5,
     "documents_say": 51.68,
@@ -1382,7 +1373,7 @@
    {
     "symbol": "LLOYDSENGG",
     "read": true,
-    "legs": 3,
+    "legs": 2,
     "steps": 20,
     "shown": 7,
     "exchange_rows": 1,
@@ -1406,8 +1397,8 @@
    {
     "symbol": "OLECTRA",
     "read": true,
-    "legs": 2,
-    "steps": 8,
+    "legs": 4,
+    "steps": 10,
     "shown": 7,
     "exchange_rows": 5,
     "documents_say": 51.74,
@@ -1419,7 +1410,7 @@
     "symbol": "PNBHOUSING",
     "read": true,
     "legs": 5,
-    "steps": 19,
+    "steps": 20,
     "shown": 6,
     "exchange_rows": 2,
     "documents_say": 32.58,
@@ -1430,9 +1421,9 @@
    {
     "symbol": "POONAWALLA",
     "read": true,
-    "legs": 5,
-    "steps": 26,
-    "shown": 14,
+    "legs": 6,
+    "steps": 30,
+    "shown": 10,
     "exchange_rows": 5,
     "documents_say": 72.52,
     "register_says": 72.52,
@@ -1466,7 +1457,7 @@
    {
     "symbol": "STAR",
     "read": true,
-    "legs": 2,
+    "legs": 3,
     "steps": 5,
     "shown": 5,
     "exchange_rows": 1,
@@ -1478,9 +1469,9 @@
    {
     "symbol": "SWSOLAR",
     "read": true,
-    "legs": 4,
-    "steps": 19,
-    "shown": 9,
+    "legs": 5,
+    "steps": 23,
+    "shown": 6,
     "exchange_rows": 5,
     "documents_say": null,
     "register_says": 69.36,
@@ -1492,7 +1483,7 @@
     "read": true,
     "legs": 2,
     "steps": 3,
-    "shown": 2,
+    "shown": 1,
     "exchange_rows": 1,
     "documents_say": 58.86,
     "register_says": 58.86,
@@ -1503,7 +1494,7 @@
     "symbol": "TEJASNET",
     "read": true,
     "legs": 8,
-    "steps": 25,
+    "steps": 24,
     "shown": 12,
     "exchange_rows": 5,
     "documents_say": 37.37,
@@ -1514,9 +1505,9 @@
    {
     "symbol": "THYROCARE",
     "read": true,
-    "legs": 4,
-    "steps": 16,
-    "shown": 8,
+    "legs": 3,
+    "steps": 18,
+    "shown": 6,
     "exchange_rows": 12,
     "documents_say": 71.22,
     "register_says": 71.22,
@@ -1527,12 +1518,24 @@
     "symbol": "VIYASH",
     "read": true,
     "legs": 7,
-    "steps": 18,
-    "shown": 9,
+    "steps": 22,
+    "shown": 12,
     "exchange_rows": 1,
     "documents_say": null,
     "register_says": 53.52,
     "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "VMART",
+    "read": true,
+    "legs": 4,
+    "steps": 5,
+    "shown": 3,
+    "exchange_rows": 1,
+    "documents_say": 46.44,
+    "register_says": 46.44,
+    "gap": 0.0,
     "reviewed": ""
    }
   ]
@@ -1554,30 +1557,40 @@
     "read_as": "stays listed",
     "in_report": true,
     "reviewed": ""
+   },
+   {
+    "symbol": "VMART",
+    "filings": 1,
+    "first": "2021-01-22",
+    "passage": "DENSILK : Record Date Garden Silk Mills Limited has informed the Exchange that Record date for the purpose of delisting of Equity Shares from BSE and NSE is 28-Jan-2021.",
+    "read_as": "not stated",
+    "in_report": true,
+    "reviewed": ""
    }
   ],
-  "unreviewed": []
+  "unreviewed": [
+   "VMART"
+  ]
  },
  "E11": {
   "changes": 27,
-  "both_sides_stated": 16,
+  "both_sides_stated": 17,
   "not_stated": [
+   "AARTIIND",
    "ALOKINDS",
-   "ARVIND",
-   "AVANTIFEED",
    "AXISBANK",
    "BSOFT",
    "CEATLTD",
+   "CGPOWER",
    "ELGIEQUIP",
    "ERIS",
    "HCG",
-   "JKCEMENT",
-   "TATACOMM"
+   "JKCEMENT"
   ],
   "figure_not_in_record": [],
   "route_stated": 27,
   "no_route": [],
-  "agree_with_register": 12,
+  "agree_with_register": 14,
   "differ_from_register": [
    "JUSTDIAL",
    "POONAWALLA"
@@ -1587,7 +1600,7 @@
    {
     "symbol": "AARTIIND",
     "status": "completed",
-    "outgoing": "n/a",
+    "outgoing": null,
     "incoming": "n/a",
     "staying": 44.21,
     "new_promoter_group": 44.21,
@@ -1605,43 +1618,11 @@
     "status": "completed",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
+    "staying": 75.0,
+    "new_promoter_group": 75.0,
     "register": 75.0,
     "register_date": "2021-09-30",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
-    "symbol": "ARVIND",
-    "status": "completed",
-    "outgoing": null,
-    "incoming": "n/a",
-    "staying": 42.59,
-    "new_promoter_group": 42.59,
-    "register": 42.59,
-    "register_date": "2021-09-30",
     "gap": 0.0,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
-    "symbol": "AVANTIFEED",
-    "status": "in progress",
-    "outgoing": null,
-    "incoming": "n/a",
-    "staying": null,
-    "new_promoter_group": null,
-    "register": 43.68,
-    "register_date": "2021-09-30",
-    "gap": null,
     "in_record": null,
     "routes": "Reclassification",
     "says_open_offer": false,
@@ -1692,6 +1673,22 @@
     "gap": 0.0,
     "in_record": null,
     "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CGPOWER",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": 52.7,
+    "staying": "n/a",
+    "new_promoter_group": 52.7,
+    "register": 52.7,
+    "register_date": "2021-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Preferential issue",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -1851,7 +1848,7 @@
     "register_date": "2021-09-30",
     "gap": null,
     "in_record": true,
-    "routes": "Other + Market sale / OFS + Reclassification",
+    "routes": "Share purchase (buyout) + Market sale / OFS + Reclassification",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -1861,8 +1858,8 @@
     "status": "in progress",
     "outgoing": "n/a",
     "incoming": 50.1,
-    "staying": 32.58,
-    "new_promoter_group": 82.68,
+    "staying": null,
+    "new_promoter_group": null,
     "register": 32.58,
     "register_date": "2021-09-30",
     "gap": null,
@@ -1890,16 +1887,16 @@
    },
    {
     "symbol": "PRIVISCL",
-    "status": "in progress",
-    "outgoing": "n/a",
+    "status": "completed",
+    "outgoing": 0.0,
     "incoming": "n/a",
     "staying": 74.06,
     "new_promoter_group": 74.06,
     "register": 74.06,
     "register_date": "2021-09-30",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Reclassification",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -1941,8 +1938,8 @@
     "status": "in progress",
     "outgoing": "n/a",
     "incoming": 40.0,
-    "staying": 26.48,
-    "new_promoter_group": 66.48,
+    "staying": 34.1,
+    "new_promoter_group": 74.1,
     "register": 69.36,
     "register_date": "2021-09-30",
     "gap": null,
@@ -1955,15 +1952,15 @@
    {
     "symbol": "TATACOMM",
     "status": "completed",
-    "outgoing": null,
+    "outgoing": 0.0,
     "incoming": "n/a",
     "staying": 58.86,
     "new_promoter_group": 58.86,
     "register": 58.86,
     "register_date": "2021-09-30",
     "gap": 0.0,
-    "in_record": null,
-    "routes": "Market sale / OFS",
+    "in_record": true,
+    "routes": "Market sale / OFS + Other",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -2015,35 +2012,50 @@
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
+   },
+   {
+    "symbol": "VMART",
+    "status": "in progress",
+    "outgoing": 2.17,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": 46.44,
+    "register_date": "2021-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
    }
   ],
   "unreviewed": [
+   "AARTIIND",
    "ALOKINDS",
-   "ARVIND",
-   "AVANTIFEED",
    "AXISBANK",
    "BSOFT",
    "CEATLTD",
+   "CGPOWER",
    "ELGIEQUIP",
    "ERIS",
    "HCG",
    "JKCEMENT",
    "JUSTDIAL",
-   "POONAWALLA",
-   "TATACOMM"
+   "POONAWALLA"
   ]
  },
  "E12": {
-  "timeline_rows": 386,
-  "priced": 366,
+  "timeline_rows": 403,
+  "priced": 383,
   "future_dates": 0,
   "no_price": 20,
   "compared": 0,
   "agree": 0,
   "differ": [],
   "second_source": "_all_daily_long.csv",
-  "actions": 3,
-  "actions_borne_out": 3,
+  "actions": 4,
+  "actions_borne_out": 4,
   "actions_not_borne_out": [],
   "returns": {
    "changes": 27,

@@ -4,7 +4,7 @@
 
 | | |
 |---|---:|
-| 1. Companies where the ownership is changing | **23** — 4 new controlling owner, 2 new co-promoter, 17 promoter exit; 9 in progress; 9 of them the exit of a promoter who held under 5% |
+| 1. Companies where the ownership is changing | **24** — 4 new controlling owner, 3 new co-promoter, 17 promoter exit; 9 in progress; 9 of them the exit of a promoter who held under 5% |
 | 3. MD / CEO changes | **0** at 0 companies |
 | 4. New MDs / CEOs analysed | **0** |
 
@@ -23,6 +23,7 @@ Each row gives the **outgoing promoter** and what it holds at the end (0% when i
 | **STYRENIX** — Styrenix Performance Materials Ltd. | New controlling owner | INEOS | **0%** (was 75%) | Agrawal family (Shiva Performance Materials Private Limited) | **62.73%** | Share purchase (buyout) + Open offer | nobody | 75.0% → 61.19% | completed, first shown 2022-08-01 | ₹859.00 (2022-08-01) | ₹1,761.30 | **+18.0% a year** (+105.0% in 4.3 years) |
 | **AMBUJACEM** — Ambuja Cements Ltd. | New controlling owner | Holderfin B.V. | **0%** (was 63.11%) on completion | Adani Group (Endeavour Trade and Investment Ltd) | **63.15%** on completion | Parent acquired (indirect) + Open offer | nobody | 63.26% → 63.22% | in progress, first shown 2022-05-16 | ₹368.00 (2022-05-16) | ₹386.60 | **+1.1% a year** (+5.1% in 4.5 years) |
 | **ESCORTS** — Escorts Kubota Ltd. | New co-promoter | nobody | — | Kubota Corporation | **44.8%** | Preferential issue + Open offer | Nanda family: **28.1%** (was 36.59%) | 36.59% → 72.9% | completed, first shown 2021-11-18 | ₹1,802.85 (2021-11-18) | ₹2,771.70 | **+8.9% a year** (+53.7% in 5.0 years) |
+| **JUSTDIAL** — Justdial Ltd. | New co-promoter | nobody | — | Reliance Industries group (Reliance Retail Ventures Limited) | **67%** | Share purchase (buyout) + Preferential issue + Open offer | V.S.S. Mani family (Venkatachalam Sthanu Subramani and family): **10.7%** | 51.68% → 76.98% | completed, first shown 2021-07-16 | ₹1,072.70 (2021-07-16) | ₹720.10 | **−7.1% a year** (−32.9% in 5.4 years) |
 | **SWSOLAR** — Sterling and Wilson Renewable Energy Ltd. | New co-promoter | nobody | — | Reliance Industries (Reliance New Energy Limited) | **40%** | Preferential issue + Share purchase (buyout) + Open offer | Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Khurshed Daruvala (Khurshed Yazdi Daruvala): **38.56%** (was 60.35%) | 69.36% → 76.69% | completed, first shown 2021-10-10 | ₹459.90 (2021-10-11) | ₹164.46 | **−18.1% a year** (−64.2% in 5.1 years) |
 | **EMBDL** — Embassy Developments Ltd. | Promoter exit | Sameer Gehlaut | **0.03%** (was 6.15%) | nobody | — | Promoter left by: Market sale / OFS + Reclassification | nobody | 6.15% → 0.0% | completed, first shown 2022-01-01 | ₹162.50 (2022-01-03) | ₹51.09 | **−21.0% a year** (−68.6% in 4.9 years) |
 | **ERIS** — Eris Lifesciences Ltd. | Promoter exit | Himanshu Jayantbhai Shah family (Himanshu Jayantbhai Shah and 11 relatives) | not stated | nobody | — | Promoter left by: Reclassification | Kaushal Shah and the remaining promoter group: **52.29%** | 52.68% → 52.29% | completed, first shown 2021-08-05 | ₹747.90 (2021-08-05) | ₹1,303.20 | **+11.0% a year** (+74.2% in 5.3 years) |
@@ -50,6 +51,7 @@ Each row gives the **outgoing promoter** and what it holds at the end (0% when i
 | **GODREJIND** — Godrej Industries Ltd. | Godrej family | — | — | 67.18% → 67.17% | Godrej family trusts transferred about 20% of the capital off-market to family members Jamshyd Godrej, Navroze Godrej, Raika Godrej and Nyrika Holkar in March and June 2022. Total promoter-group holding stayed at about 67.2%. No outsider arrived and no family left. |
 | **HDFCAMC** — HDFC Asset Management Company Ltd. | HDFC Bank | Housing Development Finance Corporation Limited | HDFC Bank Limited | 68.85% → 62.8% | HDFC Ltd., the parent of HDFC AMC, is to amalgamate into HDFC Bank under a composite scheme. SEBI gave in-principle approvals in August 2022 for the resulting change in control of the Company from HDFC Ltd. to HDFC Bank. NCLT and other approvals are pending. |
 | **HDFCLIFE** — HDFC Life Insurance Company Ltd. | HDFC Bank | Housing Development Finance Corporation Limited | HDFC Bank Limited | 53.81% → 50.32% | Promoter Housing Development Finance Corporation Limited is to be amalgamated into HDFC Bank Limited under a proposed composite scheme, making HDFC Bank the promoter of HDFC Life. PFRDA approved the change on 11 November 2022. Earlier, the Exide share issue diluted promoters. |
+| **J&KBANK** — Jammu & Kashmir Bank Ltd. | Government (UT of Ladakh) | — | Finance Secretary, UT of Ladakh | 68.18% → 68.03% | The Finance Secretary, UT of Ladakh acquired 4.5% of the bank by an inter-se transfer among promoters, disclosed on 25 October 2022. Total promoter holding stayed at 68.03%. The bank remains government-owned and government-controlled. The transferor is not named in the documents. |
 | **REFEX** — Refex Industries Ltd. | Anil Jain | — | — | 49.72% → 52.7% | Managing Director and promoter Anil Jain moved 22.75% of Refex to promoter company Sherisha Technologies by inter-se transfer. Sherisha's 44.7% then passed to promoter entity SunEdison Energy India under a scheme of arrangement. A preferential allotment lifted that to 47.46%. The promoter group is unchanged. |
 | **VEDL** — Vedanta Ltd. | Anil Agarwal family (Vedanta promoter group) | — | — | 65.18% → 69.69% | Promoter-group entities Finsider International and Westglobe moved 7.6% of Vedanta to another promoter-group entity, Vedanta Holdings Mauritius II, as an internal restructuring. Separately, Twin Star and Vedanta Netherland Investment added 4.51%, taking the promoter group from 65.18% to 69.69%. |
 
@@ -281,65 +283,119 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 **Still to come:** Cancelling 21,442,343 welfare trust shares awaits shareholder and NCLT approval. Merging the two Kubota joint ventures and Escorts Finance is under evaluation. Kubota's open offer for Escorts Finance and AGM approval of the new directors remain. Dates not stated.
 
+#### JUSTDIAL — Justdial Ltd.
+
+**What is happening:** Reliance Retail Ventures took sole control of Just Dial on 1 September 2021, before this window opened. The open offer's result shows in the December 2021 register, where promoter holding rose from 51.68% to 77.66%. The founder family remains a promoter without control.
+
+- **Leaving as promoter:** nobody
+- **Staying as promoter:** V.S.S. Mani family (Venkatachalam Sthanu Subramani and family), 10.7%
+- **Arriving as promoter:** Reliance Industries group (Reliance Retail Ventures Limited), 67%
+- **Control:** The founder, Venkatachalam Sthanu Subramani, and family → Reliance Retail Ventures (sole control); founder family remains a non-controlling promoter
+
+**Final shareholding:** New promoter — Reliance Industries group (Reliance Retail Ventures Limited): **67%**; Staying promoter — V.S.S. Mani family (Venkatachalam Sthanu Subramani and family): **10.7%**. *Basis: Inferred from the 31 December 2021 register (77.66%), assuming the founders' holding was unchanged after September 2021.*
+
+**How the stake was acquired:** Share purchase (buyout) + Preferential issue + Open offer — Reliance Retail Ventures bought 15.62% from the founder under a share purchase agreement at ₹1,020 on 20 July 2021. It was allotted 25.33% in a preferential issue at ₹1,022.25 on 1 September 2021. It then made an open offer for 26.00% at ₹1,022.25.
+
+**Share price since the announcement:** ₹1,072.70 (2021-07-16) → ₹720.10 on 2026-12-01: **−7.1% a year** (−32.9% in 5.4 years); Nifty 500 +11.1% a year (+76.5%). Price only, dividends not included.
+
+**How it was structured:** Reliance Retail Ventures first bought 13,061,163 shares (15.62%) from founder V.S.S. Mani at ₹1,020 on 20 July 2021. It then subscribed to 21,177,636 new shares at ₹1,022.25 on 1 September 2021, reaching 40.98% and sole control. A mandatory open offer for up to 21,736,894 shares (26.00%) at ₹1,022.25 followed, lifting promoter holding to 77.66%.
+
+| Leg | From | To | Shares | % of capital | Price | Value | Status |
+|---|---|---|---:|---:|---:|---:|---|
+| share purchase agreement | V.S.S. Mani (founder) | Reliance Retail Ventures | 13,061,163 | 15.62% | ₹1,020 | ₹1,332.24 crore | completed |
+| preferential issue | Just Dial (new shares) | Reliance Retail Ventures | 21,177,636 | 25.33% | ₹1,022.25 | ₹2,164.88 crore | completed |
+| open offer | public shareholders | Reliance Retail Ventures | — | — | ₹1,022.25 | — | completed |
+
+| Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2021-07-16 | Just Dial's board approved a preferential issue of 21,177,636 shares to Reliance Retail Ventures, subject to shareholder approval. **Control: V.S.S. Mani family.** | — | ₹1,022.25 | ₹1,072.70 | −3.1% | — | — | — | — | Letter of Offer, 14 Sep 2021 |
+| 2021-07-16 | Reliance Retail Ventures signed the share purchase, share subscription and shareholders' agreements with Just Dial and the Mani family. | — | — | ₹1,072.70 | −3.1% | — | — | — | — | Letter of Offer, 14 Sep 2021 |
+| 2021-07-16 | Public announcement of a mandatory open offer for up to 21,736,894 shares, 26.00% of emerging voting capital. | — | ₹1,022.25 | ₹1,072.70 | −3.1% | — | — | — | — | Letter of Offer, 14 Sep 2021 |
+| 2021-07-19 | Reliance Retail Ventures signed the cash escrow and share escrow agreements with HDFC Bank and JM Financial. | — | — | ₹1,018.15 | −5.1% | −5.1% | — | — | — | Letter of Offer, 14 Sep 2021 |
+| 2021-07-20 | Reliance Retail Ventures bought the sale shares from V.S.S. Mani through the stock exchange; they were held in share escrow. | 13,061,163 shares (15.62%) | ₹1,020 | ₹988.85 | −2.9% | −2.9% | 15.62% | — | — | Letter of Offer, 14 Sep 2021 |
+| 2021-08-13 | Just Dial's shareholders approved the preferential issue to Reliance Retail Ventures. | — | — | ₹957.05 | −0.1% | −3.2% | — | — | — | Letter of Offer, 14 Sep 2021 |
+| 2021-09-01 | Just Dial allotted the subscription shares to Reliance Retail Ventures, raising paid-up capital to 83,545,631 shares. **Control: Reliance Retail Ventures.** | 21,177,636 shares (25.33%) | ₹1,022.25 | ₹958.10 | +0.5% | +0.1% | 40.98% | — | — | Allotment disclosure, 2 Sep 2021 |
+| 2021-09-01 | Reliance Retail Ventures acquired sole control and became promoter; six nominee directors joined the board and three directors resigned. | — | — | ₹958.10 | +0.5% | +0.1% | 40.98% | — | — | Board meeting update, 2 Sep 2021 |
+| 2021-09-01 | Reliance Retail Ventures funded the full open-offer escrow, and the sale shares moved from share escrow to its demat account. | — | — | ₹958.10 | +0.5% | +0.1% | 40.98% | — | — | Offer Opening Announcement, 21 Sep 2021 |
+| 2021-09-06 | *Reliance Retail Ventures Limited (not a promoter) acquired via others, trades of 01-SEP-2021 to 01-SEP-2021* *— holds 40.98% after* | 40.98% of the capital | — | ₹989.05 | −0.3% | +3.2% | — | — | — | *Reg 29 disclosure* |
+| 2021-09-23 | The open offer tendering period opened. | — | ₹1,022.25 | ₹989.15 | +0.3% | +0.0% | — | — | — | Offer Opening Announcement, 21 Sep 2021 |
+| 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹989.20 | −0.1% | +0.0% | — | — | **51.68%** | *NSE shareholding register* |
+| 2021-10-06 | The open offer tendering period was scheduled to close; the number of shares tendered is not stated. | — | ₹1,022.25 | ₹1,011.55 | +3.0% | +2.3% | — | — | — | Offer Opening Announcement, 21 Sep 2021 |
+| 2021-10-21 | *Reliance Retail Ventures Limited (promoter) acquired via others, trades of 14-OCT-2021 to 14-OCT-2021* *— holds 67% after* | 26.02% of the capital | — | ₹866.80 | −1.8% | −14.3% | — | — | — | *Reg 29 disclosure* |
+| 2021-12-31 | *Promoter-and-group holding at the quarter end (was 51.68%)* | — | — | ₹817.05 | +3.1% | −5.7% | — | — | **77.66%** | *NSE shareholding register* |
+| 2022-06-30 | *Promoter-and-group holding at the quarter end (was 77.64%)* | — | — | ₹565.25 | −0.1% | −30.8% | — | — | **77.05%** | *NSE shareholding register* |
+| 2022-09-30 | *Promoter-and-group holding at the quarter end (was 77.05%)* | — | — | ₹568.95 | +2.4% | +0.7% | — | — | **76.98%** | *NSE shareholding register* |
+
+*9 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [JUSTDIAL](companies/JUSTDIAL.md).*
+
+**Share price over the change:** ₹1,107.05 on 2021-07-15, the last close before the first step → ₹720.10 on 2026-12-01: **−35.0%** (Nifty 500 +76.7% over the same days).
+
+**Before:** The V.S.S. Mani family were the promoters and controlled Just Dial. Their percentage and the public's before the deal are not stated. Reliance Retail Ventures is not shown holding any shares.
+
+**After:** Reliance Retail Ventures holds 67% with sole control and the V.S.S. Mani family 10.7%, a promoter group of 77.66% at December 2021 (76.98% at September 2022). The public holds the rest.
+
+**Still to come:** The Letter of Offer says Reliance Retail Ventures will restore the 25% minimum public shareholding if breached; date not stated. Shareholder approval of the amended articles was pending; date not stated.
+
 #### SWSOLAR — Sterling and Wilson Renewable Energy Ltd.
 
-**What is happening:** Reliance New Energy, a wholly owned subsidiary of Reliance Industries, became a promoter and took a 40.00% stake through a preferential issue, purchases from the existing promoters and an open offer. Shapoorji Pallonji and Khurshed Daruvala sold part of their holdings but remain promoters.
+**What is happening:** Reliance New Energy, a wholly owned subsidiary of Reliance Industries, acquired 40.00% of the company through a preferential issue, purchases from the promoters and an open offer, all at ₹375. Shapoorji Pallonji and Khurshed Daruvala sold part of their stakes but remain promoters.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited), 50.58% → 24.95%; Khurshed Daruvala (Khurshed Yazdi Daruvala), 9.77% → 6%
 - **Arriving as promoter:** Reliance Industries (Reliance New Energy Limited), 40%
 - **Control:** Shapoorji Pallonji Group and Khurshed Daruvala → Reliance Industries (40%) as co-promoter with Shapoorji Pallonji Group and Khurshed Daruvala
 
-**Final shareholding:** New promoter — Reliance Industries (Reliance New Energy Limited): **40%**; Staying promoter — Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Khurshed Daruvala (Khurshed Yazdi Daruvala): **38.56%** (was 60.35%). *Basis: 31 March 2022 register: promoter group 78.56% less Reliance 40.00%; SPCPL and Daruvala alone hold 30.95%.*
+**Final shareholding:** New promoter — Reliance Industries (Reliance New Energy Limited): **40%**; Staying promoter — Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited); Khurshed Daruvala (Khurshed Yazdi Daruvala): **38.56%** (was 60.35%). *Basis: Reliance at 10 February 2022; staying promoter group derived from 78.56% register total at 31 March 2022.*
 
-**How the stake was acquired:** Preferential issue + Share purchase (buyout) + Open offer — Reliance subscribed to 2,93,33,333 new shares (15.46%) by preferential issue at ₹375. It bought 9.70% from Shapoorji Pallonji on 6 January 2022 and took 4.47% in the open offer at ₹375. It then bought 10.37% from Shapoorji Pallonji and Daruvala on 9 February 2022.
+**How the stake was acquired:** Preferential issue + Share purchase (buyout) + Open offer — Reliance subscribed to 15.46% in a preferential issue on 30 December 2021. It bought 9.70% from Shapoorji Pallonji on 6 January 2022, took 4.47% in the open offer, and bought about 10.37% more from Shapoorji Pallonji and Daruvala on 9 February 2022. Every route was at ₹375.
 
 **Share price since the announcement:** ₹459.90 (2021-10-11) → ₹164.46 on 2026-12-01: **−18.1% a year** (−64.2% in 5.1 years); Nifty 500 +9.2% a year (+57.2%). Price only, dividends not included.
 
-**How it was structured:** Reliance New Energy first subscribed to a preferential issue giving it 15.46%. It then bought 18,400,000 shares (9.70%) from Shapoorji Pallonji. The open offer for 25.90% drew only 4.47%. A final purchase of 19,667,750 shares from Shapoorji Pallonji and Khurshed Daruvala took it to 40.00%. Every leg was priced at ₹375.
+**How it was structured:** Reliance New Energy first subscribed to a preferential issue, taking 15.46% and becoming a promoter. It then bought 18,400,000 shares from Shapoorji Pallonji. The open offer for 25.90% drew only 4.47%. Shapoorji Pallonji and Khurshed Daruvala then sold the remaining shares needed to bring Reliance to exactly 40.00%. Every leg was at ₹375.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| preferential issue | Sterling and Wilson (the company) | Reliance New Energy | 29,333,333 | 15.46% | ₹375 | ₹1,100 crore | completed |
+| preferential issue | Sterling and Wilson (new shares) | Reliance New Energy | 29,333,333 | 15.46% | ₹375 | ₹1,100 crore | completed |
 | share purchase agreement | Shapoorji Pallonji (Tranche 1) | Reliance New Energy | 18,400,000 | 9.7% | ₹375 | — | completed |
 | open offer | public shareholders | Reliance New Energy | 8,476,251 | 4.47% | ₹375 | — | completed |
-| share purchase agreement | Shapoorji Pallonji and Khurshed Daruvala | Reliance New Energy | 19,667,750 | — | ₹375 | — | completed |
+| share purchase agreement | Shapoorji Pallonji (remaining sale shares) | Reliance New Energy | 15,380,904 | — | ₹375 | — | completed |
+| share purchase agreement | Khurshed Daruvala (remaining sale shares) | Reliance New Energy | 4,286,846 | — | ₹375 | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹400.00 | −3.5% | — | — | — | **69.36%** | *NSE shareholding register* |
-| 2021-10-10 | Share subscription agreement and share purchase agreement were signed, targeting a 40.00% holding for Reliance New Energy. **Control: Shapoorji Pallonji and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 50.58% | — | Public Announcement, 10 Oct 2021 |
+| 2021-10-10 | Reliance New Energy signed the share subscription agreement with the company and the share purchase agreement with Shapoorji Pallonji and Khurshed Daruvala. **Control: Shapoorji Pallonji Group and Khurshed Daruvala.** | — | ₹375 | ₹459.90 (next session, 2021-10-11) | +5.7% | +15.0% | 0% | 50.58% | 69.36% | Public Announcement, 10 Oct 2021 |
+| 2021-10-11 | Reliance New Energy signed the open offer escrow agreement with Axis Bank and Edelweiss. | — | — | ₹459.90 | +5.7% | +15.0% | 0% | — | — | Letter of Offer, 23 Dec 2021 |
 | 2021-11-18 | *Kainaz Khurshed Daruvala (promoter) acquired via inter-se transfer, trades of 23-DEC-2020 to 23-DEC-2020* *— holds 8.11% after* | 8.11% of the capital | — | ₹399.05 | −2.9% | −13.2% | — | — | — | *Reg 29 disclosure* |
 | 2021-11-18 | *Khurshed Yazdi Daruvala (promoter) sold via inter-se transfer, trades of 23-DEC-2020 to 23-DEC-2020* *— holds 17.63% after* | 8.11% of the capital | — | ₹399.05 | −2.9% | −13.2% | — | — | — | *Reg 29 disclosure* |
 | 2021-11-18 | *Khurshed Yazdi Daruvala (promoter) sold via others, trades of 19-MAR-2021 to 19-MAR-2021* *— holds 14.76% after* | 1% of the capital | — | ₹399.05 | −2.9% | −13.2% | — | — | — | *Reg 29 disclosure* |
 | 2021-11-18 | *Khurshed Yazdi Daruvala (promoter) sold via others, trades of 31-MAR-2021 to 31-MAR-2021* *— holds 9.77% after* | 4.99% of the capital | — | ₹399.05 | −2.9% | −13.2% | — | — | — | *Reg 29 disclosure* |
-| 2021-12-29 | The company, the selling promoters and Reliance New Energy signed an indemnity agreement covering claims above ₹300 crore. | — | — | ₹378.90 | −0.5% | −5.0% | — | — | — | Board outcome, 14 Feb 2022 |
-| 2021-12-30 | The board allotted 29,333,333 new shares to Reliance New Energy, raising the share count to 189,693,333. | 29,333,333 shares (15.46%) | ₹375 | ₹382.70 | +1.0% | +1.0% | 15.46% | — | 74.1% | Allotment disclosure, 30 Dec 2021 |
-| 2021-12-30 | Reliance New Energy was classified as a promoter alongside the existing promoters and promoter group. **Control: Shapoorji Pallonji, Khurshed Daruvala and Reliance.** | — | — | ₹382.70 | +1.0% | +1.0% | 15.46% | — | 74.1% | First Addendum, 31 Dec 2021 |
+| 2021-12-29 | The company, the selling promoters and Reliance New Energy signed an indemnity agreement covering identified claims above ₹300 crore. | — | — | ₹378.90 | −0.5% | −5.0% | 0% | — | — | Board meeting outcome, 14 Feb 2022 |
+| 2021-12-30 | The company allotted 29,333,333 new shares to Reliance New Energy, raising its share capital from 160,360,000 to 189,693,333 shares. | 29,333,333 shares (15.46%) | ₹375 | ₹382.70 | +1.0% | +1.0% | 15.46% | — | 74.1% | Allotment disclosure, 30 Dec 2021 |
+| 2021-12-30 | Reliance New Energy was classified as a promoter alongside the existing promoters and promoter group. **Control: Reliance, Shapoorji Pallonji and Khurshed Daruvala as co-promoters.** | — | — | ₹382.70 | +1.0% | +1.0% | 15.46% | — | 74.1% | Addendum to LOF, 31 Dec 2021 |
 | 2021-12-30 | *Promoter-and-group holding at the quarter end (was 69.36%)* | — | — | ₹382.70 | +1.0% | +1.0% | — | — | **74.1%** | *NSE shareholding register* |
 | 2022-01-04 | *Reliance New Energy Solar Limited and PAC (promoter) acquired via preferential allotment, trades of 30-DEC-2021 to 30-DEC-2021* *— holds 15.46% after* | 15.46% of the capital | — | ₹383.50 | −0.7% | +0.2% | — | — | — | *Reg 29 disclosure* |
-| 2022-01-06 | Shapoorji Pallonji sold the 18,400,000 Tranche 1 shares to Reliance New Energy off-market. | 18,400,000 shares (9.7%) | ₹375 | ₹377.50 | −1.2% | −1.6% | — | — | — | Second Addendum, 8 Jan 2022 |
+| 2022-01-06 | Shapoorji Pallonji sold the 18,400,000 Tranche 1 shares to Reliance New Energy in an off-market transaction. | 18,400,000 shares (9.7%) | ₹375 | ₹377.50 | −1.2% | −1.6% | — | — | — | Second Addendum, 8 Jan 2022 |
 | 2022-01-07 | *Shapoorji Pallonji and Company Private Limited (promoter) sold via others, trades of 06-JAN-2022 to 06-JAN-2022* *— holds 33.06% after* | 9.7% of the capital | — | ₹377.20 | −0.1% | −0.1% | — | — | — | *Reg 29 disclosure* |
 | 2022-01-12 | *Reliance New Energy Solar Limited (promoter) acquired via others, trades of 06-JAN-2022 to 06-JAN-2022* *— holds 25.16% after* | 9.7% of the capital | — | ₹374.00 | −0.6% | −0.8% | — | — | — | *Reg 29 disclosure* |
 | 2022-02-07 | *Reliance New Energy Limited (promoter) acquired via others, trades of 28-JAN-2022 to 28-JAN-2022* *— holds 29.63% after* | 4.47% of the capital | — | ₹377.90 | −2.5% | +1.0% | — | — | — | *Reg 29 disclosure* |
-| 2022-02-09 | Shapoorji Pallonji sold 15,380,904 shares and Khurshed Daruvala sold 4,286,846 shares to Reliance New Energy. | 19,667,750 shares | ₹375 | ₹374.50 | −0.0% | −0.9% | 40% | — | — | Company update, 10 Feb 2022 |
-| 2022-02-10 | The company reported that 8,476,251 shares were tendered in the open offer and accepted; the acceptance date is not stated. | 8,476,251 shares (4.47%) | ₹375 | ₹372.05 | −0.7% | −0.7% | 40% | — | — | Company update, 10 Feb 2022 |
-| 2022-02-10 | The company confirmed Reliance New Energy holds 75,877,334 shares, 40.00% of the capital, completing the deal. **Control: Reliance, Shapoorji Pallonji and Khurshed Daruvala.** | — | — | ₹372.05 | −0.7% | −0.7% | 40% | 24.95% | — | Company update, 10 Feb 2022 |
+| 2022-02-09 | Shapoorji Pallonji sold 15,380,904 shares and Khurshed Daruvala 4,286,846 shares to Reliance New Energy, completing the share purchase agreement. | 15,380,904 shares | ₹375 | ₹374.50 | −0.0% | −0.9% | 40% | — | — | Company update, 10 Feb 2022 |
+| 2022-02-10 | The company disclosed that 8,476,251 open offer shares were accepted and that Reliance New Energy holds 75,877,334 shares. | 8,476,251 shares (4.47%) | ₹375 | ₹372.05 | −0.7% | −0.7% | 40% | — | — | Company update, 10 Feb 2022 |
 | 2022-02-15 | *Reliance New Energy Limited and PAC (promoter) acquired via others, trades of 09-FEB-2022* *— holds 40% after* | 10.37% of the capital | — | ₹363.25 | +2.1% | −2.4% | — | — | — | *Reg 29 disclosure* |
 | 2022-02-17 | *Khurshed Yazdi Daruvala (promoter) sold via others, trades of 09-FEB-2022 to 09-FEB-2022* *— holds 6% after* | 2.26% of the capital | — | ₹353.95 | −1.6% | −2.6% | — | — | — | *Reg 29 disclosure* |
 | 2022-02-17 | *Shapoorji Pallonji And Company Pvt Ltd (promoter) sold via others, trades of 09-FEB-2022 to 09-FEB-2022* *— holds 24.95% after* | 8.11% of the capital | — | ₹353.95 | −1.6% | −2.6% | — | — | — | *Reg 29 disclosure* |
 | 2022-03-31 | *Promoter-and-group holding at the quarter end (was 74.1%)* | — | — | ₹318.05 | −0.5% | −10.1% | — | — | **78.56%** | *NSE shareholding register* |
 | 2022-09-30 | *Promoter-and-group holding at the quarter end (was 78.56%)* | — | — | ₹309.70 | +0.1% | −2.6% | — | — | **76.69%** | *NSE shareholding register* |
 
-*18 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [SWSOLAR](companies/SWSOLAR.md).*
+*16 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [SWSOLAR](companies/SWSOLAR.md).*
 
 **Share price over the change:** ₹414.35 on 2021-09-29, the last close before the first step → ₹164.46 on 2026-12-01: **−60.3%** (Nifty 500 +60.7% over the same days).
 
-**Before:** Shapoorji Pallonji 50.58% and Khurshed Daruvala 9.77%; promoter and group in total 69.36% at 30 September 2021. Reliance held nil. Public holding: not stated.
+**Before:** Shapoorji Pallonji held 50.58% and Khurshed Daruvala 9.77%. The promoter group in total held 69.36% at 30 September 2021. Public shareholders held 49,137,420 shares. Reliance held nothing.
 
-**After:** Reliance New Energy 40.00% (75,877,334 shares), Shapoorji Pallonji 24.95%, Khurshed Daruvala 6%. Promoter and group in total 78.56% at 31 March 2022. Public holding: not stated.
+**After:** Reliance New Energy holds 40.00% (75,877,334 shares), Shapoorji Pallonji 24.95% and Khurshed Daruvala 6%. The promoter group in total held 78.56% at 31 March 2022. The public's percentage is not stated.
 
-**Still to come:** No deal step is pending. Minimum public shareholding had to be met by 19 August 2022; the promoter group held 78.56% at 30 June 2022 and 76.69% at 30 September 2022.
+**Still to come:** All legs are complete. A sell-down to meet the minimum public shareholding requirement was due by 19 August 2022; the documents do not report it. The promoter group stood at 76.69% on 30 September 2022.
 
 #### EMBDL — Embassy Developments Ltd.
 
@@ -1266,32 +1322,57 @@ For each company above: who the new owner or co-promoter is, who stands behind t
 *The company:* Mar 2026: sales ₹11,540 cr (+12.7%), operating margin 13.0%, PAT ₹2,394 cr (+89.2%), ROCE 14.0%.
 *Documents:* [2022-06-09 Press Release](https://nsearchives.nseindia.in/corporate/ESCORTS_09062022190504_EL_SE_2022_06_09_Press_Release_Name_Change.pdf) · [2022-05-13 General updates](https://nsearchives.nseindia.in/corporate/ESCORTS_13052022142732_Outcome.pdf) · [2022-05-13 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/ESCORTS_13052022142313_Outcome.pdf) · +27 more · [full detail](companies/ESCORTS.md)
 
+### JUSTDIAL — Justdial Ltd.
+
+**Incoming co-promoter: Reliance Retail Ventures Limited** · ultimately Reliance Industries group; controller not stated · New co-promoter beside the existing one · completed
+
+- **Beside them, staying as promoter:** V.S.S. Mani family (Venkatachalam Sthanu Subramani and family), 10.7%
+- **Control after:** Reliance Retail Ventures (sole control); founder family remains a non-controlling promoter
+- **Who they are:** Reliance Retail Ventures Limited (RRVL) is an unlisted public limited company incorporated in India with its registered office in Mumbai. It is the parent of Reliance Retail Limited and part of the Reliance group. Its business description and standing are not stated in these extracts.
+- **Who controls them:** Not stated. The filings name no parent or stake; director profiles only link RRVL's managers to the Reliance group and Reliance Industries Limited.
+- **Kind of owner:** strategic buyer from another industry
+- **What else they own:** Reliance Retail Limited
+- **Their record:** Not stated. The extracts give no history of RRVL's business or earlier acquisitions. They say only that Reliance Retail Limited is its subsidiary and that its nominees have long Reliance group careers, including at Reliance Jio Infocomm.
+- **Why they are buying:** Not stated in these extracts. The only hint is a proposed change to Just Dial's objects clause to allow payment aggregation and related services for merchants and users on its platforms.
+- **What they plan for the company:** Amend the articles to embed the shareholders' agreement and widen the objects to payment aggregation, both subject to shareholder approval. RRVL will restore 25% public shareholding if the offer breaches it. Merger, delisting, name and dividend plans are not stated.
+- **Board and management changing with it:** From 1 September 2021 RRVL nominated V. Subramaniam, Dinesh Thapar, Ashwin Khasgiwala, Geeta Fulwadaya and Divya Murthy; Ranjit Pandit joined as independent director. Pulak Prasad, Anita Mani and Abhishek Bansal left the board; Bansal remains CFO and the founder remains MD and CEO.
+- **Stake and price:** RRVL held 40.98% after buying 15.62% from the founder at ₹1,020 (₹1,332 crore) and subscribing to 25.33% at ₹1,022.25 (₹2,165 crore). The open offer sought 26% more at ₹1,022.25, worth up to ₹2,222 crore; premium not stated.
+- **How it is paid for:** All cash. RRVL placed about ₹2,222 crore in escrow with HDFC Bank, covering the full open offer; the source of the money is not stated.
+- **Approvals:** Just Dial shareholders approved the preferential issue on 13 August 2021 and SEBI gave its observations on 6 September 2021. No further statutory approvals were needed for the offer; the articles change awaits shareholder approval.
+- **Concerns the documents disclose:** None against RRVL: the letter of offer confirms no directions subsisting or proceedings pending against it. Public shareholding may fall below the 25% minimum after the offer, which RRVL must then correct.
+- **What the documents do not say:** RRVL's revenue, profit, net worth, debt, shareholders, strategic rationale, how it will restore public float, and any merger or delisting intentions are missing from these extracts.
+- **In the documents:** “On and from the Control Date, i.e. September 1, 2021, the Acquirer has acquired sole control over the Target Company and is the promoter of the Target Company.”
+
+*Nobody is leaving as promoter.*
+*The company:* Mar 2024: sales ₹1,043 cr (+23.4%), operating margin 20.8%, PAT ₹363 cr (+122.7%), ROE 9.0%.
+*Documents:* [2021-09-23 Public Announcement-Open Offer](https://nsearchives.nseindia.in/corporate/JUSTDIAL_23092021090158_Preoffer.pdf) · [2021-09-20 Updates](https://nsearchives.nseindia.in/corporate/JUSTDIAL_20092021182518_IntimationExchanges.pdf) · [2021-09-15 Updates](https://nsearchives.nseindia.in/corporate/JUSTDIAL_15092021081613_JUSTDIAL.pdf) · +2 more · [full detail](companies/JUSTDIAL.md)
+
 ### SWSOLAR — Sterling and Wilson Renewable Energy Ltd.
 
-**Incoming co-promoter: Reliance New Energy (Reliance Industries)** · ultimately Reliance Industries (Mukesh Ambani promoter group) · New co-promoter beside the existing one · completed
+**Incoming co-promoter: Reliance New Energy (Reliance Industries)** · ultimately Reliance Industries; Mukesh Ambani promoter group · New co-promoter beside the existing one · completed
 
 - **Beside them, staying as promoter:** Shapoorji Pallonji Group (Shapoorji Pallonji and Company Private Limited), 50.58% → 24.95%; Khurshed Daruvala (Khurshed Yazdi Daruvala), 9.77% → 6%
 - **Control after:** Reliance Industries (40%) as co-promoter with Shapoorji Pallonji Group and Khurshed Daruvala
-- **Who they are:** Reliance New Energy is an unlisted company incorporated on 7 June 2021 to make solar photovoltaic equipment and implement renewable projects. It has no revenue yet and is the new-energy arm of Reliance Industries, India's largest private-sector company.
-- **Who controls them:** Reliance Industries Limited owns 100% of it; Reliance Industries' promoter group is led by Mukesh Ambani and family, whose stake is not stated.
+- **Who they are:** An unlisted company set up on 7 June 2021 to make solar photovoltaic equipment (polysilicon, wafers, cells, modules) and implement renewable energy projects. It is the new-energy arm of Reliance Industries, India's largest private sector company by market capitalisation.
+- **Who controls them:** Reliance Industries Limited owns 100% of it; Reliance's promoter group is the Mukesh Ambani family and its entities, whose stake is not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **Size:** The acquirer had a net worth of ₹397.01 crore at 6 August 2021 and no revenue; parent Reliance Industries had FY2021 consolidated turnover of ₹539,238 crore.
+- **Size:** The acquirer had a net worth of ₹397.01 crore at 6 August 2021 and no revenue; parent Reliance Industries reported consolidated turnover of ₹539,238 crore for FY2021.
 
 | The owner's own numbers, as the documents give them | Revenue | Profit | Net worth |
 |---|---:|---:|---:|
-| 7 June to 6 August 2021 (acquirer, audited) | nil | loss of ₹3.00 crore | ₹397.01 crore |
-| FY2021 (parent Reliance Industries, consolidated) | ₹539,238 crore | ₹53,739 crore | — |
+| Acquirer, 7 June to 6 August 2021 | nil | loss of ₹3.00 crore | ₹397.01 crore |
+| Reliance Industries (parent), FY2021 consolidated | ₹539,238 crore | ₹53,739 crore | — |
 
-- **What else they own:** Reliance Ventures Limited (NBFC); Petroleum refining and marketing; Petrochemicals; Retail; Digital and telecommunication services; Hydrocarbon exploration and production
-- **Their record:** The acquirer was only four months old at the deal and has no operating history or annual accounts. Parent Reliance Industries is listed on BSE and NSE and plans four solar giga factories at Jamnagar. Earlier acquisitions are not stated.
-- **Why they are buying:** Reliance wants Sterling and Wilson's solar EPC and O&M engineering talent and global presence as part of its new-energy value chain, supporting its commitment to establish and enable up to 100 GW of solar in India by 2030.
-- **What they plan for the company:** Reliance intends to make it a global EPC and O&M leader, with Khurshed Daruvala staying as Chairman. The ₹1,100 crore of fresh equity is to strengthen the balance sheet for more bids. Merger, delisting and dividend plans are not stated.
-- **Board and management changing with it:** The board is reconstituted to 11: two Reliance nominees, two seller nominees (one seller nominee resigns) and seven independents, four of them new. Nominee names are not stated. Daruvala remains Chairman; no CEO or CFO change is stated.
-- **Stake and price:** Reliance holds 40.00% (7,58,77,334 shares), all bought at ₹375 per share against a 60-day average market price of ₹346.69. That implies roughly ₹2,845 crore in total, including ₹1,100 crore of new shares.
-- **How it is paid for:** Paid in cash; the full ₹1,842.65 crore open-offer amount was deposited in escrow as fixed deposits. The source of funds is not stated.
-- **Approvals:** All obtained: stock exchanges' in-principle approval on 28 October 2021, shareholders on 2 November, SEBI observations on 14 December and the Competition Commission on 15 December 2021. None are pending.
-- **Concerns the documents disclose:** No SEBI bar on the acquirer. Reliance Ventures lent ₹750 crore to a sellers' affiliate, secured partly by pledged company shares. Sellers indemnify legacy claims only beyond ₹300 crore. Public float may need a sell-down.
-- **What the documents do not say:** The names of Reliance's board nominees, how much project work Reliance will give the company, whether it will raise its stake above 40%, and the acquirer's source of funds.
+- **What else they own:** Reliance Ventures Limited (NBFC, sister company); Reliance petroleum refining and marketing; Reliance petrochemicals; Reliance retail; Reliance digital and telecom services; Reliance hydrocarbon exploration and production
+- **Their record:** The acquirer was only four months old at signing, with no revenue or operating record. Its parent Reliance Industries is listed on BSE and NSE and plans four giga factories at Jamnagar. Earlier acquisitions and their outcomes are not stated.
+- **Why they are buying:** Reliance wants Sterling and Wilson's solar EPC and O&M talent, engineering and project management as part of its solar value chain, to support its commitment to establish and enable up to 100 GW of solar energy in India by 2030.
+- **What they plan for the company:** Reliance intends to make it a global EPC and O&M leader; the ₹1,100 crore of fresh capital is to strengthen the balance sheet to bid for more projects. Merger, delisting and dividend plans are not stated.
+- **Board and management changing with it:** The board is to be reconstituted to 11: two Reliance nominees (names not stated), two nominees of the selling promoters and seven independent directors. Khurshed Daruvala continues as Chairman; no CEO or CFO change is stated.
+- **Stake and price:** 40.00% (7,58,77,334 shares) at ₹375 each, about 8% above the 60-day average market price of ₹346.69. Total outlay is about ₹2,845 crore, of which ₹1,100 crore went into the company.
+- **How it is paid for:** Paid in cash; the full open-offer amount of ₹1,842.65 crore was deposited in escrow as fixed deposits. The source of the funds is not stated.
+- **Approvals:** All obtained: stock exchanges' in-principle approval on 28 October 2021, shareholders' approval on 2 November 2021, SEBI observations on 14 December 2021 and Competition Commission approval on 15 December 2021. None pending.
+- **Concerns the documents disclose:** No SEBI prohibition on the acquirer. Reliance Ventures lent ₹750 crore to a sellers' affiliate, secured partly by pledged company shares. Selling promoters indemnify legacy claims only beyond ₹300 crore.
+- **What the documents do not say:** The acquirer's full-year accounts, the source of its funds, the names of its nominee directors, the Ambani family's stake in Reliance, and any committed order flow from Reliance.
 - **In the documents:** “We welcome SWSL as a strategic partner towards building our New Energy platform.”
 
 *Nobody is leaving as promoter.*

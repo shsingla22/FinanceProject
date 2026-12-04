@@ -67558,7 +67558,8 @@
       "event": "Promoter-and-group holding at the quarter end — the starting point",
       "promoter_group_holds": "28.04%"
      }
-    ]
+    ],
+    "status_as_of": "2025-11-26"
    },
    "listing": {
     "known": true,
@@ -99862,7 +99863,8 @@
       "event": "Promoter-and-group holding at the quarter end — the starting point",
       "promoter_group_holds": "63.26%"
      }
-    ]
+    ],
+    "status_as_of": "2022-11-27"
    },
    "listing": {
     "known": true,
@@ -105130,7 +105132,8 @@
       "event": "Promoter-and-group holding at the quarter end — the starting point",
       "promoter_group_holds": "45.43%"
      }
-    ]
+    ],
+    "status_as_of": "2022-11-27"
    },
    "listing": {
     "known": true,
@@ -109673,7 +109676,8 @@
       "event": "Promoter-and-group holding at the quarter end (was 9.66%)",
       "promoter_group_holds": "9.59%"
      }
-    ]
+    ],
+    "status_as_of": "2022-11-27"
    },
    "listing": {
     "known": true,
@@ -110295,7 +110299,8 @@
       "event": "Promoter-and-group holding at the quarter end (was 55.69%)",
       "promoter_group_holds": "55.48%"
      }
-    ]
+    ],
+    "status_as_of": "2022-11-27"
    },
    "listing": {
     "known": true,
@@ -113533,7 +113538,8 @@
       "event": "Promoter-and-group holding at the quarter end (was 57.96%)",
       "promoter_group_holds": "57.89%"
      }
-    ]
+    ],
+    "status_as_of": "2022-11-27"
    },
    "listing": {
     "known": true,
@@ -147240,5 +147246,6 @@
    ]
   }
  ],
- "left_out": []
+ "left_out": [],
+ "unsized_reclassifications": []
 }

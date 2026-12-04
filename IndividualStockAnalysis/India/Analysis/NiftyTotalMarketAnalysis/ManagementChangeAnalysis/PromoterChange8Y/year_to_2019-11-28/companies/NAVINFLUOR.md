@@ -6,45 +6,49 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** On 8 February 2019 the company told the exchange that approval had been received for a re-classification under Regulation 31A of the SEBI listing regulations. The summary does not name who was re-classified or the size of their holding; the attachment was not read.
+**Ownership — A promoter leaves; no new one arrives.** On 8 February 2019 the company told the exchange that re-classification under Regulation 31A had been approved. The attachment was not read, so who was reclassified from promoter to public and what stake they held is not stated. No new promoter appears.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
 | Incoming | — | — | — | — |
 
-**How the stake was acquired:** Reclassification — Nobody arrived. Approval was received for a re-classification under Regulation 31A. The summary does not say who was re-classified, what they held, or whether any shares were sold.
+**Final shareholding:** Staying promoter — Promoter: not stated.
+
+**How the stake was acquired:** Reclassification — Nobody arrived. The leaving promoter or promoters, not named in the record, were reclassified under Regulation 31A, with approval intimated on 8 February 2019. The shares held and any sale are not stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** On 8 February 2019 the company told the exchange that approval had been received for a re-classification under Regulation 31A of the SEBI listing regulations. The summary does not name who was re-classified or the size of their holding; the attachment was not read.
+**What is happening:** On 8 February 2019 the company told the exchange that re-classification under Regulation 31A had been approved. The attachment was not read, so who was reclassified from promoter to public and what stake they held is not stated. No new promoter appears.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Promoter
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** not stated → not stated; a promoter with PAC still filed disclosures in April 2019
 
-**How the stake was acquired:** Reclassification — Nobody arrived. Approval was received for a re-classification under Regulation 31A. The summary does not say who was re-classified, what they held, or whether any shares were sold.
+**Final shareholding:** Staying promoter — Promoter: not stated.
+
+**How the stake was acquired:** Reclassification — Nobody arrived. The leaving promoter or promoters, not named in the record, were reclassified under Regulation 31A, with approval intimated on 8 February 2019. The shares held and any sale are not stated.
 
 **Share price since the announcement:** ₹601.95 (2019-02-08) → ₹10,609.00 on 2026-12-01: **+44.4% a year** (+1662.4% in 7.8 years); Nifty 500 +13.5% a year (+168.3%). Price only, dividends not included.
 
-**How it was structured:** The only step disclosed is a re-classification under Regulation 31A of the SEBI listing regulations, for which approval was received and intimated to the exchange on 8 February 2019. The documents do not name who was re-classified or the size of their holding. No transfer, issue or sale of shares is stated.
+**How it was structured:** This was a single step: the exchange approved reclassifying some promoter(s) as public shareholders under Regulation 31A. The documents do not say who was reclassified or how big their stake was. No shares changed hands, no new promoter came in and the remaining promoter stayed.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | — | — | — | — | — | — | completed |
+| reclassification of promoters | — | public shareholders | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-02-08 | The company told the exchange that approval had been received for a re-classification under Regulation 31A. | — | — | ₹601.95 | −1.1% | — | — | — | — | Exchange update, 8 February 2019 |
+| 2019-02-08 | Company told the exchange that reclassification under Regulation 31A had been approved. | — | — | ₹601.95 | −1.1% | — | — | — | — | Exchange filing, 8 Feb 2019 |
 
 **Share price over the change:** ₹608.70 on 2019-02-07, the last close before the first step → ₹10,609.00 on 2026-12-01: **+1642.9%** (Nifty 500 +165.1% over the same days).
 
-**Before:** Not stated. The documents give no holdings for any promoter or for public shareholders.
+**Before:** Not stated. The documents give no promoter or public holdings before the reclassification.
 
-**After:** Not stated. The documents do not name who was re-classified or give any holding after the re-classification.
+**After:** Not stated. The reclassified holders now count as public shareholders. A promoter with persons acting in concert still filed disclosures in April 2019.
 
 - In the documents: “Navin Fluorine International Limited has informed the Exchange regarding 'Intimation of approval for re-classification as per Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015'.”
 

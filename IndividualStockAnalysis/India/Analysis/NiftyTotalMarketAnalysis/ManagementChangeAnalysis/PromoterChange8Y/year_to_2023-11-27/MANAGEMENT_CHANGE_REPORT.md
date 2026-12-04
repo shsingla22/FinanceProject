@@ -1657,5 +1657,5 @@ For each company above: who the new owner or co-promoter is, who stands behind t
 
 ---
 
-*Read but not listed here:* 56 companies where promoters sold or bought a block without a change of control and 9 transfers inside a promoter family (`_ownership_changes.csv`); 0 CFO changes (`_seat_changes.csv`); candidates read and set aside (`_candidates.csv`). Each listed company's financials, the outgoing management's record and the call passages are in `companies/<SYMBOL>.md`. The checks on this run are in `MANAGEMENT_CHANGE_EVAL.md`.
+*Read but not listed here:* 57 companies where promoters sold or bought a block without a change of control and 9 transfers inside a promoter family (`_ownership_changes.csv`); 0 CFO changes (`_seat_changes.csv`); candidates read and set aside (`_candidates.csv`). Each listed company's financials, the outgoing management's record and the call passages are in `companies/<SYMBOL>.md`. The checks on this run are in `MANAGEMENT_CHANGE_EVAL.md`.
 

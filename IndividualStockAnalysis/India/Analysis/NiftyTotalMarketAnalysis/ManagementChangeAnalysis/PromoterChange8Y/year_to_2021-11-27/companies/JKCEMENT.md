@@ -6,66 +6,70 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Five promoter-group members (Kavita Y. Singhania, Ramapati Singhania, Abhishek Singhania, Manorama Devi Singhania and J. K. Traders Ltd) asked to be reclassified as public. Shareholders approved and the company applied to the exchanges. The remaining Singhania promoters still hold control.
+**Ownership — A promoter leaves; no new one arrives.** Five promoter-group members (Kavita Y. Singhania, Ramapati Singhania, Abhishek Singhania, Manorama Devi Singhania and J.K. Traders Ltd.) asked to be reclassified as public. Shareholders approved and the company applied to the exchanges; approval is pending. The Singhania family promoters still hold about 57.62%.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | J. K. Traders Limited | founder family | — | — |
+| Outgoing | Kavita Y. Singhania | founder family | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Abhishek Singhania (J. K. Traders Limited): not stated; Staying promoter — Singhania family: **57.62%** on completion. *Basis: Whole promoter group at 30 September 2021, before exchange approval of the reclassifications.*
+**Final shareholding:** Outgoing promoter — Kavita Y. Singhania; Ramapati Singhania; Abhishek Singhania (J.K. Traders Limited); Abhishek Singhania family (Manorama Devi Singhania): not stated; Staying promoter — Singhania family: **57.62%** on completion. *Basis: Promoter group holding at 30 September 2021, exchange approval of reclassification still pending.*
 
-**How the promoter left:** Reclassification — Nobody arrived. The five promoter-group members asked to be reclassified as public under Regulation 31A. Shareholders approved by postal ballot and at the AGM on 14 August 2021, and the company applied to the exchanges. Ramapati Singhania also made small open-market sales, holding 0.68% afterwards.
+**How the promoter left:** Reclassification — Nobody arrived. The five promoter-group members asked to be reclassified as public under Regulation 31A. Shareholders approved by postal ballot and at the AGM of 14 August 2021, and the company applied to the exchanges. Ramapati Singhania also made small open-market sales.
 
 - mode: reclassification of promoters · control does not change
-- Management changing with it: Not linked to the reclassification. On 28 May 2021 Nidhipati Singhania joined as non-executive non-independent director and Ajay Narayan Jha as independent director.
+- Management changing with it: Kavita Y. Singhania resigned as Non-Executive Director with effect from 20 January 2021, before her reclassification request. Nidhipati Singhania was appointed Non-Executive Non-Independent Director on 28 May 2021.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Five promoter-group members (Kavita Y. Singhania, Ramapati Singhania, Abhishek Singhania, Manorama Devi Singhania and J. K. Traders Ltd) asked to be reclassified as public. Shareholders approved and the company applied to the exchanges. The remaining Singhania promoters still hold control.
+**What is happening:** Five promoter-group members (Kavita Y. Singhania, Ramapati Singhania, Abhishek Singhania, Manorama Devi Singhania and J.K. Traders Ltd.) asked to be reclassified as public. Shareholders approved and the company applied to the exchanges; approval is pending. The Singhania family promoters still hold about 57.62%.
 
-- **Leaving as promoter:** Abhishek Singhania (J. K. Traders Limited)
+- **Leaving as promoter:** Kavita Y. Singhania; Ramapati Singhania, 0.69% → 0.68% (kept, now as a public shareholder); Abhishek Singhania; Abhishek Singhania family (Manorama Devi Singhania); Abhishek Singhania (J.K. Traders Limited)
 - **Staying as promoter:** Singhania family, 57.62%
 - **Arriving as promoter:** nobody
-- **Control:** Singhania family promoter group → Singhania family promoter group (remaining members)
+- **Control:** the Singhania family → the Singhania family (unchanged)
 
-**Final shareholding:** Outgoing promoter — Abhishek Singhania (J. K. Traders Limited): not stated; Staying promoter — Singhania family: **57.62%** on completion. *Basis: Whole promoter group at 30 September 2021, before exchange approval of the reclassifications.*
+**Final shareholding:** Outgoing promoter — Kavita Y. Singhania; Ramapati Singhania; Abhishek Singhania (J.K. Traders Limited); Abhishek Singhania family (Manorama Devi Singhania): not stated; Staying promoter — Singhania family: **57.62%** on completion. *Basis: Promoter group holding at 30 September 2021, exchange approval of reclassification still pending.*
 
-**How the promoter left:** Reclassification — Nobody arrived. The five promoter-group members asked to be reclassified as public under Regulation 31A. Shareholders approved by postal ballot and at the AGM on 14 August 2021, and the company applied to the exchanges. Ramapati Singhania also made small open-market sales, holding 0.68% afterwards.
+**How the promoter left:** Reclassification — Nobody arrived. The five promoter-group members asked to be reclassified as public under Regulation 31A. Shareholders approved by postal ballot and at the AGM of 14 August 2021, and the company applied to the exchanges. Ramapati Singhania also made small open-market sales.
 
 **Share price since the announcement:** ₹2,130.90 (2021-01-29) → ₹5,491.00 on 2026-12-01: **+17.6% a year** (+157.7% in 5.8 years); Nifty 500 +14.0% a year (+114.5%). Price only, dividends not included.
 
-**How it was structured:** No shares were sold or issued. Five promoter-group members asked to be reclassified as public. The board recommended each request, shareholders approved by postal ballot (Kavita) and at the 14 August 2021 AGM (the other four), and the company applied to the exchanges. Remaining Singhania promoters keep control. Exchange approval is not stated.
+> **Small holding.** The promoter who left held only 0.69% of the company; the promoter who stays — Singhania family, 57.62% — is unchanged. Control after: the Singhania family (unchanged).
+
+**How it was structured:** No shares were sold or issued. Five promoter-group members asked to be reclassified as public shareholders under Regulation 31A. The board recommended it, shareholders approved (postal ballot for Kavita Singhania, AGM for the other four), and the company applied to the exchanges. Approval is pending. The Singhania family keeps 57.62% and control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
 | reclassification of promoters | Kavita Y. Singhania (promoter group) | public category | — | — | — | — | pending |
-| reclassification of promoters | Abhishek, Manorama Devi, J. K. Traders | public category | — | — | — | — | pending |
-| reclassification of promoters | Ramapati Singhania (promoter group) | public category | — | — | — | — | pending |
+| reclassification of promoters | Ramapati Singhania (promoter group) | public category | — | 0.68% | — | — | pending |
+| reclassification of promoters | Abhishek Singhania, Manorama Devi, J.K. Traders | public category | — | — | — | — | pending |
 
-*Still pending:* reclassification of promoters (public category): waits on stock exchange approval; reclassification of promoters (public category): waits on stock exchange approval; reclassification of promoters (public category): waits on stock exchange approval.
+*Still pending:* reclassification of promoters (public category): waits on NSE and BSE approval; reclassification of promoters (public category): waits on NSE and BSE approval; reclassification of promoters (public category): waits on NSE and BSE approval.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2021-01-29 | Company told the exchange it had received Kavita Y. Singhania's request to move from promoter group to public. | — | — | ₹2,130.90 | +1.1% | — | — | — | — | Exchange update, 29 Jan 2021 |
-| 2021-02-06 | Board considered Kavita Y. Singhania's request and recommended it to shareholders by postal ballot, which later passed. | — | — | ₹2,308.05 (next session, 2021-02-08) | +3.1% | +8.3% | — | — | — | NSE application, 12 Jul 2021 |
-| 2021-05-04 | Company told the exchange it had received a further request for reclassification from promoter group to public. | — | — | ₹2,788.55 | +0.1% | +20.8% | — | — | — | Exchange update, 4 May 2021 |
-| 2021-05-28 | Board approved a postal ballot notice to reclassify certain shareholding from promoter group to public. | — | — | ₹2,808.20 | +0.1% | +0.7% | — | — | — | Board outcome, 28 May 2021 |
-| 2021-06-12 | Board approved, subject to members' approval, reclassifying certain promoter-group persons as public and convened the AGM for 14 August 2021. | — | — | ₹2,813.35 (next session, 2021-06-14) | −1.3% | +0.2% | — | — | — | Board outcome, 14 Jun 2021 |
-| 2021-07-12 | Company applied to NSE to reclassify Kavita Y. Singhania as public under Regulation 31A. | — | — | ₹3,238.75 | +5.4% | +15.1% | — | — | — | NSE filing, 29 Jul 2021 |
-| 2021-08-14 | AGM approved reclassifying Ramapati Singhania (99.28% in favour) and Abhishek Singhania, Manorama Devi Singhania and J. K. Traders (93.48%). | — | — | ₹3,115.50 (next session, 2021-08-16) | +0.2% | −3.8% | — | — | — | AGM voting results, 14 Aug 2021 |
-| 2021-09-04 | Company applied to NSE to reclassify Abhishek Singhania, Manorama Devi Singhania and J. K. Traders as public. | — | — | ₹3,558.50 (next session, 2021-09-06) | +1.7% | +14.2% | — | — | — | NSE filing, 6 Sep 2021 |
-| 2021-09-10 | Company applied to NSE to reclassify Ramapati Singhania as public under Regulation 31A. | — | — | ₹3,472.95 (next session, 2021-09-13) | −0.7% | −2.4% | — | — | — | NSE filing, 13 Sep 2021 |
-| 2021-09-30 | Promoter and promoter group held 57.62% at the quarter end. **Control: Singhania family promoter group.** | — | — | ₹3,107.75 | +1.6% | −10.5% | — | 57.62% | 57.62% | NSE shareholding register, Sep 2021 |
+| 2021-01-29 | The company told the exchange that Kavita Y. Singhania had asked to move from promoter group to public. | — | — | ₹2,130.90 | +1.1% | — | — | — | — | Exchange update, 29 Jan 2021 |
+| 2021-02-06 | The board considered Kavita Y. Singhania's request and recommended it to shareholders by postal ballot; the ballot date is not stated. | — | — | ₹2,308.05 (next session, 2021-02-08) | +3.1% | +8.3% | — | — | — | Application letter, 12 Jul 2021 |
+| 2021-05-04 | The company told the exchange it had received a further reclassification request; the summary does not name the applicants. | — | — | ₹2,788.55 | +0.1% | +20.8% | — | — | — | Exchange update, 4 May 2021 |
+| 2021-05-28 | The board approved a postal ballot notice to reclassify certain promoter-group shareholding as public; the holders are not named. | — | — | ₹2,808.20 | +0.1% | +0.7% | — | — | — | Board outcome, 28 May 2021 |
+| 2021-06-12 | The board approved, subject to members, reclassifying certain promoter-group persons as public and called the AGM for 14 August 2021. | — | — | ₹2,813.35 (next session, 2021-06-14) | −1.3% | +0.2% | — | — | — | Board outcome, 12 Jun 2021 |
+| 2021-07-09 | The company paid the NSE processing fee of ₹59,000 for Kavita Y. Singhania's reclassification application. | — | — | ₹3,072.95 | +1.1% | +9.2% | — | — | — | Application letter, 12 Jul 2021 |
+| 2021-07-12 | The company applied to NSE to reclassify Kavita Y. Singhania as public, after shareholders passed the postal ballot resolution. | — | — | ₹3,238.75 | +5.4% | +5.4% | — | — | — | Application letter, 12 Jul 2021 |
+| 2021-08-14 | The AGM approved reclassifying Ramapati Singhania (99.28% in favour) and Abhishek Singhania, Manorama Devi Singhania and J.K. Traders (93.48%). | — | — | ₹3,115.50 (next session, 2021-08-16) | +0.2% | −3.8% | — | — | — | AGM proceedings, 14 Aug 2021 |
+| 2021-08-25 | The company paid NSE processing fees of ₹59,000 each for the Ramapati Singhania and Abhishek Singhania group applications. | — | — | ₹3,165.30 | +3.7% | +1.6% | — | — | — | Application letters, Sept 2021 |
+| 2021-09-04 | The company applied to NSE to reclassify Abhishek Singhania, Manorama Devi Singhania and J.K. Traders as public. | — | — | ₹3,558.50 (next session, 2021-09-06) | +1.7% | +12.4% | — | — | — | Application letter, 4 Sep 2021 |
+| 2021-09-10 | The company applied to NSE to reclassify Ramapati Singhania from promoter group to public. | — | — | ₹3,472.95 (next session, 2021-09-13) | −0.7% | −2.4% | — | — | — | Application letter, 10 Sep 2021 |
+| 2021-09-30 | The quarter-end shareholding register showed the promoter and promoter group holding 57.62%. **Control: Singhania family.** | — | — | ₹3,107.75 | +1.6% | −10.5% | — | — | 57.62% | NSE shareholding register, 30 Sep 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹3,107.75 | +1.6% | −10.5% | — | — | **57.62%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹2,108.80 on 2021-01-28, the last close before the first step → ₹5,491.00 on 2026-12-01: **+160.4%** (Nifty 500 +111.9% over the same days).
 
-**Before:** Singhania family promoter group in control. Promoter-group total, the five leaving members' individual holdings and the public holding before the change are not stated.
+**Before:** Singhania family promoter group in control; its total holding before the requests is not stated. Ramapati Singhania held 0.69%. Holdings of the other four applicants and of the public are not stated.
 
-**After:** Singhania family promoter group 57.62% at 30 September 2021 and still in control. Public holding and the five reclassified members' holdings are not stated.
+**After:** Singhania family promoters hold 57.62% and keep control. Ramapati Singhania holds 0.68%, to be counted as public once approved. Holdings of the other four applicants and of the public are not stated.
 
-**Still to come:** Stock exchange approval of the three reclassification applications (Kavita; Abhishek, Manorama Devi and J. K. Traders; Ramapati). Expected dates not stated.
+**Still to come:** Exchange approval of all three reclassification applications, covering the five applicants; no expected date is stated. Only the NSE applications are in the documents; a BSE application is not shown.
 
 - In the documents: “The Company is in receipt of a request from Mr. Ramapati Singhania, a person belonging to Promoter Group of the Company, seeking reclassification from Promoter Group to public category under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015.”
 
@@ -99,7 +103,7 @@
 
 ### 3. Track record — the outgoing management
 
-**J. K. Traders Limited** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**Kavita Y. Singhania** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

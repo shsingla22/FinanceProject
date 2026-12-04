@@ -4,7 +4,9 @@ judge.py — one cached, strict-JSON question to the reading model.
 The mechanical read finds candidates; the judge reads the COMPLETE
 documents of a company and decides. Every answer is cached under a stamp
 of the documents, the model and the prompt version, so a re-run asks only
-what changed. The model is `MGMT_JUDGE_MODEL`, else the default below, run
+what changed. When the model refuses for a usage limit and
+`MGMT_JUDGE_FALLBACK` names another, that one answers instead; the answer
+is cached under the main model's stamp and records `_model`. The model is `MGMT_JUDGE_MODEL`, else the default below, run
 through the `claude` CLI; no key is ever stored here.
 """
 
@@ -22,6 +24,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 CACHE = HERE.parent / ".judge_cache.json"
 MODEL = os.environ.get("MGMT_JUDGE_MODEL", "claude-fable-5-2")
+# Asked only when MODEL refuses for a usage limit. The answer is cached under MODEL's stamp, so the
+# readings MODEL has already made are kept, and carries `_model` — the model that actually answered.
+FALLBACK = os.environ.get("MGMT_JUDGE_FALLBACK", "")
+LIMIT_RX = re.compile(r"hit your [^.\n]{0,40}limit|usage limit|rate limit|switch to another model|overloaded", re.I)
 _LOCK = threading.Lock()
 _MEM: dict | None = None
 
@@ -63,6 +69,12 @@ def stamp_of(*parts: str) -> str:
     return hashlib.md5(("\x1f".join(parts) + MODEL).encode("utf-8", "replace")).hexdigest()
 
 
+def _call(model: str, prompt: str) -> tuple[int, str, str]:
+    """One question to the reading model through the CLI: (return code, stdout, stderr)."""
+    proc = subprocess.run(["claude", "-p", "--model", model], input=prompt, capture_output=True, text=True, timeout=900)
+    return proc.returncode, proc.stdout, proc.stderr
+
+
 def ask(key: str, stamp: str, prompt: str, allow_ai: bool = True, runner=None, require: tuple[str, ...] = ()) -> dict:
     """{'status': 'cached' | 'judged' | 'not assessed' | 'judge failed: …', **answer}.
     A malformed answer is asked once more. `require` names the top-level keys
@@ -75,7 +87,7 @@ def ask(key: str, stamp: str, prompt: str, allow_ai: bool = True, runner=None, r
         return {**hit["answer"], "status": "cached"}        # the wrapper's status wins over any field of that name in the answer
     if not allow_ai or (runner is None and not available()):
         return {"status": "not assessed", "note": "judge not run — mechanical read only"}
-    answer, failure = None, "unparseable"
+    answer, failure, model = None, "unparseable", MODEL
     for attempt in range(2):
         q = prompt if attempt == 0 else (
             prompt + "\n\nYour previous answer was not valid JSON. Reply with ONE JSON object only — "
@@ -84,11 +96,14 @@ def ask(key: str, stamp: str, prompt: str, allow_ai: bool = True, runner=None, r
             if runner is not None:
                 out = runner(q)
             else:
-                proc = subprocess.run(["claude", "-p", "--model", MODEL], input=q,
-                                      capture_output=True, text=True, timeout=900)
-                if proc.returncode != 0:
-                    return {"status": f"judge failed: {(proc.stderr or proc.stdout or '')[-160:]}"}
-                out = proc.stdout
+                code, out, err = _call(model, q)
+                said = (err or "") + (out or "")
+                if (code != 0 or LIMIT_RX.search((out or "")[:300])) and FALLBACK and model != FALLBACK and LIMIT_RX.search(said):
+                    model = FALLBACK                       # the main model is at its limit: the fallback answers
+                    code, out, err = _call(model, q)
+                    said = (err or "") + (out or "")
+                if code != 0:
+                    return {"status": f"judge failed: {said[-160:]}"}
         except Exception as e:                             # noqa: BLE001
             return {"status": f"judge failed: {e}"}
         answer = parse_json(out)
@@ -99,6 +114,8 @@ def ask(key: str, stamp: str, prompt: str, allow_ai: bool = True, runner=None, r
         failure = "bad json" if "{" in (out or "") else "unparseable"
     if answer is None:
         return {"status": f"judge failed: {failure}"}
+    if runner is None:
+        answer["_model"] = model
     with _LOCK:
         cache = _cache()
         cache[key] = {"stamp": stamp, "answer": answer}

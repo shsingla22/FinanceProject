@@ -5,14 +5,14 @@
   "2025-11-26"
  ],
  "E1": {
-  "filings": 4304,
+  "filings": 4308,
   "by_status": {
-   "read": 3503,
+   "read": 3504,
    "failed": 73,
-   "no-text": 727,
+   "no-text": 730,
    "skipped": 1
   },
-  "read_pct": 81.4,
+  "read_pct": 81.3,
   "by_category": {
    "Acquisition": {
     "read": 6
@@ -63,7 +63,8 @@
     "read": 1
    },
    "Open Offer": {
-    "read": 2
+    "read": 3,
+    "no-text": 3
    },
    "Outcome of Board Meeting": {
     "read": 587,
@@ -3231,8 +3232,8 @@
   ]
  },
  "E6": {
-  "management_filings_without_text": 88,
-  "companies": 59,
+  "management_filings_without_text": 91,
+  "companies": 60,
   "with_a_seat_in_the_headline": 0,
   "rows": [
    {
@@ -3812,6 +3813,22 @@
     "attachment": "-"
    },
    {
+    "date": "2025-10-01",
+    "symbol": "FORTIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Fortis Healthcare Limited: Fortis Healthcare Limited_POA",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/oct-2025/Fortis%20Healthcare%20Limited_POA_p.pdf"
+   },
+   {
+    "date": "2025-10-01",
+    "symbol": "FORTIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Fortis Healthcare Limited: Fortis Healthcare Limited_RC",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/oct-2025/Fortis%20Healthcare%20Limited_RC_p.pdf"
+   },
+   {
     "date": "2025-10-20",
     "symbol": "OLAELEC",
     "category": "News Verification",
@@ -3866,6 +3883,14 @@
     "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares tank 11% after Supreme Court written order on AGR dues creates uncertainty. The response from the Company is awaited.",
     "read_status": "failed:ValueError",
     "attachment": "-"
+   },
+   {
+    "date": "2025-11-01",
+    "symbol": "FORTIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Fortis Healthcare Limited: Fortis Healthcare Limited_PO",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2025/Fortis%20Healthcare%20Limited_PO_p.pdf"
    },
    {
     "date": "2025-11-03",

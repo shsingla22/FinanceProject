@@ -69,6 +69,10 @@ TELLING_CATEGORIES = {"general updates", "updates", "outcome of board meeting", 
 OWN_LINE_RX = re.compile(r"re-?classif|open offer|promoter|change (?:in|of) control|share purchase|takeover|sast|stake sale|"
                          r"acquisition of (?:shares|stake|control|majority)|strategic invest|delist|controlling (?:stake|interest)|"
                          r"resolution plan|change in (?:the )?ownership", re.I)
+# new shares and new money can pass control with no open offer and no word of 'promoter' (CG Power to Tube Investments, 2020)
+OWN_LINE2_RX = re.compile(r"preferential\s+(?:issue|allotment|basis)|pursuant\s+to\s+preferential|(?:securities|share)\s+subscription\s+agreement|"
+                          r"investment\s+agreement|(?:potential|proposed|strategic)\s+investment\s+in\s+the\s+company|regulation\s+10\s*\(\s*[567]\s*\)|"
+                          r"(?:majority|controlling)\s+(?:stake|shareholding)|shareholders?['’]?\s+agreement", re.I)
 BEFORE_DAYS, AFTER_DAYS = 150, 240
 STEP_PTS, REG29_PROMOTER_PCT, REG29_OUTSIDER_PCT, DEAL_PCT = 1.0, 1.0, 10.0, 2.0
 
@@ -356,7 +360,7 @@ def summaries(today: dt.date, years: int, members: dict[str, str]) -> dict:
             continue
         cat = (r["category"] or "").strip().lower()
         line = f"{r['category']}: {r['headline']}"
-        if not (cat in OWN_CATEGORIES or cat == "disclosure under sebi takeover regulations" or OWN_LINE_RX.search(line)):
+        if not (cat in OWN_CATEGORIES or cat == "disclosure under sebi takeover regulations" or OWN_LINE_RX.search(line) or OWN_LINE2_RX.search(line)):
             continue
         if len(r["headline"]) < 40:
             continue

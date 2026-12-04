@@ -6,39 +6,40 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Yes Bank filed four updates in June 2020 on the reclassification of its promoters and promoter group. Only the exchange's summaries are available, so the promoters' names, their stakes and whether the reclassification was approved are not stated.
+**Ownership — A promoter leaves; no new one arrives.** Yes Bank filed four updates in June 2020 on reclassifying its promoters and promoter group. This followed pledge invocations on shares, the RBI superseding the board and imposing a moratorium in March 2020, and the arrest of promoter Rana Kapoor. No arriving promoter is named.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Promoters and Promoter Group of Yes Bank (names not stated) | other | — | — |
+| Outgoing | Rana Kapoor and promoter group entities | founder family | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Promoters and Promoter Group of Yes Bank: not stated.
+**Final shareholding:** Outgoing promoter — Rana Kapoor: not stated.
 
-**How the promoter left:** Reclassification — Nobody arrives. The bank told the exchange about the reclassification of its promoters and promoter group in filings between 1 and 15 June 2020. The documents do not give the terms, the holdings or the outcome.
+**How the promoter left:** Reclassification — Nobody arrives as a promoter. The bank filed updates on 1, 11, 12 and 15 June 2020 on reclassification of its promoters and promoter group. Earlier filings report acquisitions of shares on invocation of pledges. Stakes and the outcome are not stated.
 
 - mode: reclassification of promoters · control does not change
+- Management changing with it: The RBI superseded the board, appointed an Administrator and placed the bank under moratorium (filing of 2020-03-06). Changes in directors were filed on 2020-03-23 and 2020-03-27.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Yes Bank filed four updates in June 2020 on the reclassification of its promoters and promoter group. Only the exchange's summaries are available, so the promoters' names, their stakes and whether the reclassification was approved are not stated.
+**What is happening:** Yes Bank filed four updates in June 2020 on reclassifying its promoters and promoter group. This followed pledge invocations on shares, the RBI superseding the board and imposing a moratorium in March 2020, and the arrest of promoter Rana Kapoor. No arriving promoter is named.
 
-- **Leaving as promoter:** Promoters and Promoter Group of Yes Bank
+- **Leaving as promoter:** Rana Kapoor
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Rana Kapoor named as promoter; control not stated → not stated; no new promoter named, promoters being reclassified
 
-**Final shareholding:** Outgoing promoter — Promoters and Promoter Group of Yes Bank: not stated.
+**Final shareholding:** Outgoing promoter — Rana Kapoor: not stated.
 
-**How the promoter left:** Reclassification — Nobody arrives. The bank told the exchange about the reclassification of its promoters and promoter group in filings between 1 and 15 June 2020. The documents do not give the terms, the holdings or the outcome.
+**How the promoter left:** Reclassification — Nobody arrives as a promoter. The bank filed updates on 1, 11, 12 and 15 June 2020 on reclassification of its promoters and promoter group. Earlier filings report acquisitions of shares on invocation of pledges. Stakes and the outcome are not stated.
 
 **Share price since the announcement:** ₹27.15 (2020-06-01) → ₹17.73 on 2026-12-01: **−6.3% a year** (−34.7% in 6.5 years); Nifty 500 +18.6% a year (+202.4%). Price only, dividends not included.
 
-**How it was structured:** Yes Bank filed four exchange updates in June 2020 on reclassifying its promoters and promoter group. Only the exchange's summaries are available. The promoters' names, their stakes, the terms and whether the reclassification was approved are not stated. No share transfer, issue or open offer is described.
+**How it was structured:** Yes Bank filed four updates in June 2020 on reclassifying its promoters and promoter group, with Rana Kapoor leaving as promoter. No shares are stated to have changed hands and no new promoter is named. The terms, holdings and outcome of the reclassification are not stated, as the attachments were not read.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Yes Bank promoters and promoter group | — | — | — | — | — | pending |
+| reclassification of promoters | Rana Kapoor (promoter) | — | — | — | — | — | pending |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -49,13 +50,13 @@
 
 **Share price over the change:** ₹26.85 on 2020-05-29, the last close before the first step → ₹17.73 on 2026-12-01: **−34.0%** (Nifty 500 +210.0% over the same days).
 
-**Before:** Not stated. The documents do not name the promoters or give the promoter, promoter group or public holdings.
+**Before:** Rana Kapoor was named as promoter; his holding, the promoter group's holding and the public's holding are not stated. Control is not stated.
 
-**After:** Not stated. The documents do not give any holding after the reclassification or say who controls the bank.
+**After:** Not stated. Promoters are being reclassified and no new promoter is named; holdings and control after the reclassification are not stated.
 
-**Still to come:** Not stated. The summaries do not say whether the reclassification was approved or what steps remain.
+**Still to come:** Not stated. The filings do not say whether the reclassification has been approved or completed, or give any expected dates.
 
-- In the documents: “Yes Bank Limited has informed the Exchange about an update on reclassification of Promoters and Promoter Group”
+- In the documents: “Yes Bank Limited has informed the Exchange regarding 'Re-Classification of Promoter'.”
 
 *Filings read for the ownership:* 2020-06-15 Updates · 2020-06-12 Updates · 2020-06-11 Updates · 2020-06-01 Updates
 
@@ -81,7 +82,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Promoters and Promoter Group of Yes Bank (names not stated)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**Rana Kapoor and promoter group entities** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

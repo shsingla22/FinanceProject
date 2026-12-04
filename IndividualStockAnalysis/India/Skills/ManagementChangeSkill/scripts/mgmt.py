@@ -211,6 +211,62 @@ TARGET_RX = re.compile(r"\b(?:of|in)\s+(?:the\s+)?(?:target\s+)?company\b|\btarg
 OWN_STRONG = ("open_offer", "change_of_control", "reclassification", "disinvestment", "insolvency")
 
 
+# A preferential allotment and the number of shares: 'allotment of 817757010 securities pursuant to Preferential Issue'
+ALLOT_RXS = (
+    re.compile(r"allot\w*\s+(?:of\s+)?([\d,]{6,})\s+(?:securities|(?:fully\s+paid[\s-]*up\s+)?equity\s+shares|shares)\b[^.]{0,80}?\bpursuant\s+to\s+(?:a\s+|the\s+)?preferential", re.I),
+    re.compile(r"allot\w*[^.]{0,60}?([\d,]{6,})\s+(?:fully\s+paid[\s-]*up\s+)?equity\s+shares\b[^.]{0,200}?\bpreferential\s+(?:basis|issue|allotment)", re.I),
+    re.compile(r"preferential\s+(?:basis|issue|allotment)[^.]{0,200}?allot\w*[^.]{0,60}?([\d,]{6,})\s+(?:fully\s+paid[\s-]*up\s+)?equity\s+shares", re.I),
+)
+
+
+def preferential_allotment(text: str) -> int:
+    """The largest number of shares a filing says were allotted by preferential issue; 0 when it says none."""
+    best = 0
+    for rx in ALLOT_RXS:
+        for m in rx.finditer(text or ""):
+            try:
+                best = max(best, int(m.group(1).replace(",", "")))
+            except ValueError:
+                pass
+    return best
+
+
+# what a year's archive holds that says nothing about who owns or runs the company
+ARCHIVE_NOISE_RX = re.compile(r"trading window|share certificate|newspaper|analysts?/institutional|investor presentation|credit rating|book closure|"
+                              r"record date|dividend|esop|esos|depositories and participants|financial result|deviation|related party|"
+                              r"secretarial compliance|spurt in volume|monitoring agency|\(pit\)|certificate under|annual report|loss of", re.I)
+ARCHIVE_KEEP_RX = re.compile(r"invest|acqui|promoter|control|preferential|allot|open offer|subscription|stake|takeover|re-?classif|merger|amalgamat|"
+                             r"scheme of|director|chairman|nominee|resolution plan|shareholders?['’]? agreement", re.I)
+_ARCHIVE: dict[str, list[dict]] | None = None
+
+
+def archive_context(symbol: str, start: str, end: str, budget: int = 14000) -> list[dict]:
+    """A company's announcements of a window as the exchange's archive
+    summarises them (older years: the attachments were never read) — every
+    one that could bear on who owns or runs it, oldest first, within a
+    character budget. [] where the window has no archive rows."""
+    global _ARCHIVE
+    if _ARCHIVE is None:
+        _ARCHIVE = {}
+        for r in MF.read_csv(MF.OUT_DIR / "_history_index.csv.gz"):
+            if r["ann_id"].startswith("an"):
+                _ARCHIVE.setdefault(r["symbol"], []).append(r)
+    rows = [r for r in _ARCHIVE.get(symbol, []) if start <= r["date"] <= end]
+    line = lambda r: f"{r['category']}: {r['headline']}"                                  # noqa: E731
+    keep = [r for r in rows if ARCHIVE_KEEP_RX.search(line(r)) or not ARCHIVE_NOISE_RX.search(r["category"])]
+    # the lines that speak of ownership first claim the budget; the rest fill what is left
+    first = [r for r in keep if ARCHIVE_KEEP_RX.search(line(r))]
+    used, chosen = 0, set()
+    for group in (first, [r for r in keep if r not in first]):
+        for r in group:
+            n = min(len(line(r)), 900) + 20
+            if used + n > budget:
+                continue
+            used += n
+            chosen.add(r["ann_id"])
+    return [{"date": r["date"], "category": r["category"], "text": r["headline"][:900]} for r in sorted(keep, key=lambda r: r["date"]) if r["ann_id"] in chosen]
+
+
 # In an archived summary line these speak of the filer itself; 'acquisition of control' does not (it is usually of another company)
 SUMMARY_RULES = ("open_offer", "reclassification", "promoter_sale", "disinvestment")
 
@@ -323,7 +379,7 @@ def scan_filing(row: dict, text: str | None = None) -> dict:
         # the exchange's own summary of a company's announcement: the company is the subject without saying 'of the Company'
         hits = [h for h in ownership_hits(text) if h["rule"] in SUMMARY_RULES or h["target"]]
         own, flags = hits, {h["rule"] for h in hits}
-    return {"summary_rule": summary, "kmp": kmp, "kmp_flags": sorted({(h["seat"], h["event"]) for h in kmp if not h["lower"] and not h["unit"]}),
+    return {"summary_rule": summary, "allot": preferential_allotment(f"{row.get('headline', '')}\n{text[:6000]}"), "kmp": kmp, "kmp_flags": sorted({(h["seat"], h["event"]) for h in kmp if not h["lower"] and not h["unit"]}),
             "own": own, "own_flags": sorted(flags), "chars": len(text)}
 
 

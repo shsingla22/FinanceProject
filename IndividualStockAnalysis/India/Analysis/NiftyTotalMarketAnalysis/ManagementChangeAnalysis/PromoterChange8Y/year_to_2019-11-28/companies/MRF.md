@@ -6,47 +6,51 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** MRF informed the exchange on 18 November 2019 of a request to reclassify a promoter as a public shareholder. The attachment was not read, so the promoter's name, stake and reason are not stated. No new promoter is shown arriving.
+**Ownership — A promoter leaves; no new one arrives.** On 18 November 2019 MRF told the exchange of a request to reclassify a promoter as public. The summary does not name the promoter or the stake. No new promoter appears, and the remaining promoter group stays in place.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
 | Incoming | — | — | — | — |
 
-**How the stake was acquired:** Reclassification — Nobody arrives. A promoter has requested reclassification as a public shareholder. The filing summary does not name the promoter or state the stake, and it does not show any approval or completion.
+**Final shareholding:** Staying promoter — Promoter and persons acting in concert: not stated. *Basis: Reclassification only requested on 18 November 2019; not yet approved.*
+
+**How the stake was acquired:** Reclassification — Nobody arrives. A promoter asked to be reclassified as a public shareholder; the request was filed with the exchange on 18 November 2019. The documents do not name the promoter, the stake held or any sale of shares.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** MRF informed the exchange on 18 November 2019 of a request to reclassify a promoter as a public shareholder. The attachment was not read, so the promoter's name, stake and reason are not stated. No new promoter is shown arriving.
+**What is happening:** On 18 November 2019 MRF told the exchange of a request to reclassify a promoter as public. The summary does not name the promoter or the stake. No new promoter appears, and the remaining promoter group stays in place.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Promoter and persons acting in concert
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** The promoter group (names not stated) → The remaining promoter group (names not stated)
 
-**How the stake was acquired:** Reclassification — Nobody arrives. A promoter has requested reclassification as a public shareholder. The filing summary does not name the promoter or state the stake, and it does not show any approval or completion.
+**Final shareholding:** Staying promoter — Promoter and persons acting in concert: not stated. *Basis: Reclassification only requested on 18 November 2019; not yet approved.*
+
+**How the stake was acquired:** Reclassification — Nobody arrives. A promoter asked to be reclassified as a public shareholder; the request was filed with the exchange on 18 November 2019. The documents do not name the promoter, the stake held or any sale of shares.
 
 **Share price since the announcement:** ₹64,393.55 (2019-11-18) → ₹132,945.00 on 2026-12-01: **+10.9% a year** (+106.5% in 7.0 years); Nifty 500 +14.0% a year (+150.8%). Price only, dividends not included.
 
-**How it was structured:** MRF told the exchange it had received a request to reclassify a promoter as a public shareholder. No shares are shown changing hands; the step only changes how an existing holding is labelled. The promoter's name, stake and reason are not stated.
+**How it was structured:** A single leg: on 18 November 2019 MRF told the exchange that a promoter had asked to be reclassified as public. The filing does not name the promoter or give the stake. If approved, those shares would move from the promoter group to the public category. The remaining promoter group stays in control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | — | — | — | — | — | — | pending |
+| reclassification of promoters | promoter (name not stated) | public shareholders | — | — | — | — | pending |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-11-18 | MRF informed the exchange of a request to reclassify a promoter as a public shareholder. | — | — | ₹64,393.55 | +0.7% | — | — | — | — | Exchange update, 18 November 2019 |
+| 2019-11-18 | MRF told the exchange that a promoter had requested reclassification from promoter to public. **Control: Remaining promoter group.** | — | — | ₹64,393.55 | +0.7% | — | — | — | — | Exchange filing, 18 Nov 2019 |
 
 **Share price over the change:** ₹63,950.50 on 2019-11-15, the last close before the first step → ₹132,945.00 on 2026-12-01: **+107.9%** (Nifty 500 +150.8% over the same days).
 
-**Before:** Not stated.
+**Before:** Promoter group (names and holdings not stated) controlled MRF. Public shareholding not stated.
 
-**After:** Not stated.
+**After:** The remaining promoter group (names not stated) keeps control. The reclassified promoter's shares would count as public. Holdings not stated.
 
-**Still to come:** Not stated; the documents give no outcome of the reclassification request and no expected dates.
+**Still to come:** Board, shareholder and exchange approvals of the reclassification are not stated in the documents, and no dates are given.
 
 - In the documents: “MRF Limited has informed the Exchange regarding 'Request for reclassification of Promoter as Public'.”
 

@@ -6,54 +6,56 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The company told the exchange that certain members of its promoter group are to be re-classified as public shareholders, and a board meeting on the matter followed. Only the exchange's summaries were available, so the names and stakes are not stated.
+**Ownership — A promoter leaves; no new one arrives.** Certain members of the promoter group are being reclassified as public shareholders. The company disclosed the reclassification on 16 May 2019 and the board took it up at its meeting reported on 27 May 2019. No new promoter arrived. Names and stakes are not stated.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Certain members of the promoter group (not named) | other | — | — |
+| Outgoing | Certain members of the promoter group (names not stated) | other | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Remaining promoters: not stated.
+**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Promoter and persons acting in concert: not stated.
 
-**How the promoter left:** Reclassification — Certain members of the promoter group are being re-classified as public shareholders. The filings do not say who they are, what they hold, or whether any shares were sold.
+**How the promoter left:** Reclassification — Nobody arrived. Certain members of the promoter group are leaving by being reclassified as public shareholders. The documents do not name them, give their shareholding, or say whether shareholder and exchange approvals were received.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The company told the exchange that certain members of its promoter group are to be re-classified as public shareholders, and a board meeting on the matter followed. Only the exchange's summaries were available, so the names and stakes are not stated.
+**What is happening:** Certain members of the promoter group are being reclassified as public shareholders. The company disclosed the reclassification on 16 May 2019 and the board took it up at its meeting reported on 27 May 2019. No new promoter arrived. Names and stakes are not stated.
 
 - **Leaving as promoter:** Certain members of the promoter group
-- **Staying as promoter:** Remaining promoters
+- **Staying as promoter:** Promoter and persons acting in concert
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** The promoter and promoter group (names not stated) → The remaining promoter and promoter group (names not stated)
 
-**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Remaining promoters: not stated.
+**Final shareholding:** Outgoing promoter — Certain members of the promoter group: not stated; Staying promoter — Promoter and persons acting in concert: not stated.
 
-**How the promoter left:** Reclassification — Certain members of the promoter group are being re-classified as public shareholders. The filings do not say who they are, what they hold, or whether any shares were sold.
+**How the promoter left:** Reclassification — Nobody arrived. Certain members of the promoter group are leaving by being reclassified as public shareholders. The documents do not name them, give their shareholding, or say whether shareholder and exchange approvals were received.
 
 **Share price since the announcement:** ₹244.40 (2019-05-16); ₹24.44 in today's shares → ₹474.95 on 2026-12-01: **+48.2% a year** (+1843.3% in 7.5 years); Nifty 500 +13.7% a year (+163.0%). Price only, dividends not included. Allows for: FVSPLT FRM RS 10 TO RE 1 on 2023-08-04.
 
-**How it was structured:** Certain members of the promoter group are to be re-classified as public shareholders. No sale, issue or transfer of shares is described. The company informed the exchange, then a board meeting dealt with the matter. Names and stakes are not stated.
+**How it was structured:** The deal has one leg: certain members of the promoter group are being reclassified as public shareholders. No shares change hands and no new promoter arrives. The company disclosed the proposal on 16 May 2019, and the board took it up at a meeting reported on 27 May 2019. The documents do not state the names or stakes involved.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | certain promoter group members | public shareholders category | — | — | — | — | pending |
+| reclassification of promoters | Certain promoter group members | public shareholders | — | — | — | — | pending |
+
+*Still pending:* reclassification of promoters (public shareholders): waits on Exchange approval; the outcome is not stated.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-05-16 | The company informed the exchange about re-classification of certain promoter group members as public shareholders. | — | — | ₹244.40 | −3.7% | — | — | — | — | Exchange update, 16 May 2019 |
-| 2019-05-27 | The company reported the board meeting outcome on reclassifying promoter group members to the public category. | — | — | ₹278.65 | −0.9% | +14.0% | — | — | — | Board meeting outcome, 27 May 2019 |
+| 2019-05-16 | Sarda Energy told the exchange that certain promoter group members would be reclassified as public shareholders. **Control: Promoter and promoter group.** | — | — | ₹244.40 | −3.7% | — | — | — | — | Exchange update, 16 May 2019 |
+| 2019-05-27 | The board meeting outcome reported the reclassification of promoter group members to the public category. **Control: Remaining promoter and promoter group.** | — | — | ₹278.65 | −0.9% | +14.0% | — | — | — | Board meeting outcome, 27 May 2019 |
 
 **Share price over the change:** ₹253.70 on 2019-05-15, the last close before the first step → ₹474.95 on 2026-12-01: **+1772.1%** (Nifty 500 +164.7% over the same days).
 
 *The moves allow for: FVSPLT FRM RS 10 TO RE 1 on 2023-08-04. The prices shown are the closes as they traded on each date.*
 
-**Before:** Not stated. The documents do not give the holdings of the promoters, the promoter group or the public.
+**Before:** The promoter and promoter group, including the members being reclassified, controlled the company. The public held the rest. Neither holding is stated.
 
-**After:** Not stated. The outgoing members would count as public shareholders and the remaining promoters stay; no percentages are given.
+**After:** The remaining promoter and promoter group keep control. The reclassified members are counted as public shareholders. No holdings are stated.
 
-**Still to come:** Not stated. The documents do not say which approvals remain or whether the reclassification has taken effect.
+**Still to come:** The documents do not say whether the stock exchange has approved the reclassification or when it took effect. No dates are stated.
 
 - In the documents: “Sarda Energy & Minerals Limited has informed the Exchange regarding 'Re-classification of certain members of Promoter Group as Public Shareholders'.”
 
@@ -85,7 +87,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Certain members of the promoter group (not named)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
+**Certain members of the promoter group (names not stated)** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved — → —.
 
 ### 4. Track record — the incoming management
 

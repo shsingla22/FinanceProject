@@ -6,68 +6,72 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The earlier promoters Trinity Infraventures, Goldstone Power, L.P. Sashi Kumar and P.S. Parthasarathy sold down their shares and applied to be reclassified as public. The board approved on 25 August 2021 and the AGM considered it on 27 September 2021. MEIL Holdings remains the promoter.
+**Ownership — A promoter leaves; no new one arrives.** The earlier promoters, Trinity Infraventures, Goldstone Power, L.P. Sashi Kumar and P.S. Parthasarathy, sold down and applied to be reclassified as public. Trinity transferred 3.56% to MEIL Holdings and sold the rest on the market. MEIL Holdings remains the controlling promoter. Exchange approval is pending.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Trinity Infraventures Limited | other | 5.21% | 0% |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Trinity Infraventures Limited; Goldstone Power Private Limited; L.P. Sashi Kumar; P.S. Parthasarathy: **1.8%** (was 10.45%), kept as a public shareholder on completion; Staying promoter — MEIL group (MEIL Holdings Ltd): **48.72%** (was 45.16%) on completion. *Basis: After the 15 September 2021 sales; reclassification still awaits the AGM result and stock exchange approval.*
+**Final shareholding:** Outgoing promoter — Trinity Infraventures Limited; Goldstone Power Private Limited; L.P. Sashi Kumar; P.S. Parthasarathy: **1.8%** (was 10.45%), kept as a public shareholder on completion; Staying promoter — MEIL: **48.72%** (was 45.16%) on completion. *Basis: After sales up to 15 September 2021; reclassification still awaits stock exchange approval.*
 
-**How the promoter left:** Other + Market sale / OFS + Reclassification — Nobody arrived. Trinity sold 3.56% off-market on 2 July 2021, when MEIL Holdings acquired the same percentage, then sold 1.53% on the open market. Goldstone Power sold 3.44% on the open market. All four applied for reclassification as public; prices are not stated.
+**How the promoter left:** Share purchase (buyout) + Market sale / OFS + Reclassification — Trinity transferred 3.56% off-market to MEIL Holdings in July 2021, then sold 1.31% and 0.22% on the open market, reaching nil. Goldstone Power sold 3.44% on the open market, keeping 1.32%. All four applied for reclassification as public. Prices are not stated.
 
 - mode: reclassification of promoters · control does not change
-- Why the seller is selling, in their words: “Under the share purchase agreement of 10 August 2018 with MEIL Holdings they were to be reclassified as public; their combined holding has fallen below 10%.”
-- Management changing with it: The applicants confirm they hold no board or key managerial positions. The same AGM took up K.V. Pradeep's appointment as Managing Director, not stated as linked to the reclassification.
+- Why the seller is selling, in their words: “Under the share purchase agreement of 10 August 2018 with MEIL Holdings they were to be reclassified as public, and their combined holding had fallen below 10%.”
+- Management changing with it: The applicants confirm they hold no board or key managerial positions. Separately, Dr P.V. Ramesh resigned as Managing Director in May 2021 and K.V. Pradeep was proposed as Managing Director; no link to the ownership change is stated.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The earlier promoters Trinity Infraventures, Goldstone Power, L.P. Sashi Kumar and P.S. Parthasarathy sold down their shares and applied to be reclassified as public. The board approved on 25 August 2021 and the AGM considered it on 27 September 2021. MEIL Holdings remains the promoter.
+**What is happening:** The earlier promoters, Trinity Infraventures, Goldstone Power, L.P. Sashi Kumar and P.S. Parthasarathy, sold down and applied to be reclassified as public. Trinity transferred 3.56% to MEIL Holdings and sold the rest on the market. MEIL Holdings remains the controlling promoter. Exchange approval is pending.
 
 - **Leaving as promoter:** Trinity Infraventures Limited, 5.21% → 0%; Goldstone Power Private Limited, 4.76% → 1.32% (kept, now as a public shareholder); L.P. Sashi Kumar, 0.438% → 0.438% (kept, now as a public shareholder); P.S. Parthasarathy, 0.045% → 0.045%
-- **Staying as promoter:** MEIL group (MEIL Holdings Ltd), 45.16% → 48.72%
+- **Staying as promoter:** MEIL, 45.16% → 48.72%
 - **Arriving as promoter:** nobody
-- **Control:** MEIL Holdings, with the earlier promoters still classified as promoters → MEIL Holdings (sole)
+- **Control:** MEIL Holdings, with Trinity/Goldstone as residual promoters → MEIL Holdings (sole controlling promoter)
 
-**Final shareholding:** Outgoing promoter — Trinity Infraventures Limited; Goldstone Power Private Limited; L.P. Sashi Kumar; P.S. Parthasarathy: **1.8%** (was 10.45%), kept as a public shareholder on completion; Staying promoter — MEIL group (MEIL Holdings Ltd): **48.72%** (was 45.16%) on completion. *Basis: After the 15 September 2021 sales; reclassification still awaits the AGM result and stock exchange approval.*
+**Final shareholding:** Outgoing promoter — Trinity Infraventures Limited; Goldstone Power Private Limited; L.P. Sashi Kumar; P.S. Parthasarathy: **1.8%** (was 10.45%), kept as a public shareholder on completion; Staying promoter — MEIL: **48.72%** (was 45.16%) on completion. *Basis: After sales up to 15 September 2021; reclassification still awaits stock exchange approval.*
 
-**How the promoter left:** Other + Market sale / OFS + Reclassification — Nobody arrived. Trinity sold 3.56% off-market on 2 July 2021, when MEIL Holdings acquired the same percentage, then sold 1.53% on the open market. Goldstone Power sold 3.44% on the open market. All four applied for reclassification as public; prices are not stated.
+**How the promoter left:** Share purchase (buyout) + Market sale / OFS + Reclassification — Trinity transferred 3.56% off-market to MEIL Holdings in July 2021, then sold 1.31% and 0.22% on the open market, reaching nil. Goldstone Power sold 3.44% on the open market, keeping 1.32%. All four applied for reclassification as public. Prices are not stated.
 
 **Share price since the announcement:** ₹243.10 (2021-07-02) → ₹986.30 on 2026-12-01: **+29.5% a year** (+305.7% in 5.4 years); Nifty 500 +11.4% a year (+79.7%). Price only, dividends not included.
 
-**How it was structured:** Trinity signed a share purchase agreement with MEIL Holdings on 10 August 2018; its terms are not stated. The earlier promoters' combined holding fell to 5.449%. They then applied to be reclassified as public, which moves no shares. The board approved on 25 August 2021; shareholders considered it on 27 September 2021.
+**How it was structured:** Trinity signed a share purchase agreement with MEIL Holdings on 10 August 2018, transferred 3.56% to MEIL Holdings and sold the rest on the market. Goldstone Power sold down to 1.32%. The four earlier promoters then applied to become public shareholders. No new shares were issued and no open offer appears in the documents. MEIL rises to 48.72%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| share purchase agreement | Trinity Infraventures | MEIL Holdings | — | — | — | — | completed |
-| reclassification of promoters | Trinity, Goldstone Power, Sashi Kumar, Parthasarathy | public category (no shares move) | 4,473,143 | 5.449% | — | — | pending |
+| share purchase agreement | Trinity Infraventures | MEIL Holdings | — | 3.56% | — | — | completed |
+| other | Trinity Infraventures | market buyers | — | — | — | — | completed |
+| other | Goldstone Power | — | — | — | — | — | completed |
+| reclassification of promoters | Trinity, Goldstone, Sashi Kumar, Parthasarathy | public category | 4,473,143 | 5.449% | — | — | pending |
 
-*Still pending:* reclassification of promoters (public category (no shares move)): waits on AGM voting result; BSE and NSE approval.
+*Still pending:* reclassification of promoters (public category): waits on AGM voting result; BSE and NSE approval.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2018-08-10 | Trinity Infraventures signed a share purchase agreement with MEIL Holdings, which provides for the sellers' reclassification as public. | — | — | ₹204.80 | +2.4% | — | — | — | — | Joint application, 23 Aug 2021 |
+| 2018-08-10 | Trinity Infraventures signed a share purchase agreement with MEIL Holdings, under which the earlier promoters were to be reclassified as public. | — | — | ₹204.80 | +2.4% | — | — | — | — | Reclassification request, 23 Aug 2021 |
 | 2021-07-02 | *Trinity Infraventures Limited (promoter) sold via others, trades of 29-JUN-2021 to 30-JUN-2021* *— holds 1.65% after* | 3.56% of the capital | — | ₹243.10 | +9.0% | +18.7% | — | — | — | *Reg 29 disclosure* |
 | 2021-07-05 | *MEIL Holdings Ltd (promoter) acquired via others, trades of 29-JUN-2021 to 30-JUN-2021* *— holds 48.72% after* | 3.56% of the capital | — | ₹262.35 | +7.9% | +7.9% | — | — | — | *Reg 29 disclosure* |
-| 2021-08-23 | The four earlier promoters signed a joint request to be reclassified as public, holding 4,473,143 shares between them. | — | — | ₹287.05 | −1.4% | +9.4% | — | 5.449% | — | Board minutes extract, 25 Aug 2021 |
-| 2021-08-24 | Olectra received the joint reclassification request and undertaking from the four earlier promoters. | — | — | ₹301.40 | +5.0% | +5.0% | — | — | — | Exchange disclosure, 25 Aug 2021 |
-| 2021-08-25 | The board approved the reclassification, subject to shareholder and stock exchange approval, and called the AGM for 27 September 2021. | — | — | ₹302.75 | +0.5% | +0.5% | — | 5.449% | — | Board meeting outcome, 25 Aug 2021 |
+| 2021-08-23 | The four earlier promoters signed a joint request to be reclassified as public, stating a combined holding of 44,36,143 shares (5.40%). | — | — | ₹287.05 | −1.4% | +9.4% | — | 5.4% | — | Reclassification request, 23 Aug 2021 |
+| 2021-08-24 | Olectra received the joint reclassification request from the four earlier promoters. | — | — | ₹301.40 | +5.0% | +5.0% | — | — | — | Exchange disclosure, 25 Aug 2021 |
+| 2021-08-25 | The board approved the reclassification, subject to shareholder and exchange approval, and recorded the four as holding 44,73,143 shares (5.449%). | — | — | ₹302.75 | +0.5% | +0.5% | — | 5.449% | — | Board minutes extract, 18 Sep 2021 |
 | 2021-08-26 | *Trinity Infraventure Ltd (promoter) sold via open market, trades of 23-AUG-2021 to 24-AUG-2021* *— holds 0.22% after* | 1.31% of the capital | — | ₹300.65 | −0.7% | −0.7% | — | — | — | *Reg 29 disclosure* |
 | 2021-09-15 | *Goldstone Power Private Limited (promoter) sold via open market, trades of 07-SEP-2021 to 08-SEP-2021* *— holds 1.32% after* | 3.44% of the capital | — | ₹399.65 | +0.6% | +32.9% | — | — | — | *Reg 29 disclosure* |
-| 2021-09-18 | Olectra filed the certified board minutes extract approving the reclassification with BSE and NSE. | — | — | ₹386.85 (next session, 2021-09-20) | −0.3% | −3.2% | — | — | — | Regulation 31A update, 18 Sep 2021 |
-| 2021-09-24 | Remote e-voting on the AGM resolutions, including the reclassification, opened and ran until 26 September 2021. | — | — | ₹418.35 | −0.8% | +8.1% | — | — | — | AGM proceedings, 27 Sep 2021 |
-| 2021-09-27 | The AGM considered the reclassification as an ordinary resolution; the voting result was due within two working days. | — | — | ₹418.50 | +0.0% | +0.0% | — | — | — | AGM proceedings, 27 Sep 2021 |
-| 2021-09-30 | The quarter-end shareholding register showed the promoter and promoter group holding 51.74%. | — | — | ₹412.70 | +0.5% | −1.4% | — | — | 51.74% | NSE shareholding register, Sep 2021 |
+| 2021-09-18 | Olectra filed with the exchanges the certified board minutes extract approving the reclassification request. | — | — | ₹386.85 (next session, 2021-09-20) | −0.3% | −3.2% | — | — | — | Exchange update, 18 Sep 2021 |
+| 2021-09-20 | Cut-off date for shareholders entitled to vote at the annual general meeting. | — | — | ₹386.85 | −0.3% | −3.2% | — | — | — | Board outcome, 25 Aug 2021 |
+| 2021-09-24 | Remote e-voting opened on the annual general meeting resolutions, including the reclassification. | — | — | ₹418.35 | −0.8% | +8.1% | — | — | — | AGM proceedings, 27 Sep 2021 |
+| 2021-09-26 | Remote e-voting on the annual general meeting resolutions closed. | — | — | ₹418.50 (next session, 2021-09-27) | +0.0% | +0.0% | — | — | — | AGM proceedings, 27 Sep 2021 |
+| 2021-09-27 | The annual general meeting took up the reclassification as an ordinary resolution; the voting result was due within two working days. | — | — | ₹418.50 | +0.0% | +0.0% | — | — | — | AGM proceedings, 27 Sep 2021 |
+| 2021-09-30 | The quarter-end shareholding register showed the promoter and promoter group at 51.74%. | — | — | ₹412.70 | +0.5% | −1.4% | — | — | 51.74% | NSE shareholding register, 30 Sep 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹412.70 | +0.5% | −1.4% | — | — | **51.74%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹199.95 on 2018-08-09, the last close before the first step → ₹986.30 on 2026-12-01: **+393.3%** (Nifty 500 +148.2% over the same days).
 
-**Before:** Per the brief: MEIL Holdings 45.16%, Trinity 5.21%, Goldstone Power 4.76%, Sashi Kumar 0.438%, Parthasarathy 0.045%. Public not stated. Filings show Trinity 0.215% and Goldstone Power 4.751% at 23 August 2021.
+**Before:** MEIL Holdings 45.16%; Trinity Infraventures 5.21%; Goldstone Power 4.76%; L.P. Sashi Kumar 0.438%; P.S. Parthasarathy 0.045%. Public holding not stated.
 
-**After:** Per the brief: MEIL Holdings 48.72% as sole promoter; Goldstone Power 1.32%, Sashi Kumar 0.438%, Parthasarathy 0.045% as public; Trinity nil. Register shows promoter group 51.74% at 30 September 2021.
+**After:** MEIL Holdings 48.72% as sole controlling promoter. Trinity 0%. Goldstone Power 1.32%, Sashi Kumar 0.438% and Parthasarathy 0.045%, all to be held as public shareholders. Public total not stated.
 
-**Still to come:** The AGM voting result, due within two working days of 27 September 2021, then approval by BSE and NSE. Dates for exchange approval are not stated.
+**Still to come:** The AGM voting result on the reclassification, due within two working days of 27 September 2021, and approval by BSE and NSE, for which no date is stated.
 
 - In the documents: “Approved the request for reclassification of M/s Trinity Infraventures Limited, M/s Goldstone Power Private Limited, Mr. P.S. Parthasarathy and Mr. L.P. Sashikumar from "Promoter and Promoter Group" category to "Public" category subject to shareholders' approval.”
 

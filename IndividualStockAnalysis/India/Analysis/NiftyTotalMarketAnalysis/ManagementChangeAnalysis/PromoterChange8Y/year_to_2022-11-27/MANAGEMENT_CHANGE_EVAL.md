@@ -5,17 +5,17 @@
 | Check | Result |
 |---|---|
 | E1 Coverage — management / takeover filings read | 6,609 of 6,895 (95.9%) |
-| E2 Ownership vs NSE shareholding register | 43 major promoter moves; 43 carry a verdict; 5 read as no change (0 not yet reviewed) |
+| E2 Ownership vs NSE shareholding register | 43 major promoter moves; 43 carry a verdict; 4 read as no change (0 not yet reviewed) |
 | E3 Open-offer filings | 5 companies; 5 read as a change in the promoters (or the same owner changing vehicle); 0 others not yet reviewed |
 | E4 Call rosters | 9 seats whose listed holder changed; 0 reported; 9 not (7 not yet reviewed) |
 | E5 Headlines naming a CEO / MD / CFO | 13 company-seats; 0 reported; 13 not (13 not yet reviewed) |
 | E6 Management filings whose PDF gave no text | 219 at 106 companies; 1 name a seat in the headline (covered by E5) |
 | E7 Hand-labelled filings (48) | mechanical flag: recall 0.0%, precision None% (tp 0, fp 0, fn 11, tn 37); final list: 0 of 4 labelled changes found |
-| E8 Names and quotes found in the documents | 0 of 0 MD / CEO changes, 22 of 23 ownership changes (95.7%); 5 incoming owners profiled, 5 with the quote matched; 0 judge failures |
-| E9 Ownership timelines vs NSE's register | 22 of 23 read step by step; 21 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 18, differs at 2 |
-| E10 Listed and trading | 23 of 23 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 0 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
-| E11 Final holdings and the route of acquisition | 20 of 23 ownership changes state the final holding of every side; 23 state the route; the new promoter group agrees with NSE's register (within two points) at 13, differs at 0; a route of 'open offer' and an open-offer filing disagree at 0; 3 companies not yet reviewed |
-| E12 Share prices beside the timelines | 375 of 380 dated steps carry a price (0 are dates after the last price file, 5 others have none); no second source to compare with; 2 of 2 splits and bonuses borne out by the price on the ex-date; 22 of 23 changes have the announcement and present price (0 companies not yet reviewed) |
+| E8 Names and quotes found in the documents | 0 of 0 MD / CEO changes, 23 of 24 ownership changes (95.8%); 6 incoming owners profiled, 6 with the quote matched; 0 judge failures |
+| E9 Ownership timelines vs NSE's register | 23 of 24 read step by step; 22 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 19, differs at 2 |
+| E10 Listed and trading | 24 of 24 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 0 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
+| E11 Final holdings and the route of acquisition | 21 of 24 ownership changes state the final holding of every side; 24 state the route; the new promoter group agrees with NSE's register (within two points) at 14, differs at 0; a route of 'open offer' and an open-offer filing disagree at 1; 4 companies not yet reviewed |
+| E12 Share prices beside the timelines | 399 of 404 dated steps carry a price (0 are dates after the last price file, 5 others have none); no second source to compare with; 2 of 2 splits and bonuses borne out by the price on the ex-date; 23 of 24 changes have the announcement and present price (0 companies not yet reviewed) |
 
 **Hard failures:** none.
 
@@ -51,8 +51,8 @@
 | **DIACABS** | 11.41% (2022-06-30) → 95.47% (2022-09-17) | +84.06 | above 50%, above 25% | change_of_control | Under an NCLT-approved resolution plan, the company's existing share capital was reduced and extinguished by 99%, and 5,00,00,000 new shares were allotted at par to the… | — |
 | **MAXHEALTH** | 60.91% (2021-09-30) → 23.8% (2022-09-30) | -37.11 | below 50%, below 25% | promoter_exit | Kayak Investments Holding Pte. Ltd., the KKR vehicle and co-promoter, sold its entire stake on the open market, including 26.83% in August 2022, and asked to be reclassi… | — |
 | **ESCORTS** | 36.59% (2021-09-30) → 72.9% (2022-09-30) | +36.31 | above 50% | new_co_promoter | Kubota Corporation of Japan, until then a 9.09% public shareholder, subscribed to new shares and bought 28.42% in an open offer, reaching 44.80%. It became joint promote… | — |
-| **JUSTDIAL** | 51.68% (2021-09-30) → 76.98% (2022-09-30) | +25.30 | — | none | Nothing changed in the window. Reliance Retail Ventures took sole control on 1 September 2021, and its open offer was scheduled to close in October 2021, both before the… | Read 2026-12-03 (year to 2022-11-27): Reliance Retail Ventures took control on 1 September 2021, before the five years begin; nothing changed in the window. |
-| **IRB** | 58.46% (2021-09-30) → 34.2% (2022-09-30) | -24.26 | below 50% | dilution_only | IRB issued new shares by preferential allotment to Cintra INR Investments BV (Ferrovial, 24.86%) and Bricklayers Investment Pte. Ltd. (GIC, 16.94%) at ₹211.79. The Mhais… | — |
+| **JUSTDIAL** | 51.68% (2021-09-30) → 76.98% (2022-09-30) | +25.30 | — | new_co_promoter | Reliance Retail Ventures took sole control of Just Dial on 1 September 2021, before this window opened. The open offer's result shows in the December 2021 register, wher… | Read 2026-12-03 (year to 2022-11-27): Reliance Retail Ventures took control on 1 September 2021, before the five years begin; nothing changed in the window. |
+| **IRB** | 58.46% (2021-09-30) → 34.2% (2022-09-30) | -24.26 | below 50% | dilution_only | IRB issued 25.245 crore new shares at ₹211.79 to Cintra (Ferrovial) and Bricklayers (GIC) on 29 December 2021. The Mhaiskar promoter group sold nothing but fell from 58.… | — |
 | **PATANJALI** | 98.9% (2021-09-30) → 80.82% (2022-09-30) | -18.08 | — | dilution_only | The Patanjali group's promoter holding fell from 98.9% to 80.82% on the 5 April 2022 shareholding pattern. The filings do not state the cause; an off-quarter pattern poi… | — |
 | **TEJASNET** | 37.37% (2021-10-29) → 52.2% (2022-09-30) | +14.83 | above 50% | stake_change_no_control_change | Tata Sons' arm Panatone Finvest, already the promoter since October 2021, raised its holding from about 37.3% to 52.45% by 8 April 2022. The rise matches the Series A wa… | — |
 | **JWL** | 60.65% (2021-09-30) → 74.62% (2022-09-30) | +13.97 | — | stake_change_no_control_change | The promoter-and-group holding rose from 60.65% at 31 March 2022 to 74.62% in a shareholding pattern dated 29 May 2022 and stayed there. No filing explains how, and the… | — |
@@ -69,7 +69,7 @@
 | **UJJIVANSFB** | 83.32% (2021-09-30) → 73.68% (2022-09-30) | -9.64 | — | dilution_only | The promoter-and-group holding fell from 83.32% to 73.68% between 30 June and 15 September 2022. No filing explains it. The off-quarter shareholding pattern dated 15 Sep… | — |
 | **HCC** | 34.71% (2021-09-30) → 25.96% (2022-09-30) | -8.75 | — | stake_change_no_control_change | The promoter-and-group holding in HCC fell from 34.71% to 25.96% between March and September 2022. An analyst on the August 2022 call noted the promoter had sold about 2… | — |
 | **POLYMED** | 44.77% (2021-09-30) → 53.33% (2022-09-30) | +8.56 | above 50% | stake_change_no_control_change | The promoter-and-group holding rose from 44.66% at 31 March 2022 to 53.34% at 30 June 2022 and was 53.33% at 30 September 2022. No filing explains the rise. Nothing show… | — |
-| **SWSOLAR** | 69.36% (2021-09-30) → 76.69% (2022-09-30) | +7.33 | — | new_co_promoter | Reliance New Energy, a wholly owned subsidiary of Reliance Industries, became a promoter and took a 40.00% stake through a preferential issue, purchases from the existin… | — |
+| **SWSOLAR** | 69.36% (2021-09-30) → 76.69% (2022-09-30) | +7.33 | — | new_co_promoter | Reliance New Energy, a wholly owned subsidiary of Reliance Industries, acquired 40.00% of the company through a preferential issue, purchases from the promoters and an o… | — |
 | **EQUITASBNK** | 81.55% (2021-09-30) → 74.5% (2022-09-30) | -7.05 | — | dilution_only | The promoter-and-group holding fell from 81.36% at 31 December 2021 to 74.63% in the shareholding patterns dated 19 and 21 February 2022, then stayed near 74.5%. Mid-qua… | — |
 | **THOMASCOOK** | 65.6% (2021-09-30) → 72.34% (2022-09-30) | +6.74 | — | stake_change_no_control_change | Promoter Fairbridge Capital Mauritius Limited raised its stake by converting securities into shares, acquiring 4.98% and holding 70.58% afterwards. The promoter-group ho… | — |
 | **MOTHERSON** | 61.73% (2021-09-30) → 68.16% (2022-10-06) | +6.43 | — | stake_change_no_control_change | The exchange register shows the promoter-and-group holding rising from 61.73% at 2021-12-31 to 68.16% by 2022-03-03 and staying there. The documents do not explain the r… | — |
@@ -151,6 +151,7 @@ The reading is shown the register's quarter-end figures, so agreement here confi
 | **GOKULAGRO** | 2 | 13 | 3 | 4 | 72.17% | 72.17% | 0.0 | — |
 | **HSCL** | 3 | 7 | 6 | 1 | 45.39% | 45.39% | 0.0 | — |
 | **JKCEMENT** | 3 | 17 | 7 | 5 | 45.84% | 45.84% | 0.0 | — |
+| **JUSTDIAL** | 3 | 20 | 11 | 6 | 76.98% | 76.98% | 0.0 | — |
 | **LLOYDSENGG** | 4 | 11 | 5 | 2 | 53.41% | 57.65% | 4.24 | — |
 | **MAXHEALTH** | 3 | 21 | 11 | 6 | 23.8% | 23.8% | 0.0 | — |
 | **OLECTRA** | 1 | 10 | 9 | 5 | 50.01% | 50.02% | 0.01 | — |
@@ -159,7 +160,7 @@ The reading is shown the register's quarter-end figures, so agreement here confi
 | **SBILIFE** | 1 | 7 | 2 | 2 | 55.46% | 55.46% | 0.0 | — |
 | **STAR** | 5 | 18 | 10 | 4 | 31.07% | 31.07% | 0.0 | — |
 | **STYRENIX** | 3 | 20 | 8 | 2 | 61.19% | 61.19% | 0.0 | — |
-| **SWSOLAR** | 4 | 26 | 8 | 15 | 74.1% | 76.69% | 2.59 | — |
+| **SWSOLAR** | 5 | 24 | 8 | 15 | 74.1% | 76.69% | 2.59 | — |
 | **TRITURBINE** | 2 | 5 | 4 | 7 | 55.94% | 55.94% | 0.0 | — |
 | **VAIBHAVGBL** | 3 | 3 | 3 | 3 | — | 57.89% | — | — |
 | **WABAG** | 1 | 3 | 2 | 2 | 19.13% | 19.13% | 0.0 | — |
@@ -189,6 +190,7 @@ Each ownership change states what the outgoing and the new promoter hold at the 
 | **GOKULAGRO** | in progress | 0.21% | — | 71.96% | 71.96% | 72.17% (2022-09-30) | — | yes | Reclassification | no | — |
 | **HSCL** | in progress | 1.49% | — | 43.9% | 43.9% | 45.39% (2022-09-30) | — | yes | Gift / inheritance + Reclassification | no | — |
 | **JKCEMENT** | completed | not stated | — | 45.84% | 45.84% | 45.84% (2022-09-30) | 0.0 | — | Reclassification | no | — |
+| **JUSTDIAL** | completed | — | 67% | 10.7% | 77.7% | 76.98% (2022-09-30) | 0.72 | yes | Share purchase (buyout) + Preferential issue + Open offer | no ≠ route | — |
 | **LLOYDSENGG** | completed | 0% | — | 57.65% | 57.65% | 57.65% (2022-09-30) | 0.0 | yes | Reclassification | no | — |
 | **MAXHEALTH** | completed | 0.04% | — | 23.8% | 23.8% | 23.8% (2022-09-30) | 0.0 | yes | Market sale / OFS + Reclassification | no | — |
 | **OLECTRA** | completed | 1.74% | — | 50.01% | 50.01% | 50.02% (2022-09-30) | 0.01 | yes | Reclassification | no | — |

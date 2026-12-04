@@ -103,14 +103,13 @@
   "by_verdict": {
    "change_of_control": 2,
    "promoter_exit": 6,
-   "new_co_promoter": 2,
-   "none": 5,
+   "new_co_promoter": 3,
    "dilution_only": 9,
    "stake_change_no_control_change": 17,
-   "same_owner_different_vehicle": 2
+   "same_owner_different_vehicle": 2,
+   "none": 4
   },
   "read_as_none": [
-   "JUSTDIAL",
    "ADVENZYMES",
    "METROPOLIS",
    "WELCORP",
@@ -186,8 +185,8 @@
     ],
     "change": 25.3,
     "crossed": [],
-    "verdict": "none",
-    "what": "Nothing changed in the window. Reliance Retail Ventures took sole control on 1 September 2021, and its open offer was scheduled to close in October 2021, both before the window. Promoter holding only drifted from 77.66% to 76.98%; the cause is not stated.",
+    "verdict": "new_co_promoter",
+    "what": "Reliance Retail Ventures took sole control of Just Dial on 1 September 2021, before this window opened. The open offer's result shows in the December 2021 register, where promoter holding rose from 51.68% to 77.66%. The founder family remains a promoter without control.",
     "reviewed": "Read 2026-12-03 (year to 2022-11-27): Reliance Retail Ventures took control on 1 September 2021, before the five years begin; nothing changed in the window."
    },
    {
@@ -205,7 +204,7 @@
      "below 50%"
     ],
     "verdict": "dilution_only",
-    "what": "IRB issued new shares by preferential allotment to Cintra INR Investments BV (Ferrovial, 24.86%) and Bricklayers Investment Pte. Ltd. (GIC, 16.94%) at \u20b9211.79. The Mhaiskar promoter group sold nothing but was diluted from 58.46% to 34.02%. Neither investor is classed as a promoter.",
+    "what": "IRB issued 25.245 crore new shares at \u20b9211.79 to Cintra (Ferrovial) and Bricklayers (GIC) on 29 December 2021. The Mhaiskar promoter group sold nothing but fell from 58.46% to 34.02%. Both investors are classed as public shareholders, and Mhaiskar retains management control.",
     "reviewed": ""
    },
    {
@@ -491,7 +490,7 @@
     "change": 7.33,
     "crossed": [],
     "verdict": "new_co_promoter",
-    "what": "Reliance New Energy, a wholly owned subsidiary of Reliance Industries, became a promoter and took a 40.00% stake through a preferential issue, purchases from the existing promoters and an open offer. Shapoorji Pallonji and Khurshed Daruvala sold part of their holdings but remain promoters.",
+    "what": "Reliance New Energy, a wholly owned subsidiary of Reliance Industries, acquired 40.00% of the company through a preferential issue, purchases from the promoters and an open offer, all at \u20b9375. Shapoorji Pallonji and Khurshed Daruvala sold part of their stakes but remain promoters.",
     "reviewed": ""
    },
    {
@@ -3013,9 +3012,9 @@
  "E8": {
   "seat_changes": 0,
   "seat_verified": 0,
-  "ownership": 23,
-  "ownership_verified": 22,
-  "verified_pct": 95.7,
+  "ownership": 24,
+  "ownership_verified": 23,
+  "verified_pct": 95.8,
   "unverified": [
    {
     "symbol": "DIACABS",
@@ -3028,15 +3027,15 @@
     "quote": "The Company has issued and allotted 5,00,00,000 (Five Crore only) EquityShares of Rs. 10 each at PAR, aggregating to Rs. 50 Crores, to theSuccessful Resolution "
    }
   ],
-  "buyers_profiled": 5,
-  "buyers_quote_verified": 5,
+  "buyers_profiled": 6,
+  "buyers_quote_verified": 6,
   "judge_failures": []
  },
  "E9": {
-  "timelines": 23,
-  "read": 22,
-  "with_steps": 21,
-  "agree_with_register": 18,
+  "timelines": 24,
+  "read": 23,
+  "with_steps": 22,
+  "agree_with_register": 19,
   "differ": [
    {
     "symbol": "LLOYDSENGG",
@@ -3053,8 +3052,8 @@
    {
     "symbol": "SWSOLAR",
     "read": true,
-    "legs": 4,
-    "steps": 26,
+    "legs": 5,
+    "steps": 24,
     "shown": 8,
     "exchange_rows": 15,
     "documents_say": 74.1,
@@ -3197,6 +3196,18 @@
     "reviewed": ""
    },
    {
+    "symbol": "JUSTDIAL",
+    "read": true,
+    "legs": 3,
+    "steps": 20,
+    "shown": 11,
+    "exchange_rows": 6,
+    "documents_say": 76.98,
+    "register_says": 76.98,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
     "symbol": "LLOYDSENGG",
     "read": true,
     "legs": 4,
@@ -3295,8 +3306,8 @@
    {
     "symbol": "SWSOLAR",
     "read": true,
-    "legs": 4,
-    "steps": 26,
+    "legs": 5,
+    "steps": 24,
     "shown": 8,
     "exchange_rows": 15,
     "documents_say": 74.1,
@@ -3345,8 +3356,8 @@
  "E10": {
   "price_files_to": "2026-12-01",
   "sessions": 5,
-  "reported_companies": 23,
-  "reported_trading": 23,
+  "reported_companies": 24,
+  "reported_trading": 24,
   "reported_not_trading": [],
   "listing_unknown": 0,
   "left_out": [],
@@ -3354,19 +3365,21 @@
   "unreviewed": []
  },
  "E11": {
-  "changes": 23,
-  "both_sides_stated": 20,
+  "changes": 24,
+  "both_sides_stated": 21,
   "not_stated": [
    "DIACABS",
    "ERIS",
    "JKCEMENT"
   ],
   "figure_not_in_record": [],
-  "route_stated": 23,
+  "route_stated": 24,
   "no_route": [],
-  "agree_with_register": 13,
+  "agree_with_register": 14,
   "differ_from_register": [],
-  "open_offer_mismatch": [],
+  "open_offer_mismatch": [
+   "JUSTDIAL"
+  ],
   "rows": [
    {
     "symbol": "ACC",
@@ -3541,6 +3554,22 @@
     "in_record": null,
     "routes": "Reclassification",
     "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUSTDIAL",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 67.0,
+    "staying": 10.7,
+    "new_promoter_group": 77.7,
+    "register": 76.98,
+    "register_date": "2022-09-30",
+    "gap": 0.72,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Preferential issue + Open offer",
+    "says_open_offer": true,
     "open_offer_filing": false,
     "reviewed": ""
    },
@@ -3740,12 +3769,13 @@
   "unreviewed": [
    "DIACABS",
    "ERIS",
-   "JKCEMENT"
+   "JKCEMENT",
+   "JUSTDIAL"
   ]
  },
  "E12": {
-  "timeline_rows": 380,
-  "priced": 375,
+  "timeline_rows": 404,
+  "priced": 399,
   "future_dates": 0,
   "no_price": 5,
   "compared": 0,
@@ -3756,9 +3786,9 @@
   "actions_borne_out": 2,
   "actions_not_borne_out": [],
   "returns": {
-   "changes": 23,
-   "with_both_prices": 22,
-   "with_cagr": 22
+   "changes": 24,
+   "with_both_prices": 23,
+   "with_cagr": 23
   },
   "unreviewed": []
  },

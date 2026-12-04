@@ -6,7 +6,7 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Societe CEAT D'Investissements En Asie S.A., SPF was reclassified from the Promoter and Promoter Group category to the Public category after BSE and NSE approved it on 29 December 2020. The remaining promoter group held 46.82% at 30 September 2021.
+**Ownership — A promoter leaves; no new one arrives.** Societe CEAT D'Investissements En Asie S.A., SPF was reclassified from the Promoter and Promoter Group category to Public, with BSE and NSE approvals received on 29 December 2020. No new promoter arrived. The remaining promoter group held 46.82% at 30 September 2021.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
@@ -15,26 +15,26 @@
 
 **Final shareholding:** Outgoing promoter — Societe CEAT D'Investissements En Asie: not stated; Staying promoter — Remaining promoter and promoter group: **46.82%**. *Basis: Exchange shareholding register as at 30 September 2021, after the reclassification.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Societe CEAT D'Investissements En Asie S.A., SPF applied to be reclassified from promoter to public, intimated on 9 October 2020, and BSE and NSE approved it under Regulation 31A on 29 December 2020. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Societe CEAT D'Investissements En Asie S.A., SPF left the promoter group by reclassification to the Public category under Regulation 31A. The application was intimated on 9 October 2020 and BSE and NSE approved it on 29 December 2020. No sale of shares is stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Societe CEAT D'Investissements En Asie S.A., SPF was reclassified from the Promoter and Promoter Group category to the Public category after BSE and NSE approved it on 29 December 2020. The remaining promoter group held 46.82% at 30 September 2021.
+**What is happening:** Societe CEAT D'Investissements En Asie S.A., SPF was reclassified from the Promoter and Promoter Group category to Public, with BSE and NSE approvals received on 29 December 2020. No new promoter arrived. The remaining promoter group held 46.82% at 30 September 2021.
 
 - **Leaving as promoter:** Societe CEAT D'Investissements En Asie
 - **Staying as promoter:** Remaining promoter and promoter group, 46.82%
 - **Arriving as promoter:** nobody
-- **Control:** not stated → The remaining promoter group, holding 46.82%
+- **Control:** Promoter and promoter group (names not stated) → Remaining promoter and promoter group (names not stated), 46.82%
 
 **Final shareholding:** Outgoing promoter — Societe CEAT D'Investissements En Asie: not stated; Staying promoter — Remaining promoter and promoter group: **46.82%**. *Basis: Exchange shareholding register as at 30 September 2021, after the reclassification.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Societe CEAT D'Investissements En Asie S.A., SPF applied to be reclassified from promoter to public, intimated on 9 October 2020, and BSE and NSE approved it under Regulation 31A on 29 December 2020. No sale of shares is stated.
+**How the promoter left:** Reclassification — Nobody arrived. Societe CEAT D'Investissements En Asie S.A., SPF left the promoter group by reclassification to the Public category under Regulation 31A. The application was intimated on 9 October 2020 and BSE and NSE approved it on 29 December 2020. No sale of shares is stated.
 
 **Share price since the announcement:** ₹1,000.80 (2020-10-09) → ₹3,584.00 on 2026-12-01: **+23.1% a year** (+258.1% in 6.1 years); Nifty 500 +16.0% a year (+148.7%). Price only, dividends not included.
 
-**How it was structured:** A single leg: Societe CEAT D'Investissements En Asie was reclassified from the promoter and promoter group to the public category. The application was intimated on 9 October 2020 and BSE and NSE approved it on 29 December 2020. No share sale, issue or open offer is stated. The remaining promoter group held 46.82% at 30 September 2021.
+**How it was structured:** A single leg: Societe CEAT D'Investissements En Asie was reclassified from promoter and promoter group to public. No shares are stated to have changed hands. CEAT applied by 9 October 2020, and BSE and NSE approved on 29 December 2020. The remaining promoter group held 46.82% at 30 September 2021.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -42,17 +42,17 @@
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-10-09 | CEAT intimated the application to reclassify Societe CEAT D'Investissements En Asie from promoter group to public. | — | — | ₹1,000.80 | −0.6% | — | — | — | — | Exchange update, 9 Oct 2020 |
-| 2020-12-29 | BSE and NSE approved reclassifying Societe CEAT D'Investissements En Asie from promoter group to public. | — | — | ₹1,070.40 | +0.6% | +7.0% | — | — | — | Exchange update, 30 Dec 2020 |
-| 2020-12-30 | CEAT informed the exchange that the BSE and NSE reclassification approvals had been received. | — | — | ₹1,071.50 | +0.1% | +0.1% | — | — | — | Exchange update, 30 Dec 2020 |
-| 2021-09-30 | The promoter and promoter group held 46.82% at the quarter end. **Control: Remaining promoter group.** | — | — | ₹1,321.70 | −0.1% | +23.4% | — | 46.82% | 46.82% | NSE shareholding register, 30 Sep 2021 |
+| 2020-10-09 | CEAT told the exchanges of the application to reclassify Societe CEAT D'Investissements En Asie from promoter to public. | — | — | ₹1,000.80 | −0.6% | — | — | — | — | Exchange filing, 9 October 2020 |
+| 2020-12-29 | BSE and NSE approved reclassifying Societe CEAT D'Investissements En Asie from promoter and promoter group to public. | — | — | ₹1,070.40 | +0.6% | +7.0% | — | — | — | Exchange filing, 30 December 2020 |
+| 2020-12-30 | CEAT informed the exchange that the Regulation 31A approvals for the reclassification had been received. | — | — | ₹1,071.50 | +0.1% | +0.1% | — | — | — | Exchange filing, 30 December 2020 |
+| 2021-09-30 | The promoter and promoter group held 46.82% of CEAT at the quarter end. | — | — | ₹1,321.70 | −0.1% | +23.4% | — | 46.82% | 46.82% | NSE shareholding register, 30 September 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,321.70 | −0.1% | +23.4% | — | — | **46.82%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹1,006.80 on 2020-10-08, the last close before the first step → ₹3,584.00 on 2026-12-01: **+256.0%** (Nifty 500 +149.7% over the same days).
 
-**Before:** Societe CEAT D'Investissements En Asie was classified within the promoter and promoter group. Its holding, the other promoters' holdings and the public holding are not stated.
+**Before:** Promoter and promoter group, including Societe CEAT D'Investissements En Asie: holdings not stated. Public: not stated.
 
-**After:** The remaining promoter and promoter group held 46.82% at 30 September 2021. Societe CEAT D'Investissements En Asie is now classified as public; its holding is not stated.
+**After:** Remaining promoter and promoter group (names not stated): 46.82% at 30 September 2021. Societe CEAT D'Investissements En Asie now counts as public; its holding and the public total are not stated.
 
 - In the documents: “CEAT Limited has informed the Exchange regarding 'The requisite approvals under Regulation 31A of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 from BSE Limited and National Stock Exchange of India Limited for reclassification of Societe CEAT D Investissements En Asie S. A. SPF from Promoter and Promoter Group category to Public category on December 29, 2020.'.”
 

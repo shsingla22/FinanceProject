@@ -6,60 +6,61 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** In June 2021 the company twice told the exchange that promoters had asked to be reclassified from the promoter group to public. The filings do not name them, give their stake, or show approval. An inter se promoter transfer was disclosed in April 2021.
+**Ownership — A promoter leaves; no new one arrives.** Co-promoter FIH Mauritius Investments Limited agreed to sell its entire 48.75% shareholding to acquirers acting for founder and CMD Mahesh Babani, as an inter se promoter transfer. Its nominee director ceased, and promoters then sought reclassification to public. No new promoter arrived.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | — | — | — | — |
+| Outgoing | FIH Mauritius Investments Limited | other | 48.75% | 0% |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Staying promoter — Promoter and promoter group: **74.06%** on completion. *Basis: Promoter-group holding on the 2021-09-30 register; reclassification approval not shown.*
+**Final shareholding:** Outgoing promoter — FIH Mauritius Investments Limited: **0%** (was 48.75%); Staying promoter — Mahesh Babani family: **74.06%**. *Basis: Promoter-and-group holding in the exchange shareholding register at 30 September 2021.*
 
-**How the stake was acquired:** Reclassification — Nobody arrives. Some promoters asked the company, under Regulation 31A, to reclassify their shareholding from the promoter and promoter group category to public. The filings do not say who they are, how much they hold, or whether any shares were sold.
+**How the promoter left:** Share purchase (buyout) + Reclassification — FIH Mauritius Investments Limited sold its 48.75% shareholding to acquirers acting for Mahesh Babani, including Moneymart Securities Private Limited, as an inter se promoter transfer under Regulation 10(1)(a). The price is not stated. Promoters later sought reclassification to the public category.
 
-- mode: reclassification of promoters · control does not change
+- mode: share purchase agreement · control does not change
+- Management changing with it: Sumit Maheshwari ceased as Nominee Director with effect from April 29, 2021. The Nomination and Remuneration Committee was reconstituted in May 2021. Mahesh Babani remains Chairman & Managing Director.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** In June 2021 the company twice told the exchange that promoters had asked to be reclassified from the promoter group to public. The filings do not name them, give their stake, or show approval. An inter se promoter transfer was disclosed in April 2021.
+**What is happening:** Co-promoter FIH Mauritius Investments Limited agreed to sell its entire 48.75% shareholding to acquirers acting for founder and CMD Mahesh Babani, as an inter se promoter transfer. Its nominee director ceased, and promoters then sought reclassification to public. No new promoter arrived.
 
-- **Leaving as promoter:** nobody
-- **Staying as promoter:** Promoter and promoter group, 74.06%
+- **Leaving as promoter:** FIH Mauritius Investments Limited, 48.75% → 0%
+- **Staying as promoter:** Mahesh Babani family, 74.06%
 - **Arriving as promoter:** nobody
-- **Control:** Existing promoter group (names not stated) → Existing promoter group (names not stated), holding 74.06%
+- **Control:** Mahesh Babani and FIH Mauritius Investments as co-promoters → Mahesh Babani and his promoter group (sole)
 
-**Final shareholding:** Staying promoter — Promoter and promoter group: **74.06%** on completion. *Basis: Promoter-group holding on the 2021-09-30 register; reclassification approval not shown.*
+**Final shareholding:** Outgoing promoter — FIH Mauritius Investments Limited: **0%** (was 48.75%); Staying promoter — Mahesh Babani family: **74.06%**. *Basis: Promoter-and-group holding in the exchange shareholding register at 30 September 2021.*
 
-**How the stake was acquired:** Reclassification — Nobody arrives. Some promoters asked the company, under Regulation 31A, to reclassify their shareholding from the promoter and promoter group category to public. The filings do not say who they are, how much they hold, or whether any shares were sold.
+**How the promoter left:** Share purchase (buyout) + Reclassification — FIH Mauritius Investments Limited sold its 48.75% shareholding to acquirers acting for Mahesh Babani, including Moneymart Securities Private Limited, as an inter se promoter transfer under Regulation 10(1)(a). The price is not stated. Promoters later sought reclassification to the public category.
 
-**Share price since the announcement:** ₹1,037.55 (2021-06-09) → ₹3,682.40 on 2026-12-01: **+26.0% a year** (+254.9% in 5.5 years); Nifty 500 +11.4% a year (+81.0%). Price only, dividends not included.
+**Share price since the announcement:** ₹884.40 (2021-04-23) → ₹3,682.40 on 2026-12-01: **+29.0% a year** (+316.4% in 5.6 years); Nifty 500 +13.2% a year (+100.3%). Price only, dividends not included.
 
-**How it was structured:** No change of control is shown. In April 2021 a promoter disclosed a proposed inter se transfer of shares within the promoter group. In June 2021 the company twice reported that promoters had asked to be reclassified as public. Names, stakes and approvals are not stated. The promoter group held 74.06% at 30 September 2021.
+**How it was structured:** FIH Mauritius agreed to sell its entire 48.75% to acquirers acting for Mahesh Babani, as an inter se promoter transfer with no open offer shown. Its nominee director then ceased. Promoters then sought reclassification to public. No new promoter arrived; the Babani promoter group holds 74.06%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| off-market transfer | Promoter group member (not named) | Promoter group member (not named) | — | — | — | — | pending |
-| reclassification of promoters | Promoters (not named) | Public category | — | — | — | — | pending |
+| share purchase agreement | FIH Mauritius Investments | Acquirers acting for Mahesh Babani | — | 48.75% | — | — | completed |
+| reclassification of promoters | Promoters (names not stated) | Public category | — | — | — | — | pending |
 
-*Still pending:* off-market transfer (Promoter group member (not named)): waits on Completion of the proposed transfer; not stated; reclassification of promoters (Public category): waits on Approvals not shown in the filings.
+*Still pending:* reclassification of promoters (Public category): waits on Approval of reclassification; outcome not stated in documents.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2021-04-23 | A promoter group member disclosed a proposed inter se transfer of shares among promoters under Regulation 10(5). | — | — | ₹884.40 | −3.9% | — | — | — | — | Regulation 10(5) disclosure, 23 April 2021 |
-| 2021-06-09 | The company told the exchange that promoters had asked to be reclassified from promoter group to public. | — | — | ₹1,037.55 | −0.9% | +17.3% | — | — | — | Exchange update, 9 June 2021 |
-| 2021-06-17 | The company again told the exchange that promoters had asked to be reclassified from promoter group to public. | — | — | ₹1,107.75 | +0.0% | +6.8% | — | — | — | Exchange update, 17 June 2021 |
-| 2021-09-30 | The promoter and promoter group held 74.06% at the quarter end. | — | — | ₹1,866.50 | +4.5% | +68.5% | — | 74.06% | 74.06% | NSE shareholding register, September 2021 |
+| 2021-04-23 | A promoter group member filed a Regulation 10(5) disclosure of the proposed inter se transfer of shares. | — | — | ₹884.40 | −3.9% | — | — | — | — | Exchange disclosure, 23 Apr 2021 |
+| 2021-06-09 | The company told the exchange that promoters had asked to be reclassified from promoter to public category. | — | — | ₹1,037.55 | −0.9% | +17.3% | — | — | — | Exchange update, 9 Jun 2021 |
+| 2021-06-17 | The company filed a further intimation of the promoters' request for reclassification to public category. | — | — | ₹1,107.75 | +0.0% | +6.8% | — | — | — | Exchange update, 17 Jun 2021 |
+| 2021-09-30 | The quarter-end shareholding register showed the promoter and promoter group holding 74.06%. | — | — | ₹1,866.50 | +4.5% | +68.5% | — | — | 74.06% | NSE shareholding register, 30 Sep 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,866.50 | +4.5% | +68.5% | — | — | **74.06%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹920.50 on 2021-04-22, the last close before the first step → ₹3,682.40 on 2026-12-01: **+300.0%** (Nifty 500 +99.9% over the same days).
 
-**Before:** Not stated. The documents give no promoter names or holdings from before April 2021, and no public holding.
+**Before:** FIH Mauritius Investments held 48.75% as co-promoter with Mahesh Babani. The Babani family's and the public's holdings before the change are not stated.
 
-**After:** Promoter and promoter group held 74.06% at 30 September 2021. Individual promoter names and holdings are not stated.
+**After:** FIH Mauritius holds 0%. The Mahesh Babani family promoter group holds 74.06% and has sole control. The public's holding is not stated.
 
-**Still to come:** Completion of the proposed inter se transfer and approval of the promoters' reclassification request are not shown in the filings. Expected dates are not stated.
+**Still to come:** The outcome of the reclassification request is not stated, and no expected date is given. The transfer's completion date, share count and price are also not stated.
 
-- In the documents: “Privi Speciality Chemicals Limited has informed the Exchange regarding 'Intimation received from Promoters for re-classification of shareholding from Promoter and Promoter Group Category to Public Category as per Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.”
+- In the documents: “We enclose herewith a note being an announcement with regard to the transactions between the Promoters / Promoter Group whereby Mr. Mahesh Babani, the founder member and Chairman & Managing Director (CMD) of Privi Speciality Chemicals Limited through certain Acquirers shall buy from FIH Mauritius Investments Limited its 48.75% shareholding in the Company.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 74.06% (2021-09-30)
 
@@ -87,11 +88,11 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/PRIVISCL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,047.40 on 2021-06-08 (the close before) → ₹1,631.65 on 2021-11-26: **+55.8%**; Nifty 500 +9.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹920.50 on 2021-04-22 (the close before) → ₹1,631.65 on 2021-11-26: **+77.3%**; Nifty 500 +21.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
-No outgoing person or owner is named (a new seat, or the documents do not say).
+**FIH Mauritius Investments Limited** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 48.75% → 0%.
 
 ### 4. Track record — the incoming management
 

@@ -21,12 +21,12 @@ Each row gives the **outgoing promoter** and what it holds at the end (0% when i
 | **CASTROLIND** — Castrol India Ltd. | New controlling owner | BP p.l.c. | **0%** (was 51%) | Stonepeak (Motion JVCo Limited) | **51%** | Parent acquired (indirect) + Open offer | nobody | 51.0% → 51.0% | completed, first shown 2025-12-24 | ₹189.39 (2025-12-24) | ₹191.56 | +1.1% in 11 months (under a year: not annualised) |
 | **JPPOWER** — Jaiprakash Power Ventures Ltd. | New controlling owner | Jaypee Group (Jaiprakash Associates Limited) | **0%** (was 24%) | Adani Group (Adani Power Limited) | **24%** | Insolvency resolution + Share purchase (buyout) | nobody | 24.0% → 24.0% | completed, first shown 2026-03-17 ⚠ names not matched in the filings read | ₹13.98 (2026-03-17) | ₹13.21 | −5.5% in 9 months (under a year: not annualised) |
 | **JSWDULUX** — JSW Dulux Ltd. | New controlling owner | Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.) | **0%** (was 69.76%) | JSW Group (JSW Paints Limited) | **61.2%** | Open offer + Share purchase (buyout) | nobody | 69.76% → 61.2% | completed, first shown 2025-06-27 | ₹3,418.60 (2025-06-27); ₹341.86 in today's shares | ₹280.30 | **−13.0% a year** (−18.0% in 1.4 years) |
-| **RBA** — Restaurant Brands Asia Ltd. | New controlling owner | Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures) | **0%** | Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others) | **41.78%** | Preferential issue + Open offer + Share purchase (buyout) | nobody | 11.27% → 41.73% | completed, first shown 2026-01-20 | ₹63.68 (2026-01-20) | ₹89.10 | +39.9% in 10 months (under a year: not annualised) |
+| **RBA** — Restaurant Brands Asia Ltd. | New controlling owner | Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures) | **0%** (was 11.26%) | Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others) | **41.78%** | Preferential issue + Open offer + Share purchase (buyout) | nobody | 11.27% → 41.73% | completed, first shown 2026-01-20 | ₹63.68 (2026-01-20) | ₹89.10 | +39.9% in 10 months (under a year: not annualised) |
 | **RBLBANK** — RBL Bank Ltd. | New controlling owner | nobody | — | Emirates NBD | **60%** | Preferential issue + Open offer | nobody | 0.0% → 59.88% | completed, first shown 2025-10-18 | ₹326.65 (2025-10-20) | ₹394.00 | **+18.3% a year** (+20.6% in 1.1 years) |
 | **SAMMAANCAP** — Sammaan Capital Ltd. | New controlling owner | nobody | — | International Holding Company (Avenir Investment RSC Ltd) | **33.32%** | Preferential issue + Open offer + Warrants / convertibles | nobody | 0.0% → 33.32% | completed, first shown 2025-10-02 | ₹165.03 (2025-10-03) | ₹119.97 | **−24.0% a year** (−27.3% in 1.2 years) |
 | **APLAPOLLO** — APL Apollo Tubes Ltd. | New controlling owner | Gupta promoter family (S Gupta Holding Private Limited; Other promoters and promoter group members) | **1.58%** (was 28.18%), kept as a public shareholder on completion | Tata Steel | **26.38%** on completion | Block / bulk deal + Share purchase (buyout) + Open offer | nobody | 28.3% → 28.18% | in progress, first shown 2026-11-23 | ₹1,670.00 (2026-11-23) | ₹1,587.40 | −4.9% in 1 months (under a year: not annualised) |
 | **ASTERDM** — Aster DM Quality Care Ltd. | New co-promoter | nobody | — | Blackstone (BCP Asia II Topco IV Pte. Ltd.) | **29.71%** | Merger / scheme | Moopen family (Azad Moopen Mandayapurath and promoter group): **24.01%** (was 40.39%) | 40.39% → 53.79% | completed, first shown 2026-07-01 | ₹776.00 (2026-07-01) | ₹738.60 | −4.8% in 5 months (under a year: not annualised) |
-| **IIFLCAPS** — IIFL Capital Services Ltd. | New co-promoter | nobody | — | Fairfax (FIH Mauritius Investments Ltd; HWIC Asia Fund) | **51%** | Preferential issue + Open offer + Share purchase (buyout) | Nirmal Jain family (Nirmal Bhanwarlal Jain); R. Venkataraman (Venkataraman Rajamani); Kalki Family Private Trust; and 1 others | 30.98% → 25.8% | completed, first shown 2026-05-07 | ₹350.45 (2026-05-07) | ₹346.80 | −1.0% in 7 months (under a year: not annualised) |
+| **IIFLCAPS** — IIFL Capital Services Ltd. | New co-promoter | nobody | — | Fairfax (FIH Mauritius Investments Ltd; HWIC Asia Fund) | **51%** | Preferential issue + Open offer + Share purchase (buyout) | Nirmal Jain (Nirmal Bhanwarlal Jain); Venkataraman Rajamani; Existing promoter group (Kalki Family Private Trust; Ardent Impex Private Limited) | 30.98% → 25.8% | completed, first shown 2026-05-07 | ₹350.45 (2026-05-07) | ₹346.80 | −1.0% in 7 months (under a year: not annualised) |
 | **MANAPPURAM** — Manappuram Finance Ltd. | New co-promoter | nobody | — | Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited) | **9.89%** | Preferential issue + Open offer | Nandakumar family (V.P. Nandakumar and Sushama Nandakumar): **31.77%** (was 35.25%) | 35.25% → 41.66% | completed, first shown 2025-03-20 | ₹217.50 (2025-03-20) | ₹265.10 | **+12.3% a year** (+21.9% in 1.7 years) |
 | **VIPIND** — V.I.P. Industries Ltd. | New co-promoter | nobody | — | Multiples Private Equity | **22.92%** | Share purchase (buyout) + Open offer | Dilip Piramal family: **19.43%** (was 45.5%) | 49.73% → 42.35% | completed, first shown 2025-07-13 | ₹481.65 (2025-07-14) | ₹245.33 | **−38.6% a year** (−49.1% in 1.4 years) |
 | **AWL** — AWL Agri Business Ltd. | Promoter exit | Adani Group (Adani Commodities LLP) | **0%** (was 20%) | nobody | — | Promoter left by: Share purchase (buyout) + Block / bulk deal + Reclassification | Wilmar International (Lence Pte. Ltd.): **56.94%** (was 43.94%) | 63.94% → 56.94% | completed, first shown 2025-07-17 | ₹278.30 (2025-07-17) | ₹168.82 | **−30.5% a year** (−39.3% in 1.4 years) |
@@ -219,55 +219,59 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 #### RBA — Restaurant Brands Asia Ltd.
 
-**What is happening:** Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia through Lenexis Foodworks. It subscribed to new shares, bought the whole Everstone-backed promoter stake and completed a mandatory open offer. QSR Asia exited and was reclassified as public on 7 July 2026.
+**What is happening:** Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia on 7 July 2026 through a preferential issue, a mandatory open offer and the purchase of Everstone-owned QSR Asia's entire stake. QSR Asia exited fully and was reclassified as public.
 
-- **Leaving as promoter:** Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0%
+- **Leaving as promoter:** Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0% → 0%
 - **Staying as promoter:** nobody
-- **Arriving as promoter:** Inspira Global (Agrawal family) (Lenexis Foodworks Private Limited), 41.78%; Inspira Global (Agrawal family) (Aayush Agrawal Trust, Inspira Foodworks Private Limited, Mr.)
-- **Control:** QSR Asia Pte. Ltd. (Everstone Capital), promoter with 11.26% → Inspira Global (Madhusudan and Aayush Agrawal), sole, through Lenexis Foodworks
+- **Arriving as promoter:** Inspira Global (Agrawal family) (Lenexis Foodworks Private Limited), 41.78%; Inspira Global (Agrawal family) (Aayush Agrawal Trust), 0%; Inspira Global (Agrawal family) (Inspira Foodworks Private Limited), 0%; Inspira Global (Agrawal family) (Aayush Madhusudan Agrawal), 0%; Inspira Global (Agrawal family) (Inspira Agro Trading LLC)
+- **Control:** QSR Asia Pte. Ltd. (Everstone Capital), with 11.26% → Inspira Global, the Agrawal family group (sole), with about 41.7%
 
-**Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures): **0%**; New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others): **41.78%**. *Basis: On completion 7 July 2026, after the open offer; 48.04% if all warrants are exercised.*
+**Final shareholding:** Outgoing promoter — Everstone Capital (QSR Asia Pte. Ltd.; F&B Asia Ventures): **0%** (was 11.26%); New promoter — Inspira Global (Lenexis Foodworks Private Limited; Aayush Agrawal Trust and others): **41.78%**. *Basis: On closing, 7 July 2026, after the open offer; register shows 41.73% at 30 September 2026; warrants unexercised.*
 
-**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira's acquirers were allotted new shares at ₹70 on 2 June 2026, giving 18.07%, plus 8.57 crore warrants. The open offer at ₹70 plus ₹0.39 interest completed on 6 July. They then bought QSR Asia's 9.22% at ₹70 on 7 July, reaching 41.78%.
+**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Inspira Global entities were allotted 18.07% in a preferential issue at ₹70 on 2 June 2026. They then took roughly 14.5% (derived) in the open offer at ₹70.39 including interest. On 7 July they bought QSR Asia's 9.22% at ₹70, reaching 41.78%.
 
 **Share price since the announcement:** ₹63.68 (2026-01-20) → ₹89.10 on 2026-12-01: +39.9% in 10 months (under a year: not annualised); Nifty 500 +5.7% over the same days. Price only, dividends not included.
 
-**How it was structured:** Lenexis first subscribed to 128,571,428 new shares and 85,714,285 warrants at ₹70, diluting QSR Asia from 11.26% to 9.22%. A mandatory open offer for up to 26% at ₹70.39 followed. Lenexis then bought QSR Asia's entire stake at ₹70, taking Inspira to 41.78% and Everstone to nil.
+**How it was structured:** Three legs, all at ₹70. First, RBA issued 128,571,428 new shares and 85,714,285 warrants to Inspira Global on 2 June 2026, diluting QSR Asia from 11.26% to 9.22%. Second, a mandatory open offer for up to 26% closed on 6 July. Third, Inspira bought QSR Asia's entire stake on 7 July, reaching 41.78% and control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| preferential issue | Restaurant Brands Asia | Inspira Global (Lenexis Foodworks) | 128,571,428 | 16.07% | ₹70 | ₹900 crore | completed |
-| warrants | Restaurant Brands Asia | Lenexis Foodworks | 85,714,285 | 10.71% | ₹70 | ₹600 crore | pending |
-| open offer | public shareholders | Inspira Global (Lenexis and co-acquirers) | — | — | ₹70.39 | — | completed |
-| share purchase agreement | Everstone (QSR Asia) | Inspira Global (Lenexis Foodworks) | 65,623,091 | 11.26% | ₹70 | ₹459.36 crore | completed |
-| reclassification of promoters | Everstone (QSR Asia, F&B Asia) | public category | — | 0% | — | — | completed |
+| preferential issue | Restaurant Brands Asia (new shares) | Inspira Global (mainly Lenexis Foodworks) | 128,571,428 | 16.07% | ₹70 | ₹900 crore | completed |
+| warrants | Restaurant Brands Asia (new warrants) | Lenexis Foodworks (Inspira Global) | 85,714,285 | 10.71% | ₹70 | ₹600 crore | pending |
+| open offer | public shareholders | Inspira Global acquirers | — | — | ₹70 | — | completed |
+| share purchase agreement | Everstone (QSR Asia) | Inspira Global (mainly Lenexis Foodworks) | 65,623,091 | 8.2% | ₹70 | ₹459.36 crore | completed |
+| reclassification of promoters | QSR Asia, F&B Asia Ventures | public category | — | — | — | — | completed |
 
-*Still pending:* warrants (Lenexis Foodworks): waits on Lenexis exercising within 18 months, paying ₹450 crore balance.
+*Still pending:* warrants (Lenexis Foodworks (Inspira Global)): waits on Lenexis converting within 18 months and paying 75% balance.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹76.97 | −1.1% | — | — | — | **11.27%** | *NSE shareholding register* |
-| 2026-01-20 | Securities subscription agreement with the company and share purchase agreement with QSR Asia and F&B Asia Ventures were signed. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
-| 2026-01-20 | Public announcement of a mandatory open offer for up to 208,061,717 shares, 26.00% of expanded voting capital. | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Public Announcement, 20 Jan 2026 |
-| 2026-06-02 | Fund Raising Committee allotted 128,571,428 new shares to Lenexis and the three co-acquirers. | 128,571,428 shares (16.07%) | ₹70 | ₹68.74 | +1.2% | +8.0% | — | 9.22% | 9.22% | Board outcome, 7 Jul 2026 |
-| 2026-06-02 | Lenexis was allotted 85,714,285 warrants, each convertible into one share within 18 months. | 85,714,285 shares | ₹70 | ₹68.74 | +1.2% | +8.0% | — | 9.22% | 9.22% | Board outcome, 7 Jul 2026 |
-| 2026-06-02 | *Promoter-and-group holding at the quarter end (was 11.26%)* | — | — | ₹68.74 | +1.2% | +8.0% | — | — | **9.22%** | *NSE shareholding register* |
-| 2026-07-06 | The open offer was completed; the number of shares acquired is not stated. | — | ₹70.39 | ₹74.58 | −1.5% | +8.5% | — | — | — | Reclassification filing, 7 Jul 2026 |
-| 2026-07-07 | QSR Asia's 65,623,090 shares and F&B Asia's one nominee share were transferred to the acquirers, closing the deal. **Control: Inspira Global (Agrawal family).** | 65,623,091 shares (11.26%) | ₹70 | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome, 7 Jul 2026 |
-| 2026-07-07 | The acquirers and Inspira Agro Trading became promoters; Madhusudan Agrawal became Chairman and Aayush Agrawal a director. | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome, 7 Jul 2026 |
-| 2026-07-07 | QSR Asia and F&B Asia Ventures were reclassified from promoter group to public; Everstone nominee directors resigned. | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Reclassification filing, 7 Jul 2026 |
+| 2026-01-20 | RBA's board approved the preferential issue of shares and warrants to Inspira Global, a higher authorised capital and new articles. **Control: QSR Asia (Everstone).** | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
+| 2026-01-20 | The subscription agreement with RBA and the share purchase agreement with QSR Asia were signed. | — | ₹70 | ₹63.68 | −4.7% | −17.3% | 0% | 11.26% | 11.26% | Board outcome, 20 Jan 2026 |
+| 2026-02-27 | BSE and NSE gave in-principle approval for the preferential issue of shares and warrants. | — | — | ₹63.55 | −0.1% | −0.2% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-05-11 | SEBI extended the open offer timelines, subject to the acquirers paying interest to tendering shareholders. | — | — | ₹67.07 | −1.5% | +5.5% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-05-20 | The Competition Commission of India approved the transaction, the last required statutory approval. | — | — | ₹68.43 | +0.2% | +2.0% | — | — | — | CCI approval intimation, 20 May 2026 |
+| 2026-06-02 | RBA allotted 128,571,428 shares and 85,714,285 warrants to the Inspira Global acquirers, lifting paid-up capital to 711,447,715 shares. | 128,571,428 shares (16.07%) | ₹70 | ₹68.74 | +1.2% | +0.5% | — | 9.22% | 9.22% | Allotment intimation, 2 Jun 2026 |
+| 2026-06-02 | *Promoter-and-group holding at the quarter end (was 11.26%)* | — | — | ₹68.74 | +1.2% | +0.5% | — | — | **9.22%** | *NSE shareholding register* |
+| 2026-06-08 | The open offer tendering period was scheduled to open on this date. | — | ₹70 | ₹68.69 | −0.0% | −0.1% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-06-19 | The open offer tendering period was scheduled to close on this date. | — | ₹70 | ₹73.67 | +5.7% | +7.2% | — | — | — | Letter of Offer, 26 May 2026 |
+| 2026-07-06 | The open offer was completed; the number of shares tendered and accepted is not stated. | — | ₹70 | ₹74.58 | −1.5% | +1.2% | — | — | — | Reclassification intimation, 7 Jul 2026 |
+| 2026-07-07 | QSR Asia's 65,623,090 shares and one nominee share held by F&B Asia Ventures were transferred to the Inspira Global acquirers. **Control: Inspira Global.** | 65,623,091 shares (11.26%) | ₹70 | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Board outcome, 7 Jul 2026 |
+| 2026-07-07 | Inspira Global's acquirers and Inspira Agro Trading became promoters; QSR Asia and F&B Asia Ventures were reclassified as public. | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Reclassification intimation, 7 Jul 2026 |
+| 2026-07-07 | Three non-executive directors resigned; Madhusudan Agrawal became Chairman and Aayush Agrawal joined the board, and completion was announced. | — | — | ₹72.76 | −2.4% | −2.4% | 41.78% | 0% | 41.78% | Press release, 7 Jul 2026 |
 | 2026-07-09 | *QSR Asia pte Ltd (promoter) sold via others, trades of 07-JUL-2026 to 07-JUL-2026* *— holds 0% after* | 9.22% of the capital | — | ₹74.47 | +2.9% | +2.4% | — | — | — | *Reg 29 disclosure* |
 | 2026-09-30 | *Promoter-and-group holding at the quarter end (was 9.22%)* | — | — | ₹91.58 | −0.4% | +23.0% | — | — | **41.73%** | *NSE shareholding register* |
 
-*20 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RBA](companies/RBA.md).*
+*15 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RBA](companies/RBA.md).*
 
 **Share price over the change:** ₹77.79 on 2025-09-29, the last close before the first step → ₹89.10 on 2026-12-01: **+14.5%** (Nifty 500 +6.6% over the same days).
 
-**Before:** QSR Asia (Everstone) held 11.26% as sole promoter; F&B Asia Ventures held one share as its nominee. Public shareholders held 88.74%. Inspira Global held nil.
+**Before:** At 16 January 2026: QSR Asia (Everstone) 11.26%, including one share held by F&B Asia Ventures as nominee; public shareholders 88.74%; Inspira Global nil.
 
-**After:** Inspira Global held 41.78% at completion, mainly through Lenexis Foodworks; promoter group was 41.73% at 30 September 2026. Everstone holds 0% and is classed public. Public holding is not stated.
+**After:** Inspira Global, mainly through Lenexis Foodworks, 41.78% at completion on 7 July 2026; promoter group 41.73% at 30 September 2026; QSR Asia 0%, now public; public shareholders' total not stated.
 
-**Still to come:** Conversion of 85,714,285 warrants, exercisable in tranches within 18 months of the 2 June 2026 allotment, for a further ₹450 crore; full exercise would lift Inspira Global to 48.04%.
+**Still to come:** Conversion of the 85,714,285 warrants by Lenexis Foodworks, within 18 months of 2 June 2026, on paying the remaining ₹450 crore; full conversion would take Inspira Global to 48.04%. No date stated.
 
 #### RBLBANK — RBL Bank Ltd.
 
@@ -473,56 +477,59 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 #### IIFLCAPS — IIFL Capital Services Ltd.
 
-**What is happening:** Fairfax, already a 27.18% public shareholder through FIH Mauritius Investments, took control through a ₹350 preferential issue, an open offer and a purchase from the promoters. It became a promoter on 19 November 2026. Nirmal Jain, R. Venkataraman and their group remain promoters.
+**What is happening:** Fairfax, already a large public shareholder, subscribed to a ₹2,000 crore preferential issue at ₹350, made a 26% open offer and agreed to buy shares from the existing promoters to reach 51%. It became promoter with control on 19 November 2026; existing promoters remain promoters.
 
 - **Leaving as promoter:** nobody
-- **Staying as promoter:** Nirmal Jain family (Nirmal Bhanwarlal Jain), was 12.6%; R. Venkataraman (Venkataraman Rajamani), was 3%; Kalki Family Private Trust, was 2.41%; Ardent Impex Private Limited
+- **Staying as promoter:** Nirmal Jain (Nirmal Bhanwarlal Jain), 12.6%; Venkataraman Rajamani, 3%; Existing promoter group (Kalki Family Private Trust), 2.41%; Existing promoter group (Ardent Impex Private Limited)
 - **Arriving as promoter:** Fairfax (FIH Mauritius Investments Ltd), 38.04%; Fairfax (HWIC Asia Fund)
-- **Control:** Nirmal Jain and R. Venkataraman promoter group (30.98%) → Fairfax (control, about 51%), with Nirmal Jain and R. Venkataraman continuing as co-promoters
+- **Control:** Nirmal Jain and R. Venkataraman promoter group; Fairfax public shareholder → Fairfax holds control; Nirmal Jain and Venkataraman group continue as promoters
 
-**Final shareholding:** New promoter — Fairfax (FIH Mauritius Investments Ltd; HWIC Asia Fund): **51%**; Staying promoter — Nirmal Jain family (Nirmal Bhanwarlal Jain); R. Venkataraman (Venkataraman Rajamani); Kalki Family Private Trust; Ardent Impex Private Limited: not stated. *Basis: Investment Agreement target on a fully diluted basis; actual open-offer acceptances and final holdings not stated.*
+**Final shareholding:** New promoter — Fairfax (FIH Mauritius Investments Ltd; HWIC Asia Fund): **51%**; Staying promoter — Nirmal Jain (Nirmal Bhanwarlal Jain); Venkataraman Rajamani; Existing promoter group (Kalki Family Private Trust; Ardent Impex Private Limited): not stated. *Basis: Fully diluted target under the Investment Agreement after secondary sale; final open-offer acceptances not stated.*
 
-**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Fairfax already held 27.18% plus 3.33% as a public shareholder. FIH Mauritius subscribed to 5,71,42,857 new shares at ₹350, reaching 38.04%. It then made a 26% open offer at ₹350. The promoters agreed to sell the shortfall needed to reach 51% fully diluted.
+**How the stake was acquired:** Preferential issue + Open offer + Share purchase (buyout) — Fairfax already held about 30.5% as a public shareholder. FIH Mauritius was allotted 5,71,42,857 new shares at ₹350 on 4 November 2026, taking it to 38.04%. It then ran a 26% open offer at ₹350 and buys the shortfall to 51% from the promoters.
 
 **Share price since the announcement:** ₹350.45 (2026-05-07) → ₹346.80 on 2026-12-01: −1.0% in 7 months (under a year: not annualised); Nifty 500 +4.5% over the same days. Price only, dividends not included.
 
-**How it was structured:** Fairfax signed an Investment Agreement on 7 May 2026. First, a preferential issue of 57,142,857 shares at ₹350 lifted FIH Mauritius from 27.18% to 38.04%. Second, an open offer to the public for up to 26.00% at ₹350. Third, the promoters sell enough shares to bring Fairfax to 51%. Existing promoters stay as co-promoters.
+**How it was structured:** Fairfax signed an investment agreement on 7 May 2026. First, a ₹2,000 crore preferential issue at ₹350 lifted FIH Mauritius from 27.18% to 38.04%. Second, an open offer for up to 26% at ₹350 bought shares from the public. Third, existing promoters agreed to sell enough shares to take Fairfax to 51%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
 | preferential issue | IIFL Capital Services | Fairfax (FIH Mauritius) | 57,142,857 | 14.84% | ₹350 | ₹2,000 crore | completed |
 | open offer | public shareholders | Fairfax (FIH Mauritius) | — | — | ₹350 | — | completed |
-| share purchase agreement | Nirmal Jain, R. Venkataraman, Kalki, Ardent | Fairfax (FIH Mauritius) | — | — | ₹350 | — | completed |
+| share purchase agreement | Nirmal Jain and Venkataraman | Fairfax (FIH Mauritius) | — | — | ₹350 | — | completed |
+| share purchase agreement | Kalki Family Trust, Ardent Impex | Fairfax (FIH Mauritius) | 3,000,000 | — | ₹350 | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹279.85 | +1.1% | — | — | — | **30.98%** | *NSE shareholding register* |
 | 2025-12-31 | *Promoter-and-group holding at the quarter end (was 30.98%)* | — | — | ₹363.25 | +3.7% | +29.8% | — | — | **30.93%** | *NSE shareholding register* |
 | 2026-03-31 | *Promoter-and-group holding at the quarter end (was 30.93%)* | — | — | ₹260.72 (next session, 2026-04-01) | +6.8% | −28.2% | — | — | **30.87%** | *NSE shareholding register* |
-| 2026-05-07 | The board approved a preferential issue of 57,142,857 shares at ₹350 to Fairfax and called an EGM. **Control: Nirmal Jain and R. Venkataraman group.** | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
-| 2026-05-07 | The company, Fairfax, Nirmal Jain and R. Venkataraman signed the Investment Agreement covering the issue and a promoter top-up sale. | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
-| 2026-06-01 | Shareholders approved the preferential issue to Fairfax at the EGM. | — | ₹350 | ₹338.70 | −0.8% | −3.4% | — | — | — | Press release, 23 July 2026 |
+| 2026-05-07 | Board approved issuing 57,142,857 shares to Fairfax at ₹350 and called an EGM for 1 June 2026. **Control: Nirmal Jain and Venkataraman group.** | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
+| 2026-05-07 | Investment agreement signed by the company, Fairfax, Nirmal Jain and Venkataraman, covering the issue and a top-up sale to 51%. | — | ₹350 | ₹350.45 | +5.4% | +34.4% | 27.18% | — | — | Board meeting outcome, 7 May 2026 |
+| 2026-06-01 | Shareholders approved the preferential issue to Fairfax at the extraordinary general meeting. | — | ₹350 | ₹338.70 | −0.8% | −3.4% | — | — | — | Press release, 23 Jul 2026 |
 | 2026-06-30 | *Promoter-and-group holding at the quarter end (was 30.87%)* | — | — | ₹338.15 | +0.1% | −0.2% | — | — | **30.67%** | *NSE shareholding register* |
 | 2026-09-30 | *Promoter-and-group holding at the quarter end (was 30.67%)* | — | — | ₹346.00 | +0.3% | +2.3% | — | — | **30.49%** | *NSE shareholding register* |
-| 2026-10-22 | The last required statutory approval for the deal and the open offer was received. | — | — | ₹344.55 | +0.1% | −0.4% | — | — | — | Letter of Offer, 28 October 2026 |
-| 2026-10-30 | SEBI approved a later opening of the open offer, with 10% a year interest payable for the delay. | — | — | ₹347.85 | +0.0% | +1.0% | — | — | — | SEBI letter, 30 October 2026 |
-| 2026-11-02 | The open offer tendering period opened under the revised schedule. | — | ₹350 | ₹348.00 | +0.0% | +0.0% | — | — | — | Letter of Offer, 28 October 2026 |
+| 2026-10-22 | The last required statutory approval for the transaction was received. | — | — | ₹344.55 | +0.1% | −0.4% | — | — | — | Letter of Offer, 28 Oct 2026 |
+| 2026-10-30 | SEBI approved a later opening of the open offer, with 10% a year interest for the delay. | — | — | ₹347.85 | +0.0% | +1.0% | — | — | — | Company update, 2 Nov 2026 |
+| 2026-11-02 | The open offer tendering period was scheduled to open. | — | ₹350 | ₹348.00 | +0.0% | +0.0% | — | — | — | Letter of Offer, 28 Oct 2026 |
+| 2026-11-04 | The company allotted 57,142,857 new shares to Fairfax, raising share capital from 315,532,512 to 372,675,369 shares. | 57,142,857 shares (14.84%) | ₹350 | ₹349.05 | +0.3% | +0.3% | 38.04% | 25.8% | 25.8% | Allotment disclosure, 4 Nov 2026 |
 | 2026-11-04 | *Promoter-and-group holding at the quarter end (was 30.49%)* | — | — | ₹349.05 | +0.3% | +0.3% | — | — | **25.8%** | *NSE shareholding register* |
-| 2026-11-16 | The open offer tendering period was scheduled to close. | — | ₹350 | ₹351.25 (next session, 2026-11-17) | −0.8% | +0.6% | — | — | — | Letter of Offer, 28 October 2026 |
-| 2026-11-18 | An amendment allowed the promoter sale on-market or off-market; Kalki Trust and Ardent Impex agreed to sell 3,000,000 shares. | — | — | ₹353.10 | +0.5% | +0.5% | 38.04% | 12.6% | — | Company disclosure, 19 November 2026 |
-| 2026-11-19 | Fairfax (FIH Mauritius) became a promoter and HWIC Asia Fund joined the promoter group; existing promoters continue. **Control: Fairfax (FIH Mauritius).** | — | — | ₹333.45 | −5.6% | −5.6% | — | — | — | Board resolution, 19 November 2026 |
-| 2026-11-19 | The board noted the preferential issue and promoter sale as completed and appointed two Fairfax nominee directors. | — | ₹350 | ₹333.45 | −5.6% | −5.6% | — | — | — | Board resolution, 19 November 2026 |
+| 2026-11-16 | The open offer tendering period was scheduled to close. | — | ₹350 | ₹351.25 (next session, 2026-11-17) | −0.8% | +0.6% | — | — | — | Letter of Offer, 28 Oct 2026 |
+| 2026-11-18 | The agreement was amended to allow on-market or off-market sale; Kalki Trust and Ardent Impex joined to sell 3,000,000 shares. | — | ₹350 | ₹353.10 | +0.5% | +0.5% | — | — | — | Amendment disclosure, 19 Nov 2026 |
+| 2026-11-19 | Board noted the preferential issue, secondary sale and open offer as completed and that Fairfax had acquired control. **Control: Fairfax.** | — | ₹350 | ₹333.45 | −5.6% | −5.6% | 38.04% | 12.6% | — | Board circular resolution, 19 Nov 2026 |
+| 2026-11-19 | FIH Mauritius was classified as promoter and HWIC Asia Fund as promoter group; existing promoters stay promoters. | — | — | ₹333.45 | −5.6% | −5.6% | 38.04% | 12.6% | — | Board circular resolution, 19 Nov 2026 |
+| 2026-11-19 | Two Fairfax nominees, Sumit Maheshwari and Gopalakrishnan Soundarajan, joined the board as additional non-executive directors. | — | — | ₹333.45 | −5.6% | −5.6% | 38.04% | 12.6% | — | Board circular resolution, 19 Nov 2026 |
 | 2026-11-20 | *FIH Mauritius Investments Ltd (promoter) acquired via open market, trades of 04-NOV-2026 to 04-NOV-2026* *— holds 38.04% after* | 15.33% of the capital | — | ₹311.45 | −6.6% | −6.6% | — | — | — | *Reg 29 disclosure* |
 
-*12 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [IIFLCAPS](companies/IIFLCAPS.md).*
+*8 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [IIFLCAPS](companies/IIFLCAPS.md).*
 
 **Share price over the change:** ₹276.85 on 2025-09-29, the last close before the first step → ₹346.80 on 2026-12-01: **+25.3%** (Nifty 500 +6.6% over the same days).
 
-**Before:** At 7 May 2026: Fairfax (FIH Mauritius) 27.18% and HWIC Asia Fund 3.33%, both public. Promoter group 30.87% at 31 March 2026. Individual promoters' and other public shareholders' percentages not stated.
+**Before:** Fairfax (FIH Mauritius) 27.18% and HWIC Asia Fund 3.33%, both public shareholders, on 7 May 2026. Promoter group 30.87% at 31 March 2026. Individual promoter percentages and the remaining public holding: not stated.
 
-**After:** Before the promoter sale: Fairfax (FIH Mauritius) 38.04%, Nirmal Jain 12.60%, R. Venkataraman 3.00%, Kalki Family Private Trust 2.41%. Fairfax's target with HWIC is 51%; final holdings not stated.
+**After:** As disclosed on 19 November 2026: Fairfax (FIH Mauritius) 38.04%, Nirmal Jain 12.60%, Venkataraman 3.00%, Kalki Trust 2.41%. Holdings after open-offer and secondary-sale shares are not stated; Fairfax's agreed target is 51%.
 
-**Still to come:** Shareholder approval of the two Fairfax nominee directors, date not stated. Open offer result, payment (scheduled by 25 November 2026) and final holdings are not stated. Promoters must sell down if public holding falls below 25%.
+**Still to come:** Not confirmed in the documents: post-offer announcement (due 23 November 2026), payment to tendering shareholders (due 25 November 2026), final open-offer and secondary-sale quantities. Shareholder approval of the two Fairfax directors is pending; date not stated.
 
 #### MANAPPURAM — Manappuram Finance Ltd.
 
@@ -1332,28 +1339,28 @@ The incoming owner is itself in the universe (ADANIPOWER) — its last three yea
 
 ### RBA — Restaurant Brands Asia Ltd.
 
-**Incoming owner: Inspira Global (Lenexis Foodworks)** · ultimately Aayush and Madhusudan Agrawal family · New controlling owner · completed
+**Incoming owner: Inspira Global (Agrawal family), via Lenexis Foodworks** · ultimately Madhusudan and Aayush Agrawal family · New controlling owner · completed
 
-- **Control after:** Inspira Global (Madhusudan and Aayush Agrawal), sole, through Lenexis Foodworks
-- **Who they are:** Inspira Global is an Indian family group with interests in real estate, food and beverage, pharmaceuticals, luxury home products and clean energy. Its food arm, Lenexis Foodworks, runs 250+ Chinese Wok restaurants across 45+ cities, plus The Momo Co and Big Bowl.
-- **Who controls them:** Aayush Madhusudan Agrawal holds 97.94% of Lenexis Foodworks and is sole trustee of Aayush Agrawal Trust; the group is promoted with his father Madhusudan Agrawal.
+- **Control after:** Inspira Global, the Agrawal family group (sole), with about 41.7%
+- **Who they are:** Inspira Global is an Indian family group spanning real estate, food and beverage, pharmaceuticals, luxury home products and clean energy. Its food arm, Lenexis Foodworks, runs over 250 Chinese Wok, Big Bowl and The Momo Co outlets across more than 45 cities.
+- **Who controls them:** Inspira Global is promoted by Madhusudan Agrawal and his son Aayush Agrawal; their stakes in the acquiring entities are not stated.
 - **Kind of owner:** strategic buyer in the same industry
-- **Size:** Revenue, net worth and assets are not stated; Lenexis operates over 250 company-owned restaurants in more than 45 cities as of January 2026.
-- **What else they own:** Lenexis Foodworks (Chinese Wok, Momo Co, Big Bowl); Inspira Realty and Infra Private Limited; Inspira Foodworks Private Limited; Inspira Exim Enterprise Private Limited; Inspira Wafi Agro FZ-LLC; Inspira Agro Trading LLC
-- **Their record:** Lenexis has over a decade in quick-service restaurants and built Chinese Wok to 250+ outlets. Madhusudan Agrawal co-founded Ajanta Pharma and is its Vice Chairman, with four decades' experience. Earlier acquisitions and their outcomes are not stated.
-- **Why they are buying:** To deepen Inspira's presence in the fast-growing quick-service restaurant segment and its focus on consumer businesses, backed by conviction in India's long-term consumption story; it describes the deal as long-term value creation with patient capital.
-- **What they plan for the company:** No delisting intended. Keep the existing leadership, structure and Burger King brand; expand restaurants and invest in technology. Warrants could bring ₹450 crore more. Indonesia strategy is still being aligned; management wants Popeyes Indonesia in someone else's portfolio.
-- **Board and management changing with it:** Madhusudan Agrawal became Chairman and Aayush Agrawal a non-executive director on 7 July 2026; three non-executive directors resigned, two under the deal terms. Rajeev Varman remains Group CEO; Sumit Zaveri became India CEO from 1 November 2026.
-- **Stake and price:** 41.78% after the deal, rising to 48.04% if all warrants are exercised. Every leg was priced at ₹70 a share, about 10% above the 20 January 2026 close; total investment about ₹2,235 crore.
-- **How it is paid for:** Paid in cash; the acquirers confirmed firm financial arrangements, but the split between own funds and debt is not stated in these extracts.
-- **Approvals:** All obtained: shareholder approval at the 13 February 2026 EGM, stock exchange in-principle approval on 27 February, SEBI observations on 30 April and Competition Commission approval on 20 May 2026. None pending.
-- **Concerns the documents disclose:** No litigation or penalties stated; acquirers are not barred by SEBI. Competition approval delay added ₹0.39 a share interest. New promoters get special rights in the articles; then-director Ajay Kaul held 2% of Lenexis.
-- **What the documents do not say:** Lenexis's and Inspira's revenue, profit, debt and net worth; how the ₹2,235 crore was financed; any share pledges; the content of the special rights; shares tendered in the open offer.
-- **In the documents:** “Lenexis Foodworks is a leading quick service food company in India, dedicated to crafting exceptional culinary experiences through its restaurants across high streets and malls.”
+- **Size:** Revenue, assets and net worth are not stated; Lenexis operates over 250 outlets in more than 45 cities as of 2026.
+- **What else they own:** Lenexis Foodworks (Chinese Wok, Big Bowl, Momo Co); Ajanta Pharma (Madhusudan Agrawal co-founder, Vice Chairman); Inspira premium real estate business; Inspira luxury home products business; Inspira clean energy business; Inspira Agro Trading LLC, Dubai
+- **Their record:** Lenexis has over a decade in quick-service restaurants and grew Chinese Wok to 250-plus company-owned outlets. Madhusudan Agrawal has four decades' experience and co-founded listed Ajanta Pharma, where he is Vice Chairman. Earlier acquisitions and their outcomes are not stated.
+- **Why they are buying:** The group cites conviction in India's long-term consumption story and wants to deepen its consumer and quick-service restaurant presence, treating RBA as a long-term value-creation investment backed by patient capital.
+- **What they plan for the company:** No delisting is intended. Existing leadership, structure and Burger King and Popeyes franchises stay, and fresh equity funds restaurant expansion and technology. Indonesia strategy is still to be aligned with the new promoters; management wants Popeyes Indonesia moved out.
+- **Board and management changing with it:** Madhusudan Agrawal became Chairman and Aayush Agrawal a non-executive director on 7 July 2026; Everstone's nominees resigned. Rajeev Varman remains Group CEO; Sumit Zaveri became India CEO from 1 November 2026.
+- **Stake and price:** Inspira holds 41.78% after closing, rising to 48.04% if all warrants are exercised for a further ₹450 crore. The price was ₹70 per share, about 10% above the announcement-day close; total investment is about ₹2,235 crore.
+- **How it is paid for:** Everything is paid in cash; the source of the funds is not stated. Warrants are 25% paid (₹150 crore).
+- **Approvals:** All obtained: shareholder approval at the 13 February 2026 meeting, stock exchange in-principle approvals on 27 February, SEBI observations on 30 April and Competition Commission approval on 20 May 2026. None is stated as pending.
+- **Concerns the documents disclose:** None stated about the acquirers; both Agrawal directors are confirmed not debarred by SEBI. The open offer was delayed awaiting competition clearance, so interest of ₹0.39 per share was added.
+- **What the documents do not say:** Lenexis's and Inspira's revenue, profit, debt and net worth; how the ₹2,235 crore was funded; shares tendered in the open offer; details of the promoters' special rights.
+- **In the documents:** “Inspira Global is an established Indian group, promoted by Madhusudan Agrawal and Aayush Agrawal, with diversified interests spanning real estate, food and beverage, pharmaceuticals, luxury home products and clean energy.”
 
-*Leaving:* Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0% — private-equity sponsor. Why: Complete exit of QSR Asia Pte. Ltd., in line with its planned investment lifecycle.
+*Leaving:* Everstone Capital (QSR Asia Pte. Ltd.), 11.26% → 0%; Everstone Capital (F&B Asia Ventures), 0% → 0% — private-equity sponsor. Why: Complete exit in line with its planned investment lifecycle.
 *The company:* Mar 2026: sales ₹2,823 cr (+10.7%), operating margin 11.6%, PAT ₹-204 cr (+12.4%), ROE -28.3%.
-*Documents:* [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170235_FinalUpload.pdf) · [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170726_FinalUpload.pdf) · [2026-10-29 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBA_29102026171827_FinalUpload.pdf) · +26 more · [full detail](companies/RBA.md)
+*Documents:* [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170235_FinalUpload.pdf) · [2026-10-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RBA_29102026170726_FinalUpload.pdf) · [2026-10-29 Change in Director(s)](https://nsearchives.nseindia.com/corporate/RBA_29102026171827_FinalUpload.pdf) · +28 more · [full detail](companies/RBA.md)
 
 ### RBLBANK — RBL Bank Ltd.
 
@@ -1486,30 +1493,30 @@ The incoming owner is itself in the universe (TATASTEEL) — its last three year
 
 ### IIFLCAPS — IIFL Capital Services Ltd.
 
-**Incoming co-promoter: Fairfax (FIH Mauritius Investments and HWIC Asia Fund)** · ultimately Fairfax Financial Holdings; V. Prem Watsa · New co-promoter beside the existing one · completed
+**Incoming co-promoter: Fairfax (FIH Mauritius Investments, HWIC Asia Fund)** · ultimately Fairfax Financial Holdings (V. Prem Watsa) · New co-promoter beside the existing one · completed
 
-- **Beside them, staying as promoter:** Nirmal Jain family (Nirmal Bhanwarlal Jain), was 12.6%; R. Venkataraman (Venkataraman Rajamani), was 3%; Kalki Family Private Trust, was 2.41%; Ardent Impex Private Limited
-- **Control after:** Fairfax (control, about 51%), with Nirmal Jain and R. Venkataraman continuing as co-promoters
-- **Who they are:** FIH Mauritius Investments is a Mauritius-registered investment company wholly owned by Fairfax India Holdings Corporation, and already held 27.18% of IIFL Capital as a public shareholder. HWIC Asia Fund (Class A Shares) is a Mauritius sub-fund in the same Fairfax group.
-- **Who controls them:** Fairfax Financial Holdings holds 95.3% of Fairfax India's votes and 99.07% of HWIC; V. Prem Watsa controls 43.3% of Fairfax Financial's votes.
+- **Beside them, staying as promoter:** Nirmal Jain (Nirmal Bhanwarlal Jain), 12.6%; Venkataraman Rajamani, 3%; Existing promoter group (Kalki Family Private Trust), 2.41%; Existing promoter group (Ardent Impex Private Limited)
+- **Control after:** Fairfax holds control; Nirmal Jain and Venkataraman group continue as promoters
+- **Who they are:** FIH Mauritius Investments is a Mauritius-registered investment company wholly owned by Fairfax India Holdings Corporation. HWIC Asia Fund, also in Mauritius, is 99.07% held by Fairfax Financial. Fairfax had been IIFL Capital's largest public shareholder, with 27.18% before the deal.
+- **Who controls them:** Wholly owned by Fairfax India Holdings Corporation, where Fairfax Financial Holdings has 95.3% of votes; V. Prem Watsa controls 43.3% of Fairfax Financial's votes.
 - **Kind of owner:** private-equity or financial sponsor
-- **Size:** Not stated for the acquirer itself; Fairfax's India arm Fairbridge Capital manages over US$8 billion of investments in India for Fairfax Financial and Fairfax India (year not stated).
-- **What else they own:** Fairbridge Capital; FIH Private Investments Ltd; I Investments Limited
-- **Their record:** Fairfax has invested in the IIFL group since at least its 2015 open offer for IIFL Holdings and has held IIFL Capital shares since the 2019 demerger. Fairbridge has invested in India since 2011 and took part in the US$5.6 billion IDBI Bank divestment process.
-- **Why they are buying:** Fairfax wants control, lifting its holding to about 51%. The company says the ₹2,000 crore of fresh capital will strengthen its capital base, support growth across its businesses and add institutional credibility through Fairfax's long-term partnership and global network.
-- **What they plan for the company:** Fairfax says it does not intend to delist the company. The existing promoters stay as co-promoters, and the articles are amended to give Fairfax special rights. It gives no assurance on future investment or divestment decisions; other plans are not stated.
-- **Board and management changing with it:** Fairfax nominees Sumit Maheshwari and Gopalakrishnan Soundarajan joined as non-executive, non-independent directors on 19 November 2026. Separately, Vasudev Jagannath becomes Managing Director from 1 January 2027, with R. Venkataraman staying on the board.
-- **Stake and price:** Fairfax targets 51% fully diluted; FIH Mauritius held 38.04% before the promoter purchase. Price is ₹350 a share: ₹2,000 crore preferential issue, open offer up to ₹3,505 crore, promoter purchase up to ₹1,550 crore. Premium not stated.
-- **How it is paid for:** Paid in cash, backed by a ₹425.5 crore HSBC bank guarantee and ₹37.7 crore cash escrow; the source of funds is not stated.
-- **Approvals:** All required approvals were received by 22 October 2026, including the competition regulator, SEBI, IRDAI and the stock exchanges; shareholders approved the issue on 1 June 2026. Shareholder approval of the two directors is pending.
-- **Concerns the documents disclose:** No litigation or penalties are stated. Regulatory delays pushed the open offer from June to November 2026, so SEBI required 10% annual interest, up to ₹2.68 a share. Fairfax's votes were earlier capped at 25% by undertaking.
-- **What the documents do not say:** The acquirer's own financials, the source of its funds, the final open-offer acceptance and exact final stake, the special rights in the articles, and Fairfax's intended holding period.
+- **Size:** Not stated for the acquirer itself; a nominee director's profile says Fairbridge Capital manages over US$8 billion of Indian investments for Fairfax Financial and Fairfax India (2026).
+- **What else they own:** IIFL Finance (formerly IIFL Holdings; 2015 open offer); Fairbridge Capital (Fairfax's India investment manager)
+- **Their record:** Fairfax entities have invested in the IIFL group since a 2015 open offer for IIFL Holdings and received IIFL Capital shares in the 2019 demerger, with voting capped at 25%. Fairfax also took part in the $5.6 billion IDBI Bank divestment process. Other acquisitions are not stated.
+- **Why they are buying:** Fairfax wants control of a company where it was already the largest shareholder. The company says the ₹2,000 crore strengthens its capital base, supports growth across its businesses and adds Fairfax's long-term partnership, financial strength and global network.
+- **What they plan for the company:** Fairfax does not intend to delist the company. The existing promoters stay on as promoters alongside it. If public shareholding falls below 25%, Fairfax and the selling promoters will sell down. Merger, name and dividend plans are not stated.
+- **Board and management changing with it:** Fairfax nominees Sumit Maheshwari and Gopalakrishnan Soundarajan joined as non-executive, non-independent directors on 19 November 2026. Separately, Vasudev Jagannath becomes Managing Director from 1 January 2027; R. Venkataraman stays on the board.
+- **Stake and price:** Fairfax targets 51% on a fully diluted basis, all at ₹350 a share: ₹2,000 crore preferential issue, an open offer of up to ₹3,505 crore and promoter sales for the balance. FIH Mauritius held 38.04% on 19 November; premium not stated.
+- **How it is paid for:** Paid in cash; the open offer is backed by a ₹425.5 crore HSBC bank guarantee and ₹37.7 crore cash escrow. Source of funds not stated.
+- **Approvals:** All required approvals are in: shareholders (EGM, 1 June 2026), Competition Commission, SEBI, IRDAI and the stock exchanges, the last on 22 October 2026. Shareholder approval for the two new directors is pending.
+- **Concerns the documents disclose:** No litigation or penalties are stated. Regulatory delays pushed the open offer back about four months, so Fairfax pays 10% interest, up to ₹2.68 a share. Public shareholding may fall below 25%, forcing a sell-down.
+- **What the documents do not say:** Fairfax's own financials, the source of its funds, the final stake after the open offer and promoter sales, the special rights in the amended articles, and its business plans.
 - **In the documents:** “The Acquirer is a wholly owned subsidiary of Fairfax India Holdings Corporation (“FIHC”).”
 - **Other companies in the universe where the exchange shows them disclosing a stake:** ADVENZYMES (0% after, 2024-07-01); AGARWALEYE (5.17% after, 2026-08-18); ASTERDM (9.7% after, 2026-08-27); BBOX (1.16% after, 2023-11-21); BLACKBUCK (5.69% after, 2026-09-25); BLUESTONE (5.58% after, 2026-09-30); CSBBANK (40% after, 2024-06-29); DEVYANI (2.94% after, 2023-03-28)
 
 *Nobody is leaving as promoter.*
 *The company:* Mar 2026: sales ₹2,420 cr (-4.0%), operating margin 35.0%, PAT ₹564 cr (-20.9%), ROE 18.4%.
-*Documents:* [2026-11-19 Amendment(s)](https://nsearchives.nseindia.in/corporate/IIFLSEC_19112026005808_SEintimation.pdf) · [2026-11-19 General Updates](https://nsearchives.nseindia.in/corporate/IIFLSEC_19112026210454_SEIntimationsigned.pdf) · [2026-11-19 Change in Director(s)](https://nsearchives.nseindia.in/corporate/IIFLSEC_19112026210750_SEIntimationsigned.pdf) · +18 more · [full detail](companies/IIFLCAPS.md)
+*Documents:* [2026-11-19 Amendment(s)](https://nsearchives.nseindia.in/corporate/IIFLSEC_19112026005808_SEintimation.pdf) · [2026-11-19 General Updates](https://nsearchives.nseindia.in/corporate/IIFLSEC_19112026210454_SEIntimationsigned.pdf) · [2026-11-19 Change in Director(s)](https://nsearchives.nseindia.in/corporate/IIFLSEC_19112026210750_SEIntimationsigned.pdf) · +19 more · [full detail](companies/IIFLCAPS.md)
 
 ### MANAPPURAM — Manappuram Finance Ltd.
 

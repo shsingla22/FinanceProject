@@ -15,7 +15,7 @@
 | E9 Ownership timelines vs NSE's register | 22 of 27 read step by step; 21 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 18, differs at 0 |
 | E10 Listed and trading | 27 of 27 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 0 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
 | E11 Final holdings and the route of acquisition | 25 of 27 ownership changes state the final holding of every side; 27 state the route; the new promoter group agrees with NSE's register (within two points) at 12, differs at 2; a route of 'open offer' and an open-offer filing disagree at 1; 5 companies not yet reviewed |
-| E12 Share prices beside the timelines | 316 of 319 dated steps carry a price (0 are dates after the last price file, 3 others have none); no second source to compare with; 9 of 9 splits and bonuses borne out by the price on the ex-date; 27 of 27 changes have the announcement and present price (0 companies not yet reviewed) |
+| E12 Share prices beside the timelines | 317 of 319 dated steps carry a price (0 are dates after the last price file, 2 others have none); no second source to compare with; 9 of 9 splits and bonuses borne out by the price on the ex-date; 27 of 27 changes have the announcement and present price (0 companies not yet reviewed) |
 
 **Hard failures:** E8: only 88.9% of reported changes verified
 

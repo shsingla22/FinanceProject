@@ -6,57 +6,57 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The promoters and promoter group of Religare Enterprises were reclassified into the public category after NSE and BSE approved it on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.
+**Ownership — A promoter leaves; no new one arrives.** The stock exchanges approved the re-classification of Religare's Promoters and Promoter Group into the public category on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Promoters and Promoter Group of Religare Enterprises | other | 0.88% | 0.0% |
+| Outgoing | Promoters and Promoter Group | other | 0.88% | 0.0% |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Promoters and Promoter Group of Religare Enterprises: **0%** (was 0.88%). *Basis: Promoter-category holding in the 30 September 2021 shareholding pattern, after the June 2021 reclassification.*
+**Final shareholding:** Outgoing promoter — Promoters and Promoter Group: **0%** (was 0.88%). *Basis: Promoter-category holding in the shareholding pattern of 30 September 2021, after re-classification approved June 2021.*
 
-**How the promoter left:** Reclassification — Nobody arrived. The promoters and promoter group left by being reclassified into the public category, approved by NSE on 11 June 2021 and BSE on 12 June 2021. The documents do not state any sale of their shares.
+**How the promoter left:** Reclassification — Nobody arrived. The existing Promoters and Promoter Group, shown at 0.88% in December 2019, were re-classified into the public category with approval from NSE on 11 June 2021 and BSE on 12 June 2021, leaving the company with no promoters.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The promoters and promoter group of Religare Enterprises were reclassified into the public category after NSE and BSE approved it on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.
+**What is happening:** The stock exchanges approved the re-classification of Religare's Promoters and Promoter Group into the public category on 11 and 12 June 2021. The company became a listed entity with no promoters. Nobody arrived as a promoter.
 
-- **Leaving as promoter:** Promoters and Promoter Group of Religare Enterprises, 0.88% → 0%
+- **Leaving as promoter:** Promoters and Promoter Group, 0.88% → 0%
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
-- **Control:** Promoter group holding 0.88%; names not stated → no promoter, widely held
+- **Control:** Promoters and Promoter Group holding 0.88% (names not stated) → no promoter, widely held
 
-**Final shareholding:** Outgoing promoter — Promoters and Promoter Group of Religare Enterprises: **0%** (was 0.88%). *Basis: Promoter-category holding in the 30 September 2021 shareholding pattern, after the June 2021 reclassification.*
+**Final shareholding:** Outgoing promoter — Promoters and Promoter Group: **0%** (was 0.88%). *Basis: Promoter-category holding in the shareholding pattern of 30 September 2021, after re-classification approved June 2021.*
 
-**How the promoter left:** Reclassification — Nobody arrived. The promoters and promoter group left by being reclassified into the public category, approved by NSE on 11 June 2021 and BSE on 12 June 2021. The documents do not state any sale of their shares.
+**How the promoter left:** Reclassification — Nobody arrived. The existing Promoters and Promoter Group, shown at 0.88% in December 2019, were re-classified into the public category with approval from NSE on 11 June 2021 and BSE on 12 June 2021, leaving the company with no promoters.
 
 **Share price since the announcement:** ₹132.75 (2021-06-14) → ₹225.00 on 2026-12-01: **+10.1% a year** (+69.5% in 5.5 years); Nifty 500 +11.2% a year (+78.9%). Price only, dividends not included.
 
 > **Small holding.** The promoter who left held only 0.88% of the company. Control after: no promoter, widely held.
 
-**How it was structured:** There was one leg only: a reclassification of the promoters and promoter group into the public category. NSE and BSE approved it on 11 and 12 June 2021. No shares were sold, issued or transferred. The 0.88% holding simply moved from the promoter category to public, leaving the company with no promoter.
+**How it was structured:** A single leg: the existing Promoters and Promoter Group, holding 0.88%, were re-classified into the public category with stock exchange approval. No shares were sold, issued or transferred in the documents. Promoter holding went from 0.88% to 0%, leaving Religare a listed company with no promoter.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Promoters and promoter group | Public category (same holders) | — | 0.88% | — | — | completed |
+| reclassification of promoters | Promoters and Promoter Group | public category | — | 0.88% | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 2019-12-31 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹42.35 | +0.7% | — | — | — | **0.88%** | *NSE shareholding register* |
-| 2021-06-11 | The first of the two exchange approvals (NSE and BSE) for reclassifying the promoters as public was given. | — | — | ₹138.40 | −2.4% | +226.8% | — | — | — | Exchange facts given |
-| 2021-06-12 | The second exchange approval was given, and the promoters and promoter group were reclassified into the public category. **Control: No promoter; widely held.** | — | — | ₹132.75 (next session, 2021-06-14) | −4.1% | −4.1% | — | — | 0% | Exchange facts given |
-| 2021-06-14 | Religare informed the exchange of the approval of the reclassification of its promoters. **Control: No promoter; widely held.** | — | — | ₹132.75 | −4.1% | −4.1% | — | — | 0% | Exchange filing, 14 June 2021 |
+| 2021-06-11 | Stock exchange approval for re-classifying the Promoters and Promoter Group as public was received (approvals came on 11 and 12 June). | — | — | ₹138.40 | −2.4% | +226.8% | — | 0% | 0% | Exchange facts given |
+| 2021-06-12 | The second stock exchange approval was received, leaving Religare a listed entity with no promoters. **Control: no promoter, widely held.** | — | — | ₹132.75 (next session, 2021-06-14) | −4.1% | −4.1% | — | 0% | 0% | Exchange facts given |
+| 2021-06-14 | Religare informed the exchange of the approval of the re-classification of its promoters. **Control: no promoter, widely held.** | — | — | ₹132.75 | −4.1% | −4.1% | — | 0% | 0% | Exchange filing, 14 June 2021 |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end (was 0.88%)* | — | — | ₹177.55 | −3.4% | +33.8% | — | — | **0.0%** | *NSE shareholding register* |
 
 **Share price over the change:** ₹42.05 on 2019-12-30, the last close before the first step → ₹225.00 on 2026-12-01: **+435.1%** (Nifty 500 +144.3% over the same days).
 
-**Before:** Promoters and promoter group held 0.88% (individual names not stated). The public holding is not stated.
+**Before:** Promoters and Promoter Group held 0.88% (names not stated; register at 31 December 2019). Public shareholders' holding: not stated.
 
-**After:** No promoter: promoter and promoter group holding is 0%. The former promoters are now counted as public shareholders, and the company is widely held.
+**After:** No promoter; promoter and promoter group hold 0% (register at 30 September 2021). The company is widely held; individual public holdings not stated.
 
-- In the documents: “Pursuant to the approval received from both the stock exchanges viz. National Stock Exchange of India Limited and BSE Limited on June 11, 2021 & June 12, 2021 respectively for Re-classification of Promoters & Promoter Group into public category, the Company has now become a �Listed entity with no Promoters�.”
+- In the documents: “Pursuant to the approval received from both the stock exchanges viz. National Stock Exchange of India Limited and BSE Limited on June 11, 2021 & June 12, 2021 respectively for Re-classification of Promoters & Promoter Group into public category, the Company has now become a Listed entity with no Promoters.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 0.88% (2019-12-31) → 0.0% (2021-09-30)
 **Reg 29 disclosures in the window:** promoters sold 0.0% and bought 0.21%.
@@ -89,7 +89,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Promoters and Promoter Group of Religare Enterprises** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 0.88% → 0.0%.
+**Promoters and Promoter Group** (other) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 0.88% → 0.0%.
 
 ### 4. Track record — the incoming management
 

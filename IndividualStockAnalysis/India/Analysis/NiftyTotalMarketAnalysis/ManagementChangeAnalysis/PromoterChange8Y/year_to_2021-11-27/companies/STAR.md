@@ -6,65 +6,66 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The former Shasun Pharmaceuticals promoters, holding 3.08%, asked to be reclassified from promoter to public after their shareholders' agreement with Strides was terminated. Four Arun Kumar Group relatives holding 0.15% asked the same. The board approved on 10 November 2021; member and exchange approvals are pending.
+**Ownership — A promoter leaves; no new one arrives.** The erstwhile Shasun Pharmaceuticals promoters (Vimal Kumar and 21 others, 3.08%) asked to be reclassified from promoter to public after their shareholders' agreement was terminated. The board approved on 10 November 2021. Member and stock exchange approvals are pending. The Arun Kumar Group remains promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Erstwhile Shasun Pharmaceuticals promoters (Vimal Kumar, Abhaya Kumar, Devendra Kumar and relatives, Devendra Estates, LifeCell International) | founder family | 3.08% | 3.08% |
+| Outgoing | Vimal Kumar and other erstwhile Shasun Pharmaceuticals promoters (Outgoing Promoters 1) | founder family | 3.08% | 3.08% (held as public shareholders) |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Shasun promoter families (Erstwhile Shasun Pharmaceuticals promoters): **3.08%**, kept as a public shareholder on completion; Staying promoter — Arun Kumar family (Arun Kumar Group): **26.36%** on completion. *Basis: On approval of the reclassification by members and stock exchanges; outgoing shares then held as public.*
+**Final shareholding:** Outgoing promoter — Shasun promoter family (Vimal Kumar and other erstwhile Shasun Pharmaceuticals promoters): **3.08%**, kept as a public shareholder on completion; Staying promoter — Arun Kumar family (Arun Kumar Group): **26.36%** (was 26.52%) on completion. *Basis: On reclassification being approved by members and stock exchanges; outgoing shares remain held as public.*
 
-**How the promoter left:** Reclassification — Nobody arrives. The erstwhile Shasun promoters keep their 3.08% but asked to be reclassified as public under Regulation 31A after the shareholders' agreement ended. Four Arun Kumar Group relatives holding 0.15% asked likewise. Total promoter holding would fall from 29.60% to 26.36%.
+**How the promoter left:** Reclassification — Nobody arrived. The erstwhile Shasun promoters, holding 3.08%, requested reclassification from promoter to public on 22 October 2021 after their shareholders' agreement ended. Four Arun Kumar Group relatives holding 0.15% asked the same. Total promoter holding would fall from 29.60% to 26.36%.
 
 - mode: reclassification of promoters · control does not change
-- Why the seller is selling, in their words: “They became promoters only through the 2015 Shasun merger, and the Shareholders' Agreement of May 16, 2016 was terminated on September 30, 2021, ending their rights and obligations.”
-- Management changing with it: No director or CEO change stated. The board approved altering the Articles of Association to delete provisions relating to the terminated Shareholders' Agreement.
+- Why the seller is selling, in their words: “Shareholders' Agreement of May 16, 2016 terminated on September 30, 2021, so rights and obligations under it ceased; they asked to be reclassified as public.”
+- Management changing with it: No director change stated. The board approved altering the Articles of Association to delete provisions relating to the terminated Shareholders' Agreement of May 16, 2016.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The former Shasun Pharmaceuticals promoters, holding 3.08%, asked to be reclassified from promoter to public after their shareholders' agreement with Strides was terminated. Four Arun Kumar Group relatives holding 0.15% asked the same. The board approved on 10 November 2021; member and exchange approvals are pending.
+**What is happening:** The erstwhile Shasun Pharmaceuticals promoters (Vimal Kumar and 21 others, 3.08%) asked to be reclassified from promoter to public after their shareholders' agreement was terminated. The board approved on 10 November 2021. Member and stock exchange approvals are pending. The Arun Kumar Group remains promoter.
 
-- **Leaving as promoter:** Shasun promoter families (Erstwhile Shasun Pharmaceuticals promoters), 3.08% → 3.08% (kept, now as a public shareholder)
-- **Staying as promoter:** Arun Kumar family (Arun Kumar Group), 26.36% → 26.36%
+- **Leaving as promoter:** Shasun promoter family (Vimal Kumar and other erstwhile Shasun Pharmaceuticals promoters), 3.08% → 3.08% (kept, now as a public shareholder)
+- **Staying as promoter:** Arun Kumar family (Arun Kumar Group), 26.52% → 26.36%
 - **Arriving as promoter:** nobody
-- **Control:** Arun Kumar Group, with Shasun promoters under shareholders' agreement → Arun Kumar Group (sole promoter group)
+- **Control:** Arun Kumar Group, with erstwhile Shasun promoters as co-promoters → Arun Kumar Group (sole promoter group)
 
-**Final shareholding:** Outgoing promoter — Shasun promoter families (Erstwhile Shasun Pharmaceuticals promoters): **3.08%**, kept as a public shareholder on completion; Staying promoter — Arun Kumar family (Arun Kumar Group): **26.36%** on completion. *Basis: On approval of the reclassification by members and stock exchanges; outgoing shares then held as public.*
+**Final shareholding:** Outgoing promoter — Shasun promoter family (Vimal Kumar and other erstwhile Shasun Pharmaceuticals promoters): **3.08%**, kept as a public shareholder on completion; Staying promoter — Arun Kumar family (Arun Kumar Group): **26.36%** (was 26.52%) on completion. *Basis: On reclassification being approved by members and stock exchanges; outgoing shares remain held as public.*
 
-**How the promoter left:** Reclassification — Nobody arrives. The erstwhile Shasun promoters keep their 3.08% but asked to be reclassified as public under Regulation 31A after the shareholders' agreement ended. Four Arun Kumar Group relatives holding 0.15% asked likewise. Total promoter holding would fall from 29.60% to 26.36%.
+**How the promoter left:** Reclassification — Nobody arrived. The erstwhile Shasun promoters, holding 3.08%, requested reclassification from promoter to public on 22 October 2021 after their shareholders' agreement ended. Four Arun Kumar Group relatives holding 0.15% asked the same. Total promoter holding would fall from 29.60% to 26.36%.
 
 **Share price since the announcement:** ₹546.90 (2021-10-22) → ₹963.50 on 2026-12-01: **+11.7% a year**† (+76.2% in 5.1 years); Nifty 500 +9.3% a year (+57.5%). Price only, dividends not included. † DEMERGER on 2024-12-06 fell in between: the two prices are not directly comparable.
 
-> **Small holding.** The promoter who left held only 3.08% of the company; the promoter who stays — Arun Kumar family (Arun Kumar Group), 26.36% → 26.36% — is unchanged. Control after: Arun Kumar Group (sole promoter group).
+> **Small holding.** The promoter who left held only 3.08% of the company; the promoter who stays — Arun Kumar family (Arun Kumar Group), 26.52% → 26.36% — is unchanged. Control after: Arun Kumar Group (sole promoter group).
 
-**How it was structured:** No shares change hands. The shareholders' agreement between Strides, its promoters and the former Shasun promoters was terminated on 30 September 2021. The Shasun promoter families (3.08%) and four Arun Kumar Group relatives (0.15%) then asked to be reclassified as public. The board approved on 10 November 2021. Promoter holding falls from 29.60% to 26.36% on completion.
+**How it was structured:** No shares change hands. The Shasun shareholders' agreement was terminated on 30 September 2021. The Shasun promoters (3.08%) and four Arun Kumar Group members (0.15%) then asked to be reclassified as public. The board approved on 10 November 2021. On member and exchange approval, the promoter holding falls from 29.60% to 26.36%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Shasun promoter families (promoter category) | Same holders, as public shareholders | 2,768,550 | 3.08% | — | — | pending |
-| reclassification of promoters | Four Arun Kumar Group relatives | Same holders, as public shareholders | 136,013 | 0.15% | — | — | pending |
+| other | Strides, Arun Kumar Group, Shasun promoters | Shareholders' agreement terminated; no transfer | — | — | — | — | completed |
+| reclassification of promoters | Shasun promoter family (22 holders) | Public category; shares retained | 2,768,550 | 3.08% | — | — | pending |
+| reclassification of promoters | Four Arun Kumar Group members | Public category; shares retained | 136,013 | 0.15% | — | — | pending |
 
-*Still pending:* reclassification of promoters (Same holders, as public shareholders): waits on Members' postal ballot approval; BSE and NSE approval; reclassification of promoters (Same holders, as public shareholders): waits on Members' postal ballot approval; BSE and NSE approval.
+*Still pending:* reclassification of promoters (Public category; shares retained): waits on Members' postal ballot; BSE and NSE approval; reclassification of promoters (Public category; shares retained): waits on Members' postal ballot; BSE and NSE approval.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2016-05-16 | Strides, its promoters and the former Shasun promoters entered into a shareholders' agreement. | — | — | — | — | — | — | — | — | Board minutes extract, 10 Nov 2021 |
-| 2021-09-30 | A termination agreement ended the 2016 shareholders' agreement, so the parties' rights and obligations under it ceased. | — | — | ₹589.50 | −0.9% | — | — | — | 29.6% | Board minutes; NSE shareholding register |
+| 2016-05-16 | Strides, its promoters and the erstwhile Shasun promoters entered into a Shareholders' Agreement. | — | — | — | — | — | — | — | — | Board minutes extract, 10 Nov 2021 |
+| 2021-09-30 | A Termination Agreement ended the 2016 Shareholders' Agreement, so the parties' rights and obligations under it ceased. | — | — | ₹589.50 | −0.9% | — | — | — | 29.6% | Board minutes; NSE shareholding register |
 | 2021-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹589.50 | −0.9% | — | — | — | **29.6%** | *NSE shareholding register* |
-| 2021-10-01 | Strides informed the exchanges that the shareholders' agreement was terminated with effect from 30 September 2021. | — | — | ₹583.05 | −1.1% | −1.1% | — | — | — | Board meeting outcome, 10 Nov 2021 |
-| 2021-10-22 | The Shasun promoter families and four Arun Kumar Group relatives requested reclassification to public, and Strides informed the exchanges. | — | — | ₹546.90 | −1.8% | −6.2% | — | — | — | Regulation 31A intimation, 10 Nov 2021 |
-| 2021-11-10 | The board approved both reclassification requests and the deletion of the agreement from the articles, subject to members' and exchange approvals. | — | — | ₹503.75 | −8.6% | −7.9% | — | 29.6% | 29.6% | Board minutes extract, 10 Nov 2021 |
+| 2021-10-01 | Strides informed the exchanges that the Shareholders' Agreement was terminated with effect from 30 September 2021. | — | — | ₹583.05 | −1.1% | −1.1% | — | — | — | Board outcome, 10 Nov 2021 |
+| 2021-10-22 | Shasun promoters (3.08%) and four Arun Kumar Group members (0.15%) requested reclassification to public; Strides informed the exchanges. | — | — | ₹546.90 | −1.8% | −6.2% | — | 3.08% | — | Reg 31A intimation, 10 Nov 2021 |
+| 2021-11-10 | The board approved both reclassification requests and the Articles alteration, subject to member and stock exchange approval. **Control: Arun Kumar Group.** | — | — | ₹503.75 | −8.6% | −7.9% | — | 3.08% | 29.6% | Reg 31A intimation, 10 Nov 2021 |
 
 **Share price over the change:** ₹594.60 on 2021-09-29, the last close before the first step → ₹963.50 on 2026-12-01: **+62.0%** (Nifty 500 +60.7% over the same days).†
 
 *† DEMERGER on 2024-12-06 fell between these two prices: they are not directly comparable.*
 
-**Before:** Promoters and promoter group 29.60%, including Shasun promoter families 3.08% (the minutes also cite ~5.97%) and four Arun Kumar Group relatives 0.15%. Public holding not stated.
+**Before:** Promoter group 29.60%: Arun Kumar Group 26.52%, including four members holding 0.15%, and erstwhile Shasun promoters 3.08%. Public holding: not stated.
 
-**After:** On completion, promoters and promoter group hold 26.36%. The Shasun families keep 3.08% and the four relatives 0.15%, both counted as public. Public holding not stated.
+**After:** On approval: Arun Kumar Group is the sole promoter group at 26.36%. Shasun promoters keep 3.08% and the four former group members 0.15%, both as public shareholders.
 
-**Still to come:** Members' approval by postal ballot, required between one and three months after the 10 November 2021 board approval; then BSE and NSE approval. Members must also approve the articles alteration. Exact dates not stated.
+**Still to come:** Members' approval by postal ballot, required between one and three months after the 10 November 2021 board approval; then BSE and NSE approval. Exact dates not stated.
 
 - In the documents: “In the event, the reclassification is approved by the Board of Directors, Members of the Company and the Stock Exchanges, the total Promoters/ Promoter Group holding in Strides shall reduce from 29.60% to 26.36%.”
 
@@ -98,7 +99,7 @@
 
 ### 3. Track record — the outgoing management
 
-**Erstwhile Shasun Pharmaceuticals promoters (Vimal Kumar, Abhaya Kumar, Devendra Kumar and relatives, Devendra Estates, LifeCell International)** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 3.08% → 3.08%.
+**Vimal Kumar and other erstwhile Shasun Pharmaceuticals promoters (Outgoing Promoters 1)** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 3.08% → 3.08% (held as public shareholders).
 
 ### 4. Track record — the incoming management
 

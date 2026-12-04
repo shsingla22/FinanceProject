@@ -4,58 +4,59 @@
 
 | Check | Result |
 |---|---|
-| E1 Coverage — management / takeover filings read | 1,802 of 1,809 (99.6%) |
+| E1 Coverage — management / takeover filings read | 1,874 of 1,881 (99.6%) |
 | E2 Ownership vs NSE shareholding register | 0 major promoter moves; 0 carry a verdict; 0 read as no change (0 not yet reviewed) |
 | E3 Open-offer filings | 7 companies; 5 read as a change in the promoters (or the same owner changing vehicle); 2 others not yet reviewed |
 | E4 Call rosters | 0 seats whose listed holder changed; 0 reported; 0 not (0 not yet reviewed) |
 | E5 Headlines naming a CEO / MD / CFO | 1 company-seats; 0 reported; 1 not (1 not yet reviewed) |
 | E6 Management filings whose PDF gave no text | 7 at 4 companies; 0 name a seat in the headline (covered by E5) |
 | E7 Hand-labelled filings (48) | mechanical flag: recall 0.0%, precision None% (tp 0, fp 0, fn 11, tn 37); final list: 0 of 4 labelled changes found |
-| E8 Names and quotes found in the documents | 0 of 0 MD / CEO changes, 23 of 26 ownership changes (88.5%); 5 incoming owners profiled, 5 with the quote matched; 0 judge failures |
-| E9 Ownership timelines vs NSE's register | 26 of 26 read step by step; 13 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 1, differs at 0 |
-| E10 Listed and trading | 26 of 26 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 3 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
-| E11 Final holdings and the route of acquisition | 12 of 26 ownership changes state the final holding of every side; 26 state the route; the new promoter group agrees with NSE's register (within two points) at 0, differs at 0; a route of 'open offer' and an open-offer filing disagree at 1; 15 companies not yet reviewed |
-| E12 Share prices beside the timelines | 219 of 224 dated steps carry a price (0 are dates after the last price file, 5 others have none); no second source to compare with; 6 of 6 splits and bonuses borne out by the price on the ex-date; 26 of 26 changes have the announcement and present price (0 companies not yet reviewed) |
+| E8 Names and quotes found in the documents | 0 of 0 MD / CEO changes, 22 of 24 ownership changes (91.7%); 7 incoming owners profiled, 6 with the quote matched; 0 judge failures |
+| E9 Ownership timelines vs NSE's register | 24 of 24 read step by step; 15 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 1, differs at 0 |
+| E10 Listed and trading | 24 of 24 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 3 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
+| E11 Final holdings and the route of acquisition | 6 of 24 ownership changes state the final holding of every side; 24 state the route; the new promoter group agrees with NSE's register (within two points) at 0, differs at 0; a route of 'open offer' and an open-offer filing disagree at 1; 18 companies not yet reviewed |
+| E12 Share prices beside the timelines | 224 of 229 dated steps carry a price (0 are dates after the last price file, 5 others have none); no second source to compare with; 6 of 6 splits and bonuses borne out by the price on the ex-date; 24 of 24 changes have the announcement and present price (0 companies not yet reviewed) |
 
-**Hard failures:** E8: only 88.5% of reported changes verified
+**Hard failures:** none.
 
 ## E1 — coverage by category
 
 | Category | Read | No text | Failed | Skipped (size) | Other |
 |---|---:|---:|---:|---:|---:|
-| Acquisition | 21 | 0 | 0 | 0 | 0 |
-| Allotment of Securities | 4 | 0 | 0 | 0 | 0 |
+| Acquisition | 23 | 0 | 0 | 0 | 0 |
+| Allotment of Securities | 36 | 0 | 0 | 0 | 0 |
 | Amalgamation/Merger | 58 | 0 | 0 | 0 | 0 |
-| Analysts/Institutional Investor Meet/Con. Call Updates | 6 | 0 | 0 | 0 | 0 |
+| Analysts/Institutional Investor Meet/Con. Call Updates | 7 | 0 | 0 | 0 | 0 |
 | Buyback | 2 | 0 | 0 | 0 | 0 |
 | Change in Director(s) | 1 | 0 | 0 | 0 | 0 |
-| Clarification | 7 | 0 | 0 | 0 | 0 |
+| Clarification | 8 | 0 | 0 | 0 | 0 |
 | Committee Meeting Updates | 1 | 0 | 0 | 0 | 0 |
-| Copy of Newspaper Publication | 4 | 0 | 0 | 0 | 0 |
+| Copy of Newspaper Publication | 5 | 0 | 0 | 0 | 0 |
 | Corporate Insolvency Resolution Process | 2 | 0 | 0 | 0 | 0 |
 | Corrigendum | 2 | 0 | 0 | 0 | 0 |
 | Credit Rating | 1 | 0 | 0 | 0 | 0 |
 | Delisting | 2 | 0 | 0 | 0 | 0 |
 | Demise | 1 | 0 | 0 | 0 | 0 |
 | Disc. under Reg.30 of SEBI (SAST) Reg.2011 | 17 | 0 | 0 | 0 | 0 |
-| Disclosure under SEBI (PIT) Reg 2015 | 1 | 0 | 0 | 0 | 0 |
+| Disclosure under SEBI (PIT) Reg 2015 | 2 | 0 | 0 | 0 | 0 |
 | Disclosure under SEBI Takeover Regulations | 1275 | 0 | 0 | 0 | 0 |
 | Dividend | 2 | 0 | 0 | 0 | 0 |
-| Loss of Share Certificates | 1 | 0 | 0 | 0 | 0 |
-| Memorandum of Understanding/Agreements | 1 | 0 | 0 | 0 | 0 |
+| Loss of Share Certificates | 2 | 0 | 0 | 0 | 0 |
+| Memorandum of Understanding/Agreements | 3 | 0 | 0 | 0 | 0 |
 | News Clarification | 1 | 0 | 0 | 0 | 0 |
 | Offer for sale | 17 | 0 | 0 | 0 | 0 |
 | Open Offer | 45 | 6 | 1 | 0 | 0 |
-| Outcome of Board Meeting | 2 | 0 | 0 | 0 | 0 |
+| Outcome of Board Meeting | 7 | 0 | 0 | 0 | 0 |
 | Post Offer Public Announcement | 4 | 0 | 0 | 0 | 0 |
-| Press Release | 10 | 0 | 0 | 0 | 0 |
+| Preferential issue | 7 | 0 | 0 | 0 | 0 |
+| Press Release | 14 | 0 | 0 | 0 | 0 |
 | Public Announcement - Delisting | 2 | 0 | 0 | 0 | 0 |
 | Public Announcement-Open Offer | 5 | 0 | 0 | 0 | 0 |
-| Reply to Clarification Sought | 7 | 0 | 0 | 0 | 0 |
+| Reply to Clarification Sought | 8 | 0 | 0 | 0 | 0 |
 | Scheme of Arrangement | 66 | 0 | 0 | 0 | 0 |
 | Shareholders meeting | 1 | 0 | 0 | 0 | 0 |
 | Trading Window | 8 | 0 | 0 | 0 | 0 |
-| Updates | 223 | 0 | 0 | 0 | 0 |
+| Updates | 237 | 0 | 0 | 0 | 0 |
 | Voluntary Delisting | 2 | 0 | 0 | 0 | 0 |
 
 ## E2 — every major move in the promoter holding
@@ -68,7 +69,7 @@
 | Company | Verdict | What the skill read | Reviewed |
 |---|---|---|---|
 | **AVL** | stake_change_no_control_change | A company buyback lifted the existing promoters' holding from 56.80% to 66.63%, which triggered a mandatory open offer by promoter Yashovardhan Sinha. He acquired a further 6.55% at ₹24, taking promo… | — |
-| **OLECTRA** | none | Trinity Infraventures, an existing shareholder, completed a long-pending open offer first announced in 2008. Only 628 shares (0.001%) were tendered and accepted at ₹80.10. Its holding stayed at about… | — |
+| **OLECTRA** | none | Existing promoter Trinity Infraventures completed a long-pending open offer first announced in 2008. Only 628 shares (0.001%) were tendered and accepted at ₹80.10, leaving Trinity at 8.15% of emergin… | — |
 
 ## E4 — a seat whose holder differs between the calls, not reported
 
@@ -84,9 +85,8 @@ None.
 
 | Company | Seat | Names in documents | Quote in documents | Quote |
 |---|---|---|---|---|
-| **AARTIIND** | ownership | False | True | Aarti Industries Limited has informed the Exchange regarding 'Intimation regarding receipt of a Request from the Promoters/ Promoter Group… |
-| **ALOKINDS** | ownership | False | True | With reconstitution of the Board, Monitoring Committee stands dissolved. |
-| **CGPOWER** | ownership | False | True | CG Power and Industrial Solutions Limited has informed the Exchange regarding 'SEBI Letter dated September 4, 2020 granting relaxation in r… |
+| **ELGIEQUIP** | ownership | False | True | Intimation of request received for reclassification of shareholding from Promoter Group Category to Public Category pursuant to Regulation… |
+| **EPL** | ownership | False | True | Essel Propack Limited has informed the Exchange regarding 'Intimation about approvals received from the Stock Exchanges for reclassificatio… |
 
 ## E9 — the ownership timelines
 
@@ -95,30 +95,28 @@ The reading is shown the register's quarter-end figures, so agreement here confi
 | Company | Legs | Dated steps read | Shown in the report | Exchange rows | Last promoter holding in the documents | NSE register (latest) | Gap | Reviewed |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | **AARTIIND** | 1 | 2 | 2 | 0 | — | — | — | — |
-| **ALKEM** | 1 | 1 | 1 | 0 | — | — | — | — |
-| **ALOKINDS** | 1 | 2 | 1 | 0 | — | — | — | — |
-| **ARE&M** | 1 | 1 | 1 | 0 | — | — | — | — |
-| **ARVIND** | 1 | 1 | 1 | 0 | — | — | — | — |
-| **ATGL** | 4 | 17 | 7 | 0 | 74.8% | — | — | — |
+| **ALOKINDS** | 6 | 6 | 5 | 0 | — | — | — | — |
+| **ARE&M** | 1 | 2 | 2 | 0 | — | — | — | — |
+| **ATGL** | 4 | 18 | 8 | 0 | 74.8% | — | — | — |
 | **BSOFT** | 1 | 2 | 1 | 0 | — | — | — | — |
 | **CEATLTD** | 1 | 2 | 2 | 0 | — | — | — | — |
-| **CGPOWER** | 1 | 2 | 2 | 0 | — | — | — | — |
-| **COFORGE** | 5 | 51 | 28 | 0 | 70.05% | — | — | — |
+| **CGPOWER** | 2 | 3 | 3 | 0 | — | — | — | — |
+| **COFORGE** | 5 | 54 | 33 | 0 | — | — | — | — |
 | **ELGIEQUIP** | 1 | 2 | 2 | 0 | — | — | — | — |
+| **EMBDL** | 1 | 2 | 2 | 0 | — | — | — | — |
 | **EPL** | 1 | 4 | 3 | 0 | — | — | — | — |
 | **GESHIP** | 1 | 3 | 2 | 1 | 30.07% | 30.07% | 0.0 | — |
-| **HCG** | 6 | 30 | 8 | 0 | — | — | — | — |
-| **HEGAM** | 1 | 2 | 2 | 0 | — | — | — | — |
+| **HCG** | 5 | 26 | 13 | 0 | — | — | — | — |
+| **HEGAM** | 1 | 2 | 1 | 0 | — | — | — | — |
 | **JWL** | 1 | 1 | 1 | 0 | — | — | — | — |
-| **KPITTECH** | 3 | 11 | 7 | 0 | 38.6% | — | — | — |
+| **KPITTECH** | 3 | 12 | 7 | 0 | — | — | — | — |
 | **LAURUSLABS** | 1 | 5 | 5 | 0 | — | — | — | — |
-| **MRF** | 1 | 1 | 1 | 0 | — | — | — | — |
 | **NAM-INDIA** | 2 | 8 | 6 | 0 | — | — | — | — |
-| **POWERINDIA** | 4 | 26 | 9 | 0 | 75% | — | — | — |
+| **POWERINDIA** | 4 | 29 | 8 | 0 | 75% | — | — | — |
 | **TRIDENT** | 1 | 1 | 1 | 0 | — | — | — | — |
-| **VIYASH** | 9 | 30 | 13 | 0 | 56.15% | — | — | — |
+| **VIYASH** | 8 | 25 | 10 | 0 | — | — | — | — |
 | **WELCORP** | 1 | 9 | 8 | 0 | — | — | — | — |
-| **WELENT** | 1 | 5 | 5 | 0 | — | — | — | — |
+| **WELENT** | 1 | 6 | 6 | 0 | — | — | — | — |
 | **YESBANK** | 1 | 4 | 4 | 0 | — | — | — | — |
 
 ## E10 — listed and trading
@@ -139,31 +137,29 @@ Each ownership change states what the outgoing and the new promoter hold at the 
 
 | Company | Status | Outgoing — final | New promoter — final | Staying — final | New promoter group | NSE register (quarter) | Gap | Figure in the record | Route | Open-offer filing | Reviewed |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|---|---|
-| **AARTIIND** | in progress | not stated | — | — | — | — | — | — | Reclassification | no | — |
-| **ALKEM** | completed | — | — | — | — | — | — | — | Reclassification | no | — |
-| **ALOKINDS** | completed | not stated | not stated | — | — | — | — | — | Insolvency resolution | no | — |
-| **ARE&M** | completed | not stated | — | — | — | — | — | — | Reclassification | no | — |
-| **ARVIND** | in progress | — | — | — | — | — | — | — | Reclassification | no | — |
-| **ATGL** | in progress | — | 37.4% | 37.4% | 74.8% | — | — | yes | Open offer + Share purchase (buyout) | yes | — |
+| **AARTIIND** | in progress | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
+| **ALOKINDS** | completed | not stated | not stated | — | — | — | — | — | Insolvency resolution + Preferential issue + Other | no | — |
+| **ARE&M** | completed | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
+| **ATGL** | completed | — | 37.4% | 37.4% | 74.8% | — | — | yes | Open offer + Share purchase (buyout) | yes | — |
 | **BSOFT** | in progress | — | — | — | — | — | — | — | Reclassification | no | — |
 | **CEATLTD** | in progress | not stated | — | — | — | — | — | — | Reclassification | no | — |
-| **CGPOWER** | in progress | not stated | — | — | — | — | — | — | Reclassification | no | — |
-| **COFORGE** | completed | 0% | — | 70.05% | 70.05% | — | — | yes | Reclassification | yes ≠ route | — |
-| **ELGIEQUIP** | in progress | — | — | — | — | — | — | — | Reclassification | no | — |
-| **EPL** | completed | — | — | — | — | — | — | — | Reclassification | no | — |
+| **CGPOWER** | completed | not stated | 51.9% | — | 51.9% | — | — | yes | Preferential issue | no | — |
+| **COFORGE** | completed | not stated | — | 70.05% | 70.05% | — | — | — | Reclassification | yes ≠ route | — |
+| **ELGIEQUIP** | in progress | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
+| **EMBDL** | in progress | — | not stated | not stated | — | — | — | — | Merger / scheme | no | — |
+| **EPL** | completed | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
 | **GESHIP** | completed | not stated | — | not stated | — | 30.07% (2019-09-30) | — | — | Reclassification | no | — |
 | **HCG** | completed | not stated | 29.16% | not stated | — | — | — | yes | Preferential issue + Warrants / convertibles + Open offer | yes | — |
-| **HEGAM** | in progress | not stated | — | — | — | — | — | — | Reclassification | no | — |
+| **HEGAM** | in progress | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
 | **JWL** | completed | — | — | — | — | — | — | — | Reclassification | no | — |
 | **KPITTECH** | completed | — | — | not stated | — | — | — | — | Reclassification | no | — |
 | **LAURUSLABS** | completed | not stated | — | — | — | — | — | — | Reclassification | no | — |
-| **MRF** | in progress | — | — | — | — | — | — | — | Reclassification | no | — |
-| **NAM-INDIA** | in progress | not stated | — | 53.46% | 53.46% | — | — | — | Reclassification | no | — |
+| **NAM-INDIA** | in progress | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
 | **POWERINDIA** | completed | 0% | 75% | — | 75% | — | — | yes | Parent acquired (indirect) + Open offer | yes | — |
 | **TRIDENT** | in progress | — | — | — | — | — | — | — | Reclassification | no | — |
-| **VIYASH** | in progress | not stated | 74% | — | 74% | — | — | yes | Share purchase (buyout) + Open offer | yes | — |
-| **WELCORP** | completed | not stated | — | — | — | — | — | — | Reclassification | no | — |
-| **WELENT** | completed | not stated | — | — | — | — | — | — | Reclassification | no | — |
+| **VIYASH** | completed | not stated | 74% | — | 74% | — | — | yes | Share purchase (buyout) + Open offer | yes | — |
+| **WELCORP** | completed | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
+| **WELENT** | completed | not stated | — | not stated | — | — | — | — | Reclassification | no | — |
 | **YESBANK** | in progress | not stated | — | — | — | — | — | — | Reclassification | no | — |
 
 ## E12 — the share prices beside the timelines

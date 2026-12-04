@@ -209,7 +209,7 @@
      "from nil"
     ],
     "verdict": "change_of_control",
-    "what": "Religare had no identifiable promoter. The Burman Group, a 21.10% public shareholder, completed its open offer in February 2025, took its stake to 25.16%, acquired control and was classified as promoter. A September 2025 preferential allotment left it at 25.83%.",
+    "what": "Religare had no identifiable promoter. Four Burman Group companies, already public shareholders with about 21%, completed their open offer in February 2025, took their holding to 25.16% and were reclassified as promoters. The company called this a change of control.",
     "reviewed": ""
    },
    {
@@ -645,7 +645,7 @@
     "change": -8.64,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "The promoter-and-group holding fell from 40.14% to 31.5% while the promoters disclosed no sales or purchases. This points to dilution from new shares issued by the company, though no filing states the cause. Nobody arrived as a promoter and nobody left.",
+    "what": "The company issued 1.438 crore new shares on 29 September 2025 and 3.7715 crore more on 20 November 2025 when non-promoter warrant holders converted. All allottees were non-promoters, so the promoter holding fell from about 40% to 31.5%. Nobody arrived or left as promoter.",
     "reviewed": ""
    },
    {
@@ -4432,8 +4432,8 @@
    {
     "symbol": "RELIGARE",
     "read": true,
-    "legs": 3,
-    "steps": 36,
+    "legs": 4,
+    "steps": 51,
     "shown": 5,
     "exchange_rows": 4,
     "documents_say": 25.83,
@@ -5069,7 +5069,7 @@
     "register_date": "2025-09-30",
     "gap": 0.0,
     "in_record": true,
-    "routes": "Block / bulk deal + Open offer + Preferential issue",
+    "routes": "Block / bulk deal + Open offer",
     "says_open_offer": true,
     "open_offer_filing": true,
     "reviewed": ""
@@ -5249,8 +5249,8 @@
   ]
  },
  "E12": {
-  "timeline_rows": 742,
-  "priced": 742,
+  "timeline_rows": 757,
+  "priced": 757,
   "future_dates": 0,
   "no_price": 0,
   "compared": 60,

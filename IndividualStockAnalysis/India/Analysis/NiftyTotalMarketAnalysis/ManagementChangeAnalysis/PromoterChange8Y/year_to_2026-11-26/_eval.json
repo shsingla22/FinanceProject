@@ -192,7 +192,7 @@
      "above 25%"
     ],
     "verdict": "change_of_control",
-    "what": "Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia through Lenexis Foodworks. It subscribed to new shares, bought the whole Everstone-backed promoter stake and completed a mandatory open offer. QSR Asia exited and was reclassified as public on 7 July 2026.",
+    "what": "Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia on 7 July 2026 through a preferential issue, a mandatory open offer and the purchase of Everstone-owned QSR Asia's entire stake. QSR Asia exited fully and was reclassified as public.",
     "reviewed": ""
    },
    {
@@ -429,7 +429,7 @@
      "below 50%"
     ],
     "verdict": "dilution_only",
-    "what": "The promoter group's holding fell from 54.45% to 44.68% because the company issued new shares, including a preferential allotment of 6.88% to Mylan Inc in January 2026 and another preferential issue on 29 June 2026. Promoters neither sold nor bought. Nobody arrived or left as promoter.",
+    "what": "Biocon issued 17,12,79,553 new shares to Mylan, Serum Institute Life Sciences, Tata Capital Growth Fund II and Activ Pine, all non-promoters, as payment for Biocon Biologics shares. Later share issues diluted the promoters further. Promoter holding fell from 54.45% to 44.68% without any promoter sale.",
     "reviewed": ""
    },
    {
@@ -591,7 +591,7 @@
     "change": -7.72,
     "crossed": [],
     "verdict": "within_promoter_family",
-    "what": "Promoter Manish Mohanka gifted 9.69% of Tega Industries to MM Business Trust, a promoter-group trust whose trustee is Mehul Mohanka, on 23 March 2026. The Mohanka family remains the promoter. Earlier, a preferential issue diluted the promoter holding from 74.8% to 67.27%.",
+    "what": "Manish Mohanka gifted 9.69% of Tega to MM Business Trust, a promoter-group trust whose trustee is Mehul Mohanka, on 23 March 2026 under a SEBI exemption. Earlier, a preferential issue diluted the Mohanka promoter group from 74.8% to 67.27%. Control is unchanged.",
     "reviewed": ""
    },
    {
@@ -865,7 +865,7 @@
     "change": 5.43,
     "crossed": [],
     "verdict": "stake_change_no_control_change",
-    "what": "The Burman family, already promoters of Religare since February 2025, raised their holding from 25.83% to 31.26% by converting preferential warrants at Rs. 235 and buying shares, including in the open market. No promoter left or arrived, and control did not change.",
+    "what": "The Burman family, promoters of Religare since February 2025, raised their holding from 25.83% to 31.26%. They converted preferential warrants at \u20b9235 in December 2025 and June 2026 and bought shares in the open market in March 2026. Control did not change.",
     "reviewed": ""
    },
    {
@@ -913,7 +913,7 @@
     "change": -5.18,
     "crossed": [],
     "verdict": "new_co_promoter",
-    "what": "Fairfax, already a 27.18% public shareholder through FIH Mauritius Investments, took control through a \u20b9350 preferential issue, an open offer and a purchase from the promoters. It became a promoter on 19 November 2026. Nirmal Jain, R. Venkataraman and their group remain promoters.",
+    "what": "Fairfax, already a large public shareholder, subscribed to a \u20b92,000 crore preferential issue at \u20b9350, made a 26% open offer and agreed to buy shares from the existing promoters to reach 51%. It became promoter with control on 19 November 2026; existing promoters remain promoters.",
     "reviewed": ""
    },
    {
@@ -4634,9 +4634,9 @@
    {
     "symbol": "IIFLCAPS",
     "read": true,
-    "legs": 3,
-    "steps": 22,
-    "shown": 10,
+    "legs": 4,
+    "steps": 20,
+    "shown": 12,
     "exchange_rows": 7,
     "documents_say": 25.8,
     "register_says": 25.8,
@@ -4707,8 +4707,8 @@
     "symbol": "RBA",
     "read": true,
     "legs": 5,
-    "steps": 28,
-    "shown": 8,
+    "steps": 27,
+    "shown": 12,
     "exchange_rows": 4,
     "documents_say": 41.73,
     "register_says": 41.73,
@@ -5241,12 +5241,12 @@
   "unreviewed": []
  },
  "E12": {
-  "timeline_rows": 450,
-  "priced": 440,
+  "timeline_rows": 447,
+  "priced": 437,
   "future_dates": 10,
   "no_price": 0,
-  "compared": 244,
-  "agree": 244,
+  "compared": 243,
+  "agree": 243,
   "differ": [],
   "second_source": "_all_daily_long.csv",
   "actions": 1,

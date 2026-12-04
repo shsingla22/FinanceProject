@@ -25,7 +25,7 @@ Each row gives the **outgoing promoter** and what it holds at the end (0% when i
 | **INDIACEM** — India Cements Ltd. | New controlling owner | N. Srinivasan family (N. Srinivasan and promoter group) | **0%** (was 28.42%) | UltraTech Cement | **81.49%** | Share purchase (buyout) + Open offer | nobody | 28.42% → 75.6% | completed, first shown 2024-07-28 | ₹372.85 (2024-07-29) | ₹315.05 | **−6.9% a year** (−15.5% in 2.3 years) |
 | **JSWDULUX** — JSW Dulux Ltd. | New controlling owner | Akzo Nobel N.V. (Imperial Chemical Industries Limited; Akzo Nobel Coatings International B.V.) | **0%** (was 74.76%) | JSW Group (JSW Paints Limited) | **70.2%** | Share purchase (buyout) + Open offer | nobody | 74.76% → 69.76% | completed, first shown 2025-06-27 | ₹3,418.60 (2025-06-27); ₹341.86 in today's shares | ₹280.30 | **−13.0% a year** (−18.0% in 1.4 years) |
 | **ORIENTCEM** — Orient Cement Ltd. | New controlling owner | CK Birla family (Chandrakant Birla family and promoter group companies) | **0%** (was 37.86%) | Adani Group (Ambuja Cements Limited) | **72.66%** | Share purchase (buyout) + Open offer | nobody | 37.9% → 72.66% | completed, first shown 2024-10-22 | ₹343.60 (2024-10-22) | ₹125.27 | **−38.0% a year** (−63.5% in 2.1 years) |
-| **RELIGARE** — Religare Enterprises Ltd. | New controlling owner | nobody | — | Burman Group (M.B. Finmart and others) | **25.83%** | Block / bulk deal + Open offer + Preferential issue | nobody | 0.0% → 25.83% | completed, first shown 2023-09-25 | ₹252.95 (2023-09-25) | ₹225.00 | **−3.6% a year** (−11.0% in 3.2 years) |
+| **RELIGARE** — Religare Enterprises Ltd. | New controlling owner | nobody | — | Burman Group (Puran Associates Private Limited; VIC Enterprises Private Limited and others) | **25.83%** | Block / bulk deal + Open offer | nobody | 0.0% → 25.83% | completed, first shown 2023-09-25 | ₹252.95 (2023-09-25) | ₹225.00 | **−3.6% a year** (−11.0% in 3.2 years) |
 | **SANOFICONR** — Sanofi Consumer Healthcare India Ltd. | New controlling owner | Sanofi | **0%** (was 60.4%) | Clayton, Dubilier & Rice (Opal Bidco SAS) | **71.27%** | Parent acquired (indirect) + Open offer | nobody | 60.4% → 71.27% | completed, first shown 2024-10-21 | ₹4,853.35 (2024-10-21) | ₹3,524.90 | **−14.1% a year** (−27.4% in 2.1 years) |
 | **SMLMAH** — SML Mahindra Ltd. | New controlling owner | Sumitomo Corporation | **0%** (was 43.96%) | Mahindra Group (Mahindra & Mahindra Limited) | **58.97%** | Share purchase (buyout) + Open offer | nobody | 43.96% → 58.97% | completed, first shown 2025-04-26 | ₹1,596.10 (2025-04-28) | ₹4,533.40 | **+92.5% a year** (+184.0% in 1.6 years) |
 | **RBLBANK** — RBL Bank Ltd. | New controlling owner | nobody | — | Emirates NBD | **60%** on completion | Preferential issue + Open offer | nobody | 0.0% → 0.0% | in progress, first shown 2025-10-18 | ₹326.65 (2025-10-20) | ₹394.00 | **+18.3% a year** (+20.6% in 1.1 years) |
@@ -478,48 +478,51 @@ Beside every date is **the share price**: the NSE close on that date (the next s
 
 #### RELIGARE — Religare Enterprises Ltd.
 
-**What is happening:** Religare had no identifiable promoter. The Burman Group, a 21.10% public shareholder, completed its open offer in February 2025, took its stake to 25.16%, acquired control and was classified as promoter. A September 2025 preferential allotment left it at 25.83%.
+**What is happening:** Religare had no identifiable promoter. Four Burman Group companies, already public shareholders with about 21%, completed their open offer in February 2025, took their holding to 25.16% and were reclassified as promoters. The company called this a change of control.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** nobody
-- **Arriving as promoter:** Burman Group (Burman family) (M.B. Finmart, Puran Associates, VIC Enterprises and Milky Investment…), 25.83%
-- **Control:** No identifiable promoter; widely held, board-run → Burman Group (sole promoter, about 25.83%)
+- **Arriving as promoter:** Burman Group (Burman family) (Puran Associates Private Limited), 9.78%; Burman Group (Burman family) (VIC Enterprises Private Limited), 7.57%; Burman Group (Burman family) (M.B. Finmart Private Limited), 5.6%; Burman Group (Burman family) (Milky Investment & Trading Company), 2.88%
+- **Control:** No identifiable promoter; widely held, board-run → Burman Group (Burman family) as sole promoters with about 25.8%
 
-**Final shareholding:** New promoter — Burman Group (M.B. Finmart and others): **25.83%**. *Basis: Exchange register at 30 September 2025; 25.16% immediately after the open offer on 18 February 2025.*
+**Final shareholding:** New promoter — Burman Group (Puran Associates Private Limited; VIC Enterprises Private Limited and others): **25.83%**. *Basis: Shareholding register at 30 September 2025; 25.16% just after the open offer; warrants not yet converted.*
 
-**How the stake was acquired:** Block / bulk deal + Open offer + Preferential issue — The Burman Group already held 21.10% as public shareholders. It bought 3.99% on the open market on 31 January 2024 at about ₹234, held in escrow until February 2025, then 0.07% in the open offer at ₹235. A September 2025 preferential allotment followed.
+**How the stake was acquired:** Block / bulk deal + Open offer — The Burman Group already held 21.10% as public shareholders. It bought 3.99% in the open market on 31 January 2024 at about ₹234, held in escrow until 18 February 2025, then 0.07% in the open offer at ₹235, reaching 25.16%.
 
 **Share price since the announcement:** ₹252.95 (2023-09-25) → ₹225.00 on 2026-12-01: **−3.6% a year** (−11.0% in 3.2 years); Nifty 500 +11.2% a year (+40.4%). Price only, dividends not included.
 
-**How it was structured:** No share purchase agreement. Burman Group, a 21.54% public shareholder, announced a 26% open offer at ₹235 in September 2023. It bought 13,200,000 shares (3.99%) on-market in January 2024, held in escrow. The offer drew only 231,025 shares (0.07%). Escrow release in February 2025 gave 25.16%, control and promoter status. A later preferential allotment left it at 25.83%.
+**How it was structured:** No share purchase agreement. Burman Group, a 21.54% public shareholder, announced market purchases of up to 5% and a mandatory 26% open offer at ₹235. It bought 13,200,000 shares in the market, held in escrow, then took only 231,025 shares in the offer, reaching 25.16% and becoming promoter. Warrants allotted in September 2025 are unconverted.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| other | Open-market sellers (public shareholders) | M.B. Finmart, Puran Associates, VIC | 13,200,000 | 3.99% | ₹233.98 | ₹308.83 crore | completed |
+| other | public shareholders (open-market purchase) | M.B. Finmart, Puran, VIC | 13,200,000 | 3.99% | ₹233.98 | ₹308.83 crore | completed |
 | open offer | public shareholders | Puran Associates (Burman Group) | 231,025 | 0.07% | ₹235 | ₹5.43 crore | completed |
-| preferential issue | Religare Enterprises | Burman Group | — | — | — | — | completed |
+| reclassification of promoters | Burman Group as public shareholders | Burman Group as promoters | 83,201,819 | 25.16% | — | — | completed |
+| warrants | Religare Enterprises | Burman Group and seven others | 63,829,782 | — | ₹235 | ₹1,500 crore | pending |
+
+*Still pending:* warrants (Burman Group and seven others): waits on Conversion on paying balance 75% within 18 months.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2024-01-31 | M.B. Finmart, Puran Associates and VIC each bought 4,400,000 shares on-market; the shares went into escrow without voting rights. | 13,200,000 shares (3.99%) | ₹233.98 | ₹236.75 | +4.4% | — | 25.18% | — | — | Religare public notice, 24 Jan 2025 |
+| 2024-01-31 | M.B. Finmart, Puran and VIC each bought 4,400,000 shares in the open market; the shares went into escrow without voting rights. **Control: No identifiable promoter.** | 13,200,000 shares (3.81%) | ₹233.98 | ₹236.75 | +4.4% | — | 25.18% | — | — | Post-offer advertisement, 18 Feb 2025 |
 | 2024-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹291.90 | +6.0% | +23.3% | — | — | **0.0%** | *NSE shareholding register* |
-| 2025-01-09 | The Madhya Pradesh High Court stay was withdrawn, allowing the offer timetable to restart. | — | — | ₹295.15 | +4.7% | +1.1% | — | — | 0% | Letter of Offer, 18 Jan 2025 |
-| 2025-02-13 | The open offer closed with 231,025 shares tendered against 90,042,541 sought. | — | ₹235 | ₹238.66 | +2.7% | −19.1% | — | — | 0% | Post-offer advertisement, 18 Feb 2025 |
-| 2025-02-17 | Consideration was paid and Puran Associates acquired the 231,025 shares tendered in the open offer. | 231,025 shares (0.07%) | ₹235 | ₹236.69 | +0.6% | −0.8% | — | — | — | Burman Group letter, 19 Feb 2025 |
-| 2025-02-18 | The 13,200,000 escrowed shares were released to the acquirers, completing the change of control; Burman Group became promoter. **Control: Burman Group.** | 13,200,000 shares (3.99%) | — | ₹229.55 | −3.0% | −3.0% | 25.16% | — | 25.16% | Burman Group letter, 19 Feb 2025 |
+| 2025-02-13 | The open offer closed with 231,025 shares tendered against 90,042,541 sought. | — | ₹235 | ₹238.66 | +2.7% | −18.2% | — | — | — | Post-offer advertisement, 18 Feb 2025 |
+| 2025-02-17 | Puran Associates paid for and acquired the 231,025 shares tendered in the open offer. | 231,025 shares (0.07%) | ₹235 | ₹236.69 | +0.6% | −0.8% | — | — | — | Burman Group letter, 19 Feb 2025 |
+| 2025-02-18 | The 13,200,000 escrowed shares were released to the acquirers; Burman Group called this the change of control and became promoters. **Control: Burman Group.** | 13,200,000 shares (3.99%) | — | ₹229.55 | −3.0% | −3.0% | 25.16% | — | 25.16% | Burman Group letter, 19 Feb 2025 |
 | 2025-02-19 | *M B Finmart Pvt Ltd, Puran Associates Private Ltd, VIC Enterprises Pvt ltd, MIlky INvestment and Trading Company Ltd (promoter) acquired via others, trades of 17-FEB-2025 to 18-FEB-2025* *— holds 25.16% after* | 4.06% of the capital | — | ₹227.80 | −0.8% | −0.8% | — | — | — | *Reg 29 disclosure* |
 | 2025-03-31 | *Promoter-and-group holding at the quarter end (was 0.0%)* | — | — | ₹228.20 (next session, 2025-04-01) | −2.9% | +0.2% | — | — | **25.67%** | *NSE shareholding register* |
 | 2025-06-30 | *Promoter-and-group holding at the quarter end (was 25.67%)* | — | — | ₹222.22 | +0.4% | −2.6% | — | — | **25.83%** | *NSE shareholding register* |
+| 2025-09-12 | A board committee allotted 63,829,782 warrants to four promoters and seven others, 25% paid; equity capital was unchanged. | 63,829,782 shares | ₹235 | ₹253.36 | −0.2% | +14.0% | — | — | — | Warrant allotment letter, 12 Sep 2025 |
 
-*31 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RELIGARE](companies/RELIGARE.md).*
+*46 other dated steps (notices, publications, deadlines, intermediate approvals) are left out here; the complete timeline is in [RELIGARE](companies/RELIGARE.md).*
 
 **Share price over the change:** ₹226.85 on 2024-01-30, the last close before the first step → ₹225.00 on 2026-12-01: **−0.8%** (Nifty 500 +23.9% over the same days).
 
-**Before:** No identifiable promoter; promoter group 0.0%. Burman Group held 21.54% as a public shareholder (20.15% of expanded capital). Public shareholders in total, including Burman, held 100%.
+**Before:** No identifiable promoter; promoter holding 0.0%. Burman Group, as public shareholders, held 21.54% (69,770,794 shares) at the public announcement. Other public shareholders held the rest.
 
-**After:** Burman Group is sole promoter with 25.83% (25.16%, 83,201,819 shares, at the February 2025 completion). Public shareholders hold the balance; their exact percentage is not stated.
+**After:** Burman Group sole promoters with 25.83% at 30 September 2025: Puran 9.78%, VIC 7.57%, M.B. Finmart 5.6%, Milky 2.88%. Public holds the rest. All warrants remain unconverted.
 
-**Still to come:** RBI requires the Burman and Religare NBFCs to be consolidated by 31 March 2026; whether done is not stated. The purchase order's balance (17,315,874 shares planned, 13,200,000 bought) is not stated. The September 2025 preferential allotment's date and terms are not stated.
+**Still to come:** Conversion of 63,829,782 warrants at ₹235 on payment of the balance 75%, within 18 months of 12 September 2025, else they lapse. RBI-mandated NBFC consolidation was due by 31 March 2026; status not stated.
 
 #### SANOFICONR — Sanofi Consumer Healthcare India Ltd.
 
@@ -2206,26 +2209,26 @@ The incoming owner is itself in the universe (AMBUJACEM) — its last three year
 
 ### RELIGARE — Religare Enterprises Ltd.
 
-**Incoming owner: Burman Group** · ultimately Burman family · New controlling owner · completed
+**Incoming owner: Burman Group (Burman family investment companies)** · New controlling owner · completed
 
-- **Control after:** Burman Group (sole promoter, about 25.83%)
-- **Who they are:** Four Burman family investment companies based at Punjabi Bhawan, New Delhi, each registered with the RBI as a systemically important non-deposit-taking NBFC. They were Religare's largest public shareholder, with about 21.5%, before the September 2023 open offer.
-- **Who controls them:** The Burman family group; the family's stake in the four acquirer companies is not stated in these excerpts.
+- **Control after:** Burman Group (Burman family) as sole promoters with about 25.8%
+- **Who they are:** Four Burman family group companies based in New Delhi: M.B. Finmart, Puran Associates, VIC Enterprises and Milky Investment & Trading. Each is registered with the RBI as a systemically important non-deposit-taking NBFC. They were already Religare's largest public shareholders, with about 21%, before the offer.
+- **Who controls them:** The Burman family; the documents call them Burman family group entities and name Dr. Anand Chand Burman as a director. Stakes are not stated.
 - **Kind of owner:** founder or family
-- **Their record:** They have been Religare shareholders since before 2023 and claim expertise across financial services. Dr. Anand Chand Burman earlier sat on the boards of Aviva Life Insurance and Ester Industries. Earlier acquisitions and their outcomes are not stated.
-- **Why they are buying:** They say Religare can draw on their expertise across financial services, and that because its business is capital-intensive they can give it the steady access to capital needed to keep expanding.
-- **What they plan for the company:** Take control and review the management structure of Religare and its subsidiaries. The RBI requires the Burman and Religare NBFCs to be consolidated by March 31, 2026. The board sought a short-term promoter loan in March 2025.
-- **Board and management changing with it:** Four nominees (Abhay Agarwal, Arjun Lamba, Ramanathan Gurumurthy, Suresh Mahalingam) were not cleared by the RBI in December 2024. The board was reconstituted with promoter directors in July 2025. Any CEO or CFO change is not stated.
-- **Stake and price:** 25.16% after the offer and 25.83% after the September 2025 preferential allotment. The offer was at ₹235 a share, about 15% below the pre-announcement price; only 231,025 shares (₹5.43 crore) were tendered, alongside ₹308.83 crore of market purchases.
-- **How it is paid for:** An HDFC Bank guarantee backed the offer and the acquirers availed a loan under a sanction letter; the split between own funds and debt is not stated.
-- **Approvals:** CCI approval (January 2024), conditional RBI approval (December 2024), SEBI approvals (December 2024) and an IRDAI no-objection were obtained. Promoter directors were cleared by July 2025. The NBFC consolidation was still pending.
-- **Concerns the documents disclose:** The acquirers report no SEBI or RBI penalties. The CCI approval is under appeal at NCLAT, Religare's earlier board sent concerns about the acquirers to SEBI, and court challenges and a rival ₹275 bid contested the offer.
-- **What the documents do not say:** The acquirers' own financials and net worth, the family's other businesses, the NBFC consolidation plan, the outcome of the NCLAT appeal, and the preferential allotment price.
-- **In the documents:** “The Proposed Acquisition will allow the Company to capitalize on the Acquirer’s expertise across a broad spectrum of financial services.”
+- **Their record:** The acquirers were incorporated between 1979 and 1996 and held 21.54% of Religare before the September 2023 offer. They confirm no SEBI or RBI penalties against them. Earlier acquisitions and listed companies they run are not stated.
+- **Why they are buying:** To take control of Religare, bring the group's expertise across financial services, and give a capital-intensive business steady access to funds for expansion.
+- **What they plan for the company:** Take control and review the management structure of Religare and its subsidiaries. RBI requires the Burman and Religare NBFCs to be consolidated by March 31, 2026. Promoters subscribed to about ₹750 crore of warrants at ₹235 in September 2025.
+- **Board and management changing with it:** Four directors were proposed: Abhay Agarwal, Arjun Lamba, Ramanathan Gurumurthy and Suresh Mahalingam. RBI had not approved them in December 2024. The board was reconstituted with promoter directors in July 2025. Any CEO or CFO change is not stated.
+- **Stake and price:** 25.16% (8.32 crore shares) after the offer. The offer price was ₹235, about 15% below the pre-announcement close of ₹271. Only 231,025 shares were tendered (₹5.4 crore); market purchases cost ₹308.83 crore.
+- **How it is paid for:** An HDFC Bank guarantee and a loan under a sanction letter backed the offer; amounts are not stated. Warrants are 25% paid upfront.
+- **Approvals:** CCI approved in January 2024, RBI conditionally in December 2024, SEBI in December 2024, and IRDAI gave no objection. RBI approval of the directors was pending then; they joined in July 2025.
+- **Concerns the documents disclose:** The CCI approval is under appeal at NCLAT. RBI's NBFC consolidation condition is unresolved and its impact unknown. The offer faced court challenges and a rival ₹275 bid attempt. Religare's independent directors raised concerns to SEBI.
+- **What the documents do not say:** The acquirers' revenue, profit and net worth, the family's other businesses, their record running listed companies, the NBFC consolidation plan, and the terms of the offer loan.
+- **In the documents:** “The Proposed Acquisition will allow the Company to capitalize on the Acquirer's expertise across a broad spectrum of financial services.”
 
 *Nobody is leaving as promoter.*
 *The company:* Mar 2026: sales ₹8,459 cr (+14.5%), operating margin 1.6%, PAT ₹73.0 cr (-60.1%), ROCE 3.0%.
-*Documents:* [2025-03-17 Updates](https://nsearchives.nseindia.in/corporate/RELIGARE_17032025161925_RELUPDATE17032025.pdf) · [2025-02-20 General Updates](https://nsearchives.nseindia.in/corporate/RELIGARE_20022025075145_RELINTIMATION20022025.pdf) · [2025-02-19 Updates](https://nsearchives.nseindia.in/corporate/team_sandeshc_19022025154932_RELIGARE.pdf) · +10 more · [full detail](companies/RELIGARE.md)
+*Documents:* [2025-09-13 Allotment of Securities](https://nsearchives.nseindia.in/corporate/RELIGARE_13092025182104_RELWARRANTS13092025.pdf) · [2025-03-17 Updates](https://nsearchives.nseindia.in/corporate/RELIGARE_17032025161925_RELUPDATE17032025.pdf) · [2025-02-20 General Updates](https://nsearchives.nseindia.in/corporate/RELIGARE_20022025075145_RELINTIMATION20022025.pdf) · +11 more · [full detail](companies/RELIGARE.md)
 
 ### SANOFICONR — Sanofi Consumer Healthcare India Ltd.
 

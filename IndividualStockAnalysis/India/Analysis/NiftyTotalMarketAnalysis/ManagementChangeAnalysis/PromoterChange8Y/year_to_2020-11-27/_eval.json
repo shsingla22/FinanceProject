@@ -5,25 +5,25 @@
   "2020-11-27"
  ],
  "E1": {
-  "filings": 1809,
+  "filings": 1881,
   "by_status": {
-   "read": 1802,
+   "read": 1874,
    "no-text": 6,
    "failed": 1
   },
   "read_pct": 99.6,
   "by_category": {
    "Acquisition": {
-    "read": 21
+    "read": 23
    },
    "Allotment of Securities": {
-    "read": 4
+    "read": 36
    },
    "Amalgamation/Merger": {
     "read": 58
    },
    "Analysts/Institutional Investor Meet/Con. Call Updates": {
-    "read": 6
+    "read": 7
    },
    "Buyback": {
     "read": 2
@@ -32,13 +32,13 @@
     "read": 1
    },
    "Clarification": {
-    "read": 7
+    "read": 8
    },
    "Committee Meeting Updates": {
     "read": 1
    },
    "Copy of Newspaper Publication": {
-    "read": 4
+    "read": 5
    },
    "Corporate Insolvency Resolution Process": {
     "read": 2
@@ -59,7 +59,7 @@
     "read": 17
    },
    "Disclosure under SEBI (PIT) Reg 2015": {
-    "read": 1
+    "read": 2
    },
    "Disclosure under SEBI Takeover Regulations": {
     "read": 1275
@@ -68,10 +68,10 @@
     "read": 2
    },
    "Loss of Share Certificates": {
-    "read": 1
+    "read": 2
    },
    "Memorandum of Understanding/Agreements": {
-    "read": 1
+    "read": 3
    },
    "News Clarification": {
     "read": 1
@@ -85,13 +85,16 @@
     "failed": 1
    },
    "Outcome of Board Meeting": {
-    "read": 2
+    "read": 7
    },
    "Post Offer Public Announcement": {
     "read": 4
    },
+   "Preferential issue": {
+    "read": 7
+   },
    "Press Release": {
-    "read": 10
+    "read": 14
    },
    "Public Announcement - Delisting": {
     "read": 2
@@ -100,7 +103,7 @@
     "read": 5
    },
    "Reply to Clarification Sought": {
-    "read": 7
+    "read": 8
    },
    "Scheme of Arrangement": {
     "read": 66
@@ -112,7 +115,7 @@
     "read": 8
    },
    "Updates": {
-    "read": 223
+    "read": 237
    },
    "Voluntary Delisting": {
     "read": 2
@@ -142,7 +145,7 @@
    {
     "symbol": "OLECTRA",
     "verdict": "none",
-    "what": "Trinity Infraventures, an existing shareholder, completed a long-pending open offer first announced in 2008. Only 628 shares (0.001%) were tendered and accepted at \u20b980.10. Its holding stayed at about 8.15% of emerging capital. The filings show no promoter arriving or leaving.",
+    "what": "Existing promoter Trinity Infraventures completed a long-pending open offer first announced in 2008. Only 628 shares (0.001%) were tendered and accepted at \u20b980.10, leaving Trinity at 8.15% of emerging capital. No promoter arrived or left.",
     "reviewed": ""
    }
   ],
@@ -351,49 +354,39 @@
  "E8": {
   "seat_changes": 0,
   "seat_verified": 0,
-  "ownership": 26,
-  "ownership_verified": 23,
-  "verified_pct": 88.5,
+  "ownership": 24,
+  "ownership_verified": 22,
+  "verified_pct": 91.7,
   "unverified": [
    {
-    "symbol": "AARTIIND",
+    "symbol": "ELGIEQUIP",
     "seat": "ownership",
     "checks": {
      "names_in_record": false,
      "quote_in_documents": true,
      "final_holdings_in_record": null
     },
-    "quote": "Aarti Industries Limited has informed the Exchange regarding 'Intimation regarding receipt of a Request from the Promoters/ Promoter Group of the Company seekin"
+    "quote": "Intimation of request received for reclassification of shareholding from Promoter Group Category to Public Category pursuant to Regulation 31A of SEBI (Listing "
    },
    {
-    "symbol": "ALOKINDS",
+    "symbol": "EPL",
     "seat": "ownership",
     "checks": {
      "names_in_record": false,
      "quote_in_documents": true,
      "final_holdings_in_record": null
     },
-    "quote": "With reconstitution of the Board, Monitoring Committee stands dissolved."
-   },
-   {
-    "symbol": "CGPOWER",
-    "seat": "ownership",
-    "checks": {
-     "names_in_record": false,
-     "quote_in_documents": true,
-     "final_holdings_in_record": null
-    },
-    "quote": "CG Power and Industrial Solutions Limited has informed the Exchange regarding 'SEBI Letter dated September 4, 2020 granting relaxation in relation to the propos"
+    "quote": "Essel Propack Limited has informed the Exchange regarding 'Intimation about approvals received from the Stock Exchanges for reclassification under Regulation 31"
    }
   ],
-  "buyers_profiled": 5,
-  "buyers_quote_verified": 5,
+  "buyers_profiled": 7,
+  "buyers_quote_verified": 6,
   "judge_failures": []
  },
  "E9": {
-  "timelines": 26,
-  "read": 26,
-  "with_steps": 13,
+  "timelines": 24,
+  "read": 24,
+  "with_steps": 15,
   "agree_with_register": 1,
   "differ": [],
   "rows": [
@@ -410,23 +403,11 @@
     "reviewed": ""
    },
    {
-    "symbol": "ALKEM",
-    "read": true,
-    "legs": 1,
-    "steps": 1,
-    "shown": 1,
-    "exchange_rows": 0,
-    "documents_say": null,
-    "register_says": null,
-    "gap": null,
-    "reviewed": ""
-   },
-   {
     "symbol": "ALOKINDS",
     "read": true,
-    "legs": 1,
-    "steps": 2,
-    "shown": 1,
+    "legs": 6,
+    "steps": 6,
+    "shown": 5,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -437,20 +418,8 @@
     "symbol": "ARE&M",
     "read": true,
     "legs": 1,
-    "steps": 1,
-    "shown": 1,
-    "exchange_rows": 0,
-    "documents_say": null,
-    "register_says": null,
-    "gap": null,
-    "reviewed": ""
-   },
-   {
-    "symbol": "ARVIND",
-    "read": true,
-    "legs": 1,
-    "steps": 1,
-    "shown": 1,
+    "steps": 2,
+    "shown": 2,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -461,8 +430,8 @@
     "symbol": "ATGL",
     "read": true,
     "legs": 4,
-    "steps": 17,
-    "shown": 7,
+    "steps": 18,
+    "shown": 8,
     "exchange_rows": 0,
     "documents_say": 74.8,
     "register_says": null,
@@ -496,9 +465,9 @@
    {
     "symbol": "CGPOWER",
     "read": true,
-    "legs": 1,
-    "steps": 2,
-    "shown": 2,
+    "legs": 2,
+    "steps": 3,
+    "shown": 3,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -509,16 +478,28 @@
     "symbol": "COFORGE",
     "read": true,
     "legs": 5,
-    "steps": 51,
-    "shown": 28,
+    "steps": 54,
+    "shown": 33,
     "exchange_rows": 0,
-    "documents_say": 70.05,
+    "documents_say": null,
     "register_says": null,
     "gap": null,
     "reviewed": ""
    },
    {
     "symbol": "ELGIEQUIP",
+    "read": true,
+    "legs": 1,
+    "steps": 2,
+    "shown": 2,
+    "exchange_rows": 0,
+    "documents_say": null,
+    "register_says": null,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EMBDL",
     "read": true,
     "legs": 1,
     "steps": 2,
@@ -556,9 +537,9 @@
    {
     "symbol": "HCG",
     "read": true,
-    "legs": 6,
-    "steps": 30,
-    "shown": 8,
+    "legs": 5,
+    "steps": 26,
+    "shown": 13,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -570,7 +551,7 @@
     "read": true,
     "legs": 1,
     "steps": 2,
-    "shown": 2,
+    "shown": 1,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -593,10 +574,10 @@
     "symbol": "KPITTECH",
     "read": true,
     "legs": 3,
-    "steps": 11,
+    "steps": 12,
     "shown": 7,
     "exchange_rows": 0,
-    "documents_say": 38.6,
+    "documents_say": null,
     "register_says": null,
     "gap": null,
     "reviewed": ""
@@ -607,18 +588,6 @@
     "legs": 1,
     "steps": 5,
     "shown": 5,
-    "exchange_rows": 0,
-    "documents_say": null,
-    "register_says": null,
-    "gap": null,
-    "reviewed": ""
-   },
-   {
-    "symbol": "MRF",
-    "read": true,
-    "legs": 1,
-    "steps": 1,
-    "shown": 1,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -641,8 +610,8 @@
     "symbol": "POWERINDIA",
     "read": true,
     "legs": 4,
-    "steps": 26,
-    "shown": 9,
+    "steps": 29,
+    "shown": 8,
     "exchange_rows": 0,
     "documents_say": 75.0,
     "register_says": null,
@@ -664,11 +633,11 @@
    {
     "symbol": "VIYASH",
     "read": true,
-    "legs": 9,
-    "steps": 30,
-    "shown": 13,
+    "legs": 8,
+    "steps": 25,
+    "shown": 10,
     "exchange_rows": 0,
-    "documents_say": 56.15,
+    "documents_say": null,
     "register_says": null,
     "gap": null,
     "reviewed": ""
@@ -689,8 +658,8 @@
     "symbol": "WELENT",
     "read": true,
     "legs": 1,
-    "steps": 5,
-    "shown": 5,
+    "steps": 6,
+    "shown": 6,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -714,8 +683,8 @@
  "E10": {
   "price_files_to": "2026-12-01",
   "sessions": 5,
-  "reported_companies": 26,
-  "reported_trading": 26,
+  "reported_companies": 24,
+  "reported_trading": 24,
   "reported_not_trading": [],
   "listing_unknown": 0,
   "left_out": [],
@@ -751,14 +720,18 @@
   "unreviewed": []
  },
  "E11": {
-  "changes": 26,
-  "both_sides_stated": 12,
+  "changes": 24,
+  "both_sides_stated": 6,
   "not_stated": [
    "AARTIIND",
    "ALOKINDS",
    "ARE&M",
    "CEATLTD",
    "CGPOWER",
+   "COFORGE",
+   "ELGIEQUIP",
+   "EMBDL",
+   "EPL",
    "GESHIP",
    "HCG",
    "HEGAM",
@@ -770,7 +743,7 @@
    "YESBANK"
   ],
   "figure_not_in_record": [],
-  "route_stated": 26,
+  "route_stated": 24,
   "no_route": [],
   "agree_with_register": 0,
   "differ_from_register": [],
@@ -783,23 +756,7 @@
     "status": "in progress",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
-    "register": null,
-    "register_date": "",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
-    "symbol": "ALKEM",
-    "status": "completed",
-    "outgoing": "n/a",
-    "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -821,7 +778,7 @@
     "register_date": "",
     "gap": null,
     "in_record": null,
-    "routes": "Insolvency resolution",
+    "routes": "Insolvency resolution + Preferential issue + Other",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -831,23 +788,7 @@
     "status": "completed",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
-    "register": null,
-    "register_date": "",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
-    "symbol": "ARVIND",
-    "status": "in progress",
-    "outgoing": "n/a",
-    "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -860,7 +801,7 @@
    },
    {
     "symbol": "ATGL",
-    "status": "in progress",
+    "status": "completed",
     "outgoing": "n/a",
     "incoming": 37.4,
     "staying": 37.4,
@@ -908,16 +849,16 @@
    },
    {
     "symbol": "CGPOWER",
-    "status": "in progress",
+    "status": "completed",
     "outgoing": null,
-    "incoming": "n/a",
+    "incoming": 51.9,
     "staying": "n/a",
-    "new_promoter_group": null,
+    "new_promoter_group": 51.9,
     "register": null,
     "register_date": "",
     "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
+    "in_record": true,
+    "routes": "Preferential issue",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -925,14 +866,14 @@
    {
     "symbol": "COFORGE",
     "status": "completed",
-    "outgoing": 0.0,
+    "outgoing": null,
     "incoming": "n/a",
     "staying": 70.05,
     "new_promoter_group": 70.05,
     "register": null,
     "register_date": "",
     "gap": null,
-    "in_record": true,
+    "in_record": null,
     "routes": "Reclassification",
     "says_open_offer": false,
     "open_offer_filing": true,
@@ -941,9 +882,9 @@
    {
     "symbol": "ELGIEQUIP",
     "status": "in progress",
-    "outgoing": "n/a",
+    "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -955,11 +896,27 @@
     "reviewed": ""
    },
    {
+    "symbol": "EMBDL",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": null,
+    "staying": null,
+    "new_promoter_group": null,
+    "register": null,
+    "register_date": "",
+    "gap": null,
+    "in_record": null,
+    "routes": "Merger / scheme",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
     "symbol": "EPL",
     "status": "completed",
-    "outgoing": "n/a",
+    "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1007,7 +964,7 @@
     "status": "in progress",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1067,28 +1024,12 @@
     "reviewed": ""
    },
    {
-    "symbol": "MRF",
-    "status": "in progress",
-    "outgoing": "n/a",
-    "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
-    "register": null,
-    "register_date": "",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
     "symbol": "NAM-INDIA",
     "status": "in progress",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": 53.46,
-    "new_promoter_group": 53.46,
+    "staying": null,
+    "new_promoter_group": null,
     "register": null,
     "register_date": "",
     "gap": null,
@@ -1132,7 +1073,7 @@
    },
    {
     "symbol": "VIYASH",
-    "status": "in progress",
+    "status": "completed",
     "outgoing": null,
     "incoming": 74.0,
     "staying": "n/a",
@@ -1151,7 +1092,7 @@
     "status": "completed",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1167,7 +1108,7 @@
     "status": "completed",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1202,6 +1143,9 @@
    "CEATLTD",
    "CGPOWER",
    "COFORGE",
+   "ELGIEQUIP",
+   "EMBDL",
+   "EPL",
    "GESHIP",
    "HCG",
    "HEGAM",
@@ -1214,8 +1158,8 @@
   ]
  },
  "E12": {
-  "timeline_rows": 224,
-  "priced": 219,
+  "timeline_rows": 229,
+  "priced": 224,
   "future_dates": 0,
   "no_price": 5,
   "compared": 0,
@@ -1226,13 +1170,11 @@
   "actions_borne_out": 6,
   "actions_not_borne_out": [],
   "returns": {
-   "changes": 26,
-   "with_both_prices": 26,
-   "with_cagr": 26
+   "changes": 24,
+   "with_both_prices": 24,
+   "with_cagr": 24
   },
   "unreviewed": []
  },
- "hard_failures": [
-  "E8: only 88.5% of reported changes verified"
- ]
+ "hard_failures": []
 }

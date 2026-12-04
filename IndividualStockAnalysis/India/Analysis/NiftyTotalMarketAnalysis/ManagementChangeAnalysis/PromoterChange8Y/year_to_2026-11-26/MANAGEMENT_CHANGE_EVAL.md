@@ -15,7 +15,7 @@
 | E9 Ownership timelines vs NSE's register | 23 of 24 read step by step; 23 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 20, differs at 0 |
 | E10 Listed and trading | 24 of 24 reported companies traded on NSE in the 5 sessions to 2026-12-01; 0 left out of the report as not listed; 1 companies with an ownership change have a filing that speaks of delisting (0 not yet reviewed) |
 | E11 Final holdings and the route of acquisition | 23 of 24 ownership changes state the final holding of every side; 24 state the route; the new promoter group agrees with NSE's register (within two points) at 16, differs at 0; a route of 'open offer' and an open-offer filing disagree at 3; 0 companies not yet reviewed |
-| E12 Share prices beside the timelines | 440 of 450 dated steps carry a price (10 are dates after the last price file, 0 others have none); 244 session closes compared with a second source (_all_daily_long.csv): 244 agree within 1%, 0 differ; 1 of 1 splits and bonuses borne out by the price on the ex-date; 24 of 24 changes have the announcement and present price (0 companies not yet reviewed) |
+| E12 Share prices beside the timelines | 437 of 447 dated steps carry a price (10 are dates after the last price file, 0 others have none); 243 session closes compared with a second source (_all_daily_long.csv): 243 agree within 1%, 0 differ; 1 of 1 splits and bonuses borne out by the price on the ex-date; 24 of 24 changes have the announcement and present price (0 companies not yet reviewed) |
 
 **Hard failures:** none.
 
@@ -60,7 +60,7 @@
 |---|---|---:|---|---|---|---|
 | **RBLBANK** | 0.0% (2025-09-30) → 59.88% (2026-09-30) | +59.88 | above 50%, above 25%, from nil | change_of_control | RBL Bank had no promoter and was widely held. On 18 June 2026 it allotted 929,134,820 new shares at ₹280 to Emirates NBD Bank, giving it 60% and control. Emirates NBD be… | — |
 | **SAMMAANCAP** | 0.0% (2025-09-30) → 33.32% (2026-10-30) | +33.32 | above 25%, from nil | change_of_control | Sammaan Capital had no promoter. Abu Dhabi's International Holding Company (IHC), through Avenir Investment RSC Ltd, subscribed to a preferential issue of shares and war… | — |
-| **RBA** | 11.27% (2025-09-30) → 41.73% (2026-09-30) | +30.46 | above 25% | change_of_control | Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia through Lenexis Foodworks. It subscribed to new shares, bought the whole Everstone-backe… | — |
+| **RBA** | 11.27% (2025-09-30) → 41.73% (2026-09-30) | +30.46 | above 25% | change_of_control | Inspira Global, the Agrawal family group, took control of Restaurant Brands Asia on 7 July 2026 through a preferential issue, a mandatory open offer and the purchase of… | — |
 | **EPL** | 26.4% (2025-09-30) → 0.0% (2026-09-30) | -26.40 | below 25%, to nil | promoter_exit | Epsilon Bidco Pte. Ltd., the sole promoter (a Blackstone vehicle), sold its entire 26.37% stake through on-market trades on 1 September 2026. No new promoter arrived. It… | — |
 | **THYROCARE** | 71.06% (2025-09-30) → 51.02% (2026-09-30) | -20.04 | — | stake_change_no_control_change | Promoter Docon Technologies sold about 9.9% in August 2026, taking the promoter holding from 60.92% to 51.02%. Docon was then amalgamated into its group company API Hold… | — |
 | **SAGILITY** | 67.38% (2025-09-30) → 50.95% (2026-09-30) | -16.43 | — | stake_change_no_control_change | Promoter Sagility B.V. sold 11.96% of the capital in the open market, disclosed on 19 November 2026, cutting its holding from 50.95% to 38.99%. It remains the promoter.… | — |
@@ -74,7 +74,7 @@
 | **WHIRLPOOL** | 51.0% (2025-09-30) → 39.76% (2026-09-30) | -11.24 | below 50% | stake_change_no_control_change | Promoter Whirlpool Mauritius Limited sold 11.24% of the capital in the open market, cutting the promoter holding from 51.0% to 39.76%. It remains the promoter, and no ne… | — |
 | **AADHARHFC** | 75.32% (2025-09-30) → 64.51% (2026-09-30) | -10.81 | — | same_owner_different_vehicle | Blackstone moved its controlling stake in Aadhar Housing Finance from its older funds' vehicle, BCP Topco VII, to a newer funds' vehicle, BCP Asia II Holdco VII. The old… | — |
 | **DIACABS** | 84.02% (2025-09-30) → 74.03% (2026-09-30) | -9.99 | — | dilution_only | The promoter holding fell from 84.02% to 74.03% because the company issued new shares to institutional buyers in a Qualified Institutions Placement raising Rs.1,613.97 c… | — |
-| **BIOCON** | 54.45% (2025-09-30) → 44.68% (2026-09-30) | -9.77 | below 50% | dilution_only | The promoter group's holding fell from 54.45% to 44.68% because the company issued new shares, including a preferential allotment of 6.88% to Mylan Inc in January 2026 a… | — |
+| **BIOCON** | 54.45% (2025-09-30) → 44.68% (2026-09-30) | -9.77 | below 50% | dilution_only | Biocon issued 17,12,79,553 new shares to Mylan, Serum Institute Life Sciences, Tata Capital Growth Fund II and Activ Pine, all non-promoters, as payment for Biocon Biolo… | — |
 | **JSWINFRA** | 83.62% (2025-09-30) → 73.93% (2026-09-30) | -9.69 | — | stake_change_no_control_change | In June 2026 the company ran a qualified institutions placement combining a fresh issue with an offer for sale by the promoter, Sajjan Jindal Family Trust, to meet the m… | — |
 | **MPHASIS** | 40.1% (2025-09-30) → 30.53% (2026-09-30) | -9.57 | — | stake_change_no_control_change | The promoter holding fell from 40.1% at 30 September 2025 to 30.59% at 31 December 2025, a reduction of about 9.5% of the capital. BCP Topco IX Pte. Ltd. remains the pro… | — |
 | **PRIVISCL** | 69.89% (2025-09-30) → 60.6% (2026-09-30) | -9.29 | — | stake_change_no_control_change | Promoter entity Vivira Investment & Trading Private Limited sold 9.29% of the capital in the open market, disclosed on 2026-01-02. The promoter group holding fell from 6… | — |
@@ -84,7 +84,7 @@
 | **JSWDULUX** | 69.76% (2025-09-30) → 61.2% (2026-09-30) | -8.56 | — | change_of_control | JSW Paints bought 60.76% from the Akzo Nobel entities under a share purchase agreement and 0.44% in the open offer, becoming sole promoter with 61.2% on 10 December 2025… | — |
 | **ELECTCAST** | 46.21% (2025-09-30) → 54.53% (2026-09-30) | +8.32 | above 50% | stake_change_no_control_change | The existing promoter group raised its holding from 46.21% to 54.53% by buying shares on the open market. Electrosteel Thermal Coal Limited bought 3.32% in March 2026 an… | — |
 | **CENTRALBK** | 89.27% (2025-09-30) → 81.19% (2026-09-30) | -8.08 | — | stake_change_no_control_change | The Government of India, the promoter, sold 8.08% of the bank's capital, taking its holding from 89.27% to 81.19%. It remains the promoter and majority owner. LIC, not a… | — |
-| **TEGA** | 74.8% (2025-09-30) → 67.08% (2026-10-15) | -7.72 | — | within_promoter_family | Promoter Manish Mohanka gifted 9.69% of Tega Industries to MM Business Trust, a promoter-group trust whose trustee is Mehul Mohanka, on 23 March 2026. The Mohanka family… | — |
+| **TEGA** | 74.8% (2025-09-30) → 67.08% (2026-10-15) | -7.72 | — | within_promoter_family | Manish Mohanka gifted 9.69% of Tega to MM Business Trust, a promoter-group trust whose trustee is Mehul Mohanka, on 23 March 2026 under a SEBI exemption. Earlier, a pref… | — |
 | **TORNTPHARM** | 68.31% (2025-09-30) → 60.78% (2026-09-30) | -7.53 | — | dilution_only | The promoter-group holding fell from 68.31% to 60.78% in a shareholding pattern dated 2026-07-20 and stayed there. The filings do not explain it; an off-quarter pattern… | — |
 | **VIPIND** | 49.73% (2025-09-30) → 42.35% (2026-09-30) | -7.38 | — | new_co_promoter | Multiples Private Equity took control of VIP Industries from the Dilip Piramal family under a July 2025 share purchase agreement. In December 2025 the Piramal entities s… | — |
 | **AWL** | 63.94% (2025-09-30) → 56.94% (2026-09-30) | -7.00 | — | promoter_exit | The Adani Group left AWL. Adani Commodities LLP sold 13% to co-promoter Lence (Wilmar) off-market on 19 November 2025 and its last 7% in a bulk deal on 21 November 2025.… | — |
@@ -101,10 +101,10 @@
 | **MAHABANK** | 79.6% (2025-09-30) → 73.6% (2026-09-30) | -6.00 | — | stake_change_no_control_change | The Government of India, the promoter of Bank of Maharashtra, sold 6% of the capital in December 2025. Its holding fell from 79.6% to 73.6%. It remains the promoter and… | — |
 | **YATHARTH** | 61.64% (2025-09-30) → 55.8% (2026-09-30) | -5.84 | — | stake_change_no_control_change | Promoter Dr. Neena Tyagi sold 5.85% of the capital on the open market on 8 December 2025, keeping 0.62%. Promoter-group holding fell from 61.64% to 55.8% and has been un… | — |
 | **PREMIERENE** | 63.94% (2025-09-30) → 58.49% (2026-09-30) | -5.45 | — | stake_change_no_control_change | Promoter Surenderpal Singh Saluja sold 5.33% of the capital in the open market, disclosed on 29 May 2026. The promoter group's holding fell from 63.94% to 58.61%, then t… | — |
-| **RELIGARE** | 25.83% (2025-09-30) → 31.26% (2026-09-30) | +5.43 | — | stake_change_no_control_change | The Burman family, already promoters of Religare since February 2025, raised their holding from 25.83% to 31.26% by converting preferential warrants at Rs. 235 and buyin… | — |
+| **RELIGARE** | 25.83% (2025-09-30) → 31.26% (2026-09-30) | +5.43 | — | stake_change_no_control_change | The Burman family, promoters of Religare since February 2025, raised their holding from 25.83% to 31.26%. They converted preferential warrants at ₹235 in December 2025 a… | — |
 | **HOMEFIRST** | 12.39% (2025-09-30) → 6.97% (2026-09-30) | -5.42 | — | stake_change_no_control_change | The two promoters, True North Fund V LLP and Aether (Mauritius) Ltd, sold 2.71% and 2.63% of the capital on the open market in March 2026. Both remain promoters. Promote… | — |
 | **CPPLUS** | 77.12% (2025-09-30) → 71.8% (2026-09-30) | -5.32 | — | stake_change_no_control_change | Khemka family promoters sold up to 2% in the open market to meet minimum public shareholding. Aditya Khemka moved 13.62% to his family trust and relatives by inter-se tr… | — |
-| **IIFLCAPS** | 30.98% (2025-09-30) → 25.8% (2026-11-04) | -5.18 | — | new_co_promoter | Fairfax, already a 27.18% public shareholder through FIH Mauritius Investments, took control through a ₹350 preferential issue, an open offer and a purchase from the pro… | — |
+| **IIFLCAPS** | 30.98% (2025-09-30) → 25.8% (2026-11-04) | -5.18 | — | new_co_promoter | Fairfax, already a large public shareholder, subscribed to a ₹2,000 crore preferential issue at ₹350, made a 26% open offer and agreed to buy shares from the existing pr… | — |
 | **JAMNAAUTO** | 49.94% (2025-09-30) → 44.81% (2026-09-30) | -5.13 | — | stake_change_no_control_change | Two Jauhar family promoters, Pradeep Singh Jauhar and Ranadeep Singh Jauhar, each sold 2.49% of the capital in September 2026. Promoter-group holding fell from 49.84% to… | Read 2026-12-03 (year to 2022-11-27): the Jauhar family held about 50% throughout; a gift inside the family and a pending transmission. |
 | **KRN** | 70.79% (2025-09-30) → 65.69% (2026-09-30) | -5.10 | — | stake_change_no_control_change | The promoters said on 26 May 2026 they may sell up to 10,00,000 shares after a QIP. The QIP of 33,01,886 new shares cut the promoter holding from 70.79% to 67.22%, and i… | — |
 | **SHRIRAMFIN** | 25.39% (2025-09-30) → 20.3% (2026-09-30) | -5.09 | below 25% | dilution_only | Shriram Finance issued new shares to MUFG Bank by preferential allotment on 8 April 2026, giving MUFG 20.02% as a non-promoter. The Shriram promoters sold nothing and st… | — |
@@ -344,13 +344,13 @@ The reading is shown the register's quarter-end figures, so agreement here confi
 | **CASTROLIND** | 2 | 21 | 10 | 3 | 51% | 51% | 0.0 | — |
 | **EDELWEISS** | 2 | 5 | 3 | 9 | — | 31.54% | — | — |
 | **EPL** | 2 | 4 | 3 | 7 | 0% | 0% | 0.0 | — |
-| **IIFLCAPS** | 3 | 22 | 10 | 7 | 25.8% | 25.8% | 0.0 | — |
+| **IIFLCAPS** | 4 | 20 | 12 | 7 | 25.8% | 25.8% | 0.0 | — |
 | **INDIASHLTR** | 2 | 12 | 6 | 5 | 45.91% | 45.91% | 0.0 | — |
 | **JPPOWER** | 2 | 6 | 5 | 2 | — | 24% | — | — |
 | **JSWDULUX** | 5 | 28 | 12 | 2 | 61.2% | 61.2% | 0.0 | — |
 | **KPITTECH** | 1 | 7 | 6 | 3 | 38.6% | 38.6% | 0.0 | — |
 | **MANAPPURAM** | 3 | 30 | 6 | 3 | 41.66% | 41.66% | 0.0 | — |
-| **RBA** | 5 | 28 | 8 | 4 | 41.73% | 41.73% | 0.0 | — |
+| **RBA** | 5 | 27 | 12 | 4 | 41.73% | 41.73% | 0.0 | — |
 | **RBLBANK** | 3 | 29 | 12 | 5 | 59.88% | 59.88% | 0.0 | — |
 | **RKFORGE** | 3 | 13 | 9 | 8 | 39.82% | 40.93% | 1.11 | — |
 | **SAMMAANCAP** | 4 | 31 | 13 | 5 | 33.32% | 33.32% | 0.0 | — |

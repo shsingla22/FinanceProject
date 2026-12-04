@@ -7,11 +7,11 @@
   "part": "ownership",
   "filings_read": 10147,
   "judged_seat": 0,
-  "judged_own": 151,
+  "judged_own": 152,
   "judge": "claude-fable-5-2 read each candidate company's complete documents",
   "counts": {
    "chiefs_analysed": 0,
-   "stake_change_no_control_change": 56,
+   "stake_change_no_control_change": 57,
    "change_of_control": 6,
    "ownership_changing": 27,
    "within_promoter_family": 9,
@@ -330,7 +330,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -414,7 +416,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -449,7 +453,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -577,7 +583,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -748,7 +756,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -1011,7 +1021,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -1269,7 +1281,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -1353,7 +1367,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -1388,7 +1404,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -1567,7 +1585,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -1732,7 +1752,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -1945,7 +1967,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -2102,7 +2126,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -2186,7 +2212,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -2270,7 +2298,9 @@
       "512 Equity Shares, 416 Equity Shares and 192 Equity Shares each are held by Mr. Parag Yashwant Joglekar, Mr. Balasubramanian Athmanathan and Ms. Pinky Mehta, respectively, as nominees of Aditya Birla Capital Limited (ABCL)."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -3272,7 +3302,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -3494,7 +3526,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -3742,7 +3776,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -3919,7 +3955,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -4069,7 +4107,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -4455,7 +4495,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -5064,7 +5106,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -5800,7 +5844,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -6521,7 +6567,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -7046,7 +7094,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -8106,7 +8156,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -8499,7 +8551,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -8534,7 +8588,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -8569,7 +8625,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -8708,7 +8766,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -8861,7 +8921,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -8984,7 +9046,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -9019,7 +9083,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -9120,7 +9186,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -9228,7 +9296,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -9263,7 +9333,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -9531,7 +9603,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -9873,7 +9947,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -10050,7 +10126,9 @@
       "1000 Shares held by one of the Independent Director are shown under Public Shareholding - Non-institution - Any other - Director"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -10928,7 +11006,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -11012,7 +11092,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -11096,7 +11178,9 @@
       "Note 1:In accordance with the Resolution Plan approved by the National Company Law Tribunal, Ahmedabad Bench (Approved Resolution Plan), Reliance Industries Limited (RIL) along with JM Financial Asset Reconstruction Company Limited acting in its capacity as a Trustee of JMFARC- March 2018 Trust- (JMFARC) have acquired joint control of the Company with effect from September 14, 2020.As a part of the Approved Resolution Plan, the Company had on February 28, 2020, allotted on preferential basis to RIL 83,33,33,333 equity shares of Re.1/- each at a premium of Rs.2/- per equity share for cash for a total consideration of Rs.250 crore and 250,00,00,000 - 9% Optionally Convertible Preference Shares"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -11370,7 +11454,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -12308,7 +12394,9 @@
       "Inadvertently, Independent Directors holding data have been selected in the wrong tab. The same has been rectified now."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -12559,7 +12647,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -12780,7 +12870,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -13372,7 +13464,9 @@
       "1) One of the promoter Group Member Angel Insurance Brokers and Advisors Private Limited having PAN AAGCA5490F holding NIL shares received approval for striking off from register of Companies on 04th August 2023 from Registrar of Companies Mumbai and hence the same is not included in list of promoter group member in the shareholding pattern.2) The Company had alloted 24345 shares on September 22, 2023 pursunt to exercise of ESOP, however the trading approval for the same was received on october 03, 2023 and hence the same are reported under physical category.Request you to please take note of the same"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -13829,7 +13923,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -13943,7 +14039,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -14179,7 +14277,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -14601,7 +14701,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -14857,7 +14959,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -15063,7 +15167,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -15398,7 +15504,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -15641,7 +15749,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -15857,7 +15967,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16025,7 +16137,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16109,7 +16223,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16193,7 +16309,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16277,7 +16395,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16435,7 +16555,9 @@
       "Mr. Anil Monga and Ms. Anjali Dhar have received 80,000 shares each through transmission by Mr. K. L. Monga and Ms. Chand Rani Monga."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16867,7 +16989,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -16984,7 +17108,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -17068,7 +17194,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -17610,7 +17738,9 @@
       "1. Five individuals viz. Mr. Anay Rupen Choksi, Ms. Nysha Rupen Choksi, Ms. Ishwara Hasit Dani, Mr. Hrishav Varun Vakil and Ms. Nyra Varun Vakil, being part of Promoter(s) & Promoter(s) Group of the Company and acting together are SBOs based on the disclosures received from them and in terms of the Companies (Significant Beneficial Owners) Rules, 2018. However, they have not been considered as SBOs for the purpose of disclosure in eForm BEN 2 as they are minors and the form does not allow inclusion of their names. Accordingly, in the same lines they have even not been included here. 2. During submission of the shareholding pattern for the quarter ended 30th June, 2023, the Company had remove"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -17669,7 +17799,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -18118,7 +18250,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -18567,7 +18701,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -18803,7 +18939,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -18887,7 +19025,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -18922,7 +19062,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -18957,7 +19099,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -19041,7 +19185,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -19155,7 +19301,9 @@
       "In the 'Statement showing foreign ownership limits utlized percentage', sum of Foreign Portfolio Investors, Foreign Institutional Investor and Non-Resident Indian (Repat) is disclosed. Non-Resident Indian (Non-repatriable) shareholding of 0.34% being considered as domestic shareholding, is not included in the above mentioned foreign shareholding."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -19397,7 +19545,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -19643,7 +19793,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -19746,7 +19898,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -19984,7 +20138,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20062,7 +20218,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20097,7 +20255,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20181,7 +20341,9 @@
       "Mr. Gautam Shantilal Adani, Mr. Rajesh Shantilal Adani and Mr. Vinod Shantilal Adani are the trustees of S.B. Adani Family Trust which holds more than 10% in Adani Enterprises Limited (AEL). AEL holds 99.99% in Adani Commodities LLP, which is one of the promoters of the Company holding 43.97% stake in the Company. In terms of significant beneficial interests received by the Company from respective promoter companies, Mr. Gautam Shantilal Adani, Mr. Rajesh Shantilal Adani and Mr. Vinod Shantilal Adani are identified as significant beneficial owners and indirectly collectively hold 43.97% stake in the Company. In SBO, as there is option to mention PAN of one SBO, hence we have mentioned PAN of"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20439,7 +20601,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20540,7 +20704,9 @@
       "Note on SBO- AXISCADES is not a reporting listed entity since it is exempted under Companies (Significant Beneficial Owners) Rules, 2018 and the reporting Holding company is Jupiter Capital Pvt. Ltd. (Promoter)."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20575,7 +20741,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20716,7 +20884,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -20866,7 +21036,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21028,7 +21200,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21063,7 +21237,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21172,7 +21348,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21337,7 +21515,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21429,7 +21609,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21521,7 +21703,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -21730,7 +21914,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -22080,7 +22266,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -22164,7 +22352,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -22262,7 +22452,9 @@
       "As on September 30, 2023, Financial Inclusion Trust (FIT) holds 42.45% of the equity share capital of Quadra Medical Services Private Limited. Accordingly, Quadra Medical Services Private Limited and its wholly-owned subsidiaries, viz., Quadra Hospital and Medical Services Private Limited, Gamma Spect - Imaging & Diagnostic Centre Private Limited, and Quadramedical Research & Foundation Private Limited are shown as Promoter Group of the Bank. However, they are not holding any equity shares in the Bank."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -22419,7 +22611,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -22594,7 +22788,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -22823,7 +23019,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -22893,7 +23091,9 @@
     ],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23090,7 +23290,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23269,7 +23471,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23353,7 +23557,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23437,7 +23643,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23573,7 +23781,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23608,7 +23818,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23717,7 +23929,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23801,7 +24015,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -23910,7 +24126,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24049,7 +24267,9 @@
       "Disclosure of Notes on shareholding pattern: 1.Bharti Telecom Limited is promoter of Bharti Airtel Limited. 2. Pastel Limited is a member of Promoter Group of Bharti Airtel Limited in accordance with Regulation 2(1)(t) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 read with Regulation 2(1)(pp) of the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018 and is neither Promoter nor a person acting in concert with Promoter, Bharti Telecom Limited, under Regulation 2(1)(q) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011. 3. Indian Continent Investment Limited is person acting in concert with Bharti Telecom Limited"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24084,7 +24304,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24168,7 +24390,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24296,7 +24520,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24460,7 +24686,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24554,7 +24782,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24589,7 +24819,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -24772,7 +25004,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -25179,7 +25413,9 @@
       "Please note that in category non-institutions under any other (Specify), we have mentioned 38 shareholders as Bodies Corporate LLP under others."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -25260,7 +25496,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -25466,7 +25704,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -25623,7 +25863,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -25727,7 +25969,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -25821,7 +26065,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -25905,7 +26151,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -25989,7 +26237,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -26120,7 +26370,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -26269,7 +26521,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -26629,7 +26883,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -26752,7 +27008,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -26902,7 +27160,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -27139,7 +27399,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27317,7 +27579,9 @@
       "Annexure- B, the Board approved limits for foreign ownership limits are 100% (sectoral cap) and 10% (NRI) for the Company."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27352,7 +27616,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27387,7 +27653,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27500,7 +27768,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27641,7 +27911,9 @@
       "1. TIVOLT Electric Vehicles Private Limited - AAKCT2994H added in the Promoter Group with effect from 25th July 2023. 2. Jayem Automotives Private Limited - AAACJ8290J added in the Promoter Group with effect from 23rd August 2023 3. Name change of Lotus Surgicals Private Limited to TI Medical Private Limited with effect from 15th September 2023. 4. Rhodius Schleifwerkzeuge Verwaltungsgesellschaft mbH (RSV), Germany merged with Rhodius Abrasives GmbH with effect from 25th August 2023. 5. Payswiff Solutions Private Limited (AAHCP3442M) and Payswiff Services Private Limited (AAHCP4010F) merged with Payswiff Technologies Private Limited w.e.f. 15-Sep-2023"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27725,7 +27997,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -27809,7 +28083,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -28143,7 +28419,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -28599,7 +28877,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -28769,7 +29049,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -29239,7 +29521,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -29342,7 +29626,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -29454,7 +29740,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -29538,7 +29826,9 @@
       "FPI in nationalised banks are subject to overall statutory limit of 20% as provided under Section 3 (2D) of the Banking Companies (Acquisition & Transfer of undertaking) Acts, 1970."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -29647,7 +29937,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -29745,7 +30037,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -29893,7 +30187,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -30216,7 +30512,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -30434,7 +30732,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -30543,7 +30843,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -30742,7 +31044,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -30826,7 +31130,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -30966,7 +31272,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -31116,7 +31424,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -31291,7 +31601,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -31536,7 +31848,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -32183,7 +32497,9 @@
       "i. 161460683 Equity Shares held by NRI Director and NRI Relative of Director is shown under Foreign Promoter Category.ii. Shareholding of Non promoter Directors and their relatives is shown under Public Shareholding Category iii. Name of following shareholders disclosed separately as they are holding one percentage or more than one percentage of Companya ICICI Prudential Mutual Fundb HDFC Mutual Fundc Kotak Mutual Fundd UTIe SBI Mutual Fund f LICg NPSh Government of singaporeI Government pension fund globaliv. Details of shareholders acting as persons in concert PAC for publica. The list includes names of shareholders and PACb. The list of PAC is as per the information received from the Shar"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -32425,7 +32741,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -32935,7 +33253,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -33406,7 +33726,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -33769,7 +34091,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -34081,7 +34405,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -35056,7 +35382,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -36129,7 +36457,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -36292,7 +36622,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -36376,7 +36708,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -36460,7 +36794,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -36495,7 +36831,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -36530,7 +36868,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -36671,7 +37011,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -36991,7 +37333,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -37418,7 +37762,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -37831,7 +38177,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -37866,7 +38214,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -38250,7 +38600,9 @@
       "Total shareholding of Non-Resident Indian (NRI) category is as follows: No. of Shareholders -5833 No. of Shares - 4992237 No. of Shares in dematerialized form - 4939866 Bifurcation of Non-Resident Indian (NRI) category is as follows: NRI Repatriable No. of Shareholders - 3632 No. of Shares - 2367077 No. of Shares in dematerialized form - 2314706 NRI Non-Repatriable No. of Shareholders - 2201 No. of Shares - 2625160 No. of Shares in dematerialized form - 2625160"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -38883,7 +39235,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -39011,7 +39365,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -39126,7 +39482,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -40136,7 +40494,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -41121,7 +41481,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -41320,7 +41682,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -41448,7 +41812,9 @@
       "1. All the Significant Beneficial Owners (SBOs acting together with each other hold indirectly through fifteen (15) members [company(ies), HUF(s), trust(s)] and together with their direct holding(s) an aggregate of 55.85% of shares / voting rights in Dalmia Bharat Limited (the Company) by virtue of exercise of control pursuant to informal understanding amongst themselves."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -41705,7 +42071,9 @@
       "1. The Company vide circular resolution dated 6th September, 2023 passed by Nomination and Remuneration Committee approved allotment of 30,654 equity shares on exercise of Stock Options by eligible employees under Companys Performance Based Employee Stock Option Plan 2022 (PSOP 2022). The listing and trading approval for 30,654 equity shares issued by Stock exchanges i.e. BSE Limited and National Stock exchange of India Limited on 11th October, 2023. 2. The Company vide circular resolution dated 30th September, 2023 passed by Nomination and Remuneration Committee approved allotment of 24,039 equity shares on exercise of Stock Options by eligible employees under Companys Performance Based Emp"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -42135,7 +42503,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -42233,7 +42603,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -42891,7 +43263,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -43468,7 +43842,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -43562,7 +43938,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -43701,7 +44079,9 @@
       "Consequent to demise of Shri C K Mehta, Promoter of the Company on 3rd July, 2023, 878913 equity shares of the Company held by him were transmitted to his son Shri Deepak C. Mehta's being nominee for the demat account of Shri C K Mehta. Post transmission of shares to Shri Deepak C Mehta, his name has been included in the Promoter Group."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -43831,7 +44211,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -44045,7 +44427,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -44154,7 +44538,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -44218,7 +44604,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -44327,7 +44715,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -44486,7 +44876,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "same_owner_different_vehicle",
@@ -44955,7 +45347,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45072,7 +45466,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45107,7 +45503,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45254,7 +45652,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45373,7 +45773,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45541,7 +45943,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45650,7 +46054,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45734,7 +46140,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -45976,7 +46384,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -46011,7 +46421,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -46122,7 +46534,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -46650,7 +47064,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -46758,7 +47174,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -46850,7 +47268,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -46885,7 +47305,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -47248,7 +47670,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -47595,7 +48019,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -47630,7 +48056,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -47872,7 +48300,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -48208,7 +48638,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -48292,7 +48724,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -48453,7 +48887,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -48488,7 +48924,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -48523,7 +48961,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -48701,7 +49141,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -48987,7 +49429,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -49449,7 +49893,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -49981,7 +50427,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -50261,7 +50709,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50394,7 +50844,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50429,7 +50881,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50557,7 +51011,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50641,7 +51097,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50834,7 +51292,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50869,7 +51329,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -50967,7 +51429,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -51095,7 +51559,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -51193,7 +51659,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -51228,7 +51696,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -51405,7 +51875,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -51988,7 +52460,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -52369,7 +52843,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -52519,7 +52995,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -52757,7 +53235,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -52841,7 +53321,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -52925,7 +53407,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -53034,7 +53518,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -53313,7 +53799,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -53450,7 +53938,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -53787,7 +54277,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -53871,7 +54363,9 @@
       "The NRI Category in the NON-INSTITUTIONS Section includes the following: 1. NRI - 1191 shareholders, holding 664353 shares in aggregate, constituting 0.04% of the Paid up equity share capital 2. NRI(NON REPATRIAT) - 999 shareholders, holding 328244 shares in aggregate , constituting 0.02% of the Paid up equity share capital"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -53955,7 +54449,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -54150,7 +54646,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -54244,7 +54742,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -54353,7 +54853,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -54451,7 +54953,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -54817,7 +55321,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -55422,7 +55928,9 @@
       "Details mentioned in Table III does not include the shares held by Promotor and Promotor Group as it has already been disclosed in Table II of the Shareholding pattern."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -55631,7 +56139,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -55715,7 +56225,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -55824,7 +56336,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -55859,7 +56373,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -56035,7 +56551,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -56157,7 +56675,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -56241,7 +56761,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -56361,7 +56883,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -56737,7 +57261,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -57193,7 +57719,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -57949,7 +58477,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -58383,7 +58913,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -58529,7 +59061,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -58627,7 +59161,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -58711,7 +59247,9 @@
       "Table VI - Statement showing foreign ownership limits: The Approved limit is as per the Sectoral/Statutory Cap prescribed by Government/Statutory Authorities and limits utilized is as per the NSDL - Daily Foreign Investment Limit Monitoring Report for the respective quarters."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -58888,7 +59426,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -59304,7 +59844,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -59416,7 +59958,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -59451,7 +59995,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -59560,7 +60106,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -59644,7 +60192,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -59768,7 +60318,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -59852,7 +60404,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -60330,7 +60884,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -60739,7 +61295,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -60848,7 +61406,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -60932,7 +61492,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -61338,7 +61900,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -61784,7 +62348,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -61876,7 +62442,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -61911,7 +62479,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -62372,7 +62942,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -63200,7 +63772,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -63843,7 +64417,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -64400,7 +64976,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -64509,7 +65087,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -64814,7 +65394,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -65085,7 +65667,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65120,7 +65704,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65208,7 +65794,9 @@
       "# Pursuant to the terms and conditions of various sanction letters and financing documents pertaining to the Facilities availed by the Company, from time to time, certain promoters of the Company have issued Non-Disposal Undertakings (NDUs) in favour of the lenders of the Company and Security Trustee acting for the benefits of the lenders of the Company, with respect to 24,15,48,750 equity shares, being 44.68% of the total Promoters' shareholding and 16.91% of the total paid-up equity shares capital of the Company, pursuant to which they shall not pledge or dilute or dispose-off or create any security interest or charge or encumbrance or transfer such number of shares held by them in the Com"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65300,7 +65888,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65384,7 +65974,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65567,7 +66159,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65676,7 +66270,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -65794,7 +66390,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -66153,7 +66751,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -66437,7 +67037,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -66496,7 +67098,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -66580,7 +67184,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -66753,7 +67359,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -66966,7 +67574,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -67248,7 +67858,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67283,7 +67895,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67367,7 +67981,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67583,7 +68199,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67673,7 +68291,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67758,7 +68378,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67842,7 +68464,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -67984,7 +68608,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -68295,7 +68921,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -68394,7 +69022,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -68529,7 +69159,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -68592,9 +69224,26 @@
     "roster": []
    },
    "own": {
-    "candidate": false,
-    "why": [],
-    "filings": [],
+    "candidate": true,
+    "why": [
+     "a preferential allotment of 293,685,756 shares on 2023-04-27 — about 10.9% of the shares in issue: a possible new controlling holder or co-promoter"
+    ],
+    "filings": [
+     {
+      "date": "2023-04-27",
+      "symbol": "IFCI",
+      "category": "Allotment of Securities",
+      "headline": "IFCI Limited has informed the Exchange regarding allotment of 293685756 securities pursuant to Preferential Issue at its meeting held on April 27, 2023",
+      "attachment": "https://nsearchives.nseindia.in/corporate/IFCI_27042023200810_NSE.pdf",
+      "ann_id": "105480634",
+      "text_path": "/home/user/FinanceProject/IndividualStockAnalysis/India/ManagementChange/NiftyTotalMarket/text/IFCI_105480634.txt",
+      "origin": "store",
+      "flags": [
+       "large_preferential_allotment"
+      ],
+      "hits": []
+     }
+    ],
     "calls": [],
     "shareholding": {
      "series": [
@@ -68681,7 +69330,147 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [
+     {
+      "date": "2023-04-27",
+      "shares": 293685756,
+      "pct": 10.9
+     }
+    ],
+    "archive": []
+   },
+   "own_judge": {
+    "verdict": "stake_change_no_control_change",
+    "stage": "completed",
+    "what_happened": "On 27 April 2023 IFCI allotted 29,36,85,756 new equity shares at ₹13.62 each to its existing promoter, the Government of India, on a preferential basis. The Government's holding rose from 66.35% to 70.32%. No promoter arrived or left.",
+    "leaving": [],
+    "staying": [
+     {
+      "name": "Government of India (Through President of India)",
+      "ultimate_owner": "Government of India",
+      "kind": "government",
+      "stake_before": "66.35%",
+      "stake_after": "70.32%"
+     }
+    ],
+    "arriving": [],
+    "listing_after": "not stated",
+    "listing_note": "not stated",
+    "control_before": "Government of India",
+    "control_after": "Government of India (sole promoter, 70.32%)",
+    "final_holding": {
+     "outgoing": "not applicable",
+     "incoming": "not applicable",
+     "staying": "70.32%",
+     "basis": "After the preferential allotment on 27 April 2023."
+    },
+    "acquired_by": [
+     "preferential issue of new shares"
+    ],
+    "how_acquired": "Nobody arrived and nobody left. The existing promoter, the Government of India, subscribed to 29,36,85,756 new equity shares in a preferential issue at ₹13.62 each, about ₹400 crore in total, raising its holding from 66.35% to 70.32%.",
+    "mode": "preferential issue",
+    "open_offer": {
+     "made": false,
+     "price": "not stated",
+     "size": "not stated",
+     "status": "not stated"
+    },
+    "board_or_management_change_with_it": "not stated",
+    "dates": [
+     {
+      "event": "completion",
+      "date": "2023-04-27"
+     },
+     {
+      "event": "other",
+      "date": "2023-05-02"
+     }
+    ],
+    "announced_on": "2023-04-27",
+    "quote": "Pursuant to the allotment of equity shares to the GOI on preferential basis, the shareholding of GOT has increased from 66.35% to 70.32% of the Total paid-up share capital of the Company.",
+    "status": "cached"
+   },
+   "ownership": {
+    "verdict": "stake_change_no_control_change",
+    "status": "completed",
+    "label": "Large stake change, same controller",
+    "kind": "",
+    "keep": true,
+    "looked_through": "",
+    "what_happened": "On 27 April 2023 IFCI allotted 29,36,85,756 new equity shares at ₹13.62 each to its existing promoter, the Government of India, on a preferential basis. The Government's holding rose from 66.35% to 70.32%. No promoter arrived or left.",
+    "leaving": [],
+    "staying": [
+     {
+      "name": "Government of India (Through President of India)",
+      "ultimate_owner": "Government of India",
+      "kind": "government",
+      "stake_before": "66.35%",
+      "stake_after": "70.32%"
+     }
+    ],
+    "arriving": [],
+    "outgoing_owner": {},
+    "incoming_owner": {},
+    "control_before": "Government of India",
+    "control_after": "Government of India (sole promoter, 70.32%)",
+    "listing_after": "not stated",
+    "listing_note": "",
+    "mode": "preferential issue",
+    "routes": [
+     "preferential issue of new shares"
+    ],
+    "how_acquired": "Nobody arrived and nobody left. The existing promoter, the Government of India, subscribed to 29,36,85,756 new equity shares in a preferential issue at ₹13.62 each, about ₹400 crore in total, raising its holding from 66.35% to 70.32%.",
+    "open_offer": {
+     "made": false,
+     "price": "not stated",
+     "size": "not stated",
+     "status": "not stated"
+    },
+    "control_changes": false,
+    "board_or_management_change_with_it": "",
+    "dates": [
+     {
+      "event": "completion",
+      "date": "2023-04-27"
+     },
+     {
+      "event": "other",
+      "date": "2023-05-02"
+     }
+    ],
+    "announced_on": "2023-04-27",
+    "quote": "Pursuant to the allotment of equity shares to the GOI on preferential basis, the shareholding of GOT has increased from 66.35% to 70.32% of the Total paid-up share capital of the Company.",
+    "final": {
+     "outgoing": {
+      "pct": null,
+      "from": ""
+     },
+     "incoming": {
+      "pct": null,
+      "from": ""
+     },
+     "staying": {
+      "pct": 70.32,
+      "from": "stated"
+     },
+     "basis": "After the preferential allotment on 27 April 2023."
+    },
+    "leaving_pct": null,
+    "small_exit": false,
+    "checks": {
+     "names_in_record": true,
+     "quote_in_documents": true,
+     "final_holdings_in_record": null
+    },
+    "verified": true,
+    "moved_pct": 3.97,
+    "incoming_record": {
+     "available": false
+    },
+    "outgoing_record": {
+     "available": false
+    }
    },
    "listing": {
     "known": true,
@@ -68693,6 +69482,121 @@
     "series": "EQ",
     "days_traded": 5
    },
+   "financials": {
+    "available": true,
+    "years": [
+     "Mar 2024",
+     "Mar 2025",
+     "Mar 2026"
+    ],
+    "rows": [
+     {
+      "metric": "Revenue (₹ cr)",
+      "values": [
+       1988.0,
+       1879.0,
+       2069.0
+      ]
+     },
+     {
+      "metric": "Revenue growth (%)",
+      "values": [
+       17.0,
+       -5.5,
+       10.1
+      ]
+     },
+     {
+      "metric": "Financing profit (₹ cr)",
+      "values": [
+       702.0,
+       650.0,
+       555.0
+      ]
+     },
+     {
+      "metric": "Financing profit margin (%)",
+      "values": [
+       35.3,
+       34.6,
+       26.8
+      ]
+     },
+     {
+      "metric": "PAT (₹ cr)",
+      "values": [
+       241.0,
+       349.0,
+       435.0
+      ]
+     },
+     {
+      "metric": "PAT growth (%)",
+      "values": [
+       300.8,
+       44.8,
+       24.6
+      ]
+     },
+     {
+      "metric": "PAT margin (%)",
+      "values": [
+       12.1,
+       18.6,
+       21.0
+      ]
+     },
+     {
+      "metric": "EPS (₹)",
+      "values": [
+       0.47,
+       0.63,
+       0.67
+      ]
+     },
+     {
+      "metric": "Cash from operations (₹ cr)",
+      "values": [
+       12.0,
+       -984.0,
+       280.0
+      ]
+     },
+     {
+      "metric": "Free cash flow (₹ cr)",
+      "values": [
+       -24.0,
+       -1011.0,
+       313.0
+      ]
+     },
+     {
+      "metric": "ROE (%)",
+      "values": [
+       5.3,
+       4.0,
+       4.9
+      ]
+     }
+    ],
+    "lender": true,
+    "source": "ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/IFCI.csv (consolidated, screener.in); growth, margins and ratios computed here"
+   },
+   "first_announced": "2023-04-27",
+   "price": {
+    "available": true,
+    "before": [
+     "2023-04-26",
+     11.0
+    ],
+    "latest": [
+     "2023-11-24",
+     24.45
+    ],
+    "change_pct": 122.3,
+    "index_change_pct": 17.7
+   },
+   "call_exchanges": [],
    "left_out": "",
    "has_change": false
   },
@@ -68716,7 +69620,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -68808,7 +69714,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -68934,7 +69842,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -69048,7 +69958,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -69083,7 +69995,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -69656,7 +70570,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -69691,7 +70607,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -69820,7 +70738,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -69937,7 +70857,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -70021,7 +70943,9 @@
       "1. Voting rights of 3,67,836 Equity Shares of Rs.10/- each lying in the name of IEPF Authority, shall remain frozen in terms of Rule 6 of Investor Education & Protection Fund (Account, Audit, Transfer and Refund) Rules, 2016 as amended. 2(a). Details for SBO are disclosed as per Form BEN1 received under the Companies (Significant Beneficial Owners) Rules, 2018. 2(b). Date of 8 February 2019 is the date on which the Companies (Significant Beneficial Owners) Amendment Rules, 2019 came into effect. 2(c). Individually, the shareholding is less than 10.00%, however, collectively for all the persons acting together, the same is 10.43% i.e. aggregate of the (i) direct shareholding i.e. 2.51% [held "
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -70138,7 +71062,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -70237,7 +71163,9 @@
       "The Central Government/ President of India under Public category pertains to shares held by Joint Director of Enforcement, Central Region."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -70272,7 +71200,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -70496,7 +71426,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -70881,7 +71813,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -71066,7 +72000,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -71580,7 +72516,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "same_owner_different_vehicle",
@@ -72200,7 +73138,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -72284,7 +73224,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -72319,7 +73261,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -72349,7 +73293,8 @@
     "why": [
      "promoter holding 72.24% (2022-09-30) → 64.64% (2023-09-30)",
      "Reg 29: promoters sold 12.23%",
-     "8 filing(s) whose text speaks of control, an open offer or a promoter reclassification"
+     "8 filing(s) whose text speaks of control, an open offer or a promoter reclassification",
+     "a preferential allotment of 43,173,130 shares on 2023-03-15 — about 40% of the shares in issue: a possible new controlling holder or co-promoter"
     ],
     "filings": [
      {
@@ -72447,6 +73392,20 @@
         "snippet": "pproval of the Shareholders since above mentioned persons hold directly or indirectly more than 1% of the total share capital of the Company with their relatives and through other companies/ LLPs though, they have signed Memorandum of Oral Family Settlement and separated in their businesses/companies held through shareholding of various companies/ LLPs and hence, to comply with the requirements of Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Lis"
        }
       ]
+     },
+     {
+      "date": "2023-03-15",
+      "symbol": "INOXWIND",
+      "category": "Allotment of Securities",
+      "headline": "Inox Wind Limited has informed the Exchange regarding allotment of 43173130 securities pursuant to Preferential Issue at its meeting held on March 15, 2023",
+      "attachment": "https://nsearchives.nseindia.in/corporate/INOXWIND_15032023202015_IWL_SEintimationrgdgallotment15032023.pdf",
+      "ann_id": "105446861",
+      "text_path": "/home/user/FinanceProject/IndividualStockAnalysis/India/ManagementChange/NiftyTotalMarket/text/INOXWIND_105446861.txt",
+      "origin": "store",
+      "flags": [
+       "large_preferential_allotment"
+      ],
+      "hits": []
      },
      {
       "date": "2023-03-24",
@@ -72748,19 +73707,44 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [
+     {
+      "date": "2023-03-15",
+      "shares": 43173130,
+      "pct": 40.0
+     }
+    ],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
     "stage": "completed",
-    "what_happened": "Inox Wind Energy Limited and Devansh Trademart LLP sold shares on the open market in August and November 2023, cutting the promoter group from 72.01% to 64.64% by September. The same InoxGFL promoters remain. Two promoter-group LLPs holding no shares were reclassified as public.",
-    "leaving": [],
+    "what_happened": "Promoter Inox Wind Energy Limited and group entity Devansh Trademart LLP sold shares in the open market in August and November 2023, after Inox Wind Energy converted preference shares into equity in March 2023. The InoxGFL group remains promoter. Two zero-holding promoter-group LLPs were reclassified as public.",
+    "leaving": [
+     {
+      "name": "Inox Chemicals LLP",
+      "ultimate_owner": "not stated",
+      "kind": "other",
+      "stake_before": "0%",
+      "stake_after": "0%",
+      "why": "Sought reclassification to public after signing a Memorandum of Oral Family Settlement and separating its businesses; held no shares."
+     },
+     {
+      "name": "Siddho Mal Trading LLP",
+      "ultimate_owner": "not stated",
+      "kind": "other",
+      "stake_before": "0%",
+      "stake_after": "0%",
+      "why": "Sought reclassification to public after signing a Memorandum of Oral Family Settlement and separating its businesses; held no shares."
+     }
+    ],
     "staying": [
      {
       "name": "Inox Wind Energy Limited",
       "ultimate_owner": "InoxGFL Group (Jain family)",
       "kind": "founder family",
-      "stake_before": "not stated",
+      "stake_before": "51.9%",
       "stake_after": "38.43%"
      },
      {
@@ -72784,16 +73768,17 @@
     "control_before": "InoxGFL Group (Jain family) through Inox Wind Energy Limited",
     "control_after": "InoxGFL Group (Jain family) through Inox Wind Energy Limited",
     "final_holding": {
-     "outgoing": "not applicable",
+     "outgoing": "0%",
      "incoming": "not applicable",
      "staying": "64.64%",
-     "basis": "Exchange register at 30 September 2023; before the further 11.77% sale disclosed on 6 November 2023."
+     "basis": "Shareholding register at 30 September 2023, before Inox Wind Energy's 11.77% sale disclosed 6 November 2023."
     },
     "acquired_by": [
-     "market sale or offer for sale by the promoter"
+     "market sale or offer for sale by the promoter",
+     "reclassification of promoters as public"
     ],
-    "how_acquired": "Nobody arrived and no promoter with shares left. Inox Wind Energy Limited sold 4.49% and Devansh Trademart LLP 2.87% on the open market in August 2023; Inox Wind Energy Limited disclosed a further 11.77% open-market sale in November 2023. Buyers and prices are not stated.",
-    "mode": "block or bulk deal",
+    "how_acquired": "Nobody arrived. Inox Wind Energy Limited sold 4.49% and Devansh Trademart LLP 2.87% in the open market (disclosed 11 August 2023). Inox Wind Energy disclosed a further 11.77% open-market sale on 6 November 2023. Buyers and prices are not stated. Two zero-holding LLPs were reclassified as public.",
+    "mode": "other",
     "open_offer": {
      "made": false,
      "price": "not stated",
@@ -72804,7 +73789,7 @@
     "dates": [
      {
       "event": "other",
-      "date": "2023-03-22"
+      "date": "2023-03-15"
      },
      {
       "event": "other",
@@ -72815,11 +73800,11 @@
       "date": "2023-05-09"
      },
      {
-      "event": "block deal",
+      "event": "other",
       "date": "2023-08-11"
      },
      {
-      "event": "block deal",
+      "event": "other",
       "date": "2023-11-06"
      }
     ],
@@ -72834,14 +73819,31 @@
     "kind": "",
     "keep": true,
     "looked_through": "",
-    "what_happened": "Inox Wind Energy Limited and Devansh Trademart LLP sold shares on the open market in August and November 2023, cutting the promoter group from 72.01% to 64.64% by September. The same InoxGFL promoters remain. Two promoter-group LLPs holding no shares were reclassified as public.",
-    "leaving": [],
+    "what_happened": "Promoter Inox Wind Energy Limited and group entity Devansh Trademart LLP sold shares in the open market in August and November 2023, after Inox Wind Energy converted preference shares into equity in March 2023. The InoxGFL group remains promoter. Two zero-holding promoter-group LLPs were reclassified as public.",
+    "leaving": [
+     {
+      "name": "Inox Chemicals LLP",
+      "ultimate_owner": "",
+      "kind": "other",
+      "stake_before": "0%",
+      "stake_after": "0%",
+      "why": "Sought reclassification to public after signing a Memorandum of Oral Family Settlement and separating its businesses; held no shares."
+     },
+     {
+      "name": "Siddho Mal Trading LLP",
+      "ultimate_owner": "",
+      "kind": "other",
+      "stake_before": "0%",
+      "stake_after": "0%",
+      "why": "Sought reclassification to public after signing a Memorandum of Oral Family Settlement and separating its businesses; held no shares."
+     }
+    ],
     "staying": [
      {
       "name": "Inox Wind Energy Limited",
       "ultimate_owner": "InoxGFL Group (Jain family)",
       "kind": "founder family",
-      "stake_before": "",
+      "stake_before": "51.9%",
       "stake_after": "38.43%"
      },
      {
@@ -72860,17 +73862,25 @@
      }
     ],
     "arriving": [],
-    "outgoing_owner": {},
+    "outgoing_owner": {
+     "name": "Inox Chemicals LLP",
+     "ultimate_owner": "",
+     "kind": "other",
+     "stake_before": "0%",
+     "stake_after": "0%",
+     "why": "Sought reclassification to public after signing a Memorandum of Oral Family Settlement and separating its businesses; held no shares."
+    },
     "incoming_owner": {},
     "control_before": "InoxGFL Group (Jain family) through Inox Wind Energy Limited",
     "control_after": "InoxGFL Group (Jain family) through Inox Wind Energy Limited",
     "listing_after": "not stated",
     "listing_note": "",
-    "mode": "block or bulk deal",
+    "mode": "other",
     "routes": [
-     "market sale or offer for sale by the promoter"
+     "market sale or offer for sale by the promoter",
+     "reclassification of promoters as public"
     ],
-    "how_acquired": "Nobody arrived and no promoter with shares left. Inox Wind Energy Limited sold 4.49% and Devansh Trademart LLP 2.87% on the open market in August 2023; Inox Wind Energy Limited disclosed a further 11.77% open-market sale in November 2023. Buyers and prices are not stated.",
+    "how_acquired": "Nobody arrived. Inox Wind Energy Limited sold 4.49% and Devansh Trademart LLP 2.87% in the open market (disclosed 11 August 2023). Inox Wind Energy disclosed a further 11.77% open-market sale on 6 November 2023. Buyers and prices are not stated. Two zero-holding LLPs were reclassified as public.",
     "open_offer": {
      "made": false,
      "price": "not stated",
@@ -72882,7 +73892,7 @@
     "dates": [
      {
       "event": "other",
-      "date": "2023-03-22"
+      "date": "2023-03-15"
      },
      {
       "event": "other",
@@ -72893,11 +73903,11 @@
       "date": "2023-05-09"
      },
      {
-      "event": "block deal",
+      "event": "other",
       "date": "2023-08-11"
      },
      {
-      "event": "block deal",
+      "event": "other",
       "date": "2023-11-06"
      }
     ],
@@ -72905,8 +73915,8 @@
     "quote": "In August 2023, Inox Wind Limited successfully raised approximately Rs. 460 crores, net of taxes and fees through a promoter stake sale and subsequent capital injection f urther fortifying our financial position.",
     "final": {
      "outgoing": {
-      "pct": null,
-      "from": ""
+      "pct": 0.0,
+      "from": "stated"
      },
      "incoming": {
       "pct": null,
@@ -72916,14 +73926,14 @@
       "pct": 64.64,
       "from": "stated"
      },
-     "basis": "Exchange register at 30 September 2023; before the further 11.77% sale disclosed on 6 November 2023."
+     "basis": "Shareholding register at 30 September 2023, before Inox Wind Energy's 11.77% sale disclosed 6 November 2023."
     },
     "leaving_pct": null,
     "small_exit": false,
     "checks": {
      "names_in_record": true,
      "quote_in_documents": true,
-     "final_holdings_in_record": null
+     "final_holdings_in_record": true
     },
     "verified": true,
     "moved_pct": 12.86,
@@ -73210,7 +74220,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -73294,7 +74306,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -73378,7 +74392,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -73462,7 +74478,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -73701,7 +74719,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -73933,7 +74953,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -74100,7 +75122,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -74377,7 +75401,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -74715,7 +75741,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -74799,7 +75827,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -74883,7 +75913,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -74918,7 +75950,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -75006,7 +76040,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -75041,7 +76077,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -75156,7 +76194,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -75800,7 +76840,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -76125,7 +77167,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -76209,7 +77253,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -76411,7 +77457,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -76495,7 +77543,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -76820,7 +77870,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -76986,7 +78038,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -77127,7 +78181,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -77413,7 +78469,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -77663,7 +78721,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -77755,7 +78815,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -77864,7 +78926,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -77957,7 +79021,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -78248,7 +79314,9 @@
       "Mr. Nimesh Kampani together with his relatives holds 18.64% of the equity shares in the Company and through various corporate bodies, the percentage holding is 37.83% of the shares in the Company. Kindly note that pursuant to the order passed by the National Company Law Tribunal on May 18, 2023 approving the Scheme of Amalgamation, SNK Investments Private Limited (the SNK) and Kampani Consultants Limited (the KCL) have been amalgamated with Persepolis Investment Company Private Limited (the Persepolis). Accordingly, the shareholdings of SNK and KCL in the Company have been transferred/merged with Persepolis and hence, the names of SNK and KCL are not being shown in above table."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -78332,7 +79400,9 @@
       "A. Pursuant to the Debt Resolution Plan, the Company had signed a Framework Agreement (the Agreement) with the Banks and Financial Institutions for restructuring of the outstanding Loans and Interest thereon. In terms of the Agreement and as agreed upon, the Company has allotted Unlisted Fully paid up 0.01% Cumulative Compulsory Convertible Preference Shares (CCPS) for an aggregate amount of Rs.3,80,553 lakhs to its lenders on private placement basis upon conversion of Debt. The CCPs have maturity of 29 years and shall be converted into such number of Equity Shares as may be determined at the time of conversion as per prevailing provision of Companies Act/SEBI/RBI Rules and Regulations. In t"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -78367,7 +79437,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -78799,7 +79871,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -79074,7 +80148,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79109,7 +80185,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79224,7 +80302,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79486,7 +80566,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79554,7 +80636,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79697,7 +80781,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79799,7 +80885,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -79982,7 +81070,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80066,7 +81156,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80175,7 +81267,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80335,7 +81429,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80419,7 +81515,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80454,7 +81552,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80590,7 +81690,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80770,7 +81872,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80858,7 +81962,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -80977,7 +82083,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -81200,7 +82308,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -81298,7 +82408,9 @@
       "Director or Directors Relatives Under Non-Institutions, in main category, Director and their relatives, independent directors and nominee directors are excluded. Hence, 237 shares held by an independent director, relative of independent director is mentioned under Non- Institutions (Any Others) category as Director or Directors Relatives."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -81453,7 +82565,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -81632,7 +82746,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -81843,7 +82959,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -81927,7 +83045,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -82393,7 +83513,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -83099,7 +84221,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -83183,7 +84307,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -83267,7 +84393,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -83464,7 +84592,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -83572,7 +84702,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -83894,7 +85026,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -84386,7 +85520,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -84470,7 +85606,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -84583,7 +85721,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -84618,7 +85758,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -84766,7 +85908,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -85143,7 +86287,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "same_owner_different_vehicle",
@@ -85605,7 +86751,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -85689,7 +86837,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -85773,7 +86923,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -85857,7 +87009,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -85995,7 +87149,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86030,7 +87186,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86065,7 +87223,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86231,7 +87391,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86335,7 +87497,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86419,7 +87583,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86534,7 +87700,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -86818,7 +87986,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -86949,7 +88119,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -87141,7 +88313,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -87455,7 +88629,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -87543,7 +88719,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -87652,7 +88830,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -87811,7 +88991,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -88334,7 +89516,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -88443,7 +89627,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -88552,7 +89738,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -88665,7 +89853,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -88857,7 +90047,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -89317,7 +90509,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -89531,7 +90725,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -89662,7 +90858,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -89746,7 +90944,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -89871,7 +91071,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -90059,7 +91261,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -90135,7 +91339,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -90219,7 +91425,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -90341,7 +91549,9 @@
       "The Company has alloted 15,772 equity shares on 27th September 2023 to its employees pursuant to exercising of stock options as per the ESOP scheme. Such equity shares remain uncredited to the employees accounts subject to receipt of in-principle approval for listing and final approval for listing and trading from the respective stock exchanges as on 30th September, 2023."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -90721,7 +91931,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -90875,7 +92087,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -91057,7 +92271,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -91378,7 +92594,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -91487,7 +92705,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -91831,7 +93051,9 @@
       "1. As Mr. Abhay Soi, Chairman and Managing Director of the Company is also promoter of the Company, therefore, his shareholding in the Company has been classified under the Promoter Category. To prevent duplication, his shareholding has not been included under non institutions category i.e. Directors and their relatives (excluding independent directors and nominee directors) and Key Managerial Personnel. 2. Under point B(4)(i), shareholding of Non-Resident Indians represents shares held in repatriable and non-repatriable basis. 3. The shareholding of Promoters and Public are consolidated on the basis of PAN. 4. There is no change in shareholding of Promoters of the Company during the quarter"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -92384,7 +93606,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -92441,7 +93665,9 @@
      "level": "none"
     },
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -92533,7 +93759,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -92759,7 +93987,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -92916,7 +94146,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -93395,7 +94627,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "same_owner_different_vehicle",
@@ -93984,7 +95218,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -94404,7 +95640,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -94488,7 +95726,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -94612,7 +95852,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -94696,7 +95938,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -94805,7 +96049,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -94919,7 +96165,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -95389,7 +96637,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -95498,7 +96748,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -95607,7 +96859,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -95691,7 +96945,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -95775,7 +97031,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -95873,7 +97131,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -96468,7 +97728,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -96896,7 +98158,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -97009,7 +98273,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -97291,7 +98557,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -97375,7 +98643,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -97484,7 +98754,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -97568,7 +98840,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -97772,7 +99046,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98065,7 +99341,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98164,7 +99442,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98258,7 +99538,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98373,7 +99655,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98457,7 +99741,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98539,7 +99825,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98632,7 +99920,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98716,7 +100006,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98863,7 +100155,9 @@
       "I. Shareholders holding single PAN with two different Demat accounts one under Foreign Corporate Bodies (FCB) and the other under Foreign Portfolio Investors (FPI) have been consolidated and shown under FPI category. The break-up of the same is as under S. No Name of Fund PAN FPI FCB 1 MALABAR INDIA FUND LIMITED AAFCM6589C 577911 699185 II. Foreign Ownership Limits has been considered on the basis of NSDL Foreign Investment Limit Monitoring (FILM) report."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -98967,7 +100261,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -99095,7 +100391,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -99372,7 +100670,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -99895,7 +101195,9 @@
       "1. As per SEBI circular dated 12th March, 2019 and Section 89 and 90 of the Companies Act, 2013 read with Companies (Significant Beneficial Owners) Rules, 2018 ,as amended, the disclosure requirement for significant beneficial owership is not applicable to NHPC Limited being a Government Company. Accordingly, No option has been selected at point 8 of Declaration column in the shareholding pattern. 2. Shareholding under Non Resident Indians (NRI) includes shareholding of NRI and NRI (Non-Repatriates) as under: a. NRI: No. of fully paid up equity shares held- 10013693, No. of equity shares held in dematerialised form - 10013693. b. NRI (Non-Repartiates): No. of fully paid up equity shares held"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -99979,7 +101281,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -100014,7 +101318,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -100098,7 +101404,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -100589,7 +101897,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -100783,7 +102093,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -100867,7 +102179,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -100902,7 +102216,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101024,7 +102340,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101171,7 +102489,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101279,7 +102599,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101363,7 +102685,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101447,7 +102771,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101575,7 +102901,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101610,7 +102938,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101724,7 +103054,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101759,7 +103091,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101843,7 +103177,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -101927,7 +103263,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -102011,7 +103349,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -102046,7 +103386,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -102081,7 +103423,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -102247,7 +103591,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -102713,7 +104059,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -102811,7 +104159,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -102846,7 +104196,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -103139,7 +104491,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -103799,7 +105153,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -103927,7 +105283,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -104151,7 +105509,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -104268,7 +105628,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -104392,7 +105754,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -104524,7 +105888,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -104608,7 +105974,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -104832,7 +106200,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105109,7 +106479,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -105341,7 +106713,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105450,7 +106824,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105485,7 +106861,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105569,7 +106947,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105756,7 +107136,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105791,7 +107173,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105826,7 +107210,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -105910,7 +107296,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -106077,7 +107465,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -106415,7 +107805,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -106450,7 +107842,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -106682,7 +108076,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -106768,7 +108164,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -106866,7 +108264,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -107104,7 +108504,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -107449,7 +108851,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -107612,7 +109016,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -108407,7 +109813,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -108933,7 +110341,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -109147,7 +110557,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -109182,7 +110594,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -109291,7 +110705,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -109664,7 +111080,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -110278,7 +111696,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -110698,7 +112118,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "same_owner_different_vehicle",
@@ -111154,7 +112576,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -111263,7 +112687,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -111339,7 +112765,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -111423,7 +112851,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -111659,7 +113089,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "new_co_promoter",
@@ -112016,7 +113448,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -112051,7 +113485,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -112419,7 +113855,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -112503,7 +113941,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -112617,7 +114057,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -112701,7 +114143,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -112890,7 +114334,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -113023,7 +114469,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -113107,7 +114555,9 @@
       "Smt.Ramachandra Raja Chittammal, had passed away on 15.09.2023."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -113270,7 +114720,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -113354,7 +114806,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -113497,7 +114951,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -113672,7 +115128,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -113931,7 +115389,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -114359,7 +115819,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -114443,7 +115905,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -114527,7 +115991,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -114816,7 +116282,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -114968,7 +116436,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -115442,7 +116912,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -115551,7 +117023,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -115806,7 +117280,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -116212,7 +117688,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -116991,7 +118469,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -117222,7 +118702,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -117521,7 +119003,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -117964,7 +119448,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -118444,7 +119930,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -119497,7 +120985,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -119703,7 +121193,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -119787,7 +121279,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -120050,7 +121544,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -120239,7 +121735,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -120544,7 +122042,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -120887,7 +122387,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121000,7 +122502,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121035,7 +122539,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121144,7 +122650,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121179,7 +122687,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121348,7 +122858,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121499,7 +123011,9 @@
       "No bank is holding any equity shares of the Company as on September 30, 2023, however 87991864 FCCBs, convertible into equity shares of the Company are outstanding as on September 30, 2023. Due to technicle reason, we have selected 1 as 'Number of Shareholder' for Bank category, to disclose 87991864 FCCBs, convertible into equity shares of the Company that were outstanding as on September 30, 2023."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -121834,7 +123348,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121918,7 +123434,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -121953,7 +123471,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -122193,7 +123713,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -122749,7 +124271,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -123256,7 +124780,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -123474,7 +125000,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -123567,7 +125095,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -123676,7 +125206,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -123823,7 +125355,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -123907,7 +125441,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -123991,7 +125527,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -124117,7 +125655,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -124226,7 +125766,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -124294,7 +125836,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -124675,7 +126219,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -124982,7 +126528,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -125348,7 +126896,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -125432,7 +126982,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -125614,7 +127166,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -125820,7 +127374,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -126409,7 +127965,9 @@
       "Note (i) Out of the 488284 shares held by Mr. Hari Mohan Bangur, the beneficial Interest on 10100 shares is held by the following Trusts/Institution (Belonging to Promoter Group):- Sunder Devi Bangur Family Benefit Trust (Private Trust): 3000 shares- Sri Rama Nidhi (Family Deity): 7100 shares (ii) Out of the 389750 shares held by Mr. Prashant Bangur, the beneficial Interest on 93800 shares is held by the Shree Venktesh Ayurvedic Aushdhalaya, Charitable Institution (Belonging to Promoter Group)"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -126497,7 +128055,9 @@
       "As on 30.09.2023, total shareholding of Riken Corporation, Japan is 93,84,114 equity shares. Out of which 46,92,057 equity shares have been held in physical form and balance 46,92,057 shares are lying under Shriram Pistons & Rings Ltd. suspense demat account, as these shares were issued pursuant to issuance of bonus."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -127184,7 +128744,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -127416,7 +128978,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -127810,7 +129374,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -127878,7 +129444,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -128057,7 +129625,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -128458,7 +130028,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -128493,7 +130065,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -128621,7 +130195,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -128734,7 +130310,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -128769,7 +130347,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -128867,7 +130447,9 @@
       "Shareholding of ISUZU MOTORS LIMITED (Japan) in the Company (No. of shares- 2170747 and % holding 15 %) has been shown as Foreign Direct Investment (FDI) under Institutions Category as prescribed under the revised Table III and FAQs issued."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -129402,7 +130984,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -129511,7 +131095,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -129739,7 +131325,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -130351,7 +131939,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -130513,7 +132103,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -130596,9 +132188,25 @@
    "own": {
     "candidate": true,
     "why": [
-     "smaller moves in shareholding, Reg 29"
+     "smaller moves in shareholding, Reg 29",
+     "a preferential allotment of 47,787,627 shares on 2023-01-06 — about 14.7% of the shares in issue: a possible new controlling holder or co-promoter"
     ],
-    "filings": [],
+    "filings": [
+     {
+      "date": "2023-01-06",
+      "symbol": "SPARC",
+      "category": "Allotment of Securities",
+      "headline": "Sun Pharma Advanced Research Company Limited has informed the Exchange regarding allotment of 47787627 securities pursuant to Preferential Issue at its meeting held on January 06, 2023",
+      "attachment": "https://nsearchives.nseindia.in/corporate/SPARC_06012023120145_OutcomeSAC06012023.pdf",
+      "ann_id": "105394735",
+      "text_path": "/home/user/FinanceProject/IndividualStockAnalysis/India/ManagementChange/NiftyTotalMarket/text/SPARC_105394735.txt",
+      "origin": "store",
+      "flags": [
+       "large_preferential_allotment"
+      ],
+      "hits": []
+     }
+    ],
     "calls": [],
     "shareholding": {
      "series": [
@@ -130686,37 +132294,52 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [
+     {
+      "date": "2023-01-06",
+      "shares": 47787627,
+      "pct": 14.7
+     }
+    ],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
     "stage": "completed",
-    "what_happened": "The promoter group's holding fell from 69.09% to 65.67% although promoters sold nothing and Dilip Shanghvi with PACs acquired 5.78% via a non-market route. This points to new shares being issued, though no filing says so. Dilip Shanghvi remains the promoter.",
+    "what_happened": "On 6 January 2023 SPARC allotted 47,787,627 shares on conversion of warrants issued in 2021 at ₹178. Promoter Dilip Shanghvi took 25,280,899; the rest went to public investors. Promoter-group holding fell from 68.22% to 65.67%. The Shanghvi family remains the promoter.",
     "leaving": [],
     "staying": [
      {
       "name": "Dilip Shantilal Shanghvi and promoter group",
       "ultimate_owner": "Dilip Shanghvi family",
       "kind": "founder family",
-      "stake_before": "69.09%",
+      "stake_before": "68.22%",
       "stake_after": "65.67%"
+     },
+     {
+      "name": "Shanghvi Finance Private Limited and subsidiaries",
+      "ultimate_owner": "Dilip Shanghvi family",
+      "kind": "founder family",
+      "stake_before": "52.07%",
+      "stake_after": "44.37%"
      }
     ],
     "arriving": [],
     "listing_after": "not stated",
     "listing_note": "not stated",
-    "control_before": "Dilip Shanghvi and promoter group",
-    "control_after": "Dilip Shanghvi and promoter group",
+    "control_before": "Dilip Shanghvi family, through Shanghvi Finance as holding company",
+    "control_after": "Dilip Shanghvi family; Shanghvi Finance no longer the holding company",
     "final_holding": {
      "outgoing": "not applicable",
      "incoming": "not applicable",
      "staying": "65.67%",
-     "basis": "Exchange shareholding register from 2023-01-06 through 2023-09-30"
+     "basis": "Shareholding register after the 6 January 2023 allotment, unchanged to 30 September 2023."
     },
     "acquired_by": [
-     "other"
+     "conversion of warrants or convertibles"
     ],
-    "how_acquired": "Nobody arrived and nobody left. Promoters sold 0% in the window. Dilip Shanghvi with PACs acquired 5.78% via a route disclosed as 'Others' and held 19.05% afterwards. The group percentage still fell, which implies a share issue; the price and route are not stated.",
+    "how_acquired": "Nobody arrived or left. Dilip Shanghvi converted 25,280,899 warrants at ₹178 each (₹133.50 balance paid), acquiring 5.78% and holding 19.05% with persons acting in concert. Public warrant holders converted 22,506,728 warrants, so the promoter group's percentage fell to 65.67%.",
     "mode": "share issue (dilution)",
     "open_offer": {
      "made": false,
@@ -130728,10 +132351,10 @@
     "dates": [
      {
       "event": "other",
-      "date": "2022-12-31"
+      "date": "2021-07-08"
      },
      {
-      "event": "other",
+      "event": "completion",
       "date": "2023-01-06"
      },
      {
@@ -130739,8 +132362,8 @@
       "date": "2023-01-17"
      }
     ],
-    "announced_on": "2023-01-17",
-    "quote": "",
+    "announced_on": "2023-01-06",
+    "quote": "Consequent to the above allotment, Shanghvi Finance Private Limited (SFPL) has ceased to be the Company’s Holding Company as its percentage shareholding along with its subsidiaries in the Company has reduced from 52.07% to 44.37%.",
     "status": "cached"
    },
    "ownership": {
@@ -130750,29 +132373,36 @@
     "kind": "",
     "keep": false,
     "looked_through": "",
-    "what_happened": "The promoter group's holding fell from 69.09% to 65.67% although promoters sold nothing and Dilip Shanghvi with PACs acquired 5.78% via a non-market route. This points to new shares being issued, though no filing says so. Dilip Shanghvi remains the promoter.",
+    "what_happened": "On 6 January 2023 SPARC allotted 47,787,627 shares on conversion of warrants issued in 2021 at ₹178. Promoter Dilip Shanghvi took 25,280,899; the rest went to public investors. Promoter-group holding fell from 68.22% to 65.67%. The Shanghvi family remains the promoter.",
     "leaving": [],
     "staying": [
      {
       "name": "Dilip Shantilal Shanghvi and promoter group",
       "ultimate_owner": "Dilip Shanghvi family",
       "kind": "founder family",
-      "stake_before": "69.09%",
+      "stake_before": "68.22%",
       "stake_after": "65.67%"
+     },
+     {
+      "name": "Shanghvi Finance Private Limited and subsidiaries",
+      "ultimate_owner": "Dilip Shanghvi family",
+      "kind": "founder family",
+      "stake_before": "52.07%",
+      "stake_after": "44.37%"
      }
     ],
     "arriving": [],
     "outgoing_owner": {},
     "incoming_owner": {},
-    "control_before": "Dilip Shanghvi and promoter group",
-    "control_after": "Dilip Shanghvi and promoter group",
+    "control_before": "Dilip Shanghvi family, through Shanghvi Finance as holding company",
+    "control_after": "Dilip Shanghvi family; Shanghvi Finance no longer the holding company",
     "listing_after": "not stated",
     "listing_note": "",
     "mode": "share issue (dilution)",
     "routes": [
-     "other"
+     "conversion of warrants or convertibles"
     ],
-    "how_acquired": "Nobody arrived and nobody left. Promoters sold 0% in the window. Dilip Shanghvi with PACs acquired 5.78% via a route disclosed as 'Others' and held 19.05% afterwards. The group percentage still fell, which implies a share issue; the price and route are not stated.",
+    "how_acquired": "Nobody arrived or left. Dilip Shanghvi converted 25,280,899 warrants at ₹178 each (₹133.50 balance paid), acquiring 5.78% and holding 19.05% with persons acting in concert. Public warrant holders converted 22,506,728 warrants, so the promoter group's percentage fell to 65.67%.",
     "open_offer": {
      "made": false,
      "price": "not stated",
@@ -130784,10 +132414,10 @@
     "dates": [
      {
       "event": "other",
-      "date": "2022-12-31"
+      "date": "2021-07-08"
      },
      {
-      "event": "other",
+      "event": "completion",
       "date": "2023-01-06"
      },
      {
@@ -130795,8 +132425,8 @@
       "date": "2023-01-17"
      }
     ],
-    "announced_on": "2023-01-17",
-    "quote": "",
+    "announced_on": "2023-01-06",
+    "quote": "Consequent to the above allotment, Shanghvi Finance Private Limited (SFPL) has ceased to be the Company’s Holding Company as its percentage shareholding along with its subsidiaries in the Company has reduced from 52.07% to 44.37%.",
     "final": {
      "outgoing": {
       "pct": null,
@@ -130810,13 +132440,13 @@
       "pct": 65.67,
       "from": "stated"
      },
-     "basis": "Exchange shareholding register from 2023-01-06 through 2023-09-30"
+     "basis": "Shareholding register after the 6 January 2023 allotment, unchanged to 30 September 2023."
     },
     "leaving_pct": null,
     "small_exit": false,
     "checks": {
      "names_in_record": true,
-     "quote_in_documents": null,
+     "quote_in_documents": true,
      "final_holdings_in_record": null
     },
     "verified": true,
@@ -130922,7 +132552,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -131006,7 +132638,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -131352,7 +132986,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -131943,7 +133579,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -132027,7 +133665,9 @@
       "The Company awaits details with respect to transmission of shares from the legal heirs of late Mr. Jhunjhunwala Rakesh Radheshyam and hence the shares are shown under his name."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -132121,7 +133761,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -132156,7 +133798,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -132671,7 +134315,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "change_of_control",
@@ -133513,7 +135159,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -133641,7 +135289,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -133676,7 +135326,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -133760,7 +135412,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -133889,7 +135543,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -134124,7 +135780,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -134471,7 +136129,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -134555,7 +136215,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -134647,7 +136309,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -134857,7 +136521,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -134976,7 +136642,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -135325,7 +136993,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -135732,7 +137402,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -135767,7 +137439,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -136203,7 +137877,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -136674,7 +138350,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -137101,7 +138779,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -137200,7 +138880,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -137514,7 +139196,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "within_promoter_family",
@@ -137987,7 +139671,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -138176,7 +139862,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138304,7 +139992,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138388,7 +140078,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138505,7 +140197,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138589,7 +140283,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138673,7 +140369,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138782,7 +140480,9 @@
       "1. Tata AIA Life Insurance Company Limited holding 10,000 Equity Shares representing 0 % of the paidup Equity Share Capital are not considered part of the Promoter Group. 2.Tata Sons Private Limited (TSPL) holds 45.21 % of the Equity Shares of the Company. TSPL, being a Core Investment Company registered with the Reserve Bank of India (RBI), is exempted from the Companies (Significant Beneficial Owners) Rules 2018, as amended from time to time, on the investment made by them. Other than TSPL, no shareholder holds 10% or more of the paid-up Equity share capital of the Company. 3. Table II (Any others) Point 1(d): Sir Dorabji Tata Trust:R N Tata, V Srinivasan, V Singh, Pramit Jhaveri, N N Tata"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138945,7 +140645,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -138980,7 +140682,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -139015,7 +140719,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -139192,7 +140898,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -139439,7 +141147,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -140096,7 +141806,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -140195,7 +141907,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -140394,7 +142108,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -140796,7 +142512,9 @@
     "minor": [
      "shareholding",
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -141110,7 +142828,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -141412,7 +143132,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -141642,7 +143364,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -141677,7 +143401,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -141761,7 +143487,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -142071,7 +143799,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -142261,7 +143991,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -142530,7 +144262,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -142773,7 +144507,9 @@
       "Additions The following Names are included as Promoter Group : 1. Master Arjun Vellayan Arunachalam and Master Dev Subramanian are included as Promoter Group. (Infant/Child PAN Not yet obtained) 2. M/s. TIVOLT Electric Vehicles Private Limited with PAN AAKCT2994H and M/s. Jayem Automotives Private Limited - AAACJ8290J Deletion The following Names are excluded as Promoter Group: 1. M/s. Payswiff Solutions Private Limited (AAHCP3442M) and M/s. Payswiff Services Private Limited (AAHCP4010F) are excluded as they were merged with M/s.Payswiff Technologies Private Limited; 2. M/s. Rhodius Schleifwerkzeuge Verwaltungsgesellschaft mbH, Germany (Foreign Company) merged with M/s. Rhodius Abrasives Gmb"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -142961,7 +144697,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -143081,7 +144819,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -143581,7 +145321,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -143759,7 +145501,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -143985,7 +145729,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144084,7 +145830,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144119,7 +145867,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144217,7 +145967,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144301,7 +146053,9 @@
       "SBO is not applicable to the Company"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144385,7 +146139,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144420,7 +146176,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144455,7 +146213,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144539,7 +146299,9 @@
       "Tata Sons Private Limited being the Core Investment Company as an investment vehicle is expemted from the Companies (Significant Benificial Owners) Rules 2018, as amended, on the investment made by Tata Sons Private Limited."
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144648,7 +146410,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -144845,7 +146609,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -145082,7 +146848,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -145473,7 +147241,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -145557,7 +147327,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -145714,7 +147486,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -145804,7 +147578,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -146117,7 +147893,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -146226,7 +148004,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -146347,7 +148127,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -146439,7 +148221,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -146529,7 +148313,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "dilution_only",
@@ -146731,7 +148517,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -146997,7 +148785,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -147437,7 +149227,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -147472,7 +149264,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -148037,7 +149831,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -148201,7 +149997,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -148236,7 +150034,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -148490,7 +150290,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -148740,7 +150542,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "none",
@@ -149058,7 +150862,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -149167,7 +150973,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -149684,7 +151492,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -150061,7 +151871,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -150227,7 +152039,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -150262,7 +152076,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -150383,7 +152199,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -150481,7 +152299,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -150757,7 +152577,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "promoter_exit",
@@ -151313,7 +153135,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -151427,7 +153251,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -151807,7 +153633,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -151935,7 +153763,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -151970,7 +153800,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -152019,7 +153851,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -152236,7 +154070,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -152271,7 +154107,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -152562,7 +154400,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -153042,7 +154882,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -153250,7 +155092,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -153334,7 +155178,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -153574,7 +155420,9 @@
       "Note: 1. Ms, Lalita Devi Jatia passed away during the Quarter ended September, 2023 and therefore her shares were transmissioned to Mr. Banwari Lal Jatia. The Stock Exchange disclosures for the same are filled with the National Stock Exchange of India and the Bombay Stock Exchange earlier. Therefore the shareholder count of the Individual Promoter Group Shareholding will refelect as 1 less shareholder. 2. During the Quarter ended September, 2023, Hawcoplast Investements and Trading Limited, Saubhagya Impex Private Limited and Concept Highland Private Limited amalgamated into Shri Ambika Trading Company Private Limited and therefore the shareholder count in the Bodies Corporate of the Promote"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -153609,7 +155457,9 @@
     "sast_rows": [],
     "deals": {},
     "notes": [],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -153693,7 +155543,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -154096,7 +155948,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -154312,7 +156166,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "own_judge": {
     "verdict": "stake_change_no_control_change",
@@ -154687,7 +156543,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -155045,7 +156903,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -155113,7 +156973,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -155320,7 +157182,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -155748,7 +157612,9 @@
     ],
     "minor": [
      "Reg 29"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -155956,7 +157822,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -156054,7 +157922,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -156138,7 +158008,9 @@
       "N"
      ]
     ],
-    "minor": []
+    "minor": [],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,
@@ -156335,7 +158207,9 @@
     ],
     "minor": [
      "shareholding"
-    ]
+    ],
+    "allotments": [],
+    "archive": []
    },
    "listing": {
     "known": true,

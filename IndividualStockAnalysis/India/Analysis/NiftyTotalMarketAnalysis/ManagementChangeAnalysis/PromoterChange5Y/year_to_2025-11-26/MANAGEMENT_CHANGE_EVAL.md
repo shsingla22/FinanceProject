@@ -4,12 +4,12 @@
 
 | Check | Result |
 |---|---|
-| E1 Coverage — management / takeover filings read | 3,503 of 4,304 (81.4%) |
+| E1 Coverage — management / takeover filings read | 3,504 of 4,308 (81.3%) |
 | E2 Ownership vs NSE shareholding register | 68 major promoter moves; 68 carry a verdict; 2 read as no change (0 not yet reviewed) |
 | E3 Open-offer filings | 14 companies; 13 read as a change in the promoters (or the same owner changing vehicle); 0 others not yet reviewed |
 | E4 Call rosters | 80 seats whose listed holder changed; 0 reported; 80 not (69 not yet reviewed) |
 | E5 Headlines naming a CEO / MD / CFO | 72 company-seats; 0 reported; 72 not (68 not yet reviewed) |
-| E6 Management filings whose PDF gave no text | 88 at 59 companies; 0 name a seat in the headline (covered by E5) |
+| E6 Management filings whose PDF gave no text | 91 at 60 companies; 0 name a seat in the headline (covered by E5) |
 | E7 Hand-labelled filings (48) | mechanical flag: recall 0.0%, precision None% (tp 0, fp 0, fn 11, tn 37); final list: 0 of 4 labelled changes found |
 | E8 Names and quotes found in the documents | 0 of 0 MD / CEO changes, 39 of 39 ownership changes (100.0%); 15 incoming owners profiled, 15 with the quote matched; 0 judge failures |
 | E9 Ownership timelines vs NSE's register | 38 of 39 read step by step; 38 with three or more dated steps; the last promoter holding the documents state agrees with the register (within two points) at 34, differs at 0 |
@@ -37,7 +37,7 @@
 | General Updates | 104 | 1 | 1 | 0 | 0 |
 | News Verification | 0 | 0 | 70 | 0 | 0 |
 | Offer for sale | 1 | 0 | 0 | 0 | 0 |
-| Open Offer | 2 | 0 | 0 | 0 | 0 |
+| Open Offer | 3 | 3 | 0 | 0 | 0 |
 | Outcome of Board Meeting | 587 | 5 | 0 | 1 | 0 |
 | Press Release | 35 | 0 | 0 | 0 | 0 |
 | Public Announcement-Open Offer | 22 | 0 | 0 | 0 | 0 |

@@ -6,31 +6,31 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The company (then Commercial Engineers & Body Builders Co Limited) told the exchange that re-classification of a promoter under Regulation 31A had been approved. The attachment was not read, so the promoter's name and stake are not stated.
+**Ownership — A promoter leaves; no new one arrives.** On 29 January 2020 the company told the exchange that re-classification of a promoter under Regulation 31A had been approved. The attachment was not read, so the promoter's name and stake are not stated. No new promoter is shown arriving.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
 | Incoming | — | — | — | — |
 
-**How the stake was acquired:** Reclassification — Nobody arrived. A promoter was re-classified under Regulation 31A of the SEBI Listing Regulations, with approval intimated on 29 January 2020. The filing summary does not name the promoter or state the holding.
+**How the stake was acquired:** Reclassification — Nobody arrived. A promoter, not named in the exchange's summary, was re-classified under Regulation 31A of the SEBI Listing Regulations; approval was intimated on 29 January 2020. No sale, price or buyer is stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The company (then Commercial Engineers & Body Builders Co Limited) told the exchange that re-classification of a promoter under Regulation 31A had been approved. The attachment was not read, so the promoter's name and stake are not stated.
+**What is happening:** On 29 January 2020 the company told the exchange that re-classification of a promoter under Regulation 31A had been approved. The attachment was not read, so the promoter's name and stake are not stated. No new promoter is shown arriving.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**How the stake was acquired:** Reclassification — Nobody arrived. A promoter was re-classified under Regulation 31A of the SEBI Listing Regulations, with approval intimated on 29 January 2020. The filing summary does not name the promoter or state the holding.
+**How the stake was acquired:** Reclassification — Nobody arrived. A promoter, not named in the exchange's summary, was re-classified under Regulation 31A of the SEBI Listing Regulations; approval was intimated on 29 January 2020. No sale, price or buyer is stated.
 
 **Share price since the announcement:** ₹15.25 (2020-01-29) → ₹213.74 on 2026-12-01: **+47.1% a year** (+1301.6% in 6.8 years); Nifty 500 +13.8% a year (+142.3%). Price only, dividends not included.
 
-**How it was structured:** The only step the documents show is a reclassification of a promoter under Regulation 31A, which the company told the exchange had been approved. The promoter's name and stake are not stated. No share purchase, issue or open offer is described, and no shares are shown changing hands.
+**How it was structured:** The only step shown is a reclassification of a promoter under Regulation 31A, whose approval the company (then Commercial Engineers & Body Builders) reported to the exchange on 29 January 2020. No shares are shown changing hands. The promoter's name and stake are not stated because the attachment was not read.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -38,13 +38,13 @@
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-01-29 | The company told the exchange that re-classification of a promoter under Regulation 31A had been approved. | — | — | ₹15.25 | −2.2% | — | — | — | — | Exchange update, 29 Jan 2020 |
+| 2020-01-29 | The company told the exchange that re-classification of a promoter under Regulation 31A had been approved. | — | — | ₹15.25 | −2.2% | — | — | — | — | Exchange update, 29 January 2020 |
 
 **Share price over the change:** ₹15.60 on 2020-01-28, the last close before the first step → ₹213.74 on 2026-12-01: **+1270.1%** (Nifty 500 +143.5% over the same days).
 
-**Before:** Not stated. The documents do not give the promoters' or the public's holdings before the reclassification.
+**Before:** Not stated: the documents give no promoter or public holdings before the reclassification.
 
-**After:** Not stated. The documents do not name the reclassified promoter or give any holding after the reclassification.
+**After:** Not stated: the documents give no holdings after the reclassification, and do not name the reclassified promoter.
 
 - In the documents: “Commercial Engineers & Body Builders Co Limited has informed the Exchange regarding 'Intimation of Approval of Re-Classification of Promoter under Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.”
 

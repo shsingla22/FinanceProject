@@ -6,35 +6,35 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The exchange approved the reclassification of Johnson Controls (Mauritius) Private Limited from the promoter category to the public category of Amara Raja Batteries. No new promoter is shown arriving. The filing summary does not state stakes or the remaining promoters.
+**Ownership — A promoter leaves; no new one arrives.** Johnson Controls (Mauritius) Private Limited asked to be de-classified as a promoter. The board approved it on 9 November 2019, an application was submitted in May 2020, and approval for its re-classification from promoter to public category was announced on 12 August 2020.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Johnson Controls (Mauritius) Private Limited | corporate parent | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Johnson Controls: not stated.
+**Final shareholding:** Outgoing promoter — Johnson Controls: not stated; Staying promoter — Galla family: not stated.
 
-**How the promoter left:** Reclassification — Johnson Controls (Mauritius) Private Limited was reclassified from the promoter category to the public category, with approval reported on 12 August 2020. The documents do not state any sale of shares, buyer or price.
+**How the promoter left:** Reclassification — Johnson Controls (Mauritius) Private Limited left the promoter group by re-classification from the promoter category to the public category, at its own request. The documents do not state any sale of shares or the size of its holding.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The exchange approved the reclassification of Johnson Controls (Mauritius) Private Limited from the promoter category to the public category of Amara Raja Batteries. No new promoter is shown arriving. The filing summary does not state stakes or the remaining promoters.
+**What is happening:** Johnson Controls (Mauritius) Private Limited asked to be de-classified as a promoter. The board approved it on 9 November 2019, an application was submitted in May 2020, and approval for its re-classification from promoter to public category was announced on 12 August 2020.
 
 - **Leaving as promoter:** Johnson Controls
-- **Staying as promoter:** nobody
+- **Staying as promoter:** Galla family
 - **Arriving as promoter:** nobody
-- **Control:** not stated → not stated
+- **Control:** Galla family and Johnson Controls as promoters → Galla family (RNGalla Family Private Limited)
 
-**Final shareholding:** Outgoing promoter — Johnson Controls: not stated.
+**Final shareholding:** Outgoing promoter — Johnson Controls: not stated; Staying promoter — Galla family: not stated.
 
-**How the promoter left:** Reclassification — Johnson Controls (Mauritius) Private Limited was reclassified from the promoter category to the public category, with approval reported on 12 August 2020. The documents do not state any sale of shares, buyer or price.
+**How the promoter left:** Reclassification — Johnson Controls (Mauritius) Private Limited left the promoter group by re-classification from the promoter category to the public category, at its own request. The documents do not state any sale of shares or the size of its holding.
 
-**Share price since the announcement:** ₹743.50 (2020-08-12) → ₹738.05 on 2026-12-01: **−0.1% a year** (−0.7% in 6.3 years); Nifty 500 +16.5% a year (+161.2%). Price only, dividends not included.
+**Share price since the announcement:** ₹662.05 (2019-10-23) → ₹738.05 on 2026-12-01: **+1.5% a year** (+11.5% in 7.1 years); Nifty 500 +14.2% a year (+156.4%). Price only, dividends not included.
 
-**How it was structured:** The only documented step is a reclassification of promoters. The exchange approved moving Johnson Controls from the promoter category to the public category. No share sale, issue or open offer is described. Stakes, prices and the remaining promoters are not stated.
+**How it was structured:** Johnson Controls (Mauritius) asked to be de-classified as a promoter. The board approved the request on 9 November 2019, an application was submitted in May 2020, and approval for re-classification to the public category was announced on 12 August 2020. No share transfer is stated in the documents; the Galla family remains the only promoter.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -42,13 +42,14 @@
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-08-12 | Amara Raja Batteries informed the exchange of approval to reclassify Johnson Controls from promoter to public category. | — | — | ₹743.50 | +0.1% | — | — | — | — | Exchange update, 12 Aug 2020 |
+| 2019-11-09 | The board approved Johnson Controls' request to be de-classified as a promoter. | — | — | ₹717.40 (next session, 2019-11-11) | +9.7% | — | — | — | — | Exchange facts given |
+| 2020-08-12 | The company announced approval for re-classification of Johnson Controls from promoter category to public category. **Control: Galla family (RNGalla Family Private Limited).** | — | — | ₹743.50 | +0.1% | +3.6% | — | — | — | Exchange update, 12 August 2020 |
 
-**Share price over the change:** ₹742.70 on 2020-08-11, the last close before the first step → ₹738.05 on 2026-12-01: **−0.6%** (Nifty 500 +161.0% over the same days).
+**Share price over the change:** ₹654.20 on 2019-11-08, the last close before the first step → ₹738.05 on 2026-12-01: **+12.8%** (Nifty 500 +150.4% over the same days).
 
-**Before:** Johnson Controls was classified as a promoter; its stake, the other promoters' stakes and the public holding are not stated.
+**Before:** Promoters were the Galla family and Johnson Controls; the holdings of each promoter and of the public are not stated.
 
-**After:** Johnson Controls is classified as a public shareholder; its stake, the remaining promoters and the public holding are not stated.
+**After:** The Galla family (RNGalla Family Private Limited) is the only promoter; Johnson Controls is classed as a public shareholder. Holdings are not stated.
 
 - In the documents: “Amara Raja Batteries Limited has informed the Exchange regarding 'Approval for Re-classification of M/s. Johnson Controls (Mauritius) Private Limited from Promoter category to Public Category '.”
 

@@ -6,50 +6,54 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Birlasoft received a request on 19 May 2020 to reclassify certain shareholders from the Promoter and Promoter Group category to Public. On 17 September 2020 it applied to BSE and NSE for that reclassification. The filings do not name the shareholders or show approval.
+**Ownership — A promoter leaves; no new one arrives.** Birlasoft received a request from certain shareholders to be reclassified from the Promoter and Promoter Group category to Public on 19 May 2020. It applied to BSE and NSE for that reclassification on 17 September 2020. The shareholders are not named and no approval is shown.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
 | Incoming | — | — | — | — |
 
-**How the stake was acquired:** Reclassification — Certain promoter and promoter group shareholders asked to be reclassified as public shareholders. The company applied to BSE and NSE for this under Regulation 31A. The filings do not state any sale of shares, the names involved or the stakes.
+**Final shareholding:** . *Basis: Reclassification application filed 17 September 2020; exchange approval not shown.*
+
+**How the stake was acquired:** Reclassification — Nobody arrives. Certain promoter and promoter group shareholders asked to be reclassified as public under Regulation 31A, and the company applied to BSE and NSE for this. The documents do not name them, give their stakes, or show any sale of shares.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Birlasoft received a request on 19 May 2020 to reclassify certain shareholders from the Promoter and Promoter Group category to Public. On 17 September 2020 it applied to BSE and NSE for that reclassification. The filings do not name the shareholders or show approval.
+**What is happening:** Birlasoft received a request from certain shareholders to be reclassified from the Promoter and Promoter Group category to Public on 19 May 2020. It applied to BSE and NSE for that reclassification on 17 September 2020. The shareholders are not named and no approval is shown.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**How the stake was acquired:** Reclassification — Certain promoter and promoter group shareholders asked to be reclassified as public shareholders. The company applied to BSE and NSE for this under Regulation 31A. The filings do not state any sale of shares, the names involved or the stakes.
+**Final shareholding:** . *Basis: Reclassification application filed 17 September 2020; exchange approval not shown.*
+
+**How the stake was acquired:** Reclassification — Nobody arrives. Certain promoter and promoter group shareholders asked to be reclassified as public under Regulation 31A, and the company applied to BSE and NSE for this. The documents do not name them, give their stakes, or show any sale of shares.
 
 **Share price since the announcement:** ₹67.00 (2020-05-19) → ₹301.05 on 2026-12-01: **+25.8% a year** (+349.3% in 6.5 years); Nifty 500 +20.2% a year (+232.9%). Price only, dividends not included.
 
-**How it was structured:** This is a reclassification of promoters only. Birlasoft received a request to move certain shareholders from the Promoter and Promoter Group category to Public, then applied to BSE and NSE for it. The filings show no share transfer, no named shareholders, no holdings and no approval.
+**How it was structured:** Certain unnamed shareholders asked Birlasoft to move them from the Promoter and Promoter Group category to Public. Birlasoft then applied to BSE and NSE for that reclassification. No shares are stated to have changed hands; the step only changes how those holdings are classified. No approval is shown.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | unnamed promoter group shareholders | public category | — | — | — | — | pending |
+| reclassification of promoters | certain promoter group shareholders (unnamed) | public category | — | — | — | — | pending |
 
 *Still pending:* reclassification of promoters (public category): waits on BSE and NSE approval.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2020-05-19 | Birlasoft disclosed receipt of a request to reclassify shareholders from Promoter and Promoter Group to Public. | — | — | ₹67.00 | +6.0% | — | — | — | — | Exchange announcement, 19 May 2020 |
-| 2020-09-17 | Birlasoft disclosed that it had applied to BSE and NSE to reclassify the shareholders from Promoter and Promoter Group to Public. | — | — | ₹194.00 | −2.9% | +189.6% | — | — | — | Exchange announcement, 17 September 2020 |
+| 2020-05-19 | Birlasoft disclosed receipt of a request for reclassification from Promoter and Promoter Group to Public category. | — | — | ₹67.00 | +6.0% | — | — | — | — | Exchange announcement, 19 May 2020 |
+| 2020-09-17 | Birlasoft told the exchanges it had applied to BSE and NSE to reclassify the shareholders from Promoter and Promoter Group to Public. | — | — | ₹194.00 | −2.9% | +189.6% | — | — | — | Exchange announcement, 17 September 2020 |
 
 **Share price over the change:** ₹63.20 on 2020-05-18, the last close before the first step → ₹301.05 on 2026-12-01: **+376.3%** (Nifty 500 +234.7% over the same days).
 
-**Before:** Not stated. The filings do not name the promoters or give any promoter or public holding.
+**Before:** Not stated. The documents do not give the holdings of the promoters, the promoter group or the public.
 
-**After:** Not stated. On approval, the unnamed shareholders would be classified as public; no holdings are given.
+**After:** Not stated. The requesting shareholders would be classed as public if the reclassification is approved; their holdings are not given.
 
-**Still to come:** BSE and NSE approval of the reclassification; no expected date is stated.
+**Still to come:** BSE and NSE approval of the reclassification application; no expected date is stated.
 
 - In the documents: “BIRLASOFT LIMITED has informed the Exchange regarding 'Announcement under Regulation 30 - Intimation of receipt of request for re-classification from Promoter and Promoter Group to Public category under Regulation 30 and 31A of SEBI (Listing Obligations Disclosure Requirements) Regulations, 2015 ( Listing Regulations )'.”
 

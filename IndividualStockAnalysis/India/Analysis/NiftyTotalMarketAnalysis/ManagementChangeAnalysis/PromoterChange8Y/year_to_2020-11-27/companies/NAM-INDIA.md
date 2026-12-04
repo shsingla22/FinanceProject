@@ -6,35 +6,35 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Reliance Capital is being reclassified from Promoter and Promoter Group to Public category. SEBI approved on 8 September 2020 and shareholders approved by postal ballot on 27 October 2020. The company applied to the stock exchanges for their approval on 18 November 2020.
+**Ownership — A promoter leaves; no new one arrives.** Reliance Capital, the former co-promoter, is being reclassified from Promoter and Promoter Group to Public. The board resolved this on 27 July 2020, SEBI and shareholders approved, and the company applied to the exchanges on 18 November 2020. Nippon Life remains the promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Reliance Capital Limited | corporate parent | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Reliance Capital: not stated; Staying promoter — Nippon Life Insurance: **53.46%** on completion. *Basis: Nippon's holding as of 27 August 2019; reclassification awaiting stock exchange approval.*
+**Final shareholding:** Outgoing promoter — Reliance Capital: not stated; Staying promoter — Nippon Life Insurance: not stated.
 
-**How the promoter left:** Reclassification — Reliance Capital is leaving by reclassification of its shareholding from Promoter and Promoter Group to Public category under Regulation 31A. The board resolved on 27 July 2020, SEBI approved, shareholders approved by postal ballot, and the exchanges' approval was requested.
+**How the promoter left:** Reclassification — Nobody arrived. Reliance Capital is leaving by reclassification from Promoter and Promoter Group to Public: board resolution on 27 July 2020, SEBI approval on 8 September 2020, shareholder approval by postal ballot declared 27 October 2020, and an application to the exchanges on 18 November 2020.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Reliance Capital is being reclassified from Promoter and Promoter Group to Public category. SEBI approved on 8 September 2020 and shareholders approved by postal ballot on 27 October 2020. The company applied to the stock exchanges for their approval on 18 November 2020.
+**What is happening:** Reliance Capital, the former co-promoter, is being reclassified from Promoter and Promoter Group to Public. The board resolved this on 27 July 2020, SEBI and shareholders approved, and the company applied to the exchanges on 18 November 2020. Nippon Life remains the promoter.
 
 - **Leaving as promoter:** Reliance Capital
-- **Staying as promoter:** Nippon Life Insurance, was 53.46%
+- **Staying as promoter:** Nippon Life Insurance, was 75%
 - **Arriving as promoter:** nobody
-- **Control:** Nippon Life Insurance; Reliance Capital also classed as promoter → Nippon Life Insurance (sole promoter, once the exchanges approve the reclassification)
+- **Control:** Nippon Life Insurance; Reliance Capital still classed as promoter → Nippon Life Insurance (sole promoter)
 
-**Final shareholding:** Outgoing promoter — Reliance Capital: not stated; Staying promoter — Nippon Life Insurance: **53.46%** on completion. *Basis: Nippon's holding as of 27 August 2019; reclassification awaiting stock exchange approval.*
+**Final shareholding:** Outgoing promoter — Reliance Capital: not stated; Staying promoter — Nippon Life Insurance: not stated.
 
-**How the promoter left:** Reclassification — Reliance Capital is leaving by reclassification of its shareholding from Promoter and Promoter Group to Public category under Regulation 31A. The board resolved on 27 July 2020, SEBI approved, shareholders approved by postal ballot, and the exchanges' approval was requested.
+**How the promoter left:** Reclassification — Nobody arrived. Reliance Capital is leaving by reclassification from Promoter and Promoter Group to Public: board resolution on 27 July 2020, SEBI approval on 8 September 2020, shareholder approval by postal ballot declared 27 October 2020, and an application to the exchanges on 18 November 2020.
 
-**Share price since the announcement:** ₹270.25 (2020-07-27) → ₹984.70 on 2026-12-01: **+22.6% a year** (+264.4% in 6.3 years); Nifty 500 +16.9% a year (+168.7%). Price only, dividends not included.
+**Share price since the announcement:** ₹277.10 (2020-07-28) → ₹984.70 on 2026-12-01: **+22.1% a year** (+255.4% in 6.3 years); Nifty 500 +16.6% a year (+165.3%). Price only, dividends not included.
 
-**How it was structured:** Nippon Life Insurance acquired 10.59% from public shareholders through a mandatory open offer in August 2019, lifting its holding to 53.46% and making the company its subsidiary. Reliance Capital is then being reclassified from promoter to public: no shares move, and Nippon Life Insurance becomes sole promoter once the exchanges approve.
+**How it was structured:** Nippon Life first bought 64,815,152 shares (10.59%) from public shareholders in a mandatory open offer, taking it to 53.46% and making the company its subsidiary. Reliance Capital is then reclassified from promoter to public. No shares move in that step; it leaves Nippon Life as sole promoter. The exchanges' approval is pending.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
@@ -45,24 +45,24 @@
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-05-23 | The company sent an earlier communication to the exchange; its content is not stated. | — | — | ₹234.50 | +7.5% | — | — | — | — | Company update, 27 Aug 2019 |
-| 2019-08-27 | The company disclosed that Nippon Life Insurance acquired open-offer shares, reaching 327,210,152 shares and making the company its subsidiary. **Control: Nippon Life Insurance.** | 64,815,152 shares (10.59%) | — | ₹257.00 | +2.4% | +9.6% | — | 53.46% | — | Company update, 27 Aug 2019 |
-| 2019-08-28 | Morgan Stanley India submitted the post-offer public announcement for the open offer to the exchange. **Control: Nippon Life Insurance.** | — | — | ₹276.90 | +7.7% | +7.7% | — | — | — | Post Offer Announcement, 28 Aug 2019 |
-| 2020-07-27 | The board passed a resolution on reclassifying Reliance Capital, and the company wrote to the exchanges about it. **Control: Nippon Life Insurance.** | — | — | ₹270.25 | −3.4% | −2.4% | — | — | — | Company update, 18 Nov 2020 |
-| 2020-09-08 | SEBI issued its approval letter, saying the company may also obtain shareholder approval for reclassifying Reliance Capital. **Control: Nippon Life Insurance.** | — | — | ₹279.75 | −0.6% | +3.5% | — | — | — | Company update, 18 Nov 2020 |
-| 2020-09-09 | The company sent the exchanges a letter enclosing SEBI's approval letter. **Control: Nippon Life Insurance.** | — | — | ₹276.10 | −1.3% | −1.3% | — | — | — | Company update, 18 Nov 2020 |
-| 2020-10-27 | Postal ballot results were declared and disclosed: shareholders approved reclassifying Reliance Capital from promoter to public. **Control: Nippon Life Insurance.** | — | — | ₹273.25 | +0.5% | −1.0% | — | — | — | Company update, 18 Nov 2020 |
-| 2020-11-18 | The company applied to the stock exchanges under Regulation 31A to record and approve Reliance Capital's reclassification. **Control: Nippon Life Insurance.** | — | — | ₹298.60 | +3.2% | +9.3% | — | — | — | Company update, 18 Nov 2020 |
+| 2019-05-23 | The company sent the exchange an earlier communication, which the open-offer update refers to; its content is not stated. | — | — | ₹234.50 | +7.5% | — | — | — | — | Company update, 27 Aug 2019 |
+| 2019-08-27 | The company disclosed that Nippon Life acquired 64,815,152 shares in the mandatory open offer, making the company its subsidiary. **Control: Nippon Life Insurance.** | 64,815,152 shares (10.59%) | — | ₹257.00 | +2.4% | +9.6% | — | 53.46% | — | Company update, 27 Aug 2019 |
+| 2019-08-28 | Morgan Stanley India filed the post-offer public announcement for the open offer with the exchange. | — | — | ₹276.90 | +7.7% | +7.7% | — | — | — | Post Offer Announcement, 28 Aug 2019 |
+| 2020-07-27 | The board passed the resolution on reclassifying Reliance Capital, and the company informed the exchanges. **Control: Nippon Life Insurance.** | — | — | ₹270.25 | −3.4% | −2.4% | — | — | — | Company update, 18 Nov 2020 |
+| 2020-09-08 | SEBI issued its approval letter, saying the company may also obtain shareholders' approval for the reclassification. **Control: Nippon Life Insurance.** | — | — | ₹279.75 | −0.6% | +3.5% | — | — | — | Company update, 18 Nov 2020 |
+| 2020-09-09 | The company wrote to the exchanges enclosing SEBI's approval letter. **Control: Nippon Life Insurance.** | — | — | ₹276.10 | −1.3% | −1.3% | — | — | — | Company update, 18 Nov 2020 |
+| 2020-10-27 | Postal ballot results were declared: shareholders approved reclassifying Reliance Capital's shareholding from promoter to public. **Control: Nippon Life Insurance.** | — | — | ₹273.25 | +0.5% | −1.0% | — | — | — | Company update, 18 Nov 2020 |
+| 2020-11-18 | The company applied to the stock exchanges under Regulation 31A to record and approve Reliance Capital's reclassification to public. **Control: Nippon Life Insurance.** | — | — | ₹298.60 | +3.2% | +9.3% | — | — | — | Company update, 18 Nov 2020 |
 
 **Share price over the change:** ₹218.15 on 2019-05-22, the last close before the first step → ₹984.70 on 2026-12-01: **+351.4%** (Nifty 500 +152.6% over the same days).
 
-**Before:** Not stated for the period before the open offer. Before the reclassification: Nippon Life Insurance 53.46% (promoter); Reliance Capital also classed as promoter, holding not stated; public not stated.
+**Before:** Before the reclassification: Nippon Life Insurance 75% (exchange facts) and in control; Reliance Capital still classed as promoter, holding not stated; public holding not stated.
 
-**After:** Nippon Life Insurance 53.46%, sole promoter once the exchanges approve. Reliance Capital's holding, not stated, moves to the public category; total public holding not stated.
+**After:** On completion: Nippon Life Insurance is sole promoter, holding not stated; Reliance Capital's shareholding, size not stated, counts as public.
 
-**Still to come:** Stock exchanges' approval of Reliance Capital's reclassification from promoter to public, applied for on 18 November 2020; expected date not stated.
+**Still to come:** The stock exchanges must take the reclassification of Reliance Capital on record and approve it; expected date not stated.
 
-- In the documents: “Accordingly, the Company has already successfully obtained the said shareholder s approval through postal ballot, the voting results whereof were recently declared on October 27, 2020, for the re-classification of RCAPs shareholding in the Company from Promoter and Promoter Group to Public category; and 3.”
+- In the documents: “In light of the above and in terms of the SEBI approval letter dated September 8, 2020, we have today made submission under Regulations 31A(2) and 31A(3)(a) with respect to the re-classification of Reliance Capital Limited from the Promoter and Promoter Group category to Public category and request the stock exchanges to kindly take such re-classification on record and grant its approval.”
 
 *Filings read for the ownership:* 2020-11-18 Updates · 2019-08-28 Post Offer Public Announcement · 2019-08-27 Updates
 
@@ -88,7 +88,7 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NAM-INDIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹279.80 on 2020-07-24 (the close before) → ₹290.40 on 2020-11-27: **+3.8%**; Nifty 500 +18.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+**Share price since the announcement:** ₹270.25 on 2020-07-27 (the close before) → ₹290.40 on 2020-11-27: **+7.5%**; Nifty 500 +18.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

@@ -6,52 +6,53 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Promoters Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved it at the AGM held on 31 July, and the stock exchanges approved the reclassification by letter dated 25 March 2019.
+**Ownership — A promoter leaves; no new one arrives.** Promoters Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved this at the AGM on 31 July 2018, and the stock exchanges approved the reclassification by letter dated 25 March 2019. No new promoter arrived.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | Jagdish Jain | founder family | — | — |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Jagdish Jain; Seema Jain: not stated. *Basis: After stock exchange approval of the reclassification by letter dated 25 March 2019.*
+**Final shareholding:** Outgoing promoter — Jagdish Jain; Seema Jain: not stated. *Basis: After stock exchange approval of reclassification by letter dated 25 March 2019; holdings not stated.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders; shareholders approved at the AGM and the stock exchanges approved by letter dated 25 March 2019. Their shareholding is not stated.
+**How the promoter left:** Reclassification — Nobody arrived. Jagdish Jain and Seema Jain left the promoter group by reclassification as public shareholders, on their own application, approved by shareholders at the AGM of 31 July 2018 and by the stock exchanges on 25 March 2019. No sale is stated.
 
 - mode: reclassification of promoters · control does not change
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Promoters Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved it at the AGM held on 31 July, and the stock exchanges approved the reclassification by letter dated 25 March 2019.
+**What is happening:** Promoters Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved this at the AGM on 31 July 2018, and the stock exchanges approved the reclassification by letter dated 25 March 2019. No new promoter arrived.
 
 - **Leaving as promoter:** Jagdish Jain; Seema Jain
 - **Staying as promoter:** nobody
 - **Arriving as promoter:** nobody
 - **Control:** not stated → not stated
 
-**Final shareholding:** Outgoing promoter — Jagdish Jain; Seema Jain: not stated. *Basis: After stock exchange approval of the reclassification by letter dated 25 March 2019.*
+**Final shareholding:** Outgoing promoter — Jagdish Jain; Seema Jain: not stated. *Basis: After stock exchange approval of reclassification by letter dated 25 March 2019; holdings not stated.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders; shareholders approved at the AGM and the stock exchanges approved by letter dated 25 March 2019. Their shareholding is not stated.
+**How the promoter left:** Reclassification — Nobody arrived. Jagdish Jain and Seema Jain left the promoter group by reclassification as public shareholders, on their own application, approved by shareholders at the AGM of 31 July 2018 and by the stock exchanges on 25 March 2019. No sale is stated.
 
 **Share price since the announcement:** ₹41.80 (2019-03-27); ₹8.36 in today's shares → ₹202.80 on 2026-12-01: **+51.4% a year** (+2325.8% in 7.7 years); Nifty 500 +13.0% a year (+155.2%). Price only, dividends not included. Allows for: FVSPLT FRM RS 10 TO RS 2 on 2024-03-22.
 
-**How it was structured:** No shares changed hands in the documents. Jagdish Jain and Seema Jain applied to be reclassified from promoters to public shareholders. Shareholders approved it at the AGM on 31 July (year not stated). The stock exchanges approved it by letter dated 25 March 2019. Their holdings are not stated.
+**How it was structured:** A single leg: promoters Jagdish Jain and Seema Jain applied to be reclassified as public shareholders. Shareholders approved this at the AGM on 31 July 2018, and the stock exchanges approved it on 25 March 2019. No shares changed hands and no new promoter came in. Their holdings are not stated.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Jagdish Jain and Seema Jain | public shareholder category | — | — | — | — | completed |
+| reclassification of promoters | Jagdish Jain and Seema Jain (promoters) | public shareholders category | — | — | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2019-03-25 | The stock exchanges approved by letter the reclassification of Jagdish Jain and Seema Jain from promoters to public shareholders. | — | — | ₹44.20 | −0.5% | — | — | — | — | Exchange update, 27 March 2019 |
-| 2019-03-27 | Refex informed the exchange that the reclassification of Jagdish Jain and Seema Jain had been approved. | — | — | ₹41.80 | −5.0% | −5.4% | — | — | — | Exchange update, 27 March 2019 |
+| 2018-07-31 | Shareholders approved, at the AGM, reclassifying Jagdish Jain and Seema Jain from promoters to public shareholders. | — | — | ₹13.70 | +8.7% | — | — | — | — | Exchange disclosure, 27 March 2019 |
+| 2019-03-25 | The stock exchanges approved the reclassification of Jagdish Jain and Seema Jain as public shareholders by letter. | — | — | ₹44.20 | −0.5% | +222.6% | — | — | — | Exchange disclosure, 27 March 2019 |
+| 2019-03-27 | Refex disclosed to the exchange that the stock exchanges had approved the promoters' reclassification. | — | — | ₹41.80 | −5.0% | −5.4% | — | — | — | Exchange disclosure, 27 March 2019 |
 
-**Share price over the change:** ₹44.40 on 2019-03-22, the last close before the first step → ₹202.80 on 2026-12-01: **+2183.8%** (Nifty 500 +155.2% over the same days).
+**Share price over the change:** ₹12.60 on 2018-07-30, the last close before the first step → ₹202.80 on 2026-12-01: **+7947.6%** (Nifty 500 +152.1% over the same days).
 
 *The moves allow for: FVSPLT FRM RS 10 TO RS 2 on 2024-03-22. The prices shown are the closes as they traded on each date.*
 
-**Before:** Jagdish Jain and Seema Jain were classified as promoters; their holdings, any other promoters' holdings and the public holding are not stated.
+**Before:** Jagdish Jain and Seema Jain were classified as promoters. Their holdings, the promoter group total and the public holding are not stated.
 
-**After:** Jagdish Jain and Seema Jain are classified as public shareholders; their holdings are not stated. Remaining promoter holding and control are not stated.
+**After:** Jagdish Jain and Seema Jain are now classified as public shareholders. Their holdings and the remaining promoter group holding are not stated. No new promoter came in.
 
 - In the documents: “Stock exchanges after reviewing and verifying approved Re classification vide its letter dated 25.03.2019 of Mr Jagdish jain and Mrs Seema jain.”
 

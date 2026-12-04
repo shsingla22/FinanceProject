@@ -5,16 +5,19 @@
   "2019-11-28"
  ],
  "E1": {
-  "filings": 1783,
+  "filings": 1882,
   "by_status": {
-   "read": 1774,
+   "read": 1873,
    "failed": 1,
    "no-text": 8
   },
   "read_pct": 99.5,
   "by_category": {
    "Acquisition": {
-    "read": 27
+    "read": 30
+   },
+   "Allotment of Securities": {
+    "read": 35
    },
    "Amalgamation/Merger": {
     "read": 70
@@ -62,9 +65,12 @@
     "read": 308
    },
    "Diversification/Disinvestment": {
-    "read": 2
+    "read": 4
    },
    "GDRs/GDS": {
+    "read": 1
+   },
+   "Interest Rates Updates": {
     "read": 1
    },
    "Investor Presentation": {
@@ -73,8 +79,11 @@
    "Issue of Securities": {
     "read": 1
    },
+   "Memorandum of Understanding/Agreements": {
+    "read": 1
+   },
    "News Clarification": {
-    "read": 5
+    "read": 7
    },
    "Offer For Sale-Stock Exchange Mechanism": {
     "read": 4
@@ -88,16 +97,16 @@
     "no-text": 8
    },
    "Outcome of Board Meeting": {
-    "read": 10
+    "read": 13
    },
    "Post Offer Public Announcement": {
     "read": 6
    },
    "Preferential issue": {
-    "read": 1
+    "read": 12
    },
    "Press Release": {
-    "read": 20
+    "read": 27
    },
    "Public Announcement - Delisting": {
     "read": 1
@@ -109,7 +118,7 @@
     "read": 1
    },
    "Raising of Funds": {
-    "read": 2
+    "read": 5
    },
    "Reply to Clarification Sought": {
     "read": 38
@@ -118,13 +127,13 @@
     "read": 88
    },
    "Shareholders meeting": {
-    "read": 1
+    "read": 3
    },
    "Trading Window": {
     "read": 6
    },
    "Updates": {
-    "read": 266
+    "read": 295
    },
    "Voluntary Delisting": {
     "read": 3
@@ -155,7 +164,7 @@
     "change": -6.38,
     "crossed": [],
     "verdict": "dilution_only",
-    "what": "The promoter-and-group holding fell from 70.83% at 31 March 2019 to 64.45% at 29 June 2019 and stayed there through September 2019. No filing explains the fall. Nothing shows any promoter arriving or leaving; a share issue is assumed, not documented.",
+    "what": "The promoter group's holding fell from 70.83% to 64.45% because the company allotted 2,26,29,310 new shares to qualified institutional buyers at \u20b9928 on 29 June 2019, raising \u20b92,100 crore. No promoter arrived or left. The promoter group still holds a majority.",
     "reviewed": ""
    }
   ]
@@ -165,20 +174,20 @@
   "read_as_ownership_change": 9,
   "others": [
    {
-    "symbol": "LINDEINDIA",
+    "symbol": "KPITTECH",
     "verdict": "stake_change_no_control_change",
-    "what": "Linde AG merged with Praxair under a new holding company, Linde plc, on 31 October 2018, triggering a mandatory open offer. The promoter's delisting attempt failed in January 2019. The open offer closed in September 2019; The BOC Group moved from 75.00% to 75.03%.",
+    "what": "The KPIT Promoter Group (Proficient Finstock LLP, Kishor Patil and persons acting in concert) agreed to buy 25.50% from co-promoters National Engineering Industries and Central India Industries at \u20b943.95. The mandatory open offer drew only 10,769 shares. The sellers keep 3.00%.",
     "reviewed": ""
    },
    {
     "symbol": "SBILIFE",
     "verdict": "stake_change_no_control_change",
-    "what": "State Bank of India, one of the promoters of SBI Life, informed the exchange of an offer for sale of SBI Life equity shares through the stock exchange mechanism. The size of the sale is not stated. SBI is described as remaining one of its promoters.",
+    "what": "Two promoters sold blocks through stock-exchange offers for sale. BNP Paribas Cardif offered up to 2.5 crore shares in June 2019 and State Bank of India offered up to 3.5 crore shares in September 2019. Nothing in the documents shows either ceasing to be a promoter.",
     "reviewed": ""
    }
   ],
   "unreviewed": [
-   "LINDEINDIA",
+   "KPITTECH",
    "SBILIFE"
   ]
  },
@@ -398,40 +407,19 @@
  "E8": {
   "seat_changes": 0,
   "seat_verified": 0,
-  "ownership": 26,
-  "ownership_verified": 24,
-  "verified_pct": 92.3,
-  "unverified": [
-   {
-    "symbol": "AUBANK",
-    "seat": "ownership",
-    "checks": {
-     "names_in_record": false,
-     "quote_in_documents": true,
-     "final_holdings_in_record": null
-    },
-    "quote": "AU Small Finance Bank Limited has informed the Exchange regarding 'Intimation for approval of reclassification of promoter group by BSE Ltd and National Stock E"
-   },
-   {
-    "symbol": "SUDARSCHEM",
-    "seat": "ownership",
-    "checks": {
-     "names_in_record": false,
-     "quote_in_documents": true,
-     "final_holdings_in_record": null
-    },
-    "quote": "Sudarshan Chemical Industries Limited has informed the Exchange regarding Outcome of Board Meeting held on February 08, 2019., regarding requests received for R"
-   }
-  ],
-  "buyers_profiled": 8,
-  "buyers_quote_verified": 8,
+  "ownership": 23,
+  "ownership_verified": 23,
+  "verified_pct": 100.0,
+  "unverified": [],
+  "buyers_profiled": 9,
+  "buyers_quote_verified": 9,
   "judge_failures": []
  },
  "E9": {
-  "timelines": 26,
-  "read": 26,
-  "with_steps": 15,
-  "agree_with_register": 1,
+  "timelines": 23,
+  "read": 23,
+  "with_steps": 17,
+  "agree_with_register": 2,
   "differ": [],
   "rows": [
    {
@@ -462,8 +450,8 @@
     "symbol": "ATGL",
     "read": true,
     "legs": 3,
-    "steps": 16,
-    "shown": 6,
+    "steps": 11,
+    "shown": 4,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -486,10 +474,10 @@
     "symbol": "COFORGE",
     "read": true,
     "legs": 6,
-    "steps": 46,
+    "steps": 48,
     "shown": 33,
     "exchange_rows": 0,
-    "documents_say": 70.05,
+    "documents_say": 30.2,
     "register_says": null,
     "gap": null,
     "reviewed": ""
@@ -498,8 +486,8 @@
     "symbol": "EPL",
     "read": true,
     "legs": 3,
-    "steps": 17,
-    "shown": 7,
+    "steps": 16,
+    "shown": 6,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -510,10 +498,10 @@
     "symbol": "FORTIS",
     "read": true,
     "legs": 3,
-    "steps": 23,
-    "shown": 12,
+    "steps": 19,
+    "shown": 11,
     "exchange_rows": 0,
-    "documents_say": 31.1,
+    "documents_say": null,
     "register_says": null,
     "gap": null,
     "reviewed": ""
@@ -522,8 +510,8 @@
     "symbol": "GABRIEL",
     "read": true,
     "legs": 1,
-    "steps": 3,
-    "shown": 1,
+    "steps": 4,
+    "shown": 4,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -543,23 +531,11 @@
     "reviewed": ""
    },
    {
-    "symbol": "GOKEX",
-    "read": true,
-    "legs": 1,
-    "steps": 1,
-    "shown": 1,
-    "exchange_rows": 0,
-    "documents_say": null,
-    "register_says": null,
-    "gap": null,
-    "reviewed": ""
-   },
-   {
     "symbol": "IDBI",
     "read": true,
     "legs": 5,
-    "steps": 34,
-    "shown": 6,
+    "steps": 32,
+    "shown": 7,
     "exchange_rows": 0,
     "documents_say": 79.5,
     "register_says": null,
@@ -579,13 +555,13 @@
     "reviewed": ""
    },
    {
-    "symbol": "KPITTECH",
+    "symbol": "LINDEINDIA",
     "read": true,
-    "legs": 4,
-    "steps": 22,
-    "shown": 9,
+    "legs": 3,
+    "steps": 42,
+    "shown": 5,
     "exchange_rows": 0,
-    "documents_say": null,
+    "documents_say": 75.03,
     "register_says": null,
     "gap": null,
     "reviewed": ""
@@ -605,9 +581,9 @@
    {
     "symbol": "NAM-INDIA",
     "read": true,
-    "legs": 5,
-    "steps": 19,
-    "shown": 11,
+    "legs": 4,
+    "steps": 22,
+    "shown": 13,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -630,7 +606,7 @@
     "symbol": "OLECTRA",
     "read": true,
     "legs": 5,
-    "steps": 23,
+    "steps": 20,
     "shown": 9,
     "exchange_rows": 0,
     "documents_say": 26.04,
@@ -641,13 +617,13 @@
    {
     "symbol": "RECLTD",
     "read": true,
-    "legs": 2,
-    "steps": 2,
+    "legs": 1,
+    "steps": 4,
     "shown": 1,
     "exchange_rows": 1,
-    "documents_say": null,
+    "documents_say": 60.64,
     "register_says": 60.64,
-    "gap": null,
+    "gap": 0.0,
     "reviewed": ""
    },
    {
@@ -666,8 +642,8 @@
     "symbol": "REFEX",
     "read": true,
     "legs": 1,
-    "steps": 2,
-    "shown": 2,
+    "steps": 3,
+    "shown": 3,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -677,8 +653,8 @@
    {
     "symbol": "RENUKA",
     "read": true,
-    "legs": 2,
-    "steps": 4,
+    "legs": 1,
+    "steps": 3,
     "shown": 3,
     "exchange_rows": 0,
     "documents_say": null,
@@ -692,18 +668,6 @@
     "legs": 1,
     "steps": 2,
     "shown": 2,
-    "exchange_rows": 0,
-    "documents_say": null,
-    "register_says": null,
-    "gap": null,
-    "reviewed": ""
-   },
-   {
-    "symbol": "SONATSOFTW",
-    "read": true,
-    "legs": 1,
-    "steps": 1,
-    "shown": 1,
     "exchange_rows": 0,
     "documents_say": null,
     "register_says": null,
@@ -733,26 +697,14 @@
     "register_says": null,
     "gap": null,
     "reviewed": ""
-   },
-   {
-    "symbol": "WELENT",
-    "read": true,
-    "legs": 1,
-    "steps": 2,
-    "shown": 2,
-    "exchange_rows": 0,
-    "documents_say": null,
-    "register_says": null,
-    "gap": null,
-    "reviewed": ""
    }
   ]
  },
  "E10": {
   "price_files_to": "2026-12-01",
   "sessions": 5,
-  "reported_companies": 26,
-  "reported_trading": 26,
+  "reported_companies": 23,
+  "reported_trading": 23,
   "reported_not_trading": [],
   "listing_unknown": 0,
   "left_out": [],
@@ -774,20 +726,27 @@
     "read_as": "stays listed",
     "in_report": true,
     "reviewed": ""
+   },
+   {
+    "symbol": "LINDEINDIA",
+    "filings": 16,
+    "first": "2018-11-01",
+    "passage": "Regulations and as disclosed in the Letter of Offer, the shareholders who had tendered their equity shares in Delisting Offer had been provided a period to withdraw their bid shares from January 30, 2019 to February 12, 2019. After February 12, 2019, bein",
+    "read_as": "stays listed",
+    "in_report": true,
+    "reviewed": ""
    }
   ],
   "unreviewed": []
  },
  "E11": {
-  "changes": 26,
-  "both_sides_stated": 15,
+  "changes": 23,
+  "both_sides_stated": 14,
   "not_stated": [
-   "AUBANK",
    "FORTIS",
    "GABRIEL",
    "GESHIP",
-   "GOKEX",
-   "RECLTD",
+   "NAM-INDIA",
    "REDINGTON",
    "REFEX",
    "SARDAEN",
@@ -795,10 +754,12 @@
    "WELCORP"
   ],
   "figure_not_in_record": [],
-  "route_stated": 26,
+  "route_stated": 23,
   "no_route": [],
   "agree_with_register": 0,
-  "differ_from_register": [],
+  "differ_from_register": [
+   "RECLTD"
+  ],
   "open_offer_mismatch": [],
   "rows": [
    {
@@ -852,7 +813,7 @@
    {
     "symbol": "AUBANK",
     "status": "completed",
-    "outgoing": null,
+    "outgoing": "n/a",
     "incoming": "n/a",
     "staying": "n/a",
     "new_promoter_group": null,
@@ -908,7 +869,7 @@
     "register_date": "",
     "gap": null,
     "in_record": true,
-    "routes": "Preferential issue + Reclassification + Open offer",
+    "routes": "Preferential issue + Open offer",
     "says_open_offer": true,
     "open_offer_filing": true,
     "reviewed": ""
@@ -934,26 +895,10 @@
     "status": "in progress",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": 30.07,
-    "new_promoter_group": 30.07,
+    "staying": null,
+    "new_promoter_group": null,
     "register": 30.07,
     "register_date": "2019-09-30",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
-    "symbol": "GOKEX",
-    "status": "completed",
-    "outgoing": null,
-    "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
-    "register": null,
-    "register_date": "",
     "gap": null,
     "in_record": null,
     "routes": "Reclassification",
@@ -982,7 +927,7 @@
     "status": "in progress",
     "outgoing": "n/a",
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -994,17 +939,17 @@
     "reviewed": ""
    },
    {
-    "symbol": "KPITTECH",
-    "status": "in progress",
-    "outgoing": 3.0,
-    "incoming": "n/a",
-    "staying": 38.6,
-    "new_promoter_group": 38.6,
+    "symbol": "LINDEINDIA",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 75.03,
+    "staying": 75.03,
+    "new_promoter_group": 150.06,
     "register": null,
     "register_date": "",
     "gap": null,
     "in_record": true,
-    "routes": "Share purchase (buyout) + Open offer",
+    "routes": "Parent acquired (indirect) + Open offer",
     "says_open_offer": true,
     "open_offer_filing": true,
     "reviewed": ""
@@ -1014,7 +959,7 @@
     "status": "in progress",
     "outgoing": "n/a",
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1027,16 +972,16 @@
    },
    {
     "symbol": "NAM-INDIA",
-    "status": "in progress",
-    "outgoing": 10.59,
+    "status": "completed",
+    "outgoing": null,
     "incoming": "n/a",
     "staying": 75.0,
     "new_promoter_group": 75.0,
     "register": null,
     "register_date": "",
     "gap": null,
-    "in_record": true,
-    "routes": "Market sale / OFS + Share purchase (buyout) + Open offer",
+    "in_record": null,
+    "routes": "Market sale / OFS + Open offer + Share purchase (buyout)",
     "says_open_offer": true,
     "open_offer_filing": true,
     "reviewed": ""
@@ -1046,7 +991,7 @@
     "status": "completed",
     "outgoing": "n/a",
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1075,16 +1020,16 @@
    },
    {
     "symbol": "RECLTD",
-    "status": "in progress",
-    "outgoing": "n/a",
-    "incoming": null,
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 52.63,
     "staying": "n/a",
-    "new_promoter_group": null,
+    "new_promoter_group": 52.63,
     "register": 60.64,
     "register_date": "2015-12-31",
-    "gap": null,
-    "in_record": null,
-    "routes": "Other",
+    "gap": 8.01,
+    "in_record": true,
+    "routes": "Share purchase (buyout)",
     "says_open_offer": false,
     "open_offer_filing": false,
     "reviewed": ""
@@ -1154,27 +1099,11 @@
     "reviewed": ""
    },
    {
-    "symbol": "SONATSOFTW",
-    "status": "completed",
-    "outgoing": "n/a",
-    "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
-    "register": null,
-    "register_date": "",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
     "symbol": "SUDARSCHEM",
     "status": "in progress",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1190,23 +1119,7 @@
     "status": "in progress",
     "outgoing": null,
     "incoming": "n/a",
-    "staying": "n/a",
-    "new_promoter_group": null,
-    "register": null,
-    "register_date": "",
-    "gap": null,
-    "in_record": null,
-    "routes": "Reclassification",
-    "says_open_offer": false,
-    "open_offer_filing": false,
-    "reviewed": ""
-   },
-   {
-    "symbol": "WELENT",
-    "status": "in progress",
-    "outgoing": "n/a",
-    "incoming": "n/a",
-    "staying": "n/a",
+    "staying": null,
     "new_promoter_group": null,
     "register": null,
     "register_date": "",
@@ -1219,11 +1132,10 @@
    }
   ],
   "unreviewed": [
-   "AUBANK",
    "FORTIS",
    "GABRIEL",
    "GESHIP",
-   "GOKEX",
+   "NAM-INDIA",
    "RECLTD",
    "REDINGTON",
    "REFEX",
@@ -1233,21 +1145,21 @@
   ]
  },
  "E12": {
-  "timeline_rows": 256,
-  "priced": 229,
+  "timeline_rows": 265,
+  "priced": 241,
   "future_dates": 0,
-  "no_price": 27,
+  "no_price": 24,
   "compared": 0,
   "agree": 0,
   "differ": [],
   "second_source": "_all_daily_long.csv",
-  "actions": 10,
-  "actions_borne_out": 10,
+  "actions": 8,
+  "actions_borne_out": 8,
   "actions_not_borne_out": [],
   "returns": {
-   "changes": 26,
-   "with_both_prices": 25,
-   "with_cagr": 25
+   "changes": 23,
+   "with_both_prices": 22,
+   "with_cagr": 22
   },
   "unreviewed": []
  },
