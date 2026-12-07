@@ -1,0 +1,52 @@
+# PriceVolume
+
+Daily price and volume of every NiftyTotalMarket company, from the exchanges'
+own end-of-day files.
+
+| Source | What is taken |
+|---|---|
+| NSE bhavcopy (`nsearchives.nseindia.com/content/cm/`) | open, high, low, close, previous close, volume, traded value, trades |
+| BSE bhavcopy (`www.bseindia.com/download/BhavCopy/Equity/`) | the company's BSE close, volume and traded value |
+| NSE index closes (`nsearchives.nseindia.com/content/indices/`) | Nifty 500, Nifty 50, Nifty Total Market, Midcap 150, Smallcap 250 |
+| NSE daily bundle, corporate-action file (`…/archives/equities/bhavcopy/pr/`) | splits, bonuses, consolidations, demergers and their ex-dates |
+
+The exchanges' common file layout begins on 8 July 2024, the first day read.
+Weekends are asked for too, since the exchanges open for the Budget and for
+Diwali.
+
+## Files — `NiftyTotalMarket/`
+
+| File | What |
+|---|---|
+| `<SYMBOL>.csv` | One row per trading day: `date, open, high, low, close, prev_close, volume_nse, value_nse, trades_nse, close_bse, volume_bse, value_bse, volume_total, series, adj_factor` |
+| `_indices.csv` | `date, index, open, high, low, close` |
+| `_corporate_actions.csv` | Every action applied or set aside: its factor, where it came from (NSE's stated ratio, the market's ratio for a demerger, or the price when NSE's file is silent), and whether the ex-date's price bears it out |
+| `_corporate_actions_raw.csv` | What NSE's files listed |
+| `_universe.csv` | symbol, ISIN, BSE scrip code, first and last day on file |
+| `_days.csv` | Every day asked for and what each source answered |
+| `_fetched_at.txt` | When the store was last refreshed |
+
+Prices are stored **as they traded**. `adj_factor` is 1 except on an ex-date,
+where it is what one old share's price becomes (0.1 for a 10-for-1 split,
+0.5 for a 1:1 bonus). `fetch_price_volume.adjusted(rows)` multiplies every
+earlier price by the later factors and divides earlier volumes by them.
+
+A company is followed by its ISIN, then by its NSE symbol (a split changes
+the ISIN), then by its earlier symbols from NSE's list of symbol changes. On
+BSE it is followed by the ISIN NSE gives that day, then by its scrip code.
+
+## Refresh
+
+```bash
+python3 fetch_price_volume.py                     # every day missing, up to today (only those)
+python3 fetch_price_volume.py --until 2026-12-31
+python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files again
+python3 fetch_price_volume.py --rebuild           # forget the store and read every day again
+```
+
+This is independent of every skill. Running it again reads only the days not
+yet on file and rewrites the per-company files with their factors.
+
+The older `VolumeAndPricing/` folder holds Yahoo Finance data fetched for the
+Darvas skill. This folder is the exchanges' own data, and the ChartPattern
+skill's evaluation uses Yahoo only as a second source to check against.

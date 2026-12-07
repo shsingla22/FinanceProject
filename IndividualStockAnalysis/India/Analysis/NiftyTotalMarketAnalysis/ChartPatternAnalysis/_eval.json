@@ -1,0 +1,114 @@
+{
+ "E1": {
+  "companies": 752,
+  "trading_days": 600,
+  "first": "2024-07-08",
+  "last": "2026-12-07",
+  "listed_later": 83,
+  "gaps": [
+   {
+    "symbol": "EMBDL",
+    "why": "12 trading days missing between 2024-07-08 and 2026-12-07",
+    "reviewed": "Read 2026-12-07: from 10 April to 5 May 2026 the stock traded once a week (Mondays 13, 20, 27 April and 4 May) \u2014 the exchange's weekly call-auction surveillance; the other days had no trades, not lost data."
+   }
+  ],
+  "suspended": [
+   {
+    "symbol": "CCAVENUE",
+    "from": "2026-10-13",
+    "to": "2026-10-16",
+    "days": 4,
+    "runs": 1
+   }
+  ]
+ },
+ "E2": {
+  "pairs": 431347,
+  "within_1pct": 430130,
+  "share": 0.9972,
+  "beyond_5pct": [
+   {
+    "symbol": "PFOCUS",
+    "date": "2025-03-18",
+    "nse": 99.92,
+    "bse": 105.9
+   },
+   {
+    "symbol": "PTCIL",
+    "date": "2024-10-04",
+    "nse": 13975.3,
+    "bse": 13180.6
+   }
+  ],
+  "beyond_5pct_count": 2
+ },
+ "E3": {
+  "actions": 116,
+  "applied": 115,
+  "borne_out": 115,
+  "approximate": [
+   "RAYMOND 2024-07-11 DEMERGER",
+   "CCAVENUE 2024-09-11 DEMERGER",
+   "STAR 2024-12-06 DEMERGER",
+   "ITC 2025-01-06 DEMERGER",
+   "SIEMENS 2025-04-07 DEMERGER",
+   "QUESS 2025-04-15 DEMERGER",
+   "STLTECH 2025-04-24 DEMERGER",
+   "RAYMOND 2025-05-14 DEMERGER",
+   "ABFRL 2025-05-22 DEMERGER",
+   "DBREALTY 2025-07-18 DEMERGER",
+   "TMPV 2025-10-14 DEMERGER",
+   "SKFINDIA 2025-10-15 DEMERGER",
+   "HINDUNILVR 2025-12-05 DEMERGER",
+   "VEDL 2026-04-30 DEMERGER",
+   "TRIVENI 2026-07-22 DEMERGER",
+   "INOXGREEN 2026-07-31 DEMERGER",
+   "INDIAGLYCO 2026-09-02 DEMERGER",
+   "HEGAM 2026-09-07 DEMERGER"
+  ],
+  "set_aside": [
+   "POWERMECH 2024-09-27 BONUS 1:1 \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date"
+  ],
+  "inferred": [
+   "SHRIRAMFIN 2025-01-10 x0.2"
+  ],
+  "unexplained_moves": []
+ },
+ "E4": {
+  "source": "_all_daily_long.csv",
+  "fetched_to": "2026-10-01",
+  "companies_compared": 752,
+  "median_within_1pct": "752",
+  "differ": [],
+  "differ_count": 0
+ },
+ "E5": {
+  "breakouts": 719,
+  "found_the_day_before": 719,
+  "not_found": []
+ },
+ "E6": {
+  "qualifies": {
+   "breakouts": 2,
+   "median_now_vs_pivot": 0.0318,
+   "share_above_pivot": 0.5,
+   "share_up_20pct": 0.5,
+   "share_down_8pct": 0.5
+  },
+  "fails one core rule": {
+   "breakouts": 9,
+   "median_now_vs_pivot": 0.01,
+   "share_above_pivot": 0.667,
+   "share_up_20pct": 0.444,
+   "share_down_8pct": 0.556
+  },
+  "fails two or more": {
+   "breakouts": 625,
+   "median_now_vs_pivot": 0.0084,
+   "share_above_pivot": 0.512,
+   "share_up_20pct": 0.406,
+   "share_down_8pct": 0.662
+  }
+ },
+ "hard_failures": []
+}
