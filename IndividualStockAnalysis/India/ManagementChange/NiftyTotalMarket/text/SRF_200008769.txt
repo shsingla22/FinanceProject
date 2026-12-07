@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-08T12:53:23Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: SRF ; t: SRF Limited ; t: KAMA Holdings Limited ; t: Promoter ; t: 31-Mar-2022 ; t: Mr. Ashish Bharat Ram ; t: Mr. Kartik Bharat Ram ; t: Mrs. Vasvi Bharat Ram ; t: Promoter Group ; t: Mrs. Radhika Bharat Ram ; t: Ms. Kairavi Bharat Ram ; t: Ms. Apoorvi Bharat Ram ; t: Mr. Maahir Bharat Ram ; t: Ms. Ahaana Bharat Ram ; t: SRF Altech Limited ; t: SRF Holiday Home Limited ; t: SRF Global BV ; t: SRF Industries (Thailand) Ltd ; t: SRF Flexipal (South Africa) (Pty) Ltd ; t: SRF Europe KFT ; t: SRF Industex Belting (pty) Ltd. ; t: SRF Transnational Holdings Ltd ; t: KAMA Realty (Delhi) Ltd ; t: Shri Educare Ltd. ; t: Shri Educare Maldives Pvt Ltd ; t: Orange Farms Private limited ; t: Lotus Estates Private Limited ; t: Bharat Ram Associates Pvt Ltd ; t: Srishti Westend Green Farms LLP ; t: KARM Farms LLP ; t: Karmav Real Estate Holdings LLP ; t: Decagon Properties LLP ; t: Rose Farms (Delhi) LLP ; t: KAMA Real Estate Holdings LLP ; t: TYPSY Beauty Products LLP
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36 ; v: 37 ; v: 38 ; v: 39 ; v: 40 ; v: 41

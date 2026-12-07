@@ -1,0 +1,197 @@
+PFL/2023
+
+September 01, 2023
+
+To
+BSE Ltd.
+Floor No. 25,
+Phiroze Jeejeebhoy Tower,
+Dalal Street,
+Mumbai – 400 001
+
+National Stock Exchange of India Ltd.,
+Exchange Plaza,
+Bandra-Kurla Complex,
+Bandra (E),
+Mumbai – 400 051
+
+BSE Scrip Code: 500368
+
+NSE Symbol: PATANJALI
+
+Sub.: Details of Equity Shares Re-materialized/De-materialized during the month of August, 2023
+Dear Sir/Madam,
+Kindly find enclosed herewith the detail of equity shares re-materialized/ dematerialized with National
+Securities Depository Limited (NSDL) and Central Depository Services (India) Limited (CDSL) during
+the month of August, 2023, for your records.
+
+Thanking you,
+For Patanjali Foods Limited
+(Formerly known as Ruchi Soya Industries Limited)
+Ramji
+Lal
+Gupta
+
+Digitally signed
+by Ramji Lal
+Gupta
+Date:
+2023.09.01
+14:50:21 +05'30'
+
+Ramji Lal Gupta
+Company Secretary
+Encl.: As above
+
+Regd. Office : 616, Tulsiani Chambers, Nariman Point, Mumbai – 400021, Maharashtra
+Phone : 022 22828172/69061600, E-mail : corporate@patanjalifoods.co.in, www.patanjalifoods.com
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 01/09/2023
+
+REGISTER OF DEMAT REQUESTS (NSDL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO. DP ID. CLIENT ID
+QTY-RECD S.NO. FOLIO CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS
+QTY-DEMT
+S.NO. RECT.DATE
+DR DATE FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------269 18/08/2023 10000000005204 IN301862 63908454
+3
+1
+1466
+113473113475
+3
+1 14/08/2023
+09/08/2023 00002561
+DHANANJAY NANDLAL MUNDHADA
+-----------------------------------------------------------------------------------------------------------------------------------270 31/08/2023 10000000620608 IN301549 64237977
+5
+1
+202
+14541458
+5
+2 19/08/2023
+14/08/2023 00000227
+SMT B SARASWATHI
+-----------------------------------------------------------------------------------------------------------------------------------271 31/08/2023 10000000065144 IN303116 14785749
+5
+1
+771
+108631108635
+5
+3 25/08/2023
+22/08/2023 00000832
+CHANDRAKANT RAMCHAND SUMANI
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+3
+
+No. of Inward Certificates
+
+:
+
+3
+
+Shr/Deb in Deed
+
+:
+
+13
+
+Shr/Deb in Cert Entered
+
+:
+
+13
+
+====================================================================================================================================
+
+
+PATANJALI FOODS LIMITED
+
+DATE : 01/09/2023
+
+REGISTER OF DEMAT REQUESTS (CDSL)
+PAGE : 1
+-----------------------------------------------------------------------------------------------------------------------------------INW NO. MEET.DATE
+DRN NO.
+DP ID CLIENT ID
+QTY-RECD S.NO. FOLIO
+CERTIFICATE NUMBERS
+DISTINCTIVE NUMBERS QTY-DEMT
+S.NO. RECT.DATE
+DR DATE
+FOLIO / NAME /JOINT NAME(S) & ADDRESS
+-----------------------------------------------------------------------------------------------------------------------------------147 04/08/2023
+10860482
+10900 1201090032425674
+202
+1
+356
+8774187942
+202
+1 02/08/2023 31/07/2023
+00000403
+NOVA TRADING PVT LTD
+-----------------------------------------------------------------------------------------------------------------------------------148 18/08/2023
+10872235
+41400 1304140009062095
+4 1- 2
+21052106
+117778117781
+4
+2 12/08/2023 09/08/2023
+00002226
+MISS SUNITHA PILLAI
+SANJAY R PILLAI
+-----------------------------------------------------------------------------------------------------------------------------------149 31/08/2023
+10881897
+37600 1203760001411956
+18
+1
+1577
+114272114289
+18
+3 21/08/2023 17/08/2023
+00002562
+NEERA RANI
+-----------------------------------------------------------------------------------------------------------------------------------====================================================================================================================================
+S U M M A R Y
+=============
+No. of Inward Deeds
+
+:
+
+3
+
+No. of Inward Certificates
+
+:
+
+4
+
+Shr/Deb in Deed
+
+:
+
+224
+
+Shr/Deb in Cert Entered
+
+:
+
+224
+
+====================================================================================================================================
+
+

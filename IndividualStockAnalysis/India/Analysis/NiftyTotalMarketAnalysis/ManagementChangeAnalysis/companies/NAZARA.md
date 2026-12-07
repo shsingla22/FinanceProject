@@ -1,0 +1,135 @@
+*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+
+## NAZARA — Nazara Technologies Ltd.
+
+**MD / CEO change**
+
+### 1. What is changing
+
+| Seat | Outgoing | Incoming | Status | First said on |
+|---|---|---|---|---|
+| **Chief Executive Officer (CEO) and Key Managerial Personnel (KMP)** | Nitish Mittersain (moved to another role in the company or group; last day 2026-09-15) | Raymond Albaladejo Stauffer (group company; from 2026-09-16) | effective | 2026-08-03 |
+| **Managing Director** | Nitish Mittersain (moved to another role in the company or group; last day 2026-10-12) | — not named | seat vacant — no successor named | 2026-10-12 |
+| **Chairman & Managing Director** | Vikash Mittersain (moved to another role in the company or group; last day 2026-05-31) | Nitish Mittersain (internal; from 2026-06-01) | effective | 2026-05-12 |
+
+- **Why Nitish Mittersain is leaving, in the filing's words:** “I believe this is the right time to strengthen its leadership structure with a dedicated CEO who brings deep international operating experience to lead day -to-day execution across the Group.” Stays on as: Managing Director and KMP (until re-designated Founder and Non-Executive Director from close of business 2026-10-12).
+- In the documents: “Accordingly, the Board of Directors of the Company, by way of a resolution passed through circulation today, i.e., September 16, 2026, has determined and recorded September 16, 2026 as the effective date of appointment of Mr. Raymond Albaladejo Stauffer as the CEO and KMP of the Company.” — [2026-08-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_03082026215838_OutcomeofBoardMeeting.pdf) · [2026-08-03 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_03082026221421_PRIntimation.pdf) · [2026-08-03 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_03082026221836_Investorpresentation.pdf) · +1 more
+- **Why Nitish Mittersain is leaving, in the filing's words:** “enabling the professional leadership team to lead the Company’s next phase  while he continues to provide strategic guidance to the Board” Stays on as: Founder and Non-Executive Director.
+- In the documents: “The Board has approved re -designation of Mr. Nitish Mittersain from Managing Director to Founder and Non -Executive Director effective from close of the business hours on October 12, 2026, subject to the approval of the shareholders of the Company and such other approvals as may be required under applicable laws.” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +1 more
+  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
+- **Why Vikash Mittersain is leaving, in the filing's words:** “This transition reflect s the Company’s continued evolution  as an  institutionalized  global gaming platform .” Stays on as: Founding Chairman, Non-Executive Non-Independent Director.
+- In the documents: “Based on the recommendation of the Nomination, Remuneration and Compensation Committee, Audit Committee and subject to the approval of the Members of the Company, the re-designation of Mr. Vikash Mittersain (DIN: 00156740) , Chairman & Managing Director as ‘Founding Chairman ’ in the category of Non-Executive Non -Independent Director of the Company with effect from June 01, 2026 .” — [2026-05-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12052026193139_BMOutcomeFinal2.pdf) · [2026-05-12 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194507_Investor_presentation.pdf) · [2026-05-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194850_BMOutcomeFinal2.pdf) · +1 more
+
+*All 25 filing(s) read for the seats:* [2026-10-26 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_26102026193838_PRIntimationF.pdf) · [2026-10-26 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_26102026194240_InvestorpresentationF.pdf) · [2026-10-13 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/NAZARA_ROID_100344_KMP_Doc.zip) · [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +19 more
+
+### 2. Financials — the last three years
+
+| | Mar 2024 | Mar 2025 | Mar 2026 |
+|---|---:|---:|---:|
+| Sales (₹ cr) | 1,138 | 1,624 | 1,829 |
+| Sales growth (%) | 4.3 | 42.7 | 12.6 |
+| Operating profit (₹ cr) | 99.0 | 115 | -29.0 |
+| Operating profit margin (%) | 8.7 | 7.1 | -1.6 |
+| PAT (₹ cr) | 75.0 | 51.0 | 82.0 |
+| PAT growth (%) | 23.0 | -32.0 | 60.8 |
+| PAT margin (%) | 6.6 | 3.1 | 4.5 |
+| EPS (₹) | 1.9 | 2.2 | 2.6 |
+| Cash from operations (₹ cr) | 91.0 | 66.0 | 149 |
+| Free cash flow (₹ cr) | 64.0 | -82.0 | 36.0 |
+| ROCE (%) | 2.0 | 27.0 | — |
+| ROE (%) | 3.8 | 1.8 | 2.4 |
+| Borrowings (₹ cr) | 28.0 | 219 | 215 |
+| Debt / equity (x) | 0.0 | 0.1 | 0.1 |
+| Working-capital days | 26.0 | -38.0 | 75.0 |
+
+*Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NAZARA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
+
+**Share price since the announcement:** ₹270.40 on 2026-05-11 (the close before) → ₹381.25 on 2026-11-26: **+41.0%**; Nifty 500 +5.7% over the same days. Unadjusted closes from the NSE bhavcopy.
+
+### 3. Track record — the outgoing management
+
+**Nitish Mittersain** — Chief Executive Officer (CEO) and Key Managerial Personnel (KMP), in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+
+The company's results over the part of the tenure the reports on file cover:
+
+| Mar 2020 → Mar 2026 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 247 | 1,829 | +39.6% a year over 6 years |
+| Operating profit (₹ cr) | -7.0 | -29.0 | — |
+| PAT (₹ cr) | -27.0 | 82.0 | loss to profit |
+| Operating profit margin (%) | -2.8 | -1.6 | +1.2 pts |
+| ROCE (%) | 2.0 | — | — |
+| ROE (%) | -5.3 | 2.4 | +7.7 pts |
+| Borrowings (₹ cr) | 8.0 | 215 | +207 |
+
+**Nitish Mittersain** — Managing Director, in the seat since FY2027 per the filing.
+
+*No tenure record: the tenure is shorter than one full fiscal year on file.*
+
+**Vikash Mittersain** — Chairman & Managing Director, in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+
+The company's results over the part of the tenure the reports on file cover:
+
+| Mar 2020 → Mar 2026 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 247 | 1,829 | +39.6% a year over 6 years |
+| Operating profit (₹ cr) | -7.0 | -29.0 | — |
+| PAT (₹ cr) | -27.0 | 82.0 | loss to profit |
+| Operating profit margin (%) | -2.8 | -1.6 | +1.2 pts |
+| ROCE (%) | 2.0 | — | — |
+| ROE (%) | -5.3 | 2.4 | +7.7 pts |
+| Borrowings (₹ cr) | 8.0 | 215 | +207 |
+
+### 4. Track record — the incoming management
+
+**Raymond Albaladejo Stauffer** — Chief Executive Officer (CEO) and Key Managerial Personnel (KMP). from: group company.
+
+The filing's own profile: “He brings deep experience in AI-enabled game development, product operations, user acquisition, monetisation and capital-efficient global growth.”
+
+| Earlier role | Company | From | To |
+|---|---|---|---|
+| Founder and CEO | Bluetile and BestPlay | — | — |
+| Trust & Safety Team Lead | Google | — | — |
+
+**Nitish Mittersain** — Chairman & Managing Director. from: internal; experience: over 27 years.
+
+The filing's own profile: “Mr. Nitish Mittersain (DIN: 02347434) founded Nazara Technologies in 1999 and has over 27 years of experience in gaming and interactive entertainment.”
+
+| Earlier role | Company | From | To |
+|---|---|---|---|
+| Joint Managing Director and Chief Executive Officer | Nazara Technologies Limited (NAZARA) | — | 2026 |
+
+### 5. On the calls
+
+6 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
+
+#### Nov 2025 — about the seat
+
+**From the prepared remarks**
+
+> **Scrip Symbol:** NAZARA Subject: Transcript of the Investor/Analyst Earnings Call held on November 13 , 2025: Dear Sir/Madam, In furtherance to our letter dated November 13 , 2025 regarding the audio recording of the investors earnings call for the Q 2 & FY2026 Results , please find enclosed herewith the transcript of the said call. The Transcript is also available on the Company’s website i.e. www.nazara.com . We request you to take the same on record. Thanking you, Yours faithfully, For Nazara Technologies Limited Arun Bhandari Company Secretary & Compliance Officer Encl.: As above “Nazara Technologies Limited Q2 FY26 Earnings Conference Call ” November 13, 202 5 MANAGEMENT : MR. NITISH MITTERSAIN – CHIEF EXECUTIVE OFFICER AND JOINT MANAGING DIRECTOR – NAZARA TECHNOLOGIES LIMITED MR. RAKESH SHAH – CHIEF FINANCIAL OFFICER – NAZARA TECHNOLOGIES LIMITED MR. ROHIT SHARMA , EXECUTIVE DIRECTOR – NAZARA TECHNOLOGIES LIMITED MS. ANUPRIYA SINHA DAS – HEAD OF CORPORATE DEVELOPMENT – NAZARA TECHNOLOGIES LIMITED MR. AKSHAT RATHEE – CO-FOUNDER AND MANA GING DIRECTOR – NODWIN GAMING PRIVATE LIMITED MR. AJAY PRATAP SINGH – CHIEF EXECUTIVE OFFICER – ABSOLUTE SPORT S PRIVATE LIMITED MR. SENTHIL GOVINDAN – CHIEF EXECUTIVE OFFICER – DATAWRKZ BUSINESS SOLUTIONS PRIVATE LIMITED MR. SHREYES MENON – HEAD, OFFLINE GAMING – NAZARA TECHNOLOGIES LIMITED MR. TERRY LEE – CHIEF EXECUTIVE OFFICER – FUSEBOX GAMES MR. STUART DINSEY – CHIEF EXECUTIVE OFFICER – CURVE GAMES Nazara Technologies Limited, November 13, 2025
+
+**From the prepared remarks**
+
+> **Anand Srinivasan:** Thanks Swapnali. Hi, everyone. On behalf of Avendus Spark , I welcome you all to the Q2 FY '26 Earnings Call of Nazara Technologies Limited . We have with us the management team represented by Mr. Nitish Mittersain , CEO and JMD at Nazara Technologies; Mr. Rohit Sharma, Executive Director; Nazara Technologies; Mr. Rakesh Shah, CFO , Nazara Technologies ; Ms. Anupriya Sinha Das , Head of Corporate Development at Nazara Technologies; Mr. Shreyes Menon , Head of Offline Gaming at Nazara Technologies; Mr. Terry Lee , CEO of Fusebox Games; Mr. Akshat Rathee , Fou nder, Nodwin Gaming; Mr. Ajay Pratap Singh, CEO, Absolute Sport s Private Limited ; Mr. Senthil Govindan, CEO of Datawrkz ; Mr. Stuart Dinsey, the CEO of Curve Games. I would like to hand over the call to the management for opening remarks. Over to you, Nitish sir.
+
+#### Feb 2026 — about the seat
+
+**From the prepared remarks**
+
+> **Scrip Symbol:** NAZARA Subject: Transcript of the Investor/Analyst Earnings Call held on February 04, 2026: Dear Sir/Madam, In furtherance to our letter dated February 04, 2026 regarding the audio recording of the investors earnings call for the Q3 & FY2026 Results, please find enclosed herewith the transcript of the said call. The Transcript is also available on the Company’s website i.e. www.nazara.com . We request you to take the same on record. Thanking you, Yours faithfully, For Nazara Technologies Limited Arun Bhandari Company Secretary and Compliance Officer Encl.: As above “Nazara Technologies Limited Q3 & 9M FY '26 Earnings Conference Call ” February 04 , 202 6 MANAGEMENT : MR. NITISH MITTERSAIN – CHIEF EXECUTIVE OFFICER AND JOINT MANAGING DIRECTOR MR. RAKESH SHAH – CHIEF FINANCIAL OFFICER MR. ROHIT SHARMA , EXECUTIVE DIRECTOR MS. ANUPRIYA DAS – HEAD OF CORPORATE DEVELOPMENT MR. SHREYES MENON – HEAD, OFFLINE GAMING MR. AKSHAT RATHEE – CO-FOUNDER AND MANA GING DIRECTOR – NODWIN GAMING MR. AJAY PRATAP SINGH – CHIEF EXECUTIVE OFFICER – ABSOLUTE SPORT PRIVATE LIMITED MR. SENTHIL GOVINDAN – CHIEF EXECUTIVE OFFICER – DATAWRKZ BUSINESS SOLUTIONS PRIVATE LIMITED MR. TERRY LEE – CHIEF EXECUTIVE OFFICER – FUSEBOX GAMES MR. JEFF AMIS – CO-FOUNDER AND CHIEF EXECUTIVE OFFICER – WILDWORKS MR. STUART DINSEY – CHIEF EXECUTIVE OFFICER – CURVE GAMES MR. CHRIS JONES – CHIEF EXECUTIVE OFFICER – SPACE & TIME Nazara Technologies Limited February 04 , 2026
+
+**From the prepared remarks**
+
+> **Kunal Bajaj:** Thank you, Shubham. Good morning, everyone, and a very warm welcome to all of you. On behalf of Choice Equity Broking, I would like to extend a warm welcome to the Q3 & 9M FY '26 Post Results Conference Call of Nazara Technologies Limited. I would like to take this opportunity and welcome the senior management team joining us on the call today. Today, we are pleased to have with us Mr. Nitish Mittersain, CEO and Joint MD, Nazara Technologies; Mr. Rohit Sharma, Executive Director, Nazara Technologies; Mr. Rakesh Shah, CFO, Nazara Technologies; Ms. Anupriya Sinha Das, Head of Corporate Development, Nazara Technologies; Mr. Terry Lee, CEO of Fusebox Games; Mr. Jeff Amis, Co -Founder and CEO, WildWorks .Mr. Stuart Disney, CEO, Curve Games; Mr. Shreyes Menon, Head of Offline Gaming at Nazara Technologies; Mr. Akshat Rathee, Founder, NODWIN Gaming Private Limited; Mr. Ajay Pratap Singh, CEO, Absolute Sports Private Limited; Mr. Senthil Govindan, CEO of Datawrkz Business Solutions Private Limited; Mr. Chris Jones, CEO, Space & Time. I now hand over the call to Mr. Nitish for the opening remarks. Thank you, and over to you, sir.
+
+#### May 2026 — about the seat
+
+**From the prepared remarks**
+
+> **Scrip Symbol:** NAZARA Subject: Transcript of the Investor/Analyst Earnings Call held on May 13, 202 6: Dear Sir/Madam, In furtherance to our letter dated May 13, 202 6 regarding the audio recording of the investors earnings call for the Q4 & FY 2025 -26 Results , please find enclosed herewith the transcript of the said call. The Transcript is also available on the Company’s website i.e. www.nazara.com . We request you to take the same on record. Thanking you, Yours faithfully, For Nazara Technologies Limited Arun Bhandari Company Secretary and Compliance Officer Encl.: As above Nazara Technologies Limited May 13, 2026 “Nazara Technologies Limited 4QFY26 Earnings Conference Call ” May 13, 2026 MANAGEMENT : MR. NITISH MITTERSAIN - JOINT MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER , NAZARA TECHNOLOGIES LIMITED MR. ROHIT SHARMA - EXECUTIVE DIRECTOR , NAZARA TECHNOLOGIES LIMITED MR. RAKESH SHAH – CHIEF FINANCIAL OFFICER , NAZARA TECHNOLOGIES LIMITED MS. ANUPRIYA SINHA DAS - HEAD (CORPORATE DEVELOPMENT ), NAZARA TECHNOLOGIES LIMITED MR. SHREYES MENON – HEAD (OFFLINE GAMING ) MR. TERRY LEE – CHIEF EXECUTIVE OFFICER , FUSEBOX GAMES MR. STUART DINSEY – CHIEF EXECUTIVE OFFICER , CURVE GAMES MR. RAYMOND STAUFFER – CHIEF EXECUTIVE OFFICER AND FOUNDER , BLUETILE GAMES MR. MANISH GAURAV - HEAD (BUSINESS ), KIDDOPIA MR. JEFF AMIS - CO-FOUNDER AND CHIEF EXECUTIVE OFFICER , WILDWORKS MR. MAYANK KUMAR - DIRECTOR OPERATIONS , ABSOLUTE SPORTS PRIVATE LIMITED MR. AKSHAT RATHEE , FOUNDER - NODWIN GAMING PRIVATE LIMITED MR. SENTHIL GOVINDAN - CHIEF EXECUTIVE OFFICER , DATAWRKZ BUSINESS SOLUTIONS PRIVATE LIMITED MR. CHRIS JONES - CHIEF EXECUTIVE OFFICER , SPACE AND TIME
+
+**From the prepared remarks**
+
+> **Vivekanand:** Thank you, Swapnali. Good morning, everyone. A very warm welcome to all of you on behalf of Ambit Capital. We are proud to host the 4QFY26 and FY26 Post Results Conference Call of Nazara Technologies Limited. I would like to take this opportunity and welcome the Senior Management Team of the company joining us on the call today. Connected on this call are participants from Nazara, including Mr. Nitish Mittersain – Joint MD and CEO, Nazara Technologies Limited; Mr. Rohit Sharma – Executive Director , Nazara Technologies Limited ; Mr. Rakesh Shah – CFO , Nazara Technologies Limited ; Ms. Anupriya Sinha Das – Head of Corporate Development, Nazara Technologies Limited ; Mr. Shreyes Menon – Head, Offline Gaming ; Mr. Terry Lee – CEO, Fusebox Games; Mr. Stuart Din sey – CEO, Curve Games; Mr. Raymond Stauffer – CEO and Founder, Bluetile Games; Mr. Manish Gaurav – Head of Business, Kiddopia; Mr. Jeff Amis – Co-Founder and CEO, WildWorks; Mr. Mayank Kumar – Director Operations, Absolute Sports Private Limited; Mr. Akshat Rath ee – Founder, NODWIN Gaming Private Limited ; Mr. Senthil Govindan – CEO, Dat awrkz Business Solutions, Private Limited and Mr. Chris Jones – CEO, Space and Time. I would like to now call upon Mr. Nitish for his opening comments. Thank you.
+

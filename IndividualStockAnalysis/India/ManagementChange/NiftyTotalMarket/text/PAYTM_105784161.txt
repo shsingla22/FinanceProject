@@ -1,0 +1,92 @@
+March 14, 2024
+BSE Limited
+Department of Corporate Services,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai - 400 001
+
+National Stock Exchange of India Limited
+The Listing Department,
+Exchange Plaza,
+Bandra Kurla Complex,
+Mumbai - 400 051
+
+Scrip Code: 543396
+
+Symbol: PAYTM
+
+Sub.: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015
+Dear Sir/ Ma’am,
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, we wish to inform you that the National Payment Corporation of India (NPCI) has today granted
+approval to the Company to participate in UPI as a Third-Party Application Provider (TPAP) under multibank model. The press release issued by NPCI in this regard is enclosed.
+The aforesaid disclosure will also be hosted on the Company's website viz. https://ir.paytm.com/.
+Kindly take the same on record.
+Thanking you
+Yours Sincerely,
+For One 97 Communications Limited
+SUNIL KUMAR
+BANSAL
+
+Digitally signed by SUNIL KUMAR
+BANSAL
+Date: 2024.03.14 19:24:24 +05'30'
+
+Sunil Kumar Bansal
+Company Secretary & Compliance Officer
+
+One 97 Communications Limited
+
+Corporate Office - One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida-201304
+
+compliance.officer@paytm.com
+
+T: +91120 4770770
+
+www.paytm.com
+
+Registered Office - 136, First Floor, Devika Tower, Nehru Place, New Delhi-110019
+
+F: +91120 4770771
+
+CIN: L72200DL2000PLC108985
+
+
+NPCI grants approval to One97 Communications Limited (OCL) to participate in UPI
+as a Third-Party Application Provider (TPAP) under multi-bank model
+
+Mumbai, 14 March 2024: National Payments Corporation of India (NPCI) has today granted
+approval to One97 Communications Limited (OCL) to participate in UPI as a Third-Party
+Application Provider (TPAP) under multi-bank model.
+
+Four banks (Axis Bank, HDFC Bank, State Bank of India, YES Bank) shall act as PSP
+(Payment System Provider) banks to OCL. YES Bank shall also be acting as merchant
+acquiring bank for existing and new UPI merchants for OCL. “@Paytm” handle shall be
+redirected to YES Bank. This will enable existing users and merchants to continue to do UPI
+transactions and AutoPay mandates in a seamless and uninterrupted manner.
+
+OCL has been advised to complete migration for all existing handles and mandates, wherever
+required, to new PSP banks at the earliest.
+
+About NPCI:
+National Payments Corporation of India (NPCI) was incorporated in 2008 as an umbrella
+organization for operating retail payments and settlement systems in India. NPCI has created
+a robust payment and settlement infrastructure in the country. It has changed the way
+payments are made in India through a bouquet of retail payment products such as RuPay
+card, Immediate Payment Service (IMPS), Unified Payments Interface (UPI), Bharat Interface
+for Money (BHIM), Aadhaar Enabled Payment System (AePS), National Electronic Toll
+Collection (NETC) and Bharat BillPay.
+NPCI is focused on bringing innovations in the retail payment systems through the use of
+technology and is relentlessly working to transform India into a digital economy. It is facilitating
+secure payment solutions with nationwide accessibility at minimal cost in furtherance of India’s
+aspiration to be a fully digital society.
+For more information, visit: https://www.npci.org.in/
+For media inquiries, please contact:
+Ankur Dahiya (NPCI)
+Joelle Fernandes (Adfactors PR)
++91 98609 98788
++91 98334 11501
+ankur.dahiya@npci.org.in joelle.fernandes@adfactorspr.com
+
+

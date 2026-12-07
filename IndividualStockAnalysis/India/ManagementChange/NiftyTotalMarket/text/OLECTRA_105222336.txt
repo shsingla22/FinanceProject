@@ -1,0 +1,1413 @@
+Greentech Limited
+January 29,2022
+To
+To
+National Stock Exchange of India Ltd
+BSE Limited
+Phiroze Jeejeebhoy Towers, Dalal Street Exchange Plaza, 5th Floor, Plot No. C/1, G
+Block, Bandra Kurla Complex, Bandra (E)
+Mumbai-400 001
+Mumbai-400 051
+=
+
+---
+
+-
+
+----
+
+-
+
+Dear Sir/Madam,
+Sub: Outcome of the Board Meeting & Submission of Financial Results for the
+third quarter ended December 3 1,2021
+Ref: Scrip code Number on BSE
+Name of the entity
+Scrip ID on NSE
+
+: 532439
+: Olectra Greentech Limited
+: OLECTRA
+
+Pursuant to Regulation 30 and 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, we wish to inform you that the Board of Directors
+of the Company at their meeting held on January 29,2022, have inter-alia;
+i)
+ii)
+
+Approved the Un-audited Financial Results for the third quarter ended
+December 31,2021.
+Noted and taken on record Limited Review Reports submitted by Statutory
+Auditors.
+
+In this regard, please find enclosed copies of the standalone and consolidated unaudited financial results for the quarter ended December 31, 2021 and Limited
+Review Reports submitted by Statutory Auditors.
+Kindly note that Board Meeting commenced at 04:OO P.M and ended at 05:lO P.M.
+This is for your information and records.
+Thanking you,
+For Olectra Greentech Limit
+HANUMAN
+PRASAD
+PARITALA
+
+Digitally signed by HANUMAN PRASAD
+PARITALA
+DN: cn=HANUMAN PRASAD PARITALA,
+c=IN, st=Andhra Pradesh, o=Personal,
+serialNumber=09bf1aea1443b80afa6e41ed7a
+dc94c36fd53aad7c7ee59d3ab22812cc00cbfc
+Date: 2022.01.29 17:28:24 +05'30'
+
+P. Hanuman Prasad
+Company Secretary
+
+Registered Office : 5-22, 3rd Floor, Technocrat Industrial Estate, Balanagar,
+Hyderabad - 500037, Telangana, India. Tel : +040-46989999
+CIN : L34100TG2OOOPLC035451, E-mail : Info@olectra.com, www.olectra.com
+
+
+A
+
+Olectra Greentech Limited
+Olectra Greentech Limited
+
+(CIN: L34100TG2000PLC035451)-Email ID: Info@olectra.com- www.olectra.com
+
+-
+
+Registered office: 5-22.3rd Floor, Technoant Industrial Estate, Balanagar, Hyderabad SW037, Telangana;Tel:Ll4C-46989999
+
+S1.
+No
+1
+1 Income
+
+STATEMENTOF STANDALONEFINANCIAL RESULTS FOR THE QUARTER AND NINE MONTHS ENDED 31 DECEMBER, 2021
+A11 amounts in Indian Rupees Lakhs
+Quarter ended
+Nine Months ended
+Year Ended
+31.12.2021
+30.09.2021
+31.12.2021
+31.12.2020
+31.03.2021
+31.12.2020
+Particulars
+(Un audited)
+(Un audited)
+(Unaudited)
+(Unaudited)
+(Audited)
+(Un audited)
+6
+2
+3
+4
+5
+7
+8
+
+(a) Revenue from operations
+(b) Other Income
+Total Income
+2 Expenses
+(a) Cost of materials consumed
+@) Purchases of stock - in -trade
+(c ) Changes in inventories of finished goods,work-lnprogress and stock-in trade
+(d) Power & Fuel
+(e) Testing &other operating expenses
+(f) Employee Benefit Expenses
+(g) Finance costs
+(h) Depreciation and amortization expense
+(i) Other Expenses
+Total Expenses
+3 Profit/(loss) before exceptional items and fax ( 1 - 2)
+4 Exceptional items (Refer Note 6)
+5 Profit/ (loss) before tax ( 3 - 4)
+6 Tax Expense:
+(a) Current tax
+(b) Deferred Tax charge/ (credit)
+Total Tax Expense
+7 Net Profit after tax ( 5-6 )
+Other Comprehensive income not reclassifiable to P&L
+( net of tax)
+9 Total Comprehensive income ( 7+ 8)
+10 Paid up equity share capital (Face value of Rs.4/- each)
+11 Other equity
+
+-
+
+20,712.88
+155.93
+20,868.81
+
+6,905.58
+142.10
+7,047.68
+
+6,013.11
+262.98
+6,276.09
+
+31,733.58
+465.73
+32,199.31
+
+13,246.92
+948.59
+14,195.51
+
+27,722.20
+1,143.25
+28,865.45
+
+16,163.95
+
+1,774.46
+
+5,634.32
+
+21,491.41
+
+9,536.62
+
+15,667.15
+
+(1,029.69)
+
+2,226.58
+
+(2,184.32)
+
+(323.31)
+
+(1,724.01)
+
+2,232.28
+
+90.80
+650.17
+861.14
+214.02
+632.58
+1,274.49
+18,857.46
+2,011.35
+
+96.43
+771.70
+618.26
+186.75
+165.95
+414.37
+5,703.46
+572.63
+
+354.38
+2,714.71
+2,816.38
+742.63
+889.42
+1,849.63
+27,266.58
+1,598.87
+
+572.63
+
+245.08
+1,141.13
+2,174.35
+504.49
+1,837.94
+2,018.49
+29,089.58
+3,109.73
+254.81
+2,854.92
+
+250.73
+1,434.46
+2,127.71
+581.22
+547.18
+1,057.69
+13,811.60
+383.91
+
+2,011.35
+
+70.39
+349.06
+636.18
+130.03
+601.67
+435.54
+6,223.91
+823.77
+254.81
+568.96
+
+383.91
+
+1,598.87
+
+(387.94)
+1,150.14
+762.20
+1,249.15
+
+95.88
+102.30
+198.18
+370.78
+
+115.59
+115.59
+457.04
+
+(274.31)
+1,306.00
+1,031.69
+1,823.23
+
+63.64
+63.64
+320.27
+
+188.85
+189.29
+378.14
+1,220.73
+
+1,249.15
+3,283.23
+
+370.78
+3,283.23
+
+457.04
+3,283.23
+
+1,823.23
+3,283.23
+
+320.27
+3,283.23
+
+1,227.24
+3,283.23
+71,143.27
+
+1.52
+1.52
+
+0.45
+0.45
+
+0.56
+0.56
+
+2.22
+2.22
+
+0.39
+0.39
+
+1.49
+1.49
+
+6.51
+
+12 Earnings per share in Rupees (Face value of Rs.4/- each)" :
+
+(a) Basic
+(a) Diluted
+
+(Not annualised)
+
+(Not annualised)
+
+(Not annual~sed)
+
+(Not annualised)
+
+(Not annualised)
+
+Registered Office : 5-22, 3rd Floor, Technocrat Industrial Estate, Balanagar,
+
+Hyderabad - 500037, Telangana, India. Tel : +040-46989999
+CIN : L34100TG2000PLC035451, E-mail : info@oIectra.com, www.olectra.com
+
+73%
+
+
+Olectra Greentech
+
+I
+
+1 The above unaudited standalone hnancial results were reviewed by the audit Committee and thereafter approved at the meehng of the Board of Directors held on 29th January 2022. The auditors
+
+have issued u n q u a l i audit opinion on these results.
+
+I
+
+2 The above Standalone financial results of the Company have been prepared in accordance w ~ t hthe Indian Accounting Standards ('Ind AS'') as prescr~bedunder section 133 of the Companies Act,
+2013 read with Companies (Ind~anAccounting Standard) Rules, 2015, as amended.
+3 Segment reporting: In llne with the provisions of Ind AS 108 -operating segments, the operations of thecompany fall primarily under manufacturing of Composite Polymer Insulators and Electric
+Buses and accordingly considered under reportable segments by the management.
+
+I
+
+I
+
+ofl
+
+The Company has performed a detalled assessment of its liquidity posihon and the recoveraY~tyof the assets as at the balancesheet date and has concluded that based on c u m n t ind~cators
+
+future economic cond~tions,the carrying value of the assets will be recovered. Management believes that it has fully considered all possible impact of known events in the preparation of the
+standalone financial results. However, given the effect of the lockdown on the overall economic activity and in parhcular on the automotive industry, the impact assessment of COVID-19 is a
+continuing process, given the uncettainhes associated with its nature and duration. The Company will continue to monitor any material changes to future economlc condihons and the consequent
+impact on ~ t busmess,
+s
+if any, which may be different from those estimated on the date of approval of these financial statements.
+
+5 The Code on Social Security, 2020 ("Code") received Presidential assent in September 2020. The Code has been published in the Gazette of India. However the related final rules have not yet been
+issued and the date on which the Code will come into effecthas not been notified. The Company will assess the impact of the Code and the rules thereunder when they come Into effect.
+6 During the quarter endedSeptember 30,2021, the Company has recognised (a) Rs.255.81 Lakhs towards one timeseverance cost in Insulators Division and (b) Profit on sale of wholly owned
+subs~diaryof the Company (TF Solar Power Private Limited) to Trinity Infraventures Ltd of Rs.1 Lakhs. Accordingly, the total amount of Rs. 254.81 Lakhs has been considered as "Exceptional
+Items".
+7 The Company has elected to qercise the option permitted under section 115 BAA of the Income Tax Act, 1961, as introduced by theTaxation Laws (Amendment) Ordinance 2019. Accordingly, a s
+
+of December 31,2021, the Company had recognised Provision for Income Tax and re-measured its Defe~edTax Liabilities based on the rates prescr~bed~nthe aforesaid section. Thecorresponding
+impact of adopting this option has also been recognised in thestatement of Profit and Loss for the Quarter and Nine months period ended December 31,2021.
+8 The previous year figures have been regrouped / reclassified, wherever necessary to conform to the current penod presentation.
+
+Place: Hyderabad
+Date: 29th January, 2022
+
+K.V. Pradeep
+Chairman and Managing Director
+DIN: 02331853
+
+
+Olectra Greentech Limited
+- -. .-
+
+Olectra Greentech Limited
+
+-
+
+-
+
+-
+
+(CIN: L34lOOTG2000PLC035451)-Email ID: Info@olectra.com www.olectra.com
+
+-
+
+negistered office: S-12.3rd Floor,Technocnt lnduahial Estate, Balanagar, Hydenbad 500037, Telmgana;Tel:04W6989999
+
+Standalone Segment Revenue, Results and Capital Employed
+All amounts in Indian Rupees Lakh!
+Nine Months ended
+Year Ended
+31.12.2021 (
+31.12.2020
+31.03.2021
+(Audited)
+(Un audited)
+(Un audited)
+
+I
+1
+
+I (Un audited) ( (Un audited) I (Un audited)
+
+NO
+
+ISegment wise revenue and results:
+1 Segment revenue;
+a) Insulator division
+b) e-bus division
+Total
+Less: Inter-segment revenues
+Net revenue from operations
+
+2,113.22
+18,599.66
+20,712.88
+
+2,700.81
+4,204.77
+6,905.58
+
+3,141.14
+2,871.97
+6,013.11
+
+20~n2.88
+
+6,905.58
+
+6,013.11
+
+2 Segment results:
+(Profit before Tax & Interest)
+a) Insulator division
+b) e-bus division
+Total
+Less: Interest
+Less: Unallocable expenditure/(income) (net)
+Total profit before tax
+
+184.30
+2,010.87
+2,195.17
+214.02
+(29.64)
+2,010.79
+
+158.68
+504.63
+663.31
+130.03
+(34.67)
+567.95
+
+327.91
+350.96
+678.87
+186.75
+(80.51,
+572.63
+
+15,132.53
+80,896.35
+4,646.66
+1,00,675.54
+
+16,199.57
+59,896.61
+7,551.90
+83,648.08
+
+16,483.05
+61,252.87
+6,493.41
+84,229.33
+
+24,425.78 1
+
+387.94
+8,647.47 1
+
+3 Segment assets:
+a) Insulator division
+b) e-bus division
+c) Unallocated
+Total
+
+,
+
+-
+
+15,132.53
+80,896.35
+4,646.66
+1,00,675.54
+
+16,483.05
+61,252.87
+6,493 41
+84,229.33
+
+16,502.74
+66,112.76
+7,939.21
+90,554.n
+
+24,425.78 1
+
+363.36 (
+10,709.81 1
+
+274.31
+16,128.21
+
+4 Segment Iiabilities:
+
+a) Insulator division
+b) e-bus division
+c) Unallocated
+Total
+
+I
+
+1
+I
+
+1
+
+363.36
+10,709.81 I
+I
+
+I
+
+I
+
+5 Capital Employed (3-4)
+
+a) Insulator divls~on
+b) e-bus division
+c) Unallocated
+Total
+
+1
+
+4,646.66
+76,249.76 1
+
+1
+
+7,163.96
+75,000.61 1
+
+1
+
+6,130.05
+73,519.52 1
+
+1
+
+1
+
+4,646.66
+76,249.76 1
+
+6,130.05
+73,519.52 1
+
+7,664.90
+74,426.50
+
+For Olectra Greentech Limited
+
+Place: Hyderabad
+Date: 29th January, 2022
+
+K.V. Pradeep
+Chairman and Managing Director
+DIN: 02331853
+
+Registered Office :5-22, 3rd Floor, Technocrat Industrial Estate, Balanagar,
+
+Hyderabad - 500037, Telangana, India. Tel : +040-46989999
+CIN : L34100TG2OOOPLC035451, E-mail : info@olectra.com, www.olectra.com
+
+m
+
+
+SARATH & ASSOCIATES
+CHARTERED ACCOUNTANTS
+
+INDEPENIIENT AUDITOR'S REVIEW REPORT ON THE IND-AS STANDALONE
+FINANCIAL RESULTS OF THE COMPANY FOR THE QUARTER & NINE MONTHS
+1'ERIOI) ENDED 31'' DECEMBER 2021, PURSUANT TO THE REGULATION 33 OF
+TI-IE SEBI (LISTING OBLIGATIONS AND DISCLOSURE REQUIREMENTS)
+REGULATIONS, 2015, AS AMENDED
+To
+The lZoard of Directors,
+MIS Olectra Greentech Limited,
+Ifyderabad
+We have rcviewed the accompanying Statement of Unaudited Standalone Financia1 Results of
+
+M/s Olectra Greentech Limited ("the Company") for the quarter and nine months period ended
+31s' December 2021 f"the Statement"), being submitted by the Company pursuant to the
+scquirement of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 20 15, as amended
+Thc preparation of "thc Sttatcmcnt", which is the responsibility of the Company's Management
+and approved by the Company's Board of Directors, has been prepared in accordance with the
+recognition and nlcasuremcnt principles laid down in thc Indian Accounting Standard 34 ("Ind
+AS 34'7, prescribed ~lndcrSection 133 of the Companies Act, 2013 read with rclevant rules
+
+issued there ~uldcrand othcr accounting principles generally acceptcd in India. Our responsibility
+is to issue a report on the Statement based on our review.
+We conducted our review of the Statement in accordance with the Standard on Review
+Engage~nents (SRE) 2410 'Review of Interim Financial Information Performed by the
+
+Independent Auditor of the Entity', issued by the Institute of Chai-tcred Accountants of India
+(ICAI). A review of interim financial inforn~ationconsists of making inquiries, primarily of the
+Company's personnel responsible for financial and accounting matters, and applying analytical
+and other revicw procedures. A rcview is s~tbstantiallyless in scope than an audit conducted in
+accordallcc with Standards on Auditing spccificd under section 143(10) of thc Coinpanics Act,
+
+4th Floor, Maas Heights, 8-2-57718,Road No. 8, Banjara Hills, Hyderabad - 500034.
+Phone : +91 40 23354322,23357090, Fax: 040 - 23356716, e-mail : infoQsarathcas.in
+MUMBAI BRANCH Ph: *91 9323075613, ViJAYAWADA BRANCH Ph : *91- 9705945509, CHENNAI BRANCH Ph : +91- 9500729231
+
+-
+
+-
+
+-
+
+
+2013 and consequently does not enable us to obtain assurance that we would become aware of all
+significant matters that might be identified in an audit. Accordingly, we do not express an audit
+opinion.
+Based on our review conducted, nothing has conic to our attention that causes us to believe that
+thc accompanying Statement, prcpared in accordance with the recognition and meas~~rement
+principles laid down in the aforesaid Indian Accounting Standard and other accounting principles
+generally accepted in India, has not disclosed the information required to be disclosed in terms of
+
+Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, as amended, including the manner in which it is to be disclosed, or that it contains any
+material nlisstatement
+
+For Sarath & Associates
+Chartered Accountants
+
+Date : 29"' January, 2022
+Place : Hyderabad
+
+Partner
+M.No.202471
+
+
+Olectra Greentech Limited
+-
+
+--
+
+- --
+
+-
+
+Olectra Greentech Limited .
+
+(CIN: L34100TG2000PLC035451)-Email ID: Info@olectra.com - www.olectra,com
+
+-
+
+Registered office: S223rd Roor, Technocrat Industrial Estate, Balanagar, Hyderabad 503037, Telanganl;TeI:04M6989999
+
+STATEMENT OF CONSOLIDATED FINANCIAL RESULTS EOR THE QUARTER AND NINE MONTHS ENDED 31 DECEMBER, 2021
+All amounts in Indian Rupees Lakhs
+Quarter ended
+Nine Months ended
+Year Ended
+Particulam
+31.12.2021
+30.09.2021
+31.12.2020
+31.12.2021
+31.12.2020
+31.03.2021
+(Un audited)
+(Un audited)
+(Unaudited)
+(Unaudited)
+(Un audited)
+(Audited)
+2
+4
+3
+5
+6
+7
+8
+
+SI.
+No
+
+1
+
+1 Income
+(a) Revenue from operations
+@) Other Income
+Total Income
+2 Expenses
+(a) Cost of materials consumed
+(b) Purchases of stock in trade
+(c ) Changes in inventories of finished goods,work-in-progress and
+stock-in trade
+(d) Power & Fuel
+(e) Testing &other operating expenses
+( f ) Employee Benefit Expenses
+(g) Fmance costs
+(h) Depreciation and amortization expense
+(i) Other Expenses
+Total Expenses
+Profit/(loss) before share of pmfit/(loss) of associates, exceptional
+items and tax (1 2)
+4 Share of profit/(loss) of associates
+5 Profit/(loss) before exceptional items and tax ( 3 + 4)
+6 Exceptional items (Refer Note 7)
+7 Profit/ (loss) before tax ( 5 6)
+8 Tax Expense:
+(a) Current tax
+(b) Deferred Tax charge/(credit)
+Total Tax Expense
+9 Net Pmfit after tax ( 7 8 )
+10 Profit/(Loss) attributable to non controlling mterest
+11 Pmfi~(Loss)attributable to equity holders of the Parent
+Other Comprehensive income not reclassifiable to P&L
+12
+( net of tax)
+1 3 Total Comprehensive income ( 9 + 12)
+
+- -
+
+-
+
+-
+
+-
+
+-
+
+14 Total comprehensive income attributable to non conh-olling interest
+Total comprehensive income attributable to equity holders of the
+P a n t (13 14)
+16 Paid up equity share capital (Face value of Rs.4/- each)
+17 Other equity
+18 Earnings per share in Rupees (Face value of Rs.4/- each)' :
+(a) Basic
+(a) Diluted
+
+15
+
+-
+
+20,825.96
+153.79
+20,979.75
+
+7,142.59
+136.66
+7,279.25
+
+6,111.02
+262.98
+6374.00
+
+32,195.83
+453.19
+32,649.02
+
+13,349.87
+951.96
+14301.83
+
+28,137.61
+1,148.06
+29,285.67
+
+15,992.91
+
+1,788.78
+
+5,634.32
+
+21,339.99
+
+9,536.62
+
+15,671.56
+
+(1,029.69)
+
+2,226.58
+
+(2,184.32)
+
+(323.31)
+
+(1,724.01)
+
+2,232.28
+
+89.46
+697.34
+938.55
+214.93
+745.15
+1,277.03
+18,925.68
+
+80.77
+402.72
+691.43
+130.04
+714.26
+438.39
+6,472.97
+
+97.84
+844.97
+684.00
+188.40
+277.53
+417.20
+5,959.94
+
+254.86
+1,283.19
+2,354.83
+505.46
+2,174.46
+2,027.32
+29,616.80
+
+252.13
+1,616.60
+2,326.57
+582.88
+880.72
+1,074.43
+14,545.94
+
+360.77
+2,958.31
+3,024.54
+750.23
+1,332.12
+1,872.39
+28,202.20
+
+2,054.07
+
+806.28
+
+414.06
+
+3,032.22
+
+(244.11)
+
+1,083.47
+
+16.90
+2,070.97
+
+16.20
+822.48
+254.67
+567.81
+
+2,070.97
+
+(244.11)
+
+3.89
+1,087.36
+
+414.06
+
+38.40
+3,070.62
+254.67
+2,815.95
+
+(244.11)
+
+1,087.36
+
+(274.31)
+1,334.26
+1,059.95
+1,756.00
+(1.84)
+1,757.84
+
+(85.48)
+(85.48)
+(158.63)
+(0.10)
+(158.53)
+
+188.85
+91.09
+279.94
+807.42
+(0.09)
+807.51
+
+414.06
+
+(387.94)
+1,194.58
+806.64
+1,264.33
+(1.82)
+1,266.15
+
+95.88
+111.92
+207.80
+360.01
+360.01
+
+115.19
+115.19
+298.87
+(0.03)
+298.90
+
+1,264.33
+
+360.01
+
+298.87
+
+1,756.00
+
+(158.63)
+
+813.93
+
+(0.03)
+
+(1.84)
+
+(0.10)
+
+(0.09)
+
+6.51
+
+.
+
+(182)
+1,266.15
+
+360.01
+
+298.90
+
+1,757.84
+
+(158.53)
+
+814.02
+
+3,283.23
+
+3,283.23
+
+3,283.23
+
+3,283.23
+
+3,283.23
+
+3,283.23
+70,788.74
+
+1.54
+1.54
+
+0.44
+0.44
+
+0.36
+0.36
+
+2.14
+2.14
+
+(0.19)
+(0.19)
+
+0.98
+0.98
+
+(Not annuahsed)
+
+(Not annudllsed)
+
+(Not amualaed)
+
+(Not amuahsed)
+
+(Not annualsed)
+
+-
+
+--
+
+Registered mice :S-22, 3rd Floor, Technocrat Industrial Estate, Balanagar,
+
+Hyderabad - 500037, Telangana, India. Tel : +040-46989999
+CIN : L34100TG2000PLC035451, E-mail : info@olectra.com, www.olectra.com
+
+
+Olectra Greentech
+Notes:
+t
+and thereafter approved at the meetlng of the Board of D~rectorsheld on 29th January 2022 The aud~torshave lssued
+1 The above unaud~tedconsol~datedflnanc~alresults were reviewed by the a u d ~committee
+unqual~fedaudlt opinion on these results
+2 The above consol~datedfinancial results of the Group have been prepared In accordance w ~ t hthe Indian Accountlng Standards ("lnd AS" as prescribed under sectlon 133 of the Companles Act, 2013 read with
+Companles (Ind~anAccountlng Standard) Rules, 2015, as amended
+posltlon and the recoverablllty of the assets as at the balance sheet date and has concluded that based on current lnd~catorsof future economlc
+3 The Croup has performed a detalled assessment of its l~qu~dity
+condltlons, the carrylng value of the assets w ~ l be
+l recovered. Management belleves that ~thas fully considered all poss~bleImpact of known events in the preparation of the conrolldated financial results
+However, glven the effect of the lockdown on the overall economlc actlvlty and In particular on the automotive mndustry, the Impact assessment of COVID-19 IS a continuing process, given the uncertalntles
+assoc~atedw ~ t h~ t nature
+s
+and durat~on.The Company will continue to monitor any mater~alchanges to future economlc cond~tlonsand the consequent Impact on ~ t business,
+s
+~fany, whlch may be d~fferentfrom
+those est~matedon the dale of approval of these financial statements
+assent In September 2020 The Code has been published In the Gazette of l n d ~ aHowever the related flnal rules have not yet been Issued and the
+4 The Code on Soc~alk u n t y , 2020 ("Code") recelved Pres~dent~al
+date on whlch the Code will come Into effect has not been not~f~ed
+The Company will dssess the Impact of the Code and the rules thereunder when they come Into effect
+
+5 The above consol~datedresults are after excluding revenues and proflts from sale of buses by the Parent Company to its subs~d~anes
+The subsldlanes earn revenues by operating these buses for STU's and hence
+the same arecap~tallsedIn the books of susbrdlarles Therefore, the consol~datedrevenues and prof~tsof the Croup are lower than thestandalone revenues and profits
+6
+
+Durlng the quarter ended September 30,2021, the Croup has recognlsed (a) Rs 255.81 Lakhs towards one hme severance cost In lnsulaton Dlvlslon and (b) Prof~ton sale of wholly owned subs~d~ary
+of the
+Company VF Solar Power Pnvate L~m~ted)
+toTrln~tyInfraventures Ltd of Rs.114 Lakhs Accord~ngly,the total amount of Rs 254 67 Lakhs has been cons~deredas"Except1onal Items"
+
+7 The Company, In respect of the financial results of Olectra Greentech Llm~ted,elected to exercise the optlon perm~ttedunder sectlon 115BAA of the lncome Tax Act, 1961, as Introduced by the Taxatlon Laws
+(Amendment) Ordinance 2019 Accordmgly, as of December 31,2021, the Company had recognlsed Provlslon for Income Tax and re-measured ~ t Deferred
+s
+Tax L~ab~l~tles
+based on the rates prexnbed In the
+aforesaid sectlon The corresponding lmpact af adoptmg thls optlon has also been recognlred m the Statement of Profit and Loss of Olectra Greentech Llm~tedfor the Quarter and Nlne months perlod ended
+December 31,2021
+8
+
+The prevlous year figures have been regrouped / reclass~fied,wherever necessary to conform to the current penod presentatlon
+
+For Olectra Greentech Limited
+
+Place: Hyderabad
+Date: 29th January,2022
+
+K.V. Pradeep
+Chainnan and Managing Director
+DIN: 02331853
+
+
+A
+
+Olectra Greentech Limited
+-
+
+- -
+
+Olectra Greentech Limited
+
+(CIN: L34100TG2000PLC035451)-Email ID: Info@olectra.com - www.olectra.com
+Registered office: 522 3rd Floor, Technomat lndushial Estate, Balanagar, Hyderabad - 500037, Telangana;Tel:040-46989999
+Consolidated Segment Revenue, Results and Capital Employed
+SI.
+No
+
+Quarter ended
+30.09.2021
+(Un audited)
+
+31.12.2021
+(Un audited)
+
+Particulars
+
+Segment wise revenue and results:
+1 Segment revenue:
+a) Insulator division
+b) e-bus division
+C) Otl1ffs
+Total
+Net revenue from operations
+
+1
+
+20,825.96
+20,825.96 (
+I
+
+2 Segment results:
+(Profit before Tax &Interest)
+a) Insulator division
+b) e-bus division
+Total
+Less: Interest
+Less: Unallocable expenditure/ (income) (net)
+Total profit before tax
+
+I
+
+All amounts in Indian Rupees Lakhs
+Nine Months ended
+Year Ended
+31.12.2021
+31.12.2020
+31.03.2021
+(Unaudited)
+(Un audited)
+(Audited)
+
+31.12.2020
+(Unaudited)
+
+1
+
+7,142.59
+7,142.59 1
+
+6,111.02
+6,111.02 (
+
+I
+
+I
+
+1
+
+1
+
+32,195.83
+32,195.83 1
+
+13,349.87
+13,349.87 1
+
+I
+
+I
+
+28,137.61
+28,137.61
+
+(29.64)
+2,815.95
+
+(34.67)
+744.98
+
+(80.52)
+414.06
+
+(101.97)
+2,815.95
+
+(446.65)
+(244.11)
+
+(492.20
+1,087.36
+
+3 Segment assets:
+a) Insulator division
+bl e-bus division
+c) UnaIlocated
+Total
+
+1,376.19
+1,02,761.76
+
+4,317.76
+86,295.79
+
+3,320.31
+87,992.21
+
+1,376.19
+1,02,761.76
+
+3,320.31
+87,992.21
+
+4,690.16
+93,423.85
+
+4 Segment liabilities:
+a) Insulator division
+b) e-bus division
+c) Undoca ted
+Total
+
+26.933.34 1
+
+387.94
+11,732.22 1
+
+26,933.34 1
+
+363.86
+14,892.83 (
+
+5 Capital Employed (3-4)
+a) Insulator division
+b) e-bus division
+c) Unallocated
+Total
+
+1,376.19
+75,828.42 1
+
+1,376.19 (
+75,828.42 1
+
+2,956.45
+73,099.38 1
+
+1
+
+1
+
+1
+
+3,929.82
+74563.57 1
+
+1
+
+363 86
+14,892.83 1
+
+1
+
+2,956.45
+73,099.38 1
+
+1
+
+1
+
+274.81
+19351.92
+
+4,415.35
+74,071.93
+
+For Olectra Greentech Limited
+
+Place: Hyderabad
+Date: 29th January, 2022
+
+K.V. Pradeep
+Chairman and Managing Director
+DIN: 02331853
+
+-
+
+- -
+
+Registered Ofiice : 5-22, 3rd Floor, Technocrat Industrial Estate, Balanagar,
+
+Hyderabad - 500037, Telangana, India. Tel : +040-46989999
+CIN : L34100TG2000PLC035451, E-mail : info@olectra.com, www.olectra.com
+
+Tvd
+
+
+SARATH & ASSOCIATES
+CHARTERED ACCOUNTANTS
+
+INDEPENDENT AUDITOR'S LIMITEI) I a V I E W REPORT ON CONSOLIDATED
+UNAUDITED FINANCIAL RESULTS OF THE COMPANY FOR THE QUARTER &
+NINE MONTHS I'ERIOD ENDED 31S' IIECEMBER 2021, PURSUANT TO THE
+REGULA'I'ION 33 OF TI-IE SEBI (LIS'I'ING OBLIGATIONS AND DISCLOSURE
+REQUIREMENTS) RICGULA'I'IONS, 201 5 (AS AM1CNI)ED)
+
+To
+The Board of Directors
+MIS Olectra Grcentech Limited
+I-Iyderabad
+We have revicwed the acconlpanying statement of consolidated unaudited financial results ('the
+Statement') of Olectra Greentech Limited ('the Company') and its Jointly controlled entity,
+Subsidiary and its Associates (together referred to as "the Group") for the quarter and nine
+nlonths period ended 31S' December 2021, being submitted by the Company pursuant to the
+requirelnents of Regulation 33 of SEBI (Listing Obligation and Disclosure Requirements)
+Regulation, 20 15 ("the regulation") as amended.
+'I'his Slatcmcnt, which is the responsibility of thc Company's nlanagcinent and approved by the
+Company's ljoard of' Directors. has bccn pscparcd in accordance with the recognition and
+incasurcnleilt principles laid down in Indian Accounting Standard 34 'Interim Financial
+Reporting' ('Ind AS 34'), prescribed under section 133 of the Companies Act, 2013 ('the Act'),
+and as per the presentation requirements of SEBI Circular CIR/CFD/FAC/62/20 16 dated 5 July
+2016 (hereinafter referred to as 'the SEBI Circular', and other accou~ltingprinciples generally
+accepted in India. Our responsibility is to express a conclusion on 'the Statement' based on our
+rcview.
+We conducted our review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 2410, Review of Interim Financial Information Performed by the
+Indcpcndent Auditor of the Entity, issued by the Institute of Chartered Accountants of India. A
+review of interim financial information consists of making inquiries, primarily of persons
+responsible for financial and accounting matters, and applying analytical and other review
+procedures. A review is substantially less in scope than an audit conducted in accordance with
+thc Standards on Auditing specified under scction 143(10) of the Act, and consequently, does not
+cnable 11s to obtain assurance that wc would bcconle awarc of all significant matters that night
+bc identified in an audit. Accordingly, wc do not express an audit opinion.
+Wc also perfornled procedures in accordance with the SEBI Circular CIR/CFD/ CMD1/44/2019
+dated 29 March 2019, issued by the SEBI under Regulation 33 (8) of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended, to the extent
+
+, 72.,i,.;,jj
+
+flF.41) OFFICE: 4th Floor, Maas Heights, 8-2-57718, Road No. 8, Banjara H~lls,Hyderabad - 500034.
+r7*.
+1 11o1:~l " 1
+' 0 ''qq5"'37,
+73357090, Fax: 040 - 23356716, e-mall : ~nfo@sarathcas.in
+b,--l:j:~Ji .
+< g ] jJJ:JT:;
+13, "'. i w , + , c r , ~ r - i . r i ) A BRANCH - Ph : +91- 9705945509, CHENNAI BRANCH Ph : +91 9500729231
+''*'+7*'a
+
+-
+
+-
+
+
+The statement includes the results of the following entities:
+Olectra Greentech Limited
+SSISPL-OGL-BYD Consortium - 99.98% AOP
+Evey Trans (GTC) Private Limited - 5 1% Subsidiary
+Evey Trans (SMC) Private Limited - 26% Associate
+Evey Trans (SIL) Private Limited - 26% Associate
+Evey Trans (UJJ) Private Limited - 34% Associate
+Evey Trans (JAB) Private Limited - 26% Associate
+Based on our review conducted and procedures performed as stated in paragraph above and upon
+consideration of the review report of the other auditor referred to in paragraph below, nothing
+has come to our attention that causes us to believe that the accompanying Statement, prepared in
+accordance with recognition and measurement principles laid down in Ind AS 34, prescribed
+under Section 133 of the Act, and as per the presentation requirements of the SEBI Circular and
+other accounting principles generally accepted in India, has not disclosed the information
+required to be disclosed in accordance with the requirements of Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended), including
+the manner in which it is to be disclosed, or that it contains any material misstatement.
+
+Other Matter:
+We did not review the interim financial rcsults of the One Jointly Controlled Entity, One
+Subsidiary and Four Associates included in the unaudited consolidated financial results, which
+reflects share of Net Profit after tax amounting to Rs.16.90 Lakhs and Rs. 38.40 Lakhs for the
+quarter and nine months period ended 3 lS' December, 2021 respectively and the share of other
+comprehensive income of Rs. (1.82 Lakhs) and Rs. (1.84 Lakhs) respectively for the quarter and
+ninc months period ended 3 1'' December 202 1, as considered in the consolidated unaudited
+financial results. The interim financial results of the those entities has been approved and
+furnished to us by the Management and our conclusion in so far as it relates to the amounts and
+disclosures included in respect of those entities, is based solely on such unaudited interim
+financial results and other unaudited financial information submitted by the management in this
+regard.
+Our conclusion on the Statement in respcct of lnattcrs stated above is not lnodified with respect
+to our reliance on thc financial rcsults certified by the management.
+For Sarath & Associates
+Chartered Acc
+
+Date i 29"' January, 2022
+Place : Hyderabad
+
+UDIN : 22202471AAAABT7115
+
+

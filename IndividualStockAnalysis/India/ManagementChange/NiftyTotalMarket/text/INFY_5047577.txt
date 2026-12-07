@@ -1,0 +1,905 @@
+TO ALL STOCK EXCHANGES
+BSE LIMITED
+NATIONAL STOCK EXCHANGE OF INDIA LIMITED
+NEW YORK STOCK EXCHANGE
+June 17, 2022
+Dear Sir/ Madam,
+Subject: Form 20-F and Press Release
+Please find enclosed the press release titled “Infosys Annual Report on Form 20-F for fiscal 2022 available
+online for ADS holders” and the Form 20-F for the year ended March 31, 2022 filed with Securities
+Exchange Commission, U.S.
+The Form 20-F will also be made available on Company’s website at www.infosys.com
+This is for your information and records
+Yours Sincerely,
+For Infosys Limited
+
+A.G.S Manikantha
+Company Secretary
+
+
+PRESS RELEASE
+Infosys Annual Report on Form 20-F for fiscal 2022
+Available Online for ADS holders
+Bengaluru – June 17, 2022: Infosys (NYSE: INFY) today announced that it has filed the Annual Report
+on Form 20-F for the year ended March 31, 2022 with the Securities and Exchange Commission (SEC).
+The financial statements included in the Annual Report on Form 20-F have been prepared in accordance
+with the International Financial Reporting Standards (IFRS) as issued by International Accounting
+Standards Board (IASB). The Indian Integrated Annual Report is filed with the Indian Stock Exchanges
+(BSE/NSE) within the statutory time limit before the Annual General Meeting and is made available on the
+Infosys website at www.infosys.com The Annual Report on Form 20-F is available on the Infosys website
+at www.infosys.com
+As in the previous years, Infosys will furnish its Annual Reports on Form 20-F to its American Depositary
+Share (ADS) holders on its website in lieu of physical distribution. As allowed under New York Stock
+Exchange (NYSE) rules, the Company will not circulate physical copies of the Annual Report on Form 20F to ADS holders. However, in compliance with NYSE rules, physical or email copies of Infosys' Annual
+Report on Form 20-F will be made available, at no cost, to ADS holders on request. Interested ADS holders
+may request for physical or email copies by writing to "The Company Secretary" at Infosys' registered office
+at Electronics City, Hosur Road, Bangalore - 560 100, India or by emailing investors@infosys.com
+About Infosys
+Infosys is a global leader in next-generation digital services and consulting. We enable clients across 54
+countries to navigate their digital transformation. With nearly four decades of experience in managing the
+systems and workings of global enterprises, we expertly steer our clients through their digital journey. We
+do it by enabling the enterprise with an AI-powered core that helps prioritize the execution of change. We
+also empower the business with agile digital at scale to deliver unprecedented levels of performance and
+customer delight. Our always-on learning agenda drives their continuous improvement through building
+and transferring digital skills, expertise, and ideas from our innovation ecosystem.
+Visit http://www.infosys.com to see how Infosys (NYSE: INFY) can help your enterprise navigate your next.
+Safe Harbor
+Certain statements in this release concerning the availability of our Form 20-F are forward-looking
+statements intended to qualify for the 'safe harbor' under the Private Securities Litigation Reform Act of
+1995, which involve a number of risks and uncertainties that could cause actual results to differ materially
+from those in such forward-looking statements. The risks and uncertainties relating to these statements
+include, but are not limited to, risks and uncertainties on potential delays in mailing such report, if requested.
+Risks that could affect our future operating results are described in our United States Securities and
+Exchange Commission filings including our Annual Report on Form 20-F for the fiscal year ended March
+31, 2022. These filings are available at www.sec.gov Infosys may, from time to time, make additional written
+and oral forward-looking statements, including statements contained in the Company's filings with the
+Securities and Exchange Commission and our reports to shareholders. The Company does not undertake
+to update any forward-looking statements that may be made from time to time by or on behalf of the
+Company unless it is required by law.
+For more information, please contact PR_Global@Infosys.com
+
+
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+FORM 20-F
+(Mark One)
+☐ Registration statement pursuant to Section 12(b) or (g) of the Securities Exchange Act of 1934
+OR
+☒ Annual Report pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+For the fiscal year ended March 31, 2022
+OR
+☐ Transition Report pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+For the transition period from __________ to _________
+OR
+☐ Shell Company Report pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+Date of event requiring this shell company report________
+Commission File Number 001-35754
+
+INFOSYS LIMITED
+(Exact name of Registrant as specified in its charter)
+Not Applicable
+(Translation of Registrant’s name into English)
+Bengaluru, Karnataka, India
+(Jurisdiction of incorporation or organization)
+Electronics City, Hosur Road, Bengaluru, Karnataka, India 560 100. +91-80-2852-0261
+(Address of principal executive offices)
+Nilanjan Roy, Chief Financial Officer, +91-80-4116-7931
+nilanjan.roy@infosys.com
+Electronics City, Hosur Road, Bengaluru, Karnataka, India 560 100.
+(Name, telephone, e-mail and / or facsimile number and address of company contact person)
+Securities registered or to be registered pursuant to Section 12(b) of the Act:
+Title of Each Class
+American Depositary Shares each represented
+by one Equity Share, par value ₹5/- per share
+
+Trading Symbol
+INFY
+
+Name of Each Exchange on Which Registered
+New York Stock Exchange (NYSE)
+
+Securities registered or to be registered pursuant to Section 12(g) of the Act:
+None.
+(Title of class)
+Securities for which there is a reporting obligation pursuant to Section 15(d) of the Act:
+Not Applicable
+(Title of class)
+Indicate the number of outstanding shares of each of the issuer’s classes of capital or common stock as of the close of the period covered by the Annual
+Report: 4,206,738,641 Equity Shares.
+Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act Yes ☒ No ☐
+If this report is an annual or transition report, indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or 15(d) of the
+Securities Exchange Act of 1934. Yes ☐ No ☒
+Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934
+during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing
+requirements for the past 90 days. Yes ☒No ☐
+Indicate by check mark whether the registrant has submitted electronically every Interactive Data file required to be submitted pursuant to Rule 405 of
+Regulation S-T(§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files).
+Yes ☒ No ☐
+Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer or an emerging growth company. See
+definition of large accelerated filer, accelerated filer and emerging growth company in Rule 12b-2 of the Exchange Act:
+Large accelerated filer ☒
+Accelerated filer
+☐
+Non- accelerated filer
+Emerging growth company ☐
+☐
+If an emerging growth company that prepares its financial statements in accordance with U.S. GAAP, indicate by check mark if the registrant has elected
+not to use the extended transition period for complying with any new or revised financial accounting standards† provided pursuant to Section 13(a) of the
+Exchange Act. ☐
+The term “new or revised financial accounting standard” refers to any update issued by the Financial Accounting Standards Board to its Accounting
+Standards Codification after April 5, 2012.
+Indicate by check mark whether the registrant has filed a report on and attestation to its management’s assessment of the effectiveness of its internal control
+over financial reporting under Section 404(b) of the Sarbanes-Oxley Act (15 U.S.C. 7262(b)) by the registered public accounting firm that prepared or
+issued its audit report. ☒
+Indicate by check mark which basis of accounting the registrant has used to prepare the financial statements included in this filing:
+U.S. GAAP ☐ International Financial Reporting Standards as issued by the International Accounting Standards Board ☒ Other ☐
+If this is an annual report, indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes ☐ No ☒
+Auditor ID:
+01180
+
+Auditor Name:
+Deloitte Haskins & Sells LLP
+
+Auditor Location:
+Bengaluru, Karnataka, India
+
+
+Currency of presentation and certain defined terms
+In this Annual Report on Form 20-F, references to “U.S.” or “United States” are to the United States of America, its
+territories and its possessions. References to “India” are to the Republic of India. References to “$” or “dollars” or
+“U.S. dollars” are to the legal currency of the United States and references to “₹” or “Rupees” or “Indian rupees” are
+to the legal currency of India. Our consolidated financial statements are presented in U.S. dollars and are prepared in
+accordance with the International Financial Reporting Standards (“IFRS”) as issued by the International Accounting
+Standards Board (“IASB”). References to a particular “fiscal” year are to our fiscal year ended March 31 of such
+year.
+All references to “we,” “us,” “our,” “Infosys,” “Company” or the “Group” shall mean Infosys Limited and our
+consolidated subsidiaries unless specifically indicated otherwise or the context indicates otherwise. “Infosys” is a
+registered trademark of Infosys Limited in countries including United States, India, United Kingdom and Australia.
+All trademarks or trade names used in this Annual Report on Form 20-F are the property of their respective owners.
+All references to “IT services” exclude business process management services, products and platforms business.
+Except as otherwise stated in this Annual Report on Form 20-F, all translations from Indian rupees to U.S. dollars
+are based on the fixing rate in the city of Mumbai on business days for cable transfers in Indian rupees as published
+by the Foreign Exchange Dealers’ Association of India, or FEDAI.
+On March 31, 2022, this exchange rate was ₹75.79 per $1.00. No representation is made that the Indian rupee
+amounts have been, could have been or could be converted into U.S. dollars at such a rate or any other rate. Any
+discrepancies in any table between totals and sums of the amounts listed are due to rounding off.
+Special Note Regarding Forward-Looking Statements
+This Annual Report on Form 20-F contains ‘forward-looking statements’ within the meaning of Section 27A of the
+Securities Act of 1933, as amended (the “Securities Act”), and Section 21E of the Securities Exchange Act of 1934,
+as amended (the “Exchange Act”), that involve substantial risks and uncertainties. Forward-looking statements
+generally relate to future events or our future financial or operating performance and that are based on our current
+expectations, assumptions, estimates and projections about the Company, our industry, economic conditions in the
+markets in which we operate, and certain other matters. Generally, these forward-looking statements can be
+identified by the use of forward-looking terminology such as ‘may’, ‘anticipate’, ‘believe’, ‘estimate’, ‘expect’,
+‘continue’, ‘intend’, ‘will’, ‘project’, ‘seek’, ‘could’, ‘would’, ‘should’ and similar expressions. Those statements
+include, among other things, statements regarding our business strategy, our expectations concerning our market
+position, future operations, growth, margins, profitability, attrition, liquidity, and capital resources, our ESG vision,
+our capital allocation policy, the effects of COVID-19 on global economic conditions and our business and
+operations, wage increases, change in the regulations including immigration regulation and policies in the United
+States. These statements are subject to known and unknown risks, uncertainties and other factors which may cause
+actual results or outcomes to differ materially from those implied by the forward-looking statements. Important
+factors that may cause actual results or outcomes to differ from those implied by the forward-looking statements
+include, but are not limited to, those discussed in the ‘Risk Factors’ section in this Annual Report on Form 20-F. In
+light of these and other uncertainties, you should not conclude that the results or outcomes referred to in any of the
+forward-looking statements will be achieved. All forward-looking statements included in this Annual Report on
+Form 20-F are based on information and estimates available to us on the date hereof, and we do not undertake any
+obligation to update these forward-looking statements unless required to do so by law.
+
+
+Table of Contents
+Part I
+Item 1.
+
+Identity of Directors, Senior Management and Advisers
+
+Item 2.
+
+Offer Statistics and Expected Timetable
+
+Item 3.
+
+Key Information
+
+Item 4.
+
+Information on the Company
+
+Item 4A.
+
+Unresolved Staff Comments
+
+Item 5.
+
+Operating and Financial Review and Prospects
+
+Item 6.
+
+Directors, Senior Management and Employees
+
+Item 7.
+
+Major Shareholders and Related Party Transactions
+
+Item 8.
+
+Financial Information
+
+Item 9.
+
+The Offer and Listing
+
+Item 10.
+
+Additional Information
+
+Item 11.
+
+Quantitative and Qualitative Disclosures About Market Risk
+
+Item 12.
+
+Description of Securities Other than Equity Securities
+
+Part II
+Item 13.
+
+Defaults, Dividend Arrearages and Delinquencies
+
+Item 14.
+
+Material Modifications to the Rights of Security Holders and Use of Proceeds
+
+Item 15.
+
+Controls and Procedures
+
+Item 16A.
+
+Audit Committee Financial Expert
+
+Item 16B.
+
+Code of Ethics
+
+Item 16C.
+
+Principal Accountant Fees and Services
+
+Item 16D.
+
+Exemptions from the Listing Standards for Audit Committees
+
+Item 16E.
+
+Purchases of Equity Securities by the Issuer and Affiliated Purchasers
+
+Item 16F.
+
+Change in Registrant’s Certifying Accountant
+
+Item 16G.
+
+Corporate Governance
+
+Item 16H.
+
+Mine Safety Disclosure
+
+Item 16I.
+
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+
+Part III
+Item 17.
+
+Financial Statements
+
+Item 18.
+
+Financial Statements
+
+Item 19.
+
+Exhibits
+
+
+Part I
+Item 1. Identity of Directors, Senior Management and Advisers
+Not applicable.
+Item 2. Offer Statistics and Expected Timetable
+Not applicable.
+Item 3. Key Information
+Risk Factors
+Investing in our ADSs, involves a high degree of risk. You should carefully consider the risks and uncertainties
+described below, together with all of the other information in this Annual Report on Form 20-F, including the
+section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and our
+consolidated financial statements and related notes, before making a decision to invest in our ADSs. If any of the
+risks actually occur, our business, financial condition, results of operations and prospects could be adversely
+affected. In that event, the market price of our equity shares and ADSs could decline, and you could lose part or all
+of your investment. Our business, results of operations, financial performance, or prospects could also be harmed
+by risks and uncertainties not currently known to us or that we currently do not believe are material.
+Our revenues are difficult to predict and can vary significantly from period-to-period, which could cause our share
+price to decline. Therefore, period-to-period comparisons of the results of our operations should not be relied upon
+as an indication of our future performance. It is possible that in the future, our results of operations may be below
+the expectations of market analysts and our investors or our own guidance, which could cause the price of our
+equity shares and our ADSs to decline.
+Outlined below are some of the risks that could cause our revenues and profitability to fluctuate. While the summary
+below provides an indication of the risks that we face, readers should read the detailed risk factors that follow for a
+deeper understanding of the risk factor, steps taken by the organization to mitigate them and the potential
+consequential impact on our business, profitability, growth and reputation.
+1.
+
+Risks related to the global COVID-19 health pandemic and post pandemic resilience
+a.
+
+The COVID-19 pandemic is a global humanitarian and health crisis, that continues to impact key
+geographies that we operate in. While vaccines have been made available, there are increased
+instances of variants and infections, and consequential stress on the health sector. India, where
+most of our operations are located, has experienced multiple waves of infections, including new
+variants of the COVID-19 virus. In addition, India may experience future waves, which may
+further stress the healthcare ecosystem. This may impact our ability to service our client
+requirements on time as a portion of our employees may be absent from the work owing to health
+issues or to tend to their families.
+
+b.
+
+Our exposure to cybersecurity and data privacy breach incidents may increase due to a large
+number of employees working remotely. This in turn can hinder our ability to continue services
+and/or operations, impacting revenue, profitability and reputation.
+
+c.
+
+The productivity of our employees may be negatively impacted due to isolated remote work,
+quarantine requirements, negative social sentiment and personal anxiety. Employee preferences
+to work out of remote locations on a long-term basis, if not managed adequately, may impact
+client satisfaction, and our ability to grow profitably.
+
+
+2.
+
+3.
+
+4.
+
+5.
+
+Risks related to the markets in which we and our clients operate
+a.
+
+Spending on technology products and services by our clients and prospective clients fluctuates
+depending on many factors, including the economic, geo-political, monitory and fiscal policies,
+and regulatory environment in the markets in which they operate.
+
+b.
+
+Restrictions on visas, cost increases in obtaining such visas, increases in required minimum wage
+levels for visa dependent employees, inordinate delays in obtaining visas due to the pandemic
+and/ or increased enforcement in different countries may affect our ability to compete for, and
+provide services to clients in certain work location / countries, which could adversely affect our
+business, results of operations, and financial condition.
+
+c.
+
+A large part of our revenues is dependent on our limited number of clients, and the loss of any
+one of our major clients could significantly impact our business.
+
+d.
+
+Financial stability of our clients may be affected owing to several factors such as demand and
+supply challenges, currency fluctuations, regulatory sanctions, geo-political conflicts and other
+macroeconomic conditions which may adversely impact our ability to recover fees for the
+services rendered to them.
+
+e.
+
+Intense competition in the market for technology services could affect our win rates and pricing,
+which could reduce our market share and decrease our revenues and our profits.
+
+Risks related to the investments we make for our growth
+a.
+
+Our business will suffer if we fail to anticipate and develop new services and enhance existing
+services in order to keep pace with rapid changes in technology and in the industries on which we
+focus.
+
+b.
+
+We may engage in acquisitions, strategic investments, strategic partnerships or alliances or other
+ventures that may or may not be successful.
+
+Risks related to our cost structure
+a.
+
+Our expenses are difficult to predict and can vary significantly from period to period, which
+could cause fluctuations to our profitability.
+
+b.
+
+Any inability to manage our growth could disrupt our business, reduce our profitability and
+adversely impact our ability to implement our growth strategy.
+
+c.
+
+We are investing substantial cash in creating physical and technological infrastructure, and our
+profitability could be reduced if our business does not grow proportionately.
+
+d.
+
+Wage pressures in India and the hiring of employees outside India may prevent us from
+sustaining some of our competitive advantage and may reduce our profit margins.
+
+Risks related to our employee workforce
+a.
+
+Our success depends largely upon our highly skilled technology professionals and our ability to
+hire, attract, motivate, retain and train these personnel.
+
+
+6.
+
+7.
+
+8.
+
+Risks related to our contractual obligations
+a.
+
+Our failure to complete fixed-price and fixed-timeframe contracts, or transaction-based pricing
+contracts, within budget and on time, may negatively affect our profitability.
+
+b.
+
+Our client contracts are often conditional upon our performance, which, if unsatisfactory, could
+result in lower revenues than previously anticipated.
+
+c.
+
+Our work with governmental agencies may expose us to additional risks.
+
+d.
+
+Inability to execute contracts and / or amendments with clients on a timely basis can impact our
+revenue & profit, causing fluctuations in our reported results.
+
+Risks related to our operations
+a.
+
+Our reputation could be at risk and we may be liable to our clients or to regulators for damages
+caused by inadvertent disclosure of confidential information and sensitive data.
+
+b.
+
+Our reputation could be at risk and we may be liable to our clients for damages caused by
+cybersecurity incidents.
+
+c.
+
+Our reputation may be impacted, and we may incur financial liabilities if privacy breaches and
+incidents under General Data Protection Regulation (“GDPR”) adopted by the European Union
+(“EU”) or other data privacy regulations across the globe are attributed to us or if we are not able
+to take necessary steps to report such breaches and incidents to regulators and data subjects,
+wherever applicable, within the stipulated time. Further, any claim from our clients for losses
+suffered by them due to privacy breaches caused by our employees may impact us financially and
+affect our reputation.
+
+d.
+
+The markets in which we operate are subject to the risk of earthquakes, floods, tsunamis, storms,
+pandemics and other natural and manmade disasters.
+
+e.
+
+The safety of our employees, assets and infrastructure may be affected by untoward incidents
+beyond our control, impacting business continuity or reputation.
+
+f.
+
+Our reputation, access to capital and longer-term financial stability could be at risk if we are
+unable to meet our stated goals under our Environmental, Social and Governance 2030 (ESG)
+vision.
+
+Risks related to legislation and regulatory compliance
+a.
+
+9.
+
+Initially the COVID-19 pandemic led to substantial increases in unemployment rates across
+certain countries in which we operate, including the United States, United Kingdom, EU and
+Australia. A key risk at that time was widespread enactment of restrictive legislation and
+regulations which would limit companies in those countries from outsourcing work to us, or
+could inhibit our ability to staff client projects in a timely manner thereby impacting our revenue
+and profitability.
+
+Risks related to the ADSs
+a.
+
+The price of our ADSs and the U.S. dollar value of any dividends we declare may be negatively
+affected by fluctuations in the U.S. dollar to Indian rupee exchange rate.
+
+b.
+
+ADS holders may be restricted in their ability to exercise voting rights.
+
+c.
+
+ADS holders may be restricted in their ability to participate in a buy-back of shares offered by us.
+
+
+d.
+
+The reintroduction of dividend distribution tax rate or introduction of new forms of taxes on
+distribution of profits or changes to the basis of application of these taxes could adversely affect
+the returns to our shareholders.
+
+I. Risks related to global COVID-19 health pandemic and post pandemic resilience:
+The COVID-19 pandemic is a global humanitarian and health crisis, that continues to impact key geographies that
+we operate in, with many countries reporting multiple waves of infections. The actions taken by various
+governments to contain the pandemic, such as closing of borders and lockdown restrictions, has resulted in
+significant disruption to people and businesses. While vaccines have been made available, there are increased
+instances of variants and infections, and consequential stress on the health sector. India, where most of our
+operations are located, has experienced multiple waves of infections, including new variants of the COVID-19 virus.
+There was marked increase in the number of cases across regions where our development centers are located, and a
+small percentage of our employees or their families were adversely affected. We have initiated several interventions
+to help our employees and their families including establishing COVID Care Centers, vaccination centers and
+providing them medical loans and access to medical care facilities. However, the continued stress on the medical
+infrastructure and any increase in the cases in India may impact the health and safety of our employees. In addition,
+India may experience future waves which may further stress the healthcare ecosystem despite the high vaccination
+rate among our employees. This may impact our ability to service our client requirements on time as a portion of our
+employees may be absent from the work owing to health issues or to tend to their families.
+The COVID-19 pandemic has impacted, and may further impact, all of our stakeholders – employees, clients,
+vendors, investors and the communities we operate in. During fiscal 2022, the impact on revenue due to supply and
+demand risks we experienced from the COVID-19 pandemic was not significant. COVID-19 pandemic has
+heightened several other risks that are described in this section. Some of the specific risks or challenges related to
+the occurrence of COVID-19 pandemic that have materialized include:
+•
+Our ability to continue to meet service delivery obligations while our employees work from home are
+sometimes constrained by contractual terms with our clients and are therefore dependent on receiving the
+requisite approvals from them in time;
+•
+Restrictions on travel have marginally impacted our ability to assign and deploy people at required
+locations and times to deliver contracted services, thereby impacting our revenue and/or profitability;
+•
+Our profitability and cashflows have been marginally impacted as some clients have sought price
+reductions, discounts or longer payment terms;
+•
+Our business continuity is marginally impacted as key geographies in which we operate imposed a
+lockdown and/or some of our development centers had to be temporarily shut down due to COVID-19
+cases found in our campuses;
+•
+We incurred costs in ensuring our offices are safe and hygienic workplaces for our employees; and
+converted some of our workplaces to enable hybrid model collaboration and to enable employees to work
+from home; and
+•
+We incurred additional costs in procuring and deploying hardware assets, technology infrastructure,
+information security infrastructure and data connectivity charges for remote working.
+
+
+While the above-mentioned risks have materialized to varied extent in the last financial year, their impact may
+continue in the next financial year as well. In addition to the above, other risks related to the COVID-19 pandemic
+that may materialize in future are:
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+•
+•
+•
+•
+•
+•
+
+•
+
+•
+•
+•
+
+Any new restrictions on travel, marketing events and in-person client meetings due to future COVID-19
+waves may result in sub-optimal branding and delays in our sales and commercial processes, affecting
+our revenue;
+Clients may invoke contractual clauses or levy penalties or initiate litigations if we are unable to meet
+project quality, productivity and schedule service level agreements due to our employees working
+remotely;
+Our profitability may be negatively impacted if we are unable to eliminate fixed or committed costs in
+line with reduced demand. Additionally, any sudden change in demand may impact utilization in short
+term thereby impacting profit margin;
+Our profitability may be marginally impacted as some clients may dispute some of the existing work-inprocess that has been recognized by us as unbilled revenues. This in turn can impact our profitability and
+cash flows negatively;
+Our exposure to cybersecurity and data privacy breach incidents may continue due to a large number of
+employees working remotely. This in turn can hinder our ability to continue services and/or operations,
+impacting revenue, profitability and reputation;
+An increase in the number of COVID-19 cases in India and other countries where most of our employees
+are located, may result in fulfilment challenges if our employees are on leave as a result of having
+contracted COVID-19 directly or to take care of anyone in their family;
+Our operations may get disrupted after the re-opening of our campuses and offices if any of our returning
+employees test positive for COVID-19.
+The productivity of our employees may be negatively impacted due to isolated remote working from
+home, quarantine requirements, negative social sentiment and personal anxiety. Continued employee
+preferences to work out of remote locations, on a long-term basis, together with expectations from clients
+to return to office, if not managed adequately, may impact attrition, client satisfaction, and our ability to
+grow profitably;
+We could be subject to lawsuits from our employees alleging that they are exposed to health risks as we
+transition them back to working out of our clients’ offices;
+Our ability to procure goods and services may be impacted as some of our suppliers may not be able to
+operate efficiently during a lockdown;
+Unfavorable currency movements accentuated due to COVID-19 may impact our profitability;
+An increase in insurance premium may adversely impact our profitable growth or coverage;
+There could be heightened regional or macro risks such as an increase in unemployment, protectionism,
+immigration reform, extended recession in the economy, geo-political tension and social unrest;
+Postponement of student assessments by the educational institutions due to any future waves of the
+pandemic may impact quality of our hiring;
+The uncertainty in demand as our clients deal with a prolonged economic impact of the COVID-19
+pandemic may cause us to implement severe cost control measures including a reduction in employee
+bonuses. This could result in increased attrition of employees and/or a higher expenditure on recruitment
+and subcontracting services, thereby impacting our profitability;
+If the market price of our shares/ADS remain low due to stock price returns being depressed from a
+prolonged pandemic, the value of Restricted Stock Units (“RSUs”) and the ability to achieve the
+performance targets of the Performance Stock Units (“PSUs”) we have given to our employees may
+reduce. This will impede our ability to retain our high performing employees;
+Although we have successfully invoked Business Continuity Procedures (“BCP”) a prolonged
+continuation of the COVID-19 pandemic may create breakdown in our BCP;
+We could experience potential impairment of acquired entities and investments as a result of prolonged
+slower economic growth which can impact business momentum and synergies that were expected; and
+We may be unable to recoup the investments that we have made in various geographies due to the impact
+of a prolonged economic downturn with consequential impact on liquidity in the sectors or the
+geographies in which we have invested.
+
+
+II.
+
+Risks related to the markets in which we and our clients operate
+
+Spending on technology products and services by our clients and prospective clients fluctuates depending on
+many factors, including the economic, geo-political, monetary and fiscal policies and regulatory environment in
+the markets in which they operate.
+The technology and IT budgets of our clients are frequently impacted as a result of economic slowdown, geopolitical conflicts or uncertainties in the markets in which they operate. Reductions in IT spending arising from or
+related to economic slowdown or geo-political conflicts in the markets in which our clients operate including
+Eastern Europe, have in the past adversely impacted, and may in the future adversely impact, our revenues, gross
+profits, operating margins and results of operations.
+Increased regulation, changes in existing regulation or increased government intervention or sanctions in the
+industries in which our clients operate or economic uncertainty due to inflation and potential global slowdown may
+adversely affect the growth of their respective businesses and may reduce demand for our services or cause us to
+incur additional costs in our processes or personnel, thereby negatively affecting our business, results of operations
+and financial condition. For instance, clients in the financial services sector have been subject to increased
+regulation following the enactment of, and subsequent amendments to the Dodd-Frank Wall Street Reform and
+Consumer Protection Act in the United States; and clients in the healthcare industry could be impacted by
+amendments to or repeal of the U.S. Patient Protection and Affordable Care Act of 2010. Similarly, our clients may
+be subject to stringent compliance requirements, including privacy and security standards for handling data, which
+could impact the manner in which we provide our services. Many of our clients have shut down their operations in
+Russia due to the conflict in Eastern Europe, and the consequential economic impact may cause them to suspend or
+reduce their discretionary spend with us, thus impacting our growth and profitability.
+Further, regulators have imposed guidelines for use of cloud computing services that mandate specific controls or
+require financial services enterprises to obtain regulatory approval prior to outsourcing certain functions.
+Reduced or delayed IT spending may also lead to our clients cancelling ongoing projects with us, requesting pricing
+discounts, seeking extended payment terms or consolidating the technology service providers that they partner with.
+In the past such events have adversely impacted our utilization rates, the revenue earned per billed person month, the
+competitiveness of our proposals, our gross margins and our cash flows.
+The COVID-19 pandemic and the consequences arising from it did alter the budget priorities of some of our clients
+leading to delay in discretionary projects. Risk of future waves and prolonged crisis induced by COVID-19
+pandemic may create more uncertainties and delays in our client’s decision-making process thereby affecting our
+revenue. While increased adoption of cloud-based offerings, digital services and cybersecurity services may result in
+additional opportunities, we may need to alter our internal offerings, talent mobility and marketing efforts need to
+capture these opportunities.
+Markets in which we operate might be affected by geo-political conflicts, including the one in Eastern Europe. If a
+client is subject to sanctions during the course of our work with them, such engagements may expose us to
+consequential sanctions, administrative actions or loss of government contracts or engagements, leading to client
+dissatisfaction, loss of future business, termination of contracts and litigation.
+Any geo-political conflict such as the one in Eastern Europe, may impact our ability to service our global clients if
+we are unable to move the operations out of conflict zones in a timely manner or they may increase the cost of
+operations as the work is moved to an alternate location.
+During the past year, there has been an increase in the ratio of effort based in India versus at our onsite client
+locations in the delivery of our projects, in part due to the travel restrictions imposed to counter the COVID-19
+pandemic. If this trend continues even after the pandemic, it may impact a portion of our revenue. Prolonged
+restrictions on travel from India due to increased cases in the region may impact our ability to deliver the project. In
+addition, some of our clients may decide to reduce their dependencies on geographies with higher or prolonged
+COVID 19 pandemic cases including India. This may affect our profitability as we will have to run operations from
+regions other than the regions in which we normally operate at a higher cost.
+
+
+An economic slowdown or other factors may affect the economic health of the United States, the United
+Kingdom, the EU, Australia or those industries where our revenues are concentrated.
+Our revenues are concentrated in a few geographies and client industry segments. In fiscal 2022, 61.7%, 24.8% and
+10.6% of our revenues were derived from projects in North America, Europe and the rest of the world, respectively.
+In fiscal 2022, we derived 32.0% of our revenues from the financial services and insurance industry.
+Instability and uneven growth in the global economy has had an adverse impact on the growth of the IT industry in
+the past and may continue to impact it in the future. This instability also impacts our business and results of
+operations and may continue to do so in the future.
+For instance, if the economies of the United States, United Kingdom or the EU weaken or if their growth remains
+uneven, as a result of the COVID-19 pandemic, directly or indirectly or the conflict in Eastern Europe or increasing
+consumer and wage inflation, our clients may reduce or postpone their technology spending significantly, which
+may in turn lower the demand for our services and negatively affect our revenues and profitability.
+Any future global economic uncertainty, arising out of various factors including the COVID-19 pandemic or any
+other such global pandemic or geo-political conflicts impacting the financial services industry, retail, consumer
+goods, energy and manufacturing on which we depend for a substantial portion of our annual revenues, may result in
+the reduction, postponement or consolidation of IT spending, contract terminations, deferrals of projects or delays in
+purchases by our clients. This may lower the demand for our services or impact the prices that we can obtain for our
+services and consequently, adversely affect our revenues and profitability. For instance, the financial services
+industry was severely impacted by the economic crisis that started in 2008 in the United States, which led to the
+United States federal government taking over or providing financial support to many leading financial institutions
+and with some leading investment banks going bankrupt or being forced to sell themselves in distressed
+circumstances.
+We also depend on clients in the energy sector to generate our revenue. Any impact in the energy sector due to oil
+price volatility such as the volatility caused by the conflict in Eastern Europe which is leading to the suspension or
+closure of operations in those geographies by our clients, may lead to economic pressure on our clients and in turn
+impact our revenues and profitability.
+Some of the consequences of the COVID-19 pandemic and its prolonged impact may include heightened
+nationalism and anti-outsourcing sentiments due to job losses in the key geographies of the United States and the
+United Kingdom which may impact our growth and profitability. Heightened geo-political situations amongst the
+major economies may impact our ability to grow holistically across regions.
+Our clients may operate in sectors which are adversely impacted by climate change which could consequently
+impact our business and reputation.
+There is increased concern and awareness of risks resulting from climate change across industry sectors in which our
+clients operate. Our current or future clients in affected sectors may need to transition from climate impacting
+solutions to climate friendly solutions, resulting in transition or investment risks to their businesses. For instance,
+our clients in mining and oil exploration related businesses may face severe financial stress due to investments in
+climate friendly solutions. This in turn may impede our ability to grow due to our exposure to such sectors. In
+addition, any societal pressure or adverse media publicity against companies that are using/implementing climate
+impacting solutions may consequentially affect our reputation if we are a significant service provider to such clients.
+Restrictions on visas, cost increases in obtaining such visas, increases in required minimum wage levels for visa
+dependent employees, inordinate delays in obtaining visas due to the pandemic and/ or increased enforcement in
+different countries may affect our ability to compete for, and provide services to clients in work location
+countries, which could adversely affect our business, results of operations, and financial condition.
+A portion of our employees in the United States, United Kingdom, the EU, and other countries/ regions rely on work
+visas and permits, which makes our business vulnerable to changes and variations in immigration laws, including
+policy changes to the way in which laws are interpreted and/ or enforced, and potential enforcement actions and
+
+
+penalties that might cause us to lose access to such visas. We are subject to numerous, and sometimes conflicting,
+legal requirements.
+Overall, increased and changing requirements may result in impact on mobility programs, as well as increased costs
+due to greater, more complex internal operations to meet varying compliance obligations. Recent changes or any
+additional adverse revisions to immigration laws and regulations or inordinate delays in getting visa due to
+pandemic induced operational challenges in the jurisdictions in which we operate have in the past caused and may
+continue to cause us delays, staffing shortages, additional costs, and/ or an inability to bid for or fulfill projects for
+clients, any of which could adversely affect our business, results of operations and financial condition.
+Our clients may be the subject of economic or other sanctions by governments and regulators in key geographies
+that we operate in, limiting our ability to grow these relationships, and risking increased penalties and exposure
+of our business to consequential sanctions.
+We engage with clients that operate in various geographies and sectors, including in conflict zones or in highly
+regulated sectors. Sanctions may be enforced on them or their key managerial personnel either before they become
+our clients or during the course of our work with them. While we take reasonable precautions to determine if a
+potential client is on a sanctioned list, our ability to screen and ensure we do not enter into contract with any such
+clients depends on the data available in the public domain or third-party databases on sanctioned entities or
+personnel. If a client is subject to sanctions during the course of our work with them, such engagements may expose
+us to consequential sanctions, administrative action or loss of any government contracts or engagements.
+A large part of our revenues are dependent on our limited number of clients, and the loss of any one of our major
+clients could significantly impact our business.
+We have historically earned and believe that in the future we will continue to earn, a significant portion of our
+revenues from a limited number of clients. In fiscal 2022, our five largest clients together accounted for 11.4% of
+our total revenues, and our ten largest clients together accounted for 19.3% of our total revenues. The volume of
+work we perform for different clients may vary from year to year depending on the discretion of our clients. Thus, a
+major client in one year may not provide the same level of revenues in a subsequent year. There are a number of
+factors, other than our performance, that could cause the loss of a client or reduction of business from a client. In
+certain cases, our business may be impacted when a large client either changes its outsourcing strategy by moving
+more work in-house or replacing its existing software with packaged software supported by the licensor. Reduced
+technology spending in response to a challenging economic or competitive environment, such as due to COVID-19
+pandemic or the conflict in Eastern Europe may also result in the loss of a client’s business in part or in full. If we
+lose one of our major clients or if one of our major clients significantly reduces its volume of business with us, our
+revenues and profitability could be adversely affected.
+Financial stability of our clients may be affected owing to several factors such as demand and supply challenges,
+currency fluctuations, regulatory sanctions, geo-political conflicts and other macroeconomic conditions which
+may adversely impact our ability to recover fees for the services rendered to them.
+The business challenges and pressures resulting from the economic slowdown in the markets in which our clients
+operate could affect their ability to pay their vendors on time resulting in a downward revision of their credit ratings
+and their ability to raise funds. This may have a cascading effect on our credit terms with them, leading to adverse
+impact on our cash flow and results of operations. While we take precautions to evaluate the credit risks to qualify
+clients before we onboard them, to periodically check data available in various public domains including credit
+default swaps and ratings given by leading agencies, and to reduce the loss due to sudden bankruptcy by taking
+receivables insurance for many of our clients; any sudden variation in the financial health of clients owing to macroeconomic or geo-political conflicts, including the one in Eastern Europe, or global challenges, such as an economic
+recession, the COVID-19 pandemic, and natural calamities may adversely affect our ability to recover the fees for
+the services rendered to our clients. Any adverse change in India’s debt rating or our credit rating by international or
+domestic rating agencies could also negatively impact our business and profitability.
+We may not be able to provide end-to-end business solutions for our clients, which could lead to clients
+discontinuing their work with us, which in turn could harm our business.
+
+
+In recent years, we have been expanding the nature and scope of our client engagements by extending the breadth of
+solutions and services that we offer, which include, for example, software applications, automation solutions, digital
+design and analytics services, engineering services, cloud related services, application development and
+maintenance, consulting, BPM, systems integration and security and infrastructure management.
+The increased breadth of our service offerings may result in larger and more complex client projects. This will
+require us to establish closer relationships with our clients and potentially with other technology service providers
+and vendors and require a more thorough understanding of our clients’ operations. Our ability to establish these
+relationships will depend on a number of factors including the proficiency of our technology professionals and our
+management personnel. Thus, if we are unable to attain a thorough understanding of our clients’ operations, our
+service offerings may not effectively meet client needs and jeopardize our client engagements, which may
+negatively impact our revenues and financial condition.
+Larger projects often involve multiple components, engagements or stages, and a client may choose not to retain us
+for additional stages or may cancel or delay additional planned engagements for various reasons unrelated to the
+quality of our services and outside of our control, such as the business or financial condition of our clients or the
+economy in general or geo-political conflicts such as the one in Eastern Europe. These terminations, cancellations or
+delays may make it difficult to plan for project resource requirements, which may have a negative impact on our
+profitability. Our ability to service our global clients in certain geographies might be impacted due to geo-political
+conflicts such as the one in Eastern Europe leading to client dissatisfaction, loss of future business, termination of
+contracts and litigations.
+Additionally, the business departments of our clients are increasingly making or influencing technology-related
+buying decisions. If we are unable to establish business relationships with these new buying centers, or if we are
+unable to articulate the value of our technology services to these business functions, our revenues may be adversely
+impacted.
+Intense competition in the market for technology services could affect our win rates and pricing, which could
+reduce our market share and decrease our revenues and our profits.
+Our revenues and profits depend, in part, upon the continued demand for our services by our existing and new
+clients and our ability to meet this demand in a competitive and cost-effective manner. The technology services
+market is highly competitive. Our competitors include large global consulting firms, India-based technology services
+firms, software and solution providers, niche service providers and in-house IT departments and captive centers of
+large corporations.
+The technology services industry is experiencing rapid changes that are affecting the competitive landscape,
+including recent divestitures and acquisitions that have resulted in consolidation within the industry. These changes
+may result in larger competitors with significant resources or competitors with more competitive service offerings in
+emerging areas of demand, such as digital design, cloud-based solutions and cybersecurity. In addition, some of our
+competitors have added offshore capabilities to their service offerings. These competitors may be able to offer their
+services using the offshore and onsite model more efficiently. Many of these competitors are also substantially
+larger than us and have significant experience with international operations. We may face competition in countries
+where we currently operate, as well as in countries in which we expect to expand our operations. We also expect
+additional competition from consulting, technology services and outsourcing firms with current operations in other
+countries, such as Eastern Europe, China and the Philippines. Many of our competitors have significantly greater
+financial, technical and marketing resources, generate greater revenues, have more extensive existing client
+relationships and technology partnerships and have greater brand recognition than we do. We may be unable to
+compete successfully against these competitors or may lose clients to these competitors. Additionally, our ability to
+compete effectively also depends in part on factors outside our control, such as the price at which our competitors
+offer comparable services, and the extent of our competitors’ responsiveness to their clients’ needs.
+Moreover, our ability to maintain or increase pricing is restricted as clients often expect that as we do more business
+with them, they will receive volume discounts or lower rates. In addition, existing and new clients are also
+increasingly using third-party consultants with broad market knowledge to assist them in negotiating contractual
+terms. Any inability to maintain or increase pricing on account of this practice may also adversely impact our
+revenues, gross profit, operating margin and results of operations. Further the COVID-19 pandemic may have an
+
+
+adverse impact on our ability to increase pricing for our services as many countries had imposed lock downs leading
+to economic downturns which may lead certain clients to negotiate the existing contracts with us.
+Our clients may decide to increase their in-house IT capabilities and/or control of their technology investments by
+setting up or expanding their own captive centers in India or other locations such as Eastern Europe, Latin America
+and South-east Asia. While this presents opportunities for us to partner with our clients, such centers may also result
+in erosion of some addressable market and/or increasing pricing pressures for our business.
+Our engagements with clients are typically singular in nature and do not necessarily provide for subsequent
+engagements.
+Our clients generally retain us on a short-term, engagement-by-engagement basis in connection with specific
+projects, rather than on a recurring basis under long-term contracts. Although a substantial majority of our revenues
+are generated from repeat business, which we define as revenues from a client who also contributed to our revenues
+during the prior fiscal year, our engagements with our clients are typically for projects that are singular in nature.
+Therefore, we must seek out new engagements when our current engagements are successfully completed or
+terminated, and we are constantly seeking to expand our business with existing clients and secure new clients for our
+services.
+In addition, in order to continue expanding our business, we may need to significantly expand our sales and
+marketing group, which would increase our expenses and may not necessarily result in a substantial increase in
+business. If we are unable to generate a substantial number of new engagements for projects on a continual basis,
+our business and results of operations would likely be adversely affected. Additionally, the COVID-19 pandemic
+and/or geo-political conflicts in Eastern Europe may lead to clients re-evaluating their spending, as a result of which
+they may decide not to extend or renew their business with us due to their own business challenges.
+III.
+
+Risks related to the investments we make for our growth
+
+Our business will suffer if we fail to anticipate and develop new services and enhance existing services in order to
+keep pace with rapid changes in technology and in the industries on which we focus.
+The technology services market is characterized by rapid technological change, evolving industry standards,
+changing client preferences and new product and service introductions. Our future success will depend on our ability
+to anticipate these advances and develop new product and service offerings to meet client needs. We may fail to
+anticipate or respond to these advances on a timely basis, or, if we do respond, the services or technologies that we
+develop may not be successful in the marketplace. We have recently introduced, and propose to introduce, several
+new solutions involving cloud, Artificial Intelligence (“AI”) based automation, robotic process automation,
+blockchain, IoT, autonomous vehicles and other technologies. The complexity of these solutions, our inexperience
+in developing or implementing them and significant competition in the markets for these solutions may affect our
+ability to market these solutions successfully. In addition, the development of some of the services and technologies
+may involve significant upfront investments and the failure of these services and technologies may result in our
+inability to recoup some or all of these investments. Further, more competitively priced or attractive products,
+services or technologies that are developed by our competitors may render our services non-competitive or obsolete.
+The prolonged COVID-19 pandemic and any resultant economic downturn may result in reduced expenditure by us
+on ideating, incubating, developing and marketing new service offerings. This may in turn affect our long-term
+growth prospects.
+We may be unable to recoup investment costs incurred in developing our software products and platforms.
+The development of our software products and platforms requires significant investments. The markets for our suite
+of software products and platforms are competitive. Our current software products and platforms or any new
+software products and platforms that we develop may not be commercially successful and the costs of developing
+such new software products and platforms may not be recouped. Since software product and platform revenues
+typically occur in periods subsequent to the periods in which the costs are incurred for the development of such
+software products and platforms, delayed revenues may cause periodic fluctuations in our results of operations.
+
+

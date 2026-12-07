@@ -1,0 +1,105 @@
+31st July 2023
+BSE Limited,
+Phiroze Jeejeebhoy Towers,
+Dalal Street
+Mumbai 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza, 5th floor, Plot No. C/1,
+G Block, Bandra Kurla Complex, Bandra
+(East), Mumbai 400 051
+
+Scrip Code: 543232
+
+Trading Symbol: CAMS
+
+Dear Sir / Madam,
+Sub: Press Release titled - “CAMS launches Industry First AI embedded KYC solution
+to On-board Customers Instantly”
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, enclosed herewith is a Press Release issued by the Company on the cited
+subject, content of which is self-explanatory.
+We request to take the above on records.
+
+Thanking you,
+Yours faithfully,
+For Computer Age Management Services Limited
+Manikandan
+Gopalakrishnan
+
+Digitally signed by Manikandan
+Gopalakrishnan
+DN: cn=Manikandan Gopalakrishnan
+c=IN o=Personal
+Reason: I am approving this document
+Location:
+Date: 2023-07-31 14:32+05:30
+
+G Manikandan
+Company Secretary and Compliance Officer
+
+
+CAMS launches Industry First AI embedded KYC solution to
+Onboard Customers Instantly
+
+CAMSKRA KYC provides comprehensive verification and registration in 10 minutes
+leveraging AI and verification algorithms
+Chennai 31 July, 2023: CAMSKRA, a CAMS subsidiary and a leading KRA (KYC Registration
+Agency) serving capital market players has simplified the KYC registration process leveraging
+Artificial intelligence (AI) to verify and confirm KYC status of new customers, swiftly and
+securely.
+With the new CAMS KRA solution, businesses can verify the identity of their new customers
+in a seamless, frictionless process without breaking the onboarding journey and completing
+the KYC registration in under ten minutes. Leveraging custom image classification & extraction
+models using AI, CAMSKRA KYC provides comprehensive verification of identity, including
+Aadhaar OTP, PAN card, and Bank account. With this near instant KYC solution, businesses
+can enjoy the twin benefits of providing smooth customer experience and improve conversion
+rate with KYC completion and transaction in one continuous journey.
+In addition to bringing speed and ease, CAMSKRA is also highly secure. The platform uses
+industry-leading security measures to protect customer data. This includes encryption, data
+backups, and access control.
+Commenting on CAMSKRA’s break-through solution, Mr. Anuj Kumar, Managing Director,
+CAMS said, “An industry first, we are thrilled to offer the AI-backed seamless KYC solution
+that will change the dynamics of KYC registration process where customers can be on
+boarded within minutes. The convenience of our Aadhaar-based eKYC for KYC submission
+in combination with the 10-minute KYC registration process makes our KYC suite a very
+compelling and unique offering for capital market entities. The solution will vastly improve new
+customer on-boarding and offer enhanced data security measures with best-in-class industry
+certifications BCMS, SAFE and advanced BitSight. We have registered nearly a million KYCs
+for Mutual Funds and Stockbrokers since the recent launch of this AI embedded technology.”
+CAMSKRA’s API-based platform is easy to integrate with existing CRM systems making it
+easy for businesses to get started with CAMSKRA and to keep customer data updated at all
+times. CAMSKRA’s low code integration with partner’s tech stack, flexible APIs, encryptiondecryption support, and ongoing monitoring makes KYC integration simple process for
+businesses.
+“With this new solution, we aim to transform the time sensitive investing process. Traditional
+KYC registration that takes days is completed in minutes, eliminating time consuming manual
+verification process. This also brings cost reduction and improved accuracy.” Mr. Kumar
+added.
+
+
+CAMS KRA is also the only KRA to introduce digital KYC modification where customers can
+make changes to their KYC records online, without having to submit paper request and visit
+branches. This includes updating mobile number, email ID, and address details. API kit makes
+it easy for businesses to integrate CAMS KRA digital KYC modification solution into their own
+systems in a convenient and secure way, helping them to keep their KYC records updated at
+all times.
+
+About CAMS (www.camsonline.com) BSE: 543232; NSE: CAMS
+CAMS is a financial infrastructure and service provider to mutual funds and provides platformbased services to other financial institutions. The Company is India's largest registrar and
+transfer agent of mutual funds with an aggregate market share of approximately 69% based
+on mutual fund average assets under management ("AAUM"). The Company has grown its
+market share from approximately 61% in March 2015 to approximately 69%, based on AAUM
+serviced. Its mutual fund clients include ten of the fifteen largest mutual funds as of March
+2023. The Company is the market-leading platform and service partner to alternative
+investment funds and portfolio managers serving over 300 funds with full-stack digital and fund
+administration services. CAMSPay is the primary Payment services provider for Mutual funds
+and several NBFCs. Services to insurance companies and eInsurance services are provided
+via the subsidiary CAMSRep. The company has recently launched account aggregator service
+CAMSfinserv, a path-breaking initiative for consent-based data sharing. Central Recordkeeping services for National Pension System is similarly a newly launched service.
+
+RSVP:
+Saloni/ Ravi
+M: 98404 12140 / 93828 87608
+Email: saloni.bisani@mslgroup.com / ravishankar.kandarpa@mslgroup.com
+
+

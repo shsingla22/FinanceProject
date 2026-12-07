@@ -1,0 +1,777 @@
+5th December, 2023
+To,
+BSE Limited
+Phiroze JeeJeebhoy Towers,
+Dalal Street, Fort,
+Mumbai – 400 001
+Scrip Code: 543318
+
+National Stock Exchange of India Limited
+Exchange Plaza, Plot no. C/1,
+G Block, Bandra-Kurla Complex
+Bandra (E), Mumbai - 400 051
+Trading Symbol: CLEAN
+
+Subject: Sustainability Report FY 2022-23
+Dear Sir/Madam,
+In accordance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, please find enclosed the Sustainability Report for FY 2022-23.
+You are requested to take same on record.
+Thanking You.
+Yours faithfully,
+For Clean Science and Technology Limited
+Digitally signed
+
+Mahesh
+Mahesh by
+Arvind Kulkarni
+Arvind Date:
+2023.12.05
+Kulkarni 15:15:49
++05'30'
+
+Mahesh Kulkarni
+Company Secretary
+
+
+Clean Chemistry
+
+Green Chemistry
+Sustainability Report 2022-23
+
+
+Table of Contents
+02
+
+Message from the Managing 		
+Director
+
+04
+06
+14
+24
+34
+37
+
+ESG Highlights
+Corporate Overview
+Sustainability at CSTL
+Governance
+Risk Management Framework
+
+38 Economic Performance
+41 Product Stewardship
+44 Environmental Stewardship
+50 Social Stewardship
+59	Annex-1: Sustainability 			
+Performance Data
+
+61
+
+GRI Content Index
+
+Information Technology and 		
+Cybersecurity
+
+24
+
+38
+Governance
+
+34
+Risk Management Framework
+
+37
+Information Technology and
+Cybersecurity
+
+Economic Performance
+
+41
+Product Stewardship
+
+50
+Social Stewardship
+
+
+About the Report
+At Clean Science and Technology Limited (hereinafter referred to as ‘CSTL’ or ‘our Company’), we are
+pleased to share our first sustainability report, which discloses our performance on Environment, Social,
+and Governance (ESG) aspects for 2022-23. Through this Report, our Company seeks to inform our
+stakeholders about our achievements and challenges as we accelerate our responsible growth through
+sustainable operations.
+
+Reporting Period and Framework
+This Report highlights CSTL’s non-financial performance for 2022-23, i.e., the period from 1st April, 2022
+to 31st March, 2023, aligned with the ‘core’ option of the Global Reporting Initiative (GRI) Standards.
+Furthermore, our Company has included additional relevant details to provide our stakeholders with a
+deeper understanding of our sustainability initiatives.
+
+Scope and Boundary
+The reporting boundary covers 100% of CSTL’s operating locations in India, including three
+manufacturing units in Pune, India.
+
+Forward-Looking Statements
+This Report may include predictions about our Company’s future performance based on its current
+assumptions and expectations, including claims about our ESG targets, goals, commitments,
+programmes and other business strategies, initiatives, and ambitions. These sentences frequently use
+verbs like ‘will’, ‘aim’, ‘anticipate’, ‘believe’, ‘drive’, ‘estimate’, ‘expect’, ‘intend’, ‘may’, ‘plan’, ‘project’,
+‘strategy’, ‘target’, ‘goal’, or words of a similar nature. The realisation of the stated intents is subject to
+external factors and business decisions.
+
+Feedback and Suggestions
+At CSTL, we have always valued the feedback of our internal and external stakeholders, which helps us
+strengthen our practices and grow further. Please reach out to us at:
+Registered Office
+
+Office No. 603 & 604, 6th Floor, Tower No.15, Cybercity,
+Magarpatta City, Hadapsar
+Pune – 411013, Maharashtra
+
+Telephone
+
++ 91 20 41264761
+
+Website
+
+https://www.cleanscience.co.in
+
+Email
+
+compliance@cleanscience.co.in
+
+To know more about CSTL, please click at: https://cleanscience.co.in/
+
+
+Clean Science and Technology Limited
+
+Message from the Managing Director
+
+In 2021-22, we were awarded the prestigious ‘GreenCo Silver’
+rating by the GreenCo - Green Company Rating System
+developed by the Confederation of Indian Industry (CII).
+
+Dear Stakeholders,
+It gives me immense pleasure to present
+our first Sustainability Report for 202223. Our Company is consistently working
+to contribute towards the global goal of
+sustainable and inclusive development. This
+Report showcases our value creation model,
+integrated approach to business strategy,
+and performance on material ESG aspects.
+We have always focussed on sustainability,
+holistic and inclusive growth as core areas
+of our business. Our operations are guided
+by our mission of creating value for our
+customers, stakeholders, and employees
+by adopting operational processes that
+are sustainable and cost-effective. A robust
+workforce, proficient in-house R&D setup,
+state-of-the-art manufacturing operations
+and innovative chemical processes have
+made our manufacturing operations resilient
+and agile. We are committed to achieving
+our vision to be a global chemical company
+based on the strategic pillars of sustainability,
+innovation, growth, and value creation. These
+principles help us perform better, despite the
+tough economic climate and socio-political
+conditions within which we operate.
+
+GRI
+
+Sustainability Report 2022-23 / 2
+
+Standard Numbers:
+2-22
+
+
+The primary objective of our Company is to create novel
+technologies and processes that minimise ecological
+footprints, enhance productivity, and encourage
+sustainable practices. Our portfolio includes a range
+of specialty chemicals used in industries, such as
+personal care, home care, food and feed, pharma and
+agrochemicals. We have a strong customer base in
+India and export to several countries across the globe.
+Exports constitute 72% of our revenues. By providing
+sustainable solutions to these industries and customers,
+we are helping them achieve their sustainability
+goals, while also driving economic growth and
+competitiveness.
+We have been recognised for our efforts in the fields
+of clean technology and sustainability. Our Company
+has implemented various initiatives to reduce carbon
+footprint and promote eco-friendly practices. In 202122, we were awarded the prestigious ‘GreenCo Silver’
+rating by the GreenCo - Green Company Rating System
+developed by the Confederation of Indian Industry
+(CII). CSTL has three manufacturing units with a total
+production capacity of over 44,000 metric tonnes per
+annum. Our manufacturing plants are equipped with
+modern technology and adhere to strict safety and
+environmental standards. Our team of experienced and
+motivated professionals is dedicated to delivering highquality products and services to our customers.
+Sustainability is a fundamental aspect of our business,
+and it aligns with our objective of offering green
+solutions to a diverse set of end-user industries. We
+are tirelessly working to embed sustainable principles
+across our operations and the value chain to ensure
+responsible growth remains a primary factor. Setting
+new targets enables us to continually improve our
+ESG performance. Additionally, transparent and timely
+disclosure of our social, environmental, and economic
+performance strengthens our sustainability journey.
+Our commitment to sustainability is evident in our
+efforts to reduce greenhouse gas emissions and
+conserve natural resources through the development
+of clean and efficient technologies. We aim to minimise
+waste and pollution by designing products and
+processes that are environmentally friendly. A continued
+focus on R&D empowers us to create innovative
+solutions for the future, with our goal being to operate
+in a niche where technology is complex, giving us a
+first-mover advantage.
+We are also actively exploring new ways to use
+renewable energy sources in our operations. Our
+total solar capacity stands at 17.4 MW, contributing to
+approximately 50% of our energy requirements. Our
+Company has undertaken an initiative to plant more
+than 11,000 trees in the coming years, which will help
+offset our carbon footprint further.
+
+44,000 MTPA
+Total Product Capacity
+across Three Facilities
+
+11,000 trees
+Expected to be planted in the
+coming years
+
+At CSTL, we have aligned our business objectives
+to capitalise on the growing demand in the global
+and Indian specialty chemical industries. The global
+market for specialty chemicals is estimated to have a
+compound annual growth rate (CAGR) of 5.6% between
+2020 and 2026. The market size has the potential to
+reach US$ 1,174 billion by 2026, a significant increase
+from the US$ 847 billion recorded in 2020. This sector
+in India remains one of the fastest-growing, with the
+country being the third-largest specialty market in the
+APAC region. At an impressive CAGR of 9%, the Indian
+specialty market was valued at US$ 33 billion in 2021 and
+is poised to reach US$ 52 billion by 2026. At CSTL, we
+are geared to meet domestic and global demand for
+specialty chemicals through environmentally sensitive
+pathways.
+
+Our total solar capacity stands
+at 17.4 MW, contributing to
+approximately 50% of our
+energy requirements
+
+As a company committed to responsible growth, we
+are enhancing our facilities and implementing new
+technologies in all our manufacturing units that not only
+improve productivity but also reduce environmental
+impact. These steps will further improve our energy
+efficiency and prioritise circularity through the 3R
+principle of reduce, recycle, and reuse. Our continued
+focus on quality, innovation, and sustainability will help
+us build a resilient future for our Company, and we are
+excited about the opportunities that lie ahead. We
+gratefully acknowledge the continued support of all
+stakeholders for our future endeavours to accelerate our
+progress towards a greener tomorrow.
+Thank you,
+
+Ashok Boob
+Managing Director
+
+Sustainability Report 2022-23 / 3
+
+
+Clean Science and Technology Limited
+
+ESG Highlights
+
+Environment
+Zero liquid discharge & ISO 14001:2015 certified
+across all facilities
+Water consumption - 11.52 m3/MT of production
+Energy intensity - 37.55 GJ/MT of production
+GHG emission - 3.69 tCO2e/MT of production
+
+Social
+14,713 lives impacted through CSR initiatives
+zero fatality & zero LTIFR
+CSR expenditure - ₹ 51.44 million
+Training on environment, health and safety in
+2022-23 - 17,250 hours
+
+Governance
+Women at the board level - 12.5%
+Net profit (standalone) - ₹ 3,035 million
+Total revenue from operations (standalone)
+- ₹ 9,358 million
+
+Sustainability Report 2022-23 / 4
+
+
+Sustainability Report 2022-23 / 5
+
+
+Clean Science and Technology Limited
+
+Corporate Overview
+CSTL at a Glance
+Clean Science and Technology Limited (referred to as
+
+and FMCG chemicals. We have always worked on
+
+‘CSTL’ or ‘Our Company’), incorporated in 2003 and
+
+creating value for our customers. Our commitment to a
+
+headquartered in India, is a first-generation fine and
+
+customer-first approach is evident from the strong long-
+
+specialty chemical company focussing on innovation
+
+term relationships of more than 10 years we share with
+
+and value engineering. Our Company is counted
+
+some of our largest customers. We have a 200+ global
+
+among the pioneering global organisations developing
+
+customer base across 35 countries and 300+ domestic
+
+ingenious technologies to commercialise unique,
+
+customers. The majority of our sales come from exports
+
+innovative, sustainable and cost-effective catalytic
+
+to global multinational corporations (MNCs) across
+
+manufacturing processes. Our relentless commitment to
+
+developed nations, which accounts for 72% of our
+
+R&D has driven us to become one of the world’s largest
+
+Company’s revenue.
+
+manufacturers of select chemicals developed in-house.
+
+200+
+
+At CSTL, we have identified catalytic chemistry as
+one of the ways to achieve our goal of devising
+green chemistries and have developed atom-efficient
+
+Global Customer Base in 35
+Countries
+
+technologies underpinned by strong plant engineering
+capabilities. This has enabled us to derive the maximum
+desired product, while minimising the generation of byproducts and effluents, avoiding the usage of hazardous
+raw materials, and hence, increasing efficiency and
+
+300+
+
+yields in our processes.
+CSTL caters to three main industry segments:
+
+Domestic Customers
+
+performance chemicals, pharma & agro intermediates
+
+2006
+Changed name
+to ‘Clean Science
+and Technology’
+in line with
+our vision and
+philosophy
+
+2018
+
+2011
+Commenced
+manufacturing
+of 4-MAP
+
+2009
+Commenced
+manufacturing
+of MEHQ and
+Guaiacol
+
+2014
+Commenced
+manufacturing
+of BHA
+
+Sustainability Report 2022-23 / 6
+
+Commenced
+manufacturing of
+Anisole using unique
+vapour phase
+technology
+Commenced
+manufacturing AP
+
+
+	Our commitment to cleaner
+processes helps us align with
+global ESG standards by utilising
+resources efficiently, reducing
+waste and minimising emissions
+Investments in renewable energy
+to fulfil our power demand
+and efforts towards reducing
+greenhouse gas emissions further
+underscore our commitment to
+sustainability
+
+2023
+Commercialised plant
+to manufacture HALS
+770 & 4-Hydroxy Tempo
+(701) at Unit-3
+
+2021
+2020
+Commenced
+manufacturing
+of DCC
+
+Successfully
+developed key
+products in the
+HALS series
+
+2022
+Commenced
+manufacturing of
+p-BQ and TBHQ
+
+Sustainability Report 2022-23 / 7
+
+Expanded capacity of
+MEHQ , Guaiacol and
+BHA by 50%
+
+
+Clean Science and Technology Limited
+
+Sustainability Practices
+At CSTL, we have instituted several practices that reflect our commitment to sustainability, innovation,
+and quality.
+
+Manufacturing
+
+Research and Development
+
+Our Company has state-of-the-art manufacturing
+facilities located at Kurkumbh MIDC in
+Maharashtra, India. Our facilities are equipped
+with the latest technologies and equipment,
+designed to minimise operational environmental
+impact, adhere to high quality and safety
+standards, and are zero liquid discharge (ZLD).
+
+Voluntary Initiatives
+
+Our research and development (R&D) drives our
+efforts to create innovative, sustainable, and ecofriendly chemical processes. Our Company has a
+dedicated R&D team of 90+ scientists, including
+7 PhDs, who work on expanding our product
+portfolio, optimising the yield and selectivity
+of existing processes and developing products
+with high demand that are produced by select
+manufacturers globally.
+
+Other Initiatives
+
+At CSTL, we have obtained various globally
+acknowledged certifications demonstrating our
+commitment to sustainability and quality, including
+ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018.
+The certifications further strengthen our endeavours
+focussed on quality and environment management
+and occupational health and safety. Our Company
+has been certified by Ecovadis and Together for
+Sustainability and has received a GreenCo Silver
+Rating.
+
+We undertake other sustainability initiatives,
+such as reducing greenhouse gas emissions,
+promoting biodiversity, expanding the use
+of renewable energy, implementing waste
+reduction programmes, conserving and recycling
+water.
+
+Sustainability Report 2022-23 / 8
+
+
+Our Vision
+
+Our Mission
+
+Our vision is to be a global chemical company, most
+admired for our innovative processes, performance,
+reliability and service to our customers. Our
+Company’s focus is on creating green and ecofriendly processes for manufacturing products that
+meet the needs of our customers, while minimising
+the impact on the environment. We aim to achieve
+this vision by:
+	Investing more in research and development to
+create innovative, sustainable, and eco-friendly
+products that meet the evolving needs of
+customers
+Further developing and implementing sustainable
+manufacturing processes that reduce the
+environmental impact of our operations
+	Building strong relationships with customers,
+suppliers, and other stakeholders based on
+mutual respect, trust, and transparency
+Continuously improving products and processes
+to enhance customer satisfaction and meet
+regulatory requirements
+Overall, our Company’s vision is to be a responsible
+and sustainable company that delivers value to its
+stakeholders, while contributing to a cleaner, greener
+future for all.
+
+The purpose of our mission is to create value for
+our customers, stakeholders and employees by
+developing sustainable and cost-effective processes.
+Our Company’s mission is driven by the following
+objectives:
+Developing and producing high-quality,
+sustainable, and eco-friendly specialty chemicals
+that meet the needs of our customers
+	Implementing sustainable manufacturing
+processes that reduce waste, emissions, and
+energy consumption, while ensuring product
+quality and safety
+	Building a culture of innovation and continuous
+improvement that fosters creativity, learning, and
+collaboration
+	Ensuring customer satisfaction by delivering
+products on time, providing exceptional customer
+service, and maintaining high standards of quality
+and reliability
+Creating long-term value for shareholders by
+growing the business, maintaining financial
+strength and stability, and ensuring compliance
+with regulatory requirements.
+
+Sustainability Report 2022-23 / 9
+
+
+Clean Science and Technology Limited
+
+Our Core Values
+The core values of our Company comprise:
+
+Integrity
+
+Safety
+
+Integrity is one of the most important core
+values on which the character of an individual
+or an organisation is built. It is the quality
+of being honest, ethical, and having strong
+moral principles. When an individual conducts
+themselves with integrity, it means that they are
+consistent in their actions and words, and they
+always remain true to their values. We remain
+committed to honesty, transparency, and ethical
+conduct in all our business practices, and strive to
+build trust and respect with our stakeholders.
+
+Excellence
+
+At CSTL, we consider the health and safety of
+our employees as essential and integral part of all
+activities. The results of these initiatives are seen
+through significant reduction in injury incidents
+across all manufacturing plants. Our Company has
+implemented an ISO 45001:2018 Occupational
+Health and Safety Management System at all our
+manufacturing locations. Moreover, our Company is
+ISO 14001:2015 certified.
+
+Innovation
+
+Excellence as a core value means striving for the
+highest quality of work and consistently aiming
+for improvement. It is the pursuit of greatness in
+every aspect and a firm commitment to producing
+outstanding results. Excellence is a value that
+permeates every aspect of an individual’s work.
+
+At CSTL, we prioritise creativity, innovation, and
+continuous improvement. We strive to cultivate
+a culture of learning, experimentation, and
+collaboration. We are a company with innovation
+at its core and sustainability as its foundation.
+Innovation as a primary factor is vital as it fosters
+growth, expansion, and competitiveness. Innovation
+leads to the development of new products and
+services that meet emerging needs, create new
+markets, and help our organisation stay ahead of
+the competition. It also improves the efficiency of
+our existing processes, reduces costs, and enables
+our organisation to be more sustainable.
+
+Care
+We believe in upholding the integrity of our
+company and maintaining the safety of our
+customers. We care about the quality of products
+we give to our customers and ensure that
+everything we sell is of the highest value and
+quality.
+
+Sustainability Report 2022-23 / 10
+
+Our Company has implemented
+an ISO 45001:2018 Occupational
+Health and Safety Management
+System at all our manufacturing
+locations. Moreover, our Company
+is ISO 14001:2015 certified
+
+
+Our Products
+Our Company produces a range of specialty chemicals categorised into performance chemicals, pharma, agrointermediates, and FMCG chemicals. These products are designed to be sustainable, eco-friendly, high-quality and
+used in a variety of end-user industries.
+
+Performance Chemicals
+
+This is the fastest-growing segment and the largest contributor to the top
+line. Our products in performance chemicals are used as a polymerisation
+inhibitor in acrylic acids in the agrochemical industry, as an antioxidant and
+stabiliser in the food and feed industry and as a light stabiliser in the polymer
+industry. These chemicals improve product performance. The manufacturing
+process of the offering is designed to reduce the environmental impact as
+compared to conventional methods.
+
+Pharma and Agro-Intermediates
+
+We produce a range of key starting materials that are used in the manufacture
+of active pharmaceutical ingredients (APIs). These starting materials are
+functionally critical products designed to meet the stringent quality standards
+of the pharmaceutical industry. They are considered to be more sustainable
+and eco-friendly than traditional chemical processes. We also manufacture
+key intermediates used in the agrochemical and monomer industries.
+
+FMCG Ingredients
+
+This category of products represents our largest capacity segment. Products
+in this segment are used as intermediates in the manufacturing of cosmetic
+additives and as a key starting material for perfumes, flavours and fragrance
+products.
+
+Sustainability Report 2022-23 / 11
+
+
+Clean Science and Technology Limited
+
+Geographical Presence
+We are a global manufacturing company, exporting our products to a strong customer base in 35 countries and
+catering to the needs of the Indian market.
+
+2
+
+3
+
+4
+34
+
+1. India
+2. Canada
+3. USA
+4. Mexico
+5. Brazil
+6. Argentina
+7. UK
+8. Belgium
+9. France
+10. Spain
+11. Denmark
+12. Poland
+13. Netherlands
+14. Germany
+15. Italy
+16. Turkey
+17. Israel
+18. Saudi Arabia
+
+19. Japan
+20. South Korea
+21. China
+22. Bangladesh
+23. Malaysia
+24. Taiwan
+25. Thailand
+26. Vietnam
+27. Singapore
+28. Philippines
+29. Indonesia
+30. South Africa
+31. Chile
+32. Peru
+33. Egypt
+34. Colombia
+35. Dubai
+
+32
+
+5
+
+31
+
+6
+
+Geography wise revenue 2022-23:
+Geography
+
+In %
+
+India
+
+28%
+
+Americas
+
+16%
+
+Europe
+
+16%
+
+China
+
+34%
+
+ROW
+
+6%
+
+Disclaimer
+This map is a generalised illustration only for the ease of the reader to understand the locations, and it is not intended to be used
+for reference purposes. The representation of political boundaries and the names of geographical features/states do not necessarily
+reflect the actual position. The Company or any of its directors, officers or employees, cannot be held responsible for any misuse or
+misinterpretation of any information or design thereof. The Company does not warrant or represent any kind in connection with its
+accuracy or completeness.
+
+Sustainability Report 2022-23 / 12
+
+

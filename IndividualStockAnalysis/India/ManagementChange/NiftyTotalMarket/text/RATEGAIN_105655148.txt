@@ -1,0 +1,1746 @@
+October 27, 2023
+
+To,
+National Stock Exchange of India Limited
+(NSE: RATEGAIN)
+Subject:
+
+BSE Limited
+(BSE: 543417)
+
+Outcome of the Board Meeting held on October 27, 2023
+
+Dear Sir/Ma’am,
+Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (‘Listing Regulations’), we wish to inform you that the Board of Directors of the
+Company in their meeting held today i.e., Friday, October 27, 2023, have inter-alia considered and
+approved the Un-Audited (Standalone and Consolidated) Financial Results (‘Financial Results’)
+of the Company for the quarter and half-year ended September 30, 2023. The Financial Results
+are also being disseminated on the Company’s website at https://investors.rategain.com.
+Pursuant to Regulation 30 and 33 of the Listing Regulations, we are enclosing herewith the
+following as ‘Annexure A’:
+(a) Financial Results of the Company for the quarter and half-year ended September 30,
+2023.
+(b) Limited Review Report on the Financial Results of the Company for the quarter and halfyear ended September 30, 2023.
+The Board Meeting commenced at 12:30 p.m. and concluded at 01:30 p.m.
+Please take the above information on record.
+Yours faithfully,
+For RateGain Travel Technologies Limited
+
+(Thomas P. Joshua)
+Vice President – Legal & Company Secretary
+Memb. No.: F9839
+Encl.: As above
+
+
+RateGain Travel Technologies Limited
+CIN : L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+Statement of consolidated assets and liabilities
+(in ¥ million, except for share data and if otherwise stated)
+
+.
+
+As at
+
+Particulars
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-use assets
+Goodwill
+Other intangible assets
+
+Intangible assets under development
+Financial assets
+Investments
+Loans
+Others
+Income tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+Total non-current assets (A)
+
+As at
+
+30 September 2023
+
+31 March 2023
+
+(Unaudited)
+
+(Audited)
+
+65.43
+165.06
+1,746.90
+
+63.08
+166.50
+1,737.28
+
+1,823.27
+
+1,991.18
+
+14.33
+
+14.26
+
+159.71
+2.00
+20.91
+10.48
+176.82
+11.08
+4,195.99
+
+238.61
+19.75
+8.53
+157.49
+9.44
+4,406.12
+
+1,120.35
+1,998.81
+1,865.88
+1,089.20
+
+1,160.13
+1,607.83
+999.30
+1,015.28
+
+11.44
+24.68
+214.50
+
+3.93
+37.78
+222.45
+
+6,324.86
+
+5,046.70
+
+10,520.85
+
+9,452.82
+
+Current assets
+Financial assets
+Investments
+Trade receivables
+Cash and cash equivalents
+Other bank balances
+
+Loans
+Others
+Other current assets
+Total current assets
+
+(B)
+
+Total assets (A+B)
+EQUITY AND LIABILITIES
+Equity
+Equity share capital
+
+108.43
+
+108.32
+
+Other equity
+
+7,599.85
+
+6,989.12
+
+Total equity (C)
+
+7,708.28
+
+7,097.44
+
+LIABILITES
+Non-current liabilities
+Financial liabilities
+Lease liabilities
+Others
+Provisions
+Deferred tax liabilities (net)
+Other non-current liabilities
+
+141.52
+154.89
+53.05
+82.41
+109.18
+
+140.33
+152.78
+44.48
+93.57
+1.21
+
+Total non-current liabilities (D)
+
+541.05
+
+432.37
+
+39.99
+
+36.58
+
+1.38
+
+7.00
+
+905.68
+
+815.65
+
+401.26
+758.06
+3.79
+161.36
+
+333.91
+677.24
+3.11
+49.52
+
+2,271.52
+
+1,923.01
+
+Total liabilities (F= D+E)
+
+2,812.57
+
+2,355.38
+
+Total equity and liabilities (C+F)
+
+10,520.85
+
+9,452.82
+
+Current liabilities
+Financial liabilities
+Lease liabilities
+Trade payables
+i. total outstanding dues of micro enterprises and small
+enterprises
+ii. total outstanding dues of creditors other than micro
+enterprises and small enterprises
+Others
+Other current liabilities
+Provisions
+Income tax liabilities (net)
+7
+
+7
+
+Te
+
+\ )
+
+current liabilities (E)
+
+
+RateGain
+
+Travel Technologies
+
+Limited
+
+CIN : L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+
+Statement of consolidated financial results
+(in ¥ million, except for share data and if otherwise
+
+Particulars
+
+Quarter ended
+30 September 2023
+(Unaudited)
+
+1
+
+2
+
+30 June 2023
+(Unaudited)
+
+Six months ended
+30 September 2022
+(Unaudited)
+
+30 September 2023
+(Unaudited)
+
+stated)
+
+Year ended
+
+30 September 2022
+Unaudited
+
+31 March 2023
+(Audited)
+
+Income
+Revenue from operations
+
+2,347.24
+
+2,144.78
+
+1,246.08
+
+4,492.02
+
+2,432.09
+
+5,651.28
+
+Other income
+Total income
+
+36.53
+2,383.77
+
+59.85
+2,204.63
+
+68.28
+1,314.36
+
+96.38
+4,588.40
+
+145.75
+2,584.84
+
+199.32
+5,850.60
+
+943.32
+
+879.58
+
+579.67
+
+1,822.90
+
+1,155.38
+
+2,527.56
+
+Expenses
+Employee benefits expense
+
+Finance costs
+
+361
+
+3.37
+
+3.72
+
+6.98
+
+8.08
+
+104.27
+
+113.25
+
+83.76
+
+217.52
+
+165.83
+
+358.14
+
+932.74
+1,990.94
+
+887.29
+1,883.49
+
+490.55
+1,157.77
+
+1,827.03
+3,874.43
+
+988.59
+2,317.89
+
+2277.21
+5,178.02
+
+392.83
+
+321.14
+
+156.59
+
+713.97
+
+266.95
+
+672.58
+
+Current tax
+Deferred tax charge/(credit)
+Total tax expense
+
+100.30
+(7.83)
+92.47
+
+91.43
+(19.38)
+72.05
+
+24.66
+2.32
+26.98
+
+191.73
+(27.21)
+164.52
+
+5274
+0.41
+53.15
+
+97.13
+(108.56)
+(11.43)
+
+5
+
+Profit for the period/year (3 - 4)
+
+300.36
+
+249.09
+
+129.61
+
+549.45
+
+213.80
+
+684.01
+
+6
+
+Other comprehensive incomef(loss)
+(i)
+Item that will not be reclassified to profit or loss
+- Remeasurement of the defined benefit plan
+- Income tax relating to these items
+
+(0.85)
+0.18
+
+(0.84)
+0.186
+
+(0.15)
+0.08
+
+(1.29)
+0.32
+
+(0.30)
+0.12
+
+(2.58)
+0.70
+
+Depreciation and amortisation expense
+
+Other expenses
+Total expenses
+3
+
+Profit before tax (1-2)
+
+4
+
+Tax expense
+
+(ii)
+
+Item that may be reclassified to profit or loss
+
+- Exchange differences on translation of foreign operations
+
+7332
+
+(42.34)
+
+32.58
+
+30.98
+
+86.42
+
+125.64
+
+income/(loss) (i) + (ii)
+
+72.83
+
+(42.82)
+
+32.51
+
+30.01
+
+86.24
+
+123.76
+
+income for the period/year (5 + 6)
+
+373.19
+
+206.27
+
+162.12
+
+579.46
+
+300.04
+
+807.77
+
+300.36
+
+249.09
+
+129.61
+
+549.45
+
+213.80
+
+684.01
+
+300.38
+
+242.09
+
+129.61
+
+542.45
+
+213.80
+
+684.01
+
+Total other comprehensive
+7
+
+Total comprehensive
+
+8 Profit for the period/year (5)
+Attributable to:
+Owners of the Holding Company
+9
+
+15.11
+
+Other comprehensive
+
+incomef{loss) for the period/year (6)
+
+72.83
+
+(42.82),
+
+32.51
+
+30.01
+
+86.24
+
+123.76
+
+72.83
+
+(42.82)
+
+32.51
+
+30.01
+
+86.24
+
+123.76
+
+373.19
+
+206.27
+
+162.12
+
+579.46
+
+300.04
+
+807.77
+
+373.19
+
+206.27
+
+162.12
+
+579.46
+
+300.04
+
+807.77
+
+108.43
+
+108.32
+
+108.20
+
+108.43
+
+108.20
+
+Attributable to:
+Owners of the Holding Company
+10
+
+Total comprehensive
+
+income/{loss) for the period/year (7)
+
+Attributable to:
+Owners of the Holding Company
+11
+
+Paid-up share capital {par value of ¥1/- each fully paid)
+
+12
+
+Other equity
+
+13
+
+Earnings/{loss)
+
+Basic
+Diluted
+
+108.32
+6,989.12
+
+per equity share (EPS/LPS)
+
+Not annualised
+
+277
+276
+
+Not annualised
+
+2.28
+
+Not annualised
+
+Not annualised
+
+1.20
+1.20
+
+Not annualised
+
+5.07
+5.01
+
+1.98
+1.97
+
+6.33
+6.29
+
+
+RateGain Travel Technologies Limited
+CIN:
+
+L72900DL2012PLC244966
+
+Regd. Office: M-140, Greater Kailash Part-1l New Delhi DL 110048
+Website: www.ratedain.com: Email: combliance@rateadain.com: Telenhone: 0120 505 7000
+Statement of consolidated
+
+cash flow
+
+(in ¥ million, except for share data and if otherwise stated)
+As at
+As at
+Particulars
+
+30 September 2023
+
+31 March 2023
+
+(Unaudited)
+
+(Audited)
+
+Cash flow from operating activities
+
+Profit before tax
+
+713.97
+
+672.58
+
+Adjustments for:
+Depreciation and amortisation expense
+
+217.52
+
+358.14
+
+Finance cost
+Employee stock option expense
+Trade and other receivables written off
+Allowance for expected credit loss
+Net gain on current investments measured at FVTPL
+Interest income
+
+6.79
+22.57
+6.49
+8.62
+(2.21)
+(88.57)
+
+14.34
+46.94
+81.65
+28.59
+(10.38)
+(165.77)
+
+Unrealised foreign exchange
+
+loss/(profit)
+
+(1.64)
+
+(56.01)
+
+(Gain)/loss on sale of property, plant and equipment (net)
+Operating profit before working capital changes and other adjustments
+
+-
+
+(0.98)
+
+883.54
+
+969.10
+
+(397.30)
+29.95
+(9.51)
+6.89
+78.87
+66.00
+185.54
+
+(265.49)
+203.94
+0.74
+(47.47)
+(106.90)
+44.59
+(166.68)
+
+7.96
+
+4.88
+
+851.94
+
+636.71
+
+Working capital adjustments:
+Increase in trade receivables
+Decrease in financial assets
+(Increase)! Decrease in loans
+(Increase)! Decrease in other assets
+Increase/ (Decrease) in trade payable
+Increase in other financial liabilities
+Increase/ (Decrease) in other liabilities
+
+Increase in provisions
+Cash generated from operating activities post working capital changes
+Income tax paid
+
+(82.76)
+
+(117.53)
+
+Net cash generated from operating activities
+
+769.18
+
+519.18
+
+Investing activities
+Purchase of property, plant and equipment, intangible assets and Right-of-use
+
+(16.64)
+
+(44.22)
+
+Proceeds from sale of property, plant and equipment
+Investments in mutual funds
+Proceeds from sale of investments in mutual funds
+Investments in bonds
+Proceeds from sale of investments in bonds
+Investments in bank deposits
+
+(490.02)
+498.26
+(830.13)
+960.81
+(712.29)
+
+2.33
+(1,924.25)
+2,326.28
+(3,119.22)
+2,975.47
+(6,614.93)
+
+Proceeds from maturity of bank deposits
+
+638.37
+
+7,709.68
+
+Security deposit given
+Interest income
+Consideration paid related to earlier acquisition
+
+52.61
+-
+
+(1.61)
+182.82
+(141.55)
+
+-
+
+(1,224.99)
+
+100.97
+
+125.81
+
+Consideration paid for acquisition of business
+Net cash generated from investing activities
+Financing
+
+activities
+
+Proceeds from issue of equity instruments
+
+8.55
+
+21.73
+
+Repayment of lease liabilities
+
+(13.74)
+
+(24.40)
+
+Share application money received
+Finance cost paid on lease liabilities
+
+0.29
+(6.64)
+
+(14.15)
+
+Finance cost paid
+Net cash generated
+
+used
+
+in financing activities
+
+Net increase in cash and cash equivalents
+Net foreign exchange difference
+Cash and cash equivalents at the beginning of the year
+
+Cash and cash equivalents at year end
+
+A7
+LT
+A
+
+(0.15)
+
+(0.19)
+
+(11.69)
+
+(17.01)
+
+858.46
+
+627.98
+
+8.12
+999.30
+
+30.34
+340.98
+
+1,865.88
+
+999.30
+
+
+RateGain Travel Technologies Limited
+CIN : L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+Statement of standalone assets and liabilities
+(in ¥ million,
+
+Particulars
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-use assets
+Other intangible assets
+Intangible assets under development
+Financial assets
+Investments
+
+Loans
+Others
+Income tax assets (net)
+Deferred tax assets (net)
+Other non-current assets
+Total non-current assets (A)
+
+except for share data and
+
+if otherwise stated)
+
+As at
+30 September 2023
+
+As at
+31 March 2023
+
+(Unaudited)
+
+(Audited)
+
+26.64
+121.41
+5.02
+14.33
+
+22.24
+132.72
+4.30
+14.26
+
+2,122.06
+
+2,200.97
+
+2.00
+21.88
+4.72
+35.53
+6.10
+2,359.69
+
+22.95
+4.74
+30.30
+6.07
+2,438.55
+
+1,120.35
+
+1,160.13
+
+372.93
+298.71
+
+208.14
+109.47
+
+Current assets
+Financial assets
+Investments
+
+Trade receivables
+Cash and cash equivalents
+Other bank balances
+
+1,089.20
+
+1,015.28
+
+Loans
+Others
+Other current assets
+Total current assets (B)
+
+1,563.62
+132.20
+116.44
+4,693.45
+
+1,804.31
+99.36
+139.48
+4,536.17
+
+Total assets (A+B)
+
+7,053.14
+
+6,974.72
+
+EQUITY AND LIABILITIES
+Equity
+Equity share capital
+Other equity
+Total equity (C)
+
+108.43
+6,593.53
+6,701.96
+
+108.32
+6,470.28
+6,578.60
+
+114.25
+53.05
+167.30
+
+119.60
+44.48
+164.08
+
+21.92
+
+21.39
+
+1.38
+
+7.00
+
+LIABILITES
+Non-current liabilities
+Financial liabilities
+Lease liabilities
+Provisions
+Total non-current liabilities (D)
+Current liabilities
+Financial liabilities
+Lease liabilities
+Trade payables
+i. total outstanding dues of micro enterprises and
+small enterprises
+ii. total outstanding dues of creditors other than
+micro enterprises and small enterprises
+Others
+Other current liabilities
+Provisions
+Income tax liabilities (net)
+Total current liabilities (E)
+
+38.69
+
+44.33
+
+76.54
+34.71
+3.79
+6.85
+183.88
+
+106.48
+48.94
+3.11
+0.79
+232.04
+
+Total liabilities (F=D+E)
+
+351.18
+
+396.12
+
+7,053.14
+
+6,974.72
+
+y
+4/
+
+Total equity and liabilities (C+F)
+
+(
+
+14
+V
+
+
+RateGain Travel Technologies Limited
+CIN : L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+
+Website: www.rategain.com; Email: compliance@rategain.com; Telephone: 0120 505 7000
+Statement of standalone financial results
+Particulars
+
+1
+
+Quarter ended
+30 June 2023
+
+30 September 2022
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+Six months ended
+Year ended
+30 September 2023 | 30 Septernber 2022 | 31 March 2023
+
+(Unaudited)
+
+(Unaudited)
+
+(Audited)
+
+Income
+Revenue
+
+from operations
+
+Other income
+Total income
+2
+
+30 September 2023
+
+391.77
+
+384.15
+
+268.28
+
+775.92
+
+518.09
+
+1,132.76
+
+88.51
+480.28
+
+64.80
+448.95
+
+54.77
+323.05
+
+153.31
+929.23
+
+114.47
+632.56
+
+218.83
+1,351.59
+
+320.05
+
+274.50
+
+218.77
+
+594.55
+
+428.65
+
+897.80
+
+Expenses
+Employee
+
+benefits expense
+
+Finance costs
+
+3.27
+
+3.1
+
+3.43
+
+6.38
+
+7.35
+
+13.73
+
+9.90
+
+6.87
+
+9.31
+
+16.77
+
+18.67
+
+32.80
+
+Other expenses
+Total expenses
+
+90.86
+424.08
+
+95.06
+379.54
+
+67.25
+296.76
+
+185.92
+803.62
+
+118.02
+572.69
+
+324.06
+1,268.39
+
+3
+
+Profit before tax (1-2)
+
+56.20
+
+69.41
+
+26.29
+
+125.61
+
+59.87
+
+83.20
+
+4
+
+Tax expense
+Current tax
+Deferred tax charge/(credit)
+Total tax expense
+
+17.36
+(2.43)
+14.93
+
+20.25
+(2.53)
+17.72
+
+6.99
+(0.03)
+6.96
+
+37.61
+(4.96)
+32.65
+
+21.10
+(3.11)
+17.99
+
+28.01
+(2.18)
+25.83
+
+5
+
+Profit for the periodiyear (3 - 4)
+
+41.27
+
+51.69
+
+19.33
+
+92.96
+
+41.88
+
+57.37
+
+6
+
+Other comprehensive incomel{loss)
+(0.65),
+0.16
+
+(0.64)
+0.16
+
+(0.15),
+0.08
+
+(1.29)
+0.32
+
+(0.30)
+0.12
+
+(2.58)
+0.70
+
+Depreciation and amortisation
+
+(i)
+
+expense
+
+tem that will not be reclassified to profit or loss
+- Remeasurement of the defined benefit plan
+- Income tax relating to these items
+
+Total other comprehensive incomef{loss)
+
+(0.49)
+
+(0.48)
+
+(0.07)
+
+(0.97)
+
+(0.18)
+
+(1.88)
+
+7
+
+Total comprehensive income for the periodiyear (5 + 6)
+
+40.78
+
+51.21
+
+19.26
+
+91.99
+
+41.70
+
+55.49
+
+8
+
+Paid-up share capital (par value of 1/- each fully paid)
+
+108.43
+
+108.32
+
+108.20
+
+108.43
+
+108.20
+
+9 Other equity
+10
+
+Earningsf{loss)
+
+Basic
+Diluted
+
+108.32
+
+6,470.28
+per equity share (EPS/LPS)
+
+Not annualised
+
+Not annualised
+
+0.38
+
+0.47
+
+Not annualised
+
+Not annualised
+
+0.18
+0.18
+
+Not annualised
+
+0.86
+0.85
+
+0.39
+0.39
+
+0.53
+0.53
+
+
+RateGain Travel Technologies Limited
+CIN : L72900DL2012PLC244966
+Regd. Office: M-140, Greater Kailash Part-ll New Delhi DL 110048
+Website: www.rateaain.com: Email: compliance@rateqain.com: Telephone: 0120 505 7000
+Statement of standalone cash flow
+{in ¥ million, except for share data
+
+Cash flows from operating activities
+Profit before tax
+Adjustments for:
+Depreciation and amortisation expense
+Finance cost
+Employee stock option expense
+Trade and other receivables written off
+Allowance for expected credit loss
+Net gain on current investments measured at FVTPL
+Interest income
+Unrealised foreign exchange loss/{profit)
+Gain on sale of property, plant and equipment (net)
+Operating profit/(loss) before working capital changes and other adjustments
+Working capital adjustments:
+Increase in trade receivables
+(Increase)! Decrease in loans
+Increase in financial assets
+(Increase)! Decrease in other assets
+Decrease in trade payable
+Increase/ (Decrease) in other financial liabilities
+Decrease in other liabilities
+Increase in provisions
+Cash generated used in operating activities post working capital changes
+Income tax paid
+Net cash generated used in operating activities
+Investing activities
+Purchase of property, plant and equipment, intangible assets and Right-of-use assets
+Proceeds from sale of property, plant and equipment
+Investment in equity instruments
+Investments in mutual funds
+Proceeds from
+
+sale of investments in mutual funds
+
+and
+
+if otherwise
+
+stated)
+
+As at
+
+As at
+
+30 September 2023
+
+31 March 2023
+
+(Unaudited)
+
+(Audited)
+
+125.61
+
+83.20
+
+18.77
+6.19
+22.66
+11.44
+(2.21)
+(139.79)
+0.23
+40.90
+
+32.80
+12.96
+31.24
+4.17
+(1.06)
+(10.38)
+(206.41)
+(0.58)
+(0.98)
+(55.04)
+
+(176.23)
+(7.74)
+24.15
+23.01
+(11.26)
+(29.94)
+(14.23)
+7.96
+(143.38)
+(31.48)
+(174.86)
+
+(101.40)
+0.74
+227.45
+(74.42)
+(141.78)
+2.73
+(28.27)
+4.88
+(165.11)
+(28.72)
+(193.83)
+
+(10.66)
+(490.02)
+
+(26.81)
+2.33
+(1,924.25)
+
+498.26
+
+2,326.28
+
+Loans to related parties
+Investments in bonds
+
+246.20
+(830.13)
+
+(1,318.97)
+(3,119.22)
+
+Proceeds from
+
+960.81
+
+2,975.47
+
+Proceeds from maturity of bank deposits
+Investments in bank deposits
+Security deposits given
+Interest income
+Net cash generated from investing activities
+
+sale of investments in bonds
+
+638.37
+(712.29)
+1.75
+64.00
+366.29
+
+7,709.68
+(6,614.93)
+(1.61)
+206.82
+214.79
+
+Financing activities
+Proceeds from issue of equity instruments
+Repayment of lease liabilities
+Share application money received
+Finance cost paid on lease liabilties
+Net cash generated from/(used in) financing activities
+Net increase in cash and cash equivalents
+Cash and cash equivalents at the beginning of the year
+
+8.52
+(4.81)
+0.29
+(6.19)
+(2.19)
+189.24
+109.47
+
+21.74
+(8.28)
+(12.96)
+0.50
+21.46
+88.01
+
+Cash and cash equivalents at year end
+
+298.71
+
+109.47
+
+
+Financial Results for the quarter and six months
+
+period ended
+
+30 September 2023
+
+In terms of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) 2015, as amended, these standalone and consolidated financial results
+("financial results”) for the quarter and six months period ended 30 September 2023 have been reviewed and recommended for approval by the Audit Committee
+and accordingly have been approved by the Board of Directors of RateGain Travel Technologies Limited ("the Company") at their respective meetings held on
+27 October 2023. The statutory auditors have camied out limited review of the financial results of the Company or the quarter and six months period ended 30
+September 2023.
+These financial results have been prepared in accordance with the recognition and measurement principles of applicable Indian Accounting Standard {Ind AS")
+notified under the Companies (Indian Accounting Standards) Rules, 2015 as specified in section 133 of the Companies Act, 2013 (read with SEBI Circular
+CIR/CFD/FAC/62/2016 dated 05 July 2016 and other recognised accounting practices and policies).
+
+[
+
+1
+
+[)
+
+Notes to Standalone and Consolidated
+
+During the quarter ended 31 December 2021, the Company has completed its Initial Public Offer ("IPO") of 31,441,282 Equity shares (includes Equity shares of
+129,870 reserve for Employees at discounted rate) of Face value of 2 1/- each ("equity shares") for cash at a price of
+425/-per Equity Share (including a share
+premium of ¥ 424/- per Equity Share) aggregating to ¥13,357.35 million. This comprises of fresh issue of 8,835,752 equity shares aggregating up to ¥ 3,750
+million (the "fresh issue") and an Offer for Sale of 22,605,530 equity shares aggregating to 9,607.35 million. The equity shares of the Company got listed with
+BSE Limited and National Stock Exchange of India Limited on 17 December 2021.
+The utilisation of the initial public offer proceeds is summarised
+
+below:
+
+Object of the issue as per prospectus
+Repayment/prepayment of indebtedness availed by RateGain
+Silicon Valley Bank
+Payment of deferred consideration for DHISCO acquisition
+
+UK, one of our Subsidiaries, from
+
+Utilisation
+planned as per
+prospectus
+852 61
+
+{in ¥ million)
+Total utilised upto | Amount pending for
+|30 September 2023|
+utilisation as at
+30 September 2023*
+852 61
+ji
+-
+
+800.00
+
+-
+
+Investment in technology innovation, artificial intelligence and other organic growth initiatives
+gration and usage of our services from self-managed Data Center to Amazon Web Services
+
+500.00
+407.73
+
+500.00
+82 51
+
+3
+295.92
+
+General corporate purposes
+*The unutilised proceeds has been temporarily investedfparked in bank accounts and deposits.
+
+754.84
+
+754.66
+
+0.18
+
+The Company's/Group's business activity falls within a single segment, which is providing innovative solutions to help clients in the hospitality and travel industry
+to achieve their business goals, in terms of Ind AS 108-Segment Reporting.
+During the quarter ended 30 September 2023, 55,283 (for the six months period ended 30 September 2023, 156,733) Employee Stock Options ("options") have
+been exercised by the employees under the Employee Stock Option Scheme (ESOS) 2015 and Employee Stock Appreciation Rights (ESARs) 2022.
+
+@
+
+I'S
+
+252.00
+
+800.00
+
+[2]
+
+252.00
+
+Strategic investments, acquisitions and inorganic growth
+
+On 07 August 2023, Company in its Board meeting announced to raise the funds for an aggregate amount not exceeding 2600 crores through issuing equity
+shares in the form of Qualified Institutions Placement (QIP), in accordance with the relevant provisions of the applicable law. The same has been approved by
+the Company's shareholders in the Annual General Meeting held on 15 September 2023.
+
+For and on behalf of Board of Directors of RateGain
+Technologies Limited
+
+wl
+
+nN
+
+V
+Date: 27 October 2023
+Place: Noida
+
+u Chopra
+Managing Director
+
+Travel
+
+
+
+
+
+

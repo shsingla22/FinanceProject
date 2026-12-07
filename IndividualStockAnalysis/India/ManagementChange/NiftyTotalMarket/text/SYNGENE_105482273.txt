@@ -1,0 +1,2233 @@
+Ref: Syn/CS/SE/BM/2023-24/Apr/18
+
+Syngene International Limited
+Biocon SEZ, Biocon Park, Plot No. 2 & 3,
+Bommasandra Industrial Area, IV Phase,
+Jigani Link Road, Bengaluru 560099,
+Karnataka, India.
+T +91 80 6891 8000
+F +91 80 6891 8808
+CIN: L85110KA1993PLC014937
+www.syngeneintl.com
+
+April 28, 2023
+To,
+The Manager,
+BSE Limited
+Corporate Relationship Department
+Dalal Street, Mumbai – 400 001
+Scrip Code: 539268
+
+To,
+The Manager,
+National Stock Exchange of India Limited
+Corporate Communication Department
+Bandra (EAST), Mumbai – 400 051
+Scrip Symbol: SYNGENE
+
+Dear Sir/Madam,
+Sub: Machine-readable version of the financial results for the quarter and year ended March 31,
+2023
+Please find attached the machine-readable version of the financial results for the quarter and year
+ended March 31, 2023 which were submitted to the Stock exchanges on April 26, 2023 post the
+conclusion of the Board meeting held April 26, 2023.
+Kindly take the above information on record and acknowledge it.
+Thanking You
+Yours faithfully,
+For SYNGENE INTERNATIONAL LIMITED
+PRIYADARSH
+INI
+MAHAPATRA
+
+Digitally signed by PRIYADARSHINI MAHAPATRA
+DN: c=IN, o=Personal,
+pseudonym=bc2eb3d598e4b4695dfab584d8c4954
+317f2c9b276b0ead69f4b6de415c5150d,
+2.5.4.20=3b3032863a60d6cf503dc962d0b81de07d5
+cef26229a00b5f723a1ef57ab0005,
+postalCode=751015, st=ODISHA,
+serialNumber=df67e39aa5435d22f718c22d0516d97
+afb1208536f4f1860285e06c72d0c9992,
+cn=PRIYADARSHINI MAHAPATRA
+Date: 2023.04.28 18:04:52 +05'30'
+
+___________________
+Priyadarshini Mahapatra
+Company Secretary and Compliance Officer
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngenelntl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani link Road, Bommasandra, Bangalore - 560099
+
+STATEMENT OF AUDITED STANDALONE FINANCIAL RESULTS FOR THE QUARTER AND YEAR ENDED 31 MARCH 2023
+
+(Rs. in million, exceot oer share datal
+SI.No.
+
+1
+
+Particulars
+
+Preceding
+
+31 March 2023
+
+3 months ended
+31 December 2022
+
+(Audited)
+(Refer note 4)
+
+(Unaudited)
+
+Corresponding 3
+months ended in the
+previous year
+
+31 March 2022
+(Audited)
+(Refer note 4)
+
+Previous year
+
+Year ended
+31 March 2023
+
+ended
+31 March 2022
+
+(Audited)
+
+(Audited)
+
+Income
+
+a) Revenue from operations
+
+9,944
+
+7,866
+
+7,587
+
+31,935
+
+26,014
+
+b) Other Income
+
+228
+10,172
+
+172
+8,038
+
+147
+7,734
+
+709
+32,644
+
+528
+26,542
+
+2,562
+376
+2,284
+
+2,176
+(114)
+2,032
+
+1,847
+301
+1,678
+
+9,022
+(420)
+8,122
+
+7,706
+(216)
+6,978
+
+Total Income
+
+2
+
+3 months ended
+
+Expenses
+
+a) Cost of chemicals, reagents and consumables consumed
+b) Changes in inventories of finished goods and work-in-progress
+c) Employee benefits expense
+d) Finance costs
+
+104
+
+137
+
+56
+
+452
+
+241
+
+e) Depreciation and amortisation expense
+
+881
+
+946
+
+803
+
+3,591
+
+3,097
+
+1,516
+
+1,312
+
+1,359
+
+5,450
+
+4,160
+
+42
+
+156
+
+(91)
+
+418
+
+(548)
+
+Total expenses
+
+7,765
+
+6,645
+
+5,953
+
+26,635
+
+21,418
+
+Profit before tax and exceptional Items (1-2)
+Exceptional items [refer note 3)
+
+2,407
+
+1,393
+
+1,781
+
+6,009
+
+5,124
+307
+
+5
+
+Profit before tax (3-4)
+
+2,407
+
+1,393
+
+1,781
+
+6,009
+
+4,817
+
+6
+
+Tax expense
+
+517
+
+298
+
+311
+
+1,279
+
+879
+
+7
+
+Profit for the period / year (5-6)
+
+1,890
+
+1,095
+
+1,470
+
+4,730
+
+3,938
+
+8
+
+Other comprehensive income
+197
+
+25
+
+115
+
+170
+
+104
+
+(43)
+
+(5)
+
+(29)
+
+(37)
+
+(26)
+
+509
+
+(86)
+
+(18)
+
+(1,444)
+
+515
+
+(161)
+
+9
+
+20
+
+339
+
+(160)
+
+f) Other expenses
+g) Foreign exchange fluctuation loss/ (gain), net
+
+3
+4
+
+(A) (i) Items that will not be reclassified to profit or loss
+(ii) Income tax relating to items that will not be reclassified to profit or loss
+(B) (i) Items that will be reclassified to profit or loss
+(ii) Income tax relating to items that will be reclassified to profit or loss
+Other comprehensive income for the period/ year, net of taxes
+9
+10
+
+Total comorehensive income for the oeriod / vear 17+8)
+Paid-up equity share capital (Face value of Rs.10 each) [refer note 6 and 10]
+
+11
+12
+
+Reserves excluding revaluation reserves as per balance sheet i.e. 'Other Equity'
+Earnings per share (of Rs.10 each)
+a) Basic
+b) Diluted
+
+See accompanying notes to the financial results
+
+502
+
+(57)
+
+88
+
+(972)
+
+433
+
+2,392
+4,014
+
+1,038
+4,014
+
+1,558
+4,008
+
+3,758
+4,014
+
+4,371
+4,008
+
+(not annualised)
+4.71
+
+(not annualised)
+2.73
+
+(not annualised)
+3.69
+
+32,175
+(annualised)
+11.81
+
+28,912
+(annualised)
+9.89
+
+4.68
+
+2.71
+
+3.65
+
+11.72
+
+9.77
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra, Bangalore - 560099
+
+STATEMENT OF AUDITED CONSOLIDATED FINANCIAL RESULTS FOR THE QUARTER AND YEAR ENDED 31 MARCH 2023
+SI. No.
+
+1
+
+Particulars
+
+Income
+a) Revenue from operations
+b) Other Income
+Total Income
+
+2
+
+3 months ended
+31 March 2023
+
+Preceding
+3 months ended
+31 December 2022
+
+(Audited)
+!Refer note 41
+
+(Unaudited)
+
+Corresponding 3
+months ended in the
+previous year
+31 March 2022
+(Audited)
+!Refer note 41
+
+(Rs. in million, exceot oer share datal
+Previous year ended
+Year ended
+31 March 2023
+31 March 2022
+
+(Audited)
+
+(Audited)
+
+9,944
+
+7,859
+
+7,581
+
+31,929
+
+228
+
+172
+
+147
+
+709
+
+26,042
+528
+
+10,172
+
+8,031
+
+7,728
+
+32,638
+
+26,570
+
+2,562
+376
+2,376
+
+2,176
+(114)
+2,108
+
+1,847
+301
+1,736
+
+9,022
+(420)
+8,417
+
+7,706
+(216)
+7,181
+
+Expenses
+a) Cost of chemicals, reagents and consumables consumed
+b) Changes in inventories of finished goods and work-in-progress
+c) Employee benefits expense
+
+d) Finance costs
+
+104
+
+137
+
+56
+
+452
+
+241
+
+e) Depreciation and amortisation expense
+
+956
+
+946
+
+803
+
+3,665
+
+3,097
+
+1,447
+
+1,223
+
+1,285
+
+5,148
+
+3,958
+
+42
+
+156
+
+(91)
+
+418
+
+(548)
+
+Total expenses
+
+7,863
+
+6,632
+
+5,937
+
+26,702
+
+21,419
+
+3
+4
+
+Profit before tax and exceptional Items (1·2)
+Exceptional items [refer note 3)
+
+2,309
+
+1,399
+
+1,791
+
+5,936
+
+5,151
+
+5
+
+Profit before tax (3-4)
+
+2,309
+
+1,399
+
+1,791
+
+5,936
+
+4,844
+
+f) Other expenses
+g) Foreign exchange fluctuation loss/ (gain), net
+
+6
+
+Tax expense
+
+7
+
+Profit for the period / year (5-6)
+
+8
+
+Other comprehensive income
+(A) (i) Items that will not be reclassified to profit or loss
+(ii) Income tax relating to items that will not be reclassified to profit or loss
+(BJ (i) Items that will be reclassified to profit or loss
+(ii) Income tax relating to items that will be reclassified to profit or loss
+Other comprehensive income for the period / year, net of taxes
+
+307
+522
+
+302
+
+313
+
+1,292
+
+886
+
+1,787
+
+1,097
+
+1,478
+
+4,644
+
+3,958
+
+197
+
+25
+
+115
+
+170
+
+104
+
+(43)
+
+(5)
+
+(29)
+
+(37)
+
+(26)
+
+509
+(161)
+
+(86)
+
+(18)
+
+(1,444)
+
+515
+
+9
+
+20
+
+339
+
+(160)
+
+502
+
+(57)
+
+88
+
+(972)
+
+433
+
+9
+10
+
+Total comorehensive income for the oeriod / vear 17+8)
+
+2,289
+
+1,040
+
+1,566
+
+3,672
+
+4,391
+
+Paid-up equity share capital (Face value of Rs.10 each) (refer note 6 and 10]
+
+4,014
+
+4,014
+
+4,008
+
+4,014
+
+4,008
+
+11
+
+Reserves excluding revaluation reserves as per balance sheet i.e. 'Other Equity'
+
+32,166
+
+28,968
+
+12
+
+Earnings per share (of Rs.10 each)
+
+(not annualised)
+
+(not annualised)
+
+(not annualised)
+
+(annualised)
+
+(annualised)
+
+a) Basic
+
+4.46
+
+2.74
+
+3.71
+
+11.59
+
+9.94
+
+b) Diluted
+
+4.43
+
+2.71
+
+3.67
+
+11.51
+
+9.82
+
+See accompanying notes to the financial results
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani link Road, Bommasandra,
+Bangalore - 560099
+
+STANDALONE STATEMENT OF ASSETS AND LIABILITIES
+
+Particulars
+
+Asal
+31 March 2023
+(Audited)
+
+(Rs. in Million)
+Asal
+31 March 2022
+(Audited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+Right-of-use assets
+Investment property
+Other intangible assets
+
+21,403
+
+21,229
+
+1,262
+558
+
+3,464
+2,188
+
+481
+158
+
+126
+
+385
+
+Financial assets
+(i) Investments
+(i) Derivative assets
+(ii) Other financial assets
+
+1,164
+
+2,706
+
+841
+1,358
+
+1,249
+203
+
+Other non-current assets
+
+795
+1,368
+249
+
+651
+1,186
+185
+
+Total non-current assets
+
+29,637
+
+33,572
+
+3,328
+
+1,794
+
+Deferred tax assets (net)
+Income tax assets (net)
+
+Current assets
+Inventories
+Financial assets
+(i) Investments
+
+8,244
+
+7,638
+
+4,844
+721
+
+5,084
+2,590
+
+4,372
+460
+629
+
+2,561
+842
+384
+1,145
+22,036
+
+Total current assets
+
+955
+23,553
+5,290
+28,843
+
+Total assets
+
+58,480
+
+55,608
+
+4,014
+32,175
+36,189
+
+4,008
+28,912
+32,920
+
+4,890
+513
+
+5,315
+2,102
+
+Derivative liabilities
+Provisions
+
+215
+417
+
+84
+344
+
+Other non-current liabilities
+
+2,564
+8,599
+
+2,528
+10,373
+
+863
+120
+
+2,581
+218
+
+166
+2,438
+
+181
+2,172
+
+377
+438
+
+8
+1,098
+
+481
+
+582
+
+127
+6,563
+11,573
+
+240
+5,235
+12,315
+
+Liabilities associated with assets classified as held for sale [refer note 9]
+Total current liabilities
+
+2,119
+13,692
+
+12,315
+
+Total equity and liabilities
+
+58,480
+
+55,608
+
+(ii) Trade receivables
+(iii) Cash and cash equivalents
+(iv) Bank balances other than (iii) above
+(v) Derivative assets
+(vi) Other financial assets
+Other current assets
+Assets classified as held for sale [refer note 9]
+
+22,036
+
+EQUITY ANO LIABILITIES
+Equity
+Equity share capital
+Other equity
+Total equity
+Liabilities
+Non-current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(ii)
+
+Total non-current liabilities
+Current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(ii) Trade payables
+total outstanding dues of micro and small enterprises
+total outstanding dues of creditors other than micro and small enterprises
+(iii) Derivative liabilities
+(iv) Other financial liabilities
+
+Provisions
+Current tax liabilities (net)
+Other current liabilities
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : L85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani Link Road, Bommasandra,
+Bangalore • 560099
+
+CONSOLIDATED STATEMENT OF ASSETS AND LIABILITIES
+
+Particulars
+
+Asat
+31 March 2023
+
+(Rs. in Million)
+Asat
+31 March 2022
+
+(Audited)
+
+(Audited)
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Capital work-in-progress
+
+23,834
+
+21,229
+
+1,769
+
+3,464
+
+Right-of-use assets
+
+2,169
+
+2,188
+
+Investment property
+
+481
+
+385
+
+Other intangible assets
+
+185
+
+126
+
+Financial assets
+(i) Investments
+
+941
+
+2,703
+
+(ii) Derivative assets
+
+841
+
+1,249
+
+(iii) Other financial assets
+
+1,511
+
+203
+
+Deferred tax assets (net)
+
+696
+
+656
+
+Income tax assets (net)
+
+1,381
+
+1,191
+
+Other non-current assets
+Total non-current assets
+
+249
+
+34,057
+
+185
+33,579
+
+3,328
+
+1,794
+
+8,244
+
+7,638
+
+5,293
+
+5,077
+
+Current assets
+Inventories
+Financial assets
+(i) Investments
+(ii) Trade receivables
+(iii) Cash and cash equivalents
+(iv) Bank balances other than (iii) above
+(v) Derivative assets
+(vi) Other financial assets
+Other current assets
+Total current assets
+Total assets
+
+895
+
+2,618
+
+4,422
+
+2,561
+
+460
+
+842
+
+552
+
+384
+
+1,059
+
+1,145
+
+24,253
+
+22,059
+
+58,310
+
+55,638
+
+EQUITY AND LIABILITIES
+Equity
+Equity share capital
+Other equity
+
+4,014
+
+4,008
+
+32,166
+
+28,968
+
+Total equity
+
+36,180
+
+32,976
+
+4,890
+
+5,315
+
+2,142
+
+2,102
+
+Liabilities
+Non-current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(iii) Derivative liabilities
+Provisions
+Other non-current liabilities
+Total non-current liabilities
+Current liabilities
+Financial liabilities
+(i)
+Borrowings
+(i)(a) Lease liabilities
+(ii) Trade payables
+total outstanding dues of micro and small enterprises
+total outstanding dues of creditors other than micro and small enterprises
+(iii) Derivative liabilities
+(iv) Other financial liabilities
+Provisions
+Current tax liabilities (net)
+Other current liabilities
+Total current liabilities
+Total equity and liabilities
+
+215
+
+84
+
+437
+
+344
+
+2,564
+10,248
+
+2,528
+10,373
+
+863
+
+2,581
+
+257
+
+218
+
+166
+
+181
+
+2,414
+377
+
+2,147
+
+582
+
+1,098
+
+510
+
+582
+
+8
+
+147
+
+240
+
+6,566
+
+5,234
+
+11,882
+
+12,289
+
+58,310
+
+55,638
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : l85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Blocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jiganl link Road, Bommasandra, Bangalore 560099
+
+STANDALONE STATEMENT OF CASH FLOWS
+SI.
+No.
+
+Particulars
+
+Year ended
+31 March 2023
+
+(Rs. in Million)
+Year ended
+31 March 2022
+
+(Audited)
+
+(Audited)
+
+1 Cash flows from operating activities
+Profit for the year
+Adjustments to reconcile erofit before tax to net cash flows
+
+4,730
+
+3,938
+
+Depreciation and amortisation expense
+loss on assets scrapped
+
+3,591
+75
+
+3,097
+20
+
+Exceptional item
+
+-
+
+307
+
+Provision for doubtful receivables
+Bad debts written off
+
+(17)
+
+46
+
+10
+
+-
+
+Share based compensation expense
+Interest expense
+
+214
+344
+
+367
+175
+
+Unrealised foreign exchange loss
+Net gain on sale of current investments
+
+245
+(106)
+
+224
+(63)
+
+Proceeds from insurance company
+Interest income
+
+(603)
+
+105
+(465)
+
+Tax expenses
+
+1,279
+
+879
+
+Operating profit before working capital changes
+
+9,762
+
+8,630
+
+(1,534)
+71
+(791)
+
+(1,198)
+(379)
+
+Movements in working capital
+Decrease/ (increase) in inventories
+Decrease/ (increase) in trade receivables
+Decrease/ (increase) in other assets
+Increase/ (decrease) in trade payables, other liabilities and provisions
+
+(787)
+
+2,213
+
+598
+
+Cash generated from operations
+
+9,721
+
+6,864
+
+Income taxes paid (net of refunds)
+
+(1,337)
+
+(1,042)
+
+Net cash flow generated from operating activities
+
+8,384
+
+5,822
+
+2 Cash flows from investing activities
+Payment for acquisition of business, net of cash acquired
+Purchase of property, plant and equipment
+Purchase of intangible assets
+Investment in equity shares
+Investment in bank deposits and inter corporate deposits
+
+(182)
+
+-
+
+(5,214)
+(117)
+(249)
+
+(4,753)
+(2)
+
+(11,282)
+
+(49)
+(22,460)
+
+8,759
+540
+
+21,571
+263
+
+Proceeds from sale of current investments
+Purchase of current investments
+
+17,169
+(16,306)
+
+21,460
+(22,145)
+
+Net cash flow used in investing activities
+
+(6,882)
+
+(6,115)
+
+(2,581)
+(76)
+
+(80)
+
+(401)
+(344)
+
+(175)
+
+Net cash flow used in financing activities
+
+(3,402)
+
+(313)
+
+4
+
+Net decrease in cash and cash equivalents (1+2+3)
+
+(1,900)
+
+(606)
+
+5
+
+Effect of exchange difference on cash and cash equivalents held in foreign currency
+
+31
+
+7
+
+6
+
+Cash and cash equivalents at the beginning of the year
+
+2,590
+
+3,189
+
+7 Cash and cash equivalents at the end of the year (4+5+6)
+
+721
+
+2,590
+
+Redemption/ maturity of bank deposits and inter corporate deposits
+Interest received
+
+3 Cash flows from financing activities
+Proceeds/ (repayments) from short term borrowings, net
+Repayment of lease liabilities (principal), net
+Dividend paid
+Interest paid
+
+(58)
+
+-
+
+
+SYNGENE INTERNATIONAL LIMITED
+CIN : l85110KA1993PLC014937 Website: www.syngeneintl.com
+Registered office: Biocon SEZ, Biocon Park, Plot No. 2 & 3, Bommasandra Industrial Area IV Phase, Jigani link Road, Bommasandra, Bangalore •
+560099
+
+CONSOLIDATED STATEMENT OF CASH FLOWS
+
+SI.
+No.
+
+Particulars
+
+Year ended
+31 March 2023
+
+(Rs. In Million)
+Year ended
+31 March 2022
+
+(Audited)
+
+(Audited)
+
+1 Cash flows from operating activities
+Profit for the year
+Adjustments to reconcile ~rofit before tax to net cash flows
+
+4,644
+
+3,958
+
+Depreciation and amortisation expense
+
+3,665
+75
+
+3,097
+
+Loss on assets scrapped
+Exceptional item
+
+.
+
+20
+307
+
+Provision for doubtful receivables
+
+(17)
+
+Bad debts written off
+Share based compensation expense
+
+10
+236
+
+371
+
+Interest expense
+Unrealised foreign exchange loss
+
+345
+245
+
+175
+224
+
+Net gain on sale of current investments
+Proceeds from insurance company
+
+(106)
+
+(63)
+105
+(465)
+
+.
+(604)
+
+46
+
+.
+
+Interest income
+Tax expenses
+
+1,292
+
+886
+
+Operating profit before working capital changes
+
+9,785
+
+8,661
+
+(1,534)
+
+(1,198)
+
+69
+(739)
+
+(362)
+(783)
+
+Movements in working capital
+Decrease/ (increase) in inventories
+Decrease/ (increase) in trade receivables
+Decrease/ (increase) in other assets
+Increase/ (decrease) in trade payables, other liabilities and provisions
+
+2,022
+
+546
+
+Cash generated from operations
+
+9,603
+
+6,864
+
+Income taxes paid (net of refunds)
+
+(1,368)
+
+(1,058)
+
+Net cash flow generated from operating activities
+
+8,235
+
+5,806
+
+(182)
+(5,066)
+
+(4,753)
+
+(117)
+(29)
+
+(2)
+(49)
+
+Investment in bank deposits and inter corporate deposits
+Redemption/ maturity of bank deposits and inter corporate deposits
+
+(11,332)
+8,759
+
+(22,460)
+21,571
+
+Interest received
+Proceeds from sale of current investments
+Purchase of current investments
+
+540
+17,169
+(16,306)
+
+263
+21,460
+(22,145)
+
+Net cash flow used in investing activities
+
+(6,564)
+
+(6,115)
+
+(2,581)
+(98)
+
+(80)
+
+(401)
+(345)
+
+(175)
+
+(3,425)
+
+(313)
+
+(1,754)
+
+(622)
+
+31
+
+7
+
+2 Cash flows from investing activities
+Payment for acquisition of business, net of cash acquired
+Purchase of property, plant and equipment
+Purchase of intangible assets
+Investment in equity shares
+
+.
+
+3 Cash flows from financing activities
+Proceeds/ (repayments) from short term borrowings, net
+Repayment of lease liabilities (principal), net
+Dividend paid
+Interest paid
+
+Net cash flow used in financing activities
+4 Net decrease in cash and cash equivalents (1+2+3)
+
+(58)
+
+.
+
+5
+
+Effect of exchange difference on cash and cash equivalents held in foreign currency
+
+6
+
+Cash and cash equivalents at the beginning of the year
+
+2,618
+
+3,233
+
+7 Cash and cash equivalents at the end of the year (4+5+6)
+
+895
+
+2,618
+
+
+SYNGENE INTERNATIONAL LIMITED
+
+Notes :
+
+1
+
+The statement of audited standalone and consolidated financial results ("the Statements") of Syngene International Limited ('the
+Company') for the quarter and year ended 31 March 2023 have been reviewed by the Audit Committee and approved by the Board of
+Directors of the Company at their meetings held on 26 April 2023. The above Statements have been audited by the statutory auditor of
+the Company. The reports of the statutory auditor are unqualified. The Statements have been prepared in accordance with Indian
+Accounting Standards ('Ind AS' ) prescribed under Section 133 of the Companies Act, 2013 and in terms of Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015.
+
+2
+
+The consolidated financial results include the financial results of the Company - Syngene International Limited and the financial result of
+the following subsidiaries:
+i. Syngene USA Inc.
+ii. Syngene Scientific Solutions Limited
+iii. Syngene Manufacturing Solutions limited
+The Company and the Subsidiaries are collectively referred to as 'the Group'. In addition to the above, the standalone and consolidated
+financial results also include the financial results in respect of Syngene Employees Welfare Trust.
+
+3
+
+The Ministry of Commerce and Industry, Government of India issued a Gazette notification number 29/2015-2020 dated 23 September
+2021 on Service Exports from India Scheme (SEIS) for services rendered in financial year 2019 - 2020 with the total entitlement capped at
+Rs. 50 million per exporter for the period . The Company during the quarter ended 30 September 2021 had reversed the SEIS claim
+receivables of Rs. 307 million for the financial year 2019-2020 and the same has been presented under Exceptional items in the financial
+results for the year ended 31 March 2022.
+
+4
+
+The standalone and consolidated figures for quarter ended 31 March 2023 and 31 March 2022 are the balancing figures between
+audited figures in respect of the full financial year and the published unaudited year to date figures upto the end of the third quarter of
+the relevant financial year, which are subjected to limited review.
+
+5
+
+The Group operates in a single segment of providing Contract Research and Manufacturing Services.
+
+6
+
+On 27 April 2022, the Board of Directors of the Company have approved an allotment of 638,000 equity shares of Rs. 10/- (Rupees Ten
+each) of the Company to Syngene Employee Welfare Trust at face value pursuant to the shareholders' approval at the Annual General
+Meeting on 24 July 2019 to allot fresh equity shares upto 1.67% of the paid-up equity capital of the Company in tranches for the purpose
+of implementation of the Syngene International limited - Restricted Stock Unit long Term Incentive Plan FY 2020.
+
+7
+
+On 27 April 2022, the Board of Directors of the Company proposed a final dividend of 10% or Re. 1 per equity share as on the record
+date for distribution of the final dividend (comprising of a regular dividend of 5% or Rs. 0.5 per equity share and an additional special
+dividend of 5% or Rs. 0.5 per equity share). The shareholders approved the dividend in the Annual General Meeting held on 20 July 2022
+and was subsequently paid.
+
+8
+
+On 02 August 2022, the Company's Board of Directors approved the acquisition of certain laboratory facilities along with a team of
+scientists from Biofusion Therapeutics Limited, a fellow subsidiary, through a slump sale of assets and liabilities for a consideration of Rs.
+182 million . In accordance with Ind AS 103, Business combinations, the acquisition qualified to be a business combination between
+entities under common control . Accordingly, acquisition was accounted for at book values with the difference between consideration
+paid and balances taken over being recorded in reserves. The financial information, in respect of prior periods, as if the business
+combination had occurred from the beginning of the preceding period in the financial statements have not been restated as the impact
+was considered to be immaterial.
+
+
+SYNGENE INTERNATIONAL LIMITED
+9
+
+Non-current assets held for sale :
+On 23 January 2023, the Company announced the decision of its Board of Directors to transfer the operations of the Company in
+Hyderabad under slump sale arrangement to Syngene Scientific Solutions limited ("SSSL"), a Wholly owned subsidiary of the Company
+with effect from 01 April 2023. At 31 March 2023, the above transfer was classified as a disposal group held for sale. Given this was part
+of a group restructuring and transaction between parent and subsidiary, this did not have any impact on the consolidated financial
+statements of the Group from an accounting/ presentation perspective.
+The following table summarises major class of the assets and liabilities classified as held for sale as at 31 March 2023 :
+
+31 March 2023
+
+10
+
+Assets
+Property, plant and equipment
+Right-of-use assets
+Working capital and others
+Assets held for sale
+
+2,491
+1,582
+1,217
+5,290
+
+liabilities
+Lease liabilities
+Working capital and others
+liabilities associated with assets held for sale
+
+1,743
+376
+2,119
+
+Net assets associated with disposal group
+
+3,171
+
+Events after reporting period:
+(a) On 26 April 2023, the Board of Directors of the Company have approved an allotment of 580,500 equity shares of Rs. 10/- (Rupees
+Ten each) of the Company to Syngene Employee Welfare Trust at face value pursuant to the shareholders' approval at the Annual
+General Meeting on 24 July 2019 to allot fresh equity shares upto 1.67% of the paid-up equity capital of the Company in tranches for the
+purpose of implementation of the Syngene International limited - Restricted Stock Unit Long Term Incentive Plan FY 2020.
+(b) On 26 April 2023, the Board of Directors recommended a final dividend of Rs. 1.25 per equity share of Rs. 10/- (comprising a regular
+dividend of Rs.0.5 per share and a special additional dividend of Rs. 0. 75 per share to mark the 30th anniversary of the founding of the
+Company in November 1993). The proposed dividend is subject to the approval of the shareholders in the Annual General Meeting.
+
+11
+
+Prior period/ year figures have been reclassified wherever required to conform to the classification of the current period/ year.
+
+For and on behalf of the Board of Directors of
+Syngene International limited
+KIRAN
+MAZUMDAR
+SHAW
+
+Place :- Bangalore
+Date :- 26 April 2023
+
+;:::::::..--=
+
+---•=
+
+Ki ran Mazumdar Shaw
+Chairperson
+
+
+B S R & Co. LLP
+Chartered Accountants
+Embassy Golf Links Business Park,
+Pebble Beach, B Block, 3rd Floor, No. 13/2,
+Off Intermediate Ring Road,
+Bengaluru-560 071 India
+
+Telephone: + 91 80 4682 3000
+Fax:
++ 91 80 4682 3999
+
+Independent Auditors Report
+To the Board of Directors of Syngene International Limited
+Report on the audit of the Standalone Annual Financial Results
+Opinion
+We have audited the accompanying standalone annual financial results of Syngene International Limited
+(hereinafter referred to as the “Company”) for the year ended 31 March 2023, attached herewith, (in which
+are included financial statements of its employee welfare trust) being submitted by the Company pursuant
+to the requirement of Regulation 33 of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015, as amended ("Listing Regulations").
+In our opinion and to the best of our information and according to the explanations given to us, the
+aforesaid standalone annual financial results:
+a.
+
+are presented in accordance with the requirements of Regulation 33 of the Listing Regulations in this
+regard; and
+
+b.
+
+give a true and fair view in conformity with the recognition and measurement principles laid down in
+the applicable Indian Accounting Standards, and other accounting principles generally accepted in
+India, of the net profit and other comprehensive loss and other financial information for the year ended
+31 March 2023.
+
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing (“SAs”) specified under section
+143(10) of the Companies Act, 2013 (“the Act”). Our responsibilities under those SAs are further described
+in the Auditor’s Responsibilities for the Audit of the Standalone Annual Financial Results section of our
+report. We are independent of the Company, in accordance with the Code of Ethics issued by the Institute
+of Chartered Accountants of India together with the ethical requirements that are relevant to our audit of
+the financial statements under the provisions of the Act, and the Rules thereunder, and we have fulfilled
+our other ethical responsibilities in accordance with these requirements and the Code of Ethics. We
+believe that the audit evidence obtained by us, is sufficient and appropriate to provide a basis for our
+opinion on the standalone annual financial results.
+Management’s and Board of Directors’/Board of Trustees Responsibilities for the Standalone
+Annual Financial Results
+These standalone annual financial results have been prepared on the basis of the standalone annual
+financial statements.
+The Company’s Management and the Board of Directors are responsible for the preparation and
+presentation of these standalone annual financial results that give a true and fair view of the net profit/
+loss and other comprehensive income and other financial information in accordance with the recognition
+and measurement principles laid down in Indian Accounting Standards prescribed under Section 133 of
+the Act and other accounting principles generally accepted in India and in compliance with Regulation 33
+of the Listing Regulations. The respective Management and Board of Directors of the Company/Board of
+Trustees of the employee welfare trust (“Trust”) are responsible for maintenance of adequate accounting
+records in accordance with the provisions of the Act for safeguarding of the assets of the Company/Trust
+and for preventing and detecting frauds and other irregularities; selection and application of appropriate
+accounting policies; making judgments and estimates that are reasonable and prudent; and the design,
+implementation and maintenance of adequate internal financial controls, that were operating effectively
+Registered Office:
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+Page 1 of 3
+
+
+B S R & Co. LLP
+Independent Auditor’s Report (Continued)
+Syngene International Limited
+for ensuring accuracy and completeness of the accounting records, relevant to the preparation and
+presentation of the standalone annual financial results that give a true and fair view and are free from
+material misstatement, whether due to fraud or error.
+In preparing the standalone annual financial results, the respective Management and the Board of
+Directors/Board of Trustees are responsible for assessing the Company’s ability to continue as a going
+concern, disclosing, as applicable, matters related to going concern and using the going concern basis of
+accounting unless the respective Board of Directors/Board of Trustees either intends to liquidate the
+Company/Trust or to cease operations, or has no realistic alternative but to do so.
+The respective Board of Directors/Board of Trustees are responsible for overseeing the financial reporting
+process of the Company/Trust.
+Auditor’s Responsibilities for the Audit of the Standalone Annual Financial Results
+Our objectives are to obtain reasonable assurance about whether the standalone annual financial results
+as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor’s
+report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee
+that an audit conducted in accordance with SAs will always detect a material misstatement when it exists.
+Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate,
+they could reasonably be expected to influence the economic decisions of users taken on the basis of
+these standalone annual financial results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain professional
+skepticism throughout the audit. We also:
+–
+
+Identify and assess the risks of material misstatement of the standalone annual financial results,
+whether due to fraud or error, design and perform audit procedures responsive to those risks, and
+obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of
+not detecting a material misstatement resulting from fraud is higher than for one resulting from error,
+as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of
+internal control.
+
+–
+
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures
+that are appropriate in the circumstances. Under Section 143(3) (i) of the Act, we are also responsible
+for expressing our opinion through a separate report on the complete set of financial statements on
+whether the company has adequate internal financial controls with reference to financial statements
+in place and the operating effectiveness of such controls.
+
+–
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures in the standalone annual financial results made by the Management
+and Board of Directors.
+
+–
+
+Conclude on the appropriateness of the Management and Board of Directors’ use of the going
+concern basis of accounting and, based on the audit evidence obtained, whether a material
+uncertainty exists related to events or conditions that may cast significant doubt on the
+appropriateness of this assumption. If we conclude that a material uncertainty exists, we are required
+to draw attention in our auditor’s report to the related disclosures in the standalone annual financial
+results or, if such disclosures are inadequate, to modify our opinion. Our conclusions are based on
+the audit evidence obtained up to the date of our auditor’s report. However, future events or conditions
+may cause the Company to cease to continue as a going concern.
+
+–
+
+Evaluate the overall presentation, structure and content of the standalone annual financial results,
+including the disclosures, and whether the standalone annual financial results represent the
+underlying transactions and events in a manner that achieves fair presentation.
+
+We communicate with those charged with governance regarding, among other matters, the planned scope
+and timing of the audit and significant audit findings, including any significant deficiencies in internal control
+that we identify during our audit.
+
+Page 2 of 3
+
+
+B S R & Co. LLP
+Independent Auditor’s Report (Continued)
+Syngene International Limited
+We also provide those charged with governance with a statement that we have complied with relevant
+ethical requirements regarding independence, and to communicate with them all relationships and other
+matters that may reasonably be thought to bear on our independence, and where applicable, related
+safeguards.
+Other Matter
+The standalone annual financial results include the results for the quarter ended 31 March 2023 being the
+balancing figure between the audited figures in respect of the full financial year and the published
+unaudited year to date figures up to the third quarter of the current financial year which were subject to
+limited review by us.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.:101248W/W-100022
+
+SAM PAD
+GUHA
+
+Digitally signed by
+SAMPADGUHA
+THAKURTA
+2023.04.26
+THAKU RTA Date:
+18:40:10 +05'30'
+
+Sampad Guha Thakurta
+Partner
+Bengaluru
+26 April 2023
+
+Membership No.: 060573
+UDIN:23060573BGYNDA7218
+
+Page 3 of 3
+
+
+B S R & Co. LLP
+Chartered Accountants
+Embassy Golf Links Business Park,
+Pebble Beach, B Block, 3rd Floor, No. 13/2,
+Off Intermediate Ring Road,
+Bengaluru-560 071 India
+
+Telephone: + 91 80 4682 3000
+Fax:
++ 91 80 4682 3999
+
+Independent Auditors Report
+To the Board of Directors of Syngene International Limited
+Report on the audit of the Consolidated Annual Financial Results
+Opinion
+We have audited the accompanying consolidated annual financial results of Syngene International Limited
+(hereinafter referred to as the “Holding Company”) and its subsidiaries (Holding Company and its
+subsidiaries together referred to as “the Group”), for the year ended 31 March 2023, attached herewith,
+(in which are included financial statements of employee welfare trust) being submitted by the Holding
+Company pursuant to the requirement of Regulation 33 of the Securities and Exchange Board of India
+(Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ("Listing
+Regulations").
+In our opinion and to the best of our information and according to the explanations given to us, the
+aforesaid consolidated annual financial results:
+a.
+
+include the annual financial results of the following entities:
+1.
+
+Syngene International Limited
+
+2.
+
+Syngene USA Inc.
+
+3.
+
+Syngene Scientific Solutions Limited
+
+4.
+
+Syngene Manufacturing Solutions Limited
+
+5.
+
+Syngene Employee Welfare Trust
+
+b.
+
+are presented in accordance with the requirements of Regulation 33 of the Listing Regulations in this
+regard; and
+
+c.
+
+give a true and fair view in conformity with the recognition and measurement principles laid down in
+the applicable Indian Accounting Standards, and other accounting principles generally accepted in
+India, of consolidated net profit and other comprehensive loss and other financial information of the
+Group for the year ended 31 March 2023.
+
+Basis for Opinion
+We conducted our audit in accordance with the Standards on Auditing (“SAs”) specified under section
+143(10) of the Companies Act, 2013 (“the Act”). Our responsibilities under those SAs are further described
+in the Auditor’s Responsibilities for the Audit of the Consolidated Annual Financial Results section of our
+report. We are independent of the Group in accordance with the Code of Ethics issued by the Institute of
+Chartered Accountants of India together with the ethical requirements that are relevant to our audit of the
+financial statements under the provisions of the Act, and the Rules thereunder, and we have fulfilled our
+other ethical responsibilities in accordance with these requirements and the Code of Ethics. We believe
+that the audit evidence obtained by us, is sufficient and appropriate to provide a basis for our opinion on
+the consolidated annual financial results.
+Management’s and Board of Directors’/Board of Trustees Responsibilities for the Consolidated
+Annual Financial Results
+These consolidated annual financial results have been prepared on the basis of the consolidated annual
+financial statements.
+Registered Office:
+B S R & Co. (a partnership firm with Registration No. BA61223) converted into B S R & Co. LLP (a
+Limited Liability Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+Page 1 of 3
+
+
+B S R & Co. LLP
+Independent Auditor’s Report (Continued)
+Syngene International Limited
+The Holding Company’s Management and the Board of Directors are responsible for the preparation and
+presentation of these consolidated annual financial results that give a true and fair view of the consolidated
+net profit/ loss and other comprehensive income and other financial information of the Group in
+accordance with the recognition and measurement principles laid down in Indian Accounting Standards
+prescribed under Section 133 of the Act and other accounting principles generally accepted in India and
+in compliance with Regulation 33 of the Listing Regulations. The respective Management and Board of
+Directors of the companies included in the Group are responsible for maintenance of adequate accounting
+records in accordance with the provisions of the Act for safeguarding of the assets of each company/Trust
+and for preventing and detecting frauds and other irregularities; selection and application of appropriate
+accounting policies; making judgments and estimates that are reasonable and prudent; and the design,
+implementation and maintenance of adequate internal financial controls, that were operating effectively
+for ensuring accuracy and completeness of the accounting records, relevant to the preparation and
+presentation of the consolidated annual financial results that give a true and fair view and are free from
+material misstatement, whether due to fraud or error, which have been used for the purpose of preparation
+of the consolidated annual financial results by the Management and the Board of Directors of the Holding
+Company, as aforesaid.
+In preparing the consolidated annual financial results, the respective Management and the Board of
+Directors/Board of Trustees included in the Group are responsible for assessing the ability of each
+company/Trust to continue as a going concern, disclosing, as applicable, matters related to going concern
+and using the going concern basis of accounting unless the respective Board of Directors either intends
+to liquidate the company or to cease operations, or has no realistic alternative but to do so.
+The respective Board of Directors of the companies/Trust included in the Group is responsible for
+overseeing the financial reporting process of each company/Trust.
+Auditor’s Responsibilities for the Audit of the Consolidated Annual Financial Results
+Our objectives are to obtain reasonable assurance about whether the consolidated annual financial results
+as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor’s
+report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee
+that an audit conducted in accordance with SAs will always detect a material misstatement when it exists.
+Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate,
+they could reasonably be expected to influence the economic decisions of users taken on the basis of
+these consolidated annual financial results.
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain professional
+skepticism throughout the audit. We also:
+–
+
+Identify and assess the risks of material misstatement of the consolidated annual financial results,
+whether due to fraud or error, design and perform audit procedures responsive to those risks, and
+obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of
+not detecting a material misstatement resulting from fraud is higher than for one resulting from error,
+as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of
+internal control.
+
+–
+
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures
+that are appropriate in the circumstances. Under Section 143(3) (i) of the Act, we are also responsible
+for expressing our opinion through a separate report on the complete set of financial statements on
+whether the company has adequate internal financial controls with reference to financial statements
+in place and the operating effectiveness of such controls.
+
+–
+
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting
+estimates and related disclosures in the consolidated annual financial results made by the
+Management and Board of Directors.
+
+–
+
+Conclude on the appropriateness of the Management and Board of Directors’ use of the going
+concern basis of accounting and, based on the audit evidence obtained, whether a material
+uncertainty exists related to events or conditions that may cast significant doubt on the
+appropriateness of this assumption. If we conclude that a material uncertainty exists, we are required
+to draw attention in our auditor’s report to the related disclosures in the consolidated annual financial
+results or, if such disclosures are inadequate, to modify our opinion. Our conclusions are based on
+Page 2 of 3
+
+
+B S R & Co. LLP
+Independent Auditor’s Report (Continued)
+Syngene International Limited
+the audit evidence obtained up to the date of our auditor’s report. However, future events or conditions
+may cause the Group to cease to continue as a going concern.
+–
+
+Evaluate the overall presentation, structure and content of the consolidated annual financial results,
+including the disclosures, and whether the consolidated annual financial results represent the
+underlying transactions and events in a manner that achieves fair presentation.
+
+We communicate with those charged with governance of the Holding Company and such other entities
+included in the consolidated annual financial results of which we are the independent auditors regarding,
+among other matters, the planned scope and timing of the audit and significant audit findings, including
+any significant deficiencies in internal control that we identify during our audit.
+We also provide those charged with governance with a statement that we have complied with relevant
+ethical requirements regarding independence, and to communicate with them all relationships and other
+matters that may reasonably be thought to bear on our independence, and where applicable, related
+safeguards.
+We also performed procedures in accordance with the circular No CIR/CFD/CMD1/44/2019 issued by the
+Securities and Exchange Board of India under Regulation 33(8) of the Listing Regulations, to the extent
+applicable.
+Other Matter
+The consolidated annual financial results include the results for the quarter ended 31 March 2023 being
+the balancing figure between the audited figures in respect of the full financial year and the published
+unaudited year to date figures up to the third quarter of the current financial year which were subject to
+limited review by us.
+
+For B S R & Co. LLP
+Chartered Accountants
+Firm’s Registration No.:101248W/W-100022
+
+SAMPAD
+GU HA
+
+Digitallysigned
+bySAMPAD
+
+GUHA THAKURTA
+
+2023.04.26
+THAKU RTA Date:
+18:39:16 +05'30'
+
+Sampad Guha Thakurta
+Partner
+Bengaluru
+26 April 2023
+
+Membership No.: 060573
+UDIN:23060573BGYNDB3235
+
+Page 3 of 3
+
+

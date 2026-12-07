@@ -1,0 +1,1881 @@
+Date: October 20, 2022
+BSE Limited
+Corporate Service Department,
+01st Floor, P. J. Towers,
+Dalal Street,
+Mumbai 400 001
+
+The National Stock Exchange of India Ltd.
+Exchange Plaza, 03rd floor,
+Plot No. C/1, ‘G’ block,
+Bandra Kurla Complex, Bandra (E),
+Mumbai 400 051
+
+Fax: (022) 2272 2039/2272 3121
+
+Fax: (022) 26598237/26598238
+
+Scrip ID: ZENSARTECH
+Scrip Code: 504067
+
+Symbol: ZENSARTECH
+Series: EQ
+
+Subject: Outcome of Board Meeting held on October 20, 2022.
+Dear Sir/Madam,
+This is to inform you that the Board of Directors (Board) of the Company at its meeting held
+today, which commenced at 4:30 PM (IST) and concluded at 8 :00 PM (IST), inter-alia ,
+unanimously approved/consented to/took on record, the following:
+1. Financial Results:
+Unaudited Standalone and Consolidated Financial Results along with Cash Flow statement of the
+Company for the quarter and half year ended September 30, 2022, and Limited Review report
+thereon. Copy of the same, is enclosed herewith.
+
+2. Postal Ballot Notice and related matters:
+In continuation to our letter dated September 26, 2022, the Board approved the notice of Postal
+Ballot for seeking Shareholders’ approval for the appointment of Mr. Pravin Udhyavara Bhadya Rao
+(DIN: 06782450) (‘U. B. Pravin Rao’) as Non-Executive, Independent Director of the Company, not
+liable to retire by rotation, for a term of 5 (five) consecutive years effective from September 26,
+2022 to September 25, 2027.
+The said notice along with the explanatory statement(s) and other relevant details, shall be
+intimated/circulated, in due course.
+The trading window for dealing in securities of the Company, shall open 48 hours after declaration of
+Financial Results by the Company for the quarter and half year ended September 30, 2022.
+
+CIN: L72200PN1963PLC012621
+
+www.zensar.com
+
++(20) 6607 4000, 2700 4000
+
+investor@zensar.com
+
++(20) 6605 7888
+
+Zensar Technologies Limited, Zensar Knowledge
+Park, Plot No. 4, MIDC Kharadi, Off Nagar Road,
+Pune 411014
+
+
+You are requested to take note of the above.
+Thanking you,
+Yours sincerely,
+For Zensar Technologies Limited
+signed by
+GAURAV Digitally
+GAURAV TONGIA
+2022.10.20
+TONGIA Date:
+20:02:46 +05'30'
+
+Gaurav Tongia
+Company Secretary
+Encl.: As above
+
+CIN: L72200PN1963PLC012621
+
+www.zensar.com
+
++(20) 6607 4000, 2700 4000
+
+investor@zensar.com
+
++(20) 6605 7888
+
+Zensar Technologies Limited, Zensar Knowledge
+Park, Plot No. 4, MIDC Kharadi, Off Nagar Road,
+Pune 411014
+
+
+
+
+Zensar Technologies Limited
+Registered Office : Zensar Knowledge Park, Kharadi, Plot # 4 , MIDC, Off Nagar Road, Pune - 411014, India. CIN: L72200PN1963PLC012621
+
+Statement of Unaudited Standalone Financial Results for the Quarter and Half Year ended September 30, 2022
+Quarter Ended
+Particulars
+
+30-Sep-2022
+
+30-Jun-2022
+
+Unaudited
+
+Unaudited
+
+Amount in INR Mn.
+
+Half Year Ended
+30-Sep-2021
+
+30-Sep-2022
+
+Refer note 4
+Unaudited
+
+Unaudited
+
+30-Sep-2021
+
+Year Ended
+31-Mar-2022
+
+Refer note 4
+
+Refer note 4
+
+Unaudited
+
+Audited
+
+1
+2
+3
+
+Revenue from operations
+Other income (net)
+Total Income
+
+4,614
+294
+4,908
+
+4,354
+169
+4,523
+
+4,018
+179
+4,197
+
+8,968
+463
+9,431
+
+7,720
+379
+8,099
+
+16,289
+1,340
+17,629
+
+4
+
+Expenses
+a. Purchase of traded goods
+b. Employee benefits expense
+c. Subcontracting costs
+d. Finance costs
+e. Depreciation, amortisation and impairment expense
+f. Other expenses
+Total expenses
+
+8
+3,364
+57
+46
+224
+572
+4,271
+
+3,025
+57
+48
+239
+391
+3,760
+
+27
+2,594
+48
+48
+219
+375
+3,311
+
+8
+6,389
+114
+94
+463
+963
+8,031
+
+27
+4,844
+100
+101
+439
+717
+6,228
+
+42
+10,544
+206
+297
+883
+1,351
+13,323
+
+5
+
+Profit before tax (3-4)
+
+637
+
+763
+
+886
+
+1,400
+
+1,871
+
+4,306
+
+6
+
+Tax expense
+a. Current tax
+b. Deferred tax
+
+205
+4
+
+207
+7
+
+230
+(28)
+
+412
+11
+
+420
+7
+
+972
+123
+
+7
+
+Net Profit for the period (5-6)
+
+428
+
+549
+
+684
+
+977
+
+1,444
+
+3,211
+
+8
+
+Other comprehensive income/(loss), net of income tax
+
+Total other comprehensive income/(loss), net of income tax
+
+(65)
+36
+(29)
+
+69
+52
+121
+
+(47)
+75
+28
+
+4
+88
+92
+
+(44)
+74
+30
+
+(33)
+(28)
+(61)
+3,150
+
+A. Items that will not be reclassified to profit or loss
+B. Items that will be reclassified to profit or loss
+9
+
+Total comprehensive income for the period (7+8)
+
+399
+
+670
+
+712
+
+1,069
+
+1,474
+
+10
+
+Paid-up equity share capital (Face value INR 2 each)
+
+453
+
+453
+
+452
+
+453
+
+452
+
+11
+
+Other equity excluding Revaluation Reserves as per balance
+sheet
+
+12
+
+Earnings Per Share (Face value INR 2 each) (not
+annualised):
+a) Basic
+b) Diluted
+
+452
+20,366
+
+1.89
+1.87
+
+2.43
+2.40
+
+3.03
+3.02
+
+4.32
+4.28
+
+6.40
+6.37
+
+14.21
+14.09
+
+Statement of Assets & Liabilities
+
+Particulars
+
+As at
+September 30,
+2022
+Unaudited
+
+As at March
+31, 2022
+Audited
+
+Assets
+Non-Current Assets
+(a) Property, Plant and Equipment
+(b) Right of use assets
+(c) Capital work-in-progress
+(d) Goodwill
+(e) Other Intangible assets
+(f) Financial Assets
+i) Investments
+ii) Other financial assets
+(g) Income tax assets (net)
+(h) Deferred tax assets (net)
+(i) Other non-current assets
+Total - Non-current assets
+
+943
+1,448
+9
+956
+291
+
+1,028
+1,632
+9
+956
+282
+
+2,437
+155
+260
+97
+41
+6,637
+
+4,043
+147
+255
+143
+50
+8,545
+
+Current Assets
+(a) Financial Assets
+i) Investments
+ii) Trade receivables
+iii) Cash and cash equivalents
+iv) Bank balances other than in (iii) above
+v) Other financial assets
+(b) Other current assets
+Total - Current assets
+Total - Assets
+
+5,553
+8,520
+608
+2,782
+1,221
+436
+19,120
+25,757
+
+1,636
+9,291
+866
+3,468
+1,264
+522
+17,047
+25,592
+
+
+As at
+September 30,
+2022
+Unaudited
+
+Particulars
+
+As at March
+31, 2022
+Audited
+
+Equity And Liabilities
+Equity
+(a) Equity Share Capital
+(b) Other Equity
+i. Reserves and surplus
+ii. Other components of equity
+Total - Equity
+
+453
+
+452
+
+20,690
+61
+21,204
+
+20,393
+(27)
+20,818
+
+Non-Current Liabilities
+(a) Financial Liabilities
+i) Borrowings
+ii) Lease liabilities
+(b) Provisions
+(c) Employee benefit obligations
+Total - Non-Current Liabilities
+
+1,318
+40
+202
+1,560
+
+1,466
+37
+185
+1,688
+
+Current Liabilities
+(a) Financial Liabilities
+i) Borrowings
+ii) Lease Liabilities
+iii) Trade payables
+iv) Other financial liabilities
+(b) Employee benefit obligations
+(c) Other current liabilities
+(d) Income tax liabilities (net)
+Total - Current Liabilities
+Total - Equity And Liabilities
+
+449
+834
+612
+197
+636
+265
+2,993
+25,757
+
+466
+1,113
+905
+173
+229
+200
+3,086
+25,592
+
+Notes :
+1 These unaudited results have been prepared in accordance with the recognition and measurement principles laid down in the Indian Accounting Standard 34 “Interim Financial
+Reporting ”(“IndAS 34”), prescribed under Section 133 of the Companies Act, 2013 read with relevant rules issued there under as amended from time to time. The above
+financial results were reviewed and recommended by the Audit Committee and taken on record by the Board of Directors at their meeting held on 20 October 2022.
+2 Standalone Statement of Cash flows is attached as Annexure I.
+3 Where financial results are declared for both consolidated and standalone entity, segment information may be presented only in the case of consolidated financial results.
+Accordingly, segment information has been provided only in the consolidated financial results.
+4 The Board of Directors of Zensar Technologies Limited (Company) at its meeting held on 29 October 2020 had approved the scheme of amalgamation (the “Scheme”) which
+provided for the amalgamation of Cynosure Interface Services Private Limited (Cynosure) (a wholly owned subsidiary of the Company) with the Company under sections 230 to
+232 and other applicable provisions of the Companies Act, 2013. The Appointed date of the Scheme was 1 April 2021. As per the Scheme, all the equity shares held by the
+company in Cynosure shall stand cancelled and extinguished as on the Appointed Date. Accordingly, there will be no issue and allotment of equity shares to the shareholders of
+Cynosure upon the Scheme being effective.
+The Honourable National Company Law Tribunal (NCLT) of Mumbai vide its order dated 14 March 2022, had sanctioned the above Scheme with effect from 1 April 2021, being
+the appointed date as per the Scheme and the authenticated certified copies of the Scheme have been filed with the Registrar of Companies on 18 May 2022, the said being
+the effective date of the Scheme.
+Accordingly, in accordance with the ‘Pooling of Interest Method’ laid down by Appendix C of Indian Accounting Standard 103 'Business Combinations' ('Ind AS 103’) specified
+under Section 133 of the Companies Act, 2013 read with the Companies (Indian Accounting Standards) Rules, 2015, and any amendments issued thereunder, the comparative
+figures for all presented year/periods have been restated to give effect of the said merger.
+Quarter
+Half Year Ended Year Ended
+Key numbers of previous periods as previously reported is as follows;
+Ended
+30-Sep-2021
+
+Revenue
+Profit before tax
+Net Profit for the period
+Total comprehensive income for the period
+
+4,018
+887
+685
+713
+
+30-Sep-2021
+
+7,720
+1,872
+1,445
+1,475
+
+31-Mar-2022
+
+16,289
+4,303
+3,208
+3,147
+
+For and on behalf of the Board
+
+Mumbai
+Date: 20 October 2022
+
+Ajay Singh Bhutoria
+CEO and Managing Director
+DIN:09013862
+
+
+Annexure I
+Zensar Technologies Limited
+Standalone Statement of Cash Flows
+Particulars
+Cash flow from operating activities
+Profit before taxation
+Adjustments for:
+Depreciation, amortisation and impairment expense
+Employee share based payment expense
+Profit on sale of investments (mutual funds)
+Changes in fair value of financial assets/liabilities measured at fair value through profit and loss
+Dividend income
+Interest income
+Interest expense
+(Profit) / loss on sale of property, plant and equipment and intangible assets (net)
+Provision for doubtful debts and advances (net)
+Bad debts written off
+Provisions no longer required and credit balances written back
+Unrealised exchange (gain) / loss (net)
+Operating profit before working capital changes
+Change in assets and liabilities
+(Increase)/ decrease in trade receivables and Unbilled revenues
+(Increase)/ decrease in other assets
+Increase/ (decrease) in trade payables, other liabilities and provisions
+Increase/ (decrease) in employee benefit obligations
+Cash generated from operations
+Income taxes paid (net of refunds)
+Net cash inflow from operating activities
+Cash flow from investing activities
+Purchases of Property, plant and equipment and intangible assets
+Acquisition of a Company
+Investment in subsidiary
+Sale of Business/subsidiaries
+Sale of Property, plant and equipment and intangible assets
+Fixed Deposits placed
+Fixed Deposits redeemed
+Purchase of investments (Mutual Funds)
+Sale of investments (Mutual Funds)
+Investment in Non Convertible Debentures
+Sale of Non Convertible Debentures
+Interest income received
+Dividend income received
+Net cash generated from / (used in) investing activities
+Cash flow from financing activities
+Proceeds from issue of equity shares
+Amount Deposited for Dividend Payment
+Dividend on equity shares and tax thereon
+Interest paid
+Payment of lease liabilities
+Proceeds from short-term borrowings
+Repayment of short-term borrowings
+Net cash used in financing activities
+Effect of exchange differences on translation of cash and cash equivalents
+Net increase/(decrease) in cash and cash equivalents
+Cash and cash equivalents at the beginning
+Cash and cash equivalents at the end
+
+Half Year Ended
+Year Ended
+30-Sep-2022 30-Sep-2021 31-Mar-2022
+Unaudited
+Unaudited
+Audited
+1,400
+
+1,871
+
+4,306
+
+463
+50
+(41)
+(26)
+(112)
+91
+(21)
+(6)
+0
+(3)
+(7)
+388
+1,788
+
+439
+2
+(38)
+(71)
+(87)
+99
+0
+10
+9
+(6)
+(21)
+336
+2,207
+
+883
+22
+(68)
+(115)
+(321)
+(189)
+293
+(0)
+(89)
+45
+(34)
+(113)
+314
+4,620
+
+927
+200
+(58)
+23
+2,880
+(352)
+2,528
+
+(1,609)
+11
+(56)
+(48)
+505
+(359)
+146
+
+(3,206)
+(152)
+268
+(41)
+1,489
+(970)
+519
+
+(304)
+27
+(1,249)
+1,934
+(9,382)
+8,221
+(1,144)
+60
+84
+(1,753)
+
+(269)
+(178)
+(1,111)
+0
+(2,254)
+2,336
+(8,914)
+10,097
+(272)
+414
+79
+(72)
+
+(449)
+(178)
+(1,111)
+0
+(3,545)
+3,512
+(15,450)
+17,317
+(272)
+519
+157
+321
+821
+
+4
+(792)
+(9)
+(236)
+(1,033)
+
+18
+(542)
+(4)
+(240)
+(768)
+(694)
+855
+161
+
+32
+
+(258)
+866
+608
+
+(881)
+(3)
+(477)
+(1,329)
+11
+855
+866
+
+
+
+
+
+Zensar Technologies Limited
+Registered Office : Zensar Knowledge Park, Kharadi, Plot # 4 , MIDC, Off Nagar Road, Pune - 411014, India. CIN: L72200PN1963PLC012621
+
+Statement of Unaudited Consolidated Financial Results for the Quarter and Half Year ended September 30, 2022
+Amount in INR Mn.
+
+Particulars
+
+30-Sep-2022
+
+Quarter Ended
+30-Jun-2022
+
+30-Sep-2021
+
+Half Year Ended
+30-Sep-2022
+30-Sep-2021
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Year Ended
+31-Mar-2022
+Audited
+
+1
+2
+3
+
+Revenue from operations
+Other income (net)
+Total Income
+
+12,346
+284
+12,630
+
+12,034
+213
+12,247
+
+10,506
+229
+10,735
+
+24,380
+497
+24,877
+
+19,874
+413
+20,287
+
+42,438
+1,377
+43,815
+
+4
+
+Expenses
+a. Purchase of traded goods
+b. Employee benefits expense
+c. Subcontracting costs
+d. Finance costs
+e. Depreciation, amortisation and impairment expense
+f. Other expenses
+Total expenses
+
+493
+8,087
+1,762
+75
+492
+950
+11,859
+
+472
+7,401
+1,987
+64
+490
+813
+11,227
+
+218
+6,398
+1,566
+87
+468
+712
+9,449
+
+965
+15,488
+3,749
+139
+982
+1,763
+23,086
+
+566
+11,894
+2,722
+176
+893
+1,355
+17,606
+
+1,102
+25,750
+6,173
+353
+1,848
+2,848
+38,074
+
+Profit before tax (3-4)
+Tax expense
+a. Current tax
+b. Deferred tax
+
+771
+
+1,020
+
+1,286
+
+1,791
+
+2,681
+
+5,741
+
+158
+45
+
+324
+(55)
+
+363
+(35)
+
+482
+(10)
+
+699
+(2)
+
+1,542
+(18)
+
+7
+
+Net Profit/(Loss) for the period (5-6)
+
+568
+
+751
+
+958
+
+1,319
+
+1,984
+
+4,217
+
+8
+
+Net Profit/(Loss) attributable to:
+- Owners
+- Non-controlling interests
+
+568
+-
+
+751
+-
+
+944
+14
+
+1,319
+-
+
+1,954
+30
+
+4,163
+54
+
+(52)
+2
+(50)
+
+70
+117
+187
+
+(49)
+(53)
+(102)
+
+18
+119
+137
+
+(46)
+89
+43
+
+(36)
+91
+55
+
+10 Total comprehensive income for the period (7+9)
+
+518
+
+938
+
+856
+
+1,456
+
+2,027
+
+4,272
+
+11 Total comprehensive income attributable to:
+- Owners
+- Non-controlling interests
+
+518
+-
+
+938
+-
+
+852
+4
+
+1,456
+-
+
+1,998
+29
+
+4,207
+65
+
+12 Paid-up equity share capital (Face value INR 2 each)
+
+453
+
+453
+
+452
+
+453
+
+452
+
+5
+6
+
+9
+
+Other comprehensive income/(loss), net of income tax
+
+A. Items that will not be reclassified to profit or loss
+B. Items that will be reclassified to profit or loss
+
+Total other comprehensive income/(loss), net of income tax
+
+13 Other equity excluding Revaluation Reserves as per balance
+14 Earnings Per Share (Face value INR 2 each) (not annualised):
+a) Basic
+b) Diluted
+
+452
+26,417
+
+2.51
+2.48
+
+3.32
+3.29
+
+4.18
+4.16
+
+5.83
+5.77
+
+8.66
+8.62
+
+18.43
+18.27
+
+Statement of Assets & Liabilities
+Particulars
+
+As at
+September 30,
+2022
+Unaudited
+
+As at March
+31, 2022
+Audited
+
+Assets
+Non-Current Assets
+(a) Property, Plant and Equipment
+(b) Right of use assets
+(c) Capital work-in-progress
+(d) Goodwill
+(e) Other Intangible assets
+(f) Financial Assets
+i) Investments
+ii) Other financial assets
+(g) Income tax assets (net)
+(h) Deferred tax assets (net)
+(i) Other non-current assets
+Total - Non-current assets
+
+1,242
+2,331
+8
+7,316
+1,475
+
+1,251
+2,559
+12
+7,011
+1,718
+
+0
+251
+498
+535
+48
+13,704
+
+1,605
+257
+757
+539
+68
+15,777
+
+Current Assets
+(a) Financial Assets
+i) Investments
+ii) Trade receivables
+iii) Cash and cash equivalents
+iv) Bank balances other than in (iii) above
+v) Other financial assets
+(b) Other current assets
+Total - Current assets
+
+5,553
+7,202
+4,696
+2,937
+2,889
+2,013
+25,290
+
+1,636
+7,967
+5,054
+3,505
+2,631
+1,825
+22,618
+
+Total - Assets
+
+38,994
+
+38,395
+
+
+As at
+September 30,
+2022
+Unaudited
+
+Particulars
+
+As at March
+31, 2022
+Audited
+
+Equity And Liabilities
+Equity
+(a) Equity Share Capital
+(b) Other Equity
+i. Reserves and surplus
+ii. Other components of equity
+Equity Attributable to Owners of the Company
+Non controlling interests (refer note 6)
+Total - Equity
+Liabilities
+Non-Current Liabilities
+(a) Financial Liabilities
+i) Borrowings
+ii) Lease liabilities
+iii) Other financial liabilities
+(b) Provisions
+(c) Employee benefit obligations
+(d) Other non-current liabilities
+Total - Non-Current Liabilities
+Current Liabilities
+(a) Financial Liabilities
+i) Borrowings
+ii) Lease liabilities
+iii) Trade payables
+iv) Other financial liabilities
+(b) Employee benefit obligations
+(c) Other current liabilities
+(d) Income tax liabilities (net)
+Total - Current Liabilities
+Total - Equity And Liabilities
+
+453
+
+452
+
+26,779
+409
+27,641
+27,641
+
+26,140
+277
+26,869
+26,869
+
+2,133
+296
+40
+554
+3,023
+
+2,348
+318
+37
+558
+3,261
+
+999
+3,041
+1,497
+444
+1,940
+409
+8,330
+38,994
+
+1,005
+3,164
+2,176
+395
+1,211
+314
+8,265
+38,395
+
+Segment reporting for the Quarter and half year ended 30 September, 2022
+30-Sep-2022
+Unaudited
+
+Quarter Ended
+30-Jun-2022
+Unaudited
+
+30-Sep-2021
+Unaudited
+
+Segment Revenue
+Digital and Application Services
+Digital Foundation Services
+
+9,885
+2,461
+
+9,889
+2,145
+
+8,907
+1,599
+
+19,774
+4,606
+
+16,908
+2,966
+
+35,415
+7,023
+
+Revenue From Operations
+
+12,346
+
+12,034
+
+10,506
+
+24,380
+
+19,874
+
+42,438
+
+Segment Results
+Digital and Application Services
+Digital Foundation Services
+
+1,103
+397
+
+1,237
+182
+
+1,487
+239
+
+2,340
+579
+
+3,013
+411
+
+5,773
+1,083
+
+Segment results
+
+Half Year Ended
+30-Sep-2022
+30-Sep-2021
+Unaudited
+Unaudited
+
+Year Ended
+31-Mar-2022
+Audited
+
+Segment Results
+
+1,500
+
+1,419
+
+1,726
+
+2,919
+
+3,424
+
+6,856
+
+Less: Finance costs
+
+75
+
+64
+
+87
+
+139
+
+176
+
+353
+
+Less: Unallocable expenditure net of unallocable income
+
+655
+
+335
+
+353
+
+989
+
+567
+
+762
+
+Profit before tax
+
+771
+
+1,020
+
+1,286
+
+1,791
+
+2,681
+
+5,741
+
+30-Sep-2022
+
+30-Jun-2022
+
+30-Sep-2021
+
+31-Mar-2022
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Audited
+
+Segment Assets & Liabilities
+1
+
+Segment Assets
+Trade Receivables
+Digital and Application Services
+Digital Foundation Services
+
+2
+
+Total Trade Receivables
+
+5,549
+1,653
+7,202
+
+5,858
+1,830
+7,688
+
+6,317
+859
+7,176
+
+6,262
+1,705
+7,967
+
+Unbilled Revenue
+Digital and Application Services
+Digital Foundation Services
+Total Unbilled Revenue
+
+3,200
+468
+3,668
+
+2,901
+349
+3,250
+
+2,113
+420
+2,533
+
+2,628
+627
+3,255
+
+Goodwill
+Digital and Application Services
+Digital Foundation Services
+Total Goodwill
+
+5,786
+1,530
+7,316
+
+5,710
+1,486
+7,196
+
+5,512
+1,397
+6,909
+
+5,586
+1,425
+7,011
+
+Unallocable Assets
+
+20,808
+
+21,366
+
+20,372
+
+20,162
+
+TOTAL ASSETS
+
+38,994
+
+39,500
+
+36,990
+
+38,395
+
+407
+141
+548
+
+171
+222
+393
+
+462
+116
+578
+
+303
+157
+460
+
+Segment Liabilities
+Unearned Revenue
+Digital and Application Services
+Digital Foundation Services
+Total Unearned Revenue
+Unallocable Liabilities
+
+10,805
+
+11,256
+
+11,162
+
+11,066
+
+TOTAL LIABILITIES
+
+11,353
+
+11,649
+
+11,740
+
+11,526
+
+
+Notes :
+1 These unaudited results have been prepared in accordance with the recognition and measurement principles laid down in the Indian Accounting Standard 34 “Interim
+
+Financial Reporting ”(“IndAS 34”), prescribed under Section 133 of the Companies Act, 2013 read with relevant rules issued there under as amended from time to time.
+The above financial results were reviewed and recommended by the Audit Committee and taken on record by the Board of Directors at their meeting held on 20
+October 2022.
+2 Consolidated Statement of Cash flows is attached as Annexure I.
+3 Results of Zensar Technologies Limited on a standalone basis are hosted on its website www.zensar.com.
+Standalone Financial Information
+Quarter Ended
+Particulars
+
+Revenue from operations
+Profit before tax
+Net profit for the period
+
+Half Year Ended
+
+Year Ended
+
+30-Sep-2022
+
+30-Jun-2022
+
+30-Sep-2021
+
+30-Sep-2022
+
+30-Sep-2021
+
+31-Mar-2022
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Audited
+
+4,614
+637
+428
+
+4,354
+763
+549
+
+4,018
+886
+684
+
+8,968
+1,400
+977
+
+7,720
+1,871
+1,444
+
+16,289
+4,306
+3,211
+
+4 In July 2021, Company acquired 100% equity stake in M3Bi India for a total consideration of INR 178 Mn.
+
+In July 2021, Zensar Technologies Inc (wholly owned subsidiary of the Company) acquired 100% of voting interest in M3Bi LLC for an upfront consideration of USD
+21.60 Mn and performance based deferred earnouts upto USD 7 Mn over next 36 months. The excess of the purchase consideration paid over the fair value of assets
+including intangible assets acquired has been attributed to goodwill.
+During the previous quarter ended 30 June 2022, provisional purchase price allocation was finalized and accounting was done as prescribed by IND AS 103 “Business
+combinations”.
+5 The Group reversed contingent consideration during the quarter ended 30 September 2021 and year ended 31 March 2022 amounting to INR 32 Mn [USD 0.43 Mn] and
+INR 195 Mn [USD 2.56 Mn] respectively payable on business combinations consummated in prior years based on Company’s assessment that these are no longer
+payable.
+6 (a) During the quarter and year ended March 31, 2022, Zensar (South Africa) Proprietary Limited (ZSAPTY) bought back the entire shareholding of 250,001 shares held
+
+by Clusten 16 Proprietary Limited (Clusten) (including their associated parties), through execution of relevant agreements. The difference between the buyback
+consideration paid and the amount of non-controlling interest recognized till the date of buyback amounting to Rs. 144 Mn had been adjusted against reserves in the
+consolidated financial results for the quarter and year ended March 31, 2022.
+(b) The Share Subscription and Shareholders’ Agreement between Zensar (Africa) Holdings Proprietary Limited (ZAHL), ZSAPTY and Clusten came to an end. As part of
+this Shareholders’ Agreement ZAHL had entered into a call/put option to buy back the aforesaid shares at fair value as at the date of exercise of the call/put option.
+During the quarter and year ended 31 March 2022, since the aforesaid Share Subscription and Shareholders’ Agreement came to an end and the call/put option was no
+longer exercisable, the Group reversed liability amounting to INR 239 Mn accrued through statement of profit and loss over previous periods for the call/put option
+which is included in the other income for the quarter and year ended March 31, 2022
+7 During the quarter and year ended 31 March 2022, Zensar (South Africa) Proprietary Limited (ZSAPTY) issued 250,001 shares to Riverbend Trade & Invest 58
+Proprietary Limited (Riverbend) by way of entering into Subscription and Shareholders’ Agreement between ZSAPTY, Riverbend, Cloudberry Fund Manager Proprietary
+Limited (Cloudberry), Kapela Fund 2 and Zensar (Africa) Holdings Proprietary Limited (ZAHL). As part of the aforesaid Shareholders’ Agreement, ZSAPTY and Riverbend
+have entered into a call/put option (exercisable after 7 years from the effective date of the aforesaid Shareholders’ Agreement) which gives ZSAPTY the right to buy
+back and Riverbend to enforce a buyback, of the aforesaid shares at fair market value as at the date of exercise of the call/put option respectively. The fair value loss of
+INR 110 Mn for these call/put options for the quarter and year ended March 31, 2022 has been included in other income in the consolidated financial results.
+For and on behalf of the Board
+
+Mumbai
+Date: 20 October 2022
+
+Ajay Singh Bhutoria
+CEO and Managing Director
+DIN:09013862
+
+
+Annexure I
+Zensar Technologies Limited
+Consolidated Statement of Cash Flows
+
+Particulars
+Cash flow from operating activities
+Profit before taxation
+Adjustments for:
+Depreciation, amortisation and impairment expense
+Employee share based payment expense
+Profit on sale of investments (mutual funds)
+Changes in fair value of financial assets/liabilities measured at fair value through profit and loss
+(Profit)/Loss on disposal of business/subsidiary
+Interest income
+Interest expense
+(Profit) / loss on sale of property, plant and equipment and intangible assets (net)
+Provision for doubtful debts and advances (net)
+Bad debts written off
+Provision no longer required and credit balances written back
+Unrealised exchange (gain) / loss (net)
+Operating profit before working capital changes
+Change in assets and liabilities
+(Increase)/decrease in trade receivables and Unbilled revenues
+(Increase)/ decrease in other assets
+Increase/ (decrease) in trade payables, other liabilities and provisions
+Increase/ (decrease) in employee benefit obligations
+Cash generated from operations
+Income taxes paid (net of refunds)
+Net cash inflow from operating activities
+Cash flow from investing activities
+Purchases of Property, plant and equipment and intangible assets
+Payment of contingent consideration (earnouts)
+Payment for business acquisition
+Sale of Business/subsidiaries
+Disposal of investments
+Sale of Property, plant and equipment and intangible assets
+Fixed Deposits placed
+Fixed Deposits redeemed
+Purchase of investments (Mutual Funds)
+Purchase of investments (Non Convertible Debentures)
+Sale of investments (Mutual Funds)
+Sale of investments (Non Convertible Debentures)
+Interest income received
+Net cash used in investing activities
+Cash flow from financing activities
+Proceeds from issue of equity shares
+Dividend on equity shares and tax thereon
+Amount Deposited for Dividend Payment
+Interest paid
+Payment of lease liabilities
+Proceeds from long-term borrowings
+Repayment of long-term borrowings
+Proceeds from short-term borrowings
+Repayment of short-term borrowings
+Net cash used in financing activities
+Effect of exchange differences on translation of cash and cash equivalents
+Net increase/(decrease) in cash and cash equivalents
+Cash and cash equivalents at the beginning
+Addition in cash and cash equivalents on account of acquisition
+Cash and cash equivalents at the end
+
+Half Year Ended
+Year Ended
+30-Sep-2022 30-Sep-2021 31-Mar-2022
+Unaudited
+Unaudited
+Audited
+1,791
+
+2,681
+
+5,741
+
+982
+105
+(41)
+16
+(150)
+128
+(20)
+51
+0
+(3)
+(412)
+656
+2,447
+
+893
+37
+(38)
+(71)
+(105)
+167
+1
+(34)
+36
+(42)
+(48)
+796
+3,477
+
+1,848
+160
+(68)
+(5)
+(235)
+334
+1
+(105)
+74
+(476)
+22
+1,550
+7,291
+
+285
+229
+153
+29
+3,143
+(106)
+3,037
+
+(1,202)
+213
+1
+25
+2,514
+(602)
+1,912
+
+(2,597)
+102
+94
+(16)
+4,874
+(1,517)
+3,357
+
+(425)
+(230)
+14
+27
+(1,364)
+1,934
+(9,382)
+(1,144)
+8,221
+60
+122
+(2,167)
+
+(306)
+(1,828)
+21
+0
+(2,254)
+2,331
+(8,913)
+(272)
+10,097
+414
+96
+(614)
+
+(568)
+(143)
+(1,773)
+24
+0
+(3,545)
+3,512
+(15,450)
+(272)
+17,317
+519
+201
+(178)
+
+4
+(792)
+(21)
+(435)
+(1,244)
+16
+(358)
+5,054
+4,696
+
+18
+(541)
+(4)
+(418)
+(945)
+8
+361
+3,492
+195
+4,048
+
+32
+(881)
+(6)
+(971)
+(1,826)
+14
+1,367
+3,492
+195
+5,054
+
+

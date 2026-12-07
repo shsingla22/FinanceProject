@@ -1,0 +1,698 @@
+Registered Office:
+
+routemobile
+
+Route Mobile Limited
+4•h Dimension, 3'' f loor, MiI
+Mumbai - 400 064, India
++91 22 4033 7676/ 77-99 I
+info@routemobile.com I ,
+CIN No: U72900M H2004P
+
+commun ication simplified
+
+Ref No: RML/2021-22/148
+Date: October 20, 2021
+To,
+BSE Limited
+Scrip Code: 543228
+
+National Stock Exchange of India Limited
+NSE Symbol: ROUTE
+
+Dear Sir/Madam,
+Sub: Clarification with respect to Intimation filed by the Company on October 18, 2021, pursuant to
+Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+With reference to the “Outcome of Board Meeting” of the Company submitted to the stock exchanges on October
+18, 2021 (Ref: RML/2021-22/142), please note that on account of an inadvertent typographical error the
+following part of the ‘Investor Presentation’ shall by this erratum, be amended, corrected and substituted to
+read as mentioned herein instead of as earlier submitted:
+(a) On slide 21 of the Q2 FY2022 & H1 FY2022 update presentation Total Billable Transaction in H1 FY2022
+reported as “16 billion” be replaced with and read as “18 billion” Total Billable Transaction in H1 FY2022.
+(b) On slide 21 of the Q2 FY2022 & H1 FY2022 update presentation Revenue per transaction in H1 FY2022
+reported as “INR 0.509” be replaced with and read as “INR 0.459” Revenue per transaction in H1 FY2022.
+(c) On slide 21 of the Q2 FY2022 & H1 FY2022 update presentation, added a footnote “(2) Total Billable
+Transaction in H1 FY2022 includes 1.75bn email transactions processed by SendClean, which
+resulted in decreased revenue per transaction in H1 FY2022”
+(d) On slide 22 of the Q2 FY2022 & H1 FY2022 update presentation EBITDA per transaction in H1 FY2022
+reported as “INR 0.069” be replaced with and read as “INR 0.063” EBITDA per transaction in H1 FY2022.
+(e) On slide 22 of the Q2 FY2022 & H1 FY2022 update presentation, added a footnote “(2) Total Billable
+Transaction in H1 FY2022 includes 1.75bn email transactions processed by SendClean, which
+resulted in decreased EBITDA per transaction in H1 FY2022”.
+All other information as stated in the Investor Presentation dated October 18, 2021 will remain unchanged.
+The earnings call transcript, for the earnings call hosted on October 18, 2021 at 18:00 India Standard Time,
+should be read in conjunction with the changes notified above and the same will be uploaded in due course.
+The revised copy of the Investor Presentation is also available on the website of the company viz.,
+www.routemobile.com.
+
+
+Registered Office:
+Route Mobile Limited
+4" Dimension, 3'' floor, Mi ,
+Mumbai - 400 064, India
++91 22 4033 7676/77-99 I
+info@routemobile.com I ,
+CIN No: U72900MH2004P
+
+Kindly take the above on your records and oblige.
+Thanking you,
+Yours truly,
+For Route Mobile Limited
+signed by
+RATHIN Digitally
+RATHINDRA DAS
+2021.10.20
+DRA DAS Date:
+19:58:53 +05'30'
+
+_________________________________
+Rathindra Das
+Head Legal, Company Secretary & Compliance Officer
+Encl: as above
+
+
+Route Mobile Limited
+- Q2 FY2022 & H1 FY2022 update
+October 18, 2021
+1
+
+
+Safe Harbor (Page 1 of 2)
+
+l'!!!t.. routemobile
+
+V"
+
+comm lcatlon sfmp if,ed
+
+This presentation has been prepared for general information purposes in respect of Route Mobile Limited (“Company”) together with its subsidiaries, associates and joint ventures, as applicable (together, with the
+Company, the “Group”) only, without regard to any specific objectives, suitability, financial situations and needs of any particular person and does not constitute any recommendation or form part of any offer or invitation,
+directly or indirectly, in any manner, or inducement to sell or issue, or any solicitation of any offer to purchase or subscribe for, any securities of the Company in any jurisdiction, nor shall it or any part of it or the fact of its
+distribution form the basis of, or be relied on in connection with, any contract or commitment therefor. This presentation does not solicit any action based on the material contained herein. Nothing in this presentation is
+intended by the Group to be construed as legal, accounting or tax advice.
+This presentation has not been approved and will not or may not be reviewed or approved by any statutory or regulatory authority in India or by any Stock Exchange in India.
+This presentation contains certain forward-looking statements relating to the business, financial performance, strategy and results of the Group and/ or the industry in which it operates. Forward-looking statements are
+statements concerning future circumstances and results, and any other statements that are not historical facts, sometimes identified by the words including, without limitation “believes”, “expects”, “predicts”, “intends”,
+“projects”, “plans”, “estimates”, “aims”, “foresees”, “anticipates”, “targets”, and similar expressions. The forward-looking statements, including those cited from third party sources, contained in this presentation are based on
+numerous assumptions and are uncertain and subject to risks. A multitude of factors including, but not limited to, changes in demand, competition and technology, can cause actual events, performance or results to
+differ significantly from any anticipated development. Neither the Group nor its affiliates or advisors or representatives nor any of its or their parent or subsidiary undertakings or any such person's officers or employees
+guarantees that the assumptions underlying such forward-looking statements are free from errors nor does either accept any responsibility for the future accuracy of the forward-looking statements contained in this
+presentation or the actual occurrence of the forecasted developments. Forward-looking statements speak only as of the date of this presentation and are not guarantees of future performance. As a result, the Group
+expressly disclaims any obligation or undertaking to release any update or revisions to any forward-looking statements in this presentation as a result of any change in expectations or any change in events, conditions,
+assumptions or circumstances on which these forward looking statements are based. Given these uncertainties and other factors, viewers of this presentation are cautioned not to place undue reliance on these forwardlooking statements. Certain numbers in these presentations and materials have been subject to routine rounding off and accordingly figures shown as total in tables and diagrams may not be an arithmetic aggregation
+of the figures that precede them.
+The information contained in these presentations and materials are only current as of the dates specified herein and have not been independently verified. None of the Group, its directors, promoter or affiliates, nor any of
+its or their respective employees, advisers or representatives or any other person accepts any responsibility or liability whatsoever, whether arising in tort, contract or otherwise, for any errors, omissions or inaccuracies in
+such information or opinions or for any loss, cost or damage suffered or incurred howsoever arising, directly or indirectly, from any use of this presentation or its contents or otherwise in connection with this presentation,
+and makes no representation or warranty, express or implied, for the contents of this presentation including its accuracy, fairness, completeness or verification or for any other statement made or purported to be made
+by any of them, or on behalf of them, and nothing in this presentation or at this presentation shall be relied upon as a promise or representation in this respect, whether as to the past or the future. Past performance is
+not a guide for future performance. The information contained in this presentation is current, and if not stated otherwise, made as of the date of this presentation. The Group undertakes no obligation to update or revise
+any information in this presentation as a result of new information, future events or otherwise. Any person/ party intending to provide finance/ invest in the shares/ businesses of the Group shall do so after seeking their
+own professional advice and after carrying out their own due diligence procedure to ensure that they are making an informed decision.
+This presentation includes certain industry data and projections that have been obtained from industry publications and surveys. Industry publications and surveys and forecasts generally state that the information
+contained therein has been obtained from sources believed to be reliable, but there is no assurance that the information is accurate or complete. Neither the Company nor any of its advisors or representatives have
+independently verified any of the data from third-party sources or ascertained the underlying economic assumptions relied upon therein. All industry data and projections contained in this presentation are based on
+data obtained from the sources cited and involve significant elements of subjective judgment and analysis, which may or may not be correct. For the reasons mentioned above, you should not rely in any way on any of
+the projections contained in this presentation for any purpose.
+
+Route Mobile Limited
+
+2
+
+
+Safe Harbor (Page 2 of 2)
+
+l'!!!t.. routemobile
+
+V"
+
+comm lcatlon sfmp if,ed
+
+This presentation is not a prospectus, a statement in lieu of a prospectus, an offering circular, an advertisement or an offer document under the Companies Act, 2013, as amended, the Securities and Exchange Board of
+India (Issue of Capital and Disclosure Requirements) Regulations, 2018, as amended, or any other applicable law in India.
+This presentation is strictly confidential and may not be copied or disseminated, reproduced, re-circulated, re-distributed, published or advertised in any media, website or otherwise, in whole or in part, and in any
+manner or for any purpose. Any unauthorized use, disclosure or public dissemination of information contained herein is prohibited. No person is authorized to give any information or to make any representation not
+contained in or inconsistent with this presentation and if given or made, such information or representation must not be relied upon as having been authorized by any person. Failure to comply with this restriction may
+constitute a violation of the applicable securities laws. Neither this document nor any part or copy of it may be distributed, directly or indirectly, in the United States. The distribution of this document in certain
+jurisdictions may be restricted by law and persons in to whose possession this presentation comes should inform themselves about and observe any such restrictions. Accordingly, any persons in possession of the
+aforesaid should inform themselves about and observe any such restrictions. By reviewing this presentation, you agree to be bound by the foregoing limitations. You further represent and agree that you are located
+outside the United States and you are permitted under the laws of your jurisdiction to receive this presentation. You may not repackage or sell the presentation. Information contained in a presentation hosted or
+promoted by the Group is provided “as is” without warranty of any kind, either expressed or implied, including any warranty of fitness for a particular purpose.
+This presentation is not an offer to sell or a solicitation of any offer to buy the securities of the Company in the United States or in any other jurisdiction where such offer or sale would be unlawful. Securities may not be
+offered, sold, resold, pledged, delivered, distributed or transferred, directly or indirectly, in to or within the United States absent registration under the United States Securities Act of 1933, as amended (the “Securities Act”),
+except pursuant to an exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and in compliance with any applicable securities laws of any state or other jurisdiction of the
+United States. The Company’s securities have not been and will not be registered under the Securities Act.
+The distribution of these materials in certain jurisdictions may be restricted by law and persons into whose possession these materials comes should inform themselves about and observe any such restrictions.
+By accessing this presentation, you accept this disclaimer and any claims arising out of or in connection with this presentation shall be governed by the laws of India and only the courts in the concerned state in India
+and no other courts shall have jurisdiction over the same.
+
+Route Mobile Limited
+
+3
+
+
+Route Mobile - Industry Leading Global CPaaS Platform
+RML offers a scalable and flexible
+
+By 2026, value of the global CPaaS market will
+exceed $34.2bn, rising from $8.7bn in 2021 (1)
+
+Omnichannel CPaaS platform to
+
+enterprises across industry verticals globally
+
+265+ direct MNO connects, overall
+
+₹15,605mn LTM Sep 2021(2) Revenue
+29% Revenue CAGR FY2019 - FY2021
+
+Global footprint across 16+ locations,
+serving customers in Africa, Asia Pacific,
+Europe, Middle East and North America
+
+₹2,068mn LTM Sep 2021 EBITDA
+42% EBITDA CAGR FY2019 - FY2021
+
+access to 900+ MNOs (Super Network)
+
+2,000+ active billable clients. Serving 9 out of
+top 20 most valuable global Tech brands (2)
+
+118% Net revenue retention in H1 FY2022
+
+₹4,004mn Net cash and cash eqv. as on Sep 30, 2021
+
+SaaS solutions for MNOs – Full stack
+
+of telecom grade A2P solutions for MNOs
+Infrastructure comprising 10 data
+centers and 6 SMSCs globally
+
+400+ employees spread across 4 continents
+c. 19% attrition rate in H1 FY2022
+
+(1) Juniper - CPaaS Future Market Outlook, 2021 | (2) LTM Sep 2021 refers to 12 months period from Oct 1, 2020 to Sep 30, 2021
+(2) Source: https://www.visualcapitalist.com/the-worlds-tech-giants-ranked/ (2020)
+Route Mobile Limited
+
+4
+
+
+Systematic roadmap to create sustained growth
+momentum
+Won 2 Golds in Juniper
+Research Award for
+CPaaS Provider of the Year &
+Best SMS Firewall
+
+Entered lucrative
+North American
+market
+Successfully listed on
+Indian Stock
+Exchanges
+
+Stage 1
+Bootstrapped
+Profitable since first year of
+operations
+Started as an
+aggregator of
+traffic to gain
+MNO access
+
+Successful transition
+from an aggregator
+model to a direct
+enterprise model
+
+On boarded marquee
+clients across
+industry verticals
+including new age
+tech, banking &
+financial services and
+travel and transport,
+amongst others
+
+Opened offices in Europe,
+Middle East, Africa and
+South-East Asia Ramped up
+sales team in global markets
+
+Boot strapped
+the company
+with
+c.US$2,000
+
+Developed
+Next Gen
+services like
+RBM and OTT
+messaging (1)
+Became hubbing
+partners with top
+telecom operators
+globally
+Full messaging
+technology stack
+through TeleDNA
+acquisition
+
+Consummated
+acquisition of
+365squared, Cellent
+Technologies, Start
+Corp India and
+Call2Connect
+
+Stage 4
+Expanding Product and
+Geographical footprint
+
+Stage 3
+Stage 2
+
+Route Mobile Limited
+
+Product line expansion – Acquired business email
+technologies re-branded as SendClean
+Geographical expansion - Signed SPA to acquire
+Masivian (LatAm) and InterTeleco (Kuwait)
+
+Onboarded several
+blue chip customers
+including Global
+Fortune enterprises
+
+Hosted SMSCs
+in India and UK
+
+Started operations in
+India to cater to the
+global market
+
+RAPID - A global developer API
+initiative - launched in Q2 FY2022
+
+Transition to an Enterprise Business,
+Global Expansion with differentiated
+acquisitions
+
+Omni-channel Stack
+Marquee Clients
+Blockbuster IPO Sep’20
+(1) RBM – Rich Communication Services for Business Messaging; OTT – Over-the-top
+
+5
+
+
+Comprehensive Enterprise Communication
+Identity & verification
+
+Marketing research & data capture
+
+Payments & collections
+Redu
+ce
+Churn
+
+ter
+Bet sion
+ver
+Con
+
+Event-driven marketing
+
+Business process management
+2 Way
+Messaging
+
+Campaigns
+
+Route
+OTP
+
+A2P
+Call
+Patching
+
+Route
+Connector
+Mail2SMS
+
+IVR
+
+Internal communication
+
+Number
+Lookup
+
+Lead conversion
+Missed
+Call
+
+RCS
+
+Click2Call
+
+CPaaS
+
+OBD
+
+Viber
+
+Promotions
+Route
+Mailer
+
+ad on
+Le rati
+ne
+Ge
+
+Customer loyalty
+
+Alert
+
+WBS
+
+Qu
+Req ery
+Com uest
+plain
+t
+
+GBM
+
+Verified
+Calls
+
+Notification
+
+Acculync
+
+Verified
+Messages
+
+Truecaller
+
+&U
+ell
+ps
+
+Cu
+s
+Lo tom
+ya e
+lty r
+
+MIDaaS
+
+s
+os
+Cr
+
+Brandi5
+
+Customer support
+
+Messaging
+
+Field service & conversation
+
+Enhanced Business Messaging
+Identity & Verification
+
+IVR & bots
+
+Emergency communications & alerts
+
+Email
+Voice
+
+Customer notifications & reminders
+Route Mobile Limited
+
+Contact center
+
+6
+
+
+Global Diaspora - Footprint & Super Network
+Americas
+Direct MNO
+
+Employees
+
+Revenue for Top 50 countries by termination
+
+Europe
+
+49
+
+Direct MNO
+
+4
+
+Employees
+
+3%
+
+103
+10
+
+4%
+
+APAC
+Direct MNO
+
+34
+
+Employees
+
+7
+
+9%
+H1
+FY2022
+
+14%
+
+47%
+
+22%
+Middle East
+Direct MNO
+
+11
+
+Employees
+
+8
+
+India
+
+Asia e xcl.India
+
+Africa
+
+ME
+
+Europe
+
+Ame ricas
+
+India
+
+Africa
+Direct MNO
+
+62
+
+Employees
+
+4
+
+Direct MNO
+
+7
+
+Employees
+
+384
+8%
+10%
+H1
+FY2022
+
+Firewall locations - 7 existing + 2 upcoming
+
+●
+
+400+ Global Employees base
+
+10 virtualized Data Centers
+
+●
+
+265+ Super Network - Widespread global
+
+14 Hubs
+
+Revenue by customer (Top 150) HQ by continent
+
+distribution & reach
+
+45%
+
+37%
+
+Ame ricas
+
+Asia
+
+Europe
+
+Africa
+
+Data as on September 30, 2021
+
+Route Mobile Limited
+
+7
+
+
+Key Developments
+8
+
+
+Inorganic initiatives in line with our growth strategy
+Expansion of Geographical Footprint
+§ Signed definitive agreements, on Oct 9, 2021 to
+acquire 100% equity in Masivian S.A.S (“Masiv”)
+§ Masiv’s differentiated cloud communication
+platform offerings for enterprises create a
+springboard for growth in Latin America
+
+Product Portfolio Expansion
+Campaign
+Management
+
+Customer Data
+platform (CDP) Marketing
+Automation
+
+Email service
+provider
+
+Email Delivery
+Engine
+
+§ Total purchase consideration of US$47.5mn (to be
+paid out in four instalments) and earn-out of up to
+US$2.5mn
+§ Closing expected in Q3 FY2022, subject to
+completion of conditions precedents
+
+§ Signed definitive agreements, on Oct 12, 2021, to
+acquire 49% equity stake and 90% economic and
+beneficial interest in Interteleco
+§ The acquisition will further strengthen Route
+Mobile’s presence in Middle East, through
+expansion into a new region - Kuwait
+
+Route Mobile Limited
+
+§ Acquired email platform, team and associated business on a slump sale
+basis on Jul 5, 2021, and re-branded it as SendClean
+§ Email continues to be a critical channel of digital communication for
+enterprises
+
+§ Total purchase consideration of Kuwaiti Dinar
+652,500 (to be paid out in two tranches)
+
+§ SendClean creates cross-sell opportunity within Route Mobile’s existing
+blue-chip customer base
+
+§ Closing expected in Q3 FY2022 subject to
+completion of conditions precedents
+
+§ Total consideration of INR 300mn (to be paid out in two tranches)
+
+9
+
+
+Recognized as “Established Leader” by Industry
+Analysts
+
+Juniper report assigns highest ratings to Route
+Mobile on the following parameters:
+• Breadth of CPaaS technologies supported
+• Capabilities and sophistication of A2P services
+• Strength and depth of operator partnerships
+• Size of operations in the mobile communications sector
+• Market presence
+
+Source: Juniper CPaaS Market Report, 2021
+Route Mobile Limited
+
+10
+
+
+Rapid - A Global Developer API Initiative
+(launched in Q2 FY2022)
+
+Developers engaged
+
+7,275
+
+100+
+
+countries represented
+
+254+
+
+solutions created
+
+Route Mobile Limited
+
+11
+
+
+Other Updates
+ESOPs
+§ Nomination and Remuneration Committee of Route Mobile, on Oct 12, 2021 approved the grant of 736,500 stock options (convertible into 736,500 equity shares of INR
+10 each upon Exercise) to eligible employees in the Company (and its subsidiary(ies) under RML ESOP 2021. Details of RML ESOP 2021 have been intimated to the
+Indian Stock exchanges as per regulatory requirements and guidelines
+
+Strengthened Board of Directors
+§ The Company announced the appointment of Mr. Bhaskar Pramanik as an Additional and Independent Director on the Board of the Company on Aug 10, 2021
+§ Mr. Pramanik is a seasoned entrepreneur and a tech disruptor with a career spanning over 45 years. He has held key National and Global Leadership positions in
+leading Multinational Technology Companies, across India, Singapore, and the US. Mr. Pramanik was also on the Executive Committee of NASSCOM, the National
+Committee of CII and AMCHAM, and has been a former Board member of the State Bank of India, former Chairman of Microsoft India and Managing Director at
+Oracle Corporation and Sun Microsystems in India. He was also the Global VP for Commercial Systems at Sun Microsystems Inc., based out of Menlo Park, CA.
+§ Having led growth strategies, go-to-market execution, and driving remarkable results with his astute business sense for major global brands, Mr. Pramanik often
+shares his wealth of experience as a mentor to a number of professionals and colleagues, most of whom are now MDs and senior leaders at various companies in India
+including SAP, Google, Netaps, Red Hat, Nvidia, Cisco and Thermo Fisher.
+
+Infrastructure expansion for Call2Connect business
+§ Inaugurated a 1,000 seater BPO center at Virar, Mumbai, on Oct 15, 2021, to support growth of Call2Connect business operations
+
+GST related matter
+§ During the quarter ended Jun 30, 2021, the Department of Revenue of the Ministry of Finance, Government of India has requested Route Mobile to pay GST under
+reverse charge mechanism on the purchases of messages from its foreign vendors and sale to its overseas customers as per the provisions of IGST Act, 2017 of ₹330mn
+(excluding interest) for the period July 2017 to March 2019.
+§ In the assessment of the management, which is supported by legal opinion, the aforementioned services are not chargeable to GST and accordingly no provision for
+liability has been recognized in the consolidated financial results. However, out of abundant caution, Route Mobile decided to discharge its liability under GST on such
+import purchases under RCM and claim input tax credit. During the quarter ended Sep 30, 2021, Route Mobile has accordingly discharged GST dues to the extent of
+₹311mn for the year 2020-21 and also made part payment of ₹ 5mn on Oct 1, 2021 towards GST dues for the period July 2017 to March 2019.
+Route Mobile Limited
+
+12
+
+
+Financial Highlights
+13
+
+

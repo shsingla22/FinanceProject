@@ -1,0 +1,5271 @@
+{
+ "run_date": "2025-11-26",
+ "window": [
+  "2024-11-26",
+  "2025-11-26"
+ ],
+ "E1": {
+  "filings": 4308,
+  "by_status": {
+   "read": 3504,
+   "failed": 73,
+   "no-text": 730,
+   "skipped": 1
+  },
+  "read_pct": 81.3,
+  "by_category": {
+   "Acquisition": {
+    "read": 6
+   },
+   "Agreements": {
+    "read": 2
+   },
+   "Allotment of Securities": {
+    "read": 1
+   },
+   "Amalgamation/Merger": {
+    "read": 4
+   },
+   "Appointment": {
+    "read": 504,
+    "no-text": 2
+   },
+   "Cessation": {
+    "read": 123,
+    "failed": 1
+   },
+   "Change in Company Secretary/Compliance Officer": {
+    "read": 1
+   },
+   "Change in Director(s)": {
+    "read": 242
+   },
+   "Change in Management": {
+    "read": 635,
+    "no-text": 2
+   },
+   "Disclosure of material issue": {
+    "read": 5
+   },
+   "Disclosure under SEBI Takeover Regulations": {
+    "read": 691,
+    "no-text": 713
+   },
+   "General Updates": {
+    "read": 104,
+    "failed": 1,
+    "no-text": 1
+   },
+   "News Verification": {
+    "failed": 70
+   },
+   "Offer for sale": {
+    "read": 1
+   },
+   "Open Offer": {
+    "read": 3,
+    "no-text": 3
+   },
+   "Outcome of Board Meeting": {
+    "read": 587,
+    "no-text": 5,
+    "skipped": 1
+   },
+   "Press Release": {
+    "read": 35
+   },
+   "Public Announcement-Open Offer": {
+    "read": 22
+   },
+   "Resignation": {
+    "read": 187
+   },
+   "Resignation of Independent director": {
+    "read": 35
+   },
+   "Retirement": {
+    "read": 32
+   },
+   "Scheme of Arrangement": {
+    "read": 5
+   },
+   "Shareholders meeting": {
+    "read": 144,
+    "no-text": 1
+   },
+   "Updates": {
+    "read": 135,
+    "no-text": 3,
+    "failed": 1
+   }
+  },
+  "unread": []
+ },
+ "E2": {
+  "major_moves": 68,
+  "with_verdict": 68,
+  "no_verdict": [],
+  "by_verdict": {
+   "change_of_control": 11,
+   "promoter_exit": 13,
+   "new_co_promoter": 1,
+   "stake_change_no_control_change": 28,
+   "dilution_only": 13,
+   "none": 2
+  },
+  "read_as_none": [
+   "CHOLAFIN",
+   "WELCORP"
+  ],
+  "read_as_none_unreviewed": [],
+  "rows": [
+   {
+    "symbol": "INDIACEM",
+    "base": [
+     "2024-09-30",
+     28.42
+    ],
+    "latest": [
+     "2025-09-30",
+     75.6
+    ],
+    "change": 47.18,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "change_of_control",
+    "what": "UltraTech Cement, already a 22.77% shareholder, bought 32.72% from the N. Srinivasan promoter group and another shareholder on 24 December 2024 and became sole promoter. A 26% open offer took it to 81.49%. The Srinivasan promoters sold out and were reclassified.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EMBDL",
+    "base": [
+     "2024-09-30",
+     0.0
+    ],
+    "latest": [
+     "2025-09-30",
+     42.66
+    ],
+    "change": 42.66,
+    "crossed": [
+     "above 25%",
+     "from nil"
+    ],
+    "verdict": "change_of_control",
+    "what": "The company had no promoter. NAM Estates, an Embassy Group entity, merged into it under a scheme effective January 24, 2025. Jitendra Virwani, Aditya Virwani and Embassy Group entities were classified as promoters and promoter group, holding 42.66% by September 2025.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ORIENTCEM",
+    "base": [
+     "2024-09-30",
+     37.9
+    ],
+    "latest": [
+     "2025-09-30",
+     72.66
+    ],
+    "change": 34.76,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "change_of_control",
+    "what": "Ambuja Cements, an Adani Group company, bought the CK Birla promoter group's entire stake and shares from certain public shareholders on 22 April 2025, taking sole control. Its open offer for 26% then lifted its holding to 72.66%. The Birla promoters were reclassified as public.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "APTUS",
+    "base": [
+     "2024-09-30",
+     53.91
+    ],
+    "latest": [
+     "2025-09-30",
+     23.87
+    ],
+    "change": -30.04,
+    "crossed": [
+     "below 50%",
+     "below 25%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "WestBridge Crossover Fund, a promoter, sold 13.26% in June 2025 and its remaining 16.19% on the exchange on 4 September 2025, taking its holding to nil. Its group trusts also sold out. Reclassification to public is awaiting exchange and shareholder approval.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "base": [
+     "2024-09-30",
+     0.0
+    ],
+    "latest": [
+     "2025-09-30",
+     25.83
+    ],
+    "change": 25.83,
+    "crossed": [
+     "above 25%",
+     "from nil"
+    ],
+    "verdict": "change_of_control",
+    "what": "Religare had no identifiable promoter. Four Burman Group companies, already public shareholders with about 21%, completed their open offer in February 2025, took their holding to 25.16% and were reclassified as promoters. The company called this a change of control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAZARA",
+    "base": [
+     "2024-09-30",
+     10.05
+    ],
+    "latest": [
+     "2025-09-30",
+     35.46
+    ],
+    "change": 25.41,
+    "crossed": [
+     "above 25%"
+    ],
+    "verdict": "new_co_promoter",
+    "what": "Axana Estates LLP subscribed to a 5.40% preferential issue at \u20b9990, which triggered a 26% open offer with Plutus Wealth Management LLP. After the offer the acquirers were classified as promoters beside the Mittersain family. Promoter holding rose from 8.31% to 35.46%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EPL",
+    "base": [
+     "2024-09-30",
+     51.47
+    ],
+    "latest": [
+     "2025-09-30",
+     26.4
+    ],
+    "change": -25.07,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Blackstone's vehicle Epsilon BidCo sold 24.9% of EPL to Indorama Netherlands B V (Indorama Ventures) under a share purchase agreement. Blackstone remains the promoter with 26.4%. Indorama is a strategic investor with one board seat and is not a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CLEAN",
+    "base": [
+     "2024-09-30",
+     74.97
+    ],
+    "latest": [
+     "2025-09-30",
+     50.97
+    ],
+    "change": -24.0,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "A faction of the Boob family, six promoters, sold 24.0% of the capital in August 2025. Promoter holding fell from 74.97% to 50.97%. The sellers remain promoters with smaller stakes. A further 8.11% gift inside the promoter group was proposed in November 2025.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWL",
+    "base": [
+     "2024-09-30",
+     87.87
+    ],
+    "latest": [
+     "2025-09-30",
+     63.94
+    ],
+    "change": -23.93,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "The Adani Group sold its entire 43.94% stake in stages during 2025. The last 20% went in November: 13% to co-promoter Lence (Wilmar) off-market and 7% in a bulk deal. The shareholders' agreement was terminated, and Wilmar now has sole control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AAVAS",
+    "base": [
+     "2024-09-30",
+     26.47
+    ],
+    "latest": [
+     "2025-09-30",
+     48.96
+    ],
+    "change": 22.49,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "CVC Capital Partners, through Aquilo House Pte. Ltd., took 22.50% in an open offer and then bought the 26.47% held by promoters Kedaara Capital and Partners Group. On 30 June 2025 it became sole promoter with 48.96%, and the sellers were reclassified as public.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUDARSCHEM",
+    "base": [
+     "2024-09-30",
+     30.55
+    ],
+    "latest": [
+     "2025-09-30",
+     8.19
+    ],
+    "change": -22.36,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Two of the three Rathi family branches left the promoter group. The Pradeep Rathi branch sold 3.0% on the market in November 2024. The Anuj Rathi and Pradeep Rathi groups were then reclassified as public. Only the Rajesh Rathi branch remains promoter, with 8.19%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VMM",
+    "base": [
+     "2024-12-16",
+     76.02
+    ],
+    "latest": [
+     "2025-09-30",
+     54.11
+    ],
+    "change": -21.91,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Samayat Services LLP sold 19.36% of the capital on 18 June 2025 and still holds a majority of about 54%. Earlier, the promoter selling shareholders sold 1,02,56,41,025 shares at \u20b978 in the December 2024 IPO offer for sale. No new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEMPRO",
+    "base": [
+     "2024-09-30",
+     46.64
+    ],
+    "latest": [
+     "2025-09-30",
+     67.46
+    ],
+    "change": 20.82,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "change_of_control",
+    "what": "Italian-Thai Development sold its entire 46.64% promoter stake to Renew Exim DMCC of the Adani Group under a share purchase agreement. Renew also acquired 20.83% in the mandatory open offer. Renew is now the sole promoter with 67.46%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAGILITY",
+    "base": [
+     "2024-11-11",
+     82.39
+    ],
+    "latest": [
+     "2025-09-30",
+     67.38
+    ],
+    "change": -15.01,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Sagility B.V. sold 15.02% of the capital on the open market around June 2025 and a further 16.42% around November 2025. Its holding fell from 82.39% to 50.95%. It remains the only promoter and still holds a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SMLMAH",
+    "base": [
+     "2024-09-30",
+     43.96
+    ],
+    "latest": [
+     "2025-09-30",
+     58.97
+    ],
+    "change": 15.01,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "change_of_control",
+    "what": "Mahindra & Mahindra bought Sumitomo Corporation's 43.96% promoter stake and Isuzu Motors' 15.00% public stake on 1 August 2025. It took sole control and became the promoter. Sumitomo ceased to be a promoter. A mandatory open offer followed.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDEA",
+    "base": [
+     "2024-09-30",
+     37.32
+    ],
+    "latest": [
+     "2025-09-30",
+     25.57
+    ],
+    "change": -11.75,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding rose from 37.32% to 38.8% in January 2025 through a preferential allotment to two promoter entities. It then fell to 25.57% by 8 April 2025, when the Government of India acquired 34.1% and reached 48.99% as a non-promoter holder.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJPROP",
+    "base": [
+     "2024-09-30",
+     58.48
+    ],
+    "latest": [
+     "2025-09-30",
+     47.05
+    ],
+    "change": -11.43,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "Promoter holding fell from 50.34% after the October 2024 reclassification to 46.48% by 3 December 2024 with no net promoter selling, which implies a share issue the documents do not describe. Godrej Industries bought 1.07% from fellow promoter Innovia Multiventures. The same promoters remain.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWFIS",
+    "base": [
+     "2024-09-30",
+     28.24
+    ],
+    "latest": [
+     "2025-09-30",
+     17.01
+    ],
+    "change": -11.23,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Peak XV Partners Investments V, a promoter, sold 7.62% in December 2024, leaving it with about 3.3%. It then asked to be reclassified as public. The board, both exchanges and shareholders approved, and promoter holding fell to 17.01% by September 2025.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LLOYDSENT",
+    "base": [
+     "2024-10-17",
+     73.91
+    ],
+    "latest": [
+     "2025-09-30",
+     62.72
+    ],
+    "change": -11.19,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 73.91% at 30 June 2025 to 62.72% in a shareholding pattern dated 10 September 2025. No filing explains it. The off-quarter pattern suggests new shares were issued, but this is an inference. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HOMEFIRST",
+    "base": [
+     "2024-09-30",
+     23.38
+    ],
+    "latest": [
+     "2025-09-30",
+     12.39
+    ],
+    "change": -10.99,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The two promoters sold part of their holdings on the open market in December 2024: True North Fund V LLP sold 5.39% and Aether (Mauritius) Ltd sold 3.6%. Both remain promoters. Promoter holding fell from 23.38% to 12.39% by September 2025.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SANOFICONR",
+    "base": [
+     "2024-10-10",
+     60.4
+    ],
+    "latest": [
+     "2025-09-30",
+     71.27
+    ],
+    "change": 10.87,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "Clayton, Dubilier & Rice (CD&R), through Opal Bidco SAS, bought Sanofi's global consumer healthcare arm Opella, which holds 60.40% of the company. CD&R took ultimate voting control on 30 April 2025. Opal Bidco then acquired 10.87% in the mandatory open offer.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AZAD",
+    "base": [
+     "2024-09-30",
+     65.9
+    ],
+    "latest": [
+     "2025-09-30",
+     55.42
+    ],
+    "change": -10.48,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Rakesh Chopdar sold 4.9% of the capital in the open market in June 2025 and still held 54.44% afterwards. Promoter-group holding fell from 65.9% to 55.42% over the window; the earlier fall to 60.32% by March 2025 is not explained. Control is unchanged.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KFINTECH",
+    "base": [
+     "2024-09-30",
+     33.04
+    ],
+    "latest": [
+     "2025-09-30",
+     22.89
+    ],
+    "change": -10.15,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter General Atlantic Singapore Fund Pte Ltd sold 10% of the capital in May 2025 and still holds 21.98% as promoter. Promoter-group holding fell from 32.91% to 22.9%. No new promoter arrived and nobody left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CGCL",
+    "base": [
+     "2024-09-30",
+     69.89
+    ],
+    "latest": [
+     "2025-09-30",
+     59.95
+    ],
+    "change": -9.94,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 69.87% to 59.95% between March and June 2025 although promoters sold no shares. This points to the company issuing new shares, though no filing states it. Nobody arrived as a promoter and nobody left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJCP",
+    "base": [
+     "2024-09-30",
+     63.0
+    ],
+    "latest": [
+     "2025-09-30",
+     53.06
+    ],
+    "change": -9.94,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "After the Godrej family settlement of 30 April 2024, the Jamshyd Godrej and Smita Godrej Crishna branch, including Godrej & Boyce, asked to be reclassified from promoter to public. Promoter holding fell from 63.0% to 53.04%. The Adi and Nadir Godrej branch remains promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PGEL",
+    "base": [
+     "2024-09-30",
+     53.42
+    ],
+    "latest": [
+     "2025-09-30",
+     43.6
+    ],
+    "change": -9.82,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The Gupta promoter family's holding fell from 53.42% to 49.37% after the December 2024 capital raise, then to 43.72% after the promoters sold shares in May 2025. A 0.32% gift passed to their children. The same family remains the promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PCJEWELLER",
+    "base": [
+     "2024-11-12",
+     47.39
+    ],
+    "latest": [
+     "2025-09-30",
+     37.6
+    ],
+    "change": -9.79,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 47.39% to 37.6% while no promoter sold any shares. Promoter entities New Track Garments and Balram Garg HUF took new shares in preferential allotments. The fall therefore reflects the company issuing shares; nobody arrived or left as promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOTHERSON",
+    "base": [
+     "2024-09-30",
+     58.13
+    ],
+    "latest": [
+     "2025-09-30",
+     48.58
+    ],
+    "change": -9.55,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Sumitomo Wiring Systems and its group entity H. K. Wiring Systems were reclassified from promoter and promoter group to public on 7 May 2025. They kept their 9.53% shareholding. The Sehgal family remains the promoter, with the promoter holding falling from 58.13% to 48.60%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PFOCUS",
+    "base": [
+     "2024-09-30",
+     69.87
+    ],
+    "latest": [
+     "2025-09-30",
+     60.8
+    ],
+    "change": -9.07,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Monsoon Studio Private Limited, a promoter-group entity, was reclassified to public after the exchanges gave no-objection on 2 September 2025. The Malhotra promoters remain in control. Their combined holding fell from 69.85% to 60.8% through ESOP allotments and a September 2025 preferential issue.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "STARCEMENT",
+    "base": [
+     "2024-09-30",
+     66.47
+    ],
+    "latest": [
+     "2025-09-30",
+     57.59
+    ],
+    "change": -8.88,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group led by Sajjan Bhajanka sold 9.06% of the capital on the open market, and bought 0.31%. UltraTech Cement acquired 8.42% on the open market as a non-promoter. Promoter holding fell from 66.47% to about 57.6%; the same promoters remain in control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TI",
+    "base": [
+     "2024-09-30",
+     40.14
+    ],
+    "latest": [
+     "2025-11-20",
+     31.5
+    ],
+    "change": -8.64,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The company issued 1.438 crore new shares on 29 September 2025 and 3.7715 crore more on 20 November 2025 when non-promoter warrant holders converted. All allottees were non-promoters, so the promoter holding fell from about 40% to 31.5%. Nobody arrived or left as promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "360ONE",
+    "base": [
+     "2024-10-29",
+     14.78
+    ],
+    "latest": [
+     "2025-09-30",
+     6.26
+    ],
+    "change": -8.52,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Promoters Nirmal Jain and Venkataraman Rajamani, with sixteen related promoter-group entities, were reclassified from promoter to public on 5 May 2025. Their shares simply moved to the public category. Karan Bhagat and Yatin Shah remain the promoters, with about 7% together.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GVT&D",
+    "base": [
+     "2024-09-30",
+     59.38
+    ],
+    "latest": [
+     "2025-09-30",
+     51.0
+    ],
+    "change": -8.38,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Grid Equipments Private Ltd sold 8.38% of the capital, disclosed on 2024-11-29. Promoter-group holding fell from 59.38% to 51.0% and stayed there through September 2025. The same promoter group still holds a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ONESOURCE",
+    "base": [
+     "2024-12-01",
+     37.77
+    ],
+    "latest": [
+     "2025-09-30",
+     29.77
+    ],
+    "change": -8.0,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Tenshi Pharmaceuticals sold 3.49% in the open market, disclosed on 4 February 2025, and held 34.28% afterwards. The promoter-group holding fell from 37.77% to 29.77% by September 2025. No promoter arrived or left, and no filing explains the later fall.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VOLTAMP",
+    "base": [
+     "2024-09-30",
+     38.0
+    ],
+    "latest": [
+     "2025-09-30",
+     30.0
+    ],
+    "change": -8.0,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The Patel promoter group sold about 8% of Voltamp on the open market. Taral K Patel sold his 0.2% in May 2025 and Kunjal L. Patel sold 7.79% in September 2025. Promoter holding fell from 38.0% to 30.0%, and nobody arrived as a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIGO",
+    "base": [
+     "2024-09-30",
+     49.29
+    ],
+    "latest": [
+     "2025-09-30",
+     41.58
+    ],
+    "change": -7.71,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoters Rakesh Gangwal and The Chinkerpoo Family Trust sold 7.68% of the capital in two tranches, in May and August 2025. Promoter-group holding fell from 49.27% to 41.58%. Both sellers still hold shares as promoters, and no new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GRAVITA",
+    "base": [
+     "2024-09-30",
+     63.37
+    ],
+    "latest": [
+     "2025-09-30",
+     55.88
+    ],
+    "change": -7.49,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Rajat Agrawal sold 3.39% of the capital in the open market, disclosed on 27 May 2025, and holds 32.38% after. Promoter-group holding fell from 59.27% to 55.88%. An earlier fall from 63.37% to 59.27% by 19 December 2024 is unexplained. The same promoters remain.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZFCVINDIA",
+    "base": [
+     "2024-09-30",
+     67.49
+    ],
+    "latest": [
+     "2025-09-30",
+     60.0
+    ],
+    "change": -7.49,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter, Wabco Asia Private Ltd, sold about 4.32% in the open market in November 2024 and a further 3.16% in June 2025. Its holding fell from 67.49% to 60.0%. It remains the only promoter and keeps majority control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HCG",
+    "base": [
+     "2024-09-30",
+     71.23
+    ],
+    "latest": [
+     "2025-09-30",
+     63.78
+    ],
+    "change": -7.45,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "CVC's vehicle Aceso sold its controlling stake in HCG to KKR's Hector Asia Holdings II at \u20b9445 a share. KKR took sole control on 30 May 2025 and made a 26% open offer. Aceso was reclassified as public and later exited fully. Founder Dr. Ajaikumar remains a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "COHANCE",
+    "base": [
+     "2024-09-30",
+     50.1
+    ],
+    "latest": [
+     "2025-09-30",
+     57.49
+    ],
+    "change": 7.39,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Jusmiral Holdings Limited sold 8.93% of the capital in the open market in September 2025 and still holds 57.49%. The promoter holding had earlier risen from 50.1% to 66.41% by 9 May 2025; the record does not state why.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TDPOWERSYS",
+    "base": [
+     "2024-09-30",
+     34.27
+    ],
+    "latest": [
+     "2025-09-30",
+     26.88
+    ],
+    "change": -7.39,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "In May 2025 three promoters sold about 6.3% of the capital on the open market, taking the promoter group from 33.22% to 26.88%. Earlier, about 1.05% left the promoter count when one unnamed promoter was declassified as non-promoter. The same promoters remain.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LLOYDSENGG",
+    "base": [
+     "2024-10-15",
+     56.38
+    ],
+    "latest": [
+     "2025-09-30",
+     49.26
+    ],
+    "change": -7.12,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 56.38% to 49.26%, mostly around the June 2025 rights issue, in which promoter Lloyds Enterprises Limited acquired 5.62%. Promoters sold only about 0.2%. Nobody arrived as a promoter and nobody left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DBL",
+    "base": [
+     "2024-09-30",
+     70.15
+    ],
+    "latest": [
+     "2025-09-30",
+     63.14
+    ],
+    "change": -7.01,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 70.15% to 63.14% in June 2025 because the company allotted 16,229,862 new equity shares to four non-promoter investors. Promoters neither sold nor bought shares, and nobody arrived or left as a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AETHER",
+    "base": [
+     "2024-09-30",
+     81.79
+    ],
+    "latest": [
+     "2025-09-30",
+     75.0
+    ],
+    "change": -6.79,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Purnima Ashwin Desai sold 6.77% of the capital in May 2025, taking the promoter group from 81.77% to 75.0%. The same promoters remain and still control the company. No new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANGELONE",
+    "base": [
+     "2024-09-30",
+     35.61
+    ],
+    "latest": [
+     "2025-09-30",
+     28.91
+    ],
+    "change": -6.7,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Nineteen members of the Thakkar promoter group, mainly nephews Lalit and Deepak Thakkar, were reclassified from promoter to public with exchange approval on 27 June 2025. Promoter holding fell from 35.55% to 28.97%. Nobody sold shares; Dinesh Thakkar and the continuing promoters remain.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DIACABS",
+    "base": [
+     "2024-09-30",
+     90.58
+    ],
+    "latest": [
+     "2025-09-30",
+     84.02
+    ],
+    "change": -6.56,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoters GSEC Ltd and Monarch Infraparks each sold 2.99% of the capital in June 2025, taking the promoter holding from 90.0% to 84.02%. The same promoters remain in control. The old Bhatnagar promoters were reclassified as public on 2024-11-07, before the window.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJAGRO",
+    "base": [
+     "2024-09-30",
+     74.03
+    ],
+    "latest": [
+     "2025-09-30",
+     67.53
+    ],
+    "change": -6.5,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Forty-six promoter-group members, namely Jamshyd Godrej and Smita Godrej Crishna family members, their trusts and related entities, together holding 6.47%, were reclassified from promoter group to public on 30 December 2024. Promoter holding fell from 74.03% to 67.56%. Nobody arrived and the remaining promoters continue.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SKYGOLD",
+    "base": [
+     "2024-10-17",
+     58.24
+    ],
+    "latest": [
+     "2025-09-30",
+     51.74
+    ],
+    "change": -6.5,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group's holding fell from 58.24% to 51.74%. Promoter Darshan Ramesh Chauhan disclosed an open-market sale of 4.97% in June 2025; management said the net sale across three promoters was 4.3% after taking warrants. The same promoters remain in control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUBLINGREA",
+    "base": [
+     "2024-09-30",
+     51.47
+    ],
+    "latest": [
+     "2025-09-30",
+     45.22
+    ],
+    "change": -6.25,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter entities of the Shyam Sunder Bhartia Family Trust group sold 6.25% of the capital, disclosed on 18 June 2025. The promoter-group holding fell from 51.47% to 45.22%. The same promoters remain; no new promoter arrived and none left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AVALON",
+    "base": [
+     "2024-09-30",
+     50.7
+    ],
+    "latest": [
+     "2025-09-30",
+     44.46
+    ],
+    "change": -6.24,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoters Bhaskar Srinivasan, BBS Family Trust and KBS Family Trust sold 5.71% of the capital in June 2025. Promoter-and-group holding fell from 50.57% to 44.6%, then 44.46%. The same promoters remain; no new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HFCL",
+    "base": [
+     "2024-09-30",
+     36.24
+    ],
+    "latest": [
+     "2025-09-30",
+     30.02
+    ],
+    "change": -6.22,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter entity MN Ventures Private Limited sold about 3.97% of HFCL in the open market in two tranches. Promoter-group holding fell from 35.89% to 30.02%. The same promoters remain and still control the company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BIOCON",
+    "base": [
+     "2024-09-30",
+     60.64
+    ],
+    "latest": [
+     "2025-09-30",
+     54.45
+    ],
+    "change": -6.19,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 60.64% to 54.45% in the shareholding pattern dated 2025-06-19. Reg 29 disclosures show the promoters sold and bought 0.0%, so the fall points to new shares being issued. No filing text explains it.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BLUEJET",
+    "base": [
+     "2024-09-30",
+     86.0
+    ],
+    "latest": [
+     "2025-09-30",
+     79.81
+    ],
+    "change": -6.19,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Akshay Bansarilal Arora sold 10,734,529 shares (6.19% of capital) through an exchange Offer for Sale on 10 and 11 September 2025 to meet the minimum public shareholding requirement. Promoter-group holding fell from 86.00% to 79.81%. The promoters are unchanged.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AIIL",
+    "base": [
+     "2024-09-30",
+     74.95
+    ],
+    "latest": [
+     "2025-09-30",
+     68.79
+    ],
+    "change": -6.16,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter entity Mentor Capital Limited sold about 6.15% of Authum on the open market in July and August 2025. Promoter-group holding fell from 74.95% to 68.79%. Mentor Capital remains a promoter with 3.49%, and the promoter group still holds a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AVL",
+    "base": [
+     "2024-11-05",
+     53.23
+    ],
+    "latest": [
+     "2025-09-30",
+     47.32
+    ],
+    "change": -5.91,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Yashovardhan Sinha sold 5.07% of the capital on the open market, disclosed on 11 September 2025, and holds 27.48% after. Promoter-group holding fell from 53.23% to 47.32%. The same promoters remain and no new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PARAS",
+    "base": [
+     "2024-09-30",
+     58.94
+    ],
+    "latest": [
+     "2025-09-30",
+     53.2
+    ],
+    "change": -5.74,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Five promoters sold a combined 3.85% of the capital on the open market, disclosed on 21 May 2025. Promoter-and-group holding fell from 58.94% in September 2024 to 53.2% in September 2025. The same promoters remain and still hold a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANANDRATHI",
+    "base": [
+     "2024-09-30",
+     47.99
+    ],
+    "latest": [
+     "2025-09-30",
+     42.72
+    ],
+    "change": -5.27,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Amit Rathi, a promoter-group member holding 4.58%, was reclassified as a public shareholder on 23 May 2025 after a family settlement with Anand Rathi. He kept his shares. The Anand Rathi promoter group remains, and its reported holding fell to 42.72%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MTARTECH",
+    "base": [
+     "2024-09-30",
+     36.42
+    ],
+    "latest": [
+     "2025-09-30",
+     31.41
+    ],
+    "change": -5.01,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Two promoter-group members, D Anitha Reddy and Usha Reddy Chigarapalli (with persons acting in concert), sold their entire holdings on the open market in December 2024. Promoter-group holding fell from 36.42% to 31.42%. The remaining promoters stay; nobody arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSWDULUX",
+    "base": [
+     "2024-09-30",
+     74.76
+    ],
+    "latest": [
+     "2025-09-30",
+     69.76
+    ],
+    "change": -5.0,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "The Akzo Nobel group agreed on 27 June 2025 to sell its 74.76% promoter stake to JSW Paints. One seller sold 5% on the market, JSW Paints took the remaining 69.76% under the agreement, and its open offer added 0.44%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "YATHARTH",
+    "base": [
+     "2024-09-30",
+     66.54
+    ],
+    "latest": [
+     "2025-09-30",
+     61.64
+    ],
+    "change": -4.9,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "Promoter-and-group holding fell from 66.54% to 61.44% in the December 2024 quarter although promoters sold no shares, which points to a share issue by the company (not described in the documents). Ajay Kumar Tyagi then bought 0.21% in the market. Nobody arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TIMETECHNO",
+    "base": [
+     "2024-09-30",
+     51.56
+    ],
+    "latest": [
+     "2025-11-11",
+     47.46
+    ],
+    "change": -4.1,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding was steady at 51.56\u201351.62% through 2025-09-30 and fell to 47.46% in a shareholding pattern dated 2025-11-11. No filing explains it. The off-quarter pattern suggests the company issued new shares; this is an inference, not stated.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUBLPHARMA",
+    "base": [
+     "2024-09-30",
+     50.68
+    ],
+    "latest": [
+     "2025-09-30",
+     47.68
+    ],
+    "change": -3.0,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group (Shyam Sunder Bhartia Family Trust through its trustees, Jubilant Enpro and Nikita Resources) sold 3% of the capital in June 2025. Promoter holding fell from 50.68% to 47.68%. The same promoters remain and no new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZENTEC",
+    "base": [
+     "2024-09-30",
+     51.26
+    ],
+    "latest": [
+     "2025-09-30",
+     48.51
+    ],
+    "change": -2.75,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Ravi Kumar Midathala, a promoter holding 0.55%, asked to be reclassified as a public shareholder after retiring as Whole-Time Director. The Board approved and NSE and BSE gave no-objection on 26 September 2025. The Atluri brothers also sold 1.11% each on the market in December 2024.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIPIND",
+    "base": [
+     "2024-09-30",
+     51.74
+    ],
+    "latest": [
+     "2025-09-30",
+     49.73
+    ],
+    "change": -2.01,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "change_of_control",
+    "what": "The Dilip Piramal family agreed on 13 July 2025 to sell up to 31.89% to a consortium led by Multiples Private Equity at \u20b9388. Multiples took control and became promoter on 23 September 2025. The open offer and second tranche were still pending.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHAREINDIA",
+    "base": [
+     "2024-09-30",
+     50.43
+    ],
+    "latest": [
+     "2025-09-30",
+     48.61
+    ],
+    "change": -1.82,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding slipped from 50.43% to 48.44% in the December 2024 quarter and then stayed near 48.6%. Management said the promoters have not sold any shares and that the dilution came from new capital issued and acquisitions.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAVA",
+    "base": [
+     "2024-09-30",
+     48.85
+    ],
+    "latest": [
+     "2025-09-30",
+     50.13
+    ],
+    "change": 1.28,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "Promoter-group holding rose from 48.89% to 50.13% by 24 March 2025 with no net promoter buying, which points to a reduced share capital such as a buyback; the filings do not state the cause. Separately, Ashwin Devineni transferred 2.43% to Ramaa Devineni in June 2025.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CHOLAFIN",
+    "base": [
+     "2024-09-30",
+     50.24
+    ],
+    "latest": [
+     "2025-09-30",
+     49.88
+    ],
+    "change": -0.36,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "none",
+    "what": "Two promoter-group entities holding no shares, Yanmar Coromandel Agrisolutions and Coromandel Engineering, asked to be reclassified as public. The Board approved this on 6 November 2025, subject to stock exchange no-objection. The promoter holding stayed near 49.9% and control did not change.",
+    "reviewed": "Read 2026-12-03 (year to 2025-11-26): two promoter-group entities holding no shares asked to be reclassified; the holding only drifted across 50%. No change of owner."
+   },
+   {
+    "symbol": "WELCORP",
+    "base": [
+     "2024-09-30",
+     50.01
+    ],
+    "latest": [
+     "2025-09-30",
+     49.77
+    ],
+    "change": -0.24,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "none",
+    "what": "No ownership change is shown. The promoter-and-group holding drifted from 50.01% to 49.77% between March and September 2025. No filing explains the 0.24-point decline, and no promoter arrived or left.",
+    "reviewed": "Read 2026-12-03 (three years): the promoter holding drifts either side of 50% (49.77%\u201350.01%); the same promoters throughout."
+   }
+  ]
+ },
+ "E3": {
+  "companies_with_open_offer_filing": 14,
+  "read_as_ownership_change": 13,
+  "others": [
+   {
+    "symbol": "FORTIS",
+    "verdict": "stake_change_no_control_change",
+    "what": "IHH Healthcare, promoter since its 2018 preferential allotment with 31.17%, finally ran its long-stalled mandatory open offer for up to 26.10% after SEBI cleared it on 1 October 2025. The offer completed on 10 November 2025. IHH remains the controlling promoter.",
+    "reviewed": "Read 2026-12-03 (year to 2025-11-26): IHH Healthcare has been the promoter since 2018; the open offer of 2025 is the long-stalled one that followed that acquisition. Same controller: a stake change, not a new owner."
+   }
+  ],
+  "unreviewed": []
+ },
+ "E4": {
+  "companies_with_transcripts": 678,
+  "seats_whose_roster_changed": 80,
+  "reported_by_skill": 0,
+  "not_reported": [
+   {
+    "symbol": "ACC",
+    "seat": "CEO",
+    "before": [
+     "ajay kapur"
+    ],
+    "after": [
+     "vinod bahety"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the cement-business CFO moved on 22 November 2025 (Orient Cement filing of 21 November 2025), four days before the window opens; the filings in the window only list the successor."
+   },
+   {
+    "symbol": "ADANIGREEN",
+    "seat": "CEO",
+    "before": [
+     "amit singh"
+    ],
+    "after": [
+     "ashish khanna"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AMBUJACEM",
+    "seat": "CEO",
+    "before": [
+     "ajay kapur"
+    ],
+    "after": [
+     "vinod bahety"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the cement-business CFO moved on 22 November 2025 (Orient Cement filing of 21 November 2025), four days before the window opens; the filings in the window only list the successor."
+   },
+   {
+    "symbol": "ARVINDFASN",
+    "seat": "MD",
+    "before": [
+     "shailesh chaturvedi"
+    ],
+    "after": [
+     "amisha jain"
+    ],
+    "from_call": "Aug 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASKAUTOLTD",
+    "seat": "MD",
+    "before": [
+     "kuldeep singh rathee"
+    ],
+    "after": [
+     "aman rat hee",
+     "aman rathee"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWL",
+    "seat": "CEO",
+    "before": [
+     "angshu mallick"
+    ],
+    "after": [
+     "shrikant kanhere"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWL",
+    "seat": "MD",
+    "before": [
+     "angshu mallick"
+    ],
+    "after": [
+     "shrikant kanhere"
+    ],
+    "from_call": "May 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AXISCADES",
+    "seat": "CEO",
+    "before": [
+     "arun krishnamurth i"
+    ],
+    "after": [
+     "anurag sharma"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Aug 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "seat": "MD",
+    "before": [
+     "ratan kumar kesh"
+    ],
+    "after": [
+     "partha pratim seng upta"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BHARTIARTL",
+    "seat": "CEO",
+    "before": [
+     "gopal vittal"
+    ],
+    "after": [
+     "shashwat sharma"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BHARTIHEXA",
+    "seat": "CEO",
+    "before": [
+     "gopal vittal"
+    ],
+    "after": [
+     "shashwat sharma"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CELLO",
+    "seat": "MD",
+    "before": [
+     "gawav rathod"
+    ],
+    "after": [
+     "gaurav rathod"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CENTRALBK",
+    "seat": "CEO",
+    "before": [
+     "m v rao"
+    ],
+    "after": [
+     "kalyan kumar"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CENTRALBK",
+    "seat": "MD",
+    "before": [
+     "m v rao"
+    ],
+    "after": [
+     "kalyan kumar"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "COHANCE",
+    "seat": "CEO",
+    "before": [
+     "naresh jain"
+    ],
+    "after": [
+     "yann d herve"
+    ],
+    "from_call": "Dec 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "COHANCE",
+    "seat": "MD",
+    "before": [
+     "vivek sharma"
+    ],
+    "after": [
+     "prasada raju"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Aug 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CREDITACC",
+    "seat": "MD",
+    "before": [
+     "udaya kumar hebbar"
+    ],
+    "after": [
+     "ganesh narayanan"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CYIENT",
+    "seat": "CEO",
+    "before": [
+     "karthik natarajan",
+     "karthikeyan natarajan"
+    ],
+    "after": [
+     "sukamal banerjee"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "May 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DCMSHRIRAM",
+    "seat": "MD",
+    "before": [
+     "ajit shriram"
+    ],
+    "after": [
+     "ajay shriram"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FEDFINA",
+    "seat": "CEO",
+    "before": [
+     "anil kothuri"
+    ],
+    "after": [
+     "parvez mulla"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FEDFINA",
+    "seat": "MD",
+    "before": [
+     "anil kothuri"
+    ],
+    "after": [
+     "parvez mulla"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FINPIPE",
+    "seat": "MD",
+    "before": [
+     "ajit venkataraman"
+    ],
+    "after": [
+     "udipt agarwal"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GMMPFAUDLR",
+    "seat": "CEO",
+    "before": [
+     "tarak patel",
+     "thomas kehl"
+    ],
+    "after": [
+     "dhananjay bajpeyee"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GRASIM",
+    "seat": "MD",
+    "before": [
+     "hari krishna agarwal",
+     "harikrishna agarwal",
+     "krishna agarwal"
+    ],
+    "after": [
+     "himanshu kapania"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GREAVESCOT",
+    "seat": "CEO",
+    "before": [
+     "k vijaya kumar",
+     "narasimha jayakumar"
+    ],
+    "after": [
+     "parag satpute"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GREAVESCOT",
+    "seat": "MD",
+    "before": [
+     "arup basu"
+    ],
+    "after": [
+     "parag satpute",
+     "vikas singh"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GRSE",
+    "seat": "MD",
+    "before": [
+     "cmde p r hari"
+    ],
+    "after": [
+     "commodore p r hari"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Aug 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HEROMOTOCO",
+    "seat": "CEO",
+    "before": [
+     "rahul arora"
+    ],
+    "after": [
+     "v s ka sbeka r",
+     "vikram kasbekar"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HINDUNILVR",
+    "seat": "CEO",
+    "before": [
+     "rohit jawa"
+    ],
+    "after": [
+     "is rohlt jclwa",
+     "rohlt jawa"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Apr 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HINDUNILVR",
+    "seat": "MD",
+    "before": [
+     "rohit jawa"
+    ],
+    "after": [
+     "priya nair"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDEA",
+    "seat": "CEO",
+    "before": [
+     "akshaya moondra"
+    ],
+    "after": [
+     "abhijit kishore"
+    ],
+    "from_call": "Dec 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the CEO changed on 19 August 2025 (filing of 14 August 2025), before the window."
+   },
+   {
+    "symbol": "INDIANB",
+    "seat": "CEO",
+    "before": [
+     "s l jain",
+     "shanti lal jain"
+    ],
+    "after": [
+     "binod kumar"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIANB",
+    "seat": "MD",
+    "before": [
+     "s l jain",
+     "shanti lal jain"
+    ],
+    "after": [
+     "binod kumar"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDUSINDBK",
+    "seat": "CEO",
+    "before": [
+     "sumant kathpalia"
+    ],
+    "after": [
+     "rajiv anand"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDUSINDBK",
+    "seat": "MD",
+    "before": [
+     "suman t kathpalia",
+     "sumant kathpalia"
+    ],
+    "after": [
+     "rajiv anand"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INOXWIND",
+    "seat": "CEO",
+    "before": [
+     "kailash tarachandani"
+    ],
+    "after": [
+     "mathu sudhana",
+     "s k mathu sudhana",
+     "sanjeev agarwal"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the roster read \"InoxGFL Group\" as a name; the same group CFO continues."
+   },
+   {
+    "symbol": "IPCALAB",
+    "seat": "MD",
+    "before": [
+     "jit kumar jain"
+    ],
+    "after": [
+     "a k jain"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IRCTC",
+    "seat": "MD",
+    "before": [
+     "rabindra mishra"
+    ],
+    "after": [
+     "sanjay kumar jain"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JINDALSTEL",
+    "seat": "CEO",
+    "before": [
+     "pankaj malhan"
+    ],
+    "after": [
+     "gautam malhotra"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSWINFRA",
+    "seat": "CEO",
+    "before": [
+     "arun maheshwari"
+    ],
+    "after": [
+     "rinkesh roy"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSWINFRA",
+    "seat": "MD",
+    "before": [
+     "arun maheshwari"
+    ],
+    "after": [
+     "rinkesh roy"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUBLPHARMA",
+    "seat": "CEO",
+    "before": [
+     "chris preti",
+     "giuliano perfetti",
+     "harsher singh",
+     "jaidev rajpal",
+     "jaidev sanjeev rajpal",
+     "syed kazmi"
+    ],
+    "after": [
+     "deepak jain"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Jul 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JUBLPHARMA",
+    "seat": "MD",
+    "before": [
+     "arjun s bhartia",
+     "priyavrat bhartia"
+    ],
+    "after": [
+     "deepak jain"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Jul 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KAYNES",
+    "seat": "MD",
+    "before": [
+     "ramesh kannan"
+    ],
+    "after": [
+     "muthukumar narayanaswamy"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KTKBANK",
+    "seat": "CEO",
+    "before": [
+     "srikrishnan h"
+    ],
+    "after": [
+     "raghavendra s bhat"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KTKBANK",
+    "seat": "MD",
+    "before": [
+     "srikrishnan h"
+    ],
+    "after": [
+     "raghavendra s bhat"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LEMONTREE",
+    "seat": "CEO",
+    "before": [
+     "saurabh shatdal"
+    ],
+    "after": [
+     "neelendra singh"
+    ],
+    "from_call": "Aug 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: Kapil Sharma signs as Executive Director & CFO in filings of September to November 2026; the roster picked another person."
+   },
+   {
+    "symbol": "LEMONTREE",
+    "seat": "MD",
+    "before": [
+     "patanjali keswani"
+    ],
+    "after": [
+     "neelendra singh"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: Kapil Sharma signs as Executive Director & CFO in filings of September to November 2026; the roster picked another person."
+   },
+   {
+    "symbol": "LICI",
+    "seat": "CEO",
+    "before": [
+     "siddhartha mohanty"
+    ],
+    "after": [
+     "r doraiswamy"
+    ],
+    "from_call": "Sep 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LTM",
+    "seat": "CEO",
+    "before": [
+     "debashis chatterjee"
+    ],
+    "after": [
+     "venu lambu"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LTM",
+    "seat": "MD",
+    "before": [
+     "debashis chatterjee"
+    ],
+    "after": [
+     "venu lambu"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MAPMYINDIA",
+    "seat": "MD",
+    "before": [
+     "rakesh verma"
+    ],
+    "after": [
+     "m r rohan verma"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MFSL",
+    "seat": "CEO",
+    "before": [
+     "prashant tripathy"
+    ],
+    "after": [
+     "sumit madan"
+    ],
+    "from_call": "May 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MFSL",
+    "seat": "MD",
+    "before": [
+     "prashant tripathy"
+    ],
+    "after": [
+     "sumit madan"
+    ],
+    "from_call": "May 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NEOGEN",
+    "seat": "MD",
+    "before": [
+     "harin kanani"
+    ],
+    "after": [
+     "anurag surana"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PNB",
+    "seat": "MD",
+    "before": [
+     "atul kumar goel"
+    ],
+    "after": [
+     "ashok chandra"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PTC",
+    "seat": "MD",
+    "before": [
+     "pankaj goel"
+    ],
+    "after": [
+     "manoj kumar jhawar"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PURVA",
+    "seat": "CEO",
+    "before": [
+     "abhishek kapoor"
+    ],
+    "after": [
+     "mallanna sasalu",
+     "rajat rastogi"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RECLTD",
+    "seat": "MD",
+    "before": [
+     "vivek kumar dewangan"
+    ],
+    "after": [
+     "jitendra srivastava"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RRKABEL",
+    "seat": "MD",
+    "before": [
+     "shreegopal kabra"
+    ],
+    "after": [
+     "mahendrakumar kabra"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBICARD",
+    "seat": "CEO",
+    "before": [
+     "abhijit chakravorty"
+    ],
+    "after": [
+     "salila pande"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBICARD",
+    "seat": "MD",
+    "before": [
+     "abhijit chakravorty"
+    ],
+    "after": [
+     "salila pande"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SJVN",
+    "seat": "MD",
+    "before": [
+     "r k chaudhary sir"
+    ],
+    "after": [
+     "bhupender gupta"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUBROS",
+    "seat": "CEO",
+    "before": [
+     "parmod kumar duggal"
+    ],
+    "after": [
+     "from sub"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the transcript prints the same person differently or the participants block is garbled; no change of holder (Tega's CFO changes are reported, its CEO is unchanged)."
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "seat": "CEO",
+    "before": [
+     "abhay gandhi",
+     "kirti ganorkar"
+    ],
+    "after": [
+     "richard ascroft"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: no filing in the window or the lead-in states a change of Managing Director; the hand-over predates the documents read. Not confirmed from a filing."
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "seat": "MD",
+    "before": [
+     "dilip shanghvi"
+    ],
+    "after": [
+     "kirti ganorkar"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: no filing in the window or the lead-in states a change of Managing Director; the hand-over predates the documents read. Not confirmed from a filing."
+   },
+   {
+    "symbol": "SURYAROSNI",
+    "seat": "CEO",
+    "before": [
+     "jitendra agrawal"
+    ],
+    "after": [
+     "vasumitra pandey"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SWSOLAR",
+    "seat": "CEO",
+    "before": [
+     "amit jain"
+    ],
+    "after": [
+     "c k thakur"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Oct 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SYNGENE",
+    "seat": "MD",
+    "before": [
+     "jonathan hunt"
+    ],
+    "after": [
+     "peter bains"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TECHNOE",
+    "seat": "MD",
+    "before": [
+     "p p guptaji"
+    ],
+    "after": [
+     "p p gupta"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Aug 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TEJASNET",
+    "seat": "CEO",
+    "before": [
+     "anand athr eya",
+     "anand athreya"
+    ],
+    "after": [
+     "arnob roy"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Jul 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TRIVENI",
+    "seat": "CEO",
+    "before": [
+     "sameer sinha"
+    ],
+    "after": [
+     "rajiv rajpal"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+   },
+   {
+    "symbol": "UNIONBANK",
+    "seat": "MD",
+    "before": [
+     "a manimekhalai"
+    ],
+    "after": [
+     "asheesh pandey"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "UPL",
+    "seat": "CEO",
+    "before": [
+     "ashish dobhal",
+     "bhupen dubey",
+     "mike frank",
+     "raj tiwari"
+    ],
+    "after": [
+     "global crop protection upl corp",
+     "india crop protection upl sas"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VEDL",
+    "seat": "CEO",
+    "before": [
+     "chris griffith",
+     "sunil gupta"
+    ],
+    "after": [
+     "deshnee naidoo",
+     "rajiv kumar"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIYASH",
+    "seat": "CEO",
+    "before": [
+     "raja ram"
+    ],
+    "after": [
+     "hari babu"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VOLTAS",
+    "seat": "MD",
+    "before": [
+     "pradeep bakshi"
+    ],
+    "after": [
+     "mukundan menon"
+    ],
+    "from_call": "Sep 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WELCORP",
+    "seat": "CEO",
+    "before": [
+     "ashish prasad"
+    ],
+    "after": [
+     "vipul mathur"
+    ],
+    "from_call": "Feb 2025",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZENTEC",
+    "seat": "MD",
+    "before": [
+     "ashok atluri"
+    ],
+    "after": [
+     "afzal malkani"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Aug 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZFCVINDIA",
+    "seat": "MD",
+    "before": [
+     "p kaniappan"
+    ],
+    "after": [
+     "paramjit singh chadha",
+     "singh chadha"
+    ],
+    "from_call": "Nov 2024",
+    "to_call": "Nov 2025",
+    "skill": "not a candidate",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "ADANIGREEN",
+   "ARVINDFASN",
+   "ASKAUTOLTD",
+   "AWL",
+   "AWL",
+   "BANDHANBNK",
+   "BHARTIARTL",
+   "BHARTIHEXA",
+   "CELLO",
+   "CENTRALBK",
+   "CENTRALBK",
+   "COHANCE",
+   "COHANCE",
+   "CREDITACC",
+   "CYIENT",
+   "DCMSHRIRAM",
+   "FEDFINA",
+   "FEDFINA",
+   "FINPIPE",
+   "GMMPFAUDLR",
+   "GRASIM",
+   "GREAVESCOT",
+   "GREAVESCOT",
+   "GRSE",
+   "HEROMOTOCO",
+   "HINDUNILVR",
+   "HINDUNILVR",
+   "INDIANB",
+   "INDIANB",
+   "INDUSINDBK",
+   "INDUSINDBK",
+   "IPCALAB",
+   "IRCTC",
+   "JINDALSTEL",
+   "JSWINFRA",
+   "JSWINFRA",
+   "JUBLPHARMA",
+   "JUBLPHARMA",
+   "KAYNES",
+   "KTKBANK",
+   "KTKBANK",
+   "LICI",
+   "LTM",
+   "LTM",
+   "MAPMYINDIA",
+   "MFSL",
+   "MFSL",
+   "NEOGEN",
+   "PNB",
+   "PTC",
+   "PURVA",
+   "RECLTD",
+   "RRKABEL",
+   "SBICARD",
+   "SBICARD",
+   "SJVN",
+   "SURYAROSNI",
+   "SWSOLAR",
+   "SYNGENE",
+   "TECHNOE",
+   "TEJASNET",
+   "UNIONBANK",
+   "UPL",
+   "VEDL",
+   "VIYASH",
+   "VOLTAS",
+   "WELCORP",
+   "ZENTEC",
+   "ZFCVINDIA"
+  ]
+ },
+ "E5": {
+  "company_seats_named_in_headlines": 72,
+  "reported_by_skill": 0,
+  "not_reported": [
+   {
+    "symbol": "AKUMS",
+    "group": "CEO/MD",
+    "headline": "Akums Drugs and Pharmaceuticals Limited has informed the Exchange about General Updates_Resignation of Mr. Amrut Medhekar, CEO-CDMO w.e.f 15.07.2025",
+    "date": "2025-05-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_26052025191735_AKUMSOUTCOME26052025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANGELONE",
+    "group": "CEO/MD",
+    "headline": "Angel One Limited has informed the Exchange regarding a press release dated January 13, 2025, titled \"Angel One Appoints Ambarish Kenghe as Group Chief Executive Officer\".",
+    "date": "2025-01-13",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ANGEL8896_13012025191900_PressreleaseKMP13012025upload.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ARVINDFASN",
+    "group": "CEO/MD",
+    "headline": "Arvind Fashions Limited has informed the Exchange regarding a press release dated July 16, 2025, titled \"Arvind Fashions Limited announces appointment of Amisha Jain as new Managing Director and CEO\".",
+    "date": "2025-07-16",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_16072025202133_Intimation.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASTERDM",
+    "group": "CEO/MD",
+    "headline": "Aster DM Healthcare Limited has informed the Exchange regarding Resignation of Dr Harsha Rajaram as CEO-Aster Digital Healthcare of the company w.e.f. September 30, 2025.",
+    "date": "2025-09-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ASTERDM2_30092025115043_SE_Intimation_30092025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWFIS",
+    "group": "CEO/MD",
+    "headline": "Awfis Space Solutions Limited has informed the Exchange regarding a press release dated May 26, 2025, titled \"Awfis Elevates Sumit Lakhani to Chief Executive Officer\".",
+    "date": "2025-05-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/AWFIS2014_26052025155800_Sumit.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AXISCADES",
+    "group": "CEO/MD",
+    "headline": "AXISCADES Technologies Limited has informed the Exchange regarding a press release dated January 15, 2025, titled \"AXISCADES Board Approves the Appointment of Alfonso Martinez as the New Group Chief E",
+    "date": "2025-01-15",
+    "attachment": "https://nsearchives.nseindia.in/corporate/AXISCADES_15012025163307_PressReleaseCEO.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BSOFT",
+    "group": "CEO/MD",
+    "headline": "BIRLASOFT LIMITED has informed the Exchange regarding a press release dated October 08, 2025, titled \"Birlasoft Appoints Komal Jain as CEO - Americas\".",
+    "date": "2025-10-08",
+    "attachment": "https://nsearchives.nseindia.in/corporate/BSOFT_08102025112051_SEPressreleasesigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CENTRALBK",
+    "group": "CEO/MD",
+    "headline": "Central Bank of India has informed the Exchange about Retirement of Shri Matam Venkat Rao, Managing Director & CEO",
+    "date": "2025-07-31",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CENTRALBK_31072025225831_Final_SE_V_MVRAO.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CGCL",
+    "group": "CEO/MD",
+    "headline": "Capri Global Capital Limited has informed the Exchange regarding Appointment of Mr. Monu Ratra as Chief Executive Officer of the company w.e.f. October 07, 2025.",
+    "date": "2025-10-04",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CGCL_04102025140416_Outcome_of_Board_Meeting_04Oct_25.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CONCOR",
+    "group": "CEO/MD",
+    "headline": "Container Corporation Of India Limited has informed the Exchange about General Updates-Appointment of Shri Sanjay Swarup, CMD/CONCOR as President/ IRT, New Delhi.",
+    "date": "2025-02-04",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CONCOR_04022025132652_CONCOR_SE_04022025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CREDITACC",
+    "group": "CEO/MD",
+    "headline": "CREDITACCESS GRAMEEN LIMITED has informed the Exchange regarding Appointment of Mr Ganesh Narayanan as Managing Director & CEO of the company w.e.f. August 05, 2025.",
+    "date": "2025-08-06",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CREDITACC_06082025131843_06082025_Appointment.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CYIENT",
+    "group": "CEO/MD",
+    "headline": "Cyient Limited has informed the Exchange regarding a press release dated February 19, 2025, titled \"Mr. Sukamal Banerjee Appointed Executive Director and Chief Executive Officer \".",
+    "date": "2025-02-19",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CYIENT_19022025213931_19022025PRSigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DATAPATTNS",
+    "group": "CEO/MD",
+    "headline": "Data Patterns (India) Limited has informed the Exchange regarding Appointment of Mr Rangarajan as Chairman & Managing Director of the company w.e.f. September 14, 2025.",
+    "date": "2025-08-11",
+    "attachment": "https://nsearchives.nseindia.in/corporate/Datapatterns_11082025191105_IntimationunderReg30.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EIEL",
+    "group": "CEO/MD",
+    "headline": "Enviro Infra Engineers Limited has informed the Exchange regarding Appointment of Mr Manish Jain as Managing Director of the company w.e.f. August 23, 2025.",
+    "date": "2025-08-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ENVIRO_29082025205303_Intimation_MJ.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EMBDL",
+    "group": "CEO/MD",
+    "headline": "Equinox India Developments Limited has informed the Exchange regarding a press release dated March 04, 2025, titled \"Press Release Embassy Developments Limited Appoints Jitendra Virwani as Chairman an",
+    "date": "2025-03-04",
+    "attachment": "https://nsearchives.nseindia.in/corporate/IBREL_04032025102534_EMBDL_Press_Release_Signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EPL",
+    "group": "CEO/MD",
+    "headline": "EPL Limited has informed the Exchange regarding a press release dated October 08, 2025, titled \"Blackstone-backed EPL appoints Hemant Bakshi as MD and Global CEO\".",
+    "date": "2025-10-08",
+    "attachment": "https://nsearchives.nseindia.in/corporate/Sonia_Gupte_08102025183419_OutcomeOfBMsd.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FINPIPE",
+    "group": "CEO/MD",
+    "headline": "Finolex Industries Limited has informed the Exchange about Intimation regarding resignation of the Managing Director of the Company",
+    "date": "2025-08-02",
+    "attachment": "https://nsearchives.nseindia.in/corporate/FINPIPE2_02082025212041_Outcome.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GMMPFAUDLR",
+    "group": "CEO/MD",
+    "headline": "GMM Pfaudler Limited has informed the Exchange regarding Resignation of Mr Aseem Joshi as Chief Executive Officer of the company w.e.f. September 26, 2025.",
+    "date": "2025-08-07",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GMMPFAUDLR_07082025170850_CEOResignation.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GNFC",
+    "group": "CEO/MD",
+    "headline": "Gujarat Narmada Valley Fertilizers and Chemicals Limited has informed the Exchange about appointment of Dr. T. Natarajan, IAS as Managing Director and Key Managerial Personnel of the Company and Shri ",
+    "date": "2025-02-14",
+    "attachment": "https://nsearchives.nseindia.in/corporate/rajeshpillai8741_14022025175645_Appointment_MD_Chairman_Signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJAGRO",
+    "group": "CEO/MD",
+    "headline": "Godrej Agrovet Limited has informed the Exchange regarding a press release dated September 02, 2025, titled \"Mr. Sunil Kataria takes over as CEO & MD of Godrej Agrovet Limited\".",
+    "date": "2025-09-02",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GODREJAGRO_02092025105521_BSENSEMEDIARELEASE.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GREAVESCOT",
+    "group": "CEO/MD",
+    "headline": "Greaves Cotton Limited has informed the Exchange regarding a press release dated November 29, 2024, titled \" Neeraj Sharan elevated to Executive Director & CEO of Excel Controlinkage \".",
+    "date": "2024-11-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GREAVESCOT_29112024175516_Greaves291124.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GRSE",
+    "group": "CEO/MD",
+    "headline": "In terms of Regulation 30 of SEBI (LODR) Regulations, 2015, we would like to inform that, in pursuance to Ministry of Defence letter dated 02 May 2025, the Government has entrusted the additional char",
+    "date": "2025-05-02",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GRSE_02052025172844_Additional_Charge_to_CMD_of_Director_Personnel.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GSFC",
+    "group": "CEO/MD",
+    "headline": "Gujarat State Fertilizers & Chemicals Limited has informed the Exchange regarding Resignation of Kamal Dayani as Managing Director of the company w.e.f. August 01, 2025.",
+    "date": "2025-08-04",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GSFC_04082025160341_ResgKamalDayani04082025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HEROMOTOCO",
+    "group": "CEO/MD",
+    "headline": "Pursuant to the Regulation 30 of SEBI Listing Regulations, please find attached the disclosure w.r.t. appointment of Mr. Harshavasrdhan Chitale as the Chief Executive Officer of the Company. This has ",
+    "date": "2025-09-08",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025091820_Stkintimation08092025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HINDPETRO",
+    "group": "CEO/MD",
+    "headline": "The Exchange has sought clarification from Hindustan Petroleum Corporation Limited with respect to recent news item captioned HPCL appoints Vikas Kaushal as CMD, first private-sector leader to head oi",
+    "date": "2025-03-13",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HINDPETRO1_13032025172857_CMD-appointment-clarificatin-NSE.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HINDUNILVR",
+    "group": "CEO/MD",
+    "headline": "Intimation of Postal Ballot Notice for the appointment of Ms. Priya Nair as Managing Director and Chief Executive Officer of the Company",
+    "date": "2025-08-28",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HINDUNILVR_28082025193732_SEIntimationPBNoticesigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HYUNDAI",
+    "group": "CEO/MD",
+    "headline": "Hyundai Motor India Limited has informed the Exchange regarding Notice of Postal Ballot for the Appointment of Mr. Tarun Garg as Managing Director and CEO of the Company.",
+    "date": "2025-11-11",
+    "attachment": "https://nsearchives.nseindia.com/corporate/HMILNSE_11112025141115_Postal_Ballot_Notice.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDEA",
+    "group": "CEO/MD",
+    "headline": "Vodafone Idea Limited has informed the Exchange regarding Appointment of Abhijit Kishore as Chief Executive Officer of the company w.e.f. August 19, 2025 for a term of 3 years.",
+    "date": "2025-08-14",
+    "attachment": "https://nsearchives.nseindia.in/corporate/IDEA_14082025183111_SEIntimationKMPChangesSigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIANB",
+    "group": "CEO/MD",
+    "headline": "The Exchange has sought clarification from Indian Bank with respect to recent news item captioned Indian Bank shares surge over 12% on appointment of Binod Kumar as MD and CEO. The response from the C",
+    "date": "2024-11-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/INDIANB_26112024100945_SE_New_Clarification.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDUSINDBK",
+    "group": "CEO/MD",
+    "headline": "Indusind Bank Limited has informed the Exchange regarding appointment of Mr. Rajiv Anand (DIN:02541753) as Managing Director & CEO of the Bank",
+    "date": "2025-08-04",
+    "attachment": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_04082025220403_SEAppointmentOfMDCEO04082025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IREDA",
+    "group": "CEO/MD",
+    "headline": "Extension of tenure of appointment of Shri Pradip Kumar Das, CMD, IREDA",
+    "date": "2025-05-01",
+    "attachment": "https://nsearchives.nseindia.in/corporate/IREDAEQ_01052025160907_signedIntimationstockexchangecmd.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JINDALSTEL",
+    "group": "CEO/MD",
+    "headline": "JINDAL STEEL LIMITED has informed the Exchange regarding Appointment of Mr Gautam as Chief Executive Officer of the company w.e.f. October 28, 2025.",
+    "date": "2025-10-28",
+    "attachment": "https://nsearchives.nseindia.in/corporate/JINDALSTEL_28102025181452_Binder2_signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSL",
+    "group": "CEO/MD",
+    "headline": "Appointment of Mr. Tarun Kumar Khulbe, CEO & Whole-time Director as also the Chief Financial Officer of the Company",
+    "date": "2025-06-25",
+    "attachment": "https://nsearchives.nseindia.in/corporate/JSL_25062025140636_StockExchangeIntimation250625.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KAJARIACER",
+    "group": "CEO/MD",
+    "headline": "Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors ( Board ) of Kajaria Ceramics Limited ( the Company ) at their meeting held today, commenced at",
+    "date": "2025-09-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/KAJARIACER_29092025121858_Outcome_BM.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KAYNES",
+    "group": "CEO/MD",
+    "headline": "Kaynes Technology India Limited has informed the Exchange regarding Resignation of Mr Rajesh Sharma as Chief Executive Officer of the company w.e.f. October 31, 2025.",
+    "date": "2025-09-19",
+    "attachment": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_19092025112318_ResignationofRajeshsharmaSigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KTKBANK",
+    "group": "CEO/MD",
+    "headline": "The Karnataka Bank Limited has informed the Exchange regarding a press release dated Jun 29, 2025, titled \"Resignation of MD & CEO and Executive Director\".",
+    "date": "2025-06-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/KTKBANK_29062025214241_SEFilingMDEDResignPressRelease29062025Signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LICI",
+    "group": "CEO/MD",
+    "headline": "Life Insurance Corporation Of India has informed the Exchange regarding 'appointment of Shri Dinesh Pant as Managing Director vide Central Government Notification'.",
+    "date": "2025-05-14",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LIC_BOARD_14052025220207_Intimation_DPMD.pdf",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: one of several Managing Directors serving under the chief executive (LIC's CEO & MD, SBI's Chairman)."
+   },
+   {
+    "symbol": "LTM",
+    "group": "CEO/MD",
+    "headline": "LTIMindtree Limited has informed the Exchange regarding a press release dated May 30, 2025, titled \"LTIMindtree announces that Debashis Chatterjee has opted to retire from its Board of Directors. Appo",
+    "date": "2025-05-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LTI_30052025151339_SEIntimationoutcomefinal.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LUMAXTECH",
+    "group": "CEO/MD",
+    "headline": "Lumax Auto Technologies Limited has informed the Exchange about the approval by the Board of Directors at its meeting held on August 07, 2025 for the extension of the term of Mr. Vikas Marwah as the C",
+    "date": "2025-08-07",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LUMAXTECH_07082025151952_LATLOutcome07082025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "M&M",
+    "group": "CEO/MD",
+    "headline": "Mahindra & Mahindra Limited has informed the Exchange regarding a press release dated August 25, 2025, titled \"Mr. Avinash Rao appointed as MD & CEO of Mahindra Susten\".",
+    "date": "2025-08-25",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ferozebaria_25082025140932_SEIntimationMahindraSustenMDCEO.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MAHSCOOTER",
+    "group": "CEO/MD",
+    "headline": "Maharashtra Scooters Limited has informed the Exchange regarding Resignation of Shri Sanjay Uttekar as Chief Executive Officer of the company w.e.f. 31 July 2025.",
+    "date": "2025-07-31",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MAHSCOOTER_31072025211432_Binder1_6.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MARKSANS",
+    "group": "CEO/MD",
+    "headline": "Marksans Pharma Limited has informed the Exchange regarding Appointment of Mr Mark Saldanha as Chairman & Managing Director of the company w.e.f. October 06, 2025.",
+    "date": "2025-07-25",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MARKSANS_25072025180553_Cover_letter_Signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MASTEK",
+    "group": "CEO/MD",
+    "headline": "Mastek Limited has informed the Exchange regarding a press release dated January 16, 2025, titled \"Mastek Appoints Umang Nahata as CEO\".",
+    "date": "2025-01-16",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MASTEK12_16012025153651_PressRelease16012025signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MAZDOCK",
+    "group": "CEO/MD",
+    "headline": "Mazagon Dock Shipbuilders Limited has informed the Exchange about Appointment of CMD.",
+    "date": "2025-04-18",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MAZDOCK_18042025185933_SE_disclosure_Appointment_of_CMD.PDF",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MIDHANI",
+    "group": "CEO/MD",
+    "headline": "Mishra Dhatu Nigam Limited has informed the Exchange regarding 'Update on appointment of Chairman and Managing Director'.",
+    "date": "2025-04-15",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MIDHANI_15042025151838_MDN_ChangeInMgmt_15042025.PDF",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAM-INDIA",
+    "group": "CEO/MD",
+    "headline": "Nippon Life India Asset Management Limited has informed the Exchange regarding Appointment of Mr Sundeep Sikka as Managing Director & CEO of the company w.e.f. April 22, 2026.",
+    "date": "2025-10-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RNLAM_30102025154326_Outcome_Oct_2025_final_VV.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NATIONALUM",
+    "group": "CEO/MD",
+    "headline": "National Aluminium Company Limited has informed the Exchange regarding a press release dated January 08, 2025, titled \"Shri Brijendra Pratap Singh takes over as CMD of NALCO.\".",
+    "date": "2025-01-08",
+    "attachment": "https://nsearchives.nseindia.in/corporate/bharatsahu_08012025164826_LetterReg30.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NESTLEIND",
+    "group": "CEO/MD",
+    "headline": "Nestle India Limited has informed the Exchange about Retirement of Mr. Suresh Narayanan as Chairman and Managing Director of the Company on 31st July 2025",
+    "date": "2025-07-31",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_31072025183833_SNNretirementIntimationsigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NHPC",
+    "group": "CEO/MD",
+    "headline": "NHPC Limited has informed the Exchange regarding Appointment of Shri Bhupender Gupta as Chairman & Managing Director of the company w.e.f. September 04, 2025.",
+    "date": "2025-09-04",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NHPC_04092025191502_Appointment_CMD_04092025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "OBEROIRLTY",
+    "group": "CEO/MD",
+    "headline": "Oberoi Realty Limited has informed the Exchange regarding Appointment of Ms. Tanu Prasad as CEO-Malls w.e.f. September 29, 2025.",
+    "date": "2025-09-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_29092025183024_Changeinmangement_Tanu.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PCBL",
+    "group": "CEO/MD",
+    "headline": "PCBL Chemical Limited has informed the Exchange regarding Resignation of Kaushik Roy as Managing Director of the company w.e.f. November 03, 2025.",
+    "date": "2025-11-03",
+    "attachment": "https://nsearchives.nseindia.com/corporate/PCBL_03112025131133_FinalBMOutcomeheldon3rdNovember2025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PFC",
+    "group": "CEO/MD",
+    "headline": "Power Finance Corporation Limited has informed the Exchange regarding 'Assumption of Addl. Charge of CMD, REC Limited by Smt. Parminder Chopra, CMD, PFC'.",
+    "date": "2025-03-21",
+    "attachment": "https://nsearchives.nseindia.in/corporate/PFC2023_21032025160349_intimation21032025mgtSIGNED.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "POLICYBZR",
+    "group": "CEO/MD",
+    "headline": "PB Fintech Limited has informed the Exchange regarding Appointment of Mr Yashish Dahiya as Chief Executive Officer of the company w.e.f. July 05, 2026.",
+    "date": "2025-08-27",
+    "attachment": "https://nsearchives.nseindia.in/corporate/POLICYBZR_27082025170642_IntimationReg30POLICYBZR27082025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "POWERINDIA",
+    "group": "CEO/MD",
+    "headline": "Hitachi Energy India Limited has informed the Exchange regarding a press release dated May 29, 2025, titled \"Hitachi India appoints N Venu as its Managing Director\".",
+    "date": "2025-05-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HitachiEnergy_29052025113637_StockExchangefiling.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PURVA",
+    "group": "CEO/MD",
+    "headline": "Puravankara Limited has informed the Exchange regarding Outcome of Board Meeting held on May 16, 2025 for issuance of NCDs and appointment of Mr. Mallanna Sasalu as Chief Executive Officer (CEO) South",
+    "date": "2025-05-16",
+    "attachment": "https://nsearchives.nseindia.in/corporate/PURVA_16052025174035_Outcome_of_Board_Meeting_signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: two headlines: (1) re-appointment of the same Managing Director; (2) the headline says Chief Financial Officer but the filing text appoints Mr. Amit Narain Ahuja as Chief Risk Officer \u2014 the exchange headline is wrong."
+   },
+   {
+    "symbol": "RAINBOW",
+    "group": "CEO/MD",
+    "headline": "Rainbow Childrens Medicare Limited has informed the Exchange regarding Appointment of Mr Abrarali Dalal as Chief Executive Officer of the company w.e.f. January 20, 2026.",
+    "date": "2025-11-13",
+    "attachment": "https://nsearchives.nseindia.com/corporate/RAINBOWUSER_13112025175245_Outcome_of_Board_Meeting.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RAYMONDLSL",
+    "group": "CEO/MD",
+    "headline": "Raymond Lifestyle Limited has informed the Exchange regarding a press release dated February 11, 2025, titled \"Sunil Kataria, Managing Director - Raymond Lifestyle, steps down\".",
+    "date": "2025-02-11",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RLL_11022025132758_SE_intimation_-_Press_release.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ROUTE",
+    "group": "CEO/MD",
+    "headline": "ROUTE MOBILE LIMITED has informed the Exchange about change in Management - Re-designation of Mr. Rajdipkumar Gupta as Managing Director, appointment of Gautam Badalia as Chief Executive Officer and c",
+    "date": "2024-12-17",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ROUTE_17122024184544_upload.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RVNL",
+    "group": "CEO/MD",
+    "headline": "Rail Vikas Nigam Limited has informed the Exchange regarding Cessation of Mr Pradeep Gaur as Chairman & Managing Director of the company w.e.f. September 01, 2025.",
+    "date": "2025-08-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RVNL_29082025192151_pardeepgaurcessation.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAILIFE",
+    "group": "CEO/MD",
+    "headline": "Sai Life Sciences Limited has informed the Exchange regarding Appointment of Mr. Krishnamraju Kanumuri as Managing Director & CEO of the company w.e.f. September 01, 2025.",
+    "date": "2025-08-08",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SAILIFE_08082025003652_Intimation_Change_in_Management.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SANOFI",
+    "group": "CEO/MD",
+    "headline": "Sanofi India Limited has submitted the Exchange a copy of the Scrutinizer's report for the Postal Ballot to seek the Members' approval for the appointment of Mr. Rachid Ayari (DIN: 10408699) as the In",
+    "date": "2025-09-11",
+    "attachment": "https://nsearchives.nseindia.in/corporate/COSECSANOFI_11092025195117_BSENSEIntimationPostalBallotSigned.pdf",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the filing only reports government approval for an appointment that took effect before the window."
+   },
+   {
+    "symbol": "SBICARD",
+    "group": "CEO/MD",
+    "headline": "Sbi Cards And Payment Services Limited has informed the Exchange regarding a press release dated April 01, 2025, titled \"Salila Pande Takes Charge as the MD & CEO of SBI Card\".",
+    "date": "2025-04-01",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SBICARDS_01042025121546_SEFilingPressRelease.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SKFINDIA",
+    "group": "CEO/MD",
+    "headline": "SKF India Limited has informed the Exchange regarding Cessation of Mr Mukund Vasudevan as Managing Director & CEO of the company w.e.f. September 30, 2025.",
+    "date": "2025-09-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SKFINDIA25_30092025175306_NSE.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SMLMAH",
+    "group": "CEO/MD",
+    "headline": "SML Isuzu Limited has informed the Exchange about General Updates regarding cessation of Mr. Junya Yamanishi as Director and Managing Director & CEO of the Company and appointment of Mr. Yasushi Nishi",
+    "date": "2025-04-16",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SMLISUZU_16042025181700_003-Director-resig-appt-16-04-2025.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SURYAROSNI",
+    "group": "CEO/MD",
+    "headline": "Surya Roshni Limited has informed the Exchange regarding Resignation of Mr Jitendra J Agarwal as Chief Executive Officer - Lighting & Consumer Durables of the company w.e.f. August 13, 2025.",
+    "date": "2025-08-13",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SURYAROSNI_13082025161343_JA_Resignation_signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "THYROCARE",
+    "group": "CEO/MD",
+    "headline": "Thyrocare Technologies Limited has informed the Exchange about Intimation regarding the appointment of Mr. Rahul Guha, Managing Director and Chief Executive Officer of the Company, as Managing Directo",
+    "date": "2025-08-06",
+    "attachment": "https://nsearchives.nseindia.in/corporate/THYROCARE_06082025175155_SE_Letter_RG_Appointment.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TMPV",
+    "group": "CEO/MD",
+    "headline": "Tata Motors Limited has informed the Exchange regarding Appointment of Mr Shailesh Chandra as Additional Director, Managing Director & CEO as well as KMP of the company w.e.f. October 01, 2025, subjec",
+    "date": "2025-09-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_26092025195942_NSEBSELETTERFINAL.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TORNTPHARM",
+    "group": "CEO/MD",
+    "headline": "Torrent Pharmaceuticals Limited has informed the Exchange regarding Appointment of Mr Aman Mehta as Managing Director of the company w.e.f. August 01, 2025.",
+    "date": "2025-07-28",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TORNTPHARM_28072025171320_ASM.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TVSMOTOR",
+    "group": "CEO/MD",
+    "headline": "TVS Motor Company Limited has informed the Exchange about Elevation of Mr Sudarshan Venu, Managing Director, as Chairman of the Company effective 25th August 2025",
+    "date": "2025-06-05",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_05062025130120_TVSM_SV_ELEVATION_SD.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "UNOMINDA",
+    "group": "CEO/MD",
+    "headline": "UNO Minda Limited has informed the Exchange regarding a press release dated March 30, 2025, titled \"Press Release dated 30th March 2025 titled -Uno Minda Strengthens Governance, appoints Ravi Mehra as",
+    "date": "2025-03-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MINDAIND1_30032025121905_PressRelease.pdf",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+   },
+   {
+    "symbol": "UTIAMC",
+    "group": "CEO/MD",
+    "headline": "UTI Asset Management Company Limited has informed the Exchange regarding Appointment of Mr Vetri Subramaniam as Managing Director & CEO of the company w.e.f. February 01, 2026.",
+    "date": "2025-09-03",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CSUTIAMC_03092025215046_Outcome_of_Board_Meeting.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WAAREERTL",
+    "group": "CEO/MD",
+    "headline": "Waaree Renewable Technologies Limited has informed the Exchange regarding Appointment of Mr Kamlesh Harchandani as CEO-Data centre in the category of SMP of the company w.e.f. September 01, 2025.",
+    "date": "2025-08-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/WAAREERTL_26082025154421_Outcome_of_BM.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "AKUMS",
+   "ANGELONE",
+   "ARVINDFASN",
+   "ASTERDM",
+   "AWFIS",
+   "AXISCADES",
+   "BSOFT",
+   "CENTRALBK",
+   "CGCL",
+   "CONCOR",
+   "CREDITACC",
+   "CYIENT",
+   "DATAPATTNS",
+   "EIEL",
+   "EMBDL",
+   "EPL",
+   "FINPIPE",
+   "GMMPFAUDLR",
+   "GNFC",
+   "GODREJAGRO",
+   "GREAVESCOT",
+   "GRSE",
+   "GSFC",
+   "HEROMOTOCO",
+   "HINDPETRO",
+   "HINDUNILVR",
+   "HYUNDAI",
+   "IDEA",
+   "INDIANB",
+   "INDUSINDBK",
+   "IREDA",
+   "JINDALSTEL",
+   "JSL",
+   "KAJARIACER",
+   "KAYNES",
+   "KTKBANK",
+   "LTM",
+   "LUMAXTECH",
+   "M&M",
+   "MAHSCOOTER",
+   "MARKSANS",
+   "MASTEK",
+   "MAZDOCK",
+   "MIDHANI",
+   "NAM-INDIA",
+   "NATIONALUM",
+   "NESTLEIND",
+   "NHPC",
+   "OBEROIRLTY",
+   "PCBL",
+   "PFC",
+   "POLICYBZR",
+   "POWERINDIA",
+   "RAINBOW",
+   "RAYMONDLSL",
+   "ROUTE",
+   "RVNL",
+   "SAILIFE",
+   "SBICARD",
+   "SKFINDIA",
+   "SMLMAH",
+   "SURYAROSNI",
+   "THYROCARE",
+   "TMPV",
+   "TORNTPHARM",
+   "TVSMOTOR",
+   "UTIAMC",
+   "WAAREERTL"
+  ]
+ },
+ "E6": {
+  "management_filings_without_text": 91,
+  "companies": 60,
+  "with_a_seat_in_the_headline": 0,
+  "rows": [
+   {
+    "date": "2024-11-26",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea-to MTNL - why-are-telecom-stocks-skyrocketing-. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-29",
+    "symbol": "ASTERDM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Aster DM Healthcare Limited with respect to recent news item captioned Aster DM is said to near deal with Blackstone-backed Quality Care. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-12-03",
+    "symbol": "VBL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Varun Beverages Limited with respect to recent news item captioned Varun Beverages shares fall 5% on possible hike in GST rate to 35%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-12-04",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani Energy Solutions preferred bidder for mega HVDC transmission project. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-12-04",
+    "symbol": "STARCEMENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Star Cement Limited with respect to recent news item captioned Star Cement shares surge over 9% on reports of potential acquisition by Adani-led Ambuja Cement.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-12-05",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Power regulator questions transfer of Azure's 2,333 MW share to Adani Green Energy Limited. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-12-12",
+    "symbol": "RPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Reliance Power Limited with respect to recent news item captioned Reliance Power sets up subsidiary for RE business; appoints CEO & COO for new entity. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-03",
+    "symbol": "EPL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from EPL Limited with respect to recent news item captioned Blackstone ropes in Morgan Stanley for sale of controlling stake in packaging firm EPL. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-09",
+    "symbol": "RELIGARE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Religare Ent shares jump 6% after High Courts order makes way for AGM. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-10",
+    "symbol": "IOB",
+    "category": "News Verification",
+    "headline": "News about Indian Overseas Bank. The media had reports that Indian Overseas Bank to sell Rs 11,500 cr NPAs to boost asset quality. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Indian Overseas Bank has vide its letter inter-alia stated,",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-10",
+    "symbol": "NAZARA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Nazara Technologies Limited with respect to recent news item captioned SC stays GST show cause notices to online gaming companies; Delta Corp, Nazara Tech shares surge up to 7%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-20",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "News about Vodafone Idea Limited. The media had reports that Vodafone Idea, Airtel shares in focus as govt plans AGR dues waiver. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Vodafone Idea Limited has vide its letter inter-alia stated,",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-20",
+    "symbol": "INDUSTOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Indus Towers Limited with respect to recent news item captioned Why Vodafone Idea, Indus Towers shares rallied up to 10% today; stock price targets. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-22",
+    "symbol": "LODHA",
+    "category": "News Verification",
+    "headline": "News about Macrotech Developers Limited. The media had reports that Macrotech shares crack 5% amid trademark tussle between brothers Abhishek and Abhidandan Lodha. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Macrotech Developers Limited has vide its letter inter-alia stated,",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-01-23",
+    "symbol": "MAZDOCK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned Mazagon Dock may qualify for a ?70,000 crore submarine project: Exclusive. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-02-06",
+    "symbol": "KALYANKJIL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Kalyan Jewellers India Limited with respect to recent news item captioned Kalyan Jewellers shares fall after promoters create additional pledge on stake. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-02-10",
+    "symbol": "SANSERA",
+    "category": "Outcome of Board Meeting",
+    "headline": "Sansera Engineering Limited has informed the Exchange regarding Outcome of Board Meeting held on February 10, 2025.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SANSERA_10022025184610_Outcome.pdf"
+   },
+   {
+    "date": "2025-02-11",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani Enterprises shares rally 4% on $686 million investment in not-for-profit healthcare initiative. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-02-11",
+    "symbol": "ADANIPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned Bangladesh seeks full power supply restoration from Adani plant. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-02-13",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani Green Energy shares surge 3% amid report of Sri Lanka wind power project withdrawal. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-02-13",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares rally 7% on plans to fund Rs 10,000-crore expansion. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-02-27",
+    "symbol": "NUVAMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Nuvama Wealth Management Limited with respect to recent news item captioned Nuvama Wealth Management stock in focus as PAG explores options to divest 54% stake. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-03-11",
+    "symbol": "LODHA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Macrotech Developers Limited with respect to recent news item captioned Macrotech Developers' shares rise 4% on Rs 279-crore land parcel acquisition in Mumbai. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-03-19",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea in talks with Starlink & other satcom providers: CTO. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-03-20",
+    "symbol": "BHARATFORG",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bharat Forge Limited with respect to recent news item captioned Bharat Forge set to acquire AAM India s axle business, CCI invites public comments. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-03-24",
+    "symbol": "BORORENEW",
+    "category": "News Verification",
+    "headline": "News about BOROSIL RENEWABLES LIMITED. The media had reports that Borosil Renewables set to invest Rs 900 cr to boost solar glass mfg capacity to 10 GW by 2026. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. BOROSIL RENEWABLES LIMITED has vide its letter inter-alia stated,",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-03-24",
+    "symbol": "KEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from KEC International Limited with respect to recent news item captioned CBI Arrests Power Grid Corporation GM & KEC International Executives in Rs. 2.5 Lakh Bribery Scandal. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-03-26",
+    "symbol": "ASHOKLEY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ashok Leyland Limited with respect to recent news item captioned Ashok Leyland stock rises 3% ahead of board meet amid buzz of SML Isuzu acquisition. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-04-07",
+    "symbol": "TMPV",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Tata Motors Limited with respect to recent news item captioned JLR To Pause Exports To US In April On Trump Auto Tariffs. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-04-15",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedantas Rs 50,000 cr investment in Assam: CM Himanta holds talks to prepare detailed plan. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-04-22",
+    "symbol": "DIXON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dixon Technologies (India) Limited with respect to recent news item captioned Dixon Technologies shares gain 6%, mcap hits Rs 1 lakh cr mark; here's why. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-04-24",
+    "symbol": "OLAELEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric shares in focus after Maharashtra moves to shut unlicensed stores, seize vehicles. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-05-05",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani reps meet Trump officials in push to end US bribery cases. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-05-05",
+    "symbol": "OLAELEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola IP may transfer to Bhavish Aggarwal family office. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-05-06",
+    "symbol": "YESBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned YES Bank shares soar 9% amid Japan's SMBC's talks with SBI for stake acquisition. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-05-16",
+    "symbol": "JSWDULUX",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Akzo Nobel India Limited with respect to recent news item captioned Akzo Nobel India shares rally 6% as JSW Paints enters exclusive buyout talks. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-05-19",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Government Rejects Vodafone Idea s AGR Relief Plea Ahead Of Supreme Court Hearing. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-05-21",
+    "symbol": "HGINFRA",
+    "category": "Outcome of Board Meeting",
+    "headline": "H.G. Infra Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2025.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HGINFRA_21052025201025_outcome.pdf"
+   },
+   {
+    "date": "2025-05-21",
+    "symbol": "HGINFRA",
+    "category": "Change in Management",
+    "headline": "H.G. Infra Engineering Limited has informed the Exchange about change in Management",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HGINFRA_21052025205419_outcome.pdf"
+   },
+   {
+    "date": "2025-05-26",
+    "symbol": "DIACABS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Diamond Power Infrastructure Limited with respect to recent news item captioned Adani Group ahead of two others in race for Diamond Power stake. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-06-04",
+    "symbol": "DIXON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dixon Technologies (India) Limited with respect to recent news item captioned Dixon seeks government nod for tie up with China's HKC to make display modules. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-06-10",
+    "symbol": "UNITDSPR",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from United Spirits Limited with respect to recent news item captioned United Spirits' Parent Company Diageo Mulls Stake Sale In IPL Franchise RCB, Sources Say. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-06-24",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares jump over 7% on reports of govt considering relief on &#8377;84,000 crore dues. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-04",
+    "symbol": "NUVAMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Nuvama Wealth Management Limited with respect to recent news item captioned Jane Street effect: Nuvama shares slump 7% after Sebi order. What's the connection?. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-09",
+    "symbol": "HINDZINC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Hindustan Zinc Limited with respect to recent news item captioned Vedanta, HZL shares fall up to 8% after short-seller alleges 'material discrepancies' in financials. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-09",
+    "symbol": "SYRMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Syrma Sgs Technology Limited with respect to recent news item captioned Syrma SGS shares jump 8% on firm's reported Rs 1,800-crore PCB plant in Andhra Pradesh. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-09",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta, HZL shares fall up to 8% after short-seller alleges 'material discrepancies' in financials. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-10",
+    "symbol": "TORNTPOWER",
+    "category": "Shareholders meeting",
+    "headline": "Torrent Power Limited has informed the Exchange regarding Notice of Annual General Meeting to be held on August 05, 2025",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_10072025191218_Notice.pdf"
+   },
+   {
+    "date": "2025-07-11",
+    "symbol": "VIPIND",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from VIP Industries Limited with respect to recent news item captioned VIP Industries promoters in talks to sell stake in company, reports CNBC-TV18; shares rise 3%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-14",
+    "symbol": "ONESOURCE",
+    "category": "Updates",
+    "headline": "Onesource Specialty Pharma Limited: General Update'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ONESOURCECDMO_14072025194531_OneSource_NSE_1.pdf"
+   },
+   {
+    "date": "2025-07-22",
+    "symbol": "TI",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Tilaknagar Industries Limited with respect to recent news item captioned Tilaknagar Industries front-runner to acquire Imperial Blue brand; Stock surges: Exclusive. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-25",
+    "symbol": "JKLAKSHMI",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from JK Lakshmi Cement Limited with respect to recent news item captioned JK Lakshmi, Chettinad in race to acquire Deccan Cements amid Andhra infrastructure push: Report. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-07-31",
+    "symbol": "NUVAMA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Nuvama Wealth Management Limited with respect to recent news item captioned Nuvama shares fall nearly 3% as IT conducts searches at Nuvama Broking. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-08-01",
+    "symbol": "CIPLA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Cipla Limited with respect to recent news item captioned Pharma stocks slump as Trump shoots letters to 17 global drug majors seeking lower prices. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-08-09",
+    "symbol": "NHPC",
+    "category": "General Updates",
+    "headline": "In compliance to Regulation 30 of SEBI LODR, newspaper advertisement clippings, published on 09.08.2025 in Business Standard (Hindi & English) newspapers regarding Notice of 49th AGM of NHPC Limited and e-Voting information is submitted.",
+    "read_status": "failed:http404",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NHPC_09082025131004_Newspaper_advt_49thAGM_09082025_.pdf"
+   },
+   {
+    "date": "2025-08-12",
+    "symbol": "KTKBANK",
+    "category": "Outcome of Board Meeting",
+    "headline": "The Karnataka Bank Limited has submitted to the Exchange the unaudited Standalone and Consolidated financial results for the quarter ended June 30, 2025",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/KTKBANK_12082025182205_resultsjune20251sd.pdf"
+   },
+   {
+    "date": "2025-08-13",
+    "symbol": "SUZLON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Suzlon Energy Limited with respect to recent news item captioned Tata Power, Suzlon sign 6,000 cr deal for 700 MW wind project in Andhra. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-08-14",
+    "symbol": "PATANJALI",
+    "category": "Appointment",
+    "headline": "Patanjali Foods Limited has informed the Exchange regarding Appointment of Shri Durga Shanker Mishra as Non- Executive Independent Director of the company w.e.f. August 14, 2025.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RUCHI_14082025174116_Outcome.pdf"
+   },
+   {
+    "date": "2025-08-19",
+    "symbol": "ROUTE",
+    "category": "Updates",
+    "headline": "ROUTE MOBILE LIMITED has informed the Exchange regarding 'Sustainability Report'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ROUTE_19082025185035_upload.pdf"
+   },
+   {
+    "date": "2025-08-19",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned Waaree Energies share reacts as Enel Green Power deal on verge of collapse. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-08-21",
+    "symbol": "CLEAN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Clean Science And Technology Limited with respect to recent news item captioned Clean Science stock sees heavy volumes following 'punching error' during block trade. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-08-25",
+    "symbol": "MAZDOCK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Mazagon Dock Shipbuilders Limited with respect to recent news item captioned Mazagon Dock rises 4% on buzz of Rs 70,000-cr submarine talks with Germany's Thyssenkrupp. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-08-26",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares slumps 6 percent after government clarifies no fresh discussion on ADR relief. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-09-08",
+    "symbol": "OLAELEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric s financial controls under scrutiny as auditor flags material weakness in inventory controls. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-09-15",
+    "symbol": "REDTAPE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Redtape Limited with respect to recent news item captioned Redtape shares in focus amid reported ongoing income tax investigation. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-09-19",
+    "symbol": "EUREKAFORB",
+    "category": "Updates",
+    "headline": "Eureka Forbes Limited has informed the Exchange regarding 'Intimation Of Schedule Of Analyst/Institutional Investor Meeting Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "read_status": "failed:http404",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SHILPAJAIN_19092025191758_investor_meet.pdf"
+   },
+   {
+    "date": "2025-09-19",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares surge 12% after government says not opposing relief plea. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-09-19",
+    "symbol": "RAILTEL",
+    "category": "Cessation",
+    "headline": "Railtel Corporation Of India Limited has informed the Exchange regarding Cessation of Mr Rameshwar Meena as Non- Executive Director of the company w.e.f. September 10, 2025.",
+    "read_status": "failed:http404",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RAILTEL_19092025192430_Intimation_Cessation_Govt_Nominee_Director.pdf"
+   },
+   {
+    "date": "2025-09-22",
+    "symbol": "KFINTECH",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Kfin Technologies Limited with respect to recent news item captioned General Atlantic plans to sell 10-15% of its stake in KFin Technologies at a 5-8% discount to the current market price.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-09-23",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta shares in focus as Govt denies extension for Cambay Basin oil block. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-09-26",
+    "symbol": "TMPV",
+    "category": "Appointment",
+    "headline": "Tata Motors Limited has informed the Exchange regarding Appointment of Mr P B Balaji as Additional, Non- Executive, Non-Independent Director of the company w.e.f. November 17, 2025, subject to the approval of shareholders of the Company.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_26092025200523_NSEBSELETTERFINAL.pdf"
+   },
+   {
+    "date": "2025-09-26",
+    "symbol": "WAAREEENER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Waaree Energies Limited with respect to recent news item captioned US probes Waaree Energies for alleged duty evasion on solar imports. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-10-01",
+    "symbol": "FORTIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Fortis Healthcare Limited: Fortis Healthcare Limited_POA",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/oct-2025/Fortis%20Healthcare%20Limited_POA_p.pdf"
+   },
+   {
+    "date": "2025-10-01",
+    "symbol": "FORTIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Fortis Healthcare Limited: Fortis Healthcare Limited_RC",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/oct-2025/Fortis%20Healthcare%20Limited_RC_p.pdf"
+   },
+   {
+    "date": "2025-10-20",
+    "symbol": "OLAELEC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Bhavish Aggarwal, Ola Electric execs booked after employee's suicide. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-10-27",
+    "symbol": "INDUSTOWER",
+    "category": "Outcome of Board Meeting",
+    "headline": "Indus Towers Limited has informed to the Exchange regarding Outcome of the Board Meeting pertaining to Financial Results for the second quarter (Q2) and half year ended September 30, 2025",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/BHARTIINFRATEL_27102025194336_SEIntimationOutcome27102025.pdf"
+   },
+   {
+    "date": "2025-10-28",
+    "symbol": "SAMHI",
+    "category": "General Updates",
+    "headline": "Samhi Hotels Limited has informed the Exchange about Investor Presentation on performance of the Company for the quarter & six months ended 30th September 2025, which is enclosed for your information & records.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/Samhi_28102025195906_Disclosure_InvestorPresentation_Q2FY26.pdf"
+   },
+   {
+    "date": "2025-10-29",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Adani entity keen on investing 53k crore in Vadhvan port projects. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-10-29",
+    "symbol": "LXCHEM",
+    "category": "Outcome of Board Meeting",
+    "headline": "Laxmi Organic Industries Limited has submitted to the Exchange, the financial results for the Quarter and Half Year ended September 30, 2025.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LXCHEM_29102025203318_Outcome.pdf"
+   },
+   {
+    "date": "2025-10-29",
+    "symbol": "LXCHEM",
+    "category": "Change in Management",
+    "headline": "Laxmi Organic Industries Limited has informed the Exchange about the Re-Appointment of Independent Director",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LXCHEM_29102025213323_Outcome.pdf"
+   },
+   {
+    "date": "2025-10-30",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares tank 11% after Supreme Court written order on AGR dues creates uncertainty. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-01",
+    "symbol": "FORTIS",
+    "category": "Open Offer",
+    "headline": "Takeover filing with SEBI \u2014 Fortis Healthcare Limited: Fortis Healthcare Limited_PO",
+    "read_status": "no-text:pdf",
+    "attachment": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2025/Fortis%20Healthcare%20Limited_PO_p.pdf"
+   },
+   {
+    "date": "2025-11-03",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned US PE Giant TGH In Talks To Invest Up To $6 Billion In Vodafone Idea. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-10",
+    "symbol": "DRREDDY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited with respect to recent news item captioned Hackers dupe Dr Reddy's Laboratories of &#8377;2.16 crore here's how the cyber fraud unfolded. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-12",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-12",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani plans India's biggest battery storage in Gujarat. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-12",
+    "symbol": "PRESTIGE",
+    "category": "Outcome of Board Meeting",
+    "headline": "Prestige Estates Projects Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "read_status": "skipped:size>60MB",
+    "attachment": "https://nsearchives.nseindia.com/corporate/PRESTIGE_12112025202314_Intimation.pdf"
+   },
+   {
+    "date": "2025-11-17",
+    "symbol": "MPHASIS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from MphasiS Limited with respect to recent news item captioned Blackstone to trim stake in Mphasis via large block deal soon: sources. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-18",
+    "symbol": "INOXGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Inox Green Energy Services Limited with respect to recent news item captioned Indias Inox Green loses grid access for 300 MW wind project as regulator backs revocation. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-19",
+    "symbol": "SAMMAANCAP",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Sammaan Capital Limited with respect to recent news item captioned Sammaan Capital shares hit 10% lower circuit as SC questions 'friendly approach' by CBI in probe against firm. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2025-11-26",
+    "symbol": "VIPIND",
+    "category": "Updates",
+    "headline": "JM Financial Ltd has submitted to the Exchange a post offer advertisement under Regulation 18(12) of the SEBI(SAST) Regulations, 2011, as amended ( \"SEBI (SAST) Regulations\") for the attention of the public shareholders of the company.",
+    "read_status": "no-text:zip",
+    "attachment": "https://nsearchives.nseindia.com/corporate/team_bbodade_26112025153201_VIPIND.zip"
+   }
+  ]
+ },
+ "E7": {
+  "labelled": 48,
+  "mechanical": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 11,
+   "tn": 37,
+   "recall": 0.0,
+   "precision": null
+  },
+  "final_list": {
+   "changes_labelled": 4,
+   "found": 0,
+   "missed": 4,
+   "recall": 0.0
+  },
+  "wrong": [
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "mechanical miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "final miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106845279",
+    "symbol": "GMMPFAUDLR",
+    "kind": "mechanical miss",
+    "note": "Group CFO resigned"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "mechanical miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "final miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106556628",
+    "symbol": "GREAVESCOT",
+    "kind": "mechanical miss",
+    "note": "CFO resigned; new Group CFO"
+   },
+   {
+    "ann_id": "106688626",
+    "symbol": "HINDPETRO",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) appointed CFO"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "mechanical miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "final miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106748308",
+    "symbol": "POWERGRID",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) assumed charge"
+   },
+   {
+    "ann_id": "106723783",
+    "symbol": "SAFARI",
+    "kind": "mechanical miss",
+    "note": "new CFO appointed (redesignation)"
+   },
+   {
+    "ann_id": "106528926",
+    "symbol": "TATACOMM",
+    "kind": "mechanical miss",
+    "note": "CFO appointed"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "mechanical miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "final miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106579463",
+    "symbol": "ZAGGLE",
+    "kind": "mechanical miss",
+    "note": "CFO resigned, interim CFO appointed"
+   }
+  ]
+ },
+ "E8": {
+  "seat_changes": 0,
+  "seat_verified": 0,
+  "ownership": 39,
+  "ownership_verified": 39,
+  "verified_pct": 100.0,
+  "unverified": [],
+  "buyers_profiled": 15,
+  "buyers_quote_verified": 15,
+  "judge_failures": []
+ },
+ "E9": {
+  "timelines": 39,
+  "read": 38,
+  "with_steps": 38,
+  "agree_with_register": 34,
+  "differ": [],
+  "rows": [
+   {
+    "symbol": "360ONE",
+    "read": true,
+    "legs": 1,
+    "steps": 12,
+    "shown": 3,
+    "exchange_rows": 4,
+    "documents_say": 6.26,
+    "register_says": 6.26,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AAVAS",
+    "read": true,
+    "legs": 5,
+    "steps": 23,
+    "shown": 14,
+    "exchange_rows": 6,
+    "documents_say": 48.96,
+    "register_says": 48.96,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANANDRATHI",
+    "read": true,
+    "legs": 2,
+    "steps": 10,
+    "shown": 5,
+    "exchange_rows": 5,
+    "documents_say": 42.72,
+    "register_says": 42.72,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANANTRAJ",
+    "read": true,
+    "legs": 1,
+    "steps": 8,
+    "shown": 4,
+    "exchange_rows": 3,
+    "documents_say": 57.35,
+    "register_says": 57.35,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANGELONE",
+    "read": true,
+    "legs": 2,
+    "steps": 12,
+    "shown": 7,
+    "exchange_rows": 3,
+    "documents_say": 28.91,
+    "register_says": 28.91,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "APTUS",
+    "read": true,
+    "legs": 5,
+    "steps": 7,
+    "shown": 3,
+    "exchange_rows": 9,
+    "documents_say": 23.87,
+    "register_says": 23.87,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWFIS",
+    "read": true,
+    "legs": 2,
+    "steps": 11,
+    "shown": 5,
+    "exchange_rows": 5,
+    "documents_say": 17.01,
+    "register_says": 17.01,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWL",
+    "read": true,
+    "legs": 5,
+    "steps": 9,
+    "shown": 7,
+    "exchange_rows": 10,
+    "documents_say": 63.94,
+    "register_says": 63.94,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CCAVENUE",
+    "read": true,
+    "legs": 1,
+    "steps": 5,
+    "shown": 4,
+    "exchange_rows": 3,
+    "documents_say": 27.36,
+    "register_says": 27.27,
+    "gap": 0.09,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEMPRO",
+    "read": true,
+    "legs": 3,
+    "steps": 20,
+    "shown": 9,
+    "exchange_rows": 2,
+    "documents_say": 67.46,
+    "register_says": 67.46,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CMSINFO",
+    "read": true,
+    "legs": 2,
+    "steps": 8,
+    "shown": 7,
+    "exchange_rows": 1,
+    "documents_say": 0.0,
+    "register_says": 0.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CUPID",
+    "read": true,
+    "legs": 2,
+    "steps": 5,
+    "shown": 1,
+    "exchange_rows": 4,
+    "documents_say": 45.55,
+    "register_says": 45.55,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EMBDL",
+    "read": true,
+    "legs": 3,
+    "steps": 18,
+    "shown": 6,
+    "exchange_rows": 27,
+    "documents_say": 42.66,
+    "register_says": 42.66,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "FIVESTAR",
+    "read": true,
+    "legs": 1,
+    "steps": 12,
+    "shown": 7,
+    "exchange_rows": 5,
+    "documents_say": 18.57,
+    "register_says": 18.57,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJAGRO",
+    "read": true,
+    "legs": 1,
+    "steps": 13,
+    "shown": 6,
+    "exchange_rows": 2,
+    "documents_say": 67.56,
+    "register_says": 67.53,
+    "gap": 0.03,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJCP",
+    "read": true,
+    "legs": 2,
+    "steps": 13,
+    "shown": 8,
+    "exchange_rows": 2,
+    "documents_say": 53.04,
+    "register_says": 53.06,
+    "gap": 0.02,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HCG",
+    "read": true,
+    "legs": 5,
+    "steps": 38,
+    "shown": 7,
+    "exchange_rows": 8,
+    "documents_say": 63.78,
+    "register_says": 63.78,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIACEM",
+    "read": true,
+    "legs": 6,
+    "steps": 15,
+    "shown": 8,
+    "exchange_rows": 9,
+    "documents_say": 75.6,
+    "register_says": 75.6,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDUSTOWER",
+    "read": true,
+    "legs": 4,
+    "steps": 9,
+    "shown": 7,
+    "exchange_rows": 4,
+    "documents_say": 50.0,
+    "register_says": 51.03,
+    "gap": 1.03,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSWDULUX",
+    "read": true,
+    "legs": 4,
+    "steps": 21,
+    "shown": 8,
+    "exchange_rows": 2,
+    "documents_say": 69.76,
+    "register_says": 69.76,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "KIMS",
+    "read": true,
+    "legs": 1,
+    "steps": 7,
+    "shown": 2,
+    "exchange_rows": 2,
+    "documents_say": 34.11,
+    "register_says": 34.11,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MANAPPURAM",
+    "read": true,
+    "legs": 4,
+    "steps": 8,
+    "shown": 6,
+    "exchange_rows": 1,
+    "documents_say": 35.25,
+    "register_says": 35.25,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOTHERSON",
+    "read": true,
+    "legs": 3,
+    "steps": 7,
+    "shown": 1,
+    "exchange_rows": 2,
+    "documents_say": 48.58,
+    "register_says": 48.58,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MTARTECH",
+    "read": false,
+    "legs": 0,
+    "steps": 0,
+    "shown": 0,
+    "exchange_rows": 12,
+    "documents_say": null,
+    "register_says": 31.41,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAZARA",
+    "read": true,
+    "legs": 3,
+    "steps": 21,
+    "shown": 8,
+    "exchange_rows": 6,
+    "documents_say": 35.46,
+    "register_says": 35.46,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ORIENTCEM",
+    "read": true,
+    "legs": 4,
+    "steps": 21,
+    "shown": 10,
+    "exchange_rows": 12,
+    "documents_say": 72.66,
+    "register_says": 72.66,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PFOCUS",
+    "read": true,
+    "legs": 3,
+    "steps": 11,
+    "shown": 8,
+    "exchange_rows": 6,
+    "documents_say": 60.8,
+    "register_says": 60.8,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RBLBANK",
+    "read": true,
+    "legs": 3,
+    "steps": 12,
+    "shown": 4,
+    "exchange_rows": 2,
+    "documents_say": null,
+    "register_says": 0.0,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "read": true,
+    "legs": 4,
+    "steps": 51,
+    "shown": 5,
+    "exchange_rows": 4,
+    "documents_say": 25.83,
+    "register_says": 25.83,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RKFORGE",
+    "read": true,
+    "legs": 1,
+    "steps": 3,
+    "shown": 2,
+    "exchange_rows": 1,
+    "documents_say": null,
+    "register_says": 43.13,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAMMAANCAP",
+    "read": true,
+    "legs": 4,
+    "steps": 16,
+    "shown": 9,
+    "exchange_rows": 2,
+    "documents_say": null,
+    "register_says": 0.0,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SANOFICONR",
+    "read": true,
+    "legs": 4,
+    "steps": 24,
+    "shown": 13,
+    "exchange_rows": 6,
+    "documents_say": 71.27,
+    "register_says": 71.27,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "read": true,
+    "legs": 2,
+    "steps": 12,
+    "shown": 7,
+    "exchange_rows": 2,
+    "documents_say": 44.23,
+    "register_says": 44.23,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SMLMAH",
+    "read": true,
+    "legs": 4,
+    "steps": 28,
+    "shown": 12,
+    "exchange_rows": 2,
+    "documents_say": 58.97,
+    "register_says": 58.97,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SONACOMS",
+    "read": true,
+    "legs": 2,
+    "steps": 5,
+    "shown": 4,
+    "exchange_rows": 1,
+    "documents_say": null,
+    "register_says": 28.02,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "STAR",
+    "read": true,
+    "legs": 2,
+    "steps": 6,
+    "shown": 4,
+    "exchange_rows": 4,
+    "documents_say": 27.86,
+    "register_says": 27.86,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUDARSCHEM",
+    "read": true,
+    "legs": 6,
+    "steps": 26,
+    "shown": 12,
+    "exchange_rows": 9,
+    "documents_say": 8.19,
+    "register_says": 8.19,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIPIND",
+    "read": true,
+    "legs": 3,
+    "steps": 22,
+    "shown": 9,
+    "exchange_rows": 4,
+    "documents_say": 51.73,
+    "register_says": 49.73,
+    "gap": 2.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZENTEC",
+    "read": true,
+    "legs": 3,
+    "steps": 9,
+    "shown": 5,
+    "exchange_rows": 5,
+    "documents_say": 48.51,
+    "register_says": 48.51,
+    "gap": 0.0,
+    "reviewed": ""
+   }
+  ]
+ },
+ "E10": {
+  "price_files_to": "2026-12-01",
+  "sessions": 5,
+  "reported_companies": 39,
+  "reported_trading": 39,
+  "reported_not_trading": [],
+  "listing_unknown": 0,
+  "left_out": [],
+  "delisting_language": [
+   {
+    "symbol": "MANAPPURAM",
+    "filings": 1,
+    "first": "2025-03-27",
+    "passage": "h adversely affects the rights of Existing Promoters, (ii) any re-organization/restructuring/merger/demerger/ voluntary delisting involving the Target Company, (iii) any issuance of equity securities granting superior rights, (iv) divestments exceeding speci\ufb01",
+    "read_as": "stays listed",
+    "in_report": true,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": []
+ },
+ "E11": {
+  "changes": 39,
+  "both_sides_stated": 34,
+  "not_stated": [
+   "360ONE",
+   "ANANTRAJ",
+   "KIMS",
+   "PFOCUS",
+   "STAR"
+  ],
+  "figure_not_in_record": [
+   "CUPID",
+   "VIPIND"
+  ],
+  "route_stated": 39,
+  "no_route": [],
+  "agree_with_register": 29,
+  "differ_from_register": [
+   "AWL",
+   "INDIACEM"
+  ],
+  "open_offer_mismatch": [
+   "ORIENTCEM",
+   "SANOFICONR"
+  ],
+  "rows": [
+   {
+    "symbol": "360ONE",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 7.27,
+    "new_promoter_group": 7.27,
+    "register": 6.26,
+    "register_date": "2025-09-30",
+    "gap": 1.01,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AAVAS",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 48.96,
+    "staying": "n/a",
+    "new_promoter_group": 48.96,
+    "register": 48.96,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANANDRATHI",
+    "status": "completed",
+    "outgoing": 4.58,
+    "incoming": "n/a",
+    "staying": 42.72,
+    "new_promoter_group": 42.72,
+    "register": 42.72,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANANTRAJ",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 57.35,
+    "new_promoter_group": 57.35,
+    "register": 57.35,
+    "register_date": "2025-10-13",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANGELONE",
+    "status": "completed",
+    "outgoing": 6.52,
+    "incoming": "n/a",
+    "staying": 28.91,
+    "new_promoter_group": 28.91,
+    "register": 28.91,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "APTUS",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 23.87,
+    "new_promoter_group": 23.87,
+    "register": 23.87,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Block / bulk deal + Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWFIS",
+    "status": "completed",
+    "outgoing": 3.269,
+    "incoming": "n/a",
+    "staying": 17.01,
+    "new_promoter_group": 17.01,
+    "register": 17.01,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Other + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "AWL",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 56.94,
+    "new_promoter_group": 56.94,
+    "register": 63.94,
+    "register_date": "2025-09-30",
+    "gap": 7.0,
+    "in_record": true,
+    "routes": "Other + Share purchase (buyout) + Block / bulk deal + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CCAVENUE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 27.36,
+    "new_promoter_group": 27.36,
+    "register": 27.27,
+    "register_date": "2025-09-30",
+    "gap": 0.09,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEMPRO",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 67.46,
+    "staying": "n/a",
+    "new_promoter_group": 67.46,
+    "register": 67.46,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CMSINFO",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CUPID",
+    "status": "completed",
+    "outgoing": 3.2,
+    "incoming": "n/a",
+    "staying": 45.55,
+    "new_promoter_group": 45.55,
+    "register": 45.55,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": false,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "EMBDL",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 42.66,
+    "staying": "n/a",
+    "new_promoter_group": 42.66,
+    "register": 42.66,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Merger / scheme + Other",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "FIVESTAR",
+    "status": "completed",
+    "outgoing": 2.9,
+    "incoming": "n/a",
+    "staying": 18.57,
+    "new_promoter_group": 18.57,
+    "register": 18.57,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJAGRO",
+    "status": "completed",
+    "outgoing": 6.47,
+    "incoming": "n/a",
+    "staying": 67.53,
+    "new_promoter_group": 67.53,
+    "register": 67.53,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GODREJCP",
+    "status": "completed",
+    "outgoing": 9.96,
+    "incoming": "n/a",
+    "staying": 53.06,
+    "new_promoter_group": 53.06,
+    "register": 53.06,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Gift / inheritance + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HCG",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 54.45,
+    "staying": 9.3,
+    "new_promoter_group": 63.75,
+    "register": 63.78,
+    "register_date": "2025-09-30",
+    "gap": 0.03,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIACEM",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 81.49,
+    "staying": "n/a",
+    "new_promoter_group": 81.49,
+    "register": 75.6,
+    "register_date": "2025-09-30",
+    "gap": 5.89,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDUSTOWER",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 51.03,
+    "new_promoter_group": 51.03,
+    "register": 51.03,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Block / bulk deal + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "JSWDULUX",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 70.2,
+    "staying": "n/a",
+    "new_promoter_group": 70.2,
+    "register": 69.76,
+    "register_date": "2025-09-30",
+    "gap": 0.44,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": "Read 2026-12-02: the open offer was made in 2025, before the window whose filings are read; the documents of the window state its result (about 0.44% tendered)."
+   },
+   {
+    "symbol": "KIMS",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 34.11,
+    "new_promoter_group": 34.11,
+    "register": 34.11,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MANAPPURAM",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 18.0,
+    "staying": 28.91,
+    "new_promoter_group": 46.91,
+    "register": 35.25,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer + Warrants / convertibles",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": "Read 2026-12-02: the open offer followed the March 2025 agreement, before the window; the new promoter group agrees with the register (41.66%)."
+   },
+   {
+    "symbol": "MOTHERSON",
+    "status": "completed",
+    "outgoing": 9.53,
+    "incoming": "n/a",
+    "staying": 48.6,
+    "new_promoter_group": 48.6,
+    "register": 48.58,
+    "register_date": "2025-09-30",
+    "gap": 0.02,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MTARTECH",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 31.41,
+    "new_promoter_group": 31.41,
+    "register": 31.41,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Market sale / OFS",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAZARA",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 27.15,
+    "staying": 8.31,
+    "new_promoter_group": 35.46,
+    "register": 35.46,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Other + Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ORIENTCEM",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 72.66,
+    "staying": "n/a",
+    "new_promoter_group": 72.66,
+    "register": 72.66,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PFOCUS",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 60.8,
+    "new_promoter_group": 60.8,
+    "register": 60.8,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RBLBANK",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 60.0,
+    "staying": "n/a",
+    "new_promoter_group": 60.0,
+    "register": 0.0,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": 25.83,
+    "staying": "n/a",
+    "new_promoter_group": 25.83,
+    "register": 25.83,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Block / bulk deal + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RKFORGE",
+    "status": "in progress",
+    "outgoing": 3.59,
+    "incoming": "n/a",
+    "staying": 39.54,
+    "new_promoter_group": 39.54,
+    "register": 43.13,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAMMAANCAP",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 41.2,
+    "staying": "n/a",
+    "new_promoter_group": 41.2,
+    "register": 0.0,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Preferential issue + Warrants / convertibles + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SANOFICONR",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 71.27,
+    "staying": "n/a",
+    "new_promoter_group": 71.27,
+    "register": 71.27,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Parent acquired (indirect) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "status": "in progress",
+    "outgoing": 4.09,
+    "incoming": "n/a",
+    "staying": 40.14,
+    "new_promoter_group": 40.14,
+    "register": 44.23,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SMLMAH",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 58.97,
+    "staying": "n/a",
+    "new_promoter_group": 58.97,
+    "register": 58.97,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SONACOMS",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 28.02,
+    "new_promoter_group": 28.02,
+    "register": 28.02,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "STAR",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 27.86,
+    "new_promoter_group": 27.86,
+    "register": 27.86,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUDARSCHEM",
+    "status": "completed",
+    "outgoing": 15.7,
+    "incoming": "n/a",
+    "staying": 8.19,
+    "new_promoter_group": 8.19,
+    "register": 8.19,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIPIND",
+    "status": "in progress",
+    "outgoing": 17.34,
+    "incoming": 22.84,
+    "staying": "n/a",
+    "new_promoter_group": 22.84,
+    "register": 49.73,
+    "register_date": "2025-09-30",
+    "gap": null,
+    "in_record": false,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": "Read 2026-12-02: the open offer followed the July 2025 agreement, before the window; the 2.32-point gap to the register is other promoter-group holders outside the two named (42.35% in total, as the basis line says)."
+   },
+   {
+    "symbol": "ZENTEC",
+    "status": "completed",
+    "outgoing": 0.55,
+    "incoming": "n/a",
+    "staying": 48.51,
+    "new_promoter_group": 48.51,
+    "register": 48.51,
+    "register_date": "2025-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "360ONE",
+   "ANANTRAJ",
+   "AWL",
+   "CUPID",
+   "INDIACEM",
+   "KIMS",
+   "ORIENTCEM",
+   "PFOCUS",
+   "SANOFICONR",
+   "STAR"
+  ]
+ },
+ "E12": {
+  "timeline_rows": 757,
+  "priced": 757,
+  "future_dates": 0,
+  "no_price": 0,
+  "compared": 60,
+  "agree": 60,
+  "differ": [],
+  "second_source": "_all_daily_long.csv",
+  "actions": 8,
+  "actions_borne_out": 8,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 39,
+   "with_both_prices": 39,
+   "with_cagr": 39
+  },
+  "unreviewed": []
+ },
+ "hard_failures": []
+}

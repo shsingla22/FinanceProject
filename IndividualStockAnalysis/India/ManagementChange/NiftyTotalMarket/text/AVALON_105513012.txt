@@ -1,0 +1,1976 @@
+May 26, 2023
+To:
+
+To:
+
+BSE Limited
+Corporate Relationship Department
+PJ towers,
+Dhalal Street,
+Mumbai -400001
+BSE SCRIP CODE: 543896
+
+The Manager
+Listing Department
+The National Stock Exchange of India Limited
+“Exchange Plaza”, Bandra – Kurla Complex,
+Bandra (EAST),
+Mumbai – 400051
+NSE Symbol: AVALON
+
+Sirs,
+Sub: Outcome of Board Meeting and submission of Audited Standalone and Consolidated Financial
+Results for the Financial Year ended 31.03.2023 under Regulation 30 of SEBI (Listing Obligations
+and Disclosure Requirements), Regulations, 2015.
+This is to inform you that:
+1. The Board of Directors at its meeting held today, i.e., on May 26, 2023, commenced at 07.30 PM
+and concluded at 9.30 P.M have approved the Audited Standalone and Consolidated Financial Results
+for the Financial Year ending March 31, 2023, of the Company.
+2. The said Audited Standalone and Consolidated Financial Results for the Financial Year ending March
+31, 2023, with the report of the Auditors are enclosed as an Annexure – A
+3. Press release on the Audited Standalone and Consolidated Financial Results for the Financial Year
+ending March 31, 2023, is enclosed as an Annexure – B
+4. Investor presentation on such Audited Standalone and Consolidated Financial Results for the
+Financial Year ending March 31, 2023, is enclosed as an Annexure – C
+The aforementioned documents shall also be available on the Company’s website at
+https://www.avalontec.com/investors/.
+You are requested to kindly take the above on records.
+Yours sincerely,
+For AVALON TECHNOLOGIES LIMITED
+
+RAJESH V
+
+Digitally signed by RAJESH V
+Date: 2023.05.26 21:24:30
++05'30'
+
+Name of the Person: Dr. V. Rajesh
+Designation: Company Secretary
+Membership Number: F9213
+
+
+Avalon Technologies limited
+(formerly known as Avalon Technologies Private Limited)
+CIN:U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+Visit us at https://www.avalontec.com
+STATEMENT OF CONSOLIDATED FINANCIAL RESULTS FOR THE QUARTER AND YEAR ENDED MARCH 31, 2023
+
+S.No
+
+Particulars
+
+I
+II
+III
+
+Revenue from Operations
+Other Income
+Total Income (I+II)
+
+IV
+
+Expenses:
+Cost of raw materials consumed
+Purchases of Stock-in-Trade
+Changes in Inventories of finished goods, work-in-progress
+and stock in trade
+Employee benefit expenses
+Finance costs
+Depreciation and amortisation expenses
+Other expenses
+Total Expenses
+
+V
+VI
+VII
+VIII
+
+Profit before tax (Before Exceptional items) (III-IV)
+Exceptional items (Refer Note 10)
+Profit before tax (After Exceptional items) (V-VI)
+Tax Expense:
+(1) Current Tax
+(2) Tax of earlier years
+(3) Deferred Tax
+
+IX
+
+Profit for the period / year (VII - VIII)
+
+X
+
+Other Comprehensive Income
+A. i) Items that will not be reclassified to profit or loss
+a) Remeasurements of the defined benefit plans Gratuity
+ii) Income tax expense on remeasurement benefit/(loss) of
+defined benefit plans
+B. i) Items that may be reclassified to profit or loss
+a) Exchange differences in translating the financial
+statements of foreign operations
+Total other comprehensive income A(i+ii) + B(i)
+
+2,718.03
+37.64
+2,755.67
+
+2,326.92
+12.26
+2,339.18
+
+2,097.46
+34.38
+2,131.84
+
+9,447.19
+143.50
+9,590.69
+
+8,407.18
+109.32
+8,516.50
+
+1,762.88
+-
+
+1,566.80
+-
+
+1,389.65
+-
+
+6,238.40
+-
+
+5,608.04
+-
+
+(63.02)
+
+(49.64)
+
+(22.39)
+
+(171.14)
+
+(66.71)
+
+426.65
+95.13
+51.89
+180.41
+
+410.71
+85.71
+50.36
+197.01
+
+333.70
+82.82
+48.16
+160.56
+
+1,605.45
+347.92
+196.55
+646.58
+
+1,313.53
+248.47
+180.02
+576.83
+
+2,453.94
+
+2,260.95
+
+1,992.50
+
+8,863.76
+
+7,860.18
+
+301.73
+301.73
+
+78.23
+78.23
+
+139.34
+139.34
+
+726.93
+726.93
+
+656.32
+199.90
+856.22
+
+70.50
+4.15
+74.65
+227.08
+
+33.15
+(12.25)
+20.90
+57.33
+
+29.92
+(16.13)
+19.00
+32.79
+106.55
+
+160.30
+41.60
+201.90
+525.03
+
+138.72
+(16.13)
+59.05
+181.64
+674.58
+
+(4.57)
+
+1.15
+
+1.06
+
+(6.80)
+
+5.02
+
+1.26
+
+(0.35)
+
+(0.30)
+
+1.81
+
+(1.41)
+
+6.32
+
+(14.47)
+
+(16.26)
+
+(72.03)
+
+(27.45)
+
+(13.67)
+
+(15.50)
+
+(77.02)
+
+(23.84)
+
+230.09
+
+43.66
+
+91.05
+
+448.01
+
+650.74
+
+227.08
+-
+
+57.33
+-
+
+105.32
+1.23
+
+525.03
+-
+
+632.08
+42.50
+
+Other comprehensive income/(loss) for the period /
+year
+Attributable to:
+Equity holders of the parent
+Non-controlling interests
+
+3.01
+-
+
+(13.67)
+-
+
+(14.42)
+(1.08)
+
+(77.02)
+-
+
+(19.28)
+(4.56)
+
+Total comprehensive income for the period / year
+Attributable to:
+Equity holders of the parent
+Non-controlling interests
+
+230.09
+-
+
+43.66
+-
+
+90.90
+0.15
+
+448.01
+-
+
+612.80
+37.94
+
+115.91
+
+113.36
+
+15.97
+
+115.91
+
+15.97
+
+5,254.28
+
+871.87
+
+9.27
+9.08
+
+11.31
+11.31
+
+Total Comprehensive Income for the period / year
+(IX+X)
+
+XII
+
+Profit for the period / year
+Attributable to:
+Equity holders of the parent
+Non-controlling interests
+
+XIV
+
+(Rs, in Millions)
+For the Year Ended
+31 Mar'23
+31 Mar'22
+Audited
+Audited
+
+3.01
+
+XI
+
+XIII
+
+For the Quarter Ended
+31 Mar'23
+31 Dec'22
+31 Mar'22
+Refer Note 6 Refer Note 6 Refer Note 6
+
+XV
+
+Paid up Equity Share Capital (Nominal Value of Rs. 2
+each)
+
+XVI
+
+Other Equity
+
+XVII Earnings Per Equity Share (Nominal value per share ₹
+2/-) (Not annualised)
+(a) Basic (In ₹ )
+(b) Diluted (In ₹ )
+
+3.96
+3.82
+
+1.01
+0.98
+
+1.88
+1.88
+
+KUNHAME
+D BICHA
+
+Digitally signed by
+KUNHAMED BICHA
+Date: 2023.05.26
+20:45:38 +05'30'
+
+
+Avalon Technologies limited
+(formerly known as Avalon Technologies Private Limited)
+CIN:U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+Visit us at https://www.avalontec.com
+Notes:
+1. STATEMENT OF CONSOLIDATED ASSETS AND LIABILITIES
+
+S.No
+A.
+
+B.
+
+Particulars
+ASSETS
+Non-Current Assets
+(a) Property, plant and equipment
+(b) Capital Work in Progress
+(c) Right-of-Use assets
+(d) Intangible Assets
+(e) Financial Assets
+(i) Other financial assets
+(f) Deferred Tax Asset (Net)
+(g) Tax assets (Net)
+(h) Other Non Current Assets
+Total non-current assets
+
+As at
+March 31, 2023
+Audited
+
+(Rs. In Millions)
+As at
+March 31, 2022
+Audited
+
+908.72
+152.78
+342.16
+24.46
+
+892.01
+19.65
+243.94
+6.28
+
+53.18
+130.34
+23.25
+31.66
+1,666.55
+
+52.80
+158.58
+17.32
+0.84
+1,391.42
+
+Current Assets
+(a) Inventories
+(b) Financial Assets
+(i) Trade Receivables
+(ii) Cash and Cash Equivalents (Refer Note 11)
+(iii) Bank Balances other than (ii) above
+(iv) Other Financial Assets
+(c) Other Current Assets
+Total current assets
+
+3,178.99
+
+2,330.22
+
+2,062.01
+4,219.03
+3.45
+37.66
+635.46
+10,136.60
+
+1,773.73
+77.59
+23.80
+13.18
+284.34
+4,502.86
+
+TOTAL ASSETS
+
+11,803.15
+
+5,894.28
+
+EQUITY AND LIABILITIES
+Equity
+(a) Equity Share Capital
+(b) Other Equity
+Total equity
+
+115.91
+5,254.28
+5,370.19
+
+15.97
+871.87
+887.84
+
+Liabilities
+Non-Current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Lease Liabilities
+(iii) Other Financial Liabilities
+(b) Provisions
+Total non-current liabilities
+
+655.95
+292.07
+9.88
+114.12
+1,072.02
+
+741.83
+168.74
+19.65
+86.08
+1,016.30
+
+2,406.70
+65.01
+
+2,198.70
+65.96
+
+16.61
+1,401.12
+907.85
+528.53
+15.71
+19.41
+5,360.94
+
+11.89
+1,173.01
+126.89
+359.26
+11.13
+43.30
+3,990.14
+
+Total Liabilities
+
+6,432.96
+
+5,006.44
+
+TOTAL EQUITY AND LIABILITIES
+
+11,803.15
+
+5,894.28
+
+Current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Lease Liabilities
+(iii) Trade Payables
+(a) Micro and small enterprises
+(b) Others
+(iv) Other Financial Liabilities
+(b) Other Current Liabilities
+(c) Provisions
+(d) Current tax Liabilities (Net)
+Total current liabilities
+
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:46:02 +05'30'
+
+
+Avalon Technologies limited
+(formerly known as Avalon Technologies Private Limited)
+CIN:U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+Visit us at https://www.avalontec.com
+Notes:
+2. CONSOLIDATED STATEMENT OF CASH FLOWS
+
+S.No
+A
+
+B
+
+C
+
+As at
+March 31, 2023
+Audited
+
+(Rs. In Millions)
+As at
+March 31, 2022
+Audited
+
+726.93
+
+856.22
+
+244.37
+(3.61)
+(0.35)
+14.05
+196.55
+1.04
+(0.15)
+33.19
+(79.20)
+(19.51)
+2.97
+64.76
+1,181.04
+
+209.06
+(5.01)
+(0.80)
+15.99
+180.02
+(1.96)
+(3.88)
+34.29
+(199.90)
+(8.94)
+(12.60)
+24.53
+1,087.02
+
+Movements in working capital :
+(Increase) / decrease in trade and other receivables
+(Increase) / decrease in inventories
+(Increase) / decrease in other assets
+Increase / (decrease) in trade payables
+Increase / (decrease) in provisions
+Increase / (decrease) in other liabilities
+Cash generated from operations
+Income Tax paid
+Net cash generated/(used) by operating activities (A)
+
+(242.72)
+(861.73)
+(219.50)
+168.07
+26.53
+4.12
+55.80
+(189.16)
+(133.36)
+
+63.50
+(812.47)
+(105.65)
+10.69
+18.02
+20.70
+281.81
+(125.24)
+156.57
+
+Cash flow from investing activities
+(Acquisition)/ Proceeds from Sale of Property, Plant & Equipment
+Interest received
+Payments for Acquisition of Investments in Subsidiaries
+Net cash used in investing activities (B)
+
+(272.96)
+2.30
+(0.00)
+(270.66)
+
+(177.41)
+4.73
+(11.00)
+(183.68)
+
+798.24
+4,016.28
+(36.69)
+242.92
+54.23
+(169.35)
+(80.09)
+(283.18)
+4,542.37
+
+(56.62)
+(11.18)
+(37.79)
+377.24
+(107.69)
+(111.24)
+(72.13)
+(0.01)
+(188.94)
+(208.35)
+
+3.09
+
+(0.33)
+
+4,141.44
+
+(235.79)
+
+77.59
+4,219.03
+
+313.38
+77.59
+
+Particulars
+Cash flow from operating activities
+Net Profit before tax and Extraordinary items
+Adjustments for :
+Finance costs recognised in profit or loss
+Interest Income recognised in profit or loss
+(Gain) / Loss on disposal of property, plant and equipment
+Allowance for Expected Credit Loss
+Depreciation and Amortisation
+Provision for Gratuity
+Provision for Leave Encashment
+Preference Dividend
+Loan Forgiveness - Payroll Protection Program
+Loan Forgiveness - Other Debt
+Amounts no longer payable written back
+Employee Share based Payment
+Net foreign exchange (gain) / loss - Unrealised
+
+Cash flow from financing activities
+Proceeds from issue of Equity shares
+Receipt of Share Application Money from Anchor Investors
+Buyback of Common Stock
+Buyback of Preferred Stock
+Dividends paid on preference shares
+Proceeds from Non-Current borrowings
+Repayment of Non-Current borrowings
+Proceeds from / (Repayment) of Current borrowings
+Repayment of Lease liability
+Refund of share application money
+Interest paid
+Net cash (used in)/generated by financing activities (C)
+Add: Effects of exchange differences on restatement of foreign
+currency cash and cash equivalents (D)
+Net Increase/(Decrease) in cash and cash equivalents
+(A)+(B)+(C)+(D)
+Net increase in cash and cash equivalents
+Cash and cash equivalents at the beginning of the year
+Cash and Cash equivalents at the end of the year
+
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:46:16 +05'30'
+
+
+Avalon Technologies Limited
+(formerly known as Avalon Technologies Private Limited)
+CIN: U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+visit us at https://www.avalontec.com
+Notes to Statement of Consolidated financial results for the quarter and year ended March 31, 2023
+Notes:
+3
+
+Subsequent to the year end, Avalon Technologies Limited ("the Company") has completed the Initial Public Offering of 19,839,446 equity
+shares of face value of ₹2 each at an issue price of ₹436 per equity share, consisting of a fresh issue of 7,339,449 equity shares aggregating to
+₹3,200 Million and an offer for sale of 12,499,997 equity shares aggregating to ₹5,450 Million. The equity shares of the Company were listed
+on National Stock Exchange of India Limited (NSE) and BSE Limited (BSE) w.e.f April 18, 2023.
+Accordingly, the above Statement of Consolidated Financial Results for the quarter and year ended March 31, 2023 ("the Statement") are
+drawn up for the first time in accordance with the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations 2015,(" the Listing Regulations") as amended.
+
+4
+
+The Company has adopted Indian Accounting Standards from the year ended March 31, 2023 with the date of transition as April 1, 2021.
+Accordingly, the above financial results have been prepared in accordance with the recognition and measurement principles laid down in
+Indian Accounting Standards ("Ind AS"), prescribed under Section 133 of the Companies Act, 2013 and other accounting principles generally
+accepted in India and in compliance with Regulation 33 of Listing Regulations.
+
+5
+
+The above financial results have been reviewed by the Audit Committee and approved by the Board of Directors at their respective meetings
+held on May 26, 2023. The Auditors have carried out an audit of the results for the year ended March 31, 2023 and has issued an unmodified
+opinion thereon.
+
+6
+
+(a) The Consolidated Financial Results for the quarters ended March 31 2023 and March 31 2022 is the balancing figure between the audited
+figures in respect of the full financial year and the unpublished year to date figures up to the third quarter of the respective financial year,
+which has not been subject to an audit or review by the Statutory Auditors. Further, the Consolidated Financial Results for the quarter ended
+December 31, 2022 has also not been subject to an audit or review by the Statutory Auditors. However, the management has exercised
+necessary diligence to ensure that the financial results for these periods provide a true and fair view of the Company's affairs.
+(b) The Consolidated Financial Results for the year ended March 31, 2022, has been prepared by the management of the Company by
+following the mandatory exceptions and optional exemptions available as per Ind AS 101 for the transition date of 1st April 2021 and after
+making suitable adjustments in respect of recognition and measurement principles based on the respective audited Consolidated financial
+statements as at and for the year ended March 31, 2022 which were prepared in accordance with the Indian GAAP and approved by the Board
+of Directors.
+
+7
+
+The Consolidated Financial Results of the Company and its subsidiaries (the Company and its subsidiaries collectively referred to as 'the
+Group') includes results of the following entities.
+Name of the Entity
+Avalon Technologies Limited
+Avalon Technology and Services Private Limited, India
+Sienna Ecad Technologies Private Limited, India
+ABV Electronics, Inc. (D/B/A Sienna Corporation), United States of America
+
+8
+
+Relationship
+Holding Company
+Wholly Owned Subsidiary
+
+The Group operates in only one reportable business segment i.e. providing Electronics Manufacturing Services (EMS) with capabilities in
+printed circuit board assembly, custom cable and wire harnesses, etc., as determined by the chief operating decision maker, in accordance
+with Ind AS 108 “Operating Segments”.
+
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:46:34 +05'30'
+
+
+Avalon Technologies Limited
+(formerly known as Avalon Technologies Private Limited)
+CIN: U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+visit us at https://www.avalontec.com
+Notes to Statement of Consolidated financial results for the quarter and year ended March 31, 2023
+9
+
+(a) The Shareholders in their extra-ordinary general meeting of the Company held on June 27, 2022 approved sub-division of each fully paid
+up equity share of nominal value of ₹100/- , into fifty equity shares having a face value of ₹2/- each. As a result of the same, the issued share
+capital has changed from 1,59,667 Equity Shares of ₹100/- each to 79,83,350 Equity Shares of ₹2/- each. Consequently, the Authorised Share
+Capital of the Company is changed to ₹220 millions divided into 8,50,00,000 Equity Shares of ₹2 each and 5,00,000 Preference Shares of
+₹100/-each.
+(b) As per recommendation of the Board of Directors in their meeting held on June 24, 2022 and approval of the shareholders dated June 27,
+2022 the Company has issued 4,79,00,100 bonus equity shares of face value of ₹ 2/- each in ratio of 6:1 (i.e. 6 Bonus Shares for every 1
+Equity Share), which were allotted to the shareholders on June 27, 2022. Consequently, the issued, subscribed and paid-up share capital has
+increased to ₹111.76 millions comprising of 5,58,83,450 equity shares of face value of ₹ 2/- each.
+As required under Ind AS 33 "Earnings per share" the effect of sub-division [(a) above] and bonus issue [(b) above] has been adjusted
+retrospectively for the purpose of computing earnings per share for all the periods presented.
+(c) Pursuant to the resolution passed in the extra-ordinary general meeting of the company held on February 8, 2023, 350,000 convertible
+preference shares of ₹100/- each has been converted into 97,796 equity shares of ₹ 2/- each.
+(d) The Company has also completed two pre-IPO placements during the year aggregating to ₹1,600 Million, consisting of ₹800 million of
+primary issuance and Rs 800 million of secondary share sales. The first pre-IPO issue consisted of 7,98,339 Equity shares of ₹2 each at
+₹375.78 per share and the second pre-IPO issue consisted of 11,73,543 Equity shares of ₹2 each at ₹426.06 per share.
+
+10 Exceptional item for the year ended March 31, 2022, represents the amount of loan forgiveness recognised by the company's subsidiary in
+USA in respect of the Pay check Protection Program loans availed by it during the FY 20-21 under the new federal program designed to
+support small businesses during the Covid 19 pandemic. The company's subsidiary had utilised the loan proceeds for eligible purposes and
+based on its application, the loans were approved for total forgiveness by the relevant authorities.
+11 Cash and Cash Equivalents includes ₹ 4,016.28 Million being the amount received from Anchor investors in connection with the IPO that was
+held in escrow account as at the year end, as required under the extant SEBI Regulations in this regard.
+12 Reconciliation of net profit and equity between financial results as per Ind AS and as previously reported under 'Previous GAAP' as at March
+31, 2022 and for quarter/ year then ended are as under;
+Reconciliation of total equity between previous GAAP and Ind AS
+Particulars
+Total equity (shareholders’ funds) under previous GAAP
+Ind AS Adjustments
+Allowance for Expected Credit Loss on Trade Receivables
+Accounting for Leases as per Ind AS 116
+Measurement of Financial Liabilities at Amortised Cost
+Measurement of Financial Assets at amortised cost
+Reclassification of Preference Share Capital
+Deferred Tax Adjustments on the above (net)
+Impact of errors/ prior period errors:
+- Valuation of Inventory
+- Income tax for earlier years
+Impact of Common Control Business Combination:
+- Net Impact of Reserves and surplus as per IGAAP of subsidiaries consolidated in the respective heads
+other equity in accordance with pooling of interest method including restatement of prior periods under
+common control business combination
+- Net Impact of elimination of unrealised profit on intra group inventory movement restated in prior
+periods under common control business combination
+- Net Impact of foreign currency translation reserve recognised in respect of foreign subsidiary, restated in
+prior periods under common control business combination
+Total adjustment to equity
+Total equity under Ind AS
+
+As at
+March 31, 2022
+2,953.39
+(2.96)
+(18.02)
+0.22
+3.93
+(387.46)
+6.84
+(90.03)
+16.16
+
+(1,549.43)
+
+(17.36)
+(27.44)
+(2,065.55)
+887.84
+signed by
+KUNHAME Digitally
+KUNHAMED BICHA
+2023.05.26
+D BICHA Date:
+20:46:48 +05'30'
+
+
+Avalon Technologies Limited
+(formerly known as Avalon Technologies Private Limited)
+CIN: U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+visit us at https://www.avalontec.com
+Notes to Statement of Consolidated financial results for the quarter and year ended March 31, 2023
+Reconciliation of total comprehensive income
+Particulars
+
+Quarter ended
+March 31, 2022
+
+For the year
+ended
+March 31, 2022
+
+Refer Note 6a
+108.80
+
+435.33
+
+0.79
+(4.24)
+(0.09)
+0.41
+(9.63)
+1.10
+
+3.16
+(15.44)
+(0.48)
+1.45
+(49.98)
+2.76
+
+(1.87)
+16.16
+(15.09)
+
+(1.87)
+16.16
+(15.09)
+
+9.20
+
+295.18
+
+1.76
+
+7.02
+
+- Net Impact of foreign currency translation reserve recognised in respect of foreign subsidiary, restated in
+prior periods under common control business combination
+
+(16.26)
+
+(27.45)
+
+Total adjustments to P&L
+Total comprehensive income under Ind AS
+
+(17.75)
+91.05
+
+215.41
+650.74
+
+Profit as per previous GAAP
+Ind AS Adjustments
+Allowance for Expected Credit Loss on Trade Receivables
+Accounting for Leases as per Ind AS 116
+Measurement of Financial Liabilities at Amortised Cost
+Measurement of Financial Assets at amortised cost
+Reclassification of Preference Dividend
+Deferred Tax Adjustments on the above (net)
+Impact of errors/ prior period errors:
+- Valuation of Inventory
+- Income tax for earlier years
+- Measurement of Deferred Tax Assets/ Liabilities
+Impact of Common Control Business Combination:
+- Net Impact of Reserves and surplus as per IGAAP of subsidiaries consolidated in the respective heads
+other equity in accordance with pooling of interest method including restatement of prior periods under
+common control business combination
+- Net Impact of elimination of unrealised profit on intra group inventory movement restated in prior
+periods under common control business combination
+
+13 Number of employee stock options granted and outstanding as at March 31, 2023 is 17,79,750. No options were due for exercise during the
+quarter and year ended March 31, 2023.
+14 The previous period figures have been re-grouped wherever necessary to conform to current period's presentation.
+
+For Avalon Technologies Limited
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:47:01 +05'30'
+
+Chennai
+Dated : May 26, 2023
+
+Kunhamed Bicha
+Chairman & Managing Director
+
+
+Avalon Technologies limited
+(formerly known as Avalon Technologies Private Limited)
+CIN:U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+Visit us at https://www.avalontec.com
+STATEMENT OF STANDALONE FINANCIAL RESULTS FOR THE QUARTER AND YEAR ENDED MARCH 31, 2023
+
+S.No
+
+Particulars
+
+I
+II
+III
+
+Revenue from Operations
+Other Income
+Total Income (I+II)
+
+IV
+
+Expenses:
+Cost of raw materials consumed
+Purchases of Stock-in-Trade
+Changes in Inventories of finished goods, work-in-progress and
+stock in trade
+Employee benefit expenses
+Finance costs
+Depreciation and amortisation expenses
+Other expenses
+
+1,231.13
+17.72
+1,248.85
+
+1,116.72
+9.02
+1,125.74
+
+4,793.71
+48.84
+4,842.55
+
+4,345.62
+74.45
+4,420.07
+
+980.53
+-
+
+943.98
+-
+
+866.74
+-
+
+3,683.19
+-
+
+3,341.83
+-
+
+(54.74)
+
+(30.38)
+
+(3.31)
+
+(131.86)
+
+(31.25)
+
+103.93
+46.23
+13.98
+72.12
+
+102.39
+39.35
+12.41
+103.41
+
+87.73
+25.34
+14.03
+55.30
+
+416.50
+176.43
+48.70
+265.26
+
+345.68
+123.83
+56.56
+219.04
+
+1,162.05
+
+1,171.16
+
+1,045.83
+
+4,458.22
+
+4,055.69
+
+198.40
+198.40
+
+77.69
+77.69
+
+79.91
+79.91
+
+384.33
+384.33
+
+364.38
+364.38
+
+50.29
+2.42
+52.71
+145.69
+
+19.07
+0.95
+20.02
+57.67
+
+23.27
+(16.13)
+0.54
+7.68
+72.23
+
+95.95
+4.69
+100.64
+283.69
+
+106.07
+(16.13)
+2.13
+92.07
+272.31
+
+(1.17)
+
+(0.80)
+
+0.60
+
+(3.92)
+
+2.40
+
+0.29
+
+0.20
+
+(0.17)
+
+0.99
+
+(0.70)
+
+(0.88)
+
+(0.60)
+
+0.43
+
+(2.93)
+
+1.70
+
+Total Comprehensive Income for the period / year (IX+X)
+
+144.81
+
+57.07
+
+72.66
+
+280.76
+
+274.01
+
+Paid up Equity share Capital (Nominal Value Rs. 2 each)
+
+115.91
+
+113.36
+
+15.97
+
+115.91
+
+15.97
+
+6,454.03
+
+2,238.87
+
+5.00
+4.89
+
+4.87
+4.87
+
+Profit before tax (Before Exceptional items) (III-IV)
+Exceptional items
+Profit before tax (After Exceptional items) (V-VI)
+Tax Expense:
+(1) Current Tax
+(2) Tax of earlier years
+(3) Deferred Tax
+
+IX
+
+Profit for the period / year (VII - VIII)
+
+X
+
+Other Comprehensive Income
+A. i) Items that will not be reclassified to profit or loss
+a) Remeasurements of the defined benefit plans Gratuity
+ii) Income tax expense on remeasurement benefit/(loss) of
+defined benefit plans
+Total other comprehensive income A(i+ii)
+
+XI
+XII
+
+(Rs. In Millions)
+For the Year Ended
+31 Mar'23
+31 Mar'22
+Audited
+Audited
+
+1,330.99
+29.46
+1,360.45
+
+Total Expenses
+V
+VI
+VII
+VIII
+
+For the Quarter Ended
+31 Mar'23
+31 Dec'22
+31 Mar'22
+Refer Note 6
+Refer Note 6
+Refer Note 6
+
+XIII
+
+Other Equity
+
+XIV
+
+Earnings Per Equity Share
+(Nominal value per share ₹ 2/-)
+(Not annualised)
+(a) Basic (In ₹ )
+(b) Diluted (In ₹ )
+
+2.51
+2.44
+
+1.02
+0.99
+
+1.29
+1.29
+
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:47:13 +05'30'
+
+
+Avalon Technologies limited
+(formerly known as Avalon Technologies Private Limited)
+CIN:U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+Visit us at https://www.avalontec.com
+Notes:
+1. STATEMENT OF STANDALONE ASSETS AND LIABILITIES
+As at
+March 31, 2023
+Audited
+
+(Rs. In Millions)
+As at
+March 31, 2022
+Audited
+
+392.37
+121.89
+66.54
+2.01
+
+367.85
+19.65
+55.10
+1.88
+
+875.95
+156.44
+7.46
+1,622.66
+
+873.84
+154.38
+11.16
+0.02
+1,483.87
+
+1,735.34
+
+1,143.22
+
+1,319.67
+4,199.25
+3.37
+30.00
+530.65
+7,818.28
+
+1,410.55
+52.91
+17.11
+2.43
+328.07
+2,954.29
+
+TOTAL ASSETS
+
+9,440.94
+
+4,438.16
+
+EQUITY AND LIABILITIES
+Equity
+(a) Equity Share Capital
+(b) Other equity
+Total equity
+
+115.91
+6,454.03
+6,569.94
+
+15.97
+2,238.87
+2,254.84
+
+198.12
+48.94
+0.24
+66.26
+313.56
+
+206.62
+39.78
+52.11
+298.51
+
+1,020.80
+6.25
+
+1,186.90
+4.64
+
+7.09
+641.73
+847.74
+11.70
+7.24
+14.89
+2,557.44
+
+10.71
+557.30
+70.13
+13.64
+5.80
+35.69
+1,884.81
+
+Total Liabilities
+
+2,871.00
+
+2,183.32
+
+TOTAL EQUITY AND LIABILITIES
+
+9,440.94
+
+4,438.16
+
+S.No
+A.
+
+Particulars
+ASSETS
+Non-Current Assets
+(a) Property, plant and equipment
+(b) Capital Work in Progress
+(c) Right-of-Use assets
+(d) Intangible Assets
+(e) Financial Assets
+(i) Investments
+(ii) Other Financial Assets
+(f) Deferred Tax Asset (Net)
+(g) Other Non Current Assets
+Total non-current assets
+Current Assets
+(a) Inventories
+(b) Financial Assets
+(i) Trade Receivables
+(ii) Cash and Cash Equivalents (Refer Note 9)
+(iii) Bank balances other than (ii) above
+(iv) Other Financial Assets
+(c) Other Current Assets
+Total current assets
+
+B.
+
+Liabilities
+Non-Current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Lease Liabilities
+(iii) Other Financial Liabilities
+(b) Provisions
+Total non-current liabilities
+Current Liabilities
+(a) Financial Liabilities
+(i) Borrowings
+(ii) Lease Liabilities
+(iii) Trade Payables
+a) Micro and small enterprises
+b) Others
+(iv) Other Financial Liabilities
+(b) Other Current Liabilities
+(c) Provisions
+(d) Current tax Liabilities (Net)
+Total current liabilities
+
+signed by
+KUNHAME Digitally
+KUNHAMED BICHA
+2023.05.26
+D BICHA Date:
+20:47:30 +05'30'
+
+
+Avalon Technologies limited
+(formerly known as Avalon Technologies Private Limited)
+CIN:U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+Visit us at https://www.avalontec.com
+Notes:
+2. STATEMENT OF STANDALONE CASH FLOWS
+
+S.No
+A
+
+As at
+March 31, 2023
+Audited
+
+(Rs. In Millions)
+As at
+March 31, 2022
+Audited
+
+384.33
+
+364.38
+
+126.06
+(14.59)
+(17.86)
+1.74
+0.86
+48.70
+(8.86)
+(7.29)
+(15.85)
+48.66
+545.90
+
+123.35
+(17.26)
+(12.20)
+(1.13)
+9.72
+56.56
+(7.44)
+(4.86)
+24.53
+535.65
+
+89.14
+(592.12)
+(218.45)
+96.66
+27.82
+(20.77)
+(71.82)
+(116.75)
+(188.57)
+
+230.74
+(393.43)
+(205.56)
+(93.83)
+19.09
+(32.28)
+60.38
+(102.86)
+(42.48)
+
+(188.53)
+14.59
+17.86
+(0.00)
+(156.08)
+
+(69.88)
+17.26
+12.20
+(11.00)
+(51.42)
+
+Proceeds from issue of shares
+Receipt of Share Application Money from Anchor Investors
+Proceeds from Non current Borrowings
+Repayment of Non-Current Borrowings
+Proceeds/Repayment of Current Borrowings
+Repayment of Lease liability
+Dividend paid on Preference Shares
+Refund of share application money
+Interest paid
+Net cash used in financing activities
+
+798.24
+4,016.28
+82.31
+(55.81)
+(166.10)
+(11.61)
+(3.50)
+(170.53)
+4,489.28
+
+179.05
+(79.91)
+(75.69)
+(8.21)
+(3.50)
+(0.01)
+(107.68)
+(95.95)
+
+Net increase in cash and cash equivalents
+Cash and cash equivalents at the beginning of the year
+Effects of exchange rate changes on the balance of cash and cash equivalents
+held in foreign currencies
+Cash and Cash equivalents at the end of the year
+
+4,144.63
+52.91
+
+(189.85)
+243.32
+
+1.71
+
+(0.56)
+
+4,199.25
+
+52.91
+
+Particulars
+Cash flow from operating activities
+Net profit before tax and extraordinary items
+Adjustments for :
+Finance costs recognised in profit or loss
+Interest Income recognised in profit or loss
+Dividend Income recognised in profit or loss
+(Gain) / Loss on disposal of property, plant and equipment
+Allowance for expected credit loss
+Employee Share Based Payment
+Depreciation and Amortisation
+Impairment of property, plant and equipment
+Provision for Gratuity
+Provision for Leave Encashment
+Amount no longer payable written back
+Net foreign exchange (gain) / loss - Unrealised
+Movements in working capital :
+(Increase) / decrease in trade and other receivables
+(Increase) / decrease in inventories
+(Increase) / decrease in other assets
+Increase / (decrease) in trade payables
+Increase / (decrease) in provisions
+Increase / (decrease) in other liabilities
+Cash generated from operations
+Income Tax paid
+Net cash generated by operating activities
+
+B
+
+Cash flow from investing activities
+(Acquisition)/Proceeds from sale of property, plant and equipment
+Interest received
+Dividend income
+Investments/Loans made during the year
+Net cash used in investing activities
+
+C
+
+Cash flow from financing activities
+
+signed by
+KUNHAME Digitally
+KUNHAMED BICHA
+2023.05.26
+D BICHA Date:
+20:47:42 +05'30'
+
+
+Avalon Technologies Limited
+(formerly known as Avalon Technologies Private Limited)
+CIN: U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+visit us at https://www.avalontec.com
+Notes to Statement of Standalone financial results for the quarter and year ended March 31, 2023
+Notes:
+3
+
+Subsequent to the year end, Avalon Technologies Limited ("the Company") has completed the Initial Public Offering of 19,839,446 equity
+shares of face value of ₹2 each at an issue price of ₹436 per equity share, consisting of a fresh issue of 7,339,449 equity shares
+aggregating to ₹3,200 Million and an offer for sale of 12,499,997 equity shares aggregating to ₹5,450 Million. The equity shares of the
+Company were listed on National Stock Exchange of India Limited (NSE) and BSE Limited (BSE) w.e.f April 18, 2023.
+Accordingly, the above Statement of Standalone Financial Results for the quarter and year ended March 31, 2023 ("the Statement") are
+drawn up for the first time in accordance with the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations 2015,(" the Listing Regulations") as amended.
+
+4
+
+The Company has adopted Indian Accounting Standards from the year ended March 31, 2023 with the date of transition as April 1, 2021.
+Accordingly, the above financial results have been prepared in accordance with the recognition and measurement principles laid down in
+Indian Accounting Standards ("Ind AS"), prescribed under Section 133 of the Companies Act, 2013 and other accounting principles
+generally accepted in India and in compliance with Regulation 33 of Listing Regulations.
+
+5
+
+The above financial results have been reviewed by the Audit Committee and approved by the Board of Directors at their respective
+meetings held on May 26, 2023. The Auditors have carried out an audit of the results for the year ended March 31, 2023 and has issued an
+unmodified opinion thereon.
+
+6
+
+(a) The Standalone Financial Results for the quarters ended March 31 2023 and March 31 2022 is the balancing figure between the
+audited figures in respect of the full financial year and the unpublished year to date figures up to the third quarter of the respective
+financial year, which has not been subject to an audit or review by the Statutory Auditors. Further, the Standalone Financial Results for the
+quarter ended December 31, 2022 has also not been subject to an audit or review by the Statutory Auditors. However, the management has
+exercised necessary diligence to ensure that the financial results for these periods provide a true and fair view of the Company's affairs.
+(b) The Standalone Financial Results for the year ended March 31, 2022, has been prepared by the management of the Company by
+following the mandatory exceptions and optional exemptions available as per Ind AS 101 for the transition date of 1st April 2021 and after
+making suitable adjustments in respect of recognition and measurement principles based on the respective audited standalone financial
+statements as at and for the year ended March 31, 2022 which were prepared in accordance with the Indian GAAP and approved by the
+Board of Directors.
+
+7
+
+The Company operates in only one reportable business segment i.e. providing Electronics Manufacturing Services (EMS) with capabilities
+in printed circuit board assembly, custom cable and wire harnesses, etc., as determined by the chief operating decision maker, in
+accordance with Ind AS 108 “Operating Segments”.
+
+signed by
+KUNHAME Digitally
+KUNHAMED BICHA
+2023.05.26
+D BICHA Date:
+20:47:55 +05'30'
+
+
+Avalon Technologies Limited
+(formerly known as Avalon Technologies Private Limited)
+CIN: U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+visit us at https://www.avalontec.com
+Notes to Statement of Standalone financial results for the quarter and year ended March 31, 2023
+8
+
+(a) The Shareholders in their extra-ordinary general meeting of the Company held on June 27, 2022 approved sub-division of each fully
+paid up equity share of nominal value of ₹100/- , into fifty equity shares having a face value of ₹2/- each. As a result of the same, the
+issued share capital has changed from 1,59,667 Equity Shares of ₹100/- each to 79,83,350 Equity Shares of ₹2/- each. Consequently, the
+Authorised Share Capital of the Company is changed to ₹220 millions divided into 8,50,00,000 Equity Shares of ₹2 each and 5,00,000
+Preference Shares of ₹100/-each.
+(b) As per recommendation of the Board of Directors in their meeting held on June 24, 2022 and approval of the shareholders dated June
+27, 2022 the Company has issued 4,79,00,100 bonus equity shares of face value of ₹2/- each in ratio of 6:1 (i.e. 6 Bonus Shares for every 1
+Equity Share), which were allotted to the shareholders on June 27, 2022. Consequently, the issued, subscribed and paid-up share capital
+has increased to ₹111.76 millions comprising of 5,58,83,450 equity shares of face value of ₹2/- each.
+As required under Ind AS 33 "Earnings per share" the effect of sub-division [(a) above] and bonus issue [(b) above] has been adjusted
+retrospectively for the purpose of computing earnings per share for all the periods presented.
+(c) Pursuant to the resolution passed in the extra-ordinary general meeting of the company held on February 8, 2023, 350,000 convertible
+preference shares of ₹100/- each has been converted into 97,796 equity shares of ₹2/- each.
+(d) The Company has also completed two pre-IPO placements during the year aggregating to ₹1,600 Million, consisting of ₹800 million of
+primary issuance and Rs 800 million of secondary share sales. The first pre-IPO issue consisted of 7,98,339 Equity shares of ₹2 each at
+₹375.78 per share and the second pre-IPO issue consisted of 11,73,543 Equity shares of ₹2 each at ₹426.06 per share.
+
+Cash and Cash Equivalents includes ₹4016.28 Million being the amount received from Anchor investors in connection with the IPO that
+was held in escrow account as at the year end, as required under the extant SEBI Regulations in this regard.
+10 Reconciliation of net profit and equity between financial results as per Ind AS and as previously reported under 'Previous GAAP' as at
+March 31, 2022 and for quarter/ year then ended are as under;
+9
+
+Reconciliation of total equity between previous GAAP and Ind AS
+Particulars
+Total equity (shareholders’ funds) under previous GAAP
+Ind AS Adjustments
+Allowance for Expected Credit Loss on Trade Receivables
+Accounting for Leases as per Ind AS 116
+Measurement of Financial Liabilities at Amortised Cost
+Measurement of Financial Assets at amortised cost
+Reclassification of Preference Share Capital
+Deferred Tax Adjustments on the above (net)
+Impact of errors/ prior period errors:
+- Valuation of Inventory
+- Income tax for earlier years
+Total adjustment to equity
+Total equity under Ind AS
+
+As at
+March 31, 2022
+2,363.73
+0.65
+(3.01)
+0.22
+(0.01)
+(35.00)
+2.14
+(90.03)
+16.16
+(108.88)
+2,254.85
+
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:48:09 +05'30'
+
+
+Avalon Technologies Limited
+(formerly known as Avalon Technologies Private Limited)
+CIN: U30007TN1999PLC043479
+Registered Office: B-7 First Main Road, MEPZ-SEZ, Tambaram, Chennai - 600045, Tamil Nadu, India
+visit us at https://www.avalontec.com
+Notes to Statement of Standalone financial results for the quarter and year ended March 31, 2023
+Reconciliation of total comprehensive income
+Particulars
+Profit as per previous GAAP
+Ind AS Adjustments
+Allowance for Expected Credit Loss on Trade Receivables
+Accounting for Leases as per Ind AS 116
+Measurement of Financial Liabilities at Amortised Cost
+Measurement of Financial Assets at amortised cost
+Reclassification of Preference Dividend
+Deferred Tax Adjustments on the above (net)
+Impact of errors/ prior period errors:
+- Valuation of Inventory
+- Income tax for earlier years
+- Measurement of Deferred Tax Assets/ Liabilities
+Total adjustments to P&L
+Total comprehensive income under Ind AS
+
+Quarter ended
+March 31, 2022
+
+For the year ended
+March 31, 2022
+
+Refer Note 6a
+74.37
+
+279.67
+
+0.42
+(0.75)
+(0.09)
+0.00
+(0.88)
+0.39
+
+1.66
+(3.01)
+(0.48)
+(3.50)
+0.47
+
+(1.87)
+16.16
+(15.09)
+(1.71)
+72.66
+
+(1.87)
+16.16
+(15.09)
+(5.66)
+274.01
+
+11 Number of employee stock options granted and outstanding as at March 31, 2023 is 17,79,750. No options were due for exercise during
+the quarter and year ended March 31, 2023.
+12 The previous period figures have been re-grouped wherever necessary to conform to current period's presentation.
+
+For Avalon Technologies Limited
+signed by
+KUNHAM Digitally
+KUNHAMED BICHA
+2023.05.26
+ED BICHA Date:
+20:48:23 +05'30'
+
+Chennai
+Dated : May 26, 2023
+
+Kunhamed Bicha
+Chairman & Managing Director
+
+
+Varma & Varma
+Chartered Accountants
+
+Independent Auditor's Report on the Standalone Financial Results of the Company
+Pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015.
+To
+The Board of Directors of
+Avalon Technologies Limited
+Report on the audit of the Standalone Financial Results
+Opinion
+We have audited the accompanying Statement of Standalone Financial results of Avalon
+Technologies Limited (“the Company”) for the year ended March 31, 2023 (“the Statement”),
+attached herewith, being submitted by the Company pursuant to the requirement of Regulation
+33 of the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 as amended (the ‘Listing Regulations’).
+In our opinion and to the best of our information and according to the explanations given to us,
+the Statement;
+1. is presented in accordance with the requirements of Regulation 33 of the Listing
+Regulations in this regard; and
+2. gives a true and fair view, in conformity with the recognition and measurement
+principles laid down in the applicable Indian Accounting Standards and other
+accounting principles generally accepted in India, of the net profit, other comprehensive
+income and other financial information of the Company for the year ended March 31,
+2023.
+Basis for Opinion:
+We conducted our audit in accordance with the Standards on Auditing (“SAs”) specified under
+section 143(10) of the Companies Act, 2013, as amended (‘the Act’). Our responsibilities under
+those Standards are further described in the “Auditors’ Responsibilities for the Audit of the
+Standalone Financial Results” section of our report. We are independent of the Company in
+accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India
+together with the ethical requirements that are relevant to our audit of the Statement under the
+provisions of the Act and the Rules thereunder, and we have fulfilled our other ethical
+responsibilities in accordance with these requirements and the Code of Ethics. We believe that
+the audit evidence we have obtained is sufficient and appropriate to provide a basis for our audit
+opinion.
+
+“Sreela Terrace”, Level-4, Unit-D,#105, First Main Road, Gandhi Nagar, Adyar, Chennai- 600 020
+Ph : +91 44 2442 3496, 2445 2239 Email :chennai@varmaandvarma.com
+
+
+Varma & Varma
+Chartered Accountants
+
+Management’s Responsibility for the Standalone Financial Results
+The Statement has been prepared on the basis of the annual standalone financial statements.
+The Board of Directors of the Company are responsible for the preparation and presentation of
+the Statement that gives a true and fair view of the net profit and other comprehensive income
+and other financial information in accordance with the recognition and measurement principles
+laid down in Indian Accounting Standards prescribed under Section 133 of the Act read with
+relevant rules issued thereunder and other accounting principles generally accepted in India and
+in compliance with Regulation 33 of the Listing Regulations. This responsibility also includes
+maintenance of adequate accounting records in accordance with the provisions of the Act for
+safeguarding of the assets of the Company and for preventing and detecting frauds and other
+irregularities; selection and application of appropriate accounting policies; making judgements
+and estimates that are reasonable and prudent; and the design, implementation and maintenance
+of adequate internal financial controls, that were operating effectively for ensuring the accuracy
+and completeness of the accounting records, relevant to the preparation and presentation of the
+Statement that give a true and fair view and are free from material misstatement, whether due
+to fraud or error.
+In preparing the Statement, the Board of Directors are responsible for assessing the Company’s
+ability to continue as a going concern, disclosing, as applicable, matters related to going concern
+and using the going concern basis of accounting unless the Board of Directors either intends to
+liquidate the Company or to cease operations, or has no realistic alternative but to do so.
+The Board of Directors are also responsible for overseeing the Company’s financial reporting
+process.
+Auditor’s Responsibilities for the Audit of the Standalone Financial Results
+Our objectives are to obtain reasonable assurance about whether the Statement as a whole is
+free from material misstatement, whether due to fraud or error, and to issue an auditor’s report
+that includes our opinion. Reasonable assurance is a high level of assurance but is not a
+guarantee that an audit conducted in accordance with SAs will always detect a material
+misstatement when it exists. Misstatements can arise from fraud or error and are considered
+material if, individually or in the aggregate, they could reasonably be expected to influence the
+economic decisions of users taken on the basis of the Statement.
+
+“Sreela Terrace”, Level-4, Unit-D,#105, First Main Road, Gandhi Nagar, Adyar, Chennai- 600 020
+Ph : +91 44 2442 3496, 2445 2239 Email :chennai@varmaandvarma.com
+
+

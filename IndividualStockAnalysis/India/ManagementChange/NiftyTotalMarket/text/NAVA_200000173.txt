@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T12:56:16Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: NBVENTURES ; t: Nava Bharat Ventures Limited ; t: Ashok Devineni ; t: Promoter ; t: 31-Mar-2022 ; t: Trivikrama Prasad Pinnamaneni ; t: Promoter Group ; t: Trivikrama Prasad Pinnamaneni (HUF) ; t: Ramaa Devineni ; t: Rajashree Pinnamaneni ; t: Ashwin Devineni ; t: Devineni Nikhil ; t: Bhaktapriya Devineni ; t: Rajasekhar Devineni jointly with Ashok Devineni ; t: Nilima Alluri ; t: Rituparna Jawahar ; t: Nav Developers Limited ; t: A.N. Investments Private Limited ; t: S.R.T. Investments Private Limited ; t: A9 Homes Private Limited ; t: A V Dwellings Private Limited ; t: V9 Avenues Private Limited
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28

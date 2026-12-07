@@ -1,0 +1,1894 @@
+9 May 2025
+To,
+National Stock Exchange of India Ltd
+Exchange Plaza, 5th Floor
+Plot No.C-1, G Block,
+Bandra-Kurla Complex
+Bandra (East), Mumbai 400 051
+Dear Sir/Madam,
+Sub: Resubmission of Financial Results in Machine Readable Form
+Ref: Advisory issued for submission of Machine Readable Form / Legible copy of Financial Results
+This is with reference advisory issued by National Stock Exchange of India Limited (NSE) for submission
+of Financial Results in Machine Readable Form.
+In accordance with NSE circular no. NSE/CML/2018/02 dated 16 January 2018, which mandates all listed
+companies to submit corporate announcements in a machine-readable and searchable format, we are
+resubmitting the standalone and consolidated audited Financial Results of Bajaj Finserv Limited for the
+quarter and year ended 31 March 2025 in machine-readable and searchable format.
+Further, you are requested to note that there is no change in the Financial Results already submitted to
+the stock exchanges vide our letter dated 29 April 2025.
+Request you to take the same on record.
+Thanking you.
+FOR BAJAJ FINSERV LIMITED
+Digitally signed by
+
+UMA OMKAR UMA OMKAR SHENDE
+Date: 2025.05.09
+SHENDE
+20:29:05 +05'30'
+UMA SHENDE
+COMPANY SECRETARY
+Email ID: investors@bajajfinserv.in
+Encl: As above
+
+Page 1 of 1
+
+https://www.aboutbajajfinserv.com/about-us
+Corporate Office: 6th Floor, Bajaj Finserv Corporate Office, Off Pune - Ahmednagar Road, Viman Nagar, Pune - 411 014, Maharashtra, India
+Tel: +91 20 7150 5700 | Fax: +91 20 7150 5792
+Registered Office: C/o Bajaj Auto Limited Complex, Mumbai - Pune Road, Akurdi, Pune - 411 035, Maharashtra, India
+Corporate ID No.: L65923PN2007PLC130075 | Email ID: investors@bajajfinserv.in
+
+
+kkc & associates lip
+Chartered Accountants
+(forme rly Khimji Kunverji & Co LLP)
+
+Independent Auditor's report on annual standalone financial results of Bajaj Finserv Limited under Regulation 33 of
+the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+To
+The Board of Directors of
+Bajaj Finserv Limited
+
+Opinion
+1.
+
+We have audited the accompanying standalone financial results of Bajaj Finserv Limited ('the Company') forthe
+year ended 31 March 2025, being submitted by the Company pursuant to the requirements of Regulation 33 of
+the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ('Listing
+Regulations').
+
+2.
+
+In our opinion and to the best of our information and according to the explanations given to us, the aforesaid
+standalone financial results:
+
+1. are presented in accordance with the requirements of the Listing Regulations in this regard; and
+2.
+
+give a true and fair view in conformity with the recognition and measurement principles laid down in the
+applicable Indian accounting standards ('Ind AS') and other accounting principles generally accepted in
+India, of the net profit and Other Comprehensive Income and Other Financial Information for the year
+ended 31 March 2025.
+
+Basis for Opinion
+3.
+
+We conducted our audit in accordance with the Standard on Auditing ('SAs') specified under section 143(10) of
+the Companies Act, 2013 ('the Act'). Our responsibilities under those SAs are further described in the Auditor's
+Responsibilities for the Audit of the Standalone Financial Results section of our report. We are independent of
+the Company in accordance with the Code of Ethics issued by the Institute of Chartered Accountants of India
+together with the ethical requirements that are relevant to our audit of the financial statements under the
+provisions of the Act and the rules thereunder, and we have fulfilled our other ethical responsibilities in
+accordance with these requirements and the Code of Ethics. We believe that the audit evidence obtained is
+sufficient and appropriate to provide a basis for our opinion.
+
+Management's responsibilities for the Standalone Financial Results
+4. These standalone financial results have been prepared on the basis of the standalone annual audited financial
+statements. The Company's Board of Directors is responsible for the preparation and presentation of these
+standalone financial results that give a true and fair view of the net profit after tax and other comprehensive
+income and other financial information in accordance with the recognition and measurement principles laid
+down in Ind AS prescribed under Section 133 of the Act read wit h relevant rules issued thereunder and other
+accounting principles generally accepted in India and in compliance with the Listing Regulations. This
+responsibility also includes maintenance of adequate accounting records in accordance with the provisions of
+the Act for safeguarding of the assets of the Company and for preventing and detecting frauds and other
+irregularities; selection and application of appropriate accounting policies; making judgments and estimates
+that are reasonable and prudent; and the design, implementation and maintenance of adequate internal
+financial controls that were operating effectively for ensuring the accuracy and completeness of the accounting
+~ s, relevant to the preparation and presentation of the standalone financial results that give a true and fair
+-oSSOe,;
+'b-
+
+S(I;;.
+
+~,<i:> ~
+
+~ Chartered ui
+
+~ Accountants -g=
+
+Sun .,-. .d ow r, Level 19, Senapati Bapat Marg, Elphinstone Road, Mumbai 400013, India
+T: +9122 6143 7333 E: info@ kkcllp.in W: www.kkcllp.in LLPIN : AAP-2267
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumba i 400001, India
+
+Page 1of3
+
+
+kkc & associates lip
+Chartered Acco unta nts
+(formerly Khimji Kunverji & Co LLP}
+
+view and are free from material misstatement, whether due to fraad or error, which has been used for the
+purpose of preparation of the standalone financial results by the Directors of the Company, as aforesaid.
+5.
+
+In preparing the standalone financial results, the Board of Directors is responsible for assessing the Company's
+ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the
+going concern basis of accounting unless the Board of Directors either intends to liquidate the Company or to
+cease operations, or has no realistic alternative but to do so.
+
+6.
+
+The Board of Directors is also responsible for overseeing the Company's financial reporting process.
+
+Auditor's Responsibilities for the Audit of the Standalone Financial Results
+7.
+
+Our objectives are to obtain reasonable assurance about whether the standalone financial results as a whole are
+free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes
+our opinion. Reasonable assurance is a high level of assurance but is not a guarantee that an audit conducted in
+accordance with SAs will always detect a material misstatement when it exists. Misstatements can arise from
+fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected
+to influence the economic decisions of users taken on the basis of these standalone financial results.
+
+8.
+
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain professional
+skepticism throughout the audit. We also:
+8.1. Identify and assess the risks of material misstatement of the standalone financial results, whether due to
+fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence
+that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material
+misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve
+collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.
+8.2. Obtain an understanding of internal control relevant to the audit in order to design audit procedures that
+are appropriate in the circumstances. Under Section 143(3)(i) of the Act, we are also responsible for
+expressing our opinion on whether the Company has adequate internal financial controls with reference to
+standalone financial statements in place and the operating effectiveness of such controls.
+8.3. Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates
+and related disclosures made by the Board of Directors.
+
+8.4. Conclude on the appropriateness of the Board of Directors' use of the going concern basis of accounting
+and, based on the audit evidence obtained, whether a material uncertainty exists related to events or
+conditions that may cast significant doubt on the Company's ability to continue as a going concern. If we
+conclude that a material uncertainty exists, we are required t o draw attention in our auditor's report to the
+related disclosures in the standalone financial results or, if such disclosures are inadequate, to modify our
+opinion. Our conclusions are based on the audit evidence obtained up to the date of our auditor's report.
+However, future events or conditions may cause the Compa ny to cease to continue as a going concern.
+
+8.5. Evaluate the overall presentation, structure and content of t he standalone financial results, including the
+disclosures, and whether the standalone financial results represent the underlying transactions and events
+in a mannerthat achieves fair presentation .
+9.
+
+We communicate with those charged with governance regarding, among other matters, the planned scope and
+timing of the audit and significant audit findings, including any significant deficiencies in internal control that
+we identify during our audit.
+Page 2of3
+
+Suite 52, Bombay Mutual Bu ilding, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+kkc & associates Up
+Chartered Accountants
+(formerly Khi mj i Kunverji & Co LLP)
+
+10. We also provide those charged with governance with a statement that we have complied with relevant ethical
+requirements regarding independence, and to communicate with them all relationships and other matters that
+may reasonably be thought to bear on our independence, and w here applicable, related safeguards.
+
+Other Matters
+11. The standalone financial results include the result for the quarter ended 31 March 2025 being the balancing
+figure between the audited figures in respect of the full financial year and the published unaudited yea r to date
+figures up to the third quarter of the current financial year which were subject to limited review by us.
+
+For KKC & Associates LLP
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+Firm Registration Number: 105146W/W100621
+
+Ketan S Vikamsey
+Partner
+ICAI Membership No: 044000
+UDIN: 2so ~L;OOD8,i'V\OX ::r..D 3 2.6 2Place: Pune
+Date: 29 April 2025
+
+Page 3of3
+
+Su nshine Tower, Level 19, Sen apati Bapat Marg, Elphinstone Road, Mumbai 400013, Ind ia
+T: +9122 6143 7333 E: info@kkcllp.in W: www.kkcllp.in LL PIN: AAP-2267
+Suite 52, Bombay Mutual Building, Si r Phirozshah Mehta Road, Fort, Mumba i 400001, India
+
+
+Iii
+
+FINSE'tV
+
+Bajaj Finserv Limited
+CIN : L65923PN2007PLC130075
+Registered Office: Clo Bajaj Auto Limited Complex, Mumbai· Pune Road, Akurdi, Pune • 411 035
+Corporate Office: 6th Floor, Bajaj Finserv Corporate Office, Off Pune • Ahmednagar Road, Viman Nagar, Pune • 411 014
+Website: www.aboutbajajfinserv.com/about-us;
+
+E-mail ID: investors@bajajfinserv.in; Telephone : +91 20 7150 5700
+
+Statement of unaudited/audited standalone financial results (Statement of Profit and Loss) for the quarter and financial year ended 31 March 2025
+Particulars
+31.03.2025
+(Unaudited)
+
+Quarter ended
+31.12.2024
+(Unaudited)
+
+31.03.2024
+(Unaudited)
+
+57.58
+
+65.96
+
+38.37
+
+0.55
+2.83
+3.68
+64.64
+9.28
+73.92
+
+0.56
+3.1 8
+1.12
+70.82
+9.57
+80.39
+
+Expenses
+Employee benefits expenses
+Depreciation, amortisation and impairment
+Other expenses
+Total expenses
+
+33.53
+1.55
+27.18
+62.26
+
+3
+
+Profit before tax (1·2)
+
+4
+
+Tax expense
+Current tax
+Deferred tax
+Total tax expense
+
+5
+
+Profit after tax (3·4)
+
+6
+
+Other comprehensive income, net of tax
+(a) Items that will not be reclassified to profit or loss
+(b) Items that will be reclassified to profit or loss
+Total other comprehensive income, net of tax
+
+1
+
+2
+
+Income
+Interest income
+Dividend income
+Rental income
+Windpower income
+Net gain on fair value changes
+Total revenue from operations
+Other income
+Total income
+
+7
+
+Total comprehensive income (5+6)
+
+8
+
+Paid-up equity share capital (Face value of~ 1)
+
+9
+
+Other equity
+
+10
+
+Earnings per share(~) (not annualised)
+Basic
+Diluted
+
+0.55
+2.94
+1.77
+43.63
+10.64
+54.27
+
+226.02
+2,001 .58
+2.22
+22.28
+9.58
+2,261.68
+37.51
+2,299.19
+
+155.85
+1,508.26
+2.10
+24.08
+9.00
+1,699.29
+34.62
+1,733.91
+
+42.25
+0.91
+22.68
+65.84
+
+29.25
+0.88
+9.84
+39.97
+
+158.08
+4.26
+87.45
+249.79
+
+126.83
+3.48
+66.68
+196.99
+
+11.66
+
+14.55
+
+14.30
+
+2,049.40
+
+1,536.92
+
+4.25
+10.16'
+4.09
+
+4.23
+10.37'
+3.86
+
+5.80
+0.68
+6.48
+
+491.49
+10.96)
+490.53
+
+366.61
+0.25
+366.86
+
+7.57
+
+10.69
+
+7.82
+
+1,558.87
+
+1,170.06
+
+(2.54)
+
+(0.07)
+
+(2.31)
+
+(2.76)
+
+(2.53)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+(2.54)
+
+(0.07)
+
+(2.31)
+
+(2.76)
+
+(2.53)
+
+5.03
+
+10.62
+
+5.51
+
+1,556.11
+
+1,167.53
+
+159.60
+
+159.53
+
+159.41
+
+0.0
+0.0
+
+Page 1 of 10
+
+(~In Crore)
+Year ended
+31.03.2025
+31.03.2024
+(Audited)
+(Audited)
+
+0.1
+0.1
+
+0.0
+0.0
+
+159.60
+
+159.41
+
+8,212.29
+
+6,409.56
+
+9.8
+9.7
+
+7.3
+7.3
+
+
+Notes:
+
+Disclosure of standalone assets and liabilities (Balance Sheet) as per Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 for the year ended 31 March 2025 -
+
+1.
+
+As at
+31.03.2025
+{Audited)
+
+(z In Crore)
+As at
+31.03.2024
+· !Audited)
+
+Financial assets
+Cash and cash equivalents
+Bank balances other than cash and cash equivalents
+Trade receivables
+Investment in subsidiaries and joint venture
+Other investments
+Other financial assets
+Sub-total • Financial assets
+
+18.04
+0.88
+1.17
+5,743.89
+2,140.23
+60.44
+7,964.65
+
+20.97
+0.56
+0.79
+4, 171.55
+2,229.59
+51 .72
+6,475.18
+
+Non-financial assets
+Current tax assets (net)
+Investment property
+Property, plant and equipment
+Capital work-in-progress
+Other non-financial assets
+Sub-total · Non-financial assets
+
+51.84
+4.85
+121.90
+4.58
+377.00
+560.17
+
+51 .72
+4.98
+108.05
+4.47
+6.13
+175.35
+
+8,524.82
+
+6,650.53
+
+Particulars
+
+A Assets
+1
+
+2
+
+Total · Assets
+B Liabilities and equity
+1
+
+2
+
+3
+
+Financial liabilities
+Trade payables
+Total outstanding dues of micro enterprises and small
+enterprises
+Total outstanding dues of creditors other than micro
+enterprises and small enterprises
+Other financial liabilities
+Sub-total • Financial liabilities
+
+-
+
+-
+
+8.50
+63.43
+71.93
+
+2.78
+50.04
+52.82
+
+Non-financial liabilities
+Current tax liabilities (net)
+Deferred tax liabilities (net)
+Provisions
+Other non-financial liabilities
+Sub-total • Non-financial liabilities
+
+63.96
+2.06
+13.34
+1.64
+81.00
+
+17.41
+3.95
+6.68
+0.70
+28.74
+
+159.60
+8,212.29
+8,371.89
+
+159.41
+6,409.56
+6,568.97
+
+8,524.82
+
+6,650.53
+
+Equity
+Equity share capital
+Other equity
+Sub-total - Equity
+
+Total - Liabilities and Equity
+
+Page 2of10
+
+
+Notes (contd) :
+
+Disclosure of standalone statement of cash flows as per Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 for the year ended 31 March 2025 -
+
+2.
+
+(~In Crore)
+Year ended
+31.03.2024
+31.03.2025
+(Audited)
+(Audited)
+
+Particulars
+
+I.
+
+II.
+
+Operating activities
+Profit before tax
+Adjustments to reconcile profit before tax to net cash flows:
+Depreciation , amortisation and impairment
+Share based payments to employees
+Loss on sale of property, plant and equipment
+Profit on sale of investments, net
+Surplus on sale of property, plant and equipment
+Amortisation of premium/discount on acquisition of debt securities
+
+2,049.40
+
+1,536.92
+
+4.26
+20.20
+0.60
+(9.58)
+
+3.48
+17.46
+
+-
+
+(101.46)
+1,963.42
+
+(9.00)
+(0.13)
+(38.77)
+1,509.96
+
+Change in assets and liabilities
+(lncrease)/decrease in trade receivables
+(lncrease)/decrease in loans and other assets
+(lncrease)/decrease in other bank balances
+Increase/(decrease) in liabilities and provisions
+Reimbursement of share based payments
+(Purchase) I sale of money market mutual funds, etc., net
+Net cash flow from operating activities before income-tax
+Income-tax paid
+Net cash flow from operating activities
+
+(0.38)
+(10.69)
+(0.32)
+22.70
+190.58
+3.56
+2,168.87
+(445.07)
+1,723.80
+
+0.03
+4.80
+(0.09)
+8.80
+148.25
+41.13
+1,712.88
+(369.36)
+1,343.52
+
+Investing activities
+Purchase of property, plant and equipment
+Sale proceeds of property, plant and equipment
+Investment in subsidiaries
+Sale of investments
+Purchase of investments
+(Investment in)/Realisation from treasury shares by ESOP trust
+Net cash used in investing activities
+
+(387.68)
+0.09
+(1 ,572.34)
+4,390.02
+(4,193.17)
+40.40
+(1,722.68)
+
+(2.84)
+1.36
+(802.46)
+2,670.31
+(3, 183.91)
+13.17
+(1,304.37)
+
+(159.35)
+155.30
+(4.05)
+
+(127.34)
+101.92
+(25.42)
+
+(2.93)
+20.97
+18.04
+
+13.73
+7.24
+20.97
+
+Ill. Financing activities
+Dividend paid
+Issue of equity share capital (including securities premium)
+Net cash used in financing activities
+Net change in cash and cash equivalents
+Cash and cash equivalents as at the beginning of the year
+Cash and cash equivalents as at the end of the year
+
+Page 3of10
+
+-
+
+
+Notes (contd) :
+
+3. The Board of Directors have recommended a dividend of~ 1 per equity share ( 1oo %on face value of~ 1 ), subject to the approval of
+shareholders.
+4. On 27 May 2024, the Allotment Committee allotted 1,173,284 equity shares of face value of ~ 1 each to Bajaj Finserv ESOP Trust under
+Bajaj Finserv Limited Employee Stock Option Scheme. The shares were listed on BSE Limited and National Stock Exchange of India
+Limited w.e.f. 10 June 2024.
+5. During the year ended 31 March 2025, Bajaj Finserv Health Limited, a subsidiary of Bajaj Finserv Limited completed acquisition of 100%
+stake in Vidal Healthcare Services Private Limited.
+6. On 17 March 2025, Bajaj Finserv Limited (BFS) has executed Share Purchase Agreements (SPAs) for the acquisition of 26% equity stake
+owned by Allianz in its insurance subsidiaries, viz. Bajaj Allianz General Insurance Company Limited (BAGIC) and Bajaj Allianz Life
+Insurance Company Limited (BALIC), with participation by the Promoter and Promoter group entities of BFS. The acquisition will be in one
+or more tranches, of which the initial first tranche shall be at least 6.1 % stake. Upon completion of the initial first tranche, the joint venture
+agreements between the Company and Allianz SE will be terminated .
+Pursuant to the above, BFS would be acquiring from Allianz, subject to approvals of the Competition Commission of India, Insurance
+Regulatory Development Authority of India and other customary approvals, 1.01% equity stake in each of the companies as a part of the
+initial first tranche of acquisition.
+BFS has also executed Share Purchase Agreement (SPA) for the acquisition, subject to required regulatory approvals, of 50% equity
+stake owned by Allianz in Bajaj Allianz Financial Distributors Limited (BAFDL).
+7. In previous year, the Company had subscribed to 1,550,000 warrants of Bajaj Finance Limited on preferential basis at an issue price of~
+7,670 per warrant convertible into equivalent number of equity shares of the face value of ~ 2 each. The Company paid 25% of the issue
+price amounting to~ 297.21 crore. These warrants were allotted on 2 November 2023.
+On 26 March 2025, the Company has opted for conversion of the said warrants by remitting the remaining 75% of the issue price
+amounting to ~ 891 .64 crore. Accordingly, Bajaj Finance Limited has allotted 1,550,000 equity shares of face value of ~ 2 each.
+8. The figures of the last quarter are the balancing figures between the audited figures in respect of the full financial year and the published
+year to date figures upto the third quarter of the current financial year, which were subjected to a limited review.
+9. The above results have been reviewed by the Audit Committee, approved by the Board of Directors in the meeting held on 29 April 2025.
+10. Figures for previous year I period have been regrouped wherever necessary.
+
+By order of the Board of Directors
+Fo Ba aj Finserv Limited
+
+d".)
+
+Pune
+29 April 2025
+
+---89njiVBajaj
+Chairn:iarnrManagTng Director
+
+Page 4of10
+
+
+kkc & associates Up
+Chartered Accountants
+{formerly Khimji Kunverji & Co LLP)
+
+Independent Auditor's report on annual consolidated financial results of Bajaj Finserv Limited under Regulation 33
+of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+To
+The Board of Directors of
+
+Bajaj Finserv Limited
+Opinion
+1. We have audited the accompanying consolidated financial results of Bajaj Finserv Limited ('the Parent' or 'the
+Company') and its subsidiaries (the Parent and its subsidiaries together referred to as 'the Group'}, and its share
+of the net profit after tax and total comprehensive income of its associates and its share of net profit and total
+comprehensive income of its joint venture for the year ended 31 March 2025, being submitted by the Parent
+pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended ('Listing Regulations').
+2.
+
+In our opinion and to the best of our infor~ation and according to the explanations given to us and based on the
+consideration of reports of other auditors on separate audited financial statements of the subsidiaries,
+associates and joint ventures, the aforesaid consolidated financial results:
+
+2.1. include the annual financial results of the following entities:
+
+Sr. No.
+
+Name of the Entity
+
+Relationship
+
+14
+
+Bajaj Finserv Limited
+Bajaj Finance Limited
+Bajaj Allianz General Insurance Company Limited
+Bajaj Allianz Life Insurance Company Limited
+Bajaj Finserv Direct Limited
+Bajaj Finserv Health Limited
+Bajaj Finserv Asset Management Limited
+Bajaj Finserv Mutual Fund Trustee Limited
+Bajaj Finserv Ventures Limited
+Bajaj Allianz Financial Distributor Limited
+Bajaj Housing Finance Limited
+Bajaj Financial Securities Limited
+Vidal Healthcare Services Private Limited
+VH Medcare Private Limited
+
+15
+
+Vidal Health Insurance TPA Private Limited
+
+16
+17
+
+Snapwork Technologies Private Limited
+Pennant Technologies Private Limited
+Bajaj Allianz Staffing Solutions Limited
+
+Parent Company
+Subsidiary
+Subsidiary
+Subsidiary
+Subsidiary
+Subsidiary
+Subsidiary
+Subsidiary
+Subsidiary
+Joint Venture
+Subsidiary of Bajaj Finance Limited
+Subsidiary of Bajaj Finance Limited
+Subsidiary of Bajaj Finserv Health Limited
+Subsidiary of Vidal Healthcare Services
+Private Limited
+Subsidiary of Vidal Healthcare Services
+Private Limited
+Associate of Bajaj Finance Limited
+Associate of Bajaj Finance Limited
+Subsidiary of Bajaj Allianz Financial
+Distributor Limited
+
+1
+2
+
+3
+4
+5
+6
+7
+
+8
+9
+10
+11
+12
+
+13
+
+18
+
+2.2. are presented in accordance with the requirements of the Listing Regulations in this regard; and
+Page 1of5
+
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, Ind ia
+
+
+kkc & associates llp
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+
+2.3. give a true and fair view in conformity with the recognition and measurement principles laid down in the
+applicable Indian Accounting Standards ('Ind AS'), and other accounting principles generally accepted in
+India, of consolidated net profit and other comprehensive income and other financial information of the
+Group for the year ended 31 March 2025.
+
+Basis for opinion
+3.
+
+We conducted our audit in accordance with the Standard on Auditing ('SAs') specified under section 143(10) of
+the Companies Act, 2013 ('the Act'). Our responsibilities under those SAs are further described in the Auditor's
+Responsibilities for the Audit of the Consolidated Financial Results section of our report. We are independent of
+the Group, its associates and joint ventures in accordance with the Code of Ethics issued by the Institute of
+Chartered Accountants of India together with the ethical requi rements that are relevant to our audit of the
+financial statements under the provisions of the Act, and the rules thereunder, and we have fulfilled our other
+ethical responsibilities in accordance with these requirements and the Code of Ethics. We believe that the audit
+evidence obtained by us and other auditors in terms of their reports referred to in the 'Other Matters' paragraph
+below, is sufficient and appropriate to provide a basis for our opinion.
+
+Management's responsibilities for the Consolidated Financial Results
+4. These consolidated financial results have been prepared on the basis of the consolidated annual financial
+statements. The Holding Company's Board of Directors are responsible for the preparation and presentation of
+these consolidated financial results that give a true and fair view of the consolidated net profit after tax and other
+comprehensive income and other financial information of the Group including its associates and joint ventures
+in accordance with the recognition and measurement principles laid down in Ind AS prescribed under Section
+133 of the Act read with relevant rules issued thereunder and other accounting principles generally accepted in
+India and in compliance with the Listing Regulations. The respective Board of Directors of the companies
+included in the Group and of its associates and joint ventures are responsible for maintenance of adequate
+accounting records in accordance with the provisions of the Act for safeguarding the assets of the Group and of
+its associates and joint ventures and for preventing and detecting frauds and other irregularities; selection and
+application of appropriate accounting policies; making judgments and estimates that are reasonable and
+prudent; and the design, implementation and maintenance of adequate internal financial controls that were
+operating effectively for ensuring the accuracy and completeness Of the accounting records, relevant to the
+preparation and presentation of the consolidated financial result that give a true and fair view and are free from
+material misstatement, whether due to fraud or error, which has been used forthe purpose of preparation of the
+consolidated financial results by the Directors of the Holding Company, as aforesaid.
+
+5.
+
+In preparing the consolidated financial results, the respective Board of Directors of the companies included in
+the Group and of its associates and joint ventures are responsible for assessing the ability of the Group and of its
+associates and joint ventures to continue as a going concern, disclosing, as applicable, matters related to going
+concern and using the going concern basis of accounting unless the respective Board of Directors either intends
+to liquidate the Group or to cease operations, or has no realistic alternative but to do so.
+
+6. The respective Board of Directors of the companies included in the Group and of its associates and joint ventures
+are responsible for overseeing the financial reporting process of the Group and of its associates and joint
+ventures.
+
+Auditor's Responsibilities for the Audit of the Consolidated Financial Results
+7.
+
+Our objectives are to obtain reasonable assurance about whether the consolidated financial results are free from
+m~!ial misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion.
+Page 2 of 5
+
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fo rt, Mum bai 400001, India
+
+
+kkc & associates Up
+Chartered Acco u nta nts
+(formerly Khimji Kunverji & Co LLP)
+
+Reasonable assurance is a high level of assurance but is not a guarantee that an audit conducted in accordance
+with SAs will always detect a material misstatement when it exist s. Misstatements can arise from fraud or error
+and are considered material if, individually or in the aggregate, t hey could reasonably be expected to influence
+the economic decisions of users taken on the basis of these consolidated financial results.
+8.
+
+As part of an audit in accordance with SAs, we exercise professional judgment and maintain professional
+skepticism throughout the audit. We also:
+8.1. Identify and assess the risks of material misstatement of the consolidated financial results, whether due to
+fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence
+that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material
+misstatement resulting from fraud is higherthan for one resulting from error, as fraud may involve collusion,
+forgery, intentional omissions, misrepresentations, or the override of internal control.
+8.2. Obtain an understanding of internal control relevant to the audit in order to design audit procedures that
+are appropriate in the circumstances. Under Section 143(3){i) of the Act, we are also responsible for
+expressing our opinion on whether the company has adequate internal financial controls with reference to
+consolidated financial statements in place and the operating effectiveness of such controls.
+8.3. Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates
+and related disclosures made by the Board of Directors.
+8.4. Conclude on the appropriateness of the Board of Directors use of the going concern basis of accounting and,
+based on the audit evidence obtained, whether a material uncertainty exists related to events or conditions
+that may cast significant doubt on the Group and its associates and joint ventures entities to continue as a
+going concern. If we conclude that a material uncertainty exists, we are required to draw attention in our
+auditor's report to the related disclosures in the consolidated financial results or, if such disclosures are
+inadequate, to modify our opinion. Our conclusions are based on the audit evidence obtained up to the date
+of our auditor's report. However, future events or conditions may cause the Group and its associates and
+joint ventures entities to cease to continue as a going concern.
+8.5. Evaluate the overall presentation, structure and content of t he consolidated financial results, including the
+disclosures, and whether the consolidated financial results represent the underlying transactions and
+events in a manner that achieves fair presentation.
+8.6. Obtain sufficient appropriate audit evidence regarding the financial results of the entities within the Group
+and its associates and joint ventures to express an opinion on the consolidated financial results. We are
+responsible for the direction, supervision, and performance of the audit of financial information of such
+entities included in the consolidated financial results of which we are the independent auditors. For the
+other entities included in the consolidated financial results, which have been audited by other auditors,
+such other auditors remain responsible for the direction, supervision and performance of the audits carried
+out by them. We remain solely responsible for our audit opinion.
+
+10. We communicate with those charged with governance of the Parent Company and such other entities included
+in the consolidated financial results of which we are independent auditors regarding, among other matters, the
+planned scope and timing of the audit and significant audit findings, including any significant deficiencies in
+internal control that we identify during our audit.
+
+11. We also provide those charged with governance with a statement that we have complied with relevant ethical
+requirements regarding independence, and to communicate with them all relationships and other matters that
+may reasonably be thought to bear on our independence, and where applicable, related safeguards.
+Page 3 of 5
+, u · R 1?i~ '· ~ evel 19, Sen apat i Bapat Marg, Elphi nsto ne Road, Mumbai 400013, India
++9 ~Ui1:~3 33 E: info@kkcllp.in W: www.kkcllp.in LLPI N: AAP-2267
+
+.....
+_,.___ -:::;::;.;-
+
+Suite 52-;Bombay Mutual Build ing, Sir Phirozsh ah Mehta Road, Fort, Mumbai 400001, India
+
+
+kkc & associates lip
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+
+12. We also performed procedures in accordance with the circular issued by the SEBI under Regulation 33(8) of the
+Listing Regulations, as amended, to the extent applicable.
+
+Other Matters
+
+13. The auditors of Bajaj Allianz Life Insurance Company Limited ('BALIC'), a subsidiary, have reported that
+determination of the following as at / for the year ended 31 March 2025 is the responsibility of the BALIC's
+Appointed Actuary (the 'Appointed Actuary') a.
+
+The actuarial valuation of liabilities for life policies in force and for policies in respect of which premium
+has been discontinued but liability exists. The actuarial valuation of these liabilities has been duly certified
+by the Appointed Actuary and in his opinion, the assumptions for such valuation are in accordance with the
+guidelines and norms issued by the Insurance Regulatory and Development Authority of India ('IRDAI') and
+the Institute of Actuaries of India in concurrence with the IRDAI;
+
+b.
+
+Other adjustments and judgements, forthe purpose of Reporting pack confirmed by the Appointed Actuary
+in accordance with Indian Accounting Standard 104- Insurance Contracts are as under:
+
+i.
+
+Assessment of contractual liabilities based on classification of contracts into insurance contracts and
+investment contracts;
+
+ii.
+
+Valuation and Classification of Deferred Acquisition Cost and Deferred Origination Fees, if any;
+
+iii.
+
+Grossing up and classification of the Reinsurance Assets and Policy Liabilities; and
+
+iv.
+
+Liability Adequacy test as at the reporting dates.
+
+The auditors of BALIC have relied 'upon the Appointed Actuary's certificate and management's representation
+in this regard for forming their conclusion on the aforesaid mentioned items.
+Our opinion on the consolidated financial results is not modified in respect of the above matters.
+14. The actuarial valuation of liabilities in respect of Claims Incurred but Not Reported (IBNR) and Claims Incurred
+But Not Enough Reported (IBNER) of Bajaj Allianz General Insurance Company Limited ('BAGIC'), a subsidiary, is
+the responsibility of the BAGIC's Appointed Actuary. The actuarial valuation of these liabilities as at 31 March
+2025 has been duly certified by the Appointed Actuary. The Appointed Actuary has also certified that in his
+opinion, the assumptions for such valuation are in accordance with Ind AS 104 'Insurance Contracts', Ind AS 109
+'Financial Instruments', guideline and norms, issued by IRDAI and Institute of Actuaries of India in concurrence
+with the IRDAI. We have relied upon the Appointed Actuary's certificate in this regard for forming conclusion.
+Our opinion on the consolidated financial results is not modified in respect of the above matter.
+15. The consolidated financial results include the audited financial results of six subsidiaries whose financial results
+reflect total assets of Rs. 5,99,272.57 crores (before consolidation adjustments) as at 31 March 2025, total
+revenue of Rs. 28,827.73 crores (before consolidation adjustments) and Rs. 1,01,911.16 crores (before
+consolidation adjustments), total net profit after tax of Rs. 4,492.25 crores (before consolidation adjustments)
+and Rs. 16,829.90 crores (before consolidation adjustments) for the quarter ended and for the year ended 31
+March 2025 respectively, and net cash outflow of Rs. 229.09 crores (before consolidation adjustments) as at year
+ended 31 March 2025, as considered in the consolidated financial results. The independent auditor's reports on
+Page 4of5
+
+Suite 52, Bombay Mutual Building, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+kkc & associates llp
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+
+financial statements of these entities have been furnished to us and our opinion on the consolidated financial
+results, in so far as it relates to the amounts and disclosures included in respect of these entities, is based solely
+on the report of such auditors and the procedures performed by us are as stated in paragraph above.
+16. The consolidated financial results also include the Group's share of net profit after tax of Rs. 0.21 crores and Rs.
+0.18 crores for the quarter ended and for the year ended 31 March 2025, as considered in the consolidated
+financial results, in respect of one joint venture (consolidated) of the Group, whose financial statements has
+been audited by the independent auditors. The independent auditors' reports on financial statements of the
+entity have been furnished to us and our opinion on the consolidated financial results, in so far as it relates to
+the amounts and disclosures included in respect of these entities, is based solely on the report of such auditors
+and the procedures performed by us are as stated in paragraph above.
+17. The consolidated financial results also include the Group's share of net profit after tax of Rs.8.82 crores and Rs.
+17.81 crores for the quarter and for the year ended 31 March 2025, as considered in the consolidated financial
+results, in respect of two associates of the Group, whose fin ancial statements has been audited by their
+respective independent auditors. The independent auditors' reports on financial statements of these entities
+have been furnished to us and our opinion on the consolidated financial results, in so far as it relates to the
+amounts and disclosures included in respect of these ent ities, is based solely on the report of such auditors and
+the procedures performed by us are as stated in paragraph above.
+18. Our opinion on the consolidated financial results is not modified in respect of the above matters with respect to
+our reliance on the work done and the reports of the other auditors and the Financial Statements certified by the
+Board of Directors.
+19. The consolidated financial results include the results for the quarter ended 31 March 2025 being the balancing
+figure between the audited figures in respect of the full financial year and the published unaudited year to date
+figures up to the third quarter of the current financial year which were subject to limited review by us.
+
+For KKC & Associates LLP
+Chartered Accountants
+(formerly Khimji Kunverji & Co LLP)
+Firm Registration Number: 105146W/Wl00621
+
+~~~L~
+Ketan S Vikamsey
+Partner
+ICAI Membership No: 044000
+UDIN: 25044000§3fV10 X IE..3 04g
+Place: Pune
+Date: 29 April 2025
+
+Page 5 of 5
+
+Sunshin e Tower, Level 19, Senapati Ba pat Marg, Elphinsto ne Road, Mumbai 400013, India
+T: +9122 6143 7333 E: info@kkcllp.in W: www.kkcllp.in LLPIN: AAP-2267
+Suite 52, Bombay Mutual Build in g, Sir Phirozshah Mehta Road, Fort, Mumbai 400001, India
+
+
+.FINSE~V
+Bajaj Finserv Limited
+CIN : L65923PN2007PLC130075
+Registered Office : Clo Bajaj Auto Limited Complex, Mumbai - Pune Road, Akurdi, Pune- 411 035
+Corporate Office: 6th Floor, Bajaj Finserv Corporate Office, Off Pune -Ahmednagar Road, Viman Nagar, Pune • 411 014
+Website : www.aboutbajajfinserv.com/about-us;
+
+E-mail ID: investors@bajajfinserv.in;
+
+Telephone : +91 20 7150 5700
+
+Statement of unaudited/audited consolidated financial results (Statement of Profit and Loss) for the quarter and financial year ended 31 March 2025
+Particulars
+31.03.2025
+(Unaudited)
+1
+
+2
+
+3
+
+Quarter ended
+31.12.2024
+(Unaudited)
+
+31.03.2024
+(Unaudited)
+
+('!'In Crore)
+Year ended
+31.03.2025
+31.03.2024
+(Audited)
+(Audited)
+67,449.06
+174.50
+3.95
+5,449. 17
+2,160.35
+959.33
+55,462.08
+2,162.61
+1,33,821.05
+1.07
+1,33,822.12
+
+53,793.19
+157.98
+4.43
+5,435.85
+2,835.81
+655.12
+46,322.65
+1,176.88
+1,10,381.91
+1.09
+1,10,383.00
+
+12,069.62
+24,309.70
+8,715.66
+7,908.49
+39.09
+24,671.38
+11,874.58
+12,401.80
+1,170.32
+6,931 .26
+1,1 0,091.90
+
+10,360.95
+18,399.5 1
+6,970.60
+4,549.16
+84.42
+21,830.26
+9,563.14
+10,255.49
+900.13
+6,102.40
+89,016.06
+
+Income
+Interest income
+Dividend income
+Rental income
+Fees and commission income
+Net gain/(loss) on fair value change
+Sale of energy generated and services
+Premium and other operating income from insurance business
+Others
+Total revenue from operations
+Other income
+Total income
+
+17,946.86
+34.55
+0.99
+1,249.64
+330.68
+177.19
+16,572.09
+283.36
+36,595.36
+1.07
+36,596.43
+
+17,408.60
+24.27
+0.99
+1,374.43
+(1,005.79)
+162.41
+13,341.62
+735.28
+32,041.81
+32,041.81
+
+14,649.29
+22.55
+0.97
+1,278.58
+926.88
+187.22
+14,834.43
+140.92
+32,040.84
+1.09
+32,041.93
+
+Expenses
+Employee benefits expenses
+Finance costs
+Fees and commission expense
+Impairment of financial instruments - lending assets
+Impairment of financial instruments - investments
+Claims paid
+Reinsurance ceded
+Net change in insurance I investment contract liabilities
+Depreciation, amortisation and impairment
+Other expenses
+Total expenses
+
+3,147.20
+6,395.79
+2,625.86
+2,271.40
+50.49
+6,315.60
+3,153.16
+4,612.34
+339.49
+1,69 1.81
+30,603.14
+
+3,019.51
+6,276.27
+2.148.84
+2,043.33
+(15.72)
+5,802.44
+3, 167.66
+1,737.32
+288.50
+1,765.25
+26,233.40
+
+2,811.02
+5,153.51
+2,098.54
+1,228.47
+73.38
+6,635.08
+2,853.41
+3,686.98
+256.91
+1,721.42
+26,518.72
+
+Share of profil/(loss) of joint venture and associates
+
+9.03
+
+3.10
+
+3.33
+
+17.99
+
+8.09
+
+5,526.54
+
+23,748.21
+
+21,375.03
+5,802.83
+(23.16)
+
+4
+
+Profit before tax (1·2+3)
+
+6,002.32
+
+5,811 .51
+
+5
+
+Tax expense
+Current tax
+Deferred tax
+Tax credit pertaining to earlier year
+Total tax expense
+
+1,431.97
+59.30
+(245.27)
+1,246.00
+
+1,581.52
+(88.88)
+(93.02)
+1,399.62
+
+1,313.38
+128.23
+1,441.61
+
+6,722.88
+(194.02)
+(338.29)
+6, 190.57
+
+6
+
+Profit after tax (4·5)
+
+4,756.32
+
+4,411.89
+
+4,084.93
+
+17,557.64
+
+15,595.36
+
+7
+
+Profit attributable to non-controlling interests
+
+2,339.68
+
+2,180.89
+
+1,966.40
+
+8,685.33
+
+7,447.57
+
+8
+
+Profit for the period (6·7)
+
+2,416.64
+
+2,231.00
+
+2,118.53
+
+8,872.31
+
+8,1 47.79
+
+9
+
+Other comprehensive income, net of tax
+(a) Items that will not be reclassified to profit or loss
+(b) Items that will be reclassified to profit or loss
+Total other comprehensive income, net of tax
+
+(254.52)
+619.84
+365.32
+
+(119.28)
+(473.99'
+(593.27)
+
+46.10
+1,139.60
+1,185.70
+
+36.36
+1,388.93
+1,425.29
+
+695.42
+1,357.17
+2,052.59
+
+10 Total comprehensive income (6+9)
+
+5,779.67
+
+5,121.64
+
+3,818.62
+
+5,270.63
+
+18,982.93
+
+17,647.95
+
+Profit attributable to :
+Owners of the company
+Non-controlling interests
+
+2,416.64
+2,339.68
+
+2,231.00
+2, 180.89
+
+2,118.53
+1,966.40
+
+8,872.31
+8,685.33
+
+8, 147.79
+7,447.57
+
+Total comprehensive income attributable to:
+Owners of the company
+Non-controlling interests
+
+2,743.39
+2,378.25
+
+1,772.66
+2,045.96
+
+2,997.35
+2.273.28
+
+9,955.40
+9,027.53
+
+9,65 1.51
+7,996.44
+
+13
+
+Paid-up equity share capital (Face value of { 1)
+
+159.60
+
+159.53
+
+159.41
+
+159.60
+
+159.41
+
+14
+
+Other equity
+
+72,235.71
+
+60,169.23
+
+15
+
+Earnings per share ('!')(not annualised)
+Basic
+Diluted
+
+55.6
+55.0
+
+51 .2
+50.7
+
+11
+
+12
+
+15.1
+15.0
+
+Page 5 of 10
+
+14.0
+13.9
+
+13.3
+13.2
+
+
+Segment-wise revenue, results and capital employed
+Particulars
+
+1
+
+Segment revenue
+Insurance
+Gross written premium
+Life insurance
+General insurance
+Less: Premium for investment contracts of life insurance
+Reserve for unexpired risk of general insurance
+Investment and other income( excluding accretions to unit linked
+holders)
+Insurance total
+Investments and others
+Retail financing
+Windmill
+Less : Inter-segment revenue
+Total
+
+2
+
+Segment profit before tax
+Insurance
+Life insurance
+General insurance
+Insurance total
+Investments and others
+Retail financing
+Windmill
+Total profit before tax
+
+3
+
+Capital employed
+Segment assets
+Insurance
+Life insurance
+General insurance
+Insurance total
+Investments and others
+Retail financing
+Windmill
+Unallocable
+Subtotal
+Segment liabilities
+Insurance
+Life insurance
+General insurance
+Insurance total
+Investments and others
+Retail financing
+Windmill
+Unallocable
+Subtotal
+Capital employed
+Insurance
+Life insurance
+General insurance
+Insurance total
+Investments and others
+Retail financing
+Windmill
+Unallocable
+Total
+
+(~ In Crore)
+Year ended
+31.03.2025
+31.03.2024
+(Audited)
+(Audited)
+
+31.03.2025
+(Unaudited)
+
+Quarter ended
+31.12.2024
+(Unaudited)
+
+31.03.2024
+(Unaudited)
+
+9,237.08
+4,325.54
+13,562.62
+466.99
+(1,009.28)
+14,104.91
+
+6,360.92
+6,625.70
+12,986.62
+436.72
+1,141.68
+11,408.22
+
+8,183.50
+4,962.01
+13,145.51
+692.28
+(148.70)
+12,601.93
+
+27,160.06
+21,582.92
+48,742.98
+1,573.27
+614.21
+46,555.50
+
+23,043.04
+20,630.00
+43,673.04
+1,958.51
+2,562.76
+39,151.77
+
+4,187.32
+18,292.23
+450.34
+18,468.74
+2.83
+37,214.14
+617.71
+36,596.43
+
+2,693.27
+14,101.49
+476.45
+18,058.32
+3.18
+32,639.44
+597.63
+32,041.81
+
+4,428.74
+17,030.67
+473.52
+14,934.23
+2.94
+32,441.36
+399.43
+32,041.93
+
+17,617.64
+64,173.14
+4,005.88
+69,724.78
+22.28
+1,37,926.08
+4,103.96
+1,33,822.12
+
+15,820.64
+54,972.41
+3,189.93
+54,982.50
+24.08
+1,13,168.92
+2,785.92
+1,10,383.00
+
+141 .76
+506.29
+648.05
+(264.76)
+5,616.20
+2.83
+6,002.32
+
+(220.85)
+448.80
+227.95
+(248.11)
+5,834.46
+(2.79)
+5,811.51
+
+211.30
+469.61
+680.91
+(247.87)
+5,093.96
+(0.46)
+5,526.54
+
+165.08
+2,130.38
+2,295.46
+(810.50)
+22,249.47
+13.78
+23,748.21
+
+634.88
+1,765.23
+2,400.11
+(840.70)
+19,802.68
+12.94
+21,375.03
+
+1,28,373.36
+54,690.81
+1,83,064.17
+2,796.33
+4,65,084.55
+33.18
+51.84
+6,51,030.07
+
+1,24,450.84
+54,966.02
+1,79,416.86
+3,834.20
+4,38,243.99
+33.67
+51.72
+6,21,580.44
+
+1, 12,605.84
+47,225.50
+1,59,831.34
+2,019.54
+3,74,957.56
+41.30
+51.72
+5,36,901.46
+
+1,28,373.36
+54,690.81
+1,83,064.17
+2,796.33
+4,65,084.55
+33.18
+51.84
+6,51,030.07
+
+1,12,605.84
+47,225.50
+1,59,831.34
+2,019.54
+3,74,957.56
+41.30
+51.72
+5,36,901.46
+
+1, 19,465.50
+42,538.79
+1,62,004.29
+792.60
+5,873.05
+1.13
+63.96
+1,68, 735.03
+
+1,15,978.59
+43,474.82
+1,59,453.41
+725.44
+6,331.52
+0.08
+114.91
+1,66,625.36
+
+1,03,656.58
+36,251.56
+1,39,908.14
+441.28
+5,673.24
+0.39
+17.41
+1,46,040.46
+
+1,19,465.50
+42,538.79
+1,62,004.29
+792.60
+5,873.05
+1.13
+63.96
+1,68, 735.03
+
+1,03,656.58
+36,251.56
+1,39,908.14
+441.28
+5,673.24
+0.39
+17.41
+1,46,040.46
+
+8,907.86
+12,152.02
+21,059.88
+2,003.73
+4,59,211.50
+32.05
+(12.12)
+4,82,295.04
+
+8,472.25
+11,491.20
+19,963.45
+3,108.76
+4,31,912.47
+33.59
+(63.19)
+4,54,955.08
+
+8,949.26
+10,973.94
+19,923.20
+1,578.26
+3,69,284.32
+40.91
+34.31
+3,90,861.00
+
+8,907.86
+12,152.02
+21,059.88
+2,003.73
+4,59,211.50
+32.05
+(12.12)
+4,82,295.04
+
+8,949.26
+10,973.94
+19,923.20
+1,578.26
+3,69,284.32
+40.91
+34.31
+3,90,861.00
+
+Page 6 of 10
+
+

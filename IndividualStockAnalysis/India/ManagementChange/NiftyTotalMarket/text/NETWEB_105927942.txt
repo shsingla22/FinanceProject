@@ -1,0 +1,1746 @@
+CIN
+
+:
+
+PAN NO
+GST NO
+
+:
+:
+
+L72100HR1999PLC103911
+AABCN4805A
+06AABCN4805A1Z3
+
+Date: 26.07.2024
+To,
+The Manager
+Listing Department
+BSE Limited
+Phiroze Jeejeebhoy Towers Dalal Street
+Mumbai- 400001
+Scrip Code: 543945
+
+To,
+The Manager
+Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra Kurla Complex
+Bandra East, Mumbai- 400051
+Scrip Code: NETWEB
+
+SUB: NOTICE OF 25TH ANNUAL GENERAL MEETING, ANNUAL REPORT AND BUSINESS
+RESPONSIBILITY AND SUSTAINABILITY REPORT FOR FINANCIAL YEAR 2023-24
+Dear Sir / Ma’am
+In furtherance to our letter dated 20th July, 2024 intimating the schedule of the 25 th Annual
+General Meeting of the Company and pursuant to the provisions of Regulations 30 and 34 of the
+Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 or any other regulations, if any applicable, read with SEBI Circular No.
+SEBI/HO/CFD/CFD-PoD-1/P/CIR/2023/123 dated July 13th, 2023, enclosed herewith is the
+Notice of the 25th Annual General Meeting of the Company scheduled to be held on Saturday,
+August 17th, 2024, at 3.00 PM (IST) through Video-Conferencing (VC)/ Other Audio-Visual Means
+(OAVM) facility alongwith the Annual Report and Business Responsibility and Sustainability
+Report (“BRSR”) for the Financial Year 2023-24.
+Notice of the 25th Annual General Meeting along with the Annual Report and Business
+Responsibility and Sustainability Report (“BRSR”) for the financial year 2023-24 are also
+available on the website of the Company at https://netwebindia.com/investors/boardmeeting/Annual%20Report%202023-24.pdf.
+We request you to kindly take the above information on record.
+Thanking You,
+Yours faithfully
+For Netweb Technologies India Limited
+Digitally signed
+Lohit
+by Lohit Chhabra
+2024.07.26
+Chhabra Date:
+18:58:04 +05'30'
+
+Lohit Chhabra
+Company Secretary & Compliance Officer
+M. No A36610
+
+Netweb Technologies India Limited
+(Formerly Known as Netweb Technologies India Private Limited)
+Plot No. H-1, Block-H, Pocket No. 9, Faridabad Industrial Town, Sector-57, Faridabad,
+Haryana 121004
+Tel. No. : +91-129-2310400
+Website : www.netwebindia.com; E-mail : complianceofficer@netwebindia.com
+
+
+INNOVATING TODAY
+
+LeadINg
+tomorrow
+
+ANNUAL REPORT 2023-24
+
+
+Contents
+
+1
+
+Corporate overview
+
+/02
+
+/04
+
+/06
+
+MESSAGE FROM THE
+CHAIRMAN AND
+MANAGING DIRECTOR
+
+INNOVATING TODAY,
+LEADING TOMORROW
+
+KEY HIGHLIGHTS
+OF FY2024
+
+/08
+
+/16
+
+/18
+
+COMPANY
+OVERVIEW
+
+OPERATING
+ENVIRONMENT
+
+NETWEB’S UNIQUE
+POSITIONING
+
+/20
+
+/22
+
+/26
+
+GROWTH
+DRIVERS
+
+NETWEB’S TEAM
+OF VISIONARIES
+
+BUSINESS
+MODEL
+
+/28
+
+/34
+
+/36
+
+SEGMENT-WISE
+REVIEW
+
+KEY PERFORMANCE
+INDICATORS
+
+ENVIRONMENTAL AND
+SOCIAL INITIATIVES
+
+/38
+
+/40
+
+AWARDS AND
+RECOGNITION
+
+CORPORATE
+INFORMATION
+
+2
+
+Some information in this report may contain forward-looking statements.
+The Company has based these forward-looking statements on its current
+beliefs, expectations and intentions as to facts, actions and events that
+will or may occur in the future. Such statements are identified by forwardlooking words such as “believe,” “plan,” “anticipate,” “continue,” “estimate,”
+“expect,” “may,” “will” or other similar words.
+
+Statutory reports
+
+/41
+
+/65
+
+/76
+
+MANAGEMENT
+DISCUSSION AND
+ANALYSIS
+
+ANNUAL GENERAL
+MEETING NOTICE
+
+25TH DIRECTORS’
+REPORT
+
+/98
+
+/116
+
+CORPORATE
+GOVERNANCE
+REPORT
+
+BUSINESS RESPONSIBILITY
+AND SUSTAINABILITY
+REPORTING
+
+3
+
+Financial Statements
+
+/137
+
+/146
+
+INDEPENDENT
+AUDITOR’S REPORT
+
+FINANCIAL
+STATEMENTS
+
+Forward-Looking
+statement
+
+A forward-looking statement may include a statement of the assumptions
+or basis underlying the forward-looking statement. The Company has
+chosen these assumptions or basis in good faith and believes that they
+are reasonable in all material respects. However, the Company cautions
+you that forward-looking statements and assumed facts or bases usually
+vary from actual results and the differences between the results implied
+by the forward-looking statements and assumed facts or bases and actual
+results can be material, depending on the circumstances.
+
+1
+
+
+Annual Report 2023-2024
+
+Message from
+the Chairman and
+Managing Director
+Dear Shareholders,
+As we commemorate 25 glorious years of Netweb, I am filled with immense pride and
+gratitude. Reflecting on our journey from a modest beginning to becoming a leader in highend computing, we recognise this milestone as a testament to the unwavering faith of our
+customers along with our steadfast commitment to innovation, quality, and customer-centricity.
+Our achievements stem from
+the steadfast commitment and
+exceptional expertise of our team.
+Every member’s relentless effort has
+been pivotal in propelling Netweb
+to its current leadership position.
+Their commitment to excellence
+has been the driving force behind
+our continuous innovation and
+sustained growth. This year, we
+achieved a significant milestone with
+our successful Initial Public Offering
+(IPO), positioning us as an exclusive
+entity in the listed space. This
+accomplishment not only underscores
+our robust business model but also
+opens new avenues for growth and
+enhanced shareholder value.
+The technology space is experiencing
+unprecedented growth, fuelled by
+advancements in artificial intelligence
+(AI), cloud computing, and HighPerformance Computing (HPC). India
+is rapidly emerging as a leader in AI
+adoption, with businesses increasingly
+leveraging AI to drive innovation and
+operational efficiency. These industry
+tailwinds create a fertile ground for
+innovation and expansion, and Netweb
+is uniquely positioned to harness these
+opportunities. Our strategic focus on
+three pillars — HPC, Private Cloud, and
+AI, ensures that we are at the forefront
+of technological evolution. These
+pillars are the cornerstones of our
+growth strategy, enabling us to deliver
+cutting-edge solutions that meet the
+dynamic needs of our global clientele.
+Netweb has consistently focused on
+developing products that embrace
+2
+
+the “Make-in-India” initiative of the
+Government of India (GOI). As a result,
+back in 2021, we bagged an award
+from the Ministry of Electronics and
+IT (MeitY) for our contributions to
+server manufacturing in India and
+were selected for IT Hardware PLI 2.0
+as well. Our path-breaking innovations
+in Data Centre server capabilities have
+enabled us to manufacture server
+systems suitable for building Private
+Cloud solutions, High-Performance
+Computing clusters, and modern Data
+Centres. Such innovations are reflected
+through notable deployments of stateof-the-art supercomputing facilities
+at India’s leading organisations with
+a unique blend of HPC, Big Data, AI,
+and Cloud Infrastructure. Netweb
+is proud to be a select Indian OEM
+eligible for the Production Linked
+Incentive (PLI 2.0) Schemes for IT
+Hardware as well as networking
+and telecom products. The PLI 2.0
+Scheme for IT Hardware, effective
+from May 2023, aims to enhance
+India’s manufacturing ecosystem
+by promoting in-house design
+and surface mounting technology,
+reducing dependence on imports.
+This initiative supports the growing
+demand from new Data Centres
+in India for Private Cloud and Data
+Centre Compute-Storage solutions.
+The IT Hardware PLI emphasises
+growth through incentives and a
+milestone-based structure, signalling
+the government’s commitment to
+making India a global manufacturing
+hub and ensuring reliable IT hardware
+production for both domestic and
+
+international markets. Furthermore,
+the component oriented IT Hardware
+PLI Scheme incentivises the
+production of critical components
+like semiconductor design, IC
+manufacturing, and packaging, aiming
+to bolster self-reliance and overall
+sectoral growth in India.
+In the AI space, we are deeply
+aligned with the Government of
+India’s AI Mission. Our recent AI
+Supercomputer ‘AIRAWAT’, installed
+at C-DAC Pune, has been ranked 75th
+in the world, placing India among
+the top AI supercomputing nations
+globally. AIRAWAT AI supercomputer,
+recognised in the 61st edition of the
+Top 500 Global Supercomputing
+List released in June 2023, stands
+as India’s largest and fastest AI
+supercomputing system with a
+remarkable speed of 13,170 teraflops
+(Rpeak). Notably, three of Netweb’s
+Supercomputers and AI Systems have
+been listed 13 times in the world’s top
+500 Supercomputers. Our innovations
+in the AI domain over the last decade
+have clearly paved the way for our
+progress and have been instrumental
+in establishing AI as the third pillar
+of our business.
+We are excited about our strategic
+partnership with NVIDIA, a leader
+in AI products and solutions. This
+collaboration enables us to produce
+a range of AI Systems under our
+Tyrone brand, utilising NVIDIA’s
+advanced technologies. Our AI
+Systems, powered by NVIDIA’s MGX
+
+Corporate Overview
+
+platform, are designed to handle
+complex workloads in HPC, data
+science, large language models, edge
+computing, and enterprise AI. This
+partnership not only enhances our
+product capabilities but also boosts
+the “Make-in-India” mission by bringing
+cutting-edge technologies in India
+to locally manufacture AI Systems
+of global standards.
+Netweb is proudly rooted in India,
+yet our ambitions and impact extend
+globally. Our recently commissioned
+state-of-the-art facility in Faridabad
+exemplifies our investment in
+best-in-class technology, research
+and development, and world-class
+manufacturing infrastructure. This
+positions us to meet the increasing
+demands of the Data Centre,
+AI Systems, and Private Cloud
+markets. The facility underscores
+our commitment to innovation
+and delivering unparalleled value
+to our customers.
+
+Statutory Reports
+
+enhanced capabilities, highlighted by
+the commissioning of a state-of-theart manufacturing facility equipped
+with a cutting-edge design centre and
+Surface-Mount Technology (SMT).
+Our partnership with NVIDIA as a
+select manufacturing OEM for the
+latest Gen AI Systems will unlock the
+potential of AI and High-Performance
+Computing. We have launched “Makein-India” high-end computing Servers
+based on Intel Sapphire Rapids and
+AMD Genoa platforms. Further, we
+have recently launched Enterprise
+Grade Network Switches, adding
+strength to our already strong product
+portfolio. We continue to expand our
+product portfolio with new product
+lines such as on-prem AI sovereign
+cloud solutions and catering to the
+growing demand for generative AI
+infrastructure. We are also planning to
+extend our reach into Europe and the
+Middle East, starting with establishing
+service networks in a few select
+countries in the region.
+
+Financial Statements
+
+As we move forward, I extend my
+heartfelt gratitude to our shareholders,
+employees, partners, and customers
+for their unwavering support and trust.
+Together, we will continue to push the
+boundaries of technology and achieve
+new heights of success.
+Thank you for being an integral part
+of our journey.
+Warm regards,
+
+Sanjay Lodha
+Chairman and Managing Director,
+Netweb Technologies India Limited
+
+India’s Data Centre demand landscape
+is evolving rapidly, offering significant
+opportunities. Furthermore, the BFSI
+sector is experiencing a notable rise
+in demand for Data Centre Servers as
+digital transformation and contactless
+payments become more prevalent.
+This movement is prompting banks
+and financial institutions to invest in
+upgraded Data Centre infrastructure
+to ensure secure and efficient data
+processing and operations.
+Operationally and financially, this
+year has been remarkable. We have
+achieved significant milestones,
+and our robust financial health
+reflects our strategic acumen and
+operational excellence. The recent
+IPO has enabled us to invest in new
+facilities and expand our capabilities,
+ensuring we continue to lead in highend computing solutions.
+Looking ahead, our strategy remains
+focused on leveraging our strengths
+in HPC, AI, and cloud solutions to
+drive growth. Our strategy is built
+on strong top-line visibility and
+
+3
+
+
+Annual Report 2023-2024
+
+Innovating
+Today
+Leading
+Tomorrow
+This annual report captures the essence
+of the Company’s journey—one defined
+by the relentless pursuit of excellence
+and a steadfast commitment to
+shaping the future. “Innovating Today,
+Leading Tomorrow” encapsulates the
+Company’s mission to drive technological
+advancements and set new industry
+benchmarks, ensuring that it not only
+meets the demands of today but also
+paves the way for a more connected
+and intelligent tomorrow.
+
+4
+
+Corporate Overview
+
+At Netweb, innovation is more than a goal; it is the core of
+the Company’s identity. The Company’s strategic initiatives,
+cutting-edge product developments, and dedicated efforts
+in research and development position it at the forefront of
+the high-end computing solutions market. By continually
+pushing the boundaries of what is possible, The Company
+leads the way in delivering solutions that transform
+industries and enhance lives.
+The Company’s commitment to innovation is evident in
+its continuous introduction of revolutionary technologies
+and solutions. The Company’s customers have immense
+confidence in its ability to address their needs. This
+trust is built on Netweb’s deep understanding of their
+challenges and aspirations, which guides the design of
+the Company’s products and solutions. The Company’s
+portfolio includes AI Systems, Enterprise Workstations,
+High-Performance Storage, Data Centre Servers, HighPerformance Computing and Private Cloud Solutions. All of
+the Company’s products are designed to deliver unmatched
+performance, reliability, and efficiency. Each product reflects
+the Company’s expertise in high-end computing and its
+dedication to quality.
+
+Statutory Reports
+
+Financial Statements
+
+Technology partnership with industry leaders like NVIDIA,
+Intel, and AMD amplify the Company’s capabilities and
+broaden its horizons. These partnerships enable the
+Company to offer state-of-the-art solutions and unlock the
+full potential of AI and High-Performance Computing for
+its clients. The Company’s initiatives, such as deploying AI
+Supercomputing Systems and delivering Hyperconverged
+Infrastructure (HCI) and Private Cloud Solutions, underscore
+its role in driving global technological progress.
+Netweb’s state-of-the-art manufacturing facilities and
+robust R&D capabilities ensure that it deliver products and
+solutions that meet the highest standards of excellence.
+The Company is dedicated to continuous improvement and
+innovation in all aspects of its operations. As the Company
+continues to innovate today, it is confident in its ability to
+lead tomorrow. Netweb’s vision for the future is clear, and
+its strategy is robust. The Company is poised to tackle new
+challenges, seize emerging opportunities, and remain at the
+vanguard of technological innovation.
+
+5
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Key highlights
+of FY2024
+Operational Highlights
+Initial Public Offering (IPO)
+This year marked a significant milestone for the Company as it successfully
+launched its Initial Public Offering (IPO). This pivotal event has not only
+strengthened the Company’s financial position but also broadened its
+shareholder base, enhancing the Company’s ability to drive future growth
+and innovation. The IPO reflects Netweb’s commitment to transparency,
+market expansion, and delivering long-term value to its investors.
+
+310
+Repeat Customers
+(FY2024) Associated for
+over 5.17 years using
+f﻿iscal 2016 as the base
+
+Revenue from Repeat Customers*
+
+Customer Concentration*
+Top 10
+
+Top 5
+
+90.7%
+77.7%
+
+64.5%
+
+57.8%
+
+69.0%
+
+49.5%
+
+47.1%
+
+50.3%
+
+38.4%
+
+Collaboration with NVIDIA to Unlock the Potential of AI and
+High-Performance Computing
+The Company formed a strategic partnership with NVIDIA to unlock the
+potential of AI and High-Performance Computing. This collaboration is set
+to drive innovation, enhance Netweb’s technological capabilities, and deliver
+cutting-edge solutions to the customers.
+
+10.57%
+Customer Accretion CAGR
+(FY2020-FY2024)
+
+4.47 years
+Exceptional Customer Retention
+Netweb’s unique ability to retain repeat customers highlights its commitment
+to delivering exceptional value and service. With a loyal customer base
+that continues to choose the Company year after year, it demonstrates its
+dedication to building lasting relationships and exceeding expectations. This
+enduring loyalty underscores the trust and reliability Netweb has established
+in the industry.
+
+Average top 10 customer
+age (FY2024) using Fiscal
+2016 as base
+
+171
+New clients onboarded
+across diverse
+industries in FY2024
+
+FY22
+
+FY23
+
+FY24
+
+FY22
+
+FY23
+
+FY24
+
+*As a % of revenue from operations and excludes other operating revenue
+
+Financial Highlights
+This year, the Company reached an unprecedented milestone with its highest ever revenue, underscoring its effective
+business strategies, groundbreaking solutions, and dedication to exceeding customer expectations.
+
+₹ 7,359.62 Mn
+
+₹ 1,144.16 Mn
+
+₹ 759.03 Mn
+
+Total Income
+
+EBITDA
+
+Profit After Tax
+
+0.02 times
+
+₹ 2*
+
+₹ 29.4%
+
+Debt Equity Ratio
+
+Dividend Per Share
+
+Return On Equity
+
+₹ 4,227.52 Mn
+Net Worth
+*Subject to shareholders’ approval
+
+6
+
+7
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Company Overview
+
+Statutory Reports
+
+Financial Statements
+
+Here are the values that
+sets Netweb apart:
+
+About the Company
+Netweb Technologies India Limited (‘Netweb’) is a leading Indian-origin, owned and controlled OEM in the space
+of High-end Computing Solutions (HCS),blending innovative design with manufacturing expertise. The Company’s
+offerings include High-Performance Computing (Supercomputing / HPC) Systems, Private Cloud and Hyperconverged
+Infrastructure (HCI), AI Systems and Enterprise Workstations, High-Performance Storage (HPS), Data Centre Servers,
+Enterprise Grade Network Switches and software and services for HCS offerings. The Company caters to a diverse
+range of clients, from tech companies and financial institutions to government entities, ensuring bespoke solutions
+tailored to every need. The Company’s success is rooted in its deep expertise in system design and architecture,
+coupled with its advanced research and development efforts. The Company prides itself on delivering products that
+not only meet but exceed global standards, driving forward the vision of a technologically advanced future for India.
+
+Integrity
+Integrity is the cornerstone of the Company. Netweb
+expects all employees to uphold honesty and
+transparency in every interaction, whether with
+customers, suppliers, service providers, or community
+members. The Company’s conduct is not only fair and
+ethical but also open to public scrutiny. Netweb believes
+that integrity fosters trust, which is essential for longterm relationships and business success.
+
+People and Responsibility
+The Company is dedicated to integrating environmental
+and social principles into its business practices, ensuring
+that its success benefits the communities it serves.
+At Netweb, the Company prioritises the health and
+safety of its employees, customers, suppliers, and
+service providers. The Company’s commitment to
+social responsibility means that it actively works to give
+back to the community, creating a positive impact that
+multiplies over time.
+
+Leadership
+Leadership at Netweb is about teamwork, mutual
+respect, and accountability. The Company believes
+in treating all stakeholders—employees, customers,
+and suppliers—with fairness and honesty. Netweb’s
+approach to leadership is characterised by integrity,
+humility, and a steadfast commitment to building
+strong community relationships. By embodying these
+qualities, Netweb not only distinguishes itself from
+its peers but also drives meaningful change in the
+communities it engages.
+
+Mission
+
+Vision
+
+Values
+
+“Rooted in Research and Development, we
+deliver cutting-edge IT products and pioneering
+advancements in High-end Computing,
+encompassing HPC, Data Centre Solutions, Private
+Cloud, and AI Systems. Our commitment is to foster
+a culture of excellence and continuous innovation,
+driven by our dedication to the “Make-in-India”
+mission. We strive to deliver top-quality, sustainable
+technological solutions that meet the diverse needs
+of our clients.”
+
+“Our vision is anchored in our commitment to
+sustainable practices and unwavering dedication to
+quality. We aspire to create transformative solutions
+that address current challenges and anticipate
+future opportunities on a global scale.
+By harnessing our expertise in designing, innovating,
+and developing new solutions, and maintaining an
+unwavering focus on continual enhancement, we
+envision shaping a future where technology drives
+global progress and success.”
+
+At Netweb, the Company’s core values guide
+every aspect of its business operations and
+interactions. These principles not only shape the
+company culture but also define the Company’s
+approach to innovation, customer service, and
+community engagement. Netweb’s commitment
+to integrity, people and responsibility, leadership,
+and service reflects its dedication to maintaining
+the highest standards in all that it does.
+
+8
+
+Service
+The Company’s goal is to deliver exceptional value to its
+customers through unparalleled service. The Company
+strives to meet and exceed customer expectations by
+delivering on its promises with precision and excellence.
+At Netweb, customer service is paramount; the
+Company is committed to being flexible and responsive
+to the unique needs of each customer, regardless
+of their size or market. The Company’s dedication to
+service excellence ensures that every customer receives
+its best effort in terms of quality and support.
+9
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Netweb’s range
+of offerings
+AI Systems and Enterprise Workstations
+High-Performance Computing Systems
+Netweb’s Supercomputing Systems are
+bespoke and tailored with specialised
+hardware designs and architecture to
+meet varied customer specifications.
+These systems utilise the Company’s
+‘Tyrone’ cluster management suite, an
+integrated set of software components
+deployable in various configurations.
+Netweb has deployed diverse
+Supercomputing Systems, ranging
+from 10 nodes to 400 nodes, catering
+to different customer requirements,
+with scalability up to 1,000 nodes.
+Additionally, the Company has
+established a supercomputing testing
+facility to test parallel computing codes
+and ensure system integrity.
+Netweb has observed a high level
+of interrelation between HighPerformance Computing (HPC),
+
+AI, Big Data, and even VDI in the
+market. A growing need for flexible
+infrastructure allows organisations
+and enterprises to recalibrate
+based on different usage scenarios.
+The Company’s mixed workload
+architecture addresses this need by
+supporting BareMetal HPC, BareMetal
+GPU for AI and HPC, and virtualised
+environments for workloads such as
+HPC, AI, Big Data, VDI, and generalised
+applications. This solution incorporates
+various platforms and software,
+including Skylus, Kubyts, and TCM.
+Netweb has developed a specialised
+variWant of TCM that enables the
+creation of various clusters on the
+private cloud, with the capability to
+auto-scale up and down to optimise
+resource utilisation. HPC is also
+adopting a microservices architecture.
+
+applications. Netweb’s AI Systems and
+workstations support a wide range of
+applications, including Ai and Deep
+Learning Frameworks, Computational
+Fluid Dynamics (Cfd), Computer-Aided
+Design (Cad), and Computer-Aided
+Manufacturing (Cam). Recently,
+the Company has deployed its first
+Blockchain-based AI Systems facility.
+
+With the help of Kubyts, Netweb can
+deliver containerised HPC, facilitating
+rapid deployment of HPC workloads.
+Its cloud-native architecture allows
+for easy scaling from BareMetal to
+private cloud environments.
+
+High-Performance Storage Solutions
+
+Private Cloud and Hyperconverged Infrastructure
+stack. Netweb’s Private Cloud and
+HCI offerings include;
+
+• Private Cloud
+
+• Cloud Tools
+
+• Hybrid Cloud
+• HCI
+• Cloud-native storage
+
+Netweb’s Private Cloud and HCI offering,
+built and sold under the Tyrone Skylus
+brand, provides hyperconverged
+capabilities by combining compute,
+storage, and network resources.
+This allows the Company to deliver a
+bespoke hardware and curated software
+10
+
+Netweb’s AI Systems and Enterprise
+Workstations address the
+requirements of supercomputing,
+machine learning, and deep learning.
+Equipped with the Company’s
+proprietary containerised application
+solution, Tyrone Kubyts, these
+systems are designed to handle
+standalone parallel compute-intensive
+
+AI is emerging as a major
+differentiator, poised to define the
+competitive edge of organisations
+and serve as a key tool for enhancing
+services and solutions for government
+organisations. The demand for setting
+up AI learning labs is expected to
+grow manifold, with organisations,
+governments, and security and
+defense sectors which are all moving
+in this direction. MLOps, FMOps/
+LLMOps, data lakes, and analytics are
+
+all gaining traction. Netweb has been
+delivering comprehensive setups for AI
+labs and is currently developing new
+products and solutions in this area,
+leveraging technologies like Kubyts.
+The rising requirement for large
+language models using companies’
+own data to gain competitive
+advantages will become the norm, and
+Netweb’s products and solutions will
+assist organisations in this pursuit.
+The demand for large public, semipublic, or sovereign AI clouds and
+AI labs in government, education,
+and enterprises is growing. Netweb’s
+comprehensive expertise and
+innovative solutions encompass the
+entire spectrum from motherboards
+and hardware to networking,
+middleware, and manageability,
+ensuring effective and efficient
+fulfillment of customer requirements.
+
+The Tyrone-based Private Cloud and
+HCI offerings are highly effective
+products that have quickly enabled
+the Company to compete with foreign
+HCI OEMs, virtualisation Independent
+Software Vendors (ISVs), Private Cloud
+Platforms, and general computing rigs.
+The IT infrastructure landscape has
+undergone significant transformation
+in recent years, with a growing demand
+for integrated IT solutions that combine
+the best of hardware and software.
+Skylus meets this demand by offering
+a solution that simplifies the process
+of building a private cloud. With
+Skylus, organisations can set up a
+
+private cloud within hours to a couple
+of days, enabling them to run modern
+workloads with maximum efficiency.
+Skylus delivers the best of private
+cloud capabilities in an appliance
+with hyperconverged infrastructure,
+combining compute, storage, and
+network resources. This makes the
+transition from desegregated to
+BareMetal, hyperconverged cloud
+deployment seamless and easy. Running
+containerised workloads on Skylus
+offers an additional advantage for
+tackling the microservices and AI/APCrelated workload strategy requirements
+of customers. Key features include
+customised scalability, multitenancy,
+migration/failover between nodes, and
+a single management dashboard. Some
+prominent benefits of Skylus include
+agility, speed, ease of use, and quick
+deployment, making it an ideal solution
+for modern IT infrastructure needs.
+
+Netweb’s High-Performance Storage
+Solutions are engineered to deliver
+exceptional throughput and scalability,
+tailored to meet the diverse needs of
+various industries. Developed in-house
+in compliance with the “Make-in-India”
+policy, these solutions guarantee
+top-notch quality and reliability.
+The offerings include:
+
+• Unified Storage Solution
+
+(Tyrone Verta): This versatile
+system consolidates all storage
+requirements into a single, flexible
+solution. It offers enterprise-class
+features such as high scalability,
+redundancy, and outstanding
+performance, making it ideal
+for a range of applications from
+High-Performance Computing
+(HPC) to post-production and
+broadcast industries.
+
+• Parallel File System Storage
+
+(Tyrone ParallelStor): Optimised
+for applications requiring
+simultaneous data access,
+this solution enhances both
+performance and redundancy. It is
+perfect for environments needing
+robust data handling capabilities.
+
+• Cloud Native Storage (Tyrone
+
+Collectivo): Designed for modern
+workloads, this cloud-integrated
+storage solution supports the agility
+and scalability needs of cloud-based
+applications, ensuring seamless
+integration and operation.
+
+• Surveillance and Object Storage
+(Tyrone Collectivo for Archival):
+Specifically tailored for highdemand surveillance and object
+storage applications, this solution
+offers exceptional performance
+and reliability.
+
+Netweb’s High-Performance Storage
+(HPS) solutions are capable of
+integrating into both private and public
+cloud environments. They feature
+no single point of failure, scalability
+up to exabytes, and built-in high
+availability. These solutions facilitate
+up to 10 Mn IOPS and 100 Gbps
+throughput, with designs extendable
+up to 1,000 petabytes.
+11
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Data Centre Servers
+Netweb offers a comprehensive
+range of server solutions under the
+“Tyrone Camarero” brand, designed
+to meet diverse customer needs from
+entry-level to high-end,”missioncritical” applications. With over 200
+Dual-Processor Server models, these
+solutions enhance performance
+by enabling multiple simultaneous
+operations, ensuring low latency, and
+optimising physical space utilisation.
+The Servers feature customisations
+to address specific requirements,
+such as low rack space consumption,
+
+high in-built storage capability (up
+to 1 petabyte), and high energy
+efficiency. All Servers are designed
+and manufactured in compliance with
+the “Make-in-India” policy, ensuring
+adherence to global standards.
+By integrating cutting-edge technology
+and maintaining global standards,
+Netweb provides robust, efficient, and
+scalable server solutions to meet the
+demands of modern Data Centres.
+
+Marquee Clientele
+
+Netweb caters to marquee customers across various industries, including information technology,
+IT-enabled services, entertainment and media, banking, financial services, insurance (BFSI),
+national Data Centres, and government entities, including the defense sector, education, and
+research institutions. Some of the Company’s esteemed clients are:
+
+• Indian Institute of Technology (IIT) Jammu
+
+Software and Service for High-end Computing Solutions
+Netweb provides a comprehensive suite of software and services for HCS (Hybrid Cloud Solutions), offering Private Cloud
+solutions for both on-premises and off-premises environments. The software stack is designed for managed Kubernetes,
+Open Stack Services, AI-Machine Learning, and Deep Learning as a service, as well as Containers as a service. The
+Company specialises in handling complex workloads, including 5G enterprise cloud, 5G edge compute, private 5G, and
+enterprise IT solutions.
+The Company’s “Big Data” centric solutions leverage Netweb’s Tyrone Camarero dense systems, Tyrone Cluster Management
+Suite, and Tyrone Collectivo range of specialised storage systems. These solutions are engineered to support data-intensive
+distributed applications under a unified platform, ensuring robust performance and scalability.
+
+• IIT Kanpur
+• NMDC Data Centre Private Limited
+• Airamatrix Private Limited
+• Graviton Research Capital LLP
+• Institute of Nano Science and Technology
+(INST)
+• HL Mando Softtech India Private Limited
+• Dr. Shyam Prasad Mukherjee International
+Institute of Information Technology, Naya
+Raipur (IIIT Naya Raipur)
+
+Network Switches
+Networking and Switches are crucial components in robust solutions like HPC, HCS, and HCI. With the increasing demand for
+dense computing hardware and microservices-based deployments, networks are playing an increasingly vital role and are
+set to claim a larger share of the technology landscape.
+
+• Jawaharlal Nehru University (JNU)
+
+• Hemvati Nandan Bahuguna
+Garhwal University
+• Akamai India Networks Private Limited
+• A.P.T. Portfolio Private Limited
+• Yotta Data Services Private Limited
+• Centre for Computational Biology and
+Bioinformatics, Central University of
+Himachal Pradesh (CUHP University)
+• Indian Government space
+research organisation
+• R&D organisation of the Ministry of
+Electronics and Information Technology,
+Government of India
+
+These collaborations include endeavours in information technology, electronics R&D, and supercomputing.
+
+Netweb offers a range of “Make-in-India” Switches tailored to meet these evolving demands. The Company is committed to
+expanding this range to ensure delivery of optimal solutions to the customers.
+Netweb serves a diverse array of key markets, showcasing its expertise in delivering tailored High-Performance
+Computing solutions. The primary markets include:
+
+Academic and Research Institutions
+
+Enterprise Clients
+
+Institutions such as IITs rely on Netweb for
+robust data processing, storage capabilities,
+and various workloads like HPC, AI, and
+Private Cloud Solutions.
+
+Netweb supports the IT infrastructure needs
+of enterprises such as Yotta Data, delivering
+scalable and high-availability systems for cloud
+computing and Data Centre operations.
+
+Media and Entertainment Industry
+
+Finance Sector
+
+Clients like Akamai benefit from Netweb’s
+advanced storage solutions, enhancing data
+management and distribution efficiency.
+
+Leading clients like Graviton trust Netweb’s
+technology for high-frequency trading and
+complex financial data processing.
+
+Through these diverse markets, Netweb demonstrates its ability to enhance operational efficiencies and support critical
+functions across high-demand sectors.
+12
+
+13
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Netweb’s Journey
+and Milestones
+
+2024
+2022
+
+Netweb has been at the forefront of cutting-edge innovation for two and a half decades. Its journey is marked
+by pioneering developments and several industry firsts. Continually introducing revolutionary technologies,
+Netweb meets the growing demands of the fast-changing world with a focus on high-end computing solutions and
+comprehensive manufacturing capabilities.
+
+2005
+1999
+
+Launched the Tyrone brand of
+products and solutions.
+
+Deployed Servers as part of
+a surveillance project at 204
+locations across 23 states for a
+public sector undertaking.
+
+Netweb was incorporated.
+
+Qualified for the “Production
+Linked Incentive” scheme of the
+Government of India to promote
+telecom and networking products
+manufacturing in India.
+
+2018
+2017
+
+Financial Statements
+
+Awarded Intel Technology Provider
+Platinum 2018 – Best HPC Data
+Centre Specialist.
+
+Deployed 5G Cloud for a large
+international telecom service provider.
+
+On May 10, 2024 Netweb
+commissioned India’s flagship endto-end high-end computing server,
+storage and switch manufacturing
+facility. It encompasses the entire
+spectrum from designing PCBs to
+Surface Mounting on PCBs and finally
+the production of complete systems.
+Launched Intel Sapphire Rapids and
+AMD Genoa based “Make-in-India”
+High-end Computing Servers.
+
+Launched Kubyts, a container platform
+that enables rapid deployment of
+AI and HPC.
+
+2023
+Forayed into developing new product lines, including Network Switches
+and 5G ORAN Appliances.
+
+2004
+Deployed KABRU at IMSc
+Chennai, ranked in the World's
+top 500 Supercomputers.
+
+2013
+Deployed PARAM YUVA II at C-DAC,
+Pune, ranked 69th most powerful
+supercomputer in the world, at the
+time of commissioning.
+
+2019
+Deployed PARAM AMBAR at
+ISRO, which was India’s 4th
+fastest supercomputer at the
+time of commissioning.
+
+2021
+Qualified for the “Production Linked
+Incentive” scheme of the Government
+of India for IT Hardware.
+Launched Private Cloud stack – Skylus.
+
+14
+
+Deployed AIRAWAT, India’s largest and fastest AI Supercomputing
+system and ranked 75th fastest supercomputer in the world, at the
+time of commissioning.
+Forayed into developing new product lines, viz., Network Switches and
+5G ORAN Appliances.
+Netweb Listing: Listed on July 27, 2023 on BSE and NSE.
+Manufacturing partnership with NVIDIA for NVIDIA Grace CPU Superchip
+and GH200 Grace Hopper Superchip MGX server designs.
+
+15
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Operating environment
+Key Trends in the Global IT
+Manufacturing Sector
+
+Key Trends in the Indian IT
+Manufacturing Sector
+
+Indian HPC
+Market Outlook
+
+India Data
+Centre Market
+
+The global IT manufacturing sector is undergoing rapid
+growth, driven by several key trends and market dynamics.
+These trends include:
+
+The Indian IT manufacturing sector is experiencing robust
+growth, buoyed by several factors:
+
+The Indian High-Performance Computing (HPC) market
+is poised for significant growth, projected to expand at a
+CAGR of 9.3% from US$ 588.9 Mn in FY2024 to
+US$ 918.60 Mn by FY2029F.
+
+India's Data Centre capacity is poised for substantial
+growth, with investments expected to increase capacity
+by up to ₹ 1.20 lakh crore, adding 3,900–4,100 MW.
+
+• AI's Transformative Impact: AI is reshaping industries
+and businesses, driving efficiency and innovation
+across sectors.
+• Expansion of Cloud Services: There is a significant growth
+in private cloud and cloud services, enabling flexible and
+scalable IT solutions.
+• Rise of Hybrid Workforces: The adoption of hybrid work
+models is increasing, blending remote and in-office
+setups to enhance flexibility and productivity.
+
+• Adoption of AI: Industries in India are increasingly
+adopting AI technologies, enhancing operational
+efficiency and driving innovation.
+• Expansion of E-commerce: The e-commerce sector is
+growing rapidly, boosting demand for IT infrastructure
+and digital solutions.
+• Upgrades to 4G and 5G Networks: Investments
+in telecommunications infrastructure are fueling
+connectivity and digital inclusion efforts.
+
+• Investments in IT Business Services: There is a notable
+increase in investments in IT business services and
+emerging technologies, fostering digital transformation.
+
+• Government Initiatives: Initiatives like the "Make-inIndia" campaign and Production Linked Incentive (PLI)
+Schemes are supporting local manufacturing and
+technology adoption.
+
+The global IT industry was projected to reach US$ 5,525
+Bn in FY2024 and is expected to grow to US$ 5,926 Bn in
+FY2025F. The sector is forecasted to expand at a CAGR of
+7.2% from FY2024 to FY2029F, reaching US$ 7,845.7 Bn
+by FY2029F. The COVID-19 pandemic accelerated digital
+transformation efforts, emphasising the importance of
+robust IT infrastructure and agile business models.
+
+India's IT manufacturing market was valued at
+US$ 2,41,000 Mn in FY2024 and is projected to reach
+US$ 3,72,706 Mn by FY2029F, growing at a CAGR of 8.8%.
+The country's strategic investments in digital infrastructure
+and AI capabilities are poised to propel its global
+trade share significantly.
+
+Key technologies such as cloud computing, AI, and 5G are
+driving innovation, supporting diverse applications from
+High-Performance Computing (HPC) to advanced analytics.
+Hybrid and multicloud strategies are becoming prevalent,
+offering flexibility and resilience to enterprises.
+Overall, the global IT manufacturing sector is poised for
+substantial growth, driven by technological advancements
+and evolving market demands.
+
+16
+
+Netweb, a prominent player in India's high-end computing
+solutions market, is well-positioned to capitalise on this
+growth. Specialising in HPC, HCI, and advanced AI Servers,
+Netweb aligns its innovations with industry needs and
+government initiatives, driving technological advancements
+and research intensity.
+
+The National Supercomputing Mission (NSM), with
+a budget of ₹ 4,500 crore, aims to establish over 70
+HPC facilities, enhancing research and development
+across sectors. Key applications include genomics,
+drug discovery, and urban modeling, supported by
+indigenous supercomputing solutions like PARAM Ganga
+and PARAM Siddhi-AI.
+Drivers for the Indian HPC market include increasing
+cloud adoption and AI integration, bolstering economic
+growth and technological innovation. Challenges such
+as high CAPEX and specialised skill requirements are
+being addressed through strategic investments and
+collaborative research efforts.
+The India AI Mission, with a ₹ 10,300 crore investment,
+aims to strengthen India's AI ecosystem through compute
+capacity expansions, innovation centres, and startup
+financing. These initiatives are pivotal in driving AI
+adoption and enhancing India's global competitiveness
+in AI-driven technologies.
+
+Major tech companies like Amazon, Google, and
+Microsoft are driving this growth, supported by
+government incentives and initiatives like the National
+Digital Health Ecosystem. The classification of Data
+Centres as critical infrastructure enhances their
+attractiveness for investment, facilitating access to capital
+at lower rates.
+Tier 2 and Tier 3 cities are emerging as hubs for edge
+Data Centres and disaster recovery sites, catering
+to increasing digital demands and enhancing data
+sovereignty. Strategic investments in 5G, IoT, and AI/
+ML technologies further bolster India's Data Centre
+infrastructure, positioning the country as a global hub
+for digital services. The growth drivers for India's Data
+Centre server market include the Digital India initiative,
+supportive government policies, and the China Plus
+One strategy. These factors, coupled with a robust IT
+ecosystem and low operational costs, are expected to
+drive substantial demand for Data Centres and server
+infrastructure in the coming years.
+
+In conclusion, the Indian HPC market presents promising
+opportunities for growth, driven by advancements
+in technology, supportive government policies, and
+increasing demand across diverse industry verticals.
+
+Government policies like the National Data Governance
+Policy and initiatives under the India AI Mission are
+expected to further accelerate digital transformation and IT
+adoption across sectors. These initiatives underscore India's
+commitment to technological self-reliance and innovation,
+positioning it as a key player in the global IT landscape.
+
+17
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Netweb’s
+unique
+positioning
+Netweb distinguishes itself in the high-end computing solutions
+market through several compelling attributes:
+
+Innovative Solutions
+Netweb excels in delivering cuttingedge computing solutions, including
+High-Performance Computing (HPC),
+Private Cloud and Hyperconverged
+Infrastructure (HCI), AI Systems and
+Enterprise Workstations, and Data
+Centre Servers. These solutions are
+meticulously crafted to meet the
+dynamic needs of diverse industries,
+enhancing efficiency, minimizing
+downtime, and boosting productivity.
+
+Customization and Flexibility
+
+Government and
+Industry Alignment
+
+Indian-Origin Ownership
+and Control
+
+Netweb strategically aligns with
+government initiatives such as the
+National Data Governance Policy and
+PLI schemes, enhancing its ability
+to drive innovation and contribute
+to technological advancements in
+India. This alignment underscores
+its commitment to supporting
+national growth objectives.
+
+As India’s foremost Indian-originowned OEM in high-end computing
+solutions, Netweb integrates design
+and manufacturing capabilities,
+ensuring seamless development
+to delivery processes.
+
+Comprehensive Support
+and Services
+
+With a strong emphasis on
+customization and innovation, Netweb
+tailors its offerings precisely to meet
+client requirements. This adaptability
+is crucial in an industry characterized
+by rapid technological advancements
+and evolving customer needs.
+
+Netweb offers centralized support and
+services, streamlining management
+of OEM and vendor relationships.
+This approach not only extends the
+lifespan and performance of partnered
+products but also delivers substantial
+cost efficiencies for end users.
+
+R&D Intensive Approach
+
+Strategic Technological
+Investments
+
+Netweb invests significantly
+in research and development,
+maintaining its position at
+the forefront of technological
+innovation. This commitment
+to R&D ensures continuous
+refinement and development
+of state-of-the-art solutions.
+
+18
+
+Through strategic investments,
+Netweb supports key sectors like oil
+and gas, automotive, and BFSI with
+tailored high-end computing solutions.
+These investments align with broader
+economic trends in India, positioning
+Netweb as a catalyst for industryspecific technological progress.
+
+High Entry Barriers
+Operating in a fast-evolving and
+technologically advanced sector,
+Netweb benefits from substantial
+entry barriers, safeguarding its
+market position and fostering
+ongoing innovation. Years of
+dedicated R&D have fortified Netweb
+with unique capabilities that are
+challenging to replicate.
+
+Diverse and Prestigious
+Customer Base
+Netweb boasts enduring relationships
+with marquee clients spanning various
+industries, underscoring its market
+credibility and reliability.
+
+Financial Performance
+and Growth
+Netweb has consistently
+demonstrated robust financial
+performance and sustainable growth,
+affirming its stability and resilience in
+the competitive landscape.
+
+Experienced Leadership
+Guided by a seasoned Board and
+Senior Management Team, Netweb
+leverages extensive industry
+expertise and strategic foresight to
+drive operational excellence and
+maintain industry leadership.
+
+Through a potent combination of innovation,
+customization, rigorous R&D, strategic
+alignment with governmental and industrial
+imperatives, solid financial performance, and
+seasoned leadership, Netweb stands out as
+a premier leader in the high-end computing
+solutions market.
+
+19
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Growth Drivers
+Netweb is well-positioned for sustainable growth through a combination of enhanced
+capabilities, significant opportunities, an expanding product portfolio and strong
+topline visibility. These factors collectively fuel the company’s trajectory in the rapidly
+evolving technology landscape.
+
+Enhanced Capabilities
+
+Enhanced Opportunities
+
+Netweb has commissioned a cutting-edge manufacturing
+facility equipped with the latest Surface Mount Technology
+(SMT) in May 2024. Strategic partnerships, such as with
+NVIDIA as a select manufacturing OEM, enable the Company
+to leverage advanced AI and High-Performance Computing
+technologies. The launch of Intel Sapphire Rapids and
+AMD Genoa-based high-end computing Servers under the
+“Make-in-India” initiative further underscores Netweb’s
+commitment to bring and build latest technology in India for
+its technological advancement.
+
+The growing investment in Generative AI infrastructure
+by government bodies and large enterprises is driving
+demand for large language model (LLM) oriented solutions.
+There is also a marked increase in the adoption of Private
+Cloud Solutions across various sectors. The booming
+Data Centre industry in India is generating high demand
+for advanced computing resources. Moreover, Netweb’s
+plans to foray into Europe and the Middle East opens up
+new market opportunities.
+
+Expanding Product Portfolio
+
+Strong Topline Visibility
+
+Netweb’s diversification by offering Enterprise grade
+network Switches opens up new opportunities and markets
+for the company The development of on-prem AI Sovereign
+cloud solutions is designed to meet contemporary data and
+AI workload demands, ensuring that the company stays
+ahead in the technology curve.
+
+Netweb boasts a robust pipeline valued at ₹ 34,466 Mn,
+alongside an L1 value of ₹ 3,142 Mn and an order book of
+₹ 4,112 Mn as of March 31, 2024. This strong visibility
+ensures a solid revenue foundation for future growth.
+
+These growth drivers
+collectively highlight
+Netweb' strategic
+approach to enhancing its
+capabilities, seizing new
+market opportunities,
+and expanding its product
+offerings, thereby ensuring
+a robust and sustainable
+growth trajectory in the
+technology sector.
+
+20
+
+21
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Statutory Reports
+
+Financial Statements
+
+Netweb’s team of
+visionaries
+Board of Directors
+Mr. Sanjay Lodha, the Promoter, Chairman, and Managing
+Director of the Company, has been a pivotal figure since
+joining as a director on September 22, 1999. He holds a
+Bachelor of Arts Honours degree in Economics from the
+University of Delhi and a Post-graduate Diploma in Business
+Management from the Apeejay School of Marketing in New
+Delhi. Since 2016, he has spearheaded the Strategy and
+Business Development department. From 2016 to 2022,
+he served on the Governing Council of the Manufacturers
+Association of Information Technology, and currently
+holds the position of Vice President since June 30, 2022.
+Additionally, he was a Board of Advisors member for Intel in
+2020 and 2022.
+
+Mr. Niraj Lodha, the Promoter and Whole Time Director of
+the Company, has been a Director since April 13, 2015. He
+holds a Bachelor's degree in Commerce from Deshbandhu
+College (Evening), University of Delhi, now known as
+Ramanujan College. Mr. Niraj leads the South Zone of the
+Company’s Sales and Marketing department, bringing over
+15+ years of experience in the field.
+
+Mr. Sanjay Lodha
+
+Mr. Niraj Lodha
+
+Chairman and Managing Director
+
+Whole Time Director
+
+As the Promoter and Whole Time Director of the Company,
+Mr. Navin Lodha has been a dedicated member of the Board
+since September 22, 1999. He earned his Bachelor's degree
+in Commerce from Shaheed Bhagat Singh College, University
+of Delhi. Currently, he leads the West Zone of the Company's
+Sales and Marketing department, bringing over 15+ years of
+experience in the field.
+
+22
+
+Mr. Vivek Lodha, the Promoter and Whole Time Director
+of the Company, has been a valued Director since April
+13, 2015. He holds a Bachelor's degree in Commerce from
+Shaheed Bhagat Singh College, University of Delhi. He
+leads the East Zone of the Company’s sales and marketing
+department, bringing over 15+ years of experience
+in the field.
+
+Mr. Navin Lodha
+
+Mr. Vivek Lodha
+
+Whole Time Director
+
+Whole Time Director
+
+23
+
+
+Annual Report 2023-2024
+
+Corporate Overview
+
+Mr. Mrutyunjay Mahapatra has been serving as the
+Independent Director of the Company since February 23,
+2023. He holds both a Bachelor's and a Master's degree in
+Physics from Berhampur University. With over 40 years of
+experience in the banking and finance sector, he has made
+significant contributions to the field, earning an Honourary
+Fellowship from the Governing Council of the Indian Institute
+of Banking and Finance. Mr. Mahapatra has held prominent
+positions, including Deputy Managing Director of the State
+Bank of India and Managing Director and Chief Executive
+Officer of Syndicate Bank. Currently, he is a Professor of the
+Practice of Banking at T.A. Pai Management Institute.
+
+Financial Statements
+
+Mr. Vikas Modi has been serving as a Independent
+Director of the Company since February 23, 2023.
+He holds a Bachelor's degree in Commerce from the
+University of Rajasthan and is a Chartered Accountant,
+holding a Certificate of Membership from the ICAI. Since
+2006, he has been a partner at Doogar and Associates, a
+Chartered Accountants firm.
+
+Mr. Mrutyunjay Mahapatra
+
+Mr. Vikas Modi
+
+Independent Director
+
+Independent Director
+
+Dr. Jasjeet Singh Bagla has been serving as an Independent
+Director of the Company since February 23, 2023. He holds
+both a Bachelor's and a Master's degree in Science from
+the University of Delhi. With over 23 years of experience
+in research and academia, he earned a Ph.D. in physics
+from the University of Pune. Dr. Bagla has been associated
+with the Mehta Research Institute of Mathematics and
+Mathematical Physics as a fellow in physics and the Harish
+Chandra Research Institute, Department of Atomic Energy,
+Government of India. Currently, he is associated with
+the Indian Institute of Science Education and Research
+Mohali, established by the Ministry of Human Resource
+Development, Government of India.
+
+Dr. Jasjeet Singh Bagla
+Independent Director
+
+24
+
+Statutory Reports
+
+Mrs. Romi Jatta has been serving as the Independent
+Director of the Company since February 23, 2023. She
+holds a Bachelor’s degree in Electronics Engineering from
+the University of Pune and has accumulated over 20 years
+of professional experience.
+She was associated with Whirlpool of India Private Limited
+from 2003 to 2020, where she held the position of Global
+Commodity Director. Following this, she joined Philips India
+Limited as a Procurement Engineering Business Partner
+from 2020 to 2022. From March 2022 to August 2023,
+she served as the Group Chief Procurement Officer at
+Minda Corporation Limited.
+
+Mrs. Romi Jatta
+Independent Director
+
+25
+
+

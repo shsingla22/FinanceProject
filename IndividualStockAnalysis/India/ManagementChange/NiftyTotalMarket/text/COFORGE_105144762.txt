@@ -1,0 +1,1010 @@
+
+Annexure-A
+As filed with the Securities and Exchange Commission on November 15, 2021.
+Registration No. 333-
+
+UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+FORM F-1
+REGISTRATION STATEMENT
+UNDER
+THE SECURITIES ACT OF 1933
+
+Coforge Limited
+(Exact Name of Registrant as Specified in its Charter)
+Republic of India
+(State or Other Jurisdiction of
+Incorporation or Organization)
+
+7371
+(Primary Standard Industrial
+Classification Code Number)
+
+Not Applicable
+(I.R.S. Employer
+Identification No.)
+
+8, Balaji Estate, Third Floor
+Guru Ravi Das Marg, Kalkaji
+New Delhi – 110 019
+India
++91 11 41-29297
+(Address, including zip code, and telephone number, including area code, of Registrant’s principal executive offices)
+Cogency Global Inc.
+122 East 42nd Street, 18th Floor
+New York, NY 10168
+(800) 221-0102
+(Name, address, including zip code, and telephone number, including area code, of agent for service)
+Copies to:
+
+Jonathan B. Stone, Esq.
+Rajeev P. Duggal, Esq.
+Skadden, Arps, Slate, Meagher & Flom LLP
+c/o Suite 23-02
+6 Battery Road
+Singapore
++65 6434-2900
+
+Rajiv Gupta, Esq.
+Courtenay Myers Lima, Esq.
+Ian D. Schuman, Esq.
+Latham & Watkins LLP
+1271 Avenue of the Americas
+New York, NY 10020
++1 212 906-1200
+
+Approximate date of commencement of proposed sale to the public: As soon as practicable after the effective date of this registration statement.
+If any of the securities being registered on this form are to be offered on a delayed or continuous basis pursuant to Rule 415 under the Securities Act of 1933, check the
+following box. ☐
+If this form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration
+statement number of the earlier effective registration statement for the same offering. ☐
+If this form is a post-effective amendment filed pursuant to Rule 462(c) under the Securities Act, check the following box and list the Securities Act registration statement
+number of the earlier effective registration statement for the same offering. ☐
+If this form is a post-effective amendment filed pursuant to Rule 462(d) under the Securities Act, check the following box and list the Securities Act registration statement
+number of the earlier effective registration statement for the same offering. ☐
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933. Emerging growth company ☒
+If an emerging growth company that prepares its financial statements in accordance with U.S. GAAP, indicate by check mark if the registrant has elected not to use the
+extended transition period for complying with any new or revised financial accounting standards† provided pursuant to Section 7(a)(2)(B) of the Securities Act. ☐
+
+CALCULATION OF REGISTRATION FEE
+
+Title of Each Class of
+Securities to be Registered(1)
+Equity shares, par value of Rs. 10 per share . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Proposed
+Maximum
+Aggregate
+Offering Price(2)(3)
+US$100,000,000
+
+Amount of
+Registration Fee
+US$9,270.00
+
+(1)
+
+American depositary shares issuable upon deposit of the equity shares registered hereby will be registered under a separate registration statement on Form F-6 (Registration
+No. 333). Each American depositary share represents
+equity shares.
+(2)
+Includes the aggregate offering price of additional equity shares, represented by ADSs, that the underwriters have the option to purchase.
+(3)
+Estimated solely for the purpose of calculating the registration fee pursuant to Rule 457(o) under the Securities Act of 1933, as amended.
+The registrant hereby amends this registration statement on such date or dates as may be necessary to delay its effective date until the registrant shall file a further amendment which
+specifically states that this registration statement shall thereafter become effective in accordance with Section 8(a) of the Securities Act of 1933, as amended, or until the registration statement
+shall become effective on such date as the U.S. Securities and Exchange Commission, acting pursuant to said Section 8(a), may determine.
+†
+
+The term “new or revised financial accounting standard” refers to any update issued by the Financial Accounting Standards Board to its Accounting Standards Codification
+after April 5, 2012.
+
+
+The information in this prospectus is not complete and may be changed. We and the selling shareholders may not sell these securities until the registration statement filed with the Securities
+and Exchange Commission is effective. This prospectus is not an offer to sell these securities and it is not soliciting an offer to buy these securities in any state where the offer or sale is not
+permitted.
+
+Subject to Completion. Dated
+, 2021
+American Depositary Shares
+Representing
+equity shares
+
+Coforge Limited
+(formerly NIIT Technologies Limited)
+Up to
+American Depositary Shares (“ADSs”), representing up to
+of our equity shares are
+being offered by the selling shareholders. The actual number of ADSs offered will depend on the number of equity shares
+offered by the selling shareholders pursuant to an invitation to participate in the offering that we will distribute to holders of
+our equity shares. Included among the selling shareholders will be certain [directors, officers] and shareholders who
+beneficially own
+% or more of our equity shares. Collectively,
+will be selling
+ADSs representing
+equity shares in this offering. Each ADS offered represents
+equity share. We will not receive any of the
+proceeds from this offering.
+Our equity shares are traded on the National Stock Exchange of India (the “NSE”), and the Bombay Stock Exchange
+(the “BSE” and collectively with the NSE, the “Indian Stock Exchanges”) under the symbol “COFORGE.” On
+, 2021, the last reported sale price of our equity shares on the NSE and the BSE was Rs.
+per equity
+share and Rs.
+per equity share (equivalent to US$
+per ADS based on an assumed exchange rate of
+Rs.
+to $1.00).
+Investing in our ADSs involves a high degree of risk. Before buying any ADSs, you should carefully read the discussion
+of material risks of investing in our ADSs. See “Risk Factors” beginning on page 17.
+We are both an “emerging growth company” and a “foreign private issuer” as defined under the U.S. federal securities
+laws and, as such, may elect to comply with certain reduced public company reporting requirements. See “Prospectus
+Summary — Implications of Being an Emerging Growth Company and a Foreign Private Issuer.”
+Price to
+public
+
+Per ADS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Total . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(1)
+
+US$
+US$
+
+Underwriting
+discounts
+and
+commissions(1)
+
+Proceeds,
+Before expenses,
+to Selling
+Shareholders
+
+US$
+US$
+
+US$
+US$
+
+We refer you to “Underwriters” for additional information regarding underwriting compensation.
+
+As of September 30, 2021, Baring Private Equity Asia, through Hulst B.V.’s shareholding in us, beneficially held
+approximately 50.2% of our total outstanding equity shares, representing a majority of the voting rights of our equity
+shares. Hulst B.V. will be one of our selling shareholders. Upon completion of this offering, Hulst B.V. will own approximately
+% of our outstanding equity shares, assuming the underwriters do not exercise their option to purchase additional
+shares of our equity shares from Hulst B.V. as a selling shareholder. Accordingly, we do not expect to be a “controlled
+company” within the definition set forth in the NYSE rules after the completion of this offering.
+To the extent that the underwriters sell more than
+ADSs, the underwriters have the option to purchase up
+to an additional
+ADSs at the initial public offering price. The underwriters may exercise this option at
+any time within 30 days after the date of the final prospectus.
+Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of
+these securities or determined if this prospectus is truthful or complete. Any representation to the contrary is a criminal
+offense.
+The underwriters expect to deliver the ADSs to purchasers on or about
+, 2021.
+(Lead bookrunners listed in alphabetical order)
+
+Citigroup
+Barclays
+
+J.P. Morgan
+BofA Securities
+
+Credit Suisse
+Baird
+
+Cowen
+
+Evercore ISI
+
+Deutsche Bank Securities
+Needham & Company
+Prospectus dated
+
+, 2021
+
+William Blair
+
+
+TABLE OF CONTENTS
+CONVENTIONS THAT APPLY TO THIS PROSPECTUS . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+iii
+
+MARKET AND INDUSTRY DATA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+iv
+
+TRADEMARKS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+v
+
+PROSPECTUS SUMMARY . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+1
+
+THE OFFERING . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+SUMMARY CONSOLIDATED FINANCIAL AND OTHER DATA . . . . . . . . . . . . . . . . . . . . .
+
+10
+
+RISK FACTORS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+17
+
+SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS . . . . . . . . . . . . . . . . .
+
+50
+
+PRICE HISTORY OF OUR EQUITY SHARES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+52
+
+USE OF PROCEEDS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+53
+
+DIVIDEND POLICY . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+54
+
+CAPITALIZATION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+55
+
+SELECTED CONSOLIDATED FINANCIAL AND OTHER DATA . . . . . . . . . . . . . . . . . . . . .
+
+56
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND
+RESULTS OF OPERATIONS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+63
+
+BUSINESS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+94
+
+MANAGEMENT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+112
+
+PRINCIPAL AND SELLING SHAREHOLDERS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+122
+
+THE INDIAN INVITATION TO PARTICIPATE IN THIS OFFERING . . . . . . . . . . . . . . . . . .
+
+125
+
+RELATED PARTY TRANSACTIONS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+126
+
+DESCRIPTION OF SHARE CAPITAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+127
+
+DESCRIPTION OF AMERICAN DEPOSITARY SHARES . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+143
+
+THE INDIAN SECURITIES MARKET . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+153
+
+GOVERNMENT OF INDIA APPROVALS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+157
+
+REGULATIONS AND RESTRICTIONS ON FOREIGN OWNERSHIP OF INDIAN
+SECURITIES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+159
+
+EQUITY SHARES AND ADSS ELIGIBLE FOR FUTURE SALE . . . . . . . . . . . . . . . . . . . . . .
+
+163
+
+TAXATION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+165
+
+UNDERWRITERS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+172
+
+EXPENSES OF THE OFFERING . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+180
+
+LEGAL MATTERS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+181
+
+EXPERTS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+181
+
+SERVICE OF PROCESS AND ENFORCEMENT OF CIVIL LIABILITIES . . . . . . . . . . . . . . . .
+
+182
+
+WHERE YOU CAN FIND ADDITIONAL INFORMATION . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+184
+
+INDEX TO CONSOLIDATED FINANCIAL STATEMENTS . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+F-1
+
+PART II INFORMATION NOT REQUIRED IN PROSPECTUS . . . . . . . . . . . . . . . . . . . . . . . .
+
+II-1
+
+i
+
+
+For investors outside the United States: none of we, the selling shareholders or the underwriters or any
+of our or their respective affiliates have done anything that would permit this offering or possession or
+distribution of this prospectus in any jurisdiction, other than the United States, where action for that purpose
+is required. Persons outside the United States who come into possession of this prospectus must inform
+themselves about, and observe any restrictions relating to, the offering of the ADSs and the distribution of
+this prospectus outside the United States.
+You should rely only on the information contained in this prospectus or in any related free-writing
+prospectus. None of we, the selling shareholders or the underwriters or any of our or their respective affiliates
+have authorized anyone to provide you with any information or to make any representations other than those
+contained in this prospectus, any amendment or supplement to this prospectus, or in any free writing prospectus
+we have prepared, and none of we, the selling shareholders or the underwriters or any of our or their respective
+affiliates take responsibility for, and can provide no assurance as to the reliability of, any other information
+others may give you. None of we, the selling shareholders or the underwriters or any of our or their respective
+affiliates are making an offer to sell, or seeking offers to buy, these securities in any jurisdiction where the offer
+or sale is not permitted. The information contained in this prospectus is accurate only as of the date on the
+cover page of this prospectus, regardless of the time of delivery of this prospectus or the sale of ADSs. Our
+business, financial condition, results of operations and prospects may have changed since the date on the cover
+page of this prospectus.
+We are incorporated under the laws of India. Under the rules of the U.S. Securities and Exchange
+Commission (the “SEC”), we are currently eligible for treatment as a “foreign private issuer.” As a foreign
+private issuer, we will not be required to file periodic reports and financial statements with the SEC as
+frequently or as promptly as domestic registrants whose securities are registered under the Securities Exchange
+Act of 1934, as amended (the “Exchange Act”).
+
+ii
+
+
+CONVENTIONS THAT APPLY TO THIS PROSPECTUS
+Except where the context requires otherwise and for purposes of this prospectus only:
+• “ADSs” or “ADS” refers to American depositary share(s), each of which represents
+equity shares.
+• “Baring Private Equity Asia” refers to the affiliated funds of Baring Private Equity Asia Pte Ltd that
+from time to time hold our ordinary shares.
+• “BFS” refers to our Banking and Financial Services vertical.
+• “Coforge,” the “Company,” the “Group,” “we,” “us,” “our,” “our company” and “our business” refer
+to Coforge Limited (formerly NIIT Technologies Limited), together with its consolidated
+subsidiaries as a consolidated entity.
+• “IFRS” refers to the International Financial Reporting Standards.
+• “ Insurance” refers to our Insurance vertical.
+• “GAAP” refers to the Generally Accepted Accounting Principles.
+• “shares” or “equity shares” refers to our equity shares, par value Rs. 10 per share.
+• “SEBI” refers to the Securities and Exchange Board of India.
+• “SLK Global” refers to SLK Global Solutions Private Limited (currently known as Coforge
+Business Process Solutions Private Limited).
+• “TTH” refers to our Travel, Transportation and Hospitality vertical.
+• “UK” refers to the United Kingdom.
+• “US$,” or “US Dollar(s),” or “$” refers to the legal currency of the United States.
+• “Rs.,” “Rupee(s),” or “Indian Rupee(s)” refers to the legal currency of India.
+• “WHISHWORKS” refers to WHISHWORKS IT Consulting Private Limited Private Limited.
+In this prospectus, references to “U.S.” or the “United States” are to the United States of America, its
+territories and its possessions. References to “India” are to the Republic of India.
+Unless otherwise indicated, the consolidated financial statements and related notes included in this
+prospectus have been presented in Indian Rupees and prepared in accordance with IFRS. References to a
+particular “fiscal” year are to our fiscal year ended March 31 of that year, which is typical in our industry and
+in the jurisdictions in which we operate. Our fiscal quarters end on June 30, September 30, December 31
+and March 31. References generally to a fiscal year refer to the Indian fiscal year ended March 31 of the
+respective period.
+This prospectus contains translations of certain Indian Rupee amounts into US Dollars at specified
+rates solely for the convenience of the reader. Unless otherwise stated, the translation of Indian Rupees into
+US Dollars has been made at Rs. 74.16 to US$1.00, which is the noon buying rate in New York City for
+cable transfer in non-U.S. currencies as certified for customs purposes by the Federal Reserve Bank of New
+York on September 30, 2021, which is the date of our last reported financial statements. We make no
+representation that the Indian Rupee or US Dollar amounts referred to in this prospectus could have been
+converted into US Dollars or Indian Rupees, as the case may be, at any particular rate or at all.
+
+iii
+
+
+MARKET AND INDUSTRY DATA
+This prospectus includes statistical data about the IT industry that comes from information published
+by sources including the National Association of Software and Service Companies (“NASSCOM”), an
+Indian non-governmental trade association and advocacy group and International Data Corporation (“IDC”),
+a leading market intelligence firm. This type of data represents only the estimates of NASSCOM and
+IDC, and other sources of industry data. We did not commission any of the market and industry data
+presented in this prospectus. Forecasts and other forward-looking information obtained from these sources
+are subject to the same qualifications and uncertainties as the other forward-looking statements in this
+prospectus. These forecasts and forward-looking information are subject to uncertainty and risk due to a
+variety of factors, including those described under “Risk Factors.” These and other factors could cause results
+to differ materially from those expressed in the forecasts or estimates from other independent third parties
+and us.
+
+iv
+
+
+TRADEMARKS
+We have proprietary rights to certain trademarks used in this prospectus that are important to our
+business, many of which are registered under applicable intellectual property laws. Solely for convenience,
+trademarks and trade names referred to in this prospectus may appear without the “®” or “™” symbols, but
+such references are not intended to indicate, in any way, that we will not assert, to the fullest extent possible
+under applicable law, our rights or the rights of the applicable licensor to these trademarks and trade
+names. We do not intend our use or display of other companies’ trademarks, trade names or service marks
+to imply a relationship with, or endorsement or sponsorship of us by, any other companies. Each trademark,
+trade name or service mark of any other company appearing in this prospectus is the property of its
+respective holder.
+
+v
+
+
+PROSPECTUS SUMMARY
+This summary highlights information contained elsewhere in this prospectus. This summary does not
+contain all the information that you should consider before deciding to invest in our ADSs. You should read the
+entire prospectus carefully, including the “Risk Factors,” “Business,” and “Management’s Discussion and
+Analysis of Financial Condition and Results of Operations” sections and our consolidated financial statements
+and notes to those consolidated financial statements before making an investment decision.
+Our Vision
+Our vision is to “Engage with the Emerging.” It underlines our commitment to deliver transformative
+change and impact through the application of relevant, emerging technologies.
+Our Mission
+Our mission is to “Transform at the Intersect” of both domain and emerging technologies expertise to
+achieve real-world business impact. We believe that our focus on select industries, detailed understanding of
+the underlying processes of those industries and partnerships with leading platforms allow us to offer a
+distinct perspective. We leverage cloud, data and cognitive technologies, complemented by our industry
+expertise, to transform client businesses into intelligent, high-growth enterprises.
+Overview
+We are a differentiated IT services and solutions firm offering deep domain knowledge and specialization
+in select industry verticals. We leverage our global footprint and network of highly-talented IT professionals
+to provide comprehensive capabilities in product engineering services, data services, cloud and infrastructure
+management services, digital process automation services and digital integration services. We believe that our
+robust emerging technology capabilities, solid track record of execution and deep employee and client
+centricity enable us to drive digital transformation and make real-world business impact for our customers.
+To reflect our evolution over the years and vision for the future, we re-named ourselves “Coforge” in
+August 2020 and introduced a new brand identity to symbolize our goal of forging strong relationships with
+our customers, partners and employees. Over the years, our solutions have helped our clients develop
+better products, establish new markets and improve efficiency and quality. We believe that our breadth of
+services, deep knowledge of the industries we serve and trusted customer relationships position us to be a
+service provider of choice for our customers’ needs.
+Our customers are diversified across both geographies and verticals. Our primary geographic markets
+are the Americas and Europe, the Middle East and Africa (“EMEA”), which generated 52% and 34% of
+our revenue, respectively, for the six months ended September 30, 2021, and 48% and 37% of our revenue,
+respectively, for the fiscal year ended March 31, 2021. We have a strong presence and expertise in the Insurance
+(“Insurance”), Banking and Financial Services (“BFS”) and Travel, Transportation and Hospitality
+(“TTH”) verticals and a growing presence and expertise in the Retail, Healthcare, Hi-tech Manufacturing
+and Government (Outside India) verticals, which we aggregate in our “All Others” vertical in our consolidated
+financial statements.
+Our products and solutions across verticals are powered by a strong partnership network with the
+world’s leading software providers, including Microsoft, Pegasystems, ServiceNow and Duck Creek. Our
+teams collaborate with these providers to design and implement digital IT solutions.
+Our global delivery platform has a presence in 21 countries, with 25 delivery centers in nine countries
+supported by sales offices in 35 cities worldwide, as of the date hereof. This approach allows us to maintain
+customer affinity, while accessing pockets of in-demand engineering talent around the world. As of
+September 30, 2021, we employed over 20,000 employees, which includes the addition of approximately
+7,000 employees from our acquisition of a controlling interest in SLK Global Solutions Private Limited
+(currently known as Coforge Business Process Solutions Private Limited) (“SLK Global”), a business process
+transformation provider offering digital solutions for the financial services industry, in April 2021.
+1
+
+
+Our core services include product engineering services, data services, cloud and infrastructure
+management services, digital process automation services, digital integration services and business process
+management (“BPM”) services. We have particular strengths in digital services, which comprise product
+engineering, digital integrations and digital process automation, collectively representing 48%, 51% and 48%
+of our revenue in the six months ended September 30, 2021 and the fiscal years ended March 31, 2021 and
+2020, respectively. Our cloud and infrastructure management services contributed 17%, 21% and 18% of our
+revenue in the six months ended September 30, 2021 and the fiscal years ended March 31, 2021 and 2020,
+respectively.
+Our revenues grew by a compound annual growth rate of 15.9% between the fiscal years ended
+March 31, 2018 and 2021 from Rs. 29,914 million to Rs. 46,628 million, respectively. Our profit for the year
+grew by a compound annual growth rate of 14.7% between the fiscal years ended March 31, 2018 and
+2021 from Rs. 3,087 million to Rs. 4,660 million, respectively. Our Non-IFRS Adjusted EBITDA grew by a
+compound annual growth rate of 18.1% between the fiscal years ended March 31, 2018 and 2021 from
+Rs. 5,109 million to Rs. 8,409 million, respectively.1
+Our revenues grew by 37.1% between the six months ended September 30, 2021 and 2020 from
+Rs. 22,107 million to Rs. 30,310 million, respectively. On an organic basis (without SLK Global) our
+revenue grew by 24.9% from Rs. 22,107 million to Rs. 27,601 million during these periods. Our profit for the
+year grew by 42.7% between the six months ended September 30, 2021 and 2020 from Rs. 2,051 million to
+Rs. 2,927 million, respectively. Our Non-IFRS Adjusted EBITDA grew by 32.3% between the six months
+ended September 30, 2021 and 2020 from Rs. 3,992 million to Rs. 5,283 million, respectively.
+Our Industry and Market Opportunity
+The accelerated digitization of processes and business models now make consumers and enterprises
+more digitally connected than ever before. Emerging technologies today drive change and at the same time
+also ensure resilience. New trends, such as ubiquitous cloud computing, new tools to create digital insights
+from structured and unstructured data, increased adoption of artificial intelligence and hyperpersonalized customer experiences and increased virtual reality, are the catalyst for real enterprise
+transformation. The rapid pace at which technology is changing and the need for highly-skilled technology
+professionals are driving businesses to rely on third parties to realize their strategic technology objectives. In
+this digital age, enterprises are increasingly focused on understanding existing users’ needs and leveraging
+technology in new ways to meet those needs through the use of digital products and services which includes
+conceptualizing, designing, personalizing, prototyping, developing and delivering new digital experiences.
+In the last decade, the global technology services sector has grown significantly. This period saw global
+technology services spending cross the trillion-dollar mark. In 2020, the global technology services market
+stood at US$1.04 trillion according to IDC.2 The shift in consumer demand toward digital products and
+services has pivoted the IT Services market to focus on digital transformation services, which has become
+a massive, fast growing market. According to IDC, the worldwide market for digital transformation services
+is expected to be US$648 billion in 2021 and is expected to grow at a compound annual growth rate of
+14% through 2024.3 According to IDC, despite the fact that COVID-19 created significant budget pressures,
+overall investment in digital resiliency increased steadily during 2020 and continues to increase as businesses
+prioritize or accelerate the adoption of cloud, collaboration and digital transformation projects.4
+Across all industries, companies are investing in IT Services providers with digital engineering expertise
+to implement the latest technologies:
+• Personalized Solutions — bridge conceptualization with user experience design and graphics to
+develop bespoke, user-friendly applications accessible anywhere across a variety of devices;
+1
+
+Our revenues and Non-IFRS Adjusted EBITDA for the fiscal years ended March 31, 2019 and 2018 have been derived from Ind
+AS financial statements. Our revenues and Non-IFRS Adjusted EBITDA for the fiscal years ended March 31, 2021 and 2020
+have been prepared in accordance with IFRS. For a reconciliation of our Non-IFRS Adjusted EBITDA to our profit for the year,
+see “Management’s Discussion and Analysis of Financial Condition and Results of Operations — Key Financial Metrics.”
+
+2
+
+IDC, Worldwide Services Forecast, 2021-2025, July 2021 (#US45199720).
+
+3
+
+IDC, Worldwide Digital Transformation Spending Guide, V1 2021.
+
+4
+
+IDC, Digital Resiliency Investment Index, October 2020 (#US46982920).
+
+2
+
+
+• Data and Analytics — convert raw business data from internal teams, business partners and end
+customers into actionable insights;
+• Digital Automation — reduce unnecessary human intervention in business processes which increases
+efficiency across the organization, lowers costs and enables employees to focus on more complex
+assignments;
+• Artificial Intelligence and Machine Learning — enhance the speed, precision and effectiveness of
+human efforts such as improved product recommendations and virtual assistant interactions; and
+• Cloud Computing — enable businesses to access servers, data and applications through the Internet
+(“the cloud”) rather than private, local storage devices, which reduces costs and increases speed,
+performance and security.
+Given the labor market constraints affiliated with hiring high-quality talent, businesses have turned to
+services providers with strong delivery models that include nearshore offerings (with service delivery from
+locations either in the same or in similar time zones) and offshore offerings (with service delivery from distant
+time zones). The focus is on leveraging additional pools of talent to supplement existing operations and
+onshore resources. In fact, the outsourced / offshore market for engineering services was expected to be
+approximately US$123 billion in 2020, growing at a compound annual growth rate of 16% through 2025.5
+While Eastern Europe and Latin America are growing destinations for offshore delivery, India continues to
+be a premier destination for offshore technology services given its abundant, highly skilled talent pool and
+proven ability to complete complex projects for clients globally. According to NASSCOM, India’s
+technology services industry has grown at a compound annual growth rate of approximately 10% over the
+last decade and the industry is expected to increase from US$190 billion in 2020 to approximately
+US$325 billion in 2025, with growth led by digital services.5
+Our Competitive Strengths
+We believe that our leadership position and brand coupled with the following strengths give us a
+significant competitive advantage.
+• Deep industry expertise and long-term client relationships across various geographies. We have
+established deep domain expertise in industry verticals that rely heavily on technology, such as
+Insurance, BFS and TTH. We employ highly skilled and experienced IT and business professionals
+who possess a thorough understanding of vertical-specific technology and business operations, to
+serve our customers’ complex needs. In addition, we have developed proprietary products and platforms
+that allow us to deliver our services in a repeatable and cost-effective manner.
+• Strong expertise in next-generation digital technologies. We operate across the product engineering
+and application services continuum. Our differentiated value proposition is driven by our strong
+capabilities in product engineering services, data services, cloud and infrastructure management
+services, digital process automation services, digital integration services and BPM services.
+• Global footprint with an efficient and flexible delivery model. We operate a global delivery platform
+with a presence in 21 countries with 25 delivery centers in nine countries, as of the date hereof. This
+network of delivery centers helps us to deliver software development and innovative digital IT
+solutions effectively and efficiently across geographies. We complement our offshore delivery teams
+with groups of onshore and near-shore employees that ensure delivery quality and communications
+continuity with our clients.
+• Large talented, loyal workforce. We have grown from over 8,000 employees, as of March 31, 2016,
+to over 20,000 employees, as of September 30, 2021. We are focused on recruiting, growing and
+retaining a workforce of high-quality IT professionals. Our high degree of employee loyalty is reflected
+by our low attrition rates among our full-time employees (excluding our BPM employees) of 15.3%,
+10.5% and 11.8% for the year ended September 30, 2021 and the fiscal years ended March 31, 2021 and
+2020, respectively.
+5
+
+NASSCOM, Future of Technology Services Winning in this Decade, February 2021.
+
+3
+
+
+• Highly experienced management and leadership team. We benefit from the leadership of seasoned
+industry professionals with global backgrounds and extensive experience in IT services. Our
+management team members have on average of over 20 years of experience and have previously held
+senior positions at other leading IT services providers.
+Our Growth Strategies
+In 2021, we announced the “Path to a Billion” program, which sets out our growth target of becoming
+a billion-dollar company by annual revenue. Our business model and competitive strengths provide us with
+multiple avenues of growth. We will continue to pursue our mission through the following key strategies:
+• Expand relationships with existing clients. We have a successful track record of expanding our
+relationships with existing clients. We intend to leverage our broad domain expertise in emerging
+technologies and our proximity to our client’s decision makers to identify new collaboration
+opportunities.
+• Establish new client relationships. We see an opportunity to add new clients across core and new
+verticals, given our differentiated offerings and the expected increased adoption of digital
+transformation programs.
+• Deepen vertical expertise in existing and new verticals. We seek to continue to leverage our global
+delivery model, our domain knowledge and our specialized products and platforms to expand our
+vertical expertise.
+• Continue to develop our proprietary frameworks and platforms. We plan to continue to enhance our
+existing proprietary products and platforms and build new ones to further expand our capabilities and
+grow our addressable market.
+• Selectively pursue strategic acquisitions. We will continue to selectively target acquisitions that help
+us grow by extending our capabilities, enhancing our service offerings in attractive industry verticals
+and expanding our geographic footprint.
+Corporate History and Structure
+We were founded on May 13, 1992 as “NIIT Investments Private Limited.” On January 15, 2004, as
+part of our initial public offering in India and listing on the BSE and NSE, we changed our name to “NIIT
+Investments Limited.” On May 14, 2004, we changed our name to “NIIT Technologies Limited.” On
+August 3, 2020, we changed our name to “Coforge Limited,” which reflects our evolution over the years as
+well as our vision for the future.
+We have evolved over the years both organically and through our track record of successful acquisitions.
+In 2006, we acquired Room Solutions Limited (currently known as Coforge AdvantageGo Limited) which
+became our AdvantageGo service offerings. In 2008 we acquired SofTec GmbH (currently known as Coforge
+Airlines Technologies GmbH), which strengthened our service offerings in the TTH vertical, particularly
+airlines.
+In 2015, we began focusing our business on digital services, when we expanded into the digital integration
+services market through our acquisition of a controlling interest in Incessant Technologies Private Limited
+(currently known as Coforge DPA Private Limited), a global BPM specialist. We subsequently acquired
+additional interests in Incessant Technologies Private Limited (currently known as Coforge DPA Private
+Limited) and it is now our wholly-owned subsidiary. In 2017, we acquired Ruletek Inc. (currently known as
+Coforge BPM Inc.) and in 2019 we acquired WHISHWORKS, which helped us grow our digital integration
+business through the MuleSoft Platform and big data technologies. In 2021, we acquired a controlling interest
+in SLK Global, a business process transformation enterprise offering BPM and digital solutions for the
+financial services industry.
+In 2019, Hulst B.V., an affiliate of Baring Private Equity Asia, entered into a series of transactions
+pursuant to which it acquired an aggregate 70.1% of our outstanding equity shares as of March 31, 2020,
+including through the purchase of 30.1% of our equity shares from the promoters of the Company, 5.0% of
+our equity shares from open market purchases and 35.0% of our equity shares pursuant to a general cash
+4
+
+
+offer to all the shareholders of our Company. As of March 31, 2021, Hulst B.V. held 64.0% of our outstanding
+equity shares. Between March 31, 2021 and September 30, 2021, Hulst B.V. engaged in a series of
+transactions pursuant to which it sold an aggregate 13.8% of our equity shares in accordance with Baring
+Private Equity Asia’s usual practices for returning capital to the investors of the funds it manages. As of
+September 30, 2021, Baring Private Equity Asia, through Hulst B.V.’s shareholding in us, beneficially held
+approximately 50.2% of our total outstanding equity shares, representing a majority of the voting rights of
+our equity shares. Hulst B.V. will be one of our selling shareholders. Upon completion of this offering, Hulst
+B.V. will own approximately
+% of our outstanding equity shares, assuming the underwriters do not
+exercise their option to purchase additional shares of our equity shares from Hulst B.V. as a selling shareholder.
+Accordingly, we do not expect to be a “ controlled company” within the definition set forth in the NYSE
+rules after the completion of this offering. See also “Risk Factors — Risks Related to our Business — Baring
+Private Equity Asia’s substantial shareholding in our Company severely limits the ability of our other
+shareholders to influence matters requiring shareholder approval and could adversely affect our other
+shareholders and the interests of Baring Private Equity Asia could conflict with the interests of other
+shareholders.”
+The following diagram illustrates our current corporate structure:
+Coforge Limited
+(Formerly NIIT Technologies Ltd)
+(India)
+(Parent Company)
+
+DIRECT INDIAN
+SUBSIDIARIES
+
+OVERSEAS
+SUBSIDIARIES
+
+60%
+
+100%
+
+100%
+
+100%
+
+SLK Global
+Soluons
+Private Limited
+
+Coforge
+SmartServe
+Ltd.
+(Formerly NIIT
+SmartServe
+Ltd.)
+
+Coforge
+Services Ltd
+(Formerly NIIT
+Technologies
+Services
+Limited)
+
+Coforge DPA
+Private Limited
+(Formerly NIIT
+Incessant
+Private
+Limited
+
+83.9%
+
+10 0%
+
+100%
+
+WHISHWORKS
+IT Consulng
+Private Limited
+
+Coforge Airline
+Technologies
+GmbH
+(Formerly NIIT
+Airline
+Technologies
+GmbH)
+(Germany)
+
+Coforge
+Pte Ltd.
+(Formerly NIIT
+Technologies
+Paciﬁc Pte
+Limited)
+(Singapore)
+
+100%
+
+WHISHWORKS
+Limited
+(UK)
+
+10 0%
+
+Coforge Inc.
+(Formerly NIIT
+Technologies
+Inc.)
+(USA)
+
+10 0%
+
+Coforge
+U.K. Ltd.
+(Formerly NIIT
+Technologies
+Ltd.)
+(UK)
+
+100%
+
+100%
+
+SLK Global
+Philippines Inc
+(Philippines)
+
+Coforge DPA Australia Pty Ltd.
+(Formerly Incessant Technologies
+(Australia) Pty. Ltd.)
+(Australia)
+
+100%
+
+100%
+
+100%
+
+100%
+
+SLK Global
+Soluons America
+Inc.
+(USA)
+
+Coforge DPA NA Inc.
+(Formerly Incessant Technologies 100%
+NA Inc.)
+(USA)
+
+100%
+
+SLK Global North
+Carolina LLC
+(USA)
+
+100%
+Coforge BPM Inc.
+100%
+(Formerly RuleTek LLC.)
+(Coforge DPA Private Limited, India – 80%
+Coforge DPA NA Inc. USA – 20%)
+
+Coforge DPA (UK) Limited
+(Formerly Incessant
+Technologies (UK) Ltd.)
+(UK)
+100%
+
+Coforge DPA Ireland Limited
+(Formerly Incessant
+Technologies (Ireland) Ltd.)
+(Ireland)
+
+100%
+
+Coforge Technologies
+(Australia) Pty Ltd.
+(Formerly NIIT Technologies
+Pty Ltd.)
+(Australia)
+
+100%
+
+Coforge Limited
+(Formerly NIIT Technologies
+Ltd)
+(Thailand)
+
+100%
+
+Coforge FZ LLC
+(Formerly NIIT
+Technologies
+FZ-LLC)
+(Dubai)
+
+Coforge BV
+(Formerly NIIT Technologies, BV)
+(The Netherlands)
+Coforge AdvantageGo Limited
+(Formerly NIIT Insurance
+Technologies Ltd.)
+(UK)
+
+100%
+
+Coforge S.A.
+(Formerly NIIT Technologies S.A.)
+(Spain)
+
+100%
+
+Coforge SPÓŁKA Z OGRANICZONA
+ODPOWIEDZIALNOSCIA
+(Formerly NIIT Technologies SPÓ ŁKA Z
+OGRANICZONA ODPOWIEDZIALNOSCIA)
+(Poland)
+
+100%
+
+Coforge S.R.L. (Formerly NIIT
+TECHNOLOGIES S.R.L.)
+(Romania)
+
+Coforge SDN. BHD.
+(Formerly NIIT Technologies
+SDN. BHD)
+(Malaysia)
+
+Coforge SpA
+(Chile)
+
+10 0%
+
+Coforge GmbH
+(Formerly NIIT
+Technologies
+GmbH)
+(Germany)
+
+100%
+100%
+
+Coforge A.B.
+(Formerly NIIT Technologies A.B.)
+(Sweden)
+
+Summary of Risk Factors
+Investing in our ADSs involves significant risks. You should carefully consider all of the information in
+this prospectus before making an investment in our ADSs. These risks are discussed more fully in the section
+titled “Risk Factors.”
+Risks and uncertainties related to our business and industry include, but are not limited to, the
+following:
+• We face risks related to regional and global health pandemics, including COVID-19, that could
+continue to impact our sales and results of operations.
+• Our business is dependent on our ability to attract and retain highly skilled professionals.
+• The COVID-19 pandemic and changing immigration regulations have affected, and will continue to
+affect, our ability to deploy our personnel around the world.
+5
+
+
+• If we were to lose the services of members of our senior leadership team or other key employees, our
+business, financial condition and results of operations, including our competitive position and
+client relationships, may be adversely affected.
+• A reduction in the outsourcing budgets of, and strategic decisions to reduce the use of third parties
+by, our existing and prospective clients could affect our pricing and volume of work.
+• If we cannot maintain and expand our existing client base, our business, financial condition and
+results of operations may be adversely affected.
+• Our ability to continue to develop and expand our service offerings to address emerging business
+demands and technological trends, including our ability to sell differentiated services, may impact our
+future growth. If we are not successful in meeting these business challenges, our business, financial
+condition and results of operations may be materially and adversely affected.
+• If we do not succeed in attracting new clients for our technology services and/or growing revenues
+from existing clients, we may not achieve our revenue growth goals.
+• We operate in a highly competitive environment and may not be able to compete successfully.
+• Foreign exchange-related risk could adversely affect our business.
+• Baring Private Equity Asia’s substantial shareholding in our Company severely limits the ability of
+our other shareholders to influence matters requiring shareholder approval and could adversely affect
+our other shareholders and the interests of Baring Private Equity Asia could conflict with the
+interests of other shareholders.
+Implication of Being an Emerging Growth Company
+As a company with less than US$1.07 billion in revenue during our last fiscal year ended March 31,
+2021, we qualify as an “emerging growth company” as defined in the Jumpstart Our Business Startups Act
+(“JOBS Act”), enacted in April 2012, and may take advantage of reduced reporting requirements that are
+otherwise applicable to public companies. These provisions include, but are not limited to:
+• being permitted to present only two years of audited financial statements and only two years of
+related Management’s Discussion and Analysis of Financial Condition and Results of Operations in
+our SEC filings,
+• not being required to comply with the auditor attestation requirements of Section 404 of the SarbanesOxley Act,
+• reduced disclosure obligations regarding executive compensation in periodic reports, proxy statements
+and registration statements, and
+• exemptions from the requirements of holding a nonbinding advisory vote on executive compensation
+and shareholder approval of any golden parachute payments not previously approved.
+We may take advantage of these provisions until the last day of our fiscal year following the fifth
+anniversary of the date of the first sale of our common equity securities pursuant to an effective registration
+statement under the Securities Act of 1933, as amended (the “Securities Act”). However, if certain events
+occur before the end of such five-year period, including if we become a “large accelerated filer,” our annual
+gross revenues exceed US$1.07 billion or we issue more than US$1.00 billion of non-convertible debt in
+any three-year period, we will cease to be an emerging growth company before the end of such five-year
+period.
+In addition, Section 107 of the JOBS Act provides that an “emerging growth company” can take
+advantage of the extended transition period provided in Section 7(a)(2)(B) of the Securities Act for
+complying with new or revised accounting standards. However, we prepare our consolidated financial
+statements in accordance with IFRS as issued by the IASB, so are unable to make use of the extended
+transition period. We will comply with new or revised accounting standards on or before the relevant dates
+on which adoption of such standards is required by the IASB.
+6
+
+
+Implication of Being a Foreign Private Issuer
+We are a “foreign private issuer,” as defined in Rule 405 under the Securities Act and Rule 3b-4(c)
+under the Securities Exchange Act of 1934, as amended (the “Exchange Act”). As a result, we are not
+subject to the same requirements as U.S. domestic issuers. Under the Exchange Act, we will be subject to
+reporting obligations that, to some extent, are more lenient and less frequent than those of U.S. domestic
+reporting companies. For example, we will not be required to issue quarterly reports or proxy statements. We
+will not be required to disclose detailed individual executive compensation information. Furthermore, our
+directors and executive officers will not be required to report equity holdings under Section 16 of the Exchange
+Act and will not be subject to the insider short-swing profit disclosure and recovery regime.
+As we intend to be listed on the NYSE, we will be subject to the NYSE corporate governance listing
+standards. However, the NYSE rules permit a foreign private issuer like us to follow the corporate governance
+practices of its home country. Certain corporate governance practices in India which is our home country,
+may differ significantly from the NYSE corporate governance listing standards. For instance, we are not
+required to:
+• adhere to certain more stringent disclosure obligations regarding executive compensation in periodic
+reports, proxy statements and registration statements applicable to U.S. domestic public companies;
+• have a majority of the board to be independent (although all of the members of the audit committee
+must be independent under the Exchange Act;
+• have a compensation committee or a nominating or corporate governance committee consisting
+entirely of independent directors;
+• have regularly scheduled executive sessions for non-management directors; and
+• have annual meetings and director elections.
+Following this offering, we expect to rely on home country practice to be exempted from certain of the
+corporate governance requirements of the NYSE, such that a majority of the directors on our board of
+directors are not required to be independent directors, and we are not required to have a compensation
+committee or corporate governance committee comprised entirely of independent directors.
+Corporate Information
+Our principal executive offices and registered office are located at 8, Balaji Estate, Third Floor, Guru
+Ravi Das Marg, Kalkaji, New Delhi-110019, India. Our telephone number and fax number at this address
+are +91-11-41-29297 and +91-11-26414900. Our agent for service of process in the United States is Cogency
+Global Inc., located at 122 East 42nd Street, 18th Floor, New York, NY 10168.
+Investors should submit any inquiries to the address and telephone number of our principal executive
+offices. Our main website is www.coforge.com. The information contained on our website is not a part of
+this prospectus.
+
+7
+
+

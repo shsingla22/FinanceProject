@@ -1,0 +1,1955 @@
+C forge
+July 20, 2022
+National Stock Exchange of India Limited
+Listing Department
+Exchange Plaza, Bandra Kurla Complex
+Bandra (East)
+Mumbai 400 051
+Company symbol: COFORGE
+Ref: Propo
+Offer') IJy
+
+·· ·
+
+BSE Limited
+Department of Corporate Services
+Floor 25, Phiroze Jeejeebhoy Towers
+Dalal Street
+Mumbai 400 00 l
+Security code no.: 532541
+
+can Depositarv Receipt' (' ADRs") (and uch offering, th· .. ADR
+ompany")
+
+Sub: fFR Financials for the financial yeu ended 31 March 2022
+This is further to our intimation dated 15 November 2021 with respect to the approval of the ADR Offer
+by the Board of Directors of the Company ("Board"), and our intimation dated 16 November 2021,
+attaching, inter alia, the Form F - 1 registration statement ("Form F- 1") publicly filed with the U.S.
+Securities and Exchange Commission ("SEC") and intimation dated February 05. 2022 where Board
+has approved the consolidated financial statements of the Company for the p ri d ended December 3 I,
+2021, that have been prepared in accordance with the International Financial Reporting Standards
+("December IFRS Financial Statements") which are to be included in the Form, F - I to be filed with
+the SEC in accordance with applicable law.
+We wish to inform you that today the Board has approved the audited consolidated financial statements
+of the Company for the financial year ended 3 I March 2022, that have been prepared in ace rein nee
+with the International Financial Reporting Standards ("FY 2022 IFRS Financial Statements") which
+are to be included in the Form F - l to be filed with the SEC in accordance with applicable law and the
+corresponding audit report.
+We request you to take the above on record and the same be treated as compliance under the applicable
+provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended.
+Thanking you,
+Yours faithfully,
+For Coforge Limited
+(Erstwhile NIIT Technologies Limited)
+
+µ
+klia Sharma
+mpany ·ccrctar�
+
+Coforge Limited
+
+(Erstwhile known as NIIT Technologies Limited)
+Special Economic Zone, Plot No. TZ-2 & 2A, Sector - Tech Zone, Greater Noida (UP) - 201308, India.
+Tel.: +91 120 4592 300, Fax: +91 120 4592 301 www.coforge.com
+Registered Office: 8, Balaji Estate, Third Floor, Guru Ravi Das Marg, Kalkaji, New Delhi -110 019, India.
+Tel.: +91 11 41029 297, Fax: +91 11 2641 4900
+CIN:L72100DL1992PLC048753
+
+
+REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+
+To the Shareholders and the Board of Directors of
+Coforge Limited (formerly NIIT Technologies Limited)
+Opinion on the Financial Statements
+We have audited the accompanying consolidated statement of financial position of Coforge Limited (the
+Company) as of March 31, 2022 and 2021, the related consolidated statements of profit and loss and other
+comprehensive income, changes in equity and cash flows for each of the three years in the period ended March
+31, 2022, and the related notes (collectively referred to as the "consolidated financial statements"). In our opinion,
+the consolidated financial statements present fairly, in all material respects, the financial position of the
+Company as at March 31, 2022 and 2021, and the results of its operations and its cash flows for each of the three
+years in the period ended March 31, 2022, in conformity with International Financial Reporting Standards as
+issued by the International Accounting Standard Board.
+Basis for Opinion
+These financial statements are the responsibility of the Company's management. Our responsibility is to express
+an opinion on the Company's financial statements based on our audits. We are a public accounting firm registered
+with the Public Company Accounting Oversight Board (United States) ("PCAOB") and are required to be
+independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable
+rules and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan
+and perform the audit to obtain reasonable assurance about whether the financial statements are free of material
+misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to
+perform, an audit of its internal control over financial reporting. As part of our audits we are required to obtain an
+understanding of internal control over financial reporting but not for the purpose of expressing an opinion on the
+effectiveness of the Company’s internal control over financial reporting. Accordingly, we express no such
+opinion.
+Our audits included performing procedures to assess the risks of material misstatement of the financial statements,
+whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included
+examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits
+also included evaluating the accounting principles used and significant estimates made by management, as well
+as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable
+basis for our opinion.
+
+/s/ S. R. Batliboi & Associates LLP
+We have served as the Company's auditor since 2017.
+Gurugram, India
+July 20, 2022
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Consolidated statement of financial position as at 31 March 2022 and 31 March 2021
+(All amounts in Mn unless otherwise stated)
+Particulars
+
+Notes
+
+ASSETS
+Non-current assets
+Property, plant and equipment
+Right-of-use assets
+Goodwill
+Other intangible assets
+Deferred tax assets (net of liabilities)
+Trade receivables
+Income tax assets (net of provisions)
+Non current financial assets
+Other non-current assets
+
+3 (a)
+3 (b)
+3 (c)
+3 (c)
+4 (c)
+6(a)
+4 (b)
+6(b)
+5
+
+Equity
+Issued Capital
+Reserves and surplus
+Equity attributable to owners of
+Coforge Limited
+Non-controlling interests
+Total equity
+LIABILITIES
+Non-Current Liabilities
+Borrowings
+Trade payables
+Lease liabilities
+Deferred tax liabilities (net of assets)
+Other financial liabilities
+Employee benefit obligations
+Other non-current liabilities
+
+As at 31 March
+2021
+(In INR)
+
+4,538
+1,476
+10,708
+4,113
+2,736
+1,691
+607
+421
+1,045
+
+3,601
+917
+4,407
+1,514
+1,447
+1,584
+358
+245
+254
+
+360
+
+27,335
+
+14,327
+
+6(a)
+7
+6(c)
+6(b)
+5
+
+183
+16
+59
+10
+25
+293
+653
+
+13,894
+1,184
+4,468
+729
+1,934
+22,209
+49,544
+
+10,683
+629
+7,999
+547
+1,079
+20,937
+35,264
+
+11
+12
+
+8
+352
+360
+
+609
+26,722
+27,331
+
+606
+24,314
+24,920
+
+13
+
+13
+373
+
+983
+28,314
+
+24,920
+
+6(d)
+6(e)
+3 (b)
+4 (c)
+6(f)
+8
+10
+
+44
+5
+12
+10
+38
+14
+1
+
+3,365
+364
+937
+766
+2,908
+1,047
+51
+
+3
+325
+548
+166
+696
+181
+
+124
+
+9,438
+
+1,919
+
+2
+81
+6
+32
+4
+
+180
+6,160
+414
+2,398
+316
+2,324
+11,792
+21,230
+
+7
+3,398
+268
+2,435
+222
+3
+2,092
+8,425
+10,344
+
+49,544
+
+35,264
+
+Total non- current liabilities
+Current liabilities
+Borrowings
+Trade payables
+Lease liabilities
+Other financial liabilities
+Employee benefit obligations
+Provisions
+Other current liabilities
+Total current liabilities
+TOTAL LIABILITIES
+
+As at 31 March
+2022
+(In INR)
+
+60
+19
+141
+54
+36
+22
+8
+6
+14
+
+Total non-current assets
+Current assets
+Trade receivables
+Contract assets
+Cash and cash equivalents
+Other current financial assets
+Other current assets
+Total current assets
+TOTAL ASSETS
+
+As at 31 March
+2022
+(In USD)
+Refer note 2(b)
+
+6(d)
+6(e)
+3 (b)
+6(f)
+8
+9
+10
+
+31
+156
+280
+
+TOTAL EQUITY AND LIABILITIES
+653
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+The accompanying notes are an integral part of these consolidated financial statements
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Consolidated statement of profit and loss and other comprehensive income for the year ended 31 March 2022, 31 March 2021 and 31 March 2020
+
+(All amounts in Mn unless otherwise stated)
+Particulars
+
+Note
+
+Year ended
+31 March 2022
+
+Year ended
+31 March 2021
+
+Year ended
+31 March 2020
+
+(In USD)
+Refer note 2(b)
+848
+7
+855
+
+(In INR)
+
+(In INR)
+
+(In INR)
+
+64,320
+518
+64,838
+
+46,628
+326
+46,954
+
+41,839
+734
+42,573
+
+54
+87
+504
+30
+57
+9
+741
+
+4,076
+6,572
+38,346
+2,272
+4,307
+650
+56,223
+
+3,595
+3,845
+28,158
+1,836
+3,415
+143
+40,992
+
+1,908
+2,893
+25,298
+1,770
+4,595
+155
+36,619
+
+114
+20
+94
+
+8,615
+1,468
+7,147
+
+5,962
+1,302
+4,660
+
+5,954
+1,278
+4,676
+
+0
+
+21
+
+369
+
+(473)
+
+0
+0
+
+(28)
+(3)
+
+285
+(95)
+
+452
+120
+
+0
+
+13
+
+(12)
+
+3
+
+Income tax relating to items that will not be reclassified to profit
+or loss
+
+0
+
+3
+
+3
+
+(1)
+
+Other comprehensive income/(loss) for the period, net of tax
+Total comprehensive income for the period
+
+0
+94
+
+6
+7,153
+
+550
+5,210
+
+101
+4,777
+
+87
+7
+94
+
+6,617
+530
+7,147
+
+4,556
+104
+4,660
+
+4,440
+236
+4,676
+
+0
+0
+0
+
+(11)
+17
+6
+
+550
+550
+
+101
+101
+
+87
+7
+94
+
+6,606
+547
+7,153
+
+5,106
+104
+5,210
+
+4,541
+236
+4,777
+
+1.44
+1.40
+
+109.02
+106.52
+
+74.68
+73.29
+
+71.39
+70.97
+
+Revenue from operations
+Other income
+Total income
+Expenses
+Cost of hardware and third-party software
+Sub-contracting / technical fees
+Employee benefits expense
+Depreciation and amortisation expense
+Other expenses
+Finance cost
+Total expenses
+Profit before income taxes
+Income tax expense
+Profit for the period
+
+14
+15
+
+Year ended
+31 March 2022
+
+16
+17
+18
+19
+
+4 (a)
+
+Other comprehensive income/(loss)
+Items to be reclassified to profit or loss
+Fair value changes on derivatives designated as cash flow
+hedge, net
+Exchange differences on translation of foreign operations
+Income tax relating to items that will be reclassified to profit or
+loss
+Items not to be reclassified to profit or loss
+Remeasurement of post - employment benefit obligations
+(expenses) / income
+
+Profit is attributable to:
+Owners of Coforge Limited
+Non-controlling interests
+
+Other comprehensive income/(loss) is attributable to:
+Owners of Coforge Limited
+Non-controlling interests
+Total comprehensive income is attributable to:
+Owners of Coforge Limited
+Non-controlling interests
+
+Earnings per equity share (of Rs 10 each) attributable to owners of Coforge Limited
+Basic earnings per share
+28
+Diluted earnings per share
+28
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+The accompanying notes are an integral part of these consolidated financial statements
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Consolidated Statement of Cash Flows for the year ended 31 March 2022, 31 March 2021 and 31 March 2020
+Particulars
+
+Cash flow from operating activities
+Profit before tax
+
+(All amounts in Mn unless otherwise stated)
+Year ended
+Year ended
+Year ended
+31 March 2022
+31 March 2021 31 March 2020
+(In INR)
+(In INR)
+(In INR)
+
+Year ended
+31 March 2022
+(In USD)
+Refer note 2(b)
+114
+
+8,615
+
+5,962
+
+5,954
+
+30
+
+41
+
+2,272
+609
+355
+16
+(31)
+(3)
+(98)
+3,120
+
+1,836
+16
+107
+(87)
+476
+610
+(40)
+(8)
+(69)
+2,841
+
+1,730
+40
+13
+120
+(148)
+63
+84
+(81)
+(208)
+(24)
+(96)
+1,493
+
+Changes in operating assets and liabilities
+(Increase)/Decrease in trade receivables
+(Increase)/Decrease in other financial assets
+(Increase)/Decrease in other assets
+Increase/(Decrease) in provisions
+Increase/(Decrease) in trade payables
+Increase/(Decrease) in other liabilities
+Cash (used) / generated from operations
+Income taxes paid
+Net cash inflow from operating activities
+
+(41)
+8
+(17)
+3
+28
+0
+(19)
+(35)
+101
+
+(3,152)
+600
+(1,276)
+223
+2,153
+19
+(1,433)
+(2,646)
+7,656
+
+(691)
+(566)
+(218)
+80
+785
+1,112
+502
+(1,682)
+7,623
+
+(2,071)
+(1,715)
+166
+(37)
+958
+35
+(2,664)
+(1,814)
+2,969
+
+Cash flow from investing activities
+Purchase of property, plant and equipment
+Proceeds from sale of property, plant and equipment
+Acquisition of a subsidiary/operations, net of cash acquired (Refer note 26)
+Proceeds from sale of subsidiary
+Purchase of current investments
+Proceeds from sale of current investments
+Dividend Income
+Interest received on bank deposits
+Net cash (outflow) from investing activities
+
+(20)
+1
+(113)
+6
+0
+(126)
+
+(1,541)
+66
+(8,557)
+450
+18
+(9,564)
+
+(782)
+25
+(264)
+21
+73
+(927)
+
+(725)
+22
+(1,256)
+897
+(6,787)
+10,489
+12
+71
+2,723
+
+-
+
+-
+
+Adjustments for
+Depreciation and amortisation expense
+Impairment of goodwill
+Loss on disposal of property, plant and equipment (net)
+Interest and finance charges
+Provision for customer contracts written back
+Employee share-based payment expense
+Allowance for doubtful debts & contract assets (net)
+Dividend and interest income
+Realised and unrealised loss/ (gain) on investments
+Unwinding of discount - Finance Income
+Gain on sale of subsidiary
+
+8
+4
+0
+0
+0
+(1)
+-
+
+Cash flow from financing activities
+Payment for buy back of own equity shares (including taxes)
+Proceeds from issue of shares (including securities premium)
+Purchase of additional stake in subsidiaries
+Proceeds from term loan
+Repayment of term loan
+Payment of principal portion of lease liabilities
+Interest paid
+Dividends paid to the NCI
+Dividends paid
+Net cash (outflow) from financing activities
+
+1
+(10)
+48
+(1)
+(5)
+(3)
+(8)
+(42)
+(20)
+
+51
+(729)
+3,578
+(59)
+(386)
+(265)
+(596)
+(3,152)
+(1,558)
+
+(4,166)
+18
+(1,427)
+(306)
+(312)
+(79)
+(686)
+(6,958)
+
+(11)
+286
+(1,362)
+281
+(42)
+(287)
+(85)
+(1,469)
+(2,689)
+
+Net increase (decrease) in cash and cash equivalents
+Cash and cash equivalents at the beginning of the financial year
+Effects of exchange rate changes on cash and cash equivalents
+Cash and cash equivalents at the end of the year
+
+(45)
+105
+(1)
+59
+
+(3,466)
+7,999
+(65)
+4,468
+
+(262)
+8,195
+66
+7,999
+
+3,003
+5,079
+113
+8,195
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Consolidated Statement of Cash Flows for the year ended 31 March 2022, 31 March 2021 and 31 March 2020
+(All amounts in Mn unless otherwise stated)
+
+Particulars
+
+Cash and Cash Equivalents comprise of:
+Balances with banks
+Fixed deposit accounts (less than 3 months original maturity)
+Total cash and cash equivalents as per statement of
+financial position
+Note: 0 represents amount is below the rounding off norm adopted by the Group
+The accompanying notes are an integral part of these consolidated financial statements
+
+Year ended
+31 March 2022
+(In USD)
+Refer note 2(b)
+59
+59
+
+Year ended
+31 March 2022
+(In INR)
+
+Year ended
+31 March 2021
+(In INR)
+
+Year ended
+31 March 2020
+(In INR)
+
+4,468
+4,468
+
+7,272
+727
+7,999
+
+4,930
+3,265
+8,195
+
+
+Coforge Limited (formerly NIIT Technologies Limited)
+Consolidated Statement of Changes in Equity for the year ended 31 March 2022, 31 March 2021 and 31 March 2020
+(All amounts in Rs Mn unless otherwise stated)
+Equity Shares
+Description
+
+Balance at 1 April 2019
+Profit for the year
+Other Comprehensive Income
+Total Comprehensive Income for the year
+Shares issued on exercise of employee stock options
+Transferred from Employee Stock Option Reserve on exercise of
+stock options
+Shares based payments expense
+Dividend paid
+Corporate dividend tax
+Acquisition of SF(erstwhile Whishworks)
+Change in fair value of fair value of NCI
+Derecognition of NCI to Financial liability
+Others
+Balance as at 31 March 2020
+
+Reserves and Surplus
+
+Equity Shares
+(Numbers)
+
+Equity Share
+Capital
+
+61,783,874
+
+618
+
+710,685
+
+Capital
+Reserve
+
+7
+
+62,494,559
+
+625
+
+Employee
+stock
+option
+
+General
+Reserves
+
+Retained
+Earnings
+
+Cash Flow
+Hedging
+Reserve
+
+17
+
+614
+
+180
+
+2,306
+
+16,808
+
+156
+
+Foreign
+Currency
+Translation
+Reserve
+-
+
+20,092
+
+75
+
+20,167
+
+279
+160
+
+(160)
+
+-
+
+4,440
+2
+4,442
+-
+
+(353)
+(353)
+-
+
+511
+511
+-
+
+4,440
+160
+4,600
+279
+
+236
+236
+-
+
+4,676
+160
+4,836
+279
+
+1,053
+
+63
+83
+
+2,306
+
+(1,249)
+(219)
+(127)
+74
+19,729
+
+(197)
+
+511
+
+63
+(1,249)
+(219)
+(127)
+74
+23,513
+
+1,034
+(1,272)
+(73)
+-
+
+63
+(1,249)
+(219)
+1,034
+(127)
+(1,272)
+1
+23,513
+
+Employee
+stock
+option
+
+General
+Reserves
+
+Retained
+Earnings
+
+Cash Flow
+Hedging
+Reserve
+
+Total
+Reserves
+and
+Surplus
+
+Noncontrolling
+interest
+
+11
+-
+
+-
+
+-
+
+-
+
+Balance at 1 April 2020
+Profit for the year
+Other Comprehensive Income
+Total Comprehensive Income for the year
+Shares issued on exercise of employee stock options
+Transferred from employee stock option reserve on exercise of
+stock options
+Shares based payments expense
+Dividend paid
+Change in fair value of NCI
+Derecognition of NCI to Financial liability
+Buy back of equity shares including transaction cost (Refer note 11)
+Balance as at 31 March 2021
+
+Equity Share
+Capital
+
+62,494,559
+
+625
+
+54,080
+-
+
+-
+
+17
+
+Capital
+Reserve
+
+Capital
+Redemption
+Reserve
+
+Securities
+Premium
+
+17
+
+1,053
+
+83
+
+2,306
+
+19,729
+
+(197)
+
+Foreign
+Currency
+Translation
+Reserve
+511
+
+23,513
+
+-
+
+23,513
+
+-
+
+(22)
+
+-
+
+4,556
+(9)
+4,547
+-
+
+274
+274
+-
+
+371
+371
+-
+
+4,556
+636
+5,192
+17
+-
+
+104
+104
+-
+
+4,660
+636
+5,296
+17
+-
+
+-
+
+462
+-
+
+-
+
+(687)
+(36)
+-
+
+-
+
+-
+
+-
+
+462
+(687)
+(36)
+-
+
+(104)
+
+462
+(687)
+(36)
+(104)
+
+(1,956,290)
+60,592,349
+
+(1,053)
+39
+
+523
+
+(249)
+2,057
+
+882
+
+(4,147)
+24,314
+
+Securities
+Premium
+
+Employee
+stock
+option
+
+11
+
+-
+
+-
+
+-
+
+-
+
+1
+
+(20)
+606
+
+-
+
+17
+22
+-
+
+-
+
+11
+
+19
+36
+
+-
+
+Equity Shares
+Description
+
+Equity Shares
+(Numbers)
+
+Equity Share
+Capital
+
+Total
+
+11
+
+Reserves and Surplus
+
+Equity Shares
+(Numbers)
+
+Noncontrolling
+interest
+
+Securities
+Premium
+
+Equity Shares
+Description
+
+Total
+Reserves
+and
+Surplus
+
+Capital
+Redemption
+Reserve
+
+-
+
+(2,864)
+20,689
+
+-
+
+77
+
+Reserves and Surplus
+Capital
+Reserve
+
+Capital
+Redemption
+Reserve
+
+General
+Reserves
+
+Retained
+Earnings
+
+Cash Flow
+Hedging
+Reserve
+
+Foreign
+Currency
+Translation
+Reserve
+882
+(33)
+(33)
+-
+
+Total
+Reserves
+and
+Surplus
+
+Balance at 1 April 2021
+60,592,349
+606
+11
+36
+39
+523
+2,057
+20,689
+77
+24,314
+Profit for the year
+6,617
+6,617
+Other Comprehensive Income
+4
+18
+(11)
+Total Comprehensive Income for the year
+6,621
+18
+6,606
+Shares issued on exercise of employee stock options
+320,803
+3
+48
+48
+Transferred from Employee Stock Option Reserve on exercise of
+297
+(297)
+stock options
+Shares based payments expense
+349
+349
+Tax benefit on share based payment (Refer note 27)
+382
+382
+Dividend paid
+(3,155)
+(3,155)
+Change in fair value of NCI
+(1,822)
+(1,822)
+Dividend from subsidiary
+Derecognition of NCI to financial liability
+NCI arising on acquisition of subsidiary (Refer note 26)
+Balance as at 31 March 2022
+60,913,152
+609
+11
+36
+384
+575
+2,057
+22,715
+95
+849
+26,722
+* Pertains to exercised employee stock options.
+In certain jurisdictions, the Group is entitled to tax benefit on share based payment, over and above the share based payment expense recorded. Such tax benefit is included in equity under the head “ Tax benefit on share based payment”.
+Note: 0 represents amount is below the rounding off norm adopted by the Group.
+The accompanying notes are an integral part of these consolidated financial statements
+
+-
+
+Noncontrolling
+interest
+
+Total
+
+(4,147)
+24,314
+
+Total
+
+530
+17
+547
+
+24,314
+7,147
+6
+7,153
+
+-
+
+-
+
+(596)
+(1,110)
+2,142
+983
+
+349
+382
+(3,155)
+(1,822)
+(596)
+(1,110)
+2,142
+27,705
+
+48
+
+
+Notes to the Consolidated Financial Statements as at and for the year ended 31 March 2022, 31 March 2021 and 31 March 2020
+A. Background
+Coforge Limited (formerly known as NIIT Technologies Limited) ("the Company") is a Company limited by shares, incorporated and domiciled in
+India. The Company delivers services around the world directly and through its network of subsidiaries and overseas branches (collectively
+known as "the Group"). The Group is rendering Information Technology/ Information Technology Enabled Services ("IT / ITES") across various
+geographies viz Americas, Europe, Middle East and Africa, India and Asia Pacific; and is engaged in Application Development & Maintenance,
+Managed Services, Cloud Computing and Business Process Outsourcing to organizations in a number of sectors viz. Financial Services,
+Insurance, Travel, Transportation & Logistics, Manufacturing & Distribution and Government. The Company is a public listed company and is
+listed on Bombay Stock Exchange (BSE) and the National Stock Exchange (NSE). These financial statements were authorised for issue in
+accordance with a resolution of the directors on .
+On June 14, 2020, the Shareholders of the Company have approved the proposed change in name of the Company from “NIIT Technologies
+Limited” to “Coforge Limited”. The name of the Company has been changed from “NIIT Technologies Limited” to “Coforge Limited” w.e.f.
+August 3, 2020 vide certificate of incorporation pursuant to change of name issued by the Ministry of Corporate Affairs, Government of India.
+B. Basis of preparation of financial statements
+(i) Compliance with IFRS
+These consolidated financial statements have been prepared in compliance with International Financial Reporting Standards (IFRS) as issued by
+the International Accounting Standards Board.
+(ii) Historical cost convention
+The consolidated financial statements have been prepared on a historical cost basis, except for the following:
+- certain financial assets and liabilities (including derivative instruments) and put option liability that are measured at fair value;
+- defined benefit plans - plan assets measured at fair value [Refer note 1 (p)]; and
+- share-based payments [refer note 1(p)]
+
+
+C. Use of Estimates and judgements
+The preparation of financial statements in conformity with IFRS requires the management to make estimates, assumptions and judgements that
+affect the reported amounts of assets, liabilities, revenue, costs, expenses and other comprehensive income that are reported and disclosed in the
+consolidated financial statements. These estimates are based on the management’s best knowledge of current events, historical experience,
+actions that the Group may undertake in the future and on various other assumptions that are believed to be reasonable under the circumstances.
+Significant estimates and assumptions are used, but not limited to allowance for uncollectible trade and contract assets, impairment of goodwill
+and business combination. Actual results could differ from those estimates. Changes in estimates are reflected in the financial statements in the
+period in which the changes are made and represent management's best estimate.
+Impact of COVID 19 pandemic:
+The Group has evaluated the impact of the COVID-19 pandemic on various aspects of its business and operations, including (i) constraints, if any,
+on its ability to render services which may require reassessment of estimations of costs to complete contracts; (ii) financial condition of its
+customers and their ability to pay; (iii) penalties relating to breaches of service level agreements; (iv) termination or suspension of contracts by
+its customers; and (v) goodwill and intangible assets. In developing the assumption relating to the possible future uncertainties in the global
+conditions because of the pandemic, the Group, as on date of approval of these financial statements, used internal and external sources of
+information. The Group has performed sensitivity analysis on the assumptions used and based on current estimates expects the carrying amount
+of these assets will be recovered. The impact of COVID-19 on the consolidated financial statements may differ from that estimated as at the date
+of approval of these consolidated financial statements.
+Other areas involving critical estimates and judgements are:
+The preparation of financial statements requires the use of accounting estimates which, by definition, may not equal the actual results.
+Management also needs to exercise judgment in applying the Group's accounting policies.
+This note provides an overview of the areas that involved a higher degree of judgment or complexity, and of items which are more likely to be
+materially adjusted due to estimates and assumptions turning out to be different than those originally assessed. Detailed information about each
+of these estimates and judgments is included in relevant notes together with information about the basis of calculation for each affected line item
+in the financial statements.
+Areas involving critical estimates and judgments are:
+• Estimated goodwill impairment – Note 3 ( e)
+Goodwill is tested for impairment on an annual basis and whenever there is an indication that the recoverable amount of a cash generating unit
+(CGUs) is less than its carrying amount. For the impairment testing, goodwill is allocated to the CGU or groups of CGUs which benefit from the
+synergies of the acquisition and which represent the lowest level at which goodwill is monitored for internal management purposes. However,
+such cannot be larger than an operating segment as defined in IFRS 8 Operating Segments before aggregation.
+The recoverable amount of CGUs is determined based on higher of value-in use and fair value less cost to sell. Key assumptions in the cash flow
+projections are prepared based on current economic conditions and comprises estimated long term revenue growth rates, weighted average cost
+of capital and estimated operating margins.
+• Impairment of trade receivables – Note 6 (a)
+The impairment provisions of financial assets are based on assumptions about risk of default and expected timing of collection. The Group uses
+judgment in making these assumptions and selecting the inputs to the expected credit loss calculation based on the Group’s history of collections,
+customer’s creditworthiness, existing market conditions as well as forward looking estimates at the end of each reporting period.
+The Group uses a provision matrix to calculate ECLs for trade receivables and contract assets. The provision rates are based on days past due for
+groupings of various customer segments that have similar loss patterns (i.e., by geography, product type, customer type and rating, and coverage
+by letters of credit and other forms of credit insurance).
+• Business combination:
+In accounting for business combinations, judgment is required in identifying whether an identifiable intangible asset is to be recorded separately
+from goodwill. Additionally, estimating the acquisition date fair value of the identifiable assets acquired (including useful life estimates),
+liabilities assumed, and contingent consideration assumed involves management judgment. These measurements are based on information
+available at the acquisition date and are based on expectations and assumptions that have been deemed reasonable by management. Changes in
+these judgments, estimates, and assumptions can materially affect the results of operations. [Refer note 1(s)].
+Estimates and judgments are continually evaluated. They are based on historical experience and other factors, including expectations of future
+events that may have a financial impact on the group and that are believed to be reasonable under the circumstances.
+D Basis of consolidation
+(i) Subsidiaries
+Subsidiaries are all entities (including structured entities) over which the group has control. The group controls an entity when the group is
+exposed to, or has rights to, variable returns from its involvement with the entity and has the ability to affect those returns through its power to
+direct the relevant activities of the entity. Subsidiaries are fully consolidated from the date on which control is transferred to the group. They are
+deconsolidated from the date that control ceases.
+The Group re-assesses whether or not it controls an investee if facts and circumstances indicate that there are changes to one or more of the three
+elements of control. Consolidation of a subsidiary begins when the Group obtains control over the subsidiary and ceases when the Group loses
+control of the subsidiary. Assets, liabilities, income and expenses of a subsidiary acquired or disposed of during the year are included in the
+consolidated financial statements from the date the Group gains control until the date the Group ceases to control the subsidiary.
+Goodwill arising on acquisition of control is determined as per the business combination accounting policy [Refer note 1(s)]. The group combines
+the financial statements of the parent and its subsidiaries line by line by adding together like items of assets, liabilities, equity, income and
+expenses. Intercompany transactions, balances and unrealized gains on transactions between group companies are eliminated. Unrealized losses
+are also eliminated unless the transaction provides evidence of an impairment of the transferred asset. Accounting policies / different accounting
+period end of subsidiaries have been changed where necessary to ensure consistency with the policies / accounting period adopted by the Group.
+Non-controlling interests in the results and equity of subsidiaries are shown separately in the consolidated statement of profit and loss and other
+comprehensive income, consolidated statement of changes in equity and consolidated statement of financial position respectively.
+(ii) Changes in ownership interests
+
+
+The group treats transactions with non - controlling interests that do not result in a loss of control as transactions with equity owners of the
+group. A change in ownership interest results in an adjustment between the carrying amounts of the controlling and non-controlling interests to
+reflect their relative interests in the subsidiary. Any difference between the amount of the adjustment to non-controlling interests and fair value
+of any consideration paid or received is recognized within equity.
+When the group ceases to consolidate a subsidiary because of a loss of control, any retained interest in the entity is remeasured to its fair value
+with the change in carrying amount recognized in profit or loss. This fair value becomes the initial carrying amount for the purpose of
+subsequently accounting for the retained interest as an associate, joint venture or financial asset. In addition, any amounts previously recognized
+in other comprehensive income are reclassified to profit or loss. Any investment retained is recognised at fair value.
+1 Significant accounting policies
+a Foreign currency translation
+(i) Functional and presentation currency
+Items included in the financial statements of each of the group's entities are measured using the currency of the primary economic environment
+in which the entity operates (the 'functional currency'). For each entity, the Group determines the functional currency and items included in the
+financial statements of each entity are measured using that functional currency. Financial statements of the group are presented in Indian Rupee
+(INR), which is the parent company's functional and the group's presentation currency.
+(ii) Transactions & Balances
+All foreign currency transactions are recorded by applying to the foreign currency amount the exchange rate between the functional currency and
+the foreign currency at the monthly rate which approximately equals to exchange rate at the transaction date.
+As at the reporting date, non-monetary items which are carried in terms of historical cost denominated in a foreign currency are reported using
+the exchange rate at the date of the transaction. All monetary assets and liabilities in foreign currency are restated at the end of the accounting
+period. Exchange difference on restatement as well as settlement of monetary items are recognized in the Statement of Profit and Loss.
+(iii) Group companies
+The results and financial position of foreign operations (none of which has the currency of a hyperinflationary economy) that have a functional
+currency different from the presentation currency are translated into the presentation currency as follows:
+- assets and liabilities are translated at the closing rate at the date of the balance sheet
+- income and expenses are translated at the monthly average rates (unless this is not a reasonable approximation of the cumulative effect of the
+rates prevailing on the transaction dates, in which case income and expenses are translated at the dates of the transactions), and
+- all resulting exchange differences are recognized in other comprehensive income.
+When a foreign operation is sold/wound up, the associated exchange differences are reclassified to profit or loss, as part of the gain or loss on
+sale/winding up.
+Goodwill and fair value adjustments arising on the acquisition of a foreign operation are treated as assets and liabilities of the foreign operation
+and translated at the closing rates.
+(b) Revenue from operations
+The Group derives revenues primarily from business Information Technology services comprising of software development and related services,
+consulting and package implementation and from the licensing of software products offerings (“together called as software related services”). The
+Group’s arrangements with customers for software related services are time-and-material, fixed-price, fixed capacity / fixed
+monthly, transaction based or multiple element contracts involving supply of hardware or software with other services. The group classifies
+revenue from sale of it’s own licenses and revenue from contracts where sale of hardware is a distinct performance obligation as Sale of products
+and the remaining software related services as Sale of services.
+Revenues from customer contracts are considered for recognition and measurement when the contract has been approved by the parties to the
+contract, the parties to contract are committed to perform their respective obligations under the contract, and the contract is legally enforceable.
+Revenue is recognized upon transfer of control of promised products or services to customers in an amount that reflects the consideration which
+the Group expects to receive in exchange for those products or services. The Group presents revenues net of indirect taxes in its statement of
+Profit and loss.
+In case of arrangement involving resale of third-party products or services, the Group evaluates whether the Group is the principal (i.e. report
+revenues on a gross basis) or agent (i.e. report revenues on a net basis). In doing so, the Group first evaluates whether the Group controls the
+good or service before it is transferred to the customer. If Group controls the good or service before it is transferred to the customer, the Group is
+the principal; if not, the Group is the agent.
+In case of multiple element contracts, at contract inception, the Group assesses its promise to transfer products or services to a customer to
+identify separate performance obligations. The Group applies judgement to determine whether each product or service promised to a customer is
+capable of being distinct, and are distinct in the context of the contract, if not, the promised products or services are combined and accounted as a
+single performance obligation. The Group allocates the arrangement consideration to separately identifiable performance obligation based on
+their relative stand-alone selling price or residual method. Stand-alone selling prices are determined based on sale prices for the components
+when it is regularly sold separately, in cases where the Group is unable to determine the stand-alone selling price the Group uses third-party
+prices for similar deliverables or the Group uses expected cost-plus margin approach in estimating the stand-alone selling price.
+
+Method of revenue recognition
+Revenue on time-and material contracts are recognized over time as the related services are performed.
+
+
+Revenue from fixed-price, fixed-capacity and fixed monthly contracts, where the performance obligations are satisfied over time, is recognized as
+per the percentage-of completion method. . The performance obligations are satisfied as and when the services are rendered since the customer
+generally obtains control of the work as it progresses. Percentage of completion is determined based on project costs incurred to date as a
+percentage of total estimated project costs required to complete the project. The cost expended (or input) method has been used to measure
+progress towards completion as there is a direct relationship between input and productivity. If the Group is not able to reasonably measure the
+progress of completion, revenue is recognized only to the extent of costs incurred, for which recoverability is probable. When total cost estimates
+exceed revenues in an arrangement, the estimated losses are recognized in the consolidated statement of income in the period in which such
+losses become probable based on the current contract estimates as an onerous contract provision.
+Revenue from transaction based contracts is recognised at the amount determined by multiplying transaction rate to actual transactions taking
+place during a period.
+Revenue from licenses where the customer obtains a “right to use” the licenses is recognized at the time the license is made available to the
+customer. Revenue from licenses where the customer obtains a “right to access” is recognized over the access period.
+Contract balances
+Revenues in excess of invoicing are treated as contract assets while invoicing in excess of revenues are treated as contract liabilities. The Group
+classifies amounts due from customer as receivable or contract assets depending on whether the right to consideration is unconditional. If only
+the passage of time is required before payment of the consideration is due, the amount is classified as receivable. Otherwise, such amounts are
+classified as contract assets.
+Contract costs
+Incremental costs of obtaining a contract and costs incurred in fulfilling a contract with customer are recognised as contract costs assets and
+amortized over the term of the contract on a systematic basis.
+Others
+Contract modifications are accounted for when additions, deletions or changes are approved either to the contract scope or contract price. The
+accounting for modifications of contracts involves assessing whether the services added to an existing contract are distinct and whether the
+pricing is at the standalone selling price. Services added that are not distinct are accounted for on a cumulative catch-up basis. Services that are
+distinct are accounted for prospectively, either as a separate contract, if the additional services are priced at the standalone selling price, or as a
+termination of the existing contract and creation of a new contract if not priced at the standalone selling price.
+The Group accounts for variable considerations like, volume discounts, rebates and pricing incentives to customers and penalties as reduction of
+revenue on a systematic and rational basis over the period of the contract. The Group estimates an amount of such variable consideration using
+expected value method or the single most likely amount in a range of possible consideration depending on which method better predicts the
+amount of consideration to which the Company may be entitled and when it is probable that a significant reversal of cumulative revenue
+recognized will not occur when the uncertainty associated with the variable consideration is resolved.
+The Group assesses the timing of the transfer of goods or services to the customer as compared to the timing of payments to determine whether a
+significant financing component exists. As a practical expedient, the Group does not assess the existence of a significant financing component
+when the difference between payment and transfer of deliverables is a year or less. If the difference in timing arises for reasons other than the
+provision of finance to either the customer or us, no financing component is deemed to exist.
+(c) Income Taxes
+The income tax expense or credit for the period is the tax payable on the current period's taxable income based on the applicable income tax rate
+for each jurisdiction adjusted by changes in deferred tax assets and liabilities attributable to temporary differences and to unused tax losses.
+The current income tax charge is calculated on the basis of the tax laws enacted or substantively enacted at the end of the reporting period in the
+countries where the Company and its subsidiaries (including branches) operate and generate taxable income. Management periodically evaluates
+positions taken in tax returns with respect to situations in which applicable tax regulation is subject to interpretation. It establishes provisions,
+where appropriate, on the basis of amounts expected to be paid to the tax authorities.
+Deferred income tax is provided in full, using the liability method, on temporary differences arising between the tax basis of assets and liabilities
+and their carrying amounts in the consolidated financial statements. However, deferred tax liabilities are not recognized if they arise from the
+initial recognition of goodwill. Deferred income tax is also not accounted for if it arises from initial recognition of an asset or liability in a
+transaction other than a business combination that at the time of the transaction affects neither accounting profit nor taxable profit (tax loss).
+Deferred income tax is determined using tax rates (and laws) that have been enacted or substantially enacted by the end of the reporting period
+and are expected to apply when the related deferred income tax asset is realized or the deferred income tax liability is settled.
+Deferred tax assets are recognized for all deductible temporary differences and unused tax losses only if it is probable that future taxable amounts
+will be available to utilize those temporary differences and losses.
+Deferred tax assets and liabilities are offset when there is a legally enforceable right to offset current tax assets and liabilities and when the
+deferred tax balances relate to the same taxation authority. Current tax assets and tax liabilities are offset where the entity has a legally
+enforceable right to offset and intends either to settle on a net basis, or to realize the asset and settle the liability simultaneously.
+Deferred tax liabilities are not recognised for temporary differences between the carrying amount and tax bases of investments in subsidiaries
+and branches where the group is able to control the timing of the reversal of the temporary differences and it is probable that the differences will
+not reverse in the foreseeable future.
+Deferred tax assets are not recognised for temporary differences between the carrying amount and tax bases of investments in subsidiaries and
+branches where it is not probable that the differences will reverse in the foreseeable future and taxable profit will not be available against which
+the temporary difference can be utilised.
+Current tax and deferred tax are recognized in statement of profit or loss, except to the extent that it relates to items recognized in Other
+Comprehensive Income or directly in equity. In this case, the tax is also recognized in Other Comprehensive Income or directly in equity,
+respectively.
+
+
+Minimum Alternate Tax (MAT) paid as per Indian Income Tax Act, 1961 is in the nature of unused tax credit which can be carried forward and
+utilised when the Group will pay normal income tax during the specified year. Deferred tax assets on such tax credit are recognised to the extent
+that it is probable that the unused tax credit can be utilised in the specified future year based on the internal projections of the Management. The
+net amount of tax recoverable from the taxation authority is included as part of the deferred tax assets in the consolidated financial statements.
+
+(d) Leases
+The Group as a lessee
+The Group’s lease asset classes primarily consist of leases for land, buildings and vehicles. The Group assesses whether a contract contains a
+lease, at inception of a contract. A contract is, or contains, a lease if the contract conveys the right to control the use of an identified asset for a
+period of time in exchange for consideration. To assess whether a contract conveys the right to control the use of an identified asset, the Group
+assesses whether: (i) the contact involves the use of an identified asset (ii) the Group has substantially all of the economic benefits from use of the
+asset through the period of the lease and (iii) the Group has the right to direct the use of the asset.
+At the date of commencement of the lease, the Group recognizes a right-of-use asset (“ROU”) and a corresponding lease liability for all lease
+arrangements in which it is a lessee, except for leases with a term of twelve months or less (short-term leases) and low value leases. For these
+short-term and low value leases, the Group recognizes the lease payments as an operating expense on a straight-line basis over the term of the
+lease.
+Certain lease arrangements includes the options to extend or terminate the lease before the end of the lease term. ROU assets and lease liabilities
+includes these options when it is reasonably certain that they will be exercised.
+The right-of-use assets are initially recognized at cost, which comprises the initial amount of the lease liability adjusted for any lease payments
+made at or prior to the commencement date of the lease plus any initial direct costs less any lease incentives. They are subsequently measured at
+cost less accumulated depreciation and impairment losses.
+Right-of-use assets are depreciated from the commencement date on a straight-line basis over the shorter of the lease term and useful life of the
+underlying asset.
+The lease payments are discounted using the interest rate implicit in the lease or, if not readily determinable, using the incremental borrowing
+rates in the country of domicile of these leases. In addition, the carrying amount of lease liabilities is remeasured if there is a modification, a
+change in the lease term, a change in the lease payments (e.g., changes to future payments resulting from a change in an index or rate used to
+determine such lease payments) or a change in the assessment of an option to purchase the underlying asset. The lease liability is initially
+measured at amortized cost at the present value of the future lease payments.
+Lease liability and ROU asset have been separately presented in the consolidated statement of financial position and lease payments have been
+classified as financing cash flows.
+(e) Cash and cash equivalents
+For the purpose of presentation in the statement of cash flows, cash and cash equivalents include cash in hand, deposits held at call with financial
+institutions, other short-term highly liquid investments with original maturities of three months or less that are readily convertible to known
+amounts of cash and which are subject to an insignificant risk of changes in value and bank overdraft.
+Bank overdrafts are shown within borrowings in current liabilities in the consolidated statement of financial position.
+(f) Inventories
+Inventories represent items of traded goods that are specific to execute composite contracts of software services and IT infrastructure
+management services and also include finished goods which are interchangeable and not specific to any project. Inventory is carried at the lower
+of cost or net realizable value. The net realizable value is determined with reference to selling price of goods less the estimated cost necessary to
+make the sale. Cost of goods that are procured for specific projects is assigned by specific identification of their individual costs. Cost of goods
+which are interchangeable and not specific to any project is determined using weighted average cost formula.
+There was no Inventory as on 31 March 2022 and 31 March 2021.
+(g) Investments and other financial assets
+A financial instrument is any contract that gives rise to a financial asset of one entity and a financial liability or equity instrument of another entity.
+
+(i) Initial recognition and measurement
+All financial assets are recognised initially at fair value plus, in the case of financial assets not recorded at fair value through profit or loss,
+transaction costs that are attributable to the acquisition of the financial asset.
+(ii) Subsequent measurement
+For purposes of subsequent measurement, financial assets are classified in four categories:
+► Debt instruments at amortised cost
+► Debt instruments at fair value through other comprehensive income (FVTOCI)
+► Debt instruments, derivatives and equity instruments at fair value through profit or loss (FVTPL)
+► Equity instruments measured at fair value through other comprehensive income (FVTOCI)
+
+(iii) Debt instruments
+Subsequent measurement of debt instruments depends on the Group's business model for managing the asset and the cash flow characteristics of
+the asset. There are three measurement categories into which the Group classifies its debt instruments:
+
+
+Amortized cost: A ‘debt instrument’ is measured at the amortised cost if both the following conditions are met:
+a) The asset is held within a business model whose objective is to hold assets for collecting contractual cash flows, and
+b) Contractual terms of the asset give rise on specified dates to cash flows that are solely payments of principal and interest (SPPI) on the principal
+amount outstanding.
+This category is the most relevant to the entity. After initial measurement, such financial assets are subsequently measured at amortised cost using
+the effective interest rate (EIR) method. Amortised cost is calculated by taking into account any discount or premium on acquisition and fees or
+costs that are an integral part of the EIR. The EIR amortisation is included in other income in the profit or loss. The losses arising from impairment
+are recognised in the profit or loss. This category generally applies to trade and other receivables.
+Fair value through other comprehensive income (FVOCI): A ‘debt instrument’ is classified as at the FVTOCI if both of the following criteria are met:
+a) The objective of the business model is achieved both by collecting contractual cash flows and selling the financial assets, and
+b) The asset’s contractual cash flows represent SPPI.
+Debt instruments included within the FVTOCI category are measured initially as well as at each reporting date at fair value. Fair value movements
+are recognized in the other comprehensive income (OCI). However, the Group recognizes interest income, impairment losses & reversals and
+foreign exchange gain or loss in the P&L. On derecognition of the asset, cumulative gain or loss previously recognised in OCI is reclassified from the
+equity to P&L. Interest earned whilst holding FVTOCI debt instrument is reported as interest income using the EIR method.
+
+Fair value through profit or loss: FVTPL is a residual category for debt instruments. Any debt instrument, which does not meet the criteria for
+categorization as at amortized cost or as FVTOCI, is classified as at FVTPL. In addition, the Group may elect to designate a debt instrument, which
+otherwise meets amortized cost or FVTOCI criteria, as at FVTPL. However, such election is allowed only if doing so reduces or eliminates a
+measurement or recognition inconsistency, however no such designation has been made. Debt instruments included within the FVTPL category are
+measured at fair value with all changes recognized in the P&L.
+
+(iv) Equity instruments
+All equity investments in scope of IFRS 9 are measured at fair value. Equity instruments which are held for trading and contingent consideration
+recognised by an acquirer in a business combination to which IFRS 3 applies are classified as at FVTPL. For all other equity instruments, the entity
+may make an irrevocable election to present in other comprehensive income subsequent changes in the fair value. The entity makes such election on
+an instrument-by-instrument basis. The classification is made on initial recognition and is irrevocable.
+If the entity decides to classify an equity instrument as at FVTOCI, then all fair value changes on the instrument, excluding dividends, are
+recognized in the OCI. There is no recycling of the amounts from OCI to P&L, even on sale of investment. However, the entity may transfer the
+cumulative gain or loss within equity.
+Equity instruments included within the FVTPL category are measured at fair value with all changes recognized in the P&L.
+
+(v) Derecognition
+A financial asset (or, where applicable, a part of a financial asset or part of a entity of similar financial assets) is primarily derecognised (i.e. removed
+from the entity’s consolidated balance sheet) when:
+► The rights to receive cash flows from the asset have expired, or
+► The entity has transferred its rights to receive cash flows from the asset or has assumed an obligation to pay the received cash flows in full
+without material delay to a third party under a ‘pass-through’ arrangement; and either (a) the entity has transferred substantially all the risks and
+rewards of the asset, or (b) the entity has neither transferred nor retained substantially all the risks and rewards of the asset, but has transferred
+control of the asset.
+When the entity has transferred its rights to receive cash flows from an asset or has entered into a pass-through arrangement, it evaluates if and to
+what extent it has retained the risks and rewards of ownership. When it has neither transferred nor retained substantially all of the risks and
+rewards of the asset, nor transferred control of the asset, the entity continues to recognise the transferred asset to the extent of the entity’s
+continuing involvement. In that case, the entity also recognises an associated liability. The transferred asset and the associated liability are
+measured on a basis that reflects the rights and obligations that the entity has retained.
+Continuing involvement that takes the form of a guarantee over the transferred asset is measured at the lower of the original carrying amount of the
+asset and the maximum amount of consideration that the entity could be required to repay.
+
+(vi) Impairment of financial assets
+In accordance with IFRS 9, the entity applies expected credit loss (ECL) model for measurement and recognition of impairment loss on the following
+financial assets and credit risk exposure:
+a) Financial assets that are debt instruments, and are measured at amortised cost e.g., loans, debt securities, deposits, trade receivables and bank
+balance
+b) Trade receivables, unbilled revenue/ contract assets or any contractual right to receive cash or another financial asset that result from
+transactions that are within the scope of IFRS 15.
+c) Financial assets that are debt instruments and measured as at FVTOCI
+The entity follows ‘simplified approach’ for recognition of impairment loss allowance on:
+► Trade receivables or contract revenue receivables; and
+The application of simplified approach does not require the entity to track changes in credit risk. Rather, it recognises impairment loss allowance
+based on lifetime ECLs at each reporting date, right from its initial recognition.
+ECL is the difference between all contractual cash flows that are due to the entity in accordance with the contract and all the cash flows that the
+entity expects to receive (i.e., all cash shortfalls), discounted at the original EIR. When estimating the cash flows, an entity is required to consider:
+► All contractual terms of the financial instrument (including prepayment, extension, call and similar options) over the expected life of the financial
+instrument. However, in rare cases when the expected life of the financial instrument cannot be estimated reliably, then the entity is required to use
+the remaining contractual term of the financial instrument
+
+
+As a practical expedient, the entity uses a provision matrix to determine impairment loss allowance on portfolio of its trade receivables and contract
+assets. The provision matrix is based on its historically observed default rates over the expected life of the trade receivables and is adjusted for
+forward-looking estimates. At every reporting date, the historical observed default rates are updated and changes in the forward-looking estimates
+are analysed. ECL impairment loss allowance (or reversal) recognized during the period is recognized as income/ expense in the statement of profit
+and loss (P&L). This amount is reflected under the head ‘other expenses’ in the P&L. The balance sheet presentation for contractual revenue
+receivables (ECL) is presented as an allowance, i.e., as an integral part of the measurement of those assets in the balance sheet. The allowance
+reduces the net carrying amount. Until the asset meets write-off criteria, the entity does not reduce impairment allowance from the gross carrying
+amount.
+(h) Financial liabilities
+(i) Initial recognition and measurement
+Financial liabilities are classified, at initial recognition, as financial liabilities at fair value through profit or loss, loans and borrowings, payables, or
+as derivatives designated as hedging instruments in an effective hedge, as appropriate. All financial liabilities are recognised initially at fair value
+and, in the case of loans and borrowings and payables plus directly attributable transaction costs. The Group’s financial liabilities include trade and
+other payables, loans and borrowings and derivative financial instruments.
+(ii) Subsequent measurement
+Financial liabilities at fair value through profit or loss
+Financial liabilities at fair value through profit or loss include financial liabilities held for trading and financial liabilities designated upon initial
+recognition as at fair value through profit or loss.
+Financial liabilities designated upon initial recognition at fair value through profit or loss are designated as such at the initial date of recognition,
+and only if the criteria in IFRS 9 are satisfied. For liabilities designated as FVTPL, fair value gains/ losses attributable to changes in own credit risk
+are recognized in OCI. These gains/ loss are not subsequently transferred to P&L. However, the group may transfer the cumulative gain or loss
+within equity. All other changes in fair value of such liability are recognised in the statement of profit or loss. The group has not designated any
+financial liability as at fair value through profit and loss.
+Loans and borrowings
+This is the category most relevant to the group. After initial recognition, interest-bearing loans and borrowings are subsequently measured at
+amortised cost using the EIR method. Gains and losses are recognised in profit or loss when the liabilities are derecognised as well as through the
+EIR amortisation process.
+Amortised cost is calculated by taking into account any discount or premium on acquisition and fees or costs that are an integral part of the EIR. The
+EIR amortisation is included as finance costs in the statement of profit and loss.
+This category generally applies to borrowings.
+Derecognition
+A financial liability is derecognised when the obligation under the liability is discharged or cancelled or expires. When an existing financial liability
+is replaced by another from the same lender on substantially different terms, or the terms of an existing liability are substantially modified, such an
+exchange or modification is treated as the derecognition of the original liability and the recognition of a new liability. The difference in the respective
+carrying amounts is recognised in the statement of profit or loss.
+(i) Offsetting financial instruments
+Financial assets and liabilities are offset and the net amount is reported in the balance sheet where there is a legally enforceable right to offset the
+recognized amounts and there is an intention to settle on a net basis or realize the asset and settle the liability simultaneously. The legally
+enforceable right must not be contingent on future events and must be enforceable in the normal course of business and in the event of default,
+insolvency or bankruptcy of the group or the counterparty.
+(j) Other Income
+Interest income
+Interest income is recognized using effective interest rate method taking into account the amount outstanding and the rate of Interest applicable
+(refer policy to investment and other financial assets).
+Dividends
+Dividends are recognized in profit or loss only when the right to receive payment is established, it is probable that the economic benefits
+associated with the dividend will flow to the group, and the amount of the dividend can be measured reliably.
+Government incentives
+Government incentives are recognized where there is reasonable assurance that the incentive will be received and all attached conditions have
+been complied with. The incentives received under the schemes are recorded as other income.
+(k) Derivatives and hedging activities
+The Group uses derivative financial instruments viz. forward currency contracts to hedge its exposure to foreign currency risk in forecast
+transactions and firm commitments. Such derivative financial instruments are initially recognised at fair value on the date on which a derivative
+contract is entered into and are subsequently re-measured at fair value. Derivatives are carried as financial assets when the fair value is positive
+and as financial liabilities when the fair value is negative.
+Any gains or losses arising from changes in the fair value of derivatives are taken directly to profit or loss, except for the effective portion of cash
+flow hedges, which is recognised in OCI and later reclassified to profit or loss.
+Cash flow hedges
+For the purpose of hedge accounting, cash flow hedges are designated when hedging the exposure to variability in cash flows that is either
+attributable to a particular risk associated with a recognised asset or liability or a highly probable forecast transaction or the foreign currency risk
+in an unrecognised firm commitment. At the inception of a hedge relationship, the Group formally designates and documents the hedge
+relationship to which the Group wishes to apply hedge accounting and the risk management objective and strategy for undertaking the hedge.
+The documentation includes the group’s risk management objective and strategy for undertaking hedge, the hedging/ economic relationship, the
+hedged item or transaction, the nature of the risk being hedged, hedge ratio and how the entity will assess the effectiveness of changes in the
+hedging instrument’s fair value in offsetting the exposure to changes in the hedged item’s fair value or cash flows attributable to the hedged risk.
+Such hedges are expected to be highly effective in achieving offsetting changes in fair value or cash flows and are assessed on an ongoing basis to
+determine that they actually have been highly effective throughout the financial reporting periods for which they were designated.
+
+
+The Group uses forward currency contracts as hedges of its exposure to foreign currency risk in forecast transactions and firm commitments.
+The effective portion of the gain or loss on the hedging instrument is recognised in OCI and accumulated in the cash flow hedge reserve, while
+any ineffective portion is recognised immediately in the statement of profit and loss.
+
+Amounts recognised as OCI are transferred to profit or loss when the hedged transaction affects profit or loss, such as when the forecast sale
+occurs.
+When a hedging instrument expires, or is sold or terminated, or when a hedge no longer meets the criteria for hedge accounting, any cumulative
+deferred gain or loss remains in equity until the forecast transaction occurs. When the forecast transaction is no longer expected to occur, the
+cumulative gain or loss and deferred costs of hedging that were reported in equity are immediately reclassified to statement of profit and loss.
+
+(l) Property, plant and equipment
+Freehold land is carried at historical cost less impairment losses, if any. All other items of property, plant and equipment are stated at historical
+cost less accumulated depreciation less impairment losses, if any. Historical cost includes expenditure that is directly attributable to the
+acquisition of the items.
+Subsequent costs are included in the asset's carrying amount or recognized as a separate asset, as appropriate, only when it is probable that
+future economic benefits associated with the item will flow to the group and the cost of the item can be measured reliably. Such cost also includes
+the cost of replacing part of the plant and equipment if the recognition criteria are met. When significant parts of plant and equipment are
+required to be replaced at intervals, the Group depreciates them separately based on their specific useful lives. Likewise, when a major inspection
+is performed, its cost is recognised in the carrying amount of the plant and equipment as a replacement if the recognition criteria are satisfied.
+The carrying amount of any component accounted for as a separate asset is derecognized when replaced. All other repairs and maintenance are
+charged to profit or loss during the reporting period in which they are incurred.
+Gains and losses on disposals are determined by comparing proceeds with carrying amount. These are included in profit or loss within other
+income/expenses as applicable.
+The cost of assets not ready for used before balance sheet date are disclosed under capital work in progress. Capital work in progress is stated at
+cost, net of accumulated impairment loss, if any.
+Depreciation methods, estimated useful lives and residual value
+Depreciation is provided on a pro-rata basis on the straight-line method over the estimated useful lives of the assets. The estimates of useful lives
+of the assets are as follows:
+Asset
+Useful life
+Buildings
+60 years
+Plant and Machinery:
+Computers and peripherals
+2-5 years
+Office Equipment
+5 years
+Other assets
+3-15 years
+Furniture and Fixtures
+4-10 years
+Leasehold improvements
+3 years or lease period whichever is lower
+Vehicles
+8 years
+The asset's residual values and useful life are reviewed, and adjusted if appropriate, at the end of each reporting period.
+(m) Intangible assets
+(i) Goodwill
+Goodwill on acquisitions of subsidiaries is included in intangible assets. Goodwill is not amortized but it is tested for impairment annually, or more
+frequently if events or changes in circumstances indicate that it might be impaired, and is carried at cost less accumulated impairment losses. Gains
+and losses on the disposal of an entity / operations include the carrying amount of goodwill relating to the entity / operations sold.
+Goodwill is allocated to Cash-Generating Units (CGU) or group of CGUs for the purpose of impairment testing. The allocation is made to those cashgenerating units that are expected to benefit from the business combination in which the goodwill arose. The CGU are identified at the lowest level
+at which goodwill is monitored for internal management purposes, which in our case are the acquired business / operations. In case the acquired
+business/operations are spread across multiple operating segments, the Goodwill as well as other assets of the CGU are further allocated to ensure
+that goodwill impairment testing does not cross limits of an operating segments
+(ii) Brand, Customer Relationships and other rights
+Separately acquired patents and copyrights are shown at historical cost. Non-Compete, Brand and Customer relationship acquired in a business
+combination are recognized at fair value at the acquisition date. They have a finite useful life and are subsequently carried at cost less accumulated
+amortization and impairment losses.
+(iii) Computer software
+Costs associated with maintaining software programs are recognized as an expense as incurred. Development costs that are directly attributable to
+the design and testing of identifiable and unique software products controlled by the group are recognized as intangible assets when the following
+criteria are met:
+- It is technically feasible to complete the software so that it will be available for use
+- Management intends to complete the software and use or sell it
+- There is an ability to use or sell the software
+- It can be demonstrated how the software will generate probable future economic benefits
+- Adequate technical, financial and other resources to complete the development and to use or sell the software are available, and
+- The expenditure attributable to the software during its development can be reliably measured.
+Directly attributable costs that are capitalized as part of the software include employee costs and an appropriate portion of relevant overheads.
+During the period of development, the asset is tested for impairment annually. Capitalized development costs are recorded as intangible assets and
+amortized from the point at which the asset is available for use.
+The external computer software acquired separately are measured on initial recognition at cost. After initial recognition/ capitalisation, all software
+are carried at cost less accumulated amortization and impairment losses, if any.
+
+

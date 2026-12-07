@@ -1,0 +1,634 @@
+13th August 2021.
+National Stock Exchange of India Limited,
+“Exchange Plaza”,
+Bandra-Kurla Complex, Bandra (East),
+Mumbai-400051.
+
+BSE Limited,
+P.J. Towers,
+Dalal Street,
+Mumbai-400001.
+
+Dear Sirs,
+Sub.:
+
+Suzlon announces Q1 FY22 Results.
+
+In continuation to our letter of even date, enclosed please find the copy of press release and the
+investors’ presentation in the subject matter, which are also available on the website of the Company
+(www.suzlon.com).
+This is for your information as also for the information of your members and the public at large.
+Thanking you,
+Yours faithfully,
+For Suzlon Energy Limited
+
+Geetanjali S.Vaidya,
+Company Secretary.
+
+Encl.: As above.
+
+
+13th August, 2021
+
+For Immediate Release
+
+Suzlon announces Q1 FY22 Results
+
+
+
+Revenue of Rs.1,135.02 crores in Q1 FY22
+
+
+
+EBITDA of Rs.154.07 crores in Q1 FY22 and EBITDA margin of 13.57%
+
+Pune, India: Suzlon Group, India’s largest renewable energy solutions provider, announced its first
+quarter results for the financial year 2021-22 (Q1 FY22).
+
+Ashwani Kumar, Chief Executive Officer, Suzlon Group, said, “India has announced completion of
+100 GW of renewable energy installations in the country. I am extremely proud of this milestone and
+Suzlon’s contribution to it as the largest original equipment manufacturer across the renewable
+energy sector in the country. We have been dedicated towards nation building for over 26 years and
+are committed to powering India’s renewable energy future ahead.”
+
+“In line with our recent announcements, I would like to welcome Himanshu Mody on-board as the
+Chief Financial Officer of the Suzlon Group. Himanshu has an impressive track record with significant
+experience in the infrastructure sector and enjoys the good-will of the industry. I am confident that
+Himanshu will add great value to our journey towards building a sustainable and stronger Suzlon in
+years to come.”
+
+“The Q1 of FY22 was impacted by the second wave of the Covid-19 pandemic, making it difficult to
+ramp up execution. Rising global demand has disrupted the supply chain impacting availability and
+prices across the value chain. Steep increase in steel prices by nearly 73.8 % in a year has adversely
+impacted our margins. Despite that, we are keeping our operations on track and continuing to build
+on the foundation that we created in FY21. We have maintained our quarter on quarter (QoQ)
+performance and we continue to keep a strict control on costs. Even in difficult times our order book
+stands at a healthy 978.2 MW. Overcoming the challenges of Covid-19, our Operations and
+Maintenance Service (OMS) business continued to deliver good turbine performance.”
+
+
+Suzlon also announced that in continuation to its announcement of 7th February 2019, it has finalised
+an additional order of 226.80 MW from Adani Green Energy. The said order would be for the same
+model of the product (Wind Turbine Generators) and at the same site in Gujarat. The commissioning
+of the same will be done in phases in CY 2022.
+Suzlon Group Q1 FY22 at a glance (consolidated):
+ Revenue
+o Q1 FY22 Rs. 1,135.02 crores
+ Operating Performance
+o EBITDA : Rs. 154.07 crores in Q1 FY22; EBITDA margin at 13.57%
+o EBIT : Rs. 96.15 crores in Q1 FY22
+
+ Reported Net Loss (before exceptional items) of Rs. 79.48 crores in Q1 FY22
+
+About The Suzlon Group
+The Suzlon Group is one of the leading renewable energy solutions provider in the world with a
+footprint across 18 countries in Asia, Australia, Europe, Africa and the Americas. Headquartered at
+Suzlon One Earth in Pune, India; the Group is comprised of Suzlon Energy Limited (NSE: SUZLON &
+BSE: 532667) and its subsidiaries. A vertically integrated organization, with over twenty five years of
+operational track record, the group has a cumulative global installation of over 18.9 GW* of wind
+energy capacity, over 5,450 employees with diverse nationalities and world-class manufacturing
+facilities. Suzlon is the only Indian wind energy company with a large in-house Research and
+Development (R&D) set-up in Germany, the Netherlands, Denmark and India. Over 12.9 GW of the
+Group’s installations are in India, which makes up for 33 % of the country’s cumulative wind energy
+installations, making Suzlon the largest player in this sector. The Group is the custodian of over 12.9
+GW of wind energy assets under service in India making it the 3rd largest Operations and
+Maintenance Company (over 8,900 turbines) in Indian power sector. The Group has 1.0 GW of wind
+energy assets under service outside India.
+*Installations as on 30th June 2021
+
+Suzlon corporate website: www.suzlon.com Follow us on Social media:
+Press Contact Suzlon Group
+
+Investor Relations Contact Suzlon Group
+
+Dharini Mishra
+Corporate Communications, Suzlon Group
+Mobile: +91 86686 99805
+E-mail: ccp@suzlon.com
+
+Shilpa Gupta
+Investor Relations, Suzlon Group
+Tel.: +91 Phone: +91.20.67022054
+E-mail: investorrelations@suzlon.com
+
+
+Suzlon Energy Limited
+Investor Presentation
+Q1, FY 2021-22
+
+13 August 2021
+
+
+Disclaimer
+• This presentation and the accompanying slides (the “Presentation”), which have been prepared by Suzlon Energy Limited (the “Company”), have been prepared
+solely for information purposes and DOES not constitute any offer, recommendation or invitation to purchase or subscribe for any securities, and shall not form
+the basis of or be relied on in connection with any contract or binding commitment whatsoever. The Presentation is not intended to form the basis of any
+investment decision by a prospective investor. No offering of securities of the Company will be made except by means of a statutory offering document containing
+detailed information about the Company.
+• This Presentation has been prepared by the Company based on information and data which the Company considers reliable, but the Company makes no
+representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth, accuracy, reliability or fairness of the contents of this
+Presentation. This Presentation may not be all inclusive and may not contain all of the information that you may consider material. Any liability in respect of the
+contents of, or any omission from, this Presentation is expressly excluded. In particular, but without prejudice to the generality of the foregoing, no representation
+or warranty whatsoever is given in relation to the reasonableness or achievability of any projections contained in the Presentation or in relation to the bases and
+assumptions underlying such projections and you must satisfy yourself in relation to the reasonableness, achievability and accuracy thereof.
+• Certain matters discussed in this Presentation may contain statements regarding the Company’s market opportunity and business prospects that are individually
+and collectively forward‐looking statements. Such forward‐looking statements are not guarantees of future performance and are subject to known and unknown
+risks, uncertainties and assumptions that are difficult to predict. These risks and uncertainties include, but are not limited to, the performance of the Indian
+economy and of the economies of various international markets, the performance of the wind power industry in India and world‐wide, the Company’s ability to
+successfully implement its strategy, the Company’s future levels of growth and expansion, technological implementation, changes and advancements, changes in
+revenue, income or cash flows, the Company’s market preferences and its exposure to market risks, as well as other risks. The Company’s actual results, levels of
+activity, performance or achievements could differ materially and adversely from results expressed in or implied by this Presentation. The Company assumes no
+obligation to update any forward‐looking information contained in this Presentation. Any forward‐looking statements and projections made by third parties
+included in this Presentation are not adopted by the Company and the Company is not responsible for such third party statements and projections.
+• No responsibility or liability is accepted for any loss or damage howsoever arising that you may suffer as a result of this Presentation and any and all responsibility
+and liability is expressly disclaimed by the Management, the Shareholders and the Company or any of them or any of their respective directors, officers, affiliates,
+employees, advisers or agents.
+• No offering of the Company’s securities will be registered under the U.S. Securities Act of 1933, as amended (the “Securities Act”). Accordingly, unless an
+exemption from registration under the Securities Act is available, the Company’s securities may not be offered, sold, resold, delivered or distributed, directly or
+indirectly, into the United States or to, or for the account or benefit of, any U.S. Person (as defined in regulation S under the Securities Act).
+• The distribution of this document in certain jurisdictions may be restricted by law and persons into whose possession this presentation comes should inform
+themselves about and observe any such restrictions. Any failure to comply with these restrictions may constitute a violation of the laws of such jurisdiction.
+
+2
+
+
+Suzlon Overview
+
+No.1 in India’s
+
+18,800+ MW
+
+18 Countries
+
+Installed Wind Energy Capacity
+
+Presence
+
+Renewable Sector
+
+5,450+
+
+1,800+
+
+~33%
+
+Workforce
+
+Customers Globally
+
+Cumulative Market Share in India
+
+as on 31st Mar’21
+
+3
+
+
+End to End Strategy Clearly Defined
+A
+
+Wind Resource Assessment
+G
+
+Life Cycle Asset Management
+1. Long Term comprehensive
+OMS offering
+2. Experienced manpower
+3. In-house & world-class SCADA
+
+1. Large network of Met masts
+2. Data collection for potential sites
+
+B
+
+Land Acquisition and Approvals
+1. Acquisition of land
+2. Statutory approvals & clearances
+
+C
+
+F
+
+Value Added Service
+1. Regulatory Approval
+2. REC, 3rd party PPA, Group
+Captive, CDM, CSR etc.
+
+End To End
+Capabilities
+
+Infrastructure & Power
+Evacuation
+1. Developed Substations/Lines
+2. Development of allied infra
+
+D
+
+E
+
+Project Execution
+
+Technology & Supply Chain
+
+1. EPC experience of over two decades
+2. Design & Engineering
+3. Strong project management with on-site E&C
+
+1. Strong manufacturing capability and in-house
+R&D focused on continuous innovation
+2. Strong SCM and in-house + global vendor base
+3. Developed logistics network
+
+End to End Solution Provider for the entire life cycle of the Asset
+4
+
+
+Key Updates for Q1FY22
+
+5
+
+
+
+Continuity of orders from customers demonstrate Suzlon’s strength in product and
+technology - RR of 116 MW done in Q1FY22 ; order book of 978.2 MW as on 30th
+June’21
+
+
+
+Service business delivered good performance to customers despite Covid
+
+
+
+Continue to maintain tight control over costs
+
+
+
+Steep increase in steel prices by 73.8 % in last one year (From July’20- June ’21) on
+one hand and low tariff for our customers on the other hand have adverse impact
+on the margin
+
+
+
+High volume growth in Global Wind Energy Sector led to challenges in supply
+chain impacting components availability and increase of price
+
+
+
+Execution related challenges arising out of COVID-19
+
+
+Financial Performance
+
+Industry Outlook
+
+Suzlon Strengths
+
+6
+
+Detailed Financials
+
+Technology
+
+
+Q1 FY22 Consolidated Financial Metrics
+(₹ Cr.)
+
+7
+
+Particulars
+
+Q1 FY22
+Unaudited
+
+Q1FY21
+Unaudited
+
+Net Revenue
+
+1,135
+
+513
+
+Gross Profit
+Gross Margin
+Employee Expenses
+Other Expenses (net)
+Exchange Loss / (Gain)
+EBITDA
+EBITDA Margin
+Depreciation
+
+488
+43.0%
+122
+167
+46
+154
+13.6%
+58
+
+356
+69.5%
+159
+80
+26
+91
+17.7%
+71
+
+Net Finance Cost
+
+175
+
+403
+
+Taxes
+Share of (Profit) / Loss of Associates / JV
+Net Profit (Pre Exceptional Items)
+Exceptional Loss / (Gain)
+Net Profit (Post Exceptional Items)
+Non Controlling Interest
+Net Profit attributable to Shareholders
+
+1
+0
+-79
+-83
+4
+26
+-22
+
+1
+-1
+-384
+15
+-399
+-1
+-398
+
+
+Wind Order Book (As on 30th June 2021)
+
+Particulars
+
+Capacity
+(MW)
+
+Central Auctions
+
+806.4
+
+State Auctions/PSU
+
+56.7
+
+Captive/Retail
+
+115.1
+
+Wind Firm Order Book
+
+978.2
+
+Value of Order Book (Gross)
+
+Remarks
+All orders are backed by signed PPAs. The
+order book comprises of orders from
+marquee customers such as Adani group,
+CLP and Enel Group.
+
+INR 5,626 Cr
+
+SE Forge Ltd and Service orders over and above this order book
+
+8
+
+
+Financial Performance
+
+Industry Outlook
+
+Suzlon Strengths
+
+9
+
+Detailed Financials
+
+Technology
+
+
+Enhanced Government Focus
+
+High Priority for
+Renewables and Wind
+
+Atmanirbhar Bharat
+
+Make in India
+
+10
+
+
+Renewables driven by Wind & Solar have begun to outstrip
+Thermal power installations
+Renewables (Wind and Solar) is already 2nd largest source of power
+46.32,
+12.1%
+
+As on 30th June 21
+
+6.78,
+1.8%
+
+All Nos. in
+GW
+
+Thermal
+96.95,
+25.2%
+
+234.05
+60.9%
+
+Renewable
+Hydro
+Nuclear
+
+In last 2 years, Renewables installation is > than Thermal sources
+Thermal
+
+Renewables (GW)
+16.79 GW
+
+8.45 GW
+
+234.72
+
+77.64
+
+Source: CEA,
+MNRE
+
+FY21
+
+FY19
+
+FY21
+
+• Renewables power sources ensure Power Security
+• Government has strong commitment towards pushing growth
+of Renewables
+• Renewables have also achieved grid parity and not totally
+dependent on favourable policies for competing with
+conventional power tariffs
+Parameter
+
+Conventional
+
+Solar
+
+Wind
+
+60-70%
+
+~18-24%
+
+~38-42%
+
+Equipment
+
+Domestic / Imported
+
+Largely
+Imported
+
+“Made in India”
+
+Fuel
+
+Domestic / Imported
+
+No Fuel Cost
+
+No Fuel Cost
+
+Variable
+
+Constant
+for 25 years
+
+Constant
+for 25 years
+
+PLF
+
+94.43
+
+226.27
+
+FY19
+
+Renewables helping the country to be ATMANIRBHAR in
+power supply
+
+Tariff
+Stability
+
+Renewable Energy steadily becoming dominant in Power basket
+Opportunities : Future
+Drivers for Renewable
+Industry growth in India
+
+11
+
+RTC and Hybrid projects are next big thing in which Wind is an essential part – GOI has
+increased minimum share of any component in Hybrid projects to 33% from existing 25%
+
+
+Key Industry Updates
+
+Policy updates
+
+•
+
+National Electricity Policy revision draft under process
+
+•
+
+Gujarat Wind Power Policy 2016 extended till 31st March 2022
+
+•
+
+MNRE issued OM mentioning that COVID-19 extension to be given for all
+projects scheduled after 1st Apr 2021 due to second wave. Period of
+Disruption 1st Apr’21 to 15th Jun’21 (both days inclusive).
+
+•
+
+ISTS Charges Waiver extended till 30th June, 2025
+
+•
+
+MoP has invited suggestions on the discussion paper for redesigning
+Renewable Energy certificates mechanism.
+
+•
+
+MoP issued Electricity- Late Payment Surcharge Rules, 2021.
+
+•
+
+APTEL judgement on curtailment of RE power(
+
+S.N.
+
+New Wind/Hybrid
+bids announced
+
+12
+
+Agency
+
+Capacity
+MW
+
+Bid Subm.
+Date/ time
+
+Additional Information
+
+1
+
+SECI XI
+
+1,200
+
+06/07/2021
+
+Reverse auction yet to happen
+
+2
+
+SECI Hybrid IV
+
+1,200
+
+16/07/2021
+
+Reverse auction yet to happen
+
+3
+
+SECI RTC-II
+(RE+ non-RE
+with/without ESS)
+
+2,500
+
+12/08/2021
+
+Total
+
+4,900
+
+

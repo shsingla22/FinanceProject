@@ -1,0 +1,1938 @@
+July 15, 2024
+To
+BSE Limited
+Phiroze Jeejeebhoy Towers, 25th Floor,
+Dalal Street, Mumbai – 400 001
+Scrip Code: 524558
+
+The National Stock Exchange of India Ltd
+Exchange Plaza,
+Bandra Kurla Complex
+Bandra (E), Mumbai – 400 001
+Scrip Code: NEULANDLAB; Series: EQ
+
+Dear Sir/Madam,
+Sub:
+
+Regulation 34(1)(b) of SEBI LODR – Additions / Changes to the Integrated Annual
+Report for FY 2023-24
+
+Ref:
+
+Our letter dated July 5, 2024, attaching the Integrated Annual Report of the
+Company for FY 2023-24
+
+We refer to the above and would like to inform you that the additional indicators as per
+Business Responsibility and Sustainability Report (BRSR) Core framework were inadvertently
+omitted in the Integrated Annual Report for FY 2023-24 sent to the shareholders and
+submitted to the stock exchanges on July 5, 2024.
+In this regard, please note the following additions / changes made in the Integrated Annual
+Report for FY 2023-24:
+1. Additional indicators as per BRSR framework have been included in the Integrated Annual
+Report for FY 2023-24 as below:
+Sections / Principles
+Section A
+General Disclosures
+Section C
+Principle 1
+Principle 3
+Principle 5
+Principle 6
+
+Principle 8
+
+Additional disclosures /
+Essential Indicators Nos.
+
+Page No.
+
+Disclosure No. 14 & 15
+
+143
+
+Indicators No. 8 & 9
+Indicator No. 1C
+Indicator No. 3B
+Indicator No. 7
+Indicator No.1
+Indicator No.3 & 4
+Indicator No.7
+Indicator No.9
+Indicator No.5
+
+154
+158
+166
+167
+168
+169
+170
+171
+176
+
+2. Page Nos. 332-333: The page numbers referenced in the GRI Index have also been
+updated in accordance with the above additions.
+
+
+Accordingly, we are enclosing herewith the updated Integrated Annual Report of the
+Company for FY 2023-24 after incorporation of the above additions / changes and the same
+is
+also
+available
+on
+the
+website
+of
+the
+Company
+at
+https://www.neulandlabs.com/sites/neulandlabs/files/neuland-labs/Investors/financialsand-reports/integrated-annual-report-2023-24.pdf. We have also sent an email with the
+additions / changes made, along with the link for accessing the updated Integrated Annual
+Report for FY 2023-24, to the shareholders of the Company.
+We sincerely regret the inconvenience caused.
+This is for your information and records.
+Thanking you
+Yours Sincerely,
+For Neuland Laboratories Limited
+Digitally signed by SARADA
+SARADA
+BHAMIDIPATI
+Date: 2024.07.15 16:16:41 +05'30'
+BHAMIDIPATI
+Sarada Bhamidipati
+Company Secretary
+Encl: As above
+
+
+Empowering
+
+Progress,
+Enriching
+
+4 Decades of Enduring Value.
+FORTIETH ANNUAL REPORT 2023-24
+
+
+Contents
+
+About the Report
+
+01-116
+
+117-224
+
+Corporate overview
+
+Statutory reports
+
+01
+
+About the Report
+
+117
+
+Management Discussion and Analysis
+
+02
+
+Empowering Progress,
+Enriching Lives.
+
+134
+
+Directors’ Report
+
+06
+
+142
+
+Business Responsibility and Sustainability Reporting
+
+Who We Are
+
+08
+
+185
+
+Report on Corporate Governance
+
+Our Journey So Far
+
+10
+
+Executive Chairman’s Message
+
+12
+
+In Conversation with Sucheth Davuluri,
+Vice-Chairman and CEO
+
+We are presenting our first Integrated Annual Report for FY24, in accordance with the International Integrated Reporting
+Framework, now part of the IFRS Foundation. This report has been published to communicate to our stakeholders
+Neuland’s ability to create value in the short, medium and long-term. With this report, we want to provide our readers
+with a holistic understanding of the quantitative and qualitative dimensions of our business. We also present our culture,
+strategy and performance in creating and delivering long-term value to our stakeholders as a responsible entity. This report
+also maps our annual environment, social, and governance (ESG) commitments, efforts and performance and aligns with
+international benchmarks. Specific references can be found in our ESG data table.
+
+Reporting Cycle
+01st April 2023 to 31st March 2024
+
+Reporting Guidelines and
+Framework
+
+16
+
+Message from Vice-Chairman and MD
+
+18
+
+Board Profile
+
+225-333
+
+20
+
+Global Presence
+
+Financial Reports
+
+24
+
+Our Business
+
+28
+
+Strategic Priorities
+
+225
+
+Standalone Financial Statements
+
+30
+
+Stakeholder Engagement
+
+279
+
+Consolidated Financial Statements
+
+34
+
+Materiality Assessment
+
+329
+
+Independent Assurance Statement
+
+38
+
+Governance, Risk and Compliance
+
+332
+
+GRI Content Index
+
+46
+
+Value Creation Model
+
+48
+
+Customer Centricity
+
+50
+
+ESG Strategy
+
+52
+
+Financial Capital
+
+58
+
+Manufactured Capital
+
+67
+
+Building a Reliable and
+Sustainable Supply Chain
+
+72
+
+Intellectual Capital
+
+78
+
+Human Capital
+
+96
+
+Social and Relationship Capital
+
+104
+
+Natural Capital
+
+116
+
+Corporate Information
+
+Our integrated reporting process is
+guided by the principles and content
+elements of the IFRS Foundation. To
+maintain transparency and credibility,
+we have adhered to external standards,
+including the Global Reporting Initiative
+(GRI). This report is also aligned with
+the UNGC and the United Nations
+Sustainable Development Goals. The
+information in the report is structured
+around our priorities and the major topics
+that our stakeholders have highlighted.
+The financial and statutory information
+contained in this report is in
+compliance with the requirements
+of the Companies Act, 2013, Indian
+Accounting Standards, Secretarial
+Standards, the Securities and Exchange
+Board of India (Listing Obligations and
+Disclosure Requirements) Regulations,
+2015, as amended and other applicable
+laws and regulations.
+
+To know more about the company,
+log on to www.neulandlabs.com
+
+Scan the QR code to
+know more about us
+
+The report highlights our Company’s
+performance across six capitals. The
+data points cover operations globally,
+unless specified otherwise. It highlights
+the environmental, economic and social
+commitments, efforts and performance
+of the Company during FY24. The
+difference between standalone and
+consolidated financials is negligible;
+therefore, all information in this report is
+presented on a standalone basis, except
+wherever it is specifically mentioned.
+
+Responsibility Statement
+
+Stakeholder Feedback
+
+The data and disclosures in the
+Report are internally reviewed
+by the management to ensure
+completeness and relevance. The
+financial information has been
+audited by M/s. M S K A & Associates,
+while M/s. P.S. Rao & Associates,
+practicing Company Secretaries, have
+reviewed compliance with various
+laws, regulations and procedures,
+in addition to regular internal audits
+conducted by Ernst & Young. TUV
+India Private Ltd has provided
+Limited assurance for certain
+statutory and non financial data
+covered in this Integrated Report,
+including metrics and information
+associated with the Global Reporting
+Initiative (GRI) framework and
+related ESG information.
+
+Stakeholder insights and perspectives
+are essential to successful
+implementation of our policies and
+priorities. We value our shareholder
+and stakeholder engagement
+efforts and consider them an
+integral part of our commitment to
+sustainable performance.
+
+Our Capitals
+
+Financial
+Capital
+
+Manufactured
+Capital
+
+Intellectual
+Capital
+
+Human
+Capital
+
+Social and
+Relationship Capital
+
+Natural
+Capital
+
+To share any concerns or
+suggestions, reach us at:
+ir@neulandlabs.com
+
+Forward-looking Statements
+Certain statements in the Report
+are forward-looking. These include
+statements other than historical facts,
+including those on financial position,
+business strategy, management plans
+and objectives for future operations.
+Such statements include words such
+as ‘believes’, ‘expects’, ‘may’, ‘will’,
+‘plans’, ‘outlook’ etc. regarding future
+operational/ financial performance.
+These are based on reasonable
+assumptions/ data/ that may be
+incorrect/imprecise and, not intended
+to be a guarantee of future. Actual
+results could differ materially due to
+various factors. We neither assume
+any obligation nor intend to update/
+revise any forward-looking statements,
+as a result of new information/ future
+events or otherwise.
+
+
+Empowering
+
+Progress,
+
+Enriching
+
+4 Decades of Enduring Value.
+We continue to progress at a steady pace with
+the objective of creating enduring value. We are
+enhancing our capabilities, empowering our talent
+pool and building execution agility while embedding
+sustainability into our business and operations. We
+believe that this will help us better capitalise on
+emerging opportunities and provide us with greater
+scale and profitability over the long-term.
+Over the past decade, our
+business model has undergone a
+transition from being dependent
+on large volume Active
+Pharmaceutical Ingredients (APIs),
+to an optimal mix of Specialty
+APIs and Custom Manufacturing
+Solutions(CMS) business.
+More recently, commercialisation
+of our CMS molecules, enabled
+by ongoing improvements in R&D,
+project management, operations
+
+and business development have
+helped us gain momentum.
+Going forward, building a
+differentiated portfolio and nurturing
+enduring partnerships with all our
+clients will remain a key priority.
+As we continue to progress and
+amplify value creation for our
+stakeholders, we remain committed
+to supporting our customers
+in advancing healthcare and
+improving patient outcomes.
+
+
+#CelebratingTheNeu
+Neuland marked its 40th year
+anniversary by launching a
+new corporate identity. This
+new identity is more than a
+logo and colour change, it is a
+dynamic visual that embodies
+our organisation’s shared
+values, acknowledging our
+history while alluding to the
+promising future ahead. Built
+upon the key themes of agility,
+ethical practices, partnerships,
+and sustainable growth, it
+embodies Neuland’s unwavering
+commitment to innovation,
+integrity, collaboration, and
+progress.
+
+A brand for a
+
+HEALTHIER
+brighter future!
+
+Over the last four decades, we have
+strengthened our foundation with a
+dedication to advancing healthcare
+solutions. The brand refresh journey
+culminates in the evolution of an
+exercise demonstrating Neuland’s
+relentless pursuit of progress while
+remaining rooted in its heritage. The
+brand logo showcases the strength
+of an organisation which has stood
+the test of time and moved ahead
+with an emphasis on ensuring
+reliability, fostering innovation, building
+expertise and designing a sustainable
+growth trajectory.
+To celebrate our consistent focus on
+sustainability and growth, we have
+incorporated a new colour palette for
+our brand logo. Additionally, the restyled
+brand icon and logo depict our rich
+heritage and an unwavering commitment
+to Agility, Ethics, Partnerships and
+
+Growth. It not only reiterates our future
+focus but also reflects our intention
+to uphold the organisational culture,
+an ethos that drives our desire to
+make a difference in people’s lives
+and make innovative medicines more
+widely available and accessible
+for our customers.
+Our new brand identity also
+demonstrates our commitment to fulfil
+our obligations as an environmentally
+responsible and socially conscious
+entity – to pursue our objective of
+sustainable growth. As we move
+forward with a dynamic new identity,
+our new brand identity shapes our
+transition from being a trusted supplier
+to a trusted partner for our stakeholders
+including customers, healthcare
+professionals, research institutions and
+other industry leaders.
+
+
+06
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+07
+
+Who We Are
+
+Transforming to
+amplify value
+
+WE HAVE
+ESTABLISHED
+OURSELVES
+as a prominent market player
+serving the world’s reputed
+pharma and biotech companies.
+We provide innovative chemistry
+solutions that meet stringent
+regulatory requirements and
+support the development of lifesaving medications.
+Incorporated in 1984, Neuland has garnered a
+reputation as a trusted partner in manufacturing of
+generic APIs, complex intermediates, and custom
+manufacturing solutions (CDMO services). Neuland
+is widely recognised as a one-stop solution for
+chemistry requirements of the pharmaceutical sector.
+The primary business verticals of the Company
+are Generic Drug Substances (GDS) and Custom
+Manufacturing Solutions (CMS).
+For a more comprehensive understanding of our
+business operations, please refer to Our Business
+section on Page 24 and Management Discussion and
+Analysis Section on Page 117
+
+NEULAND LABORATORIES LIMITED
+
+Our core competency lies in the
+application of strong process
+chemistry for manufacturing in a
+regulatory compliant environment,
+which is supported by a strong,
+well-qualified team of more
+than 1,600 employees. Over
+several years, we have been
+investing in growth and longterm sustainability initiatives
+through our strategic priorities
+to shape a stronger future. We
+are sharpening our focus on
+catalysing our R&D program,
+expanding our CMS business
+market presence, ramping up
+agility in our manufacturing
+and investing in associated
+capabilities. We believe that this
+will amplify value creation for our
+stakeholders and support towards
+advancing healthcare needs.
+Our new brand identity embodies
+our unwavering commitment to
+innovation, integrity, collaboration,
+and progress while reinforcing
+our promise to agility, ethical
+practices, partnerships, and
+sustainable growth.
+
+Annual Report 2023-24
+
+
+08
+
+CORPORATE OVERVIEW
+
+Our Journey So Far
+
+Our Journey So Far
+
+STATUTORY REPORTS
+
+09
+
+FINANCIAL STATEMENTS
+
+Since 2007
+
+Incorporated in
+
+1984
+First
+
+Listed First
+in 1994
+
+US FDA Audit in 1997
+
+Set up
+the R&D centre in 2008
+
+API sale of
+Salbutamol Sulphate /
+Albuterol Sulphate in 1986
+
+Patents filed
+
+300+
+
+First
+
+API processes
+
+overseas office set
+up in Japan in 2007
+
+Then
+Now
+
+200+
+970+
+
+DMFs filed worldwide
+
+Strategic
+Alignment of business (Niche
+APIs and CMS) in 2013
+
+Specialty APIs and
+CMS contribute to
+
+70%+
+of business
+
+78%
+
+Revenue from
+Exports in FY24
+
+Acquisition
+
+Advanced Intermediates and API facility in 2018
+
+40+
+
+100+
+
+APIs in the portfolio
+
+Years of excellence
+
+J 8,000+
+Crores
+
+Market Capitalisation
+as on March 31, 2024
+
+3
+Customers across
+
+80+
+
+Manufacturing units
+in Telangana, with a
+total reactor volume
+capacity of 941 KL
+
+Countries
+
+NEULAND LABORATORIES LIMITED
+
+Annual Report 2023-24
+
+
+10
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+11
+
+FINANCIAL STATEMENTS
+
+Executive Chairman’s Message
+
+Our Company remains
+committed to enhancing
+value for our shareholders.
+This year, our Company has
+announced the highest ever
+total payout of dividends in
+the last three decades.
+
+Dr. Davuluri Rama Mohan Rao
+Executive Chairman
+
+Dear Shareholders,
+As I reflect on Neuland’s journey it
+leads me to reiterate a few things
+which many of you may be aware
+of, but it is important to state them
+again. From the very beginning my
+purpose has been to build a quality
+conscious pharmaceutical company
+high on integrity. At that time, the
+task seemed herculean as a lot of the
+basic expectations were not met by
+the industrial environment in India.
+My educational background and
+experience in the industry helped me
+envision such a company. Employee
+safety and well-being were embedded
+into the organisational DNA even as
+we began operations. While Neuland
+has always been conscious of the
+NEULAND LABORATORIES LIMITED
+
+environment, I was able to contribute
+significantly from the 90s to ensure
+the Patancheru area was ecologically
+safe. Even as I think there is still some
+way to before my initial vision is fully
+realised, I am grateful for the journey
+and those who have been part of
+it as we have completed 40 years
+as an organisation.
+I am mindful that a few companies get
+to cross this milestone and that this
+is a result of contribution from all our
+key stakeholders. I particularly want to
+thank the government authorities and
+the banks that played an instrumental
+role during the initial years of
+
+Neuland’s journey when capital was
+limited, and we had very few partners.
+Even as FY24 is a landmark year in
+terms of performance, I see it as the
+result of the journey that we have
+taken over the last 40 years. Reaching
+where we are today meant that we
+went through certain failures, which
+were the basis for learning and the
+building of a stronger Company.
+While we had a certain direction in
+mind, the execution in terms of how
+things fell into place took longer
+than we anticipated due to reasons
+both internal and external. Internally,
+we have realised the need to build
+
+robust capabilities in R&D, Quality
+and Manufacturing, even as we
+prioritised Project Management as
+a function to ensure agile delivery.
+Having said that, the strategy that
+we have been pursuing over the last
+fifteen years has enabled us to move
+away from low-margin products and
+consequently reduce debt. We have
+been able to develop a portfolio
+of complex specialty APIs like
+Paliperidone Palmitate, Salmeterol,
+Apixaban while working with
+innovators on novel therapies.
+Despite having seen this
+transformation in terms of the
+business, we recognise the need for
+multifaceted development. While the
+strategic priorities have provided
+the structure for our actions over
+the last three years, sustainability is
+now increasingly becoming integral
+to our strategy and operations.
+Over the last few years, we have
+consciously and formally worked on
+several sustainability initiatives and
+have offered to get rated by reputed
+agencies such as S&P Global and
+EcoVadis. We have been writing about
+them regularly in our annual and our
+sustainability reports. This Integrated
+Report is one major milestone in this
+regard as it presents our readers with
+an improved understanding of how
+our organisation’s ability to create,
+preserve or loose value are linked
+to other stakeholders, society and
+natural environment.
+You would have seen me emphasise
+the importance of our people and
+the need to continuously develop the
+organisation so that we can sustain
+growth ambitions. The leadership
+team has dedicated significant time
+in the past year to advance our
+people initiatives. We have had senior
+members of the team embark on
+individual development plans so that
+they are prepared to take on even
+more responsibilities and we can build
+a more robust leadership pipeline.
+At the other end of the spectrum,
+
+with evolving best practices, both
+locally and globally.
+
+We have embarked on
+a structured induction
+process for hires across
+all the levels, along with
+relevant learning calendars
+throughout the year. We
+place a strong emphasis
+on people as we will
+need to have a strong
+organisation for the growth
+journey that we envisage.
+
+we are continuing to focus on the
+management trainee program and in
+the previous year, we have embarked
+on a structured induction process for
+hires across all the levels, along with
+relevant learning calendars throughout
+the year. We place a strong emphasis
+on people as we will need to have a
+strong organisation for the growth
+journey that we envisage.
+As stated earlier, Neuland is
+committed to upholding the highest
+standards of governance and ethics.
+We prioritise compliance with
+applicable laws and regulations,
+recognising the importance of strong
+institutional governance and risk
+frameworks in protecting the interests
+of our stakeholders. Since becoming
+a public limited entity 30 years ago,
+our Board has consistently maintained
+a balanced composition of skills,
+capabilities, and diversity to fulfil its
+responsibilities. We are continually
+assessing and enhancing our
+governance structures to ensure they
+encompass robust controls, enable
+effective decision-making, and align
+
+Looking ahead, I firmly believe that
+Neuland is well positioned not just for
+significant growth but also for being
+recognised as a leading sustainable
+service provider in the pharmaceutical
+space. Our strategic priorities are
+aligning us more closely with our
+customers and driving Neuland’s
+transformation as a stronger and more
+agile entity. Customer centricity has
+been at the core of Neuland’s intent,
+and we continue to make every effort to
+serve customers in a more responsible
+way. Our ongoing investments, robust
+product pipeline and strong reputation
+in the pharmaceutical sector further
+underpin our ability to deliver long-term
+value. We are continuously working on
+our plans for the medium- to longterm, which will entail significant
+decisions with respect to enhancing
+capabilities and capacities. As we
+complete 40 years, I look forward to
+a new decade where Neuland plays
+an increasingly crucial role in enabling
+a healthier world.
+Our Company remains committed to
+enhancing value for our shareholders.
+This year, our Company has announced
+the highest ever total payout of
+dividends in the last three decades.
+Once again, I want to express my heartfelt
+gratitude to our esteemed customers,
+bankers, vendors, the regulatory
+authorities, other partners, and my
+fellow board members. I also express my
+deepest appreciation to our employees
+for their hard work and dedication. At
+Neuland, we remain steadfast in our
+commitment to collaborating with all
+our stakeholders to produce highquality pharmaceuticals and enabling
+a healthier world.
+
+Warm Regards,
+Dr. Davuluri Rama Mohan Rao
+Executive Chairman
+Annual Report 2023-24
+
+
+12
+
+CORPORATE OVERVIEW
+
+FINANCIAL STATEMENTS
+
+13
+
+have continued to demonstrate our
+commitment to strong governance
+and sustainability as will be evident
+throughout this report which is our
+first Integrated Report.
+In my annual communications,
+I also aim to address the key
+questions frequently raised by our
+stakeholders. These communications
+are driven by our commitment to
+transparency and providing valuable
+insights that empower stakeholders
+to make informed decisions
+about our Company.
+
+transfer front even as the project
+management capabilities and systems
+have been bolstered.
+
+STATUTORY REPORTS
+
+In Conversation with Sucheth Davuluri,
+Vice-Chairman and CEO
+
+Our steadfast dedication to
+operational efficiency and cost
+optimisation remains unwavering,
+serving as a cornerstone for
+the continual advancement
+of our organisation.
+
+Sucheth Davuluri
+Vice-Chairman and CEO
+
+The financial year 2023-24 has
+seen us build on the momentum
+of the previous year to cross more
+milestones in line with our long-term
+strategy. The performance this year
+is a result of the direction that we set
+for ourselves a long while ago. For
+over fifteen years, focus on molecules
+where Neuland’s presence makes a
+difference to customers has been the
+guiding principle for the GDS business
+and our Portfolio Management team.
+The CMS business had its origins from
+the time we had helped an innovator
+file a NDA for a small ophthalmic
+molecule around 18 years ago. We had
+been striving to build an organisation
+
+NEULAND LABORATORIES LIMITED
+
+which would be the leading partner
+of choice for the pharmaceutical
+industry’s API needs and had a clearly
+articulated Strategy focussed on the
+CMS and Specialty GDS businesses.
+The central idea has always been to
+improve the overall quality of business
+through quality conscious customers,
+products which are technologically
+differentiated, advanced markets
+with more barriers to entry, efficient
+processes, better asset utilisation
+and agility to cope with market forces
+and the changing demands of the
+customer. We have been able to
+achieve more with less.
+
+The results we see today are a result
+of our steadfast commitment to that
+strategy even as we had to make
+some difficult decisions over time to
+sacrifice short term revenue growth
+for long term business viability.
+The total income for FY24 was H 1,571.1
+crores as against H 1200.9 crores in
+FY23, an increase of 30.8%. This is on
+the back of FY23 where we recorded
+growth of 26%. The performance has
+been driven by high growth in the
+CMS business and steady growth
+of the Specialty GDS business, both
+of which were in line with our plans
+and expectations. The CMS BD team
+has done well by focussing on the
+
+right customers even as our R&D and
+manufacturing teams executed in an
+agile manner. Additionally, the steady
+growth of Specialty GDS driven by
+the GDS Sales team has improved
+the gross margins. Our EBITDA for
+FY24 stood at H 474.5 crores with an
+EBITDA margin of 30.2%, an increase
+of 680 bps over FY23.
+While the overall operating
+environment continues to be
+unpredictable, we have lately
+witnessed stability in terms of input
+costs. We also continue to be mindful
+in managing our operational costs
+resulting in financial resilience. This
+also gives us the ability to grow
+without undue cost additions. Our
+steadfast dedication to operational
+efficiency and cost optimisation
+remains unwavering, serving as
+a cornerstone for the continual
+advancement of our organisation.
+We have been strategically optimising
+operations and resource allocation
+to boost internal cash flow, thereby
+enhancing business resilience in the
+face of potential fluctuations. We
+generated free cash flow for FY24
+of H 116.4 crores. We utilised part of
+this cash surplus to reduce debt by
+H 39.4 crores. Consequently, our net
+debt position stands at H (32.6) crores
+and we are currently rated A+ by
+CRISIL. The finance team along with
+the manufacturing and procurement
+teams have put in commendable
+effort on the inputs impacting working
+capital reducing the cycle from 141
+days in FY23 to 122 days in FY24. We
+continue to invest in upgrading our
+facilities and have invested H 143.7
+crores in capex during this period.
+Furthermore, our ROCE has risen
+to over 33% in FY24. However, we
+expect this number to fluctuate given
+that our investments have a 5-7 year
+time frame for optimum utilisation.
+Our Net Promoter Score (NPS)
+improved from 37 in FY23 to 44 in
+FY24. The areas for improvement
+highlighted by are customers are
+significant inputs for our plans. We
+
+Q
+
+What were the tweaks in
+strategy which brought about
+the performance in FY24?
+We need to keep in mind that the
+strategy we had in place was one with
+a long horison given that Neuland is
+in the B2B space in one of the most
+regulated industries. We also had a
+few setbacks in terms of certain CMS
+projects falling at the FDA approval
+hurdle, products taking longer to
+scale, and our own operational
+failures which we have talked about
+in the past. Based on the lessons
+learnt, we have done a few things
+differently over the years.
+For example, for the past few
+years we have had a strong focus
+on segmental revenue within the
+businesses meaning that we were not
+just satisfied with the overall numbers
+but were actively monitoring not just
+the revenue from new projects but
+also the number of new CMS projects.
+We have looked to steadily add to
+the projects base even as we looked
+to deliver well the projects that we
+had in hand. Another key element
+which has been strengthened is the
+budgeting process itself where we
+have been increasing the emphasis on
+inputs rather than outcomes. On the
+projects front, we have strengthened
+our technical capabilities especially
+on the process engineering/ tech
+
+On the manufacturing side, we have
+worked to create agile capacities
+which has been particularly aided
+by the availability of Unit-3 capacity
+where we actively took a call not to
+fill the capacity with sub-optimal
+Prime products for Less Regulated
+Markets. Our manufacturing team
+continuously simulates the need
+for capacity based on the business
+visibility as well as strategic business
+plan which means that we are unlikely
+to face issues of the past where
+there were mismatches in terms of
+demand and capacity.
+
+On the manufacturing
+side, we have worked to
+create agile capacities
+which has been particularly
+aided by the availability of
+Unit-3 capacity where we
+actively took a call not to
+fill the capacity with suboptimal Prime products for
+Less Regulated Markets.
+Our manufacturing team
+continuously simulates the
+need for capacity based on
+the business visibility as
+well as strategic business
+plan which means that we
+are unlikely to face issues
+of the past where there
+were mismatches in terms
+of demand and capacity.
+
+Annual Report 2023-24
+
+
+14
+
+We have had particular focus on
+costs especially from a product
+sustainability perspective which has
+enabled us to improve gross margins
+even as there is environmental benefit
+too. All of this has been underpinned
+by the focus on improving the quality
+of the team we have in place both
+through people development and
+talent acquisition.
+So, while the strategy hasn’t really
+changed, we have worked on a few
+substantial elements operationally
+which have helped us improve
+on execution which is reflected
+in the performance.
+
+Q
+What are some of the areas
+where you feel that there is
+scope for improvement?
+Even as we have seen successes in the
+past, we can do much better on the R&D
+front especially when it comes to the
+GDS business. While the development
+process is complex, long and elaborate
+taking into consideration our focus on
+Specialty molecules, there are multiple
+opportunities for improvements from
+the lab to the plant. This is going to take
+collaboration across functions, and we
+have our leadership team actively taking
+steps to move us to where want to be.
+Similarly, we can do more with less
+if we can better collaborate with the
+surrounding ecosystem of suppliers,
+other API/Intermediate companies,
+academia, ancillary service providers.
+Again, this is an area where we
+have our leadership team actively
+identifying way in which we can
+institutionalise this competency.
+We have significant room for
+transformation when it comes to
+digitisation in line with our strategic
+priorities, and we are making significant
+investments on that front too.
+
+NEULAND LABORATORIES LIMITED
+
+CORPORATE OVERVIEW
+
+We have had particular
+focus on costs especially
+from a product
+sustainability perspective
+which has enabled
+us to improve gross
+margins even as there
+is environmental benefit
+too. All of this has been
+underpinned by the focus
+on improving the quality
+of the team we have
+in place both through
+people development and
+talent acquisition.
+
+Q
+
+What are the other areas
+of focus from a strategic
+perspective?
+As we work on strategy and look at the
+markets one of the things which stood
+out to us is that there is opportunity
+for us to cover the market more
+deeply especially when to comes to
+the Innovator space in North America.
+There are similarly certain pockets
+of opportunity which can be better
+targeted on the GDS front too.
+Our R&D team will be working towards
+deepening competencies as well as
+embedding new capabilities which will
+both broaden the opportunities available
+to us even as the technologies will make
+us more sustainable. Based on our longterm plan we will actively monitor the
+situation with respect to manufacturing
+capacity and take decisions based on
+the opportunities arising both a demand
+and supply perspective.
+
+As we have emphasised in the past,
+our people continue to be a key
+area of focus and the leadership
+team is spending significant time
+on making sure we have the right
+structure and people to deliver our
+long-term objectives. In FY24, we
+have had around 40 key people
+embark on individually tailored
+development plans to ensure
+they are ready to take on greater
+responsibilities moving forward.
+
+Q
+What are the key risks on top of
+your mind and how is Neuland’s
+geared to deal with the risks?
+Given the nature of the pharmaceutical
+API industry, safety and quality remain
+our top priorities – and I am always
+paranoid about them. Neuland has
+been performing well so far on both
+aspects. Data rigour in Safety, helps
+us actively address the likelihood of
+accidents ahead of time. The British
+Safety Council inspected Unit-3
+and give it a 4-star rating. We are
+constantly strengthening our Quality
+Management systems to ensure we are
+up to the mark in every aspect.
+Our teams in business, operations, and
+supply chain have shown resilience,
+effectively monitoring and responding
+to evolving situations.
+Through our ERM portal, we monitor all
+key risks, adding new ones, updating
+ratings, and revising mitigation strategies,
+supported by Metrics/KRIs. Risk owners
+take accountability for their risks and
+mitigations. The Leadership Council has
+access to the portal and meet periodically
+to provide direction to the program. This
+year, we began our formal BCMS journey,
+aligning with the ISO 22301 framework,
+aiming for accreditation by the first half
+of FY26. We deeply value the role played
+by our Risk and Sustainability Committee
+(board sub-committee) in influencing
+our program rigour and in seeking
+that risk management understanding
+is well grounded.
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+Q
+
+Could your briefly highlight the
+ESG initiatives of the Company
+for a sustainable way forward
+for Neuland?
+During FY24, we formalised our
+ESG goals, marking a significant
+milestone in our sustainability journey.
+We deliberated and adopted shortterm, medium-term, and long-term
+goals in alignment with our key ESG
+priorities. Some of these goals are
+also presented in our Integrated
+Report this year. Additionally, we
+committed to the Science Based
+Targets initiative (SBTi) framework,
+pledging to achieve net-zero emissions
+and align our targets with scientific
+guidelines. As we seek validation for
+these goals from SBTi in FY25, we
+may need to adjust some to ensure
+they are tight but achievable. These
+goals demonstrate our commitment to
+sustainability and responsible business
+practices, contributing positively to the
+environment and society.
+Since FY23, we have adopted the
+S&P (DJSI) Global ESG framework,
+which provides a consistent and
+globally recognised standard for our
+ESG initiatives. This framework has
+served as a barometer to assess our
+ESG performance. We are pleased
+to report an improvement from our
+baseline score of 48 in FY23 to 64 in
+FY24, ranking us among the top 5% of
+companies in our sector and placing us
+in the S&P yearbook.
+From a societal perspective, through
+our CSR outreach programs we
+actively engage in healthcare, women’s
+empowerment, rural development,
+education, and skill enhancement
+through our social impact projects.
+We are committed to upholding high
+standards of corporate governance,
+transparency, accountability, and
+ethical conduct across our operations.
+As we invest more in ESG as a
+pivotal driver of long-term value
+creation, we recognise the need to
+
+We are pleased to report
+an improvement from
+our baseline score of 48
+in FY23 to 64 in FY24,
+ranking us among the
+top 5% of companies in
+our sector and placing us
+in the S&P yearbook.
+
+overcome several internal and external
+challenges. Embedding ESG into our
+business and operations will involve
+outreach and collaboration with
+multiple internal and external company
+stakeholders. Being part of a highly
+regulated industry, our capacity for
+swift and significant changes is limited.
+Beyond our commitment to significant
+capital investments, governmental
+policies and incentives should play a
+catalytic role in transitions, such as
+adopting renewable sources.
+
+Q
+What is going to be key to
+Neuland’s performance in FY25
+and beyond?
+As we have indicated in our investor
+calls based on the business visibility
+available to us, FY25 is going to be a
+year of consolidation. This is due to
+the nature of our business and the
+lifecycle stage of various products
+in our GDS and CMS portfolios.
+However, FY25 is going to be key
+in terms of setting in place actions
+which will drive our performance over
+the next 5 years. As an organisation
+we are constantly looking at the 7-10
+decisions that will have the biggest
+
+15
+
+impact on the business performance.
+We will have to take steps internally
+on various functional fronts even as
+we step up our BD efforts given the
+opportunity as well as the evolving
+geopolitical situation. We will be
+making investments which will be key
+both for our medium- and long-term
+plans. So even while it may seem that
+momentum has slowed in terms of
+financial metrics in FY25, the internal
+focus on strategic execution is going
+to put in the place the platform for
+sustained long term performance.
+
+We will have to take steps
+internally on various
+functional fronts even as
+we step up our BD efforts
+given the opportunity
+as well as the evolving
+geopolitical situation. We
+will be making investments
+which will be key both
+for our medium- and
+long-term plans. So even
+while it may seem that
+momentum has slowed in
+terms of financial metrics
+in FY25, the internal focus
+on strategic execution is
+going to put in the place
+the platform for sustained
+long term performance.
+
+Annual Report 2023-24
+
+
+16
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+17
+
+FINANCIAL STATEMENTS
+
+Message from Vice-Chairman and MD
+
+Our emphasis on maintaining a
+strong pipeline of new molecules to
+ensure the sustainable growth of the
+GDS segment. We aim to file around
+six to eight US DMFs annually to
+further strengthen our GDS portfolio
+and growth potential.
+
+CMS
+
+We are increasingly trusted
+by innovators to develop
+and manufacture APIs that
+meet their business needs for
+breakthrough products.
+
+Saharsh Davuluri
+Vice-Chairman and Managing Director
+
+Dear Members,
+I am pleased to report that in the
+financial year 2023-24 (FY24),
+Neuland continued its growth
+trajectory, creating enduring value for
+its customers and other stakeholders.
+As you would have seen elsewhere
+in this report Neuland celebrates
+its 40th anniversary, a milestone
+that not only reflects our legacy but
+also our commitment to a future of
+innovation and excellence.
+Our performance reflects the
+effectiveness of various initiatives that
+we have implemented over the past
+several years in line with our strategic
+priorities. We have transitioned from a
+business built on large-volume prime
+
+NEULAND LABORATORIES LIMITED
+
+APIs to a healthy combination of
+CMS, Specialty APIs and Prime APIs.
+This transition has been catalysed by
+the commercialisation of some CMS
+molecules in the last two years as well
+as molecules close to launch. Even
+as our strategy has not undergone
+any significant change, we have
+refined elements of our approach
+across functions like R&D, Project
+management and Manufacturing
+to ensure agile delivery. We are
+increasingly trusted by innovators
+to develop and manufacture APIs
+that meet their business needs for
+breakthrough products. The focused
+approach on quality-conscious
+customers for Specialty APIs gives us
+a chance to explore complex products
+and technologies.
+
+GDS
+In our GDS business, we have done
+well on the Specialty segment even as
+revenues from Prime products were
+flat. Paliperidone, Ezetimibe, Apixaban
+and Dorzolamide have driven growth in
+the Specialty segment, which involves
+complex chemistry and certain level of
+customisation based on the formulation
+delivery mechanism. In the prime
+segment, which comprises mature and
+competitive APIs, our key molecules
+were Mirtazapine and Escitalopram.
+Our strategic priority is to gradually
+strengthen our GDS portfolio that
+caters to quality-conscious customers
+and offers products differentiated
+by technology. This enables us to
+command a premium and offset
+pricing pressure and competition.
+
+During the year, our CMS business
+saw healthy growth, led by both
+commercialised projects as well
+as those, which are close to
+commercialisation. We are witnessing
+growing interest from customers with
+larger pipelines, which reinforces
+Neuland’s reputation as a wellregarded CDMO. During the course
+of the year, we have added projects,
+which will be exciting in the long-term
+as we have some projects progress
+through the clinical life cycle. So even
+as the key commercial molecules
+have patent protection beyond 2030,
+the new projects that we are adding
+will act both as safeguards and aid in
+long-term growth.
+The overall operating environment
+continues to be unpredictable.
+Although we have witnessed stability
+in terms of input costs, we continue to
+be vigilant in optimising our costs and
+driving operating leverage.
+
+Road Ahead
+While the operating environment
+remains volatile, the pharmaceutical
+sector continues to grow across
+regulated and other markets. The
+global pharmaceuticals market size is
+expected to grow from $1,444 billion
+in 2023 to $2,172 billion in 2030 at 6%
+CAGR. In addition, the global market
+for generic drugs is estimated at $477
+billion in 2023 and is projected to reach
+a revised size of $760 billion by 2030,
+growing at 7.1% CAGR.
+In the GDS business we are enhancing
+wallet share from quality-conscious
+
+customers and focusing on markets
+where there is a premium for
+customisation. At the same time, we are
+seeking to grow our pipeline through
+quick commercialisation of pipeline
+molecules through the identification of
+new leads and conversion. Filing DMFs
+for peptides and investment in new
+areas are key priorities.
+We are encouraged by the fact that
+CDMOs are strengthening their position
+as indispensable partners and creating
+strategic, integrated partnerships with
+innovators. CDMOs are expanding
+beyond traditional technologies and
+producing advanced therapies, while
+becoming end-to-end service providers.
+With a CAGR of 6.7%, the API CDMO
+market size is poised to grow to $166
+billion in 2030, driven by rising lifestyle
+diseases. In the CMS business, we will
+continue to invest in R&D capabilities
+and manufacturing technologies to
+attract more Request for Proposal
+(RFPs), while improving our conversion
+rate. We will continue to diversify our
+geographic focus and prioritise biotech
+companies. At the same time, we are
+working to strengthen our capabilities
+so that we can leverage the situations,
+which will arise from Big Pharma
+acquiring our customers.
+To strengthen our leadership in key
+molecules, we are implementing
+specific initiatives across various fronts.
+Our efforts include modernising and
+expanding our facilities, strengthening
+our R&D infrastructure and team, while
+providing need-based training to our
+cross-functional teams to deliver complex
+products, which are margin-accretive.
+We are continuously navigating the
+competitive landscape for all types
+of products, building our capabilities
+for both generic and specific
+products. We have created the right
+infrastructure, attracted the best talent,
+and directed them to projects, which
+are contributing to a system built for
+sustainable growth.
+
+Our aim is to leverage
+our brand recall as a
+manufacturer of highquality products to secure
+customer commitments
+before capacity creation,
+which minimises
+risks associated with
+capital investments.
+
+We continue to foster enduring trust
+and partnerships on the strong
+bedrock of transparency and ethical
+values for four decades. Our aim
+is to leverage our brand recall as a
+manufacturer of high-quality products
+to secure customer commitments
+before capacity creation, which
+minimises risks associated with
+capital investments.
+Across both generic APIs and the
+CDMO space, the primary catalyst of
+our success has been our steadfast
+commitment to high quality standards.
+We will continue to empower progress,
+enrich lives, while delivering long-term
+value to all stakeholders.
+Before concluding I must convey
+my heartfelt appreciation to all our
+employees for their dedication and
+efforts, and gratitude to our customers,
+investors, community members and
+other stakeholders for their continued
+trust in our vision and capabilities.
+
+Warm Regards,
+Saharsh Davuluri
+Vice-Chairman and Managing Director
+
+Annual Report 2023-24
+
+
+18
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+19
+
+Board Profile
+
+Dr. Davuluri Rama Mohan Rao (DIN: 00107737), Executive Chairman, holds a Masters’ degree in Science from
+Andhra University, Postgraduate Diploma in Synthetic Drugs and Fine Chemicals Technology from IIT, Kharagpur.
+He has done his doctorate in Organic Chemistry from the University of Notre Dame, USA in 1969. He held
+Research positions at University of Vermont - Burlington, Downstate Medical Centre - New York and Indian
+Institute of Science - Bangalore. He has 9 publications in International Journals. He is a member of Royal Society
+of Chemistry. After several years of academic research, he joined Glaxo India in 1973 and held senior positions
+in R&D, Quality and Manufacturing. He left Glaxo in 1983 and joined an Indian Pharma Company for a brief period
+where he was responsible for a successful USFDA inspection. He promoted Neuland in 1984.
+
+Dr. Davuluri Rama Mohan Rao
+Executive Chairman
+
+Mr. Davuluri Sucheth Rao
+Vice-Chairman and
+Cheif Executive Officer
+
+Mr. Homi Rustam
+Khusrokhan
+Mr. Davuluri Sucheth Rao (DIN: 00108880), Vice-Chairman and Chief Executive Officer of Neuland Laboratories Limited. He
+has been actively involved in managing Neuland since 2002, initially as the Chief Operating Officer and then as the Chief
+Executive Officer. He is equipped with broad-based management skills in new business development, sales and marketing,
+and operations. He has direct P&L responsibility at the board level reinforced by the imperative to adhere to rigorous
+standards of corporate governance, quality, and Environment, Health, and Safety (EHS). Additionally, he is the sponsor for
+Enterprise Risk Management and Environmental, Social, and Governance (ESG) programs and closely monitors the progress.
+Sucheth is a Mechanical Engineering graduate and holds a Masters in Corporate Finance and Operations Management from
+University of Notre Dame, U.S.A. He was Production Group Leader in Cummins Inc., U.S.A. and later went on to become
+a green belt in Six Sigma. At Neuland, Sucheth has been responsible for establishing subsidiaries in the US and Japan,
+increasing sales from regulated markets, strengthening Quality Management Systems, driving Neuland’s strategy towards
+specialty APIs and the CMS Business.
+
+Mr. Davuluri Saharsh Rao (DIN: 02753145) is the Vice Chairman and Managing Director of Neuland Laboratories Limited.
+He joined Neuland in 2007 as Vice President with the responsibility of establishing the Custom Manufacturing Solutions
+business. In his current role, he steers the strategic direction for the Company and oversees R&D, CMS (Custom
+Manufacturing Solutions) Business Development, GDS (Generic Drug Substances) Sales and Information Technology. As
+a Managing Director of the Company, he is responsible for the overall performance of the Organisation and the realisation
+of its business plan. He is also directly responsible for Investor Relations, Cyber security, Marketing, and operations of the
+Company’s subsidiaries in Japan and the US. He is a member of the - YPO - Greater India Chapter.
+
+Mr. Davuluri Saharsh Rao
+Vice-Chairman
+and Managing Director
+
+Dr. Christopher M. Cimarusti
+Non-Executive Director
+
+Independent Director
+
+Mr. Prasad Raghava Menon
+Independent Director
+
+Saharsh is an Electrical Engineering graduate and obtained his Masters’ of Management Information System from
+Weatherhead School of Management, Cleveland, Ohio, USA. He also holds Masters’ of Business Administration from the
+University of North Carolina, USA. He has worked with Sify in various roles in the Sales organisation as well spent a short
+time with a Biotech focussed Venture Capital fund in the US before joining Neuland.
+
+Dr. Christopher M. Cimarusti (DIN: 02872948) is a renowned authority in the pharmaceutical industry with a wealth of
+experience in drug discovery, development, and manufacturing. He has completed his PhD in Organic Chemistry from
+Purdue University, USA and his Post doctoral Research from Columbia University, USA. Dr. Cimarusti has more than
+50 years of experience in the field of drug discovery, development and manufacturing. His scholarly work includes
+more than 40 publications in revered journals, and he holds the distinction of being inventor or co-inventor on over
+60 patents in various research areas, including cardiovascular, steroid, and β-lactam research. Dr. Cimarusti has held
+several executive leadership positions, including Vice President of Process R&D at the Pharmaceutical Research
+Institute and Senior Vice President of Pharmaceutical Development. His tenure at Squibb Corporation and BristolMyers Squibb (BMS) is marked by significant contributions to antibiotic research and organic chemistry, where he
+co-led the antibiotic effort and served as Director of Organic Chemistry for the Squibb Institute for Medical Research.
+In addition to his research and development roles, Dr. Cimarusti also contributes to the broader scientific community
+through his extensive knowledge and experience to guide the company’s strategic direction. He is a non-executive
+director of the Company and also serves as a member of the Scientific Advisory Board.
+
+Dr. Nirmala Murthy (DIN: 00734866), is an Independent Director of our Company. Dr. Murthy is currently the
+founder member and advisor of the Foundation for Research in Health System, a non-government research
+organisation. She has a Masters’ degree in Statistics from Bombay University, India, and a doctorate from
+the Harvard School of Public Health, Boston, USA. She was a faculty of the Indian Institute of Management,
+Ahmedabad, in Public Health Management. She is a specialist in Health Information Systems, monitoring and
+evaluation of Health and Welfare programs. She has designed several management training programs for health
+care providers working at different levels in the public health system. Currently her work involves using ICT
+to improve health outcomes among the rural poor. She has published over 50 research papers in journals and
+books, in the area of her expertise.
+
+Dr. Nirmala Murthy
+Independent Director
+
+NEULAND LABORATORIES LIMITED
+
+Mr. Sugata Sircar
+
+Mr. Homi Khusrokhan (DIN:00005085) is an Independent Director of our Company. He is a Fellow member of the Institute
+of Chartered Accountants of India. He studied at the Sydenham College of Commerce and Economics and obtained the
+degree of B. Com (Honours) from the University of Mumbai and later at the London School of Economics and Political
+Science where he obtained the degree of M.Sc. (Econ.) London. Having worked for over 40 years in the Corporate Sector,
+Mr. Khusrokhan has wide experience and knowledge of modern management techniques and in-depth knowledge and
+expertise of Pharmaceuticals, Agriculture-related businesses, International Businesses and Mergers and Acquisitions.
+Mr. Khusrokhan has earlier been the Managing Director of Glaxo & Burroughs Wellcome in India, Tata Tea Limited and
+Tata Chemicals Limited. He was a special Advisor to the Government appointed Board of Satyam after he retired from
+the Tata Group. He was President of the Organisation of Pharmaceutical Producers of India and Vice President of the
+Bombay Chamber of Commerce and Industry. He has served as an Independent Non-Executive Director on several
+Boards - Hindustan Lever, LIC-Nomura Mutual Fund Trustee Company, Tata-AIG Life, Fulford India, ICICI Bank and Strides
+Pharma Science. He retired from the Tata Group in 2008 but is a Senior Advisor to Tata Capital’s Private Equity Funds. He
+is Chairman of the Employers Federation of India, Western Region, Chairman of the Indian Red Cross Society, Maharashtra
+State and serves on the Board of Governors of The Anglo Scottish Education Society and on the Executive Committee of
+certain Hospitals. He was earlier President of the Bombay Natural History Society and Chairman of United Way, Mumbai.
+
+Mr. Prasad Raghava Menon, (DIN: 00005078) , aged 77 years, is a chemical engineer from the Indian Institute
+of Technology (IIT), Kharagpur, India. Mr. Menon has over 40 years of diverse experience in some of the premier
+multinational and Indian companies in the chemical and power industry. Mr.Menon had a 20-year stint with
+chemical giant ICI, and later became Director- Technical, at Nagarjuna Fertilizers and Chemicals Limited. In the
+year 2000, he took over as the Managing Director of Tata Chemicals and in the year 2006, he stepped outside
+the chemicals field to become the Managing Director of Tata Power, from where he eventually retired in January
+2011. After retiring from his executive role, Mr. Menon continued to serve as a director on various Tata Boards,
+including Tata Chemicals, and as Chairman of Tata Projects, Vistara, Tata Consulting Engineers, Tata Quality
+Management Services, and the Group Sustainability and Safety Council until 2016. He has also served on various
+Boards as Independent Director - Axis Bank, SKF India, Dr. Reddy’s Laboratories, Sanmar Group, Singapore
+Tourism Board, Grantham Research Centre for Climate Change London, The Energy and Resources Institute
+(TERI) and CII-ITC Centre of Excellence for Sustainable Development . He was the Chairman of Wildlife Trust
+of India. Mr.Menon has rich experience across various domains, including chemicals, power, environment and
+biodiversity, risk, sustainability, governance, and corporate social responsibility. Mr. Menon is also a director on
+the Boards of - Data Patterns (India) Limited and Chemplast Sanmar. Mr. Menon is also on the Boards of the
+Centre for Environment Education, and Kaivalyadham Yoga Institute.
+
+Mr. Sugata Sircar, (DIN: 01119161) is an Independent Director of our Company. He is a fellow member of The
+Institute of Chartered Accountants of India and has completed a Global Advanced Management Program at ISB
+Kellogs School, India/US. He has also completed a Business Leaders Program from Harvard Business School.
+Mr. Sircar has over 32 years of experience in energy and automation, chemicals, textiles, tyres, FMCG and city
+gas distribution. He is presently the Executive Director and Group CFO of Azure Power. He has served as Chief
+Financial Officer (CFO) at Schneider Electric India for over 7 years. He has been the Managing Director at Gujarat
+Gas, the largest listed city gas distribution company in India (a subsidiary of BG Group of UK) and prior to that,
+he was Finance Director and CFO at Gujarat Gas. He has also worked with companies like Cabot India, Madura
+Coats, Britannia Industries and Dunlop India in various finance roles. Mr. Sircar is a business advisor, speaker,
+and writer. He is on the Executive Committee of the CFO Board (India's pre-eminent body of financial leaders)
+and is Ex Chairman, CFO Committee, Indo French Chamber of Commerce and Industry.
+
+Independent Director
+
+Ms. Pallavi Joshi Bakhru
+Independent Director
+
+Ms. Pallavi Joshi Bakhru (DIN: 01526618), is an Independent Director of our Company. Ms. Pallavi Bakhru is a Fellow
+Member of the Institute of Chartered Accountants of India and Member of Indian Institute of Corporate Affairs.
+Currently, she is the Head of the Private Client Service offering at Grant Thornton in India. She has over 30 years of
+experience spanning solutions and clients in different sectors. She was the Head of Tax at a large natural resources
+group for five years and assisted with growth strategies. In 2015, Ms.Bakhru was recognised as one of the Top 10
+Women in Tax in India by the International Tax Review. Her specialties include corporate tax, litigation, including
+being a part of a team that ran an international arbitration under Bilateral Investment Treaty (BIT), tax structuring
+and regulatory matters pertaining to FEMA. Over the years, she has simplified the global structure of some large
+groups, institutionalised a royalty payment system, resolved some high-pitched tax litigation and done Advocacy.
+She works closely with Promoters and CXO’s on critical aspects of business, including decisions related to business
+restructuring, choice of senior counsels for representation in key litigation, she has helped in re-organising few
+businesses and take their geographic footprint overseas. Ms.Bakhru has rich experience in the areas of finance,
+taxation, strategy, risk management, sustainability and information technology.
+
+Annual Report 2023-24
+
+
+20
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+21
+
+FINANCIAL STATEMENTS
+
+Global Presence
+
+Accelerating our
+global expansion
+
+35%
+1%
+
+4%
+
+54%
+
+3%
+Revenue by Geography
+
+FY24 (%)
+
+North America		
+
+54
+
+LATAM		
+
+3
+
+Europe		
+
+35
+
+MENA		
+
+1
+
+India		
+
+1
+
+APAC		
+
+2
+
+Japan		
+
+4
+
+NEULAND LABORATORIES LIMITED
+
+1%
+
+2%
+
+Annual Report 2023-24
+
+
+22
+
+CORPORATE OVERVIEW
+
+STATUTORY REPORTS
+
+FINANCIAL STATEMENTS
+
+23
+
+Regulatory Filings across geographies
+
+67
+
+32
+
+DMFs with the USFDA
+
+Fillings with Health Canada
+
+~499
+EUDMF filings across Germany,
+France, Poland and Italy, among others
+
+29
+CEPs received for different products
+
+19
+
+28
+
+Filings with KFDA Korea
+
+Filings with TGA
+
+271
+
+973+
+
+ROW filings, including Turkey,
+Mexico, Brazil and more
+
+Filings till date
+
+Our sustainability affiliations and accreditations
+
+10
+
+17
+
+Japanese DMF filled
+
+China DMF filed
+
+NEULAND LABORATORIES LIMITED
+
+Annual Report 2023-24
+
+

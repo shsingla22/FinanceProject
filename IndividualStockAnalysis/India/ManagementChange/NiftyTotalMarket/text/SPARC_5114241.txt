@@ -1,0 +1,754 @@
+SPARC/Sec/SE/2022-23/067
+National Stock Exchange of India Ltd.,
+Exchange Plaza, 5th Floor,
+Plot No. C/1, G Block,
+Bandra Kurla Complex,
+Bandra (East), Mumbai – 400 051.
+
+November 07, 2022
+BSE Limited,
+Market Operations Dept.
+P. J. Towers,
+Dalal Street,
+Mumbai - 400 001.
+
+Ref: Scrip Code: NSE: SPARC; BSE: 532872
+Dear Sir/ Madam,
+Sub: Outcome of the Board Meeting held today i.e. November 07, 2022
+Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations), we
+hereby intimate that the Board of Directors of the Company at its meeting held today i.e.
+November 07, 2022, inter alia, have considered and approved the Unaudited Financial
+Results of the Company for the quarter and half year ended September 30, 2022.
+Pursuant to Regulation 30 and 33 of the Listing Regulations, we hereby enclose the
+Unaudited Financial Results of the Company, for the quarter and half year ended
+September 30, 2022 along with the Limited Review Report, issued by the Statutory
+Auditors of the Company.
+The meeting of the Board of Directors of the Company commenced at 11:30 hours and
+concluded at 15:05 hours.
+This is for your information and dissemination.
+For Sun Pharma Advanced Research Company Ltd.
+
+DINESH
+POOSRAJ
+LAHOTI
+
+Digitally signed by DINESH POOSRAJ
+LAHOTI
+DN: c=IN, o=PERSONAL, title=3569,
+pseudonym=e06989b3aebf5d3091c44
+6300899af58210fb58fc8685d70833cc0
+8580f0eea2, postalCode=401101,
+st=Maharashtra,
+serialNumber=2dbd91f7a8b4b648333
+501ef1daa3ec5d1c5bd522372efc92b4
+5995ad83eeb86, cn=DINESH POOSRAJ
+LAHOTI
+Date: 2022.11.07 15:10:23 +05'30'
+
+Dinesh Lahoti
+Company Secretary and Compliance Officer
+ICSI Membership No.: A22471
+Encl: As above
+
+
+S R B C & CO LLP
+
+Ground Floor
+Panchshil Tech Park. Yerwada
+(Near Don Bosco School)
+Pune · 411 006. India
+
+Chartered Accountants
+
+Tel : +91 20 6603 6000
+
+Independent Auditor's Review Report on the Quarterly and Year to Date Unaudited Financial Results of
+the Company Pursuant to the Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+Review Report to
+The Board of Directors
+Sun Pharma Advanced Research Company Limited
+
+1.
+
+We have reviewed the accompanying statement of unaudited fina ncial result s of Sun Pharma
+Advanced Research Company Limited (the "Company") for the quarter ended September 30,
+2022 and year to date from April 01, 2022 to September 30, 2022 (the "Statement") attached
+herewith, being submitted by the Company pursuant to the requirements of Regu lation 33 of the
+SEBI (Listing Obligations and Disclosure Requirements) Regu lations, 2015, as amended (the
+" Listing Regulations").
+
+2.
+
+The Compa ny's management is responsible for the preparation of the Statement in accordance
+with the recognit ion and measurement principles laid down in Ind ian Accounting Standard 34,
+(lnd AS 34) " Interim Fi nancial Reporti ng" prescribed under Section 133 of the Companies Act,
+2013 as amended, read with relevant rules issued thereunder and other accounting principles
+generally accepted in India and in compliance with Regulation 33 of the List ing Regulations. The
+Statement has been approved by the Company' s Boa rd of Directors. Our responsibility is to
+express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our re view of the Statement in accordance with the Standard on Review
+Engag ements (SRE) 2410. "Review of Interim Financia l Informatio n Pe rformed by the
+Independent Auditor of the Entity" issued by the Institute of Chartered Accountan t s of Ind ia.
+This standard requ ires that we plan and perform the review to obtain moderate assurance as to
+whether the Statement is free of material misstatement. A revi ew of interim financ ial
+information consists of making inquiries, primarily of persons responsible for financial and
+accounting matters, and applyi ng analytical and other review procedures . A review is
+substantially less in scope than an aud it conducted in accordance with Standards on Auditing
+and consequently does not enable us to obtain assurance that we would become aware of all
+significant matters that might be identified in an audit. Accordingly, we do not express an audit
+opinion.
+
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to
+believe that the accompanying Statement, prepared in accordance with the recognition and
+measurement principles laid down in the aforesaid Indian Accounting Standards ('lnd AS')
+specified under Section 133 of the Companies Act. 20 13 as amended, read with relevant rules
+issued thereunder and other accounting princi ples generally accepted in India, has not disclosed
+the information required to be disclosed in terms of the Listing Regulations. includ ing the
+manner in which it is to be disc losed, or that it contains any material misstatement.
+
+For S R 8 C & CO LLP
+Chartered Accountants
+ICAI Firm reg 'stration number: 324982E/ E300003
+
+per Amit Singh
+Partner
+Membership No .: 408869
+UDIN : 2.'2..4C~"aG~ BCHRLA lOIS~
+Place: Mumbai
+Date: November 07, 2022
+S R B C & CO LLP, a l•m•ted Liatuhty PartnershiP with LLP ldent•rv No. t..AB·.a318
+Read. Office: 22. Camac Street. Black
+Jrd Floor. Kotkata·700016
+
+·a·.
+
+
+Sun Pharma Advanced Research Company Limited
+Rcgd. Onice: l'lot No. 5 & 6/1, Savli, G. I. D. C. Estate, Savi i- Vadodara Highway,
+Manjusar, Vadodara - 391 775. Tel. . +9 1-2667 666800
+CIN : L73 100GJ20061'LC047837. Website : www.sparc.li fe
+
+Statement of Unaudited Financial Results for the Quarter and Half Year Ended Se1)tember 30,2022
+Quarter ended
+Particulars
+
+30.09.2022
+Unaudited
+
+Revenue from operations
+Other income
+Total Income
+Expenses
+Cost or materials consumed
+Employee benefits expense
+Clinical trial expenses I products development expense
+Professional charges
+Finance costs
+Depreciation and amortisation expenses
+Other expenses
+Total expenses
+Loss before tax
+Tax expense
+Loss for the period
+Other comprehensive Income (CCI)
+Items that will not be reclassified to profit or loss (net actuarial gain I (loss) on
+employee defined benefit plan)
+Total comprehensive loss for the period
+Paid-up equity share capital (Face value ~ 1 each)
+Other equity
+Basic and d iluted loss per equity share or~ 1 each
+
+30.06.2022
+Unaudited
+
+~In Lakhs
+Year ended
+
+Half Year ended
+30.09.2021
+Unaudited
+
+30,09.2022
+
+30.09.2021
+Unaudited
+
+Unaudited
+
+31.03.2022
+Audited
+
+3,154
+6
+3,160
+
+2,846
+18
+2,864
+
+2,787
+548
+3,335
+
+6,000
+24
+6,024
+
+4,986
+628
+5,614
+
+13,725
+684
+14,409
+
+558
+2,532
+2,730
+2,375
+286
+1,219
+10,000
+(6,840)
+
+570
+2,505
+3,307
+3,164
+163
+270
+1,120
+11,099
+(8,235)
+
+535
+2,394
+2,562
+2,111
+341
+254
+652
+8,849
+(5,514)
+
+822
+4,946
+5,011
+3,622
+878
+507
+1.479
+17,265
+(11,651)
+
+1,827
+9,678
+10,843
+6,743
+1,333
+1,016
+3,309
+34,749
+(20,340)
+
+-
+
+-
+
+1,128
+5,037
+6,037
+5,539
+449
+570
+2,339
+21,099
+(15,075)
+
+(8,235)
+
+-
+
+-
+
+(6,840)
+
+(5,514)
+
+(15,075)
+
+(11,651)
+
+(20,340)
+
+300
+
+-
+
+43
+
+42
+
+38
+
+85
+
+76
+
+170
+
+(6,797)
+2,719
+
+(8,193)
+2,719
+
+(5,476)
+2,635
+
+(14,990)
+2,719
+
+(11,575)
+2,635
+
+(2.52)
+Not annuallsed
+
+(3.03)
+Not annualised
+
+(2.09)
+Not annualised
+
+(5.54)
+Not annualised
+
+(4.44)
+Not annualised
+
+(20,170)
+2,719
+404
+(7.73)
+
+See accompanying notes to the linancial results
+
+Notes :
+1 The above unaudited financial results have been prepared in accordance with Companies (Indian Accounting Standards) Rules. 2015 (lnd AS) as amended, prescribed under section 133 or
+the Companies Act, 2013, read with relevant rules issued thereunder and as per the Regulation 33 or the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended and have been taken on record by the Board or Directors at its meeting held on November 7, 2022 arter being reviewed by the Audit Committee and have been subjected to a
+limited review by Statutory Auditors or the Company.
+2
+
+The Company has only one reportable business segment namely 'Pharmaceutical Research & Development'.
+
+3
+
+On July 08, 2021,the Company had allotted 6,24,74,082 warrants, each convertible into one equity share, on preferential basis at an issue price of ~178 each, upon receipt of 25% of the
+issue price (i.e. ~44.50 per warrant) as warrant subscription money. Balance 75% of the issue price (i.e. ~133.50 per warrant) is payable within 18 months from the allotment date, at the time
+of exercising the option to apply for fully paid-up equity share of~~ each of the Company, against each warrant held by the warrant holder. As on September 30, 2022, the Company, upon
+receipt of balance 75% of the issue price (i.e. ~ 1 33.501- per warrant) for 98,31,460 warrants, has allotted equal number of fully paid up equity shares against conversion of said warrants
+exercised by the warrant holders.
+
+4
+
+Previous period figures have been regrouped I rearranged, wherever necessary.
+For and on behalf of the Board
+
+Dilip S. Shanghvi
+Chairman
+
+Mumbal, November 7, 2022
+
+SIGNED FOH IDENTIFICATION
+
+BY
+R. T
+
+S R B C & C O LLP
+MUMBAI
+
+
+Sun Pharma Advanced Research Company Limited
+Rcgd. Office: Plot No.5 & 6/1, Savli, G. I. D. C. Estate, Savli- Vadodara Highway,
+Manj usar, Vadodara- 391 775. Tel. : +9 1-2667 666800
+CIN : L73100GJ2006PLC047837. Website : www.sparc.life
+
+Statement of Unaudited Assets and Liabilities as at September· 30, 2022
+tIn Lakhs
+As at
+31.03.2022
+Audited
+
+As at
+30.09.2022
+Unaudited
+
+Particulars
+
+ASSETS
+(A) Non<urrent assets
+Property, plant and equipment
+(a)
+(b)
+Capital work-in-progress
+Other intangible assets
+(c)
+(d)
+Intangible assets under development
+Financial assets
+(e)
+
+9,816
+537
+41
+2,265
+
+9,140
+372
+47
+2,265
+
+2.486
+
+2,318
+
+6.717
+35
+21,897
+
+6,692
+60
+20,894
+
+(B) Current assets
+(a)
+Financial assets
+(I) Investments
+(ii) Trade receivables
+(Ill) Cash and cash equivalents
+(lv) Bank balances other than (Iii) above
+(v) Loans
+(vi) Other financial assets
+Other current assets
+(b)
+Total current assets (B)
+
+200
+3.483
+219
+0
+26
+557
+2.855
+7,340
+
+1,166
+2,774
+122
+0
+33
+285
+2.734
+7,114
+
+TOTAL ASSETS
+
+29 237
+
+28,008
+
+2,719
+(14,587)
+(11,868)
+
+2 ,719
+
+769
+759
+6,684
+8,212
+
+244
+815
+6,684
+7,743
+
+18,252
+247
+
+7,500
+178
+
+134
+11,960
+780
+1,033
+487
+32,893
+
+57
+7,161
+1,139
+579
+528
+17,142
+
+41105
+29,237
+
+24 885
+28 008
+
+(i) Other financial assets
+Deferred tax assets (net)
+(f)
+(g)
+Income tax assets (net)
+Other non<Urrent assets
+(h)
+Total non<urrent assets (A)
+
+-
+
+-
+
+'
+
+EQUITY AND LIABILITIES
+Equity
+(a)
+Equity share capital
+(b)
+Other equity
+Total equity
+
+Liabilities
+(A) Non<urrent liabilities
+(a)
+Financial liabilities
+(I) Lease liabilities
+(b)
+Provisions
+Other non<Urrent liabilities
+(c)
+Total non<urrent liabilities (A)
+(B) Current liabilities
+Financial liabilities
+(a)
+(i) Borrowings
+(ia) Lease liabilities
+(ii) Trade payables
+-Total outstanding dues of micro enterprises and small enterprises
+-Total outstanding dues or creditors other than micro enterprises and small enterprises
+(iii) Other financial liabilities
+(b)
+Other current liabilities
+Provisions
+(c)
+Total current liabilities (B)
+Total liabilities
+TOTAL EQUITY AND LIABILITIES
+All ·o· represents amounts less than ~ 1 Lakh.
+
+SIGI\1£0 FOB IDENTIFICATION
+
+R.T
+
+?~ .
+
+~
+
+IQ<;;.O RESt:..q~
+li'
+
+~
+
+~"('
+
+q
+
+C'-5-
+
+("I
+
+Mu ,,
+1
+
+rV!!:iA.
+! ))))
+p
+
+. .
+
+...
+
+S R B C & CO LLP
+MUMBAI
+
+O\-
+
+/~
+
+404
+3,123
+
+
+Sun Pharma Adva nced Research Com11any Limited
+Rcgd. Office: Plot No. 5 & 611, Savli, G. I .D.C. Estate, Savli- Vadodara l lighway,
+Manjusar Vadodara- 39 1 775. Tel. : +9 1-2667 666800
+CIN : L73100GJ2006PLC047837. Website : www.sparc.lifc
+
+Statement of Unaudited Cas h Flow for the Half Year Ended September 30, 2022
+~In Lakhs
+Half Year
+ended
+•n nQ ?n?1
+Unaudited
+
+Half Year
+ended
+
+Particulars
+
+3n nQ '"' '
+Una udited
+
+A. Cash flow from operating activities
+Loss before tax
+Adjustments to reconcile loss before t ax to net cash flows:
+Depreciation and amortisation expenses
+Gain on disposal of property, plant and equipment (net)
+Finance costs
+Interest income
+Net gain on sale of financial assets measured at fair value through profit or loss
+Net gain arising on financial assels measured at fair value through profit or loss
+Net unreallsed foreign exchange loss
+Operating (loss) I profit befo re working capital changes
+Wo rking capital adjustments :
+(Increase) I decrease In trade receivables
+(Increase) I decrease in other assets
+Increase I (decrease) in trade payables
+Increase I (decrease) in other liabilities
+Increase I (decrease) In provisions
+Cash used In operations
+Direct taxes (paid) net of refund
+Net cash used In operating activities (A)
+B . Cash flow fro m Investing activities
+Payments for purchase of property, plant and equipment (including capital work-in-progress, intangible assets and intangible
+assets under development)
+Proceeds from disposal of property, plant and equipment (net)
+Purchase of investment (net)
+Interest received
+Net cash generated from I (used) In Investing activities (B)
+C. Cash flow from financing activities
+Proceeds from borrowings
+Re-payment of borrowings
+Payment of lease liabilities
+Proceed s from issue of warrants convertible into equity shares
+Transaction costs on issue of warrants convertible into equity shares
+Proceeds from issue of equHy shares (on conversion of warrants)
+Interest paid
+Net cash generated from financing activities (C)
+Net Increase I (decrease) In cash and cash equivalents (A+B+C)
+Cash and cash equivalents at the beginning of the year
+Effect of exchange differences on restatement of foreign currency cash and cash equivalents
+Cash and cash equivalents at the end of the year
+All ·o· represents amounts less than~ 1 Lakh.
+
+SIGNED FOR IDENTIFICATION
+
+BY
+~:r
+
+S R B C & CO LLP
+MUMBAI
+
+(15,075)
+
+(11 ,651)
+
+570
+(11)
+448
+(1)
+(9)
+430
+(13,648)
+
+507
+(470)
+878
+(128)
+(19)
+(7)
+6
+(10,884)
+
+(709)
+(763)
+4,685
+152
+(12)
+(10,295)
+(26)
+(10,321)
+
+(615)
+(380)
+(2,602)
+221
+(3)
+(14,263)
+1,106
+(13,157)
+
+(812)
+
+(585)
+
+33
+975
+2
+198
+
+809
+(1,974)
+0
+(1,750)
+
+15,868
+(5,116)
+(154)
+
+6,000
+(14,055)
+(105)
+27,177
+(804)
+2,500
+(912)
+19,801
+4,894
+930
+1
+5,825
+
+-
+
+(378)
+10,220
+97
+122
+0
+219
+
+

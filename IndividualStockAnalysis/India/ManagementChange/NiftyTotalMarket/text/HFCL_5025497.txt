@@ -1,0 +1,200 @@
+m
+
+HFCL GROUP
+
+HFCL Limited
+8, Commercial Complex, Masjid Moth, Greater Kailash - II,
+New Delhi - 110048, India
+Tel
+: (+91 11) 3520 9400, 3520 9500 Fax: (+91 11) 3520 9525
+Web : www.hfcl.com
+Email
+secretarial@hfcl.com
+
+HFCL/SEC/22-23
+
+The BSE Ltd.
+1st Floor, New Trading Wing, Rotunda Building
+Phiroze Jeejeebhoy Towers, Dalal Street, Fort
+Mumbai - 400001
+corp.relations@bseindia.com
+Security Code No.: 500183
+
+May OS, 2022
+
+The National Stock Exchange of India Ltd.
+Exchange Plaza, 5 th Floor, C - 1, Block G
+Bandra - Kurla Complex, Bandra (E)
+Mumbai - 400051
+cmlist@nse.co.in
+Security Code No.: HFCL
+
+RE: Disclosures under Regulation 30 read with Schedule III of the Securities and Exchange Board
+of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ("SEBI Listing
+Regulations").
+Subject: Press Release: Wipro and HFCL Announce 5G Product Development Partnership
+Dear Sir(s)/ Madam,
+With reference to the above cited subject, we are pleased to announce to all our stakeholders that HFCL
+Limited has entered into a partnership with Wipro Limited to engineer a variety of SG transport
+products that include Cell Site Router, DU (Distributed Unit) Aggregation Router, and CU (Centralized
+Unit) Aggregation Router.
+We are also enclosing a Press Release in this connection.
+You are requested to take the above information on records and disseminate the same on your respective
+websites.
+Thanking you.
+Yours faithfully,
+For HFCL Limited
+
+(Manoj Baid) .
+Senior Vice-President (Corporate) &
+Company Secretary
+
+Encl.: Press Release.
+
+Regd. Office & Works: 8, Electronics Complex, Chambaghat, Solan-173 213 (H.P.) Tel.: (01792) 230644, 230645, 230647, Fax: (01792) 231902
+Corporate Identity Number: L64200HP1987PLC007466
+
+
+•• •• •
+wi p.. ·.·ro•
+ifi:
+.... .:
+
+.
+
+•• • •••• ••••
+•••• •
+-
+
+•
+
+• • ••••• • •
+• •• •• • •
+
+••• ••
+
+Wipro and HFCL Announce 5G Product Development Partnership
+The companies will collaborate on a portfolio of 5G products for the telecommunications sector, including
+5G radio access network and 5G transport equipment
+New York, USA and Bangalore, India - May 5, 2022: Wipro Limited (NYSE: WIT, BSE: 507685, NSE:
+WIPRO), a leading global information technology, consulting and business process services company, and
+HFCL Limited (BSE: 500183; NSE: HFCL), a leading telecom equipment manufacturer and technology
+provider, announced that they have entered into a partnership to engineer a variety of 5G transport products
+that include Cell Site Router, DU (Distributed Unit) Aggregation Router, and CU (Centralized Unit)
+Aggregation Router.
+Organizations around the world are embracing 5G technology for its potential to accelerate innovation,
+enable new business models and drive revenue. With expertise in product engineering, transport network
+technologies and 5G, Wipro will co-develop equipment with HFCL. The offering aims to empower
+enterprises to realize their 5G-enabled vision and increase the speed with which they can bring high-quality
+5G solutions to market. Wipro will leverage Taranq Labs , its product compliance and certification labs in
+Bangalore, for hardware integration, validation and pre-certification.
+HFCL is currently investing in a portfolio of 5G products for the Radio Access Network (RAN) and Transport.
+The transport network of Communication Service Providers (CSPs) needs modernization due to much
+higher bandwidth per 5G cell site, densification of cell sites in 5G, Ethernet and IP based transport, and
+new services with stringent latency requirements like Drones, Autonomous Vehicle and Robotics-based
+precision manufacturing . HFCL is developing 5G transport products for the fronthaul, midhaul and backhaul
+to help CSPs transform their transport network.
+"We are proud to partner with HFCL in their journey to invent the next generation of 5G products for network
+service providers in India and globally. We will leverage our strong experience in network equipment
+engineering, expertise in 5G/L TE and VLSI (Very-Large-Scale Integration) system design, engineering
+design services and embedded software. We are confident that this collaboration will ensure an accelerated
+go-to-market for HFCL," said Satya Easwaran, Country Head, India, Wipro Limited.
+"Wipro is a key partner for HFCL because of its world-class engineering and in-depth experience on
+hardware design , embedded software and its in-house certification and compliance labs (Tarang) . HFCL's
+comprehensive portfolio of 5G transport products (which are under development), that include Cell Site
+Router, DU Aggregation Router and CU Aggregation Router, will enable CSPs to modernize their backhaul
+networks and make them ready for 5G services. These 5G transport products, based on open standards,
+will help operators realize the benefits of network disaggregation, and are in the true spirit of 'Make in India'
+for the world," said Mahendra Nahata, Managing Director, HFCL.
+HFCL's 5G Transport products are based on merchant silicon, network dis-aggregated architecture, and
+on open standards like TIP (Telecom Infra Project), and OCP (Open Compute Project) . Wipro has
+developed multiple cell site routers for CSPs globally, and is also active in the TIP community.
+
+., ~,,_,,_.. .,
+
+[·:.~ 17
+~
+
+'
+
+'------./
+. •.
+
+
+About HFCL
+HFCL Limited is a leading technology enterprise engaged in manufacturing of high-end Transmission and
+Access Equipment, Optical Fiber, Optical Fiber Cables (OFC) and is specialized in setting up modern
+communication network for Telecom Service Providers , Railways and Defence.
+
+The Company has state-of-the-art Optical Fiber and Optical Fiber Cable manufacturing plants at
+Hyderabad, Optical Fiber Cable manufacturing plant in Goa and in its subsidiary i.e. HTL Limited at Chennai
+along with FRP and ARP Rod manufacturing plant in its subsidiary at Hosur.
+The Company's in-house Centre for Excellence in Research located at Gurgaon & Bengaluru along with
+invested R&D Houses and other collaborators at different locations in India and abroad, innovate futuristic
+range of technology products and solutions. Some of the newly developed products through R&D are WiFi Systems, Unlicensed Band Radios, Switches, Electronic Fuses, Electro optic devices, and Video
+Management Systems. There is a suite of products under development, which include Software Defined
+Radios, Routers, PON, 5G Transport and Radio products, Wi-Fi 7 access points, Home mesh router, Pointto-multipoint Radios and Ground Surveillance Radars among othe~s.
+Visit www.hfcl .com for more information.
+About Wipro Limited
+Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading global information technology,
+consulting and business process services company. We harness the power of cognitive computing, hyperautomation, robotics, cloud, analytics and emerging technologies to help our clients adapt to the digital
+world and make them successful. A company recognized globally for its comprehensive portfolio of
+services, strong commitment to sustainability and good corporate citizenship, we have over 240,000
+dedicated employees serving clients across six continents. Together, we discover ideas and connect the
+dots to build a better and a bold new future .
+Media Contact:
+Nisha Chandrasekaran
+Wipro Limited
+nisha.chandrasekaran@wipro.com
+
+Manoj Baid
+HFCL
+mano j. baid@hfcl .com
+Amit Agarwal
+HFCL
+am it.aqarwal@hfcl.com
+011 3520 9400
+Forward-Looking Statements
+The forward-looking statements contained herein represent Wipro's beliefs regarding future events, many
+of which are by their nature, inherently uncertain and outside Wipro's control. Such statements include, but
+are not limited to, statements regarding Wipro's growth prospects, its future financial operating results, and
+its plans, expectations and intentions. Wipro cautions readers that the forward-looking statements
+contained herein are subject to risks and uncertainties that could cause actual results to differ materially
+from the results anticipated by such statements. Such risks and uncertainties include, but are not limited
+to, risks and uncertainties regarding fluctuations in our earnings, revenue and profits, our ability to generate
+and manage growth, complete proposed corporate actions, intense competition in IT services, our ability to
+maintain our cost advantage, wage increases in India, our ability to attract and retain highly skilled
+professionals, time and cost overruns on fixed-price, fixed-time frame contracts, client concentration,
+restrictions on immigration, our ability to manage our international operations , reduced demand for
+technology in our key focus areas, disruptions in telecommunication networks, our ability to successfully
+complete and integrate potential acquisitions, liability for damages on our -service contracts, the success
+
+.
+l §3
+
+_1 / .,,_
+
+,CJ~
+,..
+
+'
+J
+
+
+of the companies in which we make strategic investments, withdrawal of fiscal governmental incentives,
+political instability, war, legal restrictions on raising capital or acquiring companies outside India,
+unauthorized use of our intellectual property and general economic conditions affecting our business and
+industry. The conditions caused by the COVI D-19 pandemic could decrease technology spending,
+adversely affect demand for our products, affect the rate of customer spending and could adversely affect
+our customers' ability or willingness to purchase our offerings, delay prospective customers' purchasing
+decisions, adversely impact our ability to provide on-site consulting services and our inability to deliver our
+customers or delay the provisioning of our offerings, all of which could adversely affect our future sales,
+operating results and overall financial performance. Our operations may also be negatively affected by a
+range of external factors related to the COVI D-19 pandemic that are not within our control. Additional risks
+that could affect our future operating results are more fully described in our filings with the United States
+Securities and Exchange Commission, including, but not limited to, Annual Reports on Form 20-F. These
+filings are available at www.sec.gov. We may, from time to time, make additional written and oral forwardlooking statements, including statements contained in the company's filings with the Securities and
+Exchange Commission and our reports to shareholders. We do not undertake to update any forward-looking
+statement that may be made from time to time by us or on our behalf.
+
+

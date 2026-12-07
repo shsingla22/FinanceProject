@@ -1,0 +1,3182 @@
+Tanla Platforms Limited
+(Formerly known as Tanla Solutions Limited)
+Tanla Technology Center
+Hi-tech city Road, Madhapur,
+Hyderabad, India - 500081
+CIN: L72200TG1995PLC021262
+
+T: +91-40-40099999
+info@tanla.com
+www.tanla.com
+
+July 25, 2022
+To,
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai - 400 001
+Scrip Code: 532790
+
+National Stock Exchange of India Ltd.
+“Exchange Plaza”
+Bandra-Kurla Complex, Bandra (East),
+Mumbai - 400 051
+Symbol: TANLA
+
+Dear Madam/Sir,
+Sub: Letter to Shareholders for quarter ended June 30, 2022.
+With reference to the subject cited, we are enclosing herewith Letter to Shareholders for quarter ended
+June 30, 2022.
+Request you to take the same on record and oblige.
+Yours faithfully,
+For Tanla Platforms Limited
+(Formerly known as Tanla Solutions Limited)
+
+Seshanuradha Chava
+General Counsel and Chief Regulatory Officer
+ACS-15519
+
+
+Q1
+
+TANLA.COM
+
+Quarter Report: April - June 2022
+April - June 2022
+y Revenue increased by 28% year-over-year to ₹8,001 million.
+y Gross profit increased by 7% year-over-year to ₹1,850 million. Gross margin at 23.1%.
+y EBITDA at ₹1,307 million. EBITDA margin at 16.3%.
+y Profit after tax at ₹1,004 million. Profit after tax margin at 12.5%.
+y Earnings per share at ₹7.40.
+y Free cash flow at ₹718 million and Cash & Cash Equivalents at ₹9,873 million.
+
+“We are progressing well on our one platform strategy-Wisely. Q1 had some operational 		
+headwinds in the Enterprise business, but we have our building blocks in place to accelerate our
+momentum in the coming quarters. We have a strong balance sheet and excited by the 		
+opportunities ahead of us.” - Uday Reddy, Founder Chairman & CEO
+Significant events during the quarter
+y Exclusive partnership with Kore.ai to offer conversational AI solutions on Wisely Platform.
+y Launched “Wisely Insights” a first in the industry feature that will enable leading enterprises to have end-to-end visibility of the
+international message life cycle.
+y Appointed Mr. Sunil Bajpai as Chief Trust Officer. He would lead the team responsible for driving exceptional trust standards for
+the ecosystem with a specific focus on business communication.
+y Tanla has been recognized as the “Most Preferred Workplace” 2022-23 by Marksmen Daily.
+y Signed up with the Government Medical College and Nursing College, Mahbubnagar, Telangana, India., to plant twenty-five
+thousand trees on twenty-five acres of land.
+y MoU Signed up with IIT Madras to support the payment of tuition and other applicable fees, for five students from economically
+weak background beginning from academic year 2022-23.
+
+Invitation to conference
+Tanla will host a conference call and live webcast to discuss the financial results on July 26,2022 at 4.30 PM IST.
+Watch the presentation at https://bit.ly/3J57sFb.
+India
+
+: +91 22 6280 1141 / +91 22 7115 8042
+
+United Kingdom
+
+: 08081011573
+
+United States
+
+: 18667462133
+
+Hong Kong
+
+: 800964448
+
+Singapore
+
+: 8001012045
+
+
+Message from Chairman
+“Over the past few years, we have been building a great
+institution at Tanla and have been a consistent industry leader in
+the rapidly evolving space of digital interactions. We have
+achieved this with 3 strategic focus areas – (i) creating large
+innovative platforms, (ii) obsessing on customer success and (iii)
+embedding ESG in everything we do. This is reflected both in the
+quality of our business (platform led, deep relationships with
+leaders across industry segments) as well as the robustness of
+our financial performance (13X growth in PAT in 6 years).
+Our strategy is working, and I have a huge personal conviction in
+our current direction. In Q1, we made significant progress with
+Wisely, our platform of platforms for digital interactions. A few
+updates to highlight the momentum of Wisely:
+i.
+
+ii.
+
+iii.
+
+Wisely platform at VIL: We have deployed our AI/MLbased firewall to prevent leakages at a very large scale.
+We have also launched Wisely Insights and have received
+tremendous positive responses from several global tech
+majors. On the back of Wisely insights and the AI/MLbased firewall, we are able to deliver a better user
+experience, demonstrate improved compliance and drive
+better business outcomes (e.g., OTP conversions) which
+should translate to more business for us in Q2.
+Kore.ai and Truecaller on Wisely: I have always
+believed in deep partnerships to drive innovations. We
+have kicked off our exclusive partnership with Kore.ai, a
+Gartner Magic Quadrant leader in conversational AI space
+supporting 200+ Fortune 2000 companies. With Truecaller,
+we expect our revenue stream to start in Q2. We are
+seeing a lot of interest from enterprise customers and have
+an exciting product roadmap.
+Innovation and Experience Centre: Behind all our
+innovations is our team. Our innovation team will be
+housed in a truly unique customer experience and
+innovation center in Hyderabad, which will be launched in
+Q2. Our innovations are focused on building products that
+address greenfield opportunities, change the financial
+profile as well as drive trust in the entire CPaaS
+ecosystem.
+
+In this context, I am also very excited that Mr. Sunil Bajpai joined
+Tanla as Chief Trust Officer in Q1. He will be working with the
+regulatory community, enterprises, and partners to drive products
+and policies that address all concerns of consumers in the
+evolving space of business communication, globally.
+We continue to obsess about customer success and have seen
+progress in our customer metrics. We have product penetration of
+2+ in our top customers i.e., on average, we have sold two
+solutions often at different buying centres amongst our key
+customers. This goes on to show how invested we are in
+deepening our customer relationships. We are also adding new
+customers, with 40% of customers added for the newer solutions
+beyond SMS.
+While you can see significant progress in our strategic focus
+areas, we have had operational headwinds in Q1. While our
+revenue grew 28% YoY in a seasonally weak quarter, we had
+pressure on our profitability. Our EBITDA and PAT margins are
+industry-leading even at Q1 levels, but it is lower than the levels
+we have operated at in the past. We have delivered 20%+
+EBITDA for the past 5 quarters and that is the level we continue
+to aspire for. Our operational headwinds in Q1 is due to a
+combination of external and internal factors:
+
+Shareholder Report Q1 FY23
+
+i.
+
+Market disruption: We saw market disruption of pricing
+both in NLD and ILD business in select customers which
+impacted our EBITDA. We have been quick to respond by
+taking an approach of making focused investments on our
+priority customers. We are confident that at the end of this
+cycle, we will come out stronger with our customers and be
+able to get back to better profitability systematically over
+the course of this financial year.
+
+ii.
+
+Legacy systems and infrastructure modernization:
+From an internal perspective, we had some challenges in
+scaling our legacy infrastructure as our volumes have
+scaled substantially over the years. We have used this
+opportunity to completely modernize our legacy systems
+and infrastructure to the highest standards. We had an
+impact in Q1 on EBITDA, but we do not see this impact
+going forward.
+
+iii.
+
+Forex impact: The sharp depreciation of the Euro against
+the USD had an impact on EBITDA.
+
+While Q1 did not go in the direction we would have liked, it takes
+nothing away from my conviction of how exciting the future is. Our
+building blocks are coming together, and we are just getting
+started. We are staying true to our strategy of ‘build over buy’.
+While the markets are moving from pure growth companies to
+companies with profitability and cash flow, we have always been
+on the path of driving profitable growth with strong free cash
+flows. We have a very strong balance sheet (cash balance of
+₹9,873Mn and zero debt) as well as a strong cash flow generating
+business (₹965Mn operating cash flow).
+I am very excited by the opportunities and potential that lie ahead
+of us. I am confident that we will continue to deliver on our
+promise of strong, consistent, and profitable growth for the years
+to come.
+Thank you for your support.”
+
+Hyderabad, July 25, 2022
+
+Uday Reddy
+Founder Chairman & CEO
+
+
+Tanla Overview
+For the list of definitions please refer to page 16
+
+(In ₹ million, unless otherwise stated)
+
+Three months Ended
+June 30
+Q1 FY23
+
+Q1 FY22
+
+(Unaudited)
+Revenue from operations
+
+8,001
+
+Year Ended
+March 31
+
+RTM
+
+FY22
+
+R12M
+
+(Audited)
+6,264
+
+32,060
+
+33,797
+
+Gross profit
+
+1,850
+
+1,735
+
+9,080
+
+9,196
+
+Gross margin
+
+23.1%
+
+27.7%
+
+28.3%
+
+27.2%
+
+EBITDA
+
+1,307
+
+1,345
+
+7,001
+
+6,963
+
+EBITDA margin
+
+16.3%
+
+21.5%
+
+21.8%
+
+20.6%
+
+Gross profit/EBITDA
+
+70.6%
+
+77.6%
+
+77.1%
+
+75.7%
+
+Adjusted EBITDA
+
+1,307
+
+1,345
+
+7,001
+
+6,963
+
+Adjusted EBITDA margin
+
+16.3%
+
+21.5%
+
+21.8%
+
+20.6%
+
+Gross profit/Adjusted EBITDA
+
+70.6%
+
+75.8%
+
+77.1%
+
+75.7%
+
+EBIT
+
+1,214
+
+1,254
+
+6,593
+
+6,555
+
+EBIT margin
+
+15.2%
+
+20.0%
+
+20.6%
+
+19.4%
+
+44
+
+24
+
+131
+
+153
+
+Interest Income
+Interest yield
+
+4.0%
+
+3.1%
+
+3.9%
+
+3.8%
+
+Profit after tax
+
+1,004
+
+1,045
+
+5,392
+
+5,354
+
+Profit after tax margin
+
+12.5%
+
+16.7%
+
+16.8%
+
+15.8%
+
+718
+
+1,285
+
+4,248
+
+4,965
+
+Earnings per share (In ₹)
+
+7.4
+
+7.68
+
+39.77
+
+39.49
+
+EBITDA per share (In ₹)
+
+9.63
+
+9.89
+
+51.62
+
+51.32
+
+Adjusted EBITDA per share (In ₹)
+
+9.63
+
+9.89
+
+51.62
+
+51.32
+
+Cash and Cash equivalents
+
+9,873
+
+7,171
+
+9,222
+
+9,873
+
+ROCE - (Including CCE)
+
+32%
+
+50%
+
+47%
+
+43%
+
+ROCE - (Excluding CCE)
+
+Free cash flow
+
+89%
+
+169%
+
+141%
+
+120%
+
+DSO days
+
+74
+
+59
+
+54
+
+59
+
+Average number of employees
+
+630
+
+546
+
+602
+
+619
+
+Adjusted EBITDA per share
+
+Shareholder Report Q1 FY23
+
+3
+
+
+Quarterly Trends
+Revenue
+(In ₹ million)
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Platform
+
+185
+
+327
+
+477
+
+463
+
+555
+
+624
+
+658
+
+687
+
+680
+
+Enterprise
+
+4,370
+
+5,505
+
+6,064
+
+6,023
+
+5,709
+
+7,792
+
+8,191
+
+7,844
+
+7,321
+
+Total
+
+4,555
+
+5,832
+
+6,541
+
+6,486
+
+6,264
+
+8,416
+
+8,849
+
+8,531
+
+8,001
+
+Gross profit
+(In ₹ million)
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Platform
+
+176
+
+313
+
+451
+
+437
+
+533
+
+578
+
+598
+
+650
+
+653
+
+Enterprise
+
+877
+
+1,030
+
+1,161
+
+1,332
+
+1,202
+
+1,724
+
+2,012
+
+1,784
+
+1,197
+
+Total
+
+1,053
+
+1,343
+
+1,612
+
+1,769
+
+1,735
+
+2,302
+
+2,610
+
+2,434
+
+1,850
+
+Gross margin
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Platform
+
+95.0%
+
+95.6%
+
+94.6%
+
+94.5%
+
+96.2%
+
+92.7%
+
+90.9%
+
+94.7%
+
+95.9%
+
+Enterprise
+
+20.1%
+
+18.7%
+
+19.1%
+
+22.1%
+
+21.0%
+
+22.1%
+
+24.6%
+
+22.7%
+
+16.4%
+
+Overall gross
+margin
+
+23.1%
+
+23.0%
+
+24.6%
+
+27.3%
+
+27.7%
+
+27.4%
+
+29.5%
+
+28.5%
+
+23.1%
+
+Gross Margin for Platform are arrived after deducting cloud hosting charges
+
+EBITDA
+(In ₹ million)
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+EBITDA
+
+750
+
+975
+
+1,269
+
+1,340
+
+1,345
+
+1,787
+
+2,028
+
+1,841
+
+1,307
+
+Items effecting
+comparability
+
+12
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Adjusted EBITDA
+
+762
+
+975
+
+1,269
+
+1,340
+
+1,345
+
+1,787
+
+2,028
+
+1,841
+
+1,307
+
+EBITDA margin
+
+16.5%
+
+16.7%
+
+19.4%
+
+20.7%
+
+21.5%
+
+21.2%
+
+22.9%
+
+21.6%
+
+16.3%
+
+Adjusted EBITDA
+margin
+
+16.7%
+
+16.7%
+
+19.4%
+
+20.7%
+
+21.5%
+
+21.2%
+
+22.9%
+
+21.6%
+
+16.3%
+
+Gross profit/
+EBITDA
+
+71.2%
+
+72.6%
+
+78.7%
+
+75.7%
+
+77.6%
+
+77.6%
+
+77.7%
+
+75.7%
+
+70.6%
+
+Gross profit /
+Adjusted EBITDA
+
+72.3%
+
+72.6%
+
+78.7%
+
+75.8%
+
+77.6%
+
+77.6%
+
+77.7%
+
+75.7%
+
+70.6%
+
+EBITDA/per share(₹)
+
+4.93
+
+7.00
+
+9.33
+
+9.85
+
+9.89
+
+13.17
+
+14.97
+
+13.55
+
+9.63
+
+Adjusted EBITDA/
+per share (₹)
+
+5.01
+
+7.00
+
+9.33
+
+9.85
+
+9.89
+
+13.17
+
+14.97
+
+13.55
+
+9.63
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Buy back costs
+
+12
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Employee stock
+purchase scheme
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Provision towards
+MF investment
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Items affecting
+comparability
+(In ₹ million)
+
+Marketing event
+
+Total
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+12
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Shareholder Report Q1 FY23
+
+4
+
+
+Profit/(loss)
+after tax
+(In ₹ million)
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Profit/(loss)
+after tax
+
+786
+
+815
+
+935
+
+1,025
+
+1,045
+
+1,362
+
+1,580
+
+1,406
+
+1,004
+
+Profit after tax
+margin
+
+17.3%
+
+14.0%
+
+14.3%
+
+15.8%
+
+16.7%
+
+16.2%
+
+17.9%
+
+16.5%
+
+12.5%
+
+Earnings per
+Share (In ₹)
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Basic EPS
+
+5.17
+
+5.85
+
+6.87
+
+7.54
+
+7.68
+
+10.04
+
+11.66
+
+10.36
+
+7.4
+
+Rule of 40
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Revenue
+growth
+
+15.5%
+
+19.7%
+
+21.3%
+
+24.2%
+
+38.0%
+
+44.3%
+
+35.3%
+
+31.5%
+
+27.7%
+
+EBITDA margin
+%
+
+16.4%
+
+16.7%
+
+19.4%
+
+20.7%
+
+22.0%
+
+21.2%
+
+22.9%
+
+21.6%
+
+16.3%
+
+Rule of 40
+
+31.9%
+
+36.4%
+
+40.7%
+
+44.9%
+
+60.0%
+
+65.5%
+
+58.2%
+
+53.1%
+
+44.0%
+
+Free cash flow
+(In ₹ million)
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Free cash flow
+
+184  
+
+1,600
+
+2,147
+
+1,361
+
+1,285
+
+2,217
+
+302
+
+444
+
+718
+
+Shareholder Report Q1 FY23
+
+5
+
+
+Management Discussion & Analysis
+April - June 2022
+Revenue
+Revenue grew by 28% YoY to ₹ 8,001 million, driven by increased volumes in our domestic business and faster growth in OTT channel.
+Platform revenue grew by 23% YoY to ₹680 million, led by Trubloq. Enterprise revenue grew by 28% YoY to ₹7,321 million, led by increased
+volumes in existing customers, increase in product penetration (2+ products sold in our top customers) and new customer additions.
+Revenue from new customers grew by 10% YoY to ₹31 million. Contribution from customers with greater than ₹10 million annual revenue
+increased to ₹7,772 million in Q1 FY23, a YoY growth of 28%.
+
+Gross profit
+Gross profit grew by 7% YoY to ₹1,850 million, driven by increased contribution from Platform business. Platform business gross profit grew by
+22% YoY to ₹ 653 million. Gross margin at 23.1% in Q1 FY23. Platform business gross margin contribution to total at 35% and Enterprise business
+gross margin contribution to total at 65%. We had some operational headwinds in Q1 FY23 which impacted gross margin due to combination of
+external and internal factors such as pricing related market disruption, and platform modernization of our legacy systems.
+
+EBITDA
+EBITDA at ₹1,307 million. EBITDA margin at 16.3% in Q1 FY23. Gross profit to EBITDA conversion 70.6% in Q1 FY23, as against 77.6%
+in Q1 FY22.
+
+(In ₹ million, unless
+otherwise stated)
+
+Q1 FY23
+
+Q1 FY22
+
+Change %
+
+% of revenue
+
+Sales & Marketing expense
+(S&M)
+
+73
+
+71
+
+3%
+
+0.90%
+
+General and Administrative
+expenses (G&A)
+
+470
+
+318
+
+48%
+
+5.90%
+
+Total
+
+543
+
+389
+
+40%
+
+6.80%
+
+Sales & Marketing expenses have increased due to increase in marketing spends and investments in sales team.
+Increase in G&A expenses primarily due to salary cost driven by new additions, RSU cost and yearly salary increments and impacted by exchange
+rate fluctuation loss ₹ 50 million. Other indirect expenses remain constant as a % of revenue.
+We had some operational headwinds in Q1 FY23 which impacted EBITDA margins such as (i) Market disruption-pricing pressure in select pockets
+around specific customers in ILD and NLD; (ii) Modernization of our legacy systems and infrastructure and (iii) foreign currency impact due to sharp
+depreciation of EURO against USD.
+
+EBIT
+EBIT at ₹1,214 million and EBIT margin at 15.2% in Q1 FY23. Depreciation at ₹93 million in Q1 FY23 as against ₹91 million in Q1 FY22.
+
+Depreciation, amoritization
+(In ₹ million)
+
+Q1 FY23
+
+Q1 FY22
+
+Amortisation on Platforms
+
+26
+
+17
+
+Amortisation on Customer Relationship
+
+31
+
+31
+
+Amortisation on Trade Name
+
+-
+
+9
+
+Amortisation on Technology
+
+6
+
+6
+
+Amortisation on Non-compete
+
+1
+
+1
+
+Depreciation on tangible assets & right of use assets
+
+29
+
+28
+
+Total Depreciation & amortisation
+
+93
+
+91
+
+Shareholder Report Q1 FY23
+
+6
+
+
+Interest income
+Average interest yield for the quarter at 4%. We have an Audit Committee approved policy on investments. Investments can be in form of liquid
+funds- fixed deposits/term deposits with banks, housing finance companies and saving scheme/securities/bonds issued by the central government
+with a minimum rating of “AAA”.
+
+(In ₹ million, unless otherwise stated)
+
+Q1 FY23
+
+Q1 FY22
+
+Interest income
+
+44
+
+*24
+
+Interest yield
+
+4.0%
+
+3.1%
+
+*Interest income for Q1 FY22 is ₹43 million which includes interest on income tax refund of ₹19 million. Interest yield for Q1 FY22 is towards interest earned on fixed deposits.
+
+Cash & cash equivalents composition
+(In ₹ million, unless otherwise stated)
+
+Q1 FY22
+
+Q2 FY22
+
+Q3 FY22
+
+Q4 FY22
+
+Q1 FY23
+
+Restricted cash
+
+464
+
+502
+
+107
+
+196
+
+315
+
+Current accounts- INR
+
+843
+
+605
+
+407
+
+597
+
+782
+
+Current accounts- USD
+
+2,167
+
+3,295
+
+3,006
+
+3,208
+
+3,013
+
+Fixed deposits
+
+3,698
+
+4,055
+
+5,287
+
+5,221
+
+5,763
+
+Cash and cash equivalents (CCE)
+
+7,171
+
+8,457
+
+8,807
+
+9,222
+
+9,873
+
+Restricted cash are held as margin money deposits given for bank guarantees and cash credit limits. Increase in restricted cash is due to renewal
+of existing contract with revised limits for bank guarantees. High balances in current account due to last day collections. Balance in dollar accounts
+is at 31% of the overall CCE. Dollar accounts earns no interest.
+
+Cash & cash equivalents break up (CCE)
+(In ₹ million, unless
+otherwise stated)
+
+Current
+accounts- INR
+
+Current
+accounts-USD
+
+Fixed deposits
+
+Restricted
+cash
+
+Total
+
+HDFC Bank
+
+529
+
+20
+
+3,168
+
+284
+
+4,001
+
+HDFC Limited
+
+-
+
+-
+
+2,000
+
+-
+
+2,000
+
+LIC Housing Limited
+
+-
+
+-
+
+200
+
+-
+
+200
+
+State Bank of India
+
+14
+
+-
+
+133
+
+-
+
+147
+
+Axis Bank
+
+137
+
+-
+
+89
+
+1
+
+227
+
+ICICI Bank
+
+26
+
+-
+
+54
+
+-
+
+80
+
+Kotak Mahindra Bank
+
+76
+
+-
+
+90
+
+-
+
+166
+
+Citibank (Dubai)
+
+-
+
+843
+
+-
+
+-
+
+843
+
+DBS Bank (Singapore)
+
+-
+
+2,150
+
+-
+
+28
+
+2,178
+
+Others
+
+-
+
+-
+
+29
+
+2
+
+31
+
+Total
+
+782
+
+3,013
+
+5,763
+
+315
+
+9,873
+
+Profit after tax
+Profit after tax at ₹1,004 million and Profit after tax margin at 12.5%. Effective tax rate at 20% for Q1 FY23.
+Tax contribution to exchequer in Q1FY23 was ₹2,098 million. The contribution includes corporate income taxes and contributions by way of
+withholding taxes and indirect taxes such as GST in India.
+Income tax assessment for FY20 is currently in progress for the Company and its subsidiaries. Timeline for refund of ₹120 million based on the
+assessments completed by March 31, 2022 is expected by end of Q2 FY23.
+Deferred tax asset of ₹ 398 million represents timing differences in depreciation charge between Income Tax Act and Companies Act and will be
+reversed in future periods.
+
+Shareholder Report Q1 FY23
+
+7
+
+
+Earnings per share
+Earnings per share at ₹7.40.
+
+(In ₹ )
+
+Q1 FY23
+
+Basic earnings per share
+Weighted average number of shares outstanding
+
+Q1 FY22
+
+7.40
+
+7.68
+
+13,57,45,523
+
+13,60,36,000
+
+Property, Plant and Equipment
+Increase in net block of Property, Plant and Equipment due to net additions of ₹22 million towards IT & networks.
+
+Intangible assets under development and Capital work in progress
+Increase in intangible assets under development is due to cost incurred towards platform and is expected to go live in Q2 FY23. Increase in capital
+work in progress is towards our Innovation and Experience center coming up in Hyderabad.
+
+Right of use of assets
+Ind-AS 116 on lease accounting provides for recognition of the asset and liability in respect of leased assets in the books of lessee and hence, the
+asset/liability in respect of leased office premises of the group companies has been quantified and disclosed under non-current and current assets/
+liabilities for values accountable after one year and within one year respectively.
+
+Other financial assets
+Accrued income represents unbilled revenue accrued as at end of each month, as an industry practice invoicing happens in the subsequent month
+post reconciliation. Accrued income as % of revenue has decreased by 5%.
+
+Other financial liabilities
+Other financial liabilities comprise of cost of services not yet billed to the Company and payable to capital creditors. The increase is primarily on
+account of growth in volume of transactions.
+
+Cash flow
+Cash and cash equivalents (CCE) increased from ₹7,171 million to ₹9,873 million for Q1 FY23. Overall CCE increased by ₹2,702 million primarily
+driven growth and effective working capital management. Cash generated from operations at ₹ 965 million and Free cash flow at ₹ 718 million for
+Q1 FY23. Free cash flow at 71% of PAT for Q1 FY23. Increase in DSO from 59 days to 74 days Q1 FY23, while accrued income has come down as
+a % of revenue by 5%. DSO days including accrued income has increased by 2 days.
+Cash movement for year-over-year is explained below:
+
+​(₹ million)
+
+​4,454
+
+​81
+
+​11
+
+​(116)
+
+​(135)
+
+​(774)
+
+​(819)
+
+​9,873
+
+​7,171
+
+​Opening
+CCE (Jun
+30 2021)
+
+​Operating
+cash flow
+
+​Interest &
+other
+income
+
+​Issue of
+shares
+
+​Lease
+liabilities net
+
+​Dividend
+paid
+
+​Capital
+expenditure
+
+​Buyback
+
+​Closing
+CCE
+
+YoY
+CCE - cash and cash equivalents
+CCE - Includes bank deposits with more than twelve months maturity
+
+Shareholder Report Q1 FY23
+
+8
+
+
+Customers
+Organic growth momentum driven by deep customer relationships and increased product penetration.
+•
+
+We added 64 new customers for the quarter primarily in digital natives and financial services. 40% of customers added with newer platform
+solutions beyond SMS. Revenue from new customers at ₹31 million.
+
+•
+
+Our top twenty customers contributed ₹4,702 million in Q1 FY23, as against ₹4,148 in Q1 FY22 up 13%.
+
+•
+
+Customer concentration from top twenty customers reduced to 59% in Q1 FY23 as against 66% in Q1 FY22.
+
+Customer segment
+
+Q1 FY22
+
+Q1 FY23
+
+Growth in
+count
+
+Growth in
+revenue
+
+Count
+
+Revenue
+
+Count
+
+Revenue
+
+>₹500M
+
+13
+
+3,484
+
+16
+
+4,250
+
+23%
+
+22%
+
+>₹100M - < ₹500M
+
+34
+
+1,843
+
+39
+
+2,366
+
+15%
+
+28%
+
+>₹10M- < ₹100M
+
+99
+
+750
+
+147
+
+1,156
+
+48%
+
+54%
+
+Total
+
+146
+
+6,077
+
+202
+
+7,772
+
+38%
+
+28%
+
+Condensed Income Statement
+
+(In ₹ million, unless otherwise stated)
+
+Three months Ended
+June 30
+Q1 FY23
+
+Q1 FY22
+
+(Un-Audited)
+
+Year Ended
+March 31
+
+RTM
+
+FY22
+
+R12M
+
+(Audited)
+
+Revenue from operations
+
+8,001
+
+6,264
+
+32,060
+
+33,797
+
+Cost of services
+
+(6,151)
+
+(4,529)
+
+(22,980)
+
+(24,601)
+
+Gross profit
+
+1,850
+
+1,735
+
+9,080
+
+9,196
+
+Sales and Marketing
+
+(73)
+
+(71)
+
+(367)
+
+(369)
+
+General and administrative
+
+(470)
+
+(319)
+
+(1,712)
+
+(1,864)
+
+Total operating expenses
+
+(543)
+
+(390)
+
+(2,079)
+
+(2,233)
+
+EBITDA
+
+1,307
+
+1,345
+
+7,001
+
+6,963
+
+(93)
+
+(91)
+
+(409)
+
+(408)
+
+1,214
+
+1,254
+
+6,593
+
+6,555
+
+Finance cost
+
+(3)
+
+(2)
+
+(13)
+
+(15)
+
+Other income
+
+45
+
+43
+
+161
+
+163
+
+Profit before tax
+
+1,256
+
+1,295
+
+6,741
+
+6,703
+
+Tax expenses
+
+(252)
+
+(250)
+
+(1,348)
+
+(1,349)
+
+Profit after tax
+
+1,004
+
+1,045
+
+5,392
+
+5,354
+
+Earnings per share(₹)
+
+7.40
+
+7.68
+
+39.77
+
+39 .49
+
+Operating expenses
+
+Depreciation
+EBIT
+
+Shareholder Report Q1 FY23
+
+9
+
+
+Condensed Balance Sheet
+Particulars
+(In ₹ million)
+
+June 30, 2022
+(Un-Audited)
+
+June 30, 2021
+(Un-Audited)
+
+Property, plant and equipment
+
+450
+
+290
+
+Platforms
+
+458
+
+378
+
+Customer Relationships
+
+ASSETS
+Non-current assets
+
+226
+
+351
+
+Brands
+
+3
+
+30
+
+Technology
+
+8
+
+31
+
+Non-Compete
+
+29
+
+34
+
+Intangible assets under development
+
+567
+
+164
+
+1,346
+
+1,346
+
+Capital work in progress
+
+277
+
+-
+
+Right-of-use-lease assets
+
+466
+
+36
+
+Financial assets
+
+107
+
+26
+
+Deferred tax assets (net)
+
+398
+
+407
+
+Other non-current assets
+
+437
+
+382
+
+Total non-current assets
+
+4,772
+
+3,475
+
+Trade receivables
+
+6,546
+
+4,022
+
+Cash and bank balances
+
+9,873
+
+7,171
+
+Other Financial assets
+
+3,447
+
+2,583
+
+Other current assets
+
+813
+
+265
+
+Total current assets
+
+20,679
+
+14,041
+
+TOTAL ASSETS
+
+25,451
+
+17,516
+
+136
+
+136
+
+Other equity
+
+14,575
+
+9,860
+
+Total equity
+
+14,711
+
+9,996
+
+522
+
+36
+
+Other financial liabilities
+
+4
+
+4
+
+Provisions
+
+69
+
+67
+
+Goodwill
+
+EQUITY AND LIABILITIES
+Equity share capital
+
+on current liabilities
+Financial liabilities
+Lease liabilities
+
+Other non-current liabilities
+Total Non Current Liabilities
+
+6
+
+28
+
+601
+
+135
+
+6,790
+
+5,022
+
+Current liabilities
+Trade payables
+Lease liabilities
+
+-
+
+9
+
+Other financial liabilities
+
+2,695
+
+2,088
+
+Other current liabilities
+
+90
+
+232
+
+Short term provisions
+
+7
+
+9
+
+557
+
+25
+
+Liabilities for current tax (net)
+Total Current liabilities
+
+10,139
+
+7,385
+
+TOTAL EQUITY AND LIABILITIES
+
+25,451
+
+17,516
+
+Shareholder Report Q1 FY23
+
+10
+
+
+Condensed change in equity statement
+
+Share capital
+
+Reserves
+
+Retained
+earnings
+
+Other
+contributions
+
+Total
+
+136
+
+5,452
+
+3,261
+
+82
+
+8,931
+
+Profit for the period
+
+-
+
+-
+
+5,393
+
+-
+
+5,393
+
+Other comprehensive
+income
+
+-
+
+69
+
+69
+
+Issue of equity shares
+
+-
+
+11
+
+-
+
+-
+
+11
+
+Shares bought back
+
+(1)
+
+(818)
+
+-
+
+-
+
+(819)
+
+Dividend declared
+
+-
+
+-
+
+(135)
+
+-
+
+(135)
+
+Others
+
+-
+
+-
+
+-
+
+90
+
+90
+
+Closing balance 31 March
+2022
+
+136
+
+4,645
+
+8,519
+
+241
+
+13,540
+
+Opening balance 01 April
+2022
+
+136
+
+4,645
+
+8,519
+
+241
+
+13,540
+
+Profit for the period
+
+-
+
+-
+
+1,004
+
+-
+
+1,004
+
+Other comprehensive
+income
+
+-
+
+-
+
+-
+
+119
+
+119
+
+Issue of equity shares
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Shares bought back
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Dividend declared
+
+-
+
+-
+
+-
+
+-
+
+Others
+
+-
+
+-
+
+-
+
+47
+
+47
+
+136
+
+4,645
+
+9,523
+
+407
+
+14,711
+
+Equity Statement
+(In ₹ million)
+Opening balance 01 April
+2021
+
+Closing balance 30 June
+2022
+
+Shareholder Report Q1 FY23
+
+11
+
+
+Condensed Statement of Cash Flow
+Cash flow
+(In ₹ million)
+
+Q1 FY23
+
+Q1 FY22
+
+FY22
+
+R12M
+
+Cash flow before changes in working capital
+
+1,513
+
+1,381
+
+7,249
+
+7,381
+
+Changes in working capital
+
+(278)
+
+137
+
+(1,220)
+
+(1,635)
+
+Cash generated from operations
+
+1235
+
+1,518
+
+6,029
+
+5,746
+
+Taxes
+
+(270)
+
+(142)
+
+(1,165)
+
+(1,292)
+
+Cash flow from operating activities
+
+965
+
+1,375
+
+4,864
+
+4,454
+
+Net investments in tangible and intangible assets
+
+(247)
+
+(91)
+
+(616)
+
+(774)
+
+Interest and other income received
+
+17
+
+43
+
+107
+
+83
+
+Movement in other cash balances
+
+600
+
+-
+
+(600)
+
+-
+
+Cash flow from investing activities
+
+370
+
+(48)
+
+(1,109)
+
+(691)
+
+Issue of shares
+
+-
+
+11
+
+11
+
+11
+
+Buyback of shares
+
+-
+
+(1)
+
+(818)
+
+(818)
+
+Dividend paid during the year
+
+-
+
+-
+
+(135)
+
+(135)
+
+Payment and Interest paid on lease liabilities
+
+(85)
+
+2
+
+(31)
+
+(119)
+
+Cash flow from financing activities
+
+(85)
+
+2
+
+(973)
+
+(1061)
+
+Cash flow for the period
+
+1,250
+
+1,330
+
+2,782
+
+2,702
+
+Cash and cash equivalents at the beginning of period
+
+8,623
+
+5,841
+
+5,841
+
+7,171
+
+Cash and cash equivalents
+
+9,873
+
+7,171
+
+8,623
+
+9,873
+
+Fixed deposits having maturity
+Cash and cash equivalents closing balance
+
+-
+
+-
+
+599
+
+9,873
+
+7,171
+
+9,222
+
+9,873
+
+Key financial ratios
+Key financial ratios
+
+Q1
+FY21
+
+Q2
+FY21
+
+Q3
+FY21
+
+Q4
+FY21
+
+Q1
+FY22
+
+Q2
+FY22
+
+Q3
+FY22
+
+Q4
+FY22
+
+Q1
+FY23
+
+Rule of 40
+
+31.9%
+
+36.4%
+
+40.7%
+
+44.9%
+
+60.0%
+
+65.5%
+
+58.2%
+
+53.1%
+
+44.0%
+
+Revenue growth
+
+15.5%
+
+19.7%
+
+21.3%
+
+24.2%
+
+38.0%
+
+44.3%
+
+35.3%
+
+31.5%
+
+27.7%
+
+Gross margin %
+
+23.1%
+
+23.0%
+
+24.6%
+
+27.3%
+
+27.7%
+
+27.4%
+
+29.5%
+
+28.5%
+
+23.1%
+
+EBITDA margin %
+
+16.4%
+
+16.7%
+
+19.4%
+
+20.7%
+
+22.0%
+
+21.2%
+
+22.9%
+
+21.6%
+
+16.3%
+
+EBIT margin %
+
+13.9%
+
+15.0%
+
+18.0%
+
+19.2%
+
+20.0%
+
+20.0%
+
+21.7%
+
+20.4%
+
+15.2%
+
+Net profit margin %
+
+17.3%
+
+14.0%
+
+14.3%
+
+15.8%
+
+16.7%
+
+16.2%
+
+17.9%
+
+16.5%
+
+12.5%
+
+Free cash flow
+
+250
+
+1,534
+
+2,147
+
+1,361
+
+1,285
+
+2,217
+
+302
+
+444
+
+718
+
+Day sales outstanding
+
+59
+
+59
+
+60
+
+58
+
+58
+
+48
+
+54
+
+59
+
+74
+
+ROCE (Including CCE)
+
+31.0%
+
+42.0%
+
+47.0%
+
+46.0%
+
+50.0%
+
+54.0%
+
+51.0%
+
+47.0%
+
+31.7%
+
+ROCE (excluding CCE)
+
+44.8%
+
+63.1%
+
+101.0%
+
+129.0%
+
+169.0%
+
+247.0%
+
+170%
+
+141.0%
+
+89.3%
+
+Shareholder Report Q1 FY23
+
+12
+
+
+Share performance and Ownership
+Tanla is listed on two national exchanges, the NSE and BSE and included in prestigious indices such as the Nifty 500, BSE 500, Nifty Digital
+Index, Nifty Alpha 50, FTSE Russell and MSCI.
+
+Share capital
+The Company has only one class of shares – equity shares of par value of ₹1/- each. The authorized share capital of the Company is
+20,00,00,000 equity shares. As on June 30, 2022, paid-up share capital was ₹ 135.7 million.
+
+Shareholders
+As of June 30,2022, Company has about 153,785 shareholders as compared to 71,578 shareholders as on June 30, 2021. Promoters and
+employees hold 49.2% of the total equity.
+Movement in shareholder pattern for last five quarters
+
+Shareholder category
+
+30-Jun-21
+
+30-Sep-21
+
+31-Dec-21
+
+31-Mar-22
+
+30-Jun-22
+
+Promoters
+
+42.30%
+
+42.50%
+
+43.70%
+
+43.70%
+
+43.70%
+
+Employees
+
+5.40%
+
+5.90%
+
+6.00%
+
+5.60%
+
+5.50%
+
+Retail
+
+34.10%
+
+32.90%
+
+32.20%
+
+32.20%
+
+32.70%
+
+FII
+
+16.50%
+
+16.80%
+
+15.30%
+
+15.30%
+
+15.40%
+
+DII
+
+1.80%
+
+1.90%
+
+2.80%
+
+3.00%
+
+2.80%
+
+Total
+
+100.00%
+
+100.00%
+
+100.00%
+
+100%
+
+100%
+
+Shareholder Report Q1 FY23
+
+13
+
+
+Key Policies
+Basis for preparation of financial statements
+The Consolidated financial statements of the Group have been prepared in accordance with Indian Accounting Standards (“Ind AS”) as
+notified under Section 133 of the Companies Act, 2013 (the “Act”) read with Rule 3 of the Companies (Indian Accounting Standards) Rules
+2015 as amended, issued by Ministry of Corporate Affairs (‘MCA’).Accounting policies have been consistently applied to all the years
+presented except where a newly issued accounting standard is initially adopted or a revision to an existing accounting standard requires a
+change in the accounting policy hitherto in use.
+
+Revenue recognition
+Revenues are derived from our Enterprise and Platform business. Revenues from Enterprises are computed based on total transactions
+processed through our platforms at an agreed price per transaction. Platform revenues are computed by way of revenue share measured
+as a rate applicable to transaction processed on mobile carrier’s network. Revenue is recognized upon provision of service to customers
+that reflects the consideration we expect to receive in exchange for those service.
+
+Depreciation and Amortization
+Fixed assets including IT assets are depreciated over their estimated useful lives using the straight-line method. Intangible assets created
+at time of acquisition based on purchase price allocation methodology. Intangible assets are amortized over their estimated useful lives
+using the straight-line method.
+Capitalization of Platforms: Research and development cost are aimed at developing new and innovative products, expanding features for
+our existing platforms and products. Development cost comprises of third-party product development and other direct related cost associated with it Development cost incurred are capitalized on product go-live. Internal cost which are revenue in nature are not capitalized.
+
+Provision for bad and doubtful debts
+We have an Audit Committee approved policy on norm-based provision for bad and doubtful debts. Debtors are assessed at end of each
+reporting period and provided for based on the policy, which is norm based (50%- debtor aged between 180-270 days and 100% for
+greater than 270 days for Enterprise customers and 100% for greater than 365 days for PSU and government). Provisions created shall be
+higher of Expected Credit Loss (ECL) or provision determined by the policy.
+
+Investment policy
+We have an Audit Committee approved policy on investments. Investments can be in form of liquid funds- fixed deposits/term deposits
+with banks, housing finance companies and saving scheme/securities/bonds issued by the central government. Investments are mainly in
+Fixed deposits with banks and housing finance companies having a credit rating of “AAA”. Instruments with this rating are considered to
+have the highest degree of safety regarding timely servicing of financial obligations. Such instruments carry lowest credit risk.
+
+Governance policies:
+Code of Conduct:
+This code of conduct on the website is for Directors and Senior Employees- the code of conduct generally applicable to all employees in
+on the HRMS tool.
+
+Supplier code of conduct:
+We believe in conducting business with ethics and integrity, treating all people with dignity and respect, supporting our communities and
+honoring the laws & regulations of the countries in which we operate. We will endeavor to choose reputable business partners who
+conduct their business in a manner that shows high ethical standards, safe and healthy work environments, protection of human rights and
+dignity, protection of environment and compliance with the law. The SCoC outlines our expectations regarding the workplace standards
+and the business practices of our suppliers and those in their supply chain.
+
+Whistle Blower Policy:
+This policy is formulated with a view to provide a mechanism for employees to report to the management instances of unethical behaviour,
+actual or suspected fraud or violation of the company’s code of conduct.
+
+Code for Insider Trading:
+All information shall be handled within the Company on a need-to-know basis and no unpublished price sensitive information shall be
+communicated to any person except in furtherance of the insider’s legitimate purposes, performance of duties or discharge of his legal
+obligations. The Compliance Officer shall report on insider trading to the Board of Directors and to the Chairman of the Audit Committee, if
+any, at such frequency as may be stipulated by the Board of Directors.
+
+Shareholder Report Q1 FY23
+
+14
+
+

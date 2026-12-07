@@ -1,0 +1,706 @@
+To,
+The Listing Department
+The National Stock Exchange of India Ltd.
+Exchange Plaza, Bandra-Kurla Complex
+Bandra (E), Mumbai-400051.
+Fax Nos. 022-26598236/237/238
+
+Date: 12.01.2024
+The Listing Department
+Bombay Stock Exchange Limited
+Phiroze Jeejeebhoy Towers,
+25th Floor, Dalal Street
+Mumbai-400001
+Fax No. 022-22722061/41/39
+
+Sub:
+
+Clarification Letter for changes to the Draft Scheme of Amalgamation. Disclosure under
+Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015.
+
+Ref:
+
+Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015.
+
+Dear Sir/ Ma’am,
+This is in continuation of earlier Disclosures submitted for the Board Meeting held on 01 st November, 2023
+(“Board Resolution”) regarding approval of the Draft Scheme of Amalgamation (“Scheme”). This is to inform
+you that pursuant to subsequent discussions with the Statutory Auditors, we have incorporated certain
+clarificatory changes in the Accounting Treatment detailed in the Scheme under paragraph 10.1 and 17.1. The
+clarificatory changes have been made and incorporated in accordance with the authorisation in Board
+Resolution read with paragraph 24 of the Scheme.
+Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 read with (i) Circular No. CIR/CFD/CMD/4/2015 dated 09th September
+2015; and (ii) Circular No. CFD/DIL3/CIR/2017/21 dated 10th March 2017, please find enclosed the updated
+Draft Scheme, for your records. All other contents and clauses of the Scheme remain unchanged.
+We would like to inform you that till date the Scheme has not been filed before the National Company Law
+Tribunal, Mumbai Bench, Mumbai and the filings are expected to be completed shortly. You are kindly
+requested to take this on record.
+Thank You,
+Yours Sincerely,
+For Syrma SGS Technology Limited
+JASBIR SINGH
+GUJRAL
+Jasbir Singh Gujral
+Managing Director
+DIN: 00198825
+Place: Gurgaon
+Digitally signed by JASBIR SINGH GUJRAL
+DN: c=IN, postalCode=122001, st=HARYANA, street=K165 SOUTH CITYI, l=GURGAON,
+o=Personal,
+serialNumber=8385064038ae9a3444470e61cc7ff7e80c80a0136b7962259c77fd504da
+534ab, pseudonym=e38b8e23ecb54e589aada96276787037,
+2.5.4.20=73b8c59d02817cc23d1ea2cb4e24277af34aead34efb387c447bfb5165458b1
+3, email=GUJRAL@SGST.COM, cn=JASBIR SINGH GUJRAL
+Date: 2024.01.12 18:24:53 +05'30'
+
+Encl:
+1.
+
+Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015;
+
+2.
+
+Copy of the amended Scheme of Amalgamation.
+
+
+Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015
+Revised Clause
+10.
+
+Accounting Treatment
+
+10.1.
+
+ACCOUNTING TREATMENT IN THE BOOKS OF THE TRANSFEROR COMPANY - 2
+
+Upon the Scheme becoming effective, the amalgamation of the Transferor Company-1 with the Transferor
+Company-2 will be accounted for in the following manner:
+10.1.1. The amalgamation shall be accounted for in accordance with the ‘Pooling of Interest Method’ of
+accounting as laid down in Appendix C, “Amalgamation in the nature of Business Combination of entities
+under common control” of IND AS 103, ‘Business Combinations’ as prescribed under Section 133 of the
+Companies Act, 2013 read with relevant rules framed thereunder and other accounting principles generally
+accepted in India as under:
+10.1.2. The accounting treatment will be as under:
+10.1.3. Upon the Scheme coming into effect and with effect from the Appointed Date, the Transferor
+Company-2 shall record all the assets, liabilities and reserves (if and to the extent applicable) of the
+Transferor Company – 1, vested in it pursuant to the Scheme, at their respective carrying amounts as would
+appear in the consolidated financial statements of the Transferor Company -2.
+
+10.1.4. The goodwill or capital reserve (as applicable) on consolidation of the Transferor Company-1, if any,
+appearing in the consolidated financial statements of the Transferor Company-2, will continue to appear in
+the standalone financial statements of the Transferor Company-2 after giving effect to the Scheme.
+10.1.5. Upon the Scheme becoming effective, all inter-company balances between Transferor Company-1
+and Transferor Company-2, if any, shall stand cancelled without any further act or deed.
+10.1.6. In case of any differences in accounting policies between the Transferor Company-1 and Transferor
+Company-2, the accounting policies followed by the Transferor Company-2 shall prevail and the difference
+shall be adjusted in appropriate reserve of the Transferor Company-2 to ensure that the financial
+statements reflect the financial position on the basis of consistent accounting policies.
+10.1.7. On the Scheme becoming effective, the financial statements of Transferor Company-2 (including
+comparative period presented in the financial statement of Transferor Company-2) shall be restated for the
+accounting impact of Amalgamation, as stated above, as if the amalgamation had occurred from the
+beginning of the said comparative period presented.
+10.1.8. Notwithstanding the above, in the event, subsequent to the filing of the Scheme, there are changes
+to any Ind AS’s or Generally Accepted Accounting Principles, the Board of Directors of the Transferor
+Company-2 may make suitable adjustments to the accounting treatment detailed above in order to comply
+with such amended/revised Ind AS’s or Generally Accepted Accounting Principles.
+
+
+17.
+
+Accounting Treatment
+
+17.1.
+
+ACCOUNTING TREATMENT IN THE BOOKS OF THE TRANSFEREE COMPANY
+
+Upon the Scheme becoming effective, the amalgamation of the Transferor Company-2 with the Transferee
+Company will be accounted for in the following manner:
+17.1.1. The amalgamation shall be accounted for in accordance with the ‘Pooling of Interest Method’ of
+accounting as laid down in Appendix C, “Amalgamation in the nature of Business Combination of entities
+under common control” of IND AS 103, ‘Business Combinations’ as prescribed under Section 133 of the
+Companies Act, 2013 read with relevant rules framed thereunder and other accounting principles generally
+accepted in India as under:
+17.1.2. The accounting treatment will be as under:
+17.1.3. Upon the Scheme coming into effect and with effect from the Appointed Date, the Transferee
+Company shall record all the assets, liabilities and reserves (if and to the extent applicable) of the
+Transferor Company - 2, vested in it pursuant to the Scheme, at the carrying values as would appear in the
+consolidated financial statements of the Transferee Company.
+17.1.4. Accordingly, the goodwill or capital reserve (as applicable) on consolidation of the Transferor
+Company-2 appearing in the consolidated financial statements of the Transferee Company, will continue to
+appear in the standalone financial statements of the Transferee Company after giving effect to the Scheme.
+17.1.5. Upon the Scheme becoming effective, all inter-company balances between Transferor Company-2
+and Transferee Company, if any, shall stand cancelled without any further act or deed.
+17.1.6. In case of any differences in accounting policies between the Transferor Company-2 and Transferee
+Company, the accounting policies followed by the Transferee Company shall prevail and the difference shall
+be adjusted in appropriate reserve of the Transferee Company, to ensure that the financial statements
+reflect the financial position on the basis of consistent accounting policies.
+17.1.7. On the Scheme becoming effective, the financial statements of Transferee Company (including
+comparative period presented in the financial statement of Transferee Company) shall be restated for the
+accounting impact of Amalgamation, as stated above, as if the amalgamation had occurred from the
+beginning of the said comparative period presented.
+17.1.8. Notwithstanding the above, in the event, subsequent to the filing of the Scheme, there are changes
+to any Ind AS’s or Generally Accepted Accounting Principles, the Board of Directors of the Transferee
+Company may make suitable adjustments to the accounting treatment detailed above in order to comply
+with such amended/revised Ind AS’s or Generally Accepted Accounting Principles.
+
+
+SCHEME OF AMALGAMATION
+
+AMONGST
+
+SGS INFOSYSTEMS PRIVATE LIMITED
+(TRANSFEROR COMPANY-1)
+
+AND
+
+SGS TEKNIKS MANUFACTURING PRIVATE LIMITED
+(TRANSFEROR COMPANY-2)
+
+AND
+
+SYRMA SGS TECHNOLOGY LIMITED
+(TRANSFEREE COMPANY)
+
+AND
+
+THEIR RESPECTIVE SHAREHOLDERS AND CREDITORS
+
+(UNDER SECTIONS 230 TO 232 AND OTHER APPLICABLE PROVISIONS OF
+THE COMPANIES ACT, 2013)
+
+
+TABLE OF CONTENTS
+
+PREAMBLE
+A.
+
+Overview of the Scheme of Amalgamation
+
+B.
+
+Description of Companies
+
+C.
+
+Objects and Rationale for the Proposed Scheme
+
+D.
+
+Parts of the Scheme
+
+PART-I: DEFINITIONS, INTERPRETATION AND SHARE CAPITAL
+1.
+
+Definitions
+
+2.
+
+Interpretation
+
+3.
+
+Date of Taking Effect and Operative Date
+
+4.
+
+Share Capital
+
+5.
+
+Compliance with Tax Laws
+
+PART-II: AMALGAMATION, TRANSFER AND VESTING OF THE BUSINESS AND
+UNDERTAKING OF TRANSFEROR COMPANY-1 WITH THE TRANSFEROR
+COMPANY-2
+6.
+
+Transfer and Vesting of the Business and Undertaking of (SGS Infosystems
+Private Limited) Transferor Company 1 with (SGS Tekniks Manufacturing
+Private Limited) Transferor Company-2
+
+7.
+
+Conduct of Business by the Transferor Companies
+
+8.
+
+Consideration
+
+9.
+
+Combination and Reclassification of the Authorized Share Capital and
+Amendment of Memorandum of Association of Transferor Company-2
+
+10.
+
+Accounting Treatment
+
+11.
+
+Saving of Concluded Transactions
+
+12.
+
+Dissolution of Transferor Company -1
+
+PART-III: AMALGAMATION, TRANSFER AND VESTING OF THE BUSINESS
+AND UNDERTAKING OF TRANSFEROR COMPANY-2 (MERGED) WITH
+TRANSFEREE COMPANY.
+13.
+
+Transfer and Vesting of the Business and Undertaking of Transferor Company2 (Merged) [SGS Tekniks Manufacturing Private Limited (Merged)] with
+Transferee Company [Syrma SGS Technologies Limited].
+
+14.
+
+Conduct of Business by the Transferor Company-2 (Merged)
+i
+
+
+15.
+
+Consideration
+
+16.
+
+Combination of the Authorized Share Capital and Amendment of
+Memorandum of Association of Transferee Company
+
+17.
+
+Accounting Treatment
+
+18.
+
+Saving of Concluded Transactions
+
+19.
+
+Dissolution of Transferor Company-2 (Merged)
+
+PART-III: GENERAL TERMS AND CONDITIONS
+20.
+
+Provisions Applicable to the Scheme
+
+21.
+
+Application to Tribunal
+
+22.
+
+Listing Agreement and SEBI Compliances
+
+23.
+
+Conditionality of the Scheme
+
+24.
+
+Modification or Amendments to the Scheme
+
+25.
+
+Revocation or Withdrawal of the Scheme
+
+26.
+
+Severability
+
+27.
+
+Costs, Charges and Expenses
+
+28.
+
+Miscellaneous
+
+ii
+
+
+PREAMBLE
+
+A.
+
+Overview of the Scheme of Amalgamation
+
+i.
+
+This Scheme of Amalgamation (hereinafter referred to as the “Scheme”) provides (i)
+in the first stage, merger and amalgamation of the entire Business and Undertaking of
+SGS Infosystems Private Limited (“Transferor Company-1”) into and with SGS
+Tekniks Manufacturing Private Limited (“Transferor Company-2”) (ii) immediately
+thereafter in the second stage, amalgamation of the entire Business and Undertaking of
+[“Transferor Company -2 (Merged)”] into and with Syrma SGS Technology Limited
+(“Transferee Company”), pursuant to the provisions of Sections 230 to 232 and other
+applicable provisions of the Act read with Rule 18 and other applicable provisions of
+the Rules and Section 2(1B) of the Income Tax Act as applicable for the amalgamation.
+
+ii.
+
+The Transferor Companies and the Transferee Company are companies within the same
+group inasmuch as: (a) the Transferor Company-1 is the wholly owned subsidiary of
+the Transferor Company-2 since the Transferor Company-2 along with its nominees
+holds the entire share capital of the Transferor Company-1 as on the date of approval
+of this Scheme, and (b) the Transferor Company-2 is the wholly owned subsidiaries of
+the Transferee Company since the Transferee Company along with its nominees holds
+the entire share capital of the Transferor Company-2.
+
+iii.
+
+At the time of completion of first stage of the Scheme, the Transferor Company-2 shall
+not issue any shares under the Scheme. The existing shareholding of the Transferor
+Company-2 in Transferor Company-1 shall get cancelled and extinguished, pursuant to
+this Scheme.
+
+iv.
+
+At the time of completion of second stage of the Scheme, the Transferee Company shall
+not issue any shares under the Scheme. The existing shareholding of the Transferee
+Company in Transferor Company-2 (Merged) shall get cancelled and extinguished,
+pursuant to this Scheme.
+
+1
+
+
+v.
+
+Additionally, this Scheme also provides for various other matters consequential or
+otherwise integrally connected herewith.
+
+B.
+
+Description of Companies
+
+i.
+
+SGS Infosystems Private Limited or Transferor Company-1 is a private limited
+company bearing CIN - U74900HR2012PTC052142 and incorporated on 25th June,
+2012 under the provisions of the Companies Act, 1956. Currently, its registered office
+is situated at Unit No. 406, 4th Floor, Dalamal Tower Premises Co Co-operative
+Housing Society Ltd, Plot No. 211, Free Press Journal Marg, Nariman Point, Mumbai
+Maharashtra - 400 021. The registered office of the Transferor Company-1 was shifted
+from the State of Haryana to the State of Maharashtra within the jurisdiction of
+Registrar of Companies Mumbai post seeking the approval from by the Regional
+Director, Northern Region vide Order no AA4408150/13(4)/RD (NR)/2023/5729 dated
+09 October 2023 with effect from 26 October 2023. The Transferor Company-1 is a
+wholly owned subsidiary of Transferor Company-2 as on the date of approval of this
+Scheme. The Transferor Company-1 is presently engaged in the business of providing
+advisory services in relation to electronic goods. The Permanent Account Number of
+Transferor Company-1 is AARCS6415R.
+
+The main objects of Transferor Company-1 as provided in Clause III (A) of its
+Memorandum of Association are as under:
+1. “To manufacture, assemble, erect, install, import, export, equip, sell, trade,
+fabricate, design, distribute, repair, maintain, exchange, alter, sell on
+Equated monthly system or installment system or to construct, develop,
+enter into arrangement for setting up the same either in whole or in part or
+any other way to deal in all kinds of Electronics, Electronic Components,
+Electrical and Communication Equipments like Televisions Receiver Sets
+(both Colour and Black and White, Video cassette Recorders and Players,
+Multipliers and Players, Tape Recorders, tape recorder/Radios (Two-inone) Stereo cassette Decks, Video games, calculators, Digital Products,
+Transmission, Players, Public address equipments and antennas of different
+2
+
+
+kinds,
+
+communication
+
+equipment,
+
+Satellite
+
+Equipment,
+
+M.AT.V/C.A.T.V/T.V.R.O systems, Public safety Fire, Security Sensor
+equipments, Signal Receivers, transmitter receiving equipments, boots,
+apparatuses for generating, transmitting, receiving, recording, testing,
+reproducing, Storing, retrieving, amplifying, computing or otherwise
+processing audio visual and Data signals whether electronically, or by any
+other means for entertainment, business, Industrial, Medical and research
+purposes, Pattern Generators, Electronic Telephones, Electronic Toys,
+Paging System, Electronic Equipment for Automobiles and other
+Communication
+
+Network System and components/Accessories thereof,
+
+including micro process or thing and Micro computer systems, Computer
+software and ancillary equipments and data processing system , IT services
+and sub assemblies thereof and to act as consultants to engaged in such
+business/activities”.
+ii.
+
+SGS Tekniks Manufacturing Private Limited or Transferor Company-2 is a private
+limited company bearing CIN - U31501HR2011PTC044475 and incorporated on 27th
+April 2011 under the provisions of the Companies Act, 1956. Currently its registered
+office is situated at Unit No. 406, 4th Floor, Dalamal Tower Premises Co Co-operative
+Housing Society Ltd, Plot No. 211, Free Press Journal Marg, Nariman Point, Mumbai
+Maharashtra - 400 021(. The Transferor Company-2 was incorporated as “SGS Tekniks
+Private Limited” under the Companies Act, 1956. The registered office address of the
+Transferor Company-2 was shifted from the State of Delhi to State of Haryana on 07th
+December, 2011. Thereafter, the name of the Transferor Company-2 was changed to
+“SGS Tekniks Manufacturing Private Limited” on 12th November, 2012. Subsequently,
+the registered office address of the Transferor Company-2 was shifted from the State of
+Haryana to the State of Maharashtra within the jurisdiction of Registrar of Companies
+Mumbai post seeking the approval from by the Regional Director, Northern Region
+vide Order no AA4437644/13(4)/RD(NR)/2023/5727 dated 09 October 2023 with
+effect from 26 October 2023. The Transferor Company-2 is a wholly owned subsidiary
+of the Transferee Company. The Transferor Company-2 is presently engaged in the
+business of manufacturing electronic goods and related services. The Permanent
+Account Number of Transferor Company-2 is AAPCS7981Q.
+
+3
+
+
+The main objects of Transferor Company-2 as provided in Clause III (A) of its
+Memorandum of Association are as under:
+1. “To manufacture, assemble, erect, install, import, export, equip, sell, trade,
+fabricate, design, distribute, repair, maintain, exchange, alter, sell on
+Equated monthly system or installment system or to construct, develop,
+enter into arrangement for setting up the same either in whole or in part or
+any other way to deal in all kinds of Electronics, Electronic Components,
+Electrical and Communication Equipments like Televisions Receiver Sets
+(both Colour and Black and White, Video cassette Recorders and Players,
+Multipliers and Players, Tape Recorders, tape recorder/Radios (Two-inone) Stereo cassette Decks, Video games, calculators, Digital Products,
+Transmission, Players, Public address equipments and antennas of different
+kinds,
+
+communication
+
+equipment,
+
+Satellite
+
+Equipment,
+
+M.AT.V/C.A.T.V/T.V.R.O systems, Public safety Fire, Security Sensor
+equipments, Signal Receivers, transmitter receiving equipments, boots,
+apparatuses for generating, transmitting, receiving, recording, testing,
+reproducing, Storing, retrieving, amplifying, computing or otherwise
+processing audio visual and Data signals whether electronically, or by any
+other means for entertainment, business, Industrial, Medical and research
+purposes, Patternn Generators, Electronic Telephones, Electronic Toys,
+Paging System, Electronic Equipment for ASutomobiles and other
+Communication
+
+Network System and components/Accessories thereof,
+
+including micro process or thing and Micro computer systems, Computer
+software and ancillary equipments and data processing system , IT services
+and sub assemblies thereof and to act as consultants to engaged in such
+business/activities.”.
+
+iii.
+
+Syrma SGS Technology Limited or the Transferee Company is a listed public company
+bearing CIN - L30007MH2004PLC148165 and incorporated on 23rd August, 2004
+under the provisions of the Companies Act, 1956. The shares of the Transferee
+Company are listed on the Bombay Stock Exchange and National Stock Exchange. The
+4
+
+
+Transferee Company was previously incorporated as a private limited company under
+the name of “Syrma Technology Private Limited” as per the provisions of Companies
+Act, 1956, however with the effect from 20th October 2021 the name of Transferee
+Company was changed to “Syrma SGS Technology Limited” vide a fresh certificate of
+incorporation issued by the RoC, State of Maharashtra. The Transferee Company
+currently has its registered office at Unit No. 601, 6th Floor, Floral Deck PL MIDC,
+Andheri (East) Mumbai MH 400093. The Transferee Company is presently engaged in
+the business of manufacturing various electronic sub-assemblies, assemblies and box
+builds, disk drives, memory modules, power supplies / adapters, fiber optic assemblies,
+magnetic induction colis and RFID products and other electronic products.
+
+The
+
+Permanent Account Number of Transferee Company is AAICS5745D.
+
+The main objects of Transferee Company as provided in Clause III (A) of its
+Memorandum of Association are as under:
+1. “To carry on the business of designers and manufacturers, buyers, sellers,
+assemblers, exporters, importers, distributors, agents and dealers in
+Memory Chips, Memory Modules, PCB assemblies and other computer
+hardware and peripherals including floppy disc drives, hard disk drives and
+other storage products, printers, readers, magnetic or otherwise, CRT
+displays and terminals and all other electronic and communication
+equipments and parts components assemblies and subassemblies to be used
+in the computer and electronic industry including voice coils, voice coil
+actuator, assembly antenna coils, smart cards and Radio Frequency
+Identification Devices.
+
+2. To carry on the business of designers and manufacturers, buyers, sellers,
+assemblers, exporters, importers, distributors, agents, Consultants and
+dealers of all kinds of hardware in Computers and electronics including
+recording heads, components such as resistors, capacitators and all kinds
+of semi-conductor devices, engineering services and components and
+peripherals of mini and micro Computer Systems”.
+
+5
+
+
+C.
+
+Objects and Rationale for the Proposed Scheme
+
+i.
+
+Pursuant to and under the provisions of Sections 230 to 232 and other applicable
+provisions of the Act, the entire Business and Undertaking of each of the Transferor
+Companies will be merged and amalgamated into and with the Transferee Company.
+
+ii.
+
+The Transferor Company-1 and Transferor Company-2 are engaged in similar nature
+of business. The proposed scheme being undertaken with an objective to consolidate
+the business for effective and efficient management. Pursuant to the amalgamation,
+there will be no change in the control or management of the Transferor Companies.
+Therefore, the Proposed Scheme would, inter-alia, have the following benefits:
+
+a.
+
+Prevent cost duplication and bring in financial efficiencies. The resultant
+operations are expected to be substantially cost-efficient which would result in
+maximizing overall shareholder value and will improve the competitive position
+of the combined entity.
+
+b.
+
+Eliminate layered structures and reduce managerial overlap;
+
+c.
+
+Contribute to furthering and fulfilling the objectives and business strategies of
+all the companies thereby accelerating growth, expansion, greater access to
+different market segments and development of the respective businesses.;
+
+d.
+
+Bring concentrated management focus, integration, streamlining of the
+management structure, seamless implementation of policy changes and also
+help enhance efficiency and control;
+
+e.
+
+Greater efficiency in cash management of the Transferee Company, by
+providing access to cash flow generated by combined business which can be
+deployed more efficiently to fund organic and inorganic growth opportunities,
+working capital requirements to maximize shareholder value;
+
+6
+
+
+iii.
+
+The Scheme is not opposed to public policy and shall not have any adverse effect on
+either the shareholders or employees or creditors of the Transferor Companies or the
+Transferee Company.
+
+iv.
+
+The Scheme has been approved by the Audit committee of Transferee Company and
+the respective Board of Directors of each of the Transferor Companies and the
+Transferee Company. Accordingly, it has been decided to make the requisite
+applications/ petitions before the Tribunal for the sanction of this Scheme.
+
+v.
+
+The amalgamation of (a) the Transferor Company-1 with the Transferor Company-2 in
+the first stage, and (b) the Transferor Company-2 (Merged) with the Transferee
+Company in the second stage, pursuant to and in accordance with this Scheme shall
+take place with effect from the Appointed Date and shall be in accordance with Section
+2(1B) of the Income-tax Act, 1961. If any terms or provisions of this Scheme are found
+to be or interpreted to be inconsistent with any of the said provisions at a later date
+whether as a result of a new enactment or any amendment or coming into force of any
+provision of the Income Tax Act or any other law or any judicial or executive
+interpretation or for any other reason whatsoever, the aforesaid provisions of the Tax
+laws shall prevail and this Scheme may be modified accordingly with consent of each
+of the Companies (acting through their respective Board of Directors).
+
+D.
+
+Parts of the Scheme
+The Scheme is divided in the following parts:
+
+i.
+
+Part-I provides for Definitions, Interpretation and Share Capital details of the
+Companies which are common to all Parts. Specific definitions (if any) have been
+provided in the other Parts therein;
+
+ii.
+
+Part II provides for specific provisions governing the amalgamation of the entire
+Business and Undertaking of Transferor Company-1 with Transferor Company-2;
+
+iii.
+
+Part III provides for specific provisions governing the amalgamation of the entire
+Business and Undertaking of Transferor Company-2 (merged) with Transferee
+Company;
+7
+
+
+iv.
+
+PART-IV deals with certain general terms and conditions applicable to one or more
+Parts of this Scheme.
+
+It is clarified that Part II of the Scheme shall come into effect prior to Part III of the
+Scheme.
+
+8
+
+
+PART-I: DEFINITIONS, INTERPRETATION AND SHARE CAPITAL
+
+1.
+
+Definitions
+
+In this Scheme, unless inconsistent / repugnant with the subject, context or meaning
+thereof, the following initially and/ or fully capitalized words or expressions shall have
+the meaning as set out herein below:
+
+1.1.
+
+“Act” means the Companies Act, 2013 including any applicable rules and regulations
+made thereunder, and includes any statutory re-enactments, modifications and / or
+amendments thereof from time to time and to the extent in force;
+
+1.2.
+
+“Applicable Laws” means any statute, notification, bye laws, rules, regulations,
+guidelines, rule of common law, policy, code, directives, ordinance, orders or
+instructions having the force of law enacted or issued by any Appropriate Authority
+including any statutory modification or re-enactment thereof for the time being in force;
+
+1.3.
+
+“Appointed Date” means the date from which the provisions of this Scheme shall
+become operational i.e. opening of business hours on 01 April 2023 or such other date
+as may be assented to and approved by the Board of Directors of the Companies and
+approved by the Tribunal;
+
+1.4.
+
+“Appropriate Authority” means and includes any governmental, statutory,
+departmental or public body or authority, including Registrar of Companies, Stock
+Exchanges and the Tribunal;
+
+1.5.
+
+“Board of Directors” in relation to the each of the Transferor Companies and the
+Transferee Company, as the case may be, means its respective board of directors, and
+unless it be repugnant to the context or otherwise, shall be deemed to include every
+committee (including a committee of directors) or any person authorized by the board
+of directors or such committee of directors duly constituted and authorized, inter alia,
+for the purposes of the amalgamation, the Scheme and/ or any other matter relating
+thereto;
+9
+
+

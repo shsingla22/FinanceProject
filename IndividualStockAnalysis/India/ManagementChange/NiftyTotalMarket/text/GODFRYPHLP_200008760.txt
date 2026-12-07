@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-08T12:59:27Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: GODFRYPHLP ; t: Godfrey Phillips India Limited ; t: BINA MODI ; t: Promoter Group ; t: 31-Mar-2022 ; t: RUCHIR KUMAR LALIT MODI ; t: SAMIR MODI ; t: CHARU MODI ; t: RITIKA N RUNGTA ; t: DIVYA TONGYA ; t: K K MODI INVESTMENT & FINANCIAL SERVICES PRIVATE LIMITED ; t: GOOD INVESTMENT (INDIA) LIMITED ; t: QUICK INVESTMENT (INDIA) LIMITED ; t: LONGWELL INVESTMENT PRIVATE LIMITED ; t: MOTTO INVESTMENT PRIVATE LIMITED ; t: SWASTH INVESTMENT PRIVATE LIMITED ; t: SUPER INVESTMENT (INDIA) LIMITED ; t: UPASANA INVESTMENT PRIVATE LIMITED ; t: HMA UDYOG PRIVATE LIMITED ; t: SPICEBULLS INVESTMENTS LIMITED ; t: K K MODI & BINA MODI (TRUSTEES- INDOFIL JUNIOR EMPLOYEES (FACTORY) WELFARE TRUST ; t: K K MODI & BINA MODI (TRUSTEES- INDOFIL SENIOR EXECUTIVES (FACTORY) BENEFIT TRUST) ; t: K K MODI & BINA MODI (TRUSTEES- INDOFIL SENIOR EXECUTIVES (OFFICES) BENEFIT TRUST ; t: K K MODI & BINA MODI (TRUSTEES- INDOFIL SENIOR EXECUTIVES (OFFICES) WELFARE TRUST ; t: K K MODI & BINA MODI ( TRUSTEES- INDOFIL JUNIOR EMPLOYEES (OFFICES) BENEFIT TRUST ; t: K K MODI & BINA MODI ( TRUSTEES - INDOFIL JUNIOR EMPLOYEES (OFFICES) WELFARE TRUST) ; t: K K MODI & BINA MODI (TRUSTEES- INDOFIL SENIOR EXECUTIVE (FACTORY) WELFARE TRUST) ; t: KEDARNATH MODI (TRUSTEE) MODI SPG & WVG MILLS CO. LTD (HEAD OFFICE) EMPLOYEES WELFARE TRUST ; t: K K MODI & BINA MODI (TRUSTEES- INDOFIL JUNIOR EMPLOYEES (FACTORY) BENEFIT TRUST ; t: K K MODI FAMILY TRUST
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35 ; v: 36

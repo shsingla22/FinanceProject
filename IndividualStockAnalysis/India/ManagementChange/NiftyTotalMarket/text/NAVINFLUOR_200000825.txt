@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:01:30Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: NAVINFLUOR ; t: Navin Fluorine International Limited ; t: VISHAD MAFATLAL AS TRUSTEE OF VISHAD P MAFATLAL FAMILY TRUST NO. 1 ; t: Promoter ; t: 31-Mar-2022 ; t: VISHAD PADMANABH MAFATLAL ; t: PADMANABH ARVIND MAFATLAL (HUF) ; t: VISHAD P. MAFATLAL PAM HUF1 P MAFATLAL ; t: RUPAL VISHAD MAFATLAL ; t: CHETNA PADMANABH MAFATLAL ; t: ANSHI VENTURES PVT LTD (formerly known as Milap Texchem Pvt Ltd) ; t: PAMIL INVESTMENTS PVT LTD ; t: MAFATLAL EXIM PRIVATE LIMITED ; t: MAFATLAL IMPEX PRIVATE LIMITED ; t: VISHAD PADMANABH MAFATLAL PUBLIC CHARITABLE TRUST NO. 1
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21

@@ -1,0 +1,592 @@
+Ref: Syn/CS/SE/Reg 30/2022-23/Mar/07
+
+Syngene International Limited
+Biocon SEZ, Biocon Park, Plot No. 2 &
+3, Bommasandra Industrial Area, IV
+Phase, Jigani Link Road, Bengaluru
+560 099, Karnataka, India
+T +91 80 6891 8000
+F +91 80 6775 8808
+CIN: L85110KA1993PLC014937
+www.syngeneintl.com
+
+March 24, 2023
+To,
+The Manager,
+BSE Limited
+Corporate Relationship Department
+Dalal Street, Mumbai – 400 001
+Scrip Code: 539268
+
+To,
+The Manager,
+National Stock Exchange of India Limited
+Corporate Communication Department
+Bandra (EAST), Mumbai – 400 051
+Scrip Symbol: SYNGENE
+
+Dear Sir/Madam,
+Subject: Intimation of Postal Ballot and Cut-off Date
+This is further to our intimation no. Syn/CS/SE/Reg 30/2022-23/Mar/06 dated March 23, 2023.
+Pursuant to regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015,
+and Section 110 and 102 of the Companies Act, 2013 read with rules made thereunder, we attach
+herewith a copy of the Postal Ballot Notice (‘Notice’) of Syngene International Limited
+(‘the Company’) dated March 22, 2023, along with the Explanatory Statement,
+for seeking approval of the Members of the Company on the Special Resolutions
+forming part of the Notice
+We would like to inform you that the Company has considered Friday, March 17, 2023, as the cut-off
+date for determining eligible members to participate in the postal ballot process.
+The Board has appointed Mr. V. Sreedharan, (FCS 2347; CP 833), Practicing Company Secretary and in
+his absence Mr. Pradeep B Kulkarni, Practicing Company Secretary, Bengaluru (FCS 7260; CP 7835) or
+Ms. Devika Satyanarayana, Practicing Company Secretary, Bengaluru (FCS 11323; CP 17024) as
+Scrutinizer to scrutinize the e-voting process in a fair and transparent manner.
+Further, we would like to inform you that the Company has completed the dispatch of Postal Ballot
+Notice on Friday, March 24, 2023 to all the members whose name appears in the Register of
+Members/List of Beneficial Owners, as received from National Securities Depository Limited (NSDL)
+and Central Depository Services (India) Limited as on the cut-off date i.e. Friday, March 17, 2023.
+We are enclosing herewith the copy of Postal Ballot Notice dispatched to the members for your record.
+
+
+The above information will also be available on the website of the company at
+https://www.syngeneintl.com/investors/
+Kindly take the above information on record and acknowledge.
+Thanking You,
+Yours faithfully,
+For SYNGENE INTERNATIONAL LIMITED
+
+PRIYADARSHIN
+I MAHAPATRA
+
+Digitally signed by PRIYADARSHINI MAHAPATRA
+DN: c=IN, o=Personal,
+pseudonym=bc2eb3d598e4b4695dfab584d8c4954317f2c9b2
+76b0ead69f4b6de415c5150d,
+2.5.4.20=3b3032863a60d6cf503dc962d0b81de07d5cef26229a
+00b5f723a1ef57ab0005, postalCode=751015, st=ODISHA,
+serialNumber=df67e39aa5435d22f718c22d0516d97afb120853
+6f4f1860285e06c72d0c9992, cn=PRIYADARSHINI MAHAPATRA
+Date: 2023.03.24 19:24:21 +05'30'
+
+___________________
+Priyadarshini Mahapatra
+Company Secretary and Compliance Officer
+
+
+Syngene International Limited
+Registered Office: Biocon Park, Biocon SEZ, Plot No. 2 & 3,
+Bommasandra Industrial Area, IV Phase, Jigani Link Road, Bengaluru – 560 099,
+Tel: 080-6891 9191, CIN: L85110KA1993PLC014937
+Website: www.syngeneintl.com; E-mail: Investor@syngeneintl.com
+-------------------------------------------------------------------------------------------------------------------------------------POSTAL BALLOT NOTICE
+[Notice pursuant to Section 110 of the Companies Act, 2013, read with Rule 22 of the Companies
+(Management and Administration) Rules, 2014]
+Dear Member(s),
+Notice is hereby given pursuant to the provisions of Section 110 and other applicable provisions, if
+any, of the Companies Act, 2013 (“the Act”), read with the Companies (Management and
+Administration) Rules, 2014 (including any statutory modification or re-enactment(s) thereof for the
+time being in force), circulars issued by the Ministry of Corporate Affairs (“MCA”) vide General Circular
+Nos. 14/2020 dated April 8, 2020, 17/2020 dated April 13, 2020, 22/2020 dated June 15, 2020,
+33/2020 dated September 28, 2020, 39/2020 dated December 31, 2020, 10/2021 dated June 23, 2021,
+3/2022 dated May 05, 2022 and 11/2022 dated December 28, 2022 (“MCA Circulars”), Regulation 44
+of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 and pursuant to other applicable rules and regulations, seeking approval of the
+Members of Syngene International Limited through Postal Ballot for the resolutions set out in this
+Notice. The Company has extended remote e-voting facility for its Members, to enable them to cast
+their votes electronically.
+In compliance with the aforesaid MCA circulars and pursuant to other applicable laws and Regulations,
+this Postal Ballot Notice is being sent only in the electronic form to those Members whose email
+addresses are registered with Syngene International Limited (“the Company”)/Depositories/RTA.
+Accordingly, physical copy of the Notice along with Postal Ballot Form and pre-paid business reply
+envelope are not being sent to the Members. The instructions for remote e-voting are appended to
+this Notice.
+An explanatory statement under Section 102 pertaining to the proposed resolutions setting out the
+material facts concerning the resolutions and the reasons thereof is annexed to this Postal Ballot
+Notice.
+
+1|Page
+
+
+The Board of Directors of the Company (“the Board”) has considered and approved the following
+resolutions on March 22, 2023, subject to the members’ approval through postal ballot:
+1. To approve the Syngene Long Term Incentive Performance Share Plan 2023 and grant of
+Performance Share Units (PSUs) to eligible employees of the Company.
+2. To approve the Syngene Long Term Incentive Outperformance Share Plan 2023 and grant of
+Performance Share Units (PSUs) to eligible employees of the Company.
+3. To approve extending the benefits of the Syngene Long Term Incentive Performance Share Plan
+2023 to the employees of holding company, subsidiary(ies) including future subsidiary(ies).
+4. To approve extending the benefits of the Syngene Long Term Incentive Outperformance Share
+Plan 2023 to the employees of holding company, subsidiary(ies) including future subsidiary(ies).
+5. To approve the provision of money by the Company for the purchase of its own shares by the
+Syngene Employees Welfare Trust for the benefit of employees under Syngene Long Term
+Incentive Performance Share Plan 2023 and Syngene Long Term Incentive Outperformance Share
+Plan 2023.
+6. To approve the termination of Syngene Employee Stock Option Plan 2011 (“the ESOP Plan”).
+The Company has appointed Mr. V Sreedharan, Practicing Company Secretary, Senior Partner of M/s
+V Sreedharan & Associates, Company Secretaries, Bengaluru (FCS 2347; CP 833) and in his absence Mr.
+Pradeep B Kulkarni, Practicing Company Secretary, Bengaluru (FCS 7260; CP 7835) or Ms. Devika
+Sathyanarayana, Practicing Company Secretary, Bengaluru (FCS 11323; CP 17024) as Scrutinizer to
+scrutinize the e-voting process in a fair and transparent manner.
+The Scrutinizer will submit his report to the Chairperson of the Company (‘the Chairperson’) or to any
+other person authorized by the Chairperson. The result of the postal ballot shall be declared on or
+before April 25, 2023 and communicated to the Stock Exchanges, Registrar and Share Transfer Agents
+and shall also be displayed on the website of the Company i.e. https://syngeneintl.com/investorrelations
+
+Date: 22.03.2023
+Place: Bengaluru
+Registered Office:
+Syngene International Limited
+Biocon Park, Biocon SEZ, Plot No. 2 & 3,
+Bommasandra IV Phase, Jigani Link Road,
+Bengaluru – 560 099, Phone: 080-6891 5000
+CIN: L85110KA1993PLC014937
+Website: www.syngeneintl.com
+
+By Order of the Board of Directors
+For Syngene International Limited
+
+Priyadarshini Mahapatra
+Company Secretary
+FCS:8786
+
+2|Page
+
+
+RESOLUTIONS:
+ITEM NO. 1 -TO APPROVE THE SYNGENE LONG TERM INCENTIVE PERFORMANCE SHARE PLAN 2023
+AND GRANT OF PERFORMANCE SHARE UNITS TO ELIGIBLE EMPLOYEES OF THE COMPANY.
+To consider and, if thought fit, to pass the following resolution as a SPECIAL RESOLUTION:
+“RESOLVED THAT pursuant to the provisions of Section 62(1)(b) and other applicable provisions, if
+any, of the Companies Act, 2013 (“the Act”), Securities and Exchange Board of India (Share Based
+Employee Benefits and Sweat Equity) Regulations, 2021 (“SEBI SBEB & SE Regulations”), Securities and
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI
+Listing Regulations”) and all other applicable rules/ notifications/ guidelines / regulations/ circulars
+issued in this regard (including any statutory modification(s) or re-enactment(s) thereof for the time
+being in force) and relevant provisions of the Memorandum and Articles of Association of the
+Company, and subject to such other approval(s), consent(s), permission(s) and sanction(s) as may be
+necessary from the appropriate regulatory authority(ies)/ institution(s) and such conditions and
+modifications as may be prescribed/imposed by the appropriate regulatory authority(ies)/
+institution(s) while granting such approval(s), consent(s), permission(s) and/or sanction(s) and as may
+be agreed by the Board of Directors of the Company (hereinafter referred to as the “Board” which
+term shall be deemed to include the Nomination and Remuneration Committee of the Board or any
+other Committee constituted and empowered by the Board for the purpose, hereinafter referred to
+as ‘the Committee’) the consent of the members of the Company be and is hereby accorded to
+approve, formulate and implement “Syngene Long Term Incentive Performance Share Plan 2023”
+(“the Plan”) through the trust route and the Board be and is hereby authorised to create, issue, offer,
+grant and allot, in one or more tranches, a maximum of such Performance Share Units (“PSUs”) not
+exceeding 22,00,000 PSUs being 0.55% (approximate) of the paid-up capital of the Company as on
+March 15, 2023 (or such other adjusted figure for any bonus, stock splits or consolidations or other
+reorganization of the capital structure of the Company as may be applicable from time to time), which
+are exercisable into not more than 22,00,000 equity shares of face value of Rs. 10/- each at any point
+of time (or such other adjusted figure for any bonus, stock splits or consolidations or other
+reorganization of the capital structure of the Company as may be applicable from time to time) to or
+for the benefit of such person(s) who are in employment, whether working in India or outside India
+and directors whether a whole-time director or not (other than promoters or member of the promoter
+group of the Company, an employee who is a promoter or a person belonging to the promoter group,
+Independent Directors and Directors holding directly or indirectly more than 10% of the outstanding
+Equity Shares of the Company) of the Company including the employees of the subsidiaries or holding
+company (ies) or employees of any future subsidiary Company (ies), and such other employees as may
+be permitted under the applicable laws (hereinafter collectively referred as “Identified Employees”)
+and as may be approved by the Board, from time to time at such price or prices in one or more
+tranches and on such terms and conditions as may be determined by the Board in accordance with
+the applicable laws, and as per the terms of the Plan and to provide for grant and subsequent vesting
+and exercise of PSU’s by identified employees in the manner and method as contained in the Plan and
+described in the explanatory statement.
+3|Page
+
+
+RESOLVED FURTHER THAT subject to the applicable laws, consent of the member(s) of the Company
+be and is hereby accorded to the Board of the Company to implement the Plan through an irrevocable
+trust by the name “Syngene Employees Welfare Trust” (“the Trust”).
+RESOLVED FURTHER THAT the new equity shares to be issued and allotted by the Company in the
+manner aforesaid shall rank pari-passu in all respects with the then existing Equity Shares of the
+Company.
+RESOLVED FURTHER THAT the Board be and is hereby authorized to take requisite steps for the listing
+of the equity shares allotted under the Plan, from time to time, on the Stock Exchanges where the
+equity shares of the Company are listed.
+RESOLVED FURTHER THAT in case of any corporate action(s) such as right issues, bonus issues, split,
+consolidation of shares, or other reorganization of the capital structure of the Company, the ceiling as
+aforesaid of 0.55% (approximate) of the paid-up capital of the Company shall be deemed to be
+increased/decreased, as may be determined by the Board, to facilitate making a fair and reasonable
+adjustment to the entitlements of participants under the plan.
+RESOLVED FURTHER THAT the Company shall conform compliance to the applicable Accounting
+Policies, Guidelines or Accounting Standards as may be applicable from time to time, including the
+disclosure requirements prescribed therein.
+RESOLVED FURTHER THAT the Nomination and Remuneration Committee (“Committee”) be and is
+hereby designated as Compensation Committee pursuant to SEBI SBEB & SE Regulations for
+administration and superintendence of the Plan.
+RESOLVED FURTHER THAT the Board of the Company, subject to compliance with the applicable laws
+and regulations, be and is hereby authorized to modify, change, vary, alter, amend, suspend or
+terminate the Plan not prejudicial to the interests of the Identified Employees and to do all such acts,
+deeds, matters and things as it may in its absolute discretion deem fit for such purpose and also to
+settle any issues, questions, difficulties or doubts that may arise in this regard without being required
+to seek any further consent or approval of the members and to execute all such documents, writings
+and to give such directions and/or instructions as may be necessary or expedient to give effect to such
+modification, change, variation, alteration, amendment, suspension or termination of the Plan and do
+all other things incidental to and ancillary thereof.
+RESOLVED FURTHER THAT the Board be and is hereby authorized to do all such acts, deeds, and things,
+as it may, in its absolute discretion deem necessary including but not limited to appoint Advisors,
+Merchant Bankers, Consultants or Representatives, being incidental for the effective implementation
+and administration of the Plan and to make applications to the appropriate Authorities, for their
+requisite approvals and take all necessary actions and to settle all such questions, difficulties or doubts
+whatsoever that may arise while implementing this resolution.”
+
+4|Page
+
+
+ITEM NO. 2 TO APPROVE THE SYNGENE LONG TERM INCENTIVE OUTPERFORMANCE SHARE PLAN
+2023 AND GRANT OF PERFORMANCE SHARE UNITS TO ELIGIBLE EMPLOYEES OF THE COMPANY.
+To consider and, if thought fit, to pass the following resolution as a SPECIAL RESOLUTION:
+“RESOLVED THAT pursuant to the provisions of Section 62(1)(b) and other applicable provisions, if
+any, of the Companies Act, 2013 (“the Act”), Securities and Exchange Board of India (Share Based
+Employee Benefits and Sweat Equity) Regulations, 2021 (“SEBI SBEB & SE Regulations”), Securities and
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI
+Listing Regulations”) and all other applicable rules/ notifications/ guidelines / regulations/ circulars
+issued in this regard (including any statutory modification(s) or re-enactment(s) thereof for the time
+being in force) and relevant provisions of the Memorandum and Articles of Association of the
+Company, and subject to such other approval(s), consent(s), permission(s) and sanction(s) as may be
+necessary from the appropriate regulatory authority(ies)/ institution(s) and such conditions and
+modifications as may be prescribed/imposed by the appropriate regulatory authority(ies)/
+institution(s) while granting such approval(s), consent(s), permission(s) and/or sanction(s) and as may
+be agreed by the Board of Directors of the Company (hereinafter referred to as the “Board” which
+term shall be deemed to include the Nomination and Remuneration Committee of the Board or any
+other Committee constituted and empowered by the Board for the purpose, hereinafter referred to
+as ‘the Committee’) the consent of the members of the Company be and is hereby accorded to
+approve, formulate and implement “Syngene Long Term Incentive Outperformance Share Plan 2023”
+(“the Plan”) through the trust route and the Board be and is hereby authorised to create, issue, offer,
+grant and allot, in one or more tranches, a maximum of such Performance Share Units (“PSUs”) not
+exceeding 14,00,000 PSUs being 0.35% (approximate) of the paid-up capital of the Company as on
+March 15, 2023 (or such other adjusted figure for any bonus, stock splits or consolidations or other
+reorganization of the capital structure of the Company as may be applicable from time to time), which
+are exercisable into not more than 14,00,000 equity shares of face value of Rs. 10/- each at any point
+of time (or such other adjusted figure for any bonus, stock splits or consolidations or other
+reorganization of the capital structure of the Company as may be applicable from time to time) to or
+for the benefit of such person(s) who are in employment, whether working in India or outside India
+and directors whether a whole-time director or not (other than promoters or member of the promoter
+group of the Company, an employee who is a promoter or a person belonging to the promoter group,
+Independent Directors and Directors holding directly or indirectly more than 10% of the outstanding
+Equity Shares of the Company) of the Company including the employees of the subsidiary or holding
+company (ies) or employees of any future subsidiary Company (ies), and such other employees as may
+be permitted under the applicable laws (hereinafter collectively referred as “Identified Employees”)
+and as may be approved by the Board, from time to time at such price or prices in one or more
+tranches and on such terms and conditions as may be determined by the Board in accordance with
+the applicable laws, and as per the terms of the Plan and to provide for grant and subsequent vesting
+and exercise of PSUs by identified employees in the manner and method as contained in the Plan and
+described in the explanatory statement.
+RESOLVED FURTHER THAT subject to the applicable laws, consent of the member(s) of the Company
+be and is hereby accorded to the Board of the Company to implement the Plan through an irrevocable
+trust by the name “Syngene Employee Welfare Trust” (“the Trust”).
+5|Page
+
+
+RESOLVED FURTHER THAT the new equity shares to be issued and allotted by the Company in the
+manner aforesaid shall rank pari passu in all respects with the then existing Equity Shares of the
+Company.
+RESOLVED FURTHER THAT the Board be and is hereby authorized to take requisite steps for the listing
+of the equity shares allotted under the Plan, from time to time, on the Stock Exchanges where the
+equity shares of the Company are listed.
+RESOLVED FURTHER THAT in case of any corporate action(s) such as right issues, bonus issues, split,
+consolidation of shares, or other reorganization of the capital structure of the Company, the ceiling as
+aforesaid of 0.35% (approximate) of the paid-up capital of the Company shall be deemed to be
+increased/decreased, as may be determined by the Board, to facilitate making a fair and reasonable
+adjustment to the entitlements of participants under the plan.
+RESOLVED FURTHER THAT the Company shall conform compliance to the applicable Accounting
+Policies, Guidelines or Accounting Standards as may be applicable from time to time, including the
+disclosure requirements prescribed therein.
+RESOLVED FURTHER THAT the Nomination and Remuneration Committee (“Committee”) be and is
+hereby designated as Compensation Committee pursuant to SEBI SBEB & SE Regulations for
+administration and superintendence of the Plan.
+RESOLVED FURTHER THAT the Board of the Company, subject to compliance with the applicable laws
+and regulations, be and is hereby authorized to modify, change, vary, alter, amend, suspend or
+terminate the Plan not prejudicial to the interests of the Identified Employees and to do all such acts,
+deeds, matters and things as it may in its absolute discretion deem fit for such purpose and also to
+settle any issues, questions, difficulties or doubts that may arise in this regard without being required
+to seek any further consent or approval of the members and to execute all such documents, writings
+and to give such directions and/or instructions as may be necessary or expedient to give effect to such
+modification, change, variation, alteration, amendment, suspension or termination of the Plan and do
+all other things incidental to and ancillary thereof.
+RESOLVED FURTHER THAT the Board be and is hereby authorized to do all such acts, deeds, and things,
+as it may, in its absolute discretion deem necessary including but not limited to appoint Advisors,
+Merchant Bankers, Consultants or Representatives, being incidental for the effective implementation
+and administration of the Plan and to make applications to the appropriate Authorities, for their
+requisite approvals and take all necessary actions and to settle all such questions, difficulties or doubts
+whatsoever that may arise while implementing this resolution.”
+
+6|Page
+
+
+ITEM NO. 3 - TO APPROVE EXTENDING THE BENEFITS OF THE SYNGENE LONG TERM INCENTIVE
+PERFORMANCE SHARE PLAN 2023 TO THE EMPLOYEES OF HOLDING COMPANY, SUBSIDIARY(IES)
+INCLUDING FUTURE SUBSIDIARY(IES).
+To consider and, if thought fit, to pass the following resolution as a SPECIAL RESOLUTION:
+“RESOLVED THAT pursuant to the provisions of Section 62(1)(b) and other applicable provisions of the
+Companies Act, 2013 (“the Act”) read with Rules made thereunder (including any statutory
+modification(s) or re-enactment thereof), Regulation 6(3)(c) of the Securities and Exchange Board of
+India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 (“SEBI SBEB & SE
+Regulations”), Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (“SEBI Listing Regulations”), the Memorandum and Articles of
+Association of the Company, and any other applicable and prevailing statutory Guidelines/ Circulars
+in that behalf and subject to such other approval(s), consent(s), permission(s), and sanction(s) as may
+be necessary from the appropriate regulatory authority(ies)/ institution(s) and such conditions and
+modifications as may be prescribed/imposed by the appropriate regulatory authority(ies)/
+institution(s) while granting such approval(s), consent(s), permission(s) and/or sanction(s) and as may
+be agreed by the Board of Directors of the Company (hereinafter referred to as the “Board” which
+term shall be deemed to include the Nomination and Remuneration Committee of the Board or any
+other Committee constituted and empowered by the Board for the purpose), the consent of the
+members of the Company be and is hereby accorded to extend the benefits of the Syngene Long Term
+Incentive Performance Share Plan 2023 (“the Plan”) including the grant of Performance Share Units
+(“PSUs”) to such person(s) who are in employment, whether working in India or outside India and
+directors whether a whole-time director or not (other than promoters or member of the promoter
+group of the Company, an employee who is a promoter or a person belonging to the promoter group,
+Independent Directors and Directors holding directly or indirectly more than 10% of the outstanding
+Equity Shares of the Company) of the holding company or subsidiary company (ies) or employees of
+any future subsidiary company (ies), and such other employees as may be permitted under the
+applicable laws (hereafter collectively referred as “Identified Employees”) and as may be approved by
+the Board from time to time, on such terms and conditions, as contained in the Plan.
+RESOLVED FURTHER THAT the new equity shares to be issued and allotted by the Company in the
+manner aforesaid shall rank pari passu in all respects with the then existing equity shares of the
+Company.
+RESOLVED FURTHER THAT the Company shall conform compliance to the applicable Accounting
+Policies, Guidelines or Accounting Standards as may be applicable from time to time, including the
+disclosure requirements prescribed therein.
+RESOLVED FURTHER THAT the Board of the Company, subject to compliance of the applicable laws
+and regulations, be and is hereby authorized to modify, change, vary, alter, amend, suspend or
+terminate the Plan not prejudicial to the interests of the Identified Employees and to do all such acts,
+deeds, matters and things as it may in its absolute discretion deem fit for such purpose and also to
+settle any issues, questions, difficulties or doubts that may arise in this regard without being required
+to seek any further consent or approval of the members and to execute all such documents, writings
+7|Page
+
+
+and to give such directions and/or instructions as may be necessary or expedient to give effect to such
+modification, change, variation, alteration, amendment, suspension or termination of the Plan and do
+all other things incidental to and ancillary thereof.”
+ITEM NO. 4 - TO APPROVE EXTENDING THE BENEFITS OF THE SYNGENE LONG TERM INCENTIVE
+OUTPERFORMANCE SHARE PLAN 2023 TO THE EMPLOYEES OF HOLDING COMPANY,
+SUBSIDIARY(IES) INCLUDING FUTURE SUBSIDIARY(IES).
+To consider and, if thought fit, to pass the following resolution as a SPECIAL RESOLUTION:
+“RESOLVED THAT pursuant to the provisions of Section 62(1)(b) and other applicable provisions of the
+Companies Act, 2013 (“the Act”) read with Rules made thereunder (including any statutory
+modification(s) or re-enactment thereof), Regulation 6(3)(c) of the Securities and Exchange Board of
+India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 (“SEBI SBEB & SE
+Regulations”), Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 (“SEBI Listing Regulations”), the Memorandum and Articles of
+Association of the Company, and any other applicable and prevailing statutory Guidelines/ Circulars
+in that behalf and subject to such other approval(s), consent(s), permission(s), and sanction(s) as may
+be necessary from the appropriate regulatory authority(ies)/ institution(s) and such conditions and
+modifications as may be prescribed/imposed by the appropriate regulatory authority(ies)/
+institution(s) while granting such approval(s), consent(s), permission(s) and/or sanction(s) and as may
+be agreed by the Board of Directors of the Company (hereinafter referred to as the “Board” which
+term shall be deemed to include the Nomination and Remuneration Committee of the Board or any
+other Committee constituted and empowered by the Board for the purpose), the consent of the
+members of the Company be and is hereby accorded to extend the benefits of the Syngene Long Term
+Incentive Outperformance Share Plan 2023 (“the Plan”) including the grant of Performance Share
+Units (“PSUs”) to such person(s) who are in employment, whether working in India or outside India
+and directors whether a whole-time director or not (other than promoters or member of the promoter
+group of the Company, an employee who is a promoter or a person belonging to the promoter group,
+Independent Directors and Directors holding directly or indirectly more than 10% of the outstanding
+Equity Shares of the Company) of the holding company or subsidiary company or employees of any
+future subsidiary company (ies), and such other employees as may be permitted under the applicable
+laws (hereafter collectively referred as “Identified Employees”) and as may be approved by the Board
+from time to time, on such terms and conditions, as contained in the Plan.
+RESOLVED FURTHER THAT the new equity shares to be issued and allotted by the Company in the
+manner aforesaid shall rank pari passu in all respects with the then existing equity shares of the
+Company.
+RESOLVED FURTHER THAT the Company shall conform compliance to the applicable Accounting
+Policies, Guidelines or Accounting Standards as may be applicable from time to time, including the
+disclosure requirements prescribed therein.
+RESOLVED FURTHER THAT the Board of the Company, subject to compliance of the applicable laws
+and regulations, be and is hereby authorized to modify, change, vary, alter, amend, suspend or
+8|Page
+
+
+terminate the Plan not prejudicial to the interests of the Identified Employees and to do all such acts,
+deeds, matters and things as it may in its absolute discretion deem fit for such purpose and also to
+settle any issues, questions, difficulties or doubts that may arise in this regard without being required
+to seek any further consent or approval of the members and to execute all such documents, writings
+and to give such directions and/or instructions as may be necessary or expedient to give effect to such
+modification, change, variation, alteration, amendment, suspension or termination of the Plan and do
+all other things incidental to and ancillary thereof.”
+ITEM NO. 5 - TO APPROVE THE PROVISION OF MONEY BY THE COMPANY FOR THE PURCHASE OF ITS
+OWN SHARES BY THE SYNGENE EMPLOYEES WELFARE TRUST FOR THE BENEFIT OF EMPLOYEES
+UNDER SYNGENE LONG TERM INCENTIVE PERFORMANCE SHARE PLAN 2023 AND THE SYNGENE
+LONG TERM INCENTIVE OUTPERFORMANCE SHARE PLAN 2023.
+To consider and, if thought fit, to pass the following resolution as a SPECIAL RESOLUTION:
+“RESOLVED THAT pursuant to the provisions of Section 67, 62(1)(b), Rule 16 of the Companies (Share
+Capital and Debentures) Rules, 2015 and all other applicable provisions, if any, of the Companies Act,
+2013 and the Rules framed thereunder (including any statutory modification(s) or re-enactment(s)
+thereof for the time being in force), Securities and Exchange Board of India (Share Based Employee
+Benefits and Sweat Equity) Regulations, 2021 (“SEBI SBEB & SE Regulations”), Securities and Exchange
+Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI Listing
+Regulations”), the Memorandum and Articles of Association of the Company, and any other applicable
+and prevailing statutory Guidelines/ Circulars in that behalf, and subject to such other approvals,
+permissions and sanctions as may be necessary and subject to such conditions and modifications as
+may be prescribed or imposed while granting such approvals, permissions and sanctions, which may
+be accepted by the Board of Directors of the Company (hereinafter referred to as the “Board” which
+term shall be deemed to include any Committee, including the Nomination and Remuneration
+Committee which the Board has constituted to exercise its powers, including the powers, conferred
+by this resolution), consent of the members of the Company be and is hereby accorded to the Board
+to grant loan, to provide guarantee or security in connection with a loan granted or to be granted to,
+Syngene Employees Welfare Trust (hereinafter referred to as “Trust”) in one or more tranches not
+exceeding 0.90% of the aggregate of the paid-up share capital at any point of time for the purpose of
+subscription and/or purchase of equity shares of the Company by the trust, in one or more tranches,
+subject to the ceiling of equity shares as may be collectively prescribed under “Syngene Long Term
+Incentive Performance Share Plan 2023 and Syngene Long Term Incentive Outperformance Share
+Plan-2023” (“the Plans”) with a view to deal in such equity shares in line with contemplated objectives
+of the Plans or for any other purpose(s) as permitted under and in due compliance with the provisions
+of the SEBI SBEB & SE Regulations, the Act, Rules and any other applicable laws and regulations.
+RESOLVED FURTHER THAT any loan provided by the Company shall be repayable to and recoverable
+by the Company from time to time during the term of the Plan and/or Employee Benefit Plans, as the
+case may be, subject to exercise price being paid by the employees on exercise of Performance Share
+Units/ Stock Options/ Restricted Stock Units under the respective Employee Benefit Plan.
+
+9|Page
+
+
+RESOLVED FURTHER THAT the Trust shall not deal in derivatives and shall undertake transactions as
+permitted by SEBI SBEB & SE Regulations.
+RESOLVED FURTHER THAT the Trustees of the Trust shall not vote in respect of the shares held by
+such Trust.
+RESOLVED FURTHER THAT for the purposes of disclosures to the stock exchange, the shareholding of
+the Trust shall be shown as non-promoter and non-public shareholding.
+RESOLVED FURTHER THAT the Trustees of the Trust shall ensure compliance with the provisions of
+the SEBI SBEB & SE Regulations, the Act, Rules and all other applicable laws at all times in connection
+with dealing with the shares of the Company including but not limited to maintenance of proper books
+of account, records and documents as prescribed.
+RESOLVED FURTHER THAT the Board of Directors of the Company be and is hereby authorized to
+comply with the legal provisions and do all ancillary and consequential matters and to take such steps
+and to do such acts, deeds, matters and things as they may deem proper and give/send such notices,
+directions as may be necessary to give effect to the above resolution.”
+ITEM NO. 6 - TO APPROVE THE TERMINATION OF SYNGENE EMPLOYEE STOCK OPTION PLAN 2011
+(“THE ESOP PLAN”).
+To consider and, if thought fit, to pass the following resolution as a SPECIAL RESOLUTION:
+“RESOLVED THAT in accordance with the powers vested under the Syngene Employee Stock Option
+Plan 2011 (“the ESOP Plan”), applicable provisions of the Companies Act, 2013 (“the Act”) read with
+Rules made thereunder (including any statutory modification(s) or re-enactment thereof), Securities
+and Exchange Board of India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021
+(“SEBI SBEB & SE Regulations”), Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 (“SEBI Listing Regulations”) and the applicable guidelines
+and clarifications issued by any statutory/regulatory authorities, based on the recommendation of the
+Nomination and Remuneration Committee and the Board of Directors of the Company, the approval
+of the members of the Company be and is hereby accorded to terminate the ESOP Plan with
+immediate effect, as detailed in the annexed explanatory statement.
+RESOLVED FURTHER THAT the termination of the ESOP Plan is not prejudicial to the interests of the
+grantees of the Company or its subsidiaries and shall not affect options already offered and granted
+under this ESOP Plan to any grantee and remain in full force and effect as if the ESOP Plan had not
+been terminated.
+RESOLVED FURTHER THAT upon the termination of the ESOP Plan and meeting all obligations
+thereunder, the consent of the shareholders be and is hereby accorded to transfer the cash and shares
+(existing or future) lying under the ESOP Plan to other existing or future share benefit plans (which
+shall stand modified accordingly) implemented by the Company under the SEBI SBEB & SE Regulations,
+as recommended by the Nomination and Remuneration Committee of the Board from time to time.
+10 | P a g e
+
+
+RESOLVED FURTHER THAT any Director or Key Managerial Personnel of the Company and such other
+persons as may be authorised by them, be and are hereby severally authorised for and on behalf of
+the Company to do all such acts, deeds, matters and things as it may in its absolute discretion deem
+fit to give effect to the above resolution.”
+Date: 22.03.2023
+Place: Bengaluru
+Registered Office:
+Syngene International Limited
+Biocon Park, Biocon SEZ, Plot No. 2 & 3,
+Bommasandra IV Phase, Jigani Link Road,
+Bengaluru – 560 099, Phone: 080-6891 5000
+CIN: L85110KA1993PLC014937
+Website: www.syngeneintl.com
+
+By Order of the Board of Directors
+For Syngene International Limited
+
+Priyadarshini Mahapatra
+Company Secretary
+FCS:8786
+
+11 | P a g e
+
+
+NOTES:
+1. The explanatory statement for the proposed resolutions pursuant to Section 102 and 110 of the
+Companies Act, 2013 read with Rule 22 of the Companies (Management and Administration)
+Rules, 2014 is annexed hereto and forms part of this Notice.
+2. In view of the provisions of Circulars issued by the Ministry of Corporate Affairs vide General
+Circular Nos. Nos. 14/2020 dated April 8, 2020, 17/2020 dated April 13, 2020, 22/2020 dated June
+15, 2020, 33/2020 dated September 28, 2020, 39/2020 dated December 31, 2020, 10/2021 dated
+June 23, 2021, 3/2022 dated May 05, 2022 and 11/2022 dated December 28, 2022 (“MCA
+Circulars”), the Company has sent this Postal Ballot Notice only through e-mail to all the Members,
+whose names appear in the Register of Members/List of Beneficial Owners as received from
+Depositories as on March 17, 2023 (the cut-off date) and who have registered their e-mail address
+with the Company /Depository Participant (DP).
+3. Members holding shares in physical form and who have not yet registered their e-mail address
+are requested to register the same with the Company by sending an e-mail to
+einward.ris@kfintech.com or investor@syngeneintl.com. Members holding shares in electronic
+form are requested to get their e-mail address registered with their respective DP. Thereafter, the
+Company would endeavour to send the Postal Ballot Notice to such members to enable them to
+cast their vote through e-voting.
+4. Resolution passed by the members through Postal Ballot will be deemed to have been passed as
+if it has been passed by them in the General Meeting.
+5. Voting rights shall be reckoned on the paid-up value of shares registered in the name of the
+members as on March 17, 2023.
+6. In compliance with Sections 108 and 110 of the Companies Act, 2013 and the Rules made
+thereunder, the Company has provided the facility to the members to exercise their votes
+electronically and vote on the resolution through the e-voting facility arranged by KFin
+Technologies Limited (KFintech). The instructions for electronic voting are annexed to this Notice.
+7. The Postal Ballot Notice will also be available on the Company’s website www.syngeneintl.com,
+websites of the Stock Exchanges i.e. BSE Limited and National Stock Exchange of India Limited at
+www.bseindia.com and www.nseindia.com respectively and on the website of KFintech at
+https://evoting.kfintech.com
+8. A member cannot exercise his vote by proxy on postal ballot.
+9. All documents referred to in this Notice are available for inspection by the Members at the
+Registered Office of the Company on all working days except Saturdays, Sundays and National
+Holidays between 9:00 hours to 17:00 hours for a period of 30 days from the date of dispatch of
+this Notice. The documents are also available for inspection by the Members in electronic Form.
+
+12 | P a g e
+
+
+Members who wish to inspect may send their request
+investor@syngeneintl.com before 17:00 hours on April 23, 2023.
+
+through
+
+an
+
+email at
+
+10. Corporate/Institutional Members (i.e. other than Individuals, HUF, NRI etc.) are required to send
+a scanned, certified copy (PDF Format) of the Board Resolution/Authority Letter etc., together
+with an attested specimen signature(s) of the authorised representative(s), to the Scrutinizer’s
+email ID at sree@sreedharancs.com with a copy marked to evoting@kfintech.com and
+investor@syngeneintl.com. The scanned image of the above-mentioned documents should be in
+the naming format “Corporate Name Event No.” The documents should reach the Scrutinizer on
+or before 17:00 hours on April 23, 2023.
+11. Scrutinizer will submit his report to the Chairperson of the Company (‘the Chairperson’) or to any
+other person authorized by the Chairperson. The result of the postal ballot shall be declared on or
+before April 25, 2023 and communicated to the Stock Exchanges, Registrar and Share Transfer
+Agents and shall also be displayed on the website of the Company i.e.
+https://www.syngeneintl.com/investors/share-holder-services/
+12. The date of approval of the resolution by postal ballot shall be April 23, 2023, the last day for evoting, which shall be the date on which the resolution would be deemed to have been passed, if
+approved by the requisite majority.
+13. SEBI vide its Circular No. SEBI/HO/MIRSD/MIRSD_RTAMB/P/ CIR/2021/655 dated November 3,
+2021 read with Circular No. SEBI/HO/MIRSD/ MIRSD_RTAMB/ P/CIR/2021/687 dated December
+14, 2021, has mandated that investors holding shares in physical form shall mandatorily furnish
+PAN, KYC details including contact details, bank account details, nomination and specimen
+signature with the Company/RTA in specified forms. Effective January 1, 2022, grievance
+redressal/service requests can be availed with the RTA only after the required documents and
+complete data as mandated above are furnished and updated in the physical folios.
+Further, in case any one or more of the cited documents or details as stated in the said circular
+are not registered with Company/RTA, within March 31, 2023, then such folios shall be frozen by
+the Company/RTA.
+Please note that it is also mandatory to link PAN with Aadhaar number. As directed by the Central
+Board of Direct Taxes (CBDT), PAN shall be linked with Aadhaar by March 31, 2023 or any such
+date as may be specified by CBDT. Investors who are yet to link their PAN with Aadhaar number
+are requested to complete the same before March 31, 2023. Securities held in physical folios
+which have no PAN registered or have invalid PAN registered or no PAN linked with their Aadhaar
+number in the records of the RTA/Company, as on the notified cut-off date of March 31, 2023 or
+any other date as may be specified by the CBDT, shall also be frozen.
+14. The formats for Nomination and Updation of KYC details in accordance with the SEBI circular are
+available on the Company’s website at https://www.syngeneintl.com/investors/share-holderservices/physical-shareholders/
+
+13 | P a g e
+
+

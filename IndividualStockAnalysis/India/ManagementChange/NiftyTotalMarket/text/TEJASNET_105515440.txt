@@ -1,0 +1,1324 @@
+May 29, 2023
+The Secretary
+National Stock Exchange of India Ltd
+Exchange Plaza, C/1, Block G,
+Bandra Kurla Complex, Bandra (East)
+Mumbai – 400 051
+NSE Symbol: TEJASNET
+
+The Secretary
+BSE Limited
+P J Towers,
+Dalal Street,
+Mumbai – 400 001
+BSE Scrip Code: 540595
+
+Dear Sir/Madam,
+
+Re: Notice of 23rd Annual General Meeting (‘AGM’) and Annual Report 2022-23
+This is in continuation of our letter dated May 19, 2023.
+We would like to inform that the 23rd AGM of the Company is scheduled to be held on
+Tuesday, June 20, 2023 at 2.30 P.M. (IST) through Video-Conference (VC) or Other Audio
+Visual Means (OAVM) pursuant to the General Circulars issued by the Ministry of Corporate
+Affairs and by the Securities and Exchange Board of India.
+In this regard please find attached the Notice of the 23rd AGM and the Annual Report for the
+year ended March 31, 2023. The same is made available on the Company’s website at
+www.tejasnetworks.com/annual-general-meeting.php
+Please note that the Notice of the 23rd AGM and the Annual Report will be sent only in
+electronic mode to the email addresses of the members which are registered with the
+Company/ Registrar and Share Transfer Agent (RTA) and Depositories. The physical copies
+of the Notice and the Annual Report will not be sent to the Members.
+In compliance with the provisions of Companies Act, 2013, rules framed thereunder and
+Regulation 42 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, the Company has fixed the following dates in connection with the 23rd AGM:
+Relevant date / Cut-off date to vote on AGM resolutions
+
+June 13, 2023
+
+Book Closure (Register of Members) date for AGM
+
+June 13, 2023 to June 20, 2023
+(both days inclusive)
+
+Commencement of e-voting
+
+June 15, 2023 at 9.00 A.M. (IST)
+
+End of e-voting
+
+June 19, 2023 at 5.00 P.M. (IST)
+
+AGM
+
+June 20, 2023 at 2:30 P.M. (IST)
+
+We request you to please take the same on record.
+Yours sincerely
+For Tejas Networks Limited
+Digitally signed by
+
+RANGACHARI RANGACHARI
+RAVIKRISHNAN
+RAVIKRISHNAN Date: 2023.05.29 17:59:02
++05'30'
+
+N R Ravikrishnan
+General Counsel, Chief Compliance Officer
+& Company Secretary
+
+
+ANNUAL REPORT
+
+2022-23
+
+Building Next-Generation
+Telecom Networks for
+India and the World
+ANNUAL REPORT 2022 - 23
+
+1
+
+
+Table of Contents
+
+I. Corporate Overview						
+02-46
+II. Statutory Reports
+a. Board’s Report and Annexures				
+
+47-83
+
+b. Management Discussion and Analysis		
+
+84-101
+
+TABLE OF CONTENTS
+
+c. Corporate Governance Report				 102-121
+d. Shareholder’s Information				 122-128
+e. Risk Management Report				 129-133
+f. Business Responsibility & Sustainability Report		 134-164
+
+III. Financial Statements
+a. Standalone Financial Statements			
+
+165-216
+
+b. Consolidated Financial Statements			
+
+217-273
+
+III. Notice of the Annual General Meeting			 274-299
+
+Forward-looking Statements
+In this Annual Report, we have disclosed forward-looking information to enable investors to comprehend
+our prospects and take investment decisions. This report and other statements - written and oral – that
+we periodically make contain forward-looking statements that set out anticipated results based on the
+management’s plans and assumptions. We have tried wherever possible to identify such statements by using
+words such as ‘anticipate’, ‘estimate’, ‘expects’, ‘projects’, ‘intends’, ‘plans’, ‘believes’, and words of similar
+substance in connection with any discussion of future performance.
+
+ANNUAL REPORT 2022 - 23
+
+1
+
+
+Corporate Overview
+
+About the Company
+WHO WE ARE
+
+WHAT WE DO
+
+Founded in 2000 and headquartered in
+Bengaluru, Tejas is India’s largest R&D-driven
+telecom equipment company, founded by
+technocrats, which successfully grew from being
+a startup to become India’s first deep-technology
+product company to be publicly listed.
+
+We design and manufacture high-performance
+wireline and wireless networking products
+for telecom service providers, internet service
+providers, utilities, defence and government
+entities in over 75 countries.
+
+OUR VISION
+
+OUR MISSION
+
+To build a pioneering, innovation-driven, global
+telecom and networking product company.
+
+To innovate leading-edge, yet pragmatic, telecom
+and networking products that provide the highest
+value to our customers world-wide.
+
+FINANCIAL YEAR 2022-23 HIGHLIGHTS
+
+Highest Ever Net
+Revenue of ` 920 Crore
+YoY growth 67%
+
+Highest Ever Order Book
+of ` 1,934 Crore
+YoY growth 65%
+
+Won ` 696 Crore Order to
+Supply IP/MPLS Routers for
+a Pan-India Network
+
+Added 4G/5G RAN to
+Complement our Optical and
+Broadband Products
+
+ANNUAL REPORT 2022 - 23
+
+2
+
+
+Corporate Overview
+
+Snapshot of FY 2022 - 23
+Based on Ind AS Consolidated Financial Statements
+
+Particulars
+
+in ` Crore except per share data
+
+FY 2023
+
+FY 2022
+
+Change(%)
+
+Revenue from operations
+
+919.57
+
+550.59
+
+67%
+
+Gross Profit
+
+239.42
+
+174.00
+
+38%
+
+Operating profit/(loss) after depreciation and amortization(1)
+
+(105.57)
+
+(157.24)
+
+33%
+
+Profit/(loss) before tax
+
+(42.65)
+
+(117.13)
+
+64%
+
+Profit/(loss) after tax
+
+(36.41)
+
+(62.71)
+
+42%
+
+EPS (par value of `10 each) : Basic
+
+(2.46)
+
+(5.97)
+
+59%
+
+Diluted
+
+(2.46)
+
+(5.97)
+
+59%
+
+FY 2023
+
+FY 2022
+
+Change
+
+1,306.36
+
+1,102.18
+
+204.18
+
+934.59
+
+480.34
+
+454.25
+
+544.30
+
+162.90
+
+381.40
+
+Total Assets
+
+3,602.03
+
+2,110.12
+
+1,491.91
+
+Total Equity
+
+2,972.96
+
+1,930.25
+
+1,042.71
+
+Net cash inflow/(outflow) from operations
+
+(380.14)
+
+(17.33)
+
+(362.81)
+
+Free cash inflow/(outflow)
+
+(629.26)
+
+(134.67)
+
+(494.59)
+
+DSO (days)(5)
+
+161
+
+234
+
+(73)
+
+DPO (days)(6)
+
+81
+
+113
+
+(32)
+
+Inventory Days (7)
+
+301
+
+289
+
+12
+
+Financial Performance
+(1)
+
+Particulars
+Financial Position
+Cash and cash equivalents(2)
+Net working capital(3)
+Fixed assets (including assets under development)
+
+(4)
+
+FY23 includes Saankhya Labs Private Limited and its subsidiaries from July 01, 2022 (for nine months).
+Refer note no.32 of consolidated financial statements
+(2)
+Cash and cash equivalents include fixed deposits classified under other bank balances, deposits with financial institutions and investment
+in mutual funds. Cash and cash equivalents increased on account of receipt of ` 837.50 crore and ` 1,012.50 crore from Panatone Finvest
+Limited during the FY22 and FY23 respectively towards subscription of share capital.
+(3)
+Excluding the current assets considered in cash and cash equivalents.
+(4)
+Excluding right of use assets and goodwill and for FY23 includes an amount of ` 220.47 crore of technical know-how pursuant to acquisition
+of controlling interest in Saankhya Labs Private Limited, as part of Purchase Price Allocation (PPA)
+(5)
+DSO = Average receivables / Revenue from operations*365
+(6)
+DPO = Average trade payables / Purchases*365
+(7)
+Inventory days = Average inventory / Cost of material consumed*365
+(1)
+
+ANNUAL REPORT 2022 - 23
+
+3
+
+
+Corporate Overview
+
+Financial Trends
+(1)
+
+EBIT
+
+Revenue from Operations
+
+(2)
+
+Profit/(Loss) after tax (2)
+
+in ` cr
+920
+
+1000
+
+in ` cr
+
+217
+
+in %
+
+in ` cr
+
+30
+20
+10
+0
+-10
+-20
+-30
+
+100
+
+in %
+
+750
+500
+
+551
+
+515
+
+200
+
+200
+
+205
+
+100
+0
+
+250
+351
+
+310
+
+703
+
+FY22
+
+FY23
+
+FY22
+
+FY21
+
+-100
+
+0
+FY21
+
+1%
+3
+
+-200
+
+FY23
+
+(106)
+(11%)
+
+(157)
+
+0
+
+FY21
+
+-50
+
+FY22
+
+-100
+
+(63)
+(11%)
+
+(29%)
+
+Domestic
+
+Export
+
+EBIT
+
+Revenue
+
+(3)
+
+Operating Expenses (Net)
+
+in %
+
+300
+30%
+
+31
+
+167
+
+30
+
+142
+
+28%
+259
+24%
+
+28%
+
+28
+
+FY22
+
+FY21
+
+Operating Expenses
+
+26
+
+FY23
+
+131
+
+106
+
+100
+
+in %
+
+200
+30
+
+150
+
+20
+
+100
+
+10
+
+50
+
+0
+
+0
+
+173
+
+177
+
+FY22
+
+FY21
+
+Opex as % of Revenue
+
+Net Expense
+
+22
+
+21%
+
+21
+
+115
+
+102
+
+20
+
+FY23
+
+19
+
+19%
+
+80
+
+66
+
+0
+
+PAT as % of Revenue
+
+20%
+
+51
+
+40
+
+(36)
+(4%)
+
+in ` cr
+
+82
+
+21%
+
+27
+0
+
+in %
+
+29
+
+28%
+
+100
+
+in ` cr
+
+200
+
+FY23
+
+SG&A Expenses
+
+300
+
+255
+
+200
+
+PAT
+
+EBIT as % of Revenue
+
+R&D Expenses
+
+in ` cr
+
+15
+10
+5
+0
+-5
+-10
+-15
+
+7%
+38
+
+50
+
+FY21
+
+FY22
+
+SG&A Expenses
+
+Capitalised
+
+18
+
+FY23
+
+SG&A as % of Revenue
+
+R&D Expenses as % of Revenue
+
+Net Working Capital
+
+Net Worth(4)
+in ` cr
+
+2,973
+
+3000
+
+(5)
+
+Cash and cash Equivalents
+
+(6)
+
+in days
+
+in ` cr
+371
+
+360
+
+1000
+
+2000
+
+1,593
+500
+
+1,134
+1000
+
+318
+
+935
+
+447
+
+340
+
+in ` cr
+1500
+
+480
+
+300
+280
+260
+
+FY21
+
+FY22
+Net Worth
+
+FY23
+
+0
+
+FY22
+
+FY23
+
+Net working capital
+
+WC Days
+
+FY21
+
+1,306
+
+1200
+
+320
+
+317
+
+250
+
+0
+
+380
+
+240
+
+1,102
+
+900
+600
+364
+300
+0
+
+FY21
+
+FY22
+
+FY23
+
+Cash and cash equivalents
+
+FY23 includes Saankhya Labs Private Limited and its subsidiaries from July 01, 2022 (for nine months).
+Revenue for FY21 is net of component sales amounting to ` 11.78 crore
+(2)
+Includes the impact of allowance for expected credit loss of ` 88 crore for FY22 and reversal of ` 33 crore for FY23
+(3)
+Excludes allowance for expected credit loss
+(1)
+
+Net worth for FY22 excludes ` 337.50 crore of money received against share warrants.
+Net working capital days = Net working capital (excluding current assets considered in cash and cash equivalents) / Revenue from operations*365
+(6)
+Cash and cash equivalents include fixed deposits classified under other bank balances, deposits with financial institutions and investment in mutual funds.
+Cash and cash equivalents increased on account of receipt of ` 837.50 crore and ` 1,012.50 crore from Panatone Finvest Limited during the FY22 and FY23
+respectively towards subscription of share capital.
+(4)
+(5)
+
+ANNUAL REPORT 2022 - 23
+
+4
+
+
+Corporate Overview
+
+Message from the Chairman
+N. GANAPATHY SUBRAMANIAM
+Non-Executive Chairman &
+Non-Independent Director
+
+Being a global telecom OEM
+requires deep technology expertise
+across multiple domains, strong
+balance sheet, long-term investment outlook and
+deep customer relationships. I am happy to state
+that all these ingredients for success are available
+to your company.
+
+
+Corporate Overview
+
+Dear Shareholders,
+I am filled with pride as I write this brief letter to you, as
+your Chairman.
+During FY23, we navigated many tough issues on supply
+chain, continued our investments in the wireless product
+development that ended the year with good top line
+growth and a strong order book. Integration of Saankhya
+Labs with Tejas is progressing well, as we are embarking
+on a transformation agenda for your company. This
+transformation would lead to your company becoming a
+telecom OEM of significance by (a) building reliable and
+high-performing telecom equipment, (b) the products
+are differentiated by being software driven and (c) with
+a strong sense of innovation towards our sustainability
+goals.
+
+Being a global telecom OEM requires deep technology
+expertise across multiple domains, strong balance
+sheet, long-term investment outlook and deep customer
+relationships. I am happy to state that all these ingredients
+for success are available to your company. Besides, we need
+to be moving beyond compliance to standards and establish
+a strong innovation and research capability to foresee the
+future and contribute to international standards.
+Your company has successfully developed a comprehensive
+portfolio of end-to-end optical, GPON/XGS-PON and
+4G/5G products, which are installed internationally and
+have won many global awards for innovation. I am pleased
+to report that your company acted with agility, took supply
+chain decisions, made changes to our processes and
+systems to maximize our capacity to deliver and set the
+platform for future growth. In FY23, your company was
+declared eligible under the design linked PLI scheme and
+we have committed to make an investment of ` 750 crore
+over the scheme period.
+
+As you all are aware, we have been conducting trials with
+Bharat Sanchar Nigam Limited (BSNL) for our 4G/5G
+Radios. The products have been well tested in a real
+network landscape for some of the exacting KPIs related
+to coverage, capacity and experience of a mobile network.
+We are playing our part as a consortium partner to deliver
+on the opportunity of powering one of the most modern
+4G/5G mobile networks in the country. This will certainly
+create international opportunities as well which will
+enable the company to gain global economies of scale to
+compete effectively in India and abroad. This will no doubt
+put enormous onus on us – the Tejas team– and we are
+gearing ourselves to scale our operations along multiple
+dimensions.
+On behalf of the Board of Directors of Tejas Networks,
+we thank the respective Governments, nodal agencies of
+India, the Government of Karnataka, and all Government
+agencies, Governments of various countries where we have
+business operations. We are grateful to all our customers,
+employees, shareholders, suppliers, and bankers, for
+their consistent and tireless support even in the most
+challenging times.
+We are truly excited about our prospects and are confident
+that as we execute on our strategy, we will continue to
+deliver positive outcomes for all our stakeholders in the
+coming years.
+Warm regards,
+
+N. Ganapathy Subramaniam
+Chairman
+Bengaluru
+April 21, 2023
+
+ANNUAL REPORT 2022 - 23
+
+6
+
+
+Corporate Overview
+
+From the CEO and MD’s Desk
+
+SANJAY NAYAK
+CEO & Managing Director
+
+In FY23 we delivered solid operational
+performance and closed the year with
+the highest-ever annual revenues in
+our history. During the year, we
+witnessed strong business momentum
+resulting in an all-time high Order
+Book of ` 1,934 Crore.
+
+
+Corporate Overview
+
+Dear Shareholders,
+In FY23 we delivered solid operational performance and
+closed the year with the highest-ever annual revenues in
+our history. During the year, we witnessed strong business
+momentum resulting in an all-time high order book of
+` 1,934 crore. Coupled with a good visibility of new
+wireline and wireless orders in the pipeline, we expect to
+significantly accelerate our revenue growth in FY24 and
+beyond. The summary of our FY23 financial performance,
+including the consolidated accounts of Saankhya Labs (for
+nine months), is shown below.
+•
+
+Net Revenue was at ` 919.6 crore; YoY growth of
+67%
+
+•
+
+Loss After Tax was ` 36.4 crore
+
+•
+
+Net Working Capital increased to ` 935 crore, mainly
+due to increased inventory levels
+
+•
+
+Our Order Book at year-end was ` 1,934 crore,
+mainly driven by optical product wins.
+
+While lead time challenges continue for certain
+semiconductor components, the company made significant
+improvements in its supply chain processes to deliver four
+consecutive quarters of quarter-on-quarter and
+year-on-year revenue growth during FY23.
+While
+continuing with our model of asset-light manufacturing,
+we significantly expanded our manufacturing capacity by
+signing up four new EMS (Electronics Manufacturing
+Services) partners in India, so that we are well geared to
+successfully execute on our aggressive growth of orders for
+FY24 and beyond.
+
+During the year, we made significant progress on our
+wireless program for developing 4G and 5G products. Our
+focus has been on building world-class RAN (Radio Access
+Network) products and we are collaborating with other
+ecosystem partners in India (TCS and C-DOT) to deliver
+an end-to-end 4G and 5G stack. We now have a diverse
+range of high-power 4G/5G radio units, operating in
+multiple frequency bands, supporting both TDD and FDD
+multiplexing technologies, while delivering advanced
+features. Tejas is currently one of the few telecom
+equipment companies in the world to offer both 3GPP and
+O-RAN compliant products for 5G RAN.
+In the wireline segment, we have a very strong end-to-end
+portfolio of products ranging from access, aggregation to
+the core which can serve many applications from Gigabits
+to Terabits speeds. In order to cater to the ever-increasing
+demand for carrying high-speed data over longer distances,
+we are enhancing our optical networking products to
+support long-haul transmission, 1.2 Tbps capacity per
+wavelength and multi-terabit OTN switching. Similarly, we
+are upgrading our FTTX products based on GPON/XGSPON technologies to support 25G and 50G speeds making
+it ideal for non-residential applications such as enterprise
+broadband and 5G fronthaul. We are also making
+significant investments in developing higher-capacity
+packet switching and routing products based on IP/MPLS
+technologies with associated software protocols to address
+the needs of next-generation access, campus and metro
+networks.
+India Business
+
+The cash position of the company remains strong at
+` 1,306 crore in cash and cash equivalents with no debt.
+With our strong balance sheet, we are confident on our
+ability to execute large orders and scale-up our business
+over the next few years. In FY23, our company had
+acquired 64.40% of Saankhya Labs and for the balance
+35.60% equity shares we filed for the amalgamation
+through the National Company Law Tribunal (NCLT)
+process, which is currently underway.
+Technology and Products
+Being in the technology business, we continued to maintain
+our focus on R&D and innovation, to ensure that we invest
+and build globally competitive products. During the year
+we invested 28% of our revenues (on fully expensed basis)
+on R&D, while increasing our R&D headcount by more
+than 60%. We have significantly expanded our product
+portfolio, which now consists of optical and packet
+transport, fiber access (FTTX), as well as wireless (4G/5G/
+SATCOM) products, which can be used to build an end-toend telecom network.
+
+In FY23, we had strong growth momentum in our India
+business which contributed 76% of our revenues, compared
+to 64% in FY22. India-Government business grew 158.2%
+YoY and contributed 26% of our net revenues of which
+business from BSNL/BBNL constituted 8% while critical
+infrastructure business the remaining 18%. Besides
+winning orders for our optical products, in FY23, we won
+against top-tier global router vendors and received a large
+order of ` 696 crore from BSNL, for a pan-India IP/MPLS
+based Access and Aggregation Network (MAAN). This is
+the single largest order we have received till date in our
+company’s history.
+For our wireless 4G RAN equipment, we successfully
+completed a rigorous Proof-of-Concept (PoC) trial in India
+and also completed equipment supplies for initial 200
+sites, as a part of a large pan-India 4G network. The
+significant progress we made in field-hardening this
+complex technology along with our proven manufacturing
+operations, sets us up in a very strong footing, as we
+prepare to roll out a global-scale wireless network during
+FY24.
+
+ANNUAL REPORT 2022 - 23
+
+8
+
+
+Corporate Overview
+
+We continued to witness strong momentum for our
+wireline products in the critical infrastructure segment,
+namely, power, railways, oil & gas and defence, that
+requires a wide range of secured, trusted products.
+In FY23, India-Private business contributed 50% of our net
+revenues with a YoY growth of 79.3%. We continued to
+supply our GPON and DWDM products to a leading Tier-1
+operator and were selected for multi-city enterprise GPON
+and PTN applications by two leading ISPs in the country.
+We registered several wins with our system integration
+partners for our Ethernet/IP switches in video surveillance,
+smart cities, campus networks, connectivity of banks, and
+other security-sensitive business verticals.
+We expect India business to continue to be a large majority
+of our revenues over the next 2-3 years. We see a strong
+capex cycle for telecom equipment, fuelled by ongoing 5G
+rollouts, increase in fiber-broadband penetration and
+increased focus by the Government on connectivity in
+rural areas.
+Given the strategic importance of a secure telecom
+infrastructure, Government of India has a strong focus on
+achieving “Atmanirbharta” (self-reliance) in telecom
+equipment - both for wireless as well as wireline segments.
+In the new global geopolitical situation, there is a large
+business opportunity for Indian telecom equipment
+vendors like us to become large exporter of trusted telecom
+products to the world. Through its proactive policy
+interventions, Government of India is committed to
+growing this sector. We expect to benefit from policies
+such as PMI (Preference to Make in India), Design-linked
+PLI (Production Linked Incentive), TTDF (Telecom
+Technology Development Fund) and National Cyber
+Security Coordinator’s (NCSC) Trusted Sources directives.
+In FY23, the company has been approved under
+Government of India’s Design Linked Incentive (DLI) for
+Telecom and Networking products with an investment
+commitment of ` 750 crore over the scheme period.
+Besides this, our company and our products have been
+approved under NCSC’s Trusted Sourcing norms.
+International Business
+On a YoY basis, international business grew by 8.5% and
+contributed 24% of our net revenues in FY23 compared to
+36% in FY22. Given our manufacturing and delivery
+challenges due to semiconductor component shortages,
+we were not in a position to sign-up many new customers
+and we could not expand our international revenues.
+However our differentiated offerings such as 100G/200G+
+alien wavelengths, micro-OTN with edge grooming, multiterabit OTN cross-connects and dense circuit emulation
+continued to gain good traction among our incumbent
+customer base. One of Africa’s largest Carrier of Carriers
+has provisioned hundreds of 100G/200G alien wavelengths
+across the continent using Tejas TJ1600 to upgrade their
+legacy 10G DWDM infrastructure.
+
+Going forward, we see very strong growth opportunities in
+the international markets. The recent geopolitical
+developments have motivated customers to move away
+from vendors from a certain country, given the security
+concerns and the need for diversifying their supplier base.
+This is resulting in large-sized “rip-and-replace”
+opportunities where we can be a very credible alternative
+and a source of trusted, reliable, high quality, technicallysound and cost-competitive products. Your company will
+try and capture this opportunity by leveraging the Tata
+brand and their deep relationships with large global
+telecom service providers.
+Innovation and Awards
+In FY23, we reconfirmed our status as a leading innovator
+in the telecom industry and were widely recognized for
+our product and business excellence. As of March 31st
+2023, Tejas and Saankhya had cumulatively filed 445
+global patent applications and owned a rich portfolio of
+330+ semiconductor IPs.
+We continued to push significant innovation in our
+products. Our flagship product, TJ1400 UCB, was selected
+as the “Broadband Innovation of the Year” at the sixth
+Mobile Breakthrough Awards in California, USA from over
+2700 global nominations. TJ1400 UCB was also recognized
+as the “Best Made in India Telecom Innovation” at the
+2022 India Mobile Congress. TJ1400 UCB is a unique
+product that converges multiple functions such as 4G/5G
+RAN, GPON/XGS-PON OLT for fiber-broadband access
+and MPLS-TP/IP/MPLS based 4G/5G backhaul in a
+compact shelf.
+India’s leading telecom publication, Voice and Data,
+honoured our contribution to developing and
+commercializing India’s first indigenous 4G telecom stack
+by jointly conferring the “Telecom Person of the Year”
+award to Tejas, TCS, C-DOT and BSNL.
+Our People and Community
+As an R&D-driven company, hiring and retaining premier
+technical talent is critical to the company’s long-term
+success. In FY23, we continued to accelerate hiring across
+all key functions to support our growth plans. As of March
+31st 2023, on a standalone basis, the company had 1305
+employees on its rolls which is a 41% increase over the last
+fiscal. Over 60% of our employees are in R&D with an
+average industry experience of 8.5 years and nearly 30%
+have advanced degrees in engineering. In FY22, the
+company had launched an in-house “Tejas Academy”, a
+boot-camp based approach to attract and train highpotential young engineers from across the country, which
+has proven quite effective in meeting our entry-level
+recruitment needs. In spite of intense competition in the
+talent market, we continued to attract and retain mid and
+senior-level persons with requisite skills due to our
+superior work content and culture, focused professional
+
+ANNUAL REPORT 2022 - 23
+
+9
+
+
+Corporate Overview
+
+development programs, attractive performance rewards
+and growing employer brand in the market.
+As an environmentally responsible company, we envision a
+world where sustainability, equity, innovation, and
+collaboration intersect to create a cleaner, greener, and
+more just planet for all. We are committed to taking bold
+and decisive action to realize this vision and pave the way
+towards a sustainable future by adopting global best
+practices in Environmental, Social and Governance (ESG)
+areas and ensure long-term value creation for all
+stakeholders. We have plans to use full solar power
+generation for our manufacturing facility in Bangalore,
+which will be commissioned during FY24.
+Looking Ahead
+It was with mixed emotions that I announced my retirement
+after serving as the company’s CEO and MD for over 23
+years, since inception. As a co-founder, I have had the
+privilege of leading the company from a startup to
+becoming India’s first publicly-listed deep-technology
+telecom products company. I am proud of what we have
+built as a company, having a rich portfolio of world-class
+products for the telecom industry and a launchpad for
+future growth as a part of the Tata Group. I have decided to
+retire when the company has one of the best year in terms
+of revenues and order book and we have built a solid
+
+foundation for exponential growth. My successor, Anand
+Athreya, brings a wealth of global experience and strong
+domain knowledge in telecom and networking areas.
+Under the guidance of our Chairman, Mr. N.G
+Subramaniam and Tatas, I am confident that the company
+is well poised to grow exponentially and become a globallyleading telecom and networking OEM.
+Over the years, I have had the privilege of working closely
+with many investors, Board members and colleagues, who
+shared my passion and vision to build India’s first R&Ddriven, global telecom equipment company. I would like to
+sincerely express my gratitude to all of you, for giving me
+this exciting opportunity and reposing your confidence in
+me. I thank each and every one of you for extending your
+unstinted support to me during this exciting journey of 23
+years. I wish our company all success and great times
+ahead.
+With Warm regards,
+Sincerely,
+Sanjay Nayak
+CEO and Managing Director
+Bengaluru
+April 21, 2023
+
+ANNUAL REPORT 2022 - 23
+
+10
+
+
+Corporate Overview
+
+Board of Directors
+
+N. Ganapathy Subramaniam (NGS) is the COO of TCS since February
+2017. NGS is also the Chairman of Tata Elxsi. Prior to taking over the
+COO’s role he served as the Executive Vice President and Head of TCS
+Financial Solutions, a strategic business unit of TCS.
+
+N. GANAPATHY
+SUBRAMANIAM
+
+He has held many key leadership positions in TCS across Client
+Delivery, Business Development, integration of businesses and Product
+Development. He has been a part of TCS and the Indian IT Industry
+for the past 38 years. He has played a strategic role in several landmark
+projects that TCS undertook across geographies. He has in-depth
+knowledge on technology trends and systems policies of leading
+corporations. NGS joined TCS in 1982 after completing his Masters
+in Mathematics from University of Madras and has had the benefit of
+attending various training programs including the Executive program
+for Growing Companies at Stanford University.
+
+NON-EXECUTIVE CHAIRMAN &
+NON-INDEPENDENT DIRECTOR
+
+Chandrashekhar Bhaskar Bhave served as the Chairman of Securities
+and Exchange Board of India (SEBI), India’s capital market regulator,
+from 2008 to 2011. Prior to this, he was the Chairman and Managing
+Director of National Securities Depositories Limited, (NSDL) from its
+inception in 1996 till 2008. He is a 1975 batch Indian Administrative
+Services (IAS) officer and has worked with the Central and State
+Governments in various capacities and roles. He has won several
+awards from the Government of Maharashtra for his outstanding work.
+
+CHANDRASHEKHAR
+BHASKAR BHAVE
+NON-EXECUTIVE INDEPENDENT
+DIRECTOR
+
+ANNUAL REPORT 2022 - 23
+
+11
+
+
+Corporate Overview
+
+P R Ramesh was the Chairman of Deloitte India and has over 40 years of
+experience. Ramesh also served as a member of Deloitte Global Board
+and Deloitte Asia Pacific Board. He has served clients in manufacturing,
+banking and financial services, technology, media, telecommunications,
+energy and resources and consumer business sectors throughout his
+professional career.
+
+P R RAMESH
+NON-EXECUTIVE INDEPENDENT
+DIRECTOR
+
+P R Ramesh has been associated with various Regulatory bodies such as
+SEBI Committee on Disclosures and Accounting Standards; Committee
+for Reforming the Regulatory Environment for doing Business in
+India, set up by Government of India; Technical Committee to review
+the form and presentation of the Balance Sheet of the Reserve Bank
+of India; Insurance Regulatory and Development Authority Standing
+Committee on Accounting Issues and Invitee to the Committee set up
+by the Reserve Bank of India (‘RBI’) to assist in convergence to IFRS by
+banks and National Advisory Committee on Accounting Standards. He
+has also been member of Accounting Standards Board of ICAI, Vision
+and Restructuring Committee and Auditing Practices Committee of
+ICAI and the Secretarial Standards Boards of the Institute of Company
+Secretaries of India. Ramesh graduated in Commerce from Osmania
+University, Hyderabad and is a Fellow Member of the Institute of
+Chartered Accountants of India (ICAI).
+
+Prof. Bhaskar Ramamurthi heads the Centre of Excellence in Wireless
+Technology, located at the IIT-Madras Research Park, which is focused
+on emerging wireless standards and technologies. He is a holder of
+several patents related to 4G and 5G technologies and was the national
+coordinator for the project to build an end-to-end 5G Test Bed. He has
+served as the Chairman of TSDSI. He is a Fellow of the IEEE and INAE
+and Hon. Fellow of RWTH Aachen, Germany. He served as Director, IIT
+Madras during 2011-21.
+
+PROF. BHASKAR
+RAMAMURTHI
+NON-EXECUTIVE INDEPENDENT
+DIRECTOR
+
+Bhaskar Ramamurthi graduated with a B.Tech in Electronics from
+IIT Madras (1980). He secured his M.S. (1982) and Ph.D. (1985)
+in Electrical Engineering from the University of California at Santa
+Barbara. After working at AT&T Bell Laboratories for a couple of
+years, he joined the faculty of his alma mater in 1986. His areas of
+specialization are Communications and Signal Processing. His body
+of research is in Wireless Networks, Modulation, Wireless Data, and
+Audio and Video Compression.
+
+ANNUAL REPORT 2022 - 23
+
+12
+
+
+Corporate Overview
+
+A S Lakshminarayanan has over 35 years of experience in a broad range
+of leadership roles across regions and industries. Through the course
+of his career, he has managed and developed scalable businesses, with
+deep understanding of the global technology market and enterprises’
+growing digital needs. Prior to joining Tata Communications, Lakshmi
+was President and CEO of Tata Consultancy Services Japan, Ltd. where
+he was in charge of accelerating the company’s market opportunity and
+developing the brand in the region.
+
+AMUR SWAMINATHAN
+LAKSHMINARAYANAN
+NON-EXECUTIVE &
+NON-INDEPENDENT DIRECTOR
+
+Other leadership positions within TCS also include: Global Head of
+four P&L units (Telecom, Media & Information Services, HiTech and
+Utilities) that grew to contribute a combined revenue of over $2.4b
+under his leadership. He had also held the position of Head of UK &
+Europe where he brought significant growth of the business, resulting
+in it being recognised as a major IT player locally in the market.
+Lakshmi has worked in USA, Hong Kong, Australia, UK, Japan and
+India. He holds a Degree in Mechanical Engineering from BITS, Pilani
+and is an alumnus of London Business School. He is also a longstanding member of IEEE.
+
+Alice G Vaidyan, former Chairman and Managing Director of General
+Insurance Corporation of India and the First Lady CMD in the Indian
+Insurance industry has over 40 years of experience, and is considered
+among the foremost experts in the insurance and reinsurance industry,
+in India and across the globe. She has won several national and
+international awards. She was the only Indian in Fortune’s Global list
+(2018) of 50 Most Powerful Women in Business.
+
+ALICE G
+VAIDYAN
+NON-EXECUTIVE INDEPENDENT
+DIRECTOR
+
+In April 2019, Alice G Vaidyan was honored with the Freedom of
+City of London in recognition of her work to promote insurance ties
+between India and London. She won the ET Prime Woman CEO of The
+Year award in 2019. Business Today recognized her as one of the 30
+most powerful women in Indian business successively in 2016, 2017
+and 2018. FORTUNE India announced her as the 4th most powerful
+woman in Business in 2018 and in 2019. ASSOCHAM honored her
+with the Leadership Excellence Award in February 2019.
+
+ANNUAL REPORT 2022 - 23
+
+13
+
+

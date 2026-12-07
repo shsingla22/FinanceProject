@@ -1,0 +1,1045 @@
+SEC/2310/2023
+National Stock Exchange of India Limited
+“Exchange Plaza”,
+C-1, Block G,
+Bandra- Kurla Complex,
+Bandra (E),
+Mumbai – 400 051.
+Scrip Symbol : APARINDS
+Kind Attn.: Listing Department
+
+By E-filing
+
+October 23, 2023
+
+BSE Limited
+Corporate Relationship Department,
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Fort,
+Mumbai - 400 001.
+Scrip Code : 532259
+Kind Attn.: Corporate Relationship Department
+
+Sub. : APAR Industries Limited – ESG Report for FY 2022-23
+Ref.: SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015,
+if any.
+______________________________________________________________________
+Dear Sir / Madam,
+Please refer to our letter no. SEC/2110/2023 dated October 21, 2023, vide which we had
+submitted the link to access the ESG Report of the Company for FY 2022-23. In
+continuation thereof, we are attaching herewith APAR’s Environmental, Social and
+Governance (ESG) voluntary report for FY 2022-23.
+Link to access ESG report from the website of the Company is as under :
+https://apar.com/wp-content/uploads/2023/10/APAR_ESG_Report_FY_2022_23.pdf
+This is for information of members and exchanges.
+Thanking you,
+Yours Faithfully,
+For APAR Industries Limited
+SANJAYA
+RAJU
+KUNDER
+
+Digitally signed by
+SANJAYA RAJU
+KUNDER
+Date: 2023.10.23
+16:40:39 +05'30'
+
+(Sanjaya Kunder)
+Company Secretary
+Encl. : As above
+APAR Industries Limited
+Corporate Office : APAR House, Corporate Park, V. N. Purav Marg, Chembur, Mumbai - 400 071, India
++91 22 2526 3400/6780 0400 corporate@apar.com www.apar.com
+Regd. Office: 301/306, Panorama Complex, R. C. Dutt Road, Alkapuri, Vadodara - 390007, India
++91 265 6178 700/6178 709 apar.baroda@apar.com www.apar.com CIN: L91110GJ1989PLC012802
+
+
+ESG Report
+FY 2022-23
+
+
+CORPORATE OVERVIEW
+
+Chairman’s Statement
+
+Message from Managing
+Director
+
+About the Report
+
+Key Performance Highlights
+
+Dear APAR Stakeholders,
+I am extremely happy to present the 3rd edition of our ESG report. The
+
+progress made in the realm of Sustainability has been incredibly rewarding
+thus far.
+Sustainability is not just a buzzword; it is a responsibility that we all share as
+custodians of this planet. In a world marked by rapid industrialization and
+resource depletion, our role in ensuring a harmonious coexistence
+between human progress and the health of our environment cannot be
+underestimated.
+
+About APAR
+
+Materiality Parameters
+
+We are making gradual yet steadfast progress, drawing lessons from our
+previous actions and consistently striving for improvement.
+I urge each and every one of us to embrace sustainability not as a burden,
+but as a shared responsibility. Let us work together towards a future where
+prosperity and harmony coexist, where progress is achieved without
+leaving scars on our planet.
+Thank you.
+Kushal Desai, Chairman & Managing Director
+
+Our journey in the realm of sustainability has been both enlightening and
+transformative. We have embraced innovative technologies and strategies
+that minimize our ecological footprint while maximizing our positive impact.
+Through diligent efforts, we have incorporated sustainable practices into
+our operations, reducing waste, conserving energy, and responsibly
+sourcing materials. Our commitment to sustainability isn't merely a strategic
+move – it's a moral imperative that drives us forward.
+Recognizing the significance of emissions from our value chain partners,
+we have taken a proactive step by commencing the computation of scope-3
+GHG emissions from the fiscal year 2022-23 onwards. Moving ahead, our
+focus will be on greater collaboration with our value chain partners to play
+our part in reducing emissions across the entire chain.
+But let's not forget that sustainability extends beyond environmental
+considerations. It encompasses social and economic dimensions as well.
+We are dedicated to fostering inclusive growth within our communities,
+promoting fair labour practices, and contributing to the overall well-being
+of society.
+As an organization, we are not only committed to the principles of
+sustainability but also to inspiring others to join this noble cause.
+As we look back on our accomplishments, we acknowledge that there is
+still much ground to cover. The challenges ahead are significant, but they
+are also opportunities for innovation and collaboration.
+2
+
+
+CORPORATE OVERVIEW
+
+Chairman’s Statement
+
+Message from Managing
+Director
+
+About the Report
+
+Key Performance Highlights
+
+Dear APAR Stakeholders,
+
+good corporate citizen will remain firm.
+
+We have traversed a long way in the last 3 years as far as sustainability is
+concerned. I would like to highlight some areas where we made progress
+during FY 2022-23.
+
+While we have made significant progress, we recognize that there is still
+much work to be done. Sustainability is an ongoing journey, and we are
+committed to continually raising the bar. Our sustainability goals for the
+coming years are ambitious, but we believe they are achievable with
+dedication and collaboration.
+
+We calculated GHG scope-3 emission for the first time in FY 2022-23.
+Supply chain is another area where we are increasing our focus. We are
+engaging with our suppliers to take them through our learnings and work
+with them on the various ESG initiatives.
+We had successfully implemented our first wind-solar hybrid power (3.30
+MW wind-turbine and 2.80 MWp of solar energy) project in partnership
+with a leading supplier on 18th June 2023. It is expected to generate
+approx. 15 million units annually (over 10% of our annual electricity
+consumption), and help in GHG emission reduction of over 10,000 tCO2e
+per year. We are also working to commission a second wind-solar hybrid
+project during FY 2023-24.
+
+About APAR
+
+Materiality Parameters
+
+Before closing, I want to express my gratitude to our employees, partners,
+and stakeholders who have supported our sustainability initiatives. Your
+dedication and commitment have been instrumental in our progress.
+Together, we will continue to strive for a sustainable future, not just for our
+organization but for the generations to come.
+Thank you, and let us move forward with renewed determination to make a
+positive impact on our planet and society.
+
+Chaitanya Desai, Managing Director
+
+We engaged with leading organizations for energy audits at our Conductor
+and Cable plants. As we write this section, 72 projects have been
+identified by these energy audits, with a potential to save approx. 8,500
+tCO2e GHG emissions per year. We will focus to accelerate
+implementation of these identified projects.
+Needless to state that water is precious resource, and we should work for
+water security. We are happy to state that plan is under implementation to
+make our Khatalwada cable plant water neutral by FY 2024-25.
+Sustainability related compliance is increasing not only in India but the
+entire world. We are very much prepared for this. We submitted our first
+BRSR (Business Responsibility and Sustainability Report) during FY 2022-23.
+We believe that a sustainable future extends beyond our organization and
+into the communities in which we operate. We have actively engaged with
+local communities by supporting educational programs, environmental
+initiatives, and social development projects. Our commitment to being a
+
+3
+
+
+CORPORATE OVERVIEW
+
+Chairman’s Statement
+
+Message from Managing
+Director
+
+About the Report
+
+Key Performance Highlights
+
+About APAR
+
+Materiality Parameters
+
+Reporting principle
+
+Operational control
+
+Independent assurance
+
+APAR has prepared its greenhouse gas (GHG) data on the principles of
+ISO 14064-1, World Resource Institute (WRI) GHG Protocol, Emission
+factors from the Intergovernmental Panel on Climate Change’s (IPCC)
+fourth & fifth Assessment Reports, Institute for Global Environmental
+Strategies (2022) - List of Grid Emission Factors, Central Electricity
+Authority, Govt. of India, Dubai Electricity and Water Electricity (DEWA),
+Govt. of Dubai, and ASHRAE Standard 34.
+
+Our organizational boundary covers all our manufacturing plants, offices,
+warehouses, and all such emission sources under our operational control.
+It includes our manufacturing plants in India at (1) Gujarat: Khatalwada &
+Umbergam (2) Maharashtra: Rabale (3) Orissa: Jharsuguda & Sambalpur (4)
+Dadra and Nagar Haveli: Silvassa & Athola; and our manufacturing plant in
+UAE at (5) Sharjah: Hamriyah.
+
+DNV Business Assurance India Private Limited (‘DNV’) has carried out the
+verification of APAR’s GHG emission data (scope-1 and scope-2) as per
+their verification methodology VeriSustain, which provides a limited level of
+verification of selected GHG emission data while applying a ±5%
+materiality threshold for errors and omissions.
+
+The financial and statutory details disclosed in this report are in line with the
+requirements of the Companies Act, 2013 (including the rules made
+thereunder); Indian Accounting Standards; the Securities and Exchange
+Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015; and the Secretarial Standards issued by the Institute of
+Company Secretaries of India.
+The Report is also aligned with the United Nations Sustainability
+Development Goals (UN SDGs).
+To better serve our investors, customers, communities, people and other
+stakeholders and to help them make informed decisions, we have
+developed this ESG (Environmental, Social and Governance) report around
+six Capitals in a modular, uniform and consistent manner.
+
+Reporting period
+The information provided in the Report is for the period 1st April 2022 to
+31st March 2023.
+
+Operational boundary
+
+The financial numbers are taken from our Annual Report, which is audited
+by an independent auditor M/s. CNK & Associates LLP, Chartered
+Accountants. The annual report is available at the url:
+https://apar.com/investor/
+
+Operational boundary consists of Scope-1 and Scope-2
+emissions.
+Scope-1: Direct emissions come from sources that the APAR owns or
+controls. It includes emissions due to use of Diesel, Furnace Oil (used at 3
+of our 4 conductor plants), LPG, PNG & Refrigerant etc. Diesel is mainly
+used in the forklift for material handling, for DG sets, and for company
+owned vehicles. Refrigeration gases are used for the air conditioning
+purpose.
+Scope-2: APAR is using the location-based method for Scope-2 emission
+computation. It includes greenhouse gas emission due to purchase of grid
+electricity.
+Scope-3: We have started measurement of our Scope-3 emissions from FY
+2002-23 onwards. It was calculated for six categories, which are material to
+us, for the reporting period. Scope-3 emissions are not shown as part of
+our carbon footprint, and are reported separately.
+
+4
+
+
+CORPORATE OVERVIEW
+
+Chairman’s Statement
+
+FY 2022-23 highlights
+Financials (Rs. Crores)
+
+Message from Managing
+Director
+
+About the Report
+
+Key Performance Highlights
+
+
+
+Commissioning of first Wind-Solar hybrid (3.30 MW wind-turbine and
+2.80 MWp of solar energy) project in partnership with a leading
+supplier. This project is expected save 10,000 tCO2e GHG emission
+per year.
+
+
+
+Share of renewable energy in the overall energy mix increased from
+3% in FY 2021-22 to 4% in FY 2022-23. This will further increase to
+18% in FY 2023-24. Planning to increase it to 30% by Q2 FY 2024-25.
+
+6,994 Export Business
+
+
+
+Scope-3 GHG emission computation done for the first time.
+
+7,358 Domestic Business
+
+
+
+Disclosure through the BRSR (Business Responsibility and Sustainability
+Report) for the first time.
+
+
+
+72,000 KL RWH (Rain Water Harvesting) through aquifer recharge
+project operational at our Khatalwada Cable plant. Plan to make
+Khatalwada plant ‘water neutral’ by FY 2024-25.
+
+
+
+EPD (Environment Product Declaration) to communicate life-cycle
+emissions (cradle-to-gate) published for four important Conductor
+products.
+
+
+
+Partnered with leading organizations for Energy Audits at our plants.
+
+
+
+Gender diversity improved from 5.8% in FY 2021-22 to 8.3% in FY
+2022-23. Many initiatives are being taken to improve the gender
+diversity further.
+
+
+
+Climate-related first full-version disclosure to CDP for the first time.
+
+
+
+Registered as ‘Brand Owner’ under CPCB (Central Pollution Control
+Board) Extended Producer Responsibility (EPR) regulation, to manage
+APAR’s downstream operations' plastic packaging waste, which are
+recycled through a certified recycler.
+
+1,320 EBITDA
+638 Profit After Tax
+
+248 CapEx
+Environmental
+
+Materiality Parameters
+
+Other highlights
+
+14,352 Revenue from Operations
+
+Operational (Rs. Crores)
+
+About APAR
+
+104,928 tCO2e GHG emission
+328,325 KL Water Footprint
+
+People
+
+1,659 Employees
+
+5
+
+
+CORPORATE OVERVIEW
+
+Chairman’s Statement
+
+Message from Managing
+Director
+
+About the Report
+
+Key Performance Highlights
+
+About APAR
+
+Materiality Parameters
+
+Our business is firmly anchored in India with our head office at Mumbai,
+10 branch offices, and 8 state-of-the-art manufacturing facilities (including 1
+in Hamriyah, Sharjah). We have a wide range of 350+ products in our
+portfolio and we serve 4000+ global clients.
+We are :
+
+
+World’s largest aluminium and alloy conductor manufacturer
+
+
+
+The 3rd largest global transformer oil manufacturer
+
+
+
+Largest exporter and producer of renewable and speciality cables
+
+
+
+We have strategic tie-ups with big global firms such as ENI S.p.A Italy
+and CTC Global USA.
+
+APAR’s Cable, Oil & Conductor division have state of the art laboratories
+with more than 2000+ testing facilities as per various national &
+international standards, and are certified by NABL (National Accredited
+Board for Laboratories) as per ISO 17025:2017.
+For more details about APAR Industries, please visit www.apar.com.
+
+A scending
+P assionately,
+A chieving
+R esponsibly.
+
+The term “APAR,” which is the Sanskrit word for limitless,
+appropriately expresses our relentless dedication to
+significantly enhance the energy efficiency, environmental
+sustainability and safety of our world. It embodies the idea of
+making boundless contributions to these aspects.
+
+OUR MISSION
+
+For over 6 decades, we have been leading the innovation curve in our
+industry segments and growing our presence across markets globally. We
+are trusted by major Transformer OEMs, Power Utilities, Global EPC
+majors, Automotive OEMs and Telecommunication companies globally to
+deliver cost-effective, quality products and services.
+
+To design & manufacture building blocks for energy
+infrastructure, transportation & telecommunication
+sectors that contribute meaningfully to make this
+world more energy efficient, environmentally
+sustainable and a safer place.
+
+To be a global leader in the energy Infrastructure,
+transportation & telecommunication sectors by
+providing the best solutions & value creation for our
+stakeholders.
+
+OUR VALUES
+
+APAR was founded in 1958 in India. We are a manufacturing conglomerate
+and hold a leadership position in our principal business segments. Our
+main businesses are Transformer Oils & other Speciality Oils, Conductors
+& Cables. We serve customers across 140+ countries.
+
+OUR VISION
+
+About APAR
+
+Innovation – We will go beyond obvious solutions
+Accountability – We will take responsibility of
+outcomes
+Entrepreneurial Drive – We will be self-driven
+Leadership – We will inspire others
+
+6
+
+
+CORPORATE OVERVIEW
+
+Chairman’s Statement
+
+Message from Managing
+Director
+
+About the Report
+
+Key Performance Highlights
+
+About APAR
+
+Materiality Parameters
+
+Materiality assessment
+The materiality exercise done during FY 2020-21 has enabled us to remain
+focused on key ESG parameters which are most important to the
+stakeholders as well as to us. We plan to revisit the materiality assessment
+during FY 2023-24.
+
+Medium
+
+Circular Economy
+Renewable Energy
+
+Air Pollution
+
+Low
+
+These materiality parameters are
+our ESG priorities – which
+define our areas of action
+towards driving strategic
+initiatives on the path of our
+sustainability efforts. These
+priorities helps us to address
+those issues that matter the most
+to our stakeholders.
+
+Importance to Stakeholders
+
+The outcome of the materiality
+analysis are in alignment with the
+eight UN-SDGs (United Nations Sustainability Development Goals)
+as depicted.
+
+High
+
+The materiality matrix is plotted on two dimensions - importance to
+stakeholders and significance to APAR's Business. The topics have been
+categorized relative to each other and the placement of a topic under the
+‘low’ importance category does not imply low importance in an absolute
+sense.
+
+Biodiversity
+
+APAR
+Industries
+
+Low
+
+Community Wellbeing
+Sustainable Finance
+
+Medium
+
+Carbon Footprint
+Water Management
+Human Capital
+Packaging and Waste
+Occupational Health & Safety
+Innovation & Technology
+Compliance Management
+
+Product Stewardship
+Supply Chain ESG
+Governance
+
+High
+
+Significance to APAR
+
+7
+
+
+Our Capitals
+
+
+OUR CAPITALS
+
+Capitals & Business
+Model
+
+Financial Capital
+
+Manufacturing Capital
+
+The ESG Report is prepared based on the concept of Capitals Creation
+framework.
+We are driven by our purpose of manufacturing products that make the
+world Better, Greener and Smarter. This approach will provide a clearer
+roadmap of value creation to our stakeholders.
+
+The following six Capitals are discussed:
+
+
+Financial Capital
+
+
+
+Manufacturing Capital
+
+
+
+Intellectual Capital
+
+
+
+Natural Capital
+
+
+
+Human Capital, and
+
+
+
+Social Capital
+
+This focuses to ensure the
+collective well-being of
+APAR’s stakeholder groups,
+primarily focusing on our
+communities, suppliers,
+vendors, and customers. It
+involves factors like trust,
+collaboration, and our impact
+on the well-being of these
+groups. This further helps us
+strengthen our ties and
+increase ease of doing
+business.
+
+Human capital refers to the
+skills, knowledge, and wellbeing of APAR’s people. It
+encompasses factors like
+employee development,
+diversity and inclusion, health
+and safety, and fair work
+practices. Recognizing and
+investing in human capital
+aligns with ethical and
+sustainable business
+practices. We aim to keep on
+improving performance and
+safety and well-being of our
+people.
+
+Intellectual Capital
+
+Natural Capital
+
+Human Capital
+
+This represents our financial resources which are utilized to create
+sustainable value while ensuring business continuity. Outcomes of
+the capital signify financial value creation for the Company. It
+represents the monetary investments made with the goal of
+achieving both financial returns and positive environmental, social,
+and governance outcomes.
+
+Financial
+Capital
+Manufacturing
+Capital
+
+Social
+Capital
+
+APAR’s Capital
+Creation
+Framework
+Human
+Capital
+
+Intellectual
+Capital
+Natural
+Capital
+
+This highlights the progress made by us towards our
+commitment for the environment. APAR nurtures a culture of
+conservation that emphasizes meticulous monitoring of use of
+resources and encourages innovations that aid in minimizing
+our environmental footprint.
+
+Social Capital
+
+This showcase our
+manufacturing capabilities,
+our diversified product
+portfolio, operational
+excellence, technological
+leadership and other
+operational details. It allows
+us to manufacture competitive
+products as per the ever
+changing market demands.
+
+This includes our knowledge,
+innovation, patents,
+trademarks, and employee
+expertise. We demonstrate
+our concern about the
+environment through
+innovative product and
+process design which
+minimizes the impact on the
+environment through focus on
+improving our intangible
+capabilities including
+Research & Development and
+Collaborations.
+
+9
+
+
+Capitals & Business
+Model
+
+OUR CAPITALS
+
+Financial Capital
+
+Manufacturing Capital
+
+Intellectual Capital
+
+Natural Capital
+
+Human Capital
+
+Social Capital
+
+Ethical Business Practices
+
+Financial Capital
+
+APAR Code of
+Conduct
+
+APAR’s
+Policies
+
+Low Carbon Products
+Technological Innovations
+
+Manufacturing Capital
+Environmental Protection
+
+Intellectual Capital
+APAR’s Business Model
+Natural Capital
+
+Human Capital
+Social Capital
+
+Corporate
+Governance
+
+Risk
+Management
+
+APAR VALUES
+
+Water Security
+
+•
+
+Economic Value
+
+Renewable Energy
+
+•
+
+Social Value
+
+•
+
+Environment Value
+
+Community Engagement
+
+Human Rights
+People, Diversity, Inclusion
+Supply Chain & Logistics
+Health & Safety
+
+10
+
+
+OUR CAPITALS
+
+Capitals & Business
+Model
+
+Financial Capital
+
+Business Outlook
+Energy Transition: Energy transition refers to the global energy sector's
+shift from fossil-based systems of energy production and consumption —
+including oil, natural gas and coal — to renewable energy sources such as
+wind, solar, hydro-power and hydrogen.
+
+
+
+The global energy mix is projected to shift rapidly towards electricity
+and hydrogen.
+
+
+
+The share of electricity and hydrogen, in final consumption, is
+expected to grow from the current 20% to approx. 50% by 2050.
+
+
+
+Total investments across energy sectors are projected to grow by
+more than 4% per annum and are projected to be increasingly skewed
+towards non-fossil and de-carbonization technologies.
+
+Manufacturing Capital
+
+Intellectual Capital
+
+Natural Capital
+
+Indian scenario: India has some of the most aggressive RE targets in the
+world – to reach 500 GW by 2030 (from about 170 GW installed as on
+July 2023).
+
+Human Capital
+
+Social Capital
+
+Business outlook for APAR: We see growth opportunities in:
+Addition of
+Renewable energy
+
+Transmission
+expansion
+
+Infrastructure
+development
+
+Public transportation
+(incl. mobility)
+
+Telecom
+
+Manufacturing
+
+APAR’s
+growth
+opportunities
+basket
+
+The escalating establishment of solar farms and wind turbines boosts the
+demand for wires and cables, and APAR is the largest producer of
+renewable cables in India.
+
+Global scenario: Owing to the rapid growth of electricity demand, the
+global wires and cables market size is projected to reach USD 294.73
+billion in 2029 from USD 200.23 billion in 2022 and exhibit a CAGR of
+5.7% during the forecast period.
+
+The electricity grids in India and the rest of the world need to get
+augmented and APAR’s conductor business will be a major beneficiary of
+this upgradation.
+
+Renewables - strong opportunity for all business verticals of APAR:
+Segment
+
+Apar’s product portfolio
+
+Renewable
+Power
+Generation
+
+String cables, low voltage cables, nacelle wiring, torsion
+cables, tower cables, control cables, earthing cables, fire
+resistance OFC cable, LAN cables etc.
+
+Power
+Transmission
+(Sub Station &
+Grid)
+
+Transformer oil, CTC conductors, PICC conductors, T&D
+traditional overhead conductors, T&D new generation
+overhead conductors, OPGW, ADSS cables, turnkey solutions,
+Medium Voltage Covered Conductors (MVCC) etc.
+
+Power
+Distribution
+
+Application based cables and wires, Light duty cables, FTTX
+cables, ADSS cables etc.
+
+APAR being a leading manufacturer of cables, conductor, transformer
+oil, and lubricants, and with a wide and diversified product portfolio, we
+anticipate significant growth in our business and market share. In
+addition, we are preparing for the upcoming growth wave through
+capacity additions and product innovations.
+APAR is both the beneficiary of the energy transition, as well as the enabler
+for the rest of the world to achieve it.
+
+11
+
+
+Financial Capital
+
+
+OUR CAPITALS
+
+Capitals & Business
+Model
+
+Financial Capital
+
+Manufacturing Capital
+
+Intellectual Capital
+
+Financial Capital
+At APAR, our aim is to provide optimum returns to the providers of our
+financial capital. Our business processes are aligned to maximize surplus
+from both business operations and relevant monetization of assets and
+investments.
+The key metrics for FY 2022-23 are provided on the right hand side.
+
+Natural Capital
+
+Human Capital
+
+Turnover
+
+EBITDA
+
+PAT
+
+Rs. 14,352 Cr (p 54 % YoY)
+
+Rs. 1,320 Cr (p 130 % YoY)
+
+Rs. 638 Cr (p 148 % YoY)
+
+PAT to
+Sales Ratio
+
+Managing our financial capital
+
+Social Capital
+
+Return on Capital Employed
+
+4.45 %
+
+33.80 %
+
+At APAR, financial strength is an essential factor that
+facilitates us in being a resilient organization in a
+dynamically changing environment.
+
+Earning Per Share
+
+Our robust financial management process involves
+strategically allocating and overseeing resources to
+achieve specific financial goals, whether it's
+optimizing investments, funding operations, mitigating
+risks and also generating shareholders value. It
+necessitates a deep understanding of financial
+markets, risk assessment, and prudent decisionmaking.
+Our stronger balance sheet in FY 2022-23 is the
+outcome of optimum capital allocation, disciplined
+treasury management and prudent deleveraging to
+reduce finance cost and strengthen profitability.
+We will continue to fulfill all fiduciary responsibilities
+vested upon us by the inventing community.
+Our growth story is a consequence of several strategic factors including
+a diversified revenue base, appropriate Capital investments, strong cost
+controls, continuous investment in R&D activities and our proximity to
+customers.
+
+Rs. 166.64
+Dividend payout
+
+400 %
+
+D/E
+
+Debt Equity
+Ratio
+0.14
+
+Financial highlights (FY 2022-23):
+
+
+APAR recorded an all-time high revenue of INR 14,352 crore, up 54% YoY and driven by strong
+growth from the export of conductors and cables.
+
+
+
+All three major business verticals recorded their highest year in sales.
+
+
+
+EBITDA increased 130% YoY to reach INR 1,320 crore due to higher margins in conventional and
+premium conductors and an increase in cable volume.
+
+13
+
+
+OUR CAPITALS
+
+Capitals & Business
+Model
+
+Financial Capital
+
+Manufacturing Capital
+
+Intellectual Capital
+
+Natural Capital
+
+Human Capital
+
+Social Capital
+
+Managing capital inputs and liquidity
+The year under review witnessed stability in the economic condition with
+fewer business interruptions, improvement in market sentiments as the
+economy progressed on the path of recovery. Major inputs to the financial
+capital were as follows:
+
+
+
+YoY comparison of
+key financial metrics
+
+Internal accruals generated a free cash flow of INR 1041.51 Crores
+during FY 2022-23 (after considering dividend) which was primarily
+utilized for:
+i. the repayment of loans of INR 54.19 Crores and
+ii. investments in working capital and CapEx of INR 741.98 Crores.
+
+Managing capital outputs
+In the post Covid-19 era, businesses have slowly started to bounce back to
+normalcy in FY 2023. We at APAR have managed to grow with agility,
+from innovative new product introductions, focused execution, improved
+operational efficiencies and market share gains.
+We achieved an all-time high revenue of INR 14,352 Crores, up 54% YoY
+due to strong growth from the export of conductors and cables. All three
+major business verticals recorded their highest sales so far. EBITDA
+increased 130% YoY to reach INR 1,320 Crore due to higher margins in
+conventional and premium conductors and an increase in cable volume.
+We have planned capital expenditure to the tune of INR 102 Crore, majorly
+towards de-bottlenecking, capacity enhancement, increase in productivity,
+cost reduction and R&D.
+An uptick in the T&D sector, coupled with increased renewable energy
+projects in the pipeline and infrastructure spends on a global scale to
+become key demand drivers.
+
+14
+
+

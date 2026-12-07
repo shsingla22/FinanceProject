@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-06-14T13:00:45Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: ASHOKA ; t: Ashoka Buildcon Limited ; t: SHOBHA SATISH PARAKH ; t: Promoter Group ; t: 31-Mar-2022 ; t: ASHA ASHOK KATARIYA ; t: ASHOK MOTILAL KATARIYA ; t: Promoter ; t: ASHOK MOTILAL KATARIYA-HUF ; t: ASHISH ASHOK KATARIYA ; t: ASHISH ASHOK KATARIYA-HUF ; t: ASTHA ASHISH KATARIYA ; t: SATISH PARAKH ; t: SHWETA KEYUR MOD ; t: SATISH DHONDULAL PARAKH HUF ; t: ASHOKA BUILDWELL & DEVELOPERS PRIVATE LIMITED ; t: Person Acting in Concert (PAC) ; t: ASHOKA BUILDERS (NASIK) PRIVATE LIMITED ; t: ASHOKA PREMISES PVT LTD ; t: AYUSH ASHISH KATARIA ; t: ADITYA SATISH PARAKH ; t: SNEHAL MANJEET KHATR ; t: SANJAY PRABHAKAR LONDHE ; t: SATISH DHONDULAL PARAKH - - Trustee - Lemon Tree Trust ; t: ANJALI SANJAY LONDHE ; t: ROHAN SANJAY LONDHE ; t: ANKITA ADITYA PARAKH ; t: SATISH DHONDULAL PARAKH - Trustee - Green Apple Trust ; t: PADMABAI FAKIRCHAND POPHALIYA
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32 ; v: 33 ; v: 34 ; v: 35

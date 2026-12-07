@@ -1,0 +1,795 @@
+April 03, 2023
+The Manager,
+Listing Department,
+BSE Limited,
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai- 400 001
+
+The Manager,
+Listing Department,
+National Stock Exchange of India Limited
+Exchange Plaza, 5th Floor, Plot No. C/1,
+G Block, Bandra-Kurla Complex,
+Bandra-East,
+Mumbai- 400 051
+
+Scrip Code: 532953
+
+Symbol: VGUARD
+
+Dear Sir/Madam,
+Sub: Copy of Order of the National Company Law Tribunal, Kochi Bench (“Hon’ble NCLT”) in the
+matter of the Scheme of Arrangement between Simon Electric Private Limited ("Transferor
+Company") and the V-Guard Industries Limited ("Transferee Company") and their respective
+shareholders and creditors
+In furtherance to our intimation dated December 20, 2021, May 16, 2022 and November 15, 2022 and
+pursuant to Regulations 30 of SEBI (Listing Obligations and Disclosure Requirements), 2015, we wish
+to inform you that Hon’ble NCLT has sanctioned the scheme of arrangement between Simon Electric
+Private Limited ("Transferor Company") and the V-Guard Industries Limited ("Transferee Company")
+and their respective shareholders and creditors through its order dated March 31, 2023.
+The digitally singed copy of order is also enclosed herewith and the same is also available on the
+website of the Company www.vguard.in.
+We request you to kindly take the above information on record.
+Thanking You,
+Yours Sincerely,
+For V-Guard Industries Limited
+VIKAS
+Digitally signed by
+VIKAS KUMAR TAK
+KUMAR
+Date: 2023.04.03
+12:42:39 +05'30'
+TAK
+Vikas Kumar Tak
+Company Secretary & Compliance Officer
+Membership No. FCS 6618
+
+Encl: As above
+
+V-GUARD INDUSTRIES LTD.
+Regd. Office: 42/962,
+Vennala High School Road,
+Vennala, Kochi – 682 028.
+CIN: L31200KL1996PLC010010
+
+P +91 484 300 5000, 200 5000
+E mail@vguard.in
+W www.vguard.in
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+KOCHI
+CP (CAA) No. 06/KOB/2022
+IN
+CA (CAA) No. 03/KOB/2022
+(Under sections 230 and 232 of the Companies Act, 2013 read with Companies
+(Compromises, Arrangements and Amalgamations) Rules, 2016)
+In the matter of:
+Scheme of Amalgamation of
+In the matter of:
+M/s. Simon Electric Private Limited, having its registered office at XIII/300 E27(XXXV/565), 5th Floor, KCF Tower, Kakkanad Desom, Thrikkakara P.O,
+Kanayannur Taluk, Vazhakkala, Ernakulam, Kerala, India – 682 021;
+... Petitioner Company No. 1/Transferor Company
+-WithM/s. V- Guard Industries Limited, having its registered office at- 42/962,
+Vennala High School Road, Vennala, Kochi, Ernakulam, Kerala, India – 680
+028.
+... Petitioner Company No. 2/Transferee Company
+Coram:
+Shri P. Mohan Raj
+
+:
+
+Member (Judicial)
+
+Shri Satya Ranjan Prasad
+
+:
+
+Member (Technical)
+
+Appearance (through video conference):
+For the Petitioners
+
+For ROC
+
+:
+:
+:
+:
+:
+
+Ms. Shikha Tandon, Adv.,
+Ms. Shree Sinha, Adv.,
+Mr. Zaid Drabu, Adv.,
+Mr. Shrish Gautam, Adv.,
+Mr. Adhiraj Singh Chauhan,
+Adv.,
+: M/s. Menon & Pai, Advocates
+: Mr. B. Ramesh, AROC
+Order reserved on: 16.03.2023
+Order pronounced on:31.03.2023
+
+Page 1 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+ORDER
+The object of the present joint Company Petition under Sections 230-232 of the
+
+1.
+
+Companies Act, 2013 (“Act”) read with the applicable provisions of the
+Companies (Compromises, Arrangements and Amalgamations) Rules, 2016
+(hereinafter referred to as the “Rules”) and the National Company Law
+Tribunal Rules, 2016, filed by M/s. Simon Electric Private Limited
+(“Petitioner Company No. 1” or “Transferor Company” or “Amalgamating
+Company”) and M/s. V-Guard Industries Limited (“Petitioner Company No.
+2” or “Transferee Company” or “Amalgamated Company”) (“Petitioner
+Companies”), is to obtain the sanction of the Scheme of Amalgamation
+between the Petitioner Companies and their respective shareholders and
+creditors (“Scheme”).
+
+By way of the aforesaid Scheme, all businesses,
+
+undertakings, properties, investments, and liabilities of the Transferor
+Company are proposed to be transferred to and vested in the Transferee
+Company as a going concern, on the terms and conditions fully stated in the
+Scheme, which is annexed to the Company Petition.
+2. The brief facts are as follows:
+i.
+
+The Scheme was approved unanimously by the respective Board of
+Directors of the Transferor Company and Transferee Company at their
+meetings held on December 20, 2021.
+
+ii.
+
+The object of the instant Company Petition before this Tribunal is to obtain
+sanction of the Scheme, which provides for:
+a) the amalgamation of the Transferor Company with the Transferee
+Company in accordance with Part II of the Scheme;
+b) transfer of the authorized share capital of the Transferor Company to
+the Transferee Company and consequential increase in the authorized
+share capital of the Transferee Company as provided in Part III of the
+Scheme;
+
+Page 2 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+c) issuance and allotment of ‘New Equity Shares’ (as defined in the Scheme)
+to the shareholders of the Transferor Company as on the Record Date
+(as defined in the Scheme) without any further act, instrument or deed, in
+accordance with Part III of this Scheme; and
+d) dissolution of the Transferor Company without winding up.
+iii.
+
+It is stated that the proposed Scheme involving inter alia the Amalgamation,
+is sought to be undertaken to help in achieving the following:
+a) Providing
+
+an
+
+established
+
+and
+
+operating
+
+modular
+
+switches
+
+manufacturing facility for the Transferee Company along with the
+required human and other resources;
+b) Enhanced economies of scale in production, through improved
+utilization of the switches manufacturing facility;
+c) Entry/ access to ‘Premium’ modular switches segments;
+d) Acquiring technical know-how and knowledge required for designing,
+developing, manufacturing, distributing, and selling switches, as
+embedded in the current business of Transferor Company;
+e) Learning from the manufacturing and quality systems of one of the
+leading global players in the modular switches product category;
+f) Connecting into an established and global vendor/supplier ecosystem;
+g) Quicker access to the existing products and the markets of the
+Transferor Company (especially in Northern States/regions); and
+h) Creating value for various stakeholders of the Transferee Company,
+including shareholders, creditors, customers, and employees as the
+combined business would benefit from increased scale and wider
+product portfolio.
+iv.
+
+The Transferor Company is a private company, which was incorporated
+under the provisions of the Companies Act, 1956, in the name of ‘M/s. Indo
+
+Page 3 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+Asian Simon Private Limited’, vide certificate of incorporation dated August
+02, 2006, issued by the Registrar of Companies, National Capital Territory
+of Delhi and Haryana. Thereafter, in terms of Section 23 of the Companies
+Act, 1956, the name of the Transferor Company was changed to ‘M/s. Indo
+Simon Electric Private Limited’ and a fresh certificate of incorporation was
+issued by the Registrar of Companies, National Capital Territory of Delhi
+and Haryana on September 23, 2010. Subsequently, pursuant to Rule 29 of
+the Companies (Incorporation) Rules, 2014, the name of the Transferor
+Company was changed to ‘M/s. Simon Electric Private Limited’ and a fresh
+certificate of incorporation was issued by the Registrar of Companies, Delhi
+on July 27, 2015. In terms of Section 13(5) of the Act, pursuant to a change
+in place of the registered office of the Transferor Company from Delhi to
+Kerala, a fresh certificate of incorporation was issued by the Registrar of
+Companies, Ernakulam on December 07, 2021. Since its incorporation, the
+Transferor Company is doing the business of manufacturing and trading of
+electrical wiring accessories, such as electrical switches, sockets, fan
+regulators and home automation products.
+v.
+
+The share capital structure of the Transferor Company as on November 22,
+2022 is as under:
+Authorized Share Capital
+
+Amount
+
+14,15,00,000 equity shares of INR INR 141,50,00,000 (Indian Rupees
+One Hundred Forty-One Crores
+10 each
+Fifty Lakhs)
+Issued, Subscribed and Paid-up
+
+Amount
+
+Share Capital
+14,12,99,757 fully paid-up equity INR 141,29,97,570 (Indian Rupees
+shares of INR 10 each
+
+One Hundred Forty-One Crore
+Twenty-Nine Lakhs Ninety-Seven
+
+Page 4 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+Thousand
+
+Five
+
+Hundred
+
+and
+
+Seventy)
+Subsequent to November 22, 2022, there has been no change in the above
+share capital structure of the Transferor Company.
+vi.
+
+The Transferee Company is a public limited company, which was
+incorporated as a public limited company under the provisions of the
+Companies Act, 1956 on February 12, 1996 vide certificate of incorporation
+dated February 26, 1996 issued by the Registrar of Companies Kerala.
+Pursuant to the change in status of the Transferee Company from a public
+limited company to a private limited company and change in name from ‘
+M/s. V-Guard Industries Limited’ to ‘M/s. V-Guard Industries Private
+Limited’, a fresh certificate of incorporation dated November 15, 2001 was
+issued by the Registrar of Companies, Kerala. Pursuant to a change in the
+status of Transferee Company from a private limited company to a public
+limited company and change in name from ‘M/s. V-Guard Industries
+Private Limited’ to ‘M/s. V-Guard Industries Limited’, a fresh certificate of
+incorporation dated August 01, 2007 was issued by the Registrar of
+Companies, Kerala. After incorporation, the Transferee Company is doing
+the business of designing and manufacturing of: (a) electronic products such
+as stabilizers, digital UPS and batteries, solar inverters; (b) electrical items
+such as house wiring cables, switchgears, modular switches, pumps; and (c)
+household appliance such as solar and electric water heaters, fans, air
+coolers and kitchen appliances.
+
+The equity shares of the Transferee
+
+Company are listed on the Bombay Stock Exchange India Limited (“BSE”)
+and the National Stock Exchange of India Limited (“NSE”).
+vii.
+
+The share capital structure of the Transferee Company as on November 22,
+2022 is as under:
+
+Page 5 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+Authorized Share Capital
+
+Amount
+
+50,00,00,000 equity shares of INR 1 INR 50,00,00,000 (Indian Rupees
+each
+
+Fifty Crore)
+
+Issued, Subscribed and Paid-up
+
+Amount
+
+Share Capital
+43,17,72,400 fully paid-up equity INR 43,17,72,400 (Indian Rupees
+shares of INR 1 each
+
+Forty Three Crores Seventeen
+Lakhs
+
+Seventy-Two Thousand
+
+Four Hundred)
+viii.
+
+The registered offices of both the Petitioner Companies are situated in
+Kerala, which is within the territorial jurisdiction of this Tribunal.
+
+ix.
+
+The Statutory Auditor of the Transferor Company has, by way of its certificate
+dated December 20, 2021, confirmed that upon the Scheme becoming
+effective, the Transferor Company will cease to exist, and accordingly, there
+would be no accounting treatment in the books of the Transferor Company.
+The Statutory Auditor of the Transferee Company has, by way of its certificate
+dated December 20, 2021, confirmed that the accounting treatments proposed
+in the Scheme are in conformity with the accounting standards prescribed
+under Section 133 of the Act.
+
+x.
+
+The valuation of the Petitioner Companies for the purpose of the Scheme was
+undertaken by D and P India Advisory Services LLP (Registered valuer No:
+IBBI/RV-E/05/2020/131) and a valuation report dated December 20, 2021,
+was issued by them. The said Valuation Report also contains the Swap Ratio
+(0.0076646 equity shares having a face value of INR 1 each of the Transferee
+Company (constituting 100% of the merger consideration) for every 1 equity
+share of the Transferor Company having a face value of INR 10) that has been
+determined as per the settled principles of valuation by D and P India Advisory
+Services LLP. A copy of the Valuation Report with the Share Swap Ratio
+
+Page 6 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+dated December 20, 2021, has been produced along with this Company
+Petition, enclosing other documents/ correspondence in relation to the
+aforesaid valuation.
+xi.
+
+Further, a fairness opinion bearing reference no. Inv. Bk/M&A/GD/2122/031 dated December 20, 2021 has been issued by IDBI Capital Markets
+& Securities Ltd., a Category-I Merchant Banker to the Board of Directors
+of the Transferee Company, certifying that the Share Swap Ratio
+determined by D and P India Advisory Services LLP is fair and reasonable
+(“Fairness Opinion”).
+
+xii.
+
+A pricing certificate has been issued by M/s Krishnamoorthy and
+Krishnamoorthy, Chartered Accountants, on December 20, 2021, to the
+Transferee Company, as per Chapter V of the LODR (“Pricing
+Certificate”).
+
+xiii.
+
+It is stated that the assets of the Petitioners Companies are sufficient to meet
+all its liabilities and the Scheme will not adversely affect the rights of any of
+the shareholders and/or creditors of the Petitioner Companies in any
+manner whatsoever. The Petitioner Companies have made due provisions
+for payment of all liabilities as and when the same will fall due in the usual
+course. Further, the net worth certificate dated June 27, 2022 issued by the
+statutory auditor of Transferor Company and net worth certificate dated
+July 01, 2022, issued by the statutory auditor of the Transferee Companies
+indicate substantial positive net worth of the Petitioner Companies.
+
+xiv.
+
+It is stated in the Company Petition that no proceedings pending under
+Section 235 or 250A of the Companies Act, 1956 or the applicable
+provisions of the Act against any of the Petitioner Companies.
+
+xv.
+
+It is stated in the Company Petition that to the knowledge of the Petitioner
+Companies, no winding-up petition (including under Section 433 read with
+
+Page 7 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+Section 434 of the Companies Act, 1956) and/ or insolvency proceedings
+under the Insolvency and Bankruptcy Code, 2016 have been filed/ instituted
+and are pending against the Petitioner Companies.
+xvi.
+
+Since the equity shares of the Transferee Company are listed on the Stock
+Exchanges, the Transferee Company had submitted the Scheme along with
+requisite documents with the Stock Exchanges for their no-objection, in
+compliance with Regulation 37 of the Securities and Exchange Board of
+India (Listing Obligations and Disclosure Requirements) Regulations, 2015
+(“LODR”) read with SEBI Master Circular No. SEBI/ HO/ CFD/ DIL1/
+CIR/ P/ 2021/ 0000000665 dated November 23, 2021, as amended from
+time to time. Pursuant to the above, the Stock Exchanges have, vide their
+respective letters dated May 13, 2022, provided no adverse observation/ noobjection letters. By way of an Order dated September 27, 2022 in CA
+(CAA) NO. 3 / KOB / 2022, this Tribunal had, inter alia, issued the
+following directions:
+(i)
+
+Dispensation/ convening of meetings
+(a)
+
+In relation to the Transferor Company
+The meetings of the equity shareholders and unsecured
+creditors was dispensed with, on account of the consent
+affidavits placed on record. The requirement of convening a
+meeting of the secured creditors was obviated on account of
+there being no secured creditors.
+
+(b)
+
+In relation to the Transferee Company
+Virtual meetings of the equity shareholders and unsecured
+creditors of the Transferee Company were directed to be held
+on November 14, 2022, at 11:30 A.M. and 2:30 P.M.,
+respectively.
+
+Page 8 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+This Tribunal had appointed Mr. Sankar P Panicker, as the
+Chairperson;
+
+Mr.
+
+Sathiq
+
+Buhari,
+
+as
+
+the
+
+Alternate
+
+Chairperson; and Ms. Sudha Nerukkavil Variyam, as the
+Scrutinizer, for the meetings of the equity shareholders and
+unsecured creditors of the Transferee Company.
+(ii)
+
+Service of notices of meetings to the relevant Statutory Authorities
+By way of the Order, this Tribunal had directed the Petitioner
+Companies to serve notices, upon (i) the Central Government
+through the Regional Director, Southern Region, Ministry of
+Corporate Affairs (“RD”); (ii) the Registrar of Companies, Kerala
+(“ROC”); (iii) the Income Tax Department; (iv) the Official
+Liquidator attached to High Court, Kerala (“OL”), (v) Reserve Bank
+of India (“RBI”) (vi) BSE Limited (“BSE”), National Stock
+Exchange of India Limited (“NSE”) and Securities and Exchange
+Board of India (“SEBI”), and to such other sectoral regulatory
+authorities who may govern the working of the respective companies
+involved in the Scheme.
+
+(iii)
+
+Joint publication of notice of meeting, by way of newspaper
+advertisement
+The Petitioner Companies were directed to publish the notice for
+convening of meetings, in English daily, “Business Standard”, Kochi
+Edition and a Malayalam translation thereof in “Deepika”, Kochi
+Edition, 30 days prior to the date of meetings (i.e., November 14,
+2022).
+
+(iv)
+
+Affidavits on pending legal proceedings
+The Petitioner Companies were directed to file their respective
+affidavits on affidavit regarding any penalties/ punishments, with
+
+Page 9 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+regard to the pending investigations and legal proceedings and the
+impact thereon, in the event of the passing of an adverse order.
+3.
+
+It is stated that the Petitioner Companies have duly complied with the
+directions contained in the Order of this Tribunal dated September 27, 2022,
+as under:
+(i)
+
+On November 06, 2022 (i.e., within the time period prescribed under
+law), the Transferor Company and the Chairperson appointed for the
+meetings of the Transferee Company filed their respective
+compliance affidavits under Rule 12 of the Rules, copies whereof are
+annexed with the Company Petition, as Annexure P-20 and
+Annexure P-22, respectively;
+
+(ii)
+
+In compliance with the directions contained in the Order dated
+September 27, 2022, the meetings of the equity shareholders and
+unsecured creditors of the Transferee Company were duly convened
+on November 14, 2022.
+
+(iii)
+
+The Petitioner Companies have also filed their respective affidavits
+regarding any penalties/ punishments, with regard to the pending
+investigations and legal proceedings and the impact thereon, in the
+event of the passing of an adverse order, copies of which are annexed
+with the Company Petition as Annexure P-21 and Annexure P-25,
+respectively.
+
+4.
+
+In respect of the meeting of the equity shareholders of the Transferee
+Company, it is stated as under:
+(i)
+
+There were 1,34,273 (one lakh thirty-four thousand two hundred
+seventy-three) equity shareholders of the Transferee Company as on
+September 30, 2022, and as such, the notices of the meeting were
+sent to all the equity shareholders.
+
+Page 10 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+(ii)
+
+The virtual meeting of the equity shareholders of the Transferee
+Company was duly convened and held on November 14, 2022 at
+11:30 A.M. through Video Conferencing/ other Audio-Visual
+Mode. The aforesaid meeting was attended by 38 (thirty) equity
+shareholders.
+
+(iii)
+
+Out of the 379 equity shareholders who voted, 371 equity
+shareholders representing 97.88% in number and 99.99% in value,
+voted in favour of the resolutions and were of the opinion that the
+Scheme should be approved and as such, agreed to the Scheme.
+
+(iv)
+
+38,95,29,350 of the total valid votes cast by the equity shareholders,
+through remote e-voting or e-voting during the meeting, were in
+favour of the Scheme. Accordingly, the Scheme has been approved
+by 97.88% in number and 99.99% in value, of the equity shareholders
+of Petitioner Company No. 2, through the requisite majority
+representing more than three-fourths in value, in accordance with the
+requirements of Section 230(6) of the Act read with Rules 9 and 13
+of the Rules.
+
+(v)
+
+Within 7 days of the convening of meetings, the Chairperson, on
+November 21, 2022, filed a report on the meeting of the equity
+shareholders of the Transferee Company, copies whereof are
+annexed with the Company Petition, as Annexure P-23 (Colly).
+
+5.
+
+With regard to the meeting of the unsecured creditors of the Transferee
+Company, it is stated as under:
+(i)
+
+As on May 31, 2022, there were 8100 unsecured creditors of the
+Transferee Company. In terms of the Order dated September 27,
+2022, notices of the meeting were sent to 561 unsecured creditors,
+whose outstanding debt was not less than Rs. 5,00,000/- (i.e.,
+0.012% of the total outstanding debt of the Transferee Company,
+
+Page 11 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+constituting 93.77% of the total outstanding debt of the Petitioner
+Company No. 2, as on May 31, 2022).
+(ii)
+
+A virtual meeting of the unsecured creditors of the Transferee
+Company was convened and held on November 14, 2022 at 2:30
+P.M., through Video Conferencing/ other Audio-Visual Mode. The
+aforesaid meeting was attended by 96 unsecured creditors.
+
+(iii)
+
+All the unsecured creditors, whose votes were taken as valid, and
+representing 100% in number and value of the unsecured debt, voted
+in favour of the resolutions and were of the opinion that the Scheme
+should be approved, and as such, agreed to the Scheme.
+
+(iv)
+
+61,36,46,545 of the total valid votes cast by the unsecured creditors,
+through remote e-voting or e-voting during the meeting, voted in
+favour of the Scheme. Accordingly, the Scheme has been approved
+by 100% in number and in value, of the unsecured creditors of the
+Transferee Company, through the requisite majority representing
+more than three-fourths in value, in accordance with the
+requirements of Section 230(6) of the Act read with Rules 9 and 13
+of the Rules.
+
+(v)
+
+Within 7 days of the convening of meetings, the Chairperson, on
+November 21, 2022 filed a report on the meeting of the unsecured
+creditors of the Transferee Company, copies whereof are annexed
+with the Company Petition, as Annexure P-23 (Colly).
+
+6.
+
+Vide Order dated 06.01.2023 this Tribunal issued the following directions:(a)
+
+Service of notice to (i) RD, (ii) ROC, (iii) the Income Tax
+Department, (iv) OL, (v) RBI, (vi) BSE, (vii) NSE, (viii) SEBI, and
+other sectoral regulators who may have a significant bearing on the
+operation of the Petitioner Companies;
+
+Page 12 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+(b)
+
+Necessary paper publication of the notice of hearing in the same
+newspapers as has been done in CA(CAA)/03/KOB/2022, i.e., in
+English Daily “Business Standard” (Kochi Edition) and Malayalam
+Daily “Deepika”, which have wide circulation where the Petitioner
+Companies are situated, not less than 10 days before the date fixed
+for the hearing as prescribed under the relevant provisions of the
+Companies (Compromises, Arrangements, and Amalgamations)
+Rules, 2016; and
+
+(c)
+7.
+
+to file proof of publication at least 3 days before 08.02.2023.
+
+The learned counsel appearing for the Petitioner Companies submitted that
+pursuant to the aforesaid directions contained in the Order dated January
+06, 2023. On 13.02.2023 the Petitioner Companies, served the statutory
+authorities with the notice of hearing along with a complete paper book of
+the instant Company Petition and copy of the Order dated January 06, 2023.
+Further, an advertisement of the notice of hearing of the Petition was also
+jointly published by the Petitioner Companies in the newspapers, English
+Daily “Business Standard” (Kochi Edition) and Malayalam Daily
+“Deepika”, on January 14, 2023, i.e., more than 10 (ten) days before the
+date fixed for the hearing. Pursuant to the aforesaid compliances, the
+Transferor Company and Transferee Company have duly filed their
+compliance affidavits on February 01, 2023 and February 02, 2023,
+respectively.
+
+8.
+
+The learned counsel for the Petitioner Companies submitted that pursuant
+to the respective Orders dated September 27, 2022 and January 06, 2023,
+the Petitioner Companies served notices, on October 10, 2022 and January
+13, 2023, to the abovementioned statutory authorities. The Petitioner
+Companies have jointly published notices in the abovementioned
+newspapers on October 11, 2022 and January 14, 2023. However, the
+Petitioner Companies have only received representations from the OL and
+
+Page 13 of 27
+
+
+IN THE NATIONAL COMPANY LAW TRIBUNAL
+KOCHI BENCH
+CP(CAA)/06/KOB/2022
+IN
+CA(CAA)/03/KOB/2022
+In re: M/s. Simon Electric Private Limited. With. M/s. V- Guard Industries Limited.
+
+the RD/ ROC, in response whereto, the Petitioner Companies have filed
+their respective replies on February 01, 2023 and February 02, 2023. The
+aforesaid replies have also been served upon all the statutory authorities,
+and the Petitioner Companies have filed their respective affidavits of service
+on February 25, 2023.
+9.
+
+It is further stated that the Official Liquidator had approached this Tribunal,
+filing IA(C/ACT)/169/KOB/2022 seeking the appointment of a chartered
+accountant for the scrutiny of books of accounts, statutory registers and
+other relevant records and papers relating to Transferor Company. This
+Tribunal, vide Order dated December 02, 2022, allowed the application and
+accordingly, the Official Liquidator appointed M/s Babu A. Kallivayalil &
+Company, Chartered Accountants, for the purpose of scrutiny of the books
+of accounts, statutory registers and other relevant records and papers
+relating to the Transferor Company, for the last 3 financial years. M/s Babu
+A. Kallivayalil & Company, Chartered Accountants, submitted a report
+dated December 22, 2022 to the OL, opining that the Scheme is not
+prejudicial to the interests of revenue, creditors, shareholders and employees
+of the Petitioner Companies. The Official Liquidator has filed its report
+dated January 03, 2023 before this Tribunal, stating that it has no objection
+to the Scheme.
+
+10.
+
+The ROC has filed its report dated December 13, 2022 before this Tribunal,
+which was prepared after considering the report/ representation of the RD.
+In terms of the ROC Report, the ROC and RD have no objection to the
+Scheme, except to the extent of the following observations:
+“Regional Director, Southern Region, Ministry of Corporate Affairs being the
+competent authority vide letter dated 23.11.2022 has conveyed that he on
+behalf of the Central Government has examined the Scheme with reference to
+the material papers made available to him and accordingly decided not to
+
+Page 14 of 27
+
+

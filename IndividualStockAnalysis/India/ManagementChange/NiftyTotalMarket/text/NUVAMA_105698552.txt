@@ -1,0 +1,519 @@
+NWML/SEC/2024/47
+December 16, 2023
+The Manager,
+Listing Department,
+BSE Limited,
+Phiroze Jeejeebhoy Tower,
+Dalal Street,
+Mumbai 400 001.
+BSE Scrip Code: 543988
+
+The Manager,
+Listing Department,
+National Stock Exchange of India Ltd.,
+Exchange Plaza, 5 Floor, Plot C/1, G Block, Bandra
+- Kurla Complex, Bandra (E),
+Mumbai 400 051.
+NSE Symbol: NUVAMA
+
+Subject: - Disclosure under Regulation 30 of Securities Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”)
+Dear Sir(s) / Madam(s),
+In accordance with the provisions of Regulation 30 of the Securities and Exchange Board of
+India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we would like to
+inform you that the Securities Appellate Tribunal vide order dated December 15, 2023,
+dismissed the appeal filed by Nuvama Clearing Services Limited, formerly known as
+Edelweiss Custodial Services Ltd. (“Nuvama Clearing”), a wholly owned subsidiary of the
+Company, against the order passed by Member and Core Settlement Guarantee Fund
+Committee of NSE Clearing Ltd. The order was received by Nuvama Clearing on
+December 15, 2023 and is enclosed herewith.
+Nuvama Clearing is evaluating all legal options in the matter, including but not limited to
+filing an appeal with the Supreme Court of India. Nuvama Clearing has already earmarked
+with NSE Clearing Ltd. a sum of Rs. 236 crores in this regard and believes this will have no
+material impact on the Company.
+Kindly take the same on record.
+Thanking you,
+Yours faithfully,
+For Nuvama Wealth Management Limited
+(formerly known as Edelweiss Securities Limited)
+signed by
+Sneha Amit Digitally
+Sneha Amit Patwardhan
+2023.12.16
+Patwardhan Date:
+14:53:24 +05'30'
+
+Sneha Patwardhan
+Company Secretary and Compliance Officer
+Encl.: as above
+Nuvama Wealth Management Limited (Formerly Edelweiss Securities Limited)
+Corporate Identity Number: U67110MH1993PLC344634
+Registered Office: 801- 804, Wing A, Building No. 3, Inspire BKC, G Block, Bandra Kurla Complex, Bandra East,
+Mumbai – 400 051 • Tel No. +91 22 6620 3030 • secretarial@nuvama.com • nuvama.com
+
+
+BEFORE THE SECURITIES APPELLATE TRIBUNAL
+MUMBAI
+Date of Hearing : 10.02.2023
+Date of Decision : 15.12.2023
+Misc. Application No. 422 of 2020
+And
+Misc. Application No. 512 of 2020
+(Stay Application)
+And
+Misc. Application No. 585 of 2020
+And
+Misc. Application No. 736 of 2021
+And
+Misc. Application No. 1192 of 2021
+And
+Misc. Application No. 1353 of 2021
+And
+Misc. Application No. 1354 of 2021
+And
+Misc. Application No. 134 of 2022
+And
+Misc. Application No. 213 of 2022
+And
+Misc. Application No. 221 of 2022
+And
+Appeal No. 441 of 2020
+Edelweiss Custodial Services Ltd.
+Edelweiss House,
+Off. C.S.T Road, Kalina,
+Mumbai - 400 098.
+Versus
+1. NSE Clearing Ltd.
+
+
+2
+
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+2. VRise Securities Pvt. Ltd.
+Office No. 3, 1st Floor, Plot No. 57/58,
+S M Jivaji Dadabhai Bldg.,
+Nagdevi Street, Mandvi,
+Mumbai 400 003.
+3. National Stock Exchange of India Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+Mr. Janak Dwarkadas, Senior Advocate and Mr. Gaurav Joshi,
+Senior Advocate with Mr. Sameer Pandit, Ms. Krina Gandhi, Mr.
+Anmol Menon, Advocates i/b. Wadia Ghandy & Co. for the
+Appellant.
+Mr. Pesi Modi, Senior Advocate with Mr. Neville Lashkari, Mr.
+Yogesh Chande, Ms. Shweta Ojha, Ms. Preeti Kapany, Advocates i/b
+Shardul Amarchand Mangaldas and Co. for the Respondent Nos. 1
+(NSE Clearing).
+Mr. Venkatesh Dhond, Senior Advocate with Mr. Viraj Maniar, Ms.
+Sneha Patil, Mr. Saurabh Kshirsagar, Advocates i/b Maniar
+Srivastava Associates for the Respondent Nos. 2 (V Rise Securities) .
+Mr. Venkatesh Dhond, Senior Advocate with Mr. Viraj Maniar, Ms.
+Sneha Patil, Mr. Saurabh Kshirsagar, Advocates i/b Maniar
+Srivastava Associates for the Respondent Nos. 3 (NSEIL) .
+
+
+3
+
+Ms. Mitravinda Chunduru, Advocate with Mr. Ravichandra Hegde,
+Ms. Svadha Shankar, Advocates i/b Parinam Law Associates in
+Misc. Application No. 512 of 2020.
+Mr. Zain J. Shroff, Advocate i/b M/s Y & A Legal for the Intervener
+(Intervention Application No. 585 of 2020).
+Mr. Kunal Katariya, Advocate with Ms. Ashmita Goradia, Ms.
+Shraddha Jadhav, Advocates i/b Aagam Doshi & Co. in Misc.
+Application No. 1353 of 2021 and Misc. Application No. 1354 of
+2021.
+Mr. Kamal R. Bulchandani (in person) i/b. Kamal & Co. for the
+Interveners in Misc. Application Nos. 134, 213, 221 of 2022.
+
+With
+Misc. Application No. 1346 of 2021
+(Harsh Rohitbhai Patel)
+And
+Misc. Application No. 482 of 2020
+(Rajiv Agarwal)
+And
+Misc. Application No. 99 of 2020
+(Ashish Shah)
+And
+Appeal No. 80 of 2020
+Edelweiss Custodial Services Ltd.
+Edelweiss House,
+Off. C.S.T Road, Kalina,
+Mumbai - 400 098.
+Versus
+
+Appellant
+
+
+4
+
+1. NSE Clearing Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+2. VRise Securities Pvt. Ltd.
+Office No. 3, 1st Floor, Plot No. 57/58,
+S M Jivaji Dadabhai Bldg.,
+Nagdevi Street, Mandvi,
+Mumbai 400 003.
+3. National Stock Exchange of India Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+
+s
+
+Mr. Gaurav Joshi, Senior Advocate with Mr. Sameer Pandit, Ms.
+Krina Gandhi, Mr. Anmol Menon, Advocates i/b Wadia Ghandy &
+Co. for the Appellant.
+Mr. Pesi Modi, Senior Advocate with Mr. Nihar Mody, Mr. Yogesh
+Chande, Ms. Shweta Ojha, Ms. Preeti Kapany, Advocates i/b Shardul
+Amarchand Mangaldas and Co. for the Respondent Nos. 1 (NSE
+Clearing).
+Mr. Viraj Maniar, Advocate with Ms. Sneha Patil, Mr. Saurabh
+Kshirsagar, Advocates i/b Maniar Srivastava Associates for the
+Respondent Nos. 2 (V Rise Securities) .
+Mr. Viraj Maniar, Advocate with Ms. Sneha Patil, Mr. Saurabh
+Kshirsagar, Advocates i/b Maniar Srivastava Associates for the
+Respondent Nos. 3 (NSEIL) .
+
+
+5
+
+Mr. Paras Parekh, Advocate with Mr. Samyak Pati, Advocate
+i/b Parinam Law Associates for the Intervenor in the
+Misc. Application No. 99 of 2020 in Appeal No. 80 of 2020.
+Mr. Kumaresh B. Purohit, Advocate with Mr. Prithvish B.
+Purohit, Advocate i/b. by Purohit & Purohit for the Intervenor
+in the Misc. Application No. 482 of 2020 in Appeal No. 80 of
+2020.
+Mr. Robin Shah, Advocate with Mr. Rushin Kapadia,
+Advocate i/b Bodhi Legal for the Intervener (MA No. 1346 of
+2021).
+
+With
+Appeal No. 370 of 2021
+Yes Bank Ltd.
+YES Bank Tower,
+15th Floor, IFC 2,
+Elphinstone Road (W)
+Mumbai - 400 013.
+Versus
+1. NSE Clearing Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+2. National Stock Exchange of India Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+
+
+6
+
+Mr. Mustafa Doctor, Senior Advocate with Ms. Vidhi Jhawar,
+Mr. Pulkit Sukhramani, Mr. Deepank Anand, Advocates i/b J.
+Sagar Associates for the Appellant.
+Mr. Pesi Modi, Senior Advocate with Mr. Neville Lashkari,
+Mr. Sachin Chandarana, Mr. Akshay Dhayalkar, Advocates
+i/b MKA & Co. for Respondent Nos. 1. (NSE Clearing Ltd.).
+
+Advocate i/b MKA & Co. for Respondent Nos. 2 (NSEIL).
+
+With
+Misc. Application No. 1407 of 2021
+And
+Appeal No. 757 of 2021
+SMC Global Securities Ltd.
+11/6B, Shanti Chamber,
+Pusa Road, New Delhi 110005.
+Versus
+1. NSE Clearing Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+2. National Stock Exchange of India Ltd.
+Exchange Plaza, Block G, C 1,
+Bandra Kurla Complex, Bandra (East),
+Mumbai - 400 051.
+3. Yuvraj Securities
+Prop. Mr. Vijay Kumar Goel
+9, Weston Street,
+Siddha Weston,
+
+
+7
+
+2nd Floor, Room No. 207
+Kolkata 700012.
+
+208,
+
+Mr. Prakash Shah, Advocate with Mr. Kushal Shah, CA i/b Prakash
+Shah & Associates for the Appellant.
+Mr. Pesi Modi, Senior Advocate with Mr. Neville Lashkari, Mr.
+Sachin Chandarana, Mr. Akshay Dhayalkar, Advocates i/ MKA &
+Co. for the Respondent Nos. 1. (NSE Clearing Ltd.)
+
+i/b Manilal Kher Ambalal & Co. for the Respondent Nos. 2. (NSEIL)
+None for the Respondent Nos. 3. (Yuvraj Securities)
+
+CORAM : Justice Tarun Agarwala, Presiding Officer
+Ms. Meera Swarup, Technical Member
+Per : Justice Tarun Agarwala, Presiding Officer
+
+1.
+
+Four appeals have been filed against different orders passed by
+
+the Member and Core Settlement Guarantee Fund Committee
+
+s to reinstate
+the securities which were disposed of in contravention of the
+Securities and Exchange Board of India (hereinafter referred to as
+) circular and NCL Regulations within a period of 15 days
+
+
+8
+
+failing which an amount equivalent to the value of securities as on
+the 16th day of the closing price on National Stock Exchange of India
+Ltd. (hereinafte
+
+-up value of 5% shall be
+
+blocked from the available collateral of the appellant with NCL.
+2.
+
+The issue is common in all the appeals and, therefore, these
+
+four appeals are being taken up together. For facility, the facts stated
+in Appeal No. 441 of 2020 shall be taken into consideration.
+3.
+
+Edelweiss Custodial Services Ltd. now known as Nuvama
+Edelweiss
+
+member of NCL and is registered as a Professional Clearing Member
+since 2018. Edelweiss as a PCM
+provides clearing and settlement services to brokers / trading
+members. The appellant Edelweiss is not a member of the stock
+exchange i.e. NSE nor carries out any trading activities on the
+exchange either for itself or on behalf of any client.
+4.
+
+Anugrah Stock & Broking Ltd. (hereinafter referred to as
+was a broker and trading member of various stock
+
+exchanges including NSE. Anugrah executed trades on the stock
+exchanges
+was the client of the appellant Edelweiss who provided clearing
+
+
+9
+
+services to Anugrah only for the trades executed on the Future &
+NSE in
+accordance with the bye-laws of NCL. The appellant Edelweiss
+collected collaterals from Anugrah towards Anugrah
+
+margin
+
+requirement for settlement of trades on an aggregate basis. These
+collaterals were transferred directly by Anugrah to the appellant
+Edelweiss. Most of the collaterals were in the form of shares.
+5.
+
+Between January 15, 2020 and June 2, 2020, Anugrah failed to
+
+pay its dues to the appellant Edelweiss on multiple occasions. To
+recover these dues, the appellant Edelweiss sold the collaterals
+furnished by Anugrah to the tune of Rs. 460.32 crore and applied the
+proceeds to meet Anugrah
+
+clearing obligation towards NCL. All
+
+such proceeds were duly shown as credit entries in Anugrah
+account with the appellant Edelweiss.
+
+ledger
+
+The collaterals sold were
+
+utilized by Edelweiss for the purpose of meeting the closing
+obligation of Anugrah. On April 2, 2020, Edelweiss received an
+email from NSE advising the appellant Edelweiss to perform
+adequate due diligence while handling clients assets and ensure that
+client s securities were utilized only for meeting the respective
+obligations.
+
+On July 13, 2020, Anugrah terminated its
+
+relationship with the appellant Edelweiss and shifted to another
+
+
+10
+
+clearing member. On August 3, 2020, NSE passed an order disabling
+9, 2020, NCL issued a show
+cause notice to the appellant Edelweiss alleging that it had failed to
+carry out due diligence and to ascertain whether there were any debit
+balances for the said clients before liquidation of the securities. The
+show cause notice called upon the appellant Edelweiss to show cause
+as to why appropriate disciplinary proceedings in terms of Rule 1 and
+Rule 2 of the Chapter V of Rules of NCL (F&O) should not be taken
+for the non-compliances mentioned in the show cause notice.
+6.
+
+The appellant Edelweiss denied the allegations and contended
+
+that they had committed no wrong. The Committee after considering
+the submissions, passed the impugned order dated October 20, 2020
+holding that the appellant Edelweiss had failed to perform adequate
+due diligence while handling client securities and failed to ensure
+that the clients securities were only utilized for meeting the
+obligations and, therefore, the appellant Edelweiss was in
+contravention of Clause 1 and Clause 2 read with Clause 3(1)(b) and
+3(1)(c) of Chapter V of NCL Rules.
+
+The Committee by the
+
+impugned order directed the appellant Edelweiss to reinstate the
+securities by procuring the same from the market. After the passing
+of the impugned order, NSE sent two e-mails on October 30, 2020
+
+
+11
+
+and November 13, 2020 providing a list of securities to be reinstated
+by the appellant Edelweiss.
+7.
+
+Appeal No. 80 of 2020 has been filed by Edelweiss Custodial
+
+Services Ltd. challenging the order dated February 13, 2020. The
+facts in Appeal No. 80 of 2020 are more or less similar except that
+the trading member / client of the appellant Edelweiss was VRise
+who defaulted
+and accordingly, the appellant Edelweiss sold off the securities of the
+client of VRise for Rs. 22 crore to recover the outstanding dues of
+VRise proprietary trading. By the impugned order, the Committee
+directed the appellant Edelweiss to reinstate / buy and return the
+shares of the client whose shares were wrongly sold off.
+8.
+
+Appeal No. 757 of 2021 SMC Global Securities Ltd.
+
+(hereinafter referred to as
+
+Clearing Member
+duly registered with NCL. The
+
+concerned trading member whose trades were cleared by the SMC
+Global is
+Committee by the impugned order found that the appellant SMC
+Global had wrongly sold off the securities of Rs. 75.74 lakh of the
+client of the trading member for the dues of the trading member
+
+
+12
+
+despite being aware that the same were client
+
+securities.
+
+The
+
+Committee accordingly by an impugned order dated December 7,
+2021 directed the appellant SMC Global to reinstate / buy and return
+the shares.
+9.
+
+In Appeal No. 370 of 2021, Yes Bank Ltd. (hereinafter referred
+Clearing Member registered with NCL and the
+
+trading member whose trades were cleared by the appellant Yes
+Bank was Action Financial Services ((India) Ltd. (hereinafter
+Yes Bank wrongly
+sold off the securities of the client of the Action Financial worth of
+Rs. 1.95 crore to clear the outstanding dues of the proprietary trades
+of Action Financial in spite of knowing that the securities were of the
+clients of Action Financial. By the impugned order dated May 3,
+2021, the Committee directed the appellant Yes Bank to reinstate /
+buy and return these shares of clients who had no outstanding
+liability and whose shares were wrongly sold off by the appellant
+Yes Bank.
+10.
+
+The appellants denied the charges and contended that they
+
+had not misutilised the client securities. The appellants contended
+that they are Professional Clearing Member / Clearing Member and
+
+
+13
+
+have no role to play in the execution of trades by a trading member
+on its own behalf or on behalf of the trading members clients and
+that the appellants only clears and settles trades executed by the
+constituents, namely, the trading member. It was contended that the
+appellants do not have any relationship or dealings of whatsoever
+kind with the end clients of the trading members. It was urged that
+constituent
+
+-laws of NCL
+
+can only mean that a trading member with whom the appellants have
+an agreement and it cannot mean to include the end clients of the
+trading member. It was also urged that once shares were transferred
+by the clients of the trading member to the trading member and the
+trading member transferred the same to the appellants, the clients of
+the trading member ceased to have any legal or beneficial ownership
+on all those particular shares. It was contended that the appellant
+liquidated the collaterals placed by the trading member and it was
+done so as to recover the debit balance of the trading member. Since
+the appellants had used the trading members collaterals only to meet
+the trading members obligation, the appellants were fully compliant
+with the obligations relating to handling of collateral under the rules,
+bye-laws and regulations of NCL. It was urged that the circulars
+relied upon in the show cause notice only applies to a trading
+
+
+14
+
+member and is not applicable to the appellants who are PCM / CM.
+It was further contended that the clearing member - trading member
+agreement entered by the appellants with the trading member did not
+require the appellants to monitor margin or liquidate collaterals based
+on obligations of the trading members client.
+11.
+
+The Committee after considering the matter found that the
+
+appellants had entered into an agreement with the trading member
+which was known as clearing member - trading member agreement.
+The appellants had also obtained an undertaking from the trading
+member with respect to the securities submitted to the appellants as
+collateral. The undertaking by the trading member clearly indicated
+that the securities / funds of the client were being placed before the
+appellants as collateral as per the provision of SEBI circular dated
+September 26, 2016.
+
+The trading member further gave an
+
+undertaking that the securities / funds of their client which are placed
+as collateral with the appellants would only be utilized for the
+respective client position and not for other client or for own purpose.
+12.
+
+The Committee further found that the appellants had also
+
+uploaded to NCL on a weekly basis, the client-wise and ISIN wise
+details of the non-cash securities collateral placed by the trading
+
+

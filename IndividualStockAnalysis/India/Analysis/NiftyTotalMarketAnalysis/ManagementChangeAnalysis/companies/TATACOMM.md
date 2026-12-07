@@ -1,0 +1,84 @@
+*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+
+## TATACOMM — Tata Communications Ltd.
+
+**MD / CEO change**
+
+### 1. What is changing
+
+| Seat | Outgoing | Incoming | Status | First said on |
+|---|---|---|---|---|
+| **Managing Director & Chief Executive Officer** | A. S. Lakshminarayanan (retirement; last day 2026-04-13) | Ganapathi S. Lakshminarayanan (external; from 2026-05-20) | effective | 2026-01-21 |
+
+- **Why A. S. Lakshminarayanan is leaving, in the filing's words:** “Retirement of Mr. A. S. Lakshminarayanan, Managing Director and Chief Executive Officer of the Company.”
+- In the documents: “Mr. Ganapathi S. Lakshminarayanan’s appointment as Managing Director & Chief Executive Officer of the Company is effective May 20, 2026 for a term of five consecutive years up to May 19, 2031 (both days inclusive).” — [2026-05-20 Appointment](https://nsearchives.nseindia.com/corporate/TATACOMM_20052026112819_18417.pdf) · [2026-04-13 Retirement](https://nsearchives.nseindia.com/corporate/TATACOMM_13042026180422_18396.pdf) · [2026-02-10 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_10022026200944_18364.pdf) · +1 more
+
+*All 6 filing(s) read for the seats:* [2026-07-23 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_23072026141945_18480.pdf) · [2026-05-20 Appointment](https://nsearchives.nseindia.com/corporate/TATACOMM_20052026112819_18417.pdf) · [2026-04-13 Retirement](https://nsearchives.nseindia.com/corporate/TATACOMM_13042026180422_18396.pdf) · [2026-02-10 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_10022026200944_18364.pdf) · [2026-02-03 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_03022026155145_18362.pdf) · [2026-01-21 General Updates](https://nsearchives.nseindia.com/corporate/TATACOMM_21012026135808_SEIntimationsigned.pdf)
+
+### 2. Financials — the last three years
+
+| | Mar 2024 | Mar 2025 | Mar 2026 |
+|---|---:|---:|---:|
+| Sales (₹ cr) | 20,969 | 23,109 | 24,803 |
+| Sales growth (%) | 17.6 | 10.2 | 7.3 |
+| Operating profit (₹ cr) | 4,230 | 4,569 | 4,822 |
+| Operating profit margin (%) | 20.2 | 19.8 | 19.4 |
+| PAT (₹ cr) | 970 | 1,837 | 997 |
+| PAT growth (%) | -46.1 | 89.4 | -45.7 |
+| PAT margin (%) | 4.6 | 7.9 | 4.0 |
+| EPS (₹) | 34.0 | 64.4 | 35.1 |
+| Cash from operations (₹ cr) | 3,182 | 2,911 | 4,479 |
+| Free cash flow (₹ cr) | 1,110 | 711 | 2,060 |
+| ROCE (%) | 18.0 | 15.0 | 15.0 |
+| ROE (%) | 54.3 | 60.8 | 28.9 |
+| Borrowings (₹ cr) | 11,263 | 12,357 | 12,249 |
+| Debt / equity (x) | 6.3 | 4.1 | 3.5 |
+| Working-capital days | -151 | -107 | -120 |
+
+*Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TATACOMM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
+
+**Share price since the announcement:** ₹1,712.20 on 2026-01-20 (the close before) → ₹1,697.20 on 2026-11-26: **-0.9%**; Nifty 500 +5.0% over the same days. Unadjusted closes from the NSE bhavcopy.
+
+### 3. Track record — the outgoing management
+
+**A. S. Lakshminarayanan** — Managing Director & Chief Executive Officer, date of taking the seat not on file.
+
+When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
+
+| Mar 2021 → Mar 2026 | At the start | At the end | Change |
+|---|---:|---:|---|
+| Sales (₹ cr) | 17,100 | 24,803 | +7.7% a year over 5 years |
+| Operating profit (₹ cr) | 4,261 | 4,822 | +2.5% a year over 5 years |
+| PAT (₹ cr) | 1,252 | 997 | -4.5% a year over 5 years |
+| Operating profit margin (%) | 24.9 | 19.4 | -5.5 pts |
+| ROCE (%) | 18.0 | 15.0 | -3.0 pts |
+| ROE (%) | 1,089 | 28.9 | -1059.8 pts |
+| Borrowings (₹ cr) | 11,394 | 12,249 | +855 |
+
+### 4. Track record — the incoming management
+
+**Ganapathi S. Lakshminarayanan** — Managing Director & Chief Executive Officer. from: external; experience: more than 30 years; qualifications: MBA with high distinction from the Ross School of Business at the University of Michigan, Ann Arbor; BS in Computer Science and Engineering, graduating as a gold medalist from Guindy Engineering College in Chennai, India.
+
+The filing's own profile: “Mr. Ganapathi S. Lakshminarayanan (‘Ganesh’) was appointed as the Managing Director & CEO -Designate by the Board of Tata Communications on January 21, 2026. He has more than 30 years of international management experience, working with multinational corporations, B2B startups, and Indian enterprises. As the MD, Group Vice President for ServiceNow - India and SAARC, he was responsible for driving market growth for ServiceNow. Before joining ServiceNow, Ganesh was the CEO of Airtel Business in India and prior to that the CEO of Airtel's Enterprise Business unit.”
+
+| Earlier role | Company | From | To |
+|---|---|---|---|
+| Managing Director & CEO-Designate | Tata Communications Limited (TATACOMM) | 2026 | 2026 |
+| MD, Group Vice President for ServiceNow India and SAARC | ServiceNow | — | — |
+| CEO of Airtel Business in India | Airtel | — | — |
+| CEO of Airtel's Enterprise Business unit | Airtel | — | — |
+| Advisor | Sequoia Capital | — | — |
+| COO | Capillary Technologies (CAPILLARY) | — | — |
+| Chief Delivery Officer | Mu Sigma | — | — |
+| President and MD of Dell India; led the global consumer and SMB services group; directed Asia Pacific and Japan sales operations | Dell | — | — |
+
+### 5. On the calls
+
+1 passage(s) from 1 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
+
+#### Apr 2026 — about the seat
+
+**From the prepared remarks**
+
+> **Ganesh Lakshminarayanan:** Thanks, Inba. Thank you. Good evening, everybody, and thank you for joining our Q4 and full year FY26 earnings call. This is my first call as CEO and MD of this remarkable organisation. It's a big privilege for me to lead Tata Communications in its next phase of growth. I would like to start by extending my sincere appreciation for Lakshminarayanan, who is a prior CEO. On behalf of the Board and the entire organisation, I want to thank Lakshmi for his remarkable contribution to this great institution. I also want to thank Kabir for his disciplined execution over the last many years, I wish the best to him in his future endeavours. Kabir is on the call today. I'm very glad he is joining today on the call. Given it is his last earnings call, we have decided that we will defl ect all the tough questions to him, so keep your questions ready. I'm also pleased to welcome Siddhartha, who will be taking over from Kabir. Rajiv, my Investor Relations Head, is looking at me very anxiously. He and his team have been prepping me and Sid for this call , and one of the questions he wanted me to have an answer was, Ganesh, what's your north star for Tata Communication.
+

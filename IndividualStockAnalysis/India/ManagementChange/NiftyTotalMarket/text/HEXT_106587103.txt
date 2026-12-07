@@ -1,0 +1,2922 @@
+HEXT/SE/2026/31
+Date: April 10, 2026
+To,
+The Manager
+Listing Department
+National Stock Exchange of India Limited
+Exchange Plaza, Bandra-Kurla Complex,
+Bandra (East), Mumbai - 400 051
+Symbol: HEXT
+
+The General Manager
+Department of Corporate Services
+BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Mumbai - 400 001
+Scrip Code:544362
+
+Dear Sir/ Madam,
+Sub.: Annual Report including Notice of the 33rd Annual General Meeting
+Kindly note that the 33rd Annual General Meeting of the Company (“AGM”) will be held on Tuesday,
+May 05, 2026, at 04.00 p.m. IST, through Video Conferencing (VC) and/or Other Audio Visual Means
+(OAVM) in accordance with the relevant circulars issued by Ministry of Corporate Affairs.
+Please find enclosed herewith the Annual Report of the Company for the year ended December 31,
+2025, including Notice of the 33rd AGM.
+The Notice of the 33rd AGM and the Annual Report are also being uploaded on the website of the
+Company at https://hexaware.com/annual-report-2025.pdf .
+Further, pursuant to Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended from time to time, please note that the Business Responsibility and
+Sustainability Report (“BRSR”) of the Company for the year ended December 31, 2025, forms part of
+the Annual Report.
+Further, pursuant to amendment dated February 13, 2024 in Regulation 36(1)(b) of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, the letter providing the web-link,
+including the exact path, where complete details of the Annual Report is available is being sent to
+those shareholder(s) who have not registered their email ids with the Company/RTA/Depositories.
+This information will also be hosted on the Company’s website at www.hexaware.com.
+Kindly take the above intimation on record.
+Yours faithfully,
+For Hexaware Technologies Limited
+
+GUNJAN
+SUMIT
+METHI
+
+Digitally signed
+by GUNJAN
+SUMIT METHI
+Date: 2026.04.10
+20:57:19 +05'30'
+
+Gunjan Methi
+Company Secretary and Compliance Officer
+
+HEXAWARE TECHNOLOGIES LIMITED
+Regd. Office: 8th Floor, 13th Level,Q1, Loma Co-Developers1 Private Limited, Plot No.Gen-4/1,TTC Industrial Area,
+Ghansoli, Navi Mumbai-400710, Maharashtra, India | Tel: +91 022 3326 8585 | Email: investori@hexaware.com
+CIN: L72900MH1992PLC069662 | URL: www.hexaware.com
+
+
+Artificial
+Intelligence Led.
+Human Intelligence
+Perfected.
+
+Annual Report 2025
+
+
+Artificial Intelligence Led.
+Human Intelligence Perfected.
+
+Every workflow is
+designed with defined
+guardrails.
+
+The bottleneck has shifted. For decades, competitive advantage came from execution
+speed—how fast organizations could build, deliver, and scale. That constraint is
+breaking. AI can now execute faster than any organization can keep up with.
+
+Every exception has a
+named owner.
+Every outcome is
+accountable.
+
+What matters now is clarity.
+The ability to define intent with
+enough precision that AI can deliver
+reliably. The capability to validate
+what comes back. The governance to
+ensure autonomy increases without
+accountability leaving.
+At Hexaware, we build AI systems that
+work across entire workflows, but never
+unsupervised. Humans define the
+specifications. AI operates within those
+boundaries. Every output is validated.
+Every exception has a designed
+path. Traceability is embedded from
+the beginning. This changes the
+economics: execution costs drop and
+throughput goes up without adding
+headcount, but the gains require clarity
+of intent and rigor in validation.
+This transformation is accelerating.
+AI is evolving from tools that answer
+questions to systems that take
+action. agentic AI—systems that plan,
+execute, and verify across multi‑step
+workflows—is moving from research to
+production. Multi‑agent architectures
+are emerging where specialized AI
+systems collaborate under human
+governance. The challenge is no longer
+whether AI can automate individual
+tasks, but whether organizations can
+
+architect the intent clarity, validation
+frameworks, and governance models to
+operate reliably at this scale.
+Hexaware is building for this future.
+Clients are moving through a maturity
+curve: from AI‑assisted work to
+AI‑led execution within guardrails,
+toward autonomous workflows with
+human oversight at specification and
+exception layers. The systems being
+designed today will scale as agentic AI
+becomes infrastructure tomorrow.
+
+The companies that will lead are
+those where human intelligence does
+what it does best—define intent, set
+thresholds, design for exceptions,
+own outcomes—and AI does what
+it does best: execute at scale with
+precision. Hexaware's 2025 Annual
+Report shows how this is being
+built. Not AI on top of old processes.
+AI as the operating backbone, with
+human governance that scales as the
+system gets smarter.
+
+How This Works in Practice
+
+How We Operate
+
+Across every workflow, autonomy increases—but accountability never leaves.
+
+AI AS INFRASTRUCTURE
+
+HUMAN AS GOVERNOR
+
+Scales execution through
+automation and orchestration
+
+Defines intent and materiality
+thresholds
+
+Generates structured options with
+rationale
+
+Exercises judgment and approves
+outcomes
+
+Operates within predefined
+guardrails
+
+Sets guardrails and exception logic
+
+Continuously monitors performance Owns accountability and
+and drift
+intervention
+Creates audit trails and traceability
+
+Signs off on material decisions
+
+STAGE
+
+WHAT AI DOES
+
+GOVERNANCE MOMENT
+
+WHAT HUMANS DO
+
+Signal
+
+Detects patterns, anomalies, and
+correlations at scale
+
+Materiality threshold
+is triggered
+
+Define decision criteria
+and context
+
+Triage
+
+Prioritizes based on evidence and
+confidence scores
+
+Ownership assignment
+required
+
+Confirm priority and assign
+accountable owner
+
+Decision Support
+
+Generates structured options with
+impact analysis
+
+Approval checkpoint
+
+Exercise judgment, approve
+decision, own outcome
+
+Execution
+
+Orchestrates repeatable steps within
+defined bounds
+
+Exception threshold
+breached
+
+Manage exceptions and
+stakeholder alignment
+
+Assurance
+
+Continuously validates quality, drift,
+and compliance
+
+Material output sign‑off
+
+Certify outputs and refine
+thresholds
+
+What’s Inside
+
+01 Corporate Overview
+4
+
+Hexaware – At a Glance
+
+02 Performance Review
+16
+
+From the Chairman’s Desk
+
+Segment
+03 Business
+Review
+
+5
+
+Our Corporate Philosophy
+
+20
+
+From the CEO’s Desk
+
+32
+
+6
+
+International Footprint
+
+26
+
+From the CFO’s Desk
+
+52
+
+8
+
+O
+ ur Value Proposition
+
+28
+
+From the COO’s Desk
+
+10 	Gaining Recognition
+and Excellence
+
+Performance
+04 ESG
+Review
+
+05 Statutory Reports
+
+Service Lines
+
+78
+
+ESG Overview
+
+108 	Management Discussion
+and Analysis
+
+Industry Verticals
+
+80
+
+Environmental
+
+133 Directors' Report
+
+82
+
+Social
+
+94
+
+Governance
+
+168 	Report on Corporate
+Governance
+198 	Business Responsibility and
+Sustainability Reporting (BRSR)
+
+06 Financial Statements
+
+252 Consolidated Financials
+
+322 Standalone Financials
+390 Notice
+
+
+01
+Corporate
+Overview
+
+4
+
+Hexaware – At a Glance
+
+5
+
+Our Corporate Philosophy
+
+6
+
+International Footprint
+
+8
+
+Our Value Proposition
+
+10 	Gaining Recognition
+and Excellence
+
+CY25 Highlights
+
+Financial
+
+Non‑Financial
+
+INR 134,304 Mn
+
+83%
+
+Revenues
+12.2%
+
+INR 17,268 Mn
+PBT
+
+Renewable energy adopted
+across campuses
+
+161 hours
+Average training hours
+per employee
+
+10.7%
+
+INR 22,949 Mn
+Adjusted EBITDA
+
+A Year of Steady Progress
+CY25 combined resilient financial
+performance with customer‑centric,
+AI‑led transformation and steady
+ESG progress, reinforcing our
+commitment to stakeholder trust
+and sustainable growth.
+
+10.5%
+
+INR 21,324 Mn
+Cash and Cash Equivalents
+(incl. restricted and MF Investments)
+7.0%
+
+21,222
+Employees impacted by
+upskilling programs
+
+34.3%
+
+Women in the workforce
+
+INR 187 Mn
+
+Actual CSR spent by the Company in CY25
+
+INR 22.51
+Earnings Per Share (Basic)
+16.2%
+
+128 and 27
+Registered trademarks and patents
+
+
+Our Corporate Philosophy
+
+WORLD‑CLASS TECHNOLOGY PRODUCTS,
+SERVICES, AND SOLUTIONS
+
+THE HALLMARK OF BEING HEXAWARE
+
+We focus on technology and business process services that sit
+close to our clients' revenue, cost, and risk. From modernizing core
+platforms to embedding data and AI, our role is to improve how
+these critical systems perform and evolve.
+
+Our philosophy combines innovation, execution discipline,
+and responsible conduct. It guides how we allocate
+capital, build capabilities, and deliver outcomes for our
+teams, clients, and stakeholders.
+
+Our Purpose
+
+Our Vision
+
+To create smiles through great
+people and technology
+
+To be the world's most loved
+digital transformation partner
+
+Business Segment Review
+
+Hexaware – At a Glance
+
+Performance Review
+
+Annual Report 2025
+
+Corporate Overview
+
+Hexaware Technologies Limited
+
+ESG Performance Review
+
+Fundamental Principles Guiding Our Approach
+
+Our Values
+
+4
+
+Transform
+
+We achieve digital
+transformation and
+modernization at
+speed and scale with
+actionable insights.
+
+Put People First
+
+Be Sustainable
+
+Create Customer Value
+
+Happy, engaged employees
+are more productive, creative,
+and collaborative. We put
+our people first because it's
+the right thing to do, and it
+enables them to create better
+solutions for our customers.
+
+We integrate sustainability into
+everything we do and collaborate
+with our stakeholders to build a
+better tomorrow.
+
+As a trusted partner, we
+consistently surpass
+expectations and find ways
+to create more value for
+our customers to help their
+businesses grow and thrive.
+
+Innovate Relentlessly
+
+Come On In!
+
+We are technology‑loving
+people who push boundaries
+and seek change to bring the
+future into the present. We stay
+curious and continually find
+new ways to solve problems for
+our customers.
+
+We ensure that everyone we interact
+with feels welcome, safe, and
+informed. In everything we do, we
+respect and value people, including
+our employees, customers, partners,
+and members of the communities
+we serve.
+
+Financial Statements
+
+Run
+
+We boost efficiency and
+lower costs across our
+customers' IT landscape by
+implementing innovative
+technologies, streamlining
+processes, and providing
+expert support.
+
+Optimize
+
+We enhance our
+customers' business
+outcomes through
+process optimization.
+
+Statutory Reports
+
+Build
+
+We design, build,
+and market digital
+products, platforms, and
+applications that create
+the experiences our
+customers want.
+
+5
+
+
+Hexaware Technologies Limited
+
+Annual Report 2025
+
+Corporate Overview
+
+International Footprint
+DELIVERING DIGITAL IMPACT AT
+GLOBAL SCALE
+Employees
+
+Nationalities
+
+33,844 90
+
+Countries
+
+Languages
+
+34
+
+128
+
+Performance Review
+
+With operations across the Americas, Europe, and Asia‑Pacific,
+we bring together global scale and regional expertise to deliver
+consistent, high‑impact digital outcomes.
+
+Business Segment Review
+
+Europe
+
+1,061
+Employees
+
+ESG Performance Review
+
+Americas
+
+4,319
+Employees
+
+Statutory Reports
+
+APAC
+
+28,464
+Employees
+
+Financial Statements
+
+Revenue Share (%)
+5.8%
+
+75.3%
+
+19%
+
+Americas
+
+6
+
+Europe
+
+Asia Pacific
+
+Note: Map not to scale
+
+7
+
+
+Annual Report 2025
+
+Our Value Proposition
+
+Our Signature Platforms
+
+HELPING ENTERPRISES CREATE AND DELIVER
+UNPARALLELED VALUE
+
+Amaze®
+
+Tensai®
+
+RapidX®
+
+Agentverse™
+
+Automates the cloud
+journey to support
+efficient digital
+transformation and
+modernization solutions
+
+Uses AI and machine
+learning to drive
+intelligent automation
+for smarter decisions
+and more efficient
+business processes
+
+Redefines software
+engineering, acting as an
+AI catalyst that enhances
+human expertise with
+advanced intelligence. It
+powers AI into software
+development, drives
+AI‑powered continual
+engineering, and
+modernizes legacy systems
+
+Enables enterprises to
+deploy and orchestrate
+AI agents at scale,
+connecting systems,
+data, and channels with
+built‑in governance
+to move from pilots to
+production and deliver real
+business outcomes
+
+Corporate Overview
+
+Hexaware Technologies Limited
+
+Our purpose‑built platforms embed AI and automation to drive measurable enterprise outcomes.
+
+Read more
+
+Our Services
+
+Our Proprietary Platforms
+https://hexaware.com/platforms/
+
+Performance Review
+
+We support enterprises across the full life cycle of change: modernizing technology
+estates, running operations more efficiently, unlocking value from data and AI, and
+developing new digital businesses with managed risk.
+
+Business Segment Review
+
+Our Partners
+Business Process
+Services
+We enhance experiences
+and streamline operations
+across content operations,
+marketing, customer
+support, finance
+and accounting, and
+automation to fuel growth
+and digital agility.
+
+We combine our
+strategic expertise
+with modernization,
+migration, and managed
+services to ensure a
+future‑proof cloud
+journey that guarantees
+stability, scalability, and
+sustainable growth.
+
+We leverage data and
+AI to transform insights
+into competitive
+advantages, propelling
+our clients toward
+innovation leadership.
+
+Digital and
+Software
+
+Digital IT
+Operations
+
+Enterprise Platform
+Services
+
+Global Capability
+Centers (GCCs)
+
+We drive growth
+and innovation by
+planning, designing,
+and engineering
+differentiated products
+and experiences.
+
+We revolutionize IT
+operations with our
+comprehensive services
+in infrastructure,
+digital workplace,
+application management,
+testing, cybersecurity,
+and automation.
+
+We maximize ROI on
+platforms like Oracle, SAP,
+Workday, ServiceNow,
+Adobe, Salesforce, and
+Snowflake through
+robust optimization,
+implementation, and
+management services.
+
+We deliver end‑to‑end GCC
+solutions, from advisory
+and setup to managed
+services and exits, using
+proven AI‑first models to
+optimize IT and business
+operations and scale talent
+for enterprise value.
+
+With deep industry expertise
+and advanced technology
+capabilities, we support digital
+transformation across 12+
+industries. We translate business
+priorities into practical solutions
+that address market challenges,
+reimagine operations, and elevate
+customer experiences.
+
+8
+
+Core Partners
+
+Our Services
+https://hexaware.com/services/
+
+Industries We Serve
+
+Read more
+
+We deliver responsible,
+enterprise‑grade AI
+solutions, from AI strategy
+and data readiness to
+generative and agentic AI,
+embedding governance,
+scalability, and business
+value across the enterprise.
+
+We work with the world's best to deliver
+outcomes our clients can count on. By
+partnering with the best, we empower
+growth through innovation, precision, and
+shared success, while driving impact with
+cutting‑edge solutions.
+
+Manufacturing
+
+Banking
+
+Education &
+Institutions
+
+Transportation
+& Logistics
+
+Financial
+Services
+
+Insurance
+
+Life Sciences
+& Healthcare
+
+Travel &
+Hospitality
+
+Hi‑Tech, Products
+& Platforms
+
+Professional
+Services
+
+Telecom &
+Utilities
+
+Retail &
+Consumer
+
+Industries We Serve
+https://hexaware.com/industries/
+
+Financial Statements
+
+Read more
+
+Artificial Intelligence
+(AI)
+
+Statutory Reports
+
+Data and Analytics
+
+ESG Performance Review
+
+Cloud
+
+Read more
+
+Our Extended Partner Ecosystem
+https://hexaware.com/partners/
+
+9
+
+
+Annual Report 2025
+
+Gaining Recognition
+and Excellence
+
+ISG
+(Information Services Group)
+A leader in proprietary research and advisory consulting, ISG’s unmatched database of contractual data (which
+includes 180,000+ contracts) creates a benchmark for sourcing contracts globally. In CY25, ISG recognized
+Hexaware across categories, which demonstrated our excellence in digital transformation, customer experience,
+and industry‑specific solutions.
+
+Leader
+
+Guidewire Services
+
+Global
+
+Mainframe Services & Solutions 2025
+
+Leader
+
+Application Modernization Services
+
+US
+
+Salesforce Ecosystem Partners 2025
+
+Leader
+
+Managed Application Services – Midmarket
+
+UK
+
+Salesforce Ecosystem Partners 2025
+
+Leader
+
+UK
+
+Industry Analyst Recognitions
+
+Implementation Services for Core Clouds and AI
+Agents – Midmarket
+
+Salesforce Ecosystem Partners 2025
+
+Leader
+
+Implementation Services for Industry Clouds
+
+UK
+
+SAP Ecosystem Partners 2025
+
+Leader
+
+SAP S4HANA System Transformation – Midmarket
+
+US
+
+Forrester
+
+SAP Ecosystem Partners 2025
+
+Rising Star
+
+SAP SuccessFactors HXM Partner Services
+
+US
+
+Private / Hybrid Cloud – Data Center
+Services 2025
+
+Leader
+
+Managed Services – Midmarket
+
+UK
+
+Private / Hybrid Cloud – Data Center
+Services 2025
+
+Leader
+
+Managed Services – Large Accounts
+
+UK
+
+Life Sciences Digital Services 2025
+
+Leader
+
+Clinical Development (Service Providers)
+
+Global
+
+Life Sciences Digital Services 2025
+
+Leader
+
+Patient Engagement (Service Providers)
+
+Global
+
+Life Sciences Digital Services 2025
+
+Rising Star
+
+Commercial Operations - Digital Evolution (Service
+Providers)
+
+Global
+
+Digital Engineering Services 2025
+
+Leader
+
+Design & Development (Products, Services &
+Experiences)
+
+US
+
+Digital Engineering Services 2025
+
+Leader
+
+Integrated Customer / User Engagement
+
+US
+
+Digital Engineering Services 2025
+
+Leader
+
+Platform & Application Services
+
+US
+
+Snowflake Ecosystem Partners 2025
+
+Leader
+
+Snowflake Implementation Services
+
+US
+
+ServiceNow Ecosystem Partners 2025
+
+Leader
+
+ServiceNow Consulting and Implementation Services
+
+US
+
+ServiceNow Ecosystem Partners 2025
+
+Leader
+
+ServiceNow Managed Services
+
+US
+
+ServiceNow Ecosystem Partners 2025
+
+Leader
+
+Innovation on ServiceNow
+
+US
+
+Google Cloud Professional Services
+(Consulting and Migration)
+
+Rising Star
+
+Google Cloud Partners Ecosystem
+
+US
+
+Google Cloud Enterprise Data
+Infrastructure Services
+
+Rising Star
+
+Google Cloud Partners Ecosystem
+
+US
+
+Google Cloud GenAI and AI Services
+
+Rising Star
+
+Google Cloud Partners Ecosystem
+
+US
+
+Contact Center - Customer Experience
+2025
+
+Leader
+
+Intelligent CX (AI & Analytics)
+
+Global
+
+AWS Ecosystem Partners 2025
+
+Leader
+
+AWS Professional Services
+
+US
+
+AWS Ecosystem Partners 2025
+
+Leader
+
+AWS Enterprise Data Modernization & AI Services
+
+US
+
+Future of Work Services 2025
+
+Leader
+
+Managed End‑user Technology Services - Mid Market US
+
+Generative AI Services 2025
+
+Leader
+
+Strategy and Consulting Services - Midsize
+
+Global
+
+Generative AI Services 2025
+
+Leader
+
+Development and Deployment Services – Midsize
+
+Global
+
+Medical Device Digital Services 2025
+
+Rising Star
+
+Regulatory Compliance, Strategy and Quality
+Assurance
+
+US
+
+Multi Public Cloud Services 2025
+
+Leader
+
+Consulting and Transformation Services – Midmarket US
+
+Multi Public Cloud Services 2025
+
+Leader
+
+Managed Services – Midmarket
+
+US
+
+Client Champion
+
+Winner
+
+Star of Excellence
+
+Global
+
+Forrester is a leading global research and advisory firm that provides insights on technology, business strategy, and
+market trends. In CY25, Hexaware was included in the following Forrester reports.
+Study
+
+Ratings
+
+Accolades
+
+Region
+
+Report
+
+Included
+
+The State of Data and Analytics, 2025, Forrester Research,
+Inc., Nov. 13, 2025
+
+Global
+
+Landscape
+
+Included
+
+The ServiceNow Services Landscape, Q4 2025, Forrester Research,
+Inc., Nov. 18, 2025
+
+Global
+
+Landscape
+
+Included
+
+The AI Technical Services Landscape, Q2 2025, Forrester Research,
+Inc., May 22, 2025
+
+Global
+
+Included
+
+The SAP Services in Europe Landscape, Q1 2025, Forrester Research, Global
+Inc., Jan. 20, 2025
+
+Forrester does not endorse any company, product, brand, or service included in its research publications and does not advise
+any person to select the products or services of any company or brand based on the ratings included in such publications.
+Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change.
+
+10
+
+Financial Statements
+
+Guidewire Services Ecosystem 2025
+
+Statutory Reports
+
+Region
+
+ESG Performance Review
+
+Accolades
+
+Business Segment Review
+
+Ratings
+
+Performance Review
+
+Study
+
+We continue to earn industry accolades and awards with our strong
+commitment to excellence. Each year, we remain dedicated to surpassing our
+achievements and creating new benchmarks for performance, demonstrating
+our ability to drive clients' success with innovative services, globally.
+
+Landscape
+
+Corporate Overview
+
+Hexaware Technologies Limited
+
+Insurance Services - Strategic Capabilities
+
+Leader
+
+Insurance ITO Services Specialists
+
+Global
+
+Advanced Analytics and AI Services
+
+Leader
+
+Data and Analytics Modernization Services – Midsize
+
+US
+
+Advanced Analytics and AI Services
+
+Leader
+
+Data Science and AI Services – Midsize
+
+US
+
+Digital Case Study
+
+Leader
+
+Hejaz – Banking and Financial Services
+
+Australia and
+New Zealand
+
+Digital Case Study
+
+Leader
+
+PenFed – Banking and Financial Services
+
+North America
+
+Digital Case Study
+
+Leader
+
+Wawa – Retail
+
+North America
+
+11
+
+
+Hexaware Technologies Limited
+
+Annual Report 2025
+
+AIM Research is an AI and data science market research firm and its PeMa (Penetration and Maturity) reports assess
+vendors on financial health, growth trajectory, customer confidence, tech advancements, support infrastructure,
+and more. In CY25, AIM Research recognized Hexaware for our capabilities in GCC enablement, reflecting our
+strength in enterprise solutions, innovation, and customer‑focused outcomes.
+
+ESG and CSR Awards
+Net Zero Summit
+& Awards 2025
+
+Ratings
+
+Accolades
+
+Region
+
+Recognized for ESG Excellence
+
+PeMa
+
+Mentioned
+
+GCC Enablement Service Providers
+
+Global
+
+Global CSR & ESG Awards 2025
+
+Brand and Corporate Awards
+
+Ranked Among the World’s Top 25 IT
+Services Brands
+
+Brand of the Year
+Named Brand of the Year 2025 by
+BARC Asia
+
+ET NOW
+
+Brands 2025
+
+• Named Among India’s Best
+Brands 2025
+
+• Named Among Most Innovative
+Organizations 2025
+
+Dun & Bradstreet
+
+The Brand Story
+Awarded Most Trusted Brand of the
+Nation 2025
+
+Companies to Work For
+
+• Won 5 Global Training &
+
+Development Leadership Awards
+
+• Best Leadership Development
+Program for Middle
+Management (Ignite)
+
+• Best Organizational
+Development (OD)
+Program (SONIC)
+
+Won in the Integrated Systems
+Learning Category
+
+2025 Chief Learning Officer®
+Learning in Practice Awards
+Won The Business Partnership
+Award (Bronze)
+
+• Excellence in Training &
+
+ET NOW Best Organizations for
+Women 2025
+
+ASSOCHAM 3rd Vibrant Bharat
+CFO Summit & Awards
+
+• Bronze – Marketing Department of
+
+Named Among the Best Organizations
+for Women
+
+Vikash Kumar Jain, CFO, Named Best
+CFO – IT & ITeS
+
+• Bronze – Corporate Video
+
+Dun & Bradstreet
+
+CIO Conclave & Awards 2025
+
+Recognized as one of India’s Leading
+ESG Entities in 2025
+
+Ravi W S, EVP & CIO, Named CIO of
+the Year
+
+International Business Awards®
+(Stevie® Awards 2025)
+
+EcoVadis 2025
+
+CII CFO Excellence Awards
+2024-25
+
+Achieved a Gold Sustainability Rating,
+Among the Top 5% Globally
+
+Indian CSR Awards 2025
+Best Employment Generation Initiative
+of the Year
+
+S&P Global Corporate
+Sustainability Assessment
+
+Development Award
+
+• Best Training and
+
+Achieved 97 Percentile Standing in
+Its Industry
+th
+
+Development Program
+
+• Chief Learning Officer of the
+
+Year for Satyendu Mohanty, EVP
+& Global Head – Talent Supply
+Chain and L&D
+
+WOW Workplace Awards 2025
+Won the WOW Workplace Award by
+Workplace of Winners
+
+Won in Thirteen Categories at the
+Brandon Hall Excellence Awards 2025
+
+UBS Summit Awards 2025
+Won Two L&D Awards @Future of
+Learning and Development Summit
+Organized by UBS Forums
+
+ET HR World Future Skills Award
+2025
+Krishna Balagurunathan, Chief Mentor
+– AVP, Early Careers Program, Won
+Gold for Disruptive L&D Leader of
+the Year
+
+Vikash Kumar Jain, CFO, Honored as a
+Leading CFO (IT & ITeS)
+
+Management Consulted
+Nidhi Alexander, CMO, Recognized as
+a 2025 Change Maker
+
+The Consulting Report
+Nidhi Alexander, CMO, Featured
+Among the Top 25 Women Leaders in
+Consulting for 2025
+
+of the Year
+
+• Gold – CEO Tech Live
+Podcast Series
+the Year
+
+• Bronze – Fastest Growing Company
+of the Year – in Canada and the
+U.S.A.
+
+• Bronze – Marketing Department of
+the Year
+
+• Bronze – Marketing Executive of
+
+the Year for CMO Nidhi Alexander
+
+MarCom Awards 2025
+Earned Multiple Platinum, Gold, and
+Honorable Mention Awards (22 in
+Total) Across Branding, Thought
+Leadership, Events, Digital, and
+AI‑led Marketing
+
+India Legal Awards 2025
+
+Market Leadership and
+Delivery Excellence
+Whitelane Research
+
+• Ranked First in General
+
+Satisfaction in the 2025 European
+IT Sourcing Study
+
+• Debuted with Top Rankings in the
+2025 Germany IT Sourcing Study
+
+Leadership and Individual
+Excellence
+Times Now Asian Business
+Leaders Conclave 2025
+R. Srikrishna, Executive Director &
+CEO, Named the Most Promising
+Business Leader Third Year in a Row
+
+Ayesha Nair, VP & General Counsel,
+Won General Counsel of the Year – IT
+
+Times Square Feature
+Ayesha Nair, VP & General Counsel,
+Honored as a Top 50 Strategic Legal
+Mind in AI & Tech
+
+Legal, Consulting, and
+Functional Excellence
+Asia Law Awards
+Won India Business Law Journal's
+2024-25 In‑House Counsel Award for
+IT (Team)
+
+• Ranked #1 in Overall Customer
+Satisfaction in the 2025 UK &
+Ireland IT Sourcing Study
+
+ET Making AI Work Awards 2025
+Won Best #AI Engineering and
+Implementation Partner
+
+ET AI Awards 2025
+Finalist in the Generative AI for
+Content and Creativity category
+
+Read more
+
+Our Awards and Recognition
+https://hexaware.com/awards‑recognitions/
+
+13
+
+Financial Statements
+
+Brandon Hall 2025
+
+12
+
+2025 Udemy Learning
+Excellence Awards
+
+Best Scholarship Program Initiatives
+of the Year
+
+Statutory Reports
+
+Named Among India’s Top 500 Value
+Creators for 2025
+
+• Ranked among the Top 50 Happy
+
+Won the Prostar Wellness Award 2025
+for the Second Time in a Row
+
+• Gold – Fastest Growing Company
+
+Vikash Kumar Jain, CFO, Recognized
+as IPO Trailblazer CFO (Large
+Enterprises)
+
+ESG Performance Review
+
+• Recognized Among Best Tech
+
+World HRD Congress Awards
+2025
+
+Total Rewards and Wellbeing
+Conference 2025
+
+ETCFO Awards 2025
+
+American Business Awards®
+(Stevie® Awards 2025)
+
+Business Segment Review
+
+Brand Finance IT Services 25
+2025
+
+Workplace, Culture, and
+Talent Development
+
+R. Srikrishna, Executive Director &
+CEO, Named an Impactful Trailblazer
+
+Marketing,
+Communications, and
+Creative Excellence
+
+Performance Review
+
+Study
+
+ET Edge India’s
+Impactful CEOs 2025
+
+Corporate Overview
+
+AIM RESEARCH
+
+
+02
+
+16
+
+From the Chairman’s Desk
+
+20
+
+From the CEO’s Desk
+
+26
+
+From the CFO’s Desk
+
+28
+
+From the COO’s Desk
+
+Performance
+Review
+CY25 was a defining year for Hexaware,
+driven by our commitment to responsible
+growth and an AI‑first approach. During
+the year, we not only created lasting value
+for our clients but also strived to surpass
+our achievements, set new performance
+benchmarks in operational strength and
+sustained profitability, and ensure stability
+amid evolving market dynamics.
+
+
+Hexaware Technologies Limited
+
+Annual Report 2025
+
+Questions that sounded theoretical a
+short while ago are now very practical.
+Who is accountable for machine‑driven
+decisions? How is training data sourced
+and governed? What liability attaches
+when an agent makes a consequential
+error without human review?
+
+16
+
+2024 was, broadly, the year
+enterprises decided to take AI
+seriously. 2025 was the year the
+harder questions arrived. Autonomous
+systems that can take sequential,
+high-impact decisions without human
+sign-off have moved from pilots
+to production at a pace that has
+caught many governance structures
+unprepared. Model risk, data
+provenance, and delegated decision
+liability now sit on board agendas
+alongside credit risk and regulatory
+compliance. For many organizations,
+this is genuinely new ground.
+
+For years, legacy modernization sat
+in a category boards acknowledged
+but often deferred. The economics
+of delay have now changed the
+discussion. Seventy percent of the
+software powering Fortune 500
+companies was developed more than
+20 years ago, with technical debt
+consuming up to 40 to 50% of total
+IT investment spend.2 The specialist
+workforce that can sustain those
+environments continues to shrink.
+Urgency is not the only thing that
+has changed. The tools available for
+modernization are materially better
+than they were three years ago,
+making the case for action stronger
+from several directions at once.
+Boards that spent CY23 debating
+whether to act spent CY25 working
+out the sequence. Hexaware has been
+preparing for that shift for some time.
+
+Identity and security: The nonnegotiable foundation for scale
+Every autonomous agent operates
+with credentials. Every workflow that
+runs without human intervention
+creates access paths that did not
+
+Organizations that treat identity as
+foundational to technology strategy
+will hold a structural advantage. Those
+that treat it mainly as a compliance
+checkbox will see that advantage
+accumulate against them.
+
+Coherence As a Governance
+Outcome
+What a board looks for, above all, is
+coherence between stated strategy
+and actual resource decisions. Words
+are easy. Capital allocation shows what
+an organization genuinely believes.
+By that measure, CY25 was a good
+year at Hexaware. Investments
+in platforms, people, geographic
+presence, and acquisitions were
+consistent with a clearly articulated
+strategy rather than opportunistic
+responses to short-term movements
+in the market.
+The two acquisitions completed during
+the year make this clear. SMC Squared
+addressed a specific capability gap in
+GCC enablement at a time when that
+market is moving toward a projected
+USD 100 Bn in India by CY30.4
+
+1
+
+ ttps://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-featureh
+task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025
+
+2
+
+https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-for-it-modernization-faster-cheaper-and-better
+https://www.marketsandmarkets.com/PressReleases/identity-access-management-iam.asp
+
+3
+4
+
+https://nasscom.in/knowledge-center/publications/india-gcc-landscape-report-5-year-journey
+
+17
+
+Financial Statements
+
+Across the boards I serve, the tone
+of the technology conversation
+changed in a way I had not seen before.
+Earlier waves such as cloud, digital
+transformation, and mobile‑first arrived
+with clear business cases and a fairly
+predictable path to adoption. What
+is happening now with autonomous
+systems feels different. Technology
+is moving faster than the governance
+frameworks around it, and that gap
+is showing up as a board‑level issue
+in companies that had no reason to
+anticipate it two years ago.
+
+Three Shifts That Defined
+the Year
+Agentic AI: Accountability is
+the new frontier
+
+Modernization: The cost of
+delay is now visible on the
+balance sheet
+
+Statutory Reports
+
+Not every year in business marks a real
+turning point. CY25 did, for reasons
+that go beyond Hexaware’s own story.
+
+For Hexaware, CY25 had an additional
+meaning. Our relisting in February
+was the largest technology services
+IPO India has seen, and the largest
+in the global technology services
+sector in more than a decade. More
+than 118,000 shareholders placed
+their trust in us. That is not a statistic
+to mention once and move past. It
+represents a different kind of covenant
+from anything a privately held
+business would carry, and it shaped
+every significant decision throughout
+the year.
+
+That boundary, real capability with
+accountability intact, is the ground
+Hexaware has chosen to occupy. It is
+the right ground to be on.
+
+The market data reflects this urgency.
+The global identity and access
+management market is projected to
+grow from USD 25.96 Bn this year to
+USD 42.61 Bn by CY30.3 The EU AI
+Act, which becomes fully applicable
+in August 2026, will introduce
+governance standards that reach
+well beyond European operations.
+Regulatory pressure is building across
+multiple jurisdictions at once.
+
+ESG Performance Review
+
+Dear Stakeholders,
+
+Hexaware’s theme for this year,
+Artificial Intelligence Led. Human
+Intelligence Perfected., speaks directly
+to this challenge. It is not a slogan. It
+is a description of how the company
+has chosen to respond to a moment
+that many peers are still trying to
+interpret. That choice, carried through
+in strategy, investment, talent, and
+governance, is our focus.
+
+exist before. As these deployments
+scale, identity has become one of
+the most consequential security
+perimeters an enterprise manages,
+often more so than the network
+boundaries that dominated security
+thinking a decade ago.
+
+Business Segment Review
+
+Organizations that treat identity
+as foundational to technology
+strategy will hold a structural
+advantage. Those that treat
+it mainly as a compliance
+checkbox will see that advantage
+accumulate against them.
+
+About 40% of enterprise applications
+will embed task-specific agents by the
+end of 2026, up from less than 5%
+today.1 The concern in boardrooms
+is not whether that happens, but
+whether oversight frameworks will
+be ready when it does. Enterprises
+want the productivity these systems
+offer. They are not willing to surrender
+accountability for what those
+systems decide.
+
+Performance Review
+
+These are not IT questions. They
+belong on board agendas, and most
+boards are working out, in real time,
+how to respond.
+
+Corporate Overview
+
+From the Chairman’s Desk
+
+
+CyberSolve brought more than 230
+identity and access management
+specialists into the business at the
+moment identity security became
+a defining governance challenge in
+enterprise technology deployment.
+Neither deal was large. Both were
+well timed and strategically coherent,
+which is harder to achieve.
+
+IT voluntary attrition held at 11%
+through the year. We look at that
+figure not only as a human resources
+metric but as an indicator of
+organizational health and culture,
+a signal that often leads financial
+performance rather than follows it.
+
+Yet another year with strong
+revenue growth in a difficult macro
+environment. Profitability expanded.
+Earnings per share rose 16.2%.
+Operating cash flow was strong, and
+the year closed with no debt on the
+balance sheet. Dividends paid grew
+materially over CY24. These outcomes
+were delivered while the company was
+investing in acquisitions, platforms,
+and talent. That combination
+is important.
+
+Progress on sustainability at Hexaware
+in CY25 was not marginal. Moving from
+EcoVadis Silver to Gold in a single year,
+reaching a score of 82 and placing
+the company in the 98th percentile
+globally, demands operational change
+that goes well beyond what reporting
+frameworks alone can drive. We see
+that as evidence that sustainable
+practice here is a discipline rather
+than a communications exercise.
+
+A public listing is not an endpoint.
+It marks the beginning of a
+different kind of obligation, built on
+transparency, consistency, and honest
+communication with the people who
+have placed their capital with you.
+That obligation does not soften when
+results are positive. It is the standard
+that governs how the company
+operates in all conditions.
+
+18
+
+CSR efforts reached 129,455 lives
+during the year across education,
+healthcare, women’s empowerment,
+sports, and environmental work, up
+from 93,746 in CY24. Progress toward
+net-zero Scope 1 and 2 emissions
+by CY40 and 70% renewable energy
+by CY30 remains on track. The full
+sustainability account is set out in
+this report.
+
+Our Greatest Asset
+Periods of technology transition
+tend to reveal what really
+differentiates one organization
+from another. In this transition, the
+differentiator is human judgment: the
+capacity for contextual reasoning,
+ethical decision‑making, and client
+relationship intelligence that no
+system yet replicates reliably.
+Hexaware closed the year with
+33,844 people across more than
+30 countries. Over 42,100 advanced
+certifications were achieved in CY25,
+and most employees were enabled
+with governed access to advanced
+tools via TensaiGPT. The aim is to build
+a workforce that is more capable,
+not simply smaller or cheaper. That
+reflects a clear view of the kind of
+company Hexaware is building.
+
+There is a broader commercial
+transition that deserves a clear view.
+The same capabilities that open new
+revenue opportunities for Hexaware
+can also change the economics of
+some existing services over time. We
+watch both sides of that equation
+carefully. The fundamentals that
+underpin confidence in the long‑term
+outcome remain the same: cash
+generation, client quality, platform
+depth, and the caliber of the people
+delivering against all of it.
+
+Priorities for CY26 are to realize the
+full value of the SMC Squared and
+CyberSolve acquisitions, deepen
+governance foundations as client
+deployments scale, and maintain
+the standard of shareholder
+communication that a public
+listing requires.
+
+To our clients, our shareholders, and
+every Hexawarian, thank you.
+Warm regards,
+
+Larry Quinlan
+Chairman and Independent Director
+
+Financial Statements
+
+Empowering Responsible
+Action
+
+CY26 begins from a position of
+real strength. The deal pipeline is
+materially stronger than it was a year
+ago. Investments in platforms, talent,
+and client relationships made in CY25
+are expected to convert into returns
+in the year ahead. Revenue growth in
+CY26 is guided to exceed the 7.6%
+delivered in CY25, with the longerterm ambition of low to mid-teens
+growth unchanged. Sector positioning
+is sound, with Banking and Healthcare
+and Insurance well positioned,
+alongside Financial Services and
+Global Travel and Transportation.
+
+Statutory Reports
+
+Generating Value for
+Shareholders
+
+Looking Ahead
+
+ESG Performance Review
+
+Revenue quality improved throughout
+the year. Two clients generated over
+USD 100 Mn in annual revenue, up
+from one. Four generated over USD 50
+Mn, up from three. That deepening of
+account relationships is a better early
+indicator of strategic progress than
+any single year’s revenue line.
+
+During the year, Rahul Dravid,
+one of cricket’s most respected
+figures, joined Hexaware as Cultural
+Ambassador. His qualities, including
+discipline under pressure, integrity
+that does not bend to circumstance,
+and an ability to bring others with
+him through difficult passages,
+are qualities we recognize in this
+organization. The association feels
+accurate rather than aspirational.
+
+The shift toward intelligent,
+well-governed enterprise
+technology is real and lasting.
+The companies that will
+lead the next decade are
+those that combine genuine
+capability with the discipline
+to deploy it responsibly.
+
+Business Segment Review
+
+Platform investment in Amaze®,
+RapidX®, Tensai®, and Agentverse™
+reflects a view that durable
+differentiation in technology services
+comes from proprietary capability,
+not headcount alone. New offices in
+Jersey City, Chicago, and London’s
+Canary Wharf are decisions about
+proximity as much as growth. In this
+industry, being present where clients
+make decisions matters.
+
+A public listing is not an
+endpoint. It marks the
+beginning of a different
+kind of obligation, built on
+transparency, consistency, and
+honest communication with
+the people who have placed
+their capital with you.
+
+Performance Review
+
+Annual Report 2025
+
+Corporate Overview
+
+Hexaware Technologies Limited
+
+The shift toward intelligent, wellgoverned enterprise technology is
+real and lasting. The companies that
+will lead the next decade are those
+that combine genuine capability with
+the discipline to deploy it responsibly.
+Hexaware is building that combination.
+It is a privilege to help oversee it.
+
+19
+
+
+Hexaware Technologies Limited
+
+Annual Report 2025
+
+• Zero License: replacing SaaS and
+
+COTS with agentic workflows and
+custom code
+
+AI will reduce the effort needed to
+deliver commoditized outcomes
+while rapidly opening new avenues
+for revenue and profit expansion
+opportunities across multiple fronts:
+
+• Legacy modernization
+
+(SLMs)
+
+• Building AI into applications to
+deliver new capabilities
+
+• Testing and securing AI
+• Building and managing private
+inference infrastructure
+
+• Building and managing
+
+sovereign infrastructure
+
+Using AI To Transform the
+Core Business and Create New
+Products
+
+We are rebuilding our organization
+in every function and geography to
+fully address this change. The rapidly
+evolving capabilities of technology
+and large language models (LLMs)
+will create new opportunities for
+services. Our core strategy is to
+consistently create new services and
+scale them quickly—or course-correct
+quickly—based on market response.
+Our current goal is to launch one new
+service every month and have each
+new service reach 100 customers
+within 90 days of launch.
+
+Protect and Expand the Core
+
+From back to front, every enterprise
+presents a rich set of opportunities
+for agentic AI to augment or replace
+workflows, helping customers deliver
+faster, cheaper, and better outcomes.
+
+Our immediate goal is to positively
+impact every customer, every day, with
+the power of AI.
+
+The total addressable market (TAM)
+for this opportunity is larger than
+all the IT opportunities combined.
+Most enterprises have an order
+of magnitude more labor and cost
+deployed in their core business than
+in IT.
+
+• Strengthen and evolve our core
+
+Emerging Opportunities –
+Robotics
+Robotics will bridge the gap between
+AI’s capabilities and many real-world
+uses. The TAM for this emerging
+area is expected to be in the trillions
+of dollars. We are making early
+investments to be ready as this
+market matures.
+
+Agility as the Core Strategy
+Past changes and cycles in
+technology required reskilling talent
+and forming new partnership lanes.
+These will be table stakes in AI—but
+
+Three imperatives as pertains to
+the core:
+
+platforms—Tensai®, RapidX®,
+and Amaze®—with advanced AI
+capabilities to set the standard for
+transformation across software
+engineering, data engineering, and
+IT operations.
+
+• Ensure every employee can
+
+harness Hexaware and customer
+platforms to deliver better
+outcomes for our customers—an
+approach that reflects our belief
+in being Artificial Intelligence led,
+Human Intelligence Perfected.
+
+• Be proactive in proposing and
+
+delivering on the value of AI to
+all customers.
+
+Our early proof points are that
+executing well against these
+imperatives not only protects our
+core business but also helps us
+gain market share from less capable
+service providers.
+
+We pride ourselves on being first
+in the world to launch several new
+services to address growth both in IT
+and business. Legacy modernization,
+vibe coding for enterprises, and
+Zero License are examples in IT. In
+AI for Business, examples include
+copilots for insurance underwriters,
+an investment analyst copilot, and
+data-monitor agents for clinical
+trial processes.
+Differentiation ultimately comes down
+to the intelligence layer underneath.
+Every LLM uses the same public data
+and is ultimately undifferentiated,
+expensive, and prone to hallucination.
+Our strategy to solve complex, highvolume use cases is to build SLMs
+for customers that simultaneously
+create differentiation and address the
+cost and performance issues of LLMs.
+We foresee this becoming common
+across enterprises in the years
+ahead, and our early investments
+and success are positioning us for
+accelerated growth.
+Capturing these opportunities
+requires more than strategy. It
+requires platforms, talent, and
+operating discipline to deliver at scale.
+
+Foundations of Success
+Platforms That Industrialize AI
+Our industry-leading platforms and
+accelerators help us industrialize
+delivery and compress time-to-value
+across modernization, operations,
+and engineering.
+
+• Getting data ready for AI
+20
+
+21
+
+Financial Statements
+
+Enterprises stopped asking whether
+to adopt AI and started asking harder
+questions. How do we deploy it at
+scale? Can we trust it at scale? Who
+owns the outcomes? How do we
+measure ROI?
+
+• Building small language models
+
+Statutory Reports
+
+AI – An Enormous Opportunity
+
+specific use cases
+
+ESG Performance Review
+
+2025 was one of the most
+consequential years in Hexaware’s
+history—and in the technology
+industry at large. It was the year AI
+moved from ambition to accountability,
+and the year we returned to public
+markets with a clear strategy and the
+execution to match.
+
+• Model selection and tuning for
+
+A critical dimension of rebuilding the
+organization is deepening our domain
+expertise. In the AI era, defining the
+problem with precision is often more
+valuable than solving it generically.
+This requires domain knowledge, an
+understanding of enterprise data, and
+the creative combination of both with
+AI capabilities to create new products
+or achieve extreme efficiencies.
+
+Business Segment Review
+
+Dear Stakeholders,
+
+for AI
+
+Winning in New Opportunity
+Areas
+
+Performance Review
+
+We pride ourselves on being first
+in the world to launch several
+new services to address growth
+both in IT and business. Legacy
+modernization, vibe coding for
+enterprises, and Zero License are
+examples in IT.
+
+• Security, governance, and fin-ops
+
+entirely insufficient to capture the
+new opportunities ahead. Success
+in the post-AI world will not be
+evenly distributed; it will belong to
+companies that can pivot rapidly to
+new services, business models, and
+operating models.
+
+Corporate Overview
+
+From the CEO’s Desk
+
+
+Hexaware Technologies Limited
+
+22
+
+Velocity of Innovation and New
+Services
+A critical part of our pivot and agility is
+innovation at velocity. Many of the new
+services we launch each month are
+the first in the world.
+
+AI for IT—Guardrails First,
+Autonomy Next
+We bring AI into IT under customerdefined guardrails while taking full
+accountability for outcomes.
+In late 2024 and early 2025, we
+launched a service to modernize
+legacy code. For many customers, this
+is a critical but unsolved risk because
+
+What this looks like in practice:
+
+• Zero License: For a customer with
+dozens of workflows on a lowcode platform, we completed the
+migration in a few months with an
+ROI of under six months.
+
+a range of non-functional
+licenses—SAS to Python, TIBCO
+to Spring, Autosys, and MuleSoft
+to cloud-native services for
+multiple customers.
+
+• Data and Analytics: A global
+
+mining enterprise had knowledge
+siloed across telemetry,
+documents, and operational
+systems. We unified it into a natural
+language interface using Azure
+OpenAI and RAG—improving firsttime fix rates by 65% and reducing
+work-order closure time by 15%.
+
+• Digital IT Operations: A British
+
+home improvement retailer
+was stuck at 35% automation.
+Ontology-driven AI agents with
+self-healing capabilities pushed it
+past 70%, cut mean time to repair
+by up to 45%, and reduced costs by
+up to 45%.
+
+• Cloud: A global biotech leader’s
+
+onboarding for studies was
+taking six to eight weeks
+across fragmented systems.
+We consolidated onto a GxPvalidated Databricks platform—
+reducing onboarding to 2.5
+weeks and achieving 30% cloud
+cost optimization.
+
+• Digital and Software Services:
+
+For a US semiconductor company,
+we built a modular agentic AI stack
+with reusable SDLC capabilities
+and a modernization accelerator—
+reducing manual context-gathering
+by 70% and accelerating first-draft
+modernization outputs by 50%.
+
+• Business Process Services: A
+
+global CRO’s pharmacovigilance
+intake was entirely manual and
+email-driven. We automated the
+
+full lifecycle using AI agents—cutting
+manual effort per case by 80%, case
+creation to under five minutes, and
+achieving 100% SLA compliance
+with zero regulatory breaches.
+
+AI for Business—Building Agentic
+AI Models Together
+Our approach to AI for Business is built
+on six foundations:
+
+• Enable democratization of AI
+
+through a solid foundation for
+building, deployment, security, and
+observability for agentic AI built and
+deployed in weeks.
+
+• Map industry processes in detail at
+
+L1 to L4, with a mature point of view
+on where AI can transform each one.
+
+• Create an enterprise taxonomy and
+ontology layer.
+
+• Build SLMs if the use case and
+volumes merit it.
+
+• Deploy a library of 600+ pre-built
+
+agents through Agentverse™ for
+common domain use cases.
+
+• Co-create innovation for customerdefined use cases.
+
+Selected Client Outcomes Across
+Industries
+
+• Healthcare and Life Sciences: A
+global CRO was spending twenty
+minutes classifying each clinical
+trial document manually. We
+deployed deep learning and AI
+automation, bringing it down to
+under a minute and processing
+three million documents a
+year at 95% efficiency with full
+audit integrity.
+
+• Banking: Decades of legacy
+
+systems at a North American
+bank were slowing modernization.
+We automated COBOL parsing,
+extracted business logic, and
+generated modern APIs—cutting
+migration time by 98% and postmigration defects by 75%.
+
+• Financial Services: The largest
+
+mortgage financier in the US had
+a fragmented BI environment
+where answers took too long.
+We replaced it with an agentic AI
+platform with natural-language
+querying, reducing time-toanswer by 80% and enabling the
+review of an additional nine million
+loans annually.
+
+23
+
+Financial Statements
+
+Our leadership is committed to
+learning AI daily, laying the foundation
+for a high-AI-IQ organization—a
+commitment that now resonates
+across the organization. We have
+14,000 employees trained in digital
+
+The strength of our talent foundation
+is what makes this pace of
+innovation possible.
+
+One of the biggest challenges in the
+SDLC is the gap between what the
+business wants and what gets built.
+The typical cycle involves business
+analysts gathering requirements and
+translating them for IT. A missed or
+incorrect definition sets coding back
+for weeks or months, and the code
+needs to be rebuilt and tested. We
+introduced business vibing, through
+which business owners can see what
+they want—a fully built prototype with
+all edge cases in a few hours, thereby
+eliminating expensive iteration
+cycles. Further, the integration of
+RapidX® with Replit allows customers
+a pathway to convert these into
+production-grade, secure, and
+deployable code.
+
+• Zero License: We eliminated
+
+We recently introduced
+Agentverse™—a curated
+marketplace of 600+
+enterprise AI agents
+that solves for the most
+common use cases across
+seven domains.
+
+Statutory Reports
+
+Talent Transformation
+
+We further strengthened our culture
+and leadership mindset by welcoming
+cricket legend Rahul Dravid as
+Hexaware’s Cultural Ambassador.
+His values—discipline, integrity,
+and performance under pressure—
+resonate deeply with our people-first
+culture and reinforce how we build
+high-trust teams in an AI-driven era.
+
+services firm with no code base
+underlying a legacy platform
+managing cash flows across a large
+set of assets and securities, we
+reverse-engineered thousands
+of processes to create a
+pathway to modern code and
+agentic workflows—eliminating
+strategic dependence on the
+legacy platform.
+
+ESG Performance Review
+
+We recently introduced
+Agentverse™—a curated marketplace
+of 600+ enterprise AI agents that
+solves for the most common use
+cases across seven domains. The prebuilt agents, along with our foundation
+services for building, testing,
+deploying, and governing agents, help
+customers deploy agentic IT in weeks.
+
+We also deepened our leadership,
+appointing Eravi Gopan to lead
+Technology, Products, and Platforms;
+Shantanu Baruah to lead Healthcare,
+Life Sciences, and Insurance;
+and Amit Vij to lead our Private
+Markets business.
+
+The original value proposition for SaaS
+was two-fold: it gave enterprises
+access to industry-best processes
+codified in our platforms, and it is
+cheaper and faster than building
+custom code. Customers have long
+resisted standardization, and the cost
+and time required to build learningagentic workflows will continue to
+shrink dramatically. This presents
+an opportunity to replace COTS
+and Saas for customers who give
+their data, rent intelligence, and are
+beholden to spiraling license fees
+from third-party platforms. We were
+first in the world to launch a Zero
+License offering that offers a graceful
+pathway for customers to exit highcost licenses. This service is also
+backed by RapidX®’s unique capability
+to reverse-engineer most COTS and
+SaaS functionality in days.
+
+• Zero License: For a financial
+
+Business Segment Review
+
+We recently launched a third
+generation of Tensai®. This platform
+moves beyond traditional task-level
+automation and is built on a reasoning
+model that enables agents to learn,
+reason, and handle edge cases
+that many platforms still struggle to
+address. The foundation is a custom
+enterprise IT SLM and ontology built
+by Hexaware. This platform provides
+enterprise access to AI assistance
+via TensaiV, a speech-native voice
+AI supporting 26 languages with
+real-time translation. It also provides
+our customers with secure, governed
+access to advanced AI via TensaiGPT.
+
+We closed the year with a headcount
+of 33,844, including net additions
+of 1,535. We maintained a healthy
+operating discipline with IT voluntary
+attrition of 11% and IT utilization of
+80.8% in Q4—supporting both delivery
+excellence and scalable growth.
+
+the time and cost involved are
+uncertain. RapidX® remains among the
+strongest platforms for modernizing
+applications with tens of millions of
+lines of code in languages such as
+COBOL, Natural / Adabas, and C++.
+
+Performance Review
+
+RapidX® complements the codegeneration agents available from
+big tech. While customers may
+choose different coding agents, the
+enterprise context remains the same.
+Leading enterprises use RapidX® to
+build deep context, enforce coding
+and architectural standards, solve
+complex, large-scale legacy issues,
+and access agents not available
+in common coding tools. We also
+integrated RapidX® with Replit
+to help bridge the gap between
+business intent and what gets built—
+introducing what we call “business
+vibing” to accelerate early prototyping
+and reduce iteration cycles.
+
+technologies, representing 81% of
+our tech workforce, who continue to
+build experience through ongoing
+hackathons and “vibeathons.” This
+is how we harness the power of
+platforms and turn experimentation
+into repeatable delivery at
+enterprise scale.
+
+Corporate Overview
+
+Amaze® accelerates modernization,
+AI, and cloud readiness. This patented
+platform is now used by three of the
+world’s top five banks.
+
+Annual Report 2025
+
+
+Annual Report 2025
+
+• Global Travel and
+
+Commitment to the Highest
+Standards of Corporate
+Governance
+
+A US convenience store chain had
+customer data fragmented across
+250+ applications. An AI-driven
+micro-moment engagement
+solution unified it and predicted
+behaviors—delivering a 75%
+increase in revisits and a 136%
+boost in click-through rates.
+
+• Hi-Tech and Professional
+
+Co-creating New Revenue
+Streams with Clients
+
+Through all of this change, some
+things have remained constant, and
+they matter as much as anything we
+have built.
+
+Low
+
+Following our debut in the Brand
+Finance IT Services Top 25 global
+rankings in 2025, we strengthened
+our position in 2026 with our brand
+value rising to USD 879 Mn. We
+were also recognized as the second
+fastest-growing Indian IT services
+brand by brand value and are now
+within reach of the USD 1 Bn mark.
+Our AA+ brand rating remained
+stable, placing us seventh in India and
+fourteenth globally by brand strength
+among IT services brands.
+
+Hexaware
+
+Commitment to a Sustainable
+Future
+
+Financial Performance and
+Shareholder Value
+
+We approach sustainability the
+same way we approach delivery: with
+measurable goals and operational
+rigor. We made significant progress
+in renewable energy adoption,
+emissions reduction, and waste
+practices. We are building a company
+that can grow responsibly for the
+long term—because resilience is not
+
+A defining milestone this year was
+our return to the public markets
+in February 2025 through a USD
+1 Bn offering—the largest IPO by a
+technology services company in India
+and the largest technology services
+IPO globally in over a decade, a strong
+
+What Did Not Change
+Commitment to Delivery Excellence and Building Trusted
+Relationships
+This year, as every year for the past 11 years, we were among the top of the
+industry NPS score. Equity built with customers from decades of excellence in
+delivery, combined with deep knowledge of our customers’ technology, culture,
+and processes, is our most defensible moat. Customers need a partner they can
+trust to deploy technology they cannot fully trust.
+
+NPS Benchmarks**
+High
+
+Median
+71.0
+65
+
+47.0
+
+26.0
+
+Hexaware is in the
+top 85th percentile
+
+The hardest ceiling for AI adoption is
+due to concerns about securing AI.
+With CyberSolve, we have deepened
+our expertise in security, reinforcing the
+governance foundations enterprises
+need to scale AI.
+
+Looking Ahead
+We have made focused bets on
+growth accelerators—becoming
+more meaningful in the technology
+segment, expanding into core
+healthcare, accessing private market
+companies, and investing in AI to
+create new services and revenue
+streams. Consequently, we are well
+poised to accelerate growth.
+I want to thank our clients for their
+trust, our shareholders for their belief
+in our growth, and Hexawarians for the
+talent, curiosity, and discipline they
+bring every day. Our purpose remains
+constant: to create smiles for all our
+stakeholders, and in an AI-first era,
+we are more committed than ever to
+delivering that promise.
+Warm regards,
+
+R. Srikrishna
+CEO and Executive Director
+
+**Industry scores based on studies conducted by Feedback Insights in the last 18 months
+24
+
+25
+
+Financial Statements
+
+Our early success is a Fortune 500
+Hi-Tech customer, with whom we are
+creating complex AI agents for the
+factory shopfloor, driving adoption
+of AI models trained on their data
+to improve finished output as well
+as fab yield, and we will take this
+suite of solutions to market. This is
+being built on years of proprietary
+customer data from thousands of
+sensors, applications, and activities
+in their factories.
+
+Global Capability Centers (GCCs)
+have been the biggest growth engine
+for Indian IT. With SMC Squared, we
+have expanded our ability to help
+enterprises build and scale GCCs. Over
+a thousand new GCCs are expected to
+be established in the next few years,
+and SMC brings an outstanding track
+record in setting up these centers for
+customers. This expertise, combined
+with our transformation capabilities,
+enables us to offer full lifecycle services
+to customers to establish and operate
+GCCs, leveraging both human talent
+and agentic AI.
+
+Statutory Reports
+
+Another example of innovation is
+to create new revenue streams
+with customers. The concept is
+that we will use customers’ data, a
+combination of both our domains,
+and our technology expertise to
+create new products for the industry
+in which our customer operates.
+
+Building a Great Brand
+
+Building New Capabilities
+Through Strategic M&A
+
+We delivered CY25 revenue of USD
+1,537.4 Mn, representing 7.6%
+year-on-year growth, and expanded
+profitability with a CY25 EBITDA
+margin of 17.1%, up approximately
+120 basis points year on year. Basic
+EPS reached INR 22.51, up 16.2%
+year on year, supported by strong
+cash performance with operating
+cash flows of INR 17,391 Mn and cash
+conversion of 75.6%. We ended the
+year with a closing cash and cash
+equivalents (inc. restricted and MF
+Investments) of USD 237 Mn,
+reinforcing our ability to invest
+in innovation-led growth while
+maintaining financial resilience.
+
+ESG Performance Review
+
+Services: A Big Four firm
+embedded AI across audit
+workflows with agent-to-agent
+orchestration—and is used daily
+by all their auditors globally.
+
+About 83% of electricity used at owned
+facilities came from renewable sources;
+59% of total energy consumed across
+all India locations was fed from green
+power. We achieved zero waste
+to landfill at our owned facilities.
+129,455 lives benefited through CSR
+efforts across education, healthcare,
+environment, and empowerment
+initiatives. We earned EcoVadis Gold—a
+score of 82, 98th percentile, top 5%
+globally—and an S&P Global CSA score
+of 83 out of 100, at the 97th percentile.
+CDP scores for Climate and Water
+Security both improved to B.
+
+validation of our strategy, execution,
+and the trust our stakeholders
+place in Hexaware. Against a market
+shaped by uncertainty and rapid
+technological shifts, we remained
+focused on profitable growth,
+operational efficiency, and strong
+cash generation.
+
+Business Segment Review
+
+• Manufacturing and Consumer:
+
+This year, as every year for the
+past 11 years, we were among
+the top of the industry NPS score.
+Equity built with customers from
+decades of excellence in delivery,
+combined with deep knowledge
+of our customers’ technology,
+culture, and processes, is our
+most defensible moat.
+
+Equally unchanged is our commitment
+to the highest standards of corporate
+governance. Strong governance is
+foundational to trust, especially in a
+period of rapid technological change
+and public market scrutiny. Our
+Board continues to provide rigorous
+oversight, strategic guidance, and
+independent judgment, while our
+management team remains deeply
+committed to disciplined execution,
+transparency, and accountability
+in every aspect of the business.
+Together, this partnership ensures
+that growth is pursued responsibly,
+risks are thoughtfully managed,
+and stakeholder interests are
+consistently balanced for long-term
+value creation. Our governance
+practices have also been recognized
+through multiple external benchmarks
+and awards, reinforcing that strong
+governance at Hexaware is not
+aspirational, it is embedded in how we
+operate every day.
+
+only financial; it is environmental and
+societal as well.
+
+Performance Review
+
+Transportation: Modernizing
+aircraft maintenance. An airline
+spends an average of 5 Mn pa
+per aircraft on maintenance.
+Complex documentation is
+brought to life for engineers
+through AI’s multimodal
+capabilities, delivered via VR at
+the point of repair and in creating
+post‑repair documentation.
+
+Corporate Overview
+
+Hexaware Technologies Limited
+
+

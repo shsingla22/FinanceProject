@@ -1,0 +1,2973 @@
+Ref: KRBL/SE/2023-24/71
+
+09 November 2023
+
+The General Manager
+Department of Corporate Services
+BSE Limited
+Floor 25, Phiroze Jeejeebhoy Towers
+Dalal Street Mumbai – 400 001
+
+National Stock Exchange of India Limited
+“Exchange Plaza”, C-1, Block-G
+Bandra-Kurla Complex
+Bandra (E) Mumbai-400051
+
+Scrip Code:
+
+Symbol: KRBL
+
+530813
+
+Series: Eq.
+
+Subject: Outcome of Board Meeting – 09 November, 2023
+Dear Sir/Madam,
+Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (hereinafter “SEBI Listing Regulations”), and other applicable provisions, if any,
+please note that the Board of Directors of the Company in their meeting held today, i.e. 09
+November, 2023 have inter- alia considered, approved and taken on record the following matters:1. Approval of the Unaudited Financial Results (Standalone and Consolidated) of the Company
+for the Quarter and half year ended 30 September 2023.
+2. Limited Review Report of the Statutory Auditors on the Unaudited Financial Results (Standalone
+and Consolidated) of the Company for the Quarter and half year ended 30 September 2023.
+3. Resignation of Ms. Jyoti Verma as Company Secretary and Compliance Officer of the Company.
+We further wish to inform you that the Board Meeting held on today commenced at 12:00 hours
+and concluded at 13:25 hours.
+This is for your kind information and record please.
+Thanking you,
+Yours faithfully,
+For KRBL Limited
+
+JYOTI
+VERMA
+
+Digitally signed by JYOTI VERMA
+DN: c=IN, postalCode=122001,
+st=HARYANA, street=H NO 871 SECOND
+FLOOR GURGAONSECTOR 40NEAR
+COMMUNITY CENTRE 122001,
+l=GURGAON, o=Personal, title=7135,
+serialNumber=e4a5c32bf0f695bc6dd9202
+3f30f83262334c4279360d43c6c9bcc31262
+b5c3d,
+pseudonym=713520221018132322476,
+2.5.4.20=5d7f1f48d3d1088e4300a3fd33ec
+2d4cc733bf4f536c78b2669f51f3bf9312c7,
+email=CS@KRBLINDIA.COM, cn=JYOTI
+VERMA
+Date: 2023.11.09 13:28:11 +05'30'
+
+Jyoti Verma
+Company Secretary
+FCS-7210
+
+
+Walker Chandiok &_Co LLP
+
+Walker Chandiok & Co LLP
+L 41, Con naught Circus,
+Outer Circle,
+New Delh i -110 001
+India
+T +91 11 45002219
+F +911142787071
+
+Independent Auditor's Review Report on Standalone Unaudited Quarterly Financial Results and
+Year to Date Results of the Company pursuant to the Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (as amended)
+
+To the Board of Directors of KRBL Limited
+1.
+
+We have reviewed the accompanying statement of standalone unaudited financial results ('the
+Statement') of KRBL Limited ('the Company') for the quarter ended 30 September 2023 and the
+year to date results for the period 1 April 2023 to 30 September 2023, being submitted by the
+Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 (as amended) ('Listing Regulations').
+
+2. The Statement, which is the responsibility of the Company's management and approved by the
+Company's Board of Directors, has been prepared in accordance with the recognition and
+measurement principles laid down in Indian Accounting Standard 34 , Interim Financial Reporting
+('Ind AS 34') , prescribed under section 133 of the Companies Act, 2013 ('the Act') , and other
+accounting principles generally accepted in India and is in compliance with the presentation and
+disclosure requirements of Regulation 33 of the Listing Regulations. Our responsibility is to express
+a conclusion on the Statement based on our review.
+3. We conducted our review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 2410, Review of Interim Financial Information Performed by the Independent
+Auditor of the Entity, issued by the Institute of Chartered Accountants of India. A review of interim
+financial information consists of making inquiries, primarily of persons responsible for financial and
+accounting matters, and applying analytical and other review procedures. A review is substantially
+less in scope than an audit conducted in accordance with the Standards on Auditing specified under
+section 143(10) of the Act, and consequently, does not enable us to obtain assurance that we would
+become aware of all significant matters that might be identified in an audit. Accordingly, we do not
+express an audit opinion .
+4. As stated in Note 7 to the accompanying Statement, the Enforcement Directorate ('ED') is
+investigating the Company's Joint Managing Director ('JMD'), Mr. Anoop Kumar Gupta under the
+Prevention of Money Laundering Act, 2002 , for alleged involvement in Agusta Westland case.
+Further, the ED has filed criminal complaint and made certain allegations against the Company,
+KRBL DMCC (a subsidiary of the Company) and JMD. As further described in the said note, a
+review of the impact of the allegations on the financial results and its control environment was
+performed by an independent professional firm appointed by the Board of Directors during the year
+ended 31 March 2022, and as per their report, there is no conclusive evidence to ascertain impact
+of the aforesaid matter on the financial results of the Company and its control environment. Pending
+the completion of ongoing investigation of the above matter by regulatory authorities, we are unable
+to comment on any adjustment that may be required to the accompanying Statement in this respect.
+Our audit report dated 30 May 2023 and review reports dated 10 August 2023 and 11 November
+2022 on the standalone financial results of the Company for the year ended 31 March 2023, for the
+quarter ended 30 June 2023 and for the quarter and half year ended 30 September 2022,
+respectively, were also qualified in respect of this matter.
+
+Chartered Accountants
+
+Offices in Bengaluru, Chandigarh, Ch enn al, Gurugram, Hyderabad, Kochi, Kolkata, fvtlmbai, New Oelll, Naida and Pune
+
+
+Walker Chandiok &..Co LLP
+Independent Auditor's Review Report on Standalone Unaudited Quarterly Financial Results and
+Year to Date Results of the Company pursuant to the Regulation 33 of the SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (Cont'd)
+5.
+
+Based on our review conducted as above, except for the possible effect of the matter described in
+previous section, nothing has come to our attention that causes us to believe that the accompanying
+Statement, prepared in accordance with the recognition and measurement principles laid down in
+Ind AS 34, prescribed under section 133 of the Act, and other accounting principles generally
+accepted in India, has not disclosed the information required to be disclosed in accordance with the
+requirements of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 (as amended), including the manner in which it is to be disclosed, or that it
+contains any material misstatement.
+
+6.
+
+We draw attention to Note 6 to the accompanying Statement, wherein it is stated that a portion of
+land parcels and building thereupon owned by the Company as identified in the aforesaid note has
+been attached by the Enforcement Directorate ('ED') under the Prevention of Money Laundering
+Act, 2002 ('PMLA'), in connection with a money laundering investigation which is currently pending
+before the Special Judge, CBI Court. The Appellate Tribunal, PMLA (Government of India), New
+Delhi ('Appellate Tribunal'), where the matter was first heard, vide its order dated 17 January 2020,
+restored the possession in favor of the Company while the aforesaid attachment would continue till
+the conclusion of the matter. The ED filed an appeal against granting of possession of the aforesaid
+land parcels and building to the Hon'ble High Court of Delhi ('High Court'). The High Court vide its
+order dated 23 October 2020 had restored the physical possession of the aforesaid land parcels
+and building thereupon for specified purposes against deposit of Rs. 1, 113 lakh, as an interim relief
+until conclusion of the aforesaid matter. Based on the legal assessment of the outcome of the
+aforesaid matter, the management is of the view that no adjustment is required to the accompanying
+Statement.
+Our conclusion is not modified in respect of above matter.
+
+For Walker Chandiok & Co LLP
+Chartered Accountants
+Firm's Registration No : 001076N/N500013
+
+~~rr
+
+Nitm Toshniwal
+Partner
+Membership No. 507568
+
+x\f'.NO/OI{'cfc
+
+&
+
+0
+
+<i::
+
+r-
+
+D
+
+:::;
+
+s:
+
+*
+
+Place: Delhi
+Date: 9 November 2023
+
+"
+
+*
+
+~'
+
+'1;,1>n-:
+~ITCOACCQ'IS
+
+UDIN : 23507568BGYWFl5357
+
+t"'
+
+
+Regd. Office: 5190, Lahori Gate, Dclhi-110006, CIN: L01111DL1993PLC052845, Email: investor@krhlindia.com, website: www.krblrice.com,
+Tel.: +91-11-23968328, F•x: +91-11-23968327
+
+STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS FOR THE
+QUARTER AND HALF YEAR ENDED 30 SEPTEMBER 2023
+(Rs. in lakh except as stated otherwise)
+Quarter ended
+S. No.
+
+1.
+
+Particulars
+
+Half year ended
+
+30-09-2023
+
+30-06-2023
+
+30-09-2022
+
+(Unaudited)
+
+(Unaudited)
+
+(Unaudited)
+
+Year ended
+
+30-09-2023
+
+30-09-2022
+
+.H-03-2023
+
+(Uuauditcd) (Unaudited)
+
+(Audited)
+
+Income
+
+(a)
+
+Revenue from operations
+
+1,21,339
+
+1.41,365
+
+1,3l ,928
+
+2,62,704
+
+2,54,751
+
+(b)
+
+() thcr income
+
+3,303
+
+2,682
+
+2,054
+
+5,985
+
+3,151
+
+9,250
+
+Total income
+
+1,24,642
+
+1,44,047
+
+1,33,982
+
+2,68,689
+
+2,57,902
+
+5,45,573
+
+72,417
+
+87,626
+
+70,766
+
+1,60,043
+
+1,65,180
+
+4,36.776
+
+106
+
+3
+
+106
+
+198
+
+3,084
+
+5,36,323
+
+z.
+
+Expenses
+
+(a)
+
+Cost o f materials consumed
+
+(b)
+
+Purchase of stock-in-trade
+
+(c)
+
+Changes in invcntorie:< of fini.,hcd go0<.l,;,
+W(>rk-in-progrcs::-:; and st<>ek-in-trn<lc
+
+16,101
+
+14,871
+
+16.936
+
+30,972
+
+5,990
+
+(61,370)
+
+(d)
+
+l•:mpl1>yec benefits cx pcn ~ c:-
+
+3 ,662
+
+3,315
+
+2,966
+
+6,977
+
+5,732
+
+11,~83
+
+(e)
+
+Finance co ~ts
+
+8'\
+
+147
+
+146
+
+230
+
+347
+
+1.473
+
+(f)
+
+l)eprcciation and a1nortisation expense
+
+l ,994
+
+1,956
+
+1,892
+
+3,950
+
+3,756
+
+7,561
+
+(g)
+
+Other expenses
+
+9,715
+
+10,286
+
+12,77 9
+
+20,001
+
+26,021
+
+52,178
+
+1,03,972
+
+1,18,307
+
+1,05,488
+
+2,22,279
+
+2,07,224
+
+4,51,485
+
+20,670
+
+25,740
+
+28,494
+
+46,410
+
+50,678
+
+94,088
+
+24,890
+
+Total expenses
+
+3.
+
+Profit before tax (1-2)
+
+4.
+
+Tax expense
+
+(a)
+
+Current tflX
+
+5,336
+
+6,755
+
+7,347
+
+12,091
+
+13.444
+
+(b)
+
+Deferred tax credit
+
+20
+
+(484)
+
+(164)
+
+(464)
+
+(526)
+
+(870)
+
+Total tax expense
+
+5,356
+
+6,271
+
+7,183
+
+11,627
+
+12,918
+
+24,020
+
+5.
+
+Profit after tax (3-4)
+
+15,314
+
+19,469
+
+21,311
+
+34,783
+
+37,760
+
+70,068
+
+6.
+
+Other comprehensive income
+(7)
+
+(7)
+
+30
+
+(14)
+
+60
+
+(28)
+
+2
+
+2
+
+(7)
+
+4
+
+(15)
+
+8
+
+(a)
+
+M
+
+l tcms that will not be rcclasified to pm fit m lo:<:<
+cxpcn~c
+relating t<J item~ thar will not be
+
+Tax
+
+rl'clasificd to profi t or los:-;
+
+(c)
+
+Items thar will be rcclasificd to prntit <•t los,;
+
+(57)
+
+(384)
+
+(1 ,152)
+
+(441)
+
+(1,741)
+
+428
+
+(d)
+
+Tax expense rch1ting to items that will be reclasiticd
+to profit or loso
+
+14
+
+97
+
+280
+
+111
+
+4.)8
+
+(108)
+
+Total other comprehensive income/(loss)
+
+(48)
+
+(292)
+
+(849)
+
+(340)
+
+(1,258)
+
+300
+
+7.
+
+Total comprehensive income (5+6)
+
+15,266
+
+19,177
+
+20,462
+
+34,443
+
+36,502
+
+70,368
+
+8.
+
+Paid-up equity share capital (face value of Re. 1/ each)
+
+2,289
+
+2,154
+
+2,354
+
+2,289
+
+2,354
+
+2,354
+
+9.
+
+Other cguity
+
+10.
+
+Earnings per equity share ("EPS") (face value o l
+Rc.1/- each) (EPS for the quarter not annualized)
+
+(a)
+
+Ba~ic (refer note 9)
+
+6.52
+
+8.27
+
+9.05
+
+14.80
+
+16.04
+
+29.77
+
+Diluted (refer note 9)
+
+6.52
+
+8.27
+
+9.05
+
+14.80
+
+16.04
+
+29.77
+
+(b)
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+4,66,095
+
+
+~~
+
+KH. BL L·~1ited
+Regd. Office: 5190, Lahori Goitc, Dclhi-U0006. CIN: LOllllDL1993PLC052845, Ern~il: invcslor@)krhlindia.com,
+'\-VCbsitc: \V\YW.krblricc.coni, Tel.: +91-11-23968328, Fax: +91-H-2.3968327
+
+NOTES TO THE STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS
+FOR THE QUARTER AND HALF YEAR ENDED JO SEPTEMBER 2023
+1.
+
+Operating Segments Disclosure as per Ind AS 108 'Oper:l.ting Segments":
+Qu~Hccr ended
+
+S. No.
+
+1.
+
+Particulars
+
+30-09-2023
+(Unaudited)
+
+(Rs. io lakh exec pc as stated othcnvisc)
+Half year ended
+Year cn<lcc.1
+30-09-2023
+30-09-2022
+31-03-2023
+(Unaudited)
+(UnaucJitcd)
+(Audited)
+
+30-06-2023
+(Unaudited)
+
+30-09-2022
+(Uno.uditcd)
+
+1,40,971
+(1,071
+
+1,., 1,317
+
+2,60,121
+
+2,53,336
+
+6,177
+1,37,494
+
+12,101
+
+12,953
+
+23,211
+
+2,72,222
+
+2,66,289
+
+5,60,425
+
+Segment revenue
+
+(a)
+
+t\gn
+
+1,19,150
+
+(b)
+
+Energy
+
+6,0JO
+1,25,180
+
+1,47,042
+
+(.\841)
+1,21,339
+
+(S,677)
+
+(5,561>)
+
+(9,518)
+
+(11,538)
+
+(24,102)
+
+1,41,365
+
+1,31,928
+
+2,62,704
+
+2,54,751
+
+5,36,323
+
+90,004
+
+Total segnlcnt revenue
+Inter segment revenue - Energy
+Net segment revenue
+
+5,.l7,214
+
+2.
+
+Segment results
+
+(a)
+
+Agri
+
+18,51>1
+
+24,182
+
+21>,59·1
+
+42,743
+
+4(1,579
+
+0>)
+
+Encruv
+
+2.510
+
+1,928
+
+2,297
+
+4,458
+
+4,872
+
+(>,433
+
+Total segment results (hcfurc finance
+costs aod mx)
+
+21,091
+
+26,110
+
+28,891
+
+47,201
+
+51,451
+
+96,437
+1,459
+
+Less: Fin;lnC<: co:;rs
+
+Less: Other un~11\oc;ibh.: l'Xpcrn..lilun.::;
+(ncr of un:lllocablc income~}
+
+Total profit hefore tax
+
+3.
+(a)
+Q>)
+4.
+(a)
+(b)
+(c)
+
+H.1
+
+147
+
+141
+
+2:10
+
+332
+
+.\3K
+
+2:23
+
+256
+
+5r.i
+
+441
+
+891)
+
+20,670
+
+25,740
+
+28,494
+
+46,410
+
+50,678
+
+94,088
+
+4,77,082
+
+4,96,111
+
+4,56,094
+
+4,77,082
+
+4.56,ll94
+
+5JJ3,575
+
+54,707
+
+54,765
+
+59,554
+
+54.707
+
+5'!,554
+
+54,51>7
+
+5,31,789
+
+5,50,876
+
+5,15,648
+
+5,31,789
+
+S,15,648
+
+5,58,142
+
+53,101
+
+43,236
+
+.57,50(,
+
+5.1,101
+
+57,Sor.
+
+56,724
+
+603
+
+494
+
+432
+
+432
+
+514
+
+17,981
+
+19,520
+
+23,127
+
+23,127
+
+32,455
+
+71,685
+
+63,250
+
+81,065
+
+W.1
+17,981
+71,685
+
+81,065
+
+89,693
+
+3,44,089
+
+Segment assets
+Agri
+
+Energy
+Total segment assets
+Segment liabilities
+i\gn
+Energy
+Unnllocabk
+Total segment liabilities
+Segment n;v~nlJ~ - G!;;:oaranl1ical
+informatiorn
+
+(a)
+
+Agri
+
+India
+
+95,r,13
+
+X(1 1W16
+
+72.111
+
+1,82,579
+
+1,45,(,51,
+
+lln:r of du; \\·ork!
+
+2.,5)7
+
+54,01)5
+
+StJ,20(1
+
+77,542
+
+1,1!7,(.811
+
+l,')3,125
+
+1,19,150
+
+1,40,971
+
+l,31,317
+
+2,60,121
+
+2,53,336
+
+5,37,214
+
+(1,11:..n
+
+(1,1171
+
+r,,177
+
+12,llJI
+
+12,953
+
+23,211
+
+Suh-total (a)
+(b)
+
+Energy
+J1t<Jia
+Rc~t of rhc: wodJ
+
+Sub-total (b)
+Total (a)+(b)
+Imcr-segmcnc rc\·cnuc - Encr.cv
+Total
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+6,030
+
+6,071
+
+6,177
+
+12,101
+
+12,953
+
+23,211
+
+1,25,180
+
+1,47,042
+
+1,37,494
+
+2,72,222
+
+2,66,289
+
+5,60,425
+
+(3,841'
+
+{5/>77)
+1,41,365
+
+(5,51>6)
+
+(9,518)
+
+(11,53~)
+
+(24,102)
+
+t,31,928
+
+2,62,704
+
+2,54,751
+
+5,36,323
+
+1,21,339
+
+
+Regd. Office: 5190, Lahori Gate, Dclhi-110006, CIN: L01111DL199JPLC052845, Email: invcstor@krblindia.com,
+website: www.krblricc.com, Tel.: +91-11-23968328, Fax: +91-11-23968327
+
+NOTES TO THE STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS
+FOR THE QUARTER AND HALF YEAR ENDED 30 SEPTEMilER 2023
+2
+
+Standalone Statement of Assets and Liabilities
+(Rs. in lakh except as stated otherwise)
+Particulars
+A.
+1.
+
+ASSETS
+Non-current assets
+(a) Property, pbnt and equipment
+(b) Capital work-in-progress
+(c) Right of use assets
+(d) fnvcstment property
+(e) Other intangible assets
+
+(Q lnt:u11,~blc assets under development
+
+30 September 2023
+
+31March2023
+
+(Unaudited)
+
+(Audited)
+
+82,727
+3,093
+4,668
+303
+248
+
+-
+
+82,690
+1,590
+5,348
+312
+260
+8
+
+(fO J'inanclal as::;cr~
+(i) [II VeS(lllClltS
+(ii) Loans
+(iii) ( lrbcr financial assets
+
+2.
+
+(h) Other non-current as5ct:-;
+Sub total non-current assets
+Current assets
+(a) Inventories
+
+427
+7
+1,164
+3,476
+
+427
+
+96,113
+
+3
+1,063
+3,413
+95,114
+
+2,70,260
+
+4,18,627
+
+87,845
+28,218
+2.532
+39,953
+1
+1,870
+4,997
+4,35,676
+5,31,789
+
+3,088
+28,506
+2,816
+1,868
+5
+2,445
+5,673
+4,63,028
+5,58,142
+
+2.289
+4.57,814
+4,60,103
+
+2,354
+4,66,095
+4,68,449
+
+3,104
+877
+11,678
+15,659
+
+3,678
+863
+12,253
+16,794
+
+4,353
+1,272
+
+20,134
+
+226
+
+1,814
+
+15.478
+
+10,155
+
+29,603
+2,701
+523
+1,871
+56,027
+5,31,789
+
+28,440
+10,769
+
+(b) Financial assets
+(i) Inv~stments
+(ii) Trade receivables
+(tii) Cash. and cash cc.1uivalcn ts
+(iv) Bank balances ocher than (iii) above
+(v) Loans
+(vi) Other financial assets
+(c) Other current assets
+Sub tot,;1 current assets
+TOTAL ASSETS (1 +2)
+
+B.
+1.
+
+2.
+
+3.
+
+EQUITY AND LIABILITIES
+Equity
+(a) ELjUity share capital
+~>)Other equity
+Sub total shareholder's fund
+Liabilities
+Non-current liabilities
+(a) Financial liabilities
+(i) Lease liabilities
+(b) Provisions
+(c) Deferrd tax liabilities (net)
+Sub total non-current liabilities
+Current liabilities
+(a) Financial liabilities
+(i) Borrowings
+(ii) Lease liabilities
+(iii) Trade payables
+- Tomi outstanding due to micro enterprises an<l small
+cntcrpri~cs
+
+- Totnl outsran<ling dul's of creditors oth~r than micro
+
+enterprise::: and small cnH.:rprist::-:
+(iv) Oth er financial liabilities
+(b) Other currenr liabilities
+(c) Provisions
+(<l) Current rnx liabilities (net)
+Sub total current liabilities
+TOTAL EQUITY AND LIABILITIES (1 +2+3)
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+1,186
+
+4(11
+
+72,899
+5,58,142
+
+
+Regd. Office: 5190, Lahori Gate, Delhi-110006, CIN: L01111Dl.1993PLC052845, Email: invesmr@krblindi:.1.com 1
+website: wv.-v.'.krblrice.com, Tel.: +91-11-23968328, F:i,.;: +91-11-23%8327
+NOTES TO THE STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS
+FOR THE QUARTER AND HALF YEAR ENDED 30 SEPTEMBE!l 2023
+3.
+
+Unaudited Standalone Statement of Cash Flows
+(Rs. in Jakh except -.s ~t<.ltcd other.vise)
+Foe the period ended For the period ended
+
+Particulars
+A
+
+Cash flow from operating acti\.-irics
+Profit before tax
+Adjustmenc for:
+l)<.:f1 rcciati<Hl and a11u1ffisari11n expense::
+J .O'io':l/g_ain on Jispo:-;aJ/disC;\l'J 1lf pmp ~·rty, plan! :ttLtl np11pnlt'nr
+Net unrealised foreign cxch:tngc: loss
+Net gain cm n:d cmptinn and fiur n.lul' through pro lit and loss of im·i.::;11nt:1lts
+Balances wriucn off
+Proviliion for doubcful debtors and ~tLh·anccs
+Liabilitics/prm·is ion:i no longer rcyuirctJ writwn back
+
+30 September 2022
+
+46,410
+
+50,678
+
+.>,950
+
+.l,75(>
+
+21
+
+(15)
+
+(2)
+199
+
+(2,518)
+
+(97)
+
+187
+
+1,161
+
+522
+
+(f>)
+
+Gain on modification of1eil.st:f:
+
+Finann: costs
+Intc1·cst income:
+Di\'idcnd inc<m1t!
+Operating profit before working capjtal changes
+Adjustments for working capital changes :
+Increase in financial and other assets
+Decrease in irn·emorics
+(lncrca~c)/Dcc reasc in rcadc rt:ccivablc.!~
+Increase/ (Decrcn.s.e) in t!:'.lde payables
+(Dccrca.s<;:)/Incrcasc in liabilities 11.nd pmvi~ions
+<;'.Ash generated from operations
+Income taxes paid (ncr)
+Net c.aslt flow from operating activities (A)
+B
+
+30 September 2023
+
+(1)
+
+(4)
+
+230
+
+347
+
+(2,472)
+
+(2,31.0)
+(Ill)
+53,029
+
+(15)
+46,934
+(.\315)
+1,48,3(,7
+
+(11,21>f•)
+76,244
+3)4.\
+
+(647)
+3,741
+
+(9,1%)
+
+(9,086)
+1,85,994
+(111,121)
+
+lU,925
+1,22,879
+
+1,75,873
+
+1,13,749
+
+(4,94'!)
+
+(1,172)
+
+!\al<..· proceeds from 111\'cscmcnl:i
+
+24
+1,ld,811
+
+Purdn\se of invcstm~nts
+
+(2,38/.45)
+
+9
+48,346
+(71,194)
+
+(3:\,499)
+
+(57,785)
+
+387
+15
+(1,14,856)
+
+430
+
+(9,130)
+
+Cas h flow from investing activicic::.:
+PaynH.:nlS liff purcl1il:-;L' ~ ~1 fWopl'rry, plant an<l t·tiuip!llt'nt :rnJ im,u1~bk· a:-:sl'l!'
+~ah: proceeds of propcny, phnt and cl1uipn1cnt
+
+Movc.:mcnt from deposits (net)
+
+fotcrcsc recl!iYed
+l)i,·i<lc11J income
+
+Net cash used jn investing activities (B)
+C
+
+1
+
+10
+(81,556)
+
+Cash flow from financing activities
+Paymcnc for buyback of C<..juicy share::. (rcfor noh: 9)
+Paymcnr for t~IS: lll1<l transaction cost
+equity sh:.irt:s (n.!f'Ct nutc 9)
+
+or
+
+(.\2,511/1)
+(7,935)
+(587)
+
+Hepayment of non current bnn·nwing.-;
+
+llcpnymcnc of current borrowing.; (net)
+
+Repayment (>fk'll.sc li3bilitic~
+Finance costs paid
+Di\•i<lcnd paid
+Net cash used in fi.nanclng :.r.ctivitics (C)
+D
+
+Net increase in cash and cash equivalents during the period (A+B+C)
+Cash nncJ cash cquiv;.tlcnts at the beginning of the reporting period
+Cash mid c.ish equivalents at the end of the reporting period
+
+(15,781)
+(576)
+(279)
+
+(2,055)
+
+(445)
+(4(i8)
+
+(6)
+
+(57,077)
+
+(3,555)
+
+3,940
+4,211.
+
+28,638
+
+8,156
+
+47,754
+
+19.1 H>
+
+Notes
+1.
+
+Ni.:1 of moY<.:m<:tll in capirnl \\·ork-in-progrc~:: anJ capiml :tLh-;lflCL·s.
+
+2.
+
+The ;1 bon'. cash Oow statement has bn ·n P'l'(>ilr'L'J unJcr chc 'inUirctt 1nc1hod' ;1s scl our in Ind :\ S 7, ·srn1<.:mc111 of cash Oows •
+
+1
+
+Particulars
+E. Cash ~nd cash equivalc11ts comprises of
+(a$h in hand
+Balances wich ba.nb
+Cash ~nd c:.i.sh equivalents
+1\c.lt.L lnn_:stmcnt in mutual fum.:I:;
+C~sh and cash equivalents as per st-.temcnt of c:m;:h flows
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+As at
+30 September 2023
+
+As at
+30 September 2022
+
+51
+
+so
+
+2,4HI
+
+14,551
+14,601
+
+2,532
+5/124
+
+8,156
+
+33,153
+47,754
+
+
+Rci;:d. Office: .11'>0 1 L11hori G>1tt~, Oclhi-110006, CTN: LOllllDU993PI.C0521'!45, Em>1il: invesrnr@ krblindi>1.com,
+'"''cb:1i1{':: """'w.ktblricc.coin, Tel.! +91-11-239~328, Fax: +9 1-11-23968327
+
+NOTES TO THE STATEMENT OF STANDALONE UNAUDITED FINANCIAL RESULTS
+FOR THE QUARTER AND HALF YEAR ENDED 30 SEPTEMBER 2023
+The abo\'C standalone unaudited finotni:i o.1 results of KRBL Limitc:d C'thc Company") have been n.:vicwcd by the AuJit Comn11rtcc :iml appr<.•\·ct..l bJ the Bo:lrd
+of D irectors ac Lhclr respective meeting hdJ on ') NO\'(.'mbcc 202.l The sc:tturorr :lUditors han: carrird our :t limited review of standalo ne uu:w<litcJ financ1:tl
+results of the Company for the '-JU:tctcc O\ml half ycac cn<lc<l 30 Scprcmbcr 2023, io :tccorr..fancc with lleguf:trion 3J, of tht: Securities :tnJ Exch:mgc Bo;mJ of
+India (1 .isting and Other Disdosun: lkqufrcmcnts) Regulation, 2015.
+Thi.' financi:tl rc~ult:-; h:1vc bc(.'11 prep:m:c.I in 11cc:onJ:inct· wuh rlw l11Ji.m _1\ccnuntin.I!. S1:ind:1rds (Ind !\:-:') OPlilicd w11.kf tht· C1linpanics (lnd1:rn 1\ccounrinµ;
+StamlarJ~) lluks, 201 S, as :uncnJnl from timr..· tu linH.:, sp-.:cif-i~·d 1n Sc,rion l.1111f thr..· Comp:i111c!\ /\cl, ~tJl:I.
+:\ portion 1)f land parcels anJ build mg tlwn:t1pl )ll, ~Hu;tlnl :H \)hun, l 1ur11;1b wo1s att:1d1-.:d by tlw D1n.:c1or;1tt• 1if l ~ nC: irct·mr.:nt ('l·:L)') to the cxh:nt Di va\Ut.: of Rs
+1,5.U !.1kh in conn1..:t:ti• 1n \\'ith n mnm·r laun~knng 11w1.:s1i~;Uu 1n \\'hi~h 1s c urn:ntly J'L·nd1ng lxfnrl.! LhL· ~pt:n1I )udgL', CBI Cc•un. 'lfo: 1\ppcll:lh.: Tr1bunill, PMJ .1\.
+Ni.:w l)dhi, C' 1\ppdhll« Trilmn;l(") h;td H"Sl(1fc<l rlw ptlSSl' SSi<11l o f llu.: auachcd I.ind (IJI inu; rim b;1M:o< in fan11ir
+the c:omp:mr. I lm\'C\'C r, 3fon.:sa1J lltt;1cl11ll1.!0I
+
+,.r
+
+,,·oul<l cominu..: rill conclusion of the marrcr. 1\gam:-;1 dR· 01r<lt·r o( 1ht: :\rpdl;ir'"· 'fribu11:1l, I ~ !) h:td filcJ an :.•ppt:;ll hcfun: the I hin'blc I tigh Coun of Ddl11,
+,,,.·hicb is pending fot lu.:anng. ·i·hi:: ( ~omp<my frll·J an apphc<lti( m hi.:f•lrt: Lht: I l1in'bk 1ligh <:<lltn <1f l)clhi for rc~a1iracicin of P' t:;!ics~iou uf the l:i.nd iu faqrnr of
+the Company ~nd High coll rt allmn.:J the Company tn t<lkl.'.: physic:d possc~:;ion of the s;uJ l;ind parccb and bulkling lh <.:rl~u pon for s1x:cifo.:J purpose agamst the
+dcposiL of Rs. 1,113 lakh, (dcpositcll on S NO\'t:mbcf 2020), as :111 inkrim n.-:licf until condu:;ion of rhc aforcs;iid mattcr, without prejudice to chc rights :mJ
+coutcnriuns of the parties tci bc.> decided Lil the appi.!aL The m:i.na14L·ni..:nt lx1snl urnn 1he k:t,r:ll :1ss1.:ssmcn1s, is cnnfuJ..:r1t th;it H has a bw1urnblc case :rnd rhc s:i.id
+attachment shall Ix v:n:.atcJ amJ no :i.djustmt.:1H is fCLJUil't.:tl in thl' :1crnmp11nying Sl:llcmc11t. The :1Ud1tors of tht: Company have i1witcJ :'lttr.:ntnm to the
+nforc.ncntionc<l issue in their rcvit:w rcporr for the qu;'trtcr an.ti half rear cndet.1 :\fl Sc.ptt:mlx:r 202.l
+
+The Company'sJ01ni MaoaJ.,ring Dircclor, Mr. An11op Kumar (;upta ('JMD1 pt1rsua11t to ccn:un ;:allegations against rht: Company, KRBJ. DMCC (a sL1bs1di;iry of
+KRBL l.imircU) a11r.l JMD ~ \\':ts St'nl 10 jud1cial custody b) lhc Sp1.:1;1al Court (l.:nforcc:mcnt D1r1.:cturntt.:) 111 .Janu:\ry 21121. SL1bse(.1ucncly, finding n111hin~
+substanti;il in the allegations, Mr. 1\noop Kum:lr Cupta was n·lcas(.·d <lfl bail under ;\11 on.k:r p:1~sed in th..: fir:-:1 wed.: of 1\pril 2021 by the ;i.li.m.:menr1om:d uiurc.
+As pee criminal crnnplaim filcJ by the ED, il i:; alkgcJ that M/!i lb.w:isi Al l<hah.:q Cir.:ncrnl TraJing- 1.1.C ('RJ\K(~T) haJ n.:ci.:in:d proceeds 11f crim.; of L~SD
+24.62 million in AgusmWcsrlanJ c;1se during the period 2008-:!i)lll which in turn had bc..:tn transferred to KRBJ. Limited 1hmugh KRBJ. DJ\ICC. Bast·d on Ll1l'
+affidavit filed b)' B:tlsh:iri.1f Group (one of the Customer of the Company) in lhc I lon'ble H igh Court of Delhi, the amc>unl of USI) 24.62 millirJn had been
+tccci.vcd by RAK.GT in the account of l3al:;h;uo1f Group. 1-Jowcnr, FJ) 'iltt;ichcd 1,4\:13,221 :;h:ucs of B:1l.sh;iraf Group held in KllBJ. J.j mi1cd. fiascd on 1hc
+opinion taken from the indcpcndcnc lcg:tl counsel, the rnnn:i.gcmcnc is of tht view that $incc tltc inn.::ltih~tiotl i:; still ongoing no ad\'Ct:ii.: opin1on c:tn bt: Jrawn.
+The Company had appointed an independ e nt professional firm ('I PJ to rnil.!w the aforcs:i.id allq.~:uioi1s, lo a:;~<.·s:; th1.: unp:li;t, if :-iny, on che lin;im:ial :;tatcmcnc
+and conlrol Cfl\'ifOntncm of the Comp:i.ny <.Juri11g rhc financial yc:u 1.:nJcd 31 /\.-larch 2022. h1rtht·f during the financi:1.I re;tr cndt:d 31 f\.farch 2D2.1, the IP had
+issued ;1 rt:pon to th..: Hnanl of Din:ctors with rcspL'Ct tu the ;\fmt'saiJ rt·\·icw which W:ls diSCl1,,scd ilnd aprni,Td in thc.:i• pr~,·iously hckJ mct.:ting, whcn..:111 the
+Br1:ird of l)ifCCton; h;id rt:sp11nJL·d f11chc'1bscn';tti(111~ c<intaincd the rt: in ;md basis rhal nii furlhl'r :-tLt1r111 \\'ilS pn•r11se<l.
+Tht· saiJ casl' 1:; rending lil'fon..: thl· Spl'''"'l C;11un 11t llnuse :\n·11ul·. DL·lh1 and 1s lisccd ti11 rill' g1q·n datt:!i 111 its n:gul.1r L'nluse. The proccc<lmJ.,.~ an.: ar 1hr m111:tl
+:orngr of Sl'fftLc or swmnons •>11 the n.:m;H11111g Lmscrvctl .u..:c.:tbL<l. 111 1lw '"twnt.T ;111d ldf yc:tr cndi.!d .111 SL.'ptl'mbcr 20~.l. clu..: cas\" w-.1~ listi.:J on H Sl'fHcinbt:r
+:!02.l :mtl was ;1d111un11:tl 111 l'J J•tllu;u~- 21(!-I fhr lht• '>:Im,· puq'lnSc l't:nd111g rhi.! t•llgnllll!, 11wc s111~a t1 1 •11 on llK· :tl.>.1\·(.· m:tuc.-, no :1<l1ustmcnt h;t.'i bct:n maJc 111 1ht:
+fin.incial n-sults. ·rhc: rn;rnn~cm..::nr nftht· <:tnnprmr 1:- oirtfidt'lll 1l1a1 rhc :il)(1\'c s1:ut·J lll:tftcr w;IJ he resoh·ed so1in. ·rhc auditiff~ of the <:,1mpa11r han c1ualifinl
+du~ir renew rc:pnn on thi.! ilf<irl.!n11.:nt1om:J 1 :-<~lll' f111· lht: LJLl.trri.:r and ha tr r~·:1r i.: nJnl "\(! St:ptt.:mbt:r 21!2.l
+
+·111c Bour<l of Din:ct1:..1rs of the Crnnpnny 111 thl.!ir mccrin,i;: hcl<l on Ill 1\ugusc 2021, h:L\.,. n.:commcndt:d a fi11nl dn,iJL·nd of RL:. 1 (l!J!t1--;,) pi:r p:1id up eLiuity sharc
+of Re ti- cnch, :i.~rcgating to Rs 2,JS:l lakh for the fin:mcial )"C;1r ern.h.:d .11 f\lmch 202:\, which h:ts bl.'c11 \'lppron·J by the !>harchokkrs 111 the 1\nnual Ccncl"!ll
+Meeting held ()t l 28 September 2023.
+During rhc hal( rca( enJcJ 111 September 202\ d1L' Comp;my co11cluJ1.:d rhe buyba1.:k o( 6.!)0!l.[lfl(, Ci...Juirr shares {at a pri1.:c of Rs. StJIJ (lt:f C.1.JU1ty shnrt·) as
+approved by the Board or Directors in their meeting held on IP :\u~us\ 2021. This has n:sulccJ ma total cash ournow of ll:;. 40,435 bkh (;ncluding tax on
+bLt}'b:td of Hs. 7,4~9 lakh aml tra11sa.chon co:.rs rcbt~·J to buyb.u:k nf R:-. 4.><. l:ikh). The burback, t:mrcspomli11g mx and other n:latcd cxrc.:nse ha,·c been
+:i.<l1ustcd a!,r:i.inst Orhcr equity as per the npplicablt: prm·i:;ion~ of chc C(Jmpanic~ Act, 201:\.
+llJ
+
+The figures foe rhc corresponding prc\-·ious pcm>t.ls/ytar h:lvc bcc11 rei,,,..oupcd/r~das~ificd, wht:rcver nect:ssacy, to m:tkc th<.:m comp:uablc.
+
+For and on bch3lf of Boat'd. <Jf Diceccors of
+
+KRBL Limited
+
+UL~ :
+
+Anoo K 1ma u
+J•>inf i ~' ai~ng Dirci.:tur"
+DIN: llL<J:1016il
+
+Pb.cc: Noida
+Date ; 9 November 2023
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+
+Walker Chandiok StCo LLP
+Walker Chandiok & Co LLP
+L 41, Con naught Circus,
+Outer Circle,
+New Delhi - 110 001
+India
+
+T +9111 45002219
+F +9111 42787071
+
+Independent Auditor's Review Report on Consolidated Unaudited Quarterly Financial
+Results and Year to Date Results of the Company pursuant to the Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)
+To the Board of Directors of KRBL Limited
+1. We have reviewed the accompanying statement of unaudited consolidated financial results ('the
+Statement') of KRBL Limited ('the Company') and its subsidiaries (the Company and its
+subsidiaries together referred to as 'the Group'), (refer Annexure 1 for the list of subsidiaries
+included in the Statement) for the quarter ended 30 September 2023 and the consolidated year
+to date results for the period 1 April 2023 to 30 September 2023, being submitted by the
+Company pursuant to the requirements of Regulation 33 of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations. 2015 (as amended) ('Listing Regulations').
+2.
+
+This Statement, which is the responsibility of the Company's management and approved by the
+Company's Board of Directors, has been prepared in accordance with the recognition and
+measurement principles laid down in Indian Accounting Standard 34, Interim Financial
+Reporting ('Ind AS 34'), prescribed under section 133 of the Companies Act, 2013 ('the Act'),
+and other accounting principles generally accepted in India and is in compliance with the
+presentation and disclosure requirements of Regulation 33 of the Listing Regulations. Our
+responsibility is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 2410, Review of Interim Financial Information Performed by the
+Independent Auditor of the Entity, issued by the Institute of Chartered Accountants of India. A
+review of interim financial information consists of making inquiries, primarily of persons
+responsible for financial and accounting matters, and applying analytical and other review
+procedures. A review is substantially less in scope than an audit conducted in accordance with
+the Standards on Auditing specified under section 143(10) of the Act, and consequently, does
+not enable us to obtain assurance that we would become aware of all significant matters that
+might be identified in an audit. Accordingly , we do not express an audit opinion .
+We also performed procedures in accordance with the SEBI Circular CIR/CFD/CMD1/44/2019
+dated 29 March 2019 issued by the SEBI under Regulation 33 (8) of the Listing Regulation , to
+the extent applicable.
+
+Chartered Accountants
+
+Walker Chandiok & Co LLP is registered with limite d
+liability with identification nu mber AAC-2085 and
+
+Offices in Bengah.lru , Chandigarh, Chennai, Gurugram, Hyderabad, Kochi, Kolkala, Mumbai, New Delhi, Noida and Pune
+
+its registe red office at L-4 1 Connaught Circus, New
+Delh i, 110001, India
+
+
+Walker Chandiok &.Co LLP
+Independent Auditor's Review Report on Consolidated Unaudited Quarterly Financial
+Results and Year to Date Results of the Company pursuant to the Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (Cont'd)
+
+4.
+
+As stated in Note 7 to the accompanying Statement, the Enforcement Directorate ('ED') is
+investigating the Company's Joint Managing Director ('JMD'), Mr. Anoop Kumar Gupta under
+the Prevention of Money Laundering Act, 2002, for alleged involvement in Agusta Westland
+case. Further, the ED has filed criminal complaint and made certain allegations against the
+Company, KRBL DMCC (a subsidiary of the Company) and JMD. As further described in the
+said note, a review of the impact of the allegations on the financial results and its control
+environment was performed by an independent professional firm appointed by the Board of
+Directors during the year ended 31 March 2022, and as per their report, there is no conclusive
+evidence to ascertain impact of the aforesaid matter on the financial results of the Company
+and its control environment. Pending the completion of ongoing investigation of the above
+matter by regulatory authorities, we are unable to comment on any adjustment that may be
+required to the accompanying Statement in this respect.
+Our audit report dated 30 May 2023 and review reports dated 10 August 2023 and 11 November
+2022 on the consolidated financial results of the Company for the year ended 31 March 2023,
+for the quarter ended 30 June 2023 and for the quarter and half year ended 30 September
+2022, respectively, were also qualified in respect of this matter.
+
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above,
+except for the possible effects of the matter described in previous section, nothing has come to
+our attention that causes us to believe that the accompanying Statement, prepared in
+accordance with the recognition and measurement principles laid down in Ind AS 34, prescribed
+under section 133 of the Act, and other accounting principles generally accepted in India, has
+not disclosed the information required to be disclosed in accordance with the requirements of
+Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+(as amended), including the manner in which it is to be disclosed, or that it contains any material
+misstatement.
+
+6.
+
+We draw attention to Note 6 to the accompanying Statement, wherein it is stated that a portion
+of land parcels and building thereupon owned by the Company as identified in the aforesaid
+note has been attached by the Enforcement Directorate ('ED') under the Prevention of Money
+Laundering Act, 2002 ('PMLA'), in connection with a money laundering investigation which is
+currently pending before the Special Judge, CBI Court. The Appellate Tribunal, PMLA
+(Government of India), New Delhi ('Appellate Tribunal'), where the matter was first heard, vide
+its order dated 17 January 2020, restored the possession in favor of the Company while the
+aforesaid attachment would continue till the conclusion of the matter. The ED filed an appeal
+against granting of possession of the aforesaid land parcels and building to the Hon'ble High
+Court of Delhi ('High Court'). The High Court vide its order dated 23 October 2020 had restored
+the physical possession of the aforesaid land parcels and building thereupon for specified
+purposes against deposit of Rs. 1, 113 lakh, as an interim relief until conclusion of the aforesaid
+matter. Based on the legal assessment of the outcome of the aforesaid matter, the management
+is of the view that no adjustment is required to the accompanying Statement.
+Our conclusion is not modified in respect of above matter.
+
+(This space has been intentionally left blank)
+
+
+Walker Chandiok ~Co LLP
+Independent Auditor's Review Report on Consolidated Unaudited Quarterly Financial
+Results and Year to Date Results of the Company pursuant to the Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (Cont'd)
+
+7. The Statement includes the interim financial results of 3 subsidiaries, which have not been
+reviewed by their auditors, whose interim financial results reflects total assets of Rs . 1,429 lakh
+as at 30 September 2023 and total revenues of Rs . Nil lakh and Rs . Nil lakh, net profit after tax
+and total comprehensive profit of Rs . 16 lakh and Rs . 12 lakh for the quarter and year-to-date
+period ended 30 September 2023 respectively , cash flow (net) of Rs . 30 lakh for the period
+ended 30 September 2023 as considered in the Statement, and have been furnished to us by
+the Company's management. Our conclusion on the Statement, in so far as it relates to the
+amounts and disclosures included in respect of these subsidiaries are based solely on such
+unreviewed interim financial results. According to the information and explanations given to us
+by the management, these interim financial results are not material to the Group.
+Our conclusion is not modified in respect of this matter with respect to our reliance on the
+financial results certified by the Board of Directors.
+
+For Walker Chandiok & Co LLP
+Chartered Accountants
+Firm's Registration No: 001076N/N500013
+
+s-P
+Tos~wa•
+
+~
+N;t;n
+
+P~fil
+
+Membership No. 507568
+UDIN : 23507568BGYWFH8109
+Place: Delhi
+Date: 9 November 2023
+
+~ ,-
+
+~t,:0°~
+j"2 C.y,p.NDIOk
+
+~
+
+~.'f'(SREOACC~~"f
+
+
+Walker Chandiok &..Co LLP
+Independent Auditor's Review Report on Consolidated Unaudited Quarterly Financial
+Results and Year to Date Results of the Company pursuant to the Regulation 33 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (Cont'd)
+
+Annexure 1
+List of subsidiaries and step-down subsidiary included in the Statement
+
+1. KRBL DMCC;
+2. KRBL LLC, a subsidiary of KRBL DMCC;
+3. K B Exports Private Limited
+
+
+~
+
+··~
+KRBLu,~1ited
+Regd. Oflice: 5190i Lothori G~ue, Oclhi-110006, CJN: LOll11DL1993PLC0528+5, Email: invc s tor@krhlindi:J.com, website: "...-,vw.k,hlricc.com,
+Tel.: +91-IJ-23968328, F•x: +91-11-23968327
+
+STATEMENT OF lJNAUDITED CONSOLIDATED FINANCIAL RESULTS FOR THE
+QUARTER AND HALF YEAR ENDED 30 SEPTEMBER 2023
+(Rs. in lakh except :is stated othcf".visc)
+
+Q uartcr ended
+S. No.
+
+1.
+
+ParticuJars
+
+Half year ended
+
+Year ended
+
+30-09-2023
+
+30-06-2023
+
+30-09-2022
+
+30-09-2023
+
+30-09-2022
+
+31-03-2023
+
+(Unaudited)
+
+(Unouditcd)
+
+(Unaudiicd)
+
+(Unaudited)
+
+(Uuaudiicd)
+
+(Audi1cd)
+
+Income
+
+(•)
+
+Rt:\'l·nur froin opcracin11s
+
+1,21 ..YW
+
+1,41,YiS
+
+1,.l l ,9~8
+
+2/1'.!,704
+
+2,54 ,751
+
+M
+
+OdiL·r income:
+
+.\:1111
+
+2,(190
+
+2,0(d
+
+r,,111111
+
+3, 1(o4
+
+Total income
+
+1,24,649
+
+1,44,055
+
+1,33,989
+
+2,68,704
+
+2,57,915
+
+5,45,601
+
+5,.%,:1~ .l
+1
+
+),278
+
+2.
+
+Expense~
+
+(")
+
+Co:;t of materials consumed
+
+72,417
+
+87,62()
+
+711,766
+
+1,60,0H
+
+1,65,IHO
+
+4,36,776
+
+(b)
+
+Purchase of smck-in-tr:i.c.k
+
+-
+
+106
+
+3
+
+106
+
+198
+
+3,084
+
+(c)
+
+Changt:s in imrcntorics of Fini.shed goods,
+work-in-progrt~.ss and stock-ln+tr:ide
+
+16,lOl
+
+14,871
+
+16.93<)
+
+30,972
+
+5,990
+
+(C. 1,>70)
+
+(J)
+
+Employee btricfits expcnsL:~
+
+3,715
+
+:l,:189
+
+3,027
+
+7,104
+
+5,H61
+
+12,IJ6IJ
+
+M
+
+ri11:1ncc co:::r~
+
+1n
+
+147
+
+14(.
+
+2:10
+
+.'\-17
+
+1,474
+
+(!)
+
+\)<:pn.:ci~ tir>n a11J ainorti:::.1ti1i111.:xr'"·ns1.·
+
+l,IJ 1J4
+
+1,957
+
+1,89.'\
+
+3,951
+
+3,758
+
+7,565
+
+(iD
+
+Ocher .._·xpcnst::-
+
+'J/>54
+
+J0,22J
+
+12,715
+
+19.877
+
+25,908
+
+51,8')·1
+
+Total expcnsrs
+
+1,03,964
+
+1,18,319
+
+1,05,496
+
+2,22,283
+
+2,07,242
+
+4,51,483
+
+3_
+
+Profit before tax (1-2)
+
+20,685
+
+25,736
+
+28,493
+
+46,421
+
+50,673
+
+94,118
+
+4.
+(a)
+
+Tax expense
+5,.H6
+
+6,755
+
+7,347
+
+12,09 1
+
+13,444
+
+24,891)
+
+(b)
+
+Dtft:rrtd tax crcJit
+
+20
+
+(484)
+
+(lM)
+
+(464)
+
+(526)
+
+(87IJ)
+
+Total tax cxpcni;c
+
+5,356
+
+6,271
+
+7,183
+
+11,627
+
+12,918
+
+24,020
+
+s.
+
+Profit after tax (3-4)
+
+15,329
+
+19,465
+
+21,310
+
+34,794
+
+37,755
+
+70,098
+
+6.
+
+Other comprchcns;vc income
+
+(•)
+
+Items chat will nm be rcclasifi~d tu profit or
+loss
+
+(7)
+
+(7)
+
+3(1
+
+(14)
+
+(,[)
+
+(28)
+
+(b)
+
+l ncome tax rdnting to items th::ir will not be
+n.:clasi fic:d to profit or lo s~
+
+2
+
+2
+
+(7)
+
+4
+
+(15)
+
+8
+
+(c)
+
+ltl·m ~ rhar will bt.· rechu:ili.cd m profit or lo~s
+
+(44)
+
+(3H<1)
+
+(1.120)
+
+(430)
+
+(1,668)
+
+507
+
+(J)
+
+I ncom<: rax re\;u ing to ir1..·m:;. thnr will be
+n:da!'ili\.-J ro r rofir or Ins:;
+
+14
+
+97
+
+2811
+
+111
+
+438
+
+(1118)
+
+Total ot her comprehcn~ivc inco1nc/(loss)
+
+(35)
+
+(294)
+
+(817)
+
+(329)
+
+(1,185)
+
+379
+
+15,294
+
+19,171
+
+20,493
+
+34,465
+
+36,570
+
+70,477
+
+15,.'.\.29
+
+19,465
+
+21,:1111
+
+34,794
+
+37,755
+
+711,1198
+
+0
+
+0
+
+0
+
+()
+
+0
+
+(I
+
+0\\·11c 1 of chc lfplc.Jing Comp:my
+
+(.'\S)
+
+(29~)
+
+(H17)
+
+(.12'!)
+
+( I.UIS)
+
+.179
+
+Non co mmlling inu..:rcst
+
+-
+
+7.
+
+(a)
+
+Current tn.x
+
+Total comprehensive income (5+6)
+Net profit attributed to :
+
+Ownt:r of thc llo!Jit1g Comp:iny
+Non contmlling intcrc:Ht
+
+(b)
+
+8.
+
+Other comprehensive income
+attdbutcd to:
+
+Paid-up l'qUity shocc capitol (focc 1·alu,· of Re.
+1/- cnch)
+
+2,2H9
+
+II
+2,.'\54
+
+(I
+
+2,:154
+
+2,2X9
+
+2,354
+
+-
+
+2,.'\54
+
+9.
+
+Other equity
+
+10.
+
+Earnings per equity shore ("EPS") (face
+value of Rc.1/- each) (EPS for the quarter
+not annualized)
+
+(a)
+
+Basic (rcfl.'r nt>l<.: 9)
+
+(1.52
+
+H.27
+
+'J.115
+
+14.RO
+
+1 (1 .114
+
+29.78
+
+(b)
+
+Dilu1ct.I (refer no1c 9)
+
+(1.')2
+
+H.27
+
+9.IIS
+
+14.RII
+
+16.IJ4
+
+29.78
+
+--rRounJ~J o fl m zero
+
+SIGNED FOR
+IDENTIFICATION
+PURPOSES
+
+4,66,908
+
+
+Rcgd. Office: 5190, LHhori G:tte, Delhi-110006, CIN: L011110LI993PLC052845, Email: invC!;tOr@krblindfa.com 1
+website: \VVl'\.\.'.ktblrice.com, Tel.: +91-11-23968328, Fa:<: +91-llv23968327
+
+NOTES TO THE STATEMENT OF UNAUDITED CONSOLIDATED FINANCIAL RESULTS
+FOR THE QUARTER AND HALF YEAR ENDED 30 SEPTEMBER 2023
+1.
+
+Operating Segments Disclosure ;ts per Ind AS 108 'Opcraring Segments":
+(Rs. in lakh except as grn,tcd othcn.visc)
+Half year ended
+Ycl-l.rendcd
+
+Quarter ended
+S. No.
+
+Particulars
+
+30-09-2023
+(Unaudited)
+
+30-06-2023
+(Unaudited)
+
+30-09-2022
+(Unaudited)
+
+30-09-2023
+(Unaudited)
+
+30-09-2022
+(Un•uditcd)
+
+1,40,971
+(,,071
+
+1,31,317
+
+2,W,121
+
+2,53,036
+
+5,37,214
+
+6,177
+1,37,494
+
+12,101
+2,72,222
+
+12,95.'>
+2,66,289
+
+5,60,425
+
+(9,51H)
+
+(11,538)
+
+(24,102)
+
+2,62,704
+
+2,54,751
+
+5,36,323
+
+90,U.>5
+
+l.
+
+Segrncn t revenue
+
+(•)
+(b)
+
+Agri
+
+1,19,150
+
+Energy
+
+6,030
+1,25,180
+
+1,47,042
+
+(\11-11)
+1,21,339
+
+1,41,365
+
+(5,SM)
+1,31,928
+
+Total scgmeuc revenue
+l nt<.'( segment rc\·cnuc - Energy
+Net segml~nt revC"nur:
+
+(S,677)
+
+31-03-2023
+
+(Audited)
+
+2.'\)21 l
+
+2.
+
+Segment rcsulcs
+
+(a)
+
+.-\gn
+
+18.57(,
+2,5.10
+
+2<1.594
+2,2 1n
+
+4(,_575
+
+Em.:rgv
+
+24. 17H
+1,928
+
+42,754
+
+(b)
+
+4,45H
+
+4,R72
+
+6,433
+
+21,106
+
+26,106
+
+28,891
+
+47,2L2
+
+51,447
+
+96,468
+
+Total segment results (before finance
+costs and tax)
+l ..ess: Finance cosrs
+
+Less: Other unallocable c:.:pcndirures
+(net c>f unallnrnbll.!. incomes)
+Toral profit hcfore tax
+3.
+(a)
+
+Segment assc:ts
+Agri
+
+(b)
+
+Energy
+
+4.
+(a)
+
+Total segment assets
+Segment liabilities
+
+H3
+
+147
+
+142
+
+230
+
+."B3
+
+1,460
+
+338
+
+22.)
+
+256
+
+561
+
+441
+
+890
+
+20,685
+
+25,736
+
+28,493
+
+46,421
+
+50,673
+
+94,118
+
+4,7H,or.6
+
+4.'!7,071
+54,7(,5
+
+4,57,042
+
+4,78,0(,(,
+
+4,57Jl42
+
+54,707
+
+59,554
+
+54,707
+
+59,554
+
+5.114,523
+54,5(,7
+
+5;32,113
+
+5,51,836
+
+5,16,596
+
+5,32,773
+
+5,1G,59G
+
+5,59,090
+56,769
+
+Agri
+
+53,158
+
+4.\298
+
+57,579
+
+5.1.158
+
+57,579
+
+(b)
+
+Energy
+
+(,(J3
+
+494
+
+432
+
+603
+
+432
+
+514
+
+(c)
+
+Unallocnblc
+Total segment liab1lities
+
+17,983
+
+19,522
+
+2.\,14.)
+
+17,983
+
+2.),143
+
+32,457
+
+71,744
+
+63,314
+
+81,154
+
+71,744
+
+81,154
+
+89,740
+
+Segment rcv~nu!.: - Gs.:su_rraptiis;:al
+inform:.ttion:
+
+(a)
+
+(b)
+
+Agri
+lndi;1
+
+llcsr of th<.: \\rorlJ
+Sub-tornl (a)
+Energy
+Jn<liu
+Rest of the world
+Sub-total (b)
+Total (a)+(b)
+lntcr-srgml'nt n.•,·cnuc - Em:rgy
+
+Total
+
+SIGNED FOR
+IDENTIFICATION
+-llRP_.c;.:~
+
+95,r.u
+
+Hfi,9(1(1
+
+1,45.65(1
+
+:'\A4,0R9
+
+54,(XlS
+
+72,111
+5'1,20(,
+
+1,H2,579
+
+2.l,537
+
+77,542
+
+1,19,150
+
+1,40,971
+
+1,31,317
+
+2,60,121
+
+1,07,680
+2,53,336
+
+5,37,214
+
+r.,o3o
+
+c,,011
+
+r,,111
+
+12,11)1
+
+12,953
+
+2\211
+
+6,030
+
+6,071
+
+6,177
+
+12,101
+
+12,953
+
+23,211
+
+1,25,180
+
+1,47,042
+
+2,66,289
+
+5,60,425
+
+(5,(,77)
+
+1,37,494
+(S,sr,r>)
+
+2,72,222
+
+(\K41)
+
+(11,5.'>~)
+
+(24,1112)
+
+J,21,339
+
+l,41,365
+
+1,31,928
+
+(9.518)
+2,62,704
+
+2,54,751
+
+5,36,323
+
+1,93 ,1 25
+
+-
+
+
+Regd. Office: 5190, Lahori Gate, Dclhi-110006, CIN: LOllUDL1993PLC052845, Email: invesror@krblindia.eom,
+website: www.krblrice.com, Tel.: +91-11-23968328, Fa~ : +91-11-23968327
+
+NOTES TO THE STATEMENT or UNAUDITED CONSOLIDATED FINANCIAL RESULTS
+FOR THE QUARTER AND HALF YEAR ENDED 30 SEPTEl\rnER 2023
+
+2 Consolidated Sta1emcn1 of Assets and Liabilities
+(Rs. in lakh except as stated othcrwfac)
+Particulars
+
+A.
+
+ASSETS
+
+1.
+
+Non-current assets
+
+(a) Propcrcy, plant ilnd equipment
+(b) Ca1>ital work-in-progrcs:-:
+(c) Right of use a:-;:-;cc:-;
+(<l)
+
+lnvc~cment propl.'.'rty
+
+(c) ( ;oodwill
+(!) Other inmngibk as~ct:>
+(g) Int~ingibk :\sscts under <lcvdoprncnr
+01) Financial assets
+(i) Loans
+(ii) Other financial a"cts
+
+2.
+
+30 September 2023
+
+31 March 2023
+
+(Unaudited)
+
+(Audited)
+
+83,020
+3,09."\
+4,668
+1,299
+16
+248
+
+-
+
+82,01l4
+1,590
+5,348
+l,298
+16
+2(,0
+8
+
+7
+
+3
+1,063
+
+l(i} Other nun-current assets
+
+1,165
+3,470
+
+Sub total non-current assets
+
+96,992
+
+3,414
+95,984
+
+2,70,260
+
+4, 18,627
+
+87,8-15
+28,218
+2,618
+39,966
+l
+1,871
+
+3,088
+28,506
+2,872
+1,880
+
+5,002
+
+Current asscrn
+
+(a) f11,·cotori<.·:-:
+(b) I •'i11a11c1;\) asscrn
+
+(1)
+
+n.
+1.
+
+tn,·csmH.:11r:'
+
+(ii) Tm<lc receivables
+(iii) Ca:;h anJ. cash n1ui\·alc.:nts
+(iv) Bunk balances othc1· than (iii) above
+(v) Lonn::;
+(vi) Other financial nssl'ts
+(«) Other cut-rent assets
+Sub total current assets
+TOTAL ASSETS (1+2)
+
+4,35,781
+
+5,681
+4,63,106
+
+5,32,773
+
+5,59,090
+
+EQUITY AND LTAllILITIES
+Equity
+(a) Equity share capital
+(b) Other equity
+Equity attributable to the owners of the Holding Company
+
+2,289
+4,58,651
+4,60,940
+
+2,354
+4,66,908
+4,69,262
+
+Non-contrc)lling intcrc~t
+
+Sub 101al shareholder's fund
+Liabilities
+2.
+
+3.
+
+5
+2,447
+
+88
+
+88
+
+4,61,028
+
+4,69,350
+
+3,104
+
+3,C.78
+
+Non-current liahilirics
+
+(a) Financial liabilities
+(i) I.case habilirics
+(b) Provisious
+(c) Deferred tax liabilities (net)
+Sub total non-current liabilities
+Current liabilities
+(a) Financial li:ibilitics
+(i) Borrowings
+(ii) l.c:isc li;1bilitics
+(iii) Tr•Jc payabb
+- '!'oral out::itanding <luc to mlc.:ro cnterprit<L'$ nn<l ~m;11l cntc
+
+- Total oun>tanding: dues of c1·cditor.: otlu.•r than micro
+
+877
+11,678
+
+15,659
+
+863
+12,253
+16,794
+
+4,355
+1,272
+
+20.136
+
+226
+
+1,814
+10,159
+
+15,555
+
+1,186
+
+and small cotcrpri~cs
+
+(iv) Other financial liabilities
+(b) Other current liabilities
+(c) Provision~
+(d) Current tax liabilitic< (net)
+Sub tornl current liabilities
+
+TOTAL EQUITY AND LIABILITIES (1+2+3)
+
+SIGNED FOR
+DENTIFICATION
+PURPOSES
+
+29,583
+2,701
+
+28,481
+
+523
+
+401
+
+10,769
+
+1,871
+56,086
+5,32,773
+
+72,946
+5,59,090
+
+

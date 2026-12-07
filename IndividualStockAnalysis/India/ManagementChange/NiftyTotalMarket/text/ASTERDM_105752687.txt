@@ -1,0 +1,2010 @@
+February 08, 2024
+The Secretary
+Listing Department,
+BSE Limited,
+1st Floor, Phiroze Jeejeebhoy Towers
+Dalal Street, Mumbai 400001
+Scrip Code: 540975
+
+The Manager,
+Listing Department,
+The National Stock Exchange of India Ltd
+Exchange Plaza, C-1, Block G
+Bandra Kurla Complex
+Bandra (East), Mumbai 400051
+Scrip Symbol: ASTERDM
+
+Dear Sir/Madam,
+Sub:
+1. Outcome of Board Meeting held on February 08, 2024, pursuant to Regulation 30 of the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015
+2. The unaudited financial results for the quarter ended December 31, 2023 pursuant to
+Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+With reference to the captioned subject, we wish to inform you that:
+1. The Meeting of the Board of Directors commenced at 02:30 pm (IST) and concluded at
+6:55pm (IST).
+2. The unaudited financial results (standalone and consolidated) of the Company for the
+quarter ended December 31, 2023 together with the Limited Review Report has been
+reviewed by the Audit Committee and considered and approved by the Board of Directors,
+has been enclosed herewith as Annexure-1.
+3. Publication of the results in the Newspaper is being done as required under the SEBI
+(Listing Obligations and Disclosure Requirements) Regulations, 2015.
+Kindly take the above said information on record as per the requirement of SEBI (Listing
+Obligations and Disclosure Requirements) Regulations, 2015.
+Thank you
+For Aster DM Healthcare Limited
+Digitally signed by
+
+HEMISH
+HEMISH PURUSHOTTAM
+2024.02.08
+PURUSHOTTAM Date:
+19:07:01 +05'30'
+Hemish Purushottam
+Company Secretary and Compliance Officer
+
+
+Chartered Accountants
+Prestige Trade Tower, Level 19
+46, Palace Road, High Grounds
+Bengaluru – 560 001
+Karnataka, India
+Tel: +91 80 6188 6000
+Fax: +91 80 6188 6011
+
+INDEPENDENT AUDITOR’S REVIEW REPORT ON REVIEW OF INTERIM STANDALONE FINANCIAL
+RESULTS
+TO THE BOARD OF DIRECTORS OF
+ASTER DM HEALTHCARE LIMITED
+1.
+
+We have reviewed the accompanying Statement of Unaudited Standalone Financial Results of Aster DM
+Healthcare Limited (“the Company”), which includes interim financial information of DM Healthcare
+Employees Welfare Trust (the “ESOP trust”), for the quarter and nine months ended 31 December 2023
+(“the Statement”), being submitted by the Company pursuant to the requirement of Regulation 33 of the
+SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (“the Listing
+Regulations”).
+
+2.
+
+This Statement, which is the responsibility of the Company’s Management and approved by the Company’s
+Board of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in the Indian Accounting Standard 34 “Interim Financial Reporting” (“Ind AS 34”), prescribed under
+Section 133 of the Companies Act, 2013 read with relevant rules issued thereunder and other accounting
+principles generally accepted in India. Our responsibility is to express a conclusion on the Statement based
+on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements (SRE)
+2410 ‘Review of Interim Financial Information Performed by the Independent Auditor of the Entity’, issued
+by the Institute of Chartered Accountants of India (ICAI). A review of interim financial information consists
+of making inquiries, primarily of the Company’s personnel responsible for financial and accounting matters
+and applying analytical and other review procedures. A review is substantially less in scope than an audit
+conducted in accordance with Standards on Auditing specified under Section 143(10) of the Companies
+Act, 2013 and consequently does not enable us to obtain assurance that we would become aware of all
+significant matters that might be identified in an audit. Accordingly, we do not express an audit opinion.
+
+4.
+
+Based on our review conducted as stated in paragraph 3 above, nothing has come to our attention that
+causes us to believe that the accompanying Statement, prepared in accordance with the recognition and
+measurement principles laid down in the aforesaid Indian Accounting Standard and other accounting
+principles generally accepted in India, has not disclosed the information required to be disclosed in terms
+of Regulation 33 of the Listing Regulations, including the manner in which it is to be disclosed, or that it
+contains any material misstatement.
+
+5.
+
+The unaudited standalone financial results includes the interim financial information of the ESOP trust
+which have not been reviewed by its auditor whose interim financial information reflect total revenue of
+INR Nil and INR Nil for the quarter and nine months ended 31 December 2023 respectively, total net
+profit after tax of INR 0.01 crores and INR 0.01 crores for the quarter and nine months ended 31 December
+2023 respectively and total comprehensive income of INR 0.01 crores and INR 0.01 crores for the quarter
+and nine months ended 31 December 2023 respectively as considered in the Statement. According to the
+information and explanations given to us by the Management, these interim financial information are not
+material to the Company.
+Our conclusion on the Statement is not modified in respect of our reliance on the interim financial
+information certified by the Management.
+For Deloitte Haskins & Sells
+Chartered Accountants
+(Firm’s Registration No. 008072S)
+Digitally signed
+
+VIKAS
+VIKAS by
+BAGARIA
+BAGARIA Date: 2024.02.08
+18:56:38 +05'30'
+
+Vikas Bagaria
+Partner
+(Membership No. 60408)
+(UDIN: 24060408BKFSLE5483)
+Place: Kochi
+Date: 8 February 2024
+
+
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+Registered office : No.1785, Sarjapur Road, Sector -1, HSR Layout, Ward No.174, Agara Extension, Bangalore-560102, Karnataka, India
+Statement of unaudited standalone financial results for the quarter and nine months ended 31 December 2023
+
+Particulars
+
+Quarter ended
+31 December 2023
+
+30 September 2023
+
+31 December 2022
+
+(Unaudited)
+1
+
+2
+
+3
+4
+
+5
+6
+
+31 December 2023
+
+31 December 2022
+
+31 March 2023
+(Audited)
+
+(Unaudited)
+
+Income
+Revenue from operations
+Other income
+Total income
+
+524.50
+13.33
+537.83
+
+509.21
+20.48
+529.69
+
+398.64
+10.69
+409.33
+
+1,490.94
+45.30
+1,536.24
+
+1104.28
+37.54
+1,141.82
+
+1,533.74
+49.77
+1,583.51
+
+Expenses
+Purchase of medicines and consumables
+Changes in inventories
+Professional fees to consultant doctors
+Laboratory outsourcing charges
+Employee benefits expenses
+Finance costs
+Depreciation and amortisation expenses
+Other expenses
+Total expenses
+
+101.02
+0.93
+123.07
+17.30
+84.75
+21.09
+30.55
+105.93
+484.64
+
+107.60
+(3.31)
+114.77
+17.15
+83.43
+20.72
+29.13
+103.51
+473.00
+
+90.11
+(4.25)
+88.15
+13.13
+62.71
+14.18
+25.71
+78.15
+367.89
+
+310.24
+(8.17)
+342.33
+49.04
+240.51
+57.45
+85.73
+296.41
+1,373.54
+
+249.26
+(11.88)
+245.96
+34.21
+168.82
+37.23
+74.96
+214.98
+1,013.54
+
+336.63
+(10.65)
+346.00
+48.94
+230.59
+51.81
+104.02
+293.84
+1,401.18
+
+53.19
+
+56.69
+
+41.44
+
+162.70
+
+128.28
+
+182.33
+
+8.59
+(8.59)
+53.19
+
+14.46
+(16.83)
+(2.37)
+59.06
+
+7.53
+6.86
+(7.53)
+6.86
+34.58
+
+23.05
+(25.42)
+(2.37)
+165.07
+
+16.41
+6.86
+(16.41)
+6.86
+121.42
+
+26.06
+6.86
+(23.88)
+9.04
+173.29
+
+-
+
+-
+
+-
+
+-
+
+-
+
+0.60
+(0.19)
+
+59.06
+499.52
+
+34.58
+499.52
+
+165.07
+499.52
+
+121.42
+499.52
+
+Not annualised
+1.19
+1.19
+
+Not annualised
+0.70
+0.69
+
+Not annualised
+3.32
+3.31
+
+Not annualised
+2.44
+2.44
+
+Profit before tax (1-2)
+Tax expense / (benefit)
+Current tax
+Current tax for earlier years
+Deferred tax
+Total tax expense / (benefit)
+Profit for the period / year (3-4)
+Other comprehensive income for the period / year
+Items that will not be reclassified subsequently to profit or
+loss
+Remeasurement of net defined benefit liability
+Income tax relating to items that will not be reclassified to
+profit or loss
+
+Other comprehensive income, net of taxes
+Total comprehensive income (5+6)
+53.19
+Paid-up equity share capital (Face value of INR 10 each)
+499.52
+Other equity
+Earnings per share (Face value of INR 10 each)
+Not annualised
+Basic (in INR)
+1.07
+Diluted (in INR)
+1.07
+See accompanying notes to the statement of unaudited standalone financial results
+7
+8
+9
+10
+
+(Amount in INR crores)
+Year ended
+
+Nine months ended
+
+0.41
+173.70
+499.52
+2,631.04
+Annualised
+3.48
+3.48
+
+
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+Registered office : No.1785, Sarjapur Road, Sector -1, HSR Layout, Ward No.174, Agara Extension, Bangalore - 560102, Karnataka, India
+Notes to the statement of unaudited standalone financial results:
+1)
+
+The Statement of unaudited standalone financial results ('the Statement') of Aster DM Healthcare Limited ('the Company') which
+includes the ESOP Trust for the quarter and nine months ended 31 December 2023 has been reviewed by the Audit Committee and
+approved by the Board of Directors on 08 February 2024. The Statement has been subjected to limited review by Deloitte Haskins &
+Sells, the statutory auditor of the Company. The report of the statutory auditor is unmodified.
+
+2)
+
+The Statement has been prepared in accordance with Indian Accounting Standards ('Ind AS') prescribed under Section 133 of the
+Companies Act, 2013 read with the relevant rules thereunder and in terms of SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended from time to time.
+
+3)
+
+In accordance with Ind AS 108, Operating Segments, segment information has been provided in the statement of unaudited consolidated
+financial results of the Company and therefore no separate disclosure on segment information is given in the statement of unaudited
+standalone financial results.
+
+4)
+
+During the nine months ended 31 December 2023, the Nomination and Remuneration Committee of the Company approved the grant of
+5,12,000 options (exercise price ranging from INR 10.00 to INR 234.00) to the employees of the Company under the Aster DM
+Healthcare Limited Employees Stock Option Plan 2013.
+The Board of Directors (‘Board’) at their meeting held on 28 March 2022 constituted a Committee of Independent Directors
+(‘Committee’) of the Board to review the corporate structure of Aster DM Healthcare Private Limited (‘Company’) and explore options
+for enhancing value (‘Restructuring’). On 10 June 2022, the Board has provided their approval for appointment of the Investment
+bankers to explore potential Restructuring options which present an opportunity to unlock value for the Company and its stakeholders.
+During the quarter ended 30 June 2023, the investment bankers had received interest and indicative terms from potential buyers of Gulf
+Co-operation Council region (‘GCC’) business.
+
+5)
+
+The Company signed Definitive Agreements including Share Purchase Agreement (‘SPA’) & other associated documents on 28
+November 2023 for the sale of its GCC Business, held through its Subsidiary Affinity Holdings Private Limited (‘Affinity’). The
+transaction had Fajr Capital and its Consortium, acquiring 65% stake of its GCC business, balance 35% is being acquired by Promoter
+as a direct holding through a Special Purpose Vehicle (‘SPV’)- Alpha Holdings Private Limited, a Company registerd at Dubai
+International Financial Centre (‘DIFC’).
+The transaction has been duly approved by the Board of Affinity Holdings Private Limited and Aster DM Healthcare Limited
+(Company). Subsequently, shareholders of the Company have approved the sale on 22 January 2024 with over 99.86% of the minority
+shareholders voting in favor of the sale of GCC business.
+The Company is in the process of completing the Condition Precedents (‘CPs’) as outlined in the Definitive Agreement. The Company
+shall file a detailed update in compliance with SEBI regulations including impact / disclosures as and when process is completed.
+6)
+
+Statement of unaudited standalone financial results are available for perusal at the website of the Company and the stock exchanges.
+
+for and on behalf of the Board of Directors of
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+
+ALISHA
+MOOPEN
+
+Digitally signed by
+ALISHA MOOPEN
+Date: 2024.02.08
+18:06:45 +05'30'
+
+Alisha Moopen
+Deputy Managing Director
+DIN 02432525
+Dubai
+08 February 2024
+
+
+Chartered Accountants
+Prestige Trade Tower, Level 19
+46, Palace Road, High Grounds
+Bengaluru – 560 001
+Karnataka, India
+Tel: +91 80 6188 6000
+Fax: +91 80 6188 6011
+
+INDEPENDENT AUDITOR’S REVIEW REPORT ON REVIEW OF INTERIM CONSOLIDATED
+FINANCIAL RESULTS
+TO THE BOARD OF DIRECTORS OF
+ASTER DM HEALTHCARE LIMITED
+1.
+
+We have reviewed the accompanying Statement of Unaudited Consolidated Financial Results
+of Aster DM Healthcare Limited (“the Parent”) and its subsidiaries (the Parent and its
+subsidiaries together referred to as “the Group”), and its share of the net loss after tax and
+total comprehensive loss of its joint venture and associates for the quarter and nine months
+ended 31 December 2023 (“the Statement”) which includes the financial information of DM
+Healthcare Employees Welfare Trust (the “ESOP trust”) being submitted by the Parent
+pursuant to the requirement of Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended.
+
+2.
+
+This Statement, which is the responsibility of the Parent’s Management and approved by the
+Parent’s Board of Directors, has been prepared in accordance with the recognition and
+measurement principles laid down in the Indian Accounting Standard 34 “Interim Financial
+Reporting” (“Ind AS 34”), prescribed under Section 133 of the Companies Act, 2013 read
+with relevant rules issued thereunder and other accounting principles generally accepted in
+India. Our responsibility is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review
+Engagements (SRE) 2410 “Review of Interim Financial Information Performed by the
+Independent Auditor of the Entity”, issued by the Institute of Chartered Accountants of India
+(ICAI). A review of interim financial information consists of making inquiries, primarily of
+Parent’s personnel responsible for financial and accounting matters, and applying analytical
+and other review procedures. A review is substantially less in scope than an audit conducted
+in accordance with Standards on Auditing specified under Section 143(10) of the Companies
+Act, 2013 and consequently does not enable us to obtain assurance that we would become
+aware of all significant matters that might be identified in an audit. Accordingly, we do not
+express an audit opinion.
+We also performed procedures in accordance with the circular issued by the SEBI under
+Regulation 33(8) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,
+2015, as amended, to the extent applicable.
+
+4.
+
+The Statement includes the results of the entities as provided in Annexure 1.
+
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above
+and based on the consideration of the review reports of the other auditors referred to in
+paragraph 7 below, nothing has come to our attention that causes us to believe that the
+accompanying Statement, prepared in accordance with the recognition and measurement
+principles laid down in the aforesaid Indian Accounting Standard and other accounting
+principles generally accepted in India, has not disclosed the information required to be
+disclosed in terms of Regulation 33 of the SEBI (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended, including the manner in which it is to be
+disclosed, or that it contains any material misstatement.
+6. We draw attention to Note 7 of the consolidated unaudited financial results, in respect of a
+whistleblower complaint received during the quarter ended 30 September 2023 relating to
+one of its step-down subsidiary, Wahat Al Aman Home Healthcare LLC, U.A.E (Wahat).
+During the quarter ended 30 September 2023, pending completion of an external
+investigation, an amount of Rs 54.62 crores was recognised as a full provision against certain
+trade receivables and disclosed as an Exceptional items. The aforesaid external investigation
+was recently concluded in January 2024, and it was determined that no further adjustments
+are required to be made to the unaudited financial results for the quarter and nine months
+ended 31 December 2023.
+
+
+Our conclusion is not modified in respect of this matter.
+7. We did not review the interim financial information of 54 subsidiaries included in the
+unaudited consolidated financial results, whose interim financial information reflect total
+revenues of INR 3,021.95 crores and INR 8,282.40 crores for the quarter and nine months
+ended 31 December 2023 respectively, total net profit after tax of INR 162.17 crores and
+INR 225.67 crores for the quarter and nine months ended 31 December 2023 respectively
+and total comprehensive income of INR 162.17 crores and INR 225.67 crores for the quarter
+and nine months ended 31 December 2023 respectively, as considered in the Statement.
+The unaudited consolidated financial results also includes the Group’s share of loss after tax
+of INR 10.07 crores and INR 10.07 crores for the quarter ended 30 June 2023, and nine
+months ended 31 December 2023 respectively and total comprehensive loss of INR 10.07
+crores and INR 10.07 crores for the quarter ended 30 June 2023, and nine months ended 31
+December 2023 respectively, as considered in the Statement, in respect of 1 associate,
+whose interim financial information have not been reviewed by us. These interim financial
+information have been reviewed by other auditors whose reports have been furnished to us
+by the Management and our conclusion on the Statement, in so far as it relates to the
+amounts and disclosures included in respect of these subsidiaries and associate, is based
+solely on the reports of the other auditors and the procedures performed by us as stated in
+paragraph 3 above.
+Our conclusion on the Statement is not modified in respect of these matters.
+8. The unaudited consolidated financial results includes the interim financial information of 18
+subsidiaries which have not been reviewed by their auditors, whose interim financial
+information reflect total revenue of INR 121.27 crores and INR 353.07 crores for the quarter
+and nine months ended 31 December 2023 respectively, total loss after tax of INR 14.43
+crores and INR 36.06 crores for the quarter and nine months ended 31 December 2023 and
+total comprehensive loss of INR 14.43 crores and INR 36.06 crores for the quarter and nine
+months ended 31 December 2023, as considered in the Statement. The unaudited
+consolidated financial results also include the Group's share of net loss after tax of INR 8.45
+crores and INR 12.99 crores for the quarter and nine months ended 31 December 2023
+respectively and total comprehensive loss of INR 8.45 crores and INR 12.99 crores for the
+quarter and nine months ended 31 December 2023 respectively, as considered in the
+Statement, in respect of 1 joint venture, 8 associates and ESOP trust, based on their interim
+financial information which have not been reviewed by their auditors. According to the
+information and explanations given to us by the Management, these interim financial
+information are not material to the Group.
+Our conclusion on the Statement is not modified in respect of our reliance on the interim
+financial information certified by the Management.
+For Deloitte Haskins & Sells
+Chartered Accountants
+(Firm’s Registration No. 008072S)
+Digitally signed by
+VIKAS
+VIKAS BAGARIA
+2024.02.08
+BAGARIA Date:
+18:58:21 +05'30'
+
+Vikas Bagaria
+Partner
+(Membership No. 60408)
+(UDIN: 24060408BKFSLF4767)
+Place: Kochi
+Date: 8 February 2024
+
+Page 2 of 5
+
+
+Annexure 1 – List of entities consolidated
+Sl
+No
+1
+
+Entity
+
+Relationship
+
+Aster DM Healthcare Limited
+
+Parent
+
+Country of
+incorporation
+India
+
+2
+
+DM Med City Hospitals (India) Private Limited
+
+Subsidiary
+
+India
+
+3
+
+Ambady Infrastructure Private Limited
+
+Subsidiary
+
+India
+
+4
+
+Aster DM Healthcare (Trivandrum) Private Limited
+
+Subsidiary
+
+India
+
+5
+
+Malabar Institute of Medical Sciences Limited
+
+Subsidiary
+
+India
+
+6
+
+Prerana Hospital Limited
+
+Subsidiary
+
+India
+
+7
+
+Sri Sainatha Multispeciality Hospitals Private Limited
+
+Subsidiary
+
+India
+
+8
+
+Subsidiary
+
+India
+
+9
+
+Dr. Ramesh Cardiac and Multispeciality Hospitals
+Private Limited
+Aster Clinical Lab LLP
+
+Subsidiary
+
+India
+
+10
+
+Hindustan Pharma Distributors Private Limited
+
+Subsidiary
+
+India
+
+11
+
+Affinity Holdings Private Limited
+
+Subsidiary
+
+Mauritius
+
+12
+
+EMED Human Resources India Private Limited
+
+Step down Subsidiary
+
+India
+
+13
+
+Ezhimala Infrastructure LLP
+
+Step down Subsidiary
+
+India
+
+14
+
+Warseps Healthcare LLP
+
+Step down Subsidiary
+
+India
+
+15
+
+Sanghamitra Hospitals Private Limited
+
+Step down Subsidiary
+
+India
+
+16
+
+Aster Ramesh Duhita LLP
+
+Step down Subsidiary
+
+India
+
+17
+
+Step down Subsidiary
+
+India
+
+18
+
+Komali Fertility Centre LLP (earlier Ramesh Fertility
+Centre LLP)
+Komali Fertility Centre LLP Ongole
+
+Step down Subsidiary
+
+India
+
+19
+
+"Adiran IB Healthcare Private Limited
+
+Step down Subsidiary
+
+India
+
+20
+
+Cantown Infra Developers LLP
+
+Step down Subsidiary
+
+India
+
+21
+
+Aster Caribbean Holdings Limited
+
+Step down Subsidiary
+
+Cayman Island
+
+22
+
+Aster Cayman Hospital Limited
+
+Step down Subsidiary
+
+Cayman Island
+
+23
+
+Aster DM Healthcare FZC
+
+Step down Subsidiary
+
+UAE
+
+24
+
+Aster Hospital Sonapur L.L.C
+
+Step down Subsidiary
+
+UAE
+
+25
+
+Radiant Healthcare L.L.C
+
+Step down Subsidiary
+
+UAE
+
+26
+
+Aster Day Surgery Centre LLC
+
+Step down Subsidiary
+
+UAE
+
+27
+
+DM Healthcare (L L C)
+
+Step down Subsidiary
+
+UAE
+
+28
+
+Wahat Al Aman Home Health Care L.L.C.
+
+Step down Subsidiary
+
+UAE
+
+29
+
+Aster Grace Nursing and Physiotherapy LLC
+
+Step down Subsidiary
+
+UAE
+
+30
+
+Aster Pharmacies Group LLC
+
+Step down Subsidiary
+
+UAE
+
+31
+
+New Aster Pharmacy DMCC
+
+Step down Subsidiary
+
+UAE
+
+32
+
+Aster DCC Pharmacy LLC
+
+Step down Subsidiary
+
+UAE
+
+33
+
+Aster Al Shafar Pharmacies Group LLC
+
+Step down Subsidiary
+
+UAE
+
+34
+
+Rafa Pharmacy LLC
+
+Step down Subsidiary
+
+UAE
+
+35
+
+Aster Pharmacy LLC, AUH
+
+Step down Subsidiary
+
+UAE
+
+36
+
+Med Shop Drugs Store LLC
+
+Step down Subsidiary
+
+UAE
+
+37
+
+Alfa Drug Store LLC
+
+Step down Subsidiary
+
+UAE
+
+38
+
+Alfa One Drug Store LLC
+
+Step down Subsidiary
+
+UAE
+
+39
+
+Alfaone FZ-LLC
+
+Step down Subsidiary
+
+UAE
+
+Page 3 of 5
+
+
+Sl
+No
+40
+
+Entity
+
+Relationship
+
+DM Pharmacies LLC **
+
+Step down Subsidiary
+
+Country of
+incorporation
+UAE
+
+41
+
+Aster Opticals LLC
+
+Step down Subsidiary
+
+UAE
+
+42
+
+Medcare Hospital (L.L.C)
+
+Step down Subsidiary
+
+UAE
+
+43
+
+Premium Healthcare Limited
+
+Step down Subsidiary
+
+UAE
+
+44
+
+Dr. Moopens Healthcare Management Services LLC
+
+Step down Subsidiary
+
+UAE
+
+45
+
+Eurohealth Systems FZ LLC
+
+Step down Subsidiary
+
+UAE
+
+46
+
+Al Rafa Investments Limited
+
+Step down Subsidiary
+
+UAE
+
+47
+
+Al Rafa Holdings Limited
+
+Step down Subsidiary
+
+UAE
+
+48
+
+Alfa Investments Limited #
+
+Step down Subsidiary
+
+UAE
+
+49
+
+Active Holdings Limited
+
+Step down Subsidiary
+
+UAE
+
+50
+
+Al Rafa Medical Centre LLC
+
+Step down Subsidiary
+
+UAE
+
+51
+
+Dar Al Shifa Medical Centre LLC
+
+Step down Subsidiary
+
+UAE
+
+52
+
+Aster Primary Care LLC
+
+Step down Subsidiary
+
+UAE
+
+53
+
+Modern Dar Al Shifa Pharmacy LLC
+
+Step down Subsidiary
+
+UAE
+
+54
+
+Harley Street LLC
+
+Step down Subsidiary
+
+UAE
+
+55
+
+Harley Street Pharmacy LLC
+
+Step down Subsidiary
+
+UAE
+
+56
+
+Harley Street Medical Centre LLC
+
+Step down Subsidiary
+
+UAE
+
+57
+
+Harley Street Dental LLC
+
+Step down Subsidiary
+
+UAE
+
+58
+
+Grand Optics LLC
+
+Step down Subsidiary
+
+UAE
+
+59
+
+Zahrat Al Shefa Medical Center L.L.C
+
+Step down Subsidiary
+
+UAE
+
+60
+
+Samary Pharmacy LLC
+
+Step down Subsidiary
+
+UAE
+
+61
+
+Metro Meds Pharmacy L.L.C
+
+Step down Subsidiary
+
+UAE
+
+62
+
+Metro Medical Center L.L.C
+
+Step down Subsidiary
+
+UAE
+
+63
+
+Symphony Healthcare Management Services LLC
+
+Step down Subsidiary
+
+UAE
+
+64
+
+E-Care International Medical Billing Services Co. LLC
+
+Step down Subsidiary
+
+UAE
+
+65
+
+Al Raffah Hospital LLC
+
+Step down Subsidiary
+
+Oman
+
+66
+
+Al Raffah Pharmacies Group LLC
+
+Step down Subsidiary
+
+Oman
+
+67
+
+Oman Al Khair Hospital L.L.C
+
+Step down Subsidiary
+
+Oman
+
+68
+
+Dr. Moopen's Healthcare Management Services WLL
+
+Step down Subsidiary
+
+Qatar
+
+69
+
+Welcare Polyclinic W.L.L
+
+Step down Subsidiary
+
+Qatar
+
+70
+
+Dr. Moopens Aster Hospital WLL
+
+Step down Subsidiary
+
+Qatar
+
+71
+
+Sanad Al Rahma for Medical Care LLC
+
+Step down Subsidiary
+
+72
+
+Step down Subsidiary
+
+73
+
+Aster DM Healthcare WLL (earlier Aster DM
+Healthcare SPC)
+Orange Pharmacies LLC
+
+Kingdom of Saudi
+Arabia
+Bahrain
+
+Step down Subsidiary
+
+Jordan
+
+74
+
+Al Shafar Pharmacy LLC, AUH **
+
+Step down Subsidiary
+
+UAE
+
+75
+
+Aster Medical Centre LLC**
+
+Step down Subsidiary
+
+UAE
+
+76
+
+Zest Wellness Pharmacy LLC
+
+Step down Subsidiary
+
+UAE
+
+77
+
+Skin lll Ltd
+
+UAE
+
+78
+
+Aster Shared Services Centre Private Limited
+
+Associate till 31 July 2023
+Step down subsidiary
+w.e.f.1 August 2023
+Step down Subsidiary
+w.e.f. 8 November 2023
+
+Page 4 of 5
+
+India
+
+
+Sl
+No
+79
+
+Entity
+
+Relationship
+
+MIMS Infrastructure and Properties Private Limited
+
+Associates
+
+Country of
+incorporation
+India
+
+80
+
+Alfaone Medicals Private Limited
+
+Associates
+
+India
+
+81
+
+Alfaone Retail Pharmacies Private Limited
+
+Associates
+
+India
+
+82
+
+Mindriot Research and Innovation Foundation
+
+Associates
+
+India
+
+83
+
+Aries Holdings FZC
+
+Associates
+
+UAE
+
+84
+
+AAQ Healthcare Investments LLC
+
+Associates
+
+UAE
+
+85
+
+Aries Investments LLC
+
+Associates
+
+UAE
+
+86
+
+Associates
+
+UAE
+
+87
+
+Al Mutamaizah Medcare Healthcare Investment Co.
+LLC
+Aster Arabia trading Company
+
+Joint Venture
+
+KSA
+
+88
+
+DM Healthcare Employees Welfare Trust
+
+Trust
+
+India
+
+Page 5 of 5
+
+
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+Registered office : No.1785, Sarjapur Road, Sector -1, HSR Layout, Ward No.174, Agara Extension, Bangalore-560102, Karnataka, India
+Statement of unaudited consolidated financial results for the quarter and nine months ended 31 December 2023
+(Amount in INR crores)
+Particulars
+
+31 December 2023
+
+Quarter ended
+30 September 2023
+
+31 December 2022
+
+Nine months ended
+31 December 2023 31 December 2022
+
+(Unaudited)
+1 Income
+Revenue from operations
+Other income
+Total income
+2 Expenses
+Purchase of medicines and consumables
+Changes in inventories
+Professional fees to consultant doctors
+Laboratory outsourcing charges
+Employee benefits expense
+Finance costs
+Depreciation and amortisation expenses
+Other expenses (refer Note 5 & Note 6)
+Total expenses
+3 Profit before exceptional items, share of profit of equity
+accounted investees and tax (1-2)
+4 Share of profit/(loss) of equity accounted investees
+5 Exceptional items (refer Note 7)
+6 Profit/(Loss) before tax (3+4+5)
+7 Tax expense
+Current tax
+Current tax for earlier years
+Deferred tax
+Total tax expense
+8 Profit/(Loss) for the period/year (6-7)
+9 Other comprehensive income/(loss) for the period/year
+
+Year ended
+31 March 2023
+(Audited)
+
+3,710.61
+7.95
+3,718.56
+
+3,316.63
+8.59
+3,325.22
+
+3,192.14
+8.53
+3,200.67
+
+10,242.61
+25.74
+10,268.35
+
+8,670.56
+64.22
+8,734.78
+
+11,932.88
+78.25
+12,011.13
+
+1,116.33
+(44.58)
+329.70
+23.39
+1,162.20
+98.64
+231.54
+559.43
+3,476.65
+241.91
+
+1,052.13
+(92.93)
+297.74
+14.31
+1,129.89
+101.94
+227.16
+538.22
+3,268.46
+56.76
+
+1,017.52
+(63.26)
+265.93
+19.85
+1,042.99
+87.24
+197.51
+460.44
+3,028.22
+172.45
+
+3,244.11
+(247.67)
+914.43
+56.65
+3,382.89
+299.47
+676.16
+1,563.08
+9,889.12
+379.23
+
+2,849.06
+(244.07)
+745.99
+54.96
+2,977.66
+233.25
+561.84
+1,227.28
+8,405.97
+328.81
+
+3,811.75
+(279.93)
+1,038.34
+70.64
+3,965.22
+329.22
+780.44
+1,761.59
+11,477.27
+533.86
+
+(8.45)
+233.46
+
+(7.30)
+(54.62)
+(5.16)
+
+0.99
+173.44
+
+(23.06)
+(54.62)
+301.55
+
+0.49
+329.30
+
+1.22
+535.08
+
+30.76
+3.94
+(10.46)
+24.24
+209.22
+
+29.38
+0.47
+(19.68)
+10.17
+(15.33)
+
+18.05
+6.92
+(10.56)
+14.41
+159.03
+
+66.54
+3.38
+17.89
+87.81
+213.74
+
+52.22
+9.37
+(25.19)
+36.40
+292.90
+
+73.95
+11.88
+(26.24)
+59.59
+475.49
+
+-
+
+-
+
+-
+
+-
+
+37.53
+0.03
+
+40.83
+
+47.34
+
+38.67
+
+252.94
+
+234.64
+
+(12.75)
+
+(14.78)
+
+(13.51)
+
+(78.96)
+
+(73.25)
+
+28.08
+12.75
+
+32.56
+191.59
+
+25.16
+238.90
+
+173.98
+466.88
+
+198.95
+674.44
+
+(30.79)
+15.46
+(15.33)
+
+139.39
+19.64
+159.03
+
+153.32
+60.42
+213.74
+
+254.14
+38.76
+292.90
+
+424.91
+50.58
+475.49
+
+24.35
+3.73
+28.08
+
+28.74
+3.82
+32.56
+
+21.70
+3.46
+25.16
+
+150.83
+23.15
+173.98
+
+173.91
+25.04
+198.95
+
+(6.44)
+19.19
+12.75
+499.52
+Not annualised
+(0.62)
+(0.62)
+
+168.13
+23.46
+191.59
+499.52
+Not annualised
+2.80
+2.80
+
+175.02
+63.88
+238.90
+499.52
+Not annualised
+3.08
+3.08
+
+404.97
+61.91
+466.88
+499.52
+Not annualised
+5.11
+5.10
+
+598.82
+75.62
+674.44
+499.52
+3,948.55
+Annualised
+8.54
+8.53
+
+Items that will not be reclassified subsequently to profit or loss
+Remeasurement of net defined benefit liability
+Income tax on items that will not be reclassified subsequently
+to profit or loss
+Items that will be reclassified subsequently to profit or loss
+Exchange difference in translating financial statements of
+1.71
+foreign operations
+Income tax on items that will be reclassified subsequently to
+(1.97)
+profit or loss
+Other comprehensive income, net of taxes
+(0.26)
+10 Total comprehensive income (8+9)
+208.96
+11 Profit attributable to :
+Owners of the Company
+179.21
+Non-controlling interests
+30.01
+Profit/(Loss) for the period/year
+209.22
+12 Other comprehensive income attributable to :
+Owners of the Company
+(0.33)
+Non-controlling interests
+0.07
+Other comprehensive income for the period/year
+(0.26)
+13 Total comprehensive income attributable to :
+Owners of the Company
+178.88
+Non-controlling interests
+30.08
+Total comprehensive income for the period/year
+208.96
+14 Paid-up equity share capital (Face value of INR 10 each)
+499.52
+15 Other equity
+Not annualised
+16 Earnings per share (Face value of INR 10 each)
+Basic (in INR)
+3.60
+Diluted (in INR)
+3.60
+See accompanying notes to the statement of unaudited consolidated financial results
+
+
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+Registered office : No.1785, Sarjapur Road, Sector -1, HSR Layout, Ward No.174, Agara Extension, Bangalore-560102, Karnataka, India
+
+Segment details of unaudited consolidated financial results for the quarter and nine months ended 31 December 2023
+Quarter ended (Unaudited)
+Particulars
+
+1 Segment revenue
+Hospitals
+Clinics
+Retail Pharmacies (including opticals)
+Others
+Total
+
+Nine months ended (Unaudited)
+
+(Amount in INR crores)
+Year ended (Audited)
+
+31 December
+2023
+
+30 September
+2023
+
+31 December
+2022
+
+31 December
+2023
+
+31 December
+2022
+
+2,127.44
+747.77
+834.37
+1.03
+3,710.61
+
+1,987.51
+601.39
+713.75
+13.98
+3,316.63
+
+1,807.55
+632.60
+743.99
+8.00
+3,192.14
+
+5,992.79
+1,952.68
+2,272.67
+24.47
+10,242.61
+
+4,975.52
+1,696.22
+1,978.35
+20.47
+8,670.56
+
+6,795.29
+2,374.64
+2,733.24
+29.71
+11,932.88
+
+31 March 2023
+
+2 Segment results before tax and interest
+Hospitals
+Clinics
+Retail Pharmacies (including opticals)
+Others
+Total
+Less :
+Finance cost
+Share of profit/(loss) of equity accounted investees
+Other unallocable expenditure net of unallocable income
+Profit/(loss) before tax
+
+355.22
+100.93
+81.67
+(0.65)
+537.17
+
+115.62
+40.10
+52.93
+0.42
+209.07
+
+193.44
+91.59
+59.76
+0.26
+345.05
+
+653.85
+193.26
+178.38
+0.25
+1,025.74
+
+515.46
+133.88
+122.10
+1.46
+772.90
+
+654.16
+251.96
+250.74
+1.76
+1,158.62
+
+(98.64)
+(8.45)
+(196.62)
+233.46
+
+(101.94)
+(7.30)
+(104.99)
+(5.16)
+
+(87.24)
+0.99
+(85.36)
+173.44
+
+(299.47)
+(23.06)
+(401.66)
+301.55
+
+(233.25)
+0.49
+(210.84)
+329.30
+
+(329.22)
+1.22
+(295.54)
+535.08
+
+3 Segment assets
+Hospitals
+Clinics
+Retail Pharmacies (including opticals)
+Others
+Unallocated
+Total
+
+9,970.81
+2,586.47
+2,419.59
+23.02
+813.66
+15,813.55
+
+9,762.76
+2,599.78
+2,430.96
+23.32
+891.53
+15,708.35
+
+9,217.44
+2,058.65
+2,110.24
+50.57
+695.37
+14,132.27
+
+9,970.81
+2,586.47
+2,419.59
+23.02
+813.66
+15,813.55
+
+9,217.44
+2,058.65
+2,110.24
+50.57
+695.37
+14,132.27
+
+9,463.78
+2,398.09
+2,231.58
+13.77
+773.98
+14,881.20
+
+6,237.84
+1,376.60
+1,477.60
+1,807.70
+10,899.74
+
+4,979.18
+1,035.23
+1,208.30
+2,082.71
+9,305.42
+
+6,271.78
+1,300.19
+1,456.57
+1,767.44
+10,795.98
+
+4,979.18
+1,035.23
+1,208.30
+2,082.71
+9,305.42
+
+5,688.05
+1,245.66
+1,232.25
+1,854.78
+10,020.74
+
+4 Segment liabilities
+Hospitals
+6,271.78
+Clinics
+1,300.19
+Retail Pharmacies (including opticals)
+1,456.57
+Unallocated
+1,767.44
+Total
+10,795.98
+See accompanying notes to the statement of unaudited consolidated financial results
+
+Notes to the statement of unaudited consolidated financial results for the quarter and nine months ended 31 December 2023:
+1) The statement of unaudited consolidated financial results ('the Statement') of Aster DM Healthcare Limited ('the Parent/ Company') and its subsidiaries (together referred to
+as 'the Group') ESOP trust and its share of loss in associates and joint venture for the quarter ended 31 December 2023 has been reviewed by the Audit Committee and
+approved by the Board of Directors on 08 February 2024. The Statement has been subjected to limited review by Deloitte Haskins & Sells, the statutory auditor of the
+Company. The report of the statutory auditor is unmodified.
+2) The Statement has been prepared in accordance with Indian Accounting Standards ('Ind AS') prescribed under Section 133 of the Companies Act, 2013 read with the
+relevant rules thereunder and in terms of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time.
+3) During the nine months ended 31 December 2023, the Nomination and Remuneration Committee of the Company approved the grant of 5,12,000 options (exercise price
+ranging from INR 10.00 to INR 234.00) to the employees of the Company under the Aster DM Healthcare Limited Employees Stock Option Plan 2013.
+4) During the quarter and nine months ended 31 December 2023, the Group has incorporated Aster Shared Services Centre Private Limited, a wholly owned subsidiary
+company in India on 08 November 2023 to consolidate Shared service centre operations and Aster Digital Health operations.On 29 December 2023, the Group has entered
+into a business transfer agreement with Aster Shared Services Private Limited for sale/ transfer of the business with an objective to segregate and consolidate shared services
+operations under one umbrella.
+5) Other expenses includes INR 18.93 crores incurred during the nine months ended 31 December 2023 by the Group towards professional and consultancy fees for
+restructuring activity.
+6) During the nine months ended 31 December 2023, Other expenses includes one-time provision for doubtful debts of INR 42 crores for one of its step-down subsidiaries,
+Symphony Healthcare Management Services LLC, U.A.E (Symphony). Symphony was responsible for managing the utilization of the healthcare claims, the business of
+which was discontinued by the Group.
+7) Exceptional items consist of provision for trade receivables made during the quarter ended 30 September 2023 arising from an internal whistleblower compliant received
+during the quarter towards one of its step-down subsidiaries, Wahat Al Aman Home Healthcare LLC, U.A.E (Wahat), which was acquired in December 2019. Revenue from
+Wahat included in the nine months ended December 2023 and for the year ended 31 March 2023 represents INR 102.48 crores and INR 148.93 crores respectively, which
+represents 1.0 % and 1.2 % respectively of the total revenue for each of these periods. The Group has engaged an external agency to assist in the investigations. The external
+agency concluded its investigation in January 2024 and the final report was presented to the Audit Committee on 08 February 2024. The Company has recognized a full
+provision against trade receivables balance of INR 54.62 crores during the quarter ended 30 September 2023.
+
+
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+Registered office : No.1785, Sarjapur Road, Sector -1, HSR Layout, Ward No.174, Agara Extension, Bangalore-560102, Karnataka, India
+
+8) The Board of Directors (‘Board’) at their meeting held on 28 March 2022 constituted a Committee of Independent Directors (‘Committee’) of the Board to review the
+corporate structure of Aster DM Healthcare Private Limited (‘Company’) and explore options for enhancing value (‘Restructuring’). On 10 June 2022, the Board has
+provided their approval for appointment of the Investment bankers to explore potential Restructuring options which present an opportunity to unlock value for the Company
+and its stakeholders. During the quarter ended 30 June 2023, the investment bankers had received interest and indicative terms from potential buyers of Gulf Co-operation
+Council region (‘GCC’) business.
+The Company signed Definitive Agreements including Share Purchase Agreement (‘SPA’) & other associated documents on 28 November 2023 for the sale of its GCC
+Business, held through its Subsidiary Affinity Holdings Private Limited (‘Affinity’). The transaction had Fajr Capital and its Consortium, acquiring 65% stake of its GCC
+business, balance 35% is being acquired by Promoter as a direct holding through a Special Purpose Vehicle (‘SPV’)- Alpha Holdings Private Limited, a Company registerd
+at Dubai International Financial Centre (‘DIFC’).
+The transaction has been duly approved by the Board of Affinity Holdings Private Limited and Aster DM Healthcare Limited (Company). Subsequently, shareholders of the
+Company have approved the sale on 22 January 2024 with over 99.86% of the minority shareholders voting in favor of the sale of GCC business.
+The Company is in the process of completing the Condition Precedents (‘CPs’) as outlined in the Definitive Agreement. The Company shall file a detailed update in
+compliance with SEBI regulations including impact / disclosures as and when process is completed.
+Pending Shareholder's approval as on 31 December, 2023 the sale of GCC business was not considered highly probable and hence the assets and liabilities of GCC business
+has not been classified as "Assets held for Sale".
+9) Entities considered in preparation of the Statement are mentioned in Annexure A.
+10) Statements of unaudited standalone and consolidated financial results are available for perusal at the website of the Company and the stock exchanges.
+16)
+
+For and on behalf of the Board of Directors of
+Aster DM Healthcare Limited
+CIN : L85110KA2008PLC147259
+signed by ALISHA MOOPEN
+ALISHA MOOPEN Digitally
+Date: 2024.02.08 18:07:32 +05'30'
+
+Alisha Moopen
+Deputy Managing Director
+DIN 02432525
+Dubai
+08 February 2024
+
+

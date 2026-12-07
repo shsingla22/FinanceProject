@@ -1,0 +1,109 @@
+August 24, 2023
+The Manager,
+Department of Corporate Services
+BSE Limited
+Floor 25, P.J. Towers,
+Dalal Street, Mumbai – 400 001
+BSE Scrip code – [532541]
+Equity ISIN INE591G01017
+Non-Convertible Bond ISIN INE591G08012
+
+The General Manager,
+Department of Corporate Services
+The National Stock Exchange of India Limited
+Exchange Plaza,
+Plot No. C/1, G Block, Bandra Kurla Complex,
+Bandra, Mumbai – 400 051
+NSE Scrip code – [COFORGE]
+
+Sub: Press Release- Coforge launches Coforge Quasar. Now enterprises can develop and build
+their own Gen AI powered applications at scale!
+Dear Sir/Madam,
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations
+2015, enclosed herewith is a press release issued by the Company on the captioned subject, the content
+of which is self-explanatory.
+This is for the information of the Exchange and the Members.
+Thanking You,
+Yours Faithfully,
+For Coforge Limited
+signed by
+BARKHA Digitally
+BARKHA SHARMA
+2023.08.24
+SHARMA Date:
+07:34:14 +05'30'
+
+Barkha Sharma
+Company Secretary
+ACS: 24060
+
+Encl: as above
+
+Coforge Limited
+www.coforge.com
+
+Special Economic Zone, Plot No. TZ-2& 2A
+Sector - Tech Zone, Greater Noida (UP) - 201308, India
+T: +91 120 4592300 | F: +91 120 4592 301
+
+Registered office:
+8, Balajl Estate, Third Floor, Guru Ravi Das Marg
+Kalkaji, New Delhi -110019, India
+T: +91 11 41029 297| F: +91 11 2641 4900
+
+CIN: L72100DL1992PLC048753
+
+
+Coforge launches Coforge Quasar. Now enterprises can develop
+and build their own Gen AI powered applications at scale!
+Greater Noida, India, August 24, 2023 – Coforge Limited (NSE: COFORGE), a global
+digital services and solutions provider has launched Coforge Quasar, a Gen AI Platform
+designed to build Enterprise AI capabilities. Coforge Quasar comes pre-loaded with a
+comprehensive set of 100+ APIs, readily available for integration. Featuring a modular and
+scalable architecture, Quasar boasts an array of 100+ pre-built cognitive and generative use
+cases, facilitating the creation of out-of-the-box solutions. The platform operates on a fully
+governed framework, incorporating Process Governance, API Governance, and Model
+Governance (MLOps) within its foundation. Enterprises can choose a cloud-based setup or an
+on-premise set-up with enhanced security and controls.
+Sudhir Singh, CEO & Executive Director, Coforge said, “AI with its cognitive and
+generative capabilities, possesses the remarkable ability to revolutionize every facet of an
+organization – customer service, operations, research, sales & marketing, finance, human
+resources. With Quasar, we seek to set up our clients to harness the transformative power of
+AI at scale, at speed, and without any limits.”
+He added, “Our approach is to empower our clients to tap the power of AI for transforming
+their businesses. We are leveraging our partnerships with leading U.S. universities working
+together on AI research and training to bring them the best of what AI has to offer. We are
+co-innovating, developing, and monetizing solutions with our customers. We are focusing on
+relationships with hyperscalers and low code no-code platforms such as Salesforce, Pega, and
+ServiceNow. We are ramping up our training and certification programs.”
+Coforge Quasar-based solutions and accelerators are also available on the Microsoft Azure
+Marketplace.
+Coforge Quasar offers 6 accelerators - Quasar Document AI, Quasar Speech AI, Quasar Predict
+AI, Quasar Vision AI, Quasar Graph AI and Quasar Conversational AI.
+John Speight, EVP & Customer Success Officer, Coforge said, “Over a hundred Gen AIbased solutions have already been deployed across 40+ customers. Quasar eBOL solution
+improves asset utilization and cost reduction through digitalizing, streamlining, and
+automating load planning and billing for freight handling. Coforge Graph AI has enabled a
+leading airline to capture analytics, highlight inefficiencies, and introduce changes to reduce
+the gate turnaround times for their airplanes. For a U.S. healthcare provider, Coforge has used
+LLM (large language model) for triaging incoming patient requests with findings and their
+electronic health records. Coforge has developed a solution for insurers to enable quick and
+accurate home inspections using Vision AI.
+
+
+About Coforge
+Coforge is a global digital services and solutions provider, that leverages emerging technologies and
+deep domain expertise to deliver real-world business impact for its clients. A focus on very select
+industries, a detailed understanding of the underlying processes of those industries and partnerships
+with leading platforms provides us a distinct perspective. Coforge leads with its product engineering
+approach and leverages Cloud, Data, Integration and Automation technologies to transform client
+businesses into intelligent, high growth enterprises. Coforge’s proprietary platforms power critical
+business processes across its core verticals. The firm has a presence in 21 countries with 26 delivery
+centers across nine countries.
+Learn more at https://www.coforge.com/
+For media queries please contact:
+Santanu Bhattacharya
+PR & Communications, Coforge
+Coforge Ltd.
+santanu.b@coforge.com
+
+

@@ -1,0 +1,101 @@
+Date: January 24, 2024
+BSE Limited
+Phiroze Jeejeebhoy
+Towers, Dalal Street,
+Mumbai – 400001
+India
+
+National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra Kurla Complex, Bandra (E),
+Mumbai – 400051
+India
+
+Scrip Code: 543529
+
+Symbol: DELHIVERY
+
+Sub:
+
+Press Release – “Delhivery announces deployment of OS1 for Akshaya Patra; Meal deliveries to
+be powered by DispatchOne”
+
+Dear Sir/ Madam,
+Pursuant to the provisions of the Securities and Exchange Board of India (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, please find enclosed herewith a copy of the press
+release being issued by the Company as “Delhivery announces deployment of OS1 for Akshaya Patra;
+Meal deliveries to be powered by DispatchOne”.
+The aforesaid disclosure will be hosted on the Company’s website at www.delhivery.com.
+You are requested to take the above on records.
+Thank you.
+Yours sincerely,
+For Delhivery Limited
+
+VIVEK
+KUMAR
+
+Digitally signed
+by VIVEK KUMAR
+Date: 2024.01.24
+10:49:04 +05'30'
+
+Vivek Kumar
+Company Secretary & Compliance Officer
+Membership No: A 20938
+Place: Gurugram
+Encl. As above
+
+
+Delhivery announces deployment of OS1 for Akshaya
+Patra; Meal deliveries to be powered by DispatchOne
+Gurgaon, 24th Jan 2024: Delhivery Ltd, India’s largest integrated supply chain services provider, has
+announced the operationalization of its OS1 stack with The Akshaya Patra Foundation, the world's largest
+NGO-run school feeding programme, and the implementation arm of the PM POSHAN Abhiyaan. Akshaya
+Patra will use the DispatchOne application to execute and track meal distribution from its centralized
+kitchens to partner schools. DispatchOne is currently operational across five cities: Bhubaneswar,
+Puducherry, Kuppam, Nellore, and Rourkela. The nationwide rollout, powering nearly 2.1 million meals a
+day, is expected to be completed by mid-2024.
+"Given our scale of operations across 72 cities and 24,000 schools, achieving operational efficiency is a
+major challenge. With DispatchOne’s advanced capabilities, we aim to deliver meals to children more
+effectively and with greater transparency”, said Saanil Bhaskaran, COO at The Akshaya Patra Foundation.
+“This will further our cost reduction efforts and allow us to channel our resources towards more schools
+that need our support,” he added.
+With DispatchOne, Akshaya Patra will be able to maintain real-time tracking and visibility of the entire
+delivery process from central kitchens to partner schools and optimize resource allocation by delivering
+to multiple locations and reducing transit times through DispatchOne’s route optimization capabilities.
+Kapil Bharti, CTO and Co-founder, Delhivery said, "At Delhivery, we believe cutting-edge technology
+must power solutions to complex supply chain and logistics challenges. OS1 allows us to bring our
+logistics technology expertise to support Akshaya Patra’s crucial mission of providing food to millions of
+school children daily. We are humbled to partner with the Foundation, as this has enabled us to deploy
+our technology towards creating positive social impact.”
+DispatchOne is Delhivery’s flagship last-mile delivery management solution on the OS1 platform.
+Available in India and the US, the self-service, SaaS solution enables enterprises and SMEs to seamlessly
+execute planned and on-demand distribution operations. Delhivery also plans to expand the OS1 product
+suite with an end-to-end Transportation Management System that will be available later this year.
+
+About Delhivery
+Delhivery is India's largest fully integrated logistics services provider. With its nationwide network
+covering over 18,500 pin codes, the company provides a full suite of logistics services such as express
+parcel transportation, PTL freight, TL freight, cross-border, supply chain, and technology services.
+Delhivery has successfully fulﬁlled over 2 billion shipments since inception and today works with over
+27,000 customers, including large & small e-commerce participants, SMEs, and other enterprises &
+brands. For more information about Delhivery, please visit www.delhivery.com.
+
+
+About Akshaya Patra
+Akshaya Patra is India’s largest not-for-profit organization and the implementing partner for the
+Government of India's flagship PM POSHAN Abhiyan. Its programme is based on the Public-Private
+Partnership (PPP) model in collaboration with various governments, corporates, philanthropic donors,
+and well-wishers. Akshaya Patra strives to ensure children's access to nutrition by providing them hot,
+hygienic, and safe mid-day meals in government and aided schools every day. The programme positively
+impacts children’s education by improving their enrolment, attendance, retention, and concentration.
+The Foundation feeds over 2.1 million children in 24,082+ schools through its 72 kitchens across 16 states
+and 2 UTs of India everyday, making it the world's largest NGO-run school feeding programme.
+For more details: https://www.akshayapatra.org/
+For more information about DispatchOne, please visit www.getos1.com/dispatchone
+
+For media inquiries, please contact:
+Delhivery
+Ridhi Agarwal (ridhi.agarwal@delhivery.com)
+
+

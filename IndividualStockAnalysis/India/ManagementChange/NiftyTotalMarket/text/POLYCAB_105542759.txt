@@ -1,0 +1,671 @@
+POLYCAB INDIA LIMITED
+CIN: L31300GJ1996PLC114183
+#29, The Ruby, 21st Floor, Senapati Bapat Marg, Tulsi Pipe Road,
+Dadar (West), Mumbai -400028
+Tel: +91 22 2432 7070-74
+Email: shares@polycab.com Website: www.polycab.com
+
+Date: 30th June 2023
+To
+Department of Corporate Services,
+BSE Limited
+Phiroze Jeejeebhoy Towers, Dalal Street,
+Mumbai (MH) – 400 001
+
+To
+Listing Department,
+National Stock Exchange of India Limited
+C-1, G-Block, Bandra-Kurla Complex
+Bandra (E), Mumbai (MH) – 400 051
+
+Scrip Code: 542652 Scrip Symbol: Polycab
+ISIN: INE455K01017
+Dear Sir(s) / Madam(s),
+Sub: Submission of Scrutinizer’s Report on remote e-voting and e-voting during AGM
+The 27th AGM of the Company was held on Friday, 30th June 2023 at 9.00 a.m. (IST) and concluded at
+9.55 a.m. through Video Conferencing (VC)/ Other Audio-Visual Means (OAVM).
+In this regard, we are enclosing the Scrutinizer’s report on remote e-voting and e-voting during
+27th AGM.
+The report is also being uploaded on Company’s website www.polycab.com and on the website of
+National Securities Depository Limited i.e. www.evoting.nsdl.com.
+We request you to take the above information on your record.
+Thanking you
+Yours Faithfully
+For Polycab India Limited
+Digitally signed by
+
+MANITA
+MANITA CARMEN
+CARMEN ALBERT ALBERT GONSALVES
+Date: 2023.06.30
+GONSALVES
+
+11:42:27 +05'30'
+_________________________
+Manita Carmen A. Gonsalves
+Company Secretary and Head Legal
+Membership No.: A18321
+Address: #29, The Ruby, 21st Floor, Senapati Bapat Marg,
+Tulsi Pipe Road, Dadar (West), Mumbai, MH-400028
+
+Encl: As above
+
+Registered Office:
+Unit No.4, Plot No.105, Halol Vadodara Road
+Village Nurpura, Taluka Halol, Panchmahal, Gujarat-389350
+Tel: 2676- 227600 / 227700
+
+
+& Associates
+Company Secretaries
+
+Combined Scrutinizer's Report on Remotc E-voting & E-Yoting conducted during
+27th Arnual General Meeting of Polycab India Limited held on
+Friday, June 30, 2023 at 9.00 a.m.
+To,
+The Company Secretary & Head Legal
+Polycab tndia Limited
+Registered Office: Unit 4 PlotNo 105, Halol Vadodara Road,
+Village Nurpura, Tatuka Halol, Panchamal,
+Guiarat 389 350
+27th Annual General Meeting {27th AGM} of the Shareho}ders of Polveab India Limited
+
+held ou Fridav" June 30" 2023 by means of Video Conferencing fVC) / Other Audio
+Yisual Means (OAYM commenced at 9.00 a.m. (IST)
+
+Sub: Passing of Resolution{s) through electronic voting pursuant to Section 108 of the
+Companies Act, 2013 read with Rule 20 of the Companies (Management and
+Administration) Rules, 2014 as amended, the Gerieral Circular(s) No. 2012020 dated
+Ivlay 5, }frZA and 02DAX dated January 13, ZAZX, No, 19/2021 dated December 8,
+2021, No. 2112021 dated Decernher 14, 2A21, No. 212A22 dated May 5, 2022 arld
+No1012022 dated 28ft December 2A22 (collectively referred to as "MCA Circulars")
+read with circulars dated April 8, 2020, and April 13,2020 issued by the Minsitry of
+Corporale Affairs (MCA) and in accordance with the Circular No,
+SEBII{O/CFDICMDIIC\WP|202:Afi9 dated May 12, 2A28, Circu]ar No.
+SEBIIHOICFD/CMD2ICIRIPDA?1ftI dated January 15, ?;021, Circular No.
+SEBI/HOICFDICMD2ICIRIP/2A2U62 dated }l{ay 13, 2AZ2 issued by the Securities
+and Exchange Board of India (SEBD commonly refered to as "Applicable
+We, BNP & Associates, Companies Secrekries, acting through its Pmtner B. Narasimhan
+have been appointed by the Board o{,Directors of Polycab tndia Limited (hereinafier refe*ed
+to as tke "Company") at its Meeting held on May 12,2023, as the Scrutinizer for the Rernote
+E;voting process as well as to scrutinize the electronic voting (E-Voting) conducted during
+the 27th AGM pursuant to Section 108 of the Companies Act, 2013 read with Rule 20 of the
+Companies (Management and Administration) Rules, 2014 and in accordance with
+Regulatioo 44 af the Securities and Exchange Board of hrdia (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 as amended by the Applicable Circulars issued
+in this connection both by MCA and SEBI, providing relaxation for the manner in which the
+AGM shall be held and conducted through VC or OAVM.
+
+=:'
+llr$e$sl ftoor:, Ramkrupa CHS, Above lnduslnd Bank, SVP Road, Borivali (West), Mumbai- 400 092.
+T: +91 22 2890 0426 I 2890 0176 W: wwwbnp-associates.com
+I
+
+
+The Applicable Circulars provide fur relaxation in the manner in which the AGM will be held
+including the manner of sending the Notices and Annual Reports to the shareholders and the
+
+marlner of voting at the meeting, which was necessitated on account of &e outbreak of
+COVID -19 (CORONAVIRUS) I say, I am familiar and well versed with the concept of
+electronic voting system as prescribed trnder the said Rules and the relaxations as provided in
+the Applicable Circulars.
+
+As mentioned in the Notice, the proceedings of the 27d' AGM will be deemed to be
+conducted at the Registered Office of the Company which shall be the deemed Venue of the
+
+AGM.
+Report on Scrutiny:
+
+c The Company had appointed National Securities Depository Limited ('NSDL') as the
+Service Provider, for the pulpose of providing the facility of Remote E-Voting and
+E-voting during the2lth AGM to the Members of the Company.
+
+.
+
+KFin Technologies Limited ('Kfrn'), (f,orrnerly Kfin Technologies Private Lirnited) are
+theRegistrar and Share Transfer Agents ('RTA') of.&e Cornpany.
+
+o NSDL had provided a system for recording the votes of the Members electronically
+through Remote E-voting as well as E-voting conducted during the AGM on all the
+items of the business (both Ordinary and Special businesses) sought to be transacted in
+theZ7tu AGM of the Company, which was held on Friday, June 30, 2A23.
+
+o NSDL had set up electronic voting facility on their website,
+https://www.evoting.nsdl.com. The Company had uploaded all the items of the business
+to be transacteA at til 276 aCM on its and on NSDL website and also on the websites of
+BSE Lirnited and National Stock Exchange of trndia Limited (Stock Exchanges where
+dre Equity Shares of the Company are listed), to facilitate their Members to cast their
+vote through Rernote E-Voting.
+
+The Management of the Company is responsible for ensuring compliance with the
+requirements of the Act and the Rules there under and SEBI Listing Regulations.
+a
+
+My responsibility as the Scrutinizer of the voting process (through E-voting), was
+restricted to scrutinize the E-voting process (Remote E-voting and E-voting during the
+27th AGM), in a fair and transparent rnarlner and to prepa.re a Combiaed Scrutinizer's
+Report of the votes cast in favour and against the resolutions stated in the Notice, based
+on the reports generated from the E-voting system provided byNSDL.
+The internal cut-off date for the dispatch of the Notice of the AGM was Friday, June 02,
+2A23 and as on that date, there were 315018 Members of the Cornpany. As mentioned in
+the Applicable Circulars, NSDL had sent the Notices of the AGM along with Annual
+
+2lFage
+
+#*s
+
+M
+
+*[ MUMBAI l*
+
+
+Report for the Financial Year 2A22-23 and E-voting details by email to 3,01,230
+Members constituting 95.62% of the total members, whose email IDs were made
+available by the Depositories. For those Members whose email IDs were not available,
+or holding in physical form, who had not registered their email IDs with the RTA the
+Notices could not be sent. The Company had advertised in the newspapers, asking those
+Members who have not provided their email IDs to do so and to the extent, details were
+provided by the Members were considered for sending the Notice of &e 27e AGM. T,?re
+Notices sent through email contained the detailed procedure to be followed by the
+Members who were desirous of casting thek votes electronically as provided in the Rule
+20 of the Companies (Management and Administration) Rules, 2014 as amended and as
+provided in the Applicable Circulars.
+The Cut-off date for the purposes of identi$ing the Members who will be entitled to
+vote on the resolutions placed for approval of the Members was Friday June 23,2023.
+
+As prescribed in the aforesaid Rules, the Remote E-Voting facility was kept open for
+3(three) days from Tuesday 27, June 2023 at 9.00 A.M. to Thursdny 29, June 2023
+at 5.00 P.M.
+The Company completed the dispatch of the aotices by email to the Members on June 8,
+2A23.
+
+As'prescribed in Clause IV of the Circular dated May 5,2020 issued by MCA, which
+is forming part of the Appiicable Circulars, the Company had released an advertisemeat
+prior to sending Notices to the Shareholders which was published in English in
+'Financial Express' on May 3A,2023, ne\ryspaper having wide circulation in the district
+where the Registered Office of the Compaoy is situated and in Gujarathi in 'Gujarat
+Sanrachar' on May 3A,2A23. The Notice contained the required information as provided
+under clause IV (a) to (g) of the said ci{cular.
+As prescribed in clause (v) of sub rule 4 of Rule 20 of the Companies (Management
+and Administration) Rnles, Z&14, the Company also released an advertisement, which
+was published rnore than}l days before the date of the 27th AGM in English language in
+'Financial Express' newspaper having country-wide circulation on June 9, 2A23 and n
+Gujarathi langusge in'Gu.iarat Samachar' newspaper on June 9,2023.
+The notice published in the n"*spaper carried the required information as specified in
+Sub Rule a(v) (a) to (h) of the said Rule 20.
+a
+
+At the end of the voting period on Thursday June 29,2023 at 5.00 P.M., the voting
+portal of the NSDL, service provider was blocked forthwith.
+
+At the 27th AGM of the Company held through YC, on Friday, June 30, 2$23; after
+considering all &e items of businesses, the fucility to vote electronically (E-voting) was
+provided to facilitate those members who are attending the 27& AGM ttnough VC but
+could not participate in the Remote E-voting to record their votes.
+
+p*s
+
+M
+
+*[rr,tu[,taA l*
+
+3lPage
+
+
+.
+
+On Friday June 30, 2023, after tatrulating the votes cast electronically b"v the system
+provided by NSDL, the votes cast through Remote E-Voting ibcility and E-voting
+during the 27th AGM were duly unblocked by me as a Scrutinizer in the presence of lv{s.
+Dir,ya Gupta and Ms. Chitika Naik who acted as the witnesses, as prescribed in Sub Rule
+a(xii) of the said Rule 20. After the voting by electronic means the votes cast through
+Remote E-voting process was tabulated for the purpose of considering the total votes
+cast by the shareholders through both ways.
+
+Thereafter, I, as a Scrutinizer duly compiled details of the Remote E-Voting carried out by
+the Members and the E-voting held during the AGM, the details of which are as follows:
+
+The results of the Remote E-voting together with the e-voting conducted during the
+27th AGM are as under:
+
+Details
+
+E-Yoting
+at AGM
+
+Total voting
+
+E-votins
+928
+
+5
+
+925
+
+12,75,62,194
+
+12,l7a
+
+Remote
+
+Number of members who cast their
+votes
+Total number of Shares held by them
+
+12,75,741364
+
+Valid votes
+
+As per details'provided under each one of the
+
+Less voted / Abstained Votes
+
+Resolution(s) mentioned hereunder.
+As mentioned under each of the Resolutron.
+
+Note: Percentage of votes cast in favour or against the resolutions is calculated based on the
+Yalid Votes cast through Remote E-Voting and through E-voting during the 27b AGM.
+
+ORDINARY BUSINESS:
+
+D Item No. I of the Notice (As an Ordinary Resolution):
+
+Adoption of Audited Standalone Financial Statements for the Financial Year ended
+March 31,2023l
+
+To receive, consider and adopt the Audited Standalone Financial Statements for the
+financial year ended March 31, 2023, together with the reports of the Board of Directors
+and Auditors thereon.
+
+Yotes
+
+Manner of Voting
+
+Total votes through
+Remote e-voting
+and E-voting at
+meetins
+
+in favour of the
+resolution
+
+Votes
+against the resolution
+
+Nos.
+
+o/oage
+
+Nos.
+
+Yoage
+
+Nos.
+
+12,70,38,957
+
+99.999
+
+313
+
+0.001
+
+5,43,094
+
+\=q
+4l
+
+Abstained/
+less voted
+
+q* ::.-\\- -J
+
+
+Item I ofNotice stands PASSED with the requisite arajority.
+
+II) Item No.2 of the Notice (As an Ordinary Resolution):
+Adoption of Audited Consolidated Financial Statements for the Financial Year ended
+March 31,20232To receive, consider and adopt the Audited Consolidaled Financial Statements for the
+financial year ended March 31,2023,together with the report of the Auditors thereon.
+
+Manner of Voting
+
+Total votes through
+Remote e-voting
+and E-voting at
+meetins
+
+Yotes
+in favour of the
+resolution
+Nos.
+Yaage
+
+t2,74$0,765
+
+99.999
+
+Yotes
+against the resolution
+
+Abstained/
+less voted
+
+Nos.
+
+Yoage
+
+Nos.
+
+312
+
+0.001
+
+5,43,287
+
+ItemZ ofNotice stands PASSEII with the requisite majority.
+
+UD Item No.3 of the Notice (As an Ordinary Resolution):
+Declaration of Dividend on Equity Shares for the Financial Year ended March 3trZA23:-
+
+To declare Dividend on Equity Shares at the rate of 20A% {Two hundred per cent) [i.e.
+Rs. 20.00 (Rupees Twenty Only) per Equity Share of Face Yalue cf Rs. 10i- @upees
+Ten Only)l forthe Financial Yearended March 31,2023.
+
+Manner of Voting
+
+Votes
+in fayour of the
+resolution
+Nos.
+Yaage
+
+Yotes
+against the resolution
+
+Abstained/
+less voted
+
+Nos.
+
+a/oage
+
+Nos.
+
+339
+
+0.001
+
+5,25374
+
+Total votes through
+
+Remote e-voting
+and E-voting at
+
+12,70,48,655
+
+99.999
+
+meeting
+
+i
+
+Item 3 of Notice stands PASSED with the requisite majcrity.
+
+fY)Item No. 4 of the Natice (As an Ordinary Resolutian):
+Appointment of Mr. Bharat A. Jaisinghani (DIN: 00142995) as Director liable to
+retire by rotation
+To appoint a Director in ptrace of IvIr. Bharat A. Jaisinghani (DIN: fi*742995). Executive
+Director of the Company, who retires by rotation and being eligible, off'ers himself far
+re-appointment,.
+
+#ASl1
+
+M
+* ( tuutusru
+
+5lPag.e
+
+
+Yotes
+
+in favour cf the
+resolution
+
+Manner of Yoting
+
+Total votes through
+Remate e-voting
+
+and E-voting *t
+
+Yotes
+against the resolution
+
+Abstained/
+Iess voted
+
+Nos.
+
+Yoage
+
+Nos.
+
+Yoage
+
+Nos.
+
+12,67,47,201
+
+99.76s
+
+2,gg,og1
+
+0.235
+
+5,29,072
+
+meetins
+Item 4 ofNotice stands PASSED with the requisite majority.
+
+SPECIAL BUSINESS
+
+Y) Item No. 5 of the Notice (As an Ordinary Resolution):
+Ratification of remuneration payable to the Cost Auditors for the financial year
+ending March 31,2024.
+
+M*nner of Yoting
+
+Total votes through
+Remote e-voting
+
+and E-voting zt
+
+Yotes
+in favour of the
+resolution
+NosYoage
+
+12,70,44J43
+
+Yotes
+against the resolution
+
+99.999
+
+Abstained/
+Iess voted
+
+Nos.
+
+Yoage
+
+Nos.
+
+386
+
+0.s0r
+
+5?9,235
+
+meetins
+Item 5 of Notice stands PASSED with the requisite majority
+
+VI)Item No.6 of the Notice (As a Special Resolution).:
+Re-appointment of Mr. T. P. Ostwal @IN: 0S821268) for a second term *s an
+lndependent Director of the Company
+Yotes
+
+Manner of Yoting
+
+Total votes through
+Remote e-voting
+and E-voting at
+meetins
+
+in favour af the
+resolution
+
+Yotes
+against the resolution
+
+less Yoted
+
+Nos.
+
+Yaage
+
+Nos-
+
+a/oilge
+
+Nos.
+
+12,59187,A20
+
+99.104
+
+11,37,975
+
+0.896
+
+5,29,369
+
+Item 6 ofNotice stands PASSED with the requisite majority.
+
+#*s
+
+w
+
+* ( iauMeA l*
+
+6lPage
+
+Abstained/
+
+
+YII) Item No.7 of the Notice (As a Speeial Resolution):
+Re-appointment of Mr. R. S. Sharma (DIN: 00013208) for a second term
+ndent Director o the
+T
+Votes
+Votes
+Abstained/
+Iess voted
+in favour of the
+Manner of Voting
+against the resolution
+resolution
+Nos.
+
+$/aage
+
+Nos-
+
+Yoage
+
+Nos.
+
+12,53,79,484
+
+98-689
+
+16,65,939
+
+1.311
+
+5,29347
+
+Tot*l votes through
+
+Remote e-voting
+and E-voting at
+meetins
+
+Item 7 of Natice stands PASSED with the requisite rnajonty.
+
+YIry Item No.8 of the Notice (As a Special Resolution):
+
+Appointment of Mr. Bhaskar Sharma (DIN:0287L367) for a lirst term as an
+Independent Director of the Company
+
+M*nner of Voting
+
+Yotes
+in favour of,the
+resolution
+Nos.
+Ynage
+
+Yotes
+against the resolution
+
+Abstained/
+Iess voted
+
+Nos.
+
+Yaage
+
+Nos.
+
+t,468
+
+0.0CI1
+
+5,29,368
+
+Total votes through
+
+Remote e-voting
+and E-voting nt
+
+17,74,.43,528
+
+99.999
+
+meetins
+Item 8 of Notice stands PASSED with the requisite majority.
+A11 the S (Eight) Resolutions rrentioned in the Notice
+
+af 27e AGM dated May 12, 2A23 as
+
+per the details mentioned above stand PASSED under Remote E-voting and E-voting
+conducted during the 27th AGM with the requisite majority and hence deemed to be passed as
+os the date of the AGM.
+
+I hereby confirm that I am maintaining the soft capy of the Registers received fi'om the
+NSDL, the Serviqe Provider in respect of ths votes cast through Remote E-Voting and
+E-voting conducted during the 27e AGM by the Members of the Company. A1l other relevant
+records relating to Remote E-voting and E-voting is under my safe custody and will be
+
+#*s s> n--=ff
+
+M
+
+*l MUMBAI l*
+TlPage
+
+
+

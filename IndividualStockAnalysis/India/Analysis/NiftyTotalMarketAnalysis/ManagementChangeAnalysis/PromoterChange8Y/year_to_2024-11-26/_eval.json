@@ -1,0 +1,4320 @@
+{
+ "run_date": "2024-11-26",
+ "window": [
+  "2023-11-27",
+  "2024-11-26"
+ ],
+ "E1": {
+  "filings": 5293,
+  "by_status": {
+   "read": 4500,
+   "failed": 105,
+   "no-text": 688
+  },
+  "read_pct": 85.0,
+  "by_category": {
+   "Acquisition": {
+    "read": 155
+   },
+   "Allotment of Securities": {
+    "read": 160,
+    "no-text": 1
+   },
+   "Amalgamation/Merger": {
+    "read": 42
+   },
+   "Change in Management": {
+    "read": 364
+   },
+   "Clarification": {
+    "failed": 12
+   },
+   "Disclosure of material issue": {
+    "read": 8
+   },
+   "Disclosure under SEBI Takeover Regulations": {
+    "read": 525,
+    "no-text": 677
+   },
+   "General Updates": {
+    "read": 1
+   },
+   "News Verification": {
+    "failed": 92,
+    "read": 39,
+    "no-text": 1
+   },
+   "Offer for sale": {
+    "no-text": 6,
+    "read": 5
+   },
+   "Open Offer": {
+    "read": 5
+   },
+   "Outcome of Board Meeting": {
+    "read": 351
+   },
+   "Preferential issue": {
+    "read": 6
+   },
+   "Press Release": {
+    "read": 530
+   },
+   "Public Announcement-Open Offer": {
+    "read": 11,
+    "no-text": 1
+   },
+   "Scheme of Arrangement": {
+    "read": 48
+   },
+   "Shareholders meeting": {
+    "read": 381
+   },
+   "Updates": {
+    "read": 1869,
+    "no-text": 2,
+    "failed": 1
+   }
+  },
+  "unread": []
+ },
+ "E2": {
+  "major_moves": 80,
+  "with_verdict": 80,
+  "no_verdict": [],
+  "by_verdict": {
+   "promoter_exit": 11,
+   "stake_change_no_control_change": 41,
+   "dilution_only": 24,
+   "change_of_control": 3,
+   "none": 1
+  },
+  "read_as_none": [
+   "WELCORP"
+  ],
+  "read_as_none_unreviewed": [],
+  "rows": [
+   {
+    "symbol": "UJJIVANSFB",
+    "base": [
+     "2023-09-30",
+     73.66
+    ],
+    "latest": [
+     "2024-09-30",
+     0.0
+    ],
+    "change": -73.66,
+    "crossed": [
+     "below 50%",
+     "below 25%",
+     "to nil"
+    ],
+    "verdict": "promoter_exit",
+    "what": "The exchange shareholding register shows the promoter-and-group holding falling from 73.52% on 31 March 2024 to 0.0% in a shareholding pattern dated 6 May 2024, and staying at 0.0% afterwards. No filing text explains how. No new promoter appears.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDFCFIRSTB",
+    "base": [
+     "2023-10-06",
+     37.51
+    ],
+    "latest": [
+     "2024-10-11",
+     0.0
+    ],
+    "change": -37.51,
+    "crossed": [
+     "below 25%",
+     "to nil"
+    ],
+    "verdict": "promoter_exit",
+    "what": "The exchange shareholding register shows the promoter-and-group holding falling from 37.51% to 35.37% by 30 September 2024 and then to 0.0% on 11 October 2024. No new promoter appears. The filings do not name the promoter or explain the route.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CMSINFO",
+    "base": [
+     "2023-09-30",
+     26.69
+    ],
+    "latest": [
+     "2024-09-30",
+     0.0
+    ],
+    "change": -26.69,
+    "crossed": [
+     "below 25%",
+     "to nil"
+    ],
+    "verdict": "promoter_exit",
+    "what": "The only promoter, Sion Investment Holdings Pte. Ltd, sold its entire 26.69% stake in the open market in late February 2024. Promoter holding fell to 0% and no new promoter arrived, leaving the company without a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WHIRLPOOL",
+    "base": [
+     "2023-09-30",
+     75.0
+    ],
+    "latest": [
+     "2024-09-30",
+     51.0
+    ],
+    "change": -24.0,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Whirlpool Mauritius Limited sold 24% of the capital on the open market in February 2024, cutting the promoter holding from 75% to 51%. It remains the promoter with a majority stake. Mutual funds were among the buyers.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SWSOLAR",
+    "base": [
+     "2023-09-30",
+     67.56
+    ],
+    "latest": [
+     "2024-09-30",
+     45.75
+    ],
+    "change": -21.81,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group's holding fell from 67.56% to 45.75% as promoters sold shares in several blocks. Shapoorji Pallonji and Company and Khurshed Yazdi Daruvala both sold but remain promoters. No new promoter arrived and no promoter left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CAMS",
+    "base": [
+     "2023-09-30",
+     19.87
+    ],
+    "latest": [
+     "2024-09-30",
+     0.0
+    ],
+    "change": -19.87,
+    "crossed": [
+     "to nil"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Great Terrain Investment Ltd, the only promoter, sold its entire 19.87% stake in the open market in December 2023. It then asked to be reclassified as public; the board approved on 9 May 2024 and exchange approval was still awaited in September 2024.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NETWORK18",
+    "base": [
+     "2023-09-30",
+     75.0
+    ],
+    "latest": [
+     "2024-10-25",
+     56.89
+    ],
+    "change": -18.11,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding was 75.0% at every quarter-end to 30 September 2024 and 56.89% in a shareholding pattern dated 25 October 2024. No filing explains it. An off-cycle pattern suggests new shares were issued; this is an inference, not stated.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ROUTE",
+    "base": [
+     "2023-09-30",
+     58.15
+    ],
+    "latest": [
+     "2024-09-30",
+     74.9
+    ],
+    "change": 16.75,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "Proximus Opal, the Belgian Proximus group's vehicle, bought the Gupta founding family's entire 57.71% stake under a July 2023 share purchase agreement and took 24.99% more in the open offer. It took control on 8 May 2024, then sold down to 74.9% for minimum public shareholding.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "STYRENIX",
+    "base": [
+     "2023-09-30",
+     62.73
+    ],
+    "latest": [
+     "2024-09-30",
+     46.24
+    ],
+    "change": -16.49,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Shiva Performance Materials Private Ltd sold 16.49% of the capital in June 2024, cutting the promoter holding from 62.73% to 46.24%. Management said the sale was to retire debt taken to acquire the shares. It remains the promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INOXWIND",
+    "base": [
+     "2023-09-30",
+     64.64
+    ],
+    "latest": [
+     "2024-09-30",
+     48.27
+    ],
+    "change": -16.37,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Inox Wind Energy Limited sold 4.6% of the capital in the open market in June 2024, leaving it with 33.83%. Promoter-group holding fell from 52.87% to 48.27%. The same promoters remain; no new promoter arrived and none left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KFINTECH",
+    "base": [
+     "2023-09-30",
+     49.12
+    ],
+    "latest": [
+     "2024-09-30",
+     33.04
+    ],
+    "change": -16.08,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter General Atlantic Singapore Fund Pte. Ltd. sold 9.98% in December 2023 and 5.84% in June 2024. It still held 32.15% afterwards and remains the promoter. Promoter-group holding fell from 49.12% to 33.04%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDUSTOWER",
+    "base": [
+     "2023-09-30",
+     69.0
+    ],
+    "latest": [
+     "2024-09-30",
+     53.01
+    ],
+    "change": -15.99,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Al-Amin Limited Investment, which the August 2024 call links to Vodafone PLC, sold 17.98% in the open market in June 2024 and kept 3.06%. Promoter holding fell from 69.0% to 52.01%, then stood at 53.01%. Vodafone was still discussed as a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GVT&D",
+    "base": [
+     "2023-09-30",
+     75.0
+    ],
+    "latest": [
+     "2024-09-30",
+     59.38
+    ],
+    "change": -15.62,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter-and-group holding fell from 75.0% at 30 June 2024 to 59.38% at 30 September 2024. No filing explains how. The promoters still hold a majority, so control appears unchanged.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAPPHIRE",
+    "base": [
+     "2023-09-30",
+     41.68
+    ],
+    "latest": [
+     "2024-09-30",
+     26.2
+    ],
+    "change": -15.48,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Promoter Arinjaya (Mauritius) Limited sold its entire 3.75% on the open market in August 2024 and now holds nothing. Promoter-group holding fell from 41.68% to 26.2% over the period. No new promoter arrived; the remaining promoters continue.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SKYGOLD",
+    "base": [
+     "2023-09-30",
+     73.55
+    ],
+    "latest": [
+     "2024-10-17",
+     58.24
+    ],
+    "change": -15.31,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The company allotted 2,332,800 new shares and 176,400 warrants at Rs. 425 on 7 December 2023, mostly to non-promoter investors. The promoter holding fell from 73.55% to 62.08%, and stood at 58.24% by 17 October 2024. The same promoters remain.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MPHASIS",
+    "base": [
+     "2023-09-30",
+     55.57
+    ],
+    "latest": [
+     "2024-09-30",
+     40.32
+    ],
+    "change": -15.25,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter BCP Topco IX Pte. Ltd. and persons acting in concert sold 15.08% of the capital in June 2024. The promoter group holding fell from 55.45% to 40.35%. The same promoter remains, now below a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIGO",
+    "base": [
+     "2023-09-30",
+     63.24
+    ],
+    "latest": [
+     "2024-09-30",
+     49.29
+    ],
+    "change": -13.95,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoters sold blocks during the window: the Gangwal family sold about 11.66% in March and August 2024, and InterGlobe Enterprises sold 2% in June 2024. Promoter holding fell from 63.24% to 49.29%. Both groups remain promoters.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDEA",
+    "base": [
+     "2023-09-30",
+     50.36
+    ],
+    "latest": [
+     "2024-09-30",
+     37.32
+    ],
+    "change": -13.04,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 50.36% to 37.32% as the company issued new shares, including a preferential allotment to vendors Nokia and Ericsson. Promoters themselves subscribed to 4.64% through preferential allotment and sold nothing. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AAVAS",
+    "base": [
+     "2023-09-30",
+     39.11
+    ],
+    "latest": [
+     "2024-09-30",
+     26.47
+    ],
+    "change": -12.64,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "Promoters Kedaara Capital and Partners Group cut their stake from 39.1% to 26.47% by market sales in March 2024. On 10 August 2024 they agreed to sell the remaining 26.47% to CVC Capital Partners' Aquilo House, triggering an open offer. Completion awaits approvals.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ETHOSLTD",
+    "base": [
+     "2023-09-30",
+     63.82
+    ],
+    "latest": [
+     "2024-09-30",
+     51.21
+    ],
+    "change": -12.61,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter-group entities KDDL Limited, Mahen Distribution and Saboo Ventures LLP sold shares in the open market. The promoter holding fell from 63.82% to 51.21%. The same promoters remain and KDDL still controls the company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ABSLAMC",
+    "base": [
+     "2023-09-30",
+     86.48
+    ],
+    "latest": [
+     "2024-09-30",
+     74.95
+    ],
+    "change": -11.53,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The two promoters, Aditya Birla Capital and Sun Life (India) AMC Investments, sold about 11.16% in March 2024 and a further 0.31% in the open market to meet minimum public shareholding. Both remain promoters. Three ABCL nominees with no shares sought reclassification as public.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TIPSMUSIC",
+    "base": [
+     "2023-09-30",
+     75.0
+    ],
+    "latest": [
+     "2024-09-30",
+     64.15
+    ],
+    "change": -10.85,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoters sold about 6% in the December 2023 quarter, taking their holding from 75.0% to 68.92%. It fell again to 63.86% by March 2024. A buyback of 5,95,000 shares then lifted it to about 64.15%. The same promoters remain in control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SWANCORP",
+    "base": [
+     "2023-09-30",
+     64.09
+    ],
+    "latest": [
+     "2024-09-30",
+     53.96
+    ],
+    "change": -10.13,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 64.09% at 31 December 2023 to 53.96% in a shareholding pattern dated 29 February 2024, then stayed flat. No filing explains it. The off-quarter pattern suggests a share issue, but that is an inference.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "COHANCE",
+    "base": [
+     "2023-09-30",
+     60.0
+    ],
+    "latest": [
+     "2024-09-30",
+     50.1
+    ],
+    "change": -9.9,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Advent's Berhyanda had already bought 50.10% and control from the Jasti family on 29 September 2023. In this window the Jasti family's residual holding of about 9.9% left the promoter group by reclassification as public, so the promoter holding fell from 60.0% to 50.1%.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "STLTECH",
+    "base": [
+     "2023-09-30",
+     54.0
+    ],
+    "latest": [
+     "2024-09-30",
+     44.17
+    ],
+    "change": -9.83,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 53.98% on 31 March 2024 to 44.19% in an off-cycle shareholding pattern dated 12 April 2024, then stayed flat. No filing explains it. The pattern suggests a share issue by the company; this is inferred, not stated.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CSBBANK",
+    "base": [
+     "2023-09-30",
+     49.72
+    ],
+    "latest": [
+     "2024-09-30",
+     40.0
+    ],
+    "change": -9.72,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter FIH Mauritius Investments Ltd sold 9.72% of CSB Bank's capital in June 2024, cutting the promoter holding from 49.72% to 40%. It remains the promoter. No new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FIVESTAR",
+    "base": [
+     "2023-09-30",
+     31.3
+    ],
+    "latest": [
+     "2024-09-30",
+     21.59
+    ],
+    "change": -9.71,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Matrix Partners and Peak XV, named institutional promoters only to meet the IPO lock-in, asked on 25 October 2024 to be reclassified as public. Matrix now holds no shares and Peak XV 2.92%. The board approved; shareholder and exchange approvals are pending.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "POLYMED",
+    "base": [
+     "2023-09-30",
+     53.16
+    ],
+    "latest": [
+     "2024-09-30",
+     62.56
+    ],
+    "change": 9.4,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group, Jai Polypan Private Ltd with persons acting in concert, reported acquiring 12.88% by a route recorded only as \"Others\", lifting its holding from 53.15% to 66.03% in June 2024. It then stood at 62.56% from August 2024. The same promoters remain.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GMRP&UI",
+    "base": [
+     "2023-09-30",
+     59.83
+    ],
+    "latest": [
+     "2024-09-30",
+     50.54
+    ],
+    "change": -9.29,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "Promoter-group holding fell from 59.83% to 50.52% on 2024-07-10 while promoters sold nothing. Non-promoters Synergy Industrials, Metals and Power Holdings (8.71%) and Gram Limited (6.85%) acquired shares off-market at the same time, which matches a new share issue. Nobody became or ceased to be a promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBFC",
+    "base": [
+     "2023-09-30",
+     64.05
+    ],
+    "latest": [
+     "2024-09-30",
+     55.05
+    ],
+    "change": -9.0,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "The three Arpwood-side promoters sold their entire combined 5.45% on the open market around 2 May 2024 and then applied to be reclassified as public. The board approved this on 27 July 2024; exchange approval was still pending. SBFC Holdings Pte. Ltd remains the promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "THOMASCOOK",
+    "base": [
+     "2023-09-30",
+     72.34
+    ],
+    "latest": [
+     "2024-09-30",
+     63.83
+    ],
+    "change": -8.51,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Fairbridge Capital (Mauritius) Limited sold 8.5% of the capital, disclosed on 2023-12-04. Promoter-group holding fell from 72.34% to 63.83% and stayed there. The same promoter remains in majority control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "APTUS",
+    "base": [
+     "2023-09-30",
+     62.12
+    ],
+    "latest": [
+     "2024-09-30",
+     53.91
+    ],
+    "change": -8.21,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "In May 2024 two promoter entities sold about 7.0% of the capital. Westbridge Crossover Fund LLC sold 4.97% and kept 29.5%. JIH II, LLC sold its whole 2.03%. Promoter-and-group holding fell from 61.09% to 53.97%, and the remaining promoters still hold a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BANKINDIA",
+    "base": [
+     "2023-09-30",
+     81.41
+    ],
+    "latest": [
+     "2024-09-30",
+     73.38
+    ],
+    "change": -8.03,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 81.41% on 30 September 2023 to 73.38% on 11 December 2023 and stayed there through September 2024. No filing explains the fall; the off-quarter-end shareholding pattern suggests a share issue, but that is an inference.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IRCON",
+    "base": [
+     "2023-09-30",
+     73.18
+    ],
+    "latest": [
+     "2024-09-30",
+     65.17
+    ],
+    "change": -8.01,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The Government of India, through the Ministry of Railways, sold 8% of IRCON's capital in December 2023. Its promoter holding fell from 73.18% to about 65.17%. It remains the sole promoter and majority owner.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ALIVUS",
+    "base": [
+     "2023-09-30",
+     82.85
+    ],
+    "latest": [
+     "2024-09-30",
+     75.0
+    ],
+    "change": -7.85,
+    "crossed": [],
+    "verdict": "change_of_control",
+    "what": "Nirma Limited bought 75% of the company from Glenmark Pharmaceuticals under a share purchase agreement and became the new promoter in March 2024. Glenmark and Glenn Saldanha sold their remaining 7.85% and were reclassified as public on 22 October 2024.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EMIL",
+    "base": [
+     "2023-09-30",
+     72.97
+    ],
+    "latest": [
+     "2024-09-30",
+     65.17
+    ],
+    "change": -7.8,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter-and-group holding fell from 72.97% at 30 June 2024 to 65.17% at 30 September 2024. No filing in the window explains the fall, and no promoter Reg 29 sale was disclosed. The Bajaj family remain the promoters with majority control.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FIEMIND",
+    "base": [
+     "2023-09-30",
+     66.56
+    ],
+    "latest": [
+     "2024-09-30",
+     58.96
+    ],
+    "change": -7.6,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter-group members Rahul Jain and Aanchal Jain sold shares on the open market in June 2024. The promoter-and-group holding fell from 66.56% to 58.96%. The same promoters remain and still control the company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZFCVINDIA",
+    "base": [
+     "2023-09-30",
+     75.0
+    ],
+    "latest": [
+     "2024-09-30",
+     67.49
+    ],
+    "change": -7.51,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter WABCO Asia Private Limited sold 7.51% of the capital in the open market in June 2024. Its holding fell from 75.0% to 67.49%. It remains the promoter and majority owner.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VEDL",
+    "base": [
+     "2023-09-30",
+     63.71
+    ],
+    "latest": [
+     "2024-09-30",
+     56.38
+    ],
+    "change": -7.33,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group's holding fell from 63.71% to 56.38%. Promoter entity Fidsider International sold its whole 4.4% stake by June 2024. A further fall to 56.38% shows at 20 July 2024, with no reason stated. The same promoter group still holds the majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PTCIL",
+    "base": [
+     "2023-09-30",
+     67.03
+    ],
+    "latest": [
+     "2024-09-30",
+     59.8
+    ],
+    "change": -7.23,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Three minor promoter-group relatives, Bina Agarwal, Kiran Arun Prasad and Arun Jawala Prasad, were reclassified as public with exchange approval on 2 August 2024. Sachin Agarwal remains promoter and in control. The promoter holding otherwise fell mainly through share issues. Four other applicants' approval is not stated.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PCJEWELLER",
+    "base": [
+     "2023-09-30",
+     54.53
+    ],
+    "latest": [
+     "2024-11-12",
+     47.39
+    ],
+    "change": -7.14,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding was flat at 54.53% until 30 September 2024, then fell to 50.84% on 30 October 2024 and 47.39% on 12 November 2024. The off-quarter shareholding patterns suggest new shares were issued, but no filing states the cause. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HAPPSTMNDS",
+    "base": [
+     "2023-09-30",
+     51.35
+    ],
+    "latest": [
+     "2024-09-30",
+     44.22
+    ],
+    "change": -7.13,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Ashok Soota sold about 6% of the capital in the open market on 27 June 2024 and held 44.13% afterwards. Promoter-group holding fell from 50.24% to 44.22%. No promoter left and none arrived. The earlier slip from 51.35% to 50.24% is unexplained.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAZARA",
+    "base": [
+     "2023-10-07",
+     17.16
+    ],
+    "latest": [
+     "2024-09-30",
+     10.05
+    ],
+    "change": -7.11,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter entity Mitter Infotech LLP sold 6.38% of Nazara on the open market in May 2024, keeping 7.37%. Promoter-group holding fell from 16.43% to 10.05%. Non-promoter investor Plutus Wealth Management LLP raised its holding to 13.21%. The promoters remain promoters.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHYAMMETL",
+    "base": [
+     "2023-09-30",
+     81.62
+    ],
+    "latest": [
+     "2024-09-30",
+     74.59
+    ],
+    "change": -7.03,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "Promoter-and-group holding fell from 81.62% to 74.59% between 31 December 2023 and 5 January 2024 and stayed there. The filing does not explain the fall. The off-quarter shareholding pattern dated 5 January 2024 suggests a share issue, not a promoter sale; nobody arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GMRAIRPORT",
+    "base": [
+     "2023-09-30",
+     59.07
+    ],
+    "latest": [
+     "2024-09-30",
+     66.07
+    ],
+    "change": 7.0,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter-and-group holding was 59.07% until 30 June 2024, fell to 49.88% on 10 July 2024 and rose to 66.07% on 25 July 2024, where it stayed. No filing explains the moves or names any promoter arriving or leaving.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NLCINDIA",
+    "base": [
+     "2023-09-30",
+     79.2
+    ],
+    "latest": [
+     "2024-09-30",
+     72.2
+    ],
+    "change": -7.0,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The Government of India, through the Ministry of Coal, sold about 7% of NLC India in March 2024, including a small employee offer for sale. Its holding fell from 79.2% to 72.2%. It remains the promoter and controlling owner.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MAHABANK",
+    "base": [
+     "2023-09-30",
+     86.46
+    ],
+    "latest": [
+     "2024-10-05",
+     79.6
+    ],
+    "change": -6.86,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 86.46% on 30 September 2024 to 79.6% on 5 October 2024. Promoters sold no shares in the window, so the fall points to the company issuing new shares. Nobody arrived or left as promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HOMEFIRST",
+    "base": [
+     "2023-09-30",
+     30.19
+    ],
+    "latest": [
+     "2024-09-30",
+     23.38
+    ],
+    "change": -6.81,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The two private-equity promoters, True North Fund V LLP and Aether (Mauritius) Limited, sold 6.54% of the capital on the open market in November 2023. Promoter holding fell from 30.19% to about 23.6%. Both remain promoters and management expects further gradual exits.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HUDCO",
+    "base": [
+     "2023-09-30",
+     81.81
+    ],
+    "latest": [
+     "2024-09-30",
+     75.0
+    ],
+    "change": -6.81,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter-and-group holding fell from 81.81% at 30 September 2023 to 75.17% at 31 December 2023 and 75.0% from 31 March 2024. No filing explains how. The promoter group still holds a three-quarters majority, so control did not change.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TIMKEN",
+    "base": [
+     "2023-09-30",
+     57.7
+    ],
+    "latest": [
+     "2024-09-30",
+     51.05
+    ],
+    "change": -6.65,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Timken Singapore Pte Ltd, the promoter, sold about 5 million equity shares, or 6.65% of the capital, in June 2024. Its holding fell from 57.7% to 51.05%. It remains the promoter and majority owner.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOTHERSON",
+    "base": [
+     "2023-09-30",
+     64.77
+    ],
+    "latest": [
+     "2024-09-30",
+     58.13
+    ],
+    "change": -6.64,
+    "crossed": [],
+    "verdict": "promoter_exit",
+    "what": "Sumitomo Wiring Systems and its subsidiary H.K. Wiring Systems, holding 9.89% together, asked to be reclassified from promoter to public. The board approved on 29 May 2024 and the company applied to the exchanges on 30 August 2024. The Sehgal family remains promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DBREALTY",
+    "base": [
+     "2023-09-30",
+     53.82
+    ],
+    "latest": [
+     "2024-09-30",
+     47.38
+    ],
+    "change": -6.44,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 53.82% to 47.38% while promoters disclosed selling only 0.09%. The company sought approval for a QIP of up to Rs. 2,000 crore in which promoters would not subscribe. Nobody arrived as a promoter and nobody left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CRAFTSMAN",
+    "base": [
+     "2023-09-30",
+     54.99
+    ],
+    "latest": [
+     "2024-09-30",
+     48.7
+    ],
+    "change": -6.29,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "Promoter-and-group holding fell from 54.99% to 48.7% in a shareholding pattern dated 2024-06-21 and stayed there. The filings do not explain the fall; the mid-quarter pattern points to new shares being issued. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ABFRL",
+    "base": [
+     "2023-09-30",
+     55.45
+    ],
+    "latest": [
+     "2024-09-30",
+     49.25
+    ],
+    "change": -6.2,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 55.45% to 49.25% as the share capital expanded, including a 6.48% acquisition by non-promoter Caladium Investment. Birla Group Holdings raised its own holding by 6.41% with the group total almost unchanged. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ZENTEC",
+    "base": [
+     "2023-09-30",
+     57.45
+    ],
+    "latest": [
+     "2024-09-30",
+     51.26
+    ],
+    "change": -6.19,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Three promoters sold 2.38% of the capital in December 2023, taking the promoter group from 57.45% to 55.07%. The holding then fell to 51.26% by 23 August 2024, apparently through a share issue. The same promoters remain and still control the company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KPIGREEN",
+    "base": [
+     "2023-09-30",
+     54.83
+    ],
+    "latest": [
+     "2024-09-30",
+     48.77
+    ],
+    "change": -6.06,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding rose from 54.83% to 56.65% by December 2023, then fell to 53.08% and later to 48.77% by August 2024. Promoters reported no sales, so the falls point to share issues by the company, though no filing states this. Nobody arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "360ONE",
+    "base": [
+     "2023-09-30",
+     20.83
+    ],
+    "latest": [
+     "2024-10-29",
+     14.78
+    ],
+    "change": -6.05,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoters Nirmal Jain, Madhu Jain and Venkataraman Rajamani sold about 2.8% in December 2023 and Kalki Family Private Trust sold 0.14% in April 2024. Promoter-group holding fell from 20.83% to 14.78%. All remain promoters and nobody arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ASKAUTOLTD",
+    "base": [
+     "2023-11-10",
+     85.0
+    ],
+    "latest": [
+     "2024-09-30",
+     78.95
+    ],
+    "change": -6.05,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Kuldip Singh Rathee sold 6.05% of the capital, taking his own holding to 34.18%. Total promoter-and-group holding fell from 85.0% to 78.95%. No promoter left and none arrived, so the same promoters still control the company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WOCKPHARMA",
+    "base": [
+     "2023-09-30",
+     55.14
+    ],
+    "latest": [
+     "2024-11-11",
+     49.09
+    ],
+    "change": -6.05,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 55.14% to 49.09% while Reg 29 disclosures show promoters sold and bought 0.0%. The steps down coincide with off-quarter shareholding patterns on 2024-03-26 and 2024-11-11, which points to new share issues. No filing states the cause.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GLAND",
+    "base": [
+     "2023-09-30",
+     57.86
+    ],
+    "latest": [
+     "2024-09-30",
+     51.83
+    ],
+    "change": -6.03,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Fosun Pharma Industrial Pte. Ltd sold 6.01% of Gland Pharma on the open market in June 2024. Its holding fell from 57.86% to 51.83%. It remains the promoter with a majority stake.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIANB",
+    "base": [
+     "2023-09-30",
+     79.86
+    ],
+    "latest": [
+     "2024-09-30",
+     73.84
+    ],
+    "change": -6.02,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 79.86% at 30 September 2023 to 73.84% in a shareholding pattern dated 16 December 2023, then stayed at 73.84% through September 2024. No filing explains the fall; the mid-quarter pattern suggests a share issue, which is an inference.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HSCL",
+    "base": [
+     "2023-09-30",
+     44.86
+    ],
+    "latest": [
+     "2024-09-30",
+     50.78
+    ],
+    "change": 5.92,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group's holding rose from 44.86% to 50.78%, mainly through conversion of preferentially issued warrants into equity shares in January and February 2024. The same promoters remain in control. Nobody arrived as a promoter and nobody left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "THANGAMAYL",
+    "base": [
+     "2023-09-30",
+     67.16
+    ],
+    "latest": [
+     "2024-09-30",
+     61.27
+    ],
+    "change": -5.89,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter-and-group holding fell from 67.32% at 30 June 2024 to 61.27% at 30 September 2024. No filing explains the fall and Reg 29 disclosures show no promoter sale, so the cause is not stated. The promoters still hold a majority.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AXISCADES",
+    "base": [
+     "2023-09-30",
+     65.74
+    ],
+    "latest": [
+     "2024-09-30",
+     59.86
+    ],
+    "change": -5.88,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 65.74% to 59.86% without any promoter selling. It dropped to 60.51% by 15 January 2024, consistent with a share issue, then drifted lower as ESOP shares were allotted. Jupiter Capital remains the promoter and holding company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KPIL",
+    "base": [
+     "2023-09-30",
+     41.07
+    ],
+    "latest": [
+     "2024-09-30",
+     35.24
+    ],
+    "change": -5.83,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group, Kalpataru Constructions Pvt. Ltd. with persons acting in concert, sold 5.84% of the capital in the open market in June 2024. Its holding fell from 40.59% to 35.24%. It remains the promoter; no new promoter arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KAYNES",
+    "base": [
+     "2023-09-30",
+     63.57
+    ],
+    "latest": [
+     "2024-09-30",
+     57.75
+    ],
+    "change": -5.82,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 63.57% at 30 September 2023 to 57.83% in an off-cycle shareholding pattern dated 21 December 2023, which points to a share issue. It was 57.75% at 30 September 2024. No filing states the cause or names any promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JKTYRE",
+    "base": [
+     "2023-09-30",
+     56.26
+    ],
+    "latest": [
+     "2024-09-30",
+     50.55
+    ],
+    "change": -5.71,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "Promoter-group holding fell from 56.26% to 53.13% in December 2023 and to 50.55% in September 2024. Promoters sold and bought nothing, so the fall points to the company issuing new shares. No filing text explains the issuances. Nobody arrived or left as promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "base": [
+     "2023-09-30",
+     50.01
+    ],
+    "latest": [
+     "2024-09-30",
+     44.33
+    ],
+    "change": -5.68,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "promoter_exit",
+    "what": "Promoter-group members Suraj Innani and his wife Priya Innani, holding 4.80% together, asked to be reclassified as public shareholders. The board and shareholders approved, and the exchange register shows promoter holding falling from 50.01% to 44.39% by 13 April 2024. No shares were sold.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NEOGEN",
+    "base": [
+     "2023-11-01",
+     56.89
+    ],
+    "latest": [
+     "2024-09-30",
+     51.23
+    ],
+    "change": -5.66,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter Haridas Kanani, Chairman and Managing Director, sold about 5.67% of the company in the open market on 28 June 2024 to SBI Mutual Fund and White Oak Group. Promoter holding fell from 56.89% to 51.23%. The promoters retain majority ownership.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SKIPPER",
+    "base": [
+     "2023-09-30",
+     71.89
+    ],
+    "latest": [
+     "2024-09-30",
+     66.48
+    ],
+    "change": -5.41,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The company raised capital through a rights issue that was oversubscribed about 1.77 times. The promoter group, Sajan Kumar Bansal with persons acting in concert, subscribed for less than its share, so its holding fell from 71.89% to about 66.3%. Nobody arrived or left as promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUDARSCHEM",
+    "base": [
+     "2023-09-30",
+     35.82
+    ],
+    "latest": [
+     "2024-09-30",
+     30.55
+    ],
+    "change": -5.27,
+    "crossed": [],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter-family members Ajay Balkrishna Rathi and Nisha Ajay Rathi sold about 5.27% of the capital on the open market in February and June 2024. Promoter holding fell from 35.82% to 30.55%. The Rathi family remains the promoter group and nobody arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JAYNECOIND",
+    "base": [
+     "2023-09-30",
+     49.48
+    ],
+    "latest": [
+     "2024-09-30",
+     54.47
+    ],
+    "change": 4.99,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoters took a transfer of about 4.99% of the capital from the ACRE Trusts under an arrangement shareholders approved on 21 December 2023. Promoter holding rose from 49.48% to 54.47%. The same promoters still control the company.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ICICIGI",
+    "base": [
+     "2023-09-30",
+     48.0
+    ],
+    "latest": [
+     "2024-09-30",
+     51.66
+    ],
+    "change": 3.66,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "Promoter ICICI Bank bought 2.15% of the capital in the open market, taking its holding to 50.06% on 1 March 2024. The promoter holding rose from 48.0% to 51.66% by September 2024. ICICI Bank remains the only promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ADANIENSOL",
+    "base": [
+     "2023-09-30",
+     73.22
+    ],
+    "latest": [
+     "2024-09-30",
+     69.94
+    ],
+    "change": -3.28,
+    "crossed": [],
+    "verdict": "dilution_only",
+    "what": "The Adani promoter group stayed in control throughout. Its holding rose from 73.22% to 74.94% by June 2024 after a promoter entity bought shares on the open market, then fell to 69.59% by 3 August 2024 with no promoter sales disclosed, which points to a share issue.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RATEGAIN",
+    "base": [
+     "2023-11-20",
+     51.28
+    ],
+    "latest": [
+     "2024-09-30",
+     48.22
+    ],
+    "change": -3.06,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter group's holding fell from 51.28% to 48.22%, mostly in the June 2024 quarter. Promoter Ms. Usha Chopra sold 0.37% in the open market; the rest of the fall is not explained. No promoter left and none arrived.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "AUBANK",
+    "base": [
+     "2023-09-30",
+     25.49
+    ],
+    "latest": [
+     "2024-09-30",
+     22.9
+    ],
+    "change": -2.59,
+    "crossed": [
+     "below 25%"
+    ],
+    "verdict": "dilution_only",
+    "what": "AU Small Finance Bank allotted 7,35,25,352 new equity shares to shareholders of Fincare Small Finance Bank on 1 April 2024 under the amalgamation. The promoter group's holding fell from 25.45% to 22.93% through dilution only. No promoter arrived or left.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KNRCON",
+    "base": [
+     "2023-09-30",
+     51.09
+    ],
+    "latest": [
+     "2024-09-30",
+     48.81
+    ],
+    "change": -2.28,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "stake_change_no_control_change",
+    "what": "The promoter-and-group holding fell from 51.09% to 48.81% between the March 2024 and June 2024 quarters. No filing explains the fall, so a promoter stake sale is inferred. The same promoter group remains in place.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BECTORFOOD",
+    "base": [
+     "2023-09-30",
+     51.17
+    ],
+    "latest": [
+     "2024-09-30",
+     49.03
+    ],
+    "change": -2.14,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter-and-group holding fell from 51.18% at 30 June 2024 to 49.03% at 30 September 2024. Promoters reported selling 0.0% and buying 0.0% in the window, so the fall is consistent with the company issuing shares. No filing explains it.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TEXRAIL",
+    "base": [
+     "2023-11-24",
+     50.16
+    ],
+    "latest": [
+     "2024-09-30",
+     48.14
+    ],
+    "change": -2.02,
+    "crossed": [
+     "below 50%"
+    ],
+    "verdict": "dilution_only",
+    "what": "The promoter group's holding fell from 50.16% to 48.14% between December 2023 and 27 March 2024 and then stayed flat. The filings show no promoter sale, only share issuance approvals (a QIP and preferential warrants). The Adventz group led by Saroj Kumar Poddar remains promoter.",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WELCORP",
+    "base": [
+     "2023-09-30",
+     49.96
+    ],
+    "latest": [
+     "2024-09-30",
+     50.01
+    ],
+    "change": 0.05,
+    "crossed": [
+     "above 50%"
+    ],
+    "verdict": "none",
+    "what": "No change in ownership. The promoter group, led by Balkrishan Goenka as trustee of Welspun Group Master Trust, bought 0.17% in the open market in March 2024. Promoter-group holding moved only marginally, from 49.96% to 50.01%, and the same promoters remain.",
+    "reviewed": "Read 2026-12-03 (three years): the promoter holding drifts either side of 50% (49.77%\u201350.01%); the same promoters throughout."
+   }
+  ]
+ },
+ "E3": {
+  "companies_with_open_offer_filing": 8,
+  "read_as_ownership_change": 8,
+  "others": [],
+  "unreviewed": []
+ },
+ "E4": {
+  "companies_with_transcripts": 678,
+  "seats_whose_roster_changed": 46,
+  "reported_by_skill": 0,
+  "not_reported": [
+   {
+    "symbol": "ADANIENSOL",
+    "seat": "CEO",
+    "before": [
+     "bimal dayal",
+     "kapil sharma"
+    ],
+    "after": [
+     "kanda rp patel",
+     "kandarp patel"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ADANIPORTS",
+    "seat": "CEO",
+    "before": [
+     "karan adani",
+     "subrat a tripathy",
+     "subrata tripathy",
+     "sushant kumar mishra"
+    ],
+    "after": [
+     "ashwani gupta",
+     "divij taneja",
+     "pranav choudhary"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "seat": "CEO",
+    "before": [
+     "chandra shekhar ghosh"
+    ],
+    "after": [
+     "ratan kumar kesh"
+    ],
+    "from_call": "Apr 2024",
+    "to_call": "Jul 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "seat": "MD",
+    "before": [
+     "chandra shekhar ghosh"
+    ],
+    "after": [
+     "ratan kumar kesh"
+    ],
+    "from_call": "Apr 2024",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CELLO",
+    "seat": "MD",
+    "before": [
+     "gaurav rathod",
+     "pankaj rathod"
+    ],
+    "after": [
+     "gawav rathod"
+    ],
+    "from_call": "Dec 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CIEINDIA",
+    "seat": "CEO",
+    "before": [
+     "ander arenaza"
+    ],
+    "after": [
+     "ander alvarez"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CONCORDBIO",
+    "seat": "CEO",
+    "before": [
+     "sudhir vaid"
+    ],
+    "after": [
+     "ankur vaid"
+    ],
+    "from_call": "Sep 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CUMMINSIND",
+    "seat": "MD",
+    "before": [
+     "ashwath ram"
+    ],
+    "after": [
+     "shveta arya"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DALBHARAT",
+    "seat": "CEO",
+    "before": [
+     "mahendra singhi"
+    ],
+    "after": [
+     "puneet dalmia"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DCBBANK",
+    "seat": "MD",
+    "before": [
+     "murali m natrajan"
+    ],
+    "after": [
+     "prav een kutty",
+     "praveen kutty"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "DOMS",
+    "seat": "MD",
+    "before": [
+     "santosh rasiklal rav eshia"
+    ],
+    "after": [
+     "santosh raveshia"
+    ],
+    "from_call": "Feb 2024",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EICHERMOT",
+    "seat": "MD",
+    "before": [
+     "siddhartha lal"
+    ],
+    "after": [
+     "vinod aggarwal"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "EXIDEIND",
+    "seat": "MD",
+    "before": [
+     "subir chakraborty"
+    ],
+    "after": [
+     "avik roy",
+     "mandar deo"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the later call lists heads of a subsidiary, a hospital unit, a division or a region alongside the company's own chief executive, who continues."
+   },
+   {
+    "symbol": "GABRIEL",
+    "seat": "MD",
+    "before": [
+     "manoj kolhatkar"
+    ],
+    "after": [
+     "atul jaggi"
+    ],
+    "from_call": "Feb 2024",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GLAND",
+    "seat": "CEO",
+    "before": [
+     "srinivas sadu"
+    ],
+    "after": [
+     "alain kirchmeyer"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "HEROMOTOCO",
+    "seat": "CEO",
+    "before": [
+     "vivek anand"
+    ],
+    "after": [
+     "rahul arora"
+    ],
+    "from_call": "Aug 2024",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ICICIGI",
+    "seat": "CEO",
+    "before": [
+     "bhargav dasgupta"
+    ],
+    "after": [
+     "sanjeev mantri"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "ICICIGI",
+    "seat": "MD",
+    "before": [
+     "bhargav dasgupta"
+    ],
+    "after": [
+     "sanjeev mantri"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IFBIND",
+    "seat": "CEO",
+    "before": [
+     "mn an q nn rrnnv",
+     "mn ra ishankar ray"
+    ],
+    "after": [
+     "rajshankar ray"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Jun 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IFBIND",
+    "seat": "MD",
+    "before": [
+     "mn ra ishankar ray"
+    ],
+    "after": [
+     "p h narayanan",
+     "rajshankar ray"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Aug 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IPCALAB",
+    "seat": "MD",
+    "before": [
+     "a k jain"
+    ],
+    "after": [
+     "jit kumar jain"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IRCTC",
+    "seat": "MD",
+    "before": [
+     "seema kumar"
+    ],
+    "after": [
+     "sanjay kumar jain"
+    ],
+    "from_call": "Sep 2023",
+    "to_call": "Aug 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JYOTICNC",
+    "seat": "MD",
+    "before": [
+     "parakram g jadeja"
+    ],
+    "after": [
+     "parakramsinh jadeja"
+    ],
+    "from_call": "Aug 2024",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KOTAKBANK",
+    "seat": "CEO",
+    "before": [
+     "dipak gupta",
+     "jaideep hansraj"
+    ],
+    "after": [
+     "ashok vaswani"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LTF",
+    "seat": "CEO",
+    "before": [
+     "dinanath dubhashi"
+    ],
+    "after": [
+     "sudipta roy"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LTF",
+    "seat": "MD",
+    "before": [
+     "dinanath dubhashi"
+    ],
+    "after": [
+     "sudipta roy"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MAHABANK",
+    "seat": "MD",
+    "before": [
+     "a s rajeev"
+    ],
+    "after": [
+     "nidhu saxena"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MASTEK",
+    "seat": "CEO",
+    "before": [
+     "hiral chandrana"
+    ],
+    "after": [
+     "umang nahata"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOTILALOFS",
+    "seat": "MD",
+    "before": [
+     "motilal oswal"
+    ],
+    "after": [
+     "agarwal navin agarwal",
+     "navin agarwal",
+     "prateek agrawal"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MSTCLTD",
+    "seat": "MD",
+    "before": [
+     "surinder kumar gupta"
+    ],
+    "after": [
+     "manobendra ghoshal"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Aug 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "seat": "MD",
+    "before": [
+     "radhesh welling"
+    ],
+    "after": [
+     "nitin kulkarni"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PTC",
+    "seat": "MD",
+    "before": [
+     "rajib k mishra"
+    ],
+    "after": [
+     "pankaj goel"
+    ],
+    "from_call": "Jun 2024",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RALLIS",
+    "seat": "CEO",
+    "before": [
+     "sanjiv lal"
+    ],
+    "after": [
+     "gyanendra shukla"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RALLIS",
+    "seat": "MD",
+    "before": [
+     "sanjiv lal"
+    ],
+    "after": [
+     "gyanendra shukla"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBIN",
+    "seat": "MD",
+    "before": [
+     "ashwini kumar tewari"
+    ],
+    "after": [
+     "rana ashutosh kumar singh"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: one of several Managing Directors under the Chairman."
+   },
+   {
+    "symbol": "SJVN",
+    "seat": "MD",
+    "before": [
+     "n l sharma sir"
+    ],
+    "after": [
+     "sushil sharma sir"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Aug 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "STAR",
+    "seat": "CEO",
+    "before": [
+     "neeraj sharma"
+    ],
+    "after": [
+     "badree komandur"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SUPRIYA",
+    "seat": "MD",
+    "before": [
+     "satish wagh"
+    ],
+    "after": [
+     "saloni wagh"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the earlier call's roster put the CEO / MD in the CFO seat; the CFO named in the later call is the CFO in the filings throughout."
+   },
+   {
+    "symbol": "TECHM",
+    "seat": "MD",
+    "before": [
+     "c p gurnani"
+    ],
+    "after": [
+     "mohit joshi"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TMB",
+    "seat": "CEO",
+    "before": [
+     "s krishnan"
+    ],
+    "after": [
+     "s alee s nair"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TMB",
+    "seat": "MD",
+    "before": [
+     "s krishnan"
+    ],
+    "after": [
+     "s alee s nair"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "UJJIVANSFB",
+    "seat": "CEO",
+    "before": [
+     "ittira davis"
+    ],
+    "after": [
+     "sanjeev nautiyal"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "UJJIVANSFB",
+    "seat": "MD",
+    "before": [
+     "ittira davis"
+    ],
+    "after": [
+     "sanjeev nautiyal"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "VIYASH",
+    "seat": "CEO",
+    "before": [
+     "raja ram"
+    ],
+    "after": [
+     "hari babu"
+    ],
+    "from_call": "Oct 2024",
+    "to_call": "Nov 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WELCORP",
+    "seat": "CEO",
+    "before": [
+     "vipul mathur"
+    ],
+    "after": [
+     "ashish prasad"
+    ],
+    "from_call": "Nov 2023",
+    "to_call": "Aug 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WIPRO",
+    "seat": "CEO",
+    "before": [
+     "thierry delaporte"
+    ],
+    "after": [
+     "srini pallia"
+    ],
+    "from_call": "Oct 2023",
+    "to_call": "Oct 2024",
+    "skill": "not a candidate",
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "ADANIENSOL",
+   "ADANIPORTS",
+   "BANDHANBNK",
+   "BANDHANBNK",
+   "CELLO",
+   "CIEINDIA",
+   "CONCORDBIO",
+   "CUMMINSIND",
+   "DALBHARAT",
+   "DCBBANK",
+   "DOMS",
+   "EICHERMOT",
+   "GABRIEL",
+   "GLAND",
+   "HEROMOTOCO",
+   "ICICIGI",
+   "ICICIGI",
+   "IFBIND",
+   "IFBIND",
+   "IPCALAB",
+   "IRCTC",
+   "JYOTICNC",
+   "KOTAKBANK",
+   "LTF",
+   "LTF",
+   "MAHABANK",
+   "MASTEK",
+   "MOTILALOFS",
+   "MSTCLTD",
+   "NAVINFLUOR",
+   "PTC",
+   "RALLIS",
+   "RALLIS",
+   "SJVN",
+   "STAR",
+   "TECHM",
+   "TMB",
+   "TMB",
+   "UJJIVANSFB",
+   "UJJIVANSFB",
+   "VIYASH",
+   "WELCORP",
+   "WIPRO"
+  ]
+ },
+ "E5": {
+  "company_seats_named_in_headlines": 26,
+  "reported_by_skill": 0,
+  "not_reported": [
+   {
+    "symbol": "BANDHANBNK",
+    "group": "CEO/MD",
+    "headline": "Bandhan Bank Limited has informed the Exchange about RBI approval for appointment of MD&CEO",
+    "date": "2024-10-10",
+    "attachment": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_10102024191140_SE_Disclosure_RBI_Approval_for_Appointment_of_MD_CEO_sd.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CASTROLIND",
+    "group": "CEO/MD",
+    "headline": "Castrol India Limited has informed the Exchange regarding a press release dated October 30, 2024, titled \"Castrol India appoints Kedar Lele as Managing Director.\".",
+    "date": "2024-10-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CASTROLIND_30102024100317_PressRelease.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CCAVENUE",
+    "group": "CEO/MD",
+    "headline": "Infibeam Avenues Limited has informed the Exchange regarding a press release dated January 17, 2024, titled \"Infibeam Avenues Ltd Appoints Mr. Rajesh Kumar SA as CEO of Phronetic.AI\".",
+    "date": "2024-01-17",
+    "attachment": "https://nsearchives.nseindia.in/corporate/INFIBEAM_17012024115649_IALPressRelease17012024.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CDSL",
+    "group": "CEO/MD",
+    "headline": "CDSL has informed the Exchange regarding receipt of SEBI Approval for the appointment of Shri Nehal Vora as MD & CEO of the Company.",
+    "date": "2024-08-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CDSL_29082024182914_NSEIntimationSEBIapproval.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CHOLAFIN",
+    "group": "CEO/MD",
+    "headline": "Cholamandalam Investment and Finance Company Limited has informed the Exchange regarding a press release dated July 26, 2024, titled \"Cholamandalam Investment and Finance Company Limited appoints Mr. ",
+    "date": "2024-07-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CHOLAFIN_26072024172249_Outcome_26Jul2024_Appointment_of_MD.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "COROMANDEL",
+    "group": "CEO/MD",
+    "headline": "Coromandel International Limited has informed the Exchange regarding a press release dated August 07, 2024, titled \"Press Release - Coromandel International elevates Mr S Sankarasubramanian as MD & CE",
+    "date": "2024-08-07",
+    "attachment": "https://nsearchives.nseindia.in/corporate/COROMANDEL_07082024172333_CIL_PressRelease_MD_SD.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "CUMMINSIND",
+    "group": "CEO/MD",
+    "headline": "Cummins India Limited has informed the Exchange regarding a press release dated August 13, 2024, titled \"Cummins India Limited announces the appointment of Shveta Arya as the Managing Director, effect",
+    "date": "2024-08-13",
+    "attachment": "https://nsearchives.nseindia.in/corporate/CUMMINSIND_13082024113837_SignedPressReleaseMD13August2024.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "FINPIPE",
+    "group": "CEO/MD",
+    "headline": "Finolex Industries Limited has informed the Exchange regarding a press release on the appointment of Mr. Saurabh Dhanorkar as Managing Director of the Company.",
+    "date": "2024-11-20",
+    "attachment": "https://nsearchives.nseindia.in/corporate/FINPIPE_20112024125034_Cover_Letter_and_Press_Release_s.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GILLETTE",
+    "group": "CEO/MD",
+    "headline": "Further to our letter dated March 18,2024, with respect to change in the Managing Director of the Company, a copy of letter of Resignation from Mr. L. V. Vaidyanathan is enclosed.",
+    "date": "2024-05-06",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GILLETTE_06052024193922_GILChangeMDresignatonletter.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GLAND",
+    "group": "CEO/MD",
+    "headline": "Gland Pharma Limited has informed the Exchange regarding a press release dated Jun 07, 2024, titled \"Srinivas Sadu appointed as Executive Chairman and CEO of Gland Pharma Limited\".",
+    "date": "2024-06-07",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GLAND_07062024182540_Final_Press_Release.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "GREAVESCOT",
+    "group": "CEO/MD",
+    "headline": "Greaves Cotton Limited has informed the Exchange regarding a press release dated April 05, 2024, titled \"Greaves Electric Mobility appoints K. Vijaya Kumar as Executive Director and CEO\".",
+    "date": "2024-04-05",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GREAVESCOT_05042024160550_GREAVESCOT_GEMPL.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "IIFLCAPS",
+    "group": "CEO/MD",
+    "headline": "IIFL Securities Limited has informed the Exchange regarding a press release dated May 10, 2024, titled \"Press Release on Appointment of Managing Director\".",
+    "date": "2024-05-10",
+    "attachment": "https://nsearchives.nseindia.in/corporate/IIFLSEC_10052024201549_PressRelease.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIANB",
+    "group": "CEO/MD",
+    "headline": "The Exchange has sought clarification from Indian Bank with respect to recent news item captioned Indian Bank shares surge over 12% on appointment of Binod Kumar as MD and CEO. The response from the C",
+    "date": "2024-11-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/INDIANB_26112024100945_SE_New_Clarification.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "JIOFIN",
+    "group": "CEO/MD",
+    "headline": "Intimation of receipt of approval of Ministry of Corporate Affairs for appointment of Shri Hitesh Kumar Sethia as Managing Director and Chief Executive Officer",
+    "date": "2024-04-29",
+    "attachment": "https://nsearchives.nseindia.in/corporate/JIOFIN_29042024222629_MDapproval.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "KPIGREEN",
+    "group": "CEO/MD",
+    "headline": "KPI Green Energy Limited has informed the Exchange regarding 'Appointment of Group Chief Executive Officer (Group CEO)'.",
+    "date": "2024-11-11",
+    "attachment": "https://nsearchives.nseindia.in/corporate/KPIGREEN_11112024113204_21_KPI_Appt_of_Group_CEO_11112024_Signed.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "LALPATHLAB",
+    "group": "CEO/MD",
+    "headline": "Dr. Lal Path Labs Ltd. has informed the Exchange regarding 'Update on Resignation of Mr. Bharath U, Chief Executive Officer (KMP)'.",
+    "date": "2024-04-26",
+    "attachment": "https://nsearchives.nseindia.in/corporate/LALPATHLAB_26042024165904_intimationBU.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MAHABANK",
+    "group": "CEO/MD",
+    "headline": "Bank of Maharashtra has informed the Exchange regarding 'Additional disclosure w.r.t. appointment of Shri Nidhu Saxena as MD & CEO'.",
+    "date": "2024-04-15",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MAHABANK_15042024173125_LettertoSE_AdditionalDisclosure.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOIL",
+    "group": "CEO/MD",
+    "headline": "MOIL Limited has informed the Exchange regarding 'Cessation of additional charge of the Post of CMD, MECON Limited assigned to Shri Ajit Kumar Saxena, CMD MOIL Limited '.",
+    "date": "2024-04-19",
+    "attachment": "https://nsearchives.nseindia.in/corporate/MOIL_19042024222818_Letter_19042024.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "group": "CEO/MD",
+    "headline": "Navin Fluorine International Limited has informed the Exchange regarding 'Appointment of Mr. Nitin G. Kulkarni as Additional Director, Managing Director and Key Managerial Personnel of the Company '.",
+    "date": "2024-06-03",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NAVINFLUOR_03062024141509_signedNFILIntimationJune032024.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "PAYTM",
+    "group": "CEO/MD",
+    "headline": "One 97 Communications Limited has informed the Exchange regarding 'Intimation of resignation of Mr. Surinder Chawla, Managing Director and CEO of Paytm Payments Bank Limited'.",
+    "date": "2024-04-09",
+    "attachment": "https://nsearchives.nseindia.in/corporate/PAYTM_09042024170424_SEDisclosureonresignationofSurinderChawla.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RALLIS",
+    "group": "CEO/MD",
+    "headline": "Rallis India Limited has informed the Exchange regarding a press release dated March 01, 2024, titled \"Appointment of Dr. Gyanendra Shukla as the Managing Director & Chief Executive Officer w.e.f. Apr",
+    "date": "2024-03-01",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RALLIS_01032024162526_PressRelease.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "RCF",
+    "group": "CEO/MD",
+    "headline": "Rashtriya Chemicals and Fertilizers Limited has informed the Exchange regarding 'In pursuance to order no 1/2023-HR PSU (e-3S772) dated September 17, 2024 , received from Ministry of Chemicals and Fer",
+    "date": "2024-09-30",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RCF_30092024182014_Re_Appointment_CMD.pdf",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the Director (Finance) & CFO continues in the seat; a formal re-appointment."
+   },
+   {
+    "symbol": "RHIM",
+    "group": "CEO/MD",
+    "headline": "RHI MAGNESITA INDIA LTD has informed the Exchange regarding a press release dated August 14, 2024, titled \"RHIM India achieves highest quarterly EBITDA margin of 18% since acquisitionsParmod Sagar, ap",
+    "date": "2024-08-14",
+    "attachment": "https://nsearchives.nseindia.in/corporate/RHIM_14082024220412_PR.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "group": "CEO/MD",
+    "headline": "Shilpa Medicare Limited has informed the Exchange regarding 'Appointment of CEO in Shilpa Pharma Lifesciences Limited '.",
+    "date": "2024-03-28",
+    "attachment": "https://nsearchives.nseindia.in/corporate/SHILPAMED_28032024132158_SEintimationCEO.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "TMB",
+    "group": "CEO/MD",
+    "headline": "Tamilnad Mercantile Bank Limited has informed the Exchange regarding further communication received from Reserve Bank of India on the appointment of MD&CEO of the Bank.",
+    "date": "2024-04-12",
+    "attachment": "https://nsearchives.nseindia.in/corporate/TMB_12042024215915_6.pdf",
+    "skill": "not a candidate",
+    "reviewed": ""
+   },
+   {
+    "symbol": "WIPRO",
+    "group": "CEO/MD",
+    "headline": "Wipro Limited has informed the Exchange regarding a press release dated April 06, 2024, titled \"Wipro Appoints Srinivas Pallia as CEO & Managing Director\".",
+    "date": "2024-04-06",
+    "attachment": "https://nsearchives.nseindia.in/corporate/WIPRO_06042024192736_PR_.pdf",
+    "skill": "not a candidate",
+    "reviewed": "Read 2026-11-26: the seat is of a division, business or region (Pantaloons, Birla Opus Paints, Defence, a domain, a market unit, North America), not the company's chief executive."
+   }
+  ],
+  "unreviewed": [
+   "BANDHANBNK",
+   "CASTROLIND",
+   "CCAVENUE",
+   "CDSL",
+   "CHOLAFIN",
+   "COROMANDEL",
+   "CUMMINSIND",
+   "FINPIPE",
+   "GILLETTE",
+   "GLAND",
+   "GREAVESCOT",
+   "IIFLCAPS",
+   "INDIANB",
+   "JIOFIN",
+   "KPIGREEN",
+   "LALPATHLAB",
+   "MAHABANK",
+   "MOIL",
+   "NAVINFLUOR",
+   "PAYTM",
+   "RALLIS",
+   "RHIM",
+   "SHILPAMED",
+   "TMB"
+  ]
+ },
+ "E6": {
+  "management_filings_without_text": 116,
+  "companies": 66,
+  "with_a_seat_in_the_headline": 1,
+  "rows": [
+   {
+    "date": "2023-11-29",
+    "symbol": "RRKABEL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from R R Kabel Limited with respect to recent news item captioned RR Kabel slips 2% on reports of tax searches across offices. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2023-11-29",
+    "symbol": "THOMASCOOK",
+    "category": "Offer for sale",
+    "headline": "Fairbridge Capital (Mauritius) Limited has informed the Exchange about an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 32,000,000 Equity shares of face value of INR 1/- each of Thomas Cook (India) Limited. Date and time of the opening of the offer for Non-Retail Investors: November 30, 2023 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: November 30, 2023 at 3:30 p.m.; Date and time of the opening of the offer for Retail Investors: December 01, 2023 at 9:15 a.m.; Date and time of the closing of the offer for Retail Investors: December 01, 2023 at 3:30 p.m. The Sale shall continue to take place on a separate window of the Stock Exchanges commencing at 9:15 a.m. and shall close at 3:30 p.m. (Indian Standard Time) on the same date. The Floor Price for the Offer shall be INR 125/- (Rupees One Hundred and Twenty Five Only)",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/THOMASCOOK_29112023164235_TCILOFSNotice.pdf"
+   },
+   {
+    "date": "2023-11-30",
+    "symbol": "THOMASCOOK",
+    "category": "Offer for sale",
+    "headline": "Fairbridge Capital (Mauritius) Limited has informed the Exchange about its intention to exercise over-subscription option for 8,000,000 equity shares",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/THOMASCOOK_30112023162131_TCILOFSOversubscriptionNotice.pdf"
+   },
+   {
+    "date": "2023-12-04",
+    "symbol": "NLCINDIA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from NLC India Limited with respect to recent news item captioned NLC India signs pact with TNSDC, NTTF. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2023-12-05",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Adani stocks zoom up to 17% after report says US agency finds Hindenburg's allegations 'irrelevant'. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2023-12-06",
+    "symbol": "ABFRL",
+    "category": "News Verification",
+    "headline": "News about Aditya Birla Fashion and Retail Limited. The media had reports that Aditya Birla Fashion forms JV with Christian Louboutin for India market. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Aditya Birla Fashion and Retail Limited has vide its letter inter-alia stated, NA",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2023-12-07",
+    "symbol": "IRCON",
+    "category": "Offer for sale",
+    "headline": "The President of India, acting through and represented by Ministry of Railways, Government of India, has informed the Exchange about its intention to exercise over-subscription option for 3,76,20,629 equity shares",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/IRCON_07122023172111_IRCONOFOVs.pdf"
+   },
+   {
+    "date": "2023-12-18",
+    "symbol": "JSWENERGY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from JSW Energy Limited with respect to recent news item captioned JSW Group shares fall up to 4% amid rape allegations against Chairman Sajjan Jindal. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2023-12-20",
+    "symbol": "AETHER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Aether Industries Limited with respect to recent news item captioned Aether Industries signs partnership deal with Tesla. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-01",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Elon's Starlink Tie-Up Talks In Market Pumps Vodafone Idea To The Skies In India. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-05",
+    "symbol": "JIOFIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jio Financial Services Limited with respect to recent news item captioned Jio Financial, BlackRock file papers with SEBI for MF business. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-08",
+    "symbol": "DRREDDY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited with respect to recent news item captioned Dr Reddy's recalls 8,000 bottles of generic drug in US over packaging error. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-10",
+    "symbol": "MARUTI",
+    "category": "Clarification",
+    "headline": "MARUTI: The Exchange has sought clarification from Maruti Suzuki India Limited with respect to announcement dated 26-Dec-2023, regarding Appointment of Mr. Kazunari Yamaguchi as Non- Executive Director of the company w.e.f. January 02, 2024. On basis of above the Company is required to clarify following: 1.\ufffd\ufffdAffirmation that the person appointed as Director is not debarred from holding the office by virtue of any SEBI Order or any other authority. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-17",
+    "symbol": "DRREDDY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited with respect to recent news item captioned Dr Reddy s Laboratories eyes mega brand in UK - The Financial Express. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-17",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo faces challenges on multiple fronts as Civil Aviation Ministry issues show cause notice - Business Today. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-24",
+    "symbol": "RELIGARE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Burmans get CCI approval to buy stake in Religare. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-29",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani Enterprises, Adani Ports, other group stocks rally up to 6%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-29",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Adani Enterprises, Adani Ports, other group stocks rally up to 6%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-29",
+    "symbol": "MASTEK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Mastek Limited with respect to recent news item captioned Mastek eyes PE capital of $400 mn, offers joint control with promoters. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-29",
+    "symbol": "RELIANCE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Reliance Industries Limited with respect to recent news item captioned Disney s India unit valuation halves in Ambani merger talks. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-01-31",
+    "symbol": "AWL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Wilmar Limited with respect to recent news item captioned Adani group puts Wilmar stake sale on the backburner. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-01",
+    "symbol": "INDIACEM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from The India Cements Limited with respect to recent news item captioned Search operation by ED is going on at India Cements Chennai branch. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-02",
+    "symbol": "HUDCO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Housing & Urban Development Corporation Limited with respect to recent news item captioned Status Change: Hudco may soon become infrastructure finance company. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-05",
+    "symbol": "HUDCO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Housing & Urban Development Corporation Limited with respect to recent news item captioned Status Change: Hudco may soon become infrastructure finance company. The response from the Company is attached.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/HUDCO_05022024182618_replynse.pdf"
+   },
+   {
+    "date": "2024-02-05",
+    "symbol": "JIOFIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Jio Financial Services Limited with respect to recent news item captioned Mukesh Ambani to acquire Paytm wallet? Jio Financial shares up 13% after report. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-05",
+    "symbol": "PAYTM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned Mukesh Ambani to acquire Paytm wallet? Jio Financial shares up 13% after report. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-06",
+    "symbol": "ANGELONE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Angel One Limited with respect to recent news item captioned Angel one Limited app faces technical difficulty. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-07",
+    "symbol": "YESBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Yes Bank, LeRemitt in pact to enable smooth cross-border transactions for MSMEs. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-08",
+    "symbol": "YESBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned SBI likely to sell shares in Yes Bank via block deal. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-09",
+    "symbol": "ADANIPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned Adani Power wins bid for Lanco Amarkantak at &#8377;4,101 crore. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-09",
+    "symbol": "BBOX",
+    "category": "Allotment of Securities",
+    "headline": "Black Box Limited has informed the Exchange regarding allotment of 120980 securities pursuant to ESOP/ESPS at its meeting held on February 08, 2024",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/BBOX_09022024010202_ESOPSELetter.pdf"
+   },
+   {
+    "date": "2024-02-09",
+    "symbol": "PAYTM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned Paytm Payments Bank independent director quit after RBI crackdown. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-12",
+    "symbol": "JSWENERGY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from JSW Energy Limited with respect to recent news item captioned JSW Group to invest Rs 40000 crore in Odisha for EV and battery plant. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-12",
+    "symbol": "PAYTM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned Paytm close to winning approval for investment in payments gateway arm. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-14",
+    "symbol": "PAYTM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from One 97 Communications Limited with respect to recent news item captioned ED registers case against Paytm under Fema violations. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-23",
+    "symbol": "GRASIM",
+    "category": "Clarification",
+    "headline": "GRASIM:The Exchange has sought clarification from Grasim Industries Limited with respect to announcement dated 22-Jan-2024, regarding disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015. On basis of above the Company is required to clarify following:\ufffd\ufffd1. Disclosure of communication received from any regulatory, statutory, enforcement or judicial authority as per Regulation 30(13) of SEBI (LODR) Regulations 2015. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-23",
+    "symbol": "MANYAVAR",
+    "category": "Clarification",
+    "headline": "MANYAVAR:The Exchange has sought clarification from Vedant Fashions Limited with respect to announcement dated 20-Jan-2024, regarding Receipt Of Orders U/S 250 Of Income Tax Act, 1961 From The Office Of The Commissioner Of Income Tax, Appeal, Kolkata. On basis of above the Company is required to clarify following:1. Disclosure of communication received from any regulatory, statutory, enforcement or judicial authority as per Regulation 30(13) of SEBI (LODR) Regulations 2015. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-02-26",
+    "symbol": "RELIANCE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Reliance Industries Limited with respect to recent news item captioned Disney and Reliance said to have signed binding merger pact. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-01",
+    "symbol": "SBFC",
+    "category": "Clarification",
+    "headline": "SBFC:The Exchange has sought clarification from SBFC Finance Limited with respect to announcement dated 22-Feb-2024, regarding appointment of Mr. Ravi Venkatraman as an Independent Director (Additional) on the Board of the Company. On basis of above the Company is required to clarify following:\ufffd\ufffd1. Affirmation that the Director being\ufffd\ufffdappointed is not debarred from holding the office of director by virtue of any SEBI order or any other such authorityThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-06",
+    "symbol": "NLCINDIA",
+    "category": "Offer for sale",
+    "headline": "The President of India, acting through and represented by Ministry of Coal, Government of India has informed the Exchange about an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 69,331,830 Equity shares of face value of INR 10/- each of NLC India Limited. Date and time of the opening of the offer for Non-Retail Investors: March 07, 2024 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: March 07, 2024 at 3:30 p.m.; Date and time of the opening of the offer for Retail Investors: March 11, 2024 at 9:15 a.m.; Date and time of the closing of the offer for Retail Investors: March 11, 2024 at 3:30 p.m. The Sale shall continue to take place on a separate window of the Stock Exchanges commencing at 9:15 a.m. and shall close at 3:30 p.m. (Indian Standard Time) on the same date. The Floor Price for the Offer shall be INR 212/- (Two hundred and twelve only)",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NLCINDIA_06032024183234_OFSNoticeNLCindia.pdf"
+   },
+   {
+    "date": "2024-03-06",
+    "symbol": "REDTAPE",
+    "category": "Updates",
+    "headline": "Redtape Limited has informed the Exchange regarding 'Intimation of incorporation of step-down subsidiary company'.",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/REDTAPE_06032024163857_Intimation.pdf"
+   },
+   {
+    "date": "2024-03-07",
+    "symbol": "NLCINDIA",
+    "category": "Offer for sale",
+    "headline": "The President of India, acting through and represented by Ministry of Coal, Government of India has informed the Exchange about its intention to exercise over-subscription option for 27,732,732 equity shares",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/NLCINDIA_07032024164534_NoticetoStockExchangesGreenshoeNLC.pdf"
+   },
+   {
+    "date": "2024-03-12",
+    "symbol": "SWSOLAR",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Sterling and Wilson Renewable Energy Limited with respect to recent news item captioned Shapoorji Pallonji may sell stake in Sterling and Wilson Renewable Energy to manage debt. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-13",
+    "symbol": "ABCAPITAL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Aditya Birla Capital Limited with respect to recent news item captioned Aditya Birla Capital, Sun Life AMC to sell 5% stake in Aditya Birla Sun Life AMC. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-13",
+    "symbol": "ABSLAMC",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Aditya Birla Sun Life Amc Limited with respect to recent news item captioned Aditya Birla Capital, Sun Life AMC to sell 5% stake in Aditya Birla Sun Life AMC. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-14",
+    "symbol": "DBL",
+    "category": "Clarification",
+    "headline": "DBL:The Exchange has sought clarification from Dilip Buildcon Limited with respect to announcement dated 12-Feb-2024, regarding\ufffd\ufffdsale of its 26% investment in 08 special project vehicles. On basis of above the Company is required to clarify following:\ufffd\ufffd(a) the amount and percentage of the turnover or revenue or income and net worth contributed by such unit or division or undertaking or subsidiary or associate company of the listed entity during the last financial year; b) date on which the agreement for sale has been entered into; c) the expected date of completion of sale/disposal; d) consideration received from such sale/disposal; e) brief details of buyers and whether any of the buyers belong to the promoter/ promoter group/group companies. If yes, details thereof; f) whether the transaction would fall within related party transactions? If yes, whether the same is done at arm's length; g) whether the sale, lease or disposal of the undertaking is outside Scheme of Arrangement? If yes, details of the same including compliance with regulation 37A of LODR Regulations. h) additionally, in case of a slump sale, indicative disclosures provided for amalgamation/merger, shall be disclosed by the listed entity with respect to such slump sale.\ufffd\ufffdThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-14",
+    "symbol": "YESBANK",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Yes Bank gains on reports of lender seeking new promoter, $9 billion valuation. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-18",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned All Adani stocks in red on report of US government widening probe. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-18",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned All Adani stocks in red on report of US government widening probe. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-18",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned All Adani stocks in red on report of US government widening probe. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-18",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned All Adani stocks in red on report of US government widening probe. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-18",
+    "symbol": "ADANIPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned All Adani stocks in red on report of US government widening probe.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-19",
+    "symbol": "PATANJALI",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Patanjali Foods Limited with respect to recent news item captioned Patanjali advertising case: SC asks Ramdev to appear in person, stock down 3.5%. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-27",
+    "symbol": "ICICIBANK",
+    "category": "Clarification",
+    "headline": "\ufffd\ufffdThere are reports in the media that\ufffd\ufffdretail shareholders of ICICI Securities Limited were\ufffd\ufffdbeing contacted by the\ufffd\ufffdemployees of ICICI Bank in connection\ufffd\ufffdwith the delisting of ICICI Securities.\ufffd\ufffdIn order to verify the accuracy or otherwise of the information reported in the media, the Exchange has written to both the companies to provide a clarification on the same.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-03-27",
+    "symbol": "ROUTE",
+    "category": "Updates",
+    "headline": "Morgan Stanley has submitted the disclosure of the number of equity shares tendered in connection with the open offer to the public shareholders of Route Mobile Limited",
+    "read_status": "no-text:pdf",
+    "attachment": "https://nsearchives.nseindia.in/corporate/ROUTE_27032024213837_Route.pdf"
+   },
+   {
+    "date": "2024-04-23",
+    "symbol": "INDIANB",
+    "category": "Clarification",
+    "headline": "INDIANB:The Exchange has sought clarification from Indian Bank with respect to announcement dated 10-Mar-2024, regarding appointment of Shri Brajesh Kumar Singh as Executive Director of the Bank w.e.f. March 10, 2024.\". On basis of above the Company is required to clarify following:\ufffd\ufffd1. Affirmation that the Director being&#65474;&#65440;appointed is not debarred from holding the office of director by virtue of any SEBI order or any other such authority. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-04-23",
+    "symbol": "NCC",
+    "category": "Clarification",
+    "headline": "NCC:The Exchange has sought clarification from NCC Limited with respect to announcement dated 14-Mar-2024, regarding \" NCC Limited has informed the Exchange regarding 'Disclosure under Regulation 30(4) of SEBI (LODR) Regulations'.\". On basis of above the Company is required to clarify following: 1. Whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at \"arms length\"\ufffd\ufffd The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-04-26",
+    "symbol": "ORIENTCEM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Orient Cement Limited with respect to recent news item captioned Orient Cement rallies 11% on news of Aditya Birla Group nearing promoter stake deal. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-04-29",
+    "symbol": "ETHOSLTD",
+    "category": "Clarification",
+    "headline": "ETHOSLTD:The Exchange has sought clarification from Ethos Limited with respect to announcement dated 02-Apr-2024, regarding\ufffd\ufffdthe receipt of Order under Section 147 of the Income Tax Act, 1961. On basis of above the Company is required to clarify following: 1.\ufffd\ufffddate of receipt of direction or order, including any ad-interim or interim orders, or any other communication from the authority; 2.\ufffd\ufffdimpact on financial, operation or other activities of the listed entity, quantifiable in monetary terms to the extent possible.\ufffd\ufffdThe response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-04-29",
+    "symbol": "VIYASH",
+    "category": "Clarification",
+    "headline": "SEQUENT: The Exchange has sought clarification from Sequent Scientific Limited with respect to announcement dated 10-Apr-2024, regarding\ufffd\ufffdproviding guarantee and pledging of equity shares of its Indian Subsidiaries. On basis of above the Company is required to clarify following:\ufffd\ufffda) name of party for which such guarantees or indemnity or surety was given; b) whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at arm's length; c) brief details of such guarantee or indemnity or becoming a surety viz. brief details of agreement entered (if any) including significant terms and conditions, including amount of guarantee; d) impact of such guarantees or indemnity or surety on listed entity. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-06",
+    "symbol": "ADANIPORTS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Ports and Special Economic Zone Limited with respect to recent news item captioned Adani Ports Special Economic Zone eyes Bataan for expansion into Philippines. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-14",
+    "symbol": "INDIGO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from InterGlobe Aviation Limited with respect to recent news item captioned IndiGo in talks for 100 smaller planes as part of plan to widen regional network. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-15",
+    "symbol": "MANKIND",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Mankind Pharma Limited with respect to recent news item captioned Mankind Pharma in fray to acquire Advent's stake in Bharat Serums. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-22",
+    "symbol": "DIXON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dixon Technologies (India) Limited with respect to recent news item captioned Google Pixel phones might soon be made in India as company reportedly partners with Dixon Technologies - Business Today. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-23",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Ericsson India in talks with Vodafone Idea for a 5G deal: India MD. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-24",
+    "symbol": "GODREJPROP",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Godrej Properties Limited with respect to recent news item captioned Defence Ministry points gun at Godrej's housing project with revenue potential of Rs 7,000 crore in Mumbai. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-05-30",
+    "symbol": "VEDL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vedanta Limited with respect to recent news item captioned Vedanta considering Rs. 10,000 crore share sale as early as June. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-06-14",
+    "symbol": "DIXON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dixon Technologies (India) Limited with respect to recent news item captioned Dixon Technologies to invest Rs 1,500-1,800 cr in India over next three years. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-06-20",
+    "symbol": "RELIGARE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Sebi orders Religare Enterprises to apply for open offer before July 12. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-06-21",
+    "symbol": "RELIGARE",
+    "category": "Clarification",
+    "headline": "RELIGARE:The Exchange has sought clarification from Religare Enterprises Limited with respect to an announcement submitted to the Exchange dated Jun 20, 2024, regarding receipt of the Interim Order cum Show Cause Notice dated June 19, 2024 issued by SEBI on June 20, 2024. On basis of above you are required to clarify following as per sub-para 20 of Para A of Part A of Schedule III of SEBI Listing Regulations, 2015 - 1. Nature and details of the action(s) taken, initiated or order(s) passed, 2. Details of the violation(s)/contravention(s) committed or alleged to be committed, 3. Impact on financial, operation or other activities of the listed entity, quantifiable in monetary terms to the extent possible. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-06-26",
+    "symbol": "DRREDDY",
+    "category": "Clarification",
+    "headline": "DRREDDY: The Exchange has sought clarification from Dr. Reddy's Laboratories Limited with respect to announcement dated 07-Jun-2024, regarding \" Dr. Reddy's Laboratories Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015'.\". On basis of above the Company is required to provide the parameters As per PARA-A Sub Para-20, of the SEBI circular dated July 13, 2023. The response of the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-06-27",
+    "symbol": "WHIRLPOOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Whirlpool of India Limited with respect to recent news item captioned Bosch weighs offer for appliance maker Whirlpool, say sources. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-06-28",
+    "symbol": "INDIACEM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from The India Cements Limited with respect to recent news item captioned India Cements in talks with BofA, Nomura to raise Rs 500 crore. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-07-03",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned TN govt orders vigilance probe into alleged coal scam by Adani group. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-07-10",
+    "symbol": "ALIVUS",
+    "category": "Offer for sale",
+    "headline": "Glcnmark Pharmaceuticals Limited and Mr. Glenn Mario Saldanha has informed the Exchange about an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 9,617,371 Equity shares of face value of INR 2/- each of Glenmark Life Sciences Limited. Date and time of the opening of the offer for Non-Retail Investors: July 11, 2024 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: July 11, 2024 at 3:30 p.m.; Date and time of the opening of the offer for Retail Investors: July 12, 2024 at 9:15 a.m.; Date and time of the closing of the offer for Retail Investors: July 12, 2024 at 3:30 p.m. The Sale shall continue to take place on a separate window of the Stock Exchanges commencing at 9:15 a.m. and shall close at 3:30 p.m. (Indian Standard Time) on the same date. The Floor Price for the Offer shall be INR 810/- (Rupees Eight Hundred and Ten Only)",
+    "read_status": "no-text:zip",
+    "attachment": "https://nsearchives.nseindia.in/corporate/GLS_10072024174638_GLSOFS_10072024174555.zip"
+   },
+   {
+    "date": "2024-07-29",
+    "symbol": "DBREALTY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Valor Estate Limited with respect to recent news item captioned L&T Realty, Valor Estate ink pact for 20,000-cr joint development in Mumbai s BKC project. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-01",
+    "symbol": "CEMPRO",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from ITD Cementation India Limited with respect to recent news item captioned KEC International likely Frontrunner to Acquire Promoter Stake in ITD Cementation. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-05",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani succession plan: The four heirs to Adani's $213 billion empire. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-13",
+    "symbol": "TORNTPHARM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Torrent Pharmaceuticals Limited with respect to recent news item captioned Torrent Pharma is said to seek raising $3 billion for KKR s stake in JB Chemicals. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-19",
+    "symbol": "AAVAS",
+    "category": "Public Announcement-Open Offer",
+    "headline": "JM Financial Limited has Submitted to the Exchange a copy of detailed public statement in relation to the open offer to the public shareholders of the Company.",
+    "read_status": "no-text:zip",
+    "attachment": "https://nsearchives.nseindia.in/corporate/AAVAS_19082024121457_AAVAS_19082024121207.zip"
+   },
+   {
+    "date": "2024-08-21",
+    "symbol": "REFEX",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Refex Industries Limited with respect to recent news item captioned Refex subsidiary acquires controlling stake in biogas firm. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-21",
+    "symbol": "RPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Reliance Power Limited with respect to recent news item captioned Reliance Power shares surge 21% in 4 days. Here s why. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-22",
+    "symbol": "CHOLAFIN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Cholamandalam Investment and Finance Company Limited with respect to recent news item captioned Cholamandalam to raise Rs 1,000 cr by selling largest private perp bond. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-27",
+    "symbol": "RELIGARE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Religare CFO Nitin Aggarwal said to have resigned, company yet to notify stock exchanges. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-08-29",
+    "symbol": "RELIGARE",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Sebi issues notice to Religare Ents Rashmi Saluja. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-02",
+    "symbol": "AWL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Wilmar Limited with respect to recent news item captioned Adani Wilmar is out shopping for three food companies with a billion-dollar wallet. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-04",
+    "symbol": "SONACOMS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Sona Blw Precision Forgings Limited with respect to recent news item captioned Sona BLW in talks to acquire rail engineering biz of Escorts Kubota. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-05",
+    "symbol": "MOTHERSON",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Samvardhana Motherson International Limited with respect to recent news item captioned Auto parts maker Motherson to launch $715 mn share sale to tap stock mkt. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-09",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani ties up with Israel company for Rs 84k crore chip plant. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-16",
+    "symbol": "NETWEB",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Netweb Technologies India Limited with respect to recent news item captioned Beetel Teletech, Netweb Collaborate To Distribute High-Performance Computing Solutions. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-16",
+    "symbol": "RPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Reliance Power Limited with respect to recent news item captioned Reliance Power bags 500 MW battery energy storage contract. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-18",
+    "symbol": "ASTERDM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Aster DM Healthcare Limited with respect to recent news item captioned Blackstone s Care Hospitals in advanced talks for merger with Aster DM Healthcarere. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-19",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea shares tank 10% after SC rejects AGR plea; Airtel pares gains. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-19",
+    "symbol": "INDUSTOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Indus Towers Limited with respect to recent news item captioned Indus Towers shares fall 13% after SC rejects re-computation in AGR case.. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-09-21",
+    "symbol": "INDIAGLYCO",
+    "category": "Updates",
+    "headline": "India Glycols Limited has informed the Exchange regarding 'Appointment of Ernst & Young LLP as Financial and Tax Consultant'.",
+    "read_status": "failed:http404",
+    "attachment": "https://nsearchives.nseindia.in/corporate/INDIAGLYCO_21092024112658_EY.pdf"
+   },
+   {
+    "date": "2024-10-07",
+    "symbol": "AMBUJACEM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ambuja Cements Limited with respect to recent news item captioned Ambuja Cements stock gains 1%, HeidelbergCement India jumps 13% as Adani eyes Rs 10,000-crore buyout. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-10-07",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "News about Vodafone Idea Limited. The media had reports that Vodafone Idea stock tanks 9% amid buzz over DoT's notice for non-submission of bank guarantees. The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Vodafone Idea Limited has vide its letter inter-alia stated,",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-10-08",
+    "symbol": "BHARTIARTL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Bharti Airtel Limited with respect to recent news item captioned Bharti Airtel may buy another 'loss-making' Tata Group company, after 7 yrs. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-10-14",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani Energy signs pact to operate electricity transmission lines in Kenya. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-10-17",
+    "symbol": "GODREJPROP",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Godrej Properties Limited with respect to recent news item captioned Court orders Godrej Projects to refund Rs 4 crore to homebuyers for not building road, amenities 7 years after booking. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-18",
+    "symbol": "DRREDDY",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited with respect to recent news item captioned Dr Reddys, FDC recall products in US for manufacturing issues. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Adani Group stocks in focus: Here is what the US SEC said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Adani Group stocks in focus: Here is what the US SEC said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani Group stocks in focus: Here is what the US SEC said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "ADANIPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned Adani Group stocks in focus: Here is what the US SEC said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "AMBUJACEM",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Ambuja Cements Limited with respect to recent news item captioned Adani Group stocks in focus: Here is what the US SEC said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "AWL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Wilmar Limited with respect to recent news item captioned Adani Group stocks in focus: Here is what the US SEC said. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-21",
+    "symbol": "VIPIND",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from VIP Industries Limited with respect to recent news item captioned VIP Ind up 7% on reports Advent Int'l may acquire controlling stake. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-22",
+    "symbol": "ADANIENSOL",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Energy Solutions Limited with respect to recent news item captioned Kenya drops over $2.5 billion of Adani deals after US indictment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-22",
+    "symbol": "ADANIENT",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Enterprises Limited with respect to recent news item captioned Kenya drops over $2.5 billion of Adani deals after US indictment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-22",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Kenya drops over $2.5 billion of Adani deals after US indictment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-22",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned S&P Global revises its outlook on three Adani entities to 'negative'. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-22",
+    "symbol": "ADANIPOWER",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Power Limited with respect to recent news item captioned Kenya drops over $2.5 billion of Adani deals after US indictment. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-25",
+    "symbol": "ADANIGREEN",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Adani Green Energy Limited with respect to recent news item captioned Adani Green Energy shares dive 11% as TotalEnergies halts fresh 'financial contribution'. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-25",
+    "symbol": "EDELWEISS",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Edelweiss Financial Services Limited with respect to recent news item captioned Edelweiss shares rise 3% amid buzz of firm hiring Nomura for mutual fund unit stake sale. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   },
+   {
+    "date": "2024-11-26",
+    "symbol": "IDEA",
+    "category": "News Verification",
+    "headline": "The Exchange has sought clarification from Vodafone Idea Limited with respect to recent news item captioned Vodafone Idea-to MTNL - why-are-telecom-stocks-skyrocketing-. The response from the Company is awaited.",
+    "read_status": "failed:ValueError",
+    "attachment": "-"
+   }
+  ]
+ },
+ "E7": {
+  "labelled": 48,
+  "mechanical": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 11,
+   "tn": 37,
+   "recall": 0.0,
+   "precision": null
+  },
+  "final_list": {
+   "changes_labelled": 4,
+   "found": 0,
+   "missed": 4,
+   "recall": 0.0
+  },
+  "wrong": [
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "mechanical miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106493886",
+    "symbol": "DMART",
+    "kind": "final miss",
+    "note": "MD & CEO term ends; CEO designate appointed"
+   },
+   {
+    "ann_id": "106845279",
+    "symbol": "GMMPFAUDLR",
+    "kind": "mechanical miss",
+    "note": "Group CFO resigned"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "mechanical miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106481535",
+    "symbol": "GNFC",
+    "kind": "final miss",
+    "note": "new MD nominated by the state government"
+   },
+   {
+    "ann_id": "106556628",
+    "symbol": "GREAVESCOT",
+    "kind": "mechanical miss",
+    "note": "CFO resigned; new Group CFO"
+   },
+   {
+    "ann_id": "106688626",
+    "symbol": "HINDPETRO",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) appointed CFO"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "mechanical miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106837545",
+    "symbol": "IREDA",
+    "kind": "final miss",
+    "note": "new CMD assumed charge"
+   },
+   {
+    "ann_id": "106748308",
+    "symbol": "POWERGRID",
+    "kind": "mechanical miss",
+    "note": "Director (Finance) assumed charge"
+   },
+   {
+    "ann_id": "106723783",
+    "symbol": "SAFARI",
+    "kind": "mechanical miss",
+    "note": "new CFO appointed (redesignation)"
+   },
+   {
+    "ann_id": "106528926",
+    "symbol": "TATACOMM",
+    "kind": "mechanical miss",
+    "note": "CFO appointed"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "mechanical miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106798987",
+    "symbol": "TRIDENT",
+    "kind": "final miss",
+    "note": "Group CEO resigned"
+   },
+   {
+    "ann_id": "106579463",
+    "symbol": "ZAGGLE",
+    "kind": "mechanical miss",
+    "note": "CFO resigned, interim CFO appointed"
+   }
+  ]
+ },
+ "E8": {
+  "seat_changes": 0,
+  "seat_verified": 0,
+  "ownership": 27,
+  "ownership_verified": 26,
+  "verified_pct": 96.3,
+  "unverified": [
+   {
+    "symbol": "UJJIVANSFB",
+    "seat": "ownership",
+    "checks": {
+     "names_in_record": false,
+     "quote_in_documents": null,
+     "final_holdings_in_record": true
+    },
+    "quote": ""
+   }
+  ],
+  "buyers_profiled": 9,
+  "buyers_quote_verified": 9,
+  "judge_failures": []
+ },
+ "E9": {
+  "timelines": 27,
+  "read": 24,
+  "with_steps": 24,
+  "agree_with_register": 21,
+  "differ": [],
+  "rows": [
+   {
+    "symbol": "AAVAS",
+    "read": true,
+    "legs": 6,
+    "steps": 14,
+    "shown": 8,
+    "exchange_rows": 5,
+    "documents_say": 26.47,
+    "register_says": 26.47,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ALIVUS",
+    "read": true,
+    "legs": 4,
+    "steps": 21,
+    "shown": 13,
+    "exchange_rows": 2,
+    "documents_say": 75.00073,
+    "register_says": 75.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANGELONE",
+    "read": true,
+    "legs": 1,
+    "steps": 13,
+    "shown": 9,
+    "exchange_rows": 3,
+    "documents_say": 35.61,
+    "register_says": 35.61,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CAMS",
+    "read": true,
+    "legs": 2,
+    "steps": 7,
+    "shown": 4,
+    "exchange_rows": 3,
+    "documents_say": 0.0,
+    "register_says": 0.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CCAVENUE",
+    "read": true,
+    "legs": 1,
+    "steps": 6,
+    "shown": 4,
+    "exchange_rows": 2,
+    "documents_say": 27.43,
+    "register_says": 27.43,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEMPRO",
+    "read": true,
+    "legs": 3,
+    "steps": 4,
+    "shown": 1,
+    "exchange_rows": 1,
+    "documents_say": 46.64,
+    "register_says": 46.64,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CMSINFO",
+    "read": true,
+    "legs": 1,
+    "steps": 6,
+    "shown": 1,
+    "exchange_rows": 3,
+    "documents_say": 0.0,
+    "register_says": 0.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "COFORGE",
+    "read": true,
+    "legs": 3,
+    "steps": 11,
+    "shown": 9,
+    "exchange_rows": 1,
+    "documents_say": 0.0,
+    "register_says": 0.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "COHANCE",
+    "read": true,
+    "legs": 4,
+    "steps": 25,
+    "shown": 12,
+    "exchange_rows": 2,
+    "documents_say": 50.1,
+    "register_says": 50.1,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CUPID",
+    "read": true,
+    "legs": 3,
+    "steps": 17,
+    "shown": 8,
+    "exchange_rows": 7,
+    "documents_say": null,
+    "register_says": 45.61,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "DIACABS",
+    "read": true,
+    "legs": 4,
+    "steps": 11,
+    "shown": 5,
+    "exchange_rows": 5,
+    "documents_say": 90.58,
+    "register_says": 90.58,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "FIVESTAR",
+    "read": true,
+    "legs": 2,
+    "steps": 11,
+    "shown": 4,
+    "exchange_rows": 8,
+    "documents_say": 21.59,
+    "register_says": 21.59,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GMMPFAUDLR",
+    "read": true,
+    "legs": 2,
+    "steps": 6,
+    "shown": 5,
+    "exchange_rows": 3,
+    "documents_say": 25.18,
+    "register_says": 25.18,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HDFCLIFE",
+    "read": true,
+    "legs": 3,
+    "steps": 8,
+    "shown": 5,
+    "exchange_rows": 1,
+    "documents_say": null,
+    "register_says": 50.34,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDFCFIRSTB",
+    "read": false,
+    "legs": 0,
+    "steps": 0,
+    "shown": 0,
+    "exchange_rows": 5,
+    "documents_say": null,
+    "register_says": 0.0,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIACEM",
+    "read": true,
+    "legs": 6,
+    "steps": 20,
+    "shown": 8,
+    "exchange_rows": 4,
+    "documents_say": 28.42,
+    "register_says": 28.42,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "KIMS",
+    "read": true,
+    "legs": 4,
+    "steps": 9,
+    "shown": 5,
+    "exchange_rows": 1,
+    "documents_say": 38.82,
+    "register_says": 38.82,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOTHERSON",
+    "read": true,
+    "legs": 3,
+    "steps": 9,
+    "shown": 3,
+    "exchange_rows": 3,
+    "documents_say": 58.13,
+    "register_says": 58.13,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ORIENTCEM",
+    "read": true,
+    "legs": 4,
+    "steps": 19,
+    "shown": 7,
+    "exchange_rows": 1,
+    "documents_say": null,
+    "register_says": 37.9,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PTCIL",
+    "read": true,
+    "legs": 5,
+    "steps": 16,
+    "shown": 7,
+    "exchange_rows": 6,
+    "documents_say": 59.8,
+    "register_says": 59.8,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "read": true,
+    "legs": 2,
+    "steps": 10,
+    "shown": 8,
+    "exchange_rows": 3,
+    "documents_say": 0.0,
+    "register_says": 0.0,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ROUTE",
+    "read": true,
+    "legs": 4,
+    "steps": 33,
+    "shown": 10,
+    "exchange_rows": 16,
+    "documents_say": 74.9,
+    "register_says": 74.9,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SANOFICONR",
+    "read": true,
+    "legs": 4,
+    "steps": 22,
+    "shown": 9,
+    "exchange_rows": 4,
+    "documents_say": 60.4,
+    "register_says": 60.4,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAPPHIRE",
+    "read": false,
+    "legs": 0,
+    "steps": 0,
+    "shown": 0,
+    "exchange_rows": 9,
+    "documents_say": null,
+    "register_says": 26.2,
+    "gap": null,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBFC",
+    "read": true,
+    "legs": 4,
+    "steps": 9,
+    "shown": 6,
+    "exchange_rows": 9,
+    "documents_say": 55.05,
+    "register_says": 55.05,
+    "gap": 0.0,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "read": true,
+    "legs": 1,
+    "steps": 13,
+    "shown": 7,
+    "exchange_rows": 4,
+    "documents_say": 44.39,
+    "register_says": 44.33,
+    "gap": 0.06,
+    "reviewed": ""
+   },
+   {
+    "symbol": "UJJIVANSFB",
+    "read": false,
+    "legs": 0,
+    "steps": 0,
+    "shown": 0,
+    "exchange_rows": 4,
+    "documents_say": null,
+    "register_says": 0.0,
+    "gap": null,
+    "reviewed": ""
+   }
+  ]
+ },
+ "E10": {
+  "price_files_to": "2026-12-01",
+  "sessions": 5,
+  "reported_companies": 27,
+  "reported_trading": 27,
+  "reported_not_trading": [],
+  "listing_unknown": 0,
+  "left_out": [],
+  "delisting_language": [],
+  "unreviewed": []
+ },
+ "E11": {
+  "changes": 27,
+  "both_sides_stated": 25,
+  "not_stated": [
+   "PTCIL",
+   "SANOFICONR"
+  ],
+  "figure_not_in_record": [
+   "COHANCE"
+  ],
+  "route_stated": 27,
+  "no_route": [],
+  "agree_with_register": 9,
+  "differ_from_register": [
+   "CUPID",
+   "ROUTE"
+  ],
+  "open_offer_mismatch": [
+   "COHANCE",
+   "RELIGARE"
+  ],
+  "rows": [
+   {
+    "symbol": "AAVAS",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": 26.47,
+    "staying": "n/a",
+    "new_promoter_group": 26.47,
+    "register": 26.47,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ALIVUS",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 75.0,
+    "staying": "n/a",
+    "new_promoter_group": 75.0,
+    "register": 75.0,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ANGELONE",
+    "status": "in progress",
+    "outgoing": 6.61,
+    "incoming": "n/a",
+    "staying": 29.0,
+    "new_promoter_group": 29.0,
+    "register": 35.61,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CAMS",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CCAVENUE",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 27.43,
+    "new_promoter_group": 27.43,
+    "register": 27.43,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CEMPRO",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": 46.64,
+    "staying": "n/a",
+    "new_promoter_group": 46.64,
+    "register": 46.64,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CMSINFO",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Market sale / OFS",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "COFORGE",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "COHANCE",
+    "status": "completed",
+    "outgoing": 9.9,
+    "incoming": "n/a",
+    "staying": 50.1,
+    "new_promoter_group": 50.1,
+    "register": 50.1,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": false,
+    "routes": "Reclassification + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "CUPID",
+    "status": "completed",
+    "outgoing": 3.0,
+    "incoming": 41.85,
+    "staying": "n/a",
+    "new_promoter_group": 41.85,
+    "register": 45.61,
+    "register_date": "2024-09-30",
+    "gap": 3.76,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "DIACABS",
+    "status": "completed",
+    "outgoing": 0.58,
+    "incoming": "n/a",
+    "staying": 90.0,
+    "new_promoter_group": 90.0,
+    "register": 90.58,
+    "register_date": "2024-09-30",
+    "gap": 0.58,
+    "in_record": true,
+    "routes": "Insolvency resolution + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "FIVESTAR",
+    "status": "in progress",
+    "outgoing": 2.92,
+    "incoming": "n/a",
+    "staying": 18.67,
+    "new_promoter_group": 18.67,
+    "register": 21.59,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "GMMPFAUDLR",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 25.18,
+    "new_promoter_group": 25.18,
+    "register": 25.18,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Other + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "HDFCLIFE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 50.34,
+    "new_promoter_group": 50.34,
+    "register": 50.34,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "IDFCFIRSTB",
+    "status": "completed",
+    "outgoing": "n/a",
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2024-10-11",
+    "gap": null,
+    "in_record": null,
+    "routes": "Other",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "INDIACEM",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": 55.49,
+    "staying": "n/a",
+    "new_promoter_group": 55.49,
+    "register": 28.42,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Block / bulk deal + Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "KIMS",
+    "status": "in progress",
+    "outgoing": 4.71,
+    "incoming": "n/a",
+    "staying": 34.11,
+    "new_promoter_group": 34.11,
+    "register": 38.82,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "MOTHERSON",
+    "status": "in progress",
+    "outgoing": 9.89,
+    "incoming": "n/a",
+    "staying": null,
+    "new_promoter_group": null,
+    "register": 58.13,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ORIENTCEM",
+    "status": "in progress",
+    "outgoing": 0.0,
+    "incoming": 46.8,
+    "staying": "n/a",
+    "new_promoter_group": 46.8,
+    "register": 37.9,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Share purchase (buyout) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "PTCIL",
+    "status": "completed",
+    "outgoing": null,
+    "incoming": "n/a",
+    "staying": 59.8,
+    "new_promoter_group": 59.8,
+    "register": 59.8,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": null,
+    "routes": "Gift / inheritance + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "RELIGARE",
+    "status": "in progress",
+    "outgoing": "n/a",
+    "incoming": 53.94,
+    "staying": "n/a",
+    "new_promoter_group": 53.94,
+    "register": 0.0,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Block / bulk deal + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "ROUTE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": 82.7,
+    "staying": "n/a",
+    "new_promoter_group": 82.7,
+    "register": 74.9,
+    "register_date": "2024-09-30",
+    "gap": 7.8,
+    "in_record": true,
+    "routes": "Open offer + Share purchase (buyout)",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SANOFICONR",
+    "status": "in progress",
+    "outgoing": null,
+    "incoming": 60.4,
+    "staying": "n/a",
+    "new_promoter_group": 60.4,
+    "register": 60.4,
+    "register_date": "2024-10-10",
+    "gap": null,
+    "in_record": true,
+    "routes": "Parent acquired (indirect) + Open offer",
+    "says_open_offer": true,
+    "open_offer_filing": true,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SAPPHIRE",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 26.2,
+    "new_promoter_group": 26.2,
+    "register": 26.2,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Market sale / OFS",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SBFC",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": 55.05,
+    "new_promoter_group": 55.05,
+    "register": 55.05,
+    "register_date": "2024-09-30",
+    "gap": 0.0,
+    "in_record": true,
+    "routes": "Market sale / OFS + Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "SHILPAMED",
+    "status": "completed",
+    "outgoing": 4.8,
+    "incoming": "n/a",
+    "staying": 44.39,
+    "new_promoter_group": 44.39,
+    "register": 44.33,
+    "register_date": "2024-09-30",
+    "gap": 0.06,
+    "in_record": true,
+    "routes": "Reclassification",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   },
+   {
+    "symbol": "UJJIVANSFB",
+    "status": "completed",
+    "outgoing": 0.0,
+    "incoming": "n/a",
+    "staying": "n/a",
+    "new_promoter_group": null,
+    "register": 0.0,
+    "register_date": "2024-09-30",
+    "gap": null,
+    "in_record": true,
+    "routes": "Other",
+    "says_open_offer": false,
+    "open_offer_filing": false,
+    "reviewed": ""
+   }
+  ],
+  "unreviewed": [
+   "COHANCE",
+   "CUPID",
+   "PTCIL",
+   "RELIGARE",
+   "ROUTE",
+   "SANOFICONR"
+  ]
+ },
+ "E12": {
+  "timeline_rows": 441,
+  "priced": 432,
+  "future_dates": 0,
+  "no_price": 9,
+  "compared": 1,
+  "agree": 1,
+  "differ": [],
+  "second_source": "_all_daily_long.csv",
+  "actions": 10,
+  "actions_borne_out": 10,
+  "actions_not_borne_out": [],
+  "returns": {
+   "changes": 27,
+   "with_both_prices": 27,
+   "with_cagr": 27
+  },
+  "unreviewed": []
+ },
+ "hard_failures": []
+}

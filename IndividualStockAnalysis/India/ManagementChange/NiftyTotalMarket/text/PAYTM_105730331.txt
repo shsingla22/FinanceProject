@@ -1,0 +1,1761 @@
+January 19, 2024
+BSE Limited
+Department of Corporate Services,
+Phiroze Jeejeebhoy Towers,
+Dalal Street, Fort,
+Mumbai – 400 001
+
+National Stock Exchange of India Limited
+The Listing Department,
+Exchange Plaza,
+Bandra Kurla Complex,
+Mumbai – 400 051
+
+Scrip Code: 543396
+
+Symbol: PAYTM
+
+Sub.:
+
+Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 - Earnings Release
+
+Dear Sir / Ma’am,
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+read with NSE Circular No. NSE/CML/2023/20 dated March 15, 2023, and BSE Circular No. 20230315-41
+dated March 15, 2023, please find enclosed copy of Earnings Release for the quarter and nine months
+ended December 31, 2023.
+The Earnings Release will also be hosted on the Company's website viz. https://ir.paytm.com/financialresults.
+Kindly take the same on record.
+Thanking you
+Yours Sincerely,
+For One 97 Communications Limited
+Digitally signed by
+
+SUNIL KUMAR SUNIL KUMAR BANSAL
+Date: 2024.01.19
+BANSAL
+16:41:14 +05'30'
+
+Sunil Kumar Bansal
+Company Secretary & Compliance Officer
+Encl.: As above
+
+One 97 Communications Limited
+
+Corporate Office - One Skymark, Tower-D, Plot No. H-10B, Sector-98, Noida-201304
+
+compliance.officer@paytm.com
+
+T: +91120 4770770 F: +91120 4770771 CIN: L72200DL2000PLC108985
+
+www.paytm.com
+
+Registered Office - 136, First Floor, Devika Tower, Nehru Place, New Delhi-110019
+
+
+Payment Services
+
+Marketing Services
+
+Deals
+& GV
+
+Ticketing
+
+Financial Services
+
+Loan
+Distribution
+
+Insurance
+Distribution
+
+Earnings Release
+Quarter ending Dec 2023
+19 January 2024
+
+Equity
+Broking
+
+
+Earnings Release | Q3 FY 2024
+
+Revenue up 38% YoY to ₹2,850 Cr; EBITDA before
+ESOP of ₹219 Cr, margin improved to 8%
+Key Financial Highlights:
+§ Paytm reported revenue of ₹2,850 Cr, 38% YoY growth
+§ Contribution profit up 45% YoY to ₹1,520 Cr (margin of 53%, up 2 percentage point YoY)
+§ EBITDA before ESOP up ₹188 Cr YoY to ₹219 Cr (margin of 8%, up 6 percentage point YoY)
+§ Profit after tax (PAT) improved by ₹170 Cr YoY to (₹222 Cr)
+Payment Business:
+§ Revenue from Payment services up 45% YoY to ₹1,730 Cr, partly boosted by timing of festive season
+§ Net payment margin is up 63% YoY to ₹748 Cr; GMV up 47% YoY to ₹5.1 Lakh Cr
+§ Payment processing margin (without UPI incentive in this quarter) is in the 7-9bps range
+§ Merchant paying subscription for devices has reached 1.06 Cr as of December 2023, an increase of
+49 Lakh YoY
+Financial Services Business:
+§ Revenue from financial services and others up 36% YoY to ₹607 Cr; take rate has improved QoQ
+§ Loan distribution was up 56% YoY to ₹15,535 Cr
+§ Expanding financial services through high ticket loans, insurance distribution and equity broking
+For Q3 FY 2024, Paytm reported 38% YoY revenue growth, due to accelerated GMV growth, higher device
+addition, and growth of financial services business. This was partly boosted by the timing of festive seasons
+(online sales for the festive season were in Q3, whereas in the previous financial year it was largely in Q2).
+Net payment margin has gone up 63% YoY to ₹748 Cr due to increase in payment processing margin and
+increase in merchant subscription revenues. Payment Processing Margin is in the 7-9bps range (no UPI
+incentives booked during the quarter).
+Financial services take rate has improved QoQ due to higher proportion of merchant loans and personal
+loans distribution (Postpaid loans reduced QoQ as communicated in the December 6, 2023 update) and
+increasing revenue from insurance distribution business. Average ticket size of merchant Loan and personal
+will continue to increase further as proportion of high ticket loans continue to increase.
+Contribution profit increased 45% YoY to ₹1,520 Cr, due to growth in net payment margin and financial
+services business. On a QoQ basis, the contribution profits grew by 7%, but margin declined by 3
+percentage points due to seasonal factors, such as higher promotions during festive season, higher
+proportion of events business and slightly lower payment processing margins (in bps), typically experienced
+during festive season. On back of growth and operating leverage, Q3 FY 2024 EBITDA before ESOP
+increased by ₹188 Cr YoY to ₹219 Cr and PAT increased by ₹170 Cr YoY to (₹222 Cr)
+Strong revenue growth momentum
+
+Continuous improvement in Profitability
+₹2,850Cr
+
+38% YoY
+
+₹2,062 Cr
+
+₹2,152 Cr
+
+₹2,342 Cr
+
+₹153 Cr
+₹84 Cr
+₹31 Cr
+2%
+
+Dec-22
+
+Mar-23 *
+
+Jun-23
+Sep-23
+Total Revenue
+
+₹219 Cr
+
+₹188 Cr
+
+₹2,519 Cr
+
+Dec-23
+
+Dec-22
+
+₹52 Cr
+
+8%
+6%
+
+4%
+
+2%
+Mar-23 *
+
+Jun-23
+
+EBITDA before ESOP Cost
+
+Sep-23
+
+Dec-23
+
+Margin (%)
+
+* For like-for-like comparisons, Mar-23 revenue and EBITDA in the above chart excludes ₹182 Cr UPI incentives received in that quarter
+
+2
+
+
+Earnings Release | Q3 FY 2024
+
+Operational KPIs – Quarterly trends
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+YoY %
+
+Average MTU (Cr)
+
+8.5
+
+9.0
+
+9.2
+
+9.5
+
+10.0
+
+18%
+
+Gross Merchandise Value (₹ Lakh Cr)
+
+3.5
+
+3.6
+
+4.0
+
+4.5
+
+5.1
+
+47%
+
+Merchant Subscriptions (Lakh)
+
+58
+
+68
+
+79
+
+92
+
+106
+
+84%
+
+Number of loans distributed (Lakh)
+
+105
+
+119
+
+128
+
+132
+
+115
+
+10%
+
+Value of loans distributed (₹ Cr)
+
+9,958
+
+12,554
+
+14,845
+
+16,211
+
+15,535
+
+56%
+
+Merchant payment network has large monetization opportunity
+We continue to see strong demand from merchants for our mobile payment acceptance products
+due to innovative features, superior quality, and strong distribution and service network. In this
+quarter, our merchant subscriber network crossed 1 Cr benchmark and grew by 14 Lakh for the
+quarter. Strong device growth is also fueling growth in GMV, which helps us drive payment
+processing revenue.
+We continue to be a leading player in merchant
+acquiring network. We see enhanced monetization
+opportunities, such as:
+1) Subscription revenue,
+2) MDR on payments including products
+on UPI rails like RuPay credit cards,
+3) Government and RBI incentives such as UPI,
+and PIDF
+4) Merchant lending, and
+5) Marketing services to merchants.
+Paytm All-in-One Soundbox
+
+We are seeing an increasing trend of customers linking their RuPay credit cards to payment apps
+and using it to make payments on UPI QR code. Merchants can now accept credit card payments
+through UPI QR code. Such transactions generate revenue for the consumer payment apps, as
+well as for merchant acquirers. Considering Paytm’s strength on both sides of the ecosystem, we
+are benefitting from this monetization opportunity.
+Our large payment network also gives us opportunity to monetize our marketing services
+(erstwhile commerce and cloud). We are enabling merchants to offer advertising, deals and gift
+vouchers etc. on Paytm app which drives customer engagement, as well as consumer traffic to the
+merchants.
+Our Average Monthly Transacting Users (MTU) for Q3 FY 2024 grew by 18% YoY to 10 Cr as
+Paytm app remains a preferred choice for customers, with its offering to pay for various use cases
+through comprehensive payment instruments, such as UPI (including RuPay credit card), Wallet,
+Cards etc.
+
+3
+
+
+Earnings Release | Q3 FY 2024
+
+Financial Services: Expanding distribution through High ticket
+loans, Insurance distribution and Equity broking
+Loan distribution business: In Q3 FY 2024, across our three loan distribution offerings (Merchant
+Loans, Personal Loans, and Postpaid Loans), loans amounting to ₹15,535 Cr were distributed
+through the Paytm platforms, up 56% YoY. The amount is 4% lower from last quarter as we have
+and will continue to calibrate distribution of Postpaid loan on the back of the macro uncertainty
+and regulatory guidance which was communicated on December 6, 2023. According to feedback
+from our lending partners, asset quality of the loans distributed from our platform continues to
+remain steady.
+Paytm’s large and engaged consumer & merchant base continues to draw interest for lending
+partnership. Recently we have added one more lending partner and one credit card partner. We are
+in the process of integration with a couple of lending partners (Bank/NBFC) and one more credit
+card partner. We have now partnered with 8 NBFCs for our loan distribution business and 3 Banks
+for our credit card marketing business.
+We are seeing good ramp-up in the high-ticket loan segment with a distribution of ₹490 Cr in the
+quarter. With more than 2 Cr whitelist customers, we expect acceleration in this business as we
+increase lending partners from 2 currently to at least 5-6 partners by Q1 FY 2025.
+In addition to the existing loan distribution business, financial services distribution has two large
+opportunities that are now meaningful: 1) Insurance distribution and 2) Equity broking and MF
+distribution
+Insurance distribution: We are building Insurance business by offering embedded insurance and
+DIY products to Paytm consumers. There is special focus in leveraging merchant ecosystem by
+offering them various business insurance solutions. Our platform offers contextually embedded
+products that have Data-driven personalization and best-in-class claims experience by deeper
+provider integrations.
+Equity broking and MF distribution: Our equity broking and MF distribution continue to scale well
+with organic traffic from Paytm app. Our focus is on retention of trading customers by offering high
+quality trading platform and building MF distribution by leveraging SIPs.
+
+Focus on AI led operating leverage
+
+Driving financial inclusion to bring Half-a-Billion Indians to the
+mainstream economy
+We are accelerating the adoption of AI as it allows us to deploy more features at a faster speed
+within the core tech and product functions. So far AI has delivered more than what we expected,
+and we expect our AI first approach will allow us to drive operating leverage across various
+functions, including business and operations.
+Additionally, we see operating leverage in marketing costs even as we continue to grow our users
+and merchants. We do expect marketing spends to vary across the quarters due to seasonal
+factors such as IPL, festive season etc. As a result of these measures, we expect our indirect cost
+to grow at a slower pace in the coming quarters.
+
+4
+
+
+Earnings Release | Q3 FY 2024
+
+Key Metrics for the quarter ending
+Dec 2023 (Q3 FY 2024)
+
+Revenue from Operations
+Driven by increase in merchant subscription
+revenues, increase in GMV and growth in distribution
+of loans through our platform
+
+Contribution Profit
+Contribution margin increased to 53%, up 2 percent
+point YoY, due to increase in net payment margin
+and growth in financial services business
+
+EBITDA before ESOP
+Margin improved to 8%, an expansion of 6 percent
+points YoY, on back of growth and operating leverage
+
+Profit After Tax
+Profit after tax has improved due to growth and
+operating profitability
+
+Merchant Subscription (including devices)
+Our leadership in payment monetization continues.
+Added 49 Lakh and 14 Lakh new subscriptions in last
+year and quarter, respectively
+
+Loans Distributed through Paytm
+As of December 2023, our lending partners have
+distributed loans through our platform to 1.25 Cr unique
+Paytm consumers and merchants. Paytm active user and
+MTU base offers us tremendous upsell and lifecycle
+benefits across financial services
+
+₹2,850 Cr
+38% YoY
+
+₹1,520 Cr
+45% YoY
+
+₹219 Cr
+₹188 Cr YoY
+
+(₹222 Cr)
+₹170 Cr YoY
+
+1.06 Cr
+49 Lakh YoY
+
+₹15,535 Cr
+56% YoY
+
+5
+
+
+Earnings Release | Q3 FY 2024
+
+Financial Update for quarter ending
+December 2023 (Q3 FY 2024)
+Payment Services: Payment business
+
+Payment Services Revenue
+
+profitability continues to improve
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+Our payment business continues to scale, led by
+Q3 FY 2024, payments revenue grew by 45% YoY to
+
+1,524
+
+₹1,730 Cr. Growth in GMV was partly boosted on
+account of timing of festive season as most of the
+online sales in this financial year were in Q3, whereas
+
+1,730
+
+45% YoY
+
+increase in GMV and higher subscription revenue. In
+
+1,414
+1,197
+
+1,285
+
+in the previous financial year they started in Q2.
+There are no UPI incentives booked during the
+quarter.
+Dec-22
+
+Mar-23 *
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+Improved payments profitability
+Payments profitability improved with net payment margin expanding 63% YoY to ₹748 Cr. Net
+payment margin is comprised of:
+1. Payment Processing Margin:
+In Q3 FY 2024, GMV grew 47% YoY to ₹5.10 Lakh Cr., aided by timing of festive season. Payment
+processing margins (in bps) are slightly lower sequentially because of festive season. It is in the
+range of 7 to 9 bps (even without UPI incentives) and has improved YoY due to:
+a) Increase in GMV of non-UPI instruments like EMI and cards, and
+b) Improvements in payment processing margin on these non-UPI instruments.
+2. Subscription revenues:
+As of December 2023, merchant subscriptions were 1.06 Cr, increasing 49 Lakh YoY. In this
+quarter, we deployed 14 Lakh devices. We continue to earn ₹100 to ₹500 per month per device.
+
+Merchant Subscriptions (including Devices)
+
+Net Payment Margin
+(in ₹ Cr)
+
+(Qtr ending)
+
+63% YoY
+648
+
+459
+
+707
+
+(in Lakh)
+
+(Qtr ending)
+
+49 Lakh
+
+748
+
+106
+92
+
+505
+
+79
+68
+58
+
+Dec-22
+
+Mar-23 *
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+* For like-for-like comparisons, Mar-23 payment revenue and net payment margin in the above chart excludes ₹182 Cr UPI incentives
+received in that quarter
+6
+
+
+Earnings Release | Q3 FY 2024
+
+Financial Services and Others: Expanding distribution through
+High ticket loans, Insurance distribution and Equity broking
+In Q3 FY 2024, revenue from financial services and
+
+Revenue: Financial Services and Others
+
+others grew 36% YoY to ₹607 Cr. Financial Services
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+take rate has increased QoQ due to higher contribution
+of merchant loan and personal loan distribution and
+
+36% YoY
+
+higher revenue of Insurance business.
+As continuation to our disclosure to the stock
+exchanges on December 6, 2023, we will continue to
+
+607
+
+571
+
+522
+446
+
+475
+
+calibrate Postpaid further in Q4 FY 2024 and beyond
+on the back of continued macro uncertainty and
+regulatory guidance for less than ₹50k loans.
+We are building Insurance business by offering
+embedded insurance and DIY products to Paytm
+consumers. There is special focus in leveraging
+merchant ecosystem by offering them various business
+insurance solutions. Our platform offers contextually
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+embedded products that have Data-driven
+personalization and best-in-class claims experience by
+deeper provider integrations.
+Our Equity broking and MF distribution business
+continue to scale well with organic traffic from Paytm
+app helping it grow with minimal marketing spends.
+Our focus is on retention of trading customers by
+offering high quality trading platform and significantly
+build MF distribution by leveraging SIPs.
+
+Value of Loans Distributed through Paytm
+(in ₹ Cr)
+
+(Qtr ending)
+
+Loan Distribution
+
+16,211
+
+In Q3 FY 2024, the value of loans distributed through
+
+56% YoY
+
+our platform has increased to ₹15,535 Cr, a growth of
+56% YoY. Total number of unique users who have
+taken a loan through our platform has increased by 44
+Lakh over last 1 year to 1.25 Cr. This growing loan
+distribution user and MTU base offers us tremendous
+
+14,845
+
+15,535
+
+12,554
+9,958
+
+upsell and lifecycle benefits across financial services.
+We see a large opportunity in the high-ticket loan
+business, with over 20mn users already whitelisted.
+We piloted this product in Q2 FY 2024 and has scaled
+up this quarter as we distributed ₹490 Cr of loans. We
+expect it to accelerate further in coming quarters, as
+we onboard more lending partners. We are currently
+working with 2 lending partners for high ticket loans
+and we expect to add at least 3-4 more lending
+partners by Q1 FY 2025.
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+1.28
+
+1.32
+
+1.15
+
+# of Loans (Cr)
+1.05
+
+1.19
+
+7
+
+
+Earnings Release | Q3 FY 2024
+
+Merchant Loans
+
+Value of Loans: Merchant Loans
+
+The value of Merchant Loans distributed grew 96% YoY
+
+(in ₹ Cr)
+
+to ₹3,579 Cr. Proportion of loans distributed to a
+subscription merchant remains greater than 85% this
+
+(Qtr ending)
+
+96% YoY
+
+quarter. Our repeat rate (proportion of loans by value to
+merchants who have taken a loan before) remains at a
+healthy level of ~50%.
+
+3,275
+
+3,579
+
+2,744
+2,313
+1,825
+
+Average ticket size has increased to ₹200,000 from
+₹150,000 a year back with average tenure of 13 months
+versus 12 months a year back.
+
+Dec-22
+
+Penetration1 for Merchant Loans is at 6.1% of device
+
+# of Loans (Lakh)
+
+merchants.
+
+1.2
+
+Mar-23
+
+1.4
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+1.4
+
+1.8
+
+1.8
+
+Personal Loans
+The value of Personal Loans distributed grew 52%
+YoY to ₹4,460 Cr.
+
+Value of Loans: Personal Loans
+
+Average ticket size has increased to ₹168,000 from
+
+(in ₹ Cr)
+
+₹120,000 a year back with average tenure increasing
+to 16 months versus 15 months a year back. We
+expect this to increase further as proportion of high
+ticket loans continue to increase. We will maintain
+
+(Qtr ending)
+
+52% YoY
+
+4,460
+
+4,062
+
+3,927
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+3.0
+
+2.3
+
+2.5
+
+3,447
+2,931
+
+marginal growth on ticket size less than ₹2 Lakh .
+Penetration1 for Personal loans is at 1.1% of MTU.
+
+Postpaid Loans
+The value of Postpaid Loans distributed grew 44%
+YoY, but was down 17% QoQ to ₹7,496 Cr as we have
+slowed down Postpaid loan distribution. This is
+achieved through risk calibration on both consumer
+
+Dec-22
+
+Mar-23
+
+# of Loans (Lakh)
+2.4
+
+2.7
+
+and merchant side:
+a) Consumers: We worked with the lenders to take a
+conservative view and cut on marginal cohorts.
+
+Value of Loans: Postpaid
+(in ₹ Cr)
+
+(Qtr ending)
+
+44% YoY
+
+Accordingly, number of eligible users have been
+cut down by ~15%
+
+8,039
+
+7,496
+
+6,794
+
+b) Merchants: We calibrated Postpaid Loan usage
+with focus on consumption use cases
+
+9,010
+
+5,202
+
+Combination of this has resulted in 50-60% lower
+Postpaid Loan distribution for the month of December,
+which will be further calibrated in Q4 FY 2024 and
+beyond as we will continue to watch for macro
+
+Dec-22
+
+uncertainty and regulatory guidance on <₹50k loans.
+
+# of Loans (Cr)
+
+Average ticket size of Postpaid loan is ~₹6,800.
+
+1.01
+
+Mar-23
+
+1.15
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+1.23
+
+1.28
+
+1.10
+
+Penetration1 for Postpaid is at 3.7% of MTU.
+Note - The MDR from merchants on Postpaid and the revenues from our credit card partnerships is not recorded in Revenue from Financial Services and
+Others. MDR is recorded in Payment Services, whereas revenue from our credit card partnerships is recorded in Marketing Services revenues.
+1Calculation of penetration
+Postpaid: Avg monthly number of loans in a quarter as a % of that quarter’s avg MTU; Personal Loans: Number of loans distributed in last 12 months as a
+% of avg MTU in Q3 FY 2024; Merchant loans: Number of loans distributed in last 12 months as % of devices deployed at end of Q3 FY 2024
+
+8
+
+
+Earnings Release | Q3 FY 2024
+
+Marketing Services (erstwhile Commerce & Cloud): Driving
+additional monetization from Merchants
+In our Marketing Services (Commerce & Cloud)
+
+Revenue: Marketing Services
+
+business, merchants are offered marketing
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+services by leveraging Paytm consumer app
+traffic. Marketing Services primarily includes,
+ticketing (travel, movie, events etc.), advertising,
+credit card marketing, and deals and gift
+vouchers. In Q3 FY 2024, Marketing Services
+
+22% YoY
+405
+
+423
+
+168
+
+156
+
+163
+
+235
+
+225
+
+249
+
+261
+
+267
+
+Dec-22
+
+Mar-23
+
+Jun-23
+
+Sep-23
+
+Dec-23
+
+420
+185
+
+revenue grew by 22% YoY to ₹514 Cr.
+•
+
+514
+
+392
+
+247
+
+GMV for ticketing, deals and gift vouchers etc.
+(Commerce business) grew 48% YoY to ₹3,392
+Cr, driven by increase in market share in travel
+and higher volumes in events business. Take
+rate for Q3 FY 2024 was above guided 5-6%
+range due to higher contribution of the events
+
+Cloud Services
+
+Commerce Services
+
+business which has higher take rate as well as
+high direct costs.
+•
+
+Credit card marketing continue to scale with 10.1 Lakh activated credit cards as of December 2023
+versus 4.5 Lakh last year.
+
+•
+
+Advertisement business continue to grow with strong customer engagement.
+
+•
+
+Marketing cloud has seen decline YoY, and now comprises less than 10% of our revenues from
+Marketing services, and less than 2% of our overall revenues.
+
+We previously used to call this revenue breakup as Commerce and Cloud, but since a vast majority of
+revenues come from marketing services (as described above), and as the company does not provide
+cloud computing and data center services, we will henceforth call this revenue breakup as “Marketing
+Services”.
+
+Gift Card
+
+Gift Card Offer for customers
+
+9
+
+
+Earnings Release | Q3 FY 2024
+
+Contribution Profit growth led by net payments margin & financial
+services business
+Our Q3 FY 2024 contribution profit of ₹1,520 Cr
+
+Contribution Profit
+
+represents a growth of 45% YoY. Contribution margin
+
+(in ₹ Cr)
+
+improved to 53% from 51% a year ago. On a QoQ basis,
+the contribution profits grew by 7%, but margin declined
+by 3 percentage points due to seasonal factors such as
+higher promotions during festive season, higher mix of
+events business and slightly lower payment processing
+margins typically experienced during festive season. We
+expect contribution margins to remain stable in the mid-
+
+(Qtr ending)
+
+45% YoY
+1,304
+1,048
+
+1,426
+
+1,520
+
+1,101
+
+51%
+
+51%
+
+Dec-22
+
+Mar-23 *
+
+56%
+
+57%
+
+Jun-23
+
+Sep-23
+
+53%
+
+50s with some variations from quarter to quarter due to
+seasonality.
+Payment processing charges were ₹982 Cr, up 33%
+YoY, while payment revenues grew 45% YoY.
+Promotional cashbacks & incentives were up 17% YoY
+to ₹106 Cr, which is 2.1bps of GMV. Sequential increase
+was due to higher promotional activity during the festive
+season.
+
+Dec-23
+
+Contribution Profit
+Contribution Margin (% of revenue)
+* For like-for-like comparisons, Mar-23 contribution
+profit and contribution margin in the above chart
+excludes ₹182 Cr UPI incentives received in that quarter
+
+Other direct expenses were ₹242 Cr, 30% YoY increase on account of higher: a) collection costs
+due to the growth of lending business, b) volume growth of the events business, and c) direct
+costs relating to merchant subscription business. On a sequential basis, increase in other direct
+costs is mainly on account of increase in events business which has high take rate but also high
+direct costs.
+
+10
+
+
+Earnings Release | Q3 FY 2024
+
+Indirect Expenses: Focus on AI led efficiencies to drive operating
+leverage
+For Q3 FY 2024, Indirect Expenses (excluding ESOP
+cost) has increased 28% YoY to ₹1,301 Cr. Indirect
+expenses (as a % of revenues), has declined to 46%
+
+Indirect Expenses
+(in ₹ Cr)
+
+28% YoY
+
+in Q3 FY 2024 , from 49% in Q3 FY 2023 and 51% in
+Q2 FY 2024. While there can be quarterly volatility,
+we expect indirect expenses as a percent of
+revenues to continue declining over time, despite
+investment for growth.
+
+(Qtr ending)
+
+1,016
+
+1,049
+
+49%
+
+49%
+
+1,220
+
+52%
+
+1,301
+
+1,273
+
+51%
+46%
+
+Marketing cost was ₹169 Cr, was up 24% YoY vs.
+38% growth in revenue, demonstrating operating
+leverage. We see operating leverage in marketing
+costs even as we continue to grow our users and
+merchants. We do expect marketing spends to vary
+across the quarters due to seasonal factors such as
+
+Dec-22
+
+Mar-23 *
+
+Jun-23
+
+Indirect Expenses (₹ Cr)
+
+IPL, festive season etc.
+
+Sep-23
+
+Dec-23
+
+As % of revenues
+
+Employee cost (excluding ESOPs) was ₹809 Cr, up
+39% YoY. Sales employee cost has gone up by 50%
+YoY as we have expanded our device deployment to
+14 Lakh in Q3 FY 2024 versus 10 lakh in Q3 FY 2023.
+Other employee cost has gone up 34% YoY as we
+continue to build platform capabilities.
+With AI delivering significant efficiencies by
+automating a large spectrum of workflows, we
+expect significant operating leverage from employee
+costs going forward.
+
+Indirect Expenses as % of revenue
+(% of revenue)
+
+(Qtr ending)
+
+49%
+
+49%
+
+6%
+
+6%
+
+8%
+
+9%
+
+7%
+
+6%
+
+28%
+
+29%
+
+Dec-22
+
+Mar-23*
+
+52%
+
+51%
+
+7%
+
+5%
+
+46%
+
+7%
+
+6%
+
+5%
+
+8%
+
+7%
+
+6%
+6%
+
+Software cloud and data center cost was ₹170 Cr,
+flat YoY. This cost has gone from 8% of revenues a
+year ago to 6% in the most recent quarter, as a
+
+31%
+
+32%
+
+Jun-23
+
+Sep-23
+
+28%
+
+result of optimization of our cloud architecture and
+discipline on costs. We expect these costs to grow
+at a lower rate than the growth in payment volume
+and revenues.
+Other indirect expenses, which mainly include G&A
+expenses, was ₹153 Cr, up 21% YoY. It has
+decreased to 5% of revenue versus 6% of revenue
+last year. This cost is largely a fixed cost and we
+expect growth to be lower than revenue growth.
+
+Emp loyee Cos t
+
+Marketing
+
+Software, cloud
+
+Other indirect exp
+
+Dec-23
+
+* For like-for-like comparisons, Mar-23 revenue in the above
+chart (for calculating % of revenue) excludes ₹182 Cr UPI
+incentives received in that quarter
+
+11
+
+
+Earnings Release | Q3 FY 2024
+
+Continuous improvement in EBITDA before ESOP; up
+₹188 Cr YoY to ₹219 Cr
+On back of operating leverage, EBITDA
+before ESOP has increased to ₹219 Cr
+
+We continue to see consistent improvement in
+profitability due to strong revenue growth, and
+operating leverage. In Q3 FY 2024, our EBITDA
+
+(in ₹ Cr)
+
+(Qtr ending)
+
+before ESOP was ₹219 Cr as compared to ₹31 Cr in
+
+₹188 Cr
+
+Q3 FY 2023.
+EBITDA before ESOP margin for Q3 FY 2024 stands
+at 8%, which is an improvement of 6 percent points.
+
+₹153 Cr
+
+This does not include any UPI incentives, since we
+record UPI incentives after government issues the
+gazette notification.
+
+₹219 Cr
+
+₹84 Cr
+
+Profit after tax for Q3 FY 2024 was (₹222 Cr), an
+
+₹31 Cr
+2%
+
+improvement of ₹170 Cr YoY.
+
+Dec-22
+
+₹52 Cr
+2%
+
+4%
+
+Mar-23 *
+
+Jun-23
+
+8%
+
+6%
+
+Sep-23
+
+EBITDA before ESOP
+
+Dec-23
+
+Margin (%)
+
+* For like-for-like comparisons, Mar-23 EBITDA before ESOP and revenue (for calculating % of revenue) in the above chart excludes
+₹182 Cr UPI incentives received in that quarter
+
+Cash Balance
+Our cash balance has increased to ₹8,901 Cr as of quarter ending December 2023, as compared to
+₹8,754 Cr as of quarter ending September 2023. The above includes Paytm Money Ltd (PML)
+customer funds of ₹319 Cr for September 2023 and ₹462 Cr for December 2023. For 9M FY 2024,
+we have added ₹626 Cr cash (₹382 Cr excluding PML customer funds), even without UPI incentive.
+
+ESOP Cost and ESOP Pool Schedule
+We had disclosed our ESOP cost forecasts in December 2022, for the ESOP which were granted till
+November 2022. That was an illustrative table with the assumption that no new ESOPs are issued,
+and no employees (who hold ESOPs) leave before their ESOPs are vested.
+Since September 2022 and November 2022, the company has granted a net 0.73 Cr and 0.42 Cr
+additional ESOPs, respectively, which will result in some increase in future ESOP charges
+compared to the table provided previously. We will disclose updated ESOP charge schedule with
+end of year results. Below is the ESOP pool schedule as of September 30, 2022, and as of
+December 31, 2023
+As of Dec 2023
+
+In Cr
+
+As of Sep 2022
+
+In Cr
+
+Basic shares outstanding
+
+63.5
+
+Basic shares outstanding
+
+64.9
+
+ESOPs vested and unexercised
+
+0.2
+
+ESOPs vested and unexercised
+
+0.3
+
+ESOPs granted and unvested
+
+4.0
+
+ESOPs granted and unvested
+
+3.2
+
+ESOPs available for distribution
+
+0.3
+
+ESOPs available for distribution
+
+1.1
+
+Estimated fully diluted shares
+
+67.9
+
+Estimated fully diluted shares
+
+69.5
+
+12
+
+
+Earnings Release | Q3 FY 2024
+
+Investment in GIFT City to offer AI-driven cross border remittance,
+development centre for innovation
+We will be investing ₹100 Cr in Gujarat International Finance Tec-City (GIFT City) to build a global
+financial ecosystem. We will make this investment over a period of time.
+With GIFT city as an ideal innovation hub for cross-border activity, we will use its proven capability
+to innovate and build new tech for users across the globe looking to invest in India. As the pioneer
+of real-time payments and settlements in India, we will replicate its success to now reduce friction
+in cross-border remittances with faster and cost-effective solutions, driven by Artificial
+Intelligence.
+Leveraging its leadership as a tech innovator, we will also set up a development centre in GIFT City
+to build the above solutions and provide a technology backbone. This centre will create jobs and
+house engineers to develop a suite of world-class financial products and services.
+
+13
+
+
+Earnings Release | Q3 FY 2024
+
+Summary of Consolidated Financial Performance
+Quarter Ended
+Particulars (in ₹ Cr)
+
+Dec-23
+Dec-22
+(Unaudited) (Unaudited)
+
+Nine Months Ended
+
+Y-o-Y
+
+Sep-23
+(Unaudited)
+
+Q-o-Q
+
+Dec-23
+Dec-22
+(Unaudited) (Unaudited)
+
+Y-o-Y
+
+Payments & Financial Services
+
+2,285
+
+1,599
+
+43%
+
+2,071
+
+10%
+
+6,274
+
+4,467
+
+40%
+
+Payment Services to Consumers
+
+598
+
+513
+
+17%
+
+579
+
+3%
+
+1,730
+
+1,581
+
+9%
+
+Payment Services to Merchants
+
+1,081
+
+640
+
+69%
+
+921
+
+17%
+
+2,843
+
+1,821
+
+56%
+
+Financial Services and Others
+
+607
+
+446
+
+36%
+
+571
+
+6%
+
+1,700
+
+1,065
+
+60%
+
+Commerce & Cloud Services
+
+514
+
+420
+
+22%
+
+423
+
+21%
+
+1,343
+
+1,128
+
+19%
+
+Commerce
+
+247
+
+185
+
+34%
+
+163
+
+52%
+
+566
+
+448
+
+26%
+
+Cloud
+
+267
+
+235
+
+14%
+
+261
+
+2%
+
+777
+
+680
+
+14%
+
+Other Operating Revenue
+
+51
+
+44
+
+17%
+
+24
+
+109%
+
+94
+
+61
+
+54%
+
+Revenue from Operations
+
+2,850
+
+2,062
+
+38%
+
+2,519
+
+13%
+
+7,711
+
+5,656
+
+36%
+
+Payment processing charges
+
+982
+
+738
+
+33%
+
+817
+
+20%
+
+2,566
+
+2,177
+
+18%
+
+As % of GMV
+
+0.19%
+
+0.21%
+
+(2)bps
+
+0.18%
+
+1 bps
+
+0.19%
+
+0.23%
+
+(4)bps
+
+Promotional cashback &
+incentives
+
+106
+
+91
+
+17%
+
+73
+
+46%
+
+264
+
+425
+
+(38)%
+
+Other Expenses
+
+242
+
+186
+
+30%
+
+203
+
+19%
+
+631
+
+437
+
+44%
+
+Total Direct Expenses
+
+1,331
+
+1,015
+
+31%
+
+1,093
+
+22%
+
+3,461
+
+3,039
+
+14%
+
+Contribution Profit
+
+1,520
+
+1,048
+
+45%
+
+1,426
+
+7%
+
+4,250
+
+2,617
+
+62%
+
+Contribution Margin %
+
+53%
+
+51%
+
+252bps
+
+57%
+
+(330)bps
+
+55%
+
+46%
+
+885bps
+
+Indirect Expenses
+
+1,301
+
+1,016
+
+28%
+
+1,273
+
+2%
+
+3,794
+
+3,027
+
+25%
+
+Marketing
+
+169
+
+136
+
+24%
+
+180
+
+(6)%
+
+529
+
+447
+
+18%
+
+Employee cost (Excl ESOPs)
+
+809
+
+584
+
+39%
+
+807
+
+0%
+
+2,345
+
+1,709
+
+37%
+
+Software, cloud and data center
+
+170
+
+171
+
+0%
+
+155
+
+10%
+
+481
+
+506
+
+(5)%
+
+Other indirect expenses
+
+153
+
+126
+
+21%
+
+130
+
+17%
+
+439
+
+364
+
+20%
+
+EBITDA before ESOP cost
+
+219
+
+31
+
+599%
+
+153
+
+43%
+
+456
+
+(410)
+
+(211)%
+
+Margin %
+
+8%
+
+2%
+
+616bps
+
+6%
+
+159bps
+
+6%
+
+(7)%
+
+1,316bps
+
+14
+
+

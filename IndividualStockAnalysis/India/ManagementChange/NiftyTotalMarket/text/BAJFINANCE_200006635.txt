@@ -1,0 +1,11 @@
+--- docProps/app.xml (the exchange's structured disclosure) ---
+Application: Apache POI
+
+--- docProps/core.xml (the exchange's structured disclosure) ---
+created: 2022-04-08T07:34:41Z ; creator: Apache POI
+
+--- xl/sharedStrings.xml (the exchange's structured disclosure) ---
+t: Disclosure regulation ; t: Symbol ; t: Name of the Company ; t: Name of the Entity/Person ; t: Category ; t: Financial Year End ; t: Reg 31(4) ; t: BAJFINANCE ; t: Bajaj Finance Limited ; t: Estate of Rahulkumar Bajaj ; t: Promoter Group ; t: 31-Mar-2022 ; t: Madhur Bajaj ; t: Rajivnayan Bajaj ; t: Sanjivnayan Bajaj ; t: Suman Jain ; t: Shefali Bajaj ; t: Sanjali Bajaj ; t: Siddhantnayan Bajaj ; t: Kumud Bajaj ; t: Baroda Industries Pvt Ltd ; t: Bachhraj Factories Pvt Ltd ; t: Jamnalal Sons Pvt Ltd ; t: Maharashtra Scooters Ltd ; t: Bajaj Allianz Life Insurance Co Ltd ; t: Bajaj Finserv Ltd ; t: Promoter ; t: Madhur Bajaj (A/c. Nimisha Bajaj Family Trust) ; t: Kumud Bajaj (A/c. Neelima Bajaj Family Trust) ; t: Kumud Bajaj (A/c Madhur Neelima Family Trust) ; t: Kumud Bajaj (A/c Madhur Nimisha Family Trust) ; t: Madhur Bajaj (A/c Kumud Neelima Family Trust) ; t: Madhur Bajaj (A/c Kumud Nimisha Family Trust)
+
+--- xl/worksheets/sheet1.xml (the exchange's structured disclosure) ---
+v: 0 ; v: 1 ; v: 2 ; v: 3 ; v: 4 ; v: 5 ; v: 6 ; v: 7 ; v: 8 ; v: 9 ; v: 10 ; v: 11 ; v: 12 ; v: 13 ; v: 14 ; v: 15 ; v: 16 ; v: 17 ; v: 18 ; v: 19 ; v: 20 ; v: 21 ; v: 22 ; v: 23 ; v: 24 ; v: 25 ; v: 26 ; v: 27 ; v: 28 ; v: 29 ; v: 30 ; v: 31 ; v: 32

@@ -1,0 +1,144 @@
+February 06, 2024
+1) National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block G,
+Bandra Kurla Complex, Bandra (E),
+Mumbai – 400 051
+Scrip Symbol: KFINTECH
+Sub.
+
+:
+
+CS&G/STX/MQ2024/20
+2) BSE Limited
+Phiroze Jeejeebhoy Towers,
+Dalal Street,
+Mumbai – 400 001
+Scrip Code: 543720
+
+Notification issued by the Ministry of Electronics and Information Technology
+
+Dear Sir / Madam,
+This is to inform that the Ministry of Electronics and Information Technology has vide its Notification dated
+February 01, 2024, published in the Official Gazette of India on February 02, 2024 (“Notification”), interalia declared the computer resources relating to the Mutual Fund System and its Database, being Critical
+Information Infrastructure (“CII”) of the Company, and the computer resources of their associated
+dependencies, to be protected systems for the purposes of the Information Technology Act, 2000 (“IT Act”).
+As per the IT Act, as amended, CII means Computer Resource, the incapacitation or destruction of which,
+shall have debilitating impact on National Security, Economy, Public Health or Safety. Further, National
+Critical Information Infrastructure Protection Centre (“NCIIPC”), an organization under the National
+Technical Research Organization (“NTRO”), has been notified as the national nodal agency in respect of
+CII Protection.
+As per the guidelines for identification of CII issued by NCIIPC, identification and assessment of CII is
+based on the criticality of the functions and services provided by the entity and the magnitude of impact on
+National Security, National Economy, Public Health or Public Safety in case of incapacitation / destruction
+of its Information and Communication Technology (“ICT”) infrastructure based on Impact on Customers,
+Business and Government functions, Timeframe after which the impact level of non-availability of the ICT
+infrastructure will be very significant, Geographical or Environmental impact, if any, of incapacitation /
+destruction, level of dependency.
+The guidelines for protection of CII, and the rules for the Information Security Practices and Procedures for
+Protected System are prescribed by the Central Government, from time to time.
+A copy of the Notification is enclosed for reference.
+The Company is in the process of initiating steps to update its name from KFin Technologies Private Limited
+to KFin Technologies Limited, in the Notification.
+This is for your information and records.
+Thanking you,
+Yours faithfully,
+For KFin Technologies Limited
+Digitally signed by ALPANA
+UTTAM KUNDU
+Date: 2024.02.06 22:06:43 +05'30'
+
+Alpana Kundu
+Company Secretary and Compliance Officer
+ICSI Membership No.: F10191
+Encl.: a/a
+
+CIN: L72400TG2017PLC117649
+
+compliance.corp@kfintech.com
+
+
+रजिस्ट्री सं. डी.एल.- 33004/99
+
+REGD. No. D. L.-33004/99
+
+सी.जी.-डी.एल.-अ.-02022024-251738
+xxxGIDHxxx
+CG-DL-E-02022024-251738
+xxxGIDExxx
+असाधारण
+EXTRAORDINARY
+भाग II—खण्ड 3—उप-खण्ड (ii)
+PART II—Section 3—Sub-section (ii)
+प्राजधकार से प्रकाजित
+PUBLISHED BY AUTHORITY
+सं. 397]
+
+नई ददल्ली, िुक्रवार, फरवरी 2, 2024/माघ 13, 1945
+NEW DELHI, FRIDAY, FEBRUARY 2, 2024/MAGHA 13, 1945
+
+No. 397]
+
+इलेक्‍टरॉजनक ूर सूपना प्रोगिकीजगक मंलालय
+अजधसूपना
+नई ददल्ली, 1 फरवरी, 2024
+का.आ. 421(अ).—कें द्रीय सरकार, सूपना प्रोगिकीजगक अजधजनयम, 2000 (2000 का21) क धारा 70 क उपधारा (1) ूर उप-धारा (2) द्वारा प्रदत्त िजियों का प्रयीग करते हुए, के दफन टेक्नीलॉिीि प्राइवेट जलजमटेड क नािुक
+सूपना अवसंरपना हीने के कारण म्युपुअल फं ड प्रणाली ूर उसका डेटाबेस से संबंजधत कं प्यूटर संसाधनों एवं उनसे
+सहयुि आजितताओं के कं प्यूटर संसाधनों की उि अजधजनयम के प्रयीिनों के जलए एतद्द्वारा संरजित प्रणाली घीजित करती
+है ूर जनम्नजलजखत व्यजियों की संरजित प्रणाजलयों तक पहुंप बनाने के जलए प्राजधकृ त करती है, अथाात:् (क) संरजित प्रणाली तक पहुंप बनाने के जलए, के दफन टेक्नीलॉिीि प्राइवेट जलजमटेड द्वारा जलजखत रूप में
+प्राजधकृ त के दफन टेक्नीलॉिीि प्राइवेट जलजमटेड का कीई अजभजहत कमापारी;
+(ख) संजवदा मक प्रबंजधत सेवा-प्रदाता या तृतीय पिकार जवक्रेता के दल का कीई सदस्ट्य जिसे आवश्यकता के
+आधार पर पहुंप बनाने के जलए के दफन टेक्नीलॉिीि प्राइवेट जलजमटेड द्वारा जलजखत रूप में प्राजधकृ त दकया
+गया है;ूर
+(ग) मामला दर मामला के आधार पर, के दफन टेक्नीलॉिीि प्राइवेट जलजमटेड द्वारा जलजखत रूप में प्राजधकृ त कीई
+परामिी, जवजनयामक, सरकारी पदाजधकारी, संपरीिक ूर पणधारी।
+2.
+
+यह अजधसूपना रािपल में इसके प्रकािन क जतजथ से प्रभावी हीगी।
+[फा. सं. 2(5)/2022-सीएल-भाग(2)]
+संदीप पटिी, वैज्ञाजनक िी
+
+674 GI/2024
+
+(1)
+
+
+2
+
+THE GAZETTE OF INDIA : EXTRAORDINARY
+
+[PART II—SEC. 3(ii)]
+
+MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY
+NOTIFICATION
+New Delhi, the 1st February, 2024
+S.O. 421(E).—In exercise of the powers conferred by sub-sections (1) and (2) of section 70 of the
+Information Technology Act, 2000 (21 of 2000), the Central Government hereby declares the computer resources
+relating to the Mutual Fund System and its Database, being Critical Information Infrastructure of the KFin
+Technologies Private Limited, and the computer resources of their associated dependencies, to be protected systems
+for the purposes of the said Act and authorises the following persons to access the protected systems, namely:—
+
+2.
+
+(a)
+
+any designated employee of the KFin Technologies Private Limited authorised in writing by the KFin
+Technologies Private Limited to access the protected system;
+
+(b)
+
+any team member of contractual managed service provider or third-party vendor who have been
+authorised in writing by the KFin Technologies Private Limited for need-based access; and
+
+(c)
+
+any consultant, regulator, Government official, auditor and stakeholder authorised in writing by the
+KFin Technologies Private Limited on case to case basis.
+
+This notification shall come into force on the date of its publication in the Official Gazette.
+[F. No. 2(5)/2022-CL-Part(2)]
+SANDIP CHATTERJEE, Scientist G
+
+Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064
+and Published by the Controller of Publications, Delhi-110054.
+
+

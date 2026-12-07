@@ -1,0 +1,2387 @@
+CMSINFO/2310/005
+
+October 25, 2023
+
+To
+BSE Limited
+Listing Department,
+1st Floor, PJ Towers, Dalal Street,
+Fort, Mumbai – 400 001
+
+National Stock Exchange of India Limited
+Exchange Plaza, C-1, Block-G,
+Bandra Kurla Complex, Bandra (East),
+Mumbai – 400 051
+
+Scrip Code: 543441
+
+Symbol: CMSINFO
+
+Sub: Outcome of Board Meeting and Disclosures under the Securities and Exchange Board of
+India (Listing Obligations and Disclosure Requirements) Regulations, 2015
+Dear Sir/Madam,
+Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations
+and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”), we wish to inform
+you that the Board of Directors of the Company at their meeting held today i.e. Wednesday,
+October 25, 2023, have inter‐alia considered and approved the following:
+1) Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year
+ended September 30, 2023, pursuant to Regulation 33 of the Listing Regulations.
+The Unaudited Consolidated Financial Results of the Company for the quarter and half
+year ended September 30, 2023 along with Limited Review Report thereon are enclosed
+at Annexure I and the Unaudited Standalone Financial Results of the Company for the
+quarter and half ended September 30, 2023 along with Limited Review Report thereon
+are enclosed at Annexure II.
+2) Ratified the appointment of Mr. Debashis Dey as the Compliance Officer and also
+designated him as the Company Secretary and a whole-time Key Managerial Personnel
+of the Company with immediate effect, as recommended by the Nomination &
+Remuneration Committee in its Meeting also held earlier during the day.
+The details required to be furnished pursuant to Regulation 30 of the Listing Regulations
+read with the SEBI SEBI/HO/CFD/CFD-PoD- 1/P/CIR/2023/123 dated 13th July, 2023
+are enclosed as Annexure III.
+
+Regd. Office: T‐151, 5th Floor, Tower No.10, Sector‐11, railway station complex, CBD Belapur, Navi Mumbai‐ 400 614 | T: +91‐22‐4889 7400 | F: +91‐22‐4889 5177
+CMS Info Systems Limited |CIN: L45200MH2008PLC180479 | www.cms.com | E: contact@cms.com
+
+
+The meeting of the Board of Directors commenced at 6.20 p.m. (IST) and concluded at 8.30
+p.m. (IST).
+You are requested to kindly take the same on your record.
+Thanking You,
+For CMS Info Systems Limited
+signed
+Debas Digitally
+by Debashis Dey
+Date: 2023.10.25
+his Dey 20:38:56 +05'30'
+
+Debashis Dey
+Company Secretary and Compliance Officer
+Encl: a/a
+
+Regd. Office: T‐151, 5th Floor, Tower No.10, Sector‐11, railway station complex, CBD Belapur, Navi Mumbai‐ 400 614 | T: +91‐22‐4889 7400 | F: +91‐22‐4889 5177
+CMS Info Systems Limited |CIN: L45200MH2008PLC180479 | www.cms.com | E: contact@cms.com
+
+
+Annexure I
+
+BS R & Co. LLP
+
+14th Floor, Central B Wing and North c Wing
+Nesco IT Park 4, Nesco Center
+Western Express Highway
+Goregaon (East), Mumbai - 400 063, India
+Telephone: +91 (22) 6257 1000
+Fax: +91 (22) 6257 1010
+
+Chartered Accountants
+
+Limited Review Report on unaudited consolidated financial results of CMS Info
+Systems Limited for the quarter ended 30 September 2023 and year to date results
+for the period from 01 April 2023 to 30 September 2023 pursuant to Regulation 33 of
+Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+To the Board of Directors of CMS Info Systems Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited consolidated financial results of CMS
+Info Systems Limited (hereinafter referred to as "the Parent"), and its subsidiaries (the Parent and its
+subsidiaries together referred to as "the Group") for the quarter ended 30 September 2023 �md year­
+to-date results for the period from 01 April 2023 to 30 September 2023 ("the Statement''), being
+submitted by the Parent pursuant to the requirements of Regulation 33 of the Securities and
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as
+amended ("Listing Regulations").
+
+2.
+
+This Statement, which is the responsibility of the Parent's management and approved by the Parent's
+Board of Directors, has been prepared in accordance with the recognition and measurement
+principles laid down in Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind AS 34"),
+prescribed under Section 133 of the Companies Act, 2013, and other accounting principles generally
+accepted in India and in compliance with Regulation 33 of the Listing Regulations. Our responsibility
+is to express a conclusion on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 "Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity", issued by the Institute of Chartered Accountants of India. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion.
+We also performed procedures in accordance with the circular issued by the Securities and Exchange
+Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable.
+
+4.
+
+The Statement includes the results of the following entities:
+
+Name of the Entity
+
+Relationship
+
+Securitrans India Private Limited
+
+Wholly-owned subsidiary
+
+CMS Securitas Limited
+
+Wholly-owned subsidiary
+
+CMS Marshall Limited
+
+Wholly-owned subsidiary
+
+Quality Logistics Services Private Limited
+
+Wholly-owned subsidiary
+
+Hemabh Technology Private Limited
+
+Wholly-owned subsidiary
+
+CMS Info Foundation
+
+Wholly-owned subsidiary
+Registered Office:
+
+& Co. (a partnership firm with Registration No. BA61223) converted into BS R & Co. LLP (a
+iabllity Partnership with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C Wing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai - 400063
+
+Page 1 of 2
+
+
+BS R & Co. LLP
+Limited Review Report (Continued)
+CMS Info Systems Limited
+CMS Securitas Employee Welfare Trust
+
+Entity where control exists
+
+5.
+
+Based on our review conducted and procedures performed as stated in paragraph 3 above and based
+on the consideration of the review report of the other auditors referred to in paragraph 6 below, nothing
+has come to our attention that causes us to believe that the accompanying Statement, prepared in
+accordance with the recognition and measurement principles laid down in the aforesaid Indian
+Accounting Standard and other accounting principles generally accepted in India, has not disclosed
+the information required to be disclosed in terms of Regulation 33 of the Listing Regulations, including
+the manner in which it is to be disclosed, or that it contains any material misstatement.
+
+6.
+
+We did not review the interim financial results of one (1) subsidiary included in the Statement, whose
+interim financial results reflects total assets (before consolidation adjustments) of Rs. 2,290.61 million
+as at 30 September 2023 and total revenues (before consolidation adjustments) of Rs. 569 million
+and Rs. 1,144.74 million, total net profit after tax (before consolidation adjustments) of Rs. 140.42
+million and Rs. 219.56 million and total comprehensive income (before consolidation adjustments) of
+Rs. 141.55 million and Rs. 220.69 million, for the quarter ended 30 September 2023 and for the period
+from 01 April 2023 to 30 September 2023 respectively, and net cash inflows (before consolidation
+adjustments) of Rs 35.34 million for the period from 01 April 2023 to 30 September 2023, as
+considered in the Statement. These interim financial results have been reviewed by other auditors
+whose report has been furnished to us by the Parent's management and our conclusion on the
+Statement, in so far as it relates to the amounts and disclosures included in respect of this subsidiary,
+is based solely on the report of the other auditors and the procedures performed by us as stated in
+paragraph 3 above.
+Our conclusion is not modified in respect of th is matter.
+
+7.
+
+The Statement includes the interim financial information of six (6) subsidiaries which have not been
+reviewed, whose interim financial information reflect total assets (before consolidation adjustments)
+of Rs. 675.06 million as at 30 September 2023 and total revenues (before consolidation adjustments)
+of Rs. 416.10 million and Rs. 814.83 million, total net profit/(loss) after tax (before consolidation
+adjustments) of Rs. (8.64) million and Rs. 1.74 million and total comprehensive income/(loss) (before
+consolidation adjustments) of Rs. (7.39) million and Rs. 2.99 million, for the quarter ended 30
+September 2023 and for the period from 01 April 2023 to 30 September 2023 respectively, and net
+cash inflows (before consolidation adjustments) of Rs. 0.52 million for the period from 01 April 2023
+to 30 September 2023, as considered in the Statement. According to the information and explanations
+given to us by the Parent's management, these interim financial information is not material to the
+Group.
+Our conclusion is not modified in respect of th is matter.
+For 8 S R & Co. LLP
+
+Chartered Accountants
+
+Partner
+Mumbai
+25 October 2023
+
+Membership No.: 112554
+UDIN:23112554BGWSCS8823
+
+Page 2 of 2
+
+
+.,,,.
+
+CMS INFO SYSTEMS LIMITED
+
+CMS
+
+CIN : L45200MH2008PLC180479
+
+Connecting Co r,1merce
+
+Regd. Office: T-151, 5th Floor, Tower No.10, Sector-11, Railway Station Complex, CBD Belapur, Navi Mumbai- 400 614
+T: +91-22-4889 7400 I www.cms.com I E: investors@cms.com
+Unaudited Consolidated financial results for the quarter and half year ended September 30, 2023
+(t:inmillion)
+Quarter ended
+Sr No.
+
+Particulars
+
+I
+
+Income
+
+1
+2
+
+Other income
+
+Revenue from operations
+Finance income
+Others
+Total Income
+
+II
+1
+
+2
+3
+4
+5
+6
+7
+8
+
+Ill
+
+September 30, ZOZ3
+
+June 30, ZOZ3
+
+Unaudited
+
+Unaudited
+
+Vear ended
+
+Hatf year ended
+
+September 30, zozz September 30, Z0Z3
+Unaudited
+
+Unaudited
+
+September 30, zo2z
+
+March 31, 2023
+
+Unaudited
+
+Audited
+
+5,437.32
+
+5,115.61
+
+4,716.72
+
+10,552.93
+
+9,249.67
+
+19,147.30
+
+36.44
+46.90
+5,520.66
+
+30.97
+35.91
+5,182.49
+
+13.22
+15.47
+4,745.41
+
+67.41
+82.81
+10,703.15
+
+26.56
+26.22
+9,302.45
+
+69.60
+77.58
+19,294.48
+
+287.72
+
+228.90
+
+339.68
+
+516.62
+
+635.77
+
+1,132.07
+
+81.44
+
+3.66
+
+15.11
+
+85.10
+
+36.07
+
+29.67
+
+849.54
+40.51
+363.85
+1,086.98
+412.57
+1,262.61
+4,385.22
+
+732.56
+42.32
+363.80
+1,011.15
+394.63
+1,268.64
+4,045.66
+
+662.80
+49.73
+341.91
+952.91
+423.02
+981.27
+3,766.43
+
+1,582.10
+82.83
+727.65
+2,098.13
+807.20
+2,531.25
+8,430.88
+
+1,291.84
+94.58
+639.33
+1,865.92
+813.56
+2,025.03
+7,402.10
+
+2,648.89
+196.15
+1,318.18
+3,815.65
+1,584.29
+4,559.41
+15,284.31
+
+1,135.44
+
+1,136.83
+
+978.98
+
+2,272.27
+
+1,900.35
+
+4,010.17
+
+327.24
+2.83
+(38.20)
+291.87
+
+267.53
+26.48
+294.01
+
+247.05
+(0.08)
+6.84
+253.81
+
+594.77
+2.83
+(11.72)
+585.88
+
+502.06
+(0.08)
+(16.93)
+485.05
+
+1,111.74
+(8.71)
+(65.22)
+1,037.81
+
+843.57
+
+842.82
+
+725.17
+
+1,686.39
+
+1,415.30
+
+2,972.36
+
+2.23
+(0.44)
+
+(0.76)
+0.19
+
+1.87
+(0.47)
+
+1.47
+(0.25)
+
+2.30
+(0.58)
+
+5.15
+(1.01)
+
+1.79
+
+(0.57)
+
+1.40
+
+1.22
+
+1.72
+
+4.14
+
+845.36
+
+842.25
+
+726.57
+
+1,687.61
+
+1,417.02
+
+2,976.50
+
+1,565.11
+
+1,544.00
+
+1,540.64
+
+1,565 .11
+
+1,540.64
+
+Expenses
+Purchase of traded goods
+Changes in inventories of finished goods (including stock in
+trade)
+Employee benefits expenses (Refer note 3)
+Finance costs
+Depreciation and amortization expense
+Service and secu rity charges
+Vehicle maintenance, hire and fuel cost
+Other expenses
+Total Expenses
+
+Profit before tax
+Tax expense
+Current tax
+Adjustment of tax relating to earlier years
+Deferred tax (credit)/charge
+Total tax expense
+Profit for the period/ year attributable to equity
+
+shareholders
+Other comprehensive income ('OCI')
+Items that will not be reclassified to profit or loss
+Remeasurement g"ains/(losses) on defined benefit plans
+Taxes on above
+Other Comprehensive income/{loss} for the period/ year
+
+(net of tax)
+Total Comprehensive Income for the period/ year
+Paid up equity share capital
+(Face value ~ 10 per share)
+Other equity
+
+1,544.00
+14,080.55
+
+Earning per equity share (Face value ofiit 10 each)
+
+If non annualized for auarter & halfvear ended)
+Basic (in~.)
+
+Diluted (in ~-)
+
+5.43
+5.24
+
+5.46
+5.24
+
+4.71
+4.56
+
+10.89
+10.49
+
+9.21
+8.901
+
+19.31
+18.67
+
+
+....
+
+CMS INFO SYSTEMS LIMITED
+
+CMS
+
+CIN : L45200MH2008PLC180479
+
+Connecting Commerce
+
+Unaudited Consolidated Segment wise Revenue, Results, Assets and Liabilities
+(9'inmillion)
+
+Sr no
+I
+
+Particulars
+
+SeDtember 30, 2023
+
+Quarter ended
+June 30, 2023
+
+Seotember 30, 2022
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Segment Revenue
+Cash Management services
+Managed services
+Card services
+Less: Inter-segment Sales
+
+Total Segment Revenue
+II
+
+Half year ended
+Seotember 30, 2023
+Seotember 30, 2022
+Unaudited
+
+Unaudited
+
+Year ended
+March 31, 2023
+Audited
+
+3,605.44
+1,821.31
+239.41
+228.84
+5,437.32
+
+3,507.01
+1,641.85
+181.35
+214.60
+5,115 .61
+
+3,242.13
+1,555.89
+81.66
+162.96
+4,716.72
+
+7,112.45
+3,463.16
+420.76
+443.44
+10,552.93
+
+6,373.37
+3,017.67
+177.03
+318.40
+9,249.67
+
+13,262.80
+6,111.27
+469.24
+696.01
+19,147.30
+
+952.69
+361.73
+26.51
+1,340.93
+248.32
+
+938.54
+327.52
+13.76
+1,279.82
+167.55
+
+805.64
+316.15
+(0.89)
+1,120.90
+120.88
+
+1,891.24
+689.24
+40.27
+2,620.75
+415.87
+
+1,575.38
+612.30
+0.40
+2,188.08
+245.93
+
+3,363.14
+1,211.12
+32.36
+4,606.62
+547.48
+
+1,092.61
+
+1,112.27
+
+1,000.02
+
+2,204.88
+
+1,942.15
+
+4,059.14
+
+36.44
+46.90
+40.51
+1,135.44
+291.87
+843.57
+
+30.97
+35.91
+42.32
+1,136.83
+294.01
+842.82
+
+13.22
+15.47
+49.73
+978.98
+253.81
+725.17
+
+67.41
+82.81
+82.83
+2,272.27
+585.88
+1,686.39
+
+26.56
+26.22
+94.58
+1,900.35
+485.05
+1,415.30
+
+69.60
+77.58
+196.15
+4,010.17
+1,037.81
+2,972.36
+
+9,135.31
+7,512.26
+251.43
+5,635.37
+22,534.37
+
+8,960.71
+7,565.20
+305.17
+5,053.56
+21,884.64
+
+8,259.98
+7,797.26
+297.05
+3,348.11
+19,702.40
+
+9,135.31
+7,5 12.26
+251.43
+5,635.37
+22,534.37
+
+8,259.98
+7,797.26
+297.05
+3,348.11
+19,702.40
+
+8,294.32
+7,118.33
+261.28
+5,338.33
+21,012.26
+
+2,380.40
+2,565.12
+83.67
+471.36
+5,500.55
+
+2,317.99
+2,521.20
+92.40
+452.35
+5,383.94
+
+2,436.74
+2,976.42
+46.03
+268.18
+5,727.37
+
+2,380.40
+2,565.12
+83.67
+471.36
+5,500.55
+
+2,436.74
+2,976.42
+46.03
+268.18
+5,727.37
+
+2,433.14
+2,494.69
+53.87
+405.99
+5,387.68
+
+Segment Results
+Cash Management services
+Managed services
+Card services
+
+Total Segment Results
+Less: Unallocated corporate e><oenses
+
+Profit before other Income, Finance costs/
+Income and tax
+Add: Finance income
+Add: Other Income
+Less: Finance costs
+Profit before tax
+less: tax expenses
+Profit after tax attributable to equity
+shareholders
+Segment Assets
+cash Management services
+Managed services
+Card services
+Unallocated corporate assets
+Total Segment Assets
+Segment liabilities
+Cash Management services
+Managed services
+Card services
+Unallocated corporate Liabilities
+Total Segment Liabilities
+
+1. The Group has identified the followlng segments as reporting segments:
+1) Cash management services,
+2) Managed services and
+3) Card services
+a) Cash management services includes ATM cash management services; Retail cash management solutions, Cash in transit services for banks and other related services.
+b) Managed se rvices includes banking automation product deployment and AMC; Brown label ATMs and managed services for banks; Software solutions including multi-vendo r software and
+automation solutions and Remote monitoring Technology solutions.
+c) Card services includes revenue from trading in card and card personalization services.
+
+
+CMS INFO SYSTEMS LIMITED
+CIN: L45200MH2008PLC180479
+
+.,,.
+CMS
+
+Connect ing Comm erce
+
+Unaudited Consolidated Balance Sheet as at September 30, 2023
+("iinmillion)
+As at
+Srno
+
+Particulars
+
+September 30, 2023
+
+March 31, 2023
+
+Unaudited
+
+Audited
+
+ASSETS
+
+(1)
+a
+b
+C
+
+d
+e
+
+f
+g
+i
+ii
+
+h
+i
+j
+
+Non-current assets
+
+Property, plant and equipment
+Capital work-in-progress
+Right-of- use assets
+Goodwill
+Other intangible assets
+
+4,463.84
+212.80
+1,643.56
+2,060.77
+86.48
+1.81
+
+4,696.94
+203.13
+1,826.45
+2,060.77
+109.15
+0.24
+
+264.68
+380.13
+380.09
+188.06
+198.85
+
+337.55
+318.80
+368.60
+196.28
+112.15
+
+9,881.07
+
+10,230.06
+
+689.90
+
+741.70
+
+Bank balances other than (iii) above
+Other financial assets
+Other current assets
+Total current assets
+
+2,897.04
+6,786.22
+744.52
+792.09
+75.82
+667.70
+
+2,454.89
+5,260.03
+963.14
+599.38
+29.62
+733.44
+
+12,653.29
+
+10,782.20
+
+Total Assets
+
+22,534.36
+
+21,012.26
+
+Intangible assets under development
+Financial assets
+Investments
+Other financial assets
+Deferred tax assets (net)
+Income tax assets (net)
+Other non-current assets
+Total Non-current assets
+
+(2)
+
+Current assets
+
+a
+b
+i
+ii
+iii
+iv
+
+Inventories
+
+C
+
+d
+
+(1)
+
+Financial assets
+Investments
+Trade receivables
+Cash and cash equivalents
+
+Equity and Liabilities
+Equity
+
+a
+
+Equity share capital
+
+b
+
+Other equity
+
+1,565.11
+15,468.70
+
+1,544.00
+14,080.55
+
+Total equity attributable to equity share holders of the Company
+
+17,033.81
+
+15,624.55
+
+1,363.63
+218.78
+2.85
+
+1,528.03
+211.12
+6.14
+
+1,585.26
+
+1,745.29
+
+511.50
+
+505.33
+
+Dues of creditors other than micro enterprises and small enterprises
+Other financial liabilities
+Other current liabilities
+Provisions
+
+57.72
+2,473.64
+538.54
+288.42
+45 .47
+
+51.74
+2,200.40
+597.35
+255.50
+32.10
+
+Total current liabilities
+
+3,915.29
+
+3,642.42
+
+Total Liabilities
+
+22,534.36
+
+21,012.26
+
+(2)
+
+Liabilities
+Non-current liabilities
+
+a
+i
+b
+C
+
+Financial liabilities
+Lease liabilities
+Provisions
+Other non- current Liabilities
+Total Non-current liabilities
+Current Liabilities
+
+a
+i
+ii
+
+Financial liabilities
+Lease liabilities
+Trade payables
+Dues of micro enterprises and small enterprises
+
+iii
+b
+C
+
+r; ~
+-;
+
+entral BW!~ aM
+\'1
+North CW,Y't
+Nesco lTPa 4
+Nesco Centi,
+Wrnern Express ,gnway,
+j
+(}
+Goregaon {East).
+ei,
+~ Mumbai • 400 063
+
+*I
+
+*
+
+,<::-
+
+1:::
+
+I~0
+
+?.
+~'ti
+&,-ed Acco\).~
+
+SYst.
+
+:'?
+
+c~
+
+.Q.
+
+*
+
+
+CMS INFO SYSTEMS LIMITED
+CIN : L45200MH2008PLC180479
+
+.,,,,,
+CMS
+
+Con necting Co mm e,ce
+
+Unaudited Consolidated statement of Cash Flows for the half year ended September 30, 2023
+
+Sr no
+A
+
+Particulars
+Cash flow from operating activities
+Profit before tax
+Adjustments for:
+
+('fin million)
+For the period ended
+September 30, 2023
+September 30, 2022
+Unaudited
+Unaudited
+
+2,272.27
+
+1,900.35
+
+514.59
+213.05
+(0.37)
+(4.93)
+179.63
+255.57
+(8.77)
+(2.10)
+13.37
+4.80
+(67.41)
+{18.13)
+(48.84)
+139.59
+82.83
+3,525.15
+
+434.25
+205.08
+3.03
+(1.76)
+431.75
+5.91
+(8.67)
+(5.39)
+3.56
+6.01
+(26.57)
+(6.36)
+(4.06)
+46.30
+94.58
+3,078.01
+
+283.11
+22.51
+51.80
+(1,961.39)
+(233.43)
+1,687.75
+(589.75)
+1,098.00
+
+(411.93)
+14.74
+(210.41)
+(953.53)
+122.90
+1,639.78
+(439.98)
+1,199.80
+
+12.29
+(411.03)
+(5,962.60)
+5,675.46
+(598.30)
+651.50
+(632.68)
+
+8.72
+(1,325.79)
+(4,693.68)
+5,191.80
+{330.91)
+325.20
+(824.66)
+
+Net cash flow (used in)/from financing activities (C)
+
+325.47
+(743.43)
+(82.52)
+(183.46)
+(683.94)
+
+113.92
+(154.06)
+(0.07)
+(94.51)
+(162.30)
+(297.02)
+
+Net Increase/ (decrease) in cash and cash equivalents (A+B+C)
+
+(218.62)
+
+78.12
+
+Cash and cash equivalents at the beginning of the period
+
+963.14
+
+643.47
+
+Cash and cash equivalents at the end of the period
+
+744.52
+
+721.59
+
+2.55
+122.00
+
+12.00
+-
+
+399.97
+220.00
+744.52
+
+709.59
+721.59
+
+Depreciation and amortisation on Property,plant and equipment and Intangible asset
+Depreciation on Right-of-use assets
+Unrealised foreign exchange (gain)
+Lease rent concession
+Impairment allowance for bad and doubtful receivables and deposits
+Bad debts written off
+Profit on disposal of property, plant and equipment (net)
+Sundry balances written back
+Impairment for doubtful claims receivables
+Insurance claims recievables written off
+Finance income
+Profit on sale of current investments
+Net change in fair value of current investments measured at FVTPL
+Employee stock option compensation cost
+Finance costs
+
+Cash generated from operations before working capital changes
+Adjustments for:
+(Decrease)/lncrease in trade payables and other liabilities
+Increase in provisions
+(Increase)/ Decrease in inventories
+
+Increase in trade receivables
+Decrease/ (Increase) in other assets and prepayments
+
+Cash flow generated from operations
+Taxes paid (net of refunds)
+
+Net cash flow generated from operating activities (A)
+B
+
+Cash flows from investing activities
+Proceeds from sale of property, plant and equipment
+Purchase of property, plant and equipment,lntangible assets
+Investments in mutual funds and non convertible debentures
+Proceeds from redemption of mutual funds and Debentures
+Investment in deposits with banks
+Proceeds from maturity of deposits with banks
+Net cash flow (used in) investing activities (B)
+
+C
+
+Cash flows from financing activities
+Proceeds from issue of equity shares
+Dividend paid
+Finance costs
+Finance costs on lease liability
+Payment of principal portion of lease liabilities
+
+Components of cash and cash equivalents:
+Cash on hand
+Cheque in hand
+
+Balance with Bank:
+Balance with current accounts
+In deposits account with original maturity of less than three months
+
+Cash and cash equivalents at the end of the period
+
+
+Notes to the Unaudited Consolidated financial results:
+
+1
+
+The above unaudited consolidated financial results of CMS Info Systems Limited ("the Holding Company" or 'The Parent" ) and its
+subsidiaries (the Holding Company and its subsidiaries together referred to as "the Group") have been prepared in accordance with the
+Indian Accounting Standard ("Ind AS") as prescribed under Section 133 of the Companies Act, 2013, read with the relevant rules
+thereunder and in terms of Regulations 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)
+Regulations, 2015 as amended.
+
+2
+
+The above unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2023 have been reviewed by the
+Audit Committee and approved by the Board at its meeting held on October 25, 2023. The Statutory Auditors of the Company have
+carried out the Limited Review of the aforesaid results and have issued an unmodified opinion on the above results ..
+
+3
+
+During the half year ended, the Holding Company has granted 8,000,000 options under CMS Employees Stock Option Plan 2023 to
+identified employees. Employee benefits expense for the quarter ended September 30,2023, June 30, 2023 and September 30,2022
+includes ESOP expense amounting to INR 105.68 Million, INR 33.91 Million and INR 20.75 Million respectively and for the half year
+ended September 30,2023 and September 30,2022 the charge was INR 139.59 Million and INR 46.30 Million respectively. The total
+charge for the year ended March 31, 2023 was INR 92.80 Million.
+
+4
+
+The above Financial Results of the Group are available on the Holding company's website www.cms.com and also on the website of BSE
+i.e. www.bseindia.com and NSE i.e. www.nseindia.com, where the shares of the Company are listed.
+
+For and on behalf of the Board of Directors
+
+™~I~
+Raj ivKaul
+
+,.---
+
+Executive Vice Chairman, Whole Time Director & CEO
+Place: Mumbai
+Date: October 25, 2023
+
+
+Annexure II
+
+8 SR & Co. LLP
+Chartered Accountants
+
+14th Floor, Central B Wing and North C Wing
+Nesco IT Park 4, Nesco Center
+Western Express Highway
+Goregaon (East), Mumbai - 400 063, India
+Telephone: +91 (22) 6257 1000
+Fax: +91 (22) 6257 1010
+
+Limited Review Report on unaudited standalone financial results of CMS Info
+Systems Limited for the quarter ended 30 September 2023 and year to date results
+for the period from 1 April 2023 to 30 September 2023 pursuant to Regulation 33 of
+Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015, as amended
+To the Board of Directors of CMS Info Systems Limited
+1.
+
+We have reviewed the accompanying Statement of unaudited standalone financial results of CMS
+Info Systems Limited (hereinafter referred to as "the Company") for the quarter ended 30 September
+2023 and year to date results for the period from 1 April 2023 to 30 September 2023 ("the Statement").
+
+2.
+
+This Statement, which is the responsibility of the Company's management and approved by its Board
+of Directors, has been prepared in accordance with the recognition and measurement principles laid
+down in Indian Accounting Standard 34 "Interim Financial Reporting" ("Ind AS 34"), prescribed under
+Section 133 of the Companies Act, 2013, and other accounting principles generally accepted in India
+and in compliance with Regulation 33 of the Securities and Exchange Board of India (Listing
+Obligations and Disclosure Requirements) Regulations, 2015, as amended ("Listing Regulations").
+Our responsibility is to issue a report on the Statement based on our review.
+
+3.
+
+We conducted our review of the Statement in accordance with the Standard on Review Engagements
+(SRE) 2410 "Review of Interim Financial Information Performed by the Independent Auditor of the
+Entity", issued by the Institute of Chartered Accountants of India. A review of interim financial
+information consists of making inquiries, primarily of persons responsible for financial and accounting
+matters, and applying analytical and other review procedures. A review is substantially less in scope
+than an audit conducted in accordance with Standards on Auditing and consequently does not enable
+us to obtain assurance that we would become aware of all significant matters that might be identified
+in an audit. Accordingly, we do not express an audit opinion .
+
+4.
+
+Based on our review conducted as above, nothing has come to our attention that causes us to believe
+that the accompanying Statement, prepared in accordance with the recognition and measurement
+principles laid down in the aforesaid Indian Accounting Standard and other accounting principles
+generally accepted in India, has not disclosed the information required to be disclosed in terms of
+Regulation 33 of the Listing Regulations, including the manner in which it is to be disclosed, or that it
+contains any material misstatement.
+
+For B S R & Co. LLP
+Chartered Accountants
+
+Partner
+Membership No.: 112554
+
+Mumbai
+25 October 2023
+
+UDIN:23112554BGWSCR1952
+
+Registered Office:
+B s R & Co. (a partnership firm with Registration No. BA61223) converted into B s R & Co. UP (a
+Limited Liability Partnersh ip with LLP Registration No. AAB-8181) with effect from October 14, 2013
+
+14th Floor, Central B Wing and North C VVing, Nesco IT Park 4, Nesco
+Center, Western Express Highway, Goregaon (East), Mumbai~ 400063
+
+Page 1 of 1
+
+
+..,
+
+CMS INFO SYSTEMS LIMITED
+
+CMS
+
+CIN : L45200MH2008PLC180479
+
+Connecting Commerce
+
+Unaudited Standalone financial results for the quarter and half year ended September 30, 2023
+
+Quarter ended
+Sr No.
+
+I
+1
+2
+
+Particulars
+
+Revenue from operations
+Other income
+
+2
+3
+4
+5
+6
+7
+8
+
+Septe mbe r 30, 2022
+
+Seotember 30 2023
+
+September 30 2022
+
+March 31 2023
+
+Unaudited
+
+Unaudited
+
+Unaudited
+
+Unaud ited
+
+Aud ited
+
+4,565.68
+
+4,173.91
+
+9,431.76
+
+8,168.05
+
+17,038.04
+
+23.43
+41.57
+4,931.08
+
+23.33
+34.53
+4,623.54
+
+9.50
+11.26
+4,194.67
+
+46.76
+76.10
+9,5S4.62
+
+18.84
+167.18
+8,354.07
+
+57.34
+210.43
+17,305.81
+
+287.72
+
+228.90
+
+339.68
+
+516.62
+
+635.77
+
+1,132.07
+
+81.45
+
+3.65
+
+15.11
+
+85.10
+
+36.07
+
+29.67
+
+338.03
+40.17
+344.10
+1,380.99
+345.69
+1,156.91
+3,975.06
+
+256.23
+41.69
+343.84
+1,318.22
+322.51
+1,092.20
+3,607.24
+
+231.53
+49.23
+321.91
+1,202.97
+345.99
+887.34
+3,393.76
+
+594,26
+81.86
+687.94
+2,699.21
+2,249. 11
+7,582.30
+
+438.54
+93.57
+600.37
+2,344.95
+662.13
+1,827.74
+6,639.14
+
+909.59
+190.95
+1,241.87
+4,864.08
+1,285.23
+4,001.54
+13,655.00
+
+956.02
+
+1,016.30
+
+800.91
+
+1,972.32
+
+1,714.93
+
+3,650.81
+
+Current tax
+Tax adju stment of earlier year
+
+280.30
+
+224.80
+
+214.30
+
+505.10
+
+425 .00
+
+Def erred tax (credit)/charge
+Total tax expense
+
+(36.03)
+244.27
+
+38.18
+262.98
+
+(7. 63)
+206.67
+
+2.15
+507.25
+
+(23.33)
+401.67
+
+965.50
+1.26
+(70.02
+896.74
+
+Profit f or the period/ year attributable t o equity
+
+711.75
+
+753.32
+
+594.24
+
+1,465.07
+
+1,313.26
+
+2,754.07
+
+(0.77)
+0.19
+(0.58)
+
+(0.76)
+0.19
+(0.57)
+
+0.03
+(0,01
+0.02
+
+(1.53)
+0.38
+(1.15)
+
+0.06
+10.011
+0,05
+
+(3.05)
+0.77
+(2.28)
+
+711.171
+
+752.751
+
+594.26
+
+1,463.921
+
+1,313 .31
+
+2,751.79
+
+1,565.11
+
+1,544.00
+
+1,540.64
+
+1,565. 11
+
+1,540.64
+
+1,544.00
+13,423.11
+
+Expenses
+Purchase of t raded goods
+
+Changes in inventories of finished goods (including stock in
+trade)
+Employee benefits expenses (Refer note 3)
+Finance costs
+Depreciation and amortization expense
+Service and secu rity charges
+Vehicle maintenance, hire and fuel cost
+Other expenses
+Total Exoenses
+
+Ill
+
+June 30, 2023
+
+Unaudited
+
+4,866.08
+
+Finance income
+Other.;
+
+1
+
+SeDtember 30, 2023
+
+Income
+
+Total Income
+II
+
+(llll:in million)
+Year ended
+
+Half year ended
+
+Profit before tax
+Tax expense
+
+668,20
+
+shareholders
+Other com prehensive income ('OCI')
+Items that will not be reclassified to profit or loss
+Remeasurement gains/(losses) on defined benefit plans
+Taxes on above
+Other comprehensive income/(loss) for the period/ year
+I(net of tax)
+Total Comprehensive Income for t he period/ year
+Paid up equity share capital
+{Face value ll:: 10 per share)
+Other equity
+Earning per equity share (Face value of II: 10 each)
+fnon annualized for auarter & half vear ended)
+Basic (in~)
+Diluted {int!)
+
+4.581
+4.42 1
+
+4.881
+4.68
+
+3.86 1
+3.74 1
+
+9.46
+9.11
+
+8.55
+8.26 1
+
+17.90
+17.30
+
+
+CMS INFO SYSTEMS LIMITED
+CIN : L45200MH2008PLC180479
+
+.,,,,,.
+CMS
+
+Connecting Com m erce
+
+Unaudited Standalone Balance Sheet as at September 30, 2023
+("in million)
+As at
+Srno
+
+Particulars
+
+September 30, 2023
+Unaudited
+
+March 31, 2023
+Audited
+
+ASSETS
+(1)
+
+Non-current assets
+
+a
+b
+
+Property, plant and equipment
+Capital work-in-progress
+Right-of- use assets
+Goodwill
+
+C
+
+d
+e
+f
+g
+
+i
+ii
+h
+i
+
+4,203.85
+203.38
+1,636.89
+1,227.03
+59.77
+1.81
+
+4,406.43
+198.30
+1,817.22
+1,227.03
+76.49
+0.24
+
+1,943.05
+246.33
+246.50
+183.72
+198.85
+10,151.18
+
+1,967.43
+287.89
+248.26
+181.43
+112.15
+10,522.87
+
+689 .91
+
+741.70
+
+Total current assets
+
+2,415.51
+6,040.80
+407.50
+743.57
+95 .97
+41.46
+672.74
+11,107.46
+
+2,289.05
+4,505.32
+481.98
+565.57
+200.77
+11.32
+647.98
+9,443.69
+
+Total Assets
+
+21,258.64
+
+19,966.56
+
+1,565.11
+14,587.56
+16,152.67
+
+1,544.00
+13,423.11
+14,967.11
+
+1,357.84
+37.35
+
+1,519.43
+31.87
+
+Other intangible assets
+Intangible assets under development
+Financial assets
+Investments
+Other financial assets
+Deferred tax assets (net)
+Income tax assets (net)
+
+j
+
+Other non-current assets
+Total Non-current assets
+
+(2)
+
+Current assets
+
+a
+b
+i
+
+Inventories
+
+ii
+
+Trade receivables
+Cash and cash equivalents
+Bank balances other than (iii) above
+Loans
+Other financial assets
+Other current assets
+
+iii
+iv
+V
+
+C
+
+d
+
+Financial assets
+Investments
+
+Equity and Liabilities
+
+(1)
+
+Equity
+
+a
+b
+
+Equity share capital
+Other equity
+Total equity attributable to equity share holders of the Company
+
+(2)
+
+Liabilities
+Non-current liabilities
+
+a
+i
+b
+C
+
+Financial liabilities
+Lease liabilities
+Provisions
+Other non-current liabilities
+
+2.85
+
+6.14
+
+1,398.04
+
+1,557.44
+
+504.56
+
+498.38
+
+Provisions
+Total current liabilities
+
+49.15
+2,720.65
+200.74
+221.29
+11.54
+3,707.93
+
+47.14
+2,381.17
+326.15
+179.20
+9.97
+3,442.01
+
+Total Liabilities
+
+21,258.64
+
+19,966.56
+
+Total Non-current liabilities
+Current Liabilities
+
+a
+i
+
+Financial liabilities
+Lease liabilities
+
+ii
+
+iii
+
+b
+
+~
+
+!)
+
+Trade payables
+Dues of micro enterprises and small enterprises
+Dues to creditors other than micro enterprises and small enterprises
+Other financial liabilities
+Other current liabilities
+
+ii..Co"':~
+
+1>,.0 / 14thfloor~<,-o~
+IV/ r.ent;a, BWino and'\ - \;
+
+!\O Syst@
+
+i;~
+,0
+
+;ll
+
+V
+
+·Q.
+
+*
+
+
+CMS INFO SYSTEMS LIMITED
+CIN : L45200MH2008PLC180479
+
+.,,,.
+CMS
+
+Connecting Commerce
+
+Unaudited Standalone statement of Cash Flows for the half year ended September 30, 2023
+(~ in millionl
+For the period ended
+Srno
+
+A
+
+Particulars
+
+cash flow from operating activities
+Profit before tax
+Adjustments for:
+Depreciation and amortisation on Property,plant and equipment and Intangible asset
+Depreciation on Right-of-use assets
+Unrealised foreign exchange gain
+Bad debts written off
+Impairment allowance for bad and doubtful receivables and deposits
+Profit on disposal of property, plant and equipment (net)
+Sundry credit balances written back
+Impairment for doubtful claims receivables
+l nsurance claims receivables written off
+
+Lease rent concessions
+Finance income
+
+September 30, 2023
+Unaudited
+
+September 30, 2022
+Unaudited
+
+1,972.32
+
+1,714.93
+
+477.45
+210.49
+(0.37)
+225.82
+168.31
+(6.40)
+(2.07)
+13.37
+2.72
+(4.93)
+(46.76)
+
+398.28
+202.08
+3.03
+4.06
+421.26
+(6.18)
+(5.39)
+
+(16.51)
+(46.20)
+139.59
+81.86
+3,168.69
+
+6.01
+(1.76)
+(18.84)
+(150.12)
+(3.60)
+(0.12)
+46.30
+93 .57
+2,703.51
+
+285.97
+5.48
+51.79
+(1,929.61)
+(204.54)
+1,377.78
+(507.39)
+
+(284.59)
+2.82
+(215.95)
+(776.81)
+207.42
+1,636.40
+(376.80)
+
+870.39
+
+1,259.60
+
+9.84
+(404.00)
+(4,766.33)
+4,730.08
+(500.83)
+612.92
+(583.95)
+637.85
+
+6.32
+(1,219.72)
+(4,474.41)
+4,738.78
+(81.32)
+59.19
+(12.57)
+30.83
+150.12
+(802.78)
+
+Dividend Received
+Profit on sale of current investments
+Net change in fair value of current investments measured at FVTPL
+Employee stock option compensation cost
+Finance costs
+Cash generated from operations before working capital changes
+
+Adjustments for:
+Increase/ (Decrease) in trade payables and other liabilities
+Increase in provisions
+Decrease I (Increase) in inventories
+Increase in trade receivables
+{Increase)/ Decrease in other assets and prepayments
+
+Cash flow generated from operations
+Direct taxes paid (net of refunds)
+
+Net cash flow generated from operating activities (A)
+B
+
+cash flows from investing activities
+Proceeds from sale of property, plant and equipment
+Purchase of property, plant and equipment,lntangible assets
+Investments in mutual funds and non convertible debentures
+Proceeds from redemption of mutual funds and non convertible Debentures
+Loan given to subsidiary
+Repayment of loan from subsidiary
+Investment in deposits with banks
+Proceeds from maturity of deposits with banks
+Dividend received
+
+Net cash flow (used inl investing activities (B)
+C
+
+(264.42)
+
+cash flows from financing activities
+Proceed from issue of equity shares
+Dividend paid
+
+325.47
+(743.43)
+
+Net cash flow (used inl/ from financing activities (C)
+
+(81.86)
+(180.63)
+(680.451
+
+113.91
+(154.06)
+(0.07)
+(93.50)
+(157.05)
+(290.771
+
+Net (decrease)/ Increase in cash and cash equivalents (A+B+C)
+
+(74.48)
+
+166.05
+
+cash and cash equivalents at the beginning of the period
+
+481.98
+
+396.74
+
+Cash and cash equivalents at the end of the period
+
+407.50
+
+562.79
+
+1.60
+122.00
+
+11.04
+
+283.90
+407.50
+
+551.75
+562.79
+
+Finance costs
+Finance costs on lease liabilities
+Payment of Principal portion of lease liabilities
+
+Components of cash and cash equivalents:
+Cash on hand
+Cheques in hand
+
+Balance with Bank:
+On current accounts
+
+cash and cash equivalents at the end of the period
+
+Standalone Statement of cash Flows has been prepared under the fndirect Method'as set out in Ind AS 7, 1Statement of cash Flows 1•
+
+
+Notes to the Unaudited Standalone financial results:
+
+1
+
+The above unaudited standalone financial results of CMS Info Systems Limited ("the Company'') have been prepared in accordance
+with the Indian Accounting Standard ("Ind AS") as prescribed under Section 133 of the Companies Act, 2013, read with the relevant
+rules thereunder and in terms of Regulations 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure
+Requirements) Regulations, 2015 as amended.
+
+2
+
+The above unaudited Standalone Financial Results for the quarter and half year ended September 30, 2023 have been reviewed by the
+Audit Committee and approved by the Board at its meeting held on October 25, 2023. The Statutory Auditors of the Company have
+carried out the Limited Review of the aforesaid results and have issued an unmodified opinion on the above results.
+
+3
+
+During the half year ended, the Company has granted 8,000,000 options under CMS Employees Stock Option Plan 2023 to identified
+employees. Employee benefits expense for the quarter ended September 30,2023, June 30, 2023 and September 30,2022 includes
+ESOP expense amounting to INR 105.68 Million, INR 33.91 Million and INR 20.75 Million respectively and for the half year ended
+September 30,2023 and September 30,2022 the charge was INR 139.59 Million and INR 46.30 Million respectively. The total charge for
+the year ended March 31, 2023 was INR 92.80 Million.
+
+4
+
+The above Financial Results of the Company are available on the Company's website www.cms.com and also on the website of BSE i.e.
+www.bseindia.com and NSE i.e. www.nseindia.com, where the shares of the Company are listed.
+For and on behalf of the Board of Directors
+
+CM5'o; s't J
+
+Executive Vice Chairman, Whole Time Director & CEO
+Place: Mumbai
+Date: October 25, 2023
+
+
+Annexure III
+Appointment of Mr. Debashis Dey as the Company Secretary and a whole‐time Key
+Managerial Personnel of the Company
+Sr.
+No.
+1.
+
+2.
+
+3.
+
+Particulars
+
+Details
+
+Reason for change viz.
+appointment, resignation,
+removal, death or otherwise
+Date
+of
+appointment/
+/reappointment/cessation
+(as applicable) & term of
+appointment/reappointment;
+Brief profile (in case of
+appointment);
+
+To fill the vacancy caused due to resignation of Mr.
+Praveen Soni as the Company Secretary and
+Compliance Officer of the Company.
+Wednesday, October 25, 2023
+
+Mr. Debashis Dey is a highly experienced
+professional with 20 years of expertise in Corporate
+Compliances,
+Law,
+Fundraising,
+Corporate
+Governance, Corporate Restructuring, and Investor
+Relations. A member of Company Secretaries of India
+(ICSI), Debashis holds Bachelors’ degrees in both,
+Commerce (B.Com) and Law (LLB) with an MBA in
+Finance from ICFAI University.
+He has previously worked with conglomerates
+including JSW Group, Piramal Group, Sun Pharma
+Group, and Wockhardt Group where his
+contributions have been instrumental in driving
+success and efficiency within the companies.
+
+4.
+
+Mr. Dey remains committed to achieving strategic
+objectives, maintaining regulatory compliance, and
+fostering strong relationships with stakeholders.
+Disclosure of relationships Not Applicable
+between directors (in case of
+appointment of a director)
+
+Regd. Office: T‐151, 5th Floor, Tower No.10, Sector‐11, railway station complex, CBD Belapur, Navi Mumbai‐ 400 614 | T: +91‐22‐4889 7400 | F: +91‐22‐4889 5177
+CMS Info Systems Limited |CIN: L45200MH2008PLC180479 | www.cms.com | E: contact@cms.com
+
+

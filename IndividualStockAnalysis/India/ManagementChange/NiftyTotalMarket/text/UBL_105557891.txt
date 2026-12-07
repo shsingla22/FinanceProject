@@ -1,0 +1,1002 @@
+July 17, 2023
+To,
+BSE Limited
+Corporate Relationship Department
+Phiroze Jeejeebhoy Towers
+Floor 25, Dalal Street,
+Mumbai - 400001
+Scrip: 532478
+
+National Stock Exchange of India Limited
+Listing Departments,
+Exchange Plaza, 5th Floor, P. No. C/1, G Block
+Bandra-Kurla Complex, Bandra (East),
+Mumbai – 400051
+Scrip: UBL
+
+Dear Sir,
+Sub: Business Responsibility and Sustainability Report for the Financial Year ended March 31, 2023
+In terms of the requirements of Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure Requirements)
+Regulations, 2015, as amended from time to time, we are submitting herewith the Business Responsibility and
+Sustainability Report (BRSR) for the Financial Year 2022-23. The BRSR also forms part of the Annual Report for the
+Financial Year 2022-23, submitted to the exchanges vide letter dated July 17, 2023.
+You are requested to kindly take the above information on record.
+Thanking you,
+Yours faithfully,
+For UNITED BREWERIES LIMITED
+Digitally signed
+Amit
+by Amit Khera
+Date: 2023.07.17
+Khera
+18:43:45 +05'30'
+__________________________
+
+AMIT KHERA
+Company Secretary and Compliance Officer
+
+Registered & Corporate Office: UB Tower, UB City, #24 Vittal Mallya Road, Bengaluru – 560001, INDIA
+Tel: (91-80) 45655000, Fax: (91-80) 22211964, 22229488, Email: ublinvestor@ubmail.com
+Corporate Identity Number: L36999KA1999PLC025195, Web Site: www.unitedbreweries.com
+
+
+Brew a Better India
+Sustainability Report FY 2022-23
+
+
+Statement from the leadership
+Dear Reader,
+We are pleased to present our Sustainability Report for
+FY 2022-23. At the heart of our corporate philosophy
+lies a deep responsibility towards the environment, the
+communities we serve, and our valued stakeholders.
+Our journey of becoming India’s most loved beer
+Company started in 1915 with just five breweries. Today,
+we have 211 breweries across 13 Indian states. In 2021,
+the HEINEKEN Company acquired a majority share and
+control of UBL, marking a significant milestone in UBL’s
+journey and allowing us to align our sustainability efforts
+with the Company’s broader vision. While UBL has a 108year history of being a responsible corporate citizen, this
+partnership with HEINEKEN further enabled us to scale
+up our sustainability initiatives and make an even greater
+positive impact. We are conscious that our growth potential
+extends far beyond our current accomplishments, and that
+is why we have integrated sustainability as a fundamental
+principle that guides our decision-making and shapes our
+long-term vision.
+To ensure the long-term success of our business and
+effectively adapt to the ever-changing external dynamics,
+we have carved our sustainability strategy called ‘Brew
+a Better India (BaBI)’, aligned with HEINEKEN’s ‘Brew
+a Better World 2030’ (BaBW) strategy. The strategy
+has been further contextualised to suit India’s unique
+challenges and market dynamics. This report will give you a
+comprehensive overview of this strategy, our performance,
+and our strides in driving positive change. We have taken
+a holistic approach to sustainability, addressing key areas:
+Environmental, Social and Responsible.
+Under BaBI’s environmental agenda, our ambition is to
+reach Net Zero in production (Scope 1 and 2) by 2030 and
+our entire value chain by 2040. We are proud to share that
+we have made significant progress towards these targets
+in the reporting year. We could meet 82.4% of our energy
+
+1
+
+2 breweries are currently non-operational
+
+278 | United Breweries Limited
+
+needs from renewable sources. We have been running a
+collaborative farming programme and have sourced 30%
+of our barley needs through our extended family of local
+farmers. Recognising the significance of water, our most
+valuable raw material, we have undertaken ten large water
+conservation projects across different parts of the country
+as part of our CSR initiatives. We also achieved one of
+our key KPIs to treat 100% of our brewery wastewater
+to ensure zero untreated discharges from our breweries.
+Under our goal to become zero waste-to-landfill for all our
+production sites by 2025, we have already become 94.3%
+waste-to-landfill free.
+Attracting a diverse, skilled, motivated talent with
+alignment to UBL’s value system is the foundation of people
+management. Under our social agenda, we are embracing
+inclusion and diversity to foster a culture of talent where
+people from all backgrounds feel included and can bring
+their whole selves to work. In the reporting year, 23%
+of our senior management were women. During the FY
+2022 - 23, we hired 310 employees, 30% of whom were
+women. We aim to ensure fair wages for employees by
+2024 and for contract workers by 2025.
+Being the market leader, we also understand our
+responsibility in promoting moderation in alcohol
+consumption and prioritising the well-being and safety of
+our consumers. In line with this, we have implemented
+carefully curated social programmes to drive moderation.
+Our product portfolio also offers our consumers to choose
+from our zero-alcohol options.
+By weaving sustainability into all aspects of our operations,
+we are dedicated to making a meaningful impact on
+the environment, our employees, and our consumers.
+Our relentless pursuit of these ambitions reflects our
+determination to build a better future for all. We
+recognise that sustainability is a journey, and this report is
+a transparent account of our progress, achievements, and
+areas where we still have work to do. We are committed to
+
+
+continuous learning, adaptation, and innovation as we navigate
+the evolving sustainability landscape.
+As we progress, we will continue to measure our progress
+and remain transparent in our sustainability reporting. We are
+committed to leveraging our influence, resources, and expertise
+to address our planet’s pressing challenges. We aim to meet
+and exceed regulatory requirements, demonstrating leadership
+and inspiring others to join us on this sustainability journey. We
+would also like to thank all our stakeholders for your trust and
+support. Your feedback and engagement are invaluable to us as
+we strive to impact the world positively.
+Regards,
+Sustainability Governance Body
+
+Sustainability Report 2023 | 279
+
+
+About the Report
+Overview of the Report
+
+Reporting Standards
+
+This report provides an overview of our
+sustainability performance during the FY
+2022-23 and outlines our sustainability
+strategy, ambitions, and performance
+against select Key Performance Indicators
+(KPIs). United Breweries Limited’s transparent
+and relevant disclosure of non-financial
+KPIs is aligned with HEINEKEN’s Brew a
+Better World (BaBW) 2030 strategy, which
+significantly elevates our ambition towards
+sustainability and responsibility.
+
+This report has been prepared with reference to
+the Global Reporting Initiative (GRI) Universal
+Standards 2021. A GRI index has been included
+to direct the users of this information to the
+non-financial performance disclosures in the
+Annual Report or on the Company website,
+as well as those included in this sustainability
+report.
+
+Reporting Scope and
+Boundary
+This Sustainability Report 2022-23 refers
+to the sustainability performance, key
+initiatives, and achievements from
+April 1, 2022, to March 31, 2023.
+The reporting boundary extends
+to all our 21* manufacturing
+plants across 13 states in India,
+48 offices and our corporate
+headquarters located in UB City,
+Bengaluru, Karnataka, India.
+
+*2 manufacturing units are currently
+non-operational
+
+280 | United Breweries Limited
+
+Disclaimer: The HEINEKEN global KPIs were
+audited by an external independent thirdparty with limited assurance. UBL India KPIs
+have not been independently audited for the
+reporting period.
+
+Responsibility Statement
+The report has been prepared by
+applying the reporting principles
+of
+materiality,
+stakeholder
+inclusiveness, sustainability context
+and completeness while ensuring
+accuracy, clarity, reliability and
+due timeliness in our reporting
+and data presented during the
+reporting period. Our report aims
+to provide credible information on
+our sustainability performance and
+practices. Our reporting standards
+align with best practices and help
+us communicate our sustainability
+achievements and challenges to
+our stakeholders.
+
+
+About United Breweries Limited
+Organisation brief
+United Breweries Limited (UBL) has consistently maintained
+its leadership position in market share and revenues. Our
+products comprise over 50% of the total beer market
+in India, and we continue to consolidate our leadership
+position year after year.
+As of March 31, 2023, we employ 2,737 people. Within
+the “executive” cohort of employees, which has a strength
+of 1,245, 17% are women. We are headquartered in UB
+City, Bengaluru, Karnataka, India. We also operate India’s
+largest brewery at Sangareddy, Telangana, with a daily
+manufacturing capacity of 360,000 litres.
+Our diverse portfolio of alcoholic and non-alcoholic
+beverages caters to varying consumer tastes and
+preferences. While our operations are spread across 13
+States in India and 21 manufacturing plants*, our global
+presence is felt with a manufacturing and supply license
+arrangement in the UK (with supplies to the European
+market), Australia, New Zealand, Singapore and Nepal.
+Our expansive geographical footprint and strategically
+located distribution network allow us to respond to the
+market demands with agility and dynamism for alcoholic
+and non-alcoholic beverages.
+
+family and a strong network of breweries in India, we are
+proud to be a part of the HEINEKEN Company now. Our
+association with the world’s leading international brewer
+has strengthened our brand position and eminence. It
+has also allowed us to leverage the synergistic strategic
+priorities of innovation, long-term brand investment,
+disciplined sales execution, and focused cost management.
+Our Sustainability Strategy - ‘Brew a Better India’, is
+aligned with HEINEKEN’s sustainability ambition- ‘Brew a
+Better World’, conceptualised to suit the Indian context.
+Together, we strive to continue to win in the market,
+delight consumers and customers, unlock future growth
+and make this world a better place.
+
+UBL has been at the forefront of the Indian beer industry
+over the last century. With our iconic Kingfisher brand
+
+*2 manufacturing plants are currently non-operational
+
+Sustainability Report 2023 | 281
+
+
+Our purpose and values
+As a purpose-led Company, UBL recognises its
+responsibility and accountability towards all stakeholders
+and the planet. We continuously seek opportunities to
+create a positive environmental and social impact through
+our products, processes, operations, and human capital
+development initiatives. To future-proof our business
+and consistently adapt to external dynamics, we have
+internalised HEINEKEN’s EverGreen strategy as our key
+lever to deliver the output. The EverGreen strategy is a
+bold decision to deliver long-term sustainable value for all
+stakeholders while navigating the ever-evolving business
+landscape and withstanding other disruptive external
+trends. UBL is committed to delivering superior and
+balanced growth and is confident of the same with its
+strong partner - HEINEKEN.
+The core of the EverGreen strategy is a shift from superior
+growth to superior and balanced growth. It is aligned with
+UBL’s vision of streamlining all business aspirations with
+the sustainability ethos.
+
+of the business to balance short-term delivery and longterm sustainability and achieve top-line growth along with
+maximising overall stakeholder value creation.
+At UBL, we intend to align with the EverGreen strategy
+by nurturing a Company-wide culture of sustainability through a bottom-up approach from the grassroots to the
+top by delivering best-in-class quality of products, giving
+due consideration to consumer preferences, leading trends
+in consumption, encouraging innovation and promoting
+cultural and social inclusiveness.
+
+Growth
+
+Profitability
+
+The EverGreen strategy is built on HEINEKEN’s value
+creation model, referred to as the Green Diamond - placing
+equal emphasis on business growth, profitability, capital
+efficiency, along with sustainability and responsibility. The
+Green Diamond aims to highlight the strategic prerogative
+
+Our purpose is our core
+reason for being, and it
+shapes our strategy and
+inspires people
+
+Capital
+Efficiency
+
+Sustainability
+and
+Responsibility
+
+We brew the joy of true
+togetherness to inspire a
+better world.
+
+Our values are what we stand for
+
+Passion
+
+Courage
+
+Care
+
+Enjoyment
+
+for consumers and
+customers
+
+to dream and
+pioneer
+
+for people and
+the planet
+
+of life
+
+282 | United Breweries Limited
+
+
+Ensuring quality in manufacturing process
+As beer producers, we prioritise providing our customers with high-quality, safely brewed
+products. Quality parameters and related checks are integral to our manufacturing
+processes right from the start of the value chain. We ensure that the procured raw
+materials are free from any adulterants. Our processes exclude manual handling to
+avoid possible contaminations. We have SCADA-based systems to check for quality
+parameters throughout the process. We ensure that all our active operations comply
+with Food Safety and Standards (Alcoholic Beverages Standards) Regulation, 2018. All
+our manufacturing facilities have been audited and certified to ISO 22000:2005 (Food
+Safety Management System) standards. We have FSSC Q 22000 v 5.1 - Food safety
+system certification. Our external and independent TUV Nord and Intertek auditors
+have validated these rigorous checks and safeguards.
+
+All our manufacturing
+facilities have been
+audited and certified to
+ISO 22000:2005 (Food
+Safety Management
+System) standard. We
+have FSSC Q 22000 v
+5.1 - Food safety system
+certification.
+
+Our quality management team is thoughtfully structured, with the reporting lines
+leading directly to the Managing Director & CEO. For each of our breweries, a Quality
+Assurance Manager oversees the day-to-day aspects of quality management. The team
+functions based on the guidance provided in our internal quality manual. The manual
+details the data, specifications, and instructions related to quality criteria in every step
+of the brewing process.
+We also comply with HEINEKEN’s quality standards - the Labstar Star Systems (LSS).
+This quality system has been designed to align with the “first time right” principle in
+production environments. It focused on the reliability, efficiency and continued quality
+improvement of the physical/chemical analyses and sensory and microbiology results.
+The system is based on the ISO 17025 standard, which covers the accreditation of a
+laboratory for managerial and technical aspects. Three of our breweries are certified
+under Laboratory Star System (LSS 2) by the HEINEKEN global team. The certification
+process for the rest of the breweries will continue as per plan in the upcoming financial
+year.
+
+Sustainability Report 2023 | 283
+
+
+Economic Contribution
+A report by Oxford Economics published in January 2022
+assessing the beer sector’s economic contribution across
+its value chain indicated that the industry contributed
+$9.3 billion towards India’s GDP in 2019 which is 1.67%
+of the country’s GDP. During the same year, the sector also
+generated 1.2 million jobs and contributed $5.5 billion in
+taxes in India.3
+Apart from generating considerable revenue through
+excise duties, VAT, fees, and other taxes towards the State
+exchequer, the Beer Industry immensely contributes to
+the economy as we share a symbiotic relationship with
+farmers. The industry is one of the largest procurers
+of barley, wheat, maize, etc., providing the farmer
+community with scientific support and reasonable price.
+We also help create significant economic value across our
+logistics, packaging, hospitality, and tourism supply chain.
+Some key economic contributions of the beer industry
+include investments made in breweries, employment
+generated in manufacturing and distribution operations,
+the contribution of taxes to the exchequer, boosting
+tourism by engaging with the hospitality sector and
+providing avenues of growth for the entire supply chain.
+Tax Contributions
+Statutory taxation is an effective way of distributing
+wealth and contributing towards the development of
+communities. We give immense importance to the ethical
+conduct of business and follow fully compliant practices
+related to taxation.
+
+For FY 2022-23, we paid INR 1,197 million as direct taxes
+to the Government. Apart from direct tax contributions,
+in FY2022-23, we paid INR 1,18,107 million as indirect
+taxes generated through the sale of beer, contributing
+significantly to the state exchequers.
+Employment Generated
+We directly employ 2,737 people for our operations
+across the country, providing an impetus to other business
+activity at a hyper-local level and related employment and
+livelihood generation. Our employee strength has grown
+yearly, and we continue contributing to the country’s
+economic growth. To fulfil our key ambition of ensuring
+a fair and safe workplace, we will assess fair wages for
+executives and permanent workers and equal pay for
+equal work parameters. We plan to bridge any gaps by
+2024. Going beyond our direct employees, we will assess
+our contract workers for fair wages in 2024 and bridge
+any gaps by 2025.
+Gains throughout the value chain
+Our operations need a continuous supply of raw materials
+and other services for smooth functioning. We proudly
+state that a significant quantity of our key raw material,
+barley, is procured directly from farmers and farmerproducer organisations. Further, we engage with 216
+partners to support us on value chain activities such as
+transport and packaging, who benefit economically from
+our operations. We have also incorporated environmental
+criteria within our supplier due diligence framework for all
+our new suppliers. We also create economic value for our
+co-communities near our breweries through CSR projects.
+
+3
+
+284 | United Breweries Limited
+
+https://globalbeer.microsite.oxfordeconomics.com/
+
+
+Economic Value Generated, Distributed and Retained
+The below table summarises the economic value generated by us:
+Item
+
+Stakeholder
+
+FY 2022-23 (Rs Mn)
+
+Direct Economic Value generated
+Revenue Generated
+
+75,410
+All stakeholders
+
+75,410
+
+Economic Value Distributed
+
+72,793
+
+Operating Expenses
+
+Suppliers & Contractors
+
+62,782
+
+Employee Wages
+
+Employees
+
+5,914
+
+Payment to providers of capital
+
+Shareholders & investors
+
+2,822
+
+Payments to govt.
+
+Government
+
+1,197
+
+Community Investments
+
+Local Communities
+
+78
+
+Economic Value Retained
+
+2,617
+
+GRI 201-1
+
+75,410
+Economic Value
+Generated
+(Revenue from
+sales)
+
+62,782
+
+Suppliers & Contractors
+
+5,914
+
+Employee Wages
+
+2,822
+
+Investors & Lenders
+
+1,197
+
+Taxes
+
+All figures are in INR million
+
+78
+
+Community Investments
+
+2,617
+
+Economic Value Retained
+
+Sustainability Report 2023 | 285
+
+
+Our vision is to Brew a Better World
+and India
+Brew a Better World (BaBW)
+Being a global leader in the brewing industry, HEINEKEN recognises the need for sustainable practices to secure a better
+future for both people and the planet. With an ambitious vision of environmental stewardship, social responsibility,
+economic growth and value creation for all stakeholders, HEINEKEN has conceived its ‘Brew a Better World 2030’
+strategy. This strategy provides an overview of our sustainability agenda, specifically highlighting the focus areas and
+tangible KPIs adopted by all operating companies (with contextual adaptations and market maturities) to drive a positive
+change across the ecosystem.
+The BaBW strategy is founded upon three pillars- environmental, social, and responsible- guiding HEINEKEN and
+its operating companies. These pillars steer HEINEKEN’s ambitions and bring them to life contextually through local
+initiatives.
+The BaBW ambition has set a new aspirational benchmark across the three pillars, nine ambition areas and twenty-two
+KPIs. These KPIs are measurable and concrete and serve as a north-star to measure our progress. ‘Raise the Bar 2030’
+reflects the increased ambition of our new action plan.
+We aim to maximise our positive impact on the environment and society and limit the potential negative effects of our
+business and supply chain. Through this, we also acknowledge our dependence on the planet, the importance of the
+principles of circularity in business and our aim to create a better world for everyone.
+
+Brew a Better India (BaBI)
+
+NMENTAL
+O
+R
+VI
+N
+
+ho
+
+ic
+
+e
+
+RE
+
+Sa
+
+Im
+pa
+ct
+
+Al
+
+y
+wa
+
+s
+
+a
+
+C
+
+ss Ha
+
+d re
+
+SP
+
+A
+CI m
+SO fe Co
+
+L
+
+m
+un
+ity
+
+Ad
+
+BREW
+A BETTER
+INDIA
+
+r m ful Use
+
+Mo
+
+de
+
+O N S I B L E r a ti o n
+
+E
+
+Ne
+tZ
+e
+
+ro
+
+Healthy Water
+she
+ds
+
+&
+Fair
+
+286 | United Breweries Limited
+
+ity
+lar
+rcu
+Ci
+
+Diversity
+
+Aligned to HEINEKEN’s ‘Brew a Better World
+2030’ strategy, UBL has carved out its ‘Brew a
+Better India’ (BaBI) strategy, contextualising to
+India’s unique challenges and market dynamics.
+As a landmark moment for the Company, we
+have set an ambitious strategy highlighting our
+sustainability vision, key focus areas, and KPIs.
+Mechanisms have been implemented to ensure
+that all levels of the Company leadership are
+actively involved in the sustainability and
+responsibility agenda. Transparent reporting
+and stakeholder communication is key to
+demonstrating our performance against these
+goals. Thus, we have aligned our non-financial
+disclosures in this report to the overall BaBW
+strategy while ensuring correct representation
+in the India-specific context. Our BaBI strategy
+articulates a progressive vision for the Company,
+and our sustainability governance mechanism
+provides an effective review framework to
+assess performance against these ambitions.
+
+
+Our Ambition
+Environmental
+Reach net zero
+carbon
+
+• Reach net zero in production (Scope 1 and 2) by 2030
+
+Maximize
+circularity
+
+• Zero waste to landfill for all our production sites by 2025
+
+• Reach net zero across our value chain by 2040
+
+• Turn waste into value and close material loops throughout the value chain
+• Fully balance water used in our products in water-stressed areas by 2030
+
+Towards healthy
+watersheds
+
+• Maximise reuse and recycling in water-stressed areas by 2030
+• Reduce average water usage to 2.6 hl/hl in water-stressed areas, and 2.9
+hl/hl worldwide by 2030
+
+Social
+Embrace inclusion
+& diversity
+
+• Gender balance across senior management: 25% women by 2025, 30%
+by 2030
+• 100% of our managers will be trained in inclusive leadership by 2023
+• Equal pay for equal work by 2024
+
+A fair & safe
+workplace
+
+• Ensure fair wages for employees by 2024
+• Ensure fair wages and living standards for contract workers by 2025
+• Leadership capacity to drive zero fatal accidents and serious injuries
+
+Positive impact in
+our communities
+
+• Social impact initiatives every year
+
+Responsible
+Always a
+choice
+
+• A zero-alcohol option for two strategic brands
+• Clear and transparent consumer information on 100% of our products in
+scope by 2024
+
+Address harmful
+use
+
+• A partnership to address alcohol-related harm
+
+Make
+moderation cool
+
+• 10% of Heineken® media spend invested every year in responsible
+consumption campaigns
+
+Sustainability Report 2023 | 287
+
+
+Stakeholder engagement
+Our stakeholder engagement mechanism is built upon trust, transparency, accountability and credibility. Continuous
+engagement through various mechanisms enables us to identify their key concerns, prioritise them, and incorporate
+them into our sustainability strategy.
+During the reporting period, we conducted our stakeholder engagement as a part of our sustainability strategy. Our
+key stakeholder groups include but are not limited to customers (including consumers), local community, value chain
+partners, Government, investors and shareholders, management and employees and workers. The diverse nature of our
+stakeholders necessitates different modes of engagement driven proactively by the respective business functions. The
+engagement process with our key stakeholders in the reporting period has been highlighted in the table below.
+
+The diverse nature of our
+stakeholders necessitates different
+modes of engagement, driven
+proactively by the respective
+business functions
+
+Key Stakeholder
+Groups
+
+Mode of Engagement
+
+Frequency of
+Engagement
+
+Key expectations
+
+• Emails & Website
+
+• Need basis
+
+• Business continuity
+
+• Distributor meetings
+
+• Periodically
+
+• Support and collaboration
+
+External Stakeholders
+Customers (includes
+consumers)
+
+• Business growth
+
+• Market visits
+• Outlet activation on
+campaign-basis
+• Events
+Communities
+
+• Community events
+
+• Monthly
+
+• CSR project activities
+
+• Need basis
+
+• Community development
+programmes
+• Improvement of social
+infrastructure
+• Economic and social
+empowerment
+
+Value chain partners • Supplier meetings
+(Suppliers/Vendors) • Mutual visits
+• Events
+
+• Monthly
+• Quarterly
+
+• Mutual beneficial
+relationship
+
+• Annually
+• Need basis
+
+Governments
+
+• Meetings
+
+288 | United Breweries Limited
+
+• Need basis
+
+• Support and collaboration
+
+
+Investors and
+shareholders
+
+• Meetings
+
+• Annually
+• Periodically
+
+• Enhanced return on
+investment
+• Lowering capital risks
+• Business continuity
+
+Other External
+Stakeholders
+
+• Meetings and events
+
+• Periodically
+
+• Support and collaboration
+• Business growth
+
+Internal Stakeholders
+Management
+
+• Events
+
+• Monthly
+
+• Meetings
+
+• Quarterly
+
+• Enhanced business
+performance
+
+• Annually
+• Need basis
+Employees and
+workers
+
+• Monthly and quarterly
+meet
+
+• Quarterly
+
+• Personal development
+
+• Annually
+
+• Health and safety
+
+• Personal review and visits
+
+• Need Basis
+
+• Surveys
+
+• Grievance resolution
+mechanism
+
+• Training
+
+• Engagement
+
+• Events
+
+Sustainability Report 2023 | 289
+
+
+Materiality Assessment
+An important outcome of our structured engagement with
+stakeholders was identifying the key sustainability issues
+with respect to our internal and external stakeholders.
+These issues were then rationalised, and the pertinent
+issues for UBL were shortlisted to create a priority set of
+topics. These topics will define our sustainability strategy
+and business over the next few years.
+
+Outcomes of our client satisfaction surveys, employee
+feedback, feedback from investors, suppliers and
+discussions with other organisations were formal inputs in
+prioritising the key issues for each stakeholder group. We
+also considered the following in reviewing the material
+issues:
+• Stakeholder groups, their needs and expectations,
+and the impact of these expectations on business
+performance
+
+We conducted our materiality assessment survey in FY
+2021-22 by surveying a selected category of stakeholders
+and discussing the survey outcomes with the Company’s
+senior management. The process has been enumerated
+below:
+
+• Significant risks that could impact business and
+customer relationships
+• Relevant regulation, legislation, values and policies
+
+• Identification of important stakeholders
+
+• Industry and sustainability megatrends globally
+
+• Stakeholder survey for the impact of probable material
+topics on our business
+
+• Previous year’s financial performance
+
+• Evaluation of stakeholder perception of UBL’s impact
+concerning material topics
+• Validation of material topics
+• Review and finalisation of material topics by top
+management
+
+Social
+
+Governance
+
+1
+
+High Very
+
+2
+7
+9
+
+Medium
+
+Relevance for Stakeholders
+
+High
+
+Environment
+
+12
+13
+15
+17
+
+10
+11
+
+6
+
+4
+
+3
+
+5
+
+8
+
+8
+
+10
+
+14
+16
+
+16
+
+18
+
+18
+Medium
+
+High Very
+Relevance for the Business
+
+290 | United Breweries Limited
+
+High
+
+
