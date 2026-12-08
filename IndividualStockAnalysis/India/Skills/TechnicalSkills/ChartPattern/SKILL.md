@@ -49,14 +49,20 @@ cd IndividualStockAnalysis/India/PriceVolume
 python3 fetch_price_volume.py                     # every day missing, up to today
 python3 fetch_price_volume.py --reread-indices    # NSE's index files again (all indices, with volume and turnover)
 python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files again
+python3 fetch_price_volume.py --add CENTUM        # a company outside the index list (kept from then on)
 ```
+
+The store holds the Nifty Total Market members and the rest of the 1,250 largest
+companies by market value (the size list, added with `--add`). The report marks
+each company **NTM** or **Size**; a size-list company ranked beyond 750 is
+compared with the Nifty Microcap 250, the nearest index.
 
 ## Run
 
 ```bash
 cd IndividualStockAnalysis/India/Skills/TechnicalSkills/ChartPattern/scripts
 python3 scan.py                          # every company, as of the last day on file
-python3 scan.py --only VARROC,PGIL       # some companies
+python3 scan.py --only VARROC,PGIL       # some companies (joins the same day's full report)
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
 python3 evaluate.py                      # the evaluation
 python3 -m pytest -q test_skill.py       # 33 offline tests

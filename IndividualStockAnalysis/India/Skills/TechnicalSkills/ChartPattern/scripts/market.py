@@ -32,7 +32,8 @@ import data as D
 
 MAIN = "Nifty 500"
 CHART_INDICES = ("Nifty 50", "Nifty Midcap 150", "Nifty Smallcap 250")
-SEGMENTS = ((100, "Nifty 100"), (250, "Nifty Midcap 150"), (500, "Nifty Smallcap 250"), (10 ** 6, "Nifty Microcap 250"))
+SEGMENTS = ((100, "Nifty 100"), (250, "Nifty Midcap 150"), (500, "Nifty Smallcap 250"), (750, "Nifty Microcap 250"))
+BEYOND = "beyond the Microcap 250"   # ranks 751–1,250: the size list, outside every Nifty size index
 MA_SESSIONS = 150        # the 30-week average
 SLOPE_SESSIONS = 25      # … against its value five weeks earlier
 NEW_LOW_SESSIONS = 63    # a close lowest of the last three months is a new low
@@ -177,7 +178,12 @@ def segment(rank: int | None) -> str:
     """The size index of a company by its market-value rank: Nifty 100, Midcap 150, Smallcap 250, or Microcap 250."""
     if not rank:
         return "Nifty 500"
-    return next(name for top, name in SEGMENTS if rank <= top)
+    return next((name for top, name in SEGMENTS if rank <= top), BEYOND)
+
+
+def segment_index(seg: str) -> str:
+    """The index a segment is measured against: its own, or for a company beyond the Microcap 250 the nearest one."""
+    return "Nifty Microcap 250" if seg == BEYOND else seg
 
 
 def ranks() -> dict[str, int]:

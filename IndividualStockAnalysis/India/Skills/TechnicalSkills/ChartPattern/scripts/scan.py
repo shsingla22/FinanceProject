@@ -46,13 +46,15 @@ from patterns import PATTERNS           # noqa: E402
 OUT = D.INDIA / "Analysis" / "NiftyTotalMarketAnalysis" / "ChartPatternAnalysis"
 _MKT = None
 _RANK: dict[str, int] = {}
+_GROUP: dict[str, str] = {}
 NAMES = {k: m.NAME for k, m in PATTERNS.items()}
 
 
 def _init() -> None:
-    global _MKT, _RANK
+    global _MKT, _RANK, _GROUP
     _MKT = MK.Market()
     _RANK = MK.ranks()
+    _GROUP = D.groups()
 
 
 def fname(sym: str) -> str:
@@ -139,15 +141,20 @@ def checklist(p) -> list[str]:
 
 
 def market_line(mkt, sym: str, b: D.Bars) -> str:
-    seg = MK.segment(_RANK.get(sym))
+    seg, rank = MK.segment(_RANK.get(sym)), _RANK.get(sym)
     a, z = b.dates[max(0, len(b) - 252)], b.dates[-1]
     own = b.c[-1] / b.c[max(0, len(b) - 252)] - 1
     parts = [f"the stock {R.pct(own, True)}"]
-    for name in ("Nifty 500", seg):
+    for name in ("Nifty 500", MK.segment_index(seg)):
         ch = mkt.change(a, z, name)
         if ch is not None:
             parts.append(f"{name} {R.pct(ch, True)}")
-    return (f"**The market around it.** Its size segment is the {seg}. Over the last year: " + ", ".join(dict.fromkeys(parts)) +
+    who = ("" if _GROUP.get(sym, D.INDEX_GROUP) == D.INDEX_GROUP else
+           f"Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank {rank:,}). " if rank else
+           "Not in the Nifty Total Market. ")
+    where = (f"It ranks {rank:,} by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, "
+             "stands in for its segment" if seg == MK.BEYOND else f"Its size segment is the {seg}")
+    return (f"**The market around it.** {who}{where}. Over the last year: " + ", ".join(dict.fromkeys(parts)) +
             f". The Nifty 500 is in {mkt.phase(z) if mkt.phase(z) != 'mixed' else 'a mixed phase'} today.")
 
 
@@ -208,7 +215,7 @@ def run_one(args: tuple) -> dict | None:
     m, as_of, since, out_dir, charts = args
     b = D.load(m["symbol"], as_of)
     if b is None:
-        return {"symbol": m["symbol"], "company": m["company"], "error": "too little price history"}
+        return {"symbol": m["symbol"], "company": m["company"], "group": _GROUP.get(m["symbol"], D.INDEX_GROUP), "error": "too little price history"}
     pats = detect_all(b, _MKT, since)
     judged = [p for p in pats if p.stage in ("breakout", "forming")]
     main = min(judged, key=lambda p: priority(b, p)) if judged else None
@@ -221,7 +228,8 @@ def run_one(args: tuple) -> dict | None:
             sub += f" · last close ₹{snap['close']:,.2f} on {snap['date']}"
         chart.draw(b, main, Path(out_dir) / "charts" / f"{fname(m['symbol'])}.png", f"{m['symbol']} — {m['company']}", _short(sub, 140), _MKT)
     (Path(out_dir) / "companies" / f"{fname(m['symbol'])}.md").write_text(company_page(b, m, pats, main, snap, today, charts, _MKT))
-    return {"symbol": m["symbol"], "company": m["company"], "segment": MK.segment(_RANK.get(m["symbol"])), "snapshot": snap,
+    return {"symbol": m["symbol"], "company": m["company"], "segment": MK.segment(_RANK.get(m["symbol"])), "rank": _RANK.get(m["symbol"]),
+            "group": _GROUP.get(m["symbol"], D.INDEX_GROUP), "snapshot": snap,
             "patterns": [as_dict(b, p) for p in judged], "main": None if main is None else judged.index(main),
             "today": [{"key": c.key, "result": c.mark(), "measured": c.measured} for c in today],
             "all_found": dict(Counter(f"{p.key}:{p.stage}" for p in pats))}
@@ -244,7 +252,12 @@ def render(record: dict) -> str:
     older = sorted([(c, p) for c, p in q if p["stage"] == "breakout" and p["outcome"]["sessions_since"] > K.RECENT_BREAKOUT_SESSIONS],
                    key=lambda x: x[1]["breakout_date"], reverse=True)
     near = sorted([(c, p) for c, p in allp if len(p["failed_core"]) == 1], key=lambda x: (x[1]["key"], x[1]["breakout_date"] or x[1]["end_date"]), reverse=False)
-    A = ["# Chart patterns — NiftyTotalMarket", "",
+    n_ix = sum(1 for c in cos if c.get("group", D.INDEX_GROUP) == D.INDEX_GROUP)
+    both = n_ix < len(cos)
+    A = ["# Chart patterns — NiftyTotalMarket" + (" and the 1,250 largest companies" if both else ""), "",
+         *([f"The Nifty Total Market's {n_ix} members and {len(cos) - n_ix} more of the 1,250 largest listed companies by market value that are "
+            "not in the index (the *size list*, mostly ranks 751–1,250), judged by the same rules. The **Group** column says which is which: "
+            "**NTM** for an index member, **Size** for the size list.", ""] if both else []),
          f"*As of {meta['as_of']} · the last year ({meta['since']} → {meta['as_of']}) · {len(cos)} companies · seven patterns of "
          f"*Common chart patterns*, each judged by its own rules and the document's general rules · daily prices from NSE, volume NSE + BSE, "
          f"from the exchanges' own files ({meta['first_day']} onward), adjusted for splits and bonuses · market: NSE's indices.*", ""]
@@ -270,23 +283,31 @@ def render(record: dict) -> str:
                  f"{sum(1 for _, p in recent if p['key'] == key)} | {sum(1 for _, p in forming if p['key'] == key)} | "
                  f"{sum(1 for _, p in near if p['key'] == key)} |")
     A += [f"| **All** | {len(allp)} | {len({c['symbol'] for c, _ in allp})} | **{len(q)}** | {len(recent)} | {len(forming)} | {len(near)} |", ""]
+    if both:
+        A += ["**By group**", "", "| Group | Companies | Patterns found | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | "
+              "Fail exactly one core rule |", "|---|---:|---:|---:|---:|---:|---:|"]
+        for grp, label in ((D.INDEX_GROUP, "Nifty Total Market members"), (D.SIZE_GROUP, "Size list (not in the index)")):
+            inn = lambda xs: [x for x in xs if _g(x[0]) == grp]                                        # noqa: E731
+            A.append(f"| {label} | {sum(1 for c in cos if c.get('group', D.INDEX_GROUP) == grp)} | {len(inn(allp))} | **{len(inn(q))}** | "
+                     f"{len(inn(recent))} | {len(inn(forming))} | {len(inn(near))} |")
+        A += [""]
     # ---- 1–3
     A += ["## 1. Breakouts in the last month — every core rule passes", "",
           "The stock closed above the pattern's pivot on volume at least 40% above its 50-day average.", ""]
-    A += (["| Company | Pattern | Breakout | Pivot | Volume vs normal | Last close vs pivot | Depth | Strengtheners passed |",
-           "|---|---|---|---:|---:|---:|---:|---:|"]
-          + [f"| {link(c['symbol'])} — {c['company']} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
+    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Last close vs pivot | Depth | Strengtheners passed |",
+           "|---|---|---|---|---:|---:|---:|---:|---:|"]
+          + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
              f"{R.pct(p['outcome']['now_vs_pivot'], True)} | {R.pct(p['depth'])} | {_soft(p)} |" for c, p in recent]) if recent else ["None in the last month."]
     A += ["", "## 2. Patterns forming now — every core rule passes so far", "",
           "No breakout yet: the pivot is the price to watch, with volume at least 40–50% above normal on the day it is crossed.", ""]
-    A += (["| Company | Pattern | Pivot | Pivot above last close | Started | Depth | Strengtheners passed |", "|---|---|---:|---:|---|---:|---:|"]
-          + [f"| {link(c['symbol'])} — {c['company']} | {p['pattern']} | ₹{p['pivot']:,.2f} | {R.pct(p.get('to_pivot'))} | {p['start_date']} | "
+    A += (["| Company | Group | Pattern | Pivot | Pivot above last close | Started | Depth | Strengtheners passed |", "|---|---|---|---:|---:|---|---:|---:|"]
+          + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | ₹{p['pivot']:,.2f} | {R.pct(p.get('to_pivot'))} | {p['start_date']} | "
              f"{R.pct(p['depth'])} | {_soft(p)} |" for c, p in forming]) if forming else ["None at present."]
     A += ["", "## 3. Earlier qualifying breakouts in the year — and what followed", "",
           "Every pattern of the year that passed every core rule and broke out more than a month ago, with the closes since.", ""]
-    A += (["| Company | Pattern | Breakout | Pivot | Volume vs normal | Best close since | Worst close since | Last close vs pivot |",
-           "|---|---|---|---:|---:|---:|---:|---:|"]
-          + [f"| {link(c['symbol'])} — {c['company']} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
+    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Best close since | Worst close since | Last close vs pivot |",
+           "|---|---|---|---|---:|---:|---:|---:|---:|"]
+          + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
              f"{R.pct(p['outcome']['best_close_vs_pivot'], True)} | {R.pct(p['outcome']['worst_close_vs_pivot'], True)} | "
              f"{R.pct(p['outcome']['now_vs_pivot'], True)} |" for c, p in older]) if older else ["None."]
     if older:
@@ -303,11 +324,11 @@ def render(record: dict) -> str:
             xs = sorted([(c, p) for c, p in near if p["key"] == key], key=lambda x: x[1]["breakout_date"] or x[1]["end_date"], reverse=True)
             if not xs:
                 continue
-            A += [f"**{mod.NAME}** ({len(xs)})", "", "| Company | Stage | The rule it fails | Measured |", "|---|---|---|---|"]
-            A += [f"| {link(c['symbol'])} — {c['company']} | {p['status'][:95]} | {_rule(p, p['failed_core'][0])} | "
+            A += [f"**{mod.NAME}** ({len(xs)})", "", "| Company | Group | Stage | The rule it fails | Measured |", "|---|---|---|---|---|"]
+            A += [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['status'][:95]} | {_rule(p, p['failed_core'][0])} | "
                   f"{next(x['measured'] for x in p['checks'] if x['key'] == p['failed_core'][0]).replace('|', '/')[:150]} |" for c, p in xs[:25]]
             if len(xs) > 25:
-                A.append(f"| … and {len(xs) - 25} more | | | |")
+                A.append(f"| … and {len(xs) - 25} more | | | | |")
             A += [""]
     else:
         A += ["None."]
@@ -328,12 +349,20 @@ def render(record: dict) -> str:
     for key, mod in P.items():
         A += [f"**{mod.NAME}**", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in getattr(mod, "METHOD", [])] + [""]
     # ---- 7 every company
-    A += ["## 7. Every company", "", "| Company | Segment | Pattern | Status |", "|---|---|---|---|"]
+    A += ["## 7. Every company", "", "| Company | Group | Segment | Pattern | Status |", "|---|---|---|---|---|"]
     for c in sorted(cos, key=lambda c: c["symbol"]):
         p = c["patterns"][c["main"]] if c.get("main") is not None else None
-        A.append(f"| {link(c['symbol'])} — {c['company']} | {c.get('segment', '')} | {'—' if p is None else p['pattern'] + (' · **qualifies**' if p['qualifies'] else '')} | "
+        A.append(f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c.get('segment', '')} | {'—' if p is None else p['pattern'] + (' · **qualifies**' if p['qualifies'] else '')} | "
                  f"{'No pattern in the year' if p is None else p['status'][:140]} |")
     return "\n".join(A) + "\n"
+
+
+def _g(c: dict) -> str:
+    return c.get("group", D.INDEX_GROUP)
+
+
+def _gs(c: dict) -> str:
+    return "NTM" if _g(c) == D.INDEX_GROUP else "Size"
 
 
 def _rule(p: dict, key: str, _cnt=None) -> str:

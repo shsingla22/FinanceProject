@@ -21,7 +21,7 @@ Every number below is in `scripts/config.py`. Two kinds of number appear:
 
 ## 1. What the skill does, in one paragraph
 
-For each of the 752 NiftyTotalMarket companies, the skill:
+For each company in the price store, the skill does the following. The store holds the 752 NiftyTotalMarket companies plus the other 500 of the 1,250 largest listed companies by market value (the *size list*; marked **Size** in the report, **NTM** for index members):
 1. loads daily prices and volume from the exchanges' own files, adjusted for splits and bonuses;
 2. builds weekly bars;
 3. loads the general market from NSE's index files: Nifty 50, Midcap 150, Smallcap 250, Microcap 250, Nifty 500 and others, with their volume and turnover;
@@ -81,7 +81,7 @@ A pattern **qualifies** only when every one of its **core** rules passes. The ot
 | **Fall over a period** | The index's change from one day to another; the deepest fall from a high to a later low | Ascending base ("each pullback occurs due to the general market declining"); the cup, saucer and double bottom "2.5 times the market's decline" rule |
 | **Below its high** | How far the index stands under its 52-week high on a day | Base on top of base ("first to emerge to new highs") |
 | **Turnover vs normal** | The index's traded value over the last 10 sessions against the 50 before | The report's market table |
-| **Segment** of a company | By market-value rank: 1–100 Nifty 100, 101–250 Midcap 150, 251–500 Smallcap 250, beyond Microcap 250 | Each company page ("the market around it") |
+| **Segment** of a company | By market-value rank: 1–100 Nifty 100, 101–250 Midcap 150, 251–500 Smallcap 250, 501–750 Microcap 250; beyond 750 (the size list) compared with the Microcap 250, the nearest index | Each company page ("the market around it") |
 
 The market used in the rules is the **Nifty 500**, the broad market of which the NiftyTotalMarket's larger companies are part. The other indices are shown beside it in the report and the charts.
 

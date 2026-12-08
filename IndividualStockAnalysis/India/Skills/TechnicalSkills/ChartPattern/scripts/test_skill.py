@@ -405,4 +405,4 @@ def test_the_market_phase_new_lows_and_drawdown():
     assert m.phase(d[240]) == "uptrend" or m.phase(d[240]) == "mixed"
     assert m.phase(d[320]) == "correction" and m.new_lows(d[250], d[300]) and not m.new_lows(d[0], d[249])
     assert m.drawdown(d[0], d[399]) == pytest.approx(0.20, abs=1e-6) and m.change(d[250], d[300]) == pytest.approx(-0.20, abs=0.01)
-    assert MK.segment(40) == "Nifty 100" and MK.segment(180) == "Nifty Midcap 150" and MK.segment(400) == "Nifty Smallcap 250" and MK.segment(700) == "Nifty Microcap 250"
+    assert MK.segment(40) == "Nifty 100" and MK.segment(180) == "Nifty Midcap 150" and MK.segment(400) == "Nifty Smallcap 250" and MK.segment(700) == "Nifty Microcap 250" and MK.segment(900) == MK.BEYOND and MK.segment_index(MK.BEYOND) == "Nifty Microcap 250"

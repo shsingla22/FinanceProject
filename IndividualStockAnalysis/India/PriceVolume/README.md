@@ -1,7 +1,9 @@
 # PriceVolume
 
 Daily price and volume of every NiftyTotalMarket company, from the exchanges'
-own end-of-day files.
+own end-of-day files — and of any company added with `--add` (listed in
+`NiftyTotalMarket/_added_members.csv`; at present the rest of the 1,250 largest
+listed companies by market value, the "size list" of the constituents file).
 
 | Source | What is taken |
 |---|---|
@@ -43,7 +45,12 @@ python3 fetch_price_volume.py --until 2026-12-31
 python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files again
 python3 fetch_price_volume.py --reread-indices    # NSE's index files again
 python3 fetch_price_volume.py --rebuild           # forget the store and read every day again
+python3 fetch_price_volume.py --add CENTUM,XYZ    # keep companies outside the index list too
 ```
+
+A company added with `--add` stays in `_added_members.csv` and is refreshed with
+the others from then on. When one has nothing on file, that run reads every day's
+NSE and BSE files again to fill its history.
 
 This is independent of every skill. Running it again reads only the days not
 yet on file and rewrites the per-company files with their factors.

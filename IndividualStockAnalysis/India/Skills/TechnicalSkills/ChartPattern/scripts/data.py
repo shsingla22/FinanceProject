@@ -138,3 +138,19 @@ def market_decline(mkt: dict[str, float], start: str, end: str) -> float | None:
 
 def members() -> list[dict]:
     return FP.universe()
+
+
+INDEX_GROUP, SIZE_GROUP = "Nifty Total Market", "Size list"
+
+
+def groups() -> dict[str, str]:
+    """{symbol: group}: a member of the Nifty Total Market (the index list, or a company the other skills follow
+    as one), or one of the 1,250 largest by market value that is not in the index (the size list)."""
+    out = {}
+    for r in FP.read_csv(FP.CONSTITUENTS):
+        if r.get("nse_symbol"):
+            out[r["nse_symbol"].strip()] = INDEX_GROUP if (r.get("source") or "official") in ("official", "both") else SIZE_GROUP
+    for r in FP.read_csv(FP.EXTRA_MEMBERS):
+        if (r.get("symbol") or "").strip():
+            out[r["symbol"].strip()] = INDEX_GROUP
+    return out
