@@ -5,6 +5,8 @@ description: Find and judge chart patterns — for now the cup with handle — i
 
 # ChartPattern skill
 
+*Every rule, exactly how it is measured, with a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
+
 The rules come from the document *Common chart patterns*. It has general
 rules for every strong price pattern and the rules of one pattern, the CUP
 WITH HANDLE. The skill is built so that more patterns can be added beside it.
