@@ -59,8 +59,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Base on top of base | 2026-04-15 | Breakout on 2026-05-04 over the pivot ₹557.00 on volume +34.2% vs normal; last close ₹869.15, +56.0% from the pivot | no | clear uptrend, prior uptrend, second length, market new lows, breakout volume |
 | Base on top of base | 2026-03-11 | Breakout on 2026-04-13 over the pivot ₹519.60 on volume +56.4% vs normal; last close ₹869.15, +67.3% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend |
 | Base on top of base | 2026-02-16 | Breakout on 2026-03-11 over the pivot ₹506.00 on volume +67.9% vs normal; last close ₹869.15, +71.8% from the pivot (the same base also meets the base on top of base and flat base rules) | no | clear uptrend, prior uptrend, second length |
-| Double bottom | 2025-09-22 | Breakout on 2026-02-17 over the pivot ₹481.70 on volume +558.0% vs normal; last close ₹869.15, +80.4% from the pivot | no | clear uptrend, prior uptrend, vs market, second bottom |
-| Double bottom | 2025-11-04 | Breakout on 2026-02-17 over the pivot ₹458.10 on volume +558.0% vs normal; last close ₹869.15, +89.7% from the pivot | no | clear uptrend, prior uptrend, vs market |
+| Double bottom | 2025-11-04 | Breakout on 2026-02-17 over the pivot ₹458.10 on volume +558.0% vs normal; last close ₹869.15, +89.7% from the pivot (another base of the same kind, from 2025-09-22, broke out the same day) | no | clear uptrend, prior uptrend, vs market |
 | Cup with handle | 2025-12-23 | Breakout on 2026-02-09 over the pivot ₹456.00 on volume +29.3% vs normal; last close ₹869.15, +90.6% from the pivot | no | clear uptrend, prior uptrend, vs market, rounded, base length, shakeout, upper half, above 10wk, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -47,14 +47,12 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
 | Cup with handle | 2026-10-30 | Handle forming for 9 sessions; pivot ₹862.70 is 2.9% above the last close ₹838.20 | no | depth, vs market, rounded, base length, upper half, above 10wk, no wedge |
-| Double bottom | 2026-09-15 | Right side of the W forming for 57 sessions; pivot ₹862.70 is 2.9% above the last close ₹838.20 | no | vs market, base length, second bottom, upper half, above 10wk, no wedge |
-| Double bottom | 2026-10-30 | Right side of the W forming for 26 sessions; pivot ₹862.70 is 2.9% above the last close ₹838.20 | no | depth, vs market, base length, second bottom, upper half, above 10wk, no wedge |
+| Double bottom | 2026-09-15 | Right side of the W forming for 57 sessions; pivot ₹862.70 is 2.9% above the last close ₹838.20 (another base of the same kind, from 2026-10-30, forming too) | no | vs market, base length, second bottom, upper half, above 10wk, no wedge |
 | Cup with handle | 2026-07-16 | Breakout on 2026-09-08 over the pivot ₹883.00 on volume +115.6% vs normal; last close ₹838.20, -5.1% from the pivot | no | depth, vs market, rounded, base length, upper half, above 10wk |
 | Double bottom | 2026-07-16 | Breakout on 2026-09-08 over the pivot ₹883.00 on volume +115.6% vs normal; last close ₹838.20, -5.1% from the pivot | no | depth, vs market, base length |
 | Flat base | 2026-05-29 | Breakout on 2026-06-30 over the pivot ₹804.30 on volume +9.3% vs normal; last close ₹838.20, +4.2% from the pivot | no | flat length, breakout volume |
 | Base on top of base | 2026-04-20 | Breakout on 2026-05-06 over the pivot ₹730.80 on volume +359.5% vs normal; last close ₹838.20, +14.7% from the pivot | no | second length, market new lows |
-| Base on top of base | 2025-12-23 | Breakout on 2026-03-25 over the pivot ₹627.00 on volume +271.6% vs normal; last close ₹838.20, +33.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, on top |
-| Base on top of base | 2026-02-20 | Breakout on 2026-03-25 over the pivot ₹610.00 on volume +271.6% vs normal; last close ₹838.20, +37.4% from the pivot | yes | — |
+| Base on top of base | 2026-02-20 | Breakout on 2026-03-25 over the pivot ₹610.00 on volume +271.6% vs normal; last close ₹838.20, +37.4% from the pivot (another base of the same kind, from 2025-12-23, broke out the same day) | yes | — |
 | Cup with handle | 2026-01-07 | Breakout on 2026-02-20 over the pivot ₹595.60 on volume +45.8% vs normal; last close ₹838.20, +40.7% from the pivot | no | vs market, rounded, base length, shakeout, upper half, above 10wk |
 | Double bottom | 2026-01-07 | Breakout on 2026-02-20 over the pivot ₹595.60 on volume +45.8% vs normal; last close ₹838.20, +40.7% from the pivot | no | base length, second bottom, shakeout, upper half, above 10wk |
 | Base on top of base | 2025-10-09 | Breakout on 2025-12-22 over the pivot ₹597.50 on volume +68.2% vs normal; last close ₹838.20, +40.3% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows |

@@ -53,8 +53,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-04-21 | Right side of the W forming for 158 sessions; pivot ₹1,175.50 is 5.9% above the last close ₹1,110.00 | no | vs market, base length, upper half, above 10wk |
-| Double bottom | 2026-08-27 | Right side of the W forming for 69 sessions; pivot ₹1,175.50 is 5.9% above the last close ₹1,110.00 | no | prior uptrend, second bottom, upper half, above 10wk |
+| Double bottom | 2026-08-27 | Right side of the W forming for 69 sessions; pivot ₹1,175.50 is 5.9% above the last close ₹1,110.00 (another base of the same kind, from 2026-04-21, forming too) | no | prior uptrend, second bottom, upper half, above 10wk |
 | Base on top of base | 2026-08-26 | Second base forming for 70 sessions; pivot ₹1,196.40 is 7.8% above the last close ₹1,110.00 (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top |
 | Flat base | 2026-08-03 | Breakout on 2026-08-24 over the pivot ₹1,142.00 on volume -27.7% vs normal; last close ₹1,110.00, -2.8% from the pivot | no | clear uptrend, prior uptrend, flat length, breakout volume |
 | Base on top of base | 2026-02-25 | Breakout on 2026-04-20 over the pivot ₹1,284.00 on volume +28.1% vs normal; last close ₹1,110.00, -13.6% from the pivot (the same base also meets the flat base rules) | no | breakout volume |

@@ -57,7 +57,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | 2026-11-02 | Flat base forming for 25 sessions; pivot ₹1,864.00 is 17.3% above the last close ₹1,589.20 | no | clear uptrend, flat depth, sideways |
 | Base on top of base | 2026-04-13 | Breakout on 2026-06-18 over the pivot ₹1,869.80 on volume +132.2% vs normal; last close ₹1,589.20, -15.0% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows |
 | Double bottom | 2026-04-13 | Breakout on 2026-06-16 over the pivot ₹1,783.00 on volume +157.0% vs normal; last close ₹1,589.20, -10.9% from the pivot | no | clear uptrend, vs market, base length, second bottom |
-| Double bottom | 2025-12-16 | Breakout on 2026-04-13 over the pivot ₹1,672.00 on volume +193.5% vs normal; last close ₹1,589.20, -5.0% from the pivot | no | clear uptrend, prior uptrend, vs market, second bottom, upper half, above 10wk, handle drop |
-| Double bottom | 2026-02-06 | Breakout on 2026-04-13 over the pivot ₹1,600.00 on volume +193.5% vs normal; last close ₹1,589.20, -0.7% from the pivot | no | clear uptrend, prior uptrend, base length, second bottom, upper half, above 10wk, handle drop |
+| Double bottom | 2026-02-06 | Breakout on 2026-04-13 over the pivot ₹1,600.00 on volume +193.5% vs normal; last close ₹1,589.20, -0.7% from the pivot (another base of the same kind, from 2025-12-16, broke out the same day) | no | clear uptrend, prior uptrend, base length, second bottom, upper half, above 10wk, handle drop |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

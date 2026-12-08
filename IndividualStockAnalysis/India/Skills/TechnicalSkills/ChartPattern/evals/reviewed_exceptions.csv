@@ -1,2 +1,8 @@
 check,symbol,note
 E1,EMBDL,"Read 2026-12-07: from 10 April to 5 May 2026 the stock traded once a week (Mondays 13, 20, 27 April and 4 May) — the exchange's weekly call-auction surveillance; the other days had no trades, not lost data."
+E1,BCG,"Read 2026-12-08: the missing days fall in weeks it traded exactly once (98 of 227) or not at all (27 weeks) — NSE's weekly call-auction surveillance and a no-trade stretch, not lost data."
+E1,IBULLSLTD,"Read 2026-12-08: 53 of the 57 missing days fall in weeks it traded exactly once (Dec 2024 → Dec 2025) — NSE's weekly call-auction surveillance, not lost data."
+E1,RELINFRA,"Read 2026-12-08: 71 of the 79 missing days fall in weeks it traded exactly once (Jan → Jul 2026) — NSE's weekly call-auction surveillance, not lost data."
+E1,SWANDEF,"Read 2026-12-08: relisted 21 Jan 2025 in the BE series; 168 of the 188 missing days fall in weeks it traded exactly once (Feb 2025 → Feb 2026) — weekly call-auction surveillance, not lost data."
+E1,UEL,"Read 2026-12-08: 231 of the 259 missing days fall in weeks it traded exactly once (Jul 2024 → Jan 2026) — NSE's weekly call-auction surveillance, not lost data."
+E4,GENESYS,"Read 2026-12-08: NSE and BSE both open about two-thirds lower on 6 Aug 2026 (a 2-for-3 ratio, read from the price; NSE's file is silent) and trade normally after. Yahoo's own closes show the same step from late July on, but its older rows were fetched before it applied it — a stitched second source, not an error here."

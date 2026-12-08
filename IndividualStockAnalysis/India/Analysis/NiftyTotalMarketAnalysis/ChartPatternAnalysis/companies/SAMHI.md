@@ -2,11 +2,11 @@
 
 *Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
 
-**Double bottom: Right side of the W forming for 88 sessions; pivot ₹171.00 is 11.6% above the last close ₹153.20.** Does not qualify — fails clear uptrend, vs market, upper half, above 10wk, handle drop.
+**Double bottom: Right side of the W forming for 88 sessions; pivot ₹171.00 is 11.6% above the last close ₹153.20 (another base of the same kind, from 2026-09-10, forming too).** Does not qualify — fails clear uptrend, vs market, upper half, above 10wk, handle drop.
 
 ![weekly chart with the general market](../charts/SAMHI.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -20.8%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 957 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -20.8%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -55,7 +55,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-09-10 | Right side of the W forming for 59 sessions; pivot ₹171.00 is 11.6% above the last close ₹153.20 | no | clear uptrend, vs market, second bottom, upper half, above 10wk, handle drop |
 | Flat base | 2026-09-10 | Flat base forming for 59 sessions; pivot ₹172.50 is 12.6% above the last close ₹153.20 | no | clear uptrend, flat depth |
 | Base on top of base | 2026-05-26 | Breakout on 2026-06-19 over the pivot ₹173.79 on volume +124.5% vs normal; last close ₹153.20, -11.8% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, second length, market new lows |
 | Flat base | 2026-04-16 | Breakout on 2026-05-26 over the pivot ₹168.80 on volume +99.5% vs normal; last close ₹153.20, -9.2% from the pivot | no | clear uptrend, flat depth, sideways |

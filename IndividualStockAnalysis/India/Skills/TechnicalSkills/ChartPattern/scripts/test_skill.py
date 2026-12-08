@@ -406,3 +406,23 @@ def test_the_market_phase_new_lows_and_drawdown():
     assert m.phase(d[320]) == "correction" and m.new_lows(d[250], d[300]) and not m.new_lows(d[0], d[249])
     assert m.drawdown(d[0], d[399]) == pytest.approx(0.20, abs=1e-6) and m.change(d[250], d[300]) == pytest.approx(-0.20, abs=0.01)
     assert MK.segment(40) == "Nifty 100" and MK.segment(180) == "Nifty Midcap 150" and MK.segment(400) == "Nifty Smallcap 250" and MK.segment(700) == "Nifty Microcap 250" and MK.segment(900) == MK.BEYOND and MK.segment_index(MK.BEYOND) == "Nifty Microcap 250"
+
+
+def test_nested_bases_breaking_out_together_are_listed_once(monkeypatch):
+    """Two bases of one kind breaking out on the same day are one breakout: listed once, the base passing more
+    core rules before the breakout kept (then the later one); a base of another kind that day is kept too."""
+    import scan as S
+    from types import SimpleNamespace as NS
+    b = path([(60, 100), (40, 140)])
+    fail = lambda *keys: (lambda: [NS(key=k) for k in keys])                                  # noqa: E731
+    def pat(key, lip, failed, breakout=90):
+        return NS(key=key, name=key, stage="breakout", breakout=breakout, end=breakout, hs=lip + 5, lip=lip,
+                  failed_core=failed, extra={}, status="Breakout")
+    wide, narrow = pat("cup_with_handle", 10, fail()), pat("cup_with_handle", 40, fail("vs_market"))
+    later_ok = pat("double_bottom", 50, fail("breakout_volume"))
+    earlier_ok = pat("double_bottom", 20, fail("breakout_volume"))
+    monkeypatch.setattr(S, "PATTERNS", {"m": NS(detect=lambda *a: [wide, narrow, later_ok, earlier_ok])})
+    out = S.detect_all(b, None, b.dates[0])
+    assert wide in out and narrow not in out                  # more core rules pass before the breakout
+    assert later_ok in out and earlier_ok not in out          # a tie (breakout rules aside): the later base
+    assert "another base of the same kind" in wide.status and wide.extra["nested"] == [b.dates[40]]

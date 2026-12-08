@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/CCAVENUE.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -34.5%, Nifty 500 +2.5%, Nifty Microcap 250 +9.6%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 793 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -34.5%, Nifty 500 +2.5%, Nifty Microcap 250 +9.6%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 

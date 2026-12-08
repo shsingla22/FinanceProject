@@ -2,7 +2,7 @@
 
 *Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-04-28 over the pivot ₹1,954.50 on volume +3035.6% vs normal; last close ₹1,825.70, -6.6% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-04-28 over the pivot ₹1,954.50 on volume +3035.6% vs normal; last close ₹1,825.70, -6.6% from the pivot (the same base also meets the flat base rules) (another base of the same kind, from 2026-03-20, broke out the same day).** Qualifies — every core rule passes.
 
 ![weekly chart with the general market](../charts/PIRAMALFIN.png)
 
@@ -57,7 +57,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Double bottom | 2026-04-28 | Breakout on 2026-06-19 over the pivot ₹2,031.00 on volume +265.3% vs normal; last close ₹1,825.70, -10.1% from the pivot | no | depth, vs market, base length |
 | Base on top of base | 2026-04-28 | Breakout on 2026-06-19 over the pivot ₹2,091.00 on volume +265.3% vs normal; last close ₹1,825.70, -12.7% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | market new lows |
 | Ascending base | 2026-03-27 | Breakout on 2026-06-19 over the pivot ₹2,073.20 on volume +265.3% vs normal; last close ₹1,825.70, -11.9% from the pivot — since fallen below the base's last low | no | three pullbacks, higher lows, market pullbacks |
-| Base on top of base | 2026-03-20 | Breakout on 2026-04-28 over the pivot ₹1,949.00 on volume +3035.6% vs normal; last close ₹1,825.70, -6.3% from the pivot | no | on top |
 | Double bottom | 2026-01-19 | Breakout on 2026-03-20 over the pivot ₹1,828.50 on volume +80.0% vs normal; last close ₹1,825.70, -0.2% from the pivot | no | vs market, base length |
 | Cup with handle | 2025-11-21 | Breakout on 2026-01-02 over the pivot ₹1,707.50; last close ₹1,825.70, +6.9% from the pivot | no | vs market, rounded, base length, shakeout, upper half, no wedge |
 

@@ -153,4 +153,8 @@ def groups() -> dict[str, str]:
     for r in FP.read_csv(FP.EXTRA_MEMBERS):
         if (r.get("symbol") or "").strip():
             out[r["symbol"].strip()] = INDEX_GROUP
+    for r in FP.read_csv(FP.ADDED_MEMBERS):                 # added by hand: the size list, under a new name if renamed
+        s, was = (r.get("symbol") or "").strip(), (r.get("formerly") or "").strip()
+        if s:
+            out[s] = out.get(was) or out.get(s) or SIZE_GROUP
     return out

@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/TVSSCS.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +13.6%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 782 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +13.6%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -50,8 +50,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-02-13 | Breakout on 2026-06-05 over the pivot ₹127.50 on volume +763.8% vs normal; last close ₹124.47, -2.4% from the pivot | no | clear uptrend, vs market, rounded, upper half, above 10wk, no wedge |
-| Cup with handle | 2026-05-08 | Breakout on 2026-06-05 over the pivot ₹126.85 on volume +763.8% vs normal; last close ₹124.47, -1.9% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk, handle drop |
+| Cup with handle | 2026-02-13 | Breakout on 2026-06-05 over the pivot ₹127.50 on volume +763.8% vs normal; last close ₹124.47, -2.4% from the pivot (another base of the same kind, from 2026-05-08, broke out the same day) | no | clear uptrend, vs market, rounded, upper half, above 10wk, no wedge |
 | Double bottom | 2026-05-08 | Breakout on 2026-06-05 over the pivot ₹126.85 on volume +763.8% vs normal; last close ₹124.47, -1.9% from the pivot | no | clear uptrend, vs market, base length, second bottom |
 | Flat base | 2026-05-08 | Breakout on 2026-06-05 over the pivot ₹127.50 on volume +763.8% vs normal; last close ₹124.47, -2.4% from the pivot | no | clear uptrend, flat length |
 

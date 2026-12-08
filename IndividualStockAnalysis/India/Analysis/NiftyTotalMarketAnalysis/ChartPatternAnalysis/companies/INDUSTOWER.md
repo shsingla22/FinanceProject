@@ -2,7 +2,7 @@
 
 *Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
 
-**Double bottom: Right side of the W forming for 132 sessions; pivot ₹402.50 is 5.1% above the last close ₹382.85.** Does not qualify — fails vs market, base length, upper half, above 10wk.
+**Double bottom: Right side of the W forming for 132 sessions; pivot ₹402.50 is 5.1% above the last close ₹382.85 (another base of the same kind, from 2026-07-16, forming too).** Does not qualify — fails vs market, base length, upper half, above 10wk.
 
 ![weekly chart with the general market](../charts/INDUSTOWER.png)
 
@@ -55,7 +55,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-07-16 | Right side of the W forming for 99 sessions; pivot ₹402.50 is 5.1% above the last close ₹382.85 | no | clear uptrend, vs market, second bottom, upper half, above 10wk |
 | Flat base | 2026-07-16 | Flat base forming for 99 sessions; pivot ₹414.90 is 8.4% above the last close ₹382.85 | no | clear uptrend |
 | Cup with handle | 2026-01-09 | Breakout on 2026-02-09 over the pivot ₹452.00 on volume -9.0% vs normal; last close ₹382.85, -15.3% from the pivot — since fallen below the base's last low | no | depth, vs market, rounded, base length, shakeout, upper half, above 10wk, no wedge, breakout volume |
 | Flat base | 2026-01-09 | Breakout on 2026-02-09 over the pivot ₹454.95 on volume -9.0% vs normal; last close ₹382.85, -15.8% from the pivot — since fallen below the base's last low | no | flat length, breakout volume |

@@ -55,8 +55,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-04-22 | Breakout on 2026-08-03 over the pivot ₹2,846.00 on volume +4565.2% vs normal; last close ₹2,778.20, -2.4% from the pivot | no | clear uptrend, on top, market new lows |
-| Base on top of base | 2026-07-13 | Breakout on 2026-08-03 over the pivot ₹2,719.70 on volume +4565.2% vs normal; last close ₹2,778.20, +2.2% from the pivot | no | clear uptrend, second length, market new lows |
+| Base on top of base | 2026-07-13 | Breakout on 2026-08-03 over the pivot ₹2,719.70 on volume +4565.2% vs normal; last close ₹2,778.20, +2.2% from the pivot (another base of the same kind, from 2026-04-22, broke out the same day) | no | clear uptrend, second length, market new lows |
 | Cup with handle | 2026-04-23 | Breakout on 2026-07-13 over the pivot ₹2,555.60 on volume +218.5% vs normal; last close ₹2,778.20, +8.7% from the pivot | no | clear uptrend, vs market, base length, shakeout, upper half |
 | Flat base | 2026-05-25 | Breakout on 2026-07-13 over the pivot ₹2,555.60 on volume +218.5% vs normal; last close ₹2,778.20, +8.7% from the pivot | no | clear uptrend |
 | Cup with handle | 2026-02-05 | Breakout on 2026-04-22 over the pivot ₹2,547.80 on volume +980.5% vs normal; last close ₹2,778.20, +9.0% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half |

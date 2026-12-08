@@ -1,15 +1,40 @@
 {
  "E1": {
-  "companies": 752,
+  "companies": 1253,
   "trading_days": 600,
   "first": "2024-07-08",
   "last": "2026-12-07",
-  "listed_later": 83,
+  "listed_later": 214,
   "gaps": [
    {
     "symbol": "EMBDL",
     "why": "12 trading days missing between 2024-07-08 and 2026-12-07",
     "reviewed": "Read 2026-12-07: from 10 April to 5 May 2026 the stock traded once a week (Mondays 13, 20, 27 April and 4 May) \u2014 the exchange's weekly call-auction surveillance; the other days had no trades, not lost data."
+   },
+   {
+    "symbol": "BCG",
+    "why": "227 trading days missing between 2024-07-08 and 2026-12-07",
+    "reviewed": "Read 2026-12-08: the missing days fall in weeks it traded exactly once (98 of 227) or not at all (27 weeks) \u2014 NSE's weekly call-auction surveillance and a no-trade stretch, not lost data."
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "why": "57 trading days missing between 2024-07-08 and 2026-12-07",
+    "reviewed": "Read 2026-12-08: 53 of the 57 missing days fall in weeks it traded exactly once (Dec 2024 \u2192 Dec 2025) \u2014 NSE's weekly call-auction surveillance, not lost data."
+   },
+   {
+    "symbol": "RELINFRA",
+    "why": "79 trading days missing between 2024-07-08 and 2026-12-07",
+    "reviewed": "Read 2026-12-08: 71 of the 79 missing days fall in weeks it traded exactly once (Jan \u2192 Jul 2026) \u2014 NSE's weekly call-auction surveillance, not lost data."
+   },
+   {
+    "symbol": "SWANDEF",
+    "why": "188 trading days missing between 2025-01-21 and 2026-12-07",
+    "reviewed": "Read 2026-12-08: relisted 21 Jan 2025 in the BE series; 168 of the 188 missing days fall in weeks it traded exactly once (Feb 2025 \u2192 Feb 2026) \u2014 weekly call-auction surveillance, not lost data."
+   },
+   {
+    "symbol": "UEL",
+    "why": "259 trading days missing between 2024-07-08 and 2026-12-07",
+    "reviewed": "Read 2026-12-08: 231 of the 259 missing days fall in weeks it traded exactly once (Jul 2024 \u2192 Jan 2026) \u2014 NSE's weekly call-auction surveillance, not lost data."
    }
   ],
   "suspended": [
@@ -19,13 +44,34 @@
     "to": "2026-10-16",
     "days": 4,
     "runs": 1
+   },
+   {
+    "symbol": "KICL",
+    "from": "2026-10-30",
+    "to": "2026-11-08",
+    "days": 7,
+    "runs": 1
+   },
+   {
+    "symbol": "NSIL",
+    "from": "2026-10-30",
+    "to": "2026-11-02",
+    "days": 2,
+    "runs": 1
+   },
+   {
+    "symbol": "PILANIINVS",
+    "from": "2024-10-28",
+    "to": "2026-11-02",
+    "days": 3,
+    "runs": 2
    }
   ]
  },
  "E2": {
-  "pairs": 431347,
-  "within_1pct": 430130,
-  "share": 0.9972,
+  "pairs": 680017,
+  "within_1pct": 674970,
+  "share": 0.9926,
   "beyond_5pct": [
    {
     "symbol": "PFOCUS",
@@ -38,16 +84,155 @@
     "date": "2024-10-04",
     "nse": 13975.3,
     "bse": 13180.6
+   },
+   {
+    "symbol": "ADFFOODS",
+    "date": "2026-03-30",
+    "nse": 167.18,
+    "bse": 179.65
+   },
+   {
+    "symbol": "ASIANHOTNR",
+    "date": "2024-08-20",
+    "nse": 180.56,
+    "bse": 170.5
+   },
+   {
+    "symbol": "ASIANHOTNR",
+    "date": "2024-12-02",
+    "nse": 210.04,
+    "bse": 198.05
+   },
+   {
+    "symbol": "ASIANHOTNR",
+    "date": "2024-12-03",
+    "nse": 220.54,
+    "bse": 207.95
+   },
+   {
+    "symbol": "ASIANHOTNR",
+    "date": "2025-05-02",
+    "nse": 352.8,
+    "bse": 334.1
+   },
+   {
+    "symbol": "ASIANHOTNR",
+    "date": "2026-07-03",
+    "nse": 320.65,
+    "bse": 293.65
+   },
+   {
+    "symbol": "BHAGERIA",
+    "date": "2026-04-24",
+    "nse": 175.13,
+    "bse": 164.75
+   },
+   {
+    "symbol": "BHAGERIA",
+    "date": "2026-06-04",
+    "nse": 180.52,
+    "bse": 169.9
+   },
+   {
+    "symbol": "DPABHUSHAN",
+    "date": "2024-09-30",
+    "nse": 1642.55,
+    "bse": 1556.3
+   },
+   {
+    "symbol": "EUROPRATIK",
+    "date": "2026-09-16",
+    "nse": 240.05,
+    "bse": 270.55
+   },
+   {
+    "symbol": "HONDAPOWER",
+    "date": "2026-11-04",
+    "nse": 1881.1,
+    "bse": 1977.6
+   },
+   {
+    "symbol": "HONDAPOWER",
+    "date": "2026-11-18",
+    "nse": 1881.1,
+    "bse": 2026.35
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-01-16",
+    "nse": 12.52,
+    "bse": 13.49
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-01-17",
+    "nse": 12.01,
+    "bse": 12.82
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-02-20",
+    "nse": 14.46,
+    "bse": 13.61
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-02-21",
+    "nse": 14.71,
+    "bse": 13.9
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-02-24",
+    "nse": 14.97,
+    "bse": 14.0
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-03-07",
+    "nse": 13.77,
+    "bse": 12.68
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-04-09",
+    "nse": 14.8,
+    "bse": 15.76
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-04-30",
+    "nse": 13.89,
+    "bse": 13.15
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-05-05",
+    "nse": 13.01,
+    "bse": 13.7
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-07-11",
+    "nse": 15.58,
+    "bse": 16.6
+   },
+   {
+    "symbol": "IBULLSLTD",
+    "date": "2025-07-21",
+    "nse": 15.5,
+    "bse": 14.67
    }
   ],
-  "beyond_5pct_count": 2
+  "beyond_5pct_count": 146
  },
  "E3": {
-  "actions": 116,
-  "applied": 115,
-  "borne_out": 115,
+  "actions": 186,
+  "applied": 182,
+  "borne_out": 181,
   "approximate": [
    "RAYMOND 2024-07-11 DEMERGER",
+   "AJMERA 2024-08-02 DEMERGER",
    "CCAVENUE 2024-09-11 DEMERGER",
    "STAR 2024-12-06 DEMERGER",
    "ITC 2025-01-06 DEMERGER",
@@ -60,99 +245,116 @@
    "TMPV 2025-10-14 DEMERGER",
    "SKFINDIA 2025-10-15 DEMERGER",
    "HINDUNILVR 2025-12-05 DEMERGER",
+   "GENUSPOWER 2026-02-06 DEMERGER",
    "VEDL 2026-04-30 DEMERGER",
+   "GUJENERGY 2026-07-02 DEMERGER",
    "TRIVENI 2026-07-22 DEMERGER",
    "INOXGREEN 2026-07-31 DEMERGER",
    "INDIAGLYCO 2026-09-02 DEMERGER",
-   "HEGAM 2026-09-07 DEMERGER"
+   "HEGAM 2026-09-07 DEMERGER",
+   "VERANDA 2026-10-06 DEMERGER"
   ],
   "set_aside": [
-   "POWERMECH 2024-09-27 BONUS 1:1 \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date"
+   "VSTIND 2024-08-30 BONUS 10:1 \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date",
+   "POWERMECH 2024-09-27 BONUS 1:1 \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date",
+   "AJMERA 2026-01-16 FVSPLT FRM RS 10 TO RS 2 (stated ex-date 2026-01-15; first trade after it) \u2014 NOT APPLIED: the price did not move \u2014 a superseded ex-date",
+   "SPAL 2026-12-10 FVSPLT FRM RS 10 TO RS 2 \u2014 ex-date after the last day on file"
   ],
   "inferred": [
-   "SHRIRAMFIN 2025-01-10 x0.2"
+   "MOTISONS 2024-11-08 x0.1",
+   "RPEL 2024-11-29 x0.5",
+   "SHRIRAMFIN 2025-01-10 x0.2",
+   "AGIIL 2025-02-07 x0.5",
+   "BCG 2025-07-14 x2.0",
+   "GENESYS 2026-08-06 x0.666667"
   ],
   "unexplained_moves": []
  },
  "E4": {
   "source": "_all_daily_long.csv",
   "fetched_to": "2026-10-01",
-  "companies_compared": 752,
-  "median_within_1pct": "752",
-  "differ": [],
-  "differ_count": 0
+  "companies_compared": 1239,
+  "median_within_1pct": "1238",
+  "differ": [
+   {
+    "symbol": "GENESYS",
+    "median_gap": 0.5,
+    "days": 246
+   }
+  ],
+  "differ_count": 1
  },
  "E5": {
-  "breakouts": 3640,
-  "found_the_day_before": 3640,
+  "breakouts": 5505,
+  "found_the_day_before": 5505,
   "not_found": [],
   "not_found_count": 0,
   "by_pattern": {
    "double_bottom": {
-    "breakouts": 1062,
-    "found": 1062
+    "breakouts": 1594,
+    "found": 1594
    },
    "flat_base": {
-    "breakouts": 658,
-    "found": 658
+    "breakouts": 1018,
+    "found": 1018
    },
    "base_on_base": {
+    "breakouts": 1485,
+    "found": 1485
+   },
+   "ascending_base": {
+    "breakouts": 224,
+    "found": 224
+   },
+   "cup_with_handle": {
     "breakouts": 1015,
     "found": 1015
    },
-   "ascending_base": {
-    "breakouts": 142,
-    "found": 142
-   },
-   "cup_with_handle": {
-    "breakouts": 682,
-    "found": 682
-   },
    "saucer_with_handle": {
-    "breakouts": 65,
-    "found": 65
+    "breakouts": 108,
+    "found": 108
    },
    "high_tight_flag": {
-    "breakouts": 16,
-    "found": 16
+    "breakouts": 61,
+    "found": 61
    }
   }
  },
  "E6": {
   "Ascending base \u00b7 fails one core rule": {
-   "breakouts": 3,
-   "median_now_vs_pivot": 0.271,
-   "share_above_pivot": 0.667,
-   "share_up_20pct": 0.667,
-   "share_down_8pct": 0.333
+   "breakouts": 5,
+   "median_now_vs_pivot": -0.0356,
+   "share_above_pivot": 0.4,
+   "share_up_20pct": 0.4,
+   "share_down_8pct": 0.6
   },
   "Ascending base \u00b7 fails two or more": {
-   "breakouts": 129,
-   "median_now_vs_pivot": 0.0191,
-   "share_above_pivot": 0.535,
-   "share_up_20pct": 0.465,
-   "share_down_8pct": 0.628
+   "breakouts": 208,
+   "median_now_vs_pivot": 0.0205,
+   "share_above_pivot": 0.543,
+   "share_up_20pct": 0.529,
+   "share_down_8pct": 0.63
   },
   "Base on top of base \u00b7 fails one core rule": {
-   "breakouts": 149,
-   "median_now_vs_pivot": 0.0565,
-   "share_above_pivot": 0.584,
-   "share_up_20pct": 0.45,
-   "share_down_8pct": 0.57
+   "breakouts": 207,
+   "median_now_vs_pivot": 0.0471,
+   "share_above_pivot": 0.565,
+   "share_up_20pct": 0.488,
+   "share_down_8pct": 0.58
   },
   "Base on top of base \u00b7 fails two or more": {
-   "breakouts": 719,
-   "median_now_vs_pivot": -0.0084,
-   "share_above_pivot": 0.485,
-   "share_up_20pct": 0.382,
-   "share_down_8pct": 0.687
+   "breakouts": 1091,
+   "median_now_vs_pivot": 0.0005,
+   "share_above_pivot": 0.5,
+   "share_up_20pct": 0.444,
+   "share_down_8pct": 0.658
   },
   "Base on top of base \u00b7 qualifies": {
-   "breakouts": 51,
-   "median_now_vs_pivot": 0.1349,
-   "share_above_pivot": 0.745,
-   "share_up_20pct": 0.431,
-   "share_down_8pct": 0.49
+   "breakouts": 64,
+   "median_now_vs_pivot": 0.1196,
+   "share_above_pivot": 0.719,
+   "share_up_20pct": 0.422,
+   "share_down_8pct": 0.484
   },
   "Cup with handle \u00b7 fails one core rule": {
    "breakouts": 8,
@@ -162,31 +364,31 @@
    "share_down_8pct": 0.5
   },
   "Cup with handle \u00b7 fails two or more": {
-   "breakouts": 592,
-   "median_now_vs_pivot": 0.0082,
-   "share_above_pivot": 0.512,
-   "share_up_20pct": 0.414,
-   "share_down_8pct": 0.672
+   "breakouts": 902,
+   "median_now_vs_pivot": 0.0083,
+   "share_above_pivot": 0.518,
+   "share_up_20pct": 0.476,
+   "share_down_8pct": 0.659
   },
   "Cup with handle \u00b7 qualifies": {
-   "breakouts": 2,
-   "median_now_vs_pivot": 0.0318,
-   "share_above_pivot": 0.5,
-   "share_up_20pct": 0.5,
-   "share_down_8pct": 0.5
+   "breakouts": 3,
+   "median_now_vs_pivot": 0.271,
+   "share_above_pivot": 0.667,
+   "share_up_20pct": 0.667,
+   "share_down_8pct": 0.333
   },
   "Double bottom \u00b7 fails one core rule": {
-   "breakouts": 31,
-   "median_now_vs_pivot": 0.1242,
-   "share_above_pivot": 0.548,
-   "share_up_20pct": 0.484,
-   "share_down_8pct": 0.484
+   "breakouts": 49,
+   "median_now_vs_pivot": 0.1421,
+   "share_above_pivot": 0.571,
+   "share_up_20pct": 0.612,
+   "share_down_8pct": 0.429
   },
   "Double bottom \u00b7 fails two or more": {
-   "breakouts": 940,
-   "median_now_vs_pivot": 0.0037,
-   "share_above_pivot": 0.503,
-   "share_up_20pct": 0.428,
+   "breakouts": 1429,
+   "median_now_vs_pivot": 0.0107,
+   "share_above_pivot": 0.51,
+   "share_up_20pct": 0.475,
    "share_down_8pct": 0.633
   },
   "Double bottom \u00b7 qualifies": {
@@ -197,39 +399,46 @@
    "share_down_8pct": 1.0
   },
   "Flat base \u00b7 fails one core rule": {
-   "breakouts": 133,
-   "median_now_vs_pivot": 0.0444,
-   "share_above_pivot": 0.594,
-   "share_up_20pct": 0.496,
-   "share_down_8pct": 0.617
+   "breakouts": 202,
+   "median_now_vs_pivot": 0.0544,
+   "share_above_pivot": 0.604,
+   "share_up_20pct": 0.54,
+   "share_down_8pct": 0.589
   },
   "Flat base \u00b7 fails two or more": {
-   "breakouts": 437,
-   "median_now_vs_pivot": -0.0322,
-   "share_above_pivot": 0.444,
-   "share_up_20pct": 0.435,
-   "share_down_8pct": 0.661
+   "breakouts": 693,
+   "median_now_vs_pivot": -0.0089,
+   "share_above_pivot": 0.492,
+   "share_up_20pct": 0.511,
+   "share_down_8pct": 0.636
   },
   "Flat base \u00b7 qualifies": {
-   "breakouts": 28,
-   "median_now_vs_pivot": 0.0147,
-   "share_above_pivot": 0.571,
-   "share_up_20pct": 0.429,
-   "share_down_8pct": 0.643
+   "breakouts": 38,
+   "median_now_vs_pivot": 0.0189,
+   "share_above_pivot": 0.632,
+   "share_up_20pct": 0.5,
+   "share_down_8pct": 0.553
   },
   "High tight flag \u00b7 fails one core rule": {
-   "breakouts": 6,
-   "median_now_vs_pivot": 0.0258,
-   "share_above_pivot": 0.667,
-   "share_up_20pct": 0.5,
-   "share_down_8pct": 0.5
+   "breakouts": 23,
+   "median_now_vs_pivot": 0.0328,
+   "share_above_pivot": 0.652,
+   "share_up_20pct": 0.652,
+   "share_down_8pct": 0.565
   },
   "High tight flag \u00b7 fails two or more": {
-   "breakouts": 9,
-   "median_now_vs_pivot": -0.0115,
-   "share_above_pivot": 0.444,
-   "share_up_20pct": 0.444,
-   "share_down_8pct": 0.778
+   "breakouts": 33,
+   "median_now_vs_pivot": -0.0271,
+   "share_above_pivot": 0.424,
+   "share_up_20pct": 0.455,
+   "share_down_8pct": 0.636
+  },
+  "High tight flag \u00b7 qualifies": {
+   "breakouts": 3,
+   "median_now_vs_pivot": 0.0652,
+   "share_above_pivot": 0.667,
+   "share_up_20pct": 1.0,
+   "share_down_8pct": 0.667
   },
   "Saucer with handle \u00b7 fails one core rule": {
    "breakouts": 1,
@@ -239,11 +448,11 @@
    "share_down_8pct": 1.0
   },
   "Saucer with handle \u00b7 fails two or more": {
-   "breakouts": 61,
-   "median_now_vs_pivot": -0.0254,
-   "share_above_pivot": 0.459,
-   "share_up_20pct": 0.393,
-   "share_down_8pct": 0.672
+   "breakouts": 102,
+   "median_now_vs_pivot": -0.0282,
+   "share_above_pivot": 0.461,
+   "share_up_20pct": 0.461,
+   "share_down_8pct": 0.598
   }
  },
  "hard_failures": []

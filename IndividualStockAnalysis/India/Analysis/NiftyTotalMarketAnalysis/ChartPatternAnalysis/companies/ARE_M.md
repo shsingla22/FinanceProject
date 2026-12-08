@@ -50,8 +50,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|---|
 | Flat base | 2026-11-11 | Flat base forming for 18 sessions; pivot ₹773.95 is 8.2% above the last close ₹715.00 | no | clear uptrend, prior uptrend, flat length |
 | Flat base | 2026-04-23 | Breakout on 2026-08-11 over the pivot ₹957.00 on volume +1027.8% vs normal; last close ₹715.00, -25.3% from the pivot — since fallen below the base's last low | no | clear uptrend, flat depth |
-| Cup with handle | 2026-04-23 | Breakout on 2026-08-03 over the pivot ₹929.80 on volume +66.4% vs normal; last close ₹715.00, -23.1% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, upper half, above 10wk |
-| Cup with handle | 2026-05-29 | Breakout on 2026-08-03 over the pivot ₹929.80 on volume +66.4% vs normal; last close ₹715.00, -23.1% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk |
+| Cup with handle | 2026-04-23 | Breakout on 2026-08-03 over the pivot ₹929.80 on volume +66.4% vs normal; last close ₹715.00, -23.1% from the pivot — since fallen below the base's last low (another base of the same kind, from 2026-05-29, broke out the same day) | no | clear uptrend, vs market, rounded, upper half, above 10wk |
 | Double bottom | 2026-04-23 | Breakout on 2026-08-03 over the pivot ₹929.80 on volume +66.4% vs normal; last close ₹715.00, -23.1% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, upper half, above 10wk |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

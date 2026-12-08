@@ -56,7 +56,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
 | Double bottom | 2026-02-10 | Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹331.20, -12.0% from the pivot | no | clear uptrend, prior uptrend, base length |
-| Double bottom | 2025-08-18 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹331.20, -15.9% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, vs market, second bottom, upper half, above 10wk |
-| Double bottom | 2025-11-14 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹331.20, -15.9% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, depth, vs market, upper half, above 10wk |
+| Double bottom | 2025-11-14 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹331.20, -15.9% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-08-18, broke out the same day) | no | clear uptrend, prior uptrend, depth, vs market, upper half, above 10wk |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

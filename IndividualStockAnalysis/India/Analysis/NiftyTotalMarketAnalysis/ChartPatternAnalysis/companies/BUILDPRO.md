@@ -1,0 +1,59 @@
+# BUILDPRO — SHANKARA BUILDPRO LIMITED
+
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+
+**Ascending base: Breakout on 2026-11-04 over the pivot ₹180.20 on volume +43.4% vs normal; last close ₹153.97, -14.6% from the pivot.** Does not qualify — fails three pullbacks, market pullbacks.
+
+![weekly chart with the general market](../charts/BUILDPRO.png)
+
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,009). It ranks 1,009 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -5.3%, Nifty 500 +3.3%, Nifty Microcap 250 +14.8%. The Nifty 500 is in uptrend today.
+
+## Where the stock stands
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
+|---:|---:|---:|---:|---:|---:|---:|
+| ₹153.97 | ₹276.00 | ₹127.20 | 44.2% | ₹191.80 | ₹222.80 | 624,805 |
+
+## The pattern: Ascending base
+
+| Point | Date | Price |
+|---|---|---:|
+| high 1 | 2026-01-29 | ₹150.21 |
+| −8% | 2026-01-30 | ₹137.48 |
+| high 2 | 2026-02-01 | ₹156.59 |
+| −11% | 2026-02-02 | ₹140.00 |
+| high 3 | 2026-02-11 | ₹180.20 |
+| −15% | 2026-11-02 | ₹152.36 |
+| Pivot | 2026-02-11 | ₹180.20 |
+| Breakout | 2026-11-04 | ₹182.03 |
+| Last close | 2026-12-07 | ₹153.97 |
+
+## The rules, one by one
+
+Core rules must all pass for the pattern to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | only 12 sessions of history before the left peak | — n/a |
+| General · core | Look for at least a 30% increase in the prior uptrend. | only 12 sessions of history before the left peak | — n/a |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | too little history for the stock's usual weekly range | — n/a |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-02-01) traded 70.4% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 4 up week(s) on volume ≥ 1.5x the 10-week average (2026-05-08, 2026-07-10, 2026-08-07, 2026-11-08); 3 such down week(s) (2026-04-24, 2026-05-22, 2026-07-17) | ✅ pass |
+| Ascending base · core | Three 10%–20% pullbacks. | 8.5% (2026-01-29 → 2026-01-30); 10.6% (2026-02-01 → 2026-02-02); 15.4% (2026-02-11 → 2026-11-02) | ❌ **fail** |
+| Ascending base · core | Each low in price during the sell-off higher than the preceding one. | ₹137.48 → ₹140.00 → ₹152.36 | ✅ pass |
+| Market · core | Each pullback occurs due to the general market declining at the time. | Nifty 500 over each pullback: -0.2%; +1.0%; -6.5% | ❌ **fail** |
+| Ascending base | It occurs midway along a move up, after the stock has run up off an earlier base. | no breakout from another base in the six months before | ❌ **fail** |
+| Ascending base | Examples run 11 and 13 weeks (SKILL: 9–18 weeks). | 37.8 weeks | ❌ **fail** |
+| Pivot and breakout · core | The buy point is as soon as the stock makes a new high after the third pullback; volume at least 40–50% above normal (the cup's measure). | +43.4% against the 50-day average on 2026-11-04 | ✅ pass |
+| Pivot and breakout | The stock charges upward from the base. | closed ₹182.03, +1.0% over the pivot, in the lower half of the day's range | ❌ **fail** |
+
+## Other patterns found in the year
+
+| Pattern | Started | Stage | Qualifies | Fails |
+|---|---|---|---|---|
+| Base on top of base | 2026-04-20 | Breakout on 2026-07-10 over the pivot ₹248.80 on volume +417.1% vs normal; last close ₹153.97, -38.1% from the pivot — since fallen below the base's last low | no | market new lows |
+| Double bottom | 2026-05-19 | Breakout on 2026-07-09 over the pivot ₹239.80 on volume +817.7% vs normal; last close ₹153.97, -35.8% from the pivot (another base of the same kind, from 2026-04-20, broke out the same day) | no | vs market, base length |
+| Cup with handle | 2026-02-26 | Breakout on 2026-04-06 over the pivot ₹209.00 on volume +52.3% vs normal; last close ₹153.97, -26.3% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, shakeout, upper half, no wedge, handle drop |
+| Flat base | 2026-02-26 | Breakout on 2026-04-06 over the pivot ₹210.04 on volume +52.3% vs normal; last close ₹153.97, -26.7% from the pivot — since fallen below the base's last low | no | flat length, flat depth |
+
+*Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

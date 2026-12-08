@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/HAPPSTMNDS.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -39.7%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 861 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -39.7%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -51,8 +51,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|---|
 | Cup with handle | 2026-07-13 | Breakout on 2026-08-05 over the pivot ₹399.00 on volume +380.1% vs normal; last close ₹299.95, -24.8% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, vs market, rounded, base length, upper half |
 | Double bottom | 2026-07-13 | Breakout on 2026-08-05 over the pivot ₹399.00 on volume +380.1% vs normal; last close ₹299.95, -24.8% from the pivot | no | clear uptrend, prior uptrend, depth, vs market, base length |
-| Double bottom | 2026-03-11 | Breakout on 2026-07-13 over the pivot ₹404.00 on volume +838.6% vs normal; last close ₹299.95, -25.8% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, handle length, upper half, above 10wk, handle drop |
-| Double bottom | 2026-05-06 | Breakout on 2026-07-13 over the pivot ₹394.40 on volume +838.6% vs normal; last close ₹299.95, -23.9% from the pivot | no | clear uptrend, prior uptrend, vs market, base length |
+| Double bottom | 2026-05-06 | Breakout on 2026-07-13 over the pivot ₹394.40 on volume +838.6% vs normal; last close ₹299.95, -23.9% from the pivot (another base of the same kind, from 2026-03-11, broke out the same day) | no | clear uptrend, prior uptrend, vs market, base length |
 | Flat base | 2026-05-06 | Breakout on 2026-07-13 over the pivot ₹404.00 on volume +838.6% vs normal; last close ₹299.95, -25.8% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, flat depth |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

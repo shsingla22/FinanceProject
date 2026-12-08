@@ -193,4 +193,7 @@ def ranks() -> dict[str, int]:
             out[r["nse_symbol"]] = int(r.get("mcap_rank") or 0)
         except ValueError:
             pass
+    for r in D.FP.read_csv(D.FP.ADDED_MEMBERS):             # a company renamed since it was added keeps its rank
+        if r.get("formerly") and r["formerly"] in out:
+            out.setdefault(r["symbol"], out[r["formerly"]])
     return out

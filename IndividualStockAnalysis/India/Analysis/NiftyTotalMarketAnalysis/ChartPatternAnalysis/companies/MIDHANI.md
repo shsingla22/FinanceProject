@@ -55,8 +55,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|---|
 | Double bottom | 2026-09-08 | Right side of the W forming for 61 sessions; pivot ₹428.00 is 10.1% above the last close ₹388.80 | no | vs market, second bottom |
 | Flat base | 2026-11-12 | Flat base forming for 17 sessions; pivot ₹428.00 is 10.1% above the last close ₹388.80 | no | clear uptrend, flat length |
-| Double bottom | 2026-06-10 | Breakout on 2026-09-08 over the pivot ₹456.60 on volume +3434.6% vs normal; last close ₹388.80, -14.8% from the pivot — since fallen below the base's last low | no | depth, vs market, shakeout, upper half, above 10wk |
-| Double bottom | 2026-08-13 | Breakout on 2026-09-08 over the pivot ₹439.00 on volume +3434.6% vs normal; last close ₹388.80, -11.4% from the pivot | no | depth, vs market, base length |
+| Double bottom | 2026-08-13 | Breakout on 2026-09-08 over the pivot ₹439.00 on volume +3434.6% vs normal; last close ₹388.80, -11.4% from the pivot (another base of the same kind, from 2026-06-10, broke out the same day) | no | depth, vs market, base length |
 | Base on top of base | 2026-06-09 | Breakout on 2026-09-08 over the pivot ₹456.60 on volume +3434.6% vs normal; last close ₹388.80, -14.8% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, on top, market new lows |
 | Flat base | 2026-05-08 | Breakout on 2026-06-09 over the pivot ₹449.90 on volume +136.6% vs normal; last close ₹388.80, -13.6% from the pivot | no | clear uptrend, flat length, flat depth |
 | Ascending base | 2026-03-17 | Breakout on 2026-06-04 over the pivot ₹438.70 on volume +498.6% vs normal; last close ₹388.80, -11.4% from the pivot | no | clear uptrend, higher lows, market pullbacks |

@@ -65,7 +65,7 @@ python3 scan.py                          # every company, as of the last day on 
 python3 scan.py --only VARROC,PGIL       # some companies (joins the same day's full report)
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
 python3 evaluate.py                      # the evaluation
-python3 -m pytest -q test_skill.py       # 33 offline tests
+python3 -m pytest -q test_skill.py       # 34 offline tests
 ```
 
 Needs `numpy` and `matplotlib`.
@@ -100,4 +100,4 @@ See section 14 of HOW_THE_SKILL_WORKS.md:
 - **History** starts on 8 July 2024.
 - **Qualitative rules** (the market's phase, "a little below", "keep making new lows" …) are read with the skill's own numbers.
 - **Breakout volume:** +40% is applied to every pattern.
-- **Overlaps:** one base meeting two patterns' rules is listed once, as the more specific.
+- **Overlaps:** one base meeting two patterns' rules is listed once, as the more specific; bases of one kind breaking out together (or forming under one pivot) are listed once.

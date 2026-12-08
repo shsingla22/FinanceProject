@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/STYRENIX.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -12.4%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 949 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -12.4%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -46,8 +46,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
 | Saucer with handle | 2025-10-21 | Breakout on 2026-07-21 over the pivot ₹2,440.20 on volume +1342.2% vs normal; last close ₹1,794.60, -26.5% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, saucer shallow, handle length, upper half, above 10wk |
-| Base on top of base | 2026-04-24 | Breakout on 2026-07-21 over the pivot ₹2,440.20 on volume +1342.2% vs normal; last close ₹1,794.60, -26.5% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows |
-| Base on top of base | 2026-06-22 | Breakout on 2026-07-21 over the pivot ₹2,424.00 on volume +1342.2% vs normal; last close ₹1,794.60, -26.0% from the pivot — since fallen below the base's last low | no | clear uptrend, market new lows |
+| Base on top of base | 2026-06-22 | Breakout on 2026-07-21 over the pivot ₹2,424.00 on volume +1342.2% vs normal; last close ₹1,794.60, -26.0% from the pivot — since fallen below the base's last low (another base of the same kind, from 2026-04-24, broke out the same day) | no | clear uptrend, market new lows |
 | Double bottom | 2026-04-27 | Breakout on 2026-06-22 over the pivot ₹2,379.70 on volume +89.4% vs normal; last close ₹1,794.60, -24.6% from the pivot | no | clear uptrend, depth, vs market, base length |
 | Base on top of base | 2026-03-11 | Breakout on 2026-04-13 over the pivot ₹2,105.00 on volume +112.9% vs normal; last close ₹1,794.60, -14.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top |
 | Flat base | 2026-02-10 | Breakout on 2026-03-11 over the pivot ₹2,025.00 on volume +204.7% vs normal; last close ₹1,794.60, -11.4% from the pivot — since fallen below the base's last low | no | clear uptrend, prior uptrend, flat length |

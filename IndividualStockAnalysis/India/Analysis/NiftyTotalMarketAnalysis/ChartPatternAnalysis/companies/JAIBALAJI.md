@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/JAIBALAJI.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -11.7%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 769 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -11.7%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 

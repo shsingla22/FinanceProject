@@ -2,7 +2,7 @@
 
 *Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-03-20 over the pivot ₹1,074.40 on volume +180.7% vs normal; last close ₹994.55, -7.4% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-03-20 over the pivot ₹1,074.40 on volume +180.7% vs normal; last close ₹994.55, -7.4% from the pivot (the same base also meets the flat base rules) (another base of the same kind, from 2026-02-24, broke out the same day).** Qualifies — every core rule passes.
 
 ![weekly chart with the general market](../charts/CCL.png)
 
@@ -55,7 +55,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Double bottom | 2026-05-07 | Breakout on 2026-06-08 over the pivot ₹1,144.00 on volume +1980.3% vs normal; last close ₹994.55, -13.1% from the pivot | no | vs market, base length |
 | Base on top of base | 2026-04-07 | Breakout on 2026-05-07 over the pivot ₹1,198.00 on volume +61.9% vs normal; last close ₹994.55, -17.0% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | market new lows |
 | Cup with handle | 2026-02-23 | Breakout on 2026-03-20 over the pivot ₹1,066.50 on volume +180.7% vs normal; last close ₹994.55, -6.7% from the pivot — since fallen below the base's last low | no | depth, vs market, rounded, base length, shakeout, upper half |
-| Base on top of base | 2026-02-24 | Breakout on 2026-03-20 over the pivot ₹1,066.50 on volume +180.7% vs normal; last close ₹994.55, -6.7% from the pivot | no | second length |
 | Double bottom | 2025-11-10 | Breakout on 2026-02-24 over the pivot ₹1,035.00 on volume +117.8% vs normal; last close ₹994.55, -3.9% from the pivot | no | vs market, second bottom |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

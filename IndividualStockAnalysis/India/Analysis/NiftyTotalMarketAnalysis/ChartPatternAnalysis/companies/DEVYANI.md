@@ -56,10 +56,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | 2026-11-11 | Flat base forming for 18 sessions; pivot ₹133.44 is 5.1% above the last close ₹126.93 | no | clear uptrend, flat length |
 | Base on top of base | 2026-08-25 | Second base forming for 71 sessions; pivot ₹155.95 is 22.9% above the last close ₹126.93 | no | clear uptrend, short advance |
 | Ascending base | 2026-03-25 | Breakout on 2026-08-07 over the pivot ₹129.97 on volume +563.7% vs normal; last close ₹126.93, -2.3% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, three pullbacks, higher lows, market pullbacks |
-| Cup with handle | 2026-04-29 | Breakout on 2026-08-05 over the pivot ₹124.00 on volume +171.6% vs normal; last close ₹126.93, +2.4% from the pivot | no | clear uptrend, vs market, rounded, upper half, above 10wk |
-| Cup with handle | 2026-06-16 | Breakout on 2026-08-05 over the pivot ₹124.00 on volume +171.6% vs normal; last close ₹126.93, +2.4% from the pivot | no | clear uptrend, depth, vs market, rounded, base length, upper half, above 10wk |
-| Double bottom | 2026-04-29 | Breakout on 2026-08-05 over the pivot ₹121.38 on volume +171.6% vs normal; last close ₹126.93, +4.6% from the pivot | no | clear uptrend, vs market, second bottom |
-| Double bottom | 2026-06-16 | Breakout on 2026-08-05 over the pivot ₹119.88 on volume +171.6% vs normal; last close ₹126.93, +5.9% from the pivot | no | clear uptrend, depth, vs market, base length |
+| Cup with handle | 2026-04-29 | Breakout on 2026-08-05 over the pivot ₹124.00 on volume +171.6% vs normal; last close ₹126.93, +2.4% from the pivot (another base of the same kind, from 2026-06-16, broke out the same day) | no | clear uptrend, vs market, rounded, upper half, above 10wk |
+| Double bottom | 2026-04-29 | Breakout on 2026-08-05 over the pivot ₹121.38 on volume +171.6% vs normal; last close ₹126.93, +4.6% from the pivot (another base of the same kind, from 2026-06-16, broke out the same day) | no | clear uptrend, vs market, second bottom |
 | Ascending base | 2026-06-16 | Breakout on 2026-08-05 over the pivot ₹124.00 on volume +171.6% vs normal; last close ₹126.93, +2.4% from the pivot | no | clear uptrend, three pullbacks, higher lows, market pullbacks |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

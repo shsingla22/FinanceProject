@@ -46,8 +46,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-09-09 | Breakout on 2026-11-26 over the pivot ₹3,245.00 on volume +1662.8% vs normal; last close ₹3,420.10, +5.4% from the pivot | no | vs market, base length, upper half, above 10wk, no wedge, handle drop |
-| Double bottom | 2026-10-30 | Breakout on 2026-11-26 over the pivot ₹3,199.70 on volume +1662.8% vs normal; last close ₹3,420.10, +6.9% from the pivot | no | clear uptrend, vs market, base length |
+| Double bottom | 2026-10-30 | Breakout on 2026-11-26 over the pivot ₹3,199.70 on volume +1662.8% vs normal; last close ₹3,420.10, +6.9% from the pivot (another base of the same kind, from 2026-09-09, broke out the same day) | no | clear uptrend, vs market, base length |
 | Flat base | 2026-10-30 | Breakout on 2026-11-26 over the pivot ₹3,245.00 on volume +1662.8% vs normal; last close ₹3,420.10, +5.4% from the pivot | no | clear uptrend, flat length |
 | Double bottom | 2026-08-11 | Breakout on 2026-09-08 over the pivot ₹3,406.30 on volume -45.0% vs normal; last close ₹3,420.10, +0.4% from the pivot | no | vs market, base length, second bottom, breakout volume |
 | Flat base | 2026-06-10 | Breakout on 2026-08-06 over the pivot ₹3,233.90 on volume +119.7% vs normal; last close ₹3,420.10, +5.8% from the pivot | no | flat depth |

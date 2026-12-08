@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/SHAREINDIA.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +3.6%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 878 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +3.6%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -47,8 +47,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|---|
 | Base on top of base | 2026-07-08 | Breakout on 2026-09-17 over the pivot ₹212.33 on volume +483.7% vs normal; last close ₹172.65, -18.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, short advance |
 | Double bottom | 2026-07-27 | Breakout on 2026-09-09 over the pivot ₹178.85 on volume +634.7% vs normal; last close ₹172.65, -3.5% from the pivot | no | clear uptrend, vs market, base length, second bottom, upper half, above 10wk |
-| Cup with handle | 2026-02-10 | Breakout on 2026-07-07 over the pivot ₹154.95 on volume +11552.1% vs normal; last close ₹172.65, +11.4% from the pivot | no | clear uptrend, prior uptrend, handle length, upper half, above 10wk, handle drop |
-| Cup with handle | 2026-05-20 | Breakout on 2026-07-07 over the pivot ₹141.79 on volume +11552.1% vs normal; last close ₹172.65, +21.8% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk |
+| Cup with handle | 2026-05-20 | Breakout on 2026-07-07 over the pivot ₹141.79 on volume +11552.1% vs normal; last close ₹172.65, +21.8% from the pivot (another base of the same kind, from 2026-02-10, broke out the same day) | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk |
 | Double bottom | 2026-04-22 | Breakout on 2026-07-07 over the pivot ₹154.95 on volume +11552.1% vs normal; last close ₹172.65, +11.4% from the pivot | no | clear uptrend, depth, vs market, base length, handle length, upper half, above 10wk, handle drop |
 | Base on top of base | 2026-04-15 | Breakout on 2026-07-07 over the pivot ₹154.95 on volume +11552.1% vs normal; last close ₹172.65, +11.4% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top, market new lows |
 | Double bottom | 2026-02-10 | Breakout on 2026-04-09 over the pivot ₹139.92 on volume -16.9% vs normal; last close ₹172.65, +23.4% from the pivot | no | clear uptrend, prior uptrend, base length, second bottom, breakout volume |

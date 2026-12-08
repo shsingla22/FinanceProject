@@ -183,10 +183,11 @@ def add_members(symbols: list[str]) -> list[str]:
             continue
         k = known.get(s, {})
         have[s] = {"symbol": s, "isin": (k.get("isin") or "").strip(), "company": (k.get("company_name") or s).strip(),
-                   "added_at": dt.date.today().isoformat()}
+                   "added_at": dt.date.today().isoformat(), "formerly": ""}
         new.append(s)
     OUT.mkdir(parents=True, exist_ok=True)
-    write_csv(ADDED_MEMBERS, list(have.values()), ["symbol", "isin", "company", "added_at"])
+    # 'formerly': the symbol it was added under, when NSE has renamed it since (its rank and group are found by that)
+    write_csv(ADDED_MEMBERS, list(have.values()), ["symbol", "isin", "company", "added_at", "formerly"])
     return new
 
 
@@ -593,6 +594,8 @@ def main() -> None:
     ap.add_argument("--rebuild", action="store_true", help="forget what is stored and read every day again")
     ap.add_argument("--reread-actions", action="store_true", help="read NSE's corporate-action files again (prices on file are kept)")
     ap.add_argument("--reread-indices", action="store_true", help="read NSE's index files again (prices on file are kept)")
+    ap.add_argument("--reread-from", default="", help="read the exchanges' price files again from this day (YYYY-MM-DD; "
+                    "earlier prices on file are kept) — e.g. after a company on file is renamed")
     ap.add_argument("--add", default="", help="comma-separated NSE symbols outside the index list to keep in this store too "
                     "(recorded in _added_members.csv; their history is read from --start)")
     args = ap.parse_args()
@@ -606,6 +609,12 @@ def main() -> None:
             r["index"] = ""
         write_csv(OUT / "_days.csv", rows, ["date", "nse", "bse", "index", "actions", "companies", "read_at"])
         (OUT / "_indices.csv").unlink(missing_ok=True)
+    if args.reread_from:
+        rows = read_csv(OUT / "_days.csv")
+        for r in rows:
+            if r["date"] >= args.reread_from:
+                r["nse"] = r["bse"] = ""
+        write_csv(OUT / "_days.csv", rows, ["date", "nse", "bse", "index", "actions", "companies", "read_at"])
     if args.reread_actions:
         rows = read_csv(OUT / "_days.csv")
         for r in rows:

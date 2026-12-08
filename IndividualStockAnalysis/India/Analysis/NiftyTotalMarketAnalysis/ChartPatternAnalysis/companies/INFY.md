@@ -2,7 +2,7 @@
 
 *Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-12-07 over the pivot ₹1,198.80 on volume +17.8% vs normal; last close ₹1,221.90, +1.9% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, vs market, upper half, above 10wk, no wedge, breakout volume.
+**Cup with handle: Breakout on 2026-12-07 over the pivot ₹1,198.80 on volume +17.8% vs normal; last close ₹1,221.90, +1.9% from the pivot (another base of the same kind, from 2026-11-06, broke out the same day).** Does not qualify — fails clear uptrend, prior uptrend, vs market, upper half, above 10wk, no wedge, breakout volume.
 
 ![weekly chart with the general market](../charts/INFY.png)
 
@@ -55,7 +55,6 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-11-06 | Breakout on 2026-12-07 over the pivot ₹1,194.70 on volume +17.8% vs normal; last close ₹1,221.90, +2.3% from the pivot | no | clear uptrend, prior uptrend, depth, vs market, rounded, base length, shakeout, breakout volume |
 | Double bottom | 2026-06-02 | Breakout on 2026-12-07 over the pivot ₹1,198.80 on volume +17.8% vs normal; last close ₹1,221.90, +1.9% from the pivot | no | clear uptrend, prior uptrend, vs market, upper half, above 10wk, no wedge, breakout volume |
 | Base on top of base | 2026-10-21 | Breakout on 2026-12-07 over the pivot ₹1,198.80 on volume +17.8% vs normal; last close ₹1,221.90, +1.9% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows, breakout volume |
 | Double bottom | 2026-08-10 | Breakout on 2026-10-13 over the pivot ₹1,052.30 on volume +184.0% vs normal; last close ₹1,221.90, +16.1% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, second bottom, shakeout, upper half, above 10wk, no wedge |

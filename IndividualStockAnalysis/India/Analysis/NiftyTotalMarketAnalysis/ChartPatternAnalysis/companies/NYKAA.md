@@ -52,8 +52,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Base on top of base | 2026-07-10 | Breakout on 2026-08-03 over the pivot ₹338.00 on volume -23.5% vs normal; last close ₹363.00, +7.4% from the pivot | no | second length, market new lows, breakout volume |
 | Cup with handle | 2026-02-11 | Breakout on 2026-06-18 over the pivot ₹285.60 on volume +540.5% vs normal; last close ₹363.00, +27.1% from the pivot | no | upper half, above 10wk, no wedge |
 | Ascending base | 2026-01-05 | Breakout on 2026-06-18 over the pivot ₹285.60 on volume +540.5% vs normal; last close ₹363.00, +27.1% from the pivot (the same base also meets the flat base rules) | no | three pullbacks |
-| Base on top of base | 2025-11-17 | Breakout on 2026-02-06 over the pivot ₹273.22 on volume +969.8% vs normal; last close ₹363.00, +32.9% from the pivot (the same base also meets the flat base rules) | no | on top |
-| Base on top of base | 2026-01-05 | Breakout on 2026-02-06 over the pivot ₹272.95 on volume +969.8% vs normal; last close ₹363.00, +33.0% from the pivot | no | on top |
+| Base on top of base | 2026-01-05 | Breakout on 2026-02-06 over the pivot ₹272.95 on volume +969.8% vs normal; last close ₹363.00, +33.0% from the pivot (another base of the same kind, from 2025-11-17, broke out the same day) | no | on top |
 | Double bottom | 2025-11-18 | Breakout on 2025-12-26 over the pivot ₹259.30 on volume -59.2% vs normal; last close ₹363.00, +40.0% from the pivot | no | depth, vs market, base length, second bottom, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

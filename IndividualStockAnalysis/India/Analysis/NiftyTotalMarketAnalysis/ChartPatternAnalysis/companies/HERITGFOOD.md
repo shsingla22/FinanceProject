@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/HERITGFOOD.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -21.8%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 937 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -21.8%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -55,9 +55,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 |---|---|---|---|---|
 | Base on top of base | 2026-08-24 | Breakout on 2026-09-10 over the pivot ₹392.10 on volume +339.4% vs normal; last close ₹373.50, -4.7% from the pivot | no | clear uptrend, second length, market new lows |
 | Flat base | 2026-05-11 | Breakout on 2026-08-24 over the pivot ₹387.05 on volume +39.1% vs normal; last close ₹373.50, -3.5% from the pivot | no | clear uptrend, flat depth, breakout volume |
-| Cup with handle | 2026-05-11 | Breakout on 2026-08-06 over the pivot ₹352.50 on volume +352.2% vs normal; last close ₹373.50, +6.0% from the pivot | no | clear uptrend, vs market, upper half, above 10wk |
-| Cup with handle | 2026-06-25 | Breakout on 2026-08-06 over the pivot ₹346.30 on volume +352.2% vs normal; last close ₹373.50, +7.9% from the pivot | no | clear uptrend, prior uptrend, depth, vs market, rounded, base length, upper half, above 10wk |
-| Double bottom | 2026-05-11 | Breakout on 2026-08-06 over the pivot ₹346.30 on volume +352.2% vs normal; last close ₹373.50, +7.9% from the pivot | no | clear uptrend, vs market, second bottom, upper half, above 10wk |
-| Double bottom | 2026-06-25 | Breakout on 2026-08-06 over the pivot ₹346.30 on volume +352.2% vs normal; last close ₹373.50, +7.9% from the pivot | no | clear uptrend, prior uptrend, depth, vs market, base length, second bottom |
+| Cup with handle | 2026-05-11 | Breakout on 2026-08-06 over the pivot ₹352.50 on volume +352.2% vs normal; last close ₹373.50, +6.0% from the pivot (another base of the same kind, from 2026-06-25, broke out the same day) | no | clear uptrend, vs market, upper half, above 10wk |
+| Double bottom | 2026-05-11 | Breakout on 2026-08-06 over the pivot ₹346.30 on volume +352.2% vs normal; last close ₹373.50, +7.9% from the pivot (another base of the same kind, from 2026-06-25, broke out the same day) | no | clear uptrend, vs market, second bottom, upper half, above 10wk |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/TARC.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -18.2%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 933 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -18.2%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -53,9 +53,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-02-12 | Right side of the W forming for 201 sessions; pivot ₹139.40 is 9.1% above the last close ₹127.74 | no | clear uptrend, vs market, base length, upper half, above 10wk, no wedge, handle drop |
-| Double bottom | 2026-07-07 | Right side of the W forming for 106 sessions; pivot ₹139.40 is 9.1% above the last close ₹127.74 | no | clear uptrend, vs market, second bottom, upper half, above 10wk, no wedge, handle drop |
-| Double bottom | 2026-07-29 | Right side of the W forming for 90 sessions; pivot ₹139.40 is 9.1% above the last close ₹127.74 | no | clear uptrend, prior uptrend, upper half, above 10wk, no wedge, handle drop |
+| Double bottom | 2026-07-29 | Right side of the W forming for 90 sessions; pivot ₹139.40 is 9.1% above the last close ₹127.74 (2 other bases of the same kind, from 2026-07-07, 2026-02-12, forming too) | no | clear uptrend, prior uptrend, upper half, above 10wk, no wedge, handle drop |
 | Base on top of base | 2026-11-11 | Second base forming for 18 sessions; pivot ₹139.40 is 9.1% above the last close ₹127.74 (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top, second length, market new lows |
 | Flat base | 2026-10-14 | Breakout on 2026-11-11 over the pivot ₹130.48 on volume +139.2% vs normal; last close ₹127.74, -2.1% from the pivot | no | clear uptrend, prior uptrend, flat length, flat depth |
 | Cup with handle | 2025-10-31 | Breakout on 2025-12-26 over the pivot ₹159.80 on volume +300.3% vs normal; last close ₹127.74, -20.1% from the pivot — since fallen below the base's last low | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk, handle drop |

@@ -1,0 +1,59 @@
+# UNIMECH — UNIMECH AEROSPACE N MFG L
+
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+
+**Base on top of base: Second base forming for 17 sessions; pivot ₹2,025.60 is 3.8% above the last close ₹1,952.00 (the same base also meets the flat base rules).** Does not qualify — fails second length, market new lows.
+
+![weekly chart with the general market](../charts/UNIMECH.png)
+
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 636). Its size segment is the Nifty Microcap 250. Over the last year: the stock +98.7%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+
+## Where the stock stands
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
+|---:|---:|---:|---:|---:|---:|---:|
+| ₹1,952.00 | ₹2,025.60 | ₹695.00 | 3.6% | ₹1,789.86 | ₹1,484.90 | 223,370 |
+
+## The pattern: Base on top of base
+
+| Point | Date | Price |
+|---|---|---:|
+| 1st breakout | 2026-11-04 | ₹1,772.00 |
+| top +19% | 2026-11-12 | ₹2,025.60 |
+| 2nd base low | 2026-11-25 | ₹1,701.10 |
+| Pivot | 2026-11-12 | ₹2,025.60 |
+| Last close | 2026-12-07 | ₹1,952.00 |
+
+## The rules, one by one
+
+Core rules must all pass for the pattern to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | into the first base (2026-10-06): the left peak is the year's high; the 30-week average rising into the peak | ✅ pass |
+| General · core | Look for at least a 30% increase in the prior uptrend. | into the first base (2026-10-06): up 173.5% from ₹695.00 (2026-03-30) to ₹1,901.00 (2026-10-06) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 5 (range ≤ 5.6%; the stock's usual weekly range 9.3%); ranges 13.2%, 10.0%, 9.1%, 6.6%, 4.5% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-11-27) traded 73.8% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
+| First base | A powerful stock breaks out of its base … | a cup with handle broke out on 2026-11-04 over ₹1,705.00 | ✅ pass |
+| First base · core | … and advances, but cannot make the normal 20–30%. | it rose +18.8% over that pivot, to ₹2,025.60 on 2026-11-12 | ✅ pass |
+| Second base · core | It builds a second consolidation just on top of its previous base. | the second base's low ₹1,701.10 is 0.2% under the first base's pivot ₹1,705.00 | ✅ pass |
+| Second base · core | A back-and-forth price consolidation (SKILL: four weeks or more). | 17 sessions (3.4 weeks) | ❌ **fail** |
+| Market · core | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base | ❌ **fail** |
+| Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | no breakout yet | — n/a |
+
+## Other patterns found in the year
+
+| Pattern | Started | Stage | Qualifies | Fails |
+|---|---|---|---|---|
+| Base on top of base | 2026-10-06 | Breakout on 2026-11-11 over the pivot ₹1,901.00 on volume +63.3% vs normal; last close ₹1,952.00, +2.7% from the pivot | no | short advance |
+| Cup with handle | 2026-10-06 | Breakout on 2026-11-04 over the pivot ₹1,705.00 on volume +32.3% vs normal; last close ₹1,952.00, +14.5% from the pivot | no | vs market, rounded, base length, upper half, above 10wk, breakout volume |
+| Flat base | 2026-08-14 | Breakout on 2026-09-08 over the pivot ₹1,555.00 on volume +363.9% vs normal; last close ₹1,952.00, +25.5% from the pivot | no | flat length |
+| Base on top of base | 2026-07-16 | Breakout on 2026-08-04 over the pivot ₹1,323.00 on volume +688.8% vs normal; last close ₹1,952.00, +47.5% from the pivot | no | clear uptrend, second length, market new lows |
+| Base on top of base | 2026-06-09 | Breakout on 2026-07-16 over the pivot ₹1,250.00 on volume +471.6% vs normal; last close ₹1,952.00, +56.2% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows |
+| Flat base | 2026-04-28 | Breakout on 2026-06-09 over the pivot ₹1,145.00 on volume +104.7% vs normal; last close ₹1,952.00, +70.5% from the pivot | no | clear uptrend, flat depth |
+| Ascending base | 2026-01-13 | Breakout on 2026-02-09 over the pivot ₹1,009.00 on volume +94.7% vs normal; last close ₹1,952.00, +93.5% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks |
+| Double bottom | 2025-12-04 | Breakout on 2026-02-04 over the pivot ₹952.10 on volume +166.3% vs normal; last close ₹1,952.00, +105.0% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, second bottom |
+| Flat base | 2026-01-13 | Breakout on 2026-02-04 over the pivot ₹950.00 on volume +166.3% vs normal; last close ₹1,952.00, +105.5% from the pivot | no | clear uptrend, prior uptrend, flat length, flat depth |
+
+*Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

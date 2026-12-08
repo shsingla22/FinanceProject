@@ -1,0 +1,57 @@
+# OMNI — OMNITECH ENGINEERING LTD
+
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+
+**High tight flag: Breakout on 2026-05-29 over the pivot ₹479.40 on volume +212.0% vs normal; last close ₹590.05, +23.1% from the pivot.** Qualifies — every core rule passes.
+
+![weekly chart with the general market](../charts/OMNI.png)
+
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 732). Its size segment is the Nifty Microcap 250. Over the last year: the stock +187.9%, Nifty 500 +6.8%, Nifty Microcap 250 +22.7%. The Nifty 500 is in uptrend today.
+
+## Where the stock stands
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
+|---:|---:|---:|---:|---:|---:|---:|
+| ₹590.05 | ₹764.85 | ₹176.25 | 22.9% | ₹597.89 | ₹558.46 | 1,125,128 |
+
+## The pattern: High tight flag
+
+| Point | Date | Price |
+|---|---|---:|
+| pole start ₹176.25 | 2026-03-09 | ₹176.25 |
+| flag top +172% | 2026-05-11 | ₹479.40 |
+| flag low −20% | 2026-05-18 | ₹381.80 |
+| Pivot | 2026-05-11 | ₹479.40 |
+| Breakout | 2026-05-29 | ₹497.65 |
+| Last close | 2026-12-07 | ₹590.05 |
+
+## The rules, one by one
+
+Core rules must all pass for the pattern to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | only 42 sessions of history before the left peak | — n/a |
+| General · core | Look for at least a 30% increase in the prior uptrend. | only 42 sessions of history before the left peak | — n/a |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 3 (range ≤ 12.9%; the stock's usual weekly range 21.5%); ranges 21.8%, 16.1%, 21.4% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-05-22) traded 62.7% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
+| Pole · core | The stock moves 100%–120% in a very short period: the pole. | up 172.0% from ₹176.25 (2026-03-09) to ₹479.40 (2026-05-11) | ✅ pass |
+| Pole · core | … in 4–8 weeks. | 40 sessions (8.0 weeks) | ✅ pass |
+| Flag · core | It then corrects sideways no more than 10%–25%: the flag. | 20.4% from the top ₹479.40 to the flag's low ₹381.80 (2026-05-18) | ✅ pass |
+| Flag | … usually in 3, 4, 5 weeks. | 2.6 weeks | ✅ pass |
+| Flag · core | Volume subsides at the flag. | the flag's average daily volume is 42.0% of the pole's | ✅ pass |
+| Flag | Tight closes at the flag. | the flag's 3 weekly closes lie within 21.7% of one another | ❌ **fail** |
+| Market | It occurs in few stocks during a bull market. | the Nifty 500 was in correction when the pole topped (2026-05-11) | ❌ **fail** |
+| Pivot and breakout · core | Volume suddenly rises at the buy point (at least 40–50% above normal, the cup's measure). | +212.0% against the 50-day average on 2026-05-29 — a major breakout | ✅ pass |
+| Pivot and breakout | The stock charges upward from the base. | closed ₹497.65, +3.8% over the pivot, in the upper half of the day's range | ✅ pass |
+
+## Other patterns found in the year
+
+| Pattern | Started | Stage | Qualifies | Fails |
+|---|---|---|---|---|
+| Double bottom | 2026-08-06 | Right side of the W forming for 84 sessions; pivot ₹739.85 is 25.4% above the last close ₹590.05 | no | vs market, second bottom |
+| Base on top of base | 2026-07-01 | Breakout on 2026-07-23 over the pivot ₹590.10 on volume -37.6% vs normal; last close ₹590.05, -0.0% from the pivot (the same base also meets the flat base rules) | no | on top, second length, market new lows, breakout volume |
+| High tight flag | 2026-06-04 | Breakout on 2026-07-01 over the pivot ₹548.00 on volume +138.4% vs normal; last close ₹590.05, +7.7% from the pivot (the same base also meets the flat base rules) | no | pole weeks |
+
+*Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

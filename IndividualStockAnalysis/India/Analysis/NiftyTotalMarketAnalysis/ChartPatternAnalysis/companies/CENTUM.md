@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/CENTUM.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +76.8%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 700). Its size segment is the Nifty Microcap 250. Over the last year: the stock +76.8%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 

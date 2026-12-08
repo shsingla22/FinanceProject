@@ -53,7 +53,7 @@ A pattern **qualifies** only when every one of its **core** rules passes. The ot
 | 6. Write | `scripts/scan.py`, `scripts/chart.py` | Charts, company pages, the report, `_patterns.csv` |
 | 7. Check | `scripts/evaluate.py`, `scripts/test_skill.py` | Section 11 |
 
-**Nothing after the day being examined is used.** Averages and the market's phase are taken as they stood on the day. The evaluation re-runs every breakout of every pattern on the bars of the day before and finds the same pattern forming, with the same start and the same pivot: 3,640 of 3,640.
+**Nothing after the day being examined is used.** Averages and the market's phase are taken as they stood on the day. The evaluation re-runs every breakout of every pattern on the bars of the day before and finds the same pattern forming, with the same start and the same pivot: 5,505 of 5,505.
 
 ---
 
@@ -251,6 +251,8 @@ A pattern still **forming** can qualify "so far". Its breakout volume is n/a unt
 
 **One consolidation can meet two patterns' rules.** The commonest case is a second base on top of a base that is also flat. It is then listed **once**, as the more specific pattern, in the order base on top of base → high tight flag → ascending base → flat base. Its status adds "the same base also meets the … rules". A cup and a saucer cannot overlap: the base's length decides which it is.
 
+**Bases of one kind, one inside another, can break out on the same day.** Two double bottoms, say, a wider and a narrower, both under the same pivot. That is one breakout, and it is listed **once**: the base that passes the most core rules before the breakout (the breakout rules take no part), then the later one to start, since its pivot is the line the price crossed. Bases forming today under the same pivot are merged the same way. The status names the other base's start ("another base of the same kind, from …, broke out the same day").
+
 ---
 
 ## 8. Stages
@@ -311,7 +313,7 @@ All core rules pass, so the pattern **qualifies**.
 
 ## 12. How the skill is checked
 
-**Tests** (`scripts/test_skill.py`, 33, offline). For each pattern, a synthetic price path built to the document's description qualifies, and a variant that breaks its defining rule fails:
+**Tests** (`scripts/test_skill.py`, 34, offline). For each pattern, a synthetic price path built to the document's description qualifies, and a variant that breaks its defining rule fails:
 
 | Pattern | Path that qualifies | Variant that fails |
 |---|---|---|
@@ -324,7 +326,8 @@ All core rules pass, so the pattern **qualifies**.
 | Base on top of base | a second base while the market makes new lows | without the new lows |
 
 The tests also cover:
-- the market's phase, new lows and segments;
+- the market's phase, new lows and segments (with ranks beyond 750);
+- bases of one kind breaking out together, listed once;
 - no lookahead;
 - the data: weekly bars, the split adjustment, corporate actions.
 
@@ -332,11 +335,11 @@ The tests also cover:
 
 | Check | Result |
 |---|---|
-| E1 every trading day for every company | 752 companies, 600 days; one weekly-auction stock, reviewed |
-| E2 NSE vs BSE closes | 99.72% within 1% |
-| E3 corporate actions borne out by the price | 115 of 115; no unexplained large move |
-| E4 adjusted prices vs an independent source (Yahoo) | 752 of 752 within 1% |
-| E5 no lookahead, every pattern | 3,640 of 3,640 breakouts found forming the day before with the same start and pivot |
+| E1 every trading day for every company | 1,253 companies, 600 days; six weekly-auction stocks, reviewed |
+| E2 NSE vs BSE closes | 99.26% within 1% (the gaps are almost all in thinly traded stocks under surveillance) |
+| E3 corporate actions borne out by the price | 181 of 182 applied; no unexplained large move |
+| E4 adjusted prices vs an independent source (Yahoo) | 1,238 of 1,239 within 1%; the one (GENESYS) reviewed: Yahoo's own file is stitched from two fetches |
+| E5 no lookahead, every pattern | 5,505 of 5,505 breakouts found forming the day before with the same start and pivot |
 | E6 what breakouts did afterwards, by pattern | descriptive |
 
 ---

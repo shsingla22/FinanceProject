@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/TEXRAIL.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -7.9%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 824 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -7.9%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -54,8 +54,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
 | Cup with handle | 2026-05-14 | Breakout on 2026-09-23 over the pivot ₹123.90 on volume +249.6% vs normal; last close ₹119.04, -3.9% from the pivot | no | clear uptrend, vs market, upper half, above 10wk, handle drop |
-| Double bottom | 2026-05-14 | Breakout on 2026-09-23 over the pivot ₹123.90 on volume +249.6% vs normal; last close ₹119.04, -3.9% from the pivot | no | clear uptrend, vs market, second bottom, upper half, above 10wk, handle drop |
-| Double bottom | 2026-07-07 | Breakout on 2026-09-23 over the pivot ₹123.90 on volume +249.6% vs normal; last close ₹119.04, -3.9% from the pivot | no | clear uptrend, vs market, base length, upper half, above 10wk, handle drop |
+| Double bottom | 2026-07-07 | Breakout on 2026-09-23 over the pivot ₹123.90 on volume +249.6% vs normal; last close ₹119.04, -3.9% from the pivot (another base of the same kind, from 2026-05-14, broke out the same day) | no | clear uptrend, vs market, base length, upper half, above 10wk, handle drop |
 | Flat base | 2026-07-07 | Breakout on 2026-09-23 over the pivot ₹123.90 on volume +249.6% vs normal; last close ₹119.04, -3.9% from the pivot | no | clear uptrend, flat depth |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

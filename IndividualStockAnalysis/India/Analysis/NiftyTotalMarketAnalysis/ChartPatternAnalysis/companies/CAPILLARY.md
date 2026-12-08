@@ -6,7 +6,7 @@
 
 ![weekly chart with the general market](../charts/CAPILLARY.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock -19.2%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 858 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -19.2%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -53,8 +53,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-05-07 | Breakout on 2026-07-27 over the pivot ₹529.80 on volume +3356.4% vs normal; last close ₹505.95, -4.5% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, upper half, above 10wk |
-| Double bottom | 2026-06-12 | Breakout on 2026-07-27 over the pivot ₹529.80 on volume +3356.4% vs normal; last close ₹505.95, -4.5% from the pivot | no | clear uptrend, prior uptrend, vs market, base length |
+| Double bottom | 2026-06-12 | Breakout on 2026-07-27 over the pivot ₹529.80 on volume +3356.4% vs normal; last close ₹505.95, -4.5% from the pivot (another base of the same kind, from 2026-05-07, broke out the same day) | no | clear uptrend, prior uptrend, vs market, base length |
 | Cup with handle | 2025-11-26 | Breakout on 2025-12-11 over the pivot ₹724.80; last close ₹505.95, -30.2% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, upper half, handle drop |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

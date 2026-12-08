@@ -52,7 +52,9 @@ def pct(x: float | None, signed: bool = True) -> str:
 
 
 def _day_before(job: tuple) -> bool:
-    """The same pattern, forming with the same pivot and the same start, on the bars of the day before its breakout."""
+    """The same pattern, forming with the same pivot and the same start, on the bars of the day before its breakout.
+    Bases of one kind forming under one pivot are listed once (scan.detect_all), naming the others' starts: the
+    breakout is found when its start is the one listed or one of those named."""
     sym, key, start, pivot, bo_date, as_of, since = job
     global _MKT_E
     if _MKT_E is None:
@@ -60,7 +62,8 @@ def _day_before(job: tuple) -> bool:
     b = D.load(sym, as_of)
     i = b.dates.index(bo_date)
     cut = b.upto(i - 1)
-    return any(q.key == key and q.stage == "forming" and q.pivot is not None and abs(q.pivot - pivot) < 0.01 and cut.dates[q.lip] == start
+    return any(q.key == key and q.stage == "forming" and q.pivot is not None and abs(q.pivot - pivot) < 0.01
+               and (cut.dates[q.lip] == start or start in q.extra.get("nested", []))
                for q in S.detect_all(cut, _MKT_E, since))
 
 
@@ -233,8 +236,9 @@ def render(ev: dict, meta: dict) -> str:
         A += ["## E4 — companies whose adjusted closes differ from the second source", "",
               "Yahoo restates earlier prices for later splits as it learns of them; a difference usually means a split Yahoo had not "
               "applied when it was fetched, or one this store does not know.", "",
-              "| Company | Median gap | Days compared |", "|---|---:|---:|"]
-        A += [f"| {x['symbol']} | {pct(x['median_gap'], False)} | {x['days']} |" for x in e4["differ"]]
+              "| Company | Median gap | Days compared | Reviewed |", "|---|---:|---:|---|"]
+        rev = reviewed()
+        A += [f"| {x['symbol']} | {pct(x['median_gap'], False)} | {x['days']} | {rev.get(('E4', x['symbol']), '—')} |" for x in e4["differ"]]
     if e1.get("suspended"):
         A += ["", "## E1 — suspensions and stretches with no trades (one or two unbroken runs of days, not lost data)", ""] + [
             f"- {x['symbol']}: {x['days']} sessions in {x['runs']} run(s), {x['from']} → {x['to']}" for x in e1["suspended"]]

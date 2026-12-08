@@ -85,7 +85,31 @@ def detect_all(b: D.Bars, mkt, since: str) -> list:
             keep.status += " (the same base also meets the " + " and ".join(p.name.lower() for p in same[1:]) + " rules)"
             drop.update(id(p) for p in same[1:])
     found = [p for p in found if id(p) not in drop]
+    # bases of one kind, one inside another, that break out on the same day — or are forming today under the same
+    # pivot, which is one breakout to come — are listed once: the base passing the most core rules before the
+    # breakout, then the latest to start (its pivot is the line the price crossed). The breakout rules take no
+    # part, so the choice the day before is the same.
+    nest: dict[tuple, list] = defaultdict(list)
+    for p in found:
+        if p.stage == "breakout":
+            nest[(p.key, "breakout", p.breakout)].append(p)
+        elif p.stage == "forming" and p.pivot:
+            nest[(p.key, "forming", round(float(p.pivot), 2))].append(p)
+    drop = set()
+    for same in nest.values():
+        if len(same) > 1:
+            same.sort(key=lambda p: (sum(1 for c in p.failed_core() if c.key not in BREAKOUT_KEYS), -p.lip))
+            keep = same[0]
+            keep.extra["nested"] = [b.dates[p.lip] for p in same[1:]]
+            keep.status += (f" ({'another base' if len(same) == 2 else f'{len(same) - 1} other bases'} of the same kind, from "
+                            + ", ".join(b.dates[p.lip] for p in same[1:]) + ", "
+                            + ("broke out the same day" if keep.breakout is not None else "forming too") + ")")
+            drop.update(id(p) for p in same[1:])
+    found = [p for p in found if id(p) not in drop]
     return [p for p in found if b.dates[p.breakout if p.breakout is not None else p.end] >= since or p.end == last]
+
+
+BREAKOUT_KEYS = ("breakout_volume", "charges_up")
 
 
 # ------------------------------------------------------------- one pattern, as data
