@@ -100,11 +100,16 @@ def run_symbol(job: tuple) -> dict:
         return {"symbol": sym, "signals": [], "days": 0, "judged": 0, "note": "too little price history"}
     raw = {r["date"]: r for r in D.FP.read_csv(D.STORE / f"{D.FP.fname(sym)}.csv")}
     days = [i for i, d in enumerate(b.dates) if start <= d <= end and d[:7] in months]
-    sigs, judged = [], 0
+    bse_only = [(raw.get(d) or {}).get("series") == "BSE only" for d in b.dates]
+    sigs, judged, mixed = [], 0, 0
     for i in days:
         avg = b.avg_volume(i, K.NORMAL_VOL_SESSIONS)
         if avg and b.v[i] / avg - 1 < K.BREAKOUT_VOL_MIN:
             continue                                     # the breakout-volume core rule cannot pass today
+        window = bse_only[max(0, i - K.NORMAL_VOL_SESSIONS):i + 1]
+        if any(window) and not all(window):
+            mixed += 1                                   # BSE's volume alone on some of these days, NSE + BSE on others:
+            continue                                     # "volume vs normal" would compare different things
         judged += 1
         cut = b.upto(i)
         day = b.dates[i]
@@ -128,7 +133,7 @@ def run_symbol(job: tuple) -> dict:
             "phase": market_at(day).phase(day),
             "checks": [{"key": c.key, "core": c.core, "result": c.mark(), "measured": c.measured} for c in main.checks],
         })
-    return {"symbol": sym, "signals": sigs, "days": len(days), "judged": judged}
+    return {"symbol": sym, "signals": sigs, "days": len(days), "judged": judged, "mixed": mixed}
 
 
 # ------------------------------------------------------------- data checks on the companies bought
@@ -225,6 +230,7 @@ def render(rec: dict) -> str:
     A += ["| Measure | Value |", "|---|---:|",
           f"| Buy signals | {n} |", f"| Companies | {uniq} |",
           f"| Days the skill was run in full (volume ≥ +40%) / company-days in the universe | {meta['judged']:,} / {meta['company_days']:,} |",
+          f"| Days set aside: the 50-day volume mixes BSE-only days with NSE + BSE days | {meta.get('mixed_volume_days', 0):,} |",
           f"| Median return, buy → {last_day} | {pct(st.median(now))} |",
           f"| Mean return, buy → {last_day} | {pct(st.mean(now))} |",
           f"| Nifty 500 over the same dates (median) | {pct(st.median(nif)) if nif else '—'} |",
@@ -332,6 +338,7 @@ def main() -> None:
             "companies": len(jobs), "members_low": min(per_month.values()) if per_month else 0,
             "members_high": max(per_month.values()) if per_month else 0,
             "company_days": sum(r["days"] for r in results), "judged": sum(r["judged"] for r in results),
+            "mixed_volume_days": sum(r.get("mixed", 0) for r in results),
             "run_at": dt.datetime.now().isoformat(timespec="seconds")}
     out = OUT_ROOT / f"Backtest_{args.start}_to_{args.end}"
     out.mkdir(parents=True, exist_ok=True)

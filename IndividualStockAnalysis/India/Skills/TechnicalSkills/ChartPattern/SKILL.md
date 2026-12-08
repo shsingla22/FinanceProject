@@ -65,6 +65,7 @@ python3 scan.py                          # every company, as of the last day on 
 python3 scan.py --only VARROC,PGIL       # some companies (joins the same day's full report)
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
 python3 evaluate.py                      # the evaluation
+python3 backtest.py --start 2022-04-01 --end 2025-03-31   # replay the skill day by day over a past period (store Backtest2022to2025)
 python3 -m pytest -q test_skill.py       # 34 offline tests
 ```
 
@@ -101,3 +102,16 @@ See section 14 of HOW_THE_SKILL_WORKS.md:
 - **Qualitative rules** (the market's phase, "a little below", "keep making new lows" …) are read with the skill's own numbers.
 - **Breakout volume:** +40% is applied to every pattern.
 - **Overlaps:** one base meeting two patterns' rules is listed once, as the more specific; bases of one kind breaking out together (or forming under one pivot) are listed once.
+
+## Backtest
+
+`scripts/backtest.py` replays the skill on every trading day of a past
+period, for every company that was in the point-in-time universe that month
+(the rolling month-by-month list of the largest companies by market value,
+companies since delisted or renamed included), on the bars and the indices as
+they stood at that day's close. A **buy** is a breakout that day passing every
+core rule. The buy price is the day's close; what followed is the highest
+price traded afterwards and the latest close. Prices come from
+`PriceVolume/Backtest2022to2025/` (the exchanges' files from 2020). The report,
+with data checks on every company bought, is written to
+`Analysis/NiftyTotalMarketAnalysis/ChartPatternAnalysis/Backtest_<start>_to_<end>/`.

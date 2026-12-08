@@ -322,7 +322,8 @@ def bse_day_old(day: dt.date) -> tuple[str, dict, dict]:
         r = {(k or "").strip(): (v or "").strip() for k, v in r.items() if k}
         if r.get("SC_TYPE", "Q") != "Q":                   # Q: equity
             continue
-        row = {"isin": r.get("ISIN_CODE", ""), "code": r.get("SC_CODE", ""), "close": _f(r["CLOSE"]), "prev_close": _f(r["PREVCLOSE"]),
+        row = {"isin": r.get("ISIN_CODE", ""), "code": r.get("SC_CODE", ""), "open": _f(r.get("OPEN")), "high": _f(r.get("HIGH")),
+               "low": _f(r.get("LOW")), "close": _f(r["CLOSE"]), "prev_close": _f(r["PREVCLOSE"]),
                "volume": _f(r["NO_OF_SHRS"]) or 0, "value": _f(r["NET_TURNOV"]) or 0}
         for key, store in ((row["isin"], by_isin), (row["code"], by_code)):
             if key and (key not in store or row["volume"] > store[key]["volume"]):
@@ -343,7 +344,8 @@ def bse_day(day: dt.date) -> tuple[str, dict, dict]:
     for r in csv.DictReader(io.StringIO(body.decode("utf-8", "replace"))):
         if (r.get("FinInstrmTp") or "STK").strip() not in ("STK", ""):
             continue
-        row = {"isin": (r.get("ISIN") or "").strip(), "code": (r.get("FinInstrmId") or "").strip(), "close": _f(r["ClsPric"]),
+        row = {"isin": (r.get("ISIN") or "").strip(), "code": (r.get("FinInstrmId") or "").strip(), "open": _f(r.get("OpnPric")),
+               "high": _f(r.get("HghPric")), "low": _f(r.get("LwPric")), "close": _f(r["ClsPric"]),
                "prev_close": _f(r["PrvsClsgPric"]), "volume": _f(r["TtlTradgVol"]) or 0, "value": _f(r["TtlTrfVal"]) or 0}
         for key, store in ((row["isin"], by_isin), (row["code"], by_code)):
             if key and (key not in store or row["volume"] > store[key]["volume"]):
@@ -548,6 +550,46 @@ def adjusted(rows: list[dict]) -> list[dict]:
     return list(reversed(out))
 
 
+# ---------------------------------------------------------------- scrip codes for a store without ISINs
+
+def find_codes(workers: int = 6) -> dict:
+    """For each company in _universe.csv without a BSE scrip code: its ISIN from NSE's file of a day it traded on
+    NSE (its last, else its first), and BSE's scrip code for that ISIN from BSE's file of the same day. The code
+    survives a split (the ISIN does not), so BSE's prices can be followed on the days NSE has none."""
+    members = universe()
+    uni = {r["symbol"]: r for r in read_csv(OUT / "_universe.csv")}
+    history = symbol_history()
+    todo = [m for m in members if not (uni.get(m["symbol"]) or {}).get("bse_code")]
+    by_day: dict[str, list[str]] = defaultdict(list)
+    for m in todo:
+        rows = read_csv(OUT / f"{fname(m['symbol'])}.csv")
+        nse_days = [r["date"] for r in rows if (r.get("series") or "") != "BSE only" and _f(r.get("volume_nse"))]
+        for d in ([nse_days[-1], nse_days[0]] if nse_days else []):
+            by_day[d].append(m["symbol"])
+    found: dict[str, dict] = {}
+    lock = threading.Lock()
+
+    def one(day: str) -> None:
+        d = dt.date.fromisoformat(day)
+        _, n_isin, n_sym = nse_day(d)
+        _, b_isin, _ = bse_day(d)
+        with lock:
+            for sym in by_day[day]:
+                if sym in found and found[sym].get("bse_code"):
+                    continue
+                n = next((n_sym[s] for s in symbol_then(sym, day, history) if s in n_sym), None)
+                if n:
+                    b = b_isin.get(n["isin"])
+                    found[sym] = {"isin": n["isin"], "bse_code": b["code"] if b else ""}
+
+    with cf.ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        list(ex.map(one, sorted(by_day)))
+    rows = [{**u, **({k: v for k, v in found.get(s, {}).items() if v})} for s, u in uni.items()]
+    write_csv(OUT / "_universe.csv", rows, ["symbol", "isin", "bse_code", "company", "first_day", "last_day", "days"])
+    return {"without_code": len(todo), "found_isin": sum(1 for f in found.values() if f.get("isin")),
+            "found_code": sum(1 for f in found.values() if f.get("bse_code"))}
+
+
 # ---------------------------------------------------------------- the run
 
 def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
@@ -607,8 +649,18 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
         with lock:
             for m in (members if n_isin else []):
                 sym = m["symbol"]
-                n = n_isin.get(m["isin"]) or next((n_sym[s] for s in symbol_then(sym, k, history) if s in n_sym), None)
+                n = (n_isin.get(m["isin"]) if m["isin"] else None) or next((n_sym[s] for s in symbol_then(sym, k, history) if s in n_sym), None)
                 if not n:
+                    # no trade on NSE that day (a BSE-listed company NSE carries only at times, a suspension on one exchange):
+                    # BSE's own prices, by the company's scrip code
+                    b = b_code.get(codes[sym]) if codes.get(sym) else None
+                    if b and b.get("close") and b.get("volume"):
+                        store[sym][k] = {"date": k, "open": b.get("open") or b["close"], "high": b.get("high") or b["close"],
+                                         "low": b.get("low") or b["close"], "close": b["close"], "prev_close": b.get("prev_close") or "",
+                                         "volume_nse": 0, "value_nse": 0, "trades_nse": 0, "close_bse": b["close"], "volume_bse": int(b["volume"]),
+                                         "value_bse": round(b["value"], 2), "volume_total": int(b["volume"]), "series": "BSE only",
+                                         "bse_prev_close": b.get("prev_close") or ""}
+                        got += 1
                     continue
                 # BSE by the ISIN NSE gives that day (it changes with a split), then today's, then the scrip code
                 b = b_isin.get(n["isin"]) or b_isin.get(m["isin"]) or (b_code.get(codes[sym]) if codes.get(sym) else None)
@@ -641,14 +693,23 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
     for a in acts_rows.values():
         by_sym[a["symbol"]].append(a)
     all_events, uni_rows = [], []
+    # symbol, ex_date, purpose, factor, note — a corporate action confirmed by reading the day's prices (REVIEWED_ACTIONS)
+    reviewed = {(r["symbol"], r["ex_date"]): r for r in read_csv(OUT / "_actions_reviewed.csv")}
     for m in members:
         mine = [a for s in symbol_then(m["symbol"], "0000", history) for a in by_sym.get(s, [])]
         mine = list({(a["ex_date"], a["purpose"]): a for a in mine}.values())
         rows, events = with_factors([{**r, "symbol": m["symbol"]} for r in store[m["symbol"]].values()],
                                     [{**a, "symbol": m["symbol"]} for a in mine])
+        for r in rows:                                    # an action read by hand where the files are silent or ambiguous
+            rv = reviewed.get((m["symbol"], r["date"]))
+            if rv:
+                r["adj_factor"] = f"{float(rv['factor']):.6g}"
+                events = [e for e in events if e["ex_date"] != r["date"]]
+                events.append({"symbol": m["symbol"], "ex_date": r["date"], "purpose": rv["purpose"], "kind": action_factor(rv["purpose"])[0],
+                               "factor": float(rv["factor"]), "factor_from": "reviewed by hand: " + rv["note"], "observed": "", "agrees": ""})
         write_csv(OUT / f"{fname(m['symbol'])}.csv", rows, FIELDS + ["bse_prev_close"])
         all_events += [{"symbol": m["symbol"], **e} for e in events]
-        uni_rows.append({"symbol": m["symbol"], "isin": m["isin"], "bse_code": codes.get(m["symbol"], ""), "company": m["company"],
+        uni_rows.append({"symbol": m["symbol"], "isin": m["isin"] or (uni.get(m["symbol"]) or {}).get("isin", ""), "bse_code": codes.get(m["symbol"], ""), "company": m["company"],
                          "first_day": rows[0]["date"] if rows else "", "last_day": rows[-1]["date"] if rows else "", "days": len(rows)})
     write_csv(OUT / "_corporate_actions.csv", sorted(all_events, key=lambda e: (e["ex_date"], e["symbol"])), ACTION_FIELDS)
     write_csv(OUT / "_universe.csv", uni_rows, ["symbol", "isin", "bse_code", "company", "first_day", "last_day", "days"])
@@ -679,6 +740,8 @@ def main() -> None:
     ap.add_argument("--reread-indices", action="store_true", help="read NSE's index files again (prices on file are kept)")
     ap.add_argument("--reread-from", default="", help="read the exchanges' price files again from this day (YYYY-MM-DD; "
                     "earlier prices on file are kept) — e.g. after a company on file is renamed")
+    ap.add_argument("--find-codes", action="store_true", help="look up the ISIN and BSE scrip code of companies without one, "
+                    "then stop (a store built from a list of symbols; run --reread-from next to fill BSE-only days)")
     ap.add_argument("--add", default="", help="comma-separated NSE symbols outside the index list to keep in this store too "
                     "(recorded in _added_members.csv; their history is read from --start)")
     args = ap.parse_args()
@@ -688,6 +751,9 @@ def main() -> None:
         ADDED_MEMBERS = OUT / "_added_members.csv"
         MEMBERS_FILE = Path(args.members).resolve() if args.members else OUT / "_members.csv"
     COMPRESS = args.compress
+    if args.find_codes:
+        print(json.dumps(find_codes(args.workers), indent=1))
+        return
     if args.add:
         log(f"added to the store: {', '.join(add_members(args.add.split(','))) or 'nothing new'}")
     global REREAD_PRICES
