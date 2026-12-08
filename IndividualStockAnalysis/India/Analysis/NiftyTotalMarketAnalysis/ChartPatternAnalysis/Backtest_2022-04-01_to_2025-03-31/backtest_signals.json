@@ -8,9 +8,10 @@
   "companies": 1789,
   "members_low": 1342,
   "members_high": 1450,
-  "company_days": 1040361,
-  "judged": 184268,
-  "run_at": "2026-12-08T10:49:15"
+  "company_days": 1040798,
+  "judged": 184227,
+  "mixed_volume_days": 56,
+  "run_at": "2026-12-08T11:27:59"
  },
  "signals": [
   {
@@ -3979,14 +3980,14 @@
    "pattern": "Flat base",
    "also": [],
    "start_date": "2022-08-30",
-   "pivot": 23.67,
+   "pivot": 17.75,
    "depth": 0.1492,
    "volume_vs_normal": 3.4906,
-   "buy_price": 24.91,
+   "buy_price": 18.68,
    "buy_price_as_traded": 365.3,
-   "ath_after": 56.59,
+   "ath_after": 42.44,
    "ath_date": "2023-04-28",
-   "best_close_after": 55.4,
+   "best_close_after": 41.55,
    "last_price": 7.15,
    "last_date": "2026-12-07",
    "strengtheners": "2 of 6",
@@ -3996,20 +3997,20 @@
     {
      "key": "clear_uptrend",
      "core": true,
-     "result": "n/a",
-     "measured": "only 48 sessions of history before the left peak"
+     "result": "pass",
+     "measured": "the left peak is the year's high; the 30-week average rising into the peak"
     },
     {
      "key": "prior_uptrend",
      "core": true,
-     "result": "n/a",
-     "measured": "only 48 sessions of history before the left peak"
+     "result": "pass",
+     "measured": "up 1807.1% from ₹0.93 (2021-07-07) to ₹17.75 (2022-08-30)"
     },
     {
      "key": "tightness",
      "core": false,
      "result": "pass",
-     "measured": "4 tight week(s) of the last 6 (range ≤ 7.0%; the stock's usual weekly range 11.7%); ranges 14.1%, 5.3%, 3.8%, 1.8%, 5.7%, 10.1%"
+     "measured": "4 tight week(s) of the last 6 (range ≤ 6.9%; the stock's usual weekly range 11.5%); ranges 14.1%, 5.3%, 3.8%, 1.8%, 5.7%, 10.1%"
     },
     {
      "key": "dryup_low",
@@ -4033,7 +4034,7 @@
      "key": "flat_depth",
      "core": true,
      "result": "pass",
-     "measured": "14.9% from the base's high ₹23.67 to its low ₹20.13 (2022-09-27)"
+     "measured": "14.9% from the base's high ₹17.75 to its low ₹15.10 (2022-09-27)"
     },
     {
      "key": "flat_depth_usual",
@@ -4063,11 +4064,11 @@
      "key": "charges_up",
      "core": false,
      "result": "FAIL",
-     "measured": "closed ₹24.91, +5.2% over the pivot, in the lower half of the day's range"
+     "measured": "closed ₹18.68, +5.2% over the pivot, in the lower half of the day's range"
     }
    ],
-   "gain_to_ath": 1.2717784022480934,
-   "return_now": -0.7129666800481734,
+   "gain_to_ath": 1.2719486081370448,
+   "return_now": -0.617237687366167,
    "nifty500_same_dates": 0.6210184160276626,
    "delisted": false
   },
@@ -5660,20 +5661,20 @@
     {
      "key": "clear_uptrend",
      "core": true,
-     "result": "n/a",
-     "measured": "into the first base (2021-11-08): only 14 sessions of history before the left peak"
+     "result": "pass",
+     "measured": "into the first base (2021-10-18): the left peak is the year's high; the 30-week average rising into the peak"
     },
     {
      "key": "prior_uptrend",
      "core": true,
-     "result": "n/a",
-     "measured": "into the first base (2021-11-08): only 14 sessions of history before the left peak"
+     "result": "pass",
+     "measured": "into the first base (2021-10-18): up 221.6% from ₹29.32 (2021-01-28) to ₹94.30 (2021-10-18)"
     },
     {
      "key": "tightness",
      "core": false,
      "result": "pass",
-     "measured": "4 tight week(s) of the last 6 (range ≤ 9.4%; the stock's usual weekly range 15.6%); ranges 7.2%, 6.6%, 14.4%, 6.6%, 7.3%, 12.5%"
+     "measured": "2 tight week(s) of the last 6 (range ≤ 7.1%; the stock's usual weekly range 11.8%); ranges 7.2%, 6.6%, 14.4%, 6.6%, 7.3%, 12.5%"
     },
     {
      "key": "dryup_low",
@@ -5685,13 +5686,13 @@
      "key": "accumulation",
      "core": false,
      "result": "pass",
-     "measured": "3 up week(s) on volume ≥ 1.5x the 10-week average (2022-02-04, 2022-03-11, 2022-04-06); 1 such down week(s) (2022-03-25)"
+     "measured": "4 up week(s) on volume ≥ 1.5x the 10-week average (2021-12-10, 2022-02-04, 2022-03-11, 2022-04-06); 2 such down week(s) (2021-12-17, 2022-03-25)"
     },
     {
      "key": "first_base",
      "core": false,
      "result": "pass",
-     "measured": "a flat base broke out on 2021-12-09 over ₹90.49"
+     "measured": "a cup with handle broke out on 2021-12-09 over ₹90.49"
     },
     {
      "key": "short_advance",
@@ -16849,8 +16850,8 @@
    "ath_after": 311.0,
    "ath_date": "2024-11-11",
    "best_close_after": 286.9,
-   "last_price": 159.32,
-   "last_date": "2026-01-01",
+   "last_price": 110.2,
+   "last_date": "2026-12-07",
    "strengtheners": "4 of 6",
    "every_rule": false,
    "phase": "uptrend",
@@ -16929,9 +16930,9 @@
     }
    ],
    "gain_to_ath": 2.6074701310752815,
-   "return_now": 0.8480454703630669,
+   "return_now": 0.2782739821366431,
    "nifty500_same_dates": 0.4365118642962771,
-   "delisted": true
+   "delisted": false
   },
   {
    "symbol": "HIKAL",
@@ -19227,214 +19228,6 @@
    "gain_to_ath": 0.28822817097364273,
    "return_now": 0.0068533738695797375,
    "nifty500_same_dates": 0.18674533614062594,
-   "delisted": false
-  },
-  {
-   "symbol": "IONEXCHANG",
-   "buy_date": "2022-09-01",
-   "pattern": "Double bottom",
-   "also": [],
-   "start_date": "2022-06-03",
-   "pivot": 192.3,
-   "depth": 0.181,
-   "volume_vs_normal": 3.7479,
-   "buy_price": 201.18,
-   "buy_price_as_traded": 2011.8,
-   "ath_after": 768.4,
-   "ath_date": "2024-07-26",
-   "best_close_after": 732.15,
-   "last_price": 259.4,
-   "last_date": "2026-12-07",
-   "strengtheners": "4 of 5",
-   "every_rule": false,
-   "phase": "mixed",
-   "checks": [
-    {
-     "key": "clear_uptrend",
-     "core": true,
-     "result": "pass",
-     "measured": "the left peak is the year's high"
-    },
-    {
-     "key": "prior_uptrend",
-     "core": true,
-     "result": "pass",
-     "measured": "up 37.4% from ₹148.56 (2022-02-24) to ₹204.10 (2022-06-03)"
-    },
-    {
-     "key": "tightness",
-     "core": false,
-     "result": "FAIL",
-     "measured": "1 tight week(s) of the last 4 (range ≤ 4.6%; the stock's usual weekly range 7.7%); ranges 8.4%, 4.4%, 6.1%, 14.4%"
-    },
-    {
-     "key": "dryup_low",
-     "core": false,
-     "result": "pass",
-     "measured": "the quietest week near the low (2022-07-01) traded 32.5% of the base's average weekly volume"
-    },
-    {
-     "key": "accumulation",
-     "core": false,
-     "result": "pass",
-     "measured": "1 up week(s) on volume ≥ 1.5x the 10-week average (2022-09-01); 0 such down week(s)"
-    },
-    {
-     "key": "depth",
-     "core": true,
-     "result": "pass",
-     "measured": "18.1% from the peak ₹204.10 (2022-06-03) to the low ₹167.17"
-    },
-    {
-     "key": "vs_market",
-     "core": true,
-     "result": "pass",
-     "measured": "18.1% against the Nifty 500's 8.0% over the same weeks: 2.3x"
-    },
-    {
-     "key": "base_length",
-     "core": true,
-     "result": "pass",
-     "measured": "3.0 months, 2022-06-03 to 2022-09-01"
-    },
-    {
-     "key": "second_bottom",
-     "core": true,
-     "result": "pass",
-     "measured": "second bottom ₹167.17 (2022-08-10) is -3.2% against the first ₹172.70 (2022-06-20)"
-    },
-    {
-     "key": "middle",
-     "core": true,
-     "result": "pass",
-     "measured": "middle ₹192.30 (2022-07-20) is 5.8% below the peak ₹204.10"
-    },
-    {
-     "key": "pivot_place",
-     "core": false,
-     "result": "pass",
-     "measured": "no handle: the pivot is the middle of the W, ₹192.30"
-    },
-    {
-     "key": "breakout_volume",
-     "core": true,
-     "result": "pass",
-     "measured": "+374.8% against the 50-day average on 2022-09-01 — a major breakout"
-    },
-    {
-     "key": "charges_up",
-     "core": false,
-     "result": "pass",
-     "measured": "closed ₹201.18, +4.6% over the pivot, in the upper half of the day's range"
-    }
-   ],
-   "gain_to_ath": 2.8194651555820656,
-   "return_now": 0.2893925837558404,
-   "nifty500_same_dates": 0.5933588408541075,
-   "delisted": false
-  },
-  {
-   "symbol": "IONEXCHANG",
-   "buy_date": "2022-09-05",
-   "pattern": "Base on top of base",
-   "also": [],
-   "start_date": "2022-06-03",
-   "pivot": 205.79,
-   "depth": 0.181,
-   "volume_vs_normal": 1.3448,
-   "buy_price": 209.6,
-   "buy_price_as_traded": 2096.0,
-   "ath_after": 768.4,
-   "ath_date": "2024-07-26",
-   "best_close_after": 732.15,
-   "last_price": 259.4,
-   "last_date": "2026-12-07",
-   "strengtheners": "4 of 6",
-   "every_rule": false,
-   "phase": "mixed",
-   "checks": [
-    {
-     "key": "clear_uptrend",
-     "core": true,
-     "result": "n/a",
-     "measured": "into the first base (2022-04-05): only 28 sessions of history before the left peak"
-    },
-    {
-     "key": "prior_uptrend",
-     "core": true,
-     "result": "n/a",
-     "measured": "into the first base (2022-04-05): only 28 sessions of history before the left peak"
-    },
-    {
-     "key": "tightness",
-     "core": false,
-     "result": "FAIL",
-     "measured": "1 tight week(s) of the last 6 (range ≤ 4.6%; the stock's usual weekly range 7.7%); ranges 5.8%, 9.0%, 8.4%, 4.4%, 6.1%, 15.5%"
-    },
-    {
-     "key": "dryup_low",
-     "core": false,
-     "result": "pass",
-     "measured": "the quietest week near the low (2022-07-01) traded 31.6% of the base's average weekly volume"
-    },
-    {
-     "key": "accumulation",
-     "core": false,
-     "result": "pass",
-     "measured": "3 up week(s) on volume ≥ 1.5x the 10-week average (2022-06-03, 2022-07-15, 2022-09-02); 1 such down week(s) (2022-08-05)"
-    },
-    {
-     "key": "first_base",
-     "core": false,
-     "result": "pass",
-     "measured": "a flat base broke out on 2022-05-31 over ₹185.00"
-    },
-    {
-     "key": "short_advance",
-     "core": true,
-     "result": "pass",
-     "measured": "it rose +10.3% over that pivot, to ₹204.10 on 2022-06-03"
-    },
-    {
-     "key": "on_top",
-     "core": true,
-     "result": "pass",
-     "measured": "the second base's low ₹167.17 is 9.6% under the first base's pivot ₹185.00"
-    },
-    {
-     "key": "second_length",
-     "core": true,
-     "result": "pass",
-     "measured": "63 sessions (12.6 weeks)"
-    },
-    {
-     "key": "market_new_lows",
-     "core": true,
-     "result": "pass",
-     "measured": "the Nifty 500 made 6 new three-month low(s) during the second base (the last on 2022-06-20)"
-    },
-    {
-     "key": "first_to_emerge",
-     "core": false,
-     "result": "FAIL",
-     "measured": "on 2022-09-05 the stock closed at a 52-week high; the Nifty 500 stood 3.7% under its own"
-    },
-    {
-     "key": "breakout_volume",
-     "core": true,
-     "result": "pass",
-     "measured": "+134.5% against the 50-day average on 2022-09-05"
-    },
-    {
-     "key": "charges_up",
-     "core": false,
-     "result": "pass",
-     "measured": "closed ₹209.60, +1.8% over the pivot, in the upper half of the day's range"
-    }
-   ],
-   "gain_to_ath": 2.6660305343511452,
-   "return_now": 0.23759541984732824,
-   "nifty500_same_dates": 0.5846911287791612,
    "delisted": false
   },
   {
@@ -22466,9 +22259,9 @@
    "volume_vs_normal": 7.1863,
    "buy_price": 488.45,
    "buy_price_as_traded": 488.45,
-   "ath_after": 534.0,
-   "ath_date": "2023-08-01",
-   "best_close_after": 529.55,
+   "ath_after": 830.0,
+   "ath_date": "2024-07-29",
+   "best_close_after": 818.65,
    "last_price": 382.6,
    "last_date": "2026-12-07",
    "strengtheners": "5 of 6",
@@ -22548,7 +22341,7 @@
      "measured": "closed ₹488.45, +2.3% over the pivot, in the upper half of the day's range"
     }
    ],
-   "gain_to_ath": 0.09325417135837855,
+   "gain_to_ath": 0.6992527382536595,
    "return_now": -0.21670590643873466,
    "nifty500_same_dates": 0.5102566019865156,
    "delisted": false
@@ -30578,6 +30371,104 @@
    "delisted": false
   },
   {
+   "symbol": "PDSL",
+   "buy_date": "2023-09-08",
+   "pattern": "Flat base",
+   "also": [],
+   "start_date": "2023-06-16",
+   "pivot": 371.0,
+   "depth": 0.147,
+   "volume_vs_normal": 13.5124,
+   "buy_price": 386.5,
+   "buy_price_as_traded": 386.5,
+   "ath_after": 666.0,
+   "ath_date": "2023-11-15",
+   "best_close_after": 649.95,
+   "last_price": 489.05,
+   "last_date": "2026-12-07",
+   "strengtheners": "3 of 6",
+   "every_rule": false,
+   "phase": "uptrend",
+   "checks": [
+    {
+     "key": "clear_uptrend",
+     "core": true,
+     "result": "pass",
+     "measured": "the left peak is 3.6% under the year's high ₹384.40 (2022-11-04); the 30-week average rising into the peak"
+    },
+    {
+     "key": "prior_uptrend",
+     "core": true,
+     "result": "pass",
+     "measured": "up 32.3% from ₹280.00 (2022-10-13) to ₹370.40 (2023-06-16)"
+    },
+    {
+     "key": "tightness",
+     "core": false,
+     "result": "pass",
+     "measured": "4 tight week(s) of the last 6 (range ≤ 4.6%; the stock's usual weekly range 7.7%); ranges 3.7%, 2.6%, 3.2%, 6.2%, 3.4%, 25.8%"
+    },
+    {
+     "key": "dryup_low",
+     "core": false,
+     "result": "pass",
+     "measured": "the quietest week near the low (2023-08-11) traded 52.7% of the base's average weekly volume"
+    },
+    {
+     "key": "accumulation",
+     "core": false,
+     "result": "pass",
+     "measured": "1 up week(s) on volume ≥ 1.5x the 10-week average (2023-09-08); 0 such down week(s)"
+    },
+    {
+     "key": "flat_length",
+     "core": true,
+     "result": "pass",
+     "measured": "58 sessions (11.6 weeks) from 2023-06-16"
+    },
+    {
+     "key": "flat_depth",
+     "core": true,
+     "result": "pass",
+     "measured": "14.8% from the base's high ₹371.00 to its low ₹315.95 (2023-08-28)"
+    },
+    {
+     "key": "flat_depth_usual",
+     "core": false,
+     "result": "FAIL",
+     "measured": "14.8% deep"
+    },
+    {
+     "key": "sideways",
+     "core": true,
+     "result": "pass",
+     "measured": "the closes' trend line moves -7.8% across the base"
+    },
+    {
+     "key": "second_stage",
+     "core": false,
+     "result": "FAIL",
+     "measured": "+5.1% from the double bottom pivot ₹352.30 (breakout 2023-03-08) to the base's start"
+    },
+    {
+     "key": "breakout_volume",
+     "core": true,
+     "result": "pass",
+     "measured": "+1351.2% against the 50-day average on 2023-09-08 — a major breakout"
+    },
+    {
+     "key": "charges_up",
+     "core": false,
+     "result": "FAIL",
+     "measured": "closed ₹386.50, +4.2% over the pivot, in the lower half of the day's range"
+    }
+   ],
+   "gain_to_ath": 0.7231565329883571,
+   "return_now": 0.26532988357050447,
+   "nifty500_same_dates": 0.3859596453456622,
+   "delisted": false
+  },
+  {
    "symbol": "PEL",
    "buy_date": "2024-11-26",
    "pattern": "Flat base",
@@ -34325,6 +34216,104 @@
   },
   {
    "symbol": "ROTO",
+   "buy_date": "2023-01-13",
+   "pattern": "Flat base",
+   "also": [],
+   "start_date": "2022-12-06",
+   "pivot": 40.35,
+   "depth": 0.1065,
+   "volume_vs_normal": 9.8167,
+   "buy_price": 42.5,
+   "buy_price_as_traded": 509.95,
+   "ath_after": 124.43,
+   "ath_date": "2024-07-03",
+   "best_close_after": 117.74,
+   "last_price": 69.37,
+   "last_date": "2026-12-07",
+   "strengtheners": "3 of 6",
+   "every_rule": false,
+   "phase": "uptrend",
+   "checks": [
+    {
+     "key": "clear_uptrend",
+     "core": true,
+     "result": "pass",
+     "measured": "the left peak is 5.6% under the year's high ₹42.66 (2022-06-03); the 30-week average rising into the peak"
+    },
+    {
+     "key": "prior_uptrend",
+     "core": true,
+     "result": "pass",
+     "measured": "up 68.9% from ₹23.83 (2021-12-21) to ₹40.25 (2022-12-06)"
+    },
+    {
+     "key": "tightness",
+     "core": false,
+     "result": "FAIL",
+     "measured": "1 tight week(s) of the last 6 (range ≤ 4.8%; the stock's usual weekly range 8.1%); ranges 6.7%, 4.8%, 8.2%, 9.1%, 4.9%, 14.1%"
+    },
+    {
+     "key": "dryup_low",
+     "core": false,
+     "result": "pass",
+     "measured": "the quietest week near the low (2022-12-30) traded 74.0% of the base's average weekly volume"
+    },
+    {
+     "key": "accumulation",
+     "core": false,
+     "result": "pass",
+     "measured": "1 up week(s) on volume ≥ 1.5x the 10-week average (2023-01-13); 0 such down week(s)"
+    },
+    {
+     "key": "flat_length",
+     "core": true,
+     "result": "pass",
+     "measured": "28 sessions (5.6 weeks) from 2022-12-06"
+    },
+    {
+     "key": "flat_depth",
+     "core": true,
+     "result": "pass",
+     "measured": "10.9% from the base's high ₹40.35 to its low ₹35.96 (2022-12-23)"
+    },
+    {
+     "key": "flat_depth_usual",
+     "core": false,
+     "result": "FAIL",
+     "measured": "10.9% deep"
+    },
+    {
+     "key": "sideways",
+     "core": true,
+     "result": "pass",
+     "measured": "the closes' trend line moves +0.6% across the base"
+    },
+    {
+     "key": "second_stage",
+     "core": false,
+     "result": "FAIL",
+     "measured": "+1.8% from the cup with handle pivot ₹39.52 (breakout 2022-09-13) to the base's start"
+    },
+    {
+     "key": "breakout_volume",
+     "core": true,
+     "result": "pass",
+     "measured": "+981.7% against the 50-day average on 2023-01-13 — a major breakout"
+    },
+    {
+     "key": "charges_up",
+     "core": false,
+     "result": "pass",
+     "measured": "closed ₹42.50, +5.3% over the pivot, in the upper half of the day's range"
+    }
+   ],
+   "gain_to_ath": 1.9277647058823533,
+   "return_now": 0.6322352941176472,
+   "nifty500_same_dates": 0.579352408755319,
+   "delisted": false
+  },
+  {
+   "symbol": "ROTO",
    "buy_date": "2023-05-24",
    "pattern": "Base on top of base",
    "also": [],
@@ -34353,13 +34342,13 @@
      "key": "prior_uptrend",
      "core": true,
      "result": "pass",
-     "measured": "into the first base (2023-02-09): up 55.4% from ₹32.54 (2022-05-11) to ₹50.56 (2023-02-09)"
+     "measured": "into the first base (2023-02-09): up 78.4% from ₹28.33 (2022-02-24) to ₹50.56 (2023-02-09)"
     },
     {
      "key": "tightness",
      "core": false,
      "result": "FAIL",
-     "measured": "1 tight week(s) of the last 6 (range ≤ 4.7%; the stock's usual weekly range 7.9%); ranges 4.1%, 10.8%, 5.7%, 5.1%, 8.6%, 8.4%"
+     "measured": "1 tight week(s) of the last 6 (range ≤ 4.8%; the stock's usual weekly range 8.0%); ranges 4.1%, 10.8%, 5.7%, 5.1%, 8.6%, 8.4%"
     },
     {
      "key": "dryup_low",
@@ -34941,19 +34930,19 @@
      "key": "clear_uptrend",
      "core": true,
      "result": "pass",
-     "measured": "the left peak is the year's high"
+     "measured": "the left peak is the year's high; the 30-week average rising into the peak"
     },
     {
      "key": "prior_uptrend",
      "core": true,
      "result": "pass",
-     "measured": "up 107.7% from ₹79.42 (2023-09-27) to ₹164.99 (2023-12-29)"
+     "measured": "up 327.3% from ₹38.61 (2022-12-23) to ₹164.99 (2023-12-29)"
     },
     {
      "key": "tightness",
      "core": false,
      "result": "FAIL",
-     "measured": "0 tight week(s) of the last 4 (range ≤ 5.8%; the stock's usual weekly range 9.6%); ranges 14.1%, 11.7%, 6.2%, 14.2%"
+     "measured": "0 tight week(s) of the last 4 (range ≤ 5.4%; the stock's usual weekly range 9.0%); ranges 14.1%, 11.7%, 6.2%, 14.2%"
     },
     {
      "key": "dryup_low",
@@ -34965,7 +34954,7 @@
      "key": "accumulation",
      "core": false,
      "result": "pass",
-     "measured": "3 up week(s) on volume ≥ 1.5x the 10-week average (2023-12-08, 2023-12-15, 2023-12-22); 0 such down week(s)"
+     "measured": "3 up week(s) on volume ≥ 1.5x the 10-week average (2023-12-08, 2023-12-15, 2023-12-22); 1 such down week(s) (2023-11-12)"
     },
     {
      "key": "pole_gain",
@@ -42869,14 +42858,8 @@
   }
  ],
  "checks": {
-  "companies": 342,
-  "jumps": [
-   {
-    "symbol": "GOODYEAR",
-    "date": "2026-04-20",
-    "move": -0.3739
-   }
-  ],
+  "companies": 343,
+  "jumps": [],
   "compared": 420,
   "differ": [
    {
@@ -42890,7 +42873,7 @@
     "symbol": "AXITA",
     "buy_date": "2022-10-10",
     "to": "2026-09-22",
-    "store": -0.6792,
+    "store": -0.5723,
     "archive": -0.7813
    },
    {
@@ -43133,6 +43116,13 @@
    },
    {
     "symbol": "ROTO",
+    "buy_date": "2023-01-13",
+    "to": "2026-09-22",
+    "store": 0.4776,
+    "archive": -0.7537
+   },
+   {
+    "symbol": "ROTO",
     "buy_date": "2023-05-24",
     "to": "2026-09-22",
     "store": 0.0912,
@@ -43188,6 +43178,11 @@
     "archive": -0.2864
    }
   ],
-  "reviewed": []
+  "reviewed": [
+   "*Reviewed:* ACCURACY, BEL, BLUESTARCO, BSHSL, GOODLUCK, GRPLTD, HEGAM, INFOBEAN, KARURVYSYA, KIRLPNU, MAHSEAMLES, MASFIN, MOTILALOFS, PFC, POWERGRID, PREMEXPLN, SANDUMA, SAPPHIRE, SPORTKING, THYROCARE (26 buys) — Read 2026-12-08: the gap is exactly a split or bonus NSE states for a day after the buy (BEL's 2:1 bonus of 2022-09-15, Power Grid's 1:3 of 2023-09-12, Motilal Oswal's 3:1 of 2024-06-10 …). The archive adjusts from the price alone, for ratios ×10, 5, 4, 2.5, 2, 1.5 and 1.25 only; this store applies the stated ratio once the ex-date's price bears it out. This store is right.",
+   "*Reviewed:* DCMSRIND, HERCULES, ITC, QUESS, SEMAC, TMPV, TRIVENI (9 buys) — Read 2026-12-08: the gap is exactly a demerger after the buy (ITC Hotels 2025-01-06, Tata Motors' commercial vehicles 2025-10-14, Quess 2025-04-15 …). This store adjusts the earlier prices by the ex-date's open over the last close, so the return counts the value of the shares demerged; the archive does not adjust, and shows the parent's price fall as a loss.",
+   "*Reviewed:* AXITA, BLS, BRIGADE, CGCL, IRISDOREME, PGIL, ROTO (8 buys) — Read 2026-12-08: several actions after the buy; the archive applied some and not others, or the nearest ratio on its list (1.25 for BLS's 1:1 bonus, 1.25 for Brigade's 1:3). Each stated action here is borne out by its ex-date's price (Axita's 2024-09-20 bonus reviewed by hand, see PriceVolume/Backtest2022to2025/_actions_reviewed.csv).",
+   "*Reviewed:* IIFL, GSS (2 buys) — Read 2026-12-08: the archive applied a 1.25 'split' on a day with no corporate action — IIFL Finance's 20% fall on 2024-03-06 (the lower circuit after the RBI's action against the company) and GSS Infotech's 20% move on 2024-09-09. This store's prices are the traded ones."
+  ]
  }
 }

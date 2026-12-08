@@ -284,7 +284,10 @@ def render(rec: dict) -> str:
               *(f"- {x}" for x in chk.get("reviewed", [])), ""]
     gone = [s for s in sigs if s["delisted"]]
     A += ["", "## Notes", "",
-          f"- {len(gone)} buy(s) are in companies no longer traded on NSE; their current price is the last close on file and its date."
+          f"- {len(gone)} buy(s) are in companies no longer traded ("
+          + ", ".join(f"{s['symbol']} last {s['last_date']}" for s in sorted(gone, key=lambda s: s['last_date'])) + "): merged into another "
+          "company (HDFC into HDFC Bank in July 2023, for one) or delisted. Their current price is the last close on file, and the return "
+          "stops there — it does not follow the shares of the company they merged into."
           if gone else "- Every company bought still trades; the current price is the close of " + last_day + ".",
           "- No costs, taxes or position sizing; no selling rule — the document gives buy points only. The all-time high shows the best "
           "price reachable after buying, not a price a rule would have sold at.",
