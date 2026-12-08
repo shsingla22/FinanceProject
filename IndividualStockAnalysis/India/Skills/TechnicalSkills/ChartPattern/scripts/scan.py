@@ -377,6 +377,17 @@ def main() -> None:
             if i % 100 == 0:
                 print(f"[chart-pattern] {i}/{len(jobs)}", file=sys.stderr, flush=True)
     first = min((r["date"] for r in D.FP.read_csv(D.STORE / "_days.csv") if r.get("nse") == "ok"), default="")
+    prior = out / "chart_pattern_latest.json.gz"
+    if args.only and prior.exists():
+        # a run for a few companies joins the last full run of the same day instead of replacing the report
+        with gzip.open(prior, "rt", encoding="utf-8") as fh:
+            old = json.load(fh)
+        if old.get("meta", {}).get("as_of") == as_of:
+            redone = {r["symbol"] for r in results}
+            results = [c for c in old["companies"] if c["symbol"] not in redone] + results
+        else:
+            print(f"[chart-pattern] the last full run is as of {old.get('meta', {}).get('as_of')}, not {as_of}: "
+                  "the report written now covers only these companies", file=sys.stderr)
     record = {"meta": {"as_of": as_of, "since": since, "first_day": first, "companies": len(results), "run_at": dt.datetime.now().isoformat(timespec="seconds"),
                        "patterns": NAMES},
               "market": mkt.summary(since, as_of), "companies": sorted(results, key=lambda r: r["symbol"])}

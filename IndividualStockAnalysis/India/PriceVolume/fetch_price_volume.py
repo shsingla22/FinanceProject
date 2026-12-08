@@ -87,6 +87,7 @@ IDX_URL = "https://nsearchives.nseindia.com/content/indices/ind_close_all_{dmy}.
 SYMBOL_CHANGES_URL = "https://nsearchives.nseindia.com/content/equities/symbolchange.csv"
 PR_URL = "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR{dmy}.zip"
 EXTRA_MEMBERS = INDIA / "Announcements" / "NiftyTotalMarket" / "_extra_members.csv"
+ADDED_MEMBERS = OUT / "_added_members.csv"             # companies added to this store by hand (--add), outside the index list
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 INDICES = ("Nifty 500", "Nifty 50", "Nifty Next 50", "Nifty 100", "Nifty Total Market", "Nifty Midcap 150", "Nifty Midcap 100",
            "Nifty Smallcap 250", "Nifty Smallcap 100", "Nifty Microcap 250")
@@ -163,7 +164,30 @@ def universe() -> list[dict]:
         if s and s not in seen:
             out.append({"symbol": s, "isin": (r.get("isin") or "").strip(), "company": (r.get("company") or s).strip()})
             seen.add(s)
+    for r in read_csv(ADDED_MEMBERS):
+        s = (r.get("symbol") or "").strip()
+        if s and s not in seen:
+            out.append({"symbol": s, "isin": (r.get("isin") or "").strip(), "company": (r.get("company") or s).strip()})
+            seen.add(s)
     return out
+
+
+def add_members(symbols: list[str]) -> list[str]:
+    """Record symbols outside the index list in this store's own list of added companies;
+    the company name comes from the constituents file where it is there. Returns those new to the list."""
+    have = {r["symbol"]: r for r in read_csv(ADDED_MEMBERS)}
+    known = {(r.get("nse_symbol") or "").strip(): r for r in read_csv(CONSTITUENTS)}
+    new = []
+    for s in (x.strip().upper() for x in symbols if x.strip()):
+        if s in have:
+            continue
+        k = known.get(s, {})
+        have[s] = {"symbol": s, "isin": (k.get("isin") or "").strip(), "company": (k.get("company_name") or s).strip(),
+                   "added_at": dt.date.today().isoformat()}
+        new.append(s)
+    OUT.mkdir(parents=True, exist_ok=True)
+    write_csv(ADDED_MEMBERS, list(have.values()), ["symbol", "isin", "company", "added_at"])
+    return new
 
 
 def symbol_history() -> dict[str, list[tuple[str, str]]]:
@@ -456,12 +480,17 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
     uni = {r["symbol"]: r for r in read_csv(OUT / "_universe.csv")} if not rebuild else {}
     codes = {s: (uni.get(s) or {}).get("bse_code", "") for s in (m["symbol"] for m in members)}
 
+    # a company with nothing on file (just added) needs every day's prices read again
+    empty = [] if rebuild else [m["symbol"] for m in members if not store[m["symbol"]] and m["symbol"] not in uni]
+    reread_all = bool(empty)
+    if empty:
+        log(f"no prices on file for {', '.join(empty)}: every day's NSE and BSE files are read again")
     want = []
     d = start
     while d <= until:
         k = d.isoformat()
         done = days_log.get(k, {})
-        if not all(done.get(s) in ("ok", "holiday") for s in ("nse", "bse", "index", "actions")):
+        if reread_all or not all(done.get(s) in ("ok", "holiday") for s in ("nse", "bse", "index", "actions")):
             want.append(d)
         d += dt.timedelta(days=1)
     log(f"{len(members)} companies; {len(want)} days to read ({start} → {until}; weekends too, for the special sessions)")
@@ -487,7 +516,7 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
         k = day.isoformat()
         prev = days_log.get(k, {})
         keep = lambda s: prev.get(s) in ("ok", "holiday")                       # noqa: E731
-        if keep("nse") and keep("bse") and not REREAD_PRICES:
+        if keep("nse") and keep("bse") and not REREAD_PRICES and not reread_all:
             nst, bst, n_isin, n_sym, b_isin, b_code = prev["nse"], prev["bse"], {}, {}, {}, {}
         else:
             nst, n_isin, n_sym = nse_day(day)
@@ -564,7 +593,11 @@ def main() -> None:
     ap.add_argument("--rebuild", action="store_true", help="forget what is stored and read every day again")
     ap.add_argument("--reread-actions", action="store_true", help="read NSE's corporate-action files again (prices on file are kept)")
     ap.add_argument("--reread-indices", action="store_true", help="read NSE's index files again (prices on file are kept)")
+    ap.add_argument("--add", default="", help="comma-separated NSE symbols outside the index list to keep in this store too "
+                    "(recorded in _added_members.csv; their history is read from --start)")
     args = ap.parse_args()
+    if args.add:
+        log(f"added to the store: {', '.join(add_members(args.add.split(','))) or 'nothing new'}")
     global REREAD_PRICES
     REREAD_PRICES = False
     if args.reread_indices:
