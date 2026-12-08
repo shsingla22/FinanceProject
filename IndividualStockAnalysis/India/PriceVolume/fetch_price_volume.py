@@ -64,6 +64,7 @@ import concurrent.futures as cf
 import re
 import csv
 import datetime as dt
+import gzip
 import io
 import json
 import sys
@@ -83,6 +84,11 @@ FIRST_DAY = dt.date(2024, 7, 8)                       # the common bhavcopy layo
 
 NSE_URL = "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_{ymd}_F_0000.csv.zip"
 BSE_URL = "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_{ymd}_F_0000.CSV"
+# before 2024-07-08 the exchanges published their earlier layouts (still served from their archives)
+UDIFF_FROM = dt.date(2024, 7, 8)
+EARLIEST = dt.date(2016, 1, 1)                         # the earliest day --start accepts (the earlier layouts)
+NSE_OLD_URL = "https://nsearchives.nseindia.com/content/historical/EQUITIES/{y}/{mon}/cm{d}{mon}{y}bhav.csv.zip"
+BSE_OLD_URL = "https://www.bseindia.com/download/BhavCopy/Equity/EQ_ISINCODE_{dmy}.zip"
 IDX_URL = "https://nsearchives.nseindia.com/content/indices/ind_close_all_{dmy}.csv"
 SYMBOL_CHANGES_URL = "https://nsearchives.nseindia.com/content/equities/symbolchange.csv"
 PR_URL = "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR{dmy}.zip"
@@ -98,6 +104,8 @@ FIELDS = ["date", "open", "high", "low", "close", "prev_close", "volume_nse", "v
 ACTION_FIELDS = ["symbol", "ex_date", "purpose", "kind", "factor", "factor_from", "observed", "agrees"]
 _print = threading.Lock()
 REREAD_PRICES = True                                  # False: a day whose prices are on file is not read again
+MEMBERS_FILE: Path | None = None                      # --members: a store of exactly these companies (symbol, isin, company)
+COMPRESS = False                                      # --compress: per-company files written as .csv.gz
 
 
 def log(*a) -> None:
@@ -132,6 +140,10 @@ def _f(x) -> float | None:
 
 
 def read_csv(path: Path) -> list[dict]:
+    gz = path.with_name(path.name + ".gz")
+    if not path.exists() and gz.exists():
+        with gzip.open(gz, "rt", newline="", encoding="utf-8") as fh:
+            return list(csv.DictReader(fh))
     if not path.exists():
         return []
     with open(path, newline="", encoding="utf-8") as fh:
@@ -140,6 +152,15 @@ def read_csv(path: Path) -> list[dict]:
 
 def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    if COMPRESS and not path.name.startswith("_"):        # a company's file, in a compressed store
+        gz = path.with_name(path.name + ".gz")
+        tmp = gz.with_suffix(".tmp")
+        with gzip.open(tmp, "wt", newline="", encoding="utf-8", compresslevel=6) as fh:
+            w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(rows)
+        tmp.replace(gz)
+        return
     tmp = path.with_suffix(path.suffix + ".tmp")
     with open(tmp, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
@@ -155,6 +176,13 @@ def universe() -> list[dict]:
     other skill reads them: the index list ('official' or 'both'; not the
     wider size list the Darvas screen adds), plus the extra members."""
     out, seen = [], set()
+    if MEMBERS_FILE is not None:                          # a store of its own (a backtest): exactly these companies
+        for r in read_csv(MEMBERS_FILE):
+            s = (r.get("symbol") or "").strip()
+            if s and s not in seen:
+                out.append({"symbol": s, "isin": (r.get("isin") or "").strip(), "company": (r.get("company") or s).strip()})
+                seen.add(s)
+        return out
     for r in read_csv(CONSTITUENTS):
         if r.get("nse_symbol") and (r.get("source") or "official") in ("official", "both"):
             out.append({"symbol": r["nse_symbol"].strip(), "isin": (r.get("isin") or "").strip(), "company": r.get("company_name", "").strip()})
@@ -231,6 +259,8 @@ def symbol_then(symbol: str, day: str, history: dict) -> list[str]:
 
 def nse_day(day: dt.date) -> tuple[str, dict, dict]:
     """('ok' | 'holiday' | 'failed:<code>', {isin: row}, {symbol: row}) — NSE's equity lines of the day."""
+    if day < UDIFF_FROM:
+        return nse_day_old(day)
     code, body = get(NSE_URL.format(ymd=day.strftime("%Y%m%d")), "https://www.nseindia.com/")
     if code == 404:
         return "holiday", {}, {}
@@ -253,8 +283,57 @@ def nse_day(day: dt.date) -> tuple[str, dict, dict]:
     return "ok", by_isin, by_sym
 
 
+def nse_day_old(day: dt.date) -> tuple[str, dict, dict]:
+    """nse_day for a day before 2024-07-08: NSE's earlier bhavcopy (SYMBOL, SERIES, OPEN … ISIN)."""
+    mon = day.strftime("%b").upper()
+    code, body = get(NSE_OLD_URL.format(y=day.year, mon=mon, d=day.strftime("%d")), "https://www.nseindia.com/")
+    if code == 404:
+        return "holiday", {}, {}
+    if code != 200 or body[:2] != b"PK":
+        return f"failed:{code}", {}, {}
+    with zipfile.ZipFile(io.BytesIO(body)) as z:
+        text = z.read(z.namelist()[0]).decode("utf-8", "replace")
+    by_isin, by_sym = {}, {}
+    for r in csv.DictReader(io.StringIO(text)):
+        r = {(k or "").strip(): (v or "").strip() for k, v in r.items() if k}
+        if r.get("SERIES") not in NSE_SERIES:
+            continue
+        row = {"isin": r.get("ISIN", ""), "symbol": r["SYMBOL"], "series": r["SERIES"], "open": _f(r["OPEN"]), "high": _f(r["HIGH"]),
+               "low": _f(r["LOW"]), "close": _f(r["CLOSE"]), "prev_close": _f(r["PREVCLOSE"]), "volume": _f(r["TOTTRDQTY"]) or 0,
+               "value": _f(r["TOTTRDVAL"]) or 0, "trades": _f(r.get("TOTALTRADES")) or 0}
+        for key, store in ((row["isin"], by_isin), (row["symbol"], by_sym)):
+            old = store.get(key)
+            if key and (old is None or (row["series"] == "EQ" and old["series"] != "EQ")):
+                store[key] = row
+    return "ok", by_isin, by_sym
+
+
+def bse_day_old(day: dt.date) -> tuple[str, dict, dict]:
+    """bse_day for a day before 2024-07-08: BSE's earlier equity bhavcopy with ISINs (SC_CODE … ISIN_CODE)."""
+    code, body = get(BSE_OLD_URL.format(dmy=day.strftime("%d%m%y")), "https://www.bseindia.com/")
+    if code == 404 or (code == 200 and body[:2] != b"PK"):   # BSE answers a day without a session with a web page
+        return "holiday", {}, {}
+    if code != 200:
+        return f"failed:{code}", {}, {}
+    with zipfile.ZipFile(io.BytesIO(body)) as z:
+        text = z.read(z.namelist()[0]).decode("utf-8", "replace")
+    by_isin, by_code = {}, {}
+    for r in csv.DictReader(io.StringIO(text)):
+        r = {(k or "").strip(): (v or "").strip() for k, v in r.items() if k}
+        if r.get("SC_TYPE", "Q") != "Q":                   # Q: equity
+            continue
+        row = {"isin": r.get("ISIN_CODE", ""), "code": r.get("SC_CODE", ""), "close": _f(r["CLOSE"]), "prev_close": _f(r["PREVCLOSE"]),
+               "volume": _f(r["NO_OF_SHRS"]) or 0, "value": _f(r["NET_TURNOV"]) or 0}
+        for key, store in ((row["isin"], by_isin), (row["code"], by_code)):
+            if key and (key not in store or row["volume"] > store[key]["volume"]):
+                store[key] = row
+    return "ok", by_isin, by_code
+
+
 def bse_day(day: dt.date) -> tuple[str, dict, dict]:
     """('ok' | 'holiday' | 'failed:<code>', {isin: row}, {scrip code: row}) — BSE's equity lines of the day."""
+    if day < UDIFF_FROM:
+        return bse_day_old(day)
     code, body = get(BSE_URL.format(ymd=day.strftime("%Y%m%d")), "https://www.bseindia.com/")
     if code == 404:
         return "holiday", {}, {}
@@ -588,7 +667,11 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--start", default=FIRST_DAY.isoformat(), help="first day to read (not before 2024-07-08)")
+    ap.add_argument("--start", default=FIRST_DAY.isoformat(), help="first day to read (the store's default 2024-07-08; "
+                    "the exchanges' earlier layouts are read back to 2016)")
+    ap.add_argument("--store", default="", help="a store of its own in this folder (e.g. a backtest's), instead of NiftyTotalMarket/")
+    ap.add_argument("--members", default="", help="with --store: a CSV of the companies to keep (symbol, isin, company)")
+    ap.add_argument("--compress", action="store_true", help="write the per-company files gzipped (.csv.gz)")
     ap.add_argument("--until", default=None, help="last day to read (default: today)")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--rebuild", action="store_true", help="forget what is stored and read every day again")
@@ -599,6 +682,12 @@ def main() -> None:
     ap.add_argument("--add", default="", help="comma-separated NSE symbols outside the index list to keep in this store too "
                     "(recorded in _added_members.csv; their history is read from --start)")
     args = ap.parse_args()
+    global OUT, ADDED_MEMBERS, MEMBERS_FILE, COMPRESS
+    if args.store:
+        OUT = HERE / args.store
+        ADDED_MEMBERS = OUT / "_added_members.csv"
+        MEMBERS_FILE = Path(args.members).resolve() if args.members else OUT / "_members.csv"
+    COMPRESS = args.compress
     if args.add:
         log(f"added to the store: {', '.join(add_members(args.add.split(','))) or 'nothing new'}")
     global REREAD_PRICES
@@ -621,7 +710,7 @@ def main() -> None:
             r["actions"] = ""
         write_csv(OUT / "_days.csv", rows, ["date", "nse", "bse", "index", "actions", "companies", "read_at"])
         (OUT / "_corporate_actions_raw.csv").unlink(missing_ok=True)
-    start = max(dt.date.fromisoformat(args.start), FIRST_DAY)
+    start = max(dt.date.fromisoformat(args.start), EARLIEST)
     until = dt.date.fromisoformat(args.until) if args.until else dt.date.today()
     print(json.dumps(run(start, until, args.workers, args.rebuild), indent=1))
 
