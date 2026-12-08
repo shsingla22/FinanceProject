@@ -8,19 +8,34 @@
 | E2 NSE vs BSE closes | 430,130 of 431,347 same-day pairs within 1% (99.72%); 2 more than 5% apart |
 | E3 Corporate actions | 116 in NSE's files or read from the price; 115 applied, 115 borne out by the ex-date's price; 18 demergers at the market's own ratio; 1 read from the price; 1 set aside; 0 large overnight moves with no action |
 | E4 Second source (Yahoo, fetched to 2026-10-01) | 752 of 752 companies' adjusted closes within 1% of it (median of the common days; Yahoo does not adjust for demergers or for actions after it was fetched, so those are taken out first); 0 differ |
-| E5 No lookahead | 719 of 719 breakouts found, handle forming with the same pivot, on the bars of the day before |
+| E5 No lookahead | 3640 of 3640 breakouts, every pattern, found forming with the same start and pivot on the bars of the day before (double bottom 1062/1062; flat base 658/658; base on base 1015/1015; ascending base 142/142; cup with handle 682/682; saucer with handle 65/65; high tight flag 16/16) |
 
 **Hard failures:** none.
 
 ## E6 — what the breakouts of the year did afterwards
 
-Every cup-with-handle breakout of the year at least a month old, by how many of the document's core rules it passes. Descriptive only — a year of one market is a small sample.
+Every breakout of the year at least a month old, by pattern and by whether it passes every core rule. Descriptive only — a year of one market is a small sample.
 
-| Breakouts | Count | Median last close vs pivot | Above the pivot today | Rose 20%+ above it | Fell 8%+ below it |
+| Pattern · breakouts | Count | Median last close vs pivot | Above the pivot today | Rose 20%+ above it | Fell 8%+ below it |
 |---|---:|---:|---:|---:|---:|
-| qualifies | 2 | +3.2% | 50.0% | 50.0% | 50.0% |
-| fails one core rule | 9 | +1.0% | 66.7% | 44.4% | 55.6% |
-| fails two or more | 625 | +0.8% | 51.2% | 40.6% | 66.2% |
+| Ascending base · fails one core rule | 3 | +27.1% | 66.7% | 66.7% | 33.3% |
+| Ascending base · fails two or more | 129 | +1.9% | 53.5% | 46.5% | 62.8% |
+| Base on top of base · fails one core rule | 149 | +5.7% | 58.4% | 45.0% | 57.0% |
+| Base on top of base · fails two or more | 719 | -0.8% | 48.5% | 38.2% | 68.7% |
+| Base on top of base · qualifies | 51 | +13.5% | 74.5% | 43.1% | 49.0% |
+| Cup with handle · fails one core rule | 8 | +1.4% | 62.5% | 50.0% | 50.0% |
+| Cup with handle · fails two or more | 592 | +0.8% | 51.2% | 41.4% | 67.2% |
+| Cup with handle · qualifies | 2 | +3.2% | 50.0% | 50.0% | 50.0% |
+| Double bottom · fails one core rule | 31 | +12.4% | 54.8% | 48.4% | 48.4% |
+| Double bottom · fails two or more | 940 | +0.4% | 50.3% | 42.8% | 63.3% |
+| Double bottom · qualifies | 2 | -24.9% | 0.0% | 0.0% | 100.0% |
+| Flat base · fails one core rule | 133 | +4.4% | 59.4% | 49.6% | 61.7% |
+| Flat base · fails two or more | 437 | -3.2% | 44.4% | 43.5% | 66.1% |
+| Flat base · qualifies | 28 | +1.5% | 57.1% | 42.9% | 64.3% |
+| High tight flag · fails one core rule | 6 | +2.6% | 66.7% | 50.0% | 50.0% |
+| High tight flag · fails two or more | 9 | -1.1% | 44.4% | 44.4% | 77.8% |
+| Saucer with handle · fails one core rule | 1 | +0.5% | 100.0% | 0.0% | 100.0% |
+| Saucer with handle · fails two or more | 61 | -2.5% | 45.9% | 39.3% | 67.2% |
 
 ## E3 — corporate actions
 

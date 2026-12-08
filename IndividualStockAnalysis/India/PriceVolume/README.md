@@ -7,7 +7,7 @@ own end-of-day files.
 |---|---|
 | NSE bhavcopy (`nsearchives.nseindia.com/content/cm/`) | open, high, low, close, previous close, volume, traded value, trades |
 | BSE bhavcopy (`www.bseindia.com/download/BhavCopy/Equity/`) | the company's BSE close, volume and traded value |
-| NSE index closes (`nsearchives.nseindia.com/content/indices/`) | Nifty 500, Nifty 50, Nifty Total Market, Midcap 150, Smallcap 250 |
+| NSE index closes (`nsearchives.nseindia.com/content/indices/`) | Nifty 50, Next 50, 100, 500, Total Market, Midcap 150, Midcap 100, Smallcap 250, Smallcap 100, Microcap 250 — open, high, low, close, volume, turnover |
 | NSE daily bundle, corporate-action file (`…/archives/equities/bhavcopy/pr/`) | splits, bonuses, consolidations, demergers and their ex-dates |
 
 The exchanges' common file layout begins on 8 July 2024, the first day read.
@@ -19,7 +19,7 @@ Diwali.
 | File | What |
 |---|---|
 | `<SYMBOL>.csv` | One row per trading day: `date, open, high, low, close, prev_close, volume_nse, value_nse, trades_nse, close_bse, volume_bse, value_bse, volume_total, series, adj_factor` |
-| `_indices.csv` | `date, index, open, high, low, close` |
+| `_indices.csv` | `date, index, open, high, low, close, volume, turnover_cr` |
 | `_corporate_actions.csv` | Every action applied or set aside: its factor, where it came from (NSE's stated ratio, the market's ratio for a demerger, or the price when NSE's file is silent), and whether the ex-date's price bears it out |
 | `_corporate_actions_raw.csv` | What NSE's files listed |
 | `_universe.csv` | symbol, ISIN, BSE scrip code, first and last day on file |
@@ -41,6 +41,7 @@ BSE it is followed by the ISIN NSE gives that day, then by its scrip code.
 python3 fetch_price_volume.py                     # every day missing, up to today (only those)
 python3 fetch_price_volume.py --until 2026-12-31
 python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files again
+python3 fetch_price_volume.py --reread-indices    # NSE's index files again
 python3 fetch_price_volume.py --rebuild           # forget the store and read every day again
 ```
 

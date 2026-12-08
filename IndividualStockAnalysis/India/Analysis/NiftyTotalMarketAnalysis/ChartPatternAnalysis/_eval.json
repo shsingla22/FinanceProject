@@ -83,31 +83,167 @@
   "differ_count": 0
  },
  "E5": {
-  "breakouts": 719,
-  "found_the_day_before": 719,
-  "not_found": []
+  "breakouts": 3640,
+  "found_the_day_before": 3640,
+  "not_found": [],
+  "not_found_count": 0,
+  "by_pattern": {
+   "double_bottom": {
+    "breakouts": 1062,
+    "found": 1062
+   },
+   "flat_base": {
+    "breakouts": 658,
+    "found": 658
+   },
+   "base_on_base": {
+    "breakouts": 1015,
+    "found": 1015
+   },
+   "ascending_base": {
+    "breakouts": 142,
+    "found": 142
+   },
+   "cup_with_handle": {
+    "breakouts": 682,
+    "found": 682
+   },
+   "saucer_with_handle": {
+    "breakouts": 65,
+    "found": 65
+   },
+   "high_tight_flag": {
+    "breakouts": 16,
+    "found": 16
+   }
+  }
  },
  "E6": {
-  "qualifies": {
+  "Ascending base \u00b7 fails one core rule": {
+   "breakouts": 3,
+   "median_now_vs_pivot": 0.271,
+   "share_above_pivot": 0.667,
+   "share_up_20pct": 0.667,
+   "share_down_8pct": 0.333
+  },
+  "Ascending base \u00b7 fails two or more": {
+   "breakouts": 129,
+   "median_now_vs_pivot": 0.0191,
+   "share_above_pivot": 0.535,
+   "share_up_20pct": 0.465,
+   "share_down_8pct": 0.628
+  },
+  "Base on top of base \u00b7 fails one core rule": {
+   "breakouts": 149,
+   "median_now_vs_pivot": 0.0565,
+   "share_above_pivot": 0.584,
+   "share_up_20pct": 0.45,
+   "share_down_8pct": 0.57
+  },
+  "Base on top of base \u00b7 fails two or more": {
+   "breakouts": 719,
+   "median_now_vs_pivot": -0.0084,
+   "share_above_pivot": 0.485,
+   "share_up_20pct": 0.382,
+   "share_down_8pct": 0.687
+  },
+  "Base on top of base \u00b7 qualifies": {
+   "breakouts": 51,
+   "median_now_vs_pivot": 0.1349,
+   "share_above_pivot": 0.745,
+   "share_up_20pct": 0.431,
+   "share_down_8pct": 0.49
+  },
+  "Cup with handle \u00b7 fails one core rule": {
+   "breakouts": 8,
+   "median_now_vs_pivot": 0.0137,
+   "share_above_pivot": 0.625,
+   "share_up_20pct": 0.5,
+   "share_down_8pct": 0.5
+  },
+  "Cup with handle \u00b7 fails two or more": {
+   "breakouts": 592,
+   "median_now_vs_pivot": 0.0082,
+   "share_above_pivot": 0.512,
+   "share_up_20pct": 0.414,
+   "share_down_8pct": 0.672
+  },
+  "Cup with handle \u00b7 qualifies": {
    "breakouts": 2,
    "median_now_vs_pivot": 0.0318,
    "share_above_pivot": 0.5,
    "share_up_20pct": 0.5,
    "share_down_8pct": 0.5
   },
-  "fails one core rule": {
-   "breakouts": 9,
-   "median_now_vs_pivot": 0.01,
-   "share_above_pivot": 0.667,
-   "share_up_20pct": 0.444,
-   "share_down_8pct": 0.556
+  "Double bottom \u00b7 fails one core rule": {
+   "breakouts": 31,
+   "median_now_vs_pivot": 0.1242,
+   "share_above_pivot": 0.548,
+   "share_up_20pct": 0.484,
+   "share_down_8pct": 0.484
   },
-  "fails two or more": {
-   "breakouts": 625,
-   "median_now_vs_pivot": 0.0084,
-   "share_above_pivot": 0.512,
-   "share_up_20pct": 0.406,
-   "share_down_8pct": 0.662
+  "Double bottom \u00b7 fails two or more": {
+   "breakouts": 940,
+   "median_now_vs_pivot": 0.0037,
+   "share_above_pivot": 0.503,
+   "share_up_20pct": 0.428,
+   "share_down_8pct": 0.633
+  },
+  "Double bottom \u00b7 qualifies": {
+   "breakouts": 2,
+   "median_now_vs_pivot": -0.2488,
+   "share_above_pivot": 0.0,
+   "share_up_20pct": 0.0,
+   "share_down_8pct": 1.0
+  },
+  "Flat base \u00b7 fails one core rule": {
+   "breakouts": 133,
+   "median_now_vs_pivot": 0.0444,
+   "share_above_pivot": 0.594,
+   "share_up_20pct": 0.496,
+   "share_down_8pct": 0.617
+  },
+  "Flat base \u00b7 fails two or more": {
+   "breakouts": 437,
+   "median_now_vs_pivot": -0.0322,
+   "share_above_pivot": 0.444,
+   "share_up_20pct": 0.435,
+   "share_down_8pct": 0.661
+  },
+  "Flat base \u00b7 qualifies": {
+   "breakouts": 28,
+   "median_now_vs_pivot": 0.0147,
+   "share_above_pivot": 0.571,
+   "share_up_20pct": 0.429,
+   "share_down_8pct": 0.643
+  },
+  "High tight flag \u00b7 fails one core rule": {
+   "breakouts": 6,
+   "median_now_vs_pivot": 0.0258,
+   "share_above_pivot": 0.667,
+   "share_up_20pct": 0.5,
+   "share_down_8pct": 0.5
+  },
+  "High tight flag \u00b7 fails two or more": {
+   "breakouts": 9,
+   "median_now_vs_pivot": -0.0115,
+   "share_above_pivot": 0.444,
+   "share_up_20pct": 0.444,
+   "share_down_8pct": 0.778
+  },
+  "Saucer with handle \u00b7 fails one core rule": {
+   "breakouts": 1,
+   "median_now_vs_pivot": 0.0047,
+   "share_above_pivot": 1.0,
+   "share_up_20pct": 0.0,
+   "share_down_8pct": 1.0
+  },
+  "Saucer with handle \u00b7 fails two or more": {
+   "breakouts": 61,
+   "median_now_vs_pivot": -0.0254,
+   "share_above_pivot": 0.459,
+   "share_up_20pct": 0.393,
+   "share_down_8pct": 0.672
   }
  },
  "hard_failures": []

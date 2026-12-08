@@ -2,9 +2,11 @@
 
 *Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-06-10 over the pivot ₹1,089.50 on volume +41.0% vs normal; last close ₹897.90, -17.6% from the pivot — since fallen below the handle's low.** Does not qualify — fails vs market, rounded, base length, upper half, above 10wk, no wedge.
+**Base on top of base: Breakout on 2026-06-15 over the pivot ₹1,123.50 on volume +110.3% vs normal; last close ₹897.90, -20.1% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails market new lows.
 
-![weekly chart](../charts/ABSLAMC.png)
+![weekly chart with the general market](../charts/ABSLAMC.png)
+
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +22.1%, Nifty 500 +1.3%, Nifty Smallcap 250 +8.1%. The Nifty 500 is in uptrend today.
 
 ## Where the stock stands
 
@@ -12,53 +14,46 @@
 |---:|---:|---:|---:|---:|---:|---:|
 | ₹897.90 | ₹1,224.90 | ₹710.30 | 26.7% | ₹918.89 | ₹1,019.08 | 227,769 |
 
-## The pattern
+## The pattern: Base on top of base
 
-| | Date | Price | |
-|---|---|---:|---|
-| Left peak | 2026-05-07 | ₹1,123.50 | |
-| Cup low | 2026-05-18 | ₹979.10 | 12.9% below the peak |
-| Handle starts (the pivot) | 2026-05-29 | ₹1,089.50 | 3.0% below the left peak |
-| Handle low | 2026-06-03 | ₹1,005.60 | 7.7% below the pivot |
-| Breakout | 2026-06-10 | ₹1,110.30 | volume 679,270 |
-| Last close | 2026-12-07 | ₹897.90 | -17.6% from the pivot |
+| Point | Date | Price |
+|---|---|---:|
+| 1st breakout | 2026-04-15 | ₹1,047.75 |
+| top +3% | 2026-04-17 | ₹1,073.95 |
+| 2nd base low | 2026-05-18 | ₹979.10 |
+| Pivot | 2026-05-07 | ₹1,123.50 |
+| Breakout | 2026-06-15 | ₹1,146.10 |
+| Last close | 2026-12-07 | ₹897.90 |
 
 ## The rules, one by one
 
-Core rules must all pass for the pattern to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and the report's notes.
+Core rules must all pass for the pattern to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is the year's high; the 30-week average rising into the peak | ✅ pass |
-| General · core | Look for at least a 30% increase in the prior uptrend. | up 80.3% from ₹623.00 (2025-05-09) to ₹1,123.50 (2026-05-07) | ✅ pass |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 3 (range ≤ 4.0%; the stock's usual weekly range 6.7%); ranges 8.7%, 5.6%, 8.6% | ❌ **fail** |
-| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-05-22) traded 56.8% of the base's average weekly volume | ✅ pass |
-| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
-| Cup · core | The usual correction from top to bottom varies from 12–15% to upwards of 33%; deep 50% cuts generally don't work. | 12.9% from the left peak ₹1,123.50 (2026-05-07) to the low ₹979.10 (2026-05-18) | ✅ pass |
-| Cup | The usual range tops out a little above 33%. | 12.9% deep | ✅ pass |
-| Cup · core | A downturn more than 2.5 times the market's decline is too wide and loose. | 12.9% against the Nifty 500's 3.9% over the same weeks: 3.3x | ❌ **fail** |
-| Cup · core | The bottom should be a rounded U rather than a narrow V. | 1 of the cup's 4 weekly closes (25.0%) in its lower third (≤ ₹1,027.23) | ❌ **fail** |
-| Cup · core | The base can be 3–6 months long. | 1.1 months, 2026-05-07 to 2026-06-10 | ❌ **fail** |
-| Handle · core | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 8 sessions (1.6 weeks) from 2026-05-29 | ✅ pass |
-| Handle · core | The handle has a downward shakeout. | low ₹1,005.60 on 2026-06-03, 0.8% under its first days' low | ✅ pass |
-| Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 36.3% of the 50-day average before the handle | ✅ pass |
-| Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹1,005.60 against the base's midpoint ₹1,051.30 | ❌ **fail** |
-| Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹1,005.60 against the 10-week average ₹1,027.79 that day | ❌ **fail** |
-| Handle · core | Upward wedging of the handle is error prone. | lows rising, highs rising | ❌ **fail** |
-| Handle · core | The price drop in a handle should be contained within 10–12%, unless the cup is very big. | 7.7% from the pivot ₹1,089.50 | ✅ pass |
-| Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹1,089.50 is 3.0% below the left peak ₹1,123.50 | ❌ **fail** |
-| Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | +41.0% against the 50-day average on 2026-06-10 | ✅ pass |
-| Pivot and breakout | The stock charges upward from the handle. | closed ₹1,110.30, +1.9% over the pivot, in the upper half of the day's range | ✅ pass |
+| General · core | There should be a clear and definite price uptrend before the base begins. | into the first base (2026-03-10): the left peak is the year's high; the 30-week average rising into the peak | ✅ pass |
+| General · core | Look for at least a 30% increase in the prior uptrend. | into the first base (2026-03-10): up 88.1% from ₹556.45 (2025-04-07) to ₹1,046.55 (2026-03-10) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 6 (range ≤ 4.0%; the stock's usual weekly range 6.6%); ranges 11.8%, 5.6%, 6.2%, 8.7%, 5.6%, 8.6% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-05-22) traded 48.1% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-04-24) | ❌ **fail** |
+| First base | A powerful stock breaks out of its base … | a flat base broke out on 2026-04-15 over ₹1,046.55 | ✅ pass |
+| First base · core | … and advances, but cannot make the normal 20–30%. | it rose +2.6% over that pivot, to ₹1,073.95 on 2026-04-17 | ✅ pass |
+| Second base · core | It builds a second consolidation just on top of its previous base. | the second base's low ₹979.10 is 6.4% under the first base's pivot ₹1,046.55 | ✅ pass |
+| Second base · core | A back-and-forth price consolidation (SKILL: four weeks or more). | 39 sessions (7.8 weeks) | ✅ pass |
+| Market · core | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base | ❌ **fail** |
+| Market | When the bearish phase is over, this stock is the first to emerge to new highs. | on 2026-06-15 the stock closed at a 52-week high; the Nifty 500 stood 5.0% under its own | ✅ pass |
+| Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | +110.3% against the 50-day average on 2026-06-15 | ✅ pass |
+| Pivot and breakout | The stock charges upward from the base. | closed ₹1,146.10, +2.0% over the pivot, in the upper half of the day's range | ✅ pass |
 
-## Other bases found in the year
+## Other patterns found in the year
 
-| Left peak | Depth | Stage | Qualifies | Fails |
-|---|---:|---|---|---|
-| 2025-10-13 | 19.9% | Cup without a handle: the right side ran past the left peak ₹884.25 on 2026-02-18 without a pullback of a week | no | vs market |
-| 2026-01-06 | 10.8% | Base failed — the handle broke the cup's low | no | depth, vs market, rounded, base length, upper half, above 10wk |
-| 2026-03-10 | 11.9% | Base failed — the handle broke the cup's low | no | depth, vs market, rounded, base length, upper half |
-| 2026-06-22 | 20.5% | Base failed — the handle broke the cup's low | no | vs market, upper half, above 10wk, handle drop |
-| 2026-09-11 | 10.1% | Base failed — the handle broke the cup's low | no | depth, vs market, rounded, base length, upper half, above 10wk |
-| 2026-11-26 | 11.0% | Cup forming — right side not yet recovered: 10.1% below the left peak, 11.0% deep so far | no | clear uptrend, depth, vs market, rounded, base length |
+| Pattern | Started | Stage | Qualifies | Fails |
+|---|---|---|---|---|
+| Cup with handle | 2026-05-07 | Breakout on 2026-06-10 over the pivot ₹1,089.50 on volume +41.0% vs normal; last close ₹897.90, -17.6% from the pivot — since fallen below the base's last low | no | vs market, rounded, base length, upper half, above 10wk, no wedge |
+| Flat base | 2026-03-10 | Breakout on 2026-04-15 over the pivot ₹1,046.55 on volume +2.4% vs normal; last close ₹897.90, -14.2% from the pivot | no | flat length, flat depth, breakout volume |
+| Base on top of base | 2026-02-18 | Breakout on 2026-03-10 over the pivot ₹934.60 on volume +1306.6% vs normal; last close ₹897.90, -3.9% from the pivot | no | second length |
+| Double bottom | 2025-08-20 | Breakout on 2026-02-18 over the pivot ₹884.25 on volume +118.0% vs normal; last close ₹897.90, +1.5% from the pivot | no | vs market, second bottom |
+| Flat base | 2026-01-06 | Breakout on 2026-02-12 over the pivot ₹870.90 on volume +72.8% vs normal; last close ₹897.90, +3.1% from the pivot | no | flat depth |
+| Double bottom | 2026-01-06 | Breakout on 2026-02-11 over the pivot ₹850.50 on volume +104.8% vs normal; last close ₹897.90, +5.6% from the pivot | no | vs market, base length |
 
-*Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume), stored in `PriceVolume/NiftyTotalMarket/`. Market: the Nifty 500.*
+*Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

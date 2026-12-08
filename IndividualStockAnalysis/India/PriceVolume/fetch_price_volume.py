@@ -24,7 +24,8 @@ What is stored, in `PriceVolume/NiftyTotalMarket/`:
                     prev_close (NSE's own previous close), volume_nse,
                     value_nse, trades_nse, close_bse, volume_bse, value_bse,
                     volume_total (NSE + BSE), series, adj_factor
-  _indices.csv      date, index, open, high, low, close
+  _indices.csv      date, index, open, high, low, close, volume, turnover_cr — Nifty 50, Next 50,
+                    100, 500, Total Market, Midcap 150 / 100, Smallcap 250 / 100, Microcap 250
   _corporate_actions.csv  every split, bonus, consolidation and demerger of a
                     company in NSE's corporate-action files, with its factor
                     and the price ratio actually seen on the ex-date
@@ -87,7 +88,9 @@ SYMBOL_CHANGES_URL = "https://nsearchives.nseindia.com/content/equities/symbolch
 PR_URL = "https://nsearchives.nseindia.com/archives/equities/bhavcopy/pr/PR{dmy}.zip"
 EXTRA_MEMBERS = INDIA / "Announcements" / "NiftyTotalMarket" / "_extra_members.csv"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
-INDICES = ("Nifty 500", "Nifty 50", "Nifty Total Market", "Nifty Midcap 150", "Nifty Smallcap 250")
+INDICES = ("Nifty 500", "Nifty 50", "Nifty Next 50", "Nifty 100", "Nifty Total Market", "Nifty Midcap 150", "Nifty Midcap 100",
+           "Nifty Smallcap 250", "Nifty Smallcap 100", "Nifty Microcap 250")
+INDEX_FIELDS = ["date", "index", "open", "high", "low", "close", "volume", "turnover_cr"]
 NSE_SERIES = ("EQ", "BE", "BZ", "SM", "ST")           # equity series; EQ preferred where a company has two
 FIELDS = ["date", "open", "high", "low", "close", "prev_close", "volume_nse", "value_nse", "trades_nse",
           "close_bse", "volume_bse", "value_bse", "volume_total", "series", "adj_factor"]
@@ -318,7 +321,8 @@ def index_day(day: dt.date) -> tuple[str, list[dict]]:
         name = (r.get("Index Name") or "").strip()
         if name in INDICES:
             out.append({"date": day.isoformat(), "index": name, "open": _f(r.get("Open Index Value")), "high": _f(r.get("High Index Value")),
-                        "low": _f(r.get("Low Index Value")), "close": _f(r.get("Closing Index Value"))})
+                        "low": _f(r.get("Low Index Value")), "close": _f(r.get("Closing Index Value")),
+                        "volume": _f(r.get("Volume")), "turnover_cr": _f(r.get("Turnover (Rs. Cr.)"))})
     return "ok", out
 
 
@@ -539,7 +543,7 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
                          "first_day": rows[0]["date"] if rows else "", "last_day": rows[-1]["date"] if rows else "", "days": len(rows)})
     write_csv(OUT / "_corporate_actions.csv", sorted(all_events, key=lambda e: (e["ex_date"], e["symbol"])), ACTION_FIELDS)
     write_csv(OUT / "_universe.csv", uni_rows, ["symbol", "isin", "bse_code", "company", "first_day", "last_day", "days"])
-    write_csv(OUT / "_indices.csv", sorted(idx_rows.values(), key=lambda r: (r["date"], r["index"])), ["date", "index", "open", "high", "low", "close"])
+    write_csv(OUT / "_indices.csv", sorted(idx_rows.values(), key=lambda r: (r["date"], r["index"])), INDEX_FIELDS)
     write_csv(OUT / "_days.csv", sorted(days_log.values(), key=lambda r: r["date"]), ["date", "nse", "bse", "index", "actions", "companies", "read_at"])
     (OUT / "_fetched_at.txt").write_text(dt.datetime.now().isoformat(timespec="seconds") + "\n")
     trading = [r for r in days_log.values() if r.get("nse") == "ok"]
@@ -559,9 +563,16 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--rebuild", action="store_true", help="forget what is stored and read every day again")
     ap.add_argument("--reread-actions", action="store_true", help="read NSE's corporate-action files again (prices on file are kept)")
+    ap.add_argument("--reread-indices", action="store_true", help="read NSE's index files again (prices on file are kept)")
     args = ap.parse_args()
     global REREAD_PRICES
     REREAD_PRICES = False
+    if args.reread_indices:
+        rows = read_csv(OUT / "_days.csv")
+        for r in rows:
+            r["index"] = ""
+        write_csv(OUT / "_days.csv", rows, ["date", "nse", "bse", "index", "actions", "companies", "read_at"])
+        (OUT / "_indices.csv").unlink(missing_ok=True)
     if args.reread_actions:
         rows = read_csv(OUT / "_days.csv")
         for r in rows:

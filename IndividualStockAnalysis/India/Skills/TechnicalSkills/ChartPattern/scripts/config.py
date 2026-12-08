@@ -63,3 +63,43 @@ MAX_CUP_SESSIONS = 260       # a cup is not followed beyond a year
 HANDLE_TRACK_MAX = 60        # a handle is not followed beyond twelve weeks
 RECENT_BREAKOUT_SESSIONS = 21  # a breakout in the last month is "recent"
 NEAR_PIVOT = 0.05            # a forming handle within 5% of its pivot is "near the pivot"
+
+# ------------------------------------------------------------ saucer with handle
+SAUCER_MAX_DEPTH = 0.25      # SKILL: "stretches over a longer period of time, making the pattern shallower" — no deeper than 25%
+SAUCER_MAX_MONTHS = 15.0     # SKILL: a base longer than 6¼ months is a saucer (a cup's is 3–6), followed up to 15 months
+
+# ------------------------------------------------------------ double bottom
+W_MATCH_ABOVE = 0.01         # "Second bottom … matches the first bottom …" — up to 1% above it counts as matching (SKILL)
+W_UNDERCUT_MAX = 0.04        # "… or slightly undercuts it by 1-2 points" — points on a US stock; here up to 4% under (SKILL)
+W_MIDDLE_BELOW_PEAK = 0.15   # "The middle of the W should stop somewhere a little below the pattern's peak price" — within 15% (SKILL)
+W_MIN_LEG_SESSIONS = 10      # SKILL: the two bottoms at least two weeks apart
+W_RIGHT_NEAR_MIDDLE = 0.05   # SKILL: the right side is back when within 5% of the middle of the W
+
+# ------------------------------------------------------------ flat base
+FLAT_MIN_SESSIONS = 25       # "Moves straight sideways … for at least 5 or 6 weeks"
+FLAT_MAX_DEPTH = 0.15        # "It does not correct more than 10% or 15%."
+FLAT_USUAL_DEPTH = 0.10
+FLAT_PRIOR_ADVANCE = 0.20    # "after the stock has advanced 20% or more off a cup with handle, saucer with handle or double bottom"
+FLAT_PRIOR_SESSIONS = 130    # SKILL: that earlier breakout within the six months before
+FLAT_MAX_SESSIONS = 130      # SKILL: a flat base is followed up to six months
+
+# ------------------------------------------------------------ high tight flag
+HTF_POLE_MIN = 1.00          # "moving 100%-120% in a very short period of time"
+HTF_POLE_WEEKS = (4, 8)      # "(4-8 weeks)"
+HTF_FLAG_MAX_DEPTH = 0.25    # "It then corrects sideways no more than 10%-25% …"
+HTF_FLAG_WEEKS = (3, 5)      # "… usually in 3, 4, 5 weeks"
+HTF_TIGHT_CLOSES = 0.10      # SKILL: "tight closes at the flag" — the flag's weekly closes within 10% of one another
+
+# ------------------------------------------------------------ base on top of base
+BOB_ADVANCE_MAX = 0.20       # "unable to increase the normal 20-30%" — it advanced less than 20% off the first base
+BOB_ON_TOP = 0.10            # SKILL: "just on top of its previous base" — the second base's low no more than 10% under the first pivot
+BOB_MIN_SESSIONS = 20        # SKILL: a second consolidation of at least four weeks
+BOB_MAX_SESSIONS = 130
+BOB_MARKET_LOWS = 2          # SKILL: "the general market averages keep making new lows" — two or more new three-month lows
+BOB_LEADER_GAP = 0.05        # SKILL: "first to emerge to new highs" — at the breakout the Nifty 500 is still 5%+ under its high
+
+# ------------------------------------------------------------ ascending base
+ASC_PULLBACK = (0.10, 0.20)  # "Three 10%-20% pullbacks"
+ASC_ZIGZAG = 0.08            # SKILL: a swing of 8% or more makes a high or a low (finds the pullbacks)
+ASC_WEEKS = (9, 18)          # SKILL: the examples are 11- and 13-week bases
+ASC_MARKET_DOWN = 0.02       # SKILL: "each pull back occurs due to the general market declining" — the Nifty 500 fell 2%+ in it

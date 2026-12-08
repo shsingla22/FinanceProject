@@ -1,51 +1,59 @@
-# How the ChartPattern skill works — every rule, exactly
+# How the ChartPattern skill works — every pattern, every rule, exactly
 
-This document describes what the skill does from start to finish and how
-each rule of *Common chart patterns* is turned into a measurement. Every
-number below is in `scripts/config.py`; the code for each rule is named so
-you can find it.
+This document describes what the skill does from start to finish, and how each rule of *Common chart patterns* is turned into a measurement. The document describes **seven different patterns**:
 
-Two kinds of number appear:
+1. the cup with handle
+2. the saucer with handle
+3. the double bottom
+4. the flat base
+5. the high tight flag
+6. the base on top of a base
+7. the ascending base
+
+Each is a separate pattern with its own module, its own way of being found and its own rules. Every one of them is also judged by the document's **general rules for strong price patterns**.
+
+Every number below is in `scripts/config.py`. Two kinds of number appear:
 
 - **Document** — the number is in *Common chart patterns* and is used as written.
-- **Skill** — the document states the rule in words only ("rounded", "tight", "clear and definite"). The number is this skill's reading of it. It is marked *Skill* everywhere and can be tuned in `config.py`.
+- **Skill** — the document states the rule in words only ("rounded", "tight", "clear and definite", "a little below", "keep making new lows"). The number is this skill's reading of it. It is marked *Skill* everywhere and can be tuned in `config.py`.
 
 ---
 
 ## 1. What the skill does, in one paragraph
 
 For each of the 752 NiftyTotalMarket companies, the skill:
-1. loads 2½ years of daily prices and volume from the exchanges' own files, adjusted for splits and bonuses;
+1. loads daily prices and volume from the exchanges' own files, adjusted for splits and bonuses;
 2. builds weekly bars;
-3. looks for every **cup with handle** whose handle formed in the last year;
-4. judges each one against **20 rules**: 5 general rules, 5 cup rules, 7 handle rules and 3 pivot/breakout rules;
-5. labels where the pattern stands today (breakout, handle forming, …);
-6. draws a weekly chart, writes a page per company, and writes one report over all companies.
+3. loads the general market from NSE's index files: Nifty 50, Midcap 150, Smallcap 250, Microcap 250, Nifty 500 and others, with their volume and turnover;
+4. looks for each of the seven patterns whose base completed or is still forming in the last year;
+5. judges each one against the **5 general rules** plus **the pattern's own rules**;
+6. labels where it stands today (breakout, forming, failed, …);
+7. draws a weekly chart with the general market beneath it, writes a page per company, and writes one report over all of them.
 
-A pattern **qualifies** only when all 13 **core** rules pass. The other 7 rules are **strengtheners**: shown, but not required.
+A pattern **qualifies** only when every one of its **core** rules passes. The other rules are **strengtheners**: shown, but not required.
 
 ---
 
 ## 2. The steps
 
 ```
- exchange files ──► per-company daily data ──► split/bonus adjustment ──► weekly bars
-                                                                              │
-   report ◄── company pages + charts ◄── status ◄── 20 rules ◄── find every cup with handle
+ exchange files ──► daily data per company ──► split/bonus adjustment ──► weekly bars ─┐
+ NSE index files ─► the general market (phase, new lows, falls, turnover) ─────────────┤
+                                                                                       ▼
+   report ◄── company pages + charts ◄── status ◄── rules ◄── find each of the 7 patterns
 ```
 
 | Step | Where | What happens |
 |---|---|---|
-| 1. Collect | `PriceVolume/fetch_price_volume.py` | Reads NSE's and BSE's daily files, NSE's index closes and NSE's corporate-action file, day by day from 8 July 2024. Stores one CSV per company. |
-| 2. Adjust | `fetch_price_volume.adjusted()` | Each earlier price is multiplied by the factors of later splits and bonuses; each earlier volume is divided by them. |
-| 3. Bars | `scripts/data.py` | Daily bars: NSE open, high, low and close, with volume = NSE + BSE. Weekly bars: Monday to Friday (open of the first day, highest high, lowest low, last close, summed volume). |
-| 4. Find | `patterns/cup_with_handle.py` · `find`, `trace` | Every left peak is followed into a cup, a handle and a breakout (section 4). |
-| 5. Judge | `rules.py` and `cup_with_handle.judge` | The 20 rules (section 5). |
-| 6. Status | `cup_with_handle.status` | Breakout, handle forming, and so on (section 7). |
-| 7. Write | `scripts/scan.py`, `scripts/chart.py` | Charts, company pages, the report, `_patterns.csv`. |
-| 8. Check | `scripts/evaluate.py`, `scripts/test_skill.py` | The evaluation and the tests (section 11). |
+| 1. Collect | `PriceVolume/fetch_price_volume.py` | NSE's and BSE's daily files, NSE's index file (close, volume, turnover) and NSE's corporate-action file, from 8 July 2024. Re-running it reads only the days not yet on file. |
+| 2. Adjust | `fetch_price_volume.adjusted()` | Earlier prices × later split/bonus factors; earlier volumes ÷ them |
+| 3. Bars | `scripts/data.py` | Daily NSE open, high, low and close, with volume = NSE + BSE; weekly bars (Mon–Fri) |
+| 4. Market | `scripts/market.py` | Each index's phase (uptrend / correction / mixed), its new lows, its falls, its turnover against normal (section 4) |
+| 5. Find + judge | `scripts/patterns/*.py` | One module per pattern, run in order: cup → saucer → double bottom → flat base → high tight flag → base on base → ascending base. The later ones are told what the earlier ones found, because the document defines them by an earlier base (section 6). |
+| 6. Write | `scripts/scan.py`, `scripts/chart.py` | Charts, company pages, the report, `_patterns.csv` |
+| 7. Check | `scripts/evaluate.py`, `scripts/test_skill.py` | Section 11 |
 
-**Nothing after the day being examined is ever used.** Averages are taken as they stood on the day. Run `scan.py --as-of 2026-06-30` and the skill sees only the data up to that day. The evaluation proves this by re-running every breakout on the bars of the day before.
+**Nothing after the day being examined is used.** Averages and the market's phase are taken as they stood on the day. The evaluation re-runs every breakout of every pattern on the bars of the day before and finds the same pattern forming, with the same start and the same pivot: 3,640 of 3,640.
 
 ---
 
@@ -53,237 +61,319 @@ A pattern **qualifies** only when all 13 **core** rules pass. The other 7 rules 
 
 | Item | Exactly |
 |---|---|
-| Price | NSE's daily open, high, low, close (the company's EQ series; BE/BZ if it trades there) |
-| Volume | NSE volume + BSE volume of the same day |
-| Market | Nifty 500 daily closes, from NSE's index file |
+| Price | NSE's daily open, high, low and close |
+| Volume | NSE + BSE volume of the same day |
+| Market | NSE's index file: **Nifty 50, Next 50, 100, 500, Total Market, Midcap 150, Midcap 100, Smallcap 250, Smallcap 100, Microcap 250**, each with open, high, low, close, volume and turnover (₹ crore) |
 | Start | 8 July 2024, when NSE and BSE moved to the current daily file layout |
-| Splits, bonuses, consolidations | The ratio NSE states (1:1 bonus → price × 0.5; 10-for-1 split → × 0.1), applied **only if the price on the ex-date bears it out** (within 15%) |
-| Demergers | NSE states no ratio, so the ex-date's opening price over the previous close is used |
-| An action on a day without trading | Applied on the first trading day after it (e.g. a consolidation during a suspension) |
-| A split NSE's file misses | Read from the price only if the overnight move is beyond 0.7× / 1.4×, is a clean ratio (½, ⅕, 10× …) within 4%, **and** BSE shows the same move |
+| Splits, bonuses, consolidations | The ratio NSE states, applied only if the price on the ex-date bears it out (within 15%) |
+| Demergers | The ex-date's opening price over the previous close |
+| A split NSE's file misses | Read from the price only if it is a clean ratio within 4% **and** BSE shows the same move |
 | Dividends | Not adjusted |
-| Refresh | `python3 fetch_price_volume.py` reads only the days not yet on file |
 
 ---
 
-## 4. Finding a cup with handle (before any rule is applied)
+## 4. The general market — `scripts/market.py`
 
-Detection is deliberately permissive. It finds anything shaped like a cup and a handle, so the rules can judge it and the report can say which rule it fails.
-
-| Part | How it is found | Number |
+| Measure | Exactly | Used by |
 |---|---|---|
-| **Left peak** | A day whose high is the highest within 15 sessions (three weeks) on either side | *Skill*: 15 sessions |
-| **Cup** | From the left peak, the lowest low that follows, until the right side comes back | — |
-| **Not a cup at all** | A decline smaller than 10% is ignored (the depth rule then requires 12%) | *Skill*: 10% |
-| **Right side back** | The high is back within 12% of the left peak **and** in the upper half of the base (above the midpoint of peak and cup low) | *Skill*: 12% |
-| **Cup too long** | A cup is not followed beyond 260 sessions (a year) | *Skill* |
-| **Handle** | From the right side's highest high, the pullback that follows. Each new high restarts the handle. | — |
-| **Pivot** | The high of the day the handle starts | Document: "the stock charges upwards from the handle" |
-| **Breakout** | The first day that **closes** above the pivot, after a handle of at least 5 sessions | — |
-| **Cup without a handle** | The right side runs 3% or more past the left peak before any week-long pullback. Listed, never qualifies | *Skill*: 3% |
-| **Base failed** | During the handle, the price falls below the cup's low | — |
-| **Handle stalled** | No breakout within 60 sessions (12 weeks) of the handle's start | *Skill*: 60 sessions |
-| **Duplicates** | When several left peaks lead to the same handle, the highest is the left peak | — |
-| **Which year** | Bases whose handle starts in the last 365 days, or that are still forming on the last day | Document: "the last year" |
+| **Phase** of an index on a day | **Uptrend** = the close above its 30-week (150-session) average, and that average higher than 5 weeks earlier. **Correction** = the close below the average, and the average lower than 5 weeks earlier. Anything else = **mixed**. (*Skill*: the document says "bull market" and "general market declining" in words.) | High tight flag ("during a bull market"); the chart's red shading |
+| **New low** | A close lower than every close of the 63 sessions (three months) before it | Base on top of base ("the general market averages keep making new lows") |
+| **Fall over a period** | The index's change from one day to another; the deepest fall from a high to a later low | Ascending base ("each pullback occurs due to the general market declining"); the cup, saucer and double bottom "2.5 times the market's decline" rule |
+| **Below its high** | How far the index stands under its 52-week high on a day | Base on top of base ("first to emerge to new highs") |
+| **Turnover vs normal** | The index's traded value over the last 10 sessions against the 50 before | The report's market table |
+| **Segment** of a company | By market-value rank: 1–100 Nifty 100, 101–250 Midcap 150, 251–500 Smallcap 250, beyond Microcap 250 | Each company page ("the market around it") |
+
+The market used in the rules is the **Nifty 500**, the broad market of which the NiftyTotalMarket's larger companies are part. The other indices are shown beside it in the report and the charts.
 
 ---
 
-## 5. The 20 rules
+## 5. The general rules — every pattern — `scripts/rules.py`
 
-**Core** = must pass for the pattern to qualify. **Strengthener** = reported, not required.
-A rule shown as **n/a** cannot be judged yet (for example the breakout volume of a handle still forming, or too little history); it does not count against the pattern.
-
-### 5.1 General rules for strong price patterns — `scripts/rules.py`
-
-Shared by every pattern the skill will ever have.
+"The base" is the pattern's consolidation: a cup, a saucer, a W, a flat base, a flag, a second base, or an ascending base. Its **start** is its left peak (for a flag, the flag's top; for an ascending base, its first high).
 
 | # | Document says | Exactly how it is measured | Passes when | Type |
 |---|---|---|---|---|
-| G1 | "Should have a clear and definite price uptrend prior to beginning of base pattern." | (a) Over the 252 sessions (a year) before the left peak, find the highest high. Is the left peak within 10% of it? A left peak further below is a **lower high** under an earlier top — a base in a downtrend. (b) The 30-week moving average of weekly closes on the peak day, against its value 10 weeks earlier. | (a) within 10% **and** (b) the average is rising. *n/a* with under 63 sessions of history. | **Core** · *Skill*: 10%, 30 weeks, 10 weeks |
-| G2 | "Look for at least 30% increase in prior uptrend." | The left peak's high divided by the lowest low of the 252 sessions before it (at least 63 sessions needed), minus 1 | **30% or more** | **Core** · Document: 30% · *Skill*: the one-year look-back |
-| G3 | "Constructive patterns have tight price areas — small price variation from high to low of a week." | Each week's range = (weekly high − weekly low) ÷ weekly close. The stock's *usual* range = the median of the 52 weeks before the left peak. A **tight week** has a range at most 60% of the usual. Counted over the last 6 weeks of the base (to the handle's end). | **2 or more** tight weeks | Strengthener · *Skill*: 60%, 2 of 6 weeks |
-| G4 | "Look for volume dry ups near the lows of a price pattern." | Take the weeks from the left peak to the handle's start whose low lies in the **lowest quarter** of the cup. The quietest of them, against the base's average weekly volume (left peak to handle start). | **75% or less** | Strengthener · *Skill*: lowest quarter, 75% |
-| G5 | "Big volume increases are valuable … accumulation with high volume and price advancing. Check weekly volume." | From the cup's low to the handle's end, week by week. An **accumulation week** closes up on volume ≥ 1.5× the average of the 10 weeks before it. A **distribution week** closes down on such volume. | **At least 1** accumulation week, and **more** accumulation than distribution weeks | Strengthener · *Skill*: 1.5×, 10 weeks |
+| G1 | "Should have a clear and definite price uptrend prior to beginning of base pattern." | (a) The base's start within 10% of the highest high of the 252 sessions before it. A start further below is a lower high under an earlier top: a base in a downtrend. (b) The 30-week average on that day higher than 10 weeks earlier. | both; *n/a* under 63 sessions of history | **Core** · *Skill*: 10%, 30/10 weeks |
+| G2 | "Look for atleast 30% increase in prior uptrend." | The start's high over the lowest low of the 252 sessions before it, minus 1 | **≥ 30%** | **Core** · Document: 30% |
+| G3 | "Constructive patterns have tight price areas — small price variation from high to low of a week." | A tight week has a range (high−low)/close at most 60% of the stock's median weekly range of the year before the base. Counted over the base's last 6 weeks. | **≥ 2** tight weeks | Strengthener · *Skill* |
+| G4 | "Look for volume dry ups near the lows of a price pattern." | The quietest week trading in the lowest quarter of the base, against the base's average weekly volume | **≤ 75%** | Strengthener · *Skill* |
+| G5 | "Big volume increases are valuable … accumulation … Check weekly volume." | Up weeks on volume ≥ 1.5× the 10-week average, against such down weeks, from the base's low to its end | ≥ 1, and more than the down weeks | Strengthener · *Skill* |
 
-### 5.2 The cup — `cup_with_handle.judge`
-
-| # | Document says | Exactly how it is measured | Passes when | Type |
-|---|---|---|---|---|
-| C1 | "The usual correction from the top to bottom varies from 12-15% range to upwards of 33%." / "Deep 50% cuts generally don't work." | Depth = 1 − (cup's lowest low ÷ left peak's high) | **12% ≤ depth < 50%** | **Core** · Document |
-| C2 | (the same sentence) | The same depth | **33% or less** (the usual range) | Strengthener · Document |
-| C3 | "The stock downturn that exceeds 2.5 times the average market decline are too wide and loose." / "The percentage of decline is a severity of general market decline." | The market's decline = the Nifty 500's deepest fall (peak close to later trough close) between the left peak's date and the cup low's date. Ratio = cup depth ÷ market decline. | **Ratio ≤ 2.5** (n/a without market data) | **Core** · Document: 2.5× |
-| C4 | "The bottom part of the U should be rounded rather than narrow V." | Count the cup's weekly closes (left-peak week to the week the right side comes back) that lie in the cup's **lower third** (below cup low + ⅓ × (peak − cup low)). | **At least 40%** of the cup's weeks **and** at least 3 weeks | **Core** · *Skill*: lower third, 40%, 3 weeks. A straight V spends about ⅓ of its time there; a U with a month-long bottom over half. |
-| C5 | "The base length or bottom can be 3-6 months." | Calendar days from the left peak to the breakout (or to the handle's last day if no breakout yet), ÷ 30.44 | **2.75 to 6.25 months** | **Core** · Document: 3–6 months · *Skill*: ± a quarter month |
-| — | "Best choice the stocks with base patterns that deteriorate the least." | Not a pass/fail rule: the **cup vs market** ratio (C3) is shown beside every pattern in the report, so the shallowest bases relative to the market stand out | — | Shown |
-
-### 5.3 The handle — `cup_with_handle.judge`
-
-| # | Document says | Exactly how it is measured | Passes when | Type |
-|---|---|---|---|---|
-| H1 | "Generally takes more than 1 or 2 weeks to form. Can take up to 6 weeks also." | Sessions from the handle's start (the pivot day) to the day before the breakout (or to today) | **5 to 30 sessions** (1 to 6 weeks) | **Core** · Document |
-| H2 | "Has a downward shakeout." | The handle's lowest low must come **after its first three days** and be at least 0.5% **below** the lowest low of those first three days, so the price shakes out downward. *n/a* if the handle is shorter than 4 sessions. | Both | **Core** · *Skill*: three days, 0.5% |
-| H3 | "Volumes may dry up near the lows of the handle." | For each day of the handle, the average volume of the 5 sessions ending that day (within the handle). The quietest of these, against the average daily volume of the 50 sessions before the handle. | **75% or less** | Strengthener · *Skill*: 5 sessions, 75% |
-| H4 | "Form in the upper half of the base structure." / "Handles that form in the bottom half … are weak." | The handle's lowest low against the base's midpoint = cup low + ½ × (left peak − cup low) | **Handle low ≥ midpoint** | **Core** · Document |
-| H5 | "Form above the 10 week moving average line." / "… below 10 week moving average are weak." | The 10-week moving average **as it stood on the day of the handle's low** = (the 9 completed weekly closes before + that day's close) ÷ 10 | **Handle low ≥ that average** (n/a with under 10 weeks of history) | **Core** · Document: 10 weeks |
-| H6 | "Upward wedging of handle is also error prone." | Straight-line (least-squares) slopes of the handle's daily lows and daily highs, from the day after the pivot | Fails if **both slopes rise**. *n/a* under 4 sessions. | **Core** · *Skill*: the slopes as the test of "wedging" |
-| H7 | "Price drop in an handle should be contained within 10-12% unless stock forms a very big cup." | 1 − (handle's lowest low ÷ pivot) | **≤ 12%**, or **≤ 15%** for a very big cup (depth ≥ 33% or base longer than 6 months) | **Core** · Document: 12% · *Skill*: 15% and the "very big cup" test |
-
-### 5.4 Pivot and breakout — `cup_with_handle.judge`
-
-| # | Document says | Exactly how it is measured | Passes when | Type |
-|---|---|---|---|---|
-| P1 | "Pivot points usually happen 5-10% below stocks previous peak." | 1 − (pivot ÷ left peak's high) | **5% to 10%** | Strengthener (the document says "usually") · Document |
-| P2 | "Volume should be at least 40-50% abve normal." / "Major breakouts volume up 200%, 500%, 1000%." | Breakout day's volume (NSE + BSE) against the average of the 50 sessions before it. +200% and more is labelled a **major breakout**. | **+40% or more**. *n/a* while the handle is still forming. | **Core** · Document: 40% · *Skill*: 50 sessions as "normal" |
-| P3 | "The stock charges upwards from the handle." | The breakout day closes above the pivot (by definition) **and** in the upper half of that day's high-to-low range | Upper half | Strengthener · *Skill*: the upper half of the day's range |
-
-### 5.5 The 13 core rules at a glance
-
-G1 clear uptrend · G2 30% prior rise · C1 depth 12–50% · C3 ≤ 2.5× the market · C4 rounded · C5 base 3–6 months · H1 handle 1–6 weeks · H2 shakeout · H4 upper half · H5 above the 10-week average · H6 no upward wedge · H7 handle drop ≤ 12% · P2 breakout volume +40%
+For a **base on top of a base**, G1 and G2 are measured into the *first* base. The uptrend before the whole structure is the one the rule asks for; the second base sits on a base, not on a rise.
 
 ---
 
-## 6. When a pattern qualifies
+## 6. The seven patterns
+
+**Breakout volume, every pattern.** The document gives a number only for the cup ("at least 40–50% above normal"). For the flat base it says "the breakout on high volumes", and for the high tight flag "volume suddenly rises at the buy point". The skill uses the cup's number for every pattern: breakout-day volume (NSE + BSE) at least **+40%** above the average of the 50 sessions before (**core**). It labels **+200%** and more a major breakout, and checks that the stock "charges upward" by closing in the upper half of the day's range (strengthener).
+
+### 6.1 Cup with handle — `patterns/cup_with_handle.py`
+
+**How it is found:**
+- **Left peak:** the highest high within 15 sessions either side.
+- **Cup:** the decline to the lowest low (10% or more), until the right side is back within 12% of the peak and in the upper half of the base.
+- **Handle:** the pullback from the right side's high; each new high restarts it.
+- **Pivot:** the handle's high.
+- **Breakout:** the first close above the pivot after a handle of 5+ sessions.
+
+A right side that runs 3% past the peak with no week-long pullback is a cup without a handle (listed, not judged). **A base longer than 6¼ months is not a cup**: it is left to the saucer.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| C1 | "correction … from 12–15% … to upwards of 33%" / "Deep 50% cuts generally don't work" | Left peak's high to the cup's lowest low | 12% ≤ depth < 50% | **Core** |
+| C2 | (same) | Depth | ≤ 33% | Strengthener |
+| C3 | "a downturn more than 2.5 times the average market decline … too wide and loose" | The Nifty 500's deepest fall between the left peak and the cup low | depth ≤ 2.5 × that | **Core** · Document |
+| C4 | "rounded rather than narrow V" | The cup's weekly closes in its lower third | ≥ 40% of its weeks, and ≥ 3 | **Core** · *Skill* |
+| C5 | "base length … 3–6 months" | Left peak to breakout (or today) | 2.75–6.25 months | **Core** |
+| H1 | "more than 1 or 2 weeks … up to 6 weeks" | Sessions from the pivot day | 5–30 | **Core** |
+| H2 | "Has a downward shakeout" | The handle's low after its first 3 days, ≥ 0.5% under their low | yes | **Core** · *Skill* |
+| H3 | "Volumes may dry up near the lows of the handle" | The quietest 5-session average in the handle, against the 50-day average before it | ≤ 75% | Strengthener · *Skill* |
+| H4 | "upper half of the base" | The handle low against the midpoint of peak and cup low | ≥ midpoint | **Core** |
+| H5 | "above the 10 week moving average" | The handle low against the 10-week average that day | ≥ it | **Core** |
+| H6 | "Upward wedging … error prone" | The handle's daily lows and highs both trending up (least squares) | not both rising | **Core** · *Skill* |
+| H7 | "contained within 10–12% unless … a very big cup" | Drop from the pivot to the handle low | ≤ 12% (≤ 15% for a cup ≥ 33% deep or over 6 months) | **Core** |
+| P1 | "Pivot points usually happen 5–10% below … previous peak" | The pivot against the left peak | 5–10% below | Strengthener |
+| P2/P3 | breakout volume; "charges upwards" | as above | +40% (core); upper half (strengthener) | |
+
+### 6.2 Saucer with handle — `patterns/saucer_with_handle.py`
+
+The document: *"Similar to cup and handle. Difference is that it stretches over a longer period of time, making the pattern shallower."*
+
+**How it is found:** the same left peak, decline, right side and handle as a cup, but a base **longer than a cup's six months** (more than 6¼ months). A base is either a cup or a saucer, never both.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| S1 | "stretches over a longer period of time" | Left peak to breakout (or today) | > 6¼ months (by detection), up to 15 months | **Core** · *Skill*: 15 months |
+| S2 | "making the pattern shallower" | Depth | 12% to **25%** | **Core** · *Skill*: 25% |
+| S3 | "similar to cup": rounded | Weekly closes in the lower third | ≥ 40% and ≥ 3 | **Core** |
+| S4 | "similar to cup": 2.5× the market | as C3 | ≤ 2.5× | **Core** |
+| H1–H7, P1–P3 | "similar to cup and handle" | The cup's handle and pivot rules | as 6.1 | as 6.1 |
+
+### 6.3 Double bottom — `patterns/double_bottom.py`
+
+**How it is found:**
+- From a left peak, a **first bottom**.
+- A rally (the **middle of the W**) into the upper half of the base and below the peak.
+- A **second bottom** at least 2 weeks later, between 6% under and 3% over the first.
+- Then the right side.
+- **Pivot:** a close above the middle of the W before any week-long pullback is the breakout, with the middle as pivot. If the right side first pulls back for a week near the middle, that is a **handle**, and its high is the pivot.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| W1 | "Looks like a W" | the shape above | (detection) | — |
+| W2 | "Second bottom … matches the first … or slightly undercuts it by 1–2 points" / "Where the second bottom doesn't match or undercut it might be a faulty pattern" | The second bottom against the first | from **4% under** to **1% over** | **Core** · *Skill*: points on a US stock read as up to 4% |
+| W3 | "depth … similar to cup formation" | Peak to the lower bottom | 12% ≤ depth < 50% | **Core** |
+| W4 | (cup's) 2.5× the market | as C3 | ≤ 2.5× | **Core** |
+| W5 | "horizontal length similar to cup formation" | Peak to breakout (or today) | 2.75–6.25 months | **Core** |
+| W6 | "The middle of the W should stop somewhere a little below the pattern's peak price" | The middle's high against the peak | 0–15% below | **Core** · *Skill*: 15% |
+| W7 | "The pivot should be equal in price to the middle of the W" / "If … a handle then the peak price of the handle determines the pivot" | Which price is the pivot | stated (shown, not scored) | Strengthener |
+| H1–H7 | "The same rules apply to the handle as in the cup with a handle" | The cup's handle rules, **only when a handle formed** | as 6.1 | **Core** |
+| P2/P3 | breakout volume | as above | +40% | **Core** |
+
+### 6.4 Flat base — `patterns/flat_base.py`
+
+**How it is found:** from a high (the highest within two weeks either side), the price moves sideways with no close above the base's high and no fall of more than 20% under it. The first close above the base's high, after at least 3 weeks, is the breakout. The base's high is the pivot.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| F1 | "Moves straight sideways … for at least 5 or 6 weeks" | Sessions from the base's start to the breakout (or today) | ≥ **25** (5 weeks) | **Core** · Document |
+| F2 | "It does not correct more than 10% or 15%" | The base's high to its low | ≤ **15%** | **Core** · Document |
+| F3 | (the tighter of the two) | same | ≤ 10% | Strengthener |
+| F4 | "straight sideways in a tight price range" | The closes' least-squares line across the base, as a share of price | moves ≤ 10% | **Core** · *Skill* |
+| F5 | "Usually a second stage base … after the stock has advanced 20% or more off a cup with handle, saucer with handle or double bottom" | A cup, saucer or double bottom of the stock broke out in the 6 months before; the stock rose ≥ 20% from that pivot to the flat base's start | both | Strengthener ("usually") · *Skill*: 6 months |
+| P2 | "Pivot point is the breakout on high volumes" | Breakout volume | ≥ +40% | **Core** |
+
+### 6.5 High tight flag — `patterns/high_tight_flag.py`
+
+**How it is found:**
+- **Flag top:** a high that is the highest within two weeks either side.
+- **Pole start:** the lowest low 2 to 9 weeks before the top; the pole must have risen 90% or more.
+- **Flag:** runs from the top without falling more than 30% under it.
+- **Breakout:** the first close above the flag's high, after at least 5 sessions.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| T1 | "moving 100%–120% in a very short period … the pole" | Pole start's low to the flag top's high | ≥ **100%** | **Core** · Document |
+| T2 | "(4–8 weeks)" | Sessions from pole start to top ÷ 5 | 4–8 weeks (± ½) | **Core** · Document |
+| T3 | "corrects sideways no more than 10%–25% … the flag" | The flag's top to its low | ≤ **25%** | **Core** · Document |
+| T4 | "usually in 3, 4, 5 weeks" | The flag's length | 3–5 weeks (± ½) | Strengthener ("usually") |
+| T5 | "Volume subsides at the flag" | The flag's average daily volume against the pole's | ≤ 75% | **Core** · *Skill*: 75% |
+| T6 | "Tight closes at the flag" | The flag's weekly closes | within 10% of one another | Strengthener · *Skill* |
+| T7 | "Occurs in few stocks during a bull market" | The Nifty 500's phase on the day the pole topped | uptrend | Strengthener |
+| T8 | "Volume suddenly rises at the buy point" | Breakout volume | ≥ +40% | **Core** |
+
+### 6.6 Base on top of base — `patterns/base_on_base.py`
+
+**How it is found:**
+- From **every breakout of another base** of the stock (a cup, saucer, double bottom or flat base), the advance runs while each new closing high comes within two weeks of the last.
+- When two weeks pass under the top, that is the **second base**.
+- The first close above its high is its breakout.
+- The top never moves once a base has formed under it, so the pattern reads the same on every day.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| B1 | "Powerful stock breaks out of its base …" | The earlier base and its breakout | stated | Strengthener |
+| B2 | "… advances but is unable to increase normal 20–30%" | The top against the first base's pivot | rose **< 20%** | **Core** · Document |
+| B3 | "builds a second … consolidation area just on top of its previous base" | The second base's low against the first base's pivot | at most **10%** under it | **Core** · *Skill*: 10% |
+| B4 | "a second back and forth price consolidation" | The second base's length | ≥ **20** sessions (4 weeks) | **Core** · *Skill* |
+| B5 | "The general market averages keep making new lows" | New three-month lows of the Nifty 500 during the second base | ≥ **2** | **Core** · *Skill*: 2 lows, 3 months |
+| B6 | "When bearish phase … is over this stock is first to emerge to new highs" | At the breakout: the stock closes at a 52-week high while the Nifty 500 is still ≥ 5% under its own | both | Strengthener · *Skill*: 5% |
+| P2 | breakout | Breakout volume | ≥ +40% | **Core** |
+
+### 6.7 Ascending base — `patterns/ascending_base.py`
+
+**How it is found:**
+- **Swings:** a move of 8% or more either way makes a swing high or low.
+- **Three pullbacks in a row,** each of 8%–25%, with rising lows and each high near or above the last.
+- **The low of a pullback still under way** counts as provisional, so the base reads the same the day before its breakout.
+- **Pivot:** the highest of the three highs.
+- **Breakout:** the first close above it.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| A1 | "Three 10%–20% pullbacks" | Each pullback, high to low | each **10–20%** | **Core** · Document |
+| A2 | "each low in price during the sell off being higher than the preceding one" | The three lows | strictly rising | **Core** · Document |
+| A3 | "Each pull back occurs due to the general market declining at the time" | The Nifty 500's change over each pullback | each down ≥ **2%** | **Core** · *Skill*: 2% |
+| A4 | "Occurs midway along a move up after stock has run up off an earlier base" | Another base's breakout in the 6 months before (G2 covers the run-up) | yes | Strengthener |
+| A5 | "Boeing … 13 week … Redman … 11 week" | First high to breakout | 9–18 weeks | Strengthener · *Skill* |
+| A6 | "Buy point … as soon as the stock makes new high after the third … pullback" | Breakout volume on that day | ≥ +40% | **Core** |
+
+---
+
+## 7. Qualifying, and one base that meets two patterns
 
 ```
-qualifies  =  stage is "breakout" or "handle forming"
-              AND no core rule FAILS
-              (a core rule that is n/a — not yet judgeable — does not count against it)
+qualifies  =  stage is "breakout" or "forming"
+              AND no core rule FAILS   (a core rule that cannot be judged yet — n/a — does not count against it)
 ```
 
-So a **handle still forming** can qualify "so far": its breakout volume (P2) is n/a until the breakout happens. Its pivot is the price to watch, and the breakout must then come on volume at least 40% above normal.
+A pattern still **forming** can qualify "so far". Its breakout volume is n/a until the breakout, and its pivot is the price to watch.
+
+**One consolidation can meet two patterns' rules.** The commonest case is a second base on top of a base that is also flat. It is then listed **once**, as the more specific pattern, in the order base on top of base → high tight flag → ascending base → flat base. Its status adds "the same base also meets the … rules". A cup and a saucer cannot overlap: the base's length decides which it is.
 
 ---
 
-## 7. Stages and what the status line says
+## 8. Stages
 
-| Stage | Meaning | Judged on |
-|---|---|---|
-| **Breakout** | A close above the pivot after a handle of 5+ sessions. Status gives the date, the breakout volume vs normal, and the last close vs the pivot. Adds "since fallen below the handle's low" when it has. | All 20 rules |
-| **Handle forming** | No breakout yet; the handle is 5+ sessions old and still intact today. Status gives the sessions so far and how far the pivot is above the last close. | All rules (P2 n/a) |
-| **Right side at the high — handle not yet formed** | Back near the peak, but less than 5 sessions of pullback so far | Never qualifies |
-| **Cup forming — right side not yet recovered** | Still down from the left peak; only the latest one is kept | General and cup rules only |
-| **Cup without a handle** | Ran 3%+ past the left peak with no week-long pullback | General and cup rules only |
-| **Base failed** | The handle broke below the cup's low | All rules (it fails) |
-| **Handle stalled** | No breakout within 12 weeks | All rules |
+| Stage | Meaning |
+|---|---|
+| **Breakout** | A close above the pivot. The status gives the date, the breakout volume vs normal, and the last close vs the pivot. |
+| **Forming** | No breakout yet, and the pattern is intact on the last day. The status gives how long it has been forming and how far the pivot is above the last close. |
+| Failed / stalled / no handle / too early | Found, but not a pattern that can qualify. These are counted in the pattern totals but not shown as findings. |
 
 ---
 
-## 8. Which pattern leads a company's page and chart
+## 9. Which pattern leads a company's page and chart
 
-A company can have several bases in a year. The page and the chart lead with, in this order:
-1. a qualifying pattern whose handle is forming now;
-2. a qualifying breakout (the most recent first);
-3. any handle forming now;
-4. any other breakout;
-5. a right side or cup still forming;
-6. anything else.
+1. A qualifying pattern still forming.
+2. A qualifying breakout (most recent first).
+3. Any pattern forming now.
+4. Any other breakout.
 
-Within each group the most recent comes first. The others are listed under "Other bases found in the year". A company with no base gets the **general rules as they stand today**: the rise into its latest 52-week high, its last weeks' tightness, and its accumulation over the last quarter.
+The others are listed under "Other patterns found in the year". A company with no pattern gets the general rules as they stand today.
 
 ---
 
-## 9. What each output contains
+## 10. The outputs and the chart
 
 | Output | Contents |
 |---|---|
-| `CHART_PATTERN_REPORT.md` | **1** qualifying breakouts of the last 21 sessions (pivot, breakout volume, last close vs pivot, depth, cup vs market, base length, handle length) · **2** qualifying handles forming now (pivot and distance to it, handle so far, handle drop, volume drying up, tight weeks) · **3** earlier qualifying breakouts of the year and what followed (best, worst and latest close vs the pivot) · **4** near misses: fail exactly one core rule, which is named with its measurement · **5** how many cups fail each core rule · **6** how each rule is read · **7** every company with its status |
-| `companies/<SYMBOL>.md` | The chart; where the stock stands (last close, 52-week high and low, 10- and 30-week averages, average volume); the pattern's key levels (left peak, cup low, pivot, handle low, breakout, last close); **all 20 rules** with the document's words, the exact measurement and pass / fail / n/a; the other bases of the year |
-| `charts/<SYMBOL>.png` | Weekly bars (range, open tick, close tick); the 10-week and 30-week averages; the cup shaded blue and the handle orange; left peak, cup low, pivot line and breakout marked; weekly NSE + BSE volume with its 10-week average, the breakout week outlined |
-| `_patterns.csv` | One row per base found, with every rule's result — for filtering in a spreadsheet |
+| `CHART_PATTERN_REPORT.md` | **The general market**: each index's year, its fall, its phase, its new lows, its turnover · **the patterns at a glance**: found, qualifying, breakouts, forming, near misses per pattern · **1** qualifying breakouts of the last month · **2** qualifying patterns forming now (pivot and distance) · **3** earlier qualifying breakouts and what followed · **4** near misses by pattern (one core rule failed, named, with its measurement) · **5** why each pattern fails, rule by rule · **6** how each rule is read · **7** every company |
+| `companies/<SYMBOL>.md` | The chart; the market around the stock (its segment index); where it stands; the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
+| `charts/<SYMBOL>.png` | Three panels. **Price:** weekly bars, 10- and 30-week averages, the base shaded blue, the handle / flag / second base orange, a pole violet, key points marked, pivot line, breakout. **Volume:** weekly NSE + BSE with its 10-week average, the breakout week outlined. **Market:** Nifty 50, Midcap 150 and Smallcap 250 rebased to 100, and the stock's strength against the Nifty 500 (dashed). The weeks in which the Nifty 500 was in a correction are shaded red in every panel. |
+| `_patterns.csv` | Every pattern found, every rule's result |
 
 ---
 
-## 10. A worked example — Varroc Engineering (qualifies)
+## 11. A worked example — Pearl Global Industries, base on top of a base (qualifies)
 
 | Step | Value |
 |---|---|
-| Left peak | ₹630.00 on 4 Feb 2026 |
-| Cup low | ₹462.00 on 30 Mar 2026 → depth **26.7%** |
-| Market over those weeks | Nifty 500 fell 13.7% → cup is **1.9×** the market |
-| Pivot (handle start) | ₹606.55 on 5 Jun 2026, 3.7% below the left peak |
-| Handle low | ₹560.00 on 11 Jun 2026 → handle drop **7.7%**, 7 sessions long |
-| Breakout | Closed ₹623.00 on 16 Jun 2026 on volume **+315%** vs the 50-day average (a major breakout) |
-| Now | ₹815.00, +34.4% from the pivot |
+| First base | A double bottom broke out on 23 Sep 2026 over ₹1,247.50 |
+| Advance | Topped at ₹1,355.00 on 25 Sep 2026: **+8.6%**, short of the normal 20–30% |
+| Second base | Low ₹1,163.20 on 28 Oct 2026: **6.8%** under the first pivot; **36 sessions** long |
+| The market meanwhile | The Nifty 500 made **6** new three-month lows during the second base (the last on 23 Oct 2026) |
+| Breakout | 18 Nov 2026 over the pivot ₹1,413.30 on volume **+255%** vs normal (a major breakout); closed at a 52-week high |
+| Now | ₹1,545.00, +9.3% from the pivot |
 
-| Rule | Measured | Result |
-|---|---|---|
-| G1 clear uptrend | left peak 9.3% under the year's high (within 10%); 30-week average rising | pass (core) |
-| G2 30% prior rise | +68.4% from ₹374.10 | pass (core) |
-| G3 tightness | 1 tight week of the last 6 (needs 2) | fail (strengthener) |
-| G4 dry-up at the low | quietest week near the low at 42% of the base's average | pass |
-| G5 accumulation | 2 heavy up weeks, 0 heavy down weeks | pass |
-| C1 depth | 26.7% | pass (core) |
-| C2 usual depth | ≤ 33% | pass |
-| C3 vs market | 1.9× (limit 2.5×) | pass (core) |
-| C4 rounded | 6 of 14 weekly closes (43%) in the lower third | pass (core) |
-| C5 base length | 4.3 months | pass (core) |
-| H1 handle length | 7 sessions | pass (core) |
-| H2 shakeout | handle low 1.2% under its first days' low, made later | pass (core) |
-| H3 handle dry-up | quietest 5 sessions at 27% of normal | pass |
-| H4 upper half | ₹560 ≥ midpoint ₹546 | pass (core) |
-| H5 above 10-week average | ₹560 ≥ ₹550.45 | pass (core) |
-| H6 no upward wedge | lows rising, highs falling | pass (core) |
-| H7 handle drop | 7.7% (limit 12%) | pass (core) |
-| P1 pivot 5–10% below peak | 3.7% (closer than usual) | fail (strengthener) |
-| P2 breakout volume | +315% | pass (core) |
-| P3 charges up | closed in the upper half of the day's range | pass |
+| Rule | Result |
+|---|---|
+| G1 clear uptrend into the first base · G2 +115.6% into it | pass · pass (core) |
+| G3 tight weeks (0 of 6) | fail (strengthener) |
+| G4 dry-up at the low (40% of normal) · G5 accumulation (1 heavy up week, 0 down) | pass · pass |
+| B2 advance < 20% · B3 on top (≤ 10% under) · B4 ≥ 4 weeks · B5 market new lows ≥ 2 | pass · pass · pass · pass (core) |
+| B6 first to emerge (the Nifty 500 was only 1.9% under its high, not 5%) | fail (strengthener) |
+| Breakout volume +255% · charges up (upper half of the day) | pass (core) · pass |
 
-All 13 core rules pass, so the pattern **qualifies**. Two strengtheners do not: tightness and the pivot's place.
+All core rules pass, so the pattern **qualifies**.
 
 ---
 
-## 11. How the skill is checked
+## 12. How the skill is checked
 
-**Tests** (`scripts/test_skill.py`, 21, offline):
-- **A textbook cup with handle qualifies**, and one variant breaks each rule in turn: a narrow V, a 50% cut, a cup too deep for the market, a handle in the lower half, an upward-wedging handle, a weak-volume breakout, too deep a handle, a right side running through the peak, no prior uptrend, a base under an earlier top, and too little history.
-- **No lookahead:** a breakout's cup is found the day before, with the same pivot.
-- **The data:** weekly bars and averages, the split adjustment, the market's fall.
-- **The collector's corporate actions:** a superseded ex-date, an action during a suspension, and a split NSE missed (accepted only with BSE agreeing).
+**Tests** (`scripts/test_skill.py`, 33, offline). For each pattern, a synthetic price path built to the document's description qualifies, and a variant that breaks its defining rule fails:
 
-**Evaluation** (`scripts/evaluate.py` → `CHART_PATTERN_EVAL.md`), from the last run:
+| Pattern | Path that qualifies | Variant that fails |
+|---|---|---|
+| Cup with handle | the textbook cup with handle | narrow V; 50% cut; too deep for the market; handle in the lower half; upward wedge; weak volume; deep handle; no handle; no uptrend; base under an earlier top; too little history |
+| Saucer with handle | a long shallow base, read as a saucer and not also as a cup | a deep one |
+| Double bottom | a matching W, pivot at the middle | a second bottom far above the first |
+| Flat base | six weeks sideways within 15% | too deep; too short |
+| High tight flag | doubling in six weeks, then a quiet shallow flag | a loud flag; a pole under 100% |
+| Ascending base | three higher-low pullbacks in a falling market | the same in a rising market |
+| Base on top of base | a second base while the market makes new lows | without the new lows |
+
+The tests also cover:
+- the market's phase, new lows and segments;
+- no lookahead;
+- the data: weekly bars, the split adjustment, corporate actions.
+
+**Evaluation** (`scripts/evaluate.py` → `CHART_PATTERN_EVAL.md`), last run:
 
 | Check | Result |
 |---|---|
-| E1 every company has every trading day | 752 companies, 600 trading days; one suspension and one stock trading once a week, reviewed |
-| E2 NSE vs BSE closes the same day | 99.72% within 1% |
-| E3 every corporate action borne out by the price | 115 of 115; no unexplained large overnight move |
+| E1 every trading day for every company | 752 companies, 600 days; one weekly-auction stock, reviewed |
+| E2 NSE vs BSE closes | 99.72% within 1% |
+| E3 corporate actions borne out by the price | 115 of 115; no unexplained large move |
 | E4 adjusted prices vs an independent source (Yahoo) | 752 of 752 within 1% |
-| E5 no lookahead: every breakout found the day before | 719 of 719 |
-| E6 what breakouts did afterwards | descriptive; qualifying vs failing one rule vs failing more |
+| E5 no lookahead, every pattern | 3,640 of 3,640 breakouts found forming the day before with the same start and pivot |
+| E6 what breakouts did afterwards, by pattern | descriptive |
 
 ---
 
-## 12. The skill's own numbers — the ones to tune
-
-Every number the document does not give, in one list (`config.py`):
+## 13. The skill's own numbers — to tune in `config.py`
 
 | Setting | Value | Rule |
 |---|---|---|
-| `PEAK_NEAR_HIGH` | 10% | G1 — left peak within this of the year's high |
-| `PRIOR_MA_WEEKS`, `PRIOR_MA_RISE_WEEKS` | 30, 10 | G1 — the rising 30-week average |
-| `PRIOR_LOOKBACK`, `PRIOR_LOOKBACK_MIN` | 252, 63 sessions | G1, G2 — look-back for the uptrend |
-| `TIGHT_REL`, `TIGHT_MIN_WEEKS`, `TIGHT_LAST_WEEKS` | 60%, 2, 6 | G3 — tight weeks |
-| `DRYUP_RATIO` | 75% | G4, H3 — volume dry-up |
-| `ACCUM_VOL` | 1.5× | G5 — a big-volume week |
-| `ROUND_LOWER_PART`, `ROUND_MIN_SHARE`, `ROUND_MIN_WEEKS` | ⅓, 40%, 3 | C4 — rounded bottom |
-| `BASE_MONTHS_TOLERANCE` | ¼ month | C5 |
+| `PEAK_NEAR_HIGH`, `PRIOR_MA_WEEKS`, `PRIOR_MA_RISE_WEEKS` | 10%, 30, 10 | G1 |
+| `PRIOR_LOOKBACK`, `PRIOR_LOOKBACK_MIN` | 252, 63 sessions | G1, G2 |
+| `TIGHT_REL`, `TIGHT_MIN_WEEKS`, `TIGHT_LAST_WEEKS` | 60%, 2, 6 | G3 |
+| `DRYUP_RATIO` | 75% | G4, H3, T5 |
+| `ACCUM_VOL` | 1.5× | G5 |
+| `ROUND_LOWER_PART`, `ROUND_MIN_SHARE`, `ROUND_MIN_WEEKS` | ⅓, 40%, 3 | C4, S3 |
+| `BASE_MONTHS_TOLERANCE` | ¼ month | C5, W5 |
 | `SHAKEOUT_UNDERCUT` | 0.5% | H2 |
-| `HANDLE_MAX_DROP_BIG`, `BIG_CUP_DEPTH` | 15%, 33% | H7 — the "very big cup" exception |
-| `NORMAL_VOL_SESSIONS` | 50 | P2, H3 — "normal" volume |
-| `LIP_WINDOW` | 15 sessions | detection — a left peak |
-| `DETECT_MIN_DEPTH` | 10% | detection — smallest decline looked at |
-| `RIGHT_SIDE_NEAR` | 12% | detection — right side back near the peak |
-| `RIGHT_SIDE_OVER` | 3% | detection — a cup without a handle |
-| `HANDLE_TRACK_MAX`, `MAX_CUP_SESSIONS` | 60, 260 sessions | detection — how long a handle / cup is followed |
-| `RECENT_BREAKOUT_SESSIONS` | 21 | report — "breakouts in the last month" |
+| `HANDLE_MAX_DROP_BIG`, `BIG_CUP_DEPTH` | 15%, 33% | H7 |
+| `NORMAL_VOL_SESSIONS` | 50 | breakout volume, H3 |
+| `SAUCER_MAX_DEPTH`, `SAUCER_MAX_MONTHS` | 25%, 15 months | S1, S2 |
+| `W_UNDERCUT_MAX`, `W_MATCH_ABOVE` | 4%, 1% | W2 |
+| `W_MIDDLE_BELOW_PEAK` | 15% | W6 |
+| `W_MIN_LEG_SESSIONS`, `W_RIGHT_NEAR_MIDDLE` | 10 sessions, 5% | W detection |
+| `FLAT_PRIOR_SESSIONS` | 130 sessions | F5 |
+| `HTF_TIGHT_CLOSES` | 10% | T6 |
+| `BOB_ON_TOP`, `BOB_MIN_SESSIONS`, `BOB_MARKET_LOWS`, `BOB_LEADER_GAP` | 10%, 20 sessions, 2 lows, 5% | B3–B6 |
+| `ASC_ZIGZAG`, `ASC_MARKET_DOWN`, `ASC_WEEKS` | 8%, 2%, 9–18 weeks | A1 detection, A3, A5 |
+| market phase (`market.py`) | 150-session average, 25-session slope; new low = lowest close of 63 sessions | market rules |
+| detection (`config.py`) | left peak ±15 sessions; 10% smallest cup; right side within 12%; 3% past the peak = no handle; cups up to 260 sessions; handles up to 60 | finding the shapes |
 
 ---
 
-## 13. Limits
+## 14. Limits
 
-- **History:** data starts on 8 July 2024, so a left peak early in that history has less than a year before it. G1 and G2 then use what there is (three months at least), or show n/a.
-- **Prices:** NSE prices are used; BSE contributes volume, and serves as a check.
-- **Dividends:** prices are not adjusted for dividends, so a large special dividend shows as a small gap.
-- **The market rule (C3) is strict in calm markets:** when the Nifty 500 barely fell during a cup, even a modest cup fails it. This follows the document as written.
-- **Qualitative rules:** where the document is qualitative, the numbers in section 12 are this skill's reading. They are stated wherever they are used and are meant to be tuned.
-- **Patterns:** only the cup with handle so far. A new pattern is added as a module beside `patterns/cup_with_handle.py` and is judged with the same general rules (G1–G5).
+- **History:** data starts on 8 July 2024. A base early in that history has less than a year before it for G1 and G2, which then use what there is (three months at least) or show n/a.
+- **The market's own words:** "bull market", "general market declining", "keep making new lows" and "first to emerge" are the skill's readings, stated in section 4. They follow the Nifty 500; the other indices are shown, not scored.
+- **The 2.5× market rule** (cup, saucer, double bottom) is strict in calm markets, as the document writes it.
+- **Breakout volume:** +40% is the document's cup number, applied to every pattern.
+- **Overlaps:** detection is permissive, so a stock can show several patterns in a year, and the same price action can meet two patterns' rules (section 7). The report counts each pattern separately.
+- **Dividends** are not adjusted.
+- **What followed (E6)** covers one year of one market. It describes; it does not prove.

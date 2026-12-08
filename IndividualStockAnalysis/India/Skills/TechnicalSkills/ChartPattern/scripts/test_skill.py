@@ -141,7 +141,7 @@ def test_a_handle_that_drops_more_than_12_percent_fails():
 
 def test_a_handle_still_forming_qualifies_so_far_and_the_pivot_is_the_price_to_watch():
     b = path(UPTREND + CUP + HANDLE, vol=GOOD_VOL[:6])
-    p = one(b, market(b.dates, 0.10), "handle_forming")
+    p = one(b, market(b.dates, 0.10), "forming")
     assert check(p, "breakout_volume").passed is None and p.qualifies()
     assert p.status.startswith("Handle forming") and "pivot ₹" in p.status
 
@@ -149,7 +149,7 @@ def test_a_handle_still_forming_qualifies_so_far_and_the_pivot_is_the_price_to_w
 def test_a_right_side_that_runs_through_the_peak_is_a_cup_without_a_handle():
     b = path(UPTREND + CUP[:2] + [(30, 160.0)])
     ps = CWH.detect(b, market(b.dates, 0.10), b.dates[0])
-    assert any(p.stage == "cup_without_handle" for p in ps) and not any(p.qualifies() for p in ps)
+    assert any(p.stage == "no_handle" for p in ps) and not any(p.qualifies() for p in ps)
 
 
 def test_no_prior_uptrend_means_no_pattern_worth_buying():
@@ -164,7 +164,7 @@ def test_nothing_after_the_day_examined_is_used():
     b = path(GOOD, vol=GOOD_VOL)
     full = one(b, market(b.dates, 0.10), "breakout")
     cut = b.upto(full.breakout - 1)
-    before = one(cut, market(cut.dates, 0.10), "handle_forming")
+    before = one(cut, market(cut.dates, 0.10), "forming")
     assert before.pivot == full.pivot and before.lip == full.lip and before.low == full.low
 
 
@@ -246,3 +246,163 @@ def test_a_split_missing_from_nses_file_is_read_from_the_price_only_when_bse_agr
     rows = _rows([("2025-01-09", 200, 200, 200), ("2025-01-10", 101, 100, 150)])
     out, ev = FP.with_factors(rows, [])
     assert out[1]["adj_factor"] == "1" and ev == []
+
+
+# ================================================================ the other six patterns
+
+import market as MK                                  # noqa: E402
+from patterns import PATTERNS                        # noqa: E402
+from patterns import ascending_base as ASC           # noqa: E402
+from patterns import double_bottom as DB             # noqa: E402
+from patterns import flat_base as FB                 # noqa: E402
+from patterns import high_tight_flag as HTF          # noqa: E402
+
+
+def mk_market(dates: list[str], drops: list[tuple[int, int, float]]) -> MK.Market:
+    """A Nifty 500 that falls by `fall` between sessions a and b for each (a, b, fall), and stays there."""
+    x = np.ones(len(dates))
+    for a, b, fall in drops:
+        seg = np.linspace(1, 1 - fall, b - a)
+        x[a:b] *= seg
+        x[b:] *= 1 - fall
+    return MK.Market([{"date": d, "index": "Nifty 500", "close": str(10000 * v)} for d, v in zip(dates, x)])
+
+
+def all_found(b, mkt) -> list:
+    ctx = []
+    for mod in PATTERNS.values():
+        ctx += mod.detect(b, mkt, b.dates[0], list(ctx))
+    return ctx
+
+
+def of(ps, key, stage="breakout"):
+    xs = [p for p in ps if p.key == key and p.stage == stage]
+    assert xs, f"no {key} at stage {stage}: {[(p.key, p.stage) for p in ps]}"
+    return xs[-1]
+
+
+# ---- saucer with handle: its own pattern, not a long cup
+
+def test_a_long_shallow_base_is_a_saucer_not_a_cup():
+    b = path(UPTREND + [(60, 125.0), (50, 126.0), (60, 141.0)] + HANDLE + BREAKOUT, vol=GOOD_VOL)
+    m = market(b.dates, 0.08, a=260, b=320)
+    ps = all_found(b, m)
+    s = of(ps, "saucer_with_handle")
+    assert s.name == "Saucer with handle" and check(s, "saucer_length").value > 6.25 and check(s, "saucer_shallow").passed
+    assert not any(p.key == "cup_with_handle" and p.hs == s.hs for p in ps)          # not reported as a cup as well
+    deep = path(UPTREND + [(60, 100.0), (50, 101.0), (60, 141.0)] + HANDLE + BREAKOUT, vol=GOOD_VOL)
+    d = of(all_found(deep, market(deep.dates, 0.20, a=260, b=320)), "saucer_with_handle")
+    assert check(d, "saucer_shallow").passed is False and not d.qualifies()
+
+
+# ---- double bottom
+
+W = UPTREND + [(25, 120.0), (20, 140.0), (20, 119.5), (20, 139.0), (1, 145.0), (10, 150.0)]
+W_VOL = [(0, 1.0)] * 5 + [(0, 2.2), (0, 1.0)]
+
+
+def test_a_w_whose_second_bottom_matches_the_first_qualifies_with_the_middle_as_pivot():
+    b = path(W, vol=W_VOL)
+    p = of(all_found(b, market(b.dates, 0.10, a=260, b=285)), "double_bottom")
+    assert p.qualifies(), [(c.key, c.measured) for c in p.failed_core()]
+    assert check(p, "second_bottom").passed and check(p, "middle").passed
+    assert abs(p.pivot - b.h[p.extra["middle"]]) < 1e-9 and not p.extra["handle"]
+
+
+def test_a_second_bottom_well_above_the_first_is_a_faulty_w():
+    b = path(UPTREND + [(25, 120.0), (20, 140.0), (20, 125.0), (20, 139.0), (1, 145.0), (10, 150.0)], vol=W_VOL)
+    ps = [p for p in all_found(b, market(b.dates, 0.10, a=260, b=285)) if p.key == "double_bottom"]
+    assert all(check(p, "second_bottom").passed is False for p in ps)
+
+
+# ---- flat base
+
+FLAT = [(260, 150.0), (10, 141.0), (10, 147.0), (10, 143.0), (1, 153.0), (5, 156.0)]
+FLAT_VOL = [(0, 1.0)] * 4 + [(0, 2.2), (0, 1.0)]
+
+
+def test_a_sideways_base_within_15_percent_for_six_weeks_is_a_flat_base():
+    b = path(FLAT, vol=FLAT_VOL)
+    p = of(all_found(b, mk_market(b.dates, [])), "flat_base")
+    assert p.qualifies(), [(c.key, c.measured) for c in p.failed_core()]
+    assert check(p, "flat_length").value >= 25 and check(p, "flat_depth").value <= 0.15
+
+
+def test_a_base_deeper_than_15_percent_or_shorter_than_five_weeks_is_not_flat():
+    deep = path([(260, 150.0), (10, 126.0), (10, 147.0), (10, 143.0), (1, 153.0), (5, 156.0)], vol=FLAT_VOL)
+    assert all(check(p, "flat_depth").passed is False for p in all_found(deep, mk_market(deep.dates, [])) if p.key == "flat_base" and p.stage == "breakout")
+    short = path([(260, 150.0), (6, 142.0), (10, 146.0), (1, 153.0), (5, 156.0)], vol=[(0, 1.0)] * 3 + [(0, 2.2), (0, 1.0)])
+    fl = [p for p in all_found(short, mk_market(short.dates, [])) if p.key == "flat_base" and p.stage == "breakout"]
+    assert fl and all(check(p, "flat_length").passed is False for p in fl)
+
+
+# ---- high tight flag
+
+HTF_PATH = [(200, 52.0), (30, 110.0), (8, 95.0), (12, 104.0), (1, 113.0), (5, 118.0)]
+HTF_VOL = [(0, 1.0), (0, 1.5), (0, 0.5), (0, 0.5), (0, 3.0), (0, 1.0)]
+
+
+def test_a_doubling_in_six_weeks_then_a_shallow_quiet_flag_is_a_high_tight_flag():
+    b = path(HTF_PATH, start=50.0, vol=HTF_VOL)
+    p = of(all_found(b, mk_market(b.dates, [])), "high_tight_flag")
+    assert p.qualifies(), [(c.key, c.measured) for c in p.failed_core()]
+    assert check(p, "pole_gain").value >= 1.0 and 4 <= check(p, "pole_weeks").value <= 8 and check(p, "flag_volume").passed
+
+
+def test_a_flag_on_heavy_volume_or_a_pole_under_100_percent_fails():
+    loud = path(HTF_PATH, start=50.0, vol=[(0, 1.0), (0, 1.5), (0, 1.6), (0, 1.6), (0, 3.0), (0, 1.0)])
+    assert check(of(all_found(loud, mk_market(loud.dates, [])), "high_tight_flag"), "flag_volume").passed is False
+    weak = path([(200, 52.0), (30, 95.0), (8, 84.0), (12, 90.0), (1, 98.0), (5, 101.0)], start=50.0, vol=HTF_VOL)
+    assert not [p for p in all_found(weak, mk_market(weak.dates, [])) if p.key == "high_tight_flag" and p.qualifies()]
+
+
+# ---- ascending base
+
+ASC_PATH = [(200, 150.0), (10, 132.0), (10, 155.0), (10, 137.0), (10, 160.0), (10, 142.0), (10, 158.0), (1, 166.0), (5, 170.0)]
+ASC_VOL = [(0, 1.0)] * 7 + [(0, 2.2), (0, 1.0)]
+
+
+def test_three_pullbacks_with_higher_lows_in_a_falling_market_are_an_ascending_base():
+    b = path(ASC_PATH, start=100.0, vol=ASC_VOL)
+    m = mk_market(b.dates, [(200, 210, 0.05), (220, 230, 0.05), (240, 250, 0.05)])
+    p = of(all_found(b, m), "ascending_base")
+    assert p.qualifies(), [(c.key, c.measured) for c in p.failed_core()]
+    assert check(p, "three_pullbacks").passed and check(p, "higher_lows").passed and check(p, "market_pullbacks").passed
+
+
+def test_pullbacks_while_the_market_rises_are_not_the_ascending_base_of_the_document():
+    b = path(ASC_PATH, start=100.0, vol=ASC_VOL)
+    p = of(all_found(b, mk_market(b.dates, [])), "ascending_base")
+    assert check(p, "market_pullbacks").passed is False and not p.qualifies()
+    assert ASC.swings(b)[:2] and all(k in ("H", "L") for _, k in ASC.swings(b))
+
+
+# ---- base on top of base
+
+BOB = GOOD + [(8, 141.0), (10, 146.0), (7, 144.0), (1, 156.0), (5, 160.0)]
+BOB_VOL = GOOD_VOL + [(0, 1.0), (0, 1.0), (0, 1.0), (0, 2.5), (0, 1.0)]
+
+
+def test_a_second_base_on_the_first_while_the_market_makes_new_lows_is_a_base_on_base():
+    b = path(BOB, vol=BOB_VOL)
+    m = mk_market(b.dates, [(260, 289, 0.10), (368, 390, 0.08)])
+    p = of(all_found(b, m), "base_on_base")
+    assert p.qualifies(), [(c.key, c.measured) for c in p.failed_core()]
+    assert p.extra["first"].key == "cup_with_handle" and check(p, "market_new_lows").value >= 1 and check(p, "on_top").passed
+
+
+def test_without_the_market_making_new_lows_it_is_not_the_document_s_base_on_base():
+    b = path(BOB, vol=BOB_VOL)
+    p = of(all_found(b, mk_market(b.dates, [(260, 289, 0.10)])), "base_on_base")
+    assert check(p, "market_new_lows").passed is False and not p.qualifies()
+
+
+# ---- the market
+
+def test_the_market_phase_new_lows_and_drawdown():
+    d = days(400)
+    m = mk_market(d, [(250, 300, 0.20)])
+    assert m.phase(d[240]) == "uptrend" or m.phase(d[240]) == "mixed"
+    assert m.phase(d[320]) == "correction" and m.new_lows(d[250], d[300]) and not m.new_lows(d[0], d[249])
+    assert m.drawdown(d[0], d[399]) == pytest.approx(0.20, abs=1e-6) and m.change(d[250], d[300]) == pytest.approx(-0.20, abs=0.01)
+    assert MK.segment(40) == "Nifty 100" and MK.segment(180) == "Nifty Midcap 150" and MK.segment(400) == "Nifty Smallcap 250" and MK.segment(700) == "Nifty Microcap 250"

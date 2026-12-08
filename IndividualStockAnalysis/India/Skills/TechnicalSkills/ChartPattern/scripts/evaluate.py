@@ -33,7 +33,7 @@ sys.path.insert(0, str(HERE))
 
 import data as D                                   # noqa: E402
 import scan as S                                   # noqa: E402
-from patterns import PATTERNS                      # noqa: E402
+import market as MK                                # noqa: E402
 
 YAHOO = D.INDIA / "VolumeAndPricing" / "NiftyTotalMarket" / "_all_daily_long.csv"
 REVIEWED = HERE.parent / "evals" / "reviewed_exceptions.csv"
@@ -49,6 +49,22 @@ def reviewed() -> dict[tuple[str, str], str]:
 
 def pct(x: float | None, signed: bool = True) -> str:
     return "—" if x is None else (f"{x * 100:+.1f}%" if signed else f"{x * 100:.1f}%")
+
+
+def _day_before(job: tuple) -> bool:
+    """The same pattern, forming with the same pivot and the same start, on the bars of the day before its breakout."""
+    sym, key, start, pivot, bo_date, as_of, since = job
+    global _MKT_E
+    if _MKT_E is None:
+        _MKT_E = MK.Market()
+    b = D.load(sym, as_of)
+    i = b.dates.index(bo_date)
+    cut = b.upto(i - 1)
+    return any(q.key == key and q.stage == "forming" and q.pivot is not None and abs(q.pivot - pivot) < 0.01 and cut.dates[q.lip] == start
+               for q in S.detect_all(cut, _MKT_E, since))
+
+
+_MKT_E = None
 
 
 def evaluate(record: dict) -> dict:
@@ -147,35 +163,31 @@ def evaluate(record: dict) -> dict:
                  "companies_compared": compared, "median_within_1pct": within,
                  "differ": sorted(worst, key=lambda x: -x["median_gap"])[:25], "differ_count": len(worst)}
     # ---- E5 no lookahead: re-run every breakout on the bars of the day before
-    mkt = D.market()
-    checked, same, bad = 0, 0, []
-    for s, c in cos.items():
-        for p in c.get("patterns", []):
-            if p["stage"] != "breakout":
-                continue
-            b = D.load(s, record["meta"]["as_of"])
-            i = b.dates.index(p["breakout_date"])
-            cut = b.upto(i - 1)
-            found = [q for mod in PATTERNS.values() for q in mod.detect(cut, mkt, record["meta"]["since"])]
-            checked += 1
-            hit = any(q.stage == "handle_forming" and abs((q.pivot or 0) - p["pivot"]) < 0.01 and cut.dates[q.lip] == p["left_peak_date"] for q in found)
-            same += hit
-            if not hit:
-                bad.append(f"{s} breakout {p['breakout_date']} pivot {p['pivot']}")
-    out["E5"] = {"breakouts": checked, "found_the_day_before": same, "not_found": bad[:30]}
-    # ---- E6 what the breakouts did afterwards
-    groups = {"qualifies": [], "fails one core rule": [], "fails two or more": []}
+    jobs = [(s, p["key"], p["start_date"], p["pivot"], p["breakout_date"], record["meta"]["as_of"], record["meta"]["since"])
+            for s, c in cos.items() for p in c.get("patterns", []) if p["stage"] == "breakout"]
+    import concurrent.futures as cf                                 # noqa: PLC0415
+    with cf.ProcessPoolExecutor(max_workers=4) as ex:
+        res = list(ex.map(_day_before, jobs, chunksize=16))
+    bad = [f"{j[0]} {j[1]} breakout {j[4]} pivot {j[3]}" for j, ok in zip(jobs, res) if not ok]
+    by_key = defaultdict(lambda: [0, 0])
+    for j, ok in zip(jobs, res):
+        by_key[j[1]][0] += 1
+        by_key[j[1]][1] += ok
+    out["E5"] = {"breakouts": len(jobs), "found_the_day_before": sum(res), "not_found": bad[:40], "not_found_count": len(bad),
+                 "by_pattern": {k: {"breakouts": v[0], "found": v[1]} for k, v in by_key.items()}}
+    # ---- E6 what the breakouts did afterwards, by pattern
+    groups = defaultdict(list)
     for c in cos.values():
         for p in c.get("patterns", []):
             if p["stage"] != "breakout" or p["outcome"]["sessions_since"] < 21:
                 continue
             k = "qualifies" if p["qualifies"] else "fails one core rule" if len(p["failed_core"]) == 1 else "fails two or more"
-            groups[k].append(p["outcome"])
-    out["E6"] = {k: {"breakouts": len(v), "median_now_vs_pivot": round(st.median(x["now_vs_pivot"] for x in v), 4) if v else None,
-                     "share_above_pivot": round(sum(1 for x in v if x["now_vs_pivot"] > 0) / len(v), 3) if v else None,
-                     "share_up_20pct": round(sum(1 for x in v if x["best_close_vs_pivot"] >= 0.2) / len(v), 3) if v else None,
-                     "share_down_8pct": round(sum(1 for x in v if x["worst_close_vs_pivot"] <= -0.08) / len(v), 3) if v else None}
-                 for k, v in groups.items()}
+            groups[(p["pattern"], k)].append(p["outcome"])
+    out["E6"] = {f"{pat} · {k}": {"breakouts": len(v), "median_now_vs_pivot": round(st.median(x["now_vs_pivot"] for x in v), 4) if v else None,
+                                  "share_above_pivot": round(sum(1 for x in v if x["now_vs_pivot"] > 0) / len(v), 3) if v else None,
+                                  "share_up_20pct": round(sum(1 for x in v if x["best_close_vs_pivot"] >= 0.2) / len(v), 3) if v else None,
+                                  "share_down_8pct": round(sum(1 for x in v if x["worst_close_vs_pivot"] <= -0.08) / len(v), 3) if v else None}
+                 for (pat, k), v in sorted(groups.items())}
     rev = reviewed()
     for g in gaps:
         g["reviewed"] = rev.get(("E1", g["symbol"]), "")
@@ -200,12 +212,13 @@ def render(ev: dict, meta: dict) -> str:
          f"| E4 Second source (Yahoo, fetched to {e4.get('fetched_to', '')}) | {e4['median_within_1pct']} of {e4['companies_compared']} companies' "
          f"adjusted closes within 1% of it (median of the common days; Yahoo does not adjust for demergers or for actions after it was fetched, "
          f"so those are taken out first); {e4['differ_count']} differ |",
-         f"| E5 No lookahead | {e5['found_the_day_before']} of {e5['breakouts']} breakouts found, handle forming with the same pivot, on the bars of the day before |",
+         f"| E5 No lookahead | {e5['found_the_day_before']} of {e5['breakouts']} breakouts, every pattern, found forming with the same start and pivot "
+         f"on the bars of the day before (" + "; ".join(f"{k.replace('_', ' ')} {v['found']}/{v['breakouts']}" for k, v in e5.get("by_pattern", {}).items()) + ") |",
          "", "**Hard failures:** " + ("; ".join(ev["hard_failures"]) if ev["hard_failures"] else "none."), "",
          "## E6 — what the breakouts of the year did afterwards", "",
-         "Every cup-with-handle breakout of the year at least a month old, by how many of the document's core rules it passes. "
+         "Every breakout of the year at least a month old, by pattern and by whether it passes every core rule. "
          "Descriptive only — a year of one market is a small sample.", "",
-         "| Breakouts | Count | Median last close vs pivot | Above the pivot today | Rose 20%+ above it | Fell 8%+ below it |",
+         "| Pattern · breakouts | Count | Median last close vs pivot | Above the pivot today | Rose 20%+ above it | Fell 8%+ below it |",
          "|---|---:|---:|---:|---:|---:|"]
     for k, v in e6.items():
         A.append(f"| {k} | {v['breakouts']} | {pct(v['median_now_vs_pivot'])} | {pct(v['share_above_pivot'], False)} | "

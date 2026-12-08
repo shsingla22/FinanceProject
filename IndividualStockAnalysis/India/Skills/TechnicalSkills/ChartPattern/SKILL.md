@@ -1,168 +1,97 @@
 ---
 name: chart-pattern
-description: Find and judge chart patterns — for now the cup with handle — in the NiftyTotalMarket companies, by the rules of "Common chart patterns" (general rules for strong price patterns; cup, handle, pivot and breakout volume). Daily NSE prices and NSE + BSE volume from the exchanges' own files, adjusted for splits and bonuses; a weekly chart and a page per company, and one report.
+description: Find and judge the chart patterns of "Common chart patterns" in the NiftyTotalMarket companies — seven different patterns (cup with handle, saucer with handle, double bottom, flat base, high tight flag, base on top of base, ascending base), each by its own rules and the document's general rules, with the general market (Nifty 50, Midcap, Smallcap and more) read from NSE's index files. Daily NSE prices and NSE + BSE volume from the exchanges' own files, adjusted for splits and bonuses; a weekly chart with the market beneath and a page per company, and one report.
 ---
 
 # ChartPattern skill
 
-*Every rule, exactly how it is measured, with a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
+*Every pattern and every rule, exactly how each is measured, with a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
 
-The rules come from the document *Common chart patterns*. It has general
-rules for every strong price pattern and the rules of one pattern, the CUP
-WITH HANDLE. The skill is built so that more patterns can be added beside it.
+The document *Common chart patterns* gives **general rules for strong price
+patterns** and the rules of **seven different patterns**. Each pattern is its
+own module, with its own way of being found and its own rules, and each is
+also judged by the general rules.
 
-## The document's rules, and how each is measured
-
-Where the document gives a number it is used as written. Where it does not,
-the skill's reading is stated here, kept in `scripts/config.py` (marked
-SKILL), and printed beside every result.
-
-**General rules for strong price patterns** (`scripts/rules.py`, shared by every pattern)
-
-| Document | Measured as | Core? |
+| Pattern | Module | Its own core rules, in brief |
 |---|---|---|
-| A clear and definite price uptrend before the base | The left peak is within 10% of the highest high of the year before it (a lower high under an earlier top is a base in a downtrend), and the 30-week average is rising into it | core |
-| At least 30% increase in the prior uptrend | The left peak's high against the lowest low of the year before it (needs three months of history) | core |
-| Tight price areas — small variation from high to low of a week | A week whose range is at most 60% of the stock's median weekly range of the year before the base; at least two in the base's last six weeks | strengthens |
-| Volume dry-ups near the lows | The quietest week in the lowest quarter of the cup at most 75% of the base's average weekly volume | strengthens |
-| Big volume increases on the buy side — accumulation, on weekly volume | Up weeks on volume ≥ 1.5x the 10-week average, outnumbering such down weeks, from the cup's low to the handle | strengthens |
+| Cup with handle | `patterns/cup_with_handle.py` | 12–50% deep · ≤ 2.5× the market's fall · rounded · 3–6 months · the handle: 1–6 weeks, shakeout, upper half, above the 10-week average, no upward wedge, ≤ 12% drop |
+| Saucer with handle | `patterns/saucer_with_handle.py` | longer than a cup (over 6 months, up to 15) · shallower (≤ 25%) · rounded · ≤ 2.5× the market · the cup's handle rules |
+| Double bottom | `patterns/double_bottom.py` | second bottom matches or slightly undercuts the first (−4% to +1%) · middle of the W a little below the peak (≤ 15%) · depth and length like a cup's · the pivot at the middle, or a handle's high (then the cup's handle rules) |
+| Flat base | `patterns/flat_base.py` | sideways ≥ 5 weeks · corrects ≤ 15% · moves straight sideways · (usually after a 20%+ advance off a cup, saucer or double bottom) |
+| High tight flag | `patterns/high_tight_flag.py` | a pole of 100%+ in 4–8 weeks · a flag ≤ 25% deep · volume subsiding in the flag · (3–5 weeks, tight closes, a bull market) |
+| Base on top of base | `patterns/base_on_base.py` | an earlier base broke out but advanced < 20% · a second base on top of it (low ≤ 10% under the first pivot) of ≥ 4 weeks · the market makes new lows meanwhile · (first to new highs) |
+| Ascending base | `patterns/ascending_base.py` | three 10–20% pullbacks · each low higher · the market declining in each · (after a run-up off a base; 9–18 weeks) |
 
-**Cup with handle** (`scripts/patterns/cup_with_handle.py`)
+Shared rules:
+- **General rules, every pattern** (`rules.py`). Core: a clear and definite uptrend into the base, and a 30%+ prior rise. Strengtheners: tight weeks, volume drying up at the low, and accumulation on weekly volume.
+- **Breakout, every pattern.** A close over the pivot on volume at least 40% above the 50-day average (the document's cup number).
+- **Qualifying.** A pattern qualifies when every core rule passes.
 
-| Document | Measured as | Core? |
-|---|---|---|
-| Correction 12–15% to upwards of 33%; deep 50% cuts don't work | Left peak's high to the cup's low: 12% to under 50% (33% or less preferred) | core |
-| A downturn more than 2.5x the average market decline is too wide and loose | The Nifty 500's deepest fall (closes) between the left peak and the cup low; the cup at most 2.5x it | core |
-| Rounded U, not a narrow V | At least 40% of the cup's weekly closes, and at least three, in its lower third (a straight V spends a third of its time there) | core |
-| Base 3–6 months | Left peak to the breakout (or to today, for a handle still forming), ± a quarter month | core |
-| Handle more than 1–2 weeks, up to 6 | 5 to 30 sessions from the handle's high | core |
-| A downward shakeout | The handle's low comes after its first three days and undercuts their low | core |
-| Volume may dry up near the handle's lows | The quietest five sessions at most 75% of the 50-day average before the handle | strengthens |
-| Upper half of the base | The handle's low above the midpoint of peak and cup low | core |
-| Above the 10-week moving average | The handle's low above the 10-week average as it stood that day | core |
-| Upward wedging is error-prone | The handle's lows and highs both trending up (least squares) | core |
-| Handle drop within 10–12%, unless a very big cup | At most 12% below the pivot; 15% for a cup ≥ 33% deep or over six months | core |
-| Pivot usually 5–10% below the previous peak | The handle's high against the left peak | strengthens |
-| Breakout volume at least 40–50% above normal; major +200%, +500%, +1000% | The breakout day's NSE + BSE volume against the 50 sessions before: +40% | core |
-| The stock charges upward from the handle | The breakout day closes over the pivot in the upper half of its range | strengthens |
-| Choose the bases that deteriorate the least | "Cup vs market" (depth over the market's fall) shown beside every pattern | — |
+## The general market — `scripts/market.py`
 
-A pattern **qualifies** when every core rule passes. A rule that cannot be
-judged yet (the breakout volume of a handle still forming) does not count
-against it.
+NSE's index file gives Nifty 50, Next 50, 100, 500, Total Market, Midcap 150 / 100, Smallcap 250 / 100 and Microcap 250, each with close, volume and turnover. From these the skill reads:
+- each index's **phase**: uptrend = above its rising 30-week average; correction = below its falling one;
+- its **new three-month lows**;
+- its **falls**, and its **turnover** against normal.
 
-**Finding the shape** (permissive, so the rules can judge it):
-- **Left peak:** a high that is the highest within three weeks either side.
-- **Cup:** from the left peak to the lowest low, until the right side is back within 12% of the peak and in the upper half of the base. A decline under 10% is not looked at.
-- **Handle:** the pullback from the right side's high. That high is the pivot.
-- **Breakout:** the first close above the pivot.
-- **Cup without a handle:** a right side that runs 3% past the left peak without a week's pullback. It is listed but not judged.
+These serve the rules that need the market:
+- the cup's, saucer's and double bottom's "2.5 times the market decline";
+- the high tight flag's "bull market";
+- the base on top of base's "market keeps making new lows" and "first to emerge to new highs";
+- the ascending base's "each pullback due to the market declining".
 
-**Window and stages.** The scan reports bases whose handle forms in the last year, each at one of these stages:
-- breakout
-- handle forming
-- handle not yet formed
-- cup forming
-- cup without handle
-- base failed
-- handle stalled
+The report opens with the market. Every chart shows it in a third panel: Nifty 50, Midcap 150, Smallcap 250 and the stock's relative strength, with corrections shaded.
 
 ## Data — `IndividualStockAnalysis/India/PriceVolume/`
-
-`fetch_price_volume.py` reads the exchanges' own end-of-day files from their
-archive hosts:
-
-- **NSE bhavcopy:** open, high, low, close, volume, value and trades.
-- **BSE bhavcopy:** the company's BSE close and volume.
-- **NSE index closes:** Nifty 500 and others.
-- **NSE corporate-action file:** splits, bonuses, consolidations and demergers.
-
-It keeps one CSV per company in `PriceVolume/NiftyTotalMarket/`. Prices are stored as traded, with an `adj_factor` on each ex-date; the skill makes them comparable across those dates. Volume is NSE + BSE. Running it again reads only the days not yet on file:
 
 ```bash
 cd IndividualStockAnalysis/India/PriceVolume
 python3 fetch_price_volume.py                     # every day missing, up to today
+python3 fetch_price_volume.py --reread-indices    # NSE's index files again (all indices, with volume and turnover)
 python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files again
-python3 fetch_price_volume.py --rebuild           # everything again, from 2024-07-08
 ```
-
-**Corporate actions.** An action stated in NSE's file is applied only where the
-price bears it out (NSE lists revised ex-dates beside the first). An action
-dated on a day without trading applies on the next trade. An overnight move
-beyond 0.7x or 1.4x that is a clean split or bonus ratio, and that BSE shows
-too, is read as an action where NSE's file is silent. A demerger states no
-ratio, so the ex-date's open over the last close is used.
 
 ## Run
 
 ```bash
 cd IndividualStockAnalysis/India/Skills/TechnicalSkills/ChartPattern/scripts
 python3 scan.py                          # every company, as of the last day on file
-python3 scan.py --only VARROC,M&MFIN     # some companies
+python3 scan.py --only VARROC,PGIL       # some companies
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
-python3 scan.py --no-charts
 python3 evaluate.py                      # the evaluation
-python3 -m pytest -q test_skill.py       # offline tests
+python3 -m pytest -q test_skill.py       # 33 offline tests
 ```
 
-Needs `numpy` and `matplotlib` (`python3 -m pip install numpy matplotlib`).
+Needs `numpy` and `matplotlib`.
 
 ## Outputs — `Analysis/NiftyTotalMarketAnalysis/ChartPatternAnalysis/`
 
 | File | What |
 |---|---|
-| `CHART_PATTERN_REPORT.md` | Qualifying breakouts of the last month · qualifying handles forming now · earlier qualifying breakouts and what followed · near misses (one core rule failed, named) · why cups fail · how each rule is read · every company |
-| `companies/<SYMBOL>.md` | The company's chart, where it stands, the pattern's key levels, every rule with what was measured and the result, the other bases of the year; for a company with no base, the general rules as they stand today |
-| `charts/<SYMBOL>.png` | Weekly bars with the 10- and 30-week averages, the cup and handle shaded, the left peak, cup low, pivot and breakout marked; weekly NSE + BSE volume with its 10-week average |
-| `_patterns.csv` | Every base found, every rule's result |
-| `chart_pattern_latest.json.gz`, `_eval.json`, `CHART_PATTERN_EVAL.md` | The run, and its evaluation |
+| `CHART_PATTERN_REPORT.md` | The general market · the seven patterns at a glance · qualifying breakouts of the last month · qualifying patterns forming now · earlier qualifying breakouts and what followed · near misses by pattern · why each pattern fails · how every rule is read · every company |
+| `companies/<SYMBOL>.md` | The chart; the market around the stock; where it stands; the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
+| `charts/<SYMBOL>.png` | Price (the pattern drawn on it), weekly volume, and the general market, with corrections shaded |
+| `_patterns.csv`, `chart_pattern_latest.json.gz` | Every pattern found, every rule's result |
+| `CHART_PATTERN_EVAL.md`, `_eval.json` | The evaluation |
 
 ## Tests and evaluation
 
-`scripts/test_skill.py` is offline. It covers:
-- **Synthetic price paths built to pass**, plus one built to break each rule:
-  - a narrow V;
-  - a 50% cut;
-  - a cup too deep for the market's fall;
-  - a handle in the lower half;
-  - an upward-wedging handle;
-  - a weak-volume breakout;
-  - a handle that drops too far;
-  - a right side that runs through the peak;
-  - no prior uptrend;
-  - a base under an earlier top;
-  - too little history.
-- **No lookahead:** a breakout is found the day before with the same pivot.
-- **The data:** weekly bars and averages, the split adjustment, the market's fall.
-- **The collector's corporate actions:** a superseded ex-date, an action during a suspension, and a split NSE's file missed (read only when BSE agrees).
-
-`scripts/evaluate.py`:
-
-| | Check | Fails hard when |
-|---|---|---|
-| E1 | Every company has prices for every trading day on file (suspensions and once-a-week trading listed) | a gap not yet reviewed |
-| E2 | NSE and BSE closes of the same day agree within 1% | — (listed) |
-| E3 | Every corporate action applied is borne out by its ex-date's price; no large overnight move without one | an unexplained move |
-| E4 | The adjusted closes match an independent series (Yahoo, kept for the Darvas skill), net of what Yahoo does not adjust | — (listed) |
-| E5 | Every breakout re-run on the bars of the day before: the same cup, handle forming, same pivot | one not found |
-| E6 | What the year's breakouts did afterwards: qualifying against not (descriptive) | — |
-
-Exceptions a person has read are in `evals/reviewed_exceptions.csv`.
+- **Tests:** a synthetic price path built to pass each pattern, and variants that break its defining rules (`test_skill.py`).
+- **Evaluation:** E1 coverage · E2 NSE vs BSE · E3 corporate actions · E4 a second price source · E5 every breakout of every pattern found forming the day before · E6 what the breakouts did afterwards, by pattern (`evaluate.py`).
+- **Reviewed exceptions** are kept in `evals/reviewed_exceptions.csv`.
 
 ## Adding a pattern
 
-Write `scripts/patterns/<pattern>.py` beside `cup_with_handle.py`. It needs
-`NAME`, `STAGES` and `detect(bars, market, since)`, which returns objects with
-the same fields (`stage`, `lip`, `low`, `hs`, `end`, `breakout`, `pivot`,
-`checks`, `status`, `qualifies()`). Judge them with the shared rules in
-`rules.py` and the pattern's own numbers in `config.py`, then list the module
-in `patterns/__init__.py`. The scan, the pages, the charts, the report and the
-evaluation pick it up.
+Write `scripts/patterns/<pattern>.py` with:
+- `NAME`, `KEY`, `STAGES`, `METHOD` (how its rules are read);
+- `detect(bars, market, since, context)`, returning `common.Pattern` records.
+
+The shared parts are in `patterns/common.py`: `general()` for the general rules, `handle_checks()`, `breakout_checks()`, `status()`. Give it `marks` and `spans` so the chart can draw it, then list it in `patterns/__init__.py`.
 
 ## Limits
 
-- **History:** the exchanges' common file layout starts on 8 July 2024. A left peak early in that history has less than a year before it, and the 30% rise is then measured over what there is (three months at least).
-- **Prices:** NSE's prices are used, so a company's BSE-only trades are not charted; BSE adds only its volume.
-- **Dividends:** prices are not adjusted for dividends, so a large special dividend shows as a gap.
-- **Volume:** "normal" volume is the 50-session average before the day, and the weekly volume is the sum of NSE and BSE.
-- **Calibration:** rules the document leaves qualitative carry the skill's own numbers. They are stated above and in `config.py`, and can be tuned there.
+See section 14 of HOW_THE_SKILL_WORKS.md:
+- **History** starts on 8 July 2024.
+- **Qualitative rules** (the market's phase, "a little below", "keep making new lows" …) are read with the skill's own numbers.
+- **Breakout volume:** +40% is applied to every pattern.
+- **Overlaps:** one base meeting two patterns' rules is listed once, as the more specific.
