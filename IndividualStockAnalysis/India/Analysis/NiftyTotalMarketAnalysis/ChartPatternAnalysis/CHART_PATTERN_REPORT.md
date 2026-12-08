@@ -1,6 +1,6 @@
 # Chart patterns — NiftyTotalMarket
 
-*As of 2026-12-07 · the last year (2025-12-07 → 2026-12-07) · 752 companies · seven patterns of *Common chart patterns*, each judged by its own rules and the document's general rules · daily prices from NSE, volume NSE + BSE, from the exchanges' own files (2024-07-08 onward), adjusted for splits and bonuses · market: NSE's indices.*
+*As of 2026-12-07 · the last year (2025-12-07 → 2026-12-07) · 753 companies · seven patterns of *Common chart patterns*, each judged by its own rules and the document's general rules · daily prices from NSE, volume NSE + BSE, from the exchanges' own files (2024-07-08 onward), adjusted for splits and bonuses · market: NSE's indices.*
 
 ## The general market
 
@@ -19,14 +19,14 @@ Several of the patterns are defined by the market around them: a base on top of 
 
 | Pattern | Found in the year (forming or broken out) | Companies | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | Fail exactly one core rule |
 |---|---:|---:|---:|---:|---:|---:|
-| Cup with handle | 863 | 531 | **2** | 0 | 0 | 10 |
+| Cup with handle | 864 | 532 | **2** | 0 | 0 | 10 |
 | Saucer with handle | 84 | 83 | **0** | 0 | 0 | 3 |
-| Double bottom | 1323 | 625 | **4** | 1 | 1 | 53 |
-| Flat base | 922 | 608 | **30** | 2 | 1 | 162 |
+| Double bottom | 1325 | 626 | **4** | 1 | 1 | 53 |
+| Flat base | 924 | 609 | **30** | 2 | 1 | 163 |
 | High tight flag | 16 | 14 | **0** | 0 | 0 | 6 |
-| Base on top of base | 1207 | 549 | **64** | 7 | 8 | 197 |
+| Base on top of base | 1212 | 550 | **64** | 7 | 8 | 198 |
 | Ascending base | 156 | 135 | **0** | 0 | 0 | 4 |
-| **All** | 4571 | 741 | **100** | 10 | 10 | 435 |
+| **All** | 4581 | 742 | **100** | 10 | 10 | 437 |
 
 ## 1. Breakouts in the last month — every core rule passes
 
@@ -209,7 +209,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [BHARTIARTL](companies/BHARTIARTL.md) — Bharti Airtel Ltd. | Breakout on 2026-11-03 over the pivot ₹2,031.00 on volume +153.2% vs normal; last close ₹2,055. | Its horizontal length is similar to a cup's: 3–6 months. | 11.4 months, 2025-11-21 to 2026-11-03 |
 | … and 28 more | | | |
 
-**Flat base** (162)
+**Flat base** (163)
 
 | Company | Stage | The rule it fails | Measured |
 |---|---|---|---|
@@ -238,7 +238,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [FLUOROCHEM](companies/FLUOROCHEM.md) — Gujarat Fluorochemicals Ltd. | Breakout on 2026-11-19 over the pivot ₹4,958.90 on volume +186.7% vs normal; last close ₹5,397. | It does not correct more than 10% or 15%. | 17.6% from the base's high ₹4,958.90 to its low ₹4,086.70 (2026-10-23) |
 | [HONASA](companies/HONASA.md) — Honasa Consumer Ltd. | Breakout on 2026-11-17 over the pivot ₹516.95 on volume +78.3% vs normal; last close ₹542.40, + | It does not correct more than 10% or 15%. | 19.9% from the base's high ₹516.95 to its low ₹413.85 (2026-10-01) |
 | [PAYTM](companies/PAYTM.md) — One 97 Communications Ltd. | Breakout on 2026-11-12 over the pivot ₹1,855.50 on volume +134.4% vs normal; last close ₹1,735. | It does not correct more than 10% or 15%. | 16.0% from the base's high ₹1,855.50 to its low ₹1,558.80 (2026-10-08) |
-| … and 137 more | | | |
+| … and 138 more | | | |
 
 **High tight flag** (6)
 
@@ -251,7 +251,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [LLOYDSENGG](companies/LLOYDSENGG.md) — Lloyds Engineering Works Ltd. | Breakout on 2026-06-16 over the pivot ₹79.40 on volume +886.0% vs normal; last close ₹81.57, +2 | There should be a clear and definite price uptrend before the base begins. | the left peak is 5.8% under the year's high ₹84.27 (2025-07-10); the 30-week average NOT rising into the peak |
 | [STLTECH](companies/STLTECH.md) — Sterlite Technologies Ltd. | Breakout on 2026-04-09 over the pivot ₹205.73 on volume +38.4% vs normal; last close ₹605.30, + | Volume suddenly rises at the buy point (at least 40–50% above normal, the cup's measure). | +38.4% against the 50-day average on 2026-04-09 |
 
-**Base on top of base** (197)
+**Base on top of base** (198)
 
 | Company | Stage | The rule it fails | Measured |
 |---|---|---|---|
@@ -260,6 +260,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [AJANTPHARM](companies/AJANTPHARM.md) — Ajanta Pharmaceuticals Ltd. | Second base forming for 77 sessions; pivot ₹3,796.00 is 15.4% above the last close ₹3,289.80 (t | It builds a second consolidation just on top of its previous base. | the second base's low ₹3,199.90 is 11.1% under the first base's pivot ₹3,598.80 |
 | [ALIVUS](companies/ALIVUS.md) — Alivus Life Sciences Ltd. | Second base forming for 20 sessions; pivot ₹1,574.00 is 12.1% above the last close ₹1,403.70 (t | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base |
 | [ANANDRATHI](companies/ANANDRATHI.md) — Anand Rathi Wealth Ltd. | Second base forming for 22 sessions; pivot ₹2,478.40 is 1.6% above the last close ₹2,440.00 | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base |
+| [CENTUM](companies/CENTUM.md) — CENTUM ELECTRONICS LTD | Second base forming for 52 sessions; pivot ₹4,999.50 is 20.6% above the last close ₹4,146.90 | … and advances, but cannot make the normal 20–30%. | it rose +23.3% over that pivot, to ₹4,894.80 on 2026-09-22 |
 | [CGCL](companies/CGCL.md) — Capri Global Capital Ltd. | Second base forming for 63 sessions; pivot ₹287.45 is 33.4% above the last close ₹215.41 | It builds a second consolidation just on top of its previous base. | the second base's low ₹211.52 is 13.3% under the first base's pivot ₹243.87 |
 | [CORONA](companies/CORONA.md) — CORONA Remedies Ltd. | Second base forming for 23 sessions; pivot ₹2,719.30 is 5.6% above the last close ₹2,575.40 | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base |
 | [CPPLUS](companies/CPPLUS.md) — Aditya Infotech Ltd. | Second base forming for 38 sessions; pivot ₹4,620.00 is 9.3% above the last close ₹4,225.60 | The general market averages keep making new lows. | the Nifty 500 made 1 new three-month low(s) during the second base (the last on 2026-10-23) |
@@ -279,8 +280,7 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 | [MARKSANS](companies/MARKSANS.md) — Marksans Pharma Ltd. | Second base forming for 78 sessions; pivot ₹350.95 is 25.4% above the last close ₹279.95 | … and advances, but cannot make the normal 20–30%. | it rose +26.8% over that pivot, to ₹336.60 on 2026-08-14 |
 | [PRICOLLTD](companies/PRICOLLTD.md) — Pricol Ltd. | Second base forming for 77 sessions; pivot ₹823.00 is 31.7% above the last close ₹625.00 | … and advances, but cannot make the normal 20–30%. | it rose +25.5% over that pivot, to ₹808.90 on 2026-08-17 |
 | [RBLBANK](companies/RBLBANK.md) — RBL Bank Ltd. | Second base forming for 51 sessions; pivot ₹429.60 is 3.1% above the last close ₹416.80 | It builds a second consolidation just on top of its previous base. | the second base's low ₹338.55 is 14.2% under the first base's pivot ₹394.50 |
-| [SAREGAMA](companies/SAREGAMA.md) — Saregama India Ltd | Second base forming for 23 sessions; pivot ₹693.40 is 17.7% above the last close ₹589.35 | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base |
-| … and 172 more | | | |
+| … and 173 more | | | |
 
 **Ascending base** (4)
 
@@ -295,20 +295,20 @@ A pattern that is forming or broke out in the year and fails exactly one core ru
 
 For each pattern found in the year (forming or broken out), how many fail each core rule (a pattern can fail several):
 
-**Cup with handle** — 863 found
+**Cup with handle** — 864 found
 
 | Core rule | Fails |
 |---|---:|
-| The handle forms in the upper half of the base (handles in the bottom half are weak). | 684 |
-| A downturn more than 2.5 times the market's decline is too wide and loose. | 656 |
-| The bottom of the cup should be a rounded U rather than a narrow V. | 597 |
-| The handle forms above the 10-week moving average (below it is weak). | 578 |
-| The base can be 3–6 months long. | 546 |
-| There should be a clear and definite price uptrend before the base begins. | 527 |
+| The handle forms in the upper half of the base (handles in the bottom half are weak). | 685 |
+| A downturn more than 2.5 times the market's decline is too wide and loose. | 657 |
+| The bottom of the cup should be a rounded U rather than a narrow V. | 598 |
+| The handle forms above the 10-week moving average (below it is weak). | 579 |
+| The base can be 3–6 months long. | 547 |
+| There should be a clear and definite price uptrend before the base begins. | 528 |
 | Look for at least a 30% increase in the prior uptrend. | 288 |
 | Upward wedging of the handle is error prone. | 286 |
 | The handle has a downward shakeout. | 285 |
-| On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | 231 |
+| On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | 232 |
 | The usual correction from top to bottom varies from 12–15% to upwards of 33%; deep 50% cuts generally don't wo | 137 |
 | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 124 |
 | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 56 |
@@ -330,18 +330,18 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | The handle has a downward shakeout. | 18 |
 | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 17 |
 
-**Double bottom** — 1323 found
+**Double bottom** — 1325 found
 
 | Core rule | Fails |
 |---|---:|
-| A downturn more than 2.5 times the market's decline is too wide and loose. | 972 |
-| Its horizontal length is similar to a cup's: 3–6 months. | 948 |
-| There should be a clear and definite price uptrend before the base begins. | 805 |
-| The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | 610 |
+| A downturn more than 2.5 times the market's decline is too wide and loose. | 974 |
+| Its horizontal length is similar to a cup's: 3–6 months. | 950 |
+| There should be a clear and definite price uptrend before the base begins. | 806 |
+| The second bottom matches the first or slightly undercuts it; one that does not may be a faulty pattern. | 611 |
 | Look for at least a 30% increase in the prior uptrend. | 416 |
 | The handle forms in the upper half of the base (handles in the bottom half are weak). | 397 |
 | The handle forms above the 10-week moving average (below it is weak). | 359 |
-| Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's h | 348 |
+| Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's h | 350 |
 | The depth of a double bottom is similar to a cup's: 12–15% to upwards of 33%; 50% cuts don't work. | 265 |
 | Upward wedging of the handle is error prone. | 116 |
 | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 103 |
@@ -349,13 +349,13 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 52 |
 | The middle of the W should stop a little below the pattern's peak price. | 35 |
 
-**Flat base** — 922 found
+**Flat base** — 924 found
 
 | Core rule | Fails |
 |---|---:|
-| There should be a clear and definite price uptrend before the base begins. | 706 |
-| It moves sideways for at least 5 or 6 weeks. | 449 |
-| It does not correct more than 10% or 15%. | 401 |
+| There should be a clear and definite price uptrend before the base begins. | 707 |
+| It moves sideways for at least 5 or 6 weeks. | 450 |
+| It does not correct more than 10% or 15%. | 402 |
 | Look for at least a 30% increase in the prior uptrend. | 396 |
 | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | 168 |
 | It moves straight sideways in a tight price range. | 87 |
@@ -370,17 +370,17 @@ For each pattern found in the year (forming or broken out), how many fail each c
 | Volume subsides at the flag. | 3 |
 | There should be a clear and definite price uptrend before the base begins. | 3 |
 
-**Base on top of base** — 1207 found
+**Base on top of base** — 1212 found
 
 | Core rule | Fails |
 |---|---:|
-| The general market averages keep making new lows. | 798 |
-| There should be a clear and definite price uptrend before the base begins. | 704 |
-| A back-and-forth price consolidation (SKILL: four weeks or more). | 491 |
+| The general market averages keep making new lows. | 801 |
+| There should be a clear and definite price uptrend before the base begins. | 705 |
+| A back-and-forth price consolidation (SKILL: four weeks or more). | 492 |
 | Look for at least a 30% increase in the prior uptrend. | 368 |
-| Breakout volume at least 40–50% above normal (the cup's measure). | 252 |
-| It builds a second consolidation just on top of its previous base. | 240 |
-| … and advances, but cannot make the normal 20–30%. | 93 |
+| Breakout volume at least 40–50% above normal (the cup's measure). | 253 |
+| It builds a second consolidation just on top of its previous base. | 242 |
+| … and advances, but cannot make the normal 20–30%. | 94 |
 
 **Ascending base** — 156 found
 
@@ -619,6 +619,7 @@ Every rule, with exactly how it is measured and which numbers are the skill's ow
 | [CELLO](companies/CELLO.md) — Cello World Ltd. | Nifty Microcap 250 | Flat base | Flat base forming for 42 sessions; pivot ₹398.00 is 11.1% above the last close ₹358.10 |
 | [CEMPRO](companies/CEMPRO.md) — Cemindia Projects Ltd. | Nifty Smallcap 250 | Cup with handle | Handle forming for 9 sessions; pivot ₹1,457.20 is 17.6% above the last close ₹1,239.40 |
 | [CENTRALBK](companies/CENTRALBK.md) — Central Bank of India | Nifty Smallcap 250 | Double bottom | Right side of the W forming for 147 sessions; pivot ₹34.95 is 5.0% above the last close ₹33.28 |
+| [CENTUM](companies/CENTUM.md) — CENTUM ELECTRONICS LTD | Nifty Microcap 250 | Base on top of base | Second base forming for 52 sessions; pivot ₹4,999.50 is 20.6% above the last close ₹4,146.90 |
 | [CENTURYPLY](companies/CENTURYPLY.md) — Century Plyboards (India) Ltd. | Nifty Smallcap 250 | Double bottom | Right side of the W forming for 208 sessions; pivot ₹835.95 is 35.0% above the last close ₹619.30 |
 | [CERA](companies/CERA.md) — Cera Sanitaryware Ltd | Nifty Microcap 250 | Saucer with handle | Breakout on 2026-06-15 over the pivot ₹6,215.00 on volume +70.2% vs normal; last close ₹4,993.50, -19.7% from the pivot — since fallen below |
 | [CESC](companies/CESC.md) — CESC Ltd. | Nifty Smallcap 250 | Flat base | Flat base forming for 37 sessions; pivot ₹139.49 is 10.8% above the last close ₹125.95 |
