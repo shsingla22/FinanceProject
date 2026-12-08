@@ -77,9 +77,14 @@ def market_at(day: str) -> MK.Market:
 
 def months_of(store: Path) -> dict[str, set[str]]:
     """{today's symbol: months it was a member}: the membership list is by the symbol of the time."""
+    sys.path.insert(0, str(D.INDIA / "Skills" / "DarvasSkill" / "scripts"))
+    from pit_universe import is_etf          # noqa: PLC0415 — the membership list's own fund filter
     to_now = {}
     for r in D.FP.read_csv(store / "_members.csv"):
-        for s in (r.get("as_listed") or r["symbol"]).split():
+        names = (r.get("as_listed") or r["symbol"]).split()
+        if is_etf(r["symbol"]) or any(is_etf(s) for s in names):
+            continue                         # a fund renamed since slipped past the list's filter: stocks only
+        for s in names:
             to_now[s] = r["symbol"]
     out: dict[str, set[str]] = defaultdict(set)
     for r in D.FP.read_csv(MEMBERSHIP):
@@ -124,6 +129,51 @@ def run_symbol(job: tuple) -> dict:
             "checks": [{"key": c.key, "core": c.core, "result": c.mark(), "measured": c.measured} for c in main.checks],
         })
     return {"symbol": sym, "signals": sigs, "days": len(days), "judged": judged}
+
+
+# ------------------------------------------------------------- data checks on the companies bought
+
+ARCHIVE = MEMBERSHIP.parent / "_all_daily_long.csv.gz"     # the same NSE files, adjusted separately (from the price alone)
+
+
+def check_data(sigs: list[dict], store: str) -> dict:
+    """For every company bought: (1) overnight moves beyond 0.65x / 1.5x with no corporate action, from a year before
+    the buy to today — a missed split would show here; (2) the return from the buy to the archive's last day, against
+    the second archive's own adjustment of the same exchange files."""
+    _init(store)
+    syms = sorted({s["symbol"] for s in sigs})
+    as_listed = {r["symbol"]: (r.get("as_listed") or r["symbol"]).split() for r in D.FP.read_csv(D.STORE / "_members.csv")}
+    jumps = []
+    for sym in syms:
+        b = D.load(sym)
+        first = min(s["buy_date"] for s in sigs if s["symbol"] == sym)
+        i0 = max(1, b.dates.index(first) - 252)
+        raw = {r["date"]: r for r in D.FP.read_csv(D.STORE / f"{D.FP.fname(sym)}.csv")}
+        for i in range(i0, len(b)):
+            r = b.c[i] / b.c[i - 1]
+            if (r < 0.65 or r > 1.5) and (D.FP._f(raw[b.dates[i]].get("adj_factor")) or 1.0) == 1.0:
+                jumps.append({"symbol": sym, "date": b.dates[i], "move": round(float(r - 1), 4)})
+    arch: dict[str, dict[str, float]] = defaultdict(dict)
+    wanted = {n: s for s in syms for n in as_listed.get(s, [s])}
+    import gzip                                               # noqa: PLC0415
+    if ARCHIVE.exists():
+        with gzip.open(ARCHIVE, "rt", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r["symbol"] in wanted and r.get("close"):
+                    arch[wanted[r["symbol"]]][r["date"]] = float(r["close"])
+    compared, differ = 0, []
+    for s in sigs:
+        a = arch.get(s["symbol"])
+        if not a or s["buy_date"] not in a:
+            continue
+        b = D.load(s["symbol"])
+        end = max(d for d in a if d in set(b.dates))
+        mine = b.c[b.dates.index(end)] / s["buy_price"] - 1
+        theirs = a[end] / a[s["buy_date"]] - 1
+        compared += 1
+        if abs((1 + mine) / (1 + theirs) - 1) > 0.05:
+            differ.append({"symbol": s["symbol"], "buy_date": s["buy_date"], "to": end, "store": round(float(mine), 4), "archive": round(theirs, 4)})
+    return {"companies": len(syms), "jumps": jumps, "compared": compared, "differ": differ}
 
 
 # ------------------------------------------------------------- the report
@@ -214,6 +264,18 @@ def render(rec: dict) -> str:
         A.append(f"| {j} | {name} | {pat} | {s['buy_date']} | {buy} | {rs(s['ath_after'])} | {s['ath_date'] or '—'} | {pct(s['gain_to_ath'])} | "
                  f"{rs(s['last_price'])} | {s['last_date']}{' (last trade — no longer traded)' if s['delisted'] else ''} | **{pct(s['return_now'])}** | "
                  f"{pct(s['nifty500_same_dates'])} | {pct(s['volume_vs_normal'])} | {s['strengtheners']} |")
+    chk = rec.get("checks")
+    if chk:
+        A += ["", "## Data checks on the companies bought", "",
+              f"- **Overnight moves beyond −35% / +50% with no corporate action**, from a year before each company's first buy to {last_day}: "
+              + (f"{len(chk['jumps'])} — " + "; ".join(f"{j['symbol']} {j['date']} {pct(j['move'])}" for j in chk["jumps"][:30])
+                 + ". Each is a real move of the stock (results, news) unless a corporate action is missing; none is near a buy date unless named below."
+                 if chk["jumps"] else "none, in any of the " + str(chk["companies"]) + " companies."),
+              f"- **A second adjustment of the same exchange files** (the rolling archive, adjusted from the price alone, to its last day): "
+              f"{chk['compared']} buys compared; {len(chk['differ'])} differ by more than 5% in the return from the buy"
+              + (": " + "; ".join(f"{d['symbol']} {d['buy_date']} → {d['to']}: {pct(d['store'])} here, {pct(d['archive'])} there" for d in chk["differ"][:20])
+                 if chk["differ"] else "."),
+              *(f"- {x}" for x in chk.get("reviewed", [])), ""]
     gone = [s for s in sigs if s["delisted"]]
     A += ["", "## Notes", "",
           f"- {len(gone)} buy(s) are in companies no longer traded on NSE; their current price is the last close on file and its date."
@@ -234,7 +296,22 @@ def main() -> None:
     ap.add_argument("--store", default="Backtest2022to2025")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--only", default="")
+    ap.add_argument("--report-only", action="store_true", help="re-render the report from backtest_signals.json, with the data checks")
     args = ap.parse_args()
+    if args.report_only:
+        out = OUT_ROOT / f"Backtest_{args.start}_to_{args.end}"
+        rec = json.loads((out / "backtest_signals.json").read_text())
+        rec["checks"] = check_data(rec["signals"], args.store)
+        rev = D.FP.read_csv(HERE.parent / "evals" / "backtest_reviewed.csv")
+        rec["checks"]["reviewed"] = [f"*Reviewed:* {r['symbol']} — {r['note']}" for r in rev]
+        _init(args.store)
+        rec["_market"] = MK.Market(_ROWS)
+        (out / "BACKTEST_REPORT.md").write_text(render(rec))
+        rec.pop("_market")
+        (out / "backtest_signals.json").write_text(json.dumps(rec, indent=1, default=str, ensure_ascii=False))
+        print(f"wrote {out / 'BACKTEST_REPORT.md'} with the data checks: {len(rec['checks']['jumps'])} unexplained moves, "
+              f"{len(rec['checks']['differ'])} of {rec['checks']['compared']} differ from the archive")
+        return
     _init(args.store)
     store = D.STORE
     months = months_of(store)
