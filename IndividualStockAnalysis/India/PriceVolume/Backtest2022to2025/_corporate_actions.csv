@@ -71,12 +71,14 @@ DIXON,2021-03-18,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2045,yes
 GFLLIMITED,2021-03-26,DEMERGER,demerger,0.7845,ex-date open / last close (approximate),0.7845,yes
 VISESHINFO,2021-04-05,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5,yes
 LIBAS,2021-04-06,BONUS 1:5,bonus,0.833333,stated ratio,0.8417,yes
+STYLAMIND,2021-04-12,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5013,yes
 FINPIPE,2021-04-15,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2019,yes
 SHARDAMOTR,2021-04-16,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2039,yes
 PAR,2021-04-27,BONUS 1:1,bonus,0.5,stated ratio,0.5248,yes
 VAIBHAVGBL,2021-05-07,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2026,yes
 ALKYLAMINE,2021-05-11,FV SPLT FRM RS 5 TO RS 2,split,0.4,stated ratio,0.4031,yes
 VISESHINFO,2021-05-17,not in NSE's file,consolidation,2.0,inferred from the price: a clean ratio on NSE and BSE alike,2.0,yes
+EQUIPPP,2021-05-20,not in NSE's file,consolidation,4.0,inferred from the price: a clean ratio on NSE and BSE alike,3.8889,yes
 IRCON,2021-05-20,BONUS 1:1,bonus,0.5,stated ratio,0.5033,yes
 KSOLVES,2021-06-04,BONUS 3:1/DIV-RS30 PERSH,bonus,0.25,stated ratio,0.2432,yes
 JAYBARMARU,2021-06-07,BONUS 1:1,bonus,0.5,stated ratio,0.5348,yes
@@ -96,6 +98,7 @@ GLOBE,2021-08-03,FVSPLT FRM RS 10 TO RS 2,split,0.066667,stated ratio,0.0698,yes
 GLOBE,2021-08-03,BONUS 2:1,bonus,0.066667,stated ratio,0.0698,yes
 DTIL,2021-08-05,BONUS 1:2,bonus,0.666667,stated ratio,0.6332,yes
 DVL,2021-08-05,BONUS 1:2,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,1.0085,NO
+CSLFINANCE,2021-08-09,not in NSE's file,split,0.4,inferred from the price: a clean ratio on NSE and BSE alike,0.3996,yes
 DHARAN,2021-08-12,BONUS 4:1,bonus,0.1,stated ratio,0.1049,yes
 DHARAN,2021-08-12,FVSPLT FRM RS 2 TO RE 1,split,0.1,stated ratio,0.1049,yes
 SAGCEM,2021-08-17,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2035,yes
@@ -115,11 +118,18 @@ CESC,2021-09-17,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1014,yes
 LIBAS,2021-09-21,BONUS 1:5,bonus,0.833333,stated ratio,0.8741,yes
 ARTEMISMED,2021-09-23,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1015,yes
 KPRMILL,2021-09-24,FVSPLT FRM RS 5 TO RE 1,split,0.2,stated ratio,0.2031,yes
+INDOBORAX,2021-09-27,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1023,yes
+BAJAJHCARE,2021-09-28,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5095,yes
 CLEDUCATE,2021-09-30,FVSPLT FRM RS 10 TO RS 5,split,0.5,stated ratio,0.5098,yes
 AFFLE,2021-10-07,FVSPLT FRM RS 10TO RS 2,split,0.2,stated ratio,0.2027,yes
 WEL,2021-10-07,BONUS 3:5 (stated ex-date 2021-10-06; first trade after it),bonus,0.625,stated ratio,0.6561,yes
+DCMSRIND,2021-10-08,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2063,yes
 THEJO,2021-10-12,BONUS 2:1,bonus,0.333333,stated ratio,0.3578,yes
+GOYALALUM,2021-10-13,not in NSE's file,split,0.666667,inferred from the price: a clean ratio on NSE and BSE alike,0.6619,yes
+JTLIND,2021-10-13,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2026,yes
 SRF,2021-10-13,BONUS 4:1,bonus,0.2,stated ratio,0.2037,yes
+TRU,2021-10-13,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.198,yes
+AIIL,2021-10-20,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1036,yes
 VISHWARAJ,2021-10-21,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.1984,yes
 GPIL,2021-10-26,FVSPLT FRM RS 10 TO RS 5,split,0.25,stated ratio,0.2582,yes
 GPIL,2021-10-26,BONUS 1:1,bonus,0.25,stated ratio,0.2582,yes
@@ -139,14 +149,18 @@ PTL,2021-12-23,FVSPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.4955,yes
 ANDHRSUGAR,2021-12-30,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.1937,yes
 IMFA,2022-01-07,BONUS 1:1,bonus,0.5,stated ratio,0.5031,yes
 IPCALAB,2022-01-10,FVSPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.5109,yes
+AXITA,2022-01-11,not in NSE's file,split,0.666667,inferred from the price: a clean ratio on NSE and BSE alike,0.6635,yes
 GMRAIRPORT,2022-01-11,DEMERGER,demerger,0.903,ex-date open / last close (approximate),0.903,yes
+INDOAMIN,2022-01-13,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5018,yes
 ONEPOINT,2022-01-13,BONUS 1:2,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,1.0202,NO
 ONEPOINT,2022-01-13,FVSPLT FRM RS 10 TO RS 2,split,,NOT APPLIED: the price did not move — a superseded ex-date,1.0202,NO
 MOTHERSON,2022-01-14,DEMERGER,demerger,0.8303,ex-date open / last close (approximate),0.8303,yes
+ELDEHSG,2022-01-17,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2057,yes
 ONEPOINT,2022-01-18,FVSPLT FRM RS 10 TO RS 2,split,0.133333,stated ratio,0.1396,yes
 ONEPOINT,2022-01-18,BONUS 1:2,bonus,0.133333,stated ratio,0.1396,yes
 AURIGROW,2022-01-20,BONUS 1:1,bonus,0.5,stated ratio,0.5248,yes
 AAKASH,2022-02-03,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1042,yes
+ESSENTIA,2022-02-07,not in NSE's file,split,0.333333,inferred from the price: a clean ratio on NSE and BSE alike,0.3327,yes
 SCHAEFFLER,2022-02-08,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2004,yes
 GREENLAM,2022-02-10,FVSPLT FRM RS 5TO RE 1,split,0.2,stated ratio,0.2004,yes
 JBMA,2022-02-21,FVSPLT FRM RS 5 TO RS 2,split,0.4,stated ratio,0.4055,yes
@@ -182,6 +196,7 @@ TIPSMUSIC,2022-05-19,DEMERGER,demerger,0.8572,ex-date open / last close (approxi
 VBL,2022-06-06,BONUS 1:2,bonus,0.666667,stated ratio,0.6814,yes
 AUBANK,2022-06-09,BONUS 1:1,bonus,0.5,stated ratio,0.5045,yes
 COSMOFIRST,2022-06-16,BONUS 1:2,bonus,0.666667,stated ratio,0.6981,yes
+AVANTEL,2022-06-17,not in NSE's file,split,0.25,inferred from the price: a clean ratio on NSE and BSE alike,0.2545,yes
 OSIAHYPER,2022-06-20,BONUS 3:5,bonus,0.625,stated ratio,0.7484,NO
 AJANTPHARM,2022-06-22,not in NSE's file,split,0.666667,inferred from the price: a clean ratio on NSE and BSE alike,0.6845,yes
 NAZARA,2022-06-24,BONUS 1:1,bonus,0.5,stated ratio,0.5529,yes
@@ -196,18 +211,23 @@ GMMPFAUDLR,2022-07-11,BONUS 2:1,bonus,0.333333,stated ratio,0.3498,yes
 STEELXIND,2022-07-12,FV SPLT FRM RS10 TO RE 1,split,0.1,stated ratio,0.0993,yes
 RGL,2022-07-19,FVSPLT FRM RS10 TO RS2,split,0.2,stated ratio,0.2002,yes
 HNDFDS,2022-07-21,FVSPLT FRM RS10 TO RS2,split,0.2,stated ratio,0.2034,yes
+PTCIL,2022-07-21,not in NSE's file,split,0.4,inferred from the price: a clean ratio on NSE and BSE alike,0.3983,yes
 HARDWYN,2022-07-25,BONUS 1:2,bonus,0.666667,stated ratio,0.6999,yes
+SANDUMA,2022-07-26,not in NSE's file,split,0.375,inferred from the price: a clean ratio on NSE and BSE alike,0.3798,yes
 TATASTEEL,2022-07-28,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1023,yes
 RECLTD,2022-08-17,BONUS 1:3,bonus,0.75,stated ratio,0.7536,yes
 MGEL,2022-08-18,FV SPLT FRM RS 10 TO 2,split,0.2,stated ratio,0.2012,yes
 IBULLSLTD,2022-08-25,DEMERGER,demerger,1.0499,ex-date open / last close (approximate),1.0499,yes
 RAMASTEEL,2022-08-25,FV SPLT FRM RS 5 TO RE 1,split,0.2,stated ratio,0.2009,yes
+PDSL,2022-08-26,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2033,yes
 KRITIKA,2022-08-29,FVSPLT FRM RS 10 TO RS 2,split,,NOT APPLIED: the price did not move — a superseded ex-date,1.0497,NO
+KRITIKA,2022-08-30,FVSPLT FRM RS 10 TO RS 2,split,0.2,"reviewed by hand: NSE states the split ex 2022-08-29 but the price moves a session later: ₹140.50 to ₹29.50 on 2022-08-30 (0.21, a clean 1:5); not on BSE, so the price rule could not confirm it",,
 PEL,2022-08-30,DEMERGER,demerger,0.5477,ex-date open / last close (approximate),0.5477,yes
 ATALREAL,2022-09-01,BONUS 2:1,bonus,0.333333,stated ratio,0.3953,NO
 IBULLSLTD,2022-09-01,DEMERGER,demerger,0.8829,ex-date open / last close (approximate),0.8829,yes
 ICICIBANKN,2022-09-01,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.0986,yes
 ITIETF,2022-09-01,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.102,yes
+SKYGOLD,2022-09-01,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5026,yes
 SOTL,2022-09-01,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2014,yes
 PAVNAIND,2022-09-05,BONUS 1:1,bonus,0.5,stated ratio,0.5074,yes
 DANGEE,2022-09-06,BONUS 1:2,bonus,0.066667,stated ratio,0.0799,NO
@@ -230,6 +250,7 @@ SAKSOFT,2022-09-23,FV SPLT FRM RS10 TO RE 1,split,0.1,stated ratio,0.0957,yes
 BHARATGEAR,2022-09-27,BONUS 1:2,bonus,0.666667,stated ratio,0.6837,yes
 LANDSMILL,2022-09-28,FV SPLT FRM RS 10 TO RE 1,split,0.066667,stated ratio,0.0739,yes
 LANDSMILL,2022-09-28,BONUS 1:2,bonus,0.066667,stated ratio,0.0739,yes
+POCL,2022-09-28,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.4994,yes
 RAMRAT,2022-09-28,BONUS 1:1,bonus,0.5,stated ratio,0.5046,yes
 INSECTICID,2022-09-30,BONUS 1:2,bonus,0.666667,stated ratio,0.7337,yes
 MOTHERSON,2022-10-03,BONUS 1:2,bonus,0.666667,stated ratio,0.6872,yes
@@ -270,6 +291,7 @@ NRL,2022-12-23,BONUS 1:1,bonus,0.5,stated ratio,0.5538,yes
 FILATEX,2022-12-27,FV SPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.5183,yes
 RAMASTEEL,2023-01-06,BONUS 4:1,bonus,0.2,stated ratio,0.2198,yes
 SPLPETRO,2023-01-06,FV SPLT FRM RS 4 TO RS 2,split,0.5,stated ratio,0.5007,yes
+SUPPETRO,2023-01-06,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.501,yes
 VISHNU,2023-01-13,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2001,yes
 KPIGREEN,2023-01-18,BONUS 1:1,bonus,0.5,stated ratio,0.5204,yes
 HERITGFOOD,2023-01-20,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.4976,yes
@@ -278,6 +300,7 @@ SERVOTECH,2023-02-03,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.1898,yes
 ACCURACY,2023-02-15,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1059,yes
 IRB,2023-02-22,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1022,yes
 360ONE,2023-03-02,not in NSE's file,split,0.25,inferred from the price: a clean ratio on NSE and BSE alike,0.2487,yes
+KPEL,2023-03-10,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.4977,yes
 OSIAHYPER,2023-03-13,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.0995,yes
 ASTRAL,2023-03-14,BONUS 1:3,bonus,0.75,stated ratio,0.756,yes
 MEDICO,2023-03-16,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.1985,yes
@@ -286,6 +309,7 @@ MIRZAINT,2023-03-29,DEMERGER,demerger,0.1305,ex-date open / last close (approxim
 SCI,2023-03-31,DEMERGER,demerger,0.7758,ex-date open / last close (approximate),0.7758,yes
 GHCL,2023-04-06,DEMERGER,demerger,0.9388,ex-date open / last close (approximate),0.9388,yes
 DEEPINDS,2023-04-10,FVSPLT FRM RS 10 TO RS 5,split,0.5,stated ratio,0.5045,yes
+MUFIN,2023-04-13,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5045,yes
 ALLCARGO,2023-04-18,DEMERGER,demerger,0.7523,ex-date open / last close (approximate),0.7523,yes
 TIPSMUSIC,2023-04-21,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1014,yes
 GOYALALUM,2023-04-25,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1007,yes
@@ -310,6 +334,7 @@ KANSAINER,2023-07-04,BONUS 1:2,bonus,0.666667,stated ratio,0.6955,yes
 BEPL,2023-07-05,BONUS 1:2,bonus,0.666667,stated ratio,0.691,yes
 SADHNANIQ,2023-07-05,BONUS 2:9,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,0.9473,NO
 APTECHT,2023-07-06,BONUS 2:5,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,1.0033,NO
+MUFIN,2023-07-07,not in NSE's file,split,0.333333,inferred from the price: a clean ratio on NSE and BSE alike,0.344,yes
 ROTO,2023-07-07,BONUS 1:1,bonus,0.5,stated ratio,0.5159,yes
 APTECHT,2023-07-14,BONUS 2:5,bonus,0.714286,stated ratio,0.7592,yes
 THANGAMAYL,2023-07-17,BONUS 1:1,bonus,0.5,stated ratio,0.5252,yes
@@ -324,7 +349,9 @@ SERVOTECH,2023-07-28,FVSPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.525,yes
 AKSHAR,2023-07-31,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.104,yes
 NINSYS,2023-08-03,not in NSE's file,split,0.6,inferred from the price: a clean ratio on NSE and BSE alike,0.5833,yes
 SARDAEN,2023-08-04,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1005,yes
+RPEL,2023-08-08,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5084,yes
 IRISDOREME,2023-08-11,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2034,yes
+AVANTEL,2023-08-14,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2034,yes
 OSWALSEEDS,2023-08-18,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2122,yes
 GNA,2023-09-01,BONUS 1:1,bonus,0.5,stated ratio,0.5169,yes
 SARVESHWAR,2023-09-05,FVSPLT FRM RS 10 TO RE 1,split,,NOT APPLIED: the price did not move — a superseded ex-date,1.0223,NO
@@ -340,6 +367,7 @@ SARVESHWAR,2023-09-15,BONUS 2:1,bonus,0.033333,stated ratio,0.0338,yes
 JBCHEPHARM,2023-09-18,FV SPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.4998,yes
 PFC,2023-09-21,BONUS 1:4,bonus,0.8,stated ratio,0.8003,yes
 BERGEPAINT,2023-09-22,BONUS 1:5,bonus,0.833333,stated ratio,0.8321,yes
+LANCER,2023-09-22,not in NSE's file,split,0.333333,inferred from the price: a clean ratio on NSE and BSE alike,0.3384,yes
 HAL,2023-09-28,FV SPLT FRM RS 10 TO RS 5,split,0.5,stated ratio,0.5042,yes
 HAL,2023-09-29,FV SPLT FRM RS 10 TO RS 5,split,,NOT APPLIED: the price did not move — a superseded ex-date,1.0047,NO
 FOCUS,2023-10-06,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2086,yes
@@ -359,6 +387,7 @@ HPAL,2023-11-09,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2011,yes
 MKPL,2023-11-10,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1007,yes
 ATALREAL,2023-11-16,FV SPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2097,yes
 SHAILY,2023-11-23,FV SPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2028,yes
+AVANTEL,2023-11-24,not in NSE's file,split,0.375,inferred from the price: a clean ratio on NSE and BSE alike,0.3662,yes
 BOROLTD,2023-12-05,DEMERGER,demerger,0.817,ex-date open / last close (approximate),0.817,yes
 SAFARI,2023-12-12,BONUS 1:1,bonus,0.5,stated ratio,0.5073,yes
 SONATSOFTW,2023-12-12,BONUS 1:1,bonus,0.5,stated ratio,0.5034,yes
@@ -388,6 +417,7 @@ RPPL,2024-02-26,BONUS 2:1,bonus,0.333333,stated ratio,0.359,yes
 DRCSYSTEMS,2024-02-27,BONUS 2:1,bonus,0.333333,stated ratio,0.3396,yes
 FIEMIND,2024-02-28,BONUS 1:1,bonus,0.5,stated ratio,0.5194,yes
 AUTOIETF,2024-03-01,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1017,yes
+ICICILOVOL,2024-03-01,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1027,yes
 PVTBANIETF,2024-03-01,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1028,yes
 CGCL,2024-03-05,FV SPLT FRM RS 2 TO RE 1,split,0.25,stated ratio,0.2655,yes
 CGCL,2024-03-05,BONUS 1:1,bonus,0.25,stated ratio,0.2655,yes
@@ -402,7 +432,7 @@ REFEX,2024-03-22,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2012,yes
 PERSISTENT,2024-03-28,FV SPLT FRM RS10 TO RS 5,split,0.5,stated ratio,0.5024,yes
 CUPID,2024-04-04,FVSPLT FRM RS 10 TO RE 1,split,0.05,stated ratio,0.0525,yes
 CUPID,2024-04-04,BONUS 1:1,bonus,0.05,stated ratio,0.0525,yes
-BESTAGRO,2024-04-10,not in NSE's file,split,0.6,inferred from the price: a clean ratio on NSE and BSE alike,0.5911,yes
+GRAUWEIL,2024-04-10,not in NSE's file,split,0.5,inferred from the price: a clean ratio on NSE and BSE alike,0.5026,yes
 SBGLP,2024-04-18,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1018,yes
 ANUP,2024-04-23,BONUS 1:1,bonus,0.5,stated ratio,0.52,yes
 BBL,2024-04-24,FV SPLT FRM RS 10 TO RS 5,split,0.5,stated ratio,0.5048,yes
@@ -410,6 +440,7 @@ BHAGCHEM,2024-05-02,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1013,yes
 SEMAC,2024-05-03,DEMERGER,demerger,0.6806,ex-date open / last close (approximate),0.6806,yes
 ALPL30IETF,2024-05-10,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1198,NO
 FMCGIETF,2024-05-10,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1,yes
+ICICINF100,2024-05-10,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1003,yes
 MIDCAPIETF,2024-05-10,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1042,yes
 CANBK,2024-05-15,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2052,yes
 INOXWIND,2024-05-17,BONUS 3:1,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,1.0153,NO
@@ -421,6 +452,7 @@ BALAXI,2024-05-30,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2044,yes
 DAVANGERE,2024-05-31,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1,yes
 MOTILALOFS,2024-06-10,BONUS 3:1,bonus,0.25,stated ratio,0.2699,yes
 SANOFI,2024-06-13,DEMERGER,demerger,0.6255,ex-date open / last close (approximate),0.6255,yes
+KAMOPAINTS,2024-06-14,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2062,yes
 BPCL,2024-06-21,BONUS 1:1,bonus,0.5,stated ratio,0.5078,yes
 HINDPETRO,2024-06-21,BONUS 1:2,bonus,0.666667,stated ratio,0.6688,yes
 PREMEXPLN,2024-06-21,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2041,yes
@@ -445,6 +477,7 @@ SAKUMA,2024-08-09,BONUS 4:1,bonus,0.2,stated ratio,0.2374,NO
 GRPLTD,2024-08-12,BONUS 3:1,bonus,0.25,stated ratio,0.2624,yes
 EIHAHOTELS,2024-08-13,BONUS 1:1,bonus,0.5,stated ratio,0.5077,yes
 CDSL,2024-08-23,BONUS 1:1,bonus,0.5,stated ratio,0.5176,yes
+AVL,2024-08-27,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1013,yes
 VSTIND,2024-08-30,BONUS 10:1,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,1.0028,NO
 SAPPHIRE,2024-09-05,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2085,yes
 VSTIND,2024-09-06,BONUS 10:1,bonus,0.090909,stated ratio,0.1065,NO
@@ -459,7 +492,7 @@ RPPL,2024-09-17,FVSPLT FRM RS 10 TO RS 5,split,0.5,stated ratio,0.5093,yes
 RPPL,2024-09-18,FVSPLT FRM RS 10 TO RS 5,split,,NOT APPLIED: the price did not move — a superseded ex-date,0.9947,NO
 NDL,2024-09-19,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1042,yes
 SAKSOFT,2024-09-19,BONUS 1:4,bonus,0.8,stated ratio,0.8945,yes
-AXITA,2024-09-20,BONUS 1:3,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,0.8661,NO
+AXITA,2024-09-20,BONUS 1:3,bonus,0.75,"reviewed by hand: NSE states BONUS 1:3 ex 2024-09-20; the stock opened 13% lower and its low (₹17.04) was under the 20% band from the unadjusted close (₹17.27) — the exchange's base price was cut for the bonus, and the stock rose about 7% from it",,
 MINDTECK,2024-09-20,BONUS 1:4,bonus,0.8,stated ratio,0.7841,yes
 PHOENIXLTD,2024-09-20,BONUS 1:1,bonus,0.5,stated ratio,0.5153,yes
 RITES,2024-09-20,BONUS 1:1,bonus,0.5,stated ratio,0.5209,yes
@@ -478,6 +511,7 @@ SUKHJITS,2024-10-25,FVSPLT FRM RS 10 TO RS 5,split,0.5,stated ratio,0.492,yes
 DRREDDY,2024-10-28,FV SPLT FRM RS 5 TO RE 1,split,0.2,stated ratio,0.2026,yes
 RELIANCE,2024-10-28,BONUS 1:1,bonus,0.5,stated ratio,0.5034,yes
 JASH,2024-10-30,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2,yes
+MASTERTR,2024-10-30,not in NSE's file,split,0.2,inferred from the price: a clean ratio on NSE and BSE alike,0.2055,yes
 PREMIERPOL,2024-11-05,FV SPLT FRM RS 5 TO RE 1,split,0.2,stated ratio,0.2092,yes
 MOTISONS,2024-11-08,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1015,yes
 ROTO,2024-11-08,FVSPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.5062,yes
@@ -573,6 +607,7 @@ KARURVYSYA,2025-08-26,BONUS 1:5,bonus,0.833333,stated ratio,0.8712,yes
 STEELCAS,2025-08-29,FVSPLT FRM RS 5 TO RE 1,split,0.2,stated ratio,0.1973,yes
 PAVNAIND,2025-09-01,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.1013,yes
 PATANJALI,2025-09-11,BONUS 2:1,bonus,0.333333,stated ratio,0.3345,yes
+RUCHI,2025-09-11,not in NSE's file,split,0.333333,inferred from the price: a clean ratio on NSE and BSE alike,0.3336,yes
 GODFRYPHLP,2025-09-16,BONUS 2:1,bonus,0.333333,stated ratio,0.3423,yes
 ZYDUSWELL,2025-09-18,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2024,yes
 TFCILTD,2025-09-19,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2,yes
@@ -639,7 +674,6 @@ KILITCH,2026-03-24,BONUS 1:1,bonus,0.5,stated ratio,0.4847,yes
 V2RETAIL,2026-03-25,FV SPLT FRM RS 10 TO 1,split,0.1,stated ratio,0.1012,yes
 HIRECT,2026-03-27,BONUS 1:1,bonus,0.5,stated ratio,0.4975,yes
 IRB,2026-03-30,BONUS 1:1,bonus,0.5,stated ratio,0.5023,yes
-GRAUWEIL,2026-04-20,not in NSE's file,split,0.6,inferred from the price: a clean ratio on NSE and BSE alike,0.5926,yes
 VEDL,2026-04-30,DEMERGER,demerger,0.3742,ex-date open / last close (approximate),0.3742,yes
 LICI,2026-05-29,BONUS 1:1,bonus,0.5,stated ratio,0.5031,yes
 ANANDRATHI,2026-06-03,BONUS 1:1,bonus,0.5,stated ratio,0.5029,yes
@@ -647,6 +681,7 @@ TRENT,2026-06-04,BONUS 1:2,bonus,0.666667,stated ratio,0.6647,yes
 E2E,2026-06-05,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.105,yes
 CUB,2026-06-12,BONUS 1:3,bonus,0.75,stated ratio,0.7687,yes
 BRIGADE,2026-06-17,BONUS 1:3,bonus,0.75,stated ratio,0.7771,yes
+WABCOINDIA,2026-06-24,not in NSE's file,split,0.166667,inferred from the price: a clean ratio on NSE and BSE alike,0.1651,yes
 ZFCVINDIA,2026-06-24,BONUS 5:1,bonus,0.166667,stated ratio,0.1749,yes
 GUJENERGY,2026-07-02,DEMERGER,demerger,0.8529,ex-date open / last close (approximate),0.8529,yes
 KRISHANA,2026-07-03,FV SPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2032,yes
@@ -660,7 +695,6 @@ HARDWYN,2026-07-28,BONUS 2:5,bonus,0.714286,stated ratio,0.762,yes
 INOXGREEN,2026-07-31,DEMERGER,demerger,0.9929,ex-date open / last close (approximate),0.9929,yes
 TEMBO,2026-08-05,FVSPLT FRM RS 10 TO RE 1,split,0.1,stated ratio,0.104,yes
 GENESYS,2026-08-06,not in NSE's file,split,0.666667,inferred from the price: a clean ratio on NSE and BSE alike,0.6542,yes
-WATERBASE,2026-08-17,not in NSE's file,split,0.6,inferred from the price: a clean ratio on NSE and BSE alike,0.6208,yes
 KIRLPNU,2026-08-18,FVSPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.5011,yes
 GOODLUCK,2026-08-21,BONUS 2:1,bonus,0.333333,stated ratio,0.3426,yes
 TDPOWERSYS,2026-08-24,FVSPLT FRM RS 2 TO RE 1,split,0.5,stated ratio,0.505,yes
