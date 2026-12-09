@@ -344,7 +344,7 @@ def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list
         w = csv.writer(fh)
         w.writerow(["symbol", "company", "group", "rank", "industry", "broad_industry", "lender", "basis", "latest_quarter", "eps",
                     "eps_growth", "sales_growth", "opm", "opm_year_ago", "eps_cagr_3y", "roe", "roe_year", "qualifies", "failed_core",
-                    "strengtheners", "hold", "accelerating", "eps_70"] + keys)
+                    "strengtheners", "hold", "accelerating", "eps_70"] + [f"rule_{k}" for k in keys])
         for r in sorted(rs, key=lambda r: r["symbol"]):
             res = {x["key"]: x["result"] for x in r["checks"]}
             w.writerow([r["symbol"], r["company"], r["group"], r["rank"] or "", r["industry"], r["broad_industry"], r["lender"], r["basis"],

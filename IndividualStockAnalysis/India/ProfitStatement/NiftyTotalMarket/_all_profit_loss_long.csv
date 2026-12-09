@@ -1,4 +1,365 @@
 nse_symbol,year,line_item,parent_line_item,value
+360ONE,Mar 2018,Sales,,1705.0
+360ONE,Mar 2019,Sales,,1578.0
+360ONE,Mar 2020,Sales,,1521.0
+360ONE,Mar 2021,Sales,,1654.0
+360ONE,Mar 2022,Sales,,2072.0
+360ONE,Mar 2023,Sales,,2057.0
+360ONE,Mar 2024,Sales,,2921.0
+360ONE,Mar 2025,Sales,,3684.0
+360ONE,Mar 2026,Sales,,4470.0
+360ONE,Mar 2018,Expenses,,652.0
+360ONE,Mar 2019,Expenses,,589.0
+360ONE,Mar 2020,Expenses,,698.0
+360ONE,Mar 2021,Expenses,,715.0
+360ONE,Mar 2022,Expenses,,915.0
+360ONE,Mar 2023,Expenses,,766.0
+360ONE,Mar 2024,Expenses,,1216.0
+360ONE,Mar 2025,Expenses,,1292.0
+360ONE,Mar 2026,Expenses,,1655.0
+360ONE,Mar 2018,Operating Profit,,1053.0
+360ONE,Mar 2019,Operating Profit,,990.0
+360ONE,Mar 2020,Operating Profit,,823.0
+360ONE,Mar 2021,Operating Profit,,939.0
+360ONE,Mar 2022,Operating Profit,,1157.0
+360ONE,Mar 2023,Operating Profit,,1291.0
+360ONE,Mar 2024,Operating Profit,,1705.0
+360ONE,Mar 2025,Operating Profit,,2391.0
+360ONE,Mar 2026,Operating Profit,,2815.0
+360ONE,Mar 2018,OPM %,,62.0
+360ONE,Mar 2019,OPM %,,63.0
+360ONE,Mar 2020,OPM %,,54.0
+360ONE,Mar 2021,OPM %,,57.0
+360ONE,Mar 2022,OPM %,,56.0
+360ONE,Mar 2023,OPM %,,63.0
+360ONE,Mar 2024,OPM %,,58.0
+360ONE,Mar 2025,OPM %,,65.0
+360ONE,Mar 2026,OPM %,,63.0
+360ONE,Mar 2018,Other Income,,10.0
+360ONE,Mar 2019,Other Income,,1.0
+360ONE,Mar 2020,Other Income,,6.0
+360ONE,Mar 2021,Other Income,,2.0
+360ONE,Mar 2022,Other Income,,6.0
+360ONE,Mar 2023,Other Income,,5.0
+360ONE,Mar 2024,Other Income,,4.0
+360ONE,Mar 2025,Other Income,,-87.0
+360ONE,Mar 2026,Other Income,,7.0
+360ONE,Mar 2018,Interest,,559.0
+360ONE,Mar 2019,Interest,,431.0
+360ONE,Mar 2020,Interest,,502.0
+360ONE,Mar 2021,Interest,,414.0
+360ONE,Mar 2022,Interest,,370.0
+360ONE,Mar 2023,Interest,,399.0
+360ONE,Mar 2024,Interest,,643.0
+360ONE,Mar 2025,Interest,,887.0
+360ONE,Mar 2026,Interest,,1090.0
+360ONE,Mar 2018,Depreciation,,14.0
+360ONE,Mar 2019,Depreciation,,22.0
+360ONE,Mar 2020,Depreciation,,41.0
+360ONE,Mar 2021,Depreciation,,43.0
+360ONE,Mar 2022,Depreciation,,42.0
+360ONE,Mar 2023,Depreciation,,46.0
+360ONE,Mar 2024,Depreciation,,57.0
+360ONE,Mar 2025,Depreciation,,71.0
+360ONE,Mar 2026,Depreciation,,155.0
+360ONE,Mar 2018,Profit before tax,,490.0
+360ONE,Mar 2019,Profit before tax,,538.0
+360ONE,Mar 2020,Profit before tax,,286.0
+360ONE,Mar 2021,Profit before tax,,485.0
+360ONE,Mar 2022,Profit before tax,,751.0
+360ONE,Mar 2023,Profit before tax,,850.0
+360ONE,Mar 2024,Profit before tax,,1009.0
+360ONE,Mar 2025,Profit before tax,,1347.0
+360ONE,Mar 2026,Profit before tax,,1577.0
+360ONE,Mar 2018,Tax %,,22.0
+360ONE,Mar 2019,Tax %,,30.0
+360ONE,Mar 2020,Tax %,,30.0
+360ONE,Mar 2021,Tax %,,24.0
+360ONE,Mar 2022,Tax %,,23.0
+360ONE,Mar 2023,Tax %,,23.0
+360ONE,Mar 2024,Tax %,,20.0
+360ONE,Mar 2025,Tax %,,25.0
+360ONE,Mar 2026,Tax %,,23.0
+360ONE,Mar 2018,Net Profit,,380.0
+360ONE,Mar 2019,Net Profit,,375.0
+360ONE,Mar 2020,Net Profit,,201.0
+360ONE,Mar 2021,Net Profit,,369.0
+360ONE,Mar 2022,Net Profit,,578.0
+360ONE,Mar 2023,Net Profit,,658.0
+360ONE,Mar 2024,Net Profit,,804.0
+360ONE,Mar 2025,Net Profit,,1015.0
+360ONE,Mar 2026,Net Profit,,1216.0
+360ONE,Mar 2018,EPS in Rs,,18.48
+360ONE,Mar 2019,EPS in Rs,,22.41
+360ONE,Mar 2020,EPS in Rs,,25.83
+360ONE,Mar 2021,EPS in Rs,,29.94
+360ONE,Mar 2022,EPS in Rs,,30.68
+360ONE,Mar 2023,EPS in Rs,,
+360ONE,Mar 2024,EPS in Rs,,
+360ONE,Mar 2025,EPS in Rs,,
+360ONE,Mar 2026,EPS in Rs,,
+360ONE,Mar 2018,Dividend Payout %,,19.0
+360ONE,Mar 2019,Dividend Payout %,,23.0
+360ONE,Mar 2020,Dividend Payout %,,87.0
+360ONE,Mar 2021,Dividend Payout %,,167.0
+360ONE,Mar 2022,Dividend Payout %,,84.0
+360ONE,Mar 2023,Dividend Payout %,,373.0
+360ONE,Mar 2024,Dividend Payout %,,74.0
+360ONE,Mar 2025,Dividend Payout %,,23.0
+360ONE,Mar 2026,Dividend Payout %,,40.0
+360ONE,Mar 2018,Material Cost %,Expenses,0.0
+360ONE,Mar 2019,Material Cost %,Expenses,0.05
+360ONE,Mar 2020,Material Cost %,Expenses,2.76
+360ONE,Mar 2021,Material Cost %,Expenses,3.25
+360ONE,Mar 2022,Material Cost %,Expenses,0.0
+360ONE,Mar 2023,Material Cost %,Expenses,0.0
+360ONE,Mar 2024,Material Cost %,Expenses,5.14
+360ONE,Mar 2025,Material Cost %,Expenses,0.0
+360ONE,Mar 2026,Material Cost %,Expenses,0.0
+360ONE,Mar 2018,Employee Cost %,Expenses,22.92
+360ONE,Mar 2019,Employee Cost %,Expenses,21.08
+360ONE,Mar 2020,Employee Cost %,Expenses,24.62
+360ONE,Mar 2021,Employee Cost %,Expenses,24.83
+360ONE,Mar 2022,Employee Cost %,Expenses,28.62
+360ONE,Mar 2023,Employee Cost %,Expenses,24.75
+360ONE,Mar 2024,Employee Cost %,Expenses,23.62
+360ONE,Mar 2025,Employee Cost %,Expenses,24.12
+360ONE,Mar 2026,Employee Cost %,Expenses,25.44
+360ONE,Mar 2018,Other Expenses %,Expenses,15.34
+360ONE,Mar 2019,Other Expenses %,Expenses,16.17
+360ONE,Mar 2020,Other Expenses %,Expenses,18.49
+360ONE,Mar 2021,Other Expenses %,Expenses,15.15
+360ONE,Mar 2022,Other Expenses %,Expenses,15.54
+360ONE,Mar 2023,Other Expenses %,Expenses,12.48
+360ONE,Mar 2024,Other Expenses %,Expenses,12.88
+360ONE,Mar 2025,Other Expenses %,Expenses,10.96
+360ONE,Mar 2026,Other Expenses %,Expenses,11.58
+360ONE,Mar 2018,Exceptional items,Other Income,0.05
+360ONE,Mar 2019,Exceptional items,Other Income,-0.08
+360ONE,Mar 2020,Exceptional items,Other Income,-0.94
+360ONE,Mar 2021,Exceptional items,Other Income,-2.39
+360ONE,Mar 2022,Exceptional items,Other Income,-0.08
+360ONE,Mar 2023,Exceptional items,Other Income,0.01
+360ONE,Mar 2024,Exceptional items,Other Income,0.04
+360ONE,Mar 2025,Exceptional items,Other Income,-87.59
+360ONE,Mar 2026,Exceptional items,Other Income,0.22
+360ONE,Mar 2018,Other income normal,Other Income,9.62
+360ONE,Mar 2019,Other income normal,Other Income,0.94
+360ONE,Mar 2020,Other income normal,Other Income,6.71
+360ONE,Mar 2021,Other income normal,Other Income,4.7
+360ONE,Mar 2022,Other income normal,Other Income,5.97
+360ONE,Mar 2023,Other income normal,Other Income,4.88
+360ONE,Mar 2024,Other income normal,Other Income,3.78
+360ONE,Mar 2025,Other income normal,Other Income,0.49
+360ONE,Mar 2026,Other income normal,Other Income,6.9
+360ONE,Mar 2018,Minority share,Net Profit,0.0
+360ONE,Mar 2019,Minority share,Net Profit,0.0
+360ONE,Mar 2020,Minority share,Net Profit,0.0
+360ONE,Mar 2021,Minority share,Net Profit,0.0
+360ONE,Mar 2022,Minority share,Net Profit,0.0
+360ONE,Mar 2023,Minority share,Net Profit,0.0
+360ONE,Mar 2024,Minority share,Net Profit,0.0
+360ONE,Mar 2025,Minority share,Net Profit,0.0
+360ONE,Mar 2026,Minority share,Net Profit,0.0
+360ONE,Mar 2018,Exceptional items AT,Net Profit,0.0
+360ONE,Mar 2019,Exceptional items AT,Net Profit,-0.0
+360ONE,Mar 2020,Exceptional items AT,Net Profit,-1.0
+360ONE,Mar 2021,Exceptional items AT,Net Profit,-2.0
+360ONE,Mar 2022,Exceptional items AT,Net Profit,-0.0
+360ONE,Mar 2023,Exceptional items AT,Net Profit,0.0
+360ONE,Mar 2024,Exceptional items AT,Net Profit,0.0
+360ONE,Mar 2025,Exceptional items AT,Net Profit,-66.0
+360ONE,Mar 2026,Exceptional items AT,Net Profit,0.0
+360ONE,Mar 2018,Profit excl Excep,Net Profit,380.0
+360ONE,Mar 2019,Profit excl Excep,Net Profit,375.0
+360ONE,Mar 2020,Profit excl Excep,Net Profit,202.0
+360ONE,Mar 2021,Profit excl Excep,Net Profit,371.0
+360ONE,Mar 2022,Profit excl Excep,Net Profit,578.0
+360ONE,Mar 2023,Profit excl Excep,Net Profit,658.0
+360ONE,Mar 2024,Profit excl Excep,Net Profit,804.0
+360ONE,Mar 2025,Profit excl Excep,Net Profit,1081.0
+360ONE,Mar 2026,Profit excl Excep,Net Profit,1216.0
+360ONE,Mar 2018,Profit for PE,Net Profit,380.0
+360ONE,Mar 2019,Profit for PE,Net Profit,375.0
+360ONE,Mar 2020,Profit for PE,Net Profit,202.0
+360ONE,Mar 2021,Profit for PE,Net Profit,371.0
+360ONE,Mar 2022,Profit for PE,Net Profit,578.0
+360ONE,Mar 2023,Profit for PE,Net Profit,658.0
+360ONE,Mar 2024,Profit for PE,Net Profit,804.0
+360ONE,Mar 2025,Profit for PE,Net Profit,1081.0
+360ONE,Mar 2026,Profit for PE,Net Profit,1216.0
+360ONE,Mar 2018,Profit for EPS,Net Profit,380.0
+360ONE,Mar 2019,Profit for EPS,Net Profit,375.0
+360ONE,Mar 2020,Profit for EPS,Net Profit,201.0
+360ONE,Mar 2021,Profit for EPS,Net Profit,369.0
+360ONE,Mar 2022,Profit for EPS,Net Profit,578.0
+360ONE,Mar 2023,Profit for EPS,Net Profit,658.0
+360ONE,Mar 2024,Profit for EPS,Net Profit,804.0
+360ONE,Mar 2025,Profit for EPS,Net Profit,1015.0
+360ONE,Mar 2026,Profit for EPS,Net Profit,1216.0
+360ONE,Mar 2018,Profit Growth %,Net Profit,
+360ONE,Mar 2019,Profit Growth %,Net Profit,-1.0
+360ONE,Mar 2020,Profit Growth %,Net Profit,-46.0
+360ONE,Mar 2021,Profit Growth %,Net Profit,84.0
+360ONE,Mar 2022,Profit Growth %,Net Profit,56.0
+360ONE,Mar 2023,Profit Growth %,Net Profit,14.0
+360ONE,Mar 2024,Profit Growth %,Net Profit,22.0
+360ONE,Mar 2025,Profit Growth %,Net Profit,34.0
+360ONE,Mar 2026,Profit Growth %,Net Profit,12.0
+3MINDIA,Mar 2018,Sales,,2710.0
+3MINDIA,Mar 2019,Sales,,3017.0
+3MINDIA,Mar 2020,Sales,,2987.0
+3MINDIA,Mar 2021,Sales,,2605.0
+3MINDIA,Mar 2022,Sales,,3336.0
+3MINDIA,Mar 2023,Sales,,3959.0
+3MINDIA,Mar 2024,Sales,,4189.0
+3MINDIA,Mar 2018,Expenses,,2211.0
+3MINDIA,Mar 2019,Expenses,,2481.0
+3MINDIA,Mar 2020,Expenses,,2537.0
+3MINDIA,Mar 2021,Expenses,,2345.0
+3MINDIA,Mar 2022,Expenses,,2947.0
+3MINDIA,Mar 2023,Expenses,,3355.0
+3MINDIA,Mar 2024,Expenses,,3430.0
+3MINDIA,Mar 2018,Operating Profit,,499.0
+3MINDIA,Mar 2019,Operating Profit,,536.0
+3MINDIA,Mar 2020,Operating Profit,,450.0
+3MINDIA,Mar 2021,Operating Profit,,259.0
+3MINDIA,Mar 2022,Operating Profit,,389.0
+3MINDIA,Mar 2023,Operating Profit,,604.0
+3MINDIA,Mar 2024,Operating Profit,,759.0
+3MINDIA,Mar 2018,OPM %,,18.0
+3MINDIA,Mar 2019,OPM %,,18.0
+3MINDIA,Mar 2020,OPM %,,15.0
+3MINDIA,Mar 2021,OPM %,,10.0
+3MINDIA,Mar 2022,OPM %,,12.0
+3MINDIA,Mar 2023,OPM %,,15.0
+3MINDIA,Mar 2024,OPM %,,18.0
+3MINDIA,Mar 2018,Other Income,,55.0
+3MINDIA,Mar 2019,Other Income,,60.0
+3MINDIA,Mar 2020,Other Income,,46.0
+3MINDIA,Mar 2021,Other Income,,25.0
+3MINDIA,Mar 2022,Other Income,,37.0
+3MINDIA,Mar 2023,Other Income,,68.0
+3MINDIA,Mar 2024,Other Income,,78.0
+3MINDIA,Mar 2018,Interest,,2.0
+3MINDIA,Mar 2019,Interest,,1.0
+3MINDIA,Mar 2020,Interest,,4.0
+3MINDIA,Mar 2021,Interest,,2.0
+3MINDIA,Mar 2022,Interest,,4.0
+3MINDIA,Mar 2023,Interest,,7.0
+3MINDIA,Mar 2024,Interest,,3.0
+3MINDIA,Mar 2018,Depreciation,,44.0
+3MINDIA,Mar 2019,Depreciation,,44.0
+3MINDIA,Mar 2020,Depreciation,,59.0
+3MINDIA,Mar 2021,Depreciation,,62.0
+3MINDIA,Mar 2022,Depreciation,,55.0
+3MINDIA,Mar 2023,Depreciation,,58.0
+3MINDIA,Mar 2024,Depreciation,,53.0
+3MINDIA,Mar 2018,Profit before tax,,508.0
+3MINDIA,Mar 2019,Profit before tax,,551.0
+3MINDIA,Mar 2020,Profit before tax,,433.0
+3MINDIA,Mar 2021,Profit before tax,,220.0
+3MINDIA,Mar 2022,Profit before tax,,368.0
+3MINDIA,Mar 2023,Profit before tax,,607.0
+3MINDIA,Mar 2024,Profit before tax,,781.0
+3MINDIA,Mar 2018,Tax %,,34.0
+3MINDIA,Mar 2019,Tax %,,33.0
+3MINDIA,Mar 2020,Tax %,,26.0
+3MINDIA,Mar 2021,Tax %,,26.0
+3MINDIA,Mar 2022,Tax %,,26.0
+3MINDIA,Mar 2023,Tax %,,26.0
+3MINDIA,Mar 2024,Tax %,,25.0
+3MINDIA,Mar 2018,Net Profit,,333.0
+3MINDIA,Mar 2019,Net Profit,,366.0
+3MINDIA,Mar 2020,Net Profit,,322.0
+3MINDIA,Mar 2021,Net Profit,,162.0
+3MINDIA,Mar 2022,Net Profit,,272.0
+3MINDIA,Mar 2023,Net Profit,,451.0
+3MINDIA,Mar 2024,Net Profit,,583.0
+3MINDIA,Mar 2018,EPS in Rs,,295.91
+3MINDIA,Mar 2019,EPS in Rs,,325.06
+3MINDIA,Mar 2020,EPS in Rs,,285.99
+3MINDIA,Mar 2021,EPS in Rs,,144.14
+3MINDIA,Mar 2022,EPS in Rs,,241.43
+3MINDIA,Mar 2023,EPS in Rs,,400.37
+3MINDIA,Mar 2024,EPS in Rs,,517.9
+3MINDIA,Mar 2018,Dividend Payout %,,0.0
+3MINDIA,Mar 2019,Dividend Payout %,,0.0
+3MINDIA,Mar 2020,Dividend Payout %,,0.0
+3MINDIA,Mar 2021,Dividend Payout %,,0.0
+3MINDIA,Mar 2022,Dividend Payout %,,0.0
+3MINDIA,Mar 2023,Dividend Payout %,,237.0
+3MINDIA,Mar 2024,Dividend Payout %,,132.0
+3MINDIA,Mar 2018,Material Cost %,Expenses,52.0
+3MINDIA,Mar 2019,Material Cost %,Expenses,53.0
+3MINDIA,Mar 2020,Material Cost %,Expenses,58.0
+3MINDIA,Mar 2021,Material Cost %,Expenses,61.0
+3MINDIA,Mar 2022,Material Cost %,Expenses,63.0
+3MINDIA,Mar 2023,Material Cost %,Expenses,62.0
+3MINDIA,Mar 2024,Material Cost %,Expenses,60.0
+3MINDIA,Mar 2018,Employee Cost %,Expenses,13.0
+3MINDIA,Mar 2019,Employee Cost %,Expenses,11.0
+3MINDIA,Mar 2020,Employee Cost %,Expenses,11.0
+3MINDIA,Mar 2021,Employee Cost %,Expenses,14.0
+3MINDIA,Mar 2022,Employee Cost %,Expenses,12.0
+3MINDIA,Mar 2023,Employee Cost %,Expenses,10.0
+3MINDIA,Mar 2024,Employee Cost %,Expenses,9.0
+3MINDIA,Mar 2018,Other Expenses %,Expenses,17.0
+3MINDIA,Mar 2019,Other Expenses %,Expenses,18.0
+3MINDIA,Mar 2020,Other Expenses %,Expenses,16.0
+3MINDIA,Mar 2021,Other Expenses %,Expenses,14.0
+3MINDIA,Mar 2022,Other Expenses %,Expenses,14.0
+3MINDIA,Mar 2023,Other Expenses %,Expenses,12.0
+3MINDIA,Mar 2024,Other Expenses %,Expenses,13.0
+3MINDIA,Mar 2018,Exceptional items,Other Income,-0.0
+3MINDIA,Mar 2019,Exceptional items,Other Income,0.0
+3MINDIA,Mar 2020,Exceptional items,Other Income,-0.0
+3MINDIA,Mar 2021,Exceptional items,Other Income,2.0
+3MINDIA,Mar 2022,Exceptional items,Other Income,2.0
+3MINDIA,Mar 2023,Exceptional items,Other Income,0.0
+3MINDIA,Mar 2024,Exceptional items,Other Income,1.0
+3MINDIA,Mar 2018,Other income normal,Other Income,55.0
+3MINDIA,Mar 2019,Other income normal,Other Income,59.0
+3MINDIA,Mar 2020,Other income normal,Other Income,46.0
+3MINDIA,Mar 2021,Other income normal,Other Income,23.0
+3MINDIA,Mar 2022,Other income normal,Other Income,36.0
+3MINDIA,Mar 2023,Other income normal,Other Income,68.0
+3MINDIA,Mar 2024,Other income normal,Other Income,78.0
+3MINDIA,Mar 2018,Exceptional items AT,Net Profit,-0.0
+3MINDIA,Mar 2019,Exceptional items AT,Net Profit,0.0
+3MINDIA,Mar 2020,Exceptional items AT,Net Profit,-0.0
+3MINDIA,Mar 2021,Exceptional items AT,Net Profit,1.0
+3MINDIA,Mar 2022,Exceptional items AT,Net Profit,1.0
+3MINDIA,Mar 2023,Exceptional items AT,Net Profit,0.0
+3MINDIA,Mar 2024,Exceptional items AT,Net Profit,1.0
+3MINDIA,Mar 2018,Profit excl Excep,Net Profit,333.0
+3MINDIA,Mar 2019,Profit excl Excep,Net Profit,366.0
+3MINDIA,Mar 2020,Profit excl Excep,Net Profit,322.0
+3MINDIA,Mar 2021,Profit excl Excep,Net Profit,161.0
+3MINDIA,Mar 2022,Profit excl Excep,Net Profit,271.0
+3MINDIA,Mar 2023,Profit excl Excep,Net Profit,451.0
+3MINDIA,Mar 2024,Profit excl Excep,Net Profit,583.0
+3MINDIA,Mar 2018,Profit for PE,Net Profit,333.0
+3MINDIA,Mar 2019,Profit for PE,Net Profit,366.0
+3MINDIA,Mar 2020,Profit for PE,Net Profit,322.0
+3MINDIA,Mar 2021,Profit for PE,Net Profit,161.0
+3MINDIA,Mar 2022,Profit for PE,Net Profit,271.0
+3MINDIA,Mar 2023,Profit for PE,Net Profit,451.0
+3MINDIA,Mar 2024,Profit for PE,Net Profit,583.0
+3MINDIA,Mar 2018,Profit for EPS,Net Profit,333.0
+3MINDIA,Mar 2019,Profit for EPS,Net Profit,366.0
+3MINDIA,Mar 2020,Profit for EPS,Net Profit,322.0
+3MINDIA,Mar 2021,Profit for EPS,Net Profit,162.0
+3MINDIA,Mar 2022,Profit for EPS,Net Profit,272.0
+3MINDIA,Mar 2023,Profit for EPS,Net Profit,451.0
+3MINDIA,Mar 2024,Profit for EPS,Net Profit,583.0
+3MINDIA,Mar 2018,Profit Growth %,Net Profit,
+3MINDIA,Mar 2019,Profit Growth %,Net Profit,10.0
+3MINDIA,Mar 2020,Profit Growth %,Net Profit,-12.0
+3MINDIA,Mar 2021,Profit Growth %,Net Profit,-50.0
+3MINDIA,Mar 2022,Profit Growth %,Net Profit,68.0
+3MINDIA,Mar 2023,Profit Growth %,Net Profit,66.0
+3MINDIA,Mar 2024,Profit Growth %,Net Profit,29.0
 AADHARHFC,Mar 2019,Revenue,,1266.0
 AADHARHFC,Mar 2020,Revenue,,1388.0
 AADHARHFC,Mar 2021,Revenue,,1575.0
@@ -71592,306 +71953,294 @@ HDFCLIFE,Mar 2023,Profit Growth %,Net Profit,3.0
 HDFCLIFE,Mar 2024,Profit Growth %,Net Profit,2.0
 HDFCLIFE,Mar 2025,Profit Growth %,Net Profit,29.0
 HDFCLIFE,Mar 2026,Profit Growth %,Net Profit,6.0
-HEG,Mar 2015,Sales,,1228.0
-HEG,Mar 2016,Sales,,870.0
-HEG,Mar 2017,Sales,,859.0
-HEG,Mar 2018,Sales,,2748.0
-HEG,Mar 2019,Sales,,6591.0
-HEG,Mar 2020,Sales,,2145.0
-HEG,Mar 2021,Sales,,1254.0
-HEG,Mar 2022,Sales,,2201.0
-HEG,Mar 2023,Sales,,2463.0
-HEG,Mar 2024,Sales,,2393.0
-HEG,Mar 2025,Sales,,2151.0
-HEG,Mar 2026,Sales,,2568.0
-HEG,Mar 2015,Expenses,,1046.0
-HEG,Mar 2016,Expenses,,733.0
-HEG,Mar 2017,Expenses,,778.0
-HEG,Mar 2018,Expenses,,1027.0
-HEG,Mar 2019,Expenses,,1930.0
-HEG,Mar 2020,Expenses,,2150.0
-HEG,Mar 2021,Expenses,,1308.0
-HEG,Mar 2022,Expenses,,1670.0
-HEG,Mar 2023,Expenses,,1844.0
-HEG,Mar 2024,Expenses,,2011.0
-HEG,Mar 2025,Expenses,,1891.0
-HEG,Mar 2026,Expenses,,2169.0
-HEG,Mar 2015,Operating Profit,,182.0
-HEG,Mar 2016,Operating Profit,,137.0
-HEG,Mar 2017,Operating Profit,,81.0
-HEG,Mar 2018,Operating Profit,,1721.0
-HEG,Mar 2019,Operating Profit,,4662.0
-HEG,Mar 2020,Operating Profit,,-5.0
-HEG,Mar 2021,Operating Profit,,-53.0
-HEG,Mar 2022,Operating Profit,,530.0
-HEG,Mar 2023,Operating Profit,,619.0
-HEG,Mar 2024,Operating Profit,,382.0
-HEG,Mar 2025,Operating Profit,,260.0
-HEG,Mar 2026,Operating Profit,,399.0
-HEG,Mar 2015,OPM %,,15.0
-HEG,Mar 2016,OPM %,,16.0
-HEG,Mar 2017,OPM %,,9.0
-HEG,Mar 2018,OPM %,,63.0
-HEG,Mar 2019,OPM %,,71.0
-HEG,Mar 2020,OPM %,,-0.2
-HEG,Mar 2021,OPM %,,-4.2
-HEG,Mar 2022,OPM %,,24.0
-HEG,Mar 2023,OPM %,,25.0
-HEG,Mar 2024,OPM %,,16.0
-HEG,Mar 2025,OPM %,,12.0
-HEG,Mar 2026,OPM %,,16.0
-HEG,Mar 2015,Other Income,,15.0
-HEG,Mar 2016,Other Income,,4.0
-HEG,Mar 2017,Other Income,,7.0
-HEG,Mar 2018,Other Income,,12.0
-HEG,Mar 2019,Other Income,,106.0
-HEG,Mar 2020,Other Income,,143.0
-HEG,Mar 2021,Other Income,,114.0
-HEG,Mar 2022,Other Income,,117.0
-HEG,Mar 2023,Other Income,,187.0
-HEG,Mar 2024,Other Income,,223.0
-HEG,Mar 2025,Other Income,,141.0
-HEG,Mar 2026,Other Income,,259.0
-HEG,Mar 2015,Interest,,77.0
-HEG,Mar 2016,Interest,,60.0
-HEG,Mar 2017,Interest,,55.0
-HEG,Mar 2018,Interest,,56.0
-HEG,Mar 2019,Interest,,18.0
-HEG,Mar 2020,Interest,,37.0
-HEG,Mar 2021,Interest,,11.0
-HEG,Mar 2022,Interest,,7.0
-HEG,Mar 2023,Interest,,26.0
-HEG,Mar 2024,Interest,,36.0
-HEG,Mar 2025,Interest,,39.0
-HEG,Mar 2026,Interest,,37.0
-HEG,Mar 2015,Depreciation,,75.0
-HEG,Mar 2016,Depreciation,,79.0
-HEG,Mar 2017,Depreciation,,74.0
-HEG,Mar 2018,Depreciation,,73.0
-HEG,Mar 2019,Depreciation,,72.0
-HEG,Mar 2020,Depreciation,,72.0
-HEG,Mar 2021,Depreciation,,73.0
-HEG,Mar 2022,Depreciation,,79.0
-HEG,Mar 2023,Depreciation,,102.0
-HEG,Mar 2024,Depreciation,,175.0
-HEG,Mar 2025,Depreciation,,201.0
-HEG,Mar 2026,Depreciation,,213.0
-HEG,Mar 2015,Profit before tax,,44.0
-HEG,Mar 2016,Profit before tax,,1.0
-HEG,Mar 2017,Profit before tax,,-41.0
-HEG,Mar 2018,Profit before tax,,1605.0
-HEG,Mar 2019,Profit before tax,,4677.0
-HEG,Mar 2020,Profit before tax,,29.0
-HEG,Mar 2021,Profit before tax,,-23.0
-HEG,Mar 2022,Profit before tax,,560.0
-HEG,Mar 2023,Profit before tax,,677.0
-HEG,Mar 2024,Profit before tax,,395.0
-HEG,Mar 2025,Profit before tax,,162.0
-HEG,Mar 2026,Profit before tax,,408.0
-HEG,Mar 2015,Tax %,,12.0
-HEG,Mar 2016,Tax %,,886.0
-HEG,Mar 2017,Tax %,,23.0
-HEG,Mar 2018,Tax %,,33.0
-HEG,Mar 2019,Tax %,,35.0
-HEG,Mar 2020,Tax %,,-82.0
-HEG,Mar 2021,Tax %,,-23.0
-HEG,Mar 2022,Tax %,,23.0
-HEG,Mar 2023,Tax %,,21.0
-HEG,Mar 2024,Tax %,,21.0
-HEG,Mar 2025,Tax %,,29.0
-HEG,Mar 2026,Tax %,,16.0
-HEG,Mar 2015,Net Profit,,36.0
-HEG,Mar 2016,Net Profit,,4.0
-HEG,Mar 2017,Net Profit,,-44.0
-HEG,Mar 2018,Net Profit,,1099.0
-HEG,Mar 2019,Net Profit,,3026.0
-HEG,Mar 2020,Net Profit,,68.0
-HEG,Mar 2021,Net Profit,,-18.0
-HEG,Mar 2022,Net Profit,,431.0
-HEG,Mar 2023,Net Profit,,532.0
-HEG,Mar 2024,Net Profit,,312.0
-HEG,Mar 2025,Net Profit,,115.0
-HEG,Mar 2026,Net Profit,,341.0
-HEG,Mar 2015,EPS in Rs,,1.82
-HEG,Mar 2016,EPS in Rs,,0.22
-HEG,Mar 2017,EPS in Rs,,-2.21
-HEG,Mar 2018,EPS in Rs,,55.02
-HEG,Mar 2019,EPS in Rs,,156.8
-HEG,Mar 2020,EPS in Rs,,3.5
-HEG,Mar 2021,EPS in Rs,,-0.93
-HEG,Mar 2022,EPS in Rs,,22.33
-HEG,Mar 2023,EPS in Rs,,27.59
-HEG,Mar 2024,EPS in Rs,,16.15
-HEG,Mar 2025,EPS in Rs,,5.96
-HEG,Mar 2026,EPS in Rs,,17.69
-HEG,Mar 2015,Dividend Payout %,,33.0
-HEG,Mar 2016,Dividend Payout %,,0.0
-HEG,Mar 2017,Dividend Payout %,,0.0
-HEG,Mar 2018,Dividend Payout %,,29.0
-HEG,Mar 2019,Dividend Payout %,,10.0
-HEG,Mar 2020,Dividend Payout %,,143.0
-HEG,Mar 2021,Dividend Payout %,,-65.0
-HEG,Mar 2022,Dividend Payout %,,36.0
-HEG,Mar 2023,Dividend Payout %,,31.0
-HEG,Mar 2024,Dividend Payout %,,28.0
-HEG,Mar 2025,Dividend Payout %,,30.0
-HEG,Mar 2026,Dividend Payout %,,19.0
-HEG,Mar 2015,Sales Growth %,Sales,-14.69
-HEG,Mar 2016,Sales Growth %,Sales,-29.2
-HEG,Mar 2017,Sales Growth %,Sales,-1.23
-HEG,Mar 2018,Sales Growth %,Sales,219.95
-HEG,Mar 2019,Sales Growth %,Sales,139.87
-HEG,Mar 2020,Sales Growth %,Sales,-67.46
-HEG,Mar 2021,Sales Growth %,Sales,-41.52
-HEG,Mar 2022,Sales Growth %,Sales,75.44
-HEG,Mar 2023,Sales Growth %,Sales,11.91
-HEG,Mar 2024,Sales Growth %,Sales,-2.81
-HEG,Mar 2025,Sales Growth %,Sales,-10.14
-HEG,Mar 2026,Sales Growth %,Sales,19.43
-HEG,Mar 2015,Material Cost %,Expenses,50.28
-HEG,Mar 2016,Material Cost %,Expenses,45.51
-HEG,Mar 2017,Material Cost %,Expenses,50.69
-HEG,Mar 2018,Material Cost %,Expenses,17.4
-HEG,Mar 2019,Material Cost %,Expenses,16.91
-HEG,Mar 2020,Material Cost %,Expenses,75.58
-HEG,Mar 2021,Material Cost %,Expenses,64.51
-HEG,Mar 2022,Material Cost %,Expenses,37.67
-HEG,Mar 2023,Material Cost %,Expenses,37.16
-HEG,Mar 2024,Material Cost %,Expenses,48.11
-HEG,Mar 2025,Material Cost %,Expenses,42.03
-HEG,Mar 2026,Material Cost %,Expenses,41.41
-HEG,Mar 2015,Manufacturing Cost %,Expenses,17.87
-HEG,Mar 2016,Manufacturing Cost %,Expenses,18.44
-HEG,Mar 2017,Manufacturing Cost %,Expenses,20.84
-HEG,Mar 2018,Manufacturing Cost %,Expenses,10.85
-HEG,Mar 2019,Manufacturing Cost %,Expenses,5.57
-HEG,Mar 2020,Manufacturing Cost %,Expenses,14.16
-HEG,Mar 2021,Manufacturing Cost %,Expenses,21.79
-HEG,Mar 2022,Manufacturing Cost %,Expenses,21.66
-HEG,Mar 2023,Manufacturing Cost %,Expenses,22.23
-HEG,Mar 2024,Manufacturing Cost %,Expenses,21.65
-HEG,Mar 2025,Manufacturing Cost %,Expenses,25.9
-HEG,Mar 2026,Manufacturing Cost %,Expenses,23.56
-HEG,Mar 2015,Employee Cost %,Expenses,5.01
-HEG,Mar 2016,Employee Cost %,Expenses,7.25
-HEG,Mar 2017,Employee Cost %,Expenses,6.91
-HEG,Mar 2018,Employee Cost %,Expenses,4.11
-HEG,Mar 2019,Employee Cost %,Expenses,3.04
-HEG,Mar 2020,Employee Cost %,Expenses,3.2
-HEG,Mar 2021,Employee Cost %,Expenses,4.39
-HEG,Mar 2022,Employee Cost %,Expenses,3.66
-HEG,Mar 2023,Employee Cost %,Expenses,3.77
-HEG,Mar 2024,Employee Cost %,Expenses,4.02
-HEG,Mar 2025,Employee Cost %,Expenses,4.55
-HEG,Mar 2026,Employee Cost %,Expenses,4.86
-HEG,Mar 2015,Other Cost %,Expenses,12.06
-HEG,Mar 2016,Other Cost %,Expenses,13.06
-HEG,Mar 2017,Other Cost %,Expenses,12.1
-HEG,Mar 2018,Other Cost %,Expenses,5.0
-HEG,Mar 2019,Other Cost %,Expenses,3.75
-HEG,Mar 2020,Other Cost %,Expenses,7.29
-HEG,Mar 2021,Other Cost %,Expenses,13.56
-HEG,Mar 2022,Other Cost %,Expenses,12.92
-HEG,Mar 2023,Other Cost %,Expenses,11.72
-HEG,Mar 2024,Other Cost %,Expenses,10.24
-HEG,Mar 2025,Other Cost %,Expenses,15.44
-HEG,Mar 2026,Other Cost %,Expenses,14.64
-HEG,Mar 2015,Exceptional items,Other Income,4.0
-HEG,Mar 2016,Exceptional items,Other Income,-0.0
-HEG,Mar 2017,Exceptional items,Other Income,-0.0
-HEG,Mar 2018,Exceptional items,Other Income,3.0
-HEG,Mar 2019,Exceptional items,Other Income,48.0
-HEG,Mar 2020,Exceptional items,Other Income,72.0
-HEG,Mar 2021,Exceptional items,Other Income,55.0
-HEG,Mar 2022,Exceptional items,Other Income,-3.0
-HEG,Mar 2023,Exceptional items,Other Income,-0.0
-HEG,Mar 2024,Exceptional items,Other Income,1.0
-HEG,Mar 2025,Exceptional items,Other Income,-4.0
-HEG,Mar 2026,Exceptional items,Other Income,3.0
-HEG,Mar 2015,Other income normal,Other Income,11.0
-HEG,Mar 2016,Other income normal,Other Income,4.0
-HEG,Mar 2017,Other income normal,Other Income,7.0
-HEG,Mar 2018,Other income normal,Other Income,9.0
-HEG,Mar 2019,Other income normal,Other Income,58.0
-HEG,Mar 2020,Other income normal,Other Income,71.0
-HEG,Mar 2021,Other income normal,Other Income,59.0
-HEG,Mar 2022,Other income normal,Other Income,120.0
-HEG,Mar 2023,Other income normal,Other Income,187.0
-HEG,Mar 2024,Other income normal,Other Income,222.0
-HEG,Mar 2025,Other income normal,Other Income,145.0
-HEG,Mar 2026,Other income normal,Other Income,256.0
-HEG,Mar 2015,Profit from Associates,Net Profit,-3.0
-HEG,Mar 2016,Profit from Associates,Net Profit,12.0
-HEG,Mar 2017,Profit from Associates,Net Profit,6.0
-HEG,Mar 2018,Profit from Associates,Net Profit,18.0
-HEG,Mar 2019,Profit from Associates,Net Profit,-24.0
-HEG,Mar 2020,Profit from Associates,Net Profit,14.0
-HEG,Mar 2021,Profit from Associates,Net Profit,0.0
-HEG,Mar 2022,Profit from Associates,Net Profit,0.0
-HEG,Mar 2023,Profit from Associates,Net Profit,0.0
-HEG,Mar 2024,Profit from Associates,Net Profit,0.0
-HEG,Mar 2025,Profit from Associates,Net Profit,0.0
-HEG,Mar 2026,Profit from Associates,Net Profit,0.0
-HEG,Mar 2015,Exceptional items AT,Net Profit,3.0
-HEG,Mar 2016,Exceptional items AT,Net Profit,2.0
-HEG,Mar 2017,Exceptional items AT,Net Profit,-0.0
-HEG,Mar 2018,Exceptional items AT,Net Profit,2.0
-HEG,Mar 2019,Exceptional items AT,Net Profit,31.0
-HEG,Mar 2020,Exceptional items AT,Net Profit,72.0
-HEG,Mar 2021,Exceptional items AT,Net Profit,55.0
-HEG,Mar 2022,Exceptional items AT,Net Profit,-2.0
-HEG,Mar 2023,Exceptional items AT,Net Profit,-0.0
-HEG,Mar 2024,Exceptional items AT,Net Profit,1.0
-HEG,Mar 2025,Exceptional items AT,Net Profit,-0.0
-HEG,Mar 2026,Exceptional items AT,Net Profit,-1.0
-HEG,Mar 2015,Profit excl Excep,Net Profit,34.0
-HEG,Mar 2016,Profit excl Excep,Net Profit,3.0
-HEG,Mar 2017,Profit excl Excep,Net Profit,-44.0
-HEG,Mar 2018,Profit excl Excep,Net Profit,1097.0
-HEG,Mar 2019,Profit excl Excep,Net Profit,2995.0
-HEG,Mar 2020,Profit excl Excep,Net Profit,-5.0
-HEG,Mar 2021,Profit excl Excep,Net Profit,-73.0
-HEG,Mar 2022,Profit excl Excep,Net Profit,433.0
-HEG,Mar 2023,Profit excl Excep,Net Profit,533.0
-HEG,Mar 2024,Profit excl Excep,Net Profit,311.0
-HEG,Mar 2025,Profit excl Excep,Net Profit,115.0
-HEG,Mar 2026,Profit excl Excep,Net Profit,342.0
-HEG,Mar 2015,Profit for PE,Net Profit,34.0
-HEG,Mar 2016,Profit for PE,Net Profit,3.0
-HEG,Mar 2017,Profit for PE,Net Profit,-44.0
-HEG,Mar 2018,Profit for PE,Net Profit,1097.0
-HEG,Mar 2019,Profit for PE,Net Profit,2995.0
-HEG,Mar 2020,Profit for PE,Net Profit,-5.0
-HEG,Mar 2021,Profit for PE,Net Profit,-73.0
-HEG,Mar 2022,Profit for PE,Net Profit,433.0
-HEG,Mar 2023,Profit for PE,Net Profit,533.0
-HEG,Mar 2024,Profit for PE,Net Profit,311.0
-HEG,Mar 2025,Profit for PE,Net Profit,115.0
-HEG,Mar 2026,Profit for PE,Net Profit,342.0
-HEG,Mar 2015,Profit for EPS,Net Profit,36.0
-HEG,Mar 2016,Profit for EPS,Net Profit,4.0
-HEG,Mar 2017,Profit for EPS,Net Profit,-44.0
-HEG,Mar 2018,Profit for EPS,Net Profit,1099.0
-HEG,Mar 2019,Profit for EPS,Net Profit,3026.0
-HEG,Mar 2020,Profit for EPS,Net Profit,68.0
-HEG,Mar 2021,Profit for EPS,Net Profit,-18.0
-HEG,Mar 2022,Profit for EPS,Net Profit,431.0
-HEG,Mar 2023,Profit for EPS,Net Profit,532.0
-HEG,Mar 2024,Profit for EPS,Net Profit,312.0
-HEG,Mar 2025,Profit for EPS,Net Profit,115.0
-HEG,Mar 2026,Profit for EPS,Net Profit,341.0
-HEG,Mar 2015,Profit Growth %,Net Profit,-66.0
-HEG,Mar 2016,Profit Growth %,Net Profit,-92.0
-HEG,Mar 2017,Profit Growth %,Net Profit,-1795.0
-HEG,Mar 2018,Profit Growth %,Net Profit,2609.0
-HEG,Mar 2019,Profit Growth %,Net Profit,173.0
-HEG,Mar 2020,Profit Growth %,Net Profit,-100.0
-HEG,Mar 2021,Profit Growth %,Net Profit,-1442.0
-HEG,Mar 2022,Profit Growth %,Net Profit,693.0
-HEG,Mar 2023,Profit Growth %,Net Profit,23.0
-HEG,Mar 2024,Profit Growth %,Net Profit,-42.0
-HEG,Mar 2025,Profit Growth %,Net Profit,-63.0
-HEG,Mar 2026,Profit Growth %,Net Profit,197.0
+HEGAM,Mar 2015,Sales,,1228.0
+HEGAM,Mar 2016,Sales,,870.0
+HEGAM,Mar 2017,Sales,,859.0
+HEGAM,Mar 2018,Sales,,2748.0
+HEGAM,Mar 2019,Sales,,6591.0
+HEGAM,Mar 2020,Sales,,2145.0
+HEGAM,Mar 2021,Sales,,1254.0
+HEGAM,Mar 2022,Sales,,2201.0
+HEGAM,Mar 2023,Sales,,2463.0
+HEGAM,Mar 2024,Sales,,2393.0
+HEGAM,Mar 2025,Sales,,2151.0
+HEGAM,Mar 2026,Sales,,2568.0
+HEGAM,Mar 2015,Expenses,,1046.0
+HEGAM,Mar 2016,Expenses,,733.0
+HEGAM,Mar 2017,Expenses,,778.0
+HEGAM,Mar 2018,Expenses,,1027.0
+HEGAM,Mar 2019,Expenses,,1930.0
+HEGAM,Mar 2020,Expenses,,2150.0
+HEGAM,Mar 2021,Expenses,,1308.0
+HEGAM,Mar 2022,Expenses,,1670.0
+HEGAM,Mar 2023,Expenses,,1844.0
+HEGAM,Mar 2024,Expenses,,2011.0
+HEGAM,Mar 2025,Expenses,,1891.0
+HEGAM,Mar 2026,Expenses,,2169.0
+HEGAM,Mar 2015,Operating Profit,,182.0
+HEGAM,Mar 2016,Operating Profit,,137.0
+HEGAM,Mar 2017,Operating Profit,,81.0
+HEGAM,Mar 2018,Operating Profit,,1721.0
+HEGAM,Mar 2019,Operating Profit,,4662.0
+HEGAM,Mar 2020,Operating Profit,,-5.0
+HEGAM,Mar 2021,Operating Profit,,-53.0
+HEGAM,Mar 2022,Operating Profit,,530.0
+HEGAM,Mar 2023,Operating Profit,,619.0
+HEGAM,Mar 2024,Operating Profit,,382.0
+HEGAM,Mar 2025,Operating Profit,,260.0
+HEGAM,Mar 2026,Operating Profit,,399.0
+HEGAM,Mar 2015,OPM %,,15.0
+HEGAM,Mar 2016,OPM %,,16.0
+HEGAM,Mar 2017,OPM %,,9.0
+HEGAM,Mar 2018,OPM %,,63.0
+HEGAM,Mar 2019,OPM %,,71.0
+HEGAM,Mar 2020,OPM %,,-0.2
+HEGAM,Mar 2021,OPM %,,-4.2
+HEGAM,Mar 2022,OPM %,,24.0
+HEGAM,Mar 2023,OPM %,,25.0
+HEGAM,Mar 2024,OPM %,,16.0
+HEGAM,Mar 2025,OPM %,,12.0
+HEGAM,Mar 2026,OPM %,,16.0
+HEGAM,Mar 2015,Other Income,,15.0
+HEGAM,Mar 2016,Other Income,,4.0
+HEGAM,Mar 2017,Other Income,,7.0
+HEGAM,Mar 2018,Other Income,,12.0
+HEGAM,Mar 2019,Other Income,,106.0
+HEGAM,Mar 2020,Other Income,,143.0
+HEGAM,Mar 2021,Other Income,,114.0
+HEGAM,Mar 2022,Other Income,,117.0
+HEGAM,Mar 2023,Other Income,,187.0
+HEGAM,Mar 2024,Other Income,,223.0
+HEGAM,Mar 2025,Other Income,,141.0
+HEGAM,Mar 2026,Other Income,,259.0
+HEGAM,Mar 2015,Interest,,77.0
+HEGAM,Mar 2016,Interest,,60.0
+HEGAM,Mar 2017,Interest,,55.0
+HEGAM,Mar 2018,Interest,,56.0
+HEGAM,Mar 2019,Interest,,18.0
+HEGAM,Mar 2020,Interest,,37.0
+HEGAM,Mar 2021,Interest,,11.0
+HEGAM,Mar 2022,Interest,,7.0
+HEGAM,Mar 2023,Interest,,26.0
+HEGAM,Mar 2024,Interest,,36.0
+HEGAM,Mar 2025,Interest,,39.0
+HEGAM,Mar 2026,Interest,,37.0
+HEGAM,Mar 2015,Depreciation,,75.0
+HEGAM,Mar 2016,Depreciation,,79.0
+HEGAM,Mar 2017,Depreciation,,74.0
+HEGAM,Mar 2018,Depreciation,,73.0
+HEGAM,Mar 2019,Depreciation,,72.0
+HEGAM,Mar 2020,Depreciation,,72.0
+HEGAM,Mar 2021,Depreciation,,73.0
+HEGAM,Mar 2022,Depreciation,,79.0
+HEGAM,Mar 2023,Depreciation,,102.0
+HEGAM,Mar 2024,Depreciation,,175.0
+HEGAM,Mar 2025,Depreciation,,201.0
+HEGAM,Mar 2026,Depreciation,,213.0
+HEGAM,Mar 2015,Profit before tax,,44.0
+HEGAM,Mar 2016,Profit before tax,,1.0
+HEGAM,Mar 2017,Profit before tax,,-41.0
+HEGAM,Mar 2018,Profit before tax,,1605.0
+HEGAM,Mar 2019,Profit before tax,,4677.0
+HEGAM,Mar 2020,Profit before tax,,29.0
+HEGAM,Mar 2021,Profit before tax,,-23.0
+HEGAM,Mar 2022,Profit before tax,,560.0
+HEGAM,Mar 2023,Profit before tax,,677.0
+HEGAM,Mar 2024,Profit before tax,,395.0
+HEGAM,Mar 2025,Profit before tax,,162.0
+HEGAM,Mar 2026,Profit before tax,,408.0
+HEGAM,Mar 2015,Tax %,,12.0
+HEGAM,Mar 2016,Tax %,,886.0
+HEGAM,Mar 2017,Tax %,,23.0
+HEGAM,Mar 2018,Tax %,,33.0
+HEGAM,Mar 2019,Tax %,,35.0
+HEGAM,Mar 2020,Tax %,,-82.0
+HEGAM,Mar 2021,Tax %,,-23.0
+HEGAM,Mar 2022,Tax %,,23.0
+HEGAM,Mar 2023,Tax %,,21.0
+HEGAM,Mar 2024,Tax %,,21.0
+HEGAM,Mar 2025,Tax %,,29.0
+HEGAM,Mar 2026,Tax %,,16.0
+HEGAM,Mar 2015,Net Profit,,36.0
+HEGAM,Mar 2016,Net Profit,,4.0
+HEGAM,Mar 2017,Net Profit,,-44.0
+HEGAM,Mar 2018,Net Profit,,1099.0
+HEGAM,Mar 2019,Net Profit,,3026.0
+HEGAM,Mar 2020,Net Profit,,68.0
+HEGAM,Mar 2021,Net Profit,,-18.0
+HEGAM,Mar 2022,Net Profit,,431.0
+HEGAM,Mar 2023,Net Profit,,532.0
+HEGAM,Mar 2024,Net Profit,,312.0
+HEGAM,Mar 2025,Net Profit,,115.0
+HEGAM,Mar 2026,Net Profit,,341.0
+HEGAM,Mar 2015,EPS in Rs,,1.82
+HEGAM,Mar 2016,EPS in Rs,,0.22
+HEGAM,Mar 2017,EPS in Rs,,-2.2
+HEGAM,Mar 2018,EPS in Rs,,54.97
+HEGAM,Mar 2019,EPS in Rs,,156.8
+HEGAM,Mar 2020,EPS in Rs,,3.5
+HEGAM,Mar 2021,EPS in Rs,,-0.93
+HEGAM,Mar 2022,EPS in Rs,,22.33
+HEGAM,Mar 2023,EPS in Rs,,27.59
+HEGAM,Mar 2024,EPS in Rs,,16.15
+HEGAM,Mar 2025,EPS in Rs,,5.96
+HEGAM,Mar 2026,EPS in Rs,,17.69
+HEGAM,Mar 2015,Dividend Payout %,,33.0
+HEGAM,Mar 2016,Dividend Payout %,,0.0
+HEGAM,Mar 2017,Dividend Payout %,,0.0
+HEGAM,Mar 2018,Dividend Payout %,,29.0
+HEGAM,Mar 2019,Dividend Payout %,,10.0
+HEGAM,Mar 2020,Dividend Payout %,,143.0
+HEGAM,Mar 2021,Dividend Payout %,,-65.0
+HEGAM,Mar 2022,Dividend Payout %,,36.0
+HEGAM,Mar 2023,Dividend Payout %,,31.0
+HEGAM,Mar 2024,Dividend Payout %,,28.0
+HEGAM,Mar 2025,Dividend Payout %,,30.0
+HEGAM,Mar 2026,Dividend Payout %,,19.0
+HEGAM,Mar 2015,Material Cost %,Expenses,50.28
+HEGAM,Mar 2016,Material Cost %,Expenses,45.51
+HEGAM,Mar 2017,Material Cost %,Expenses,50.69
+HEGAM,Mar 2018,Material Cost %,Expenses,17.4
+HEGAM,Mar 2019,Material Cost %,Expenses,16.91
+HEGAM,Mar 2020,Material Cost %,Expenses,75.58
+HEGAM,Mar 2021,Material Cost %,Expenses,64.51
+HEGAM,Mar 2022,Material Cost %,Expenses,37.67
+HEGAM,Mar 2023,Material Cost %,Expenses,37.16
+HEGAM,Mar 2024,Material Cost %,Expenses,48.11
+HEGAM,Mar 2025,Material Cost %,Expenses,42.03
+HEGAM,Mar 2026,Material Cost %,Expenses,41.41
+HEGAM,Mar 2015,Employee Cost %,Expenses,5.01
+HEGAM,Mar 2016,Employee Cost %,Expenses,7.25
+HEGAM,Mar 2017,Employee Cost %,Expenses,6.91
+HEGAM,Mar 2018,Employee Cost %,Expenses,4.11
+HEGAM,Mar 2019,Employee Cost %,Expenses,3.04
+HEGAM,Mar 2020,Employee Cost %,Expenses,3.2
+HEGAM,Mar 2021,Employee Cost %,Expenses,4.39
+HEGAM,Mar 2022,Employee Cost %,Expenses,3.66
+HEGAM,Mar 2023,Employee Cost %,Expenses,3.77
+HEGAM,Mar 2024,Employee Cost %,Expenses,4.02
+HEGAM,Mar 2025,Employee Cost %,Expenses,4.55
+HEGAM,Mar 2026,Employee Cost %,Expenses,4.86
+HEGAM,Mar 2015,Other Expenses %,Expenses,29.93
+HEGAM,Mar 2016,Other Expenses %,Expenses,31.5
+HEGAM,Mar 2017,Other Expenses %,Expenses,32.93
+HEGAM,Mar 2018,Other Expenses %,Expenses,15.85
+HEGAM,Mar 2019,Other Expenses %,Expenses,9.32
+HEGAM,Mar 2020,Other Expenses %,Expenses,21.45
+HEGAM,Mar 2021,Other Expenses %,Expenses,35.35
+HEGAM,Mar 2022,Other Expenses %,Expenses,34.58
+HEGAM,Mar 2023,Other Expenses %,Expenses,33.95
+HEGAM,Mar 2024,Other Expenses %,Expenses,31.89
+HEGAM,Mar 2025,Other Expenses %,Expenses,41.34
+HEGAM,Mar 2026,Other Expenses %,Expenses,38.2
+HEGAM,Mar 2015,Exceptional items,Other Income,4.0
+HEGAM,Mar 2016,Exceptional items,Other Income,-0.0
+HEGAM,Mar 2017,Exceptional items,Other Income,-0.0
+HEGAM,Mar 2018,Exceptional items,Other Income,3.0
+HEGAM,Mar 2019,Exceptional items,Other Income,48.0
+HEGAM,Mar 2020,Exceptional items,Other Income,72.0
+HEGAM,Mar 2021,Exceptional items,Other Income,55.0
+HEGAM,Mar 2022,Exceptional items,Other Income,-3.0
+HEGAM,Mar 2023,Exceptional items,Other Income,-0.0
+HEGAM,Mar 2024,Exceptional items,Other Income,1.0
+HEGAM,Mar 2025,Exceptional items,Other Income,-4.0
+HEGAM,Mar 2026,Exceptional items,Other Income,3.0
+HEGAM,Mar 2015,Other income normal,Other Income,11.0
+HEGAM,Mar 2016,Other income normal,Other Income,4.0
+HEGAM,Mar 2017,Other income normal,Other Income,7.0
+HEGAM,Mar 2018,Other income normal,Other Income,9.0
+HEGAM,Mar 2019,Other income normal,Other Income,58.0
+HEGAM,Mar 2020,Other income normal,Other Income,71.0
+HEGAM,Mar 2021,Other income normal,Other Income,59.0
+HEGAM,Mar 2022,Other income normal,Other Income,120.0
+HEGAM,Mar 2023,Other income normal,Other Income,187.0
+HEGAM,Mar 2024,Other income normal,Other Income,222.0
+HEGAM,Mar 2025,Other income normal,Other Income,145.0
+HEGAM,Mar 2026,Other income normal,Other Income,256.0
+HEGAM,Mar 2015,Profit from Associates,Net Profit,-3.0
+HEGAM,Mar 2016,Profit from Associates,Net Profit,12.0
+HEGAM,Mar 2017,Profit from Associates,Net Profit,6.0
+HEGAM,Mar 2018,Profit from Associates,Net Profit,18.0
+HEGAM,Mar 2019,Profit from Associates,Net Profit,-24.0
+HEGAM,Mar 2020,Profit from Associates,Net Profit,14.0
+HEGAM,Mar 2021,Profit from Associates,Net Profit,0.0
+HEGAM,Mar 2022,Profit from Associates,Net Profit,0.0
+HEGAM,Mar 2023,Profit from Associates,Net Profit,0.0
+HEGAM,Mar 2024,Profit from Associates,Net Profit,0.0
+HEGAM,Mar 2025,Profit from Associates,Net Profit,0.0
+HEGAM,Mar 2026,Profit from Associates,Net Profit,0.0
+HEGAM,Mar 2015,Minority share,Net Profit,0.0
+HEGAM,Mar 2016,Minority share,Net Profit,0.0
+HEGAM,Mar 2017,Minority share,Net Profit,0.0
+HEGAM,Mar 2018,Minority share,Net Profit,0.0
+HEGAM,Mar 2019,Minority share,Net Profit,0.0
+HEGAM,Mar 2020,Minority share,Net Profit,0.0
+HEGAM,Mar 2021,Minority share,Net Profit,0.0
+HEGAM,Mar 2022,Minority share,Net Profit,0.0
+HEGAM,Mar 2023,Minority share,Net Profit,0.0
+HEGAM,Mar 2024,Minority share,Net Profit,0.0
+HEGAM,Mar 2025,Minority share,Net Profit,0.0
+HEGAM,Mar 2026,Minority share,Net Profit,0.0
+HEGAM,Mar 2015,Exceptional items AT,Net Profit,3.0
+HEGAM,Mar 2016,Exceptional items AT,Net Profit,2.0
+HEGAM,Mar 2017,Exceptional items AT,Net Profit,-0.0
+HEGAM,Mar 2018,Exceptional items AT,Net Profit,2.0
+HEGAM,Mar 2019,Exceptional items AT,Net Profit,31.0
+HEGAM,Mar 2020,Exceptional items AT,Net Profit,72.0
+HEGAM,Mar 2021,Exceptional items AT,Net Profit,55.0
+HEGAM,Mar 2022,Exceptional items AT,Net Profit,-2.0
+HEGAM,Mar 2023,Exceptional items AT,Net Profit,-0.0
+HEGAM,Mar 2024,Exceptional items AT,Net Profit,1.0
+HEGAM,Mar 2025,Exceptional items AT,Net Profit,-0.0
+HEGAM,Mar 2026,Exceptional items AT,Net Profit,-1.0
+HEGAM,Mar 2015,Profit excl Excep,Net Profit,34.0
+HEGAM,Mar 2016,Profit excl Excep,Net Profit,3.0
+HEGAM,Mar 2017,Profit excl Excep,Net Profit,-44.0
+HEGAM,Mar 2018,Profit excl Excep,Net Profit,1097.0
+HEGAM,Mar 2019,Profit excl Excep,Net Profit,2995.0
+HEGAM,Mar 2020,Profit excl Excep,Net Profit,-5.0
+HEGAM,Mar 2021,Profit excl Excep,Net Profit,-73.0
+HEGAM,Mar 2022,Profit excl Excep,Net Profit,433.0
+HEGAM,Mar 2023,Profit excl Excep,Net Profit,533.0
+HEGAM,Mar 2024,Profit excl Excep,Net Profit,311.0
+HEGAM,Mar 2025,Profit excl Excep,Net Profit,115.0
+HEGAM,Mar 2026,Profit excl Excep,Net Profit,342.0
+HEGAM,Mar 2015,Profit for PE,Net Profit,34.0
+HEGAM,Mar 2016,Profit for PE,Net Profit,3.0
+HEGAM,Mar 2017,Profit for PE,Net Profit,-44.0
+HEGAM,Mar 2018,Profit for PE,Net Profit,1097.0
+HEGAM,Mar 2019,Profit for PE,Net Profit,2995.0
+HEGAM,Mar 2020,Profit for PE,Net Profit,-5.0
+HEGAM,Mar 2021,Profit for PE,Net Profit,-73.0
+HEGAM,Mar 2022,Profit for PE,Net Profit,433.0
+HEGAM,Mar 2023,Profit for PE,Net Profit,533.0
+HEGAM,Mar 2024,Profit for PE,Net Profit,311.0
+HEGAM,Mar 2025,Profit for PE,Net Profit,115.0
+HEGAM,Mar 2026,Profit for PE,Net Profit,342.0
+HEGAM,Mar 2015,Profit for EPS,Net Profit,36.0
+HEGAM,Mar 2016,Profit for EPS,Net Profit,4.0
+HEGAM,Mar 2017,Profit for EPS,Net Profit,-44.0
+HEGAM,Mar 2018,Profit for EPS,Net Profit,1099.0
+HEGAM,Mar 2019,Profit for EPS,Net Profit,3026.0
+HEGAM,Mar 2020,Profit for EPS,Net Profit,68.0
+HEGAM,Mar 2021,Profit for EPS,Net Profit,-18.0
+HEGAM,Mar 2022,Profit for EPS,Net Profit,431.0
+HEGAM,Mar 2023,Profit for EPS,Net Profit,532.0
+HEGAM,Mar 2024,Profit for EPS,Net Profit,312.0
+HEGAM,Mar 2025,Profit for EPS,Net Profit,115.0
+HEGAM,Mar 2026,Profit for EPS,Net Profit,341.0
+HEGAM,Mar 2015,Profit Growth %,Net Profit,-66.0
+HEGAM,Mar 2016,Profit Growth %,Net Profit,-92.0
+HEGAM,Mar 2017,Profit Growth %,Net Profit,-1795.0
+HEGAM,Mar 2018,Profit Growth %,Net Profit,2609.0
+HEGAM,Mar 2019,Profit Growth %,Net Profit,173.0
+HEGAM,Mar 2020,Profit Growth %,Net Profit,-100.0
+HEGAM,Mar 2021,Profit Growth %,Net Profit,-1442.0
+HEGAM,Mar 2022,Profit Growth %,Net Profit,693.0
+HEGAM,Mar 2023,Profit Growth %,Net Profit,23.0
+HEGAM,Mar 2024,Profit Growth %,Net Profit,-42.0
+HEGAM,Mar 2025,Profit Growth %,Net Profit,-63.0
+HEGAM,Mar 2026,Profit Growth %,Net Profit,197.0
 HEMIPROP,Mar 2016,Sales,,0.0
 HEMIPROP,Mar 2017,Sales,,0.0
 HEMIPROP,Mar 2018,Sales,,0.0
@@ -88278,306 +88627,6 @@ JAYNECOIND,Mar 2013,Profit Growth %,Net Profit,-46.0
 JAYNECOIND,Mar 2014,Profit Growth %,Net Profit,124.0
 JAYNECOIND,Mar 2015,Profit Growth %,Net Profit,-132.0
 JAYNECOIND,Mar 2016,Profit Growth %,Net Profit,4.0
-JBCHEPHARM,Mar 2015,Sales,,1144.0
-JBCHEPHARM,Mar 2016,Sales,,1210.0
-JBCHEPHARM,Mar 2017,Sales,,1344.0
-JBCHEPHARM,Mar 2018,Sales,,1408.0
-JBCHEPHARM,Mar 2019,Sales,,1643.0
-JBCHEPHARM,Mar 2020,Sales,,1775.0
-JBCHEPHARM,Mar 2021,Sales,,2043.0
-JBCHEPHARM,Mar 2022,Sales,,2424.0
-JBCHEPHARM,Mar 2023,Sales,,3149.0
-JBCHEPHARM,Mar 2024,Sales,,3484.0
-JBCHEPHARM,Mar 2025,Sales,,3918.0
-JBCHEPHARM,Mar 2026,Sales,,4148.0
-JBCHEPHARM,Mar 2015,Expenses,,964.0
-JBCHEPHARM,Mar 2016,Expenses,,1004.0
-JBCHEPHARM,Mar 2017,Expenses,,1112.0
-JBCHEPHARM,Mar 2018,Expenses,,1191.0
-JBCHEPHARM,Mar 2019,Expenses,,1337.0
-JBCHEPHARM,Mar 2020,Expenses,,1397.0
-JBCHEPHARM,Mar 2021,Expenses,,1482.0
-JBCHEPHARM,Mar 2022,Expenses,,1881.0
-JBCHEPHARM,Mar 2023,Expenses,,2454.0
-JBCHEPHARM,Mar 2024,Expenses,,2587.0
-JBCHEPHARM,Mar 2025,Expenses,,2886.0
-JBCHEPHARM,Mar 2026,Expenses,,3040.0
-JBCHEPHARM,Mar 2015,Operating Profit,,180.0
-JBCHEPHARM,Mar 2016,Operating Profit,,206.0
-JBCHEPHARM,Mar 2017,Operating Profit,,232.0
-JBCHEPHARM,Mar 2018,Operating Profit,,218.0
-JBCHEPHARM,Mar 2019,Operating Profit,,306.0
-JBCHEPHARM,Mar 2020,Operating Profit,,378.0
-JBCHEPHARM,Mar 2021,Operating Profit,,560.0
-JBCHEPHARM,Mar 2022,Operating Profit,,543.0
-JBCHEPHARM,Mar 2023,Operating Profit,,696.0
-JBCHEPHARM,Mar 2024,Operating Profit,,897.0
-JBCHEPHARM,Mar 2025,Operating Profit,,1032.0
-JBCHEPHARM,Mar 2026,Operating Profit,,1107.0
-JBCHEPHARM,Mar 2015,OPM %,,16.0
-JBCHEPHARM,Mar 2016,OPM %,,17.0
-JBCHEPHARM,Mar 2017,OPM %,,17.0
-JBCHEPHARM,Mar 2018,OPM %,,15.0
-JBCHEPHARM,Mar 2019,OPM %,,19.0
-JBCHEPHARM,Mar 2020,OPM %,,21.0
-JBCHEPHARM,Mar 2021,OPM %,,27.0
-JBCHEPHARM,Mar 2022,OPM %,,22.0
-JBCHEPHARM,Mar 2023,OPM %,,22.0
-JBCHEPHARM,Mar 2024,OPM %,,26.0
-JBCHEPHARM,Mar 2025,OPM %,,26.0
-JBCHEPHARM,Mar 2026,OPM %,,27.0
-JBCHEPHARM,Mar 2015,Other Income,,11.0
-JBCHEPHARM,Mar 2016,Other Income,,58.0
-JBCHEPHARM,Mar 2017,Other Income,,50.0
-JBCHEPHARM,Mar 2018,Other Income,,37.0
-JBCHEPHARM,Mar 2019,Other Income,,41.0
-JBCHEPHARM,Mar 2020,Other Income,,41.0
-JBCHEPHARM,Mar 2021,Other Income,,112.0
-JBCHEPHARM,Mar 2022,Other Income,,39.0
-JBCHEPHARM,Mar 2023,Other Income,,10.0
-JBCHEPHARM,Mar 2024,Other Income,,37.0
-JBCHEPHARM,Mar 2025,Other Income,,38.0
-JBCHEPHARM,Mar 2026,Other Income,,33.0
-JBCHEPHARM,Mar 2015,Interest,,7.0
-JBCHEPHARM,Mar 2016,Interest,,11.0
-JBCHEPHARM,Mar 2017,Interest,,5.0
-JBCHEPHARM,Mar 2018,Interest,,3.0
-JBCHEPHARM,Mar 2019,Interest,,5.0
-JBCHEPHARM,Mar 2020,Interest,,3.0
-JBCHEPHARM,Mar 2021,Interest,,7.0
-JBCHEPHARM,Mar 2022,Interest,,5.0
-JBCHEPHARM,Mar 2023,Interest,,36.0
-JBCHEPHARM,Mar 2024,Interest,,44.0
-JBCHEPHARM,Mar 2025,Interest,,12.0
-JBCHEPHARM,Mar 2026,Interest,,6.0
-JBCHEPHARM,Mar 2015,Depreciation,,39.0
-JBCHEPHARM,Mar 2016,Depreciation,,41.0
-JBCHEPHARM,Mar 2017,Depreciation,,47.0
-JBCHEPHARM,Mar 2018,Depreciation,,57.0
-JBCHEPHARM,Mar 2019,Depreciation,,56.0
-JBCHEPHARM,Mar 2020,Depreciation,,66.0
-JBCHEPHARM,Mar 2021,Depreciation,,69.0
-JBCHEPHARM,Mar 2022,Depreciation,,73.0
-JBCHEPHARM,Mar 2023,Depreciation,,114.0
-JBCHEPHARM,Mar 2024,Depreciation,,138.0
-JBCHEPHARM,Mar 2025,Depreciation,,171.0
-JBCHEPHARM,Mar 2026,Depreciation,,182.0
-JBCHEPHARM,Mar 2015,Profit before tax,,146.0
-JBCHEPHARM,Mar 2016,Profit before tax,,212.0
-JBCHEPHARM,Mar 2017,Profit before tax,,230.0
-JBCHEPHARM,Mar 2018,Profit before tax,,194.0
-JBCHEPHARM,Mar 2019,Profit before tax,,287.0
-JBCHEPHARM,Mar 2020,Profit before tax,,349.0
-JBCHEPHARM,Mar 2021,Profit before tax,,597.0
-JBCHEPHARM,Mar 2022,Profit before tax,,505.0
-JBCHEPHARM,Mar 2023,Profit before tax,,555.0
-JBCHEPHARM,Mar 2024,Profit before tax,,752.0
-JBCHEPHARM,Mar 2025,Profit before tax,,887.0
-JBCHEPHARM,Mar 2026,Profit before tax,,952.0
-JBCHEPHARM,Mar 2015,Tax %,,31.0
-JBCHEPHARM,Mar 2016,Tax %,,23.0
-JBCHEPHARM,Mar 2017,Tax %,,20.0
-JBCHEPHARM,Mar 2018,Tax %,,28.0
-JBCHEPHARM,Mar 2019,Tax %,,32.0
-JBCHEPHARM,Mar 2020,Tax %,,22.0
-JBCHEPHARM,Mar 2021,Tax %,,25.0
-JBCHEPHARM,Mar 2022,Tax %,,24.0
-JBCHEPHARM,Mar 2023,Tax %,,26.0
-JBCHEPHARM,Mar 2024,Tax %,,26.0
-JBCHEPHARM,Mar 2025,Tax %,,26.0
-JBCHEPHARM,Mar 2026,Tax %,,26.0
-JBCHEPHARM,Mar 2015,Net Profit,,100.0
-JBCHEPHARM,Mar 2016,Net Profit,,163.0
-JBCHEPHARM,Mar 2017,Net Profit,,184.0
-JBCHEPHARM,Mar 2018,Net Profit,,139.0
-JBCHEPHARM,Mar 2019,Net Profit,,194.0
-JBCHEPHARM,Mar 2020,Net Profit,,272.0
-JBCHEPHARM,Mar 2021,Net Profit,,449.0
-JBCHEPHARM,Mar 2022,Net Profit,,386.0
-JBCHEPHARM,Mar 2023,Net Profit,,410.0
-JBCHEPHARM,Mar 2024,Net Profit,,553.0
-JBCHEPHARM,Mar 2025,Net Profit,,660.0
-JBCHEPHARM,Mar 2026,Net Profit,,709.0
-JBCHEPHARM,Mar 2015,EPS in Rs,,5.92
-JBCHEPHARM,Mar 2016,EPS in Rs,,9.58
-JBCHEPHARM,Mar 2017,EPS in Rs,,10.85
-JBCHEPHARM,Mar 2018,EPS in Rs,,8.27
-JBCHEPHARM,Mar 2019,EPS in Rs,,12.06
-JBCHEPHARM,Mar 2020,EPS in Rs,,17.6
-JBCHEPHARM,Mar 2021,EPS in Rs,,28.98
-JBCHEPHARM,Mar 2022,EPS in Rs,,24.93
-JBCHEPHARM,Mar 2023,EPS in Rs,,26.48
-JBCHEPHARM,Mar 2024,EPS in Rs,,35.61
-JBCHEPHARM,Mar 2025,EPS in Rs,,42.36
-JBCHEPHARM,Mar 2026,EPS in Rs,,44.18
-JBCHEPHARM,Mar 2015,Dividend Payout %,,118.0
-JBCHEPHARM,Mar 2016,Dividend Payout %,,26.0
-JBCHEPHARM,Mar 2017,Dividend Payout %,,5.0
-JBCHEPHARM,Mar 2018,Dividend Payout %,,12.0
-JBCHEPHARM,Mar 2019,Dividend Payout %,,21.0
-JBCHEPHARM,Mar 2020,Dividend Payout %,,31.0
-JBCHEPHARM,Mar 2021,Dividend Payout %,,28.0
-JBCHEPHARM,Mar 2022,Dividend Payout %,,33.0
-JBCHEPHARM,Mar 2023,Dividend Payout %,,34.0
-JBCHEPHARM,Mar 2024,Dividend Payout %,,34.0
-JBCHEPHARM,Mar 2025,Dividend Payout %,,37.0
-JBCHEPHARM,Mar 2026,Dividend Payout %,,50.0
-JBCHEPHARM,Mar 2015,Sales Growth %,Sales,11.97
-JBCHEPHARM,Mar 2016,Sales Growth %,Sales,5.78
-JBCHEPHARM,Mar 2017,Sales Growth %,Sales,11.07
-JBCHEPHARM,Mar 2018,Sales Growth %,Sales,4.77
-JBCHEPHARM,Mar 2019,Sales Growth %,Sales,16.67
-JBCHEPHARM,Mar 2020,Sales Growth %,Sales,8.0
-JBCHEPHARM,Mar 2021,Sales Growth %,Sales,15.09
-JBCHEPHARM,Mar 2022,Sales Growth %,Sales,18.69
-JBCHEPHARM,Mar 2023,Sales Growth %,Sales,29.91
-JBCHEPHARM,Mar 2024,Sales Growth %,Sales,10.63
-JBCHEPHARM,Mar 2025,Sales Growth %,Sales,12.45
-JBCHEPHARM,Mar 2026,Sales Growth %,Sales,5.87
-JBCHEPHARM,Mar 2015,Material Cost %,Expenses,39.28
-JBCHEPHARM,Mar 2016,Material Cost %,Expenses,38.85
-JBCHEPHARM,Mar 2017,Material Cost %,Expenses,39.28
-JBCHEPHARM,Mar 2018,Material Cost %,Expenses,38.19
-JBCHEPHARM,Mar 2019,Material Cost %,Expenses,36.3
-JBCHEPHARM,Mar 2020,Material Cost %,Expenses,35.54
-JBCHEPHARM,Mar 2021,Material Cost %,Expenses,34.34
-JBCHEPHARM,Mar 2022,Material Cost %,Expenses,34.77
-JBCHEPHARM,Mar 2023,Material Cost %,Expenses,37.09
-JBCHEPHARM,Mar 2024,Material Cost %,Expenses,33.93
-JBCHEPHARM,Mar 2025,Material Cost %,Expenses,33.6
-JBCHEPHARM,Mar 2026,Material Cost %,Expenses,31.25
-JBCHEPHARM,Mar 2015,Manufacturing Cost %,Expenses,8.91
-JBCHEPHARM,Mar 2016,Manufacturing Cost %,Expenses,10.51
-JBCHEPHARM,Mar 2017,Manufacturing Cost %,Expenses,9.86
-JBCHEPHARM,Mar 2018,Manufacturing Cost %,Expenses,9.53
-JBCHEPHARM,Mar 2019,Manufacturing Cost %,Expenses,8.87
-JBCHEPHARM,Mar 2020,Manufacturing Cost %,Expenses,7.81
-JBCHEPHARM,Mar 2021,Manufacturing Cost %,Expenses,7.21
-JBCHEPHARM,Mar 2022,Manufacturing Cost %,Expenses,6.96
-JBCHEPHARM,Mar 2023,Manufacturing Cost %,Expenses,6.28
-JBCHEPHARM,Mar 2024,Manufacturing Cost %,Expenses,6.0
-JBCHEPHARM,Mar 2025,Manufacturing Cost %,Expenses,5.81
-JBCHEPHARM,Mar 2026,Manufacturing Cost %,Expenses,5.96
-JBCHEPHARM,Mar 2015,Employee Cost %,Expenses,13.97
-JBCHEPHARM,Mar 2016,Employee Cost %,Expenses,14.54
-JBCHEPHARM,Mar 2017,Employee Cost %,Expenses,16.2
-JBCHEPHARM,Mar 2018,Employee Cost %,Expenses,17.86
-JBCHEPHARM,Mar 2019,Employee Cost %,Expenses,17.57
-JBCHEPHARM,Mar 2020,Employee Cost %,Expenses,18.22
-JBCHEPHARM,Mar 2021,Employee Cost %,Expenses,16.74
-JBCHEPHARM,Mar 2022,Employee Cost %,Expenses,18.18
-JBCHEPHARM,Mar 2023,Employee Cost %,Expenses,17.33
-JBCHEPHARM,Mar 2024,Employee Cost %,Expenses,17.33
-JBCHEPHARM,Mar 2025,Employee Cost %,Expenses,17.61
-JBCHEPHARM,Mar 2026,Employee Cost %,Expenses,18.73
-JBCHEPHARM,Mar 2015,Other Cost %,Expenses,22.08
-JBCHEPHARM,Mar 2016,Other Cost %,Expenses,19.08
-JBCHEPHARM,Mar 2017,Other Cost %,Expenses,17.37
-JBCHEPHARM,Mar 2018,Other Cost %,Expenses,18.98
-JBCHEPHARM,Mar 2019,Other Cost %,Expenses,18.65
-JBCHEPHARM,Mar 2020,Other Cost %,Expenses,17.15
-JBCHEPHARM,Mar 2021,Other Cost %,Expenses,14.27
-JBCHEPHARM,Mar 2022,Other Cost %,Expenses,17.67
-JBCHEPHARM,Mar 2023,Other Cost %,Expenses,17.21
-JBCHEPHARM,Mar 2024,Other Cost %,Expenses,17.0
-JBCHEPHARM,Mar 2025,Other Cost %,Expenses,16.64
-JBCHEPHARM,Mar 2026,Other Cost %,Expenses,17.35
-JBCHEPHARM,Mar 2015,Exceptional items,Other Income,9.09
-JBCHEPHARM,Mar 2016,Exceptional items,Other Income,33.68
-JBCHEPHARM,Mar 2017,Exceptional items,Other Income,46.2
-JBCHEPHARM,Mar 2018,Exceptional items,Other Income,44.95
-JBCHEPHARM,Mar 2019,Exceptional items,Other Income,17.91
-JBCHEPHARM,Mar 2020,Exceptional items,Other Income,16.8
-JBCHEPHARM,Mar 2021,Exceptional items,Other Income,62.44
-JBCHEPHARM,Mar 2022,Exceptional items,Other Income,37.63
-JBCHEPHARM,Mar 2023,Exceptional items,Other Income,4.0
-JBCHEPHARM,Mar 2024,Exceptional items,Other Income,15.9
-JBCHEPHARM,Mar 2025,Exceptional items,Other Income,27.04
-JBCHEPHARM,Mar 2026,Exceptional items,Other Income,-12.15
-JBCHEPHARM,Mar 2015,Other income normal,Other Income,1.67
-JBCHEPHARM,Mar 2016,Other income normal,Other Income,24.35
-JBCHEPHARM,Mar 2017,Other income normal,Other Income,3.96
-JBCHEPHARM,Mar 2018,Other income normal,Other Income,-8.09
-JBCHEPHARM,Mar 2019,Other income normal,Other Income,23.53
-JBCHEPHARM,Mar 2020,Other income normal,Other Income,23.87
-JBCHEPHARM,Mar 2021,Other income normal,Other Income,49.94
-JBCHEPHARM,Mar 2022,Other income normal,Other Income,1.6
-JBCHEPHARM,Mar 2023,Other income normal,Other Income,5.94
-JBCHEPHARM,Mar 2024,Other income normal,Other Income,21.13
-JBCHEPHARM,Mar 2025,Other income normal,Other Income,11.28
-JBCHEPHARM,Mar 2026,Other income normal,Other Income,45.12
-JBCHEPHARM,Mar 2015,Minority share,Net Profit,0.0
-JBCHEPHARM,Mar 2016,Minority share,Net Profit,-0.0
-JBCHEPHARM,Mar 2017,Minority share,Net Profit,-0.0
-JBCHEPHARM,Mar 2018,Minority share,Net Profit,-0.0
-JBCHEPHARM,Mar 2019,Minority share,Net Profit,-0.0
-JBCHEPHARM,Mar 2020,Minority share,Net Profit,-0.0
-JBCHEPHARM,Mar 2021,Minority share,Net Profit,-1.0
-JBCHEPHARM,Mar 2022,Minority share,Net Profit,-1.0
-JBCHEPHARM,Mar 2023,Minority share,Net Profit,-0.0
-JBCHEPHARM,Mar 2024,Minority share,Net Profit,0.0
-JBCHEPHARM,Mar 2025,Minority share,Net Profit,0.0
-JBCHEPHARM,Mar 2026,Minority share,Net Profit,0.0
-JBCHEPHARM,Mar 2015,Exceptional items AT,Net Profit,6.0
-JBCHEPHARM,Mar 2016,Exceptional items AT,Net Profit,26.0
-JBCHEPHARM,Mar 2017,Exceptional items AT,Net Profit,34.0
-JBCHEPHARM,Mar 2018,Exceptional items AT,Net Profit,33.0
-JBCHEPHARM,Mar 2019,Exceptional items AT,Net Profit,12.0
-JBCHEPHARM,Mar 2020,Exceptional items AT,Net Profit,13.0
-JBCHEPHARM,Mar 2021,Exceptional items AT,Net Profit,47.0
-JBCHEPHARM,Mar 2022,Exceptional items AT,Net Profit,28.0
-JBCHEPHARM,Mar 2023,Exceptional items AT,Net Profit,3.0
-JBCHEPHARM,Mar 2024,Exceptional items AT,Net Profit,12.0
-JBCHEPHARM,Mar 2025,Exceptional items AT,Net Profit,34.0
-JBCHEPHARM,Mar 2026,Exceptional items AT,Net Profit,-9.0
-JBCHEPHARM,Mar 2015,Profit excl Excep,Net Profit,94.0
-JBCHEPHARM,Mar 2016,Profit excl Excep,Net Profit,137.0
-JBCHEPHARM,Mar 2017,Profit excl Excep,Net Profit,151.0
-JBCHEPHARM,Mar 2018,Profit excl Excep,Net Profit,106.0
-JBCHEPHARM,Mar 2019,Profit excl Excep,Net Profit,182.0
-JBCHEPHARM,Mar 2020,Profit excl Excep,Net Profit,260.0
-JBCHEPHARM,Mar 2021,Profit excl Excep,Net Profit,402.0
-JBCHEPHARM,Mar 2022,Profit excl Excep,Net Profit,358.0
-JBCHEPHARM,Mar 2023,Profit excl Excep,Net Profit,407.0
-JBCHEPHARM,Mar 2024,Profit excl Excep,Net Profit,541.0
-JBCHEPHARM,Mar 2025,Profit excl Excep,Net Profit,626.0
-JBCHEPHARM,Mar 2026,Profit excl Excep,Net Profit,718.0
-JBCHEPHARM,Mar 2015,Profit for PE,Net Profit,94.0
-JBCHEPHARM,Mar 2016,Profit for PE,Net Profit,137.0
-JBCHEPHARM,Mar 2017,Profit for PE,Net Profit,150.0
-JBCHEPHARM,Mar 2018,Profit for PE,Net Profit,106.0
-JBCHEPHARM,Mar 2019,Profit for PE,Net Profit,181.0
-JBCHEPHARM,Mar 2020,Profit for PE,Net Profit,259.0
-JBCHEPHARM,Mar 2021,Profit for PE,Net Profit,401.0
-JBCHEPHARM,Mar 2022,Profit for PE,Net Profit,357.0
-JBCHEPHARM,Mar 2023,Profit for PE,Net Profit,407.0
-JBCHEPHARM,Mar 2024,Profit for PE,Net Profit,541.0
-JBCHEPHARM,Mar 2025,Profit for PE,Net Profit,626.0
-JBCHEPHARM,Mar 2026,Profit for PE,Net Profit,718.0
-JBCHEPHARM,Mar 2015,Profit for EPS,Net Profit,100.0
-JBCHEPHARM,Mar 2016,Profit for EPS,Net Profit,163.0
-JBCHEPHARM,Mar 2017,Profit for EPS,Net Profit,184.0
-JBCHEPHARM,Mar 2018,Profit for EPS,Net Profit,138.0
-JBCHEPHARM,Mar 2019,Profit for EPS,Net Profit,193.0
-JBCHEPHARM,Mar 2020,Profit for EPS,Net Profit,272.0
-JBCHEPHARM,Mar 2021,Profit for EPS,Net Profit,448.0
-JBCHEPHARM,Mar 2022,Profit for EPS,Net Profit,385.0
-JBCHEPHARM,Mar 2023,Profit for EPS,Net Profit,410.0
-JBCHEPHARM,Mar 2024,Profit for EPS,Net Profit,553.0
-JBCHEPHARM,Mar 2025,Profit for EPS,Net Profit,660.0
-JBCHEPHARM,Mar 2026,Profit for EPS,Net Profit,709.0
-JBCHEPHARM,Mar 2015,Profit Growth %,Net Profit,6.0
-JBCHEPHARM,Mar 2016,Profit Growth %,Net Profit,45.0
-JBCHEPHARM,Mar 2017,Profit Growth %,Net Profit,10.0
-JBCHEPHARM,Mar 2018,Profit Growth %,Net Profit,-30.0
-JBCHEPHARM,Mar 2019,Profit Growth %,Net Profit,71.0
-JBCHEPHARM,Mar 2020,Profit Growth %,Net Profit,43.0
-JBCHEPHARM,Mar 2021,Profit Growth %,Net Profit,55.0
-JBCHEPHARM,Mar 2022,Profit Growth %,Net Profit,-11.0
-JBCHEPHARM,Mar 2023,Profit Growth %,Net Profit,14.0
-JBCHEPHARM,Mar 2024,Profit Growth %,Net Profit,33.0
-JBCHEPHARM,Mar 2025,Profit Growth %,Net Profit,16.0
-JBCHEPHARM,Mar 2026,Profit Growth %,Net Profit,15.0
 JBMA,Mar 2015,Sales,,1557.0
 JBMA,Mar 2016,Sales,,1518.0
 JBMA,Mar 2017,Sales,,1501.0
@@ -142231,12 +142280,12 @@ RELIANCE,Mar 2023,Net Profit,,74088.0
 RELIANCE,Mar 2024,Net Profit,,79020.0
 RELIANCE,Mar 2025,Net Profit,,81309.0
 RELIANCE,Mar 2026,Net Profit,,95754.0
-RELIANCE,Mar 2015,EPS in Rs,,17.07
-RELIANCE,Mar 2016,EPS in Rs,,21.51
-RELIANCE,Mar 2017,EPS in Rs,,21.55
-RELIANCE,Mar 2018,EPS in Rs,,26.69
-RELIANCE,Mar 2019,EPS in Rs,,29.28
-RELIANCE,Mar 2020,EPS in Rs,,29.1
+RELIANCE,Mar 2015,EPS in Rs,,18.04
+RELIANCE,Mar 2016,EPS in Rs,,22.73
+RELIANCE,Mar 2017,EPS in Rs,,22.78
+RELIANCE,Mar 2018,EPS in Rs,,28.21
+RELIANCE,Mar 2019,EPS in Rs,,30.93
+RELIANCE,Mar 2020,EPS in Rs,,30.75
 RELIANCE,Mar 2021,EPS in Rs,,38.75
 RELIANCE,Mar 2022,EPS in Rs,,44.87
 RELIANCE,Mar 2023,EPS in Rs,,49.29
@@ -142255,18 +142304,6 @@ RELIANCE,Mar 2023,Dividend Payout %,,9.0
 RELIANCE,Mar 2024,Dividend Payout %,,10.0
 RELIANCE,Mar 2025,Dividend Payout %,,11.0
 RELIANCE,Mar 2026,Dividend Payout %,,10.0
-RELIANCE,Mar 2015,Sales Growth %,Sales,-13.64
-RELIANCE,Mar 2016,Sales Growth %,Sales,-27.19
-RELIANCE,Mar 2017,Sales Growth %,Sales,11.51
-RELIANCE,Mar 2018,Sales Growth %,Sales,28.58
-RELIANCE,Mar 2019,Sales Growth %,Sales,45.42
-RELIANCE,Mar 2020,Sales Growth %,Sales,4.99
-RELIANCE,Mar 2021,Sales Growth %,Sales,-21.85
-RELIANCE,Mar 2022,Sales Growth %,Sales,48.97
-RELIANCE,Mar 2023,Sales Growth %,Sales,26.16
-RELIANCE,Mar 2024,Sales Growth %,Sales,2.58
-RELIANCE,Mar 2025,Sales Growth %,Sales,7.09
-RELIANCE,Mar 2026,Sales Growth %,Sales,9.65
 RELIANCE,Mar 2015,Material Cost %,Expenses,79.0
 RELIANCE,Mar 2016,Material Cost %,Expenses,69.0
 RELIANCE,Mar 2017,Material Cost %,Expenses,70.0
@@ -142279,18 +142316,6 @@ RELIANCE,Mar 2023,Material Cost %,Expenses,67.0
 RELIANCE,Mar 2024,Material Cost %,Expenses,65.0
 RELIANCE,Mar 2025,Material Cost %,Expenses,65.0
 RELIANCE,Mar 2026,Material Cost %,Expenses,65.0
-RELIANCE,Mar 2015,Manufacturing Cost %,Expenses,6.0
-RELIANCE,Mar 2016,Manufacturing Cost %,Expenses,7.0
-RELIANCE,Mar 2017,Manufacturing Cost %,Expenses,7.0
-RELIANCE,Mar 2018,Manufacturing Cost %,Expenses,6.0
-RELIANCE,Mar 2019,Manufacturing Cost %,Expenses,5.0
-RELIANCE,Mar 2020,Manufacturing Cost %,Expenses,4.0
-RELIANCE,Mar 2021,Manufacturing Cost %,Expenses,4.0
-RELIANCE,Mar 2022,Manufacturing Cost %,Expenses,4.0
-RELIANCE,Mar 2023,Manufacturing Cost %,Expenses,5.0
-RELIANCE,Mar 2024,Manufacturing Cost %,Expenses,4.0
-RELIANCE,Mar 2025,Manufacturing Cost %,Expenses,4.0
-RELIANCE,Mar 2026,Manufacturing Cost %,Expenses,4.0
 RELIANCE,Mar 2015,Employee Cost %,Expenses,2.0
 RELIANCE,Mar 2016,Employee Cost %,Expenses,3.0
 RELIANCE,Mar 2017,Employee Cost %,Expenses,3.0
@@ -142303,18 +142328,18 @@ RELIANCE,Mar 2023,Employee Cost %,Expenses,3.0
 RELIANCE,Mar 2024,Employee Cost %,Expenses,3.0
 RELIANCE,Mar 2025,Employee Cost %,Expenses,3.0
 RELIANCE,Mar 2026,Employee Cost %,Expenses,3.0
-RELIANCE,Mar 2015,Other Cost %,Expenses,4.0
-RELIANCE,Mar 2016,Other Cost %,Expenses,6.0
-RELIANCE,Mar 2017,Other Cost %,Expenses,5.0
-RELIANCE,Mar 2018,Other Cost %,Expenses,6.0
-RELIANCE,Mar 2019,Other Cost %,Expenses,8.0
-RELIANCE,Mar 2020,Other Cost %,Expenses,10.0
-RELIANCE,Mar 2021,Other Cost %,Expenses,12.0
-RELIANCE,Mar 2022,Other Cost %,Expenses,9.0
-RELIANCE,Mar 2023,Other Cost %,Expenses,9.0
-RELIANCE,Mar 2024,Other Cost %,Expenses,9.0
-RELIANCE,Mar 2025,Other Cost %,Expenses,10.0
-RELIANCE,Mar 2026,Other Cost %,Expenses,11.0
+RELIANCE,Mar 2015,Other Expenses %,Expenses,10.0
+RELIANCE,Mar 2016,Other Expenses %,Expenses,13.0
+RELIANCE,Mar 2017,Other Expenses %,Expenses,12.0
+RELIANCE,Mar 2018,Other Expenses %,Expenses,13.0
+RELIANCE,Mar 2019,Other Expenses %,Expenses,14.0
+RELIANCE,Mar 2020,Other Expenses %,Expenses,15.0
+RELIANCE,Mar 2021,Other Expenses %,Expenses,17.0
+RELIANCE,Mar 2022,Other Expenses %,Expenses,14.0
+RELIANCE,Mar 2023,Other Expenses %,Expenses,14.0
+RELIANCE,Mar 2024,Other Expenses %,Expenses,14.0
+RELIANCE,Mar 2025,Other Expenses %,Expenses,14.0
+RELIANCE,Mar 2026,Other Expenses %,Expenses,15.0
 RELIANCE,Mar 2015,Exceptional items,Other Income,1675.0
 RELIANCE,Mar 2016,Exceptional items,Other Income,-34.0
 RELIANCE,Mar 2017,Exceptional items,Other Income,-113.0
@@ -186694,3 +186719,1228 @@ ZYDUSWELL,Mar 2023,Profit Growth %,Net Profit,3.0
 ZYDUSWELL,Mar 2024,Profit Growth %,Net Profit,-13.0
 ZYDUSWELL,Mar 2025,Profit Growth %,Net Profit,19.0
 ZYDUSWELL,Mar 2026,Profit Growth %,Net Profit,-31.0
+CENTUM,Mar 2015,Sales,,488.0
+CENTUM,Mar 2016,Sales,,404.0
+CENTUM,Mar 2017,Sales,,692.0
+CENTUM,Mar 2018,Sales,,778.0
+CENTUM,Mar 2019,Sales,,930.0
+CENTUM,Mar 2020,Sales,,883.0
+CENTUM,Mar 2021,Sales,,817.0
+CENTUM,Mar 2022,Sales,,780.0
+CENTUM,Mar 2023,Sales,,923.0
+CENTUM,Mar 2024,Sales,,1091.0
+CENTUM,Mar 2025,Sales,,740.0
+CENTUM,Mar 2026,Sales,,953.0
+CENTUM,Mar 2015,Expenses,,387.0
+CENTUM,Mar 2016,Expenses,,354.0
+CENTUM,Mar 2017,Expenses,,636.0
+CENTUM,Mar 2018,Expenses,,754.0
+CENTUM,Mar 2019,Expenses,,848.0
+CENTUM,Mar 2020,Expenses,,786.0
+CENTUM,Mar 2021,Expenses,,729.0
+CENTUM,Mar 2022,Expenses,,710.0
+CENTUM,Mar 2023,Expenses,,847.0
+CENTUM,Mar 2024,Expenses,,1005.0
+CENTUM,Mar 2025,Expenses,,641.0
+CENTUM,Mar 2026,Expenses,,817.0
+CENTUM,Mar 2015,Operating Profit,,101.0
+CENTUM,Mar 2016,Operating Profit,,51.0
+CENTUM,Mar 2017,Operating Profit,,56.0
+CENTUM,Mar 2018,Operating Profit,,23.0
+CENTUM,Mar 2019,Operating Profit,,82.0
+CENTUM,Mar 2020,Operating Profit,,97.0
+CENTUM,Mar 2021,Operating Profit,,88.0
+CENTUM,Mar 2022,Operating Profit,,70.0
+CENTUM,Mar 2023,Operating Profit,,76.0
+CENTUM,Mar 2024,Operating Profit,,86.0
+CENTUM,Mar 2025,Operating Profit,,99.0
+CENTUM,Mar 2026,Operating Profit,,135.0
+CENTUM,Mar 2015,OPM %,,21.0
+CENTUM,Mar 2016,OPM %,,13.0
+CENTUM,Mar 2017,OPM %,,8.0
+CENTUM,Mar 2018,OPM %,,3.0
+CENTUM,Mar 2019,OPM %,,9.0
+CENTUM,Mar 2020,OPM %,,11.0
+CENTUM,Mar 2021,OPM %,,11.0
+CENTUM,Mar 2022,OPM %,,9.0
+CENTUM,Mar 2023,OPM %,,8.0
+CENTUM,Mar 2024,OPM %,,8.0
+CENTUM,Mar 2025,OPM %,,13.0
+CENTUM,Mar 2026,OPM %,,14.0
+CENTUM,Mar 2015,Other Income,,7.0
+CENTUM,Mar 2016,Other Income,,8.0
+CENTUM,Mar 2017,Other Income,,32.0
+CENTUM,Mar 2018,Other Income,,13.0
+CENTUM,Mar 2019,Other Income,,7.0
+CENTUM,Mar 2020,Other Income,,5.0
+CENTUM,Mar 2021,Other Income,,6.0
+CENTUM,Mar 2022,Other Income,,-52.0
+CENTUM,Mar 2023,Other Income,,7.0
+CENTUM,Mar 2024,Other Income,,2.0
+CENTUM,Mar 2025,Other Income,,-46.0
+CENTUM,Mar 2026,Other Income,,-137.0
+CENTUM,Mar 2015,Interest,,5.0
+CENTUM,Mar 2016,Interest,,7.0
+CENTUM,Mar 2017,Interest,,18.0
+CENTUM,Mar 2018,Interest,,22.0
+CENTUM,Mar 2019,Interest,,35.0
+CENTUM,Mar 2020,Interest,,37.0
+CENTUM,Mar 2021,Interest,,30.0
+CENTUM,Mar 2022,Interest,,26.0
+CENTUM,Mar 2023,Interest,,27.0
+CENTUM,Mar 2024,Interest,,35.0
+CENTUM,Mar 2025,Interest,,20.0
+CENTUM,Mar 2026,Interest,,17.0
+CENTUM,Mar 2015,Depreciation,,17.0
+CENTUM,Mar 2016,Depreciation,,17.0
+CENTUM,Mar 2017,Depreciation,,23.0
+CENTUM,Mar 2018,Depreciation,,28.0
+CENTUM,Mar 2019,Depreciation,,28.0
+CENTUM,Mar 2020,Depreciation,,41.0
+CENTUM,Mar 2021,Depreciation,,45.0
+CENTUM,Mar 2022,Depreciation,,43.0
+CENTUM,Mar 2023,Depreciation,,44.0
+CENTUM,Mar 2024,Depreciation,,45.0
+CENTUM,Mar 2025,Depreciation,,20.0
+CENTUM,Mar 2026,Depreciation,,20.0
+CENTUM,Mar 2015,Profit before tax,,87.0
+CENTUM,Mar 2016,Profit before tax,,36.0
+CENTUM,Mar 2017,Profit before tax,,46.0
+CENTUM,Mar 2018,Profit before tax,,-14.0
+CENTUM,Mar 2019,Profit before tax,,27.0
+CENTUM,Mar 2020,Profit before tax,,23.0
+CENTUM,Mar 2021,Profit before tax,,19.0
+CENTUM,Mar 2022,Profit before tax,,-52.0
+CENTUM,Mar 2023,Profit before tax,,12.0
+CENTUM,Mar 2024,Profit before tax,,8.0
+CENTUM,Mar 2025,Profit before tax,,14.0
+CENTUM,Mar 2026,Profit before tax,,-38.0
+CENTUM,Mar 2015,Tax %,,31.0
+CENTUM,Mar 2016,Tax %,,28.0
+CENTUM,Mar 2017,Tax %,,19.0
+CENTUM,Mar 2018,Tax %,,7.0
+CENTUM,Mar 2019,Tax %,,-1.0
+CENTUM,Mar 2020,Tax %,,31.0
+CENTUM,Mar 2021,Tax %,,38.0
+CENTUM,Mar 2022,Tax %,,2.0
+CENTUM,Mar 2023,Tax %,,45.0
+CENTUM,Mar 2024,Tax %,,135.0
+CENTUM,Mar 2025,Tax %,,114.0
+CENTUM,Mar 2026,Tax %,,38.0
+CENTUM,Mar 2015,Net Profit,,60.0
+CENTUM,Mar 2016,Net Profit,,26.0
+CENTUM,Mar 2017,Net Profit,,37.0
+CENTUM,Mar 2018,Net Profit,,-15.0
+CENTUM,Mar 2019,Net Profit,,27.0
+CENTUM,Mar 2020,Net Profit,,16.0
+CENTUM,Mar 2021,Net Profit,,12.0
+CENTUM,Mar 2022,Net Profit,,-53.0
+CENTUM,Mar 2023,Net Profit,,7.0
+CENTUM,Mar 2024,Net Profit,,-3.0
+CENTUM,Mar 2025,Net Profit,,-2.0
+CENTUM,Mar 2026,Net Profit,,-52.0
+CENTUM,Mar 2015,EPS in Rs,,34.49
+CENTUM,Mar 2016,EPS in Rs,,20.74
+CENTUM,Mar 2017,EPS in Rs,,26.93
+CENTUM,Mar 2018,EPS in Rs,,-14.74
+CENTUM,Mar 2019,EPS in Rs,,21.91
+CENTUM,Mar 2020,EPS in Rs,,15.47
+CENTUM,Mar 2021,EPS in Rs,,13.32
+CENTUM,Mar 2022,EPS in Rs,,-23.7
+CENTUM,Mar 2023,EPS in Rs,,7.62
+CENTUM,Mar 2024,EPS in Rs,,1.38
+CENTUM,Mar 2025,EPS in Rs,,1.67
+CENTUM,Mar 2026,EPS in Rs,,-31.65
+CENTUM,Mar 2015,Dividend Payout %,,9.0
+CENTUM,Mar 2016,Dividend Payout %,,14.0
+CENTUM,Mar 2017,Dividend Payout %,,19.0
+CENTUM,Mar 2018,Dividend Payout %,,-7.0
+CENTUM,Mar 2019,Dividend Payout %,,23.0
+CENTUM,Mar 2020,Dividend Payout %,,16.0
+CENTUM,Mar 2021,Dividend Payout %,,30.0
+CENTUM,Mar 2022,Dividend Payout %,,-11.0
+CENTUM,Mar 2023,Dividend Payout %,,53.0
+CENTUM,Mar 2024,Dividend Payout %,,434.0
+CENTUM,Mar 2025,Dividend Payout %,,359.0
+CENTUM,Mar 2026,Dividend Payout %,,-16.0
+CENTUM,Mar 2015,Material Cost %,Expenses,61.0
+CENTUM,Mar 2016,Material Cost %,Expenses,64.0
+CENTUM,Mar 2017,Material Cost %,Expenses,45.0
+CENTUM,Mar 2018,Material Cost %,Expenses,43.0
+CENTUM,Mar 2019,Material Cost %,Expenses,41.0
+CENTUM,Mar 2020,Material Cost %,Expenses,40.0
+CENTUM,Mar 2021,Material Cost %,Expenses,42.0
+CENTUM,Mar 2022,Material Cost %,Expenses,39.0
+CENTUM,Mar 2023,Material Cost %,Expenses,45.0
+CENTUM,Mar 2024,Material Cost %,Expenses,48.0
+CENTUM,Mar 2025,Material Cost %,Expenses,62.0
+CENTUM,Mar 2026,Material Cost %,Expenses,65.0
+CENTUM,Mar 2015,Employee Cost %,Expenses,11.0
+CENTUM,Mar 2016,Employee Cost %,Expenses,13.0
+CENTUM,Mar 2017,Employee Cost %,Expenses,33.0
+CENTUM,Mar 2018,Employee Cost %,Expenses,37.0
+CENTUM,Mar 2019,Employee Cost %,Expenses,35.0
+CENTUM,Mar 2020,Employee Cost %,Expenses,37.0
+CENTUM,Mar 2021,Employee Cost %,Expenses,37.0
+CENTUM,Mar 2022,Employee Cost %,Expenses,41.0
+CENTUM,Mar 2023,Employee Cost %,Expenses,36.0
+CENTUM,Mar 2024,Employee Cost %,Expenses,34.0
+CENTUM,Mar 2025,Employee Cost %,Expenses,17.0
+CENTUM,Mar 2026,Employee Cost %,Expenses,14.0
+CENTUM,Mar 2015,Other Expenses %,Expenses,7.0
+CENTUM,Mar 2016,Other Expenses %,Expenses,10.0
+CENTUM,Mar 2017,Other Expenses %,Expenses,14.0
+CENTUM,Mar 2018,Other Expenses %,Expenses,17.0
+CENTUM,Mar 2019,Other Expenses %,Expenses,15.0
+CENTUM,Mar 2020,Other Expenses %,Expenses,12.0
+CENTUM,Mar 2021,Other Expenses %,Expenses,10.0
+CENTUM,Mar 2022,Other Expenses %,Expenses,11.0
+CENTUM,Mar 2023,Other Expenses %,Expenses,11.0
+CENTUM,Mar 2024,Other Expenses %,Expenses,10.0
+CENTUM,Mar 2025,Other Expenses %,Expenses,8.0
+CENTUM,Mar 2026,Other Expenses %,Expenses,7.0
+CENTUM,Mar 2015,Exceptional items,Other Income,0.0
+CENTUM,Mar 2016,Exceptional items,Other Income,0.0
+CENTUM,Mar 2017,Exceptional items,Other Income,3.0
+CENTUM,Mar 2018,Exceptional items,Other Income,0.0
+CENTUM,Mar 2019,Exceptional items,Other Income,0.0
+CENTUM,Mar 2020,Exceptional items,Other Income,-11.0
+CENTUM,Mar 2021,Exceptional items,Other Income,0.0
+CENTUM,Mar 2022,Exceptional items,Other Income,-60.0
+CENTUM,Mar 2023,Exceptional items,Other Income,0.0
+CENTUM,Mar 2024,Exceptional items,Other Income,-5.0
+CENTUM,Mar 2025,Exceptional items,Other Income,-52.0
+CENTUM,Mar 2026,Exceptional items,Other Income,-152.0
+CENTUM,Mar 2015,Other income normal,Other Income,7.0
+CENTUM,Mar 2016,Other income normal,Other Income,8.0
+CENTUM,Mar 2017,Other income normal,Other Income,29.0
+CENTUM,Mar 2018,Other income normal,Other Income,13.0
+CENTUM,Mar 2019,Other income normal,Other Income,7.0
+CENTUM,Mar 2020,Other income normal,Other Income,15.0
+CENTUM,Mar 2021,Other income normal,Other Income,6.0
+CENTUM,Mar 2022,Other income normal,Other Income,8.0
+CENTUM,Mar 2023,Other income normal,Other Income,7.0
+CENTUM,Mar 2024,Other income normal,Other Income,7.0
+CENTUM,Mar 2025,Other income normal,Other Income,7.0
+CENTUM,Mar 2026,Other income normal,Other Income,16.0
+CENTUM,Mar 2015,Minority share,Net Profit,-16.0
+CENTUM,Mar 2016,Minority share,Net Profit,0.0
+CENTUM,Mar 2017,Minority share,Net Profit,-3.0
+CENTUM,Mar 2018,Minority share,Net Profit,-4.0
+CENTUM,Mar 2019,Minority share,Net Profit,1.0
+CENTUM,Mar 2020,Minority share,Net Profit,4.0
+CENTUM,Mar 2021,Minority share,Net Profit,5.0
+CENTUM,Mar 2022,Minority share,Net Profit,23.0
+CENTUM,Mar 2023,Minority share,Net Profit,3.0
+CENTUM,Mar 2024,Minority share,Net Profit,5.0
+CENTUM,Mar 2025,Minority share,Net Profit,4.0
+CENTUM,Mar 2026,Minority share,Net Profit,5.0
+CENTUM,Mar 2015,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2016,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2017,Exceptional items AT,Net Profit,2.0
+CENTUM,Mar 2018,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2019,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2020,Exceptional items AT,Net Profit,-6.0
+CENTUM,Mar 2021,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2022,Exceptional items AT,Net Profit,-66.0
+CENTUM,Mar 2023,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2024,Exceptional items AT,Net Profit,5.0
+CENTUM,Mar 2025,Exceptional items AT,Net Profit,-52.0
+CENTUM,Mar 2026,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2015,Profit excl Excep,Net Profit,60.0
+CENTUM,Mar 2016,Profit excl Excep,Net Profit,26.0
+CENTUM,Mar 2017,Profit excl Excep,Net Profit,35.0
+CENTUM,Mar 2018,Profit excl Excep,Net Profit,-15.0
+CENTUM,Mar 2019,Profit excl Excep,Net Profit,27.0
+CENTUM,Mar 2020,Profit excl Excep,Net Profit,22.0
+CENTUM,Mar 2021,Profit excl Excep,Net Profit,12.0
+CENTUM,Mar 2022,Profit excl Excep,Net Profit,13.0
+CENTUM,Mar 2023,Profit excl Excep,Net Profit,7.0
+CENTUM,Mar 2024,Profit excl Excep,Net Profit,-8.0
+CENTUM,Mar 2025,Profit excl Excep,Net Profit,50.0
+CENTUM,Mar 2026,Profit excl Excep,Net Profit,-52.0
+CENTUM,Mar 2015,Profit for PE,Net Profit,43.0
+CENTUM,Mar 2016,Profit for PE,Net Profit,26.0
+CENTUM,Mar 2017,Profit for PE,Net Profit,32.0
+CENTUM,Mar 2018,Profit for PE,Net Profit,-19.0
+CENTUM,Mar 2019,Profit for PE,Net Profit,28.0
+CENTUM,Mar 2020,Profit for PE,Net Profit,26.0
+CENTUM,Mar 2021,Profit for PE,Net Profit,17.0
+CENTUM,Mar 2022,Profit for PE,Net Profit,7.0
+CENTUM,Mar 2023,Profit for PE,Net Profit,10.0
+CENTUM,Mar 2024,Profit for PE,Net Profit,-3.0
+CENTUM,Mar 2025,Profit for PE,Net Profit,55.0
+CENTUM,Mar 2026,Profit for PE,Net Profit,-47.0
+CENTUM,Mar 2015,Profit for EPS,Net Profit,43.0
+CENTUM,Mar 2016,Profit for EPS,Net Profit,26.0
+CENTUM,Mar 2017,Profit for EPS,Net Profit,34.0
+CENTUM,Mar 2018,Profit for EPS,Net Profit,-19.0
+CENTUM,Mar 2019,Profit for EPS,Net Profit,28.0
+CENTUM,Mar 2020,Profit for EPS,Net Profit,20.0
+CENTUM,Mar 2021,Profit for EPS,Net Profit,17.0
+CENTUM,Mar 2022,Profit for EPS,Net Profit,-31.0
+CENTUM,Mar 2023,Profit for EPS,Net Profit,10.0
+CENTUM,Mar 2024,Profit for EPS,Net Profit,2.0
+CENTUM,Mar 2025,Profit for EPS,Net Profit,2.0
+CENTUM,Mar 2026,Profit for EPS,Net Profit,-47.0
+CENTUM,Mar 2015,Profit Growth %,Net Profit,25.0
+CENTUM,Mar 2016,Profit Growth %,Net Profit,-40.0
+CENTUM,Mar 2017,Profit Growth %,Net Profit,23.0
+CENTUM,Mar 2018,Profit Growth %,Net Profit,-159.0
+CENTUM,Mar 2019,Profit Growth %,Net Profit,248.0
+CENTUM,Mar 2020,Profit Growth %,Net Profit,-9.0
+CENTUM,Mar 2021,Profit Growth %,Net Profit,-33.0
+CENTUM,Mar 2022,Profit Growth %,Net Profit,-58.0
+CENTUM,Mar 2023,Profit Growth %,Net Profit,35.0
+CENTUM,Mar 2024,Profit Growth %,Net Profit,-131.0
+CENTUM,Mar 2025,Profit Growth %,Net Profit,1909.0
+CENTUM,Mar 2026,Profit Growth %,Net Profit,-186.0
+BHARATCOAL,Mar 2021,Sales,,6567.0
+BHARATCOAL,Mar 2022,Sales,,10128.0
+BHARATCOAL,Mar 2023,Sales,,12624.0
+BHARATCOAL,Mar 2024,Sales,,14246.0
+BHARATCOAL,Mar 2025,Sales,,15917.0
+BHARATCOAL,Mar 2026,Sales,,13645.0
+BHARATCOAL,Mar 2021,Expenses,,7994.0
+BHARATCOAL,Mar 2022,Expenses,,9995.0
+BHARATCOAL,Mar 2023,Expenses,,12126.0
+BHARATCOAL,Mar 2024,Expenses,,12158.0
+BHARATCOAL,Mar 2025,Expenses,,14159.0
+BHARATCOAL,Mar 2026,Expenses,,14138.0
+BHARATCOAL,Mar 2021,Operating Profit,,-1426.0
+BHARATCOAL,Mar 2022,Operating Profit,,133.0
+BHARATCOAL,Mar 2023,Operating Profit,,499.0
+BHARATCOAL,Mar 2024,Operating Profit,,2088.0
+BHARATCOAL,Mar 2025,Operating Profit,,1758.0
+BHARATCOAL,Mar 2026,Operating Profit,,-493.0
+BHARATCOAL,Mar 2021,OPM %,,-22.0
+BHARATCOAL,Mar 2022,OPM %,,1.3
+BHARATCOAL,Mar 2023,OPM %,,4.0
+BHARATCOAL,Mar 2024,OPM %,,15.0
+BHARATCOAL,Mar 2025,OPM %,,11.0
+BHARATCOAL,Mar 2026,OPM %,,-3.6
+BHARATCOAL,Mar 2021,Other Income,,180.0
+BHARATCOAL,Mar 2022,Other Income,,452.0
+BHARATCOAL,Mar 2023,Other Income,,393.0
+BHARATCOAL,Mar 2024,Other Income,,406.0
+BHARATCOAL,Mar 2025,Other Income,,598.0
+BHARATCOAL,Mar 2026,Other Income,,1279.0
+BHARATCOAL,Mar 2021,Interest,,122.0
+BHARATCOAL,Mar 2022,Interest,,78.0
+BHARATCOAL,Mar 2023,Interest,,56.0
+BHARATCOAL,Mar 2024,Interest,,62.0
+BHARATCOAL,Mar 2025,Interest,,72.0
+BHARATCOAL,Mar 2026,Interest,,159.0
+BHARATCOAL,Mar 2021,Depreciation,,209.0
+BHARATCOAL,Mar 2022,Depreciation,,315.0
+BHARATCOAL,Mar 2023,Depreciation,,305.0
+BHARATCOAL,Mar 2024,Depreciation,,340.0
+BHARATCOAL,Mar 2025,Depreciation,,581.0
+BHARATCOAL,Mar 2026,Depreciation,,478.0
+BHARATCOAL,Mar 2021,Profit before tax,,-1577.0
+BHARATCOAL,Mar 2022,Profit before tax,,191.0
+BHARATCOAL,Mar 2023,Profit before tax,,530.0
+BHARATCOAL,Mar 2024,Profit before tax,,2092.0
+BHARATCOAL,Mar 2025,Profit before tax,,1703.0
+BHARATCOAL,Mar 2026,Profit before tax,,149.0
+BHARATCOAL,Mar 2021,Tax %,,-24.0
+BHARATCOAL,Mar 2022,Tax %,,42.0
+BHARATCOAL,Mar 2023,Tax %,,-25.0
+BHARATCOAL,Mar 2024,Tax %,,25.0
+BHARATCOAL,Mar 2025,Tax %,,27.0
+BHARATCOAL,Mar 2026,Tax %,,14.0
+BHARATCOAL,Mar 2021,Net Profit,,-1202.0
+BHARATCOAL,Mar 2022,Net Profit,,112.0
+BHARATCOAL,Mar 2023,Net Profit,,665.0
+BHARATCOAL,Mar 2024,Net Profit,,1564.0
+BHARATCOAL,Mar 2025,Net Profit,,1240.0
+BHARATCOAL,Mar 2026,Net Profit,,128.0
+BHARATCOAL,Mar 2021,EPS in Rs,,-2.58
+BHARATCOAL,Mar 2022,EPS in Rs,,0.24
+BHARATCOAL,Mar 2023,EPS in Rs,,1.43
+BHARATCOAL,Mar 2024,EPS in Rs,,3.36
+BHARATCOAL,Mar 2025,EPS in Rs,,2.66
+BHARATCOAL,Mar 2026,EPS in Rs,,0.28
+BHARATCOAL,Mar 2021,Dividend Payout %,,0.0
+BHARATCOAL,Mar 2022,Dividend Payout %,,0.0
+BHARATCOAL,Mar 2023,Dividend Payout %,,0.0
+BHARATCOAL,Mar 2024,Dividend Payout %,,0.0
+BHARATCOAL,Mar 2025,Dividend Payout %,,0.0
+BHARATCOAL,Mar 2026,Dividend Payout %,,0.0
+BHARATCOAL,Mar 2021,Material Cost %,Expenses,0.0
+BHARATCOAL,Mar 2022,Material Cost %,Expenses,9.0
+BHARATCOAL,Mar 2023,Material Cost %,Expenses,-0.0
+BHARATCOAL,Mar 2024,Material Cost %,Expenses,-2.0
+BHARATCOAL,Mar 2025,Material Cost %,Expenses,-4.0
+BHARATCOAL,Mar 2026,Material Cost %,Expenses,-7.0
+BHARATCOAL,Mar 2021,Employee Cost %,Expenses,85.0
+BHARATCOAL,Mar 2022,Employee Cost %,Expenses,57.0
+BHARATCOAL,Mar 2023,Employee Cost %,Expenses,57.0
+BHARATCOAL,Mar 2024,Employee Cost %,Expenses,49.0
+BHARATCOAL,Mar 2025,Employee Cost %,Expenses,41.0
+BHARATCOAL,Mar 2026,Employee Cost %,Expenses,47.0
+BHARATCOAL,Mar 2021,Other Expenses %,Expenses,37.0
+BHARATCOAL,Mar 2022,Other Expenses %,Expenses,33.0
+BHARATCOAL,Mar 2023,Other Expenses %,Expenses,40.0
+BHARATCOAL,Mar 2024,Other Expenses %,Expenses,39.0
+BHARATCOAL,Mar 2025,Other Expenses %,Expenses,51.0
+BHARATCOAL,Mar 2026,Other Expenses %,Expenses,64.0
+BHARATCOAL,Mar 2021,Exceptional items,Other Income,-2.0
+BHARATCOAL,Mar 2022,Exceptional items,Other Income,0.0
+BHARATCOAL,Mar 2023,Exceptional items,Other Income,8.0
+BHARATCOAL,Mar 2024,Exceptional items,Other Income,14.0
+BHARATCOAL,Mar 2025,Exceptional items,Other Income,5.0
+BHARATCOAL,Mar 2026,Exceptional items,Other Income,10.0
+BHARATCOAL,Mar 2021,Other income normal,Other Income,182.0
+BHARATCOAL,Mar 2022,Other income normal,Other Income,452.0
+BHARATCOAL,Mar 2023,Other income normal,Other Income,385.0
+BHARATCOAL,Mar 2024,Other income normal,Other Income,392.0
+BHARATCOAL,Mar 2025,Other income normal,Other Income,593.0
+BHARATCOAL,Mar 2026,Other income normal,Other Income,1269.0
+BHARATCOAL,Mar 2021,Exceptional items AT,Net Profit,-2.0
+BHARATCOAL,Mar 2022,Exceptional items AT,Net Profit,0.0
+BHARATCOAL,Mar 2023,Exceptional items AT,Net Profit,8.0
+BHARATCOAL,Mar 2024,Exceptional items AT,Net Profit,10.0
+BHARATCOAL,Mar 2025,Exceptional items AT,Net Profit,3.0
+BHARATCOAL,Mar 2026,Exceptional items AT,Net Profit,9.0
+BHARATCOAL,Mar 2021,Profit excl Excep,Net Profit,-1201.0
+BHARATCOAL,Mar 2022,Profit excl Excep,Net Profit,112.0
+BHARATCOAL,Mar 2023,Profit excl Excep,Net Profit,657.0
+BHARATCOAL,Mar 2024,Profit excl Excep,Net Profit,1554.0
+BHARATCOAL,Mar 2025,Profit excl Excep,Net Profit,1237.0
+BHARATCOAL,Mar 2026,Profit excl Excep,Net Profit,120.0
+BHARATCOAL,Mar 2021,Profit for PE,Net Profit,-1201.0
+BHARATCOAL,Mar 2022,Profit for PE,Net Profit,112.0
+BHARATCOAL,Mar 2023,Profit for PE,Net Profit,657.0
+BHARATCOAL,Mar 2024,Profit for PE,Net Profit,1554.0
+BHARATCOAL,Mar 2025,Profit for PE,Net Profit,1237.0
+BHARATCOAL,Mar 2026,Profit for PE,Net Profit,120.0
+BHARATCOAL,Mar 2021,Profit for EPS,Net Profit,-1202.0
+BHARATCOAL,Mar 2022,Profit for EPS,Net Profit,112.0
+BHARATCOAL,Mar 2023,Profit for EPS,Net Profit,665.0
+BHARATCOAL,Mar 2024,Profit for EPS,Net Profit,1564.0
+BHARATCOAL,Mar 2025,Profit for EPS,Net Profit,1240.0
+BHARATCOAL,Mar 2026,Profit for EPS,Net Profit,128.0
+BHARATCOAL,Mar 2021,Profit Growth %,Net Profit,
+BHARATCOAL,Mar 2022,Profit Growth %,Net Profit,109.0
+BHARATCOAL,Mar 2023,Profit Growth %,Net Profit,489.0
+BHARATCOAL,Mar 2024,Profit Growth %,Net Profit,137.0
+BHARATCOAL,Mar 2025,Profit Growth %,Net Profit,-20.0
+BHARATCOAL,Mar 2026,Profit Growth %,Net Profit,-90.0
+BLUSPRING,Mar 2026,Sales,,2682.0
+BLUSPRING,Mar 2026,Expenses,,2604.0
+BLUSPRING,Mar 2026,Operating Profit,,78.0
+BLUSPRING,Mar 2026,OPM %,,2.9
+BLUSPRING,Mar 2026,Other Income,,-158.0
+BLUSPRING,Mar 2026,Interest,,30.0
+BLUSPRING,Mar 2026,Depreciation,,39.0
+BLUSPRING,Mar 2026,Profit before tax,,-149.0
+BLUSPRING,Mar 2026,Tax %,,4.0
+BLUSPRING,Mar 2026,Net Profit,,-156.0
+BLUSPRING,Mar 2026,EPS in Rs,,-1.03
+BLUSPRING,Mar 2026,Dividend Payout %,,0.0
+BLUSPRING,Mar 2026,Material Cost %,Expenses,0.0
+BLUSPRING,Mar 2026,Employee Cost %,Expenses,80.0
+BLUSPRING,Mar 2026,Other Expenses %,Expenses,19.0
+BLUSPRING,Mar 2026,Exceptional items,Other Income,-36.62
+BLUSPRING,Mar 2026,Other income normal,Other Income,39.51
+BLUSPRING,Mar 2026,Minority share,Net Profit,8.0
+BLUSPRING,Mar 2026,Exceptional items AT,Net Profit,-18.0
+BLUSPRING,Mar 2026,Profit excl Excep,Net Profit,-5.0
+BLUSPRING,Mar 2026,Profit for PE,Net Profit,-4.0
+BLUSPRING,Mar 2026,Profit for EPS,Net Profit,-15.0
+BLUSPRING,Mar 2026,Profit Growth %,Net Profit,89.0
+CMPDI,Mar 2023,Sales,,1386.0
+CMPDI,Mar 2024,Sales,,1733.0
+CMPDI,Mar 2025,Sales,,2103.0
+CMPDI,Mar 2023,Expenses,,1003.0
+CMPDI,Mar 2024,Expenses,,1006.0
+CMPDI,Mar 2025,Expenses,,1262.0
+CMPDI,Mar 2023,Operating Profit,,383.0
+CMPDI,Mar 2024,Operating Profit,,727.0
+CMPDI,Mar 2025,Operating Profit,,841.0
+CMPDI,Mar 2023,OPM %,,28.0
+CMPDI,Mar 2024,OPM %,,42.0
+CMPDI,Mar 2025,OPM %,,40.0
+CMPDI,Mar 2023,Other Income,,13.0
+CMPDI,Mar 2024,Other Income,,37.0
+CMPDI,Mar 2025,Other Income,,75.0
+CMPDI,Mar 2023,Interest,,0.0
+CMPDI,Mar 2024,Interest,,0.0
+CMPDI,Mar 2025,Interest,,0.0
+CMPDI,Mar 2023,Depreciation,,29.0
+CMPDI,Mar 2024,Depreciation,,32.0
+CMPDI,Mar 2025,Depreciation,,33.0
+CMPDI,Mar 2023,Profit before tax,,367.0
+CMPDI,Mar 2024,Profit before tax,,733.0
+CMPDI,Mar 2025,Profit before tax,,882.0
+CMPDI,Mar 2023,Tax %,,19.0
+CMPDI,Mar 2024,Tax %,,31.0
+CMPDI,Mar 2025,Tax %,,24.0
+CMPDI,Mar 2023,Net Profit,,297.0
+CMPDI,Mar 2024,Net Profit,,503.0
+CMPDI,Mar 2025,Net Profit,,667.0
+CMPDI,Mar 2023,EPS in Rs,,4.15
+CMPDI,Mar 2024,EPS in Rs,,7.05
+CMPDI,Mar 2025,EPS in Rs,,9.34
+CMPDI,Mar 2023,Dividend Payout %,,0.0
+CMPDI,Mar 2024,Dividend Payout %,,0.0
+CMPDI,Mar 2025,Dividend Payout %,,45.0
+CMPDI,Mar 2023,Material Cost %,Expenses,2.39
+CMPDI,Mar 2024,Material Cost %,Expenses,1.82
+CMPDI,Mar 2025,Material Cost %,Expenses,1.46
+CMPDI,Mar 2023,Employee Cost %,Expenses,49.92
+CMPDI,Mar 2024,Employee Cost %,Expenses,36.82
+CMPDI,Mar 2025,Employee Cost %,Expenses,28.94
+CMPDI,Mar 2023,Other Expenses %,Expenses,20.07
+CMPDI,Mar 2024,Other Expenses %,Expenses,19.41
+CMPDI,Mar 2025,Other Expenses %,Expenses,29.61
+CMPDI,Mar 2023,Exceptional items,Other Income,0.0
+CMPDI,Mar 2024,Exceptional items,Other Income,0.0
+CMPDI,Mar 2025,Exceptional items,Other Income,0.0
+CMPDI,Mar 2023,Other income normal,Other Income,13.0
+CMPDI,Mar 2024,Other income normal,Other Income,37.0
+CMPDI,Mar 2025,Other income normal,Other Income,75.0
+CMPDI,Mar 2023,Exceptional items AT,Net Profit,0.0
+CMPDI,Mar 2024,Exceptional items AT,Net Profit,0.0
+CMPDI,Mar 2025,Exceptional items AT,Net Profit,0.0
+CMPDI,Mar 2023,Profit excl Excep,Net Profit,297.0
+CMPDI,Mar 2024,Profit excl Excep,Net Profit,503.0
+CMPDI,Mar 2025,Profit excl Excep,Net Profit,667.0
+CMPDI,Mar 2023,Profit for PE,Net Profit,297.0
+CMPDI,Mar 2024,Profit for PE,Net Profit,503.0
+CMPDI,Mar 2025,Profit for PE,Net Profit,667.0
+CMPDI,Mar 2023,Profit for EPS,Net Profit,297.0
+CMPDI,Mar 2024,Profit for EPS,Net Profit,503.0
+CMPDI,Mar 2025,Profit for EPS,Net Profit,667.0
+CMPDI,Mar 2023,Profit Growth %,Net Profit,
+CMPDI,Mar 2024,Profit Growth %,Net Profit,70.0
+CMPDI,Mar 2025,Profit Growth %,Net Profit,33.0
+RAYMONDREL,Mar 2024,Sales,,3.0
+RAYMONDREL,Mar 2025,Sales,,565.0
+RAYMONDREL,Mar 2026,Sales,,2991.0
+RAYMONDREL,Mar 2024,Expenses,,22.0
+RAYMONDREL,Mar 2025,Expenses,,504.0
+RAYMONDREL,Mar 2026,Expenses,,2544.0
+RAYMONDREL,Mar 2024,Operating Profit,,-19.0
+RAYMONDREL,Mar 2025,Operating Profit,,61.0
+RAYMONDREL,Mar 2026,Operating Profit,,447.0
+RAYMONDREL,Mar 2024,OPM %,,15.0
+RAYMONDREL,Mar 2025,OPM %,,15.0
+RAYMONDREL,Mar 2026,OPM %,,
+RAYMONDREL,Mar 2024,Other Income,,1.0
+RAYMONDREL,Mar 2025,Other Income,,2.0
+RAYMONDREL,Mar 2026,Other Income,,48.0
+RAYMONDREL,Mar 2024,Interest,,27.0
+RAYMONDREL,Mar 2025,Interest,,46.0
+RAYMONDREL,Mar 2026,Interest,,98.0
+RAYMONDREL,Mar 2024,Depreciation,,0.0
+RAYMONDREL,Mar 2025,Depreciation,,1.0
+RAYMONDREL,Mar 2026,Depreciation,,23.0
+RAYMONDREL,Mar 2024,Profit before tax,,-45.0
+RAYMONDREL,Mar 2025,Profit before tax,,15.0
+RAYMONDREL,Mar 2026,Profit before tax,,375.0
+RAYMONDREL,Mar 2024,Tax %,,-2.0
+RAYMONDREL,Mar 2025,Tax %,,-15.0
+RAYMONDREL,Mar 2026,Tax %,,19.0
+RAYMONDREL,Mar 2024,Net Profit,,-44.0
+RAYMONDREL,Mar 2025,Net Profit,,18.0
+RAYMONDREL,Mar 2026,Net Profit,,305.0
+RAYMONDREL,Mar 2024,EPS in Rs,,
+RAYMONDREL,Mar 2025,EPS in Rs,,
+RAYMONDREL,Mar 2026,EPS in Rs,,
+RAYMONDREL,Mar 2024,Dividend Payout %,,0.0
+RAYMONDREL,Mar 2025,Dividend Payout %,,0.0
+RAYMONDREL,Mar 2026,Dividend Payout %,,4.0
+RAYMONDREL,Mar 2024,Material Cost %,Expenses,-20021.0
+RAYMONDREL,Mar 2025,Material Cost %,Expenses,-30.0
+RAYMONDREL,Mar 2026,Material Cost %,Expenses,-91.0
+RAYMONDREL,Mar 2024,Employee Cost %,Expenses,22.0
+RAYMONDREL,Mar 2025,Employee Cost %,Expenses,1.0
+RAYMONDREL,Mar 2026,Employee Cost %,Expenses,5.0
+RAYMONDREL,Mar 2024,Other Expenses %,Expenses,20643.0
+RAYMONDREL,Mar 2025,Other Expenses %,Expenses,118.0
+RAYMONDREL,Mar 2026,Other Expenses %,Expenses,171.0
+RAYMONDREL,Mar 2024,Exceptional items,Other Income,0.15
+RAYMONDREL,Mar 2025,Exceptional items,Other Income,0.74
+RAYMONDREL,Mar 2026,Exceptional items,Other Income,14.0
+RAYMONDREL,Mar 2024,Other income normal,Other Income,0.81
+RAYMONDREL,Mar 2025,Other income normal,Other Income,1.38
+RAYMONDREL,Mar 2026,Other income normal,Other Income,34.34
+RAYMONDREL,Mar 2024,Exceptional items AT,Net Profit,0.0
+RAYMONDREL,Mar 2025,Exceptional items AT,Net Profit,1.0
+RAYMONDREL,Mar 2026,Exceptional items AT,Net Profit,11.0
+RAYMONDREL,Mar 2024,Profit excl Excep,Net Profit,-44.0
+RAYMONDREL,Mar 2025,Profit excl Excep,Net Profit,17.0
+RAYMONDREL,Mar 2026,Profit excl Excep,Net Profit,293.0
+RAYMONDREL,Mar 2024,Profit for PE,Net Profit,-44.0
+RAYMONDREL,Mar 2025,Profit for PE,Net Profit,17.0
+RAYMONDREL,Mar 2026,Profit for PE,Net Profit,293.0
+RAYMONDREL,Mar 2024,Profit for EPS,Net Profit,-44.0
+RAYMONDREL,Mar 2025,Profit for EPS,Net Profit,18.0
+RAYMONDREL,Mar 2026,Profit for EPS,Net Profit,305.0
+RAYMONDREL,Mar 2024,Profit Growth %,Net Profit,
+RAYMONDREL,Mar 2025,Profit Growth %,Net Profit,138.0
+RAYMONDREL,Mar 2026,Profit Growth %,Net Profit,1622.0
+SBIFUNDS,Mar 2015,Sales,,452.0
+SBIFUNDS,Mar 2016,Sales,,551.0
+SBIFUNDS,Mar 2017,Sales,,777.0
+SBIFUNDS,Mar 2018,Sales,,1272.0
+SBIFUNDS,Mar 2020,Sales,,1317.0
+SBIFUNDS,Mar 2021,Sales,,1619.0
+SBIFUNDS,Mar 2022,Sales,,1985.0
+SBIFUNDS,Mar 2023,Sales,,2405.0
+SBIFUNDS,Mar 2024,Sales,,3424.0
+SBIFUNDS,Mar 2025,Sales,,4235.0
+SBIFUNDS,Mar 2026,Sales,,4974.0
+SBIFUNDS,Mar 2015,Expenses,,205.0
+SBIFUNDS,Mar 2016,Expenses,,292.0
+SBIFUNDS,Mar 2017,Expenses,,436.0
+SBIFUNDS,Mar 2018,Expenses,,755.0
+SBIFUNDS,Mar 2020,Expenses,,491.0
+SBIFUNDS,Mar 2021,Expenses,,446.0
+SBIFUNDS,Mar 2022,Expenses,,533.0
+SBIFUNDS,Mar 2023,Expenses,,603.0
+SBIFUNDS,Mar 2024,Expenses,,708.0
+SBIFUNDS,Mar 2025,Expenses,,823.0
+SBIFUNDS,Mar 2026,Expenses,,918.0
+SBIFUNDS,Mar 2015,Operating Profit,,248.0
+SBIFUNDS,Mar 2016,Operating Profit,,259.0
+SBIFUNDS,Mar 2017,Operating Profit,,342.0
+SBIFUNDS,Mar 2018,Operating Profit,,517.0
+SBIFUNDS,Mar 2020,Operating Profit,,826.0
+SBIFUNDS,Mar 2021,Operating Profit,,1173.0
+SBIFUNDS,Mar 2022,Operating Profit,,1451.0
+SBIFUNDS,Mar 2023,Operating Profit,,1802.0
+SBIFUNDS,Mar 2024,Operating Profit,,2716.0
+SBIFUNDS,Mar 2025,Operating Profit,,3411.0
+SBIFUNDS,Mar 2026,Operating Profit,,4056.0
+SBIFUNDS,Mar 2015,OPM %,,55.0
+SBIFUNDS,Mar 2016,OPM %,,47.0
+SBIFUNDS,Mar 2017,OPM %,,44.0
+SBIFUNDS,Mar 2018,OPM %,,41.0
+SBIFUNDS,Mar 2020,OPM %,,63.0
+SBIFUNDS,Mar 2021,OPM %,,72.0
+SBIFUNDS,Mar 2022,OPM %,,73.0
+SBIFUNDS,Mar 2023,OPM %,,75.0
+SBIFUNDS,Mar 2024,OPM %,,79.0
+SBIFUNDS,Mar 2025,OPM %,,81.0
+SBIFUNDS,Mar 2026,OPM %,,82.0
+SBIFUNDS,Mar 2015,Other Income,,1.0
+SBIFUNDS,Mar 2016,Other Income,,2.0
+SBIFUNDS,Mar 2017,Other Income,,1.0
+SBIFUNDS,Mar 2018,Other Income,,1.0
+SBIFUNDS,Mar 2020,Other Income,,2.0
+SBIFUNDS,Mar 2021,Other Income,,2.0
+SBIFUNDS,Mar 2022,Other Income,,26.0
+SBIFUNDS,Mar 2023,Other Income,,19.0
+SBIFUNDS,Mar 2024,Other Income,,15.0
+SBIFUNDS,Mar 2025,Other Income,,16.0
+SBIFUNDS,Mar 2026,Other Income,,16.0
+SBIFUNDS,Mar 2015,Interest,,0.0
+SBIFUNDS,Mar 2016,Interest,,0.0
+SBIFUNDS,Mar 2017,Interest,,0.0
+SBIFUNDS,Mar 2018,Interest,,0.0
+SBIFUNDS,Mar 2020,Interest,,4.0
+SBIFUNDS,Mar 2021,Interest,,4.0
+SBIFUNDS,Mar 2022,Interest,,4.0
+SBIFUNDS,Mar 2023,Interest,,5.0
+SBIFUNDS,Mar 2024,Interest,,8.0
+SBIFUNDS,Mar 2025,Interest,,9.0
+SBIFUNDS,Mar 2026,Interest,,9.0
+SBIFUNDS,Mar 2015,Depreciation,,5.0
+SBIFUNDS,Mar 2016,Depreciation,,10.0
+SBIFUNDS,Mar 2017,Depreciation,,13.0
+SBIFUNDS,Mar 2018,Depreciation,,15.0
+SBIFUNDS,Mar 2020,Depreciation,,30.0
+SBIFUNDS,Mar 2021,Depreciation,,32.0
+SBIFUNDS,Mar 2022,Depreciation,,33.0
+SBIFUNDS,Mar 2023,Depreciation,,34.0
+SBIFUNDS,Mar 2024,Depreciation,,37.0
+SBIFUNDS,Mar 2025,Depreciation,,40.0
+SBIFUNDS,Mar 2026,Depreciation,,44.0
+SBIFUNDS,Mar 2015,Profit before tax,,243.0
+SBIFUNDS,Mar 2016,Profit before tax,,251.0
+SBIFUNDS,Mar 2017,Profit before tax,,330.0
+SBIFUNDS,Mar 2018,Profit before tax,,503.0
+SBIFUNDS,Mar 2020,Profit before tax,,794.0
+SBIFUNDS,Mar 2021,Profit before tax,,1139.0
+SBIFUNDS,Mar 2022,Profit before tax,,1440.0
+SBIFUNDS,Mar 2023,Profit before tax,,1782.0
+SBIFUNDS,Mar 2024,Profit before tax,,2686.0
+SBIFUNDS,Mar 2025,Profit before tax,,3379.0
+SBIFUNDS,Mar 2026,Profit before tax,,4020.0
+SBIFUNDS,Mar 2015,Tax %,,33.0
+SBIFUNDS,Mar 2016,Tax %,,34.0
+SBIFUNDS,Mar 2017,Tax %,,32.0
+SBIFUNDS,Mar 2018,Tax %,,34.0
+SBIFUNDS,Mar 2020,Tax %,,24.0
+SBIFUNDS,Mar 2021,Tax %,,24.0
+SBIFUNDS,Mar 2022,Tax %,,25.0
+SBIFUNDS,Mar 2023,Tax %,,25.0
+SBIFUNDS,Mar 2024,Tax %,,23.0
+SBIFUNDS,Mar 2025,Tax %,,25.0
+SBIFUNDS,Mar 2026,Tax %,,24.0
+SBIFUNDS,Mar 2015,Net Profit,,164.0
+SBIFUNDS,Mar 2016,Net Profit,,165.0
+SBIFUNDS,Mar 2017,Net Profit,,224.0
+SBIFUNDS,Mar 2018,Net Profit,,331.0
+SBIFUNDS,Mar 2020,Net Profit,,606.0
+SBIFUNDS,Mar 2021,Net Profit,,863.0
+SBIFUNDS,Mar 2022,Net Profit,,1082.0
+SBIFUNDS,Mar 2023,Net Profit,,1340.0
+SBIFUNDS,Mar 2024,Net Profit,,2073.0
+SBIFUNDS,Mar 2025,Net Profit,,2540.0
+SBIFUNDS,Mar 2026,Net Profit,,3067.0
+SBIFUNDS,Mar 2015,EPS in Rs,,1.63
+SBIFUNDS,Mar 2016,EPS in Rs,,2.97
+SBIFUNDS,Mar 2017,EPS in Rs,,4.24
+SBIFUNDS,Mar 2018,EPS in Rs,,5.31
+SBIFUNDS,Mar 2020,EPS in Rs,,6.58
+SBIFUNDS,Mar 2021,EPS in Rs,,10.18
+SBIFUNDS,Mar 2022,EPS in Rs,,12.47
+SBIFUNDS,Mar 2023,EPS in Rs,,15.06
+SBIFUNDS,Mar 2024,EPS in Rs,,
+SBIFUNDS,Mar 2025,EPS in Rs,,
+SBIFUNDS,Mar 2026,EPS in Rs,,
+SBIFUNDS,Mar 2015,Dividend Payout %,,34.0
+SBIFUNDS,Mar 2016,Dividend Payout %,,3637.0
+SBIFUNDS,Mar 2017,Dividend Payout %,,31.0
+SBIFUNDS,Mar 2018,Dividend Payout %,,21.0
+SBIFUNDS,Mar 2020,Dividend Payout %,,25.0
+SBIFUNDS,Mar 2021,Dividend Payout %,,17.0
+SBIFUNDS,Mar 2022,Dividend Payout %,,14.0
+SBIFUNDS,Mar 2023,Dividend Payout %,,13.0
+SBIFUNDS,Mar 2024,Dividend Payout %,,10.0
+SBIFUNDS,Mar 2025,Dividend Payout %,,0.0
+SBIFUNDS,Mar 2026,Dividend Payout %,,0.0
+SBIFUNDS,Mar 2015,Employee Cost %,Expenses,21.5
+SBIFUNDS,Mar 2016,Employee Cost %,Expenses,19.02
+SBIFUNDS,Mar 2017,Employee Cost %,Expenses,17.17
+SBIFUNDS,Mar 2018,Employee Cost %,Expenses,12.58
+SBIFUNDS,Mar 2020,Employee Cost %,Expenses,17.67
+SBIFUNDS,Mar 2021,Employee Cost %,Expenses,14.83
+SBIFUNDS,Mar 2022,Employee Cost %,Expenses,14.57
+SBIFUNDS,Mar 2023,Employee Cost %,Expenses,13.58
+SBIFUNDS,Mar 2024,Employee Cost %,Expenses,10.78
+SBIFUNDS,Mar 2025,Employee Cost %,Expenses,9.96
+SBIFUNDS,Mar 2026,Employee Cost %,Expenses,8.9
+SBIFUNDS,Mar 2015,Other Expenses %,Expenses,23.74
+SBIFUNDS,Mar 2016,Other Expenses %,Expenses,33.96
+SBIFUNDS,Mar 2017,Other Expenses %,Expenses,38.9
+SBIFUNDS,Mar 2018,Other Expenses %,Expenses,46.76
+SBIFUNDS,Mar 2020,Other Expenses %,Expenses,19.61
+SBIFUNDS,Mar 2021,Other Expenses %,Expenses,12.74
+SBIFUNDS,Mar 2022,Other Expenses %,Expenses,12.31
+SBIFUNDS,Mar 2023,Other Expenses %,Expenses,11.48
+SBIFUNDS,Mar 2024,Other Expenses %,Expenses,9.89
+SBIFUNDS,Mar 2025,Other Expenses %,Expenses,9.48
+SBIFUNDS,Mar 2026,Other Expenses %,Expenses,9.55
+SBIFUNDS,Mar 2015,Exceptional items,Other Income,0.0
+SBIFUNDS,Mar 2016,Exceptional items,Other Income,0.0
+SBIFUNDS,Mar 2017,Exceptional items,Other Income,0.0
+SBIFUNDS,Mar 2018,Exceptional items,Other Income,0.0
+SBIFUNDS,Mar 2020,Exceptional items,Other Income,0.0
+SBIFUNDS,Mar 2021,Exceptional items,Other Income,0.0
+SBIFUNDS,Mar 2022,Exceptional items,Other Income,0.03
+SBIFUNDS,Mar 2023,Exceptional items,Other Income,0.1
+SBIFUNDS,Mar 2024,Exceptional items,Other Income,0.13
+SBIFUNDS,Mar 2025,Exceptional items,Other Income,0.06
+SBIFUNDS,Mar 2026,Exceptional items,Other Income,0.04
+SBIFUNDS,Mar 2015,Other income normal,Other Income,0.7
+SBIFUNDS,Mar 2016,Other income normal,Other Income,1.67
+SBIFUNDS,Mar 2017,Other income normal,Other Income,0.77
+SBIFUNDS,Mar 2018,Other income normal,Other Income,0.84
+SBIFUNDS,Mar 2020,Other income normal,Other Income,2.15
+SBIFUNDS,Mar 2021,Other income normal,Other Income,1.83
+SBIFUNDS,Mar 2022,Other income normal,Other Income,25.94
+SBIFUNDS,Mar 2023,Other income normal,Other Income,18.54
+SBIFUNDS,Mar 2024,Other income normal,Other Income,14.52
+SBIFUNDS,Mar 2025,Other income normal,Other Income,16.18
+SBIFUNDS,Mar 2026,Other income normal,Other Income,16.45
+SBIFUNDS,Mar 2015,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2016,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2017,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2018,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2020,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2021,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2022,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2023,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2024,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2025,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2026,Profit from Associates,Net Profit,0.0
+SBIFUNDS,Mar 2015,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2016,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2017,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2018,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2020,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2021,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2022,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2023,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2024,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2025,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2026,Exceptional items AT,Net Profit,0.0
+SBIFUNDS,Mar 2015,Profit excl Excep,Net Profit,164.0
+SBIFUNDS,Mar 2016,Profit excl Excep,Net Profit,165.0
+SBIFUNDS,Mar 2017,Profit excl Excep,Net Profit,224.0
+SBIFUNDS,Mar 2018,Profit excl Excep,Net Profit,331.0
+SBIFUNDS,Mar 2020,Profit excl Excep,Net Profit,606.0
+SBIFUNDS,Mar 2021,Profit excl Excep,Net Profit,863.0
+SBIFUNDS,Mar 2022,Profit excl Excep,Net Profit,1082.0
+SBIFUNDS,Mar 2023,Profit excl Excep,Net Profit,1340.0
+SBIFUNDS,Mar 2024,Profit excl Excep,Net Profit,2073.0
+SBIFUNDS,Mar 2025,Profit excl Excep,Net Profit,2540.0
+SBIFUNDS,Mar 2026,Profit excl Excep,Net Profit,3067.0
+SBIFUNDS,Mar 2015,Profit for PE,Net Profit,164.0
+SBIFUNDS,Mar 2016,Profit for PE,Net Profit,165.0
+SBIFUNDS,Mar 2017,Profit for PE,Net Profit,224.0
+SBIFUNDS,Mar 2018,Profit for PE,Net Profit,331.0
+SBIFUNDS,Mar 2020,Profit for PE,Net Profit,606.0
+SBIFUNDS,Mar 2021,Profit for PE,Net Profit,863.0
+SBIFUNDS,Mar 2022,Profit for PE,Net Profit,1082.0
+SBIFUNDS,Mar 2023,Profit for PE,Net Profit,1340.0
+SBIFUNDS,Mar 2024,Profit for PE,Net Profit,2073.0
+SBIFUNDS,Mar 2025,Profit for PE,Net Profit,2540.0
+SBIFUNDS,Mar 2026,Profit for PE,Net Profit,3067.0
+SBIFUNDS,Mar 2015,Profit for EPS,Net Profit,164.0
+SBIFUNDS,Mar 2016,Profit for EPS,Net Profit,165.0
+SBIFUNDS,Mar 2017,Profit for EPS,Net Profit,224.0
+SBIFUNDS,Mar 2018,Profit for EPS,Net Profit,331.0
+SBIFUNDS,Mar 2020,Profit for EPS,Net Profit,606.0
+SBIFUNDS,Mar 2021,Profit for EPS,Net Profit,863.0
+SBIFUNDS,Mar 2022,Profit for EPS,Net Profit,1082.0
+SBIFUNDS,Mar 2023,Profit for EPS,Net Profit,1340.0
+SBIFUNDS,Mar 2024,Profit for EPS,Net Profit,2073.0
+SBIFUNDS,Mar 2025,Profit for EPS,Net Profit,2540.0
+SBIFUNDS,Mar 2026,Profit for EPS,Net Profit,3067.0
+SBIFUNDS,Mar 2015,Profit Growth %,Net Profit,
+SBIFUNDS,Mar 2016,Profit Growth %,Net Profit,1.0
+SBIFUNDS,Mar 2017,Profit Growth %,Net Profit,36.0
+SBIFUNDS,Mar 2018,Profit Growth %,Net Profit,48.0
+SBIFUNDS,Mar 2020,Profit Growth %,Net Profit,
+SBIFUNDS,Mar 2021,Profit Growth %,Net Profit,42.0
+SBIFUNDS,Mar 2022,Profit Growth %,Net Profit,25.0
+SBIFUNDS,Mar 2023,Profit Growth %,Net Profit,24.0
+SBIFUNDS,Mar 2024,Profit Growth %,Net Profit,55.0
+SBIFUNDS,Mar 2025,Profit Growth %,Net Profit,23.0
+SBIFUNDS,Mar 2026,Profit Growth %,Net Profit,21.0
+STLNETWORK,Mar 2024,Sales,,1475.0
+STLNETWORK,Mar 2025,Sales,,1180.0
+STLNETWORK,Mar 2026,Sales,,959.0
+STLNETWORK,Mar 2024,Expenses,,1375.0
+STLNETWORK,Mar 2025,Expenses,,1106.0
+STLNETWORK,Mar 2026,Expenses,,920.0
+STLNETWORK,Mar 2024,Operating Profit,,99.0
+STLNETWORK,Mar 2025,Operating Profit,,74.0
+STLNETWORK,Mar 2026,Operating Profit,,39.0
+STLNETWORK,Mar 2024,OPM %,,7.0
+STLNETWORK,Mar 2025,OPM %,,6.0
+STLNETWORK,Mar 2026,OPM %,,4.1
+STLNETWORK,Mar 2024,Other Income,,1.0
+STLNETWORK,Mar 2025,Other Income,,7.0
+STLNETWORK,Mar 2026,Other Income,,3.0
+STLNETWORK,Mar 2024,Interest,,77.0
+STLNETWORK,Mar 2025,Interest,,89.0
+STLNETWORK,Mar 2026,Interest,,117.0
+STLNETWORK,Mar 2024,Depreciation,,21.0
+STLNETWORK,Mar 2025,Depreciation,,15.0
+STLNETWORK,Mar 2026,Depreciation,,37.0
+STLNETWORK,Mar 2024,Profit before tax,,3.0
+STLNETWORK,Mar 2025,Profit before tax,,-23.0
+STLNETWORK,Mar 2026,Profit before tax,,-111.0
+STLNETWORK,Mar 2024,Tax %,,-116.0
+STLNETWORK,Mar 2025,Tax %,,40.0
+STLNETWORK,Mar 2026,Tax %,,-11.0
+STLNETWORK,Mar 2024,Net Profit,,7.0
+STLNETWORK,Mar 2025,Net Profit,,-32.0
+STLNETWORK,Mar 2026,Net Profit,,-99.0
+STLNETWORK,Mar 2024,EPS in Rs,,449.33
+STLNETWORK,Mar 2025,EPS in Rs,,-2.03
+STLNETWORK,Mar 2026,EPS in Rs,,-1.96
+STLNETWORK,Mar 2024,Dividend Payout %,,0.0
+STLNETWORK,Mar 2025,Dividend Payout %,,0.0
+STLNETWORK,Mar 2026,Dividend Payout %,,0.0
+STLNETWORK,Mar 2024,Material Cost %,Expenses,29.93
+STLNETWORK,Mar 2025,Material Cost %,Expenses,32.69
+STLNETWORK,Mar 2026,Material Cost %,Expenses,35.53
+STLNETWORK,Mar 2024,Employee Cost %,Expenses,15.12
+STLNETWORK,Mar 2025,Employee Cost %,Expenses,14.63
+STLNETWORK,Mar 2026,Employee Cost %,Expenses,16.16
+STLNETWORK,Mar 2024,Other Expenses %,Expenses,48.21
+STLNETWORK,Mar 2025,Other Expenses %,Expenses,46.42
+STLNETWORK,Mar 2026,Other Expenses %,Expenses,44.2
+STLNETWORK,Mar 2024,Exceptional items,Other Income,0.61
+STLNETWORK,Mar 2025,Exceptional items,Other Income,0.75
+STLNETWORK,Mar 2026,Exceptional items,Other Income,-2.82
+STLNETWORK,Mar 2024,Other income normal,Other Income,0.81
+STLNETWORK,Mar 2025,Other income normal,Other Income,6.16
+STLNETWORK,Mar 2026,Other income normal,Other Income,6.1
+STLNETWORK,Mar 2024,Minority share,Net Profit,6.0
+STLNETWORK,Mar 2025,Minority share,Net Profit,0.0
+STLNETWORK,Mar 2026,Minority share,Net Profit,0.0
+STLNETWORK,Mar 2024,Exceptional items AT,Net Profit,-5.0
+STLNETWORK,Mar 2025,Exceptional items AT,Net Profit,1.0
+STLNETWORK,Mar 2026,Exceptional items AT,Net Profit,-3.0
+STLNETWORK,Mar 2024,Profit excl Excep,Net Profit,12.0
+STLNETWORK,Mar 2025,Profit excl Excep,Net Profit,-33.0
+STLNETWORK,Mar 2026,Profit excl Excep,Net Profit,-96.0
+STLNETWORK,Mar 2024,Profit for PE,Net Profit,18.0
+STLNETWORK,Mar 2025,Profit for PE,Net Profit,-33.0
+STLNETWORK,Mar 2026,Profit for PE,Net Profit,-96.0
+STLNETWORK,Mar 2024,Profit for EPS,Net Profit,13.0
+STLNETWORK,Mar 2025,Profit for EPS,Net Profit,-32.0
+STLNETWORK,Mar 2026,Profit for EPS,Net Profit,-99.0
+STLNETWORK,Mar 2024,Profit Growth %,Net Profit,
+STLNETWORK,Mar 2025,Profit Growth %,Net Profit,-281.0
+STLNETWORK,Mar 2026,Profit Growth %,Net Profit,-191.0
+VAML,Mar 2026,Sales,,66891.0
+VAML,Mar 2026,Expenses,,41728.0
+VAML,Mar 2026,Operating Profit,,25163.0
+VAML,Mar 2026,OPM %,,
+VAML,Mar 2026,Other Income,,693.0
+VAML,Mar 2026,Interest,,3905.0
+VAML,Mar 2026,Depreciation,,2890.0
+VAML,Mar 2026,Profit before tax,,19061.0
+VAML,Mar 2026,Tax %,,26.0
+VAML,Mar 2026,Net Profit,,14153.0
+VAML,Mar 2026,EPS in Rs,,1181900.0
+VAML,Mar 2026,Dividend Payout %,,0.0
+VAML,Mar 2026,Material Cost %,Expenses,30.99
+VAML,Mar 2026,Employee Cost %,Expenses,1.89
+VAML,Mar 2026,Other Expenses %,Expenses,29.5
+VAML,Mar 2026,Exceptional items,Other Income,-294.0
+VAML,Mar 2026,Other income normal,Other Income,987.0
+VAML,Mar 2026,Minority share,Net Profit,-2334.0
+VAML,Mar 2026,Exceptional items AT,Net Profit,-192.0
+VAML,Mar 2026,Profit excl Excep,Net Profit,14345.0
+VAML,Mar 2026,Profit for PE,Net Profit,11980.0
+VAML,Mar 2026,Profit for EPS,Net Profit,11819.0
+VEDPOWER,Mar 2026,Sales,,8799.0
+VEDPOWER,Mar 2026,Expenses,,7241.0
+VEDPOWER,Mar 2026,Operating Profit,,1558.0
+VEDPOWER,Mar 2026,OPM %,,18.0
+VEDPOWER,Mar 2026,Other Income,,-2295.0
+VEDPOWER,Mar 2026,Interest,,705.0
+VEDPOWER,Mar 2026,Depreciation,,829.0
+VEDPOWER,Mar 2026,Profit before tax,,-2271.0
+VEDPOWER,Mar 2026,Tax %,,-26.0
+VEDPOWER,Mar 2026,Net Profit,,-1686.0
+VEDPOWER,Mar 2026,EPS in Rs,,-5.26
+VEDPOWER,Mar 2026,Dividend Payout %,,0.0
+VEDPOWER,Mar 2026,Employee Cost %,Expenses,1.0
+VEDPOWER,Mar 2026,Other Expenses %,Expenses,82.0
+VEDPOWER,Mar 2026,Exceptional items,Other Income,-2324.0
+VEDPOWER,Mar 2026,Other income normal,Other Income,29.0
+VEDPOWER,Mar 2026,Exceptional items AT,Net Profit,-2324.0
+VEDPOWER,Mar 2026,Profit excl Excep,Net Profit,638.0
+VEDPOWER,Mar 2026,Profit for PE,Net Profit,638.0
+VEDPOWER,Mar 2026,Profit for EPS,Net Profit,-1686.0
+VISL,Mar 2026,Sales,,0.0
+VISL,Mar 2026,Expenses,,0.0
+VISL,Mar 2026,Operating Profit,,-0.0
+VISL,Mar 2026,OPM %,,
+VISL,Mar 2026,Other Income,,0.0
+VISL,Mar 2026,Interest,,0.0
+VISL,Mar 2026,Depreciation,,0.0
+VISL,Mar 2026,Profit before tax,,-0.0
+VISL,Mar 2026,Tax %,,0.0
+VISL,Mar 2026,Net Profit,,-0.0
+VISL,Mar 2026,EPS in Rs,,-3.0
+VISL,Mar 2026,Dividend Payout %,,0.0
+VISL,Mar 2026,Material Cost %,Expenses,49.27
+VISL,Mar 2026,Employee Cost %,Expenses,4.25
+VISL,Mar 2026,Other Expenses %,Expenses,38.18
+VISL,Mar 2026,Exceptional items,Other Income,-1471.0
+VISL,Mar 2026,Other income normal,Other Income,799.0
+VISL,Mar 2026,Minority share,Net Profit,53.0
+VISL,Mar 2026,Exceptional items AT,Net Profit,-938.0
+VISL,Mar 2026,Profit excl Excep,Net Profit,-1997.0
+VISL,Mar 2026,Profit for PE,Net Profit,-1961.0
+VISL,Mar 2026,Profit for EPS,Net Profit,-2882.0
+VISL,Mar 2026,Profit Growth %,Net Profit,
+VOGL,Mar 2026,Sales,,9606.0
+VOGL,Mar 2026,Expenses,,6665.0
+VOGL,Mar 2026,Operating Profit,,2941.0
+VOGL,Mar 2026,OPM %,,31.0
+VOGL,Mar 2026,Other Income,,555.0
+VOGL,Mar 2026,Interest,,650.0
+VOGL,Mar 2026,Depreciation,,3043.0
+VOGL,Mar 2026,Profit before tax,,-197.0
+VOGL,Mar 2026,Tax %,,150.0
+VOGL,Mar 2026,Net Profit,,-493.0
+VOGL,Mar 2026,EPS in Rs,,-104.5
+VOGL,Mar 2026,Dividend Payout %,,0.0
+VOGL,Mar 2026,Material Cost %,Expenses,-1.0
+VOGL,Mar 2026,Employee Cost %,Expenses,0.0
+VOGL,Mar 2026,Other Expenses %,Expenses,70.0
+VOGL,Mar 2026,Exceptional items,Other Income,-403.0
+VOGL,Mar 2026,Other income normal,Other Income,958.0
+VOGL,Mar 2026,Minority share,Net Profit,5.0
+VOGL,Mar 2026,Exceptional items AT,Net Profit,-306.0
+VOGL,Mar 2026,Profit excl Excep,Net Profit,-187.0
+VOGL,Mar 2026,Profit for PE,Net Profit,-185.0
+VOGL,Mar 2026,Profit for EPS,Net Profit,-488.0
+FREDUN,Mar 2015,Sales,,25.0
+FREDUN,Mar 2016,Sales,,42.0
+FREDUN,Mar 2017,Sales,,57.0
+FREDUN,Mar 2018,Sales,,60.0
+FREDUN,Mar 2019,Sales,,97.0
+FREDUN,Mar 2020,Sales,,113.0
+FREDUN,Mar 2021,Sales,,134.0
+FREDUN,Mar 2022,Sales,,222.0
+FREDUN,Mar 2023,Sales,,275.0
+FREDUN,Mar 2024,Sales,,348.0
+FREDUN,Mar 2025,Sales,,454.0
+FREDUN,Mar 2026,Sales,,635.0
+FREDUN,Mar 2015,Expenses,,24.0
+FREDUN,Mar 2016,Expenses,,38.0
+FREDUN,Mar 2017,Expenses,,53.0
+FREDUN,Mar 2018,Expenses,,54.0
+FREDUN,Mar 2019,Expenses,,87.0
+FREDUN,Mar 2020,Expenses,,104.0
+FREDUN,Mar 2021,Expenses,,126.0
+FREDUN,Mar 2022,Expenses,,208.0
+FREDUN,Mar 2023,Expenses,,247.0
+FREDUN,Mar 2024,Expenses,,310.0
+FREDUN,Mar 2025,Expenses,,401.0
+FREDUN,Mar 2026,Expenses,,544.0
+FREDUN,Mar 2015,Operating Profit,,2.0
+FREDUN,Mar 2016,Operating Profit,,4.0
+FREDUN,Mar 2017,Operating Profit,,3.0
+FREDUN,Mar 2018,Operating Profit,,6.0
+FREDUN,Mar 2019,Operating Profit,,10.0
+FREDUN,Mar 2020,Operating Profit,,8.0
+FREDUN,Mar 2021,Operating Profit,,8.0
+FREDUN,Mar 2022,Operating Profit,,14.0
+FREDUN,Mar 2023,Operating Profit,,28.0
+FREDUN,Mar 2024,Operating Profit,,38.0
+FREDUN,Mar 2025,Operating Profit,,53.0
+FREDUN,Mar 2026,Operating Profit,,91.0
+FREDUN,Mar 2015,OPM %,,7.0
+FREDUN,Mar 2016,OPM %,,9.0
+FREDUN,Mar 2017,OPM %,,6.0
+FREDUN,Mar 2018,OPM %,,10.0
+FREDUN,Mar 2019,OPM %,,11.0
+FREDUN,Mar 2020,OPM %,,7.0
+FREDUN,Mar 2021,OPM %,,6.0
+FREDUN,Mar 2022,OPM %,,6.0
+FREDUN,Mar 2023,OPM %,,10.0
+FREDUN,Mar 2024,OPM %,,11.0
+FREDUN,Mar 2025,OPM %,,12.0
+FREDUN,Mar 2026,OPM %,,14.0
+FREDUN,Mar 2015,Other Income,,0.0
+FREDUN,Mar 2016,Other Income,,1.0
+FREDUN,Mar 2017,Other Income,,2.0
+FREDUN,Mar 2018,Other Income,,0.0
+FREDUN,Mar 2019,Other Income,,0.0
+FREDUN,Mar 2020,Other Income,,1.0
+FREDUN,Mar 2021,Other Income,,1.0
+FREDUN,Mar 2022,Other Income,,2.0
+FREDUN,Mar 2023,Other Income,,2.0
+FREDUN,Mar 2024,Other Income,,1.0
+FREDUN,Mar 2025,Other Income,,2.0
+FREDUN,Mar 2026,Other Income,,4.0
+FREDUN,Mar 2015,Interest,,1.0
+FREDUN,Mar 2016,Interest,,2.0
+FREDUN,Mar 2017,Interest,,2.0
+FREDUN,Mar 2018,Interest,,2.0
+FREDUN,Mar 2019,Interest,,3.0
+FREDUN,Mar 2020,Interest,,4.0
+FREDUN,Mar 2021,Interest,,4.0
+FREDUN,Mar 2022,Interest,,5.0
+FREDUN,Mar 2023,Interest,,9.0
+FREDUN,Mar 2024,Interest,,14.0
+FREDUN,Mar 2025,Interest,,22.0
+FREDUN,Mar 2026,Interest,,39.0
+FREDUN,Mar 2015,Depreciation,,1.0
+FREDUN,Mar 2016,Depreciation,,1.0
+FREDUN,Mar 2017,Depreciation,,1.0
+FREDUN,Mar 2018,Depreciation,,1.0
+FREDUN,Mar 2019,Depreciation,,1.0
+FREDUN,Mar 2020,Depreciation,,2.0
+FREDUN,Mar 2021,Depreciation,,2.0
+FREDUN,Mar 2022,Depreciation,,2.0
+FREDUN,Mar 2023,Depreciation,,3.0
+FREDUN,Mar 2024,Depreciation,,4.0
+FREDUN,Mar 2025,Depreciation,,4.0
+FREDUN,Mar 2026,Depreciation,,8.0
+FREDUN,Mar 2015,Profit before tax,,1.0
+FREDUN,Mar 2016,Profit before tax,,2.0
+FREDUN,Mar 2017,Profit before tax,,2.0
+FREDUN,Mar 2018,Profit before tax,,3.0
+FREDUN,Mar 2019,Profit before tax,,6.0
+FREDUN,Mar 2020,Profit before tax,,2.0
+FREDUN,Mar 2021,Profit before tax,,3.0
+FREDUN,Mar 2022,Profit before tax,,9.0
+FREDUN,Mar 2023,Profit before tax,,18.0
+FREDUN,Mar 2024,Profit before tax,,21.0
+FREDUN,Mar 2025,Profit before tax,,28.0
+FREDUN,Mar 2026,Profit before tax,,48.0
+FREDUN,Mar 2015,Tax %,,52.0
+FREDUN,Mar 2016,Tax %,,42.0
+FREDUN,Mar 2017,Tax %,,36.0
+FREDUN,Mar 2018,Tax %,,34.0
+FREDUN,Mar 2019,Tax %,,28.0
+FREDUN,Mar 2020,Tax %,,24.0
+FREDUN,Mar 2021,Tax %,,37.0
+FREDUN,Mar 2022,Tax %,,26.0
+FREDUN,Mar 2023,Tax %,,38.0
+FREDUN,Mar 2024,Tax %,,27.0
+FREDUN,Mar 2025,Tax %,,26.0
+FREDUN,Mar 2026,Tax %,,30.0
+FREDUN,Mar 2015,Net Profit,,0.0
+FREDUN,Mar 2016,Net Profit,,1.0
+FREDUN,Mar 2017,Net Profit,,1.0
+FREDUN,Mar 2018,Net Profit,,2.0
+FREDUN,Mar 2019,Net Profit,,4.0
+FREDUN,Mar 2020,Net Profit,,2.0
+FREDUN,Mar 2021,Net Profit,,2.0
+FREDUN,Mar 2022,Net Profit,,6.0
+FREDUN,Mar 2023,Net Profit,,11.0
+FREDUN,Mar 2024,Net Profit,,16.0
+FREDUN,Mar 2025,Net Profit,,21.0
+FREDUN,Mar 2026,Net Profit,,33.0
+FREDUN,Mar 2015,EPS in Rs,,0.37
+FREDUN,Mar 2016,EPS in Rs,,1.51
+FREDUN,Mar 2017,EPS in Rs,,2.01
+FREDUN,Mar 2018,EPS in Rs,,1.7
+FREDUN,Mar 2019,EPS in Rs,,3.72
+FREDUN,Mar 2020,EPS in Rs,,1.58
+FREDUN,Mar 2021,EPS in Rs,,1.68
+FREDUN,Mar 2022,EPS in Rs,,4.77
+FREDUN,Mar 2023,EPS in Rs,,7.95
+FREDUN,Mar 2024,EPS in Rs,,11.08
+FREDUN,Mar 2025,EPS in Rs,,14.65
+FREDUN,Mar 2026,EPS in Rs,,20.25
+FREDUN,Mar 2015,Dividend Payout %,,0.0
+FREDUN,Mar 2016,Dividend Payout %,,13.0
+FREDUN,Mar 2017,Dividend Payout %,,10.0
+FREDUN,Mar 2018,Dividend Payout %,,12.0
+FREDUN,Mar 2019,Dividend Payout %,,6.0
+FREDUN,Mar 2020,Dividend Payout %,,14.0
+FREDUN,Mar 2021,Dividend Payout %,,14.0
+FREDUN,Mar 2022,Dividend Payout %,,5.0
+FREDUN,Mar 2023,Dividend Payout %,,3.0
+FREDUN,Mar 2024,Dividend Payout %,,2.0
+FREDUN,Mar 2025,Dividend Payout %,,2.0
+FREDUN,Mar 2026,Dividend Payout %,,1.0
+FREDUN,Mar 2015,Material Cost %,Expenses,61.0
+FREDUN,Mar 2016,Material Cost %,Expenses,64.0
+FREDUN,Mar 2017,Material Cost %,Expenses,66.0
+FREDUN,Mar 2018,Material Cost %,Expenses,66.0
+FREDUN,Mar 2019,Material Cost %,Expenses,62.0
+FREDUN,Mar 2020,Material Cost %,Expenses,72.0
+FREDUN,Mar 2021,Material Cost %,Expenses,76.0
+FREDUN,Mar 2022,Material Cost %,Expenses,79.0
+FREDUN,Mar 2023,Material Cost %,Expenses,76.0
+FREDUN,Mar 2024,Material Cost %,Expenses,75.0
+FREDUN,Mar 2025,Material Cost %,Expenses,72.0
+FREDUN,Mar 2026,Material Cost %,Expenses,71.0
+FREDUN,Mar 2015,Employee Cost %,Expenses,13.0
+FREDUN,Mar 2016,Employee Cost %,Expenses,9.0
+FREDUN,Mar 2017,Employee Cost %,Expenses,9.0
+FREDUN,Mar 2018,Employee Cost %,Expenses,9.0
+FREDUN,Mar 2019,Employee Cost %,Expenses,8.0
+FREDUN,Mar 2020,Employee Cost %,Expenses,8.0
+FREDUN,Mar 2021,Employee Cost %,Expenses,6.0
+FREDUN,Mar 2022,Employee Cost %,Expenses,5.0
+FREDUN,Mar 2023,Employee Cost %,Expenses,4.0
+FREDUN,Mar 2024,Employee Cost %,Expenses,4.0
+FREDUN,Mar 2025,Employee Cost %,Expenses,5.0
+FREDUN,Mar 2026,Employee Cost %,Expenses,5.0
+FREDUN,Mar 2015,Other Expenses %,Expenses,20.0
+FREDUN,Mar 2016,Other Expenses %,Expenses,18.0
+FREDUN,Mar 2017,Other Expenses %,Expenses,20.0
+FREDUN,Mar 2018,Other Expenses %,Expenses,15.0
+FREDUN,Mar 2019,Other Expenses %,Expenses,19.0
+FREDUN,Mar 2020,Other Expenses %,Expenses,13.0
+FREDUN,Mar 2021,Other Expenses %,Expenses,11.0
+FREDUN,Mar 2022,Other Expenses %,Expenses,10.0
+FREDUN,Mar 2023,Other Expenses %,Expenses,10.0
+FREDUN,Mar 2024,Other Expenses %,Expenses,11.0
+FREDUN,Mar 2025,Other Expenses %,Expenses,11.0
+FREDUN,Mar 2026,Other Expenses %,Expenses,10.0
+FREDUN,Mar 2015,Exceptional items,Other Income,-0.03
+FREDUN,Mar 2016,Exceptional items,Other Income,-0.07
+FREDUN,Mar 2017,Exceptional items,Other Income,0.04
+FREDUN,Mar 2018,Exceptional items,Other Income,0.0
+FREDUN,Mar 2019,Exceptional items,Other Income,0.0
+FREDUN,Mar 2020,Exceptional items,Other Income,0.0
+FREDUN,Mar 2021,Exceptional items,Other Income,0.0
+FREDUN,Mar 2022,Exceptional items,Other Income,0.0
+FREDUN,Mar 2023,Exceptional items,Other Income,0.0
+FREDUN,Mar 2024,Exceptional items,Other Income,0.0
+FREDUN,Mar 2025,Exceptional items,Other Income,0.0
+FREDUN,Mar 2026,Exceptional items,Other Income,0.0
+FREDUN,Mar 2015,Other income normal,Other Income,0.49
+FREDUN,Mar 2016,Other income normal,Other Income,0.86
+FREDUN,Mar 2017,Other income normal,Other Income,1.79
+FREDUN,Mar 2018,Other income normal,Other Income,0.16
+FREDUN,Mar 2019,Other income normal,Other Income,0.38
+FREDUN,Mar 2020,Other income normal,Other Income,0.52
+FREDUN,Mar 2021,Other income normal,Other Income,1.4
+FREDUN,Mar 2022,Other income normal,Other Income,1.63
+FREDUN,Mar 2023,Other income normal,Other Income,1.82
+FREDUN,Mar 2024,Other income normal,Other Income,0.92
+FREDUN,Mar 2025,Other income normal,Other Income,2.45
+FREDUN,Mar 2026,Other income normal,Other Income,3.66
+FREDUN,Mar 2015,Exceptional items AT,Net Profit,-0.0
+FREDUN,Mar 2016,Exceptional items AT,Net Profit,-0.0
+FREDUN,Mar 2017,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2018,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2019,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2020,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2021,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2022,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2023,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2024,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2025,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2026,Exceptional items AT,Net Profit,0.0
+FREDUN,Mar 2015,Profit excl Excep,Net Profit,0.0
+FREDUN,Mar 2016,Profit excl Excep,Net Profit,1.0
+FREDUN,Mar 2017,Profit excl Excep,Net Profit,1.0
+FREDUN,Mar 2018,Profit excl Excep,Net Profit,2.0
+FREDUN,Mar 2019,Profit excl Excep,Net Profit,4.0
+FREDUN,Mar 2020,Profit excl Excep,Net Profit,2.0
+FREDUN,Mar 2021,Profit excl Excep,Net Profit,2.0
+FREDUN,Mar 2022,Profit excl Excep,Net Profit,6.0
+FREDUN,Mar 2023,Profit excl Excep,Net Profit,11.0
+FREDUN,Mar 2024,Profit excl Excep,Net Profit,16.0
+FREDUN,Mar 2025,Profit excl Excep,Net Profit,21.0
+FREDUN,Mar 2026,Profit excl Excep,Net Profit,33.0
+FREDUN,Mar 2015,Profit for PE,Net Profit,0.0
+FREDUN,Mar 2016,Profit for PE,Net Profit,1.0
+FREDUN,Mar 2017,Profit for PE,Net Profit,1.0
+FREDUN,Mar 2018,Profit for PE,Net Profit,2.0
+FREDUN,Mar 2019,Profit for PE,Net Profit,4.0
+FREDUN,Mar 2020,Profit for PE,Net Profit,2.0
+FREDUN,Mar 2021,Profit for PE,Net Profit,2.0
+FREDUN,Mar 2022,Profit for PE,Net Profit,6.0
+FREDUN,Mar 2023,Profit for PE,Net Profit,11.0
+FREDUN,Mar 2024,Profit for PE,Net Profit,16.0
+FREDUN,Mar 2025,Profit for PE,Net Profit,21.0
+FREDUN,Mar 2026,Profit for PE,Net Profit,33.0
+FREDUN,Mar 2015,Profit for EPS,Net Profit,0.0
+FREDUN,Mar 2016,Profit for EPS,Net Profit,1.0
+FREDUN,Mar 2017,Profit for EPS,Net Profit,1.0
+FREDUN,Mar 2018,Profit for EPS,Net Profit,2.0
+FREDUN,Mar 2019,Profit for EPS,Net Profit,4.0
+FREDUN,Mar 2020,Profit for EPS,Net Profit,2.0
+FREDUN,Mar 2021,Profit for EPS,Net Profit,2.0
+FREDUN,Mar 2022,Profit for EPS,Net Profit,6.0
+FREDUN,Mar 2023,Profit for EPS,Net Profit,11.0
+FREDUN,Mar 2024,Profit for EPS,Net Profit,16.0
+FREDUN,Mar 2025,Profit for EPS,Net Profit,21.0
+FREDUN,Mar 2026,Profit for EPS,Net Profit,33.0
+FREDUN,Mar 2015,Profit Growth %,Net Profit,12.0
+FREDUN,Mar 2016,Profit Growth %,Net Profit,311.0
+FREDUN,Mar 2017,Profit Growth %,Net Profit,26.0
+FREDUN,Mar 2018,Profit Growth %,Net Profit,25.0
+FREDUN,Mar 2019,Profit Growth %,Net Profit,155.0
+FREDUN,Mar 2020,Profit Growth %,Net Profit,-57.0
+FREDUN,Mar 2021,Profit Growth %,Net Profit,6.0
+FREDUN,Mar 2022,Profit Growth %,Net Profit,215.0
+FREDUN,Mar 2023,Profit Growth %,Net Profit,70.0
+FREDUN,Mar 2024,Profit Growth %,Net Profit,44.0
+FREDUN,Mar 2025,Profit Growth %,Net Profit,33.0
+FREDUN,Mar 2026,Profit Growth %,Net Profit,60.0
