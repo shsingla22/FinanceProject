@@ -1,0 +1,96 @@
+---
+name: earnings-growth
+description: Judge the NiftyTotalMarket companies (and the 1,250 largest outside the index) by the rules of "Earnings growth" — §1 quarterly EPS and sales (25%+ EPS growth on the same quarter a year earlier, one-offs excluded, operating profit and margin, PAT growing as fast as sales, sales up 20%+, dilution, acceleration and deceleration, other strong companies in the industry) and §2 annual earnings (EPS up in each of the last 3 years, 25%+ a year compounded, ROE 17%+, stability). Reads the quarterly results, profit and loss and balance sheet refreshed into QuarterlyResults/, ProfitStatement/ and BalanceSheet/; a page and a chart per company, and one report.
+---
+
+# EarningsGrowth skill
+
+*Every rule, exactly how it is measured, and a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
+
+The document *Earnings growth* gives the earnings a stock should show before a big move: **§1 quarterly earnings per
+share and sales** and **§2 annual earnings**. Each rule is a check; a **core** rule must pass for a company to
+qualify, a **strengthener** adds to the case, and two rules the document states (looking ahead 2–3 quarters, avoiding
+"maintainer managements") cannot be measured from reported results and are said so.
+
+| Rule | Measured as | |
+|---|---|---|
+| The latest results | the latest quarter ended within 200 days of the run | core |
+| §1 EPS up 25–50%+ on the same quarter last year | latest quarter's EPS ≥ 25% above the same quarter a year earlier (a loss turned to profit counts) | core |
+| §1 40–400% in the biggest moves; 70% for three of four winners | ≥ 40%; 70%+ is marked | strengthens |
+| §1 … the latest quarter or the 2 before | each of the last 3 quarters ≥ 25% | strengthens |
+| §1 Profit after tax per share, one-offs out | owners' profit less exceptional items, per share, ≥ 25% up | core |
+| §1 Operations earnings as well | operating profit (before other income) up on a year earlier | core |
+| §1 Operating margin keeps increasing | OPM above the same quarter's a year earlier | strengthens |
+| §1 Deteriorating margin is a red flag | OPM no more than 1 point below a year earlier | core |
+| §1 PAT up at least as much as sales | net profit growth ≥ sales growth | core |
+| §1 EPS, not just total earnings (dilution) | shares (profit ÷ EPS) up ≤ 5%, unless EPS still grew 25%+ | strengthens |
+| §1 Year on year, not quarter on quarter | every growth figure is on the same quarter a year earlier | — |
+| §1 Accelerating growth | latest EPS growth above the average of the 3 quarters before | strengthens |
+| §1 Insist on sales growth | sales (a lender's revenue) up 20%+ | core |
+| §1 Sales and earnings both accelerating 3 quarters: hold on | each higher in each of the last 3 quarters | strengthens, marked *hold* |
+| §1 Two quarters of major deceleration | both of the last 2 quarters under half the best of the 4 before (when that was 40%+), 20+ points lower and under 25%; one such quarter is reported, not failed | core |
+| §1 Another strong stock in the group | another company of the same industry with EPS up 25%+ on sales up 20%+ | core |
+| §2 EPS up in each of the last 3 years | the last 4 years' EPS each above the year before | core |
+| §2 25–50%+ annual growth (median 36%) | EPS compounded 25%+ a year over 3 years | core |
+| §2 ROE of at least 17% | latest year's owners' profit ÷ average equity (capital + reserves) | core |
+| §2 ROE 25–50% in superior situations | ≥ 25% | strengthens |
+| §2 Stability | log EPS of 4 years within 0.10 on average of its trend | strengthens |
+
+Every number, and whether it is the document's or this skill's reading of a rule stated in words, is in
+`scripts/config.py`.
+
+**Qualifying.** A company qualifies when the latest-quarter EPS rule and the each-year EPS rule can be judged and no
+core rule fails. The report also lists the near misses (one core rule short), the 70% club, the accelerating and
+decelerating, and the industries with the most strong companies.
+
+## Data
+
+| Folder | What | Refreshed by |
+|---|---|---|
+| `QuarterlyResults/NiftyTotalMarket/{SYMBOL}.csv` | 13 quarters: Sales (lenders: Revenue), Operating Profit, OPM %, Other Income, PBT, Net Profit, EPS, and Net Profit's breakdown (exceptional items, profit for EPS) | `QuarterlyResults/fetch_financials.py` |
+| `ProfitStatement/NiftyTotalMarket/{SYMBOL}.csv` | the same lines by year (12 years) | the same |
+| `BalanceSheet/NiftyTotalMarket/{SYMBOL}.csv` | Equity Capital and Reserves (for ROE), by year | the same |
+| `QuarterlyResults/NiftyTotalMarket/_companies.csv` | each company's basis (consolidated or standalone) and industry | the same |
+| `PriceVolume/NiftyTotalMarket/_corporate_actions.csv` | splits and bonuses, to check EPS is restated for them | `PriceVolume/fetch_price_volume.py` |
+
+The financials are read from screener.in's company pages, a company at a time at a polite pace. Its terms allow
+personal, non-commercial use. Consolidated figures are used; the standalone table is used instead when the company
+has no consolidated one, too little history in it, or an out-of-date one (the newest table wins).
+
+EPS is restated where the source has not: where the share count implied by profit ÷ EPS jumps 1.5x or more across a
+split or bonus of about that ratio, the earlier EPS is divided by the ratio (each restatement is noted on the
+company's page and in the evaluation).
+
+## Running it
+
+```bash
+cd IndividualStockAnalysis/India/QuarterlyResults
+python3 fetch_financials.py                 # refresh all 1,254 companies (about 2 hours; resumes; --only SYM,SYM)
+
+cd ../Skills/TechnicalSkills/EarningsGrowth/scripts
+python3 -m pytest -q test_skill.py           # the rules on made-up companies with known answers
+python3 scan.py                              # every company → the report, a page and a chart each
+python3 scan.py --only CENTUM,SGFIN          # just these pages and charts (the report still covers everyone)
+python3 evaluate.py                          # checks of the data and of the qualifiers (exit 1 on a hard failure)
+```
+
+Output, in `Analysis/NiftyTotalMarketAnalysis/EarningsGrowthAnalysis/`:
+
+- `EARNINGS_GROWTH_REPORT.md` — the qualifiers, near misses, the 70% club, acceleration and deceleration, industry
+  groups, why companies fail, the method, and every company.
+- `companies/{SYMBOL}.md` — each rule with its measured figures, the quarterly and annual tables.
+- `charts/{SYMBOL}.png` — quarterly EPS, quarterly sales and annual EPS, coloured by year-on-year growth.
+- `_earnings.csv` — one row per company, every rule's result; `earnings_latest.json.gz` — the full record.
+- `EARNINGS_GROWTH_EVAL.md`, `_eval.json` — the evaluation.
+
+## Testing
+
+- `scripts/test_skill.py` builds made-up companies whose answer is known — the textbook qualifier, then one company
+  per broken core rule, the seasonal business that a quarter-on-quarter reading would misjudge, a one-off gain, the
+  document's Waste Management (earnings up 75% on sales up 5%), one and two quarters of deceleration, an industry with
+  and without another strong company, a split the source did not restate, a lender's line names — and checks the
+  fetcher's parsing on a page laid out like the source's (and its choice of the view with the newest results). Each rule's threshold and logic was mutated in turn to confirm a test fails.
+- `scripts/evaluate.py` checks the data and the scan apart from the rules: coverage, freshness, OPM against Operating
+  Profit ÷ Sales, the source's own YoY profit growth against the figures (each figure under the right quarter), four
+  quarters against the year, the implied share count, the restatements, and each qualifier re-worked from the raw
+  files. Exceptions a person has read and explained are in `evals/reviewed_exceptions.csv`.
