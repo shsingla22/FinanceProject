@@ -1,0 +1,807 @@
+nse_symbol,year,line_item,parent_line_item,value
+RELIANCE,Sep 2023,Sales,,231886.0
+RELIANCE,Dec 2023,Sales,,225086.0
+RELIANCE,Mar 2024,Sales,,236533.0
+RELIANCE,Jun 2024,Sales,,231784.0
+RELIANCE,Sep 2024,Sales,,231535.0
+RELIANCE,Dec 2024,Sales,,239986.0
+RELIANCE,Mar 2025,Sales,,261388.0
+RELIANCE,Jun 2025,Sales,,243632.0
+RELIANCE,Sep 2025,Sales,,254623.0
+RELIANCE,Dec 2025,Sales,,264905.0
+RELIANCE,Mar 2026,Sales,,294059.0
+RELIANCE,Jun 2026,Sales,,309468.0
+RELIANCE,Sep 2026,Sales,,330601.0
+RELIANCE,Sep 2023,Expenses,,190918.0
+RELIANCE,Dec 2023,Expenses,,184430.0
+RELIANCE,Mar 2024,Expenses,,194017.0
+RELIANCE,Jun 2024,Expenses,,193019.0
+RELIANCE,Sep 2024,Expenses,,192477.0
+RELIANCE,Dec 2024,Expenses,,196197.0
+RELIANCE,Mar 2025,Expenses,,217556.0
+RELIANCE,Jun 2025,Expenses,,200727.0
+RELIANCE,Sep 2025,Expenses,,208738.0
+RELIANCE,Dec 2025,Expenses,,218887.0
+RELIANCE,Mar 2026,Expenses,,249918.0
+RELIANCE,Jun 2026,Expenses,,261951.0
+RELIANCE,Sep 2026,Expenses,,273985.0
+RELIANCE,Sep 2023,Operating Profit,,40968.0
+RELIANCE,Dec 2023,Operating Profit,,40656.0
+RELIANCE,Mar 2024,Operating Profit,,42516.0
+RELIANCE,Jun 2024,Operating Profit,,38765.0
+RELIANCE,Sep 2024,Operating Profit,,39058.0
+RELIANCE,Dec 2024,Operating Profit,,43789.0
+RELIANCE,Mar 2025,Operating Profit,,43832.0
+RELIANCE,Jun 2025,Operating Profit,,42905.0
+RELIANCE,Sep 2025,Operating Profit,,45885.0
+RELIANCE,Dec 2025,Operating Profit,,46018.0
+RELIANCE,Mar 2026,Operating Profit,,44141.0
+RELIANCE,Jun 2026,Operating Profit,,47517.0
+RELIANCE,Sep 2026,Operating Profit,,56616.0
+RELIANCE,Sep 2023,OPM %,,18.0
+RELIANCE,Dec 2023,OPM %,,18.0
+RELIANCE,Mar 2024,OPM %,,18.0
+RELIANCE,Jun 2024,OPM %,,17.0
+RELIANCE,Sep 2024,OPM %,,17.0
+RELIANCE,Dec 2024,OPM %,,18.0
+RELIANCE,Mar 2025,OPM %,,17.0
+RELIANCE,Jun 2025,OPM %,,18.0
+RELIANCE,Sep 2025,OPM %,,18.0
+RELIANCE,Dec 2025,OPM %,,17.0
+RELIANCE,Mar 2026,OPM %,,15.0
+RELIANCE,Jun 2026,OPM %,,15.0
+RELIANCE,Sep 2026,OPM %,,17.0
+RELIANCE,Sep 2023,Other Income,,3841.0
+RELIANCE,Dec 2023,Other Income,,3869.0
+RELIANCE,Mar 2024,Other Income,,4534.0
+RELIANCE,Jun 2024,Other Income,,3983.0
+RELIANCE,Sep 2024,Other Income,,4876.0
+RELIANCE,Dec 2024,Other Income,,4214.0
+RELIANCE,Mar 2025,Other Income,,4905.0
+RELIANCE,Jun 2025,Other Income,,15119.0
+RELIANCE,Sep 2025,Other Income,,4482.0
+RELIANCE,Dec 2025,Other Income,,4914.0
+RELIANCE,Mar 2026,Other Income,,4447.0
+RELIANCE,Jun 2026,Other Income,,6550.0
+RELIANCE,Sep 2026,Other Income,,5793.0
+RELIANCE,Sep 2023,Interest,,5731.0
+RELIANCE,Dec 2023,Interest,,5789.0
+RELIANCE,Mar 2024,Interest,,5761.0
+RELIANCE,Jun 2024,Interest,,5918.0
+RELIANCE,Sep 2024,Interest,,6017.0
+RELIANCE,Dec 2024,Interest,,6179.0
+RELIANCE,Mar 2025,Interest,,6155.0
+RELIANCE,Jun 2025,Interest,,7036.0
+RELIANCE,Sep 2025,Interest,,6827.0
+RELIANCE,Dec 2025,Interest,,6613.0
+RELIANCE,Mar 2026,Interest,,6585.0
+RELIANCE,Jun 2026,Interest,,8337.0
+RELIANCE,Sep 2026,Interest,,8481.0
+RELIANCE,Sep 2023,Depreciation,,12585.0
+RELIANCE,Dec 2023,Depreciation,,12903.0
+RELIANCE,Mar 2024,Depreciation,,13569.0
+RELIANCE,Jun 2024,Depreciation,,13596.0
+RELIANCE,Sep 2024,Depreciation,,12880.0
+RELIANCE,Dec 2024,Depreciation,,13181.0
+RELIANCE,Mar 2025,Depreciation,,13479.0
+RELIANCE,Jun 2025,Depreciation,,13842.0
+RELIANCE,Sep 2025,Depreciation,,14416.0
+RELIANCE,Dec 2025,Depreciation,,14622.0
+RELIANCE,Mar 2026,Depreciation,,14808.0
+RELIANCE,Jun 2026,Depreciation,,15100.0
+RELIANCE,Sep 2026,Depreciation,,15315.0
+RELIANCE,Sep 2023,Profit before tax,,26493.0
+RELIANCE,Dec 2023,Profit before tax,,25833.0
+RELIANCE,Mar 2024,Profit before tax,,27720.0
+RELIANCE,Jun 2024,Profit before tax,,23234.0
+RELIANCE,Sep 2024,Profit before tax,,25037.0
+RELIANCE,Dec 2024,Profit before tax,,28643.0
+RELIANCE,Mar 2025,Profit before tax,,29103.0
+RELIANCE,Jun 2025,Profit before tax,,37146.0
+RELIANCE,Sep 2025,Profit before tax,,29124.0
+RELIANCE,Dec 2025,Profit before tax,,29697.0
+RELIANCE,Mar 2026,Profit before tax,,27195.0
+RELIANCE,Jun 2026,Profit before tax,,30630.0
+RELIANCE,Sep 2026,Profit before tax,,38613.0
+RELIANCE,Sep 2023,Tax %,,25.0
+RELIANCE,Dec 2023,Tax %,,25.0
+RELIANCE,Mar 2024,Tax %,,24.0
+RELIANCE,Jun 2024,Tax %,,25.0
+RELIANCE,Sep 2024,Tax %,,24.0
+RELIANCE,Dec 2024,Tax %,,24.0
+RELIANCE,Mar 2025,Tax %,,23.0
+RELIANCE,Jun 2025,Tax %,,17.0
+RELIANCE,Sep 2025,Tax %,,24.0
+RELIANCE,Dec 2025,Tax %,,25.0
+RELIANCE,Mar 2026,Tax %,,24.0
+RELIANCE,Jun 2026,Tax %,,25.0
+RELIANCE,Sep 2026,Tax %,,24.0
+RELIANCE,Sep 2023,Net Profit,,19878.0
+RELIANCE,Dec 2023,Net Profit,,19641.0
+RELIANCE,Mar 2024,Net Profit,,21243.0
+RELIANCE,Jun 2024,Net Profit,,17445.0
+RELIANCE,Sep 2024,Net Profit,,19323.0
+RELIANCE,Dec 2024,Net Profit,,21930.0
+RELIANCE,Mar 2025,Net Profit,,22611.0
+RELIANCE,Jun 2025,Net Profit,,30783.0
+RELIANCE,Sep 2025,Net Profit,,22092.0
+RELIANCE,Dec 2025,Net Profit,,22290.0
+RELIANCE,Mar 2026,Net Profit,,20589.0
+RELIANCE,Jun 2026,Net Profit,,23196.0
+RELIANCE,Sep 2026,Net Profit,,29550.0
+RELIANCE,Sep 2023,EPS in Rs,,12.85
+RELIANCE,Dec 2023,EPS in Rs,,12.76
+RELIANCE,Mar 2024,EPS in Rs,,14.01
+RELIANCE,Jun 2024,EPS in Rs,,11.19
+RELIANCE,Sep 2024,EPS in Rs,,12.24
+RELIANCE,Dec 2024,EPS in Rs,,13.7
+RELIANCE,Mar 2025,EPS in Rs,,14.34
+RELIANCE,Jun 2025,EPS in Rs,,19.95
+RELIANCE,Sep 2025,EPS in Rs,,13.42
+RELIANCE,Dec 2025,EPS in Rs,,13.78
+RELIANCE,Mar 2026,EPS in Rs,,12.54
+RELIANCE,Jun 2026,EPS in Rs,,15.48
+RELIANCE,Sep 2026,EPS in Rs,,18.88
+RELIANCE,Sep 2023,Material Cost %,Expenses,66.0
+RELIANCE,Dec 2023,Material Cost %,Expenses,66.0
+RELIANCE,Mar 2024,Material Cost %,Expenses,65.0
+RELIANCE,Jun 2024,Material Cost %,Expenses,66.0
+RELIANCE,Sep 2024,Material Cost %,Expenses,66.0
+RELIANCE,Dec 2024,Material Cost %,Expenses,64.0
+RELIANCE,Mar 2025,Material Cost %,Expenses,65.0
+RELIANCE,Jun 2025,Material Cost %,Expenses,63.0
+RELIANCE,Sep 2025,Material Cost %,Expenses,64.0
+RELIANCE,Dec 2025,Material Cost %,Expenses,65.0
+RELIANCE,Mar 2026,Material Cost %,Expenses,68.0
+RELIANCE,Jun 2026,Material Cost %,Expenses,68.0
+RELIANCE,Sep 2026,Material Cost %,Expenses,68.0
+RELIANCE,Sep 2023,Employee Cost %,Expenses,3.0
+RELIANCE,Dec 2023,Employee Cost %,Expenses,3.0
+RELIANCE,Mar 2024,Employee Cost %,Expenses,3.0
+RELIANCE,Jun 2024,Employee Cost %,Expenses,3.0
+RELIANCE,Sep 2024,Employee Cost %,Expenses,3.0
+RELIANCE,Dec 2024,Employee Cost %,Expenses,3.0
+RELIANCE,Mar 2025,Employee Cost %,Expenses,3.0
+RELIANCE,Jun 2025,Employee Cost %,Expenses,3.0
+RELIANCE,Sep 2025,Employee Cost %,Expenses,3.0
+RELIANCE,Dec 2025,Employee Cost %,Expenses,3.0
+RELIANCE,Mar 2026,Employee Cost %,Expenses,3.0
+RELIANCE,Jun 2026,Employee Cost %,Expenses,2.0
+RELIANCE,Sep 2026,Employee Cost %,Expenses,2.0
+RELIANCE,Sep 2023,Other Expenses %,Expenses,14.0
+RELIANCE,Dec 2023,Other Expenses %,Expenses,14.0
+RELIANCE,Mar 2024,Other Expenses %,Expenses,14.0
+RELIANCE,Jun 2024,Other Expenses %,Expenses,14.0
+RELIANCE,Sep 2024,Other Expenses %,Expenses,14.0
+RELIANCE,Dec 2024,Other Expenses %,Expenses,15.0
+RELIANCE,Mar 2025,Other Expenses %,Expenses,15.0
+RELIANCE,Jun 2025,Other Expenses %,Expenses,17.0
+RELIANCE,Sep 2025,Other Expenses %,Expenses,15.0
+RELIANCE,Dec 2025,Other Expenses %,Expenses,15.0
+RELIANCE,Mar 2026,Other Expenses %,Expenses,14.0
+RELIANCE,Jun 2026,Other Expenses %,Expenses,14.0
+RELIANCE,Sep 2026,Other Expenses %,Expenses,12.0
+RELIANCE,Sep 2023,Exceptional items,Other Income,0.0
+RELIANCE,Dec 2023,Exceptional items,Other Income,0.0
+RELIANCE,Mar 2024,Exceptional items,Other Income,0.0
+RELIANCE,Jun 2024,Exceptional items,Other Income,0.0
+RELIANCE,Sep 2024,Exceptional items,Other Income,0.0
+RELIANCE,Dec 2024,Exceptional items,Other Income,0.0
+RELIANCE,Mar 2025,Exceptional items,Other Income,0.0
+RELIANCE,Jun 2025,Exceptional items,Other Income,8924.0
+RELIANCE,Sep 2025,Exceptional items,Other Income,0.0
+RELIANCE,Dec 2025,Exceptional items,Other Income,0.0
+RELIANCE,Mar 2026,Exceptional items,Other Income,0.0
+RELIANCE,Jun 2026,Exceptional items,Other Income,0.0
+RELIANCE,Sep 2026,Exceptional items,Other Income,0.0
+RELIANCE,Sep 2023,Other income normal,Other Income,3841.0
+RELIANCE,Dec 2023,Other income normal,Other Income,3869.0
+RELIANCE,Mar 2024,Other income normal,Other Income,4534.0
+RELIANCE,Jun 2024,Other income normal,Other Income,3983.0
+RELIANCE,Sep 2024,Other income normal,Other Income,4876.0
+RELIANCE,Dec 2024,Other income normal,Other Income,4214.0
+RELIANCE,Mar 2025,Other income normal,Other Income,4905.0
+RELIANCE,Jun 2025,Other income normal,Other Income,6195.0
+RELIANCE,Sep 2025,Other income normal,Other Income,4482.0
+RELIANCE,Dec 2025,Other income normal,Other Income,4914.0
+RELIANCE,Mar 2026,Other income normal,Other Income,4447.0
+RELIANCE,Jun 2026,Other income normal,Other Income,6550.0
+RELIANCE,Sep 2026,Other income normal,Other Income,5793.0
+RELIANCE,Sep 2023,Profit from Associates,Net Profit,58.0
+RELIANCE,Dec 2023,Profit from Associates,Net Profit,153.0
+RELIANCE,Mar 2024,Profit from Associates,Net Profit,100.0
+RELIANCE,Jun 2024,Profit from Associates,Net Profit,-3.0
+RELIANCE,Sep 2024,Profit from Associates,Net Profit,222.0
+RELIANCE,Dec 2024,Profit from Associates,Net Profit,126.0
+RELIANCE,Mar 2025,Profit from Associates,Net Profit,177.0
+RELIANCE,Jun 2025,Profit from Associates,Net Profit,102.0
+RELIANCE,Sep 2025,Profit from Associates,Net Profit,-54.0
+RELIANCE,Dec 2025,Profit from Associates,Net Profit,123.0
+RELIANCE,Mar 2026,Profit from Associates,Net Profit,-27.0
+RELIANCE,Jun 2026,Profit from Associates,Net Profit,195.0
+RELIANCE,Sep 2026,Profit from Associates,Net Profit,300.0
+RELIANCE,Sep 2023,Minority share,Net Profit,-2484.0
+RELIANCE,Dec 2023,Minority share,Net Profit,-2376.0
+RELIANCE,Mar 2024,Minority share,Net Profit,-2292.0
+RELIANCE,Jun 2024,Minority share,Net Profit,-2307.0
+RELIANCE,Sep 2024,Minority share,Net Profit,-2760.0
+RELIANCE,Dec 2024,Minority share,Net Profit,-3390.0
+RELIANCE,Mar 2025,Minority share,Net Profit,-3204.0
+RELIANCE,Jun 2025,Minority share,Net Profit,-3789.0
+RELIANCE,Sep 2025,Minority share,Net Profit,-3927.0
+RELIANCE,Dec 2025,Minority share,Net Profit,-3645.0
+RELIANCE,Mar 2026,Minority share,Net Profit,-3618.0
+RELIANCE,Jun 2026,Minority share,Net Profit,-2250.0
+RELIANCE,Sep 2026,Minority share,Net Profit,-4002.0
+RELIANCE,Sep 2023,Exceptional items AT,Net Profit,0.0
+RELIANCE,Dec 2023,Exceptional items AT,Net Profit,0.0
+RELIANCE,Mar 2024,Exceptional items AT,Net Profit,0.0
+RELIANCE,Jun 2024,Exceptional items AT,Net Profit,0.0
+RELIANCE,Sep 2024,Exceptional items AT,Net Profit,0.0
+RELIANCE,Dec 2024,Exceptional items AT,Net Profit,0.0
+RELIANCE,Mar 2025,Exceptional items AT,Net Profit,0.0
+RELIANCE,Jun 2025,Exceptional items AT,Net Profit,7371.0
+RELIANCE,Sep 2025,Exceptional items AT,Net Profit,0.0
+RELIANCE,Dec 2025,Exceptional items AT,Net Profit,0.0
+RELIANCE,Mar 2026,Exceptional items AT,Net Profit,0.0
+RELIANCE,Jun 2026,Exceptional items AT,Net Profit,0.0
+RELIANCE,Sep 2026,Exceptional items AT,Net Profit,0.0
+RELIANCE,Sep 2023,Profit excl Excep,Net Profit,19878.0
+RELIANCE,Dec 2023,Profit excl Excep,Net Profit,19641.0
+RELIANCE,Mar 2024,Profit excl Excep,Net Profit,21243.0
+RELIANCE,Jun 2024,Profit excl Excep,Net Profit,17445.0
+RELIANCE,Sep 2024,Profit excl Excep,Net Profit,19323.0
+RELIANCE,Dec 2024,Profit excl Excep,Net Profit,21930.0
+RELIANCE,Mar 2025,Profit excl Excep,Net Profit,22611.0
+RELIANCE,Jun 2025,Profit excl Excep,Net Profit,23412.0
+RELIANCE,Sep 2025,Profit excl Excep,Net Profit,22092.0
+RELIANCE,Dec 2025,Profit excl Excep,Net Profit,22290.0
+RELIANCE,Mar 2026,Profit excl Excep,Net Profit,20589.0
+RELIANCE,Jun 2026,Profit excl Excep,Net Profit,23196.0
+RELIANCE,Sep 2026,Profit excl Excep,Net Profit,29550.0
+RELIANCE,Sep 2023,Profit for PE,Net Profit,17394.0
+RELIANCE,Dec 2023,Profit for PE,Net Profit,17265.0
+RELIANCE,Mar 2024,Profit for PE,Net Profit,18951.0
+RELIANCE,Jun 2024,Profit for PE,Net Profit,15138.0
+RELIANCE,Sep 2024,Profit for PE,Net Profit,16563.0
+RELIANCE,Dec 2024,Profit for PE,Net Profit,18540.0
+RELIANCE,Mar 2025,Profit for PE,Net Profit,19407.0
+RELIANCE,Jun 2025,Profit for PE,Net Profit,20530.0
+RELIANCE,Sep 2025,Profit for PE,Net Profit,18165.0
+RELIANCE,Dec 2025,Profit for PE,Net Profit,18645.0
+RELIANCE,Mar 2026,Profit for PE,Net Profit,16971.0
+RELIANCE,Jun 2026,Profit for PE,Net Profit,20946.0
+RELIANCE,Sep 2026,Profit for PE,Net Profit,25548.0
+RELIANCE,Sep 2023,Profit for EPS,Net Profit,17394.0
+RELIANCE,Dec 2023,Profit for EPS,Net Profit,17265.0
+RELIANCE,Mar 2024,Profit for EPS,Net Profit,18951.0
+RELIANCE,Jun 2024,Profit for EPS,Net Profit,15138.0
+RELIANCE,Sep 2024,Profit for EPS,Net Profit,16563.0
+RELIANCE,Dec 2024,Profit for EPS,Net Profit,18540.0
+RELIANCE,Mar 2025,Profit for EPS,Net Profit,19407.0
+RELIANCE,Jun 2025,Profit for EPS,Net Profit,26994.0
+RELIANCE,Sep 2025,Profit for EPS,Net Profit,18165.0
+RELIANCE,Dec 2025,Profit for EPS,Net Profit,18645.0
+RELIANCE,Mar 2026,Profit for EPS,Net Profit,16971.0
+RELIANCE,Jun 2026,Profit for EPS,Net Profit,20946.0
+RELIANCE,Sep 2026,Profit for EPS,Net Profit,25548.0
+RELIANCE,Sep 2023,YOY Profit Growth %,Net Profit,29.0
+RELIANCE,Dec 2023,YOY Profit Growth %,Net Profit,10.0
+RELIANCE,Mar 2024,YOY Profit Growth %,Net Profit,-1.0
+RELIANCE,Jun 2024,YOY Profit Growth %,Net Profit,-5.0
+RELIANCE,Sep 2024,YOY Profit Growth %,Net Profit,-5.0
+RELIANCE,Dec 2024,YOY Profit Growth %,Net Profit,7.0
+RELIANCE,Mar 2025,YOY Profit Growth %,Net Profit,2.0
+RELIANCE,Jun 2025,YOY Profit Growth %,Net Profit,36.0
+RELIANCE,Sep 2025,YOY Profit Growth %,Net Profit,10.0
+RELIANCE,Dec 2025,YOY Profit Growth %,Net Profit,1.0
+RELIANCE,Mar 2026,YOY Profit Growth %,Net Profit,-13.0
+RELIANCE,Jun 2026,YOY Profit Growth %,Net Profit,2.0
+RELIANCE,Sep 2026,YOY Profit Growth %,Net Profit,41.0
+CENTUM,Sep 2023,Sales,,248.0
+CENTUM,Dec 2023,Sales,,298.0
+CENTUM,Mar 2024,Sales,,297.0
+CENTUM,Jun 2024,Sales,,246.0
+CENTUM,Sep 2024,Sales,,260.0
+CENTUM,Dec 2024,Sales,,273.0
+CENTUM,Mar 2025,Sales,,267.0
+CENTUM,Jun 2025,Sales,,179.0
+CENTUM,Sep 2025,Sales,,277.0
+CENTUM,Dec 2025,Sales,,237.0
+CENTUM,Mar 2026,Sales,,340.0
+CENTUM,Jun 2026,Sales,,204.0
+CENTUM,Sep 2026,Sales,,312.0
+CENTUM,Sep 2023,Expenses,,231.0
+CENTUM,Dec 2023,Expenses,,269.0
+CENTUM,Mar 2024,Expenses,,279.0
+CENTUM,Jun 2024,Expenses,,230.0
+CENTUM,Sep 2024,Expenses,,240.0
+CENTUM,Dec 2024,Expenses,,246.0
+CENTUM,Mar 2025,Expenses,,221.0
+CENTUM,Jun 2025,Expenses,,150.0
+CENTUM,Sep 2025,Expenses,,257.0
+CENTUM,Dec 2025,Expenses,,205.0
+CENTUM,Mar 2026,Expenses,,292.0
+CENTUM,Jun 2026,Expenses,,181.0
+CENTUM,Sep 2026,Expenses,,272.0
+CENTUM,Sep 2023,Operating Profit,,17.0
+CENTUM,Dec 2023,Operating Profit,,29.0
+CENTUM,Mar 2024,Operating Profit,,18.0
+CENTUM,Jun 2024,Operating Profit,,16.0
+CENTUM,Sep 2024,Operating Profit,,20.0
+CENTUM,Dec 2024,Operating Profit,,27.0
+CENTUM,Mar 2025,Operating Profit,,46.0
+CENTUM,Jun 2025,Operating Profit,,28.0
+CENTUM,Sep 2025,Operating Profit,,20.0
+CENTUM,Dec 2025,Operating Profit,,32.0
+CENTUM,Mar 2026,Operating Profit,,49.0
+CENTUM,Jun 2026,Operating Profit,,24.0
+CENTUM,Sep 2026,Operating Profit,,40.0
+CENTUM,Sep 2023,OPM %,,7.0
+CENTUM,Dec 2023,OPM %,,10.0
+CENTUM,Mar 2024,OPM %,,6.0
+CENTUM,Jun 2024,OPM %,,6.0
+CENTUM,Sep 2024,OPM %,,8.0
+CENTUM,Dec 2024,OPM %,,10.0
+CENTUM,Mar 2025,OPM %,,17.0
+CENTUM,Jun 2025,OPM %,,16.0
+CENTUM,Sep 2025,OPM %,,7.0
+CENTUM,Dec 2025,OPM %,,14.0
+CENTUM,Mar 2026,OPM %,,14.0
+CENTUM,Jun 2026,OPM %,,12.0
+CENTUM,Sep 2026,OPM %,,13.0
+CENTUM,Sep 2023,Other Income,,1.0
+CENTUM,Dec 2023,Other Income,,1.0
+CENTUM,Mar 2024,Other Income,,-1.0
+CENTUM,Jun 2024,Other Income,,1.0
+CENTUM,Sep 2024,Other Income,,1.0
+CENTUM,Dec 2024,Other Income,,-26.0
+CENTUM,Mar 2025,Other Income,,-5.0
+CENTUM,Jun 2025,Other Income,,-10.0
+CENTUM,Sep 2025,Other Income,,7.0
+CENTUM,Dec 2025,Other Income,,-92.0
+CENTUM,Mar 2026,Other Income,,-26.0
+CENTUM,Jun 2026,Other Income,,97.0
+CENTUM,Sep 2026,Other Income,,2.0
+CENTUM,Sep 2023,Interest,,9.0
+CENTUM,Dec 2023,Interest,,8.0
+CENTUM,Mar 2024,Interest,,10.0
+CENTUM,Jun 2024,Interest,,8.0
+CENTUM,Sep 2024,Interest,,8.0
+CENTUM,Dec 2024,Interest,,8.0
+CENTUM,Mar 2025,Interest,,6.0
+CENTUM,Jun 2025,Interest,,3.0
+CENTUM,Sep 2025,Interest,,8.0
+CENTUM,Dec 2025,Interest,,4.0
+CENTUM,Mar 2026,Interest,,5.0
+CENTUM,Jun 2026,Interest,,4.0
+CENTUM,Sep 2026,Interest,,5.0
+CENTUM,Sep 2023,Depreciation,,11.0
+CENTUM,Dec 2023,Depreciation,,12.0
+CENTUM,Mar 2024,Depreciation,,12.0
+CENTUM,Jun 2024,Depreciation,,12.0
+CENTUM,Sep 2024,Depreciation,,11.0
+CENTUM,Dec 2024,Depreciation,,9.0
+CENTUM,Mar 2025,Depreciation,,5.0
+CENTUM,Jun 2025,Depreciation,,4.0
+CENTUM,Sep 2025,Depreciation,,10.0
+CENTUM,Dec 2025,Depreciation,,5.0
+CENTUM,Mar 2026,Depreciation,,5.0
+CENTUM,Jun 2026,Depreciation,,6.0
+CENTUM,Sep 2026,Depreciation,,6.0
+CENTUM,Sep 2023,Profit before tax,,-2.0
+CENTUM,Dec 2023,Profit before tax,,11.0
+CENTUM,Mar 2024,Profit before tax,,-5.0
+CENTUM,Jun 2024,Profit before tax,,-3.0
+CENTUM,Sep 2024,Profit before tax,,3.0
+CENTUM,Dec 2024,Profit before tax,,-16.0
+CENTUM,Mar 2025,Profit before tax,,30.0
+CENTUM,Jun 2025,Profit before tax,,10.0
+CENTUM,Sep 2025,Profit before tax,,9.0
+CENTUM,Dec 2025,Profit before tax,,-69.0
+CENTUM,Mar 2026,Profit before tax,,13.0
+CENTUM,Jun 2026,Profit before tax,,110.0
+CENTUM,Sep 2026,Profit before tax,,31.0
+CENTUM,Sep 2023,Tax %,,115.0
+CENTUM,Dec 2023,Tax %,,32.0
+CENTUM,Mar 2024,Tax %,,46.0
+CENTUM,Jun 2024,Tax %,,27.0
+CENTUM,Sep 2024,Tax %,,111.0
+CENTUM,Dec 2024,Tax %,,20.0
+CENTUM,Mar 2025,Tax %,,28.0
+CENTUM,Jun 2025,Tax %,,56.0
+CENTUM,Sep 2025,Tax %,,52.0
+CENTUM,Dec 2025,Tax %,,-11.0
+CENTUM,Mar 2026,Tax %,,87.0
+CENTUM,Jun 2026,Tax %,,4.0
+CENTUM,Sep 2026,Tax %,,26.0
+CENTUM,Sep 2023,Net Profit,,-5.0
+CENTUM,Dec 2023,Net Profit,,7.0
+CENTUM,Mar 2024,Net Profit,,-7.0
+CENTUM,Jun 2024,Net Profit,,-4.0
+CENTUM,Sep 2024,Net Profit,,-0.0
+CENTUM,Dec 2024,Net Profit,,-19.0
+CENTUM,Mar 2025,Net Profit,,22.0
+CENTUM,Jun 2025,Net Profit,,5.0
+CENTUM,Sep 2025,Net Profit,,4.0
+CENTUM,Dec 2025,Net Profit,,-62.0
+CENTUM,Mar 2026,Net Profit,,2.0
+CENTUM,Jun 2026,Net Profit,,106.0
+CENTUM,Sep 2026,Net Profit,,23.0
+CENTUM,Sep 2023,EPS in Rs,,-3.54
+CENTUM,Dec 2023,EPS in Rs,,5.63
+CENTUM,Mar 2024,EPS in Rs,,-5.35
+CENTUM,Jun 2024,EPS in Rs,,-2.98
+CENTUM,Sep 2024,EPS in Rs,,-0.24
+CENTUM,Dec 2024,EPS in Rs,,-14.96
+CENTUM,Mar 2025,EPS in Rs,,14.64
+CENTUM,Jun 2025,EPS in Rs,,3.07
+CENTUM,Sep 2025,EPS in Rs,,2.88
+CENTUM,Dec 2025,EPS in Rs,,-42.11
+CENTUM,Mar 2026,EPS in Rs,,1.11
+CENTUM,Jun 2026,EPS in Rs,,71.48
+CENTUM,Sep 2026,EPS in Rs,,15.53
+CENTUM,Sep 2023,Material Cost %,Expenses,48.0
+CENTUM,Dec 2023,Material Cost %,Expenses,49.0
+CENTUM,Mar 2024,Material Cost %,Expenses,51.0
+CENTUM,Jun 2024,Material Cost %,Expenses,49.0
+CENTUM,Sep 2024,Material Cost %,Expenses,50.0
+CENTUM,Dec 2024,Material Cost %,Expenses,52.0
+CENTUM,Mar 2025,Material Cost %,Expenses,60.0
+CENTUM,Jun 2025,Material Cost %,Expenses,59.0
+CENTUM,Sep 2025,Material Cost %,Expenses,53.0
+CENTUM,Dec 2025,Material Cost %,Expenses,66.0
+CENTUM,Mar 2026,Material Cost %,Expenses,69.0
+CENTUM,Jun 2026,Material Cost %,Expenses,64.0
+CENTUM,Sep 2026,Material Cost %,Expenses,66.0
+CENTUM,Sep 2023,Employee Cost %,Expenses,35.0
+CENTUM,Dec 2023,Employee Cost %,Expenses,31.0
+CENTUM,Mar 2024,Employee Cost %,Expenses,32.0
+CENTUM,Jun 2024,Employee Cost %,Expenses,36.0
+CENTUM,Sep 2024,Employee Cost %,Expenses,33.0
+CENTUM,Dec 2024,Employee Cost %,Expenses,30.0
+CENTUM,Mar 2025,Employee Cost %,Expenses,15.0
+CENTUM,Jun 2025,Employee Cost %,Expenses,16.0
+CENTUM,Sep 2025,Employee Cost %,Expenses,31.0
+CENTUM,Dec 2025,Employee Cost %,Expenses,13.0
+CENTUM,Mar 2026,Employee Cost %,Expenses,11.0
+CENTUM,Jun 2026,Employee Cost %,Expenses,16.0
+CENTUM,Sep 2026,Employee Cost %,Expenses,13.0
+CENTUM,Sep 2023,Other Expenses %,Expenses,10.0
+CENTUM,Dec 2023,Other Expenses %,Expenses,10.0
+CENTUM,Mar 2024,Other Expenses %,Expenses,11.0
+CENTUM,Jun 2024,Other Expenses %,Expenses,9.0
+CENTUM,Sep 2024,Other Expenses %,Expenses,9.0
+CENTUM,Dec 2024,Other Expenses %,Expenses,8.0
+CENTUM,Mar 2025,Other Expenses %,Expenses,7.0
+CENTUM,Jun 2025,Other Expenses %,Expenses,9.0
+CENTUM,Sep 2025,Other Expenses %,Expenses,8.0
+CENTUM,Dec 2025,Other Expenses %,Expenses,8.0
+CENTUM,Mar 2026,Other Expenses %,Expenses,5.0
+CENTUM,Jun 2026,Other Expenses %,Expenses,8.0
+CENTUM,Sep 2026,Other Expenses %,Expenses,8.0
+CENTUM,Sep 2023,Exceptional items,Other Income,0.0
+CENTUM,Dec 2023,Exceptional items,Other Income,0.0
+CENTUM,Mar 2024,Exceptional items,Other Income,-4.88
+CENTUM,Jun 2024,Exceptional items,Other Income,0.0
+CENTUM,Sep 2024,Exceptional items,Other Income,0.0
+CENTUM,Dec 2024,Exceptional items,Other Income,-27.95
+CENTUM,Mar 2025,Exceptional items,Other Income,-8.63
+CENTUM,Jun 2025,Exceptional items,Other Income,-13.28
+CENTUM,Sep 2025,Exceptional items,Other Income,-4.08
+CENTUM,Dec 2025,Exceptional items,Other Income,-94.93
+CENTUM,Mar 2026,Exceptional items,Other Income,-33.36
+CENTUM,Jun 2026,Exceptional items,Other Income,94.27
+CENTUM,Sep 2026,Exceptional items,Other Income,0.0
+CENTUM,Sep 2023,Other income normal,Other Income,0.95
+CENTUM,Dec 2023,Other income normal,Other Income,1.07
+CENTUM,Mar 2024,Other income normal,Other Income,3.77
+CENTUM,Jun 2024,Other income normal,Other Income,1.28
+CENTUM,Sep 2024,Other income normal,Other Income,1.47
+CENTUM,Dec 2024,Other income normal,Other Income,2.18
+CENTUM,Mar 2025,Other income normal,Other Income,3.68
+CENTUM,Jun 2025,Other income normal,Other Income,3.0
+CENTUM,Sep 2025,Other income normal,Other Income,10.7
+CENTUM,Dec 2025,Other income normal,Other Income,2.74
+CENTUM,Mar 2026,Other income normal,Other Income,7.46
+CENTUM,Jun 2026,Other income normal,Other Income,2.31
+CENTUM,Sep 2026,Other income normal,Other Income,2.33
+CENTUM,Sep 2023,Exceptional items AT,Net Profit,0.0
+CENTUM,Dec 2023,Exceptional items AT,Net Profit,0.0
+CENTUM,Mar 2024,Exceptional items AT,Net Profit,-1.0
+CENTUM,Jun 2024,Exceptional items AT,Net Profit,0.0
+CENTUM,Sep 2024,Exceptional items AT,Net Profit,0.0
+CENTUM,Dec 2024,Exceptional items AT,Net Profit,-24.0
+CENTUM,Mar 2025,Exceptional items AT,Net Profit,-9.0
+CENTUM,Jun 2025,Exceptional items AT,Net Profit,-13.0
+CENTUM,Sep 2025,Exceptional items AT,Net Profit,-4.0
+CENTUM,Dec 2025,Exceptional items AT,Net Profit,-95.0
+CENTUM,Mar 2026,Exceptional items AT,Net Profit,-33.0
+CENTUM,Jun 2026,Exceptional items AT,Net Profit,94.0
+CENTUM,Sep 2026,Exceptional items AT,Net Profit,0.0
+CENTUM,Sep 2023,Profit excl Excep,Net Profit,-5.0
+CENTUM,Dec 2023,Profit excl Excep,Net Profit,7.0
+CENTUM,Mar 2024,Profit excl Excep,Net Profit,-6.0
+CENTUM,Jun 2024,Profit excl Excep,Net Profit,-4.0
+CENTUM,Sep 2024,Profit excl Excep,Net Profit,-0.0
+CENTUM,Dec 2024,Profit excl Excep,Net Profit,5.0
+CENTUM,Mar 2025,Profit excl Excep,Net Profit,30.0
+CENTUM,Jun 2025,Profit excl Excep,Net Profit,18.0
+CENTUM,Sep 2025,Profit excl Excep,Net Profit,8.0
+CENTUM,Dec 2025,Profit excl Excep,Net Profit,33.0
+CENTUM,Mar 2026,Profit excl Excep,Net Profit,35.0
+CENTUM,Jun 2026,Profit excl Excep,Net Profit,11.0
+CENTUM,Sep 2026,Profit excl Excep,Net Profit,23.0
+CENTUM,Sep 2023,Profit for PE,Net Profit,-5.0
+CENTUM,Dec 2023,Profit for PE,Net Profit,7.0
+CENTUM,Mar 2024,Profit for PE,Net Profit,-6.0
+CENTUM,Jun 2024,Profit for PE,Net Profit,-4.0
+CENTUM,Sep 2024,Profit for PE,Net Profit,-0.0
+CENTUM,Dec 2024,Profit for PE,Net Profit,5.0
+CENTUM,Mar 2025,Profit for PE,Net Profit,30.0
+CENTUM,Jun 2025,Profit for PE,Net Profit,18.0
+CENTUM,Sep 2025,Profit for PE,Net Profit,8.0
+CENTUM,Dec 2025,Profit for PE,Net Profit,33.0
+CENTUM,Mar 2026,Profit for PE,Net Profit,35.0
+CENTUM,Jun 2026,Profit for PE,Net Profit,11.0
+CENTUM,Sep 2026,Profit for PE,Net Profit,23.0
+CENTUM,Sep 2023,Profit for EPS,Net Profit,-5.0
+CENTUM,Dec 2023,Profit for EPS,Net Profit,7.0
+CENTUM,Mar 2024,Profit for EPS,Net Profit,-7.0
+CENTUM,Jun 2024,Profit for EPS,Net Profit,-4.0
+CENTUM,Sep 2024,Profit for EPS,Net Profit,-0.0
+CENTUM,Dec 2024,Profit for EPS,Net Profit,-19.0
+CENTUM,Mar 2025,Profit for EPS,Net Profit,22.0
+CENTUM,Jun 2025,Profit for EPS,Net Profit,5.0
+CENTUM,Sep 2025,Profit for EPS,Net Profit,4.0
+CENTUM,Dec 2025,Profit for EPS,Net Profit,-62.0
+CENTUM,Mar 2026,Profit for EPS,Net Profit,2.0
+CENTUM,Jun 2026,Profit for EPS,Net Profit,106.0
+CENTUM,Sep 2026,Profit for EPS,Net Profit,23.0
+CENTUM,Sep 2023,YOY Profit Growth %,Net Profit,34.0
+CENTUM,Dec 2023,YOY Profit Growth %,Net Profit,175.0
+CENTUM,Mar 2024,YOY Profit Growth %,Net Profit,-122.0
+CENTUM,Jun 2024,YOY Profit Growth %,Net Profit,-365.0
+CENTUM,Sep 2024,YOY Profit Growth %,Net Profit,93.0
+CENTUM,Dec 2024,YOY Profit Growth %,Net Profit,-36.0
+CENTUM,Mar 2025,YOY Profit Growth %,Net Profit,638.0
+CENTUM,Jun 2025,YOY Profit Growth %,Net Profit,563.0
+CENTUM,Sep 2025,YOY Profit Growth %,Net Profit,2781.0
+CENTUM,Dec 2025,YOY Profit Growth %,Net Profit,612.0
+CENTUM,Mar 2026,YOY Profit Growth %,Net Profit,16.0
+CENTUM,Jun 2026,YOY Profit Growth %,Net Profit,-37.0
+CENTUM,Sep 2026,YOY Profit Growth %,Net Profit,176.0
+FREDUN,Sep 2023,Sales,,82.0
+FREDUN,Dec 2023,Sales,,87.0
+FREDUN,Mar 2024,Sales,,118.0
+FREDUN,Jun 2024,Sales,,79.0
+FREDUN,Sep 2024,Sales,,107.0
+FREDUN,Dec 2024,Sales,,103.0
+FREDUN,Mar 2025,Sales,,167.0
+FREDUN,Jun 2025,Sales,,120.0
+FREDUN,Sep 2025,Sales,,145.0
+FREDUN,Dec 2025,Sales,,161.0
+FREDUN,Mar 2026,Sales,,213.0
+FREDUN,Jun 2026,Sales,,228.0
+FREDUN,Sep 2026,Sales,,268.0
+FREDUN,Sep 2023,Expenses,,72.0
+FREDUN,Dec 2023,Expenses,,76.0
+FREDUN,Mar 2024,Expenses,,107.0
+FREDUN,Jun 2024,Expenses,,68.0
+FREDUN,Sep 2024,Expenses,,93.0
+FREDUN,Dec 2024,Expenses,,89.0
+FREDUN,Mar 2025,Expenses,,150.0
+FREDUN,Jun 2025,Expenses,,103.0
+FREDUN,Sep 2025,Expenses,,123.0
+FREDUN,Dec 2025,Expenses,,135.0
+FREDUN,Mar 2026,Expenses,,184.0
+FREDUN,Jun 2026,Expenses,,195.0
+FREDUN,Sep 2026,Expenses,,225.0
+FREDUN,Sep 2023,Operating Profit,,10.0
+FREDUN,Dec 2023,Operating Profit,,11.0
+FREDUN,Mar 2024,Operating Profit,,11.0
+FREDUN,Jun 2024,Operating Profit,,10.0
+FREDUN,Sep 2024,Operating Profit,,14.0
+FREDUN,Dec 2024,Operating Profit,,13.0
+FREDUN,Mar 2025,Operating Profit,,17.0
+FREDUN,Jun 2025,Operating Profit,,17.0
+FREDUN,Sep 2025,Operating Profit,,22.0
+FREDUN,Dec 2025,Operating Profit,,26.0
+FREDUN,Mar 2026,Operating Profit,,29.0
+FREDUN,Jun 2026,Operating Profit,,33.0
+FREDUN,Sep 2026,Operating Profit,,43.0
+FREDUN,Sep 2023,OPM %,,12.0
+FREDUN,Dec 2023,OPM %,,12.0
+FREDUN,Mar 2024,OPM %,,9.0
+FREDUN,Jun 2024,OPM %,,13.0
+FREDUN,Sep 2024,OPM %,,13.0
+FREDUN,Dec 2024,OPM %,,13.0
+FREDUN,Mar 2025,OPM %,,10.0
+FREDUN,Jun 2025,OPM %,,14.0
+FREDUN,Sep 2025,OPM %,,15.0
+FREDUN,Dec 2025,OPM %,,16.0
+FREDUN,Mar 2026,OPM %,,14.0
+FREDUN,Jun 2026,OPM %,,14.0
+FREDUN,Sep 2026,OPM %,,16.0
+FREDUN,Sep 2023,Other Income,,0.0
+FREDUN,Dec 2023,Other Income,,0.0
+FREDUN,Mar 2024,Other Income,,0.0
+FREDUN,Jun 2024,Other Income,,0.0
+FREDUN,Sep 2024,Other Income,,0.0
+FREDUN,Dec 2024,Other Income,,0.0
+FREDUN,Mar 2025,Other Income,,0.0
+FREDUN,Jun 2025,Other Income,,0.0
+FREDUN,Sep 2025,Other Income,,0.0
+FREDUN,Dec 2025,Other Income,,0.0
+FREDUN,Mar 2026,Other Income,,0.0
+FREDUN,Jun 2026,Other Income,,0.0
+FREDUN,Sep 2026,Other Income,,0.0
+FREDUN,Sep 2023,Interest,,3.0
+FREDUN,Dec 2023,Interest,,4.0
+FREDUN,Mar 2024,Interest,,4.0
+FREDUN,Jun 2024,Interest,,4.0
+FREDUN,Sep 2024,Interest,,5.0
+FREDUN,Dec 2024,Interest,,5.0
+FREDUN,Mar 2025,Interest,,8.0
+FREDUN,Jun 2025,Interest,,7.0
+FREDUN,Sep 2025,Interest,,8.0
+FREDUN,Dec 2025,Interest,,11.0
+FREDUN,Mar 2026,Interest,,14.0
+FREDUN,Jun 2026,Interest,,9.0
+FREDUN,Sep 2026,Interest,,9.0
+FREDUN,Sep 2023,Depreciation,,1.0
+FREDUN,Dec 2023,Depreciation,,1.0
+FREDUN,Mar 2024,Depreciation,,1.0
+FREDUN,Jun 2024,Depreciation,,1.0
+FREDUN,Sep 2024,Depreciation,,1.0
+FREDUN,Dec 2024,Depreciation,,1.0
+FREDUN,Mar 2025,Depreciation,,1.0
+FREDUN,Jun 2025,Depreciation,,1.0
+FREDUN,Sep 2025,Depreciation,,2.0
+FREDUN,Dec 2025,Depreciation,,2.0
+FREDUN,Mar 2026,Depreciation,,3.0
+FREDUN,Jun 2026,Depreciation,,4.0
+FREDUN,Sep 2026,Depreciation,,4.0
+FREDUN,Sep 2023,Profit before tax,,6.0
+FREDUN,Dec 2023,Profit before tax,,6.0
+FREDUN,Mar 2024,Profit before tax,,6.0
+FREDUN,Jun 2024,Profit before tax,,6.0
+FREDUN,Sep 2024,Profit before tax,,8.0
+FREDUN,Dec 2024,Profit before tax,,7.0
+FREDUN,Mar 2025,Profit before tax,,8.0
+FREDUN,Jun 2025,Profit before tax,,9.0
+FREDUN,Sep 2025,Profit before tax,,13.0
+FREDUN,Dec 2025,Profit before tax,,14.0
+FREDUN,Mar 2026,Profit before tax,,12.0
+FREDUN,Jun 2026,Profit before tax,,21.0
+FREDUN,Sep 2026,Profit before tax,,30.0
+FREDUN,Sep 2023,Tax %,,32.0
+FREDUN,Dec 2023,Tax %,,27.0
+FREDUN,Mar 2024,Tax %,,13.0
+FREDUN,Jun 2024,Tax %,,25.0
+FREDUN,Sep 2024,Tax %,,44.0
+FREDUN,Dec 2024,Tax %,,25.0
+FREDUN,Mar 2025,Tax %,,12.0
+FREDUN,Jun 2025,Tax %,,25.0
+FREDUN,Sep 2025,Tax %,,25.0
+FREDUN,Dec 2025,Tax %,,25.0
+FREDUN,Mar 2026,Tax %,,4.0
+FREDUN,Jun 2026,Tax %,,36.0
+FREDUN,Sep 2026,Tax %,,37.0
+FREDUN,Sep 2023,Net Profit,,4.0
+FREDUN,Dec 2023,Net Profit,,4.0
+FREDUN,Mar 2024,Net Profit,,5.0
+FREDUN,Jun 2024,Net Profit,,4.0
+FREDUN,Sep 2024,Net Profit,,4.0
+FREDUN,Dec 2024,Net Profit,,5.0
+FREDUN,Mar 2025,Net Profit,,7.0
+FREDUN,Jun 2025,Net Profit,,7.0
+FREDUN,Sep 2025,Net Profit,,10.0
+FREDUN,Dec 2025,Net Profit,,10.0
+FREDUN,Mar 2026,Net Profit,,11.0
+FREDUN,Jun 2026,Net Profit,,13.0
+FREDUN,Sep 2026,Net Profit,,19.0
+FREDUN,Sep 2023,EPS in Rs,,2.79
+FREDUN,Dec 2023,EPS in Rs,,2.99
+FREDUN,Mar 2024,EPS in Rs,,3.59
+FREDUN,Jun 2024,EPS in Rs,,2.91
+FREDUN,Sep 2024,EPS in Rs,,3.01
+FREDUN,Dec 2024,EPS in Rs,,3.75
+FREDUN,Mar 2025,EPS in Rs,,4.98
+FREDUN,Jun 2025,EPS in Rs,,4.77
+FREDUN,Sep 2025,EPS in Rs,,6.85
+FREDUN,Dec 2025,EPS in Rs,,6.51
+FREDUN,Mar 2026,EPS in Rs,,6.75
+FREDUN,Jun 2026,EPS in Rs,,7.98
+FREDUN,Sep 2026,EPS in Rs,,11.14
+FREDUN,Sep 2023,Material Cost %,Expenses,76.0
+FREDUN,Dec 2023,Material Cost %,Expenses,73.0
+FREDUN,Mar 2024,Material Cost %,Expenses,76.0
+FREDUN,Jun 2024,Material Cost %,Expenses,73.0
+FREDUN,Sep 2024,Material Cost %,Expenses,71.0
+FREDUN,Dec 2024,Material Cost %,Expenses,71.0
+FREDUN,Mar 2025,Material Cost %,Expenses,74.0
+FREDUN,Jun 2025,Material Cost %,Expenses,70.0
+FREDUN,Sep 2025,Material Cost %,Expenses,72.0
+FREDUN,Dec 2025,Material Cost %,Expenses,69.0
+FREDUN,Mar 2026,Material Cost %,Expenses,72.0
+FREDUN,Jun 2026,Material Cost %,Expenses,76.0
+FREDUN,Sep 2026,Material Cost %,Expenses,72.0
+FREDUN,Sep 2023,Employee Cost %,Expenses,4.0
+FREDUN,Dec 2023,Employee Cost %,Expenses,3.0
+FREDUN,Mar 2024,Employee Cost %,Expenses,3.0
+FREDUN,Jun 2024,Employee Cost %,Expenses,4.0
+FREDUN,Sep 2024,Employee Cost %,Expenses,3.0
+FREDUN,Dec 2024,Employee Cost %,Expenses,6.0
+FREDUN,Mar 2025,Employee Cost %,Expenses,6.0
+FREDUN,Jun 2025,Employee Cost %,Expenses,6.0
+FREDUN,Sep 2025,Employee Cost %,Expenses,6.0
+FREDUN,Dec 2025,Employee Cost %,Expenses,5.0
+FREDUN,Mar 2026,Employee Cost %,Expenses,4.0
+FREDUN,Jun 2026,Employee Cost %,Expenses,3.0
+FREDUN,Sep 2026,Employee Cost %,Expenses,3.0
+FREDUN,Sep 2023,Other Expenses %,Expenses,9.0
+FREDUN,Dec 2023,Other Expenses %,Expenses,12.0
+FREDUN,Mar 2024,Other Expenses %,Expenses,11.0
+FREDUN,Jun 2024,Other Expenses %,Expenses,10.0
+FREDUN,Sep 2024,Other Expenses %,Expenses,13.0
+FREDUN,Dec 2024,Other Expenses %,Expenses,10.0
+FREDUN,Mar 2025,Other Expenses %,Expenses,10.0
+FREDUN,Jun 2025,Other Expenses %,Expenses,9.0
+FREDUN,Sep 2025,Other Expenses %,Expenses,7.0
+FREDUN,Dec 2025,Other Expenses %,Expenses,9.0
+FREDUN,Mar 2026,Other Expenses %,Expenses,10.0
+FREDUN,Jun 2026,Other Expenses %,Expenses,7.0
+FREDUN,Sep 2026,Other Expenses %,Expenses,8.0
+FREDUN,Sep 2023,Profit excl Excep,Net Profit,4.0
+FREDUN,Dec 2023,Profit excl Excep,Net Profit,4.0
+FREDUN,Mar 2024,Profit excl Excep,Net Profit,5.0
+FREDUN,Jun 2024,Profit excl Excep,Net Profit,4.0
+FREDUN,Sep 2024,Profit excl Excep,Net Profit,4.0
+FREDUN,Dec 2024,Profit excl Excep,Net Profit,5.0
+FREDUN,Mar 2025,Profit excl Excep,Net Profit,7.0
+FREDUN,Jun 2025,Profit excl Excep,Net Profit,7.0
+FREDUN,Sep 2025,Profit excl Excep,Net Profit,10.0
+FREDUN,Dec 2025,Profit excl Excep,Net Profit,10.0
+FREDUN,Mar 2026,Profit excl Excep,Net Profit,11.0
+FREDUN,Jun 2026,Profit excl Excep,Net Profit,13.0
+FREDUN,Sep 2026,Profit excl Excep,Net Profit,19.0
+FREDUN,Sep 2023,Profit for PE,Net Profit,4.0
+FREDUN,Dec 2023,Profit for PE,Net Profit,4.0
+FREDUN,Mar 2024,Profit for PE,Net Profit,5.0
+FREDUN,Jun 2024,Profit for PE,Net Profit,4.0
+FREDUN,Sep 2024,Profit for PE,Net Profit,4.0
+FREDUN,Dec 2024,Profit for PE,Net Profit,5.0
+FREDUN,Mar 2025,Profit for PE,Net Profit,7.0
+FREDUN,Jun 2025,Profit for PE,Net Profit,7.0
+FREDUN,Sep 2025,Profit for PE,Net Profit,10.0
+FREDUN,Dec 2025,Profit for PE,Net Profit,10.0
+FREDUN,Mar 2026,Profit for PE,Net Profit,11.0
+FREDUN,Jun 2026,Profit for PE,Net Profit,13.0
+FREDUN,Sep 2026,Profit for PE,Net Profit,19.0
+FREDUN,Sep 2023,Profit for EPS,Net Profit,4.0
+FREDUN,Dec 2023,Profit for EPS,Net Profit,4.0
+FREDUN,Mar 2024,Profit for EPS,Net Profit,5.0
+FREDUN,Jun 2024,Profit for EPS,Net Profit,4.0
+FREDUN,Sep 2024,Profit for EPS,Net Profit,4.0
+FREDUN,Dec 2024,Profit for EPS,Net Profit,5.0
+FREDUN,Mar 2025,Profit for EPS,Net Profit,7.0
+FREDUN,Jun 2025,Profit for EPS,Net Profit,7.0
+FREDUN,Sep 2025,Profit for EPS,Net Profit,10.0
+FREDUN,Dec 2025,Profit for EPS,Net Profit,10.0
+FREDUN,Mar 2026,Profit for EPS,Net Profit,11.0
+FREDUN,Jun 2026,Profit for EPS,Net Profit,13.0
+FREDUN,Sep 2026,Profit for EPS,Net Profit,19.0
+FREDUN,Sep 2023,YOY Profit Growth %,Net Profit,25.0
+FREDUN,Dec 2023,YOY Profit Growth %,Net Profit,22.0
+FREDUN,Mar 2024,YOY Profit Growth %,Net Profit,30.0
+FREDUN,Jun 2024,YOY Profit Growth %,Net Profit,72.0
+FREDUN,Sep 2024,YOY Profit Growth %,Net Profit,8.0
+FREDUN,Dec 2024,YOY Profit Growth %,Net Profit,26.0
+FREDUN,Mar 2025,YOY Profit Growth %,Net Profit,40.0
+FREDUN,Jun 2025,YOY Profit Growth %,Net Profit,64.0
+FREDUN,Sep 2025,YOY Profit Growth %,Net Profit,128.0
+FREDUN,Dec 2025,YOY Profit Growth %,Net Profit,97.0
+FREDUN,Mar 2026,YOY Profit Growth %,Net Profit,57.0
+FREDUN,Jun 2026,YOY Profit Growth %,Net Profit,95.0
+FREDUN,Sep 2026,YOY Profit Growth %,Net Profit,94.0
