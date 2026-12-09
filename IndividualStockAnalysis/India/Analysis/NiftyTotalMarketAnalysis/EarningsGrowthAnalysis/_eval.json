@@ -1,0 +1,1236 @@
+{
+ "as_of": "2026-12-09",
+ "companies": 1254,
+ "E1": {
+  "quarters": [],
+  "annual": [],
+  "balance_sheet": []
+ },
+ "E1_source_has_none": {
+  "quarters": [],
+  "annual": [
+   "KWIL"
+  ],
+  "balance_sheet": []
+ },
+ "E1_hard": [],
+ "E2": [],
+ "E3": {},
+ "E3_reviewed": {},
+ "E4_checked": 8794,
+ "E4": {},
+ "E4_reviewed": {},
+ "E5_years": {
+  "Mar 2026": 1188,
+  "Dec 2025": 15,
+  "Sep 2026": 1,
+  "Dec 2024": 1,
+  "Mar 2020": 1,
+  "Sep 2025": 1,
+  "Mar 2025": 1,
+  "Mar 2023": 1
+ },
+ "E5": {
+  "AARTIPHARM": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 187, the year 175",
+    "EPS: quarters add to \u20b920.57, the year \u20b919.27"
+   ]
+  ],
+  "ABB": [
+   "Dec 2025",
+   [
+    "sales: quarters add to 12503, the year 13203"
+   ]
+  ],
+  "ABSLAMC": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1844, the year 2056"
+   ]
+  ],
+  "ACC": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 25721, the year 21762",
+    "net profit: quarters add to 2136, the year 2402",
+    "EPS: quarters add to \u20b9113.79, the year \u20b9127.92"
+   ]
+  ],
+  "ADANIENT": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b981.65, the year \u20b972.31"
+   ]
+  ],
+  "ADANIGREEN": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 12928, the year 11212",
+    "EPS: quarters add to \u20b910.09, the year \u20b99.12"
+   ]
+  ],
+  "ALOKINDS": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to -745, the year -816"
+   ]
+  ],
+  "AMBUJACEM": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 40657, the year 35336",
+    "net profit: quarters add to 5637, the year 5294",
+    "EPS: quarters add to \u20b919.08, the year \u20b917.47"
+   ]
+  ],
+  "ANANDRATHI": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1149, the year 1253"
+   ]
+  ],
+  "ARVINDFASN": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 5267, the year 4620",
+    "net profit: quarters add to 183, the year 33",
+    "EPS: quarters add to \u20b99.17, the year \u20b9-2.67"
+   ]
+  ],
+  "AXISCADES": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 696, the year 1159"
+   ]
+  ],
+  "BANDHANBNK": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 1224, the year 2745",
+    "EPS: quarters add to \u20b97.60, the year \u20b917.04"
+   ]
+  ],
+  "BATAINDIA": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 134, the year 331",
+    "EPS: quarters add to \u20b910.44, the year \u20b925.73"
+   ]
+  ],
+  "BIOCON": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b92.72, the year \u20b92.38"
+   ]
+  ],
+  "BLUESTONE": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 13.18, the year 26",
+    "EPS: quarters add to \u20b90.70, the year \u20b91.71"
+   ]
+  ],
+  "BOSCHLTD": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 21210, the year 18087",
+    "net profit: quarters add to 2927, the year 2015",
+    "EPS: quarters add to \u20b9992.45, the year \u20b9683.27"
+   ]
+  ],
+  "BSE": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 4834, the year 5124"
+   ]
+  ],
+  "CANBK": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 17878, the year 19712"
+   ]
+  ],
+  "CAPLIPOINT": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2187, the year 1937",
+    "net profit: quarters add to 650, the year 541",
+    "EPS: quarters add to \u20b984.36, the year \u20b970.56"
+   ]
+  ],
+  "CCAVENUE": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b98.69, the year \u20b98"
+   ]
+  ],
+  "CELLO": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b914.15, the year \u20b915.01"
+   ]
+  ],
+  "CEMPRO": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 10059, the year 9246",
+    "net profit: quarters add to 598, the year 373",
+    "EPS: quarters add to \u20b934.82, the year \u20b921.7"
+   ]
+  ],
+  "DIACABS": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 147, the year 158"
+   ]
+  ],
+  "EICHERMOT": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 23408, the year 18870",
+    "net profit: quarters add to 5515, the year 4734",
+    "EPS: quarters add to \u20b9201.08, the year \u20b9172.69"
+   ]
+  ],
+  "EMIL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 7183, the year 6731",
+    "net profit: quarters add to 108, the year 160",
+    "EPS: quarters add to \u20b92.78, the year \u20b94.17"
+   ]
+  ],
+  "EMMVEE": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b916.65, the year \u20b915.62"
+   ]
+  ],
+  "ENRIN": [
+   "Sep 2026",
+   [
+    "sales: quarters add to 10244, the year 2653",
+    "net profit: quarters add to 1781, the year 409"
+   ]
+  ],
+  "GABRIEL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 5102, the year 4233",
+    "net profit: quarters add to 386, the year 243",
+    "EPS: quarters add to \u20b926.80, the year \u20b916.93"
+   ]
+  ],
+  "GLAXO": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 1036, the year 928",
+    "EPS: quarters add to \u20b961.15, the year \u20b954.75"
+   ]
+  ],
+  "GMDCLTD": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2654, the year 2523"
+   ]
+  ],
+  "GMRP&UI": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 7331, the year 6344",
+    "net profit: quarters add to 614, the year 1552",
+    "EPS: quarters add to \u20b98.53, the year \u20b919.83"
+   ]
+  ],
+  "GODIGIT": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 10817, the year 10005",
+    "net profit: quarters add to 634, the year 544",
+    "EPS: quarters add to \u20b96.88, the year \u20b95.89"
+   ]
+  ],
+  "GOKULAGRO": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 24076, the year 19551",
+    "net profit: quarters add to 370, the year 246",
+    "EPS: quarters add to \u20b912.52, the year \u20b98.32"
+   ]
+  ],
+  "GPPL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1158, the year 986",
+    "net profit: quarters add to 515, the year 397",
+    "EPS: quarters add to \u20b910.65, the year \u20b98.21"
+   ]
+  ],
+  "HCLTECH": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 130144, the year 117055"
+   ]
+  ],
+  "HDFCAMC": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 4122, the year 4616"
+   ]
+  ],
+  "HEGAM": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2048, the year 2568",
+    "net profit: quarters add to 391, the year 341"
+   ]
+  ],
+  "HONAUT": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 4682, the year 4190"
+   ]
+  ],
+  "IDFCFIRSTB": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 40549, the year 36502",
+    "net profit: quarters add to 1611, the year 1490"
+   ]
+  ],
+  "IGIL": [
+   "Dec 2024",
+   [
+    "sales: quarters add to 1053, the year 636",
+    "net profit: quarters add to 428, the year 330"
+   ]
+  ],
+  "JSWCEMENT": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-6.42, the year \u20b9-5.55"
+   ]
+  ],
+  "KPITTECH": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 6455, the year 5842",
+    "net profit: quarters add to 637, the year 840",
+    "EPS: quarters add to \u20b923.25, the year \u20b930.63"
+   ]
+  ],
+  "KRN": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 599, the year 676",
+    "EPS: quarters add to \u20b912.31, the year \u20b911.47"
+   ]
+  ],
+  "LINDEINDIA": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 548, the year 455",
+    "EPS: quarters add to \u20b964.37, the year \u20b953.33"
+   ]
+  ],
+  "MANAPPURAM": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b911.38, the year \u20b910.68"
+   ]
+  ],
+  "MAZDOCK": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 2755, the year 2578",
+    "EPS: quarters add to \u20b968.44, the year \u20b964.04"
+   ]
+  ],
+  "MOIL": [
+   "Mar 2020",
+   [
+    "EPS: quarters add to \u20b99.68, the year \u20b910.46"
+   ]
+  ],
+  "MRF": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 31149, the year 28152",
+    "net profit: quarters add to 2426, the year 1873",
+    "EPS: quarters add to \u20b95720.45, the year \u20b94416.97"
+   ]
+  ],
+  "NAM-INDIA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2709, the year 2924"
+   ]
+  ],
+  "NESTLEIND": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 23155, the year 20202",
+    "net profit: quarters add to 3544, the year 3314",
+    "EPS: quarters add to \u20b918.39, the year \u20b917.19"
+   ]
+  ],
+  "NIVABUPA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 7843, the year 6695",
+    "net profit: quarters add to 203, the year 131"
+   ]
+  ],
+  "ONGC": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 662244, the year 608663"
+   ]
+  ],
+  "PARADEEP": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b911.32, the year \u20b99.6"
+   ]
+  ],
+  "PFOCUS": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 4675, the year 3599",
+    "net profit: quarters add to 301, the year -458",
+    "EPS: quarters add to \u20b94.02, the year \u20b9-12.57"
+   ]
+  ],
+  "POWERINDIA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 8148, the year 6385",
+    "net profit: quarters add to 987, the year 384",
+    "EPS: quarters add to \u20b9221.62, the year \u20b986.15"
+   ]
+  ],
+  "PWL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 3899, the year 2887",
+    "net profit: quarters add to -24, the year -243"
+   ]
+  ],
+  "QUESS": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 222, the year 46",
+    "EPS: quarters add to \u20b914.86, the year \u20b93.08"
+   ]
+  ],
+  "RAYMONDLSL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 6887, the year 5356",
+    "net profit: quarters add to 46, the year 52",
+    "EPS: quarters add to \u20b97.58, the year \u20b98.49"
+   ]
+  ],
+  "RBA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2823, the year 2551",
+    "net profit: quarters add to -203, the year -233",
+    "EPS: quarters add to \u20b9-3.22, the year \u20b9-3.71"
+   ]
+  ],
+  "REDTAPE": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2419, the year 2021",
+    "net profit: quarters add to 242, the year 170",
+    "EPS: quarters add to \u20b94.35, the year \u20b93.08"
+   ]
+  ],
+  "RTNINDIA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 8140, the year 7533"
+   ]
+  ],
+  "SAGILITY": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 7192, the year 5570",
+    "net profit: quarters add to 926, the year 539",
+    "EPS: quarters add to \u20b91.98, the year \u20b91.15"
+   ]
+  ],
+  "SAMMAANCAP": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-58.37, the year \u20b9-61.66"
+   ]
+  ],
+  "SHREECEM": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 20944, the year 19283",
+    "net profit: quarters add to 1750, the year 1124",
+    "EPS: quarters add to \u20b9483.25, the year \u20b9311.18"
+   ]
+  ],
+  "SKFINDIA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 3764, the year 4920",
+    "net profit: quarters add to 265, the year 566",
+    "EPS: quarters add to \u20b953.83, the year \u20b9114.56"
+   ]
+  ],
+  "SPLPETRO": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 5339, the year 6023",
+    "net profit: quarters add to 327, the year 391",
+    "EPS: quarters add to \u20b917.40, the year \u20b920.77"
+   ]
+  ],
+  "STARHEALTH": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 757, the year 557",
+    "EPS: quarters add to \u20b912.87, the year \u20b99.47"
+   ]
+  ],
+  "STYRENIX": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 3438, the year 2744",
+    "net profit: quarters add to 186, the year 232",
+    "EPS: quarters add to \u20b9106.02, the year \u20b9132.02"
+   ]
+  ],
+  "SUPREMEIND": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 11218, the year 10446"
+   ]
+  ],
+  "SWIGGY": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-15.94, the year \u20b9-15.05"
+   ]
+  ],
+  "SWSOLAR": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 7549, the year 6302",
+    "net profit: quarters add to -295, the year 86",
+    "EPS: quarters add to \u20b9-13.25, the year \u20b93.49"
+   ]
+  ],
+  "TEGA": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b920.36, the year \u20b918.99"
+   ]
+  ],
+  "THOMASCOOK": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 221, the year 258",
+    "EPS: quarters add to \u20b94.65, the year \u20b95.41"
+   ]
+  ],
+  "TITAGARH": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 167, the year 123",
+    "EPS: quarters add to \u20b912.39, the year \u20b99.13"
+   ]
+  ],
+  "TMCV": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 83854, the year 58217",
+    "net profit: quarters add to 3028, the year 3195"
+   ]
+  ],
+  "UJJIVANSFB": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 6931, the year 6354"
+   ]
+  ],
+  "UTIAMC": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1873, the year 1705"
+   ]
+  ],
+  "VIYASH": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b95.52, the year \u20b94.06"
+   ]
+  ],
+  "WEBELSOLAR": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1049, the year 974"
+   ]
+  ],
+  "CENTUM": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1033, the year 953",
+    "EPS: quarters add to \u20b9-35.05, the year \u20b9-31.65"
+   ]
+  ],
+  "AEROPLANE": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b911.99, the year \u20b99.98"
+   ]
+  ],
+  "ANTELOPUS": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b929.68, the year \u20b925.48"
+   ]
+  ],
+  "ARTEMISMED": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b97.00, the year \u20b96.55"
+   ]
+  ],
+  "ASIANHOTNR": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-61.16, the year \u20b9-23.99"
+   ]
+  ],
+  "AURUM": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b90.23, the year \u20b9-1.45"
+   ]
+  ],
+  "AUTOAXLES": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9108.77, the year \u20b9102.92"
+   ]
+  ],
+  "AYE": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b99.10, the year \u20b97.85"
+   ]
+  ],
+  "BFUTILITIE": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 18.87, the year 837",
+    "net profit: quarters add to 2.24, the year 338",
+    "EPS: quarters add to \u20b90.58, the year \u20b938.86"
+   ]
+  ],
+  "BLUSPRING": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2311.76, the year 2682",
+    "net profit: quarters add to 16.81, the year -156"
+   ]
+  ],
+  "CMRGREEN": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b99.70, the year \u20b910.43"
+   ]
+  ],
+  "EFCIL": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b919.30, the year \u20b916.61"
+   ]
+  ],
+  "ESABINDIA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1509, the year 1373",
+    "net profit: quarters add to 207, the year 175",
+    "EPS: quarters add to \u20b9134.27, the year \u20b9113.96"
+   ]
+  ],
+  "EUROPRATIK": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 335, the year 210",
+    "net profit: quarters add to 78, the year 51",
+    "EPS: quarters add to \u20b97.55, the year \u20b95"
+   ]
+  ],
+  "FISCHER": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 25.5, the year 31"
+   ]
+  ],
+  "FMGOETZE": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1959, the year 1800"
+   ]
+  ],
+  "FOSECOIND": [
+   "Dec 2025",
+   [
+    "EPS: quarters add to \u20b9114.06, the year \u20b999.8"
+   ]
+  ],
+  "FRACTAL": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b917.72, the year \u20b916.68"
+   ]
+  ],
+  "GRMOVER": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b93.92, the year \u20b93.53"
+   ]
+  ],
+  "GSPCROP": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b924.24, the year \u20b921.05"
+   ]
+  ],
+  "GUJENERGY": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 21275, the year 23614",
+    "net profit: quarters add to 1355, the year 1678",
+    "EPS: quarters add to \u20b923.68, the year \u20b929.33"
+   ]
+  ],
+  "HEIDELBERG": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2330, the year 2149",
+    "net profit: quarters add to 134, the year 107",
+    "EPS: quarters add to \u20b95.92, the year \u20b94.71"
+   ]
+  ],
+  "HUBTOWN": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b910.72, the year \u20b911.51"
+   ]
+  ],
+  "INDOSTAR": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b914.96, the year \u20b98.69"
+   ]
+  ],
+  "INDSWFTLAB": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b95.34, the year \u20b94.97"
+   ]
+  ],
+  "ISGEC": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 238, the year 154",
+    "EPS: quarters add to \u20b926.37, the year \u20b914.81"
+   ]
+  ],
+  "JINDALPOLY": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2730, the year 2899"
+   ]
+  ],
+  "KIRLOSIND": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9417.47, the year \u20b9216.51"
+   ]
+  ],
+  "KSHINTL": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b917.74, the year \u20b916.25"
+   ]
+  ],
+  "MARATHON": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b932.92, the year \u20b930.1"
+   ]
+  ],
+  "NELCO": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b91.46, the year \u20b94.18"
+   ]
+  ],
+  "NIBE": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b93.29, the year \u20b93.77"
+   ]
+  ],
+  "OMNI": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b97.14, the year \u20b96.42"
+   ]
+  ],
+  "ORCHPHARMA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1136, the year 1398",
+    "net profit: quarters add to 6, the year 135",
+    "EPS: quarters add to \u20b91.30, the year \u20b926.63"
+   ]
+  ],
+  "ORIENTELEC": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 3326, the year 3094",
+    "net profit: quarters add to 96, the year 83",
+    "EPS: quarters add to \u20b94.50, the year \u20b93.9"
+   ]
+  ],
+  "PACEDIGITK": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b914.72, the year \u20b913.79"
+   ]
+  ],
+  "PGHL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1408, the year 1151",
+    "net profit: quarters add to 328, the year 201",
+    "EPS: quarters add to \u20b9196.94, the year \u20b9121.08"
+   ]
+  ],
+  "PNGSREVA": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b926.53, the year \u20b920.4"
+   ]
+  ],
+  "POWERICA": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b924.01, the year \u20b921.12"
+   ]
+  ],
+  "RATNAVEER": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b910.66, the year \u20b99.42"
+   ]
+  ],
+  "RAYMONDREL": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2992, the year 1616",
+    "net profit: quarters add to 304, the year 263",
+    "EPS: quarters add to \u20b945.75, the year \u20b939.46"
+   ]
+  ],
+  "RELTD": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 82, the year 71",
+    "EPS: quarters add to \u20b94.43, the year \u20b93.91"
+   ]
+  ],
+  "ROSSTECH": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 485.13, the year 260",
+    "EPS: quarters add to \u20b95.81, the year \u20b92.1"
+   ]
+  ],
+  "SCILAL": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 28, the year -189",
+    "EPS: quarters add to \u20b90.62, the year \u20b9-4.07"
+   ]
+  ],
+  "SGFIN": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b921.76, the year \u20b919.56"
+   ]
+  ],
+  "SHANTIGOLD": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 161, the year 140",
+    "EPS: quarters add to \u20b923.41, the year \u20b919.44"
+   ]
+  ],
+  "SHRINGARMS": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b912.97, the year \u20b911.98"
+   ]
+  ],
+  "SIGMAADV": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 492, the year 107",
+    "EPS: quarters add to \u20b926.21, the year \u20b9-1.9"
+   ]
+  ],
+  "STALLION": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b94.46, the year \u20b93.78"
+   ]
+  ],
+  "SUVEN": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-11.97, the year \u20b9-10.48"
+   ]
+  ],
+  "SWANDEF": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to -207, the year -226",
+    "EPS: quarters add to \u20b9-39.22, the year \u20b9-42.88"
+   ]
+  ],
+  "SYMPHONY": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 1032, the year 1130"
+   ]
+  ],
+  "TIRUMALCHM": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-14.85, the year \u20b9-13.93"
+   ]
+  ],
+  "TRUALT": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 105, the year 97",
+    "EPS: quarters add to \u20b912.24, the year \u20b911.19"
+   ]
+  ],
+  "UTKARSHBNK": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-7.71, the year \u20b9-6.47"
+   ]
+  ],
+  "VENTIVE": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 2461, the year 638",
+    "net profit: quarters add to 501, the year 229",
+    "EPS: quarters add to \u20b918.22, the year \u20b99.8"
+   ]
+  ],
+  "VERANDA": [
+   "Mar 2026",
+   [
+    "sales: quarters add to 398, the year 482",
+    "EPS: quarters add to \u20b911.92, the year \u20b910.97"
+   ]
+  ],
+  "VIDYAWIRES": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b93.06, the year \u20b92.71"
+   ]
+  ],
+  "ZOTA": [
+   "Mar 2026",
+   [
+    "EPS: quarters add to \u20b9-22.83, the year \u20b9-21.35"
+   ]
+  ],
+  "FREDUN": [
+   "Mar 2026",
+   [
+    "net profit: quarters add to 38, the year 33",
+    "EPS: quarters add to \u20b924.88, the year \u20b920.25"
+   ]
+  ]
+ },
+ "E6": {},
+ "E6_reviewed": {},
+ "E6_issued": {
+  "ASTERDM": [
+   "Mar 2026 \u2192 Sep 2026: implied shares 51.66 \u2192 87.04 crore (1.68x)"
+  ],
+  "COHANCE": [
+   "Mar 2025 \u2192 Jun 2025: implied shares 25.37 \u2192 38.28 crore (1.51x)"
+  ],
+  "EMBDL": [
+   "Sep 2024 \u2192 Mar 2025: implied shares 62.96 \u2192 122.64 crore (1.95x)"
+  ],
+  "HEGAM": [
+   "Jun 2026 \u2192 Sep 2026: implied shares 19.32 \u2192 33.01 crore (1.71x)"
+  ],
+  "IDEA": [
+   "Mar 2025 \u2192 Jun 2025: implied shares 7,167.00 \u2192 10,832.79 crore (1.51x)"
+  ],
+  "NETWORK18": [
+   "Sep 2024 \u2192 Dec 2024: implied shares 104.35 \u2192 154.14 crore (1.48x)"
+  ],
+  "PFOCUS": [
+   "Jun 2025 \u2192 Dec 2025: implied shares 31.00 \u2192 78.02 crore (2.52x)"
+  ],
+  "RBLBANK": [
+   "Mar 2026 \u2192 Jun 2026: implied shares 61.77 \u2192 154.97 crore (2.51x)"
+  ],
+  "VIYASH": [
+   "Sep 2025 \u2192 Dec 2025: implied shares 25.23 \u2192 43.18 crore (1.71x)"
+  ],
+  "ANTELOPUS": [
+   "Sep 2024 \u2192 Dec 2025: implied shares 1.51 \u2192 3.45 crore (2.29x)"
+  ],
+  "ASIANHOTNR": [
+   "Dec 2025 \u2192 Mar 2026: implied shares 1.93 \u2192 4.27 crore (2.21x)"
+  ],
+  "AURUM": [
+   "Sep 2023 \u2192 Jun 2026: implied shares 3.91 \u2192 7.27 crore (1.86x)"
+  ],
+  "BAJAJHIND": [
+   "Sep 2025 \u2192 Mar 2026: implied shares 128.05 \u2192 236.97 crore (1.85x)"
+  ],
+  "FUSION": [
+   "Sep 2025 \u2192 Mar 2026: implied shares 10.38 \u2192 16.10 crore (1.55x)"
+  ],
+  "HUBTOWN": [
+   "Mar 2024 \u2192 Dec 2024: implied shares 8.00 \u2192 12.98 crore (1.62x)"
+  ],
+  "IBULLSLTD": [
+   "Mar 2025 \u2192 Mar 2026: implied shares 10.02 \u2192 233.33 crore (23.28x)"
+  ],
+  "INDSWFTLAB": [
+   "Mar 2025 \u2192 Jun 2026: implied shares 6.05 \u2192 8.80 crore (1.45x)"
+  ],
+  "KISSHT": [
+   "Mar 2026 \u2192 Jun 2026: implied shares 11.85 \u2192 16.84 crore (1.42x)"
+  ],
+  "NITCO": [
+   "Dec 2024 \u2192 Jun 2025: implied shares 7.18 \u2192 23.08 crore (3.21x)"
+  ],
+  "PNGSREVA": [
+   "Dec 2025 \u2192 Mar 2026: implied shares 2.18 \u2192 3.11 crore (1.43x)"
+  ],
+  "SIGMAADV": [
+   "Jun 2025 \u2192 Mar 2026: implied shares 7.36 \u2192 17.56 crore (2.39x)"
+  ],
+  "TIL": [
+   "Dec 2023 \u2192 Mar 2024: implied shares 3.70 \u2192 6.80 crore (1.84x)"
+  ]
+ },
+ "E7": [
+  [
+   "ELLEN",
+   "annual EPS before the listing on 2025-07-01 put on the listed share count (14.07 crore, the first two listed quarters): the source's Mar 2015\u2013Mar 2024 EPS is on 0.62, 0.64, 0.65, 0.68 crore shares"
+  ],
+  [
+   "HEXT",
+   "quarterly EPS before the listing on 2025-02-19 put on the listed share count (60.78 crore, the first two listed quarters): the source's Sep 2020\u2013Mar 2024 EPS is on 30.06, 30.07, 30.08 crore shares"
+  ],
+  [
+   "HEXT",
+   "annual EPS before the listing on 2025-02-19 put on the listed share count (60.78 crore, the first two listed quarters): the source's Dec 2014\u2013Dec 2023 EPS is on 29.71, 29.83, 30.03, 30.04, 30.06, 30.08, 30.14, 30.19 crore shares"
+  ],
+  [
+   "ICICIAMC",
+   "quarterly EPS before the listing on 2025-12-19 put on the listed share count (49.43 crore, the first two listed quarters): the source's Dec 2024\u2013Sep 2025 EPS is on 17.65, 17.66 crore shares"
+  ],
+  [
+   "ICICIAMC",
+   "annual EPS before the listing on 2025-12-19 put on the listed share count (49.43 crore, the first two listed quarters): the source's Mar 2021\u2013Mar 2025 EPS is on 17.65 crore shares"
+  ],
+  [
+   "PIRAMALFIN",
+   "quarterly EPS before the listing on 2025-11-07 put on the listed share count (22.67 crore, the first two listed quarters): the source's Dec 2022\u2013Jun 2025 EPS is on 1,950.00, 2,136.67, 2,138.57, 2,139.39, 2,328.57, 2,350.00, 2,509.09, 2,550.00 crore shares"
+  ],
+  [
+   "PIRAMALFIN",
+   "annual EPS before the listing on 2025-11-07 put on the listed share count (22.67 crore, the first two listed quarters): the source's Mar 2022\u2013Mar 2025 EPS is on 2,139.02, 2,160.00, 2,323.53, 2,552.63 crore shares"
+  ],
+  [
+   "PWL",
+   "annual EPS before the listing on 2025-11-18 put on the listed share count (288.57 crore, the first two listed quarters): the source's Mar 2022\u2013Mar 2025 EPS is on 3,253.12, 3,266.67, 53.47 crore shares"
+  ],
+  [
+   "SKFINDUS",
+   "quarterly EPS before the listing on 2025-12-05 put on the listed share count (4.94 crore, the first two listed quarters): the source's Mar 2025\u2013Sep 2025 EPS is on 0.0010 crore shares"
+  ],
+  [
+   "SKFINDUS",
+   "annual EPS before the listing on 2025-12-05 put on the listed share count (4.94 crore, the first two listed quarters): the source's Mar 2025 EPS is on 0.0010 crore shares"
+  ],
+  [
+   "APOLLOPIPE",
+   "quarterly EPS before the listing on 2019-11-11 put on the listed share count (3.93 crore, the first two listed quarters): the source's Mar 2017\u2013Jun 2017 EPS is on 1.50 crore shares"
+  ],
+  [
+   "APOLLOPIPE",
+   "annual EPS before the listing on 2019-11-11 put on the listed share count (3.93 crore, the first two listed quarters): the source's Mar 2015\u2013Mar 2017 EPS is on 1.50, 1.52, 1.55 crore shares"
+  ],
+  [
+   "BUILDPRO",
+   "quarterly EPS before the listing on 2026-01-09 put on the listed share count (12.02 crore, the first two listed quarters): the source's Sep 2024\u2013Jun 2025 EPS is on 0.0098, 0.0099, 0.0100 crore shares"
+  ],
+  [
+   "BUILDPRO",
+   "annual EPS before the listing on 2026-01-09 put on the listed share count (12.02 crore, the first two listed quarters): the source's Mar 2024\u2013Mar 2025 EPS is on 0.0100 crore shares"
+  ],
+  [
+   "JAYKAY",
+   "annual EPS before the listing on 2025-12-03 put on the listed share count (13.96 crore, the first two listed quarters): the source's Mar 2016\u2013Mar 2018 EPS is on 6.73 crore shares"
+  ],
+  [
+   "KWIL",
+   "quarterly EPS before the listing on 2026-02-16 put on the listed share count (232.61 crore, the first two listed quarters): the source's Jun 2025\u2013Sep 2025 EPS is on 4.99, 5.05 crore shares"
+  ],
+  [
+   "MARSONS",
+   "annual EPS before the listing on 2026-03-13 put on the listed share count (17.27 crore, the first two listed quarters): the source's Mar 2011\u2013Mar 2025 EPS is on 2.42, 5.53 crore shares"
+  ],
+  [
+   "MOSCHIP",
+   "annual EPS before the listing on 2025-02-05 put on the listed share count (19.57 crore, the first two listed quarters): the source's Mar 2015\u2013Mar 2017 EPS is on 4.61 crore shares"
+  ],
+  [
+   "ROSSTECH",
+   "quarterly EPS before the listing on 2024-12-09 put on the listed share count (3.62 crore, the first two listed quarters): the source's Sep 2023\u2013Sep 2024 EPS is on 0.0049 crore shares"
+  ],
+  [
+   "SGMART",
+   "annual EPS before the listing on 2025-09-12 put on the listed share count (12.80 crore, the first two listed quarters): the source's Mar 2016\u2013Mar 2018 EPS is on 1.95 crore shares"
+  ],
+  [
+   "STLNETWORK",
+   "quarterly EPS before the listing on 2025-09-04 put on the listed share count (48.22 crore, the first two listed quarters): the source's Jun 2024\u2013Dec 2024 EPS is on 0.0300 crore shares"
+  ],
+  [
+   "STLNETWORK",
+   "annual EPS before the listing on 2025-09-04 put on the listed share count (48.22 crore, the first two listed quarters): the source's Mar 2024 EPS is on 0.0289 crore shares"
+  ],
+  [
+   "SWANDEF",
+   "quarterly EPS before the listing on 2025-01-20 put on the listed share count (5.30 crore, the first two listed quarters): the source's Jun 2020 EPS is on 73.80 crore shares"
+  ],
+  [
+   "SWANDEF",
+   "annual EPS before the listing on 2025-01-20 put on the listed share count (5.30 crore, the first two listed quarters): the source's Mar 2015\u2013Mar 2023 EPS is on 73.54, 73.60, 73.76, 73.77 crore shares"
+  ],
+  [
+   "VAML",
+   "quarterly EPS before the listing on 2026-06-15 put on the listed share count (391.17 crore, the first two listed quarters): the source's Jun 2025\u2013Mar 2026 EPS is on 0.0100 crore shares"
+  ],
+  [
+   "VISL",
+   "quarterly EPS before the listing on 2026-06-15 put on the listed share count (393.55 crore, the first two listed quarters): the source's Jun 2025\u2013Mar 2026 EPS is on 0.0100 crore shares"
+  ],
+  [
+   "VOGL",
+   "quarterly EPS before the listing on 2026-06-15 put on the listed share count (390.50 crore, the first two listed quarters): the source's Jun 2025\u2013Mar 2026 EPS is on 4.67 crore shares"
+  ]
+ ],
+ "E8": {
+  "basis": {
+   "consolidated": 1053,
+   "standalone": 201
+  },
+  "why": {
+   "13:Sep 2023..Sep 2026": 1070,
+   "13:Mar 2021..Mar 2024": 1,
+   "13:Jun 2019..Sep 2026": 1,
+   "10:Jun 2024..Sep 2026": 34,
+   "8:Dec 2024..Sep 2026": 20,
+   "12:Dec 2023..Sep 2026": 16,
+   "13:Mar 2023..Sep 2026": 1,
+   "11:Mar 2024..Sep 2026": 6,
+   "9:Sep 2024..Sep 2026": 25,
+   "13:Dec 2021..Sep 2026": 1,
+   "13:Jun 2016..Sep 2026": 1,
+   "10:Mar 2024..Sep 2026": 2,
+   "13:Sep 2020..Sep 2026": 1,
+   "13:Dec 2014..Sep 2026": 1,
+   "13:Sep 2018..Sep 2026": 1,
+   "13:Jun 2023..Jun 2026": 4,
+   "13:Mar 2019..Sep 2026": 2,
+   "13:Dec 2022..Sep 2026": 2,
+   "11:Jun 2023..Sep 2026": 1,
+   "7:Mar 2025..Sep 2026": 6,
+   "12:Sep 2023..Sep 2026": 2,
+   "13:Mar 2017..Sep 2026": 1,
+   "5:Jun 2025..Sep 2026": 40,
+   "13:Sep 2021..Sep 2026": 2,
+   "13:Dec 2020..Sep 2026": 2,
+   "13:Sep 2022..Sep 2026": 1,
+   "6:Jun 2025..Sep 2026": 2,
+   "4:Jun 2025..Sep 2026": 3,
+   "13:Jun 2023..Sep 2026": 2,
+   "13:Jun 2020..Sep 2026": 1,
+   "13:Mar 2022..Sep 2026": 1,
+   "6:Jun 2024..Sep 2026": 1
+  }
+ },
+ "E9_scan_as_of": "2026-12-09",
+ "E9_checked": [
+  "APOLLOHOSP",
+  "BSE",
+  "EMMVEE",
+  "GVT&D",
+  "HEROMOTOCO",
+  "HUDCO",
+  "KALYANKJIL",
+  "LLOYDSME",
+  "LUMAXTECH",
+  "NATIONALUM",
+  "NETWEB",
+  "PNGJL",
+  "QPOWER",
+  "RRKABEL",
+  "RUBICON",
+  "SIGNATURE",
+  "SKYGOLD",
+  "SOLARINDS",
+  "TARIL",
+  "TDPOWERSYS",
+  "TVSMOTOR",
+  "VIJAYA",
+  "ADVAIT",
+  "EBGNG",
+  "MACPOWER",
+  "NDRAUTO",
+  "SHRINGARMS",
+  "SPECTRUM",
+  "SSRETAIL",
+  "TINNARUBR",
+  "TVSHLTD"
+ ],
+ "E9": {},
+ "E9_reviewed": {},
+ "reviewed_notes": {
+  "E6 ASTERDM": "Read 2026-12-09: the merger of Quality Care India took effect on 1 July 2026; 35.36 crore new shares were allotted to QCIL's holders on 13 July 2026 (977 for 1,000), taking the count from about 51.8 to 87.2 crore \u2014 the 1.68x jump in profit \u00f7 EPS between Mar and Sep 2026. Shares issued, not a split: EPS per share is right as given, and the dilution is real (the no-dilution rule should and does see it).",
+  "E6 COHANCE": "Read 2026-12-09: Suven Pharmaceuticals merged with Cohance Lifesciences from 1 May 2025 (record date 8 May 2025, 11 Suven shares for 295 Cohance) and took its name; the issue to Cohance's holders is the 1.51x jump between Mar and Jun 2025. Shares issued, not a split: EPS per share is right as given."
+ },
+ "hard_fail": false
+}

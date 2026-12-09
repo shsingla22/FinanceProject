@@ -9,18 +9,16 @@ Depreciation,,231.0,277.0,352.0,410.0
 Profit before tax,,1056.0,1728.0,1370.0,1135.0
 Tax %,,25.0,26.0,24.0,26.0
 Net Profit,,790.0,1285.0,1040.0,841.0
-EPS in Rs,,79.98,130.06,105.34,85.15
+EPS in Rs,,79.98,130.06,105.31,85.16
 Dividend Payout %,,20.0,23.0,28.0,35.0
-Sales Growth %,Sales,,-0.15,15.48,13.52
-Material Cost %,Expenses,71.0,58.0,65.0,68.0
-Manufacturing Cost %,Expenses,4.0,5.0,5.0,0.0
-Employee Cost %,Expenses,2.0,2.0,3.0,2.0
-Other Cost %,Expenses,4.0,5.0,6.0,12.0
-Exceptional items,Other Income,0.0,103.0,90.0,0.0
-Other income normal,Other Income,112.0,72.0,77.0,120.0
+Material Cost %,Expenses,71.0,58.0,64.0,68.0
+Employee Cost %,Expenses,2.0,2.0,3.0,3.0
+Other Expenses %,Expenses,8.0,10.0,11.0,11.0
+Exceptional items,Other Income,0.0,103.0,90.0,70.0
+Other income normal,Other Income,112.0,72.0,77.0,49.0
 Minority share,Net Profit,0.0,0.0,0.0,1.0
-Exceptional items AT,Net Profit,0.0,77.0,67.0,0.0
-Profit excl Excep,Net Profit,790.0,1208.0,973.0,841.0
-Profit for PE,Net Profit,790.0,1208.0,973.0,841.0
-Profit for EPS,Net Profit,790.0,1285.0,1041.0,841.0
-Profit Growth %,Net Profit,,53.0,-19.0,-14.0
+Exceptional items AT,Net Profit,0.0,77.0,67.0,52.0
+Profit excl Excep,Net Profit,790.0,1208.0,973.0,788.0
+Profit for PE,Net Profit,790.0,1208.0,973.0,789.0
+Profit for EPS,Net Profit,790.0,1285.0,1040.0,841.0
+Profit Growth %,Net Profit,,53.0,-19.0,-19.0

@@ -1,0 +1,23 @@
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026
+Sales,,585.0,860.0,1197.0,1358.0,1409.0,1546.0
+Expenses,,426.0,629.0,856.0,971.0,1002.0,1076.0
+Operating Profit,,159.0,231.0,341.0,388.0,407.0,471.0
+OPM %,,27.0,27.0,28.0,29.0,29.0,30.0
+Other Income,,6.0,6.0,6.0,13.0,37.0,31.0
+Interest,,12.0,7.0,12.0,12.0,8.0,10.0
+Depreciation,,36.0,38.0,54.0,65.0,77.0,89.0
+Profit before tax,,117.0,192.0,280.0,324.0,360.0,402.0
+Tax %,,26.0,26.0,25.0,25.0,26.0,25.0
+Net Profit,,86.0,142.0,209.0,243.0,267.0,302.0
+EPS in Rs,,9.66,15.9,23.32,25.79,28.38,31.97
+Dividend Payout %,,0.0,0.0,6.0,16.0,11.0,13.0
+Material Cost %,Expenses,43.01,45.16,46.05,43.92,42.0,40.86
+Employee Cost %,Expenses,8.39,7.99,7.34,8.45,8.88,8.84
+Other Expenses %,Expenses,21.46,20.0,18.11,19.09,20.25,19.86
+Exceptional items,Other Income,0.03,0.0,0.05,0.0,-0.12,3.51
+Other income normal,Other Income,5.83,6.06,5.7,13.35,37.45,27.3
+Exceptional items AT,Net Profit,0.0,0.0,0.0,0.0,-0.0,3.0
+Profit excl Excep,Net Profit,86.0,142.0,209.0,243.0,268.0,299.0
+Profit for PE,Net Profit,86.0,142.0,209.0,243.0,268.0,299.0
+Profit for EPS,Net Profit,86.0,142.0,209.0,243.0,267.0,302.0
+Profit Growth %,Net Profit,,65.0,47.0,16.0,10.0,12.0

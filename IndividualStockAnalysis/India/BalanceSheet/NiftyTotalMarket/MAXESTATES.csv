@@ -1,0 +1,34 @@
+,parent_line_item,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,78.0,0.0,147.0,161.0,163.0,164.0
+Reserves,,531.0,1211.0,1024.0,2117.0,2256.0,2279.0
+Borrowings,,315.0,862.0,962.0,1656.0,2412.0,2685.0
+Other Liabilities,,101.0,144.0,961.0,3295.0,7582.0,8916.0
+Total Liabilities,,1025.0,2216.0,3094.0,7229.0,12414.0,14044.0
+Fixed Assets,,898.0,1427.0,1826.0,2047.0,2523.0,2709.0
+CWIP,,0.0,0.0,0.0,0.0,0.0,0.0
+Investments,,13.0,160.0,93.0,587.0,385.0,363.0
+Other Assets,,114.0,629.0,1175.0,4596.0,9506.0,10972.0
+Total Assets,,1025.0,2216.0,3094.0,7229.0,12414.0,14044.0
+Building,Fixed Assets,0.0,38.45,27.46,9.43,3.81,
+Plant Machinery,Fixed Assets,0.0,0.69,0.65,0.65,0.94,
+Equipments,Fixed Assets,0.1,0.35,0.1,0.06,0.35,
+Computers,Fixed Assets,0.37,1.51,1.88,2.7,4.02,
+Furniture n fittings,Fixed Assets,0.01,0.65,0.06,0.0,0.0,
+Vehicles,Fixed Assets,1.31,3.45,5.33,6.91,10.52,
+Intangible Assets,Fixed Assets,0.0,0.0,0.0,0.0,0.0,2.51
+Other fixed assets,Fixed Assets,924.63,1447.69,1867.77,2120.0,2626.77,
+Gross Block,Fixed Assets,926.42,1492.79,1903.25,2139.75,2646.41,
+Accumulated Depreciation,Fixed Assets,28.49,65.36,77.41,92.94,123.59,
+Long term Borrowings,Borrowings,283.0,751.0,826.0,1470.0,2307.0,2467.0
+Short term Borrowings,Borrowings,32.0,74.0,88.0,145.0,73.0,188.0
+Lease Liabilities,Borrowings,0.0,37.0,48.0,41.0,33.0,30.0
+Other Borrowings,Borrowings,0.0,0.0,-0.0,0.0,0.0,
+Non controlling int,Other Liabilities,34.0,43.0,280.0,382.0,741.0,768.0
+Trade Payables,Other Liabilities,10.0,27.0,37.0,453.0,1018.0,1216.0
+Advance from Customers,Other Liabilities,3.0,0.0,453.0,1428.0,3576.0,
+Other liability items,Other Liabilities,54.0,74.0,191.0,1031.0,2247.0,6933.0
+Inventories,Other Assets,14.0,387.0,533.0,2285.0,6888.0,8010.0
+Trade receivables,Other Assets,2.0,6.0,8.0,14.0,12.0,15.0
+Cash Equivalents,Other Assets,48.0,41.0,260.0,1083.0,615.0,323.0
+Loans n Advances,Other Assets,2.0,1.0,10.0,21.0,21.0,828.0
+Other asset items,Other Assets,49.0,194.0,365.0,1192.0,1970.0,1797.0

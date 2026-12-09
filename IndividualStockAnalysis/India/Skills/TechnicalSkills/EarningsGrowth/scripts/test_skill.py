@@ -166,7 +166,32 @@ def test_annual_eps_must_rise_each_year_and_compound_25_percent():
     assert by(company(annual_eps=[20, 26, 33, 31, 55, 72]))["eps_each_year"].passed is False
     slow = by(company(annual_eps=[20, 22, 24, 27, 30, 33]))
     assert slow["eps_each_year"].passed is True and slow["annual_growth"].passed is False
-    assert by(company(annual_eps=[20, 26, -3, 10, 20, 30]))["annual_growth"].passed is None    # a loss at the start: no rate
+    # a loss at the start, then a profit higher each year: a turnaround — no rate, but it counts (as a quarter's does)
+    turn = by(company(annual_eps=[20, 26, -3, 10, 20, 30]))
+    assert turn["annual_growth"].passed is True and turn["annual_growth"].value is None
+    # a loss at the start, but not higher each year: no rate, and no turnaround to count
+    assert by(company(annual_eps=[20, 26, -3, 10, 8, 30]))["annual_growth"].passed is None
+
+
+def test_annual_years_must_be_consecutive():
+    """A table that skips years (Mar 2017, then Mar 2024 …) must not be read as four years in a row."""
+    c = company()
+    c.a = D.Series(["Mar 2017", "Mar 2024", "Mar 2025", "Mar 2026"], {k: v[-4:] for k, v in c.a.lines.items()})
+    c.eps_a = {y: c.a.get("EPS in Rs", y) for y in c.a.periods}
+    cs = R.checks(c, peers(), AS_OF)
+    each = next(x for x in cs if x.key == "eps_each_year")
+    assert each.passed is None and "3 consecutive" in each.measured and not R.qualifies(cs)
+
+
+def test_negative_equity_fails_return_on_equity_and_an_unjudged_rule_blocks_qualifying():
+    neg = company(equity=[400.0, 480.0, 580.0, 700.0, -50.0, -40.0])
+    b = by(neg)
+    assert b["roe"].passed is False and "equity negative" in b["roe"].measured
+    nobs = company()
+    nobs.bs = D.Series([], {})                                          # no balance sheet: ROE cannot be judged
+    cs = R.checks(nobs, peers(), AS_OF)
+    assert next(x for x in cs if x.key == "roe").passed is None and not any(x.passed is False for x in cs if x.core)
+    assert not R.qualifies(cs)
 
 
 def test_return_on_equity_17_and_25_percent():
@@ -189,6 +214,20 @@ def test_a_company_qualifies_only_with_the_latest_quarter_judged():
         c.q.lines["Net Profit"][QUARTERS.index(q)] = None
     cs = R.checks(c, peers(), AS_OF)
     assert next(x for x in cs if x.key == "eps_latest").passed is None and not R.qualifies(cs)
+
+
+def test_any_core_failure_blocks_qualifying_a_strengthener_does_not():
+    assert R.qualifies(R.checks(company(), peers(), AS_OF))
+    # a core rule fails (sales up 5%): not qualified
+    assert not R.qualifies(R.checks(company(sales_growth=[0.25] * 8 + [0.05]), peers(), AS_OF))
+    # the industry has no other strong company: not qualified
+    assert not R.qualifies(R.checks(company(), peers(0), AS_OF))
+    # the industry is not known: the group cannot be checked, and the company does not qualify on it
+    c = company()
+    assert not R.qualifies(R.checks(c, R.group_check(c, None, "industry", ""), AS_OF))
+    # only a strengthener fails (EPS +30%, under the 40% of the biggest moves): still qualifies
+    cs = R.checks(company(eps_growth=[0.30] * 9, sales_growth=[0.25] * 9), peers(), AS_OF)
+    assert next(x for x in cs if x.key == "eps_big").passed is False and R.qualifies(cs)
 
 
 # ---------------------------------------------------------------- strengtheners
@@ -276,6 +315,20 @@ def test_the_fetcher_reads_the_page_tables_and_the_industry():
     assert F.last_result(F.parse_section(PAGE, "quarters")) == dt.date(2026, 9, 30)
 
 
+def test_the_fetcher_takes_the_industry_from_the_standalone_page_when_the_consolidated_is_a_stub(monkeypatch, tmp_path):
+    F = _fetcher()
+    stub = PAGE.replace('title="Broad Industry"', 'title="x"').replace('title="Industry"', 'title="y"')
+    for name in ("OUT_Q", "OUT_PL", "OUT_BS"):                          # write nothing into the real store
+        monkeypatch.setattr(F, name, tmp_path / name)
+    monkeypatch.setattr(F, "get", lambda url, json_endpoint=False: (404, None))       # no network
+    monkeypatch.setattr(F, "page_for", lambda sym: {"consolidated": stub, "standalone": PAGE})
+    rec = F.one("TEST")
+    assert rec["industry"] == "Defence Electronics" and rec["broad_industry"] == "Aerospace & Defense"
+    monkeypatch.setattr(F, "page_for", lambda sym: {"consolidated": stub})            # no standalone page read …
+    monkeypatch.setattr(F, "get", lambda url, json_endpoint=False: (200, PAGE) if url.endswith("/TEST/") else (404, None))
+    assert F.one("TEST")["industry"] == "Defence Electronics"                         # … so it is read for the industry
+
+
 def test_the_fetcher_prefers_the_view_with_the_newest_results():
     F = _fetcher()
     old = PAGE.replace("Jun 2026", "Dec 2023").replace("Sep 2026", "Mar 2024")
@@ -315,13 +368,47 @@ def test_eval_checks_each_figure_against_the_sources_own_growth_line():
     assert EV.e4_periods(c)[1]
 
 
-def test_eval_finds_a_jump_in_the_share_count():
+def test_eval_finds_a_jump_in_the_share_count(monkeypatch):
     EV = _ev()
-    assert EV.e6_shares(company()) == []
+    assert EV.e6_shares(company()) == ([], [])
     c = company(shares=[SHARES] * 8 + [SHARES * 2] * 5)
     c.q.lines["EPS in Rs"] = [p / s for p, s in zip(c.q.row("Net Profit › Profit for EPS"), [SHARES] * 8 + [SHARES * 2] * 5)]
     c.eps_q = {q: c.q.get("EPS in Rs", q) for q in QUARTERS}
-    assert any("Jun 2025 → Sep 2025" in b for b in EV.e6_shares(c))
+    monkeypatch.setattr(D, "_listed", lambda: {})
+    monkeypatch.setattr(D, "_all_actions", lambda: {})
+    hard, issued = EV.e6_shares(c)                           # no split or bonus: shares issued, EPS as reported
+    assert not hard and any("Jun 2025 → Sep 2025" in b for b in issued)
+    monkeypatch.setattr(D, "_all_actions", lambda: {"TEST": [{"ex_date": "2025-08-01", "kind": "bonus", "factor": "0.5"}]})
+    hard, issued = EV.e6_shares(c)                           # a bonus the restatement missed
+    assert hard and "split/bonus" in hard[0] and not issued
+
+
+def test_eps_from_before_the_listing_is_put_on_the_listed_share_count(monkeypatch):
+    """A demerged business reports its pre-listing quarters on a shell's few shares: EPS 100x the listed one."""
+    shares = [0.1] * 6 + [SHARES] * 7                        # listed in Mar 2025
+    c = company()
+    eps = [p / s for p, s in zip(c.q.row("Net Profit › Profit for EPS"), shares)]
+    c.q.lines["EPS in Rs"] = eps
+    monkeypatch.setattr(D, "_all_actions", lambda: {})
+    monkeypatch.setattr(D, "_listed", lambda: {"TEST": dt.date(2025, 2, 10)})
+    out = D.restate_eps(c, c.q, "quarterly")
+    assert out["Dec 2024"] == pytest.approx(eps[5] / 100) and out["Mar 2025"] == pytest.approx(eps[6])
+    assert c.restated and "listing on 2025-02-10" in c.restated[0]
+    # an IPO's fresh issue (1.4x) is real dilution: left alone
+    c2 = company(shares=[SHARES] * 6 + [SHARES * 1.4] * 7)
+    c2.q.lines["EPS in Rs"] = [p / s for p, s in zip(c2.q.row("Net Profit › Profit for EPS"), [SHARES] * 6 + [SHARES * 1.4] * 7)]
+    before = dict(zip(QUARTERS, c2.q.lines["EPS in Rs"]))
+    assert D.restate_eps(c2, c2.q, "quarterly") == before and not c2.restated
+    # the first two listed quarters disagree (a slip in the source's profit for EPS): the listed count is not
+    # borne out, nothing is restated
+    c4 = company()
+    c4.q.lines["EPS in Rs"] = list(eps)
+    c4.q.lines["EPS in Rs"][6] = eps[6] / 30
+    assert D.restate_eps(c4, c4.q, "quarterly")["Dec 2024"] == pytest.approx(eps[5]) and not c4.restated
+    monkeypatch.setattr(D, "_listed", lambda: {"TEST": dt.date(2001, 1, 1)})          # listed long ago: nothing to do
+    c3 = company()
+    c3.q.lines["EPS in Rs"] = eps
+    assert D.restate_eps(c3, c3.q, "quarterly")["Dec 2024"] == pytest.approx(eps[5])
 
 
 def test_eval_re_works_a_qualifier_from_the_raw_lines():
@@ -347,3 +434,23 @@ def test_eval_adds_four_quarters_to_the_year():
     c.a.lines["Sales"][-1] *= 1.2
     y, bad = EV.e5_four_quarters(c)
     assert y == "Mar 2026" and bad and bad[0].startswith("sales")
+
+
+def test_the_fetcher_finds_a_renamed_company_by_its_bse_code(monkeypatch):
+    F = _fetcher()
+    calls = []
+
+    def fake_get(url, json_endpoint=False):
+        calls.append(url)
+        if "/api/company/search/" in url:
+            assert "q=540133" in url
+            return 200, '[{"id": 1273517, "name": "ICICI Life Insurance Ltd", "url": "/company/ICICILIFE/"}, {"id": null, "name": "Search everywhere"}]'
+        if "/company/ICICILIFE/" in url:
+            return 200, PAGE
+        return 404, None
+    monkeypatch.setattr(F, "get", fake_get)
+    monkeypatch.setitem(F.BSE_CODE, "ICICIPRULI", "540133")
+    pages = F.page_for("ICICIPRULI")
+    assert pages.get("renamed") == "ICICILIFE" and "consolidated" in pages
+    monkeypatch.setitem(F.BSE_CODE, "GONE", "")
+    assert F.page_for("GONE") == {}                       # no BSE code: no search, no page

@@ -1,0 +1,63 @@
+# ECLERX — eClerx Services Ltd.
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS -0.2%, sales +18.3% on the same quarter a year earlier; EPS +14.6% a year over 3 years; return on equity 29.0%.** Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, sales growth, decelerating, annual growth.
+
+![quarterly EPS, sales and annual EPS](../charts/ECLERX.png)
+
+**The company.** Nifty Total Market member (rank 395). Industry: Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO) (Commercial Services & Supplies).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹832 cr | +15.2% | 26% | ₹140 cr | +2.9% | ₹14.72 | +6.2% |
+| Dec 2024 | ₹854 cr | +13.4% | 24% | ₹137 cr | -1.4% | ₹14.38 | +1.8% |
+| Mar 2025 | ₹898 cr | +17.1% | 24% | ₹153 cr | +17.7% | ₹15.97 | +20.0% |
+| Jun 2025 | ₹935 cr | +19.6% | 24% | ₹142 cr | +26.8% | ₹14.87 | +30.7% |
+| Sep 2025 | ₹1,005 cr | +20.8% | 27% | ₹183 cr | +30.7% | ₹19.22 | +30.6% |
+| Dec 2025 | ₹1,070 cr | +25.3% | 26% | ₹192 cr | +40.1% | ₹20.40 | +41.9% |
+| Mar 2026 | ₹1,107 cr | +23.3% | 26% | ₹190 cr | +24.2% | ₹20.13 | +26.0% |
+| Jun 2026 | ₹1,152 cr | +23.2% | 23% | ₹164 cr | +15.5% | ₹17.47 | +17.5% |
+| Sep 2026 | ₹1,189 cr | +18.3% | 24% | ₹181 cr | -1.1% | ₹19.18 | -0.2% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹1,564 cr | ₹283 cr | ₹26.99 | +43.3% | 20.2% |
+| Mar 2022 | ₹2,160 cr | ₹418 cr | ₹41.08 | +52.2% | 27.2% |
+| Mar 2023 | ₹2,648 cr | ₹489 cr | ₹49.83 | +21.3% | 29.8% |
+| Mar 2024 | ₹2,926 cr | ₹512 cr | ₹52.14 | +4.6% | 25.8% |
+| Mar 2025 | ₹3,366 cr | ₹541 cr | ₹56.78 | +8.9% | 23.8% |
+| Mar 2026 | ₹4,117 cr | ₹706 cr | ₹75.09 | +32.2% | 29.0% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹19.18 against ₹19.22 in Sep 2025 — -0.2% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -0.2% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +26.0%; Jun 2026 +17.5%; Sep 2026 -0.2% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹180 cr against ₹183 cr, per share -0.2% (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹284 cr against ₹268 cr — +6.0%; other income ₹24 cr of a profit before tax of ₹237 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 24% against 27% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 24% against 27% a year earlier — deteriorating | ❌ **fail** |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT -1.1% against sales +18.3% (PAT margin 15.2% against 18.2%) | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 9.4 crore against 9.5 crore a year earlier: -1.4%; EPS -0.2% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 -0.2% against an average of +28.5% over the 3 quarters before (+41.9%, +26.0%, +17.5%) | ❌ **fail** |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹1,189 cr against ₹1,005 cr — +18.3% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +41.9% → +26.0% → +17.5% → -0.2%; sales +25.3% → +23.3% → +23.2% → +18.3% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +41.9%; the last two: Jun 2026 +17.5%, Sep 2026 -0.2% — two quarters of major deceleration | ❌ **fail** |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO): 3 other companies strong now — RPSGVENT (turnaround), ONEPOINT (+89.2%), FSL (+29.5%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹49.83 → Mar 2024 ₹52.14 → Mar 2025 ₹56.78 → Mar 2026 ₹75.09 | ✅ pass |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +14.6% a year over 3 years (Mar 2023 ₹49.83 → Mar 2026 ₹75.09) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 29.0% (Mar 2026: profit ₹706 cr on average equity ₹2,434 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 29.0% | ✅ pass |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.059 on average from its trend (trend +14.1% a year) | ✅ pass |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

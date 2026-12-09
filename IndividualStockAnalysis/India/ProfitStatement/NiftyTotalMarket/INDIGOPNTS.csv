@@ -11,13 +11,11 @@ Tax %,,15.0,25.0,25.0,26.0
 Net Profit,,132.0,149.0,142.0,148.0
 EPS in Rs,,27.73,30.94,29.76,30.43
 Dividend Payout %,,13.0,11.0,12.0,16.0
-Sales Growth %,Sales,,21.69,2.65,4.8
 Material Cost %,Expenses,55.0,52.0,54.0,53.0
-Manufacturing Cost %,Expenses,11.0,12.0,11.0,0.0
 Employee Cost %,Expenses,7.0,8.0,8.0,9.0
-Other Cost %,Expenses,10.0,10.0,9.0,19.0
-Exceptional items,Other Income,0.98,0.7,0.36,-6.13
-Other income normal,Other Income,9.09,13.52,18.14,12.96
+Other Expenses %,Expenses,21.0,22.0,20.0,19.0
+Exceptional items,Other Income,0.98,0.7,0.36,-6.1
+Other income normal,Other Income,9.09,13.52,18.14,12.92
 Minority share,Net Profit,0.0,-2.0,-0.0,-3.0
 Exceptional items AT,Net Profit,1.0,1.0,0.0,-5.0
 Profit excl Excep,Net Profit,131.0,148.0,142.0,152.0

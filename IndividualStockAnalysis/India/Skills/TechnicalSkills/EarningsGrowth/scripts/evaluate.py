@@ -1,14 +1,16 @@
 """
 evaluate.py — checks of the financials and of the last scan against things the rules themselves did not decide.
 
-  E1 coverage       every company of the universe has quarterly, annual and balance-sheet tables on file
+  E1 coverage       every company of the universe has quarterly, annual and balance-sheet tables on file (a table the
+                    source does not have yet — a new listing — is listed, not failed)
   E2 freshness      the latest quarter on file is recent (a company that has not reported for 200 days is listed)
   E3 margins        the operating margin the source gives agrees with Operating Profit ÷ Sales
   E4 periods        the profit growth on a year earlier, worked out here from the raw table, agrees with the source's
                     own "YOY Profit Growth %" line (worked from its "Profit for PE", within rounding) — this checks that each figure sits under the right quarter
   E5 four quarters  the four quarters of the last full year add up to that year's sales, profit and EPS
-  E6 share count    the share count implied by profit ÷ EPS (after the skill's restatements) stays steady across the
-                    quarters — a jump means a split or bonus left unrestated, which would fake an EPS fall or rise
+  E6 share count    the share count implied by profit ÷ EPS (after the skill's restatements) does not jump across a split,
+                    a bonus or the listing date — such a jump would fake an EPS fall or rise; other jumps (shares issued in
+                    a merger, a preferential or rights issue, a debt conversion) are listed for information
   E7 restatements   the EPS this skill restated, each against the split or bonus it rests on
   E8 basis          consolidated or standalone, and why
   E9 qualifiers     each company the scan passed, re-worked from the raw files by a separate few lines of code:
@@ -90,7 +92,7 @@ def e4_periods(c: D.Company) -> tuple[int, list[str]]:
         mine = (now / then - 1) * 100
         n += 1
         # the source works from unrounded figures; the files hold them rounded to ₹1 crore (±0.5 on each)
-        rounding = 100 * abs(now / then) * (0.5 / max(abs(now), 1) + 0.5 / then)
+        rounding = 100 * (0.5 + 0.5 * abs(now) / then) / then
         if abs(mine - given) > YOY_TOL + rounding:
             bad.append(f"{p}: {given:g}% given, {mine:.1f}% from {now:g} on {then:g}")
     return n, bad
@@ -125,20 +127,34 @@ def e5_four_quarters(c: D.Company) -> tuple[str | None, list[str]]:
     return None, []
 
 
-def e6_shares(c: D.Company) -> list[str]:
-    """Implied shares (owners' profit ÷ restated EPS) from one reported quarter to the next."""
+def e6_shares(c: D.Company) -> tuple[list[str], list[str]]:
+    """Implied shares (owners' profit ÷ EPS, after the skill's restatements) from one reported quarter to the next.
+    (hard, issued): a jump across a split or bonus, or before the listing, is one the restatement should have taken
+    out (hard); any other jump after listing is shares issued — a merger, a preferential or rights issue, a conversion
+    of debt — and the EPS is right as reported (the price store's own checks leave no split or bonus unrecorded: every
+    overnight move of that size is matched to an action). EPS under ₹0.50 is skipped: its rounding to the paisa moves
+    the share count by more than the jump looked for."""
     pts = []
     for p in c.quarters:
         pr, e = c.profit_for_eps(c.q, p), c.eps_q.get(p)
-        if pr is None or e in (None, 0) or abs(pr) < K.MIN_PROFIT_FOR_SHARES * 4 or (pr > 0) != (e > 0):
+        if pr is None or e in (None, 0) or abs(pr) < K.MIN_PROFIT_FOR_SHARES * 4 or (pr > 0) != (e > 0) or abs(e) < 0.5:
             continue
         pts.append((p, pr / e))
-    bad = []
+    listed = D._listed().get(c.symbol)
+    acts = D._actions(c.symbol)
+    hard, issued = [], []
     for (p0, s0), (p1, s1) in zip(pts, pts[1:]):
         r = s1 / s0
         if r >= SHARE_JUMP or r <= 1 / SHARE_JUMP:
-            bad.append(f"{p0} → {p1}: implied shares {s0:.2f} → {s1:.2f} crore ({r:.2f}x)")
-    return bad
+            a, b = D.period_end(p0), D.period_end(p1)
+            line = f"{p0} → {p1}: implied shares {s0:,.2f} → {s1:,.2f} crore ({r:.2f}x)"
+            if any(a < ex <= b for ex, _ in acts):
+                hard.append(line + " — across a split/bonus, not restated")
+            elif listed and b < listed and r >= K.LISTING_RATIO_MIN:
+                hard.append(line + " — before the listing, not restated")
+            else:
+                issued.append(line)
+    return hard, issued
 
 
 def e9_recheck(c: D.Company) -> list[str]:
@@ -160,16 +176,23 @@ def e9_recheck(c: D.Company) -> list[str]:
         why.append(f"{p} sales growth {sg:.1%}")
     ys = [y for y in c.a.periods if not y.startswith("TTM") and c.eps_a.get(y) is not None]
     last = ys[-(K.ANNUAL_YEARS + 1):]
-    if len(last) < K.ANNUAL_YEARS + 1 or any(c.eps_a[b] <= c.eps_a[a] for a, b in zip(last, last[1:])):
-        why.append("annual EPS not up in each of the last 3 years: " + ", ".join(f"{y} ₹{c.eps_a[y]}" for y in last))
+    gaps = [b for a, b in zip(last, last[1:]) if (D.period_end(b) - D.period_end(a)).days > 460]
+    if len(last) < K.ANNUAL_YEARS + 1 or gaps or any(c.eps_a[b] <= c.eps_a[a] for a, b in zip(last, last[1:])):
+        why.append("annual EPS not up in each of 4 consecutive years: " + ", ".join(f"{y} ₹{c.eps_a[y]}" for y in last))
+    elif c.eps_a[last[0]] > 0 and (c.eps_a[last[-1]] / c.eps_a[last[0]]) ** (1 / K.ANNUAL_YEARS) - 1 < K.ANNUAL_MIN_GROWTH:
+        why.append(f"annual EPS compounded under 25%: {last[0]} ₹{c.eps_a[last[0]]} → {last[-1]} ₹{c.eps_a[last[-1]]}")
     if ys:
         y = ys[-1]
-        eq = [(c.bs.get("Equity Capital", t) or 0) + (c.bs.get("Reserves", t) or 0) for t in (D.year_before(y), y)]
+        eq = [(c.bs.get("Equity Capital", t) or 0) + (c.bs.get("Reserves", t) or 0) if c.bs.get("Reserves", t) is not None
+              else None for t in (D.year_before(y), y)]
         prof = c.profit_for_eps(c.a, y)
-        if eq[1] > 0 and prof is not None:
-            avg = sum(eq) / 2 if eq[0] > 0 else eq[1]
-            if prof / avg < K.ROE_MIN:
-                why.append(f"{y} return on equity {prof / avg:.1%}")
+        have = [e for e in eq if e is not None]
+        if not have or prof is None:
+            why.append(f"{y}: no balance sheet or profit to work return on equity from")
+        elif sum(have) / len(have) <= 0:
+            why.append(f"{y}: equity negative")
+        elif prof / (sum(have) / len(have)) < K.ROE_MIN:
+            why.append(f"{y} return on equity {prof / (sum(have) / len(have)):.1%}")
     return why
 
 
@@ -180,9 +203,10 @@ def evaluate(record: dict | None, as_of: dt.date) -> dict:
     ev: dict = {"as_of": as_of.isoformat(), "companies": len(uni)}
 
     missing = {"quarters": [], "annual": [], "balance_sheet": []}
+    no_table = {"quarters": [], "annual": [], "balance_sheet": []}      # the source has no such table (a new listing)
     stale, basis = [], Counter()
     why_basis = Counter()
-    e3, e4, e5, e6, e7 = {}, {}, {}, {}, []
+    e3, e4, e5, e6, e7, e6_issued = {}, {}, {}, {}, [], {}
     e4_n = 0
     e5_years = Counter()
     loaded = {}
@@ -190,9 +214,10 @@ def evaluate(record: dict | None, as_of: dt.date) -> dict:
         sym = m["symbol"]
         c = D.load(sym, m["company"], m["group"], m["rank"])
         loaded[sym] = c
-        for k, path in (("quarters", D.QR), ("annual", D.PL), ("balance_sheet", D.BS)):
+        mrow = meta.get(sym) or {}
+        for k, path, col in (("quarters", D.QR, "quarters"), ("annual", D.PL, "annual_pl"), ("balance_sheet", D.BS, "balance_sheet")):
             if not (path / f"{D.fname(sym)}.csv").exists():
-                missing[k].append(sym)
+                (no_table if mrow.get("status") == "ok" and mrow.get(col) == "none" else missing)[k].append(sym)
         qs = c.quarters
         if qs and (as_of - D.period_end(qs[-1])).days > K.STALE_QUARTER_DAYS:
             stale.append((sym, qs[-1], (meta.get(sym) or {}).get("status", "")))
@@ -209,8 +234,11 @@ def evaluate(record: dict | None, as_of: dt.date) -> dict:
             e5_years[y] += 1
         if b:
             e5[sym] = (y, b)
-        if (b := e6_shares(c)):
-            e6[sym] = b
+        hard, issued = e6_shares(c)
+        if hard:
+            e6[sym] = hard
+        if issued:
+            e6_issued[sym] = issued
         e7 += [(sym, note) for note in c.restated]
 
     def split(d: dict, key: str) -> tuple[dict, dict]:
@@ -220,6 +248,7 @@ def evaluate(record: dict | None, as_of: dt.date) -> dict:
         return open_, done
 
     ev["E1"] = {k: v for k, v in missing.items()}
+    ev["E1_source_has_none"] = no_table
     ev["E1_hard"] = sorted({s for v in missing.values() for s in v if ("E1", s) not in rev})
     ev["E2"] = stale
     ev["E3"], ev["E3_reviewed"] = split(e3, "E3")
@@ -228,6 +257,7 @@ def evaluate(record: dict | None, as_of: dt.date) -> dict:
     ev["E5_years"] = dict(e5_years)
     ev["E5"] = e5
     ev["E6"], ev["E6_reviewed"] = split(e6, "E6")
+    ev["E6_issued"] = e6_issued
     ev["E7"] = e7
     ev["E8"] = {"basis": dict(basis), "why": dict(why_basis)}
     e9, e9_list = {}, []
@@ -271,10 +301,15 @@ def render(ev: dict) -> str:
          f"| E4 periods | YoY profit growth here = the source's own line (±{YOY_TOL:g} pt) | {ok(not ev['E4'])} — {ev['E4_checked']:,} quarters checked; "
          f"{len(ev['E4'])} open, {len(ev['E4_reviewed'])} reviewed |",
          f"| E5 four quarters | the quarters add to the year (±{SUM_TOL:.0%}) | {len(ev['E5'])} companies differ (info) |",
-         f"| E6 share count | no unexplained jump in profit ÷ EPS | {ok(not ev['E6'])} — {len(ev['E6'])} open, {len(ev['E6_reviewed'])} reviewed |",
+         f"| E6 share count | no jump in profit ÷ EPS across a split, bonus or listing left unrestated | {ok(not ev['E6'])} — {len(ev['E6'])} open, "
+         f"{len(ev['E6_reviewed'])} reviewed; {len(ev['E6_issued'])} companies issued shares (info) |",
          f"| E7 restatements | EPS restated for a split/bonus | {len(ev['E7'])} restatements (info) |",
          f"| E9 qualifiers | the scan's qualifiers re-worked from the raw files | {ok(not ev['E9'])} — {len(ev['E9_checked'])} checked, {len(ev['E9'])} disagree |",
          ""]
+    none_ = {k: v for k, v in ev["E1_source_has_none"].items() if v}
+    if none_:
+        L += ["## E1 — tables the source does not have", "", "New listings whose page has no such table yet (not a gap):", ""]
+        L += [f"- {k}: {', '.join(v)}" for k, v in none_.items()] + [""]
     if ev["E1_hard"]:
         L += ["## E1 — tables missing", ""] + [f"- {k}: {', '.join(v)}" for k, v in ev["E1"].items() if v] + [""]
     L += ["## E2 — no results for over 200 days", "",
@@ -284,10 +319,16 @@ def render(ev: dict) -> str:
     for key, title, note in (
             ("E3", "E3 — margins that do not agree", "The source's OPM % against Operating Profit ÷ Sales."),
             ("E4", "E4 — growth that does not agree with the source's", "A difference here would mean a figure sits under the wrong quarter."),
-            ("E6", "E6 — jumps in the share count", "Profit ÷ EPS jumping without a split or bonus the skill restated for.")):
+            ("E6", "E6 — jumps in the share count not restated", "Profit ÷ EPS jumping across a split, a bonus or the listing date that the skill did not restate for.")):
         L += [f"## {title}", "", note, ""] + (_lines(ev[key]) or ["- none open"]) + [""]
         if ev[f"{key}_reviewed"]:
             L += [f"Reviewed: " + ", ".join(sorted(ev[f"{key}_reviewed"])) + "", ""]
+    L += ["## E6 — shares issued (information)", "",
+          "Jumps in profit ÷ EPS after listing with no split or bonus on the exchange: shares issued in a merger, a "
+          "preferential or rights issue, a conversion of debt, or an IPO's fresh issue. The EPS is per share as reported, "
+          "which is what the document asks for; the dilution rule reads these.", ""]
+    L += _lines(ev["E6_issued"], 60) or ["- none"]
+    L += [""]
     L += ["## E5 — four quarters against the year", "",
           "Years checked: " + ", ".join(f"{y} ({k})" for y, k in sorted(ev["E5_years"].items(), key=lambda x: -x[1])) + ". "
           "A difference usually means the company restated earlier quarters (a merger, a new subsidiary) or the year "

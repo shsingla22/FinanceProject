@@ -1,0 +1,65 @@
+# VRLLOG — VRL LOGISTICS LIMITED
+
+*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +106.7%, sales +20.7% on the same quarter a year earlier; EPS -9.5% a year over 3 years; return on equity 21.3%.** Does not qualify — fails eps each year, annual growth.
+
+**EPS up more than 70%** in the latest quarter, like three of four of the best performers before they took off.
+
+![quarterly EPS, sales and annual EPS](../charts/VRLLOG.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 822). Industry: Logistics Solution Provider (Transport Services).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹799 cr | +12.7% | 17% | ₹36 cr | +80.0% | ₹2.05 | +81.4% |
+| Dec 2024 | ₹825 cr | +11.9% | 20% | ₹59 cr | +321.4% | ₹3.40 | +335.9% |
+| Mar 2025 | ₹809 cr | +5.3% | 23% | ₹74 cr | +236.4% | ₹4.25 | +245.5% |
+| Jun 2025 | ₹744 cr | +2.3% | 20% | ₹50 cr | +284.6% | ₹2.86 | +271.4% |
+| Sep 2025 | ₹797 cr | -0.3% | 19% | ₹50 cr | +38.9% | ₹2.85 | +39.0% |
+| Dec 2025 | ₹827 cr | +0.2% | 21% | ₹65 cr | +10.2% | ₹3.70 | +8.8% |
+| Mar 2026 | ₹853 cr | +5.4% | 21% | ₹72 cr | -2.7% | ₹4.12 | -3.1% |
+| Jun 2026 | ₹879 cr | +18.1% | 21% | ₹81 cr | +62.0% | ₹4.60 | +60.8% |
+| Sep 2026 | ₹962 cr | +20.7% | 23% | ₹103 cr | +106.0% | ₹5.89 | +106.7% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹1,763 cr | ₹45 cr | ₹2.55 | -48.9% | 7.4% |
+| Mar 2022 | ₹2,164 cr | ₹160 cr | ₹9.06 | +255.3% | 25.6% |
+| Mar 2023 | ₹2,649 cr | ₹323 cr | ₹18.29 | +101.9% | 39.7% |
+| Mar 2024 | ₹2,889 cr | ₹89 cr | ₹5.08 | -72.2% | 9.3% |
+| Mar 2025 | ₹3,161 cr | ₹183 cr | ₹10.46 | +105.9% | 18.0% |
+| Mar 2026 | ₹3,221 cr | ₹237 cr | ₹13.54 | +29.4% | 21.3% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹5.89 against ₹2.85 in Sep 2025 — +106.7% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +106.7% — over 70%, like three of four of the best performers | ✅ pass |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -3.1%; Jun 2026 +60.8%; Sep 2026 +106.7% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹103 cr against ₹50 cr, per share +106.7% (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹221 cr against ₹151 cr — +46.4%; other income ₹5 cr of a profit before tax of ₹138 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 23% against 19% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 23% against 19% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +106.0% against sales +20.7% (PAT margin 10.7% against 6.3%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 17.5 crore against 17.5 crore a year earlier: -0.3%; EPS +106.7% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +106.7% against an average of +22.2% over the 3 quarters before (+8.8%, -3.1%, +60.8%) | ✅ pass |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹962 cr against ₹797 cr — +20.7% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +8.8% → -3.1% → +60.8% → +106.7%; sales +0.2% → +5.4% → +18.1% → +20.7% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +271.4%; the last two: Jun 2026 +60.8%, Sep 2026 +106.7% | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Logistics Solution Provider: 4 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), SKYWAYS (+126.0%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹18.29 → Mar 2024 ₹5.08 → Mar 2025 ₹10.46 → Mar 2026 ₹13.54 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded -9.5% a year over 3 years (Mar 2023 ₹18.29 → Mar 2026 ₹13.54) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 21.3% (Mar 2026: profit ₹237 cr on average equity ₹1,114 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 21.3% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.385 on average from its trend (trend -1.8% a year) | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

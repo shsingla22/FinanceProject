@@ -1,0 +1,34 @@
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,5.0,5.0,5.0,5.0,5.0,100.0,122.0
+Reserves,,58.0,78.0,101.0,139.0,210.0,205.0,599.0
+Borrowings,,105.0,104.0,123.0,190.0,188.0,206.0,205.0
+Other Liabilities,,42.0,37.0,49.0,49.0,45.0,78.0,96.0
+Total Liabilities,,210.0,224.0,278.0,382.0,448.0,589.0,1023.0
+Fixed Assets,,85.0,80.0,97.0,162.0,161.0,245.0,264.0
+CWIP,,0.0,0.0,0.0,1.0,13.0,0.0,0.0
+Investments,,0.0,0.0,0.0,0.0,0.0,5.0,5.0
+Other Assets,,125.0,144.0,180.0,220.0,274.0,338.0,754.0
+Total Assets,,210.0,224.0,278.0,382.0,448.0,589.0,1023.0
+Land,Fixed Assets,1.41,1.41,1.41,19.79,19.69,18.69,
+Building,Fixed Assets,17.53,18.69,26.89,35.65,40.38,55.66,
+Plant Machinery,Fixed Assets,106.04,113.62,137.66,199.15,218.65,315.56,
+Equipments,Fixed Assets,1.61,2.27,1.83,2.02,2.49,3.34,
+Computers,Fixed Assets,1.39,1.51,0.47,0.67,1.04,1.59,
+Furniture n fittings,Fixed Assets,0.91,0.96,1.06,1.07,1.14,1.3,
+Vehicles,Fixed Assets,3.89,4.08,4.33,6.95,7.27,7.9,
+Intangible Assets,Fixed Assets,0.0,0.0,0.0,0.0,0.0,0.0,0.48
+Other fixed assets,Fixed Assets,1.73,3.24,3.41,1.86,2.34,2.63,
+Gross Block,Fixed Assets,134.51,145.78,177.06,267.16,293.0,406.67,
+Accumulated Depreciation,Fixed Assets,49.45,65.81,79.83,105.59,132.18,161.17,
+Long term Borrowings,Borrowings,70.0,51.0,55.0,56.0,50.0,39.0,30.0
+Short term Borrowings,Borrowings,26.0,41.0,58.0,117.0,122.0,153.0,161.0
+Lease Liabilities,Borrowings,0.0,0.0,0.0,17.0,16.0,13.0,14.0
+Other Borrowings,Borrowings,8.0,12.0,10.0,0.0,-0.0,0.0,
+Trade Payables,Other Liabilities,26.0,22.0,31.0,41.0,34.0,41.0,55.0
+Advance from Customers,Other Liabilities,1.0,1.0,2.0,1.0,1.0,2.0,
+Other liability items,Other Liabilities,15.0,14.0,16.0,7.0,10.0,36.0,41.0
+Inventories,Other Assets,36.0,46.0,52.0,84.0,91.0,118.0,145.0
+Trade receivables,Other Assets,65.0,76.0,90.0,119.0,121.0,134.0,171.0
+Cash Equivalents,Other Assets,3.0,3.0,5.0,3.0,10.0,4.0,331.0
+Loans n Advances,Other Assets,7.0,6.0,20.0,2.0,11.0,8.0,7.0
+Other asset items,Other Assets,13.0,13.0,13.0,11.0,40.0,74.0,100.0

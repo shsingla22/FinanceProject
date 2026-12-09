@@ -1,1255 +1,1255 @@
 nse_symbol,status,read_at
-360ONE,not_read,
-3MINDIA,not_read,
-AADHARHFC,not_read,
-AARTIDRUGS,not_read,
-AARTIIND,not_read,
-AARTIPHARM,not_read,
-AAVAS,not_read,
-ABB,not_read,
-ABBOTINDIA,not_read,
-ABCAPITAL,not_read,
-ABDL,not_read,
-ABFRL,not_read,
-ABLBL,not_read,
-ABREL,not_read,
-ABSLAMC,not_read,
-ACC,not_read,
-ACE,not_read,
-ACI,not_read,
-ACMESOLAR,not_read,
-ACUTAAS,not_read,
-ADANIENSOL,not_read,
-ADANIENT,not_read,
-ADANIGREEN,not_read,
-ADANIPORTS,not_read,
-ADANIPOWER,not_read,
-ADVENZYMES,not_read,
-AEGISLOG,not_read,
-AEGISVOPAK,not_read,
-AEQUS,not_read,
-AETHER,not_read,
-AFCONS,not_read,
-AFFLE,not_read,
-AGARWALEYE,not_read,
-AHLUCONT,not_read,
-AIAENG,not_read,
-AIIL,not_read,
-AJANTPHARM,not_read,
-AKUMS,not_read,
-ALIVUS,not_read,
-ALKEM,not_read,
-ALKYLAMINE,not_read,
-ALOKINDS,not_read,
-AMBER,not_read,
-AMBUJACEM,not_read,
-ANANDRATHI,not_read,
-ANANTRAJ,not_read,
-ANGELONE,not_read,
-ANTHEM,not_read,
-ANUP,not_read,
-ANURAS,not_read,
-APARINDS,not_read,
-APLAPOLLO,not_read,
-APLLTD,not_read,
-APOLLO,not_read,
-APOLLOHOSP,not_read,
-APOLLOTYRE,not_read,
-APTUS,not_read,
-ARE&M,not_read,
-ARVIND,not_read,
-ARVINDFASN,not_read,
-ASAHIINDIA,not_read,
-ASHAPURMIN,not_read,
-ASHOKA,not_read,
-ASHOKLEY,not_read,
-ASIANPAINT,not_read,
-ASKAUTOLTD,not_read,
-ASTERDM,not_read,
-ASTRAL,not_read,
-ASTRAMICRO,not_read,
-ATGL,not_read,
-ATHERENERG,not_read,
-ATLANTAELE,not_read,
-ATUL,not_read,
-AUBANK,not_read,
-AURIONPRO,not_read,
-AUROPHARMA,not_read,
-AVALON,not_read,
-AVANTIFEED,not_read,
-AVL,not_read,
-AWFIS,not_read,
-AWL,not_read,
-AXISBANK,not_read,
-AXISCADES,not_read,
-AZAD,not_read,
-BAJAJ-AUTO,not_read,
-BAJAJELEC,not_read,
-BAJAJFINSV,not_read,
-BAJAJHFL,not_read,
-BAJAJHLDNG,not_read,
-BAJFINANCE,not_read,
-BALAMINES,not_read,
-BALKRISIND,not_read,
-BALRAMCHIN,not_read,
-BALUFORGE,not_read,
-BANCOINDIA,not_read,
-BANDHANBNK,not_read,
-BANKBARODA,not_read,
-BANKINDIA,not_read,
-BATAINDIA,not_read,
-BAYERCROP,not_read,
-BBOX,not_read,
-BBTC,not_read,
-BDL,not_read,
-BECTORFOOD,not_read,
-BEL,not_read,
-BELRISE,not_read,
-BEML,not_read,
-BERGEPAINT,not_read,
-BHARATFORG,not_read,
-BHARTIARTL,not_read,
-BHARTIHEXA,not_read,
-BHEL,not_read,
-BIKAJI,not_read,
-BIOCON,not_read,
-BIRLACORPN,not_read,
-BLACKBUCK,not_read,
-BLS,not_read,
-BLUEDART,not_read,
-BLUEJET,not_read,
-BLUESTARCO,not_read,
-BLUESTONE,not_read,
-BORORENEW,not_read,
-BOSCHLTD,not_read,
-BPCL,not_read,
-BRIGADE,not_read,
-BRITANNIA,not_read,
-BSE,not_read,
-BSOFT,not_read,
-CAMPUS,not_read,
-CAMS,not_read,
-CANBK,not_read,
-CANFINHOME,not_read,
-CANHLIFE,not_read,
-CAPILLARY,not_read,
-CAPLIPOINT,not_read,
-CARBORUNIV,not_read,
-CARTRADE,not_read,
-CASTROLIND,not_read,
-CCAVENUE,not_read,
-CCL,not_read,
-CDSL,not_read,
-CEATLTD,not_read,
-CELLO,not_read,
-CEMPRO,not_read,
-CENTRALBK,not_read,
-CENTURYPLY,not_read,
-CERA,not_read,
-CESC,not_read,
-CGCL,not_read,
-CGPOWER,not_read,
-CHALET,not_read,
-CHAMBLFERT,not_read,
-CHENNPETRO,not_read,
-CHOICEIN,not_read,
-CHOLAFIN,not_read,
-CHOLAHLDNG,not_read,
-CIEINDIA,not_read,
-CIPLA,not_read,
-CLEAN,not_read,
-CMSINFO,not_read,
-COALINDIA,not_read,
-COCHINSHIP,not_read,
-COFORGE,not_read,
-COHANCE,not_read,
-COLPAL,not_read,
-CONCOR,not_read,
-CONCORDBIO,not_read,
-COROMANDEL,not_read,
-CORONA,not_read,
-CPPLUS,not_read,
-CRAFTSMAN,not_read,
-CRAMC,not_read,
-CREDITACC,not_read,
-CRISIL,not_read,
-CRIZAC,not_read,
-CROMPTON,not_read,
-CSBBANK,not_read,
-CUB,not_read,
-CUMMINSIND,not_read,
-CUPID,not_read,
-CYIENT,not_read,
-DABUR,not_read,
-DALBHARAT,not_read,
-DATAMATICS,not_read,
-DATAPATTNS,not_read,
-DBL,not_read,
-DBREALTY,not_read,
-DCBBANK,not_read,
-DCMSHRIRAM,not_read,
-DEEPAKFERT,not_read,
-DEEPAKNTR,not_read,
-DELHIVERY,not_read,
-DEVYANI,not_read,
-DIACABS,not_read,
-DIVISLAB,not_read,
-DIXON,not_read,
-DLF,not_read,
-DMART,not_read,
-DOMS,not_read,
-DRREDDY,not_read,
-DYNAMATECH,not_read,
-ECLERX,not_read,
-EDELWEISS,not_read,
-EICHERMOT,not_read,
-EIDPARRY,not_read,
-EIEL,not_read,
-EIHOTEL,not_read,
-ELECON,not_read,
-ELECTCAST,not_read,
-ELGIEQUIP,not_read,
-ELLEN,not_read,
-EMAMILTD,not_read,
-EMBDL,not_read,
-EMCURE,not_read,
-EMIL,not_read,
-EMMVEE,not_read,
-ENDURANCE,not_read,
-ENGINERSIN,not_read,
-ENRIN,not_read,
-ENTERO,not_read,
-EPL,not_read,
-EQUITASBNK,not_read,
-ERIS,not_read,
-ESCORTS,not_read,
-ETERNAL,not_read,
-ETHOSLTD,not_read,
-EUREKAFORB,not_read,
-EXIDEIND,not_read,
-FACT,not_read,
-FEDERALBNK,not_read,
-FEDFINA,not_read,
-FIEMIND,not_read,
-FINCABLES,not_read,
-FINPIPE,not_read,
-FIRSTCRY,not_read,
-FIVESTAR,not_read,
-FLUOROCHEM,not_read,
-FORCEMOT,not_read,
-FORTIS,not_read,
-FSL,not_read,
-GABRIEL,not_read,
-GAEL,not_read,
-GAIL,not_read,
-GALLANTT,not_read,
-GESHIP,not_read,
-GHCL,not_read,
-GICRE,not_read,
-GILLETTE,not_read,
-GLAND,not_read,
-GLAXO,not_read,
-GLENMARK,not_read,
-GMDCLTD,not_read,
-GMMPFAUDLR,not_read,
-GMRAIRPORT,not_read,
-GMRP&UI,not_read,
-GNFC,not_read,
-GODFRYPHLP,not_read,
-GODIGIT,not_read,
-GODREJAGRO,not_read,
-GODREJCP,not_read,
-GODREJIND,not_read,
-GODREJPROP,not_read,
-GOKEX,not_read,
-GOKULAGRO,not_read,
-GPIL,not_read,
-GPPL,not_read,
-GRANULES,not_read,
-GRAPHITE,not_read,
-GRASIM,not_read,
-GRAVITA,not_read,
-GREAVESCOT,not_read,
-GRINDWELL,not_read,
-GROWW,not_read,
-GRSE,not_read,
-GRWRHITECH,not_read,
-GSFC,not_read,
-GVT&D,not_read,
-HAL,not_read,
-HAPPSTMNDS,not_read,
-HAVELLS,not_read,
-HBLENGINE,not_read,
-HCC,not_read,
-HCG,not_read,
-HCLTECH,not_read,
-HDBFS,not_read,
-HDFCAMC,not_read,
-HDFCBANK,not_read,
-HDFCLIFE,not_read,
-HEGAM,not_read,
-HEMIPROP,not_read,
-HERITGFOOD,not_read,
-HEROMOTOCO,not_read,
-HEXT,not_read,
-HFCL,not_read,
-HGINFRA,not_read,
-HINDALCO,not_read,
-HINDCOPPER,not_read,
-HINDPETRO,not_read,
-HINDUNILVR,not_read,
-HINDZINC,not_read,
-HOMEFIRST,not_read,
-HONASA,not_read,
-HONAUT,not_read,
-HSCL,not_read,
-HUDCO,not_read,
-HYUNDAI,not_read,
-ICICIAMC,not_read,
-ICICIBANK,not_read,
-ICICIGI,not_read,
-ICICIPRULI,not_read,
-ICIL,not_read,
-IDBI,not_read,
-IDEA,not_read,
-IDFCFIRSTB,not_read,
-IEX,not_read,
-IFBIND,not_read,
-IFCI,not_read,
-IGIL,not_read,
-IGL,not_read,
-IIFL,not_read,
-IIFLCAPS,not_read,
-IKS,not_read,
-IMFA,not_read,
-INDGN,not_read,
-INDHOTEL,not_read,
-INDIACEM,not_read,
-INDIAGLYCO,not_read,
-INDIAMART,not_read,
-INDIANB,not_read,
-INDIASHLTR,not_read,
-INDIGO,not_read,
-INDIGOPNTS,not_read,
-INDUSINDBK,not_read,
-INDUSTOWER,not_read,
-INFY,not_read,
-INOXGREEN,not_read,
-INOXINDIA,not_read,
-INOXWIND,not_read,
-INTELLECT,not_read,
-IOB,not_read,
-IOC,not_read,
-IONEXCHANG,not_read,
-IPCALAB,not_read,
-IRB,not_read,
-IRCON,not_read,
-IRCTC,not_read,
-IREDA,not_read,
-IRFC,not_read,
-ITC,not_read,
-ITCHOTELS,not_read,
-ITI,not_read,
-IXIGO,not_read,
-J&KBANK,not_read,
-JAIBALAJI,not_read,
-JAINREC,not_read,
-JAMNAAUTO,not_read,
-JAYNECOIND,not_read,
-JBMA,not_read,
-JINDALSAW,not_read,
-JINDALSTEL,not_read,
-JIOFIN,not_read,
-JKCEMENT,not_read,
-JKLAKSHMI,not_read,
-JKPAPER,not_read,
-JKTYRE,not_read,
-JLHL,not_read,
-JMFINANCIL,not_read,
-JPPOWER,not_read,
-JSFB,not_read,
-JSL,not_read,
-JSLL,not_read,
-JSWCEMENT,not_read,
-JSWDULUX,not_read,
-JSWENERGY,not_read,
-JSWINFRA,not_read,
-JSWSTEEL,not_read,
-JUBLFOOD,not_read,
-JUBLINGREA,not_read,
-JUBLPHARMA,not_read,
-JUSTDIAL,not_read,
-JWL,not_read,
-JYOTHYLAB,not_read,
-JYOTICNC,not_read,
-KAJARIACER,not_read,
-KALYANKJIL,not_read,
-KANSAINER,not_read,
-KARURVYSYA,not_read,
-KAYNES,not_read,
-KEC,not_read,
-KEI,not_read,
-KFINTECH,not_read,
-KIMS,not_read,
-KIRLOSBROS,not_read,
-KIRLOSENG,not_read,
-KIRLPNU,not_read,
-KITEX,not_read,
-KNRCON,not_read,
-KOTAKBANK,not_read,
-KPIGREEN,not_read,
-KPIL,not_read,
-KPITTECH,not_read,
-KPRMILL,not_read,
-KRBL,not_read,
-KRN,not_read,
-KSB,not_read,
-KSCL,not_read,
-KTKBANK,not_read,
-LALPATHLAB,not_read,
-LATENTVIEW,not_read,
-LAURUSLABS,not_read,
-LEMONTREE,not_read,
-LENSKART,not_read,
-LGEINDIA,not_read,
-LICHSGFIN,not_read,
-LICI,not_read,
-LINDEINDIA,not_read,
-LLOYDSENGG,not_read,
-LLOYDSENT,not_read,
-LLOYDSME,not_read,
-LODHA,not_read,
-LOTUSDEV,not_read,
-LT,not_read,
-LTF,not_read,
-LTFOODS,not_read,
-LTM,not_read,
-LTTS,not_read,
-LUMAXTECH,not_read,
-LUPIN,not_read,
-LXCHEM,not_read,
-M&M,not_read,
-M&MFIN,not_read,
-MAHABANK,not_read,
-MAHSCOOTER,not_read,
-MAHSEAMLES,not_read,
-MANAPPURAM,not_read,
-MANKIND,not_read,
-MANORAMA,not_read,
-MANYAVAR,not_read,
-MAPMYINDIA,not_read,
-MARICO,not_read,
-MARKSANS,not_read,
-MARUTI,not_read,
-MASTEK,not_read,
-MAXHEALTH,not_read,
-MAZDOCK,not_read,
-MCX,not_read,
-MEDANTA,not_read,
-MEDPLUS,not_read,
-MEESHO,not_read,
-METROPOLIS,not_read,
-MFSL,not_read,
-MGL,not_read,
-MIDHANI,not_read,
-MINDACORP,not_read,
-MMTC,not_read,
-MOIL,not_read,
-MOTHERSON,not_read,
-MOTILALOFS,not_read,
-MPHASIS,not_read,
-MRF,not_read,
-MRPL,not_read,
-MSTCLTD,not_read,
-MSUMI,not_read,
-MTARTECH,not_read,
-MUTHOOTFIN,not_read,
-NAM-INDIA,not_read,
-NATCOPHARM,not_read,
-NATIONALUM,not_read,
-NAUKRI,not_read,
-NAVA,not_read,
-NAVINFLUOR,not_read,
-NAZARA,not_read,
-NBCC,not_read,
-NCC,not_read,
-NEOGEN,not_read,
-NESCO,not_read,
-NESTLEIND,not_read,
-NETWEB,not_read,
-NETWORK18,not_read,
-NEULANDLAB,not_read,
-NEWGEN,not_read,
-NFL,not_read,
-NH,not_read,
-NHPC,not_read,
-NIACL,not_read,
-NIVABUPA,not_read,
-NLCINDIA,not_read,
-NMDC,not_read,
-NSLNISP,not_read,
-NTPC,not_read,
-NTPCGREEN,not_read,
-NUVAMA,not_read,
-NUVOCO,not_read,
-NYKAA,not_read,
-OBEROIRLTY,not_read,
-OFSS,not_read,
-OIL,not_read,
-OLAELEC,not_read,
-OLECTRA,not_read,
-ONESOURCE,not_read,
-ONGC,not_read,
-OPTIEMUS,not_read,
-ORIENTCEM,not_read,
-ORKLAINDIA,not_read,
-OSWALPUMPS,not_read,
-PAGEIND,not_read,
-PARADEEP,not_read,
-PARAS,not_read,
-PARKHOSPS,not_read,
-PATANJALI,not_read,
-PAYTM,not_read,
-PCBL,not_read,
-PCJEWELLER,not_read,
-PERSISTENT,not_read,
-PETRONET,not_read,
-PFC,not_read,
-PFIZER,not_read,
-PFOCUS,not_read,
-PGEL,not_read,
-PGIL,not_read,
-PHOENIXLTD,not_read,
-PICCADIL,not_read,
-PIDILITIND,not_read,
-PIIND,not_read,
-PINELABS,not_read,
-PIRAMALFIN,not_read,
-PNB,not_read,
-PNBHOUSING,not_read,
-PNCINFRA,not_read,
-PNGJL,not_read,
-POLICYBZR,not_read,
-POLYCAB,not_read,
-POLYMED,not_read,
-POONAWALLA,not_read,
-POWERGRID,not_read,
-POWERINDIA,not_read,
-POWERMECH,not_read,
-PPLPHARMA,not_read,
-PRAJIND,not_read,
-PREMIERENE,not_read,
-PRESTIGE,not_read,
-PRICOLLTD,not_read,
-PRIVISCL,not_read,
-PRSMJOHNSN,not_read,
-PRUDENT,not_read,
-PTC,not_read,
-PTCIL,not_read,
-PURVA,not_read,
-PVRINOX,not_read,
-PWL,not_read,
-QPOWER,not_read,
-QUESS,not_read,
-RADICO,not_read,
-RAILTEL,not_read,
-RAIN,not_read,
-RAINBOW,not_read,
-RALLIS,not_read,
-RAMCOCEM,not_read,
-RATEGAIN,not_read,
-RATNAMANI,not_read,
-RAYMONDLSL,not_read,
-RBA,not_read,
-RBLBANK,not_read,
-RCF,not_read,
-RECLTD,not_read,
-REDINGTON,not_read,
-REDTAPE,not_read,
-REFEX,not_read,
-RELAXO,not_read,
+360ONE,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:25:08
+3MINDIA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:11
+AADHARHFC,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:25:08
+AARTIDRUGS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:25:21
+AARTIIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:25:22
+AARTIPHARM,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:25:22
+AAVAS,ok:consolidated:7:Mar 2018..Mar 2024,2026-12-09T06:25:34
+ABB,ok:consolidated:4:Dec 2011..Dec 2025,2026-12-09T06:25:36
+ABBOTINDIA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:45:48
+ABCAPITAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:25:47
+ABDL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:25:49
+ABFRL,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:25:51
+ABLBL,ok:consolidated:2:Mar 2025..Mar 2026,2026-12-09T06:26:01
+ABREL,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:26:03
+ABSLAMC,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:26:04
+ACC,ok:consolidated:11:Dec 2014..Mar 2026,2026-12-09T06:26:14
+ACE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:16
+ACI,ok:consolidated:6:Mar 2020..Mar 2026,2026-12-09T06:26:18
+ACMESOLAR,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:26:28
+ACUTAAS,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:26:30
+ADANIENSOL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:31
+ADANIENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:41
+ADANIGREEN,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:26:43
+ADANIPORTS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:45
+ADANIPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:55
+ADVENZYMES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:56
+AEGISLOG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:26:58
+AEGISVOPAK,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T06:27:08
+AEQUS,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:27:10
+AETHER,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T06:27:12
+AFCONS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:27:22
+AFFLE,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:27:23
+AGARWALEYE,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:27:25
+AHLUCONT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:27:35
+AIAENG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:27:37
+AIIL,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:27:39
+AJANTPHARM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:27:49
+AKUMS,ok:consolidated:9:Mar 2015..Mar 2026,2026-12-09T06:27:50
+ALIVUS,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T06:27:53
+ALKEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:02
+ALKYLAMINE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:11
+ALOKINDS,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:28:06
+AMBER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:16
+AMBUJACEM,ok:consolidated:11:Dec 2014..Mar 2026,2026-12-09T06:28:17
+ANANDRATHI,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:28:20
+ANANTRAJ,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:29
+ANGELONE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:31
+ANTHEM,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:28:33
+ANUP,ok:consolidated:6:Mar 2020..Mar 2026,2026-12-09T06:28:43
+ANURAS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:28:44
+APARINDS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:46
+APLAPOLLO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:56
+APLLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:28:58
+APOLLO,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:29:00
+APOLLOHOSP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:10
+APOLLOTYRE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:11
+APTUS,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:29:14
+ARE&M,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:29:23
+ARVIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:25
+ARVINDFASN,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:29:26
+ASAHIINDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:37
+ASHAPURMIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:38
+ASHOKA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:39
+ASHOKLEY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:50
+ASIANPAINT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:29:52
+ASKAUTOLTD,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:29:53
+ASTERDM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:04
+ASTRAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:05
+ASTRAMICRO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:06
+ATGL,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:30:17
+ATHERENERG,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T06:30:21
+ATLANTAELE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:30:20
+ATUL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:31
+AUBANK,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:30:35
+AURIONPRO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:34
+AUROPHARMA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:45
+AVALON,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:30:48
+AVANTIFEED,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:30:48
+AVL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:46:04
+AWFIS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:31:01
+AWL,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:31:01
+AXISBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:13
+AXISCADES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:14
+AZAD,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:31:15
+BAJAJ-AUTO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:26
+BAJAJELEC,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:31:28
+BAJAJFINSV,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:29
+BAJAJHFL,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:46:19
+BAJAJHLDNG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:41
+BAJFINANCE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:42
+BALAMINES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:53
+BALKRISIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:54
+BALRAMCHIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:31:55
+BALUFORGE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:32:07
+BANCOINDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:32:08
+BANDHANBNK,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:46:33
+BANKBARODA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:32:20
+BANKINDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:32:21
+BATAINDIA,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:32:23
+BAYERCROP,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:32:35
+BBOX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:32:34
+BBTC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:32:36
+BDL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:46:35
+BECTORFOOD,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:32:48
+BEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:32:50
+BELRISE,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T06:33:01
+BEML,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:03
+BERGEPAINT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:03
+BHARATFORG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:15
+BHARTIARTL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:17
+BHARTIHEXA,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:46:49
+BHEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:28
+BIKAJI,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:33:30
+BIOCON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:32
+BIRLACORPN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:42
+BLACKBUCK,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:33:44
+BLS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:46
+BLUEDART,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:33:55
+BLUEJET,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T06:33:59
+BLUESTARCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:00
+BLUESTONE,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T06:34:11
+BORORENEW,ok:consolidated:10:Mar 2014..Mar 2026,2026-12-09T06:34:13
+BOSCHLTD,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:34:13
+BPCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:25
+BRIGADE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:26
+BRITANNIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:27
+BSE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:38
+BSOFT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:40
+CAMPUS,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T06:34:42
+CAMS,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:34:52
+CANBK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:34:54
+CANFINHOME,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:05
+CANHLIFE,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:47:06
+CAPILLARY,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:35:06
+CAPLIPOINT,ok:consolidated:11:Jun 2015..Mar 2026,2026-12-09T06:35:10
+CARBORUNIV,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:35:19
+CARTRADE,ok:consolidated:10:Mar 2016..Mar 2026,2026-12-09T06:35:21
+CASTROLIND,ok:standalone:12:Dec 2014..Dec 2025,2026-12-09T08:47:19
+CCAVENUE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:35:33
+CCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:35:34
+CDSL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:35:39
+CEATLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:35:46
+CELLO,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:35:48
+CEMPRO,ok:consolidated:11:Dec 2014..Mar 2026,2026-12-09T06:35:53
+CENTRALBK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:00
+CENTURYPLY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:01
+CERA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:11
+CESC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:12
+CGCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:15
+CGPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:20
+CHALET,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:26
+CHAMBLFERT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:27
+CHENNPETRO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:33
+CHOICEIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:39
+CHOLAFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:41
+CHOLAHLDNG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:46
+CIEINDIA,ok:consolidated:11:Mar 2015..Dec 2025,2026-12-09T06:36:53
+CIPLA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:36:53
+CLEAN,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:36:59
+CMSINFO,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:37:06
+COALINDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:37:07
+COCHINSHIP,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:37:12
+COFORGE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:37:20
+COHANCE,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:37:20
+COLPAL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:37:28
+CONCOR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:37:33
+CONCORDBIO,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:37:34
+COROMANDEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:37:42
+CORONA,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:37:46
+CPPLUS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:37:47
+CRAFTSMAN,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:37:55
+CRAMC,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:47:21
+CREDITACC,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:38:00
+CRISIL,ok:consolidated:12:Dec 2014..Dec 2025,2026-12-09T06:38:09
+CRIZAC,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:38:13
+CROMPTON,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:38:15
+CSBBANK,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:34
+CUB,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:35
+CUMMINSIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:38:29
+CUPID,ok:consolidated:4:Mar 2021..Mar 2026,2026-12-09T06:38:37
+CYIENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:38:41
+DABUR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:38:42
+DALBHARAT,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:38:50
+DATAMATICS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:38:54
+DATAPATTNS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:37
+DBL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:04
+DBREALTY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:08
+DCBBANK,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:49
+DCMSHRIRAM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:17
+DEEPAKFERT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:21
+DEEPAKNTR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:26
+DELHIVERY,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:39:31
+DEVYANI,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:39:35
+DIACABS,ok:consolidated:12:Mar 2009..Mar 2026,2026-12-09T06:39:39
+DIVISLAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:44
+DIXON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:48
+DLF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:53
+DMART,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:39:58
+DOMS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:40:02
+DRREDDY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:07
+DYNAMATECH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:11
+ECLERX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:16
+EDELWEISS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:20
+EICHERMOT,ok:consolidated:11:Dec 2014..Mar 2026,2026-12-09T06:40:25
+EIDPARRY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:29
+EIEL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:40:34
+EIHOTEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:38
+ELECON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:43
+ELECTCAST,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:47
+ELGIEQUIP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:40:52
+ELLEN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:48:08
+EMAMILTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:01
+EMBDL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:05
+EMCURE,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:41:12
+EMIL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:41:14
+EMMVEE,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:41:19
+ENDURANCE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:25
+ENGINERSIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:28
+ENRIN,ok:standalone:2:Sep 2025..Sep 2026,2026-12-09T08:48:18
+ENTERO,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:41:39
+EPL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:42
+EQUITASBNK,ok:standalone:12:Mar 2012..Mar 2026,2026-12-09T08:48:20
+ERIS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:52
+ESCORTS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:41:55
+ETERNAL,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:42:02
+ETHOSLTD,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:42:06
+EUREKAFORB,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:42:09
+EXIDEIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:42:15
+FACT,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:26
+FEDERALBNK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:42:22
+FEDFINA,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:48:34
+FIEMIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:42:34
+FINCABLES,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:42:34
+FINPIPE,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:42:43
+FIRSTCRY,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:42:47
+FIVESTAR,ok:standalone:10:Mar 2017..Mar 2026,2026-12-09T06:42:50
+FLUOROCHEM,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:42:57
+FORCEMOT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:01
+FORTIS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:02
+FSL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:11
+GABRIEL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:43:18
+GAEL,ok:consolidated:12:Mar 2012..Mar 2026,2026-12-09T06:43:16
+GAIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:24
+GALLANTT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:30
+GESHIP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:31
+GHCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:02:27
+GICRE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:43:44
+GILLETTE,ok:standalone:12:Jun 2015..Mar 2026,2026-12-09T08:48:38
+GLAND,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:43:52
+GLAXO,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:43:58
+GLENMARK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:01
+GMDCLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:06
+GMMPFAUDLR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:12
+GMRAIRPORT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:14
+GMRP&UI,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:44:19
+GNFC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:25
+GODFRYPHLP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:28
+GODIGIT,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:48:49
+GODREJAGRO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:39
+GODREJCP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:41
+GODREJIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:48
+GODREJPROP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:53
+GOKEX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:44:55
+GOKULAGRO,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:45:02
+GPIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:06
+GPPL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:45:09
+GRANULES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:16
+GRAPHITE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:20
+GRASIM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:22
+GRAVITA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:29
+GREAVESCOT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:33
+GRINDWELL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:36
+GROWW,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T06:45:43
+GRSE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:48:54
+GRWRHITECH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:49
+GSFC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:45:56
+GVT&D,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:46:05
+HAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:03
+HAPPSTMNDS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:46:10
+HAVELLS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:17
+HBLENGINE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:18
+HCC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:24
+HCG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:30
+HCLTECH,ok:consolidated:11:Jun 2015..Mar 2026,2026-12-09T06:46:32
+HDBFS,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T06:46:39
+HDFCAMC,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:46:44
+HDFCBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:45
+HDFCLIFE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:52
+HEGAM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:46:57
+HEMIPROP,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:49:04
+HERITGFOOD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:05
+HEROMOTOCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:11
+HEXT,ok:consolidated:12:Dec 2014..Dec 2025,2026-12-09T06:47:13
+HFCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:19
+HGINFRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:25
+HINDALCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:27
+HINDCOPPER,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:47:32
+HINDPETRO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:38
+HINDUNILVR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:47:40
+HINDZINC,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:47:46
+HOMEFIRST,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:09
+HONASA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:47:54
+HONAUT,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:49:19
+HSCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:48:07
+HUDCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:48:07
+HYUNDAI,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:48:15
+ICICIAMC,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T06:48:22
+ICICIBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:48:20
+ICICIGI,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:24
+ICICIPRULI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:05:09
+ICIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:48:35
+IDBI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:48:36
+IDEA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:48:44
+IDFCFIRSTB,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:48:48
+IEX,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:48:48
+IFBIND,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:48:58
+IFCI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:01
+IGIL,ok:standalone:6:Mar 2019..Dec 2024,2026-12-09T06:49:04
+IGL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:12
+IIFL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:13
+IIFLCAPS,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:49:17
+IKS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:49:25
+IMFA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:26
+INDGN,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:49:31
+INDHOTEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:39
+INDIACEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:39
+INDIAGLYCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:44
+INDIAMART,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:52
+INDIANB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:49:53
+INDIASHLTR,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:02:27
+INDIGO,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:50:05
+INDIGOPNTS,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:50:06
+INDUSINDBK,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:50:10
+INDUSTOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:19
+INFY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:20
+INOXGREEN,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:50:23
+INOXINDIA,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:50:32
+INOXWIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:33
+INTELLECT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:36
+IOB,ok:consolidated:7:Mar 2002..Mar 2026,2026-12-09T06:50:46
+IOC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:47
+IONEXCHANG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:50
+IPCALAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:50:58
+IRB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:51:00
+IRCON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:51:04
+IRCTC,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:51:12
+IREDA,ok:consolidated:8:Mar 2017..Mar 2026,2026-12-09T06:51:14
+IRFC,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:50:06
+ITC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:51:26
+ITCHOTELS,ok:consolidated:3:Mar 2024..Mar 2026,2026-12-09T06:51:28
+ITI,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:51:31
+IXIGO,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:51:40
+J&KBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:51:42
+JAIBALAJI,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:41
+JAINREC,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:51:53
+JAMNAAUTO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:51:54
+JAYNECOIND,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:52:00
+JBMA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:07
+JINDALSAW,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:08
+JINDALSTEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:14
+JIOFIN,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:52:20
+JKCEMENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:21
+JKLAKSHMI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:28
+JKPAPER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:34
+JKTYRE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:35
+JLHL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:52:41
+JMFINANCIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:47
+JPPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:52:48
+JSFB,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T08:50:06
+JSL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:53:02
+JSLL,ok:consolidated:4:Mar 2022..Mar 2026,2026-12-09T06:53:02
+JSWCEMENT,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:53:09
+JSWDULUX,ok:consolidated:12:Mar 2009..Mar 2026,2026-12-09T06:53:16
+JSWENERGY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:53:16
+JSWINFRA,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:53:23
+JSWSTEEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:53:29
+JUBLFOOD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:53:29
+JUBLINGREA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:53:36
+JUBLPHARMA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:53:43
+JUSTDIAL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:42
+JWL,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T06:53:50
+JYOTHYLAB,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:43
+JYOTICNC,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:53:57
+KAJARIACER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:54:04
+KALYANKJIL,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T06:54:10
+KANSAINER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:54:10
+KARURVYSYA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:50:20
+KAYNES,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:54:23
+KEC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:54:24
+KEI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:54:32
+KFINTECH,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:54:37
+KIMS,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:54:37
+KIRLOSBROS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:54:45
+KIRLOSENG,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T06:54:51
+KIRLPNU,ok:consolidated:8:Mar 2011..Mar 2026,2026-12-09T06:54:51
+KITEX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:54:59
+KNRCON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:04
+KOTAKBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:05
+KPIGREEN,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:55:12
+KPIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:17
+KPITTECH,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:55:18
+KPRMILL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:26
+KRBL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:31
+KRN,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T06:55:33
+KSB,ok:consolidated:12:Dec 2014..Dec 2025,2026-12-09T06:55:40
+KSCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:44
+KTKBANK,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:55:47
+LALPATHLAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:53
+LATENTVIEW,ok:consolidated:10:Mar 2013..Mar 2026,2026-12-09T06:55:58
+LAURUSLABS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:55:59
+LEMONTREE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:56:07
+LENSKART,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T06:56:11
+LGEINDIA,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:50:56
+LICHSGFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:56:20
+LICI,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:56:24
+LINDEINDIA,ok:consolidated:9:Dec 2016..Mar 2026,2026-12-09T06:56:28
+LLOYDSENGG,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:56:34
+LLOYDSENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:56:38
+LLOYDSME,ok:consolidated:12:Mar 2009..Mar 2026,2026-12-09T06:56:41
+LODHA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:56:48
+LOTUSDEV,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T06:56:51
+LT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:56:55
+LTF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:02
+LTFOODS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:05
+LTM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:08
+LTTS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:14
+LUMAXTECH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:18
+LUPIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:22
+LXCHEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:27
+M&M,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:31
+M&MFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:35
+MAHABANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:41
+MAHSCOOTER,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:51:05
+MAHSEAMLES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:47
+MANAPPURAM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:57:48
+MANKIND,ok:consolidated:8:Mar 2015..Mar 2026,2026-12-09T06:57:53
+MANORAMA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:58:02
+MANYAVAR,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:02:57
+MAPMYINDIA,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:58:07
+MARICO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:14
+MARKSANS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:16
+MARUTI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:20
+MASTEK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:27
+MAXHEALTH,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T06:58:29
+MAZDOCK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:33
+MCX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:41
+MEDANTA,ok:consolidated:10:Mar 2016..Mar 2026,2026-12-09T06:58:43
+MEDPLUS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:47
+MEESHO,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:58:54
+METROPOLIS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:58:56
+MFSL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:00
+MGL,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T06:59:07
+MIDHANI,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T06:59:16
+MINDACORP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:14
+MMTC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:21
+MOIL,ok:consolidated:7:Mar 2015..Mar 2026,2026-12-09T06:59:27
+MOTHERSON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:30
+MOTILALOFS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:34
+MPHASIS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:41
+MRF,ok:consolidated:11:Sep 2014..Mar 2026,2026-12-09T06:59:43
+MRPL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:47
+MSTCLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:59:54
+MSUMI,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:51:22
+MTARTECH,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:00:01
+MUTHOOTFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:08
+NAM-INDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:12
+NATCOPHARM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:14
+NATIONALUM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:20
+NAUKRI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:25
+NAVA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:28
+NAVINFLUOR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:34
+NAZARA,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:00:39
+NBCC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:42
+NCC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:47
+NEOGEN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:53
+NESCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:00:55
+NESTLEIND,ok:standalone:11:Dec 2014..Mar 2026,2026-12-09T07:01:03
+NETWEB,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:51:37
+NETWORK18,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:09
+NEULANDLAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:17
+NEWGEN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:21
+NFL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:22
+NH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:30
+NHPC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:35
+NIACL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:36
+NIVABUPA,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:51:51
+NLCINDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:48
+NMDC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:01:50
+NSLNISP,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:51:53
+NTPC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:02
+NTPCGREEN,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:02:03
+NUVAMA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:02:14
+NUVOCO,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:02:16
+NYKAA,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:02:16
+OBEROIRLTY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:28
+OFSS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:29
+OIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:30
+OLAELEC,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:02:41
+OLECTRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:43
+ONESOURCE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:02:43
+ONGC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:55
+OPTIEMUS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:02:56
+ORIENTCEM,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:51:57
+ORKLAINDIA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:03:08
+OSWALPUMPS,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:03:10
+PAGEIND,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:52:13
+PARADEEP,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:03:21
+PARAS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:03:23
+PARKHOSPS,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:03:28
+PATANJALI,ok:consolidated:12:Mar 2010..Mar 2026,2026-12-09T07:03:35
+PAYTM,ok:consolidated:10:Mar 2015..Mar 2026,2026-12-09T07:03:37
+PCBL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:03:42
+PCJEWELLER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:03:49
+PERSISTENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:03:50
+PETRONET,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:03:55
+PFC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:03
+PFIZER,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:04:06
+PFOCUS,ok:consolidated:11:Jun 2015..Mar 2026,2026-12-09T07:04:09
+PGEL,ok:consolidated:9:Mar 2011..Mar 2026,2026-12-09T07:04:15
+PGIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:19
+PHOENIXLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:22
+PICCADIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:29
+PIDILITIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:33
+PIIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:36
+PINELABS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:04:42
+PIRAMALFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:46
+PNB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:50
+PNBHOUSING,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:04:56
+PNCINFRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:04:59
+PNGJL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:05:02
+POLICYBZR,ok:consolidated:11:Mar 2015..Mar 2026,2026-12-09T07:05:08
+POLYCAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:12
+POLYMED,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:15
+POONAWALLA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:21
+POWERGRID,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:26
+POWERINDIA,ok:standalone:7:Dec 2019..Mar 2026,2026-12-09T08:52:38
+POWERMECH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:33
+PPLPHARMA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:05:40
+PRAJIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:44
+PREMIERENE,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:05:47
+PRESTIGE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:05:53
+PRICOLLTD,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:05:58
+PRIVISCL,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:06:01
+PRSMJOHNSN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:06:07
+PRUDENT,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:06:11
+PTC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:06:14
+PTCIL,ok:consolidated:12:Mar 2013..Mar 2026,2026-12-09T07:06:20
+PURVA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:06:25
+PVRINOX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:06:28
+PWL,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:06:34
+QPOWER,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:06:39
+QUESS,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:06:41
+RADICO,ok:consolidated:12:Mar 2007..Mar 2026,2026-12-09T07:06:47
+RAILTEL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:58
+RAIN,ok:consolidated:12:Dec 2014..Dec 2025,2026-12-09T07:06:55
+RAINBOW,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:07:01
+RALLIS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:02:58
+RAMCOCEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:07:09
+RATEGAIN,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:07:14
+RATNAMANI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:07:19
+RAYMONDLSL,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:07:24
+RBA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:07:28
+RBLBANK,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:07:33
+RCF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:07:37
+RECLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:07:41
+REDINGTON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:07:45
+REDTAPE,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:07:51
+REFEX,ok:consolidated:11:Mar 2015..Mar 2026,2026-12-09T07:07:54
+RELAXO,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:52:55
 RELIANCE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:24:32
-RELIGARE,not_read,
-RENUKA,not_read,
-RHIM,not_read,
-RITES,not_read,
-RKFORGE,not_read,
-ROUTE,not_read,
-RPOWER,not_read,
-RRKABEL,not_read,
-RTNINDIA,not_read,
-RTNPOWER,not_read,
-RUBICON,not_read,
-RVNL,not_read,
-SAATVIKGL,not_read,
-SAFARI,not_read,
-SAGILITY,not_read,
-SAIL,not_read,
-SAILIFE,not_read,
-SAMHI,not_read,
-SAMMAANCAP,not_read,
-SANDUMA,not_read,
-SANOFICONR,not_read,
-SANSERA,not_read,
-SAPPHIRE,not_read,
-SARDAEN,not_read,
-SAREGAMA,not_read,
-SBFC,not_read,
-SBICARD,not_read,
-SBILIFE,not_read,
-SBIN,not_read,
-SCHAEFFLER,not_read,
-SCHNEIDER,not_read,
-SCI,not_read,
-SENCO,not_read,
-SFL,not_read,
-SHAILY,not_read,
-SHAKTIPUMP,not_read,
-SHARDACROP,not_read,
-SHAREINDIA,not_read,
-SHILPAMED,not_read,
-SHREECEM,not_read,
-SHRIPISTON,not_read,
-SHRIRAMFIN,not_read,
-SHYAMMETL,not_read,
-SIEMENS,not_read,
-SIGNATURE,not_read,
-SJVN,not_read,
-SKFINDIA,not_read,
-SKFINDUS,not_read,
-SKIPPER,not_read,
-SKYGOLD,not_read,
-SMARTWORKS,not_read,
-SMLMAH,not_read,
-SOBHA,not_read,
-SOLARINDS,not_read,
-SONACOMS,not_read,
-SONATSOFTW,not_read,
-SOUTHBANK,not_read,
-SPARC,not_read,
-SPLPETRO,not_read,
-SRF,not_read,
-STAR,not_read,
-STARCEMENT,not_read,
-STARHEALTH,not_read,
-STLTECH,not_read,
-STYL,not_read,
-STYRENIX,not_read,
-SUBROS,not_read,
-SUDARSCHEM,not_read,
-SUDEEPPHRM,not_read,
-SUMICHEM,not_read,
-SUNDARMFIN,not_read,
-SUNPHARMA,not_read,
-SUNTECK,not_read,
-SUNTV,not_read,
-SUPREMEIND,not_read,
-SUPRIYA,not_read,
-SURYAROSNI,not_read,
-SUZLON,not_read,
-SWANCORP,not_read,
-SWIGGY,not_read,
-SWSOLAR,not_read,
-SYNGENE,not_read,
-SYRMA,not_read,
-TANLA,not_read,
-TARC,not_read,
-TARIL,not_read,
-TATACAP,not_read,
-TATACHEM,not_read,
-TATACOMM,not_read,
-TATACONSUM,not_read,
-TATAELXSI,not_read,
-TATAINVEST,not_read,
-TATAPOWER,not_read,
-TATASTEEL,not_read,
-TATATECH,not_read,
-TBOTEK,not_read,
-TCS,not_read,
-TDPOWERSYS,not_read,
-TECHM,not_read,
-TECHNOE,not_read,
-TEGA,not_read,
-TEJASNET,not_read,
-TENNIND,not_read,
-TEXRAIL,not_read,
-THANGAMAYL,not_read,
-THELEELA,not_read,
-THERMAX,not_read,
-THOMASCOOK,not_read,
-THYROCARE,not_read,
-TI,not_read,
-TIINDIA,not_read,
-TIMETECHNO,not_read,
-TIMKEN,not_read,
-TIPSMUSIC,not_read,
-TITAGARH,not_read,
-TITAN,not_read,
-TMB,not_read,
-TMCV,not_read,
-TMPV,not_read,
-TORNTPHARM,not_read,
-TORNTPOWER,not_read,
-TRANSRAILL,not_read,
-TRAVELFOOD,not_read,
-TRENT,not_read,
-TRIDENT,not_read,
-TRITURBINE,not_read,
-TRIVENI,not_read,
-TSFINV,not_read,
-TTML,not_read,
-TVSMOTOR,not_read,
-TVSSCS,not_read,
-UBL,not_read,
-UCOBANK,not_read,
-UJJIVANSFB,not_read,
-ULTRACEMCO,not_read,
-UNIONBANK,not_read,
-UNITDSPR,not_read,
-UNOMINDA,not_read,
-UPL,not_read,
-URBANCO,not_read,
-USHAMART,not_read,
-UTIAMC,not_read,
-UTLSOLAR,not_read,
-V2RETAIL,not_read,
-VAIBHAVGBL,not_read,
-VARROC,not_read,
-VBL,not_read,
-VEDL,not_read,
-VGUARD,not_read,
-VIJAYA,not_read,
-VIKRAMSOLR,not_read,
-VIPIND,not_read,
-VIYASH,not_read,
-VMART,not_read,
-VMM,not_read,
-VOLTAMP,not_read,
-VOLTAS,not_read,
-VTL,not_read,
-WAAREEENER,not_read,
-WAAREERTL,not_read,
-WABAG,not_read,
-WAKEFIT,not_read,
-WEBELSOLAR,not_read,
-WELCORP,not_read,
-WELENT,not_read,
-WELSPUNLIV,not_read,
-WESTLIFE,not_read,
-WEWORK,not_read,
-WHIRLPOOL,not_read,
-WIPRO,not_read,
-WOCKPHARMA,not_read,
-YATHARTH,not_read,
-YESBANK,not_read,
-ZAGGLE,not_read,
-ZEEL,not_read,
-ZENSARTECH,not_read,
-ZENTEC,not_read,
-ZFCVINDIA,not_read,
-ZYDUSLIFE,not_read,
-ZYDUSWELL,not_read,
-RAYMOND,not_read,
-SANOFI,not_read,
+RELIGARE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:04
+RENUKA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:07
+RHIM,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:08:14
+RITES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:18
+RKFORGE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:21
+ROUTE,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:08:28
+RPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:32
+RRKABEL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:08:34
+RTNINDIA,ok:consolidated:12:Mar 2012..Mar 2026,2026-12-09T07:08:41
+RTNPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:45
+RUBICON,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:08:48
+RVNL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:08:55
+SAATVIKGL,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:08:58
+SAFARI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:09:02
+SAGILITY,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:09:09
+SAIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:09:12
+SAILIFE,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:09:15
+SAMHI,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:09:22
+SAMMAANCAP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:09:25
+SANDUMA,ok:consolidated:12:Mar 2013..Mar 2026,2026-12-09T07:09:29
+SANOFICONR,ok:standalone:3:Dec 2024..Dec 2025,2026-12-09T08:53:09
+SANSERA,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:09:38
+SAPPHIRE,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:09:43
+SARDAEN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:09:51
+SAREGAMA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:09:52
+SBFC,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:03:12
+SBICARD,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:10
+SBILIFE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:13
+SBIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:10:09
+SCHAEFFLER,ok:consolidated:4:Dec 2022..Dec 2025,2026-12-09T07:10:19
+SCHNEIDER,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:24
+SCI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:10:21
+SENCO,ok:consolidated:8:Mar 2014..Mar 2026,2026-12-09T07:10:39
+SFL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:10:35
+SHAILY,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:10:36
+SHAKTIPUMP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:10:49
+SHARDACROP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:10:50
+SHAREINDIA,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:10:52
+SHILPAMED,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:11:02
+SHREECEM,ok:consolidated:11:Jun 2015..Mar 2026,2026-12-09T07:11:04
+SHRIPISTON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:11:06
+SHRIRAMFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:11:16
+SHYAMMETL,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:11:17
+SIEMENS,ok:consolidated:11:Sep 2015..Sep 2025,2026-12-09T07:11:20
+SIGNATURE,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:11:28
+SJVN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:11:31
+SKFINDIA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:11:34
+SKFINDUS,ok:standalone:2:Mar 2025..Mar 2026,2026-12-09T08:53:55
+SKIPPER,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:11:44
+SKYGOLD,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:11:47
+SMARTWORKS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:11:57
+SMLMAH,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:55
+SOBHA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:01
+SOLARINDS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:11
+SONACOMS,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:12:13
+SONATSOFTW,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:14
+SOUTHBANK,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:12:24
+SPARC,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:12:27
+SPLPETRO,ok:standalone:11:Jun 2015..Mar 2026,2026-12-09T07:12:30
+SRF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:37
+STAR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:41
+STARCEMENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:44
+STARHEALTH,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:54:11
+STLTECH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:12:54
+STYL,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:12:59
+STYRENIX,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T07:13:08
+SUBROS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:13:08
+SUDARSCHEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:13:13
+SUDEEPPHRM,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:13:21
+SUMICHEM,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:13:22
+SUNDARMFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:13:27
+SUNPHARMA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:13:35
+SUNTECK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:13:35
+SUNTV,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:13:39
+SUPREMEIND,ok:consolidated:11:Jun 2015..Mar 2026,2026-12-09T07:13:48
+SUPRIYA,ok:standalone:10:Mar 2017..Mar 2026,2026-12-09T08:54:26
+SURYAROSNI,ok:consolidated:12:Mar 2012..Mar 2026,2026-12-09T07:13:53
+SUZLON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:02
+SWANCORP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:04
+SWIGGY,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:14:07
+SWSOLAR,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:14:16
+SYNGENE,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:14:18
+SYRMA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:14:21
+TANLA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:29
+TARC,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:14:32
+TARIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:34
+TATACAP,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:14:43
+TATACHEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:45
+TATACOMM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:48
+TATACONSUM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:14:56
+TATAELXSI,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:03:13
+TATAINVEST,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:02
+TATAPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:10
+TATASTEEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:13
+TATATECH,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:15:15
+TBOTEK,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:15:23
+TCS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:27
+TDPOWERSYS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:29
+TECHM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:37
+TECHNOE,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:15:41
+TEGA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:43
+TEJASNET,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:15:50
+TENNIND,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:15:55
+TEXRAIL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:15:57
+THANGAMAYL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:54:41
+THELEELA,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:16:08
+THERMAX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:16:10
+THOMASCOOK,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:16:19
+THYROCARE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:16:22
+TI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:16:24
+TIINDIA,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:16:33
+TIMETECHNO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:16:36
+TIMKEN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:16:39
+TIPSMUSIC,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:54:42
+TITAGARH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:16:50
+TITAN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:16:53
+TMB,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T08:54:46
+TMCV,ok:consolidated:1:Mar 2026..Mar 2026,2026-12-09T07:17:08
+TMPV,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:09
+TORNTPHARM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:18
+TORNTPOWER,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:22
+TRANSRAILL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:17:22
+TRAVELFOOD,ok:consolidated:8:Mar 2016..Mar 2026,2026-12-09T07:17:31
+TRENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:36
+TRIDENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:36
+TRITURBINE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:45
+TRIVENI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:17:50
+TSFINV,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:17:50
+TTML,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:18:00
+TVSMOTOR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:04
+TVSSCS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:18:04
+UBL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:14
+UCOBANK,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:03:14
+UJJIVANSFB,ok:standalone:11:Mar 2012..Mar 2026,2026-12-09T08:54:57
+ULTRACEMCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:28
+UNIONBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:30
+UNITDSPR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:38
+UNOMINDA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:42
+UPL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:43
+URBANCO,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:18:51
+USHAMART,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:18:56
+UTIAMC,ok:consolidated:12:Mar 2011..Mar 2026,2026-12-09T07:18:57
+UTLSOLAR,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T07:19:08
+V2RETAIL,ok:consolidated:12:Mar 2010..Mar 2026,2026-12-09T07:19:10
+VAIBHAVGBL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:19:11
+VARROC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:19:24
+VBL,ok:consolidated:12:Dec 2014..Dec 2025,2026-12-09T07:19:24
+VEDL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:19:25
+VGUARD,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:19:37
+VIJAYA,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:19:38
+VIKRAMSOLR,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:19:38
+VIPIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:19:51
+VIYASH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:19:51
+VMART,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:55:16
+VMM,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:20:05
+VOLTAMP,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:55:26
+VOLTAS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:20:08
+VTL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:20:19
+WAAREEENER,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:20:21
+WAAREERTL,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:20:22
+WABAG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:20:33
+WAKEFIT,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:55:31
+WEBELSOLAR,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:20:38
+WELCORP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:20:47
+WELENT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:20:50
+WELSPUNLIV,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:20:52
+WESTLIFE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:01
+WEWORK,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:21:04
+WHIRLPOOL,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:21:06
+WIPRO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:14
+WOCKPHARMA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:17
+YATHARTH,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:21:19
+YESBANK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:28
+ZAGGLE,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:21:31
+ZEEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:33
+ZENSARTECH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:45
+ZENTEC,ok:consolidated:12:Mar 2014..Mar 2026,2026-12-09T07:21:46
+ZFCVINDIA,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:21:47
+ZYDUSLIFE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:21:58
+ZYDUSWELL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:22:00
+RAYMOND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:22:01
+SANOFI,ok:standalone:12:Dec 2014..Dec 2025,2026-12-09T07:22:14
 CENTUM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T06:24:32
-63MOONS,not_read,
-ADFFOODS,not_read,
-ADOR,not_read,
-ADVAIT,not_read,
-AEROFLEX,not_read,
-AEROPLANE,not_read,
-AGI,not_read,
-AGIIL,not_read,
-AHCL,not_read,
-AJAXENGG,not_read,
-AJMERA,not_read,
-ALEMBICLTD,not_read,
-ALGOQUANT,not_read,
-AMAGI,not_read,
-ANTELOPUS,not_read,
-APCOTEXIND,not_read,
-APOLLOPIPE,not_read,
-ARCIL,not_read,
-ARKADE,not_read,
-ARMANFIN,not_read,
-ARSSBL,not_read,
-ARTEMISMED,not_read,
-ARVSMART,not_read,
-ASHIANA,not_read,
-ASIANENE,not_read,
-ASIANHOTNR,not_read,
-ASTRAZEN,not_read,
-AUGMONT,not_read,
-AURUM,not_read,
-AUTOAXLES,not_read,
-AVANTEL,not_read,
-AYE,not_read,
-AYMSYNTEX,not_read,
-BAJAJCON,not_read,
-BAJAJHIND,not_read,
-BAJEL,not_read,
-BALMLAWRIE,not_read,
-BANARISUG,not_read,
-BANSALWIRE,not_read,
-BASF,not_read,
-BBL,not_read,
-BCG,not_read,
-BEPL,not_read,
-BETA,not_read,
-BFINVEST,not_read,
-BFUTILITIE,not_read,
-BGRENERGY,not_read,
-BHAGCHEM,not_read,
-BHAGERIA,not_read,
-BHARATCOAL,not_read,
-BHARATRAS,not_read,
-BLEL,not_read,
-BLISSGVS,not_read,
-BLSE,not_read,
-BLUSPRING,not_read,
-BODALCHEM,not_read,
-BOMDYEING,not_read,
-BOROLTD,not_read,
-BOSCH-HCIL,not_read,
-BRIGHOTEL,not_read,
-BUILDPRO,not_read,
-CAMLINFINE,not_read,
-CANTABIL,not_read,
-CARERATING,not_read,
-CARRARO,not_read,
-CARYSIL,not_read,
-CEIGALL,not_read,
-CHEMPLASTS,not_read,
-CLEANMAX,not_read,
-CMLL,not_read,
-CMPDI,not_read,
-CMRGREEN,not_read,
-CONFIPET,not_read,
-CORDELIA,not_read,
-COSMOFIRST,not_read,
-CYIENTDLM,not_read,
-DALMIASUG,not_read,
-DBCORP,not_read,
-DCAL,not_read,
-DCXINDIA,not_read,
-DDEVPLSTIK,not_read,
-DEEDEV,not_read,
-DEEPA,not_read,
-DEEPINDS,not_read,
-DELTACORP,not_read,
-DHANUKA,not_read,
-DHOOTTRANS,not_read,
-DIAMONDYD,not_read,
-DIVGIITTS,not_read,
-DODLA,not_read,
-DOLPHIN,not_read,
-DPABHUSHAN,not_read,
-DREDGECORP,not_read,
-DYCL,not_read,
-E2E,not_read,
-EASEMYTRIP,not_read,
-EBGNG,not_read,
-EFCIL,not_read,
-EIHAHOTELS,not_read,
-EMSLIMITED,not_read,
-EMUDHRA,not_read,
-EPACK,not_read,
-EPACKPEB,not_read,
-EPIGRAL,not_read,
-ESABINDIA,not_read,
-ESAFSFB,not_read,
-ESDS,not_read,
-EUROPRATIK,not_read,
-EVEREADY,not_read,
-EXICOM,not_read,
-FCL,not_read,
-FDC,not_read,
-FILATEX,not_read,
-FINEORG,not_read,
-FISCHER,not_read,
-FLAIR,not_read,
-FMGOETZE,not_read,
-FOSECOIND,not_read,
-FRACTAL,not_read,
-FUSION,not_read,
-GAJA,not_read,
-GALAXYSURF,not_read,
-GANDHAR,not_read,
-GANECOS,not_read,
-GANESHHOU,not_read,
-GARFIBRES,not_read,
-GATEWAY,not_read,
-GENESYS,not_read,
-GENUSPOWER,not_read,
-GEOJITFSL,not_read,
-GIPCL,not_read,
-GKENERGY,not_read,
-GLASSWALL,not_read,
-GLOBUSSPR,not_read,
-GMBREW,not_read,
-GNA,not_read,
-GOCLCORP,not_read,
-GOCOLORS,not_read,
-GOLDIAM,not_read,
-GOODLUCK,not_read,
-GOPAL,not_read,
-GREENLAM,not_read,
-GREENPANEL,not_read,
-GREENPLY,not_read,
-GRINFRA,not_read,
-GRMOVER,not_read,
-GSPCROP,not_read,
-GUFICBIO,not_read,
-GUJALKALI,not_read,
-GUJENERGY,not_read,
-GUJTHEM,not_read,
-GULFOILLUB,not_read,
-GVPIL,not_read,
-HAPPYFORGE,not_read,
-HARSHA,not_read,
-HATHWAY,not_read,
-HATSUN,not_read,
-HEIDELBERG,not_read,
-HEROMOTORS,not_read,
-HESTERBIO,not_read,
-HGS,not_read,
-HIKAL,not_read,
-HINDOILEXP,not_read,
-HIRECT,not_read,
-HLEGLAS,not_read,
-HNDFDS,not_read,
-HONDAPOWER,not_read,
-HORIZONIND,not_read,
-HPL,not_read,
-HUBTOWN,not_read,
-HUHTAMAKI,not_read,
-IBULLSLTD,not_read,
-ICRA,not_read,
-IDEAFORGE,not_read,
-IGPL,not_read,
-IMAGICAA,not_read,
-INA,not_read,
-INDIANHUME,not_read,
-INDIQUBE,not_read,
-INDNIPPON,not_read,
-INDOCO,not_read,
-INDOMIM,not_read,
-INDORAMA,not_read,
-INDOSTAR,not_read,
-INDOTECH,not_read,
-INDRAMEDCO,not_read,
-INDSWFTLAB,not_read,
-INGERRAND,not_read,
-INNOVACAP,not_read,
-INSECTICID,not_read,
-INTERARCH,not_read,
-IOLCP,not_read,
-ISGEC,not_read,
-ITDC,not_read,
-JAICORPLTD,not_read,
-JASH,not_read,
-JAYKAY,not_read,
-JGCHEM,not_read,
-JINDALPOLY,not_read,
-JINDRILL,not_read,
-JINDWORLD,not_read,
-JISLJALEQS,not_read,
-JKIL,not_read,
-JNKINDIA,not_read,
-JNPR,not_read,
-JSWHL,not_read,
-JTEKTINDIA,not_read,
-JTLIND,not_read,
-JUBLCPL,not_read,
-JUNIPER,not_read,
-KABRAEXTRU,not_read,
-KALPATARU,not_read,
-KANOHAR,not_read,
-KARAMTARA,not_read,
-KCP,not_read,
-KDDL,not_read,
-KERNEX,not_read,
-KICL,not_read,
-KINGFA,not_read,
-KIOCL,not_read,
-KIRIINDUS,not_read,
-KIRLOSIND,not_read,
-KISSHT,not_read,
-KKCL,not_read,
-KMEW,not_read,
-KNACK,not_read,
-KOLTEPATIL,not_read,
-KRISHANA,not_read,
-KROSS,not_read,
-KRSNAA,not_read,
-KSHINTL,not_read,
-KSL,not_read,
-KUSUMGAR,not_read,
-KWIL,not_read,
-LALITHAA,not_read,
-LANDMARK,not_read,
-LAOPALA,not_read,
-LASERPOWER,not_read,
-LCCPROJECT,not_read,
-LCL,not_read,
-LEAPIND,not_read,
-LGBBROSLTD,not_read,
-LMW,not_read,
-LUMAXIND,not_read,
-LUMINO,not_read,
-LUXIND,not_read,
-MACPOWER,not_read,
-MAHASTEEL,not_read,
-MAHLIFE,not_read,
-MAHLOG,not_read,
-MAITHANALL,not_read,
-MANGLMCEM,not_read,
-MANINDS,not_read,
-MANINFRA,not_read,
-MANIPALHOS,not_read,
-MARATHON,not_read,
-MARINE,not_read,
-MARSONS,not_read,
-MASFIN,not_read,
-MAXESTATES,not_read,
-MAYURUNIQ,not_read,
-MBAPL,not_read,
-MEDIASSIST,not_read,
-MENONBE,not_read,
-METROBRAND,not_read,
-MHRIL,not_read,
-MIDWESTLTD,not_read,
-MILKYMIST,not_read,
-MMFL,not_read,
-MOLBIO,not_read,
-MOLDTKPAC,not_read,
-MONARCH,not_read,
-MOREPENLAB,not_read,
-MOSCHIP,not_read,
-MOTISONS,not_read,
-MPIMANIPAL,not_read,
-MPSLTD,not_read,
-MSPL,not_read,
-MUFIN,not_read,
-MUKANDLTD,not_read,
-MUTHOOTMF,not_read,
-MVELECTRO,not_read,
-NACLIND,not_read,
-NAVNETEDUL,not_read,
-NDRAUTO,not_read,
-NELCO,not_read,
-NEPHROPLUS,not_read,
-NGLFINE,not_read,
-NIBE,not_read,
-NIITMTS,not_read,
-NILKAMAL,not_read,
-NITCO,not_read,
-NITINSPIN,not_read,
-NOCIL,not_read,
-NORTHARC,not_read,
-NPST,not_read,
-NRBBEARING,not_read,
-NSIL,not_read,
-NUCLEUS,not_read,
-OAL,not_read,
-OMAXE,not_read,
-OMNI,not_read,
-ONEPOINT,not_read,
-ORCHPHARMA,not_read,
-ORIENTELEC,not_read,
-ORIENTHOT,not_read,
-ORISSAMINE,not_read,
-PACEDIGITK,not_read,
-PAISALO,not_read,
-PANACEABIO,not_read,
-PANAMAPET,not_read,
-PARACABLES,not_read,
-PARAGMILK,not_read,
-PARKHOTELS,not_read,
-PATELENG,not_read,
-PDSL,not_read,
-PENIND,not_read,
-PERNIASPOP,not_read,
-PFS,not_read,
-PGHH,not_read,
-PGHL,not_read,
-PILANIINVS,not_read,
-PITTIENG,not_read,
-PIXTRANS,not_read,
-PNGSREVA,not_read,
-POCL,not_read,
-POKARNA,not_read,
-POLYPLEX,not_read,
-POWERICA,not_read,
-PRABHA,not_read,
-PRAKASH,not_read,
-PRASOLCHEM,not_read,
-PRECWIRE,not_read,
-PREMEXPLN,not_read,
-PRINCEPIPE,not_read,
-PROTEAN,not_read,
-PSB,not_read,
-PSPPROJECT,not_read,
-QUADFUTURE,not_read,
-RACLGEAR,not_read,
-RAJRATAN,not_read,
-RAMCOIND,not_read,
-RAMCOSYS,not_read,
-RAMKY,not_read,
-RAMRAT,not_read,
-RANEHOLDIN,not_read,
-RATNAVEER,not_read,
-RAYMONDREL,not_read,
-RELINFRA,not_read,
-RELTD,not_read,
-RENTOMOJO,not_read,
-REPCOHOME,not_read,
-RESPONIND,not_read,
-RGL,not_read,
-RICOAUTO,not_read,
-RISHABH,not_read,
-RML,not_read,
-ROLEXRINGS,not_read,
-ROSSARI,not_read,
-ROSSTECH,not_read,
-RPEL,not_read,
-RPGLIFE,not_read,
-RPSGVENT,not_read,
-RPTECH,not_read,
-RSYSTEMS,not_read,
-RUSTOMJEE,not_read,
-SAGCEM,not_read,
-SAIPARENT,not_read,
-SAKAR,not_read,
-SAKSOFT,not_read,
-SAMBHV,not_read,
-SANATHAN,not_read,
-SANDHAR,not_read,
-SANGAMIND,not_read,
-SANGHVIMOV,not_read,
-SANSTAR,not_read,
-SASKEN,not_read,
-SATIN,not_read,
-SBC,not_read,
-SBCL,not_read,
-SBIFUNDS,not_read,
-SCILAL,not_read,
-SEAMECLTD,not_read,
-SEDEMAC,not_read,
-SENORES,not_read,
-SETL,not_read,
-SGFIN,not_read,
-SGMART,not_read,
-SHADOWFAX,not_read,
-SHANTIGEAR,not_read,
-SHANTIGOLD,not_read,
-SHARDAMOTR,not_read,
-SHILCTECH,not_read,
-SHIPROCKET,not_read,
-SHK,not_read,
-SHOPERSTOP,not_read,
-SHREEJISPG,not_read,
-SHRINGARMS,not_read,
-SHUKRAMED,not_read,
-SIGMAADV,not_read,
-SILVERTUC,not_read,
-SIMPLEXINF,not_read,
-SINDHUTRAD,not_read,
-SIRCA,not_read,
-SIS,not_read,
-SIYSIL,not_read,
-SJS,not_read,
-SKYWAYS,not_read,
-SMCGLOBAL,not_read,
-SMSPHARMA,not_read,
-SOLARA,not_read,
-SOMANYCERA,not_read,
-SOTL,not_read,
-SPAL,not_read,
-SPECTRUM,not_read,
-SPORTKING,not_read,
-SSRETAIL,not_read,
-SSWL,not_read,
-STALLION,not_read,
-STEAMHOUSE,not_read,
-STEELCAS,not_read,
-STLNETWORK,not_read,
-STOVEKRAFT,not_read,
-STYLAMIND,not_read,
-STYLEBAAZA,not_read,
-SUNCLAY,not_read,
-SUNDRMFAST,not_read,
-SUNDROP,not_read,
-SUNFLAG,not_read,
-SUPRAJIT,not_read,
-SURAKSHA,not_read,
-SUVEN,not_read,
-SWANDEF,not_read,
-SWARAJENG,not_read,
-SYMBIOTEC,not_read,
-SYMPHONY,not_read,
-SYNCOMF,not_read,
-TAJGVK,not_read,
-TALBROAUTO,not_read,
-TARSONS,not_read,
-TASTYBITE,not_read,
-TATVA,not_read,
-TBZ,not_read,
-TCI,not_read,
-TCIEXP,not_read,
-TCPLPACK,not_read,
-TEAMLEASE,not_read,
-TECHNOCRAF,not_read,
-TEMPSENS,not_read,
-TFCILTD,not_read,
-THEJO,not_read,
-TIIL,not_read,
-TIL,not_read,
-TINNARUBR,not_read,
-TIRUMALCHM,not_read,
-TRUALT,not_read,
-TTKPRESTIG,not_read,
-TURTLEMINT,not_read,
-TVSHLTD,not_read,
-TVSSRICHAK,not_read,
-UEL,not_read,
-UFBL,not_read,
-UFLEX,not_read,
-UNICHEMLAB,not_read,
-UNIMECH,not_read,
-UNIPARTS,not_read,
-UNIVCABLES,not_read,
-UTKARSHBNK,not_read,
-VADILALIND,not_read,
-VAML,not_read,
-VEDPOWER,not_read,
-VEEDOL,not_read,
-VENKEYS,not_read,
-VENTIVE,not_read,
-VENUSPIPES,not_read,
-VENUSREM,not_read,
-VERANDA,not_read,
-VESUVIUS,not_read,
-VIDHIING,not_read,
-VIDYAWIRES,not_read,
-VIMTALABS,not_read,
-VINATIORGA,not_read,
-VINCOFE,not_read,
-VINDHYATEL,not_read,
-VISHNU,not_read,
-VISL,not_read,
-VOGL,not_read,
-VRLLOG,not_read,
-VSSL,not_read,
-VSTIND,not_read,
-VSTTILLERS,not_read,
-WENDT,not_read,
-WHEELS,not_read,
-WINDLAS,not_read,
-WINDMACHIN,not_read,
-WONDERLA,not_read,
-WSTCSTPAPR,not_read,
-XPROINDIA,not_read,
-YASHO,not_read,
-ZOTA,not_read,
+63MOONS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:22:14
+ADFFOODS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:22:15
+ADOR,ok:consolidated:12:Mar 2014..Mar 2026,2026-12-09T07:22:27
+ADVAIT,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:22:28
+AEROFLEX,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:22:29
+AEROPLANE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:22:41
+AGI,ok:consolidated:12:Mar 2010..Mar 2026,2026-12-09T07:22:42
+AGIIL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:22:42
+AHCL,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:22:56
+AJAXENGG,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:45:48
+AJMERA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:22:56
+ALEMBICLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:23:10
+ALGOQUANT,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:23:12
+AMAGI,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:23:11
+ANTELOPUS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:45:48
+APCOTEXIND,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:23:26
+APOLLOPIPE,ok:consolidated:6:Mar 2015..Mar 2026,2026-12-09T07:23:26
+ARCIL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:23:41
+ARKADE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:23:39
+ARMANFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:23:40
+ARSSBL,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:23:52
+ARTEMISMED,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:23:53
+ARVSMART,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:23:54
+ASHIANA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:24:06
+ASIANENE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:24:07
+ASIANHOTNR,ok:consolidated:12:Mar 2013..Mar 2026,2026-12-09T07:24:08
+ASTRAZEN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:46:03
+AUGMONT,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:24:22
+AURUM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:24:22
+AUTOAXLES,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:46:04
+AVANTEL,ok:consolidated:8:Mar 2006..Mar 2026,2026-12-09T07:24:35
+AYE,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:46:19
+AYMSYNTEX,ok:consolidated:6:Mar 2007..Mar 2026,2026-12-09T07:24:52
+BAJAJCON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:24:50
+BAJAJHIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:24:51
+BAJEL,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T07:25:05
+BALMLAWRIE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:25:04
+BANARISUG,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:46:20
+BANSALWIRE,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:25:18
+BASF,ok:consolidated:9:Mar 2006..Mar 2026,2026-12-09T07:25:18
+BBL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:46:33
+BCG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:25:31
+BEPL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:25:32
+BETA,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:25:40
+BFINVEST,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:25:45
+BFUTILITIE,ok:consolidated:11:Sep 2015..Mar 2026,2026-12-09T08:03:26
+BGRENERGY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:25:54
+BHAGCHEM,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:25:59
+BHAGERIA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:25:59
+BHARATCOAL,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:46:47
+BHARATRAS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:26:13
+BLEL,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T08:46:50
+BLISSGVS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:26:22
+BLSE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:26:27
+BLUSPRING,ok:consolidated:1:Mar 2026..Mar 2026,2026-12-09T07:26:31
+BODALCHEM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:26:36
+BOMDYEING,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:26:40
+BOROLTD,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:26:45
+BOSCH-HCIL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:03
+BRIGHOTEL,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:26:54
+BUILDPRO,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:26:58
+CAMLINFINE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:27:06
+CANTABIL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:47:18
+CARERATING,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:27:12
+CARRARO,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:27:19
+CARYSIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:27:24
+CEIGALL,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:27:25
+CHEMPLASTS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:27:33
+CLEANMAX,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:27:37
+CMLL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:27:41
+CMPDI,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:27:48
+CMRGREEN,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:27:52
+CONFIPET,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:27:55
+CORDELIA,ok:consolidated:3:Mar 2024..Mar 2026,2026-12-09T07:28:04
+COSMOFIRST,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:28:06
+CYIENTDLM,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:28:08
+DALMIASUG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:28:18
+DBCORP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:28:19
+DCAL,ok:consolidated:11:Mar 2011..Mar 2026,2026-12-09T07:28:22
+DCXINDIA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:28:31
+DDEVPLSTIK,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:47:49
+DEEDEV,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:28:36
+DEEPA,ok:standalone:5:Mar 2022..Mar 2026,2026-12-09T08:47:53
+DEEPINDS,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:28:49
+DELTACORP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:28:49
+DHANUKA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:29:00
+DHOOTTRANS,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:29:04
+DIAMONDYD,ok:consolidated:12:Mar 2013..Mar 2026,2026-12-09T07:29:03
+DIVGIITTS,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T07:29:17
+DODLA,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:29:17
+DOLPHIN,ok:consolidated:12:Mar 2012..Mar 2026,2026-12-09T07:29:18
+DPABHUSHAN,ok:standalone:10:Mar 2017..Mar 2026,2026-12-09T07:29:32
+DREDGECORP,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:48:03
+DYCL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:48:05
+E2E,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:29:48
+EASEMYTRIP,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:29:46
+EBGNG,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:29:47
+EFCIL,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:30:00
+EIHAHOTELS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:30:03
+EMSLIMITED,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:30:01
+EMUDHRA,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:30:14
+EPACK,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:30:15
+EPACKPEB,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:30:16
+EPIGRAL,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:30:28
+ESABINDIA,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T07:30:31
+ESAFSFB,ok:standalone:10:Mar 2017..Mar 2026,2026-12-09T08:48:24
+ESDS,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:30:43
+EUROPRATIK,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:30:46
+EVEREADY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:30:44
+EXICOM,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:30:57
+FCL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:30:58
+FDC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:30:59
+FILATEX,ok:consolidated:7:Mar 2015..Mar 2026,2026-12-09T07:31:10
+FINEORG,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:31:12
+FISCHER,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:31:13
+FLAIR,ok:consolidated:8:Mar 2017..Mar 2026,2026-12-09T07:31:24
+FMGOETZE,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:31:26
+FOSECOIND,ok:standalone:12:Dec 2014..Dec 2025,2026-12-09T07:31:28
+FRACTAL,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:31:38
+FUSION,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T08:48:34
+GAJA,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:31:44
+GALAXYSURF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:31:51
+GANDHAR,ok:consolidated:10:Mar 2016..Mar 2026,2026-12-09T07:31:54
+GANECOS,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:31:57
+GANESHHOU,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:32:05
+GARFIBRES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:32:07
+GATEWAY,ok:consolidated:9:Mar 2015..Mar 2026,2026-12-09T07:32:11
+GENESYS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:32:19
+GENUSPOWER,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:32:21
+GEOJITFSL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:32:24
+GIPCL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:32:34
+GKENERGY,ok:standalone:5:Mar 2022..Mar 2026,2026-12-09T07:32:36
+GLASSWALL,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T07:32:40
+GLOBUSSPR,ok:consolidated:11:Mar 2015..Mar 2026,2026-12-09T07:32:48
+GMBREW,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:32:51
+GNA,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:32:54
+GOCLCORP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:33:01
+GOCOLORS,ok:standalone:10:Mar 2017..Mar 2026,2026-12-09T07:33:07
+GOLDIAM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:33:07
+GOODLUCK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:33:15
+GOPAL,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:48:49
+GREENLAM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:33:21
+GREENPANEL,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T08:03:28
+GREENPLY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:33:34
+GRINFRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:33:36
+GRMOVER,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:33:42
+GSPCROP,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:33:48
+GUFICBIO,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:33:51
+GUJALKALI,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:33:56
+GUJENERGY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:34:01
+GUJTHEM,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:34:07
+GULFOILLUB,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:34:09
+GVPIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:34:15
+HAPPYFORGE,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:34:21
+HARSHA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:34:23
+HATHWAY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:34:29
+HATSUN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:03:29
+HEIDELBERG,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:49:04
+HEROMOTORS,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:34:44
+HESTERBIO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:34:48
+HGS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:34:52
+HIKAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:34:58
+HINDOILEXP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:35:02
+HIRECT,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:35:08
+HLEGLAS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:35:11
+HNDFDS,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:35:15
+HONDAPOWER,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:19
+HORIZONIND,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:35:27
+HPL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:35:29
+HUBTOWN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:35:37
+HUHTAMAKI,ok:standalone:12:Dec 2014..Dec 2025,2026-12-09T08:03:42
+IBULLSLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:35:43
+ICRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:35:51
+IDEAFORGE,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:35:54
+IGPL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:35:56
+IMAGICAA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:36:04
+INA,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:36:07
+INDIANHUME,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:35
+INDIQUBE,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:49:35
+INDNIPPON,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:03:44
+INDOCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:36:26
+INDOMIM,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:36:35
+INDORAMA,ok:consolidated:12:Mar 2013..Mar 2026,2026-12-09T07:36:35
+INDOSTAR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:36:40
+INDOTECH,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:39
+INDRAMEDCO,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:50
+INDSWFTLAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:36:52
+INGERRAND,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:49:50
+INNOVACAP,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:37:04
+INSECTICID,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:37:06
+INTERARCH,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:49:54
+IOLCP,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:37:20
+ISGEC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:37:20
+ITDC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:37:33
+JAICORPLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:37:33
+JASH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:37:33
+JAYKAY,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:37:47
+JGCHEM,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:37:47
+JINDALPOLY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:37:47
+JINDRILL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:38:00
+JINDWORLD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:38:01
+JISLJALEQS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:38:01
+JKIL,ok:consolidated:6:Mar 2016..Mar 2026,2026-12-09T07:38:14
+JNKINDIA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:38:14
+JNPR,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:38:16
+JSWHL,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:38:28
+JTEKTINDIA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:03:45
+JTLIND,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:38:29
+JUBLCPL,ok:consolidated:3:Mar 2024..Mar 2026,2026-12-09T07:38:43
+JUNIPER,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:38:42
+KABRAEXTRU,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:38:43
+KALPATARU,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:38:55
+KANOHAR,ok:standalone:12:Mar 2009..Mar 2026,2026-12-09T08:50:10
+KARAMTARA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:38:59
+KCP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:39:09
+KDDL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:39:12
+KERNEX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:39:12
+KICL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:39:23
+KINGFA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:50:20
+KIOCL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:50:25
+KIRIINDUS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:39:36
+KIRLOSIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:39:41
+KISSHT,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:39:43
+KKCL,ok:consolidated:12:Mar 2006..Mar 2026,2026-12-09T07:39:50
+KMEW,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:39:55
+KNACK,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:39:58
+KOLTEPATIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:40:04
+KRISHANA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:50:35
+KROSS,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T08:50:36
+KRSNAA,ok:consolidated:7:Mar 2016..Mar 2026,2026-12-09T07:40:17
+KSHINTL,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:50:41
+KSL,ok:consolidated:12:Mar 2008..Mar 2026,2026-12-09T07:40:27
+KUSUMGAR,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:40:33
+KWIL,ok:none,2026-12-09T08:50:50
+LALITHAA,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T07:40:42
+LANDMARK,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:40:46
+LAOPALA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:50:51
+LASERPOWER,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:40:58
+LCCPROJECT,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:41:01
+LCL,ok:consolidated:2:Mar 2025..Mar 2026,2026-12-09T07:41:07
+LEAPIND,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:41:13
+LGBBROSLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:41:14
+LMW,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:41:21
+LUMAXIND,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:41:26
+LUMINO,ok:standalone:6:Mar 2020..Mar 2026,2026-12-09T07:41:30
+LUXIND,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:41:35
+MACPOWER,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:41:43
+MAHASTEEL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:41:43
+MAHLIFE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:41:49
+MAHLOG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:41:57
+MAITHANALL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:41:57
+MANGLMCEM,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:51:07
+MANINDS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:42:10
+MANINFRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:42:11
+MANIPALHOS,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:42:20
+MARATHON,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:42:24
+MARINE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:42:24
+MARSONS,ok:consolidated:7:Mar 2011..Mar 2026,2026-12-09T07:42:34
+MASFIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:42:38
+MAXESTATES,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:42:38
+MAYURUNIQ,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:42:47
+MBAPL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:51:11
+MEDIASSIST,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:42:52
+MENONBE,ok:consolidated:7:Mar 2006..Mar 2026,2026-12-09T07:43:01
+METROBRAND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:43:05
+MHRIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:43:06
+MIDWESTLTD,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:43:14
+MILKYMIST,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:43:21
+MMFL,ok:consolidated:12:Mar 2008..Mar 2026,2026-12-09T07:43:19
+MOLBIO,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:43:30
+MOLDTKPAC,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:03:58
+MONARCH,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:43:34
+MOREPENLAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:43:43
+MOSCHIP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:43:47
+MOTISONS,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:51:21
+MPIMANIPAL,ok:standalone:3:Mar 2024..Mar 2026,2026-12-09T07:43:59
+MPSLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:44:00
+MSPL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:44:03
+MUFIN,ok:standalone:10:Mar 2017..Mar 2026,2026-12-09T07:44:14
+MUKANDLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:44:14
+MUTHOOTMF,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:51:27
+MVELECTRO,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T08:51:36
+NACLIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:44:31
+NAVNETEDUL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:44:33
+NDRAUTO,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:44:43
+NELCO,ok:consolidated:11:Sep 2014..Mar 2026,2026-12-09T07:44:45
+NEPHROPLUS,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:44:46
+NGLFINE,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:44:57
+NIBE,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:44:59
+NIITMTS,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:45:00
+NILKAMAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:10
+NITCO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:13
+NITINSPIN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:51:41
+NOCIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:24
+NORTHARC,ok:consolidated:9:Mar 2017..Mar 2026,2026-12-09T07:45:26
+NPST,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:45:30
+NRBBEARING,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:38
+NSIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:39
+NUCLEUS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:44
+OAL,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:45:52
+OMAXE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:45:52
+OMNI,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:45:57
+ONEPOINT,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:46:06
+ORCHPHARMA,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:46:06
+ORIENTELEC,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T08:52:07
+ORIENTHOT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:19
+ORISSAMINE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:52:08
+PACEDIGITK,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:46:26
+PAISALO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:33
+PANACEABIO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:35
+PANAMAPET,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:40
+PARACABLES,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:46
+PARAGMILK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:49
+PARKHOTELS,ok:consolidated:8:Mar 2018..Mar 2026,2026-12-09T07:46:53
+PATELENG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:46:59
+PDSL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:47:03
+PENIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:47:07
+PERNIASPOP,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:47:15
+PFS,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:47:16
+PGHH,ok:standalone:12:Jun 2015..Mar 2026,2026-12-09T08:52:23
+PGHL,ok:standalone:10:Dec 2015..Mar 2026,2026-12-09T08:52:24
+PILANIINVS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:47:29
+PITTIENG,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:47:37
+PIXTRANS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:47:43
+PNGSREVA,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T08:52:28
+POCL,ok:consolidated:12:Mar 2007..Mar 2026,2026-12-09T07:47:50
+POKARNA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:47:57
+POLYPLEX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:47:59
+POWERICA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:48:04
+PRABHA,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:48:11
+PRAKASH,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:48:14
+PRASOLCHEM,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:48:19
+PRECWIRE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:48:26
+PREMEXPLN,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:48:28
+PRINCEPIPE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:52:39
+PROTEAN,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:48:39
+PSB,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:52:43
+PSPPROJECT,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:48:48
+QUADFUTURE,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:52:53
+RACLGEAR,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:48:56
+RAJRATAN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:01
+RAMCOIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:08
+RAMCOSYS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:09
+RAMKY,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:15
+RAMRAT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:21
+RANEHOLDIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:23
+RATNAVEER,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T07:49:30
+RAYMONDREL,ok:standalone:5:Mar 2022..Mar 2026,2026-12-09T07:49:36
+RELINFRA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:37
+RELTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:43
+RENTOMOJO,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T07:49:52
+REPCOHOME,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:50
+RESPONIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:49:57
+RGL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:50:02
+RICOAUTO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:50:05
+RISHABH,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:50:10
+RML,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:50:16
+ROLEXRINGS,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:52:57
+ROSSARI,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:50:24
+ROSSTECH,ok:consolidated:3:Mar 2024..Mar 2026,2026-12-09T07:50:31
+RPEL,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:50:34
+RPGLIFE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:50:39
+RPSGVENT,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:50:45
+RPTECH,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:50:48
+RSYSTEMS,ok:consolidated:12:Dec 2015..Dec 2025,2026-12-09T07:50:53
+RUSTOMJEE,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:50:58
+SAGCEM,ok:consolidated:12:Mar 2010..Mar 2026,2026-12-09T07:51:01
+SAIPARENT,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:51:08
+SAKAR,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:51:12
+SAKSOFT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:51:15
+SAMBHV,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:51:21
+SANATHAN,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:51:26
+SANDHAR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:51:28
+SANGAMIND,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:51:35
+SANGHVIMOV,ok:consolidated:5:Mar 2021..Mar 2026,2026-12-09T07:51:39
+SANSTAR,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T07:51:43
+SASKEN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:51:49
+SATIN,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:51:53
+SBC,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:51:56
+SBCL,ok:consolidated:12:Mar 2011..Mar 2026,2026-12-09T07:52:02
+SBIFUNDS,ok:consolidated:11:Mar 2015..Mar 2026,2026-12-09T07:52:07
+SCILAL,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T08:53:24
+SEAMECLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:52:16
+SEDEMAC,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:53:29
+SENORES,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:52:25
+SETL,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:52:29
+SGFIN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:52:38
+SGMART,ok:consolidated:7:Mar 2016..Mar 2026,2026-12-09T07:52:38
+SHADOWFAX,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:52:42
+SHANTIGEAR,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:40
+SHANTIGOLD,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:52:54
+SHARDAMOTR,ok:consolidated:12:Mar 2012..Mar 2026,2026-12-09T07:52:56
+SHILCTECH,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:40
+SHIPROCKET,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T07:53:09
+SHK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:53:09
+SHOPERSTOP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:53:21
+SHREEJISPG,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:53:22
+SHRINGARMS,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:53:44
+SHUKRAMED,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:53:36
+SIGMAADV,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:53:36
+SILVERTUC,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:53:38
+SIMPLEXINF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:53:49
+SINDHUTRAD,ok:consolidated:10:Mar 2016..Mar 2026,2026-12-09T07:53:50
+SIRCA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:53:51
+SIS,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:54:03
+SIYSIL,ok:consolidated:10:Mar 2016..Mar 2026,2026-12-09T07:54:03
+SJS,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:54:05
+SKYWAYS,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:54:18
+SMCGLOBAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:54:17
+SMSPHARMA,ok:consolidated:12:Mar 2007..Mar 2026,2026-12-09T07:54:19
+SOLARA,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:54:30
+SOMANYCERA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:54:31
+SOTL,ok:consolidated:10:Mar 2006..Mar 2026,2026-12-09T07:54:32
+SPAL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:54:44
+SPECTRUM,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:54:45
+SPORTKING,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:53:59
+SSRETAIL,ok:standalone:4:Mar 2023..Mar 2026,2026-12-09T07:54:59
+SSWL,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:54:58
+STALLION,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T08:54:10
+STEAMHOUSE,ok:standalone:6:Mar 2021..Mar 2026,2026-12-09T07:55:13
+STEELCAS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:54:15
+STLNETWORK,ok:consolidated:3:Mar 2024..Mar 2026,2026-12-09T07:55:19
+STOVEKRAFT,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:55:29
+STYLAMIND,ok:consolidated:8:Mar 2019..Mar 2026,2026-12-09T07:55:28
+STYLEBAAZA,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:55:32
+SUNCLAY,ok:consolidated:8:Mar 2017..Mar 2026,2026-12-09T07:55:42
+SUNDRMFAST,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:55:42
+SUNDROP,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:55:46
+SUNFLAG,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:55:55
+SUPRAJIT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:55:56
+SURAKSHA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:55:59
+SUVEN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:56:09
+SWANDEF,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:56:09
+SWARAJENG,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:54:26
+SYMBIOTEC,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:56:24
+SYMPHONY,ok:consolidated:12:Jun 2015..Mar 2026,2026-12-09T07:56:23
+SYNCOMF,ok:consolidated:10:Mar 2013..Mar 2026,2026-12-09T07:56:28
+TAJGVK,ok:consolidated:12:Mar 2006..Mar 2026,2026-12-09T07:56:36
+TALBROAUTO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:56:37
+TARSONS,ok:consolidated:5:Mar 2021..Mar 2026,2026-12-09T07:56:42
+TASTYBITE,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:54:30
+TATVA,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T07:56:51
+TBZ,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:56:56
+TCI,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:04
+TCIEXP,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:57:05
+TCPLPACK,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:57:09
+TEAMLEASE,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:18
+TECHNOCRAF,ok:standalone:7:Mar 2020..Mar 2026,2026-12-09T07:57:20
+TEMPSENS,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:57:24
+TFCILTD,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:57:33
+THEJO,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:34
+TIIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:38
+TIL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:46
+TINNARUBR,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:48
+TIRUMALCHM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:57:52
+TRUALT,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T07:57:59
+TTKPRESTIG,ok:consolidated:12:Mar 2007..Mar 2026,2026-12-09T07:58:01
+TURTLEMINT,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:58:07
+TVSHLTD,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:58:13
+TVSSRICHAK,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:58:15
+UEL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T07:58:22
+UFBL,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T07:58:26
+UFLEX,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:58:28
+UNICHEMLAB,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:58:36
+UNIMECH,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:58:40
+UNIPARTS,ok:consolidated:9:Mar 2014..Mar 2026,2026-12-09T07:58:42
+UNIVCABLES,ok:consolidated:10:Mar 2017..Mar 2026,2026-12-09T07:58:49
+UTKARSHBNK,ok:standalone:9:Mar 2018..Mar 2026,2026-12-09T08:54:57
+VADILALIND,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:58:55
+VAML,ok:standalone:2:Mar 2025..Mar 2026,2026-12-09T07:59:04
+VEDPOWER,ok:standalone:2:Mar 2025..Mar 2026,2026-12-09T07:59:09
+VEEDOL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:59:09
+VENKEYS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:55:00
+VENTIVE,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T07:59:24
+VENUSPIPES,ok:standalone:8:Mar 2019..Mar 2026,2026-12-09T08:55:11
+VENUSREM,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T07:59:33
+VERANDA,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T07:59:38
+VESUVIUS,ok:standalone:12:Dec 2014..Dec 2025,2026-12-09T08:55:12
+VIDHIING,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T07:59:47
+VIDYAWIRES,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T07:59:51
+VIMTALABS,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:04:00
+VINATIORGA,ok:consolidated:7:Mar 2020..Mar 2026,2026-12-09T08:00:01
+VINCOFE,ok:consolidated:5:Mar 2022..Mar 2026,2026-12-09T08:00:05
+VINDHYATEL,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:00:07
+VISHNU,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:00:14
+VISL,ok:standalone:2:Mar 2025..Mar 2026,2026-12-09T08:00:20
+VOGL,ok:standalone:2:Mar 2025..Mar 2026,2026-12-09T08:00:22
+VRLLOG,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:55:27
+VSSL,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:00:36
+VSTIND,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:00:37
+VSTTILLERS,ok:consolidated:4:Mar 2023..Mar 2026,2026-12-09T08:00:43
+WENDT,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:00:49
+WHEELS,ok:consolidated:11:Mar 2016..Mar 2026,2026-12-09T08:00:51
+WINDLAS,ok:standalone:11:Mar 2016..Mar 2026,2026-12-09T08:04:01
+WINDMACHIN,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:01:03
+WONDERLA,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T08:55:42
+WSTCSTPAPR,ok:consolidated:9:Mar 2018..Mar 2026,2026-12-09T08:01:11
+XPROINDIA,ok:consolidated:12:Mar 2015..Mar 2026,2026-12-09T08:01:17
+YASHO,ok:consolidated:6:Mar 2021..Mar 2026,2026-12-09T08:01:21
+ZOTA,ok:consolidated:12:Mar 2011..Mar 2026,2026-12-09T08:01:24
 FREDUN,ok:standalone:12:Mar 2015..Mar 2026,2026-12-09T06:24:34

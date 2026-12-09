@@ -1,0 +1,63 @@
+# OPTIEMUS — Optiemus Infracom Ltd.
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +22.6%, sales +135.2% on the same quarter a year earlier; EPS +15.1% a year over 3 years; return on equity 9.2%.** Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, annual growth, roe.
+
+![quarterly EPS, sales and annual EPS](../charts/OPTIEMUS.png)
+
+**The company.** Nifty Total Market member (rank 723). Industry: Telecom -  Equipment & Accessories (Telecom -  Equipment & Accessories).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹477 cr | +74.1% | 6% | ₹14 cr | +180.0% | ₹1.60 | +154.0% |
+| Dec 2024 | ₹472 cr | -2.1% | 7% | ₹15 cr | -16.7% | ₹1.75 | -16.3% |
+| Mar 2025 | ₹449 cr | -8.4% | 5% | ₹22 cr | -8.3% | ₹2.57 | -8.2% |
+| Jun 2025 | ₹435 cr | -11.8% | 6% | ₹15 cr | +25.0% | ₹1.67 | +18.4% |
+| Sep 2025 | ₹418 cr | -12.4% | 8% | ₹17 cr | +21.4% | ₹1.90 | +18.7% |
+| Dec 2025 | ₹430 cr | -8.9% | 7% | ₹12 cr | -20.0% | ₹1.38 | -21.1% |
+| Mar 2026 | ₹485 cr | +8.0% | 2% | ₹22 cr | +0.0% | ₹2.53 | -1.6% |
+| Jun 2026 | ₹883 cr | +103.0% | 3% | ₹21 cr | +40.0% | ₹2.39 | +43.1% |
+| Sep 2026 | ₹983 cr | +135.2% | 4% | ₹21 cr | +23.5% | ₹2.33 | +22.6% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹182 cr | ₹95 cr | ₹11.02 | a loss a year ago, a profit now | 33.5% |
+| Mar 2022 | ₹472 cr | ₹-1 cr | ₹-0.11 | -101.0% | -0.3% |
+| Mar 2023 | ₹1,174 cr | ₹42 cr | ₹4.88 | a loss a year ago, a profit now | 11.8% |
+| Mar 2024 | ₹1,528 cr | ₹57 cr | ₹6.61 | +35.5% | 14.1% |
+| Mar 2025 | ₹1,890 cr | ₹63 cr | ₹7.26 | +9.8% | 11.5% |
+| Mar 2026 | ₹1,769 cr | ₹66 cr | ₹7.44 | +2.5% | 9.2% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.33 against ₹1.90 in Sep 2025 — +22.6% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +22.6% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -1.6%; Jun 2026 +43.1%; Sep 2026 +22.6% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹21 cr against ₹17 cr, per share +22.6% (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹40 cr against ₹34 cr — +17.6%; other income ₹3 cr of a profit before tax of ₹29 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 4% against 8% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 4% against 8% a year earlier — deteriorating | ❌ **fail** |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +23.5% against sales +135.2% (PAT margin 2.1% against 4.1%) | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — n/a |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +22.6% against an average of +6.8% over the 3 quarters before (-21.1%, -1.6%, +43.1%) | ✅ pass |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹983 cr against ₹418 cr — +135.2% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS -21.1% → -1.6% → +43.1% → +22.6%; sales -8.9% → +8.0% → +103.0% → +135.2% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +18.7%; the last two: Jun 2026 +43.1%, Sep 2026 +22.6% | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Telecom -  Equipment & Accessories: 1 other company strong now — STLTECH (+12475.0%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹4.88 → Mar 2024 ₹6.61 → Mar 2025 ₹7.26 → Mar 2026 ₹7.44 | ✅ pass |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +15.1% a year over 3 years (Mar 2023 ₹4.88 → Mar 2026 ₹7.44) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 9.2% (Mar 2026: profit ₹66 cr on average equity ₹721 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 9.2% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.070 on average from its trend (trend +14.6% a year) | ✅ pass |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

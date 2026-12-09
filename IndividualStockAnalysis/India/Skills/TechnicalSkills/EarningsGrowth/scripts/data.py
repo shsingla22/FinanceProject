@@ -111,6 +111,8 @@ class Company:
     eps_q: dict[str, float | None] = field(default_factory=dict)   # EPS by quarter, restated for splits where needed
     eps_a: dict[str, float | None] = field(default_factory=dict)   # EPS by year, likewise
     restated: list[str] = field(default_factory=list)              # notes on EPS this skill restated
+    listed_shares: float | None = None   # crore shares on the first two listed quarters (when they agree), for the
+                                         # restatement of EPS from before the listing
     lender: bool = False             # a bank or finance company: Revenue / Financing Profit / Financing Margin % read as
                                      # Sales / Operating Profit / OPM %
 
@@ -188,7 +190,66 @@ def restate_eps(c: Company, s: Series, kind: str) -> dict[str, float | None]:
                     eps[p] = eps[p] / ratio
             c.restated.append(f"{kind} EPS before {ex} divided by {ratio:g} (a split/bonus of {ex}; the source's share count "
                               f"jumps {jump:.2f}x across it)")
+    _restate_before_listing(c, s, kind, eps)
     return eps
+
+
+def _restate_before_listing(c: Company, s: Series, kind: str, eps: dict[str, float | None]) -> None:
+    """Results from before a company listed are on the share capital it had then — a demerged business's shell, the
+    capital before a pre-IPO bonus, the other side of a reverse merger — not on the shares that trade. Where the share
+    count implied by profit ÷ EPS before the listing date differs 1.8x or more from the first listed period's, the
+    earlier EPS is put on the listed share count (profit ÷ listed shares) and a note is kept. The listed count must be
+    borne out by the first two listed quarters; the annual table uses the quarterly table's. An IPO's own fresh issue,
+    which dilutes the shareholders who buy, is smaller than that and is left alone."""
+    listed = _listed().get(c.symbol)
+    if listed is None:
+        return
+    periods = s.periods
+    shares = {}
+    for p in periods:
+        pr, e = c.profit_for_eps(s, p), eps[p]
+        if pr is not None and e not in (None, 0) and abs(pr) >= K.MIN_PROFIT_FOR_SHARES and (pr > 0) == (e > 0):
+            shares[p] = pr / e
+    pre = [p for p in periods if period_end(p) < listed]
+    post = [p for p in periods if period_end(p) >= listed and p in shares]
+    known = [p for p in pre if p in shares]
+    if not pre or not known:
+        return
+    # the listed share count, confirmed: the first two listed quarters agree (one figure can be the source's slip —
+    # a profit for EPS that does not go with the EPS); the annual table uses the quarterly table's
+    if kind == "quarterly":
+        if len(post) < 2 or abs(shares[post[1]] / shares[post[0]] - 1) > K.SPLIT_RATIO_TOL:
+            return
+        c.listed_shares = shares[post[0]]
+    if c.listed_shares is None or not post:
+        return
+    ref = c.listed_shares
+    done = []
+    for p in pre:
+        if eps[p] is None:
+            continue
+        near = min(known, key=lambda q: abs(periods.index(q) - periods.index(p)))
+        ratio = ref / shares[near]
+        if ratio >= K.LISTING_RATIO_MIN or ratio <= 1 / K.LISTING_RATIO_MIN:
+            eps[p] = eps[p] / ratio
+            done.append((p, shares[near]))
+    if done:
+        span = done[0][0] + (f"–{done[-1][0]}" if len(done) > 1 else "")
+        counts = ", ".join(sorted({f"{x:,.2f}" if abs(x) >= 0.1 else f"{x:.4f}" for _, x in done}))
+        c.restated.append(f"{kind} EPS before the listing on {listed} put on the listed share count ({ref:,.2f} crore, "
+                          f"the first two listed quarters): the source's {span} EPS is on {counts} crore shares")
+
+
+@lru_cache(maxsize=1)
+def _listed() -> dict[str, dt.date]:
+    """NSE's listing date of each company (PriceVolume/NiftyTotalMarket/_listings.csv)."""
+    out = {}
+    for r in read_csv(STORE / "_listings.csv"):
+        try:
+            out[r["symbol"]] = dt.date.fromisoformat(r["listed"])
+        except (KeyError, ValueError):
+            pass
+    return out
 
 
 @lru_cache(maxsize=1)

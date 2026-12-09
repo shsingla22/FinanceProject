@@ -58,6 +58,7 @@ def judge(c: D.Company, group: R.Check, as_of: dt.date) -> dict:
         "sales_kind": ks, "opm": c.q.get("OPM %", p) if p else None, "opm_year_ago": c.q.get("OPM %", D.year_before(p)) if p else None,
         "eps_cagr": cagr, "roe": roe, "roe_year": roe_year,
         "qualifies": R.qualifies(cs), "failed_core": fails,
+        "not_judged": [k for k in R.GATE if k in by and by[k].passed is None],
         "strengtheners": sum(1 for x in cs if not x.core and x.passed), "strengtheners_judged": sum(1 for x in cs if not x.core and x.passed is not None),
         "hold": by["both_accelerating"].passed is True, "accelerating": by["accelerating"].passed is True,
         "winner_70": k == R.GROWTH and g is not None and g >= K.EPS_WINNER_GROWTH,
@@ -92,7 +93,7 @@ def annual_table(c: D.Company) -> list[str]:
     out = ["| Year | " + ("Revenue" if c.lender else "Sales") + " | Net profit | EPS | EPS vs the year before | Return on equity |",
            "|---|---:|---:|---:|---:|---:|"]
     for y in ys:
-        prev = c.a.periods[c.a.periods.index(y) - 1] if c.a.periods.index(y) > 0 else None
+        prev = D.year_before(y) if D.year_before(y) in c.a.periods else None              # the year before, not the column before
         eq = lambda p: (c.bs.get("Equity Capital", p) or 0) + (c.bs.get("Reserves", p) or 0) if p and c.bs.get("Reserves", p) is not None else None  # noqa: E731
         e0, e1 = eq(prev), eq(y)
         base_ = [x for x in (e0, e1) if x is not None]
@@ -103,13 +104,25 @@ def annual_table(c: D.Company) -> list[str]:
     return out
 
 
+def status(r: dict) -> str:
+    """Qualifies; or the core rules failed; or, with none failed, the rules that could not be judged."""
+    if r["qualifies"]:
+        return "**qualifies**"
+    if not r["latest"]:
+        return "no results on file"
+    if r["failed_core"]:
+        return "fails " + ", ".join(k.replace("_", " ") for k in r["failed_core"])
+    return "not judged: " + ", ".join(k.replace("_", " ") for k in r["not_judged"])
+
+
 def headline(r: dict) -> str:
     if r["latest"] is None:
         return "No quarterly results on file."
     eg = R.describe(r["eps_growth"], r["eps_kind"])
     sg = R.describe(r["sales_growth"], r["sales_kind"])
-    q = "**Qualifies — every core rule passes.**" if r["qualifies"] else (
-        f"Does not qualify — fails {', '.join(k.replace('_', ' ') for k in r['failed_core'])}.")
+    q = ("**Qualifies — every core rule passes.**" if r["qualifies"] else
+         f"Does not qualify — {status(r)} (a rule that cannot be measured is not passed)." if not r["failed_core"] else
+         f"Does not qualify — {status(r)}.")
     return (f"**{r['latest']}: EPS {eg}, {'revenue' if r['lender'] else 'sales'} {sg} on the same quarter a year earlier; EPS "
             f"{R.pct(r['eps_cagr']) if r['eps_cagr'] is not None else '—'} a year over 3 years; return on equity "
             f"{R.pct(r['roe'], False)}.** {q}")
@@ -178,7 +191,8 @@ def render(rs: list[dict], as_of: dt.date) -> str:
          "**A company qualifies** when every core rule passes: EPS up 25%+ in the latest quarter, also without one-offs; "
          "operating profit up; the operating margin not deteriorating; profit up at least as much as sales; sales up 20%+; "
          "no two quarters of major deceleration; at least one other strong company in its industry; EPS up in each of the last "
-         "3 years, compounding 25%+ a year; return on equity of 17%+; results not out of date.", "",
+         "3 years, compounding 25%+ a year; return on equity of 17%+; results not out of date — and the annual rules can be "
+         "judged (four consecutive years of EPS, a balance sheet).", "",
          "## At a glance", "",
          "| | Companies |", "|---|---:|",
          f"| With quarterly results to judge | {len(judged)} |",
@@ -231,7 +245,7 @@ def render(rs: list[dict], as_of: dt.date) -> str:
           "| Company | Group | Industry | Quarter | EPS | Sales | EPS a year, 3 years | ROE | Qualifies / fails |", "|---|---|---|---|---:|---:|---:|---:|---|"]
     for r in big[:80]:
         A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {r['latest']} | {gtxt(r)} | {stxt(r)} | "
-                 f"{R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {'**qualifies**' if r['qualifies'] else ', '.join(k.replace('_', ' ') for k in r['failed_core'])} |")
+                 f"{R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {status(r)} |")
     if len(big) > 80:
         A.append(f"| … and {len(big) - 80} more | | | | | | | | |")
     # 4 hold on, and deceleration
@@ -243,7 +257,7 @@ def render(rs: list[dict], as_of: dt.date) -> str:
           "impatient and sell, hold on.\"", "",
           "| Company | Group | Industry | Quarter | EPS | Sales | Qualifies / fails |", "|---|---|---|---|---:|---:|---|"]
     A += [f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {r['latest']} | {gtxt(r)} | {stxt(r)} | "
-          f"{'**qualifies**' if r['qualifies'] else ', '.join(k.replace('_', ' ') for k in r['failed_core'])} |" for r in hold] or ["| None | | | | | | |"]
+          f"{status(r)} |" for r in hold] or ["| None | | | | | | |"]
     A += ["", f"**Two quarters of major earnings deceleration** ({len(dec2)}): \"can be trouble for the stock\" — growth that "
           "was 40%+ fell under half of it, and under 25%, in each of the last two quarters.", "",
           ", ".join(link(r["symbol"]) for r in dec2) or "None.", "",
@@ -280,8 +294,7 @@ def render(rs: list[dict], as_of: dt.date) -> str:
     A += ["", "## 8. Every company", "", "| Company | Group | Industry | Quarter | EPS | Sales | EPS a year, 3 years | ROE | Status |",
           "|---|---|---|---|---:|---:|---:|---:|---|"]
     for r in sorted(rs, key=lambda r: r["symbol"]):
-        st = ("**qualifies**" if r["qualifies"] else "no results on file" if not r["latest"] else
-              "fails " + ", ".join(k.replace("_", " ") for k in r["failed_core"]))
+        st = status(r)
         A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {r['latest'] or '—'} | {gtxt(r)} | {stxt(r)} | "
                  f"{R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {st} |")
     A += ["", "*Source: the companies' reported results (quarterly and annual profit and loss, balance sheets), refreshed by "

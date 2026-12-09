@@ -1,0 +1,60 @@
+# SKYWAYS — SKYWAYS AIR SERVICES LTD
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +126.0%, sales +90.3% on the same quarter a year earlier; EPS +0.4% a year over 3 years; return on equity 14.2%.** Does not qualify — fails eps each year, annual growth, roe.
+
+**EPS up more than 70%** in the latest quarter, like three of four of the best performers before they took off.
+
+![quarterly EPS, sales and annual EPS](../charts/SKYWAYS.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 1208). Industry: Logistics Solution Provider (Transport Services).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Jun 2025 | ₹639 cr | no figure | 4% | ₹11 cr | no figure | ₹0.58 | no figure |
+| Sep 2025 | ₹689 cr | no figure | 4% | ₹14 cr | no figure | ₹0.73 | no figure |
+| Mar 2026 | ₹788 cr | no figure | 4% | ₹22 cr | no figure | ₹1.27 | no figure |
+| Jun 2026 | ₹1,217 cr | +90.5% | 4% | ₹27 cr | +145.5% | ₹1.69 | +191.4% |
+| Sep 2026 | ₹1,311 cr | +90.3% | 4% | ₹33 cr | +135.7% | ₹1.65 | +126.0% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2022 | ₹1,670 cr | ₹50 cr | ₹4.25 | — | 49.5% |
+| Mar 2023 | ₹1,485 cr | ₹41 cr | ₹3.48 | -18.1% | 35.3% |
+| Mar 2024 | ₹1,289 cr | ₹34 cr | ₹2.68 | -23.0% | 21.8% |
+| Mar 2025 | ₹2,248 cr | ₹48 cr | ₹3.36 | +25.4% | 19.5% |
+| Mar 2026 | ₹2,813 cr | ₹64 cr | ₹3.52 | +4.8% | 14.2% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.65 against ₹0.73 in Sep 2025 — +126.0% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +126.0% — over 70%, like three of four of the best performers | ✅ pass |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹24 cr against ₹9 cr, per share +126.0% (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹58 cr against ₹30 cr — +93.3%; other income ₹6 cr of a profit before tax of ₹47 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 4% against 4% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 4% against 4% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +135.7% against sales +90.3% (PAT margin 2.5% against 2.0%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — n/a |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | only 2 quarter(s) of growth on file | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹1,311 cr against ₹689 cr — +90.3% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | under 4 quarters of growth on file | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | only 2 quarter(s) of growth on file | — n/a |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Logistics Solution Provider: 4 other companies strong now — MAHLOG (turnaround), SHADOWFAX (+346.2%), TVSSCS (+128.6%), VRLLOG (+106.7%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹3.48 → Mar 2024 ₹2.68 → Mar 2025 ₹3.36 → Mar 2026 ₹3.52 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +0.4% a year over 3 years (Mar 2023 ₹3.48 → Mar 2026 ₹3.52) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 14.2% (Mar 2026: profit ₹41 cr on average equity ₹290 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 14.2% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.088 on average from its trend (trend +2.6% a year) | ✅ pass |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

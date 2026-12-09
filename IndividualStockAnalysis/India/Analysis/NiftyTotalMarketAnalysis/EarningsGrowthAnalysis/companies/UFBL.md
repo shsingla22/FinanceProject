@@ -1,0 +1,63 @@
+# UFBL — UNITED FOODBRANDS LIMITED
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS a loss now, sales +40.9% on the same quarter a year earlier; EPS — a year over 3 years; return on equity -17.5%.** Does not qualify — fails eps latest, excl one offs, pat vs sales, group, eps each year, annual growth, roe.
+
+![quarterly EPS, sales and annual EPS](../charts/UFBL.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 1059). Industry: Restaurants (Leisure Services).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹306 cr | +1.3% | 15% | ₹-7 cr | a loss now | ₹-1.85 | a loss now |
+| Dec 2024 | ₹329 cr | -0.6% | 19% | ₹5 cr | +4.8% | ₹1.16 | +4.5% |
+| Mar 2025 | ₹293 cr | -1.8% | 18% | ₹-21 cr | a loss now | ₹-5.18 | a loss now |
+| Jun 2025 | ₹297 cr | -2.8% | 16% | ₹-17 cr | a loss now | ₹-4.20 | a loss now |
+| Sep 2025 | ₹305 cr | -0.3% | 12% | ₹-22 cr | a loss now | ₹-5.68 | a loss now |
+| Dec 2025 | ₹377 cr | +14.5% | 15% | ₹-8 cr | -251.6% | ₹-1.82 | -256.9% |
+| Mar 2026 | ₹360 cr | +23.1% | 15% | ₹-15 cr | a loss now | ₹-3.43 | a loss now |
+| Jun 2026 | ₹426 cr | +43.4% | 16% | ₹2 cr | a loss a year ago, a profit now | ₹0.79 | a loss a year ago, a profit now |
+| Sep 2026 | ₹429 cr | +40.9% | 14% | ₹-6 cr | a loss now | ₹-1.57 | a loss now |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹507 cr | ₹-92 cr | ₹-26.65 | a loss now | -72.0% |
+| Mar 2022 | ₹861 cr | ₹-25 cr | ₹-6.58 | a loss now | -8.3% |
+| Mar 2023 | ₹1,234 cr | ₹19 cr | ₹4.37 | a loss a year ago, a profit now | 4.3% |
+| Mar 2024 | ₹1,255 cr | ₹-11 cr | ₹-3.43 | -178.5% | -3.3% |
+| Mar 2025 | ₹1,233 cr | ₹-27 cr | ₹-7.11 | a loss now | -7.4% |
+| Mar 2026 | ₹1,339 cr | ₹-62 cr | ₹-15.13 | a loss now | -17.5% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-1.57 against ₹-5.68 in Sep 2025 — a loss now | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss now; Jun 2026 a loss a year ago, a profit now; Sep 2026 a loss now | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹-6 cr against ₹-22 cr, per share a loss now (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹60 cr against ₹38 cr — +58.9%; other income ₹5 cr of a profit before tax of ₹-8 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 14% against 12% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 14% against 12% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: sales +40.9%; PAT a loss now | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — n/a |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | a loss in one of the quarters compared: no growth rate to compare | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹429 cr against ₹305 cr — +40.9% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | a loss in a quarter compared: no growth rate | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | no earlier growth rate to fall from | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Restaurants: 0 other companies strong now | ❌ **fail** |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹4.37 → Mar 2024 ₹-3.43 → Mar 2025 ₹-7.11 → Mar 2026 ₹-15.13 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | a loss in Mar 2026 | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | -17.5% (Mar 2026: profit ₹-59 cr on average equity ₹337 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | -17.5% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | a loss in one of the 4 years | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

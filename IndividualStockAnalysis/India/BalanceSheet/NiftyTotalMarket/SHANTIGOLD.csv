@@ -1,0 +1,34 @@
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,9.0,9.0,9.0,9.0,54.0,72.0,77.0
+Reserves,,42.0,41.0,61.0,88.0,84.0,526.0,701.0
+Borrowings,,116.0,144.0,165.0,211.0,243.0,216.0,428.0
+Other Liabilities,,30.0,20.0,22.0,18.0,24.0,42.0,59.0
+Total Liabilities,,197.0,214.0,257.0,325.0,405.0,856.0,1264.0
+Fixed Assets,,29.0,43.0,42.0,60.0,57.0,59.0,72.0
+CWIP,,14.0,4.0,6.0,8.0,9.0,10.0,18.0
+Investments,,0.0,0.0,0.0,0.0,0.0,0.0,21.0
+Other Assets,,154.0,167.0,208.0,257.0,339.0,787.0,1153.0
+Total Assets,,197.0,214.0,257.0,325.0,405.0,856.0,1264.0
+Land,Fixed Assets,0.0,7.69,7.69,7.69,7.69,7.69,
+Building,Fixed Assets,10.35,6.71,6.71,6.71,2.47,2.47,
+Plant Machinery,Fixed Assets,4.09,5.53,5.78,9.69,11.65,12.16,
+Equipments,Fixed Assets,0.46,0.2,0.2,0.23,0.24,0.25,
+Computers,Fixed Assets,0.76,0.8,0.87,1.11,1.35,2.08,
+Furniture n fittings,Fixed Assets,2.12,1.75,1.76,1.87,1.88,1.9,
+Vehicles,Fixed Assets,3.2,3.2,4.29,7.9,8.04,11.15,
+Intangible Assets,Fixed Assets,0.01,0.01,0.01,0.01,0.01,0.01,0.65
+Other fixed assets,Fixed Assets,15.9,28.0,28.29,41.25,44.27,47.94,
+Gross Block,Fixed Assets,36.89,53.89,55.6,76.46,77.6,85.65,
+Accumulated Depreciation,Fixed Assets,8.11,10.62,13.1,16.26,20.38,26.4,
+Long term Borrowings,Borrowings,20.0,39.0,43.0,35.0,19.0,7.0,8.0
+Short term Borrowings,Borrowings,95.0,103.0,120.0,164.0,214.0,198.0,404.0
+Lease Liabilities,Borrowings,0.0,2.0,2.0,12.0,10.0,11.0,16.0
+Other Borrowings,Borrowings,1.0,0.0,0.0,0.0,-0.0,-0.0,
+Trade Payables,Other Liabilities,3.65,7.68,6.29,4.46,6.07,10.13,26.82
+Advance from Customers,Other Liabilities,4.99,2.36,1.82,0.97,1.92,11.89,
+Other liability items,Other Liabilities,21.1,10.39,13.63,12.62,16.07,19.82,31.75
+Inventories,Other Assets,46.0,85.0,85.0,129.0,134.0,347.0,531.0
+Trade receivables,Other Assets,82.0,70.0,102.0,78.0,182.0,363.0,535.0
+Cash Equivalents,Other Assets,2.0,5.0,11.0,43.0,14.0,49.0,57.0
+Loans n Advances,Other Assets,14.0,0.0,1.0,1.0,1.0,7.0,3.0
+Other asset items,Other Assets,9.0,8.0,9.0,7.0,9.0,21.0,27.0

@@ -1,0 +1,63 @@
+# TARC — TARC Ltd.
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS a loss a year ago, a profit now, sales +1775.0% on the same quarter a year earlier; EPS -2.0% a year over 3 years; return on equity 1.8%.** Does not qualify — fails operations, eps each year, annual growth, roe.
+
+![quarterly EPS, sales and annual EPS](../charts/TARC.png)
+
+**The company.** Nifty Total Market member (rank 933). Industry: Residential, Commercial Projects (Realty).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹4 cr | -85.5% | -566% | ₹-67 cr | -6395.3% | ₹-2.28 | -5800.0% |
+| Dec 2024 | ₹9 cr | +0.5% | -120% | ₹-29 cr | a loss now | ₹-0.97 | a loss now |
+| Mar 2025 | ₹12 cr | +24.7% | -708% | ₹-105 cr | a loss now | ₹-3.54 | a loss now |
+| Jun 2025 | ₹76 cr | +824.4% | -159% | ₹54 cr | a loss a year ago, a profit now | ₹1.84 | a loss a year ago, a profit now |
+| Sep 2025 | ₹7 cr | +59.4% | -519% | ₹-16 cr | a loss now | ₹-0.53 | a loss now |
+| Dec 2025 | ₹38 cr | +310.5% | -47% | ₹-21 cr | a loss now | ₹-0.71 | a loss now |
+| Mar 2026 | ₹209 cr | +1665.7% | -43% | ₹2 cr | a loss a year ago, a profit now | ₹0.05 | a loss a year ago, a profit now |
+| Jun 2026 | ₹217 cr | +186.1% | 19% | ₹23 cr | -58.2% | ₹0.77 | -58.2% |
+| Sep 2026 | ₹129 cr | +1775.0% | -2% | ₹4 cr | a loss a year ago, a profit now | ₹0.15 | a loss a year ago, a profit now |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹191 cr | ₹6 cr | ₹0.21 | no figure | 0.4% |
+| Mar 2022 | ₹251 cr | ₹-233 cr | ₹-7.89 | -3857.1% | -16.1% |
+| Mar 2023 | ₹369 cr | ₹20 cr | ₹0.69 | a loss a year ago, a profit now | 1.5% |
+| Mar 2024 | ₹111 cr | ₹-77 cr | ₹-2.61 | -478.3% | -5.9% |
+| Mar 2025 | ₹34 cr | ₹-231 cr | ₹-7.84 | a loss now | -19.9% |
+| Mar 2026 | ₹330 cr | ₹19 cr | ₹0.65 | a loss a year ago, a profit now | 1.8% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.15 against ₹-0.53 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss a year ago, a profit now; Jun 2026 -58.2%; Sep 2026 a loss a year ago, a profit now | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹4 cr against ₹-16 cr, per share a loss a year ago, a profit now (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹-2 cr against ₹-36 cr — a loss now; other income ₹5 cr of a profit before tax of ₹-13 cr | ❌ **fail** |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: -2% against -519% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin -2% against -519% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: sales +1775.0%; PAT a loss a year ago, a profit now | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — n/a |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | a loss in one of the quarters compared: no growth rate to compare | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹129 cr against ₹7 cr — +1775.0% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | a loss in a quarter compared: no growth rate | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | no earlier growth rate to fall from | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Residential, Commercial Projects: 8 other companies strong now — ABREL (turnaround), PURVA (turnaround), SIGNATURE (turnaround), HORIZONIND (turnaround), KOLTEPATIL (turnaround) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹0.69 → Mar 2024 ₹-2.61 → Mar 2025 ₹-7.84 → Mar 2026 ₹0.65 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded -2.0% a year over 3 years (Mar 2023 ₹0.69 → Mar 2026 ₹0.65) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 1.8% (Mar 2026: profit ₹19 cr on average equity ₹1,052 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 1.8% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | a loss in one of the 4 years | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

@@ -1,0 +1,63 @@
+# HINDPETRO — Hindustan Petroleum Corporation Ltd.
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS -6.1%, sales +33.3% on the same quarter a year earlier; EPS — a year over 3 years; return on equity 30.9%.** Does not qualify — fails eps latest, excl one offs, pat vs sales, decelerating, eps each year.
+
+![quarterly EPS, sales and annual EPS](../charts/HINDPETRO.png)
+
+**The company.** Nifty Total Market member (rank 148). Industry: Refineries & Marketing (Petroleum Products).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹99,957 cr | +4.4% | 2% | ₹143 cr | -97.5% | ₹0.67 | -97.6% |
+| Dec 2024 | ₹110,608 cr | -0.7% | 5% | ₹2,544 cr | +256.8% | ₹11.95 | +256.7% |
+| Mar 2025 | ₹109,633 cr | -4.4% | 5% | ₹3,415 cr | +26.1% | ₹16.05 | +26.1% |
+| Jun 2025 | ₹110,825 cr | -2.7% | 7% | ₹4,111 cr | +548.4% | ₹19.32 | +548.3% |
+| Sep 2025 | ₹100,856 cr | +0.9% | 7% | ₹3,859 cr | +2598.6% | ₹18.14 | +2607.5% |
+| Dec 2025 | ₹115,153 cr | +4.1% | 6% | ₹4,011 cr | +57.7% | ₹18.85 | +57.7% |
+| Mar 2026 | ₹114,937 cr | +4.8% | 8% | ₹6,065 cr | +77.6% | ₹28.50 | +77.6% |
+| Jun 2026 | ₹140,584 cr | +26.9% | -11% | ₹-12,265 cr | -398.3% | ₹-57.64 | -398.3% |
+| Sep 2026 | ₹134,407 cr | +33.3% | 7% | ₹3,625 cr | -6.1% | ₹17.04 | -6.1% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹233,248 cr | ₹10,663 cr | ₹48.83 | +323.1% | 30.9% |
+| Mar 2022 | ₹349,913 cr | ₹7,294 cr | ₹34.28 | -29.8% | 18.4% |
+| Mar 2023 | ₹440,709 cr | ₹-6,980 cr | ₹-32.80 | -195.7% | -19.0% |
+| Mar 2024 | ₹433,857 cr | ₹16,015 cr | ₹75.26 | a loss a year ago, a profit now | 40.5% |
+| Mar 2025 | ₹434,106 cr | ₹6,736 cr | ₹31.66 | -57.9% | 13.7% |
+| Mar 2026 | ₹441,771 cr | ₹18,047 cr | ₹84.81 | +167.9% | 30.9% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹17.04 against ₹18.14 in Sep 2025 — -6.1% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -6.1% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +77.6%; Jun 2026 -398.3%; Sep 2026 -6.1% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹3,625 cr against ₹3,859 cr, per share -6.1% (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹9,048 cr against ₹6,852 cr — +32.0%; other income ₹935 cr of a profit before tax of ₹6,820 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 7% against 7% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 7% against 7% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT -6.1% against sales +33.3% (PAT margin 2.7% against 3.8%) | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 212.7 crore against 212.7 crore a year earlier: +0.0%; EPS -6.1% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | a loss in one of the quarters compared: no growth rate to compare | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹134,407 cr against ₹100,856 cr — +33.3% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | a loss in a quarter compared: no growth rate | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +2607.5%; the last two: Jun 2026 -398.3%, Sep 2026 -6.1% — two quarters of major deceleration | ❌ **fail** |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Refineries & Marketing: 4 other companies strong now — CHENNPETRO (+212.4%), MRPL (+203.1%), IOC (+173.6%), RELIANCE (+40.7%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹-32.80 → Mar 2024 ₹75.26 → Mar 2025 ₹31.66 → Mar 2026 ₹84.81 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | a loss in Mar 2023: no growth rate | — n/a |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 30.9% (Mar 2026: profit ₹18,047 cr on average equity ₹58,350 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 30.9% | ✅ pass |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | a loss in one of the 4 years | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

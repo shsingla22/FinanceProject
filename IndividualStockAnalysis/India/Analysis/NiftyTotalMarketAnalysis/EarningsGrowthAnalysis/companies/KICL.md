@@ -1,0 +1,65 @@
+# KICL — KALYANI INVEST CO LTD
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +78.2%, sales +9.1% on the same quarter a year earlier; EPS -14.1% a year over 3 years; return on equity 0.4%.** Does not qualify — fails sales growth, eps each year, annual growth, roe.
+
+**EPS up more than 70%** in the latest quarter, like three of four of the best performers before they took off.
+
+![quarterly EPS, sales and annual EPS](../charts/KICL.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 1149). Industry: Investment Company (Finance).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹46 cr | +17.9% | 98% | ₹38 cr | +22.6% | ₹88.13 | +23.8% |
+| Dec 2024 | ₹6 cr | +50.0% | 9% | ₹3 cr | -50.0% | ₹7.40 | -46.9% |
+| Mar 2025 | ₹21 cr | +5.0% | 89% | ₹26 cr | -10.3% | ₹58.83 | -12.0% |
+| Jun 2025 | ₹6 cr | +20.0% | -70% | ₹-3 cr | -175.0% | ₹-7.28 | -176.2% |
+| Sep 2025 | ₹44 cr | -4.3% | 62% | ₹19 cr | -50.0% | ₹43.36 | -50.8% |
+| Dec 2025 | ₹7 cr | +16.7% | 36% | ₹2 cr | -33.3% | ₹3.92 | -47.0% |
+| Mar 2026 | ₹22 cr | +4.8% | 87% | ₹19 cr | -26.9% | ₹44.24 | -24.8% |
+| Jun 2026 | ₹6 cr | +0.0% | 17% | ₹1 cr | a loss a year ago, a profit now | ₹1.56 | a loss a year ago, a profit now |
+| Sep 2026 | ₹48 cr | +9.1% | 91% | ₹34 cr | +78.9% | ₹77.25 | +78.2% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹8 cr | ₹35 cr | ₹79.24 | -28.0% | 1.0% |
+| Mar 2022 | ₹31 cr | ₹57 cr | ₹130.96 | +65.3% | 1.1% |
+| Mar 2023 | ₹56 cr | ₹58 cr | ₹133.05 | +1.6% | 1.0% |
+| Mar 2024 | ₹67 cr | ₹70 cr | ₹160.47 | +20.6% | 1.0% |
+| Mar 2025 | ₹78 cr | ₹72 cr | ₹163.88 | +2.1% | 0.8% |
+| Mar 2026 | ₹78 cr | ₹37 cr | ₹84.23 | -48.6% | 0.4% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹77.25 against ₹43.36 in Sep 2025 — +78.2% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +78.2% — over 70%, like three of four of the best performers | ✅ pass |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -24.8%; Jun 2026 a loss a year ago, a profit now; Sep 2026 +78.2% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹34 cr against ₹19 cr, per share +78.2% (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹43 cr against ₹27 cr — +59.3%; other income ₹0 cr of a profit before tax of ₹43 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 91% against 62% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 91% against 62% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +78.9% against sales +9.1% (PAT margin 70.8% against 43.2%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — n/a |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | a loss in one of the quarters compared: no growth rate to compare | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹48 cr against ₹44 cr — +9.1% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | a loss in a quarter compared: no growth rate | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: -24.8%; the last two: Jun 2026 a loss a year ago, a profit now, Sep 2026 +78.2% | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Investment Company: 7 other companies strong now — PILANIINVS (+781.6%), SCILAL (+177.8%), NSIL (+112.9%), JSWHL (+94.8%), TSFINV (+49.3%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹133.05 → Mar 2024 ₹160.47 → Mar 2025 ₹163.88 → Mar 2026 ₹84.23 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded -14.1% a year over 3 years (Mar 2023 ₹133.05 → Mar 2026 ₹84.23) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 0.4% (Mar 2026: profit ₹37 cr on average equity ₹10,054 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 0.4% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.213 on average from its trend (trend -12.6% a year) | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

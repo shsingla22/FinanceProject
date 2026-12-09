@@ -30,17 +30,18 @@ qualify, a **strengthener** adds to the case, and two rules the document states 
 | §1 Sales and earnings both accelerating 3 quarters: hold on | each higher in each of the last 3 quarters | strengthens, marked *hold* |
 | §1 Two quarters of major deceleration | both of the last 2 quarters under half the best of the 4 before (when that was 40%+), 20+ points lower and under 25%; one such quarter is reported, not failed | core |
 | §1 Another strong stock in the group | another company of the same industry with EPS up 25%+ on sales up 20%+ | core |
-| §2 EPS up in each of the last 3 years | the last 4 years' EPS each above the year before | core |
-| §2 25–50%+ annual growth (median 36%) | EPS compounded 25%+ a year over 3 years | core |
-| §2 ROE of at least 17% | latest year's owners' profit ÷ average equity (capital + reserves) | core |
+| §2 EPS up in each of the last 3 years | the last 4 consecutive years' EPS each above the year before | core |
+| §2 25–50%+ annual growth (median 36%) | EPS compounded 25%+ a year over 3 years (a loss turned into a rising profit counts) | core |
+| §2 ROE of at least 17% | latest year's owners' profit ÷ average equity (capital + reserves); negative equity fails | core |
 | §2 ROE 25–50% in superior situations | ≥ 25% | strengthens |
 | §2 Stability | log EPS of 4 years within 0.10 on average of its trend | strengthens |
 
 Every number, and whether it is the document's or this skill's reading of a rule stated in words, is in
 `scripts/config.py`.
 
-**Qualifying.** A company qualifies when the latest-quarter EPS rule and the each-year EPS rule can be judged and no
-core rule fails. The report also lists the near misses (one core rule short), the 70% club, the accelerating and
+**Qualifying.** A company qualifies when no core rule fails and the latest quarter's EPS, the 3 years of EPS, their
+growth, the ROE and the industry group can all be judged — a company does not qualify on rules that could not be
+measured. The report also lists the near misses (one core rule short), the 70% club, the accelerating and
 decelerating, and the industries with the most strong companies.
 
 ## Data
@@ -58,8 +59,9 @@ personal, non-commercial use. Consolidated figures are used; the standalone tabl
 has no consolidated one, too little history in it, or an out-of-date one (the newest table wins).
 
 EPS is restated where the source has not: where the share count implied by profit ÷ EPS jumps 1.5x or more across a
-split or bonus of about that ratio, the earlier EPS is divided by the ratio (each restatement is noted on the
-company's page and in the evaluation).
+split or bonus of about that ratio, the earlier EPS is divided by the ratio; and EPS from before a company listed (a
+demerged business's shell, the capital before a pre-IPO bonus) is put on the listed share count when the two differ
+1.8x or more. Each restatement is noted on the company's page and in the evaluation.
 
 ## Running it
 
@@ -72,6 +74,7 @@ python3 -m pytest -q test_skill.py           # the rules on made-up companies wi
 python3 scan.py                              # every company → the report, a page and a chart each
 python3 scan.py --only CENTUM,SGFIN          # just these pages and charts (the report still covers everyone)
 python3 evaluate.py                          # checks of the data and of the qualifiers (exit 1 on a hard failure)
+python3 ../evals/mutate.py                   # change each rule in turn: a test must fail on every change
 ```
 
 Output, in `Analysis/NiftyTotalMarketAnalysis/EarningsGrowthAnalysis/`:
@@ -85,12 +88,16 @@ Output, in `Analysis/NiftyTotalMarketAnalysis/EarningsGrowthAnalysis/`:
 
 ## Testing
 
-- `scripts/test_skill.py` builds made-up companies whose answer is known — the textbook qualifier, then one company
-  per broken core rule, the seasonal business that a quarter-on-quarter reading would misjudge, a one-off gain, the
-  document's Waste Management (earnings up 75% on sales up 5%), one and two quarters of deceleration, an industry with
-  and without another strong company, a split the source did not restate, a lender's line names — and checks the
-  fetcher's parsing on a page laid out like the source's (and its choice of the view with the newest results). Each rule's threshold and logic was mutated in turn to confirm a test fails.
+- `scripts/test_skill.py` (35 tests, offline) builds made-up companies whose answer is known — the textbook qualifier,
+  then one company per broken core rule, the seasonal business a quarter-on-quarter reading would misjudge, a one-off
+  gain, the document's Waste Management (earnings up 75% on sales up 5%), one and two quarters of deceleration, an
+  industry with and without another strong company, annual years with a gap, an annual turnaround, negative equity, a
+  split the source did not restate, EPS from before a listing, a lender's line names — and checks the fetcher's reading
+  of a page laid out like the source's, its choice of the newest view, a renamed company and the industry on a stub
+  page, and the evaluation's own checks.
+- `evals/mutate.py` changes each threshold and each rule's logic in turn (37 changes) in a copy of the scripts; a test
+  fails on every one.
 - `scripts/evaluate.py` checks the data and the scan apart from the rules: coverage, freshness, OPM against Operating
   Profit ÷ Sales, the source's own YoY profit growth against the figures (each figure under the right quarter), four
   quarters against the year, the implied share count, the restatements, and each qualifier re-worked from the raw
-  files. Exceptions a person has read and explained are in `evals/reviewed_exceptions.csv`.
+  files by separate code. Exceptions a person has read and explained are in `evals/reviewed_exceptions.csv`.

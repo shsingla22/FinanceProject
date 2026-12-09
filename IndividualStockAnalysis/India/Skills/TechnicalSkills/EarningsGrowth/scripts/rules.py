@@ -363,16 +363,25 @@ def group_check(c: Company, peers: list[tuple[str, str, float | None]], level: s
 # ---------------------------------------------------------------- §2 annual earnings
 
 def annual_eps(c: Company) -> list[tuple[str, float]]:
-    """[(year, EPS)] of the last ANNUAL_YEARS + 1 years with an EPS, oldest first."""
+    """[(year, EPS)] of the last ANNUAL_YEARS + 1 years with an EPS, oldest first — consecutive years only: where the
+    source has a gap, the years before it are not used (a company's table can skip years it did not report)."""
+    from data import period_end                              # noqa: PLC0415
     ys = [(p, c.eps_a.get(p)) for p in c.a.periods if c.eps_a.get(p) is not None]
-    return ys[-(K.ANNUAL_YEARS + 1):]
+    out: list[tuple[str, float]] = []
+    for p, e in reversed(ys):
+        if out and not 300 <= (period_end(out[0][0]) - period_end(p)).days <= 460:   # 15-month years happen
+            break
+        out.insert(0, (p, e))
+        if len(out) == K.ANNUAL_YEARS + 1:
+            break
+    return out
 
 
 def eps_each_year(c: Company) -> Check:
     rule = "Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan)."
     ys = annual_eps(c)
     if len(ys) < K.ANNUAL_YEARS + 1:
-        return _na("eps_each_year", G2, rule, f"only {len(ys)} year(s) of EPS on file")
+        return _na("eps_each_year", G2, rule, f"only {len(ys)} consecutive year(s) of EPS on file")
     ok = all(ys[i + 1][1] > ys[i][1] for i in range(K.ANNUAL_YEARS))
     return Check("eps_each_year", G2, rule, " → ".join(f"{p} {money(e)}" for p, e in ys), ok, True)
 
@@ -398,6 +407,9 @@ def annual_growth(c: Company) -> Check:
         z = ys[-1][1] if ys else None
         if ys and len(ys) == K.ANNUAL_YEARS + 1 and z is not None and z <= 0:
             return Check("annual_growth", G2, rule, how, False, True)
+        if len(ys) == K.ANNUAL_YEARS + 1 and ys[0][1] <= 0 < z and all(ys[i + 1][1] > ys[i][1] for i in range(K.ANNUAL_YEARS)):
+            # a loss turned into a profit, higher every year: no rate, but more than any — as a quarter's turnaround
+            return Check("annual_growth", G2, rule, f"{how}, then a profit, higher each year (a turnaround: no rate)", True, True)
         return _na("annual_growth", G2, rule, how)
     return Check("annual_growth", G2, rule, f"EPS compounded {pct(g)} a year over 3 years ({how})", g >= K.ANNUAL_MIN_GROWTH, True, g)
 
@@ -412,8 +424,10 @@ def roe(c: Company) -> tuple[float | None, str, str]:
     eq = lambda p: (c.bs.get("Equity Capital", p) or 0) + (c.bs.get("Reserves", p) or 0) if c.bs.get("Reserves", p) is not None else None  # noqa: E731
     close, open_ = eq(y), eq(year_before(y))
     base = [x for x in (open_, close) if x is not None]
-    if not base or sum(base) / len(base) <= 0:
-        return None, y, "no positive equity on file"
+    if not base:
+        return None, y, "no balance sheet for the year"
+    if sum(base) / len(base) <= 0:
+        return None, y, f"{y}: equity negative ({crore(sum(base) / len(base))} on average) — no return on equity to speak of"
     avg = sum(base) / len(base)
     pr = c.profit_for_eps(c.a, y)
     return pr / avg, y, f"{y}: profit {crore(pr)} on average equity {crore(avg)}"
@@ -423,6 +437,8 @@ def roe_check(c: Company) -> Check:
     rule = "Look for big return on equity: all the really great stocks had ROE of at least 17%."
     r, y, how = roe(c)
     if r is None:
+        if "equity negative" in how:
+            return Check("roe", G2, rule, how, False, True)
         return _na("roe", G2, rule, how)
     return Check("roe", G2, rule, f"{pct(r, False)} ({how})", r >= K.ROE_MIN, True, r)
 
@@ -463,10 +479,14 @@ def checks(c: Company, group: Check | None = None, as_of=None) -> list[Check]:
     return out
 
 
+GATE = ("eps_latest", "eps_each_year", "annual_growth", "roe", "group")   # must be judged, not n/a, to qualify
+
+
 def qualifies(cs: list[Check]) -> bool:
-    """Every core rule passes; the latest quarter's EPS growth and the 3 years of EPS must be judged (not n/a)."""
+    """Every core rule passes, and the latest quarter's EPS growth, the 3 years of EPS, their growth rate, the return on
+    equity and the industry group are judged (not n/a): a company does not qualify on rules that could not be measured."""
     by = {c.key: c for c in cs}
-    if by["eps_latest"].passed is None or by["eps_each_year"].passed is None:
+    if any(by[k].passed is None for k in GATE if k in by):
         return False
     return all(c.passed is not False for c in cs if c.core)
 
@@ -502,10 +522,11 @@ METHOD = [
      "is alone in it) with EPS up 25%+ on sales up 20%+ in its latest quarter"),
     ("§1 Look ahead 2–3 quarters", "Not measured: the data holds reported results, not estimates"),
     ("§1 Avoid big companies with maintainer managements", "Not measured (management); the market-value rank is shown"),
-    ("§2 EPS increased in each of the last 3 years", "Core: the last 4 years' EPS each higher than the year before"),
+    ("§2 EPS increased in each of the last 3 years", "Core: the last 4 consecutive years' EPS each higher than the year before"),
     ("§2 25–50% and higher annual earnings growth rate (median of winners about 36%)",
-     "Core: EPS compounded 25%+ a year over the last 3 years"),
-    ("§2 ROE of at least 17%", "Core: the latest year's profit for shareholders ÷ average equity (capital + reserves) ≥ 17%"),
+     "Core: EPS compounded 25%+ a year over the last 3 years (a loss turned into a profit, higher each year, counts)"),
+    ("§2 ROE of at least 17%", "Core: the latest year's profit for shareholders ÷ average equity (capital + reserves) ≥ 17% "
+     "(negative equity fails)"),
     ("§2 Superior situations: ROE of 25–50%", "Strengthens: ≥ 25%"),
     ("§2 Stability of the past 3 years' earnings",
      "Strengthens: log EPS of the last 4 years within 0.10 on average of its straight-line trend (Skill)"),

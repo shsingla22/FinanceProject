@@ -171,9 +171,30 @@ def period_end(label: str) -> dt.date:
 STALE_DAYS = 200            # a consolidated table whose latest quarter is older than this: read the standalone page too
 
 
-def page_for(symbol: str) -> dict:
-    """Both views of the company's page as needed: {'consolidated': html, 'standalone': html}."""
-    enc = urllib.parse.quote(symbol, safe="")
+BSE_CODE: dict[str, str] = {}      # symbol → BSE code, from the universe (for a page found under another name)
+
+
+def renamed_page(symbol: str) -> str | None:
+    """The page's name when the source has renamed the company (ICICIPRULI → ICICILIFE): its search by the company's
+    BSE code, when that gives exactly one company."""
+    code = BSE_CODE.get(symbol)
+    if not code:
+        return None
+    status, body = get(f"https://www.screener.in/api/company/search/?{urllib.parse.urlencode({'q': code})}", True)
+    if status != 200 or not body:
+        return None
+    try:
+        hits = [h for h in json.loads(body) if h.get("id")]
+    except ValueError:
+        return None
+    m = re.match(r"^/company/([^/]+)/", hits[0].get("url", "")) if len(hits) == 1 else None
+    return urllib.parse.unquote(m.group(1)) if m and m.group(1) != symbol else None
+
+
+def page_for(symbol: str, slug: str | None = None) -> dict:
+    """Both views of the company's page as needed: {'consolidated': html, 'standalone': html} (and 'renamed': the
+    page's name when it is not the symbol)."""
+    enc = urllib.parse.quote(slug or symbol, safe="")
     out = {}
     code, html = get(f"https://www.screener.in/company/{enc}/consolidated/")
     if code == 200 and html and 'id="quarters"' in html:
@@ -186,6 +207,10 @@ def page_for(symbol: str) -> dict:
         code, html = get(f"https://www.screener.in/company/{enc}/")
         if code == 200 and html and 'id="quarters"' in html:
             out["standalone"] = html
+    if not out and slug is None and (other := renamed_page(symbol)):
+        out = page_for(symbol, other)
+        if out:
+            out["renamed"] = other
     return out
 
 
@@ -222,8 +247,15 @@ def one(symbol: str) -> dict:
     pages = page_for(symbol)
     if not pages:
         return {"symbol": symbol, "status": "no_page"}
-    any_page = pages.get("consolidated") or pages.get("standalone")
-    rec = {"symbol": symbol, "status": "ok", "read_at": dt.datetime.now().isoformat(timespec="seconds"), **industry(any_page)}
+    renamed = pages.pop("renamed", "")
+    # the industry: a stub consolidated page (a company with little or nothing consolidated) carries none, so the
+    # standalone page's is used, read for the purpose if need be
+    ind = industry(pages.get("consolidated", "")) or industry(pages.get("standalone", ""))
+    if not ind and "standalone" not in pages:
+        code, html = get(f"https://www.screener.in/company/{urllib.parse.quote(renamed or symbol, safe='')}/")
+        ind = industry(html) if code == 200 and html else {}
+    rec = {"symbol": symbol, "status": "ok", "read_at": dt.datetime.now().isoformat(timespec="seconds"),
+           "source_page": renamed, **ind}
     for sid, outdir in (("quarters", OUT_Q), ("profit-loss", OUT_PL), ("balance-sheet", OUT_BS)):
         got = pick(pages, sid)
         key = {"quarters": "quarters", "profit-loss": "annual_pl", "balance-sheet": "balance_sheet"}[sid]
@@ -258,7 +290,7 @@ def read_csv(path: Path) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
-COMPANY_FIELDS = ["symbol", "status", "read_at", "quarters", "annual_pl", "balance_sheet", "broad_industry",
+COMPANY_FIELDS = ["symbol", "status", "read_at", "source_page", "quarters", "annual_pl", "balance_sheet", "broad_industry",
                   "broad_industry_code", "industry", "industry_code", "sector", "sector_code", "broad_sector",
                   "broad_sector_code", "quarters_schedules", "annual_pl_schedules", "balance_sheet_schedules"]
 
@@ -299,7 +331,9 @@ def main() -> None:
     ap.add_argument("--again", action="store_true")
     ap.add_argument("--workers", type=int, default=3)
     args = ap.parse_args()
-    symbols = [r["symbol"] for r in read_csv(UNIVERSE)]
+    uni = read_csv(UNIVERSE)
+    symbols = [r["symbol"] for r in uni]
+    BSE_CODE.update({r["symbol"]: (r.get("bse_code") or "").strip() for r in uni})
     OUT_Q.mkdir(parents=True, exist_ok=True)
     recs = {r["symbol"]: r for r in read_csv(OUT_Q / "_companies.csv")}
     today = dt.date.today().isoformat()

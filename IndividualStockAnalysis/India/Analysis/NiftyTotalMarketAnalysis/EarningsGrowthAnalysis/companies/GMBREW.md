@@ -1,0 +1,65 @@
+# GMBREW — G M BREWERIES LTD
+
+*Earnings-growth skill · results to Sep 2026 (standalone figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +12.6%, sales +18.2% on the same quarter a year earlier; EPS +16.2% a year over 3 years; return on equity 15.6%.** Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, sales growth, eps each year, annual growth, roe.
+
+**One quarter of major deceleration** (the latest): the document waits for a second before turning negative.
+
+![quarterly EPS, sales and annual EPS](../charts/GMBREW.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 1137). Industry: Breweries & Distilleries (Beverages).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹149 cr | -2.0% | 18% | ₹22 cr | +0.0% | ₹9.48 | -3.4% |
+| Dec 2024 | ₹166 cr | +5.7% | 18% | ₹22 cr | -4.3% | ₹9.62 | -2.9% |
+| Mar 2025 | ₹169 cr | +5.6% | 17% | ₹60 cr | -31.0% | ₹26.46 | -30.4% |
+| Jun 2025 | ₹163 cr | +7.2% | 19% | ₹26 cr | +4.0% | ₹11.32 | +3.7% |
+| Sep 2025 | ₹181 cr | +21.5% | 25% | ₹35 cr | +59.1% | ₹15.27 | +61.1% |
+| Dec 2025 | ₹202 cr | +21.7% | 26% | ₹42 cr | +90.9% | ₹18.39 | +91.2% |
+| Mar 2026 | ₹202 cr | +19.5% | 26% | ₹54 cr | -10.0% | ₹23.67 | -10.5% |
+| Jun 2026 | ₹200 cr | +22.7% | 23% | ₹38 cr | +46.2% | ₹16.52 | +45.9% |
+| Sep 2026 | ₹214 cr | +18.2% | 23% | ₹39 cr | +11.4% | ₹17.20 | +12.6% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹340 cr | ₹80 cr | ₹35.13 | +18.0% | 17.1% |
+| Mar 2022 | ₹458 cr | ₹93 cr | ₹40.95 | +16.6% | 17.0% |
+| Mar 2023 | ₹594 cr | ₹100 cr | ₹43.80 | +7.0% | 15.7% |
+| Mar 2024 | ₹615 cr | ₹152 cr | ₹66.46 | +51.7% | 20.2% |
+| Mar 2025 | ₹637 cr | ₹129 cr | ₹56.48 | -15.0% | 14.7% |
+| Mar 2026 | ₹748 cr | ₹157 cr | ₹68.64 | +21.5% | 15.6% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹17.20 against ₹15.27 in Sep 2025 — +12.6% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +12.6% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -10.5%; Jun 2026 +45.9%; Sep 2026 +12.6% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹39 cr against ₹35 cr, per share +12.6% (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹50 cr against ₹45 cr — +11.1%; other income ₹4 cr of a profit before tax of ₹53 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 23% against 25% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 23% against 25% a year earlier — deteriorating | ❌ **fail** |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +11.4% against sales +18.2% (PAT margin 18.2% against 19.3%) | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 2.3 crore against 2.3 crore a year earlier: -0.0%; EPS +12.6% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +12.6% against an average of +42.2% over the 3 quarters before (+91.2%, -10.5%, +45.9%) | ❌ **fail** |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹214 cr against ₹181 cr — +18.2% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +91.2% → -10.5% → +45.9% → +12.6%; sales +21.7% → +19.5% → +22.7% → +18.2% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +91.2%; the last two: Jun 2026 +45.9%, Sep 2026 +12.6% — one quarter of major deceleration (the latest): wait for the next | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Breweries & Distilleries: 1 other company strong now — UBL (+190.9%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹43.80 → Mar 2024 ₹66.46 → Mar 2025 ₹56.48 → Mar 2026 ₹68.64 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +16.2% a year over 3 years (Mar 2023 ₹43.80 → Mar 2026 ₹68.64) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 15.6% (Mar 2026: profit ₹157 cr on average equity ₹1,008 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 15.6% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.098 on average from its trend (trend +12.6% a year) | ✅ pass |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

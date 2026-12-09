@@ -1,23 +1,23 @@
-,parent_line_item,Mar 2023,Mar 2024,Mar 2025
-Sales,,1386.0,1733.0,2103.0
-Expenses,,1003.0,1006.0,1262.0
-Operating Profit,,383.0,727.0,841.0
-OPM %,,28.0,42.0,40.0
-Other Income,,13.0,37.0,75.0
-Interest,,0.0,0.0,0.0
-Depreciation,,29.0,32.0,33.0
-Profit before tax,,367.0,733.0,882.0
-Tax %,,19.0,31.0,24.0
-Net Profit,,297.0,503.0,667.0
-EPS in Rs,,4.15,7.05,9.34
-Dividend Payout %,,0.0,0.0,45.0
-Material Cost %,Expenses,2.39,1.82,1.46
-Employee Cost %,Expenses,49.92,36.82,28.94
-Other Expenses %,Expenses,20.07,19.41,29.61
-Exceptional items,Other Income,0.0,0.0,0.0
-Other income normal,Other Income,13.0,37.0,75.0
-Exceptional items AT,Net Profit,0.0,0.0,0.0
-Profit excl Excep,Net Profit,297.0,503.0,667.0
-Profit for PE,Net Profit,297.0,503.0,667.0
-Profit for EPS,Net Profit,297.0,503.0,667.0
-Profit Growth %,Net Profit,,70.0,33.0
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026
+Sales,,1489.0,1208.0,1386.0,1733.0,2103.0,2317.0
+Expenses,,1074.0,849.0,1003.0,1006.0,1262.0,1539.0
+Operating Profit,,415.0,359.0,383.0,727.0,841.0,778.0
+OPM %,,28.0,30.0,28.0,42.0,40.0,34.0
+Other Income,,20.0,30.0,13.0,37.0,75.0,81.0
+Interest,,0.0,0.0,0.0,0.0,0.0,0.0
+Depreciation,,20.0,23.0,29.0,32.0,33.0,35.0
+Profit before tax,,414.0,366.0,367.0,733.0,882.0,824.0
+Tax %,,24.0,23.0,19.0,31.0,24.0,26.0
+Net Profit,,317.0,282.0,297.0,503.0,667.0,613.0
+EPS in Rs,,4.44,3.95,4.15,7.05,9.34,8.59
+Dividend Payout %,,30.0,0.0,24.0,0.0,0.0,0.0
+Material Cost %,Expenses,1.48,2.78,2.39,1.82,1.46,1.22
+Employee Cost %,Expenses,37.07,47.24,50.38,36.95,29.09,32.28
+Other Expenses %,Expenses,33.58,20.25,19.6,19.27,29.46,32.93
+Exceptional items,Other Income,0.0,0.0,0.0,0.0,-0.0,0.0
+Other income normal,Other Income,20.0,30.0,13.0,37.0,75.0,81.0
+Exceptional items AT,Net Profit,0.0,0.0,0.0,0.0,-0.0,0.0
+Profit excl Excep,Net Profit,317.0,282.0,297.0,503.0,667.0,613.0
+Profit for PE,Net Profit,317.0,282.0,297.0,503.0,667.0,613.0
+Profit for EPS,Net Profit,317.0,282.0,297.0,503.0,667.0,613.0
+Profit Growth %,Net Profit,,-11.0,5.0,70.0,33.0,-8.0

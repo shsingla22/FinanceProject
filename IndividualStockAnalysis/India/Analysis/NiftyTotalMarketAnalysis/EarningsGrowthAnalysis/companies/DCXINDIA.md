@@ -1,0 +1,63 @@
+# DCXINDIA — DCX SYSTEMS LIMITED
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS a loss now, sales -27.3% on the same quarter a year earlier; EPS — a year over 3 years; return on equity -0.6%.** Does not qualify — fails eps latest, excl one offs, operations, pat vs sales, sales growth, eps each year, annual growth, roe.
+
+![quarterly EPS, sales and annual EPS](../charts/DCXINDIA.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 1214). Industry: Aerospace & Defense (Aerospace & Defense).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹196 cr | -36.7% | -2% | ₹5 cr | -73.7% | ₹0.47 | -77.1% |
+| Dec 2024 | ₹200 cr | +0.9% | 2% | ₹10 cr | -25.2% | ₹0.90 | -34.8% |
+| Mar 2025 | ₹550 cr | -26.3% | 2% | ₹21 cr | -37.2% | ₹1.86 | -37.2% |
+| Jun 2025 | ₹222 cr | +60.9% | 0% | ₹4 cr | +38.1% | ₹0.36 | +38.5% |
+| Sep 2025 | ₹193 cr | -1.4% | -7% | ₹-9 cr | -273.2% | ₹-0.81 | -272.3% |
+| Dec 2025 | ₹121 cr | -39.5% | -4% | ₹-2 cr | -124.3% | ₹-0.22 | -124.4% |
+| Mar 2026 | ₹207 cr | -62.3% | -0% | ₹-0 cr | -101.4% | ₹-0.03 | -101.6% |
+| Jun 2026 | ₹103 cr | -53.6% | -10% | ₹-9 cr | -313.3% | ₹-0.78 | -316.7% |
+| Sep 2026 | ₹140 cr | -27.3% | -1% | ₹-0 cr | a loss now | ₹-0.02 | a loss now |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹641 cr | ₹30 cr | ₹3.82 | — | 63.8% |
+| Mar 2022 | ₹1,102 cr | ₹66 cr | ₹8.48 | +122.0% | 80.5% |
+| Mar 2023 | ₹1,254 cr | ₹72 cr | ₹7.41 | -12.6% | 21.1% |
+| Mar 2024 | ₹1,424 cr | ₹76 cr | ₹6.80 | -8.2% | 9.0% |
+| Mar 2025 | ₹1,084 cr | ₹39 cr | ₹3.49 | -48.7% | 3.1% |
+| Mar 2026 | ₹743 cr | ₹-8 cr | ₹-0.69 | -119.8% | -0.6% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-0.02 against ₹-0.81 in Sep 2025 — a loss now | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -101.6%; Jun 2026 -316.7%; Sep 2026 a loss now | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹-0 cr against ₹-9 cr, per share a loss now (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹-1 cr against ₹-13 cr — a loss now; other income ₹8 cr of a profit before tax of ₹2 cr | ❌ **fail** |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: -1% against -7% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin -1% against -7% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: sales -27.3%; PAT a loss now | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | the share count cannot be read closely enough (a quarterly profit under ₹20 crore, or a loss) | — n/a |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | a loss in one of the quarters compared: no growth rate to compare | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹140 cr against ₹193 cr — -27.3% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | a loss in a quarter compared: no growth rate | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +38.5%; the last two: Jun 2026 -316.7%, Sep 2026 a loss now | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Aerospace & Defense: 11 other companies strong now — IDEAFORGE (turnaround), SIGMAADV (+293.0%), MIDHANI (+115.9%), ASTRAMICRO (+113.5%), AXISCADES (+103.7%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹7.41 → Mar 2024 ₹6.80 → Mar 2025 ₹3.49 → Mar 2026 ₹-0.69 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | a loss in Mar 2026 | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | -0.6% (Mar 2026: profit ₹-8 cr on average equity ₹1,444 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | -0.6% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | a loss in one of the 4 years | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

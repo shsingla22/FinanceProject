@@ -1,0 +1,63 @@
+# TATAPOWER — Tata Power Co. Ltd.
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +48.6%, sales +26.3% on the same quarter a year earlier; EPS +4.0% a year over 3 years; return on equity 10.0%.** Does not qualify — fails margin steady, eps each year, annual growth, roe.
+
+![quarterly EPS, sales and annual EPS](../charts/TATAPOWER.png)
+
+**The company.** Nifty Total Market member (rank 88). Industry: Integrated Power Utilities (Power).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹15,698 cr | -0.3% | 21% | ₹1,093 cr | +7.5% | ₹2.90 | +5.8% |
+| Dec 2024 | ₹15,391 cr | +5.1% | 20% | ₹1,188 cr | +10.4% | ₹3.23 | +8.4% |
+| Mar 2025 | ₹17,096 cr | +7.9% | 19% | ₹1,306 cr | +24.9% | ₹3.26 | +16.4% |
+| Jun 2025 | ₹18,035 cr | +4.3% | 20% | ₹1,262 cr | +6.1% | ₹3.32 | +9.2% |
+| Sep 2025 | ₹15,545 cr | -1.0% | 21% | ₹1,245 cr | +13.9% | ₹2.88 | -0.7% |
+| Dec 2025 | ₹13,948 cr | -9.4% | 22% | ₹1,194 cr | +0.5% | ₹2.42 | -25.1% |
+| Mar 2026 | ₹14,900 cr | -12.8% | 17% | ₹1,416 cr | +8.4% | ₹3.12 | -4.3% |
+| Jun 2026 | ₹19,051 cr | +5.6% | 20% | ₹1,401 cr | +11.0% | ₹3.68 | +10.8% |
+| Sep 2026 | ₹19,636 cr | +26.3% | 19% | ₹1,652 cr | +32.7% | ₹4.28 | +48.6% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹32,703 cr | ₹1,439 cr | ₹3.53 | -6.1% | 5.4% |
+| Mar 2022 | ₹42,816 cr | ₹2,156 cr | ₹5.45 | +54.4% | 7.8% |
+| Mar 2023 | ₹55,109 cr | ₹3,810 cr | ₹10.44 | +91.6% | 13.0% |
+| Mar 2024 | ₹61,449 cr | ₹4,280 cr | ₹11.57 | +10.8% | 12.1% |
+| Mar 2025 | ₹65,478 cr | ₹4,775 cr | ₹12.43 | +7.4% | 11.6% |
+| Mar 2026 | ₹62,429 cr | ₹5,118 cr | ₹11.73 | -5.6% | 10.0% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹4.28 against ₹2.88 in Sep 2025 — +48.6% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +48.6% | ✅ pass |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -4.3%; Jun 2026 +10.8%; Sep 2026 +48.6% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹1,276 cr against ₹919 cr, per share +38.8% (exceptional items after tax ₹90 cr in Sep 2026, ₹0 cr in Sep 2025) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹3,667 cr against ₹3,302 cr — +11.1%; other income ₹1,184 cr of a profit before tax of ₹2,180 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 19% against 21% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 19% against 21% a year earlier — deteriorating | ❌ **fail** |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +32.7% against sales +26.3% (PAT margin 8.4% against 8.0%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 319.2 crore against 319.1 crore a year earlier: +0.0%; EPS +48.6% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +48.6% against an average of -6.2% over the 3 quarters before (-25.1%, -4.3%, +10.8%) | ✅ pass |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹19,636 cr against ₹15,545 cr — +26.3% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS -25.1% → -4.3% → +10.8% → +48.6%; sales -9.4% → -12.8% → +5.6% → +26.3% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +9.2%; the last two: Jun 2026 +10.8%, Sep 2026 +48.6% | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Integrated Power Utilities: 1 other company strong now — ADANIPOWER (+134.6%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹10.44 → Mar 2024 ₹11.57 → Mar 2025 ₹12.43 → Mar 2026 ₹11.73 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +4.0% a year over 3 years (Mar 2023 ₹10.44 → Mar 2026 ₹11.73) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 10.0% (Mar 2026: profit ₹3,747 cr on average equity ₹37,654 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 10.0% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.040 on average from its trend (trend +4.3% a year) | ✅ pass |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

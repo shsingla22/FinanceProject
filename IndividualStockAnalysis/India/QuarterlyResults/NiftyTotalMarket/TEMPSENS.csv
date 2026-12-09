@@ -1,0 +1,21 @@
+,parent_line_item,Jun 2025,Sep 2025,Mar 2026,Jun 2026,Sep 2026
+Sales,,89.0,102.0,133.0,119.0,136.0
+Expenses,,68.0,79.0,105.0,95.0,111.0
+Operating Profit,,21.0,22.0,29.0,24.0,25.0
+OPM %,,23.0,22.0,22.0,20.0,18.0
+Other Income,,2.0,4.0,4.0,3.0,3.0
+Interest,,1.0,1.0,1.0,1.0,1.0
+Depreciation,,3.0,3.0,4.0,4.0,4.0
+Profit before tax,,18.0,21.0,28.0,21.0,23.0
+Tax %,,24.0,25.0,25.0,24.0,16.0
+Net Profit,,14.0,16.0,21.0,16.0,19.0
+EPS in Rs,,1.65,1.88,2.45,1.88,2.2
+Material Cost %,Expenses,51.0,53.0,56.0,53.0,56.0
+Employee Cost %,Expenses,16.0,16.0,13.0,17.0,16.0
+Other Expenses %,Expenses,10.0,9.0,9.0,10.0,10.0
+Other income normal,Other Income,2.43,3.86,4.29,2.84,3.32
+Minority share,Net Profit,-0.77,-0.99,-1.35,-1.06,-1.01
+Profit excl Excep,Net Profit,14.08,16.17,21.09,16.26,19.44
+Profit for PE,Net Profit,13.31,15.18,19.74,15.2,18.43
+Profit for EPS,Net Profit,13.31,15.18,19.74,15.2,18.43
+YOY Profit Growth %,Net Profit,,,,14.2,21.41

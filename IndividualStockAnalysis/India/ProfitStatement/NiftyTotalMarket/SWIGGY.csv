@@ -9,13 +9,11 @@ Depreciation,,217.0,221.0,170.0,286.0,421.0,612.0,1217.0
 Profit before tax,,-3908.0,-1612.0,-3629.0,-4179.0,-2350.0,-3117.0,-4154.0
 Tax %,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 Net Profit,,-3920.0,-1617.0,-3629.0,-4179.0,-2350.0,-3117.0,-4154.0
-EPS in Rs,,-13.63,-15.05,-14.01,,,,
+EPS in Rs,,,,,,,-13.63,-15.05
 Dividend Payout %,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-Sales Growth %,Sales,,-27.0,124.0,45.0,36.0,35.0,51.0
 Material Cost %,Expenses,10.0,22.0,40.0,41.0,41.0,39.0,44.0
-Manufacturing Cost %,Expenses,4.0,3.0,6.0,6.0,4.0,6.0,6.0
 Employee Cost %,Expenses,35.0,43.0,30.0,26.0,18.0,17.0,12.0
-Other Cost %,Expenses,161.0,83.0,89.0,79.0,57.0,57.0,52.0
+Other Expenses %,Expenses,165.0,86.0,94.0,85.0,61.0,62.0,59.0
 Exceptional items,Other Income,-42.0,-148.0,-110.0,-12.0,-46.0,-10.0,-6.0
 Other income normal,Other Income,260.0,129.0,349.0,450.0,387.0,394.0,504.0
 Profit from Associates,Net Profit,-12.0,-5.0,0.0,0.0,0.0,0.0,0.0

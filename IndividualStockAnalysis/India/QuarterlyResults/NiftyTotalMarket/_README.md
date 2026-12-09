@@ -11,10 +11,11 @@ members, the rest of the 1,250 largest Indian companies by market value, and any
   breakdowns with their parent in `parent_line_item` (Expenses; Other Income; Net Profit: Exceptional items AT,
   Profit excl Excep, Profit for PE, Profit for EPS, Minority share, YOY Profit Growth %). Columns are the 13 quarters
   shown, oldest first (`Sep 2023 … Sep 2026`). ₹ crore; EPS ₹; percentages as percent.
-- `_companies.csv` — one row per company: the read's status and time, the basis of each table
+- `_companies.csv` — one row per company: the read's status and time, the source page read when the source has renamed
+  the company (`source_page`: ICICIPRULI → ICICILIFE, MAHSCOOTER → BAJAJNIV, found by BSE code), the basis of each table
   (`consolidated` / `standalone`, with why), its number of periods, the broad industry and industry (with the source's
   codes), and which breakdowns were read.
-- `_all_quarterly_results_long.csv` — every company in long format: `nse_symbol, quarter, line_item, parent_line_item, value`.
+- `_all_quarterly_results_long.csv` — every company in long format: `nse_symbol, year, line_item, parent_line_item, value` (`year` holds the quarter, named as in the other folders' long files).
 - `_fetch_log.csv` — per-company status.
 
 ## Source

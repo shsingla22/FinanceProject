@@ -1,0 +1,34 @@
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,7.0,41.0,62.0,69.0,74.0,96.0,97.0
+Reserves,,-7.0,36.0,244.0,307.0,183.0,862.0,422.0
+Borrowings,,7.0,203.0,306.0,583.0,660.0,382.0,154.0
+Other Liabilities,,5.0,100.0,275.0,667.0,947.0,476.0,94.0
+Total Liabilities,,12.0,380.0,887.0,1626.0,1863.0,1817.0,766.0
+Fixed Assets,,4.0,255.0,734.0,1432.0,1612.0,1268.0,268.0
+CWIP,,2.0,0.0,3.0,10.0,0.0,0.0,0.0
+Investments,,0.0,0.0,0.0,5.0,5.0,394.0,392.0
+Other Assets,,6.0,125.0,150.0,180.0,246.0,155.0,106.0
+Total Assets,,12.0,380.0,887.0,1626.0,1863.0,1817.0,766.0
+Building,Fixed Assets,1.0,1.0,96.0,125.0,133.0,80.0,
+Plant Machinery,Fixed Assets,0.0,0.0,0.0,0.0,1.0,1.0,
+Equipments,Fixed Assets,0.0,0.0,5.0,8.0,13.0,14.0,
+Computers,Fixed Assets,1.0,3.0,3.0,4.0,5.0,4.0,
+Furniture n fittings,Fixed Assets,0.0,0.0,10.0,18.0,24.0,26.0,
+Vehicles,Fixed Assets,0.0,1.0,2.0,6.0,2.0,1.0,
+Intangible Assets,Fixed Assets,2.0,200.0,532.0,1050.0,1497.0,1224.0,208.0
+Other fixed assets,Fixed Assets,0.0,66.0,164.0,320.0,329.0,246.0,
+Gross Block,Fixed Assets,4.0,271.0,813.0,1532.0,2003.0,1596.0,
+Accumulated Depreciation,Fixed Assets,0.0,16.0,79.0,100.0,392.0,329.0,
+Long term Borrowings,Borrowings,0.0,121.0,221.0,146.0,431.0,287.0,140.0
+Short term Borrowings,Borrowings,6.0,83.0,10.0,305.0,82.0,14.0,7.0
+Lease Liabilities,Borrowings,1.0,0.0,75.0,132.0,146.0,81.0,7.0
+Preference Capital,Borrowings,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Other Borrowings,Borrowings,0.0,0.0,0.0,-0.0,-0.0,-0.0,
+Trade Payables,Other Liabilities,3.0,35.0,28.0,48.0,60.0,39.0,42.0
+Advance from Customers,Other Liabilities,0.0,0.0,1.0,20.0,12.0,6.0,
+Other liability items,Other Liabilities,1.0,64.0,246.0,598.0,875.0,431.0,52.0
+Inventories,Other Assets,1.0,1.0,1.0,2.0,3.0,3.0,2.0
+Trade receivables,Other Assets,0.0,3.0,6.0,39.0,46.0,34.0,21.0
+Cash Equivalents,Other Assets,0.0,76.0,87.0,29.0,76.0,30.0,11.0
+Loans n Advances,Other Assets,1.0,15.0,17.0,22.0,21.0,20.0,6.0
+Other asset items,Other Assets,3.0,30.0,39.0,88.0,101.0,69.0,66.0

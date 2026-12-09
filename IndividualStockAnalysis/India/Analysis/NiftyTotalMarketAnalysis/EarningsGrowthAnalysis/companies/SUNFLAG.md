@@ -1,0 +1,63 @@
+# SUNFLAG — SUNFLAG IRON AND STEEL CO
+
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+
+**Sep 2026: EPS +28.9%, sales +15.3% on the same quarter a year earlier; EPS -43.4% a year over 3 years; return on equity 2.3%.** Does not qualify — fails sales growth, eps each year, annual growth, roe.
+
+![quarterly EPS, sales and annual EPS](../charts/SUNFLAG.png)
+
+**The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 684). Industry: Iron & Steel Products (Industrial Products).
+
+## Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹866 cr | +0.9% | 11% | ₹41 cr | +5.1% | ₹2.26 | +5.1% |
+| Dec 2024 | ₹892 cr | +4.4% | 12% | ₹50 cr | +38.9% | ₹2.78 | +39.0% |
+| Mar 2025 | ₹883 cr | -3.9% | 11% | ₹43 cr | +0.0% | ₹2.40 | +0.8% |
+| Jun 2025 | ₹1,023 cr | +14.3% | 12% | ₹63 cr | +125.0% | ₹3.47 | +123.9% |
+| Sep 2025 | ₹973 cr | +12.4% | 10% | ₹46 cr | +12.2% | ₹2.53 | +11.9% |
+| Dec 2025 | ₹942 cr | +5.6% | 14% | ₹60 cr | +20.0% | ₹3.33 | +19.8% |
+| Mar 2026 | ₹1,001 cr | +13.4% | 12% | ₹34 cr | -20.9% | ₹1.90 | -20.8% |
+| Jun 2026 | ₹1,079 cr | +5.5% | 11% | ₹66 cr | +4.8% | ₹3.66 | +5.5% |
+| Sep 2026 | ₹1,122 cr | +15.3% | 11% | ₹59 cr | +28.3% | ₹3.26 | +28.9% |
+
+## Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹1,892 cr | ₹141 cr | ₹7.80 | +52.6% | 9.7% |
+| Mar 2022 | ₹2,698 cr | ₹217 cr | ₹12.04 | +54.4% | 13.2% |
+| Mar 2023 | ₹3,488 cr | ₹1,115 cr | ₹61.89 | +414.0% | 43.8% |
+| Mar 2024 | ₹3,415 cr | ₹144 cr | ₹7.96 | -87.1% | 3.4% |
+| Mar 2025 | ₹3,536 cr | ₹162 cr | ₹8.99 | +12.9% | 2.3% |
+| Mar 2026 | ₹3,939 cr | ₹202 cr | ₹11.23 | +24.9% | 2.3% |
+
+## The rules, one by one
+
+Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, the skill's reading of it is in `config.py` and in `HOW_THE_SKILL_WORKS.md`.
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.26 against ₹2.53 in Sep 2025 — +28.9% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +28.9% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -20.8%; Jun 2026 +5.5%; Sep 2026 +28.9% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹59 cr against ₹46 cr, per share +28.9% (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹119 cr against ₹101 cr — +17.8%; other income ₹5 cr of a profit before tax of ₹79 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 11% against 10% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 11% against 10% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +28.3% against sales +15.3% (PAT margin 5.3% against 4.7%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 18.1 crore against 18.2 crore a year earlier: -0.5%; EPS +28.9% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +28.9% against an average of +1.5% over the 3 quarters before (+19.8%, -20.8%, +5.5%) | ✅ pass |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹1,122 cr against ₹973 cr — +15.3% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +19.8% → -20.8% → +5.5% → +28.9%; sales +5.6% → +13.4% → +5.5% → +15.3% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +123.9%; the last two: Jun 2026 +5.5%, Sep 2026 +28.9% — the earlier quarter decelerated, the latest did not | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Iron & Steel Products: 12 other companies strong now — AEROFLEX (+150.9%), MANINDS (+121.7%), JAYNECOIND (+119.4%), SAMBHV (+99.0%), SHYAMMETL (+88.4%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹61.89 → Mar 2024 ₹7.96 → Mar 2025 ₹8.99 → Mar 2026 ₹11.23 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded -43.4% a year over 3 years (Mar 2023 ₹61.89 → Mar 2026 ₹11.23) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 2.3% (Mar 2026: profit ₹202 cr on average equity ₹8,819 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 2.3% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.568 on average from its trend (trend -39.3% a year) | ❌ **fail** |
+
+*Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

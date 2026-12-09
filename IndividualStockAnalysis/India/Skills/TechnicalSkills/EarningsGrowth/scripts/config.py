@@ -53,5 +53,9 @@ SPLIT_RATIO_MIN = 1.5          # SKILL: a share count up 1.5x or more between tw
                                #        about that ratio in between (the price store's corporate actions), is a quarter
                                #        the source did not restate: its EPS is divided by the ratio
 SPLIT_RATIO_TOL = 0.15         #        … "about": within 15% of the action's ratio
+LISTING_RATIO_MIN = 1.8        # SKILL: results from before a company listed are put on the listed share count when their
+                               #        share count differs from it 1.8x or more (a pre-IPO bonus is usually 2x or more,
+                               #        a demerged business's shell capital far more); an IPO's fresh issue — real
+                               #        dilution of those who buy — is rarely that large and is left alone
 STALE_QUARTER_DAYS = 200       # SKILL: a latest quarter ending more than 200 days before the run is reported as stale
                                #        (results are due 45 days after a quarter, 60 after the year)

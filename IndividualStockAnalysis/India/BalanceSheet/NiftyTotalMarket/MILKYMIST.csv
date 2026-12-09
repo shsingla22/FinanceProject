@@ -1,0 +1,35 @@
+,parent_line_item,Mar 2021,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,4.0,4.0,4.0,4.0,126.0,128.0,154.0
+Reserves,,100.0,150.0,178.0,282.0,201.0,334.0,2216.0
+Borrowings,,464.0,545.0,804.0,1035.0,1380.0,1671.0,905.0
+Other Liabilities,,121.0,125.0,207.0,286.0,440.0,536.0,595.0
+Total Liabilities,,688.0,823.0,1193.0,1606.0,2147.0,2669.0,3870.0
+Fixed Assets,,528.0,561.0,803.0,1136.0,1333.0,1663.0,2031.0
+CWIP,,8.0,69.0,149.0,95.0,241.0,371.0,73.0
+Investments,,0.0,0.0,0.0,7.0,7.0,7.0,7.0
+Other Assets,,152.0,193.0,241.0,368.0,567.0,627.0,1759.0
+Total Assets,,688.0,823.0,1193.0,1606.0,2147.0,2669.0,3870.0
+Land,Fixed Assets,20.53,25.27,26.4,125.9,132.81,182.59,
+Building,Fixed Assets,0.0,114.35,184.98,226.78,268.71,304.66,
+Plant Machinery,Fixed Assets,461.24,0.0,0.0,0.0,1322.43,1701.48,
+Equipments,Fixed Assets,3.58,581.7,814.94,1104.61,2.29,3.03,
+Computers,Fixed Assets,3.71,4.46,5.48,5.92,6.62,7.84,
+Furniture n fittings,Fixed Assets,0.0,0.0,0.0,3.93,37.66,37.84,
+Vehicles,Fixed Assets,51.21,54.79,67.49,93.25,120.68,140.94,
+Intangible Assets,Fixed Assets,0.0,0.0,0.0,0.0,1.3,1.3,11.32
+Other fixed assets,Fixed Assets,17.83,24.64,26.39,2.89,3.06,12.55,
+Gross Block,Fixed Assets,558.1,805.21,1125.68,1563.28,1895.56,2392.23,
+Accumulated Depreciation,Fixed Assets,30.23,244.21,322.19,427.38,562.99,729.33,
+Long term Borrowings,Borrowings,353.0,396.0,626.0,718.0,1030.0,1236.0,815.0
+Short term Borrowings,Borrowings,111.0,149.0,178.0,316.0,343.0,430.0,85.0
+Lease Liabilities,Borrowings,0.0,0.0,0.0,0.0,5.0,5.0,5.0
+Preference Capital,Borrowings,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+Other Borrowings,Borrowings,0.0,0.0,0.0,0.0,-0.0,0.0,
+Trade Payables,Other Liabilities,20.0,21.0,29.0,47.0,96.0,110.0,130.0
+Advance from Customers,Other Liabilities,1.0,1.0,1.0,0.0,0.0,0.0,
+Other liability items,Other Liabilities,100.0,103.0,177.0,239.0,345.0,426.0,466.0
+Inventories,Other Assets,78.0,67.0,104.0,207.0,261.0,342.0,432.0
+Trade receivables,Other Assets,39.0,66.0,73.0,81.0,101.0,177.0,275.0
+Cash Equivalents,Other Assets,2.0,7.0,12.0,16.0,21.0,14.0,878.0
+Loans n Advances,Other Assets,3.0,2.0,3.0,0.0,15.0,31.0,16.0
+Other asset items,Other Assets,31.0,50.0,48.0,64.0,169.0,64.0,159.0

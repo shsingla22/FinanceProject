@@ -1,0 +1,35 @@
+,parent_line_item,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Equity Capital,,57.0,57.0,57.0,57.0,57.0,57.0
+Reserves,,236.0,281.0,313.0,401.0,508.0,535.0
+Borrowings,,182.0,192.0,216.0,191.0,155.0,198.0
+Other Liabilities,,537.0,543.0,487.0,459.0,549.0,585.0
+Total Liabilities,,1012.0,1072.0,1073.0,1107.0,1269.0,1375.0
+Fixed Assets,,281.0,307.0,354.0,380.0,376.0,373.0
+CWIP,,10.0,9.0,0.0,0.0,0.0,2.0
+Investments,,0.0,0.0,0.0,0.0,0.0,0.0
+Other Assets,,720.0,757.0,718.0,728.0,893.0,1000.0
+Total Assets,,1012.0,1072.0,1073.0,1107.0,1269.0,1375.0
+Land,Fixed Assets,13.77,13.77,13.77,13.77,18.71,
+Building,Fixed Assets,45.42,50.53,59.47,67.22,67.64,
+Plant Machinery,Fixed Assets,208.08,233.87,273.77,325.6,353.15,
+Equipments,Fixed Assets,0.01,0.01,0.01,0.01,0.01,
+Computers,Fixed Assets,3.99,3.96,6.08,7.39,8.59,
+Furniture n fittings,Fixed Assets,40.41,39.55,51.91,60.82,68.09,
+Vehicles,Fixed Assets,0.07,0.23,0.23,0.34,0.34,
+Intangible Assets,Fixed Assets,0.0,0.0,27.11,27.11,27.11,23.52
+Other fixed assets,Fixed Assets,7.05,5.89,6.1,6.24,6.39,
+Gross Block,Fixed Assets,318.8,347.81,438.45,508.5,550.03,
+Accumulated Depreciation,Fixed Assets,37.49,41.22,84.03,128.94,174.39,
+Long term Borrowings,Borrowings,86.0,131.0,122.0,131.0,108.0,37.0
+Short term Borrowings,Borrowings,92.0,58.0,91.0,44.0,34.0,142.0
+Lease Liabilities,Borrowings,4.0,3.0,2.0,15.0,13.0,19.0
+Other Borrowings,Borrowings,0.0,0.0,-0.0,0.0,0.0,
+Non controlling int,Other Liabilities,0.0,0.0,0.0,0.0,0.0,0.0
+Trade Payables,Other Liabilities,429.0,428.0,365.0,350.0,420.0,464.0
+Advance from Customers,Other Liabilities,2.0,4.0,2.0,5.0,5.0,
+Other liability items,Other Liabilities,106.0,111.0,120.0,104.0,124.0,121.0
+Inventories,Other Assets,237.0,255.0,286.0,299.0,317.0,376.0
+Trade receivables,Other Assets,257.0,303.0,243.0,291.0,375.0,387.0
+Cash Equivalents,Other Assets,104.0,105.0,104.0,68.0,90.0,96.0
+Loans n Advances,Other Assets,5.0,5.0,12.0,9.0,10.0,5.0
+Other asset items,Other Assets,118.0,88.0,73.0,61.0,100.0,137.0
