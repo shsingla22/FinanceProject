@@ -28,7 +28,8 @@ Budget and for Diwali.
 | `_corporate_actions.csv` | Every action applied or set aside: its factor, where it came from (NSE's stated ratio, the market's ratio for a demerger, or the price when NSE's file is silent), and whether the ex-date's price bears it out |
 | `_corporate_actions_raw.csv` | What NSE's files listed |
 | `_universe.csv` | symbol, ISIN, BSE scrip code, first and last day on file |
-| `_days.csv` | Every day asked for and what each source answered |
+| `_days.csv` | Every day asked for and what each source answered (`pending` for a weekday whose files were not yet published — read again on the next run, never taken for a holiday) |
+| `_listings.csv` | `symbol, isin, company, series, listed` — each company's NSE listing date, from NSE's equity list (`EQUITY_L.csv`), matched by symbol, then ISIN (`--listings`) |
 | `_fetched_at.txt` | When the store was last refreshed |
 
 Prices are stored **as they traded**. `adj_factor` is 1 except on an ex-date,
@@ -59,6 +60,7 @@ python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files
 python3 fetch_price_volume.py --reread-indices    # NSE's index files again
 python3 fetch_price_volume.py --rebuild           # forget the store and read every day again
 python3 fetch_price_volume.py --add CENTUM,XYZ    # keep companies outside the index list too
+python3 fetch_price_volume.py --listings          # NSE's listing date of every company (_listings.csv)
 ```
 
 A company added with `--add` stays in `_added_members.csv` and is refreshed with

@@ -1,6 +1,6 @@
 ---
 name: chart-pattern
-description: Find and judge the chart patterns of "Common chart patterns" in the NiftyTotalMarket companies — seven different patterns (cup with handle, saucer with handle, double bottom, flat base, high tight flag, base on top of base, ascending base), each by its own rules and the document's general rules, with the general market (Nifty 50, Midcap, Smallcap and more) read from NSE's index files. Daily NSE prices and NSE + BSE volume from the exchanges' own files, adjusted for splits and bonuses; a weekly chart with the market beneath and a page per company, and one report.
+description: Find and judge the chart patterns of "Common chart patterns" in the NiftyTotalMarket companies — seven different patterns (cup with handle, saucer with handle, double bottom, flat base, high tight flag, base on top of base, ascending base), each by its own rules and the document's general rules, overlaid with its sections 9–12 (wide and loose structures, faulty patterns, relative strength against the Nifty 500, newer stocks), with the general market (Nifty 50, Midcap, Smallcap and more) read from NSE's index files. Daily NSE prices and NSE + BSE volume from the exchanges' own files, adjusted for splits and bonuses; a weekly chart with the market beneath and a page per company, and one report.
 ---
 
 # ChartPattern skill
@@ -25,7 +25,9 @@ also judged by the general rules.
 Shared rules:
 - **General rules, every pattern** (`rules.py`). Core: a clear and definite uptrend into the base, and a 30%+ prior rise. Strengtheners: tight weeks, volume drying up at the low, and accumulation on weekly volume.
 - **Breakout, every pattern.** A close over the pivot on volume at least 40% above the 50-day average (the document's cup number).
-- **Qualifying.** A pattern qualifies when every core rule passes.
+- **Sections 9–11, every pattern** (`overlay.py`, added to each pattern's own checks — the seven patterns themselves are unchanged). Core: not wide and loose (40%+ deep *and* 6+ months to the last low) · 7+ weeks of consolidation (a flat base 5+, a square box 4–7 weeks ≤ 15% deep; high tight flags excepted) · no heavy selling volume in the base · fewer than three bottoms · the RS line (stock ÷ Nifty 500) not falling throughout the base · an RS decline offset by as long an RS improvement · the stock beating the Nifty 500 over the six months into the base's end. Strengtheners: the RS line improving over the base's last 6 weeks · not a head and shoulders. After a breakout, §11's sell signal: 20%+ above the pivot with the RS line at a 52-week high.
+- **Section 12, newer stocks** (`overlay.py`). NSE's listing date (`PriceVolume/NiftyTotalMarket/_listings.csv`) marks each company listed in the last 15 years (5–10 years: young), and newcomers bouncing back: a 52-week low made in a Nifty 500 correction, the close now 25%+ above it and over a rising 10-week average. The report lists them; it is not a rule a pattern must pass.
+- **Qualifying.** A pattern qualifies when every core rule passes — its own, the general rules and sections 9–11. The report also shows which patterns pass their own rules but are set aside by sections 9–11. Section 9's earnings rule (a drastic increase in earnings) is not measured: the store holds prices and volume only.
 
 ## The general market — `scripts/market.py`
 
@@ -50,6 +52,7 @@ python3 fetch_price_volume.py                     # every day missing, up to tod
 python3 fetch_price_volume.py --reread-indices    # NSE's index files again (all indices, with volume and turnover)
 python3 fetch_price_volume.py --reread-actions    # NSE's corporate-action files again
 python3 fetch_price_volume.py --add CENTUM        # a company outside the index list (kept from then on)
+python3 fetch_price_volume.py --listings          # NSE's listing date of every company (_listings.csv, for section 12)
 ```
 
 The store holds the Nifty Total Market members and the rest of the 1,250 largest
@@ -66,7 +69,7 @@ python3 scan.py --only VARROC,PGIL       # some companies (joins the same day's 
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
 python3 evaluate.py                      # the evaluation
 python3 backtest.py --start 2022-04-01 --end 2025-03-31   # replay the skill day by day over a past period (store Backtest2022to2025)
-python3 -m pytest -q test_skill.py       # 34 offline tests
+python3 -m pytest -q test_skill.py       # 42 offline tests
 ```
 
 Needs `numpy` and `matplotlib`.
@@ -75,7 +78,7 @@ Needs `numpy` and `matplotlib`.
 
 | File | What |
 |---|---|
-| `CHART_PATTERN_REPORT.md` | The general market · the seven patterns at a glance · qualifying breakouts of the last month · qualifying patterns forming now · earlier qualifying breakouts and what followed · near misses by pattern · why each pattern fails · how every rule is read · every company |
+| `CHART_PATTERN_REPORT.md` | The general market · the seven patterns at a glance · qualifying breakouts of the last month · qualifying patterns forming now (with §11's sell signal) · earlier qualifying breakouts and what followed · near misses by pattern · why each pattern fails · what sections 9–11 change · newer stocks (§12) · how every rule is read · every company |
 | `companies/<SYMBOL>.md` | The chart; the market around the stock; where it stands; the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
 | `charts/<SYMBOL>.png` | Price (the pattern drawn on it), weekly volume, and the general market, with corrections shaded |
 | `_patterns.csv`, `chart_pattern_latest.json.gz` | Every pattern found, every rule's result |
@@ -83,7 +86,7 @@ Needs `numpy` and `matplotlib`.
 
 ## Tests and evaluation
 
-- **Tests:** a synthetic price path built to pass each pattern, and variants that break its defining rules (`test_skill.py`).
+- **Tests:** a synthetic price path built to pass each pattern, and variants that break its defining rules; for sections 9–12, paths and markets built to pass and fail each check (`test_skill.py`).
 - **Evaluation:** E1 coverage · E2 NSE vs BSE · E3 corporate actions · E4 a second price source · E5 every breakout of every pattern found forming the day before · E6 what the breakouts did afterwards, by pattern (`evaluate.py`).
 - **Reviewed exceptions** are kept in `evals/reviewed_exceptions.csv`.
 
@@ -101,6 +104,7 @@ See section 14 of HOW_THE_SKILL_WORKS.md:
 - **History** starts on 8 July 2024.
 - **Qualitative rules** (the market's phase, "a little below", "keep making new lows" …) are read with the skill's own numbers.
 - **Breakout volume:** +40% is applied to every pattern.
+- **Relative strength** is read against the Nifty 500 for every company; **listing dates** are NSE's (a company listed earlier on BSE alone counts from its NSE listing).
 - **Overlaps:** one base meeting two patterns' rules is listed once, as the more specific; bases of one kind breaking out together (or forming under one pivot) are listed once.
 
 ## Backtest
@@ -115,3 +119,4 @@ price traded afterwards and the latest close. Prices come from
 `PriceVolume/Backtest2022to2025/` (the exchanges' files from 2020). The report,
 with data checks on every company bought, is written to
 `Analysis/NiftyTotalMarketAnalysis/ChartPatternAnalysis/Backtest_<start>_to_<end>/`.
+The report on file was run before sections 9–12 were added; a new run applies them (the backtest store has no listing file, so section 12 is left out there).

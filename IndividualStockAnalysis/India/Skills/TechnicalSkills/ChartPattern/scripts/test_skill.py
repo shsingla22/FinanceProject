@@ -422,7 +422,100 @@ def test_nested_bases_breaking_out_together_are_listed_once(monkeypatch):
     later_ok = pat("double_bottom", 50, fail("breakout_volume"))
     earlier_ok = pat("double_bottom", 20, fail("breakout_volume"))
     monkeypatch.setattr(S, "PATTERNS", {"m": NS(detect=lambda *a: [wide, narrow, later_ok, earlier_ok])})
+    monkeypatch.setattr(S.OV, "checks", lambda *a: [])                                        # sections 9–11: tested apart
+    for p in (wide, narrow, later_ok, earlier_ok):
+        p.checks = []
     out = S.detect_all(b, None, b.dates[0])
     assert wide in out and narrow not in out                  # more core rules pass before the breakout
     assert later_ok in out and earlier_ok not in out          # a tie (breakout rules aside): the later base
     assert "another base of the same kind" in wide.status and wide.extra["nested"] == [b.dates[40]]
+
+
+# ------------------------------------------------------------- sections 9–12 of the document (overlay.py)
+
+import overlay as OV                                 # noqa: E402
+from types import SimpleNamespace as _NS             # noqa: E402
+
+
+def _base(b: D.Bars, lip: int, key: str = "cup_with_handle", **kw):
+    """A base from day `lip` (its high) to the last day, as overlay.py reads one."""
+    end = len(b) - 1
+    low = lip + int(np.argmin(b.l[lip:end + 1]))
+    peak, cup_low = float(b.h[lip]), float(b.l[low])
+    return _NS(key=key, lip=lip, low=low, hs=None, end=end, peak=peak, cup_low=cup_low,
+               depth=1 - cup_low / peak, extra={}, breakout=None, pivot=None, **kw)
+
+
+def test_wide_and_loose_needs_both_depth_and_time():
+    deep_long = path(UPTREND + [(140, 85.0), (20, 120.0)])        # 43% down, ~6.5 months to the low
+    deep_quick = path(UPTREND + [(40, 85.0), (20, 120.0)])        # as deep, under 2 months
+    assert OV.wide_loose(deep_long, _base(deep_long, 260)).passed is False
+    assert OV.wide_loose(deep_quick, _base(deep_quick, 260)).passed is True
+
+
+def test_consolidation_length_with_its_exceptions():
+    b = path(UPTREND + [(12, 125.0), (13, 145.0)])                # five weeks, ~18% deep
+    assert OV.consolidation(b, _base(b, 260)).passed is False                         # too short for a cup
+    assert OV.consolidation(b, _base(b, 260, key="flat_base")).passed is True         # a flat base may be 5 weeks
+    assert OV.consolidation(b, _base(b, 260, key="high_tight_flag")) is None          # high tight flags excepted
+    box = path(UPTREND + [(12, 138.0), (13, 147.0)])              # five weeks, ~9% deep: a square box
+    assert OV.consolidation(box, _base(box, 260)).passed is True
+    long = path(UPTREND + [(20, 125.0), (20, 145.0)])             # eight weeks
+    assert OV.consolidation(long, _base(long, 260)).passed is True
+
+
+def test_three_bottoms_is_a_red_flag_two_are_not():
+    W = [(15, 110.0), (15, 140.0)]
+    three = path(UPTREND + W * 2 + [(15, 110.0), (15, 145.0)])
+    two = path(UPTREND + W + [(15, 110.0), (15, 145.0)])
+    assert len(OV.bottoms(three, _base(three, 260))) == 3 and OV.three_bottoms(three, _base(three, 260)).passed is False
+    assert len(OV.bottoms(two, _base(two, 260))) == 2 and OV.three_bottoms(two, _base(two, 260)).passed is True
+
+
+def test_heavy_selling_volume_in_the_base():
+    seg = UPTREND + [(10, 140.0), (10, 130.0), (10, 120.0), (10, 128.0), (10, 140.0)]
+    heavy = path(seg, vol=[(0, 1.0), (0, 1.0), (0, 3.0), (0, 3.0), (0, 1.0), (0, 1.0)])
+    calm = path(seg)
+    assert OV.heavy_selling(heavy, _base(heavy, 260)).passed is False
+    assert OV.heavy_selling(calm, _base(calm, 260)).passed is True
+
+
+def test_relative_strength_in_and_before_the_base():
+    b = path(UPTREND + [(30, 140.0), (30, 146.0)])                          # a shallow, sideways base
+    up = {d: 10000 * (1 + 0.004 * i) for i, d in enumerate(b.dates)}     # the market climbing ~0.4% a session
+    down = {d: 10000 * (1 - 0.001 * i) for i, d in enumerate(b.dates)}
+    p = _base(b, 260)
+    lagging = {c.key: c.passed for c in OV.checks(b, p, up)}
+    leading = {c.key: c.passed for c in OV.checks(b, p, down)}
+    assert lagging["rs_in_base"] is False and lagging["rs_outperform"] is False and lagging["rs_improving"] is False
+    assert leading["rs_in_base"] is True and leading["rs_outperform"] is True and leading["rs_improving"] is True
+    blind = {c.key: c.passed for c in OV.checks(b, p, None)}               # no market data: not judged
+    assert blind["rs_in_base"] is None and blind["rs_outperform"] is None and blind["rs_recovery"] is None
+
+
+def test_rs_recovery_must_last_as_long_as_the_decline():
+    b = path([(300, 100.0)] + [(60, 140.0)], start=100.0)                 # flat for 60 weeks, then up 40% in 12 weeks
+    # the market rises 50% over 30 weeks: the RS line falls ~33%, then recovers only 12 weeks
+    x = np.concatenate([np.ones(150), np.linspace(1, 1.5, 150), np.full(60, 1.5)])
+    mkt = {d: 10000 * v for d, v in zip(b.dates, x)}
+    p = _base(b, len(b) - 30)
+    c = OV.rs_recovery(b, p, OV.rs_weekly(b, mkt))
+    assert c.passed is False and "fell" in c.measured
+
+
+def test_extended_from_the_base_with_high_rs_is_the_time_to_sell():
+    b = path(UPTREND + [(30, 125.0), (30, 148.0), (20, 190.0)])
+    flat = {d: 10000.0 for d in b.dates}
+    p = _base(b, 260)
+    p.breakout, p.pivot = 320, 150.0
+    e = OV.extended(b, p, flat)
+    assert e["gain"] > 0.20 and e["rs_at_high"] is True and e["sell"] is True
+    p.pivot = 180.0
+    assert OV.extended(b, p, flat)["sell"] is False
+
+
+def test_newer_stocks_by_listing_date(monkeypatch):
+    monkeypatch.setattr(OV, "_listings", lambda: {"NEW": "2018-06-01", "MID": "2013-01-01", "OLD": "1995-01-01"})
+    assert OV.listing("NEW", "2026-12-08") == {"listed": "2018-06-01", "years": 8.5, "new_issue": True, "young": True}
+    assert OV.listing("MID", "2026-12-08")["new_issue"] is True and OV.listing("MID", "2026-12-08")["young"] is False
+    assert OV.listing("OLD", "2026-12-08")["new_issue"] is False and OV.listing("NONE", "2026-12-08") is None

@@ -142,7 +142,7 @@ def handle_checks(b: Bars, p: Pattern, base_months: float) -> list[R.Check]:
     seg = slice(hs + 1, end + 1)
     lows, highs = b.l[seg], b.h[seg]
     wedge = len(lows) >= 4 and slope(lows) > 0 and slope(highs) > 0
-    c.append(R.Check("no_wedge", "Handle", "Upward wedging of the handle is error prone.",
+    c.append(R.Check("no_wedge", "Handle", "Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern).",
                      "too short to judge" if len(lows) < 4 else
                      f"lows {'rising' if slope(lows) > 0 else 'falling or flat'}, highs {'rising' if slope(highs) > 0 else 'falling or flat'}",
                      None if len(lows) < 4 else not wedge, True))

@@ -103,3 +103,43 @@ ASC_PULLBACK = (0.10, 0.20)  # "Three 10%-20% pullbacks"
 ASC_ZIGZAG = 0.08            # SKILL: a swing of 8% or more makes a high or a low (finds the pullbacks)
 ASC_WEEKS = (9, 18)          # SKILL: the examples are 11- and 13-week bases
 ASC_MARKET_DOWN = 0.02       # SKILL: "each pull back occurs due to the general market declining" — the Nifty 500 fell 2%+ in it
+
+# ============================================================ sections 9–12 of the updated document, laid over every pattern
+# (overlay.py) — the seven patterns' own rules above are unchanged
+
+# ---------------------------------------------- 9. wide and loose structures are failure prone
+WIDE_LOOSE_DEPTH = 0.40      # "… declining 40% from the top is too excessive" …
+WIDE_LOOSE_MONTHS = 6.0      # "… taking 6 months to form second bottom" — both together: declining too much AND taking too long
+RS_INDEX = "Nifty 500"       # SKILL: the relative strength line is the stock's close divided by the Nifty 500's
+RS_RECOVERY_FALL = 0.15      # SKILL: "the RS improvement period should be proportional to the declining RS period" — judged when
+RS_NEAR_HIGH = 0.05          #        the RS line fell 15%+ from its 52-week high and is still more than 5% under it; then it must
+                             #        have been improving at least as many weeks as it was declining ("3 months … not enough to
+                             #        offset the decline of 7 months")
+RS_IMPROVING_WEEKS = 6       # SKILL: "improving relative price strength should be looked for" — the RS line higher than six weeks before
+
+# ---------------------------------------------- 10. detecting faulty patterns and base structures
+MIN_CONSOLIDATION_WEEKS = 7  # "the most reliable patterns must have 7-8 weeks of price consolidation" — except …
+FLAT_MIN_WEEKS = 5           # "… flat bases of five or six weeks …"
+BOX_WEEKS = (4, 7)           # "… and square box of 4-7 weeks" (and high tight flags, "tough to interpret")
+BOX_MAX_DEPTH = 0.15         # SKILL: a square box is a 4–7 week base no deeper than a flat base (15%)
+HEAVY_SELL_VOL = 2.0         # SKILL: "heavy selling volume in base is a red flag" — a down week on twice its 10-week average volume …
+HEAVY_SELL_WEEKS = 2         #        … two or more of them, outnumbering the up weeks on such volume
+BOTTOM_ZONE = 0.25           # SKILL: "3 bottoms is a red flag" — on weekly bars, a bottom is a week trading in the lowest quarter of
+BOTTOM_RALLY = 0.50          #        the base; the next counts only after a week closes back above the base's midpoint …
+BOTTOM_MIN_WEEKS = 3         #        … and at least three weeks after the one before
+HS_SHOULDERS_MATCH = 0.05    # SKILL: "head and shoulders is a weaker pattern" — three lows, the middle lowest, the outer two within 5%
+HS_HEAD_BELOW = 0.03         #        of each other and 3%+ above the middle one
+HS_SWING = 0.05              #        (swing lows found with a 5% zigzag); the head is the base's low and each shoulder at
+HS_MIN_WEEKS = 2             #        least two weeks from it
+
+# ---------------------------------------------- 11. use relative price strength correctly
+RS_OUTPERFORM_SESSIONS = 126 # SKILL: "stocks performing better than the general market" — over the six months to the pivot
+EXTENDED = 0.20              # SKILL: "time to sell is when the stock … is extended materially from its base and is showing high RS"
+                             #        — 20%+ above the pivot with the RS line at a 52-week high
+
+# ---------------------------------------------- 12. newer stocks
+NEW_ISSUE_YEARS = 15         # "Track all the new issues that have emerged in the last 10-15 years."
+YOUNG_YEARS = (5, 10)        # "Young growth stocks tend to enjoy fastest earnings between 5-10 years in business" (read as years listed)
+BOUNCE_FROM_LOW = 0.25       # SKILL: "… retreat to new price lows in the bear market … keep an eye on them when they bounce back" —
+                             #        a 52-week low made while the Nifty 500 was in a correction, and the close now 25%+ above it and
+                             #        above a rising 10-week average

@@ -592,6 +592,38 @@ def find_codes(workers: int = 6) -> dict:
 
 # ---------------------------------------------------------------- the run
 
+LISTINGS_URL = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
+
+
+def listings() -> dict:
+    """NSE's list of the equities it lists, with each one's date of listing on NSE, written to
+    _listings.csv (symbol, isin, company, series, listed) for the companies of this store."""
+    st, body = get(LISTINGS_URL, "https://www.nseindia.com/")
+    if st != 200 or not body:
+        raise SystemExit(f"[price-volume] NSE's list of equities could not be read (HTTP {st})")
+    rows = list(csv.DictReader(io.StringIO(body.decode("utf-8", "replace"))))
+    norm = lambda r: {k.strip().upper(): (v or "").strip() for k, v in r.items() if k}       # noqa: E731
+    by_sym, by_isin = {}, {}
+    for r in map(norm, rows):
+        try:
+            listed = dt.datetime.strptime(r.get("DATE OF LISTING", ""), "%d-%b-%Y").date().isoformat()
+        except ValueError:
+            continue
+        rec = {"symbol": r.get("SYMBOL", ""), "isin": r.get("ISIN NUMBER", ""), "company": r.get("NAME OF COMPANY", ""),
+               "series": r.get("SERIES", ""), "listed": listed}
+        by_sym[rec["symbol"]] = rec
+        by_isin[rec["isin"]] = rec
+    out, missing = [], []
+    for m in universe():
+        rec = by_sym.get(m["symbol"]) or (by_isin.get(m["isin"]) if m["isin"] else None)
+        if rec:
+            out.append({**rec, "symbol": m["symbol"]})
+        else:
+            missing.append(m["symbol"])
+    write_csv(OUT / "_listings.csv", out, ["symbol", "isin", "company", "series", "listed"])
+    return {"listed_on_nse": len(rows), "companies_matched": len(out), "not_found": missing}
+
+
 def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
     members = universe()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -645,6 +677,15 @@ def run(start: dt.date, until: dt.date, workers: int, rebuild: bool) -> dict:
             bst, b_isin, b_code = bse_day(day) if nst != "holiday" else ("holiday", {}, {})
         ist, irows = (prev["index"], []) if keep("index") else (index_day(day) if nst != "holiday" else ("holiday", []))
         ast, arows = (prev["actions"], []) if keep("actions") else (actions_day(day) if nst != "holiday" else ("holiday", []))
+        # a weekday read on the day itself (India time), before the exchanges publish its files, is not a holiday:
+        # it is marked 'pending' and read again next time
+        ist_today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date()
+        if day.weekday() < 5 and day >= ist_today:
+            nst, bst = ("pending" if nst == "holiday" else nst), ("pending" if bst == "holiday" else bst)
+            ist, ast = ("pending" if ist == "holiday" else ist), ("pending" if ast == "holiday" else ast)
+        if nst == "ok":                                   # prices on file but the index or action file not yet out
+            ist = "pending" if ist == "holiday" else ist
+            ast = "pending" if ast == "holiday" else ast
         got = 0
         with lock:
             for m in (members if n_isin else []):
@@ -742,6 +783,8 @@ def main() -> None:
                     "earlier prices on file are kept) — e.g. after a company on file is renamed")
     ap.add_argument("--find-codes", action="store_true", help="look up the ISIN and BSE scrip code of companies without one, "
                     "then stop (a store built from a list of symbols; run --reread-from next to fill BSE-only days)")
+    ap.add_argument("--listings", action="store_true", help="read NSE's list of equities (each one's date of listing) "
+                    "into _listings.csv, then stop")
     ap.add_argument("--add", default="", help="comma-separated NSE symbols outside the index list to keep in this store too "
                     "(recorded in _added_members.csv; their history is read from --start)")
     args = ap.parse_args()
@@ -751,6 +794,9 @@ def main() -> None:
         ADDED_MEMBERS = OUT / "_added_members.csv"
         MEMBERS_FILE = Path(args.members).resolve() if args.members else OUT / "_members.csv"
     COMPRESS = args.compress
+    if args.listings:
+        print(json.dumps(listings(), indent=1))
+        return
     if args.find_codes:
         print(json.dumps(find_codes(args.workers), indent=1))
         return

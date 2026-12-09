@@ -40,6 +40,7 @@ sys.path.insert(0, str(HERE))
 import config as K                      # noqa: E402
 import data as D                        # noqa: E402
 import market as MK                     # noqa: E402
+import overlay as OV                    # noqa: E402
 import rules as R                       # noqa: E402
 from patterns import PATTERNS           # noqa: E402
 
@@ -72,6 +73,10 @@ def detect_all(b: D.Bars, mkt, since: str) -> list:
     found, last = [], len(b) - 1
     for mod in PATTERNS.values():
         found += mod.detect(b, mkt, b.dates[0], list(found))
+    # sections 9–11 of the document (wide and loose, faulty structures, relative strength), over every pattern
+    for p in found:
+        if p.stage in ("breakout", "forming") and p.end is not None:
+            p.checks += OV.checks(b, p, mkt)
     by: dict[tuple, list] = defaultdict(list)
     for p in found:
         if p.key in SPECIFIC:
@@ -122,6 +127,8 @@ def as_dict(b: D.Bars, p) -> dict:
            "market_decline": None if p.market_decline is None else round(p.market_decline, 4),
            "pivot_date": day(p.hs), "pivot": None if p.pivot is None else round(p.pivot, 2), "end_date": day(p.end),
            "breakout_date": day(p.breakout), "failed_core": [c.key for c in p.failed_core()],
+           # the pattern's own rules and the general rules, before sections 9–11 of the document are laid over them
+           "own_rules_pass": all(c.passed is not False for c in p.checks if c.core and c.key not in OV.KEYS),
            "checks": [{"key": c.key, "group": c.group, "rule": c.rule, "measured": c.measured, "result": c.mark(), "core": c.core,
                        "value": None if c.value is None else round(float(c.value), 4)} for c in p.checks]}
     if p.breakout is not None:
@@ -129,6 +136,7 @@ def as_dict(b: D.Bars, p) -> dict:
         out["outcome"] = {"sessions_since": len(b) - 1 - p.breakout, "now_vs_pivot": round(float(b.c[-1] / p.pivot - 1), 4),
                           "best_close_vs_pivot": round(float(since.max() / p.pivot - 1), 4),
                           "worst_close_vs_pivot": round(float(since.min() / p.pivot - 1), 4)}
+        out["extended"] = OV.extended(b, p, _MKT)      # §11: extended from the base with high RS — the time to sell
     if p.stage == "forming" and p.pivot:
         out["to_pivot"] = round(float(p.pivot / b.c[-1] - 1), 4)
     return out
@@ -182,7 +190,33 @@ def market_line(mkt, sym: str, b: D.Bars) -> str:
             f". The Nifty 500 is in {mkt.phase(z) if mkt.phase(z) != 'mixed' else 'a mixed phase'} today.")
 
 
-def company_page(b: D.Bars, m: dict, pats: list, main, snap: dict, today: list, charts: bool, mkt) -> str:
+def newer_line(lst: dict | None, bnc: dict | None) -> str:
+    """§12 of the document, for one company."""
+    if not lst:
+        return ""
+    s = f"**Listed on NSE** on {lst['listed']} ({lst['years']:.1f} years ago)"
+    if lst["new_issue"]:
+        s += (" — a newer stock, a new issue of the last 15 years (§12: \"track all the new issues that have emerged in the last 10-15 years\""
+              + ("; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings" if lst["young"] else "") + ")")
+    if bnc and lst["new_issue"]:
+        s += (f". It made its 52-week low ₹{bnc['low']:,.2f} on {bnc['low_date']}, with the Nifty 500 in a correction, and is "
+              f"{R.pct(bnc['up'], True)} off it, above a rising 10-week average: a newcomer bouncing back (§12)")
+    return s + "."
+
+
+def sell_line(e: dict | None) -> str:
+    """§11 of the document, for a pattern that broke out."""
+    if not e:
+        return ""
+    rs = "" if e["rs_at_high"] is None else (", its RS line at a 52-week high" if e["rs_at_high"] else ", its RS line below its 52-week high")
+    if e["sell"]:
+        return (f"**§11 — the time to sell:** {R.pct(e['gain'], True)} above the pivot{rs}: \"the time to sell is when the stock has "
+                "advanced rapidly, is extended materially from its base and is showing high relative price strength\".")
+    return f"**§11:** {R.pct(e['gain'], True)} from the pivot{rs} — not extended with high RS, so no sell signal by §11."
+
+
+def company_page(b: D.Bars, m: dict, pats: list, main, snap: dict, today: list, charts: bool, mkt, lst: dict | None = None,
+                 bnc: dict | None = None) -> str:
     A = [f"# {m['symbol']} — {m['company']}", "",
          f"*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to {snap['date']} · adjusted for splits and bonuses*", ""]
     if main is None:
@@ -191,9 +225,18 @@ def company_page(b: D.Bars, m: dict, pats: list, main, snap: dict, today: list, 
         tag = "qualifies — every core rule passes" if main.qualifies() else (
             f"does not qualify — fails {', '.join(c.key.replace('_', ' ') for c in main.failed_core())}" if main.failed_core() else "not yet judged on every rule")
         A += [f"**{main.name}: {main.status}.** {tag[0].upper() + tag[1:]}.", ""]
+        own = [c for c in main.failed_core() if c.key not in OV.KEYS]
+        new = [c for c in main.failed_core() if c.key in OV.KEYS]
+        if new and not own:
+            A += ["It passes the pattern's own rules and the general rules, and fails only the rules of the document's sections 9–11 "
+                  "(wide and loose structures, faulty patterns, relative strength): " + ", ".join(c.key.replace('_', ' ') for c in new) + ".", ""]
+        if main.breakout is not None:
+            A += [sell_line(OV.extended(b, main, mkt)), ""]
     if charts:
         A += [f"![weekly chart with the general market](../charts/{fname(m['symbol'])}.png)", ""]
     A += [market_line(mkt, m["symbol"], b), ""]
+    if newer_line(lst, bnc):
+        A += [newer_line(lst, bnc), ""]
     A += ["## Where the stock stands", "",
           "| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |",
           "|---:|---:|---:|---:|---:|---:|---:|",
@@ -251,9 +294,10 @@ def run_one(args: tuple) -> dict | None:
         if "last close" not in sub:
             sub += f" · last close ₹{snap['close']:,.2f} on {snap['date']}"
         chart.draw(b, main, Path(out_dir) / "charts" / f"{fname(m['symbol'])}.png", f"{m['symbol']} — {m['company']}", _short(sub, 140), _MKT)
-    (Path(out_dir) / "companies" / f"{fname(m['symbol'])}.md").write_text(company_page(b, m, pats, main, snap, today, charts, _MKT))
+    lst, bnc = OV.listing(m["symbol"], b.dates[-1]), OV.bounce(b, _MKT)
+    (Path(out_dir) / "companies" / f"{fname(m['symbol'])}.md").write_text(company_page(b, m, pats, main, snap, today, charts, _MKT, lst, bnc))
     return {"symbol": m["symbol"], "company": m["company"], "segment": MK.segment(_RANK.get(m["symbol"])), "rank": _RANK.get(m["symbol"]),
-            "group": _GROUP.get(m["symbol"], D.INDEX_GROUP), "snapshot": snap,
+            "group": _GROUP.get(m["symbol"], D.INDEX_GROUP), "snapshot": snap, "listing": lst, "bounce": bnc,
             "patterns": [as_dict(b, p) for p in judged], "main": None if main is None else judged.index(main),
             "today": [{"key": c.key, "result": c.mark(), "measured": c.measured} for c in today],
             "all_found": dict(Counter(f"{p.key}:{p.stage}" for p in pats))}
@@ -283,8 +327,12 @@ def render(record: dict) -> str:
             "not in the index (the *size list*, mostly ranks 751–1,250), judged by the same rules. The **Group** column says which is which: "
             "**NTM** for an index member, **Size** for the size list.", ""] if both else []),
          f"*As of {meta['as_of']} · the last year ({meta['since']} → {meta['as_of']}) · {len(cos)} companies · seven patterns of "
-         f"*Common chart patterns*, each judged by its own rules and the document's general rules · daily prices from NSE, volume NSE + BSE, "
-         f"from the exchanges' own files ({meta['first_day']} onward), adjusted for splits and bonuses · market: NSE's indices.*", ""]
+         f"*Common chart patterns*, each judged by its own rules and the document's general rules, with the document's sections 9–12 "
+         f"(wide and loose structures, faulty patterns, relative strength, newer stocks) laid over every pattern · daily prices from NSE, "
+         f"volume NSE + BSE, from the exchanges' own files ({meta['first_day']} onward), adjusted for splits and bonuses · market: NSE's indices.*", "",
+         "**A pattern qualifies** when every core rule passes: its own, the general rules, and the core rules of sections 9–11 "
+         "(no wide and loose structure; 7–8 weeks of consolidation; no heavy selling; no three bottoms; the RS line not falling "
+         "through the base and recovered for as long as it fell; the stock beating the market over the last six months).", ""]
     # ---- the market
     A += ["## The general market", "",
           "Several of the patterns are defined by the market around them: a base on top of a base forms while \"the general market averages keep "
@@ -298,15 +346,19 @@ def render(record: dict) -> str:
                  f"({s['dd_from']} → {s['dd_to']}) | {s['phase']} | {R.pct(s['uptrend_share'])} / {R.pct(s['correction_share'])} | {s['new_lows']} | "
                  f"{R.pct(s['turnover_vs_normal'], True)} |")
     # ---- by pattern
+    own = [(c, p) for c, p in allp if p.get("own_rules_pass")]
     A += ["", "## The patterns at a glance", "",
-          "| Pattern | Found in the year (forming or broken out) | Companies | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | Fail exactly one core rule |",
-          "|---|---:|---:|---:|---:|---:|---:|"]
+          "*Pass their own rules*: the pattern's own core rules and the general rules, as before the document's sections 9–11. "
+          "*Pass every core rule*: those and sections 9–11 — the patterns that qualify.", "",
+          "| Pattern | Found in the year (forming or broken out) | Companies | Pass their own rules | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | Fail exactly one core rule |",
+          "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for key, mod in P.items():
         xs = [(c, p) for c, p in allp if p["key"] == key]
-        A.append(f"| {mod.NAME} | {len(xs)} | {len({c['symbol'] for c, _ in xs})} | **{sum(1 for _, p in xs if p['qualifies'])}** | "
+        A.append(f"| {mod.NAME} | {len(xs)} | {len({c['symbol'] for c, _ in xs})} | {sum(1 for _, p in xs if p.get('own_rules_pass'))} | "
+                 f"**{sum(1 for _, p in xs if p['qualifies'])}** | "
                  f"{sum(1 for _, p in recent if p['key'] == key)} | {sum(1 for _, p in forming if p['key'] == key)} | "
                  f"{sum(1 for _, p in near if p['key'] == key)} |")
-    A += [f"| **All** | {len(allp)} | {len({c['symbol'] for c, _ in allp})} | **{len(q)}** | {len(recent)} | {len(forming)} | {len(near)} |", ""]
+    A += [f"| **All** | {len(allp)} | {len({c['symbol'] for c, _ in allp})} | {len(own)} | **{len(q)}** | {len(recent)} | {len(forming)} | {len(near)} |", ""]
     if both:
         A += ["**By group**", "", "| Group | Companies | Patterns found | Pass every core rule | Qualifying breakouts, last month | Qualifying, forming now | "
               "Fail exactly one core rule |", "|---|---:|---:|---:|---:|---:|---:|"]
@@ -318,10 +370,10 @@ def render(record: dict) -> str:
     # ---- 1–3
     A += ["## 1. Breakouts in the last month — every core rule passes", "",
           "The stock closed above the pattern's pivot on volume at least 40% above its 50-day average.", ""]
-    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Last close vs pivot | Depth | Strengtheners passed |",
-           "|---|---|---|---|---:|---:|---:|---:|---:|"]
+    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Last close vs pivot | Depth | Strengtheners passed | §11 |",
+           "|---|---|---|---|---:|---:|---:|---:|---:|---|"]
           + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
-             f"{R.pct(p['outcome']['now_vs_pivot'], True)} | {R.pct(p['depth'])} | {_soft(p)} |" for c, p in recent]) if recent else ["None in the last month."]
+             f"{R.pct(p['outcome']['now_vs_pivot'], True)} | {R.pct(p['depth'])} | {_soft(p)} | {_sell(p)} |" for c, p in recent]) if recent else ["None in the last month."]
     A += ["", "## 2. Patterns forming now — every core rule passes so far", "",
           "No breakout yet: the pivot is the price to watch, with volume at least 40–50% above normal on the day it is crossed.", ""]
     A += (["| Company | Group | Pattern | Pivot | Pivot above last close | Started | Depth | Strengtheners passed |", "|---|---|---|---:|---:|---|---:|---:|"]
@@ -329,11 +381,14 @@ def render(record: dict) -> str:
              f"{R.pct(p['depth'])} | {_soft(p)} |" for c, p in forming]) if forming else ["None at present."]
     A += ["", "## 3. Earlier qualifying breakouts in the year — and what followed", "",
           "Every pattern of the year that passed every core rule and broke out more than a month ago, with the closes since.", ""]
-    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Best close since | Worst close since | Last close vs pivot |",
-           "|---|---|---|---|---:|---:|---:|---:|---:|"]
+    A += (["| Company | Group | Pattern | Breakout | Pivot | Volume vs normal | Best close since | Worst close since | Last close vs pivot | §11 |",
+           "|---|---|---|---|---:|---:|---:|---:|---:|---|"]
           + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | {p['breakout_date']} | ₹{p['pivot']:,.2f} | {_val(p, 'breakout_volume', True)} | "
              f"{R.pct(p['outcome']['best_close_vs_pivot'], True)} | {R.pct(p['outcome']['worst_close_vs_pivot'], True)} | "
-             f"{R.pct(p['outcome']['now_vs_pivot'], True)} |" for c, p in older]) if older else ["None."]
+             f"{R.pct(p['outcome']['now_vs_pivot'], True)} | {_sell(p)} |" for c, p in older]) if older else ["None."]
+    if recent or older:
+        A += ["", "*§11*: **sell** — the last close 20%+ above the pivot with the RS line at its 52-week high: \"the time to sell is when the "
+              "stock has advanced rapidly, is extended materially from its base and is showing high relative price strength\"."]
     if older:
         o = [p["outcome"] for _, p in older]
         A += ["", f"Of these {len(o)}: {sum(1 for x in o if x['now_vs_pivot'] > 0)} close above their pivot today; "
@@ -364,19 +419,70 @@ def render(record: dict) -> str:
             continue
         cnt = Counter(k for p in xs for k in p["failed_core"])
         A += [f"**{mod.NAME}** — {len(xs)} found", "", "| Core rule | Fails |", "|---|---:|"] + [f"| {_rule(xs[0], k, cnt)} | {n} |" for k, n in cnt.most_common()] + [""]
-    # ---- 6 method
-    A += ["## 6. How the document's rules are read", "",
+    # ---- 6 sections 9–11 at work
+    from overlay import KEYS as OK, METHOD as OM                                    # noqa: PLC0415
+    dropped = [(c, p) for c, p in own if not p["qualifies"]]
+    A += ["## 6. Sections 9–11 at work — what the new rules change", "",
+          f"Of the {len(own)} patterns that pass their own rules and the general rules, **{len(q)} pass sections 9–11 too** and "
+          f"{len(dropped)} do not. How often each rule of sections 9–11 fails among those {len(own)}:", "",
+          "| Rule | Core | Fails | Passes | Cannot be judged |", "|---|---|---:|---:|---:|"]
+    for k in OK:
+        res = Counter(next((x["result"] for x in p["checks"] if x["key"] == k), "absent") for _, p in own)
+        sample = next((x for _, p in own for x in p["checks"] if x["key"] == k), None)
+        if sample is None:
+            continue
+        A.append(f"| {sample['group']}: {sample['rule'][:120]} | {'core' if sample['core'] else 'strengthens'} | {res.get('FAIL', 0)} | "
+                 f"{res.get('pass', 0)} | {res.get('n/a', 0)} |")
+    A += ["", f"**The {len(dropped)} patterns the new rules set aside** (they pass their own rules; the most recent first):", ""]
+    if dropped:
+        A += ["| Company | Group | Pattern | Stage | Fails (sections 9–11) | Measured |", "|---|---|---|---|---|---|"]
+        for c, p in sorted(dropped, key=lambda x: x[1]["breakout_date"] or x[1]["end_date"], reverse=True):
+            f = [k for k in p["failed_core"] if k in OK]
+            first = next(x["measured"] for x in p["checks"] if x["key"] == f[0]) if f else ""
+            A.append(f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {p['pattern']} | "
+                     f"{'breakout ' + p['breakout_date'] if p['stage'] == 'breakout' else 'forming'} | {', '.join(k.replace('_', ' ') for k in f)} | "
+                     f"{first.replace('|', '/')[:150]} |")
+    else:
+        A += ["None."]
+    # ---- 7 newer stocks
+    newer = [c for c in cos if (c.get("listing") or {}).get("new_issue")]
+    nq = [(c, p) for c, p in q if (c.get("listing") or {}).get("new_issue") and (p["stage"] == "forming" or p["outcome"]["sessions_since"] <= K.RECENT_BREAKOUT_SESSIONS)]
+    bounce = sorted([c for c in newer if c.get("bounce")], key=lambda c: -c["bounce"]["up"])
+    A += ["", "## 7. Newer stocks (§12)", "",
+          "\"Excellent opportunities in the unfamiliar, newer stocks\": the document asks to track every new issue of the last 10–15 years "
+          "(young growth stocks have their fastest earnings 5–10 years in), and to watch newcomers that fell to new lows in a bear market "
+          f"when they bounce back. By NSE's listing dates, **{len(newer)} of the {len(cos)} companies listed within the last 15 years** "
+          f"({sum(1 for c in newer if c['listing']['young'])} of them 5–10 years ago).", "",
+          "**Newer stocks with a qualifying pattern — forming now or broken out in the last month**", ""]
+    A += (["| Company | Group | Listed | Years | Pattern | Stage | Pivot | Last close vs pivot |", "|---|---|---|---:|---|---|---:|---:|"]
+          + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c['listing']['listed']} | {c['listing']['years']:.1f}{' · young' if c['listing']['young'] else ''} | "
+             f"{p['pattern']} | {'breakout ' + p['breakout_date'] if p['stage'] == 'breakout' else 'forming'} | ₹{p['pivot']:,.2f} | "
+             f"{R.pct(p['outcome']['now_vs_pivot'] if p['stage'] == 'breakout' else -p.get('to_pivot', 0) / (1 + p.get('to_pivot', 0)), True)} |"
+             for c, p in sorted(nq, key=lambda x: x[0]['listing']['listed'], reverse=True)]) if nq else ["None."]
+    A += ["", "**Newcomers bouncing back** — a newer stock whose 52-week low came while the Nifty 500 was in a correction, now 25%+ above "
+          "that low and above a rising 10-week average:", ""]
+    A += (["| Company | Group | Listed | Years | 52-week low | On | Up from it | Pattern now |", "|---|---|---|---:|---:|---|---:|---|"]
+          + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c['listing']['listed']} | {c['listing']['years']:.1f} | ₹{c['bounce']['low']:,.2f} | "
+             f"{c['bounce']['low_date']} | {R.pct(c['bounce']['up'], True)} | "
+             f"{'—' if c.get('main') is None else c['patterns'][c['main']]['pattern'] + (' · **qualifies**' if c['patterns'][c['main']]['qualifies'] else '')} |"
+             for c in bounce]) if bounce else ["None at present."]
+    # ---- 8 method
+    A += ["", "## 8. How the document's rules are read", "",
           "Every rule, with exactly how it is measured and which numbers are the skill's own, is in "
           "`Skills/TechnicalSkills/ChartPattern/HOW_THE_SKILL_WORKS.md`. In short:", "",
           "**General rules (every pattern).** A clear and definite uptrend into the base (its start within 10% of the year's high, the 30-week average "
           "rising) and a rise of 30%+ into it are core. Tight weeks, volume drying up at the low and big-volume up weeks strengthen it.", ""]
     for key, mod in P.items():
         A += [f"**{mod.NAME}**", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in getattr(mod, "METHOD", [])] + [""]
-    # ---- 7 every company
-    A += ["## 7. Every company", "", "| Company | Group | Segment | Pattern | Status |", "|---|---|---|---|---|"]
+    A += ["**Sections 9–12, over every pattern**", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in OM] + [""]
+    # ---- 9 every company
+    A += ["## 9. Every company", "", "| Company | Group | Segment | Listed | Pattern | Status |", "|---|---|---|---|---|---|"]
     for c in sorted(cos, key=lambda c: c["symbol"]):
         p = c["patterns"][c["main"]] if c.get("main") is not None else None
-        A.append(f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c.get('segment', '')} | {'—' if p is None else p['pattern'] + (' · **qualifies**' if p['qualifies'] else '')} | "
+        ls = c.get("listing") or {}
+        A.append(f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c.get('segment', '')} | "
+                 f"{ls.get('listed', '—')[:4]}{' · newer' if ls.get('new_issue') else ''} | "
+                 f"{'—' if p is None else p['pattern'] + (' · **qualifies**' if p['qualifies'] else '')} | "
                  f"{'No pattern in the year' if p is None else p['status'][:140]} |")
     return "\n".join(A) + "\n"
 
@@ -392,6 +498,11 @@ def _gs(c: dict) -> str:
 def _rule(p: dict, key: str, _cnt=None) -> str:
     c = next((x for x in p["checks"] if x["key"] == key), None)
     return key.replace("_", " ") if c is None else f"{c['rule'][:110]}"
+
+
+def _sell(p: dict) -> str:
+    e = p.get("extended")
+    return "—" if not e else ("**sell**" if e["sell"] else "")
 
 
 def _soft(p: dict) -> str:

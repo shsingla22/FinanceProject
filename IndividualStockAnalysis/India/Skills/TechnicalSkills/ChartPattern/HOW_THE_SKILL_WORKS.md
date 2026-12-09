@@ -10,7 +10,12 @@ This document describes what the skill does from start to finish, and how each r
 6. the base on top of a base
 7. the ascending base
 
-Each is a separate pattern with its own module, its own way of being found and its own rules. Every one of them is also judged by the document's **general rules for strong price patterns**.
+Each is a separate pattern with its own module, its own way of being found and its own rules. Every one of them is also judged by the document's **general rules for strong price patterns**, and by its later sections, laid over every pattern without changing the seven (section 6.8):
+
+- §9 wide and loose structures;
+- §10 faulty patterns;
+- §11 performing better than the market (relative strength);
+- §12 newer stocks.
 
 Every number below is in `scripts/config.py`. Two kinds of number appear:
 
@@ -26,9 +31,10 @@ For each company in the price store, the skill does the following. The store hol
 2. builds weekly bars;
 3. loads the general market from NSE's index files: Nifty 50, Midcap 150, Smallcap 250, Microcap 250, Nifty 500 and others, with their volume and turnover;
 4. looks for each of the seven patterns whose base completed or is still forming in the last year;
-5. judges each one against the **5 general rules** plus **the pattern's own rules**;
-6. labels where it stands today (breakout, forming, failed, …);
-7. draws a weekly chart with the general market beneath it, writes a page per company, and writes one report over all of them.
+5. judges each one against the **5 general rules**, **the pattern's own rules** and **sections 9–11** (wide and loose, faulty structure, relative strength against the Nifty 500);
+6. labels where it stands today (breakout, forming, failed, …), and after a breakout whether §11's sell signal is on;
+7. marks the newer stocks of §12 by NSE's listing date, and newcomers bouncing back;
+8. draws a weekly chart with the general market beneath it, writes a page per company, and writes one report over all of them.
 
 A pattern **qualifies** only when every one of its **core** rules passes. The other rules are **strengtheners**: shown, but not required.
 
@@ -49,7 +55,7 @@ A pattern **qualifies** only when every one of its **core** rules passes. The ot
 | 2. Adjust | `fetch_price_volume.adjusted()` | Earlier prices × later split/bonus factors; earlier volumes ÷ them |
 | 3. Bars | `scripts/data.py` | Daily NSE open, high, low and close, with volume = NSE + BSE; weekly bars (Mon–Fri) |
 | 4. Market | `scripts/market.py` | Each index's phase (uptrend / correction / mixed), its new lows, its falls, its turnover against normal (section 4) |
-| 5. Find + judge | `scripts/patterns/*.py` | One module per pattern, run in order: cup → saucer → double bottom → flat base → high tight flag → base on base → ascending base. The later ones are told what the earlier ones found, because the document defines them by an earlier base (section 6). |
+| 5. Find + judge | `scripts/patterns/*.py`, `scripts/overlay.py` | One module per pattern, run in order: cup → saucer → double bottom → flat base → high tight flag → base on base → ascending base. The later ones are told what the earlier ones found, because the document defines them by an earlier base (section 6). Then sections 9–11 are added to every pattern that broke out or is forming (section 6.8). |
 | 6. Write | `scripts/scan.py`, `scripts/chart.py` | Charts, company pages, the report, `_patterns.csv` |
 | 7. Check | `scripts/evaluate.py`, `scripts/test_skill.py` | Section 11 |
 
@@ -238,14 +244,39 @@ The document: *"Similar to cup and handle. Difference is that it stretches over 
 | A5 | "Boeing … 13 week … Redman … 11 week" | First high to breakout | 9–18 weeks | Strengthener · *Skill* |
 | A6 | "Buy point … as soon as the stock makes new high after the third … pullback" | Breakout volume on that day | ≥ +40% | **Core** |
 
+### 6.8 Sections 9–12 of the document — over every pattern — `scripts/overlay.py`
+
+The seven patterns above are unchanged. The document's later sections apply to any base, so `overlay.py` adds their checks to every pattern that has broken out or is forming, after its own rules and the general rules. Each check reads the bars **as they stood on the base's last day** (the weekly bar holding it ends there), so the breakout day never enters it.
+
+**The RS line.** "Relative strength" is the stock's weekly close divided by the Nifty 500's close on the same day (the last index close on or before it). The document compares a stock with "the general market"; the Nifty 500 is the broad market index used for every company.
+
+| # | Document says | Measured as | Passes when | Type |
+|---|---|---|---|---|
+| §9.1 | "The stock declining too much (40% from the top) and taking too much time … 6 months to the second bottom … a wide and loose pattern … failure prone" | Depth from the base's high; months from its start to its low (a double bottom: to its second bottom) | **not** both ≥ **40%** and ≥ **6 months** | **Core** · Document |
+| §9.2 | "A declining trend of the RS line throughout the pattern … a clue to a faulty, loose pattern" | The RS line over the base, split in thirds | **not** (each third's average lower than the one before **and** the line ends below its start) | **Core** · *Skill*: thirds |
+| §9.3 | "The RS improvement period should be proportional to the RS decline … 3 months improvement does not offset 7 month decline" | The 52 weeks to the base's end: the RS line's high, its lowest point after the high, and the weeks since | the RS line fell < **15%**, or is within **5%** of its high, or has been improving as many weeks as it fell | **Core** · *Skill*: 15%, 5% |
+| §9.4 | "Tight bases, with less volume … and improving relative price strength should be looked for" | The RS line over the base's last **6 weeks** | higher | Strengthener · *Skill*: 6 weeks (tight bases and drying volume are G3, G4) |
+| §9.5 | "A drastic increase in earnings" | — | not measured: the store holds prices and volume only | — |
+| §10.1 | "The most reliable patterns have 7–8 weeks of price consolidation … except flat base (5–6 weeks), square box (4–7 weeks) and high tight flags" | Weeks from the base's start to its last day | ≥ **7 weeks**; a flat base ≥ **5**; a square box (4–7 weeks, ≤ **15%** deep); high tight flags not judged | **Core** · Document (15% for the box: *Skill*) |
+| §10.2 | "Heavy selling volume in the base is a red flag" | Weeks in the base on ≥ **2×** the 10-week average volume, down weeks vs up weeks | fewer than **2** heavy down weeks, or no more than the heavy up weeks | **Core** · *Skill*: 2×, 2 weeks |
+| §10.3 | "Three bottoms is a red flag" | Weekly: a week trading in the base's lowest quarter is a bottom; the next counts only after a weekly close back above the base's midpoint, and **3+ weeks** later | fewer than **3** bottoms | **Core** · *Skill*: quarter, midpoint, 3 weeks |
+| §10.4 | "Head and shoulders is a weaker pattern" | Swing lows (5% zigzag): a head at the base's low, shoulders 2+ weeks either side, within **5%** of each other and **3%+** above the head | none found | Strengthener · *Skill* |
+| §10.5 | "A cup with a wedging handle is a faulty pattern" | The handle's no-wedge rule (H5), already core for the cup, saucer and double bottom | — | **Core** (H5) |
+| §11.1 | "Buy stocks performing better than the general market just as they begin to emerge from sound bases" | The stock's change vs the Nifty 500's over the **126 sessions** (six months) to the base's last day | the stock's is higher | **Core** · *Skill*: six months |
+| §11.2 | "The time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength" | After a breakout: the last close vs the pivot, and the RS line vs its 52-week high | **sell** when ≥ **20%** above the pivot **and** the RS line within 2% of its high | Shown, not a rule |
+| §12 | "Newer stocks … all new issues in the last 10–15 years … young growth stocks … 5–10 years … bouncing back from bear-market lows" | NSE's listing date (`_listings.csv`, from NSE's EQUITY_L file). A **bounce**: the stock's 52-week low made while the Nifty 500 was in a correction, the close now **25%+** above it and over a rising 10-week average | listed ≤ **15 years** ago (young: 5–10) | Shown, not a rule · *Skill*: 25% |
+
 ---
 
 ## 7. Qualifying, and one base that meets two patterns
 
 ```
 qualifies  =  stage is "breakout" or "forming"
-              AND no core rule FAILS   (a core rule that cannot be judged yet — n/a — does not count against it)
+              AND no core rule FAILS   — its own, the general rules and sections 9–11
+                                         (a core rule that cannot be judged yet — n/a — does not count against it)
 ```
+
+The report also lists the patterns that pass their own rules and the general rules but fail a rule of sections 9–11, with the rule and its measurement, so the effect of the later sections is visible.
 
 A pattern still **forming** can qualify "so far". Its breakout volume is n/a until the breakout, and its pivot is the price to watch.
 
@@ -280,8 +311,8 @@ The others are listed under "Other patterns found in the year". A company with n
 
 | Output | Contents |
 |---|---|
-| `CHART_PATTERN_REPORT.md` | **The general market**: each index's year, its fall, its phase, its new lows, its turnover · **the patterns at a glance**: found, qualifying, breakouts, forming, near misses per pattern · **1** qualifying breakouts of the last month · **2** qualifying patterns forming now (pivot and distance) · **3** earlier qualifying breakouts and what followed · **4** near misses by pattern (one core rule failed, named, with its measurement) · **5** why each pattern fails, rule by rule · **6** how each rule is read · **7** every company |
-| `companies/<SYMBOL>.md` | The chart; the market around the stock (its segment index); where it stands; the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
+| `CHART_PATTERN_REPORT.md` | **The general market**: each index's year, its fall, its phase, its new lows, its turnover · **the patterns at a glance**: found, qualifying, breakouts, forming, near misses per pattern (with how many pass their own rules) · **1** qualifying breakouts of the last month (with §11's sell signal) · **2** qualifying patterns forming now (pivot and distance) · **3** earlier qualifying breakouts and what followed (with §11's sell signal) · **4** near misses by pattern (one core rule failed, named, with its measurement) · **5** why each pattern fails, rule by rule · **6** sections 9–11 at work: each rule's failures among the patterns passing their own rules, and the patterns they set aside · **7** newer stocks (§12): qualifying patterns of companies listed in the last 15 years, and newcomers bouncing back · **8** how each rule is read · **9** every company, with its NSE listing year |
+| `companies/<SYMBOL>.md` | The chart; the market around the stock (its segment index); its listing and §12 standing; where it stands (and §11's sell signal after a breakout); the pattern's points; every rule with the document's words, the measurement and the result; the other patterns found |
 | `charts/<SYMBOL>.png` | Three panels. **Price:** weekly bars, 10- and 30-week averages, the base shaded blue, the handle / flag / second base orange, a pole violet, key points marked, pivot line, breakout. **Volume:** weekly NSE + BSE with its 10-week average, the breakout week outlined. **Market:** Nifty 50, Midcap 150 and Smallcap 250 rebased to 100, and the stock's strength against the Nifty 500 (dashed). The weeks in which the Nifty 500 was in a correction are shaded red in every panel. |
 | `_patterns.csv` | Every pattern found, every rule's result |
 
@@ -366,6 +397,14 @@ The tests also cover:
 | `HTF_TIGHT_CLOSES` | 10% | T6 |
 | `BOB_ON_TOP`, `BOB_MIN_SESSIONS`, `BOB_MARKET_LOWS`, `BOB_LEADER_GAP` | 10%, 20 sessions, 2 lows, 5% | B3–B6 |
 | `ASC_ZIGZAG`, `ASC_MARKET_DOWN`, `ASC_WEEKS` | 8%, 2%, 9–18 weeks | A1 detection, A3, A5 |
+| `WIDE_LOOSE_DEPTH`, `WIDE_LOOSE_MONTHS` | 40%, 6 months | §9.1 (Document) |
+| `RS_INDEX`, `RS_RECOVERY_FALL`, `RS_NEAR_HIGH`, `RS_IMPROVING_WEEKS` | Nifty 500, 15%, 5%, 6 weeks | §9.2–9.4 |
+| `MIN_CONSOLIDATION_WEEKS`, `FLAT_MIN_WEEKS`, `BOX_WEEKS`, `BOX_MAX_DEPTH` | 7, 5, 4–7 weeks, 15% | §10.1 |
+| `HEAVY_SELL_VOL`, `HEAVY_SELL_WEEKS` | 2×, 2 weeks | §10.2 |
+| `BOTTOM_ZONE`, `BOTTOM_RALLY`, `BOTTOM_MIN_WEEKS` | lowest 25%, back over 50%, 3 weeks | §10.3 |
+| `HS_SWING`, `HS_SHOULDERS_MATCH`, `HS_HEAD_BELOW`, `HS_MIN_WEEKS` | 5%, 5%, 3%, 2 weeks | §10.4 |
+| `RS_OUTPERFORM_SESSIONS`, `EXTENDED` | 126 sessions, 20% | §11.1, §11.2 |
+| `NEW_ISSUE_YEARS`, `YOUNG_YEARS`, `BOUNCE_FROM_LOW` | 15, 5–10 years, 25% | §12 |
 | market phase (`market.py`) | 150-session average, 25-session slope; new low = lowest close of 63 sessions | market rules |
 | detection (`config.py`) | left peak ±15 sessions; 10% smallest cup; right side within 12%; 3% past the peak = no handle; cups up to 260 sessions; handles up to 60 | finding the shapes |
 
@@ -378,5 +417,8 @@ The tests also cover:
 - **The 2.5× market rule** (cup, saucer, double bottom) is strict in calm markets, as the document writes it.
 - **Breakout volume:** +40% is the document's cup number, applied to every pattern.
 - **Overlaps:** detection is permissive, so a stock can show several patterns in a year, and the same price action can meet two patterns' rules (section 7). The report counts each pattern separately.
+- **Section 9's earnings rule** ("a drastic increase in earnings") is not measured: the store holds prices and volume only.
+- **Relative strength** is against the Nifty 500 for every company, whatever its segment.
+- **Listing dates** are NSE's. A company listed on BSE years before its NSE listing counts from the NSE date; a company not in NSE's equity list has no date and is left out of section 12.
 - **Dividends** are not adjusted.
 - **What followed (E6)** covers one year of one market. It describes; it does not prove.
