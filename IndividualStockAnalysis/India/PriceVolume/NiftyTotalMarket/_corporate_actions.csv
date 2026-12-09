@@ -163,6 +163,7 @@ GUJENERGY,2026-07-02,DEMERGER,demerger,0.8529,ex-date open / last close (approxi
 KRISHANA,2026-07-03,FV SPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2032,yes
 MBAPL,2026-07-03,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.1994,yes
 GOLDIAM,2026-07-10,BONUS 1:3,bonus,0.75,stated ratio,0.7646,yes
+FREDUN,2026-07-16,BONUS 2:1,bonus,0.333333,"reviewed by hand: BSE only then (NSE listing 2026-08-17), so neither NSE's action file nor the two-exchange price rule covers it; the company fixed 16 July 2026 as the record date of a 2:1 bonus (1.10 crore shares allotted 17 July); the price went from ₹2,826.60 to ₹993.80 that day (0.352) and daily volume roughly tripled",,
 POCL,2026-07-21,FVSPLT FRM RS 5 TO RS 2,split,0.4,stated ratio,0.4066,yes
 TRIVENI,2026-07-22,DEMERGER,demerger,0.615,ex-date open / last close (approximate),0.615,yes
 JLHL,2026-07-24,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.1994,yes

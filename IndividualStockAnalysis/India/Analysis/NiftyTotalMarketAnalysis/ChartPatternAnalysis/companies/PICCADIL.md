@@ -35,8 +35,8 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
 | General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is 13.5% under the year's high ₹805.50 (2025-09-22) — a lower high: the stock was not rising into the base; the 30-week average NOT rising into the peak | ❌ **fail** |
-| General · core | Look for at least a 30% increase in the prior uptrend. | up 35.3% from ₹515.00 (2026-03-09) to ₹697.00 (2026-04-29) | ✅ pass |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 2 (range ≤ 4.9%; the stock's usual weekly range 8.1%); ranges 15.7%, 5.9% | ❌ **fail** |
+| General · core | Look for at least a 30% increase in the prior uptrend. | up 44.2% from ₹483.45 (2025-05-09) to ₹697.00 (2026-04-29) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 2 (range ≤ 4.9%; the stock's usual weekly range 8.2%); ranges 15.7%, 5.9% | ❌ **fail** |
 | General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-05-22) traded 39.3% of the base's average weekly volume | ✅ pass |
 | General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-07-03); 0 such down week(s) | ✅ pass |
 | Cup · core | The usual correction from top to bottom varies from 12–15% to upwards of 33%; deep 50% cuts generally don't work. | 19.9% from the left peak ₹697.00 (2026-04-29) to the low ₹558.15 (2026-06-29) | ✅ pass |
@@ -68,7 +68,7 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-04-28 | Breakout on 2026-07-13 over the pivot ₹697.00 on volume +329.0% vs normal; last close ₹470.10, -32.6% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top, market new lows |
-| Double bottom | 2026-01-01 | Breakout on 2026-04-27 over the pivot ₹655.00 on volume +43.2% vs normal; last close ₹470.10, -28.2% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-11-04, broke out the same day) | no | clear uptrend, prior uptrend, vs market, second bottom, handle length, upper half, above 10wk, handle drop |
+| Base on top of base | 2026-04-28 | Breakout on 2026-07-13 over the pivot ₹697.00 on volume +329.0% vs normal; last close ₹470.10, -32.6% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, on top, market new lows |
+| Double bottom | 2026-01-01 | Breakout on 2026-04-27 over the pivot ₹655.00 on volume +43.2% vs normal; last close ₹470.10, -28.2% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-11-04, broke out the same day) | no | clear uptrend, vs market, second bottom, handle length, upper half, above 10wk, handle drop |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -6,15 +6,15 @@
 
 ![weekly chart with the general market](../charts/SHUKRAMED.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,098). It ranks 1,098 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +145.2%, Nifty 500 +2.9%, Nifty Microcap 250 -3.4%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,098). It ranks 1,098 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +161.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
 
-**Listed on NSE** on 2026-08-14 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+**Listed on NSE** on 2026-08-14 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹26.30 on 2026-05-27, with the Nifty 500 in a correction, and is +286.2% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹101.56 | ₹107.33 | ₹40.06 | 5.4% | ₹80.01 | — | 12,190,552 |
+| ₹101.56 | ₹107.33 | ₹26.30 | 5.4% | ₹80.01 | ₹52.96 | 12,190,552 |
 
 ## The pattern: High tight flag
 
@@ -32,9 +32,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is the year's high | ✅ pass |
-| General · core | Look for at least a 30% increase in the prior uptrend. | up 167.9% from ₹40.06 (2026-08-14) to ₹107.33 (2026-12-01) | ✅ pass |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 2 (range ≤ 6.0%; the stock's usual weekly range 9.9%); ranges 35.4%, 16.8% | ❌ **fail** |
+| General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is the year's high; the 30-week average rising into the peak | ✅ pass |
+| General · core | Look for at least a 30% increase in the prior uptrend. | up 308.1% from ₹26.30 (2026-05-27) to ₹107.33 (2026-12-01) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 2 (range ≤ 8.2%; the stock's usual weekly range 13.6%); ranges 35.4%, 16.8% | ❌ **fail** |
 | General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-12-04) traded 131.1% of the base's average weekly volume | ❌ **fail** |
 | General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-30); 1 such down week(s) (2026-12-04) | ❌ **fail** |
 | Pole · core | The stock moves 100%–120% in a very short period: the pole. | up 114.5% from ₹50.03 (2026-10-23) to ₹107.33 (2026-12-01) | ✅ pass |
@@ -50,8 +50,16 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-12-04), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
 | Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
 | Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the base is too short to read a trend in the RS line | — n/a |
-| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | under six months of RS history | — n/a |
-| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | under six months of history | — n/a |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.0% under its 52-week high (2026-12-08) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-08: the stock +218.7%, the Nifty 500 +9.5% | ✅ pass |
 | Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +22.3% over the base's last 6 weeks | ✅ pass |
+
+## Other patterns found in the year
+
+| Pattern | Started | Stage | Qualifies | Fails |
+|---|---|---|---|---|
+| Base on top of base | 2026-08-07 | Breakout on 2026-09-03 over the pivot ₹47.24 on volume +1011.1% vs normal; last close ₹101.56, +115.0% from the pivot | no | clear uptrend, second length, market new lows, consolidation, rs recovery |
+| Flat base | 2026-06-08 | Breakout on 2026-08-07 over the pivot ₹36.50 on volume +923.6% vs normal; last close ₹101.56, +178.2% from the pivot | no | clear uptrend, flat depth, rs recovery, rs outperform |
+| Flat base | 2025-11-17 | Breakout on 2025-12-10 over the pivot ₹44.31 on volume -79.1% vs normal; last close ₹101.56, +129.2% from the pivot | no | flat length, flat depth, breakout volume, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

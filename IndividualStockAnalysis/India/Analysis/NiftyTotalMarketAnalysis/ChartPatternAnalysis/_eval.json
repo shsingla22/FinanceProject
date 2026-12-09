@@ -1,10 +1,10 @@
 {
  "E1": {
-  "companies": 1253,
+  "companies": 1254,
   "trading_days": 601,
   "first": "2024-07-08",
   "last": "2026-12-08",
-  "listed_later": 214,
+  "listed_later": 208,
   "gaps": [
    {
     "symbol": "EMBDL",
@@ -69,8 +69,8 @@
   ]
  },
  "E2": {
-  "pairs": 681259,
-  "within_1pct": 676204,
+  "pairs": 683015,
+  "within_1pct": 677959,
   "share": 0.9926,
   "beyond_5pct": [
    {
@@ -227,9 +227,9 @@
   "beyond_5pct_count": 146
  },
  "E3": {
-  "actions": 186,
-  "applied": 182,
-  "borne_out": 181,
+  "actions": 189,
+  "applied": 185,
+  "borne_out": 183,
   "approximate": [
    "RAYMOND 2024-07-11 DEMERGER",
    "AJMERA 2024-08-02 DEMERGER",
@@ -261,10 +261,12 @@
    "SPAL 2026-12-10 FVSPLT FRM RS 10 TO RS 2 \u2014 ex-date after the last day on file"
   ],
   "inferred": [
+   "AVL 2024-08-27 x0.1",
    "MOTISONS 2024-11-08 x0.1",
    "RPEL 2024-11-29 x0.5",
    "SHRIRAMFIN 2025-01-10 x0.2",
    "AGIIL 2025-02-07 x0.5",
+   "SHUKRAMED 2025-03-21 x0.1",
    "BCG 2025-07-14 x2.0",
    "GENESYS 2026-08-06 x0.666667"
   ],
@@ -285,8 +287,8 @@
   "differ_count": 1
  },
  "E5": {
-  "breakouts": 5532,
-  "found_the_day_before": 5532,
+  "breakouts": 5539,
+  "found_the_day_before": 5539,
   "not_found": [],
   "not_found_count": 0,
   "by_pattern": {
@@ -295,20 +297,20 @@
     "found": 1598
    },
    "flat_base": {
-    "breakouts": 1029,
-    "found": 1029
+    "breakouts": 1033,
+    "found": 1033
    },
    "base_on_base": {
-    "breakouts": 1490,
-    "found": 1490
+    "breakouts": 1492,
+    "found": 1492
    },
    "ascending_base": {
     "breakouts": 225,
     "found": 225
    },
    "cup_with_handle": {
-    "breakouts": 1020,
-    "found": 1020
+    "breakouts": 1021,
+    "found": 1021
    },
    "saucer_with_handle": {
     "breakouts": 109,
@@ -343,10 +345,10 @@
    "share_down_8pct": 0.565
   },
   "Base on top of base \u00b7 fails two or more": {
-   "breakouts": 1159,
-   "median_now_vs_pivot": 0.0032,
-   "share_above_pivot": 0.507,
-   "share_up_20pct": 0.447,
+   "breakouts": 1161,
+   "median_now_vs_pivot": 0.0038,
+   "share_above_pivot": 0.508,
+   "share_up_20pct": 0.448,
    "share_down_8pct": 0.653
   },
   "Base on top of base \u00b7 qualifies": {
@@ -399,11 +401,11 @@
    "share_down_8pct": 0.6
   },
   "Flat base \u00b7 fails two or more": {
-   "breakouts": 788,
-   "median_now_vs_pivot": 0.0087,
-   "share_above_pivot": 0.516,
-   "share_up_20pct": 0.519,
-   "share_down_8pct": 0.629
+   "breakouts": 792,
+   "median_now_vs_pivot": 0.0089,
+   "share_above_pivot": 0.519,
+   "share_up_20pct": 0.521,
+   "share_down_8pct": 0.628
   },
   "Flat base \u00b7 qualifies": {
    "breakouts": 33,

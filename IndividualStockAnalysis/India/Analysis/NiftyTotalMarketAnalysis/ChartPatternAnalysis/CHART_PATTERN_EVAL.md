@@ -4,11 +4,11 @@
 
 | Check | Result |
 |---|---|
-| E1 Coverage | 1253 companies; 601 trading days (2024-07-08 → 2026-12-08); 214 listed after the first day; 4 with a suspension or no-trade stretch; 6 with gaps |
-| E2 NSE vs BSE closes | 676,204 of 681,259 same-day pairs within 1% (99.26%); 146 more than 5% apart |
-| E3 Corporate actions | 186 in NSE's files or read from the price; 182 applied, 181 borne out by the ex-date's price; 22 demergers at the market's own ratio; 6 read from the price; 4 set aside; 0 large overnight moves with no action |
+| E1 Coverage | 1254 companies; 601 trading days (2024-07-08 → 2026-12-08); 208 listed after the first day; 4 with a suspension or no-trade stretch; 6 with gaps |
+| E2 NSE vs BSE closes | 677,959 of 683,015 same-day pairs within 1% (99.26%); 146 more than 5% apart |
+| E3 Corporate actions | 189 in NSE's files or read from the price; 185 applied, 183 borne out by the ex-date's price; 22 demergers at the market's own ratio; 8 read from the price; 4 set aside; 0 large overnight moves with no action |
 | E4 Second source (Yahoo, fetched to 2026-10-01) | 1238 of 1239 companies' adjusted closes within 1% of it (median of the common days; Yahoo does not adjust for demergers or for actions after it was fetched, so those are taken out first); 1 differ |
-| E5 No lookahead | 5532 of 5532 breakouts, every pattern, found forming with the same start and pivot on the bars of the day before (double bottom 1598/1598; flat base 1029/1029; base on base 1490/1490; ascending base 225/225; cup with handle 1020/1020; saucer with handle 109/109; high tight flag 61/61) |
+| E5 No lookahead | 5539 of 5539 breakouts, every pattern, found forming with the same start and pivot on the bars of the day before (double bottom 1598/1598; flat base 1033/1033; base on base 1492/1492; ascending base 225/225; cup with handle 1021/1021; saucer with handle 109/109; high tight flag 61/61) |
 
 **Hard failures:** none.
 
@@ -21,7 +21,7 @@ Every breakout of the year at least a month old, by pattern and by whether it pa
 | Ascending base · fails one core rule | 4 | +13.8% | 50.0% | 50.0% | 50.0% |
 | Ascending base · fails two or more | 209 | +2.9% | 56.0% | 52.6% | 63.6% |
 | Base on top of base · fails one core rule | 154 | +5.9% | 59.7% | 50.0% | 56.5% |
-| Base on top of base · fails two or more | 1159 | +0.3% | 50.7% | 44.7% | 65.3% |
+| Base on top of base · fails two or more | 1161 | +0.4% | 50.8% | 44.8% | 65.3% |
 | Base on top of base · qualifies | 51 | +11.8% | 72.5% | 43.1% | 51.0% |
 | Cup with handle · fails one core rule | 5 | +2.8% | 60.0% | 60.0% | 60.0% |
 | Cup with handle · fails two or more | 908 | +1.3% | 53.0% | 47.7% | 65.5% |
@@ -29,7 +29,7 @@ Every breakout of the year at least a month old, by pattern and by whether it pa
 | Double bottom · fails one core rule | 18 | -0.4% | 50.0% | 55.6% | 44.4% |
 | Double bottom · fails two or more | 1468 | +1.1% | 52.0% | 48.2% | 62.7% |
 | Flat base · fails one core rule | 115 | +5.1% | 60.0% | 51.3% | 60.0% |
-| Flat base · fails two or more | 788 | +0.9% | 51.6% | 51.9% | 62.9% |
+| Flat base · fails two or more | 792 | +0.9% | 51.9% | 52.1% | 62.8% |
 | Flat base · qualifies | 33 | +3.2% | 69.7% | 51.5% | 48.5% |
 | High tight flag · fails one core rule | 22 | +4.9% | 59.1% | 63.6% | 59.1% |
 | High tight flag · fails two or more | 34 | -1.4% | 47.1% | 47.1% | 64.7% |
@@ -39,7 +39,7 @@ Every breakout of the year at least a month old, by pattern and by whether it pa
 
 ## E3 — corporate actions
 
-**Read from the price (NSE's file silent; BSE showed the same move):** MOTISONS 2024-11-08 x0.1; RPEL 2024-11-29 x0.5; SHRIRAMFIN 2025-01-10 x0.2; AGIIL 2025-02-07 x0.5; BCG 2025-07-14 x2.0; GENESYS 2026-08-06 x0.666667
+**Read from the price (NSE's file silent; BSE showed the same move):** AVL 2024-08-27 x0.1; MOTISONS 2024-11-08 x0.1; RPEL 2024-11-29 x0.5; SHRIRAMFIN 2025-01-10 x0.2; AGIIL 2025-02-07 x0.5; SHUKRAMED 2025-03-21 x0.1; BCG 2025-07-14 x2.0; GENESYS 2026-08-06 x0.666667
 
 **Demergers, applied at the ex-date's open over the last close (NSE states no ratio):** RAYMOND 2024-07-11 DEMERGER; AJMERA 2024-08-02 DEMERGER; CCAVENUE 2024-09-11 DEMERGER; STAR 2024-12-06 DEMERGER; ITC 2025-01-06 DEMERGER; SIEMENS 2025-04-07 DEMERGER; QUESS 2025-04-15 DEMERGER; STLTECH 2025-04-24 DEMERGER; RAYMOND 2025-05-14 DEMERGER; ABFRL 2025-05-22 DEMERGER; DBREALTY 2025-07-18 DEMERGER; TMPV 2025-10-14 DEMERGER; SKFINDIA 2025-10-15 DEMERGER; HINDUNILVR 2025-12-05 DEMERGER; GENUSPOWER 2026-02-06 DEMERGER; VEDL 2026-04-30 DEMERGER; GUJENERGY 2026-07-02 DEMERGER; TRIVENI 2026-07-22 DEMERGER; INOXGREEN 2026-07-31 DEMERGER; INDIAGLYCO 2026-09-02 DEMERGER; HEGAM 2026-09-07 DEMERGER; VERANDA 2026-10-06 DEMERGER
 

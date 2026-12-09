@@ -59,9 +59,9 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-11-13 | Flat base forming for 17 sessions; pivot ₹578.80 is 7.2% above the last close ₹539.95 | no | clear uptrend, flat length, consolidation, rs in base, rs recovery, rs outperform |
 | Base on top of base | 2026-06-25 | Second base forming for 114 sessions; pivot ₹705.00 is 30.6% above the last close ₹539.95 | no | clear uptrend, short advance, rs in base, rs recovery, rs outperform |
-| Base on top of base | 2026-05-05 | Breakout on 2026-06-16 over the pivot ₹570.85 on volume +167.1% vs normal; last close ₹539.95, -5.4% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, market new lows |
+| Ascending base | 2026-10-28 | Ascending base forming for 29 sessions; pivot ₹578.80 is 7.2% above the last close ₹539.95 (the same base also meets the flat base rules) | no | clear uptrend, three pullbacks, higher lows, market pullbacks, rs recovery, rs outperform |
+| Base on top of base | 2026-05-05 | Breakout on 2026-06-16 over the pivot ₹570.85 on volume +167.1% vs normal; last close ₹539.95, -5.4% from the pivot (the same base also meets the ascending base and flat base rules) | no | clear uptrend, market new lows |
 | Cup with handle | 2026-05-11 | Breakout on 2026-06-15 over the pivot ₹562.40 on volume +107.4% vs normal; last close ₹539.95, -4.0% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, above 10wk, rs in base |
 | Double bottom | 2026-05-11 | Breakout on 2026-06-15 over the pivot ₹562.40 on volume +107.4% vs normal; last close ₹539.95, -4.0% from the pivot | no | clear uptrend, vs market, base length, second bottom, upper half, above 10wk, rs in base |
 | Flat base | 2026-02-12 | Breakout on 2026-04-28 over the pivot ₹534.85 on volume +45.1% vs normal; last close ₹539.95, +1.0% from the pivot | no | clear uptrend, flat depth, rs outperform |
