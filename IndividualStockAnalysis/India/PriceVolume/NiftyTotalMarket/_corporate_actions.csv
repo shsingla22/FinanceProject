@@ -8,6 +8,7 @@ KSB,2024-07-25,FV SPLT FRM RS 10 TO RS2,split,0.2,stated ratio,0.1973,yes
 AJMERA,2024-08-02,DEMERGER,demerger,0.9226,ex-date open / last close (approximate),0.9226,yes
 EIHAHOTELS,2024-08-13,BONUS 1:1,bonus,0.5,stated ratio,0.5077,yes
 CDSL,2024-08-23,BONUS 1:1,bonus,0.5,stated ratio,0.5176,yes
+AVL,2024-08-27,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1013,yes
 VSTIND,2024-08-30,BONUS 10:1,bonus,,NOT APPLIED: the price did not move — a superseded ex-date,1.0028,NO
 SAPPHIRE,2024-09-05,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2085,yes
 VSTIND,2024-09-06,BONUS 10:1,bonus,0.090909,stated ratio,0.1065,NO
@@ -64,6 +65,7 @@ ANANDRATHI,2025-03-05,BONUS 1:1,bonus,0.5,stated ratio,0.4925,yes
 SBC,2025-03-10,BONUS 1:2,bonus,0.666667,stated ratio,0.6949,yes
 IOLCP,2025-03-11,FVSPLT FRM RS 10 TO RS 2,split,0.2,stated ratio,0.2004,yes
 GREENLAM,2025-03-21,BONUS 1:1,bonus,0.5,stated ratio,0.4727,yes
+SHUKRAMED,2025-03-21,not in NSE's file,split,0.1,inferred from the price: a clean ratio on NSE and BSE alike,0.1019,yes
 BETA,2025-03-26,BONUS 1:20,bonus,0.952381,stated ratio,1.0,yes
 SIEMENS,2025-04-07,DEMERGER,demerger,0.4971,ex-date open / last close (approximate),0.4971,yes
 QUESS,2025-04-15,DEMERGER,demerger,0.4695,ex-date open / last close (approximate),0.4695,yes
