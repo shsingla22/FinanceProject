@@ -1,18 +1,22 @@
 # MACPOWER — MACPOWER CNC MACHINES LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-09-18 over the pivot ₹2,050.00 on volume +379.2% vs normal; last close ₹2,626.20, +28.1% from the pivot.** Does not qualify — fails flat length, flat depth.
+**Flat base: Breakout on 2026-09-18 over the pivot ₹2,050.00 on volume +379.2% vs normal; last close ₹2,597.60, +26.7% from the pivot.** Does not qualify — fails flat length, flat depth, consolidation.
+
+**§11 — the time to sell:** +26.7% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 ![weekly chart with the general market](../charts/MACPOWER.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,166). It ranks 1,166 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +163.5%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,166). It ranks 1,166 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +158.4%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2020-08-19 (6.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹790.00 on 2026-03-30, with the Nifty 500 in a correction, and is +228.8% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,626.20 | ₹2,645.00 | ₹790.00 | 0.7% | ₹2,147.01 | ₹1,739.92 | 60,185 |
+| ₹2,597.60 | ₹2,766.40 | ₹790.00 | 6.1% | ₹2,144.15 | ₹1,738.96 | 61,454 |
 
 ## The pattern: Flat base
 
@@ -22,7 +26,7 @@
 | low −16% | 2026-09-16 | ₹1,732.20 |
 | Pivot | 2026-08-25 | ₹2,050.00 |
 | Breakout | 2026-09-18 | ₹2,104.50 |
-| Last close | 2026-12-07 | ₹2,626.20 |
+| Last close | 2026-12-08 | ₹2,597.60 |
 
 ## The rules, one by one
 
@@ -42,12 +46,21 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | +115.6% from the double bottom pivot ₹951.00 (breakout 2026-02-27) to the base's start | ✅ pass |
 | Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | +379.2% against the 50-day average on 2026-09-18 — a major breakout | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹2,104.50, +2.7% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 15.5% down from the top, 0.7 months from the start (2026-08-25) to the low (2026-09-16) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 3.4 weeks, 2026-08-25 to 2026-09-17 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-09-11), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 96 then 101 (first third = 100); -0.6% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.6% under its 52-week high (2026-08-28) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-09-17: the stock +112.8%, the Nifty 500 +5.9% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +19.6% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-07-06 | Breakout on 2026-07-30 over the pivot ₹1,470.00 on volume +311.8% vs normal; last close ₹2,626.20, +78.7% from the pivot | no | flat length |
-| Double bottom | 2025-12-30 | Breakout on 2026-02-27 over the pivot ₹951.00 on volume -6.2% vs normal; last close ₹2,626.20, +176.2% from the pivot | no | clear uptrend, vs market, base length, breakout volume |
+| Flat base | 2026-07-06 | Breakout on 2026-07-30 over the pivot ₹1,470.00 on volume +311.8% vs normal; last close ₹2,597.60, +76.7% from the pivot | no | flat length, consolidation |
+| Double bottom | 2025-12-30 | Breakout on 2026-02-27 over the pivot ₹951.00 on volume -6.2% vs normal; last close ₹2,597.60, +173.1% from the pivot | no | clear uptrend, vs market, base length, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

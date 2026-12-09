@@ -1,18 +1,22 @@
 # FORTIS — Fortis Healthcare Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-06-09 over the pivot ₹977.40 on volume +6.5% vs normal; last close ₹871.00, -10.9% from the pivot.** Does not qualify — fails base length, second bottom, breakout volume.
+**Double bottom: Breakout on 2026-06-09 over the pivot ₹977.40 on volume +6.5% vs normal; last close ₹885.80, -9.4% from the pivot.** Does not qualify — fails base length, second bottom, breakout volume, heavy selling.
+
+**§11:** -9.4% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/FORTIS.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -3.7%, Nifty 500 +1.3%, Nifty Midcap 150 +2.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -3.3%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2007-05-09 (19.6 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹871.00 | ₹1,010.10 | ₹704.95 | 13.8% | ₹793.00 | ₹883.47 | 1,970,027 |
+| ₹885.80 | ₹1,010.10 | ₹704.95 | 12.3% | ₹794.48 | ₹883.96 | 2,106,185 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom -4.1% | 2026-03-23 | ₹779.55 |
 | Pivot | 2026-02-27 | ₹977.40 |
 | Breakout | 2026-06-09 | ₹989.75 |
-| Last close | 2026-12-07 | ₹871.00 |
+| Last close | 2026-12-08 | ₹885.80 |
 
 ## The rules, one by one
 
@@ -45,12 +49,21 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹977.40 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +6.5% against the 50-day average on 2026-06-09 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹989.75, +1.3% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 29.4% down from the top, 5.2 months from the start (2025-10-17) to the second bottom (2026-03-23) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 31.2 weeks, 2025-10-17 to 2026-06-08 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 2 down week(s) on 2x+ the 10-week average volume (2025-11-14, 2025-11-28); 0 up week(s) on such volume | ❌ **fail** |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2025-12-12, 2026-03-13), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 96 then 103 (first third = 100); -3.0% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 3.0% under its 52-week high (2025-10-17), back from a 20.6% fall — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-06-08: the stock +9.3%, the Nifty 500 -7.3% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +9.6% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹943.00 on volume +68.9% vs normal; last close ₹871.00, -7.6% from the pivot — since fallen below the base's last low | no | clear uptrend, base length, shakeout, no wedge |
-| Flat base | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹950.45 on volume +68.9% vs normal; last close ₹871.00, -8.4% from the pivot | no | clear uptrend |
+| Cup with handle | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹943.00 on volume +68.9% vs normal; last close ₹885.80, -6.1% from the pivot — since fallen below the base's last low | no | clear uptrend, base length, shakeout, no wedge, rs recovery |
+| Flat base | 2026-01-06 | Breakout on 2026-02-26 over the pivot ₹950.45 on volume +68.9% vs normal; last close ₹885.80, -6.8% from the pivot | no | clear uptrend, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

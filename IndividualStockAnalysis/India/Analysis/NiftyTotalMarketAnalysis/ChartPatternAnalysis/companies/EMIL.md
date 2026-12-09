@@ -1,18 +1,22 @@
 # EMIL — Electronics Mart India Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-09-30 over the pivot ₹204.50 on volume +87.0% vs normal; last close ₹135.11, -33.9% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails pole gain, pole weeks.
+**High tight flag: Breakout on 2026-09-30 over the pivot ₹204.50 on volume +87.0% vs normal; last close ₹139.10, -32.0% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules).** Does not qualify — fails pole gain, pole weeks.
+
+**§11:** -32.0% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/EMIL.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +12.3%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +17.5%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2022-10-17 (4.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹135.11 | ₹212.64 | ₹84.90 | 36.5% | ₹150.75 | ₹151.49 | 2,874,030 |
+| ₹139.10 | ₹212.64 | ₹84.90 | 34.6% | ₹151.15 | ₹151.62 | 2,839,813 |
 
 ## The pattern: High tight flag
 
@@ -23,7 +27,7 @@
 | flag low −15% | 2026-09-04 | ₹167.54 |
 | Pivot | 2026-09-28 | ₹204.50 |
 | Breakout | 2026-09-30 | ₹205.36 |
-| Last close | 2026-12-07 | ₹135.11 |
+| Last close | 2026-12-08 | ₹139.10 |
 
 ## The rules, one by one
 
@@ -45,14 +49,22 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Market | It occurs in few stocks during a bull market. | the Nifty 500 was in a mixed phase when the pole topped (2026-08-13) | ❌ **fail** |
 | Pivot and breakout · core | Volume suddenly rises at the buy point (at least 40–50% above normal, the cup's measure). | +87.0% against the 50-day average on 2026-09-30 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹205.36, +0.4% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 14.8% down from the top, 0.7 months from the start (2026-08-13) to the low (2026-09-04) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-08-14, 2026-09-04), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 103 then 112 (first third = 100); +8.0% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 2.1% under its 52-week high (2026-09-25) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-09-29: the stock +109.2%, the Nifty 500 +2.9% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +9.3% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-08-13 | Breakout on 2026-09-25 over the pivot ₹196.40 on volume -8.6% vs normal; last close ₹135.11, -31.2% from the pivot | no | vs market, base length, breakout volume |
-| Saucer with handle | 2025-10-23 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹135.11, -5.9% from the pivot | no | clear uptrend, saucer shallow, vs market |
-| Double bottom | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹136.00 on volume +892.1% vs normal; last close ₹135.11, -0.7% from the pivot | no | clear uptrend, vs market, base length |
-| Flat base | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹135.11, -5.9% from the pivot | no | clear uptrend, flat length |
+| Double bottom | 2026-08-13 | Breakout on 2026-09-25 over the pivot ₹196.40 on volume -8.6% vs normal; last close ₹139.10, -29.2% from the pivot | no | vs market, base length, breakout volume |
+| Saucer with handle | 2025-10-23 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹139.10, -3.2% from the pivot | no | clear uptrend, saucer shallow, vs market |
+| Double bottom | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹136.00 on volume +892.1% vs normal; last close ₹139.10, +2.3% from the pivot | no | clear uptrend, vs market, base length, rs in base |
+| Flat base | 2026-07-03 | Breakout on 2026-08-05 over the pivot ₹143.65 on volume +892.1% vs normal; last close ₹139.10, -3.2% from the pivot | no | clear uptrend, flat length, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

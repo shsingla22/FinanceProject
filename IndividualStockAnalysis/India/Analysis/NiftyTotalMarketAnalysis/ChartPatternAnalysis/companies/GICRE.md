@@ -1,18 +1,22 @@
 # GICRE — General Insurance Corporation of India
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹331.20, -12.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rounded, base length, upper half, above 10wk.
+**Cup with handle: Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹333.85, -11.3% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rounded, base length, upper half, above 10wk, rs recovery.
+
+**§11:** -11.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/GICRE.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -14.7%, Nifty 500 +1.3%, Nifty Midcap 150 +2.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -13.9%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2017-10-25 (9.1 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹331.20 | ₹417.95 | ₹308.00 | 20.8% | ₹328.60 | ₹349.71 | 726,942 |
+| ₹333.85 | ₹417.95 | ₹308.00 | 20.1% | ₹328.87 | ₹349.80 | 730,531 |
 
 ## The pattern: Cup with handle
 
@@ -22,7 +26,7 @@
 | cup low −13% ₹350.25 | 2026-03-09 | ₹350.25 |
 | Pivot | 2026-03-18 | ₹376.40 |
 | Breakout | 2026-04-01 | ₹380.10 |
-| Last close | 2026-12-07 | ₹331.20 |
+| Last close | 2026-12-08 | ₹333.85 |
 
 ## The rules, one by one
 
@@ -45,17 +49,26 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 68.5% of the 50-day average before the handle | ✅ pass |
 | Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹351.20 against the base's midpoint ₹375.27 | ❌ **fail** |
 | Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹351.20 against the 10-week average ₹373.34 that day | ❌ **fail** |
-| Handle · core | Upward wedging of the handle is error prone. | lows falling or flat, highs falling or flat | ✅ pass |
+| Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows falling or flat, highs falling or flat | ✅ pass |
 | Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 6.7% from the pivot ₹376.40 | ✅ pass |
 | Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹376.40 is 6.0% below the left peak ₹400.30 | ✅ pass |
 | Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | +58.2% against the 50-day average on 2026-04-01 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹380.10, +1.0% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 12.5% down from the top, 0.9 months from the start (2026-02-10) to the low (2026-03-09) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 6.6 weeks, 2026-02-10 to 2026-03-30 — a square box (4–7 weeks, 12.5% deep) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-03-06), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 102 then 106 (first third = 100); +5.5% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 22.6% over 39 weeks (2025-04-17 → 2026-01-16) and has improved for 11 weeks since; still 10.7% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-03-30: the stock +0.0%, the Nifty 500 -11.4% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +8.6% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-02-10 | Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹331.20, -12.0% from the pivot | no | clear uptrend, prior uptrend, base length |
-| Double bottom | 2025-11-14 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹331.20, -15.9% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-08-18, broke out the same day) | no | clear uptrend, prior uptrend, depth, vs market, upper half, above 10wk |
+| Double bottom | 2026-02-10 | Breakout on 2026-04-01 over the pivot ₹376.40 on volume +58.2% vs normal; last close ₹333.85, -11.3% from the pivot | no | clear uptrend, prior uptrend, base length, rs recovery |
+| Double bottom | 2025-11-14 | Breakout on 2026-02-10 over the pivot ₹394.00 on volume +219.4% vs normal; last close ₹333.85, -15.3% from the pivot — since fallen below the base's last low (another base of the same kind, from 2025-08-18, broke out the same day) | no | clear uptrend, prior uptrend, depth, vs market, upper half, above 10wk, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,18 +1,22 @@
 # COLPAL — Colgate Palmolive (India) Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-07-20 over the pivot ₹2,086.60 on volume +79.9% vs normal; last close ₹1,730.00, -17.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, depth, vs market, base length, upper half, above 10wk.
+**Double bottom: Breakout on 2026-07-20 over the pivot ₹2,086.60 on volume +79.9% vs normal; last close ₹1,730.00, -17.1% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, depth, vs market, base length, upper half, above 10wk, rs in base, rs recovery, rs outperform.
+
+**§11:** -17.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/COLPAL.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -19.6%, Nifty 500 +1.3%, Nifty Midcap 150 +2.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -19.8%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2007-12-17 (19.0 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,730.00 | ₹2,301.60 | ₹1,563.90 | 24.8% | ₹1,720.08 | ₹1,888.43 | 523,935 |
+| ₹1,730.00 | ₹2,301.60 | ₹1,563.90 | 24.8% | ₹1,720.08 | ₹1,888.43 | 519,648 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom -0.8% | 2026-06-24 | ₹1,957.80 |
 | Pivot | 2026-07-03 | ₹2,086.60 |
 | Breakout | 2026-07-20 | ₹2,113.10 |
-| Last close | 2026-12-07 | ₹1,730.00 |
+| Last close | 2026-12-08 | ₹1,730.00 |
 
 ## The rules, one by one
 
@@ -48,9 +52,18 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 33.7% of the 50-day average before the handle | ✅ pass |
 | Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹1,986.30 against the base's midpoint ₹2,090.75 | ❌ **fail** |
 | Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹1,986.30 against the 10-week average ₹2,058.79 that day | ❌ **fail** |
-| Handle · core | Upward wedging of the handle is error prone. | lows falling or flat, highs falling or flat | ✅ pass |
+| Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows falling or flat, highs falling or flat | ✅ pass |
 | Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 4.8% from the pivot ₹2,086.60 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +79.9% against the 50-day average on 2026-07-20 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹2,113.10, +1.3% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 12.0% down from the top, 1.2 months from the start (2026-05-19) to the second bottom (2026-06-24) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 8.4 weeks, 2026-05-19 to 2026-07-17 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-06-05), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 96 then 96 (first third = 100); -8.1% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 18.8% over 42 weeks (2025-09-05 → 2026-06-25) and has improved for 3 weeks since; still 17.5% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-07-17: the stock -0.7%, the Nifty 500 -0.6% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -1.7% over the base's last 6 weeks | ❌ **fail** |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

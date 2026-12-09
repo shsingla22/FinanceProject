@@ -349,13 +349,15 @@ def listing(symbol: str, as_of: str) -> dict | None:
 
 
 def bounce(b: Bars, market) -> dict | None:
-    """A 52-week low made while the Nifty 500 was in a correction, the close now 25%+ above it and above a rising
-    10-week average."""
+    """A 52-week low made while the Nifty 500 was in a correction, after a fall of 15%+ and 20+ sessions after
+    listing, the close now 25%+ above it and above a rising 10-week average."""
     n = len(b) - 1
     a = max(0, n - 251)
     lo = a + int(np.argmin(b.l[a:n + 1]))
     if market is None or not hasattr(market, "phase") or market.phase(b.dates[lo]) != "correction":
         return None
+    if lo < K.BOUNCE_MIN_HISTORY or b.l[lo] > float(np.max(b.h[max(0, lo - 251):lo])) * (1 - K.BOUNCE_PRIOR_FALL):
+        return None                                    # not a retreat to new lows: too soon after listing, or no fall before it
     up = float(b.c[n] / b.l[lo] - 1)
     ma, ma_before = b.week_ma(n, 10), b.week_ma(max(0, n - 5), 10)
     if up >= K.BOUNCE_FROM_LOW and ma and ma_before and b.c[n] > ma and ma > ma_before:

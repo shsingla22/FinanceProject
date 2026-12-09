@@ -143,3 +143,5 @@ YOUNG_YEARS = (5, 10)        # "Young growth stocks tend to enjoy fastest earnin
 BOUNCE_FROM_LOW = 0.25       # SKILL: "… retreat to new price lows in the bear market … keep an eye on them when they bounce back" —
                              #        a 52-week low made while the Nifty 500 was in a correction, and the close now 25%+ above it and
                              #        above a rising 10-week average
+BOUNCE_PRIOR_FALL = 0.15     # SKILL: "retreat to new price lows" — the low comes after a fall of 15%+ from the high before it
+BOUNCE_MIN_HISTORY = 20      # SKILL: … and 20+ sessions after listing (a listing day's low is not a retreat to new lows)

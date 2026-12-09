@@ -1,18 +1,22 @@
 # PAGEIND — Page Industries Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-06-24 over the pivot ₹40,490.00 on volume +44.4% vs normal; last close ₹31,895.00, -21.2% from the pivot — since fallen below the base's last low (the same base also meets the ascending base and flat base rules).** Does not qualify — fails clear uptrend, prior uptrend, market new lows.
+**Base on top of base: Breakout on 2026-06-24 over the pivot ₹40,490.00 on volume +44.4% vs normal; last close ₹31,895.00, -21.2% from the pivot — since fallen below the base's last low (the same base also meets the ascending base and flat base rules).** Does not qualify — fails clear uptrend, prior uptrend, market new lows, rs recovery.
+
+**§11:** -21.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/PAGEIND.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -14.7%, Nifty 500 +1.3%, Nifty Midcap 150 +2.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -15.2%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2007-03-16 (19.7 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹31,895.00 | ₹43,855.00 | ₹29,805.00 | 27.3% | ₹33,342.00 | ₹36,741.50 | 37,483 |
+| ₹31,895.00 | ₹43,855.00 | ₹29,805.00 | 27.3% | ₹33,342.00 | ₹36,741.50 | 37,465 |
 
 ## The pattern: Base on top of base
 
@@ -23,7 +27,7 @@
 | 2nd base low | 2026-06-02 | ₹36,585.00 |
 | Pivot | 2026-05-22 | ₹40,490.00 |
 | Breakout | 2026-06-24 | ₹40,885.00 |
-| Last close | 2026-12-07 | ₹31,895.00 |
+| Last close | 2026-12-08 | ₹31,895.00 |
 
 ## The rules, one by one
 
@@ -44,12 +48,21 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Market | When the bearish phase is over, this stock is the first to emerge to new highs. | on 2026-06-24 the stock did not close at a 52-week high; the Nifty 500 stood 4.0% under its own | ❌ **fail** |
 | Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | +44.4% against the 50-day average on 2026-06-24 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹40,885.00, +1.0% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 5.8% down from the top, 0.5 months from the start (2026-05-19) to the low (2026-06-02) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 5.0 weeks, 2026-05-19 to 2026-06-23 — a square box (4–7 weeks, 5.8% deep) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-05-22), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 100 then 101 (first third = 100); -0.3% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 33.0% over 34 weeks (2025-07-04 → 2026-02-27) and has improved for 17 weeks since; still 16.0% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-06-23: the stock +10.0%, the Nifty 500 -2.4% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +6.3% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-04-20 | Breakout on 2026-05-19 over the pivot ₹38,500.00 on volume +98.7% vs normal; last close ₹31,895.00, -17.2% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows |
-| Flat base | 2026-02-05 | Breakout on 2026-04-15 over the pivot ₹36,480.00 on volume +150.9% vs normal; last close ₹31,895.00, -12.6% from the pivot | no | clear uptrend, prior uptrend, flat depth |
+| Base on top of base | 2026-04-20 | Breakout on 2026-05-19 over the pivot ₹38,500.00 on volume +98.7% vs normal; last close ₹31,895.00, -17.2% from the pivot — since fallen below the base's last low (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, market new lows, rs recovery, rs outperform |
+| Flat base | 2026-02-05 | Breakout on 2026-04-15 over the pivot ₹36,480.00 on volume +150.9% vs normal; last close ₹31,895.00, -12.6% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

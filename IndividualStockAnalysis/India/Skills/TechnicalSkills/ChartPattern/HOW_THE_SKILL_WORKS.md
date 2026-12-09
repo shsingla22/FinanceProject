@@ -264,7 +264,7 @@ The seven patterns above are unchanged. The document's later sections apply to a
 | §10.5 | "A cup with a wedging handle is a faulty pattern" | The handle's no-wedge rule (H5), already core for the cup, saucer and double bottom | — | **Core** (H5) |
 | §11.1 | "Buy stocks performing better than the general market just as they begin to emerge from sound bases" | The stock's change vs the Nifty 500's over the **126 sessions** (six months) to the base's last day | the stock's is higher | **Core** · *Skill*: six months |
 | §11.2 | "The time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength" | After a breakout: the last close vs the pivot, and the RS line vs its 52-week high | **sell** when ≥ **20%** above the pivot **and** the RS line within 2% of its high | Shown, not a rule |
-| §12 | "Newer stocks … all new issues in the last 10–15 years … young growth stocks … 5–10 years … bouncing back from bear-market lows" | NSE's listing date (`_listings.csv`, from NSE's EQUITY_L file). A **bounce**: the stock's 52-week low made while the Nifty 500 was in a correction, the close now **25%+** above it and over a rising 10-week average | listed ≤ **15 years** ago (young: 5–10) | Shown, not a rule · *Skill*: 25% |
+| §12 | "Newer stocks … all new issues in the last 10–15 years … young growth stocks … 5–10 years … bouncing back from bear-market lows" | NSE's listing date (`_listings.csv`, from NSE's EQUITY_L file). A **bounce**: the stock's 52-week low made while the Nifty 500 was in a correction, after a fall of 15%+ and 20+ sessions after listing (a listing day's low is not a retreat to new lows), the close now **25%+** above it and over a rising 10-week average | listed ≤ **15 years** ago (young: 5–10) | Shown, not a rule · *Skill*: 25% |
 
 ---
 
@@ -404,7 +404,7 @@ The tests also cover:
 | `BOTTOM_ZONE`, `BOTTOM_RALLY`, `BOTTOM_MIN_WEEKS` | lowest 25%, back over 50%, 3 weeks | §10.3 |
 | `HS_SWING`, `HS_SHOULDERS_MATCH`, `HS_HEAD_BELOW`, `HS_MIN_WEEKS` | 5%, 5%, 3%, 2 weeks | §10.4 |
 | `RS_OUTPERFORM_SESSIONS`, `EXTENDED` | 126 sessions, 20% | §11.1, §11.2 |
-| `NEW_ISSUE_YEARS`, `YOUNG_YEARS`, `BOUNCE_FROM_LOW` | 15, 5–10 years, 25% | §12 |
+| `NEW_ISSUE_YEARS`, `YOUNG_YEARS`, `BOUNCE_FROM_LOW`, `BOUNCE_PRIOR_FALL`, `BOUNCE_MIN_HISTORY` | 15, 5–10 years, 25%, 15%, 20 sessions | §12 |
 | market phase (`market.py`) | 150-session average, 25-session slope; new low = lowest close of 63 sessions | market rules |
 | detection (`config.py`) | left peak ±15 sessions; 10% smallest cup; right side within 12%; 3% past the peak = no handle; cups up to 260 sessions; handles up to 60 | finding the shapes |
 

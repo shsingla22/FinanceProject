@@ -1,18 +1,22 @@
 # KARAMTARA — KARAMTARA ENGINEERING L
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-12-03 over the pivot ₹395.80 on volume +7.0% vs normal; last close ₹389.15, -1.7% from the pivot.** Does not qualify — fails vs market, base length, breakout volume.
+**Double bottom: Breakout on 2026-12-03 over the pivot ₹395.80 on volume +7.0% vs normal; last close ₹387.45, -2.1% from the pivot.** Does not qualify — fails vs market, base length, breakout volume, rs in base.
+
+**§11:** -2.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/KARAMTARA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 552). Its size segment is the Nifty Microcap 250. Over the last year: the stock +10.6%, Nifty 500 +7.0%, Nifty Microcap 250 -3.2%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 552). Its size segment is the Nifty Microcap 250. Over the last year: the stock +10.1%, Nifty 500 +7.2%, Nifty Microcap 250 -2.7%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2026-09-17 (0.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹389.15 | ₹444.00 | ₹320.00 | 12.3% | ₹379.07 | — | 1,620,681 |
+| ₹387.45 | ₹444.00 | ₹320.00 | 12.7% | ₹378.90 | — | 1,478,610 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom +0.1% | 2026-11-26 | ₹339.10 |
 | Pivot | 2026-11-02 | ₹395.80 |
 | Breakout | 2026-12-03 | ₹416.05 |
-| Last close | 2026-12-07 | ₹389.15 |
+| Last close | 2026-12-08 | ₹387.45 |
 
 ## The rules, one by one
 
@@ -45,5 +49,14 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹395.80 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +7.0% against the 50-day average on 2026-12-03 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹416.05, +5.1% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 23.7% down from the top, 1.7 months from the start (2026-10-06) to the second bottom (2026-11-26) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 8.0 weeks, 2026-10-06 to 2026-12-02 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-23), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 94 then 89 (first third = 100); -12.3% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | under six months of RS history | — n/a |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | under six months of history | — n/a |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -0.4% over the base's last 6 weeks | ❌ **fail** |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

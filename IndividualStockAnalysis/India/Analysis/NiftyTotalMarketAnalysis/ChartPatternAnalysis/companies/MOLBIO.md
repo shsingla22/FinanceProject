@@ -1,18 +1,20 @@
 # MOLBIO — MOLBIO DIAGNOSTICS LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Cup with handle: Handle forming for 35 sessions; pivot ₹1,673.70 is 17.9% above the last close ₹1,419.60.** Does not qualify — fails vs market, rounded, handle length, upper half, above 10wk, no wedge, handle drop.
+**Cup with handle: Handle forming for 36 sessions; pivot ₹1,673.70 is 16.4% above the last close ₹1,438.20.** Does not qualify — fails vs market, rounded, handle length, upper half, above 10wk, no wedge, handle drop, rs in base.
 
 ![weekly chart with the general market](../charts/MOLBIO.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 476). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +36.3%, Nifty 500 +2.9%, Nifty Smallcap 250 -1.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 476). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +38.1%, Nifty 500 +3.1%, Nifty Smallcap 250 -0.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2026-08-17 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,419.60 | ₹1,686.80 | ₹926.35 | 15.8% | ₹1,419.32 | — | 1,302,187 |
+| ₹1,438.20 | ₹1,686.80 | ₹926.35 | 14.7% | ₹1,421.18 | — | 1,290,510 |
 
 ## The pattern: Cup with handle
 
@@ -21,7 +23,7 @@
 | left peak ₹1,686.80 | 2026-09-11 | ₹1,686.80 |
 | cup low −29% ₹1,196.20 | 2026-09-16 | ₹1,196.20 |
 | Pivot | 2026-10-16 | ₹1,673.70 |
-| Last close | 2026-12-07 | ₹1,419.60 |
+| Last close | 2026-12-08 | ₹1,438.20 |
 
 ## The rules, one by one
 
@@ -38,23 +40,32 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Cup | The usual range tops out a little above 33%. | 29.1% deep | ✅ pass |
 | Base · core | A downturn more than 2.5 times the market's decline is too wide and loose. | 29.1% against the Nifty 500's 1.7% over the same weeks: 17.1x | ❌ **fail** |
 | Cup · core | The bottom of the cup should be a rounded U rather than a narrow V. | 2 of the cup's 4 weekly closes (50.0%) in its lower third (≤ ₹1,359.73) | ❌ **fail** |
-| Cup · core | The base can be 3–6 months long. | 2.9 months, 2026-09-11 to 2026-12-07 | ✅ pass |
-| Handle · core | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 35 sessions (7.0 weeks) from 2026-10-16 | ❌ **fail** |
+| Cup · core | The base can be 3–6 months long. | 2.9 months, 2026-09-11 to 2026-12-08 | ✅ pass |
+| Handle · core | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 36 sessions (7.2 weeks) from 2026-10-16 | ❌ **fail** |
 | Handle · core | The handle has a downward shakeout. | low ₹1,228.50 on 2026-10-23, 6.1% under its first days' low | ✅ pass |
 | Handle | Volume may dry up near the lows of the handle. | — | — n/a |
 | Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹1,228.50 against the base's midpoint ₹1,441.50 | ❌ **fail** |
 | Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹1,228.50 against the 10-week average ₹1,309.14 that day | ❌ **fail** |
-| Handle · core | Upward wedging of the handle is error prone. | lows rising, highs rising | ❌ **fail** |
+| Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows rising, highs rising | ❌ **fail** |
 | Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 26.6% from the pivot ₹1,673.70 | ❌ **fail** |
 | Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹1,673.70 is 0.8% below the left peak ₹1,686.80 | ❌ **fail** |
 | Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | no breakout yet | — n/a |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 29.1% down from the top, 0.2 months from the start (2026-09-11) to the low (2026-09-16) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 11.8 weeks, 2026-09-11 to 2026-12-08 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-09-11), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 99 then 98 (first third = 100); -5.9% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | under six months of RS history | — n/a |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | under six months of history | — n/a |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +1.8% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-10-16 | Handle forming for 11 sessions; pivot ₹1,580.00 is 11.3% above the last close ₹1,419.60 | no | vs market, base length, shakeout, upper half, above 10wk, handle drop |
-| Cup with handle | 2026-11-20 | Handle forming for 6 sessions; pivot ₹1,538.00 is 8.3% above the last close ₹1,419.60 | no | vs market, rounded, base length, upper half, above 10wk |
-| Double bottom | 2026-09-11 | Right side of the W forming for 58 sessions; pivot ₹1,673.70 is 17.9% above the last close ₹1,419.60 | no | vs market, second bottom |
+| Cup with handle | 2026-10-16 | Handle forming for 12 sessions; pivot ₹1,580.00 is 9.9% above the last close ₹1,438.20 | no | vs market, base length, shakeout, upper half, above 10wk, handle drop, rs in base |
+| Cup with handle | 2026-11-20 | Handle forming for 7 sessions; pivot ₹1,538.00 is 6.9% above the last close ₹1,438.20 | no | vs market, rounded, base length, upper half, above 10wk, consolidation |
+| Double bottom | 2026-09-11 | Right side of the W forming for 59 sessions; pivot ₹1,673.70 is 16.4% above the last close ₹1,438.20 | no | vs market, second bottom, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

@@ -1,18 +1,22 @@
 # TRUALT — TRUALT BIOENERGY LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-06-09 over the pivot ₹526.70 on volume +111.4% vs normal; last close ₹300.30, -43.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails flat depth.
+**Flat base: Breakout on 2026-06-09 over the pivot ₹526.70 on volume +111.4% vs normal; last close ₹297.00, -43.6% from the pivot — since fallen below the base's last low.** Does not qualify — fails flat depth.
+
+**§11:** -43.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TRUALT.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 935). It ranks 935 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -28.4%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 935). It ranks 935 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -31.1%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2025-10-03 (1.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹300.30 | ₹542.00 | ₹296.20 | 44.6% | ₹361.00 | ₹424.24 | 237,358 |
+| ₹297.00 | ₹542.00 | ₹295.55 | 45.2% | ₹360.67 | ₹424.13 | 263,809 |
 
 ## The pattern: Flat base
 
@@ -22,7 +26,7 @@
 | base high ₹526.70 | 2026-06-08 | ₹526.70 |
 | Pivot | 2026-06-08 | ₹526.70 |
 | Breakout | 2026-06-09 | ₹531.95 |
-| Last close | 2026-12-07 | ₹300.30 |
+| Last close | 2026-12-08 | ₹297.00 |
 
 ## The rules, one by one
 
@@ -42,11 +46,20 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | no breakout from a cup, saucer or double bottom in the six months before | ❌ **fail** |
 | Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | +111.4% against the 50-day average on 2026-06-09 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹531.95, +1.0% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 17.5% down from the top, 0.9 months from the start (2026-04-29) to the low (2026-05-25) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 5.4 weeks, 2026-04-29 to 2026-06-08 — a flat base of 5+ weeks | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 1 down week(s) on 2x+ the 10-week average volume (2026-05-29); 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-05-22), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 104 then 109 (first third = 100); +7.2% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.0% under its 52-week high (2026-06-08) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-06-08: the stock +23.0%, the Nifty 500 -7.3% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +7.2% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Ascending base | 2026-03-12 | Breakout on 2026-04-06 over the pivot ₹418.00 on volume -53.8% vs normal; last close ₹300.30, -28.2% from the pivot — since fallen below the base's last low | no | clear uptrend, three pullbacks, market pullbacks, breakout volume |
+| Ascending base | 2026-03-12 | Breakout on 2026-04-06 over the pivot ₹418.00 on volume -53.8% vs normal; last close ₹297.00, -28.9% from the pivot — since fallen below the base's last low | no | clear uptrend, three pullbacks, market pullbacks, breakout volume, consolidation, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

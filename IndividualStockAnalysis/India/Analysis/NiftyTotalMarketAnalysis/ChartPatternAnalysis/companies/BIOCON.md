@@ -1,18 +1,22 @@
 # BIOCON — Biocon Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-05-15 over the pivot ₹424.95 on volume +97.4% vs normal; last close ₹380.10, -10.6% from the pivot.** Qualifies — every core rule passes.
+**Base on top of base: Breakout on 2026-05-15 over the pivot ₹424.95 on volume +97.4% vs normal; last close ₹389.80, -8.3% from the pivot.** Qualifies — every core rule passes.
+
+**§11:** -8.3% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/BIOCON.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -3.7%, Nifty 500 +1.3%, Nifty Midcap 150 +2.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock -2.3%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2004-04-07 (22.7 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹380.10 | ₹447.15 | ₹318.40 | 15.0% | ₹358.87 | ₹394.94 | 3,275,743 |
+| ₹389.80 | ₹447.15 | ₹318.40 | 12.8% | ₹359.84 | ₹395.27 | 3,326,989 |
 
 ## The pattern: Base on top of base
 
@@ -23,7 +27,7 @@
 | 2nd base low | 2026-04-07 | ₹337.70 |
 | Pivot | 2025-11-18 | ₹424.95 |
 | Breakout | 2026-05-15 | ₹430.10 |
-| Last close | 2026-12-07 | ₹380.10 |
+| Last close | 2026-12-08 | ₹389.80 |
 
 ## The rules, one by one
 
@@ -44,12 +48,21 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Market | When the bearish phase is over, this stock is the first to emerge to new highs. | on 2026-05-15 the stock closed at a 52-week high; the Nifty 500 stood 6.5% under its own | ✅ pass |
 | Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | +97.4% against the 50-day average on 2026-05-15 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹430.10, +1.2% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 20.2% down from the top, 4.8 months from the start (2025-11-13) to the low (2026-04-07) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 24.6 weeks, 2025-11-13 to 2026-05-14 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 1 down week(s) on 2x+ the 10-week average volume (2025-12-05); 1 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-01-23, 2026-04-02), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | a head-and-shoulders bottom: shoulders 2026-03-04 ₹375.35 and 2026-05-11 ₹371.75, head 2026-04-07 ₹337.70 | ❌ **fail** |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 100 then 100 (first third = 100); +7.4% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.0% under its 52-week high (2026-05-14) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-05-14: the stock +10.1%, the Nifty 500 -3.9% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +10.0% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-11-09 | Breakout on 2026-12-03 over the pivot ₹375.45 on volume +89.8% vs normal; last close ₹380.10, +1.2% from the pivot | no | clear uptrend, prior uptrend, flat length |
-| Double bottom | 2026-05-26 | Breakout on 2026-07-14 over the pivot ₹432.15 on volume +1819.6% vs normal; last close ₹380.10, -12.0% from the pivot | no | depth, vs market, base length |
+| Flat base | 2026-11-09 | Breakout on 2026-12-03 over the pivot ₹375.45 on volume +89.8% vs normal; last close ₹389.80, +3.8% from the pivot | no | clear uptrend, prior uptrend, flat length, consolidation, rs recovery, rs outperform |
+| Double bottom | 2026-05-26 | Breakout on 2026-07-14 over the pivot ₹432.15 on volume +1819.6% vs normal; last close ₹389.80, -9.8% from the pivot | no | depth, vs market, base length, rs in base |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

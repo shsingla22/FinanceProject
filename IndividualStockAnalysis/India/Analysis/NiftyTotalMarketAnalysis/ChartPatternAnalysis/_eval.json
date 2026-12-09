@@ -1,39 +1,39 @@
 {
  "E1": {
   "companies": 1253,
-  "trading_days": 600,
+  "trading_days": 601,
   "first": "2024-07-08",
-  "last": "2026-12-07",
+  "last": "2026-12-08",
   "listed_later": 214,
   "gaps": [
    {
     "symbol": "EMBDL",
-    "why": "12 trading days missing between 2024-07-08 and 2026-12-07",
+    "why": "12 trading days missing between 2024-07-08 and 2026-12-08",
     "reviewed": "Read 2026-12-07: from 10 April to 5 May 2026 the stock traded once a week (Mondays 13, 20, 27 April and 4 May) \u2014 the exchange's weekly call-auction surveillance; the other days had no trades, not lost data."
    },
    {
     "symbol": "BCG",
-    "why": "227 trading days missing between 2024-07-08 and 2026-12-07",
+    "why": "227 trading days missing between 2024-07-08 and 2026-12-08",
     "reviewed": "Read 2026-12-08: the missing days fall in weeks it traded exactly once (98 of 227) or not at all (27 weeks) \u2014 NSE's weekly call-auction surveillance and a no-trade stretch, not lost data."
    },
    {
     "symbol": "IBULLSLTD",
-    "why": "57 trading days missing between 2024-07-08 and 2026-12-07",
+    "why": "57 trading days missing between 2024-07-08 and 2026-12-08",
     "reviewed": "Read 2026-12-08: 53 of the 57 missing days fall in weeks it traded exactly once (Dec 2024 \u2192 Dec 2025) \u2014 NSE's weekly call-auction surveillance, not lost data."
    },
    {
     "symbol": "RELINFRA",
-    "why": "79 trading days missing between 2024-07-08 and 2026-12-07",
+    "why": "79 trading days missing between 2024-07-08 and 2026-12-08",
     "reviewed": "Read 2026-12-08: 71 of the 79 missing days fall in weeks it traded exactly once (Jan \u2192 Jul 2026) \u2014 NSE's weekly call-auction surveillance, not lost data."
    },
    {
     "symbol": "SWANDEF",
-    "why": "188 trading days missing between 2025-01-21 and 2026-12-07",
+    "why": "188 trading days missing between 2025-01-21 and 2026-12-08",
     "reviewed": "Read 2026-12-08: relisted 21 Jan 2025 in the BE series; 168 of the 188 missing days fall in weeks it traded exactly once (Feb 2025 \u2192 Feb 2026) \u2014 weekly call-auction surveillance, not lost data."
    },
    {
     "symbol": "UEL",
-    "why": "259 trading days missing between 2024-07-08 and 2026-12-07",
+    "why": "259 trading days missing between 2024-07-08 and 2026-12-08",
     "reviewed": "Read 2026-12-08: 231 of the 259 missing days fall in weeks it traded exactly once (Jul 2024 \u2192 Jan 2026) \u2014 NSE's weekly call-auction surveillance, not lost data."
    }
   ],
@@ -69,8 +69,8 @@
   ]
  },
  "E2": {
-  "pairs": 680017,
-  "within_1pct": 674970,
+  "pairs": 681259,
+  "within_1pct": 676204,
   "share": 0.9926,
   "beyond_5pct": [
    {
@@ -285,34 +285,34 @@
   "differ_count": 1
  },
  "E5": {
-  "breakouts": 5505,
-  "found_the_day_before": 5505,
+  "breakouts": 5532,
+  "found_the_day_before": 5532,
   "not_found": [],
   "not_found_count": 0,
   "by_pattern": {
    "double_bottom": {
-    "breakouts": 1594,
-    "found": 1594
+    "breakouts": 1598,
+    "found": 1598
    },
    "flat_base": {
-    "breakouts": 1018,
-    "found": 1018
+    "breakouts": 1029,
+    "found": 1029
    },
    "base_on_base": {
-    "breakouts": 1485,
-    "found": 1485
+    "breakouts": 1490,
+    "found": 1490
    },
    "ascending_base": {
-    "breakouts": 224,
-    "found": 224
+    "breakouts": 225,
+    "found": 225
    },
    "cup_with_handle": {
-    "breakouts": 1015,
-    "found": 1015
+    "breakouts": 1020,
+    "found": 1020
    },
    "saucer_with_handle": {
-    "breakouts": 108,
-    "found": 108
+    "breakouts": 109,
+    "found": 109
    },
    "high_tight_flag": {
     "breakouts": 61,
@@ -322,135 +322,128 @@
  },
  "E6": {
   "Ascending base \u00b7 fails one core rule": {
-   "breakouts": 5,
-   "median_now_vs_pivot": -0.0356,
-   "share_above_pivot": 0.4,
-   "share_up_20pct": 0.4,
-   "share_down_8pct": 0.6
-  },
-  "Ascending base \u00b7 fails two or more": {
-   "breakouts": 208,
-   "median_now_vs_pivot": 0.0205,
-   "share_above_pivot": 0.543,
-   "share_up_20pct": 0.529,
-   "share_down_8pct": 0.63
-  },
-  "Base on top of base \u00b7 fails one core rule": {
-   "breakouts": 207,
-   "median_now_vs_pivot": 0.0471,
-   "share_above_pivot": 0.565,
-   "share_up_20pct": 0.488,
-   "share_down_8pct": 0.58
-  },
-  "Base on top of base \u00b7 fails two or more": {
-   "breakouts": 1091,
-   "median_now_vs_pivot": 0.0005,
+   "breakouts": 4,
+   "median_now_vs_pivot": 0.1377,
    "share_above_pivot": 0.5,
-   "share_up_20pct": 0.444,
-   "share_down_8pct": 0.658
-  },
-  "Base on top of base \u00b7 qualifies": {
-   "breakouts": 64,
-   "median_now_vs_pivot": 0.1196,
-   "share_above_pivot": 0.719,
-   "share_up_20pct": 0.422,
-   "share_down_8pct": 0.484
-  },
-  "Cup with handle \u00b7 fails one core rule": {
-   "breakouts": 8,
-   "median_now_vs_pivot": 0.0137,
-   "share_above_pivot": 0.625,
    "share_up_20pct": 0.5,
    "share_down_8pct": 0.5
   },
-  "Cup with handle \u00b7 fails two or more": {
-   "breakouts": 902,
-   "median_now_vs_pivot": 0.0083,
-   "share_above_pivot": 0.518,
-   "share_up_20pct": 0.476,
-   "share_down_8pct": 0.659
-  },
-  "Cup with handle \u00b7 qualifies": {
-   "breakouts": 3,
-   "median_now_vs_pivot": 0.271,
-   "share_above_pivot": 0.667,
-   "share_up_20pct": 0.667,
-   "share_down_8pct": 0.333
-  },
-  "Double bottom \u00b7 fails one core rule": {
-   "breakouts": 49,
-   "median_now_vs_pivot": 0.1421,
-   "share_above_pivot": 0.571,
-   "share_up_20pct": 0.612,
-   "share_down_8pct": 0.429
-  },
-  "Double bottom \u00b7 fails two or more": {
-   "breakouts": 1429,
-   "median_now_vs_pivot": 0.0107,
-   "share_above_pivot": 0.51,
-   "share_up_20pct": 0.475,
-   "share_down_8pct": 0.633
-  },
-  "Double bottom \u00b7 qualifies": {
-   "breakouts": 2,
-   "median_now_vs_pivot": -0.2488,
-   "share_above_pivot": 0.0,
-   "share_up_20pct": 0.0,
-   "share_down_8pct": 1.0
-  },
-  "Flat base \u00b7 fails one core rule": {
-   "breakouts": 202,
-   "median_now_vs_pivot": 0.0544,
-   "share_above_pivot": 0.604,
-   "share_up_20pct": 0.54,
-   "share_down_8pct": 0.589
-  },
-  "Flat base \u00b7 fails two or more": {
-   "breakouts": 693,
-   "median_now_vs_pivot": -0.0089,
-   "share_above_pivot": 0.492,
-   "share_up_20pct": 0.511,
+  "Ascending base \u00b7 fails two or more": {
+   "breakouts": 209,
+   "median_now_vs_pivot": 0.0292,
+   "share_above_pivot": 0.56,
+   "share_up_20pct": 0.526,
    "share_down_8pct": 0.636
   },
-  "Flat base \u00b7 qualifies": {
-   "breakouts": 38,
-   "median_now_vs_pivot": 0.0189,
-   "share_above_pivot": 0.632,
+  "Base on top of base \u00b7 fails one core rule": {
+   "breakouts": 154,
+   "median_now_vs_pivot": 0.0588,
+   "share_above_pivot": 0.597,
    "share_up_20pct": 0.5,
-   "share_down_8pct": 0.553
-  },
-  "High tight flag \u00b7 fails one core rule": {
-   "breakouts": 23,
-   "median_now_vs_pivot": 0.0328,
-   "share_above_pivot": 0.652,
-   "share_up_20pct": 0.652,
    "share_down_8pct": 0.565
   },
-  "High tight flag \u00b7 fails two or more": {
+  "Base on top of base \u00b7 fails two or more": {
+   "breakouts": 1159,
+   "median_now_vs_pivot": 0.0032,
+   "share_above_pivot": 0.507,
+   "share_up_20pct": 0.447,
+   "share_down_8pct": 0.653
+  },
+  "Base on top of base \u00b7 qualifies": {
+   "breakouts": 51,
+   "median_now_vs_pivot": 0.1183,
+   "share_above_pivot": 0.725,
+   "share_up_20pct": 0.431,
+   "share_down_8pct": 0.51
+  },
+  "Cup with handle \u00b7 fails one core rule": {
+   "breakouts": 5,
+   "median_now_vs_pivot": 0.0275,
+   "share_above_pivot": 0.6,
+   "share_up_20pct": 0.6,
+   "share_down_8pct": 0.6
+  },
+  "Cup with handle \u00b7 fails two or more": {
+   "breakouts": 908,
+   "median_now_vs_pivot": 0.013,
+   "share_above_pivot": 0.53,
+   "share_up_20pct": 0.477,
+   "share_down_8pct": 0.655
+  },
+  "Cup with handle \u00b7 qualifies": {
+   "breakouts": 2,
+   "median_now_vs_pivot": -0.0053,
+   "share_above_pivot": 0.5,
+   "share_up_20pct": 0.5,
+   "share_down_8pct": 0.5
+  },
+  "Double bottom \u00b7 fails one core rule": {
+   "breakouts": 18,
+   "median_now_vs_pivot": -0.0036,
+   "share_above_pivot": 0.5,
+   "share_up_20pct": 0.556,
+   "share_down_8pct": 0.444
+  },
+  "Double bottom \u00b7 fails two or more": {
+   "breakouts": 1468,
+   "median_now_vs_pivot": 0.0113,
+   "share_above_pivot": 0.52,
+   "share_up_20pct": 0.482,
+   "share_down_8pct": 0.627
+  },
+  "Flat base \u00b7 fails one core rule": {
+   "breakouts": 115,
+   "median_now_vs_pivot": 0.0506,
+   "share_above_pivot": 0.6,
+   "share_up_20pct": 0.513,
+   "share_down_8pct": 0.6
+  },
+  "Flat base \u00b7 fails two or more": {
+   "breakouts": 788,
+   "median_now_vs_pivot": 0.0087,
+   "share_above_pivot": 0.516,
+   "share_up_20pct": 0.519,
+   "share_down_8pct": 0.629
+  },
+  "Flat base \u00b7 qualifies": {
    "breakouts": 33,
-   "median_now_vs_pivot": -0.0271,
-   "share_above_pivot": 0.424,
-   "share_up_20pct": 0.455,
-   "share_down_8pct": 0.636
+   "median_now_vs_pivot": 0.0317,
+   "share_above_pivot": 0.697,
+   "share_up_20pct": 0.515,
+   "share_down_8pct": 0.485
+  },
+  "High tight flag \u00b7 fails one core rule": {
+   "breakouts": 22,
+   "median_now_vs_pivot": 0.0491,
+   "share_above_pivot": 0.591,
+   "share_up_20pct": 0.636,
+   "share_down_8pct": 0.591
+  },
+  "High tight flag \u00b7 fails two or more": {
+   "breakouts": 34,
+   "median_now_vs_pivot": -0.0135,
+   "share_above_pivot": 0.471,
+   "share_up_20pct": 0.471,
+   "share_down_8pct": 0.647
   },
   "High tight flag \u00b7 qualifies": {
    "breakouts": 3,
-   "median_now_vs_pivot": 0.0652,
+   "median_now_vs_pivot": 0.0673,
    "share_above_pivot": 0.667,
    "share_up_20pct": 1.0,
    "share_down_8pct": 0.667
   },
   "Saucer with handle \u00b7 fails one core rule": {
    "breakouts": 1,
-   "median_now_vs_pivot": 0.0047,
+   "median_now_vs_pivot": 0.0032,
    "share_above_pivot": 1.0,
    "share_up_20pct": 0.0,
    "share_down_8pct": 1.0
   },
   "Saucer with handle \u00b7 fails two or more": {
    "breakouts": 102,
-   "median_now_vs_pivot": -0.0282,
-   "share_above_pivot": 0.461,
+   "median_now_vs_pivot": -0.0295,
+   "share_above_pivot": 0.451,
    "share_up_20pct": 0.461,
    "share_down_8pct": 0.598
   }

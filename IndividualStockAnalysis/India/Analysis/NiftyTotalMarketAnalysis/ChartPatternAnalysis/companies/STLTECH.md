@@ -1,18 +1,22 @@
 # STLTECH — Sterlite Technologies Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-08-27 over the pivot ₹683.50 on volume -7.0% vs normal; last close ₹605.30, -11.4% from the pivot.** Does not qualify — fails second length, market new lows, breakout volume.
+**Base on top of base: Breakout on 2026-08-27 over the pivot ₹683.50 on volume -7.0% vs normal; last close ₹588.90, -13.8% from the pivot — since fallen below the base's last low.** Does not qualify — fails second length, market new lows, breakout volume, consolidation.
+
+**§11:** -13.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/STLTECH.png)
 
-**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +474.9%, Nifty 500 +1.3%, Nifty Midcap 150 +2.0%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Midcap 150. Over the last year: the stock +467.0%, Nifty 500 +2.0%, Nifty Midcap 150 +2.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2000-12-08 (26.0 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹605.30 | ₹1,051.10 | ₹84.60 | 42.4% | ₹743.13 | ₹684.53 | 2,540,382 |
+| ₹588.90 | ₹1,051.10 | ₹84.60 | 44.0% | ₹741.49 | ₹683.98 | 2,564,502 |
 
 ## The pattern: Base on top of base
 
@@ -23,7 +27,7 @@
 | 2nd base low | 2026-08-21 | ₹601.00 |
 | Pivot | 2026-08-13 | ₹683.50 |
 | Breakout | 2026-08-27 | ₹695.85 |
-| Last close | 2026-12-07 | ₹605.30 |
+| Last close | 2026-12-08 | ₹588.90 |
 
 ## The rules, one by one
 
@@ -44,13 +48,22 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Market | When the bearish phase is over, this stock is the first to emerge to new highs. | on 2026-08-27 the stock closed at a 52-week high; the Nifty 500 stood 2.6% under its own | ❌ **fail** |
 | Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | -7.0% against the 50-day average on 2026-08-27 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹695.85, +1.8% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 5.3% down from the top, 0.5 months from the start (2026-08-05) to the low (2026-08-21) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 3.2 weeks, 2026-08-05 to 2026-08-26 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-08-07), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 98 then 103 (first third = 100); +4.4% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.5% under its 52-week high (2026-06-19), back from a 21.1% fall — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-08-26: the stock +322.9%, the Nifty 500 +1.1% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +26.1% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-06-05 | Breakout on 2026-08-04 over the pivot ₹592.35 on volume +91.0% vs normal; last close ₹605.30, +2.2% from the pivot | no | vs market, base length, second bottom |
-| High tight flag | 2026-03-12 | Breakout on 2026-04-09 over the pivot ₹205.73 on volume +38.4% vs normal; last close ₹605.30, +194.2% from the pivot (the same base also meets the flat base rules) | no | breakout volume |
-| Double bottom | 2026-03-12 | Breakout on 2026-04-08 over the pivot ₹197.80 on volume -39.6% vs normal; last close ₹605.30, +206.0% from the pivot | no | vs market, base length, breakout volume |
+| Double bottom | 2026-06-05 | Breakout on 2026-08-04 over the pivot ₹592.35 on volume +91.0% vs normal; last close ₹588.90, -0.6% from the pivot | no | vs market, base length, second bottom, rs recovery |
+| High tight flag | 2026-03-12 | Breakout on 2026-04-09 over the pivot ₹205.73 on volume +38.4% vs normal; last close ₹588.90, +186.2% from the pivot (the same base also meets the flat base rules) | no | breakout volume |
+| Double bottom | 2026-03-12 | Breakout on 2026-04-08 over the pivot ₹197.80 on volume -39.6% vs normal; last close ₹588.90, +197.7% from the pivot | no | vs market, base length, breakout volume, consolidation |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

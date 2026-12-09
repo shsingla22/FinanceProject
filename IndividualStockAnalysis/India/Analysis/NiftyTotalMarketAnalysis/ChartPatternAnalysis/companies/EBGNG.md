@@ -1,18 +1,22 @@
 # EBGNG — GNG ELECTRONICS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-06-19 over the pivot ₹464.75 on volume +206.9% vs normal; last close ₹514.25, +10.7% from the pivot.** Does not qualify — fails vs market, base length, second bottom.
+**Double bottom: Breakout on 2026-06-19 over the pivot ₹464.75 on volume +206.9% vs normal; last close ₹515.55, +10.9% from the pivot.** Does not qualify — fails vs market, base length, second bottom, consolidation.
+
+**§11:** +10.9% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/EBGNG.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 670). Its size segment is the Nifty Microcap 250. Over the last year: the stock +58.3%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 670). Its size segment is the Nifty Microcap 250. Over the last year: the stock +59.9%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2025-07-30 (1.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹514.25 | ₹775.85 | ₹239.00 | 33.7% | ₹594.56 | ₹578.77 | 979,302 |
+| ₹515.55 | ₹775.85 | ₹239.00 | 33.6% | ₹594.69 | ₹578.82 | 966,179 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom -5.1% | 2026-06-10 | ₹390.00 |
 | Pivot | 2026-05-22 | ₹464.75 |
 | Breakout | 2026-06-19 | ₹501.95 |
-| Last close | 2026-12-07 | ₹514.25 |
+| Last close | 2026-12-08 | ₹515.55 |
 
 ## The rules, one by one
 
@@ -45,12 +49,21 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹464.75 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +206.9% against the 50-day average on 2026-06-19 — a major breakout | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹501.95, +8.0% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 19.6% down from the top, 1.1 months from the start (2026-05-06) to the second bottom (2026-06-10) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 6.2 weeks, 2026-05-06 to 2026-06-18 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-05-15, 2026-06-05), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 101 then 103 (first third = 100); +7.9% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.8% under its 52-week high (2026-05-22) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-06-18: the stock +64.1%, the Nifty 500 -1.5% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +7.9% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Flat base | 2026-05-06 | Breakout on 2026-06-19 over the pivot ₹484.80 on volume +206.9% vs normal; last close ₹514.25, +6.1% from the pivot | no | flat depth |
-| Ascending base | 2025-12-26 | Breakout on 2026-03-24 over the pivot ₹389.00 on volume +15.7% vs normal; last close ₹514.25, +32.2% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks, breakout volume |
+| Flat base | 2026-05-06 | Breakout on 2026-06-19 over the pivot ₹484.80 on volume +206.9% vs normal; last close ₹515.55, +6.3% from the pivot | no | flat depth |
+| Ascending base | 2025-12-26 | Breakout on 2026-03-24 over the pivot ₹389.00 on volume +15.7% vs normal; last close ₹515.55, +32.5% from the pivot | no | clear uptrend, prior uptrend, three pullbacks, market pullbacks, breakout volume |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

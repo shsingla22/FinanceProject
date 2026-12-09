@@ -1,18 +1,22 @@
 # KSHINTL — KSH INTERNATIONAL LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-12-04 over the pivot ₹1,097.00 on volume +3845.9% vs normal; last close ₹1,126.10, +2.7% from the pivot (another base of the same kind, from 2026-11-05, broke out the same day).** Does not qualify — fails vs market, rounded, upper half, above 10wk.
+**Cup with handle: Breakout on 2026-12-04 over the pivot ₹1,097.00 on volume +3845.9% vs normal; last close ₹1,109.20, +1.1% from the pivot (another base of the same kind, from 2026-11-05, broke out the same day).** Does not qualify — fails vs market, rounded, upper half, above 10wk.
+
+**§11:** +1.1% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/KSHINTL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 703). Its size segment is the Nifty Microcap 250. Over the last year: the stock +217.2%, Nifty 500 +1.4%, Nifty Microcap 250 +10.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 703). Its size segment is the Nifty Microcap 250. Over the last year: the stock +212.5%, Nifty 500 +1.6%, Nifty Microcap 250 +11.5%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2025-12-23 (1.0 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,126.10 | ₹1,198.00 | ₹330.00 | 6.0% | ₹1,005.52 | ₹949.72 | 498,248 |
+| ₹1,109.20 | ₹1,198.00 | ₹330.00 | 7.4% | ₹1,003.83 | ₹949.15 | 505,619 |
 
 ## The pattern: Cup with handle
 
@@ -22,7 +26,7 @@
 | cup low −29% ₹850.00 | 2026-10-23 | ₹850.00 |
 | Pivot | 2026-11-05 | ₹1,097.00 |
 | Breakout | 2026-12-04 | ₹1,107.90 |
-| Last close | 2026-12-07 | ₹1,126.10 |
+| Last close | 2026-12-08 | ₹1,109.20 |
 
 ## The rules, one by one
 
@@ -45,24 +49,33 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 41.6% of the 50-day average before the handle | ✅ pass |
 | Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹970.00 against the base's midpoint ₹1,024.00 | ❌ **fail** |
 | Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹970.00 against the 10-week average ₹1,003.81 that day | ❌ **fail** |
-| Handle · core | Upward wedging of the handle is error prone. | lows rising, highs falling or flat | ✅ pass |
+| Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows rising, highs falling or flat | ✅ pass |
 | Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 11.6% from the pivot ₹1,097.00 | ✅ pass |
 | Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹1,097.00 is 8.4% below the left peak ₹1,198.00 | ✅ pass |
 | Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | +3845.9% against the 50-day average on 2026-12-04 — a major breakout | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹1,107.90, +1.0% over the pivot, in the lower half of the day's range | ❌ **fail** |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 29.0% down from the top, 1.4 months from the start (2026-09-09) to the low (2026-10-23) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 11.6 weeks, 2026-09-09 to 2026-12-03 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-16), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 90 then 90 (first third = 100); -17.2% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 19.0% over 6 weeks (2026-09-11 → 2026-10-23) and has improved for 6 weeks since; still 17.2% under its high | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-03: the stock +20.1%, the Nifty 500 +7.1% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +2.3% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Double bottom | 2026-11-05 | Breakout on 2026-12-04 over the pivot ₹1,091.80 on volume +3845.9% vs normal; last close ₹1,126.10, +3.1% from the pivot | no | depth, vs market, base length |
-| Flat base | 2026-11-05 | Breakout on 2026-12-04 over the pivot ₹1,097.00 on volume +3845.9% vs normal; last close ₹1,126.10, +2.7% from the pivot | no | flat length |
-| Base on top of base | 2026-08-11 | Breakout on 2026-09-04 over the pivot ₹1,059.90 on volume +56.0% vs normal; last close ₹1,126.10, +6.2% from the pivot (the same base also meets the flat base rules) | no | second length, market new lows |
-| Cup with handle | 2026-06-16 | Breakout on 2026-08-11 over the pivot ₹930.00 on volume +803.5% vs normal; last close ₹1,126.10, +21.1% from the pivot | no | vs market, rounded, base length, upper half, above 10wk, handle drop |
-| Base on top of base | 2026-05-27 | Breakout on 2026-08-11 over the pivot ₹930.00 on volume +803.5% vs normal; last close ₹1,126.10, +21.1% from the pivot (the same base also meets the flat base rules) | no | short advance, market new lows |
-| High tight flag | 2026-04-29 | Breakout on 2026-05-22 over the pivot ₹701.95 on volume +58.1% vs normal; last close ₹1,126.10, +60.4% from the pivot (the same base also meets the flat base rules) | no | flag volume |
-| Cup with handle | 2026-04-29 | Breakout on 2026-05-21 over the pivot ₹679.00 on volume +38.9% vs normal; last close ₹1,126.10, +65.8% from the pivot | no | vs market, rounded, base length, upper half, breakout volume |
-| Flat base | 2026-01-06 | Breakout on 2026-03-11 over the pivot ₹403.70 on volume +112.6% vs normal; last close ₹1,126.10, +178.9% from the pivot | no | flat depth |
-| Cup with handle | 2026-01-06 | Breakout on 2026-03-10 over the pivot ₹385.60 on volume +229.5% vs normal; last close ₹1,126.10, +192.0% from the pivot | no | vs market, base length, shakeout, upper half, above 10wk, no wedge |
+| Double bottom | 2026-11-05 | Breakout on 2026-12-04 over the pivot ₹1,091.80 on volume +3845.9% vs normal; last close ₹1,109.20, +1.6% from the pivot | no | depth, vs market, base length |
+| Flat base | 2026-11-05 | Breakout on 2026-12-04 over the pivot ₹1,097.00 on volume +3845.9% vs normal; last close ₹1,109.20, +1.1% from the pivot | no | flat length |
+| Base on top of base | 2026-08-11 | Breakout on 2026-09-04 over the pivot ₹1,059.90 on volume +56.0% vs normal; last close ₹1,109.20, +4.7% from the pivot (the same base also meets the flat base rules) | no | second length, market new lows, consolidation |
+| Cup with handle | 2026-06-16 | Breakout on 2026-08-11 over the pivot ₹930.00 on volume +803.5% vs normal; last close ₹1,109.20, +19.3% from the pivot | no | vs market, rounded, base length, upper half, above 10wk, handle drop |
+| Base on top of base | 2026-05-27 | Breakout on 2026-08-11 over the pivot ₹930.00 on volume +803.5% vs normal; last close ₹1,109.20, +19.3% from the pivot (the same base also meets the flat base rules) | no | short advance, market new lows |
+| High tight flag | 2026-04-29 | Breakout on 2026-05-22 over the pivot ₹701.95 on volume +58.1% vs normal; last close ₹1,109.20, +58.0% from the pivot (the same base also meets the flat base rules) | no | flag volume |
+| Cup with handle | 2026-04-29 | Breakout on 2026-05-21 over the pivot ₹679.00 on volume +38.9% vs normal; last close ₹1,109.20, +63.4% from the pivot | no | vs market, rounded, base length, upper half, breakout volume, consolidation |
+| Flat base | 2026-01-06 | Breakout on 2026-03-11 over the pivot ₹403.70 on volume +112.6% vs normal; last close ₹1,109.20, +174.8% from the pivot | no | flat depth |
+| Cup with handle | 2026-01-06 | Breakout on 2026-03-10 over the pivot ₹385.60 on volume +229.5% vs normal; last close ₹1,109.20, +187.7% from the pivot | no | vs market, base length, shakeout, upper half, above 10wk, no wedge |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

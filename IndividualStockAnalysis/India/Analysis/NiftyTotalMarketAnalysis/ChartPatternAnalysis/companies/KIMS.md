@@ -1,29 +1,30 @@
 # KIMS — Krishna Institute of Medical Sciences Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-05-11 over the pivot ₹757.50 on volume +670.4% vs normal; last close ₹762.90, +0.7% from the pivot (the same base also meets the flat base rules).** Qualifies — every core rule passes.
+**Base on top of base: Second base forming for 12 sessions; pivot ₹807.85 is 4.9% above the last close ₹770.00.** Does not qualify — fails second length, market new lows, consolidation, rs in base, rs recovery, rs outperform.
 
 ![weekly chart with the general market](../charts/KIMS.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +10.6%, Nifty 500 +1.3%, Nifty Smallcap 250 +8.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +9.9%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2021-06-28 (5.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹762.90 | ₹858.00 | ₹575.80 | 11.1% | ₹733.62 | ₹771.23 | 580,272 |
+| ₹770.00 | ₹858.00 | ₹575.80 | 10.3% | ₹734.33 | ₹771.46 | 577,809 |
 
 ## The pattern: Base on top of base
 
 | Point | Date | Price |
 |---|---|---:|
-| 1st breakout | 2026-02-11 | ₹683.75 |
-| top +14% | 2026-02-26 | ₹757.50 |
-| 2nd base low | 2026-03-30 | ₹610.80 |
-| Pivot | 2026-02-26 | ₹757.50 |
-| Breakout | 2026-05-11 | ₹777.85 |
-| Last close | 2026-12-07 | ₹762.90 |
+| 1st breakout | 2026-11-16 | ₹763.35 |
+| top +7% | 2026-11-20 | ₹801.50 |
+| 2nd base low | 2026-12-07 | ₹758.45 |
+| Pivot | 2026-11-25 | ₹807.85 |
+| Last close | 2026-12-08 | ₹770.00 |
 
 ## The rules, one by one
 
@@ -31,30 +32,37 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| General · core | There should be a clear and definite price uptrend before the base begins. | into the first base (2025-10-29): the left peak is 7.0% under the year's high ₹798.40 (2025-07-24); the 30-week average rising into the peak | ✅ pass |
-| General · core | Look for at least a 30% increase in the prior uptrend. | into the first base (2025-10-29): up 56.7% from ₹474.05 (2025-03-03) to ₹742.80 (2025-10-29) | ✅ pass |
-| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 6 (range ≤ 4.2%; the stock's usual weekly range 7.0%); ranges 4.2%, 10.4%, 5.9%, 7.3%, 4.4%, 8.1% | ❌ **fail** |
-| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-04-02) traded 54.6% of the base's average weekly volume | ✅ pass |
-| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-02-13); 1 such down week(s) (2026-04-24) | ❌ **fail** |
-| First base | A powerful stock breaks out of its base … | a double bottom broke out on 2026-02-11 over ₹667.15 | ✅ pass |
-| First base · core | … and advances, but cannot make the normal 20–30%. | it rose +13.5% over that pivot, to ₹757.50 on 2026-02-26 | ✅ pass |
-| Second base · core | It builds a second consolidation just on top of its previous base. | the second base's low ₹610.80 is 8.4% under the first base's pivot ₹667.15 | ✅ pass |
-| Second base · core | A back-and-forth price consolidation (SKILL: four weeks or more). | 46 sessions (9.2 weeks) | ✅ pass |
-| Market · core | The general market averages keep making new lows. | the Nifty 500 made 8 new three-month low(s) during the second base (the last on 2026-03-30) | ✅ pass |
-| Market | When the bearish phase is over, this stock is the first to emerge to new highs. | on 2026-05-11 the stock did not close at a 52-week high; the Nifty 500 stood 5.4% under its own | ❌ **fail** |
-| Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | +670.4% against the 50-day average on 2026-05-11 — a major breakout | ✅ pass |
-| Pivot and breakout | The stock charges upward from the base. | closed ₹777.85, +2.7% over the pivot, in the upper half of the day's range | ✅ pass |
+| General · core | There should be a clear and definite price uptrend before the base begins. | into the first base (2026-08-14): the left peak is 3.5% under the year's high ₹858.00 (2026-07-06); the 30-week average rising into the peak | ✅ pass |
+| General · core | Look for at least a 30% increase in the prior uptrend. | into the first base (2026-08-14): up 43.8% from ₹575.80 (2026-01-27) to ₹827.95 (2026-08-14) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 4 (range ≤ 3.7%; the stock's usual weekly range 6.2%); ranges 9.9%, 4.5%, 5.7%, 2.1% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-12-08) traded 12.6% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 1 such down week(s) (2026-12-04) | ❌ **fail** |
+| First base | A powerful stock breaks out of its base … | a cup with handle broke out on 2026-11-16 over ₹746.80 | ✅ pass |
+| First base · core | … and advances, but cannot make the normal 20–30%. | it rose +7.3% over that pivot, to ₹801.50 on 2026-11-20 | ✅ pass |
+| Second base · core | It builds a second consolidation just on top of its previous base. | the second base's low ₹758.45 is 1.6% above the first base's pivot ₹746.80 | ✅ pass |
+| Second base · core | A back-and-forth price consolidation (SKILL: four weeks or more). | 12 sessions (2.4 weeks) | ❌ **fail** |
+| Market · core | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base | ❌ **fail** |
+| Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | no breakout yet | — n/a |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 5.4% down from the top, 0.6 months from the start (2026-11-20) to the low (2026-12-07) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 2.4 weeks, 2026-11-20 to 2026-12-08 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-11-20, 2026-12-08), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 97 then 96 (first third = 100); -4.0% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 15.8% over 19 weeks (2026-07-03 → 2026-11-13) and has improved for 4 weeks since; still 13.2% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-08: the stock -3.9%, the Nifty 500 +9.5% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -1.1% over the base's last 6 weeks | ❌ **fail** |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-11-20 | Second base forming for 11 sessions; pivot ₹807.85 is 5.9% above the last close ₹762.90 | no | second length, market new lows |
-| Cup with handle | 2026-08-14 | Breakout on 2026-11-16 over the pivot ₹746.80 on volume +101.2% vs normal; last close ₹762.90, +2.2% from the pivot | no | rounded, shakeout, upper half, above 10wk |
-| Base on top of base | 2026-06-08 | Breakout on 2026-07-03 over the pivot ₹846.00 on volume -19.9% vs normal; last close ₹762.90, -9.8% from the pivot | no | clear uptrend, second length, market new lows, breakout volume |
-| Base on top of base | 2026-05-11 | Breakout on 2026-06-08 over the pivot ₹797.00 on volume +219.9% vs normal; last close ₹762.90, -4.3% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, second length, market new lows |
-| Cup with handle | 2026-02-26 | Breakout on 2026-05-06 over the pivot ₹691.90 on volume +137.1% vs normal; last close ₹762.90, +10.3% from the pivot | no | clear uptrend, base length, upper half, above 10wk, no wedge |
-| Double bottom | 2025-10-29 | Breakout on 2026-02-11 over the pivot ₹667.15 on volume +48.5% vs normal; last close ₹762.90, +14.4% from the pivot (another base of the same kind, from 2025-12-04, broke out the same day) | no | vs market, second bottom |
-| Flat base | 2026-01-06 | Breakout on 2026-02-11 over the pivot ₹675.80 on volume +48.5% vs normal; last close ₹762.90, +12.9% from the pivot | no | clear uptrend |
+| Cup with handle | 2026-08-14 | Breakout on 2026-11-16 over the pivot ₹746.80 on volume +101.2% vs normal; last close ₹770.00, +3.1% from the pivot | no | rounded, shakeout, upper half, above 10wk, rs in base, rs recovery, rs outperform |
+| Base on top of base | 2026-06-08 | Breakout on 2026-07-03 over the pivot ₹846.00 on volume -19.9% vs normal; last close ₹770.00, -9.0% from the pivot | no | clear uptrend, second length, market new lows, breakout volume, consolidation |
+| Base on top of base | 2026-05-11 | Breakout on 2026-06-08 over the pivot ₹797.00 on volume +219.9% vs normal; last close ₹770.00, -3.4% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, second length, market new lows, consolidation |
+| Base on top of base | 2026-02-26 | Breakout on 2026-05-11 over the pivot ₹757.50 on volume +670.4% vs normal; last close ₹770.00, +1.7% from the pivot (the same base also meets the flat base rules) | no | rs in base, rs recovery |
+| Cup with handle | 2026-02-26 | Breakout on 2026-05-06 over the pivot ₹691.90 on volume +137.1% vs normal; last close ₹770.00, +11.3% from the pivot | no | clear uptrend, base length, upper half, above 10wk, no wedge, rs in base, rs recovery, rs outperform |
+| Double bottom | 2025-12-04 | Breakout on 2026-02-11 over the pivot ₹667.15 on volume +48.5% vs normal; last close ₹770.00, +15.4% from the pivot (another base of the same kind, from 2025-10-29, broke out the same day) | no | clear uptrend, vs market, base length, rs recovery, rs outperform |
+| Flat base | 2026-01-06 | Breakout on 2026-02-11 over the pivot ₹675.80 on volume +48.5% vs normal; last close ₹770.00, +13.9% from the pivot | no | clear uptrend, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

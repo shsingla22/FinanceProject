@@ -519,3 +519,14 @@ def test_newer_stocks_by_listing_date(monkeypatch):
     assert OV.listing("NEW", "2026-12-08") == {"listed": "2018-06-01", "years": 8.5, "new_issue": True, "young": True}
     assert OV.listing("MID", "2026-12-08")["new_issue"] is True and OV.listing("MID", "2026-12-08")["young"] is False
     assert OV.listing("OLD", "2026-12-08")["new_issue"] is False and OV.listing("NONE", "2026-12-08") is None
+
+
+def test_newcomers_bouncing_back_from_a_bear_market_low():
+    b = path([(200, 100.0), (30, 70.0), (60, 105.0)])             # a 30% fall in a market correction, then back up 50%
+    mkt = mk_market(b.dates, [(180, 230, 0.20)])
+    got = OV.bounce(b, mkt)
+    assert got is not None and got["low_date"] in b.dates[225:232] and got["up"] > 0.40
+    # a stock listed at the market's low: its listing-day low is not "a retreat to new lows"
+    k = 228
+    fresh = D.Bars("NEW", b.dates[k:], b.o[k:], b.h[k:], b.l[k:], b.c[k:], b.v[k:])
+    assert OV.bounce(fresh, mkt) is None

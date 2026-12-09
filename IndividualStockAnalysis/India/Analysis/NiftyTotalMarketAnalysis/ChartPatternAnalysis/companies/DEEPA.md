@@ -1,18 +1,20 @@
 # DEEPA — DEEPA JEWELLERS LIMITED
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
 **No chart pattern formed or broke out in the last year.**
 
 ![weekly chart with the general market](../charts/DEEPA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,169). It ranks 1,169 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -4.7%, Nifty 500 +4.9%, Nifty Microcap 250 -5.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,169). It ranks 1,169 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -5.8%, Nifty 500 +5.1%, Nifty Microcap 250 -5.5%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2026-09-08 (0.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹185.30 | ₹277.00 | ₹164.79 | 33.1% | ₹210.64 | — | 3,785,956 |
+| ₹183.04 | ₹277.00 | ₹164.79 | 33.9% | ₹210.42 | — | 3,749,354 |
 
 ## The general rules today
 

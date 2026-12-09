@@ -26,7 +26,7 @@ Shared rules:
 - **General rules, every pattern** (`rules.py`). Core: a clear and definite uptrend into the base, and a 30%+ prior rise. Strengtheners: tight weeks, volume drying up at the low, and accumulation on weekly volume.
 - **Breakout, every pattern.** A close over the pivot on volume at least 40% above the 50-day average (the document's cup number).
 - **Sections 9–11, every pattern** (`overlay.py`, added to each pattern's own checks — the seven patterns themselves are unchanged). Core: not wide and loose (40%+ deep *and* 6+ months to the last low) · 7+ weeks of consolidation (a flat base 5+, a square box 4–7 weeks ≤ 15% deep; high tight flags excepted) · no heavy selling volume in the base · fewer than three bottoms · the RS line (stock ÷ Nifty 500) not falling throughout the base · an RS decline offset by as long an RS improvement · the stock beating the Nifty 500 over the six months into the base's end. Strengtheners: the RS line improving over the base's last 6 weeks · not a head and shoulders. After a breakout, §11's sell signal: 20%+ above the pivot with the RS line at a 52-week high.
-- **Section 12, newer stocks** (`overlay.py`). NSE's listing date (`PriceVolume/NiftyTotalMarket/_listings.csv`) marks each company listed in the last 15 years (5–10 years: young), and newcomers bouncing back: a 52-week low made in a Nifty 500 correction, the close now 25%+ above it and over a rising 10-week average. The report lists them; it is not a rule a pattern must pass.
+- **Section 12, newer stocks** (`overlay.py`). NSE's listing date (`PriceVolume/NiftyTotalMarket/_listings.csv`) marks each company listed in the last 15 years (5–10 years: young), and newcomers bouncing back: a 52-week low made in a Nifty 500 correction after a 15%+ fall (not a listing-day low), the close now 25%+ above it and over a rising 10-week average. The report lists them; it is not a rule a pattern must pass.
 - **Qualifying.** A pattern qualifies when every core rule passes — its own, the general rules and sections 9–11. The report also shows which patterns pass their own rules but are set aside by sections 9–11. Section 9's earnings rule (a drastic increase in earnings) is not measured: the store holds prices and volume only.
 
 ## The general market — `scripts/market.py`
@@ -69,7 +69,7 @@ python3 scan.py --only VARROC,PGIL       # some companies (joins the same day's 
 python3 scan.py --as-of 2026-06-30       # as things stood that day (nothing later is read)
 python3 evaluate.py                      # the evaluation
 python3 backtest.py --start 2022-04-01 --end 2025-03-31   # replay the skill day by day over a past period (store Backtest2022to2025)
-python3 -m pytest -q test_skill.py       # 42 offline tests
+python3 -m pytest -q test_skill.py       # 43 offline tests
 ```
 
 Needs `numpy` and `matplotlib`.

@@ -1,18 +1,22 @@
 # IDEAFORGE — IDEAFORGE TECHNO LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**High tight flag: Breakout on 2026-06-04 over the pivot ₹888.00 on volume -75.0% vs normal; last close ₹899.60, +1.3% from the pivot.** Does not qualify — fails breakout volume.
+**High tight flag: Breakout on 2026-06-04 over the pivot ₹888.00 on volume -75.0% vs normal; last close ₹877.20, -1.2% from the pivot.** Does not qualify — fails breakout volume.
+
+**§11:** -1.2% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/IDEAFORGE.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 951). It ranks 951 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +94.9%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 951). It ranks 951 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +90.6%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2023-07-07 (3.4 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"). It made its 52-week low ₹366.00 on 2026-03-30, with the Nifty 500 in a correction, and is +139.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹899.60 | ₹992.25 | ₹366.00 | 9.3% | ₹734.13 | ₹796.75 | 419,030 |
+| ₹877.20 | ₹992.25 | ₹366.00 | 11.6% | ₹731.89 | ₹796.00 | 422,336 |
 
 ## The pattern: High tight flag
 
@@ -23,7 +27,7 @@
 | flag low −18% | 2026-05-21 | ₹727.00 |
 | Pivot | 2026-05-15 | ₹888.00 |
 | Breakout | 2026-06-04 | ₹900.00 |
-| Last close | 2026-12-07 | ₹899.60 |
+| Last close | 2026-12-08 | ₹877.20 |
 
 ## The rules, one by one
 
@@ -45,12 +49,20 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Market | It occurs in few stocks during a bull market. | the Nifty 500 was in correction when the pole topped (2026-05-15) | ❌ **fail** |
 | Pivot and breakout · core | Volume suddenly rises at the buy point (at least 40–50% above normal, the cup's measure). | -75.0% against the 50-day average on 2026-06-04 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹900.00, +1.4% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 18.1% down from the top, 0.2 months from the start (2026-05-15) to the low (2026-05-21) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-05-15), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 106 then 108 (first third = 100); +5.1% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 0.0% under its 52-week high (2026-06-03) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-06-03: the stock +83.0%, the Nifty 500 -6.3% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +67.2% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Ascending base | 2026-05-11 | Breakout on 2026-06-04 over the pivot ₹882.00 on volume -75.0% vs normal; last close ₹899.60, +2.0% from the pivot | no | market pullbacks, breakout volume |
-| Double bottom | 2025-12-22 | Breakout on 2026-04-22 over the pivot ₹494.75 on volume +1284.2% vs normal; last close ₹899.60, +81.8% from the pivot (another base of the same kind, from 2025-11-17, broke out the same day) | no | clear uptrend |
+| Ascending base | 2026-05-11 | Breakout on 2026-06-04 over the pivot ₹882.00 on volume -75.0% vs normal; last close ₹877.20, -0.5% from the pivot | no | market pullbacks, breakout volume, consolidation |
+| Double bottom | 2025-12-22 | Breakout on 2026-04-22 over the pivot ₹494.75 on volume +1284.2% vs normal; last close ₹877.20, +77.3% from the pivot (another base of the same kind, from 2025-11-17, broke out the same day) | no | clear uptrend, rs recovery |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

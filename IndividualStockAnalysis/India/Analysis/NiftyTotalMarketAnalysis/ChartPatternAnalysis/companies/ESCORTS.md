@@ -1,18 +1,22 @@
 # ESCORTS — Escorts Kubota Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-07-31 over the pivot ₹3,039.90 on volume +127.3% vs normal; last close ₹2,554.30, -16.0% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend.
+**Flat base: Breakout on 2026-07-31 over the pivot ₹3,039.90 on volume +127.3% vs normal; last close ₹2,567.30, -15.5% from the pivot — since fallen below the base's last low.** Does not qualify — fails clear uptrend, prior uptrend, rs recovery, rs outperform.
+
+**§11:** -15.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ESCORTS.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -33.6%, Nifty 500 +1.3%, Nifty Smallcap 250 +8.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -31.7%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 1995-03-01 (31.8 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹2,554.30 | ₹3,987.80 | ₹2,361.00 | 35.9% | ₹2,575.75 | ₹2,806.09 | 140,157 |
+| ₹2,567.30 | ₹3,987.80 | ₹2,361.00 | 35.6% | ₹2,577.05 | ₹2,806.53 | 135,366 |
 
 ## The pattern: Flat base
 
@@ -22,7 +26,7 @@
 | base high ₹3,039.90 | 2026-07-29 | ₹3,039.90 |
 | Pivot | 2026-07-29 | ₹3,039.90 |
 | Breakout | 2026-07-31 | ₹3,086.00 |
-| Last close | 2026-12-07 | ₹2,554.30 |
+| Last close | 2026-12-08 | ₹2,567.30 |
 
 ## The rules, one by one
 
@@ -42,11 +46,20 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | -22.7% from the cup with handle pivot ₹3,907.10 (breakout 2026-01-05) to the base's start | ❌ **fail** |
 | Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | +127.3% against the 50-day average on 2026-07-31 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹3,086.00, +1.5% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 4.7% down from the top, 0.1 months from the start (2026-06-25) to the low (2026-06-29) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 5.0 weeks, 2026-06-25 to 2026-07-30 — a flat base of 5+ weeks | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-06-25, 2026-07-17), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 99 then 100 (first third = 100); +1.1% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 25.1% over 23 weeks (2026-01-09 → 2026-06-19) and has improved for 6 weeks since; still 20.7% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-07-30: the stock -13.9%, the Nifty 500 +2.9% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +5.9% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2025-09-04 | Breakout on 2026-01-05 over the pivot ₹3,907.10 on volume +78.7% vs normal; last close ₹2,554.30, -34.6% from the pivot — since fallen below the base's last low | no | vs market, upper half, above 10wk, no wedge |
+| Cup with handle | 2025-09-04 | Breakout on 2026-01-05 over the pivot ₹3,907.10 on volume +78.7% vs normal; last close ₹2,567.30, -34.3% from the pivot — since fallen below the base's last low | no | vs market, upper half, above 10wk, no wedge |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

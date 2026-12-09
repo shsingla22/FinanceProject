@@ -459,7 +459,7 @@ def render(record: dict) -> str:
              f"{p['pattern']} | {'breakout ' + p['breakout_date'] if p['stage'] == 'breakout' else 'forming'} | ₹{p['pivot']:,.2f} | "
              f"{R.pct(p['outcome']['now_vs_pivot'] if p['stage'] == 'breakout' else -p.get('to_pivot', 0) / (1 + p.get('to_pivot', 0)), True)} |"
              for c, p in sorted(nq, key=lambda x: x[0]['listing']['listed'], reverse=True)]) if nq else ["None."]
-    A += ["", "**Newcomers bouncing back** — a newer stock whose 52-week low came while the Nifty 500 was in a correction, now 25%+ above "
+    A += ["", "**Newcomers bouncing back** — a newer stock whose 52-week low came after a 15%+ fall while the Nifty 500 was in a correction (a listing-day low does not count), now 25%+ above "
           "that low and above a rising 10-week average:", ""]
     A += (["| Company | Group | Listed | Years | 52-week low | On | Up from it | Pattern now |", "|---|---|---|---:|---:|---|---:|---|"]
           + [f"| {link(c['symbol'])} — {c['company']} | {_gs(c)} | {c['listing']['listed']} | {c['listing']['years']:.1f} | ₹{c['bounce']['low']:,.2f} | "

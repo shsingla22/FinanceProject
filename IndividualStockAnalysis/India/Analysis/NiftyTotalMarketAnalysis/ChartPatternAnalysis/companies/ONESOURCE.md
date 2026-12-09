@@ -1,18 +1,22 @@
 # ONESOURCE — Onesource Specialty Pharma Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-07-29 over the pivot ₹1,740.00 on volume -27.4% vs normal; last close ₹1,436.70, -17.4% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, breakout volume.
+**Double bottom: Breakout on 2026-07-29 over the pivot ₹1,740.00 on volume -27.4% vs normal; last close ₹1,448.50, -16.8% from the pivot.** Does not qualify — fails clear uptrend, vs market, base length, breakout volume, rs recovery.
+
+**§11:** -16.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/ONESOURCE.png)
 
-**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -10.9%, Nifty 500 +1.3%, Nifty Smallcap 250 +8.1%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock -11.0%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2025-01-24 (1.9 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,436.70 | ₹1,917.80 | ₹1,057.00 | 25.1% | ₹1,504.08 | ₹1,584.24 | 551,082 |
+| ₹1,448.50 | ₹1,917.80 | ₹1,057.00 | 24.5% | ₹1,505.26 | ₹1,584.64 | 551,449 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom -1.7% | 2026-07-10 | ₹1,506.10 |
 | Pivot | 2026-07-03 | ₹1,740.00 |
 | Breakout | 2026-07-29 | ₹1,749.70 |
-| Last close | 2026-12-07 | ₹1,436.70 |
+| Last close | 2026-12-08 | ₹1,448.50 |
 
 ## The rules, one by one
 
@@ -45,5 +49,14 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹1,740.00 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | -27.4% against the 50-day average on 2026-07-29 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹1,749.70, +0.6% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 21.5% down from the top, 1.7 months from the start (2026-05-18) to the second bottom (2026-07-10) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 10.0 weeks, 2026-05-18 to 2026-07-28 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 1 down week(s) on 2x+ the 10-week average volume (2026-07-10); 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-06-12), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 89 then 93 (first third = 100); -7.5% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 43.3% over 26 weeks (2025-08-08 → 2026-02-06) and has improved for 25 weeks since; still 11.1% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-07-28: the stock +5.3%, the Nifty 500 +1.2% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +7.8% over the base's last 6 weeks | ✅ pass |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

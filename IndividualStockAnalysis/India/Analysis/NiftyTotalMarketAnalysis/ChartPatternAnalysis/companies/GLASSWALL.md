@@ -1,18 +1,20 @@
 # GLASSWALL — GLASS WALL SYSTEM (I) LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
 **No chart pattern formed or broke out in the last year.**
 
 ![weekly chart with the general market](../charts/GLASSWALL.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,107). It ranks 1,107 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +19.4%, Nifty 500 +7.6%, Nifty Microcap 250 -2.4%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,107). It ranks 1,107 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock +18.2%, Nifty 500 +7.8%, Nifty Microcap 250 -1.9%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2026-09-16 (0.2 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹256.60 | ₹317.90 | ₹185.20 | 19.3% | ₹248.37 | — | 3,585,155 |
+| ₹254.00 | ₹317.90 | ₹185.20 | 20.1% | ₹248.11 | — | 3,313,782 |
 
 ## The general rules today
 

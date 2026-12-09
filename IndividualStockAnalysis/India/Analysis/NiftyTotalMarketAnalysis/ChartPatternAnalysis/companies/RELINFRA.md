@@ -1,18 +1,22 @@
 # RELINFRA — RELIANCE INFRASTRUCTU LTD
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Cup with handle: Breakout on 2026-12-04 over the pivot ₹60.13 on volume +197.6% vs normal; last close ₹65.04, +8.2% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, upper half, above 10wk, no wedge, handle drop.
+**Cup with handle: Breakout on 2026-12-04 over the pivot ₹60.13 on volume +197.6% vs normal; last close ₹68.28, +13.6% from the pivot.** Does not qualify — fails clear uptrend, vs market, rounded, base length, upper half, above 10wk, no wedge, handle drop, rs recovery, rs outperform.
+
+**§11:** +13.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/RELINFRA.png)
 
-**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,206). It ranks 1,206 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -76.9%, Nifty 500 +6.3%, Nifty Microcap 250 +6.5%. The Nifty 500 is in uptrend today.
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,206). It ranks 1,206 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -76.9%, Nifty 500 +7.2%, Nifty Microcap 250 +8.2%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 1995-02-08 (31.8 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹65.04 | ₹303.00 | ₹42.56 | 78.5% | ₹55.37 | ₹62.16 | 455,453 |
+| ₹68.28 | ₹303.00 | ₹42.56 | 77.5% | ₹55.69 | ₹62.27 | 478,157 |
 
 ## The pattern: Cup with handle
 
@@ -22,7 +26,7 @@
 | cup low −23% ₹45.64 | 2026-11-02 | ₹45.64 |
 | Pivot | 2026-11-19 | ₹60.13 |
 | Breakout | 2026-12-04 | ₹62.24 |
-| Last close | 2026-12-07 | ₹65.04 |
+| Last close | 2026-12-08 | ₹68.28 |
 
 ## The rules, one by one
 
@@ -45,10 +49,19 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 7.5% of the 50-day average before the handle | ✅ pass |
 | Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹51.22 against the base's midpoint ₹52.47 | ❌ **fail** |
 | Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹51.22 against the 10-week average ₹52.41 that day | ❌ **fail** |
-| Handle · core | Upward wedging of the handle is error prone. | lows rising, highs rising | ❌ **fail** |
+| Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows rising, highs rising | ❌ **fail** |
 | Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 14.8% from the pivot ₹60.13 | ❌ **fail** |
 | Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹60.13 is -1.4% ABOVE the left peak ₹59.29 | ❌ **fail** |
 | Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | +197.6% against the 50-day average on 2026-12-04 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹62.24, +3.5% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 23.0% down from the top, 0.8 months from the start (2026-10-09) to the low (2026-11-02) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 7.6 weeks, 2026-10-09 to 2026-12-03 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 1 down week(s) on 2x+ the 10-week average volume (2026-10-30); 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-10-09, 2026-10-30), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 91 then 94 (first third = 100); -9.1% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 72.7% over 39 weeks (2025-12-19 → 2026-09-25) and has improved for 10 weeks since; still 66.3% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-03: the stock -36.9%, the Nifty 500 +7.0% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +6.8% over the base's last 6 weeks | ✅ pass |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

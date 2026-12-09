@@ -1,18 +1,22 @@
 # METROPOLIS — Metropolis Healthcare Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-12-02 over the pivot ₹607.85 on volume +307.3% vs normal; last close ₹631.20, +3.8% from the pivot.** Qualifies — every core rule passes.
+**Double bottom: Breakout on 2026-12-02 over the pivot ₹607.85 on volume +307.3% vs normal; last close ₹625.45, +2.9% from the pivot.** Qualifies — every core rule passes.
+
+**§11:** +2.9% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/METROPOLIS.png)
 
-**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +29.0%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty Microcap 250. Over the last year: the stock +29.0%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2019-04-15 (7.6 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹412.25 on 2026-04-02, with the Nifty 500 in a correction, and is +51.7% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹631.20 | ₹638.00 | ₹412.25 | 1.1% | ₹566.77 | ₹562.34 | 334,538 |
+| ₹625.45 | ₹638.00 | ₹412.25 | 2.0% | ₹566.19 | ₹562.15 | 339,292 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom -3.8% | 2026-10-09 | ₹516.00 |
 | Pivot | 2026-09-21 | ₹607.85 |
 | Breakout | 2026-12-02 | ₹614.95 |
-| Last close | 2026-12-07 | ₹631.20 |
+| Last close | 2026-12-08 | ₹625.45 |
 
 ## The rules, one by one
 
@@ -45,18 +49,27 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹607.85 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +307.3% against the 50-day average on 2026-12-02 — a major breakout | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹614.95, +1.2% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 15.3% down from the top, 2.3 months from the start (2026-07-30) to the second bottom (2026-10-09) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 17.0 weeks, 2026-07-30 to 2026-12-01 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-08-21, 2026-10-01), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 101 then 99 (first third = 100); +0.7% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 4.4% under its 52-week high (2026-09-18) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-01: the stock +12.1%, the Nifty 500 +8.1% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +2.4% over the base's last 6 weeks | ✅ pass |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Base on top of base | 2026-07-06 | Breakout on 2026-12-03 over the pivot ₹625.00 on volume +72.2% vs normal; last close ₹631.20, +1.0% from the pivot (the same base also meets the base on top of base rules) | no | clear uptrend |
-| Double bottom | 2026-09-21 | Breakout on 2026-11-03 over the pivot ₹565.35 on volume -2.4% vs normal; last close ₹631.20, +11.6% from the pivot | no | vs market, base length, breakout volume |
-| Cup with handle | 2026-07-30 | Breakout on 2026-09-09 over the pivot ₹602.00 on volume +54.9% vs normal; last close ₹631.20, +4.9% from the pivot | no | depth, vs market, rounded, base length, shakeout, upper half |
-| Ascending base | 2026-03-16 | Breakout on 2026-07-16 over the pivot ₹574.90 on volume -71.2% vs normal; last close ₹631.20, +9.8% from the pivot | no | clear uptrend, three pullbacks, breakout volume |
-| Cup with handle | 2026-05-14 | Breakout on 2026-07-06 over the pivot ₹565.00 on volume +94.3% vs normal; last close ₹631.20, +11.7% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, no wedge |
-| Flat base | 2026-02-05 | Breakout on 2026-05-08 over the pivot ₹516.20 on volume +3560.4% vs normal; last close ₹631.20, +22.3% from the pivot | no | flat depth |
-| Double bottom | 2026-02-05 | Breakout on 2026-04-21 over the pivot ₹478.50 on volume -39.4% vs normal; last close ₹631.20, +31.9% from the pivot | no | base length, second bottom, breakout volume |
-| Double bottom | 2026-01-05 | Breakout on 2026-02-09 over the pivot ₹497.23 on volume -27.8% vs normal; last close ₹631.20, +26.9% from the pivot | no | vs market, base length, second bottom, breakout volume |
+| Base on top of base | 2026-07-06 | Breakout on 2026-12-03 over the pivot ₹625.00 on volume +72.2% vs normal; last close ₹625.45, +0.1% from the pivot (the same base also meets the base on top of base rules) | no | clear uptrend |
+| Double bottom | 2026-09-21 | Breakout on 2026-11-03 over the pivot ₹565.35 on volume -2.4% vs normal; last close ₹625.45, +10.6% from the pivot | no | vs market, base length, breakout volume, consolidation |
+| Cup with handle | 2026-07-30 | Breakout on 2026-09-09 over the pivot ₹602.00 on volume +54.9% vs normal; last close ₹625.45, +3.9% from the pivot | no | depth, vs market, rounded, base length, shakeout, upper half |
+| Ascending base | 2026-03-16 | Breakout on 2026-07-16 over the pivot ₹574.90 on volume -71.2% vs normal; last close ₹625.45, +8.8% from the pivot | no | clear uptrend, three pullbacks, breakout volume, heavy selling |
+| Cup with handle | 2026-05-14 | Breakout on 2026-07-06 over the pivot ₹565.00 on volume +94.3% vs normal; last close ₹625.45, +10.7% from the pivot | no | clear uptrend, vs market, rounded, base length, upper half, no wedge |
+| Flat base | 2026-02-05 | Breakout on 2026-05-08 over the pivot ₹516.20 on volume +3560.4% vs normal; last close ₹625.45, +21.2% from the pivot | no | flat depth, rs recovery |
+| Double bottom | 2026-02-05 | Breakout on 2026-04-21 over the pivot ₹478.50 on volume -39.4% vs normal; last close ₹625.45, +30.7% from the pivot | no | base length, second bottom, breakout volume, rs recovery, rs outperform |
+| Double bottom | 2026-01-05 | Breakout on 2026-02-09 over the pivot ₹497.23 on volume -27.8% vs normal; last close ₹625.45, +25.8% from the pivot | no | vs market, base length, second bottom, breakout volume, consolidation, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

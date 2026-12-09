@@ -1,18 +1,22 @@
 # TECHM — Tech Mahindra Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Base on top of base: Breakout on 2026-11-30 over the pivot ₹934.70 on volume -13.7% vs normal; last close ₹963.05, +3.0% from the pivot (the same base also meets the flat base rules).** Does not qualify — fails clear uptrend, prior uptrend, market new lows, breakout volume.
+**Base on top of base: Breakout on 2026-11-30 over the pivot ₹934.70 on volume -13.7% vs normal; last close ₹958.45, +2.5% from the pivot (the same base also meets the flat base rules).** Does not qualify — fails clear uptrend, prior uptrend, market new lows, breakout volume, rs in base.
+
+**§11:** +2.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/TECHM.png)
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +25.9%, Nifty 500 +1.3%, Nifty 100 +0.3%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +24.7%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2006-08-28 (20.3 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹963.05 | ₹964.00 | ₹652.05 | 0.1% | ₹889.64 | ₹805.93 | 6,324,413 |
+| ₹958.45 | ₹964.00 | ₹652.05 | 0.6% | ₹889.18 | ₹805.77 | 6,494,816 |
 
 ## The pattern: Base on top of base
 
@@ -23,7 +27,7 @@
 | 2nd base low | 2026-11-19 | ₹849.25 |
 | Pivot | 2026-11-27 | ₹934.70 |
 | Breakout | 2026-11-30 | ₹950.50 |
-| Last close | 2026-12-07 | ₹963.05 |
+| Last close | 2026-12-08 | ₹958.45 |
 
 ## The rules, one by one
 
@@ -44,21 +48,30 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Market | When the bearish phase is over, this stock is the first to emerge to new highs. | on 2026-11-30 the stock closed at a 52-week high; the Nifty 500 stood 0.0% under its own | ❌ **fail** |
 | Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | -13.7% against the 50-day average on 2026-11-30 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹950.50, +1.7% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 7.4% down from the top, 1.0 months from the start (2026-10-21) to the low (2026-11-19) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 5.4 weeks, 2026-10-21 to 2026-11-27 — a square box (4–7 weeks, 7.4% deep) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-11-20), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 92 then 90 (first third = 100); -9.3% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 9.3% under its 52-week high (2026-10-23) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-11-27: the stock +24.6%, the Nifty 500 +4.3% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -5.8% over the base's last 6 weeks | ❌ **fail** |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Saucer with handle | 2026-02-03 | Breakout on 2026-10-16 over the pivot ₹843.30 on volume +790.3% vs normal; last close ₹963.05, +14.2% from the pivot | no | saucer shallow, vs market, handle length, upper half, above 10wk |
-| Base on top of base | 2026-07-29 | Breakout on 2026-10-16 over the pivot ₹843.30 on volume +790.3% vs normal; last close ₹963.05, +14.2% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend |
-| Double bottom | 2026-07-30 | Breakout on 2026-10-15 over the pivot ₹816.60 on volume +279.4% vs normal; last close ₹963.05, +17.9% from the pivot | no | clear uptrend, prior uptrend, depth, vs market, base length, second bottom, upper half, above 10wk |
-| Cup with handle | 2026-06-02 | Breakout on 2026-07-28 over the pivot ₹807.30 on volume +81.2% vs normal; last close ₹963.05, +19.3% from the pivot | no | clear uptrend, prior uptrend, vs market, rounded, base length, no wedge |
-| Base on top of base | 2026-06-02 | Breakout on 2026-07-28 over the pivot ₹807.30 on volume +81.2% vs normal; last close ₹963.05, +19.3% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top, market new lows |
-| Ascending base | 2026-04-20 | Breakout on 2026-07-28 over the pivot ₹794.50 on volume +81.2% vs normal; last close ₹963.05, +21.2% from the pivot | no | clear uptrend, prior uptrend, higher lows, market pullbacks |
-| Double bottom | 2026-06-02 | Breakout on 2026-07-13 over the pivot ₹738.40 on volume -5.9% vs normal; last close ₹963.05, +30.4% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, second bottom, breakout volume |
-| Double bottom | 2026-04-20 | Breakout on 2026-06-01 over the pivot ₹753.40 on volume +119.2% vs normal; last close ₹963.05, +27.8% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, upper half, above 10wk, no wedge |
-| Flat base | 2026-04-20 | Breakout on 2026-06-01 over the pivot ₹765.65 on volume +119.2% vs normal; last close ₹963.05, +25.8% from the pivot | no | clear uptrend, prior uptrend |
-| Base on top of base | 2025-12-22 | Breakout on 2026-01-16 over the pivot ₹824.90 on volume +115.5% vs normal; last close ₹963.05, +16.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, market new lows |
-| Cup with handle | 2025-06-18 | Breakout on 2025-12-18 over the pivot ₹797.85 on volume -7.1% vs normal; last close ₹963.05, +20.7% from the pivot | no | clear uptrend, vs market, shakeout, upper half, no wedge, breakout volume |
+| Saucer with handle | 2026-02-03 | Breakout on 2026-10-16 over the pivot ₹843.30 on volume +790.3% vs normal; last close ₹958.45, +13.7% from the pivot | no | saucer shallow, vs market, handle length, upper half, above 10wk |
+| Base on top of base | 2026-07-29 | Breakout on 2026-10-16 over the pivot ₹843.30 on volume +790.3% vs normal; last close ₹958.45, +13.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend |
+| Double bottom | 2026-07-30 | Breakout on 2026-10-15 over the pivot ₹816.60 on volume +279.4% vs normal; last close ₹958.45, +17.4% from the pivot | no | clear uptrend, prior uptrend, depth, vs market, base length, second bottom, upper half, above 10wk |
+| Cup with handle | 2026-06-02 | Breakout on 2026-07-28 over the pivot ₹807.30 on volume +81.2% vs normal; last close ₹958.45, +18.7% from the pivot | no | clear uptrend, prior uptrend, vs market, rounded, base length, no wedge, rs outperform |
+| Base on top of base | 2026-06-02 | Breakout on 2026-07-28 over the pivot ₹807.30 on volume +81.2% vs normal; last close ₹958.45, +18.7% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, on top, market new lows, rs outperform |
+| Ascending base | 2026-04-20 | Breakout on 2026-07-28 over the pivot ₹794.50 on volume +81.2% vs normal; last close ₹958.45, +20.6% from the pivot | no | clear uptrend, prior uptrend, higher lows, market pullbacks, rs outperform |
+| Double bottom | 2026-06-02 | Breakout on 2026-07-13 over the pivot ₹738.40 on volume -5.9% vs normal; last close ₹958.45, +29.8% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, second bottom, breakout volume, rs in base, rs outperform |
+| Double bottom | 2026-04-20 | Breakout on 2026-06-01 over the pivot ₹753.40 on volume +119.2% vs normal; last close ₹958.45, +27.2% from the pivot | no | clear uptrend, prior uptrend, vs market, base length, upper half, above 10wk, no wedge |
+| Flat base | 2026-04-20 | Breakout on 2026-06-01 over the pivot ₹765.65 on volume +119.2% vs normal; last close ₹958.45, +25.2% from the pivot | no | clear uptrend, prior uptrend |
+| Base on top of base | 2025-12-22 | Breakout on 2026-01-16 over the pivot ₹824.90 on volume +115.5% vs normal; last close ₹958.45, +16.2% from the pivot (the same base also meets the flat base rules) | no | clear uptrend, prior uptrend, second length, market new lows, consolidation, rs recovery |
+| Cup with handle | 2025-06-18 | Breakout on 2025-12-18 over the pivot ₹797.85 on volume -7.1% vs normal; last close ₹958.45, +20.1% from the pivot | no | clear uptrend, vs market, shakeout, upper half, no wedge, breakout volume, rs in base, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

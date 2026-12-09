@@ -1,18 +1,22 @@
 # INDIGOPNTS — Indigo Paints Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Flat base: Breakout on 2026-08-06 over the pivot ₹1,124.70 on volume -1.8% vs normal; last close ₹1,104.60, -1.8% from the pivot.** Does not qualify — fails clear uptrend, flat length, breakout volume.
+**Flat base: Breakout on 2026-08-06 over the pivot ₹1,124.70 on volume -1.8% vs normal; last close ₹1,104.20, -1.8% from the pivot.** Does not qualify — fails clear uptrend, flat length, breakout volume.
+
+**§11:** -1.8% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/INDIGOPNTS.png)
 
-**The market around it.** It ranks 809 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -14.1%, Nifty 500 +1.3%, Nifty Microcap 250 +8.9%. The Nifty 500 is in uptrend today.
+**The market around it.** It ranks 809 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -13.7%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2021-02-02 (5.8 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years"; 5–10 years in, the age at which young growth stocks tend to have their fastest earnings). It made its 52-week low ₹708.05 on 2026-03-30, with the Nifty 500 in a correction, and is +56.0% off it, above a rising 10-week average: a newcomer bouncing back (§12).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,104.60 | ₹1,315.00 | ₹708.05 | 16.0% | ₹1,015.29 | ₹1,053.39 | 204,704 |
+| ₹1,104.20 | ₹1,315.00 | ₹708.05 | 16.0% | ₹1,015.25 | ₹1,053.38 | 206,070 |
 
 ## The pattern: Flat base
 
@@ -22,7 +26,7 @@
 | base high ₹1,124.70 | 2026-07-31 | ₹1,124.70 |
 | Pivot | 2026-07-31 | ₹1,124.70 |
 | Breakout | 2026-08-06 | ₹1,128.60 |
-| Last close | 2026-12-07 | ₹1,104.60 |
+| Last close | 2026-12-08 | ₹1,104.20 |
 
 ## The rules, one by one
 
@@ -42,5 +46,14 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | no breakout from a cup, saucer or double bottom in the six months before | ❌ **fail** |
 | Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | -1.8% against the 50-day average on 2026-08-06 | ❌ **fail** |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹1,128.60, +0.3% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 8.3% down from the top, 0.3 months from the start (2026-07-06) to the low (2026-07-14) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 4.6 weeks, 2026-07-06 to 2026-08-05 — a square box (4–7 weeks, 8.3% deep) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-07-10), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 103 then 101 (first third = 100); +2.0% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 36.2% over 19 weeks (2025-11-14 → 2026-03-27) and has improved for 19 weeks since; still 15.7% under its high | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-08-05: the stock +4.4%, the Nifty 500 +2.8% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +5.6% over the base's last 6 weeks | ✅ pass |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*

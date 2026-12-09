@@ -1,18 +1,22 @@
 # CIPLA — Cipla Ltd.
 
-*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-07 · adjusted for splits and bonuses*
+*Chart-pattern skill · daily prices from NSE, volume NSE + BSE, to 2026-12-08 · adjusted for splits and bonuses*
 
-**Double bottom: Breakout on 2026-11-25 over the pivot ₹1,421.00 on volume +126.5% vs normal; last close ₹1,488.00, +4.7% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend.
+**Double bottom: Breakout on 2026-11-25 over the pivot ₹1,421.00 on volume +126.5% vs normal; last close ₹1,498.90, +5.5% from the pivot.** Does not qualify — fails clear uptrend, prior uptrend, rs in base, rs outperform.
+
+**§11:** +5.5% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
 
 ![weekly chart with the general market](../charts/CIPLA.png)
 
-**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock -2.3%, Nifty 500 +1.3%, Nifty 100 +0.3%. The Nifty 500 is in uptrend today.
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock -1.2%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 1995-02-08 (31.8 years ago).
 
 ## Where the stock stands
 
 | Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average | Average daily volume (50 days, NSE + BSE) |
 |---:|---:|---:|---:|---:|---:|---:|
-| ₹1,488.00 | ₹1,539.70 | ₹1,165.70 | 3.4% | ₹1,395.35 | ₹1,406.50 | 1,564,432 |
+| ₹1,498.90 | ₹1,539.70 | ₹1,165.70 | 2.6% | ₹1,396.44 | ₹1,406.87 | 1,589,567 |
 
 ## The pattern: Double bottom
 
@@ -24,7 +28,7 @@
 | 2nd bottom -3.9% | 2026-10-08 | ₹1,292.00 |
 | Pivot | 2026-09-25 | ₹1,421.00 |
 | Breakout | 2026-11-25 | ₹1,433.20 |
-| Last close | 2026-12-07 | ₹1,488.00 |
+| Last close | 2026-12-08 | ₹1,498.90 |
 
 ## The rules, one by one
 
@@ -45,12 +49,21 @@ Core rules must all pass for the pattern to qualify; the others strengthen it. W
 | Pivot and breakout | The pivot equals the middle of the W; with a handle, the handle's peak sets it. | no handle: the pivot is the middle of the W, ₹1,421.00 | ✅ pass |
 | Pivot and breakout · core | Volume should be at least 40–50% above normal on the breakout (the cup's rule; the same rules apply to a W's handle). | +126.5% against the 50-day average on 2026-11-25 | ✅ pass |
 | Pivot and breakout | The stock charges upward from the base. | closed ₹1,433.20, +0.9% over the pivot, in the upper half of the day's range | ✅ pass |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 13.4% down from the top, 2.3 months from the start (2026-07-29) to the second bottom (2026-10-08) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 16.2 weeks, 2026-07-29 to 2026-11-23 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-01), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 99 then 99 (first third = 100); -6.1% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 15.3% over 17 weeks (2025-12-19 → 2026-04-17) and has improved for 32 weeks since; still 8.0% under its high | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-11-23: the stock +0.1%, the Nifty 500 +4.8% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -0.9% over the base's last 6 weeks | ❌ **fail** |
 
 ## Other patterns found in the year
 
 | Pattern | Started | Stage | Qualifies | Fails |
 |---|---|---|---|---|
-| Cup with handle | 2026-01-06 | Breakout on 2026-05-14 over the pivot ₹1,379.50 on volume +403.3% vs normal; last close ₹1,488.00, +7.9% from the pivot | no | prior uptrend, rounded, upper half, above 10wk |
-| Flat base | 2026-02-26 | Breakout on 2026-05-14 over the pivot ₹1,379.50 on volume +403.3% vs normal; last close ₹1,488.00, +7.9% from the pivot | no | clear uptrend, prior uptrend, flat depth |
+| Cup with handle | 2026-01-06 | Breakout on 2026-05-14 over the pivot ₹1,379.50 on volume +403.3% vs normal; last close ₹1,498.90, +8.7% from the pivot | no | prior uptrend, rounded, upper half, above 10wk, rs recovery, rs outperform |
+| Flat base | 2026-02-26 | Breakout on 2026-05-14 over the pivot ₹1,379.50 on volume +403.3% vs normal; last close ₹1,498.90, +8.7% from the pivot | no | clear uptrend, prior uptrend, flat depth, rs recovery, rs outperform |
 
 *Source: the exchanges' daily bhavcopy files (NSE prices; NSE and BSE volume) and NSE's index files, stored in `PriceVolume/NiftyTotalMarket/`.*
