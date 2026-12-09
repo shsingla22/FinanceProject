@@ -59,6 +59,10 @@ A pattern **qualifies** only when every one of its **core** rules passes. The ot
 | 6. Write | `scripts/scan.py`, `scripts/chart.py` | Charts, company pages, the report, `_patterns.csv` |
 | 7. Check | `scripts/evaluate.py`, `scripts/test_skill.py` | Section 11 |
 
+`chart.py` draws the chart from parts — `price_panels`, `market_panel`, `shade_corrections`, `time_axis` — which the
+TechnicalAnalysis skill (`../TechnicalAnalysis/`) reuses to draw the same price, volume and market panels above and
+below the earnings; `scan.py`'s `detect_all`, `as_dict` and `priority` are what it calls to get this skill's patterns.
+
 **Nothing after the day being examined is used.** Averages and the market's phase are taken as they stood on the day. The evaluation re-runs every breakout of every pattern on the bars of the day before and finds the same pattern forming, with the same start and the same pivot: 5,505 of 5,505.
 
 ---

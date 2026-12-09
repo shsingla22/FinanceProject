@@ -1,0 +1,102 @@
+---
+name: technical-analysis
+description: Combine the ChartPattern skill and the EarningsGrowth skill for the NiftyTotalMarket companies (and the 1,250 largest outside the index) — one chart per company with the price, the chart patterns (bases, pivots, breakouts) and the quarterly earnings on the same weekly time axis and the same window; each quarter's results placed on the day NSE published them; and the connections between the two — the earnings known at each breakout, breakouts on results, the price's move on each result, drastic earnings and tight bases (§9), time to sell against hold on (§11), deceleration and earnings-without-sales warnings under a pattern, newer stocks (§12), price trend against earnings trend. One report, a page and a chart per company.
+---
+
+# TechnicalAnalysis skill
+
+*Every connection, exactly how it is measured, and a worked example: [HOW_THE_SKILL_WORKS.md](HOW_THE_SKILL_WORKS.md).*
+
+Two skills judge the same companies: [ChartPattern](../ChartPattern/SKILL.md) reads prices and volume and finds the
+seven patterns of *Common chart patterns*; [EarningsGrowth](../EarningsGrowth/SKILL.md) reads the reported results and
+judges them by *Earnings growth*. This skill runs both **as they are** — their code, their rules, their verdicts — puts
+what they find on **one time axis**, and measures the links the two documents themselves draw between a chart and the
+earnings behind it.
+
+## What it adds
+
+| | What | Where it comes from |
+|---|---|---|
+| **One chart** | Seven panels sharing one weekly axis over the same 116 weeks: the results (at the week each was announced), the price with the leading pattern drawn on it, every pattern of the year (base as a line, breakout as a triangle), volume, EPS and sales growth as the market knew them, quarterly EPS, and the market | the ChartPattern skill's own price, volume and market panels; the EarningsGrowth skill's growth figures |
+| **When results were announced** | The day and time NSE published each quarter's results, and the first session that could trade on them | NSE's corporate-announcements and board-meetings feeds (`QuarterlyResults/fetch_result_dates.py`) |
+| **The earnings known on a day** | The EarningsGrowth skill's quarterly rules run on only the quarters announced by that day — so a breakout is read against what was known then, never a later result | `scripts/results.py` |
+| **Both verdicts side by side** | Every company by chart (a qualifying pattern now · earlier in the year · one rule short · failing more · none) and by earnings (qualify · one rule short · strong quarter only · not strong) | the two skills' own records |
+
+## The connections
+
+Each is a link one of the two documents states; the number is the document's where it gives one, else this skill's
+reading (marked *Skill*; all are in `scripts/settings.py`).
+
+| Connection | The documents | Measured as |
+|---|---|---|
+| Earnings before the advance | *Earnings growth* §1: "large percentage earnings increase per share each winner reported in the latest quarter or the 2 before its major price advance"; "three out of 4 showed more than 70% … before they took off. Those that did not … did so in the very next quarter" | for every breakout: the EPS growth of the latest quarter known that day (70%+ · 40–70% · 25–40% · less), what the price did after, and the first result after it |
+| Results as the trigger | (the same passage: the advance follows the results) | a breakout within 5 sessions of a results announcement is *on the results* (Skill: one week), against the share of all sessions that close to one; the price's move on each result's first tradable session, less the Nifty 500's |
+| From loose to tight | *Common chart patterns* §9: "the drastic increase in earnings is one of the indicators of such a change from loose to tight patterns" — the one rule the ChartPattern skill could not measure | at a base's end: EPS up 40%+ or a loss turned to profit in the latest quarter known (Skill: 40%, the EarningsGrowth figure for the biggest moves), beside that skill's tight-weeks rule |
+| Hold or sell | §11: "time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength"; *Earnings growth*: "if both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on" | the ChartPattern skill's §11 signal (20%+ above the pivot, RS line at its 52-week high) beside the EarningsGrowth skill's *hold* |
+| Warnings under a pattern | "2 quarters of major earnings deceleration can be trouble"; "insist on sales growth and also earnings growth" | the EarningsGrowth skill's deceleration rule, and EPS up 25%+ with sales under 20%, for companies with a qualifying pattern |
+| Newer stocks | §12: "young growth stocks tend to enjoy fastest earnings between 5-10 years in business" | years since the NSE listing against the latest EPS growth and the 3-year rate |
+| Price trend and earnings trend | (both documents: buy strength confirmed by earnings) | the stock above a rising 30-week average (as the ChartPattern skill reads an index's phase) beside a strong latest quarter: both rising · earnings ahead · price ahead · neither |
+
+The studies count what happened in the one window on file — a year of patterns in one market. They are counts, not a
+backtest, and each table says how many cases it rests on (rows with fewer than 20 are marked).
+
+## Data
+
+| Folder | What | Refreshed by |
+|---|---|---|
+| `PriceVolume/NiftyTotalMarket/` | daily prices and volume, the indices, corporate actions, listing dates | `PriceVolume/fetch_price_volume.py` (the ChartPattern skill's data) |
+| `QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/` | quarterly and annual results | `QuarterlyResults/fetch_financials.py` (the EarningsGrowth skill's data) |
+| `QuarterlyResults/NiftyTotalMarket/_result_dates.csv` | when each quarter's results were announced: day, time, and how it was dated | `QuarterlyResults/fetch_result_dates.py` |
+| `QuarterlyResults/NiftyTotalMarket/_result_filings.csv.gz` | the filings those dates are derived from | the same |
+
+A quarter with no results filing on NSE's feeds (16 companies file with BSE only or listed part-way; 67 of 11,590
+results inside the price history) is placed by the company's usual gap after a quarter's end, marked *estimated*, and
+left out of every measurement that depends on the day.
+
+## Running it
+
+```bash
+cd IndividualStockAnalysis/India/QuarterlyResults
+python3 fetch_result_dates.py                # the days not yet read from NSE's feeds, then the dates again
+python3 fetch_result_dates.py --derive       # only work the dates out again from the filings on file (no network)
+
+cd ../Skills/TechnicalSkills/TechnicalAnalysis/scripts
+python3 -m pytest -q test_skill.py           # 66 tests, offline
+python3 analyse.py                           # every company → the report, a page and a chart each (about 4 minutes)
+python3 analyse.py --only TDPOWERSYS,RUBICON # just these pages and charts (the report still covers everyone)
+python3 verify.py                            # checks of the run (exit 1 on a hard failure)
+python3 ../evals/mutate.py                   # change each rule in turn: a test must fail on every change
+```
+
+The two skills' own scans need not be run first: `analyse.py` runs their code itself. `verify.py` compares the result
+with their last scans when those are of the same day.
+
+Output, in `Analysis/NiftyTotalMarketAnalysis/TechnicalAnalysis/`:
+
+- `TECHNICAL_ANALYSIS_REPORT.md` — both verdicts side by side; where the two skills agree (both qualify; a qualifying
+  pattern on strong earnings; earnings that qualify without a chart yet); one section per connection; every company.
+- `companies/{SYMBOL}.md` — the chart; the pattern and the earnings in sentences; each result and the price; price trend
+  against earnings trend; every pattern of the year with the earnings known at the time; then the ChartPattern verdict
+  and the EarningsGrowth verdict, rule by rule.
+- `charts/{SYMBOL}.png` — the chart.
+- `_technical.csv` — one row per company; `technical_latest.json.gz` — the full record.
+- `TECHNICAL_ANALYSIS_EVAL.md`, `_eval.json` — the evaluation.
+
+## Testing
+
+- `scripts/test_skill.py` (66 tests, offline): the two skills loaded side by side without their same-named modules
+  colliding; the first tradable session for a filing before the close, at it, after it, on a weekend, with no time;
+  the reaction arithmetic on made-up bars; the earnings as known after each quarter, on the EarningsGrowth skill's own
+  made-up company; that a pattern is never read against a result announced after its breakout; the five-session
+  boundary of *on the results*; each state and grade at its threshold; the counting of the studies (one base counted
+  once, estimated dates left out); the dating of results from filings (each of the four routes, a postponed meeting, a
+  newspaper copy, another quarter's filing); and one run end to end on three companies, compared with the two skills'
+  own output.
+- `evals/mutate.py` changes each number and each rule in turn (84 changes) in a copy of the scripts; a test fails on
+  every one.
+- `scripts/verify.py` checks a run against things its code did not decide: a page and a chart for every company; the
+  patterns equal the ChartPattern skill's last scan and the earnings the EarningsGrowth skill's; every dated result
+  falls after its quarter's end and in order; no pattern is read against a result not yet announced (re-worked from
+  the announcement times by separate code); today's view equals the EarningsGrowth record; each price reaction
+  re-worked from the bars; and the report's counts against a recount.
+- The chart's two growth colours are checked as a pair for colour-blind separation (`evals/palette.txt`).

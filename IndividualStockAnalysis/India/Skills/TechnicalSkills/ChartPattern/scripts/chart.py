@@ -47,36 +47,39 @@ def _value_on(series, day: str) -> float | None:
     return float(series.close[i]) if i >= 0 else None
 
 
-def draw(b: Bars, main, path, title: str, subtitle: str, mkt=None) -> None:
-    nw = len(b.w_c)
-    k0 = max(0, nw - SHOW_WEEKS)
+def first_week(b: Bars, main, show_weeks: int = SHOW_WEEKS) -> int:
+    """The first week shown: the last `show_weeks`, or earlier when the pattern began before that."""
+    k0 = max(0, len(b.w_c) - show_weeks)
     if main is not None:
         first = min([main.lip] + [s[0] for s in main.spans] + [m[0] for m in main.marks])
         k0 = max(0, min(k0, int(b.wk[first]) - 8))
-    ks = np.arange(k0, nw)
-    x = ks - k0
+    return k0
+
+
+def shade_corrections(axes, wdates: list[str], mkt) -> None:
+    """The market's corrections, shaded in every panel given."""
+    if mkt is None or not hasattr(mkt, "phase"):
+        return
+    ph = [mkt.phase(d) for d in wdates]
+    run = None
+    for i, p in enumerate(ph + ["end"]):
+        if p == "correction" and run is None:
+            run = i
+        elif p != "correction" and run is not None:
+            for a in axes:
+                a.axvspan(run - 0.5, i - 0.5, color=CORR, alpha=0.55, lw=0, zorder=0)
+            run = None
+
+
+def price_panels(ax, av, b: Bars, main, k0: int) -> None:
+    """The price panel (the pattern underneath the weekly bars, the two averages) and the weekly-volume panel, for the
+    weeks from k0."""
+    nw = len(b.w_c)
+    x = np.arange(k0, nw) - k0
     ma10, ma30 = _ma(b.w_c, 10)[k0:], _ma(b.w_c, 30)[k0:]
     vma10 = _ma(b.w_v, 10)[k0:]
     prev = np.concatenate([[b.w_o[k0]], b.w_c[k0:-1]])
     col = np.where(b.w_c[k0:] >= prev, UP, DOWN)
-    wdates = [b.w_dates[k] for k in ks]
-
-    fig = plt.figure(figsize=(11, 8.4))
-    ax = fig.add_axes([0.07, 0.42, 0.88, 0.47])
-    av = fig.add_axes([0.07, 0.27, 0.88, 0.13], sharex=ax)
-    am = fig.add_axes([0.07, 0.06, 0.88, 0.19], sharex=ax)
-
-    # the market's corrections, shaded in every panel
-    if mkt is not None and hasattr(mkt, "phase"):
-        ph = [mkt.phase(d) for d in wdates]
-        run = None
-        for i, p in enumerate(ph + ["end"]):
-            if p == "correction" and run is None:
-                run = i
-            elif p != "correction" and run is not None:
-                for a in (ax, av, am):
-                    a.axvspan(run - 0.5, i - 0.5, color=CORR, alpha=0.55, lw=0, zorder=0)
-                run = None
     # the pattern underneath the bars
     if main is not None:
         for s0, s1, kind in main.spans:
@@ -114,25 +117,36 @@ def draw(b: Bars, main, path, title: str, subtitle: str, mkt=None) -> None:
     av.grid(alpha=0.25)
     av.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v / 1e6:.1f}M" if v >= 1e6 else f"{v / 1e3:.0f}K"))
     plt.setp(av.get_xticklabels(), visible=False)
-    # the general market
-    if mkt is not None and getattr(mkt, "series", None):
-        for name, colr in INDEX_COLOURS.items():
-            s = mkt.series.get(name)
-            if not s:
-                continue
-            v = np.array([_value_on(s, d) or np.nan for d in wdates])
-            if np.isfinite(v[0]):
-                am.plot(x, 100 * v / v[0], color=colr, lw=1.2, label=name if name == "Nifty 50" else name.replace("Nifty ", ""))
-        n500 = mkt.series.get("Nifty 500")
-        if n500:
-            idx = np.array([_value_on(n500, d) or np.nan for d in wdates])
-            rs = b.w_c[k0:] / idx
-            if np.isfinite(rs[0]) and rs[0]:
-                am.plot(x, 100 * rs / rs[0], color="#222", lw=1.1, ls="--", label="stock vs Nifty 500")
-        am.axhline(100, color="#999", lw=0.6)
-        am.legend(loc="upper left", fontsize=7.5, frameon=False, ncol=4)
-        am.set_ylabel("market\n(start = 100)", fontsize=8)
-        am.grid(alpha=0.25)
+
+
+def market_panel(am, b: Bars, k0: int, mkt) -> None:
+    """The general market (Nifty 50, Midcap 150, Smallcap 250, rebased) and the stock's relative strength against the
+    Nifty 500, for the weeks from k0."""
+    if mkt is None or not getattr(mkt, "series", None):
+        return
+    x = np.arange(k0, len(b.w_c)) - k0
+    wdates = b.w_dates[k0:]
+    for name, colr in INDEX_COLOURS.items():
+        s = mkt.series.get(name)
+        if not s:
+            continue
+        v = np.array([_value_on(s, d) or np.nan for d in wdates])
+        if np.isfinite(v[0]):
+            am.plot(x, 100 * v / v[0], color=colr, lw=1.2, label=name if name == "Nifty 50" else name.replace("Nifty ", ""))
+    n500 = mkt.series.get("Nifty 500")
+    if n500:
+        idx = np.array([_value_on(n500, d) or np.nan for d in wdates])
+        rs = b.w_c[k0:] / idx
+        if np.isfinite(rs[0]) and rs[0]:
+            am.plot(x, 100 * rs / rs[0], color="#222", lw=1.1, ls="--", label="stock vs Nifty 500")
+    am.axhline(100, color="#999", lw=0.6)
+    am.legend(loc="upper left", fontsize=7.5, frameon=False, ncol=4)
+    am.set_ylabel("market\n(start = 100)", fontsize=8)
+    am.grid(alpha=0.25)
+
+
+def time_axis(am, wdates: list[str]) -> None:
+    """A tick at the first week of each calendar quarter, on the bottom panel."""
     ticks, labels, seen = [], [], set()
     for i, d in enumerate(wdates):
         d = dt.date.fromisoformat(d)
@@ -146,6 +160,21 @@ def draw(b: Bars, main, path, title: str, subtitle: str, mkt=None) -> None:
             labels.append(d.strftime("%b %Y"))
     am.set_xticks(ticks)
     am.set_xticklabels(labels, fontsize=8)
+
+
+def draw(b: Bars, main, path, title: str, subtitle: str, mkt=None) -> None:
+    k0 = first_week(b, main)
+    wdates = b.w_dates[k0:]
+
+    fig = plt.figure(figsize=(11, 8.4))
+    ax = fig.add_axes([0.07, 0.42, 0.88, 0.47])
+    av = fig.add_axes([0.07, 0.27, 0.88, 0.13], sharex=ax)
+    am = fig.add_axes([0.07, 0.06, 0.88, 0.19], sharex=ax)
+
+    shade_corrections((ax, av, am), wdates, mkt)
+    price_panels(ax, av, b, main, k0)
+    market_panel(am, b, k0, mkt)
+    time_axis(am, wdates)
     for a in (ax, av, am):
         a.tick_params(labelsize=8)
     fig.text(0.07, 0.955, title, fontsize=12, weight="bold")

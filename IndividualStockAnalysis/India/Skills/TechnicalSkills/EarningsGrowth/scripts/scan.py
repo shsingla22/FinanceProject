@@ -310,7 +310,9 @@ def _opm(r: dict) -> str:
 
 # ---------------------------------------------------------------- run
 
-def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list[dict]:
+def judge_all(as_of: dt.date) -> list[tuple[D.Company, dict]]:
+    """Every company of the universe, loaded and judged: [(the company's figures, its record)]. Nothing is written —
+    run() writes the pages and the report from this, and the TechnicalAnalysis skill reads it as it is."""
     uni = D.universe()
     loaded = [base(m) for m in uni]
     # the group check: other companies of the industry (else of the broad industry) strong now
@@ -333,6 +335,11 @@ def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list
         r = judge(c, R.group_check(c, peers, level, name), as_of)
         r["_strong"] = bool(b["strong"])
         out.append((c, r))
+    return out
+
+
+def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list[dict]:
+    out = judge_all(as_of)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "companies").mkdir(exist_ok=True)
     (OUT / "charts").mkdir(exist_ok=True)

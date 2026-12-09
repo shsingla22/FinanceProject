@@ -156,6 +156,10 @@ the **70% club** (EPS up 70%+ on sales up 20%+); **acceleration and deceleration
 deceleration, one quarter); **industry groups** with the most strong companies; **why companies fail** (each core rule's
 failures); the **method** table; and **every company** with its latest growth, margin, 3-year EPS growth and ROE.
 
+`scan.judge_all(as_of)` returns every company with its record without writing anything; `scan.run` writes the pages
+and the report from it, and the TechnicalAnalysis skill (`../TechnicalAnalysis/`) calls it to lay these verdicts beside
+the chart patterns.
+
 ## How it is tested
 
 **Rules** (`scripts/test_skill.py`, 35 tests, offline). A made-up company is built to pass every rule; each test then
