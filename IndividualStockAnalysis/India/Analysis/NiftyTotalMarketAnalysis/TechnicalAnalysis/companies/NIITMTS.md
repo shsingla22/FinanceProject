@@ -1,0 +1,107 @@
+# NIITMTS — NIIT LEARNING SYSTEMS LTD
+
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+
+**Chart:** no chart pattern formed or broke out in the last year.
+
+**Earnings:** Sep 2026: EPS -21.3%, sales +11.1% on the same quarter a year earlier; EPS — a year over 3 years; return on equity 18.0%. Does not qualify — fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, decelerating.
+
+**Together:** no pattern in the last year; the latest quarter is not strong. Neither rising.
+
+![price, patterns and earnings on one time axis](../charts/NIITMTS.png)
+
+## The connections
+
+### Each result and the price
+
+Each quarter's results on the first session that could trade on them (published before the 15:30 close: that day; later: the next). Moves are the stock's less the Nifty 500's over the same sessions.
+
+| Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Jun 2024 | 2024-08-01 13:04 | no figure | no figure | +1.7% | — | — | +2.8% | -6.9% | — |
+| Sep 2024 | 2024-10-23 13:10 | +20.7% | +3.9% | -2.0% | 2.1x | -2.9% | -4.1% | +3.3% | — |
+| Dec 2024 | 2025-01-22 13:29 | +8.1% | +7.2% | +4.1% | 1.6x | +5.8% | -0.9% | -20.5% | — |
+| Mar 2025 | 2025-05-14 15:13 | -10.9% | +8.0% | +2.8% | 2.8x | -10.7% | -9.8% | -12.6% | — |
+| Jun 2025 | 2025-08-06 13:21 | -18.3% | +10.8% | -1.4% | 1.3x | +3.3% | +1.6% | -7.0% | — |
+| Sep 2025 | 2025-11-05 13:36 | -18.3% | +19.9% | +0.4% | 1.8x | -5.9% | +21.8% | +24.7% | — |
+| Dec 2025 | 2026-01-28 13:19 | +19.4% | +19.3% | -1.1% | 1.7x | -8.8% | -10.3% | -15.1% | — |
+| Mar 2026 | 2026-05-12 13:27 | +56.7% | +22.1% | -6.9% | 15.6x | -6.4% | -20.1% | -17.0% | — |
+| Jun 2026 | 2026-07-23 16:03 | +15.5% | +25.3% | -0.4% | 0.2x | -0.8% | -3.3% | -11.5% | — |
+| Sep 2026 | 2026-10-29 16:01 | -21.3% | +11.1% | -14.9% | 8.2x | -7.5% | -6.4% | — | — |
+
+**Next results:** Dec 2026, expected about 2027-01-28 — 28 days after the quarter's end, the company's own usual gap (8 quarters on file).
+
+### The price trend and the earnings trend
+
+**The price** is in a downtrend (below its falling 30-week average), 60.6% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -23.6%.
+
+**The earnings**: the latest quarter is not strong (EPS -21.3% on sales +11.1%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +56.7% → +15.5% → -21.3% (two quarters of major deceleration).
+
+**Together: neither is rising.**
+
+## The chart — the ChartPattern skill's verdict
+
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 1,026). It ranks 1,026 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -55.2%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2023-08-08 (3.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
+|---:|---:|---:|---:|---:|---:|
+| ₹174.91 | ₹443.90 | ₹155.04 | 60.6% | ₹177.96 | ₹210.25 |
+
+*The full pattern page: [ChartPatternAnalysis/companies/NIITMTS.md](../../ChartPatternAnalysis/companies/NIITMTS.md).*
+
+## The earnings — the EarningsGrowth skill's verdict
+
+Industry: Education (Other Consumer Services). 
+
+### Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹397 cr | +3.9% | 22% | ₹57 cr | +21.3% | ₹4.20 | +20.7% |
+| Dec 2024 | ₹419 cr | +7.2% | 22% | ₹62 cr | +8.8% | ₹4.54 | +8.1% |
+| Mar 2025 | ₹430 cr | +8.0% | 19% | ₹49 cr | -9.3% | ₹3.58 | -10.9% |
+| Jun 2025 | ₹451 cr | +10.8% | 20% | ₹49 cr | -18.3% | ₹3.61 | -18.3% |
+| Sep 2025 | ₹476 cr | +19.9% | 19% | ₹47 cr | -17.5% | ₹3.43 | -18.3% |
+| Dec 2025 | ₹500 cr | +19.3% | 19% | ₹74 cr | +19.4% | ₹5.42 | +19.4% |
+| Mar 2026 | ₹525 cr | +22.1% | 17% | ₹77 cr | +57.1% | ₹5.61 | +56.7% |
+| Jun 2026 | ₹565 cr | +25.3% | 16% | ₹57 cr | +16.3% | ₹4.17 | +15.5% |
+| Sep 2026 | ₹529 cr | +11.1% | 15% | ₹37 cr | -21.3% | ₹2.70 | -21.3% |
+
+### Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2024 | ₹1,554 cr | ₹213 cr | ₹15.75 | no figure | 24.4% |
+| Mar 2025 | ₹1,653 cr | ₹228 cr | ₹16.71 | +6.1% | 20.9% |
+| Mar 2026 | ₹1,952 cr | ₹248 cr | ₹18.01 | +7.8% | 18.0% |
+
+### The rules, one by one
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹2.70 against ₹3.43 in Sep 2025 — -21.3% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -21.3% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +56.7%; Jun 2026 +15.5%; Sep 2026 -21.3% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹40 cr against ₹51 cr, per share -23.1% (exceptional items after tax ₹-2 cr in Sep 2026, ₹-4 cr in Sep 2025) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹80 cr against ₹93 cr — -14.0%; other income ₹2 cr of a profit before tax of ₹51 cr | ❌ **fail** |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 15% against 19% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 15% against 19% a year earlier — deteriorating | ❌ **fail** |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT -21.3% against sales +11.1% (PAT margin 7.0% against 9.9%) | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 13.8 crore against 13.7 crore a year earlier: +0.9%; EPS -21.3% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 -21.3% against an average of +30.5% over the 3 quarters before (+19.4%, +56.7%, +15.5%) | ❌ **fail** |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹529 cr against ₹476 cr — +11.1% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +19.4% → +56.7% → +15.5% → -21.3%; sales +19.3% → +22.1% → +25.3% → +11.1% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +56.7%; the last two: Jun 2026 +15.5%, Sep 2026 -21.3% — two quarters of major deceleration | ❌ **fail** |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | broad industry Other Consumer Services: 1 other company strong now — SIS (+36.6%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | only 3 consecutive year(s) of EPS on file | — n/a |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | under 4 years of EPS | — n/a |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 18.0% (Mar 2026: profit ₹248 cr on average equity ₹1,376 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 18.0% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | only 3 year(s) of EPS | — n/a |
+
+*The full earnings page: [EarningsGrowthAnalysis/companies/NIITMTS.md](../../EarningsGrowthAnalysis/companies/NIITMTS.md).*
+
+*Sources: the exchanges' daily price and volume files (`PriceVolume/`), the companies' reported results (`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`) and NSE's record of when each result was filed (`QuarterlyResults/NiftyTotalMarket/_result_dates.csv`).*

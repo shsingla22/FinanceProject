@@ -1,0 +1,164 @@
+# ULTRACEMCO — UltraTech Cement Ltd.
+
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+
+**Chart:** Base on top of base: Second base forming for 12 sessions; pivot ₹12,988.00 is 5.5% above the last close ₹12,307.00 (the same base also meets the ascending base rules). Does not qualify — fails second length, market new lows, consolidation.
+
+**Earnings:** Sep 2026: EPS +21.3%, sales +18.8% on the same quarter a year earlier; EPS +16.5% a year over 3 years; return on equity 11.1%. Does not qualify — fails eps latest, excl one offs, sales growth, decelerating, group, eps each year, annual growth, roe.
+
+**Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Price ahead of the earnings.
+
+![price, patterns and earnings on one time axis](../charts/ULTRACEMCO.png)
+
+## The connections
+
+### The base on top of base and the earnings
+
+When the base began (2026-11-20) the latest results known were Sep 2026 — EPS +21.3%, sales +18.8% on a year earlier.
+
+No results came out while it formed.
+
+Still forming; the earnings known today: Sep 2026 — EPS +21.3%, sales +18.8% on a year earlier (34 sessions since they were announced).
+
+EPS growth by quarter: +20.2% → +16.8% → +21.3% (accelerating; two quarters of major deceleration).
+
+**§9 — a drastic increase in earnings:** no (EPS +21.3% in the latest quarter known; drastic = 40%+ or a loss turned to profit); the base is not tight (the tight-weeks rule fails).
+
+**Warning — two quarters of major earnings deceleration** were on record: "can be trouble for the stock".
+
+### Each result and the price
+
+Each quarter's results on the first session that could trade on them (published before the 15:30 close: that day; later: the next). Moves are the stock's less the Nifty 500's over the same sessions.
+
+| Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Jun 2024 | 2024-07-19 14:46 | no figure | no figure | -1.8% | — | — | -0.7% | -2.5% | — |
+| Sep 2024 | 2024-10-21 14:02 | -45.2% | +1.8% | -1.0% | 2.0x | -3.1% | +4.5% | +4.5% | — |
+| Dec 2024 | 2025-01-23 13:56 | -23.5% | +6.2% | +6.1% | 5.4x | -1.6% | +2.6% | +3.5% | — |
+| Mar 2025 | 2025-04-28 15:05 | +7.7% | +12.9% | -2.2% | 1.3x | +9.3% | -9.0% | -2.7% | — |
+| Jun 2025 | 2025-07-21 13:50 | +45.9% | +13.1% | +0.2% | 1.9x | +8.1% | +3.6% | -2.5% | — |
+| Sep 2025 | 2025-10-18 14:02 | +71.7% | +20.3% | -0.7% | 1.7x | -2.4% | -6.3% | +1.2% | inside the cup with handle, 59 sessions before its breakout |
+| Dec 2025 | 2026-01-24 13:19 | +24.3% | +22.8% | +1.3% | 3.9x | +9.9% | +0.2% | -4.6% | 7 sessions after the cup with handle breakout |
+| Mar 2026 | 2026-04-27 14:26 | +20.2% | +11.9% | -1.0% | 1.7x | +6.6% | -3.6% | -1.6% | inside the double bottom, 133 sessions before its breakout |
+| Jun 2026 | 2026-07-20 14:22 | +16.8% | +15.9% | +1.5% | 1.4x | +2.0% | -2.8% | -3.7% | 11 sessions after the cup with handle breakout |
+| Sep 2026 | 2026-10-19 13:45 | +21.3% | +18.8% | -1.3% | 1.9x | +3.0% | +7.3% | — | inside the cup with handle, 23 sessions before its breakout |
+
+**Next results:** Dec 2026, expected about 2027-01-20 — 20 days after the quarter's end, the company's own usual gap (8 quarters on file).
+
+### The price trend and the earnings trend
+
+**The price** is in an uptrend (above its rising 30-week average), 6.1% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +3.0%.
+
+**The earnings**: the latest quarter is not strong (EPS +21.3% on sales +18.8%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +20.2% → +16.8% → +21.3% (accelerating; two quarters of major deceleration).
+
+**Together: the price is ahead of the earnings** — an uptrend without a strong latest quarter behind it.
+
+### Every pattern of the year and the earnings at the time
+
+For each pattern the ChartPattern skill judged: the earnings known when it broke out (or today, if still forming) — nothing announced later is used.
+
+| Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
+|---|---|---|---|---|---|---:|---|---|
+| Base on top of base | 2026-11-20 → 2026-12-08 | forming | no | Sep 2026: +21.3% · +18.8% | — | — | no | — |
+| Cup with handle | 2026-08-05 → 2026-11-19 | 2026-11-20 | no | Sep 2026: +21.3% · +18.8% | Sep 2026 | 23 | no | +2.7% · -2.3% |
+| Double bottom | 2026-02-10 → 2026-11-05 | 2026-11-06 | no | Sep 2026: +21.3% · +18.8% | Mar 2026, Jun 2026, Sep 2026 | 13 | no | +5.3% · +0.2% |
+| Base on top of base | 2026-07-21 → 2026-08-04 | 2026-08-05 | no | Jun 2026: +16.8% · +15.9% | — | 12 | no | +6.3% · +1.1% |
+| Double bottom | 2026-04-28 → 2026-07-14 | 2026-07-15 | no | Mar 2026: +20.2% · +11.9% | — | 54 | no | +10.1% · +4.7% |
+| Cup with handle | 2026-04-28 → 2026-07-02 | 2026-07-03 | no | Mar 2026: +20.2% · +11.9% | — | 46 | no | +10.8% · +5.4% |
+| Base on top of base | 2026-01-27 → 2026-02-06 | 2026-02-09 | no | Dec 2025: +24.3% · +22.8% | — | 10 | no | +0.8% · -5.0% |
+| Cup with handle | 2025-09-04 → 2026-01-13 | 2026-01-14 | no | Sep 2025: +71.7% · +20.3% | Sep 2025 | 59 | yes | +6.6% · +0.5% |
+
+## The chart — the ChartPattern skill's verdict
+
+**The market around it.** Its size segment is the Nifty 100. Over the last year: the stock +5.5%, Nifty 500 +2.0%, Nifty 100 +0.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2004-08-24 (22.3 years ago).
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
+|---:|---:|---:|---:|---:|---:|
+| ₹12,307.00 | ₹13,110.00 | ₹10,325.00 | 6.1% | ₹11,796.90 | ₹11,566.17 |
+
+**Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | into the first base (2026-02-10): the left peak is the year's high; the 30-week average rising into the peak | ✅ pass |
+| General · core | Look for at least a 30% increase in the prior uptrend. | into the first base (2026-02-10): up 30.5% from ₹10,047.85 (2025-02-28) to ₹13,110.00 (2026-02-10) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 4 (range ≤ 2.5%; the stock's usual weekly range 4.2%); ranges 6.4%, 4.1%, 8.2%, 3.7% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-12-08) traded 33.1% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
+| First base | A powerful stock breaks out of its base … | a double bottom broke out on 2026-11-06 over ₹12,282.00 | ✅ pass |
+| First base · core | … and advances, but cannot make the normal 20–30%. | it rose +5.3% over that pivot, to ₹12,939.00 on 2026-11-20 | ✅ pass |
+| Second base · core | It builds a second consolidation just on top of its previous base. | the second base's low ₹11,856.00 is 3.5% under the first base's pivot ₹12,282.00 | ✅ pass |
+| Second base · core | A back-and-forth price consolidation (SKILL: four weeks or more). | 12 sessions (2.4 weeks) | ❌ **fail** |
+| Market · core | The general market averages keep making new lows. | the Nifty 500 made 0 new three-month low(s) during the second base | ❌ **fail** |
+| Pivot and breakout · core | Breakout volume at least 40–50% above normal (the cup's measure). | no breakout yet | — n/a |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 8.4% down from the top, 0.6 months from the start (2026-11-20) to the low (2026-12-07) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 2.4 weeks, 2026-11-20 to 2026-12-08 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 2 bottom(s) in the lowest quarter of the base (weeks to 2026-11-20, 2026-12-08), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 93 then 95 (first third = 100); -5.7% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line is 8.9% under its 52-week high (2026-02-13) — no RS decline left to offset | ✅ pass |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-08: the stock +14.0%, the Nifty 500 +9.5% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +0.5% over the base's last 6 weeks | ✅ pass |
+
+*The full pattern page: [ChartPatternAnalysis/companies/ULTRACEMCO.md](../../ChartPatternAnalysis/companies/ULTRACEMCO.md).*
+
+## The earnings — the EarningsGrowth skill's verdict
+
+Industry: Cement & Cement Products (Cement & Cement Products). 
+
+### Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹16,294 cr | +1.8% | 12% | ₹708 cr | -44.7% | ₹24.34 | -45.2% |
+| Dec 2024 | ₹17,779 cr | +6.2% | 16% | ₹1,363 cr | -23.2% | ₹47.09 | -23.5% |
+| Mar 2025 | ₹23,063 cr | +12.9% | 20% | ₹2,475 cr | +9.6% | ₹84.23 | +7.7% |
+| Jun 2025 | ₹21,275 cr | +13.1% | 21% | ₹2,221 cr | +48.8% | ₹75.54 | +45.9% |
+| Sep 2025 | ₹19,607 cr | +20.3% | 16% | ₹1,238 cr | +74.9% | ₹41.79 | +71.7% |
+| Dec 2025 | ₹21,830 cr | +22.8% | 18% | ₹1,729 cr | +26.9% | ₹58.55 | +24.3% |
+| Mar 2026 | ₹25,799 cr | +11.9% | 22% | ₹3,000 cr | +21.2% | ₹101.22 | +20.2% |
+| Jun 2026 | ₹24,648 cr | +15.9% | 20% | ₹2,604 cr | +17.2% | ₹88.21 | +16.8% |
+| Sep 2026 | ₹23,295 cr | +18.8% | 16% | ₹1,501 cr | +21.2% | ₹50.69 | +21.3% |
+
+### Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹44,726 cr | ₹5,462 cr | ₹189.26 | -5.1% | 13.1% |
+| Mar 2022 | ₹52,599 cr | ₹7,334 cr | ₹254.42 | +34.4% | 15.5% |
+| Mar 2023 | ₹63,240 cr | ₹5,073 cr | ₹175.41 | -31.1% | 9.7% |
+| Mar 2024 | ₹70,908 cr | ₹7,004 cr | ₹242.65 | +38.3% | 12.2% |
+| Mar 2025 | ₹75,955 cr | ₹6,040 cr | ₹204.94 | -15.5% | 9.2% |
+| Mar 2026 | ₹88,512 cr | ₹8,188 cr | ₹277.10 | +35.2% | 11.1% |
+
+### The rules, one by one
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹50.69 against ₹41.79 in Sep 2025 — +21.3% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +21.3% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +20.2%; Jun 2026 +16.8%; Sep 2026 +21.3% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹1,499 cr against ₹1,232 cr, per share +21.7% (exceptional items after tax ₹-5 cr in Sep 2026, ₹0 cr in Sep 2025) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹3,719 cr against ₹3,089 cr — +20.4%; other income ₹105 cr of a profit before tax of ₹2,059 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 16% against 16% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 16% against 16% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +21.2% against sales +18.8% (PAT margin 6.4% against 6.3%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 29.5 crore against 29.5 crore a year earlier: -0.0%; EPS +21.3% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +21.3% against an average of +20.4% over the 3 quarters before (+24.3%, +20.2%, +16.8%) | ✅ pass |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹23,295 cr against ₹19,607 cr — +18.8% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +24.3% → +20.2% → +16.8% → +21.3%; sales +22.8% → +11.9% → +15.9% → +18.8% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +71.7%; the last two: Jun 2026 +16.8%, Sep 2026 +21.3% — two quarters of major deceleration | ❌ **fail** |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Cement & Cement Products: 0 other companies strong now | ❌ **fail** |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹175.41 → Mar 2024 ₹242.65 → Mar 2025 ₹204.94 → Mar 2026 ₹277.10 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +16.5% a year over 3 years (Mar 2023 ₹175.41 → Mar 2026 ₹277.10) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 11.1% (Mar 2026: profit ₹8,166 cr on average equity ₹73,666 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 11.1% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.096 on average from its trend (trend +12.8% a year) | ✅ pass |
+
+*The full earnings page: [EarningsGrowthAnalysis/companies/ULTRACEMCO.md](../../EarningsGrowthAnalysis/companies/ULTRACEMCO.md).*
+
+*Sources: the exchanges' daily price and volume files (`PriceVolume/`), the companies' reported results (`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`) and NSE's record of when each result was filed (`QuarterlyResults/NiftyTotalMarket/_result_dates.csv`).*

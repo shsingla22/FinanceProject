@@ -1,0 +1,143 @@
+# OSWALPUMPS — Oswal Pumps Ltd.
+
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2025-06-20 → 2026-12-08*
+
+**Chart:** Flat base: Flat base forming for 19 sessions; pivot ₹247.40 is 8.7% above the last close ₹227.64. Does not qualify — fails clear uptrend, prior uptrend, flat length, flat depth, consolidation, rs recovery, rs outperform.
+
+**Earnings:** Sep 2026: EPS -59.3%, sales -6.3% on the same quarter a year earlier; EPS +112.5% a year over 3 years; return on equity 35.1%. Does not qualify — fails eps latest, excl one offs, operations, margin steady, pat vs sales, sales growth, group.
+
+**Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
+
+![price, patterns and earnings on one time axis](../charts/OSWALPUMPS.png)
+
+## The connections
+
+### The flat base and the earnings
+
+When the base began (2026-11-11) the latest results known were Jun 2026 — EPS -43.2%, sales -7.8% on a year earlier.
+
+While it formed, 1 result came out: Sep 2026 (EPS -59.3%, sales -6.3%; announced 2026-11-12 17:39; the price -3.6% against the market that session).
+
+Still forming; the earnings known today: Sep 2026 — EPS -59.3%, sales -6.3% on a year earlier (16 sessions since they were announced).
+
+EPS growth by quarter: +26.5% → -43.2% → -59.3%.
+
+**§9 — a drastic increase in earnings:** no (EPS -59.3% in the latest quarter known; drastic = 40%+ or a loss turned to profit); the base is not tight (the tight-weeks rule fails).
+
+### Each result and the price
+
+Each quarter's results on the first session that could trade on them (published before the 15:30 close: that day; later: the next). Moves are the stock's less the Nifty 500's over the same sessions.
+
+| Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Mar 2025 | 2025-07-10 19:27 | +123.7% | +58.7% | -5.5% | — | — | +16.3% | +6.7% | — |
+| Jun 2025 | 2025-08-04 20:37 | +17.2% | +36.7% | +0.9% | — | +9.7% | +6.6% | -8.8% | — |
+| Sep 2025 | 2025-11-13 19:26 | +29.3% | +74.2% | +3.2% | 3.5x | -17.1% | -18.9% | -42.1% | — |
+| Dec 2025 | 2026-02-07 18:25 | -0.6% | +31.8% | -1.1% | 5.2x | -22.1% | -14.9% | +11.3% | — |
+| Mar 2026 | 2026-05-16 19:03 | +26.5% | +39.7% | -3.4% | 0.6x | -5.2% | +12.0% | -24.2% | — |
+| Jun 2026 | 2026-08-08 19:24 | -43.2% | -7.8% | -6.2% | 2.2x | -22.1% | -7.9% | -23.8% | — |
+| Sep 2026 | 2026-11-12 17:39 | -59.3% | -6.3% | -3.6% | 2.8x | -16.0% | — | — | inside the flat base |
+
+**Next results:** Dec 2026, expected about 2027-02-08 — 39 days after the quarter's end, the company's own usual gap (5 quarters on file).
+
+### The price trend and the earnings trend
+
+**The price** is in a downtrend (below its falling 30-week average), 60.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is -46.8%.
+
+**The earnings**: the latest quarter is not strong (EPS -59.3% on sales -6.3%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +26.5% → -43.2% → -59.3%.
+
+**Together: neither is rising.**
+
+## The chart — the ChartPattern skill's verdict
+
+**The market around it.** It ranks 1,003 by market value, beyond the Microcap 250 (ranks 501–750); the Nifty Microcap 250, the nearest index, stands in for its segment. Over the last year: the stock -57.1%, Nifty 500 +2.0%, Nifty Microcap 250 +10.1%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2025-06-20 (1.5 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
+|---:|---:|---:|---:|---:|---:|
+| ₹227.64 | ₹572.80 | ₹201.00 | 60.3% | ₹227.11 | ₹305.49 |
+
+**Flat base** — the rules, one by one (core rules must all pass for the pattern to qualify):
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is 65.7% under the year's high ₹721.85 (2025-11-04) — a lower high: the stock was not rising into the base; the 30-week average NOT rising into the peak | ❌ **fail** |
+| General · core | Look for at least a 30% increase in the prior uptrend. | up 23.1% from ₹201.00 (2026-10-30) to ₹247.40 (2026-11-11) | ❌ **fail** |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 1 tight week(s) of the last 5 (range ≤ 5.8%; the stock's usual weekly range 9.7%); ranges 11.2%, 5.5%, 6.3%, 7.8%, 6.6% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-11-20) traded 47.1% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-12-08); 0 such down week(s) | ✅ pass |
+| Flat base · core | It moves sideways for at least 5 or 6 weeks. | 19 sessions (3.8 weeks) from 2026-11-11 | ❌ **fail** |
+| Flat base · core | It does not correct more than 10% or 15%. | 15.8% from the base's high ₹247.40 to its low ₹208.20 (2026-11-26) | ❌ **fail** |
+| Flat base | … 10% is the tighter of the two. | 15.8% deep | ❌ **fail** |
+| Flat base · core | It moves straight sideways in a tight price range. | the closes' trend line moves -4.3% across the base | ✅ pass |
+| Flat base | Usually a second-stage base, after a 20%+ advance off a cup with handle, saucer with handle or double bottom. | no breakout from a cup, saucer or double bottom in the six months before | ❌ **fail** |
+| Pivot and breakout · core | The pivot point is the breakout on high volume (at least 40–50% above normal, the cup's measure). | no breakout yet | — n/a |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 15.8% down from the top, 0.5 months from the start (2026-11-11) to the low (2026-11-26) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 3.8 weeks, 2026-11-11 to 2026-12-08 — too short | ❌ **fail** |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-11-20), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 97 then 100 (first third = 100); -2.8% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 60.4% over 48 weeks (2025-12-26 → 2026-11-27) and has improved for 2 weeks since; still 59.0% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-08: the stock -42.6%, the Nifty 500 +9.5% | ❌ **fail** |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +1.6% over the base's last 6 weeks | ✅ pass |
+
+*The full pattern page: [ChartPatternAnalysis/companies/OSWALPUMPS.md](../../ChartPatternAnalysis/companies/OSWALPUMPS.md).*
+
+## The earnings — the EarningsGrowth skill's verdict
+
+Industry: Compressors, Pumps & Diesel Engines (Industrial Products). 
+
+### Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹310 cr | no figure | 33% | ₹66 cr | no figure | ₹6.61 | no figure |
+| Dec 2024 | ₹380 cr | no figure | 31% | ₹80 cr | no figure | ₹8.08 | no figure |
+| Mar 2025 | ₹365 cr | +58.7% | 27% | ₹64 cr | +120.7% | ₹6.42 | +123.7% |
+| Jun 2025 | ₹514 cr | +36.7% | 27% | ₹95 cr | +33.8% | ₹8.31 | +17.2% |
+| Sep 2025 | ₹540 cr | +74.2% | 24% | ₹98 cr | +48.5% | ₹8.55 | +29.3% |
+| Dec 2025 | ₹501 cr | +31.8% | 25% | ₹92 cr | +15.0% | ₹8.03 | -0.6% |
+| Mar 2026 | ₹510 cr | +39.7% | 23% | ₹93 cr | +45.3% | ₹8.12 | +26.5% |
+| Jun 2026 | ₹474 cr | -7.8% | 16% | ₹54 cr | -43.2% | ₹4.72 | -43.2% |
+| Sep 2026 | ₹506 cr | -6.3% | 11% | ₹38 cr | -61.2% | ₹3.48 | -59.3% |
+
+### Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2022 | ₹360 cr | ₹17 cr | ₹1.70 | — | 38.6% |
+| Mar 2023 | ₹385 cr | ₹34 cr | ₹3.44 | +102.4% | 55.3% |
+| Mar 2024 | ₹759 cr | ₹98 cr | ₹9.82 | +185.5% | 76.0% |
+| Mar 2025 | ₹1,430 cr | ₹281 cr | ₹28.21 | +187.3% | 87.7% |
+| Mar 2026 | ₹2,064 cr | ₹376 cr | ₹33.01 | +17.0% | 35.1% |
+
+### The rules, one by one
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.48 against ₹8.55 in Sep 2025 — -59.3% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -59.3% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +26.5%; Jun 2026 -43.2%; Sep 2026 -59.3% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹40 cr against ₹98 cr, per share -59.3% (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹57 cr against ₹128 cr — -55.5%; other income ₹5 cr of a profit before tax of ₹47 cr | ❌ **fail** |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 11% against 24% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 11% against 24% a year earlier — deteriorating | ❌ **fail** |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT -61.2% against sales -6.3% (PAT margin 7.5% against 18.1%) | ❌ **fail** |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 11.5 crore against 11.5 crore a year earlier: +0.3%; EPS -59.3% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 -59.3% against an average of -5.8% over the 3 quarters before (-0.6%, +26.5%, -43.2%) | ❌ **fail** |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹506 cr against ₹540 cr — -6.3% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS -0.6% → +26.5% → -43.2% → -59.3%; sales +31.8% → +39.7% → -7.8% → -6.3% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +29.3%; the last two: Jun 2026 -43.2%, Sep 2026 -59.3% | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Compressors, Pumps & Diesel Engines: 0 other companies strong now | ❌ **fail** |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹3.44 → Mar 2024 ₹9.82 → Mar 2025 ₹28.21 → Mar 2026 ₹33.01 | ✅ pass |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +112.5% a year over 3 years (Mar 2023 ₹3.44 → Mar 2026 ₹33.01) | ✅ pass |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 35.1% (Mar 2026: profit ₹376 cr on average equity ₹1,072 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 35.1% | ✅ pass |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.223 on average from its trend (trend +119.0% a year) | ❌ **fail** |
+
+*The full earnings page: [EarningsGrowthAnalysis/companies/OSWALPUMPS.md](../../EarningsGrowthAnalysis/companies/OSWALPUMPS.md).*
+
+*Sources: the exchanges' daily price and volume files (`PriceVolume/`), the companies' reported results (`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`) and NSE's record of when each result was filed (`QuarterlyResults/NiftyTotalMarket/_result_dates.csv`).*

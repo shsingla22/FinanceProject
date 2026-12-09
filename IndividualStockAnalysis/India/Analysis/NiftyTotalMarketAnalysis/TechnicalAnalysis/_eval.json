@@ -1,0 +1,71 @@
+{
+ "as_of": "2026-12-08",
+ "run_at": "2026-12-09T13:27:28",
+ "checked_at": "2026-12-09T13:27:36",
+ "t1": {
+  "companies": 1254,
+  "records": 1254,
+  "charts": 1254,
+  "gaps": [],
+  "not_in_universe": []
+ },
+ "t2": {
+  "patterns": 7094,
+  "companies": 1254,
+  "diffs": []
+ },
+ "t3": {
+  "companies": 1254,
+  "qualify": 31,
+  "diffs": []
+ },
+ "t4": {
+  "inside": 11590,
+  "how": {
+   "results filing": 8698,
+   "board meeting outcome": 2814,
+   "estimated": 67,
+   "board meeting date": 11
+  },
+  "estimated": 67,
+  "out_of_range": [],
+  "out_of_order": [],
+  "companies_estimated": [
+   "ABBOTINDIA",
+   "AVL",
+   "BAYERCROP",
+   "BCG",
+   "BETA",
+   "EUREKAFORB",
+   "FREDUN",
+   "JSLL",
+   "LLOYDSENT",
+   "MCX",
+   "NPST",
+   "PICCADIL",
+   "PROTEAN",
+   "SHUKRAMED",
+   "SPECTRUM",
+   "WAAREERTL"
+  ],
+  "both_routes": 9211,
+  "routes_agree": 9142
+ },
+ "t5": {
+  "patterns": 7094,
+  "bad": []
+ },
+ "t6": {
+  "companies": 1254,
+  "bad": [],
+  "not_yet_announced": []
+ },
+ "t7": {
+  "reactions": 11511,
+  "bad": []
+ },
+ "t8": {
+  "both_qualify": 2,
+  "bad": []
+ }
+}

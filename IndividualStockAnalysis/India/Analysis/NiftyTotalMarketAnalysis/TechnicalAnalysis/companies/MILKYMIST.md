@@ -1,0 +1,149 @@
+# MILKYMIST — MILKY MIST DAIRY FOOD L
+
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-08-21 → 2026-12-08*
+
+**Chart:** High tight flag: Breakout on 2026-11-25 over the pivot ₹342.40 on volume +39.6% vs normal; last close ₹319.95, -6.6% from the pivot. Does not qualify — fails breakout volume.
+
+**Earnings:** Sep 2026: EPS +134.9%, sales +41.6% on the same quarter a year earlier; EPS +64.5% a year over 3 years; return on equity 31.7%. Does not qualify — fails eps each year.
+
+**Together:** a high tight flag (breakout 2026-11-25) one core rule short — it fails breakout volume; the earnings are one core rule short of qualifying. Too little history to compare.
+
+![price, patterns and earnings on one time axis](../charts/MILKYMIST.png)
+
+## The connections
+
+### The high tight flag and the earnings
+
+When the base began (2026-10-08) the latest results known were Jun 2026 — EPS +870.0%, sales +43.5% on a year earlier.
+
+While it formed, 1 result came out: Sep 2026 (EPS +134.9%, sales +41.6%; announced 2026-10-29 16:24; the price +0.7% against the market that session).
+
+It broke out on 2026-11-25, 17 sessions after the Sep 2026 results. The earnings known at the breakout: Sep 2026 — EPS +134.9%, sales +41.6% on a year earlier.
+
+EPS growth by quarter: +870.0% → +134.9%.
+
+**§9 — a drastic increase in earnings:** yes (EPS +134.9% in the latest quarter known; drastic = 40%+ or a loss turned to profit); tightness could not be judged.
+
+### Each result and the price
+
+Each quarter's results on the first session that could trade on them (published before the 15:30 close: that day; later: the next). Moves are the stock's less the Nifty 500's over the same sessions.
+
+| Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Jun 2026 | 2026-08-31 17:05 | +870.0% | +43.5% | +10.5% | — | — | +41.8% | +51.1% | — |
+| Sep 2026 | 2026-10-29 16:24 | +134.9% | +41.6% | +0.7% | 0.1x | -3.5% | +6.6% | — | inside the high tight flag, 17 sessions before its breakout |
+
+**Next results:** Dec 2026, expected about 2027-02-15 — 46 days after the quarter's end, the company's own usual gap (2 quarters on file).
+
+### The price trend and the earnings trend
+
+**The price** is too newly listed for a 30-week average, 14.0% below its 52-week high.
+
+**The earnings**: the latest quarter is strong (EPS +134.9% on sales +41.6%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +870.0% → +134.9%.
+
+**Together:** too little history to compare the two trends (no 30-week average yet, or no quarter to judge).
+
+### Every pattern of the year and the earnings at the time
+
+For each pattern the ChartPattern skill judged: the earnings known when it broke out (or today, if still forming) — nothing announced later is used.
+
+| Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
+|---|---|---|---|---|---|---:|---|---|
+| High tight flag | 2026-10-08 → 2026-11-23 | 2026-11-25 | no | Sep 2026: +134.9% · +41.6% | Sep 2026 | 17 | yes | +6.6% · -6.6% |
+| Cup with handle | 2026-10-08 → 2026-11-19 | 2026-11-20 | no | Sep 2026: +134.9% · +41.6% | Sep 2026 | 15 | yes | +14.1% · +0.1% |
+| Flat base | 2026-10-30 → 2026-11-19 | 2026-11-20 | no | Sep 2026: +134.9% · +41.6% | — | 15 | yes | +14.1% · +0.1% |
+
+## The chart — the ChartPattern skill's verdict
+
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 317). Its size segment is the Nifty Smallcap 250. Over the last year: the stock +76.3%, Nifty 500 +3.5%, Nifty Smallcap 250 -1.0%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2026-08-18 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
+|---:|---:|---:|---:|---:|---:|
+| ₹319.95 | ₹372.00 | ₹165.00 | 14.0% | ₹315.35 | — |
+
+**§11:** -6.6% from the pivot, its RS line below its 52-week high — not extended with high RS, so no sell signal by §11.
+
+**High tight flag** — the rules, one by one (core rules must all pass for the pattern to qualify):
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | only 35 sessions of history before the left peak | — n/a |
+| General · core | Look for at least a 30% increase in the prior uptrend. | only 35 sessions of history before the left peak | — n/a |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | too little history for the stock's usual weekly range | — n/a |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-10-23) traded 80.0% of the base's average weekly volume | ❌ **fail** |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s) | ❌ **fail** |
+| Pole · core | The stock moves 100%–120% in a very short period: the pole. | up 107.5% from ₹165.00 (2026-08-18) to ₹342.40 (2026-10-08) | ✅ pass |
+| Pole · core | … in 4–8 weeks. | 35 sessions (7.0 weeks) | ✅ pass |
+| Flag · core | It then corrects sideways no more than 10%–25%: the flag. | 24.3% from the top ₹342.40 to the flag's low ₹259.25 (2026-10-23) | ✅ pass |
+| Flag | … usually in 3, 4, 5 weeks. | 6.4 weeks | ❌ **fail** |
+| Flag · core | Volume subsides at the flag. | the flag's average daily volume is 4.8% of the pole's | ✅ pass |
+| Flag | Tight closes at the flag. | the flag's 8 weekly closes lie within 32.4% of one another | ❌ **fail** |
+| Market | It occurs in few stocks during a bull market. | the Nifty 500 was in correction when the pole topped (2026-10-08) | ❌ **fail** |
+| Pivot and breakout · core | Volume suddenly rises at the buy point (at least 40–50% above normal, the cup's measure). | +39.6% against the 50-day average on 2026-11-25 | ❌ **fail** |
+| Pivot and breakout | The stock charges upward from the base. | closed ₹345.40, +0.9% over the pivot, in the lower half of the day's range | ❌ **fail** |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 24.3% down from the top, 0.5 months from the start (2026-10-08) to the low (2026-10-23) | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-23), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 96 then 102 (first third = 100); -2.4% from the base's start to its end | ✅ pass |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | under six months of RS history | — n/a |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | under six months of history | — n/a |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line +4.8% over the base's last 6 weeks | ✅ pass |
+
+*The full pattern page: [ChartPatternAnalysis/companies/MILKYMIST.md](../../ChartPatternAnalysis/companies/MILKYMIST.md).*
+
+## The earnings — the EarningsGrowth skill's verdict
+
+Industry: Dairy Products (Food Products). 
+
+### Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Jun 2025 | ₹678 cr | no figure | 12% | ₹7 cr | no figure | ₹0.10 | no figure |
+| Sep 2025 | ₹769 cr | no figure | 14% | ₹28 cr | no figure | ₹0.43 | no figure |
+| Mar 2026 | ₹850 cr | no figure | 16% | ₹92 cr | no figure | ₹1.38 | no figure |
+| Jun 2026 | ₹973 cr | +43.5% | 15% | ₹65 cr | +828.6% | ₹0.97 | +870.0% |
+| Sep 2026 | ₹1,089 cr | +41.6% | 14% | ₹78 cr | +178.6% | ₹1.01 | +134.9% |
+
+### Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹928 cr | ₹23 cr | ₹0.35 | — | 22.1% |
+| Mar 2022 | ₹1,012 cr | ₹32 cr | ₹0.48 | +37.1% | 24.8% |
+| Mar 2023 | ₹1,432 cr | ₹28 cr | ₹0.42 | -12.5% | 16.7% |
+| Mar 2024 | ₹1,803 cr | ₹18 cr | ₹0.27 | -35.7% | 7.7% |
+| Mar 2025 | ₹2,328 cr | ₹44 cr | ₹0.66 | +144.4% | 14.4% |
+| Mar 2026 | ₹3,137 cr | ₹125 cr | ₹1.87 | +183.3% | 31.7% |
+
+### The rules, one by one
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.01 against ₹0.43 in Sep 2025 — +134.9% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +134.9% — over 70%, like three of four of the best performers | ✅ pass |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹78 cr against ₹28 cr, per share +134.9% (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹157 cr against ₹105 cr — +49.5%; other income ₹8 cr of a profit before tax of ₹90 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 14% against 14% a year earlier | ❌ **fail** |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 14% against 14% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +178.6% against sales +41.6% (PAT margin 7.2% against 3.6%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 77.2 crore against 65.1 crore a year earlier: +18.6%; EPS +134.9% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | only 2 quarter(s) of growth on file | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹1,089 cr against ₹769 cr — +41.6% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | under 4 quarters of growth on file | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | only 2 quarter(s) of growth on file | — n/a |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Dairy Products: 1 other company strong now — VADILALIND (+64.0%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹0.42 → Mar 2024 ₹0.27 → Mar 2025 ₹0.66 → Mar 2026 ₹1.87 | ❌ **fail** |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +64.5% a year over 3 years (Mar 2023 ₹0.42 → Mar 2026 ₹1.87) | ✅ pass |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 31.7% (Mar 2026: profit ₹125 cr on average equity ₹394 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 31.7% | ✅ pass |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.371 on average from its trend (trend +71.2% a year) | ❌ **fail** |
+
+*The full earnings page: [EarningsGrowthAnalysis/companies/MILKYMIST.md](../../EarningsGrowthAnalysis/companies/MILKYMIST.md).*
+
+*Sources: the exchanges' daily price and volume files (`PriceVolume/`), the companies' reported results (`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`) and NSE's record of when each result was filed (`QuarterlyResults/NiftyTotalMarket/_result_dates.csv`).*

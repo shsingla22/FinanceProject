@@ -1,0 +1,171 @@
+# FINCABLES — Finolex Cables Ltd.
+
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2024-09-27 → 2026-12-08*
+
+**Chart:** Cup with handle: Handle forming for 20 sessions; pivot ₹1,324.00 is 12.3% above the last close ₹1,179.40. Does not qualify — fails vs market, rounded, base length, upper half, above 10wk, handle drop, rs in base, rs recovery.
+
+**Earnings:** Sep 2026: EPS +67.8%, sales +64.9% on the same quarter a year earlier; EPS +12.3% a year over 3 years; return on equity 12.3%. Does not qualify — fails annual growth, roe.
+
+**Together:** a flat base (breakout 2026-09-10) one core rule short — it fails flat length; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
+
+![price, patterns and earnings on one time axis](../charts/FINCABLES.png)
+
+## The connections
+
+### The cup with handle and the earnings
+
+When the base began (2026-10-08) the latest results known were Jun 2026 — EPS +53.2%, sales +44.2% on a year earlier.
+
+While it formed, 1 result came out: Sep 2026 (EPS +67.8%, sales +64.9%; announced 2026-11-07 13:50; the price +19.8% against the market that session).
+
+Still forming; the earnings known today: Sep 2026 — EPS +67.8%, sales +64.9% on a year earlier (20 sessions since they were announced).
+
+EPS growth by quarter: +17.0% → +53.2% → +67.8% (accelerating).
+
+**§9 — a drastic increase in earnings:** yes (EPS +67.8% in the latest quarter known; drastic = 40%+ or a loss turned to profit); the base is not tight (the tight-weeks rule fails).
+
+### Each result and the price
+
+Each quarter's results on the first session that could trade on them (published before the 15:30 close: that day; later: the next). Moves are the stock's less the Nifty 500's over the same sessions.
+
+| Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Jun 2024 | 2024-08-10 13:08 | no figure | no figure | -2.2% | — | -7.5% | -8.1% | -15.5% | — |
+| Sep 2024 | 2024-11-12 15:02 | -23.5% | +10.5% | -3.9% | 1.1x | -3.1% | +8.7% | -11.1% | — |
+| Dec 2024 | 2025-02-12 13:53 | -2.4% | -3.3% | -3.4% | 0.9x | -6.3% | -6.2% | -0.5% | — |
+| Mar 2025 | 2025-05-28 15:02 | +3.0% | +13.8% | -0.4% | 0.6x | +9.9% | -6.7% | -15.0% | — |
+| Jun 2025 | 2025-08-12 13:07 | -33.4% | +13.5% | +0.1% | 0.9x | -8.1% | -2.4% | -11.8% | — |
+| Sep 2025 | 2025-11-11 13:34 | +37.9% | +4.9% | -1.3% | 4.5x | -3.0% | -6.9% | -4.0% | — |
+| Dec 2025 | 2026-02-10 14:40 | +11.4% | +35.3% | +4.0% | 6.8x | +1.9% | +14.6% | +36.1% | 1 session after the double bottom breakout |
+| Mar 2026 | 2026-05-28 17:34 | +17.0% | +22.3% | -2.1% | 1.5x | +16.3% | +2.3% | +9.9% | inside the flat base, 16 sessions before its breakout |
+| Jun 2026 | 2026-08-11 14:22 | +53.2% | +44.2% | +14.4% | 20.9x | -1.7% | +10.2% | -8.7% | inside the ascending base, 61 sessions before its breakout |
+| Sep 2026 | 2026-11-07 13:50 | +67.8% | +64.9% | +19.8% | 6.1x | -30.7% | -13.3% | — | inside the cup with handle |
+
+**Next results:** Dec 2026, expected about 2027-02-11 — 42 days after the quarter's end, the company's own usual gap (8 quarters on file).
+
+### The price trend and the earnings trend
+
+**The price** is moving sideways (neither above a rising 30-week average nor below a falling one), 21.3% below its 52-week high; over the last six months its relative-strength line against the Nifty 500 is +6.0%.
+
+**The earnings**: the latest quarter is strong (EPS +67.8% on sales +64.9%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: +17.0% → +53.2% → +67.8% (accelerating).
+
+**Together: the earnings are ahead of the price** — a strong quarter the price trend does not yet show; the place to watch for a base forming.
+
+### Every pattern of the year and the earnings at the time
+
+For each pattern the ChartPattern skill judged: the earnings known when it broke out (or today, if still forming) — nothing announced later is used.
+
+| Pattern | Base | Breakout | Qualifies | Earnings known then (EPS · sales) | Results in the base | Sessions from results to breakout | §9 drastic earnings | What followed (best · last close vs pivot) |
+|---|---|---|---|---|---|---:|---|---|
+| Cup with handle | 2026-10-08 → 2026-12-08 | forming | no | Sep 2026: +67.8% · +64.9% | Sep 2026 | — | yes | — |
+| Flat base | 2026-11-09 → 2026-12-08 | forming | no | Sep 2026: +67.8% · +64.9% | — | — | yes | — |
+| Ascending base | 2026-06-05 → 2026-11-06 | 2026-11-08 | no | Sep 2026: +67.8% · +64.9% | Jun 2026 | 0 · **on the results** | yes | +6.9% · -3.7% |
+| Flat base | 2026-08-12 → 2026-09-09 | 2026-09-10 | no | Jun 2026: +53.2% · +44.2% | — | 22 | yes | +7.8% · -14.3% |
+| Double bottom | 2026-08-12 → 2026-09-08 | 2026-09-09 | no | Jun 2026: +53.2% · +44.2% | — | 21 | yes | +10.8% · -11.9% |
+| Flat base | 2026-05-27 → 2026-06-19 | 2026-06-22 | no | Mar 2026: +17.0% · +22.3% | Mar 2026 | 16 | no | +25.2% · -0.5% |
+| Base on top of base | 2026-02-10 → 2026-02-25 | 2026-02-26 | no | Dec 2025: +11.4% · +35.3% | — | 12 | no | +75.6% · +39.6% |
+| Flat base | 2025-12-22 → 2026-02-09 | 2026-02-10 | no | Dec 2025: +11.4% · +35.3% | — | 0 · **on the results** | no | +86.1% · +48.0% |
+| Double bottom | 2025-12-22 → 2026-02-06 | 2026-02-09 | no | Sep 2025: +37.9% · +4.9% | — | 62 | no | +87.5% · +49.0% |
+
+## The chart — the ChartPattern skill's verdict
+
+**The market around it.** Its size segment is the Nifty Smallcap 250. Over the last year: the stock +58.3%, Nifty 500 +2.0%, Nifty Smallcap 250 +8.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 1995-02-15 (31.8 years ago).
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
+|---:|---:|---:|---:|---:|---:|
+| ₹1,179.40 | ₹1,499.00 | ₹700.80 | 21.3% | ₹1,230.28 | ₹1,193.59 |
+
+**Cup with handle** — the rules, one by one (core rules must all pass for the pattern to qualify):
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| General · core | There should be a clear and definite price uptrend before the base begins. | the left peak is the year's high; the 30-week average rising into the peak | ✅ pass |
+| General · core | Look for at least a 30% increase in the prior uptrend. | up 113.9% from ₹700.80 (2026-01-30) to ₹1,499.00 (2026-10-08) | ✅ pass |
+| General | Constructive patterns have tight price areas — small variation from high to low of a week. | 0 tight week(s) of the last 5 (range ≤ 4.4%; the stock's usual weekly range 7.4%); ranges 9.5%, 9.8%, 5.3%, 8.4%, 5.0% | ❌ **fail** |
+| General | Look for volume dry-ups near the lows of a price pattern. | the quietest week near the low (2026-10-30) traded 42.8% of the base's average weekly volume | ✅ pass |
+| General | Big volume increases are valuable: on the buy side they signal accumulation — high volume with price advancing (weekly volume). | 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-11-08); 1 such down week(s) (2026-11-13) | ❌ **fail** |
+| Cup · core | The usual correction from top to bottom varies from 12–15% to upwards of 33%; deep 50% cuts generally don't work. | 29.8% from the left peak ₹1,499.00 (2026-10-08) to the low ₹1,052.60 (2026-10-23) | ✅ pass |
+| Cup | The usual range tops out a little above 33%. | 29.8% deep | ✅ pass |
+| Base · core | A downturn more than 2.5 times the market's decline is too wide and loose. | 29.8% against the Nifty 500's 3.8% over the same weeks: 7.9x | ❌ **fail** |
+| Cup · core | The bottom of the cup should be a rounded U rather than a narrow V. | 2 of the cup's 6 weekly closes (33.3%) in its lower third (≤ ₹1,201.40) | ❌ **fail** |
+| Cup · core | The base can be 3–6 months long. | 2.0 months, 2026-10-08 to 2026-12-08 | ❌ **fail** |
+| Handle · core | A handle generally takes more than 1 or 2 weeks to form, and can take up to 6 weeks. | 20 sessions (4.0 weeks) from 2026-11-09 | ✅ pass |
+| Handle · core | The handle has a downward shakeout. | low ₹1,146.60 on 2026-11-26, 4.7% under its first days' low | ✅ pass |
+| Handle | Volume may dry up near the lows of the handle. | the quietest five sessions traded 51.4% of the 50-day average before the handle | ✅ pass |
+| Handle · core | The handle forms in the upper half of the base (handles in the bottom half are weak). | handle low ₹1,146.60 against the base's midpoint ₹1,275.80 | ❌ **fail** |
+| Handle · core | The handle forms above the 10-week moving average (below it is weak). | handle low ₹1,146.60 against the 10-week average ₹1,283.80 that day | ❌ **fail** |
+| Handle · core | Upward wedging of the handle is error prone (§10: a cup with a wedging handle is a faulty pattern). | lows falling or flat, highs falling or flat | ✅ pass |
+| Handle · core | The price drop in a handle should be contained within 10–12%, unless the base is very big. | 13.4% from the pivot ₹1,324.00 | ❌ **fail** |
+| Pivot and breakout | Pivot points usually happen 5–10% below the stock's previous peak. | pivot ₹1,324.00 is 11.7% below the left peak ₹1,499.00 | ❌ **fail** |
+| Pivot and breakout · core | On the breakout, volume should be at least 40–50% above normal; major breakouts +200% and more. | no breakout yet | — n/a |
+| Wide and loose (§9) · core | Declining too much and taking too much time is a wide and loose pattern (e.g. 40% from the top and 6 months to the second bottom) — failure prone. | 29.8% down from the top, 0.5 months from the start (2026-10-08) to the low (2026-10-23) | ✅ pass |
+| Faulty structure (§10) · core | The most reliable patterns have 7–8 weeks of price consolidation (flat bases 5–6 weeks, a square box 4–7 weeks; high tight flags excepted). | 8.4 weeks, 2026-10-08 to 2026-12-08 | ✅ pass |
+| Faulty structure (§10) · core | Heavy selling volume in the base is a red flag. | 1 down week(s) on 2x+ the 10-week average volume (2026-11-13); 0 up week(s) on such volume | ✅ pass |
+| Faulty structure (§10) · core | Three bottoms is a red flag, not a good pattern. | 1 bottom(s) in the lowest quarter of the base (weeks to 2026-10-23), each after a weekly close back above its midpoint and 3+ weeks after the one before | ✅ pass |
+| Faulty structure (§10) | A head and shoulders is a weaker pattern. | no head-and-shoulders bottom in the base | ✅ pass |
+| Relative strength (§9, §11) · core | A declining trend of the relative strength line throughout the pattern is a clue to a faulty, loose pattern. | the RS line (vs the Nifty 500) over the base's thirds: 93 then 86 (first third = 100); -23.5% from the base's start to its end — falling throughout | ❌ **fail** |
+| Relative strength (§9, §11) · core | The RS improvement period should be proportional to the RS decline it offsets (3 months of improvement does not offset a 7-month decline). | the RS line fell 27.2% over 10 weeks (2026-10-01 → 2026-12-08) and has improved for 0 weeks since; still 27.2% under its high | ❌ **fail** |
+| Relative strength (§9, §11) · core | Buy stocks performing better than the general market just as they begin to emerge from sound bases. | six months to 2026-12-08: the stock +15.7%, the Nifty 500 +9.5% | ✅ pass |
+| Relative strength (§9, §11) | Tight bases, with less volume at the base and improving relative price strength, should be looked for. | the RS line -6.7% over the base's last 6 weeks | ❌ **fail** |
+
+*The full pattern page: [ChartPatternAnalysis/companies/FINCABLES.md](../../ChartPatternAnalysis/companies/FINCABLES.md).*
+
+## The earnings — the EarningsGrowth skill's verdict
+
+Industry: Cables - Electricals (Industrial Products). 
+
+### Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep 2024 | ₹1,312 cr | +10.5% | 8% | ₹118 cr | -23.4% | ₹7.71 | -23.5% |
+| Dec 2024 | ₹1,182 cr | -3.3% | 12% | ₹147 cr | -2.6% | ₹9.63 | -2.4% |
+| Mar 2025 | ₹1,595 cr | +13.8% | 11% | ₹192 cr | +3.2% | ₹12.54 | +3.0% |
+| Jun 2025 | ₹1,396 cr | +13.5% | 10% | ₹163 cr | -33.2% | ₹10.63 | -33.4% |
+| Sep 2025 | ₹1,376 cr | +4.9% | 11% | ₹163 cr | +38.1% | ₹10.63 | +37.9% |
+| Dec 2025 | ₹1,599 cr | +35.3% | 10% | ₹164 cr | +11.6% | ₹10.73 | +11.4% |
+| Mar 2026 | ₹1,951 cr | +22.3% | 9% | ₹224 cr | +16.7% | ₹14.67 | +17.0% |
+| Jun 2026 | ₹2,013 cr | +44.2% | 12% | ₹249 cr | +52.8% | ₹16.28 | +53.2% |
+| Sep 2026 | ₹2,269 cr | +64.9% | 14% | ₹273 cr | +67.5% | ₹17.84 | +67.8% |
+
+### Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹2,768 cr | ₹461 cr | ₹30.17 | +18.0% | 14.4% |
+| Mar 2022 | ₹3,768 cr | ₹599 cr | ₹39.18 | +29.9% | 16.3% |
+| Mar 2023 | ₹4,481 cr | ₹504 cr | ₹32.97 | -15.8% | 12.2% |
+| Mar 2024 | ₹5,014 cr | ₹652 cr | ₹42.61 | +29.2% | 14.0% |
+| Mar 2025 | ₹5,319 cr | ₹701 cr | ₹45.82 | +7.5% | 13.4% |
+| Mar 2026 | ₹6,321 cr | ₹714 cr | ₹46.67 | +1.9% | 12.3% |
+
+### The rules, one by one
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹17.84 against ₹10.63 in Sep 2025 — +67.8% | ✅ pass |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +67.8% | ✅ pass |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +17.0%; Jun 2026 +53.2%; Sep 2026 +67.8% | ❌ **fail** |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹273 cr against ₹163 cr, per share +67.8% (no exceptional items in either quarter) | ✅ pass |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹311 cr against ₹145 cr — +114.5%; other income ₹69 cr of a profit before tax of ₹357 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 14% against 11% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 14% against 11% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +67.5% against sales +64.9% (PAT margin 12.0% against 11.8%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 15.3 crore against 15.3 crore a year earlier: -0.2%; EPS +67.8% | ✅ pass |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | Sep 2026 +67.8% against an average of +27.2% over the 3 quarters before (+11.4%, +17.0%, +53.2%) | ✅ pass |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹2,269 cr against ₹1,376 cr — +64.9% | ✅ pass |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | EPS +11.4% → +17.0% → +53.2% → +67.8%; sales +35.3% → +22.3% → +44.2% → +64.9% | ❌ **fail** |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | best growth of the 4 quarters before: +37.9%; the last two: Jun 2026 +53.2%, Sep 2026 +67.8% | ✅ pass |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | industry Cables - Electricals: 6 other companies strong now — PARACABLES (+72.1%), RRKABEL (+55.4%), POLYCAB (+42.4%), KSHINTL (+35.9%), UNIVCABLES (+33.9%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹32.97 → Mar 2024 ₹42.61 → Mar 2025 ₹45.82 → Mar 2026 ₹46.67 | ✅ pass |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +12.3% a year over 3 years (Mar 2023 ₹32.97 → Mar 2026 ₹46.67) | ❌ **fail** |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 12.3% (Mar 2026: profit ₹714 cr on average equity ₹5,791 cr) | ❌ **fail** |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 12.3% | ❌ **fail** |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.060 on average from its trend (trend +11.8% a year) | ✅ pass |
+
+*The full earnings page: [EarningsGrowthAnalysis/companies/FINCABLES.md](../../EarningsGrowthAnalysis/companies/FINCABLES.md).*
+
+*Sources: the exchanges' daily price and volume files (`PriceVolume/`), the companies' reported results (`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`) and NSE's record of when each result was filed (`QuarterlyResults/NiftyTotalMarket/_result_dates.csv`).*

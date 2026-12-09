@@ -1,0 +1,98 @@
+# AUGMONT — AUGMONT ENTERPRISES LTD
+
+*Technical-analysis skill: the ChartPattern skill and the EarningsGrowth skill on one time axis · prices to 2026-12-08 · results to Sep 2026 · every panel weekly, 2026-09-04 → 2026-12-08*
+
+**Chart:** no chart pattern formed or broke out in the last year.
+
+**Earnings:** Sep 2026: EPS +1.6%, sales -27.0% on the same quarter a year earlier; EPS +102.7% a year over 3 years; return on equity 51.0%. Does not qualify — fails eps latest, excl one offs, sales growth.
+
+**Together:** no pattern in the last year; the latest quarter is not strong. Too little history to compare.
+
+![price, patterns and earnings on one time axis](../charts/AUGMONT.png)
+
+## The connections
+
+### Each result and the price
+
+Each quarter's results on the first session that could trade on them (published before the 15:30 close: that day; later: the next). Moves are the stock's less the Nifty 500's over the same sessions.
+
+| Quarter | Announced | EPS vs a year earlier | Sales | That session, vs the market | Volume vs normal | Month before | Month after | Quarter after | Where the price was |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Jun 2026 | 2026-09-21 20:31 | -15.3% | +30.2% | -3.5% | — | — | +40.0% | — | — |
+| Sep 2026 | 2026-11-04 21:05 | +1.6% | -27.0% | -7.0% | — | -14.7% | -4.3% | — | — |
+
+**Next results:** Dec 2026, expected about 2027-02-28 — 59 days after the quarter's end, the company's own usual gap (2 quarters on file).
+
+### The price trend and the earnings trend
+
+**The price** is too newly listed for a 30-week average, 33.6% below its 52-week high.
+
+**The earnings**: the latest quarter is not strong (EPS +1.6% on sales -27.0%; strong = EPS up 25%+ on sales up 20%+). EPS growth by quarter: -15.3% → +1.6%.
+
+**Together:** too little history to compare the two trends (no 30-week average yet, or no quarter to judge).
+
+## The chart — the ChartPattern skill's verdict
+
+**The market around it.** Not in the Nifty Total Market: it is one of the 1,250 largest listed companies by market value (rank 649). Its size segment is the Nifty Microcap 250. Over the last year: the stock +2.6%, Nifty 500 +3.6%, Nifty Microcap 250 -4.8%. The Nifty 500 is in uptrend today.
+
+**Listed on NSE** on 2026-08-31 (0.3 years ago) — a newer stock, a new issue of the last 15 years (§12: "track all the new issues that have emerged in the last 10-15 years").
+
+| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |
+|---:|---:|---:|---:|---:|---:|
+| ₹932.15 | ₹1,404.60 | ₹806.05 | 33.6% | ₹1,038.10 | — |
+
+*The full pattern page: [ChartPatternAnalysis/companies/AUGMONT.md](../../ChartPatternAnalysis/companies/AUGMONT.md).*
+
+## The earnings — the EarningsGrowth skill's verdict
+
+Industry: Precious Metals (Non - Ferrous Metals). 
+
+### Quarterly results
+
+| Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Jun 2025 | ₹14,552 cr | no figure | 1% | ₹72 cr | no figure | ₹8.16 | no figure |
+| Sep 2025 | ₹21,692 cr | no figure | 0% | ₹113 cr | no figure | ₹12.75 | no figure |
+| Mar 2026 | ₹29,994 cr | no figure | 0% | ₹67 cr | no figure | ₹7.87 | no figure |
+| Jun 2026 | ₹18,946 cr | +30.2% | 0% | ₹61 cr | -15.3% | ₹6.91 | -15.3% |
+| Sep 2026 | ₹15,836 cr | -27.0% | 1% | ₹120 cr | +6.2% | ₹12.96 | +1.6% |
+
+### Annual results
+
+| Year | Sales | Net profit | EPS | EPS vs the year before | Return on equity |
+|---|---:|---:|---:|---:|---:|
+| Mar 2021 | ₹20,641 cr | ₹19 cr | ₹2.29 | — | 32.2% |
+| Mar 2022 | ₹25,865 cr | ₹32 cr | ₹3.88 | +69.4% | 42.4% |
+| Mar 2023 | ₹30,513 cr | ₹40 cr | ₹4.80 | +23.7% | 21.3% |
+| Mar 2024 | ₹34,921 cr | ₹76 cr | ₹8.81 | +83.5% | 31.6% |
+| Mar 2025 | ₹66,231 cr | ₹227 cr | ₹26.08 | +196.0% | 74.4% |
+| Mar 2026 | ₹94,186 cr | ₹348 cr | ₹39.99 | +53.3% | 51.0% |
+
+### The rules, one by one
+
+| | Rule (from the document) | Measured | Result |
+|---|---|---|---|
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹12.96 against ₹12.75 in Sep 2025 — +1.6% | ❌ **fail** |
+| Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +1.6% | ❌ **fail** |
+| Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |
+| Quarterly (§1) · core | Focus on profit after tax per share, and eliminate any one-offs from the earnings (look at the operations earnings as well). | profit without exceptional items ₹118 cr against ₹106 cr, per share +1.6% (no exceptional items in either quarter) | ❌ **fail** |
+| Quarterly (§1) · core | Eliminate one-offs: look at the operations earnings as well (operating profit, before other income). (Core: operating profit higher than a year ago.) | Sep 2026: operating profit ₹164 cr against ₹94 cr — +74.5%; other income ₹16 cr of a profit before tax of ₹161 cr | ✅ pass |
+| Quarterly (§1) | The operating profit margin should keep increasing. | Sep 2026: 1% against 0% a year earlier | ✅ pass |
+| Quarterly (§1) · core | Deteriorating profit margin is a red flag and should be avoided (operating profit margin). | Sep 2026: operating margin 1% against 0% a year earlier | ✅ pass |
+| Quarterly (§1) · core | The PAT should at least increase as much as the sales (the PAT margin should not fall). | Sep 2026: PAT +6.2% against sales -27.0% (PAT margin 0.8% against 0.5%) | ✅ pass |
+| Quarterly (§1) | Earnings per share should increase and not just total earnings: diluting shareholders without a drastic rise in EPS is not good. | shares (profit ÷ EPS) 9.1 crore against 8.3 crore a year earlier: +9.5%; EPS +1.6% | ❌ **fail** |
+| Quarterly (§1) | Look for accelerating quarterly earnings growth: an improvement from the company's prior rate of growth (a company growing at 15% suddenly growing at 40–50%). | only 2 quarter(s) of growth on file | — n/a |
+| Quarterly (§1) · core | Insist on sales growth and also earnings growth (Waste Management: earnings up 75% on sales up 5%; the stock fell 50% months later). (Skill: 20%+.) | Sep 2026: sales ₹15,836 cr against ₹21,692 cr — -27.0% | ❌ **fail** |
+| Quarterly (§1) | If both sales and earnings growth have accelerated for the last 3 quarters you should not get impatient and sell, hold on. | under 4 quarters of growth on file | — n/a |
+| Quarterly (§1) · core | 2 quarters of major earnings deceleration can be trouble (growing at 50% and suddenly 15%) — but wait for 2 quarters before turning negative; 1 quarter can go bad for anyone. | only 2 quarter(s) of growth on file | — n/a |
+| Quarterly (§1) · core | Check the earnings of other companies in the industry group: if you can't find at least one other impressive stock displaying strong earnings in the group, chances are you have chosen the wrong stock. (Strong: EPS up 25%+ on sales up 20%+.) | broad industry Non - Ferrous Metals: 5 other companies strong now — HINDCOPPER (+182.1%), HINDZINC (+142.1%), VAML (+117.8%), HINDALCO (+58.9%), NATIONALUM (+28.2%) | ✅ pass |
+| Annual (§2) · core | Look for earnings per share that have increased in each of the last 3 years (not a flash in the pan). | Mar 2023 ₹4.80 → Mar 2024 ₹8.81 → Mar 2025 ₹26.08 → Mar 2026 ₹39.99 | ✅ pass |
+| Annual (§2) · core | Select stocks with 25–50% and higher annual earnings growth rate (the median of outstanding stocks at their early emerging stage: about 36%). | EPS compounded +102.7% a year over 3 years (Mar 2023 ₹4.80 → Mar 2026 ₹39.99) | ✅ pass |
+| Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 51.0% (Mar 2026: profit ₹334 cr on average equity ₹654 cr) | ✅ pass |
+| Annual (§2) | The really superior situations had ROE of 25–50%. | 51.0% | ✅ pass |
+| Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.114 on average from its trend (trend +110.5% a year) | ❌ **fail** |
+
+*The full earnings page: [EarningsGrowthAnalysis/companies/AUGMONT.md](../../EarningsGrowthAnalysis/companies/AUGMONT.md).*
+
+*Sources: the exchanges' daily price and volume files (`PriceVolume/`), the companies' reported results (`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`) and NSE's record of when each result was filed (`QuarterlyResults/NiftyTotalMarket/_result_dates.csv`).*
