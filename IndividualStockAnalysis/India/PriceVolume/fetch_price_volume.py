@@ -205,12 +205,17 @@ def add_members(symbols: list[str]) -> list[str]:
     the company name comes from the constituents file where it is there. Returns those new to the list."""
     have = {r["symbol"]: r for r in read_csv(ADDED_MEMBERS)}
     known = {(r.get("nse_symbol") or "").strip(): r for r in read_csv(CONSTITUENTS)}
+    want = [x.strip().upper() for x in symbols if x.strip()]
+    # outside the constituents file: the ISIN and name from NSE's list of equities. With the ISIN, the run finds the
+    # BSE scrip code, so a company that traded on BSE before it listed on NSE gets that history in the same pass
+    eq = equity_list() if any(s not in have and not (known.get(s) or {}).get("isin") for s in want) else {}
     new = []
-    for s in (x.strip().upper() for x in symbols if x.strip()):
+    for s in want:
         if s in have:
             continue
-        k = known.get(s, {})
-        have[s] = {"symbol": s, "isin": (k.get("isin") or "").strip(), "company": (k.get("company_name") or s).strip(),
+        k, e = known.get(s, {}), eq.get(s, {})
+        have[s] = {"symbol": s, "isin": ((k.get("isin") or "").strip() or e.get("isin", "")),
+                   "company": ((k.get("company_name") or "").strip() or e.get("company") or s),
                    "added_at": dt.date.today().isoformat(), "formerly": ""}
         new.append(s)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -595,24 +600,29 @@ def find_codes(workers: int = 6) -> dict:
 LISTINGS_URL = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
 
 
-def listings() -> dict:
-    """NSE's list of the equities it lists, with each one's date of listing on NSE, written to
-    _listings.csv (symbol, isin, company, series, listed) for the companies of this store."""
+def equity_list() -> dict[str, dict]:
+    """NSE's list of the equities it lists: {symbol: {symbol, isin, company, series, listed}}."""
     st, body = get(LISTINGS_URL, "https://www.nseindia.com/")
     if st != 200 or not body:
         raise SystemExit(f"[price-volume] NSE's list of equities could not be read (HTTP {st})")
-    rows = list(csv.DictReader(io.StringIO(body.decode("utf-8", "replace"))))
     norm = lambda r: {k.strip().upper(): (v or "").strip() for k, v in r.items() if k}       # noqa: E731
-    by_sym, by_isin = {}, {}
-    for r in map(norm, rows):
+    out = {}
+    for r in map(norm, csv.DictReader(io.StringIO(body.decode("utf-8", "replace")))):
         try:
             listed = dt.datetime.strptime(r.get("DATE OF LISTING", ""), "%d-%b-%Y").date().isoformat()
         except ValueError:
             continue
-        rec = {"symbol": r.get("SYMBOL", ""), "isin": r.get("ISIN NUMBER", ""), "company": r.get("NAME OF COMPANY", ""),
-               "series": r.get("SERIES", ""), "listed": listed}
-        by_sym[rec["symbol"]] = rec
-        by_isin[rec["isin"]] = rec
+        out[r.get("SYMBOL", "")] = {"symbol": r.get("SYMBOL", ""), "isin": r.get("ISIN NUMBER", ""),
+                                    "company": r.get("NAME OF COMPANY", ""), "series": r.get("SERIES", ""), "listed": listed}
+    return out
+
+
+def listings() -> dict:
+    """NSE's list of the equities it lists, with each one's date of listing on NSE, written to
+    _listings.csv (symbol, isin, company, series, listed) for the companies of this store."""
+    by_sym = equity_list()
+    by_isin = {r["isin"]: r for r in by_sym.values()}
+    rows = by_sym
     out, missing = [], []
     for m in universe():
         rec = by_sym.get(m["symbol"]) or (by_isin.get(m["isin"]) if m["isin"] else None)
