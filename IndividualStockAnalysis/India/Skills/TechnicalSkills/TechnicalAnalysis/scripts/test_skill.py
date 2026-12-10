@@ -19,6 +19,7 @@ import pytest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import connect as CN                                  # noqa: E402
+import focus as FO                                    # noqa: E402
 import results as RS                                  # noqa: E402
 import settings as T                                  # noqa: E402
 import studies as ST                                  # noqa: E402
@@ -624,10 +625,12 @@ def test_the_report_renders_from_the_records(run):
     recs = sorted(run.recs.values(), key=lambda r: r["symbol"])
     md = run.A.render({"meta": {"as_of": run.as_of, "since": run.since, "latest_quarter": "Sep 2026", "window_from": "2024-09-27",
                                 "dated": ST.dated(recs)}, "companies": recs})
-    for h in ("## 1. Both verdicts, side by side", "## 3. Connection: the earnings before the advance", "## 4. Connection: results as the trigger",
-              "## 5. Connection: from loose to tight (§9)", "## 6. Connection: hold or sell", "## 9. The price trend and the earnings trend",
-              "## 11. Every company"):
+    for h in ("## 1. Both verdicts, side by side", "## 3. The stocks breaking out — and their earnings", "## 4. The stocks whose earnings qualify — their charts",
+              "## 5. Connection: the earnings before the advance", "## 6. Connection: results as the trigger",
+              "## 7. Connection: from loose to tight (§9)", "## 8. Connection: hold or sell", "## 11. The price trend and the earnings trend",
+              "## 13. Every company"):
         assert h in md
+    assert [x.split()[1] for x in md.splitlines() if x.startswith("## ")] == [f"{i}." for i in range(1, 14)]
     assert all(f"[{s}](companies/{s}.md)" in md for s in run.recs)
 
 
@@ -679,7 +682,7 @@ def test_verify_catches_a_tampered_run(run):
 
 
 def test_lead_pattern():
-    A = pytest.importorskip("analyse")
+    import rows as A
     q_old, q_new, form = pat(qualifies=True, since=200), pat(qualifies=True, since=30), pat(stage="forming", qualifies=True)
     one_old, one_new, bad = pat(failed=1, since=90), pat(failed=1, since=10), pat(failed=5, since=1)
     assert A.lead({"patterns": [q_old, q_new, bad], "main": 2}) is q_new
@@ -688,3 +691,223 @@ def test_lead_pattern():
     assert A.lead({"patterns": [bad, pat(failed=3)], "main": 0}) is bad
     assert A.lead({"patterns": [], "main": None}) is None
     assert A.fname("M&M") == "M_M"
+
+
+# ---------------------------------------------------------------- the two closer looks: breakouts → earnings, earnings → charts
+
+def test_volume_trend_is_the_chart_skills_measures():
+    n = 150                                                 # 30 weeks of 5 sessions
+    c = [100.0 + (i % 2) for i in range(n)]                 # odd days close up, even days close down
+    v = [1000.0] * n
+    for i in range(100, n):
+        v[i] = 3000.0 if i % 2 else 1000.0                  # the last 50 sessions: up days trade three times the down days
+    for i in range(140, n):
+        v[i] *= 1.8                                         # the last two weeks: nearly twice as busy (1.5x+ its 10 weeks, under 2x)
+    for i in range(75, 80):
+        v[i] = 9000.0                                       # week 15: big volume, but before the last 13 weeks
+    c[144] = 120.0                                          # week 28 closes up on the week before; week 29 then closes down
+    c[120] = c[119]                                         # two days with the close unchanged: neither up days nor down days
+    assert sum(1 for i in range(100, n) if c[i] == c[i - 1]) == 2
+    b = bars(c, v)
+    vt = CN.volume_trend(b)
+    normal = sum(v[100:]) / 50
+    assert vt["normal"] == int(normal) and vt["breakout_needs"] == round(normal * 1.4)
+    assert vt["recent_vs_before"] == pytest.approx((sum(v[140:]) / 10) / (sum(v[90:140]) / 50))
+    up = sum(v[i] for i in range(100, n) if c[i] > c[i - 1])
+    down = sum(v[i] for i in range(100, n) if c[i] < c[i - 1])
+    assert vt["up_vs_down"] == pytest.approx(up / down) and up / down > 2
+    wk = [sum(v[k * 5:k * 5 + 5]) for k in range(30)]
+    big = [k for k in range(10, 30) if wk[k] >= 1.5 * sum(wk[k - 10:k]) / 10]
+    assert big == [15, 28, 29] and 30 - T.VOLUME_WEEKS > 15                # week 15 is big too, but outside the window
+    assert [k for k in range(10, 30) if wk[k] >= 2 * sum(wk[k - 10:k]) / 10] == [15]     # … and neither of the last two reaches 2x
+    assert vt["up_weeks"] == [b.w_dates[28]] and vt["down_weeks"] == [b.w_dates[29]]
+    assert CN.volume_trend(bars(c[:40], v[:40])) is None    # under 50 sessions: no normal volume
+    short = CN.volume_trend(bars(c[:55], v[:55]))
+    assert short["recent_vs_before"] is None and short["normal"] == int(sum(v[5:55]) / 50)
+
+
+def frec(patterns, sym="X", qualifies=False, below=0.1, **kw):
+    e = {"qualifies": qualifies, "latest": "Sep 2026", "failed_core": [] if qualifies else ["sales_growth", "roe"], "not_judged": [], "_strong": qualifies,
+         "eps_growth": 0.3, "eps_kind": "growth", "sales_growth": 0.1, "sales_kind": "growth", "opm": 16.0, "opm_year_ago": 15.0, "eps_cagr": 0.3, "roe": 0.2,
+         "strengtheners": 4, "strengtheners_judged": 8, "hold": False, "accelerating": False, "one_quarter_decel": False, "lender": False}
+    return {**rec(patterns), "symbol": sym, "company": sym + " Ltd.", "group": "NTM", "industry": "Cement", "earnings": e, "price_history": True,
+            "earnings_state": "qualifies" if qualifies else "weak", "trend": "uptrend", "rs_26w": 0.05, "next_results": None, "today": {"recent": []},
+            "snapshot": {"close": 100.0, "high_52w": 100.0 / (1 - below), "low_52w": 50.0, "below_high": below, "ma10w": 95.0, "ma30w": 90.0},
+            "volume": {"normal": 1200, "breakout_needs": 1680, "recent_vs_before": 0.5, "up_vs_down": 2.0, "up_weeks": ["2026-11-06"], "down_weeks": []},
+            "earnings_checks": [{"key": "sales_growth", "core": True, "result": "FAIL", "measured": "sales +10.0%"},
+                                {"key": "roe", "core": True, "result": "FAIL", "measured": "12.0%"},
+                                {"key": "both_accelerating", "core": False, "result": "FAIL", "measured": "EPS +10% → +20%; sales +5% → +6%"}], **kw}
+
+
+def test_the_stocks_breaking_out():
+    month, week = CP.K.RECENT_BREAKOUT_SESSIONS, T.BREAKING_OUT_SESSIONS
+    inside, outside = pat(since=month, failed=3), pat(since=month + 10, qualifies=True)
+    assert FO.recent_breakout(frec([inside, outside])) is inside          # the month is the ChartPattern skill's own span
+    assert FO.recent_breakout(frec([outside])) is None and FO.recent_breakout(frec([pat(stage="forming")])) is None
+    newer, better = pat(since=2, failed=3), pat(since=15, failed=1)
+    assert FO.recent_breakout(frec([newer, better])) is better            # two in the month: the one passing most core rules
+    same_a, same_b = pat(since=3, failed=2), pat(since=12, failed=2)
+    assert FO.recent_breakout(frec([same_b, same_a])) is same_a           # … then the newer
+    one_base = [pat(since=4, failed=4), pat(since=3, failed=1)]
+    assert FO.recent_breakout(frec(one_base)) is one_base[1]              # one base read as two patterns is one breakout
+    assert FO.is_now(pat(since=week)) and not FO.is_now(pat(since=week + 1)) and not FO.is_now(pat(stage="forming"))
+    recs = [frec([pat(since=9)], "B"), frec([pat(since=2)], "A"), frec([pat(since=200)], "C"), frec([pat(since=9)], "AA")]
+    assert [r["symbol"] for r, _ in FO.breaking_out(recs)] == ["A", "AA", "B"]      # the newest first; C broke out long ago
+    assert [FO.short_by(pat(qualifies=True)), FO.short_by(pat(failed=1)), FO.short_by(pat(failed=2)), FO.short_by(pat(failed=7))] == [0, 1, 2, 3]
+
+
+def test_the_earnings_qualifiers_nearest_a_breakout_first():
+    form = lambda tp, failed=1: {**pat(stage="forming", failed=failed), "to_pivot": tp, "pivot": 100 * (1 + tp)}       # noqa: E731
+    recs = [frec([], "NONE_FAR", True, below=0.4), frec([], "NONE_NEAR", True, below=0.1), frec([pat(since=15)], "BROKE", True),
+            frec([form(0.10)], "BASE_FAR", True), frec([form(0.03)], "BASE_NEAR", True), frec([pat(since=2)], "NOW", True),
+            frec([pat(since=1)], "NOT_EARNINGS", False), frec([form(0.01), pat(since=10)], "BASE_AND_BROKE", True)]
+    assert [r["symbol"] for r in FO.qualifiers(recs)] == ["NOW", "BASE_AND_BROKE", "BASE_NEAR", "BASE_FAR", "BROKE", "NONE_NEAR", "NONE_FAR"]
+    two = frec([{**form(0.2, failed=3), "pattern": "Flat base"}, {**form(0.1, failed=1), "pattern": "Double bottom"}])
+    assert FO.forming(two)["pattern"] == "Double bottom"                  # the forming patterns are one base: the nearest to qualifying
+    assert [p["outcome"]["sessions_since"] for p in FO.year_breakouts(frec([pat(since=90), pat(since=10), pat(stage="forming")]))] == [10, 90]
+
+
+def test_what_a_breakout_will_take():
+    base = {**pat(stage="forming", failed=0, qualifies=False), "to_pivot": 0.10, "pivot": 110.0}
+    base["failed_core"] = []
+    s = FO.needs_line(frec([base], qualifies=True), "uptrend")
+    assert "A close above the pivot ₹110.00" in s and "10.0% above the last close ₹100.00" in s and "within 5%" not in s
+    assert "at least 1,680 shares" in s and "normal volume of 1,200" in s and "3,600+" in s              # 40% above; a major breakout 200% above
+    assert "would qualify" in s and "would not" not in s and s.endswith("The Nifty 500 is in an uptrend today.")
+    near = {**base, "to_pivot": 0.05, "pivot": 105.0, "failed_core": ["rs_in_base", "depth"]}
+    s = FO.needs_line(frec([near], qualifies=True), "correction")
+    assert "(within 5% of the pivot)" in s and "would not qualify as it stands: it fails rs in base, depth" in s and "in a correction today" in s
+    assert "within 5%" not in FO.needs_line(frec([{**near, "to_pivot": 0.0501}]), None)
+    broke = {**pat(since=10, now=0.07), "pivot": 90.0}
+    s = FO.needs_line(frec([broke], qualifies=True), "mixed")
+    assert "already broken out (2026-01-01)" in s and "+7.0% from the pivot ₹90.00" in s and "a mixed phase" in s
+    s = FO.needs_line(frec([{**pat(since=60), "pivot": 90.0}], below=0.2), None)                           # the breakout is not recent: no base to break out of
+    assert "Nothing to break out of yet" in s and "₹125.00 is 25.0% above" in s and "Nifty" not in s
+    assert "already at or above" in FO.needs_line(frec([{**base, "to_pivot": -0.01}]), None)
+
+
+def test_the_earnings_in_words():
+    weak, good = frec([]), frec([], qualifies=True)
+    assert FO.e_verdict(good) == "qualify — every core rule passes" and FO.e_verdict(weak) == "fail 2 core rules"
+    one = frec([])
+    one["earnings"]["failed_core"] = ["roe"]
+    assert FO.e_verdict(one) == "one core rule short"
+    nj = frec([])
+    nj["earnings"].update(failed_core=[], not_judged=["roe"])
+    assert FO.e_verdict(nj).startswith("not judged")
+    none = frec([])
+    none["earnings"]["latest"] = None
+    assert FO.e_verdict(none) == "no results on file" and FO.earnings_lines(none) == ["- **Earnings:** no quarterly results on file."]
+    assert FO.e_failed(weak) == "sales growth: sales +10.0%; ROE: 12.0%" and FO.e_failed(weak, False) == "sales growth; ROE"
+    lines = FO.earnings_lines(weak)
+    assert "Earnings: fail 2 core rules" in lines[0] and "operating margin 16% against 15%" in lines[0] and "4 of the 8" in lines[0]
+    assert lines[1] == "- **The last four quarters:** EPS +10% → +20%; sales +5% → +6%." and lines[2].startswith("- **What fails:** sales growth")
+    assert len(FO.earnings_lines(good)) == 2                              # nothing fails: no such line
+    for flag, word in (("hold", "both accelerating"), ("one_quarter_decel", "one quarter of major deceleration"), ("accelerating", "(accelerating)")):
+        x = frec([])
+        x["earnings"][flag] = True
+        assert word in FO.quarters_line(x)
+    dec = frec([])
+    dec["earnings"]["failed_core"] = ["decelerating"]
+    assert "two quarters of major earnings deceleration" in FO.quarters_line(dec)
+    turn = frec([])
+    turn["earnings"]["eps_cagr"] = None
+    turn["earnings_checks"].append({"key": "annual_growth", "core": True, "result": "pass", "measured": "a loss, then a profit"})
+    assert FO.years_words(turn) == "no 3-year EPS growth rate (a loss, then a profit)" and FO.years_words(weak) == "EPS +30.0% a year over 3 years"
+
+
+def test_the_two_sections_come_from_the_run(run):
+    recs = sorted(run.recs.values(), key=lambda r: r["symbol"])
+    for r in recs:
+        assert {"key", "core", "result", "measured"} == set(r["earnings_checks"][0]) and len(r["earnings_checks"]) >= 15
+        assert r["volume"]["normal"] == r["snapshot"]["avg_volume_50d"]                 # the ChartPattern skill's own normal volume
+        assert abs(r["volume"]["breakout_needs"] - r["snapshot"]["avg_volume_50d"] * 1.4) <= 2
+    A3, A4 = FO.breakouts_section(recs), FO.qualifiers_section(recs, "uptrend")
+    bo, qs = FO.breaking_out(recs), FO.qualifiers(recs)
+    assert f"### 3.4 Every stock breaking out, with its earnings — {len(bo)}" in A3
+    rows = [x for x in A3[A3.index(f"### 3.4 Every stock breaking out, with its earnings — {len(bo)}"):] if x.startswith("| [")]
+    assert len(rows) == len(bo) and all(f"[{r['symbol']}]" in row for (r, _), row in zip(bo, rows))
+    assert [x for x in A4 if x.startswith("#### ")] == [f"#### [{r['symbol']}](companies/{r['symbol']}.md) — {r['company']}" for r in qs + FO.qualifiers(recs, "one_short")]
+    assert "APOLLOHOSP" in [r["symbol"] for r in qs]                      # its earnings qualify
+    block = A4[A4.index(next(x for x in A4 if x.startswith("#### [APOLLOHOSP]"))):]
+    for head in ("- **Where the price is.**", "- **The base forming.**", "- **Breakouts.**", "- **Volume.**", "- **What a breakout will take.**"):
+        assert any(x.startswith(head) for x in block[:10]), head
+    page = (run.out / "companies" / "APOLLOHOSP.md").read_text()
+    assert "**What a breakout will take.**" in page and "**Volume.** Normal volume" in page
+
+
+def test_volume_in_words():
+    r = frec([])
+    r["volume"].update(recent_vs_before=1.25, up_vs_down=1.25, up_weeks=["2026-11-06", "2026-11-13"], down_weeks=["2026-10-09"])
+    s = FO.volume_line(r)
+    assert "1,200 shares a day" in s and "volume is rising" in s and "(more on the way up)" in s
+    assert "2 up weeks on 1.5x+ the 10-week average volume (2026-11-06, 2026-11-13) against 1 such down week (2026-10-09) — accumulation." in s
+    r["volume"].update(recent_vs_before=0.75, up_vs_down=0.8, up_weeks=[], down_weeks=["2026-10-09"])
+    s = FO.volume_line(r)
+    assert "volume is drying up" in s and "(more on the way down)" in s and "— distribution." in s
+    r["volume"].update(recent_vs_before=1.24, up_vs_down=1.24, up_weeks=[], down_weeks=[])
+    s = FO.volume_line(r)
+    assert "about the same" in s and "more on the way" not in s and "neither buying nor selling stands out" in s
+    r["volume"].update(recent_vs_before=0.76, up_vs_down=0.81)
+    assert "about the same" in FO.volume_line(r) and "more on the way" not in FO.volume_line(r)
+    base = {**pat(stage="forming"), "checks": [{"key": "dryup_low", "result": "pass", "measured": "QUIET"}, {"key": "accumulation", "result": "n/a", "measured": "NOT"}]}
+    s = FO.volume_line(frec([base]))
+    assert "Inside the cup with handle (forming) — dry-up near the low: QUIET." in s and "NOT" not in s
+    r["volume"] = None
+    assert FO.volume_line(r) == "- **Volume.** Too little history to measure."
+
+
+def bpat(sym_status="Breakout on 2026-01-01 over the pivot", vol=0.55, **kw):
+    p = pat(**kw)
+    p.update(status=sym_status, pivot=90.0, checks=[{"key": "breakout_volume", "result": "pass" if vol >= 0.4 else "FAIL", "value": vol, "measured": ""}])
+    return p
+
+
+def test_the_breakouts_section_sorts_the_stocks():
+    recs = [frec([bpat(since=3, qualifies=True)], "PASS"), frec([bpat(since=10, failed=1)], "ONE"), frec([bpat(since=7, failed=3)], "EARN", qualifies=True),
+            frec([bpat(since=8, failed=2)], "REST"), frec([bpat(since=100, qualifies=True)], "OLD", qualifies=True)]
+    A = FO.breakouts_section(recs)
+    md = "\n".join(A)
+    part = lambda a, b: [x.split("](")[0].split("[")[1] for x in md.split(a, 1)[1].split(b, 1)[0].splitlines() if x.startswith(("**[", "| ["))]   # noqa: E731
+    assert "**4**, of which **1** broke out in the last 5 sessions" in md
+    assert "### 3.2 Breakouts that pass the chart rules, or are one rule short — 2" in A and part("### 3.2", "### 3.3") == ["PASS", "ONE"]
+    assert "### 3.3 Other breakouts on earnings that qualify or are one rule short — 1" in A and part("### 3.3", "### 3.4") == ["EARN"]
+    assert part("### 3.4", "\n\n## ") == ["PASS", "EARN", "REST", "ONE"]                                    # the newest first
+    assert "| Passes every core chart rule | 0 | 0 | 0 | 1 | 0 | 1 |" in A and "| Three or more short | 1 | 0 | 0 | 0 | 0 | 1 |" in A
+    assert "| **All** | 1 | 0 | 0 | 3 | 0 | 4 |" in A
+    assert "| Earnings qualify | 25.0% | 40.0% |" in A and "| Fail *ROE* — return on equity of 17%+ | 75.0% | 60.0% |" in A
+    block = md.split("**[PASS]", 1)[1].split("**[ONE]", 1)[0]
+    assert "- **Breaking out now — 3 sessions ago:** Cup with handle — Breakout on 2026-01-01 over the pivot. It passes every core chart rule." in block
+    assert "- **Earnings: fail 2 core rules.**" in block and "- **What fails:** sales growth: sales +10.0%; ROE: 12.0%." in block
+    assert "- **Reading:** A breakout without a strong quarter behind it (EPS +30.0% on sales +10.0%); the breakout passes every core chart rule." in block
+    assert "**Broke out — 10 sessions ago:**" in md and "It fails 1 core chart rule: r0." in md
+    row = next(x for x in A if x.startswith("| [EARN]"))
+    assert "| 2026-01-01 | +55.0% | +5.0% | 3 | **qualify** |" in row and "| 16% · 15% |" in row
+    assert "| 2026-01-01 · **now** |" in next(x for x in A if x.startswith("| [PASS]"))
+    assert "| 2: r0, r1 | sales growth, ROE |" in next(x for x in A if x.startswith("| [REST]"))
+    r = frec([bpat(since=3, failed=2, on=True, v=dict(V_STRONG, latest="Sep 2026", sales_growth=0.3, sales_kind="growth"))], "ON")
+    s = FO.at_breakout(r, r["patterns"][0])
+    assert "the latest quarter known that day was Sep 2026 (EPS +80.0%, sales +30.0%); the breakout came 3 sessions after those results — **on the results**." in s
+    r["patterns"][0]["link"].update(estimated=True, sessions_since_results=1, on_results=False)
+    assert "1 session after those results (the results date is an estimate)" in FO.at_breakout(r, r["patterns"][0])
+
+
+def test_verify_checks_the_two_sections(run):
+    import verify as V
+    recs = {s: r for s, r in run.recs.items()}
+    meta = {"as_of": run.as_of, "since": run.since, "latest_quarter": "Sep 2026", "window_from": "2024-09-27", "dated": ST.dated(list(recs.values())), "market_phase": "uptrend"}
+    md = run.A.render({"meta": meta, "companies": sorted(recs.values(), key=lambda r: r["symbol"])})
+    good = V.t9_sections(recs, run.as_of, md)
+    assert good["bad"] == [] and good["volumes"] == 3 and good["qualify"] >= 1
+    block = "#### [APOLLOHOSP]" + md.split("#### [APOLLOHOSP]", 1)[1].split("\n### 4.3", 1)[0].split("\n#### ", 1)[0]
+    assert len(V.t9_sections(recs, run.as_of, md.replace(block, ""), volumes=False)["bad"]) == 1          # a qualifier's chart not written up
+    sym = next(s for s in recs if s in V._listed(md, "### 3.4 ", "## 4. "))
+    row = next(x for x in md.split("### 3.4 ", 1)[1].splitlines() if x.startswith(f"| [{sym}]"))
+    assert len(V.t9_sections(recs, run.as_of, md.replace(row + "\n", ""), volumes=False)["bad"]) == 1    # a breakout left out of the table
+    import copy
+    bad = copy.deepcopy(recs)
+    bad["APOLLOHOSP"]["volume"]["breakout_needs"] += 5
+    assert len(V.t9_sections(bad, run.as_of, md)["bad"]) == 1
+    bad = copy.deepcopy(recs)
+    bad["APOLLOHOSP"]["earnings"]["qualifies"] = False
+    assert V.t9_sections(bad, run.as_of, md, volumes=False)["bad"]

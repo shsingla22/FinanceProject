@@ -79,6 +79,10 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹1,669.90 | ₹1,747.00 | ₹907.40 | 4.4% | ₹1,553.90 | ₹1,251.90 |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 918,918 shares a day. The last 10 sessions averaged 0.83x the 50 before them — about the same. Over those 50 sessions the up days traded 2.21x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-10-09, 2026-10-30) against 0 such down weeks — accumulation. Inside the base on top of base (broke out 2026-10-12) — dry-up near the low: the quietest week near the low (2026-10-01) traded 58.4% of the base's average weekly volume; accumulation: 1 up week(s) on volume ≥ 1.5x the 10-week average (2026-10-09); 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 1 up week(s) on such volume.
+
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,747.00 is 4.6% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 1,286,486 shares — 40% above today's normal volume of 918,918 (a major breakout: 200%+ above, 2,756,754+). The Nifty 500 is in an uptrend today.
+
 **§11 — the time to sell:** +21.5% above the pivot, its RS line at a 52-week high: "the time to sell is when the stock has advanced rapidly, is extended materially from its base and is showing high relative price strength".
 
 **Base on top of base** — the rules, one by one (core rules must all pass for the pattern to qualify):
@@ -143,7 +147,7 @@ Industry: Film Production, Distribution & Exhibition (Entertainment).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹27.37 against ₹10.76 in Sep 2025 — +154.4% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +154.4% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss a year ago, a profit now; Jun 2026 a loss a year ago, a profit now; Sep 2026 +154.4% | ✅ pass |

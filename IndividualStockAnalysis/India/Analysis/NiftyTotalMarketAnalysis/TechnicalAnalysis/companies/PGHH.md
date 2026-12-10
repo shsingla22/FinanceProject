@@ -63,6 +63,10 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹7,059.00 | ₹13,156.00 | ₹6,579.00 | 46.3% | ₹7,019.50 | ₹7,993.43 |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 15,010 shares a day. The last 10 sessions averaged 0.52x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.64x the volume of the down days (more on the way down). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-09-25) — distribution. Inside the flat base (forming) — dry-up near the low: the quietest week near the low (2026-10-30) traded 60.6% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+
+**What a breakout will take.** A close above the pivot ₹7,312.00 — 3.6% above the last close ₹7,059.00 (within 5% of the pivot) — on at least 21,015 shares — 40% above today's normal volume of 15,010 (a major breakout: 200%+ above, 45,030+). Even then the flat base would not qualify as it stands: it fails clear uptrend, prior uptrend, rs in base, rs recovery, rs outperform. The Nifty 500 is in an uptrend today.
+
 **Flat base** — the rules, one by one (core rules must all pass for the pattern to qualify):
 
 | | Rule (from the document) | Measured | Result |
@@ -123,7 +127,7 @@ Industry: Personal Care (Personal Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹60.33 against ₹64.65 in Sep 2025 — -6.7% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -6.7% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -1.9%; Jun 2026 -34.3%; Sep 2026 -6.7% | ❌ **fail** |

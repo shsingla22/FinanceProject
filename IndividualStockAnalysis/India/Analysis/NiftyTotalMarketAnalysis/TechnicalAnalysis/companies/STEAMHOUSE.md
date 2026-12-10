@@ -41,6 +41,10 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹161.93 | ₹186.00 | ₹91.60 | 12.9% | ₹147.84 | — |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 4,027,686 shares a day. Over those 50 sessions the up days traded 1.86x the volume of the down days (more on the way up). In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹186.00 is 14.9% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 5,638,762 shares — 40% above today's normal volume of 4,027,686 (a major breakout: 200%+ above, 12,083,058+). The Nifty 500 is in an uptrend today.
+
 *The full pattern page: [ChartPatternAnalysis/companies/STEAMHOUSE.md](../../ChartPatternAnalysis/companies/STEAMHOUSE.md).*
 
 ## The earnings — the EarningsGrowth skill's verdict
@@ -72,7 +76,7 @@ Industry: Industrial Gases (Chemicals & Petrochemicals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.28 against ₹0.12 in Sep 2025 — +133.3% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +133.3% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

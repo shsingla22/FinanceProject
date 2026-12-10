@@ -72,6 +72,10 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 |---:|---:|---:|---:|---:|---:|
 | ₹2,032.90 | ₹2,040.00 | ₹589.00 | 0.4% | ₹1,761.20 | ₹1,448.47 |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 3,160,972 shares a day. The last 10 sessions averaged 0.45x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 1.55x the volume of the down days (more on the way up). In the last 13 weeks: 1 up week on 1.5x+ the 10-week average volume (2026-10-30) against 0 such down weeks — accumulation. Inside the flat base (broke out 2026-12-08) — dry-up near the low: the quietest week near the low (2026-12-04) traded 92.8% of the base's average weekly volume; accumulation: 0 up week(s) on volume ≥ 1.5x the 10-week average; 0 such down week(s); heavy selling: 0 down week(s) on 2x+ the 10-week average volume; 0 up week(s) on such volume.
+
+**What a breakout will take.** It has already broken out (2026-12-08); the last close is +0.6% from the pivot ₹2,021.50. No new base is forming; the next breakout needs one. The Nifty 500 is in an uptrend today.
+
 **§11:** +0.6% from the pivot, its RS line at a 52-week high — not extended with high RS, so no sell signal by §11.
 
 **Flat base** — the rules, one by one (core rules must all pass for the pattern to qualify):
@@ -135,7 +139,7 @@ Industry: 2/3 Wheelers (Automobiles).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.04 against ₹-4.05 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss now; Jun 2026 a loss now; Sep 2026 a loss a year ago, a profit now | ❌ **fail** |

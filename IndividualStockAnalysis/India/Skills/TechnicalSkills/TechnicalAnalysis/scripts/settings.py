@@ -43,3 +43,13 @@ SMALL_SAMPLE = 20              # a row of a study with fewer cases than this is 
 # Breakouts of one stock within this many sessions of each other are one breakout seen as several patterns (a cup and a
 # flat base over the same weeks): the studies count it once, by the pattern that passes most core rules.
 SAME_BREAKOUT_SESSIONS = 5
+
+# ---------------------------------------------------------------- volume now (for "what a breakout will take")
+
+VOLUME_RECENT = 10             # SKILL: the last two weeks' average daily volume …
+VOLUME_BEFORE = 50             # … against the 50 sessions before them (the ChartPattern skill's "normal" span)
+VOLUME_WEEKS = 13              # SKILL: up weeks and down weeks on big volume (that skill's 1.5x the 10-week average) over the last quarter
+VOLUME_RISING = 1.25           # SKILL: volume is "rising" when the last two weeks average 25%+ over the sessions before (and "drying up" at the
+                               #        ChartPattern skill's own 75%); up days carry "more" volume than down days at the same 25%
+BREAKING_OUT_SESSIONS = 5      # SKILL: a breakout within the last week of sessions is "breaking out now"; the ChartPattern skill's
+                               #        own RECENT_BREAKOUT_SESSIONS (a month) is "broken out recently"

@@ -33,9 +33,11 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import connect as CN                    # noqa: E402
+import focus as FO                      # noqa: E402
 import results as RS                    # noqa: E402
 import settings as T                    # noqa: E402
 import studies as ST                    # noqa: E402
+from rows import co, e_status, eg, fname, lead, link, notes, sg, stage, vs_pivot  # noqa: E402, F401
 from skills import CP, EG, INDIA, load  # noqa: E402
 
 OUT = INDIA / "Analysis" / "NiftyTotalMarketAnalysis" / "TechnicalAnalysis"
@@ -45,10 +47,6 @@ _INDEX: RS.Index | None = None
 E_KEYS = ("latest", "eps", "eps_growth", "eps_kind", "sales_growth", "sales_kind", "opm", "opm_year_ago", "eps_cagr", "roe", "roe_year",
           "qualifies", "failed_core", "not_judged", "strengtheners", "strengtheners_judged", "hold", "accelerating", "winner_70",
           "one_quarter_decel", "lender", "basis", "_strong")
-
-
-def fname(s: str) -> str:
-    return s.replace("&", "_").replace("/", "_")
 
 
 def prepare(as_of_day: dt.date) -> None:
@@ -64,11 +62,6 @@ def prepare(as_of_day: dt.date) -> None:
 
 
 # ---------------------------------------------------------------- one company
-
-def e_status(e: dict) -> str:
-    with EG:
-        return EG.S.status(e)
-
 
 def where_was(b, judged: list, main, session: int) -> str:
     """Where a results day fell against the year's patterns: inside a base, or just before or after a breakout."""
@@ -206,6 +199,7 @@ def company_page(rec: dict, b, c, e: dict, judged: list, main, tl: list, views: 
             A += ["| Last close | 52-week high | 52-week low | Below the high | 10-week average | 30-week average |", "|---:|---:|---:|---:|---:|---:|",
                   f"| ₹{snap['close']:,.2f} | ₹{snap['high_52w']:,.2f} | ₹{snap['low_52w']:,.2f} | {CN.pc(snap['below_high'], False)} | "
                   + (f"₹{snap['ma10w']:,.2f}" if snap["ma10w"] else "—") + " | " + (f"₹{snap['ma30w']:,.2f}" if snap["ma30w"] else "—") + " |", ""]
+        A += FO.page_lines(rec, CP.S._MKT.phase(rec["as_of"]) if b is not None else None)
         if main is not None:
             if main.breakout is not None:
                 A += [CP.S.sell_line(CP.OV.extended(b, main, CP.S._MKT)), ""]
@@ -252,6 +246,8 @@ def run_one(job: tuple) -> dict:
         d["link"] = CN.pattern_link(b, p, tl, views)
         d["hold_or_sell"] = CN.hold_or_sell(d, e)
     trend = CN.price_trend(b) if b is not None else "too little history"
+    with CP:
+        volume = CN.volume_trend(b) if b is not None else None
     in_year = [i for i, d in enumerate(b.dates) if d >= since] if b is not None else []
     marks = [r.session for r in tl if r.session is not None and r.session >= 0 and r.how != RS.ESTIMATED]
     near = sum(1 for i in in_year if any(0 <= i - s <= T.ON_RESULTS_SESSIONS for s in marks))
@@ -260,7 +256,8 @@ def run_one(job: tuple) -> dict:
            "price_history": b is not None, "chart_state": CN.chart_state(pdicts), "earnings_state": CN.earnings_state(e),
            "trend": trend, "alignment": CN.alignment(trend, None if not e["latest"] else bool(e["_strong"])), "rs_26w": rs26,
            "snapshot": snap, "listing": lst, "bounce": bnc, "patterns": pdicts, "main": None if main is None else judged.index(main),
-           "earnings": {k: e[k] for k in E_KEYS}, "today": today, "results": [r.as_dict() for r in tl], "next_results": due,
+           "earnings": {k: e[k] for k in E_KEYS}, "volume": volume,
+           "earnings_checks": [{k: x[k] for k in ("key", "core", "result", "measured")} for x in e["checks"]], "today": today, "results": [r.as_dict() for r in tl], "next_results": due,
            "hold_or_sell": sells[0] if sells else None, "sessions_in_year": len(in_year), "sessions_after_results": near}
     out = Path(out_dir)
     if charts and b is not None:
@@ -279,76 +276,6 @@ def run_one(job: tuple) -> dict:
 
 
 # ---------------------------------------------------------------- the report
-
-def link(sym: str) -> str:
-    return f"[{sym}](companies/{fname(sym)}.md)"
-
-
-def co(r: dict) -> str:
-    return f"{link(r['symbol'])} — {r['company']}"
-
-
-def _newest(ps: list[dict]) -> dict:
-    return min(ps, key=lambda p: (p["stage"] != "forming", p["outcome"]["sessions_since"] if p["stage"] == "breakout" else 0))
-
-
-def lead(r: dict) -> dict | None:
-    """The pattern a company is listed under: the newest that qualifies (one still forming first); with none, the
-    newest that is one core rule short; else the ChartPattern skill's own leading pattern."""
-    q = [p for p in r["patterns"] if p["qualifies"]]
-    if q:
-        return _newest(q)
-    one = [p for p in r["patterns"] if len(p["failed_core"]) == 1]
-    if one:
-        return _newest(one)
-    return r["patterns"][r["main"]] if r["main"] is not None else None
-
-
-def stage(p: dict | None) -> str:
-    if p is None:
-        return "—"
-    return f"breakout {p['breakout_date']}" if p["stage"] == "breakout" else "forming"
-
-
-def vs_pivot(p: dict | None) -> str:
-    if p is None or not p.get("pivot"):
-        return "—"
-    return CN.pc(p["outcome"]["now_vs_pivot"]) if p["stage"] == "breakout" else CN.pc(-p["to_pivot"] / (1 + p["to_pivot"])) if p.get("to_pivot") is not None else "—"
-
-
-def eg(r: dict) -> str:
-    e = r["earnings"]
-    return CN.gtxt(e["eps_growth"], e["eps_kind"]) if e["latest"] else "—"
-
-
-def sg(r: dict) -> str:
-    e = r["earnings"]
-    return CN.gtxt(e["sales_growth"], e["sales_kind"]) if e["latest"] else "—"
-
-
-def notes(r: dict, p: dict | None) -> str:
-    out = []
-    if p is not None:
-        L = p["link"]
-        if L["on_results"]:
-            out.append("breakout on the results")
-        if L["drastic"]:
-            out.append("drastic earnings (§9)")
-        if p.get("hold_or_sell") == "hold":
-            out.append("§11 sell — but **hold on**")
-        elif p.get("hold_or_sell"):
-            out.append("**§11 sell**")
-    e = r["earnings"]
-    if e["hold"] and not any("hold on" in x for x in out):
-        out.append("sales and earnings accelerating")
-    if "decelerating" in e["failed_core"]:
-        out.append("**2 quarters of deceleration**")
-    elif e["one_quarter_decel"]:
-        out.append("1 quarter of deceleration")
-    if (r.get("today") or {}).get("sales_short"):
-        out.append("earnings without sales")
-    return "; ".join(out) or "—"
-
 
 def both_table(rows: list[dict]) -> list[str]:
     if not rows:
@@ -475,10 +402,12 @@ def render(record: dict) -> str:
                  f"{CN.pc(r['snapshot']['below_high'], False) if r['snapshot'] else '—'} | {r['trend']} | {CN.ALIGNMENTS[r['alignment']]} |")
     if not earn_q:
         A.append("| None | | | | | | | | | | | | |")
-    # ---- 3 earnings before the advance
+    # ---- 3 the stocks breaking out, 4 the stocks whose earnings qualify
+    A += [""] + FO.breakouts_section(recs) + FO.qualifiers_section(recs, meta.get("market_phase"))
+    # ---- 5 earnings before the advance
     bs, bq = ST.breakout_study(recs), ST.breakout_study(recs, True)
     nq = ST.next_quarter(recs)
-    A += ["", "## 3. Connection: the earnings before the advance", "",
+    A += ["## 5. Connection: the earnings before the advance", "",
           "*Earnings growth*: \"Large percentage earnings increase per share each winner reported in the latest quarter or the 2 before its "
           "major price advance … three out of 4 showed more than 70% earnings increase in the latest quarter before they took off.\"", "",
           f"Every breakout the ChartPattern skill found in the year, by the EPS growth of the latest quarter **known on the day of the "
@@ -497,9 +426,9 @@ def render(record: dict) -> str:
           "**\"Those that did not show the earnings increase did so in the very next quarter.\"** Of the breakouts that came on EPS growth under "
           f"25% and have had a result since, {nq['weak_with_next']:,}: the next quarter's EPS was up 25%+ in {nq['next_25']:,} "
           f"({CN.pc(nq['next_25'] / nq['weak_with_next'], False) if nq['weak_with_next'] else '—'}).", ""] + outcome_table(nq["rows"], "The next result after the breakout")
-    # ---- 4 results as the trigger
+    # ---- 6 results as the trigger
     tg, rx = ST.trigger_study(recs), ST.reaction_study(recs)
-    A += ["", "## 4. Connection: results as the trigger", "",
+    A += ["", "## 6. Connection: results as the trigger", "",
           f"**Breakouts on the results.** {tg['on_results']:,} of {tg['breakouts']:,} breakouts ({CN.pc(tg['share'], False)}) came within "
           f"{T.ON_RESULTS_SESSIONS} sessions of a results announcement. {CN.pc(tg['chance'], False)} of all trading sessions lie that close to one, "
           f"so chance alone would give that share. Of the {tg['qualifying']} qualifying breakouts, {tg['qualifying_on']} came on the results.", ""
@@ -512,14 +441,14 @@ def render(record: dict) -> str:
     for x in rx:
         A.append(f"| {x['label']}{' †' if x['small'] else ''} | {x['n']:,} | {CN.pc(x['move'])} | {CN.pc(x['up'], False)} | "
                  + (f"{x['volume']:.2f}x" if x["volume"] else "—") + f" | {CN.pc(x['before'])} | {CN.pc(x['after_20'])} | {CN.pc(x['after_60'])} |")
-    # ---- 5 loose to tight
+    # ---- 7 loose to tight
     lt = ST.loose_tight(recs)
-    A += ["", "## 5. Connection: from loose to tight (§9)", "",
+    A += ["", "## 7. Connection: from loose to tight (§9)", "",
           "*Common chart patterns* §9: \"the pattern can tighten later, tight bases, with less volume at the base and improving relative price "
           "strength should be looked for. The drastic increase in earnings is one of the indicators of such a change from loose to tight "
           "patterns.\" The ChartPattern skill could not measure this rule (it reads prices only); here it is measured: a *drastic increase* is "
           "EPS up 40%+ on a year earlier (or a loss turned to profit) in the latest quarter known at the base's end.", "",
-          "Each base counted once (as in section 3; a base still forming is judged on the earnings known today).", "",
+          "Each base counted once (as in section 5; a base still forming is judged on the earnings known today).", "",
           "| At the base's end | Bases | Tight (the tight-weeks rule passes) | Wide and loose (§9's 40% and 6 months) | Median depth | "
           "Pass every core rule |", "|---|---:|---:|---:|---:|---:|"]
     for x in lt:
@@ -537,10 +466,10 @@ def render(record: dict) -> str:
                      f"{', '.join(k.replace('_', ' ') for k in p['failed_core']) or '— (qualifies)'} | {e_status(r['earnings'])} |")
     else:
         A += ["None."]
-    # ---- 6 hold or sell
+    # ---- 8 hold or sell
     hs = [(r, p) for r in recs for p in [next((p for p in sorted(r["patterns"], key=lambda p: p["breakout_date"] or "", reverse=True) if p.get("hold_or_sell")), None)] if p]
     hold = [x for x in hs if x[1]["hold_or_sell"] == "hold"]
-    A += ["", "## 6. Connection: hold or sell", "",
+    A += ["", "## 8. Connection: hold or sell", "",
           "*Common chart patterns* §11: \"Time to sell is when the stock has advanced rapidly, is extended materially from its base and is "
           "showing high relative price strength.\" *Earnings growth*: \"If both sales and earnings growth have accelerated for the last 3 "
           "quarters you should not get impatient and sell, hold on.\" "
@@ -553,20 +482,20 @@ def render(record: dict) -> str:
                 "sell, earnings decelerating": "**§11: time to sell — and 2 quarters of earnings deceleration**"}[p["hold_or_sell"]]
         A.append(f"| {co(r)} | {r['group']} | {p['pattern']} | {p['breakout_date']} | {'yes' if p['qualifies'] else 'no'} | {CN.pc(p['outcome']['now_vs_pivot'])} | "
                  f"{eg(r)} | {sg(r)} | {e_status(r['earnings'])} | {word} |")
-    # ---- 7 warnings under a qualifying pattern
+    # ---- 9 warnings under a qualifying pattern
     qs = [r for r in recs if r["chart_state"] in qual_c]
     dec2 = [r for r in qs if "decelerating" in r["earnings"]["failed_core"]]
     dec1 = [r for r in qs if r["earnings"]["one_quarter_decel"]]
     short = [r for r in qs if (r.get("today") or {}).get("sales_short")]
-    A += ["", "## 7. Connection: earnings warnings under a qualifying pattern", "",
+    A += ["", "## 9. Connection: earnings warnings under a qualifying pattern", "",
           f"Of the {len(qs)} companies with a qualifying pattern in the year:", "",
           f"- **Two quarters of major earnings deceleration** (\"can be trouble for the stock\") — {len(dec2)}: " + (", ".join(link(r["symbol"]) for r in dec2) or "none") + ".",
           f"- **One quarter of major deceleration** (\"wait for 2 quarters\") — {len(dec1)}: " + (", ".join(link(r["symbol"]) for r in dec1) or "none") + ".",
           f"- **Earnings without sales** — EPS up 25%+ but sales up under 20% (\"insist on sales growth and also earnings growth\"; the document's "
           f"Waste Management) — {len(short)}: " + (", ".join(link(r["symbol"]) for r in short) or "none") + "."]
-    # ---- 8 newer stocks
+    # ---- 10 newer stocks
     ys = ST.young_study(recs)
-    A += ["", "## 8. Connection: newer stocks and their earnings (§12)", "",
+    A += ["", "## 10. Connection: newer stocks and their earnings (§12)", "",
           "*Common chart patterns* §12: \"Young growth stocks tend to enjoy fastest earnings between 5-10 years in business.\" By the years "
           "since each company's NSE listing (the nearest measure on file of its years in business):", "",
           "| Listed | Companies | Median EPS growth, latest quarter | Median EPS growth a year, 3 years | Strong latest quarter | Earnings qualify | "
@@ -575,12 +504,12 @@ def render(record: dict) -> str:
         A.append(f"| {x['label']}{' †' if x['small'] else ''} | {x['n']} | {CN.pc(x['eps'])} | {CN.pc(x['cagr'])} | {CN.pc(x['strong'], False)} | "
                  f"{CN.pc(x['qualify'], False)} | {CN.pc(x['pattern'], False)} |")
     A += ["", reading_8(ys)]
-    # ---- 9 trend against trend
+    # ---- 11 trend against trend
     al = ST.alignments(recs)
     ahead = sorted([r for r in recs if r["alignment"] == "earnings_ahead" and r["earnings_state"] in ("qualifies", "one_short")],
                    key=lambda r: (es.index(r["earnings_state"]), r["snapshot"]["below_high"] if r["snapshot"] else 9))
     price_first = _by_recent([r for r in recs if r["alignment"] == "price_ahead" and r["chart_state"] in qual_c])
-    A += ["", "## 9. The price trend and the earnings trend", "",
+    A += ["", "## 11. The price trend and the earnings trend", "",
           "Each stock's own trend on the last day (*uptrend*: the close above its 30-week average and that average rising — as the ChartPattern "
           "skill reads the market's phase) beside its latest quarter (*strong*: EPS up 25%+ on sales up 20%+).", "",
           "| | Companies | |", "|---|---:|---|",
@@ -597,20 +526,20 @@ def render(record: dict) -> str:
         A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {eg(r)} | {sg(r)} | {e_status(r['earnings'])} | {r['trend']} | "
                  f"{CN.pc(r['snapshot']['below_high'], False) if r['snapshot'] else '—'} | {p['pattern'] if p else 'none'} | {stage(p)} |")
     if len(ahead) > 60:
-        A.append(f"| … and {len(ahead) - 60} more (section 11) | | | | | | | | | |")
+        A.append(f"| … and {len(ahead) - 60} more (section 13) | | | | | | | | | |")
     A += ["", f"**Price ahead of the earnings, under a qualifying pattern** ({len(price_first)}) — the chart qualifies; the latest quarter is not strong:", "",
           ] + (["| Company | Group | Pattern | Stage | Last close vs pivot | EPS, latest quarter | Sales | Earnings |", "|---|---|---|---|---:|---:|---:|---|"]
                if price_first else ["None."])
     for r in price_first:
         p = lead(r)
         A.append(f"| {co(r)} | {r['group']} | {p['pattern']} | {stage(p)} | {vs_pivot(p)} | {eg(r)} | {sg(r)} | {e_status(r['earnings'])} |")
-    # ---- 10 method
-    A += ["", "## 10. How the connections are read", "",
+    # ---- 12 method
+    A += ["", "## 12. How the connections are read", "",
           "Every rule of the two skills is in their own `HOW_THE_SKILL_WORKS.md`; what this skill adds is in "
           "`Skills/TechnicalSkills/TechnicalAnalysis/HOW_THE_SKILL_WORKS.md`. In short:", "", "| Connection | Measured as |", "|---|---|"]
     A += [f"| {a} | {b} |" for a, b in METHOD]
-    # ---- 11 every company
-    A += ["", "## 11. Every company", "",
+    # ---- 13 every company
+    A += ["", "## 13. Every company", "",
           "| Company | Group | Pattern | Stage | Chart | EPS, latest quarter | Sales | Earnings | Price trend | Price and earnings |", "|---|---|---|---|---|---:|---:|---|---|---|"]
     short_c = {"qualifies_now": "**qualifies now**", "qualified_earlier": "**qualified earlier**", "one_short": "one rule short", "pattern": "fails more", "none": "no pattern"}
     for r in sorted(recs, key=lambda r: r["symbol"]):
@@ -716,6 +645,7 @@ def main() -> None:
     latest_q = Counter(r["earnings"]["latest"] for r in recs if r["earnings"]["latest"]).most_common(1)
     window_from = ""                       # the first week of the window, read off the longest price history
     with CP:
+        phase = CP.S._MKT.phase(as_of)
         for r in recs:
             if r["price_history"]:
                 w = CP.D.load(r["symbol"], as_of).w_dates
@@ -723,7 +653,7 @@ def main() -> None:
                     window_from = w[len(w) - T.SHOW_WEEKS]
                     break
     record = {"meta": {"as_of": as_of, "since": since, "companies": len(recs), "run_at": dt.datetime.now().isoformat(timespec="seconds"),
-                       "latest_quarter": latest_q[0][0] if latest_q else "", "window_from": window_from, "dated": ST.dated(recs)},
+                       "latest_quarter": latest_q[0][0] if latest_q else "", "window_from": window_from, "dated": ST.dated(recs), "market_phase": phase},
               "companies": recs}
     with gzip.open(out / LATEST, "wt", encoding="utf-8") as fh:
         json.dump(record, fh, default=str, ensure_ascii=False)

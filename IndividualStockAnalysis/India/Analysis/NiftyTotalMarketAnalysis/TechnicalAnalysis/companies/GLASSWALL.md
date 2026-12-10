@@ -41,6 +41,10 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹254.00 | ₹317.90 | ₹185.20 | 20.1% | ₹248.11 | — |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 3,313,782 shares a day. Over those 50 sessions the up days traded 1.20x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 0 such down weeks — neither buying nor selling stands out.
+
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹317.90 is 25.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 4,639,296 shares — 40% above today's normal volume of 3,313,782 (a major breakout: 200%+ above, 9,941,346+). The Nifty 500 is in an uptrend today.
+
 *The full pattern page: [ChartPatternAnalysis/companies/GLASSWALL.md](../../ChartPatternAnalysis/companies/GLASSWALL.md).*
 
 ## The earnings — the EarningsGrowth skill's verdict
@@ -70,7 +74,7 @@ Industry: Other Construction Materials (Other Construction Materials).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.25 against ₹2.58 in Sep 2025 — +26.0% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +26.0% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

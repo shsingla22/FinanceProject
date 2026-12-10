@@ -108,6 +108,33 @@ def alignment(trend: str, strong: bool | None) -> str:
     return "price_ahead" if trend == "uptrend" else "neither"
 
 
+# ---------------------------------------------------------------- volume now
+
+def volume_trend(b) -> dict | None:
+    """Volume on the last day, in the ChartPattern skill's own measures: *normal* volume (the average of the last 50
+    sessions) and what a breakout tomorrow would need over it ("at least 40-50% above normal"); the last two weeks
+    against the 50 sessions before them; the volume traded on up days against down days over those 50 sessions; and,
+    over the last quarter, the up weeks and the down weeks on 1.5x+ the 10-week average (that skill's accumulation
+    and distribution weeks)."""
+    K, n = CP.K, len(b) - 1
+    normal = b.avg_volume(n + 1, K.NORMAL_VOL_SESSIONS)
+    if not normal:
+        return None
+    r, w = T.VOLUME_RECENT, T.VOLUME_BEFORE
+    before = b.avg_volume(n + 1 - r, w)
+    a = n + 1 - K.NORMAL_VOL_SESSIONS
+    up = float(b.v[a:n + 1][b.c[a:n + 1] > b.c[a - 1:n]].sum()) if a >= 1 else 0.0
+    down = float(b.v[a:n + 1][b.c[a:n + 1] < b.c[a - 1:n]].sum()) if a >= 1 else 0.0
+    acc, dist, k1 = [], [], int(b.wk[n])
+    for k in range(max(1, k1 - T.VOLUME_WEEKS + 1), k1 + 1):
+        avg = b.week_avg_volume(k, 10)
+        if avg and b.w_v[k] >= K.ACCUM_VOL * avg:
+            (acc if b.w_c[k] > b.w_c[k - 1] else dist).append(b.w_dates[k])
+    return {"normal": int(normal), "breakout_needs": int(round(normal * (1 + K.BREAKOUT_VOL_MIN))),
+            "recent_vs_before": float(b.v[n + 1 - r:n + 1].mean() / before) if before else None,
+            "up_vs_down": up / down if down else None, "up_weeks": acc, "down_weeks": dist}
+
+
 # ---------------------------------------------------------------- 1, 2, 3, 5: one pattern and the earnings
 
 def pattern_link(b, p, tl: list[Result], views: list[dict | None]) -> dict:

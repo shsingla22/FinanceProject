@@ -41,6 +41,10 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹149.78 | ₹172.29 | ₹111.55 | 13.1% | ₹132.46 | — |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 1,949,669 shares a day. The last 10 sessions averaged 1.14x the 50 before them — about the same. Over those 50 sessions the up days traded 1.68x the volume of the down days (more on the way up). In the last 13 weeks: 2 up weeks on 1.5x+ the 10-week average volume (2026-11-20, 2026-12-04) against 0 such down weeks — accumulation.
+
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹172.29 is 15.0% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 2,729,537 shares — 40% above today's normal volume of 1,949,669 (a major breakout: 200%+ above, 5,849,007+). The Nifty 500 is in an uptrend today.
+
 *The full pattern page: [ChartPatternAnalysis/companies/LEAPIND.md](../../ChartPatternAnalysis/companies/LEAPIND.md).*
 
 ## The earnings — the EarningsGrowth skill's verdict
@@ -72,7 +76,7 @@ Industry: Diversified Commercial Services (Commercial Services & Supplies).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹0.40 against ₹0.27 in Sep 2025 — +48.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +48.1% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |

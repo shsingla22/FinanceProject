@@ -22,6 +22,20 @@ earnings behind it.
 | **The earnings known on a day** | The EarningsGrowth skill's quarterly rules run on only the quarters announced by that day — so a breakout is read against what was known then, never a later result | `scripts/results.py` |
 | **Both verdicts side by side** | Every company by chart (a qualifying pattern now · earlier in the year · one rule short · failing more · none) and by earnings (qualify · one rule short · strong quarter only · not strong) | the two skills' own records |
 
+## The two closer looks
+
+Each skill's finds, read by the other skill (`scripts/focus.py`; sections 3 and 4 of the report):
+
+| | Which stocks | What is said of each |
+|---|---|---|
+| **The stocks breaking out — and their earnings** | every company with a breakout in the last 21 sessions (the ChartPattern skill's own span for a *recent* breakout); those of the last 5 sessions are marked *breaking out now* (Skill: one week). A base read as several patterns is counted once | the EarningsGrowth verdict, the latest quarter, the last three quarters, margin, 3-year growth, ROE, every core earnings rule that fails, whether the breakout came on the results, and when the next results are due — in a table for all of them, and written out (each failing rule with what was measured; the earnings known on the breakout day) for the breakouts that pass the chart rules or miss by one, and for those on earnings that qualify or miss by one |
+| **The stocks whose earnings qualify — their charts** | every company whose earnings pass every core rule of the EarningsGrowth skill, and after them those that miss by one core rule | where the price is (52-week high, 10- and 30-week averages, trend, relative strength); the base forming, in the ChartPattern skill's words, with each core rule it fails and what was measured; the year's breakouts and whether one is happening now; the volume trends; and **what a breakout will take** — a close above the pivot, on volume 40% above normal (the number of shares, as normal volume stands today), and the core rules the base still fails |
+
+*Volume trends* are the ChartPattern skill's own measures taken on the last day: normal volume (the 50-session
+average); the last 10 sessions against the 50 before them (Skill: *rising* at 1.25x, *drying up* at that skill's
+0.75x); the volume of up days against down days over the 50 sessions; and the up weeks and down weeks on 1.5x+ the
+10-week average over the last 13 weeks (that skill's accumulation weeks).
+
 ## The connections
 
 Each is a link one of the two documents states; the number is the document's where it gives one, else this skill's
@@ -61,7 +75,7 @@ python3 fetch_result_dates.py                # the days not yet read from NSE's 
 python3 fetch_result_dates.py --derive       # only work the dates out again from the filings on file (no network)
 
 cd ../Skills/TechnicalSkills/TechnicalAnalysis/scripts
-python3 -m pytest -q test_skill.py           # 66 tests, offline
+python3 -m pytest -q test_skill.py           # 75 tests, offline
 python3 analyse.py                           # every company → the report, a page and a chart each (about 4 minutes)
 python3 analyse.py --only TDPOWERSYS,RUBICON # just these pages and charts (the report still covers everyone)
 python3 verify.py                            # checks of the run (exit 1 on a hard failure)
@@ -74,29 +88,32 @@ with their last scans when those are of the same day.
 Output, in `Analysis/NiftyTotalMarketAnalysis/TechnicalAnalysis/`:
 
 - `TECHNICAL_ANALYSIS_REPORT.md` — both verdicts side by side; where the two skills agree (both qualify; a qualifying
-  pattern on strong earnings; earnings that qualify without a chart yet); one section per connection; every company.
+  pattern on strong earnings; earnings that qualify without a chart yet); the stocks breaking out, with their earnings;
+  the stocks whose earnings qualify or miss by one rule, with their charts; one section per connection; every company.
 - `companies/{SYMBOL}.md` — the chart; the pattern and the earnings in sentences; each result and the price; price trend
   against earnings trend; every pattern of the year with the earnings known at the time; then the ChartPattern verdict
-  and the EarningsGrowth verdict, rule by rule.
+  (with the volume now and what a breakout will take) and the EarningsGrowth verdict, rule by rule.
 - `charts/{SYMBOL}.png` — the chart.
 - `_technical.csv` — one row per company; `technical_latest.json.gz` — the full record.
 - `TECHNICAL_ANALYSIS_EVAL.md`, `_eval.json` — the evaluation.
 
 ## Testing
 
-- `scripts/test_skill.py` (66 tests, offline): the two skills loaded side by side without their same-named modules
+- `scripts/test_skill.py` (75 tests, offline): the two skills loaded side by side without their same-named modules
   colliding; the first tradable session for a filing before the close, at it, after it, on a weekend, with no time;
   the reaction arithmetic on made-up bars; the earnings as known after each quarter, on the EarningsGrowth skill's own
   made-up company; that a pattern is never read against a result announced after its breakout; the five-session
   boundary of *on the results*; each state and grade at its threshold; the counting of the studies (one base counted
   once, estimated dates left out); the dating of results from filings (each of the four routes, a postponed meeting, a
-  newspaper copy, another quarter's filing); and one run end to end on three companies, compared with the two skills'
-  own output.
-- `evals/mutate.py` changes each number and each rule in turn (84 changes) in a copy of the scripts; a test fails on
+  newspaper copy, another quarter's filing); the two closer looks (which stocks are breaking out; the order of the
+  earnings qualifiers; the volume measures on made-up bars; what a breakout will take, at each of its edges); and one
+  run end to end on three companies, compared with the two skills' own output.
+- `evals/mutate.py` changes each number and each rule in turn (130 changes) in a copy of the scripts; a test fails on
   every one.
 - `scripts/verify.py` checks a run against things its code did not decide: a page and a chart for every company; the
   patterns equal the ChartPattern skill's last scan and the earnings the EarningsGrowth skill's; every dated result
   falls after its quarter's end and in order; no pattern is read against a result not yet announced (re-worked from
   the announcement times by separate code); today's view equals the EarningsGrowth record; each price reaction
-  re-worked from the bars; and the report's counts against a recount.
+  re-worked from the bars; the report's counts against a recount; and that the two closer looks list the right
+  companies, with the volume a breakout needs re-worked from the price files.
 - The chart's two growth colours are checked as a pair for colour-blind separation (`evals/palette.txt`).

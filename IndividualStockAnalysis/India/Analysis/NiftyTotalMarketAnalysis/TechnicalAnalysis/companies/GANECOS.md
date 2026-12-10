@@ -49,6 +49,10 @@ Each quarter's results on the first session that could trade on them (published 
 |---:|---:|---:|---:|---:|---:|
 | ₹861.60 | ₹1,268.00 | ₹653.55 | 32.0% | ₹924.70 | ₹992.17 |
 
+**Volume.** Normal volume (the average of the last 50 sessions) is 77,069 shares a day. The last 10 sessions averaged 0.67x the 50 before them — volume is drying up. Over those 50 sessions the up days traded 0.85x the volume of the down days. In the last 13 weeks: 0 up weeks on 1.5x+ the 10-week average volume against 1 such down week (2026-11-08) — distribution.
+
+**What a breakout will take.** Nothing to break out of yet: no base is forming. The 52-week high ₹1,268.00 is 47.2% above the last close; a base has to form first, and its breakout would need a close above its pivot on at least 107,898 shares — 40% above today's normal volume of 77,069 (a major breakout: 200%+ above, 231,207+). The Nifty 500 is in an uptrend today.
+
 *The full pattern page: [ChartPatternAnalysis/companies/GANECOS.md](../../ChartPatternAnalysis/companies/GANECOS.md).*
 
 ## The earnings — the EarningsGrowth skill's verdict
@@ -84,7 +88,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹10.48 against ₹-0.19 in Sep 2025 — a loss a year ago, a profit now | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss a year ago, a profit now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -7.2%; Jun 2026 +156.6%; Sep 2026 a loss a year ago, a profit now | ❌ **fail** |

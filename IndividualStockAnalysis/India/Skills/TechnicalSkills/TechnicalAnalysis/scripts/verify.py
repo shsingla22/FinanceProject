@@ -18,9 +18,12 @@ verify.py — checks of the last run (analyse.py) against things its own code di
   T7 reactions       the price's move on each result, re-worked here from the bars and the index by a separate few lines
   T8 the report      the counts the report prints (both qualify; the table of states) equal a recount of the records;
                      _technical.csv has one row per company with the same states
+  T9 closer looks    section 3 lists exactly the companies with a breakout in the ChartPattern skill's last month, and
+                     section 4 exactly those whose earnings qualify or are one core rule short (recounted here from the
+                     records, without the report's code); the volume a breakout needs is re-worked from the price files
 
   python3 verify.py                → TECHNICAL_ANALYSIS_EVAL.md and _eval.json beside the report
-Exit code 1 when a hard check fails (T1, T2, T3, T5, T6, T7 or T8).
+Exit code 1 when a hard check fails (T1, T2, T3, T5, T6, T7, T8 or T9).
 """
 from __future__ import annotations
 
@@ -339,6 +342,56 @@ def t8_report(recs: dict[str, dict]) -> dict:
     return {"both_qualify": both, "bad": bad}
 
 
+# ---------------------------------------------------------------- T9
+
+def _listed(md: str, start: str, end: str) -> list[str]:
+    """The companies a part of the report lists, in order: the links at the head of its table rows and write-ups."""
+    part = md.split(start, 1)[1].split(end, 1)[0] if start in md else ""
+    return re.findall(r"^(?:\| |#### |\*\*)\[([^\]]+)\]\(companies/", part, flags=re.M)
+
+
+def t9_sections(recs: dict[str, dict], as_of: str, md: str | None = None, volumes: bool = True) -> dict:
+    bad = []
+    md = (A.OUT / A.REPORT).read_text() if md is None else md
+    with CP:
+        month, more = CP.K.RECENT_BREAKOUT_SESSIONS, 1 + CP.K.BREAKOUT_VOL_MIN
+    want = {s for s, r in recs.items() if any(p["stage"] == "breakout" and p["outcome"]["sessions_since"] <= month for p in r["patterns"])}
+    got = _listed(md, "### 3.4 ", "## 4. ")
+    if set(got) != want or len(got) != len(want):
+        bad.append(f"section 3.4 lists {len(got)} companies; {len(want)} have a breakout in the last {month} sessions "
+                   f"(not listed: {sorted(want - set(got))[:10]}; listed without one: {sorted(set(got) - want)[:10]})")
+    m = re.search(r"### 3\.4 [^\n]*— (\d+)\n", md)
+    if not m or int(m.group(1)) != len(want):
+        bad.append(f"the heading of 3.4 says {m.group(1) if m else '?'}; a recount gives {len(want)}")
+    written = set(_listed(md, "### 3.2 ", "### 3.4 "))
+    if not written <= want:
+        bad.append(f"sections 3.2–3.3 write up companies with no recent breakout: {sorted(written - want)[:10]}")
+    groups = (("4.1", "4.2", "4.3", {s for s, r in recs.items() if r["earnings"]["qualifies"]}, "qualify"),
+              ("4.3", "4.4", "## 5. ", {s for s, r in recs.items() if r["earnings"]["latest"] and not r["earnings"]["qualifies"]
+                                        and len(r["earnings"]["failed_core"]) == 1}, "are one core rule short"))
+    for table, blocks, end, who, word in groups:
+        rows, one_by_one = _listed(md, f"### {table} ", f"### {blocks} "), _listed(md, f"### {blocks} ", end if end.startswith("#") else f"### {end} ")
+        for name, xs in ((table, rows), (blocks, one_by_one)):
+            if set(xs) != who or len(xs) != len(who):
+                bad.append(f"section {name} lists {len(xs)} companies; the earnings of {len(who)} {word} "
+                           f"(not listed: {sorted(who - set(xs))[:10]}; listed in error: {sorted(set(xs) - who)[:10]})")
+    worked = 0
+    if volumes:
+        with CP:
+            for s, r in recs.items():
+                v = r.get("volume")
+                b = CP.D.load(s, as_of) if r["price_history"] else None
+                if b is None or len(b) < 50:
+                    if v:
+                        bad.append(f"{s}: a normal volume without 50 sessions of prices")
+                    continue
+                normal = sum(float(x) for x in b.v[-50:]) / 50
+                worked += 1
+                if not v or abs(v["normal"] - normal) > 1 or abs(v["breakout_needs"] - normal * more) > 1:
+                    bad.append(f"{s}: normal volume {v and v['normal']}, a breakout needs {v and v['breakout_needs']}; worked again {normal:,.0f} and {normal * more:,.0f}")
+    return {"breaking_out": len(want), "qualify": len(groups[0][3]), "one_short": len(groups[1][3]), "volumes": worked, "bad": bad}
+
+
 # ---------------------------------------------------------------- run
 
 def evaluate() -> dict:
@@ -355,12 +408,13 @@ def evaluate() -> dict:
     days = sorted(d for d in index if d <= as_of)
     return {"as_of": as_of, "run_at": record["meta"]["run_at"], "checked_at": dt.datetime.now().isoformat(timespec="seconds"),
             "t1": t1_coverage(recs, universe), "t2": t2_patterns(recs, as_of), "t3": t3_earnings(recs), "t4": t4_dates(recs),
-            "t5": t5_lookahead(recs, days), "t6": t6_today(recs), "t7": t7_reactions(recs, index), "t8": t8_report(recs)}
+            "t5": t5_lookahead(recs, days), "t6": t6_today(recs), "t7": t7_reactions(recs, index), "t8": t8_report(recs),
+            "t9": t9_sections(recs, as_of)}
 
 
 def hard_fails(ev: dict) -> list[str]:
     out = []
-    for k, field in (("t1", "gaps"), ("t2", "diffs"), ("t3", "diffs"), ("t5", "bad"), ("t6", "bad"), ("t7", "bad"), ("t8", "bad")):
+    for k, field in (("t1", "gaps"), ("t2", "diffs"), ("t3", "diffs"), ("t5", "bad"), ("t6", "bad"), ("t7", "bad"), ("t8", "bad"), ("t9", "bad")):
         if ev[k].get(field):
             out.append(k.upper())
     return out
@@ -379,7 +433,7 @@ def _res(xs: list | None, skipped: str | None = None) -> str:
 
 
 def render(ev: dict) -> str:
-    t1, t2, t3, t4, t5, t6, t7, t8 = (ev[f"t{i}"] for i in range(1, 9))
+    t1, t2, t3, t4, t5, t6, t7, t8, t9 = (ev[f"t{i}"] for i in range(1, 10))
     how = t4["how"]
     routes = (f"; a named filing and a board meeting's outcome fall on the same day in {t4['routes_agree']:,} of {t4['both_routes']:,} quarters "
               f"that have both ({t4['routes_agree'] / t4['both_routes']:.1%})" if t4.get("both_routes") else "")
@@ -400,6 +454,8 @@ def render(ev: dict) -> str:
           f"| T6 today's view | the earnings as known today = the EarningsGrowth skill's record | {_res(t6['bad'])} — {t6['companies']:,} companies compared |",
           f"| T7 reactions | the price's move on each result, worked again | {_res(t7['bad'])} — {t7['reactions']:,} results re-worked |",
           f"| T8 the report | the report's counts and `_technical.csv` = a recount of the records | {_res(t8['bad'])} — {t8['both_qualify']} qualify on both |",
+          f"| T9 the two closer looks | sections 3 and 4 list the right companies; the volume a breakout needs, worked again | {_res(t9['bad'])} — "
+          f"{t9['breaking_out']} breaking out, {t9['qualify']} whose earnings qualify, {t9['one_short']} one rule short; {t9['volumes']:,} volumes re-worked |",
           ""]
     A_ += ["## T1 — gaps", ""] + _lines(t1["gaps"]) + [""]
     A_ += ["## T2 — patterns that differ from the ChartPattern skill's scan", ""] + ([f"- not checked: {t2['skipped']}"] if t2.get("skipped") else _lines(t2["diffs"])) + [""]
@@ -417,6 +473,7 @@ def render(ev: dict) -> str:
         + (", ".join(t6["not_yet_announced"]) or "none") + ".", ""]
     A_ += ["## T7 — reactions that do not re-work", ""] + _lines(t7["bad"]) + [""]
     A_ += ["## T8 — the report against the records", ""] + _lines(t8["bad"]) + [""]
+    A_ += ["## T9 — the two closer looks against the records and the price files", ""] + _lines(t9["bad"]) + [""]
     return "\n".join(A_)
 
 

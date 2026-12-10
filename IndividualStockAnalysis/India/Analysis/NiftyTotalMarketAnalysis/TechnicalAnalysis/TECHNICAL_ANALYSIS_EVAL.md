@@ -1,6 +1,6 @@
-# Technical analysis — evaluation (2026-12-09)
+# Technical analysis — evaluation (2026-12-10)
 
-Checks of the run of 2026-12-09 (prices to 2026-12-08) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
+Checks of the run of 2026-12-10 (prices to 2026-12-08) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
 
 | Check | What | Result |
 |---|---|---|
@@ -12,6 +12,7 @@ Checks of the run of 2026-12-09 (prices to 2026-12-08) against things its own co
 | T6 today's view | the earnings as known today = the EarningsGrowth skill's record | ✅ pass — 1,254 companies compared |
 | T7 reactions | the price's move on each result, worked again | ✅ pass — 11,511 results re-worked |
 | T8 the report | the report's counts and `_technical.csv` = a recount of the records | ✅ pass — 2 qualify on both |
+| T9 the two closer looks | sections 3 and 4 list the right companies; the volume a breakout needs, worked again | ✅ pass — 324 breaking out, 31 whose earnings qualify, 89 one rule short; 1,254 volumes re-worked |
 
 ## T1 — gaps
 
@@ -54,5 +55,9 @@ Not compared — a quarter is on file whose announcement is dated after the last
 - none
 
 ## T8 — the report against the records
+
+- none
+
+## T9 — the two closer looks against the records and the price files
 
 - none

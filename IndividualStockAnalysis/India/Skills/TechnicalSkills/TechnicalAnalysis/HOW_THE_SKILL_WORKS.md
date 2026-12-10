@@ -212,6 +212,48 @@ below it and it lower; else **sideways**. Beside a strong latest quarter this gi
 both rising*; *earnings ahead of the price* (a strong quarter the price trend does not show — where a base may be
 forming); *price ahead of the earnings*; *neither*.
 
+## The two closer looks
+
+Sections 3 and 4 of the report take what one skill finds and read it with the other (`scripts/focus.py`, from the
+records; nothing is judged again).
+
+**The stocks breaking out — and their earnings (section 3).** A company is in it when the ChartPattern skill shows a
+breakout in the last 21 sessions — that skill's own `RECENT_BREAKOUT_SESSIONS`, the span its report calls a recent
+breakout; a breakout of the last 5 sessions is *breaking out now* (this skill's `BREAKING_OUT_SESSIONS`, one week). Where
+the month holds several — one base read as several patterns, or two bases — the company is listed once, under the one
+that passes most core rules, then the newest. For each, the EarningsGrowth skill's record is set beside
+the breakout: the verdict; the latest quarter's EPS, sales and margin; the last quarters' growth; the 3-year rate and
+ROE; and every core rule that fails, by a short name the section's first table explains (*EPS growth*, *one-offs*,
+*operating profit*, *margin*, *profit vs sales*, *sales growth*, *deceleration*, *industry group*, *EPS each year*,
+*3-year growth*, *ROE*). That table also sets the breaking-out stocks against all companies: the share whose earnings
+qualify, the share with a strong latest quarter, and the share failing each rule. The breakouts that pass every core
+chart rule or miss by one, and those on earnings that qualify or miss by one, are written out — each failing rule with
+what the EarningsGrowth skill measured, and the earnings known on the day of the breakout (`results.view`, so nothing
+announced later); every other breakout has its row in the table.
+
+**The stocks whose earnings qualify — their charts (section 4).** Every company whose earnings pass every core rule,
+and after them those that pass all but one (with the rule and what was measured). Those nearest a breakout come first:
+breaking out now; then a base forming, the nearest to its pivot first; then a breakout earlier in the month; then the
+rest by distance from the 52-week high. Each is written out in five lines, all from the ChartPattern skill's record:
+
+- *where the price is* — the last close against the 52-week high and the 10- and 30-week averages, the trend, the
+  six-month change in the relative-strength line;
+- *the base forming* — that skill's own sentence for the pattern (stage, pivot, distance), its start, depth and low,
+  and each core rule it fails with what was measured; other readings of the same weeks are named;
+- *breakouts* — the year's, each base once, the newest with its volume against normal (enough, or short of the 40% a
+  breakout needs), the best and the last close against the pivot, and §11's extension; whether one is happening now;
+- *volume* — `connect.volume_trend`, the ChartPattern skill's measures taken on the last day: normal volume (the
+  average of the last 50 sessions); the last 10 sessions against the 50 before them (*rising* at 1.25x — Skill —
+  *drying up* at that skill's 0.75x); the volume of up days against down days over the 50 sessions; the up weeks and
+  the down weeks on 1.5x+ the 10-week average over the last 13 weeks; and, inside the base, that skill's dry-up,
+  accumulation and heavy-selling rules as measured;
+- *what a breakout will take* — a close above the pivot (how far above the last close; within 5% is *near the
+  pivot*, that skill's `NEAR_PIVOT`); on at least 1.4 times normal volume, given as a number of shares ("volume should
+  be at least 40-50% above normal"; a major breakout 200%+ above); and the core rules the base fails as it stands, so
+  that a breakout would or would not qualify. Normal volume moves each day, so the number is today's. With no base
+  forming the line says so: the stock has either broken out already or has nothing to break out of yet. The Nifty
+  500's phase today closes the line.
+
 ## Counting: one base, once
 
 The ChartPattern skill can read the same weeks as several patterns — a cup with handle and a double bottom that break
@@ -244,7 +286,7 @@ beyond is written at the edge. The two growth colours were checked as a pair for
 
 Three layers, as in the other two skills.
 
-**Tests** — `scripts/test_skill.py`, 66 offline tests:
+**Tests** — `scripts/test_skill.py`, 75 offline tests:
 
 - *the loader*: each skill keeps its own `config`, `data`, `rules`; nesting and leaving restore what was there;
 - *first tradable session*: 13:26 → that day; 15:29:59 → that day; 15:30:00 and 17:11 → the next; a Saturday → Monday;
@@ -264,13 +306,18 @@ Three layers, as in the other two skills.
   quarter;
 - *result dates*: each of the four routes, a postponed meeting, a resubmission, a newspaper copy, another quarter's
   filing, a filing 150 days late, a meeting nearer the next quarter;
+- *the two closer looks*: a breakout 21 sessions ago is recent, one 31 ago is not; several in the month → the one
+  passing most rules, then the newest; 5 sessions is *now*, 6 is not; the order of the earnings qualifiers; the volume
+  measures on made-up bars where every figure is known by hand (a busy week 1.8 times its ten weeks counts, and would
+  not at 2x; a busy week outside the 13 does not); what a breakout will take at 5.00% and 5.01% from the pivot, with
+  and without failing rules, already broken out, and with nothing to break out of; the earnings in words;
 - *end to end*: three real companies run through `analyse.py`; the patterns equal the ChartPattern skill's own, the
   earnings the EarningsGrowth skill's; no pattern is read against a later result; the page and chart are written; and
   the evaluation's checks fail on a record tampered with in each way they guard against.
 
-**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (84 changes: every setting, the close
-of the market, the truncation to known quarters, each state's threshold, the de-duplication, the dating routes, the
-evaluation's own comparisons) in a copy of the scripts and runs the tests. A test fails on every change.
+**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (130 changes: every setting, the close
+of the market, the truncation to known quarters, each state's threshold, the de-duplication, the dating routes, which
+stocks are breaking out, each volume measure, each edge of what a breakout will take, the evaluation's own comparisons) in a copy of the scripts and runs the tests. A test fails on every change.
 
 **Evaluation** — `scripts/verify.py` on the real run, writing `TECHNICAL_ANALYSIS_EVAL.md`:
 
@@ -284,6 +331,7 @@ evaluation's own comparisons) in a copy of the scripts and runs the tests. A tes
 | T6 | the earnings as known today equal the EarningsGrowth record | 1,254 companies, none differ |
 | T7 | each price reaction re-worked from the bars and the index | 11,511 results, none differ |
 | T8 | the report's counts and `_technical.csv` equal a recount of the records | agree |
+| T9 | sections 3 and 4 list exactly the companies with a breakout in the last 21 sessions, and those whose earnings qualify or miss by one rule (recounted without the report's code); normal volume and the volume a breakout needs re-worked from the price files | 324 breaking out, 31 qualify, 89 one rule short; 1,254 volumes, none differ |
 
 ## Worked example
 
