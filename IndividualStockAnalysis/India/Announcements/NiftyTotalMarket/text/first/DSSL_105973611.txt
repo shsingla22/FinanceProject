@@ -1,0 +1,177 @@
+DYNACONS SOLUTIONS THAT EMPOWER 
+02.09.2024 
+To, To, 
+General Manager General Manager 
+Department of Corporate Services, BSE Limited 
+National Stock Exchange of India Limited Phiroze Jeejeebhoy Tower, 
+Exchange Plaza, C-1, Block G, Dalal Street, 
+BandraKurla Complex, Bandra (E), Mumbai, | Fort, Mumbai-400001, 
+Maharashtra 400051. Maharashtra. 
+Symbol: DSSL Security code: 532365 
+Sub: Intimation Under Regulation 30 of the SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015 
+Dear Sir/Madam, 
+Pursuant to Regulation 30 and other applicable regulations, if any, of the Securities and 
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, 
+and amendments thereof, please find enclosed Press Release/Announcement titled “Dynacons 
+secures Strategic Data Centre Project of Hyper Converged Infrastructure (HCI) Solution for 
+Nakshatra-2, Private Cloud initiative from Bank of Maharashtra” which is issued by the Company 
+on September 02, 2024. 
+The details required under Regulation 30 of the Listing Regulations read with SEBI Circular No. 
+CIR/CFD/CMD/4/2015, dated September 09, 2015, are enclosed as Annexure 1. 
+This is for your information and records. 
+Thanking You, 
+Yours faithfully, 
+For Dynacons Systems & Solutions Limited 
+Pooja Patwa 
+Company Secretary and 
+Compliance Officer 
+Mem. No. -60986 
+Dynacons Systems & Solutions Limited 
+CIN NO : L72200MH1995PLC093130 
+Certified {SO 9001:2015, ISO 20000 — 1:2018, Iso — 27001:2022 , CMMI Maturity Level 5 
+Registered Office : 78, Ratnajyot Industrial Estate, Irla Lane, Vile Parle West, Mumbai - 400 056. 
+Corporate Office : 3rd Floor, A Wing, Sunteck Centre, Subhash Road, Near Garware Chowk, Vile Parle East, Mumbai - 400 057. 
+‘@@ +91-22-66889900 | @ www.dynacons.com | Ma sales@dynacons.com | 1860-123-4444 
+SS SS nn a a a ae. 
+DYNACONS SOLUTIONS THAT EMPOWER 
+Annexure 1 
+Details required under Regulation 30 of Listing Regulations read along with SEBI Circular 
+CIR/CFD/CMD/4/2015 dated September 09, 2015. 
+Sr. | Particular Remarks 
+No. 
+1 name of the entity awarding the | Bank of Maharashtra 
+order(s)/contract(s) 
+2 significant terms and _ conditions of | Project involves Implementation & 
+order(s)/contract(s) awarded in brief; Maintenance of Hyper Converged 
+Infrastructure (HCI) Solution for the Private 
+Cloud Solution of the Bank 
+3 whether order(s)/contract(s) have been | Domestic Entity 
+awarded by domestic/ international entity; 
+4 nature of order(s) / contract(s); The Scope of work includes- 
+e Supply, Installation and Maintenance of 
+Hyper Converged Infrastructure (HCI) 
+Server and Storage Equipment at Bank's 
+Data Center (DC), Near DR (NDR) and 
+Disaster Recovery Site (DR). 
+e Establishing the private cloud to 
+accommodate new application 
+requirements as well as_ existing 
+application growth 
+e Implementation & maintenance with 5 
+years of support 
+5 whether domestic or international; Domestic 
+time period by which the order(s)/contract(s) | 5 years 
+is to be executed; 
+7 broad consideration or size of the] Rs. 142.55 Crores (Rupees One Hundred and 
+order(s)/contract(s); Forty- Two Crores and Fifty- Five Lakhs) 
+(Excluding GST) 
+8 whether the promoter/ promoter group / group | No 
+companies have any interest in the entity that 
+awarded the order(s)/contract(s)? If yes, 
+nature of interest and details thereof; 
+9 whether the order(s)/contract(s) would fall | No 
+within related party transactions? If yes, 
+whether the same is done at “arm’s length”. 
+For Dynacons Systems & Solutions Limited 
+Pooja Patwa 
+Company Secretary & 
+Compliance Officer 
+Mem. No.- 60986 
+Dynacons Systems & Solutions Limited 
+CIN NO : L72200MH1995PLC093130 
+Certified ISO 9001:2015, ISO 20000 — 1:2018, ISO — 27001:2022 , CMMI Maturity Level 5 
+Registered Office : 78, Ratnajyot Industrial Estate, Irla Lane, Vile Parle West, Mumbai - 400 056. 
+Corporate Office : 3rd Floor, A Wing, Sunteck Centre, Subhash Road, Near Garware Chowk, Vile Parle East, Mumbai - 400 057. 
+‘@@ +91-22-66889900 | @ www.dynacons.com | Ma sales@dynacons.com | 1860-123-4444 
+DYNACONS SOLUTIONS THAT EMPOWER 
+Dynacons secures Strategic Data Centre Project of Hyper Converged Infrastructure 
+(HCI) Solution for Nakshatra-2, Private Cloud initiative from Bank of Maharashtra. 
+Mumbai, India, September 02, 2024 
+Dynacons Systems & Solutions Ltd. (Dynacons), a leading provider of innovative data center 
+and cloud solutions, is proud to announce that it has been awarded a significant contract worth Rs. 
+142.55 Crores by Bank of Maharashtra. The Contract entails the design, deployment and 
+management of a cutting-edge Hyper-Converged Infrastructure (HCI) system for the Private Cloud 
+of the Bank. This strategic partnership underscores the bank’s commitment to digital transformation, 
+secure banking operations, and robust data management. These will be deployed at the Data Centre, 
+Disaster Recovery Centre and the Near DR of the Bank. 
+Bank of Maharashtra, one of India’s premier public sector banks with a rich legacy spanning 88 years, 
+is on a mission to modernize its IT infrastructure to meet the evolving needs of its extensive customer 
+base. With 2,350 branches/offices across India, including 1,200+ in Maharashtra—the largest 
+network among public sector banks in the state—Bank of Maharashtra is recognized as a leader in 
+technological innovation, product development, and digital transformation. The new private cloud, 
+supported by an advanced HCI system and a comprehensive data center solution, will empower the 
+bank to enhance operational efficiency, bolster data security, and deliver an elevated digital banking 
+experience. 
+The project involves the augmentation and setup of a state-of-the-art HCI solution, incorporating 
+Private Cloud servers for business-critical applications, storage, and essential hardware, including 
+TOR Switches, Management Switches, SAN Switches, VMware Cloud, and more. The overall contract 
+spans a period of five years, during which Dynacons will ensure the seamless execution and ongoing 
+maintenance of this critical infrastructure. 
+Key Benefits of the Project: 
+e Hyper-Converged Infrastructure (HCI): The integration of a cutting-edge HCI system will 
+streamline the bank’s IT operations by combining compute, storage, and networking into a single, 
+highly efficient platform. This will enhance scalability, reduce complexity, and improve the bank’s 
+ability to manage its IT resources effectively. 
+« Comprehensive Data Center Solution: The project will enable a state-of-the-art data center 
+solution, designed to ensure the highest levels of data availability, redundancy, and disaster 
+recovery capabilities. 
+e Robust Security: Both the private cloud and data center will be equipped with advanced security 
+features, ensuring the highest level of data protection and compliance with regulatory standards. 
+e Scalability: The solution is designed to easily scale, supporting the bank’s future growth and 
+expansion plans without compromising on performance. 
+Dynacons Systems & Solutions Limited 
+CIN NO : L72200MH1995PLC093130 
+Certified ISO 9001:2015, ISO 20000 — 1:2018, ISO — 27001:2022 , CMMI Maturity Level 5 
+Registered Office : 78, Ratnajyot Industrial Estate, Irla Lane, Vile Parle West, Mumbai - 400 056. 
+Corporate Office : 3rd Floor, A Wing, Sunteck Centre, Subhash Road, Near Garware Chowk, Vile Parle East, Mumbai - 400 057. 
+‘@@ +91-22-66889900 | @ www.dynacons.com | MR sales@dynacons.com | 1860-123-4444 
+SS SS nn a a a ae 
+DYNACONS SOLUTIONS THAT EMPOWER 
+« Seamless Integration: The cloud, HCI system, and data center infrastructure will integrate 
+seamlessly with the bank’s existing systems, minimizing disruption during the transition. 
+e Cost Efficiency: By leveraging a private cloud and HCI-based data center, Bank of Maharashtra 
+will optimize IT and data management costs while maintaining complete control over its 
+infrastructure. 
+“we are honored to have been selected by Bank of Maharashtra for this pivotal project,” said Parag 
+Dalal, Executive Director of the Company. “This win reflects our expertise in delivering secure, 
+scalable, and highly efficient cloud and data center solutions. We look forward to a successful 
+implementation that will drive innovation, operational excellence, and robust secured data 
+management for the bank. This Win further strengthens our position in the BFSI Segment as a strong 
+Data Center and Cloud Solutions and Services provider.” 
+About Dynacons 
+Dynacons Systems & Solutions Ltd. Having a rich legacy of 29 years, is an IT company with global 
+perspectives having headquarters at Mumbai and branches all over India. The Company has a large 
+pool of technical resources who are present at more than 250 locations across India. The Company 
+has all the Industry leading certifications such as CMMI Level 5, ISO 9001, ISO 20000, ISO 27000 
+among others. 
+Dynacons undertakes all activities related to IT infrastructure including infrastructure design and 
+consulting services, turnkey systems integration and set up of large Network and Data Centre 
+infrastructures including supply of associated equipment and software; Hyper Converged 
+Infrastructure (HCI) solutions, Setup of Private and Public Cloud, Software Defined Network (SD 
+WAN) and Software Defined Storage (SDS) solutions, Network Infrastructure design and setup for 
+ISPs, VDI Solutions, onsite and remote facilities management of multi- location infrastructure of 
+domestic clients. The Company has built a strong customer base, variety of talent and a competent 
+service delivery infrastructure. 
+Dynacons provides all service models such as IaaS (Infrastructure as a Service), PaaS (Platform as 
+a Service) and Saas (Software as a Service). Dynacons' Enterprise Services offerings include a wide 
+spectrum of Enterprise IT Services including Infrastructure Managed Services, Breakfix Services, 
+Managed Print Services, Cloud Computing, Systems Integration Services, and Applications 
+Development and Maintenance. The Company provides end-to-end technology and technology 
+related services to corporations across industry verticals. The Company has deep domain 
+knowledge across industry sectors and technology expertise across traditional and new age 
+technologies. 
+For more information please call +91-22-71889900 or visit us on www.dynacons.com.Find 
+Dynacons on Facebook and LinkedIn 
+Disclaimer: Certain statements in this document that are not historical facts are forward looking statements. Such forward- 
+looking statements are subject to certain risks and uncertainties like government actions, local, political or economic 
+developments, technological risks, and many other factors that could cause actual results to differ materially from those 
+contemplated by the relevant forward-looking statements. The Company will not be in any way responsible for any action 
+taken based on such statements and undertakes no obligation to publicly update these forward-looking statements to reflect 
+subsequent events or circumstances 
+Dynacons Systems & Solutions Limited 
+CIN NO : L72200MH1995PLC093130 
+Certified ISO 9001:2015, ISO 20000 — 1:2018, ISO — 27001:2022 , CMMI Maturity Level 5 
+Registered Office : 78, Ratnajyot Industrial Estate, Irla Lane, Vile Parle West, Mumbai - 400 056. 
+Corporate Office : 3rd Floor, A Wing, Sunteck Centre, Subhash Road, Near Garware Chowk, Vile Parle East, Mumbai - 400 057. 
+‘@@ +91-22-66889900 | @ www.dynacons.com | MR sales@dynacons.com | 1860-123-4444 

@@ -1,0 +1,900 @@
+
+=== page 1 ===
+Date: Nov
+ember 20, 2026 
+To, 
+The Manager – Listing Department 
+BSE Limited  
+Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400001 
+Ref: Kratikal Tech Ltd | ISIN: INE1L0M01019 | BSE Symbol: KRATIKAL| BSE Scrip code: 544811 
+Sub: Updated Investor Presentation  for the half year ended on 30
+th September 2026 (H1 FY 2026-27) 
+Dear
+ Sir/Madam, 
+With reference to the captione d subject, please find the attached herewith revised Investor Presentation for the half 
+year ended on September 30th 2026 (H1 FY 2026-27) of the Company. 
+A copy of this intimation is also being made  available on the website of the Company at www.kratikal.com/   
+Kind
+ly take the same on your records and oblige us. 
+Thanking you, 
+Yours faithfully, For Kratikal Tech Limited 
+Anmol Gupta 
+Company Secretary & Compliance Officer 
+Place – Noida 
+=== page 2 ===
+KRATIKAL TECH
+LIMITED
+Investor Presentation H1 FY27
+
+=== page 3 ===
+2
+2
+Table of contents
+01 Company overview
+02 Industry opportunity
+03 H1 FY27 Financial performance
+04 Annexure
+=== page 4 ===
+3
+3
+Safe harbour
+No representation or warranty, express or implied, is made as to, and no reliance should be placed on, the fairness, accuracy , 
+completeness or correctness of the information or opinions contained in this presentation. Such information and opinions are in 
+all events not current after the date of this presentation. Certain statements made in this presentation may not be based on 
+historical information or facts and may be “forward looking statements” based on the currently held beliefs and assumptions o f 
+the management of Kratikal Tech Limited (hereinafter referred to as “Kratikal” or “Company”), which are expressed in good fai th 
+and in their opinion reasonable, including those relating to the Company’s general business plans and strategy, its future 
+financial condition and growth prospects and future developments in its industry and its competitive and regulatory 
+environment. Forward -looking statements involve known and unknown risks, uncertainties and other factors, which may cause 
+the actual results, financial condition, performance or achievements of the Company or industry results to differ materially from 
+the results, financial condition, performance or achievements expressed or implied by such forward -looking statements, 
+including future changes or developments in the Company’s business, its competitive environment and political, economic, 
+legal and social conditions. Further, past performance is not necessarily indicative of future results. Given these uncertain ties 
+and other factors, viewers of this presentation are cautioned not to place undue reliance on these forward -looking statements. 
+The Company disclaims any obligation to update these forward -looking statements to reflect future events or developments. 
+This presentation is for general information purposes only, without regard to any specific objectives, financial situations o r 
+informational needs of any particular person. This presentation does not constitute an offer or invitation to purchase or 
+subscribe for any securities in any jurisdiction, including the United States. No part of it should form the basis of or be r elied 
+upon in connection with any investment decision or any contract or commitment to purchase or subscribe for any securities. 
+None of our securities may be offered or sold in the United States, without registration under the U.S. Securities Act of 193 3, as 
+amended, or pursuant to an exemption from registration there from. This presentation is confidential and may not be copied or
+disseminated, in whole or in part, in any manner.
+=== page 5 ===
+4
+4
+Our vision
+Pavan Kumar
+Founder, Chairman, Managing Director & CEO“At Kratikal and Threatcop, our vision is to defend the cosmos 
+against cyber threats , and our mission is to secure global 
+infrastructure and safeguard billions of people from 
+identified and unidentified threats . We deliver full -spectrum 
+cybersecurity across people, process and technology: 
+mitigating technical vulnerabilities, strengthening governance, 
+risk and compliance, and reducing human cyber risk. Our 
+portfolio combines expert -led penetration testing, security 
+audits and advisory with AI -powered platforms TSAT, TLMS, 
+TDMARC, TPIR and AutoSecT. With India as our core product 
+and delivery base, and the US and Gulf as expansion markets, 
+we aim to become predominantly product -led within two 
+years, grow international revenue and be a trusted global 
+partner against identified and emerging threats.
+”
+
+=== page 6 ===
+5
+01
+Company
+overview
+=== page 7 ===
+6
+6
+Cybersecurity across people, process and technology
+PEOPLE SECURITY
+Threatcop
+Assesses the human risks with fake cyber attacks, 
+trains employees to spot phishing, and blocks 
+emails that fake the client’s name
+TECHNOLOGY & PROCESS SECURITY
+AutoSecT + Services
+Finds weak spots in apps, networks and cloud by 
+testing them like a hacker would, and gets clients 
+audit -ready
+2013
+Founded
+~200
+Employees
+8
+Offerings /
+2 brands
+₹37 Cr
+FY26 revenue
+24.4%
+EBITDA margin, FY26
+~30%
+Overseas revenue, FY26
+REVENUE MIX (FY26)
+PRODUCTS 54% SERVICES 46%
+GLOBAL PRESENCE
+24countries outside India
+with clients in FY26
+Subsidiaries:
+UAE •USA •India
+₹9Cr
+EBITDA, FY26
+677
+Clients served, FY26
+34%
+Return on equity, FY26
+DEBT -FREE
+=== page 8 ===
+7
+7
+Products scale our reach, Services deepen accounts
+AI-enabled People
+Security SaaS
+Enterprises
+ Global
+ BFSI
+Channels Partners, distributors and direct
+Pricing Per user per year, billed upfront
+Sales motion Start with TSAT, add modules and users
+Integrated
+offering
+Services -led
+SME and enterprise
+Enterprises
+ Government
+ SMEs
+ Global
+Channels Digital inbound and direct sales
+Pricing Per asset, managed and projects
+Sales motion One-off VAPT to recurring work
+Complementary revenue characteristics
+Balanced mix
+54% products · 46% services, 
+FY26
+Recurring base
+Annual subscriptions and 
+managed services
+Diversified clients
+Tech, manufacturing, BFSI 
+and more
+Shared leverage
+One team and R&D base, 
+two brands
+Strategy Scale reach: more users, modules and 
+marketsStrategy Deepen accounts: sell more per client
+
+=== page 9 ===
+8
+8
+Two verticals, Eight offerings
+People Security Management
+Products: test, train and protect employees
+TSAT · Multi -channel attack simulation
+Simulates phishing, QR, messaging and AI -vishing attacks to 
+measure employee risk
+TLMS · Risk -led security training
+AI-personalised, multilingual courses and gamified learning 
+based on employee risk
+TDMARC · Domain and email authentication
+Monitors SPF, DKIM and DMARC; supports BIMI brand -logo 
+display
+TPIR · Phishing incident response
+One-tap reporting, AI threat analysis and audit -ready incident 
+reports
+Technology & process security
+Services: find weak spots, get audit -ready
+VAPT · Security testing
+End-to-end security across apps, networks, cloud, IoT, OT 
+devices, etc.
+Compliance · Audit readiness
+Audits and gap fixes for ISO 27001, SOC 2, RBI and SEBI
+vCISO · Security leadership
+Outsourced security head: strategy and incident plans
+AutoSecT · AI-driven pentest and VM platform
+Scans networks, cloud, apps and APIs; ranks real exploitable 
+risks
+
+=== page 10 ===
+9
+9
+What sets Kratikal apart
+01
+People, process and technology from one vendor
+Threatcop simulates attacks and delivers risk -led training; VAPT, audits and vCISO address technical and 
+process risks7–10
+attack channels tested, incl. AI deepfakes
+02
+CERT -In approved auditor
+Financial regulators require regular security testing; SEBI requires CERT -In empanelled auditors~7 yrs
+as a CERT -In empanelled auditor
+03
+Cross -selling deepens every account
+Kratikal services cross -sell up 3.2 ×, Threatcop up 4.7 ×, H1 FY273.3x
+growth in total cross -sell bookings
+04
+Work done in India, sold abroad at higher prices
+Delivery and R&D stay in India; overseas share 13% → 30% as of FY268–10×
+larger US deals than India, same work
+
+=== page 11 ===
+10
+10
+Case study: A power utility reduces credential theft risk by 55%
+CLIENT
+Leading Indian power utilityENGAGEMENT
+Threatcop Security Awareness Training (TSAT)SECTOR
+Power sector
+01
+THE PROBLEM
+Phishing risk rooted in 
+people
+•Rising phishing and vendor 
+impersonation attacks
+•AI-generated spear -phishing targeting 
+critical teams
+•No employee -level risk visibility or 
+reporting process02
+THE APPROACH
+Measure the risk, then train 
+to it
+•Multi -vector phishing simulations 
+across employees
+•Employee Vulnerability Score (EVS) to 
+identify individual risk
+•Targeted, role -based awareness 
+training
+•Continuous simulation and learning 
+cycles03
+THE OUTCOME
+A workforce better prepared 
+to spot attacks
+•39% reduction in phishing email open 
+rates
+•47% reduction in phishing clicks
+•55% reduction in simulated credential 
+submissionsKEY IMPACT
+55%
+reduction in credential 
+submissions
+99%
+employee training 
+engagement
+92%
+awareness impact
+Power Sector TSAT Product Assess A-A-P-E stage 4 Months measurement period
+=== page 12 ===
+11
+11
+Case study: Securing an NBFC Against cyber Attacks
+CLIENT
+Non -banking financial company 
+(NBFC) subsidiaryENGAGEMENT
+Offensive testing, SCR, AI Pentest, VAPT (Web, 
+Mobile,  IT Infra, Cloud, etc.)OFFERING
+VAPT, Compliance Audits and AI -
+Driven VM Platform
+01
+THE PROBLEM
+AI guardrails bypassed 
+through image -based 
+attacks
+•Malicious payloads hidden inside 
+images
+•Harmful code reaches downstream 
+rendering components
+•Unsanitized output enables XSS, UI 
+manipulation02
+THE APPROACH
+Test like an attacker, then 
+verify
+•Attacker -style testing across all 
+channels
+•Web, mobile, APIs, payments and Wi -
+Fi in scope
+•OWASP ASVS, MASVS, API Top 10, 
+PCI-DSS
+•Critical and high fixes retested03
+THE OUTCOME
+Gaps found verified by AI, 
+fixed and proven closed
+•Guest data better protected
+•Consistent baseline across properties
+•Lower revenue and brand riskKEY IMPACT
+80+
+attack surfaces tested
+Retested
+all critical and high fixes
+700+
+key findings reported (113 
+Critical, 693 High, 410 
+Medium)
+NBFC Sector VAPT Offering ₹12.8 Cr VAPT revenue, FY26 +74% VAPT growth, FY26
+=== page 13 ===
+12
+12
+Case study: SOC 2 and ISO 27001 for a medtech wearable
+CLIENT
+A medical wearable technology 
+companyENGAGEMENT
+Unified SOC 2 and ISO 27001 programOFFERING
+Compliance and external audit 
+support
+01
+THE PROBLEM
+Cardiac health data, no 
+proof of control
+•Wearable ECG data for consumers 
+and clinicians
+•No formal ISMS or SOC 2 control 
+environment
+•Gaps in network, endpoint, continuity 
+and incident controls02
+THE APPROACH
+One control set, two 
+frameworks, audit -ready
+•ISMS built in parallel with SOC 2 
+controls
+•Gap assessment against both 
+frameworks
+•Findings tied to Annex A clauses
+•Supported through SOC 2 and ISO 
+Stage 1 and 2 audits03
+THE OUTCOME
+Audit -ready, with gaps 
+closed
+•Firewall, IDS/IPS and network policy 
+deployed
+•Centralised AV/XDR with endpoint 
+policy
+•Business continuity plan, BIA, RTO 
+and RPO definedKEY IMPACT
+2
+frameworks, one unified 
+program
+Type 2
+sustained control 
+effectiveness
+1
+control set serving both 
+audits
+Healthcare Sector SOC 2 + ISO 27001 Offering Health Data Data scope
+=== page 14 ===
+13
+13
+Diversified revenue, across sectors
+Revenue mix (H1 FY27)
+ Revenue by geography
+ Industry mix (H1 FY27)
+₹22.3 Cr
+H1 FY27
+Threatcop products 52%
+VAPT 34%
+Compliance 13%
+Others <1%₹5.5 Cr
+export revenue, 
+H1 FY2725%
+export share, H1 
+FY27
+India vs exports, % of revenueShare of revenue by client industry
+708787
+301313
+FY26FY25FY24
+India Exports 27%1%2%15%25%30%
+OthersEnergy & utilitiesRetail & e-
+commerceManufacturingBFSI & NBFCTech & software
+=== page 15 ===
+14
+14Strong cross -selling potential
+Start
+Win a first engagement with one 
+product or service
+Expand
+Add products, services and 
+group companies
+Retain
+Repeat orders keep building the 
+account
+FIRST ENGAGEMENT
+ClientLeading e -commerce 
+marketplace
+First offering TLMS
+Year FY24
+Order value ₹7.6 L
+EXPANSION
+Added in FY25 TSAT
+Added in FY25 VAPT (Kratikal)
+Expanded to Parent company
+Added value ₹1.40 Cr
+RENEWAL
+Orders to date 7
+Order value, FY25 ₹1.40 Cr
+Client since FY24
+Order value to date ₹1.48 Cr
+Order value from this client: ₹1.40 Cr in FY25, from ₹7.6 L at entry in FY24
+=== page 16 ===
+15
+15Two growth engines, both up over 2.5 ×in two years
+Assesses the human risks with fake 
+cyber attacks, trains employees to spot 
+phishing, and blocks emails that fake the 
+client’s name
+₹11.6 Cr
+revenue in H1 FY27
++68% vs ₹6.9 Cr in H1 FY26Product suite
+4 products
+TSAT · TDMARC · TLMS · TPIR
+Pricing model
+Per user, per year
+Customers to date
+~1,500REVENUE  ·  ₹ CR
+FY24 6.4
+FY25 10.8
+FY26 19.7
+Hacker -style testing of apps, networks 
+and cloud (VAPT), and audit readiness 
+for ISO, SOC 2 and PCI
+₹10.7 Cr
+revenue in H1 FY27
++62% vs ₹6.6 Cr in H1 FY26Regulatory empanelment
+CERT -In · NSE
+Certifications
+ISO 27001
+Plus ISO 27017 and 27018
+Delivery team
+~70 specialistsREVENUE  ·  ₹ CR
+FY24 6.6
+FY25 10.1
+FY26 17.0Historical Performance
+Historical Performance
+
+=== page 17 ===
+16
+16
+Run by technocrats who built the products
+Pavan Kumar
+Chairman, Managing 
+Director & CEO
+•CISA certified; B.Tech, MNNIT Allahabad
+•Leads strategy, product vision and 
+global expansion
+•Key contributor to Threatcop and 
+AutoSecT
+•Invented real -time DMARC ; 2 patent 
+applications pending
+•Co-author of 3 cybersecurity books
+•Drives AI adoption across all products
+•Streamlined delivery for scale and 
+quality , lifting retention
+•Represents Kratikal at global industry 
+forums
+Paratosh Kumar
+Whole -Time Director, 
+Co-Founder & CTO
+•CISA certified; B.Tech, MNNIT Allahabad
+•Leads technology, offensive security, 
+sales and delivery
+•Architect of AutoSecT and AutoGRC ; 
+oversaw the Threatcop suite
+•Expertise in VAPT, CERT -In audits and 
+AI pentesting
+•Expertise in delivering to ISO 27001, SOC 
+2, PCI -DSS, GDPR
+•Set up the ISMS and a KPI -driven
+operating model
+•Co-author of 3 cybersecurity books
+Dip Jung Thapa
+Executive Director & 
+Chief Operating Officer
+•Ex-Paytm Product Manager; B.Tech, 
+MNNIT Allahabad
+•Owns sales, expansion, operations, 
+customer success and marketing
+•Leads the PSM AAPE framework , the 
+base of the Threatcop suite
+•Built the platform for people security at 
+scale
+•Turns the PSM vision into scalable 
+execution and market growth
+•Oversees UAE arm Threatcop FZ LLC
+
+=== page 18 ===
+17
+17
+Strategic Priorities
+ORDER BOOK ₹42.6 Cr
+01 Expanding Globally
+•International order bookings grew 3.1x to ₹8.2 Cr (30% 
+of total, up from 19%), with the Middle East up 3.0x
+and USA orders rising from 3 to 15 .
+•We are targeting large accounts worth around ₹1 Cr 
+each , with major wins including a ₹2.48 Cr 
+government OT security contract in the Middle East 
+and a 3-year ₹3.7 Cr USA government contract .
+•We have built a USA team for AutoSecT and 
+incorporated a new wholly owned US subsidiary, 
+Kratikal AI Inc.
+02 Launching Two New AI Products
+•AutoGRC , an automated governance, risk and 
+compliance platform.
+•Second product, for email security , is outlined in our 
+DRHP, extending us from services and awareness training 
+into security automation.
+03 Growing Existing Accounts
+Land and expand through up -sell and cross -sell. Threatcop 
+average ticket size is up 34% , H1 FY27 on H1 FY26.
+04 Global SI Partnerships
+Expanding strategic partnerships with large global system 
+integrators.
+=== page 19 ===
+18
+02
+Industry
+opportunity
+=== page 20 ===
+19
+19
+Cybersecurity spend is becoming mandatory
+HOW BREACHES HAPPEN
+Mimecast 2025; Verizon DBIR 
+2026, 22,000+ confirmed 
+breaches95%
+of data breaches involve human error 
+(Mimecast, 2025)
+KRATIKAL’S ANSWER
+Threatcop31%
+began with an exploited vulnerability, 
+now the top way in
+KRATIKAL’S ANSWER
+VAPT and AutoSecT62%
+of organisations faced a deepfake 
+attack in the past year; phone phishing 
+tests get 40% more clicks than email
+KRATIKAL’S ANSWER
+Threatcop TSAT: AI Vishing 
+Simulation
+REGULATION MAKES THE 
+SPEND MANDATORYApr 2022
+CERT -In directions
+Incidents reported within 
+6 hours; logs kept 180 
+daysAug 2024
+SEBI CSCRF
+Periodic VAPT; audits by 
+CERT -In empanelled 
+auditorsNov 2025
+DPDP Rules notified
+18-month rollout for 
+businesses handling digital 
+personal dataMay 2027
+DPDP full compliance
+Penalties up to ₹250 Cr 
+for security lapses
+WHERE KRATIKAL FITS Kratikal combines expert VAPT, PTaaS and security audit readiness
+to secure your enterprise.
+Source: Verizon 2026 Data Breach Investigations Report ; CERT -In directions, April 2022 ; RBI Master Direction on IT Governance, Nov 2023 ; SEBI CSCRF, August 2024 ; DPDP Act, 2023 and DPDP Rules, 2025 ; RHP 
+(CERT -In empanelment). Human -error statistic: Mimecast, The State of Human Risk 2025, survey of 1,100 IT and security decision -makers, 11 Mar 2025. Deepfake statistic: Gartner survey of 302 cybersecurity leaders, 
+reported 23 Sep 2025.Nov 2023
+RBI IT directions
+Banks and larger NBFCs: 
+VA every 6 months, PT 
+yearly on critical systems
+=== page 21 ===
+20
+20
+The markets are large, Cyber fraud is rising
+Source: MarketsandMarkets cybersecurity market reports: India (Aug 2026), UAE (Jul 2026), US(Aug 2026); Gartner, Jul 2025 (global); MHA, Lok Sabha Unstarred Q 344, 22 Jul 2025 . UAE and Gulf includes other 
+export markets .United States
+₹1.5 Cr H1 FY27 revenueUAE and Gulf
+₹4.0 Cr H1 FY27 revenue
+India (HQ)
+₹16.8 Cr H1 FY27 revenue
+Market Cybersecurity spend, 2025 Expected by 2030 Growth a year
+India US$8.6 bn US$16.9 bn 14.5%
+UAE US$1.75 bn US$2.65 bn 8.7%
+United States US$69.5 bn US$98.1 bn 7.1%
+Global US$213 bn – 12.5% (2026E)Why spending keeps rising
+22.7 lakh
+cybercrime complaints in 2024, up from 10.3 lakh in 2022
+₹22,846 Cr
+reported lost to cyber fraud in 2024, 3 ×the ₹7,465 Cr of 2023
+73%
+of firms plan bigger security 
+budgets after a breach₹250 Cr
+maximum DPDP Act fine 
+per incident
+Source: MHA, Lok Sabha reply, 22 Jul 2025 ; IBM 2026; DPDP Act 2023
+=== page 22 ===
+21
+03
+H1 FY27 Financial
+performance
+=== page 23 ===
+22
+22
+H1 FY27 business update
+Key highlights
+EBITDA BRIDGE, H1 FY27
+₹5.06 Cr −₹0.97 Cr
+₹4.09 Cr
+EBITDA before growth spend
+margin 22.7%Growth spend Reported EBITDA
+margin 18.3%
+CROSS -SELL BOOKINGS, H1 FY26 VS H1 FY27Bookings doubled to ₹27.8 Cr: more customers, each spending more
+1.5xMore customers: 494 
+accounts , up from 
+3245xUSA orders, up from 
+3 to 152.7xReturning customers: 
+₹16.8 Cr , 60% of 
+bookings
+1.4xNew customers: 
+₹11.0 Cr from 225 
+accounts3.1xInternational, now 
+₹8.2 Cr and 30% of 
+bookings3xMiddle East, now 
+₹5.1 Cr : government, 
+healthcare, logisticsCritical 
+infrastructure wins in 
+power and energy 
+(IEC 62443)50+Forbes Global 2000
+companies are 
+clients; 23 ordered in 
+H1
+US entity ₹0.65 Cr
+Dubai entity ₹0.34 Cr
+2 sales hires (team of 4)
+New market: NepalH1 FY26 H1 FY27 Growth
+Kratikal services ₹59.6 L ₹188.0 L 3.2×
+Threatcop ₹7.3 L ₹34.1 L 4.7×
+Total cross -sell ₹66.9 L ₹222.1 L 3.3×
+
+=== page 24 ===
+23
+23
+Financial highlights
+All figures in ₹ Cr
+H1 FY27 vs H1 FY26
+Revenue 65.2% YoY
+13.51
+H1 FY2622.32
+H1 FY27
+EBITDA 128.5% YoY
+Margin: 13.3% → 18.3%
+1.79
+H1 FY264.09
+H1 FY27
+PAT 156.9% YoY
+Margin: 8.1% → 12.5%
+1.09
+H1 FY262.80
+H1 FY27
+FY26 vs FY25 Full year
+Revenue
+ 76.1% YoY
+20.85
+FY2536.72
+FY26
+EBITDA
+ 69.1% YoY
+Margin: 25.4% → 24.4%
+5.30
+FY258.96
+FY26
+PAT
+ 51.3% YoY
+Margin: 18.9% → 16.2%
+3.94
+FY255.96
+FY26
+=== page 25 ===
+24
+24
+Client base, ticket size and revenue mix
+Clients served
+677
+clients in FY26, up 
+60% since FY24638
+FY25677
+FY26438
+H1 FY27
+six months
+Average Ticket size
+Product vs services mix
+54%
+of FY26 revenue from 
+Threatcop
+Threatcop
+Kratikal services48% 51%
+52% 49%
+FY25 FY2446%
+54%
+FY2648%
+52%
+H1 FY27
+Customer concentration
+31.6%
+top-10 share in FY26
+H1 FY27
+FY26
+FY25Top 15.5%
+8.9%
+5.1%
+Top 520.0%
+21.2%
+15.9%
+Top 1031.5%
+31.6%
+21.9%H1 FY26 H1 FY27 Change
+Threatcop ₹4.76 L ₹6.37 L +34%
+Kratikal services ₹2.91 L ₹3.20 L +10%
+=== page 26 ===
+25
+25
+Revenue per client up 1.8x to ₹5.1 L in H1 FY27
+Recurring vs one -time Revenue
+ Revenue per client
+1.8x
+jump in revenue per 
+client vs H1 FY26
+Employee cost as % of revenue
+41%
+of revenue in FY26, 
+down from 48% in 
+FY25
+New vs existing customers
+64%36%
+52%48%
+H1 FY26 H1 FY2748%
+FY2541%
+FY2640%
+H1 FY27One-time
+Recurring
+Existing customers
+New customers₹2.84 L₹5.1 L
+H1 FY26 H1 FY2771.5%28.5%
+H1 FY2672.3%27.7%
+H1 FY27
+=== page 27 ===
+26
+26
+Consolidated income statement
+All figures in ₹ Cr 
+Particulars (₹ Cr) H1 FY27 H1 FY26 YoY FY26 FY25 YoY
+Revenue from operations 22.32 13.51 65.2% 36.72 20.85 76.1%
+Employee benefits expense 8.98 6.42 39.9% 15.05 10.05 49.8%
+Other expenses (incl. prof. & direct) 9.25 5.30 74.5% 12.70 5.51 130.5%
+EBITDA 4.09 1.79 128.5% 8.96 5.30 69.1%
+EBITDA margin 18.3% 13.3% 500 bps 24.4% 25.4% (100 bps)
+Other income 0.10 0.04 150.0% 0.14 0.26 (46.2%)
+Depreciation & amortisation 0.33 0.21 57.1% 0.83 0.30 176.7%
+Finance costs 0.01 0.00 n.m. 0.00 0.00 n.m.
+Profit before tax 3.85 1.62 137.7% 8.28 5.26 57.4%
+Tax expense 1.05 0.53 98.1% 2.32 1.32 75.8%
+Profit after tax 2.80 1.09 156.9% 5.96 3.94 51.3%
+PAT margin 12.5% 8.1% 440 bps 16.2% 18.9% (270 bps)
+Diluted EPS (₹) 2.92 485.67 – 7.62 3,148.15 –
+EPS is not comparable across periods as equity shares increased from 12,144 to 1,11,00,545 through the capital restructuring and corporate actions linked to the listing; EPS is calculated on the 
+weighted average shares outstanding in each period.
+=== page 28 ===
+27
+04
+Annexure
+=== page 29 ===
+28
+28Fresh capital for growth, Promoters hold 53%
+Use of proceeds
+₹39.7 Cr raised via 29.4 lakh shares at ₹135; listed on BSE SME, 7 Jul 2026
+58% ₹23.1 Cr
+US and UAE subsidiaries
+Sales and marketing (US ₹6.3 Cr, UAE ₹4.1 Cr) and local 
+hires
+23% ₹9.2 Cr
+Product development
+49 hires to build AutoGRC and the Threatcop email 
+gateway
+19% ₹7.4 Cr
+Issue expenses and general corporate purposes
+Balance of the ₹39.7 Cr raised₹39.7 Cr
+Total proceeds
+Shareholding after the IPO
+53.4%promoters and 
+promoter group
+Pavan Kumar 32.6%
+Paratosh Kumar 14.5%
+Dip Jung Thapa 6.1%
+Promoter group 0.2%
+Public 46.6%
+ STATUS AT
+30 SEP 2026₹4.25 Cr
+spent on issue expenses₹35.44 Cr
+unutilised, in fixed deposits and escrow
+=== page 30 ===
+29
+29
+Balance sheet
+All figures in ₹ Cr
+Equity & liabilities FY24 FY25 FY26 H1 FY27
+Equity share capital 0.03 0.03 8.16 11.10
+Reserves & surplus 6.53 11.41 15.68 50.60
+Shareholders’ funds 6.56 11.44 23.84 61.70
+Long -term provisions 0.21 0.41 0.73 0.96
+Other non -current liab. 0.01 0.00 0.21 0.02
+Non -current liabilities 0.22 0.42 0.93 0.98
+Trade payables 0.12 0.20 0.22 0.63
+Other current liabilities 1.34 2.03 2.99 2.94
+Short -term provisions 0.78 1.38 2.15 1.58
+Short -term borrowings 0.02 – – 0.27
+Current liabilities 2.27 3.61 5.35 5.43
+Total equity & liabilities 9.05 15.47 30.13 68.11Assets FY24 FY25 FY26 H1 FY27
+Property, plant & equipment 0.33 0.46 0.67 1.67
+Intangible assets 0.00 0.02 3.09 2.91
+Intangibles under development 3.63 7.42 8.63 12.63
+Non-current investments 0.60 0.37 4.84 0.00
+Deferred tax assets 0.09 0.04 – –
+Non -current assets 4.65 8.31 17.22 17.21
+Trade receivables 2.42 4.07 8.93 9.95
+Cash & bank balances 1.07 1.00 0.59 2.26
+Short -term loans & advances 0.89 1.18 1.45 0.23
+Other current assets* 0.02 0.91 1.93 38.46
+Current assets 4.40 7.16 12.91 50.90
+Total assets 9.05 15.47 30.13 68.11
+* H1 FY27 other current assets include current investments.
+=== page 31 ===
+30
+30
+Cash flow statement
+All figures in ₹ Cr
+Particulars FY24 FY25 FY26 H1 FY27
+Profit before tax 3.93 5.26 8.28 3.85
+Non-cash adjustments 0.54 0.76 (0.29) 0.36
+Operating profit before working capital 4.47 6.01 7.98 4.20
+Change in trade receivables (0.64) (1.64) (4.86) (1.02)
+Other working capital changes 0.39 0.60 0.75 (35.49)*
+Taxes paid – (1.33) (2.07) (1.22)
+Net cash from operating activities 4.22 3.64 1.81 (33.53)
+Capex incl. product development (3.89) (3.71) (5.31) (5.14)
+Investments and interest, net 0.07 – (4.46) 4.83
+Net cash used in investing activities (3.82) (3.71) (9.78) (0.31)
+Proceeds from share issue – – 7.58 35.25
+Borrowings and interest, net 0.02 – (0.02) 0.26
+Net cash from financing activities 0.02 – 7.56 35.51
+Net change in cash 0.42 (0.07) (0.41) 1.66
+Cash at end of the period 1.07 1.00 0.59 2.26
+* H1 FY27 other working capital changes include a ₹37.54 Cr increase in current investments, largely the investment of IPO pr oceeds, as classified in the filed results.
+Excluding this, H1 FY27 operating cash flow is ₹4.01 Cr.
+=== page 32 ===
+31
+31
+Income statement
+All figures in ₹ Cr
+Particulars FY24 FY25 FY26
+Revenue from operations 13.02 20.85 36.72
+Other income 0.27 0.26 0.14
+Total income 13.28 21.11 36.86
+Employee benefits expense 5.75 10.05 15.05
+Other expenses (incl. professional & direct) 3.40 5.51 12.70
+EBITDA 3.87 5.30 8.96
+EBITDA margin 29.7% 25.4% 24.4%
+Depreciation & amortisation 0.21 0.30 0.83
+Finance costs – – –
+Profit before tax 3.93 5.26 8.28
+Tax expense 0.72 1.32 2.32
+Profit after tax 3.20 3.94 5.96
+PAT margin 24.6% 18.9% 16.2%
+Diluted EPS (₹) 2,900.00 3,148.15 7.62
+EPS is not comparable across periods as equity shares increased from 12,144 to 1,11,00,545 through the capital restructuring and corporate actions linked to the listing; EPS is calculated on the 
+weighted average shares outstanding in each period.
+=== page 33 ===
+Thank you
+COMPANY
+Anmol Gupta
+Company Secretary & 
+Compliance Officer
+cs@kratikal.com
++91 92208 41199INVESTOR RELATIONS
+Go India Advisors
+Luv Gupta
+luv@goindiaadvisors.com · +91 86905 88581
+Priya Sen
+priya@goindiaadvisors.com · +91 83348 41047

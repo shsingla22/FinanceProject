@@ -1,0 +1,98 @@
+Date: 08 December, 2026
+To,
+The Listing Compliance Department
+National Stock Exchange of India Limited
+Emerge Platform – SME Segment
+Exchange Plaza, C-1, Block G,
+Bandra-Kurla Complex, Bandra (E),
+Mumbai – 400 051, Maharashtra, India
+Symbol: TECHD  |  Series: SME
+Sub: Press Release – “The Quantum Clock Is Ticking: TechD’s Provenance AI 2.0 Reveals Your Post-
+Quantum Risk in a Single Scan”
+Ref: Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015
+Dear Sir / Madam,
+Pursuant  to  Regulation  30  read  with  Schedule  III  of  the  SEBI  (Listing  Obligations  and  Disclosure  
+Requirements) Regulations, 2015, please find enclosed herewith the Press Release titled “The Quantum  
+Clock Is Ticking: TechD’s Provenance AI 2.0 Reveals Your Post-Quantum Risk in a Single Scan” being issued by  
+the Company.
+This Press Release is in continuation of the Company’s intimation dated December 8, 2026 regarding the  
+launch of Provenance AI 2.0.
+The above information will also be made available on the website of the Company at www.techdefence.ai.
+Kindly take the same on record.
+Thanking you,
+Yours faithfully,
+For TechD Cybersecurity Limited
+Sunny Vaghela
+Managing Director & CEO
+Encl.: As above
+
+P R E S S   R E L E A S E
+The Quantum Clock Is Ticking: TechD’s Provenance AI 2.0 Reveals Your  
+Post-Quantum Risk in a Single Scan
+Provenance AI 2.0 (Powered by Safeguard) adds a Cryptography Bill of Materials and Post-Quantum  
+Readiness module, with a complimentary live scan
+Ahmedabad, December 8, 2026
+For decades, the lock on the world’s digital life has been a piece of mathematics. Every bank transfer, share  
+trade and login has trusted that lock to hold. In the first week of December 2026, two cyber agencies on  
+opposite sides of the world told organisations to start changing it.
+TechD Cybersecurity Limited (NSE: TECHD) has an answer to the first question both agencies ask. On 6  
+December  2026  the  company  launched  Provenance  AI  2.0  (Powered  by  Safeguard) ,  which  adds  a 
+Cryptography Bill of Materials (CBOM) and Post-Quantum Readiness module  to its software supply chain  
+security platform within TechD One.
+Two Warnings in Three Days
+On 2 December 2026 the US National Security Agency (NSA) issued a cybersecurity advisory, Immediate  
+Actions to Push Toward Post-Quantum. It told owners, operators and vendors of US National Security  
+Systems to “immediately accelerate” their move to post-quantum cryptography. The advisory followed  
+disclosures by frontier AI companies of discoveries that affect the security of some cryptography in use  
+today. US agencies said there is no immediate and widespread threat, and still asked government and  
+industry to upgrade without delay.
+Two days later, on 4 December 2026, the Indian Computer Emergency Response Team (CERT-In) issued  
+advisory CIAD-2026-0063, Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and  
+Quantum  Computing,  rated  critical.  It  names  RSA,  Diffie-Hellman  and  elliptic  curve  cryptography  as  
+quantum-vulnerable and asks organisations to build a comprehensive inventory of their cryptographic  
+assets: algorithms, certificates, keys and protocols.
+Both point to the same danger, Harvest Now, Decrypt Later: encrypted data stolen today can be opened  
+when the technology to break it arrives. The retirement date is already set. The US standards body NIST will  
+deprecate quantum-vulnerable public-key algorithms after 2030 and disallow them after 2035.
+The Question Most Organisations Cannot Answer
+Both advisories begin in the same place: know where your cryptography is. That is where most organisations  
+stop. Cryptography does not sit in one system. It is chosen in thousands of small engineering decisions that  
+are rarely recorded, so most enterprises hold no single list.
+Provenance AI 2.0 (Powered by Safeguard): An Inventory in Place of a Guess
+The new module turns that question into four plain steps:
+1.Find it. Every scan of your code checks for weak cryptography and shows each issue with where it is  
+and how to fix it. It also builds a Cryptography Bill of Materials (CBOM): one list of the algorithms,  
+certificates, keys, protocols and libraries in use. Only key fingerprints are recorded, never the keys.
+2.Prioritise it. Weaknesses that can be exploited today come first. Next comes the post-quantum list:  
+every use of cryptography that a quantum computer could break, each marked with the NIST-
+approved replacement it should move to.
+3.Fix it. Every item comes with clear guidance on what to change. Your engineers make the fix in their  
+normal workflow, and the next scan confirms it is gone.
+4.Prove it. Each item keeps its status and owner, and the CBOM gives auditors the inventory of  
+cryptography in use that standards such as PCI DSS ask for.
+The module joins a complete software supply chain security platform covering zero-day discovery, SAST,  
+SCA, SBOM and third-party risk management. It uses the Griffin, Eagle and Lion AI models, powered by  
+Safeguard, and is offered across India and the Middle East.
+“The NSA and CERT-In have told the world what to do first: find your cryptography. Most organisations  
+cannot do that today, because nobody ever kept the list. Provenance AI 2.0 builds that list and shows what to  
+fix first. We are opening a complimentary live scan so that every organisation can see where it stands before  
+it  has  to  explain  where  it  stood,”  said  Sunny  Vaghela,  Founder,  Managing  Director  &  CEO,  TechD  
+Cybersecurity Limited.
+See Where You Stand: Complimentary Live Scan
+To mark the launch, TechD is offering organisations a complimentary live scan that shows where they stand  
+on cryptography, where the gaps are, and the steps towards post-quantum readiness. Requests can be  
+made at www.techdefence.ai or provenance@techdefence.ai.
+About TechD Cybersecurity Limited
+TechD Cybersecurity Limited (NSE: TECHD) is focused on building a technology-led cybersecurity platform  
+combining cybersecurity services, managed security engagements and proprietary AI-native cybersecurity  
+products.
+For Further Information
+Company TechD Cybersecurity Limited (NSE: TECHD)
+Compliance Officer Dipen Ashit Dalal, Company Secretary  |  cs@techdefence.com
+Investor Relations ir@techdefence.com
+Website www.techdefence.ai
+Disclaimer
+Capabilities describe intended scope and are confirmed for each engagement. A CBOM supports audit and compliance work as  
+evidence and does not by itself establish compliance with any standard or regulation. References to the NSA and CERT-In advisories  
+are summaries; readers should refer to the original advisories. Statements about future plans are forward-looking and involve risks  
+and uncertainties; the company does not undertake to update them, except as required by applicable law.

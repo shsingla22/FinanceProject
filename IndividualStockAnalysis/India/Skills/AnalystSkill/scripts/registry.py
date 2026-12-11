@@ -347,13 +347,28 @@ def company_name(sym: str) -> str:
     return company_meta(sym)["name"]
 
 
+def _onboarded_name(sym: str) -> str:
+    """The name of a company brought into the stores from outside the
+    constituents file (ListedUniverse/onboarded_companies.csv); the
+    symbol itself when it is not there either."""
+    import csv
+    path = INDIA / "ListedUniverse" / "onboarded_companies.csv"
+    if path.exists():
+        with open(path, newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("symbol") == sym and r.get("company_name"):
+                    name = r["company_name"].strip()
+                    return name.title() if name.isupper() else name
+    return sym
+
+
 def company_meta(sym: str) -> dict:
     import pandas as pd
     const = pd.read_csv(INDIA / "NiftyTotalMarket"
                         / "niftytotalmarket_constituents.csv")
     row = const[const.nse_symbol == sym]
     if not len(row):
-        return {"name": sym, "industry": ""}
+        return {"name": _onboarded_name(sym), "industry": ""}
     ind = row.iloc[0].industry if "industry" in row.columns else ""
     return {"name": str(row.iloc[0].company_name),
             "industry": str(ind) if isinstance(ind, str) else ""}

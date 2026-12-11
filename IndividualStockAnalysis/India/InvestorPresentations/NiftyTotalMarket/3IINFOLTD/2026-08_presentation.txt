@@ -1,0 +1,991 @@
+
+=== page 1 ===
+ 
+July 23, 2026  
+ 
+BSE Limited                             National Stock Exchange of India Limited  
+Sir Phiroze Jeejeebhoy Towers                                    Exchange Plaza, 5th Floor,  
+Dalal Street, Fort,                            Plot No. C -1, Block G  
+Mumbai – 400001                            Bandra Kurla Complex,  
+Scrip Code: 532628                                       Mumbai – 400051   
+                            Scrip code: 3IINFOLTD  
+Dear Sir/ Madam,  
+  
+Sub:  Press Release  and Investor Presentation  
+ 
+Please find enclosed herewith a Press Release issued by the Company, titled “ 3i Infotech Reported 
+Q1FY27 Revenue of ₹ 17 7.9 Crore  (4.3%  Growth YOY) .” 
+ 
+We are also enclosing Investor Presentation in relation to Financial Results for the quarter ended 
+June 30 , 2026.  
+ 
+You are requested to take the same on record.   
+ 
+Thanking you.  
+ 
+Yours faithfully,  
+For 3i Infotech Limited  
+ 
+ 
+Varika Rastogi  
+Company Secretary & Compliance Officer  
+ 
+Encl: as above  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+=== page 2 ===
+ 
+3i Infotech Reported Q1FY27 Revenue of ₹ 177.9 crore (4.3% Growth YoY)  
+ 
+•   Profitability remains resilient with PAT of ₹6.5 crore in Q1 FY27  
+•   EBIDTA at ₹11.5 crore at a Margin of 6.4%  
+•   25+ new client wins in Q1 FY27  
+ 
+Mumbai, July 23rd, 2026:  3i Infotech Limited (BSE: 532628) (NSE: 3IINFOLTD), a leading 
+provider of digital transformation, technology services and technology solutions, announced its 
+consolidated financial results for the first quarter ended June 30,2026. The Company continued 
+to maintain healthy operational discipline while investing in strategic growth initiatives . 
+ 
+Performance Highlights for Q1 FY27  
+ 
+•     Operating Revenue increased to ₹177.9 crore in Q1 FY27 from ₹170.5 crore in Q1 FY26,     
+       representing 4.3% YoY growth.  
+•     Gross margin improved to 14.4% in Q1 FY27, compared with 11.2% in Q1 FY26, reflecting  
+       improvement in operational performance.  
+•     Further, EBITDA stood at ₹11.5 crore in Q1 FY27 compared to ₹18.1 crore in Q1 FY26. 
+(Last year numbers included a one -time other income from US on ECS credit of ₹18.4 
+crore)  
+•  The Company secured order bookings of TCV ₹240.9 Crore (ACV ₹195.6 Crore) during 
+the quarter  
+ 
+ 
+Business & Geographic Performance Highlights for Q1 FY27  
+ 
+Business Segment Performance:  
+ 
+The Company's revenue mix remained well balanced during Q1 FY27, reflecting the strength of 
+its diversified business portfolio, broad industry presence, and geographically balanced 
+customer base. This diversification continues to provide resilience against  sector -specific 
+fluctuations while enabling sustainable growth across key markets.  
+ 
+• Application, Automation & Analytics (AAA)  continues to be the Company's largest 
+business segment, contributing 73.5%  of total revenue in Q1 FY27, supported by sustained 
+demand for application modernization, digital transformation, data & analytics, and AI -led 
+solutions.  
+ 
+• Infrastructure Services  (IS) Contributed 18.7%  of total revenue in Q1 FY27, reflecting 
+stable demand for cloud, cybersecurity, digital workplace, and managed infrastructure 
+services.  
+ 
+ 
+=== page 3 ===
+ 
+• Business Process Services (BPS)  Accounted for 7.8%  of total revenue in Q1 FY27, with 
+the business continuing to focus on operational excellence, customer experience, and 
+process transformation initiatives.  
+ 
+Industry & Geographic Performance:  
+ 
+• The IT sector remained the largest industry vertical, contributing nearly 46.0% of revenue, 
+followed by BFSI at approximately 32.9%.  
+ 
+• Geographically, the Company continued to maintain a balanced global footprint.  
+o India revenue stood at ₹66.6 crore in Q1 FY27 compared with ₹63.5 crore in Q4  
+FY26, while increasing 4.9% QoQ, supported by growth across key customer 
+accounts.  
+o U.S revenue stood at ₹91.2 crore in Q1 FY27 from ₹98.3 crore in Q4 FY26, with 
+sequential moderation of 7.2% QoQ.  
+o APAC Revenue was ₹4.3 crore in Q1 FY27 compared with ₹4.3 crore in Q4 FY26 
+and remained stable QoQ.  
+o MEA region delivered strong momentum, with revenue increased to ₹15.9 crore 
+in Q1 FY27 from ₹9.7 crore in Q4 FY26, recording a strong 64.0% QoQ growth 
+supported by new business wins.  
+ 
+• The Company continued to expand and diversify its customer portfolio during Q1 FY27, 
+securing 25+ new client wins. This strengthened its revenue base, broadened its customer 
+mix, reduced concentration risk, and reinforced its market presence across key sec tors.  
+ 
+• Building on the strategic initiatives undertaken in FY26, 3i Infotech continued to strengthen 
+execution across its core business lines while advancing its digital transformation 
+capabilities in Application, Automation & Analytics (AAA), Infrastructure Serv ices, and 
+Business Process Services (BPS). The Company remained focused on driving innovation, 
+platform -led delivery, and operational excellence to enhance customer outcomes.  
+ 
+• During the quarter, the Company also successfully managed a cybersecurity incident by 
+promptly activating its established incident response framework in collaboration with a 
+CERT -In empanelled forensic auditor. Critical operations were restored within a sh ort 
+timeframe with no material impact on business continuity or client delivery, while all 
+regulatory obligations were duly complied with. Building on the learnings from the incident, 
+the Company has further strengthened its cybersecurity posture through e nhanced 
+monitoring, SIEM optimisation, advanced endpoint protection, network segmentation, geo -
+fencing, and other security enhancements, reinforcing its commitment to operational 
+resilience and the protection of client and enterprise information assets.  
+ 
+ 
+ 
+=== page 4 ===
+ 
+Commenting on the Q1 FY27 performance, Mr. Raj Ahuja, Group CEO, 3i Infotech Limited, 
+said:  
+ 
+“Our first quarter performance reflects the disciplined execution of the strategic priorities we 
+outlined at the beginning of FY27. Over the past two years, we have focused on strengthening 
+the fundamentals of the business by improving operational efficienc y, enhancing profitability and 
+building a scalable foundation for long -term growth. During the quarter, our focus remained on 
+translating these investments into execution across the organisation.  
+ 
+Building on the organisational strengthening undertaken over the past year, we have further 
+reinforced our leadership team with the appointment of experienced business and sales leaders. 
+A key milestone during the quarter has been the continued operational isation of our Centre of 
+Excellence (CoE) -led operating model. Our CoEs are deeply embedded across the organisation, 
+enabling closer collaboration between delivery, solutioning and go -to-market teams while driving 
+innovation through reusable intellectual property, AI -enabled accelerators and standardised 
+delivery frameworks.  
+ 
+Looking ahead, we remain focused on executing our six strategic priorities, People, Process, 
+Productivity, Platform, Partnering and Profitability, while maintaining disciplined capital allocation 
+and operational excellence. As enterprises increasingly accelerate AI -enabled, cloud -first and 
+platform -led transformation, we believe 3i Infotech is well positioned to capitalise on these 
+opportunities thro ugh its integrated portfolio spanning Applications, Infrastructure Services, 
+Business Process Services and the NuRe ™ portfolio.  
+ 
+The progress made during the first quarter reinforces our confidence in the direction of the 
+business. While many of our strategic initiatives will continue to mature over the coming quarters, 
+we remain focused on accelerating sustainable revenue growth, m aintaining margin discipline 
+and creating long -term value for our customers, employees, partners and shareholders as we 
+advance our Vision 2030 ambitions."  
+ 
+Key Highlights of the Consolidated Financial Performance  
+ 
+Q1 FY27 ended July 23rd,2026 (Consolidated)  
+ 
+•  Operating Revenue stood at ₹177.9 crore, a growth of 4.3% YoY and 1.3% QoQ  
+•  Gross margin at ₹25.7 crore in Q1FY27 (vs. ₹22.1 crore in Q4 FY26, vs. ₹19.1 crore in Q1 
+FY26)  
+•  EBITDA stood at ₹11.5 crore with margin of 6.4%  
+•  PAT recorded at ₹6.5 crore (vs. ₹7.3 in Q4 FY26, vs. ₹7.5 crore in Q1 FY26)  
+ 
+Q1 FY27 ended July 23rd,2026 (Standalone)  
+ 
+•  Operating Revenue stood at ₹75.1  crore (vs. ₹74.8 crore in Q4 FY26)  
+•  PAT recorded at ₹6.6 crore (vs. ₹13.7  crore in Q4FY26, vs. ₹1.4  crore in Q1 FY26)  
+ 
+ 
+=== page 5 ===
+ 
+ 
+About 3i Infotech Limited  
+ 
+3i Infotech Limited incorporated in 1993 and headquartered in Mumbai, India, provides 
+information technology services and software solutions. Since its inception the company has 
+30+ years of experience in delivering business value to its clients across mul tiple industry 
+verticals. 3i Infotech has emerged as a leading name in propelling the current wave of digital 
+transformation initiatives, with deep domain expertise across BFS, IT, Insurance, Manufacturing, 
+Retail and Government sectors. It operates through three key business segments, (i) AAA unit 
+anchors 3i Infotech’s digital services by integrating Application Development & Maintenance, 
+Automation, and Analytics to drive enterprise transformation. It deliv ers scalable applications, 
+streamline operations using RPA, and enables detailed decisions through business intelligence 
+and strategic analytics. (ii) Infrastructure Services include end -user computing, data centre 
+management, cloud enab lement, and network management, delivered via 3i Infotech’s Global 
+Command Centre with 24x7 support, ITIL -aligned practices, and SLA driven delivery. The 
+offerings cover cloud transformation, remote infrastructure management, hybrid cloud 
+readiness, proact ive monitoring, and integrated cybersecurity. (iii) 3i Infotech’s Digital BPS 
+provides services in claims, fund accounting, and collections —driving efficiency, cost savings, 
+and better customer experience. The Company has over 3700+ employees a nd over 300+ 
+clients globally.  
+ 
+For more information, please visit https://www.3is -infotech.com/  
+ 
+For Further Information, Please Contact:  
+ 
+3i Infotech Limited  
+investors@3i -infotech.com   
+ 
+=== page 6 ===
+Q1 FY27
+Investor Presentation
+July 23, 2026
+=== page 7 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  2
+Company 
+ O
+verview
+ 04
+Financials 
+ 21
+Future strategic roadmap  
+ 25
+=== page 8 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  3Disclaimer
+This presentation  and the following  discussion  may contain  “forward  looking  statements”  by 3i Infotech  Limited  that 
+are not historical  in nature . These  forward -looking  statements,  which  may include  statements  relating  to future  results  of 
+operations,  financial  condition,  business  prospects,  plans  and objectives,  are based  on the current  beliefs,  assumptions,  
+expectations,  estimates,  and projections  of the management  of 3i Infotech  Limited  about  the business,  industry  and 
+markets  in which  the company  operates .
+These  statements  are not guarantees  of future  performance,  and are subject  to known  and unknown  risks,  
+uncertainties,  and other  factors,  some  of which  are beyond  3i Infotech’s  control  and difficult  to predict,  that could  cause  
+actual  results,  performance  or achievements  to differ  materially  from  those  in the forward -looking  statements . Such  
+statements  are not, and should  not be construed,  as a representation  as to future  performance  or achievements  
+of the 3i Infotech  Limited .
+In particular,  such statements  should  not be regarded  as a projection  of future  performance  of 3i Infotech . It should  be 
+noted  that the actual  performance  or achievements  of 3i Infotech  may vary significantly  from  such statements .
+=== page 9 ===
+Company Overview
+=== page 10 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  5
+DIGIT AL INSIDE
+Modernizing apps | Automation | Analytics
+COGNITIVE POWERED
+Using emerging technology for intelligent insights
+EDGE READY
+Addressing security & efficiency from core to edgeElevating businesses safely to cloudCLOUD FIRST 3500+
+EmployeesRevenue
+FY’26 ₹ 693.3 Cr.
+Q1 FY’27 ₹ 177.9 Cr.300+
+Global Active Clients
+Major  Contender’ by Everest  Group  in itsPEAK  Matrix® in
+▪Banking,  Financial  Services,  and Insurance  (BFSI)  IT Services  2025
+▪Next-Generation  Quality  Engineering  Services  2024
+'Aspirant’ by Everest  Group  in itsPEAK  Matrix® in
+▪Talent  Readiness  for Next-Gen Data , Analytics,  and AI Services  2025
+▪Talent  Readiness  for Next-Gen Application  Services  2025
+▪Application  Management  Services  2025 , 2024
+▪Digital  Transformation  Services  for Mid-market  Enterprises  2024
+▪Application  Automation  Services  Assessment  2023
+Featured in Gartner’s Market Guide , 2023 for 
+▪Leveraging  Latest  Technologies  to Automate  Applications  Testing  – Flexib +
+▪Representative  Vendor  for Higher  Education  Student  Information  Systems  - NuRe  Campus
+▪Oracle Cloud Infrastructure Professional and Managed Services
+▪Vendor Identification Toolkit for Cloud ERP, CRM, and HCM Implementation Service ProvidersBORN OUT OF A BANK
+5+ COUNTRIES
+
+=== page 11 ===
+www.3i-Infotech.com
+United States of America
+•New JerseyUAE
+•Dubai
+•Sharjah
+•Abu DhabiIndia
+•Mumbai
+•Delhi NCR
+•Chennai
+•Bengaluru
+•Hyderabad
+Thailand
+•BangkokCanada
+•Vancouver
+Kenya
+•
+Nairobi
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  ‹#›Our Global Footprint
+=== page 12 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  7
+At A Glance
+Products
+ Steady  Revenue 
+Q1 FY27
+₹ 177.9  Crore
+FY26
+₹ 693.3  Crore
+Profitability
+Q1 FY27  
+EBITDA  ₹11.5  Crore
+PAT ₹ 6.5 Crore
+EPS ₹ 0.31
+FY26  
+EBITDA  ₹72.0  Crore
+PAT ₹ 35.1 Crore
+EPS ₹ 1.83
+Clientele
+300+ 
+Clients
+Globally
+Recognitions
+TCV
+₹ 240.9 Crore
+ACV
+₹195.6 Crore
+Headcount
+3596 (Q1 FY27)
+Women Employees
+25% (Q1 FY27)
+Voluntary Attrition
+9% (Q1 FY27)
+
+=== page 13 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  8Journey so far…
+1993 -2005
+1993
+Born out of ICICI Bank 
+Limited
+1999  
+Started IT services business 
+for external customers 
+2002
+ICICI divested majority stake
+2005
+Initial Public Offering with 
+listing on NSE & BSE2006 -2010 
+2006  
+Issued FCCB of US$50 million 
+with
+listing on the Singapore Stock 
+Exchange
+2007   
+Achieved 1:1 revenue mix 
+between products and services
+Crossed consolidated revenue 
+mark of INR 1,000Cr
+2008 - 10  
+Pursued multiple acquisitions 
+across the globe using LBO2011 -20152011
+Company went into 
+debt restructuring
+2014
+Partnership with 
+CRMnext
+2016 -2020
+Bagged the
+‘Best Innovative IT 
+Company of the Year’ 
+award2021 -20252021
+Completed products business 
+transfer to Apax Partners at 
+~INR 1,000 Cr valuation
+2022
+Invested  in Education Technology 
+Platform “NuRe Campus”
+2023
+Won first B2B2C deal from 
+RailTel (Indian Railways)
+2024
+Stake Dilution in NuRe 
+MediaTech  Limited
+2025
+Closure of legacy issues
+In-house development of new 
+age products2026 -
+Successful closure of rights 
+issue
+Launch of AI & New age 
+Tech vertical
+Operationalisation  of CoE-
+led Delivery Model across all 
+Business Segments
+SAP Partnership to 
+strengthen Enterprise 
+Transformation Capabilities
+
+=== page 14 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  9
+N U R E  I N T E L L I G E N C E  - W H E R E  A I  M E E T S  E N T E R P R I S E  E X E C U T I O N  |  M L  |  B L O C K C H A I N  We Manage And /Or Modernize Client Ecosystems
+Offering Stack View
+ENGAGEMENT MODELS
+Time & Material | Fixed Price Project | Outcome LinkedMAJOR INDUSTRIES
+IT | BFSI | Government | Manufacturing
+PROFESSIONAL SERVICES PROVIDED ACROSS DOMAIN & TECHNOLOGY PEOPLE DEPLOYMENT ACROSS ALL LOB’S
+BUSINESS PROCESS SERVICES
+▪Application Development, Modernization & Support
+▪Data Operations/Transformation – BI & Analytics▪T&M – Voice & Non Voice
+▪Registrar & Transfer Agent (RTA) Services▪Hybrid IT Managed Services 
+     Server | NW | Storage | DB | EUS | NOC | SOC
+▪Multi Vendor Services
+▪Digital First Testing & Automation
+▪AI powered use cases
+▪Gen AI
+▪Agentic AI▪Digital BPO – Sales, Service
+▪Back Office Operations & Automation▪CSP & Managed Service Provider
+▪Cloud Observability & Optimization
+▪SASE & Cybersecurity ServicesM A N A G E
+M O D E R N I Z EAPPLICATION, AUTOMATION , ANALYTICS INFRASTRUCTURE SERVICES
+=== page 15 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  10NuRe –Our New Age Product Umbrella
+An integrated  Governance,  Risk and Compliance  (GRC)  platform  that enables  
+organisations  to strengthen  governance,  manage  enterprise  risk, ensure  
+regulatory  compliance  and support  ESG initiatives  through  configurable  
+workflows  and a modern  Document  Management  System  (DMS) . 
+The platform  replaces  fragmented  manual  processes  with a unified  digital  
+framework  that enhances  collaboration,  document  governance  and 
+operational  transparency .Governance, Risk, and Compliance along with Modern Document 
+Management System (DMS)
+A comprehensive  quality  engineering  platform  
+that enables  automated  functional  and non-
+functional  testing  across  the software  
+development  lifecycle . 
+By supporting  continuous  testing,  intelligent  
+scheduling  and repeatable  execution,  NuRe
+  
+Flexib + improves  software  quality,  accelerates  
+release  cycles  and reduces  deployment  risk.Digital -first Quality Engineering 
+and Test Automation
+A cloud -based  enterprise  platform  designed  for higher  education  
+institutions,  enabling  end-to-end management  of admissions,  
+academics,  examinations,  governance,  compliance  and student  
+lifecycle  processes . 
+Through  configurable  workflows,  analytics  and real-time 
+dashboards,  the platform  enhances  institutional  efficiency,  
+transparency  and data-driven  decision -making .Cloud -based Enterprise Automation System for Higher 
+Education InstitutionsA cloud -based  sales  CRM  platform  that enables  
+organisations  to manage  leads,  opportunities  and 
+customer  engagement  through  a unified  interface .
+Real-time dashboards,  pipeline  visibility  and performance  
+analytics  help improve  sales  governance,  forecasting  
+accuracy  and decision -making  across  the sales  lifecycle .NuRe Flowbit
+Under Development
+Unified Sales CRM and Pipeline Management 
+Platform
+=== page 16 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  11Today’s Enterprise Stack… Mapped to 3i Offerings 
+Legacy > EOL > Modernize  | Move 
+app from Data Centre > CloudLegacy > EOL > Modernize
+Move app from Data Centre > Cloud
+Business Process AutomationInfrastructural Data > ETL > DW > 
+Dashboard > BI & Enterprise 
+ReportingSmart human in the loop > 
+Humanoid > Interaction driven 
+experiences
+PEOPLE | PROCESS | TECHNOLOGY
+Efficiencies | Reduction of TCO | Increased Agility
+*Customer Experience |  Back Office Ops |  RTA -Next 
+*Data & Analytics   |  AI/ML
+*ADMS |  Testing   Automation |  Enterprise Applications
+*Cloud |  Cybersecurity |  Digital Workplace |  Tools & PlatformsVoice – Sales, Customer Experience
+Digital Back -office Operations
+Registrar & Transfer Agency Services
+BI, Reporting, 
+Analytics & AIAI Use Cases
+Interaction Analytics
+Demand ForecastingData 
+Warehouse 
+Services
+Automated Enterprise
+ Governance
+SASE, SOC, VAPT, 
+vCISOCloud 
+Migration | 
+Management | 
+OptimizationEnterp rise Automation
+Universities
+Digital Infrastructure 
+Management Services
+*CoE names and branding are indicative and subject to finalisation.Digital First 
+Testing Automation
+=== page 17 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  12Select Clients 
+BANKING
+INSURANCE
+ INFORMATION TECHNOLOGY
+
+=== page 18 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  13Select Clients 
+GOVERNMENT
+MANUFACTURING FINANCE
+ENERGY SECTOR E - COMMERCE
+ HEALTH CARE
+
+=== page 19 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  14Key Deal Wins -Q1 FY27
+Hindustan Petroleum Corporation Limited  awarded 3i Infotech multiple 
+purchase orders for IT Facility Management Services  across its Corporate R&D 
+Centre, Visakh Refinery, Head Office, Zones and other pan -India locations, 
+covering endpoint, server and enterprise infrastructure support.INDIA ENERGY INFRASTRUCTURE
+VaporVM  IT Services DMCC  awarded 3i Infotech Software Solutions L.L.C. a 
+large professional services  engagement covering technology resource 
+deployment across cybersecurity, cloud security, network operations, 
+infrastructure support, service delivery and systems administration.UAE TECHNOLOGY RESOURCINGNational Commodity & Derivatives Exchange Limited  renewed its managed 
+services  engagement with 3i Infotech for infrastructure management, onsite 
+Facility Management Services, data centre and disaster recovery operations, 
+server administration, network security and asset management.INDIA MARKETS INFRASTRUCTURE
+SBI General Insurance Company Limited  renewed its DWBI  engagement with 
+3i Infotech, covering data warehouse, business intelligence, reporting support 
+and change request services to strengthen data -driven operations and service 
+continuity.INDIA INSURANCE DATA
+Leading Public Sector General Insurance Company  selected 3i Infotech for an 
+applet -less, device -agnostic biometric Two -Factor Authentication  solution 
+integrated across core insurance, HRMS, ECM, SAP investment systems and 
+supporting applications.INDIA INSURANCE CYBERSECURITY
+Global Research & Publishing Solutions Company  selected 3i Infotech Inc. for 
+AWS Cloud Billing Services  under a Cloud Solution Provider model, 
+strengthening 3i Infotech's cloud services portfolio and North America presence.USA PUBLISHING CLOUDLeading City Gas Distribution Company  awarded 3i Infotech Digital BPS a call 
+centre operations  engagement, strengthening the company's position in 
+customer experience and managed business process services for the utilities 
+sector.INDIA UTILITIES BPS
+Momentum across Infrastructure, Digital Engineering, Cybersecurity, Data, Cloud, Automation and Business Process Services.
+Private and ConfidentialOhio Transmission LLC , part of OTC Industrial Technologies, selected 3i Infotech Inc. for 
+a contracts monitoring and administrative support  engagement, adding a new North 
+America client relationship.USA INDUSTRIAL BPS
+=== page 20 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  15Key Deal Wins -Q1 FY27
+Nathdwara  Temple Board  selected 3i Infotech to implement a Document 
+Management System  with e -Filing, scanning, OCR, indexing, archival, secure 
+access and digitisation of office records.Credit Guarantee Fund Trust for Micro and Small Enterprises  awarded 3i 
+Infotech an additional order for application software maintenance , 
+development and support across legacy platforms, internal IT applications, APIs 
+and information security operations.INDIA GOVERNMENT APPLICATIONS
+INDIA GOVERNMENT
+CG Power and Industrial Solutions Limited  selected 3i Infotech for Facility 
+Management Services  and IT helpdesk support across multiple locations, 
+supported by application development, server administration and regional 
+technology resources.
+Leading Indian Private Sector Bank awarded 3i Infotech a large -scale 
+document inventory and digitisation  engagement covering approximately 51 
+lakh credit card application records, including data capture, barcoding, 
+classification, secure handling and records management.PNB Housing Finance Limited  renewed its Digital Infrastructure 
+Management Services  engagement with 3i Infotech, covering Facility 
+Management Services, data centre support, colocation and related managed 
+infrastructure services.
+Al Ain Farms  selected 3i Infotech for a professional services engagement 
+involving the deployment of specialised technology resources , strengthening 
+3i Infotech's enterprise services presence in the UAE.
+Flexible Plan Investments, Ltd.  selected 3i Infotech Inc. for Microsoft 365 
+email migration  and digital workplace modernisation, including transition from 
+on-premises Microsoft Exchange to Exchange Online.
+J&B Medical  awarded 3i Infotech Inc. a technology services engagement, 
+strengthening the company's presence in the North America healthcare sector  
+and expanding its portfolio of US -based client relationships.INDIA MANUFACTURING INFRASTRUCTURE
+INDIA BANKING DIGITISATIONINDIA HOUSING INFRASTRUCTURE
+UAE AGRIBUSINESS RESOURCING
+USA INVESTMENTS WORKPLACE
+USA HEALTHCARE TECHNOLOGY
+Broad -based momentum across India, US, APAC and the Middle East, spanning banking, insurance, government, manufacturing, 
+healthcare and enterprise technology.
+Private and ConfidentialDIGITISATION
+=== page 21 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  16
+Values & 
+Aspirations
+Our Purpose
+Enabling Transformation That's Agile, Secure, 
+and Intelligent in A Digital -First Future 
+At 3i Infotech, we are dedicated to consistently 
+maximizing your digital potential, helping you achieve 
+tangible results. Our innovative solutions and expert 
+guidance are crafted to bring your vision to life.
+Heart Over
+HypeInvent with
+Purpose 
+Together,
+We Go Further Foundations
+FirstBuilt to Bounce 
+Back Own the
+Outcome
+=== page 22 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  17
+Our 
+Differentiators
+Engagement FlexibilityOutcome based 
+partnership linked to 
+business KPIs
+First-Time Right SolutionAlignment of business & 
+process objectives - fix the 
+process before fixing the 
+technology
+Superior Technology StackMicroservices, SASE, AI, 
+ML, Generative AI, 
+Cloud Observability & 
+Optimization
+Tech Agnostic SolutionsLeverage clients existing 
+investments, achieve 
+interoperability and 
+compatibility
+Agile Workforce Providing right skilled 
+and borderless future 
+ready workforce
+Globally Local Presence Understanding of 
+people, culture & 
+business environments 
+across all continents
+Ease of Working with 3i“Try & Buy” flexibility
+“No Capex only Opex ”
+“Pay As You Go” model
+
+=== page 23 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  18Client Testimonial –India
+“...your team  has done  in keeping  our 
+network  secure  and our systems  running  
+smoothly .
+Your team’s  collective  efforts  in 
+monitoring  threats,  implementing  security  
+measures,  and responding  swiftly  to 
+potential  issues  have  made  a huge  
+difference . I would  like to thank  
+Team(Posted  at Saket)  for their dedication,  
+and exceptional  work  in strengthening  and 
+maintaining  our network  and cybersecurity  
+systems .
+Let’s keep  up the great  momentum!”
+ 
+Mr. S.K Singh
+Dy. General Manager (ITS)
+“3i team has been working with us 
+from a long time. Their prompt 
+service and good understanding of 
+client requirements has been of 
+great help to us. They have been 
+associated with us as partners in 
+project implementations and 
+solutions. 
+We wish them good success and 
+growth. ”
+Sameer Mulye , 
+CTO“3i Infotech has been an invaluable 
+technology outsourcing partner for our 
+organization. Their strong delivery 
+capability, combined with the ability to 
+quickly identify and provide the right 
+talent, ensures rapid resource availability 
+and seamless onboarding. Their team 
+demonstrates a deep understanding of 
+role-specific skill requirements, 
+consistently supporting us with the right 
+professionals at the right time. We highly 
+value this partnership and look forward to 
+continued collaboration”
+Hardik Sanghvi , 
+CTO“3i Infotech has consistently 
+supported our ongoing technology 
+initiatives with a strong and capable 
+team. Their professionals have 
+integrated seamlessly with our 
+teams and contributed effectively 
+across multiple development and 
+support engagements.
+Their responsiveness, execution 
+discipline and commitment to 
+delivery timelines have made them 
+a reliable partner for our Infra 
+Support.”
+Nair Shaikh 
+Head IMS
+
+=== page 24 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  19Client Testimonial –US and APAC
+“3i Infotech has been a reliable partner 
+in supporting our digital initiatives 
+through their skilled IT consulting team. 
+Their QA specialists and developers have 
+contributed effectively to the execution 
+of key projects, ensuring quality, 
+consistency, and timely delivery.
+We value  their flexibility,  technical  
+expertise,  and commitment  to 
+supporting  our evolving  business  
+requirements .”
+Sat Bhattacharya
+CTO“I would like to highlight the 
+consistently strong performance of 
+the L1 and L2 teams over this period. 
+They have demonstrated a high level 
+of ownership and accountability in 
+handling troubleshooting activities, 
+ensuring timely and thorough 
+resolution of issues . Their disciplined 
+approach to consistent follow -ups, 
+along with clear communication , has 
+significantly improved the efficiency 
+of the resolution and maintaining 
+client SLA . In addition to their core 
+support responsibilities, the teams 
+have taken on substantial 
+development work, particularly in ETL 
+processes and data quality validation. 
+Furthermore , the teams have been 
+actively adopting AI -driven 
+approaches to enhance development , 
+testing , and monitoring capabilities. 
+This includes leveraging automation 
+and intelligent insights to streamline 
+workflows, reduce manual effort, and 
+improve accuracy . Their willingness to 
+embrace new technologies and 
+continuously evolve their skill sets is 
+playing a key role in driving efficiency 
+and innovation across the function.”
+Witchaon  Kaesornsutjarit
+Director, Digital Solutions"3i Infotech has consistently 
+delivered strong support for our 
+application and production 
+environments. Their team has shown 
+dedication, quick turnaround, and 
+solid domain knowledge in handling 
+support activities, system 
+monitoring, and enhancements, 
+helping maintain stable and efficient 
+operations. We value their 
+cooperative approach and ongoing 
+alignment with our changing 
+business requirements ."
+Santhosh Atmakuri
+Project Manager“3i Infotech  has been  a dependable  
+partner  in supporting  our technology  
+initiatives  through  their skilled  IT 
+consulting  team . Their  system  analysts  
+and developers  have  effectively  
+contributed  to the execution  of key 
+projects,  ensuring  timely  delivery  and 
+alignment  with our requirements .
+We appreciate  their flexibility,  technical  
+capabilities,  and commitment  to 
+supporting  our ongoing  initiatives .”
+Chalerm Ratanasirilak
+VP Government Application Design and 
+Development
+
+=== page 25 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  20Organization Structure
+Group Chief Executive OfficerMr. Raj Ahuja
+Business, Sales & Delivery
+Corporate
+Business Head – USAHarish
+Shenoy
+Business Head – MEAJagadish
+Machaiah
+Business Head – ISVenu Gopal
+Reddy
+Business Head – AAAAnand
+Savla
+Sales Head – INDIAJayant
+Bhrara
+Chief Risk OfficerGirish
+Nair
+Business Head – BPSManish
+Falwaria
+Chief Financial 
+OfficerKalpesh
+Shah
+Sr. Vice President -
+Human  ResourcesShilpa Pai 
+Company SecretaryVarika
+Rastogi
+CTO & Head of 
+InnovationShirish
+Kalamkar
+Global PreSales  HeadShivani
+Rai
+
+=== page 26 ===
+Financials
+=== page 27 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  22Financial Highlights –Q1 FY27
+*    Operating  Revenue  increased  by  4.3% YoY & 1.3% QoQ  to ₹177.9 Cr, driven  by COE led delivery  model  with sustained  
+customer  demand . 
+#   EBITDA & PAT remained resilient at ₹ 11.5 Cr & ₹6.5 Cr respectively, demonstrates improved operational efficiencies and 
+disciplined cost management. 
+^   Includes  a one-time other  income  from  US on ECS credit  of ₹18.4 crore .
+170.5 175.7 177.9 
+Q1 FY26 Q4 FY26 Q1 FY27OPERATING REVENUE*
+ EBITDA#
+7.57.3
+6.5
+Q1 FY26 Q4 FY26 Q1 FY27PAT#
+18.1 
+12.0 11.5 
+Q1 FY26 Q4 FY26 Q1 FY27^
+^
+=== page 28 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  23Revenue Mix
+68.7%74.9% 73.5%20.8%17.6% 18.7%10.2%8.1% 7.9%
+Q1 FY26 Q4 FY26 Q1 FY27
+AAA IS BPSLOB Industry Region
+38.3%34.6% 32.9%44.7% 51.5%
+46.0%6.9% 3.6%
+4.8%5.8%3.0%
+3.3%4.3%7.3%13.0%
+Q1 FY26 Q4 FY26 Q1 FY27
+BFSI IT Government Mfg. & FMCG Others45.1%55.9%51.2%45.1%36.1%
+37.5%6.1%5.5%8.8%3.7% 2.4% 2.4%
+Q1 FY26 Q4 FY26 Q1 FY27
+US India MEA APAC
+•Business  mix remained  in range  during  the quarter,  supported  by stable  LOB contribution  and a well-diversified  industry  and geographic  
+footprint . 
+•AAA contributed  73.5% of revenue,  while  IT continued  to be the largest  industry  at 46% and the US remained  the largest  geography  at 51.2%, 
+reflecting  a balanced  business  portfolio .
+Note : AAA - Application,  Automation,  Analytics ; IS – Infrastructure  Services ; BPS – Business  Process  Services
+=== page 29 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  24Client Revenue Contribution
+27%40%52%
+23%38%52%
+23%36%49%
+Top 5 Top 10 Top 20Q1 FY’26
+Q4 FY’26 
+Q1 FY’27Revenue Contribution -Top 20 Customers 
+=== page 30 ===
+Future Strategic 
+Roadmap
+=== page 31 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  26Strategic Plan -Vision 2030 & Beyond
+FY25
+FY26FY27
+FY30..
+ Talent acquisition and retention
+ Margin pressure during growth & capability 
+investment
+ Dependency on key clients
+ Scaling challenges across geographies
+ Execution risk in new initiatives Stabilized core business operations
+ Built an accountable leadership team (WIP)
+ Implemented agile organization structure
+ Achieved cost optimization & Margin 
+improvements
+ Reported positive EBITDA in last 2 years
+ Added 81 new clients & expanded multiple 
+accounts→ Strengthened the Technology organization through CoE-driven skill 
+development
+→ Focus on AI/ML , New age technology led delivery model
+→ Improved execution consistency, productivity, solution -led delivery and time -
+to-value.
+→ OEM partnership progressing through  deeper engagement to accelerate 
+growth and next generation delivery
+→ Strengthened business, sales and CoE leadership to accelerate AI -led 
+innovation, domain expertise and delivery excellence.
+→ Aspire to achieve 3x revenue & deliver double -digit EBITDA margin by FY30
+→ Strengthen sales engine with vertical -focused approach
+→ Drive cross -sell & wallet share across clients
+→ Invest in capability building, automation & delivery 
+excellence
+→ Strategic M&A - capacity & capability driven
+=== page 32 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  27Highlights & Strategy
+AAA BPS IS
+FY26 Highlights:
+➢Revenue: ₹135.9Cr; GM: 14.4%
+➢Continued focus on outcome -based pricing 
+resulting in more SLA achievement showcasing 
+delivery excellence.
+FY27 Strategy:
+Cloud & Infrastructure Modernization​ :
+•Accelerate cloud, workplace and infrastructure 
+transformation
+•Build scalable cloud -native and AI -enabled 
+operations
+AI-driven IT Operations​
+•Strengthen observability, AI -Ops, monitoring, 
+DevSecOps , and automation frameworks
+•Shift towards predictive and intelligent IT 
+operations
+Digital Experience &Operational Efficiency​
+•Enhance workplace through digital solutions
+•Improve efficiency through centralized tools and 
+automation
+Scalable Delivery & Capability Building
+•Strengthen OEM ecosystems and cloud 
+partnerships
+•Build standardized and secure delivery 
+frameworks​FY26 Highlights:
+➢₹63.9 Cr revenue; GM: 17.8%
+➢High service levels, no audit issues,  99% SLA 
+adherence
+FY27 Strategy:
+Digital -first Business Transformation ​:
+•Continue to focus on AI -enabled and 
+platform -led BPS operations​
+•Enhancement of capabilities towards Customer 
+Experience, Back Office, and RTA -Next ​
+Operational Intelligence & Automation​:                              
+•Automate KYC, underwriting, claims, and back -
+office operations 
+•Strengthen AI -led CX and analytics 
+capabilities ​
+Market Expansion & Brand Positioning​
+•Expand into new verticals with platform -led 
+offerings ​
+•Positioning as a digital transformation partner 
+Scalability & Operational Excellence
+•Establish Global CoEs  for standardization and 
+scalability​
+•Strengthen recurring revenue models through 
+managed services​.FY26 Highlights:
+➢Largest revenue contributor
+➢₹493.2 Cr revenue (71.1% of total); GM: 13.4%
+➢Enhanced customer relationships and 
+maintained business continuity across existing 
+and new clients.
+FY27 Strategy:
+Enterprise Modernization​:
+•Enhance offerings towards ERP , Automation, 
+Analytics and Testing services with AI -led 
+solutions
+Business Growth & Market Expansion​ :
+•Strengthen OEM partnerships and CoE-led 
+solution offerings
+High -margin & Scalable Offerings​:
+•Build AI -powered automation and scalable 
+delivery models
+•Develop reusable accelerators and standardized 
+frameworks
+Capability & Talent Development​
+•further enhancement in  AI, cloud, automation, 
+and analytics related capabilties .
+•Drive innovation through CoE-led delivery 
+excellence
+=== page 33 ===
+www.3i-Infotech.com
+www.3i -Infotech.com   |  © 2026 3i Infotech  |  28Growth Drivers
+COE-led capability  development  combined  with solution -driven  sales  to modernize  offerings  and drive  integrated,         
+AI-enabled  solutions  across  businesses
+Growth  driven  by strategic  account  expansion,  new client  acquisition,  and building  capabilities  in high-potential  
+verticals  such as Healthcare,  Retail,  Travel  & Hospitality,  and digital -native  enterprises
+Develop  deep  expertise  in 2–3 priority  verticals  through  playbooks,  case studies,  and domain  expertise  to 
+strengthen  market  positioning
+Enable  scalable  operations  through  structured  delivery  frameworks,  automation -first transitions,  and flexible  
+workforce  models
+Strengthen  positioning  as a digital -first transformation  partner  through  targeted  marketing  and strategic  
+partnerships
+Build  a future -ready  workforce  through  multi -skilling,  AI/cloud  upskilling,  and CoE-driven  capability  development
+Rs 2030+ 
+Cr. 
+Revenue 
+by
+20301.
+2.
+3.
+4.
+5.
+6.
+=== page 34 ===
+marketing@3i-infotech.com
+www.3i-infotech.commarketing@3i -infotech.com
+www.3i -infotech.com
+Corporate Office: 3i Infotech Limited, Tower # 2, 
+Wing E, 6th floor, Nexus Grand Central, Navi 
+Mumbai – 400706, Maharashtra, India
+Registered Office: International Infotech Park, Vashi 
+Station Complex, Navi Mumbai - 400703, 
+Maharashtra, India
+asia pacific |north america |middle east

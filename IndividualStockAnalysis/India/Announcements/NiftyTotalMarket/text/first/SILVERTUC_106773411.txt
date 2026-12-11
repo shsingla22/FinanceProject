@@ -1,0 +1,152 @@
+ 
+ 
+ 
+ 
+ 
+Date: 7th September, 2026  
+To, 
+The Manager, 
+Listing Department 
+NATIONAL STOCK EXCHANGE OF INDIA 
+LIMITED 
+Bandra Kurla Complex, 
+Bandra (East), 
+Mumbai – 400 051 
+Symbol: SILVERTUC To, 
+The Manager, 
+BSE LIMITED 
+Phiroze Jeejeebhoy Towers, 
+Dalal Street 
+Mumbai – 400 001 
+Scrip Code - 543525 
+ 
+ 
+Subject: Investor Presentation on the Financial Results of Silver Touch Technologies 
+Limited (“the Company”) for the first quarter of FY 2026-27. 
+Respected Sir/ Madam, 
+We hereby enclose an Investor Presentation “Silver Touch Technologies Limited Investor 
+Presentation Q1 FY26-27. ” 
+The above intimation will also be made available on company’s website i.e. 
+https://www.silvertouch.com .  
+Kindly take the above intimation on the record.  
+Thanking you, 
+Yours Faithfully, 
+ 
+FOR SILVER TOUCH TECHNOLOGIES LIMITED 
+ 
+  
+RAHUL ADVANI  
+COMPANY SECRETARY & COMPLIANCE OFFICER 
+ 
+Encl: As above 
+ 
+SILVER TOUCH
+ SILVER TOUCHTECHNOLOGIES LIMITED
+ TECHNOLOGIES LIMITED
+Q1 FY27 INVESTOR PRESENTATION1
+AI
+AI
+This document has been prepared for information purposes only and is not an offer or invitation or recommendation to buy or sell any securities
+of Silver Touch Technologies Limited ("SILVERTUC" - NSE, "543525" - BSE "Company"), nor shall part, or all, of this document form the basis of, or be
+relied on in connection with, any contract or investment decision in relation to any securities of the Company. This document is strictly
+confidential and may not be copied, published, distributed or transmitted to any person, in whole or in part, by any medium or in any form for
+any purpose. The information in this document is being provided by the Company and is subject to change without notice. The Company relies
+on information obtained from sources believed to be reliable but does not guarantee its accuracy or completeness.
+This document contains statements about future events and expectations that are forward-looking statements. These statements typically
+contain words such as "expects" and "anticipates" and words of similar import. Any statement in this document that is not a statement of
+historical fact is a forward-looking statement that involves known and unknown risks, uncertainties and other factors which may cause our
+actual results, performance or achievements to be materially different from any future results, performance or achievements expressed or
+implied by such forward-looking statements.
+None of the future projections, expectations, estimates or prospects in this document should be taken as forecasts or promises nor should they
+be taken as implying any indication, assurance or guarantee that the assumptions on which such future projections, expectations, estimates or
+prospects have been prepared are correct or exhaustive or, in the case of the assumptions, fully stated in the document. The Company
+assumes no obligations to update the forward-looking statements contained herein to reflect actual results, changes in assumptions or
+changes in factors affecting these statements.
+You acknowledge that you will be solely responsible for your own assessment of the market and the market position of the Company and that
+you will conduct your own analysis and be solely responsible for forming your own view of the potential future performance of the business of
+the Company.
+DISCLAIMER
+ DISCLAIMER
+| Silver Touch Technologies Limited 2
+TABLE OF 
+       CONTENT
+TABLE OF 
+       CONTENT
+| Silver Touch Technologies Limited 3Company
+OverviewPerformance
+Highlights
+Business
+OverviewWay
+Ahead
+Consolidated total revenue at ₹78.02 Cr,
+registering ~23.45% YoY growth, driven by
+continued execution across government
+and enterprise digital transformation
+projects.
+| Silver Touch Technologies Limited
+KEY HIGHLIGHTS - Q1FY27
+ KEY HIGHLIGHTS - Q1FY27GROWTH PERFORMANCE
+Strengthened AI & software-led business
+mix — Purchase of Stock-in-Trade
+declined ~75% YoY (₹2.80 Cr vs ₹11.19 Cr),
+confirming accelerated transition from
+hardware reselling to proprietary
+software platforms and recurring digital
+solutions.
+Expanded leadership in mission-critical
+government digital transformation,
+reinforced by marquee AI and e-
+governance engagements and long-term
+public sector partnerships.Continued execution on a marquee
+government portfolio spanning Indian
+Navy, Ministry of External Affairs, Airport
+Authority of India, AIIMS New Delhi, and
+multiple state e-governance programs.KEY HIGHLIGHTS
+Increasing contribution from proprietary
+AI platforms and recurring digital
+solutions, with AI4Pharma's product suite
+gaining commercial traction across
+pharmaceutical clients.
+Revenue mix continues to tilt toward
+higher-value, long-duration
+engagements, strengthening revenue
+visibility and operating leverage.EBITDA nearly doubled at ₹17.04 Cr
+(+89% YoY), with margin expanding
+~782 bps to 22.21%, driven by
+software-led operating leverage.PROFITABILITY
+PAT surged 148% YoY to ₹10.01 Cr,
+with PAT margin improving ~656
+bps to 13.00%.
+4
+AI-powered solution designed to automate
+Annual Product Quality Review (APQR/PQR)
+by consolidating manufacturing, quality,
+deviation, complaint, stability, and validation
+data into comprehensive regulatory-
+compliant reports.
+| Silver Touch Technologies Limited 5
+NEW DEVELOPMENT IN - AI4PHARMA PRODUCT
+ NEW DEVELOPMENT IN - AI4PHARMA PRODUCTAPQRSmart™
+Current Challenges in Industry
+Manual compilation of APQR reports
+across multiple data sources
+Time-intensive review and approval
+process
+Inconsistent data interpretation and
+reporting
+High compliance and audit risks due to
+manual documentationFeatures Available
+AI-Powered Data Aggregation: Automatically collects and
+consolidates quality data from manufacturing, laboratory, and
+quality management systems.
+Automated Report Generation: Generates regulatory-compliant
+APQR/PQR reports with minimal manual intervention.
+Deviation & Trend Analysis: Identifies recurring deviations, quality
+trends, and process improvement opportunities using AI-driven
+analytics.
+Risk-Based Quality Insights: Highlights critical quality attributes,
+process capability trends, and potential compliance risks.
+Regulatory Compliance Support: Ensures reports align with global
+GMP expectations and audit requirements.
+Interactive Dashboard: Provides real-time visibility into product
+quality performance, annual review status, and key quality indicators.

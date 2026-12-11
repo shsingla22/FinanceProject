@@ -1,0 +1,1012 @@
+
+=== page 1 ===
+EL/SEC/2026- 27/76 
+Dec
+ember  02, 2026 
+Corporate Relationship Department  
+BSE Limited  
+1st Floor, New Trading Ring Rotunda  
+Building, P J Towers, Dalal Street, Fort, 
+Mumbai - 400 001  The Manager, Listing Department  
+National Stock Exchange of India Limited 
+“Exchange Plaza”, C -1, Block G,  
+Bandra -Kurla Complex, Bandra (E),  
+Mumbai - 400 051  
+Script Code:  543533  Symbol:  EMUDHRA  
+De
+ar Sir/Madam,  
+Sub: Intimation under R e gulation 30 o f the S EBI (Listing O bligations a nd Disclosure R equirements) 
+Regulations, 2015 – Investor Presentation for Investor  & Analyst Day 2026 
+Pursuant to  Regulation  30 read with Schedule  III of the  SEBI (Listing Obligations and  Disclosure 
+Requirements) Regulations,  2015,  we enclose  the  presentation  titled  “Investor  & Analyst  Day 
+2026 – Identity infrastructure for the AI economy: Users, devices and AI agents: verified, 
+authorised and signed”, to be made at the Investor Group Conference of the Company 
+scheduled on Wednesday December 02, 2 026,  at Trident BKC, Mumbai. 
+The presentation would also be m ade available on t he Co mpany's website at www.emudhra.com 
+Please n ote t hat n o unpublished p rice s ensitive i nformation i s proposed t o be shared d uring the e vent. 
+This is fo r your information an d records.  
+Thanking you  
+Yours fai thfully, 
+For eMudhra L imited 
+Johnson Xavier  
+Company S ecretary & C ompliance Officer 
+Membership No. A 28304 
+Encl.: As A bove 
+=== page 2 ===
+INVESTOR & ANALYST DAY 2026
+Identity infrastructure for the 
+AI economy
+Users, devices and AI agents: verified, authorised and signed.
+Mumbai · 2 December 2026 · eMudhra Limited · BSE: 543533 · NSE: EMUDHRA
+=== page 3 ===
+01
+Welcome & Opening Remarks
+Chairman · 
+=== page 4 ===
+OUR JOURNEY
+Three phases: India first, then IP, then the world
+2008 –13
+Building India’s digital identity 
+foundation
+India
+Licensed Certifying Authority under the 
+IT Act from 2008. Grew into India’s 
+largest CA brand by value, leading digital 
+signature certificates for tax, company 
+and tender filings2014 –20
+From certificates to platforms
+India expansion
+First eSign service provider; deeply 
+embedded in India’s Mission Mode 
+projects and in banking
+IP creation
+emSigner scales across banks; early 
+versions of SecurePass and emCA built2020 –today
+A global identity company
+India
+Listed on BSE and NSE in 2022; ~5 lakh 
+eSign transactions a day
+IP creation
+Five platforms; post -quantum PKI, 
+PrivaTrust data privacy and identity for 
+AI agents
+Global expansion
+15 offices, 35+ countries, 64% 
+international; five acquisitions in the US 
+and Europe
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 4
+=== page 5 ===
+WHAT WE HAVE BUILT
+One Enterprise Identity Platform for users, devices and AI agents
+We have built the pieces to secure every 
+identity an enterprise depends on.
+•SecurePass secures user identity
+•CertiNext and emCA secure device identity
+•Where they meet is non -human identity: AI agents, 
+workloads and APIs
+•As those identities gather and send data, PrivaTrust
+and emSigner secure privacy, data and signatures
+We operate at the user and data layers. If AI 
+reshapes the layers in between, we stay relevant.USER IDENTITY
+SecurePassNON -HUMAN 
+IDENTITY
+Agents · 
+workloads · APIsDEVICE IDENTITY
+CertiNext · 
+emCA
+Interface layer changing with AI
+Application layer changing with AI
+Data layer: privacy, data security and signing
+PrivaTrust · emSigner · PKI & encryption
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 5
+=== page 6 ===
+EMUDHRA AT A GLANCE
+Key numbers and the customers we serve
+₹713 cr
+FY26 income, +35%64%
+International revenue65%
+Recurring revenue1,374
+Enterprise 
+customers35+
+Countries · 15 offices
+WHO WE SERVE
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 6BANKING & FINANCIAL SERVICES
+Leading private, public -sector and 
+foreign banks in India, and large 
+regional banks across the Middle East, 
+Europe and Asia. Over 80 financial 
+institutions, top brokers and lending 
+platforms run their signing and 
+identity onboarding on eMudhra.GOVERNMENT & DEFENCE
+National tax and identity authorities, 
+armed forces, defence research and 
+a multinational defence alliance. We 
+run national PKI and digital public 
+infrastructure programmes across 
+India, Africa, Central Asia and 
+Southeast Asia.GLOBAL ENTERPRISE
+Global leaders in technology, IT 
+services and telecom, alongside 
+multinational manufacturers in auto, 
+steel, chemicals and consumer 
+goods, and world -class universities. 
+They rely on us to secure users, 
+machines and data exchange .
+=== page 7 ===
+AFTER OCTOBER
+What changes after the TLS incident
+WHAT HAPPENED
+On 17 October, weak keys were reported in eight intermediate CAs of one public TLS hierarchy. All were revoked within a day; none had 
+issued end -customer certificates; root keys, infrastructure and data were not affected. This was an industry -wide weakness: Goog le 
+has proposed changes for all CAs in a new CA/Browser Forum ballot.
+Exit public TLS
+We stop selling publicly 
+trusted TLS certificates 
+(~1% of revenue) and 
+moved affected customers 
+to partner CAs at no cost 
+to them.Lead with private PKI
+CertiNext Private PKI on 
+emCA (EAL 4+) for 
+enterprise, IoT and internal 
+TLS. Healthy private PKI 
+pipeline.Push into new 
+geographies
+Nigeria national PKI, first 
+defence win in Kazakhstan, 
+Uzbekistan pipeline, UAE 
+trust services licence 
+awaited.Raise the governance 
+bar
+KPMG independent review; 
+increased operational 
+rigour, with cryptanalysis 
+and key attestation 
+introduced for every key 
+ceremony.
+Unchanged: digital signature certificates, eSign and all five enterprise platforms.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 7
+=== page 8 ===
+02
+India Business
+Performance & growth strategy · Kaushik · 
+=== page 9 ===
+INDIA BUSINESS · TRUST SERVICES
+Trust Services: the DSC and the SME base
+~3.5 lakh
+LEIs issued every year
+DSC + LEI + 
+demat
+More products sold to each 
+SMEWHERE WE WIN
+•India’s leading licensed CA for digital 
+signature certificates
+•DSCs for company, tax, GST and tender 
+filings
+•A large partner and CA channel reaching 
+SMEs and professionals
+•CA on the depository portal for SEBI’s FPI 
+digital signaturesFY27 –28 FOCUS
+•Add LEI and demat of unlisted shares 
+(NSDL partnership) as a cross sell
+•Raise average realisation per SME with 
+these add -ons
+•Launch Remote Signing and Mobile PKI: 
+signing with no USB token
+•Mobile PKI can open up banking 
+authorisations as AI attacks on banks 
+rise
+THE MODEL
+The DSC is the entry ticket for an SME. LEI and demat services sold on top of it, through partners and the CA channel, raise 
+what we earn from each SME.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 9
+=== page 10 ===
+INDIA BUSINESS · GOVERNMENT & DEFENCE
+Government and Defence: sovereign PKI and secure communication
+H1 FY27 WINS
+•National tax and identity authorities: enterprise PKI and 
+CLM
+•Central -bank technology arm: enterprise CA on HSMs
+•Armed forces: end -to-end encryption programme
+•State land registration: eSign made mandatoryPIPELINE AND FOCUS
+•Defence R&D: PKI, plus identity for drones and humanoids
+•Single sign -on for citizen services
+•Post -quantum migration for public -sector banks
+•State police and smart -city projects
+•Neighbouring countries: national ID and SSO through SI 
+partners
+HOW WE WIN
+Direct tenders and leading SI partners, on -premise sovereign deployments, and alignment with CERT -In and CCA as a 
+licensed CA.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 10
+=== page 11 ===
+INDIA BUSINESS · BFSI
+BFSI: from eSign rails to the bank’s identity stack
+80+
+financial institutions 
+served
+Top banks 
+& brokers
+among our customersWHERE WE WIN
+•A top gold -loan NBFC: eSign for gold loans
+•Leading private, public -sector and foreign 
+banks
+•Recurring eSign through leading lending and 
+KYC platforms
+•Top brokers and wealth platforms in capital 
+marketsFY28 FOCUS
+•Cross -sell CertiNext, SecurePass and 
+PrivaTrust into banks, NBFCs and insurers
+•Ride regulation: SEBI CSCRF, DPDP (May 
+2027), RBI cyber guidelines
+•Post -quantum readiness assessments for 
+large banks
+THE ENGINE
+Active outreach to top banks, NBFCs and insurers for their cybersecurity needs, led by an SDR team, regional cluster 
+heads and relationship managers.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 11
+=== page 12 ===
+INDIA BUSINESS · ENTERPRISE
+Enterprise: identity for India’s corporates and MNCs
+47 days
+TLS certificate life by 2029: 
+automation is mandatory
+13 May 2027
+DPDP compliance deadlineWHERE WE WIN
+•Leading telecom, IT services, steel and 
+auto companies
+•A large card issuer: managed PKI through 
+an SI partner
+•Global energy and manufacturing MNCs, 
+won from India
+•Workflow signing through an HR platform 
+partnerFY27 –28 FOCUS
+•CLM for 47 -day certificates and post -
+quantum readiness
+•SSO and privileged access, replacing 
+legacy vendors
+•PrivaTrust for DPDP compliance
+•New services: LEI, PF and pension (NPS)
+HOW WE SELL
+Key-account managers for the top enterprises, buyer -intent data driving inside -sales outreach, and SI partners for large 
+transformation programmes.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 12
+=== page 13 ===
+03
+Global Business
+Performance, expansion & opportunities · Arvind, Carmine, Gita, Rajat, Spencer · 
+=== page 14 ===
+GLOBAL BUSINESS · MIDDLE EAST, AFRICA & CIS
+Middle East, Africa and CIS: national PKI and regulated banking
+11%
+of FY26 revenue
+Dubai · 
+Doha · 
+Nairobi
+Regional officesWHERE WE WIN
+•National PKI for a West African CA 
+regulator
+•eSignature for a large Gulf bank and 
+a customs operator
+•Banks and government in Qatar, the 
+UAE, Kuwait and Saudi Arabia
+•First defence customer in Central 
+AsiaFY27 –28 FOCUS
+•National PKI and digital public 
+infrastructure across Africa 
+•Post -quantum and CBOM 
+assessments for GCC banks
+•eSignature growth for GCC banks 
+through India -based inside sales
+•Early engagements and leads for 
+Privatrust
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 14
+=== page 15 ===
+GLOBAL BUSINESS · MIDDLE EAST
+GCC: Banks and Governments move to digital trust
+MARKET TRENDS
+•National digital identity (UAE Pass, Nafath) is 
+driving signed, verified transactions
+•Regulators want trust services and keys kept in -
+country
+•Central banks are starting post -quantum and 
+crypto -inventory programmes
+•Courts, ports and postal services are going 
+paperlessWHERE WE PLAY
+•Tier-1 and digital banks across increasing markets 
+in Gulf (and Africa)
+•QTSP collaborations driving greater stickiness and 
+local trust services. 
+•Stronger Security play resulting from mandated 
+PQC inventory & reducing certificate validities. 
+•Expansion into mid -market for eSignatures across 
+Fintech, Real Estate, etcleveraging India Inside 
+Sales
+ALSO IN PROGRESS
+UAE qualified trust services licence.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 15
+=== page 16 ===
+GLOBAL BUSINESS · AFRICA
+Africa: national PKI and digital public infrastructure
+4
+Countries in national PKI 
+programmes or 
+discussions
+Nairobi
+Regional hubLIVE
+•National PKI for a Large West 
+African CA regulator/ID Authority 
+•CLM for a critical IT infrastructure 
+operator in East Africa
+•Energy and banking engagements 
+in Kenya across emSigner and CLM
+•Early success in Banking in Tanzania 
+for emSigner & CLMPIPELINE
+•National PKI opportunities in North -
+West and East Africa
+•Post -quantum regulations & CII PKI 
+mandates emerging in Kenya
+•Expand from regulators to banks 
+and ministries
+•Leadership level role in Africa PKI 
+Consortium 
+THE PLAY
+Become the national root of trust, then sell signing, CLM and identity to every bank and ministry that relies on it.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 16
+=== page 17 ===
+GLOBAL BUSINESS · CIS & GO -TO-MARKET
+Central Asia, and how we sell across MEA
+Kazakhstan
+First defence customer
+UzbekistanCENTRAL ASIA
+•Kazakhstan: Won SecurePass Order 
+from Large Defense Entity
+•Strategic discussions towards 
+becoming a preferred PKI partner 
+for Security forces
+•Local Certifications currently in 
+progress
+•Growing pipeline across both 
+countries in Banking and 
+GovernmentGO-TO-MARKET
+•Strong Partnerships and Channel 
+Engagement
+•Direct Customer interactions, brand 
+awareness, and on -ground 
+engagement
+•India -based inside sales to drive 
+scale of outreach and lead 
+generation
+•Collaboration with local regulators 
+and leveraging compliance to 
+position products
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 17SecurePass for Banks
+=== page 18 ===
+GLOBAL BUSINESS · ASIA PACIFIC
+Philippines: from central bank CLM to access and eSignature
+7%
+APAC share of FY26 
+revenue
+Manila
+Local team and partnersWINS
+•Central bank: certificate lifecycle 
+management
+•A state development bank: 
+privileged access, our first PAM win 
+outside India
+•A government energy agency: 
+signing and access automation
+•eSignature for a very large ISPPIPELINE
+•Leading telecom operators: CLM
+•Social security and education 
+agencies: emSigner
+•State and commercial banks: CLM
+•Partner -led go -to-market
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 18
+=== page 19 ===
+GLOBAL BUSINESS · ASIA PACIFIC
+Indonesia: banks, telecom and the national post -quantum root
+Jakarta
+Local team
+PQC
+Shortlisted for the 
+national rootWINS
+•Largest state -owned bank: phase 1 
+live, post -quantum ready
+•A leading private bank: deployment 
+complete
+•Largest mobile operator: CLM 
+project started
+•A tower company: order receivedPIPELINE
+•National post -quantum root and 
+national data centre (shortlisted)
+•National cyber agency certification
+•Pulp and paper major; Ministry of 
+Finance: CLM
+•Telecom CBOM
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 19
+=== page 20 ===
+GLOBAL BUSINESS · EUROPE
+Europe: qualified trust services and CLM
+12%
+of FY26 revenue
+Vienna · 
+Milan
+Cryptas, PrimeSign and 
+teams in GermanyWHERE WE WIN
+•Cryptas /PrimeSign : EU hosted eIDAS -
+qualified trust services
+•Strong customer base and brand in 
+the DACH+ region (Austria, Germany,
+Switzerland + Liechtenstein )
+•Regulated sectors and critical 
+infrastructureFY27 –28 FOCUS
+•NIS2 and DORA driving PKI, identity and 
+crypto controls
+•eIDAS 2.0 and EU digital identity wallets
+•Post -quantum migration programmes
+•Italy as the second growth engine after 
+DACH
+MOMENTUM
+Cryptas posted the best quarter in its history in Q2 FY27 with a strong pipeline looking forward.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 20
+=== page 21 ===
+GLOBAL BUSINESS · EUROPE
+DACH: public sector, sovereign cloud and enterprise
+Public 
+sector
+CLM for German Public 
+Administration
+PKI
+For a global motorcycle
+manufacturerWINS
+•A German public -sector IT provider: 
+enterprise -scale CLM
+•Signing platform for one of the 
+largest cities in Austria
+•PKI and certificate management for 
+a global motorcycle manufacturer
+•Signing platform for a toll collection
+system in Germany
+•Renewals and upsells across energy 
+and consumer goodsPIPELINE
+•Post -quantum readiness for banks 
+and utilities
+•Large infrastructure tenders
+•Sovereign cloud: MFA, key 
+management and CLM
+•PrimeSign both On -Prem and as 
+SaaS across the EU
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 21
+=== page 22 ===
+GLOBAL BUSINESS · EUROPE
+Italy: starting -up the second European engine
+National
+Federation of retailers: 
+top regional deal
+CLM
+for software and digital 
+services provider for 
+SME and professionalsLATE -STAGE
+•CLM for a national retail federation
+•CLM for software and digital 
+services provider for SME and 
+professionals
+•Milan partner event on quantum 
+and CLMPIPELINE
+•Banking, Payments and consumer -
+credit players
+•Chambers -of-commerce IT body: 
+CLM
+•A leading university
+•Telecom and grid operators
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 22
+=== page 23 ===
+GLOBAL BUSINESS · EUROPE
+Europe go -to-market: partners first
+SYSTEM INTEGRATORS
+•Reply: including agentic identity
+•Accenture, EY , Atos
+•Nomios , Zenita Group, RelewantPLATFORMS AND ALLIANCES
+•Swiss based Core banking sw
+vendor: add onboarding and 
+signature for banks globally
+•WebID : mutual reselling
+•Fabasoft : signature for PA STANDARDS AND VOICE
+•ETSI
+•CSC
+•PQC events with partners
+•Analyst engagement
+THE MODEL
+Partners bring the project and the customer relationship; we bring the platform, qualified trust services and 
+post -quantum expertise.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 23
+=== page 24 ===
+GLOBAL BUSINESS · USA
+USA services: a base we sell identity into
+Ikon · 
+Two95
+IT services subsidiaries
+~21%
+Services share of FY26 
+revenueWHAT IT IS
+•IT services in utilities, education, 
+healthcare and financial services
+•Long -standing client relationships 
+and recurring billing
+•Services are starting to see an uptickHOW IT FEEDS PRODUCT
+•Services gave us the base for scaling 
+up in the Education & Utilities sector
+•Partnership relationships that help 
+drive global product sales
+•Productised post -quantum consulting 
+for healthcare
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 24
+=== page 25 ===
+GLOBAL BUSINESS · USA
+USA product: private PKI, CLM and IoT
+34%
+North America & 
+Caribbean share of FY26 
+revenue
+NJ · Utah
+Offices and local US data 
+centreWHERE WE ARE WINNING
+•A leading US university: CLM
+•Automotive: IoT key injection
+•Healthcare: MFA and private CA
+•Industrial tools major: CBOM and 
+post -quantumPIPELINE
+•Retail, semiconductor, consumer 
+electronics and EV makers
+•State government: post -quantum PKI 
+with a QKD provider
+•Insurance: private certificates through 
+an SI
+THE FOCUS
+Private PKI and CLM for enterprises and IoT, as certificate lifetimes shrink and post -quantum deadlines approach.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 25
+=== page 26 ===
+GLOBAL BUSINESS · USA
+USA go -to-market: brand, alliances and the Caribbean
+BRAND
+•CertiNext as a separate US brand 
+and website
+•Thought leadership: Scott Rea on 
+post -quantum in healthcare
+•LinkedIn campaigns; IDC and 
+Gartner coverageALLIANCES AND CHANNEL
+•ServiceNow: certificates 
+issued from ITSM tickets
+•SIs: TechM, HCL ; value -added 
+resellers
+•InCommon for higher 
+educationCARIBBEAN DPI
+•National digital ID bids with 
+telecom partners
+•Paperless transformation use 
+cases
+•CLM for several banks with a 
+global card network
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 26
+=== page 27 ===
+04
+Product & Technology Strategy
+and live demonstrations · Kaushik & Sai · 
+=== page 28 ===
+PRODUCTS
+CertiNext: certificate lifecycle management and PKI
+WHY IT MATTERS
+Every server, device and app runs on certificates. Lifetimes fall to 47 days by 2029, and all 
+must move to post -quantum keys. CertiNext and emCA find, renew and migrate them.
+MAJOR CUSTOMERS
+Central banks and large banks in South -East Asia, a leading Indonesian telco, German public 
+administration, Indian tax and identity authorities, a national CA regulator in Africa, defence.
+POTENTIAL
+Customer segments
+Banks Telecom National PKI Automotive and IoT Universities
+Geographies
+India GCC Africa South -East Asia Europe USA
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 28
+=== page 29 ===
+PRODUCTS
+SecurePass: identity and access management
+WHY IT MATTERS
+Most breaches start with a stolen login. SecurePass gives passwordless MFA, single 
+sign-on and privileged access in one platform, on -premise where sovereignty matters.
+MAJOR CUSTOMERS
+Defence, large Indian banks, a very large life insurer, a state development bank in the 
+Philippines, a large US healthcare BPO.
+POTENTIAL
+Customer segments
+Banks and insurers Defence Citizen services (SSO) Healthcare
+Geographies
+India Philippines USA GCC Germany
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 29
+=== page 30 ===
+PRODUCTS
+emSigner: eSignature and workflow
+WHY IT MATTERS
+Lending, onboarding and government services run on signed documents. emSigner signs and 
+stamps them in minutes, and Remote Signing removes the USB token.
+MAJOR CUSTOMERS
+India’s largest bank and insurer, leading NBFCs, lending and KYC platforms, a large Gulf bank, a 
+very large Philippine ISP. ~5 lakh eSigns a day.
+POTENTIAL
+Customer segments
+Lending and banking Capital markets Government SMEs (Bharat Plan)
+HR platforms
+Geographies
+India GCC (with QTSP) Philippines Europe via primesign
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 30
+=== page 31 ===
+PRODUCTS
+PrivaTrust: data privacy and protection
+WHY IT MATTERS
+India’s DPDP Act applies in full from May 2027. PrivaTrust finds personal data 
+wherever it sits, manages consent and masks it, so firms can prove compliance.
+MAJOR CUSTOMERS
+Early adopters among our Indian banking and enterprise customers.
+POTENTIAL
+Customer segments
+Banks and NBFCs Insurers Healthcare Large enterprises
+Geographies
+India GCC (data protection laws) Africa
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 31
+=== page 32 ===
+PRODUCTS
+Agent identity: built on CertiNext and SecurePass
+WHY IT MATTERS
+AI agents now act for people and firms. Each one needs a verifiable identity, limited 
+permissions and an off switch. We issue agent certificates and govern what they can do.
+MAJOR CUSTOMERS
+New in FY27: demonstrated on a finance -agent test bed; early pilots and SI partner 
+discussions in Europe.
+POTENTIAL
+Customer segments
+Banks deploying AI agents Enterprises and SaaS Government AI programmes
+Geographies
+India USA Europe GCC
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 32
+=== page 33 ===
+TOP USE CASES
+The use cases we solve, by sector
+Banking & financial 
+services
+MFA for internet and mobile 
+banking
+SecurePass
+Loan agreements signed and 
+e-stamped
+emSigner
+Certificate automation for 
+payment gateways
+CertiNext
+Protecting customer data 
+under DPDP
+PrivaTrustGovernment & defence
+Drone identity and secure 
+command links
+CertiNext
+Humanoid and robot identity 
+for defence
+CertiNext
+ePassports for immigration 
+access
+CertiNext
+Single sign -on for citizen 
+services
+SecurePassEnterprise & technology
+Single sign -on for employee 
+code access
+SecurePass
+Privileged access for 
+managing IT servers
+SecurePass
+47-day TLS renewal 
+automation
+CertiNext
+Governed AI agents and API 
+calls
+Agent identityHealthcare & IoT
+Device security for 
+wearables such as diabetes 
+patches
+CertiNext
+Firmware signing for 
+connected devices
+CertiNext
+Patient consent capture
+emSigner
+Protecting patient records
+PrivaTrust
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 33
+=== page 34 ===
+LIVE DEMONSTRATIONS
+What you will see today
+LIKE FORT DAULATABAD
+The fort never relied on one wall: a moat, rings of walls, spiked gates, a dark 
+passage and the royal seal. Our stack works the same way, layer on layer.
+01 CertiNext
+Discover every certificate in a live estate, auto -renew one, and show its 
+post -quantum readiness report.
+02 Agent identity
+Issue an identity to an AI agent, let it act within policy, then revoke it in one 
+click.
+03 SecurePass
+Passwordless and adaptive login, with a privileged session approved just in 
+time.
+04 emSigner AI
+Send, summarise and sign a loan agreement from a phone, with liveness 
+check and eStamp.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 34
+=== page 35 ===
+05
+Sales Strategy & Methodology
+Biju · 
+=== page 36 ===
+SALES STRATEGY & METHODOLOGY
+Sales organisation: verticals in India, countries abroad
+SALES · INDIA 70
+Government & Defence
+Bikash Singh20
+BFSI
+Shajitha15
+Enterprise
+Jana · Dharshith20
+Inside Sales
+Lead -generation feeder15SALES · GLOBAL 46
+Middle East, Africa & CIS
+Prasanna · Gishnu12
+Asia Pacific
+Rajat (Philippines) · Gita (Indonesia)12
+Europe
+Carmine · Marco10
+USA & Caribbean
+Spencer · Scott12
+300
+Pre-sales, Product Engineering 
+& Prof. Services120
+US Consulting50
+DSC Alliances5
+Alliances & Channel
+80
+Operations90
+Customer Support80
+CorporateTOTAL
+~850
+Sales 116 · others 725
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 36
+=== page 37 ===
+SALES STRATEGY & METHODOLOGY
+How we sell: India and global
+INDIA
+•Vertical teams for Government & Defence, BFSI and Enterprise
+•SDRs and inside sales, using buyer -intent data, feed leads
+•Cluster heads and RMs for banks; KAMs for top accounts
+•Trust products through partners and the CA channelGLOBAL
+•Country leaders plus local SIs and resellers
+•Land with PKI or CLM, then cross -sell signing and access
+•POC -led selling against incumbent vendors
+•Licences and certifications open doors (eIDAS, QTSP, national 
+cyber agencies)
+HOW WE REACH EACH CUSTOMER TYPE
+Government
+•Engage regulators and ministries early, 
+shaping standards
+•Direct tenders, and SI partners for large 
+programmes
+•National PKI and DPI consortia with local 
+partnersBFSI
+•Anchor with the central bank or regulator, 
+then reach every bank
+•Embed in lending, KYC and banking 
+platforms
+•CISO events, bankers’ forums and post -
+quantum assessmentsOther customers
+•Technology alliances embed us in their 
+platforms
+•SIs and value -added resellers
+•Thought leadership, analysts and inside 
+sales
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 37
+=== page 38 ===
+06
+Industry Trends & Emerging 
+Opportunities
+Scott (virtual) · 
+=== page 39 ===
+OPPORTUNITY
+AI is industrialising attacks on identity
+Machine and agent identities 
+explode
+Every AI agent, workload and API needs 
+credentials; each one is a new target.
+AI finds weak cryptography fast
+AI-assisted analysis surfaces weak keys 
+and misconfigurations that once went 
+unnoticed for months.
+Deepfakes beat selfie and OTP 
+checks
+Identity proofing must move to 
+cryptographic, phishing -resistant 
+authentication with liveness.
+Harvest now, decrypt later
+NIST plans to deprecate RSA and ECC 
+by 2030 and disallow them by 2035: 
+migration starts now.
+47-day certificates by 2029
+Certificate lifetimes collapse; manual 
+tracking breaks, automation becomes 
+mandatory.
+Regulation catches up
+DPDP, CERT -In, SEBI CSCRF, NIS2, DORA 
+and the EU AI Act all demand identity 
+and audit controls.
+Every one of these trends widens the market for identity, PKI and data security.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 39
+=== page 40 ===
+THE AI SECURITY LAYER
+How we secure and govern AI agents
+Governance & auditAn inventory of every agent, policy per agent, signed approvals and a tamper -
+evident audit trail.emSigner · SecurePass
+Agent identityA unique cryptographic identity per agent and workload, short -lived 
+certificates, instant revocation.emCA · CertiNext
+Access & authorisation Least privilege, just -in-time access, human approval for high -risk actions. SecurePass PAM
+Data guardrailsFind and classify personal data; mask or tokenise it before it reaches a model; 
+track consent.PrivaTrust
+Crypto foundationPost -quantum ready, crypto -agile keys and HSM -backed signing underneath 
+everything.emCA · CertiNext
+Every agent known. Every action authorised. Every decision signed.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 40
+=== page 41 ===
+07
+Financial Performance & Growth 
+Outlook
+Ritesh / Kaushik / Chairman · 
+=== page 42 ===
+FY2026 RESULTS
+FY26: growth with diversified revenue
+₹713.2 cr
+Income · +35.1%₹165.4 cr
+EBITDA · 23.4%₹110.0 cr
+PAT · 15.4%₹121.8 cr
+Adj. PAT · 17.1%~55%
+Gross margin₹133.3 cr
+Op. cash flow
+LINE OF BUSINESS
+Enterprise Solutions 59% · Services 21% · Trust Services 20%
+GEOGRAPHY
+India 36% · N. America 34% · Europe 12% · MEA 11%· APAC 7%
+SECTOR*
+Govt & Defence 32% · BFSI 27% · Enterprise 41%
+SEGMENT*
+Cybersecurity 76% · Paperless 24%
+CHANNEL*
+Direct 60% · Partner -led 40%GROSS MARGIN BY LINE OF BUSINESS
+Line GM %
+Enterprise Solutions ~70%
+Services ~20%
+Trust Services ~45%
+Consolidated ~55%
+* Enterprise Solutions only
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 42
+=== page 43 ===
+H1 FY2027 RESULTS
+H1 FY27: margins expanded on both lines
+₹401.8 cr
+Total income, +23.4%₹227.0 cr
+Gross profit, 56.5% 
+margin₹101.7 cr
+EBITDA, +30.2%, 25.3% 
+margin₹65.5 cr
+PAT, +27.1%, 16.3% margin
+Q2 FY27
+Metric Q2 FY27 YoY
+Total income ₹209.3 cr +19.6%
+EBITDA (margin) ₹51.3 cr 
+(24.5%)+21.6%
+PAT ₹33.5 cr +26.3%
+Basic EPS ₹3.99 +29.2%MIX AND MOMENTUM
+•Enterprise Solutions grew 36% in Q2 and is now 66% of 
+revenue
+•International markets: 66% of revenue
+•Cybersecurity is 80% of Enterprise Solutions revenue
+•Receivables rose with scale ( ₹228 cr vs ₹189 cr in 
+March), holding H1 operating cash flow to ₹43 cr
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 43
+=== page 44 ===
+CAPITAL EXPENDITURE
+Capex: FY26 actuals and the FY27 plan
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 44FY26 · ACTUAL
+PRODUCT
+₹60.1 cr
+Capitalised R&D across our
+product platformsDATA CENTRE
+₹21.3 cr
+Data centres (US, UAE) and
+servers; build -out completeACQUISITION
+₹104.0 cr
+AI Cyber Forge ₹29.5 cr
+Cryptas and others ₹74.5 crTOTAL
+₹185.4 cr
+Organic ₹81.4 cr
++ acquisition ₹104.0 cr
+FY27 · SPENT AND PLANNED
+H1 FY27 · SPENT
+₹43.1 cr
+Purchase of PPE and intangibles, 
+per the H1 filing•Completing the PrivaTrust 
+data privacy stack
+•AI capabilities in emSigner
+•Identity verificationREST OF FY27 · PLANNED
+~₹20 cr
+Product development across the platforms.
+Data -centre spend is minimal this year.
+=== page 45 ===
+INCIDENT IMPACT
+What the incident costs us in FY27
+FY27 Start of year Now
+Total income ~18% growth ~₹800 cr
+PAT ₹137 cr ~₹125 cr
+Incident impact on income – ₹20–25 cr
+Incident impact on PAT – ₹10–12 cr
+Most of the impact falls in H2 FY27: lost public TLS revenue, a couple of TLS -linked deals we walked away 
+from, free replacement certificates and the independent review.
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 45
+=== page 46 ===
+OUTLOOK
+Guidance and long -term vision
+FY27 PAT
+~₹125 cr
+Guidance after the 
+incidentEBITDA MARGIN
+~25%+
+Holding the H1 FY27 
+level of 25.3%R&D SPEND
+~5%
+of revenue 
+capitalised each 
+year, on an ongoing 
+basisVISION · FY29
+2×PAT
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 46
+=== page 47 ===
+FIVE -YEAR VISION
+FY31: product -led growth
+15–18%
+Organic revenue growth a year+5–15%
+Added growth from acquisitions~25%
+PAT growth a year~25%
+EBITDA margin
+RELEVANT ADDRESSABLE MARKETS
+Platforms only, 2030
+User identity & access 
+management~$2.5B
+Device identity & PQC ~$11B
+DPI: PKI & paperless signing ~$1.9B
+Data privacy ~$2.8B
+Sources: MarketsandMarkets, CyberArk, Grand 
+View, Credence, MRFR; eMudhra estimates
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 47TODAY · FY26 REVENUE BY LINE
+59% 20%21%
+Product Trust ServicesFY31 · REVENUE BY LINE
+79%11%10%
+Product Trust Services
+=== page 48 ===
+FIVE -YEAR VISION
+Where we will be by FY31
+eMudhra Investor & Analyst Day · Mumbai · 2 December 2026 4801Market leader in India for user, device and agentic identity and 
+governance
+02Meaningful penetration in the US mid -market, Fortune 100 and select 
+European markets for CLM, post -quantum and agentic identity
+03Paperless transformation across emerging markets under the digital 
+public infrastructure theme
+04Early mover in cybersecurity for user identity and data privacy in 
+emerging and frontier markets, for greenfield opportunities
+=== page 49 ===
+INVESTOR Q&A · LEADERSHIP TEAM ·
+Thank you
+This presentation contains forward -looking statements, including long -term vision figures that are targets rather than guidance. Actual 
+results may differ materially owing to market, regulatory, currency, competitive and other risks. eMudhra undertakes no oblig ation to 
+update them.

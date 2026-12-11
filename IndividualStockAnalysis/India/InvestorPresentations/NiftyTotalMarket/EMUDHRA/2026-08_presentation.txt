@@ -1,0 +1,507 @@
+
+=== page 1 ===
+ 
+ 
+EL/SEC/2026-27/ 44 
+ July 30, 2026 
+ 
+Corporate Relationship Department  
+BSE Limited  
+1st Floor, New Trading Ring Rotunda  
+Building, P J Towers, Dalal Street, Fort,  
+Mumbai - 400 001  The Manager, Listing Department  
+National Stock Exchange of India Limited  
+“Exchange Plaza”, C -1, Block G,  
+Bandra -Kurla Complex, Bandra (E),  
+Mumbai - 400 051  
+ 
+Script Code:  543533   
+Symbol:  EMUDHRA  
+ Dear Sir/Madam,  
+ Sub: Earnings Presentation on the f inancial results of the company for the quarter ended June 30, 
+2026 
+ Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing  
+Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith a copy of the Earnings Presentation on the financial results of the company for the quarter ended June 30, 202 6, 
+which will be circulated to the Investors/ Analysts for the Earnings Call scheduled on Thurs day, July 
+30, 2026.  This is for your information and records.  
+ Thanking you  
+ 
+Yours faithfully,  
+ 
+For eMudhra  Limited  
+ 
+ 
+ Johnson Xavier  
+Company Secretary & Compliance Officer  
+Membership No. A28304  
+ 
+Encl.:  As Above  
+ 
+ 
+ 
+ 
+ 
+ 
+eMudhra Limited 
+eMudhra Digital Campus, 12-Pl-A & 12-Pl-B, Hi-Tech Defence and Aerospace Park (IT sector), Jala Hobli, B.K. Palya, 
+Bengaluru, Karnataka 562149 I Phone: +91 80 4848 4001 I Email: corporate@emudhra.com I Web: www.emudhra.com 
+CIN -L72900KA2008PLC060368 
+=== page 2 ===
+July 2026
+Q127
+Investor Presentation
+Trust Infrastructure for the AI Economy
+eMudhra Limited  |  BSE: 543533  |  NSE: EMUDHRA
+=== page 3 ===
+Table of Contents
+01Business Review
+Company overview, lines of business, products, trust and data- privacy strategy, R&D, geography and key wins
+02Q127 Financial Overview
+Performance highlights, revenue growth and operating performance
+03Q127 Financial Statement
+Consolidated Profit & Loss Statement
+eMudhra Limited | Q127 Investor Presentation 2
+=== page 4 ===
+01
+Business Review
+Lines of business, trust and data -privacy strategy, product stack, R&D, key wins and recognition
+3
+=== page 5 ===
+Q127 AT A GLANCE
+Results at a glance
+Growth in revenue and profitability, with an increasing focus on product led growth
+TOTAL INCOME
+Rs. 1,925 Mn
++27.8% YoY
+EBITDA
+Rs. 504 Mn
++40.4% YoY · 26.2% margin
+PAT
+Rs. 320 Mn
++27.9% YoY · 16.6% margin
+ADJ. EBITDA
+Rs. 529 Mn
++29.5% YoY · 27.5% margin
+ADJ. PAT
+Rs. 339 Mn
++24.1% YoY · 17.6% margin
+INTERNATIONAL REVENUE
+66%
+of total revenue
+Adjusted figures exclude ESOP provisioning (non- dilutive) and notional interest on acquisition liability; include interest and c apital gain income on investments.
+eMudhra Limited | Q127 Investor Presentation 4
+=== page 6 ===
+BUSINESS OVERVIEW
+eMudhra line of business
+Three complementary lines of business spanning trust services, enterprise applications and services
+Trust Services
+15%
+of Q127 revenue-3% YoY
+•CCA mandate to shift to a higher token security level 
+resulted in a supply chain disruption because of 
+which, no tokens were ready for sale in Q1. 
+•SSL/TLS certificate issuance, with WebTrust 
+recognition in major browser stores —the only 
+Indian CA with this standing
+•Extending into Global Trust Services through the Cryptas / Primesign subsidiary in Europe bundling with Enterprise Solutions
+Enterprise Solutions
+65%
+of Q127 revenue+50% YoY
+•Five proprietary platforms —emCA (PKI), 
+SecurePass (converged identity and access), 
+Certinext (certificate lifecycle management), emSigner (paperless transformation) and PrivaTrust 
+(data privacy, in development)
+•SecurePass and Certinext deployed across large 
+Banking, Government and Defence environments, with EAL 4+ certification supporting regulated use 
+cases
+•emSigner processes over 500,000 signing 
+workflows a day globally, combining AI -based 
+liveness and signer validation
+Services
+20%
+of Q127 revenue+5.0% YoY
+•Consulting and product integration supporting client 
+digital -transformation programmes
+•A steady base of activity that continues to support 
+cross- sell into the platform business
+•New Account additions in US resulting in 
+incremental growth YoY. 
+15 offices globally 35+ countries served 850+ employees worldwide 5 proprietary platforms
+eMudhra Limited | Q127 Investor Presentation 5
+=== page 7 ===
+INDUSTRY CONTEXT
+The next big focus is AI Trust and Governance
+A measured view of why identity and trust infrastructure matters more as AI adoption spreads
+1Machine identity is growing faster than human 
+identity
+Analysts covering identity and access management note that APIs, workloads, 
+devices and AI agents are expanding the population of machine identities that organisations must discover, credential and govern — a population that is already 
+larger, and growing faster, than the human workforce it sits alongside.
+2 Tooling remains fragmented
+Coverage of the machine identity and secrets management market points to a landscape of specialised vendors rather than a single consolidated category, meaning most organisations are still assembling, rather than buying off -the-shelf, a 
+complete approach.
+3 Deepfakes raise the bar on verification
+The rise of generative- AI-driven impersonation is adding a further layer of 
+complexity to establishing who —or what —an organisation is actually dealing with 
+online, bringing greater importance to Identity and Trust as a critical component in 
+organizational risk management. 
+4 Agentic AI adoption need to be trusted
+Industry research flags that unresolved identity and governance questions around AI 
+agents could stall a meaningful share of enterprise AI initiatives over the next few years in the absence of a strong Trust infrastructure for Identity & Risk 
+Management.
+Source: Gartner research on machine identity, IAM for AI agents and related emerging technology trends, 2026 (paraphrased).
+eMudhra Limited | Q127 Investor Presentation 6• • 
+• • 
+=== page 8 ===
+INDUSTRY CONTEXT
+Where organisations increasingly need help
+Three converging shifts are shaping the CISO and DPO agenda alongside a broadening threat landscape
+1
+Certificate lifecycles are 
+shortening
+Public TLS certificate validity is being 
+compressed from 398 days toward 47 days by 2029 necessitates CLM for service continuity 
+and better control of PKI in an Enterprise.
+2
+Post -Quantum readiness is 
+becoming an active workstream
+Migration planning for quantum -safe 
+cryptography is moving from a research topic 
+toward practical planning, requiring crypto- agility 
+and a clear inventory of where and how 
+cryptography is used across the estate.
+3
+AI and machine identity are 
+multiplying
+Agentic AI and machine- to-machine workflows 
+are increasing the number of identities, secrets 
+and certificates that must be discovered, credentialed and governed —each one a 
+potential point of exposure.
+Post Quantum Migration Deadline : 2029 for Critical Infrastructure, 2030 for High Priority Enteprise Systems (Dept. of Science & Technology, India)
+47 day certificate migration Deadline : March 2029 (CA Browser Forum)
+eMudhra Limited | Q127 Investor Presentation 7• • • 
+=== page 9 ===
+BUSINESS OVERVIEW
+Trust, translated into business value
+Our product landscape spans identity, trust services, data privacy and risk & governance
+eMudhra Limited | Q127 Investor Presentation 8
+PRODUCT PILLARS 
+APls 0 SECUREpa ss 
+MCP Servers 
+PAM 
+SDKs 
+Access Mgmt 
+Integrations 
+Converged Identity 
+Webhooks 
+CMS&Cards 
+MFA 
+BUSINESS OUTCOMES 
+Auth & Access 
+REACH -APPLIES ACROSS 
+Infrastruct ure 
+C,emCA Agent Identity 
+0 emSigner 
+KYC 
+Workflow Mgmt 
+QTSP 
+Workflow & Efficiency 
+loT Identity Governance Context 
+Agents C, CERTlnext 
+CLM 
+CIPoM 
+KMS 
+Machine & Agents 
+Trust Automation 
+Workforce 0 PrivaTrust 
+Data Privacy 
+DSAR 
+Consent Mgmt 
+Data Privacy & 
+Compliance 
+Humans 
+~------ / ' ID Broker 1 
+Trust Center -Issuance of Cryptographic Credentials • PKI • OCSP • TSA • HSM Keys RISK & 
+GOVERNANCE 
+Policies 
+Compliance 
+Audit 
+Risk Controls 
+Monitoring 
+=== page 10 ===
+PRODUCT OVERVIEW
+Product stack, R&D and roadmap
+Five proprietary platforms —capability shipped in Q127, what comes next, and the R&D behind it Shipped Q127 Roadmap
+emCA
+DIGITAL CERTIFICATE 
+ISSUANCE
+Issuance of DSC, retail 
+eSign and SSL/TLS 
+certificates
+Cryptographic key -pair 
+generation underpinning 
+secure data exchange
+PQC- ready issuance 
+support
+Agent & machine 
+identity issuanceCertinext
+CERTIFICATE LIFECYCLE 
+MANAGEMENT
+Discovery of certificates 
+across servers, systems 
+and IoT devices
+Automated renewal with 
+a built -in secrets engine
+CBOM analysis
+S/MIME email signing
+PQC migration toolingSecurePass
+CONVERGED IDENTITY & 
+ACCESS
+Identity and Access 
+Management across 15+ 
+authentication modes
+Privileged Access 
+Management with secrets 
+vaulting
+Cross -cloud federation
+Adaptive risk scoringemSigner
+PAPERLESS 
+TRANSFORMATION
+Multi -document, multi -
+party workflow routing
+300,000+ workflows 
+completed per day in 
+India
+AI document 
+summarisation & risk 
+scoring
+Agentic signing & 
+authorisation trailsPrivaTrust
+DATA PRIVACY & 
+CONSENT
+Consent management 
+across digital 
+touchpoints, with audit trails
+Vendor and third -party 
+consent and disclosure 
+tracking
+Consent & vendor 
+consent live
+Data discovery, 
+classification & DSAR 
+automation
+R&D —Post -Quantum: quantum -safe 
+algorithms across emCA and Certinext, crypto-
+agility framework, CBOM shippedR&D —Converged Identity: one fabric for 
+workforce, customer, machine and device, with adaptive authenticationR&D —Data Privacy: discovery, classification 
+and DSAR automation in R&D; early talks with large regulated entities
+Industry growth: Global Cyber Security and Paperless Transformation estimated at 21.2% (FY2026 –FY2028). Source: Frost & Sullivan.
+eMudhra Limited | Q127 Investor Presentation 90 0 
+=== page 11 ===
+RECOGNITION
+Awards and accolades
+Independent recognition across analyst, review -site, employer and compliance categories
+F&SFrost & Sullivan
+Global PKI-as -a-Service market recognised as growing above 30% annually, with 
+eMudhra highlighted for its leadership position in India (2025 Best Practices report).
+G2G2
+Leader —Small Business eSignature, Asia; regional Leader badges for emSigner 
+across the Asia Pacific, Middle East & Africa and India grids.
+GPIGartner Peer Insights
+emSigner named in Gartner’s eSignature Market Guide as a Global, Full -Service, 
+Enterprise workflow platform —the only Indian vendor in this category; verified 
+reviewers cite security, compliance and ease of deployment.
+IDCIDC
+Ranked 1st among 42 vendors in the Identity and Digital Trust space in India, per 
+IDC’s semi-annual market tracker.
+GPTWGreat Place to Work
+Certified for 4 consecutive years.
+WTWebTrust
+Ongoing WebTrust accreditation; only Indian CA listed in major browser trust stores.
+ECSCEuropean Cloud Signature Consortium
+Only Indian member admitted, reinforcing our European credibility.
+ETEconomic Times
+Recognised among the Iconic Brands of India, 2025.
+eMudhra Limited | Q127 Investor Presentation 16
+=== page 12 ===
+Key project successes and business highlights
+Selected Q127 customer engagements across our core markets, with the quarter's operating updates
+INDIA
+Large Government Tax Department signs 
+up for SecurePass; large Bank 
+onboarding for emSigner.NORTH AMERICA
+Deeper penetration into the Higher 
+Education Network for Private Trust 
+Services and other products
+EUROPE (DACH)
+First emSigner Enterprise customer in 
+Austria, a Government entity; large 
+German data centre client for CLM and 
+workforce ID.MIDDLE EAST
+Large CLM deal with a UAE Police 
+Authority; emSigner for a large hospital.
+ASIA PACIFIC
+Large Government insurer and Department of Social Welfare for 
+emSigner.AFRICA
+Sale of CA, CLM, SecurePass, Cryptas 
+and emSigner at a Kenyan regulator; 
+large hospital group purchases emSigner.OTHER BUSINESS HIGHLIGHTS
+UAE Trust Services expected to launch in Q2
+Data centre complete; QTSP services nearing licence 
+application with TDRA, the local regulator.
+Regulatory reform drives PKI demand in Kenya
+Mandate enforcing use of a licensed CA for all critical government services.
+Cryptas product cross -sales successful
+First clients now using the full eMudhra product stack — paving 
+the way for more.
+Progress in CIS markets for SecurePass
+Advanced -stage client engagement and PoCs in Kazakhstan.
+CSR focussed on Digital Public Infrastructure skills
+Initiatives centred on upskilling in Digital Public Infrastructure.
+eMudhra Limited | Q127 Investor Presentation 11
+=== page 13 ===
+02
+Q127 Financial Overview
+Performance highlights, revenue growth and operating performance
+12
+=== page 14 ===
+Q127 performance highlights
+Quarterly performance with continued momentum in international markets
+TOTAL INCOME
+Rs. 1,925 Mn
++27.8% YoY
+EBITDA
+Rs. 504 Mn
++40.4% YoY · 26.2% margin
+EBIT
+Rs. 384 Mn
++31.7% YoY · 20.0% margin
+NET PROFITS
+Rs. 320 Mn
++27.9% YoY · 16.6% margin
+ADJ. EBITDA
+Rs. 529 Mn
++29.5% YoY · 27.5% margin
+ADJ. EBIT
+Rs. 409 Mn
++20.0% YoY · 21.3% margin
+ADJ. NET PROFITS
+Rs. 339 Mn
++24.1% YoY · 17.6% margin
+BASIC EPS (INR)
+3.91
++28.1% YoY
+Q1 margins reflect ESOP provisioning of Rs. 15.53 Mn and notional interest on acquisition liability. Adjusted figures exclude these items.
+eMudhra Limited | Q127 Investor Presentation 13
+=== page 15 ===
+Revenue growth
+Revenue from Operations Rs. 1,925 Mn —diversified by geography, segment, sector, product and channel
+By geography
+India 34%
+International 66%
+By line of business
+Enterprise 
+Solutions65%
+Trust Services15%
+Services 20%
+By sector*
+BFSI 25%
+Government & Defense31%
+Enterprise 44%
+By segment*
+Paperless 20%
+Cybersecurity 80%
+By channel*
+Direct 64%
+Partner -led 36%
+* Applicable only for Enterprise Applications; does not include Trust Services or Services.
+eMudhra Limited | Q127 Investor Presentation 14• ■ 
+■ ■ 
+■ 
+■ 
+■ ■ ■ 
+■ 
+■ 
+■ 
+■ 
+=== page 16 ===
+Operational performance
+Quarter -on-quarter and year -on-year comparison across EBITDA, EBIT and PAT
+EBITDA
+441
+359504
+Q4 FY26 Q1 FY26 Q1 FY27
+(in Rs. Mn)EBIT
+349
+292384
+Q4 FY26 Q1 FY26 Q1 FY27
+(in Rs. Mn)PAT
+296
+250320
+Q4 FY26 Q1 FY26 Q1 FY27
+(in Rs. Mn)
+eMudhra Limited | Q127 Investor Presentation 15
+=== page 17 ===
+Key business indicator trends
+Revenue mix by line of business and geography, current quarter vs. prior quarter and year -ago quarter
+Revenue mix — Enterprise Applications & Services / Trust 
+Services
+1,537
+1,1811,623397
+292284
+Q4 FY26 Q1 FY26 Q1 FY27
+Solutions & Services Trust ServicesRevenue mix by geography — India / International
+6795346441,255
+9391,263
+Q4 FY26 Q1 FY26 Q1 FY27
+India International
+eMudhra Limited | Q127 Investor Presentation 16(in Rs. Mn). (in Rs. Mn). ■ ■ ■ ■ 
+=== page 18 ===
+03
+Q127 Financial Statement
+Consolidated Profit & Loss Statement
+17
+=== page 19 ===
+Consolidated statement of profit and loss
+(Rs. INR Millions)
+Line Item Q1 FY27 Q1 FY26 YoY % Q4 FY26 QoQ % FY 2026
+Total Income 1,925 1,506 27.8% 1,966 -2.1% 7,132
+Gross Margin 1,103 808 36.4% 1,037 6.3% 3,840
+Gross Margin (%) 57.3% 53.7% 52.8% 53.8%
+EBITDA 504 359 40.4% 441 14.3% 1,654
+EBITDA (%) 26.2% 23.8% 22.4% 23.2%
+Adjusted EBITDA 529 408 29.5% 478 10.8% 1,835
+EBIT 384 292 31.7% 349 10.0% 1,312
+PAT 320 250 27.9% 296 8.2% 1,100
+PAT (%) 16.6% 16.6% 15.0% 15.4%
+Adjusted PAT 339 273 24.1% 324 4.6% 1,218
+Basic EPS (INR) 3.91 3.05 28.1% 3.53 10.8% 13.14
+Diluted EPS (INR) 3.88 3.00 29.2% 3.50 10.9% 13.02
+Adjusted figures exclude ESOP provisioning and notional interest on acquisition liability.
+eMudhra Limited | Q127 Investor Presentation 18
+=== page 20 ===
+Disclaimer and contact information
+This presentation contains statements that are "forward- looking statements" including, but without limitation, 
+statements relating to the implementation of strategic initiatives, and other statements relating to eMudhra’s 
+future business developments and economic performance. While these forward- looking statements indicate 
+our assessment and future expectations concerning the development of our business, a number of risks, uncertainties and other unknown factors could cause actual developments and results to differ materially from 
+our expectations.
+These factors include, but are not limited to, general market, macro- economic, governmental and regulatory 
+trends, movements in currency exchange and interest rates, competitive pressures, technological 
+developments, changes in the financial conditions of third parties dealing with us, legislative developments, 
+and other key factors that could affect our business and financial performance. eMudhra undertakes no obligation to publicly revise any forward- looking statements to reflect future / likely events or circumstances.
+EMUDHRA LIMITED
+Kaushik Srinivasan
+Kaushik@eMudhra.com
++080 4848 4041
+INVESTOR RELATIONS
+Investorrelations@emudhra.com
+eMudhra Limited | Q127 Investor Presentation 19
+=== page 21 ===
+Enabling enterprises and consumers to engage, exchange 
+information and transact securely, efficiently and with 
+enhanced customer experience.
+OFFICES
+Amsterdam Bengaluru Bogota Dubai Doha Jakarta
+Manila Nairobi New Jersey Singapore Utah Vienna
+© 2026 eMudhra Limited. CIN —L72900KA2008PLC060368. Corporate Office: eMudhra Digital Campus, 2- P1-A & 12 -P1-B, Hi -Tech Defence and Aerospace Park (IT sector), Jala Hobli, B.K. Palya, Bengaluru, 562149.

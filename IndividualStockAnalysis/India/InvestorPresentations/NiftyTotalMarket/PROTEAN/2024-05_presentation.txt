@@ -1,0 +1,954 @@
+
+=== page 1 ===
+ 
+Protean eGov Technologies Limited  
+1st Floor, Times Tower, Kamala Mills  Compound, Senapati Bapat Marg, Lower Parel, Mumbai -  400 013  
+CIN: U72900MH1995PLC095642 | T: +91 22 4090 4242 | F: +91 22 2491 5217 | E: cs@proteantech.in  | W: www.proteantech.in  
+Ref: Protean/Secretarial/202 4-25/11 
+ 
+May 8, 2024  
+ 
+To, 
+BSE Limited (“BSE”)  
+P.J. Towers, Dalal Street,  
+Fort, Mumbai – 400 001  
+ 
+Scrip Code: 544021 
+ISIN: INE004A01022 
+ 
+Dear Sir /Madam , 
+ 
+Subject: Investor Presentation on Co mpany’s Operational and  Financial  Performance 
+for Q 4 FY 2024  
+ 
+Pursuant to Regulation 30 and other applicable provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Investor 
+Presentation on Company’s Operational and Financial Performance for Q4 FY 2024.  
+ This is for your information and records.  
+ 
+Thanking you,  
+ 
+Yours tru ly, 
+ 
+For Protean eGov Technologies Limited  
+ 
+ 
+ 
+Maulesh Kantharia  
+Company Secretary & Compliance Officer FCS 9637  
+ Encl.: As above  
+=== page 2 ===
+PROTEAN eGOV
+TECHNOLOGIES LIMITED
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  
+I n f r a s t r u c t u r e  L i m i t e d )Q4 & FY2024
+Investor 
+Presentation
+M a y  2 0 2 4
+
+=== page 3 ===
+01Company 
+Overview
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )Protean –A leader & pioneer in e -Governance
+Driving Change : Building for BillionsPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+02
+
+=== page 4 ===
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024Protean is an IT -enabled solutions company that creates digital 
+public infrastructure
+We develop innovative citizen -centric e -governance solutions.Protean -India’s Pioneer 
+in e-Governance
+03
+Emergence of 
+Open Digital 
+Ecosystems
+Developed 19 
+Nationally critical 
+e-governance 
+stacks 
+Led by industry 
+veterans and an 
+experienced boardEnterprise 
+DigitizationConsumer/ 
+Corporate TechCloud 
+ServicesCyber 
+Security
+Digital 
+IdentityE-KYCDigital 
+AuthenticationE-Sign
+e-Governance 
+platformsFoundational 
+IdentityTax 
+SystemsPension 
+Systems
+Open Digital 
+EcosystemsEcommerce Mobility Agriculture
+Data Exchange: 
+Account AggregatorEducation & 
+SkillingHealth
+OPV
+
+=== page 5 ===
+Driving the Change : Building for BillionsPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+04
+Tax Services
+Middle East
+Social Security
+and Welfare
+Digital Identity
+ Data Stack
+Cloud & Infosec
+Services
+Open Digital 
+Ecosystems
+•IaaS & PaaS 
+•DaaS & Virtual Office
+•Edge Computing
+•Security Architecture
+•Governance, Risk and 
+Compliance 
+•Managed Security ServiceMulti -sector interventions
+•E-Commerce
+•Mobility
+•Agriculture –Agri-stack
+•Health
+•Education & Skilling
+•RISEwithProtean
+•AI enabled CKYC
+•Digital Onboarding
+•Credit Verification
+•Account AggregatorPAN: 3-player market –Leading 
+cumulative market share of 63%
+480mn+ PAN Cards1–the first 
+digitally verifiable ID
+9.9bn+ Online PAN verifications1
+APY: Sole administrator with 
+100% market share
+NPS: 3-player market –Leading 
+market share of 97%
+•Large Customer base across B2C, B2B, B2G
+•Uniquely positioned providing all facets of 
+foundational identity services :
+•Aadhaar eKYC 
+•Aadhaar Auth
+•E-Sign
+•Online PAN Verification
+=== page 6 ===
+02Modernization 
+Of India’s Tax 
+Infrastructure 
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )Growing Use Cases for PAN Authentication
+Increasing Relevance of PAN Cards –leading to higher demand
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+05
+=== page 7 ===
+Growing Use Cases leading to 
+high usage of PANGrowing Use Cases for PAN
+Authentication of digital transactions
+Investments in shares and Mutual Funds
+Availing credit from financial institutions
+Property transactions  
+Availing Government schemes
+Jewellery purchase and foreign tripsPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+06
+>5 Crores
+Bank accounts 
+opened in FY23*
+114 Bn
+Digital Transactions 
+happened in 2023 in India#
+15 crore+
+DEMAT account holders in 
+India>80 Lakhs
+Pan Verifications are 
+done in a day
+Sources: * RBI Financial Inclusion Index FY21, 22, 23; #India: number of digital payments 2023 | Statista. 
+Company dataWhy Will PAN Issuance 
+Continue To Grow Strongly?
+~ 1.2 Cr* 
+Youth that enters 
+the workforce 
+every year~ 5 Cr* 
+New Bank 
+Accounts 
+opened every 
+year>50 Cr* 
+Population that 
+doesn’t have a 
+PAN card yet
+Favourable 
+Tailwinds 
+Formalization of 
+workforce in India 
+(World’s largest 
+and fastest 
+growing 
+workforce)Financial aid 
+schemes 
+including 
+‘Pradhan Mantri 
+Vidya Lakshmi 
+Karyakram ’ 
+require PAN to 
+availPAN as a single 
+identifier for 
+businesses
+=== page 8 ===
+2.843.558.367.774.7
+2014 2019 2022 2023 20242.32.62.52.60.71.11.62.4
+FY21 FY22 FY23 FY24
+Offline Online3.0(IN CRORES)Protean –Annual 
+PAN Issued
+(₹IN CRORES)Tax Services
+Revenue 
+323366434487
+FY21 FY22 FY23 FY24
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024Protean -a leader in Tax Services
+07~7-8Cr
+Pan cards issued per 
+year in India
+~48 Cr
+Cumulative Pan cards 
+issued by ProteanIn 2005, Protean set up the 
+Tax Information Network
+-Largest issuer of India’s Digital Tax 
+Identity
+-PAN Card –A prominent identity 
+for Businesses/ non -Individuals
+-Asset Light
+-Prepaid B2C
+-Transactional Business 
+63 %
+Protean Market Share in 
+Cumulative Pan IssuanceRapid acceleration 
+of PAN issuance
+(IN CRORES)Number of New PAN 
+Cards* Issued in India (#)
+Sources: #Income Tax Department| *Cumulative3.74.15.0
+=== page 9 ===
+03Streamlining
+of Pension 
+Records 
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )Large Headroom for Growth
+Protean –Strengthening the Social Security InfraPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+08
+=== page 10 ===
+Large Headroom 
+for Growth
+India is among the countries 
+with lowest per capita 
+pension assets in the world
+Strong focus on growing pension 
+since 2015
+Increased benefits to private and 
+government employees
+Underpenetrated market owing to 
+large unorganized workforcePROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+0970%
+in US(1)6%
+in India(2)Private -Sector workers covered under pension
+INR 
+53.4 Tn 
+MF AUM(3)Private Sector Opening Up to Pension as 
+an Investment Option
+INR 
+11 Tn 
+NPS AUM(4)
+280 
+Mn
+EPFO AccountsHuge Headroom for Growth
+7.8 
+Mn
+NPS + APY AccountsSources: 
+Retirement plans for workers in private industry 
+and state and local government in 2022 (1)
+India's pension system improves from 2022: Report -
+The Economic Times (indiatimes.com) (2)
+AMFI_AnnualMFReport.pdf (amfiindia.com) (3)
+Total corpus under pension funds crosses Rs 11 lakh 
+cr: PFRDA Chairman (businessinsider.in) (4)8.827.372.4
+0.8 3.211.4
+2015 2019 2024
+Pension Subscribers (Mn) AUM (INR Tn)26%
+CAGR in Subscribers
+vs
+vs
+vs
+=== page 11 ===
+Protean strengthened the social 
+security infrastructure for citizens 
+in India as the Central 
+Recordkeeping Agency
+-Built India’s first Digital Pension 
+Infrastructure
+-India’s largest CRA for NPS and APY
+This segment caters to customers 
+including businesses (pension 
+plans for private sector 
+employees –B2B), retail 
+customers (B2C) as well as 
+government employees (B2G)
+The segment has both Annuity 
+and Transactional revenue 
+streams catering to all the 
+sectors –B2B, B2C, and B2G
+CRA 
+Services
+(₹IN CRORES)Revenue –
+Pension Services
+197204221253
+FY21 FY22 FY23 FY244.25.16.27.2
+0.80.91.21.3
+FY21 FY22 FY23 FY24
+Cummulative New AdditionsPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024Protean –Strengthening the 
+Social Security Infra
+10100%
+Market Share in APY
+97%+
+Market Share in NPS
+
+=== page 12 ===
+04Key contributor 
+to India’s 
+Foundational 
+Identity
+P R O T E A N  eG O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )Digital Penetration in India in 2024 
+Rapid Acceleration in Digitalization since 2020
+Protean –Comprehensive Service PortfolioPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+11
+
+=== page 13 ===
+Digital Penetration in India in 2024 
+Total Population –144 Crores –100%
+Cellular Mobile Connections –112 Crores –78% Penetration 22% -Unaddressed
+Internet Connectivity –75 Crores –52% Penetration 48% -Unaddressed
+68% -Unaddressed Social Media Users –46 Crores –32% Penetration
+Population
+GrowthCellular Mobile 
+ConnectionsInternet 
+ConnectivitySocial 
+Media Users
++1.3Cr+0.9%
+Year -on-Year Change+2.3Cr +1.9Cr +6.0Cr
+Year -on-Year Change Year -on-Year Change Year -on-Year Change (2)+2.1% +2.6% +15.6%
+Data as on Jan 2024PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+12Source: DIGITAL 2024: INDIA (1), Number of social media user accounts in the Asia -Pacific region as of January 2024, by country or territory (2)
+=== page 14 ===
+75
+Cr100%
+Population with 
+Internet Access~45
+Cr30-35 
+Cr~16.5 -19
+Cr
+Use Social media, 
+messaging, internetE.g. bill pay, 
+ticketing(product + 
+services)60% 40% 20-25%
+~ 1-1.5
+Cr
+(Regular transactors of 
+digital commerce)1-2%
+Access 
+to InternetContent 
+ConsumersDigital payment 
+usersE-retail 
+transactorsPower 
+UsersDigital Penetration 
+in India in 2024 
+Despite the increasing trend of digital adoption, there is currently low penetration into digital payment, e -retail 
+and digital commerce
+This is expected to improve based on rising internet & smartphone access, better infrastructure and increasing 
+digital adoption
+Source: IBEF, TRAIPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+13
+=== page 15 ===
+(₹IN CRORES) (3)Non-Cash Transactions 
+45725554883914726
+FY20 FY21 FY22 FY23Despite low internet penetration, average 
+wireless data usage per subscriber per month 
+in India was among the highest in the world, 
+estimated at 24.1GB as of 2023 (4)
+Rapid adoption of UPI following 
+demonetization -10x growth in 5 years –
+volume CAGR of 80%Rapid Acceleration in Digitalization since 2020
+* CumulativeAverage Data Consumption 
+per user per month (4)
+(₹IN CRORES)UPI Adoption *(2)
+124727325406837613115
+20650596113911999
+05001000150020002500
+02000400060008000100001200014000
+FY20 FY21 FY22 FY23 FY24
+Volume of Transactions
+Value of Transactions13.51719.524.1
+FY20 FY21 FY22 FY23Favorable 
+demographics
+Vast expansion 
+of the middle -
+class
+Digital 
+behavior 
+patterns
+Empowers 
+every 
+individual and 
+business to 
+transact 
+paperless and 
+cashlessMarket 
+Growth 
+Drivers10x UPI Volume 
+Growth since 
+FY20
+10x UPI 
+Transaction 
+Value Growth 
+since FY20
+3x Non -Cash 
+Transactions 
+Growth since 
+FY20PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+14 Source: (1) DIGITAL 2024: (2) INDIA , NPCI 2024, (3) RBI BULLETIN , (4) Nokia MBiT Index Report 2024
+=== page 16 ===
+Protean –Comprehensive Service Portfolio
+(IN CRORES)
+~10 lacs
+Transactions
+per day
+Dominant 
+market 
+position 
+(among top 
+5 ASAs) Aadhaar Authentication
+(IN CRORES)Revenue –Identity Services
+(₹IN CRORES)
+~80 lacs
+Transactions
+per day
+90% Market 
+ShareOnline Pan Verifications
+93.7212.3241.3326.7
+FY21 FY22 FY23 FY24
+(IN CRORES)
+~12 lacs
+Transactions
+per day
+Dominant 
+market 
+position 
+(among top 
+5 KSAs) e-KYC Transactions
+9.117.424.650.9
+FY21 FY22 FY23 FY24(IN CRORES)
+~4.3 lacs
+Transactions
+per day
+70% Market 
+Sharee-Sign Transactions
+3.68.210.115.8
+FY21 FY22 FY23 FY24Cumulative till date 270.9 Cr Cumulative till date 1121.2 Cr
+Cumulative till date 155Cr Cumulative till date 43.5 Cr73109
+68111
+FY21 FY22 FY23 FY2417.927.5 27.747.5
+FY21 FY22 FY23 FY24PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+15 Source: UIDAIUniquely positioned -
+Providing all facets of digital 
+identity services across E -sign, 
+EKYC, Aadhaar Auth and OPV
+=== page 17 ===
+07Data Stack 
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )Enabling India’s data -rich economyPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+16
+
+=== page 18 ===
+Enabling India’s data -
+rich economy
+Comprehensive 
+API StackAccount 
+Aggregator
+AI-powered solution to 
+enable ready to use end -to-
+end Digital Journeys:
+Customer Onboarding
+Credit Evaluation and 
+Scoring
+Wealth Management and 
+Advisory
+Digital LendingA comprehensive 
+Regulatory Tech Stack to 
+help financial institutions 
+reduce risks & time to on -
+board customers, 
+improve data accuracy 
+and empower them to 
+create seamless digital 
+experiences.Received RBI license to 
+operate as an Account 
+Aggregator 
+Consent based financial 
+data sharing for credit 
+evaluation and personal 
+finance management 
+Use Cases:
+Powering RBIH through 
+foundational APIs
+Consuming RBIH APIs to 
+build end to end digital 
+journeysUse Cases:
+Customer Onboarding
+Instant Identity 
+VerificationDigital Onboarding & 
+Verification
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+17
+
+=== page 19 ===
+05Open Digital 
+Ecosystems -
+ODE
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )Building Digital Public Infrastructure layer by layer
+Open Network for Digital Commerce (ONDC)PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+18
+
+=== page 20 ===
+Building Digital Public Infrastructure layer by layer..
+Leveraging the experience of enabling foundational APIs across Identity, Payments and Data, 
+Protean continues to contribute towards multisectoral Open Digital Ecosystems 
+..to solve for population scale problems …Gateway & 
+AdaptorsRegistriesRecon & 
+SettlementCatalogue 
+as a ServiceGrievance 
+ManagementRating and 
+Scoring20+ Hyperlocal 
+domains including:
+Mobility & Transport
+Open Finance
+Groceries
+Fashion
+ElectronicsFarmer ID
+Land Record
+Crop Registries
+Soil Health Record
+Agri Finance
+Customized AdvisoryDecentralized 
+network for:
+Education Finance
+Skilling
+Learning
+Sustainable LivelihoodHealth ID Issuance
+Health Facility 
+Digitization
+Personal health 
+record app
+Health ExchangePROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+19
+=== page 21 ===
+Open Network for Digital Commerce (ONDC)
+* CumulativeNo. of Transactions
+(IN THOUSANDS)No. of Sellers
+(IN LAKHS)Types of Transactions
+40.193.4147
+Q1 Q2 Q3123197274
+Q1 Q2 Q3(IN LAKHS)
+33.477.396.1
+6.716.150.9
+Q1 Q2 Q3
+Mobility Non Mobility
+Digital e -
+commerce is 
+merely 7% of the 
+total retail market 
+with 165 mnusers
+Only 6% of all 
+MSMEs actively sell 
+on e -commerce 
+platforms
+Less than 2% of 
+Indian population 
+regularly uses 
+digital commerceAmple 
+Opportunity 
+to Grow
+01
+02
+03Vision of ONDC 
+•20 Categories Live
+•450 lac+ -Total orders (LTD)
+•82 lac+ Monthly orders
+•2.7 lac+ Orders per day
+•20-30% Projected monthly growth rate
+•97% Order fulfilment An open network for digital commerce that will establish open, inclusive, and competitive 
+marketplaces online, creating choice and opportunity for everyone, by everyone.
+•3.8 lac+ Sellers
+•91Network Participants:
+-Buyer apps –16
+-Seller apps –61
+-Logistics –14•39.5 Cr+ On-Search Transactions (LTD)
+•8.2 Cr+ Search Responses (LTD)
+•99.9% Successful searches
+•5,377 -Peak Transactions per 
+second (TPS)Network ParticipantsPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+20
+As on Mar 2024
+=== page 22 ===
+06Cloud & 
+Infosec 
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )
+CLOUD & INFOSEC PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+21
+=== page 23 ===
+CLOUD & INFOSEC
+Indian cybersecurity industry revenue 
+(USD BN)
+0.5 0.8 1.1 1.5 1.93.84.76.59.011.2
+FY19 FY20 FY21 FY22 FY23
+Service Product31.3%
+CAGR
+FY19 -2337.9%End-user industries 
+of cloud
+Cloud -native industries
+Cloud progressive industries
+Cloud aspiring industriesUp to 30% of 
+technology 
+expense on 
+cloud services 
+and solutions
+8-15% of 
+technology 
+expense on 
+cloud services 
+and solutions
+<10% of 
+technology 
+expense on 
+cloud services 
+and solutions E-Commerce
+Media &
+entertainment
+Financial services
+Government
+ Retail
+Industrials
+ Others
+IT Companies
+Potential GDP
+contribution from cloud
+(USD BN)
+5.67.118.5
+2021 2022 2026PIndian cloud 
+market1
+(USD BN)
+12 16 4580110340
+2021 2022 2026P
+Direct Impact Indirect Impact
+Note: [1] The figures presented for the Indian cloud market exclusively encompass the public cloud segment
+Source: NASCOM, Industry Reports, Secondary Research, Deloitte AnalysisPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+22
+=== page 24 ===
+Cloud to contribute ~USD 345 Bn to India's GDP by 2026P 
+(8% of total GDP), fueled by growing digital population, 
+government support, & increased customer demand; 
+India's public cloud spending is expected to grow at a 
+27% CAGR for 2021 -26, reaching ~USD 18.5 Bn by 2026P
+/02
+3PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+23CLOUD & INFOSEC
+Number of sectors –5 (E-commerce, Aggregators, 
+SaaS Vendors, Manufacturing, Public Sector)
+Certifications –MEITY, PCI -DSS, SOC 2, SOC 3, ISO certifications 
+Energy efficient -Made in India Protean CloudGrowing customer demand
+Growing digital population
+Favorable government policy
+With IT spending constituting only 1.6% of India's GDP in 2018, 
+nearly half the global average of 3.0%, there is significant 
+headroom for growth of cloud computing in India
+India’s cloud adoption is currently at 6.0% which is lagging 
+behind global average of 7.9% and is almost half the US, UK 
+adoption levels of 11.4 % Drivers of cloud adoptionThe Indian cybersecurity market reached ~USD 13.2 Bn 
+in FY23, grown at an FY19 -23 CAGR of ~32.2% driven by 
+increase in online data storage and number of online 
+transactions, a risk of rise in cyber attacks, and 
+subsequent stringent regulatory norms
+Increased online data and transactions
+Increasing cyber attacks
+Increasing regulatory norms
+The rise in ransomware attacks and increased number 
+of online transactions have heightened cybersecurity 
+awareness and adoption across both large 
+enterprises and SMEs
+BFSI being a highly regulated industry, contributes 
+~36% to the Indian cybersecurity revenue, owing to 
+increased need for GRC, data protection and privacy
+The Indian cybersecurity services industry generates 
+80-85% of its revenue from the global market, while 
+the domestic market contributes 15 -20%Growth drivers
+
+=== page 25 ===
+DPI Components –For International Market
+Offering India’s experience in Digital Transformation to 
+develop global infrastructures
+Foundation ID
+Open Source
+Digital Public 
+Goods (DPG)  
+ITAS
+Open Source
+TAX SYSTEM
+E-KYC
+E-SIGN
+Digital 
+On-Boarding / AMLHealth
+Public Health 
+PlatformODE
+Open Digital  
+EcosystemPension and 
+Social Security
+(NPS)Target 
+Geographies
+South East Asia
+Middle East
+Africa 
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+24
+
+=== page 26 ===
+Protean’s Edge
+•Creating population scale e -governance 
+platforms for taxation and social security 
+(Pension CRA)
+•Facilitating critical projects including e -PAN, 
+e-Aadhaar Authentication and TIN
+•Enabling digital identity through foundational 
+DPIs across Identity, Payments & Data.Pioneers in building Digital 
+Public Infrastructure
+One of the corner -stones of Digital 
+India journey -
+Facilitating Digital India stack 
+through ONDC and ODEsDominant market presence in 
+tax, pension and digital identity 
+service sectorsPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+25
+
+=== page 27 ===
+084Q & FY24
+Update
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )MD Commentary
+Business Highlights
+Financial Performance 
+Steady Revenue GrowthPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+26
+
+=== page 28 ===
+MD Commentary
+Suresh Sethi
+Managing Director & 
+Chief Executive Officer“We areproud toreport yetanother year ofresilient performance and steady growth
+powered bydouble digit growth across core business verticals .Thisisaclear indicator
+ofthe continued opportunity and headroom forgrowth across various business
+verticals .Protean continues tobeone ofthecornerstones ofDigital India evolution -
+right from creating population scale e-governance platforms tocontributing towards
+multisector Open Digital Ecosystems across ecommerce, mobility, agriculture,
+education &health aligned with India’s visionary DPIframework .Wecontinue tosee
+early momentum across various new business verticals especially ODE’s, onaccount of
+gaining network adoptionOur continuous efforts towards building digital public 
+infrastructure and accelerate the nationwide digital 
+infra growth, provides huge opportunity and large 
+headroom for us to grow.
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+27
+
+=== page 29 ===
+Business Highlights
+Existing Business Lines Strategic Focus Areas
+Tax Services business posted healthy revenue 
+growth of 12% YoY during the year on the back of 
+25% growth in the no. of PAN cards issued -over 5 
+crore PAN cards issued during FY24 versus 4 crore 
+in FY23. 
+During the quarter, the business de -grew by 21% 
+YoY due to high base of Q4FY23 on the back of 
+government push for mandatory linking of PAN 
+with Aadhaar.
+Pension Services -Grew at steady rate of 14% YoY 
+during FY24. As on date, the company services 
+more than 16,000 corporates and continues to be 
+the sole service provider for all Central & State 
+Governments.
+Identity Services -Accelerated growth aligned 
+with strong momentum towards India’s digital 
+transformation. The segment grew by 62% during 
+FY24. Open Digital Ecosystem (ODE) has shown 
+good traction in terms of overall network 
+adoption. 
+Key Business Launches –During the year, 
+the Company expanded its ODE footprint 
+across four new sectors that is Mobility, 
+Agriculture, Education and Health.
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+28
+
+=== page 30 ===
+Particulars (₹I N CRO RE S ) FY24 FY23 YoY 4Q FY24 4Q FY23 YoY
+Revenue from Operations 882 742 19% 222 232 -4%
+-Tax services 487 434 12% 112 142 -21%
+-Pension Services 253 221 14% 69 59 17%
+-Identity Services 111 68 62% 32 21 50%
+-Others 32 19 68% 9 10 -13%
+Adj. EBITDA * 196 177 11% 48 53 -8%
+Profit before Tax 128 140 -8% 24 41 -43%
+Tax 31 33 -7% 4 9 -55%
+Profit after tax 97 107 -9% 19 32 -39%Financial Performance PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+29
+*Adjusted EBITDA is calculated excluding the impact of provision for doubtful debt
+=== page 31 ===
+Steady Revenue Growth
+(₹IN CRORES) (₹IN CRORES) (₹IN CRORES)Revenues Adj. EBITDA PAT
+(₹IN CRORES) (₹IN CRORES) (₹IN CRORES)FY24
+Q4FY24742882
+FY23 FY2419% 11% -9%
+-8% -39% -4%177196
+FY23 FY24107
+97
+FY23 FY24
+53
+48
+FY23 FY2432
+19
+FY23 FY24232
+222
+FY23 FY24PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+30
+=== page 32 ===
+09Historical 
+Financials
+P R O T E A N  e G O V T E C H N O L O G I E S  L I M I T E D
+( f o r m e r l y  N S D L  e -G o v e r n a n c e  I n f r a s t r u c t u r e  L i m i t e d )PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+31Revenue Mix 
+Strong Financial Track Record
+Key Growth Drivers
+Statement of Profit and Loss
+Statement of Assets and Liabilities
+
+=== page 33 ===
+Majority of work is with enterprises and retail customers
+Low reliance on government for revenues
+Allows for negative working capital –
+prepayment of services directly from consumers
+Revenue Mix 
+* CumulativeType of Revenue
+74% 75%78% 80%26% 25% 22% 20%
+FY21 FY22 FY23 FY24
+Transactional AnnuityEnd-Customer
+80% 82%85% 87%20% 18% 15% 13%
+FY21 FY22 FY23 FY24
+Non Govt Rev Govt Rev
+Majority of work is on a transactional basis
+Large potential to grow due to favorable macro 
+tailwinds -digitization and growing internet 
+infrastructurePROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+32
+
+=== page 34 ===
+Strong Financial Track Record
+(₹IN CRORES) (₹IN CRORES)
+8512417719614%18%23%20%
+FY21 FY22 FY23 FY24
+(₹IN CRORES)
+92144
+10797
+FY21 FY22* FY23 FY24% to Face Value
+90.0100.0 100.0 100.0
+FY21 FY22 FY23 FY24Track record of strong and consistent financial performance –Profitable for over 2 decades
+Multi -term population scale projects ensuring revenue visibility… … with strong profitability 
+Consistent profits.. Consistently paying dividends since more than two decades..603691742882
+FY21 FY22 FY23 FY24
+Additionally, declared a 
+special dividend of 350% 
+in FY21
+*Includes profit on sale of Data Center of INR 44 cr
+Note: Numbers have been rounded -off. 1. On an unannualised basis. 2. Computed as total financial instruments (INR 7.8 bn) less trade receivables (INR 1.9 bn). PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+33
+Revenue Adj. EBITDA
+PAT Dividend
+=== page 35 ===
+Key Growth Drivers
+(₹IN CRORES)PAN Services
+(₹IN CRORES)CRA Services
+(₹IN CRORES)e-Sign Transactions
+3.68.210.115.8
+FY21 FY22 FY23 FY24
+(₹IN CRORES)e-KYC Transactions
+9.117.424.650.9
+FY21 FY22 FY23 FY24(₹IN CRORES)Aadhaar Authentication
+17.927.5 27.747.5
+FY21 FY22 FY23 FY24(₹IN CRORES)Online Pan Verifications
+93.7212.3241.3326.7
+FY21 FY22 FY23 FY242.32.6 2.5 2.60.71.11.62.4
+FY21 FY22 FY23 FY24Online
+Offline
+Total PANs issued till date 48.3 Cr4.25.16.27.2
+0.80.91.21.3
+FY21 FY22 FY23 FY24New
+Additions
+Cumulative
+Cumulative till date 43.5 Cr
+Cumulative till date 155.0 Cr Cumulative till date 1121.2 Cr Cumulative till date 270.9 CrPROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+34
+
+=== page 36 ===
+Particulars (₹I N CRO RE S ) FY22 FY23 FY24
+Revenue from Operations 691 742 882
+Other Income 79 42 68
+Total income 770 784 950
+Employee benefits expense 79 123 175
+Finance costs 0 1 2
+Depreciation and amortisation expenses 17 18 27
+Allowance for expected credit loss 30 18 39
+Other expenses 458 484 579
+Profit before tax 186 140 128
+Tax expense 42 33 31
+Profit after tax 144 107 97Statement of Profit and Loss
+35
+PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+=== page 37 ===
+Assets (₹I N CRO R E S ) FY22 FY23 FY24
+Tangible Assets 52 52 45
+Right -of-use / intangible assets 17 23 54
+Financial assets 326 570 591
+Other noncurrent assets 52 52 59
+Total non -current assets 447 697 748
+Trade receivables 200 209 189
+Cash and Bank 234 138 151
+Other financial and current assets 108 61 97
+Total current assets 542 407 437
+Assets held for sale - - -
+Total assets 988 1,104 1,185Statement of Assets and Liabilities
+Equity and Liabilities
+(₹I N  CR O R E S )FY22 FY23 FY24
+Shareholder's equity 788 857 926
+Borrowings - - -
+Lease and Other non -current 
+liabilities24 19 35
+Total non -current liabilities 24 19 35
+Borrowings - - -
+Trade payables 96 132 120
+Lease and Other financial & 
+current liabilities80 96 104
+Total current liabilities 176 228 224
+Total liabilities 200 247 259
+Total equity and liabilities 988 1,104 1185PROTE AN EG OV  TECH NOL O G I E S  L I M I TED |CORP O R ATE PRES ENT ATI O N 2024
+36
+=== page 38 ===
+For Investor Relations Query contactThank You
+Pushpa Mani
+Vice President –Head Investor Relations
+Contact –9911684123
+Pushpa@proteantech.in/ir@proteantech.in

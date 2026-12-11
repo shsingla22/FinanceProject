@@ -1,0 +1,330 @@
+ESCONET TECHNOLOGIE S LIMITED 
+Formerly Esconet Technologies Private Limited 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+ 
+Monday, 17th August 2026 
+To, 
+The Manager 
+Listing Compliance Department 
+National Stock Exchange of India Limited 
+Exchange Plaza, 5th floor Plot No. C/1, 
+G Block, Bandra-Kurla Complex 
+Bandra (East), Mumbai - 400051 
+ 
+Sub: Intimation regarding Weblink and Transcript of Investor and Analyst Conference Call held on 
+August 13, 2026, pursuant to Regulation 30 read with Regulation 46 of the SEBI (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015 
+ 
+ 
+REF: NSE SYMBOL: ESCONET 
+ISIN: INE0RQZ01017 
+ 
+Dear Sir/ Ma’am, 
+ 
+With reference to our prior intimation dated August 6, 2026, and subsequent intimation dated August 13, 
+2026, regarding the schedule and outcome, respectively, of the Investor and Analyst Conference Call held 
+on Thursday, August 13, 2026, at 4:00 P.M. (IST), we wish to inform you that the transcript of the said 
+Conference Call is now available. 
+ 
+The Conference Call was held to discuss the financial performance of Esconet Technologies Limited (the 
+“Company” ) for the quarter ended June 30, 2026, along with the Company's business and operational 
+developments, strategic initiatives, growth opportunities and outlook. 
+ 
+Pursuant to Regulation 30 read with Schedule III and Regulation 46 of the SEBI (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015, as amended from time to time ( “SEBI Listing Regulations”), 
+we hereby submit the transcript of the aforesaid Investor and Analyst Conference Call and provide the web 
+link where the same has been made available as under: 
+ Transcript of the Investor and Analyst 
+Conference Call Enclosed herewith  
+Weblink  https://youtu.be/7avW0UyhWXo?si=ESjV00HJPyJp57L_   
+ 
+The transcript of the Conference Call, along with the relevant information, is also available on the Company's 
+website at https://www.esc.co.in  under the relevant Investor Relations section. 
+ 
+We kindly request the Exchange to take note of the above. 
+ 
+For and Behalf of 
+Esconet Technologies Limited 
+ 
+ 
+ 
+Rajnish Pandey 
+Company Secretary & Compliance Officer 
+Membership No.: ACS – 67445 
+
+ 
+ 
+ESCONET TECHNOLOGIES LIMITED  
+TRANSCRIPT  
+OF THE 
+INVESTOR AND ANALYST CONFERENCE CALL  
+ON Q1-FY26-27 FINANCIAL RESULTS  
+Held on 
+13th August 2026 at 04:00 PM  
+ 
+Present from Management:  
+Mr. Santosh Kumar Agrawal, Managing Director 
+Mr. Sunil Kumar Agrawal, Whole Time Director 
+Mr. Vineet Agrawal, Whole Time Director 
+Mr. Manoj Chugh, Non-Executive Independent Director 
+Mr. Keshav Pareek, Chief Financial Officer 
+Mr. Rajnish Pandey, Company Secretary & Compliance Officer 
+ 
+Mr. Rajnish Pandey:   Good afternoon, everyone.  
+ 
+On behalf of board and the management team  of Esconet Technologies, I, Rajnish Pandey, Company Secretary and 
+Compliance O Ưicer to the   company, extend a warm welcome to all our shareholders, investors, analysts and 
+other  stakeholders who are joining us today and thank you for taking the time to participate in our  presentation on 
+the ﬁnancial performance of Esconet Technologies Limited for the ﬁrst quarter  of ﬁnancial year 2026-27 together 
+with an overview of our business, operating model, strategic   priorities and future outlook.  
+ 
+So, today's presentation is particularly very signiﬁcant  for us, and we are also pleased to have with us member of 
+the company's senior management and  board. So, join us on the call today are Mr. Santosh Kumar Agrawal, 
+Managing Director, Mr. Sunil Kumar Agrawal, Whole-Time Director, Mr. Vineet Agrawal, Whole-Time Director, Mr. 
+Manoj Chug, Independent Director and a highly respected industry veteran and Mr. Keshav Pareek, Chief Financial 
+OƯicer to the company.   
+ 
+During today's presentation, we will discuss and we will take you through the signiﬁcance of our voluntary quarterly 
+disclosure initiative, company's strategic operating model, the Sovereign Stack, our quarterly one ﬁnancial year 26-
+27 standalone and consolidated ﬁnancial performance, the market opportunity, structural growth drivers shaping 
+our business and  management's outlook and priorities for the future.  
+ 
+We sincerely appreciate the continued trust and conﬁdence of our investors, stakeholders as we continue to build 
+and strengthen an  integrated technology ecosystem addressing India's evolving digital infrastructure 
+requirement.   With this, now my privilege is to invite our Managing Director, Mr. Santhosh Kumar Agrawal   to 
+formally welcome you and share his opening perspective.  
+ 
+Sir, over to you.  
+ 
+  
+
+Mr. Santosh Kumar Agrawal:  
+ 
+Thank you, Rajnish. Good afternoon once again to everybody joining us today and thank you for your time to join on 
+this investors call. On behalf of the management of Esconet Technologies, I extend my sincere welcome to all our 
+investors, stakeholders, shareholders, analysts and other participants. 
+ 
+Before we begin the presentation, I would particularly like to acknowledge the presence of Mr. Manoj Chugh, our 
+Independent Director on the Board, who has joined us today. Mr. Chugh is a highly respected technology industry 
+leader with extensive experience and deep insight into the evolution of India's technology and digital infrastructure 
+landscape. We are privileged to beneﬁt from his industry perspective and guidance at the Board level. 
+ 
+I would now request Mr. Manoj Chugh to share a few words and his perspective with all  the participants 
+joining us today. Manoj sir, over to you.  
+ 
+Mr. Manoj Chugh:  
+ 
+Very, very good afternoon and a very warm welcome on my own behalf. I'd like to thanks Santosh ji for this 
+opportunity. First, it's a great honour, it's a great pleasure for me to be on the board as an Independent Director of 
+Esconet Technologies Limited. I've had a long association with this ﬁrm through my professional journey and 
+therefore I think it's a great honour for me to have this opportunity of being more closely associated with the ﬁrm. 
+ 
+Over the last four decades, I have been in privileged, I have been greatly honoured to have built and inﬂuenced the 
+construction of India's internet infrastructure and information infrastructure. I've seen this journey, I have put a few 
+bricks in the wall, if I would say, and therefore having been a very- very key player in terms of this new world of 
+digital, if you will, I particularly believe that we are at a very interesting time. Over the next 20 to 30 years, India is 
+going to see the build-out of our digital sovereign stack and it is very, very important that we have homemade ﬁrms, 
+ﬁrms which are deeply anchored in India, ﬁrms which are owned and controlled by Indians who build this sovereign 
+digital stack  and I think that is the cornerstone at which we stand today and we have a huge opportunity of making 
+a big diƯerence. 
+ 
+Given the fact that as an organization, we cover every element of the stack, I think that we are uniquely positioned 
+to make a very big di Ưerence and I would say with great conﬁdence here that as we look at the next many years 
+ahead, Esconet Technologies Limited is very well positioned because we play at every key element of the stack 
+and I'm sure the management team will take you through that. I am also very privileged to watch at very close 
+quarters the quality of corporate governance, the fact that all of us are seeing an organization which is not obligated 
+to announce quarterly results, stepping out of the crease as they say and doing it voluntarily, doing it on its own and 
+that is where trust begins. When you start doing things which are not obligated but you believe you need to do in 
+the spirit of transparency. 
+ 
+I have said it earlier and I’ll say it again. I think the quality of governance that we see in this organization  is of the 
+highest levels. I'd like to end by saying that the numbers speak louder than words  and I'm sure that the 
+management team will continue to do its best to deliver on superior results and that clearly is a signal of continued 
+improvement in terms of execution. 
+ 
+I don't want to steal the thunder but I would like to end by saying that the broader opportunity  that we see in our 
+country of the need for organizations who can build the digital sovereign stack, organizations that can be trusted 
+from a governance perspective and organizations that  have the ability to execute in a superior fashion, this troika 
+when it comes together will help India achieve its vision of Vikshit Bharat and I'm sure that Esconet 
+Technologies  will do its bit in helping India become Atmanirbhar. 
+ 
+Santosh ji, with that back to you  and a great honour to be on the board. 
+ 
+Mr. Santosh Kumar Agrawal: -  Thank you very much, Manoj Sir, for sharing your valuable and insightful perspective 
+with all of us. We truly appreciate your thoughts and your continued guidance. 
+ 
+I would also like to acknowledge my fellow Board members and our senior management team who are joining us 
+on this call. 
+Today is an important occasion for the Company as we present our Q1 FY2026-27 ﬁnancial results and outlook  
+through our ﬁrst voluntary quarterly investor presentation. 
+ 
+At Esconet, our vision is evolving beyond the traditional role of a systems integration company. 
+ 
+Our strategic ambition, which we refer to as “The Sovereign Stack,”  is to build an integrated, India-focused 
+technology ecosystem capable of addressing the complete technology requirements of enterprises, government 
+institutions and, over time, international markets. 
+ 
+The objective is to bring together complementary capabilities across infrastructure, cloud, cybersecurity and 
+systems integration, enabling us to o Ưer customers a more integrated and comprehensive technology proposition.  
+Today, we will take you through the strategic thinking behind this model, our ﬁnancial performance for the quarter, 
+the progress made in strengthening our operating platform and the opportunities we see ahead. 
+ 
+So, with that introduction, let us begin the presentation. 
+ 
+At Esconet, we have evolved beyond being only a systems integration company. This presentation covers the 
+unaudited ﬁnancial results for the quarter ended 30th June 2026, which were declared on 12th August 2026. 
+Our presentation is built around what we call "The Sovereign Stack"— an integrated technology ecosystem 
+comprising four key capabilities: 
+ Compute and Hardware; 
+ Cloud; 
+ Cybersecurity; and 
+ Systems Integration. 
+ 
+These capabilities are brought together to enable us to o Ưer customers an integrated technology proposition rather 
+than operating as a collection of independent verticals. 
+ 
+The objective of today's presentation is to provide stakeholders with a clear understanding of our Q1 performance, 
+the underlying business model and the opportunities that management sees ahead. 
+ 
+Let me begin with what makes this quarter particularly signiﬁcant from a governance and investor communication 
+perspective. 
+ 
+Before we proceed further, I would request all participants to kindly take note of the Safe Harbour Statement  
+contained in the presentation. 
+ 
+Certain statements made during today's discussion may be forward-looking in nature. Such statements are based 
+on management's current expectations, assumptions and assessments and are subject to various risks, 
+uncertainties and other factors. 
+ 
+Participants are requested to read these statements together with the risks, assumptions and qualiﬁcations 
+contained in the presentation. 
+ 
+With that, let us move to the next slide. 
+ 
+We consider this an important milestone in the Company's journey.  
+ 
+Q1 FY2026-27 is Esconet Technologies Limited's ﬁrst-ever voluntary quarterly ﬁnancial disclosure.  
+ 
+While NSE SME-listed companies are generally required to report their ﬁnancial performance on a half-yearly 
+basis, management has taken a conscious decision to move beyond the minimum reporting requirement. 
+ 
+This decision has been driven by a simple principle:  
+ 
+Our investors and stakeholders should have timely access to relevant information regarding the Company's 
+performance and progress. 
+ 
+Accordingly, from FY2026-27 onwards, we intend to maintain a quarterly reporting cadence covering Q1, Q2, Q3 
+and Q4. 
+ 
+This initiative represents: 
+ 
+First, voluntary disclosure.  We are going beyond the applicable minimum reporting obligation as a matter of 
+governance choice. 
+ 
+Second, an investor-ﬁrst approach.  This is a direct response to shareholder and investor demand for more 
+frequent and timely disclosure. 
+ 
+Third, A Continuing Quarterly Communication Framework  Our objective is to establish a regular framework 
+through which stakeholders can track the Company's performance throughout the ﬁnancial year. 
+ 
+We believe greater disclosure helps reduce information asymmetry and enables the investment community to 
+better understand our business trajectory. 
+ 
+With that context, let us now look at the operating model that underpins our strategic direction. 
+ 
+Today, we operate through a fully integrated technology ecosystem comprising four complementary layers: 
+ 
+First, Base Hardware Infrastructure through HexaData   
+Our indigenous computing infrastructure business focused on servers, AI systems, GPU workstations, and high-
+performance computing platforms. 
+ 
+Second, Sovereign Cloud through Zeacloud  
+Our cloud platform focused on infrastructure services, backup solutions, disaster recovery, and compliance-driven 
+hosting requirements. 
+ 
+Third, Cybersecurity through Fluidech  
+ Our specialised cybersecurity platform providing consulting, security operations, governance, risk, and 
+compliance services. 
+ 
+Fourth, Systems Integration through Esconet  
+Our core strength, bringing together hardware, cloud, and security capabilities into complete enterprise solutions. 
+ 
+The strategic value of this model lies in the fact that these layers are intended to work together. Our objective is to 
+oƯer customers an integrated proposition spanning infrastructure, cloud, security and implementation.  
+ 
+For the detailed ﬁnancial walkthrough, I would now like to invite our Chief Financial O Ưicer, Mr. Keshav 
+Pareek, to take you through the Q1 FY2026-27 ﬁnancial results. 
+ 
+Keshav, over to you. 
+ 
+Mr. Keshav Pareek: - Thank you, Sir.  
+  
+Good afternoon, everyone. 
+ 
+I will now take you through the ﬁnancial performance of Esconet Technologies Limited for the quarter ended 30th 
+June 2026 , along with the revenue composition, consolidated ﬁnancial performance, key ratios and the balance 
+sheet context. 
+ 
+I will begin with the standalone performance for Q1 FY2026-27. 
+ 
+I am pleased to report that the Company has commenced the new ﬁnancial year with healthy operating 
+momentum. 
+ 
+For the quarter ended 30th June 2026 , the Company reported the following standalone performance: 
+ 
+Total Income of ₹62.98 Crore 
+This comprises: 
+ Revenue from Operations of ₹61.08 Crore ; and 
+ Other Income of ₹1.90 Crore . 
+ 
+The quarter's Proﬁt Before Tax stood at ₹9.36 Crore . 
+After accounting for current and deferred taxes, Proﬁt After Tax for the quarter stood at ₹6.83 Crore . 
+Both Basic and Diluted Earnings Per Share for the quarter stood at ₹5.18. 
+ 
+Overall, the Q1 performance reﬂects healthy momentum as we enter FY2026-27. The ﬁnancial results should also 
+be viewed in the context of the investments and operating groundwork undertaken during FY2025-26, as the 
+Company continues to strengthen its capabilities across the broader Sovereign Stack. 
+ 
+I will now take you through the underlying standalone Statement of Proﬁt and Loss. 
+ 
+ 
+Moving to proﬁtability: 
+ 
+This slide presents the standalone Statement of Proﬁt and Loss for the quarter ended 30th June 2026 , alongside 
+the full-year ﬁnancial performance for FY2025-26. 
+ 
+For Q1 FY2026-27: 
+ Revenue from Operations stood at ₹6,107.71 Lakhs ; 
+ Other Income stood at ₹190.04 Lakhs ; and 
+ Total Income stood at ₹6,297.75 Lakhs . 
+ 
+On the expenditure side: 
+ Purchases stood at ₹4,845.14 Lakhs ; 
+ Change in Inventories was ₹ (518.50) Lakhs ; 
+ Employee Beneﬁt Expense stood at ₹194.94 Lakhs ; 
+ Financial Costs stood at only ₹7.32 Lakhs ; 
+ Depreciation and Amortisation stood at ₹25.94 Lakhs ; and 
+ Other Expenses stood at ₹807.24 Lakhs . 
+ 
+Total Expenses for the quarter stood at ₹5,362.08 Lakhs . 
+This resulted in: 
+ Proﬁt Before Tax of ₹935.67 Lakhs ; and 
+ Proﬁt After Tax of ₹683.80 Lakhs . 
+ 
+One important feature of the quarter is the low level of ﬁnance costs, which reﬂects the improvement in the 
+Company's ﬁnancial position and the repayment of the working-capital facility, which I will discuss in greater detail 
+shortly. 
+ 
+Let me now provide some additional context on the quality and composition of the revenue generated during the 
+quarter. 
+ 
+Our Total Income of ₹62.98 Crore  was substantially driven by core operating activity. 
+Of the total income: 
+ ₹61.08 Crore  was Revenue from Operations; and 
+ ₹1.90 Crore  was Other Income. 
+ 

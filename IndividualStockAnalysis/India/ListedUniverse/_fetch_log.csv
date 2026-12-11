@@ -1,0 +1,4 @@
+source,status,rows,url,fetched
+nse_main,ok,2646,https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv,2026-12-11T09:06:46+00:00
+nse_sme,ok,584,https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv,2026-12-11T09:06:46+00:00
+bse_bhavcopy,ok,4317,https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261210_F_0000.CSV,2026-12-11T09:06:46+00:00

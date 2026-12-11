@@ -1,0 +1,665 @@
+
+=== page 1 ===
+   
+ 
+ 
+Date: 14th November, 2025  
+ 
+To, 
+The Manager, 
+Listing Department 
+NATIONAL STOCK EXCHANGE OF 
+INDIA LIMITED 
+Bandra Kurla Complex, 
+Bandra (East), 
+Mumbai – 400 051 
+Symbol: SILVERTUC To, 
+The Manager, 
+BSE LIMITED 
+Phiroz Jeejeeboy Towers, 
+Dalal Street 
+Mumbai – 400 001 
+Scrip Code - 543525 
+ 
+ 
+Subject: Investor Presentation on the Financial Results of Silver Touch Technologies Limited 
+(“the Company”) for the Second Quarter ended 30th September, 2025. 
+ 
+Respected Sir/ Madam, 
+ 
+We hereby enclose an Investor Presentation “Silver Touch Technologies Limited Investor 
+Presentation Q2 FY26. ” 
+ 
+The above intimation will also be made available on company’s website i.e. 
+https://www.silvertouch.com .  
+ 
+Kindly take the above intimation on the record.  
+  
+Thanking you, 
+Yours Faithfully, 
+ 
+FOR SILVER TOUCH TECHNOLOGIES LIMITED 
+ 
+  
+KASHISH PUROHIT 
+COMPANY SECRETARY & COMPLIANCE OFFICER 
+ 
+Encl: As above 
+ 
+ 
+ 
+=== page 2 ===
+Technologies Limited
+SILVER TOUCH
+I n v e s t o r s  P r e s e n t a t i o n
+Q2 & H1 FY26
+=== page 3 ===
+This document has been prepared for information purposes only and is not an offer or invitation or recommendation to buy or sell any
+securities of Silver Touch Technologies Limited (“SILVERTUC”- NSE, “543525”- BSE "Company“), nor shall part, or all, of this document form
+the basis of, or be relied on in connection with, any contract or investment decision in relation to any securities of the Company. This
+document is strictly confidential and may not be copied, published, distributed or transmitted to any person, in whole or in part, by any
+medium or in any form for any purpose. The information in this document is being provided by the Company and is subject to change
+without notice. The Company relies on information obtained from sources believed to be reliable but does not guarantee its accuracy or
+completeness. This document contains statements about future events and expectations that are forward-looking statements. These
+statements typically contain words such as "expects" and "anticipates" and words of similar import. Any statement in this document that is
+not a statement of historical fact is a forward looking statement that involves known and unknown risks, uncertainties and other factors
+which may cause our actual results, performance or achievements to be materially different from any future results, performance or
+achievements expressed or implied by such forward-looking statements. None of the future projections, expectations, estimates or
+prospects in this document should be taken as forecasts or promises nor should they be taken as implying any indication, assurance or
+guarantee that the assumptions on which such future projections, expectations, estimates or prospects have been prepared are correct
+or exhaustive or, in the case of the assumptions, fully stated in the document. The Company assumes no obligations to update the
+forward-looking statements contained herein to reflect actual results, changes in assumptions or changes in factors affecting these
+statements. You acknowledge that you will be solely responsible for your own assessment of the market and the market position of the
+Company and that you will conduct your own analysis and be solely responsible for forming your own view of the potential future
+performance of the business of the Company.DISCLAIMER
+
+=== page 4 ===
+Table of
+Company 
+Overview
+Business 
+Overview
+Performance 
+HighlightsWay AheadContents
+
+=== page 5 ===
+COMPANY OVERVIEW
+
+=== page 6 ===
+30+
+Years of 
+IT excellence
+Leading end-to-end IT 
+solutions providerHelping businesses stay
+connected in the evolving 
+digital era
+Expertise in cognitive computing,
+hyper-automation, robotics, 
+cloud, analytics, and emerging 
+technologiesTrusted partner for 
+governments and 
+enterprisesQualified IT 
+professionalsProjects delivered 
+successfully1500+ 4000+
+Clients 
+worldwide2000+
+Recognized globally for
+•Comprehensive portfolio of services
+•Commitment to sustainability 
+•Strong corporate governance & citizenshipPresence 
+Subsidiaries in USA, 
+UK, CanadaIndia
+HO in Ahmedabad – Gujarat, 
+Offices in New Delhi & Mumbai
+=== page 7 ===
+1995 – 2000
+ISO 9001 
+Certification
+2001 – 2005Partnership with 
+IBM & Microsoft
+Empaneled with 
+Govt. of GujaratCMMi Level 3 
+Certification,
+Started UK 
+Operations2006 – 2010
+2011 – 2016CMMi Level 5 
+Certification,
+Started Branch 
+Offices in New 
+Delhi & Mumbai2017 – 2018
+Listing in NSE 
+Emerge, Setup 
+Silver Touch 
+Techlab
+IoT Solutions
+for Industry 4.0,
+Solution building in AI/ML, 
+Partner with Odoo
+2019 – 2021Migrated to Main 
+Board of NSE, BSE
+Partnership with SAP 
+Success Factor, 
+Setup Private Data 
+Center in UK2021 – 2022
+Acquisition of SAP Gold
+Partner in USA, Operations 
+Started in Canada, Partner 
+with NVIDIA
+2022 – 20232023 – 2024
+Developed AI Products &
+Signed an MOU with the
+Gujarat Government
+2024 – 2025Incorporated 
+Ai4Pharma Tech 
+Ltd, Secured a 
+single order worth 
+over ₹50 crore, 
+Launched Gen AI 
+products, & 
+Partnered with SAP 
+GROW in the USA.
+Year 
+Journey 
+Well-
+Travelled30In 1995, we began our journey with 4 technocrats 
+unraveling their entrepreneurial spirit and 
+enthusiasm after completing their engineering in 
+information technology and allied faculties.
+
+=== page 8 ===
+MANAGEMENT TEAM
+
+=== page 9 ===
+MANAGEMENT TEAM
+Mr. Minesh Doshi
+Whole-Time Director
+Mr. Jignesh Patel
+Whole-Time Director
+Mr. Himanshu Jain
+Whole-Time Director
+Mr. Palak Shah
+Whole-Time Director
+ Chairman & 
+Managing DirectorMr. Vipul Thakkar
+•30+ years of 
+experience in E-
+Governance and 
+Software Solutions
+•Provides strategic 
+vision with strong 
+foresight in emerging 
+technologies
+•Recognized for 
+mentorship, 
+innovation, and driving 
+growth in IT services•30+ years of 
+experience in process 
+and quality 
+management, software 
+engineering, and 
+project operations
+•Core expertise in 
+business development, 
+contract management, 
+and pre-sales
+•Successfully led 
+mergers, acquisitions, 
+and business expansion 
+in the USA and North 
+America•30+ years of 
+experience in IT 
+infrastructure, sales, 
+and services
+•Strong expertise in 
+designing and 
+implementing large-
+scale networking 
+projects
+•Key contributor in 
+scaling Silver Touch into 
+a mature IT services 
+company•30+ years of experience 
+in information 
+technology and turnkey 
+project delivery
+•Expertise across IBM, 
+Microsoft platforms, and 
+multiple software 
+ecosystems
+•Specializes in e-
+Governance solutions 
+and large turnkey IT 
+projects
+•Leads Silver Touch’s 
+North India operations 
+and business expansion•30+ years of 
+experience in 
+information systems 
+planning and large-
+scale software projects
+•Software engineer with 
+deep expertise across 
+diverse technologies 
+and software solutions
+•Pioneer in delivering
+large-scale e-
+Governance projects
+•Leads Silver Touch’s 
+software development 
+team
+
+=== page 10 ===
+
+=== page 11 ===
+Ministry of External Affairs
+Government of India
+Ministry of Culture
+Government of India
+Indian 
+NavyIndian 
+ArmyUnique Disability ID
+Ministry of Social Justice & 
+Empowerment 
+
+=== page 12 ===
+When excellence meets success our awards & recognitionsCREATING SUCCESS
+Channel World India 
+Premier 100 Award for
+GESIA 7th
+Annual Award
+For Excellence
+The Resilient 
+100
+NASSCOM
+Technology
+Excellence Award 
+Strategic
+Deal Partner
+Excellence Award
+
+=== page 13 ===
+CERTIFICATION
+CMMi Level 5
+ ISO/IEC 27001 ISO/IEC 20000
+ ISO/IEC 9001
+=== page 14 ===
+IndiaUK
+USACanada
+Wholly owned subsidiary 
+USA, Canada, UK
+India HO – Ahmedabad, Gujarat
+Offices -New Delhi, Mumbai 
+
+=== page 15 ===
+Leadership
+In E-Governance
+Proven track record in 
+executing large-scale 
+Digital India and state-
+level projectsDiversified Business 
+Model
+Balanced portfolio 
+across Government, 
+Enterprise IT, and 
+International clients
+Strong Financial 
+Performance
+Consistent double-digit 
+revenue & profit 
+growth, improving 
+EBITDA marginsExpanding Global 
+Presence
+Growing footprint in UK, 
+USA, Canada & Europe, 
+with focus on high-margin 
+software servicesTechnology & Innovation 
+Edge
+Focus on AI, Cloud, 
+Cybersecurity, RPA & 
+Data Analytics – future-
+ready offerings
+
+=== page 16 ===
+BUSINESS OVERVIEW
+
+=== page 17 ===
+•Software Services: Custom apps, digital platforms, AI 
+& cloud solutions for enterprises, IT Staffing & 
+Workforce Management Services
+•Business Consulting Services: SAP, Odoo & Microsoft 
+Dynamics for process automation
+•E-Governance Services: Digital India & state portals, 
+smart city and citizen services
+•Cloud & Facility Management Services: Cloud 
+migration, data center & IT infrastructure support
+•System Integration: LAN/WAN, IT infra & security 
+solutions with global tech partners
+System Integration
+15%
+Cloud & 
+Facility 
+Management
+Services 5%
+E-Governance 
+Services 20%
+ERP Implementation 
+Services 9% Software Services 
+51%
+=== page 18 ===
+Case Study
+National e-Governance Project
+Client: State Government (India)
+Challenge
+Modernize citizen services delivery system 
+across districts
+Solution
+•Developed and deployed end-to-end      
+e-Governance platform
+•Integrated real-time grievance redressal, 
+digital certificates, online payments
+•Cloud-based infrastructure with high 
+uptime and data security
+•Reduced processing time of citizen 
+services by 70%
+•Benefited 10+ million citizens with 
+transparent & efficient services
+•Recognized as a model project under 
+Digital India initiativeImpact 
+
+=== page 19 ===
+Case Study
+Large Enterprise ERP Transformation
+Client: Leading Indian Manufacturing 
+Conglomerate
+Challenge
+Legacy systems causing inefficiencies in 
+operations and reporting
+Solution
+•Implemented SAP S/4HANA ERP suite 
+covering Finance, HR, SCM
+•Migrated multi-location operations 
+onto a unified cloud platform
+•Enabled real-time analytics and 
+dashboard reporting for management
+•Streamlined operations across 20+ plants
+•25% reduction in process turnaround 
+times
+•Significantly improved decision-making 
+with integrated MISImpact 
+
+=== page 20 ===
+Case Study
+UK-Based Enterprise – Cloud
+& Cybersecurity
+Client: Mid-sized Financial Services Company (UK)
+Challenge
+Compliance with evolving data security regulations (GDPR)
+and need for secure cloud migration
+Solution
+•Migrated workloads to Microsoft Azure 
+cloud
+•Deployed cybersecurity framework 
+including
+vulnerability assessment, SOC, and 
+managed detection
+•Enabled remote work security post-COVID
+•Achieved 100% compliance with GDPR
+•Improved system uptime to 99.9%
+•Strengthened client trust with enhanced 
+data protectionImpact 
+
+=== page 21 ===
+Case Study
+AI & Automation 
+Client: BFSI, Government
+Challenge
+High manual effort in customer onboarding &
+loan processing
+Solution
+•Implemented AI-powered chatbots for 
+customer support Automated loan 
+origination and KYC using RPA 
+(Robotic Process Automation)
+•Integrated analytics dashboard for 
+real-time tracking
+•40% reduction in customer query 
+resolution time
+•Loan processing TAT reduced from 5 
+days 24 hours
+•Increased customer satisfaction & digital 
+adoptionImpact 
+
+=== page 22 ===
+Case Study
+Smart City E-Governance
+Platform Client
+Client: State Government– Smart City 
+Mission
+Challenge
+Fragmented citizen services, lack of integrated 
+digital infrastructure and need for real-time 
+monitoring of civic utilities
+Solution
+•Developed a Smart City E-Governance 
+Portal integrating property tax, water 
+supply, transport, and grievance redressal
+•Implemented IoT-enabled dashboards for 
+city administrators to monitor utilities
+•Launched a citizen mobile app for digital 
+payments, service requests, and updates
+•1.5 million+ citizens onboarded in the first 
+year
+•30% improvement in service delivery 
+efficiency through automation
+•Increased citizen satisfaction with 24 ×7 
+digital access to civic servicesImpact 
+
+=== page 23 ===
+PERFORMANCE HIGHLIGHTS
+
+=== page 24 ===
+Chairman & Managing Director
+Mr. Vipul Thakkar
+Mr.VipulHaridasThakkar,Chairman&ManagingDirector,SilverTouchTec
+hnologiesLtd.,said:
+“Our Q2 FY26 performance underscores the strength of our business model 
+and strategic focus on digital transformation and automation-led solutions. 
+We continue to see healthy traction in the e-Governance and enterprise 
+technology verticals, supported by a robust order pipeline and strong 
+execution capabilities.
+The recent mandates from the Airports Authority of India and the National 
+Medical Commission reaffirm our position as a trusted technology partner 
+for critical national infrastructure and governance projects. These strategic 
+wins further validate our capabilities in delivering secure, scalable, and 
+cloud-ready digital solutions across mission-critical domains.
+We remain committed to driving sustainable, profitable growth through 
+technological innovation, operational excellence, and customer-centric 
+delivery across both domestic and international markets.”
+=== page 25 ===
+Total Revenue
+914
+Q2  FY25 Q2 FY2647
+Q2 FY25 Q2 FY26EBITDAPAT
+Revenue from Operations
+14.25% YoY — increase driven by 
+steady execution in domestic e-
+Governance projects and increased 
+traction from overseas subsidiaries.
+EBITDA
+50.66% YoY — supported by a strong 
+project mix and operational 
+efficiency gains.PAT
+69.55% YoY — reflecting improved 
+margins and efficient cost 
+management across functions.Consolidated ( ₹in 
+crores)
+7586
+Q2  FY25 Q2 FY26
+=== page 26 ===
+Q1 FY26 Y-o-Y (%) Q2 FY25 Q2 FY26 Particulars
+62.75 13.50% 74.00 83.99 Revenue From Operations
+0.45 - 0.85 1.53 Other Income
+63.20 14.25% 74.85 85.52 Total Income
+50.69 23.00% 57.48 70.70 Gross Profit
+80.78% 625 bps 77.67% 84.18% Gross Profit Margin
+9.03 50.66% 9.16 13.80 EBITDA
+14.29% 390 bps 12.24% 16.14% EBITDA Margin 
+1.96 19.35% 1.84 2.20 Depreciation
+1.29 99.23% 0.99 1.98 Interest / Finance Cost
+5.79 52.16% 6.32 9.62 PBT
+1.75 - 1.93 2.16 Tax
+4.04 69.55% 4.40 7.46 PAT
+6.39% 284 bps 5.88% 8.72% PAT Margin 
+3.18 - 3.47 5.89 EPS in Rs.Consolidated ( ₹in crores)
+
+=== page 27 ===
+Y-o-Y (%) H1 FY25 H1 FY26 Particulars
+12.31% 130.66 146.74 Revenue From Operations
+101.83% 0.98 1.99 Other Income
+12.97% 131.64 148.73 Total Income
+12.40% 108.00 121.39 Gross Profit
+7 bps 82.65% 82.72% Gross Profit Margin
+45.32% 15.71 22.83 EBITDA
+342 bps 11.93% 15.35% EBITDA Margin 
+46.42% 3.39 4.15 Depreciation
+-0.42% 1.48 3.27 Interest / Finance Cost
+42.23% 10.83 15.41 PBT
+3.11 3.91 Tax
+48.97% 7.72 11.50 PAT
+187 bps 5.86% 7.73% PAT Margin 
+- 6.09 9.07 EPS in Rs.Consolidated ( ₹in crores)
+
+=== page 28 ===
+FY25 CONSOLIDATED FINANCIALS
+
+=== page 29 ===
+REVENUE FROM OPERATIONS ( ₹)
+140164224288
+FY22 FY23  FY24 FY2513192538
+FY22 FY23 FY24 FY256101622
+FY22 FY23 FY24 FY25EBITDA ( ₹) PAT (₹)(₹in crores)
+
+=== page 30 ===
+ROCE (% )
+581318
+FY22 FY23 FY24 FY25EPS (₹) EBITDA & PAT Margins (% )ROE (%)
+11%16%20%22%
+FY22 FY23  FY24 FY257.62%10.36%14.23%16.60%
+FY22 FY23 FY24 FY25
+9%12%12%14%
+5%6%7%8%
+FY22 FY23 FY24 FY25
+EBITDA Margin PAT Margin•ROCE: Doubled from 11% (FY22) to 22% 
+(FY25), reflecting strong capital 
+efficiency
+•ROE: Grew from 7.62% (FY22) to 16.60% 
+(FY25), boosting shareholder returns
+•EPS: Increased from ₹5 (FY22) to ₹18 
+(FY25), highlighting solid profitability and 
+growth
+•EBITDA Margin: Improved from 9% (FY22) 
+to 14% (FY25), driven by operational 
+efficiency and scaling
+•PAT Margin: Rose from 5% (FY22) to 8% 
+(FY25), showing effective cost control
+
+=== page 31 ===
+Change Y-o-Y (%) FY24 FY25 Particulars 
+28% 224.30 288.38 Revenue From Operations
+12.02% 2.97 3.33 Other Income
+- 227.27 291.70 Total Income
+25.70% 191.98 241.32 Gross Profit
+-210 bps 85.59% 83.68% Gross Profit Margin
+50.09% 25.00 37.52 EBITDA
+70 bps 11.14% 13.01% EBITDA Margin 
+41.87% 4.97 7.05 Depreciation
+- 1.47 3.87 Interest / Finance Cost
+39.03% 21.52 29.92 PBT
+- 5.46 7.73 Tax
+38.22% 16.06 22.20 PAT
+54 bps 7.16% 7.70% PAT Margin 
+- 12.67 17.50 EPS in Rs.(₹in crores
+=== page 32 ===
+FY24 FY25 Particulars 
+Assets
+56.65 78.92 Non-Current Assets (A)
+43.65 56.46 •PPE & Intangible Assets
+13.01 17.64 •Financial Assets
+0 4.82 •Right Of Use Asset
+115.98 164.25 Current Assets (B)
+0.67 1.28 •Inventories
+110.04 158.65 •Financial Assets
+5.27 4.32 •Other current assets
+172.63 243.17 Total (A+B)
+Equity and Liabilities
+112.88 133.76 Equity (C)
+18.39 21.09 Non-current Liabilities (D)
+13.19 11.39 •Financial Liabilities
+4.20 4.78 •Provisions
+0.99 1.17 •Deferred tax liabilities (Net)
+0 3.75 •Other non-current liabilities
+41.37 88.32 Current Liabilities (E)
+24.36 53.33 •Financial Liabilities
+6.75 7.66 •Other current liabilities
+9.71 25.78 •Provisions
+0.54 1.56 •Current Tax Liabilities (Net) 
+172.63 243.17 Total (C+D+E)
+(₹in crores)
+=== page 33 ===
+WAY AHEAD
+
+=== page 34 ===
+Deepen E-Governance 
+Leadership
+•Strengthen 
+presence in UK, 
+Europe, USA & 
+Canada
+•Scale Ai4Pharma 
+accross global 
+pharma clients
+•Focus on high-
+growth verticals 
+including BFSI, 
+Manufacturing, and 
+Public Services•Invest in AI, Cloud, 
+Cybersecurity, 
+RPA & Data 
+Analytics
+•Build IP-led 
+solutions and 
+reusable 
+platforms for 
+faster deployment•Enhance global 
+delivery capabilities 
+with near-shore & 
+offshore centres
+•Upskill workforce in 
+emerging 
+technologies•Drive recurring 
+revenues via 
+Managed Services
+& AMC
+•Strong focus on 
+operational 
+excellence
+& cost optimization
+•Expand role in Digital 
+India programs and 
+state-level projects
+•Continue to deliver 
+large-scale citizen 
+service digital 
+platformsInternational Expansion Technology & 
+Innovation FocusScalable Delivery & 
+Talent DevelopmentSustainable Growth 
+Model
+=== page 35 ===
+Thank You
+Silver Touch Technologies Ltd
+Kashish Purohit
+Company Secretary & Compliance Officer
+cs@silvertouch.com
+Adfactors IR Team 
+Amit Kumar Sharma
+amit.sharma@adfactorspr.com

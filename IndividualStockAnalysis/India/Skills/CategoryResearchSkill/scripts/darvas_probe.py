@@ -14,7 +14,7 @@ their plain names, which must not meet this skill's) and writes nothing
 into the DarvasSkill's folders: bars fetched with --fetch go to the file
 named by --bars-out.
 
-  python3 darvas_probe.py --symbols TCS,INFY [--fetch] [--bars-out FILE]
+  python3 darvas_probe.py --symbols TCS,INFY [--fetch] [--bars-out FILE] [--tickers 526775=VALIANT.BO]
 """
 
 from __future__ import annotations
@@ -79,8 +79,12 @@ def main() -> None:
     ap.add_argument("--symbols", required=True)
     ap.add_argument("--fetch", action="store_true", help="fetch fresh daily bars for these symbols")
     ap.add_argument("--bars-out", default="", help="where fetched bars are written (CSV)")
+    ap.add_argument("--tickers", default="", help="SYMBOL=YAHOOTICKER,… for companies that are not SYMBOL.NS "
+                                                  "(a BSE-only company is TICKER.BO)")
     args = ap.parse_args()
     syms = [s.strip().upper() for s in args.symbols.split(",") if s.strip()]
+    tickers = dict(p.split("=", 1) for p in args.tickers.split(",") if "=" in p)
+    plain_url = F._yahoo_url
     stored = None
     fetched_rows: list[dict] = []
     records, meta = [], {"fetched": 0, "fetch_failed": [], "stored_as_of": ""}
@@ -91,6 +95,10 @@ def main() -> None:
         bars, source = [], ""
         if args.fetch:
             try:
+                if sym in tickers:                          # the sibling builds SYMBOL.NS; this company trades elsewhere
+                    F._yahoo_url = lambda s, t=tickers[sym]: plain_url(s).replace(f"/{s}.NS?", f"/{t}?")
+                else:
+                    F._yahoo_url = plain_url
                 rows = F.fetch_symbol(sym)
                 bars = [{"date": r["date"], "open": r.get("open"), "high": r["high"], "low": r["low"],
                          "close": r["close"], "volume": r["volume"]} for r in rows]

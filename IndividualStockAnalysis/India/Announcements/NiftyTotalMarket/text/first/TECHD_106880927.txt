@@ -1,0 +1,101 @@
+Date: 08 December, 2026
+To,
+The Listing Compliance Department
+National Stock Exchange of India Limited
+Emerge Platform – SME Segment
+Exchange Plaza, C-1, Block G,
+Bandra-Kurla Complex, Bandra (E),
+Mumbai – 400 051, Maharashtra, India
+Symbol: TECHD  |  Series: SME
+Sub: Intimation of Product Launch: Provenance AI 2.0 with a Cryptography Bill of Materials (CBOM) and  
+Post-Quantum Readiness Module
+Ref: Regulation 30 read with Clause 3 of Para B of Part A of Schedule III of the SEBI (Listing Obligations and  
+Disclosure Requirements) Regulations, 2015
+Dear Sir / Madam,
+Pursuant to Regulation 30 read with Clause 3 of Para B of Part A of Schedule III of the SEBI (Listing  
+Obligations  and  Disclosure  Requirements)  Regulations,  2015,  we  wish  to  inform  you  that  TechD  
+Cybersecurity Limited ("the Company") has launched Provenance AI 2.0 on 6 December 2026, the upgraded  
+version of its software supply chain security platform offered as part of TechD One. The product caters to  
+domestic and international customers across India and the Middle East region.
+What is new in Provenance AI 2.0
+Provenance AI 2.0 adds a Cryptography Bill of Materials (CBOM) and Post-Quantum Cryptography (PQC)  
+Readiness Assessment module . The module is designed to help an organisation see where cryptography is  
+used across its software, identify what is weak or quantum-vulnerable, and plan its move to post-quantum  
+cryptography.
+The module works in four steps:
+1.Discover: identifies  cryptographic  algorithms,  keys,  certificates,  protocols  and  libraries  used  in  
+application code.
+2.Inventory: records them as a structured Cryptography Bill of Materials (CBOM).
+3.Analyse: flags weak cryptography (such as MD5, SHA-1, DES and short keys) and quantum-vulnerable  
+public-key cryptography (RSA, ECC and Diffie-Hellman).
+4.Report: provides CBOM-based visibility to support remediation and post-quantum migration planning  
+in line with the NIST post-quantum standards.
+Platform capabilities
+With this release, Provenance AI 2.0 is a complete software supply chain security platform, powered by  
+Safeguard. Its features are set out in Annexure B and include:
+•Zero-day  discovery,  Static  Application  Security  Testing  (SAST)  and  reachability-based  Software  
+Composition Analysis (SCA)
+•Software Bill of Materials (SBOM), cryptographic provenance and a continuous evidence vault
+•Third-party risk management and open-source governance
+•The Griffin, Eagle and Lion AI models, powered by Safeguard
+•Cryptography Bill of Materials (CBOM) and PQC Readiness Assessment  (new in this release)
+Complimentary live scan
+To mark the launch, the Company is offering organisations a complimentary live scan. The scan shows where  
+an  organisation  stands  on  cryptography,  where  the  gaps  are,  and  the  steps  towards  post-quantum  
+readiness.
+The details of the product launch as required under SEBI Master Circular No. HO/49/14/14(7)2025-CFD-
+POD2/I/3762/2026 dated January 30, 2026, are enclosed as Annexure A. The features of Provenance AI 2.0  
+are enclosed as Annexure B, and the Capability Statement for the CBOM and Post-Quantum Readiness  
+module as Annexure C.
+The above information will also be made available on the website of the Company at www.techdefence.ai.
+Kindly take the same on record.
+Thanking you,
+Yours faithfully,
+For TechD Cybersecurity Limited
+Sunny Vaghela
+Managing Director & CEO
+Encl.: Annexure A, Annexure B and Annexure C
+
+ANNEXURE A: Details of Product Launch
+Regulation 30 read with Clause 3 of Para B of Part A of Schedule III of the SEBI (LODR) Regulations, 2015, and SEBI Master Circular No.  
+HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026
+S. No.Particulars Details
+1Name of the productProvenance AI 2.0, with the Cryptography Bill of Materials (CBOM) 
+and Post-Quantum Cryptography (PQC) Readiness Assessment 
+module. Offered as part of TechD One.
+2Date of launch 6 December 2026
+3Category of the productCybersecurity software: enterprise software supply chain security 
+platform
+4Whether caters to domestic / international 
+marketDomestic and international
+5Name of the countries in which the product  
+is launched (in case of international)India and the Middle East region
+ANNEXURE B: Features of Provenance AI 2.0
+Software supply chain security platform, part of TechD One, powered by Safeguard
+S. No.Feature Description
+1Zero-Day DiscoveryBehavioural discovery of unknown vulnerabilities, before a CVE is 
+issued.
+2Static Application Security Testing (SAST) Analysis of first-party source code for security weaknesses.
+3Software Composition Analysis (SCA) Reachability-based; prioritises vulnerabilities an attacker can reach.
+4Software Supply Chain Security and SBOM Continuous SBOM (CycloneDX, SPDX) with cryptographic provenance.
+5Third-Party Risk Management (TPRM)Vendor software assessment, binary-level analysis, vendor 
+monitoring.
+6Open Source Manager Governed intake of open-source components.
+7CBOM and PQC Readiness Assessment 
+(new in 2.0)Inventories cryptography as a CBOM; flags weak and quantum-
+vulnerable cryptography; supports post-quantum migration planning.
+8AI-Generated Code Governance Extends the same checks to code produced by AI coding tools.
+9Continuous Evidence Vault Signed, version-controlled evidence for shipped components.
+10Policy-as-Code Enforcement Security policies enforced in the development pipeline.
+11Cross-Ecosystem Coveragenpm, PyPI, Maven, Go, Crates, RubyGems, NuGet, containers, OS 
+packages.
+12Multi-Environment Deployment SaaS, customer VPC, single-tenant cloud, on-premises or air-gapped.
+13Compliance mappingSSDF, SLSA, ISO 27001, SOC 2, DORA, NIS2, DPDP, SEBI CSCRF, RBI 
+frameworks.
+14AI models: Griffin, Eagle and Lion (powered 
+by Safeguard)Deep reasoning (Griffin), repository-wide triage (Eagle) and on-device 
+commit-time checks (Lion).
+Proven capabilities: Technical White Paper on Cryptography Bill of Materials (CBOM) and Post-Quantum Readiness:  
+bit.ly/4fo32L7
+Source: Company website, www.techdefence.ai/platform/provenance-ai. Supported technologies and deployment options are confirmed for each engagement.
+ANNEXURE C: Capability Statement – Provenance AI CBOM Product Statement

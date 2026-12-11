@@ -1,0 +1,826 @@
+
+=== page 1 ===
+ 
+ 
+Date: 14th November, 2024  
+To, 
+Department of Corporate Services 
+National Stock Exchange of India Limited  
+Exchange Plaza, 5th Floor, Plot No. C/1,  
+G Block, Bandra Kurla Complex, Bandra,  
+Mumbai – 400051. 
+ 
+Dear Sir/Madam, 
+ 
+Sub: Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI Listing Regulations”) 
+– Investor Presentation. 
+ 
+    Ref: Scrip Code: TECHLABS (TRIDENT TECHLABS LIMITED) 
+ 
+Pursuant to the provisions of Regulation 30 of the SEBI Listing Regulation, we are enclosing 
+herewith a copy of the Investor Presentation on Unaudited Standalone and Consolidated Financial 
+Results of the Trident Techlabs Limited for the half year ended September 30, 2024. 
+ 
+This Presentation is also being uploaded on the Company’s website at 
+https://tridenttechlabs.com/   
+ 
+Please take the same on your records. 
+ 
+Thanking You, 
+Yours faithfully, 
+FOR, TRIDENT TECHLABS LIMITED 
+ 
+ 
+ 
+____________________________________ 
+SUKESH CHANDRA NAITHANI 
+CEO, CFO & DIRECTOR  
+(DIN: 00034578) 
+ 
+ 
+Date: 14th November, 2024 
+Palec: New Delhi 
+=== page 2 ===
+INVESTOR PRESENTATION NOVEMBER 2024 H1 FY24 -25
+=== page 3 ===
+Disclaimer
+This presentation oranyother documentation orinformation (oranypartthereof) delivered orsupplied should notbedeemed
+toconstitute prospectus orplacement memorandum oranoffer toacquire anysecurities .Norepresentation orwarranty,
+express orimplied ismade asto,andnoreliance should beplaced on,thefairness, accuracy, completeness orcorrectness of
+such information oropinions contained herein .Theinformation contained inthispresentation isonly current asofitsdate.
+This presentation contains statements thatcontain“forward looking statements ”including, butwithout limitation, statements
+relating totheimplementation ofstrategic initiatives, andother statements relating Trident Techlabs Limited .future business
+developments and economic performance .While these forward looking statements indicate ourassessment and future
+expectations concerning thedevelopment ofourbusiness, anumber ofrisks, uncertainties andother unknown factors could
+cause actual developments andresults todiffer materially from ourexpectations .These factors include, butarenotlimited to,
+general market, macro economic, governmental andregulatory trends, movements incurrency exchange andinterest rates,
+competitive pressures, technological developments, changes inthefinancial conditions ofthird parties dealing with us,
+legislative developments, andother keyfactors thatcould affect ourbusiness andfinancial performance .Weundertakes no
+obligation topublicly revise anyforward looking statements toreflect future likely events orcircumstances .
+This presentation cannot becopied anddisseminated inanymanner .Noperson isauthorized togive anyinformation orto
+make anyrepresentation notcontained inandnotconsistent with thispresentation and, ifgiven ormade, such information or
+representation must notberelied upon ashaving been authorized byoronbehalf ofthecompany .TheCompany oritsBook
+Running Lead Manager willnotbeinanyway responsible foranyaction taken based onsuch statements andundertakes no
+obligation topublicly update these forward -looking statements toreflect subsequent events orcircumstances .
+=== page 4 ===
+
+=== page 5 ===
+
+=== page 6 ===
+•Previously, thecompany relied onbank funding and was hesitant topursue new
+business opportunities duetotherisks associated with debt .
+•Following asuccessful IPO, interest costs have decreased, resulting inhigher
+profits .
+•With anexpanding target market, increased demand, and better margins, the
+company isnow experiencing growth involumes, allowing ittotake onnew business
+andexpand itsfootprint .2831.562985.406819.947300.39
+56.60 62.46466.68936.75
+184.47 173.03729.661301.90
+(18%)
+(11%)
+(06%)(07%)(13%)
+(07%)
+(02%) (02%)
+(05%)(140%)(158%)EBITDA Growth Net Profit Growth Revenue Growth
+Revenue CAGR 37% Net Profit CAGR 155% EBITDA CAGR 92%
+=== page 7 ===
+Particulars H1 FY 24 -25 H1 FY 23 -24 YOY Growth % FY 23 -24
+30.09.2024 30.09.2023 31.03.2024
+Total Revenue from Operation 2107.36 837.71 151.56% 7300.39
+Total Expenses 883.58 913.34 5034.24
+EBITDA 645.27 -146.22 341.30% 1635.26
+EBITDA Margin % 30.62% -17.45% 22.40%
+Depreciation and Amortization 
+Expenses51.4 16.19 37.5
+EBIT 696.66 -130.02 435.81% 1176.71
+EBIT Margin % 33.06% -15.52% 16.12%
+Financial Cost 125.71 144.33
+Profit Before Tax 468.17 -306.74 152.63% 1264.4
+Tax Expenses 121.87 0 325.02
+PAT 346.3 -309.37 111.94% 936.75
+PAT Margin% 16.43% -36.93% 12.83%
+EPS 2.00 -2.44 5.52 
+=== page 8 ===
+INCOME STATEMENT
+Particulars (in cr) FY21 FY22 FY23 FY24
+Gross sales 28.3 29.8 68.1 73.0
+I) Domestic sales 25.3 21.1 67.2 72.1
+ii) Export sales 2.7 8.6 0.1 0.4
+iii) Other income 0.1 0.1 0.8 0.3
+Total Revenue 28.3 29.8 68.1 73.0
+COGS 3.9 3.6 0.9 1.5
+Selling, general &
+administrative expenses7.3 8.4 10.1 14.6
+Other Expenses 15.1 16.0 49.7 43.7
+Operating Profit 1.8 1.7 7.2 13.0
+Interest - - - -
+Depreciation 1.0 0.9 0.8 0.3
+Profit Before tax 0.7 0.8 6.4 12.6
+Provision of taxes 0.1 0.1 1.7 3.2
+Net profit/loss 0.5 0.6 4.6 9.3
+=== page 9 ===
+BALANCE SHEET
+Particulars (in cr) FY21 FY22 FY23 FY24
+Equity Share Capital 2.8 2.8 2.8 17.2
+Reserves 9.9 10.5 16.1 29.2
+Borrowings 30.4 29.6 22.9 19.2
+Other Liabilities 15.9 12.5 7.9 32.9
+Total 59.1 55.4 49.8 98.8
+Net Block 2.4 1.5 1.5 1.6
+Capital Work in Progress 0.0 0.0 0.0 0.0
+Investments 0.1 0.1 0.1 0.1
+Other Assets 56.6 53.7 48.1 97.0
+Total 59.1 55.4 49.8 98.8
+=== page 10 ===
+
+=== page 11 ===
+Management Comments
+Techlabs isaknowledge -driven company with a25-year legacy ofenabling Indian industry toleverage next -
+generation technology, providing essential solutions across electrical power, defense, aerospace,
+semiconductors, and cyber -security .With over 500 clients, including Tata Power, Indian Navy, and Fortune
+500 firms, Techlabs improves operational efficiency, engineering capabilities, and technology integration,
+empowering companies toperform onaglobal scale .Through partnerships with global leaders like Eaton,
+Techlabs has expanded into Southeast Asia, theMiddle East, and North Africa, delivering custom software,
+decision -support systems, and network planning expertise topower distribution companies, while
+significantly reducing energy losses and operational costs .
+Indefense and aerospace, Techlabs collaborates with organizations such asDRDO, delivering Electronic
+Design Automation (EDA) tools and high -precision engineering solutions .Recently, Techlabs secured akey
+contract with theIndian Navy and continues toaddress agrowing need forskill gaps and indigenization of
+advanced defense systems .The company isalso settoenter thesemiconductor market, aligning with India's
+“Make inIndia” and "Modified Program forSemiconductors and Display" tosupport local and North
+American demand forsemiconductor design services, especially indefense .Incyber -security ,Techlabs
+recently completed asuccessful pilot project foradefense client, positioning itself asanearly player in
+securing critical communication infrastructure .
+Recognizing the complexity ofexpanding into new markets, Techlabs has
+strengthened itsmanagement team, now including prominent scientists, industry
+veterans, and military leaders such asDr.GCSati, ex-DGNaval DRDO, and Joe
+Basker ,anelectrical power sector expert .This dynamic leadership team, alongside
+consultants from top PSUs, will drive Techlabs' new initiatives, help build market
+intelligence, and enhance itsability todeliver high -quality, cutting -edge technology
+solutions tomeet India's growing industrial needs .
+
+=== page 12 ===
+Chennai BangaloreHyderabadPuneDelhiDehradun
+KolkataWewere originally incorporated on9thMay 2000 .We
+offer custom -built technology solutions for engineering
+excellence inElectrical Power, Aerospace &Defense ,
+Automotive, Telecom andSemiconductor industry .
+Weprovide Solutions &Services built around System -level
+Simulation ofElectrical, Electronics &Mechanical Systems .
+We have strong presence inElectric Power Utilities,
+Electrical Consultants, Electronics Industry, Research
+Institutes, Defense Establishments, Engineering Colleges etc.
+Wehave ateam ofabout 145nationwide engineers, with a
+country -wide network of offices offering technology
+solutions toclients, both inIndia andoverseas .
+=== page 13 ===
+Vision And Mission
+Vision
+Tobetheleading catalyst ofinnovation in
+product distribution, design engineering,
+and Intellectual Property creation, driving
+India's economic evolution .We aspire to
+deliver unparalleled quality, efficiency,
+and expertise, setting new standards in
+our industry and empowering progressMission
+Toposition ourselves asthe foremost service
+provider inour domains ofexpertise by
+leveraging our experience, dependability, and
+flexibility .Through the consolidation ofallied
+technologies, we aim to deliver on our
+commitments to clients meticulously and
+ethically while generating significant value for
+our employees, investors, and the broader
+community, fostering sustainable growth and
+prosperity .
+=== page 14 ===
+2000 2014 2017 2023 2024
+In2000 ,Trident Techlabs
+was registered asPrivate
+limited company under the
+companies Act,1956 .Took complex projects
+regardless of the
+challenges they bring,
+stepping out of their
+comfort zone and started
+serving overseas clientele
+in the Industrial
+manufacturing sector for
+electrical safety .Started providing solutions
+forefficient electrical power
+management and
+Broadened theportfolio of
+services inthepower sector
+toserve overseas power
+utilities .Over theyears grew intoan
+organization with offices in
+Bangalore, Hyderabad,
+Kolkata and Pune .It
+experienced an average
+annual growth rate of
+around 128.54%,with the
+turnover inFY23crossing
+Rs.68crore .Secured Contracts from 
+Maharashtra State Electricity 
+Dist. Co. Ltd. and South Bihar 
+Power Distribution Co. Ltd for 
+enterprise level modernization 
+of network planning. Secured
+first contract from DRDO for 
+high-end electronic system 
+design hardware Journey 
+=== page 15 ===
+Global Expansion
+We are proud to announce the opening of our first international office in Dubai, marking a significant 
+milestone in our journey. This strategic expansion into the UAE sets the foundation for our growth into the 
+Middle East and North African markets, aligning with our vision to become one of India’s premier technology 
+solution providers.
+Our Long -Term Vision:
+To specialize in diverse areas like technical 
+pedagogy, custom -built electronics, and power 
+engineering .
+To establish a robust global presence, 
+consolidating our impact in key markets such as 
+China, Bangladesh, and Nepal, while exploring 
+new opportunities in dynamic regions like the 
+Middle East and North Africa .
+Trident Techlabs is committed to delivering innovative, reliable, and 
+transformative technology solutions worldwide.
+
+=== page 16 ===
+
+=== page 17 ===
+Our Services
+Defense :Techlabs provides specialized system -level design solutions for the
+defense sector, including high -precision EDA tools and engineering expertise for
+performance verification inelectronics and mechanical systems .With over two
+decades ofexperience, we support the indigenization and modernization of
+defense technology, working closely with Indian defense forces
+Cyber -Security :Techlabs offers specialized IT solutions to secure data
+infrastructure fordefense and space research .With rising threats, weaim tobea
+key player, delivering robust systems toprotect critical infrastructure .Following a
+successful pilot with amajor Indian defense establishment, we’re expanding our
+focus on dedicated cyber -security resources forIndia’s strategic sectors .
+Semi -conductor :Techlabs provides high -end design services for advanced
+integrated circuits across digital, analog, and mixed -signal applications .Wesupport
+clients inachieving optimized semiconductor solutions through design verification,
+testing, and prototyping, ensuring all products meet industry standards .
+Weprovide avariety ofadvisory and engineering
+consultancy services and software solutions
+designed toenhance the efficiency ofelectrical
+power delivery systems and IT-enabled
+management ofclient’s operations byproviding
+them comprehensive asset and consumer
+information systems .Our primary focus ison
+offering specialized engineering and managerial
+services toelectrical power sector ,covering areas
+such astransmission systems planning and
+studies, distribution systems planning &studies
+and industrial power systems planning and
+electrical safety studies .
+
+=== page 18 ===
+Our Business Model
+SourcingCustomizing Engineering
+These sourced
+technology is tailored
+according to clients’
+needs in India with a
+variety of value -added
+services to provide a
+complete solution.Expertise to facilitate 
+application of supplied engg . 
+tools for optimized design of 
+highly energy efficient power 
+systems,  building high 
+performance warfare & 
+space -research electronics, 
+avionics, semiconductor ICs, 
+automobiles etc.Business alliances with
+the OEMs of various
+computer -aided
+engineering tools, from
+whom these tools are
+sourced by the
+Company.
+=== page 19 ===
+Marquee Clients
+Power Solutions Engineering Solutions
+=== page 20 ===
+
+=== page 21 ===
+Management
+Sukesh Chandra Naithani
+•Over 35+years ofexperience inInformation technology andElectronics
+•Awarded asthe“Most Promising Entrepreneur ”Year 2011 byEnterprise Asia
+•Encourages aculture ofcreativity and innovation, fostering thedevelopment ofnew products
+andservices
+•Focuses onoptimizing business processes toenhance efficiency and effectiveness across the
+organization .CEO , CFO
+Praveen Kapoor
+•Over 34+years ofexperience inElectrical Power Systems
+•Articulates thecompany’s vision, strategy andperformance across employees andstakeholders
+•Leverages deep understanding ofindustry trends toidentify opportunities and aligning teams
+toward common goalsManaging Director
+=== page 22 ===
+Non-Exec. Director and 
+CTO (Engineering Solution )
+George Anil D Silva
+•Over 25years inBusiness Development
+and Technical management inthearea of
+Semiconductor EDA products sales and
+services
+•Core competencies inMarketing, Business
+Development, Key Account Management
+andTeam Management
+MANAGEMENT
+Sharad Naithani
+Chairman and 
+Non Executive Director
+•Over 36+year overseeing Business
+Development, Marketing and
+Management ofBusiness Verticals
+•Fostering ahigh-performing board by
+promoting diversity, collaboration,
+strategic initiatives andbusiness plans to
+ensure alignment with the company’s
+mission•Hehas significant experience ofmore
+than 30years inthe field ofBusiness
+Development forPower System
+•Heholds Bachelors’ degree inElectrical
+Engineering from Bharati Vidhyapeeth’s
+college ofEngineering -Pune inMay 1997 .
+•Power System Engineering and solutions
+inPower and Industrial sector and
+Technical Education .Tushar Bhanudas Borole
+Non-Exec. Director and 
+CTO (Power Solution)
+=== page 23 ===
+C. T. BhadranManagement
+Dr. Subhash C Sati
+Non-Exec. Director 
+(Engineering Solution)
+Chairman and Non 
+Executive DirectorVice President
+(Engineering Solution)
+•37-year tenure at DRDO, holding
+significant roles such asDRDO Chair,
+Director General ofNaval Systems and
+Materials, and Director of Aerial
+Research and Development
+Establishment (ADRDE) .
+•Recipient ofprestigious awards including
+DRDO Scientist oftheYear (2009 )and
+DRDO Path Breaking Research Award
+(2013 ).•Over 35years ofexpertise inICTProducts &
+Solution Sales, System Integration, and
+Customer service .
+•His pivotal roles inimplementing strategic
+military communication projects for the
+Ministry ofDefense andnational eGovernance
+programs highlight hissubstantial influence .
+•Actively engaged with industry forums such
+as CII, MAIT, ASSOCHAM, FICCI, and
+NASSCOM, hehas displayed anoutstanding
+commitment to industry growth and
+development .Joe Basker
+Vice President 
+(Power Solution)
+•Over 37 years ofextensive corporate
+expertise having aBachelor's degree in
+Electrical andElectronics Engineering anda
+Master's degree inEngineering Business
+Management from the University of
+Warwick, UK,
+•His proficiency spans the Power Sector,
+particularly Transmission &Distribution and
+Renewable andGreen Energy, notably Solar
+Energy .
+=== page 24 ===
+
+=== page 25 ===
+For several years now, electricity distribution
+companies (discoms ),mostly state -owned, have
+witnessed steep financial losses .Between 2017 -
+18and2022 -23,losses accumulated toover three
+lakh crore rupees .In2021 -22,discoms saw a
+substantial reduction intheir losses, primarily
+because states released 1.54lakh crore rupees in
+subsidies to clear pending dues .State
+governments provide discoms with subsidies so
+thatdomestic andagricultural consumers receive
+affordable power .These payments aretypically
+delayed, creating cash flow constraints and
+leading toanaccumulation ofdebt.Additionally,
+the costs incurred bydiscoms in2021 -22
+remained unchanged .Opportunity In Power Distribution
+=== page 26 ===
+1. Scheme needing Scientific Planning of Power Distribution Network
+•Scheme: Revamped Distribution Sector Scheme ( RDSS) Launched by: Ministry of 
+Power, Government of India 
+•Objective: To improve the quality and reliability of power supply to consumers 
+through a financially sustainable and operationally efficient Distribution Sector
+•Focus: Mainly focused on strengthening of sub -transmission and distribution network 
+of project areas for the benefit of consumers
+•Financial Outlay: Rs. 3,03,758 Crores having Gross Budgetary Support of Rs. 97,631 
+Crore from Government of India 
+•Period : From FY 2021 -22 to FY 2025 -26 (extendable ).
+3. Causal Scheme which is creating need for Scientific Planning of Power Distribution 
+Network
+•Scheme: Charging Infrastructure for Electric Vehicles
+•Launched by: Ministry of Power, Government of India 
+•Objective: To accelerate the E -mobility transition in India 
+•Focus: One of the focus areas is to encourage preparedness of Electrical Distribution 
+System to adopt EV Charging Infrastructure
+•Period: From January, 2022 –OngoingGovernment Schemes & Policies
+2. Causal Scheme which is creating need for Scientific Planning of Power 
+Distribution Network
+•Scheme: PM -Surya Ghar Muft BijliYojana Launched by: Ministry of Power, 
+Government of India 
+•Objective: Energy Saver Grid -connected Rooftop Solar Plant (the grid 
+connected solar plants require adoption of suitable and adequate 
+measures identified through scientific planning of power networks to 
+mitigate ill -effects of such solar plants like overvoltage, electric faults etc. 
+on the network of power distribution companies)
+•Focus: The scheme aims to provide free electricity to households in India
+•Financial Outlay: Subsidy up to 40% of the cost of the solar panels for 1 
+crore households
+•Period: From February 15, 2024 –OngoingOpportunity In Power Distribution
+=== page 27 ===
+•Step I:Identification ofProblematic Portions of
+the Network, the Extent and Spread ofthe
+problem
+•Step II:Identification ofAllAvailable Remedial
+Measures and Working Out Related Financial
+Calculations
+•Step III:Assessment ofEffectiveness ofEach &
+Every Available Option toRemedy the Identified
+Problems onTechno -economic grounds
+•Step IV:Selection ofthe Best Option among
+Evaluated Alternatives &Preparation ofNetwork
+Improvement SchemeCASE STUDY: TATA POWER
+Opportunity In Power Distribution
+=== page 28 ===
+Key Services For Power Solutions
+1
+2
+3
+4
+5
+6
+7
+Power Distribution 
+System Planning & 
+Engg
+Power Transmission 
+System Planning & 
+Engg .
+Basic & Detailed 
+Engg . Services
+Geographical Info System
+Asset Mapping & 
+DigitizationSafety Assessment & 
+Engg ServicesIndustrial Elect. 
+Engineering ServicesSpecialized IT 
+Services
+=== page 29 ===
+Expansion Plan In The UAE
+Regional Presence
+Establishing a regional office in the 
+UAE Special Economic ZoneQuality
+Ensuring delivery of quality solutions Opportunities
+Addressing business opportunities 
+in the Middle -East and North 
+AfricaReturn On Investment
+India -based engineering team for 
+optimal return on investmentExperience
+Leveraging decades of experience 
+=== page 30 ===
+Technology Building 
+takes decades of 
+experience
+Repeated Business 
+is growing
+Reliance, Tata, DRDO 
+and others are decade 
+old clients
+Customer Base is 
+growing
+ASICFPGA
+Functional 
+VerificationPCB
+Signal 
+Integrity 
+AnalysisThermal 
+AnalysisEmbedded 
+ElectronicsCable 
+Harness
+CAD/ 
+CAM
+Power 
+ElectronicsPrototyping
+MechanicalLife cycle 
+managementLow 
+power
+Key Areas
+Govt. according highest -priority 
+to indigenous R&D in defense 
+and space -researchPartnership With World Leaders For 
+Engineering Solutions
+
+=== page 31 ===
+Engineering Solutions Design Expertise 
+ PCB DESIGN ENGINEERINGDesign Expertise
+Design of High Density Multilayer boards 
+Design compliant to IPC standards 
+Design of Rigid, Rigid -Flex, Flex boards
+Design of High Density Interconnects
+CAE Tool expertise –CADENCE and Siemens EDA platforms
+Design Technologies addressed: PCI, PCIe , DDRII, DDRIII, High -speed 
+USB, SPI4, LVDS, SERDES, Serial ATA etc.PCB Design and Validation  
+•Experience handling multi -layer PCBs
+•Experience in designing complex, high -speed digital and analog PCBs.
+•Expertise in signal integrity analysis, thermal management, and EMI/EMC 
+considerations.
+•Expertise  in System design –Circuit design, PCB design with SI and EMC, 
+Package Industrial design, Mechanical design, Thermal management solutions.
+•Executed and deployed  Radar based board  for Naval forces .
+FPGA/ SoC/ASIC Services 
+•Expertise in the area of Verification and Validation of FPGA/ SoC/ASIC 
+•Design Verification Expertise SoC, ASIC Full -chip, Sub -system and IP level 
+Verification
+•DO-254 process –Services
+•IC design and verification 
+•Emulation Services for FPGA / ASIC/ SoC
+•Executed DO254 based projects for Defence organization 
+=== page 32 ===
+Engineering Solutions
+Design Validation Flow Services 
+Board & System Level SI/EMC Analysis
+Board & System Level Thermal Analysis
+Board & System Level Reliability Analysis
+System Validation for Manufacturability
+Mechanical Analysis –Vibration/Shock 
+Customer 
+Specs
+Design 
+Review
+Design 
+Structuring
+Design 
+Analysis Design 
+RealizationQuality 
+ProcessCertification 
+Process
+WORK 
+FLOW
+=== page 33 ===
+Best In -class Engineering Solutions
+Exposure to latest and 
+best in class Electronic 
+system design tools and 
+techniques thereby 
+ensuring quality of 
+custom designed 
+solutionsPossession, 
+availability of sufficient 
+and sustained supply of 
+well-trained manpower 
+through established 
+linkages with 
+engineering collegesHigh on Technology 
+and domain 
+competence with fast 
+ramping capabilities, 
+low on cost with a 
+better IP Protection 
+environmentTeam includes 
+renowned experts in 
+Signal Integrity and 
+other complex PCB -
+related issues
+Successful completion 
+of projects for Clients 
+in the Defense Sector123 4
+5
+Poised to provide 
+specialized services 
+for System -on-Chip 
+(SoC) design and 
+manufacturing of 
+products on Transfer -
+of-Technology from 
+DRDO6
+=== page 34 ===
+India: Emerging Hub For Electronics Design
+1 2 3 4 5 6
+Captive design houses 
+by major electronics 
+companies
+Cost-effective engineering 
+manpowerGrowing integration of 
+electronics/mechatronics 
+in Indian manufacturing 
+industry
+Overseas & Indian corporate 
+entities and design & 
+development establishmentsManufacturers seeking 
+ready -to-use electronic 
+sub-assemblies
+Long -term market potential for 
+custom -designed sub -
+assemblies by TechlabsProcess industry 
+demand for advanced 
+electronic control 
+systems for automation7
+=== page 35 ===
+Our Channel Partners
+Cadence
+Mentor Graphics Siemens EDA
+National Instruments
+Eaton
+ESI (Simulation –Propulsion Systems, Air flow 
+simulations, Noise cancellation systems)Chanel Partner Ecosystem
+
+=== page 36 ===
+Empowering Semiconductor Design, Electrical Power, 
+and Defense Innovation
+01
+Key player in Electronic Design Automation (EDA) for ICs 
+and SoCs , providing tools and methodologies for efficient 
+design. Over 20 years of expertise in electrical power, 
+defense, semiconductor electronics, and cyber -security .Core Role in EDA and 
+Engineering Consultancy
+02
+0305
+04Expanding reach in 
+India, Southeast Asia, 
+the Middle East, and 
+upcoming Europe 
+expansion. Strategic 
+partnerships with 
+global firms like Eaton.Global Presence
+Positioned to benefit 
+from India’s 
+semiconductor growth, 
+supported by 
+government incentives 
+and investments.Indian Market 
+AlignmentOffers design, validation, testing, and manufacturing 
+support, ensuring seamless progression to fabrication.End-to-End Solutions
+Improve operational efficiency and reliability across 
+industries, including power distribution and defense.Mission
+=== page 37 ===
+EDA: Backbone of Semiconductor Design 
+and Techlabs’ Role
+EDA tools 
+streamline design, 
+verification, and 
+production, 
+accelerating market 
+readiness.Time to MarketAutomates chip design with 
+billions of transistors, reducing 
+errors and iterations to save costs.Complexity and Cost 
+Efficiency
+Works with industry 
+leaders like 
+Cadence, Siemens 
+EDA (Mentor 
+Graphics), and 
+Ansys.Prominent EDA 
+PartnershipsCollaborates with 
+Cadence, Mentor 
+Graphics, and others to 
+support the VLSI design 
+process.Partnerships
+Expertise in FinFET and planar IC designs; 
+partners with global manufacturers like 
+Samsung, Texas Instruments, and Infineon for 
+packaging tests, thermal and electrical testing, 
+validation, and quality management.IC Process Flow and IDM 
+PartnershipsProvides EDA for system -level design 
+and performance verification, with 
+onsite deployment of engineers for 
+design support. Trusted provider for 
+Indian defense and aerospace.Defense Sector Focus
+=== page 38 ===
+Specialized Solutions in DFT, 
+PCB, and FPGA Design
+Applications
+Industries 
+ServedImportance
+ApplicationCapabilities ToolsHigh -speed and 
+complex PCBs for 
+telecommunications, 
+networking, and 
+computing.
+Signal and power 
+integrity for reliable high -
+speed designs; thermal 
+management for high -
+power components.
+Telecommunications, 
+hardware, automotive 
+electronics, and IoT.FPGAs enable 
+customizable post -
+manufacturing 
+applications.
+Proficient in Xilinx 
+Vivado and Intel 
+Quartus Prime for 
+custom microcontroller 
+cores, peripheral 
+integration, and power 
+management.
+Robotics, automotive 
+electronics, IoT 
+devices, and hardware 
+prototyping.
+PCB Design with HyperLynxFPGA Design ExpertiseDesign for Test 
+(DFT) Audits: 
+Ensures robust 
+testability and 
+validation, 
+defining test 
+probes and 
+verifying 
+coverage for high 
+efficiency. 
+Supports OSATs 
+with virtual 
+prototyping and 
+concurrent 
+design flow.
+=== page 39 ===
+Intelligent Power Solutions for 
+Network Efficiency and Reliability
+POWER SOLUTIONS
+•Network Analysis Services: 
+Includes abnormal condition 
+analysis, load growth impact 
+assessment, technical 
+energy loss computation, 
+and cost -benefit analysis.
+•Planning for Reliability: 
+Priority -based power 
+restoration and optimal 
+switching plans enhance 
+network resilience.CLIENT SUCCESS –
+TATA POWER DELHI:
+Reduced energy losses from 
+52% to 8%, improved supply 
+reliability, and reduced capital 
+expenditures.RECENT CONTRACTS 
+AND OPPORTUNITIES
+New agreements with state -
+owned DISCOMs in 
+Maharashtra and Bihar. Ongoing 
+negotiations with additional 
+Indian power companies.INTERNATIONAL 
+EXPANSION
+⚬Southeast Asia: 
+Partnership with Eaton 
+for custom solutions for 
+power distribution.
+⚬Middle East and Africa: 
+Dubai office to address 
+regional demand. Plans 
+for expansion across 
+Asia-Pacific and MENA 
+regions.
+=== page 40 ===
+Techlabs’ Strategic Expansion 
+Across High -Tech Industries
+Growth in India Target SectorsExpansion Plans Advanced Defense 
+Solutions
+Supporting the government’s 
+semiconductor initiatives under 
+the “Modified Programme for 
+Semiconductors and Display.Defense, data centers, EV 
+systems, aerospace, and moreacquiring a design house to 
+boost domestic and North 
+American services.Supports Indian defense with 
+electronic warfare, space 
+research, and automotive 
+projects. Recently signed a 
+contract with the Indian Navy.
+Cybersecurity ServicesRegional and Talent 
+Expansion
+Provides critical infrastructure 
+protection, successfully 
+completing a pilot project for a 
+defense client with plans to 
+expand to other high -security 
+sectors.Growing workforce capacity for 
+multi -project execution; 
+expanding in Southeast Asia, 
+MENA, and targeting Europe 
+for defense and cybersecurity.
+Semiconductor Market Strategy Defense and Cyber -security Initiatives
+=== page 41 ===
+FOR YOUR ATTENTIONTHANK YOU
+Investor Relations
+Twenty Eighth Consulting
+Ms. Palak Agarwal
+palak@twentyeighthconsulting.com

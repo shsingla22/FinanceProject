@@ -1,0 +1,173 @@
+R SYSTEMS INTERNATIONAL LIMITED  
+Corporate Identity Number : L74899DL1993PLC053579 
+[CMMI Level 5, PCMM Level 5, ISO 9001:2015 & ISO 27001:2013 Company]  
+C-40, Sect or-59, NOIDA, Distt. Gautam Budh Nagar, U.P., India – 201 307
+Phones: +91 -120-4303500  
+Fax: +91 -120-4082699  Email  : rsil@rsystems.co m 
+www.rsystems.com  Regd. Off.: GF-1-A, 6, Devika Tower,  
+Nehru Place, New Delh i- 110019   
+REF:  SECT/08/2024/8            August 07,  2024 
+To,                                                                                                                          
+The Managing Director  
+National Stock Exchange of India Limited 
+Exchange Plaza,  
+Bandra Kurla Complex, Bandra – East, Mumbai – 400 051 
+NSE Symbol - RSYSTEMS  To,                                                                                                                          
+The General Manager  
+BSE Limited  
+P.J. Towers,  
+Dalal Street,  
+Mumbai- 400001 
+BSE Scrip Code – 532735  
+D
+ear Sir,  
+SUB: PRESS RELEASE ON THE FINANCIAL RESULTS OF THE COMPANY FOR THE QUARTER AN D
+SIX MONTHS ENDED JUNE 30, 2024
+In terms of Regulation 30 of SEBI (Listing Obligations and Disclos ure Requirements) 
+Regulations, 2015, we are enclosing herewith a copy of a Press Release on the financial results 
+of the Company for the quarter and six months ended ended June 30, 2024. 
+This is for your information and record. 
+Thanking you. 
+Yours faithfully, 
+For R System s International Limited 
+Bhasker D ubey 
+Company  Secretary & C ompliance Officer 
+GEN AI
+R SYSTEMS INTERNATIONAL LIMITEDREVOLUTIONIZING DIGITAL ENGINEERING & 
+ENTERPRISE IT SOLUTIONS
+Ea rning s Press Release June 30, 2024
+ R Systems– Earnings Press Release June 30, 2024 
+2 
+R Systems 
+Announces Results for Q2 and Half Year Ended June 30, 2024 
+Q2-24 Revenues: Rs. 4,320 mn with Adj. EBITDA Margin of 16.5% 
+Noida, India – August 07, 2024 : R Systems International Limited (BSE- 532735; NSE- RSYSTEMS), a 
+leading digital product engineering company that de signs and builds next-gen products, platforms, and 
+digital experiences, empowering clients across various industries to achieve revenue growth and 
+operational efficiency.  
+Highligh
+ts  
+Consolidated results for th e quarter ended June 30, 2024 
+Revenue Rs. 4,320 mn (US$ 51.8 mn); YoY Gr owth of 6.2%.
+Adj
+. EBITDA# Rs. 714 mn (US$ 8.6 mn) i.e 16.5% as against 14.7% for Q2 202 3.
+Net profit after 
+taxes Rs.  249 mn (US$ 3.0 mn).
+8 key wins during th
+e quarter.
+Consolidated results for the half year ended June 30, 2024 
+Revenue Rs. 8,487 mn (US$ 102.0 mn); YoY Growth of 4.7% .
+Adj
+. EBITDA# Rs. 1,314 mn (US$ 15.8 mn) i.e 15.5% as against 14.1% for H1 20 23.
+Net profit after 
+taxes Rs.  524 mn (US$ 6.3 mn).
+Nitesh Bans
+al, Managing Director, and CEO stated, “We concluded the quarter with 3.7% QoQ revenue 
+growth and good new logo additions with robust perform ance on margins. Our strategic realignment of 
+go to market on industry lines has helped us in na vigating through challenging ma rket conditions in the 
+last couple of quarters.” He added, “We are deepening our engagement with customers, engaging in 
+deeper and more value adding initiatives along with  deepening hyperscaler pa rtnerships to develop 
+niche solutions for long term sustainable growth.” 
+Nand Sardana, CFO said, “R Systems expanded quart erly EBITDA margin to 16.5% post absorbing 
+the impact of salary hikes for ou r offshore centres as against 14.7% during same period last year.” He 
+added, “We are continuing our investment in AI, data and cloud technologies along with expanding 
+vertical and technology focused sales and mark eting spends to fuel future growth.” 
+1 # Adj. EBITDA is before considering the share-based payment expense amounting to Rs. 80 mn in Q2 2024 and Rs. 144 mn in H1 2024 relating to 
+restricted stock units (“RSUs”) granted to the employees. 
+ R Systems– Earnings Press Release June 30, 2024 
+3 
+Key Deal 
+Wins 
+A brief for few key wins is as follows: 
+One of the leading real estate and investment advi sers has engaged R Systems to build an innovative 
+property analysis app for handheld devices and a cutting-edge bug reporting tool to enhance efficiency 
+and functionality. 
+A UK-based digital communication fi rm partnered with R Systems to streamline CRM integrations and 
+develop a robust communication framework driving operational efficiency and innovation. 
+One of the largest global financia l serv ice groups has mandated R Syst ems for digital transformation 
+of its legacy systems to cloud native java and react application. 
+A US-based global investment firm engaged R Systems to automate its  cash management process with 
+a unified, database-driven solution th at replaces excel-based processes. 
+One of the leading retail chains in Southeast Asia has engaged R Systems to upgrade Microsoft 
+Dynamics Business Central to op timize and digitalize its end-to-e nd business processes yielding 
+financial visibility and operational excellence across the enterprise. 
+Liquidity and Shareholder Funds 
+Cash and bank balances, net of short-term borrowing as of June 30, 2024, were Rs. 1,791 mn compared 
+to Rs. 1,338 mn as of December 31, 2023. Total equity a ttributable to shareholders as of June 30, 2024, 
+was Rs. 6,032 mn compared to Rs. 6, 114 mn as of December 31, 2023.  
+ R Systems– Earnings Press Release June 30, 2024 
+4 
+Financial Performance 
+Consolidated Profit & Loss Statemen t for the Quarter Ended June 30, 2024 
+(As per Ind AS)   
+(Rs. in mn, except per share data ) 
+Sr. 
+No. Particulars Quarter Ended 
+June  
+30, 2024 March 
+31, 2024 June   
+30, 2023 
+1 Income 
+(a) Revenue from operations 4,320.43 4,166.41 4,067.80 
+(b) Other income 42.61 1 9.48 4 4.21
+ Total income 4,363.04 4,185.89 4,112.01 
+2 Expenses 
+(a) Employee benefits expense @ 2,973.19 2,949.34 2,782.49 
+(b) Finance costs 20.03 2 8.42 1 6.96
+(c) Depreciation and amortisation expense* 167.41 165.61 101.1 6
+(d) Other expenses 734.20 678.67 756.2 7
+Total ex penses 3,894.83 3,822.04 3,656.88 
+3 Profit before tax (1-2) 468.21 363.85 455.13 
+4 Tax expense 
+(a) Current tax^ 252.40 131.55 311.8 6
+(b) Deferred tax charge / (credit) (33.02) (42.57) (0.98) 
+Total tax expense  219.38 8 8.98 310.8 8
+5 Net profit for the period (3-4) 248.83 274.87 144.25 
+6 Earnings per share (not annualized) 
+(Equity share of par value of Re. 1/- each) 
+(a) Basic 2.10 2.32 1.2 2
+(b) Diluted 2.10 2.32 1.2 2
+@
+ including share-based payment expense of Rs. 79.72 mn in Q2 2024 & Rs. 64.65 mn in Q1 2024 w.r.t. RSUs. 
+*i
+ncludes Rs. 62.33 mn in Q1 2024 & Q2 2024 with respect to the amortisation of intangibles such as customer contracts, non-
+compete capitalized under Velotio and ScaleWorx acquisitions.
+^ includes Rs. 62.10 mn in Q2 2024 & Rs. 200.54 mn in Q2 2023 provision for tax on dividend received from wholly owned 
+subsidiary. 
+ R Systems– Earnings Press Release June 30, 2024 
+5 
+Financial Performance 
+Consolidated Profit & Loss Statemen t for the Six Month Ended June 30, 2024 
+(As per Ind AS)   
+(Rs. in mn, except per share data ) 
+Sr. 
+No. Particulars Six Month Ended 
+June 
+ 30, 2024 June   
+30, 2023 
+1 Income 
+(a) Revenue from operations 8,486.84 8,108.51 
+(b) Other income 62.09 96. 33
+ Total income 8,548.93 8,204.84 
+2 Expenses 
+(a) Employee benefits expense @ 5,922.53 5,602.33 
+(b) Finance costs 48.45 32. 91
+(c) Depreciation and amortisation expense* 333.02 202.40 
+(d) Other expenses 1,412.87 1,434.07 
+Total ex penses 7,716.87 7,271.71 
+3 Profit before tax (1+2) 832.06 933.13 
+4 Tax expense 
+(a) Current tax^ 383.95 415.33 
+(b) Deferred tax charge / (credit) (75.59) 15. 20
+Total tax expense  30 8.36 430.53 
+5 Net profit for the period (3-4) 523.70 502.60 
+6 Earnings per share (not annualized) 
+(Equity share of par value of Re. 1/- each) 
+Basic 4.43  4.25  
+Diluted 4.42  4.25  
+@
+  including share-based payment expense of Rs. 144.37 in H1 2024 w.r.t. RSUs. 
+* includes Rs. 124.66 mn H1 2024 with respect to the amortisation of intangibles such as customer contracts, non-compete capita lized
+under Velotio and ScaleWorx acquisitions.
+^ includes Rs. 62.10 mn in H1 2024 & Rs. 200.54 mn in H1 2023 provision for tax on dividend received from wholly owned 
+subsidiary. 

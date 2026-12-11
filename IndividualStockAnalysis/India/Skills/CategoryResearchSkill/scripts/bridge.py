@@ -15,7 +15,8 @@ the routes below, or named in the report as not used and why.
                         lens) in separate processes and compares them.
   DarvasSkill           executed: its own engine functions on each
                         company's daily bars (darvas_probe.py), on bars
-                        fetched now when the price source answers; and
+                        fetched now when the price source answers (a
+                        BSE-only company under its BSE ticker); and
                         the company's place in the skill's latest
                         universe run (ledger, ladder watch, trade trace).
   ManagementChangeSkill the company's rows in the skill's latest
@@ -150,6 +151,32 @@ def stored_reports(sym: str) -> dict:
     return out
 
 
+def ensure_reports(sym: str) -> dict[str, str]:
+    """The sibling skills' own full reports for a company, written where
+    the others are stored (Analysis/…/QualityAnalysis/) when they are not
+    there yet — a company new to the stores has none. Each is the
+    sibling's own `report` command; what it wrote, or why not."""
+    have = stored_reports(sym)
+    out = {}
+    QUALITY.mkdir(parents=True, exist_ok=True)
+    stem = _variants(sym)[1] if "&" in sym else sym
+    for key, skill, suffix in (("analysis", "AnalystSkill", "_analysis.md"),
+                               ("comparison", "ComparisonSkill", "_comparison.md"),
+                               ("stock_to_index", "StockToIndexPriceEarningsRatio", "_stock_to_index.md")):
+        if key in have:
+            continue
+        script = SKILLS / skill / "scripts" / "analyze.py"
+        target = QUALITY / f"{stem}{suffix}"
+        try:
+            proc = subprocess.run([sys.executable, str(script), "report", sym, str(target)], capture_output=True,
+                                  text=True, timeout=3600, cwd=str(script.parent))
+            out[key] = "written" if proc.returncode == 0 and target.exists() else \
+                "failed: " + (proc.stderr or proc.stdout or "").strip()[-160:]
+        except subprocess.TimeoutExpired:
+            out[key] = "failed: timed out"
+    return out
+
+
 def market(sym: str) -> dict:
     """Market cap and trailing P/E from the stored live file, where on file."""
     for v in _variants(sym):
@@ -183,7 +210,8 @@ def _csv(path: Path) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
-def darvas(symbols: list[str], fetch: bool = True, bars_out: Path | None = None) -> dict:
+def darvas(symbols: list[str], fetch: bool = True, bars_out: Path | None = None,
+           tickers: dict[str, str] | None = None) -> dict:
     """{'meta': {...}, 'companies': {symbol: record}} — the engine's
     reading per company, joined with its place in the latest universe run."""
     out = {"meta": {"status": "ok"}, "companies": {}}
@@ -194,6 +222,9 @@ def darvas(symbols: list[str], fetch: bool = True, bars_out: Path | None = None)
         argv.append("--fetch")
         if bars_out:
             argv += ["--bars-out", str(bars_out)]
+        pairs = [f"{s}={t}" for s, t in (tickers or {}).items() if s in symbols]
+        if pairs:
+            argv += ["--tickers", ",".join(pairs)]
     try:
         proc = subprocess.run(argv, capture_output=True, text=True, timeout=1800)
         data = json.loads(proc.stdout) if proc.returncode == 0 else None
@@ -378,17 +409,25 @@ def extensions(symbols: list[str]) -> list[dict]:
 # --------------------------------------------------------------- everything
 
 def run_all(symbols: list[str], quick: bool = False, fetch_prices: bool = True, fresh_scans: bool = False,
-            out_dir: Path | None = None, progress=None) -> dict:
-    """Every sibling skill over the category's companies."""
+            out_dir: Path | None = None, progress=None, tickers: dict[str, str] | None = None,
+            write_reports: bool = True) -> dict:
+    """Every sibling skill over the category's companies. `tickers` maps
+    a company that is not SYMBOL.NS on the price source to its ticker
+    there. With the reading model on, a rated company that has no stored
+    sibling reports gets them written (`write_reports`)."""
     companies: dict[str, dict] = {s: {} for s in symbols}
     for i, s in enumerate(symbols, 1):
         companies[s]["analyst"] = analyst(s, quick=quick)
         companies[s]["comparison"] = comparison(s, quick=quick)
+        companies[s]["reports_written"] = {}
+        if write_reports and not quick and companies[s]["analyst"].get("status") == "ok":
+            companies[s]["reports_written"] = ensure_reports(s)
         companies[s]["reports"] = {k: str(v.relative_to(INDIA)) for k, v in stored_reports(s).items()}
         companies[s]["market"] = market(s)
         if progress:
             progress(i, len(symbols), s)
-    dv = darvas(symbols, fetch=fetch_prices, bars_out=(out_dir / "_daily_bars.csv") if out_dir else None)
+    dv = darvas(symbols, fetch=fetch_prices, bars_out=(out_dir / "_daily_bars.csv") if out_dir else None,
+                tickers=tickers)
     mc = management_change(symbols, fresh=fresh_scans, out_dir=(out_dir / "management_change") if out_dir else None,
                            quick=quick)
     so = spin_off(symbols, fresh=fresh_scans, out_dir=(out_dir / "spin_off") if out_dir else None, quick=quick)

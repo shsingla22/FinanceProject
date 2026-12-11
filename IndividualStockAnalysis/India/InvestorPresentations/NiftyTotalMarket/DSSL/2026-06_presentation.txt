@@ -1,0 +1,1293 @@
+
+=== page 1 ===
+ 
+June 02, 2026 
+ 
+To, 
+BSE Limited  
+Phiroze Jeejeebhoy Tower, 
+Dalal Street, 
+Mumbai – 400001 
+Scrip Code- 532365 National Stock Exchange of India Limited  
+Exchange Plaza, C— 1, Block G, 
+Bandra Kurla Complex, Bandra (East),  
+Mumbai — 400051  
+Symbol - DSSL 
+ 
+Sub: Disclosure under Regulation 30 of the Securities and Exchange Board of India 
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 - Presentation on 
+the Audited Consolidated and Standalone Financial Results for Q4 FY 2025-2026 
+ 
+Pursuant to the provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, please find enclosed Investor Presentation on the Audited 
+Consolidated and Standalone Financial Results for Q4 FY 2025-2026. The same is also available on 
+the website of the Company at www.dynacons.com   
+ 
+This is for information and record. 
+ 
+Thanking you, 
+ 
+For Dynacons Systems & Solutions Limited 
+ 
+ 
+ 
+Pooja Patwa 
+Company Secretary &  
+Compliance Officer 
+Mem No. – 60986 
+Encl: - As above 
+ 
+=== page 2 ===
+Dynacons Systems and Solutions Ltd
+Investor Presentation | June 2026
+=== page 3 ===
+Quarterly Deck 01
+Strategic Focus 02
+Business Overview 03
+Annexures 04
+=== page 4 ===
+I. Quarter Deck
+=== page 5 ===
+4
+Message from the Board
+FY2026  was  another  year  of strong  execution  and  profitable  growth  for Dynacons . Revenue  
+from  Operations  grew  12.4% YoY  to ₹1,424  crore,  while  EBITDA  increased  41.4% YoY  to 
+₹146  crore,  resulting  in EBITDA  margin  expansion  to 10.2%. The  year  reflects  the strength  
+of our integrated  solutions  platform,  disciplined  execution,  and  increasing  contribution  
+from  higher -value  infrastructure  and  managed  services  engagements .
+As of 31 March  2026 , the Company’s  order  book  stood  at ₹2,230  crore,  providing  strong  
+revenue  visibility . Supported  by continued  order  inflows,  the order  book  further  increased  
+to ₹2,964  crore  as of 30 May  2026 , reinforcing  confidence  in our growth  outlook  and  
+reflecting  the strength  of our market  positioning  across  key technology  segments . During  
+the year,  we secured  several  marquee  wins  across  the BFSI  and  public  sector  segments,  
+including  cloud  infrastructure,  SD-WAN,  Digital  Workplace  Solutions,  Core  Banking  as a 
+Service,  and  Device -as-a-Service  projects . These  wins  reinforce  our strong  positioning  in 
+mission -critical  enterprise  IT transformation  programs .
+Demand  momentum  remains  robust  across  data  centre  modernization,  cloud  
+infrastructure,  cybersecurity,  managed  services,  and  AI-ready  technology  environments . 
+The  increasing  adoption  of AI workloads,  automation,  and  data -driven  operations  is 
+accelerating  investments  in modern  digital  infrastructure,  creating  significant  opportunities  
+for Dynacons  to support  customers  through  their  transformation  journey .
+With  strong  execution  capabilities,  deep  relationships  with  leading  technology  partners,  a 
+nationwide  delivery  footprint,  and  a growing  portfolio  of recurring  services,  Dynacons  
+remains  well  positioned  to capitalize  on emerging  opportunities  while  continuing  to drive  
+sustainable  growth  and  profitability .
+Mr. Shirish Anjaria
+Chairman & Managing Director
+Mr. Parag J Dalal
+Executive Director
+Mr. Dharmesh S. Anjaria
+Executive Director and CFO“
+“
+=== page 6 ===
+5
+Earnings at a Glance : Q4 & FY2026
+Revenue from Operations EBITDA* PBT PAT
+₹402 Cr
+↑ 22.4% YoY₹36 Cr
+↑ 25.7% YoY₹25 Cr
+↑ 2.6% YoY₹19  Cr
+↑ 4.3% YoYQ4 FY26
+Revenue from Operations EBITDA* PBT PAT
+₹1,424 Cr
+↑ 12.4% YoY₹146 Cr
+↑ 41.4% YoY₹114 Cr
+↑ 17.3% YoY₹85  Cr
+↑ 17.0% YoY FY2026
+Steady growth with margin 
+expansion: FY26 Revenue 
+from Operations grew 
+12.4% YoY, while EBITDA 
+margin improved to 10.2%, 
+driven by operating leverage 
+and an improving solutions 
+mix.01
+Strong order book 
+ensuring visibility: Order 
+book stood at ₹2,230 crore 
+as of 31 March 2026 and 
+further increased to ₹2,964 
+crore as of 30 May 2026, 
+providing strong revenue 
+visibility and supporting 
+future growth.02 03
+AI-led demand driving future 
+growth: Rising adoption of AI -
+ready infrastructure, 
+automation, and intelligent 
+data centre solutions is 
+accelerating enterprise IT 
+investments, strengthening 
+Dynacons’ growth outlook.
+* Excludes Other Income
+=== page 7 ===
+6
+Operating Highlights: FY2026
+Strategic Wins & Large Orders
+Executing Software -Defined Wide 
+Area Network (SD -WAN)  and 
+advanced digital infrastructure 
+projects for leading financial 
+institutions.01Strengthening Enterprise & Digital 
+Infrastructure CapabilitiesIndustry Recognition & Strategic 
+Partnerships
+Partnered with Cygeniq  to deliver AI -
+driven cybersecurity and Trusted AI 
+protection solutions  across India, 
+the Middle East, and APAC regions.01
+Expanding Device -as-a-Service 
+(DaaS) and Digital Workplace 
+offerings , strengthening annuity -
+based revenue streams.02
+Recognized by Lenovo as the Lenovo 
+360 TruScale  DaaS Growth Partner 
+of the Year – Asia Pacific.02
+Received industry recognition for 
+technology leadership, including Versa 
+Networks’ Systems Integration 
+Partner of the Year  award for Secure 
+SD-WAN transformation and HPE’s 
+Partner/Solution Provider of the Year 
+2025 awards.03
+Honored  among “India’s Leading ESG 
+Entities 2025 ” by Dun & Bradstreet for 
+its commitment to sustainable and 
+responsible business practices.04
+Secured marquee cloud and enterprise 
+application orders from Punjab & Sind 
+Bank (₹108.88 crore) and the Reserve 
+Bank of India (₹249.15 crore).01
+Strengthened BFSI presence through 
+a DaaS project from J ammu & 
+Kashmir Bank (₹74.99 crore) and 
+Core Banking as a Service orders 
+worth ₹51.28 crore.
+Won strategic technology contracts, 
+including SBI's SD -WAN project (₹62.98 
+crore), Bank of Baroda CTS Scanner 
+orders (₹18.84 crore), and LIC's Digital 
+Workplace Solutions contract 
+(₹138.44 crore).03
+Delivered a successful rollout of Core 
+Banking as a Service ( CBaaS ), enabling 
+38 banks  to go live under NABARD’s 
+initiative for the State Cooperative 
+Banking ecosystem.0402
+=== page 8 ===
+7
+26%Key Financial Highlights –Q4 & FY2026
+Total Income (In Cr.)
+22%Profit After Tax (In Cr.) EBITDA* (In Cr.)
+4%
+12%
+ 41%
+ 17%Q4 FY26
+29 36 
+Q4FY25 Q4FY26FY2026331 405 
+Q4FY25 Q4FY2618 19 
+Q4FY25 Q4FY26
+1,274 1,430 
+FY2025 FY202672 85 
+FY2025 FY2026103 146 
+FY2025 FY2026
+* Excludes Other Income
+=== page 9 ===
+8
+Q4 and FY2026 Financial Performance
+Particulars (Rs. Cr) Q4FY26 Q4FY25 YoY Q3FY26 FY2026 FY2025 YoY
+Revenue from Operations 402 329 22% 341 1,424 1,267 12%
+Total Expenditure 366 300 22% 300 1,278 1,164 10%
+EBITDA* 36 29 26% 41 146 103 41%
+EBITDA Margin % 9.0% 8.8% 24bps 11.9% 10.2% 8.1% 210bps
+Depreciation & Amortization 6 1 1091% 4 15 2 783%
+Profit Before Interest & Tax 30 28 6% 37 131 102 29%
+Finance Cost 7 5 28% 6 23 11 111%
+Other Income 2 2 26% 1 6 7 -15%
+Profit Before Tax 25 25 3% 31 114 97 17%
+Tax 6 7 -2% 8 29 25 18%
+Net Profit 19 18 4% 23 85 72 17%
+Earnings per share (Rs.) 14.92 14.3 4% 18.46 66.64 57.01 17%
+* Excludes Other Income
+=== page 10 ===
+II. Business Overview
+=== page 11 ===
+10
+Dy-verse Tech, Powering the Next
+Dynacons is a leading Indian system integrator and managed service provider
+By the Numbers Snapshot
+Key Customer Segment Focus
+Blue -Chip ClienteleIndia focused IT system integrator company 
+with expertise in delivering comprehensive 
+solutions and services for diverse clients across 
+the country.
+Key offerings include data centre and cloud 
+infrastructure, network & security, and digital 
+workplace solutions.
+The company has attained  top partnership 
+status with forefront technology brands like 
+Apple, Microsoft, Cisco, Oracle, HP Enterprise, 
+Dell, Lenovo, VMWare, Nutanix etc.Global & 
+EnterprisesPSUs BFSI
+Leading partner for transforming IT 
+infrastructure of marquee customers in BFSI, 
+public sector, global and other enterprises₹1,424  cr
+FY2026 Revenue₹146 cr
+FY2026 EBITDA
+27%
+FY21 -26
+Revenue CAGR%₹2,964 cr
+Orders on hand as on 
+30th May 2026
+1000+
+Employees1300+
+Locations covered 
+in India
+01 02
+04
+05Business Segments 03
+Data Centre and 
+Cloud InfrastructureNetwork and 
+Security
+Digital Workplace 
+SolutionIT Managed 
+Services
+
+=== page 12 ===
+11
+Integrated IT Solutions Portfolio
+Broad range of infrastructure technology solutions and services with integrated capabilities to build, manage and secure
+Offerings
+Data Centre and 
+Cloud Infrastructure
+Network and 
+Security
+Digital Workplace 
+Solution
+IT Managed 
+Services
+Full spectrum of embedded and 
+independent managed services
+Well diversified customer base with 
+large global and PSU client  pool
+Superior service delivery with 
+implementation and managed services 
+for leading technology brands like 
+Apple, HPE, Cisco, Microsoft etc.End-to-end capabilities to design, 
+build, optimise  and modernise  data 
+centre infrastructure
+Custom designed and cost -efficient 
+solutions  for future business needs
+Long term contracts with key domestic 
+and global clientsHigh output network design and  
+monitoring with  centralized 
+management  solutions 
+Integrated cybersecurity solutions  for 
+early risk assessment and mitigation
+Leading clients in the BFSI spaceComplete bouquet of cost -effective 
+workplace technologies  to meet rising 
+automation needs
+Solutions strengthening workplace 
+productivity & throughput rates  
+Serves large pool of BFSI and global 
+enterprises like PayPal, S&P, Uber , etc.
+Integrated IT Solutions Portfolio 
+Revenue Contribution(1)
+23% 34% 12% 31%
+(1) For the year ending Mar’26
+=== page 13 ===
+12
+60 125 195 308 471 484
+FY21 FY22 FY23 FY24 FY25 FY26Data Centre and Cloud Infrastructure
+Dynacons provides a robust portfolio of data centre and cloud infrastructure solutions
+Private Cloud Solutions
+Hybrid Cloud Solutions
+ 
+Data Replication – physical, virtual, 
+databaseHyper Converged Infrastructure
+AI Infrastructure
+Enterprise Backup & Recovery Solutions
+Overview Segment Revenue INR cr Key clients
++52% 
+CAGR14% 19% 24% 30% 37% Advanced Data Centre and Cloud Solutions tailored to meet the evolving 
+needs of modern businesses
+Secure, scalable, and cost -effective solutions, bridging the gap between 
+on-premises infrastructure and cloud environments
+Flexibility to customize server operating systems and software 
+installationsEnterprise -grade hardware configurations, allowing clients to optimize 
+performance through diverse CPU types, RAM sizes, and storage options
+Robust security through firewall management, intrusion detection, and 
+DDoS protection mechanisms
+DR automationSoftware Defined Storage
+01
+02
+03
+04 05060708
+01 02 03
+34%
+=== page 14 ===
+13
+Data Centre Segment Driving Growth Momentum
+Data centre is our main growth engine, with rising revenue mix driving margin improvement
+Global Data Centre Market  / USD billion
+ India Data Centre Market  / Installed Base in Thousand Megawatt
+4.5 15.2 
+2025 2031
+386.7 1,103.7 
+2025 2035
+Data centre revenue grew 2.5x from FY23 to FY26, reflecting strong execution and rising 
+customer demand. 01
+Higher data centre revenue mix is driving overall margin improvement, supported by 
+better project economics and value -added service contribution. 02
+AI workloads and sovereign/data -residency needs are driving accelerated DC investments 03
+This tailwind benefits integrators who can design, deploy, secure and manage at scale. 04Source: Mordor IntelligenceSource: Precedence Research
+Metric India Global Position
+Data 
+ConsumptionAmong Highest #1 per user usage
+DC Capacity 
+Share~2.8% Underpenetrated
+Growth Outlook Very HighFastest growing 
+markets
+=== page 15 ===
+14
+Networking and Security
+Dynacons provide comprehensive network and security offerings to enable a secure access to a high -speed, agile, and scalable net work
+Overview Segment Revenue INR cr Key clients
++67% 
+CAGR3% 5% 13% 13% 13%
+Advanced security solutions, designed to bolster the client 
+organization's defence 
+Solutions ensure regulatory compliance, and safeguard against the 
+dynamic spectrum of security threats
+Enables dynamic network adjustments through centralized control and 
+leveraging software -based device managementIntegrated Security Information and Event Management and Security 
+Orchestration and Response Solution provides a synergy between 
+advanced threat detection and automated incident response
+13 31 105 135 159 169 
+FY21 FY22 FY23 FY24 FY25 FY26
+Unified 2 tier 
+campus LANSecured 
+Wireless and 
+BYODSecurity Audit & 
+Vulnerability 
+Assessment
+Firewall Design, 
+Deployment 
+and services Authentication 
+& Identity 
+managementGateway 
+Security & 
+Management 
+Software 
+Defined 
+NetworkIntrusion 
+Detection & 
+PreventionEnterprise 
+Anti-Virus 
+Services 
+01 02 03
+Cybersecurity & SOC: Proactive Risk 
+Management to Resilience
+•24x7 Next -Gen SOC: alert advisory, automation & 
+orchestration, threat detection, threat hunting.
+•Risk & Compliance: GRC framework, regulatory 
+compliance audits, technology risk assessments.
+•Incident Response & Forensics: IR framework, 
+cyber drills, forensic response.
+•Core Controls: NGFW/WAF, SIEM, PIM/PAM, DLP, 
+Anti-APT, NAC, 2FA.
+12%
+=== page 16 ===
+15
+282 366 335 365 376 450
+FY21 FY22 FY23 FY24 FY25 FY26Digital Workspace Solutions
+Dynacons delivers a unified, secure and intelligent workspace, enabling employees to work efficiently, while maintaining high -quality user experience
+What Dynacons solves Segment Revenue INR cr Key clients
+Employee Challenge
+•Work from anywhere
+•Fast, simple setup
+•Same office -like experience+10% 
+CAGR65% 56% 42% 36% 29%IT Asset Management Services
+Encompassing the entire lifecycle of IT assets
+MS Infra Management Tools
+Efficient management of resources with automation
+Monitoring Management and End -User Support
+Proactive identification of potential issuesMobile Workforce Enablement
+Facilitating access to personalized workstations
+Virtual Desktop Infrastructure (VDI)
+Secure, centralized, and fault -tolerant virtual environment
+BYOD Implementation Integration & Migration
+Use of personal devices within the workplace
+Enterprise Challenge
+•Secure access to company apps/data
+•Lower hardware & management effort
+•Easy to scale up/down01 02 03
+                       
+                 
+31%
+=== page 17 ===
+16
+Managed Services
+Dynacons offer a complete range of managed services that cater to the intricate demands of modern IT ecosystems
+Embedded 
+ServicesData Centre Managed Services
+•Datacentre operations and maintenance
+•Migration, consolidation and virtualisation 
+management
+•Database management services
+•Server and application managementNetwork and Security Managed Services
+•SD-WAN management
+•Network monitoring and performance management
+•Managed firewall and intrusion detection services
+•Managed endpoint security services
+•Security compliance and audit servicesWorkplace Managed Services
+•Service desk management services
+•End user services with incident and problem 
+management
+•IT asset lifecycle management services
+Overview Segment Revenue INR cr Key clients
+Dynacons' managed services empower organizations to focus on 
+core competencies, taking responsibility of its IT management 
+needs.
+Provides continuous monitoring, maintenance, and optimization to 
+ensure technological alignment with client’s business objectives.
+Services are either embedded in the procurement contract or 
+independently contacted for Embedded services offer the 
+advantage of complete lifecycle support and specialized 
+knowledge about the asset.
+81 132 169 216 260 321
+FY21 FY22 FY23 FY24 FY25 FY26+32%
+CAGR19% 20% 21% 21% 21%Independent 
+ServicesManaged Services - Other Independent Managed Services Contracts
+•IT Staff augmentation services
+•Digital transformation services•Assessment and consulting services
+•Service desk and help desk
+01 02 03
+                            
+                 
+                      
+                 
+23%
+=== page 18 ===
+17
+Proven Execution Across Mission -Critical & Nationwide IT Programs
+Deep domain expertise built through large -scale, multi -location and high -complexity deployments across India
+Private Cloud Solutions:  Secure and scalable private cloud deployments for large enterprises and BFSI clients. 01
+Nationwide SD -WAN Rollout:  Pan-India SD -WAN rollouts across distributed branch networks with centralized management. 02
+Core Banking as a Service:  Managed infrastructure for mission -critical core banking environments with high uptime. 03
+Large -Scale Data Centre Augmentation:  Design and expansion of data centres  supporting cloud, AI and data localization needs. 04
+E-Passport Services:  Execution of complex, multi -location government IT infrastructure programs. 05
+IT Asset Lifecycle Management: End-to-end asset deployment, monitoring, refresh and reverse logistics across India. 06
+IT Managed Services:  Embedded and independent managed services with strong recurring revenue visibility. 07
+AI & Smart Data Centre Programs: AI-ready infra, AIOps monitoring, automation and capacity optimization. 08
+Cyber Resilience for BFSI/Enterprises: SOC -led monitoring, incident response readiness, IAM/PAM and compliance audits. 09
+=== page 19 ===
+18
+To OEMs and Technology 
+Partner……To CustomersIntegrated Value Proposition for Customers & OEMs
+Dynacons sits at the center of the ecosystem for both end -users and vendors, minimizing supply chain inefficiencies
+Extensive access into customer’s 
+technology roadmaps
+Expertise inoutsourcing complex
+implementations
+Proactive customer serviceDistribution capabilities
+Leading solutions inworkspace, 
+cyber, networking and cloudCommercial and technical Knowledge
+ofITproducts andservicesExtensive support through flexible and 
+agile operations Ability tolocalize solutions across  
+remote locationsIT asset lifecycle management
+Trusted solutions and services
+provider tothe largest and
+fastest growing companies  in 
+India and abroad
+Comprehensive Solutions andServices Platform
+Value 
+Proposition
+Inventory and demand  management
+ 01
+02
+03
+04
+0501
+02
+03
+04
+05
+=== page 20 ===
+19
+Mission -Critical Role in the IT Ecosystem
+Positioned between customers and vendors, Dynacons play a mission critical role in fulfilling the needs of both OEMs and cust ome rs
+Access to customer 
+network 
+Focus on core strengths of 
+product building
+Customized integrated 
+offerings
+Service 
+advantage 
+SIs, with established local presence and 
+customer relationships, provide strategic 
+entry into diverse markets, allowing 
+expansion without the need for a direct 
+presence Through SIs, vendors can focus on 
+product development and manufacturing, 
+leaving the complexities of solution 
+integration, deployment, and support to 
+the SIs. Sis tailor solutions to meet the specific 
+needs of enterprises. This customization 
+ensures alignment with the unique 
+requirements of the business and meet 
+scalability objectivesSIs provide end -to-end support, from the 
+initial planning and design stages 
+through deployment and ongoing 
+maintenance ensuring smooth operation 
+throughout the lifecycle of productFor Vendors For CustomersCritical role of System Integrators
+Procurement 
+OEMs
+Distributors
+System 
+Integrators
+Customers
+ Service 
+Providers
+ Favourable Tailwinds for SIs
+Systems Integrators play a pivotal role in fulfilment of  IT objectives due to their 
+close -proximity with the customers
+Customers prefer System Integration services viz -a-viz direct channels to address 
+their niche and customized IT requirements
+Cross selling of managed services makes SIs one stop solution for all the enterprise 
+IT needs
+Customers favour  outsourcing of IT services to their SIs for added benefit of cost 
+saving, reduced complexities and access to expertise01
+=== page 21 ===
+20
+Why Dynacons?
+One of the fastest growing independent platforms of scale in India
+Data Center 
+Modernization & Cloud 
+Transformation Capability
+AI-ready DC modernization 
+capability: from HCI/SDS to hybrid 
+cloud + AI ops automation.01
+Advanced 
+Cybersecurity & 
+Managed SOC 
+Expertise
+Cybersecurity depth 
+with managed SOC 
+portfolio: SIEM/SOAR, 
+IAM/PAM, IR, 
+compliance.02
+Execution at Scale with 
+Nationwide Delivery 
+Footprint
+Execution at scale: 1300+ 
+locations coverage and 
+deep BFSI/PSU delivery 
+experience.03
+Strong Global OEM 
+Ecosystem & 
+Technology Alliances
+Highest level of 
+Partnership with Leading 
+Vendors like Apple, 
+Microsoft, Cisco, Dell, 
+HPE, Lenovo, VM Ware, 
+Nutanix RedHat etc.04
+Consulting -Led Approach 
+with Strong Execution & 
+Delivery Discipline
+Consulting -led + disciplined 
+execution: positioning as 
+strategic partner05
+CMMI  5& ISO certifications (incl. ISO 
+27000/27001 family) and long -term 
+delivery track record
+=== page 22 ===
+21
+Indian IT Market: Strong Demand Tailwinds
+Massive opportunity to scale up given attractive tailwinds in the Indian IT solutions and services space
+Key factors driving IT spending 
+in India
+Digitisation of Workplace
+Growing demand for work flexibility in terms of 
+work -life balance.
+Adoption of bring your own device (BYOD) 
+opportunities at workplace.
+Replacement of Legacy System
+Increasing inclination toward cloud computing to 
+boost operational efficiency.
+Organizations ensuring seamless connectivity and 
+real time responsiveness.
+Cyber Risks and Security Concerns 
+Increasing government compliances  and stringent 
+data protection regulations.
+Growing sophistication levels of cyber -attacks  to 
+drive investment by organizations.
+Lack of in -house expertise and resources
+Growing reliance on IT infrastructure to enhance 
+productivity is anticipated to spur demand for 
+specialized service providers.
+Cost effectiveness of outsourced services.
+Indian IT spending to reach US$176bn+ by 2026 / US$bn
+Compelling Sub -Sector Growth Rates (%) 2025/2026
+159 176
+2025 2026ECAGR: 11%
+20.5 
+9.9 
+11.1 Data Centre Systems
+Workplace IT Devices
+Managed and Professional IT Services01 Summary Financials 02
+Rapid Data Centre Expansion
+Rising cloud adoption, AI workloads, and data 
+localization norms are driving strong investments 
+in data centre infrastructure, accelerating IT 
+spending in India.
+=== page 23 ===
+22
+Strong Financial Performance with Margin Expansion
+Strong top line growth combined with a robust margin expansion strategy   
+Strong Consistent Revenue Growth
+27%+ revenue CAGR (FY21 -26) from expanded 
+wallet share, cross -sell and new logos
+Robust pipeline of new and reoccurring clients
+High Share of re -occurring and repeat business 
+including new projects from existing clients 
+Improving EBITDA Margins
+We have achieved a significant improvement in 
+our EBITDA margins and expect to sustain these 
+levels going forward.
+Growing wallet share from existing clients
+New projects from existing clients to boost top 
+line growth with marginal increase in costs
+Revenue from Operations INR cr; FYE March
+EBITDA* and Margins INR cr ;FYE March436 654 804 1,024 1,267 1,424
+FY21 FY22 FY23 FY24 FY25 FY2627% CAGR
+18 30 55 78 103 1464.2%4.7%6.8%7.6%8.1%10.2%
+FY21 FY22 FY23 FY24 FY25 FY26Key Highlights 01 Summary Financials 02
+* Excludes Other Income
+=== page 24 ===
+III. Strategic Focus
+=== page 25 ===
+24
+Clear Pathway to Scalable Growth
+Clear pathway to leverage the Dynacons platform to capitalise on numerous market opportunities
+Growth within existing customers
+•Increase wallet share from existing clients.
+•Provide nationwide coverage.
+New Customer Acquisition
+•Add new logos from existing customer 
+segments of BFSI, PSU and Global 
+enterprises.
+•Target expansion into new verticals.Expansion of Solution Offering
+•Launch new solutions by leveraging premium 
+association with key tech partners.
+•Global technology service delivery from India. Geographic Expansion
+•Synergistic expansion into new regions both 
+in domestic and global markets.
+•Opportunity to further expand in geographies 
+like APAC and Europe.
+•Indian back -office for global expansion. Inorganic opportunities
+•Actively monitoring potential target 
+opportunities to consolidate market position 
+and enhance service capabilities.01
+02
+03
+04
+05
+06
+=== page 26 ===
+25
+Strategic Priorities I: Data Centre and AI Focus
+Dynacons is scaling an integrated platform to build AI -ready infrastructure, run smart operations, and secure enterprises end -to-
+end across BFSI, PSU and global enterprises.
+Data Centre & Cloud Infrastructure
+Modernize  and expand data centres using next -gen architectures (e.g., HCI / software -defined / virtualization) and hybrid cloud deploymen ts.
+Deliver business continuity, DR, backup and secure workload placement with scalable designs for mission -critical environments.
+Provide managed operations for improved efficiency, uptime, and long -term customer stickiness. 01
+AI Solutions + AI -Ready Infrastructure
+Investing in AI infrastructure and AI -driven solutions , enabling customers to adopt automation, predictive analytics and intelligent operations  at scale.
+Building AI-optimized platforms (cloud + infrastructure) to support AI workloads with faster deployment and operational efficiency. 
+Applying AI to operations: resource orchestration, predictive analytics, automated capacity planning to reduce downtime and improve performance.02
+Cybersecurity
+A structured cybersecurity portfolio across Risk & Compliance, Threat Management, and Protection/Integration .
+Managed Security Services + Next -Gen SOC:  24×7 monitoring, threat detection, threat hunting, incident response readiness
+Expanding AI-driven cybersecurity capabilities through strategic partnership -led solutions (GRC, automated red teaming, AI threat intelligence). 03
+=== page 27 ===
+26
+Cross -selling opportunity between solutions and servicesStrategic Priorities II: Organic Growth Through Cross -Sell & Upsell
+Dynacons is well positioned to benefit from its ever -growing customer base
+•Dynacons offers a full suite of integrated products and services
+•There is a clear path to begin cross -selling managed services 
+into the large BFSI, enterprise and PSU procurement customer 
+base, and vice versa
+•Presents an extremely attractive opportunity for the business 
+going forwardData Centre and Cloud Infrastructure / Networking and Security
+Digital Workplace Solution / Managed Services
+Cross -selling opportunity between solutions and services
+Integrated offerings provides significant 
+value addition to clients.
+Remote access and superior service 
+delivery.
+Efficient and cost -effective solutions 
+compared to larger competitors .
+Dynacons has successfully leveraged upselling opportunities 
+in the past
+Customer Opportunity
+Leading PSU 
+BanksMultiple Deployment of Private cloud through deeper 
+engagement 
+Leading PSU 
+BanksHigher coverage for SDWAN solutions to include new and 
+remote branches01
+02
+03
+=== page 28 ===
+27
+Potential market for Dynacons Geographic expansion plans for Dynacons
+Phased expansion plan covering major strategic locations
+Phase 1: H igh priority expansion region
+With a large number of growing businesses and promising startups – APAC 
+particularly Southeast Asia is likely to be a high growth market for Dyancons.
+Dynacons can look to penetrate countries such as: Thailand, Hong Kong, Japan, 
+South Korea, Philippines, Indonesia, Vietnam, Australia  through established and new 
+partnerships.
+Dynacons global enterprise customer base continues to expand their global headcount 
+into new regions. This trend represents a massive market opportunity for Dyancons to 
+cover their global offices as well.
+Phase 2: Longer term expansion region
+Europe and Middle East are other key locations  that Dynacons can explore for global 
+expansion
+This presents a potential opportunity to cover the global business of Dynacons’ enterprise 
+customers  in these geographiesStrategic Priorities III: Geographic Expansion -Next Phase of Growth
+Dynacons’ expansion into geographies like APAC and Europe will drive the next phase of growth
+01 02
+=== page 29 ===
+28
+Strategic Priorities IV: Inorganic Growth Opportunities
+Perfectly positioned to be the leading acquirer of IT services and procurement assets with a strong future vision
+Acquisition Targets
+ Target Capabilities
+ Strategy / Rationale
+•Agentic AI engineering: Autonomous agents for IT & 
+security ops with human oversight.
+•AI-enabled operations (AIOps): AI orchestration, predictive 
+analytics & automated capacity planning.
+•AI advisory & governance: Risk monitoring, compliance 
+mapping & responsible AI frameworks.
+•AI-ready infrastructure: HCI/SDS & cloud -native platforms 
+optimized for AI workloads.
+•Next -Gen SOC expansion: Automated detection, threat 
+hunting & intelligence -led monitoring.
+•Incident response & forensics: Standardized IR, cyber drills 
+& on -demand forensic services.
+•AI-driven cybersecurity: AI threat intelligence, assisted 
+investigations & automated red teaming.
+•Integrated control stack: SIEM/SOAR, IAM/PIM, DLP, NAC, 
+NGFW & cloud security integration.
+•DC design & assessment: Design, consulting & continuity 
+audits as lifecycle programs.
+•Modernization initiatives: Consolidation, migration, 
+virtualization & HCI/SDS upgrades.
+•Managed DC operations: Server, storage, backup, 
+monitoring & security management.
+•AI-ready data centres: AIOps, predictive operations & 
+capacity planning by default.•Customers are moving from pilots to enterprise -scale AI adoption and want partners who can 
+deliver both AI -ready infrastructure + AI -driven operations as outcomes. 
+•Agentic AI improves speed/quality of operations (IT + security) and increases managed 
+services attach + stickiness. 
+•Cybersecurity is increasingly a managed/recurring spend category; scaling SOC -led offerings 
+strengthens annuity revenues. 
+•AI-native security is becoming mainstream; the AI led Cybersecurity direction helps accelerate 
+AI-led differentiation ( GRCortex  AI / Hexashield  AI / Cyber TiX AI).
+•Customers want a single partner to build → run → modernize → secure data centres over 
+multi -year cycles, which increases lifetime value and cross -sell into managed services and 
+security. 
+•Strengthening lifecycle ownership improves quality of revenue (recurring/annuity mix) and 
+margin profile through service attach. AI infrastructure 
+specialists: 
+GPU/AI platform 
+integration, 
+MLOps/observabili
+ty, AIOps tooling
+Cybersecurity 
+services: SOC 
+operator, 
+IR/forensics team, 
+GRC/compliance 
+specialists
+Data centre lifecycle 
+capability: DC design 
++ build + managed 
+operations 
+augmentation
+01
+02
+03
+=== page 30 ===
+29
+End-to-End IT Lifecycle Management Capabilities
+Catalogue 
+ManagementProcurement 
+PortalAsset 
+PlanningWarehousing / 
+Stock Holding
+Asset 
+ManagementService 
+DeskManaged 
+ServicesService 
+PoolRefresh / 
+ReconfigureOnline 
+Dashboard
+Recycle / 
+E-WasteResell of 
+AssetsReverse 
+LogisticsEmployee 
+OffboardingHome / 
+Office DeliveriesAsset 
+TaggingConfiguration Services – 
+Autopilot, ABMIT 
+KittingZero Touch 
+Provisioning
+Procure
+Deploy
+Manage
+Retire / Dispose
+01
+02
+03
+04
+=== page 31 ===
+30
+Highly Sticky and Diversified Customer Base
+Re-occurring business model of Dynacons ensures consistent top -line contribution from key customers
+BFSI
+ PSUs
+ Global and Enterprise
+By Industry
+Top Clients
+High customer 
+stickiness across 
+sectors with 
+repeat & 
+re-occurring 
+business
+Top 10 clients 
+contribute ~48% 
+of revenue each 
+year from FY21 -26 Blue -Chip Clients across Industry Vertical 01
+Diversified Client Contributions / 
+FYE March’2602
+BFSI
+52%
+36%12%Global PSU 
+Top 5 Customers
+33%
+15%52%Top 6 -10 Customers
+Others
+=== page 32 ===
+31
+Deep Partnerships with Global Technology Leaders
+Premium relationships with market -leading vendors to deliver best results for clients
+Key Technology Partnerships
+ Top Partnership Highlights
+Partner Status
+Apple Enterprise Partner
+Aruba Gold Partner
+Cisco Premium Partner
+Dell Titanium Partner
+HP Gold Partner
+HP Enterprise Platinum Partner
+Lenovo Platinum Partner
+Microsoft Gold Partner
+Microsoft Surface Silver Partner
+Oracle Gold Partner
+VM Ware Professional Partner
+Data Centre and Cloud 
+Infrastructure
+Network and 
+Security
+Digital 
+Workplace Solutions
+01 02
+
+=== page 33 ===
+32
+New Customer Acquisition Strategy
+Several significant investments made in the sales team, marketing channels and brand building will position. Dynacons to win new  customers in 
+existing and fast -growing new verticals
+Strategy to win new 
+customersSector focus Strong order momentum
+Focus on additional  new verticals  
+showing significant  potential
+Technology
+Fintech
+Education / Ed -techHealthcare
+Smart CitiesBidding Pipeline
+Note : The Company has historically maintained a win 
+rate of approximately 30% on its order pipeline, 
+supporting strong conversion visibility.
+Sales Team 
+Expansion
+Intensive 
+Prospecting
+Reputation & 
+Brand Building
+Relationship & 
+Referrals
+Omni -Channel 
+Marketing Strategies•Addition of new team members across key 
+verticals
+•New hires focusing on specific offerings
+•Identify upcoming players having 
+significant potential
+•Adoption of land & expand strategy
+•Invest heavily to build a stellar reputation 
+in IT procurement and services
+•Leverage key relationships to win new 
+contracts
+•Build extensive network of OEM and client 
+relationships
+•New inbound contracts through 
+omni -channel marketing
+•Expert marketing  
+01 02 03
+Segment Opportunity (₹ cr)
+DC & Cloud 2,525
+Networking 1,100
+Workplace Solutions 925
+Managed Services 550
+Total 5,100
+=== page 34 ===
+33
+Large BFSI & PSU Digital Transformation Opportunity
+The trend towards digital transformation within the BFSI and public sector undertakings represents a massive tailwind to the Dynacons growth story
+Large Indian 
+IT solutions 
+and services 
+market….
+US$113Bn
+Indian Market~US$11Bn
+PSU Market~US$45Bn
+BFSI Market
+…with BFSI and PSU organisations  facing multiple traditional systems constraints
+Presence of outdated ‘legacy’ IT 
+systems  that are an inhibitor  to both 
+operational efficiency  and customer 
+service delivery
+Lack of expertise and resources 
+in-house to deploy and maintain 
+sophisticated IT systems
+Need for technology partners  
+in their digital journey
+Dynacons is 
+well positioned 
+to exploit this 
+opportunityDirect presence and coverage at more than 1300 locations  in India ensures access to remote branches of PSU companies and 
+banks.
+Strong and growing relationship with legacy clients shows Dynacons’ experience in cross selling its services.
+Successful execution of  projects like e -passport demonstrates its ability to handle complex  digital transformation projects.01 02 03
+=== page 35 ===
+34
+Robust Financial Performance
+Revenue from Operations Gross Profit & Gross Margin
+EBITDA* & EBITDA Margin PAT & PAT Margin436 654 804 1,024 1,267 1,424
+FY21 FY22 FY23 FY24 FY25 FY26
+Revenue27% CAGR
+18 
+30 55 78 103 1464%5%7%8%8%10%
+FY21 FY22 FY23 FY24 FY25 FY26
+EBITDA Margin51% 
+CAGR48 66 97 129 162 22011%10%12%13%13% 15%
+FY21 FY22 FY23 FY24 FY25 FY26
+Gross Profit Margin36% CAGR
+9 16 33 54 72 85 2%3%4%5%6%6%
+FY21 FY22 FY23 FY24 FY25 FY26
+PAT Margin58% 
+CAGR
+* Excludes Other Income
+=== page 36 ===
+35
+Healthy Balance Sheet & Working Capital Discipline
+Net Working Capital Days Net debt & Debt to Equity
+50 
+38 38 
+25 
+14 17
+FY21 FY22 FY23 FY24 FY25 FY26
+Net Working Capital Cycle31 53 49 
+30 
+17 680.6x0.8x
+0.5x
+0.2x
+0.1x0.2x
+FY21 FY22 FY23 FY24 FY25 FY26
+Net Debt Net debt-to-equity
+=== page 37 ===
+IV . Annexure
+=== page 38 ===
+37
+Pan-India Presence Backed by Strong Talent Pool
+Skilled employee pool with deep domain expertise backed by a highly experienced management team
+PAN India 
+Coverage 
+with Direct 
+Presence at 
+Multiple  
+Locations
+Dynacons efficiently caters to 
+remote branches of its BFSI and 
+PSU customers through its vast 
+network of regional offices and 
+warehouses 
+Highly experienced management 
+team ensures long term business 
+continuity with legacy customers 1100+  
+Full Time Employees
+1000+ 
+Technical and 
+Engineering Team
+40+ 
+Years of 
+Management Experience
+                    
+                 
+
+=== page 39 ===
+38
+Dynacons’ Growth Journey & Milestones
+Company has built strong foundation to become a complete system integrator and IT service provider for its clients
+Recent Industry Awards and Recognitions
+HPE Solution 
+Provider of the Year 
+2025 .System Integration 
+Partner of the Year
+2025Best Lenovo DaaS 
+Partner of the Year
+2025India’s Leading ESG 
+Entities 2025Financial Times 
+High -Growth 
+Companies Asia -
+Pacific 
+2025
+Partner of the year 
+Award
+2025
+1995
+Incorporation  and 
+became ‘Genuine 
+Intel’ dealer by 
+selling Intel 
+Processor based 
+servers and 
+desktops
+1998
+ 2000
+ 2002
+ 2006 -08
+ 2011 -12
+ 2020
+ 2021
+ 2025 & Beyond
+Associated with 
+Intel, Inc. as a ‘ Intel 
+Premier Provider ’Dynacons listed on 
+the Indian stock 
+exchangeReceipt of major SI 
+orders from 
+government and 
+PSUsReceipt of orders  
+from  key BFSI clients  
+for managing their IT 
+infrastructure and 
+networking for their 
+offices and branches.Strategic 
+partnership with 
+key OEMs  such as 
+IBM Global 
+Technology 
+Services, Vmware , 
+Apple, Godrej, ArubaMajor contract wins 
+in the category of 
+Hyper -Converged 
+Infrastructure, 
+Private Cloud and 
+SD-WANMultiple 
+Recognitions and 
+Awards from 
+Technology 
+vendors and 
+Industry bodiesAI infrastructure, data 
+centre modernization , 
+and cybersecurity 
+(especially SOC -led 
+managed security) -
+built on Dynacons’ 
+integrated delivery 
+platform and 
+repeat/recurring 
+revenue model1995  – 2000
+Foundation of the firm2001–2019
+Addition of key customer accounts and strategic partnerships 2019 – 2023 and beyond
+Ambition to become a global IT solutions and services provider  
+
+=== page 40 ===
+39
+Experienced Leadership & Board
+Mr. Shirish Anjaria
+Chairman & Managing Director
+Business leader with 50+ years of experience across industries, with 
+strong expertise in business management, corporate affairs, 
+stakeholder relations, and CSR. Under his leadership, Dynacons forged 
+strategic alliances with global IT majors such as IBM, Intel, HP, 
+Microsoft, Lenovo, Sony, and Cisco, and he also founded the 
+Millennium PC initiative, recognized by Intel (USA).
+Mr. Dharmesh S. Anjaria
+Executive Director and CFO
+Brings 28+ years of experience and leads the company’s Managed 
+Services business, providing strategic direction on technology 
+initiatives aligned with organizational goals. He also oversees finance, 
+taxation, and corporate affairs, and plays a critical role in global 
+customer management and alliance partnerships, ensuring scalable 
+delivery with cost and risk control.Mr. Parag J Dalal
+Executive Director
+Technology and business professional with 35+ years of 
+experience in IT, software services, and business strategy. He 
+drives Dynacons’ PAN -India growth across key sectors 
+including BFSI, Government, Education, and Shipping, while 
+leading initiatives in cloud, business continuity, and ICT -led 
+transformation to improve operational efficiency..
+Mr. Vijay Doshi
+Independent Director
+IT professional with 28+ years of experience in enterprise knowledge 
+management consulting, training, and engineering design solutions. He 
+has extensive exposure in AutoCAD/engineering consulting, 2D/3D CAD 
+modelling, and large enterprise implementations. He holds a B.E. 
+(Mechanical), is a Member of the Institute of Engineers (MIE), and has 
+completed an Executive Development Program in Finance Management 
+(Jamnalal  Bajaj Institute, Mumbai).
+Ms. Falguni Shah
+Independent Director
+Chartered Accountant with strong expertise in 
+accounting, auditing, corporate advisory, and tax 
+planning. She has hands -on experience in 
+conducting statutory audits of nationalized bank 
+branches and listed companies, bringing strong 
+capability in regulatory compliance, governance, 
+and financial reporting.
+Ms. Pooja Patwa
+Company Secretary & Compliance Officer
+Member of the Institute of Company 
+Secretaries of India. She is also a law 
+graduate and holds a Bachelor's degree in 
+Commerce. She has experience in 
+Corporate Secretarial functions and 
+meeting compliance requirements of the 
+companies.Mr. Ashok Bhumaiah Rajagiri
+Independent Director
+Seasoned Chartered Accountant with 33+ years of 
+experience across statutory audits, forensic 
+accounting, taxation, ERP implementation, and fraud 
+detection. He has advised nationalized banks, PSUs, 
+insurance companies, and multiple industries, 
+contributing deep strength in corporate governance, 
+risk management, and financial advisory.
+
+=== page 41 ===
+40
+Historical Income Statement
+Particulars (INR in Cr) FY 2022 FY2023 FY2024 FY2025 FY2026
+Revenue from Operations 654 804 1,024 1,267 1,424
+Gross Profit 66 97 129 162 220
+EBITDA* 30 55 78 103 146
+EBITDA Margin % 4.7% 6.8% 7.6% 8.1% 10.2%
+Depreciation and amortisation 1 1 2 2 15
+Earnings Before Interest & Tax 29 53 76 102 131
+Finance Cost 9 11 9 11 23
+Other income 2 2 4 7 6
+PBT 22 45 72 97 114
+Tax 6 11 18 25 29
+Net Profit 16 33 54 72 85
+Earnings Per Share (EPS) In Rs. 15.36 27.78 42.41 57.01 66.64
+* Excludes Other Income
+=== page 42 ===
+41
+Historical Balance Sheet
+Particulars (INR in Cr) FY 2022 FY2023 FY2024 FY2025 FY2026
+Shareholder's Equity
+Share Capital 11 13 13 13 13
+Other Equity 57 92 145 218 302
+Non-Controlling Interest - - 0 0.1 0.2
+Total Equity 68 105 158 231 315
+Non‐Current Liabilities
+Long term Borrowings 12 16 9 3 2
+Lease Liabilities 2 3 2 64 114
+Long Term Provisions 2 3 3 4 5
+Other Long Term Liabilities 0.1 0.1 0.2 0.2 0.2
+Total Non -Current Liabilities 16 21 15 71 120
+Current Liabilities
+Short Term Borrowings 50 49 24 49 80
+Lease Liabilities 1 1 1 23 42
+Trade Payables 161 219 382 396 446
+Other Current Liabilities 4 7 8 7 10
+Total Current Liabilities 215 277 415 475 578
+Total Equity and Liabilities 299 403 587 777 1,013Particulars (INR in Cr) FY 2022 FY2023 FY2024 FY2025 FY2026
+Non‐Current Assets
+Property, Plant and Equipment 4 4 3 8 68
+Right -of-use assets 2 3 2 2 90
+Capital work -in-progress - - 0.3 24 3
+Investments 1 1 1 1 1
+Other Financial Assets 1 2 3 60 35
+Deferred Tax Assets (Net) 0.4 0.4 1 1 6
+Other Non Current assets - - - 38 32
+Total Non Current Assets 8 9 10 133 235
+Current Assets
+Inventories 71 37 73 58 16
+Trade receivables 176 301 402 437 602
+Cash and cash equivalents 9 16 3 35 13
+Other balances with banks 27 30 85 70 99
+Short -term loans and advances 0.1 0 1 4 4
+Other financial assets 8 6 7 27 35
+Other current assets 0.3 3 7 14 9
+Total Current Assets 291 393 578 644 778
+Total Assets 299 403 587 777 1,013
+=== page 43 ===
+This presentation and the accompanying slides (the “Presentation”), which have been prepared by Dynacons Systems and Solution s  (the “Company”), have been prepared solely for 
+information purposes only and does not constitute any offer or invitation, directly or indirectly, in any manner, or induceme nt to sell or issue, or any solicitation of any offer to purchase 
+or subscribe for any securities of the Company in any jurisdiction and no part of it shall form the basis of or be relied upo n in connection with any contract or commitment whatsoever. 
+No offering of securities of the Company will be made except by means of a statutory offering document containing detailed in formation about the Company. This Presentation is not 
+a prospectus, disclosure document, a statement in lieu of a prospectus, an offering circular, an advertisement or an offer do cum ent under the Companies Act, 2013, and the rules 
+made thereunder, as amended, the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regula tions, 2018, as amended, or any other applicable law 
+in India. This Presentation should not be considered as a recommendation that any investor should subscribe for or purchase a ny securities of the Company or its subsidiary 
+(collectively, the “Group”) and should not be used as a basis for any investment decision. 
+The information contained in this Presentation is only current as of its date and has not been independently verified. The Gr oup will not update you in the event the information in the 
+Presentation becomes stale. Moreover, both express or implied representation or warranty is made as to, and no reliance shoul d be placed on, the truth, accuracy, fairness, 
+reasonableness or completeness of the information presented or contained in this Presentation and nothing in this Presentatio n shall be relied upon as a promise or representation in 
+this respect, whether as to the past or the future. None of the Group or any of its affiliates, advisers or representatives a ccept any liability whatsoever for any loss howsoever arising 
+from any information presented or contained in this Presentation. Furthermore, no person is authorized to give any informatio n or make any representation which is not contained in, 
+or is inconsistent with, this Presentation. Any such extraneous or inconsistent information or representation, if given or ma de, should not be relied upon as having been authorized by 
+or on behalf of the Group. This Presentation is being given solely for your information and for your use, and may not be copi ed, reproduced or redistributed to any other person in any 
+manner. The distribution of this Presentation in certain jurisdictions may be restricted by law. Accordingly, any persons in possession of this Presentation should inform themselves 
+about and observe any such restrictions. 
+This Presentation is not a complete description of the Company. Certain statements in the Presentation may contain statements  regarding the Company’s market opportunity and 
+business prospects that are individually and collectively forward -looking statements. All forward -looking statements are based o n judgments derived from the information available to 
+the Company at this time. Such forward -looking statements are subject to risks, uncertainties and assumptions that could cause a ctual results to differ materially from those 
+contemplated by the relevant forward -looking statement. Any opinion, estimate or projection herein constitutes a judgment as of the date of this Presentation, and there can be no 
+assurance that future results or events will be consistent with any such opinion, estimate or projection. The Company assumes  no obligation to update any forward -looking 
+information contained in this Presentation. Any forward -looking statements and projections made by third parties included in thi s Presentation are not adopted by the Company and 
+the Company is not responsible for such third -party statements and projections. Given these uncertainties and other factors, vie wers of this Presentation are cautioned not to place 
+undue reliance on these forward -looking statements. All information contained in this Presentation has been prepared solely by t he Company based on information and data which the 
+Company considers reliable. This Presentation may not be all inclusive and may not contain all of the information that you ma y consider material. Disclaimer
+=== page 44 ===
+Thank 
+You
+Company Contact :
+Pooja Patwa
+Company Secretary and Compliance Office
+Mail ID: investor@dynacons.comInvestor Relations Contact : 
+Tanishka Tanvi
+Go India Advisors
+Mail id: tanishka@GoIndiaAdvisors.com
++91 92977 61958Khushbu Singhania
+Go India Advisors
+Mail id: khushbu@GoIndiaAdvisors.com
++91 8591190410

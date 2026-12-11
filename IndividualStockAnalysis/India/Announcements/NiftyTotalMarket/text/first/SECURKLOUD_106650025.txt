@@ -1,0 +1,159 @@
+ 
+ 
+ 
+   
+Ref: SK/CHN/2026- 27/E 13 
+May 30, 202 6 
+National Stock Exchange of India Limited  
+Capital Market –  Listing, Exchange Plaza,  
+5th Floor, Plot No. C/1 G Block,  
+Bandra – Kurla Complex, Bandra (E),  
+Mumbai 400 051  BSE Limited  
+25th Floor, Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort  
+Mumbai 400001 
+EQ-SECURKLOUD – ISIN – INE650K01021  Scrip code: 512161 – ISIN – INE650K01021  
+ 
+Dear Sir/ Madam,  
+Sub: Intimation of Amendment to the Code of Conduct for Insider Trading and Fair Disclosure of 
+Unpublished Price Sensitive Information.  
+We wish to inform you that the Board of Directors at its meeting held on May 30, 2026  approved 
+amendment to the ‘Code of Conduct for Insider Trading and Fair Disclosure of Unpublished Price Sensitive Informatio n’ of the Company.  
+The aforesaid amended Code in compliance with Regulation 8 of the SEBI (Prohibition of Insider Trading) Regulations, 2015 shall be made available on the Company’s website at 
+https://www.securekloud.com/policies .   
+We request you to take the amended policy on record . 
+ 
+Thanking you,  
+Yours truly,  
+For SecureKloud Technologies Limited                                        
+                                                                                                              
+ 
+Jayashree Vasudevan  
+Company Secretary and Compliance Officer  
+ 
+ 
+
+ 
+ 
+   
+ 
+       
+ 
+CODE OF CONDUCT FOR PROHIBITION OF INSIDER TRADING , CODE OF  FAIR DISCLOSURE AND  CONDUCT  AND 
+POLICY AND PROCEDURE FOR INQUIRY IN CASE OF LEAK OF  UNPUBLISHED PRICE SENSITIVE INFORMATION 
+OR SUSPECTED  LEAK OF UNPUBLISHED PRICE SENSITIVE INFORMATION  
+1  CODE  FOR PROHIBITION  OF INSIDER  TRADING  
+ 
+CONTENTS  
+PAGE  
+1. INTRODUCTION  2 
+2. OBJECTIVE  2 
+3. DEFINITIONS  2 
+4. COMPLIANCE  OFFICER  6 
+5. PREVENTION OF MISUSE OF  UNPUBLISHED  PRICE  SENSITIVE  INFORMATION  7 
+6. TRADING  WINDOW  9 
+7. PRE-CLEARANCE  OF TRADE  IN SECURITIES  9 
+8. DISCLOSURE  REQUIREMENTS  10 
+9. GENERAL  PROVISION  11 
+10. PENALTIES  11 
+11. CODE OF PRACTICE AND PROCEDURES FOR FAIR DISCLOSURE OF  
+UNPUBLISHED PRICE SENSITIVE INFORMATION  12 
+12. POLICY AND PROCEDURE FOR INQUIRY IN CASE OF LEAK OF  
+UNPUBLISHED PRICE SENSITIVE INFORMATION OR SUSPECTED  
+LEAK OF UNPUBLISHED PRICE SENSITIVE INFORMATION  14 
+13. FORM  A 15 
+14. FORM  B 16 
+15. FORM  C 17 
+16. FORM  D 18 
+17. PRE-CLEARANCE OF TRADES FORMATS  19-21 
+2  1. INTRODUCTION  
+Insider Trading is dealing (buying and/ or selling) in the securities by the Shareholder, 
+Company, by any connected or deemed to be connected persons while in possession of any material un -published price sensitive information, in breach of a fiduciary dut y or other 
+relationship of a trust and confidence, to gain personal benefit out of such dealing.  
+The Securities and Exchange Board of India (Prohibition of  Insider Trading) Regulations, 2015 
+(hereinafter referred to as “the Regulations”) replaced the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 1992 w.e.f. 15
+th May, 2015. The SEBI 
+Regulations requires every listed company shall formulate a code of conduct to regulate, monitor and report trading by its employees and other connected persons  towards  achieving  
+compliance  with  these  regulations  and enforce  a code  of internal  conduct and procedures 
+based on the Model code provided therein.  
+ 
+In Compliance with the said requirements, the Company has introduced a code for prohibition of Insider Trading (hereinafter referred to as the “Code”).  
+ 
+2. OBJECTIVE  
+ 
+SecureKloud Technologies Limited  (hereinafter referred to as “the Company”) endeavors to 
+preserve the confidentiality and prevent the misuse of un -published price sensitive 
+information. The Company is committed to transparency and fairness in dealing with all stakeholders and in ensuring adherence to all the applicable laws and regulations. Every 
+Director, Officer, Designated Employee and connected person of the Company has a  duty to 
+safeguard  the confidentiality  of all  such  information  which he/ she obtained in  the course of 
+performance o f official duties. Directors, Officers, Designated Employees and Connected 
+persons of the Company should not use their position to gain personal benefit.  
+ The Board of Directors  of  the Company has adopted this code of conduct to regulate, monitor 
+and report trading by the Designated Persons along with their Immediate Relative as defined in this Code (“Code”) to comply with the SEBI (Prohibition of Insider Trading) Regulations, 2015.  
+ This Code shall be applicable to Designated Persons and Immediate Relatives of Designated Persons as defined in this Code.  
+ 
+3. DEFINITIONS  
+ 
+a) “Act”  means  the Securities  and Exchange  Board  of India  Act, 1992  (15 of 1992).  
+ 
+b) “Board” means  the Securities  and Exchange  Board  of India.  
+ 
+3  c) “Code” means the Code of Conduct for prevention of Insider Trading, as notified 
+hereunder, including any amendments/ modifications made from time to time.  
+d) “Company”  means  SecureKloud  Technologies  Limited.  
+ 
+e) “Compliance Officer” means the Company Secretary of the Company or any  other senior 
+level employee who shall be directed by the Board of Directors  of the Company to act as 
+such and designated as the compliance officer of the Company.  
+f) “Connected Person” means :  
+a) any person who is or has been, during the six months prior to the concerned act,  
+associated  with  a  company,  in  any  capacity,  directly  or  indirectly,  including by  reason  of  frequent  communication  with  its  officers  or  by  being  in  any c ontractual, 
+fiduciary or employment relationship or by being a director, officer or an  employee  of  the  company  or  holds  any  position  including  a  professional  or business  relationship,  whether  temporary  or  permanent,  with  the  company,  t hat allows 
+such a person, directly or indirectly, access to unpublished price sensitive information or is reasonably expected to allow such access.  
+b) Without prejudice to the generality of the foregoing, the persons falling within the  following  categories  shall be  deemed  to  be  connected  person sunless  the contrary is established  
+1. A relative of connected persons as specified in (a) above;  
+2. A holding company, associate company or subsidiary company;  
+3. An intermediary as specified in Section 12 of the Act or an employee or director thereof;  
+4. An investment company, trustee company, asset management company or an employee or director thereof;  
+5. An official of a stock exchange or of clearing house or corporation;  
+6. A member of the board of trustees of a mutual fund, a member of the board of directors of the asset management company of a mutual fund or in each case, an employee thereof;  
+7. A member of the board of directors or an employee, of a public financial institution as defined in section 2 (72) of the Companies Act, 2013;  
+8. An official or an employee of a self -regulatory organization recognized, or 
+authorized by the SEBI;  
+9. A banker of the Company; and  
+10. A concern, firm, trust, Hindu undivided family, company or association of persons wherein a Director of the Company or his Relative or banker of the Company, has more than ten percent of holding or interest.  
+11. a firm or its partner or its employee in which a connected person as specified in (a) above is also a partner;  
+12. a person sharing household or residence with a connected person as specified in (a) above.  
+4   
+g) “Contra trade” means a Trade or transaction which involves buying or selling Securities 
+of the Company and within six months trading or transacting in an opposite transaction 
+involving sell or buy following the prior transaction.  
+ 
+Operative Restrictions:  No Designated Person shall execute a Contra Trade within six (6) 
+months of a prior transaction in the securities of the Company. In the event a Contra Trade is executed, whether inadvertently or otherwise, the profits arising from such Contra Trade shall be liable to be disgorged and remitted to the Investor Protection and Education Fund (“IPEF”) administered by SEBI. The following additional restrictions shall apply:  
+(i) A Designated Person intending to execute a transaction that would constitute a Contra Trade shall seek prior written approval from the Compliance Officer, who may grant exemption only in exceptional circumstances supported by documented reasons.
+ 
+(ii) Contra Trade restrictions shall also apply to transactions in units of mutual funds that are based on the securities of the Company, where such investment would effectively replicate a Contra Trade position.
+ 
+(iii) The Compliance Officer shall maintain a record of all Contra Trade approvals and 
+disgorgements and shall report the same to the Audit Committee not less than once in 
+a year.  
+ 
+h) “Designated  Persons”  mean:  
+ 
+i) Promoters of the Company and Promoter Group (as defined under SEBI (Issue of 
+Capital and Disclosure Requirements) Regulations, 2018, including any intermediaries or fiduciaries acting on behalf of the Promoter).  
+ii) Directors and Key Managerial Personnel of the Company and its material subsidiaries.  
+iii) Employees of the Company and its material subsidiaries, if any, on the basis of their 
+functional role or that have access to UPSI, designated from time to time.  
+iv) Chief Executive Officer (“CEO”) and employees up to two levels below CEO of the 
+Company and material subsidiaries.  
+v) Any other person designated on the basis of their functional role and such function would provide access to UPSI.  
+ 
+i) “Employee(s)”  mean  employee(s)  of the Company,  whether  working  in India  or abroad.  
+ 
+j) “Generally available information” means information that is accessible  to the public on 
+a non -discriminatory basis and shall not include unverified event or information reported 
+in print or electronic media.  
+k) “Immediate relative” means a spouse of a person, and  includes parent, sibling, and child 
+of such person or of the spouse, any of whom is either dependent financially on such person, or consults such person in taking decisions relating to trading in securities.  

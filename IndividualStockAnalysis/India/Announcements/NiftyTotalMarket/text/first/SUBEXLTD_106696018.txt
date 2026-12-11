@@ -1,0 +1,336 @@
+ 
+ 
+ 
+                      
+` July 13, 2026 
+ 
+The Secretary 
+BSE Limited 
+Phiroze Jeejeebhoy Towers 
+Dalal Street, Mumbai- 400 001 
+Fax: 022-2272 2037/2039/2041/3121  
+BSE Scrip Code: 532348  The Secretary 
+National Stock Exchange of India Limited  
+Exchange Plaza, 5th Floor, Plot no. C/l 
+G Block, Bandra-Kurla Complex 
+Bandra (E), Mumbai - 400 051 
+Fax: 022-2659 8237/38; 2659 8347/48 
+NSE Symbol: SUBEXLTD  
+ 
+Dear Sir/Madam, 
+ 
+Sub: Business Responsibility and Sustainability Report for the Financial Year 2025-26 
+ 
+Pursuant to Regulation 34(2)(f) of SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015, we are enclosing herewith a copy of Business Responsibility and 
+Sustainability Report for the Financial Year 2025-26. 
+ 
+The said report forms part of the Annual Report for Financial Year 2025-26 and is also available 
+on the Company’s website at: https://www.subex.com/investors/shareholder-services/ .  
+ 
+Kindly take the same on record. 
+ 
+Thanking you, 
+ 
+Your sfaithfully  , 
+For Subex Limited 
+ 
+ 
+ 
+Ramu Akkili 
+Company Secretary & Compliance Office      r 
+ 
+Encl: as above 
+1BUSINESS RESPONSIBILITY AND 
+SUSTAINABILITY REPORT
+Section A: General Disclosures
+I. Details of the listed entity
+1. Corporate Identity Number (CIN) of the Listed Entity L85110KA1994PLC016663
+2. Name of the Listed Entity Subex Limited
+3. Year of incorporation 1994
+4. Registered office address Pritech Park-SEZ, Block-9, 4th floor, B Wing, Survey No. 51-64/4, Outer 
+Ring Road, Bellandur Village, Varthur Hobli, Bengaluru- 560 103
+5. Corporate address Pritech Park-SEZ, Block-9, 4th floor, B Wing, Survey No. 51-64/4, Outer 
+Ring Road, Bellandur Village, Varthur Hobli, Bengaluru- 560 103
+6. E-mail investorrelations@subex.com
+7. Telephone 080 37451377
+8. Website https://www.subex.com/
+9. Financial year for which reporting is being done Financial Year 2025-2026
+10. Name of the Stock Exchange(s) where shares are listed BSE Limited and The National Stock Exchange of India Limited
+11. Paid-up Capital ` 281 Crores
+12. Name and contact details (telephone, email address) of the 
+person who may be contacted in case of any queries on the 
+BRSR reportRamu Akkili
+Company Secretary and Compliance Officer 
+Contact: 080 37451377
+Email: investorrelations@subex.com
+13. Reporting boundary - Are the disclosures under this report 
+made on a standalone basis (i.e. only for the entity) or on a 
+consolidated basis (i.e. for the entity and all the entities which 
+form a part of its consolidated financial statements, taken 
+together)The information against the disclosures provided in this report by 
+Subex Limited are presented on a standalone basis for our operations 
+in India, unless specifically indicated otherwise. These disclosures 
+pertain solely to our performance within the Indian market.
+14. Name of assurance provider Not applicable
+15. Type of assurance obtained Not applicable
+II. Products/services
+16. Details of business activities (accounting for 90% of the turnover):
+S.No. Description of Main Activity Description of Business Activity % of Turnover of the entity
+1 Services, and related activities 62099 99%
+2 IT Software 62099 1%
+17. Products/Services sold by the entity (accounting for 90% of the entity’s Turnover):
+S.No. Product/Service NIC Code % of total Turnover contributed
+1 Support & others 62099 41%
+2 License Implementation and customization 62099 30%
+3 Managed Services 62099 29%
+Annual Report 2025-262
+III. Operations
+18. Number of locations where plants and/or operations/offices of the entity are situated:
+Location Number of plants Number of offices Total
+National 0 1 1
+International 0 6 6
+19. Markets served by the entity:
+a. Number of locations
+Locations Number
+National (No. of States) 1
+International (No. of Countries) 6
+b. What is the contribution of exports as a percentage of the total turnover of the entity?
+99%
+c. A brief on types of customers
+Subex Limited is a trusted partner to several of the world’s leading telecommunications companies, delivering solutions across 
+AI-driven Fraud Management, Business Assurance, and Partner Lifecycle Management. 
+With a strong focus on innovation, Subex leverages advanced technologies to help its customers safeguard revenues, mitigate risks, 
+and strengthen operational excellence.
+IV. Employees
+20. Details as at the end of Financial Year:
+a. Employees and workers (including differently abled):
+S.No. Particulars Total (A) Male Female
+No.(B) %(B/A) No. (C) %(C/A)
+EMPLOYEES
+1 Permanent (D) 626 424 67.7% 202 32.3%
+2 Other than Permanent (E) 6 3 50.0% 3 50.0%
+3 Total employees (D + E) 632 427 67.6% 205 32.4%
+WORKERS
+4 Permanent (F) 0 0 0 0 0
+5 Other than Permanent (G) 0 0 0 0 0
+6 Total workers (F + G) 0 0 0 0 0
+b. Differently abled Employees and workers:
+S.No. Particulars Total (A) Male Female
+No.(B) %(B/A) No. (C) %(C/A)
+DIFFERENTLY ABLED EMPLOYEES
+1 Permanent (D) 0 0 0 0 0
+2 Other than Permanent (E) 0 0 0 0 0
+3 Total differently abled employees (D + E) 0 0 0 0 0
+DIFFERENTLY ABLED WORKERS
+4 Permanent (F) 0 0 0 0 0
+5 Other than Permanent (G) 0 0 0 0 0
+6 Total differently abled workers (F + G) 0 0 0 0 0
+321. Participation/Inclusion/Representation of women
+Total (A) No. and percentage of Females
+No.(B) %(B/A)
+Board of Directors 6 1 16.7%
+Key Management Personnel 2 0 -
+ Note: 1.  Managing Director & CEO included in the Board of Directors. 
+                        2. Key Managerial Personnel includes Chief Financial Officer and Company Secretary.
+22. Turnover rate for permanent employees and workers (Disclose trends for the past 3 years)
+FY- 2026
+(Turnover rate in current FY)FY- 2025
+(Turnover rate in previous FY)FY- 2024
+(Turnover rate in the year prior to 
+the previous FY)
+Male Female Total Male Female Total Male Female Total
+Permanent Employees 24% 19% 22% 24% 25% 24% 34% 31% 33%
+Permanent Workers 0 0 0 0 0 0 0 0 0
+V. Holding, Subsidiary and Associate Companies (including joint ventures)
+23. (a)  Names of holding / subsidiary / associate companies / joint ventures
+S.No. Name of the holding / subsidiary / associate 
+companies / joint ventures (A)Indicate whether 
+holding/ Subsidiary/ 
+Associate/ Joint 
+Venture% of shares 
+held by 
+listed 
+entityDoes the entity indicated 
+at column A, participate in 
+the Business Responsibility 
+initiatives of the listed entity? 
+(Yes/No)
+1 Subex Assurance LLP Subsidiary 100% No
+2 Subex Digital LLP Subsidiary 100% No
+3 Subex Technologies Limited Subsidiary 100% No
+4 Subex Americas Inc. Subsidiary 100% No
+5 Subex (UK) Limited Subsidiary 100% No
+6 Subex Middle East (FZE) Subsidiary 100% No
+7 Subex Bangladesh Private Limited Subsidiary 100% No
+8 Subex (Asia Pacific) Pte Limited Subsidiary 100% No
+9 Subex Inc. Subsidiary 100% No
+10 Subex Account Aggregator Services Private Limited* Subsidiary 100% No
+ * Voluntarily liquidated during the financial year 2025-26.
+VI. CSR Details
+24. (i)  Whether CSR is applicable as per section 135 of Companies Act, 2013: (Yes/No)
+No.
+(ii) Turnover (in `)
+` 256.07 Crores
+(iii) Net worth (in `)
+` 171.59 Crores
+Annual Report 2025-264
+VII. Transparency and Disclosures Compliances
+25. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on Responsible Business 
+Conduct:
+Stakeholder 
+group from 
+whom 
+complaint is 
+receivedGrievance Redressal Mechanism in Place 
+(Yes/No) (If Yes, then provide web-link 
+for grievance redress policy)FY- 2026 Current Financial Year FY- 2025 Previous Financial Year
+Number of 
+complaints 
+filed during 
+the yearNumber of 
+complaints 
+pending 
+resolution 
+at close of 
+the yearRemarks Number of 
+complaints 
+filed during 
+the yearNumber of 
+complaints 
+pending 
+resolution 
+at close of 
+the yearRemarks
+Communities Yes. https://www.subex.com/pdf/investors/
+Corporate-Governance/Subex-Global-
+Whistle-blowing-Policy.pdf0 0 - 0 0 -
+Investors 
+(other than 
+shareholders)Not applicable
+Shareholders Yes. investorrelations@subex.com  & 
+https://scores.sebi.gov.in/scores-home0 0 - 1 0 -
+Employees and 
+workersYes. https://www.subex.com/pdf/investors/
+Corporate-Governance/Subex-Global-
+Whistle-blowing-Policy.pdf .1 0 - 0 0 -
+Customers Yes, Given the enterprise B2B nature of our business, we have support teams which are put in place to proactively address 
+any customer issues. These complaints are addressed as per the process laid down.
+Value Chain 
+PartnersYes. https://www.subex.com/pdf/investors/Corporate-Governance/Subex-Global-Whistle-blowing-Policy.pdf . Also we 
+have support teams which are put in place to proactively address any customer issues. These complaints are addressed 
+as per the process laid down.
+Other (please 
+specify)Not applicable
+26. Overview of the entity’s material responsible business conduct issues
+ Please indicate material responsible business conduct and sustainability issues pertaining to environmental and social 
+matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or 
+mitigate the risk along-with its financial implications, as per the following format.
+S.No. Material issue 
+identifiedIndicate 
+whether 
+risk or 
+opportunity 
+(R/O)Rationale for identifying the 
+risk / opportunityIn case of risk, approach to 
+adapt or mitigateFinancial implications 
+of the risk or 
+opportunity (Indicate 
+positive or negative 
+implications)
+1 Data Privacy And 
+SecurityRisk Safeguarding enterprise 
+information assets and 
+protecting customer data are 
+critical to maintaining business 
+continuity, customer trust, and 
+contractual commitments. The 
+evolving global data privacy 
+and cybersecurity regulatory 
+landscape increases the 
+risk of regulatory penalties, 
+legal liabilities, operational 
+disruption, and reputational 
+damage arising from non-
+compliance or cyber incidents.Strengthened the organization’s 
+cybersecurity posture through 
+enhanced vulnerability 
+management, timely patch 
+management, continuous 
+security monitoring, employee 
+security awareness and 
+phishing simulation programs, 
+expanded passwordless 
+authentication across Subex 
+applications, implementation 
+of stronger encryption controls, 
+and continuous improvement 
+of security technologies and 
+governance processes.Positive
+52 Changing 
+expectations of 
+workplaceOpportunity 
+/ RiskOpportunity
+• Emphasizing employee 
+well-being and mental 
+health initiatives creates 
+a supportive work 
+environment, fostering 
+higher levels of engagement 
+and loyalty.
+• Utilizing advanced 
+collaborative tools 
+and platforms can 
+enhance teamwork and 
+communication, leading to 
+greater innovation and more 
+efficient project execution.
+Risk
+• Managing a remote or 
+hybrid workforce requires 
+new strategies and tools to 
+ensure accountability and 
+productivity. Ineffective 
+management can lead to 
+decreased performance and 
+employee dissatisfaction.Periodic employee connects 
+enables collaboration and 
+reduces disengagement.
+Providing access to wellbeing 
+tools such EAP enhances 
+employee experience & 
+wellbeing.Positive
+3 Health & Safety Opportunity 
+/ RiskThe Company’s emphasis on 
+providing safe environment 
+may impact cost, time and 
+availability.Periodic awareness to 
+employees on health and safety. 
+Organizing safety camps for 
+employee wellbeing.Negative
+4 Ethical And 
+Transparent 
+Business 
+ConductRisk Ethical behaviour is critical for 
+the success of all companies 
+and any such unethical 
+behaviour will be risks, which 
+can result in reputation loss 
+and damage to stakeholder 
+trust and business disruption.Periodical internal reviews, audit 
+and presentations on changes 
+introduced by regulators.Negative
+Section B: Management and Process Disclosures
+This section is aimed at helping businesses demonstrate the structures, policies and processes put in place towards adopting 
+the NGRBC Principles and Core Elements.
+The National Guidelines on Responsible Business Conduct (NGRBC) released by the Ministry of Corporate Affairs has updated 
+and adopted nine areas of Business Responsibility. These are briefly as under:
+P1 Businesses should conduct and govern themselves with integrity and in a manner that is ethical, transparent and accountable
+P2 Businesses should provide goods and services in a manner that is sustainable and safe
+P3 Businesses should respect and promote the well-being of all employees, including those in their value chains
+P4 Businesses should respect the interests of and be responsive to all its stakeholders
+P5 Businesses should respect and promote human rights
+P6 Businesses should respect and make efforts to protect and restore the environment
+P7 Businesses, when engaging in influencing public and regulatory policy, should do so in a manner that is responsible and transparent
+P8 Businesses should promote inclusive growth and equitable development
+P9 Businesses should engage with and provide value to their consumers in a responsible manner

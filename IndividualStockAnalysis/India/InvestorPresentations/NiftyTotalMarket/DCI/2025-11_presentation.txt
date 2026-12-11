@@ -1,0 +1,488 @@
+
+=== page 1 ===
+1Infotech And Communications Limited
+Result Update Presentation Q2 & H1FY26
+Your partner in building secure, customized intelligent networks
+
+=== page 2 ===
+2This presentation has been prepared by DC Infotech and Communication Limited (the “Company”) solely for information purposes and does not
+constitute any offer, recommendation or invitation to purchase or subscribe for any securities, and shall not form the basis or be relied on in
+connection with any contract or binding commitment what so ever. No offering of securities of the Company will be made except by means of a
+statutoryofferingdocumentcontainingdetailedinformationabouttheCompany.
+ThisPresentationhasbeenpreparedbytheCompanybasedoninformationanddatawhichtheCompanyconsidersreliable,buttheCompanymakes
+no representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth, accuracy, completeness, fairness and
+reasonableness of the contents of this Presentation. This Presentation may not be all inclusive and may not contain all of the information that you
+mayconsidermaterial.Anyliabilityinrespectofthecontentsof,oranyomissionfrom,thisPresentationisexpresslyexcluded.
+Certain matters discussed in thisPresentation may containstatementsregardingthe Company’s market opportunity and businessprospectsthatare
+individually and collectivelyforward-looking statements. Suchforward-looking statementsare not guaranteesoffuture performanceand are subject
+toknownandunknownrisks,uncertaintiesandassumptionsthataredifficulttopredict.Theserisksanduncertaintiesinclude,butarenotlimitedto,
+the performance of the Indian economy and of the economiesof various international markets, theperformance of the industry in India and world-
+wide, competition, the company’s ability to successfully implement its strategy, the Company’s future levels of growth and expansion, technological
+implementation, changes and advancements, changes in revenue, income or cash flows, the Company’s market preferences and its exposure to
+marketrisks,aswellasotherrisks.TheCompany’sactualresults,levelsofactivity,performanceorachievementscoulddiffermateriallyandadversely
+fromresultsexpressedinorimplied by this Presentation.The Company assumes no obligation to updateany forward-looking information contained
+in this Presentation. Any forward-looking statements and projections made by third parties included in this Presentation are not adopted by the
+CompanyandtheCompanyisnotresponsibleforsuchthirdpartystatementsandprojections.Disclaimer
+
+=== page 3 ===
+3
+highlightsQuarterly
+Financial
+
+=== page 4 ===
+4Management Comment
+WearepleasedtoreportastrongperformanceforQ2andH1FY26, markedbyhealthygrowthinbothrevenue
+and profitability. Our total revenue grew by ~18% in Q2 and ~21% in H1 FY26, driven primarily by robust
+demand across our Networking and Unified Communication portfolios. This momentum reflects our deepened
+customer engagements and the strength of our key brand partnerships, including Samsung, Netgear, D-Link,
+ArborandKramer,whichcontinuetocontributesignificantlytoourtopline.
+We also witnessed a marginal improvement in margins during the quarter, supported by a strategic shift in
+product mix and ongoing operational efficiencies. Despite an increase in operating expenses, mainly due to
+highersalespromotionspends,forexlossesandotheroperationalcosts,wedelivereda36%YoYincreaseinPAT
+along with a 43 bps expansion in PAT margin. This underscores our focus on disciplined execution and cost
+optimization.
+Our top-performing brands and products, in terms of revenue contribution, include Samsung, Netgear, Arbor
+and D-Link which together account for a significant share of total revenue. Specifically, Samsung leads with a
+36% revenue share, followed by Netgear 23%, Arbor 12%, D-Link 19%, and Kramer 3%. These brands continue
+tobepivotalindrivingourrevenueandgrowth.
+Looking ahead, we remain confident of sustaining this growth trajectory through the remainder of FY26. With
+continuedtractioninourcorecategories,astabledemandenvironment,andourcommitmenttostrengthening
+our offerings in high-growth segments, we expect to maintain or further improve our margin profile in the
+coming quarters. Our financial foundation remains strong, supported by prudent provisioning and effective
+working capital management. Overall, we believe we are well positioned to deliver consistent and profitable
+growth.
+TheentireteamofDCInfotechhasbeeninstrumental inbringingus thus farandIexpress mysinceregratitude
+toallthestakeholdersfortheirsupportandtrust.”
+
+=== page 5 ===
+5Q1 FY26 Y-o-Y% Q2 FY25 Q2 FY26 Rs. Cr
+148.09 130.32 153.42 Income from Operations
+0.00 0.00 0.00 Other Operating Income
+148.09 17.73% 130.32 153.42 Total Income from Operations
+136.31 119.89 137.34 Raw material
+2.56 2.25 2.98 Employee Cost
+2.72 1.78 4.64 Operating Cost
+141.60 123.92 144.95 Total Expenditure
+6.49 32.32% 6.41 8.48 EBITDA
+4.38% 60 bps 4.92% 5.52% EBITDA  Margin %
+0.52 0.19 0.07 Other Income
+0.11 0.13 0.15 Depreciation
+1.72 1.50 1.42 Interest 
+0.00 0.00 0.00 Exceptional Item
+5.18 40.07% 4.98 6.97 Profit Before Tax
+1.13 1.29 1.96 Tax
+4.05 35.82% 3.69 5.01 PAT
+0.00 0.00 0.00 Other Comprehensive Income
+4.05 35.82% 3.69 5.01 Net Profit
+2.73% 43 bps 2.83% 3.26% Net Profit Margin (%)
+2.79 11.35% 2.82 3.14 Basic EPS inRs.Revenue growth is mainly 
+on account of increased sale 
+in Networking and Unified 
+Communication
+EBITDA grew 32% YoY on 
+stronger revenue. We are 
+focused on margin recovery 
+through product-mix 
+optimization and tighter 
+vendor pricing termsQ2FY26Financial Highlights
+
+=== page 6 ===
+6Y-o-Y H1 FY25 H1 FY26 Rs. Cr
+248.83 301.52 Income from Operations
+0.00 0.00 Other Operating Income
+21.17% 248.83 301.52 Total Income from Operations
+228.54 273.65 Raw material
+4.40 5.54 Employee Cost
+4.25 7.36 Operating Cost
+237.19 286.55 Total Expenditure
+28.58% 11.64 14.97 EBITDA
+28 bps 4.68% 4.96% EBITDA  Margin %
+0.71 0.58 Other Income
+0.24 0.26 Depreciation
+3.05 3.14 Interest 
+0.00 0.00 Exceptional Item
+34.11% 9.06 12.15 Profit Before Tax
+2.32 3.10 Tax
+34.29% 6.74 9.05 PAT
+0.00 0.00 Other Comprehensive Income
+34.29% 6.74 9.05 Net Profit
+29 bps 2.71% 3.00% Net Profit Margin (%)
+14.70% 5.17 5.93 Basic EPS inRs.H1FY26Financial Highlights
+
+=== page 7 ===
+7
+168.90232.51359.63459.63555.75
+FY21 FY22 FY23 FY24 FY25Revenue (Rs. Cr.)
+PAT (Rs. Cr.) / Margin (%)
+2.204.017.0811.6114.501.30%1.72% 1.97%2.53% 2.61%
+0%1%1%2%2%3%3%
+0246810121416
+FY21 FY22 FY23 FY24 FY25
+5.297.3312.7220.0426.073.13%3.15%3.54%4.36%4.69%
+0%2%4%6%
+051015202530
+FY21 FY22 FY23 FY24 FY25EBITDA (Rs. Cr.) / Margin (%)
+Products
+81%Security S/W 
+& Services
+19%FY25 Revenue SplitAnnualFinancial Highlights
+
+=== page 8 ===
+8ROE= Net Profit/ Net Worth, ROA= Net Profit/ Total Assets, RoCE= EBIT/(Shareholders fund + long term borrowing + short term borrowing-Non-current investment)
+Debt/Equity = Total Debt/Shareholders FundRoA (%) Debt/Equity (x)
+RoCE (%) RoE (%)
+17.83%23.96% 22.95%
+20.08%
+FY22 FY23 FY24 FY253.94%
+2.31%5.59% 5.88%
+FY22 FY23 FY24 FY25
+17.40%22.07% 23.25%21.90%
+FY22 FY23 FY24 FY250.93
+0.790.88
+0.74 0.70
+FY21 FY22 FY23 FY24 FY25KeyReturn Ratios
+
+=== page 9 ===
+9OverviewCompany
+=== page 10 ===
+10
+A leading network and security solutions provider
+Headquartered in Mumbai
+Enabling the secured digitization journey of Indian enterprises
+Business Model
+DC Infotech promotes innovation of new services –networking , data   
+security, cyber security, network surveillance, unified communication, 
+digital signage, wireless, firewall among other solutions & services
+Widespread Geographical Reach
+Pan-India reach with a strong presence in Western India with strategically 
+located warehouses
+Strong technology tie-up with more than 12+ Business Partners
+75 + Mid & Large enterprise customers across country
+Strong Sales Team 
+Operates with channel network of more than 1,600 channel partners
+Sales representatives in Delhi, Kolkata, Bangalore, Chandigarh, Indore, 
+Pune, Rajkot, Guwahati, Lucknow, Bhubaneshwar & Jaipur
+At aGlance
+Architect of complete & customized Secured Intelligent Networks
+
+=== page 11 ===
+11
+Network Solutions
+Network Performance 
+ManagementApplicationPerformance 
+Management
+AV/IT Connectivity & 
+ManagementDDoS & Cyber Security Information Security
+Digital SignageUnified Communication
+& Collaboration..With customized solutions offered
+
+=== page 12 ===
+12Holds a degree of 
+Chartered Accountant 
+from Institute of 
+Chartered Accountant 
+of India
+Vast experience in 
+MIS Reporting, 
+Planning of Funds for 
+disbursement of 
+expenses, Preparation 
+of CMA data for CC 
+Renewals, Budgeting 
+of Incomes and 
+Expenses, strategic 
+planning, Debtors 
+Ageing AnalysisWholeTime 
+DirectorNon –Executive 
+DirectorIndependent 
+DirectorIndependent 
+DirectorManaging Director
+Independent 
+Director
+Mr. Chetankumar Timbadia Mr. Devendra Sayani Mr. Jayeshkumar Sayani Mr. Chandrashekar Gaonkar Mrs. Lipee Vasani Mrs. Sneha Satyuga
+Graduated with a 
+degree of Bachelor 
+of Engineering 
+(Computer 
+Engineering) from 
+the Ramrao Adik 
+Institute of 
+Technology, New 
+Bombay
+Over two decades 
+of experience in 
+Information 
+technology (IT) 
+sectorGraduated with a 
+degree of Bachelor 
+of Engineering 
+(Electronic 
+Engineering) from 
+the Ramrao Adik 
+Institute of 
+Technology, New 
+Bombay
+Heads marketing 
+and commercial 
+relationship 
+management 
+departments of the 
+CompanyGraduated with a 
+Degree of Bachelor 
+of Commerce from 
+University of 
+Mumbai
+Experience in 
+execution and 
+management of 
+wide variety of 
+projects and to 
+guide Management 
+in formulation of 
+Business StrategiesCompleted FCA in 
+1987 and has over 
+three decades of 
+experience especially 
+in Finance
+Former CFO at D-Link 
+India Ltd and Head of 
+Finance at CMS Traffic 
+Ltd
+Experience in Finance, 
+Audit, Administration, 
+HR and ERP 
+implementation, 
+among othersCompleted her 
+graduation in 
+Bachelor in Financial 
+Markets from 
+University of Mumbai 
+and MBA in Marketing 
+from Balaji Institute of 
+Management and 
+Resource 
+Development
+Vast experience and 
+expertise in strategic 
+planning, 
+procurement and 
+ManagementExperienced Board of Directors
+
+=== page 13 ===
+13KeyStrengths 
+Experienced Management
+Over 2 decades of experience in business
+Supported by team of professionals having 
+knowledge of our various business functionsValue-Added Services
+Business model goes beyond just distribution
+Provides expert pre-sales support, technical 
+assistance, and logistics, adding significant value for 
+vendors and customers
+Comprehensive IT Solutions
+One-stop-shop for a wide range of products 
+and services across three main verticals: 
+Networking, Enterprise Security, and Unified 
+Communication & Collaboration (UCC)Extensive Market Reach
+A robust pan-India distribution network with 
+over 1,600 channel partners
+Strong presence in major cities and a Dubai 
+office for international business
+Strong Vendor Partnerships
+Long-standing, strategic partnerships with 
+global leaders like D-Link, Netgear, Samsung, 
+SonicWall, and Kramer, allowing them to 
+offer top-tier, reliable solutionsProven Financial Performance
+Company shows a history of steady revenue and 
+profit growth, indicating financial stability and strong 
+foundation for future expansion
+
+=== page 14 ===
+14
+OpportunityIndustry
+
+=== page 15 ===
+15Network equipment market in india
+Market Size : USD 3.39 Bn (2023) → USD 4.92 Bn (2030)
+CAGR: 5.5% (2023–2030)
+Global Share : 2.3% (2023)
+Hardware : Largest (55.2% share) & fastest-growing segment
+Segmentation :
+•Components: Hardware, Software, Services
+•Connectivity: 2G/3G, 4G LTE, 5G
+•Network Type: Public, Private
+•End Users: Telecom, Enterprises, BFSI, Healthcare, Retail, 
+Gov./Defense, Manufacturing, Others
+(Policy Note):
+Government push through PLI Scheme, National Manufacturing Policy, 
+and Startup India expected to accelerate investments, jobs, and 
+exportsMarket Revenue Growth ( USD Bn)
+3.394.92
+2023 20230
+Hardware
+55%Software & 
+Services
+45%Components Split
+=== page 16 ===
+India's Data Centre (DC) sector is booming, driven by a large internet user base, the government ’s data localization push, and AI
+growth.AlthoughIndiagenerates20%ofglobaldata,itholdsjust5.5%ofglobalDCcapacity,leadingtoasteepdemand-supplygap.
+CurrentcoloDCcapacitystandsat1.35GW(up38%YoY),yetIndia’sDCdensityremainsamongthelowestglobally
+Tomeetrisingneeds,capacitymustreach5GWby2030,alignedwith3.3GWalreadyplannedby2028.Thiswillrequirea$20billion
+capex for DCs and another $60 billion for cloud infrastructure, with hyperscalers leading much of the investment. India’s lower
+costs,improvingconnectivity,andstrategiclocationpositionitasafutureregionaldatahub
+16Data Centres -markets on a roll 
+501222073505215757769771,352
+2007 2010 2014 2019 2020 2021 2022 2023 2024Data Center capacity (MW)
+15%
+15%
+9%
+19%10%6%9%3%7%9%NTT
+STT
+Sify
+CtrlS
+Nxtra
+Yotta
+Adani Connex
+Webwerks
+PDG
+OthersCurrent capacities across players as a % of total
+Mumbai, 
+54%Chennai, 
+15%Delhi, 11%Bengaluru, 
+10%Pune, 5%Hyderabad, 4%Data Centre capacity of Mumbai, Chennai and Delhi 
+accounts for 80% of installed Capacity
+=== page 17 ===
+17GCCS in india -FROM COST hubs TO INNOVATION 
+engines
+1980s Origins: Early pioneers (e.g., Texas Instruments) leveraged India’s cost-
+effectiveworkforceforIT&back-officeops
+Evolution: Over the decades, GCCs transitioned from cost arbitrage to
+innovationandtalentleverage
+ScaleToday: Indiahosts1,700+GCCs,makingitaglobalhubforMNCs
+Expanded Scope: Beyond IT services to R&D, engineering design, data
+analytics,andAI
+RevenueGrowth:
+USD12BninFY10→USD64.6BninFY24(12.8%CAGR)
+ProjectedtoreachUSD110BnbyFY30E(9.3%CAGR)
+Growth Drivers: Vast skilled talent pool, thriving technology ecosystem, and
+strongmomentumfrombothnewsetupsandexpansions.19.446.0110.0
+FY15 FY23 FY30ERapid GCC growth in India 
+Revenue (USD bn)
+Source: PL, Nasscom
+1480165018482019220123852558
+FY23 FY24 FY25 FY26 FY27 FY28 FY29Number of GCCs in India
+Source: HFS Research estimates, 2024 
+=== page 18 ===
+18SURGE IN ER & D GCC REVENUE
+ShiftedfrombasicITsupportto complexengineering,R&D,andinnovation
+Growth driven by skilled engineers, cost competitiveness, and a strong tech
+ecosystem
+KeyDrivers:
+CostOptimization –LowerR&Dexpensesviaaffordabletalent
+Collaboration –Seamlessglobalteamintegration&knowledgetransfer
+FasterDevelopment –Rapidscaling&shorterproductcycles
+DigitalTransformation –AdoptionofAI,ML,clouddrivingER&Ddemand
+SpecializedExpertise –Strengthinsoftware,hardware,auto,aerospace,telecomER & D GCC Revenue ( in USD Bn)
+16.3036.40
+FY19 FY24
+535+ GCCs established during FY19 -24
+1,145.001,680.00
+FY19 FY24
+Source: PL, NasscomAuto GCC Revenue ( USD bn)
+3.005.009.00
+FY23 FY26E FY30E
+Source: PWC, PLNo. of employee in auto GCC ( In 1,000s)
+100.00180.00300.00
+FY23 FY26E FY30E
+=== page 19 ===
+19
+AheadWay
+
+=== page 20 ===
+20JourneySo Far
+1998 -2010 2015 -2018 2019 -2022 2023 -20241998-DC infotech Founded
+1999-Got D-Link sub distribution
+2005-Top Gigabyte partner in all 
+India
+2008-Sonicwall premium 
+partner
+2009-Got Channel world premier 
+100 award
+2010-Appointed D-Link 
+Distribution business
+2015 -Branch opened at 
+Ahmedabad
+2016-Upgraded to digital signage 
+platinum partner by Samsung
+2017-Netgear National value 
+added distribution
+100 crore turnover achieved
+2017-Received Crisil Rating 
+MSE2
+2017-Netscout premium partner
+2018-Upgraded to Zscaler 
+premium partner2019-Delta emerging partner
+2019-Listed on NSE Emerge 
+Board
+2021-Won many new projects 
+including from Maruti Suzuki 
+Gujarat & Bluestar for Zscaler, 
+& from Tata Play for NetScout
+2022- Listed on Main Board
+2024 -2025
+Opened new branch in Surat, India
+Ranks 13th in lndia's Growth Champions 2023 
+at Nation's Fastest Growing Companies India
+Bags new orders from prestigious clients for 
+Netscout”
+Enters into a partnership with Array Networks 
+Embarks on a Transformative Journey with 
+Arham Yuva Seva Group
+Ranked Fastest Growing Company in Asia-
+Pacific by Financial Times
+Recognized as RNM’s Strategic Connectivity 
+Trailblazer PartnerHonored with the prestigious DT Partner 
+Excellence Award 2024 in the category of 
+"Fastest Growing Enterprise Solution 
+Provider in India
+Secures Spot in FT’s High-Growth Companies 
+Asia-Pacific 2025 Ranking the Third 
+Consecutive Year
+Successfully achieved Zscaler Data Security 
+Sales Specialization under Zscaler Partner 
+Specialization program
+Strategic Partnership with Sangfor 
+Technologies for the MEA Region
+=== page 21 ===
+21 … leading the transformation in the global networking industryWay Ahead
+01
+.Shift from Products to Solutions
+Transition from a product-led model to a solution-driven business by doubling the share of services revenue
+Bundle services with products to enhance margins and move towards value-added distribution & solution orientation
+02
+.Focus on High-Growth Areas
+Data Centers & Digital Infra –Networking, cabling, cloud & cyber defense
+Cybersecurity & AI IT –MDR, identity management & threat protection
+Unified Communication –Expand with Samsung LED leadership across India
+03
+.Exploring new regions and Geographies
+Expand into GCC & Africa to tap enterprise demand and support global Indian clients
+Deepen India footprint, with focus on Southern & other untapped regions
+Set up UAE subsidiary to drive international expansion
+04
+.Focus on Technology & Partnerships
+Invest in AI, cloud security & managed services through organic growth and acquisitions
+Strengthen vendor alliances (Samsung, Zscaler, Netgear, Arbor, Netscout, D-Link) to lead in networking, UC & security
+05
+.Operational Priorities
+Strengthen order fulfillment and sustain a robust ₹40–50 crore sales funnel for predictable growth
+Develop talent through technical training with global vendor partners
+Drive efficiency by optimizing service mix and managing risks amid market uncertaintiesBuilding the future of secure, adaptive intelligent networks…
+=== page 22 ===
+22For further information, please contact: 
+Mr. Bhavesh Singh
+Company Secretary & Compliance Officer
+DC Infotech and Communication Ltd
+Website: www.dcinfotech.comMr. Rupesh Rege / Ms. Ashama Rajawat
+Senior Account Manager
+Adfactors PR
+Website: www.adfactorspr.comTHANK YOU

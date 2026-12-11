@@ -1,0 +1,106 @@
+ 
+Ref. No.: QHTL/Sec/SE/2025-26/16                         23 June 2025     
+  
+The Manager,             The Manager, 
+Corporate Services,            Corporate Services, 
+BSE Limited,              National Stock Exchange of India Limited, 
+14th floor, P J Towers, Dalal Street,           Exchange Plaza, Bandra Kurla Complex, 
+Mumbai – 400 001             Bandra (E), Mumbai – 400 051 
+Ref: Security ID      : QUICKHEAL          Symbol: QUICKHEAL 
+Security Code: 539678            Series   : EQ 
+    
+Dear Sir/Madam, 
+ 
+Sub: - Report of the Scrutinizer on Voting Process including remote e-voting and voting 
+through ballot paper at Extraordinary General Meeting (EGM). 
+ 
+Please find enclosed herewith Report of the Scrutinizer on voting process through remote e-
+voting and voting through ballot paper at EGM held on June 20, 2025, for your records. 
+ 
+This is for your information and records. 
+ 
+Sincerely, 
+For Quick Heal Technologies Limited 
+ 
+ 
+ 
+Vikram Dhanani 
+Compliance Officer 
+[1] [2][3]={[2]/[1]}*100 [4] [5][6]={[4]/[2]}*100 [7]={[5]/[2]}*100 [8]
+E-Voting 34980711 90.1882 34980711 0 100.0000 0.0000 0
+Poll 3803075 9.8052 3803075 0 100.0000 0.0000 0
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000 0
+Total 38783786 99.9934 38783786 0 100.0000 0.0000 0
+E-Voting 1169330 54.5346 1169330 0 100.0000 0.0000 0
+Poll 0 0.0000 0 0 0.0000 0.0000 0
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000 0
+Total 1169330 54.5346 1169330 0 100.0000 0.0000 0
+E-Voting 84308 0.6438 54758 29550 64.9499 35.0501 0
+Poll 738 0.0056 738 0 100.0000 0.0000 18
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000 0
+Total 85046 0.6494 55496 29550 65.2541 34.7459 18
+Total 54025433 40038162 74.1098 40008612 29550 99.9262 0.0738 18Promoter and Promoter 
+Group
+Public Institutions
+Public Non Institutions38786353
+2144200
+13094880No. of 
+Votes – in 
+favourNo. of 
+Votes 
+–Against% of Votes in 
+favour on votes 
+polled% of Votes against 
+on votes polledNo. of 
+votes 
+InvalidCategoryMode of 
+VotingNo. of shares 
+heldNo. of 
+votes 
+polled% of Votes Polled 
+on outstanding 
+sharesQuick Heal Technologies Limited
+Resolution Required :Special1 - Re-appointment of Mr. Kailash Katkar (DIN: 00397191) as Chairman and Managing Director of the Company 
+and to approve the remuneration payable to him in this regard.
+Whether promoter/ promoter group are interested in the 
+agenda/resolution?
+[1] [2][3]={[2]/[1]}*100 [4] [5][6]={[4]/[2]}*100 [7]={[5]/[2]}*100 [8]
+E-Voting 34980711 90.1882 34980711 0 100.0000 0.0000 0
+Poll 3803075 9.8052 3803075 0 100.0000 0.0000 0
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000 0
+Total 38783786 99.9934 38783786 0 100.0000 0.0000 0
+E-Voting 1169330 54.5346 1169330 0 100.0000 0.0000 0
+Poll 0 0.0000 0 0 0.0000 0.0000 0
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000 0
+Total 1169330 54.5346 1169330 0 100.0000 0.0000 0
+E-Voting 84308 0.6438 54758 29550 64.9499 35.0501 0
+Poll 738 0.0056 738 0 100.0000 0.0000 18
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000 0
+Total 85046 0.6494 55496 29550 65.2541 34.7459 18
+Total 54025433 40038162 74.1098 40008612 29550 99.9262 0.0738 18Promoter and Promoter 
+Group
+Public Institutions
+Public Non Institutions38786353
+2144200
+13094880No. of 
+Votes – in 
+favourNo. of 
+Votes 
+–Against% of Votes in 
+favour on votes 
+polled% of Votes against 
+on votes polledNo. of 
+votes 
+InvalidCategoryMode of 
+VotingNo. of shares 
+heldNo. of 
+votes 
+polled% of Votes Polled 
+on outstanding 
+sharesQuick Heal Technologies Limited
+Resolution Required :Special2 - Re-appointment of Mr. Sanjay Katkar [DIN: 00397277] as Joint Managing Director of the Company and to 
+approve the remuneration payable to him in this regard.
+Whether promoter/ promoter group are interested in the 
+agenda/resolution?
+
+

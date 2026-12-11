@@ -1,0 +1,221 @@
+ 
+ 
+ 
+   R SYSTEMS INTERNATIONAL LIMITED  
+Corporate Identity Number : L74899DL1993PLC053579 
+[CMMI Level 5, PCMM Level 5, ISO 9001:2015 & ISO 27001:2013 Company]  
+C-40, Sector -59, NOIDA, Distt. Gautam Budh Nagar, U.P., India –  201 307 
+Phones: +91 -120-4303500  
+Fax: +91 -120-4082699  Email  : rsil@rsystems.co m 
+www.rsystems.com  Regd. Off.: GF-1-A, 6, Devika Tower,  
+Nehru Place, New Delh i- 110019   
+ 
+         
+  
+ 
+   
+  
+  
+REF:  SECT/ 11/2024/ 05                 November 08, 2024 
+ 
+To,                                                                                                                                 
+The Managing Director  
+National Stock Exchange of India Limited  
+Exchange Plaza,  Bandra Kurla Complex, Bandra – East, Mumbai  – 400 051 
+ 
+NSE Symbol - RSYSTEMS  To,                                                                                                                                 
+The General Manager  
+BSE Limited  
+P.J. Towers,  
+Dalal Street,  
+Mumbai - 400001 
+ 
+BSE Scrip Code – 532735  
+ 
+Dear Sir,  
+ S
+UB: PRESS RELEASE ON THE FINANCIAL RESULTS OF THE COMPANY FOR THE QUARTER AND 
+NINE MONTHS ENDED SEPTEMBER  30, 2024   
+ 
+In terms of Regulation 30 of SEBI (Listing Obligations and D isclosure Requirements) 
+Regulations, 2015, we are enclosing herewith a copy of a Press Release  on the financial results of 
+the Company for the quarter and nine months ended September  30, 2024. 
+ 
+This is for your information and record.  Thanking you.  Yours  faithfully,  
+ 
+For R Systems International Limited  
+ 
+ 
+ Bhasker Dubey  
+Company Secretary & Compliance Officer  
+GEN AI
+R SYSTEMS INTERNATIONAL LIMITEDREVOLUTIONIZING DIGITAL ENGINEERING & 
+ENTERPRISE IT SOLUTIONS
+Earnings Press Release September 30,  2024
+   R Systems– Earnings Press  Release September  30, 2024  
+2 
+       R S ystems Announces Results for Q 3 2024  
+QoQ Revenue  Grew 2.8% with 140 bps Improvement in Margin s 
+Noida, India – November 08, 2024 : R Systems International Limited (BSE - 532735; NSE- RSYSTEMS), 
+a leading digital product engineering company that designs and builds next -gen products, platforms, and 
+digital experiences, empowering clients across various industries to achieve revenue growth and 
+operational efficiency.  
+Highlights  
+Consolidated results for the quarter ended September  30, 2024  
+Revenue Rs. 4,441 mn (US$ 53.0 mn); QoQ growth of 2.8%
+Adj. EBITDA# Rs. 796 mn (US$ 9.5 mn) i.e 17.9% as against 16.5% for Q2 2024
+Net profit after taxes Rs. 398 mn (US$ 4.8 mn)
+5 key wins during the quarter
+Consolidated results for the nine m onths  ended September  30, 2024 
+Revenue Rs. 12,928 mn (US$ 155.0 mn); YoY Growth of 1.9% (Growth  of 3.5% excluding one-
+time fee)^
+Adj. EBITDA# Rs. 2,110 mn (US$ 25.3 mn) i.e 1 6.3% as against 1 5.8% during similar period
+last year ( 14.5% margin net of one- time fee ) ^ . YOY Growth of 16.6% excluding one- time fee.
+Net profit after taxes Rs. 922 mn (US$ 11.1 mn)
+N
+itesh Bansal, Managing Director, and CEO stated, “We concluded the quarter with 2.8% QoQ revenue 
+growth along with robust performance on margins. Further, the Board has announced second  interim 
+dividend of Rs. 6.5/- per share for the year 2024, showing our commitment to shareholders.”  
+H
+e further added, “ We are deepening our engagement with customers, engaging in more value adding 
+initiatives along with strengthening hyperscaler partnerships to offer niche solutions for long term sustainable growth. We continued to invest in emerging technologies e.g. launch of OptimaAI – a GenAI 
+suite for enterprises and Chaos Engineering Integrated DR Model to enhance business continuity and resilience.”  
+N
+and Sardana, CFO said, “R Systems expanded quarterly Adj. EBITDA margin to 17.9% as against 
+16.5% last quarter. We improved utilization from 8 2.8% to 83.5%, which helped us in improving 
+margins, despite continuing our investments in sales and newer technologies.” 
+H
+e added, “The Company has expanded its geographical footprints through a new entity in Mexico 
+along with enhancing management bandwidth with the induction of Satyadeep Mishra as Chief Human Resource Officer, Srikara Rao as CTO  Cloud and Security Services and Shardul Sangal as SVP - Global 
+Delivery, among others.” 
+# Adj. EBITDA is before considering the share -based payment expense amounting to Rs. 82  mn in Q 3 2024 and Rs. 226 mn in nine months ended September  
+30, 2024 relating to restricted stock units (“RSUs”) granted to the employees.  
+^ One -ti me build -operate -transfer (BOT) fee of Rs. 193 mn (US$ 2.3 mn) from Knowledge Service (KS) client received in YTD Sep 2023.  
+   R Systems– Earnings Press  Release September  30, 2024  
+3 
+Key Deal Wins 
+A
+ brief for few key wins is as follows:  
+A
+ product company focusing on enterprise software for insurance industry has engaged R Systems to 
+provide digital expertise to revamp its legacy system for operational efficiency and enhanced user 
+experience.  
+A
+ US based cutting- edge cloud platform provider for utilities industry has engaged R Systems to 
+streamline product development and sustenance services across complex lifecycles, implementing transformative cloud-based solutions. 
+A
+ leading financial decision support provider for asset -intensive companies has mandated R Systems to 
+manage and optimize their IT support, Salesforce environment and cloud operations. 
+O
+ne of the largest independent digital wealth management platforms has engaged R Systems to provide 
+comprehensive quality assurance, development services, and critical bug fixes, to ensure operational efficiency.  
+A
+ Canadian -based global leader specializing in transporting and distributing coal has collaborated with 
+R Systems to modernize their operations. This partnership focused on upgrading reporting capabilities, driving greater efficiency and innovation in global logistics.  
+Liquidity and Shareholder Funds  
+C
+ash and bank balances, net of short -term borrowing as of September  30, 2024, were Rs. 2,598 mn 
+compared to Rs. 1,338 mn as of December 31, 2023. Total equity attributable to shareholders as of September  30, 2024, was Rs. 6,607 mn compared to Rs. 6,114 mn as of December 31, 2023.  
+   R Systems– Earnings Press  Release September  30, 2024    
+ 
+4 
+  Financial Performance 
+Consolidated Profit & Loss Statement for the Quarter Ended September 30, 2024 
+(As per Ind AS)   
+ 
+(Rs. in mn, except per share data ) 
+ 
+Sr. 
+No. 
+  Particulars  Quarter Ended  
+September          
+30, 2024  June           
+30, 2024  September           
+30, 2023  
+1 Income        
+(a) Revenue from operations   4,440.8 7  4,320.43   4,573.47  
+(b) Other income   15.70  31.12  1.27  
+ Total income   4,456.5 7  4,351.55 4,574.7 4 
+2 Expenses     
+(a) Employee benefits expense @  2,997.4 2  2,973.19   2,892.50  
+(b) Finance costs   16.05  20.03   27.65  
+(c) Depreciation and amortisation expense   165.70  167.41   172.44  
+(d) Other expenses   760.90  722.71  857.9 7  
+ Total expenses  3,940.0 7 3,883.34 3,950.5 6 
+3 Share of net profit/ (loss) of associates accounted 
+for using the equity method  - - (2.01)  
+4 Profit before tax (1 -2+3)  516.5 0 468.21     622.17    
+5 Tax expense     
+(a) Current tax^   149.25  252.40     200.06    
+(b) Deferred tax charge / (credit)   (30.87)  (33.02)     (17.64)  
+ Total tax expense   118.38  219.38     182.42    
+6 Net profit for the period (4 -5) 398.12 248.83  439.75  
+7 Earnings per share (not annualized)  
+(Equity share of par value of Re. 1/ - each)     
+(a) Basic  3.37                2.10                3.72 
+(b) Diluted  3.36                2.10                3.72 
+ 
+@ including  share -based payment expense of Rs. 81.82 mn in Q 3 2024 & Rs. 79.72 mn  in Q2 2024 w.r.t. RSU s. 
+ 
+^ Q3 2024 includes Rs. 62.10 mn reversal of tax provisions related to dividend received from subsidiary  pursuant to declaration of the interim dividend 
+by the Company , which was provided in Q2 2024. 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+  
+   R Systems– Earnings Press  Release September  30, 2024    
+ 
+5 
+  Financial Performance 
+Consolidated Profit & Loss Statement for the Nine  Month Ended September 30, 2024 
+(As per Ind AS)   
+ 
+(Rs. in mn, except per share data ) 
+ 
+Sr. 
+No. 
+  Particulars  Nine Months Ended  
+September 30,  
+2024  2023  
+1 Income      
+(a) Revenue from operations   12,927.71   12,681.98  
+(b) Other income   56.40   97.60  
+ Total income   12,984.11    12,779. 58   
+2 Expenses    
+(a) Employee benefits expense @  8,919.94   8,494.83  
+(b) Finance costs   64.50   60.56  
+(c) Depreciation and amortisation expense  *  498.72   374.84  
+(d) Other expenses   2,152.39   2,292. 04 
+ Total expenses   11,635.55    11,222. 27   
+3 Share of net profit/ (loss) of associates accounted for using the equity 
+method  - (2.01)  
+4 Profit before tax (1 -2+3)  1,348.56    1,555.30   
+5 Tax expense    
+(a) Current tax^   533.20    615.39   
+(b) Deferred tax charge / (credit)   (106.46)    (2.44)  
+ Total tax expense   426.74    612.95   
+6 Net profit for the period (4 -5) 921.82    942.35   
+7 Earnings per share (not annualized)  
+(Equity share of par value of Re. 1/ - each)    
+(a) Basic  7.79                7.97 
+(b) Diluted  7.78                 7.97  
+ 
+@  including share -based payment expense of Rs. 226.19 mn in nine months ended September 30, 2024 w.r.t. RSUs.  
+ 
+* includes Rs. 186.99 mn in Jan to Sep 2024 and  Rs. 62.59 mn in Jan to Sep 2023 with respect to the amortisation  of intangibles such as 
+customer contracts, non -compete capitalized under Velotio and ScaleWorx acquisitions.  
+ ^ includes Rs. 200.54 mn during Jan to Sep 23 provision for tax on dividend received from wholly owned subsidiary.  
+ 
+ 
+ 
+  
+ 
+  
+ 
+ 

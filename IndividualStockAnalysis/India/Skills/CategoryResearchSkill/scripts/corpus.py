@@ -72,7 +72,13 @@ CALL_RX = re.compile(r"^\s*Call:\s*([A-Z][a-z]{2}\s+\d{4})\s*$", re.M)
 
 # ------------------------------------------------------------- the universe
 
+ONBOARDED = INDIA / "ListedUniverse" / "onboarded_companies.csv"
+
+
 def universe() -> dict[str, dict]:
+    """Every company the stores can hold documents for: the
+    NiftyTotalMarket constituents file, and the companies brought into
+    the stores from outside it (ListedUniverse/onboarded_companies.csv)."""
     out = {}
     with open(CONSTITUENTS, newline="") as fh:
         for r in csv.DictReader(fh):
@@ -80,7 +86,24 @@ def universe() -> dict[str, dict]:
             if sym:
                 out[sym] = {"symbol": sym, "company": (r.get("company_name") or sym).strip(),
                             "industry": (r.get("industry") or "").strip(), "source": (r.get("source") or "").strip(),
-                            "mcap_rank": int(r["mcap_rank"]) if (r.get("mcap_rank") or "").strip().isdigit() else None}
+                            "mcap_rank": int(r["mcap_rank"]) if (r.get("mcap_rank") or "").strip().isdigit() else None,
+                            "exchange": "NSE", "ticker": sym}
+    if ONBOARDED.exists():
+        with open(ONBOARDED, newline="") as fh:
+            for r in csv.DictReader(fh):
+                sym = (r.get("symbol") or "").strip()
+                if not sym:
+                    continue
+                if sym in out:
+                    out[sym]["onboarded"] = True
+                    # the size list writes some names in clipped capitals ("ESDS SOFTWARE SOLUTION L")
+                    if out[sym]["company"].isupper() and (r.get("company_name") or "").strip():
+                        out[sym]["company"] = r["company_name"].strip()
+                    continue
+                out[sym] = {"symbol": sym, "company": (r.get("company_name") or sym).strip().title()
+                            if (r.get("company_name") or "").isupper() else (r.get("company_name") or sym).strip(),
+                            "industry": "", "source": "onboarded", "mcap_rank": None, "onboarded": True,
+                            "exchange": (r.get("exchange") or "").strip(), "ticker": (r.get("ticker") or sym).strip()}
     return out
 
 
@@ -303,6 +326,31 @@ def sweep_company(sym: str, meta: dict, cat, filing_rows: list[dict] | None = No
     return ev
 
 
+def supporting_passages(sym: str, cat, limit: int = 12) -> list[dict]:
+    """For a LEAD whose documents never use a strong term: the text
+    around the category's SUPPORTING terms instead, so a company that
+    describes itself in other words ("PKI", "digital signature
+    certificates") is still read rather than passed over unread. Not
+    part of the sweep — nobody is shortlisted on these."""
+    if cat.supporting_rx is None:
+        return []
+
+    class _Loose:                                  # the same cutter, cut around the supporting terms
+        strong_rx, supporting_rx, own_use_rx = cat.supporting_rx, None, cat.own_use_rx
+    order = {"sells": 0, "mixed": 1, "mention": 2, "own use": 3}
+    stores = {"overview": 0, "calls": 1, "presentations": 2, "filings": 3, "annual_reports": 4}
+    found = []
+    docs = documents(sym) + filing_documents(sym, filings_by_symbol().get(sym, []))
+    for d in docs:
+        if not d["text"] or not cat.supporting_rx.search(d["text"]):
+            continue
+        for p in passages_in(d["text"], _Loose, per_doc=3)[2]:
+            p.update(store=d["store"], label=d["label"], ref=d["ref"], supporting_only=True)
+            found.append(p)
+    found.sort(key=lambda p: (order[p["role"]], stores.get(p["store"], 9), _recency(p)))
+    return found[:limit]
+
+
 _MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 
 
@@ -348,12 +396,25 @@ def sweep(cat, symbols: list[str] | None = None, workers: int = 4, progress=None
     return out
 
 
-def corpus_stamp() -> str:
-    """Cheap fingerprint of what is on disk, for the sweep cache."""
-    parts = [SWEEP_VERSION]
-    for p in (CALLS, REPORTS, DECKS):
-        n = sum(1 for _ in p.iterdir()) if p.exists() else 0
-        parts.append(f"{p.name}:{n}:{int(p.stat().st_mtime) if p.exists() else 0}")
-    for p in (FILINGS / "_all_filings.csv.gz", OVERVIEWS, CONSTITUENTS):
-        parts.append(f"{p.name}:{p.stat().st_size if p.exists() else 0}")
+def fingerprint(sym: str, n_filings: int = 0) -> str:
+    """What is on file for one company, cheaply: the sweep re-reads a
+    company only when this changes."""
+    parts = []
+    for v in _variants(sym):
+        p = CALLS / f"{v}.pdf"
+        if p.exists():
+            st = p.stat()
+            parts.append(f"c{st.st_size}:{st.st_mtime_ns}")
+        for tag, base in (("a", REPORTS), ("p", DECKS)):
+            d = base / v
+            if d.is_dir():
+                files = sorted(d.glob("*.txt"))
+                parts.append(f"{tag}{len(files)}:{sum(f.stat().st_size for f in files)}")
+    parts.append(f"o{len(overview_text(sym))}")
+    parts.append(f"f{n_filings}")
     return "|".join(parts)
+
+
+def fingerprints(symbols: list[str]) -> dict[str, str]:
+    fil = filings_by_symbol()
+    return {s: fingerprint(s, len(fil.get(s, []))) for s in symbols}

@@ -1,0 +1,541 @@
+
+=== page 1 ===
+ 
+ Date:	24.11.2025 	
+	
+To,		
+The	Manager, 		
+The	National 	Stock	Exchange 	of	India	Limited, 		
+Exchange Plaza, Band ra Kurla Complex,  
+Bandra (E), Mumbai – 400 051,  Maharashtra, India 
+		
+Subject:	Update	on	Earnings 	Call	–	Investors 	Presentation 	
+Company 	Symbol:	TECHD	
+ 
+Dear Sir/Madam, 
+ Pursuant to Regulation 30 of SEBI (Listing Obligations and Disc losure Requirements) Regulations, 
+2 0 1 5 ,  p l e a s e  f i n d  t h e  I n v e s t o r s  P r e s e n t a t i o n  o f  t h e  C o m p a n y ’ s  E arning Call held on Thursday, 
+November 20, 2025 at 05:30 P.M. to discuss the Company’s Unaudi ted financial results for the half 
+year ended September 30, 2025.  
+ 
+Kindly acknowledge and take the above in your records. 
+Thanking You, Yours faithfully, 
+ 
+FOR	TECHD	CYBERSECURITY 	LIMITED 	
+(FORMERELY 	KNOWN	AS	TECHDEFENCE 	LABS	SOLUTIONS 	LIMITED) 	
+				DIPEN	ASHIT	DALAL	
+COMPANY 	SECRETARY 	AND	COMPLIANCE 	OFFICER 	
+M.NO.:	A46747	
+=== page 2 ===
+EARNINGS CALLTECHD CYBERSECURITY LIMITED
+=== page 3 ===
+COMPANY OVERVIEW
+Established  in 2017 , headquartered  in Ahmedabad,  
+India,  Presence  in Mumbai  and Pune .
+Evolved  from  Techdefence  Labs,  carrying  over  15 
+years  of legacy  in cybersecurity  training  and 
+awareness .
+Specialized  in cybersecurity,  digital  forensics,  and 
+managed  security  services .
+Serves  a wide  client  base  including  government  
+bodies,  enterprises,  and educational  institutions .
+Expertise  across  Vulnerability  Assessment  & 
+Penetration  Testing  (VAPT),  Security  Operations  
+Center  (SOC),  incident  response,  and digital  
+forensic  investigations .Driven  by the mission  to “Empower  Digital  Trust” , 
+symbolizing  protection  and innovation  in digital  
+ecosystems .
+Operates  a state -of-the-art R&D  innovation  center  
+fostering  creativity  and out-of-box security  solutions .
+Known  for custom,  scalable  solutions  that  align  
+with  global  security  standards  and local  insights .
+Recognized  for proactive  threat  prevention  and 
+cyber  resilience  building  across  industries .
+Guided  by a culture  of innovation,  excellence,  and 
+client  satisfaction , ensuring  long -term  digital  
+security  transformation .
+=== page 4 ===
+KEY FACTS & FIGURES from FY24 -25 
+COMPREHENSIVE 
+Services Portfolio
+PRESENCE 
+ in B2B and B2G Segments
+STRONG OEM
+Parternships 
+OPERATIONS
+24*7*365 Security Operation Center (SOC)8+ YEARS
+Defending Cyber Attacks for Companies
+2,979+ LAKHS 
+FY 25 Revenue
+40.48%  
+FY 25 EBITA Margin370+ CLIENTS 
+India’s Fastest Growing Cyber Security 
+Company
+The TechD Advantage: A cybersecurity powerhouse enabling clients to detect faster, hunt 
+deeper, respond smarter, and stay future -proof across IT, OT, and mobility ecosystems
+=== page 5 ===
+KEY FACTS & FIGURES For H1 FY25 -26
+Renewal Rate & NPS 
+95%
+90,000+ EPS
+SIEM utilization from last H1
+90+ New CLIENTS 
+New Clients Onboarded total customer for H1 
+and total clients stands at 500
+40 CR
+Order Book in Hand for FY25 -2649% PAT Increase
+H1 FY26 Vs H1 FY25 (6.36 Cr)
+18.18+ Crores 
+For H1Revenue FY25 -26
+46% Increase in EBITA 
+H1 FY 26 Vs H1 FY 25 (8.50 Cr)
+The TechD Advantage: A cybersecurity powerhouse enabling clients to detect faster, hunt 
+deeper, respond smarter, and stay future -proof across IT, OT, and mobility ecosystems41% increase
+In Revenue for H1 FY 26 Compared to 
+H1 FY25
+=== page 6 ===
+PROFILE OF MANAGEMENT
+MR. SUNNY PIYUSHKUMAR 
+VAGHELAMR. PIYUSH RASIKLAL 
+VAGHELA
+⚬Designation : Managing  Director  (MD)  & Chief  Executive  
+Officer  (CEO)
+⚬Qualification : Bachelor  of Technology  in Electronics  & 
+Communication  (Nirma  University)
+⚬Role  & Responsibilities : Renowned  cybersecurity  expert  
+with  17+ years’  experience,  drives  innovation,  customer  
+success,  and  strategic  growth ; leads  TechD  as a trusted  
+partner  for enterprises  and  governments . Recognized  as 
+IT Expert  of Gujarat,  Times  Men  of the Year  (Cyber  
+Security),  ET Industry  Leader,  Times  Gujarat  Icon,  and  
+Cybersecurity  Influencer  (2025 ). Has supported  police  in 
+major  cases  like Ahmedabad  Blasts  and  26/11 attacks ; co-
+hosted  MTV’s  Webbed .⚬Designation : Executive  Director
+⚬Qualification : Bachelor  of Commerce  (Gujarat  University)
+⚬Role  & Responsibilities : Promoter  with  38+ years  of 
+banking  experience  primarily  at Bank  of Baroda ; pivotal  
+role in strategic  decision  making  related
+=== page 7 ===
+CORE TEAM
+VISHNU PRIYA NATH
+KHILESHWAR SAHUNIKHIL TRIVEDI
+MIHIR THAKKAR
+⚬Designation:  Director Cyber 
+Security
+⚬Role : Brings  27 years  of expertise  
+in security  strategy,  risk 
+management,  and  compliance . 
+Strengthens  cybersecurity  
+frameworks,  guides  teams,  and  
+ensures  services  meet  global  
+standards  of excellence  and  
+trust .⚬Designation:  Chief Financial 
+Officer (CFO)
+⚬Role : Leads  financial  strategy  
+and  governance . Ensures  
+sustainable  growth,  fiscal  
+discipline,  scalability,  profitability,  
+and  long -term  value  creation .⚬Designation:  Vice President – 
+Enterprise Business (Sales)
+⚬Role : Drives  business  growth  
+focusing  on customer  success  
+and  strategic  partnerships . Leads  
+sales  team  to expand  market  
+presence  and  build  long -term  
+client  relationships .⚬Designation:  Assistant Vice 
+President – Training Business
+⚬Role : Heads  cybersecurity  
+training  and  capacity -building  
+initiatives . Designs  skill-
+development  programs  
+empowering  professionals  and  
+enterprises  to build  stronger  
+security  practices . Ensures  
+TechD  leads  in cybersecurity  
+education  and  talent  
+development .
+
+=== page 8 ===
+Robust Fundraising:
+Raised ₹38.99 crore  through 
+fresh issue to fund growth and 
+expansion, including setting 
+up a Global Security 
+Operations Centre.Massive Oversubscription:
+The IPO was oversubscribed 
+over 700 times by retail 
+investors, reflecting strong 
+trust and excitement across all 
+investor types.IPO SUCCESS
+Strong Market Debut on 
+NSE Emerge:
+Listed at ₹366.7 per share , 
+nearly 90% premium  over the 
+₹193 issue price.Upper Circuit Hit:
+Shares quickly hit the 5% 
+upper circuit at ₹385 amid  
+strong investor demand.
+=== page 9 ===
+BUSINESS OFFERINGS
+We have  developed  a diversified  business  model  structured  around  two key revenue  streams : Services  and Training .
+•Specialized  Services
+•MSSP  Services
+•Staff  Augmentation
+•Security  Operation
+•VAPT
+•Compliance  Services
+•Cyber  Program  ManagementSERVICES
+•University  Partnership
+•Corporate  TrainingTRAININGS
+=== page 10 ===
+SERVICES
+Offers  advanced  support  such  as virtual  CISO,  red 
+teaming,  forensics,  and security  testing  to address  
+critical  cybersecurity  challenges  and improve  
+organizational  defenses .Provides  24/7 security  monitoring  and threat  
+detection,  enabling  rapid  response  and continuous  
+protection  of digital  assets .
+Supplies  organizations  with  expert  cybersecurity  
+personnel  like GRC  resources,  SOC  analysts,  and 
+SIEM  engineers  on demand  to fill urgent  security  
+roles .Identifies  and fixes  security  weaknesses  through  
+web,  mobile,  cloud  assessments,  and source  code  
+review  to prevent  attacks .
+Delivers  expert  management  of cybersecurity  tools  
+and products,  offering  integration,  implementation,  
+and ongoing  protection  with  managed  services .Helps  clients  comply  with  global  and Indian  
+regulations  (like  ISO 27001 , GDPR,  HIPAA,  RBI,  SEBI)  
+and achieve  necessary  certifications  for secure  
+business  operations .Specialized Services Security Operations Center (SOC)
+MSSP Services (Managed Security 
+Services Provider)Vulnerability Assessment & 
+Penetration Testing (VAPT)
+Staff Augmentation Compliance Services
+
+=== page 11 ===
+OUR TRAININGS 
+Collaboration  with  universities  to offer  cybersecurity  
+degrees  and  diplomas,  such  as B.Tech,  M.Tech,  and  
+integrated  MSc  programs,  shaping  skilled  professionals  
+for the industry .University  Partnerships  
+Corporate  Training  Programs
+Provides  cybersecurity  awareness,  ISO certifications,  
+and  practical  training  for staff  to enable  quick  incident  
+response  and  threat  detection  through  specialized  
+courses . 
+=== page 12 ===
+STANDARD SERVICES EXECUTION APPROACH
+Follow global standards (ISO, NIST, 
+SANS) with proven methodologies.
+Understand client objectives, 
+risks, and compliance needs.
+Utilize automation, 
+proprietary frameworks, and 
+best -in-class platforms.Requirement Analysis
+Tool -Driven DeliveryScope Definition
+Quality AssuranceProject Planning
+Clear ReportingStructured Execution
+Knowledge Transfer & SupportDefine deliverables, timelines, and 
+success metrics in the Statement of 
+Work (SoW).
+Ensure multi -level validation 
+through peer review, senior 
+oversight, and tool checks.Assign project manager, allocate 
+skilled resources, and set 
+milestones.
+Deliver actionable insights with 
+executive summaries and 
+technical details.Empower client teams through 
+training, handholding, and 
+continuous improvement.
+=== page 13 ===
+MAJOR CLIENTS
+TechD partners with leading enterprises across sectors, delivering trusted cybersecurity solutions that protect digital asset s and ensure business continuity.​
+Our client portfolio reflects deep industry expertise and a commitment to securing organizations against evolving cyber threa ts.
+=== page 14 ===
+CLIENTS
+=== page 15 ===
+HALL OF FAME
+With a mission to bring the change in Information Security Services, TechD team has shown impressive skills for identifying a nd reported Security 
+Vulnerabilities into Fortune 500 Companies. 
+Issued 100+ Security Advisories Listed under MSRC & Top 100 Hackers in the World
+=== page 16 ===
+KEY ACHIEVEMENTS AFTER IPO
+Product & Implementation Orders Secured
+Received strategic cybersecurity product and 
+implementation orders for Tenable and 
+Forcepoint, marking entry into next -gen security 
+solutions delivery.SOC 2 Type 2 Certified
+TechD Cyber Security Limited achieved SOC 2 
+Type 2 Certification — reinforcing trust, 
+compliance, and global service excellence.
+CERT -In Empanelment Renewed
+Successfully renewed CERT -In certification 
+for the next 3 years, reaffirming national 
+recognition as an authorized 
+cybersecurity auditor.
+Empanelled at Exchanges for System Audits
+Officially empanelled to conduct System Audits 
+for Stock Exchanges and SEBI -registered entities 
+— strengthening TechD’s leadership in financial 
+cybersecurity.
+90+ New Enterprise Logos Added
+Expanded enterprise client base with marquee 
+wins including Arvind Limited and India Trade 
+Promotion Organisation  (ITPO).95% Contract Renewal Rate in H1
+Achieved exceptional client retention and 
+satisfaction with 95% renewal of 
+contracts, validating service quality and 
+delivery excellence.
+=== page 17 ===
+AWARDS & ACCOLADES
+India’s Best IT 
+Security & Service 
+Excellence Awards
+India’s Best Ethical 
+Hacking Training 
+company award by 
+IBN7India’s Most Admired 
+IT Security Company 
+2018 award by 
+Entrepreneur Council 
+of India and Cloud 
+Security Alliance
+
+=== page 18 ===
+INDUSTRY OVERVIEW 
+The Indian  cybersecurity  market  is valued  
+around  ₹890 billion  (USD  10.84 billion)  in 
+2025  and is projected  to nearly  double  to 
+₹1.69 trillion  (USD  20.59 billion)  by 2032 , 
+growing  at a CAGR  of about  9.6%.Growth  is powered  by adoption  of AI-
+driven,  cloud -based  security , and 
+managed  security  services , as well  as a 
+surge  in demand  for hardware  like firewalls  
+and endpoint  protection,  which  form  about  
+60% of the market  share .
+Rapid  digital  adoption  across  sectors  like BFSI , 
+healthcare,  telecom , and e-commerce , 
+coupled  with  increasing  cyber  threats,  drives  
+soaring  demand  for advanced  cybersecurity  
+solutions .
+India’s  expanding  startup  ecosystem  and 
+skilled  workforce  create  innovation  
+opportunities  in cybersecurity  technologies , 
+making  it an attractive  investment  hub  with  
+global  outsourcing  potential .Government  initiatives  and budget  
+allocations  of over  ₹1,900 crore  in 2025  
+reinforce  strong  policy  support,  focusing  on 
+national  cyber  defenses  and regulatory  
+compliance  frameworks .
+=== page 19 ===
+POSITIONED FOR EXCEPTIONAL INDUSTRY MOMENTUM
+Rapidly  Growing  Cybersecurity  Market
+•Positioned  in one of the fastest -growing  global  sectors,  driven  by surging  cyber  
+threats,  widespread  digital  transformation,  and  tightening  data  privacy  
+regulations .
+•The company  operates  at the center  of this wave —delivering  mission -critical  
+solutions  essential  for secure  digital  economies .
+Comprehensive  Product  Portfolio
+•Offering  a full spectrum  of cybersecurity  solutions  covering  threat  detection,  risk 
+management,  incident  response,  and  managed  security  services .
+•Our unified  platform  empowers  enterprises  to proactively  manage  threats,  
+minimize  risk,  and  maintain  uninterrupted  operations .
+Cutting -Edge  Innovation
+•Deep  R&D  capabilities  powered  by AI and  machine  learning  ensure  advanced,  
+future -ready  defense  systems .
+•The company’s  innovation  pipeline  enables  it to stay  ahead  of evolving  cyber  
+challenges,  reinforcing  its technology  leadership .
+=== page 20 ===
+BUILDING LONG -TERM, SCALABLE GROWTH
+•Aiming  for 40-50% Growth  YoY growth  through  focused  growth  in Enterprise,  BFSI,  
+and Government  verticals .
+•Expanding  presence  across  South  and East  India,  UAE  and USA  and entering  new  
+high -potential  sectors  like Manufacturing,  Healthcare,  and PSUs .Growth & Market 
+Expansion
+Recurring Revenue & 
+Client Conversion
+Strategic Partnerships
+ & Alliances
+Performance & 
+Retention
+Industry Drivers•Targeting  conversion  of 40% existing  audit  clients  into Managed  Services  
+(SOC,  Compliance -as-a-Service,  Threat  Monitoring) .
+•Strengthening  monthly  recurring  revenue  through  multi -year,  service -led 
+contracts .
+•Enhancing  sales  and delivery  capabilities  through  deeper  
+partnerships  with  global  OEMs  such  as Tenable,  Forcepoint,  and Palo  
+Alto .
+•Deploying  IPO proceeds  to scale  operations  and expand  proprietary  
+cybersecurity  offerings .
+•Maintaining  renewal  rate above  95% with  focus  on client  stickiness  to 
+ensure  steady  revenue  visibility .
+•Positioned  to benefit  from  sustained  growth  in cybersecurity  spending  and 
+regulatory  data  protection  requirements .
+=== page 21 ===
+KEY PROJECTS AWARDED POST IPO
+Awarded  two  large -scale  engagements  
+focused  on hardware  security  testing  and  
+data  transmission  assurance  across  cross -
+country  networks .
+One  project  successfully  completed ; second  
+to conclude  by December  2025
+Validate integrity, resilience, and 
+confidentiality of sensitive data links within 
+national infrastructure ecosystems.About
+Status
+ObjectiveCritical Infrastructure Security 
+Assessment (Largest 
+Conglomerate) – 1.07 Cr
+Secured  a multi -year  Managed  SOC  
+engagement  valued  at ₹75 Lakhs  annually,  
+along  with  a complementary  Application  
+Security  project  worth  ₹28 Lakhs .
+24×7 monitoring,  threat  detection,  and  
+continuous  application  vulnerability  
+management .
+Strengthened TechD’s foothold in the 
+financial services cybersecurity domain.About
+Scope
+ImpactManaged SOC & Application 
+Security Services (Leading 
+Financial Group) - 0.75 Cr
+Renewed  and  expanded  engagement  
+covering  Managed  SOC,  Dark  & Deep  Web  
+Monitoring,  and  Learning  Management  
+System  (LMS)  enablement  for end -users .
+₹1.07 Crore
+Continuous monitoring, brand protection, 
+and proactive threat visibility for global 
+operations.About
+Value
+FocusSOC Renewal & Threat 
+Intelligence Program (Global 
+IT Organization) – 1.07 cr
+Of the total, ₹35 Cr contribution  by the Enterprise 
+Business and the balance from the Training segment. 40cr
+The company recorded a total order book of ₹40.2 Cr 
+in H1 FY26, with billings of ₹18 Cr. The company achieved a total order book of ₹40.0 Cr, with key orders from this portfolio highlighted below.
+UnexecutedExecuted
+35crTrainingEnterprise
+=== page 22 ===
+KEY PROJECTS AWARDED POST IPO
+Awarded   One  large -scale  engagements  
+focused  on Managed  Security  Operations  
+Centre  for a leading  EdTech  Company  based  
+out of UAE
+License  Deployment  and  Managed  Services  
+have  begun
+Continuous monitoring of their critical 
+infrastructure that is being used by all the 
+schools based out of UAE About
+Status
+ObjectiveGlobal Managed SOC Services 
+(A Leading K -12 EdTech 
+Company) – 2.09 Cr
+Secured  a multi -year  contract  of Central  
+government  with  a year  on year  renewal .
+Compliance  and  VAPT  Services  for the Viksit  
+Bharat
+Strengthened TechD’s  foothold in the 
+government sector.About
+Scope
+ImpactStrong Government Foothold 
+(A Government of India 
+Enterprise) - 0.40 Cr
+Renewed  and  cross  selling  of DLP  and  DSPM  
+deployment  of Forcepoint  for real -time  data  
+visibility  and  Forcepoint  DLP  for enterprise -
+wide  data  leakage  prevention .
+₹0.55 Crore
+Awarded a high -impact Forcepoint DSPM + 
+DLP implementation project, securing their 
+regulated KYC and compliance data 
+environment.About
+Value
+FocusProduct Selling (Subsidiary of 
+a Market Infrastructure 
+Institution) – 0.55 Cr
+Of the total, ₹35 Cr contribution  by the Enterprise 
+Business and the balance from the Training segment. 21.9cr
+The company recorded a total order book of ₹40.2 Cr 
+in H1 FY26, with billings of ₹18 Cr. The company achieved a total order book of ₹40.0 Cr, with key orders from this portfolio highlighted below.
+UnexecutedExecuted
+35crTrainingEnterprise
+=== page 23 ===
+Operational Excellence → Margin Expansion
+Improved SLA compliance → fewer 
+escalations & penalties
+Standardized processes 
+reduce rework → lower 
+delivery cost
+Efficient resource 
+planning → controlled 
+hiring & reduced benchProcess Efficiency
+Resource OptimizationAutomation Leverage
+Quality RenewalsEngineer Productivity
+Revenue ExpansionSLA Excellence
+Predictable DeliveryAutomation -first SOC & VAPT → 
+more output with same team
+Quality delivery drives 
+renewals → high -margin 
+recurring revenueHigher productivity per 
+engineer → strong operating 
+leverage
+Cross -sell enabled through 
+superior experience → higher 
+ARPUGovernance & reviews ensure 
+predictable, cost -efficient 
+delivery
+=== page 24 ===
+TECHD SOC GLOBAL CAPABILITY CENTER
+TechD  is launching a world -class Global Capability Centre (GCC) spread across 60,000Sq. ft. designed as the nerve centre  of global cybersecurity operations.
+Key Highlights:
+IT SOC  
+AI-powered defense for enterprise IT, cloud & applications 
+OT SOC 
+Specialized protection for industrial systems & critical infrastructure
+Vehicle SOC  
+First -of-its-kind hub for connected & autonomous vehicle security 
+Threat Hunting Unit 
+Proactive detection of hidden threats with advanced analytics & 
+global threat intelligence
+OEM Experience Zone  
+Live showcase with global OEM partners for hands -on demos & real -
+world simulations 
+Resilient Infrastructure – Services Delivery Center
+Tier-III grade facility with cyber range labs, R&D units, and 
+compliance pods (ISO 27001, SOC 2, HIPAA)
+Training Delivery Center
+Run Bachelors & masters Programs with Universities along with 
+Certification Programs.
+=== page 25 ===
+GLIMPSE OF GLOBAL SOC CENTRE
+
+=== page 26 ===
+THE VISION - 2030
+Presence in 10+ countries: India, USA, UK, Luxembourg, UAE, Kenya, South Africa, 
+Mauritius, Singapore, and Saudi Arabia, catering to 2000 Enterprise Customers Global Leadership
+Revenue Scale -up
+Productization of 
+Services 
+Cybersecurity Training & 
+Talent Factory
+Market LeadershipTechD  enters the league of fast -growing global cybersecurity companies by 
+2030. Targeting Revenue of 80 -100Mn USD with MSSP  & Product offerings.
+Proprietary products/ SaaS -driven model and Platform Driven 
+approach by launching our  AI Powered Threat intelligence, VM and 
+SIEM Products
+TechD  becomes the national engine for cybersecurity talent by 2030, 
+partnering with more than 50 -70 Universities, creating talent workforce of 
+100000 professionals. 
+Acquire niche product companies in Threat Intelliance , DSPM, DevSecOps , and OT 
+security to become market leader by 2030.
+=== page 27 ===
+THANK YOU
+CS Dipen Dalal
+Company Secretary
+ir@techdefence.comAbhishek Bhutra | Himanshu Jain
++91 80006 85556 |+91 89051 81853 
+ir@finportalin.com
+LINK Meeting Request

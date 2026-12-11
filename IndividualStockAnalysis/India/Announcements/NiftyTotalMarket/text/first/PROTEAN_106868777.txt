@@ -1,0 +1,118 @@
+ 
+Protean eGov Technologies Limited 
+1st Floor, Times Tower, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel, Mumbai - 400 013 
+CIN: L72900MH1995PLC095642 | T: +91 22 4090 4242 | E: cs@proteantech.in  | W: www.proteantech.in  
+Ref: Protean/Secretarial/2026-27/60 
+ 
+November 23, 2026 
+ 
+To, 
+BSE Limited (“BSE”) 
+P.J. Towers, Dalal Street, 
+Fort, Mumbai – 400 001 
+ 
+Scrip Code: 544021 
+  
+National Stock Exchange of India Limited   
+Exchange Plaza, C-1, Block G,  
+Bandra Kurla Complex, Bandra (E),  
+Mumbai – 400051, India  
+Trading symbol: PROTEAN 
+Dear Sir/Madam, 
+ 
+Subject: Intimation – Signing of Memorandum of Understanding 
+ 
+We wish to inform that Protean eGov Technologies Limited (“the Company”) has entered into a 
+Memorandum of Understanding (MoU) with UP Police for Digital Modernization; Strengthening Data 
+Security and Digital Policing. Please find attached the Press Release. 
+ 
+This is for your information and records. 
+ 
+Thanking you, 
+ 
+Yours truly, 
+For Protean eGov Technologies Limited 
+ 
+ 
+ 
+Maulesh Kantharia 
+Company Secretary & Compliance Officer 
+FCS 9637  
+Encl.: As above                                                                              
+ 
+ 
+  
+ 
+Press Release 
+Protean eGov Technologies Partners with UP Police for Digital Modernization 
+Strengthening Data Security and Digital Policing 
+5-Year MoU with Special Focus on DPI, Al and Data Security 
+ 
+Mumbai, November 23, 2026 : Protean eGov Technologies Ltd (BSE: 544021; NSE: INE004A01022), a pioneer and 
+market leader in building Digital Public Infrastructure has Signed a strategic five-year Memorandum of 
+Understanding (MoU) with the Uttar Pradesh Police in a major initiative towards making the Uttar Pradesh Police 
+modern, secure, and technology-enabled.  
+Under this agreement, the company will assist in strengthening secure data exchange, digital identity, 
+authentication, data management, and technical integration across various digital systems of the police 
+department. This partnership marks a significant milestone towards digital policing in the state, emphasizing the 
+development of police technical capabilities to be more secure, effective, and aligned with future requirements. 
+ 
+Key technical pillars for modernising Digital Policing 
+Under the MoU, Protean eGov Technologies and UP Police will collaborate on the following key operational and 
+architectural domains: 
+ 
+ 
+1. DPI in a Box  
+Exploring possibilities to build a dedicated digital foundation based on open interfaces and vendor-
+neutral standards for policing. Reusable capabilities such as secure identity verification will support 
+multiple applications seamlessly.  
+2. Al & Process Re-engineering  
+Working towards developing Al-ready data infrastructure to empower fraud detection, predictive 
+analytics, automation, and data-driven decision support systems. Workflows will be modernized using 
+Al to boost speed and efficiency, complemented by joint workshops to identify primary use cases.  
+3. API-First & Microservices Architecture  
+Modular services connected through standardized APls will facilitate smooth integration and scalable 
+expansion of future applications with minimal disruption to existing operational systems.  
+4. Secure & DPDPA-Compliant Data Management  
+Establishing role-based and auditable access mechanisms for managing large-scale data in full 
+compliance with applicable laws and security protocols . Possibilities will be explored for securely 
+connecting departmental databases to detect duplicate records while implementing data protection 
+and consent management frameworks under the Digital Personal Data Protection Act (DPDPA) 2023 . 
+ 
+ 
+  
+ 
+ 
+Significant Milestone in Digital Governance 
+With nearly three decades of experience in digital governance and technology infrastructure in India, Protean 
+eGov Technologies has played a pivotal role in constructing national-scale systems ranging from capital market 
+modernization to taxation, pensions, digital identity, and financial inclusion. The company's participation in 
+modernizing the digital police framework of a major state like Uttar Pradesh lends special strategic value to this 
+partnership, fostering seamless synergy, enhanced data security, and elevated administrative efficiency across 
+systems. 
+ 
+Commenting on the MOU,  Mr. Rakesh Ramesh Dosi, Chief Business & Product Officer, said:  
+“When institutions build on a common foundation, they expand the reach of public services while remaining responsive 
+to local needs. We are proud to partner with the Uttar Pradesh Police to explore Digital Public Infrastructure (DP/) 
+approaches that can enhance the accessibility, efficiency, and responsiveness of citizen-centric policing services. This 
+collaboration aims to combine scalable technical foundations with the operational needs of modern policing while 
+maintaining sound governance and accountability. The service model launched in Uttar Pradesh has the potential to 
+serve as a reference model for future citizen-centric DP/ initiatives in policing." 
+ 
+ 
+About Protean eGov Technologies Ltd 
+Protean is India’s National Trust Architect. Over the past 30 years, it has been at the forefront of building citizen-
+scale Digital Public Infrastructure across taxation, retirals and identity services, aligned with India’s DPI framework 
+of open standards and protocols. Today, Protean works with enterprises across BFSI and other sectors to deliver 
+integrated, AI-led digital solutions spanning identity, verification, consent, documentation and compliance and is 
+taking India’s proven DPI model to global markets through DPI in a Box. 
+ 
+For more information, contact:  
+Pushpa Mani  
+Vice President – Head Investor Relations, ESG and CSR 
+M: +91- 9911 684123 
+E: pushpa@proteantech.in/ir@proteantech.in 
+ 
+ 
+ 
+ 

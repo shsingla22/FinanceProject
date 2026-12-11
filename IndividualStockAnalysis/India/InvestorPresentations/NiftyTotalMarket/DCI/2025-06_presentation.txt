@@ -1,0 +1,584 @@
+
+=== page 1 ===
+1
+Infotech And Communications Limited
+Result Update Presentation Q4 & FY25
+Your partner in building secure, customized intelligent networks
+=== page 2 ===
+2
+This presentation has been prepared by DC Infotech and Communication Limited (the “Company”) solely for information purposes and does not
+constitute any offer, recommendation or invitation to purchase or subscribe for any securities, and shall not form the basis or be relied on in
+connection with any contract or binding commitment what so ever. No offering of securities of the Company will be made except by means of a
+statutoryofferingdocumentcontainingdetailedinformationabouttheCompany.
+ThisPresentationhasbeenpreparedbytheCompanybasedoninformationanddatawhichtheCompanyconsidersreliable,buttheCompanymakes
+no representation or warranty, express or implied, whatsoever, and no reliance shall be placed on, the truth, accuracy, completeness, fairness and
+reasonableness of the contents of this Presentation. This Presentation may not be all inclusive and may not contain all of the information that you
+mayconsidermaterial.Anyliabilityinrespectofthecontentsof,oranyomissionfrom,thisPresentationisexpresslyexcluded.
+Certain matters discussed in thisPresentation may containstatementsregardingthe Company’s market opportunity and businessprospectsthatare
+individually and collectivelyforward-looking statements. Suchforward-looking statementsare not guaranteesoffuture performanceand are subject
+toknownandunknownrisks,uncertaintiesandassumptionsthataredifficulttopredict.Theserisksanduncertaintiesinclude,butarenotlimitedto,
+the performance of the Indian economy and of the economiesof various international markets, theperformance of the industry in India and world-
+wide, competition, the company’s ability to successfully implement its strategy, the Company’s future levels of growth and expansion, technological
+implementation, changes and advancements, changes in revenue, income or cash flows, the Company’s market preferences and its exposure to
+marketrisks,aswellasotherrisks.TheCompany’sactualresults,levelsofactivity,performanceorachievementscoulddiffermateriallyandadversely
+fromresultsexpressedinorimplied by this Presentation.The Company assumes no obligation to updateany forward-looking information contained
+in this Presentation. Any forward-looking statements and projections made by third parties included in this Presentation are not adopted by the
+CompanyandtheCompanyisnotresponsibleforsuchthirdpartystatementsandprojections.Disclaimer
+=== page 3 ===
+3
+highlightsQuarterly
+Financial
+
+=== page 4 ===
+4Management Comment
+“We are pleased to report a strong close to FY25, with robust revenue growth of 20.91% year-on-year, reflecting our
+continuedeffortstoexpandourcustomerbase,diversifyourproductportfolio,anddeepenourpresenceinkeymarkets.
+In Q4 alone, we delivered a sequential revenue growth of 28.71%, demonstrating sustained momentum across our
+networking and cybersecurity solutions. While margins were impacted in the quarter due to a combination of product
+mixandanincreaseinoperatingexpenses,ourfull-yearEBITDAmarginimprovedto4.69%,upfrom4.36%inFY24.This
+was driven by higher operating leverage, cost optimization initiatives, and a growing contribution from value-added
+offerings.
+Our top-performingbrandsandproducts, interms of revenue contribution, include Samsung, Netgear, Arborand D-Link
+which together account for a significant share of total revenue. Specifically, Samsung leads with a 39% revenue share,
+followed by Netgear 19%, Arbor 10%, D-Link 17%, and Zscaler 3%. These brands continue to be pivotal in driving our
+revenueandgrowth.
+During the year, DC Infotech & Communication Limited was once again recognized in the prestigious Financial Times–
+StatistarankingofHigh-GrowthCompanies Asia-Pacific2025,securingthe 267thposition —aremarkableachievement
+for third consecutive year. This recognition reinforces our consistent growth trajectory and leadership in the industry.
+Additionally, we successfully attained Zscaler Data Security Sales Specialization under Zscaler Partner Specialization
+Program, a testament to our advanced capabilities in delivering cutting-edge data security solutions. These milestones
+reflect our commitment to driving innovation, expanding our service offerings, and delivering enhanced value to our
+clientsandstakeholders.
+We remain committed to driving profitable growth and efficiency. With rising digital transformation across sectors, we
+see stronggrowthopportunities aheadandare actively expandingour productrange and partnerships tostay ahead in
+adynamicmarket.
+TheentireteamofDCInfotechhasbeeninstrumentalinbringingusthusfarandIexpressmysinceregratitudetoallthe
+stakeholdersfortheirsupportandtrust.”
+
+=== page 5 ===
+5Key updates
+Secures Spot in FT’s High-Growth Companies Asia-Pacific 2025 Ranking the Third Consecutive Year
+Recognized in the prestigious Financial Times – Statista ranking of High-Growth Companies Asia-Pacific 2025.
+The company secured the 267th position, marking the third consecutive year that DC Infotech &
+Communication Limited has been nominated in this esteemed ranking, reinforcing its sustained growth and
+industryleadership
+Successfully achieved the Zscaler Data Security Sales Specialization under the Zscaler Partner Specialization 
+program
+This specialization recognizes and differentiatespartnerswithadvanced capabilitiesin critical solution areas.By
+attaining this designation, DC Infotech & Communication Limited is now equipped to offer enhanced data
+security solutions focused on preventing data loss, ensuring compliance, consolidating security tools, and
+securingcloudenvironments
+=== page 6 ===
+6Q3 FY25 Y-o-Y% Q4 FY24 Q4 FY25 Rs. Cr
+134.19 154.59 172.72 Income from Operations
+0.00 0.00 0.00 Other Operating Income
+134.19 11.73% 154.59 172.72 Total Income from Operations
+121.88 142.35 159.23 Raw material
+2.36 2.66 2.64 Employee Cost
+2.48 2.83 3.89 Operating Cost
+126.72 147.85 165.76 Total Expenditure
+7.47 3.33% 6.74 6.96 EBITDA
+5.57% (33 bps) 4.36% 4.03% EBITDA  Margin %
+(0.15) 0.67 0.88 Other Income
+0.15 0.09 0.16 Depreciation
+1.77 1.55 2.11 Interest 
+0.00 0.00 0.00 Exceptional Item
+5.40 5.77 5.57 Profit Before Tax
+1.36 1.55 1.85 Tax
+4.04 4.21 3.72 PAT
+0.00 0.00 0.00 Other Comprehensive Income
+4.04 (11.78%) 4.21 3.72 Net Profit
+3.01% 2.73% 2.15% Net Profit Margin (%)
+2.92 (58 bps) 3.29 2.62 Basic EPS inRs.Revenue growth is mainly 
+on account of growth in Top 
+brands that contribute to 
+our revenue are Samsung 
+39%, Netgear 19%, D-Link 
+17%, Arbor 10% and Zscaler 
+3%
+EBITDA margins declined 
+due to increase in operating 
+expensesQ4FY25Financial Highlights
+
+=== page 7 ===
+7Y-o-Y FY24 FY25 Rs. Cr
+459.63 555.75 Income from Operations
+0.00 0.00 Other Operating Income
+20.91% 459.63 555.75 Total Income from Operations
+423.30 509.65 Raw material
+8.84 9.40 Employee Cost
+7.45 10.62 Operating Cost
+439.59 529.68 Total Expenditure
+30.12% 20.04 26.07 EBITDA
+33 bps 4.36% 4.69% EBITDA  Margin %
+1.03 1.44 Other Income
+0.56 0.55 Depreciation
+4.87 6.93 Interest 
+0.00 0.00 Exceptional Item
+28.10% 15.64 20.03 Profit Before Tax
+4.03 5.53 Tax
+11.61 14.50 PAT
+0.00 0.00 Other Comprehensive Income
+24.89% 11.61 14.50 Net Profit
+8 bps 2.53% 2.61% Net Profit Margin (%)
+12.72% 9.51 10.72 Basic EPS inRs.FY25Financial Highlights
+
+=== page 8 ===
+8Balance sheet Highlights
+As on 31st 
+March 2024As on 31st 
+March 2025Rs. Cr
+50.59 72.22 Equity
+13.00 14.18 Equity Share capital
+37.59 58.04 Other Equity
+0.00 0.00 Minority Interest
+0.39 0.59 Non-current liabilities
+0.10 0.21 Long term borrowings
+0.00 Deferredtax liabilities
+0.00 0.00 Other Long term liabilities
+0.29 0.39 Other Long term provisions
+156.73 173.61 Current liabilities
+37.51 50.68 Short Term Borrowings
+108.77 113.79 Trade Payables
+4.87 2.39 Other Financial liabilities
+1.33 0.94 Other Current liabilities
+0.13 0.16 Short-term provisions
+4.12 5.66 Current Tax liabilities (Net)
+207.71 246.43 Total Equities & LiabilitiesAs on 31st 
+March 2024As on 31st 
+March 2025Rs. Cr
+2.22 3.22 Non-current assets
+1.88 2.70 Property, Plant and Equipment
+0.00 0.00 Intangible Assets
+0.00 0.00 Non-current Investments
+0.34 0.51 Net Deferred Tax Assets
+0.00 0.00 Long-term loans & advances
+0.00 0.00 Other non-current assets
+205.49 243.21 Current assets
+58.74 71.41 Inventories
+126.41 131.09 Trade receivables
+12.44 23.36Cash, Cash equivalents & Bank 
+balances
+0.00 0.00 Bank Balances other than above
+0.92 1.34 Other Financial assets
+6.98 16.00 Other Current Assets
+207.71 246.43 Total Assets
+=== page 9 ===
+9
+168.90232.51359.63459.63555.75
+FY21 FY22 FY23 FY24 FY25Revenue (Rs. Cr.)
+PAT (Rs. Cr.) / Margin (%)
+2.204.017.0811.6114.501.30%1.72% 1.97%2.53% 2.61%
+0%1%1%2%2%3%3%
+0246810121416
+FY21 FY22 FY23 FY24 FY25
+5.297.3312.7220.0426.073.13%3.15%3.54%4.36%4.69%
+0%2%4%6%
+051015202530
+FY21 FY22 FY23 FY24 FY25EBITDA (Rs. Cr.) / Margin (%)
+Products
+81%Security S/W 
+& Services
+19%FY25 Revenue SplitAnnual Financial Highlights
+
+=== page 10 ===
+10ROE= Net Profit/ Net Worth, ROA= Net Profit/ Total Assets, RoCE= EBIT/(Shareholders fund + long term borrowing + short term borrowing-Non-current investment)
+Debt/Equity = Total Debt/Shareholders FundRoA (%) Debt/Equity (x)
+RoCE (%) RoE (%)
+17.83%23.96% 22.95%
+20.08%
+FY22 FY23 FY24 FY253.94%
+2.31%5.59% 5.88%
+FY22 FY23 FY24 FY25
+17.40%22.07% 23.25%21.90%
+FY22 FY23 FY24 FY250.93
+0.790.88
+0.74 0.70
+FY21 FY22 FY23 FY24 FY25
+Key Return Ratios
+=== page 11 ===
+11OverviewCompany
+=== page 12 ===
+12
+A leading network and security solutions provider
+Headquartered in Mumbai
+Enabling the secured digitization journey of Indian enterprises
+Business Model
+DC Infotech promotes innovation of new services –networking , data   
+security, cyber security, network surveillance, unified communication, 
+digital signage, wireless, firewall among other solutions & services
+Widespread Geographical Reach
+Pan-India reach with a strong presence in Western India with strategically 
+located warehouses
+Strong technology tie-up with more than 12+ Business Partners
+75 + Mid & Large enterprise customers across country
+Strong Sales Team 
+Operates with channel network of more than 1,600 channel partners
+Sales representatives in Delhi, Kolkata, Bangalore, Chandigarh, Indore, 
+Pune, Rajkot, Guwahati, Lucknow, Bhubaneshwar & Jaipur
+At a Glance
+Architect of complete & customized Secured Intelligent Networks
+=== page 13 ===
+13
+Network Solutions
+Network Performance 
+ManagementApplicationPerformance 
+Management
+AV/IT Connectivity & 
+ManagementDDoS & Cyber Security Information Security
+Digital SignageUnified Communication
+& Collaboration..With customized solutions offered
+
+=== page 14 ===
+14WholeTime 
+DirectorNon –Executive 
+DirectorIndependent 
+DirectorIndependent 
+DirectorManaging Director
+Independent 
+Director
+Mr. Chetankumar Timbadia Mr. Devendra Sayani Mr. Jayeshkumar Sayani Mr. Chandrashekar Gaonkar Mrs. Lipee Vasani Mrs. Sneha Satyuga
+Graduated with a 
+degree of Bachelor 
+of Engineering 
+(Computer 
+Engineering) from 
+the Ramrao Adik 
+Institute of 
+Technology, New 
+Bombay
+Over two decades 
+of experience in 
+Information 
+technology (IT) 
+sectorGraduated with a 
+degree of Bachelor 
+of Engineering 
+(Electronic 
+Engineering) from 
+the Ramrao Adik 
+Institute of 
+Technology, New 
+Bombay
+Heads marketing 
+and commercial 
+relationship 
+management 
+departments of the 
+CompanyGraduated with a 
+Degree of Bachelor 
+of Commerce from 
+University of 
+Mumbai
+Experience in 
+execution and 
+management of 
+wide variety of 
+projects and to 
+guide Management 
+in formulation of 
+Business StrategiesCompleted FCA in 
+1987 and has over 
+three decades of 
+experience especially 
+in Finance
+Former CFO at D-Link 
+India Ltd and Head of 
+Finance at CMS Traffic 
+Ltd
+Experience in Finance, 
+Audit, Administration, 
+HR and ERP 
+implementation, 
+among othersHolds a degree of 
+Chartered Accountant 
+from Institute of 
+Chartered Accountant 
+of India
+Vast experience in 
+MIS Reporting, 
+Planning of Funds for 
+disbursement of 
+expenses, Preparation 
+of CMA data for CC 
+Renewals, Budgeting 
+of Incomes and 
+Expenses, strategic 
+planning, Debtors 
+Ageing AnalysisCompleted her 
+graduation in 
+Bachelor in Financial 
+Markets from 
+University of Mumbai 
+and MBA in Marketing 
+from Balaji Institute of 
+Management and 
+Resource 
+Development
+Vast experience and 
+expertise in strategic 
+planning, 
+procurement and 
+ManagementExperienced Board of Directors
+
+=== page 15 ===
+15Key Strengths 
+Brand Image
+Established as a trusted Solution Partner 
+for OEMs over the years
+Comprehensive range of product offerings
+Established as a trusted Solution Partner 
+for OEMs over the years
+Widespread geographical reach
+Pan-India presence with Offices and 
+Warehouses in strategic locations
+Credit control and prudent risk
+management practices
+Dedicated team for risk and credit 
+managementEnd-to-end networking & Security solutions with a strong 
+Customer Support
+Value-added services include designing, POC, implementation 
+and Pre & Post support
+Long term vendor/client relationships 
+Relationship with over 12 vendors, with 
+several associations of over 10 years
+Robust IT infrastructure and sophisticated
+Management Information Systems (MIS)
+Choice of quality products that are relevant 
+to modern IT security systems and needs
+Logistics capabilities
+Warehouses across India ensure easy access and high 
+penetration in market
+End-to-end logistics and own door delivery infrastructure 
+enable time-and cost-efficient delivery
+
+=== page 16 ===
+16
+OpportunityIndustry
+
+=== page 17 ===
+17
+Accelerating Growth Amid Digital 
+Transformation
+Global IT Hardware Market size is estimated at USD 141.15 billion in 2025, 
+and is expected to reach USD 206.05 billion by 2030, growing at a CAGR of 
+7.86% during the forecast period (2025-2030)
+Indian IT Hardware Market size is estimated at USD 21.17 billion in 2025, and 
+is expected to reach USD 29.84 billion by 2030, growing at a CAGR of 7.10% 
+during the forecast period (2025-2030)
+Increasing digitization of the public sector is a significant driver for IT 
+hardware market. Governments worldwide recognize benefits of digital 
+technologies and are implementing various initiatives to enhance their 
+service delivery, improve efficiency, and provide better citizen-centric 
+solutions
+In addition, with the surge in demand for hardware security module, several 
+companies have expanded their current product portfolio to continue with 
+the rising demand in the market
+Source: https://www.mordorintelligence.com/industry-reports/global-it-hardware-market/market-size
+https://www.mordorintelligence.com/industry-reports/india-it-hardware-market/market-sizeGlobal IT Hardware Market (USD Bn)
+141.15206.05
+FY25 FY30P
+India IT Hardware Market (USD Bn)
+21.1729.84
+FY25 FY30P
+=== page 18 ===
+18
+Data Centres -markets on a roll 
+India's data center capacity is projected to increase by 66% by 2026,
+with an addition of 604 MW over the next two and a half years. This
+expansion is expected to attract $4 billion in investments and add
+over7.3millionsq.ft.ofinfrastructure
+DrivingForces
+Adoption of Artificial Intelligence (AI)
+5G Rollout
+Cloud Computing
+EmergingHubs
+Navi Mumbai leads market with potential demand reaching800 
+MWin a few years
+Chennaiand other regions are also experiencing significant 
+growth, driven by submarine cable connectivity to global hubs 
+like Singapore and Europe
+GlobalInvestments
+Partnerships like Colt DCS-RMZ and Princeton Digital-Mindspace
+are driving investments, positioning India as a key hub for 
+hyperscale and enterprise-level data centersGlobal Data Center Market Size (USD Bn)
+341.80622.40
+FY24 FY30P
+Source: PS market researchGrowth of Data Center in India (Rs. Bn) / MW
+3615858561,1861,5782,039
+7221,1691,7122,3713,1544,076
+FY23 FY24 FY25 FY26 FY27 FY28
+Investment Capacity
+=== page 19 ===
+19
+Cyber Security market 
+The global cyber security market size is projected to grow from USD 
+190.4 billion in 2023 to USD 298.5 billion by 2028 at a CAGR of 9.4% 
+during the forecast period.
+As technology becomes increasingly deployed into daily lives, 
+businesses, and governments, the importance of cyber security 
+cannot be overlooked. The cyber security market plays a pivotal role 
+in addressing these evolving threats and safeguarding digital assets.
+Numerous factors such as rising cyber threats, data privacy 
+regulations, digital transformation, technological advancements, 
+data breaches and privacy concerns and many others could drive the 
+growth of the cyber security market.
+Source: https://www.precedenceresearch.com/cyber-security-market
+Revenue in the Cybersecurity market is projected to reach 
+US$183.10bn in 2024 and is expected to show an annual growth rate 
+(CAGR 2024-2028) of 10.56%, resulting in a market volume of 
+US$273.60bn by 2028.
+Source: https://www.statista.com/outlook/tmo/cybersecurity/worldwide
+Cyber Security market Size ( USD Billion) 
+Growth Drivers
+Increased target based cyberattacks drawing operational 
+disruptions
+Rising need for protecting business assets from growing threats
+Cybersecurity Mesh Architecture (CSMA) facilitating security 
+infrastructure
+Rising IoT trends and growing need for automated cybersecurity
+Growing demand for security setups to prevent cyber threats in 
+organizationshttps://www.marketsandmarkets.com/Market-Reports/cyber-security-market-505.html
+=== page 20 ===
+20
+Opportunity in GCC Command Center 
+Indian GCC Industry to Hit $100 b by 2030
+India'sGlobal CapabilityCentres(GCC)areontracktobecomea$100billionindustry
+by2030, employing over 2.5 million professionals, as per a report titled ‘India's GCC
+Landscape: A Strategic Pathway for Mid-Sized Aspirational Corporations to Scale
+Beyond’. India is home to more than 1,700 GCCs, which collectively generate
+approximately$64.6billioninannualrevenue,reportadded
+Companies establishing GCC operations in India benefit from a multifaceted risk
+diversification strategy. This approach not only shields them from regional
+disruptions,butalsofosterscollaborationandsupportsuninterruptedoperations.
+Bengaluru leads as India’s top GCC hub, housing 36% of the workforce in FY25,
+driven by its high-tech sector (37%), BFSI (21%), and manufacturing (10%).
+Hyderabad contributes 14%, excelling in cloud computing, AI, cybersecurity, and
+blockchain. Mumbai and Pune account for 31%, led by high-tech and automotive
+industries, while Delhi-NCR contributes 22%, focusing on oil and gas, AWS, IoT, and
+dataanalytics1480165018482019220123852558
+FY23 FY24 FY25 FY26 FY27 FY28 FY29Number of GCCs in India
+Source: HFS Research estimates, 2024 19.446.0110.0
+FY15 FY23 FY30EIndian GCC market size (USD bn)
+Source: Zinnov, Emkay Research 
+https://www.business-standard.com/industry/news/indian-gcc-industry-to-hit-100-billion-by-2030-generate-over-2-5-mn-jobs-124111800755_1.html
+https://www.hfsresearch.com/research/transforming-cost-optimizers-innovation-powerhouses/
+=== page 21 ===
+21
+AheadWay
+
+=== page 22 ===
+22
+Journey So Far
+2018 –Till Date1998-DC infotech Founded
+1999-Got D-Link sub 
+distribution
+2005-Top Gigabyte partner 
+in all India
+2008-Sonicwall premium 
+partner
+2009-Got Channel world 
+premier 100 award
+2010-Appointed D-Link 
+Distribution business2015 -Branch opened at 
+Ahmedabad
+2016-Upgraded to digital 
+signage platinum partner by 
+Samsung
+2017-Netgear National 
+value added distribution
+100 crore turnover achieved
+2017-Received Crisil Rating 
+MSE2
+2017-Netscout premium 
+partner
+2018-Upgraded to Zscaler 
+premium partner2019 -2022 2015 -2018 2023 –Till Date 1998 -2010
+2019-Delta emerging 
+partner
+2019-Listed on NSE Emerge 
+Board
+2021-Won many new 
+projects including from 
+Maruti Suzuki Gujarat & 
+Bluestar for Zscaler, & from 
+Tata Play for NetScout
+2022- Listed on Main BoardOpened new branch in Surat, India
+Ranks 13th in lndia's Growth Champions 
+2023 at Nation's Fastest Growing 
+Companies India
+Bags new orders from prestigious clients for 
+Netscout”
+Enters into a partnership with Array 
+Networks 
+Embarks on a Transformative Journey with 
+Arham Yuva Seva Group
+Ranked Fastest Growing Company in Asia-
+Pacific by Financial Times
+Recognized as RNM’s Strategic Connectivity 
+Trailblazer Partner
+Secures Spot in FT’s High-Growth 
+Companies Asia-Pacific 2025 Ranking the 
+Third Consecutive Year
+Successfully achieved Zscaler Data Security 
+Sales Specialization under Zscaler Partner 
+Specialization program
+=== page 23 ===
+23Building the future of secure, adaptive intelligent networks…
+… leading the transformation in the global networking industry
+Way Ahead
+Growing Product Portfolio in existing verticals
+›Increasing pocket share of existing and new solutions technologies like Software Defined-WAN, Cloud Security
+›Adding new high-growth-potential products in line with changes in technology trends 
+›Distributing revenue mix from multiple solutions to reduce dependence on oneForay into new verticals and business lines
+›Use core competencies developed in networking & security solutions, in other promising verticals
+›Value-added solutions would serve as key differentiator in other verticals –Data Centers and Security 
+operating CentersExploring new regions and geographies
+›Expand footprint across India to become nationwide player
+›‘Digital India’ initiative and 5G Networking Services enables huge 
+demand for Networking & Security
+
+=== page 24 ===
+24
+New Fast growing Opportunities –Data Centres &SOCs
+SOCs
+Empowering businesses with proactive, scalable, and 
+compliance-focused Security Operations Centers that stop 
+threats before they start.
+Proactive Protection Focus
+"Redefining security for corporate clients with 24/7, proactive 
+threat detection that stays one step ahead."
+Industry Customization Angle
+"Delivering tailored, industry-specific SOC solutions to meet the 
+unique security needs of modern businesses."
+Scalability and Compliance
+"Flexible, compliance-driven Security Operations Centers that 
+scale seamlessly with your business."
+ROI and Operational Efficiency
+"Transforming security from a cost center to a strategic asset 
+with data-driven, efficient SOC solutions."
+Local Expertise and Custom Support
+"Your trusted partner in delivering localized, adaptable security 
+operations for a global market."Data Centers
+1. Networking Solutions:
+Networking switches enable data transfer, cabling ensures 
+connectivity, routers manage external traffic, and connectivity 
+provides reliable backhaul to cloud services and the internet
+2. Enterprise Data Management:
+Data storage solutions provide secure storage for large 
+volumes of data, ensuring authorized access and 
+protection against corruption and ransomware attacks
+3. Security Solutions:
+Threat mitigation involves a comprehensive security stack 
+to protect against DDoS attacks, ransomware, and 
+accessibility threats
+=== page 25 ===
+25For further information, please contact: 
+Mr. Bhavesh Singh
+Company Secretary & Compliance Officer
+DC Infotech and Communication Ltd
+Website: www.dcinfotech.comMr. Rupesh Rege / Mr. Suraj Shinde
+Senior Account Manager
+Adfactors PR
+Website: www.adfactorspr.com
+THANK YOU

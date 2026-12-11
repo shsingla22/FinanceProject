@@ -1,0 +1,747 @@
+
+=== page 1 ===
+ 
+Meta Infotech Limited.                                            Phone 91 22 6937 2500 
+Unit # 118, 119, 1st Floor, Ackruti Star, Opp. Ackruti Centre Point, MIDC, Andheri (E), Mumbai – 400 093. India     Email: info@metainfotech.com  
+CIN No. L72100MH1998PLC117495                WWW.metainfotech.com  
+ 
+ 
+ 
+Date: November 11, 2026. 
+ 
+To  
+Corporate Relationship Dept 
+BSE Limited  
+Phiroze Jeejeebhoy Towers 
+Dalal Street Mumbai – 400001  
+Company Code:  METAINFO 
+Scrip Code: 544441 
+Sub: Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015 - Investor Presentation. 
+Dear Sir/Madam,  
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and 
+in continuation to our intimation dated November 5, 2026, please find enclosed a copy of Investor Presentation 
+for the half year ended September 30, 2026, for the earnings call scheduled to be held on Thursday, November 
+12, 2026. 
+ 
+You are requested to take the above information on record. 
+ 
+Thanking You 
+ 
+For Meta Infotech Limited 
+ 
+ 
+ 
+ 
+Mansi Sheth 
+Company Secretary & Compliance Officer 
+M. NO: A28359 
+ 
+Encl: As above 
+=== page 2 ===
+Investor Presentation
+H1FY27Meta Infotech Ltd
+=== page 3 ===
+Disclaimer
+This presentation  and the accompanying  slides  (the  “Presentation”),  has been  prepared  by Meta  Infotech  Ltd (the  “Company”),  solely  for  information  purposes  
+and do not constitute  any offer,  recommendation  or invitation  to purchase  or subscribe  for any securities,  and shall  not form  the basis  or be relied  on in connection  
+with  any contract  or binding  commitment  whatsoever . No offering  of securities  of the Company  will be made  except  by means  of a statutory  offering  document  
+containing  detailed  information  about  the Company .
+This Presentation  has been  prepared  by the Company  based  on information  and data  which  the Company  considers  reliable,  but the Company  makes  no 
+representation  or warranty,  express  or implied,  whatsoever,  and no reliance  shall  be placed  on, the truth,  accuracy,  completeness,  fairness  and reasonableness  of 
+the contents  of this Presentation . This Presentation  may  not be all inclusive  and may  not contain  all of the information  that  you may  consider  material . Any liability  
+in respect  of the contents  of, or any omission  from,  this Presentation  is expressly  excluded .
+Certain  matters  discussed  in this Presentation  may  contain  statements  regarding  the Company’s  market  opportunity  and business  prospects  that  are individually  
+and collectively  forward -looking  statements . Such  forward -looking  statements  are not guarantees  of future  performance  and are subject  to known  and unknown  
+risks,  uncertainties  and assumptions  that  are difficult  to predict . The Company’s  actual  results,  levels  of activity,  performance  or achievements  could  differ  
+materially  and adversely  from  results  expressed  in or implied  by this Presentation . The Company  assumes  no obligation  to update  any forward -looking  information  
+contained  in this Presentation . Any forward -looking  statements  and projections  made  by third  parties  included  in this Presentation  are not adopted  by the 
+Company  and the Company  is not responsible  for such  third -party  statements  and projections . The Company  and/or  its affiliated  companies  and/or  their  
+respective  employees  and/or  agents  have  no responsibility  or liability  (express  or implied)  whatsoever  and howsoever  arising  (including,  without  limitation  for any 
+claim,  proceedings,  action,  suits,  losses,  expenses,  damages  or costs)  which  may  be brought  against  or suffered  by any person  as a result  of acting  in reliance  
+upon  the whole  or any part  of the contents  of this presentation  and neither  the Company,  its affiliated  companies  nor their  respective  employees  or agents  
+accepts  any liability  for any error,  omission  or misstatement,  negligent  or otherwise,  in this presentation  and any liability  in respect  of the presentation  or any 
+inaccuracy  therein  or omission  therefrom  which  might  otherwise  arise  is hereby  expressly  disclaimed .
+2
+=== page 4 ===
+Table of Contents
+3
+Company
+Overview
+Financials
+ Key Growth
+Drivers
+Annexure
+
+=== page 5 ===
+Company Overview
+
+=== page 6 ===
+Meta Infotech – One of India’s Leading Cybersecurity Solutions Provider
+5•Founded  in 1998 , Meta  Infotech  is a leading  One -stop  Cybersecurity  
+Solutions  Provider  committed  to safeguarding  the digital  infrastructure  of 
+enterprises  across  India . 
+•Since  its strategic  transition  into the cybersecurity  domain  in 2010 , the 
+company  has evolved  into a trusted  partner  for organizations  seeking  
+comprehensive  protection  in an increasingly  digital  world . 
+•With  a strong  and growing  presence  diverse  industries  such  as Banking,  
+Capital  Markets,  NBFCs,  IT/ITES,  Insurance,  Cybersecurity,  Automobile,  FMCG,  
+Pharmaceuticals,  Real  Estate,  Manufacturing,  and Conglomerates,  Meta  
+Infotech  continues  to empower  enterprises  with  advanced,  scalable,  and 
+future -ready  cybersecurity  solutions . 318
+Employee 
+Strength
+91
+Active Domestic
+Clients
+Rs 78 Mn
+EBITDA in H1FY2715+ years 
+Industry Experience
+(Cybersecurity)
+5 cities
+Domestic
+Presence
+Rs 895 Mn
+Revenue in H1FY27
+12% & 18%
+~90%
+Experienced Team 
+with Core Technical 
+Expertise
+36
+Clients retained for
+3+ Consecutive years
+Rs 49 Mn
+PAT in H1FY27
+Rs 927 Mn
+Order Book as of 
+30th Sept 2026
+13
+ROE & ROCE in H1FY27 Awards received Meta Infotech offers an extensive portfolio of over
+15+ cybersecurity solutions and services, including: 
+Secure Access Service Edge (SASE), Database Security, 
+Endpoint Detection & Response (EDR/XDR), Cloud Security, 
+Identity Security, Application and API Security, Network and 
+Perimeter Security, and Managed Security Services. 
+=== page 7 ===
+Chairman and Managing Director’s Message
+6H1FY27 marks  an important  phase  in Meta  Infotech's  strategic  transition  towards  a 
+services -led cybersecurity  business . Our conscious  decision  to move  away  from  certain  
+lower -margin  product  sales  reflects  our focus  on improving  profitability  and enhancing  
+revenue  quality,  while  continuing  to strengthen  strategic  customer  relationships  through  
+our services . 
+We are encouraged  by the improvement  in profitability  and the early  contributions  from  
+our expansion  into key markets . The new geographies,  along  with our expanded  
+network  of technology  partners  and  broader  service  capabilities,  provide  a strong  
+foundation  for future  growth . 
+With increasing  enterprise  focus  on cybersecurity  amid  rapid  digitalisation  and AI 
+adoption,  we remain  committed  to expanding  our high -value  services  portfolio,  
+deepening  customer  relationships  and  driving  sustainable,  profitable  growth .
+ Mr. Venu Gopal Peruri
+
+=== page 8 ===
+VISION - 2029
+7Strengthen  Domestic  Presence  & Enhance  Global  footprint
+•Deepening  domestic  footprint  with  recent  entry  into Hyderabad,  Chennai,  Delhi,  and Bengaluru,  with  
+Pune  upcoming .
+•Accelerating  international  presence  in market  such  as Middle  East,  Australia,  USA & Europe
+500 + Employee  Strength  
+Strengthening  organizational  capabilities by scaling  the workforce  to 500+ by FY29. Venturing  into 
+cybersecurity  capabilities  across  Consulting,  MSS,  and AI-led services,  expand  market  reach  and invest  in 
+quality  resources,  which  will increase  our margins . 
+Built  for Scale
+•Driving  market  penetration  through  next -generation  cybersecurity  capabilities  including  AI Security,  
+Post -Quantum  Cryptography,  and Operation  Technology  security .
+•Expanding  capabilities  across  Identity  & Access  Management  (IAM)  and AI Security,  helping  enterprises  
+securely  adopt  AI through  comprehensive  services  covering  AI security  assessments,  LLM and GenAI  
+security,  data  protection,  governance,  risk management  and continuous  monitoring  to mitigate  
+emerging  threats  such  as prompt  injection,  data  leakage,  model  manipulation  and unauthorised  access .FY29 Outlook
+Profit After Tax   
+Up to 4x of 
+Fiscal 26 PAT
+₹
+=== page 9 ===
+Driving the Future Through High - Value Cybersecurity Services
+8As the cybersecurity  landscape  continues  to evolve,  our strategic  direction  is centered  on building  a scalable,  service -led business  model  
+focused  on long -term  value  creation,  profitability,  and  specialized  expertise .
+Going  forward,  the company  will increase  its focus  on cybersecurity  services  and solutions -driven  engagements,  while  maintaining  a disciplined  
+focus  on value -accretive  opportunities . This strategic  shift  is aimed  at strengthening  margins,  enhancing  client  relationships , and positioning  
+the company  as a trusted  long -term  security  partner  rather  than  a transactional  vendor .
+This strategic direction reflects the company’s commitment to creating a stronger, more resilient, and margin -accretive 
+cybersecurity business for the future.Future growth initiatives
+Expanding high -value cybersecurity service offerings across 
+consulting, managed security, threat monitoring, and enterprise 
+security transformation.
+Building deeper customer partnerships by delivering specialized 
+expertise, faster response capabilities, and tailored security 
+solutions.
+Reducing exposure to low -margin product deals that do not align 
+with the company’s profitability and strategic objectives.
+Strengthening operational efficiency and improving overall 
+business quality through a selective engagement approach.
+Focusing on sustainable and recurring revenue streams through 
+service -centric engagements.
+Invest in industry thought leaders to drive customer acquisitions
+₹
+=== page 10 ===
+Over 25 Years of Industry Experience
+91998 -2005
+2006 –20142015 -2020
+2021 -2026Foundation & Transition
+•1998 : Meta Infotech founded
+•2000 : Transitioned from a trading business model 
+to a solutions and services -oriented approach
+Recognition & Early Growth
+•2006: Awarded Biggest Partner award for Citrix
+•2009: Commenced providing cybersecurity solutions
+•2010: Strategic shift into the cybersecurity domain
+•2013: Rated among India’s best Solution Provider – Security at CRN 
+Xcellence  Awards
+•2014: Best Partner Authorized 2013 –14 at Bluecoat Partner SummitTransformation & Leadership
+•2015: Transitioned into a fully -fledged cybersecurity company; 
+executed largest Bluecoat proxy implementation at TCS
+•2019: Established in -house Infrastructure Cybersecurity training 
+institute
+Expansion & Excellence
+•2021: Awarded Industry Expert of The Year; Accops  Industry Expert 
+of the Year
+•2022: Opened Hyderabad branch; received Channel World Premier 
+Honoree – The Futuristic 100
+•2023: Secured biggest Zscaler  contract at ICICI Bank
+•2024: Honored with #Time2Leap National Award and Channel 
+Accelerator Award 2024 in Cybersecurity
+•FY25: Achieved strong financial metrics (ROE 33%, ROCE 38%)
+•FY26 : Onboarded 6 new Vendors
+
+=== page 11 ===
+Comprehensive Solutions & Strong OEM Partnerships
+10•Authorized reseller for global 
+cybersecurity OEMs
+•Partnerships covering product 
+licensing, subscriptions, and 
+professional services
+•Strategic collaborations 
+enhance product depth across 
+categories like SASE, XDR, 
+Cloud Security, and SIEM
+•OEMs leverage Meta’s 
+implementation expertise for 
+enterprise deployments, 
+leading to long -term managed 
+services.
+Click here to know Solutions Details (Slide-30)
+Click here to know Solutions Details (Slide -30)
+Secure Access Service Edge (SASE) 
+ Zscaler & Netskope 
+Database Security 
+ Imperva (Acquired by Thales) & Varonis
+Endpoint Detection & Response Security 
+ CrowdStrike, Broadcom & Palo Alto Networks
+Data Security 
+ Proofpoint & Rubrik
+Application Security 
+ F-5
+Cloud Security 
+ Zscaler & Palo Alto Networks
+Security Information And Event Management (SIEM)
+ Palo Alto Networks
+Identity Security 
+ Saviynt & Silverfort
+Network & Perimeter Security 
+ Palo Alto Networks, Cymulate , Security Scorecard
+Email Security 
+ Proofpoint & Broadcom
+Mirco Segmentation 
+ Colortoken
+Patch Management
+ IvantiAPI Security 
+ Kong
+AI Security 
+ Zscaler, Netskope, Wiz, QuilrAI  and Aurascape
+=== page 12 ===
+Services Offerings; Transition towards High Margin Business
+659
+236H1FY27Segmental Revenue Mix (Rs Mn)
+Segmental Result Mix (Rs Mn)
+8
+61H1FY2726%
+88%
+11Product
+Service
+% of TotalImplementation Services
+Deploying robust cybersecurity solutions in a phased manner
+Professional Services 
+Implementation service that is provided to the client on behalf of the OEM to 
+manage and optimize security measures, in deployment and implementation
+Sustenance Services
+Providing on -site ongoing support & improvements
+Managed Security Services
+Comprehensive monitoring and support for multiple cyber security 
+solutions & consultation services to end -customer
+Annual Maintenance Services
+Ensuring continuous protection and system efficiency
+Sharpening our focus on the margin -accretive Solutions Business to drive sustainable profitability.Training Services
+Established an in -house Cybersecurity Training Centre in 2019 to create a 
+consistent pipeline of skilled professionals.
+
+=== page 13 ===
+Diversified Presence Across Key Industries
+12*Includes IT/ITES, Cybersecurity, Insurance, Automobiles, Manufacturing, Pharmaceuticals, E -Commerce, FMCG, Real Estate, Hospita lity, Healthcare, Telecom and ConglomeratesThe Company  has a well-diversified  presence  across  
+industries,  and our client  base  includes  several  prominent  
+organizations  such  as:
+Banking (Rs Mn)
+8041,0661,5891,899
+477
+FY23 FY24 FY25 FY26 H1FY27
+Capital Markets (Rs Mn)
+138127158194
+168
+FY23 FY24 FY25 FY26 H1FY27
+NBFC (Rs Mn)
+ Others* (Rs Mn)
+58118128160
+60
+FY23 FY24 FY25 FY26 H1FY2784210313446
+191
+FY23 FY24 FY25 FY26 H1FY27
+
+=== page 14 ===
+Leadership Team
+13Mr. Venu Gopal Peruri
+ Mr. Mohammed Laeek   Golandaz
+Designation: 
+Whole -Time Director
+Education Qualification:
+Bachelor of Science (Information Technology)
+Experience:
+15+ years
+Mr. Rama Krishna Kishore Achuthani
+Designation: 
+Whole -Time Director
+Education Qualification: 
+Bachelor of Science (Computer Science)
+Experience:
+23+ yearsDesignation: 
+Promoter (Chairman & Managing Director)
+Education Qualification: 
+Bachelor of Science
+Experience:
+25+ years
+=== page 15 ===
+Management Team
+14
+Mr. Tapan Keskar 
+Designation: 
+Solution Architect, Mumbai
+Education Qualification: 
+Bachelor of Engineering (in 
+Electronics), Mumbai 
+University
+Experience :
+18+ years ( experience at 
+HDFC Bank, Sun Pharma & 
+Color Tokens)
+Joining Date:
+11th May 2026Mr. Ambrish Deshpande
+Designation: 
+Chief Operating Officer 
+(COO) & Chief Revenue 
+Officer (CRO)
+Education Qualification: 
+PG Diploma in Business 
+Administration
+Experience:
+31+ years (including 25+ 
+years with companies like 
+Symantec, Ironport -Cisco 
+MFE, Bluecoat, Netskope & 
+StackIdentity )
+Joining Date:
+6th October 2025
+Dr. Nishant Sawant
+Designation: 
+Director Managed Security 
+Services
+Education Qualification:
+Doctorate in Cyber Security
+Experience:
+26+ years
+Mr. Vikas Pandey
+Designation: 
+Director – IAM
+Education Qualification:
+PGDM (Marketing) B.Sc  
+Information Technology
+Experience:
+17+ years (12+ years in 
+Cybersecurity and Identity 
+Security with Pentagon 
+Systems, Network Techlab , 
+Inflow Technologies, and 
+Technosprout  Systems.)
+Joining Date:
+6th July 2026
+
+=== page 16 ===
+Awards & Accolades: Won 2 New Awards in H1FY27
+15Imperva
+APJ Data Security Partner 
+of the Year 2022
+Foundry (Channel World Premier) 
+Special Security Award
+Honoree 2022
+SME Channels (12th Channel 
+Accelerator Awards 2022) 
+Accelerator Award - Cyber Security
+Channel World Premier
+Honoree 2022
+The Futuristic 100
+Accops
+Industry Expert of 
+the Year 2021 
+Zscaler  
+India Partner of the Year 2023
+Zscaler
+ Service Partner of the Year
+(2025)
+M.Tech  (M-Reconnect 2023)
+Best Partner Western Region
+M.Tech  (M-Reconnect 2025)
+Best Value -Added Partner                 
+Western Region
+Honored with #Time2Leap National Award  
+for Best IT Services Company of the Year at 
+the MSME & Startup Innovation Summit - 4th 
+Edition for the year 2024
+All India Achievers Foundation
+“Outstanding Achievement Award for Excellence 
+in Secure Digital Transformation Solutions” 
+(July 2026)
+Felicitated for winning Channel 
+Accelerator Award 2024 in 
+Cybersecurity Category
+M. Tech Partner Conference 
+“Best Technical Partner of the Year 
+2025" and "Best Deal of the Year" 
+awards
+(July 2026)
+
+=== page 17 ===
+Segment Wise Revenue Trend
+16*Includes Data & Application Security, API & Cloud Security (CSPM, CNAPP, CASB, Cloud Risk Monitoring), Security Information & Event Management (SIEM), Identity and Network/Perimeter Security. Email Security
+**Includes Annual Maintenance Services, Training Services & Implementation Services
+Secure Access Service Edge (SASE)
+6209291,5861,673
+476
+FY23 FY24 FY25 FY26 H1FY27
+Database Security (DAM)
+158246
+145363
+102
+FY23 FY24 FY25 FY26 H1FY27
+Endpoint Detection & Response (EDR)
+46 54 64164
+27
+FY23 FY24 FY25 FY26 H1FY27
+Others*
+128
+100
+47137
+53
+FY23 FY24 FY25 FY26 H1FY27
+Sustenance Services
+5477123162
+109
+FY23 FY24 FY25 FY26 H1FY27
+Professional Services
+1 41123
+89 86
+FY23 FY24 FY25 FY26 H1FY27
+Managed Security Services
+17424945
+4
+FY23 FY24 FY25 FY26 H1FY27
+Others**
+61
+335068
+37
+FY23 FY24 FY25 FY26 H1FY27
+Products (Rs. Mn)
+ Services (Rs. Mn)
+=== page 18 ===
+Robust Track Record of Financial Performance
+17
+Net Revenue (Rs. Mn)
+1,0841,5212,1882,700
+895
+FY23 FY24 FY25 FY26 H1FY27
+EBITDA (Rs. Mn)
+94160246
+180
+78
+FY23 FY24 FY25 FY26 H1FY27
+PAT (Rs. Mn)
+65105143
+109
+49
+FY23 FY24 FY25 FY26 H1FY27
+Debt to Equity (X)
+0.39
+0.030.39
+0.12 0.08
+FY23 FY24 FY25 FY26 H1FY27
+Net Debt to Equity (X)
+0.04
+-0.170.37
+0.08 0.05
+FY23 FY24 FY25 FY26 H1FY27
+=== page 19 ===
+Key Growth Drivers
+
+=== page 20 ===
+Robust Growth in the Industry…
+19
+India’s Cybersecurity Market ($ Bn)
+USD 9 BnUSD 17 Bn
+2025 2030E~15% CAGR
+•India  cybersecurity  market  projected  to grow  from  USD  8.6 Bn in 2025  to USD  16.9 Bn by 
+2030 , at a 14.5% CAGR  
+•Growth  driven  by increasing  digital  adoption,  cloud  migration,  AI integration,  and  
+stricter  data  protection  regulations  (DPDP  Act)  
+•Rising  enterprise  focus  on Managed  Security  Services  (MSS),  cloud  security  and  AI-
+led threat  detection  
+•BFSI,  IT, Government,  Healthcare,  and Manufacturing  emerging  as key demand  verticals  
+•Increasing  cyber  threats  and ransomware  incidents  accelerating  spending  on 
+proactive  security  monitoring  and  consulting  services  
+•Strong  opportunity  for companies  offering  end -to-end  cybersecurity  solutions  across  
+consulting,  managed  services,  and  AI-driven  platforms  
+Source:  MarketsandMarkets  – India Cybersecurity Market ReportIndia Cybersecurity Market Opportunity
+=== page 21 ===
+..Meta Infotech will Capitalize on this Opportunity on the back of
+20•Focusing towards high 
+margin service business
+O/S Order Book(as of 30/09/26) : 
+•Robust Order Book of Rs 927 
+Mn, lower orderbook reflects 
+the Company's strategic shift 
+towards higher -margin, 
+value -added services and 
+profitable growth.Strengthening Presence Expertise
+•Office presence in Mumbai and 
+Hyderabad,  with recent 
+expansion into Delhi.
+•Commercial expansion into key 
+growth markets such as, 
+Chennai & Bangalore,  through 
+remote operations are 
+expected to drive stronger 
+revenue scale•In-house training centre  for 
+upskilling and internal talent 
+growth, this help us as there is a 
+talent crunch and maintaining 
+attrition at lower rates.
+•Internal talent augmentation 
+program for sustained growth 
+and innovation
+•More than 90% of employees 
+possess technical knowledge in 
+core business.Robust Order Book
+36%23%21%20%Sector -wise Break up
+Banking Capital Market
+NBFC OthersEnhancing Technological 
+Capabilities
+•Company added 2 new 
+capabilities including:
+✓Micro segmentation: 
+Enhances cybersecurity 
+defense by dividing the 
+network into smaller, isolated 
+segments.
+✓Identity and Access 
+Management (IAM) Solutions: 
+Ensures organizations to better 
+manage digital identities, 
+strengthen access controls, 
+enhance security 
+governance,and  address 
+evolving cybersecurity 
+requirements.
+MumbaiHyderabad
+Bangalore
+Chennai
+Delhi
+Office 
+PresenceRemote
+Operations
+=== page 22 ===
+Meta Training Centre: Building Cybersecurity Talent for Tomorrow
+21•In-house Capability & Talent Development Focus
+•Established an in -house Cybersecurity Training Centre in 2019 to create a 
+consistent pipeline of skilled professionals.
+•Focused on developing fresh talent and augmenting internal capabilities for 
+continuous improvement and organizational growth.
+•Training programs ensuring global standards in cybersecurity education.
+Meta In -house Training Institute 
+•Certified Cyber Security Specialist (CCSS) Program
+•Classroom Training: 1 Months
+•Lab Training: 2 Months
+•On-Field Training: 3 Months
+End-to-end structured program designed to build industry -ready cybersecurity 
+specialists.
+
+=== page 23 ===
+Financials
+
+=== page 24 ===
+Profit & Loss Snapshot - Highest Ever Revenue in FY26
+23
+Net Revenue (Rs. Mn)
+2,1882,700
+895
+FY25 FY26 H1FY27
+EBITDA (Rs. Mn)
+246
+180
+78
+FY25 FY26 H1FY27
+PAT (Rs. Mn)
+143
+10949
+FY25 FY26 H1FY27
+•H1FY27 Revenue : The moderation  in H1FY27 revenue  reflects  a conscious  strategic  shift  towards  a services -led business  model,  following  the decision  to discontinue  
+product  sales  to a leading  banking  client  to protect  margins . The Company  continues  to maintain  its strategic  cybersecurity  partnership  with  the client  through  its 
+services  offerings . Going  forward,  Meta  Infotech  remains  focused  on expanding  its high -value  cybersecurity  services  portfolio,  improving  revenue  quality  and driving  
+sustainable,  profitable  growth .
+•Improving  profitability : Despite  the moderation  in revenue,  the Company  reported  an improvement  in gross  margin  to 32.2% in H1FY27 from  16.8% in H1FY26. EBITDA  
+margin  also  improved  to 8.7% from  7.5%, reflecting  a conscious  shift  towards  higher -margin  cybersecurity  services  and a focus  on improving  revenue  quality
+•Newer  geographies : The Company's  expansion  beyond  Mumbai  is progressing  well,  with  new  client  additions  across  key markets  including  Chennai,  Bengaluru,  
+Hyderabad  and Delhi,  along  with  international  markets . These  markets  are beginning  to contribute  to business  growth  and offer  significant  headroom  for further  client  
+acquisition,  deeper  customer  relationships  and revenue  expansion  as the Company's  presence  scales .
+•Expanded  cybersecurity  service  capabilities : The onboarding  of 3 new  vendors  has strengthened  the Company's  service  portfolio  and enhanced  its ability  to offer  
+integrated  cybersecurity  solutions . As these  partnerships  mature  and business  volumes  scale,  the Company  expects  to derive  better  operating  efficiencies  and 
+improved  margins . 
+•Focus  on profitable  growth  and  revenue  quality : The Company  continues  to priorities  profitable  business  opportunities,  higher -value  cybersecurity  engagements  and 
+long -term  customer  relationships  over  lower  margin  product -led revenues . This approach  is expected  to support  sustainable  margin  improvement  and strengthen  the 
+overall  business  mix.
+•Order  Book  & Client  Additions : The Company  added  12 new  clients  across  sectors  and regions  during  H1FY27, while  maintaining  a quality  order  book  of Rs 927  Mn as of 
+September  30, 2026 , reflecting  its strategic  focus  on higher -margin,  value -added  services  and profitable  growth .
+=== page 25 ===
+Profit & Loss Highlights
+24Particulars (Rs. Mn) H1FY27 H1FY26 YoY H2FY26 HoH
+Revenue from Operations 895 2,101 -57% 599 49%
+Purchases of Stock in Trade 408 1,937 379
+Changes in inventories 199 -188 17
+Gross Profit 288 352 -18% 203 42%
+Gross Margin (%) 32% 17% 34%
+Employee Expenses 143 112 132
+Other Expenses 67 83 49
+EBITDA  78 158 -50% 23 246%
+EBITDA Margin (%) 9% 8% 4%
+Other Income 2 2 9
+Depreciation and Amortisation 9 12 13
+Finance Cost 6 8 12
+Prior Period Items 0 0 0
+Exceptional Item 0 0 0
+Profit Before Tax 65 140 -53% 7 807%
+Tax expenses 17 35 3
+Profit After Tax 49 104 -53% 4 1,010%
+PAT Margin (%) 5% 5% 1%
+=== page 26 ===
+Balance Sheet Highlights
+25Liabilities (Rs. Mn) Mar -23 Mar -24 Mar -25 Mar -26 Sept -26
+Equity Share Capital 8 8 176 189 189
+Reserves & Surplus 188 293 269 544 593
+Shareholders’ Funds 195 300 446 733 782
+LT Borrowings 3 5 32 0 0
+Provisions 6 8 14 17 19
+Deferred tax liabilities 
+(Net)4 3 2 0 0
+Other non -current 
+liabilities0 0 2 0 0
+Total Non -Current 
+Liabilities13 17 49 18 19
+ST borrowings 73 2 142 85 60
+Trade payables 475 244 98 395 92
+Provisions 0 0 0 0 0
+Other current liabilities 8 27 9 56 59
+Total Current Liabilities 556 273 249 536 211
+Total Liabilities 764 590 744 1,286 1,012Assets (Rs. Mn) Mar -23 Mar -24 Mar -25 Mar -26 Sept -26
+Property, plant & 
+equipment and 
+Intangible Assets169 167 174 156 155
+Investments 65 23 65 81 153
+Loans 100 135 138 138 94
+Other non -current 
+assets104 5 1 4 3
+Total Non -Current 
+Assets438 331 379 379 405
+Inventories 32 15 47 218 19
+Trade receivables 168 134 223 563 418
+Cash & cash 
+equivalents68 58 8 25 24
+Loans 58 53 88 102 146
+Other Current Assets 0 0 0 1 0
+Total Current Assets 326 260 365 907 607
+Total Assets 764 590 744 1,286 1,012
+=== page 27 ===
+Annexure
+
+=== page 28 ===
+Solution Offerings; Strong Relationships with Reputed OEMs
+27
+Cloud Security
+•CSPM: Cloud Security Posture Management, identify misconfigurations, enforce 
+security policies and ensure compliance 
+•CNAPP: Cloud -Native Application Protection secure applications developed and 
+deployed in cloud environments
+•CASB: Cloud Access Security Broker, automatically prevent sensitive data leakage, 
+stop malware and other threats, discover and control shadow IT, block risky 
+sharing, etc. 
+•Cloud Risk Monitoring: Detect anomalies, prioritize risks, and take corrective actions 
+to protect cloud assets
+Secure Access Service Edge (SASE)
+Integrates cloud native security technologies —SWG, CASB, ZTNA, and FWaaS  with 
+WAN to securely connect users, systems and endpoints
+Database Security 
+Includes DAM (Database Activity Monitoring) which protect databases from 
+unauthorized access and potential security threats on real time basis
+Endpoint Detection & Response Security 
+•EDR (Endpoint Detection and Response): Monitors and analyze endpoint behavior, 
+detecting suspicious activity and responding to threats in real time 
+•XDR (Extended Detection and Response): Protection, detection, and response by 
+analyzing data from the cortex endpoint and third -party data sources
+Data Security
+Safeguarding sensitive information, maintaining privacy, and ensuring 
+compliance with regulatory requirements
+Application Security 
+To protect web applications from various types of attacks by filtering and monitoring 
+HTTP/HTTPS traffic
+API Security 
+•API Gateway: Secure API ecosystem, improve performance, and ensure that APIs 
+are robust, reliable and compliant with security standards.
+•API Security: Crucial for protecting the integrity and confidentiality of data 
+exchanged through APIs
+Security Information And Event Management (SIEM)
+Helps in log management and centralization, security event detection and reporting, 
+and search capabilities
+Identity Security 
+Protect identities and access to resources within an organization to prevent 
+unauthorized access and data breaches
+Network & Perimeter Security 
+Safeguard the network perimeter serves as boundary between the internal network 
+and external environments
+Email Security 
+On-premise security solution or cloud -based service that provides inbound and 
+outbound protection
+=== page 29 ===
+Meta Infotech Ltd
+Name: Mansi Sheth
+Email: cs@metainfotech.com
+Phone: +91 22 69372500
+www.metainfotech.com  
+Stellar IR Advisors Pvt. Ltd.
+Suyash Samant | Hrithik Hattiangadi   
+suyash@stellar -ir.com  | hrithik@stellar -ir.com  
+022 62398024
+www.stellar -ir.com  
+Thank You

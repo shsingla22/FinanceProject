@@ -1,0 +1,664 @@
+
+=== page 1 ===
+Earnings Presentation: Q4 FY24 / FY24
+25thApril ,2024
+=== page 2 ===
+Confidential 2
+2Large Attack Threat Surface: 
+Due to constant technology 
+innovation and digital adoption
+Cybersecurity Risk 
+Management a 
+mainstream process
+Attacks growing in numbers 
+and intensity, one attack 
+every 39 seconds
+Cyber Security product 
+market deeply 
+fragmented
+Huge  losses to cyber 
+crimes
+Cyber Security talent 
+gap is a big 
+challenge
+225 Billion $ (130 Billion $ 
+in product) by 2025 
+Cybersecurity IndustryGeopolitical situation and 
+many other factors fuelling 
+Cybersecurity risks
+Global cyber security trends
+=== page 3 ===
+Confidential 3
+3
+Source: India Cyber Threat Report - DSCI|Seqrite% detections/Endpoints Detections
+•Total number of Malware detections = 290 mn
+•Total number of Ransomware detection = 0.74 mn
+•~ 70% of the total detections originate from top 10 
+affected states
+India Malware Landscape
+=== page 4 ===
+Confidential 4
+4India Malware Landscape – Subtypes
+In 2023, over 12.5% of detections (~49 million ) are attributed 
+to behavior -based components. Over the years, we can see 
+that behavior -based detections have increased. 2-3 attacks per month are detected on Android 
+mobiles. Android Detections 2023 Behavior Based Detections 2023
+Source: India Cyber Threat Report - DSCI|Seqrite
+=== page 5 ===
+Confidential 5
+5Our Purpose: Innovate to “simplify” securing digital experience.
+Secure
+ Simplify
+ Innovate
+Focus on grassroot research 
+and adoption of new techEase of manageability & 
+operations for the end 
+customersGetting the Job Done: 
+Staying one step ahead of 
+the threat actors to protect 
+our customers
+=== page 6 ===
+Confidential
+Our Journey so far
+62001 -052011 -162006 -10 2017 -19
+1993 -931996 -00
+2020 -232023 -24Protected 
+early 
+Generations 
+of PCs
+Secured PCs, 
+Network & Emails Ensured a safe 
+digital experience 
+for Individuals, 
+Businesses and 
+Government 
+Organizations
+Threat 
+protection 
+for Smart 
+Phones and 
+TabletsGlobal 
+Footprint, Foray 
+into enterprise 
+Segment with 
+SEQRITE , & 
+listed on BSE & 
+NSE
+Protecting 
+Data, 
+Transactio
+ns & 
+Cloud 
+transitionsFocus on 
+Innovative 
+AI driven 
+Protection
+•Onboarding of 
+a professional 
+CEO 
+•Brand refresh
+•Experience 
+Centre
+=== page 7 ===
+Confidential 7
+7This is Us! 
+Market Leader
+in IndiaProud Owners of 
+Seqrite Lab: Largest in 
+the countryProtecting 9 Mn 
+Active DevicesPioneer of 
+cybersecurity
+company in India1st Listed
+Cybersecurity
+company in India
+Patents
+ Prescence in 75+ 
+countriesProud Partners Collaborators
+with US bodies
+1000+ Cybersecurity 
+Professionals
+NIST & 
+AISIC
+
+=== page 8 ===
+Founded By the Visionaries
+A Visionary Founder and Leader, a Born Entrepreneur, 
+and an Exemplary Trailblazer , he has transformed Quick 
+Heal into a beacon of success and innovation in 
+theCybersecurity industry. His business 
+acumen hasconsistently driven Remarkable financial 
+performance, customer satisfaction, 
+market leadership making Quick Heal & SEQRITE the 
+preferred choice for customers globally.Dr. Sanjay Katkar : Co-Founder of Quick Heal 
+Technologies Limited, Joint Force, and Technology
+Powerhouse behind the company's journey. An 
+unmatched Cybertech  Mastermind,  who is relentlessly 
+shaping the company’s global technology strategy and 
+driving core research and development while pursuing 
+product innovation to fortify cyber security .
+8Dr. Kailash Katkar
+Managing DirectorDr. Sanjay Katkar
+Joint Managing Director
+=== page 9 ===
+Led by the Industry Experts
+AProminent Global Leader, and Distinguished 
+Cybersecurity Expert with a remarkable three -decade 
+journey transforming the cybersecurity
+and information technology for global brands
+His recent role was Global Chief Information Security Officer 
+and Business Head of the Cybersecurity Service Line at 
+Infosys Ltd. He was previously associated with reputed 
+organizations: HDFC Bank, Standard Chartered Bank & PWC.
+9Vishal Salvi
+Chief Executing Officer
+Anupama Katkar
+Chief of Operational 
+Excellence
+Deepak Mishra
+Head, Retail SalesAjit Zanjad
+VP & Head of DeliveryAnkit Maheshwari
+Chief Financial Officer
+Ashish Pradhan
+Chief Technical OfficerAshish Kadam
+Director, Government 
+Business
+Sudhanshu Tripathi
+Chief Marketing OfficerDr. Lalit Mohan
+Chief Product Officer
+Samuel Sathayjith
+Senior VP , Enterprise 
+Sales
+Swapna Sangari
+VP , People & Culture
+=== page 10 ===
+Confidential
+Confidential
+ 10Our Strategy & Way Forward
+=== page 11 ===
+Confidential
+Cybersecurity Market Landscape: Our Focused Play
+11Customer Segment
+Retail 
+ConsumersMicroSMBMid 
+MarketLarge 
+Enterprise
+Anti Virus
+Focused Customer SetEPS 
+          DLP
+EDR, Zero Trust Access
+XDR
+Cloud Sec, Data Sec
+SOC, MDR
+Data Privacy
+Threat Intelligence
+QH AV Seqrite  EPS
+Seqrite  DLPSeqrite EDR
+Seqrite ZTNASeqrite  MDR
+Seqrite  XDRSeqrite  Data Privacy
+Seqrite  Threat Intelligence
+Cybersecurity Needs
+Note: This is illustrative and not exhaustive representation of the industry
+=== page 12 ===
+Solving The Big Challenge
+29%
+71% 75%25%
+2020 2022
+Source: Gartner & Company estimatesAverage number of tools used by 
+Enterprises45+Organizations pursuing Security Vendor Consolidation
+India's only full -stack enterprise cybersecurity platform provider, to offer integrated, modular, scalable, 
+sentient and easy -to-deploy & operate solutionsPursuing consolidation Not Pursuing Consolidation
+12
+=== page 13 ===
+Through Our Integrated, Modular, Scalable CSMA architecture
+Centralized  Security  Management
+Security Labs -Threat Intelligence•Secure Remo te  
+User Access•Anti-Virus, EDR
+•Application control
+•IDS/IPS, DLP
+•Vulne rability
+Management•Mobile device
+Control
+•Enterprise
+Workspace
+forBYOD•Deep Visibility
+•Security Analytics
+•Threat Hunting
+•Orchestration•Data Classification 
+and Correlation
+•Compliance with Data 
+Privacy Regulations
+Data Discovery & 
+Classification Zero Trust
+Device Data UsersData Privacy Uniﬁed Endpoint
+EPP EMM              XDRUser Access
+13
+=== page 14 ===
+Confidential
+Confidential 14
+14Expanding Serviceable Operatable Market
+Increasing 
+Threats Expansion into 
+higher customer 
+segments
+New Products 
+launchedDPDP 
+EnforcementLevers of SOM Growth
+FY 23 FY 24 FY 25 FY 26 FY 271100 Cr1800 Cr3000 Cr3500 Cr4000 Cr
+Evolution of Serviceable Operatable Market
+Source: Market Research & Company Estimates
+=== page 15 ===
+Confidential
+ 1530 years of legacy
+Existing Relationships/NetworksProximity to the customers
+Largest Cybersecurity Lab in India
+Simple Integrated ArchitectureMake in India
+Government push
+Lack of Indian alternative
+Shift to consolidation
+Highly fragmented
+Low penetration
+Large and High growth market
+Access to more than 9Mn  end pointsHolistic p latformized  cybersecurity solutionOur Right to win Market OpportunitiesOur right to win
+
+=== page 16 ===
+Confidential
+Confidential
+ 16FY24 – Business Highlights
+=== page 17 ===
+Deconstructing Current Business
+80%20%
+Consumer Enterprise76%24%
+65%35%
+63%37%
+FY 2021 FY 2022 FY 2023 FY 2024
+Business mix continues to evolve as we pivot gradually to a holistic cybersecurity player protecting 
+the consumers as well as enterprises
+17
+=== page 18 ===
+Seqrite: Self Funded Cybersecurity Startup
+7388107119
+FY21 FY22 FY23 FY24
+Enterprise Segment RevenueFY16 FY23
+•Investments in EDR, 
+XDR, Zero Trust & 
+Data Privacy 
+products
+•Crossed 100 Cr in 
+revenueSMB 
+Market 
+Capture & 
+Leadership
+Foray into 
+enterprise
+Segment with
+SEQRITE 
+Endpoint 
+Security•Mid Market Capture
+•New Products starts 
+generating  revenue
+FY24
+18FY17 – 22
+=== page 19 ===
+Market Leaders: Indian Consumer Anti Virus Business
+▪30 years into existence
+▪Market leadership with over 30% in the Indian market
+▪Robust Sales & Distribution network in India 
+Revenue (INR Cr)
+121
+7786118
+H1 FY23 H2 FY23 H1 FY24 H2 FY24
+Current Scenario:
+▪Current penetration of paid AV in the country 20 -25%, while 
+the same in developed geos like US is ~50%.
+▪Headwinds visible in the segment since H2 FY23 which is 
+easing out gradually
+Our Approach:
+▪Focusing towards maintaining our market share 
+▪Drive consumer awareness in the geography in cybersecurity 
+specific domain
+Consumer Business
+19
+=== page 20 ===
+Confidential
+ 20Leadership Strengthening
+
+=== page 21 ===
+Confidential
+ 21Thought Leadership & Brand Strengthening
+Seqrite launches first
+“India Cyber Threat Report ” 
+with DSCI
+Threat Report launched
+by Shri S. Krishnan,
+Secretary, MeitY•v24 Launch
+•AISS 2023
+•ETCISO Data Protection
+& Privacy Summit
+•C0C0N Security & 
+Hacking Conference
+•ISMG Cybersecurity 
+Summit - Mumbai
+•DSCI Cybersecurity 
+Awareness Month•Simplification of Product 
+Nomenclatures
+•Favicon Launch•AV Test Top Product
+•Consortium Member
+of the US Artificial 
+Intelligence Safety 
+Institute
+•Quick Heal is certified as 
+one of the safest for 
+browsing & banking by 
+AV Labs, PolandBrand Building Brand Refresh Awards & RecognitionThought Leadership
+Experience Centre
+
+=== page 22 ===
+Confidential
+Seqrite Marketing  & Customer  Enagemen t
+Seqrite  Brand Refresh 
+CXO Junction – Seqrite Webinar on Threat 
+IntelligenceETCISO – Seqrite Webinar on Manufacturing 
+CybersecurityTata Tele Partner Video TestimonialXDR E -guide for Cybersecurity Leaders Awards: Next -Gen Cybersecurity Company: CXO Junction | Company of the Year: IT Voice
+22
+=== page 23 ===
+Confidential
+Confidential 23
+Strategic Alliance: Key to Our Growth Strategy 
+23
+Tata Tele Business Services :
+Partner for Seqrite product portfolio to their 
+customer base
+Syscom :
+Onboarded as Key distributor in the Middle East 
+for comprehensive Seqrite product portfolio
+EET:
+Preferred European distributor for cybersecurity 
+solutions
+Jio Book :
+Quick Heal AV pre bundling in the Jio Book 
+laptopOther Key Alliances through the Year
+About  M.Tech : M. Tech  Solutions  is a recognized  leader  in 
+cybersecurity  and network  performance  solutions,  with  a strong  
+presence  across  the Asia Pacific  region . Their  extensive  network  
+comprising  28 offices  in 15 countries  enables  them  to reach  a wide  
+audience . In India,  M. Tech  empowers  over  400 channel  partners,  
+facilitating  security  solutions  for more  than  3000  diverse  customers . Appointed M. Tech Solutions as Seqrite’s  Value -Added 
+Distributor (VAD)  for the Indian market, with the aim of 
+expanding Seqrite’s  footprint in India, particularly in the 
+Enterprise and Government sectors
+=== page 24 ===
+Confidential
+Confidential 24
+Awards & Recognitions
+24
+Quick Heal is certified as one
+of the safest for browsing & banking 
+by AVLab , Poland
+Quick Heal becomes a member of the 
+National Institute of Standards & 
+technology (NIST) AI Safety Institute 
+Consortium (AISIC)Quick Heal is certified the “ Product of 
+the year ”by AVLab , Poland
+
+=== page 25 ===
+Confidential
+Confidential
+ 25Financial Highlights
+=== page 26 ===
+Confidential
+Confidential 26
+26Revenue
+₹ 291.8  Cr
+Increased 5% YoYEBITDA
+₹ 17.6  Cr
+Increased 834% YoY
+Diluted EPS
+₹ 4.5
+Increased 293% YoYEnterprise Revenue
+₹119.5*  Cr
+Increased 12% YoYPAT
+₹ 24.2  Cr
+Increased 279% YoY
+Consumer Revenue
+₹ 204.4*  Cr
+Increased 3% YoYFY24 Financial  Highlights 
+*Based on gross revenues before adjusting for sales incentives
+=== page 27 ===
+Confidential
+Confidential 27
+Consolidated P&L
+27
+PARTICULARS Q4 FY23 Q3 FY24 Q4 FY24 FY23 FY24
+Total Revenue 49.3 81.9 80.0 278.1 291.8 
+Direct Cost 1.6 2.4 1.9 10.3 7.9 
+Gross Profit 47.7 79.6 78.1 267.8 283.9 
+Gross Margin 96.8% 97.1% 97.6% 96.3% 97.3%
+Operating Cost
+Research and Development 30.8 34.8 33.7 117.2 133.1 
+Sales and Marketing 23.4 21.0 20.5 88.3 80.2 
+General Administration 9.7 12.2 13.8 60.5 53.1 
+Total Expenditure 63.9 67.9 68.1 265.9 266.3 
+EBITDA (16.2) 11.6 10.0 1.9 17.6 
+EBITDA % -32.8% 14.2% 12.6% 0.7% 6.0%
+Depreciation 3.7 3.2 3.2 16.0 12.6 
+EBIT (19.9) 8.4 6.9 (14.1) 4.9 
+Other Income 10.1 4.2 6.8 22.1 21.4 
+Finance Cost -   -   (0.1) -   (0.1)
+Profit Before Tax (PBT) (9.8) 12.5 13.6 8.0 26.2 
+Tax (3.2) 2.5 (0.5) 1.6 2.0 
+Profit After Tax (PAT) (6.6) 10.1 14.0 6.4 24.2 
+PAT Margin -13.5% 12.3% 17.5% 2.3% 8.3%
+=== page 28 ===
+Confidential
+Confidential 28
+28Balance Sheet  as on 31st March,  2024
+EQUITY AND LIABILITIES Mar 31, 2023 Mar 31, 2024
+Equity
+Equity Share Capital 53.1 53.5
+Share application money pending 
+allotment- -
+Reserves and Surplus 366.6 383.5
+Total Shareholder Funds 419.7 437.0
+Non-Current Liabilities
+Net employee defined benefit liabilities 0.6 0.0
+Other Non Current  Liabilities 0.5 2.3
+Deferred tax liabilities (net) 0.5 0.0
+Total Non -Current Liabilities 1.7 2.3
+Current Liabilities:
+Trade and Other Payables 48.6 39.9
+Other Financial Liabilities 12.7 3.8
+Other Current Liabilities 10.0 14.0
+Net employee defined benefit liabilities 0.6 15.6
+Current tax liabilities (Net) - -
+Total Current Liabilities 71.9 73.3
+Total Equity & Liabilities 493.3 512.6ASSETS Mar 31, 2023 Mar 31, 2024
+Non-Current Assets:
+Property, plant and equipment 97.6 83.6 
+Capital work -in-progress 0.2 3.1 
+Intangible assets 2.8 1.5 
+Investment Property 24.1 31.6 
+Non-current financial assets
+Investments in Tax-Free Bonds, Subs & others  21.5 7.5 
+Other Financial Asset 0.8 0.8 
+Deferred tax assets (net) 0.0 3.4 
+Other Non Current  assets 23.0 17.4 
+Total Non -Current Assets 169.8 148.8
+Current assets:
+Inventories 4.5 2.8 
+Investment in Mutual Fund 176.2 182.5 
+Trade and other receivables 122.7 131.7 
+Bank Balances & Cash and Cash Equivalents 11.6 37.5 
+Investment in Fixed Deposit 0.3 0.3 
+Other Financial Assets 1.5 1.3 
+Other Current assets 6.8 7.8 
+Total Current Assets 323.5 363.8
+Total Assets 493.3 512.6
+All values are in INR Cr, unless otherwise stated
+=== page 29 ===
+Confidential
+ 29Serving the community responsibly
+Number of
+volunteers involved:
+1000 + 13  States:
+13L+  People Reached:
+=== page 30 ===
+Confidential
+Capital Market Data
+30Face Value 10.00
+Market Price 470.70
+52 Week H/L 600.00/127.35
+Market Cap (INR Mn) 25,190.11
+Equity Shares Outstanding (Mn) 53.52
+1 Year Avg. Trading Volume ('000) 431.67
+1 Year Avg. Net Turnover (Mn) 145.48Price Data (as of 31st March 2024)Shareholding Pattern (as on 31st March 2024)Stock Market Performance (as on 31st March 2024)
+-50%0%50%100%150%200%250%300%350%
+Apr-23 May-23 Jun-23 Jul-23 Aug-23 Sep-23 Oct-23 Nov-23 Dec-23 Jan-24 Feb-24 Mar-24
+Sensex Quick Heal-BSE
+Promoter  
+73%Other
+ 7%Public
+20%
+=== page 31 ===
+Confidential
+Disclaimer
+31Investor Relations Officer
+Mr. Deepak Kumar
+Deepak.Kumar01@quickheal.com
+ CIN No: L72200MH1995PLC091408
+www.quickheal.co.inQuick  Heal  Technologies  Limited
+No representation  or warranty,  express  or implied,  is made  as to, and no reliance  should  be placed  on, the fairness,  accuracy,  completeness,  or correctness  of the information  or opinions  contained  
+in this presentation . Such  information  and opinions  are in all events  not current  after  the date  of this presentation . Certain  statements  made  in this presentation  may  not be based  on historical  
+information  or facts  and may  be "forward -looking  statements"  based  on the currently  held  beliefs  and assumptions  of the management  of Quick  Heal  Technologies  Limited,  which  are expressed  in 
+good  faith  and in their  opinion  reasonable,  including  those  relating  to the Company ’s general  business  plans  and strategy,  its future  financial  condition  and growth  prospects  and future  
+developments  in its industry  and its competitive  and regulatory  environment .
+Forward -looking  statements  involve  known  and unknown  risks,  uncertainties,  and other  factors,  which  may  cause  the actual  results,  financial  condition,  performance,  or achievements  of the 
+Company  or industry  results  to differ  materially  from  the results,  financial  condition,  performance,  or achievements  expressed  or implied  by such  forward -looking  statements,  including  future  
+changes  or developments  in the Company ’s business,  its competitive  environment,  and political,  economic,  legal  and social  conditions . Further,  past  performance  is not necessarily  indicative  of 
+future  results . Given  these  risks,  uncertainties,  and other  factors,  viewers  of this presentation  are cautioned  not to place  undue  reliance  on these  forward -looking  statements . The Company  disclaims  
+any obligation  to update  these  forward -looking  statements  to reflect  future  events  or developments .
+This presentation  is for general  information  purposes  only,  without  regard  to any specific  objectives,  financial  situations,  or informational  needs  of any particular  person . This presentation  does  not 
+constitute  an offer  or invitation  to purchase  or subscribe  for any securities  in any jurisdiction,  including  the United  States . No part of it should  form  the basis  of or be relied  upon  in connection  with  
+any investment  decision  or any contract  or commitment  to purchase  or subscribe  for any securities . None  of our securities  may  be offered  or sold in the United  States,  without  registration  under  the 
+U.S. Securities  Act of 1933 , as amended,  or pursuant  to an exemption  from  registration  therefrom .
+This presentation  is confidential  and may  not be copied  or disseminated,  in whole  or in part,  and any manner .
+Valorem  Advisors  Disclaimer : 
+Valorem  Advisors  is an Independent  Investor  Relations  Management  Service  company . This Presentation  has been  prepared  by Valorem  Advisors  based  on information  and data  which  the Company  
+considers  reliable,  but Valorem  Advisors  and the Company  makes  no representation  or warranty,  express  or implied,  whatsoever,  and no reliance  shall  be placed  on, the truth,  accuracy,  
+completeness,  fairness,  and reasonableness  of the contents  of this Presentation . This Presentation  may  not be all-inclusive  and may  not contain  all of the information  that you may  consider  
+material . Any liability  in respect  of the contents  of, or any omission  from,  this Presentation  is expressly  excluded . Valorem  Advisors  also hereby  certifies  that the directors  or employees  of Valorem  
+Advisors  do not own  any stock  in personal  or company  capacity  of the Company  under  review .
+For further details, please feel free to contact our Investor Relations Representatives:
+Mr. Anuj Sonpal
+Valorem Advisors
+Email:  quickheal@valoremadvisors.com
+Tel: +91 -22-4903 9500
+ Company Secretary
+Mr. Sarang H Deshpande
+cs@quickheal.com 
++91-20-66813232
+=== page 32 ===
+Confidential
+ www.quickheal.com   |   www.seqrite.com ConfidentialSimplifying CybersecurityThank You
+32
+=== page 33 ===
+ 
+               FY24:  Quick  Heal  Technologies  Ltd. Delivers  Consistent  Profitable Growth  
+• Witnessed YoY Growth of  5% in Revenue and 9x EBITDA  
+• Staying True to its  Core Purpose,  Quick Heal Launches State -of-the-Art Customer 
+Experience Cent re at its Pune Headquarters  
+ 
+25th April  2024, Pune : Quick Heal Technologies Limited, a global cybersecurity solutions provider 
+catering to consumers and enterprises, reported its audited results for the quarter and the year ended 
+on 31st March  2024. 
+Key Financial Highlights  – FY24  
+• Revenue:  INR 291.8 Cr  
+• EBITDA:  INR 17.6 Cr  
+• PAT:  INR 24.2 Cr  
+• Proposed Dividend:  ₹3 per share  
+ 
+Commenting on the consistent business performance, Vishal Salvi, Chief Executive Officer, Quick Heal 
+Technologies Limited , said,  “We are  pleased to announce another strong quarter and profitable FY24, 
+driven by our unwavering focus on innovation and customer -centric solutions.  Towards that 
+commitment, we are happy to state that, our Board has approved further investment s in new solutions 
+and products to  strengthen  our portfolio.  As India's only full -stack cybersecurity provider, we are 
+witnessing good  demand across all sectors, positioning us for significant growth, particularly in the mid -
+to-large enterprise sector. We eagerly anticipate the enforcement of the recently announced DPDP Act 
+and are prepared to leverage our data classification solutions to support its implementation. Further 
+solidifying our commitment to shaping the global cybersecurity narrative, Quick Heal, including Seqrite, 
+our enterprise arm, ha s become a member of AISIC led by the Govt.  of U.S.A. Strategic enterprise 
+partnerships, such as with M Tech Solutions, have strengthened our presence in India, while 
+collaborations with Syscom in the Middle East region and EET in the European Union markets have 
+expanded o ur global reach.  Furthermore, o ur deliberate efforts in onboarding  industry veterans in to our 
+leadership  last fiscal year reaffirms  our commitment to strengthening our delivery capabilities . 
+Reinforcing excellence  and to deliver unparalleled customer experiences, we have inaugurated a state -of-
+the-art Customer Experience Center at our Headquarters in Pune today .”  
+ 
+Ankit Maheshwari, Chief Financial Officer, Quick Heal Technologies Limited , said, “Quick Heal delivered 
+a consistent performance in FY24, driving both revenue growth and profitability. We witnessed a 5% YoY 
+growth in Revenue and 9x EBITDA. Our recently launched new products are gaining traction among 
+customers, contributing to revenue growth in the  enterprise segments. Our R&D investments fueled 
+innovation, with Quick Heal version 24 becoming the first in India to receive AV -Labs Poland certification 
+for Safe Browser & Safe Banking, further bolstering consumer business growth. We are intensifying our 
+focus on enterprise engagement and leadership, while continuing to prioritize product  innovation and  
+enhancement, market expansion, and stakeholder value creation.  We have proposed a dividend of ₹ 3 
+per share in line with our dividend distribution policy .” 
+ 
+With some key leadership recruitments this year  including Chief Product Officer, Head of Delivery and 
+Head of Enterprise Sales , the company strengthened its team to continue to drive success, while the 
+product portfolio evolves in alignment with the  CSMA  architecture . Inauguration of  a Cybersecurity 
+Experience Centre  at company’s Pune Headquarters stands as a testament to their heavy focus on 
+=== page 34 ===
+ 
+innovation and R&D. Showcasing cutting -edge solutions, it offers visitors an immersive journey through 
+the realm of cybersecurity excellence. From state -of-the-art technologies to interactive displays, the 
+center highlights the company’s commitment to delivering unparalleled customer experiences. Visitors 
+can explore the latest advancements in cybersecurity, gaining insights into how Quick Heal and Seqrite 
+are shaping the global landscape of digital security , deep dive into their Make -in-India story and 
+achievements on a global scale.  This dynamic space serves as a hub for collaboration, education, and 
+inspiration in the field of cybersec urity. 
+ 
+Highlights  of the Year  FY24:  
+• Achieved  INR 291.8 Cr  Revenue  & INR 24.2 Cr  PAT for the year  FY24  
+• Proposed a dividend of ₹3 per share  
+• Becomes the only Indian cybersecurity firm listed as a U.S. Artificial Intelligence Safety Institute 
+Consortium Member  
+• Onboarded M. Tech Solutions , appointing them as a National  Distributor  
+• Added  over 200  Enterprise  Clients  for new  products  in FY24  
+• Signed MoUs with IIM Nagpur and National Forensic Sciences University  for in-depth  cybersecurity 
+research  
+• Inaugurated  cybersecurity experience centre to create a dynamic and  immersive exper ience  that 
+showcases  the jo urney of Quick Heal and Seqrite  
+• Released first ever “ India -focused  Seqrite Cyber Threat Report  2023” in  association  with the Data 
+Security Council of India (DSCI), highlighting the key insights and actionable recommendations  
+• Recruited  Ms. Swapna Sangari, as the Vice President for Peo ple & Culture ; Mr. Ankit Maheshwari, 
+as the Chief Financial Officer ; Mr. Vishal Salvi,  as the  Chief Executive Officer ; Mr. Ajit Zanjad,  as 
+Head  of Delivery ; Dr. Lalit  Mohan,  as the Chief  Product  Officer ; and Mr. Samuel Sathyajith , as Senior 
+Vice President for Enterprise Sales  
+• Detected over 623Mn (18% YoY growth) threats including 1.3 Mn ransomware (31% YoY growth)  with 
+approximately 9Mn Endpoints throughout  the year FY 24  
+• Impacted over 13 lakh lives through our CSR initiatives focusing on youth development, cybersecurity 
+awareness and primary healthcare  through the year  
+ 
+As a pioneer in the cybersecurity industry, Quick Heal Technologies Limited is committed to delivering 
+cutting -edge solutions that empower individuals, businesses & nations to safeguard their digital assets 
+and identities. With a strong focus on innovation, simplification,  customer -centricity along social 
+responsibility  to create  a positive  impact  on society  and the environment.  Quick  Heal  Technologies  Limited 
+believes that cybersecurity is not just a product, but a culture that needs to be embraced by all 
+stakeholders in the digital economy.  We are proud to be a leading Indian cyberse curity product 
+company and feel poised to secure the aspirations of the new  digital  India , fostering our nation ’s goal  of 
+Aatmanirbhar Bharat . 
+ 
+ 
+ 
+About  Quick  Heal  Technologies  
+Quick Heal Technologies Limited is a leading global cybersecurity solutions provider. Incorporated in the 
+year  1995,  with  a registered  office in  Pune,  it is an end-to-end cybersecurity  player  with  presence  in B2C, 
+B2B and B2G segments. Quick Heal’s portfolio includes solutions under the widely recognized brand 
+names ‘Quick Heal’ and ‘S eqrite ’. Backed by AI and patented technologies, the range of award -winning 
+=== page 35 ===
+ 
+solutions caters to endpoints, network, data, mobility and cloud. With a heavy focus on R&D and 
+innovation, the company aims to simplify security by delivering the best -in-class protection against 
+advanced cyber -threats to millions of its customers, enterprises and government organizations 
+worldwide.  
+For more  information  about  the Company,  please  visit our website  www.quickheal.co.in   

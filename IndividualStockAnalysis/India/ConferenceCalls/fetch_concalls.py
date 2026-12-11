@@ -85,8 +85,11 @@ CONCALLS_BLOCK_RE = re.compile(
 )
 LI_RE = re.compile(r'<li[^>]*>(.*?)</li>', re.DOTALL)
 DATE_RE = re.compile(r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})')
+# The transcript link is the anchor titled "Raw Transcript", whatever its
+# CSS class: screener.in has renamed the class (concall-link → button-chip)
+# and moved it before/after the href over time.
 TRANSCRIPT_RE = re.compile(
-    r'<a[^>]+class="concall-link"[^>]+href="([^"]+)"[^>]+title="Raw Transcript"',
+    r'<a\b[^>]*\bhref="([^"]+)"[^>]*\btitle="Raw Transcript"',
 )
 
 

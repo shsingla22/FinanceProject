@@ -1,0 +1,461 @@
+ 
+  
+ 
+ 
+ SecureKloud Technologies Limited
+(       )
+Ref: SK/CHN/202 4-25/E23 
+May 31, 202 4 
+National Stock Exchange of India Limited  
+Capital Market –  Listing, Exchange Plaza,  
+5th Floor, Plot No. C/1 G Block,  
+Bandra – Kurla Complex, Bandra (E),  
+Mumbai 400 051  BSE Limited  
+25th Floor, Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort  
+Mumbai 400001 
+EQ-SECURKLOUD – ISIN – INE650K01021  Scrip code: 512161 – ISIN – INE650K01021  
+ Dear Sir/ Madam,  
+Subject: Corrigendum to the Audited Standalone & Consolidate d Financial Results  
+Ref: Our earlie r letter no. SK/CHN/202 4-25/E20 
+We ha d submitted Audited Standalone & Consolidated Financial Results  for the quarter/year ended 
+March 31, 2024,  vide our letter dated May 30, 2024 . 
+ With respect to the above filing, we  had inadverten tly m issed to include the following point to the 
+note to Financial Results ( in both Standalone & Consolidated ):  
+ “The figures for the quarters ended March 31, 2024,  and March 31, 2023 are the balancing figures 
+between the audited figures for the year ended March 31, 2024 and March 31, 2023 and unaudited 
+year to date figures for the nine months ended December 31, 2023 and December 31, 2022 
+respectively, which were subject to lim ited review by the Statutory Auditors.”  
+ 
+The above point  has been included   in the notes and attached her ewith for your recor ds. 
+ 
+We also confirm th at ther e are no  changes in the figures . 
+ Thanking you,  
+Yours truly, 
+For SecureKloud Technologies Limited                                        
+                                                                                   
+Jayashree Vasudevan   
+Company Secretary and Compliance Officer  
+ 
+
+SECUREKLOUD TECHNOLOGIES UMITED 
+(formerly SK Miles Software Services Limited) 
+(CIN:L72300TN1993PLC101852) 
+Registered Office:No.37 & 38, ASV Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Chennai -600017 
+Audited Standalone Balance Sheet as at March 31, 2024 
+A ASSETS 
+I Non-current assets 
+Property, plant and equipment 
+Right-of-use assets 
+Financial assets 
+Investments 
+Loans 
+Non -Current tax assets (net) 
+Deferred tax assets (Net) 
+Total non-current assets 
+II Current assets 
+Financial assets 
+Trade receivables 
+cash and cash equivalents 
+Other financial assets 
+Other current assets 
+Current tax assets (net) 
+Total current assets 
+Total assets (I+II) 
+B EQUITY AND LIABILITIES 
+III Equity 
+Equity share capital 
+Other equity 
+Total equity 
+IV Non-current liabilities 
+Financial liabilities 
+Borrowings 
+Lease Liabilities 
+Provisions 
+Total non-current liabilities 
+V Current liabilities 
+Financial liabilities 
+Borrowings 
+Lease liabilities 
+Trade payables Particulars 
+Total outstanding dues of micro enterprises and small enterprises 
+Total outstanding dues of creditors other than micro enterprises and small 
+enterorises 
+Other financial liabilities 
+Other current liabilities 
+Provisions 
+Total current liabilities 
+Total equity and liabilities (III+IV+V) 
+Place : Chennai 
+Date: May 30, 2024 Asat 
+March 31, 2024 
+Audited 
+160.01 
+247.49 
+11,193.93 
+80.49 
+2.95 
+56.92 
+11,741.79 
+3,331.65 
+6.35 
+19.05 
+80.51 
+199.29 
+3,636.SS 
+15,378.64 
+1,670.53 
+6,264.60 
+7,935.13 
+3,173.21 
+97.14 
+214.46 
+3,484.81 
+1,632.40 
+191.11 
+22.76 
+68.27 
+596.15 
+1,390.70 
+57.31 
+3,958.70 
+15,378.64 1( in Lakhs 
+Asat 
+March 31, 2023 
+Audited 
+271.87 
+401.97 
+14,026.54 
+75.62 
+2.95 
+84.28 
+14,863.23 
+2,056.79 
+14.21 
+150.00 
+210.92 
+269.91 
+2,701.83 
+17,565.06 
+1,670.53 
+9,033.54 
+10,704.07 
+3,319.10 
+288.25 
+201.52 
+3,808.87 
+1,789.73 
+137.89 
+10.72 
+124.05 
+47.25 
+881.94 
+60.54 
+3,052.12 
+17,565.06 
+By Order of the Board 
+For and behalf of the Board of Di 
+' r'. ~ 
+Srinivas Mahankali 
+Whole-time director and Chief Business 
+DIN:01884823 
+SECUREKLOUD TECHNOLOGIES LIMITED 
+(formerly BK Miles Software Services Limited) 
+(CN:L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, AS/ Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Olennal • 600017 
+Statement of Audited Standalone Financial Results for the quarter and year ended March 31, 2024 
+r, in lakhs exceot EPSl 
+Quarter ended Year ended 
+ls.No Particulars March 31, 2024 December 31, 2023 March 31, 2023 March 31, 2024 March 31, 2023 
+Audited Unaudited Audited Audited Audited Refer Note 5 Refer Note 5 
+1 Income 
+Revenue from operations 1,039.32 1,070.79 1,162.58 5,022.92 5,930.71 
+Other income 11.02 11.02 (7.65) 50.41 176.89 
+Total income 1,050.34 1,081.81 1,154.93 5,073.33 6,107.60 
+2 Expenses 
+Employee benefits expense 1,055.39 731.61 920.55 3,652.93 4,408.20 
+Finance costs 122.20 125.73 131.46 508.11 526.89 
+Depreciation and amortization expense 67.92 69.09 72.68 281.52 276.24 
+Other expenses 180.44 72.47 121.11 534.98 1,168.64 
+Total expenses 1,425.95 998.90 1,245.80 4,977.54 6,379.97 
+3 Profit/Clo ss) before exceptional items and tax (1·2) (375.61) 82.91 (90.87) 95.79 (272.37) 
+4 Exceptiona l items (Note 4) (2,832.61) . (2,832.61) 
+5 Profit/(Loss) before tax (3-4) (3,208.22) 82.91 (90.87) (2,736.82) (272.37) 
+6 Tax expense 
+• Current tax (63.35) 13.83 (31.03) 15.33 
+• Tax related to previous period . . 
+• Deferred tax 5.48 17.67 3.78 29.11 0.94 
+7 Net profit/(loss) after tax for the period (5-6) (3,150.35) 51.41 (63.62) (2,781.26) (273.31) 
+8 Other comprehensive lncome/(loss) 
+Items that will not be reclassified to the statement of profit and Loss 
+Actuarial gain/(loss) on defined benefit obligation 8.03 (6.93) 10.51 (0.12) 
+Income tax relating to items that will not be 
+1.33 (5.51) 0.98 1.75 5.55 reclassified to the statement of profit or loss 
+Total other comprehensive income/( loss) (Net of tax) 9.36 (5.51) (5.95) 12.26 5.43 
+9 Total comprehensive income /(loss) for the period (7+8) (3,140.99) 45.90 (69.57) (2,769.00) (267.88) 
+10 Paid-up equity share capital [Face value of JNR 5/· each] 1,670.53 1,670.53 1,670.53 1,670.53 1,670.53 
+Weighted average number of equity shares for the purpose of calculating 3,34,10,605 3,34,10,605 3,32,29,509 3,34,10,605 3,32,29,509 Basic EPS 
+Weighted average number of equity shares for the purpose of cakulating 
+3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 Diluted EPS 
+Reserves (Other Equity) • excluding any revaluation reserve 6,264.60 9,033.54 
+11 Earnings per equity share (EPS) [Face value of INR 5/-each] 
+(a) Basic EPS (INR) (9.40) 0.14 (0.21) (8.29) (0.81) 
+(b) Diluted EPS (JNR) (9.40) 0.14 (0.21) (8.29) (0.80) 
+!not annualisedl I not annuallsedl rnot annuallsedl lannualisedl rannualisedl -
+~eJ.:'.RAO~~~ v ~~ '\~CHNo< 
+00 () \-1 <; <)BQ . 121. 1,100.., St, <? . ✓ / 
+~ T. Nagar, * ~ c1-1ENNAI ~I Chcnnai ~ \7. I * Tel : 2434363~ K3 ~ ~ ~ 0 FRN : 000956 ~ ~') -$ ~A ,t."f: y ·)~ o"' ~ ~ ~ 
+SECUREKLOUD TECHNOLOGIES UMITED 
+(formerly BK Mfles Software Setvtces Umlted) 
+(CJN:L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, ASV Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Chennal -600017 
+Statement of Audited Consolidated Anandal Results for the quarter and year ended March 31, 2024 
+Notes 
+The above conso!ldilted financial results for the quarter and twelve months ended March 31, 2:024, were reviewed by the audit committee and approved by the Board of Directors In its meeting held on May 30, 2024, In 
+line with Regulation 33 of the SEBI (Listing Obligatlons and Disclosure Requirements) Regulations 2015. Toe Statutory auditors of the Company have carried out an audit of the consolidated financial results and have 
+Issued an unmodified review opinion on the same In accordance with SEBI Circular No.CIR/CFD /CMDl/44/2019 dated March 29, 2019. Toe review report of the statutory auditors Is being flied with the National Stock 
+Exchange or India Limited ('NSE') and BSE ltd ('BSE') and Is also available on the Company's website. The Consolidated financial results have been prepared In accordance with applicable Indian Accounting Standards 
+as prescribed under Sectlon 133 of the Companies Act, 2013 read with Rule 3 of the Companies (Indian Accountlng Standards) Rules 2015, as amended, from time to time. 
+2 The Company operates In a slngle segment, I.e., "Information and Technology Services" and hence, does not have any addltlonal disclosures to be made under Ind AS 108 • Operating Segments. 
+3 The Company was In receipt of a SEBI adjudication order on September 14, 2022, alleging violation under SEBI (LODR) Regulations, 2015 and was Imposed a penally of INR 25 lakhs. Consequently, the Company filed 
+an appeal before Honble Securities Appellate Tribunal and as further directives were awaited as at March 31, 2023, the penalty amount of INR 25 lakhs was provided on a prudent basls during the year ended March 31, 
+2023. The final order In the said matter was passed by the Hon'ble SAT on July 12, 2023, wherein the penalty was reduced to INR 10 lakhs and accordingly the excess provision was reversed during the current financial 
+ye.1r. 
+4 The Management Identified a significant change in circumstances arising from the loss of a major customer within our step-down subsidiary, Oevcool lnc. Historically, this customer accounted for approximately 33% o 
+the Company's consolidated revenues. Based on the Impairment assessment, management provided a one-Ume write-off of INR 22.66 Crores from the value of the customer relatlonshlp and !NR 9.73 Crores from 
+Goodwill as of March 31, 2024. 
+5 Healthcare Triangle Inc, a step-down subsidiary of the Company raised approximately INR 16.60 Crores (USO 2 mllfion) during the quarter ended December 31, 2023, through the Issue of 15% Original Issue discount 
+Convertible Promissory Note, repayable/ convertible crver a period of 18 months. During the quarter ended March 31, 2024, the company repaid and conve.rted INR 6.23 Crores of loan Into equity. 
+6 The Company Incurred an operating cash loss of INR 34.90 Crores during the year (previous year INR 67.46 Crores). The company's continued operating losses raise substantial doubt about Its ability to continue as a 
+going concern. However, the company Is working to raise equity capital, rationalise costs to ma,ke the operations profitable. 
+7 The financial statements do not Include any adjustments that might result from the outcome of tllis uncertainty . Our opinion Is not modified In respect of the above matter. 
+8 The figures In the previous period financial results have been redasslfied to conform to the presentation of the current quarter financial results. These reclasslfica tlons have no effect on the previously reportl!d net 
+loss/profit. 
+9 The figures for the quarters ended March 31, 2024 and March 31, 2023 are the balancing figures between the audited figures for the year ended March 31, 2024 and March 31, 2023 and unaudited year to date figures 
+for the nine months ended December 31, 2023 and December 31, 2022 respectively, which were subject to limited review by the Statutory Auditors. 
+Place : Chennal 
+Date: May 30, 2024 By Order of tihe Board 
+For and behalf of the Board of Di 
+H-~ 
+Srinlvas Mahankali 
+WholMime director and Olief Business 
+DIN:01884823 
+SECUREKLOUD TECHNOLOGIES UMITED 
+(formerly SK Miles Software Services Limited) 
+(CIN:L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, ASV Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Chennai -600017 
+Audited Standalone Cash Flow Statement for the year ended March 31, 2024 
+Particulars 
+I. Cash flow from operating activities 
+Profit/(loss) for the period/year 
+Adjustments for: 
+Tax expenses 
+Finance costs 
+Depredation and amortisation expense 
+Loss on sale of property, plant and equipment (net) 
+Income on deposits and loans 
+Fair value gain on financial instruments 
+Net unrealised exchange gain/(loss) 
+Operating profit before working capital and other changes 
+Adjustments for (increase)/decrease in operating assets: 
+Trade receivables 
+Other non current financial assets 
+Other non current assets 
+Other current financial assets 
+Other current assets 
+Adjustments for increase/(decrease) in operating liabilities: 
+Trade payables 
+Provisions (non-current) 
+Provisions ( current) 
+Other current financial liabilities 
+Other current liabilities 
+Cash generated from operations 
+Net income tax paid (including interest paid there on) 
+Net cash flow from operating activities (A) 
+II. Cash flow from investing activities 
+Capital expenditure on property, plant and equipment 
+Proceeds from sale of property, plant and equipment 
+Investment made during the period/year 
+Interest received on fixed deposits 
+Net cash flow used in investing activities (B) 
+III. Cash flow from financing activities 
+Proceeds from issue of equity shares/warrants (including premium) 
+Borrowings taken during the period/year 
+Payment of lease liabilities (net) 
+Borrowings repaid during the period/year 
+Finance costs paid 
+Net cash flow from financing activities (C) 
+Net Increase/(decrease) in cash and cash equivalents (A)+ (8) + 
+(C) 
+Cash and cash equivalents at the beginning of the period/ year 
+Cash and cash ..,,uivalents at the end of the period/ vear 
+Place : Chennai 
+Date: May 30, 2024 For the year ended 
+March 31, 2024 
+<Audited) 
+51.35 
+44.44 
+508.11 
+281.52 
+(3.93) 
+(10.03' 
+871.46 
+(1,264.83) 
+(0.86) 
+0.00 
+130.95 
+130.41 
+(43.75) 
+12.94 
+7.27 
+383.00 
+508.77 
+735.36 
+55.29 
+790.65 
+(15.19) 
+{15.19) 
+(137.89) 
+(305.65) 
+(339.78) 
+{783.32) 
+(7.86) 
+14.21 
+6.35 (' in Lakhs) 
+For the year ended 
+March 31, 2023 
+(Audited) 
+(273.31) 
+0.94 
+526.89 
+276.24 
+(0.85) 
+(0.52) 
+(3.73) 
+{0,871 
+524.79 
+(693.51) 
+10.67 
+1.32 
+485.86 
+(149.14) 
+(19.03) 
+44.29 
+413.53 
+(115.05) 
+503.73 
+(26.61' 
+477.12 
+(133.44) 
+0.85 
+0.52 
+{132.07) 
+918.75 
+510.00 
+(125.85) 
+(1,139.74) 
+(508.16) 
+{345.00) 
+0.05 
+14.16 
+14.21 
+Srinivas Mahankali 
+Whole-time director and Chief BusineS'1olffi.cel:/ 
+DIN:01884823 
+SECUREKLOUD TECHNOLOGIES LIMITED 
+(formerly SK Miles Software Services Limited) 
+(CIN:L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, ASV Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Chennai -600017 
+Statement of Audited Consolidated Balance Sheet as at March 31, 2024 
+A ASSETS 
+I Non-current assets 
+Property, plant and equipment 
+Right-of-use assets 
+Goodwill 
+Other intangible assets 
+Financial assets 
+Other financial assets 
+Deferred tax assets (net) 
+Non current tax assets 
+Total non-current assets 
+II Current Assets 
+Financial assets 
+Trade receivables 
+cash and cash equivalents 
+Other financial assets 
+Current Tax Assets (net) 
+Other current assets 
+Total current assets 
+Total Assets (I +II) 
+B EQUITY AND LIABILITIES 
+III Equity 
+Equity share capital 
+Other equity Particulars 
+Equity attributable to owners of the company 
+Non Controlling Interest 
+Total Equity 
+IV Non-current liabilities 
+Financial liabilities 
+Borrowings 
+Lease liabilities 
+Provisions 
+Total non-current liabilities 
+V Current liabilities 
+Financial liabilities 
+Borrowings 
+Lease liabilities 
+Trade payables 
+(a) Total outstanding dues of micro enterprises and small 
+enterorises 
+(b) Total outstanding dues of creditors other than micro 
+enterorises and small enterorises 
+Other financial liabilities 
+Other current liabilities 
+Provisions 
+Total Current Liabilities 
+Place : Chennai 
+Date: May 30, 2024 (~ in lakhs) 
+Asat 
+March 31, 2024 
+(Audited) Asat 
+March 31, 2023 
+(Audited) 
+193.66 335.92 
+247.49 401.97 
+12,827.16 13,800.51 
+1,618.09 5,656.15 
+147.24 124.64 
+56.92 84.28 
+2.95 2.95 
+15,093.51 20,406.42 
+3,282.73 6,652.52 
+356.85 494.15 
+116.14 294.36 
+20.22 273.50 
+687.69 641.70 
+4,463.63 8,356.23 
+19 557.14 28 762.65 
+1,670.53 1,670.53 
+(2,272.48) 496.78 
+(601.95) 2,167.31 
+(997.15) 4,578.02 
+(1,599.10) 6,745.33 
+3,583.44 3,729.90 
+143.92 288.25 
+229.60 201.51 
+3,956.96 4,219.66 
+8,198.13 8,410.99 
+144.34 137.89 
+20.11 10.72 
+3,999.64 2,822.01 
+4,463.12 6,079.61 
+331.78 275.90 
+42.16 60.54 
+17,199.28 17,797.66 
+19,557.14 28,762.65 
+By Order of the Board 
+'\ <.c, (Jl,dr1 of the Board of Directors 
+<) -, S cr1EN t'{ • ~ 
+Srinivas Mahankali 
+e director and Chief Business Officer 
+DIN:01884823 

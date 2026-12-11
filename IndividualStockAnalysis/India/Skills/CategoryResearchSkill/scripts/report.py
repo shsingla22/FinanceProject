@@ -32,6 +32,8 @@ RISK_CODE = {"HIGH RISK": "H", "ELEVATED": "E", "WATCH": "w", "QUANT FLAG": "q",
 TIER_TITLE = {"pure play": "Pure plays", "core segment": "A named business line", "offering": "Part of a broader offering",
               "known, unconfirmed": "Named from general knowledge — no document on file to confirm",
               "likely member (mechanical)": "Likely members — mechanical placement, not read by the model"}
+EXCHANGE_WORDS = {"NSE": "NSE", "NSE-SME": "NSE Emerge (SME board)", "BSE": "BSE only", "BSE-SME": "BSE SME board"}
+ROUTE_WORDS = {"name": "its own name", "knowledge": "the reading model's knowledge", "nominated": "put forward"}
 OWN_WORDS = {"change_of_control": "change of control", "new_co_promoter": "new co-promoter",
              "promoter_exit": "promoter exit", "within_promoter_family": "hand-over inside the promoter family",
              "stake_change_no_control_change": "promoter stake change, control unchanged",
@@ -134,7 +136,7 @@ def _mgmt_facts(m: dict) -> dict:
         bits.append(OWN_WORDS.get(o["verdict"], o["verdict"].replace("_", " ")) + f" ({o.get('status', '')})")
     return {"covered": bool(m.get("covered")), "chief": chief, "cfo": cfo, "ownership": own,
             "history": m.get("history") or [], "summary": "; ".join(bits) if bits else
-            ("nothing in the window" if m.get("covered") else "not in the skill's run")}
+            ("nothing in the window" if m.get("covered") else "outside the skill's universe")}
 
 
 def _spin_facts(s: dict) -> dict:
@@ -168,6 +170,9 @@ def facts(sym: str, row: dict, rec: dict, uni: dict) -> dict:
     f = {
         "symbol": sym, "company": row.get("company", sym), "industry": row.get("industry", ""),
         "mcap_rank": (uni.get(sym) or {}).get("mcap_rank"),
+        "exchange": (uni.get(sym) or {}).get("exchange", "") or "NSE",
+        "onboarded": bool((uni.get(sym) or {}).get("onboarded")),
+        "outside_constituents": (uni.get(sym) or {}).get("source") == "onboarded",
         "tier": row.get("tier", ""), "basis": row.get("basis", ""), "what": row.get("what_it_sells", ""),
         "share": row.get("share_of_business", "not stated"), "why": row.get("why", ""),
         "evidence": row.get("evidence") or [], "confidence": row.get("confidence", ""),
@@ -365,8 +370,10 @@ def render_report(run: dict, out_dir: Path) -> str:
     n_members = len(fs)
     A(f"# {cat['name']} — category research")
     A("")
-    A(f"*Run {meta['run_date']} · universe: {meta['universe']:,} companies (NiftyTotalMarket ∪ the 1,250 largest by "
-      f"market cap) · members identified: {n_members} · identification: {ident['judge']} · analysis: "
+    disc = ident.get("discovery") or {}
+    A(f"*Run {meta['run_date']} · companies with documents in the stores: {meta['universe']:,}"
+      + (f" · listed companies searched for leads: {disc['listed']:,} (NSE, NSE Emerge, BSE)" if disc.get("listed") else "")
+      + f" · members identified: {n_members} · identification: {ident['judge']} · analysis: "
       f"{run['skills']['meta']['mode']}. Research tooling — not investment advice.*")
     A("")
     # ---- 1
@@ -382,9 +389,23 @@ def render_report(run: dict, out_dir: Path) -> str:
 
     def n_are(n: int, one: str, many: str) -> str:
         return f"**{n}** {one if n == 1 else many}"
+    if disc.get("ran"):
+        leads = disc.get("rows") or {}
+        fetched = disc.get("onboarded") or []
+        A(f"**Where the search looked.** The stores were built for the NiftyTotalMarket constituents and the 1,250 "
+          f"largest companies, and a category's specialists are often smaller than that. So leads were first sought "
+          f"among all **{disc.get('listed', 0):,}** companies on the NSE main board, NSE Emerge and BSE — by the "
+          f"company's own name, by the reading model's knowledge of the list, and from the names put forward for "
+          f"this category: **{len(leads)}** leads. "
+          + (f"**{len(fetched)}** of them had no document on file and were fetched into the stores in this run — "
+             f"statements, calls, annual reports, presentations and filings, from the exchanges and screener.in. "
+             if fetched else "None needed fetching in this run. ")
+          + "A lead decides nothing: each was then read and placed on its own documents (section 5 lists every lead "
+            "from beyond the stores and what became of it).")
+        A("")
     A(f"**How the list was built.** Every stored document of {meta['universe']:,} companies was swept for the "
       f"category's terms: **{mention}** companies use them somewhere; **{ident['queue']}** speak of the category in a "
-      f"way that could be a seller's, or were named by the reading model's own knowledge, and were read in full. Of "
+      f"way that could be a seller's, or were leads, and were read in full. Of "
       f"those, {n_are(c.get('pure play', 0), 'is a pure play', 'are pure plays')}, "
       f"{n_are(c.get('core segment', 0), 'runs it as a named business line', 'run it as a named business line')}, "
       f"{n_are(c.get('offering', 0), 'sells it as part of a broader offering', 'sell it as part of a broader offering')}; "
@@ -392,7 +413,12 @@ def render_report(run: dict, out_dir: Path) -> str:
       f"{n_are(read_out, 'turned out to be a buyer, a user or a victim of it', 'turned out to be buyers, users or victims of it')} "
       f"(section 5)."
       + (f" {n_are(c.get('known, unconfirmed', 0), 'more is', 'more are')} named from general knowledge with no "
-         f"document on file to confirm." if c.get("known, unconfirmed") else ""))
+         f"document on file to confirm." if c.get("known, unconfirmed") else "")
+      + (f" The reading model was not run for {c.get('likely member (mechanical)', 0) + c.get('possible member (mechanical)', 0)} "
+         f"of them: {n_are(c.get('likely member (mechanical)', 0), 'is listed as a likely member', 'are listed as likely members')} "
+         f"on the documents' own score, and "
+         f"{n_are(c.get('possible member (mechanical)', 0), 'is', 'are')} left as possible (section 5)."
+         if c.get("likely member (mechanical)") or c.get("possible member (mechanical)") else ""))
     A("")
     if not fs:
         A("**No company in the universe was identified as a member of this category.** Section 5 lists what was "
@@ -444,6 +470,10 @@ def render_report(run: dict, out_dir: Path) -> str:
         for f in group:
             A(f"**{f['company']} ({f['symbol']})** — {f['what'] or 'not described'}")
             A("")
+            if f["exchange"] != "NSE" or f["outside_constituents"]:
+                A(f"- *Listing:* {EXCHANGE_WORDS.get(f['exchange'], f['exchange'])}"
+                  + (" — outside the NiftyTotalMarket constituents; brought into the stores as a lead"
+                     if f["outside_constituents"] else ""))
             A(f"- *Size of this business:* {f['share']}")
             A(f"- *Why it is placed here:* {f['why']}" + (f" *(confidence: {f['confidence']})*" if f["confidence"] else ""))
             for e in f["evidence"]:
@@ -619,7 +649,8 @@ def render_report(run: dict, out_dir: Path) -> str:
             L += table(["Company", "Year read", "Change", "What happened"], hrows)
         nocov = [f["symbol"] for f in fs if not f["mgmt"]["covered"]]
         if nocov:
-            A(f"*Not in the skill's run (outside its universe on the run date): {', '.join(nocov)}.*")
+            A(f"*Outside the skill's universe — its run reads the NiftyTotalMarket constituents' filings only: "
+              f"{', '.join(nocov)}.*")
             A("")
         A("### 3.10 Spin-offs and restructurings (SpinOffSkill)")
         A("")
@@ -709,6 +740,42 @@ def render_report(run: dict, out_dir: Path) -> str:
     A("")
     A(", ".join(quiet) if quiet else "No company.")
     A("")
+    if disc.get("ran"):
+        leads = disc.get("rows") or {}
+        beyond = sorted((r for r in leads.values() if r.get("onboarding") or not r.get("in_stores")),
+                        key=lambda r: (r.get("tier") not in I.MEMBER_TIERS, r["symbol"]))
+        A(f"### Leads from beyond the stores ({len(beyond)})")
+        A("")
+        A("*Companies with nothing on file before a category run fetched them: where the lead came from, what "
+          "could be fetched, and where the company's own documents then placed it.*")
+        A("")
+        if beyond:
+            def got(r):
+                o = r.get("onboarding") or {}
+                if not o:
+                    return "not fetched"
+                names = {"profit_loss": "statements", "concalls": "calls", "annual_reports": "annual reports",
+                         "presentations": "presentations", "filings": "filings"}
+                yes = [names[k] for k in names if str(o.get(k, "")).startswith(("ok", "on file"))]
+                return ", ".join(yes) if yes else "nothing found"
+            L += table(["Company", "Listed on", "Lead from", "Fetched into the stores", "Placed as"],
+                       [[f"{r['symbol']} — {r['company']}", EXCHANGE_WORDS.get(r.get("exchange", ""), r.get("exchange", "")),
+                         ", ".join(ROUTE_WORDS.get(x, x) for x in r.get("routes", [])), got(r),
+                         r.get("tier") or ("not in the stores" if not r.get("in_stores") else "not a member")]
+                        for r in beyond])
+        else:
+            A("No company.")
+            A("")
+        if str(disc.get("onboard_status", "")).startswith("failed"):
+            A(f"*The fetch did not complete: {disc['onboard_status']}.*")
+            A("")
+        if disc.get("deferred"):
+            A(f"*Leads not fetched in this run: {', '.join(disc['deferred'])}.*")
+            A("")
+        if disc.get("not_listed"):
+            A("**Put forward, but not on the NSE or BSE lists:** "
+              + "; ".join(f"{r.get('name', '')} ({r.get('why', '')})" for r in disc["not_listed"]) + ".")
+            A("")
     know = ident.get("knowledge") or {}
     named = know.get("named") or {}
     A("### The second route: the reading model's own knowledge")
@@ -719,13 +786,15 @@ def render_report(run: dict, out_dir: Path) -> str:
         contra = sorted(s for s in named if rows.get(s, {}).get("tier") == "not a member")
         unc = sorted(s for s in named if rows.get(s, {}).get("tier") == "known, unconfirmed")
         only_docs = sorted(f["symbol"] for f in fs if f["symbol"] not in named and f["tier"] in I.MEMBER_TIERS)
-        A(f"Asked which companies of the universe it knows to sell in the category, without seeing any document, "
-          f"the model named **{len(named)}**. The documents confirm {len(agree)} as members"
+        A(f"Asked which companies it knows to sell in the category, from their names alone and without seeing any "
+          f"document, the model named **{len(named)}**. The documents confirm {len(agree)} as members"
           + (f" ({', '.join(agree)})" if agree else "") + f", place {len(edge)} at the edge"
           + (f" ({', '.join(edge)})" if edge else "") + f", and do not support {len(contra)}"
           + (f" ({', '.join(contra)})" if contra else "") + ". "
           + (f"{len(unc)} have no business document on file and are listed in section 2 as unconfirmed "
              f"({', '.join(unc)}). " if unc else "")
+          + (f"{len([s for s in named if s not in rows])} are not in the stores and were not read "
+             f"({', '.join(sorted(s for s in named if s not in rows))}). " if any(s not in rows for s in named) else "")
           + (f"The documents found {len(only_docs)} member{'s' if len(only_docs) != 1 else ''} the model did not "
              f"name ({', '.join(only_docs)})." if only_docs else "The documents found no member it did not name."))
     else:
@@ -746,6 +815,10 @@ def render_report(run: dict, out_dir: Path) -> str:
     A("")
     A(f"1. **The definition** ({cat['source']}): strong terms — {', '.join(cat['strong'])}"
       + (f"; supporting terms — {', '.join(cat['supporting'])}" if cat["supporting"] else "") + ".")
+    if disc.get("ran"):
+        A(f"   **Leads** from all {disc.get('listed', 0):,} listed companies (`ListedUniverse/listed_universe.csv`, built "
+          f"from NSE's main-board and Emerge lists and BSE's daily bhavcopy); a lead with nothing on file is fetched "
+          f"into the stores by `ListedUniverse/onboard_companies.py`, which calls each store's own fetcher.")
     st = meta.get("stores") or {}
     A("2. **The sweep**, mechanical and complete: " + "; ".join(
         f"{C.STORE_WORDS[s]} — {st[s]['documents']:,} documents of {st[s]['companies']:,} companies" for s in C.STORES
@@ -769,7 +842,12 @@ def render_report(run: dict, out_dir: Path) -> str:
       "as unconfirmed. Every number in sections 3 and 4 is a sibling skill's own record, unaltered; a skill that "
       "could not run is named above, not papered over.")
     A("")
-    A("**Limits.** The category's share of a company's business is given only where the company states it. "
+    A("**Limits.** A company can be found only if it is in the stores already or a lead points to it: a small "
+      "listed company whose name does not carry the category, that the model does not know and that nobody put "
+      "forward stays unseen. A BSE-only company has no filings feed here (NSE's is the one this environment "
+      "reaches), and the management-change and spin-off skills read only the constituents' filings, so a company "
+      "from beyond them shows as outside those skills' universe. "
+      "The category's share of a company's business is given only where the company states it. "
       "Ratings describe the whole company, not its category business — for a member for whom the category is one "
       "line among many, the rating is mostly about the rest. The stored filings reach back to "
       f"{meta.get('filings_from', 'the start of the store')}; statements and calls are as fresh as the stores.")
@@ -786,7 +864,7 @@ def company_block(f: dict, out_dir: Path, brief: bool) -> list[str]:
     if brief:
         A(f"### {f['company']} ({f['symbol']})")
         A("")
-        A(f"*{f['tier'].capitalize()} · {f['industry'] or 'industry not tagged'}"
+        A(f"*{f['tier'].capitalize()} · {f['industry'] or EXCHANGE_WORDS.get(f['exchange'], 'industry not tagged')}"
           + (f" · market cap ₹{num(f['mcap_cr'])} cr" if f["mcap_cr"] else "")
           + f" · full record: [companies/{f['symbol'].replace('&', '_')}.md](companies/{f['symbol'].replace('&', '_')}.md)*")
         A("")
@@ -1010,14 +1088,15 @@ def write_all(run: dict, evidence: dict, out_dir: Path) -> dict:
     rows = run["identification"]["rows"]
     with open(out_dir / "_members.csv", "w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["symbol", "company", "industry", "tier", "basis", "confidence", "what_it_sells", "share_of_business",
+        w.writerow(["symbol", "company", "exchange", "industry", "tier", "basis", "confidence", "what_it_sells", "share_of_business",
                     "rating", "grade", "business_quality", "multibagger_fit", "risk_safety", "relative_to_index",
                     "last_year_rating", "change", "direction", "strong_patterns", "likely_patterns", "high_risks",
                     "elevated_risks", "financial_resilience", "vs_index", "darvas_signal", "last_close", "price_as_of",
                     "management_change", "restructuring", "market_cap_cr", "pe"])
         for f in fs:
             d = f["darvas"]
-            w.writerow([f["symbol"], f["company"], f["industry"], f["tier"], f["basis"], f["confidence"], f["what"],
+            w.writerow([f["symbol"], f["company"], f["exchange"], f["industry"], f["tier"], f["basis"], f["confidence"],
+                        f["what"],
                         f["share"], f["score"], f["grade"], f["quality"], f["fit"], f["safety"], f["index_pts"],
                         f["recent_score"], f["delta"], f["direction"], "; ".join(f["strong"]), "; ".join(f["likely"]),
                         "; ".join(f["high"]), "; ".join(f["elevated"]), f["fragility"], f["index_verdict"],

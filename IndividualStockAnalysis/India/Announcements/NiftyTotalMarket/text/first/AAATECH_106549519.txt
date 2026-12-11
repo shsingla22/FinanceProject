@@ -1,0 +1,171 @@
+
+
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21A B C D E F G H I
+[1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100
+E-Voting 4410000 100.0000 4410000 0 100.0000 0.0000
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 4410000 100.0000 4410000 0 100.0000 0.0000
+E-Voting 4419370 97.7873 4419370 0 100.0000 0.0000
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 4419370 97.7873 4419370 0 100.0000 0.0000
+E-Voting 308 0.0079 254 54 82.4675 17.5325
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 308 0.0079 254 54 82.4675 17.5325
+Total 12826800 8829678 68.8377 8829624 54 99.9994 0.0006Promoter and Promoter 
+Group
+Public Institutions
+Public Non Institutions4410000
+4519370
+3897430No. of 
+Votes – in 
+favourNo. of 
+Votes 
+–Against% of Votes in 
+favour on votes 
+polled% of Votes against 
+on votes polledCategoryMode of 
+VotingNo. of shares 
+heldNo. of 
+votes 
+polled% of Votes Polled 
+on outstanding 
+sharesAAA Technologies Ltd
+Resolution Required :Special1 - Appointment of Mr. Prateek Bhansali (DIN: 10168425) as Non-Executive Independent Director
+Whether promoter/ promoter group are interested in the 
+agenda/resolution? NO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21A B C D E F G H I
+[1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100
+E-Voting 4410000 100.0000 4410000 0 100.0000 0.0000
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 4410000 100.0000 4410000 0 100.0000 0.0000
+E-Voting 4419370 97.7873 4419370 0 100.0000 0.0000
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 4419370 97.7873 4419370 0 100.0000 0.0000
+E-Voting 308 0.0079 254 54 82.4675 17.5325
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 308 0.0079 254 54 82.4675 17.5325
+Total 12826800 8829678 68.8377 8829624 54 99.9994 0.0006Promoter and Promoter 
+Group
+Public Institutions
+Public Non Institutions4410000
+4519370
+3897430No. of 
+Votes – in 
+favourNo. of 
+Votes 
+–Against% of Votes in 
+favour on votes 
+polled% of Votes against 
+on votes polledCategoryMode of 
+VotingNo. of shares 
+heldNo. of 
+votes 
+polled% of Votes Polled 
+on outstanding 
+sharesAAA Technologies Ltd
+Resolution Required :Special 2 - Appointment of Ms. Jyoti Torani (DIN: 09290618) as Non-Executive Independent Director: 
+Whether promoter/ promoter group are interested in the 
+agenda/resolution? NO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21A B C D E F G H I
+[1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100
+E-Voting 4410000 100.0000 4410000 0 100.0000 0.0000
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 4410000 100.0000 4410000 0 100.0000 0.0000
+E-Voting 4419370 97.7873 4419370 0 100.0000 0.0000
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 4419370 97.7873 4419370 0 100.0000 0.0000
+E-Voting 308 0.0079 254 54 82.4675 17.5325
+Poll 0 0.0000 0 0 0.0000 0.0000
+Postal Ballot 0 0.0000 0 0 0.0000 0.0000
+Total 308 0.0079 254 54 82.4675 17.5325
+Total 12826800 8829678 68.8377 8829624 54 99.9994 0.0006Promoter and Promoter 
+Group
+Public Institutions
+Public Non Institutions4410000
+4519370
+3897430No. of 
+Votes – in 
+favourNo. of 
+Votes 
+–Against% of Votes in 
+favour on votes 
+polled% of Votes against 
+on votes polledCategoryMode of 
+VotingNo. of shares 
+heldNo. of 
+votes 
+polled% of Votes Polled 
+on outstanding 
+sharesAAA Technologies Ltd
+Resolution Required :Special 3 - Appointment of Mr. Kamal Kishor Sharma (DIN: 10611254) as Non-Executive Independent Director
+Whether promoter/ promoter group are interested in the 
+agenda/resolution? NO

@@ -1,0 +1,122 @@
+Date:13thMay2026
+To,
+TheManager–ListingDepartment
+NationalStockExchangeofIndiaLimited(NSEEmerge)
+ExchangePlaza,C-1,BlockG,BandraKurlaComplex,
+Bandra(East),Mumbai–400051
+Symbol:TECHD
+ISIN:
+Subject:Disclosure pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015 — Signing of Memorandum of Understanding (MoU) between
+TechDCybersecurityLimitedandWaranaUniversity,Warananagar,Maharashtra.
+DearSir/Madam,
+We wish to inform you that TechD Cybersecurity Limited (hereinafter referred to as "the Company" / "TechD")
+has entered into a Memorandum of Understanding (MoU) withShree Warana Vibhag Shikshan Mandal's
+WaranaUniversity,Warananagar,Maharashtra —thefirstStatePublicUniversityestablishedundertheCluster
+UniversityconceptoftheGovernmentofMaharashtra—on12thMay2026.
+The MoU has been signed in the domains of Artificial Intelligence (AI) and Cybersecurity with the objective of
+jointly establishing a Centre of Excellence (CoE) in Cybersecurity and Artificial Intelligence at Tatyasaheb Kore
+Institute of Engineering & Technology (TKIET), Warana University, and to deliver structured academic, research,
+skillingandliveconsultancyprogrammesincollaboration.
+In this regard, pursuant to Regulation 30 read with Schedule III (Part A) of the SEBI (Listing Obligations and
+Disclosure Requirements) Regulations, 2015, we are pleased to submit the disclosure in the prescribed format
+(AnnexureA)assetoutbelow:TechDCYBERSECURITYLIMITED
+NSE:TECHD | CERT-InEmpanelled | ISO/IEC27001:2022CertifiedMSSP
+DISCLOSUREUNDERREGULATION30OFSEBI(LODR)REGULATIONS,2015
+INE0Y5H01014
+ANNEXUREA
+ANNEXUREA
+DisclosureasperRegulation30readwithScheduleIII(PartA)ofSEBI(LODR)Regulations,2015
+Sr.No.andNatureofEvent/
+InformationRegulation30/ScheduleIII–PartAofSEBI(LODR)Regulations,2015
+Event Type: Signing of Memorandum of Understanding (MoU) —
+Academic,ResearchandIndustryCollaborationAgreement.
+DateofOccurrenceofEvent 12thMay2026
+PartiestotheAgreement Party 1 (Company): TechD Cybersecurity Limited, a company
+incorporated under the Companies Act, 2013, having its registered office
+at 9th Floor, Abhishree Adroit, Near Mansi Circle, Judges Bunglow Road,
+Nyay Marg, Vastrapur, Ahmedabad, Gujarat – 380015. NSE Symbol:
+TECHD.
+Party 2 (University): Shree Warana Vibhag Shikshan Mandal's Warana
+University, Warananagar, Taluka Panhala, District Kolhapur, Maharashtra
+— the first State Public University established under the Cluster
+UniversityconceptoftheGovernmentofMaharashtra.
+NatureandPurposeofthe
+MoUTheMoUhasbeensignedinthedomainsofArtificial Intelligence(AI)and
+Cybersecurityforthefollowingpurposes:
+● EstablishmentofaCentreofExcellence(CoE)inCybersecurity
+andAIatTKIET,WaranaUniversity.
+● SettingupofafullyequippedliveCybersecurityLabforhands-on
+studentandfacultyengagement.
+● JointdesignanddeliveryofUG,PGandDiplomaacademic
+programsinCybersecurityandAI.
+● DeploymentofTechD'sindustry-certifiedfacultyatWarana
+University.
+● ProvisionofsummerinternshipstoeligiblestudentsbyTechD.
+● LaunchofaliveconsultancyarrangementundertheCoE,
+enablingstudentstoworkonrealenterpriseVAPT,ManagedSOC
+andsecurityauditengagementsevenbeforegraduation.
+● Jointthoughtleadershipthroughconferences,workshops,
+seminarsandhackathons.
+
+CommercialTerms/Valueof
+Transaction(a)FacultyDeploymentRetainer:
+TechD Cybersecurity Limited shall deploy approximately Ten (10)
+qualified and certified industry faculty members at Warana University for
+the current academic year, with the actual count scaled based on
+workloadandoperationalrequirements.Theretainer feeper facultyshall
+be in the range of ₹1,00,000 (Rupees One Lakh) to ₹1,50,000 (Rupees
+One Lakh Fifty Thousand) per month per faculty, basis the qualifications,
+certifications (CEH/OSCP/CISSP/CISM) and industry experience of the
+individualfacultydeployed.
+(b)EnterpriseConsultancyRevenueShare:
+The Centre of Excellence at TKIET shall operate as a live consultancy
+vertical, delivering VAPT, Managed SOC, Penetration Testing, Threat
+Intelligence and Security Audit services to enterprise clients. The net
+revenuesgeneratedfrom theEnterpriseConsultancyundertheCoE,after
+deducting all operational and infrastructure expenses attributable to the
+CoE, shall be shared on a Fifty-Fifty (50:50) basis between TechD
+CybersecurityLimitedandWaranaUniversity.
+(c)General:
+All commercial engagements shall be governed by the terms and
+conditions of the MoU and any definitive agreements or work orders
+executed thereunder. The financial impact of the MoU on the Company's
+revenues will depend on the actual deployment of faculty, volume of
+enterprise consultancy engagements and the pace of CoE
+operationalisation.
+DurationoftheMoU Three (3) years from the date of execution, i.e., from 12th May 2026 to
+11th May 2029, extendable by mutual written agreement of both parties
+priortoexpiry.
+Regulatory/Statutory
+ApprovalsRequiredNo regulatory or statutory approvals are required for the execution of
+this MoU. The MoU is an academic-industry collaboration and does not
+attractanysector-specificregulatoryapprovals.
+
+Whethertheeventrelatesto
+anyRelatedPartyTransactionNo. Warana University is not a Related Party of TechD Cybersecurity
+Limited as defined under Section 2(76) of the Companies Act, 2013 and
+Regulation2(1)(zb)ofSEBI(LODR)Regulations,2015.
+ImpactontheCompany Positive. The MoU is expected to: (a) create a recurring and scalable
+revenue stream from faculty deployment retainer fees; (b) generate
+additional enterprise consultancy revenues through the CoE; (c) build a
+pipeline of industry-trained cybersecurity talent aligned to TechD's
+service verticals; and (d) strengthen TechD's brand as a leading MSSP
+with deep academic engagement across India. The Company does not
+anticipate any adverse financial or operational impact arising from this
+MoU.
+BriefSummaryoftheMoU TechD Cybersecurity Limited has signed a Memorandum of
+Understanding with Warana University, Maharashtra, on 12th May 2026,
+to jointly establish a Centre of Excellence in Cybersecurity and Artificial
+Intelligence at TKIET. The collaboration provides for industry-certified
+faculty deployment, a live Cybersecurity Lab, joint academic programs,
+student internships, enterprise consultancy engagements under the CoE,
+anda50:50revenue-sharingarrangementonnetCoEconsultancyprofits.
+TheMoUisvalidforthree(3)years,extendablebymutualagreement.
+Werequestyoutokindlytaketheabovedisclosureonrecord.
+Kindlyacknowledgereceipt.
+Thankingyou,
+Yoursfaithfully,
+ForTechDCybersecurityLimited
+DipenAshitDalal
+CompanySecretaryandComplianceofficer
+M.No:A46747

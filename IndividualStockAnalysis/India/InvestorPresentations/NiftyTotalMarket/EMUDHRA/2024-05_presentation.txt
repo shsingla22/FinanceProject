@@ -1,0 +1,682 @@
+
+=== page 1 ===
+ 
+  
+EL/SEC/2024-25/ 11 
+ 
+April 30, 2024 
+ 
+Corporate Relationship Department  
+BSE Limited  
+1st Floor, New Trading Ring Rotunda  
+Building, P J Towers, Dalal Street, Fort,  
+Mumbai - 400 001 The Manager, Listing Department  
+National Stock Exchange of India Limited  
+"Exchange Plaza', C-1, Block G, 
+Bandra-Kurla Complex, Bandra (E),  
+Mumbai - 400 051 
+ 
+Script Code:  543533  
+Symbol:  EMUDHRA 
+ 
+Dear Sir/Madam,  
+ 
+Sub: Earnings Presentation on the financial results for the quarter and financial 
+year ended March 31, 2024  
+ 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, please find enclosed a copy of the Earnings 
+Presentation of the financial results of the Company for the quarter and financial year 
+ended March 31, 2024 that will be circulated to the Investors/ Analysts for the Earnings 
+Call scheduled on Tuesday, April 30, 2024. 
+ 
+This is for your information and records. 
+ 
+Thanking you  
+ 
+Yours faithfully,  
+ 
+ 
+For eMudhra Limited 
+ 
+ 
+ 
+ 
+Johnson Xavier 
+Company Secretary & Compliance Officer 
+Membership No. A28304 
+ 
+ 
+ 
+ 
+Encl: As Above. 
+ 
+ 
+ 
+ 
+eMudhra Limited 
+eMudhra Digital Campus, 12-Pl-A & 12-Pl-B, Hi-Tech Defence and Aerospace Park (IT sector), Jala Hobli, B.K. Palya, 
+Bengaluru, Karnataka 562149 I Phone: +91 80 4848 4001 I Email: corporate@emudhra.com I Web: www.emudhra.com 
+CIN -L72900KA2008PLC060368 
+=== page 2 ===
+www.eMudhra.com
+April 2024FY2024
+Investor
+Presentation
+Enabling Enterprise 
+Transition to Zero Trust
+=== page 3 ===
+Table of Contents
+1
+2
+3Business review, products and market opportunity
+Trends and StrategiesFinancial Review
+4Annexures
+=== page 4 ===
+1Business review, products and market opportunity
+=== page 5 ===
+At a glance
+4Market Leadership
+India’s largest certifying 
+authority 1
+#1 in Digital Identity and 
+Trust in India 2
+Customer Base
+929
+Enterprise Customers
++ 6.8% YoY
+3.1 Mn
+Digital Signatures Issued
++ 4.7% YoYTrust Services
+$1.75 Bn
++ 13.6% CAGR 3Total Revenue
+Rs. 3,800 Mn
++ 49.6% YoY
+EBITDA
+Rs. 1,165 Mn
++ 25.8% YoY
+30.6% Margins
+Net Profit
+Rs. 764 Mn
++ 24.8% YoY
+20.1% MarginsFY2024 Performance Market Opportunity 1
+Digital Security
+$12.5 Bn
++ 17.8% CAGR 3
+Our PositioningPaperless Transformation
+$5.47 Bn
++ 30.6% CAGR 3
+Marquee Customers 
+with “One Stop 
+Shop” positioning
+Strong R&D and 
+Innovation Focus; 
+recognized by 
+leading IT researchThought Leadership, 
+Focus on Quality 
+and Security 
+Continue to be the 
+largest certifying 
+authority in India 
+(39.8% market share)
+Note:
+1. Frost and Sullivan Report dated October 2023
+2. 5 year projected CAGR from 2023-2028
+3. IDC Tracker dated April 2023
+
+=== page 6 ===
+“Identity” and “Security” are central in Enterprise Transition to Zero Trust
+5Data/
+DocumentsAPI/ 
+Microservices
+Digital
+AssetsApplicationsAuthorization/Signing
+Users
+Applications
+Devices
+PKI/Digital Certificates enable highly secure 
+way of exchanging data/documents with 
+granular access controleMudhra is a “One Stop Shop” solution provider in 
+deploying PKI for enabling enterprise transition to Zero Trust
+Sell emSigner solution to enterprises for using
+eSignature/digital signature workflows for paperless
+transformation
+Sell emCAsolution to enterprises and others for setting up
+a certifying authority to issue digital signature certificates
+Sell emDiscovery for discovering certificates across IT
+infrastructure, renewal and automatic provisioningLargest CA in India to issue individual/organization digital signature
+certificates and offer eSign
+Issue SSL certificates as a service globally under our brand emSign
+Sell emAS for authentication, identity and 
+access managementTrust Services
+Paperless Transformation
+Cyber Security
+Legacy forms of authentication (passwords 
+etc) and physical way of exchanging 
+documents are insecure
+Access Control
+Note:
+1.Being rebranded as Secure PASS
+2.Being rebranded as Certinext21R0
+=== page 7 ===
+Slide 5
+R0 emAS and emDiscovery new name to be kept or continue with old
+Ritesh Raj Pariyani, 2024-04-25T09:48:57.743
+RV0 0 We would suggest to continue with the old and announce the rebranding during the Q4 FY24 Earnings call
+Rohit | Churchgate Partners, 2024-04-29T16:49:19.193
+=== page 8 ===
+“Traceability” and “Verifiability” are driving use of Identity backed Digital Signatures 
+for paperless transformation
+6
+• emSigner offers Enterprise grade digital signature workflow
+capabilities with a global digital trust service backbone at
+competitive pricing
+• Focus on integrating Digital ID and evidentiary proof into
+the digital certificate for highest level of assurance
+• Significant industry specific capabilities for Banking,
+Fintech, Insurance and Pharma including KYC
+verification/liveness, form builder, API integrations, hybrid
+data storage, eStamping etc
+• On-prem/private cloud deployments/partnerships for
+regulated industries
+Identity is embedded into the digital certificate; platform allows 
+easy configuration of complex workflows for any process
+AI enabled document processing
+Roadmap involves extensive use of AI/Gen AI to automate identity 
+vetting, document signature process, understand risk and extract 
+data to enable straight through processing
+=== page 9 ===
+Cyberthreats, Data breaches and data privacy are driving adoption of strong 
+authentication, access and encryption solutions
+7• emAS/emCA/emDiscovery offer a powerful suite of
+solutions for enabling strong authentication and access
+control using PKI
+• Extensive capabilities for auto discovery, renewal and
+provisioning across public and private trust services
+• Proven large scale deployments in Banking, eGovernance,
+ePassports, IoT catering to millions of users and devices
+• Support for multiple types of protocols, API data exchange
+formats, keys and algorithms
+Integrated Certificate Lifecycle Mgmt
+Roadmap involves providing comprehensive capabilities around use 
+and management of certificates with out of the box support for 
+integrations for a wide range of devices, servers etc
+Access Control and Security
+Data Privacy and Encryption
+Automation and Orchestration
+=== page 10 ===
+8Our solutions power mission critical applications
+Enterprise wide paperless 
+transformation with eSign/eStamping in 
+BFSI and Capital Markets
+National PKI infrastructure rollout for a 
+country in Africa
+Roll out of PKI infrastructure for setup 
+of commercial CA for a large private 
+sector corporate in IndonesiaIntegrated Identity and Access 
+Management for a very large public 
+sector Bank
+Private PKI deployment in USA for 
+internal IT infrastructure security
+eSignature roll out for a large urban 
+development authority in Kingdom of 
+Saudi ArabiaEncryption and Key Management for 
+secure communications for a Defense 
+Agency in India
+Deployment of IoT certificate 
+management platform for a large global 
+car manufacturer
+Roll out of Certificate Lifecycle 
+Management for Banks, Stock 
+Exchange and IT service providers
+=== page 11 ===
+9Customer Engagement Lifecycle
+Volume based
+Based on # of 
+documents/envelopes or 
+certificatesFlexible Pricing Models
+User Based
+Based on # of active users 
+on platformPerpetual/Term 
+Licensing
+with AMC typically at 15-20% 
+of license value for period 
+typically from 3-5 yearsYearly Billing
+In some cases quarterly 
+billing; with prepaid and post-
+paid options“Land” and “Expand” strategy
+Enter with one use case –
+multifactor authentication 
+or paperless transformation 
+of departmental workflow
+• Augment use cases for Single 
+Sign On/PKI based access 
+management through 
+additional 
+licenses/professional services
+• Roll out paperless 
+transformation for more 
+departments Cross-sell/upsell to augment 
+use cases for PKI or 
+Paperless Transformation
+Drive transition to Zero Trust for 
+Cybersecurity; Enterprise Wide 
+Adoption of Digital Signatures for 
+Paperless TransformationYear 1
+Year 3Year 2Year 2
+Value Differentiators
+Proven deployments for high 
+scale and performance
+Robust global support with 
+in-house professional 
+services Recognized enterprise grade 
+capabilities at competitive 
+pricingStrong focus on security 
+backed by accreditations 
+/certifications
+=== page 12 ===
+10Partnerships and Thought Leadership 
+Platform
+Integrations
+System
+Integrator
+Partnerships
+Regional
+Resellers
+Global
+Memberships
+
+=== page 13 ===
+11Awards and Accolades
+eMudhra gets mentioned as a Lightweight 
+CLM Example Vendor  in the 2024 
+Gartner® report Effectively Manage Your 
+Organization's Certificates
+- FEB 2024
+eMudhra gets mentioned as a 
+Representative Vendor  in the 2023 
+Gartner® Market Guide for User 
+Authentication
+-AUG 20234.3 rating on Gartner Peer Insights for
+emSigner , eMudhra mentioned as a
+Strong Performer in Gartner® Peer
+Insights
+ /Voice of Customer':
+Electronic Signature Report for the
+Asia/Pacific Region
+- JAN 2024
+eMudhra wins Excellence in IT/ITES
+atET Business Awards 2024
+eMudhra honoured as 'Emerging IT
+Company of the Year' atBusiness
+Icon Awards 2023
+eMudhra earns "Award of
+Excellence" at Aegis Graham Bell
+Awards for emSigner in Corporate
+Banking
+eMudhra named among top 200
+companies atForbes India
+#DGEMS2023- 2023eMudhra has been accepted by IGTFas
+anAuthentication Provider , making it
+one of the only five commercial Certifying
+Authorities to achieve this milestone after
+review and audit by the Asia-Pacific
+Policy Management Authority of the
+IGTF.
+eMudhra is Certified as a “Great Place
+to Work” second time in a row
+- DEC 2023
+eMudhra recognized as 'Enterprising
+Company of the Year 2023' by
+Enterprise World
+=== page 14 ===
+1FY2024 & Q4 FY2024 Financial Performance
+=== page 15 ===
+13FY2024 Performance Highlights
+Total Income from Operations
+Rs. 3,800 Mn
++ 49.6% YoY
+Net Profits
+Rs. 764 Mn
++ 24.8% YoY
+20.1% Margins
+Cash flow from Operations
+Rs. 835 Mn
+90.1% of PBTEBITDA
+Rs. 1,165 Mn
++ 25.8% YoY
+30.6% Margins
+Dividend
+Rs. 1.25 per share
+12.8% on EPSEBIT
+Rs. 957 Mn
++ 24.6% YoY
+25.2% Margins
+Adj. Net Profits
+Rs. 806 Mn
++ 25.2% YoY
+21.2% MarginsAdj. EBITDA
+Rs. 1,221 Mn
++ 27.5% YoY
+32.1% MarginsAdj. EBIT
+Rs. 1,013 Mn
++ 26.8% YoY
+26.7% Margins• Revenue growth driven by Enterprise
+Solutions primarily due to penetration
+in new geographies, upselling to
+existing customers in existing markets,
+increased deal values in cyber security
+• Strong EBITDA and PAT growth and
+margins maintained with reinvestment
+of margins to drive growth. ESOP and
+other one time expenses of Rs 56.5 mn
+has been adjusted to arrive at Adjusted
+EBITDA & EBIT. The net effect of this
+(After tax) in Adjusted PAT is Rs 42.3
+Mn
+• Company continues to generate strong
+cash flows as a result of underlying
+profitable business model and is debt
+free
+=== page 16 ===
+14Q4 FY2024 Performance Highlights
+Revenue from Operations
+Rs. 1,031 Mn
++ 30.5% YoY
+Net Profits
+Rs. 212 Mn
++ 34.2% YoY
+20.6% MarginsEBITDA
+Rs. 363 Mn
++ 39.9% YoY
+35.2% MarginsEBIT
+Rs. 307 Mn
++ 39.7% YoY
+29.9% Margins
+Adj. Net Profits
+Rs. 220 Mn
++ 19.7% YoY
+21.3% MarginsAdj. EBITDA
+Rs. 374 Mn
++ 31.1% YoY
+36.2% MarginsAdj. EBIT
+Rs. 318 Mn
++ 29.4% YoY
+30.8% Margins• Revenue growth driven as a result of
+strong performance in trust services
+and international markets
+• EBITDA/PAT growth despite increased
+investment into sales, marketing
+expenses. ESOP Rs 10.7 mn has been
+adjusted to arrive at Adjusted EBITDA
+& EBIT. The net effect of this (After tax)
+inAdjusted PAT is Rs 8.0 Mn
+=== page 17 ===
+15Financial Performance
+1,3161,8262,4883,731
+FY21 FY22 FY23 FY24Revenue From Operations
+(Rs. Mn) 
+EBITDA and Margin
+(Rs. Mn) 
+408 688 926 1,165 31%37% 36%
+31%
+FY21 FY22 FY23 FY24EBIT
+320557768957
+FY21 FY22 FY23 FY24Profit after Tax
+(Rs. Mn) 
+25441161276419%22% 24%
+20%
+FY21 FY22 FY23 FY24
+(Rs. Mn) 
+=== page 18 ===
+16Key Business Indicators
+Revenue has been shifting more towards enterprise solutions and overseas markets with recurring 
+revenues of 67% in the current year vs 65% previous year
+(Rs. Mn) Revenue Mix (Enterprise Solutions & 
+Services /Trust Services)Revenue Mix - Geography
+Revenue Concentration – Top 5/10(Rs. Mn) 
+64398116372687
+6728468501044
+FY21 FY22 FY23 FY24
+Enterprise Solutions Trust Service10611,477 1,596 16842553498912047
+FY21 FY22 FY23 FY24
+India Revenue Global Revenue
+12.1%22.0%27.0%
+20.4%17.8%30.0%39.0%
+31.6%
+FY21 FY22 FY23 FY24
+Top 5 Top 10
+=== page 19 ===
+17Enterprise Solutions – Operational Performance
+Existing vs New Customer by Value
+63%37%
+Existing NewRevenue Breakup by Sector
+32%
+16%52%
+Government BFSI Private SectorRevenue Breakup (Partner/Direct)
+24%
+76%
+Partner DirectRevenue Break Up by Product
+74%26%
+Cyber Security Paperless
+Opening Solution Order Book
+39576911801486
+Mar-21 Mar-22 Mar-23 Mar-24(Rs. Mn) 
+=== page 20 ===
+18Trust Services – Operational Performance
+“Brand” positioning helped drive stickiness in channel and growth in retail despite partner model change
+# of Users (Retail)
+(in ‘000) 
+• Trust Services continues to see price 
+stability and volume growth as per 
+industry growth estimates across 
+Channel post model shift from master 
+partners to sub partners
+• Retail base continues to grow in line 
+with historical trends as brand 
+awareness for eMudhra continues to 
+grow and we continue to maintain 
+ubiquity of acceptance of certificates
+• eSign saw healthy traction from 
+BFSI/eGovernance with significantly 
+increased volume
+• SSL/TLS saw significant increase as 
+a result of steady flow of enterprise 
+SSL/TLS leads and targeted reach 
+out strategy
+* Based on # of eKYCs done# of DSC issuedRevenue break up by segment
+(in. Mn) 29%
+58%13%
+Retail Channel New product
+2.282.432.943.08
+Mar-21 Mar-22 Mar-23 Mar-24115.91191.20249.38345.98
+Mar-21 Mar-22 Mar-23 Mar-24
+=== page 21 ===
+19Strong Return Ratios
+Demonstrated efficient use of capital with a focus on RoE *
+Return on Equity % Return on Capital Employed %
+Trade Receivables - Collection days
+RoE and RoCE figures in FY24 are based on increased capital base as a result of IPO & QIP 24.0%30.4%
+22.6%
+14.9%
+FY21 FY22 FY23 FY2431%34.3%
+28.1%
+19.5%
+FY21 FY22 FY23 FY24
+368095 94
+FY21 FY22 FY23 FY24
+=== page 22 ===
+20Consolidated Statement of Profit and loss
+Y-o-Y FY2023 FY2024Y-o-YQ4 FY2023Q-o-QQ3 FY2024 Q4 FY2024 (Rs. Million) 
+Growth(%) Growth(%)
+49.6% 2,540.6 3,800.4 30.5% 789.8 3.6% 995.1 1,031.0 Total Income
+32.7% 1,941.4 2,576.4 26.7% 567.7 11.7% 643.6 719.1 Gross Margin
+76.4% 67.8% 71.9% 64.7% 69.7% Gross Margin (%)
+25.8% 926.1 1,164.8 39.9% 259.4 35.7% 267.6 363.0 EBITDA
+36.5% 30.6% 32.8% 26.9% 35.2% EBITDA (%)
+27.5% 957.7 1,221.3 31.1% 285.1 27.4% 293.2 373.7 Adjusted EBITDA
+24.8% 612.0 763.5 34.2% 158.0 5.9% 200.1 212.0 PAT
+24.1% 20.1% 20.0% 20.1% 20.6% PAT (%)
+25.2% 643.6 805.8 19.7% 183.7 (2.6)% 225.8 220.0 Adjusted PAT
+16.6% 8.35 9.74 27.4% 2.06 (1.2)% 2.65 2.62 Basic EPS (INR)
+18.6% 8.01 9.50 24.8% 2.06 (0.4)% 2.58 2.57 Diluted EPS (INR)
+=== page 23 ===
+21Consolidated Balance Sheet
+FY2024 FY2023 Assets (Rs. Million)
+3,105 2,117 Non-Current Assets
+1,106 915 Property, plant and equipment
+2 85 Right-of-Use Assets
+303 366 Capital work-in-progress
+908 582 Intangible assets
+511 39 Goodwill
+203 106 Intangible assets under development
+17 19 Financial Assets
+55 5 Other non-current assets
+4,395 2,482 Current Assets
+29 10 Inventories
+Financial Assets
+40 209 Current Investments
+1,033 672 Trade Receivables
+2,454 984 Cash and Cash equivalents
+26 0 Loan
+813 607 Other Current Assets
+7,500 4,599 Total Assets
+=== page 24 ===
+22Consolidated Balance Sheet
+FY2024 FY2023 Equity and Liabilities (Rs Million)
+6,621 3,924 Total Equity
+404 375 Equity
+6,217 3,549 Other Equity
+122 115 Non-Current Liabilities
+0 0 Borrowings
+0 62 Lease liabilities
+67 25 Deferred Tax Liabilities (Net)
+26 28 Provisions
+29 0 Other non-current liabilities
+757 560 Current-Liabilities
+75 157 Borrowings
+1 35 Lease Liabilities
+Trade Payables
+82 54 i) Dues to micro and small enterprises
+158 128 ii) Dues to creditors other than micro and small enterprises
+136 57 Other financial liabilities
+78 62 Current Provisions
+51 27 Current tax liabilities (Net)
+176 40 Other current liabilities
+7,500 4,599 Total Equity and Liabilities
+=== page 25 ===
+3Trends and Strategies
+=== page 26 ===
+24Focus on R&D in cutting edge allied areas
+Redefining data security 
+and secure data search in 
+the realm of Quantum/Edge 
+computing and stricter data 
+privacy regimes
+Post Quantum Cryptography (PQC)
+Development of modules for integrating PQC compliant algorithms based on global standards 
+for key/certificate generation, signing and validation across eMudhra’s suite of products
+Fully Homomorphic Encryption
+R&D on provisioning and usage of FHE keys as part of comprehensive key lifecycle management for 
+data encryption powering privacy preserving search, encrypted mathematical computation
+Mobile PKI
+Provisioning of digital certificates on Mobile devices such as iPhones, supported Android devices 
+allowing digital signing on the go. This offers high level of security and key custody for powering use 
+cases such as secure fund transfers, confidential message exchange etc.
+=== page 27 ===
+25Investing in International Growth
+Direct market focus with 
+customers and sales teams on 
+ground
+Markets with initial penetration 
+but focus on ecosystem 
+development through key local 
+partners
+eMudhra selects new markets based 
+on 
+• Initiatives or availability of digital 
+identity
+• Focus on eGovernance
+transformation
+• Sectoral guidelines or awareness 
+on implementation of better 
+cycber security
+
+=== page 28 ===
+26Building product depth and verticalization to differentiate
+• Build ecosystem around use
+and integration of KYC
+verification/ Digital Identity into
+document signing process
+• Enabling straight through
+processing through data
+extraction, modularized APIs
+usingAI/GenAI
+• Industry specific capabilities
+such as Teams, Customer
+Repository integrations,
+Joint/Group Signing, CFR 21
+Part 11 compliancesemSigner / Paperless Transformation
+Enabling Trust 
+in Digital
+Data Exchange• Comprehensive capability
+around certificate lifecycle
+management to differentiate
+from pure play SSL/TLS
+providers
+• Proprietary IP powering
+public/private trust giving
+flexibility in deployment, pricing
+models
+• Standards and country specific
+compliances for ePassports,
+IoT, Airline industry, Research
+community etcemAS|emCA|emDiscovery / Cyber Security
+Future Proofing 
+Transition to 
+Zero Trust
+=== page 29 ===
+4Annexures
+=== page 30 ===
+A 
+quick video 
+overview of 
+how our 
+products 
+work
+*emDiscoveryis being rebranded as Certinext
+emAS is being rebranded as SecurePass*
+*
+=== page 31 ===
+Disclaimer and Contact Information
+29Disclaimer
+This presentation contains statements that are “forward looking statements” including, but without limitation, statements relating to the
+implementation of strategic initiatives, and other statements relating to “eMudhra” future business developments and economic
+performance. While these forward-looking statements indicate our assessment and future expectations concerning the development of our
+business, a number of risks, uncertainties and other unknown factors could cause actual developments and results to differ materially from
+our expectations.
+These factors include, but are not limited to, general market, macro-economic, governmental and regulatory trends, movements in currency
+exchange and interest rates, competitive pressures, technological developments, changes in the financial conditions of third parties dealing
+with us, legislative developments, and other key factors that could affect our business and financial performance.
+eMudhra undertakes no obligation to publicly revise any forward-looking statements to reflect future / likely events or circumstances.
+For further information please contact:
+eMudhra Limited
+Kaushik Srinivasan
+Kaushik@eMudhra.com
+Contact: +080 4848 4041Churchgate Partners
+Rohit Valecha / Anvita Raghuram
+eMudhra@churchgatepartners.com
+Contact: +91 22 6169 5988
+=== page 32 ===
+Amsterdam
+Bengaluru
+Bogota
+Dubai
+Jakarta
+New Jersey
+SingaporeeMudhraenables enterprises and consumers to engage, exchange information and transact securely, efficiently and with enhanced customer experience. 
+© Copyright 2020 eMudhraLtd.Corporate Office:
+ClN - U72900KA2008P1C050368
+No.56, Sai Arcade, 3rd Floor, 
+Outer Ring Road, Devarabeesanahalli, 
+Bengaluru - 560103

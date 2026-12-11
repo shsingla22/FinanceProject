@@ -1,0 +1,200 @@
+ 
+ 
+07.04.2026 
+ 
+To, 
+General Manager 
+Department of Corporate Services,  
+National Stock Exchange of India Limited 
+Exchange Plaza, C-1, Block G,  
+BandraKurla Complex, Bandra (E), Mumbai, 
+Maharashtra 400051. 
+Symbol: DSSL To, 
+General Manager 
+BSE Limited 
+Phiroze Jeejeebhoy Tower, 
+Dalal Street,  
+Fort, Mumbai-400001, 
+Maharashtra. 
+Security code: 532365 
+  
+Sub: Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015  
+  
+Dear Sir/Madam,  
+  
+Pursuant to Regulation 30 and other applicable regulations, if any, of the Securities and 
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, 
+and amendments thereof, please find enclosed intimation for securing project from Jammu & 
+Kashmir Bank for Enterprise Resource Planning (ERP) Solution which is issued by the Company 
+on April 07, 2026. 
+  
+The details required under Regulation 30 of the Listing Regulations read with SEBI Circular No. 
+CIR/CFD/CMD/4/2015, dated September 09, 2015, are enclosed as Annexure 1. 
+  
+This is for your information and records. 
+   
+Thanking You, 
+  
+Yours faithfully,          
+  
+ For Dynacons Systems & Solutions Limited  
+  
+  
+  
+Pooja Patwa  
+Company Secretary and  
+Compliance Officer  
+Mem. No. -60986  
+  
+ 
+ 
+Annexure 1 
+Details required under Regulation 30 of Listing Regulations read along with SEBI Circular 
+CIR/CFD/CMD/4/2015 dated September 09, 2015. 
+Sr. 
+No. Particular  Remarks  
+1 Name of the entity awarding the 
+order(s)/contract(s) Jammu & Kashmir Bank 
+2 significant terms and conditions of 
+order(s)/contract(s) awarded in brief; Project involves providing an Enterprise Resource 
+Planning (ERP) Solution and designing, implementing, 
+and supporting a centralized, enterprise wide ERP 
+platform 
+3 whether order(s)/contract(s) have 
+been awarded by domestic/ 
+international entity; Domestic Entity 
+4 nature of order(s) / contract(s);  The Scope of work includes - 
+ Designing, implementing, and supporting a 
+centralized, enterprise-wide ERP platform aimed at 
+modernizing and integrating the Bank’s core 
+financial and operational processes  
+• Standardize and automate core business operations 
+to enhance efficiency and accuracy 
+• Establish a single source of truth for organizational 
+data, ensuring consistency, transparency, and 
+reliability across departments 
+• Strengthen decision-making through real-time 
+reporting, analytics, and dashboards 
+• Ensure adherence to statutory, regulatory, and 
+audit requirements 
+• Support future growth with a scalable, modular, and 
+flexible system architecture 
+• Enable effective knowledge transfer and capacity 
+building within the Bank for post-implementation 
+management 
+5 whether domestic or international; Domestic 
+6 time period by which the 
+order(s)/contract(s) is to be executed;  5 years 
+7 broad consideration or size of the 
+order(s)/contract(s); Rs. 25 Crores (Rupees Twenty-Five Crores) (Excluding 
+GST) 
+8 whether the promoter/ promoter 
+group / group companies have any 
+interest in the entity that awarded the 
+order(s)/contract(s)?  If yes, nature of No 
+ 
+interest and details thereof; 
+9 whether the order(s)/contract(s) 
+would fall within related party 
+transactions? If yes, whether the same 
+is done at “arm’s length”. No 
+ 
+For Dynacons Systems & Solutions Limited  
+ 
+Pooja Patwa 
+Company Secretary &  
+Compliance Officer  
+Mem. No.- 60986 
+  
+ 
+ 
+Dynacons Secures Prestigious Project from Jammu & Kashmir Bank for Enterprise 
+Resource Planning (ERP) Solution. 
+ 
+Mumbai, India, April 07, 2026 
+ 
+Dynacons Systems & Solutions Ltd. (“Dynacons”) is pleased to inform that it has been awarded an 
+Enterprise Resource Planning (ERP) implementation project  by Jammu & Kashmir Bank 
+Limited , valued at approximately ₹25 Crores , for a contract period of five (5) years . 
+This order marks a significant milestone in Dynacons’ expanding footprint in large-scale digital 
+transformation initiatives within the BFSI sector , particularly for public sector and 
+regulated financial institutions . 
+This initiative by the Bank represents a strategic step towards transforming its existing business 
+processes through the deployment of a centralized, technology-driven ERP platform . The 
+proposed system will enable seamless integration across key functional areas including Finance & 
+Accounts, Procurement, Inventory Management, Project and Contract Management, 
+Fixed Assets, Operations, Compliance , and other critical enterprise domains. Jammu & Kashmir 
+Bank sought to engage a capable technology partner to deliver a comprehensive end-to-end ERP 
+solution  that is scalable, secure, and aligned with industry best practices . 
+Under this engagement, Dynacons will design, implement, and support a centralized, 
+enterprise-wide ERP platform  aimed at modernizing and integrating the Bank’s core financial 
+and operational processes. The ERP platform will function as a single system of record , enabling 
+real-time visibility, standardized workflows, and data-driven decision-making across the organization. 
+The solution is designed to support comprehensive statutory and regulatory requirements  
+applicable to banking institutions. It will facilitate preparation and management of General Ledger, 
+Balance Sheet, Profit & Loss Account, Cash Flow Statements, Schedules, and Notes to 
+Accounts , in compliance with Ind AS as well as IGAAP , along with audit and regulatory reporting 
+requirements. Key automation areas include budgeting, forecasting, accounts receivable and 
+payable, fixed asset lifecycle management, procurement-to-pay processes, inventory 
+controls, and compliance reporting , thereby strengthening governance, control, and operational 
+efficiency. 
+  
+ 
+ 
+Key Objectives of the Solution 
+ Standardize and automate core business operations to enhance efficiency and accuracy 
+ Establish a single source of truth  for organizational data, ensuring consistency, transparency, 
+and reliability across departments 
+ Strengthen decision-making through real-time reporting, analytics, and dashboards  
+ Ensure adherence to statutory, regulatory, and audit requirements 
+ Support future growth with a scalable, modular, and flexible system architecture  
+ Enable effective knowledge transfer and capacity building  within the Bank for 
+post-implementation management 
+This project reinforces Dynacons’ capabilities in delivering mission-critical enterprise platforms  
+that demand high levels of security, scalability, process rigor, and regulatory alignment . The 
+engagement also reflects the growing preference of large banking institutions for end-to-end 
+technology partners  capable of managing complex transformation programs from design through 
+post-implementation support . 
+About Jammu & Kashmir Bank limited 
+Jammu & Kashmir Bank Limited, headquartered in Srinagar, operates a robust nationwide network 
+of over 1,000 branches and more than 1,400 ATMs. The Bank extensively leverages information 
+technology across all its operations, with its branches and offices interconnected through a wide area 
+network. 
+About Dynacons  
+ 
+Dynacons Systems & Solutions Ltd. is a 30 years old IT company with global perspectives with 
+its headquarters at Mumbai and branches all over India. The Company has a large pool of 
+technical resources who are present at more than 250 locations across India. The Company 
+has all the Industry leading certifications such as CMMI Level 5, ISO 9001, ISO 20000, ISO 
+27000 among others. 
+Dynacons undertakes all activities related to IT infrastructure including infrastructure design 
+and consulting services, turnkey systems integration and set up of large Network and Data 
+Centre infrastructures including supply of associated equipment and software; Hyper 
+Converged Infrastructure (HCI) solutions, Setup of Private and Public Cloud, Software Defined 
+Network (SD WAN) and Software Defined Storage (SDS) solutions, Network Infrastructure 
+design and setup for ISPs, VDI Solutions, onsite and remote facilities management of multi- 
+location infrastructure of domestic clients. The Company has built a strong customer base, 
+variety of talent and a competent service delivery infrastructure. 
+ 
+ 
+ 
+Dynacons provides all service models such as IaaS (Infrastructure as a Service), PaaS 
+(Platform as a Service) and Saas (Software as a Service). Dynacons' Enterprise Services 
+offerings include a wide spectrum of Enterprise IT Services including Infrastructure Managed 
+Services, Breakfix Services, Managed Print Services, Cloud Computing, Systems Integration 
+Services, and Applications Development and Maintenance. The Company provides end-to-end 
+technology and technology related services to corporations across industry verticals. The 
+Company has deep domain knowledge across industry sectors and technology expertise across 
+traditional and new age technologies. 
+ 
+For more information please call +91-22-71889900 or visit us www.dynacons.com . Find Dynacons 
+on Facebook and LinkedIn 
+Disclaimer: Certain statements in this document that are not historical facts are forward looking statements. Such 
+forward-looking statements are subject to certain risks and uncertainties like government actions, local, political or 
+economic developments, technological risks, and many other factors that could cause actual results to differ materially 
+from those contemplated by the relevant forward-looking statements. The Company will not be in any way responsible 
+for any action taken based on such statements and undertakes no obligation to publicly update these forward-looking 
+statements to reflect subsequent events or circumstances. 
+ 
+ 

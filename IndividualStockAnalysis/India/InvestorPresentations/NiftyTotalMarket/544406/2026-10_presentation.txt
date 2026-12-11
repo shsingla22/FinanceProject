@@ -1,0 +1,513 @@
+
+=== page 1 ===
+ 
+ Formerly Known as Unified Data -Tech Solutions Private Limited  
+ 
+ 
+ 
+ 
+ 
+Date:  26.10.2026  
+ 
+To, 
+BSE Limited,  
+Phiroze Jeejeebhoy Towers,  
+Dalal Street,  
+Mumbai – 400001, Maharashtra  
+Scrip ID / Code: UNIFIED | 544406  
+ 
+Dear Sir/Ma’am,  
+ 
+Sub: H 1- FY2 7 Earnings Release on Un-Audited Financia l Results of Unified Data –
+Tech Solutions Limited for the Half Year ended on September  30, 2026.  
+ 
+Pursuant to Regulation 30 of the SEBI (List ing Obligatio ns and Disclosure Requirements) 
+Regulations, 2015 in continuation to Outcome of Boa rd Meeting held on October  23, 2026 
+regarding Un-Audited financial results of Unified Data – Tech  Solutions Limited for the Half 
+Year ended on September  30, 2026 we submit herew ith the Earnings Release on the same.  
+ 
+This is for your kind information and record.  
+ 
+Thanking you,  
+Yours faithfully  
+ 
+For Unified Data - Tech Solutions Limited  
+ 
+ 
+ 
+ 
+Hiren Rajendra Mehta  
+Managing Director  
+DIN (02972140)  
+=== page 2 ===
+H1 FY27 
+INVESTOR PRESENTATION 
+=== page 3 ===
+This presentation contains statements that contain “forward looking statements” including, but without limitation,
+statements relating to the implementation of strategic initiatives, and other statements relating to Unified Data Tech
+SolutionsLimited(“Udtechs”or"Company")futurebusinessdevelopmentsandeconomicperformance.
+While these forward looking statements indicate our assessment and future expectations concerning the development of
+our business, a number of risks, uncertainties and other unknown factors could cause actual developments and results to
+differmateriallyfromourexpectations.
+These factors include, but are not limited to, general market, macro-economic, governmental and regulatory trends,
+movements in currency exchange and interest rates, competitive pressures, technological developments, changes in the
+financial conditions of third parties dealing with us, legislative developments, and other key factors that could affect our
+businessandfinancialperformance.
+Udtechs undertakes no obligation to publicly revise any forward looking statements to reflect future / likely events or
+circumstances.
+=== page 4 ===
+Financial HighlightsCompany Overview Business Overview
+Industry Overview
+
+=== page 5 ===
+Company Overview
+
+=== page 6 ===
+Company at a Glance 
+Provider of end-to-end Data
+Centre Solutions & trusted
+partner for enterprise wide IT
+transformations.
+Award winning ISO Certified
+Systemintegration specialist
+Proven track record of financial
+strength, customer loyalty, and
+operational excellence
+310+ badges &certifications issued
+byOEMpartners
+CAGR Growth (FY23-26) – Revenue
+~37.8%, EBITDA ~ 49.3%, PAT ~
+60.0%
+Decades + Promotor’s 
+Industry Experience 2
+Industries Majorly served 5
+H1 FY27 ROE (Not Annualized)19.14%
+H1 FY27 ROCE (Not Annualized)16.64%
+
+=== page 7 ===
+•Incorporation of 
+Udtechsand first 
+customer on-
+boarded.2010
+•Significant growth partner 
+of the year award from 
+IBM (First award)
+•First multi-crore order 
+from the largest 
+depository company in 
+India20112012
+2016•Included in the 
+Business Partner 
+Advisory Council with 
+IBM2017
+•Awarded the best 
+company in the 
+MSME 5000
+•Master Services 
+Partnership with 
+VMWare
+2020•Received ISO 9001 
+and ISO27001 
+Certification2021
+•Received the Global 
+Platinum Business 
+Excellence Award 
+from MSMECII
+2022•Gold Partnership 
+with Veritas
+•Titanium 
+Partnership with 
+Dell 2023
+2024•MSMECCII Golden 
+Business Excellence 
+Recognition in 
+Emerging IT 
+Company of the Year•Listed on BSE SME 
+Platform 
+•Expanded our 
+presence across 
+major Tier 1 city 
+Ahmedabad2025
+•Moved to new 
+office at 
+Goregaon
+•IBM recognized us 
+as the first 
+Platinum Partner 
+in the India region 
+2026•Received the 
+certification of ISO 
+20000
+=== page 8 ===
+Mr. Rajendra Kantilal Mehta 
+Designation: Whole Time Director
+Mr. Hiren Rajendra Mehta 
+Designation: Chairman & Managing DirectorMs. Annapurna Devendra Dubey
+Designation: Independent Director
+Mr. Mayank Modi
+Designation: Independent Director
+Mr. Shrawan Shukla
+Designation: Chief Financial Officer 
+Ms. Anita Setha
+Designation: Independent Director
+Ms. Anita Sethia
+Designation: Independent Director
+
+=== page 9 ===
+Business Overview
+Business Overview
+
+=== page 10 ===
+Hybrid Cloud 
+Solutions
+Networking and 
+Cybersecurity Solutions
+Data Protection 
+and Resiliency
+Virtualization 
+and Private Cloud
+Data Centre 
+InfrastructureProducts
+ Services
+Technology 
+Advisory ServicesSystem Integration
+Expert 
+Technical Services
+Operational 
+Management Services
+Secure Application 
+Delivery
+=== page 11 ===
+Products 
+Data centre 
+InfrastructureVirtualization and Private 
+Cloud Data Protection & 
+Resiliency
+•Provides end-to-end infrastructure solutions
+with high-performance servers, scalable 
+SAN/NAS storage, and advanced networking 
+equipment including routers, switches, and 
+firewalls.
+•Ensures secure, efficient, and reliable data 
+processing and connectivity , enabling 
+smooth operations across enterprise 
+applications.•Provides virtualization solutions across 
+servers and desktops using platforms like 
+VMware and Hyper-V, enabling workload 
+consolidation, cost efficiency, and improved 
+performance.
+•Delivers custom private cloud setups on 
+OpenStack and VMware with smart 
+management tools for automation, 
+scalability, and secure operations.•Offers automated backup, recovery, 
+and high-availability solutions to 
+safeguard critical enterprise data and 
+ensure quick restoration in case of 
+failures or disruptions.
+•Provides disaster recovery and 
+replication systems that minimize 
+downtime, maintain business 
+continuity, and protect against data 
+loss or corruption.
+
+=== page 12 ===
+Products 
+Networking and 
+Cybersecurity SolutionsSecure Application 
+DeliveryHybrid Cloud 
+Solutions
+•Delivers comprehensive network protection
+through advanced firewalls, VPNs, and IDPS 
+systems that secure connectivity, monitor 
+threats, and prevent unauthorized access.
+•Provides endpoint security, network 
+segmentation, and access control solutions to 
+safeguard devices, isolate sensitive data, and 
+ensure resilient, high-performance network 
+operations.•Provides application firewalls, load balancing, 
+and monitoring tools to protect web 
+applications, optimize performance, and 
+ensure high availability across enterprise 
+systems.
+•Enables secure and efficient access through 
+advanced VPN and remote connectivity 
+solutions, supporting distributed workforces 
+without compromising data protection.•Designs and implements hybrid cloud 
+setupsthat integrate private and 
+public clouds for secure data flow, 
+connectivity, and application 
+portability.
+•Uses cloud management tools to 
+automate and optimize operations, 
+ensuring high performance and cost 
+efficiency.
+
+=== page 13 ===
+Technology Advisory 
+Services
+•Design customized , scalable 
+data center infrastructure 
+solutions aligned with clients’ 
+objectives.
+•Deliver architecture 
+consultancy for efficient, cost-
+effective technologies that 
+enhance performance and 
+long-term growth.
+.Services 
+•Oversee end-to-end 
+implementation of 
+integrated, optimized IT 
+infrastructures.
+•Ensure secure, reliable, and 
+high-performance 
+environments that enhance 
+business capabilities.System 
+Integration
+•Provide end-to-end operational 
+management of IT 
+infrastructures.
+•Offer break-fix support , 
+proactive maintenance, and 
+remote system management.
+•Ensure smooth, secure, and 
+optimized operations so clients 
+can focus on core business..Operational Management 
+ServicesExpert Technical 
+Services
+•Deliver expert support 
+for system upgrades, 
+migrations, and re-
+engineering.
+•Ensure minimal 
+downtime and improved 
+efficiency for specialized 
+technical needs.
+
+=== page 14 ===
+
+=== page 15 ===
+New Enterprises 
+Customers AddedStrengthening our client base across diverse industries and driving future growth opportunities.
+Growing customer trust, expanding enterprise relationships, and strengthening the foundation for 
+sustainable long-term growth.
+KEY BENEFITS
+Expanding enterprise relationships and pipeline
+Creating cross-sell opportunities across our offerings
+Strengthening market presence and brand credibility
+Building long-term partnerships for sustainable 
+growth
+As of 26thOctober, 2026
+=== page 16 ===
+Market-leading systems-integration + OEM partnerships
+Deep, strategic alliances with tier-one OEMs (IBM, Dell, Cohesity, Fortinet) that 
+enable high-margin product supply and faster deployment for enterprise customers
+High certification & delivery capability
+Over 310+ OEM badges & certifications and experienced delivery teams —
+evidence of technical depth and easier OEM-led deal access.Comprehensive End-to-End Data Centre Solutions
+A single trusted partner delivering integrated infrastructure, virtualization, 
+networking, data protection, and cloud solutions —minimizing vendor 
+complexity while maximizing client value and engagement.
+Large, high-value client base concentrated in resilient verticals
+Long-standing relationships with BFSI and other regulated sectors (BFSI is the 
+largest vertical), producing repeatable project pipelines and low churn.
+Clear growth playbook —scale by adjacencies & managed services
+Strategy focused on 
+(a) broadening services (cybersecurity, managed ops), 
+(b) deeper public-sector pursuits, and 
+(c) geographic expansion —all of which improve recurring revenue mix.
+
+=== page 17 ===
+OPERATING CASH FLOW
+₹32.87 Cr
+vs. −₹23.66 Cr a year ago Operating cash flow improved by ₹56.53 Cr, from an outflow of ₹23.66 Cr in September 2026 to an 
+inflow of ₹32.87 Cr in September 2027.
+Top-line revenue
++49.61% YoY₹222.96 Cr
+Operating profit
++76.04%  YoY₹33.13 Cr
+Trade receivables
+Down from ₹54.88 Cr₹31.01 Cr
+KEY DRIVERS OF IMPROVEMENT:
+Stronger profitability, improved working capital efficiency and lower equipment-related cash outflows supported the 
+turnaround in operating cash flow. +₹56.53 Cr swing
+Cash flow compared with September 2025 ; receivables compared with March 2026.
+=== page 18 ===
+MSMECCII Golden Business 
+Excellence Recognition in 
+Emerging IT Company of the 
+Year -2024 India 500 SME Awards for 
+Quality Excellence -2024 by 
+India 5000Udtechslisted on
+BSE in 2025HP Best Coverage Partner 
+SMB Q1 FY2022
+IBM Top Systems Partner 
+for Revenue Achievement 
+West RegionIBM Best Emerging System 
+Integrator for the year 2013 
+awarded to Hiren MehtaIBM Business Excellence Award
+Top Systems Partner for Revenue 
+Achievement West in 2018 Digital Edge’s “Top IT 
+Solution Provider of India” 
+2022
+
+=== page 19 ===
+Industry Overview
+
+=== page 20 ===
+India IT, BPM & Data Centre Market Overview  
+India’s IT & BPM industry is among the world’s largest, valued at USD 282.6 billion in FY25 with a~5.1% YoY growth . Contributing nearly 8% to India’s GDP
+andemploying 5.4million+professionals ,thesectorcontinuestoexpandthroughrapiddigitaltransformationandadoptionofAI,cloud,andcybersecurity.
+The Union Budget 2025–26 allocated ₹2,000 crore for AI and digital infrastructure, including ₹500 crore for an AI Centre of Excellence in Education. Focus on 
+cybersecurity, hyper-scale computing, block chain , and PLI incentives for IT hardware , supported by India’s low data costs (₹10/GB) , is driving digital 
+growth.
+India’sData Centre market , valued at ~USD 10.6 billion in 2025 , is forecasted to reach ~USD 21.8 billion by 2030 with aCAGR of ~15.5% , supported by
+surgingclouddemandandcapacitygrowthprojectedat ~21%CAGR (to3,400MW).
+282.6297312.2328.1344.9
+FY25 FY27E FY28E FY29E FY30EIndia’s IT and BPM Industry (USD Billion)
+Source: https://www.nasscom.in/sites/default/files/media_pdf/Nasscom%20SR%20Press%20release.pdf; https://www.grandviewresearch.com/horizon/outlook/it-services-market/india; https://www.grandviewresearch.com/horizon/outlook/business-
+process-management-market/india ; https://www.fortuneindia.com/business-news/indias-it-sector-surged-to-282-billion-in-revenue-in-fy25-claims-union-minister-ashwini-vaishnaw/120859    
+10.614.216.41921.8
+2025 2027 2028 2029 2030India’s Data Centre Industry (USD Billion)
+Key Growth Drivers
+•Strengthening Cybersecurity Ecosystem
+•Expanding Digital Talent Pool
+•Accelerating Cloud Transformation
+•Growth in Managed & SaaS Solutions
+•Supportive Policy and Investment 
+Framework
+=== page 21 ===
+Financial Highlights
+
+=== page 22 ===
+Chairman & Managing DirectorDuring H1 FY27, Unified Data-Tech Solutions continued to demonstrate strong growth
+momentum, supported by healthy demand for enterprise technology solutions, deeper client
+relationships, and its comprehensive portfolio of data centre infrastructure, cloud, cybersecurity
+and system integration services. The Company reported revenue from operations of ₹222.96
+crore,registeringagrowthof 49.61%YoY .
+More importantly, the Company delivered a strong improvement in profitability, with EBITDA
+increasing by 76.04% YoY to₹33.13 crore and Profit After Tax (PAT) growing by 63.12% YoY to
+₹28.17 crore . During the period, the Company added over 10 new enterprise customers, further
+strengthening its client base and reinforcing its position as a trusted technology partner across
+diverseindustries.
+Going forward, the Company will focus on converting its expanding customer relationships into
+new business opportunities, while strengthening its presence across key industry segments. With
+a diversified portfolio of technology products and services, established OEM partnerships, and a
+strong systems integration capability, Unified Data-Tech Solutions is well positioned to address
+evolving enterprise IT requirements. Its emphasis on broadening service offerings, pursuing
+opportunities in the public sector, and expandingits geographical reach is expectedto support its
+nextphaseofgrowthandstrengthenitslong-termbusinessprospects.
+=== page 23 ===
+66 198 
+110 157 150 44 62 
+110 131 
+73 
+FY23 FY24 FY25 FY26 H1-FY27
+Products Services110 56%
+8%35%1%
+BFSIManufacturing IT/ITeS Others
+Products & Services 
+260
+220H1 FY27 Industry Split
+288
+Numbers are rounded-off to nearest integer 223
+=== page 24 ===
+192233
+13%15%15%
+0%5%10%15%20%25%30%
+05101520253035
+H1 FY26 H2 FY26 H1 FY27EBITDA* & Margins 
+172328
+12%17%13%
+0.00%5.00%10.00%15.00%20.00%25.00%30.00%
+051015202530
+H1 FY26 H2 FY26 H1 FY27PAT & Margins149139223
+H1 FY26 H2 FY26 H1 FY27Revenue from Operations
+75%68%
+33%25%32%
+67%
+H1 FY26 H2 FY26 H1 FY27
+Product ServicesRevenue Split
+Numbers are rounded-off to nearest integer
+*EBITDA is calculated excluding other income
+=== page 25 ===
+H2 FY26 Y-o-Y (%) H1 FY26 H1FY27 Particulars (₹ Cr)  
+138.97 49.61% 149.03 222.96 Revenue from Operations
+9.39 4.37 4.57 Other Income
+148.36 48.32% 153.40 227.53 Total Revenue
+112.03 125.72 184.57 Purchase of Stock-in-trade 
+3.65 2.84 3.30 Employee Expenses 
+1.77 1.65 1.96 Other Expenses
+117.46 45.79% 130.21 189.83 Total Expenditure
+21.51 76.04% 18.82 33.13 EBITDA*
+15.48% 223 bps 12.63% 14.86% EBITDA Margin 
+0.33 0.25 0.24 Depreciation
+0.00 0.00 0.00 Interest / Finance Cost
+30.58 63.30% 22.94 37.46 PBT
+7.10 5.67 9.29 Tax
+23.48 63.12% 17.27 28.17 PAT
+16.89% 104 bps 11.59% 12.63% PAT Margin 
+11.68 8.60 14.02 Basic EPS
+*EBITDA is calculated excluding Other Income
+
+=== page 26 ===
+30.09.26 31.03.26 31.03.25 Assets ₹Cr
+13.05 23.23 36.25 Fixed Assets
+1.02 1.19 1.31 Property, Plant and Equipment 
+0.00 0.00  0.00 Capital Work in Progress
+0.03 0.03 0.00 Intangible Assets
+11.59 21.61 34.57 Non Current Investments
+0.28 0.27 0.24 Deferred tax assets (net)
+0.00 0.00 0.00 Long Term Loans and Advances
+0.13 0.13 0.13 Other Non Current Assets
+187.18 173.75 110.07 Current Assets
+136.88 102.37 85.44 Current Investments 
+0.00 0.00 0.00 Inventories
+31.01 54.88 20.71 Receivables
+14.46 2.37 1.23 Cash & Bank Balance
+0.00 0.00 0.00 Short Term Loans and Advances
+4.84 14.13 2.69 Other Current Assets
+200.24 196.99 146.32 Total Assets30.09.26 31.03.26 31.03.25 Liabilities ₹ Cr
+155.76 138.64 97.89 Shareholders Funds
+20.09 20.09 20.09 Share Capital
+135.67 118.55 77.80 Reserves and Surplus 
+0.00 0.00 0.00 Non Current Liabilities
+0.00 0.00 0.00 Long-term borrowings 
+0.00 0.00 0.00 Lease Liability
+0.00 0.00 0.00 Long Term Provisions
+44.48 58.35 48.43 Current Liabilities
+0.00 0.00 0.00 Short term Borrowings
+38.27 55.29 45.98 Trade Payables
+5.95 3.05 2.44 Other Current Liabilities
+0.26 0.01 0.01 Short Term Provisions 
+200.24 196.99 146.32 Total Equity & Liabilities
+
+=== page 27 ===
+3.82
+2.272.984.21*
+FY24 FY25 FY26 H1 FY27Current Ratio ROCE (%)
+65.54%
+55.34%
+45.25%
+16.64%*
+FY24 FY25 FY26 H1 FY27ROE (%)
+48.72%
+42.14%
+34.45%
+19.14%*
+FY24 FY25 FY26 H1 FY27
+ROE = Net profit / Average Shareholders Funds
+ROCE = EBIT / (Shareholders Funds + Long Term 
+Debt + Short Term Debt)*Not Annualized
+=== page 28 ===
+Thank You
+Investor Relations Advisors Company 
+AdfactorsPR Pvt. Ltd.
+Nishita Bhatt
+nishita.bhatt@adfactorspr.com
+Vaibhav Gupta
+vaibhav.gupta@adfactorspr.com
+www.adfactorspr.comUnified Data-Tech Solutions Ltd.
+Mr. Shrawan Shukla
+shrawan.shukla@udtechs.com
+www.udtechs.comFor further information, please contact:

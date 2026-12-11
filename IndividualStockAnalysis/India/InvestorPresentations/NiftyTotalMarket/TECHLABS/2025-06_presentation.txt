@@ -1,0 +1,280 @@
+
+=== page 1 ===
+ 
+  
+ CIN: L74899DL2000PLC105611  
+ GSTIN: 07AABCT1513D1ZY  
+ ISO 27001:2022  
+ 
+E-mail: compliance@tridenttechlabs.com, www.tridenttechlabs.com     DATE: 5TH JUNE  2025  
+The Manager,  
+Listing & Compliance Department,  
+National Stock Exchange of India Limited  
+Exchange Plaza, 5th Floor, Plot No. C/1,  
+G Block, Bandra Kurla Complex, Bandra,  
+Mumbai – 400051.  
+ 
+Dear Sir/Madam,  
+ 
+Sub:  Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI Listing Regulations”) – 
+Investor Presentation  
+ 
+REF: SCRIP CODE: TECHLABS  
+ 
+Pursuant to the provisions of Regulation 30 of the SEBI Listing Regulation, we are enclosing 
+herewith a copy of the Investor Presentation on Audited Standalone and Consolidated Financial 
+Results of the TRIDENT TECHLABS LIMITED, for the half year and year e nded March 31, 2025 . 
+ 
+This Presentation is also being uploaded on the Company’s website at www.tridenttechlabs.com  
+   
+Kindly take the same on your record.  
+ 
+Thanking you,    
+FOR, TRIDENT TECHLABS LIMITED  
+ 
+ 
+ 
+____________________________________  
+SUKESH CHANDRA NAITHANI  
+CEO, CFO & DIRECTOR  
+(DIN: 00034578)  
+ 
+DATE : 5TH JUNE , 2025  
+PLACE: NEW DELHI  
+=== page 2 ===
+corporate@tridenttechlabs.com
+www.tridenttechlabs.comTrident Techlabs Limited
+@techlabstridentTrident Techlabs Limited
+Investor Presentation
+
+=== page 3 ===
+02
+03
+0405 01 About us
+Our Services
+Financial Snapshot 
+FY 25
+Strategic Shifts06 FY 26 & Beyond
+07TechLabs  USP
+Business Highlights
+08Acquisitions & 
+Future ProspectsParticulars
+
+=== page 4 ===
+Safe Harbour Statement
+This presentation and the accompanying materials are intended solely for informational purposes and do not constitute a prosp ectus, placement memorandum, or an offer 
+to sell or a solicitation of an offer to purchase any securities. No representation or warranty, express or implied, is made as to the accuracy, completeness, or fairness of the 
+information or opinions contained herein. The information presented is current only as of the stated date and may be subject to change without notice.
+This presentation contains certain “forward -looking statements,” which include, but are not limited to, statements regarding Tri dent Techlabs Limited’s strategic initiatives, 
+future business outlook, and anticipated financial performance. These statements are based on management’s current expectatio ns, estimates, and projections, and are 
+subject to known and unknown risks, uncertainties, and other factors that could cause actual results to differ materially fro m those expressed or implied. Such factors include 
+macroeconomic conditions, regulatory developments, currency and interest rate fluctuations, competitive dynamics, technologic al changes, and financial conditions of 
+counterparties.
+Trident Techlabs Limited undertakes no obligation to update or revise any forward -looking statements, whether as a result of new  information, future events, or otherwise. 
+Any reproduction or distribution of this presentation, in whole or in part, without prior consent is strictly prohibited. No person is authorized to provide information or make 
+representations not contained in this presentation, and any reliance on such information shall be at your own risk.
+
+=== page 5 ===
+We are a knowledge -based  corporation  offering  custom -built  technology  
+solutions  for engineering  excellence  in Electrical  Power,  Cyber  security,  
+Engineering  Solutions  and Semiconductor  industry .
+We provide  Solutions  & Services  built  around  System -level  Simulation  of 
+Electrical,  Electronics  & Mechanical  Systems . 
+With  a strong  market  presence  spanning  India,  South  Asia,  Southeast  
+Asia,  and the Middle  East,  we have  established  trusted  relationships  with  a 
+diverse  clientele,  including  electric  power  utilities,  electrical  consultants,  
+electronics  manufacturers,  defense  establishments,  R&D  institutions,  and 
+engineering  universities .
+Supported  by a team  of 160 skilled  engineers  across  our offices  in India  
+and the UAE,  we deliver  localized,  high -impact  technology  solutions  
+tailored  to client  needs,  ensuring  agility,  domain  expertise,  and sustained  
+value  creation .About Us
+ChennaiBangaloreHyderabadPuneDelhiDehradun
+Kolkata
+
+=== page 6 ===
+Power 
+Solutions
+We provide a variety of advisory and engineering consultancy services and software solutions designed to enhance the efficien cy 
+of electrical power delivery systems and IT -enabled management of  client’s operations  
+Our specialized engineering consultancy services cover
+•Services for Distribution Energy Loss Reduction
+•Transmission systems planning and studies
+•Distribution systems planning & studies 
+•Industrial power systems planning 
+•Electrical safety studies.Our Solutions & Services
+
+=== page 7 ===
+Engineering 
+Solutions  
+For Defense 
+& Aerospace
+Techlabs  is a prominent  player  in the defence  and aerospace  for specialized  solutions  for 
+•System -level  design  in electronics,  mechanical  engineering  and multi -physics . 
+•Multi  body  dynamics  
+•Mechatronics
+•System  Reliability  and
+•Related  ServicesOur Solutions & Services
+
+=== page 8 ===
+Cyber 
+Security
+•Application  vulnerability  testing  solutions
+•End  point  management  tools .
+•Services  related  to :-
+✓Security  consulting  and risk advisory
+✓Vulnerability  & Threat  AssessmentOur Solutions & Services
+
+=== page 9 ===
+Our Solutions & Services
+Semiconductor   
+   Design
+•VLSI Design services catering to Digital and Analog design for multinational semiconductor companies
+•Venture into Turnkey projects to deliver end to end semiconductor design
+•Systems Designs to expand into defense, automative, IOT and telecom sectors with expertise in the areas of FPGA, embedded 
+and board designs.
+
+=== page 10 ===
+Financial Snapshot FY 25
+Total Revenue: INR 77.3 crore, +5.9% YoY
+EBITDA:  
+INR 19.42 crore, +18.8% YOY, improved operational efficiency
+Profit After Tax (PAT):
+INR 11.51 crore, +22.8% YOY, enhanced profitability
+ROCE (Return on Capital Employed): 29.5%
+77.319.4215.511.5
+7316.3512.269.36
+0 10 20 30 40 50 60 70 80 90TOTAL REVENUEEBITDAPBTPATFY 2024 -25 Financial Snapshot
+2023-24 2024-25
+=== page 11 ===
+YTD Strong Order Book
+As of today, Trident Techlabs has an order book of INR 89.54  crore, reflecting strong demand and 
+client trust. The diversified projects span critical sectors, with substantial repeat business 
+highlighting lasting relationships. This robust order book ensures revenue visibility and sets a solid 
+foundation for FY 26 growth momentum. 
+
+=== page 12 ===
+Early Engagement
+Focus on shorter sales cycle 
+opportunities.
+Private Sector Focus
+Balance government project delays.
+Geographic Expansion
+Traction in the Middle East via 
+Dubai office.
+Product Diversification
+Into Semiconductors/ System 
+Design/Cyber security.
+Strategic Shifts for FY 26
+
+=== page 13 ===
+Trusted Partner
+A trusted technology partner.
+Sustained Handholding for clients
+Multi year contracts for post sales support
+Proven Value
+Hands -on tech collaboration, not just product push.
+Repeat Clients
+Client satisfaction validates our performance.Techlabs USP
+
+=== page 14 ===
+Balanced Quarterly Targets
+Replacing year -end heavy revenue goals.Redundant Pipeline
+To absorb potential deal slippages.Diversified Orders
+Not over -reliant on big -ticket orders
+.
+Mitigating  Lumpiness
+
+=== page 15 ===
+1Sustainable Growth
+Achieving predictable and diversified growth.
+2Increased Win Rate
+Across private, defense, and overseas markets.
+3Massive Pipeline
+Fueling future revenue expansion.
+FY26 revenue is set to exceed original FY25 expectations. 
+We anticipate an increased win rate. This will span private, defense, and overseas markets. 
+A sustainable, diversified, and predictable growth model is underway.FY26 & Beyond
+
+=== page 16 ===
+Objectives
+-Diversification into new business to grow the revenue & address  the lumyness 
+-Achieve more predictability to our business 
+Why Semiconductor
+-Semiconductor  eco system  is growing  globally  and so as in India
+-Cutting  Edge  Technology
+-The global  semiconductor  market  is estimated  to reach  $1.1 trillion  by 2030
+-Growing  at a compound  annual  growth  rate (CAGR)  of 8.6% from  2022  to 2030
+-India’s  semiconductor  market  is currently  valued  at approximately  $27 billion  in 2023 , 
+with  projections  to reach  $64 billion  by 2026 , growing  at a CAGR  of 19%
+-The industry  has seen  exponential  growth  driven  by the rising  adoption  of technologies  
+like artificial  intelligence  (AI), the Internet  of Things  (IoT),  5G, and autonomous  vehicles
+Techlabs Semiconductor
+=== page 17 ===
+Semiconductor Design Services & Turnkey
+-Provide services to Semiconductor multinationals globally and Indian start ups 
+-End to End Digital & Analog  designs
+-Run the ODCs for multinational companies in India
+Systems  Design
+-Focus  on FPGA  based  sytems,  Embedded/Firmware  & Board  design  projects
+-Would  address  the requirements  from  Indian  Govt . sector  such  as Defence,  
+Space  & Navy  
+-Support  the “Make  in India”  initiative
+-Would  serve  the areas  of Medical,  Automotive,  IoT & various  Industrial  
+Applications
+Scope at Techlabs Semiconductor
+=== page 18 ===
+Business Highlights
+
+=== page 19 ===
+Global Expansion: New Dubai Office
+Leverage Strategic 
+Hub
+Access to a robust business 
+ecosystem and infrastructure 
+development.Accelerate Growth
+Enhanced capability to 
+capitalize on emerging 
+market trends.
+Diversify Revenues
+Strengthens global competitiveness and revenue diversification.Strategic location
+Inaugurated first overseas office 
+in Dubai, a key growth region. 
+This marks a major step in 
+expanding our global footprint.Regional Engagement
+Dubai office to enhance client 
+relations and partnerships locally. 
+Focused on delivering tailored 
+Solutions for Middle Eastern markets.
+
+=== page 20 ===
+Creating Innovation and Value
+Synergistic Expertise
+Combine core capabilities with Techlabs' cutting -edge know -how.
+Value Creation
+Develop innovative products that drive stakeholder returns.
+Long -Term Growth
+Establish a strong platform for sustained technological 
+leadership.
+
+=== page 21 ===
+Workforce Growth and Outlook
+Current Size
+Workforce expanded to 160 
+employees as of 2025.Short -Term Forecast
+Targeting approximately 
+30% to 40% growth aligned 
+with expansion plans.
+Key Appointments: -
+1.Appointment of Mr. Sanjay Gandhi as Chief Executive Officer of Techlabs 
+Semiconductor
+2.Appointment of Chief Operating Officer In Power Systems Group
+3.Appointment of Mr. Raghu Panikar  as Advisor to Techlabs Semiconductor
+4.Appointment of Dr S.J.Satti  as Executive Director
+
+=== page 22 ===
+Contact Us
+info@tridenttechlabs.com
+Q&A
+Ready for your questionsThank you

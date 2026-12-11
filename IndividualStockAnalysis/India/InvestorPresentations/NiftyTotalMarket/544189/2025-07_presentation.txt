@@ -1,0 +1,694 @@
+
+=== page 1 ===
+ 
+ 
+Date: July 10th, 202 5 
+ 
+To, 
+The Manager,  
+Listing Department,  
+BSE Limited,  
+SME Division,  
+P. J, Towers, Dalal Street  
+Mumbai - 400 001.  
+ 
+ 
+Subject: Investor Presentation  
+Scrip Code: - 544189  – SATTRIX INFORMATION SECURITY LIMITED  
+ 
+Dear Sir/Madam,  
+ 
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation s, 
+2015, please find enclosed herewith Investor Presentation of the Company.  
+The above presentation is also  accessible on the Company’s website at www.sattrix.com . 
+Kindly take the above information on the record.  
+Yours faithfully,  
+ 
+For, Sattrix Information Security Limited  
+(formerly known as Sattrix Information Security Private Limited)  
+ 
+ 
+ 
+Ms. Rina Kumari  
+Company Secretary  
+M. No.: A70059  
+ 
+Encl .: As above  
+=== page 2 ===
+Investor Presentation
+31 March, 2025st www.sattrix.com
+SATTRIX INFORMATION 
+SECURITY LIMITED
+=== page 3 ===
+Page 2SAFE HARBOUR
+This presentation and the accompanying slides (the “Presentation”), which have been prepared by Sattrix Information Security Limited (the
+“Company’), have been prepared solely for information purposes and do not constitute any offer, recommendation or invitation to purchase or
+subscribe for any securities, and shall not form the basis or be relied on in connection with any contract or binding commitment whatsoever. No
+offering of securities of the Company will be made except by means of a statutory offering document containing detailed information about the
+Company.
+This Presentation has been prepared by the Company based on information and data which the Company considers reliable, but the Company
+makes no representation or warranty, express or implied, whatsoever, and no reliance shall be placed on the truth, accuracy, completeness,
+fairness and reasonableness of the contents of this Presentation. This Presentation may not be all inclusive and may not contain all of the
+information that you may consider material. Any liability in respect of the contents of, or any omission from, this Presentation is expressly
+excluded. 
+Certain matters discussed in this Presentation may contain statements regarding the Company’s market opportunity and business prospects
+that are individually and collectively forward-looking statements. Such forward-looking statements are not guarantees of future performance
+and are subject to known and unknown risks, uncertainties and assumptions that are difficult to predict. These risks and uncertainties include,
+but are not limited to, the performance of the Indian economy and of the economies of various international markets, the performance of the
+industry in India and world-wide, competition, the Company’s ability to successfully implement its strategy, the Company's future levels of
+growth and expansion, technological implementation, changes and advancements, changes in revenue, income or cashflows, the Company's
+market preferences and its exposure to market risks, as well as other risks. The Company's actual results, levels of activity, performance or
+achievements could differ materially and adversely from results expressed in or implied by this Presentation. The Company assumes no
+obligation to update any forward-looking information contained in this Presentation. Any forward-looking statements and projections made by
+third parties included in this Presentation are not adopted by the Company and the Company is not responsible for such third-party statements
+and projections. All Maps used in the Presentation are not to scale. 
+All data, information and maps are provided "as is" without warranty or any representation of accuracy, timeliness or completeness.
+=== page 4 ===
+Founded in 2013, Sattrix Information Security Limited is a globally trusted
+cybersecurity solutions provider, delivering customer-centric, end-to-end
+services across India, the USA, the Middle East (UAE), and Malaysia. With over
+a decade of experience, we have positioned ourselves as a reliable partner for
+enterprises seeking to safeguard their digital assets in an ever-evolving threat
+landscape.
+At Sattrix, we specialize in building robust, agile cybersecurity solutions— both
+cloud-based and on-premise—tailored to our clients' unique needs. Our
+services are designed to proactively protect organizations from unauthorized
+access, data breaches, and evolving cyber threats, while ensuring business
+continuity and regulatory compliance.
+Driven by the philosophy of "Removing the Risk from the Universe ", the name
+Sattrix fuses the elements of Satt (Universe), Ri (Risk), and X (Extenuation),
+reflecting our mission to eliminate cybersecurity risks and enable seamless
+digital operations.
+Combining cutting-edge technology with deep domain expertise, we
+continuously adapt our solutions to meet changing client requirements, making
+Sattrix a future-ready cybersecurity partner for enterprises worldwide.
+COMPANY OVERVIEW
+Page 3
+=== page 5 ===
+WHAT DRIVES US
+Page 4MISSION
+We believe trust is earned—not given. Our
+mission is to become the most trusted
+cybersecurity partner by consistently
+delivering transparent, dependable, and
+client-focused solutions to organizations
+around the world.VISION
+To be a globally recognized cybersecurity
+partner, empowering organizations with
+cutting-edge, reliable, and future-ready
+security solutions.VALUES
+At Sattrix, our core values shape everything we do.
+We operate with integrity, transparency, and a
+deep commitment to our clients' success. We
+embrace change, champion innovation,
+encourage diversity and inclusion, and cultivate
+a collaborative environment. Our pursuit of
+excellence drives us to deliver solutions that stand
+the test of time and technology.
+EXPERIENCED
+LEADERSHIP COMPETITIVE
+STRENGTHS Promoters with over a decade in the
+IT and cybersecurity domain.SKILLED
+TEAM
+A professional and operationally
+strong workforce focused on service
+excellence.DOMAIN
+EXPERTISE
+Deep understanding of evolving
+risks and the agility to address
+complex challenges.
+
+=== page 6 ===
+Tangible
+presence in 4
+Countries
+Page 5KEY HIGHLIGHTS
+21 Million+ Hours of
+Experience350+ Customers
+Served
+Number of newly joined
+employees (FY 2024-25)Number of EPS
+MonitoredRise in active
+ usersNew connections made
+through our website.
+Catering to 
+12+ Countries500+ Projects
+Delivered63405.5%
+5.84
+M ILLION 
+Ongoing Trusted clients with continual
+services for more than
+3+ Years - 09 
+5+ years - 1077K
+=== page 7 ===
+2013 - FOUNDATION
+Sattrix was founded with a clear
+vision to deliver high-quality,
+customer-centric cybersecurity
+solutions.
+2014 – GAINED OEM
+TRUST
+Earned the confidence of a
+leading global security OEM,
+marking the beginning of trusted
+industry partnerships.2015 –
+INTERNATIONAL
+EXPANSION
+Expanded operations to the UAE with a
+registered office and launched 24x7
+Security Operations, enhancing
+service delivery capabilities.
+2018 – ENTRY INTO
+THE US MARKET
+Recognized and commenced
+operations in the United States,
+reinforcing the company's global
+footprint.2019 – STRATEGIC
+PARTNERSHIPS IN
+INDIA
+Launched TAC for ESET and became the
+official EDR and MDR partner for ESET in
+India, strengthening alliances with key
+OEMs.
+2020 – SERVICE
+EXPANSION
+Expanded service offerings and
+deepened OEM partnerships,
+further establishing a stronghold
+in managed security services.2022 –
+COLLABORATION WITH
+SPLUNK
+Entered into a strategic partnership
+with Splunk to deliver their products
+and professional services, enhancing
+the solution portfolio.
+2024 – LISTED ON
+BSE
+Achieved a significant corporate
+milestone by becoming a
+publicly listed company on the
+Bombay Stock Exchange (BSE).
+Page 6TIMELINE
+A Decade of Innovation and Expansion
+
+=== page 8 ===
+Sattrix Information
+Security Limited:
+Impressive market
+debut on SME-BSE.
+Opening Price: Listed
+at ₹150 per share,
+reflecting a 23.96%
+premium over the
+issue price of ₹121 per
+share.
+Page 7IPO DETAILS
+Upper Circuit Hit: stock
+hit the 5% upper circuit
+at Rs. 157.50 on the very
+first day of its listing
+reflecting 30% premium
+over the issue price of
+Rs. 121.The IPO of Sattrix was
+subscribed 70.44
+times, receiving bids
+for 12,03,20,000
+shares against the
+total offer size of
+17,08,000 shares,
+indicating
+exceptionally strong
+demand from
+investors.
+
+=== page 9 ===
+Page 8OPERATIONAL HIGHLIGHTS
+Infrastructure Expansion (Krish
+Cubical – Corporate Office
+09.07.2024)
+Successfully transitioned to a new 10,000 sq.
+ft. corporate facility, accommodating over
+180 personnel. The space includes a state-
+of-the-art, dedicated Security Operations
+Center (SOC) with a 40-seat capacity per
+shift.
+B- Block, 10th Floor, Office No. 1002-1012, Krish
+Cubical, Opposite Avalon Hotel, Nr.
+Govardhan Party Plot, Thaltej, Ahmedabad-
+380059, Gujarat, IndiaEXPANSION OF OEM
+PARTNERSHIPS
+Forged new alliances with leading
+Original Equipment Manufacturers
+(OEMs) to expand our
+cybersecurity capabilities:
+XM Cyber
+Group-IB
+Tenable
+SERVICE LINE DIVERSIFICATION
+Launched a dedicated business unit
+focused on Managed IT and
+Infrastructure Services, enhancing our
+service offerings and operational
+agility.TALENT AUGMENTATION
+Strengthened our technical delivery
+team by onboarding experienced
+professionals specializing in Splunk
+technologies.Global Footprint Expansion
+Entered into European Union (EU)
+region via entering into Partnership
+Agreement with Strolling digital (a
+startup entity) engaged in the
+business of digital transformation
+services which creates innovative
+digital strategies, making a
+transition from an alog to digital &
+leading cross-cutting projects.ISO Certificate
+The Company has got
+certificate no. IS 750256
+which is effective from 15-
+08-2024 & will expire on 13-
+07-2027 by BSI Group of
+Companies.
+Incorporated Joint Venture in
+Malaysia
+on 26 November, 2024 in Kuala
+Lumpur with ratio of 51:49.th
+In current year (2025-26), we are
+moving for further process of JV with
+Strolling digital in spain for further
+expansion.PROJECT DELIVERY EXCELLENCE
+Successfully executed and delivered
+two large-scale, enterprise-grade
+Splunk deployments, reinforcing our
+implementation expertise.STRATEGIC CLIENT ACQUISITION
+Secured a marquee engagement
+with SBI Card for the implementation
+and operation of their dedicated SOC
+—marking a significant milestone in
+our service portfolio.1 2 3 4 5 6 7 8 9
+
+=== page 10 ===
+Page 9OUR SERVICES
+Services includes the capability of identifying the
+requirement and preparing solution for customer. 
+•Solution designing and product procurement
+•Implementation of Technology
+•Upgradation/Migration.
+•Customize Integration.
+•API development
+•Consult with customer & Meet customer requireTECHNOLOGY
+CONSULTINGIT INFRASTRUCTURE MANAGEMENT
+& TAC SUPPORT
+Managed Infra and TAC support services helps
+customer on day-to-day operations on the IT and IT
+security products
+•Change Management
+•Configuration Review
+•Administration and Housekeeping
+•Regular Health check
+•Configuration / Customization Support
+•Patch upgrades & updateCustomized threat assessments based on detailed risk analysis:
+•Vulnerability Assessment – Identify and understand
+security risks across digital systems.
+•Penetration Testing – Simulated attacks to uncover
+weaknesses and recommend fixes.
+•Red Teaming – Real-world attack simulations to test
+internal defense readiness.
+•Anti-Phishing Solutions – Simulated phishing to evaluate
+user awareness and reduce risk.
+•Application Security – Secure app development through
+rigorous testing and consulting.
+MANAGED SOC
+SERVICES
+24x7 outsourced cybersecurity support via our fully-
+equipped SOC:
+•24x7 Threat Management
+•Threat Hunting
+•Incident Response
+•Advanced Analytics
+•MDR
+ASSESSMENT
+SERVICES
+=== page 11 ===
+TESTING
+ Rigorously test for security,
+performance, and functionality
+to ensure a stable product.
+DEPLOYMENT
+Code implementation and
+integration of all required
+functionalities.STRATEGIC PLANNING
+Define the roadmap, timelines,
+and resource allocation based
+on gathered insights.
+SYSTEM DESIGN
+Create robust, scalable, and
+secure system architecture and
+user interface design.LAUNCH
+ Deploy the final solution in the
+live environment.SUPPORT &
+MAINTENANCE
+Provide ongoing technical
+support and ensure continuous
+operation.
+UPDATES &
+UPGRADES
+ Implement improvements and
+add new features based on
+client feedback and technology
+advancements.
+Page 10OUR STANDARD SERVICE
+EXECUTION APPROACH
+CLIENT REQUIREMENT
+GATHERING
+Understand the specific needs,
+objectives, and expectations of
+the client.
+=== page 12 ===
+Page 11STRATEGIC PILLARS
+CUSTOMER-CENTRIC INNOVATION
+Deployed advanced automation in ticket
+management workflows to improve SOC &
+Managed IT process efficiency.
+Enhanced compliance reporting mechanisms
+aligned with global standards, including CIS
+Benchmarks, NIST, and other information
+security frameworks.STRATEGIC ALLIANCES
+Strengthened our technology ecosystem
+through partnerships with leading global
+OEMs: Palo Alto Networks, Splunk,Google,
+Liongard, and one additional OEM to be
+confirmed.
+TALENT DEVELOPMENT &
+ENABLEMENT
+Institutionalized a structured learning and
+development framework focused on
+continuous upskilling and technical
+certifications. Invested in cutting-edge labs
+and demo environments to provide hands-on
+training and real-world exposure to technical
+teams.TECHNOLOGY-DRIVEN GROWTH
+SaaS-based Ticketing: Improved incident
+visibility and response management.
+Process Efficiency: Streamlined project
+execution using different cloud based  tools for
+efficient & effective operations & exceution.
+Data Center Expansion: Boosted processing
+power and system performance towards near
+real-time threat detection & response .
+Cyber Compliance Software: Under
+development (as per Prospectus dated
+29.05.2024); AI/ML-powered tool to detect
+·compliance variations towards pre-defined
+standards/guidelines given by
+authorities/Globe standards Organization.
+Targeted Completion: 3 years.
+
+=== page 13 ===
+Page 12INDUSTRIES WE SERVE
+BANKING, FINANCIAL SERVICES
+& INSURANCE (BFSI)HEALTHCARE &
+PHARMACEUTICALSITIS
+MANUFACTURING & CRITICAL
+INFRASTRUCTUREGOVERNMENT &
+PUBLIC SECTORRETAIL & E-COMMERCE
+
+=== page 14 ===
+We proudly serve a broad spectrum of clients across critical sectors, including:
+GOVERNMENT
+DEPARTMENTS
+BANKING
+INSTITUTIONS
+STOCK BROKING
+ENTITIESBoth State and Central agencies
+Including Banks and NBFCs
+Leading firms in capital markets
+Page 13DIVERSE & TRUSTED CLIENTELE
+=== page 15 ===
+PARTNER ECOSYSTEM MSS CUSTOMERS
+Page 14DIVERSE & TRUSTED CLIENTELE
+=== page 16 ===
+Sattrix Information Security Ltd. holds a crucial ISMS certification
+that underlines its commitment to top-tier cybersecurity
+standards. This certification covers the management and
+enhancement of information security controls across its core
+services—Managed Security Services (SOC), Cybersecurity
+Assessments, and Hybrid IT Solutions .
+Backed by strong support functions like IT, HR, Legal, Accounts,
+and Physical Security , the certification ensures secure handling
+of all digital and physical assets by Sattrix and its authorized
+partners.
+Aligned with the Statement of Applicability (version 1.0, dated 7-
+June-2024), this certification is a key differentiator , reinforcing
+Sattrix’s position as a trusted name in the cybersecurity space.CERTIFIED SCOPE – STRENGTHENING
+CYBERSECURITY EXCELLENCE
+Page 15QUALITY CONTROL AND CERTIFICATIONS
+
+=== page 17 ===
+Page 16INDUSTRY OVERVIEW
+The Global Cyber Security Market size is expected to
+be worth around USD 608.3 Billion by 2033 from USD
+192.4 Billion in 2023, growing at a CAGR of 12.2% during
+the forecast period from 2024 to 2033. In 2023, North
+America held a dominant market position, capturing
+more than a 36.8% share, holding USD 70.8 Billion
+revenue.
+The cyber security market is a rapidly expanding
+industry driven by the increasing need to protect
+against persistent cyber threats and sophisticated
+cyberattacks. 
+As organizations and consumers shift more of their
+business and personal activities online, the demand
+for robust cyber security solutions has escalated. The
+market is characterized by the development of
+advanced security solutions, including next-
+generation firewalls, unified threat management,
+encryption technologies, and threat intelligence
+platforms.MARKET.US
+
+=== page 18 ===
+Page 17GROUP COMPANIES
+Sattrix Information Security Limited
+Addresses:
+28, Damubhai Colony, Anjali Crossroads, Bhattha, Ahmedabad
+– 380007
+B-10th Floor, Krish Cubical, Sindhu Bhavan Marg, Thaltej,
+Ahmedabad – 380059, Gujarat
+Type: Parent Entity
+Sattrix Information Security DMCC
+Address: Unit No. 4405-28-D14, Mazaya
+Business Avenue BB2, Plot No: JLTE-PH2-BB2,
+Jumeirah Lakes Towers, Dubai
+Ownership: 100% of SattrixSattrix Information Security Inc
+Address: 8 THE GREEN STE B, Dover, DE-19901,
+State of Delaware, City of Dover, County of Kent
+Ownership: 100% of SattrixSattrix Information Security SDN
+BHD
+Address: Unit 13-07, Q Sentral, Jalan Stesen
+Sentral 2, KL Sentral, 50470 Kuala Lumpur,
+Malaysia
+Ownership: 51% of Sattrix
+=== page 19 ===
+OUR CORE USPS
+SERVICE-FIRST
+MINDSET
+GLOBAL PRESENCE,
+LOCAL EXPERTISECUSTOMER-CENTRIC
+FLEXIBILITY
+UNCOMPROMISING
+QUALITYService excellence is part of our
+DNA. We focus on what clients
+truly need on-ground, not just
+what looks good in a
+presentation.
+With operations in the UAE, USA,
+and India, and extended reach
+through trusted partners, we
+serve clients across the globe
+seamlessly.Our highly adaptable approach
+allows us to customize solutions
+to fit each client’s unique
+requirements.
+We uphold industry-leading
+standards in service delivery,
+consistently exceeding both
+defined service levels and
+customer expectations.1 2
+3 4
+Page 18WHAT DIFFERENTIATES US
+
+=== page 20 ===
+Mr. Sachhin
+Kishorbhai
+Gajjaer
+Mr. Sachhin Gajjaer holds a Computer
+Engineering degree and an MBA in IT. With 15+
+years of expertise in solution architecture, risk &
+compliance, and cybersecurity, he has worked with
+firms like Microsoft R&D, Accenture, HCL, and
+Communard in Dubai. Before Sattrix, he was
+Practice Head & CTO at a listed firm in Mumbai.Mrs. Ronak 
+Sachin Gajjar
+Mrs. Ronak Gajjar is a seasoned HR professional
+with over 13 years of experience. A graduate from
+Dr. Babasaheb Ambedkar Marathwada University,
+she has managed HRM and compensation
+planning for global organizations, including
+NASA projects, and leads Sattrix’s people-first,
+ethical culture.
+Mr. Abhishek
+Madanlal
+Binaykia
+Mr. Abhishek Binaykia is an alumnus of Nirma
+University, NCSU, and UCLA Anderson. He brings
+deep global experience from Qualcomm, Broadcom,
+and startups, with key roles in marketing, product,
+and business strategy. He played a pivotal role in
+the $300M acquisition of eInfochips by Arrow
+Electronics and has also consulted for IPL teams on
+digital transformation.Mr. Ashish
+Kashi Parekh
+Mr. Ashish Parekh, a Chartered Accountant
+since 1991, brings three decades of experience
+across internal audits, IFRS, international
+taxation, and risk management. He has worked
+globally on due diligence and accounting
+assignments, and serves on audit committees
+of listed companies.Mr. Mayur
+Rathod
+Mr. Mayur Rathod holds a Bachelor's in
+Computer Science and an MCA. Currently
+serving as the Practice Development
+Manager, he plays a key role in building and
+scaling technology practices within the
+organization.
+Page 19BOARD OF DIRECTORS
+Co-founder and Director Co-founder and Director 
+Independent,
+Non-Executive Director  Director Independent,
+Non-Executive Director
+=== page 21 ===
+Page 20INVESTMENT HIGHLIGHTS OF THE YEAR 
+AS PART OF OUR STRATEGIC BUSINESS EXPANSION, SATTRIX INFORMATION SECURITY IS ACTIVELY DEVELOPING A PROPRIETARY
+ADVANCED CYBER COMPLIANCE SOFTWARE, LEVERAGING CUTTING-EDGE TECHNOLOGIES LIKE ARTIFICIAL INTELLIGENCE (AI)
+AND MACHINE LEARNING (ML).
+THIS INITIATIVE NOT ONLY REINFORCES OUR COMMITMENT TO INNOVATION BUT ALSO CREATES A LONG-TERM COMPETITIVE EDGE AND
+REVENUE OPPORTUNITY THROUGH SCALABLE, TECH-DRIVEN SOLUTIONS.To create high-value Intellectual Property
+(IP) that strengthens our technology
+portfolio and positions us as a leader in
+cyber compliance solutions.Enhanced protection for businesses,
+individuals, and brands
+Reduction in cyber-attack impacts and
+financial losses
+Strengthening client trust and digital
+ecosystem integrity
+The software is designed to proactively
+mitigate cyber threats, detect and
+eliminate malicious content, and disrupt
+cybercriminal infrastructure.Estimated completion within 3 years (as
+per Prospectus dated 29.05.2024).OBJECTIVE KEY BENEFITS
+FUNCTIONALITY DEVELOPMENT TIMELINE
+=== page 22 ===
+Page 21REVENUE BREAKUP
+74.94
+61.52
+2030.08
+790.36
+49.75
+932.11
+190.17
+187.29
+33.71OEM
+43.8%
+Other manufacturing
+28.7%Government & PSU
+26.3%
+Switch Purchase
+1.2%Amount in Rs. Lakhs
+Cyber security & software services(related party )
+E-Financial sectorE-commerce
+IT sector
+Manufacturing
+Telco
+Real estate, asset management
+Retail & consumers
+OthersOTHERS
+=== page 23 ===
+ParticularsH2FY25
+(Audited)H1FY25
+(Reviewed)HoH%H2FY24
+(Audited)YoY% FY25 (Audited)FY24
+(Audited)YOY%
+Revenue from Operations 2243.83 2219.34 1% 1522.97 47% 4463.17 4037.09 11%
+Other Income 32.69 10.89 200% 92.35 (65%) 43.58 96.2 (55%)
+Total income 2276.52 2230.23 2% 1615.32 41% 4506.75 4133.29 9%
+Total Expenditure 1683.3 2090.43 (19%) 1457.31 16% 3773.72 3786.52 0%
+EBITDA 593.22 139.8 324% 158.01 275% 733.03 346.77 111%
+Depreciation 36.74 80.06 (54%) 19.93 84% 116.8 34.75 236%
+Interest 22.13 6.04 266% 17.13 29% 28.18 35.15 (20%)
+Profit before Tax 534.35 53.7 895% 120.95 342% 588.05 276.87 112%
+Tax 169.47 13.97 1113% 33.62 404% 183.44 96.56 90%
+PAT 364.88 39.73 818% 87.33 318% 404.61 180.31 124%
+EBITDA Margin 26% 6% 320% 10% 155% 16.42% 8.59% 91%
+PAT Margin 16% 2% 808% 6% 184% 9.07% 4.47% 103%
+EPS 5.37 0.65 - 1.75 - 6.27 3.61 -
+Page 22PROFIT AND LOSS
+Amount in Rs. Lakhs
+=== page 24 ===
+Page 23BALANCE SHEET
+Particulars FY 2024-25 FY 2023-24
+Equity Capital 680.00 500.00
+Reserves 2972.96 854.85
+Borrowings 174.27 23.70
+Other Liabiities 1558.03 1018.47
+Total Liabilities 5385.26 2397.02
+Fixed Assets 332.87 138.87
+CWIP 0 35.34
+Loans & Advnaces 347.32 149.01
+Other Assets 4705.07 2073.80
+Total Assets 5385.26 2397.02
+Amount in Rs. Lakhs
+=== page 25 ===
+Page 24RATIOS
+REVENUE FROM OPERATIONSH2FY24 FY24 H2FY25 FY251522.972243.83
+4037.094463.17
+47% 11%
+( ₹ in Lakhs)
+EBITDAH2FY24 FY24 H2FY25 FY25158.01733.03
+346.77593.22
+275% 111%
+PATH2FY24 FY24 H2FY25 FY2587.33180.31404.61364.88
+124%318%
+( ₹ in Lakhs)( ₹ in Lakhs)
+
+=== page 26 ===
+Page 25FINANCIAL ANALYSIS
+Robust Revenue Growth (YoY)
+Revenue rose 47.33% YoY, from ₹1,522.97
+Lakhs to ₹2,243.83 Lakhs, showing strong
+demand traction.EBITDA Surge of Over 300% (HoH)
+EBITDA grew from ₹139.8 Lakhs to ₹593.22
+Lakhs — a 324.33% jump, driven by better
+operational leverage.
+Massive PAT Growth (HoH)
+PAT surged from ₹39.73 Lakhs to
+₹364.88 Lakhs — an eightfold increase,
+reflecting superior bottom-line
+performance.
+EBITDA Margin Expansion
+EBITDA Margin increased from 6.30% in
+H1FY25 to 26.43% in H2FY25, reflecting
+major gains in cost efficiency.Improved PAT Margin
+PAT Margin jumped from 1.79% in
+H1FY25 to 16.26% in H2FY25, indicating
+significantly stronger profitability per
+rupee earned.
+
+=== page 27 ===
+THANK YOU
+CS Rina Kumari+91 80006 85556 , +91 89051 81853 
++91 79681 96800
+ Investorrelations@sattrix.com
+For further details
+please contact:
+Investorrelations@sattrix.com

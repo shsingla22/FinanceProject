@@ -1,0 +1,254 @@
+ 
+ 
+ 
+ 
+                                
+                                               
+Ref: SK/CHN/202 4-25/E52 
+Novem ber 14, 202 4 
+National Stock Exchange of India Limited  
+Capital Market – Listing, Exchange Plaza,  
+5th Floor, Plot No. C/1 G Block,  
+Bandra – Kurla Complex, Bandra (E),  
+Mumbai 400 051  BSE Limited  
+25th Floor, Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort  
+Mumbai 400001  
+EQ-SECURKLOUD – ISIN – INE650K01021  Scrip code: 512161 – ISIN – INE650K01021  
+ 
+Dear Sir/ Madam,  
+Subject: Outcome of Board Meeting  
+Pursuant  to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirement) 
+Regulations, 2015 , we wish to inform you that the Board of Directors met today, i.e., Thurs day, 
+Novem ber 14, 202 4 and approved the unaudited financial results (standalone and consolidated  along 
+with the limited review report  from the statutory auditors for the quarter and half year ended 
+September  30, 20 24. 
+Further, we would like to inform that the financial results will be published in the newspaper in 
+compliance with Regulation 47 of SEBI (LODR) Regulations, 2015. The financial results will also be 
+available on the website of the Company – www.securekloud.com . 
+The meeting commenced at 17.30  pm and concluded at 18.55 pm. 
+This is for your information and records.  
+Thanking you,  
+Yours Truly  
+For SecureKloud Technologies Limited  
+                                                                                                   
+Jayashree Vasudevan  
+Company Secretary and Compliance Officer  
+MNO. A58225  
+ 
+
+K. GOPAL RAO & CO., Chartered Accountants 
+INDIA GSTIN: 33AAGFK3782M12Z 
+Independent Auditor’s Review Report on Quarterly and Year to date Unaudited Standalone Financial Results 
+Review Report to 
+The Board of Directors 
+SecureKloud Technologies Limited 
+1. We have reviewed the accompanying Statement of Unaudited Standalone Financial Results of 
+SecureKloud Technologies Limited ("the Company"), for the quarter and half year ended September 30, 2024 
+("the Statement"), being submitted by the Company pursuant to the requirement of Regulation 33 of the SEBI 
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended (“Listing Regulations™) read 
+with SEBI Circular No. CIR/CFD/CMD1/44/2019 dated March 29, 2019 (“the Circular”). 
+2. This Statement, which is the responsibility of the Company's management and approved by the Board of 
+Directors, has been prepared in accordance with the recognition and measurement principies laid down in 
+Indian Accounting Standard 34 - Interim Financial Reporting (“Ind AS 34”) prescribed under Section 133 of the 
+Companies Act, 2013 read with relevant rules issued thereunder and other accounting principles generally 
+accepted in India. Our responsibility is to express a conclusion on the Statement based on our review. The 
+Board of Directors have approved the Statement. 
+Our responsibility is to issue a report on the Statement based on our review. We conducted our review of the 
+Statement in accordance with the Standard on Review Engagements (SRE) 2410 'Review of Interim Financial 
+Information Performed by the Independent Auditor of the Entity', issued by the Institute of Chartered 
+Accountants of India. This Standard requires that we plan and perform the review to obtain moderate assurance 
+as to whether the Statement is free of material misstatement. A review of interim financial information consists 
+of making inquiries, primarily of persons responsible for financial and accounting matters, and applying 
+analytical and other review procedures. A review is substantially less in scope than an audit conducted in 
+accordance with Standards on Auditing and consequently does not enable us to obtain assurance that we would 
+become aware of all significant matters that might be identified in an audit. Accordingly, we do not express an 
+audit opinion. w 
+4. Emphasis of matter. 
+“Material Uncertainty Related to Going Concern” 
+The Company (Group’s) continuing operating losses raise doubt about its ability to continue as a going concern. 
+The Company has been facing liquidity risk due to delays in fund raising which has impacted working capital 
+cycle. This liquidity crunch has further caused defaults in payment of statutory and other liabilities during the 
+quarter in Securekloud Technologies Limited (Refer Note 3). The financial statements do not include any 
+adjustments that might result from the outcome of this uncertainty. However, our opinion is not modified in this 
+matter 
+5. Based on our review conducted as above, nothing has come to our attention that causes us to believe that the 
+accompanying statement of unaudited financial results, prepared in accordance with the recognition and 
+measurement principles laid down in the aforesaid Indian Accounting Standard and other accounting principles 
+generally accepted in India, has not disclosed the information required to be disclosed in terms of Regulation 33 
+of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, including the 
+manner in which it is to be disclosed, or that it contains any material misstatement. 
+For K. Gopal Rao & Co. 
+Chartered Accountants 
+FRN3 0009568 
+CA 66pal Krishna Raju 
+'tner 
+Place: Chennai Membership No: 205929 
+Date: November 14, 2024 UDIN: 24205929BKGVO016943 
+Branches : Registered Office: Second Office : 
+< Bengaluru - Mumbai # 21, Moosa Street, T.Nagar, Chennai- 600 017. | # 2, South Dhandapani Street, Meena Arcade, 
+« Coimbatore « Tiruchirappalli | © 4552 2032 /2434 3639 /42128955 / 2434 2563 | Gr.Floor, Off. Burkit Road, T.Nagar, Chennai - 600 017. 
+* Hyderabad < Tiruvallur (V) 98400 53053 / 98400 63269 / 98408 73269 | © 42129770/42128955 = kgrnco@gmail.com 
+:+ Madurai wwwhkgreain = gkr@kgreain = gkr@icai.org, gopalkrishnarajuca@gmail.com 
+SECUREKLOUD TECHNOLOGIES LIMITED 
+(CIN: L72300TN1993PLC101852) 
+Registered Office:No.37 & 38, ASV Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Chennai - 600017 
+Unaudited Standalone Balance Sheet as at September 30, 2024 
+(2 in Lakhs) Asat Asat 
+Particulars September 30, 2024 March 31, 2024 
+(Unaudited) (Audited) A[asseTs 
+1 [Non-current assets 
+Property, plant and equipment 104.26 160.01 
+Right-of-use assets 170.25 247.49 Financial assets 
+Investments 11,193.93 11,193.93 
+Loans 88.19 80.49 
+Non - Current tax assets (ret) 295 295 
+Deferred tax assets (Net) 63.47 56.92 
+Total non-current assets 11,623.05 11,741.79 
+11 Current assets 
+Financial assets 
+Trade receivables 4,241.88 3,33165 
+Cash and cash equivalents 310 635 
+Other financial assets 259.13 19.05 
+Other current assets 41.53 80.51 
+Current tax assets (net) 197.40 199.29 
+Total current assets 4,743.04 3,636.85 
+Total assets (1+11) 16,366.09 15,378.64 
+B [EQUITY AND LIABILITIES 
+111 Equity 
+Equity share capital 1,670.53 1,670.53 
+Other equity 6,350.20 6,264.60 
+Total equity 8,020.73 7,93513 
+1V |Non-current liabilities 
+Financial liabilities 
+Borrowings 3,372.19 3,227.11 
+Lease Liabilities 4254 97.14 
+Provisions 246.05 21446 
+Total non-current liabilities 3,660.78 3,538.71 
+V [current liabilities 
+Financial liabilties 
+Borrowings 1,568.25 1,578.49 
+Lease liabilities 171.89 19111 
+Trade payables - 
+Total outstanding dues of micro enterprises and small enterprises 1931 276 
+::z: ;:St:andlng dues of creditors other than micro enterprises and small o - 
+ther financial liabilties 710.52 596.16 
+Other current liabilities 2,025.53 1,390.70 
+Provisions 44.80 5731 
+Total current liabilities 4,684.58 3,904.80 
+[ Total equity and liabilities (I1+IV+V) 16,366.09 15,378.64 
+By Order of the Board 
+For and behalf of the Board of Directors 
+It Qi 
+Srinivas Mahankali 
+ole-time director and Chief Business Officer 
+DIN:01884823 Date: November 14, 2024 
+SECUREKLOUD TECHNOLOGIES LIMITED 
+(CIN: L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, ASV Ramana Towers, 5t Floor, Venkat Narayana Road, T.Nagar, Chennai - 600017 
+Statement of Unaudited Standalone Financial Results for the quarter and half year ended September 30, 2024 
+% In lakhs except EPS) 
+Quarter ended Half Year ended 
+- — September 30, 2024 | June 30,2024 | September 30, 2023 | September 30,2024 | September 30,2023 | March 31, 2024 
+Unaudited Unaudited Unaudited Unaudited Unaudited Audited 
+1 [income Revenue from operations 1,333.59 1,06781 1,350.90 2,401.40 2,91281 5022.92 Other income 15.48 0.8 22.81 16.16 2837 50.41 Total income 1,349.07 1,068.49 137371 2,417.56 2,941.18 5,073.33 
+2 |Expenses 
+Employee beneflts expense 972,96 753.07 888.19 1,726.03 1,865.93 3,652.93 Finance costs 133.86 12207 12675 255.93 260.18 508.11 Depreciation and amortization expense 65.00 67.99 7164 132.99 14451 28152 Other expenses 125.30 84.29 139.722 209.59 282.07 534.98 Total expenses 1207.12 102742 1,226.30 232454 2,552.69 2,977.54 3 [Profit/ (loss) before exceptional items and tax (1-2) 5195 4107 147.41 93.02 388.49 95.79 4 [Bxceptional items - - - (2,832.61) 5 [Profit/ (loss) before tax (3-4) 5195 4107 147.41 93.02 388.49 (2,736.82) 6 |Taxexpense 
+- Current tax 867 6.86 2461 1553 64.85 1533 
+- Tax related to previous period - - - - - - Deferred tax 001 629 4.33 (6.28) 5.9 20.11 
+7 [Net profit/ (loss) after tax for the period (5-6) 4327 a0.50 118.47 83.77 317.68 (2,781.26) 
+8 |other comprenensive income/ (oss) 
+Items that will not be reclassified to the statement of profit and Loss 
+Actuarial gain/ (loss) on defined benefit obligation 157 . 248 157 2.48 1051 
+Income tax relating to items that will not be reclassified to the ) st gl R 026 1487 026 5.93 175 
+Total other comprehensive income/ (loss) (Net of tax) 183 - 17.35 183 841 12.26 
+9 |Total comprehensive income/ (loss) for the period (7+8) 45.10 a0.50 135.82 85.60 326.00 (2,769.00) 
+10 [Paid-up equity share capital [Face value of INR 5/- each] 1,670.53 1,67053 1,670.53 1,670.53 1,670.53 1,670.53 
+:’:s‘ﬁ";‘; average number of equity shares for the purpase of calculating 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 
+:’Iﬁ:f:;egpgve"ge number of equity shares for the purpase of calculating 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 3,34,10,605 
+Reserves (Other Equity) - excluding any revaluation reserve 6,264.60 
+11 [Earnings per equity share (EPS) [Face value of INR 5/- each] 
+(@) Basic EPS (INR) 013 012 0.41 026 0.98 (8.29) 
+(b) Diluted EPS (INR) 0.13 012 0.41 0.26 0.98 (8.29) 
+[not annualised] {not annualised) [not annualised] [not annualised] not annualised] {annualised] 
+Place : Chennai 
+Date: November 14, 2024 SECUREKLOUD TECHNOLOGIES LIMITED 
+(CIN: L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, ASV Ramana Towers, 5th Fioor, Venkat Narayana Road, T.Nagar, Chennai - 600017 
+Statement of Unaudited Standalone Financial Results for the quarter and half year ended September 30, 2024 
+Notes: 
+The above unaudited standalone financial results for the quarter and half year ended September 30, 2024 were reviewed by the audit committee and approved by the Board of Directors in its meeting held on 
+November 14, 2024 in line with Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015. The Statutory auditors of the Company have carried out a limited review of the above 
+unaudited standalone financial results and have issued an unmodified review opinion on the same in accordance with SEBI Circular No.CIR/CFD/CMD1/44/2019 dated March 29, 2019. The review report of the 
+statutory auditors is being filed with the National Stock Exchange of India Limited ('NSE') and BSE Ltd (‘BSE') and s also available on the Company's website. The standalone financial results have been prepared in 
+accordance with applicable Indian Accounting Standards as prescribed under Section 133 of the Companies Act, 2013 read with Rule 3 of the Companies (Indian Accounting Standards) Rules 2015, as amended, 
+from time to time. 
+The Company operates in a single segment, i.e., "Information and Technology Services" and hence, does not have any additional disclosures to be made under Ind AS 108 — Operating Segments. 
+The Company (Group's ) continuing operating losses raise doubt about its ability to continue as a going concern. The Company has been facing liquidity risk due to delays in fund raising which has impacted the 
+working capital cycle. This liquidity crunch has further caused defaults in payment of statutory and other labilities during the quarter in Securekloud Technologies Limited. The financial statements do not include 
+any adjustments that might result from the outcome of this uncertainty. 
+The figures in the previous period financial results have been reclassified to conform to the presentation of the current quarter financial results.These reclassifications have no effect on the previously reported net 
+profit/loss. 
+By Order of the Board 
+For and behalf of the Board of D 
+s 
+‘.4 S af 
+Srinivas Mahankali 
+Whole-time director and Chief Business 
+DIN:01884823 
+SECUREKLOUD TECHNOLOGIES LIMITED 
+(CIN: L72300TN1993PLC101852) 
+Registered Office: No.37 & 38, ASV Ramana Towers, 5th Floor, Venkat Narayana Road, T.Nagar, Chennai - 600017 
+Unaudited Standalone Cash Flow Statement for the half year ended September 30, 2024 
+Place : Chennai Q&3 
+Date: November 14, 2024~ (% in Lakhs) 
+For the half year ended For the year ended 
+Particulars September 30, 2024 March 31, 2024 
+(Unaudited) (Audited) 
+1. Cash flow from operating activities 
+Profit/ (loss) for the period/year 83.77 (2,781.26), 
+Adjustments for: 
+| Tax expenses 9.25 44.44 
+Finance costs 255.93 508.11 
+Depreciation and amortisation expense 132.99 281.52 
+Exceptional Items - 2,832.61 
+Loss on sale of property, plant and equipment (net) . g 
+Income on deposits and loans - - 
+Fair value gain on financial instruments (2.03)| (3.93), 
+Net unrealised exchange gain/ (loss) (15.66) (10.03) 
+Operating profit before working capital and other changes 464.25 871.46 
+| Adjustments for (increase)/decrease in operating assets: 
+Trade receivables (894.57) (1,264.83) 
+Other non current financial assets (5.67), (0.86)| 
+Other non current assets (0.00); 0.00 
+Other current financial assets (240.08)| 130.95 
+Other current assets 38.98 13041 
+Adjustments for increase/(decrease) in operating liabilities: 
+| Trade payables 72.56 (43.75) 
+Provisions (non-current) 31.59 12.94 
+Provisions (current) (10.93) 7.27 
+Other current financial liabilities = 383.00 
+Other current liabilities 634.84 508.77 
+Cash generated from operations 90.97 735.36 
+Net income tax paid (including interest paid there on) (13.01) 55.29 
+Net cash flow from operating activities (A) 77.96 790.65 
+II. Cash flow from investing activities 
+Capital expenditure on property, plant and equipment = (15.19) 
+Proceeds from sale of property, plant and equipment - - 
+Investment made during the period/year 2 - 
+Interest received on fixed deposits o 3 
+Net cash flow used in investing activities (B) = (15.19) 
+II1. Cash flow from financing activities 
+Proceeds from issue of equity shares/warrants (including premium) = = 
+Borrowings taken during the period/year 163.00 ® 
+Payment of lease liabilities (net) (73.82) (137.89) 
+Borrowings repaid during the period/year (49.88) (305.65) 
+Finance costs paid (120.51) (339.78) 
+Net cash flow from financing activities (C) (81.21) (783.32) 
+?:)l Increase/(decrease) in cash and cash equivalents (A) + (B) + (3.25) (7.86) 
+Cash and cash equivalents at the beginning of the period/ year 6.35 14.21 
+Cash and cash equivalents at the end of the period/ year 3.10 6.35 
+RAS N By Order of the Board 
+Srinivas Mahankal 
+Whole-time director and Chief Busi 
+DIN:01884823 

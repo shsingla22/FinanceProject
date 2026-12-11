@@ -1,0 +1,296 @@
+
+=== page 1 ===
+R SYSTEMS INTERNATIONAL LIMITED  
+C
+orporate Identity Number:  L74899DL1993PLC053579  
+Registered Office:  GF-1-A, 6, Devika Tower, Nehru Place, New Delhi – 110019, India  
+Corporate  Office:  3rd Floor, Tower No. 1, IT/ITES SEZ of Artha Infratech Pvt. Ltd, Plot No. 21, Sector 
+TechZone -IV, Greater Noida West, Gautam Buddha Nagar, Uttar Pradesh - 201306, India  
+rsystems.com  Phone:  +91 -120 -4303500 | Email:  rsil@rsystems.com  
+REF: SECT/02/2026/10  Date: February 11, 2026 
+To,                                                                                                                          
+The Managing Director 
+National Stock Exchange of India Limited Exchange Plaza,  
+Bandra Kurla Complex, Bandra – East, Mumbai – 400 051 
+NSE Symbol – RSYSTEMS  To,                                                                                                                          
+The General Manager  
+BSE Limited  
+Phiroze Jeejeebhoy Towers,  Dalal Street,  
+Mumbai – 400 001 
+BSE Scrip Code - 532735; 977286 
+D
+ear Sir/ Madam,  
+SUB: SUBMISSION OF PRESENTATION FOR ANALYSTS / INVESTORS  MEETING
+T
+his is with reference to our intimation  dated February 08, 2026, regarding intimation 
+of Investors/ Analysts call of R Systems International Limited ( the “Company”) to be 
+held on Wednesday , February 11, 2026, at 1 0:00 AM (IST). 
+I
+n this regard, as per Regulation 30 of the SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, please find enclosed presentation  to be  made to 
+Analysts/ Investors  on Wednesday , February 11, 2026, at 10: 00 AM (IST)  on the 
+financial results for the quarter  and year ended  on December 31 , 2025.  
+T
+his information is also being published on the website of the Company at: 
+https://www.rsystems.com/. 
+T
+his is for your information and records.  
+Thanking you, 
+Yours faithfully, 
+For R Systems International Limited  
+B
+hasker Dubey  
+(Company Secretary & Compliance Officer)  
+=== page 2 ===
+rsystems.com All rights reserved. Confidential 1
+ rsystems.com All rights reserved. ConfidentialQ4 & CY 2025
+Investor Presentation
+By : Nitesh Bansal (CEO & MD)
+=== page 3 ===
+rsystems.com All rights reserved. Confidential 2“Investors are cautioned that this presentation contains forward-looking statements that 
+involve risks and uncertainties. The Company undertakes no obligation publicly to update 
+or revise any forward-looking statements, whether because of new information, future 
+events, or otherwise. Actual results, performance, or achievements could differ from 
+those expressed or implied in such forward -looking statements.”Disclaimer
+=== page 4 ===
+rsystems.com All rights reserved. Confidential 3AGENDA
+Financial Performance Q4 2025
+Financial Performance Full Year CY 2025
+Margin & EPS Analysis CY 2025
+Adj. EBITDA & EBIT Trend
+Operations Metrics
+Key Wins Q4 2025
+TTM ACV Bookings Excluding Renewals
+Awards & Recognitions
+AI Offerings
+Summing Up And Looking Ahead
+=== page 5 ===
+rsystems.com All rights reserved. Confidential 4Financial Performance Q4 2025
+Quarter Trend (INR M) Adj. EBITDA Bridge (INR M) Financials
+Revenue : INR 5,551M  ($ 62.5M)
+YoY 23.6%QoQ 11.3%
+Adj. EBITDA : INR 1,017M ($ 11.5M)Adj. EBITDA % : 18.3%YoY 27.0%QoQ 20.5%
+Adj. Net Profit : INR 604M ($  6.8M)
+Adj. Net Profit % : 10.9%YoY 27.4%QoQ 39.2%
+Adj. EPS ^ : INR 5.1
+YoY 27.3%QoQ 39.2%844 343 63 
+-95 
+-81 -57 1,017 
+-200 400 600 800 1,000 1,200 
+Increase Decrease Total4,1664,3204,441 4,490 4,4254,6204,9865,551
+600 714 796 801 768 797 844 1,017 14.4%16.5%17.9% 17.8%
+17.4% 17.3%16.9%18.3%
+5.0%7.0%9.0%11.0%13.0%15.0%17.0%19.0%
+ - 1,000 2,000 3,000 4,000 5,000 6,000
+Q1'24 Q2'24 Q3'24 Q4'24 Q1'25 Q2'25 Q3'25 Q4'25Revenue (INR in M) Adj. EBITDA Adj. EBITDA %
+-Adj. EBITDA is excluding RSUs expenses, non- recurring cost i.e. legal costs incurred on account of acquisition and exceptional i tem i.e. impact on account of increase in employee benefit 
+obligation arising from past services, pursuant to the recent notification of the new Labour  Codes
+-Adj. Net Profit and Adj. Basic EPS is excluding RSUs expense, non- recurring and exceptional items net of tax
+=== page 6 ===
+rsystems.com All rights reserved. Confidential 5Financial Performance CY 2025
+Key Balance Sheet Data
+Equity attributable to shareholders
+₹ 7,916MCash and bank balance
+₹ 2,726MAR & Unbilled
+₹ 5,268MDSO (Billed) #
+56DaysYear Trend (INR M) Adj. EBITDA Bridge (INR M) Financials
+Revenue : INR 19,582M  ($ 224.8M)
+YoY 12.4%
+Adj. EBITDA : INR 3,427M ($ 39.3M)
+Adj. EBITDA % : 17.5%YoY 17.8%
+Adj. Net Profit : INR 1,936M ($ 22.2M)
+Adj. Net Profit % : 9.9%
+YoY 24.6%
+Adj. EPS : INR 16.4
+YoY 24.5%2,910 325 441 
+-187 -62 3,427 
+Increase Decrease Total
+# Basis Trailing Twelve months and excluding the new acquisition of Novigo11,55615,15816,84517,41719,582
+1,615 2,083 2,645 2,910 3,427 14.0%13.7%15.7%16.7%17.5%
+5.0%7.0%9.0%11.0%13.0%15.0%17.0%19.0%
+02,0004,0006,0008,00010,00012,00014,00016,00018,00020,00022,000
+CY21 CY22 CY23 CY24 CY25Revenue (INR M) Adj. EBITDA (INR M) Adj. EBITDA %
+=== page 7 ===
+rsystems.com All rights reserved. Confidential 6Margin & EPS Analysis CY 2025
+₹ in M except per 
+share dataQ4 2025 Q4 2024 Growth% CY 2025 CY 2024 Growth%
+Revenue 5,551 4,490 23.6% 19,582 17,417 12.4%
+Adj. EBITDA 1,017 801 27.0% 3,427 2,910 17.8%
+Adj. EBITDA % 18.3% 17.8% 49bps 17.5% 16.7% 79bps
+Adj. Net Proft 604 474 27.4% 1,936 1,554 24.6%
+Adj. Net Profit % 10.9% 10.6% 32bps 9.9% 8.9% 96bps
+Adj. Basic EPS 5.1 4.0 27.3% 16.4 13.1 24.5%
+- Adj. Net Profit and Adj. Basic EPS excluding RSUs expense, non- recurring and exceptional items net of tax
+=== page 8 ===
+rsystems.com All rights reserved. Confidential 7Operations Metrics
+Revenue by Geography (%) Client Concentration (%)
+5.6%10.9%15.1%22.7%
+6.2%13.1%17.2%25.2%
+0.0%5.0%10.0%15.0%20.0%25.0%30.0%
+Top Client Top 3 Client Top 5 Clients Top 10 Clients
+CY 2024 CY 2025
+Utilization (%)
+78.0%79.0%80.0%81.0%82.0%83.0%84.0%85.0%
+Q1 2024 Q2 2024 Q3 2024 Q4 2024 Q1 2025 Q2 2025 Q3 2025 Q4 2025
+Actual Utilization % Desired Utilization %DSO (Days)#
+020406080
+Q1 2024 Q2 2024 Q3 2024 Q4 2024 Q1 2025 Q2 2025 Q3 2025 Q4 2025DSO (Billed) DSO (Billed & Unbilled)74.2%
+16.3%8.9%
+0.5%72.7%
+17.2%9.0%
+1.1%
+0.0%10.0%20.0%30.0%40.0%50.0%60.0%70.0%80.0%
+Americas APAC Europe MEA
+CY 2024 CY 2025
+# Basis Trailing Twelve months and excluding the new acquisition of Novigo
+=== page 9 ===
+rsystems.com All rights reserved. Confidential 8Key Wins Q4 2025
+A leading  Saudi  mining  company  has  engaged  R Systems  to implement  a next  
+generation  data  platform  that  consolidates  disparate  data  sources  and brings  together  
+storage,  processing, analytics,  and governance  enabling  real  time  insight  and smarter  
+decision  making .R Systems  partnered  with  a leading  global  children’s  entertainment  company  to 
+modernize  its B2B commerce  ecosystem  through  Salesforce . The  engagement  focuses  
+on transforming  end  to end  sales  processes,  streamlining  order  management,  building  
+robust  data  foundations,  and elevating  customer  experience .
+R Systems  has  been  engaged  by a leading  Tier  1 telecommunications  provider  in Austria  
+to advance  their  cloud  native  readiness  and elevate  security  capabilities . The  
+engagement  spans  core  engineering  and  cloudification  services  to enhance  operational  
+agility  and enable  future  ready  digital  infrastructure .
+A leading  foodservice  distributor  in Singapore  has  partnered with  R Systems  to 
+implement  Microsoft  Dynamics 365 Business  Central,  streamlining  and digitalizing  its 
+end-to -end  business  operations . The  transformation  enables  improved  financial  
+visibility,  tighter  process  controls,  and  enhanced  operational  excellence  across  the 
+enterprise .A global  SaaS  platform  serving  subscription -driven  businesses has  engaged R Systems  
+to modernize  its core  platform  and  accelerate  customer  onboarding,  enabling  the 
+company  to advance  its transformation  from  a SaaS  solution  to an AI powered  platform .
+=== page 10 ===
+rsystems.com All rights reserved. Confidential 9TTM ACV Bookings Excluding Renewals ($ M)
+Trailing Twelve Month ACV
+57.4 74.0 74.0 76.5 
+ - 10.0 20.0 30.0 40.0 50.0 60.0 70.0 80.0 90.0
+Q1-2025 Q2-2025 Q3-2025 Q4-2025
+ACV
+=== page 11 ===
+rsystems.com All rights reserved. Confidential 10
+Awards and Recognitions
+Great Place To Work® certified 
+in 6 countries
+Major Contender in Everest Group’s ISV and Internet -specific 
+SPES PEAK Matrix® Assessment 2024Leader in Everest Group’s Software Product Engineering Services for 
+Mid -market Enterprises PEAK 
+Matrix® Assessment 2025
+Major Contender in Everest Group’s 
+Healthcare Provider Digital Services 
+PEAK Matrix® Assessment 2024
+Jombay’s  WOW Workplace Award for 
+2025 in the IT, ITeS , and GCC 
+Category
+One of the Best Tech Brands 2025 
+by Times Group
+CMMI DEV/5 HITRUST PCI DSS
+(ver. 4.0)ISO 27001:2022
+ISO 9001:2015ISOPartnerships
+Digital & App Innovation AzureData & AI AzureInfrastructure AzureSecurityBusiness Applications
+AWS Lambda DeliveryAmazon Redshift DeliveryAWS CloudFormation DeliveryAmazon API Gateway DeliveryAmazon E2C for Windows Server DeliveryAWS Database Migration Service Delivery
+=== page 12 ===
+rsystems.com All rights reserved. Confidential 11AI-native Journeys Across Customer Types : Expanding TAM
+Building new AI -native products : audio/video AI, support agents, automated 
+bookkeeping, claims processing, security/ops agents, content gen
+R Systems : OptimaAI accelerators & agent frameworks accelerate prototype to MVP 
+to scale. Standard patterns for multi -agent coordination, evaluation, governance
+$ 15 Bn (28% -32% CAGR)  AI-Native Product Companies (Startups & Scale -Ups)
+Type 1 : AI on edges (copilots, chatbots, nudges). 
+Type 2 : Integrate AI acquisitions into core. 
+Type 3 : Platformization with data lake, build AI & agents on top
+R Systems : Build AI capabilities and integrate in the platform.
+$ 120 Bn (7% -9% CAGR) Pre -ChatGPT Software and SaaS Vendors 
+Deep industry moats : specialized data models (sustainability, contracts, clinical, 
+geospatial), rich integration ecosystems (ERPs, CRMs).
+Fine tuned models, custom data schemas, higher quality context engineering
+R Systems : Build vertical AI products from scratch in legal, healthcare, retail, etc.
+$ 65 Bn (10% -12% CAGR)  Vertical Software Companies (Domain -Heavy SaaS)
+Standardized on Salesforce, ServiceNow, ERPs, Dynamics. Not eager to replace 
+cores.
+R Systems : Build agentic workflows and digital workers on top of SoRs (claims, 
+RCM, ITSM, HR). SoRs retain data gravity; agents orchestrate across systems; 
+humans in the loop.
+$ 240 Bn (4% -5% CAGR)Enterprises with Strong Systems of Record ( SoR )
+We play on all with 3 AI offerings
+Building AI features / Use cases
+Using AI in SDLC – OptimaAI
+Agentic AI for Business
+=== page 13 ===
+rsystems.com All rights reserved. Confidential 12
+Summing Up And Looking Ahead
+While 2025 was year of experimentation, 2026 is going to be year of 
+embedding AI into productive use cases 
+Novigo  acquisition with its enterprise playbook will help accelerate 
+Agentic implementations going beyond tech companies to the enterprise
+Trends Shaping 2026
+AI remains  the main  discussion  point . Tools  fatigue  is giving  rise  to more  outcome  
+discussions
+Modernization  and  tech  debt  reduction  as well  as accelerating  engineering  
+velocity  are two  vectors  that  show  continuous  promise
+GCCs  are actively  looking  at AI adoption  and  becoming the AI COE  for the 
+enterprise – requiring  expertise  and  enablement  from  partners  like us
+=== page 14 ===
+rsystems.com All rights reserved. Confidential 13
+ rsystems.com All rights reserved. ConfidentialAppendix
+=== page 15 ===
+rsystems.com All rights reserved. Confidential 14Particulars ₹ in M US$ in M ₹ in M US$ in M ₹ in M US$ in M
+Revenues 5,551.1 62.5 4,986.2 57.2 4,489.5 53.2
+Cost of revenues 3,390.4 38.1 3,214.0 36.9 2,786.3 33.0
+Gross margin 2,160.7 24.4 1,772.2 20.3 1,703.2 20.2
+% of Revenue 38.9% 35.5% 37.9%
+SG&A Expenses 1,143.4 12.9 927.7 10.6 902.5 10.7
+% of Revenue 20.6% 18.6% 20.1%
+Adj. EBITDA 1,017.3 11.5 844.5 9.7 800.7 9.5
+% of Revenue 18.3% 16.9% 17.8%
+Cost of RSUs 70.2 0.8 70.6 0.8 73.0 0.9
+EBITDA 947.1 10.7 773.9 8.9 727.7 8.6
+% of Revenue 17.1% 15.5% 16.2%
+Depreciation and amortization 193.4 2.2 166.1 1.9 155.0 1.8
+EBIT before non -recurring cost 753.7 8.5 607.8 7.0 572.7 6.8
+Non- recurring expense / (income) #247.9 2.9 15.9 0.2 11.3 0.1
+EBIT 505.8 5.6 591.9 6.8 561.4 6.7
+Interest expense (68.2) (0.8) (37.2) (0.4) (19.4) (0.3)
+Other income (net) 20.1 0.3 (19.8) (0.3) 24.5 0.3
+Income before income tax 457.7 5.1 534.9 6.1 566.5 6.7
+Tax expense 93.6 1.0 181.5 2.1 176.5 2.1
+Net profit ^ 364.1 4.1 353.4 4.0 390.0 4.6Financial Performance - Contribution Analysis –Q4 2025 (Un -audited)
+Q42025
+# Q4 2025 consists of impact on account of increase in employee benefit obligation arising from past services, pursuant to the recent notification of the new Labour  Codes along with legal costs 
+incurred on account of acquisition, Q3 2025 consists of legal costs incurred on account of acquisition and Q4 2024 consists o f severance payment.
+^ Adjusted Net Profit after tax amounting to Rs. 604.1 M (US$ 6.8 M) for Q4 2025, Rs. 434.0 M (US$ 5.0 M) for Q3 2025 and Rs. 474.2 M (US$ 5.6 M) for Q4 2024.Q32025 Q42024
+=== page 16 ===
+rsystems.com All rights reserved. Confidential 15Particulars ₹ in M US$ in M ₹ in M US$ in M
+Revenues 19,582.1 224.8 17,417.3 208.2
+Cost of revenues 12,361.6 141.9 11,162.7 133.4
+Gross margin 7,220.5 82.9 6,254.6 74.8
+% of Revenue 36.9% 35.9%
+SG&A Expenses 3,793.3 43.6 3,344.2 40.0
+% of Revenue 19.3% 19.2%
+Adj. EBITDA 3,427.2 39.3 2,910.4 34.8
+% of Revenue 17.5% 16.7%
+Cost of RSUs 251.9 2.9 299.3 3.6
+EBITDA 3,175.3 36.4 2,611.1 31.2
+% of Revenue 16.2% 15.0%
+Depreciation and amortization* 664.0 7.6 653.7 7.8
+EBIT before non -recurring cost 2,511.3 28.8 1,957.4 23.4
+Non- recurring Cost #(145.6) (1.7) 20.1 0.2
+EBIT 2,656.9 30.5 1,937.3 23.2
+Interest expense (141.7) (1.6) (83.9) (1.0)
+Other income (net) 36.5 0.4 61.6 0.7
+Income before income tax 2,551.7 29.3 1,915.0 22.9
+Tax expense ^ 689.7 7.9 603.2 7.2
+Net Earnings 1,862.0 21.4 1,311.8 15.7Financial Performance - Contribution Analysis –FY 2025 (Un -audited)
+2025
+# Year ended December 31, 2025, consists of profit on sale of land, building and certain other assets located at Company’s NOIDA office as offset by Legal costs incurred for acquisition, impact on 
+account of increase in employee benefit obligation arising from past services, pursuant to the recent notification of the new  Labour  Codes and finding fees paid for Chief Sales Officer as against 
+professional fee incurred w.r.t. merger of the Company with Velotio and ScaleWorx  and severance payment during year 2024.
+^ Adjusted Net Profit after tax for year ended December 31, 2025, amounting to Rs. 1,936.3 M (US$ 22.2 mn) as against Rs. 1,554.2 M (US$ 18.6 M) in year 2024.2024
+=== page 17 ===
+rsystems.com All rights reserved. Confidential 16
+THANK
+YOU!
+rsystems.com All rights reserved. Confidential

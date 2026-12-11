@@ -1,0 +1,114 @@
+ESCONET TECHNOLOGIE S LIMITED 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+ 
+Wednesday, 18th November 2026 
+To, 
+The Manager, 
+The Listing Compliance Department 
+National Stock Exchange of India Limited 
+Exchange Plaza, 5th floor Plot No. C/1, 
+G Block, Bandra-Kurla Complex 
+Bandra (East), Mumbai - 400051 
+ 
+Sub: Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015, regarding ISO Certifications of Zeacloud Services Private Limited, (Wholly Owned 
+Subsidiary of Esconet Technologies Limited). 
+ 
+REF: NSE SYMBOL: ESCONET 
+ISIN: INE0RQZ01017 
+ 
+Dear Sirs, 
+ 
+Pursuant to the provisions of Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015 ("SEBI LODR Regulations"), we are pleased to inform you that 
+Zeacloud Services Private Limited, a Wholly Owned Subsidiary of Esconet Technologies Limited ("Company"), has 
+successfully received the following internationally recognised ISO certifications from United Registrar of Systems 
+(URS): 
+ 
+1. ISO/IEC 27001:2022  – Information Security Management System; 
+2. ISO/IEC 27017:2015  – Information Technology – Security Techniques – Code of Practice for Information 
+Security Controls for Cloud Services; 
+3. ISO/IEC 27018:2019  – Information Technology – Security Techniques – Protection of Personally 
+Identifiable Information (PII) in Public Clouds; and 
+4. ISO/IEC 20000-1:2018  – Information Technology – Service Management System. 
+ 
+The aforesaid certifications recognise the Information Security Management System and IT Service Management 
+System of Zeacloud Services Private Limited, particularly in relation to the provision, operation and support of 
+Infrastructure-as-a-Service (IaaS), Backup-as-a-Service (BaaS) and Disaster Recovery-as-a-Service (DRaaS) 
+cloud services for enterprise customers. 
+ 
+Detailed disclosure in compliance with Regulation 30 of the SEBI LODR Regulations, read with the applicable SEBI 
+Circulars, is enclosed herewith as Annexure A . 
+ 
+The Exchange is requested to kindly take the above information on record. 
+Thanking you. 
+For Esconet Technologies Limited   
+ 
+ 
+ 
+Rajnish Pandey 
+Company Secretary & Compliance Officer 
+Membership No.: ACS – 67445 
+ 
+
+ESCONET TECHNOLOGIE S LIMITED 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+ 
+ 
+ANNEXURE A 
+ 
+Detailed Disclosure in Compliance with SEBI Circular CIR/CFD/CMD/4/2015 dated September 9, 2015. 
+ 
+Sr. No. Particulars  Details 
+1. Name of the entity   Zeacloud Services Private Limited  
+ 
+2. Relationship with the listed 
+entity  Zeacloud Services Private Limited is a  Wholly owned 
+Subsidiary of Esconet Technologies Limited.  
+ 
+3. Nature of the event  
+ Receipt of four internationally recognized  ISO 
+certifications covering Information Security Management, 
+Cloud Security Controls, Protection of Personally 
+Identifiable Information in Public Clouds and IT Service 
+Management. 
+ 
+4. Details of certifications 
+received i) ISO/IEC 27001:2022 – Information  Security 
+Management System; 
+ii) ISO/IEC 27017:2015 –  Information Security Controls 
+for Cloud Services; 
+iii) ISO/IEC 27018:2019 –  Protection of Personally 
+Identifiable Information (PII) in Public Clouds; and 
+iv) ISO/IEC 20000-1:2018 – IT  Service Management 
+System. 
+8. Scope of certifications  The certifications cover the planning, design, transition, 
+delivery and continual improvement of Infrastructure-as-a-
+Service (IaaS), Backup-as-a-Service (BaaS) and Disaster 
+Recovery-as-a-Service (DRaaS) cloud services for 
+enterprise customers, including applicable information 
+security controls for cloud services and protection of 
+personally identifiable information in public cloud 
+environments. 
+9. Whether the event falls 
+within related party 
+transactions Not Applicable.  
+10. Significant impact on the 
+listed entity The certifications are expected to strengthen the information 
+security framework, cloud security practices, data 
+protection measures and IT service management 
+capabilities of the Wholly Owned Subsidiary, thereby 
+supporting its operational capabilities and service delivery to 
+enterprise customers. 
+ 
+ 

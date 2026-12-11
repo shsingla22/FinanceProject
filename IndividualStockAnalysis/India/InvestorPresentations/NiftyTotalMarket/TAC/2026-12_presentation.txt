@@ -1,0 +1,259 @@
+
+=== page 1 ===
+                                                                                                                                                                            
+ 
+November 30th, 2026  
+To 
+The Manager  
+Listing Department  
+National Stock Exchange of India Limited  
+Exchange Plaza, C -1, Block G,  
+Bandra Kurla Complex, Bandra (East),  
+Mumbai – 400051  
+Subject: Investor Presen tation  under Regulation 30 read with Schedule III of SEBI (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015  
+Symbol:  TAC 
+ISIN:  INE0SOY01013  
+Dear Sir/Madam,  
+Pursuant to the provisions of Regulation 30 read with Schedule III of the SEBI (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015, we are enclosing herewith a copy of the Investor 
+Presentation for Analyst/Investor meeting held today i.e. November  30, 2026 for your reference. 
+Further, the investor presentation is also uploaded on Company’s website and the link for the same 
+is here below:  
+https://tacsecurity.com/wp -content/uploads/2026/11/TAC -Q2-FY27 -Earning -Call-PPT-
+compressed.pdf  
+We would like to clarify that no Unpublished Price Sensitive Information (UPSI) is included in this 
+presentation. The data provided is in the public domain and is already available.  
+Kindly take above intimation on your record and oblige.  
+Thanking You,  
+Yours Faithfully  
+For TAC Infosec Limited  
+ 
+ 
+Preeti Paresh Rathi  
+Company Secretary & Compliance Officer  
+Membership No: A61313  
+=== page 2 ===
+TotalIncome
+IN
+R266Mn
++33.0%QoQEBITDA
+IN
+R126Mn
++29%QoQPAT
+IN
+R111Mn
++37.6%QoQYoYGrowth
+32%
+TotalIncomeYoYTACInfoSecReports
+Record
+Q2FY27Results
+Q2FY27EarningCall|Monday,30November2026|12:00PMIST
+=== page 3 ===
+Thispresentationmayhavecertainstatementsthatmaybe“forward-looking”includingthoserelatingtothegeneralbusinessplansandstrategyofTACInfosecLimited,its
+outlookandgrowthprospects.Theactualresultsmaydiffermateriallyfromtheseforward-lookingstatementsduetoseveralrisksanduncertainties,whichcouldincludefuture
+changesordevelopmentsinTACInfosecLimited,thecompetitiveenvironment,thecompany’sabilitytoimplementitsstrategiesandinitiatives,respondingtotechnological
+changesaswellassocio-political,economicandregulatoryconditionsinIndia.
+Allfinancialdatainthispresentationisobtainedfromunaudited/auditedfinancialstatements,andthevariousratiosarecalculatedbasedonthesedata.Thispresentationdoes
+notconstituteaprospectus,offeringcircularorofferingmemorandumoranoffer,invitationorsolicitationofanyoffertopurchaseorsellanysharesofTACInfosecLimited,
+andshouldnotbeconsideredorconstruedinanymannerwhatsoeverasarecommendationthatanypersonshouldsubscribefororpurchaseanyofTACInfosecLimited’s
+shares.Noneoftheprojections,expectations,estimatesorprospectsinthispresentationshouldbeconstruedasaforecastimplyinganyindicativeassuranceorguaranteeof
+futureperformance,northattheassumptionsonwhichsuchfutureprojects,expectations,estimatesorprospectshavebeenpreparedarecompleteorcomprehensive.
+Thispresentationisforinformationpurposesonly.Thisdocumentanditscontentsshouldnotbeforwardedordelivered,ortransmittedinanymannertoanyoneotherthanits
+intendedrecipientsandshouldnotbereproducedinanymannerwhatsoever.Therecipientfurtherrepresentsandwarrantsthat:(i)Itislawfullyabletoreceivethis
+presentationunderthelawsofthejurisdictioninwhichitislocatedand/oranyotherapplicablelaws,(ii)ItisnotaU.S.person,(iii)Thispresentationisfurnishedtoit,andhas
+beenreceived,outsideoftheUnitedStates,and(iv)Itwillnotreproduce,publish,disclose,redistributeortransmitthispresentation,directlyorindirectly,intotheUnitedStates
+ortoanyU.S.personeitherwithinoroutsideofrecipient’sorganisation.Safe
+Harbor
+(NSE:TAC)
+=== page 4 ===
+^ Beat
+(GuidanceGivenINR24
+Cr)
+^ Beat
+(GuidanceGiven~20%)
+^ Beat
+(GuidanceGiven40%)
+^ Beat202M
+Total Income (Q2FY26)266M
+Total Income (Q2FY27)
+^ 32.0% Higher YoY
+200M
+Total Income (Q1FY27)266M
+Total Income (Q2FY27)
+^ 33.0% Higher QoQ
+143M
+EBITDA Q2FY26
+Margin70.71%126M
+EBITDA Q2FY27
+Margin47.35%
+98M
+EBITDA Q1FY27
+Margin48.82%126M
+EBITDA Q2FY27
+^ 29.0% Higher from Previous Quarter
+TotalIncomeinINRMillion.(NSE:TAC)
+FY26-27
+AtaGlance
+=== page 5 ===
+(NSE:TAC)
+FY26-27
+AtaGlanceTotalIncome
+INR266Mn
++33.0%QoQEBITDA
+INR126Mn
++29.0%QoQPAT
+INR111Mn
++37.6%QoQPATMargin
+41.6%
++1.4ptsQoQ
+QoQIncome
+33.0%
+BeatQoQEBITDA
+29.1%
+SequentialgrowthEBITDAMargin
+47.4%HighestQuarter
+Record
+Income
+Q2FY27isthehighest-incomequarterintheCompany’shistory.
+EBITDA=PBT+financecosts+depreciation(samebasisasQ1).Excludingcryptofair-valuechanges,EBITDAwasINR109.5Mn(41.1%)inQ2vsINR
+107.7Mn(53.8%)inQ1.PATisbeforeminorityinterest.
+=== page 6 ===
+(NSE:TAC)
+Execution
+Numbersvs
+GuidanceQ2FY27ActualsvsManagementGuidance
+Secondconsecutivequarteraheadofguidance.Metric ManagementGuidance Q2FY27Actual Status
+Totalincome INR24Cr INR26.6Cr Outperformed
+QoQincomegrowth ~20% 33.0% Outperformed
+EBITDAmargin 40% 47.4%(41.1%excl.crypto) Outperformed
+PATmargin Maintainstrongprofitability 41.6% Strong
+Reporting EnhancedtransparencyVoluntaryquarterlyreportingcontinued;
+Q2limited-reviewedAchieved
+=== page 7 ===
+Total
+Income32.0%GrowthYoY(NSE:TAC)
+YoY Revenue (Q)YoYTotalIncomeGrowth:+32.0%
+=== page 8 ===
+QoQ
+GrowthRevenue+33.0%inJust3Months(NSE:TAC)
+FiguresinINRMillion.
+=== page 9 ===
+(NSE:TAC)
+H1FY27
+SummaryH1FY27FinancialPerformance(INRMillion)
+Particulars H1FY26 H1FY27 Growth
+TotalIncome 303.5 466.5 +53.7%
+EBITDA 192.3 223.8 +16.4%
+PAT 155.7 191.4 +22.9%
+OperatingCashFlow
+INR291.8Mn
+Operatingcashflow:INR291.8MninH1FY27
+vsINR18.8MnProgresstoFY27Guidance
+46.7%
+H1incomeis46.7%oftheINR100CrFY27
+guidance
+=== page 10 ===
+AI
+Landscape(NSE:TAC)
+AI:Threat&
+OppurtunityQ2 FY27 Expansion
+THREAT
+Faster,autonomous
+attacks
+A wider attack surface across apps,
+data and cloudAI
+OPPORTUNITY
+Risingsecuritydemand
+Trusted by leading AI innovators
+OURRESPONSE Typoapp.io acquisition strengthens AI
+and engineering capabilities
+=== page 11 ===
+(NSE:TAC)
+CyberscopeQ2 FY27 Expansion
+72.62%
+Expected TAC InfoSec stakeToday ~60%
+Afterswap 72.62%
+IMPACT Larger share of future value creation for TAC shareholders
+Subject to completion of the transaction and applicable approvals.Proposed share swap to deepen ownershipCyberScopeRestructuring
+=== page 12 ===
+(NSE:TAC)
+Guidance for FY27
+QoQPlanFY27GrowthOutlook:SequentialExpansionFocus
+Quarter Revenue EBITDA RevenueGrowth
+Q1FY27 18Cr/20Cr 40%/48% 20%/33%
+Q2FY27 24Cr/26.6Cr 40%/47% 20%/33%
+Q3FY27 26.4Cr 40% 10%
+Q4FY27 31.6Cr 40% 20%
+INR 100 Cr FY27 revenue guidance reaffirmed; committed to $100M ARR by 2030. H1
+delivered INR 46.7 Cr vs INR 42 Cr planned; INR 53.4 Cr needed in H2 (plan: INR 58 Cr).
+GrowthEngine
+Expandenterprise
+adoptionacrossESOF
+modulesIncreaserevenueper
+customerthroughcross-
+sellingandupsellingScaleSocify.aiand
+complianceautomationContinueglobal
+distribution,partnerships
+andU.S.operations
+Guidancedisclaimer: theFY27revenueguidanceof INR100Crisbasedoncurrent management expectationsandmarket conditions; actualresultsmayvary
+duetobusiness, execution, regulatoryandmacroeconomicfactors.
+=== page 13 ===
+(NSE:TAC)
+10xGrowth
+StoryTotalIncome:~10xin3Years,Next10xAhead
+Last3Years
+H1FY24toH1FY27
+9.3x
+TotalincomefromINR50.2Mn
+toINR466.5Mn;PATup9.9x
+Next3Years
+H1FY27toH1FY30
+~10x
+Ambition:~INR4,665Mnhalf-
+yeartotalincome,inlinewith
+BoldVision2030(US$100M
+ARR)
+Historicalfigures: first-half (H1)totalincomeperthe14Nov2026pressrelease; INRMn. H1FY30isaforward-lookingmanagement ambition(10xH1FY27),
+not guidance; actualresultsmayvary. PleaserefertotheSafeHarbor.10xGrowthin3Years
+=== page 14 ===
+ExecutingtheAIPlatformStrategy
+TAC InfoSec is accelerating the creation of an integrated AI-
+powered cybersecurity and compliance ecosystem through
+disciplined acquisitions, strategic investments, platform
+expansion and deeper ownership of high-growth assets.
+Portfolio
+Expansion
+Typoapp.io and
+Safehouse widen
+our reach.AI
+Acceleration
+Peoplemint AI
+investment
+powers AI-led
+products.Strategic
+Ownership
+CyberScope stake
+raised to 72.6%.Platform
+Synergies
+Cross-selling and
+scale across our
+products.(NSE:TAC)
+AI-Powered
+Cybersecurit
+yEcosystem2030 Bold Vision
+=== page 15 ===
+Thankyou,
+Disclaimer:
+1.The above information relates to TAC InfoSec Limited (Group)
+–Indiaandsubsidiaries.
+2.AstheCompanyislistedontheNSESMEplatform,Regulation
+33 of SEBI (LODR) Regulations, 2015 does not require
+quarterlyresults;quarterlyreportingisvoluntary.
+3.Q2 FY27 figures are unaudited and limited-reviewed by the
+statutory auditors (report dated 14 Nov 2026). Q2 FY26
+comparatives were compiled by Management and are not
+reviewed.Finalauditedfiguresmayvary.
+Ifyouhaveanyquestions,pleasereachoutto
+investor.relations@tacsecurity.com
+(NSE:TAC)

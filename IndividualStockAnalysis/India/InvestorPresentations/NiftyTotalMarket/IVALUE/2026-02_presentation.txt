@@ -1,0 +1,801 @@
+
+=== page 1 ===
+ 
+ 
+iValue Infosolutions Limited  
+(Formerly known iValue Infosolutions Private Limited)  
+No. 903/1/1, 19th Main Road, 4th Sector,  
+H.S.R. Layout, Bangalore – 560102, Karnataka, India  
+CIN: L72200KA2008PLC045995|GST: 29AABCI8601B1ZW  
+www.ivaluegroup.com  | info@ivalue.co.in   
+Tel: 080 -22221143  
+  
+ 
+ 
+ 
+ 
+ 
+  February  04, 202 6 
+National Stock Exchange of India Limited  
+The Listing Department,  
+Exchange Plaza,  
+Bandra Kurla Complex,  
+Mumbai – 400051  
+ 
+Trading Symbol: IVALUE   BSE Limited  
+Department of Corporate Services,  
+Phiroze Jeejeebhoy Towers,  
+Dalal Street, Fort,  
+Mumbai – 400001  
+ 
+Scrip Code: 544523   
+ 
+ 
+Subject: Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing 
+Obligations and Disclosure Requirements) Regulations, 2015 - Presentation on the Unaudited Financial 
+Results  
+ 
+Respected Sir/ Madam,  
+ 
+The presentation on the Unaudited Financial Results (Standalone  & Consolidated ) for the quarter and 
+nine months  ended December  31, 2025, to be made today, at the Analyst/Investor s meet , is attached 
+and also available on the website  of the Company at  https://ivaluegroup.com/en -in/investor -analyst -
+corner/ .  
+You are requested to kindly take the same on record.  
+Thanking you,  
+Yours Sincerely,  
+For iValue Infosolutions Limited  
+ 
+ 
+ 
+Lakshmammanni  
+Company Secretary and Compliance Officer  
+Membership No. A51625  
+
+=== page 2 ===
+Investor Presentation – Q3 FY26 / 9M FY26 
+4th February 2026
+
+=== page 3 ===
+2
+Disclaimer
+Private and ConfidentialThis presentation  and the accompanying  slides  (the “Presentation”),  which  have  been  prepared  by iValue  Infosolutions  Ltd. (the “Company”),  
+have  been  prepared  solely  for information  purposes  and do not constitute  any offer,  recommendation  or invitation  to purchase  or subscribe  for 
+any securities,  and shall  not form  the basis  or be relied  on in connection  with  any contract  or binding  commitment  whatsoever . No offering  of 
+securities  of the Company  will be made  except  by means  of a statutory  offering  document  containing  detailed  information  about  the Company .
+This Presentation  has been  prepared  by the Company  based  on information  and data  which  the Company  considers  reliable,  but the Company  
+makes  no representation  or warranty,  express  or implied,  whatsoever,  and no reliance  shall  be placed  on, the truth,  accuracy,  completeness,  
+fairness  and reasonableness  of the contents  of this Presentation . This Presentation  may  not be all inclusive  and may  not contain  all of the 
+information  that you may  consider  material . Any liability  in respect  of the contents  of, or any omission  from,  this Presentation  is expressly  
+excluded .
+Certain  matters  discussed  in this Presentation  may  contain  statements  regarding  the Company’s  market  opportunity  and business  prospects  that 
+are individually  and collectively  forward -looking  statements . Such  forward -looking  statements  are not guarantees  of future  performance  and are 
+subject  to known  and unknown  risks,  uncertainties  and assumptions  that are difficult  to predict . These  risks  and uncertainties  include,  but are 
+not limited  to, the performance  of the Indian  economy  and of the economies  of various  international  markets,  the performance  of the industry  in 
+India  and world -wide,  competition,  the company’s  ability  to successfully  implement  its strategy,  the Company’s  future  levels  of growth  and 
+expansion,  technological  implementation,  changes  and advancements,  changes  in revenue,  income  or cash  flows,  the Company’s  market  
+preferences  and its exposure  to market  risks,  as well as other  risks . The Company’s  actual  results,  levels  of activity,  performance  or achievements  
+could  differ  materially  and adversely  from  results  expressed  in or implied  by this Presentation . The Company  assumes  no obligation  to update  any 
+forward -looking  information  contained  in this Presentation . Any forward -looking  statements  and projections  made  by third  parties  included  in 
+this Presentation  are not adopted  by the Company  and the Company  is not responsible  for such  third  party  statements  and projections .
+=== page 4 ===
+Agenda
+Company Overview
+Financial Overview1
+2
+=== page 5 ===
+4
+Certified VAD of micro 
+focus products 2024 -  
+Opentext
+Most Admired Brand 
+of the Year 2023 - VAR 
+IndiaVAD of the Year (2023) 
+- VAR India
+FY22 VAD of the year 
+India (2023) - Hitachi 
+Vantara IndiaIdentity Partner of the 
+Year 2022 -Entrust
+India Partner of the 
+Year 2022 - ImpervaiValue – Company Overview & Snapshot of 9M FY26 performance
+Key Figures Snapshot (9M FY26, based on Gross Sales, Without the Labour Code Impact )
+943
+Unique PartnersAdj. ROCE*
+22.2%
+111
+OEM PartnersPAT
+INR 60.0 crore
+YoY 26.9%
+51
+Working Capital 
+DaysOperating  
+EBITDA
+INR 90.5 crore
+YoY 19.9%Gross Sales
+INR 2,164.2 crore
+YoY 22.4% 
+41.9%
+Annuity BusinessPerformance
+Solves for
+Availability Scalability Security
+✓Business of all sizes are dependent of applications for all their external and internal needs.
+✓Every enterprise runs over 250 applications which are in different phases of digital transformation
+✓Performance, Availability, Scalability and Security of critical application thus becomes essential 
+need from revenue, growth, customer loyalty, brand reputation and compliance needs.
+* Adjusted Capital employed is calculated as the sum of Tangible Net Worth plus Total Net Debt, as reduced by Deferred Tax Asse tsStarted in 2008 – 17 years of continues progress; PE backed since 2019
+One of the fastest growing technology services and solutions integrator in India
+Operating in 4 key Technology Segments: Cybersecurity, Information Lifecycle 
+Management (ILM), Data Center Infrastructure, ALM, Hybrid cloud solutions & others
+Strong relationships with OEMs and growing network of system integratorsForms a vital link between OEMs, SIs & Enterprises in technology solutions ecosystem
+Portfolio of highly curated solutions and services
+Differentiated solutioning and GTM approach
+
+=== page 6 ===
+5
+Journey to an End -to-End Technology Solutions & Services Aggregator 
+Specialised and focused offerings
+ Network facilitator to enabler
+Orchestrating next -gen technology 
+solutions
+Primary focus on security & data centre solutions 
+with a curated OEM portfolioDifferentiated end -to-end solutioning approach with value 
+added services for the whole ecosystem
+18 Year of Continuous  Growth of Gross Sales & PATEnabling enterprises in their hybrid multi -cloud, 
+IoT and AI/ML journeys 
+1. Digital TransformationEstablished 
+iAcademy
+14 81 2185269391,8112,1102,439 2,164
+Started in 2008 by 
+Sunil, KRS & 
+Sriram6 OEM 
+portfolio
+BFSI practice launched for 
+vertical specific solutions; 
+largest practice todayExpanding OEM partnerships - 
+30+ OEM partners signed up
+Services Partnership 
+(ASPL):Investment by a 
+global PE firm International 
+expansion with 
+entry into SEA
+FY09 FY12 FY15 FY18 FY21 FY23 9MFY26 FY24 FY25
+ASPL acquisition to build 
+hybrid multi -cloud service 
+capabilities covering 
+managed security, IT & infra 
+servicesCloud foray: GCP  
+onboarded as OEM
+Launch of 
+CoEAdvanced DT1 offerings -
+Combined mgmt. of IT, OT, 
+IoT with AI / ML 
+Specific solutions for 
+digital native focused 
+channel partners Public cloud, 
+SaaS offerings & 
+hyperconverged infra 
+solutionsLaunch of ALM 
+solutions
+=== page 7 ===
+6
+iValue  – Adds value to OEM, Partner and Customers
+Value -Added Distributors (VAD)  VAD solves for various challenges faced by 
+enterprises in selecting vendors like Identifying the Right Vendor, Choosing 
+the Right Solution, Cost Management and Ensuring Vendor Compliance
+OEM3 VADSI 
+Partner2 Enterprises1✓Proven tech investments: Deploy a multi -pronged business development approach, 
+comprising product life cycle adoption, customer life cycle adoption, focused accounts practice, 
+multi -OEM solution stacks and iValue COE
+✓Consultative Sales Approach: Our approach is to identify and address key business, IT & 
+compliance needs in a consultative way, we have technical expertise for implementation and 
+integration along with managed services capabilitiesSI Partner 2✓Curated Solution Stacking & Integration: 
+•Over 300 Pre -tested and ready to deploy 
+compelling and complementing Curated 
+Solution stack to address customer needs in a 
+holistic way
+•Services covering professional and managed 
+to address every need of our customers 
+•Consultative approach to increase wallet share at system integrator & OEM level
+✓iValue COE: 
+•Showcase multiple Curated Solutions in 
+customer environment to expedite sales cycle 
+and enhance wallet share, 
+•Showcase ready to deploy Curated Solution 
+stack which are relevant for every customer 
+business and compliance needsEnterprises 1
+✓Jump -start Framework (Customer Life Cycle Adoption - CLCA): Targeted business 
+development for every Curated Solutions with relevant customers thru best partner at the right 
+time, drives faster outcomes at better efficiency
+✓Proactive Request for proposal Management : Tailored Curated Solution stack at optimized 
+cost for customers with no risk, Enhance win rates with lower discounts for OEM and partner
+✓Cross & Up Sales with Renewal ManagementOEM 3
+=== page 8 ===
+7
+Unique Positioning in the Market: True Technology Enabler  
+Solution led mindset creating value for OEMs, partners and end -customers
+Supply 
+Chain
+Credit 
+Mgmt.
+ RMA
+Marketing
+Channel Reach
+Geo 
+Coverage
+Marketing
+Demo / PoC
+Named 
+Channel
+Lead Generation
+Renewals 
+Management
+Professional 
+Services 
+Multi -OEM stack
+Analytics 
+driven GTMCentrally managed key 
+end-customer accounts 
+for direct business 
+development & 
+intelligence
+In-house professional, 
+next -gen technology 
+academy24x7 SOC, NOC 
+and managed  
+services 
+Differentiated 
+approach towards 
+technology 
+aggregation with focus 
+on adding value at 
+every step enabling… 1
+24
+5
+61. Enterprise customer 
+focus
+2. Unique solutions & 
+services
+4. Industry leading 
+margins3. High wallet shares 
+with OEM 
+Pure Play Distributors
+ Value Added Distributors
+ =
+ iValue advantage
+Unique Centre of 
+Excellence ( CoE)3
+
+=== page 9 ===
+8
+Associated Professional ServicesiValue – Presence across Four large and fast growing Technology Segments
+CybersecurityInformation Lifecycle 
+ManagementData Center 
+Infrastructure^ALM, Cloud & 
+Others
+•Cloud security 
+•Network security 
+•IT, OT & IoT 
+security
+•Endpoint security
+•Authentication 
+and authorization•Application 
+security
+•DSPM, API, data 
+security
+•Database security 
+& SIEM•Storage system solutions
+•Data protection solutions 
+•Monitoring and management tools
+•Data classification 
+•Backup, Recovery & Archival 
+solutions•Edge data centers 
+•Hyper converged infrastructure 
+•Software -defined data centers
+•Sustainable data center
+•Storage systems and recovery / backup 
+functionalities•Application lifecycle management
+•Hybrid cloud management
+•Hyperconverged infrastructure offerings
+•OT and IoT
+•Database Services
+•DevOps, DevSecOps , API Security, Data 
+& Security lakes
+50% 26% 12% 12%
+Note: The numbers in circles denote % of total Gross sales billed to the customers  (9M FY26) ^Includes private, public and hybrid clouds
+
+=== page 10 ===
+Agenda
+Company Overview
+Financial Overview1
+2
+=== page 11 ===
+10
+Key Financial Highlights – Q3 FY26 / 9M FY26 
+Without the Labour Code Impact
+•Gross Sales stood at ₹670.1 crore  
+➢3.1% YoY Growth
+•Total Income (net basis) was ₹227.7 crore
+➢10.0% YoY Degrowth
+•Operating EBITDA * stood at ₹30.1 crore
+➢7.1% YoY Growth
+➢4.5% on Gross Sales 
+➢13.3% on Net basis
+•PAT stood at ₹19.9 crore
+➢11.8% ** YoY Growth
+➢3.0% on Gross Sales
+➢8.8% on Net basis •Gross Sales stood at ₹2,164.2 crore
+➢ 22.4% YoY Growth
+•Total Income (net basis) was ₹796.3 crore
+➢ 18.6% YoY Growth
+•Operating EBITDA * stood at ₹90.5 crore
+➢19.9% YoY Growth
+➢4.2% on Gross Sales 
+➢11.6% on Net basis
+•PAT stood at ₹60.0 crore
+➢26.9% YoY Growth
+➢2.8% on Gross Sales 
+➢7.7% on Net basis9M FY26 Q3 FY26
+* Operating EBITDA is excluding the Non -Operating Income like Interest on Deposits, Income Tax Refunds etc.
+ ** One time tax benefit accrued in Q3FY25 has been normalized – PAT reported for Q3FY25 is ₹19.2 crore
+=== page 12 ===
+11
+Financial Performance (Gross Sales Basis, Without the Labour Code Impact)Q 3  F Y 2 6  P e r f o r m a n c e650.2 670.1 
+Q3 FY25 Q3 FY264.3% 4.5%Gross Sales Growth   3.1%
+28.1 30.1
+Q3FY25 Q3FY26Operating EBITDA Growth            7.1%
+17.8 ** 19.9
+Q3 FY25 Q3 FY26PAT Growth            11.8%
+2.7% 3.0%
+1,768.7 2,164.2 
+9M FY25 9M FY264.3% 4.2%Gross Sales Growth   22.4%9 M  F Y 2 6  P e r f o r m a n c e75.490.5
+9M FY25 9M FY26Operating EBITDA Growth            19.9%
+47.3 60.0 
+9M FY25 9M FY26PAT Growth             26.9%
+2.7% 2.8%in INR Crore
+•The numbers in box denotes margin %
+•** One time tax benefit accrued in Q3FY25 has been normalized  – PAT reported for Q3FY25 is ₹19.2 crore
+=== page 13 ===
+12
+Tech Segment Wise Performance & Annuity Business 
+Revenue Mix % of Gross Sales Growth %
+Q3 FY26 9M FY26 9M YoY
+Cybersecurity 55.6% 50.6% 30.8%
+Data Centre Infrastructure 11.3% 12.0% 16.3%
+Information Lifecycle Management 25.6% 25.5% 23.6%
+ALM, Cloud and Others 7.4% 11.9% (1.5%)
+Total 100.0% 100.0% 22.4%
+Annuity Business  
+    
+221.3 273.9 
+Q3 FY25 Q3 FY26675.5 906.2 
+9M FY25 9M FY26Growth   23.7%Growth   34.1%in INR Crore
+=== page 14 ===
+13
+Return Ratio - Without the Labour Code Impact9 M  F Y 2 6  P e r f o r m a n c e21.3% 22.2%
+9M FY25 9M FY26ROCE (Adj.)* % ROE %
+15.0% 15.3%
+9M FY25 9M FY26
+* Adjusted Capital employed is calculated as the sum of Tangible Net Worth plus Total Net Debt, as reduced by Deferred Tax Asse tsQ 3  F Y 2 6  P e r f o r m a n c e25.4%
+21.5%
+Q3 FY25 Q3 FY26ROCE (Adj.)* % ROE %
+18.1%
+15.2%
+Q3 FY25 Q3 FY26
+=== page 15 ===
+14
+Working Capital Ratio (Gross Sales Basis)9 M  F Y 2 6  P e r f o r m a n c eInventory Net Working Capital Days828 1,035 
+9M FY25 9M FY26Trade Receivables Trade Payables
+529 648 
+9M FY25 9M FY26
+4851
+9M FY25 9M FY2610 17 
+9M FY25 9M FY26in INR Crore and Net working capital is in days 
+=== page 16 ===
+15
+Financials Summary (Gross Sales Basis)  – Q3 FY26 / 9M FY26
+Without the Labour Code Impact
+Particulars (in INR Crore ) Q3 FY26 Q2 FY26 QoQ Growth Q3 FY25 YoY Growth 9M FY26 9M FY25 YoY Growth
+Gross Sales 670.1 887.7 (24.5%) 650.2 3.1% 2,164.2 1,768.7 22.4%
+Gross Profit 58.9 72.3 (18.5%) 53.7 9.9% 172.3 157.7 9.3%
+Gross Profit % 8.8% 8.1% 65 bps 8.3% 55 bps 8.0% 8.9% (95 bps)
+Operating Expense 30.3 31.2 (3.0%) 27.0 12.2% 92.5 89.6 3.2%
+EBITDA 28.6 41.1 (30.3%) 26.7 7.5% 79.8 68.1 17.3%
+EBITDA Margin (%) 4.3% 4.6% (35 bps) 4.1% 18 bps 3.7% 3.8% (26 bps)
+Operating Other Income 1.5 3.4 (58.6%) 1.4 (1.2%) 10.7 7.3 46.6%
+Operating EBITDA 30.1 44.5 (32.5%) 28.1 7.1% 90.5 75.4 19.9%
+Operating EBITDA (%) 4.5% 5.0% (53 bps) 4.3% 17 bps 4.2% 4.3% (9 bps)
+PBT 26.5 39.4 (32.6%) 23.8 11.6% 79.8 62.8 27.2%
+PBT Margin (%) 4.0% 4.4% (48 bps) 3.7% (30 bps) 3.7% 3.5% (14 bps)
+PAT 19.9 29.7 (33.0%) 17.8* 11.8% 60.0 47.3 26.9%
+PAT Margin (%) 3.0% 3.3% (38 bps) 2.7% 23 bps 2.8% 2.7% 10 bps
+* One time tax benefit accrued in Q3FY25 has been normalized  – PAT reported for Q3FY25 is ₹19.2 crore
+=== page 17 ===
+16
+Financials Summary (Net Sales Basis) – Q3 FY26 / 9M FY26 
+Without the Labour Code Impact
+Particulars (in INR Crore ) Q3 FY26 Q2 FY26 QoQ Growth Q3 FY25 YoY Growth 9M FY26 9M FY25 YoY Growth
+Revenue from Operations 225.7 329.4 (31.5%) 249.6 (9.6%) 783.0 662.1 18.3%
+Gross Profit 58.9 72.3 (18.5%) 53.7 9.9% 172.3 157.7 9.3%
+Operating Expense 30.3 31.2 (3.0%) 27.0 12.2% 92.5 89.6 3.2%
+EBITDA 28.6 41.1 (30.3%) 26.7 7.5% 79.8 68.1 17.3%
+EBITDA Margin (%) 12.7% 12.5% 22 bps 10.7% 202 bps 10.2% 10.3% (8 bps)
+Operating Other Income 1.5 3.4 (58.6%) 1.4 (1.2%) 10.7 7.3 46.6%
+Operating EBITDA 30.2 44.5 (32.5%) 28.1 7.1% 90.5 75.4 19.9%
+Operating EBITDA (%) 13.3% 13.5% (19 bps) 11.3% (207 bps) 11.6% 11.4% 16 bps
+PBT 26.5 39.4 (32.6%) 23.8 11.6% 79.8 62.8 27.2%
+PBT Margin (%) 11.8% 12.0% (20 bps) 9.5% 224 bps 10.2% 9.5% 71 bps
+PAT 19.9 29.7 (33.0%) 17.8* 11.8% 60.0 47.3 26.9%
+PAT Margin (%) 8.8% 9.0% (20 bps) 7.7% 169 bps 7.7% 7.1% 52 bps
+* One time tax benefit accrued in Q3FY25 has been normalized  – PAT reported for Q3FY25 is ₹19.2 crore
+=== page 18 ===
+17
+Financial Highlights – Gross Sales Vs Net Sales 
+Particulars (in INR Crore) Q3 FY26 Q2 FY26 Q3 FY25 9M FY25 9M FY26 FY25
+Gross Sales billed to the Customers (A) 670.1 887.7 650.2 1,768.7 2,164.2 2,439.4 
+Purchase Cost in respect of Software and Allied 
+support services(444.4) (558.4) (400.6) (1,106.7) (1,381.3) (1,516.7)
+Revenue from operations (B) 225.7 329.4 249.6 662.1 783.0 922.7 
+Gross COGS (Purchases + Changes in Inventories) (C) 611.1 815.5 569.5 1,611.0 1,991.9 2,196.2 
+Purchase Cost in respect of Software and Allied 
+support services(444.4) (558.4) (400.6) (1,106.7) (1,381.3) (1,516.7)
+Net COGS (D) 166.7 257.1 196.0 504.4 610.6 679.5 
+Gross Margin (Gross Basis) (A -C) 58.9 72.3 53.7 157.7 172.3 243.2 
+Gross Margin (Net Basis) (B -D) 58.9 72.3 53.7 157.7 172.3 243.2 
+Gross Margin % (Gross Basis) 8.8% 8.1% 8.3% 8.9% 8.0% 10.0%
+Gross Margin % (Net Basis) 26.1% 21.9% 21.5% 23.8% 22.0% 26.4%
+=== page 19 ===
+18
+Shareholding Pattern
+Promoters + 
+Founding Team 
+Members
+53%
+FIIs
+4%DIIs
+13%Public
+30%Shareholding Pattern 
+as on 31st December 2025
+Promoters + Founding Team Members
+ FIIs
+ DIIs
+ PublicKey Institutional Holdings Holding % 
+ICICI Prudential Innovation Fund 4.6%
+UTI Small Cap Fund 2.0%
+UNIFI Bcad  Fund 1.5%
+Nuvama Crossover Opportunities Fund 1.2%
+=== page 20 ===
+THANK
+ YOU
+For Further Information, Please Contact:
+Asha Gupta – asha.gupta@in.ey.com
+Pratik Jagtap – pratik.jagtap@in.ey.com
+Jyoti Gupta – jyoti.gupta2@in.ey.com
+ iValue – investors@ivalue.co.in
+=== page 21 ===
+Annexure
+=== page 22 ===
+Case Studies
+=== page 23 ===
+22
+Large -Scale Technology Refresh Program for Mission -Critical Public Platform
+iValue’s  Differentiated Execution Model
+Winning this engagement represents a landmark transaction 
+that validates iValue’s  business model and market positioning 
+for future cross -sell public -sector opportunities. This deal 
+demonstrates our ability to:
+▪Win large scale digital infrastructure project for future 
+public sector opportunities
+▪Consolidated 11+ OEMs into a single unified solution 
+unlocking value otherwise fragmented across multiple 
+distributors
+▪Deepened partnership with Tier -1 SIs, enabling repeatable 
+engagements across their portfolio
+▪Build foundation for multi -year maintenance, support, 
+expansion revenues beyond initial capex
+Technology Stack
+▪Network security, application, database protection, and 
+identity security layers
+▪Performance monitoring and real -time analytics
+▪Scalable cloud infrastructure with elastic capacity
+▪IT lifecycle and content management platforms
+▪Content delivery and edge security services
+Revenue Model
+▪Initial enablement and platform build, followed by annual 
+subscriptions, cloud consumption, maintenance renewals, 
+and expansion/refresh cycles over a multi -year lifecycle
+▪Emphasis on predictable annuity streams across security, 
+observability, and cloud, with consumption -led growth as 
+digital services scale.•Selected as a solution partner for large scale technology refresh program 
+•Mission -critical national digital infrastructure undergoing end -to-end technology modernization
+•Delivered in partnership with a Tier -1 System Integrator with multiple global technology vendorsOverviewINDUSTRY: GOVERNMENT/PUBLIC SECTOR
+Growth Opportunities
+▪Annual renewals, cloud consumption growth, next -gen 
+upgrades across deployed stack 
+▪Reference selling for other public sector digital 
+infrastructure projects
+▪Deeper access across Tier -1 SIs portfolios & replication with 
+other leading SIs on similar engagements
+Strategic Outcome
+▪Proven ability to win and execute large deal
+▪Multi -OEM aggregator into single unified solution 
+▪Hybrid cloud positioning
+▪Recurring revenue foundation
+=== page 24 ===
+23
+Multi -Year Strategic Engagement with India’s Largest Public Sector Bank
+iValue’s  Differentiated Execution Model
+This engagement represents iValue's  most significant customer 
+relationship, demonstrating our ability to land, expand, and 
+build recurring revenue streams through strategic account 
+management. 
+▪Executed a disciplined land, expand & deepen account 
+strategy
+▪Used early wins as anchors to systematically cross -sell and 
+upsell complementary technologies
+▪Leveraged a dedicated vertical -focused team to drive new 
+opportunities across multi -OEMs
+▪Expanded from product distribution to managed services, 
+adding higher -margin recurring revenue
+▪Deepened collaboration with Tier -1 System Integrator 
+enabling access to India's largest bank
+Technology Stack
+▪Network security, SIEM, threat intelligence, identity, 
+compliance platforms
+▪Big data, event streaming, in -memory computing, and 
+real-time analytics
+▪Cloud security, AIOps, application delivery, and 
+infrastructure modernization
+▪Enterprise content and governance platforms
+Revenue Model
+▪Initial product -led entry, followed by sustained upsell and 
+cross -sell across multiple OEMs
+▪Growing mix of subscription -based and recurring revenues
+▪Introduction of managed services created higher -margin, 
+predictable annuity income
+▪Account value built progressively over a 12 -to-24-month 
+horizon
+Growth Opportunities
+▪Continuous expansion within customer through new 
+workloads, platforms, regulatory initiatives
+▪Renewal, expansion, and lifecycle upgrades across all 
+deployed technologies
+▪Replication of same land -and-expand model across similar 
+large enterprise and BFSI customers
+▪Deeper monetization through services and long -term 
+operational ownership
+Strategic Outcome
+▪Ability to land and expand systematically 
+▪Validated effectiveness of vertical team led go -to-market 
+model
+▪Created lighthouse reference enabling expansion across 
+BFSI ecosystem•Won multi -year strategic engagement with a large, complex public sector bank
+•Initial entry through focused technology domains, followed by systematic expansion 
+•Delivered through deep collaboration with Tier -1 System Integrators
+•Engagement evolved from discrete product transactions into a broad, multi -OEM relationshipOverviewINDUSTRY: GOVERNMENT/PUBLIC SECTOR
+=== page 25 ===
+24
+Large Scale Digital Infrastructure Transformation for one of the Largest Public Sector Bank
+iValue’s  Differentiated Execution Model
+This engagement illustrates how iValue creates value beyond 
+traditional distribution, delivering integrated solutions that 
+meet complex banking infrastructure requirements –
+▪Delivered single window accountability for a complex, multi -
+technology solution
+▪Consolidated 10+ OEMs technology stacks into one cohesive 
+architecture 
+▪Regulatory compliant design aligned with Indian banking 
+and cybersecurity mandates
+▪Optimized total cost of ownership versus fragmented 
+vendor alternatives
+Technology Stack
+▪End to end infrastructure including Core IT, security, 
+analytics, storage, networks, digital quality
+▪Delivered through 10+ global technology vendors 
+▪Designed for high availability, scale, and compliance
+Revenue Model
+▪Large initial deal size with multi -year lifecycle
+▪Recurring revenue from annual subscriptions, maintenance 
+renewals & capacity expansion•Selected as a solution partner by one of the largest public sector bank
+•Mission - critical core banking, security, and digital infrastructure modernization
+•Delivered in collaboration with a Tier -1 global consulting partner
+•High -complexity, multi -technology, regulated environmentOverviewINDUSTRY: BFSI
+Growth Opportunities
+▪Replication across public and private sector banks
+▪Applicability to NBFCs and insurance firms
+▪Entry into adjacent regulated enterprises
+▪Strengthened strategic alignment with consulting partners 
+▪Expansion with large system integrators
+▪Increased OEM -led joint opportunities
+Strategic Outcome
+▪Proven ability to win and execute large, regulated BFSI deals 
+▪Demonstrated multi -vendor aggregation at national scale
+▪Strong annuity and expansion -led revenue model
+▪Highly replicable and defensible execution playbook
+=== page 26 ===
+Historical
+Financials
+=== page 27 ===
+26
+Particulars FY23 FY24 FY25
+Income
+Revenue from Operations 7,968.25 7,802.30 9,226.80
+Other Income 89.62 149.50 196.70
+Total Income 8,057.87 7,951.80 9,423.50
+Expenses:
+Purchases of Stock -in-trade 6,952 46  4,977 39  6,652.76
+Changes in inventories of Stock -in-trade -786.15 630.44 142.30
+Employee benefits expense 411.33 652.05 687.97
+Finance Costs 77.39 129.13 134.59
+Depreciation and amortisation expense 41.03 68.99 71.62
+Other expenses 558.72 548.12 602.33
+Total Expenses 7,254.78 7,006.12 8291.57
+Restated profit before tax 803.09 945.68 1131.93
+Tax Expense / (Benefit)
+(1) Current tax 213.09 253.40 282.11
+(2) Tax adjustments for earlier years (Net) 6.63 -9.41 1.99
+(3) Deferred tax -15.80 -4.01 -5.17
+Total Tax Expense 203.92 239.98 278.93
+Restated profit after tax for the year 599.17 705.70 853.00
+Restated Other Comprehensive Income
+Items that will not be reclassified to profit or loss:
+(i) Remeasurements of post employment benefit obligations -0.03 -0.69 -1.03(in INR’m, except for share data and if otherwise stated)Restated Consolidated Profit & Loss Statement (1/2)
+=== page 28 ===
+27
+Restated Consolidated Profit & Loss Statement (2/2)
+Particulars FY23 FY24 FY25
+(ii) Income tax relating to these items 0.01 0.17 0.26
+Items that will be reclassified to profit or loss
+(i) Exchange differences on translation of foreign operations -0.33 0.21 -.85
+(ii) Income tax relating to these items -  -  
+Restated Other Comprehensive Income/(loss) for the year -0.35 -0.31 -1.62
+Restated Total Comprehensive Income for the year 
+(Comprising Profit and Other Comprehensive Income for the year)598.82 705.39 851.38
+Restated profit for the year attributable to:
+(i) Owners of Ivalue Infosolutions Limited 599.91 710.28 855.79
+(ii) Non -controlling interests -0.74 -4.58 -2.79
+599.17 705.70 853.00
+Restated other comprehensive income/(loss) for the year attributable to:
+(i) Owners of Ivalue Infosolutions Limited -0.35 -0.17 -1.14
+(ii) Non -controlling interests -    -0.14 -0.48
+-0.35 -0.31 -1.62
+Restated total comprehensive  income for the year attributable to:
+(i) Owners of Ivalue Infosolutions Limited 599.56 710.11 854.65
+(ii) Non -controlling interests -0.74 -4.72 -3.27
+598.82 705.39 851.38
+Restated Earnings per equity share attributable to owners of Ivalue Infosolutions Limited: -
+Basic EPS  (in Rs.) 11.20 13.27 15.98
+Diluted EPS  (in Rs.) 11.20 13.27 15.98(in INR’m, except for share data and if otherwise stated)
+=== page 29 ===
+28
+Particulars FY23 FY24 FY25
+ASSETS
+Non -current assets
+Property, Plant and Equipment 62.62 99.61 95.84
+Right -of-use assets 295.60 300.74 249.98
+Goodwill 76.43 76.43 76.43
+Other Intangible assets 6.25 4.10 3.03
+Financial Assets
+-Loans 60.00 60.00 60.00
+- Trade Receivables - - 205.24
+-Other financial assets 32.28 34.16 52.08
+Income tax assets (net) 202.00 689.52 235.76
+Deferred tax assets (net) 52.96 57.15 62.58
+Other non -current assets 20.58 12.44 70.63
+Total Non -current assets 808.72 1,333.15 1,112.29
+Current assets
+Inventories 900.85 270.41 128.11
+Financial Assets
+-Investments 112.53 - -
+-Trade receivables 7,016.57 6,732.11 8,258.61
+-Cash and cash equivalents 605 1,279.78 1,178.59
+-Bank balances other than cash and cash equivalents 194.30 66.95 470.18
+-Loans 0.43 0.01 -
+-Other financial assets 49.99 52.01 122.58
+Other current assets 1,114.19 308.09 356.37
+Total Current assets 9,993.20 8,709.66 10,514.44
+Total Assets 10,801.92 10,042.51 11,626.73Restated Consolidated Balance Sheet (1/2)
+(in INR’m, except if otherwise stated)
+=== page 30 ===
+29
+Restated Consolidated Balance Sheet (2/2)
+Particulars FY23 FY24 FY25
+EQUITY AND  LIABILITIES
+Equity
+Equity Share capital 42.11 42.11 84.22
+Instruments entirely equity in nature 12.50 12.50 12.50
+Other Equity 2,952.14 3,662.25 4,541.40
+Equity attributable to owners of Ivalue Infosolutions Limited 3,006.75 3,716.86 4,638.12
+Non Controlling Interest -9.79 -14.51 -17.78
+Total Equity 2,996.96 3,702.35 4,620.34
+LIABILITIES
+Non -current liabilities
+Financial Liabilities
+- Borrowings 5.30 -  -
+- Lease Liabilities 262.19 256.59 213.45
+- Trade Payables - - 148.97
+Other Financial Liabilities - - 15.41
+Provisions 34.34 30.24 23.73
+Total Non -current liabilities 301.83 286.83 401.56
+Current liabilities
+Financial Liabilities
+- Share buyback obligation -  -  -
+- Borrowings 499.46 451.91 424.51
+- Lease Liabilities 30.31 60.61 64.23
+- Trade payables
+(i) Total outstanding dues of micro and small enterprises 0.75 0.93 0.26
+(ii) Total outstanding dues of creditors other than ( i) above 6,471.16 5,016.25 5,552.25
+- Other financial liabilities 57.33 40.09 79.08
+Current tax liabilities (net) 25.30 12.46 33.47
+Contract liabilities 25.92 19.36 38.72
+Other current liabilities 369.00 399.85 399.22
+Provisions 23.90 51.77 13.09
+Total Current Liabilities 7,503.13 6,053.33 6,604.83
+Total Liabilities 7,804.96 6,340.16 7,006.39
+Total Equity and Liabilities 10,801.92 10,042.51 11,626.73(in INR’m, except if otherwise stated)
+=== page 31 ===
+30
+Particulars FY23 FY24 FY25
+I. CASH FLOW FROM OPERATING ACTIVITIES
+Restated profit before tax 803.09 945.68 1,131.93
+Adjustment for:
+Depreciation and Amortisation expenses 41.03 68.99 71.62
+Provision for Employee stock appreciation rights 20.40 21.14 18.25
+Interest Income -33.30 -33.19 -80.10
+Net Gain on Investments carried at Fair Value through Profit or Loss -12.31 -1.89 -8.30
+Unwinding of interest on security deposit -0.66 -1.17 -1.37
+Gain on Termination of Leases -1.81 -1.39 -
+Net Fair value loss / (gain) on derivatives not designated as hedges 6.74 -4.30 29.35
+Unrealised  (gain)/ loss on foreign currency translation -20.24 -12.27 -33.34
+Finance costs 77.39 129.13 134.59
+Bad Debts Written off 66.31 60.40 83.98
+Fair value change in share buyback obligation - - -
+Allowance made / (reversed) for Expected credit loss on trade receivables -4.28 0.09 0.82
+Operating Profit before Working Capital Changes 942.36 1,171.22 1347.43
+Adjustments for :
+(Increase) / Decrease in Other financial assets -50.59 -1.40 -87.03
+(Increase) / Decrease in Inventories -786.15 630.44 142.30
+(Increase) / Decrease in Trade Receivables -2,728.67 215.22 -1,834.22
+(Increase) / Decrease in Other Current and Non current Assets -786.65 804.30 -106.36
+Increase / (Decrease) in Trade Payables 3,336.71 -1,427.44 733.34
+Increase / (Decrease) in Other Financial Liabilities 2.24 -19.66 25.05
+Increase / (Decrease) in Provisions 4.10 2.52 3.17
+Increase / (Decrease) in Contract Liabilities -73.94 -6.58 19.36
+Increase / (Decrease) in Current Liabilities 34.88 30.85 -0.63
+Cash Generated from operations -105.71 1,399.47 242.41
+Less: Income tax payments (net of refunds received) -121.17 -742.96 219.73
+Net Cash flow from/(used in) Operating Activities (A) -226.88 656.51 462.14Restated Consolidated Cash flow Statement (1/2)
+(in INR’m, except for share data and if otherwise stated)
+=== page 32 ===
+31
+Particulars FY23 FY24 FY25
+II. CASH FLOW FROM INVESTING ACTIVITIES
+Investment made in subsidiary -52.11 - -
+Payments for purchase of investments -350.00 -20.00 -350.00
+Proceeds from sale of investments 701.12 133.43 358.30
+Investments in fixed deposits with banks -2,022.44 -2,029.21 -2,040.64
+Proceeds from withdrawal of fixed deposits with banks 2,013.44 2,157.71 1,633.66
+Loan given -0.23 -0.21 -
+Interest received 37.09 33.40 51.27
+Purchase of Property, Plant and Equipment (including capital advance) -26.95 -38.38 -11.16
+Net Cash flow from/(used in) Investing Activities (B) 299.92 236.74 -358.57
+III. CASH FLOW FROM FINANCING ACTIVITIES
+(Repayment) of / Proceeds from working capital 321.88 -47.55 -27.40
+(Repayment) of long term rupee term loan from banks -6.95 -5.30 -
+Capital Contribution 2.06 - -
+Repayment of Principal element of Lease Liabilities -20.66 -36.83 -42.77
+Finance cost Paid -77.39 -129.13 -134.59
+Net Cash Flow from / (Used in) Financing Activities (C) 218.94 -218.81 -204.76
+Net (Decrease)/ Increase In Cash And Cash Equivalents (A+B+C) 291.98 674.44 -101.19
+Cash and Cash Equivalents at the beginning of the year 313.36 605.34 1,279.78
+Effects of exchange rate changes on cash and cash equivalents - - -
+Cash & Cash Equivalent at the end of the year* 605.34 1,279.78 1,178.59
+Non cash transactions from investing and financing activities:
+Acquisition of Right of use Assets 308.91 66.24 4.86
+Disposal of Right of use Assets -6.08 -5.81 -
+Fair value change in share buyback obligation - - 
+*Components of Cash and cash equivalents
+Cash on Hand 0.24 0.13 -
+In Current Accounts 455.10 249.85 1,163.59
+Deposit with Banks with less than 3 months original maturity 150.00 1,029.80 15.00
+Total 605.34 1,279.78 1,178.59Restated Consolidated Cash flow Statement (2/2)
+(in INR’m, except for share data and if otherwise stated)

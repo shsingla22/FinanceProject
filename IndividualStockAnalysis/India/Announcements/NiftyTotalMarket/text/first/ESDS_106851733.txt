@@ -1,0 +1,474 @@
+ 
+ Ref. No. ESDS / 2026 -27 / 23 
+ 
+Date: November  06, 2026  
+ 
+To       To 
+Department of Corporate Services    Listing Department  
+BSE Limited       National Stock Exchange of India Limited  
+Phiroze Jeejeebhoy Towers,     C-1, G-Block, Bandra -Kurla Complex  
+Dalal Street, Mumbai, MH – 400001    Bandra (E), Mumbai, MH – 400051  
+Scrip Code: 544898      Scrip Symbol: ESDS  
+ 
+Sub:  Submission of Annual Report for the financial year 2025 -26 under Regulation 34(1) of SEBI (Listing 
+Obligations and Disclosure Requirements) Regulations 2015  
+ 
+Dear Sir/Madam,  
+ 
+With reference to the captioned subject, we are submitting herewith the 21st Annual Report  of the Company 
+along with Notice of Annual General Meeting (AGM) for the financial year 2025 -26, which is being sent to the 
+shareholders by electronic mode who have registered their e -mail addresses with the depositories.  
+ 
+The 21st Annual General Meeting  (AGM) of the Company will be held on Monday , November  30, 2026  at 11:00 
+a.m. (IST)  through Video Conferencing/ Other Audio Visual means  (VC/OAVM).  
+ 
+Pursuant to Section 108 of the Companies Act, 2013 read with Rule 20 of the Companies (Management and 
+Administration) Rules, 2014 and Regulation 44 of the SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015, the Company is pleased to p rovide its members with the remote e -voting facility to cast their 
+votes electronically on the resolutions mentioned in the AGM Notice using the electronic voting platform provided 
+by MUFG Intime India Private Limited (“MUFG”) . The voting rights of members shall be in proportion to the shares 
+held by them, as on the cut -off date i.e. Monday , November  23, 2026.  
+ 
+The remote e -voting  period commences on Thursday , November  26, 2026, 2026 at 09:00 a.m. (IST)  and ends on 
+Sunday , November  29, 2026 at 05:00 p.m. (IST) . The remote e -voting module shall be disabled by MUFG  for voting 
+thereafter.  
+ 
+In addition, the facility for voting through electronic voting system shall also be made available at the AGM and 
+the members participating in AGM through VC/OAVM, who have not already cast their vote by remote e -voting 
+shall be able to exercise their righ ts in the meeting.  The Annual Report containing the AGM Notice for Financial 
+Year 2025 -26 is also uploaded on the Company’s website viz. www.esds.co.in .  
+ 
+Kindly take the same on your record.  
+Thanking you  
+For ESDS Software Solution Limited  
+ 
+ 
+(Prasad Deochand Deokar)  
+Company Secretary & Compliance Officer  
+M. No. A34350  
+ESDS Software Solution Limited
+Annual Report 2025-26
+Rooted in Indian innovation. 
+Engineered for the world.
+Contents
+Corporate overview
+02 Chairman and Managing Director’s message
+04 Who we are
+06 Our journey
+08 Our presence
+10 Our offerings
+12 Compliance, certifications and awards
+Strategic overview
+14 Opportunity and investment case
+16 Business model
+18 Strategic pillar 01: AI factories at scale
+20 Strategic pillar 02: Sovereign at the core
+22 Strategic pillar 03: Integrated by design
+24 Key Performance Indicators
+Responsible business
+26 People
+27 Environment
+28 Community
+29 Governance and risk management
+30 Board of Directors
+32 Leadership team
+Statutory reports
+34 Management Discussion and Analysis
+42 Board’s Report
+57 Report on Corporate Governance
+Financial statements
+88 Standalone
+148 Consolidated
+206 Notice to ShareholdersKey highlights of FY26
+₹4,722.10  mn
+REVENUE FROM OPERATIONS
+49.60 %
+EBITDA MARGIN
+₹1,208.23  mn
+PROFIT AFTER TAX
+25.51 %
+INTERNATIONAL REVENUE SHARE
+2,501
+CUSTOMERS SERVED
+5
+OPERATIONAL TIER III DATA CENTRES  
+IN INDIA
+995
+EMPLOYEES
+Forward-looking statement
+This Report contains forward-looking statements based on our current expectations and assumptions. Actual results may differ materially owing to 
+economic, regulatory, technological and competitive factors. We do not undertake to update these statements, except as required by law.
+Disclaimer:
+Certain visuals in this report have been generated or enhanced using artificial intelligence (AI) to illustrate concepts and narratives. Unless otherwise 
+stated, these images are representative in nature and should not be interpreted as literal or factual depictions of actual people, places,products, events, 
+assets, or operations.Today, they support 1,045 bank branches, six smart 
+cities, 5 million smart metres and Government 
+programmes such as Pradhan Mantri Mudra Yojana, 
+which has benefitted more than 60 million citizens.
+Building on this foundation, we are expanding our 
+capabilities to meet the growing demand for AI 
+computing. Our AI factory ecosystem brings together 
+GPU infrastructure, networking, storage, platforms 
+and managed operations for AI labs and enterprises. 
+Through GPU-as-a-Service and dedicated GPU 
+clusters, we are scaling our capacity to support AI 
+workloads in India and international markets.FY26 showed what this combination can deliver. 
+Customers outside India contributed 25.51% of our 
+revenue, up from 5.29% two years earlier, and on 
+March 31, 2026, we signed an AI cloud infrastructure 
+agreement for a dedicated cluster of approximately 
+8,208 NVIDIA B300 GPUs in Australia.
+Wherever we serve them, customers keep control 
+of their data, as SWARAJ Cloud  and our in-house 
+SWARAJ products can be deployed to keep data, 
+operations, and governance within their jurisdiction.
+Sovereign by design and global in reach, we are a 
+partner organisations can trust, wherever they are.
+For over two decades, ESDS has been the trusted 
+foundation behind mission-critical systems serving 
+banks, government departments and enterprises. 
+Driven by homegrown innovation and a commitment 
+to  sovereignty, we bring SWARAJ Cloud, patented 
+technology and expertise together through one 
+integrated AI ecosystem, enabling organization to take 
+control of their digital future and realize their ambitions, 
+in India and globally.
+
+Chairman and Managing Director’s message
+A record year,  
+a new chapter
+Dear Shareholders,
+It gives me great pleasure to 
+present our first Annual Report as a 
+listed company. Our equity shares 
+were listed on the NSE and BSE on 
+September 4, 2026, a milestone 
+that reflects more than 20 years 
+of building data centres and cloud 
+capabilities in India. I thank every 
+investor who placed their trust in us 
+during our initial public offering (IPO) 
+and welcome our new shareholders.
+Record performance
+Revenue from Operations grew 
+30.68% to ₹4,722.10 million. EBITDA 
+rose 51.23% to ₹2,342.34 million, 
+lifting our EBITDA Margin to 49.60% 
+from 42.86%. Profit After Tax (PAT) 
+more than doubled to ₹1,208.23 
+million and Return on Equity reached 
+25.12%. Managed services led the 
+growth, rising to 41.21% of revenue 
+from 20.94%, and with a leaner 
+team, revenue per employee rose to 
+₹4.75 million from ₹3.46 million. Our 
+Debt-Equity Ratio fell to 0.08 from 
+0.15, and after the year ended, India 
+Ratings and Research upgraded the 
+long-term rating on our bank loan 
+facilities to IND A/Stable.
+Our year-end cash balance includes 
+a customer advance of ₹11,766.35 
+million for our AI infrastructure 
+contract, which will be recognised as 
+revenue over the contract term after 
+go-live.
+We added 787 customers during 
+the year, taking our base to 2,501, 
+and 89.04% now use all three of our 
+service lines, up from 62.32% two 
+years ago.AI factories at the centre 
+of our growth
+We launched GPU-as-a-Service in 
+November 2025 and now build and 
+run AI factories for AI labs that need 
+dedicated, large-scale GPU clusters 
+and for enterprises moving AI from 
+pilot to production.
+On March 31, 2026, we signed an AI 
+cloud infrastructure agreement for 
+a dedicated cluster of approximately 
+8,208 NVIDIA B300 GPUs in Australia, 
+marking our entry into large-scale 
+AI infrastructure. It has an initial 
+five-year term, with an option to 
+extend by two years, for a total 
+contract value of approximately 
+$1,250 million, and we expect 
+revenue to begin in Q3 FY27. Our 
+partner deploys and operates the 
+hardware while we provide the 
+platform, customer relationship 
+and managed services, allowing us 
+to pursue opportunities of this size 
+without stretching our balance sheet.
+Sovereign in India, 
+trusted worldwide
+We operate five Tier III data 
+centres in India, with two more 
+under development in Kolkata and 
+Sahibabad. As of June 30, 2026, 
+104 government clients and 115 
+banks and financial institutions 
+are using our community clouds. 
+This reflects our belief that every 
+byte that powers India deserves 
+to live, breathe and stay in India. 
+But the principle goes beyond 
+geography. We believe sovereignty 
+is for everyone. Every organisation, 
+wherever it operates, deserves the 
+freedom to decide where its data resides, how it is governed and who 
+controls it. With SWARAJ Cloud  and 
+our indigenous technologies, we 
+aim to extend that freedom beyond 
+India, empowering organisations 
+worldwide to define and protect 
+their own digital sovereignty. 
+International markets contributed 
+25.51% of our FY26 revenue, up from 
+5.29% in FY24, and international AI 
+infrastructure will be a major driver 
+of our future growth.
+Deploying our IPO 
+proceeds
+Our IPO, entirely a fresh issue of 
+equity shares, raised ₹7,200.00 
+million. Of the net proceeds, 
+₹5,760.00 million will fund cloud and 
+GPU servers, storage, networking 
+and supporting infrastructure at 
+our Airoli, Bengaluru, Mohali and 
+Nashik data centres over FY27 and 
+FY28, with the balance for general 
+corporate purposes.
+Growing responsibly
+Our 'One Billion Trees Mission' has 
+turned barren land near Nashik 
+into a growing forest, and we aim 
+to run our operations entirely 
+on renewable energy within four 
+years. Through our employee stock option plans, many of our 
+995 employees, who keep critical 
+systems running around the clock, 
+share in the value they create. Our 
+six-member Board, half of whom are 
+independent, oversees our strategy 
+and risks, and we are committed to 
+high standards of governance and 
+transparent disclosure.
+Looking ahead
+Our priorities for FY27 are clear: 
+bring the Australian AI cluster into 
+service and begin recognising its 
+revenue, commission our Kolkata 
+data centre, deploy our IPO proceeds 
+to expand cloud and GPU capacity in 
+India, and win more AI factories and 
+sovereign cloud mandates in India 
+and overseas.
+I thank the Government of India 
+and the State Governments, our 
+customers, employees, technology 
+partners, bankers and lenders 
+for their support, and my fellow 
+Directors for their guidance. Above 
+all, I thank you, our shareholders, for 
+your confidence, which we will work 
+to earn every year.
+Warm regards,
+Piyush Somani
+Chairman and Managing Director
+ 
+FY26 was a record year, with our 
+highest-ever revenue and profit. 
+We enter our first year as a listed 
+company with a clear direction, 
+a strong balance sheet and a 
+significant AI opportunity ahead."
+Annual Report 2025-26 03 02 ESDS Software Solution LimitedFinancial Statements Corporate Overview Statutory Reports
+Who we are
+Infrastructure built in India, 
+serving the world
+ESDS Software Solution Limited is an AI ecosystem and end-to-end 
+IT services provider with more than two decades of expertise in 
+delivering mission-critical digital infrastructure.
+Our purpose
+Our existence is rooted in Digital SWARAJ 
+– the belief that sovereignty is not 
+defined by geography but is a right for 
+every organisation, regardless of where 
+it operates. We reinforce this mission 
+by empowering organisations with the 
+freedom to own, control and govern 
+digital infrastructure and data within each 
+organisation’s control. With sovereign 
+innovation as our foundation, an end-to-end 
+IT ecosystem as our catalyst and AI as our 
+force for transformation, we are committed 
+to empowering a sovereign, secure and 
+intelligent digital future for the world.Our portfolio spans AI factories, GPU-as-a-Service, 
+SWARAJ Cloud , data centre infrastructure, managed 
+services, cybersecurity and sovereign products, bringing 
+technology, infrastructure and operations together in 
+one integrated ecosystem. Rooted in India and expanding 
+our global presence, we enable Banks, Government, 
+Departments and Enterprises to accelerate digital 
+transformation, strengthen operational resilience and 
+pursue their AI ambitions with greater control, scalability 
+and efficiency.What we do
+We bring infrastructure, AI computing, operations, security and software together, so customers have a single 
+point of accountability.
+Our subsidiaries
+• SPOCHUB Solutions Private Limited 
+(India):  SaaS marketplace and GPU-as-a-
+Service projects.
+• ESDS Cloud FZ-LLC (UAE): IT services for 
+customers in the Middle East.
+• ESDS Global Software Solution Inc. (USA): 
+Data centre and managed services.Whom we serve
+• BFSI (17.53%): Banks, co-operative banks, 
+non-banking financial companies, fintech and 
+insurance companies.
+• Government (27.37%):  Central, state and 
+local government departments, public sector 
+undertakings and government agencies.
+• Enterprise (55.10%):  Healthcare, education, 
+energy and utilities, real estate, IT and IT-
+enabled services, agriculture, manufacturing, 
+and media and entertainment.
+• International:  Enterprises and AI companies 
+overseas, served through our subsidiaries 
+and partners.
+Percentages show each customer segment’s share of FY26 
+Revenue from Operations.
+We are one of only two companies in India offering the full 
+spectrum of GPU-as-a-Service, cloud, managed services, 
+data centre infrastructure and software solutions, 
+and the larger of the two by FY26 revenue. Our cloud 
+platform runs on proprietary vertical auto-scaling 
+technology patented in the United States and India, and 
+we are the only company in India that holds a patent for 
+this technology.
+Percentages show each service line’s share of FY26 Revenue from Operations.Infrastructure-as-a-Service 
+43.88% of FY26 revenue
+Cloud and colocation services from our Tier III 
+data centres, including public, private, hybrid and 
+community clouds, and GPU-as-a-Service.
+Managed services
+41.21% of FY26 revenue
+Round-the-clock management of cloud, data 
+centre, network and security operations, including 
+migration, disaster recovery and security operations 
+centre services.Software-as-a-Service 
+14.91% of FY26 revenue  
+In-house and partner software, including our 
+SPOCHUB marketplace and data centre management, 
+security and AI operations tools.
+AI factory
+Building on these service lines, our AI factory 
+ecosystem combines our infrastructure, software 
+and operations capabilities to support the evolving AI 
+infrastructure needs of AI labs and enterprises. Our 
+offering spans managed GPU services and dedicated 
+GPU clusters, with delivery aligned to each customer’s 
+workload and deployment requirements.
+Annual Report 2025-26 05 04 ESDS Software Solution LimitedFinancial Statements Corporate Overview Statutory Reports
+Our journey
+From a single data 
+centre to an AI-ready 
+ecosystem2005
+2010
+201620152011
+2019
+2020
+2022
+2023
+20252021
+2024
+2026
+Incorporated in 
+Nashik, Maharashtra
+Launched 
+our first 
+data centre 
+in NashikLaunched our 
+data centre 
+in Mahape, 
+Navi Mumbai
+Received a United States 
+patent for our auto-
+scaling cloud technologyLaunched 
+eNlight Cloud, 
+our intelligent 
+cloud computing 
+platform, now 
+SWARAJ Cloud• Incorporated 
+subsidiaries in 
+the UAE and the 
+United States
+• Extended our cloud 
+service provider 
+empanelment 
+with the Ministry 
+of Electronics 
+and Information 
+Technology (MeitY)
+• Introduced 
+SPOCHUB, our 
+SaaS marketplace• Launched our data 
+centre in Bengaluru 
+with Software 
+Technology Parks of 
+India (STPI)
+• Became an 
+SAP-certified 
+partner in SAP 
+HANA operations
+• Launched our data 
+centre in Mohali 
+with STPI
+• Received two 
+Indian patents for 
+our auto-scaling 
+cloud technology• Achieved Capability 
+Maturity Model 
+Integration (CMMI) 
+Maturity Level 5
+• Launched our AI 
+incubation centre 
+in Nashik• Rebranded eNlight 
+Cloud as SWARAJ Cloud
+• Launched our 
+sovereign AI products: 
+SWARAJ Nandi, SWARAJ 
+Jatayoo, SWARAJ 
+Garuda, SWARAJ Bodhi, 
+SWARAJ Hansa and 
+SWARAJ Sethu
+• Signed an AI cloud 
+infrastructure 
+agreement for a 
+dedicated GPU cluster 
+in Australia
+• Listed on BSE and NSE
+• Launched our data 
+centre in Noida 
+with STPI
+• Signed agreements to 
+develop data centres in 
+Kolkata with STPI and in 
+Sahibabad with Central 
+Electronics Limited
+• Launched GPU-as-a-
+ServiceLaunched our data 
+centre in Airoli, 
+Navi Mumbai, 
+into which we 
+moved our Mahape 
+operations in 2024Converted 
+into a public 
+limited company
+Each step has expanded our offering, taking us from Nashik to a 
+listed company delivering AI infrastructure in India and overseas.
+Annual Report 2025-26 07 06 ESDS Software Solution LimitedFinancial Statements Corporate Overview Statutory Reports

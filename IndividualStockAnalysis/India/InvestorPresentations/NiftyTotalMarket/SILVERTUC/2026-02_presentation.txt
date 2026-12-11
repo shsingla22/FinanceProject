@@ -1,0 +1,714 @@
+
+=== page 1 ===
+   
+ 
+ 
+Date: 3rd February, 2026  
+ 
+To, 
+The Manager, 
+Listing Department 
+NATIONAL STOCK EXCHANGE OF 
+INDIA LIMITED 
+Bandra Kurla Complex, 
+Bandra (East), 
+Mumbai – 400 051 
+Symbol: SILVERTUC To, 
+The Manager, 
+BSE LIMITED 
+Phiroz Jeejeeboy Towers, 
+Dalal Street 
+Mumbai – 400 001 
+Scrip Code - 543525 
+ 
+ 
+Subject: Investor Presentation on the Financial Results of Silver Touch Technologies Limited 
+(“the Company”) for the Third Quarter ended 31st December, 2025. 
+ 
+Respected Sir/ Madam, 
+ 
+We hereby enclose an Investor Presentation “Silver Touch Technologies Limited Investor 
+Presentation Q3 FY26. ” 
+ 
+The above intimation will also be made available on company’s website i.e. 
+https://www.silvertouch.com .  
+ 
+Kindly take the above intimation on the record.  
+  
+Thanking you, 
+Yours Faithfully, 
+ 
+FOR SILVER TOUCH TECHNOLOGIES LIMITED 
+ 
+  
+KASHISH PUROHIT 
+COMPANY SECRETARY & COMPLIANCE OFFICER 
+MEMBERSHIP NO.: A72990 
+ 
+Encl: As above 
+ 
+ 
+ 
+=== page 2 ===
+SILVER TOUCH
+TECHNOLOGIES LIMITED
+INVESTOR PRESENTATION1
+AI
+=== page 3 ===
+This document has been prepared for information purposes only and is not an offer or invitation or recommendation to buy or sell any securities
+of Silver Touch Technologies Limited ("SILVERTUC" - NSE, "543525" - BSE "Company"), nor shall part, or all, of this document form the basis of, or be
+relied on in connection with, any contract or investment decision in relation to any securities of the Company. This document is strictly
+confidential and may not be copied, published, distributed or transmitted to any person, in whole or in part, by any medium or in any form for
+any purpose. The information in this document is being provided by the Company and is subject to change without notice. The Company relies
+on information obtained from sources believed to be reliable but does not guarantee its accuracy or completeness.
+This document contains statements about future events and expectations that are forward-looking statements. These statements typically
+contain words such as "expects" and "anticipates" and words of similar import. Any statement in this document that is not a statement of
+historical fact is a forward-looking statement that involves known and unknown risks, uncertainties and other factors which may cause our
+actual results, performance or achievements to be materially different from any future results, performance or achievements expressed or
+implied by such forward-looking statements.
+None of the future projections, expectations, estimates or prospects in this document should be taken as forecasts or promises nor should they
+be taken as implying any indication, assurance or guarantee that the assumptions on which such future projections, expectations, estimates or
+prospects have been prepared are correct or exhaustive or, in the case of the assumptions, fully stated in the document. The Company
+assumes no obligations to update the forward-looking statements contained herein to reflect actual results, changes in assumptions or
+changes in factors affecting these statements.
+You acknowledge that you will be solely responsible for your own assessment of the market and the market position of the Company and that
+you will conduct your own analysis and be solely responsible for forming your own view of the potential future performance of the business of
+the Company.
+| Silver Touch Technologies Limited 2
+=== page 4 ===
+| Silver Touch Technologies Limited 3Company
+Overview
+Performance
+HighlightsBusiness
+Overview
+Way
+Ahead
+=== page 5 ===
+| Silver Touch Technologies Limited 430+
+Years of IT
+excellence
+1500+
+Qualified IT
+professionals
+4000+
+Projects delivered
+successfully
+2000+
+Clients worldwideLeading end-to-end IT
+solutions provider
+Helping businesses stay
+connected in the
+evolving digital era
+Trusted partner for
+governments and
+enterprises
+Expertise in cognitive
+computing, hyper-
+automation, robotics,
+cloud, analytics, and
+emerging technologiesComprehensive portfolio
+of services
+Commitment to
+sustainability
+Strong corporate
+governance & citizenshipRecognized globally for
+=== page 6 ===
+| Silver Touch Technologies Limited 5
+1995 -
+2000
+2006 –
+2010
+2017 –
+2018
+2021 –
+2022
+2023 –
+2024
+2001 –
+2005
+2011 –
+2016
+2019 –
+2021
+2022 –
+2023
+2024 –
+2025ISO 9001
+CertificationListing in NSE
+Emerge
+Setup Silver
+Touch
+TechlabPartnership with
+IBM & Microsoft
+Empaneled with
+Govt. of GujaratCMMI Level 5
+Certification
+(Highest level of
+maturity for
+software & IT
+consulting)
+Started Branch
+Offices in New
+Delhi & Mumbai
+30 Year Journey
+Well-Travelled
+|In 1995, we began our journey with 4 technocrats unraveling their entrepreneurial spirit and
+enthusiasm after completing their engineering in information technology and allied faculties.IoT Solutions for
+Industry 4.0
+Solution building
+in AI/ML
+Partner with OdooAcquisition of SAP
+Gold Partner in USA
+Operations Started
+in Canada
+Partner with NVIDIAIncorporated
+Ai4Pharma Tech Ltd
+Secured a single
+order worth over ₹50
+crore
+Launched Gen AI
+products
+Partnership with SAP
+GROW in the USA
+CMMI Level 3
+Certification
+Started UK
+OperationsMigrated to Main
+Board of NSE, BSE
+Partnership with
+SAP Success
+Factor
+Setup Private
+Data Center in UKDeveloped AI
+Products
+Signed an MOU
+with the Gujarat
+Government
+=== page 7 ===
+| Silver Touch Technologies Limited 6Mr. Vipul Thakkar Mr. Minesh Doshi Mr. Jignesh Patel Mr. Palak Shah Mr. Himanshu Jain
+Chairman & Managing
+Director
+30+ years of
+experience in E-
+Governance and
+Software Solutions
+Provides strategic
+vision with strong
+foresight in emerging
+technologies
+Recognized for
+mentorship,
+innovation, and driving
+growth in IT services30+ years of experience
+in process and quality
+management, software
+engineering, and project
+operations
+Core expertise in
+business development,
+contract management,
+and pre-sales
+Successfully led
+mergers, acquisitions,
+and business expansion
+in the USA and North
+America30+ years of
+experience in IT
+infrastructure, sales,
+and services
+Strong expertise in
+designing and
+implementing large-
+scale networking
+projects
+Key contributor in
+scaling Silver Touch
+into a mature IT
+services companyWhole-Time Director Whole-Time Director Whole-Time Director Whole-Time Director
+30+ years of
+experience in
+information systems
+planning and large-
+scale software projects
+Software engineer with
+deep expertise across
+diverse technologies
+and software solutions
+Pioneer in delivering
+large-scale e-
+Governance projects
+Leads Silver Touch’s
+software development
+team30+ years of experience
+in information
+technology and turnkey
+project delivery
+Expertise across IBM,
+Microsoft platforms,
+and multiple software
+ecosystems
+Specializes in e-
+Governance solutions
+and large turnkey IT
+projects
+Leads Silver Touch’s
+North India operations
+and business expansion
+=== page 8 ===
+| Silver Touch Technologies Limited 7
+=== page 9 ===
+| Silver Touch Technologies Limited 8
+Indian
+Army
+Ministry of Culture
+Government of India
+=== page 10 ===
+| Silver Touch Technologies Limited 9Channel World India
+Premier 100 Award for
+ “The Resilient 100”GESIA 7th Annual Award
+for ExcellenceNASSCOM Technology
+Excellence AwardStrategic Deal Partner
+Excellence Award
+
+=== page 11 ===
+| Silver Touch Technologies Limited 10CMMi Level 5
+ISO 37001:2016 
+ISO/IEC 27001
+ISO/IEC 20000
+ISO/IEC 9001
+ISO 10002:2018
+ISO 22301:2019
+ISO/IEC 27701:2019
+
+=== page 12 ===
+Office
+ Mumbai
+| Silver Touch Technologies Limited 11Head Office 
+Ahmedabad
+GujaratOffice 
+New DelhiWholly owned
+subsidiary 
+ CANADA
+Wholly
+owned
+subsidiary 
+ USAWholly
+owned
+subsidiary 
+ UK
+=== page 13 ===
+Software Services
+51%
+E-
+Governance
+Services
+20%System Integration
+15%ERP
+Implementation
+Services
+9%
+Cloud & Facility
+Management
+Services
+5%
+| Silver Touch Technologies Limited 12Software Services
+Custom apps, digital platforms, AI & cloud
+solutions for enterprises, IT Staffing &
+Workforce Management Services
+Business Consulting Services
+SAP, Odoo & Microsoft Dynamics for process
+automation
+E-Governance Services
+Digital India & state portals, smart city and
+citizen services
+Cloud & Facility Management
+Services
+Cloud migration, data center & IT
+infrastructure support
+System Integration
+LAN/WAN, IT infra & security solutions with
+global tech partners
+=== page 14 ===
+| Silver Touch Technologies Limited 13
+Verticals Key clients Solutions
+Urban Development Smart cities , Municipal CorporationsAI base solution, Grievance Management ,
+Citizen Service Center.
+Transport Vertical State transport, Infra bodiesDriving license , SECURE DIGITAL SMART
+CARD,AI base Driving Test Track for 2/4
+wheeler and HMV , Vehicle Testing Centre
+Solution
+Land & Revenue
+DevelopmentState Government Land Records Management
+
+=== page 15 ===
+| Silver Touch Technologies Limited 14
+Recurring Orders
+60%Fresh Orders
+40%
+Long term contracts
+with Govt/ PSU
+85 – 90% revenue is
+India based 
+5+ years average
+project duration₹ 650 CR*
+REVENUE BIFURCATION
+50 – 60 % of revenue is
+recurring in nature
+*As on 31 Dec’2025st
+=== page 16 ===
+| Silver Touch Technologies Limited 15
+Product OverviewFull-Spectrum Pharma Suite
+for Every Lifecycle StageRevenue model  
+Developed 5 innovative products
+designed to address key challenges
+in pharmaceutical manufacturing,
+particularly around compliance
+and quality control during batch
+production. These solutions provide
+proactive alerts and analysis to
+ensure adherence to regulatory
+standards throughout the
+manufacturing process.
+Customisation of products
+Flagship Product
+Revenue
+Potential
+Product customisation across rule
+books, reporting specifications,
+processes, COA, and batch
+structures.Developed over the last 15
+monthsTargeting a potential market of 25,000
+plants globally.
+Expected annual recurring revenue of
+₹1-5 Crore per plant over the next
+three years.Subscription based models - a SaaS  model
+with monthly or annual billing.
+Enterprise Suite model - Contract based
+implementations (6 months, 1 year, or 3 years)
+supported by Recurring AMC revenues.Compliance Regulation 
+New drug Development
+Batch Record Verification
+Raw Material Procurement Verification
+Label Verification
+=== page 17 ===
+| Silver Touch Technologies Limited 16
+Designed to simplify and structure vast amounts of GMP (Good
+Manufacturing Practice) data into a clear, user-friendly platform. 
+Helps users easily navigate complex regulations, guidelines , and
+documentation by organizing information logically and intuitively.
+Current Challenges
+Pharmaceutical companies face significant challenges in maintaining
+compliance and staying ahead of evolving regulatory standards:
+Keeping track of GMP focus areas targeted by FDA audits.
+Tracking competitors' inspection reports to enhance quality.
+Tracking inspectors' profiles, trends, and areas of focus.
+Providing critical insights to investors evaluating manufacturing facility
+quality.
+Features Available 
+1.AI-Powered Chatbot
+2.Actionable Audit Insights
+3.Enhanced Efficiency & Time Saving 
+4.Organized FDA Data AccessGo-to platform for real-time, structured access to FDA-approved drug
+product data, API & DMF details, Patent information, drug shortage
+information, and much more.
+Current Challenges
+Helps solve critical challenges in the pharmaceutical industry, including: 
+Information about Products and APIs approved in USA
+Understanding IP landscape and timelines to decide product strategies
+Competitive intelligence and tracking
+Portfolio strategies
+Features Available
+1.AI Powered Chatbot
+2.New Drug Development Approvals 
+3.Competitive Intelligence
+4.Patent Expiry Tracking 
+5.API & DMF Information 
+6.Biological Products Information 
+7.Drug Shortage Information 
+8.Company wise Product Portfolio Tracking 
+=== page 18 ===
+| Silver Touch Technologies Limited 17
+AI-driven solution specifically designed for pharmaceutical manufacturers
+using paper-based Batch Manufacturing Records (BMRs). Current Challenges
+Manual Record Checking 
+Delays in Batch Releases
+Human Dependency
+Regulatory Risk 
+Features Available
+AI-Powered Anomaly Detection: Automatically scans Batch Manufacturing
+Records to quickly spot discrepancies, inconsistencies, and errors.
+Real-Time Batch Status Insights: Provides live visibility into batch progress
+and flags batches needing attention.
+Smart Error Analysis: Identifies error patterns to reduce recurring mistakes
+and improve processes.
+Faster Batch Release: Automates manual reviews to speed up batch
+approval without compromising compliance.
+Dashboards for Comprehensive Visibility: Offers real-time, facility-wide
+dashboards for monitoring batch quality and performance.
+Advanced image recognition and rule-based AI software designed to check and
+validate pharmaceutical artworks and labels against regulatory, corporate, and
+product-specific standards. 
+Solving problem of Batch Recall faced by 90% Pharma manufacturers
+Current Challenges
+Slow & Inconsistent Manual Checks
+High Recall Risk
+Regulatory Pressure
+Lack of central oversight
+Features Available
+AI-Powered Validation: Automatically compares artwork with approved
+templates to catch even minor deviations.
+Error Prevention: Detects font, symbol, content, and alignment errors before
+approval.
+Digital Traceability: Maintains complete electronic audit trails for QA and
+regulatory inspections.
+Faster Artwork Cycle: Shortens packaging and launch timelines by reducing
+artwork review time.
+Scalable & Consistent: Ensures uniform checks across all SKUs, sites, and
+geographies.
+&     Batch Smart :- Verification of batch records (HERO PRODUCT)
+COA Smart :- Verification of Raw Material Procurement
+=== page 19 ===
+| Silver Touch Technologies Limited 18
+AI IN INDIAN NAVY
+Upgrading from a 20 year
+old system to a cloud native,
+mobile –first digital platform. 
+Centralizing personnel,
+leave, travel, asset, and
+document management
+featuring real-time
+dashboards, system
+integrations, and role-based
+access supporting 1 lakh
+naval staff. SELECTED FOR STATEWIDE E-
+GOVERNANCE PROJECT
+By Transport department
+of Uttar Pradesh covering
+end to end
+implementation of Smart
+Card Driving Licenses
+(SCDLs)
+Personalization, printing,
+dispatch, and delivery to
+citizens, along with a
+centralized, secure, and
+scalable digital solution
+supporting RTO and ARTO
+offices across the state.RE-SELECTED BY MINISTRY
+OF EXTERNAL AFFAIRS
+Continuing a decade-
+long partnership 
+Redesign, migration,
+and long-term
+maintenance of MEA’s
+digital platforms with
+AI-driven features and
+real-time updates.SECURING DATA NETWORKS
+ACROSS 15 AIRPORTS
+With Airport Authority of
+India securing data
+transmission and
+communication
+networks between
+control towers, airport
+systems, and flights.
+Ensuring safe and
+reliable information flow
+across all operational
+channels.
+STANDARDIZED DIGITAL
+FRAMEWORK FOR GOVERNMENT
+OF INDIA PORTALS
+Creation of a scalable
+framework to harmonize
+digital footprints of
+ministries, departments, and
+government organizations.
+Enables secure, multilingual,
+accessible, and citizen-
+centric digital services
+=== page 20 ===
+| Silver Touch Technologies Limited 19
+Mr. Vipul Thakkar, Chairman & Managing Director, Silver
+Touch Technologies Ltd., said:
+Our Q3 FY26 performance highlights continued momentum in
+improving profitability, driven by disciplined execution and a
+growing contribution from high-margin software, AI-led
+solutions, and long-term digital transformation engagements.
+The steady expansion of technology-driven and recurring
+revenue streams has strengthened operating leverage, resulting
+in notable margin expansion across both EBITDA and PAT levels.
+We are witnessing increasing client preference for AI-enabled
+platforms, data-driven solutions, and end-to-end digital
+transformation initiatives, which enhance revenue visibility and
+long-term stability while optimizing cost structures. This strategic
+shift towards a higher proportion of software and AI-led business,
+combined with efficient project delivery, automation, and
+scalable digital frameworks, has contributed significantly to
+sequential and year-on-year margin improvement.
+=== page 21 ===
+| Silver Touch Technologies Limited 20
+Q3FY25 Q3FY26020406080100
+73.1595.73
+TOTAL REVENUE
+EBITDA (₹)
+PAT (₹)
+Q3FY25 Q3FY2605101520
+9.7319.09
+Q3FY25 Q3FY26024681012
+5.2611.02
+30.87%
+96.20%
+109.51%(₹ in Crores)
+=== page 22 ===
+| Silver Touch Technologies Limited 21
+(₹ in Crores)Particulars Q3 FY26 Q3 FY25 Y-o-Y (%) Q2 FY26 Q1 FY26
+Revenue From Operations 95.73 73.15 30.9% 83.99 62.75
+Other Income 0.62 1.23 (49.6%) 1.53 0.45
+Total Income 96.34 74.39 29.5% 85.52 63.2
+Gross Profit 85.86 65.84 30.4% 72.23 51.14
+Gross Profit Margin 89.69% 90.01% (0.4%) 85.99% 81.00%
+EBITDA 19.09 9.73 96.2% 13.80 9.03
+EBITDA Margin 19.94% 13.30% 49.9% 16.43% 14.00%
+Depreciation (2.15) (1.82) 18.1% (2.19) 1.96
+Interest / Finance Cost (2.35) (1.22) 92.6% (1.98) 1.29
+PBT 14.60 6.69 118.2% 9.62 5.79
+Tax (3.58) (1.43) 150.3% (2.15) 1.75
+PAT 11.02 5.26 109.51% 7.46 4.04
+PAT Margin 11.54% 7.71% 49.7% 8.88% 6.00%
+EPS (₹) 8.69 4.15 109.4% 6.49 3.18
+=== page 23 ===
+| Silver Touch Technologies Limited 22
+(₹ in Crores)Particulars 9M FY 26 9M FY 25 YOY% FY25
+Revenue From Operations 242.47 203.81 18.97% 288.38
+Other Income 2.60 2.22 17.12% 3.33
+Total Income 245.07 206.03 18.95% 291.7
+Gross Profit 209.24 174.82 19.69% 244.64
+Gross Profit Margin 86.29% 85.78% 0.59% 84.83%
+EBITDA 41.92 25.44 64.78% 40.84
+EBITDA Margin 17.29% 12.48% 38.54% 14.16%
+Depreciation (6.30) (5.21) 20.92% (7.05)
+Interest / Finance Cost (5.61) (2.70) 107.78% (3.87)
+PBT 30.00 17.52 71.23% 29.92
+Tax (7.49) (4.54) 64.98% (7.73)
+PAT 22.52 12.98 73.42% 22.2
+PAT Margin 9.28% 6.37% 45.68% 7.70%
+EPS (₹) 17.76 10.24 73.44% 17.5
+=== page 24 ===
+2022 2023 2024 2025050100150200250300
+140164224288
+2022 2023 2024 2025010203040
+13192538
+2022 2023 2024 20250510152025
+6101622
+| Silver Touch Technologies Limited 23Revenue from Operations (₹)
+ (₹) IN CRORE EBITDA (₹) PAT (₹)
+=== page 25 ===
+| Silver Touch Technologies Limited 24
+ROCE (%) ROE (%)
+EBITDA Margin (%) PAT Margin (%)
+9%
+5%12%
+6%12%
+7%14%
+8%
+FY22 FY22FY22FY24 FY24FY24FY23 FY23FY23FY25 FY25FY25
+EPS (₹)
+11%
+7.62%
+16%
+10.36%
+20%
+14.23%51318
+8
+22%
+16.60%
+=== page 26 ===
+Particulars FY25 FY24 Change Y-o-Y (%)
+Revenue From Operations 288.38 224.3 28.56%
+Other Income 3.33 2.97 12.12%
+Total Income 291.7 227.27 28.35%
+Gross Profit 241.32 191.98 25.70%
+Gross Profit Margin 83.68% 85.59% -191 bps
+EBITDA 37.52 25 50.08%
+EBITDA Margin 13.01% 11.14% 187 bps
+Depreciation (7.05) (4.97) 41.85%
+Interest / Finance Cost (3.87) (1.47) 210.53%
+PBT 29.92 21.52 39.03%
+Tax (7.73) (5.46) 41.58%
+PAT 22.2 16.06 38.23%
+PAT Margin 7.70% 7.16% 54 bps
+EPS in Rs. 17.5 12.67 38.12%
+| Silver Touch Technologies Limited 25
+(₹ in Crores)
+=== page 27 ===
+| Silver Touch Technologies Limited 26
+(₹ in Crores)Particulars FY25 FY24
+Non-Current Assets (A) 78.92 56.65
+PPE & Intangible Assets 56.46 43.65
+Financial Assets 17.64 13.01
+Right Of Use Asset 4.82 0
+Current Assets (B) 164.25 115.98
+Inventories 1.28 0.67
+Financial Assets 158.65 110.04
+Other current assets 4.32 5.27
+Total (A + B) 243.17 172.63Particulars FY25 FY24
+Equity (C) 133.76 112.88
+Non-current Liabilities (D) 21.09 18.39
+Financial Liabilities 11.39 13.19
+Provisions 4.78 4.2
+Deferred tax liabilities (Net) 1.17 0.99
+Other non-current liabilities 3.75 0
+Current Liabilities (E) 88.32 41.37
+Financial Liabilities 53.33 24.36
+Other current liabilities 7.66 6.75
+Provisions 25.78 9.71
+Current Tax Liabilities (Net) 1.56 0.54
+Total (C + D + E) 243.17 172.63
+=== page 28 ===
+| Silver Touch Technologies Limited 27Deepen E-Governance
+Leadership
+Technology &
+Innovation Focus
+Sustainable Growth
+Model
+International
+Expansion
+Scalable Delivery &
+Talent Development
+Expand role in Digital India
+programs and state-level
+projects
+Continue to deliver large-
+scale citizen service digital
+platformsInvest in AI, Cloud,
+Cybersecurity, RPA &
+Data Analytics
+Build IP-led solutions
+and Reusable
+platforms for faster
+deploymentDrive recurring revenues
+via Managed Services &
+AMC
+Strong focus on
+operational excellence &
+cost optimizationStrengthen presence in UK,
+Europe, USA & Canada
+Scale Ai4Pharma across
+global pharma clients
+Focus on high-growth
+verticals including BFSI,
+Manufacturing, and Public
+ServicesEnhance global delivery
+capabilities with near-
+shore & offshore centres
+Upskill workforce in
+emerging technologies
+=== page 29 ===
+THANK YOU
+Kashish PurohitCompany Secretary &
+Compliance Officer
+cs@silvertouch.com 
+ir@silvertouch.comAbhishek Bhutra | Himanshu Jain
++91 80006 85556 , +91 89051 81853
+Invrel@finportalin.com  

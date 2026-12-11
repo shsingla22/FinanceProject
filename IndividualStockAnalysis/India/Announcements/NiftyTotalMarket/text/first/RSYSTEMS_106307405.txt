@@ -1,0 +1,114 @@
+  R SYSTEMS INTERNATIONAL LIMITED  
+ 
+Corporate Identity Number:  L74899DL1993PLC053579  
+Registered Office:  GF-1-A, 6, Devika Tower, Nehru Place, New Delhi –  110019, India  
+Corporate  Office:  3rd Floor, Tower No. 1, IT/ITES SEZ of Artha Infratech Pvt. Ltd, Plot No. 21, Sector 
+TechZone -IV, Greater Noida West, Gautam Buddha Nagar, Uttar Pradesh - 201306, India  
+   
+rsystems.com   Phone:  +91 -120 -4303500 | Email:  rsil@rsystems.com  
+ 
+ 
+    REF: SECT/07/2025/18                                  DATE: JULY 22, 2025   
+ 
+To,                                                                                                                                 
+The Managing Director  
+National Stock Exchange of India Limited  
+Exchange Plaza,  
+Bandra Kurla Complex,  
+Bandra – East, Mumbai – 400 051 
+ 
+NSE Symbol – RSYSTEMS  To,                                                                                                                                 
+The General Manager  
+BSE Limited  
+Phiroze Jeejeebhoy Towers , 
+Dalal Street,  
+Mumbai – 400 001 
+ 
+BSE Scrip Code – 532735  
+ 
+Dear Sir,  
+ 
+SUB: PRESS RELEASE  
+ 
+Please find enclosed the press release titled “R Systems Announces Strategic Adoption of Cursor to Embed AI into Every Stage of Software Development .” 
+ This information will also be hosted on the Company’s website, at https://www.rsystems.com/.  
+  This is for your information and records.  
+ 
+Thanking You,  
+  For R Systems International Limited  
+  Bhasker Dubey  
+(Company Secretary & Compliance Officer)   
+   
+ 
+  R SYSTEMS INTERNATIONAL LIMITED  
+ 
+Corporate Identity Number:  L74899DL1993PLC053579  
+Registered Office:  GF-1-A, 6, Devika Tower, Nehru Place, New Delhi –  110019, India  
+Corporate  Office:  3rd Floor, Tower No. 1, IT/ITES SEZ of Artha Infratech Pvt. Ltd, Plot No. 21, Sector 
+TechZone -IV, Greater Noida West, Gautam Buddha Nagar, Uttar Pradesh - 201306, India  
+   
+rsystems.com   Phone:  +91 -120 -4303500 | Email:  rsil@rsystems.com  
+ 
+R Systems Announces Strategic Adoption of Cursor to Embed AI into Every Stage of 
+Software Development  
+Date: Ju ly 22, 2025  
+Place: Greater Noida, India; El D orado Hills, CA  
+R Systems International Limited , a global leader in digital product engineering, today 
+announced it is empowering its engineering ecosystem with Cursor , an AI -powered code editor 
+developed by Anysphere . R Systems’  1,000+ AI-focused engineers  plan to  embed AI across 
+every phase of the Software Development Lifecycle (SDLC), enabling faster, smarter, and more scalable software development.  
+As par t of this  collaboration, R Systems will establish a dedicated Co -Innovation Lab focused 
+on advancing AI-first software engineering  practices . The Co-innovation Lab will roll out a 
+repeatable AI-SDLC Framework  with playbooks that inject AI into coding, testing, 
+documentation, DevOps and project -management workflows .  
+R Systems is equipping 1,000+ engineers with Cursor -powered workflows to accelerate its goal 
+of strengthening OptimaAI, R Systems’ proprietary AI suite. The AI-SDLC approach is 
+designed to improve delivery velocity by ~30%, reduce defect density by 25%, and halve engineer onboarding time. 
+Cursor’s Head of Field Engineering, Ricky Doar, described the partnership in stating,  “We 
+are excited by R Systems ’ enthusiastic adoption and use of Cursor  among its thousands of 
+software engineers . R Systems is deploying Cursor to embed AI directly into every stage of 
+software delivery , from planning to coding to review . By equipping each delivery pod with 
+purpose -built AI workflows, they’re accelerating development velocity, driving code quality, 
+and standardizing how generative AI is adopted across enterprises globally.”  This collaboration will meaningful ly increase AI adoption and developer productivity, as well 
+as standardize and scale generative AI usage. R Systems and Cursor will work to create a model 
+for successful AI implementation throughout the SDLC and enterprises more broadly.  
+Chirag Jog, Head of Product & Platform Engineering Accelerators & IPs , said, “AI has 
+become the engine of modern software development.  Our partnership with Cursor equips our 
+engineers with intelligent tools and scalable workflows that accelerate delivery and raise 
+quality. We're deploying a reusable prompt repository and a knowledge base of best practices 
+alongside a Responsible AI -aligned accelerator portfolio to drive trusted, high- impact 
+outcomes for our customers.”  
+We presented R Systems with an ambitious migration timeline,” said  Mike Rivers, CTO at 
+Spreedly . “By leveraging an ‘AI -first’ development strategy powered by Cursor, R Systems’ 
+engineers significantly exceeded output expectations while maintaining Spreedly’s strict coding standards and delivering scalable, deployment -ready reports. This innovative a pproach 
+has accelerated our roadmap and set a new standard for what we look for in a technology partner.”  
+  R SYSTEMS INTERNATIONAL LIMITED  
+ 
+Corporate Identity Number:  L74899DL1993PLC053579  
+Registered Office:  GF-1-A, 6, Devika Tower, Nehru Place, New Delhi –  110019, India  
+Corporate  Office:  3rd Floor, Tower No. 1, IT/ITES SEZ of Artha Infratech Pvt. Ltd, Plot No. 21, Sector 
+TechZone -IV, Greater Noida West, Gautam Buddha Nagar, Uttar Pradesh - 201306, India  
+   
+rsystems.com   Phone:  +91 -120 -4303500 | Email:  rsil@rsystems.com  
+ 
+This partnership marks a pivotal step in reimagining software engineering with AI at the core, 
+not just to improve how we build, but to expand what our clients can achieve. With over 1,000 AI Champions and targeted accelerators, we’re infusing intelligence across every stage of the 
+development lifecycle.  
+About Cursor (Anysphere)   
+Cursor is an AI -powered coding environment that developers use to build software faster, 
+reduce repetitive tasks, and improve overall code quality. It combines advanced code generation with customizable governance, so teams maintain control over security a nd 
+standards. Companies like Rippling, Adobe, and Nvidia rely on Cursor to help their engineers spend less time on routine tasks and more time on meaningful work.  
+About Spreedly  
+Founded in 2007, Spreedly’s ( www.spreedly.com ) open payments platform enables access to 
+the global consumer, processing more than $50 billion in gross merchandise value (GMV) annually in over 100 countries. The company’s customers include BMW, Clear, HBOMax, Hopper, Lemonade, The New York Times, Pric eline, SeatGeek, TravelPerk, and others. Built 
+to overcome the challenges of commerce in a cashless world, we empower our merchants through an open, secure, and inclusive payment ecosystem. Spreedly unlocks choice among PSPs, fraud tools, and other innovat ive payment services.  
+About R Systems  
+R Systems is a global product engineering and digital solutions provider. We combine complex engineering, Data & AI, cloud- native capabilities with deep domain understanding to design 
+and build innovative products for Tech, SaaS platforms and enterprises a cross industry 
+verticals. We leverage the power of Automation and Agentic AI to transform value chains to boost productivity and deliver differentiated customer experiences. With a culture of  
+co-creation and an extensive partner ecosystem, we help customers navigate market shifts and 
+drive sustained strategic growth.   
+www.rsystems.com  
+Media Contact Details   
+Mansha Gagneja, R Systems International L imited ,  
+mansha@rsystems.com  

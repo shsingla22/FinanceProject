@@ -1,0 +1,4 @@
+symbol,kind,label,url,file,text_file,pages,status,fetched
+TAC,annual_report,Annual Report 2026,https://archives.nseindia.com/annual_reports/SME_AR_31997_TAC_2025_2026_A_379034_08092026235255.pdf,Annual_Report_2026.pdf,Annual_Report_2026.txt,1,ok,2026-12-11
+TAC,annual_report,Annual Report 2025,https://archives.nseindia.com/annual_reports/SME_AR_29021_TAC_2024_2025_A_154428947_10092025192419.pdf,,,,skipped:oversize,2026-12-11
+TAC,annual_report,Annual Report 2024,https://archives.nseindia.com/annual_reports/SME_AR_26168_TAC_2023_2024_07092024182751.pdf,,,,skipped:oversize,2026-12-11

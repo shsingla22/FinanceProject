@@ -1,0 +1,621 @@
+
+=== page 1 ===
+Earnings 
+ Presentation
+Q1
+-
+FY26
+7th Aug 2025 
+=== page 2 ===
+Confidential 2
+2Global Cybersecurity 
+Trends
+Consolidation of security stack
+Investment & adoption of Generative AI in Cybersecurity
+Cybersecurity reskilling
+Organizations continue to accelerate their multiyear 
+Security Service Edge (SSE) and Zero Trust (ZT) journey.Growing Adoption of Cloud Native ApplicationPrivacy driven Application & Data Decoupling
+Organizations continue to strengthen their security 
+portfolio with new tools
+=== page 3 ===
+Confidential 3Primary attack vectors
+68%
+ofattacks originated from
+Trojans and Infectors
+Cloud detections
+contributed
+62%
+while 38% detections 
+were on-premise ~12attacks per 
+month per 
+personal end 
+user deviceBigger spectrum of 
+detections and endpoints
+Over
+369.01 million
+detections recorded
+across8.44
+Million  
+endpoints
+detectionsAveraging  702
+perminuteBehavioral -based 
+detection
+Significant increase
+from12.5%  in202353.73 million
+14.5 6%
+of total detectionsbehavior -based  detections,
+accounted forIndia Cyber Threat Report:
+Key Highlights
+
+=== page 4 ===
+Confidential 4India Cyber Threat Report:
+Key Highlights Contd… 
+Approximately
+1 million
+Ransomware
+detections reported
+over the year1 
+Ransomware
+incident  per
+595  detections1 Malware
+incident  per
+40,436  
+detectionsMalware and Ransomware incidentsHealthcare Hospitality BFSI22 % 20 % 18 %
+Top-most targeted industries
+Geographical Hotspots
+15.03 %
+of detectionsTelangana
+12%
+of detectionsTamil Nadu
+14.6 %
+of detectionsSurat
+12%
+of detectionsBengaluru
+11.72 %
+of detectionsJaipur
+=== page 5 ===
+Confidential 5
+5Our Purpose
+Innovate to “simplify” securing digital experience
+Innovate
+Focus on grassroot research and adoption
+of new tech
+Simplify
+Ease of manageability & operations for the end
+customers
+Secure
+Getting the Job Done: Staying one step ahead of the threat 
+actors to protect our customers
+
+=== page 6 ===
+Confidential 6
+6Our Journey
+so far
+Protected early Generations of PCs1993 -96
+Secured PCs, Network & Emails 1996 -00
+Ensured a safe digital experience for 
+Individuals, Businesses and Government 
+Organizations2001 -05
+Threat protection for Smart Phones and 
+Tablets2006 -10Global Footprint, Foray into enterprise 
+Segment with SEQRITE, & listed on BSE & NSE2011 -16
+Protecting Data, Transactions & Cloud 
+transitions2017 -19
+Protecting Data, Transactions & Cloud 
+transitions2020 -23
+CSMA Product Stack
+   Horizon -2 & 3 Product launches
+   Experience Centre
+   Leadership Strengthening
+   India Cyber Threat Report 
+   Brand Refresh
+   Anti Fraud Launch
+   SIA Launch2023 -25
+=== page 7 ===
+Confidential 7
+7This is us
+Pioneer of
+cybersecurity
+in India
+Presence in 70+ 
+countries1st Listed 
+Cybersecurity
+company in India
+Protecting
+9 Million
+Active Devices
+~1000  
+Cybersecurity 
+ProfessionalsMarket
+Leader
+in India
+Patents
+Proud
+Partners
+Collaborators with 
+US bodies
+NIST  & AISIC
+Proud Owners of Seqrite Labs : Largest in 
+the country
+=== page 8 ===
+Confidential 8
+8Founded 
+by the 
+visionariesA Visionary Founder and Leader, 
+a Born Entrepreneur, and an 
+Exemplary Trailblazer , he has 
+transformed Quick Heal into a 
+beacon of success and innovation 
+in the Cybersecurity industry. 
+Hisbusiness  acumen has
+consistently driven Remarkable 
+financial performance, customer 
+satisfaction,  market leadership
+making Quick Heal & SEQRITE the 
+preferred choice for customers 
+globally.Dr. Sanjay Katkar: Co -Founder of 
+Quick Heal Technologies Limited, 
+Joint Force, and Technology 
+Powerhouse behind the company's 
+journey. An unmatched Cybertech 
+Mastermind,  who is relentlessly 
+shaping the company’s global 
+technology strategy and driving 
+core research and development 
+while pursuing product innovation 
+to fortify cyber security.Dr. Kailash Katkar
+Managing DirectorDr. Sanjay Katkar
+Joint Managing Director
+
+=== page 9 ===
+Confidential 9
+9Led by the Industry Experts
+AProminent Global Leader, and 
+Distinguished Cybersecurity
+Expert with a remarkable three -
+decade journey transforming 
+thecybersecurity and information
+technology for global brands
+His recent role was Global Chief 
+Information Security Officer and 
+Business Head of the 
+Cybersecurity Service Line at 
+Infosys Ltd. He was previously 
+associated with reputed 
+organizations: HDFC Bank, 
+Standard Chartered Bank & PWC.Vishal Salvi
+Chief Executing OfficerAjit Zanjad
+VP & Head of Delivery
+Anupama Katkar
+Chief of Operational 
+Excellence
+Ankit Maheshwari
+Chief Financial Officer
+Ashish Kadam
+Director, Government Business
+Ashish Pradhan
+Chief Technology Officer
+Deepak Mishra
+Head, Retail Sales
+Dr. Lalit Mohan
+Chief Product Officer
+Samuel Sathayjith
+Senior VP, Enterprise Sales
+Sangamesh S
+Head of Seqrite Labs
+Sudhanshu Tripathi
+Chief Marketing Officer
+Swapna Sangari
+VP, People & Culture
+
+=== page 10 ===
+Confidential 10
+10
+Our 
+Strategy 
+& Way 
+Forward
+=== page 11 ===
+11
+India's only full -stack enterprise cybersecurity platform provider, to offer integrated,  modular, scalable,  sentient and
+easy -to-deploy & operate solutionsExpanding 
+Across 3 
+LeversProduct Stack:
+Holistic cybersecurity stack for 
+better protection and increased 
+wallet share
+Increasing our coverage by 
+launching new productsLarge Customers
+Moving up the customer segments as 
+the solutions mature
+Niche Solutions specifically targeted 
+to Large Enterprises (SDP, SMAP, STI)
+Geographic Reach
+Setting up a strong foot in 
+Indian Market
+Strategic Expansion in select 
+focused geographies
+=== page 12 ===
+Confidential
+Please find below the colour 
+palette for this presentation :
+Select an object / Shape >
+Go to shape fill > Select eye 
+dropper tool. Pic any colour 
+from the palette.
+12
+Seqrite
+Solution
+Stack 
+An approach to simplify cybersecurity by integrating security tools across a distributed enterprise
+
+=== page 13 ===
+Confidential
+SIAEngine
+Incident 
+SummarizerAlert 
+Responder
+SIAFunctionsGuard 
+RailsAgentic AI
+OrchestratorAnalytics
+EngineMetering
+XDR
+(Correlation Engine &Log Analytics, Playbook, 
+Threat Intel, Incident Management)
+Endpoint, Network, Cloud, Identity, 
+Application and other data sources
+Data Lake
+Seqrite XDR
+Ingestion LayerSIA:
+Seqrite  
+Intelligent 
+Assistant
+XDR Helper
+Manuals +Prepopulated Queries
+Seqrite Intelligent Assistant
+
+=== page 14 ===
+Confidential
+ 14Retail ConsumersMicroMid MarketLarge Enterprise
+SMB
+Antivirus
+AntiFraudCybersecurity Market Landscape:
+Our Targeted Play
+=== page 15 ===
+Confidential
+Confidential 15
+15Levers of SOM GrowthEvolution of  Serviceable
+Operatable Market
+Source: Market Research & Company Estimates
+Select 
+International 
+GeographiesExpansion into
+higher customer 
+segmentsNew Products 
+launchedDPDP
+Enforcement
+FY 23 FY 24 FY 25 FY 26 FY 274000 Cr
+3500 Cr
+3000 Cr
+1100 Cr1800 CrExpanding Serviceable Operatable Market
+=== page 16 ===
+Confidential 16
+16Our Right to Win
+Solving unique value propositions  & use cases
+(E.g.: On prem & cloud)
+Best in class support offeringsLargest Cybersecurity Lab in India with unique telemetry
+Simple Integrated Architecture
+Adoption of  the new age tech in our stackHolistic platformised  cybersecurity solution
+Strong Partner Network across the countryMake in India
+Proximity to the customers in India
+=== page 17 ===
+17
+Awards &
+Recognitions 
+Quick Heal is certified as 
+one of the safest for 
+browsing & banking by 
+AVLab , PolandQuick Heal is certified the 
+“Product of the year ” by 
+AVLab , PolandSeqrite  Endpoint 
+Protection for Best 
+Performance  by AV-Test  Seqrite  Endpoint 
+Protection Achieves AV-
+TEST Approved  – Top 
+Product  Corporate  
+Endpoint Protection
+
+=== page 18 ===
+Confidential 18
+18Strategic
+Collaborations
+NFSU
+BIRDIIM Nagpur
+=== page 19 ===
+Confidential 19
+19Thought
+Leadership
+& Brand
+Strengthening- Seqrite launches“ India    
+  Cyber Threat Report 
+  2025 ” with DSCI -Threat 
+  Report launched by Shri 
+  S. Krishnan, Secretary, 
+  MeitY .
+- Experience Centre- Speaker sessions, 
+  sponsorships and 
+  presence in major 
+  cybersecurity events
+- Brand Refresh
+- ATL Campaigns
+- ESG focused business- AV Test  certifications
+- Consortium Member
+  of the US Artificial  
+  Intelligence Safety 
+  Institute
+- Ranked 4.6/5  in Gartner 
+  Peer Insights.Thought Leadership Brand Building Awards & Recognition
+=== page 20 ===
+Confidential 20
+20
+Q1 FY26 - 
+Business 
+Highlights
+=== page 21 ===
+Confidential 21
+21Launched Anti Fraud Freemium
+Strong renewal momentum for large accounts on New Products
+Order Book: INR 24+ Cr as on date
+~2X Growth in International Revenue YoY
+Deferred Revenue: INR 16.6 Cr as on 30th June  2025
+Strategic account wins through Academy vertical
+Business Highlights 
+=== page 22 ===
+Confidential 22
+22Deconstructing
+Current Business 
+Consumer Enterprise
+80%20%
+FY 202160%40%
+FY 202550% 50%
+Q1 FY 2026
+=== page 23 ===
+Confidential
+Enterprise
+Business 
+Cloud &
+Non-Cloud
+23FY 2024 FY 2025 Q1 FY 2026
+Non-Cloud31%
+69%23%
+77%40%
+60%
+Cloud
+=== page 24 ===
+Confidential 24
+24Q1 FY26:
+Performance 
+Highlights 
+*Based on gross revenues excluding deferred revenue, before adjusting for sales incentives₹ 57.2 Cr
+Net Revenue
+-18.6 % YoY₹ (9.7 ) Cr
+EBITDA
+-475.7% YoY₹ (5.5) Cr
+PAT
+-236.7 % YoY
+₹ (1.0)
+Diluted EPS
+-235% YoY₹ 31.7  Cr * 
+Consumer Revenue
+-27.8%  YoY₹ 31.7 Cr *
+Enterprise Revenue
+-2.3%YoY
+
+=== page 25 ===
+Market Leaders:
+Indian Consumer 
+Antivirus Business 
+Our Approach:
+Launched AntiFraud.AI to tackle the financial frauds
+Focus towards maintaining our market share in AV segment
+Drive consumer awareness in the geography in cybersecurity 
+specific domain
+2530 years into existence
+Market leadership with over 30% in the Indian market
+Robust Sales & Distribution network in India 
+Revenue (INR Cr)
+274432177 142
+FY 24 FY 25 FY26204
+186
+Q2-Q4 Consumer Revenue
+Q1 Consumer Revenue
+=== page 26 ===
+26
+Consumer 
+Marketing 
+Campaigns
+Moment Marketing
+Partner Connect with 
+WhatsApp EngagementLaunch of Antifraud.AI Freemium
+Focused Market Campaigns
+100 Regional Influencers 
+amplifying Brand Reach
+=== page 27 ===
+Confidential 27
+27Seqrite: Enterprise 
+Arm of QH
+FY16 FY23 -24 FY25 FY17 – 22 FY26• Investments in 
+EDR, XDR, Zero 
+Trust & Data 
+Privacy products
+• Crossed 100 Cr in 
+revenue
+• Mid Market 
+Capture
+SMB Market 
+Capture & 
+LeadershipForay into 
+Enterprise
+Segment with
+Seqrite  Endpoint 
+Protection
+• Horizon -3 
+Product .
+• Material New 
+Product Revenue
+• Projects & Order 
+Book
+• SIA Launch
+2732 329389
+FY 24 FY 25 FY26120 121
+Q2-Q4 Enterprise Revenue
+Q1 Enterprise Revenue• DPDP product 
+GTM
+• International 
+Expansion
+• Key Academy 
+Wins
+=== page 28 ===
+28
+Enterprise 
+Marketing 
+CampaignsLaunch of SIA  ( Seqrite  Intelligent Assistant) 
+GenAI  Powered Virtual Security AnalystSeqrite  DPDP Lead Gen Campaign on 
+LinkedIn Targeting DPOs
+Seqrite  XDR Webinar Targeting Midmarket 
+Organizations with 150+ AttendeesCustomer and Partner Event at Bangalore with TruVisor
+
+=== page 29 ===
+Confidential
+CSR
+Update
+Maharashtra, Karnataka, Gujarat, West Bengal, Chhattisgarh, Uttar Pradesh, Assam, Punjab, Jammu & Kashmir, Madhya PradeshTotal
+Outreach:64 Lacs+ 10Total States
+Covered:4 States, 780 Volunteers
+13,20,883  
+Lives Touched3 States, 120 Volunteers
+1,34,006 
+People Reached3 States
+54,009
+People ReachedStreet Play Earn & Learn - Direct Earn & Learn - InDirect
+
+=== page 30 ===
+Confidential 30
+30
+Financial
+Highlights
+=== page 31 ===
+Confidential
+Confidential 31
+Please find below the colour  
+palette for this presentation :
+Select an object / Shape >
+Go to shape fill > Select eye 
+dropper tool. Pic any colour 
+from the palette.
+31
+Consolidated P&L 
+All values are in INR Cr, unless otherwise statedPARTICULARS Q1 FY25 Q4 FY25 Q1 FY26
+Revenue 70.3 65.1 57.2 
+Direct Cost 1.6 1.8 0.9 
+Gross Profit 68.7 63.3 56.4 
+Gross Margin 97.7% 97.2% 98.5%
+Operating Cost
+Research and Development 34.5 33.6 31.3 
+Sales and Marketing 18.9 23.8 21.1 
+General Administration 12.7 14.4 13.6 
+Total Expenditure 66.1 71.8 66.1 
+EBITDA 2.6 (8.5) (9.7)
+EBITDA % 3.7% -13.0% -17.0%
+Depreciation 2.8 3.6 3.0 
+EBIT (0.2) (12.1) (12.7)
+Other Income 5.1 5.6 5.8 
+Finance Cost (0.1) (0.1) (0.1)
+Profit Before Tax (PBT) 4.8 (6.6) (7.0)
+Tax 0.8 (3.3) (1.5)
+Profit After Tax (PAT) 4.0 (3.3) (5.5)
+PAT Margin 5.7% -5.0% -9.6%
+=== page 32 ===
+Confidential
+Capital 
+Market DataStock Market Performance (ason30th June 2025)
+Price Data (asof30th June 2025)
+Face Value 10.00
+Market Price 370.80
+52Week H/L 825.90/252.00
+Market Cap (INR Mn) 20,032.63
+Equity Shares Outstanding (Mn) 54.03
+1Year Avg. Trading Volume ('000) 354.62
+1Year Avg. NetTurnover (Mn) 181.71-60%-40%-20%0%20%40%60%80%
+Jul-24 Aug-24 Sep-24 Oct-24 Nov-24 Dec-24 Jan-25 Feb-25 Mar-25 Apr-25 May-25 Jun-25
+Sensex Quick Heal-BSE
+Promoter  
+72%Other  
+8%Public  
+20%Shareholding Pattern (as on 30th June 2025)
+=== page 33 ===
+Confidential
+Please find below the colour  
+palette for this presentation :
+Select an object / Shape >
+Go to shape fill > Select eye 
+dropper tool. Pic any colour 
+from the palette.
+33Investor Relations Officer
+Mr. Deepak Kumar
+Deepak.Kumar01@quickheal.com 
+CIN No: L72200MH1995PLC091408
+www.quickheal.co.inQuick  Heal  Technologies  Limited
+No representation  or warranty,  express  or implied,  is made  as to, and no reliance  should  be placed  on, the fairness,  
+accuracy,  completeness,  or correctness  of the information  or opinions  contained  in this presentation . Such  information  and 
+opinions  are in all events  not current  after  the date  of this presentation . Certain  statements  made  in this presentation  may  
+not be based  on historical  information  or facts  and may  be "forward -looking  statements"  based  on the currently  held  
+beliefs  and assumptions  of the management  of Quick  Heal  Technologies  Limited,  which  are expressed  in good  faith  and in 
+their  opinion  reasonable,  including  those  relating  to the Company ’s general  business  plans  and strategy,  its future  
+financial  condition  and growth  prospects  and future  developments  in its industry  and its competitive  and regulatory  
+environment .
+Forward -looking  statements  involve  known  and unknown  risks,  uncertainties,  and other  factors,  which  may  cause  the 
+actual  results,  financial  condition,  performance,  or achievements  of the Company  or industry  results  to differ  materially  
+from  the results,  financial  condition,  performance,  or achievements  expressed  or implied  by such  forward -looking  
+statements,  including  future  changes  or developments  in the Company ’s business,  its competitive  environment,  and 
+political,  economic,  legal  and social  conditions . Further,  past  performance  is not necessarily  indicative  of future  results . 
+Given  these  risks,  uncertainties,  and other  factors,  viewers  of this presentation  are cautioned  not to place  undue  reliance  
+on these  forward -looking  statements . The Company  disclaims  any obligation  to update  these  forward -looking  statements  
+to reflect  future  events  or developments .
+This presentation  is for general  information  purposes  only,  without  regard  to any specific  objectives,  financial  situations,  or 
+informational  needs  of any particular  person . This presentation  does  not constitute  an offer  or invitation  to purchase  or 
+subscribe  for any securities  in any jurisdiction,  including  the United  States . No part of it should  form  the basis  of or be 
+relied  upon  in connection  with  any investment  decision  or any contract  or commitment  to purchase  or subscribe  for any 
+securities . None  of our securities  may  be offered  or sold in the United  States,  without  registration  under  the U.S. Securities  
+Act of 1933 , as amended,  or pursuant  to an exemption  from  registration  therefrom .
+This presentation  is confidential  and may  not be copied  or disseminated,  in whole  or in part,  and any manner .
+Valorem  Advisors  Disclaimer : 
+Valorem  Advisors  is an Independent  Investor  Relations  Management  Service  company . This Presentation  has been  
+prepared  by Valorem  Advisors  based  on information  and data  which  the Company  considers  reliable,  but Valorem  Advisors  
+and the Company  makes  no representation  or warranty,  express  or implied,  whatsoever,  and no reliance  shall  be placed  
+on, the truth,  accuracy,  completeness,  fairness,  and reasonableness  of the contents  of this Presentation . This Presentation  
+may  not be all-inclusive  and may  not contain  all of the information  that you may  consider  material . Any liability  in respect  
+of the contents  of, or any omission  from,  this Presentation  is expressly  excluded . Valorem  Advisors  also hereby  certifies  
+that the directors  or employees  of Valorem  Advisors  do not own  any stock  in personal  or company  capacity  of the 
+Company  under  review .For further details, please feel free to contact
+our Investor Relations Representatives:
+Mr. Anuj Sonpal
+Valorem Advisors
+Email: quickheal@valoremadvisors.com
+Tel: +91 -22-4903 9500
+Company Secretary
+Mr. Sarang H Deshpande
+cs@quickheal.com
++91-20-66813232
+Disclaimer
+=== page 34 ===
+Confidential
+Please find below the colour  
+palette for this presentation :
+Select an object / Shape >
+Go to shape fill > Select eye 
+dropper tool. Pic any colour 
+from the palette.
+34Simplifying Cybersecurity
+Thank
+You

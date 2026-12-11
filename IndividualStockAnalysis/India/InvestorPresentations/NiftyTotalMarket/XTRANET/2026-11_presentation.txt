@@ -1,0 +1,802 @@
+
+=== page 1 ===
+                                                       
+  
+ 
+ 
+ 
+XtraNet Technologies Limited 
+(Previously known as XtraNet Technologies Private Limited) 
+(An ISO-9001:2015, ISO/IEC 27001:2013, ISO/IEC 20000-1:2011 & CMMi Level-5 Certified Company) 
+ 
+HO: - Z-24, Zone-I, M.P. Nagar, Bhopal – 462 011 (M.P.) INDIA Tel.: +91-755- 4223295, +91-755- 4229295, 4209295, 
+CIN: L72200MP2002PLC014956, Web: www.xtranetindia.com , Email : info@xtranetindia.com  
+ 
+  
+Date: November 04, 2026 
+To  
+ 
+ National Stock Exchange of India Limited  
+ Exchange Plaza, 5th Floor, Plot No. C/1, G    
+ Block, Bandra-Kurla Complex, Bandra (East),  
+ Mumbai – 400051            
+ SYMBOL: XTRANET                                                                               BSE Limited  
+Department of Corporate Services/ Listing  
+Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort, Mumbai – 400001  
+SCRIP CODE: 544838  
+Subject: Submission of Investor Presentation of XtraNet Technologies Limited (“the Company”) 
+pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015 
+Dear Sir/Madam 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 
+2015, please find enclosed the Investor Presentation in relation to the Unaudited Financial Results of 
+the Company for the quarter and half ended September 30, 2026. 
+The aforesaid Investor Presentation is also being made available on the website of the company. 
+Kindly take note of the above submission in your records. 
+ 
+Thanking You, 
+ 
+Yours Sincerely  
+For Xtranet Technologies Limited  
+ 
+ 
+ 
+Kavita Malik  
+Company Secretary and Compliance Officer  
+Membership No.: ACS 24700  
+ 
+Encl.: A/a  
+ 
+=== page 2 ===
+XtraNet Technologies Limited
+ Investor Presentation November 2026
+XtraNet  Technologies  Limited
+Investor  Presentation
+November 2026
+
+=== page 3 ===
+Snapshot
+Snapshot
+ISO/IEC  20000 -1:2018
+IT Service  Management  
+SystemsCertifications  & Accreditations
+ISO/IEC/IEEE  12207:2017
+Systems  & Software  Engineering 
+(Software  Life Cycle  Processes)ISO  22301:2019
+Business  Continuity 
+Management  SystemsISO  14001:2015
+Environmental 
+Management  SystemsCMMI  Level  5
+Process  Maturity  in Software 
+Development  & Project  Execution
+* Data as on H1 -FY27, otherwise FY26
+INR 3,653 Mn
+Revenue
+17%
+EBITDA Margin
+11%
+PAT Margin 
+33%
+ROE
+35%
+ROCE15+ States
+PAN India Footprint
+2002
+Incorporation
+10+ 
+Customer Industries
+4
+Business  Verticals
+175  Projects  Completed 
+(FY2 4–FY26)
+504
+Permanent 
+Employees
+370
+Contractual 
+Employees50+  Data Centre 
+Projects Delivered
+INR 3,900 Mn
+Order  Book *
+50%
+Revenue from Data 
+Centre Infrastructure*
+2
+=== page 4 ===
+COMPANY OVERVIEW
+=== page 5 ===
+•Established in2002 ,Xtranet isan integrated technology solutions
+provider with 24+years ofexperience .
+•Services spread across data centres infrastructure and ITsolutions,
+enterprise applications, digital services and proprietary platforms .
+•Thecompany’s proprietary platforms include SYNERGY for low-code
+digital transformation and XtraTrust for digital trust and PKI-based
+authentication .
+•The company serves government, PSUs and private enterprises across
+diverse sectors including BFSI, utilities, transportation and
+manufacturing .
+•Combines project -based execution with recurring managed services
+and platform -led revenues .
+•Executed 175 projects across multiple Indian states during FY24–FY26,
+focused ondigital infrastructure .
+•Strong focus on e-Governance, digital trust, smart cities and
+enterprise infrastructure, offering resilience against AI-led disruption .2,329 2,761 3,653 
+1,601 
+8%17% 17%20%
+FY24 FY25 FY26 H1-FY27Revenue (INR Mn) & EBITDA Margins (%)Company Overview
+Company Overview
+Data Centre 
+Infrastructure & IT 
+Operations , 50%Enterprise 
+Applications , 
+23%Digital 
+Services , 13%
+Proprietary Platforms , 
+14%H1-FY27 Segment -wise Revenue Split 
+4
+=== page 6 ===
+Key Milestones
+Key Milestones
+2025
+Converted toPublic 
+Limited Company ; 
+expanded proprietary
+portfolio (X-ERP,
+Smart Lockers, ITSM,
+AI-based EDMS,
+PKI server)
+2002
+Incorporated 
+asXtraNet 
+Technologies 
+Private 
+Limited
+2006
+Expanded into IT 
+System 
+Integration (LAN, 
+WAN, ITSecurity, 
+System Support)2007
+Achieved ISO 
+9001:2000
+Certification
+2008
+Initiated 
+Customized 
+Application 
+Development 
+services2012
+Expanded into Data
+Centres & Disaster
+Recovery (DR) sites
+2016
+Achieved ISO
+27001:2013
+Certification2017
+Achieved ISO 
+20000 -1 : 2 0 1 1
+Certification
+2018
+Entered Smart City
+&ICCC projects ;
+achieved CMMI
+Level -32021
+Launched proprietary 
+low-code platform 
+“Synergy” ;achieved 
+CMMI Level -5;became 
+NASSCOM member
+2022
+Established NOC &SOC ; 
+launched XtraTrust Digital
+Signature platform with
+Govt. of India licensing
+2023
+Tech Excellence Award 2023–
+Global Pride Awards
+Best Employer Brand Award 2023
+–Bhopal Region
+Maharashtra State Best Employer 
+Brand Award 2023.
+Recruiting &Staffing Industry
+Leader ofthe Year 2023.
+2024
+Executed large DR,SOC, SD-
+WAN &Core Banking 
+System integration projects;
+deployed AI-based analytics
+platforms202 6
+Listed 
+successfully on 
+BSE and NSE 
+Stock Exchange
+5
+=== page 7 ===
+BODs, KMPs &SMPsPromoters, Board Senior Leadership
+Promoters, Board &Senior Leadership
+•Associated since 2002
+•50+ years ofexperience inITservices, systems 
+integration &technology support
+•Education: B.Com |PGDCA |Master’s in 
+Computers &Management
+•Certifications: ACCNE, ISO 9001 &ISO 27001 Lead
+Auditor
+•Leads overall strategy, business growth, & 
+project executionSukhbir Singh Kukreja
+Promoter & 
+Managing Director
+•Associated since 2003
+•20+ years ofexperience inIT&IT-enabled services
+•Education: B.Com |Master’s inComputer & 
+Management |PGDiploma inComputers
+•Expertise insales, cloud solutions, customer
+engagement &business development
+•Key role instrategic growth and client 
+relationshipsJogendra Pal Singh Alagh
+Promoter &Whole -
+Time Director
+•Associated since 2025
+•20+ years ofprofessional experience
+•Education: B.Com |Master’s in Commerce |MBA
+•Experience across technology -focused 
+organizations
+•Provides strategic and operational oversightShiney Sukhbir
+Promoter &
+Non -Executive Director
+Sanjay Kumar
+Sinha
+Non -Executive 
+Independent 
+Director
+Chetan Anand
+Group Chief
+Financial Officer
+Rajnish Gupta
+Chief Information
+Officer
+Naveen Kumar
+Senior Vice 
+President –
+Delivery Head
+Anoop G.Nair
+Associate Vice 
+President –HR 
+&Admin
+Non -Executive 
+Independent 
+DirectorGirish Chander 
+DlakotiShikha Jain
+Non -Executive 
+Independent 
+Director
+Kavita Malik
+Company Secretary
+& Compliance
+Officer
+6
+=== page 8 ===
+Investor Presentation Investor Presentation
+Marquee Clients
+7
+=== page 9 ===
+Strategic Partnerships
+Strategic Partnerships
+Investor Presentation
+8
+=== page 10 ===
+BUSINESS OVERVIEW
+=== page 11 ===
+Business Verticals
+Business Verticals
+Data Centre 
+Infrastructure & IT 
+Operations
+50%Digital
+Services
+13%Proprietary 
+Platform
+14%
+Enterprise  
+Application
+23%
+* % Revenue Contribution as H1 -FY27 10
+=== page 12 ===
+Data Centre Infrastructure & IT Operations
+• End -to-end data centre infrastructure management across servers,
+storage, networks, virtualization, power and cooling .
+• Integrated IToperations covering application hosting, database
+management, backup, cybersecurity and network support .
+• 24×7monitoring, proactive maintenance and disaster recovery to
+ensure high availability and business continuity .
+• On-site and remote support delivered under Service Level
+Agreements (SLAs) with defined response and resolution
+parameters .
+• Long -term SLA -based contracts drive recurring revenues, customer
+retention and revenue visibility .
+• Growth isdriven by new data centre mandates and expanding
+managed services within existing accounts .868 1,046 1,480 
+791 
+FY24 FY25 FY26 H1-FY27Revenue (INR Mn)
+11
+
+=== page 13 ===
+Enterprise Applications 
+Enterprise Applications
+•Xtranet provides ERP selection, design, configuration and
+customization, with implementation of core modules across
+Finance, HRMS, SCM, Procurement and Billing .
+•Enterprise, government, web and mobile applications are
+developed and supported across deployment, workflow
+integration, testing and performance optimization .
+•Projects follow astructured lifecycle from requirement assessment
+and implementation to commissioning and ongoing support,
+through on-site and remote delivery models .
+•Broad technology capabilities enable clients to consolidate
+multiple ITrequirements with asingle service provider .1,108 
+972 1,213 
+372
+FY24 FY25 FY26 H1-FY27Revenue (INR Mn)
+12
+
+=== page 14 ===
+Digital Services
+Digital Services
+•Technology -enabled solutions support the transition from legacy
+systems toscalable digital platforms across applications, cloud and
+analytics .
+•Digital solutions leverage AI, IoT and Blockchain to enhance
+automation, security, real -time monitoring and data -driven decision -
+making .
+•Execution spans system assessment, implementation, deployment
+and ongoing support, ensuring seamless digital transformation .
+•Synergy isalow code platform designed to accelerate digital
+transformation through rapid application development, workflow
+automation &business process management .
+•The platform supports enterprise portals, dashboards, mobile
+applications and also reduces development time and total cost of
+ownership while enhancing client stickiness .127439582
+214
+FY24 FY25 FY26 H1-FY27Revenue (INR Mn)
+13
+
+=== page 15 ===
+Proprietary Platforms 
+Proprietary Platforms 
+•XtraTrust enables secure authentication, digital signatures and trusted
+digital transactions across regulated environments .
+•XtraTrust isamong the MeitY ,Government ofIndia -approved Certifying
+Authorities (CA), authorized toissue Digital Signature Certificates and
+provide e-Sign services .
+•The platform benefits from high regulatory entry barriers and mission -
+critical applications, supporting long -term adoption and strong
+customer stickiness .226285377
+224
+FY24 FY25 FY26 H1-FY27Revenue (INR Mn)
+Software Platform
+Applicant
+Aadhaar e -KYC
+PAN Verification
+Video Verification
+Application Review &
+Approval by CA
+DSC Issuance &
+Certificate Encryption
+Digital Signature
+Certificate Generated
+Hardware Layer
+Compliant Secure
+USB Crypto Token
+Secure Storage of
+Private Key & DSC
+Token Activation &
+PIN Configuration
+DSC Ready for Use in
+MCA, Income Tax, GST,
+EPFO, ICEGATE, e -Tender
+and Other Applications
+14
+
+=== page 16 ===
+Order Book Overview  Key Client Contracts
+Order Book Overview &Key Client Contracts
+Sr. No. Name of Client Type Location Order Value (INR Mn)
+1 Dynacons Systems and Solutions Ltd. Non -Government Maharashtra 1,401
+2 BLS-E Services Limited Non -Government Haryana 396
+3 Karnataka Power Transmission Corporation Limited Government Karnataka 390
+4 Arceus Infotech Private Limited Non -Government Maharashtra 284
+5 Business Automation Indore Pvt. Ltd. Non -Government Madhya Pradesh 236Total Project
+38Order Value
+INR 3,900 Mn
+224Order Book AsOn
+30-09-2026
+Top 5OrdersGovernment 
+Contract , 28%
+Non Government 
+Contract , 72%Client Wise Order Value Breakup
+Direct , 
+51%In Direct , 
+49%Nature Wise Order Value Breakup
+Delhi , 5
+Haryana , 3
+Karnataka , 2Madhya Pradesh , 
+13Maharashtra , 
+11Bihar , 1
+Uttar 
+Pradesh , 1
+Outside 
+India , 2State Wise No of  Project BreakupOrder book executable in FY27
+~55%
+15
+=== page 17 ===
+STRATEGIC OVERVIEW
+=== page 18 ===
+Key Strengths
+Key Strengths
+High Share OfRecurring And Annuity -led Revenues
+Data Centre Infrastructure &ITOperations contributed 50%ofH1-FY27revenue ,providing predictable cash
+flows, higher visibility, and long -term client engagement through SLA-based contracts .
+Strong Positioning InGovernment And PSU Digital Infrastructure
+Approximately 47%ofFY26 revenue isderived from Government and PSU clients, supported byaproven track
+record of175 projects completed over FY24–FY26and deep experience ine-governance, smart cities, data centres,
+and mission -critical systems .
+Diversified Business Model Across Services And Platforms
+Revenue isspread across Data Centre Infrastructure &ITOperations (50%),Enterprise Applications (23%),
+Digital Services (13%),and Proprietary Platforms (14%),reducing dependence on any single service line while
+enabling cross -selling .
+Order Book Visibility Supporting Growth
+Outstanding order book ofINR 3,900 Mn (as ofSeptember 30,2026 )across multiple states and clients provides
+revenue visibility and execution continuity over themedium term .
+Platform Ownership And Technology Depth
+Proprietary platforms Synergy (low -code digital transformation) and XtraTrust (digital trust and PKI) enhance
+differentiation, support scalable deployments inregulated environments, and improve the long -term margin profile .Proven Digital Infrastructure Execution Capabilities
+50+data centres delivered ,supported bydeep DC/DR expertise, managed services capabilities, and comprehensive
+infrastructure lifecycle management, positioning the company as atrusted partner for mission -critical digital
+infrastructure projects .
+17
+=== page 19 ===
+Future Growth Strategies
+Future Growth Strategies
+Expanding andAugmenting Our
+Platforms and Services Portfolio
+•Expanding data centre infrastructure &IToperations
+and digital services with upgraded proprietary
+platforms
+•Scaling Synergy (low -code digital transformation) and
+XtraTrust (digital trust &PKI) toaddress enterprise and
+government requirements .
+•Focus on cloud adoption, workflow automation,
+cybersecurity, and compliance -driven solutions
+Technology Innovation
+•Ongoing investment in AI, ML, IoT, cloud,
+blockchain, and edge computing
+•Embedding AI-driven analytics, predictive dashboards,
+and automation capabilities across offerings
+•Enhancing Synergy and XtraTrust with advanced
+security, automation, and compliance capabilitiesContinue to Expand Our Geographical 
+Footprints
+•Scaling operations across new States byleveraging
+government digitization, Smart City, and utility
+modernization programs
+•International expansion targeted in Middle East,
+Africa, and Asia -Pacific markets
+•Growing international presence through deployment
+ofproprietary platforms across new geographies
+Data Centre & Infrastructure Expansion
+•Expanding and modernizing data centre, disaster
+recovery sites, and cybersecurity infrastructure
+•Adoption ofmodular, scalable designs toimprove
+efficiency and utilization
+•Enhancing reliability and sustainability through
+automation, backup, virtualization, and renewable
+energy adoption
+18
+=== page 20 ===
+INDUSTRY OVERVIEW
+=== page 21 ===
+IT-ITeS Industry: Market Landscape  Growth Outlook
+IT-ITeS Industry: Market Landscape & Growth Outlook
+ITServices
+IT Services is projected to grow at a 
+CAGR of ~6.7% from FY25 to FY31, 
+reaching USD 162.6 billion by FY31.Licensing
+The Licensing segment is projected to 
+grow at a CAGR of 7.7% from FY26 to 
+FY31, reaching USD 55.5 billion by 
+FY31.Hardware
+The hardware segment is projected 
+to grow at a CAGR of 4.9% from FY26 
+to FY31, reaching USD 103.3 billion.Software
+The software segment is projected 
+to grow at a CAGR of 9.0% from FY26 
+to FY31, reaching USD 108.9 billion 
+by FY31.Indian IT -ITeS Market Segmentation Outlook
+The global IT -ITeS market grew at a CAGR of 6.1% from CY20 to CY26 and 
+reached USD 5.63 trillion in CY26E. The market is projected to grow at a 
+CAGR of 4.7% from CY26 to CY30.
+The Indian IT -ITeS market grew at a CAGR of 10% from FY21 to FY26, reaching 
+USD 308 billion in FY26, and is projected to grow at a CAGR of 6.9% from FY26 to 
+FY31, reaching USD 430 billion.
+India’s IT market continues to strengthen its position globally, with its share of 
+the global IT market expected to increase from 5.0% in CY20 –CY21 to 6.4% by 
+CY30, underscoring India’s growing role in the global technology ecosystem.Indian IT-ITeS Market Size (inUSD Bn)
+308 430 
+FY25 FY316.9% CAGR 
+Source: IMARC, CareEdge Research20
+=== page 22 ===
+Key Growth Drivers  Government Initiative
+Key Growth Drivers &Government Initiative
+Source: IMARC, CareEdge ResearchGrowth Drivers
+Digital Transformation:
+Rising adoption ofcloud, 
+AI/ML, analytics, cybersecurity, 
+IoT, and automation; Indian IT 
+firms provide end -to-end 
+digital solutionsGenAI &Automation: 
+Growing use ofGenAI and 
+low-code platforms, with 
+focus onAIinvestments, 
+talent reskilling, and 
+outcome -based services
+Sector Demand
+BFSI:
+Digital banking, fintech, 
+compliance, fraud analyticsHealthcare:
+Telemedicine, EHRs, AI 
+diagnostics, cloud platformsTelecom &Media:
+5G, network virtualization, 
+OTT, CXanalytics
+Smart Cities Driving ITAdoption:
+INR 1.64 trillion investment across 8,067 
+projects isboosting demand for
+digital platforms, IoT, data analytics, & 
+cloud -based urban solutionsExpansion ofDigital Governance: 
+Initiatives like Digital India, SDCs, 
+SWAN, CSCs, &G-Cloud are 
+enhancing e-governance, service 
+delivery, &transparency
+Union Budget 2025–26 
+supports technology -led 
+growth with aRs20,000 
+crore fund for R&D inAI, 
+quantum computing, and
+blockchain.Government policies driving ITinvestments inIndia &key markets
+The PLIScheme promotes 
+local manufacturing ofIT 
+hardware, mobile devices, 
+and semiconductors.BharatNet focuses on 
+expanding rural broadband
+connectivity to bridge the
+digital divide.Centres ofExcellence in 
+Artificial Intelligence, with an
+outlay ofRs500 crore, aim to
+enhance AIskills and
+innovation.Make in India offers customs
+duty exemptions to
+strengthen domestic 
+electronics manufacturing.
+21
+=== page 23 ===
+FINANCIAL OVERVIEW
+=== page 24 ===
+Q2-FY27 Financial Highlights
+Q2-FY27 Financial Highlights
+REVENUE
+62.8% YoYINR 1,097 Mn
+INR 137 Mn
+NET PROFIT
+110.8% YoY
+INR 224 Mn
+EBITDA
+143.5% YoY
+12.49%
+NET PROFIT MARGIN
+285 Bps
+20.42%
+EBITDA MARGIN
+677 Bps
+INR 3.36
+Diluted EPS
+95.3% YoY
+23
+=== page 25 ===
+H1-FY27 Financial Highlights
+H1-FY27 Financial Highlights
+REVENUE
+41.6% YoYINR 1,601 Mn
+INR 198 Mn
+NET PROFIT
+100.0% YoY
+INR 328 Mn
+EBITDA
+123.1% YoY
+12.37%
+NET PROFIT MARGIN
+362 Bps
+20.49%
+EBITDA MARGIN
+749 Bps
+INR 4.75
+Diluted EPS
+82.0% YoY
+24
+=== page 26 ===
+Q2/H1-FY27 Operational Highlights
+Q2/H1 -FY27 Operational Highlights
+Investor Presentation•Secured fresh orders worth approximately INR 850–900 Mn during Q2FY27,taking the total order book toaround INR 3,900 Mn,
+supported bynew business wins inBFSI and extensions ofexisting customer engagements, strengthening client relationships and
+revenue visibility forthe coming quarters .
+•Active bid pipeline ofover INR 22,000 Mn, spanning Data Centres ,Enterprise Applications, Digital Services and other technology -led
+opportunities, provides significant potential forfuture order inflows .
+•Formation ofXtranet Data Centre, adedicated subsidiary, marks astrategic step towards developing and operating owned data
+centre infrastructure, positioning itasakey growth engine over the medium tolong term .Newsubsidiary aims toleverage existing
+enterprise, BFSI and institutional customer relationships toexpand cloud hosting and managed services, with afocus onbuilding
+recurring, annuity -based revenue streams .
+•XtraTrust and Synergy are being positioned asthe next growth drivers beyond the Data Centre business, with afocus onscaling
+proprietary platforms, expanding subscription -based offerings and building recurring revenue streams .
+•Continued focus onexpanding XtraTrust across enterprise, government and BFSI segments, targeting larger, mission -critical and
+long -duration engagements todeepen customer relationships, increase cross -selling opportunities and strengthen recurring
+revenue streams .
+•International expansion remains astrategic priority, with the company exploring overseas business opportunities, technology
+partnerships and collaborations todiversify itsgeographical revenue base .
+•Strengthening procurement ,supply -chain arrangements, delivery resources and execution capabilities tosupport higher business
+volumes and accelerate execution ofitsexisting order book .
+•Continued emphasis on converting the substantial bid pipeline into confirmed orders, improving EBITDA and PAT margins,
+strengthening operating cash flows and enhancing capital efficiency tosustain growth through H2FY27,FY28and beyond .
+25
+=== page 27 ===
+Quarterly Consolidated Profit Loss Statement
+Quarterly Consolidated Profit &Loss Statement
+Particulars (INR Mn) Q2-FY27 Q2-FY26 YoY
+Revenue From Operations 1,097 674 62.8%
+Operational Expenses 873 582 50.0%
+Operational EBIDTA 224 92 143.5%
+Operational EBIDTA Margins (%) 20.42% 13.65% 677 Bps
+Depreciation  and Amortisation Expenses 30 5 NA
+Finance Costs 18 13 38.5%
+Other Income 2 1 100.0%
+PBT Before Share of Profit/Loss of Associate & JV 178 75 137.3%
+Share of Profit of Associate & JV - - NA
+PBT 178 75 137.3%
+Tax Expenses 41 10 NA
+PAT 137 65 110.8%
+PAT Margins (%) 12.49% 9.64% 285 Bps
+Diluted EPS 3.36 1.72 95.3%
+26
+=== page 28 ===
+Half Yearly Consolidated Profit Loss Statement
+Half Yearly Consolidated Profit &Loss Statement
+Particulars (INR Mn) H1-FY27 H1-FY26 YoY
+Revenue From Operations 1,601 1,131 41.6%
+Operational Expenses 1,273 984 29.4%
+Operational EBIDTA 328 147 123.1%
+Operational EBIDTA Margins (%) 20.49% 13.00% 749 Bps
+Depreciation  and Amortisation Expenses 46 12 NA
+Finance Costs 35 20 75.0%
+Other Income 6 2 NA
+PBT Before Share of Profit/Loss of Associate & JV 253 117 116.2%
+Share of Profit of Associate & JV - - NA
+PBT 253 117 116.2%
+Tax Expenses 55 18 NA
+PAT 198 99 100.0%
+PAT Margins (%) 12.37% 8.75% 362 Bps
+Diluted EPS 4.75 2.61 82.0%
+27
+=== page 29 ===
+Historical Consolidated Profit Loss Statement
+Historical Consolidated Profit &Loss Statement
+Particulars (INR Mn) FY24 FY25 FY26 H1-FY27
+Revenue From Operations 2,329 2,761 3,653 1,601
+Operational Expenses 2,134 2,302 3,022 1,273
+Operational EBIDTA 195 459 631 328
+Operational EBIDTA Margins (%) 8.37% 16.62% 17.27% 20.49%
+Depreciation  and Amortisation Expenses 11 23 59 46
+Finance Costs 28 53 59 35
+Other Income 3 5 7 6
+PBT Before Share of Profit/Loss of Associate & JV 159 388 520 253
+Share of Profit of Associate & JV (6) 13 1 -
+PBT 153 401 521 253
+Tax Expenses 44 101 114 55
+PAT 109 300 407 198
+PAT Margins (%) 4.68% 10.87% 11.14% 12.37%
+Diluted EPS 3.17 8.15 10.40 4.75
+28
+=== page 30 ===
+Particulars (INR Mn) FY25 FY26 H1-FY27
+ASSETS
+Non -Current Assets
+Property, Plant and Equipment 138 479 592
+Right of Use Assets 2 2 2
+Goodwill on Consolidation 10 14 14
+Intangible Assets 92 108 111
+Capital Work -in-Progress 168 253 286
+Investments 14 16 16
+Other Financial Assets 214 369 392
+Other Non -current Assets 1 16 32
+Deferred Tax Asset 3 27 12
+Total Non -Current Assets 642 1,284 1,457
+Current Assets
+Inventories 800 788 789
+Trade Receivables 1,623 1,144 1,388
+Cash and cash Equivalents 11 15 672
+Loans - - -
+Other Financial Assets 18 7 9
+Other Current Assets 124 182 438
+Total Current Assets 2,576 2,136 3,296
+Total Assets 3,218 3,420 4,753Particulars (INR Mn) FY25 FY26 H1-FY27
+EQUITY AND LIABILITIES
+Equity Share Capital 78 392 523
+Reserves and surplus 877 968 2,515
+Total Equity 955 1,360 3,038
+Non -Controlling Interest 10 (3) (7)
+Non -Current Liabilities
+Long term Borrowings 173 415 236
+Lease Liabilities 2 2 2
+Deferred tax Liabilities (net) - - -
+Other Financial Liabilities - 4 4
+Long term Provisions 7 9 10
+Total Non -Current Liabilities 182 430 252
+Current Liabilities
+Short term Borrowings 220 440 386
+Trade Payables 1,659 902 792
+Short -term Provisions - 1 1
+Other Financial Liabilities 32 38 18
+Current Tax Liabilities 55 136 195
+Other Current Liabilities 105 116 78
+Total Current Liabilities 2,071 1,633 1,470
+Total Equity And Liabilities 3,218 3,420 4,753Historical Consolidated Balance Sheet
+Investor Presentation29
+=== page 31 ===
+Historical Financial Performance
+Historical Financial Performance
+3033%44% 35%31%40%
+33%
+FY24 FY25 FY26ROE (%) & ROCE (%)
+ROE ROCE195459631
+328
+8%17% 17%20%
+FY24 FY25 FY26 H1-FY27EBITDA (INR Mn) & EBITDA Margins (%)
+109300407
+198
+5%11% 11% 12%
+FY24 FY25 FY26 H1-FY27PAT (INR Mn) & PAT Margins (%)
+48 67 
+50 
+FY24 FY25 FY26Working Capital Days2,3292,7613,653
+1,601
+FY24 FY25 FY26 H1-FY27Operational Revenue (INR Mn)
+1.02
+0.410.63
+0.21
+FY24 FY25 FY26 H1-FY27Debt to Equity Ratio (x)
+=== page 32 ===
+Disclaimer
+Investor PresentationNo representation orwarranty, express orimplied, ismade asto,and noreliance should beplaced on, the fairness, accuracy, completeness orcorrectness ofthe information or
+opinions contained inthis presentation .Such information and opinions are inallevents not current after the date ofthis presentation .Certain statements made inthis presentation
+may not bebased onhistorical information orfacts and may be"forward looking statements" based onthe currently held beliefs and assumptions ofthe management Xtranet
+Technologies Limited(“Company” or“Xtranet Technologies Ltd.”),which are expressed ingood faith and intheir opinion reasonable, including those relating totheCompany’s general
+business plans and strategy, itsfuture financial condition and growth prospects and future developments initsindustry and itscompetitive and regulatory environment .
+Forward -looking statements involve known and unknown risks, uncertainties and other factors, which may cause the actual results, financial condition, performance orachievements
+ofthe Company orindustry results todiffer materially from the results, financial condition, performance orachievements expressed orimplied bysuch forward -looking statements,
+including future changes ordevelopments intheCompany’s business, itscompetitive environment and political, economic, legal and social conditions .Further, past performance isnot
+necessarily indicative offuture results .Given these risks, uncertainties and other factors, viewers ofthis presentation are cautioned not toplace undue reliance onthese forward -
+looking statements .The Company disclaims any obligation toupdate these forward -looking statements toreflect future events ordevelopments .
+Valorem Advisors Disclaimer :
+Valorem Advisors isanIndependent Investor Relations Management Service company .This Presentation has been prepared byValorem Advisors based oninformation and data which
+the Company considers reliable, but Valorem Advisors and the Company makes norepresentation orwarranty, express orimplied, whatsoever, and noreliance shall beplaced on, the
+truth, accuracy, completeness, fairness and reasonableness ofthe contents ofthis Presentation .This Presentation may not beallinclusive and may not contain allofthe information
+that you may consider material .Any liability inrespect ofthe contents of,orany omission from, this Presentation isexpressly excluded .Valorem Advisors also hereby certifies that the
+directors oremployees ofValorem Advisors donot own any stock inpersonal orcompany capacity ofthe Company under review .
+For further details, please feel free to contact our Investor Relations Representatives:
+Mr.Anuj Sonpal
+Valorem Advisors
+Tel:+91-22-35075100
+Email :xtranet@valoremadvisors .com
+Toaccess the Investor Kit link and/or request ameeting click here :
+https ://valoremadvisors .com/ xtranet
+Xtranet Technologies Limited
+Email: compliance@xtranetindia.com
+Website :https://xtranetindia.com/
+31
+=== page 33 ===
+Thank You

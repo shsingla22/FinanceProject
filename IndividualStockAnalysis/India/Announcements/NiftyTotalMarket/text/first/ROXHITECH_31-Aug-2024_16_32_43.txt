@@ -1,0 +1,286 @@
+ 
+ROX | NSE | AGM. |2024-25 
+August 31, 2024 
+To  
+The Manager – Listing  
+National Stock Exchange of India Limited 
+Exchange Plaza, 5 th  Floor, ‘G’ Block, 
+Bandra Kurla Complex, 
+Bandra (East) Mumbai 400 051 
+ 
+Symbol: ROXHITECH 
+ISIN: INE0PDJ01013  
+Sub: Intimation and submission of Notice of 22 nd  Annual General Meeting of the Company 
+for the financial year 2023-2024. 
+Ref: Disclosure under Regulations 30 & 34 of SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015. 
+Dear Sir / Madam, 
+We are submitting herewith the Notice of 22 nd  Annual General Meeting of the company, which is 
+scheduled to be held on Monday, September 23, 2024 at  01:00 PM (IST) through video 
+conferencing / other audio-visual means (VC/OVAM).  
+The Notice convening the 22 nd  Annual General Meeting along with the annual repor t for the FY 
+2023-24 is being sent through electronic mode to those Members whose email addresses are 
+registered with the Company / Registrar and Transfe r Agent of the Company / Depository 
+Participant(s) within the prescribed timelines. 
+In terms of Regulation 34 of SEBI (Listing Obligatio ns and Disclosure Requirements) Regulations, 
+2015, the aforesaid Notice and Annual Report are attac hed herein.  
+The Annual Report including notice of AGM as mentio ned above is also available on the website 
+of the Company at www.rox.co.in  and the website of National Depository Services Li mited at 
+www.evoting.nsdl.com .  
+Kindly acknowledge and take the same on your records.  
+ 
+Yours Faithfully  
+For ROX Hi-Tech Limited 
+ 
+ 
+Thenmozhi 
+Company Secretary & Compliance officer 
+ 
+Encl. As above.  
+ROX Hi-Tech LimitedAnnual Report
+2023-24
+Automate Transform Innovate 
+with Edge To AI Excellence
+Annual Report 2023-24 3 ROX Hi-Tech Limited 2Content
+Company Overview 04
+Listing Ceremony 06
+Year At A Glance 07
+Transformative Journey 08
+Accolades And Achievements 10
+Clientele 12
+MD’s Letter 14
+BOD & KMP 16
+Solutions 18
+Services 26
+CSR Activities 29
+Future Strategy 30
+Key Performance Highlights 32
+Corporate Information 33
+Management Discussion & Analysis 34Notice 41
+Board Report 53
+Independent Auditor’s Report 78
+Financial Statements 88
+Notes to Financial Statements 9101
+Company at a Glance02
+Statutory  Sections  
+Automate. Transform. Innovate 
+with Edge To AI Excellence
+Automation is at the core of our approach, allowing businesses to streamline processes, reduce 
+operational costs, and improve accuracy. Our AI-driven automation solutions are designed to handle 
+complex tasks with precision, freeing up your team to focus on strategic initiatives. By automating routine 
+operations, ROX Hi-Tech Limited helps you achieve greater productivity and scalabilityDisclaimer
+In this Annual Report, we might have disclosed forward-looking 
+statements that set out anticipated results based on the management’s 
+plans and assumptions. We cannot guarantee that these forward-
+looking statements will be realized, although we believe we have been 
+prudent in our assumptions. The achievements of results are subject 
+to risks, uncertainties, and inaccurate assumptions. We undertake no 
+obligation to publicly update any forward-looking statements, whether 
+as a result of new information, future events or otherwise.
+Scan QR to visit 
+our website
+Annual Report 2023-24 5 ROX Hi-Tech Limited 4Key Insight & Data Points
+FY24 Highlights 
+Enabling Digital Transformation For Over 22 Years
+ROX Hi-Tech Limited, a distinguished ITES solution provider 
+with over 22 years of expertise spanning from Edge to AI. 
+Our company has established itself as a leading force in the 
+IT industry, evolving from an IBM Business Partner into a 
+pivotal player delivering an extensive range of distributed IT 
+solutions. Our services include consulting, software services, 
+Edge Computing, and Network and Security services.  We 
+offer a comprehensive portfolio of IT infrastructure solutions 
+designed to support flawless business operations. Through 
+strategic alliances with global IT leaders such as IBM, Cisco, 
+Lenovo and SAP, ROX drives success by offering robust 
+infrastructure solutions and ensuring businesses have the 
+essential tools and software for their operations.
+Our partnership with SS&C Blue Prism enhances our 
+capabilities in intelligent automation, leveraging AI and 
+machine learning to deliver strategic business outcomes 
+swiftly and effectively. This allows our clients to remain agile 
+in a dynamic socio-economic landscape.
+We serve a diverse range of clients, including leading 
+Fortune 1,000 companies, financial institutions, insurance 
+providers, real estate agencies, healthcare organizations, 
+universities, and manufacturers. Our commitment is 
+to deliver exceptional support, ensuring a smooth and 
+successful vision to value realization. The unwavering dedication to prioritizing people is central to our success. 
+This fundamental value fuels our innovation and guarantees 
+exceptional results for our valued clients. Whether through 
+equipping teams with the latest technology or expertly 
+managing seamless cloud migrations, ROX consistently 
+and reliably exceeds expectations.
+In November 2023, ROX Hi-Tech Limited was listed on the 
+NSE Emerge platform, marking a significant milestone in our 
+growth and commitment to delivering top-tier IT solutions.
+OUR VISION
+ROX will be a world class 
+organization that enhances 
+the quality of human life 
+with Hi-Tech solutions that 
+are sustainable to all the 
+stakeholders .OUR MISSION
+Technology Partner of choice for
+Digital Transformation Journey.
+OUR VALUES
+We firmly believe that our 
+strong commitment to 
+honouring our core values is 
+directly linked to our success 
+and continued growth.At ROX, We transform 
+business challenges through 
+ITES as Opportunities.22+
+Years Of Experience5+ 
+State 
+Footprints150+
+Skilled Employees
+300+ 
+Customers120+
+Technical CertificationsISO Certified 
+9001 :2015 and DUNS 
+Registered
+Revenue 
+₹ 176.50 CrEBITDA 
+₹ 32.23 CrPAT
+₹ 21.24 Cr
+Annual Report 2023-24 7 ROX Hi-Tech Limited 6
+Year At A Glance Listing Ceremony
+Establishes “COE For IBM Power VS” :
+We took a significant step forward in our digital 
+transformation journey by establishing a Center of 
+Excellence for IBM Power Virtual Servers within our 
+Cloud Business. With an additional 10,000 square feet 
+of space and the addition of 80 skilled professionals, 
+this COE is set to become a key hub for developing and 
+optimizing cloud solutions, reinforcing our position as 
+a leader in advanced IT services.Partnered With Everrenew For Their 
+Digital Transformation Journey:
+We secured a significant project with Everrenew, a 
+leader in the renewable energy sector, to adopt and 
+implement Grow with SAP Premium Edition. This 
+collaboration marks a crucial step in Everrenew’s 
+digital transformation journey and showcases 
+ROX’s expertise in delivering advanced cloud 
+solutions. Through this partnership, Everrenew 
+aims to modernize its operations, enhance service 
+offerings, and achieve real-time insights for better 
+decision-making, reinforcing our commitment to 
+driving innovation andefficiency in the industries 
+we serve.Strategic Alliance With Blueprism For 
+Automation:
+We are thrilled to announce our strategic alliance with 
+Blueprism to deliver AI-powered Intelligent Automation 
+solutions for SAP deployments. This partnership 
+combines our SAP expertise with Blueprism’s AI and 
+automation technology, accelerating clients’ SAP 
+S/4HANA’ transformation goals. By streamlining 
+operations and automating processes, we are helping 
+clients achieve faster cloud migration and set the 
+stage for AI-driven business outcomes that create 
+long-term value.Successful Contract Worth Of ₹  40 Crore:
+We secured orders worth over ₹ 40 crores in Q3 FY 24, 
+with execution planned between January and June 
+2024. This achievement showcases our expertise in 
+digital transformation and strengthens our position 
+as a leader in the digital landscape.
+Vendor Of EuroGroup For Business 
+Process Automation: 
+We have been selected as the preferred vendor by 
+EuroGroup for their business process automation 
+needs. EuroGroup’s decision to partner with us 
+reflects the trust in our expertise and our ability 
+to drive digital transformation. By automating 
+repetitive tasks and utilizing data-driven insights, 
+we’re helping EuroGroup unlock new opportunities 
+for growth and innovation, positioning them 
+for continued success in the evolving business 
+landscape.Securing Pivotal Digital Transformation 
+Deal:
+We’ve secured a major digital transformation deal 
+with a prominent public sector organization. We are 
+ensuring the seamless transition of sensitive data 
+from legacy systems to modern platforms while 
+maintaining security and compliance. It highlights 
+our capability in managing complex IT projects, 
+including data and database migration .Unlocking Growth Through Strategic 
+Contracts & Alliance:
+
+Annual Report 2023-24 9 ROX Hi-Tech Limited 8•	Company was 
+incorporated
+•	Company became IBM 
+Trublu partner & CISCO 
+Registered Partner.•	Registered as Lenovo 
+Business Partner.
+•	Started the IT 
+Security Practice.•	Upgraded as CISCO 
+Premier Partner.•	Partnered with 
+SAP. 
+•	Company 
+secured it’s 
+first million-
+dollar data 
+center deal 
+with  Leading 
+Construction 
+company.
+2002 2003 2005 2006 2015 2016 2018•	Unlocked New 
+Achievement by 
+becoming an IBM 
+Gold Partner.Transformative Journey
+2019 2020 2021 2022 2023 2024
+•	Won their 1st SAP S/4 
+HANA.
+•	Secured a contract of 
+Million Dollar Data Center 
+with  BFSI Company.•	Successfully 
+completed the 
+migration of SAP S/4 
+HANA.
+•	Implemented a 
+Million Dollar IBM 
+Data Centre Deal 
+with Public Sector 
+Company.
+•	1st SAP HANA 
+Greenfield rollout.
+•	Secured deals 
+with Fortune 100 
+clients Leading chip 
+Manufacturers.worth 
+of Million Dollar for 
+Cisco.
+•	Recognised as 
+Advance Specialized 
+Partner for Cisco Data 
+Center.•	Became the 
+1st Partner to  
+Implement GROW 
+•	with SAP.
+•	Secured a $5 Million 
+Deal with Fortune 100 
+Client, in Partnership 
+with Cisco.
+•	Advanced Specialized 
+Partner for Cisco 
+Networking.
+•	Pioneering Partner 
+in RISE with SAP 
+Implementation.
+•	Advanced Specialized 
+Partner for Cisco 
+Security.
+•	Got listed on NSE 
+Emerge platform.
+•	Established a 
+Center of Excellence 
+for Digital 
+Transformation.
+•	Secured a Data center 
+deal worth $ 3.5 
+Million.
+•	Successfully 
+completed an SAP 
+Migration from On- 
+prem to Cloud for a 
+Public Sector.

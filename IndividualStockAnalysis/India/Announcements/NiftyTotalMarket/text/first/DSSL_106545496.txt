@@ -1,0 +1,178 @@
+ 
+ 
+26.02.2026 
+ 
+To, 
+General Manager 
+Department of Corporate Services,  
+National Stock Exchange of India Limited 
+Exchange Plaza, C-1, Block G,  
+Bandra Kurla Complex, Bandra (E), Mumbai, 
+Maharashtra 400051. 
+Symbol: DSSL To, 
+General Manager 
+BSE Limited 
+Phiroze Jeejeebhoy Tower, 
+Dalal Street,  
+Fort, Mumbai-400001, 
+Maharashtra. 
+Security code: 532365 
+  
+Sub: Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015  
+  
+Dear Sir/Madam,  
+  
+Pursuant to Regulation 30 and other applicable regulations, if any, of the Securities and 
+Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, 
+and amendments thereof, please find enclosed intimation dated February 26, 2026, for securing 
+prestigious project for Implementation and Management of On-Premises Private Cloud 
+Infrastructure from Punjab & Sind Bank for Rs. 108.88 crores.  
+  
+The details required under Regulation 30 of the Listing Regulations read with SEBI Circular No. 
+CIR/CFD/CMD/4/2015, dated September 09, 2015, are enclosed as Annexure 1. 
+  
+This is for your information and records. 
+   
+Thanking You, 
+  
+Yours faithfully,          
+  
+ For Dynacons Systems & Solutions Limited  
+  
+  
+Pooja Patwa  
+Company Secretary and  
+Compliance Officer  
+Mem. No. -60986  
+  
+ 
+ 
+Annexure 1 
+ 
+Details required under Regulation 30 of Listing Regulations read along with SEBI Circular 
+CIR/CFD/CMD/4/2015 dated September 09, 2015. 
+Sr. 
+No. Particular  Remarks  
+1 Name of the entity awarding the 
+order(s)/contract(s) Punjab & Sind Bank 
+2 significant terms and conditions of 
+order(s)/contract(s) awarded in brief; The project involves Supply, Implementation & 
+Management of On-premises Private Cloud 
+Infrastructure for 5 years. 
+3 whether order(s)/contract(s) have been 
+awarded by domestic/ international entity; Domestic Entity 
+4 nature of order(s) / contract(s); Dynacons will oversee the design and 
+implementation of the necessary IT 
+infrastructure, underlying system software, 
+and cloud services to support the deployment 
+and hosting of the Bank’s applications, 
+including the Data Center and Disaster 
+Recovery (DC–DR) environment.   
+5 whether domestic or international; Domestic 
+6 time period by which the order(s)/contract(s) 
+is to be executed; 5 years 
+7 broad consideration or size of the 
+order(s)/contract(s); Rs. 108.88 Crores (Rupees One hundred and 
+Eight Crores Eighty-Eight Lakhs Only) 
+(Excluding GST) 
+8 whether the promoter/ promoter group / group 
+companies have any interest in the entity that 
+awarded the order(s)/contract(s)?  If yes, 
+nature of interest and details thereof; No 
+9 whether the order(s)/contract(s) would fall 
+within related party transactions? If yes, 
+whether the same is done at “arm’s length”. No 
+ 
+For Dynacons Systems & Solutions Limited  
+ 
+Pooja Patwa 
+Company Secretary & 
+Compliance Officer  
+Mem. No.- 60986   
+ 
+ 
+ 
+Dynacons Secures Prestigious Project from Punjab & Sind Bank for Implementation and 
+Management of On-Premises Private Cloud Infrastructure. 
+ 
+Mumbai, India, February 26, 2026 
+ 
+Dynacons Systems & Solutions Ltd. is pleased to announce that it has secured another 
+significant Private Cloud order , reinforcing its growing leadership in enterprise-grade cloud 
+infrastructure for large institutions. The Company has been awarded a prestigious project 
+by Punjab & Sind Bank  for the On-Premises Private Cloud Infrastructure solution  for 
+a period of five years , valued at ₹108.88 Crores . 
+ 
+This win marks yet another milestone in Dynacons’ expanding portfolio of Private Cloud 
+deployments, underlining the Company’s strong capabilities in delivering secure, scalable, and 
+future-ready cloud solutions for mission-critical environments. 
+ 
+Punjab & Sind Bank, one of India’s prominent nationalized banks, has established a robust 
+presence across the country with 1,610 branches and 28 Zonal Offices , catering to 
+customers in both urban and rural markets. The Bank has consistently been at the forefront of 
+adopting technology-driven initiatives to enhance customer convenience, operational efficiency, 
+and inter-branch connectivity. 
+ 
+Under the scope of the project, Dynacons will be responsible for the design, supply, 
+implementation and ongoing management of the required IT infrastructure, system software 
+and cloud services to deploy and host the Bank’s applications across DC-DR environments. The 
+solution will provide a scalable and secure Private Cloud platform with automated scale-in and 
+scale-out capabilities and centralized management, ensuring long-term flexibility and technology 
+independence. The solution will further enable the Bank to dynamically add or reduce cloud 
+resources on demand through a centralized, user-friendly management dashboard , 
+thereby enhancing agility, scalability, and operational efficiency. 
+ 
+The Private Cloud solution, based on technologies from leading global OEMs such as Dell, 
+VMware, Red Hat and Microsoft , includes server virtualization hypervisor, compute servers, 
+SAN switches and object storage, private cloud management and orchestration, infrastructure 
+and network monitoring, virtual load balancing (L4 and L7), software-defined networking, 
+software-defined firewall with micro-segmentation, advanced threat prevention and zero-trust 
+security, DC-DR replication software, container platform, Windows and Linux operating systems, 
+backup and recovery solution, upgrade of existing VMware-based infrastructure and SAN 
+storage, migration of existing servers to the Private Cloud platform (P2V and V2V), and onsite 
+manpower support. 
+  
+ 
+ 
+ 
+Commenting on the development, Mr. Dharmesh Anjaria, Executive Director, Dynacons 
+Systems & Solutions Ltd. , said: “This achievement is a strong validation of our Private Cloud 
+strategy and execution capabilities. Securing yet another large-scale Private Cloud project 
+reflects the trust that leading institutions place in Dynacons’ ability to deliver secure, resilient, 
+and future-ready IT infrastructure. It is a testament to the dedication, technical expertise, and 
+collaborative spirit of our entire team.”   
+ 
+About Dynacons  
+ 
+Dynacons Systems & Solutions Ltd. is a 30 years old IT company with global perspectives with 
+its headquarters at Mumbai and branches all over India. The Company has a large pool of 
+technical resources who are present at more than 250 locations across India. The Company 
+has all the Industry leading certifications such as CMMI Level 5, ISO 9001, ISO 20000, ISO 
+27000 among others. 
+Dynacons undertakes all activities related to IT infrastructure including infrastructure design 
+and consulting services, turnkey systems integration and set up of large Network and Data 
+Centre infrastructures including supply of associated equipment and software; Hyper 
+Converged Infrastructure (HCI) solutions, Setup of Private and Public Cloud, Software Defined 
+Network (SD WAN) and Software Defined Storage (SDS) solutions, Network Infrastructure 
+design and setup for ISPs, VDI Solutions, onsite and remote facilities management of multi- 
+location infrastructure of domestic clients. The Company has built a strong customer base, 
+variety of talent and a competent service delivery infrastructure. 
+Dynacons provides all service models such as IaaS (Infrastructure as a Service), PaaS 
+(Platform as a Service) and Saas (Software as a Service). Dynacons' Enterprise Services 
+offerings include a wide spectrum of Enterprise IT Services including Infrastructure Managed 
+Services, Breakfix Services, Managed Print Services, Cloud Computing, Systems Integration 
+Services, and Applications Development and Maintenance. The Company provides end-to-end 
+technology and technology related services to corporations across industry verticals. The 
+Company has deep domain knowledge across industry sectors and technology expertise across 
+traditional and new age technologies.  
+ 
+For more information, please call +91-22-71889900 or visit us on www.dynacons.com.Find 
+Dynacons on Facebook and LinkedIn  
+ 
+Disclaimer: Certain statements in this document that are not historical facts are forward looking statements. Such forward-
+looking statements are subject to certain risks and uncertainties like government actions, local, political or economic 
+developments, technological risks, and many other factors that could cause actual results to differ materially from those 
+contemplated by the relevant forward-looking statements. The Company will not be in any way responsible for any action 
+taken based on such statements and undertakes no obligation to publicly update these forward-looking statements to reflect 
+subsequent events or circumstances  

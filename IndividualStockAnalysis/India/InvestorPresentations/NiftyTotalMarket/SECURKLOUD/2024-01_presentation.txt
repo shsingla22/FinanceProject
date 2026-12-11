@@ -1,0 +1,75 @@
+
+=== page 1 ===
+ 
+ 
+ 
+ 
+ 
+ 
+Ref: SK/CHN/202 3-24/E38 
+January 31 , 202 4 
+National Stock Exchange of India Limited  
+Capital Market – Listing, Exchange Plaza,  
+5th Floor, Plot No. C/1 G Block,  
+Bandra – Kurla Complex, Bandra (E),  
+Mumbai 400 051  BSE Limited  
+25th Floor, Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort  
+Mumbai 400001  
+EQ-SECURKLOUD – ISIN – INE650K01021  Scrip code: 512161 – ISIN – INE650K01021  
+ 
+Dear Sir/ Madam,  
+Subject: Investor Presentation  
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirement) Regulations, 2015 
+please find enclosed, a copy of the investor presentation on unaudited financial results of the 
+Company for the quarter and nine months ended December 31, 2023.  
+The presentation will also be available on the Company’s website – www.securekloud.com . 
+This is for your information and records.  
+Thanking you,  
+Yours Truly  
+For SecureKloud Technologies Limited  
+                                 
+Roshini Selvakumar  
+Company Secretary and Compliance Officer  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== page 2 ===
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 3 ===
+FY24 Q3 Earnings PresentationJanuary 31, 2024Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.Pioneering the Digital Transformation Journey with Platform-based Offerings
+=== page 4 ===
+Safe Harbor NoticeThis presentation has been prepared by SecureKloud Technologies Ltd. solely to provide information about the Company.No representation or warranty, express or implied is made as to, and no reliance should be placed on, the fairness, accuracy, completeness or correctness of such information or opinions contained herein. None of the Company nor any of its respective affiliates, advisers, or representatives, shall have any liability whatsoever (in negligence or otherwise) for any loss howsoever arising from any use of this presentation or its contents or otherwise arising in connection with this presentation.The information contained in this presentation is only current as of its date. The Company may alter, modify, or otherwise change in any manner the content of this presentation, without obligation to notify any person of such revision or changes. Certain statements made in this presentation may not be based on historical information or facts and may be "forward-looking statements", including those relating to the Company’s general business plans and strategy, its future financial condition and growth prospects, and future developments in its industry and its competitive and regulatory environment. Actual results may differ materially from these forward-looking statements due to a number of factors, including future changes or developments in the Company’s business, its competitive environment, information technology and political, economic, legal, and social conditions in India. Please note that this presentation is based on the publicly available information on SecureKloud Technologies Ltd. including but not limited to Company’s website and Annual Reports.This communication is for general information purposes only, without regard to specific objectives, financial situations and needs of any person. Please note that investments in securities are subject to risks including loss of principal amount. This presentation does not constitute an offer or invitation to purchase or subscribe for any shares in the Company and neither any part of it shall form the basis of or be relied upon in connection with any contract or commitment whatsoever.
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 5 ===
+SecureKloud Technologies is an industry-recognized global leader in the Cloud services arena. Our experience in cloud consulting and servicing for highly regulated industries extends more than a decade.üHQ: Chennai, IndiaOur LocationsüUSAIndustry VerticalsClient NetworküCanadaüEuropeüSingaporeüIndiaüUS HQ: Pleasanton, CAüSales Office: Chicago, IL; Plainsboro, NJ; Pleasanton, CAüDevOps Centers: Pleasanton, CA and Chennai, India
+Our Cloud Partnerships & Top-notch Industry CertificationsüHealthcare & Life SciencesüAutomotiveüBFSIüMedia & EntertainmentüManufacturing & Supply chain
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 6 ===
+Platform-led GrowthSpearheading Platform-centric,Recurring Revenue Model
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 7 ===
+Cloud Foundation Platform: Highly automated, fully secure, and compliant cloud platform-as-a-serviceEnabling 10x faster cloud deployment.Highly Automated AI powered & Data Analytics Platform: Transforming data into actionable insights while enabling faster insight-driven decision-makingNow Data Collaboration is made easy: Powering seamless data sharing and collaboration while maintaining full control of privacy in a multi-tenant environmentNo more paper documents: Empowering businesses with easy data extraction and digitization. AI/ML based self-learning product purpose-built to unlock siloed data across multiple documentsPowering Enterprise BlockchainTransformation: Plug and play blockchains effortlessly while focused onprovidingbetterprospects for data security and governance
+The Arc of TransformationProprietary and Confidential. © 2022SecureKloudTechnologies Ltd.Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 8 ===
+•Healthcare Triangle Inc raised approximately INR 1,661 lakhs (USD 2 million) during the quarter through the issue of 15% Original issue discount Convertible Promissory Note as a part of a securities purchase agreement with an institutional investor for the sale of up to approximately USD 5.2 million to be executed in three tranches•Secured a contract with a Nebraska based public healthcare provider to provide MaaS implementation support.•Collaborating with a one of the largest Georgia-based Medical Center to analyze, design, build, test and provide go-live support for EPIC implementation related activities.•Won a deal to provide MEDITECH Expanse support services for Arizona based to private non-profit organization.•Secured a contract with a California based integrated healthcare center to provide EPIC implementation and go-live support services•Increased wallet share with an Iowa based Medical center to provide Interoperability Operational Support servicesBusiness Highlights
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 9 ===
+üRevenue of INR 8,765 lakhsüHealthcare and Life Science revenue of INR 5,803 lakhs (66.2%)üInformation, Communication & Technology revenue of INR 2,962 lakhs (33.8%) üR&D spends of INR 204 lakhsüRecurring revenue at 39.6% driven by Managed ServicesüEBITDA INR (444) lakhs vs INR (743) lakhs in Q2FY24Financial Highlights – Q3 FY24
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 10 ===
+Income Statement(₹in Lakhs)
+Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.Q3 FY24Q2 FY24Q3 FY23QoQYoYRevenue8,7659,39712,162(6.7)%(27.9)%Cost of sales6,7447,1579,238Gross Profit2,0212,2402,924(9. 8)%(30.8)%R&D expenses2042691,034Selling, General & Administration expenses2,2612,7143,843EBITDA(444)(743)(1,953)Depreciation and amortisation463453457EBIT(907)(1,196)(2,410)PAT(1,346)(1,711)(2,932)Margins %Gross Profit %23.1%23.8%24.0%R&D to Revenue %2.3%2.9%8.5%EBITDA %(5.1)%(7.9)%(16.1)%
+=== page 11 ===
+Key MetricsRevenue by verticalQ3 FY24Q2 FY24Q3 FY23Healthcare and Life Science66.2%68.4%76.8%Information, Communication & Technology33.8%31.6%23.2%Revenue mixQ3 FY24Q2 FY24Q3 FY23Recurring   39.6%40.2%40.7%Non-Recurring 60.4%59.8%59.3%Revenue mix by service lineQ3 FY24Q2 FY24Q3 FY23Software Services78.0%77.1%67.8%Managed Support Services18.2%18.9%23.8%Platform Services3.8%4.0%8.4%Total100.0%100.0%100.0%Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 12 ===
+(₹ in lakhs)Key MetricsClient contribution to revenueQ3 FY24Q2 FY24Q3 FY23Top 5 customers56.6%60.5%56.5%Top 10 customers70.7%71.2%72.0%Top 20 customers81.9%82.5%82.5%Net debt positionQ3 FY24Q2 FY24Q3 FY23Term loans and working capital loan8,017 8,735 7,139 Promoters3,138 3,138 3,138Convertible Note1,661--Gross Debt12,81611,873 10,277Cash in Hand1,175 200 1,534 Net Debt11,641 11,673 8,743 Other metricsQ3 FY24Q2 FY24Q3 FY23DSO53 58 55 Employee head count524 571 694 Proprietary and Confidential. © 2024SecureKloudTechnologies Ltd.
+=== page 13 ===

@@ -1,0 +1,232 @@
+
+=== page 1 ===
+ 
+ 
+ 
+ 
+ 
+                                
+                                              
+Ref: SK/CHN/202 4-25/E53 
+November  14, 202 4 
+National Stock Exchange of India Limited  
+Capital Market – Listing, Exchange Plaza,  
+5th Floor, Plot No. C/1 G Block,  
+Bandra – Kurla Complex, Bandra (E),  
+Mumbai 400 051  BSE Limited  
+25th Floor, Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort  
+Mumbai 400001  
+EQ-SECURKLOUD – ISIN – INE650K01021  Scrip code: 512161 – ISIN – INE650K01021  
+ 
+Dear Sir/ Madam,  
+Subject: Investor Presentation  
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirement s) Regulations, 2015 
+please find enclosed, a copy of the investor presentation on unaudited financial results of the 
+Company for the quarter ended September  30, 202 4. 
+The presentation will also be available on the Company’s website – www.securekloud.com . 
+This is for your information and records.  
+Thanking you,  
+Yours Truly  
+For SecureKloud Technologies Limited  
+                                                               
+Jayashree Vasudevan  
+Company Secretary and Compliance Officer  
+MNO. A58225  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== page 2 ===
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+=== page 3 ===
+FY25 Q2 
+Earnings 
+Presentation
+November 14, 2024
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.Pioneering the Digital 
+Transformation Journey with 
+Platform -based Offerings
+=== page 4 ===
+Safe Harbor Notice
+This presentation has been prepared by SecureKloud  Technologies Ltd. solely to 
+provide information about the Company.
+No representation or warranty, express or implied is made as to, and no reliance should 
+be placed on, the fairness, accuracy, completeness or correctness of such information 
+or opinions contained herein. None of the Company nor any of its respective affiliates, 
+advisers, or representatives, shall have any liability whatsoever (in negligence or 
+otherwise) for any loss howsoever arising from any use of this presentation or its 
+contents or otherwise arising in connection with this presentation.
+The information contained in this presentation is only current as of its date. The 
+Company may alter, modify, or otherwise change in any manner the content of this 
+presentation, without obligation to notify any person of such revision or changes. 
+Certain statements made in this presentation may not be based on historical 
+information or facts and may be "forward -looking statements", including those relating 
+to the Company’s general business plans and strategy, its future financial condition and 
+growth prospects, and future developments in its industry and its competitive and 
+regulatory environment. Actual results may differ materially from these forward -looking 
+statements due to a number of factors, including future changes or developments in 
+the Company’s business, its competitive environment, information technology and 
+political, economic, legal, and social conditions in India. Please note that this 
+presentation is based on the publicly available information on SecureKloud  
+Technologies Ltd. including but not limited to Company’s website and Annual Reports.
+This communication is for general information purposes only, without regard to specific 
+objectives, financial situations and needs of any person. Please note that investments in 
+securities are subject to risks including loss of principal amount. This presentation does 
+not constitute an offer or invitation to purchase or subscribe for any shares in the 
+Company and neither any part of it shall form the basis of or be relied upon in 
+connection with any contract or commitment whatsoever.
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+=== page 5 ===
+SecureKloud Technologies is an industry -recognized global leader in the Cloud services 
+arena. Our experience in cloud consulting and servicing for highly regulated industries 
+extends more than a decade.
+✓HQ: Chennai, IndiaOur Locations
+✓USAIndustry Verticals Client Network
+✓Canada
+✓Europe
+✓Singapore
+✓India✓US HQ: Pleasanton, CA
+✓Sales Office: Chicago, IL; 
+New Jersey; Pleasanton, CA
+✓DevOps Centers : 
+Pleasanton, CA and 
+Chennai, India
+Our Cloud 
+Partnerships & 
+Top-notch Industry 
+Certifications✓Healthcare & Life Sciences
+✓Automotive
+✓BFSI
+✓Media & Entertainment
+✓Manufacturing & Supply chain
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+=== page 6 ===
+Platform -led Growth
+Spearheading 
+Platform -centric,
+Recurring Revenue Model
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+=== page 7 ===
+Cloud Foundation 
+Platform: 
+Highly automated, fully 
+secure, and compliant cloud 
+platform -as-a-service
+Enabling 10x faster cloud 
+deployment.Highly Automated AI 
+powered & Data Analytics 
+Platform: Transforming 
+data into actionable insights 
+while enabling faster insight -
+driven decision -makingNow Data Collaboration is made easy: 
+Powering seamless data sharing and 
+collaboration while maintaining full control 
+of privacy in a multi -tenant environment
+No more paper 
+documents:  
+Empowering businesses 
+with easy data extraction 
+and digitization. AI/ML 
+based self -learning 
+product purpose -built to 
+unlock siloed data across 
+multiple documentsPowering Enterprise 
+Blockchain Transformation:  
+Plug and play blockchains 
+effortlessly while focused 
+onproviding better prospects 
+for data security and 
+governance
+The Arc of 
+Transformation
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+=== page 8 ===
+✓Revenue of INR 4,345 lakhs
+✓Healthcare and Life Science  revenue of INR 2,161 lakhs  (49.7% ) for the quarter
+✓Information, Communication & Technology  revenue of INR 2,184 lakhs  (50.3% ) for the quarter
+✓Recurring revenue at 46.2%  driven by Managed ServicesFinancial Highlights – Q2 FY25
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+=== page 9 ===
+Income Statement (₹in Lakhs)
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+Q2 FY25 Q1 FY25 Q2 FY24 QoQ YoY
+Revenue 4345 4745 9397 -8% -54%
+Cost of sales 3002 3348 7157 
+Gross Profit 1343 1397 2240 -4% -40%
+R&D expenses 39 33 269 
+Selling, General & 
+Administration 
+Expenses 1784 2160 2714 
+EBITDA (480) (796) (743)
+Depreciation and 
+amortisation 204 208 453 
+EBIT (683) (1004) (1196)
+PAT (1072) (1416) (1711)
+Margins %
+Gross Profit % 30.91% 29.45% 23.84%
+R&D to Revenue % 0.89% 0.70% 2.86%
+EBITDA % -11.04% -16.78% -7.91%
+=== page 10 ===
+Balance Sheet (₹in Lakhs)
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+H1 FY25 FY24
+Assets
+Property, plant and equipment and Right-of-use assets                       293                 441 
+Other intangible assets and goodwill                 14,190           14,445 
+Trade receivables                    3,072              3,283 
+Cash and cash equivalents                          41                 357 
+Other financial assets                       278                 320 
+Current and non-current tax assets                          20                    23 
+Other current and non-current assets                       640                 688 
+Total Assets                 18,535           19,557 
+Equity and liabilities
+Equity attributable to owners of the company                      -945                -602 
+Non Controlling Interest                  -1,958                -997 
+Borrowings                 11,209           11,782 
+Other financial liabilities                    5,411              4,463 
+Trade payables                    3,733              4,020 
+Non-current and current liabilities and provisions                    1,086                 892 
+Total liabilities                 18,535           19,557 
+=== page 11 ===
+Cashflow Statement (₹ in Lakhs)
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+H1 FY25 FY24
+Cash flow from operating activities (45) 452
+Cash flow from investing activities - (24)
+Cash flow from financing activities 180 (885)
+Net Increase/ (Decrease) in Cash and Cash Equivalents (316) (137)
+Cash and cash equivalents at the beginning of the year 357 494
+Cash and cash equivalents at the end of the year 41 357
+=== page 12 ===
+Key Metrics
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+Revenue by vertical Q2 FY25 Q1 FY25 Q2 FY24
+Healthcare and Life Science 49.7% 56.4% 68.4%
+Information, Communication & Technology 50.3% 43.6% 31.6%
+Revenue mix by service line Q2 FY25 Q1 FY25 Q2 FY24
+Recurring   46.2% 53.2% 40.2%
+Non-Recurring 53.8% 46.8% 59.8%
+Revenue Mix by Service Line Q2 FY25 Q1 FY25 Q2 FY24
+Software Services 53.8% 46.8% 77.2%
+Managed Support Services 45.0% 52.0% 18.9%
+Platform Services 1.3% 1.2% 4.0%
+Total 100.0% 100.0% 100.0%
+=== page 13 ===
+Key Metrics
+Proprietary and Confidential. © 2024 SecureKloud Technologies Ltd.
+Client contribution to revenue Q2 FY25 Q1 FY25 Q2 FY24
+Top 5 customers 42.8% 45.2% 60.5%
+Top 10 customers 54.0% 57.5% 71.2%
+Top 20 customers 67.2% 69.4% 82.5%
+Other metrics Q2 FY25 Q1 FY25 Q2 FY24
+DSO                                      64                                      64                                      58 
+Employee head count                                   356                                   630                                   571 
+=== page 14 ===

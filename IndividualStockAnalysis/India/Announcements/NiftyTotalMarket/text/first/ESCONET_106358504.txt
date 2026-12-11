@@ -1,0 +1,122 @@
+ESCONET TECHNOLOGIE S LIMITED 
+Formerly Esconet Technologies Private Limited 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+Date: Monday 1ST September 2025  
+To, 
+The Manager  
+Listing Compliance Department  
+National Stock Exchange of India Limited  
+Exchange Plaza, Plot No. C/1, G-Block  
+Bandra Kurla Complex  
+Bandra (East), Mumbai- 400 051. 
+ 
+Sub: Intimation pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015 regarding launch of 
+New Product “ HexaData® ResQ ™ Backup Appliances ”. 
+ 
+REF: NSE SYMBOL: ESCONET  
+ISIN: INE0RQZ01017  
+ 
+Dear Sir/ Ma’am,  
+ 
+Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, we are pleased to inform that Company has launched a new product 
+“HexaData® ResQ ™ Backup Appliances ”. 
+ 
+A sperate sheet containing detailed information is attached herewith as Annexure citing the brief details of 
+the Product along with key uses, target verticals etc.  
+ 
+Exchange is requested to take note of the same in records.  
+ 
+For and Behalf of  
+Esconet Technologies Limited  
+ 
+ 
+ 
+ 
+Rajnish Pandey  
+Company Secretary & Compliance O Ưicer 
+Membership No.: ACS – 67445  
+
+ 
+PRESS RELEASE  
+ 
+Esconet Technologies Limited Unveils HexaData® ResQ™ Backup Appliances — A Next-Generation Solution for 
+Data Security and Rapid Recovery  
+ 
+New Delhi, September 1, 2025  — Esconet Technologies Limited, a leading provider of high-performance IT 
+infrastructure, supercomputing, and data protection solutions for over a decade, is proud to announce the launch of 
+HexaData® ResQ™ Backup Appliances . This innovative product line o Ưers a seamless integration of speed, security, 
+and simplicity, designed to safeguard mission-critical data against failures, disasters, and ransomware threats . 
+ 
+INTRODUCING HEXADATA RESQ™ BACKUP APPLIANCES: THE FUTURE OF DATA PROTECTION 
+ 
+Built on robust technology foundations—powered by Scality ARTESCA  and Veeam Backup & Replication —
+HexaData ResQ™ delivers enterprise-grade backup and cyber vault solutions that ensure resilience and rapid recovery.  
+ 
+New Delhi, September 1, 2025  – Esconet Technologies Limited , a trusted provider of high-performance IT 
+infrastructure, supercomputing, and data protection solutions for over a decade, today announces the commercial 
+launch of HexaData ResQ™ Backup Appliances , a comprehensive, enterprise- grade oƯering that combines ultrafast 
+backup and recovery capabilities with advanced cyber vault security, purpose-built to safeguard mission-critical data 
+against system failures, disasters, and ransomware threats. 
+ 
+KEY FEATURES & BENEFITS:   
+ 
+ High-Performance Throughput:  Backup speeds of up to 7.5 TB/hr  and restore rates of 5 TB/hr. 
+ Flexible Hardware Options:  Available in pedestal, 1U, 2U, and 4U chassis, with usable capacities ranging 
+from 21 TB to 442 TB . 
+ Advanced Security:  Incorporates immutable S3 object-lock , end-to-end encryption , and role-based 
+access control  to provide ransomware resilience. 
+ Hybrid Cloud Compatibility:  Enables seamless data mobility across on-premises, cloud, and edge 
+environments. 
+ Quick Deployment:  Pre-conﬁgured, validated stack combining Veeam and ARTESCA for rapid, plug-and-play 
+deployment. 
+ 
+
+ADDRESSING MODERN DATA CHALLENGES: 
+ 
+"In today’s digital landscape, organizations face escalating risks from cyber threats and data loss," said Santosh 
+Agrawal, Managing Director of Esconet Technologies Limited. "HexaData ResQ™ empowers businesses with 
+reliable, secure, and rapid data recovery solutions—ensuring operational continuity and resilience against 
+emerging threats."   
+ 
+IDEAL USE CASES:  
+ 
+HexaData ResQ™ is tailored for SMBs, large enterprises, government agencies, and public sector organizations seeking 
+secure, scalable backup solutions. Key applications include:  
+ 
+ On-Premises Backup Repositories:  Fast, scalable local backups for immediate data protection. 
+ Cyber Vaults for Ransomware Defence:  Immutable, isolated copies for operational continuity and compliance. 
+ Hybrid Cloud Strategies:  Tiered backups leveraging local and cloud infrastructure. 
+ Disaster Recovery:  Accelerated restoration of critical workloads. 
+ NAS-to-Object Migration:  EƯicient storage solutions for unstructured data.  
+ 
+ESCONET: YOUR TRUSTED PARTNER IN SECURE IT INFRASTRUCTURE:  
+ 
+Founded in 2012, Esconet Technologies has established itself as a trusted system integrator specializing in IT 
+hardware, cloud infrastructure, and data security solutions for diverse sectors including manufacturing, government, 
+and academia. An ISO 9001, ISO 27001, ISO 20000-1, ISO 14001 certiﬁed organization with extensive expertise with 
+OEM technologies such as Dell, HPE, Cisco, Broadcom, Omnissa, Scality and Veeam, ensuring comprehensive, cross-
+platform compatibility. 
+ 
+AVAILABILITY & SUPPORT: 
+ 
+HexaData ResQ™ Backup Appliances are now available through Esconet and authorized channel partners. Each unit 
+includes a three-year service and subscription package , with options for extended coverage tailored to enterprise 
+needs.  
+ 
+For detailed speciﬁcations, deployment assistance, and purchasing options, please visit: www.hexadata.in/resq .  
+ 
+ABOUT ESCONET TECHNOLOGIES LIMITED:  
+ 
+Established in 2012 and converted to a public company in 2023, Esconet Technologies Limited specializes in delivering 
+integrated IT infrastructure solutions—including supercomputing, datacentres, storage, virtualization, and data 
+protection— along with managed services and cloud o Ưerings. Serving clients across manufacturing, government, 
+enterprise, and academia, Esconet is recognized for its technical excellence, ISO-certiﬁed quality standards, and 
+customer-centric approach.  
+ 
+For more information, visit: https://www.esc.co.in/   

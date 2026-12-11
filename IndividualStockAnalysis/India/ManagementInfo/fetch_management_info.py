@@ -161,12 +161,16 @@ def list_annual_reports(sym: str) -> list[tuple[int, str]]:
     i = html.find('class="documents annual-reports')
     if i < 0:
         return []
-    snippet = html[i:i + 6000]
+    end = html.find("</ul>", i)          # the whole list: each item now carries summary buttons too
+    snippet = html[i:end] if end > i else html[i:i + 6000]
     items = re.findall(r'<li[^>]*>(.*?)</li>', snippet, re.DOTALL)
     out = []
     for it in items:
-        y = re.search(r"Financial\s+Year\s+(\d{4})", it)
-        pdfs = re.findall(r'href="([^"]+\.pdf[^"]*)"', it)
+        # the link reads "Financial Year 2024" or, since a redesign of
+        # the page, "Annual Report 2024"; the first link of the item is
+        # the report itself (later ones are summaries)
+        y = re.search(r"(?:Financial\s+Year|Annual\s+Report)\s+(\d{4})", it)
+        pdfs = re.findall(r'href="(https?://[^"]+)"', it)
         if y and pdfs:
             out.append((int(y.group(1)), pdfs[0].replace("&amp;", "&")))
     # Keep the most recent N_AR_YEARS by year desc, then return ascending

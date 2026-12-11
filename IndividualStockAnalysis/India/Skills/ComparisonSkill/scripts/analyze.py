@@ -41,7 +41,18 @@ def _company_name(sym: str) -> str:
     const = pd.read_csv(CE.SKILLS.parent / "NiftyTotalMarket"
                         / "niftytotalmarket_constituents.csv")
     row = const[const.nse_symbol == sym]
-    return str(row.iloc[0].company_name) if len(row) else sym
+    if len(row):
+        return str(row.iloc[0].company_name)
+    # a company brought into the stores from outside the constituents file
+    import csv
+    path = CE.SKILLS.parent / "ListedUniverse" / "onboarded_companies.csv"
+    if path.exists():
+        with open(path, newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("symbol") == sym and r.get("company_name"):
+                    name = r["company_name"].strip()
+                    return name.title() if name.isupper() else name
+    return sym
 
 
 def render(sym: str, name: str, rec: dict) -> str:

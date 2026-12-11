@@ -31,6 +31,7 @@ import analyze as A         # noqa: E402
 import bridge as B          # noqa: E402
 import category as CAT      # noqa: E402
 import corpus as C          # noqa: E402
+import discover as D        # noqa: E402
 import identify as I        # noqa: E402
 import judge as J           # noqa: E402
 import report as R          # noqa: E402
@@ -435,6 +436,338 @@ def test_parse_json_is_tolerant(out, want):
     assert J.parse_json(out) == want
 
 
+# ------------------------------------------------ leads from beyond the stores
+
+LISTED = {
+    "QUICKHEAL": {"symbol": "QUICKHEAL", "company_name": "Quick Heal Technologies Limited", "exchange": "NSE"},
+    "TAC": {"symbol": "TAC", "company_name": "TAC Infosec Limited", "exchange": "NSE-SME"},
+    "TECHD": {"symbol": "TECHD", "company_name": "TechD Cybersecurity Limited", "exchange": "NSE-SME"},
+    "526775": {"symbol": "526775", "company_name": "VALIANT COMMUNICATIONS LTD.", "exchange": "BSE"},
+    "VALIANTLAB": {"symbol": "VALIANTLAB", "company_name": "Valiant Laboratories Limited", "exchange": "NSE"},
+    "TATACOMM": {"symbol": "TATACOMM", "company_name": "Tata Communications Limited", "exchange": "NSE"},
+    "TATAELXSI": {"symbol": "TATAELXSI", "company_name": "Tata Elxsi Limited", "exchange": "NSE"},
+    "SECURITIES": {"symbol": "SECURITIES", "company_name": "Cyber Securities Broking Limited", "exchange": "BSE"},
+    "GUARDS": {"symbol": "GUARDS", "company_name": "Security And Intelligence Services Limited", "exchange": "NSE"},
+}
+
+
+@pytest.fixture
+def listed_world(tmp_path, monkeypatch):
+    """A small listed universe, empty stores, an empty onboarding registry."""
+    monkeypatch.setattr(D, "listed", lambda: dict(LISTED))
+    monkeypatch.setattr(D, "registry", lambda: {})
+    monkeypatch.setattr(D, "NOMINATED", tmp_path / "nominated")
+    monkeypatch.setattr(D, "has_documents", lambda s: s in ("TATACOMM", "TATAELXSI"))
+    monkeypatch.setattr(C, "universe", lambda: {
+        "TATACOMM": {"company": "Tata Communications Ltd.", "industry": "Telecommunication"},
+        "TATAELXSI": {"company": "Tata Elxsi Ltd.", "industry": "Information Technology"},
+        "EMUDHRA": {"company": "EMUDHRA LIMITED", "industry": ""}})
+    (tmp_path / "nominated").mkdir()
+    return tmp_path
+
+
+def test_a_name_is_compared_on_its_meaningful_words():
+    assert D.name_key("Quick Heal Technologies Ltd.") == ("quick", "heal", "technologies")
+    assert D.name_key("L&T Technology Services Limited") == ("l", "t", "technology", "services")
+    assert D.name_key("The India Cements Co. Ltd") == ("cements",)
+
+
+def test_a_put_forward_name_resolves_only_when_it_is_unambiguous():
+    assert D.resolve_name("Quick Heal", LISTED) == ("QUICKHEAL", "")
+    assert D.resolve_name("TAC Infosec Ltd", LISTED) == ("TAC", "")
+    assert D.resolve_name("Valiant Communications", LISTED) == ("526775", ""), "a BSE-only company resolves to its code"
+    sym, why = D.resolve_name("Valiant", LISTED)
+    assert sym == "" and "several" in why and "526775" in why and "VALIANTLAB" in why
+    assert D.resolve_name("Prama Tech", LISTED) == ("", "not found on the NSE or BSE lists")
+    assert D.resolve_name("Ltd.", LISTED)[1] == "no name given"
+
+
+def test_nominated_names_are_placed_on_the_exchange_lists_or_reported(listed_world):
+    (listed_world / "nominated" / "cyber_security.csv").write_text(
+        "symbol,name,source,note\n"
+        "QUICKHEAL,Quick Heal,a chart,\n"
+        ",TAC Infosec,a chart,\n"
+        ",Prama Tech,a chart,\n"
+        "NOSUCH,Made Up Ltd,a chart,\n"
+        "EMUDHRA,eMudhra,a chart,\n")
+    found, lost = D.nominated(CYBER)
+    assert set(found) == {"QUICKHEAL", "TAC", "EMUDHRA"}, "a symbol in the stores counts even if it left the exchange lists"
+    assert [(r["name"], r["why"]) for r in lost] == [
+        ("Prama Tech", "not found on the NSE or BSE lists"), ("Made Up Ltd", "symbol NOSUCH is not on the NSE or BSE lists")]
+    assert D.nominated(CAT.Category("Nothing here", {"strong": ["x"]}, "curated")) == ({}, [])
+
+
+def test_a_company_whose_own_name_carries_the_category_is_a_lead():
+    got = D.name_leads(CYBER, LISTED)
+    assert set(got) == {"TAC", "TECHD"}, "'Infosec' and 'Cybersecurity' inside the name; brokers and guards are not"
+    assert "SECURITIES" not in got and "GUARDS" not in got
+
+
+def test_leads_carry_every_route_that_gave_them(listed_world):
+    (listed_world / "nominated" / "cyber_security.csv").write_text(
+        "symbol,name,source,note\nTAC,TAC Infosec,a chart,\n526775,Valiant Communications,a chart,\n,Prama Tech,a chart,\n")
+    seen = []
+
+    def model(prompt):
+        seen.append(prompt)
+        return json.dumps({"members": [{"symbol": "QUICKHEAL", "what": "Antivirus.", "confidence": "high"},
+                                       {"symbol": "TAC", "what": "Vulnerability management."},
+                                       {"symbol": "TATACOMM", "what": "Managed security."},
+                                       {"symbol": "INVENTED", "what": "Nothing."}]})
+    L = D.leads(CYBER, runner=model)
+    rows = L["rows"]
+    assert set(rows) == {"QUICKHEAL", "TAC", "TECHD", "526775", "TATACOMM"}, "an invented symbol is not a lead"
+    assert rows["TAC"]["routes"] == ["name", "knowledge", "nominated"]
+    assert rows["QUICKHEAL"]["routes"] == ["knowledge"] and rows["QUICKHEAL"]["note"] == "Antivirus."
+    assert rows["526775"] == {"symbol": "526775", "company": "VALIANT COMMUNICATIONS LTD.", "exchange": "BSE",
+                              "routes": ["nominated"], "note": "a chart"}
+    assert L["listed"] == len(LISTED) and [r["name"] for r in L["not_listed"]] == ["Prama Tech"]
+    assert "QUICKHEAL | Quick Heal Technologies Limited | NSE" in seen[0], "the model is shown every listed name"
+    assert "EMUDHRA | EMUDHRA LIMITED" in seen[0], "and every company in the stores"
+
+
+def test_without_the_model_the_name_and_the_nominations_still_give_leads(listed_world):
+    (listed_world / "nominated" / "cyber_security.csv").write_text("symbol,name,source,note\nQUICKHEAL,Quick Heal,x,\n")
+    L = D.leads(CYBER, allow_ai=False)
+    assert set(L["rows"]) == {"TAC", "TECHD", "QUICKHEAL"} and L["knowledge"]["status"] == "not assessed"
+
+
+def test_only_leads_with_nothing_on_file_are_fetched_and_only_once(listed_world, monkeypatch):
+    rows = {"TAC": {"routes": ["name", "knowledge", "nominated"]}, "QUICKHEAL": {"routes": ["knowledge"]},
+            "526775": {"routes": ["nominated"]}, "TATACOMM": {"routes": ["knowledge"]},
+            "TECHD": {"routes": ["name", "knowledge"]}, "OLD": {"routes": ["knowledge"]}}
+    monkeypatch.setattr(D, "registry", lambda: {"OLD": {"symbol": "OLD"}})
+    now, later = D.to_onboard(rows)
+    assert now == ["TAC", "TECHD", "526775", "QUICKHEAL"] and later == [], \
+        "most routes first, then nominated; TATACOMM has documents; OLD was tried before"
+    assert D.to_onboard(rows, limit=2) == (["TAC", "TECHD"], ["526775", "QUICKHEAL"])
+
+
+def test_onboarding_is_the_stores_own_script_in_its_own_process(tmp_path, monkeypatch):
+    assert D.onboard([], "x") == "nothing to onboard"
+    script = tmp_path / "onboard_companies.py"
+    script.write_text("import sys\nprint('[TAC] ok', file=sys.stderr)\nprint(' '.join(sys.argv[1:]))\n")
+    monkeypatch.setattr(D, "ONBOARD", script)
+    monkeypatch.setattr(D, "LISTED_DIR", tmp_path)
+    said = []
+    assert D.onboard(["TAC", "526775"], "category lead: Cyber security", note=said.append) == "ok"
+    assert said[-1] == "[onboard] --only TAC,526775 --reason category lead: Cyber security"
+    script.write_text("import sys\nprint('the exchange refused')\nsys.exit(3)\n")
+    assert D.onboard(["TAC"], "x", note=lambda m: None) == "failed: the exchange refused"
+    monkeypatch.setattr(D, "ONBOARD", tmp_path / "gone.py")
+    assert D.onboard(["TAC"], "x").startswith("failed: ListedUniverse/onboard_companies.py is missing")
+
+
+def test_a_lead_is_read_whatever_its_score_and_a_name_outside_the_stores_is_not(monkeypatch):
+    evidence = {"SELLR": _ev("SELLR", "Seller Ltd.", overview=1, roles={"calls": {"sells": 5}}, passages=PASSAGES),
+                "SMALL": _ev("SMALL", "Small Ltd.", roles={"annual_reports": {"sells": 2}}, passages=PASSAGES,
+                             docs={"name": 1, "calls": 2, "annual_reports": 1}),
+                "QUIET": _ev("QUIET", "Quiet Ltd.")}
+    monkeypatch.setattr(C, "universe", lambda: {s: {"company": e["company"], "industry": ""} for s, e in evidence.items()})
+    know = {"status": "ok", "named": {"SELLR": {"what": "x"}, "NOTINSTORES": {"what": "y"}}}
+    res = I.identify(CYBER, evidence, runner=_universe_runner(members=("SELLR", "SMALL")), knowledge=know,
+                     knowledge_runner=lambda p: pytest.fail("a knowledge sweep already made is not made again"),
+                     leads={"SMALL"})
+    assert res["rows"]["SMALL"]["tier"] == "core segment" and res["rows"]["SMALL"]["lead"] is True
+    assert res["rows"]["SMALL"]["shortlisted"] and res["queue"] == 2
+    assert "NOTINSTORES" not in res["rows"] and res["knowledge"] is know
+    assert res["rows"]["QUIET"]["lead"] is False
+
+
+def test_a_lead_described_in_other_words_is_still_read(monkeypatch):
+    """Odyssey Technologies never writes 'cyber security': it sells PKI and
+    digital-signature software. A lead like that is read on the
+    supporting terms; a company nobody pointed to is not."""
+    doc = {"store": "annual_reports", "label": "Annual Report 2026", "ref": "ar.txt",
+           "text": "Our products are built on public key infrastructure and encryption; we sell digital signature "
+                   "certificate solutions to banks and customers. " + "The year was steady. " * 30}
+    monkeypatch.setattr(C, "documents", lambda sym: [dict(doc)] if sym in ("PKICO", "NOBODY") else [])
+    monkeypatch.setattr(C, "filing_documents", lambda sym, rows: [])
+    monkeypatch.setattr(C, "filings_by_symbol", lambda: {})
+    loose = C.supporting_passages("PKICO", CYBER)
+    assert len(loose) == 1 and loose[0]["supporting_only"] and "public key infrastructure" in loose[0]["text"]
+    assert C.supporting_passages("EMPTY", CYBER) == []
+    docs = {"name": 1, "annual_reports": 2}
+    evidence = {"PKICO": _ev("PKICO", "Pki Co Ltd.", docs=docs), "NOBODY": _ev("NOBODY", "Nobody Ltd.", docs=docs),
+                "SILENT": _ev("SILENT", "Silent Ltd.", docs=docs)}
+    monkeypatch.setattr(C, "universe", lambda: {s: {"company": e["company"], "industry": ""} for s, e in evidence.items()})
+    asked = []
+
+    def model(prompt):
+        asked.append(re.search(r"COMPANY: .*\((\w+)\)", prompt).group(1))
+        return json.dumps({"membership": "pure play", "what_it_sells": "PKI software.", "share_of_business": "not stated",
+                           "why": "It sells it.", "confidence": "high",
+                           "evidence": [{"passage": 1, "quote": "we sell digital signature certificate solutions to banks"}]})
+    know = {"status": "ok", "named": {"PKICO": {"what": "PKI."}, "SILENT": {"what": "Something."}}}
+    res = I.identify(CYBER, evidence, runner=model, knowledge=know, leads={"PKICO"})
+    assert asked == ["PKICO"], "NOBODY is no lead; SILENT is one but has nothing to read"
+    assert res["rows"]["PKICO"]["tier"] == "pure play" and res["rows"]["PKICO"]["evidence"][0]["label"] == "Annual Report 2026"
+    assert res["rows"]["NOBODY"]["tier"] == "not a member" and res["rows"]["NOBODY"]["shortlisted"] is False
+    silent = res["rows"]["SILENT"]
+    assert silent["tier"] == "not a member" and "none of its stored documents uses the category's terms" in silent["why"]
+
+
+def test_two_lists_never_answer_for_each_other():
+    uni = {"AAA": {"company": "A", "industry": ""}}
+    J._cache()[f"{CYBER.slug}::knowledge::0"] = {"stamp": "other", "answer": {"members": []}}
+    seen = []
+    I.knowledge_sweep(CYBER, uni, runner=lambda p: seen.append(1) or '{"members": []}', key="knowledge-listed")
+    I.knowledge_sweep(CYBER, uni, runner=lambda p: seen.append(1) or '{"members": []}')
+    assert len(seen) == 2
+
+
+def test_the_stores_universe_includes_the_onboarded_companies(tmp_path, monkeypatch):
+    const = tmp_path / "c.csv"
+    const.write_text("nse_symbol,company_name,industry,series,isin,source,mcap_rank\n"
+                     "TCS,Tata Consultancy Services Ltd.,Information Technology,EQ,INE467B01029,both,6\n"
+                     "EMUDHRA,EMUDHRA LIMITED,,EQ,,mcap1250,806\n")
+    reg = tmp_path / "o.csv"
+    reg.write_text("symbol,company_name,exchange,ticker\nTAC,TAC Infosec Limited,NSE-SME,TAC\n"
+                   "526775,VALIANT COMMUNICATIONS LTD.,BSE,VALIANT\nEMUDHRA,eMudhra Limited,NSE,EMUDHRA\n")
+    monkeypatch.setattr(C, "CONSTITUENTS", const)
+    monkeypatch.setattr(C, "ONBOARDED", reg)
+    uni = C.universe()
+    assert list(uni) == ["TCS", "EMUDHRA", "TAC", "526775"]
+    assert uni["TAC"]["source"] == "onboarded" and uni["TAC"]["exchange"] == "NSE-SME" and uni["TAC"]["onboarded"]
+    assert uni["526775"]["company"] == "Valiant Communications Ltd." and uni["526775"]["ticker"] == "VALIANT"
+    assert uni["EMUDHRA"]["source"] == "mcap1250" and uni["EMUDHRA"]["onboarded"], "a constituent stays a constituent"
+    assert uni["TCS"]["exchange"] == "NSE" and "onboarded" not in uni["TCS"]
+    monkeypatch.setattr(C, "ONBOARDED", tmp_path / "none.csv")
+    assert list(C.universe()) == ["TCS", "EMUDHRA"]
+
+
+def test_the_saved_sweep_is_reused_company_by_company(tmp_path, monkeypatch):
+    world = {"AAA": "c1", "BBB": "c1"}
+    monkeypatch.setattr(C, "universe", lambda: {s: {"company": s, "industry": ""} for s in world})
+    monkeypatch.setattr(C, "fingerprints", lambda syms: {s: world[s] for s in syms})
+    swept = []
+
+    def sweep(cat, symbols=None, workers=4, progress=None):
+        swept.append(sorted(symbols))
+        return {s: {"symbol": s, "v": world[s]} for s in symbols}
+    monkeypatch.setattr(C, "sweep", sweep)
+    assert set(A.load_sweep(CYBER, tmp_path, None, False)) == {"AAA", "BBB"} and swept == [["AAA", "BBB"]]
+    A.load_sweep(CYBER, tmp_path, None, False)
+    assert len(swept) == 1, "nothing changed: nothing is read"
+    world["BBB"] = "c2"                      # a new annual report arrived
+    world["TAC"] = "c1"                      # a company was onboarded
+    ev = A.load_sweep(CYBER, tmp_path, None, False)
+    assert swept[-1] == ["BBB", "TAC"] and ev["BBB"]["v"] == "c2" and set(ev) == {"AAA", "BBB", "TAC"}
+    assert set(A.load_sweep(CYBER, tmp_path, ["AAA"], False)) == {"AAA"} and len(swept) == 2, "a narrower run reads nothing new"
+    A.load_sweep(CYBER, tmp_path, None, True)
+    assert swept[-1] == ["AAA", "BBB", "TAC"], "--resweep reads everything again"
+    other = CAT.Category("Cyber security", {"strong": ["cyber security", "new term"]}, "curated")
+    A.load_sweep(other, tmp_path, None, False)
+    assert swept[-1] == ["AAA", "BBB", "TAC"], "a changed definition invalidates the saved sweep"
+
+
+def test_a_companys_fingerprint_follows_its_documents(tmp_path, monkeypatch):
+    for name in ("CALLS", "REPORTS", "DECKS"):
+        monkeypatch.setattr(C, name, tmp_path / name)
+        (tmp_path / name).mkdir()
+    monkeypatch.setattr(C, "overview_text", lambda s: "")
+    a = C.fingerprint("TAC", 0)
+    (tmp_path / "REPORTS" / "TAC").mkdir()
+    (tmp_path / "REPORTS" / "TAC" / "Annual_Report_2026.txt").write_text("text")
+    b = C.fingerprint("TAC", 0)
+    c = C.fingerprint("TAC", 12)
+    (tmp_path / "CALLS" / "TAC.pdf").write_bytes(b"%PDF")
+    d = C.fingerprint("TAC", 12)
+    assert len({a, b, c, d}) == 4 and C.fingerprint("TAC", 12) == d
+
+
+def _discovery():
+    return {"ran": True, "listed": 5088, "onboarded": ["TAC", "526775"], "deferred": ["LATER"], "onboard_status": "ok",
+            "not_listed": [{"name": "Prama Tech", "why": "not found on the NSE or BSE lists"}],
+            "rows": {
+                "AAA": {"symbol": "AAA", "company": "Aaa Ltd.", "exchange": "NSE-SME", "routes": ["name", "knowledge"],
+                        "in_stores": True, "tier": "pure play",
+                        "onboarding": {"profit_loss": "ok: x", "concalls": "none: no_concalls_listed",
+                                       "annual_reports": "ok: 1 report(s)", "presentations": "none listed",
+                                       "filings": "ok: 12 filing(s)"}},
+                "526775": {"symbol": "526775", "company": "Valiant Communications Ltd.", "exchange": "BSE",
+                           "routes": ["nominated"], "in_stores": True, "tier": "not a member",
+                           "onboarding": {"profit_loss": "none: no_screener_page", "concalls": "", "annual_reports": "",
+                                          "presentations": "", "filings": "none: no NSE feed"}},
+                "LATER": {"symbol": "LATER", "company": "Later Ltd.", "exchange": "BSE-SME", "routes": ["knowledge"],
+                          "in_stores": False, "tier": "", "onboarding": {}},
+                "BBB": {"symbol": "BBB", "company": "Bbb Ltd.", "exchange": "NSE", "routes": ["knowledge"],
+                        "in_stores": True, "tier": "core segment", "onboarding": {}}}}
+
+
+def test_the_report_shows_where_the_search_looked_and_what_became_of_each_lead(tmp_path):
+    run = _run()
+    run["identification"]["discovery"] = _discovery()
+    run["facts"][0].update(exchange="NSE-SME", outside_constituents=True)
+    md = R.render_report(run, tmp_path)
+    assert "listed companies searched for leads: 5,088" in md
+    assert "**Where the search looked.**" in md and "**4** leads" in md and "**2** of them had no document on file" in md
+    sec = md[md.index("### Leads from beyond the stores (3)"):md.index("### The second route")]
+    assert "| AAA — Aaa Ltd. | NSE Emerge (SME board) | its own name, the reading model's knowledge | " \
+           "statements, annual reports, filings | pure play |" in sec
+    assert "| 526775 — Valiant Communications Ltd. | BSE only | put forward | nothing found | not a member |" in sec
+    assert "| LATER — Later Ltd. | BSE SME board | the reading model's knowledge | not fetched | not in the stores |" in sec
+    assert "BBB — Bbb Ltd." not in sec, "a lead that was already in the stores is not 'beyond' them"
+    assert "Leads not fetched in this run: LATER" in sec and "Prama Tech (not found on the NSE or BSE lists)" in sec
+    assert "*Listing:* NSE Emerge (SME board) — outside the NiftyTotalMarket constituents" in md
+    assert "onboard_companies.py" in md[md.index("## 6."):]
+    assert not JARGON.search(md), JARGON.search(md)
+
+
+def test_a_mechanical_run_says_how_many_it_placed_without_the_model(tmp_path):
+    rows = {"AAA": _row("AAA", "likely member (mechanical)", basis="mechanical", evidence=[]),
+            "MAYBE": _row("MAYBE", "possible member (mechanical)", basis="mechanical", evidence=[])}
+    md = R.render_report(_run(rows=rows, records={"AAA": _record()}), tmp_path)
+    assert "The reading model was not run for 2 of them: **1** is listed as a likely member" in md
+    assert "**1** is left as possible" in md and "### Possible members the model did not read (1)" in md
+
+
+def test_a_run_without_the_wider_search_says_nothing_of_it(tmp_path):
+    md = R.render_report(_run(), tmp_path)
+    assert "Where the search looked" not in md and "Leads from beyond the stores" not in md
+
+
+def test_a_failed_fetch_is_reported(tmp_path):
+    run = _run()
+    run["identification"]["discovery"] = {**_discovery(), "onboard_status": "failed: timed out"}
+    assert "*The fetch did not complete: failed: timed out.*" in R.render_report(run, tmp_path)
+
+
+def test_a_bse_only_company_is_priced_under_its_bse_ticker(monkeypatch):
+    seen = []
+
+    def run(argv, **kw):
+        seen.append(argv)
+        return types.SimpleNamespace(returncode=0, stderr="", stdout=json.dumps(
+            {"meta": {"fetched": 1}, "records": [{"symbol": "526775", "status": "ok"}]}))
+    monkeypatch.setattr(B.subprocess, "run", run)
+    out = B.darvas(["526775", "TAC"], fetch=True, tickers={"526775": "VALIANT.BO", "OTHER": "X.BO"})
+    assert seen[0][seen[0].index("--tickers") + 1] == "526775=VALIANT.BO"
+    assert out["companies"]["526775"]["status"] == "ok"
+    B.darvas(["TAC"], fetch=False, tickers={"526775": "VALIANT.BO"})
+    assert "--tickers" not in seen[1] and "--fetch" not in seen[1]
+
+
+def test_stored_sibling_reports_are_written_only_where_missing(tmp_path, monkeypatch):
+    monkeypatch.setattr(B, "QUALITY", tmp_path)
+    monkeypatch.setattr(B, "MGMT_OUT", tmp_path / "m")
+    monkeypatch.setattr(B, "SPIN_OUT", tmp_path / "s")
+    (tmp_path / "TAC_analysis.md").write_text("already there")
+    ran = []
+
+    def run(argv, **kw):
+        ran.append(Path(argv[1]).parts[-3])
+        if "ComparisonSkill" in argv[1]:
+            return types.SimpleNamespace(returncode=1, stderr="no one-year data", stdout="")
+        Path(argv[-1]).write_text("report")
+        return types.SimpleNamespace(returncode=0, stderr="", stdout="")
+    monkeypatch.setattr(B.subprocess, "run", run)
+    res = B.ensure_reports("TAC")
+    assert ran == ["ComparisonSkill", "StockToIndexPriceEarningsRatio"], "the analyst's report was on file"
+    assert res == {"comparison": "failed: no one-year data", "stock_to_index": "written"}
+    assert (tmp_path / "TAC_analysis.md").read_text() == "already there"
+    assert set(B.stored_reports("TAC")) == {"analysis", "stock_to_index"}
+
 # --------------------------------------------------------------- the report
 
 def _analyst(score=63, grade="Decent"):
@@ -569,7 +902,7 @@ def test_management_and_spin_summaries_name_what_happened():
         {"group": "CFO", "seat": "CFO", "outgoing": "C", "incoming": "D", "status": "effective"}],
         "ownership": [{"verdict": "none"}, {"verdict": "change_of_control", "status": "in progress"}], "history": []})
     assert m["summary"] == "MD & CEO: A → B (effective); 1 CFO change; change of control (in progress)"
-    assert R._mgmt_facts({"covered": False})["summary"] == "not in the skill's run"
+    assert R._mgmt_facts({"covered": False})["summary"] == "outside the skill's universe"
     s = R._spin_facts({"situations": [{"kind": "demerger", "confidence": "confirmed", "stage": "exchange_noc"},
                                       {"kind": "merger", "confidence": "other", "stage": "announced"}],
                        "call_mentions": [{"tone": "forward"}, {"tone": "backward"}], "offerings": []})

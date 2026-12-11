@@ -1,0 +1,335 @@
+
+=== page 1 ===
+EL/SEC/2024-25/ 50 
+July 31, 2024 
+Corporate Relationship Department  
+BSE Limited  
+1st Floor, New Trading Ring Rotunda  
+Building, P J Towers, Dalal Street, Fort, 
+Mumbai - 400 001 The Manager , Listing Department  
+National Stock Exchange of India Limited 
+"Exchange Plaza', C-1, Block G, 
+Bandra-Kurla Complex, Bandra (E),  
+Mumbai - 400 051 
+Script Code:  543533 Symbol:  EMUDHRA 
+Dear Sir/Madam,  
+Sub: Earnings Presentation on the financial results of Q1 for FY 2024-25 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 
+2015, please find enclosed herewith a copy of the Earnings Presentation of the financial results of 
+the Company for the quarter ended June 30, 2024 that will be circulated to the Investors/ Analysts 
+for the Earnings Call scheduled on July 31, 2024. 
+This is for your information and records. 
+Thanking you  
+Yours faithfully,  
+For eMudhra Limited 
+Johnson Xavier 
+Company Secretary & Compliance Officer 
+Membership No. A28304 
+Encl: As Above. 
+=== page 2 ===
+www.eMudhra.com
+July 202 4Q1 FY 2025
+Investor
+Presentation
+Enabling Enterprise Transition to Zero Trust
+=== page 3 ===
+Table of Contents
+1
+2Q1 FY2025 Financial Performance and Business Update
+3eMudhra Business Overview
+Financials
+=== page 4 ===
+1 Q1 FY2025 Financial Performance and Business Update
+=== page 5 ===
+Healthy growth led by Enterprise Solutions and Services; expansion into new markets
+4Q1 FY2025 Performance Highlights
+Total Income
+Rs. 950.2 Mn
++ 17.7% YoY
+EBITDA
+Rs. 294.5 Mn
++ 19.0% YoY
+31.0% Margins
+*adjusted for ESOPRevenue  growth  driven by growth  in 
+Enterprise solutions,  upselling  into 
+existing  customers
+EBITDA  and PAT margins  maintained  
+despite  increased sales  and marketing  
+expenditureNet profit
+Rs. 182.0 Mn
++ 11.1% YoY
+19.2% Margins
+=== page 6 ===
+eMudhra continues to see growth momentum both domestically and globally across 
+cyber security and digital transformation
+5Q1 FY2025 Performance Highlights
+(Rs. Mn) Revenue Mix
+ (Enterprise Solutions & Services vs 
+Trust Services)
+Revenue Mix by GeographyEnterprise Solutions
+•The total  count  of enterprise  partners  for India  stood  at 345 and 
+global  stood  at 306
+•The total count  of enterprise  Customers stood  at 944
+•New market expansion  in Philippines  and Malaysia
+Trust  Services
+•The total count  of Channel  Partners grew  to 1,20,974
+•Retail customers count  grew  to 3,62,217
+•Trust service  business  saw dip in revenue  through  channel  as 
+a result  of anticipated  business  model  change  of selling to end 
+customers and treating  partners  as referral partners
+•Retail trust services grew   in line with historical trends583715 678215282246
+Q1 FY24 Q4 FY24 Q1 FY25
+Enterprise Solutions Trust Service
+298449374500548550
+Q1 FY24 Q4 FY24 Q1 FY25
+India Revenue Global Revenue
+=== page 7 ===
+6 eMudhra Confidential and ProprietaryeMudhra track record of delivering consistent growth driven by growth in enterprise solutions 
+both in India and overseas, complemented by growing professional services revenue
+(Rs. Mn) Q1 FY2025 Financial Highlights
+797997924
+Q1 FY24 Q4 FY24 Q1 FY25EBITDA
+164212
+182
+Q1 FY24 Q4 FY24 Q1 FY25Profit after Tax Revenue From Operations
+248363
+295
+Q1 FY24 Q4 FY24 Q1 FY25
+=== page 8 ===
+7Key Project Wins
+Deal win for eSignature workflows and services in the Education  sector  including digital  transformation  for a large 
+State  university  board in US Midwest
+Implementation of PKI stack for a product  company  developing technology  for the Gaming Industry  in USA
+Rollout  of eSignature workflow  for a large hospitality  chain in Philippines Implementation of bank wide digital transformation using eSignatures for a large Bank in QatarRollout  of eSignature based workflows for a large eGovernment  project  in Kenya
+Acquisition of many  new clients  for integrated  eSign  and eStamping in India for lending  workflows across NBFC’s,  
+Small  Finance Banks
+=== page 9 ===
+8Other Business Highlights
+Acquisition of Two95 International  to expand professional  services and for market  access into a new customer  base
+Establishment of local market presence in Philippines and Malaysia in Asia PacificAppointment  of Carmine Auletta  as Head of Europe to expand into the European marketsSigning of global partnership agreement with Tech Mahindra to sell cybersecurity and eSignature offerings
+=== page 10 ===
+2 Business Overview
+=== page 11 ===
+“Identity” and “Security” are central in Enterprise Transition to Zero Trust
+10Data/
+DocumentsAPI/ 
+Microservices
+Digital
+AssetsApplicationsAuthorization/Signing
+Users
+Applications
+Devices
+PKI/Digital Certificates enable highly secure 
+way of exchanging data/documents with 
+granular access controleMudhra is a “One Stop Shop” solution provider in 
+deploying PKI for enabling enterprise transition to Zero Trust
+Sell emSigner  solution to enterprises for using  
+eSignature/digital  signature  workflows for paperless  
+transformation
+Sell emCA  solution to enterprises  and others  for  setting up 
+a certifying  authority  to issue  digital  signature  certificates
+Sell emDiscovery for discovering  certificates across  IT 
+infrastructure, renewal  and automatic  provisioningLargest  CA in India  to issue individual/organization  digital  signature  
+certificates and offer eSign
+Issue SSL certificates as a service globally  under  our brand  emSign
+Sell emAS for authentication, identity and access 
+managementTrust Services
+Paperless Transformation
+Cyber Security
+Legacy forms of authentication (passwords 
+etc) and physical way of exchanging 
+documents are insecure
+Access Control
+Note:
+1.Being rebranded as Secure PASS2.Being rebranded as Certinext21
+=== page 12 ===
+“Traceability” and “Verifiability” are driving use of Identity backed Digital Signatures 
+for paperless transformation
+11
+Identity is embedded into the digital certificate; platform allows 
+easy configuration of complex workflows for any processAI enabled document processing
+Roadmap involves extensive use of AI/Gen AI to automate identity 
+vetting, document signature process, understand risk and extract data to enable straight through processingemSigner  offers Enterprise grade digital signature workflow 
+capabilities with a global digital trust service backbone at 
+competitive pricing
+Focus on integrating Digital ID and evidentiary proof into the digital certificate for highest level of assurance
+Significant industry specific capabilities for Banking, Fintech, 
+Insurance and Pharma including KYC verification/liveness, 
+form builder, API integrations, hybrid data storage, eStamping 
+etc
+On-prem/private cloud deployments/partnerships for regulated 
+industries
+=== page 13 ===
+Cyberthreats, Data breaches and data privacy are driving adoption of strong 
+authentication, access and encryption solutions
+12Integrated Certificate Lifecycle Mgmt
+Roadmap involves providing comprehensive capabilities around use 
+and management of certificates with out of the box support for integrations for a wide range of devices, servers etc
+Access Control and Security
+Data Privacy and Encryption
+Automation and OrchestrationemAS/emCA/emDiscovery  offer a powerful suite of solutions 
+for enabling strong authentication and access control using PKI
+Extensive capabilities for auto discovery, renewal and 
+provisioning across public and private trust services
+Proven large scale deployments in Banking, eGovernance, 
+ePassports, IoT catering to millions of users and devices
+Support for multiple types of protocols, API data exchange 
+formats, keys and algorithms
+=== page 14 ===
+13Our solutions power mission critical applications
+Enterprise wide paperless 
+transformation with eSign/eStamping in BFSI and Capital Markets
+National PKI infrastructure rollout for a country in Africa
+Roll out of PKI infrastructure for setup of commercial CA for a large private sector corporate in IndonesiaIntegrated Identity and Access Management for a very large public sector Bank
+Private PKI deployment in USA for internal IT infrastructure security
+eSignature roll out for a large urban development authority in Kingdom of Saudi ArabiaEncryption and Key Management for secure communications for a Defense Agency in India
+Deployment of IoT certificate management platform for a large global car manufacturer
+Roll out of Certificate Lifecycle Management for Banks, Stock Exchange and IT service providers
+=== page 15 ===
+14Customer Engagement Lifecycle
+Volume based
+Based on # of 
+documents/envelopes or 
+certificatesFlexible Pricing Models
+User  Based
+Based on # of active users 
+on platformPerpetual/Term 
+Licensing
+with AMC typically at 15 -20% 
+of license value for period 
+typically from 3 -5 yearsYearly Billing
+In some cases quarterly 
+billing; with prepaid and post -
+paid options“Land” and “Expand” strategy
+Enter with one use case –  
+multifactor authentication 
+or paperless transformation 
+of departmental workflow
+•Augment use cases for Single Sign On/PKI based access management through additional 
+licenses/professional services
+•Roll out paperless 
+transformation for more departments Cross -sell/upsell to augment 
+use cases for PKI or Paperless Transformation
+Drive transition to Zero Trust for Cybersecurity; Enterprise Wide 
+Adoption of Digital Signatures for 
+Paperless TransformationYear 1
+Year 3Year 2Year 2
+Value Differentiators
+Proven deployments for high 
+scale and performance
+Robust global support with 
+in-house professional 
+services Recognized enterprise grade 
+capabilities at competitive 
+pricingStrong focus on security 
+backed by accreditations 
+/certifications
+=== page 16 ===
+15Partnerships and Thought Leadership 
+Platform
+Integrations
+System
+Integrator
+Partnerships
+Regional
+Resellers
+Global
+Memberships
+
+=== page 17 ===
+16Awards and Accolades
+- 2023
+eMudhra has been  accepted  by IGTF  as an 
+Authentication Provider , making  it one of the 
+only five commercial  Certifying  Authorities  to 
+achieve this milestone  after review  and audit  by 
+the Asia-Pacific  Policy  Management  Authority 
+of the IGTF .
+eMudhra is Certified as a “Great Place 
+to Work” second time in a row- DEC 2023
+ eMudhra recognized as 'Enterprising 
+Company  of the Year  2023'  by 
+Enterprise WorldeMudhra gets mentioned asaLightweight CLM
+Example Vendor inthe 2024 Gartner® report
+Effectively Manage Your Organization's
+Certificates- FEB 2024
+eMudhra gets mentioned asaRepresentative
+Vendor inthe2023 Gartner® Market Guide for
+User Authentication- AUG 2023
+4.3 rating  on Gartner  Peer  Insights  for emSigner , 
+eMudhra mentioned as a Strong Performer in 
+Gartner®  Peer  Insights
+ /Voice  of Customer' : 
+Electronic  Signature  Report  for the Asia/Pacific  
+Region- JAN 2024
+eMudhra wins Excellence in IT/ITES  
+at ET Business Awards 2024
+eMudhra honoured as 'Emerging  IT 
+Company  of the Year'  at Business  
+Icon Awards 2023
+eMudhra earns  "Award  of Excellence"  
+at Aegis  Graham  Bell Awards  for 
+emSigner  in Corporate Banking
+eMudhra named  among  top 200 
+companies  at Forbes India  
+#DGEMS 2023
+=== page 18 ===
+A 
+quick video 
+overview of 
+how our 
+products 
+work
+*emDiscovery  is being rebranded as Certinext
+  emAS is being rebranded as SecurePass*
+*
+=== page 19 ===
+3 Financials
+=== page 20 ===
+19Consolidated Statement of Profit and loss
+(Rs. Million) Q1 FY2025 Q1 FY2024Y-o-Y
+Q4 FY2024Q-o-Q
+FY2024
+Growth(%) Growth(%)
+Total Income 950.2 807.3 17.7% 1,031.0 (7.8)% 3,800.4
+Gross Margin 631.0 595.0 6.1% 719.1 (12.2)% 2,576.4
+Gross Margin (%) 66.4% 73.7% 69.7% 67.8%
+EBITDA 294.5 247.5 19.0% 363.0 (18.9)% 1,164.8
+EBITDA (%) 31.0% 30.7% 35.2% 30.6%
+PAT 182.0 163.7 11.1% 212.0 (14.2)% 763.5
+PAT (%) 19.2% 20.3% 20.6% 20.1%
+Basic EPS (INR) 2.20 2.07 6.3% 2.62 (16.0)% 9.74
+Diluted EPS (INR) 2.16 2.00 8.0% 2.57 (15.9)% 9.50
+=== page 21 ===
+Disclaimer and Contact Information
+20Disclaimer
+This presentation contains  statements  that are “forward  looking  statements”  including,  but without  limitation,  statements  relating  to the 
+implementation of strategic  initiatives,  and other  statements  relating  to “eMudhra ” future  business  developments  and economic  
+performance.  While  these  forward -looking  statements  indicate  our assessment  and future  expectations  concerning  the development  of our 
+business,  a number  of risks,  uncertainties  and other  unknown  factors could  cause actual  developments  and results  to differ  materially  from 
+our expectations .
+These factors  include,  but are not limited  to, general  market,  macro -economic,  governmental  and regulatory  trends,  movements  in currency  
+exchange  and interest  rates,  competitive  pressures,  technological  developments,  changes  in the financial  conditions  of third parties  dealing  
+with us, legislative  developments,  and other  key factors that could  affect  our business  and financial  performance .
+eMudhra undertakes  no obligation to publicly  revise  any forward-looking  statements  to reflect  future / likely  events  or circumstances .
+For further  information  please  contact :
+eMudhra  Limited
+Kaushik  Srinivasan
+Kaushik@eMudhra .com 
+Contact : +080 4848  4041Churchgate  Partners
+Chetna Patil / Anvita Raghuram 
+eMudhra@churchgatepartners.com   
+Contact: +91 22 6169 5988
+=== page 22 ===
+Amsterdam
+Bengaluru
+Bogota
+Dubai
+Jakarta
+New Jersey
+SingaporeeMudhra enables enterprises and consumers to engage, exchange information and transact securely, efficiently and with enhanced customer experience. 
+© Copyright 2020 eMudhra Ltd.Corporate Office:
+ClN - U72900KA2008P1C050368
+No.56, Sai Arcade, 3rd Floor, 
+Outer Ring Road, Devarabeesanahalli , 
+Bengaluru -  560103

@@ -1,0 +1,474 @@
+
+=== page 1 ===
+ 
+May 15, 2025  
+ 
+BSE Limited       National Stock Exchange of India Limited  
+Sir Phiroze Jeejeebhoy Towers                 Exchange Plaza, 5th Floor,  
+Dalal Street, Fort,      Plot No. C -1, Block G  
+Mumbai – 400 001      Bandra Kurla Complex,  
+Security Code: 532628      Mumbai – 400 051   
+       Scrip code: 3IINFOLTD  
+Dear Sir/ Madam,  
+ 
+ Sub:  Presentation of Analyst/ Institutional Investor Meeting(s)  
+ 
+In continuation to our letter dated  May 09, 2025, regarding intimation of Investor Call scheduled to be held 
+Friday i.e., May 1 6, 2025  at 3:30 p.m. (IST) ,please find enclosed herewith Investor presentation in relation 
+to financial results  for quarter  and year  ended March 31,2025 . 
+ 
+You are requested to take the same on record.  
+  
+ 
+Thanking you.  
+ 
+Yours faithfully,  
+For 3i Infotech Limited                                                                  
+                                                                                           
+ 
+ 
+Varika Rastogi                                                                              
+Company Secretary    
+ 
+Encl: As Above  
+ 
+=== page 2 ===
+Investor 
+Presentation 
+Q4FY25
+15th May 2025
+=== page 3 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  2
+Table of Content
+Company Overview 03
+Financials 15
+5 Years Strategic Roadmap 20
+=== page 4 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  3Company Overview
+=== page 5 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  4
+Modernizing apps | Automation | Analytics
+Using emerging technology for intelligent insights
+Addressing security & efficiency from core to edgeElevating businesses safely to cloud4500 +
+EmployeesRs.725.8 Cr
+Revenue ofFY25250+
+Global Active Clients
+'Aspirant’ byEverest Group initsPEAK Matrix® in
+▪Digital Transformation Services forMid-market Enterprises 2024
+▪Application Management Services 2024 ,2025
+▪Application Automation Services Assessment 2023
+▪Cloud Services inInsurance 2023
+‘Major Contender’ byEverest Group initsPEAK Matrix® in
+▪Next-Generation Quality Engineering Services 2024
+▪Banking, Financial Services, andInsurance (BFSI) ITServices 2025
+Featured in Gartner’s Market Guide , 2023 for 
+▪Leveraging Latest Technologies toAutomate Applications Testing –Flexib +
+▪Representative Vendor forHigher Education Student Information Systems -NuRe Campus
+▪Oracle Cloud Infrastructure Professional and Managed Services
+▪Vendor Identification Toolkit for Cloud ERP, CRM, and HCM Implementation Service ProvidersBORN OUT OF A BANK
+5+ COUNTRIES
+
+=== page 6 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  5A leading next -generation technology services firm, excelling in providing a comprehensive range of cutting -edge solutions 
+and unmatched services that distinguishes us in the industry. 
+Products Steady Revenue 
+Q4FY25Revenue Rs.187.0 Cr
+FY25 Revenue Rs.725.8 Cr
+Headcount –4552
+Women Employees –22.8%
+Attrition –17.9
+(Annualised FY25)Clientele
+250+ Global Clients
+Recognition
+Book Value
+Rs.18.09
+=== page 7 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  6Journey so far…
+1993
+Born out of ICICI Bank 
+Limited
+1999
+Started IT services 
+business for external 
+customers 
+2002
+ICICI divested majority 
+stake
+2005
+Initial Public Offering 
+with listing on NSE & 
+BSE2006
+Issued FCCB of US$50 
+million with
+listing on the Singapore 
+Stock Exchange
+2007
+Achieved 1:1 revenue mix 
+between products and 
+services
+Crossed consolidated 
+revenue mark of Rs
+1,000Cr
+2008 -10
+Pursued multiple 
+acquisitions across the 
+globe using LBO2011
+Company went into debt 
+restructuring
+2014
+Partnership with 
+CRMnext
+Bagged the
+‘Best Innovative IT 
+Company of the Year’ 
+awardCompleted products 
+business transfer to 
+Apax Partners at ~Rs
+1,000 Cr valuation
+3iInfotech hasturned
+tobeacore services & 
+solutions offering 
+company
+Invested in the 
+Sovereign Cloud in 
+Malaysia
+Invested in 
+Education 
+Technology Platform 
+“NuRe Campus”Won first B2B2C deal 
+from RailTel (Indian 
+Railways)
+Won Oracle 
+Transformation Project 
+from a large general 
+insurance company in 
+India
+In-house development 
+of new age products
+Stake Dilution in NuRe
+MediaTech
+Returned to profitability 
+in FY25
+Closure of legacy issues
+Optimization of legal 
+entities
+
+=== page 8 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  7Offering Stack
+ENGAGEMENT MODELS
+Time & Material | Fixed Price Project | Outcome LinkedMAJOR INDUSTRIES
+BFS | Insurance | Government | Manufacturing
+PROFESSIONAL SERVICES PROVIDED ACROSS
+DOMAIN & TECHNOLOGY PEOPLE DEPLOYMENT ACROSS ALL LOB’S
+INFRASTRUCTURE SERVICES
+ APPLICATION, AUTOMATION , ANALYTICS, AI
+ BUSINESS PROCESS SERVICES
+▪Application Development, Modernization & Support
+▪Data Operations/Transformation –BI & Analytics▪T&M –Voice & Non Voice
+▪Registrar & Transfer Agent (RTA) Services▪Hybrid IT Managed Services 
+Server | NW | Storage | DB | EUS | NOC | SOC
+▪Multi Vendor Services
+▪Digital First Testing & Automation ( Flexib +)
+▪AI use cases including Gen AI▪Digital BPO –Sales, Service
+▪Back Office Operations & Automation▪CSP & Managed Service Provider
+▪Cloud Observability & Optimization
+▪SASE & Cybersecurity ServicesManage
+Modernize
+=== page 9 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  8
+Cloud -based solution
+Ensures secure internet and web gateway
+Protects users accessing SaaS apps and 
+websites
+Safeguards internet connectivityPlatform for Functional and Non -functional 
+automation
+Auto scheduling of Tests
+Test early & Test repeatedly to reduce the 
+time to market
+Cloud -based Enterprise Automation 
+System for higher education institutions
+Streamlines key processes from application 
+to learning to exams to results
+Modules cater to courses, faculty, students 
+and support staffIntegrates risk management, compliance, 
+and ESG goals in enterprise operations
+Collaboration module and integrated 
+DMS replace spreadsheets and manual 
+processes, enabling focus on high -value 
+activitiesSecured Access Service Edge
+Governance Risk & complianceTest management & Automation
+
+=== page 10 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  9Legacy > EOL > Modernize  | Move 
+app from Data Centre > CloudLegacy > EOL > Modernize
+Move app from Data Centre > Cloud
+Business Process AutomationInfrastructural Data > ETL > DW > 
+Dashboard > BI & Enterprise 
+ReportingSmart human in the loop > 
+Humanoid > Interaction driven 
+experiences
+PEOPLE | PROCESS | TECHNOLOGY
+Voice –Sales, Customer Experience
+Digital Back -office Operations
+Registrar & Transfer Agency Services
+BI, Reporting, 
+Analytics & AIAI Use Cases
+Interaction Analytics
+Demand ForecastingData 
+Warehouse 
+Services
+Application Development, Modernization & MaintenanceDigital First 
+Testing AutomationAutomated Enterprise
+Governance
+Foundational Infrastructure 
+Transformation
+SASE, SOC, VAPT, 
+vCISOCloud CoE
+Migration | Management | 
+OptimizationEfficiencies | Reduction of TCO | Increased AgilityEnterp rise Automation
+Universities
+
+=== page 11 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  10
+BANKING
+INSURANCE
+GOVERNMENTMANUFACTURING
+ FINANCE
+
+=== page 12 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  11
+Values & 
+Aspirations
+Our Purpose
+Enabling Transformation That's Agile, 
+Secure, and Intelligent in A Digital -
+First Future 
+At 3i Infotech, we are dedicated to consistently 
+maximizing your digital potential, helping you achieve 
+tangible results. Our innovative solutions and expert 
+guidance are crafted to bring your vision to life.
+Heart Over
+HypeInvent with
+Purpose 
+Together,
+We Go Further Foundations
+FirstBuilt to Bounce 
+Back Own the
+Outcome
+=== page 13 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  12
+Our Differentiators
+Outcome based 
+partnership linked to 
+business KPIs
+Alignment of business & 
+process objectives -fix the 
+process before fixing the 
+technology
+Microservices, SASE, AI, 
+ML, Generative AI, 
+Cloud Observability & 
+Optimization
+Leverage clients existing 
+investments, achieve 
+interoperability and 
+compatibility
+Providing right skilled 
+and borderless future 
+ready workforce
+Understanding of 
+people, culture & 
+business environments 
+across all continents
+“Try & Buy” flexibility
+“No Capex only Opex ”
+“Pay As You Go” model
+
+=== page 14 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  13
+Acting Group Chief 
+Executive Officer
+Senior VP & Global 
+Practice Head –Cloud 
+First
+Business Head –
+Business Process 
+Services
+Senior VP & Global 
+Delivery Head
+Business, Sales and Delivery
+Chief Growth 
+Officer
+Business Head –
+USA
+VP–Chief Technology 
+Officer
+Senior VP –HR
+Acting Chief Financial 
+Officer
+VP–Risk & 
+Governance & Chief 
+Risk Officer
+Corporate
+VP-Company Secretary 
+Secretarial
+=== page 15 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  14
+INFRASTRUCTURE SERVICES
+Application, Automation , Analytics (AAA)
+Business Process Services (BPS)
+Complementing AAA + BPS
+
+=== page 16 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  15Financials
+=== page 17 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  16OPERATING REVENUE EBITDA PAT
+197.0 
+181.4 187.0 
+Q4FY24 Q3FY25 Q4FY25-38.811.7 16.0 
+Q4FY24 Q3FY25 Q4FY25-99.917.3 26.9 
+Q4FY24 Q3FY25 Q4FY25
+3.1% 36.7% 55.5% QoQ
+=== page 18 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  17OPERATING REVENUE EBITDA PAT 
+(59.6)36.7 
+FY24 FY25(313.6)25.3 
+FY24 FY25813.9
+725.8
+FY24 FY25
+=== page 19 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  18
+Q4FY25 Q3FY25QoQ 
+GrowthQ4FY24YoY 
+GrowthFY25 FY24YoY 
+Growth
+Revenue from Operations 187.0 181.4 3.1% 197.0 -5.1% 725.8 813.9 -10.8%
+Other Income 5.8 4.1 0.8 15.7 3.3
+Total Income 192.8 185.5 3.9% 197.8 -2.5% 741.5 817.2 -9.3%
+EBITDA 16.0 11.7 36.8% -38.8 36.7 -59.6
+PBT before exceptional item 6.3 18.5 -65.9% -47.1 11.6 -62.6
+PBT after exceptional item 6.3 18.5 -65.9% -98.9 11.6 -299.3
+PAT 26.9 17.3 55.5% -99.9 25.3 -313.6
+EBITDA Margin 8.6% 6.4% -19.7% 5.1% -7.3%
+PBT Margin before exceptional item 3.4% 10.2% -23.9% 1.6% -7.7%
+PBT Margin after exceptional item 3.4% 10.2% -50.2% 1.6% -36.8%
+PAT Margin 14.4% 9.5% -50.7% 3.5% -38.5%
+EPS (INR) Basic & Diluted EPS (INR) 1.6 1.0 -5.9 1.5 -18.6Particulars 
+Margin (%)Revenue
+(INR Cr)
+Margins 
+(INR Cr)*EBITDA & PAT turned positive in FY25
+=== page 20 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  19LOB Industry Region
+61%68% 70%26%21%19%14% 11% 11%
+Q4FY24 Q3FY25 Q4FY25
+AAA IS BPS38% 40%34%25%25% 37%9% 7%7%8% 9%1%9% 6% 7%11% 13% 13%
+Q4FY24 Q3FY25 Q4FY25
+BFS IT Government
+Insurance Mfg. & FMCG Others41% 41%46%45% 44%43%12%12%7%2% 4% 3%
+Q4FY24 Q3FY25 Q4FY25
+US India MEA APAC
+Note: AAA -Application, Automation, Analytics; IS –Infrastructure Services; BPS –Business Process Services
+MEA includes KSA and the operations in KSA have been closed in Dec -24
+APAC excludes India
+=== page 21 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  205 Years Strategic Roadmap
+=== page 22 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  21FY25
+FY26FY30➢ Weak leadership and lack of direction
+➢ Outdated systems and legacy issues
+➢ Unstable financial performance
+➢ Cash flow constraints
+➢ Geographic complexities➢ Establish a foundation of predictable and 
+consistent financial performance
+➢ Drive ongoing cost efficiency and enhance 
+workforce productivity 
+➢ Elevate delivery excellence through structured, 
+outcome -oriented execution
+➢ Strengthen sales through ongoing product training
+➢ Creation ofstrong sales engine to achieve growth
+➢ Drive cross -and up -sell across regions
+➢ Build OEM partnerships for visibility and leads
+➢ Pursue strategic M&A for growth and capability expansion
+➢ Expansion of business in US region with focus on new age 
+technologies
+➢ To offer AI, MLandBlockchain across all service offeringFY24
+➢ Instituted Business restructuring initiatives
+➢ Onboarded a professional management team
+➢ Implemented a new organizational structure
+➢ Realized cost optimization benefits
+➢ Achieved positive EBITDA 
+➢ Turned profitable
+➢ Added 5 0new clientsFY26 to FY30
+=== page 23 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  22AAA BPS IS
+➢Revenue : Rs.150.7 Cr; GM: 12.4%
+➢Enhanced operational efficiency with 
+integrated ITSM and AI Ops
+➢Market Leadership
+Lead IT services in India, UAE & US
+➢Business Growth
+Achieve 20%+ CAGR through account 
+expansion and acquisitions.
+➢High -Margin Offerings
+Scale cloud, security, and AI operations, 
+shifting to outcome -based contracts for higher 
+profit.
+➢Workforce & Innovation
+Maintain <10% attrition with strong R&D, 
+L&D, automation, and CoEs
+➢Financial Strength
+Maintain a debt -free, high -margin model and 
+strengthen financial planning➢Rs.91.5 Cr revenue; GM: 19.0%
+➢High service levels , no audit issues
+➢Market Expansion:
+Grow in US/UAE, expand in Financial Services 
+& CX, scale India ops, embed digital -first
+➢Talent Development:
+Invest in leadership and AI/ML -led training & 
+certification
+➢Margin & Cost Optimization:
+Shift ops to Tier 3/4 cities, launch 
+apprenticeships, reduce attrition, enhance 
+analytics
+➢Operational Excellence:
+Drive AI -led process mining, improve real -time 
+reporting & enable CXO -level insights➢Largest revenue contributor
+➢Rs.483.0 Cr revenue (67% of total); GM: 
+14.9%
+➢Business Growth & Customer Engagement:
+Strengthen connects and expand BFSI via 
+AI/ML, RPA, and data -driven growth
+➢Capability Building & Talent Strategy:
+Build SME skills, boost pre -sales, reduce 
+vendors, and hire top -tier talent
+➢Workforce Optimization & Retention:
+Optimize deployment, upskill teams, and 
+invest in global talent permits
+➢Technology & Solution Expansion:
+Deepen Salesforce, SAP , Dynamics skills; set up 
+COEs for scaleFY26 STRATEGYFY25 HIGHLIGHTS
+=== page 24 ===
+www.3i -Infotech.com |  © 2025 3i Infotech  |  23
+Focus onexecution andscale all3LOBs
+Strengthen core offerings across theregions (especially North
+America, Middle East)
+New frontiers –AI, Blockchain, IoT, and anextended
+Cybersecurity portfolio
+Improve operational parameters
+Building ofCOE’s, OEM and New age technology partnerships to
+accelerate theGTM strategy
+3X 
+Revenue 
+by
+FY30
+FY25 revenue: Rs.725.8 Crore 
+
+=== page 25 ===
+asia pacific |south asia |north america |middle east |africa |europemarketing@3i -infotech.com
+www.3i -infotech.com
+Corporate Office: 3i Infotech Limited, Tower # 2, 
+Wing E, 6th floor, Nexus Grand Central, Navi Mumbai –400706, Maharashtra, India
+US Office: 3i Infotech Inc.,
+110 Field Crest Avenue, Suite #25, Edison, NJ 08837
+Thank you

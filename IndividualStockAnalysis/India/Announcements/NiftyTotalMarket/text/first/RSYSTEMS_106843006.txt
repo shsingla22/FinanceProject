@@ -1,0 +1,319 @@
+  
+  
+ 
+ 
+ 
+R SYSTEMS INTERNATIONAL LIMITED  
+Corporate Office  
+3rd Floor, Tower No. 1, IT/ITES SEZ of Artha Infratech Pvt. Ltd. 
+Plot No. 21, Sector TechZone -IV, Greater Noida West Gautam 
+Buddha Nagar, Uttar Pradesh , 201306, India   
+ 
+Contact details  
++91-120-4303500  
+rsil@rsystems.com  
+www. rsystems.com   
+ 
+Registered Office  
+GF-1-A, 6, Devika Tower Nehru 
+Place New Delhi 110019, India   
+CIN: L74899DL1993PLC053579  
+ 
+ 
+ 
+REF:  SECT/11/2026/03                    November  03, 2026  
+ 
+To,                                                                                                                                 
+The Managing Director  
+National Stock Exchange of India Limited  
+Exchange Plaza,  
+Bandra Kurla Complex,  
+Bandra – East, Mumbai – 400 051  
+ 
+NSE Symbol - RSYSTEMS  To,                                                                                                                                 
+The General Manager  
+BSE Limited  
+P.J. Towers,  
+Dalal Street,  
+Mumbai - 400001  
+ 
+BSE Scrip Code – 532735  & 977286  
+ 
+Dear Sir / Madam , 
+ 
+SUB: PRESS RELEASE ON THE FINANCIAL RESULTS OF THE COMPANY FOR THE QUARTER AND 
+NINE MONTHS ENDED SEPTEMBER  30, 2026  
+ 
+In terms of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 
+2015, we are enclosing herewith a copy of a Press Release  on the financial results of the Company 
+for the quarter and nine months ended September  30, 202 6. 
+ 
+This is for your information and record.  
+ 
+Thanking you.  
+ 
+Yours faithfully,  
+ 
+For R Systems International Limited  
+ 
+ 
+ 
+Gurprit Singh  
+Company Secretary & Compliance Officer  
+  
+ R Systems– Earnings Press Release September 30, 2026   
+# Excluding cost of restricted stock units (“RSUs”) granted to the employees 
+^ Before considering cost of RSU’s granted to the employees and non-recurring items net of tax 
+  1 
+ 
+   R Systems Announces  Results for Q3 2026 
+     YoY Revenue Gr ew 12.5% in US$ terms 
+ 
+Greater Noida, India – November 03, 2026 : R Systems Internationa l Limited (BSE- 532735;  
+NSE- RSYSTEMS), a leading digital product engineer ing company that designs and builds next-gen 
+products, platforms, and digital e xperiences, empowering clients acro ss various industries to achieve 
+revenue growth and operational efficiency.  
+ 
+ 
+ 
+Highlights 
+ Consolidated results for the qu arter ended Sept ember 30, 2026 
+ 
+ Revenue Rs. 6,152 mn (US$ 64.4 mn); YoY Growth  of 23.4% in INR terms and 12.5% in US$ 
+terms 
+ 
+ Adj. EBITDA# Rs. 1,244 mn (US$ 13.0 mn) i.e. 20.2% against 16.9% in Q3 2025; YoY Growth 
+of 47.4% 
+ 
+ Adj. Net profit after taxes^ Rs. 665 mn (US$ 6.9 mn); YoY growth of 53.1%.  
+ 
+Consolidated results for the nine  months ended September 30, 2026 
+ 
+ Revenue Rs. 17,917 mn (US$ 190.7 mn); YoY Gr owth of 27.7% in INR terms and 17.5% in 
+US$ term 
+  
+ Adj. EBITDA Rs. 3,609 mn (US$ 38.4 mn) i.e. 20.1% as against Rs. 2,410 mn (US$ 27.9 mn) 
+i.e. 17.2% during similar period last year; YoY Growth of 49.7% 
+ 
+ Adj. Net profit after taxes ^ Rs. 2,051 mn  (US$ 21.8 mn); YoY growth of 54.0% 
+  
+Nitesh Bansal, Managing  Director & CEO said, “As enterprises increasingly move from AI 
+experimentation to scaled adoption, the demand for engineering led transformation continues to 
+accelerate. Our focus on building scaled enterprise grade AI solutions leveraging EXIQO, our AI studio 
+and our library of reusable industry templates and Agent frameworks is helping clients achieve 
+measurable business outcomes. The positioning of  EXIQO and successful productive implementations 
+is strengthening our position across ke y markets and industry verticals." 
+ He added, "This momentum translated into another strong quarter, with revenue growth of 12.5% year-
+on-year in US$ terms. For the first nine months of CY 2026, revenue grew 17.5% year-on-year in 
+US$ terms, reflecting the strength of our customer partnerships, differentiated capabilities, and 
+consistent execution. Supported by continued investments in talent, i nnovation, and AI capabilities, we 
+remain well-positioned to drive sustainable long-term growth." 
+ 
+Nand Sardana, Chief Financial Officer said, “During Q3 2026, the Company delivered profitable 
+growth with an Adjusted EBITDA margin of 20.2 %, while revenue increased 12.5% year-on-year in 
+  R Systems– Earnings Press Release September 30, 2026  
+ 
+2 
+  US$ terms. Our performance reflects disciplined exec ution and careful balancin g of our investments in 
+line with revenue realization in the market. 
+ 
+He added, “In line with our commitment to shareholde rs, the Board has declared an interim dividend of 
+INR 8 per share (800% of face value) in Q3 2026 and subsequently paid, reflecting confidence in our 
+sustained earnings trajectory and robust cash generation.” 
+ Key Deal Wins 
+ 
+A brief for few key wins is as follows: 
+ 
+A leading European telecommunications operator ha s engaged R Systems to mo dernize mission-critical 
+telecom services as part of its next-generation network transforma tion initiative. The program will 
+transition legacy applications to a modern cloud-b ased architecture, improvi ng scalability, operational 
+efficiency, and service reliability  while enabling faster innovation. 
+ 
+R Systems has collaborated with a leading global management consulti ng firm to deliver an enterprise-
+scale Data Lakehouse for a leading Middle East di gital transformation for housing and real estate 
+organization. The engagement will establish a unified , enterprise-grade data f oundation that accelerates 
+AI adoption, enhances data-driven decision-mak ing, and unlocks scalable business value through 
+advanced analytics, Machine Learning, and Agentic AI. 
+ 
+A leading financial services provider in Saudi Arab ia has engaged R Systems to advance its Newgen-
+based core lending platform through solution arch itecture, digital transformation, application 
+development, and technology modernization servic es. The engagement spans innovation, engineering, 
+and ongoing platform operations, en abling enhanced digital customer experiences while ensuring the 
+scalability, resilience, and continui ty of business-critical lending se rvices across physical and digital 
+channels. 
+ 
+R Systems has secured a strategic Salesforce engagement with a le ading global entertainment company 
+to transform its commercial and customer-facing operations. The initiative will unify key business 
+processes, enhance data visibility , and deliver seamless experiences ac ross sales, service, and partner 
+channels.  
+R Systems has been selected by a leading multinati onal insurer, to modernize its enterprise payment 
+operations through a host-to-host bank connectivity solution. The engagement will deliver STP, 
+intelligent payment orchestration, automated file processing, and integrated treasury workflows, 
+strengthening operational resilience, efficiency , and governance across the insurer’s payment 
+ecosystem. 
+ 
+Liquidity and Shareholder Funds   
+Cash and bank balances, net of short-term borrowing an d amount set aside for dividend as of September 
+30, 2026, were Rs. 3,487 mn compared to Rs. 2,726 mn as of December 31, 2025. Total equity attributable to shareholders as of September 30, 2026, was Rs. 10, 779 mn compared to Rs. 10,323 mn 
+as of December 31, 2025. 
+ 
+ 
+  
+  R Systems– Earnings Press Release September 30, 2026  
+ 
+3 
+  Financial Performance 
+Consolidated Profit & Loss Statement (Un-audi ted) for the Quarter E nded September 30, 2026 
+(As per Ind AS)   
+ 
+(Rs. in mn, except per share data ) 
+ 
+Sr. 
+No. 
+  Particulars Quarter Ended 
+September    
+30, 2026 June  
+30, 2026 September    
+30, 2025 
+1 Income       
+(a) Revenue from operations  6,152.00   6,017.01   4,986.17  
+(b) Other income  25.80   13.68   17.40  
+ Total income  6,177.80   6,030.69   5,003.57  
+2 Expenses       
+(a) Employee benefits expense @  3,611.03   3,661.55   3,294.00  
+(b) Finance costs  95.81   94.77   37.23  
+(c) Depreciation and amortisation expense  229.17   220.39   166.11  
+(d) Other expenses  1,361.26   1,248.91   971.38  
+ Total expenses  5,297.27   5,225.62   4,468.72  
+3 Profit before tax (1-2)  880.53   805.07   534.85 
+4 Tax expense       
+(a) Current tax  260.29   253.31   230.75  
+(b) Deferred tax charge / (credit)  (21.59)   (3.94)   (49.31)  
+ Total tax expense   238.70   249.37   181.44  
+5 Net profit for the period (3-4)  641.83   555.70   353.41  
+6 Earnings per share (not annualized) 
+(Equity share of par value of Re. 1/- each)    
+(a) Basic * 5.42  4.69  2.99  
+(b) Diluted 5.18 4.49 2.85 
+ 
+^ Effective 1 January 2026, the Company designated certain foreign currency forward contracts as cash flow hedges under Ind AS 109. The effective 
+portion of changes in fair value has been recognised in the Hedge Reserve under equity which will be reclassified to profit and  loss account when 
+the corresponding hedged transactions occur 
+ 
+@Including share-based payment expense of Rs. 32.25 mn in Q3 2026, Rs. 62.37 mn in Q2 2026 & Rs. 70.56 mn in Q3 2025 w.r.t. RSU s. 
+ 
+*Adj. Basic Earnings per share excluding RSUs expense and non-recurring items net of tax is Rs. 5.61 in Q3 2026, Rs. 5.31 in Q2  2026 & Rs. 3.67 
+in Q3 2025. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+   
+ 
+ 
+ 
+  R Systems– Earnings Press Release September 30, 2026  
+ 
+4 
+  Financial Performance 
+Consolidated Profit & Loss Statement (Un-audited) for the Nine Months Ended September 30, 2026 
+(As per Ind AS )  
+ 
+(Rs. in mn, except per share data ) 
+ 
+Sr. 
+No. 
+  Particulars Nine Months Ended 
+September 30 
+2026^ 2025 
+1 Income     
+(a) Revenue from operations 17,916.69 14,030.97 
+(b) Other income $ 171.83 506.27 
+ Total income 18,088.52 14,537.24 
+2 Expenses   
+(a) Employee benefits expense @ 10,870.06 9,328.72 
+(b) Finance costs 286.48 73.55 
+(c) Depreciation and amortisation expense 664.63 470.55 
+(d) Other expenses 3,685.42 2,570.47 
+ Total expenses 15,506.59 12,443.29 
+3 Profit before tax (1+2) 2,581.93 2,093.95 
+4 Tax expense   
+(a) Current tax^ 706.85 639.44 
+(b) Deferred tax charge 23.41 (43.37) 
+ Total tax expense  730.26 596.07 
+5 Net profit for the period (3-4) 1,851.67 1,497.88 
+6 Earnings per share (not annualized) 
+(Equity share of par value of Re. 1/- each)   
+ Basic * 15.63  12.65  
+ Diluted 14.96  12.10  
+ 
+^ Effective 1 January 2026, the Company designated certain foreign currency forward contracts as cash flow hedges under Ind AS 109. The effective 
+portion of changes in fair value has been recognised in the Hedge Reserve under equity which will be reclassified to profit and  loss account when 
+the corresponding hedged transactions occur.   $ YTD Sep 2025 includes Rs. 435.95 mn on account of profit on sale of land, building and certain other assets located at Compan y’s NOIDA office
+ 
+ 
+@  Including share-based payment expense of Rs. 158.76 mn during nine months ended September 30, 2026 & 181.77 mn during the same period 
+last year w.r.t. RSUs.  
+ 
+* Adj. Basic Earnings per share excluding RSUs expense and non-recurring items net of tax is Rs. 17.31 during nine months ended  September 30, 
+2026, as against Rs. 11.25 during the same period last year. 
+ 
+ 
+  
+ 
+ 
+  
+ 
+  R Systems– Earnings Press Release September 30, 2026  
+ 
+5 
+  Financial Performance 
+ 
+Consolidated Profit & Loss Statement (Un-audi ted) for the Quarter Ended September 30, 2026 
+(Contribution Analysis Format – Non-GAAP) 
+ 
+                 (Figures in mn) 
+Particulars 
+ Q3 2026 Q2 2026 Q3 2025 
+INR US$ INR US$ INR US$ 
+Revenues  6,152.00   64.35  6,017.01   63.56  4,986.17  57.18 
+Cost of revenues   3,777.24   39.50  3,656.82   38.59  3,213.96 36.86 
+Gross margin  2,374.76   24.85  2,360.19   24.97  1,772.21 20.32 
+ 38.60%  39.23%   35.54%  
+SG & A Expenses  1,130.33   11.83   1,152.69   12.21  927.77 10.64 
+ 18.37%  19.16%   18.61%  
+Adj. EBITDA  1,244.43   13.02  1,207.50   12.76  844.44 9.68 
+ 20.23%  20.07%   16.94%  
+Cost of RSUs  32.25   0.33  62.37   0.66  70.56  0.81 
+EBITDA  1,212.18   12.69  1,145.13   12.10  773.88  8.87 
+ 19.70%  19.03%   15.52%   
+Depreciation and amortisation   229.17   2.40   220.39   2.33  166.11 1.90 
+EBIT before non-recurring cost  983.01   10.29   924.74   9.77  607.77  6.97 
+Non-recurring expense# 12.01 0.12 16.17  0.17 15.92 0.21 
+EBIT  971.00 10.17 908.57 9.60 591.85 6.76 
+Interest expense  (95.81) (1.00)  (94.77)  (1.00)  (37.23) (0.43) 
+Other income (net)  5.34   0.04   (8.73)   (0.12)  (19.77)  (0.23)  
+Income before income tax   880.53   9.21   805.07   8.48  534.85 6.10 
+Tax expense 238.70 2.49 249.37  2.63 181.44 2.07 
+Net profit^ 641.83 6.72 555.70 5.85 353.41 4.03 
+ 
+# Q3 2026 and Q2 2026 consist of severance payment and Q3 2025 consists of legal costs incurred for proposed acquisition.  
+^ Adjusted Net Profit after tax amounting to Rs. 664.55 mn (US$ 6.94 mn) for Q3 2026, Rs. 628.74 mn (US$ 6.61 mn) for Q2 2026 a nd Rs. 434.02 
+mn (US$ 4.97 mn) for Q3 2025  
+* Effective 1 January 2026, the Company designated certain foreign currency forward contracts as cash flow hedges under Ind AS 109. The effective 
+portion of changes in fair value has been recognised in the Hedge Reserve under equity which will be reclassified to profit and  loss account when the 
+corresponding hedged transactions occur.
+ 
+ 
+  
+   
+  
+ 
+ 
+ 

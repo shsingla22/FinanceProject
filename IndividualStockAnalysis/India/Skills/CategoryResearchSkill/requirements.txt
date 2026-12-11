@@ -1,0 +1,7 @@
+pandas>=1.5
+pyyaml>=6.0
+PyPDF2>=3.0      # the stores' own fetchers (calls, management info) and the sibling judges read PDFs with it
+reportlab>=4.0   # the conference-call store writes its merged transcript PDF with it
+# poppler-utils (pdftotext) on the PATH makes the transcript sweep fast; PyPDF2 is the fallback
+# test-only:
+pytest>=7.0

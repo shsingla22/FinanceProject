@@ -1,0 +1,1065 @@
+
+=== page 1 ===
+ 
+ Ref. No. ESDS / 2026 -27 / 18 
+ 
+Date: November  02, 2026  
+ 
+To       To 
+Department of Corporate Services    Listing Department  
+BSE Limited       National Stock Exchange of India Limited  
+Phiroze Jeejeebhoy Towers,     C-1, G-Block, Bandra -Kurla Complex  
+Dalal Street, Mumbai, MH – 400001    Bandra (E), Mumbai, MH – 400051  
+Scrip Code: 544898      Scrip Symbol: ESDS  
+ 
+Sub:  Investor / Earnings Presentation  under Regulation 30 of SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015  
+ 
+Dear Sir/Madam,  
+ 
+With reference to the captioned subject  and pursuant to Regulation 30 of SEBI (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015, please find enclosed herewith the Investor / Earnings 
+Presentation on the Unaudited Financial Results of the Company for the quarter & half year ended 
+September 30, 2026.  
+ 
+Under Regulation 46 of the Listing Regulations,  Investor / Earnings Presentation  will be made available on 
+the Company's website at  www.esds.co.in    
+ 
+Kindly take the same on your record.  
+ 
+Thanking you  
+ 
+For ESDS Software Solution Limited  
+ 
+ 
+ 
+(Prasad Deochand Deokar)  
+Company Secretary & Compliance Officer  
+M. No. A34350  
+ 
+=== page 2 ===
+© 2026 ESDS Software Solution Limited
+ESDS SOFTWARE 
+SOLUTION LIMITED
+INVESTOR PRESENTATION –Q2FY27
+2ndNovember 2026
+=== page 3 ===
+© 2026 ESDS Software Solution Limited
+2
+This presentation has been prepared byESDS Software Solution Limited (“Company”) forgeneral
+information purposes only .Itdoes not constitute legal, accounting, tax orinvestment advice ora
+recommendation regarding any securities oftheCompany .
+The information contained herein has not been independently verified .Norepresentation orwarranty,
+express orimplied, ismade astothe accuracy, completeness orcorrectness ofthe information,
+estimates, projections oropinions contained inthis presentation .The Company, itsdirectors, affiliates,
+advisers, employees orrepresentatives accept noliability forany loss arising from the use ofthis
+presentation oritscontents .
+Certain statements contained herein may constitute forward -looking statements based oncurrent
+expectations, assumptions and estimates .Actual results may differ materially due tovarious risks,
+uncertainties and factors beyond the Company’s control .Readers should not place undue reliance on
+such statements .The Company undertakes noobligation toupdate orrevise any forward -looking
+statements .
+Certain information has been obtained from external sources, including industry reports, which the
+Company has not independently verified .Certain figures may have been rounded for ease of
+presentation .This presentation may also contain Non-GAAP financial measures, which may not be
+directly comparable with similarly titled measures reported byother companies .Disclaimer
+=== page 4 ===
+© 2026 ESDS Software Solution Limited
+1.Company Overview
+2.Financial Performance
+3.Investment Rationale and 
+Growth Strategies
+3TABLE OF CONTENTS
+=== page 5 ===
+© 2026 ESDS Software Solution Limited
+01
+COMPANY OVERVIEW 
+4
+=== page 6 ===
+© 2026 ESDS Software Solution Limited
+Data Centres
+2,719.9 
+Revenue from 
+operations (₹ million)
+5
+Data Centres
+41.82%
+EBITDA Margin
+2,545
+Total Customers
+86.7%
+Revenue Retention 
+Rate
+22.19%
+PAT Margin
+980
+Total EmployeesCompany Dashboard H1FY27
+5
+ Data as on September 30, 2026
+Listed on Stock 
+Exchanges
+(NSE, BSE)
+=== page 7 ===
+© 2026 ESDS Software Solution Limited
+2023Launched a data 
+centre in Airoli, Navi 
+Mumbai, 
+Maharashtra
+2020
+Additional investment by GEF 
+Capital Partners through 
+South Asia Growth Fund II 
+Holdings, LLC and South Asia 
+EBT Trust (acting through its 
+trustee at the time, Orbis 
+Capital Limited); 
+introduced IT consultancy in 
+services portfolio and 
+launched a Data Centre in 
+Bengaluru, in partnership with 
+STPI
+2016
+Launched a data 
+centre in Mahape , 
+Navi Mumbai, 
+Maharashtra [3]
+2021Additional investment by GEF 
+Capital Partners in our 
+Company through South Asia 
+Growth Fund II Holdings, LLC, 
+South Asia Growth Fund II, L.P., 
+GEF ESDS Partners, LLC and 
+South Asia EBT Trust (acting 
+through its trustee, Orbis 
+Trusteeship Services Private 
+Limited)
+2022
+Launched a data 
+centre in Mohali, 
+Punjab with STPI
+2019Received Investment 
+by GEF Capital Partners 
+through South Asia 
+Growth Fund II, LP. And 
+Global Environment 
+Capital Company, L.L.C
+2015Received the USPTO[2]
+Patent for “method and 
+system for real time 
+detection of resource 
+requirement and automatic 
+adjustments in relation to 
+the “ eNlight Cloud” service
+Milestones
+6
+ESDS aims to enhance infrastructure capabilities, ensuring operational efficiency, and customer -centric innovationESDS started in 
+Nashik, Maharashtra 
+as a web hosting 
+and managed 
+services provider
+2005
+2010Launched a data 
+centre in Nashik, 
+Maharashtra
+2011
+Launched the 
+intelligent cloud 
+computing platform  
+-eNlight Cloud[1]
+2025
+Launched a data 
+centre in Noida, 
+Uttar Pradesh
+Note: [1] Rebranded as the SWARAJ Cloud effective June 2026; [2] United States Patent and Trademark Office; [3] The servers a nd other equipment constituting our Data Centre in Mahape , Navi Mumbai, Maharashtra were 
+transferred to our Airoli Data Centre in 2024Listed on stock 
+exchanges             
+(BSE, NSE)
+2026
+
+=== page 8 ===
+© 2026 ESDS Software Solution Limited
+Utilization of IPO Proceeds as at September 30, 2026
+7ISSUE SUMMARY (₹ Million)
+Balance unutilised Amount utilised Amount raised Date of issue Issue
+6,730.9 469.1 7,200 .0 4Sep 2026 Initial public offering (fresh issue)
+OBJECT -WISE UTILISATION (₹ Million)
+Balance unutilised Utilised Planned Object of the issue
+5760.0 - 5,760.0Purchase and installation of cloud computing equipment and 
+data centre infrastructure
+823.0 87.5 910.5 General corporate purposes
+147.9 381.7 529.5 Issue -related expenses
+6,730.9 469.1 7,200 .0 Total
+Unutilized proceeds are held in fixed deposits with scheduled banks / the monitoring account pending  deployment. There has be en no deviation 
+from the objects stated in the offer document.
+=== page 9 ===
+© 2026 ESDS Software Solution Limited
+50.5%
+31.2%18.3%
+IaaS
+ MS
+ SaaS
+47.4%
+31.0%21.6%Offering -wise 
+Revenue Share 
+Recognizing the need for holistic solutions, 
+ESDS introduced –end-to-end offerings
+integrating infrastructure, managed 
+services, and application support
+Providing well -architected cloud -adoption solutions to customers aimed at reducing their cost
+8Comprehensive platform of Cloud Infrastructure and Software Solutions (1/2)
+Certifications :Our data centres
+areeach either rated Tier 3byTIA
+942 conducted by QSA
+International Limited, orTIA942-B
+2017 conducted by EPI
+Certification Pte.Ltd.
+Uptime:
+At least 
+99.95%
+(1) A comprehensive data 
+centre management and 
+monitoring suite, (2) 
+vulnerability scanners, which are 
+programs designed to assess 
+computers, networks or 
+applications for known 
+weaknesses, (3) web access 
+firewalls, and (4) a virtual 
+private network for secure 
+connectivitySoftware as a Service 
+(SaaS)
+24/7 IT support, data back -up 
+and recovery, migration 
+services database 
+administration services 
+(including SAP Basis 
+administration and SAP HANA 
+administration), security 
+operations centre services, and 
+disaster recovery servicesManaged Services 
+(MS)
+(1) Colocation and data centre
+services,(2) Cloud services, and 
+Cloud computing (public cloud, 
+private cloud, virtual private 
+cloud, hybrid cloud, various 
+community cloud offerings and 
+GPU -as-a-Service)Infrastructure as a Service 
+(IaaS) AI-enabled cloud, managed services, Data Centre infrastructure and 
+software solutions provider in India, providing the entire spectrum of GPUaaS , 
+cloud, managed services, data centre infrastructure and software solutions in 
+IndiaBusiness
+Business OfferingsH1FY27 Q2FY27
+=== page 10 ===
+© 2026 ESDS Software Solution Limited
+Comprehensive platform of Cloud Infrastructure and Software Solutions (2/2)
+9Integrated IaaS, Managed Services, and SaaS driving digital transformation
+KEY OUTCOMES
+•Ensured data protection
+•Uninterrupted service 
+•Efficient management of IT resourcesLeading BFSI Institution
+Banking, Financial Services & Insurance
+CHALLENGE
+•Needed secure, scalable, cost -efficient cloud infrastructure to meet 
+regulatory compliance and operational resilience requirements
+SOLUTION
+•End-to-end offerings include IaaS, SaaS, managed services integration and 
+advanced security solutionsGovernment Agency
+Management of public services, data storage and communication
+CHALLENGE
+•Required scalable cloud infrastructure for sensitive data and comply with 
+strict regulatory compliance; needed migration of critical infrastructure
+SOLUTION
+•Comprehensive suite meeting the government’s technical and compliance 
+needs
+KEY OUTCOMES
+•Significant cost savings & enhanced system reliability
+•Strengthened security posture
+•Strategic IT partnership establishedIllustrative Case Studies
+Initiation stage:
+Design tailored solutionsImplementation process:
+Seamless cloud migration servicesAfter delivery :
+Conduct regular client reviews & 24/7 
+technical support Our integrated product and service range across stages
+Our comprehensive platform allows us to provide well -
+architected cloud -adoption solutions to customers 
+aimed at reducing their cost while providing security, 
+flexibility, scalability, and reliabilityOur service model allows us to service our customers 
+on a continuous basis by providing support for their 
+entire cloud -adoption and migration life -cycleOur regular engagement allows us to market and 
+cross -sell our SaaS products and managed services to 
+our customers
+=== page 11 ===
+© 2026 ESDS Software Solution Limited
+IaaS
+1.Allows businesses to securely house their 
+own IT infrastructure
+2.Offers redundant power, cooling, and 
+high -speed connectivity
+3.Ideal for organisations needing physical 
+control over their hardware while 
+leveraging a professional Data Centre 
+environment1.Fully managed cloud computing solutions
+2.On-demand scalability
+3.Portfolio includes: (1) public cloud, (2) private 
+cloud, (3) virtual private cloud, (4) hybrid cloud,  
+(5) various community cloud offerings and (6) 
+GPU -as-a Service
+4.Community Cloud Clients as on June 30, 2026:
+•Government Community Cloud: 104 clients 
+•BFSI Cloud: 115 banks and financial 
+institutions across 1,045 branches 
+•SAP HANA Community Cloud: 113 
+organizations
+5. SPOCHUB *: received an advance of ₹11,766.35 
+million from an overseas enterprise customer 
+for a new GPUaaS project to provide exclusive 
+access to a cloud infrastructure
+6.SWARAJ Cloud: patented vertical autoscaling 
+cloud technology developed into a full -stack, 
+AI-autonomous cloud platform, built, owned 
+and operated entirely within India, for 
+enterprises, governments and institutions
+Colocation and Data Centre Services Cloud Services and Cloud Computing
+Infrastructure as a Service Offerings (IaaS)
+10 Note: * SPOCHUB Solutions Private Limited (“SPOCHUB”), one of our Subsidiaries220.1 298.8 681.2 1,074.0 901.2 1,372.8 
+H1FY26 H1FY27IaaS Revenue 
+(₹ Million)
+139.7 162.9543.9 493.2683.6656.2
+Q1FY27 Q2FY27
+Cloud Services & Cloud Computing
+Colocation & Data Centre Services
+=== page 12 ===
+© 2026 ESDS Software Solution Limited
+Infrastructure as a Service Offerings (IaaS): GPUaaS offering
+Service offered to our customers across industries to create customised , high -performance AI environments, on a large scale at global standards 
+(launched November 2025)
+ESDS GPUaaS Services
+Key benefit:
+Democratises access to large -scale GPU 
+clusters and SuperPODs 
+GPU Market Opportunity
+Driven by AI startups, FinTech firms, and SaaS companies 
+integrating AI, India's demand for cloud -based GPU 
+infrastructure is surging into their products and operations
+FISCAL 2025
+$67.31 
+millionFISCAL 2030 (Est)
+$513.67 
+million
+Managed CPU cloud and GPU infra 
+services
+On-demand GPU cloud
+GPU infrastructure supply, deploy 
+and operations services
+11 Source: Nexdigm Report
+We have developed an integrated AI Stack , 
+comprising software platforms designed to help our 
+customers operate, monitor and optimise their AI 
+and GPU infrastructure. It comprises of:
+SWARAJ Bodhi (AIOps): Unified AI operations 
+(“AIOps”) platform designed for production -grade artificial 
+intelligence workloads, addressing the fragmentation that 
+businesses commonly face when scaling AI operations 
+across infrastructure, workloads and governanceSWARAJ Garuda (APM): Unified application 
+performance monitoring (APM) and observability 
+platform designed to provide AI -driven root cause 
+analysis and visibility across a customer’s IT 
+ecosystem, including their AI and GPU workloads$0$100$200$300$400$500$600
+FY25 FY30 (Projected)CAGR 
+~50.15%
+International Partnership
+CONTRACT VALUE
+USD 1,250 million (~₹118,312.50 million)
+AI INFRASTRUCTURE CLUSTER
+8,208 NVIDIA B300 GPUs
+TERM
+5 Years + option to extend 2 years
+•Our Company has entered into astrategic AI
+cloud infrastructure agreement with an
+Australia -based neocloud AIcompute service
+provider
+•Pursuant tothis agreement, the AIcompany is
+required todeploy and operate adedicated AI
+infrastructure cluster within an existing data
+centre facility inAustralia
+•Delivery ofsuch infrastructure istargeted for
+completion bySeptember 2026 ,and revenue
+generation under the agreement isexpected to
+commence intheQ3FY27Advisory and design consultancy 
+for GPU clusters
+
+=== page 13 ===
+© 2026 ESDS Software Solution Limited
+Cloud managed 
+services
+Data centre managed 
+services
+Security managed services 
+(cybersecurity and 
+compliance)
+IT infrastructure and 
+network managed servicesBackup and disaster 
+recovery services
+Managed database 
+services
+Managed DevOps 
+and automation
+946.9 
+849.4 
+H1FY26 H1FY27Managed Services Revenue 
+(₹ Million)Managed Services (MS)
+12As part of these services, we offer 24/7 IT support, data back -up and recovery, migration services database
+administration services (including SAP Basis administration and SAP HANA administration), security o perations 
+centre (“SOC”) services, and disaster recovery services One -stop end -to-end solution comprising customized 
+and comprehensive cloud and software offerings for SMB customers that have minimal in -house IT teams 
+with a cost -effective pay -per-use model, which is more streamlined for the Indian SMB market
+SMB -Small and medium sized businesses418.4 428.8 
+Q1FY27 Q2FY27
+=== page 14 ===
+© 2026 ESDS Software Solution Limited
+SaaS Offerings
+Web Access FirewallsComprehensive Data Centre 
+Management and 
+Monitoring SuiteVulnerability Scanners 
+(Assess computers, 
+networks or applications for 
+known weaknesses)
+Virtual Private Network for 
+secure connectivity
+335.6 497.7 
+H1FY26 H1FY27SaaS Revenue (₹Million)
+G-SaaS ( Collaborations with governmental and public sector organisations )
+Smart metering with a 
+government energy service 
+company
+E-governance project 
+with certain Government 
+ministries
+Smart city solutions -data 
+hosted on our cloud 
+platform
+Smart farming initiatives 
+with government agriculture 
+organisations
+Collaboration with STPI for 
+managed services, SaaS 
+and cloud platforms to 
+government entitiesSoftware as a Service Portfolio (SaaS)
+13Provide inhouse & third party developed 
+applications on a digital marketplace 
+developed internally -“SPOCHUB”Offer SWARAJ GPU Monitoring Tool, a unified, 
+AI-powered GPU monitoring solution: gives 
+real-time visibility into an organization’s GPU Proprietary Offerings
+STPI –Software Technology Parks of India234.6 298.4 
+Q1FY27 Q2FY27
+=== page 15 ===
+© 2026 ESDS Software Solution Limited
+Thandankorai Ganapathy Dhandapani (Independent Director)
+Thandankorai Ganapathy Dhandapani has over 38 years of experience in the 
+information technology sector with prior experience as Chief Information 
+Officer of Sundaram -Clayton Limited
+Pamela Kumar (Independent Director)
+Pamela Kumar has over 18 years of experience in the field of systems and 
+technology, with previous roles at AT&T Information Systems, Texas Instruments 
+(India) Limited, and IBM India Private Limited
+Venkatesh Natarajan (Independent Director)
+Venkatesh Natarajan has over 24 years of experience in information 
+management services. He was previously associated with Ashok Leyland 
+Limited as the President -Ashok Leyland Information Management Services
+Piyush Prakashchandra Somani
+Promoter, Managing Director and 
+Chairman
+Piyush Prakashchandra Somani founded 
+ESDS in 2005 and has over 20years of 
+experience in the Information Technology 
+sector. He holds a bachelor’s degree in 
+engineering (electronics) from the University 
+of Pune. He is primarily responsible for 
+overseeing overall strategy and business 
+development functions of ESDS
+Komal Piyush Somani
+Promoter, Whole -time Director, Chief 
+Marketing Officer and Chief Human 
+Resources Officer
+Komal Piyush Somani has been associated 
+with ESDS since September 1, 2012 and has 
+over 13 years of experience in the information 
+technology sector. She has received several 
+awards and recognitions, including the Most 
+Innovative Woman of the Year -2018 at the 
+2ndShe Leads Summit and Awards, 2018, was 
+ranked amongst the 50 Most innovative HR 
+Technology Leaders 2017, and amongst the 
+25 Most Innovative HR Tech Leaders -2016 at 
+the Asia Pacific HRM Congress
+Sameer Suresh Redij (Additional Director (Executive) &Chief Business
+Officer)
+Sameer Redij has over 14 years of experience in the field of IT and systems. Prior 
+to joining ESDS, he worked with Twenty Twenty Media Private Limited, HCL Infinet
+Limited, IBM India Private Limited, Gartner India Research & Advisory Services 
+Private Limited, and CtrlS Datacenters Limited
+Founder backed by experienced Board Of Directors from diverse domains…Leadership Team –(1/2) | Board Of Directors
+14
+=== page 16 ===
+© 2026 ESDS Software Solution Limited
+Leadership Team –(2/2) | Management Team
+15…supported by experienced managerial personnel withknow -how of the industry
+Prasad Deochand Deokar
+(Company Secretary and 
+Compliance Officer)Gaurav Sanjay Godse
+(Chief Artificial 
+Intelligence Officer)
+Prasad Deochand Deokar has over 10 years of experience in 
+secretarial compliance and was previously associated with 
+Ashoka Buildcon Limited and Voltaire Leasing & Finance Limited. 
+He is responsible for legal and secretarial functionsGaurav Sanjay Godse has over 10 years of 
+experience in information technology and 
+systems with our Company and was 
+previously associated as a junior presales 
+engineer. He leads formulation and execution 
+of the Company’s artificial intelligence 
+strategyBoard of Directors
+Piyush Prakashchandra Somani  
+(Promoter, Managing Director and Chairman)
+Nadukuru Sita 
+Ramaiah
+(Chief Financial 
+Officer)
+Ashok Pomnar
+(Senior Vice 
+President)
+Ashok Pomnar has an experience of over 19 
+years in information technology sector. He 
+has been associated with ESDS since 
+December 8, 2005Nadukuru Sita Ramaiah has an experience 
+of more than 28 years in the field of finance. 
+He joined ESDS on October 31, 2022. Prior to 
+ESDS, he has worked with ZF India 
+Technology Center as the Finance Head. He 
+was a director on the board of Microsemi 
+India Private Limited
+Sushil Kadu has over 20 years of experience 
+in enterprise technology, cloud 
+infrastructure, artificial intelligence and 
+digital transformation. He leads the 
+execution of the Company’s product 
+strategy and innovation for next -generation 
+cloud and AI -powered enterprise platforms.Sushil Kadu
+(Chief Product Officer )
+
+=== page 17 ===
+© 2026 ESDS Software Solution Limited
+02
+FINANCIAL 
+PERFORMANCE 
+16
+=== page 18 ===
+© 2026 ESDS Software Solution Limited
+2,183.7 2,719.9 
+H1FY26 H1FY27
+17Financial Performance –H1FY27  
+Revenue  from Operations
+ EBITDA & EBITDA Margin 
+Quarter ended September 30,20261,012.7 1,137.5 46.4%
+41.8%
+H1FY26 H1FY27
+PAT & PAT Margin 
+ PBT & PBT Margin ₹ million
+477.9 603.7 21.9%22.2%
+H1FY26 H1FY27677.0 766.0 31.0%
+28.0%
+H1FY26 H1FY2713.1%
+YoY24.6%
+YoY
+26.3%
+YoY12.3%
+YoY
+=== page 19 ===
+© 2026 ESDS Software Solution Limited
+938 1,337 1,383 
+Q2FY26 Q1FY27 Q2FY27
+18Financial Performance –Q2FY27  
+Revenue  from Operations 
+ EBITDA & EBITDA Margin 
+Quarter ended September 30,2026488.1 560.0 577.6 52.0%
+41.9% 41.8%
+Q2FY26 Q1FY27 Q2FY27
+PAT & PAT Margin 
+221.0 292.8 310.9 23.6% 21.9% 22.5%
+Q2FY26 Q1FY27 Q2FY27
+PBT & PBT Margin 
+330.2 364.7 401.3 35.0%
+27.0%29.0%
+Q2FY26 Q1FY27 Q2FY279.86%
+QoQ21.51%
+YoY3.50%
+QoQ47.51%
+YoY
+6.20%
+QoQ40.70 %
+YoY3.14%
+QoQ18.33 %
+YoY₹ million
+=== page 20 ===
+© 2026 ESDS Software Solution Limited
+26.8%
+21.5%36.6%38.6%
+H1FY26 H1FY27
+Employee benefits expense Other Expenses
+12.9%27.6%28.7%26.0%58.4%46.4%
+H1FY26 H1FY27
+BFSI Government Enterprises
+41.3%50.1%43.4% 31.0%15.4% 18.2%
+H1FY26 H1FY27
+IaaS Managed Services SaaS
+19Key Metrics –H1FY27
+Expenses as % of Revenue from 
+operations
+Return Ratios*
+Revenue by Customer Industry
+ Revenue by Service Lines 10.8%
+6.6%14.0%
+6.2%
+H1FY26 H1FY27
+ROE ROCE
+*Not annualized for quarter ended September  30,2026
+72.7%80.9%27.3%19.1%
+H1FY26 H1FY27
+Existing Customers New Customers
+Customers Metrics
+Revenue by customer tenure1850 25451.2 1.1 
+H1FY26 H1FY27
+Total Customer Number
+Average revenue per customer (₹ in million)
+=== page 21 ===
+© 2026 ESDS Software Solution Limited
+19.0%22.0%39.0%37.0%
+Q1FY27 Q2FY27
+Employee benefits expense Other Expenses
+33.4%23.4%25.6%
+26.5%41.0%50.1%
+Q1FY27 Q2FY27
+BFSI Government Enterprises
+51.1% 47.4%31.3%31.0%17.6% 21.6%
+Q1FY27 Q2FY27
+IaaS Managed Services SaaS
+20Key Metrics –Q2FY27
+Expenses as % of Revenue from 
+operations
+Return Ratios*
+Revenue by Customer Industry
+ Revenue by Service Lines 3.0%6.6%
+5.2%6.2%
+Q1FY27* Q2FY27*
+ROE ROCE
+*Not annualized for quarter ended September  30,2026
+87.5%80.9%12.5%19.1%
+Q1FY27 Q2FY27
+Existing Customers New Customers
+Customers Metrics
+Revenue by customer tenure2216 17092.4 3.2 
+Q1FY27 Q2FY27
+Total Customer Number
+Average revenue per customer (₹ in million)
+=== page 22 ===
+© 2026 ESDS Software Solution Limited
+21Financial Parameters
+YoY 
+GrowthH1 FY26 H1 FY27YoY 
+GrowthQ2 FY26QoQ 
+GrowthQ1 FY27 Q2 FY27 Particulars (₹ in million)
+24.6% 2,183.7 2,719.9 47.5% 937.8 3.5% 1,336.6 1,383.4 Revenue from Operations
+89.4% 36.1 68.3 115.0% 24.7 250.9% 15.1 53.1 Other Income
+25.6% 2,219.7 2,788.2 49.2% 962.5 6.3% 1,351.7 1,436.5 Total Revenue 
+12.3% 1,012.7 1,137.5 18.3% 488.08 3.1% 560.0 577.6 EBITDA
+(456 bps) 46.4% 41.8% (1029 bps) 52.0% (0.15 bps) 41.9% 41.8% EBITDA Margin (%)
+26.3% 477.9 603.7 40.7% 221.0 6.2% 292.8 310.9 PAT
+31bps 21.9% 22.2% (108 bps) 23.6% 0.58bps 21.9% 22.5% PAT Margin (%)
+15.2% 4.67 5.38 28.2% 2.16 (2.8%) 2.85 2.77 EPS (₹) -Diluted
+69 81 81.0 87 82 Days Sales Outstanding (DSO)
+0.1 0.0 0.1 0.1 0.0 Debt -to-Equity Ratio (Times)
+6.2 6.7 6.2 1.5 6.7 Debt Service Coverage Ratio (Times)
+5 5 5 5 5 Number of Data Centres
+*Not annualized for quarter ended September 30,2026
+=== page 23 ===
+© 2026 ESDS Software Solution Limited
+Y-o-Y(%) H1FY26 H1FY27  Y-o-Y(%) Q-o-Q (%) Q2FY26 Q1FY27 Q2FY27 Particulars (₹ in million)
+24.6% 2,183.7 2,719.9 47.5% 3.5% 937.8 1,336.6 1,383.4 Revenue from operations
+89.4% 36.1 68.3 115.0% 250.9% 24.7 15.1 53.1 Other income
+25.6% 2,219.7 2,788.2 49.2% 6.3% 962.5 1,351.7 1,436.5 Total income 
+Expenses
+8.4% 506.8 549.6 10.4% 18.4% 269.9 251.6 298.0 Employee benefit expenses
+-7.7% 63.9 59.0 26.9% 29.5% 28.1 25.7 33.3 Finance costs
+23.7% 307.9 380.9 18.5% 6.1% 154.5 184.8 196.1Depreciation and amortisation 
+expenses
+55.5% 664.2 1,032.8 182.3% -3.3% 179.9 525.0 507.8 Other expenses 
+31.1% 1,542.7 2,022.3 63.8% 4.9% 632.3 987.0 1,035.2 Total expenses 
+13.1% 677.0 766.0 21.6% 10.0% 330.2 364.7 401.3Profit / (loss) before exceptional 
+items
+- - - - - - - Exceptional Items
+13.1% 677.0 766.0 21.6% 10.0% 330.2 364.7 401.3 Profit / (loss) before tax
+Income tax expense
+-1.0% 208.7 206.6 -21.2% -6.2% 126.8 106.6 100.0 Current tax 
+- - - - -Prior year taxes 
+payable/(credit)
+363.8% -9.6 -44.3 45.5% 72.3% -17.6 -34.7 -9.6 Deferred tax payable/(credit)
+-18.5% 199.2 162.3 -17.1% 25.7% 109.2 71.9 90.4 Total income tax expense
+26.3% 477.85 603.7 40.68% 6.18% 221.0 292.8 310.9 Profit / (loss) for the period / year
+22Consolidated Profit and Loss
+Note: IPO expense of ₹23.4 million related to marketing and advertising is debited to expenses in Q2 . If the same were not in curred, the profit before tax would have been ₹ 789.4 million for H1FY27 
+and ₹ 424.7 million for Q2FY27. Subsequently, EBIDTA for H1FY27 would have been ₹ 1,161.0 million an d Q2FY27 would have been ₹ 601.0 million.
+=== page 24 ===
+© 2026 ESDS Software Solution Limited
+03
+INVESTMENT RATIONALE AND 
+GROWTH STRATEGIES 
+23
+=== page 25 ===
+© 2026 ESDS Software Solution Limited
+Customer Relationship Case Studies
+Early adopters of cloud technology in 
+India; Nashik Data Centre (2010); 
+SWARAJ Cloud[1](2011)One of the only two players in India offering the 
+entire spectrum of  GPUaaS , cloud, managed 
+services, data centre infrastructure and software 
+solutions in India
+Community clouds: As at June 30, 2026, 
+we had 115 BFSI customers, 113 enterprise 
+customers and supporting digital 
+transformation initiatives of government 
+customers including Smart Meters, Public 
+Distribution System, Pradhan Mantri 
+Swanidhi etc.Integrated IaaS, SaaS, managed services to 
+ensure operational continuity, compliance, and 
+cost efficiencyEnterprise Government BFSI Segment 
+Enterprise 
+ClientRegulatory Body under 
+the Ministry of FinanceMaharashtra -based 
+Co-op BankClient 
+Type
+IaaS + Managed 
+Services Managed Services Managed Services Engagement TimelineManaged Network 
+ServicesIaaS + Security 
+Operations CentreSOC SIEM 
+Famrut 
+Platform (SaaS) 
+Annual maintenance 
+contract for non -IT 
+equipments
+2013
+ 2018
+ 2021
+2021
+ 2022
+ 2023
+2022
+2024
+241Leading player offering end -to-end cloud, managed services, Data Centre 
+infrastructure and software solutions in India
+Integrated offerings enable clients to seamlessly navigate their cloud transformation journey
+Sources: Nexdigm Report; Note: [1] launched as eNLight Cloud and rebranded as SWARAJ Cloud
+=== page 26 ===
+© 2026 ESDS Software Solution Limited
+Comprehensive SOC
+Enables businesses to actively monitors 
+and mitigates cyber threats, ensuring 
+operational resilience and regulatory 
+compliance
+Critical Advisory and 
+Incident Mitigation
+SIEM team investigated more than 3,163
+critical incidents and issued 130security 
+advisories to mitigate evolving threats in 
+the period from January 1, 2026 to June 
+30, 2026
+SIEM Programs
+Onboarded across more than 7,175
+devices as at June 30, 2026, analyzing 
+more than 5,143 security alerts across 
+more than 123 customers
+Cybersecurity services 
+More than 123Customers, securing more 
+than 5,000 devices; identified and 
+assessed more than 20,000 
+vulnerabilities in the period from January 
+1, 2026 to June 30, 2026
+21.8%
+19.6%
+17.4%15.6%7.5%6.9%6.1%5.1%Industry Wise Malware Attacks in 
+India, 2024 (%)
+Healthcare Hospitality
+BFSI Education
+MSME Manufacturing
+Government IT/ITESIndia faced approximately 369 
+million malware attacks at a rate  
+an average of 702 detections per 
+minute in 20242Comprehensive Security -as-a-Service ( SECaaS ) Framework
+25 Sources: Nexdigm Report, Data Security Counsel of India; Data as on June 30, 2026, unless specified; Note: SOC -Security Operations Centre, SIEM -Security Information and Event Management
+ESDS continues to support businesses in achieving robust security and compliance objectives through end -to-end servicesRobust security and proactive threat management
+=== page 27 ===
+© 2026 ESDS Software Solution Limited
+46.4%
+26.0%27.6%
+ 86.68% 
+H1FY 27
+2,545
+H1FY27Total Customers
+Revenue Retention Rate % 1.21.1
+0.00.51.01.5
+H1FY26 H1FY27Avg Revenue per Customer (₹ Mn)Average Revenue per Customer
+Revenue by customer industry as a percentage of revenue from operations3Long -term relationships with well -established banks and other businesses
+26
+As a result of the diversified product offering and clientele, ESDS is able to cater to a wide range  of industries
+50.1%
+26.5%23.4%
+ Enterprise
+Government
+BFSIH1FY27Please note the average revenue for H1 FY 27 is not annualized
+1,709
+Q2FY27
+89.7% 
+Q2FY270.60.8
+Q1FY27 Q2FY27Avg Revenue per Customer (₹ Mn)
+58.4%28.7%12.9%H1FY26
+41.0%
+25.6%33.4%Q1FY27 Q2FY27
+=== page 28 ===
+© 2026 ESDS Software Solution Limited
+STPI Collaboration
+Key benefits of the partnership
+Asset -light 
+Data Centre 
+model
+Rapid 
+scalability
+Minimal 
+capital 
+investment
+Meets the growing 
+demands of Tier II 
+and Tier III cities 
+for data centre
+servicesBengaluru,
+Chennai
+Bhubaneswar
+Mohali
+Vijayawada 
+RBI mandates local data  
+storage for all BFSI payment 
+data except in the case of 
+certain banks & transactions
+The Digital Personal Data 
+Protection Act, 2023 recognizes 
+individual data rights while 
+enabling lawful processing
+Public cloud 
+services
+Virtual private 
+cloud services
+Government community 
+cloud solutionsCertified to offer Indian Data Centre providers are well -positioned to benefit from 
+this regulatory push, offering secure, compliant, and scalable 
+solutions for enterprises navigating localization mandates
+14Strong Government Partnerships and Policy Advocacy
+The Government -led Mudra Yojana scheme is hosted on ESDS’s Government 
+Community Cloud, which has sanctioned over ₹ 3,217 billion in loans, benefiting 
+60+ million IndiansMeitY STQC Empanelment 2
+ESDS is a MeitY[1]STQC[2]-audited and 
+empanelled cloud service provider
+27
+Noida
+STPI has six tier -3 compliant 
+data centres in 6 major cities, 
+as show in the figure on the 
+left[3], with three run by us
+Sources: Nexdigm Report, [1] Ministry of Electronics and Information Technology; [2] Standardisation Testing and Quality Certification [3] Map not to scale
+=== page 29 ===
+© 2026 ESDS Software Solution Limited
+5
+28As early as 2011, ESDS offered its first “Made In India” cloudAI-driven innovations and patented technology
+1. ESDS has an R&D team strength of 91members as at June 
+30, 2026
+2. Developed several products (such as SWARAJ Cloud, SWARAJ 
+WAF, SWARAJ Web VPN, SWARAJ IoT And SWARAJ Meet) to 
+complement the Data Centre and cloud businessIn-House R&D
+1. Liquid Cooling and Active Thermal Management for Data Centres
+2. Energy Efficiency Projects
+3. System Integration
+4. Autonomous Cloud Platform
+5. CyberShield AI –AI-Powered Cybersecurity Defense
+6. Autonomous Hiring PlatformKey technologies under development
+ESDS has patented the auto scaling technology across geographies
+hold commercial patents for 
+our SWARAJ vertical auto 
+scalable cloud technology, 
+which is technically and 
+commercially beneficial when 
+operating a large volume of 
+virtual machines in a cloud 
+environment and supports a 
+more optimal capacity 
+utilisation2015
+US Patent
+B2
+2022
+India Patent
+Fully Managed GPUaaS
+1. Design consultancy for captive GPU environments, GPU 
+infrastructure supply, deployment and operations services, 
+and dedicated managed GPUaaS service
+2. Democratises access to large -scale GPU clusters and 
+SuperPODs
+=== page 30 ===
+© 2026 ESDS Software Solution Limited
+Businesses prefer the above predictable cost models
+We believe that such varied billing models have supported 
+our customer retention, scaling of operations and cross sell 
+and upsell of services
+Pay -per-
+consumption
+Pay -per-branch
+Pay -per-transaction
+Custom consumption metrics 
+and Business KPIs
+Billed for actual consumed 
+resources
+Fixed amount per month 
+per branchBilled per successful 
+transaction
+Billed based on agreed 
+usage -based metrics
+Transparent and flexible customized billing systemStrength and experience of our Directors, 
+Key Managerial Personnel and Senior ManagementOther Strengths:
+6 7
+Diverse blend of domain expertise, technological proficiency, 
+product innovation, and regulatory acumen 
+Intellectual depth enables us to anticipate market trends, drive 
+innovation, and deliver robust, scalable, and secure solutions
+Committed to attracting, nurturing, and retaining top talent to 
+continuously enhance our competitive edge
+980* 
+Employees614* 
+Technical employees
+206*
+Technical 
+Support117*
+Service 
+Delivery91*
+R&D98*
+Data Centre 
+Operations89*
+Cloud 
+Infrastructure
+29 Sources: Nexdigm Report, *As at June 30, 2026
+73*
+Security 
+Management
+=== page 31 ===
+© 2026 ESDS Software Solution Limited
+Key Strategies
+30Key pillars across infrastructure, AI -driven solutions, collaboration, brand leadership & sustainability driving growth
+Focus on enhancing 
+infrastructure, driving AI 
+innovation, and committing to 
+sustainability
+•Scale Data Centre resources
+•Upgrade end -of-life systems
+•Adopt next -gen infrastructure
+•AI/ML driven automation and 
+service enhancement
+•Data sovereignty and ESG 
+commitments (such as green 
+data centre strategies)
+Continue to scale our 
+AI-driven solutions
+•AI-enabled agents service suite 
+supporting healthcare processes and 
+operations
+•Smart farming through our Famrut
+farmers’ advisory portal
+•Cloud automation allowing self -service 
+and solution generation capability
+•Utilising Artificial Intelligence for IT 
+Operations (AIOps) and Agentic AIs to 
+improve operational efficiency and 
+enhance customer experienceEnhance collaboration with our government and 
+business partners
+•Collaborating with STPI, business collaboration 
+partners, and independent software vendors
+•Scaling our presence in public sector projects
+•Collaborating on smart city and metering projectsContinue to Strengthen our Brand Leadership
+Strengthening brand leadership via:
+•Thought leadership events, workshops and 
+educational content
+•Participation in advocacy organizations
+•Targeted marketing campaigns Sustainable and efficient operations 
+•Transitioning towards 100% renewable 
+energy in four years
+•Leveraging government policies that 
+promote green initiatives
+•Sourcing an increasing component of 
+power consumption from solar power
+01
+02
+ 04
+05
+03
+
+=== page 32 ===
+© 2026 ESDS Software Solution Limited
+Al: A Strategic Advantage for ESDS 
+31
+AI-Driven Solutions 
+•Cloud automation
+•Famrut farmers’ advisory portal which aims to assist in improving 
+yields and farmer revenue 
+•Artificial Intelligence for IT Operations (AIOps) and Agentic AIs solve 
+complex problems with minimal human intervention
+Patented Technology 
+•Only company in India holding a patent for vertical auto -scaling
+•This technology enables dynamic resource allocation for cost -effective 
+and efficient cloud performance
+Strategic Expansion 
+•Infrastructure Expansion and Optimization  
+•AI/ML -Driven Automation and Service Enhancement
+•Data Sovereignty and ESG Commitments 
+Sources: Nexdigm Report
+=== page 33 ===
+© 2026 ESDS Software Solution Limited
+© 2026 ESDS Software Solution LimitedAbbreviations / Glossary
+•Earnings before interest, tax,depreciation and amortization (EBITDA) iscalculated asProfit /(loss) before exceptional items plus depreciation and amortization expense plus finance costs minus other income
+•EBITDA margin (in%)iscalculated asEBITDA fortherelevant year divided byRevenue from operations
+•PAT margin (in%)iscalculated asPAT divided byrevenue from operations fortherelevant year .
+•Days Sales Outstanding (DSO) iscalculated bydividing trade receivables attheend oftheyear byrevenue from operations fortherelevant year multiplied bytotal number ofdays intherelevant year .
+•Debt -to-Equity Ratio iscalculated bydividing non-current and current borrowings bytotal equity attheend oftherelevant year .
+•Debt Service Coverage Ratio iscalculated bydividing EBITDA bycurrent borrowings .
+•Return onequity (ROE) iscalculated bydividing profit/(loss) fortherelevant year byaverage total equity, where average total equity iscalculated asaverage oftotal equity attheend ofcurrent year &attheend
+ofprevious year
+•Return oncapital employed (ROCE) iscalculated bydividing profit /(loss) before exceptional items plus finance cost forthe relevant year byaverage capital employed, where average capital employed is
+calculated astheaverage ofcapital employed attheend ofcurrent year and attheend ofprevious year .
+•Capital Employed iscalculated asthesum oftotal equity, current borrowings, non-current borrowings and deferred taxliability attheend ofrelevant year .
+•Average revenue percustomer iscalculated asRevenue from operations fortherelevant year divided bytotal number ofcustomers attheend oftherelevant year .
+•Revenue bycustomer tenure (in %):
+oExisting Customers :Revenue from operations from existing customers asapercentage ofrevenue from operations fortherelevant year .Existing customers areentities that have engaged inprevious years with
+acompany’s products orservices and continue tomaintain anactive business relationship incurrent year .
+oNew Customers :Revenue from operations from new customers asapercentage ofrevenue from operations forthe relevant year .New customers are entities that have engaged incurrent year with a
+company's products orservices forthefirst time .
+•Revenue customer industry (in %):Revenue from operations from customers inthefollowing sectors asapercentage ofrevenue from operations fortherelevant year .
+oBFSI refers toclients operating inthe Banking, Financial Services, and Insurance (BFSI) sector, including banks, non-banking financial companies (NBFCs), insurance firms, investment firms, and fintech
+companies .
+oGovernment customers refer topublic sector entities, including central, state, and local government departments, public sector undertakings (PSUs), government agencies, and institutions that procure
+products orservices foradministrative, infrastructure, orpublic service purposes .
+oEnterprise customers refer tocustomers other than BFSI and Government customers
+•Revenue byservice lines (in %):Revenue from operations from following segments asapercentage ofrevenue from operations fortherelevant year .
+oIaaS (Infrastructure asaService) revenue refers totherevenue generated from providing cloud -based computing resources, including servers, storage, and networking, onasubscription orpay-per-use basis
+and colocation income .
+oManaged Services revenue refers totherevenue generated from providing ongoing ITinfrastructure, cloud, security, and operational support under asubscription orcontract -based model .
+oSaaS (Software asaService) revenue refers totherevenue generated from providing cloud -based software applications onasubscription orpay-per-use basis .
+=== page 34 ===
+© 2026 ESDS Software Solution Limited
+Thank You
+© 2026 ESDS Software Solution LimitedFor Further Information, Please Contact:
+Asha Gupta -asha.gupta@in.ey.com
+Jyoti Gupta –jyoti.gupta2@in.ey.com
+Pratik Jagtap –pratik.jagtap@in.ey.com

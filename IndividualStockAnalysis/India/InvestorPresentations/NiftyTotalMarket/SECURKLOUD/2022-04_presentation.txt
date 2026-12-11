@@ -1,0 +1,161 @@
+
+=== page 1 ===
+FY22 Q4
+Earnings Presentation
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.April 29, 2022
+=== page 2 ===
+Safe Harbor Notice
+This presentation hasbeen prepared bySecureKloud Technologies Ltd.solely toprovide information about theCompany .
+Norepresentation orwarranty, express orimplied ismade asto,and noreliance should beplaced on,thefairness, accuracy,
+completeness orcorrectness ofsuch information oropinions contained herein .None oftheCompany noranyofitsrespective
+affiliates, advisers orrepresentatives, shall have anyliability whatsoever (innegligence orotherwise) foranyloss howsoever
+arising from anyuseofthispresentation oritscontents orotherwise arising inconnection with thispresentation .
+The information contained inthis presentation isonly current asofitsdate .The Company may alter, modify orotherwise
+change inanymanner thecontent ofthis presentation, without obligation tonotify anyperson ofsuch revision orchanges .
+Certain statements made inthispresentation may notbebased onhistorical information orfacts andmay be"forward -looking
+statements", including those relating totheCompany’s general business plans and strategy, itsfuture financial condition and
+growth prospects, and future developments initsindustry and itscompetitive and regulatory environment .Actual results may
+differ materially from these forward -looking statements duetoanumber offactors, including future changes ordevelopments
+intheCompany’s business, itscompetitive environment, information technology and political, economic, legal and social
+conditions inIndia .Please note that this presentation isbased onthe publicly available information onSecureKloud
+Technologies Ltd.including butnotlimited toCompany’s website andAnnual Reports .
+This communication isforgeneral information purposes only, without regard tospecific objectives, financial situations and
+needs ofanyperson .Please note that investments insecurities aresubject torisks including loss ofprincipal amount .This
+presentation does notconstitute anoffer orinvitation topurchase orsubscribe foranyshares intheCompany andneither any
+part ofitshall form thebasis oforberelied upon inconnection with anycontract orcommitment whatsoever .
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd. 2
+=== page 3 ===
+MESSAGE FROM THE CHAIRMAN & CEO
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd. 3Healthcare Triangle's HITRUST risk-based certification istestimony
+totheindustry best practices adopted byusforinformation risk
+management, compliance and reinforces ourcommitment onthe
+highest levels ofprivacy and data security .This achievement places
+Healthcare Triangle inanelite group ofglobal organizations
+that have earned thiscertification .
+Suresh Venkatachari, Chairman & CEO
+=== page 4 ===
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd. 4Q4FY 22 BUSINESS HIGHLIGHTS
+HEALTHCARE AND LIFE SCIENCES
+•Added 3 new customer logos
+•Signed a multi -year blockchain deal on SaaS with anAmerican multinational pharmaceutical company
+•Signed a deal for cloud data backup with one of the largest Georgia -based Medical Centers
+•Increased wallet share with two global biotechnology giants
+•Onboarded a new client specialized in oncology device manufacturing
+OTHER VERTICALS
+•Signed a multi -year contract with a leading Logistics company to offer cloud managed services
+•Added new logo of a leading IP telephony company for asset management and support
+•Signed new deal for a blockchain -based social trading platform to support its Cloud Migration and Managed Services
+•Renewed Managed services contract with our key customer
+•Contract extended with a Fortune 500 electronic manufacturing company to manage their platform and migration for their inflight 
+communications system
+=== page 5 ===
+FINANCIAL HIGHLIGHTS
+5Q4 FY22
+•Revenue of INR 10,651 lakhs for the quarter; growth of 11.5% QoQ and 28% YoY
+•HCLS revenue of INR 8,106 lakhs for the quarter, growth of 31.6% QoQ and 41.9% YoY
+•R&D spends of INR 930 lakhs for the quarter; decline of 26.5% QoQ and increase of 32.4% YoY
+•Back -log of INR 24,729 lakhs as of Mar 2022. 
+FY22
+•Revenue of INR 37,940 lakhs for the year; growth of 8.2%
+•HCLS revenue of INR 26,584 lakhs for the year; growth of 6.8% YoY . ICT revenue of INR 11,357 lakhs for the year; growth of 11.7% YoY
+•R&D spends of INR 5,004 lakhs for the year; growth of 79.81% YoY . Invested in R&D to enable our platforms SaaS ready
+•Incurred one-time costs amounting to INR 1,792 lakhs towards IPO and acquisition and INR 728 lakhs towards stock -based compensations
+•Invested in sales and marketing to accelerate revenue growth and build sales pipeline
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.
+=== page 6 ===
+INCOME STATEMENT (₹ in lakhs)
+6
+ Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.Q4 FY22 Q3 FY22 Q4 FY21 QoQ YoY FY22 FY21 YoY
+Revenue 10,651 9,549 8,293 11.5% 28.4% 37,940 35,055 8.2%
+Cost of sales 8,286 7,013 5,665 28,406 23,060 
+Gross Profit 2,365 2,536 2,628 (6.7)% (10.0)% 9,534 11,994 (20.5)%
+R&D Expenses 930 1,266 702 5,004 2,783 
+Selling, General & Administration Expenses 3,530 5,036 1,609 12,821 5,914 
+EBITDA (2,095) (3,766) 317 (8,291) 3,297 
+Depreciation and amortisation 590 181 177 1,141 1,850 
+EBIT (2,685) (3,946) 140 (9,432) 1,447 
+PAT (2,888) (4,178) (154) (9,818) 112 
+Margins %
+Gross Profit % 22.2% 26.6% 31.7% 25.1% 34.2%
+R&D to Revenue % 8.7% 13.3% 8.5% 13.2% 7.9%
+EBITDA % (19.7)% (39.4)% 3.8% (21.9)% 9.4%
+=== page 7 ===
+BALANCE SHEET (₹ in lakhs)
+7
+ Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.FY22 FY21
+Assets
+Property, plant and equipment and Right -of-use assets 893 224
+Other intangible assets and goodwill 20,391 15,722
+Trade receivables 6,682 5,515
+Cash and cash equivalents 1,576 3,448
+Other financial assets 961 1,034
+Other current and non -current assets 748 824
+Total Assets 31,251 26,767
+Equity and liabilities
+Equity attributable to owners of the company 5,139 3,689
+Non Controlling Interest 5,591 408
+Borrowings 10,552 13,812
+Other financial liabilities 5,650 2,660
+Trade payables 3,800 3,697
+Non -current and current liabilities and provisions 519 2,501
+Total liabilities 31,251 26,767
+=== page 8 ===
+CASHFLOW STATEMENT (₹ in lakhs)
+8
+ Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.FY22 FY21
+Cash flow from operating activities (6,806) 529 
+Cash flow from investing activities (3,715) (22)
+Cash flow from financing activities 7,265 1,979 
+Net Increase/ (Decrease) in Cash and Cash Equivalents (3,130) 2,655 
+Cash and cash equivalents at the beginning of the year 3,448 793 
+Cash and cash equivalents taken over on acquisition  of controlling 
+interest in DevCool Inc 1,258 -
+Cash and cash equivalents at the end of the year 1,576 3,448 
+=== page 9 ===
+KEY METRICS
+9REVENUE BY VERTICAL
+REVENUE MIX
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.Q4 FY22 Q3 FY22 Q4 FY21 QoQ Growth YoY Growth FY22 FY21 YoY Growth
+HCLS 76.1% 64.5% 68.8% 31.6% 41.9% 70.1% 71.0% 6.8%
+ICT 23.9% 35.5% 31.2% (24.9)% (1.7)% 29.9% 29.0% 11.7%
+Q4 FY22 Q3 FY22 Q4 FY21 QoQ Growth YoY Growth FY22 FY21 YoY Growth
+Recurring   41.3% 40.5% 35.2% 14.3% 51.4% 39.6% 34.1% 18.4%
+Non -Recurring 58.7% 59.5% 64.8% 10.6% 16.8% 60.5% 65.9% (6.5)%
+REVENUE MIX BY SERVICE LINE
+Q4 FY22 Q3 FY22 Q4 FY21
+Software Services 70% 73% 68%
+Managed Support Services 27% 24% 30%
+Platform Services 3% 3% 2%
+Total 100% 100% 100%
+=== page 10 ===
+KEY METRICS
+10
+EMPLOYEE STATISTICS
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.CLIENT CONTRIBUTION TO REVENUE
+Q4 FY22 Q3 FY22 Q4 FY21
+Top 10 customers 70.6% 67.8% 74.0%
+Top 20 customers 79.9% 76.7% 85.3%
+Q4 FY22 Q3 FY22 Q4 FY21
+Software Professional 670 615 447 
+S&M 63 60 51 
+G&A 66 64 54 
+Total 799 739 552 EMPLOYEE DETAILS
+=== page 11 ===
+KEY METRICS
+11NET DEBT POSITION
+(₹in lakhs )
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.Q4 FY22 Q3 FY22 Q4 FY21
+Term loans and working capital loan 6,582 5,542 5,600 
+Promoters 4,129 4,512 5,239 
+Convertible -Note - - 3,109 
+Gross Debt 10,711 10,054 13,947 
+Cash in Hand 1,576 1,653 3,448 
+Net Debt 9,135 8,401 10,500 
+=== page 12 ===
+LOOKING AHEAD IN FY23
+12
+ Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.•Revenue growth 17 -18%
+•Gross margin 30% 
+=== page 13 ===
+Thank You
+Proprietary and Confidential. © 2022 SecureKloud Technologies Ltd.

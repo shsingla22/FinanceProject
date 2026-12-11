@@ -2,10 +2,12 @@
 name: category-research
 description: >
   Research one investment category end to end. Given a category name —
-  "Cyber security", "Defence electronics", "Quick commerce" — it sweeps
-  every stored document of every company in the universe (conference
-  calls, investor presentations, annual reports, exchange filings, the
-  business descriptions), identifies every company that SELLS in that
+  "Cyber security", "Defence electronics", "Quick commerce" — it looks
+  for leads among EVERY listed company (NSE main board, NSE Emerge, BSE),
+  fetches into the stores any lead that has nothing on file, sweeps
+  every stored document of every company (conference calls, investor
+  presentations, annual reports, exchange filings, the business
+  descriptions), identifies every company that SELLS in that
   category and how central it is to them (pure play, a named business
   line, part of a broader offering), then runs every other skill in the
   skills folder on those companies — the AnalystSkill's combined rating
@@ -32,6 +34,42 @@ You give it a category name. It answers three questions, in order.
 2. **How good is each of them?** By running every sibling skill.
 3. **What does the category look like as a whole?** Side by side.
 
+## Where it looks — every listed company, not only the stores
+
+The stores were built for the NiftyTotalMarket constituents and the
+1,250 largest companies. A category's specialists are often smaller: the
+SME boards, BSE-only names. A sweep of the stores alone would never see
+them — the first Cyber security run found no pure play at all, because
+Quick Heal, TAC Infosec and Sattrix were not in the stores. So before
+the sweep (`scripts/discover.py`):
+
+1. **Leads** are sought among every listed company —
+   `ListedUniverse/listed_universe.csv`, about 5,000 names built from
+   NSE's main-board and Emerge lists and BSE's daily bhavcopy — by three
+   routes: the company's own name carries the category ("TechD
+   Cybersecurity"); the reading model, shown the whole list, names the
+   companies it knows to sell in it; and names **put forward** for the
+   category in `reference/nominated/<category>.csv` (symbol, name,
+   source, note) — a chart, an article, a hunch. Add a row there to make
+   sure a company is looked at.
+2. **A lead with nothing on file is onboarded**:
+   `ListedUniverse/onboard_companies.py` fetches its statements, price
+   history, conference calls, annual reports, presentations, management
+   history and exchange filings — from the exchanges and screener.in,
+   with each store's OWN fetcher — and writes them where every skill
+   already looks (`ProfitStatement/NiftyTotalMarket/{SYMBOL}.csv` and its
+   rows in `_all_profit_loss_long.csv`, and so on). What was found is
+   recorded in `ListedUniverse/onboarded_companies.csv`. A BSE-only
+   company is keyed by its BSE scrip code, the key screener.in uses.
+3. **A lead decides nothing.** The onboarded company is then swept, read
+   and placed like any other, on its own documents and a quote found in
+   them. The report lists every lead from beyond the stores, what could
+   be fetched for it and where it was placed; a put-forward name that is
+   on no exchange list is named as such.
+
+`--no-onboard` finds the leads and fetches nothing; `--only SYM,…`
+confines a run to those companies and skips the search.
+
 ## How the members are identified
 
 Three readings, each kept beside the others so the list can be checked.
@@ -47,8 +85,8 @@ Three readings, each kept beside the others so the list can be checked.
    the category's own name is its one defining term, and the report says
    so.
 2. **The sweep** (`scripts/corpus.py`) — mechanical and complete. Every
-   stored document of every company in the universe (NiftyTotalMarket ∪
-   the 1,250 largest by market cap): the business description, three
+   stored document of every company in the stores (the constituents file
+   and the onboarded companies): the business description, three
    years of calls, presentations, annual reports, and every exchange
    filing with the first pages of its attachment. Per company it keeps
    the counts by store and the PASSAGES — the text around each strong
@@ -76,8 +114,8 @@ Three readings, each kept beside the others so the list can be checked.
    listed — it is set aside, named, with the reason.
 
    **The second route.** Independently of the documents, the model is
-   asked which companies of the universe it knows to sell in the
-   category. A company it names is read like any other, so a member
+   asked which listed companies it knows to sell in the category (the
+   knowledge lead above). A company it names is read like any other, so a member
    whose documents use other words is not lost. Its knowledge is never
    evidence: where documents are on file, the documents decide; where a
    company has no business document on file at all, it is listed apart
@@ -96,13 +134,19 @@ has no route.
 | StockToIndexPriceEarningsRatio | executed inside that run, through the AnalystSkill's extension contract |
 | ComparisonSkill | executed, its own CLI, per company |
 | RecentAnalystSkill | executed inside the ComparisonSkill run (the one-year lens) |
-| DarvasSkill | its own engine functions on each member's daily bars, fetched fresh for the members (`scripts/darvas_probe.py`); plus the member's place in the skill's latest universe run — ledger, ladder watch, trade trace |
+| DarvasSkill | its own engine functions on each member's daily bars, fetched fresh for the members (`scripts/darvas_probe.py`; a BSE-only company under its BSE ticker); plus the member's place in the skill's latest universe run — ledger, ladder watch, trade trace |
 | ManagementChangeSkill · SpinOffSkill | the member's rows in the skill's latest universe run; `--fresh-scans` re-runs the skill's own CLI for the members into the category's folder |
 | a future skill | joins by shipping `category_interface.py` with `run(symbols) -> {"name", "status", "companies": {symbol: {"summary", "section_md"}}}` — no change here; a broken one is reported, never fatal |
 
-Each sibling runs in its own process, and none of their own files is
-written: a test hashes their caches, ledgers and stored runs before and
-after a category run.
+Each sibling runs in its own process. For a company the siblings have
+analysed before, none of their own files is written: a test hashes their
+caches, ledgers and stored runs before and after a category run. A
+company NEW to the stores is analysed by the siblings for the first time
+— their judges read its calls, and the answers land in their own caches,
+as for any company — and its three stored reports
+(`QualityAnalysis/{SYMBOL}_analysis.md`, `_comparison.md`,
+`_stock_to_index.md`) are written by the siblings' own `report` commands
+where none exists (`--no-reports` to skip).
 
 The DarvasSkill screens for THIS week's volume surges; a category wants
 the same reading for its members whether or not they surged. So the
@@ -121,7 +165,9 @@ python3 scripts/analyze.py list                            # the categories with
 python3 -m pytest scripts/test_skill.py -q                 # the tests, offline
 ```
 
-Options: `--include-peripheral` analyses the edge companies too ·
+Options: `--no-onboard` fetches nothing into the stores ·
+`--max-onboard N` caps the companies fetched in one run (60) ·
+`--include-peripheral` analyses the edge companies too ·
 `--no-fetch` reads the tape from the stored price archive ·
 `--fresh-scans` re-runs the two universe scanners for the members ·
 `--only SYM,SYM` sweeps a few companies · `--resweep` ignores the saved
@@ -130,7 +176,10 @@ sweep · `--workers N` parallel questions to the model · `--out DIR`.
 The reading model is `CATEGORY_JUDGE_MODEL` (else `ANALYST_MODEL`, else
 `claude-opus-5`), through the `claude` CLI. The first sweep of a category
 reads about a gigabyte of text (four to five minutes); it is saved and
-reused until the definition or the stores change. Every answer of the
+reused company by company — a later run re-reads only a company whose
+documents changed or that is new to the stores. Onboarding takes one to
+two minutes a company, and the siblings' first analysis of a company
+with calls on file several minutes more. Every answer of the
 model is cached per company and passage set in `.judge_cache.json`, so a
 re-run asks only what changed. The sibling skills answer from their own
 caches — about nine seconds a company.
@@ -143,6 +192,7 @@ caches — about nine seconds a company.
 | `companies/<SYMBOL>.md` | one member in full: every skill's record |
 | `_members.csv` | one row per member: place, rating, pillars, last year, patterns, risks, tape, changes |
 | `_screen.csv` | every company that mentions the category or was named by the model, listed or not, with its score and the reason |
+| `ListedUniverse/onboarded_companies.csv` (shared, not per category) | every company fetched into the stores, and what each store got for it |
 | `_evidence.csv` | every passage of every company that was read: document, page, role, text |
 | `category_latest.json`, `category_run.json.gz` | the run, machine-readable; the second re-renders the report |
 
@@ -174,6 +224,15 @@ repository's own data: every sibling run on real companies, a known CEO
 succession carried through, sibling state untouched, a whole run end to
 end, render reproducing the report byte for byte.
 
+The wider search is tested the same way: name resolution (ambiguous
+names refused), the three lead routes, what is fetched and what is left,
+the incremental sweep, the report's audit of every lead. The store side
+has its own suite, `ListedUniverse/test_listed_universe.py`: the three
+exchange lists, a failed source keeping its stored rows, log and long
+files changed only by the company's own rows, a store failing without
+stopping the others, and the registry checked against the files actually
+on disk.
+
 `evals/cyber_security_labelled.csv` is a hand-labelled set: members,
 companies the model must read and reject (banks protecting themselves, a
 company that suffered an incident), and companies that mention the
@@ -184,11 +243,20 @@ lists every labelled member and no labelled non-member.
 
 ## Limits, stated
 
-- **The universe is the stores.** A company with no call, presentation,
-  annual report or business description on file can be found only by its
-  name, its filings, or the model's memory — and is then listed as
-  unconfirmed. Section 5 names every such company. A company outside the
-  universe altogether (below the market-cap cut) cannot be found.
+- **A company is found if it is in the stores or a lead points to it.**
+  A small listed company whose name does not carry the category, that
+  the model does not know and that nobody put forward stays unseen —
+  `reference/nominated/` is how to close that for a name you know of.
+  Leads over the whole exchange are names, not documents: the sweep
+  itself reads only what is in the stores.
+- **A company from beyond the constituents is thinner.** SME-board
+  companies seldom hold conference calls, so their ratings are often
+  numbers-only; a BSE-only company has no filings feed here (NSE's is
+  the one this environment reaches); and the ManagementChangeSkill and
+  SpinOffSkill read only the constituents' filings, so such a company
+  shows as outside those two skills' universe.
+- **A lead onboarded and found not to be a member stays in the stores.**
+  Its data is real and harmless there; the registry says why it came.
 - **The category's share of a company's business** is given only where
   the company states it; most do not.
 - **Ratings describe the whole company.** For a member for whom the

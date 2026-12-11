@@ -1,0 +1,82 @@
+ 
+ 
+   R SYSTEMS INTERNATIONAL LIMITED  
+Corporate Identity Number : L74899DL1993PLC053579 
+[CMMI Level 5, PCMM Level 5, ISO 9001:2015 & ISO 27001:2013 Company]  
+C-40, Sector -59, NO IDA, Distt. Gautam Budh Nagar, U.P., India –  201 307 
+Phones: +91 -120-4303500  
+Fax: +91 -120-4082699  Email  : rsil@rsystems.co m 
+www.rsystems.com  Regd. Off.: GF-1-A, 6, Devika Tower,  
+Nehru Place, New Delh i- 110019  
+ 
+         
+   REF: SECT/03/2025/02                              DATE: MARCH 05, 2025   
+To,                                                                                                                                 
+The Managing Director  
+National Stock Exchange of India Limited  
+Exchange Plaza,  
+Bandra Kurla Complex, Bandra – East, Mumbai – 400 051  
+NSE Symbol – RSYSTEMS  To,                                                                                                                                 
+The General Manager  
+BSE Limited  
+Phiroze Jeejeebhoy Towers , 
+Dalal Street,  Mumbai – 400 001  
+BSE Scrip Code – 532735  
+ 
+Dear Sir,  
+ 
+SUB: PRESS RELEASE  
+ 
+Please find enclosed the press release titled “R Systems launches IoT Smart C2C 
+Connector on AWS to Simplify Smart Home Device Integration Challenges ”. 
+ 
+This information will also be hosted on the Company’s website, at https://www.rsystems.com/.  
+  This is for your information and records. 
+ 
+Thanking You,   
+For R Systems International L imited  
+ 
+ Bhasker Dubey  
+(Company Secretary & Compliance Officer )  
+   
+ 
+ 
+R Systems  launches  IoT Smart C2C Connector on AWS  to Simplify Smart Home Device 
+Integration  Challenges  
+Date:  March 5, 2025  
+Place: El  Dorado Hill s, CA  
+R Systems International Limited (a Blackstone portfolio Company), a global leader in digital 
+product engineering  announces the launch of its IoT Smart C2C Connector . Built on Amazon 
+Web Services (AWS), the IoT Smart C2C Connector  solve s challenges faced by  service 
+providers in  manag ing and integrat ing a diverse range of  smart home devices.  
+Solving the Smart Home Integration Challenge  
+The increasing diversity of smart home devices has made it challenging for service providers to offer a single, consistent user experience. Managing multiple platforms and interfaces often leads to inefficiencies, security risks, and operational bottlenecks.  
+The R Systems IoT Smart C2C Connector , built with AWS IoT Device Management  
+capabilities, enabl es secure bidirectional communication between smart home devices  and 
+OEM clouds , delivering a simplified, secure, and scalabl e approach to smart device 
+management.  The R Systems IoT Smart C2C Connector enables a consistent device 
+management experience across multiple smart home environments. The C2C connector does 
+not store any user data (like PII, access tokens, device information), reinforcing security and compliance.  
+Key Benefits  of IoT Smart C2C Connector   
+• Simplified Smart Home Connectivity : Supports connectivity with AWS IoT Device 
+Management.   
+• Secure & Compliant Communication: Ensures data integrity and privacy through OAuth authentication.  
+• Optimized Cost & Performance: AWS Lambda deployment reduces costs while maintaining high performance.  
+• Ease of Integrations : Supports a unified interface through pre -defined data models in 
+AWS IoT Device Management . 
+“Smart home ecosystems are evolving rapidly, and seamless connectivity is key to driving exceptional user experiences. With the launch of our IoT Smart C2C Connector, we are enabling solution providers to integrate and manage smart home devices effortlessl y, 
+leveraging secure cloud -based communication and unified API controls,” said Srikara Rao, 
+Chief Technology Officer -  Cloud, Cyber Security Services, R Systems . 
+ 
+ 
+
+About R Systems:  
+R Systems is a leading digital product engineering company that designs and develops chip -to-
+cloud software products, platforms, and digital experiences that empower its clients to achieve 
+higher revenues and operational efficiency. Our product mindset and engineering capabilities in Cloud, Data, AI, and CX enable us to serve key players in the high- tech industry, including 
+ISVs, SaaS, and Internet companies, as well as product companies in telecom, media, finance, manu facturing, health and public services verticals.  
+The connector is now on AWS marketplace  
+https://www.rsystems.com/our -partners/aws/iot- smart -connector/  
+Media Contact Details  
+Mansha Gagneja, R Systems International Ltd,  mansha@rsystems.com . 
+ 

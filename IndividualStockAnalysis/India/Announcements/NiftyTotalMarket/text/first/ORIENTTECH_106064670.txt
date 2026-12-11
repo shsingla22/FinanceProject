@@ -1,0 +1,240 @@
+ 
+ 
+ 
+ 
+ 
+Date: November 19, 2024  
+ 
+To, 
+The Manager  
+Listing Department  
+Bombay Stock Exchange (BSE)  
+Phiroze Jeejeebhoy Towers  
+Dalal Street  
+Mumbai - 400 001  
+Scrip Code: 544235  
+ To, 
+The Manager  
+Listing Department  
+National Stock Exchange (NSE)  
+Exchange Plaza, 5th Floor  
+Plot No. C/1, G-Block  
+Bandra-Kurla Complex  
+Bandra (E), Mumbai - 400 051  
+Symbol: ORIENTTECH  
+ 
+SUB: TRANSCRIPT OF Q2 FY25 POST RESULTS EARNING CALL  
+ 
+Dear Sir/Madam,  
+ 
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015 (Listing Regulations), please find enclosed the transcript of Post 
+results earning call for Q2 FY25 held on Tuesday, November 12, 2024. Kindly take the 
+same on your records.  
+ 
+For ORIENT TECHNOLOGIES LIMITED  
+(formerly known as orient technologies private limited)  
+ 
+ 
+ 
+ 
+Ms. Nayana Nair  
+Company Secretary and Compliance Officer  
+ACS-65753    
+
+ 
+ Page 1 of 16  
+ 
+Orient Technologies Ltd  
+Q2 & H1FY25 Earnings Con-call 
+12th November 2024 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Management: 
+ 
+1. Ajay Sawant - Chairman & Managing Director  
+ 
+2. Sunil Arora - Chief Financial Officer  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Page 2 of 16 
+ 
+ 
+Orient Technologies Limited 
+Q2 & H1 FY25 Earnings Conference Call  
+November 12th, 2024 
+ 
+ 
+Moderator: Ladies and gentlemen, I am Farah, moderator for this conference call. Welcome to the 
+Conference Call of Orient Technologies Limited arranged by Concept Investor Relations to 
+discuss its Q2 and H1 FY25 Results. 
+We have with us today Mr. Ajay Sawant, Chairman and Managing Director, and Mr. Sunil 
+Arora, Chief Financial Officer. At this moment, all participants are in the listen only mode. 
+Later, we will conduct a question-and-answer session, at that time if you have any question, 
+you may enter “*” and “1” on your touchtone keypad. Please note that this conference call is 
+being recorded. I would now like to hand over the floor to Mr. Ajay Sawant.Thank you and 
+over to you, sir. 
+Ajay Sawant:  Thank you Farah. Good afternoon ladies and gentlemen. I am Ajay Sawant, Chairman and 
+Managing Director of the company. Along with me I have our CFO, Mr. Sunil Arora is here on 
+the call. I would like to express my sincere gratitude to all of you for taking the time from 
+your busy schedule to join us for today's earning call, which is primarily for discussing Q2 & 
+H1FY25 results. 
+Firstly, I would like to give you some background about our company, followed by financial 
+and then we shall proceed to the question-and-answer session. I hope this flow will help all of 
+us. We recently made a positive debut on the stock exchange in the month of August. So to 
+be specific, we got listed on 28th of August. 2024. Our IPO received an overwhelming 
+response by the investor community, and we are really thankful to them. This marks a 
+milestone in our journey of our company. We are primarily a service provider in the 
+information technology world. We have been serving the entire community for last more 
+than 27 years. 
+Our business is categorized into three different segments, primarily into IT infrastructure 
+products and solutions that is number one, LOB, which will consist of two business units, 
+which is end user computing and data center solutions, which contributes to around 63% of 
+our revenue. 
+Second business unit is, we call it as cloud and data management services, which is our LOB, 
+under which again there are two business units, which talks about cloud and DevOps and 
+ 
+ Page 3 of 16 
+digital transformation we say. This particular LOB contributes to 21.33% of our entire H1 
+revenue. And the most important revenue is third LOB which is IT enabled services, which 
+consists of cyber security services as well as all the services in terms of we call it as a ITSM 
+services which contributes to approximately 16% of our H1 revenue. We serve diversified 
+sectors such as BFSI, government, IT, healthcare, broadcasting, media production and 
+distribution and other segments, which we call it as a mid-market. Majority of our customer 
+base is in India. Though we have a branch in Singapore, we serve mainly our IT customers 
+from Singapore, and we bill it from Singapore. We are strategically positioned to capitalize on 
+the growing opportunity in the cloud and data security sectors. Our focus remains on scaling 
+our offerings, driving customer centric innovations and delivering long term valued for all our 
+stakeholders. 
+The performance demonstrated this quarter underscores the resilience of our business 
+model, as well as the continued strong demand for our diverse range of services and 
+solutions. Those significant investment in innovation and the expansion of our service 
+portfolio. We are reinforcing our leadership in the industry and ensuring that we meet the 
+evolving needs of our customers. If you see the Q2 highlights, we are already put up that 
+yesterday night after our board meeting on various exchanges, and SEBI, plus the investment 
+deck is also available on those exchanges, and it's been circulated to all the analysts. I hope 
+everybody has received it. But to give the highlight perspective, we have total income of 
+around Rs. 225.07 crore in Q2 of FY25 against Rs.149.31 crore against our last quarter which 
+is Q1 of FY24, showcasing a growth of around 50.74%. If I consider a revenue from operations 
+perspective, which is quarter ended September 30th, 2024 we stood at around Rs.223.14 
+crore, as compared to Rs.148.85 crore against our last quarter which is Q1 of FY25 
+showcasing a growth of 49.92%.The EBITDA, if you consider in Q2 of FY25 was Rs.20.72 crore 
+vis-à-vis with Rs.13.65 crore in Q1 FY25 which is again showing a massive growth of around 
+51.76%.  
+Overall, the company's EBITDA margin stood up at around 9.21%.If I get into the earning per 
+share perspective, Q2 FY25 we stood at 4.15 as against 2.59 of Q1 FY25 showcasing a growth 
+of 60.25%,this is as far as Q2 number goes. The highlights of H1 FY25 vis-à-vis H1 of FY24, the 
+total income stood at around 374.38 crore in H1 25 vis-à-vis 268.17 crore in H1, of FY24 which 
+is showcasing a growth of around 39.61%.Revenue from operations in H1 of FY25 stood at 
+around Rs.371.99 crore as compared to Rs.266 crore of H1 of FY24, showcasing a good 
+growth of 39.68%. EBITDA, which stood at Rs.34.37 crore in H1 of FY25 as against 
+Rs.24.65crore of H1 of FY24, showcasing of great growth of around 39.42%.  
+The company's EBITDA margin stood at around 9.18%. If I get back to the EPF in H1 of FY25 
+we stood at around 6.70 vis-à-vis with 4.68 in H1 of FY24 showcasing a growth of around 
+43.07%.From a segment perspective, the majority of the business came from the mid-market 
+segment. Mid-market, when we consider mid-market, it includes infrastructure, real estate, 
+logistics, education, e-commerce, commemorates, energy and service industries. This has 
+ 
+ Page 4 of 16 
+contributed towards a 53.89% of our total H1 revenue. BFSI has contributed to 19.62% of our 
+total revenue, IT customers has contributed to 9.17%, government and PSU has contributed 
+to 8.15%, communication customers have contributed to 6.36%, and healthcare and pharma 
+contributed to around 2%. This is what the majority of our customers has contributed. 
+There are various milestones and new business expansion that we have achieved during this 
+H1 part of it.Let me tell you that from a client growth and increased revenue perspective, 
+Coal India is one of our important customer who has added two more subsidiaries, further 
+increasing the demand of cloud services and contributing to a growth in Orient Cloud services 
+revenue. There are many multi-year contracts with leading institutions like SIDBI, NEML and 
+BECIL, which is Broadcast Engineering Consultants India limited. National e-markets Limited, 
+all have contributed for our multiyear contract on cloud. 
+Strategic empanelment, we have worked with the PSB Alliance. As you all know that PSB 
+Alliance is a nothing but a consortium of around 12 public banks, which are combined 
+together and they have empanelled Orient, as cloud service providers. So hopefully we will be 
+going back to them and talking about the cloud services to them, and we hope to get a huge 
+revenue coming from these 12 public sector banks. The empanelment allows public sector 
+banks to seamlessly adopt AWS cloud solutions without needing for a separate procurement. 
+So that helps us, because the prices are fixed for all these 12 public sector banks, and they 
+need to choose the partner like Orient, and we can go on doing business with them now. This 
+also supports the government of India's enhanced access and service excellence agenda, 
+driving digital innovation in the financial ecosystem. From a strategic multiyear technology 
+services deal. Orient Technologies has secured several strategic multiyear technology services 
+deals with prominent companies, which I can't mention the names, as I do not have a consent 
+with me right now, but once we get into more and more interaction with those customers, 
+we may get those concerns to openly share their names. This has further solidified our 
+position as a leader in the industry. These long term partnerships and planning diverse 
+sectors such as finance, healthcare and energy, public sector and manufacturing will enhance 
+Orient service offerings and drive sustainable revenue growth. Through these collaborations, 
+Orient aims to co-create innovative solutions, leveraging cloud computing, data analytics, AI 
+and automation, empowering clients to achieve scalability, security and operational 
+excellence, while reinforcing Orient commitment to business. 
+We are delighted to report another quarter of exceptional performance as Orient 
+Technologies continues to deliver remarkable growth and operational strength. Our revenue 
+and profitability has risen significantly, a testament to the power of our strategic vision and 
+the cohesive efforts of our teams across all business units. Every member of our Orient family 
+has contributed to this achievement, embodying our values of resilience, innovation and 
+collaboration. As we move into Q3 we have a robust pipeline in place filled with high 
+potential opportunities that we are excited to bring to fruition . With a stable market 
+environment, Orient is well positioned to accelerate its momentum and pursue ambitions 
+ 
+ Page 5 of 16 
+growth objectives. We remain committed to pushing boundaries, unlocking new possibilities 
+to our clients and driving sustained value for our stakeholders. The journey ahead holds 
+immense promise, and we are ready to seize it with confidence and purpose. I hope this gives 
+a complete financial understanding of our business, and now I keep it open for question-and-
+answer if you have any. 
+Moderator:  Thank you very much, sir. We will now begin with the question-and-answer session. The first 
+question is from the line of Hiren from Axis. Please go ahead. 
+Hiren: Just two small questions. One is, on your CAPEX plans going forward and second is, I just 
+missed the starting of the conversation. So what was your total order book, I believe at the 
+time of the IPO, it was Rs.101 crores. So on your current order book, and how do you see 
+your order book growing going forward? 
+Ajay Sawant:  Okay, thanks Hiren. I hope you understood the entire numbers, as you said, that you missed 
+some initial portion of it. 
+Hiren: Yes 
+Ajay Sawant:  Yes. So, our H1 growth is approximately 40%which is 39.61%to be precise, in terms of income 
+and revenue from growth is 39.68 over last financial year. EBITDA growth of around 39.42% 
+over last year and EPS, we have grown by around 43% this is our as far as H1.Coming back to 
+the CAPEX investment, let me honestly share with you that all the IPO proceeds which has 
+come was mainly towards two parts of our business. One was, DaaS and as you know that we 
+got listed on 20th of August, we are not utilized much of our amount for that because we got 
+only one month till 30th of September, to utilize those proceeds. But majority of our CAPEX 
+investment will get into building our own stock for which we have taken a property in market, 
+and that payment has been made from the IPO proceed, as per our RHP. So those investment 
+in terms of taking the property is already done, and hopefully we will be getting the possesion 
+of this property by January, and after that, we will be building our security operating center 
+there, for which we require some CAPEX investment there, so all the IPO proceed for the 
+building up of stock will be consuming in Q4 of FY24.So, I hope you got the CAPEX investment 
+perspective clear. Your next question of order in hand, we have a total order which will be 
+billing as of now is Rs.165.51 crore. 
+Moderator:  Thank you. The next question is from the line Darshil Javeri from Crown Capital. Please go 
+ahead. 
+Darshil Javeri:  Just wanted to know like now we have performed extremely well right now. So what kind of 
+growth trajectory are we seeing at, what kind of revenue guidance could we have for maybe 
+FY25 and even beyond that sir. And with the higher revenue, how will we see our margins 

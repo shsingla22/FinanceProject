@@ -1,0 +1,138 @@
+ 
+   
+ EL/SEC/2025 -26/122  
+ 
+March 05, 2026  
+ 
+Corporate Relationship Department  
+BSE Limited  
+1st Floor, New Trading Ring Rotunda  
+Building, P J Towers, Dalal Street, Fort,  
+Mumbai - 400 001  The Manager, Listing Department  
+National Stock Exchange of India Limited  
+"Exchange Plaza", C -1, Block G,  
+Bandra -Kurla Complex, Bandra (E),  
+Mumbai - 400 051  
+ 
+Script Code:  543533   
+Symbol:  EMUDHRA  
+ 
+Dear Sir/Madam,  
+ 
+ 
+Sub: Press Release  
+ 
+Please find enclosed the Press Release titled “eMudhra Calls for Strong Authentication as 
+NIS2 and DORA Expand Enterprise Cybersecurity Obligations .” 
+ 
+This information will also be hosted on the website of the company at www.emudhra.com   
+ 
+This is for your information and records.  
+ 
+Thanking you  
+ 
+Yours faithfully,  
+ 
+For eMudhra Limited  
+ 
+ 
+ 
+Johnson Xavier  
+Company Secretary & Compliance Officer  
+Membership No. A28304  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+eMudhra Limited 
+eMudhra Digital Campus, 12-Pl-A & 12-Pl-B, Hi-Tech Defence and Aerospace Park (IT sector), Jala Hobli, B.K. Palya, 
+Bengaluru, Karnataka 562149 J Phone: +91 80 4848 4001 I Email: corporate @emudhra.comIWeb:www.emudhra.com 
+CIN -l72900KA2008PLC060368 
+ 
+   
+ PRESS RELEASE  
+ 
+eMudhra Calls for Strong Authentication as NIS2 and DORA Expand Enterprise Cybersecurity 
+Obligations  
+ 
+eMudhra  emphasizes PKI -based identity and authentication as key controls for organizations 
+addressing new EU cybersecurity mandates under NIS2 and DORA.  
+ 
+THE HAGUE, NETHERLANDS, March 5, 2026  /EINPresswire.com / --eMudhra   today highlighted 
+the growing role of strong authentication and public key infrastructure (PKI) in helping 
+organizations comply with Europe’s new cybersecurity regulations, including the NIS2 
+Directive and the Digital Operational Resilience Act (DORA).  
+ 
+The regulations significantly expand cybersecurity obligations for organizations operating in or 
+serving the European Union, requiring stronger identity verification, supply chain security, risk 
+management, and incident reporting controls. The mandates place increased responsibility on 
+boards and executive leadership to ensure operational resilience and reduce cyber risk 
+exposure.  
+ 
+eMudhra said identity -based attacks remain one of the largest enterprise vulnerabilities, with 
+compromised credentials, unauthorized access, and weak authentication continuing to drive 
+major security incidents. The company emphasized that cryptographic identity, certificate -
+based authentication, and lifecycle management of digital credentials provide a foundational 
+control for securing enterprise attack surfaces.  
+ 
+PKI-based authentication enables organizations to establish trusted identities for users, 
+devices, applications, and automated systems, ensuring only authorized entities can access 
+critical infrastructure. According to eMudhra, this approach strengthens zero trust 
+architectures, secures machine -to-machine communication, and improves visibility across 
+distributed digital environments.  
+ 
+“Regulators are shifting cybersecurity accountability from technology teams to executive 
+leadership,” said Carmine Auletta, Managing Director, eMudhra Europe. “Strong 
+authentication and verifiable digital identity are no longer optional controls. They are 
+becoming a core requirement for operational resilience and digital trust.”  
+ 
+eMudhra’s trust infrastructure supports certificate lifecycle management, identity assurance, 
+secure device authentication, and post -quantum readiness designed to align with evolving 
+regulatory frameworks across Europe and other global markets.  
+ 
+The company said the increasing regulatory focus reflects a broader shift toward securing 
+digital infrastructure at scale, particularly as organizations expand cloud adoption, digital 
+services, and autonomous systems.  
+ 
+About eMudhra  
+ 
+eMudhra is a global provider of digital identity, authentication, and trust services, enabling 
+secure digital transformation for enterprises and governments. With a strong foundation in 
+PKI, digital signatures, certificate lifecycle management, and identity and access management 
+eMudhra Limited 
+eMudhra Digital Campus, 12-Pl-A & 12-Pl-B, Hi-Tech Defence and Aerospace Park (IT sector), Jala Hobli, B.K. Palya, 
+Bengaluru, Karnataka 562149 J Phone: +91 80 4848 4001 I Email: corporate @emudhra.comIWeb:www.emudhra.com 
+CIN -l72900KA2008PLC060368 
+ 
+   
+ (IAM), eMudhra powers secure transactions and digital public infrastructure at population 
+scale.  
+ 
+Serving customers across more than 35+ countries, eMudhra partners with leading technology 
+providers and governments worldwide to deliver compliant, scalable, and high -assurance 
+digital trust solutions.  
+ 
+As global cyber threats continue to evolve, eMudhra said establishing verifiable trust across 
+users, devices, and digital services will be essential to protecting digital economies and public 
+infrastructure.  
+ 
+Press Contacts:  
+ 
+eMudhra | sudesh.k@emudhra.com  
+eMudhra Limited 
+eMudhra Digital Campus, 12-Pl-A & 12-Pl-B, Hi-Tech Defence and Aerospace Park (IT sector), Jala Hobli, B.K. Palya, 
+Bengaluru, Karnataka 562149 J Phone: +91 80 4848 4001 I Email: corporate @emudhra.comIWeb:www.emudhra.com 
+CIN -l72900KA2008PLC060368 

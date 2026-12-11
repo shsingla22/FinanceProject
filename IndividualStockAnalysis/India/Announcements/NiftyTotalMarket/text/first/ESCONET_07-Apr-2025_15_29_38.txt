@@ -1,0 +1,111 @@
+ESCONET TECHNOLOGIE S LIMITED 
+Formerly Esconet Technologies Private Limited 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+Date: Monday 7th April 2025  
+To, 
+The Manager  
+Listing Compliance Department  
+National Stock Exchange of India Limited  
+Exchange Plaza, Plot No. C/1, G-Block  
+Bandra Kurla Complex  
+Bandra (East), Mumbai- 400 051. 
+ 
+Sub: Intimation pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015 regarding launch of 
+New Product “HexaData HD-SW300”.  
+ 
+REF: NSE SYMBOL: ESCONET  
+ISIN: INE0RQZ01017  
+ 
+Dear Sir/ Ma’am,  
+ 
+Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015, we are pleased to inform that Company has launched a new product 
+“HexaData HD-SW300” . 
+ 
+A sperate sheet containing detailed information is attached herewith as Annexure citing the brief details of 
+the Product along with key uses, target verticals etc.  
+ 
+Exchange is requested to take note of the same in records.  
+ 
+For and Behalf of  
+Esconet Technologies Limited  
+ 
+ 
+ 
+ 
+Rajnish Pandey  
+Company Secretary & Compliance O Ưicer 
+Membership No.: ACS – 67445  
+ 
+  
+
+ESCONET TECHNOLOGIE S LIMITED 
+Formerly Esconet Technologies Private Limited 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+ESCONET TECHNOLOGIES LAUNCHES HEXADATA HD-SW300: THE AI FACTORY IN A 
+BOX POWERED BY NVIDIA BLACKWELL 
+ 
+New Delhi, India – 07th April 2025 –    Esconet Technologies Limited, a premier provider of IT 
+infrastructure solutions, is excited to announce the launch of its most advanced AI server to 
+date—the HexaData HD-SW300, aptly referred to as an "AI Factory in a Box." 
+ 
+At the heart of the HD-SW300 is the revolutionary NVIDIA Blackwell B200 Tensor Core GPU, 
+coupled with NVIDIA NVLink ™ and NVSwitchchip ™ technologies to deliver unmatched GPU-to-
+GPU bandwidth and scalability. Designed to push the boundaries of next-gen AI, the HD-
+SW300 promises 2.5X to 3X performance over previous-generation H100-based systems. 
+ 
+This innovative platform accommodates flexible CPU configurations, allowing customers to 
+select between Intel or AMD server-grade processors, with capabilities extending to 384 CPU 
+cores and an impressive 8TB of DDR5 memory. Such specifications empower users to manage 
+even the most intensive AI and High-Performance Computing (HPC) workloads effectively. 
+ 
+The HD-SW300 delivers: 
+ 
+ Performance: Supports up to 8 NVIDIA B200 GPUs, offering over 20 PFLOPs of AI 
+performance.  
+ Bandwidth: Delivers a remarkable 1.8 TB/s NVLink bandwidth for efficient GPU 
+connectivity.  
+ Memory Capacity: Supports 192 GB HBM3e per GPU, totaling over 1.5 TB of GPU 
+memory. 
+ Infrastructure: Designed to handle 18KW of power and cooling, reflecting its robust 
+computational capabilities.  
+ 
+Key Use Cases 
+The HD-SW300 is purpose-built for: 
+ Large Language Model (LLM) Training 
+ Generative AI and Multimodal AI 
+ Digital Twins and Real-Time Simulation 
+ High Performance Computing (HPC) 
+ AI-Driven Data Analytics 
+Target Verticals 
+ Industries and institutions poised to benefit include: 
+ Manufacturing & Digital Twin environments 
+ Healthcare & Life Sciences (genomics, diagnostics) 
+ Government, Defense & Research agencies 
+ BFSI sector for AI-led insights and risk modeling 
+ Automobile industry for AV model training, sensor fusion, and real-time inference 
+ESCONET TECHNOLOGIE S LIMITED 
+Formerly Esconet Technologies Private Limited 
+Reg. Off. D – 147, Okhla Industrial Area, Phase – I, New Delhi, India – 110020 
+Phone: +91.11.42299700 | E-mail: cs@esc.co.in 
+Web: www.esc.co.in 
+CIN: L62099DL2012PLC233739  
+ 
+ 
+“With the launch of the HD-SW300, we are equipping enterprises to build and scale AI with 
+unmatched computational density and flexibility,” stated Sunil Kumar Agrawal, Whole Time 
+Director of Esconet Technologies Limited. “Our dedication to providing cutting-edge 
+technology under the HexaData brand remains steadfast as we transition into an AI-first era.” 
+ 
+ 
+*********  

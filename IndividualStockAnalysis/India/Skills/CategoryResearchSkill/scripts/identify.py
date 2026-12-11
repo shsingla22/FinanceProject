@@ -127,18 +127,27 @@ THE LIST
 {rows}"""
 
 
-def knowledge_sweep(cat, uni: dict, allow_ai: bool = True, runner=None, chunk: int = 420) -> dict:
-    """The model's own knowledge of the universe, a route independent of
-    the stored documents. {'status', 'named': {symbol: {what, confidence}}}."""
+def knowledge_sweep(cat, uni: dict, allow_ai: bool = True, runner=None, chunk: int = 420, key: str = "knowledge",
+                    workers: int = 1) -> dict:
+    """The model's own knowledge of a list of companies, a route
+    independent of the stored documents.
+    {'status', 'named': {symbol: {what, confidence}}}. `key` names the
+    list in the cache, so two lists never answer for each other."""
     syms = sorted(uni)
     named: dict[str, dict] = {}
     statuses = []
-    for i in range(0, len(syms), chunk):
-        part = syms[i:i + chunk]
+    parts = [syms[i:i + chunk] for i in range(0, len(syms), chunk)]
+
+    def one(job):
+        n, part = job
         rows = "\n".join(f"{s} | {uni[s]['company']} | {uni[s]['industry'] or 'not tagged'}" for s in part)
         prompt = KNOW_PROMPT.format(name=cat.name, in_scope=cat.in_scope, out_of_scope=cat.out_of_scope, rows=rows)
-        res = J.ask(f"{cat.slug}::knowledge::{i // chunk}", J.stamp_of(PROMPT_VERSION, cat.stamp(), rows),
-                    prompt, allow_ai=allow_ai, runner=runner, require=("members",))
+        return part, J.ask(f"{cat.slug}::{key}::{n}", J.stamp_of(PROMPT_VERSION, cat.stamp(), rows),
+                           prompt, allow_ai=allow_ai, runner=runner, require=("members",))
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        answers = list(pool.map(one, enumerate(parts)))
+    for part, res in answers:
         statuses.append(res["status"])
         if not J.ok(res):
             continue
@@ -263,11 +272,14 @@ def ground(answer: dict, passages: list[dict]) -> list[dict]:
     return kept
 
 
-def judge_company(cat, ev: dict, allow_ai: bool = True, runner=None) -> dict:
+def judge_company(cat, ev: dict, allow_ai: bool = True, runner=None, fallback=None) -> dict:
     """The judge's placement of one company, grounded.
     {'status', 'membership', 'what_it_sells', 'share_of_business', 'why',
      'evidence': [grounded], 'confidence', 'grounded': bool, 'passages_read'}"""
     passages = pick_passages(ev)
+    if not passages and fallback is not None:
+        # a lead whose documents never use a strong term is read on the supporting terms instead
+        passages = pick_passages({"passages": fallback()})
     if not passages:
         return {"status": "no passages", "membership": "not a member", "evidence": [], "grounded": True,
                 "passages_read": 0, "why": "No stored document of the company uses the category's terms."}
@@ -302,6 +314,9 @@ def decide(ev: dict, mech: dict, verdict: dict | None, known: dict | None, has_b
            'knowledge'   no business document on file; the model's own
                          knowledge names it (listed apart, never mixed in)
     """
+    if verdict and verdict.get("status") == "no passages" and has_business_docs and known:
+        verdict = {**verdict, "status": "judged", "confidence": "",
+                   "why": "A lead, but none of its stored documents uses the category's terms, strong or supporting."}
     row = {"symbol": ev["symbol"], "company": ev["company"], "industry": ev["industry"],
            "score": mech["score"], "score_derivation": mech["derivation"], "strong_hits": mech["strong_hits"],
            "named_by_model": bool(known), "model_note": (known or {}).get("what", ""),
@@ -338,19 +353,28 @@ def decide(ev: dict, mech: dict, verdict: dict | None, known: dict | None, has_b
 
 
 def identify(cat, evidence: dict[str, dict], allow_ai: bool = True, workers: int = 6, runner=None,
-             knowledge_runner=None, progress=None) -> dict:
+             knowledge_runner=None, progress=None, knowledge: dict | None = None,
+             leads: set[str] | None = None) -> dict:
     """The whole identification. Returns
-    {'rows': {symbol: row}, 'knowledge': {...}, 'counts': {...}, 'judge': str}."""
+    {'rows': {symbol: row}, 'knowledge': {...}, 'counts': {...}, 'judge': str}.
+
+    `knowledge` is a knowledge sweep already made (over every listed
+    company, by discover.py); without it the sweep is made here over the
+    companies in `evidence`. `leads` are companies to read whatever the
+    documents' own score — put forward by name or nomination."""
     uni = C.universe()
     mech = {s: mechanical(ev) for s, ev in evidence.items()}
-    know = knowledge_sweep(cat, {s: uni[s] for s in evidence if s in uni}, allow_ai=allow_ai,
-                           runner=knowledge_runner if knowledge_runner is not None else runner)
-    named = know["named"]
-    queue = [s for s, ev in evidence.items() if shortlisted(ev, mech[s]) or s in named]
+    know = knowledge if knowledge is not None else knowledge_sweep(
+        cat, {s: uni[s] for s in evidence if s in uni}, allow_ai=allow_ai,
+        runner=knowledge_runner if knowledge_runner is not None else runner)
+    named = {s: v for s, v in know["named"].items() if s in evidence}
+    leads = leads or set()
+    queue = [s for s, ev in evidence.items() if shortlisted(ev, mech[s]) or s in named or s in leads]
     verdicts: dict[str, dict] = {}
 
     def one(s):
-        return s, judge_company(cat, evidence[s], allow_ai=allow_ai, runner=runner)
+        loose = (lambda: C.supporting_passages(s, cat)) if (s in leads or s in named) else None
+        return s, judge_company(cat, evidence[s], allow_ai=allow_ai, runner=runner, fallback=loose)
 
     if queue:
         with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
@@ -364,6 +388,7 @@ def identify(cat, evidence: dict[str, dict], allow_ai: bool = True, workers: int
         has_docs = any(docs.get(k) for k in ("overview", "calls", "presentations", "annual_reports"))
         rows[s] = decide(ev, mech[s], verdicts.get(s), named.get(s), has_docs)
         rows[s]["shortlisted"] = s in queue
+        rows[s]["lead"] = s in leads
     counts: dict[str, int] = {}
     for r in rows.values():
         counts[r["tier"]] = counts.get(r["tier"], 0) + 1

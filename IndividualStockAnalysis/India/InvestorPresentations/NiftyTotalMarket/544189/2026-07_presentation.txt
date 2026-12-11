@@ -1,0 +1,638 @@
+
+=== page 1 ===
+ 
+ 
+Date:  09th July  2026  
+To, 
+The Manager , 
+Listing Department,  
+BSE Limited,  
+SME Division  
+P. J Towers, Dalal Street,  
+Mumbai — 400001  
+ 
+Subject:  Submission of Investor Presentation  for FY  2025 -2026  
+ 
+Ref: Scrip Code: - 544189  – SATTRIX INFORMATION  SECURITY LIMITED  
+ 
+Dear Sir/Madam,  
+ 
+Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015 ("Listing Regulations"), please find enclosed the Investor 
+Presentation of Sattrix  Information Security Limited  
+ 
+ 
+Kindly take the above on your records.  
+ 
+Thanking you,  
+ 
+Yours faithfully,  
+ 
+For Sattrix Information Security Limited,  
+(Formerly  known as Sattrix Information Security Private Limited)  
+ 
+ 
+ 
+ 
+ 
+SACHHIN KISHORBHAIGAJJAER    
+Managing Director  
+DIN: 06688019  
+ 
+=== page 2 ===
+SATTRIX INFORMATION
+SECURITY LTD.
+INVESTOR PRESENTATION FY 2025-26
+Cybersecurity · AI-Driven Defense · Managed Security Services · Digital Resilience
+
+=== page 3 ===
+Table of Content
+Company Overview · Vision & Mission · Key Highlights
+Industry Landscape
+Executive Summary
+Industry Overview
+2
+Revenue Trends · BU Mix · Pipeline
+Sales & Business Growth
+Customer Growth · Retention · Concentration
+Customer Portfolio
+Key Deals · Quarterly Wins · Enterprise Logos
+Project Wins & Momentum
+P&L · EBITDA · PAT · Balance Sheet
+Financial Performance
+Utilization · NOC/SOC · Operational KPIs
+Awards · Press · Partnerships
+Headcount · Attrition · Workforce Distribution
+Growth Plan
+Delivery Excellence
+Brand & Recognition
+Human Capital
+Why Sattrix
+=== page 4 ===
+Executive Summary
+Company Overview · Vision & Mission · Key Highlights
+01
+=== page 5 ===
+About Sattrix Information Security
+Designed for a World
+Where Everything Is Connected.
+GLOBAL PRESENCE · 4 LOCATIONS
+CERTIFICATIONS &
+RECOGNITIONCybersecurity & compliance built into the core of every digital environment.
+Integrity by Design Collaborative Strength
+Client-First Thinking Relentless Execution
+Adaptability at ScaleDriving intelligent business transformation with security at the
+core of every decision.
+Universe — The complete, interconnected system Satt (शत)
+Ri (र)
+X (क्ष)Risk — The uncertainty within complex environments
+Extenuation — Reduction, control, and eliminationSattrix Powers Intelligent Enterprise TransformationSATTRIX'S VISION
+OUR VALUESOUR NAME, OUR INTENT
+4
+2013
+200+
+500+
+24x7
+Est. Year
+Total
+Customers
+Projects
+ExecutedUSA
+ISO 9001:2015 ISO 27001:2013UAE Malaysia India
+(HQ)
+Global
+Support
+=== page 6 ===
+Company Structure
+5Global Subsidiaries & Corporate Presence
+SATTRIX INFORMATION
+SECURITY LIMITED
+SATTRIX SOFTWARE
+SOLUTIONS PRIVATE
+LIMITEDSATTRIX
+INFORMATION
+SECURITY DMCCSATTRIX
+INFORMATION
+SECURITY INC.SATTRIX
+INFORMATION
+SECURITY SDN. BHD.Parent Compan y | List ed En tity
+Indian Wholly Owned Subsidiary Dubai – Wholly Owned Subsidiary Delaware, United States Malaysia Subsidiary
+=== page 7 ===
+Board of Directors
+The backbone of our organization – Meet our visionary board members.
+Managing Director Whole-time Director & CFO Independent Director Director Independent Director
+06688019 07737921 10289723 10289724 09013533
+16.09.2013 09.02.2018 23.09.2023 23.09.2023 14.08.2025Sachhin Kishorbhai
+GajjaerRonak Sachin
+GajjaerAbhishek Madanlal
+BinaykiaMayur Durgasing
+RathodDarshil
+Hemendrakumar Shah
+DIN: DIN: DIN: DIN: DIN:
+Date of Appointment: Date of Appointment: Date of Appointment: Date of Appointment: Date of Appointment:
+6
+=== page 8 ===
+Our Services - What We Provide
+Four Integrated Systems · One Unified Cybersecurity Spine
+7Operate security as a
+continuous function
+Always On · Always Aware ·
+Always ControlledModernization · Data & Experience ·
+AutomationSecure Core · Operate with Control ·
+Test & ChallengeAssess What Matters · Govern
+with ConfidenceSOC Services — 24x7
+monitoring & incident response
+MDR — Detection and
+Response
+Vulnerability Assessment
+Device Management
+IT Infrastructure Support
+Compliance-as-a-ServiceCloud Transformation
+Application Modernization
+Data Analytics
+Customer Experience
+AI Adoption
+Intelligent Process AutomationInfrastructure Security
+Application Security
+Data Protection
+Endpoint Security
+Offensive Security
+Operations SecuritySecurity Assessment
+Application Security
+Network Security
+IoT Security
+Audit & Compliance
+vCISOSecure the evolution of
+modern digital ecosystemsDesign security into the
+foundation of digital & IT systemsValidate, govern, and
+strengthen security postureManaged Services Digital Transformation Technology Consulting Assurance & Advisory
+=== page 9 ===
+NewEvol - Unified Cybersecurity Platform
+Engineered by Sattrix · Cybersecurity at the Core · Everything Else Aligned.
+8NewEvol
+A unified cybersecurity platform that seamlessly integrates
+data, intelligence, and automation to deliver complete
+visibility and rapid response.
+Detects and responds to threats in real time.
+Centralized visibility across all
+systems and risk — See
+everything, miss nothingUnderstand threats in real-time
+with AI-driven contextual analysis
+Act decisively with automated,
+pre-configured response
+playbooksUnify compliance, security,
+and operations in one
+connected modelCentralizes logs, telemetry, and intelligence.
+Automates security operations and scales with
+confidence.AI-Driven Protection
+Real-Time Visibility Contextual Intelligence
+Automated Response Single Pane of GlassUnified Security Data
+Operational Excellence
+01 | UNIFY 02 | A UTOMA TE 03 | SCALESIEM
+UBA AI & ML
+Threat Intel SOAR
+KEY DIFFERENTIATORS
+=== page 10 ===
+AI-driven Risk analysis
+& compliance mapping1.Ingest
+2.Analyze
+1See — Compliance Intelligence Platform
+Advancing Compliance Through Real-Time Intelligence · By Sattrix
+91See unifies security Governance, Risk & compliance (GRC)
+into a single platform — enabling continuous visibility and
+control across your entire digital environment.
+Single pane of glass across all
+compliance and security
+controlsCollect data from all
+systems & sources
+Streamlined Audits with
+Centralized evidenceAutomated or guided
+response &remediation
+Always-on compliance tracking —
+never reactive again
+Instant view into risk posture,
+gaps, and control effectivenessBuilt-in frameworks: ISO,
+NIST, SOC2, GDPR, PCI-DSS,
+DPDPAUnified Visibility3.Audit Ready4.Framework
+Continuous Monitoring
+Real-Time Dashboards Regulatory AlignmentKEY CAPABILITIESHOW 1SEE WORKS
+Compliance today is fragmented and reactive.
+1See changes that.
+01 | GOVERNANCE 02 | RISK 03 | COMPLIANCECentralized visibility across systems and risk See
+Understand
+ActReal-time, contextual intelligence at every
+layer
+Automated, decisive response to risk
+=== page 11 ===
+Founder's Message
+Sachhin Gajjaer · Managing Director & Founder
+Sachhin Gajjaer
+Managing Director & Founder,
+Sattrix Information Security
+10We are building a centralized model. One that aligns cybersecurity, 
+compliance, and infrastructure into a single system of control. 
+Because the challenge is not just protecting systems. 
+It is governing them at scale. 
+Transparency and trust our core values for our investors and
+stakeholders.
+We did not build Sattrix to add another layer of security.At Sattrix, we believe this is the gap that matters. Security and
+compliance cannot sit on the side. They must be built into the core
+of how modern digital environments are designed and operated. 
+
+=== page 12 ===
+INDUSTRY OVERVIEW
+Industry Landscape
+02
+=== page 13 ===
+RegionSMBs (USD Billions,
+2023)Large Enterprises
+(USD Billions, 2023)2030 Projections
+(SMBs)2030 Projections
+(Large Enterprises)
+North America ~$0.8 – $1 billion ~$3.0 – $3.5 billion ~$2.0 – $3 billion ~$7 – $8 billion
+Europe ~$0.4 – $0.6 billion ~$1.4 – $1.6 billion ~$1 – $1.5 billion ~$3 – $4 billion
+Asia-Pacific ~$0.3 – $0.5 billion ~$0.9 – $1.3 billion ~$0.7 – $1.5 billion ~$4 – $6 billion
+Latin America ~$0.1 billion ~$0.2 – $0.3 billion ~$0.3 – $0.4 billion ~$0.8 – $1 billion
+Middle East &
+Africa~$0.05 – $0.1
+billion~$0.15 – $0.2 billion~$0.2 – $0.3 billion ~$0.3 – $0.5 billionAnalysis for SMB market – SaaS – SIEM
+12SIEM SaaS Market Size by Region & Business Segment (2023 & 2030)
+~$5.76 billion ~$13.62 billion ~14.2%Cloud Adoption,
+Compliance, Data
+Security & AI Analytics
+KEY NOTES & DRIVERS
+Source: Blue Weave ConsultingLarger SMB adoption for cost-effective, scalable
+SaaS. Larger enterprises driven by compliance, data
+security needs.
+SMEs increasingly adopting SaaS; larger firms
+modeling comprehensive security frameworks.
+Rapid growth among SMEs; large enterprise cloud
+investments driving SaaS adoption.
+SMBs adopting cloud SIEM solutions as awareness
+increases; large enterprises follow global trends.
+Growing awareness among small and
+large firms, mainly in critical sectors.GLOBAL SMB SIEM SAAS
+MARKET SIZE (2023)GLOBAL SMB SIEM SAAS
+MARKET SIZE (2030)CAGR (2023–
+2030)MARKET DRIVEN BY
+=== page 14 ===
+REGION2030 MARKET SIZE (USD
+BILLION)NOTES
+North America ~$5.0 – $6.0 billionContinued regulatory
+complexity, enterprise cloud
+migration.
+Europe ~$2.5 – $3.5 billionTightening data privacy laws,
+compliance automation
+increase.
+Asia-Pacific ~$2.5 – $4.0 billionRapid digitalization and
+evolving regulatory
+landscape.
+Latin America ~$0.7 – $1.2 billionGrowing adoption of
+compliance SaaS solutions
+among SMBs and enterprises.
+Middle East & Africa ~$0.3 – $0.5 billionIncreased focus on
+compliance for critical
+sectors and infrastructure.
+Analysis of Market – SaaS – GRC
+GRC SaaS Market Size by Region 2030
+KEY NOTES & DRIVERS
+Growing number of data privacy regulations (GDPR,
+CCPA, LGPD, etc.).
+Increasing adoption of cloud SaaS solutions,
+requiring continuous compliance monitoring.
+Rising cybersecurity risks leading to stricter
+compliance mandates.
+Focus on industry-specific standards (HIPAA for
+healthcare, PCI DSS for payment, ISO standards).
+13
+=== page 15 ===
+SALES & BUSINESS
+GROWTH
+Revenue Trends · Business Unit Mix · Pipeline
+03
+=== page 16 ===
+Sales Performance Overview
+Sales & Business Growth · FY25-26
+₹59 Cr
+₹75 Cr
+22.7%
+60+
+Total Revenue Recognized
+Order Book Value
+3-Year CAGR
+Served Customers
+Revenue Growth Trend (₹ Cr)One-time vs Recurring Revenue
+15
+Recurring
+71%One Time
+29%
+Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY261726
+328
+=== page 17 ===
+Revenue Mix — Business Unit & Industry
+Sales & Business Growth · FY25-26
+Revenue by Business Unit (₹ Cr)
+Customer Segment Analysis
+16
+Enterprise
+63.5%Mid-Market
+18.9%SME
+17.6%Revenue by Industry
+Product
+MSS SOC
+MSS NOC
+PS36
+32
+6
+2
+Note - Some figures are rounded off for better Readability and
+presentation
+BFSI Telecom IT/ITes
+Healthcare Manufacturing Retail
+Government Others
+BFSI
+58.3%Telecom
+20.6%IT/ITes
+11.8%Healthcare
+5.9%
+=== page 18 ===
+CUSTOMER PORTFOLIO
+& RETENTION
+Customer Growth · Concentration · Expansion
+04
+=== page 19 ===
+Customer Portfolio & Retention
+Customer Portfolio · FY25–26
+18
+60+
+9
+10+
+>70%
+Active Customers
+₹1 Cr+ Revenue Clients
+Long term customer (>3yr)
+Retention Rate
+Top Line Trend (Revenue Booked)
+Top Line - Rs. CrRevenue Bifurcation (Global vs India)
+India
+94%Global
+6%
+Top 5 Top 10 Top 15506068
+=== page 20 ===
+Project Wins & Business Momentum
+Key Deal Highlights · FY25-26
+19MAJOR WINS - QUARTERLY HIGHLIGHTS
+Q1 FY25
+Q3 FY25 Q4 FY25Q2 FY25 ₹17 Cr
+₹3 Cr ₹28 Cr₹26 Cr
+20 enterprise SOC, NOC and PS contracts
+Expansion in professional servicesBFSI and Government PSU cloud mandate
+International logos and OEM partnershipsBFSI / Telecom / Manufacturing / Healthcare
+Mfg / IT / BFSIGovt / PSU
+Multi-sector
+=== page 21 ===
+FINANCIAL
+PERFORMANCE
+Revenue · EBITDA · PAT · Balance Sheet
+05
+=== page 22 ===
+FY23 FY24 FY2539
+4 344
+8
+459
+14
+9
+Line Item FY23 FY24 FY25
+Revenue 39 44 59
+EBITDA 4.34 7.52 14.12
+D&A Expense (0.35) (1.17) (1.43)
+Tax & Interest (1.31) (2.11) (3.86)
+Net Profit (PAT) 3 4 9
+EPS (₹) 5.36 6.57 11.9Financial Performance - P&L Summary
+Financial Performance · FY25–26
+₹59 Cr
+₹14 Cr
+21.59%
+₹9 Cr
+Revenue FY25
+↑ 34% YoY
+↑ 100% YoY
+↑ 88% YoY
+↑ 108%
+EBITDA FY25
+Operating Margin
+Net Profit (PAT)
+Revenue vs EBITDA vs PAT (₹ Cr)
+PAT EBITDA RevenueP&L Statement (₹ Cr)
+21
+=== page 23 ===
+Profitability & Margins
+Financial Performance · EBITDA · EPS · RoE
+FY 23 FY 24 FY 25
+EPS ₹11.9
+Adj ₹11.9
+22EBITDA Trend & Operating Margin (%)
+EPS PROGRESSION
+ROE vs RoCE (%)
+Note - Some figures are rounded off for better Readability and
+presentation
+FY23 FY24 FY252527
+1822
+76
+RoCE (%) RoE (%)
+EPS ₹5.36
+Adj ₹5.36
+EPS ₹6.57
+Adj ₹6.57
+EBITDA (Rs Cr) OPM (%)
+FY 23 FY 24 FY 2505101520
+=== page 24 ===
+DELIVERY EXCELLENCE
+& HUMAN CAPITAL
+Operations · HR Analytics · Workforce
+06
+=== page 25 ===
+Delivery Excellence & Operations
+Delivery Operations update for FY 25-26
+129
+95%
+60+
+98%
+Technical Resources
+FY25-26
+FY25-26
+Avg FY25
+Direct delivery
+Utilization Resources
+Total Projects Delivered
+Billable Technical Headcount
+Resource Utilization Trend (%) Operational KPIs
+24
+FY 24 FY 25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY2674959994 94 94Average daily NOC Ticket Volume handled by human
+Average Mean Time to Respond / Mean Time to DetectAverage daily SOC Tickets Volume handled by human
+CSAT Score47
+20 mins28
+95%
+=== page 26 ===
+FY23 FY24 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY2669
+3172
+2867
+3366
+3461
+3965
+3567
+33
+Remote (%) Onsite (%)
+Delivery Excellence & Operations
+Delivery Operations update for FY 25-26
+Onsite Vs Remote (%)
+Note - Some figures are rounded off for better Readability and presentation
+255
+43%Average Daily Tickets Processed
+Through AI Automation
+Ticket Automation Rate (%)
+25
+=== page 27 ===
+Human Capital & Organization
+HR Analytics · FY25-26
+207
+95%
+11%
+150+
+FY25-26 Headcount
+High ratio
+Billable FY25-26
+Attrition Rate
+No. of Certifications
+Headcount Growth
+FY23 FY24 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26185207 207 211 211
+187207
+Workforce by Department
+Note - Some figures are rounded off for better Readability and
+presentation
+Service Delivery & Operations Software Development
+Sales & Business Development Finance & Corporate Compliance
+Leadership & Management Marketing IT Audit & Compliance
+Service Delivery
+& Operations
+64.6%Software Development
+24.3%Sales & Business
+Development
+6.3%26
+=== page 28 ===
+Human Capital & Organization
+27HR Analytics · FY25-26
+Attrition Trend (%)
+Onsite Vs Remote Mix (%)
+Onsite
+58%Remote
+42%
+FY 23 FY 24 FY 25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26
+303242
+10
+915
+11
+=== page 29 ===
+BRAND & 
+RECOGNITION
+Awards · Press · Partnerships
+07
+=== page 30 ===
+Awards, Recognition & Brand Presence
+29Awards & Recognitions – FY 25-26
+A global cybersecurity company developing
+hardware, software and services for network
+security, endpoint protection and cloud
+security.
+The leader in exposure management and AI
+security, reducing cyber risk across IT, OT,
+cloud, identity and hybrid attack surfaces.
+Powers businesses to take control of IT with
+enterprise-grade solutions built from the
+ground up.A unified data platform used to collect,
+search, monitor and analyze massive volumes
+of machine-generated data in real time.
+Helps enterprise security teams aggregate
+massive volumes of network and security
+telemetry to detect, investigate and respond
+to cyber threats.
+We guide you through every step of your
+digital transformation: strategy, marketing,
+and execution aligned with your business
+Fortinet · Splunk · CrowdStrike · tenable · Google SecOps · NewEvol · ManageEngine · Strolling Digital · RF TrustC STRATEGIC PARTNERSA leading cloud-native cybersecurity
+company specializing in AI-driven endpoint
+protection, threat intelligence and incident
+response.
+A unified cybersecurity platform seamlessly
+integrating data, intelligence and automation
+to deliver complete visibility and rapid
+response.
+It specializes in managing the financial,
+wealth, and trust affairs of high-net-worth
+families.R F TrustCo PTE LTD
+=== page 31 ===
+Awards, Recognition & Certifications
+30AWARDS & RECOGNITION - INDUSTRY ACKNOWLEDGEMENTS
+CERTIFICATIONS - INTERNATIONALLY RECOGNISED STANDARDS
+ISO/IEC
+2700 1:20 22reinforcing our commitment to
+safeguarding customer and business
+information.Information Security
+Management systemRecognised as a standout company for
+innovation, growth, and leadership in the
+cybersecurity industry.Awarded for pioneering cybersecurity
+technology that defined new standards for
+enterprise threat management.Recognised by Splunk for outstanding
+delivery, implementation excellence, and
+client success in professional services.
+Industry Excellence Awards Digital Industry Awards Splunk Partner AwardsCompany of the Year Best Emerging Technology of the Year Best Professional Services Partner
+2018 2018 2022
+=== page 32 ===
+Serving Leading Enterprises Across Industries
+That Power Modern Systems
+Systems Integrator
+PSU & Gov
+Aerospace & Defence
+Conglomerate & Energy
+IT & IT eS
+Media & Education
+Banking & Finance
+OEM & Distributor
+Consumer & Retail
+Oil & Gas
+Healthcare & Pharma
+Manufacturing
+Insurance
+Telecom
+31
+=== page 33 ===
+WHY SATTRIX
+Growth Plan
+08
+=== page 34 ===
+9 industry awards; Gartner & IDC
+recognisedProprietary AI-driven detection
+platform in NewEvol
+14 Cr EBITDA with 88% improving
+trajectory71% recurring – low churn,
+predictable cash flows
+3 international markets with
+headroom to scale
+Track RecordAI Differentiation
+Strong Margins Sticky Recurring Revenue
+Global Expansion
+Why Sattrix
+33Future Outlook 
+India cybersecurity market growing
+at 22.7% CAGR
+Proud to have one of the industry’s
+leading investors among our
+shareholdersIncreased from ₹71.80 cr. to
+₹470.40 cr.High-Growth Market
+Backed By Leading InvestorsMarket Capitalisation Record
+=== page 35 ===
+THANK YOU
+Abhishek Bhutra | Himanshu Jain
++91 80006 85556 |+91 89051 81853 
++91 00000 00000Invrelation@finportalin.comwww.sattrix.com
+investor.relations@sattrix.com

@@ -1,0 +1,224 @@
+ 
+ 
+ 
+ Ref: SK/CHN/2025- 26/E11 
+May 27, 202 5 
+National Stock Exchange of India Limited  
+Capital Market –  Listing, Exchange Plaza,  
+5th Floor, Plot No. C/1 G Block,  
+Bandra – Kurla Complex, Bandra (E),  
+Mumbai 400 051  BSE Limited  
+25th Floor, Phiroze Jeejeebhoy Towers  
+Dalal Street, Fort  
+Mumbai 400001 
+EQ-SECURKLOUD – ISIN – INE650K01021  Scrip code: 512161 – ISIN – INE650K01021  
+ 
+Dear Sir/ Madam,  
+Subject: Disclosure of event or information under Regulation 30 of SEBI LODR Regulations, 2015  
+Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirement) Regulations, 2015, 
+we wish to inform you that the proposed acquisition by  QuantumNexis Inc, Step -down Subsidiary, of 
+Niyama Healthcare  Inc, a pioneer in AI -driven digital mental wellness, and Ezovion Solutions  Private 
+Limited , a leading provider cloud -based AI -powered hospital information system (HIS) . 
+The press release is enclosed herewith.  
+The details as required under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 
+2015 read with and SEBI Circular SEBI/HO/CFD/CFD -PoD-1/P/CIR/2023/123 dated July 13, 2023,  and 
+Master Circular no. SEBI/HO/CFD/PoD2/CIR/P/0155 dated November 11, 2024, are as under:  
+This is for your information and records.  
+Thanking you,  
+Yours truly,  
+For SecureKloud Technologies Limited                                        
+                                                                                                            
+ Jayashree Vasudevan  
+Company Secretary and Compliance Officer  
+ 
+ 
+ 
+  
+
+ 
+ 
+ 
+ Disclosure  pursuant  to  Regulation  30  of  SEBI  (Listing  Obligations  and  Disclosure Requirements) 
+Regulations, 2015  
+a) name  of the target  entity,  details  in 
+brief such as size, turnover etc.;  Name  of the Entity  - Niyama 
+Healthcare Inc 
+ 
+  
+ Name  of the Entity  - Ezovi on 
+Solutions Private Ltd   
+ 
+ 
+b) whether the acquisition would fall 
+within related party transaction(s) 
+and whether the 
+promoter/promoter group/group 
+companies have any interest in the 
+entity being acquired? If yes, nature 
+of interest and  details  thereof  and 
+whether  the same  
+is done  at “arms -length”;   
+No 
+ 
+c) industry  to which  the entity  being  
+acquired belongs;  AI driven d igital mental wellness 
+platform  Cloud based AI -powered 
+hospital information system 
+(HIS)  
+d) objects and impact of acquisition 
+(including but not limited to, 
+disclosure of reasons  for acquisition  
+of target  entity,  if its business  is 
+outside  the main  line of 
+business  of the listed  entity);  The integrat ion of  Niyama’s personalized Gen AI mental health 
+technology with Ezovion’s hospital intelligence platform  is poised 
+to address urgent global demands in clinical efficiency, mental health accessibility, and healthcare automation.  
+ 
+e) brief details of any governmental or 
+regulatory approvals required for the 
+acquisition .  Not Applicable  
+ 
+f) indicative  time  for completion  of the 
+acquisition .  90 days  
+g) consideration - whether cash 
+consideration or share swap or any other form and details of the same;  Upfront Cash, Stock and Performance based earn-out. 
+h) cost of acquisition and/or the price 
+at which the shares are acquired;  USD 5,700,000  
+i) percentage of shareholding/control 
+acquired and/or number of shares 
+acquired;  100% of the assets  76% of the equity  
+j)  Revenue:  
+  FY23 – Rs. 1.12 crore  
+FY24 – Rs. 1.91 crore    
+FY25 – Rs. 2.53 crore  
+ 
+ 
+ 
+ i) brief background about the entity 
+acquired in terms of products/line 
+of business acquired, date of 
+incorporation, history of last 3 years 
+turnover, country in which the 
+acquired entity has presence and 
+any other significant information (in  
+brief);  Niyama Healthcare delivers a 
+fully digital, evidence -based 
+mental wellness platform that 
+integrates holistic medicine. At 
+its core is a proprietary 
+Generative AI engine that 
+personalizes treatment using 
+360-degree analytics across 
+psychological, physical, and 
+behavioral data. The platform 
+supports psychiatry, clinical 
+psychology, medical yoga, and 
+nutrition —all accessible via 
+mobile or desktop and currently 
+has piloted over 5000 clients. 
+This scalable approach meets 
+the rising demand for flexible, 
+AI-assist ed mental healthcare.  
+ 
+ 
+Niyama Healthcare, Inc is a US 
+based AI driven digital mental 
+wellness platform.  
+ Date of incorporation: June 30, 
+2022  
+ 
+ Ezovion Solutions offers a 
+modular, cloud -based AI -
+powered  hospital 
+information system (HIS) 
+that connects care 
+workflows across 
+diagnostics, medications, 
+EHR, and revenue cycle 
+management (RCM). Built 
+on FHIR/HL7 -compliant 
+infrastructure, Ezovion 
+empowers hospitals to 
+deliver smarter, real- time 
+care through advanced 
+analytics, AI -driven decision 
+support, and enhanced 
+operational visibility across clinical and administrative  
+functions.  
+ 
+Ezovion Solutions Private 
+Limited is an entity 
+incorporated in India.  
+ 
+Date of Incorporation:  July 
+27, 2018  
+ 
+Healthcare Triangle will launch QuantumNexis with planned Strategic Acquisitions 
+of Niyama and Ezovion to Lead the Future of Gen AI -Powered Healthcare SaaS  
+Purpose -built AI subsidiary accelerates growth, unlocks value, and positions HCTI as a next -generation 
+leader in Gen AI -powered healthcare techno logy. 
+Pleasanton, Calif ornia , May 27, 2025. (NewMediaWire)  -- Healthcare Triangle, Inc. (Nasdaq: 
+HCTI) (“HCTI” or the "Company"), a visionary leader in digital transformation solutions for the 
+healthcare and life sciences industries,  today announced a transformative expansion with the 
+launch of QuantumNexis, Inc. (“QuantumNexis”) , a new subsidiary focused on AI -powered  
+SaaS solutions  for the global healthcare market. This strategic move will be  executed through the  
+simultaneous acquisitions by QuantumNexis of Niyama Healthcare , a pioneer in AI -driven 
+digital mental we llness, and Ezovion Solutions , a leading provider of smart hospital and EHR 
+management platforms.  
+QuantumNexis will serve as the innovation engine for HCTI’s recurring revenue business lines. 
+By integrating Niyama’s personalized Gen AI mental health technology with Ezovion’s hospital intelligence platform, the new subsidiary is poised to address urgent  global demands in clinical 
+efficiency, mental health accessibility, and healthcare automation.  
+Niyama Healthcare: Transforming Mental Health with Gen  AI & Clinical Intelligence  
+Niyama Healthcare
+ delivers a fully digital, evidence -based mental wellness  platform that integrates 
+holistic medicine . At its core is a proprietary Generative AI engine that personalizes treatment 
+using 360- degree analytics across psychological, physical, and behavioral  data. The platform 
+supports psychiatry, clinical psychology, medical yoga, and nutrition—all accessible via mobile or desktop and currently has piloted over 5000 clients . This scalable approach meets the rising 
+demand for flexible, AI -assist ed mental healthcare .
+ (www.niyama.ai).  
+Ezovion Solutions: Smarter AI -based Hospital Information S ystem  
+Ezovion Solutions  offers a modular, cloud based AI -powered hospital information system  (HIS)  
+that connects care workflows across diagnostics, medications, EHR, and revenue cycle management  (RCM) . Built on FHIR/HL7 -compliant infrastructure, Ezovion empowers hospitals 
+to deliver smarter, real -time care through advanced analytics, AI -driven decision support, and 
+enhanced operational visibility across clinical and administrative functions . Ezovion solutions are 
+deployed over 325 hospitals across Asia and MEA  (www.ezovion.com ). 
+ 
+  “QuantumNexis marks a pivotal step in our growth strategy by separating our Gen AI SaaS 
+innovation from traditional services ,” said Sujatha Ramesh, Chief Operating Officer of HCTI.  
+“With Niyama and Ezovion, we’re launching an intelligent, global healthcare platform that delivers measurable impact at scale.”  
+ “This structure unlocks significant valuation upside,” added David Ayanoglou, Chief Financial 
+Officer. “By isolating our fastest -growing business into QuantumNexis, we are improving 
+transparency, enhancing capital strategy, and positioning HCTI for long- term shareholder value 
+creation.”  
+ 
+The launch of QuantumNexis establishes HCTI as a focused player in Gen AI healthcare SaaS, delivering powerful solutions to underserved markets  while enabling margin expansion through 
+automation and product -led growth. This  move
+ reaffirms the company’s commitment to 
+innovation, financial discipline, and sustainable market leadership.  
+  About Healthcare Triangle (HCTI)
+ 
+Healthcare Triangle, Inc. based in Pleasanton, California, reinforces healthcare progress through 
+breakthrough technology and extensive industry knowledge and expertise. We support healthcare 
+including hospitals and health systems, payers, and pharma/life sciences organizations  in their 
+effort to improve health outcomes through better utilization  of the data and information 
+technologies that they rely on. Healthcare Triangle achieves HITRUST Certification for Cloud and 
+Data Platform (CaDP), marketed as CloudEz™ and DataEz™. HITRUST ’s Risk-based, 2- year 
+(r2) certified status demonstrates to our clients the highest standards for data protection and 
+information security. Healthcare Triangle enables the adoption of new technologies, data 
+enlightenment, business agility, and response to immediate business needs and competitive threats. 
+The highly regulated healthcare and life sciences industries rely on Healthcare Triangle for 
+expertise in digital transformation encompassing the cloud, security and compliance, data lifecycle 
+management, healthcare interoperability, and clinical and business performance optimization . 
+www.healthcaretriangle.com . 
+Forward -Looking Statements and Safe Harbor Notice  
+All statements other than statements of historical facts included in this press release are "forward -
+looking statements" (as defined in the Private Securities Litigation Reform Act of 1995), and include, among others, statements regarding the consummation of the private placement, satisfaction of the customary closing conditions of the private placement and the use of the proceeds therefrom . Such forward- looking statements include our expectations and those 
+statements that use forward -looking words such as "projected," "expect," "possibility" and 
+"anticipate." The achievement or success of the matters covered by such forward -looking 
+statements involve significant risks, uncertainties, and assumptions, including market and other conditions. Actual results could differ materially from current projections or implied results. Investors should read the risk factors out lined in the company's annual report on f orm 10- K for 
+the year ended December 31, 2024, on file with the Securities Exchange Commission (the “SEC”)  
+and in previous filings, subsequent filings and future periodic reports filed with the SEC. All the company's forward -looking statements are expressly qualified by all such risk factors and other 
+cautionary statements.  
+Investors:  
+1-800-617-9550   
+ir@healthcaretriangle.com  

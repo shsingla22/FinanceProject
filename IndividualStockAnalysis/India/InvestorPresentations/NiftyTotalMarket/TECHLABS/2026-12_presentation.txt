@@ -1,0 +1,1221 @@
+
+=== page 1 ===
+ 
+  
+ CIN: L74899DL2000PLC105611  
+ GSTIN: 07AABCT1513D1ZY  
+ ISO 27001:2022  
+ 
+E-mail: compliance@tridenttechlabs.com, www.tridenttechlabs.com  To          Date: November  26, 202 6 
+Department of Corporate Services,  
+National Stock Exchange of India Limited  
+Exchange Plaza, 5th Floor, Plot No. C/1,  
+G Block, Bandra Kurla Complex, Bandra,  
+Mumbai – 400051  
+ 
+Dear Sir/Madam,  
+ 
+Sub.: Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015 (“SEBI Listing Regulations ”) – Investor Presentation.  
+ 
+Ref.: TRIDENT TECHLABS LIMITED  (Scrip Code: TECHLABS ) 
+ 
+Pursuant to the provisions of Regulation 30 of the SEBI Listing Regulation, we are enclosing herewith a copy of the Investor 
+Presentation on Un-audited Standalone and Consolidated Financial Results of the TRIDENT TECHLABS  LIMITED for the 
+half year ended September 30, 2026 . 
+ 
+This investor Presentation is also being uploa ded on the company ’s website at 
+https://www.tridenttechlabs.com/regulation   
+ 
+We request you to take note of the same.  
+ 
+Thanking you,  
+ 
+FOR, TRIDENT TECHLABS LIMITED  
+ 
+ 
+ 
+ 
+____________________________________  
+SUKESH CHANDRA NAITHANI  
+WHOLE TIME DIRECTOR, CEO & CFO  
+DIN: 00034578  
+ 
+DATE: 26th November, 2026   
+PLACE: New Delhi   
+ 
+Enclosure: Investor Presentation  
+ 
+=== page 2 ===
+TECHLABS LTD.TRIDENT
+EMPOWERING TECHNOLOGY
+INVESTOR PRESENTATION
+H1 FY27 UPDATE | NOVEMBER 2026
+=== page 3 ===
+WHY TRIDENT
+INVESTOR PRESENTATION H1FY27Investment Highlights
+26 years, four scalable verticals
+Single business until 2018; now structured 
+as Power Solutions, Engineering Solutions 
+(ESG), Cybersecurity and Semiconductor.
+Long -tenured OEM relationships
+Siemens EDA 16+ years and Eaton 
+(CYME software) 25 years, with durable 
+distributorships. Eaton's Cooper Industries 
+partnership (Apr 2026) adds utility 
+automation products.
+Leading positions in core 
+products
+CYME commands ~80 –90% share of 
+Indian power distribution utilities and 
+Primtech ~70 –80% of EHV substation 
+design, reinforced by a near -monopoly in 
+utility system integration.
+Recurring revenue, services -led 
+pivot
+Perpetual software licences carry 5 –10 
+year AMC tails, with the industry shifting to 
+subscription. The move from product 
+reseller to solution provider targets higher -
+margin, stickier revenue.
+Semiconductor: from planning to 
+execution
+25+ engineers and senior leadership on 
+board; first revenues from BEL, DLRL 
+defence labs and semiconductor start -ups. 
+DO-254 avionics compliance already a 15 -
+year revenue stream at the parent.
+Marquee order -book wins
+₹71.73 crore DRDO order, the largest 
+defence contract in the company's history. 
+KSEB (₹26.95 cr) and BEML (₹4.01 cr) 
+were both added in FY26.
+2
+=== page 4 ===
+INVESTOR PRESENTATION H1FY27COMPANY
+Company Snapshot
+9 May 2000
+Founded29 Dec 2023
+Listed on NSE SME150+
+Engineers300+
+Clients across India & abroad68%
+Promoter holding
+“Trident Techlabs is an engineering and technology services company, set up 
+in 2000 to bring international design and simulation tools to Indian power 
+utilities, defence labs and the electronics industry.
+The customer base is concentrated in India's strategic sectors: state -owned power utilities, 
+DRDO laboratories, ISRO and space agencies, public -sector undertakings, the three armed 
+services, and a growing private -enterprise tail. International revenue comes from 
+Bangladesh, Nepal, Sri Lanka, Vietnam, the GCC and Southeast Asia, including a first -ever 
+contract from a state -owned power utility in the Middle East (Sharjah). A UAE subsidiary was 
+incorporated in November 2026 to serve as the GCC hub.
+Registered office: White House, 1/18 -20, 2nd Floor, Rani Jhansi Road, New Delhi -110055
+Delhi (HQ)Kolkata
+Pune
+Hyderabad
+Chennai BangaloreDubaiAbu DhabiPresence
+3
+=== page 5 ===
+TRIDENT TECHLABS
+INVESTOR PRESENTATION H1FY2726 Years of Journey
+The Beginning
+Established Trident Techlabs
+•Founded as a technology -
+driven company in 2000.
+•Focused on engineering 
+solutions and specialized 
+software
+2000
+Building Engineering 
+Expertise
+Expanding into Electronic 
+Design and Power Engineering
+•Developed 
+telecommunications and 
+power design solutions.
+•Expanded electronic systems 
+and engineering capabilities
+2000 -09Broadening Technology 
+Capabilities
+From Engineering Tools to 
+Integrated Solutions
+•Expanded into CAI, system 
+modelling, and simulation.
+•Advanced power networks 
+and Multiphysics 
+engineering.
+2010 -19
+Advancing Engineering 
+Intelligence
+Reliability, Quality and 
+Intelligent Computing
+•Strengthened reliability 
+engineering and quality 
+solutions.
+•Expanded into data analytics, 
+HPC, and AI
+2021 -22A Landmark Milestone
+Became a Public Listed 
+Company
+•Issued IPO & Became Public 
+Listed Company
+•Marked a milestone in 
+corporate growth and 
+expansion.
+2023
+Expanding Global 
+Reach
+Established a Dubai 
+Presence
+•Extended international reach 
+and strengthened the 
+company's ability to serve 
+customers beyond India.
+2024Entering the 
+Semiconductor Era
+Expanding into Fabless 
+Semiconductor Solutions
+•Expanded into ASIC and SoC 
+design capabilities.
+•Advanced next -generation 
+semiconductor solutions.
+2025 -26
+Expanding Middle East 
+Operation
+New Abu Dhabi Office Set Up
+•Established a new office in 
+Abu Dhabi, UAE.
+•Strengthened regional 
+engineering and 
+infrastructure support.
+2026
+4
+=== page 6 ===
+BUSINESS MODEL
+INVESTOR PRESENTATION H1FY27Four Verticals, One Technology Platform
+1
+Power System Solutions
+Distribution & transmission planning 
+software, system integration, arc flash 
+safety, utility automation products and 
+indigenous hardware.
+Led by Tushar Borole
+2
+Engineering Solutions
+EDA, CAE and reliability tools from 
+leading OEMs, engineering services 
+and academic solutions, moving 
+towards problem -statement -led 
+solutions.
+Led by George D'Silva
+3
+Cybersecurity Services and 
+Solutions
+Security operations, data and 
+application security, network security, 
+Zero Trust and cloud security, plus 
+audit, compliance and training.
+Led by Sandeep Ghansela
+4
+Techlabs Semiconductor
+Semiconductor design & verification 
+(DO-254 aerospace focus), reliability 
+analysis and system design for 
+Government and Defence.
+Led by Sanjay Gandhi
+5
+=== page 7 ===
+BUSINESS UPDATE
+INVESTOR PRESENTATION H1FY27Key Developments Across the Verticals
+Power System Solutions
+Strategic partnership with 
+Eaton's Cooper Industries Inc., 
+Canada (30 Apr 2026) expands 
+Trident into utility automation 
+products
+PhiTech 1000 phase -
+identification device under 
+evaluation at two power 
+distribution companies
+First -ever Middle East contract 
+from a state -owned power utility 
+(Sharjah)
+Engineering Solutions
+New OEM partnerships with 
+Keysight, PSeven and DEP 
+MeshWorks widen the portfolio 
+into RF, photonics and advanced 
+simulation
+Shift from product sales to 
+problem -statement -led 
+solutions, PoCs and technical 
+resources at customer sites
+Subscription licensing and 
+services to build recurring 
+revenue
+Semiconductor
+25+ engineers hired; VP 
+Engineering and Director 
+Technology onboarded
+Revenue started from Bharat 
+Electronics (BEL), DLRL defence 
+labs and semiconductor start -
+ups
+DO-254 aerospace design focus; 
+DO-178 services planned with 
+Vihanga Embed Soft
+Cybersecurity
+Multiple PoCs and evaluations 
+completed; several now at 
+advanced procurement and 
+commercial stages
+AI-enabled security and 
+automation solutions under 
+development with customers
+Data protection and DPDP Act 
+2023 compliance engagements
+6
+=== page 8 ===
+FINANCIALS
+INVESTOR PRESENTATION H1FY27Income Statement: FY25 –FY26 (Audited)
+ParticularsStandalone Consolidated
+FY25 FY26 Y-o-Y FY25 FY26 Y-o-Y
+Revenue from operations 76.57 97.08 26.8% 76.57 97.24 27.0%
+EBITDA 19.44 20.53 5.6% 19.43 14.06 (27.6%)
+EBITDA margin 25.4% 21.1% (4.2 pp) 25.4% 14.5% (10.9 pp)
+PBT 15.52 16.69 7.5% 15.50 10.19 (34.3%)
+PAT 11.52 12.56 9.0% 11.50 6.07 (47.2%)
+EPS (₹) 6.66 7.27 9.2% 6.66 3.51 (47.3%)
+Standalone revenue grew 26.8% in FY26 to ₹97.08 Cr and PAT 9.0% to ₹12.56 Cr. Consolidated PAT of ₹6.07 Cr reflects upfront i nvestment in 
+the semiconductor subsidiary and the UAE build -up. EBITDA = PBT + finance costs + depreciation & amortisation ; margin on revenue from 
+operations. Figures in ₹ Cr; negative changes in brackets.
+7
+=== page 9 ===
+FINANCIALS
+INVESTOR PRESENTATION H1FY27H1 FY27 Results (Unaudited, Limited Review)
+ParticularsStandalone Consolidated
+H1 FY26 H2 FY26 H1 FY27 H1 Y -o-Y H1 FY26 H2 FY26 H1 FY27 H1 Y -o-Y
+Revenue from operations 63.44 33.63 25.84 (59.3%) 63.50 33.74 26.06 (59.0%)
+EBITDA 17.26 3.28 4.01 (76.8%) 17.20 (3.15) 3.83 (77.7%)
+EBITDA margin 27.2% 9.8% 15.5% (11.7 pp) 27.1% (9.3%) 14.7% (12.4 pp)
+PBT 15.28 1.41 1.90 (87.6%) 15.22 (5.03) 1.71 (88.8%)
+PAT 11.43 1.13 1.37 (88.0%) 11.38 (5.31) 1.18 (89.6%)
+EPS (₹) 6.61 0.65 0.79 (88.0%) 6.59 (3.07) 0.68 (89.7%)
+₹25.84 Cr
+Standalone revenue, H1 FY27₹1.37 Cr
+Standalone PAT, H1 FY27₹1.18 Cr
+Consolidated PAT, vs ₹5.31 Cr loss in 
+H2 FY26₹32.53 Cr
+Cash and bank balances, 30 Sep 
+2026 (standalone)
+Figures in ₹ Cr; negative changes in brackets. EBITDA = PBT + finance costs + D&A. Source: unaudited results for the half yea r ended 30 Sep 2026 (Board meeting, 13 Nov 2026). 
+Comparatives for H1 FY26 were subject to review; H2 FY26 is the balancing figure between audited full -year and H1.
+8
+=== page 10 ===
+FINANCIALS
+INVESTOR PRESENTATION H1FY27Balance Sheet: 30 Sep 2026 vs 31 Mar 2026 (Standalone)
+Equity & liabilities (₹ Cr) 30 Sep 2026 31 Mar 2026
+Net worth 68.56 68.91
+Long -term borrowings 9.13 7.98
+Short -term borrowings 16.60 14.46
+Trade payables 8.98 8.20
+Other liabilities & provisions 9.00 6.53
+Total 112.27 106.09Assets (₹ Cr) 30 Sep 2026 31 Mar 2026
+Fixed assets (net) 2.78 3.09
+Investments, loans & other non -current 14.80 11.23
+Inventories 0.72 4.77
+Trade receivables 34.28 57.65
+Cash and bank balances 32.53 19.10
+Other current assets 27.16 10.26
+Total 112.27 106.09
+Net cash ₹6.80 Cr
+Cash of ₹32.53 Cr against borrowings of ₹25.73 
+Cr, vs net debt of ₹3.34 Cr at 31 Mar 2026
+Receivables ₹34.28 Cr
+Down from ₹57.65 Cr at 31 Mar 2026; cash and 
+bank balances up ₹13.43 Cr
+Borrowings ₹25.73 Cr
+Up from ₹22.44 Cr at 31 Mar 2026 (long -term 
+₹9.13 Cr; short -term ₹16.60 Cr)
+Source: unaudited standalone balance sheet at 30 Sep 2026; audited at 31 Mar 2026. Lines grouped; totals may not add due to r ounding.
+9
+=== page 11 ===
+FINANCIALS
+INVESTOR PRESENTATION H1FY27Half -Yearly Trend (Standalone)
+Revenue, EBITDA and PAT (₹ Cr)
+63.44
+33.63
+25.84
+17.26
+3.28 4.0111.43
+1.13 1.37
+H1 FY26 H2 FY26 H1 FY27
+Revenue EBITDA PAT
+Reading the numbers
+1H1 FY27 revenue of ₹25.84 Cr is below both H1 
+FY26 (₹63.44 Cr) and H2 FY26 (₹33.63 Cr).
+2Margin improved sequentially: standalone 
+EBITDA margin of 15.5% vs 9.8% in H2 FY26.
+3Lumpy by nature: government business is 
+tender -driven, and tender timing moves 
+revenue between periods (FY26 call, 9 Jun 
+2026).
+4Investment phase: margins are expected to 
+recover as the semiconductor and UAE 
+investments mature (management view).
+10
+=== page 12 ===
+POWER SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Software & Product Partnerships
+CYME
+Principal: Eaton, USA
+Distribution and T&D network 
+analysis, cable ampacity 
+calculation
+India market share: 80–90% 
+(utilities)
+SKM PowerTools
+Distribution reliability, arc flash 
+evaluation, auto coordination, DC 
+system analysis, GroundMat
+India market share: 20–30%
+Primtech
+EHV substation design, CAD 
+models, project & model 
+management, sag and clearance 
+calculation
+India market share: 70–80%EATONNEW
+Eaton Substation 
+Automation
+Substation Gateways and allied 
+substation automation products
+Partnership with Eaton's Cooper 
+Industries Inc., Canada, announced 
+30 Apr 2026
+ServicesSystem studies (T&D and industrial) Cable thermal analysis Substation and earthmat design
+DER integration (solar, BESS, EV charging) Arc flash safety Integration with SAP, GIS, AMR, SCADA -DMS
+11
+=== page 13 ===
+POWER SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Key Achievements Since April 2026
+30 April 2026
+Strategic partnership with Eaton's 
+Cooper Industries Inc., Canada
+An expansion from conventional power -
+system engineering and software solutions 
+into utility automation products and solutions, 
+including Substation Gateways.
+Indigenous phase identification
+PhiTech 1000 is another important Make -in-India initiative for 
+electricity distribution utilities. Customer evaluations typically last over 
+6 months and are mandatory for approval; under way at two power 
+distribution companies.
+Multi -year utility contract
+Multi -year contract with a power utility in North India for supply and 
+maintenance of software solutions for network planning.
+Footprint in Indian discoms
+Based on credentials built at leading discoms, utilities in more than 5 
+states have entered into procurement or serious negotiations for our 
+software solutions and allied services.
+First Middle East contract
+First -ever contract from a state -owned power utility in the Middle East 
+(Sharjah), for electrical power network testing services.
+12
+=== page 14 ===
+POWER SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Customers & Growth Levers
+Private utilities
+Adani, Tata Power, Tata Power Delhi (continuous user 
+since 2003), Torrent Power, CESC, BYPL Delhi, Noida 
+Power
+State boards & central PSUs
+MSEB / Mahavitaran, MPEB, Kerala Power, Karnataka 
+Power, Central Electricity Authority, GETCO, PGCIL, 
+BHEL, India Smart Grid Forum
+International
+Bangladesh (Dhaka Power Distribution Co., Dhaka 
+Electricity Supply Co., BREB), Nepal, Sri Lanka, Vietnam 
+and the Middle East (Sharjah)
+Industrial (arc flash)
+Cummins, Colgate -Palmolive, Syngenta, plus 
+hundreds of othersGrowth drivers ahead
+DER integration
+Rooftop solar, BESS, 
+windmills and EV 
+charging all need new 
+planning tools. Utilities 
+lack in -house planning 
+manpower, creating a 
+multi -year outsourcing 
+opportunity (recurring 
+services).Distribution 
+automation in tier -
+2/3 cities
+Global majors are 
+priced out at the 
+small -substation tier; 
+the under -served 
+network depth across 
+states is the 
+addressable market.Cable conversion
+Overhead -to-
+underground 
+conversion projects 
+across Indian utilities 
+drive CYMCAP services 
+demand.
+123
+13
+=== page 15 ===
+POWER SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Market Size & Scope
+1India Smart Grid infrastructure: projected to reach $2.43 
+Bn by 2030 (Source: Nexdigm )
+2Distribution automation: India is the fastest -growing 
+market globally (Source: Fact.MR)
+3RDSS funding: actively flowing, with ₹3,970 cr released in 
+March 2025
+13.24%
+Smart grid 
+infrastructure CAGR to 
+2030~8.9%
+Distribution automation 
+CAGR through 2035₹9.1 trn
+T&D capex planned 
+FY25 –FY32 (India 
+Ratings)
+India grid automation market (USD Bn)
+1.82.03.0
+2025 2026 2034
+6.08% CAGR  |  Source: IMARC. Bars are approximate readings of the source chart.
+14
+=== page 16 ===
+MAKE IN INDIA
+INVESTOR PRESENTATION H1FY27PhiTech 1000: From Distribution to Manufacturing
+Trident's own Make -in-India phase -identification device, developed to 
+determine the connectivity of a low -voltage (LV) single -phase consumer to a 
+3-phase distribution system and assign each consumer to one of the three 
+phases.
+Solves consumer -to-phase mapping, a problem for which most utilities 
+have not maintained data for 20 –30 years.
+4-5 yrs
+of in -house R&DPower -line
+communication with in -
+house built mobile app2 discoms
+evaluating; approval 
+cycles typically exceed 6 
+months
+15
+=== page 17 ===
+INTERNATIONAL EXPANSION
+INVESTOR PRESENTATION H1FY27UAE & Middle East: Dubai as the GCC Hub
+10 Nov 2026
+UAE subsidiary incorporatedAED 4,95,000
+Capital at incorporationDubai
+Existing office, listed 2025Sharjah
+First Middle East utility contract
+1 Vendor qualification: Qualified with power utilities in the UAE and Saudi Arabia, 
+and with all utilities in Oman.
+2 Consultant channel: Successful subcontracting negotiations with 10 major 
+consultants active in the Middle East.
+3 Africa spillover: Negotiations under way to provide services to three power 
+utilities in Africa.
+4 Market visibility: Stall and participation at WETEX Dubai, the region's annual 
+water, energy and environment exhibition.
+5 Regional track record: Earthing grid design for a 33 kV substation in Abu Dhabi, 
+executed using CYMGRD v8.0.
+Portfolio Trident can take to the region
+Power Solutions
+Lead vertical: system studies, substation and 
+earthmat design, arc flash, cable thermal, DER 
+integration
+Cybersecurity
+SOC, application security, encrypted -traffic 
+visibility
+Engineering Solutions
+EDA and CAE tools, reliability and validation 
+services
+Qualifications and negotiations are management -reported milestones, not order wins. UAE revenue is not yet separately disclosed. Source: company disclosure to NSE (10 Nov 2026); 
+management commentary.
+16
+=== page 18 ===
+INTERNATIONAL EXPANSION
+INVESTOR PRESENTATION H1FY27International: Investment Phase and Milestones
+2025
+Dubai presence built
+Dubai office listed among 
+Trident's offices, with a stall at 
+WETEX Dubai.Jun 2026
+Investment phase flagged
+On the FY26 call, management 
+said lower consolidated PAT 
+(₹6.07 Cr vs ₹12.56 Cr 
+standalone) reflects upfront 
+investment in the semiconductor 
+subsidiary and UAE build -up.10 Nov 2026
+UAE subsidiary incorporated
+Capital of AED 4,95,000; 
+positioned as the hub for 
+Trident's GCC business.Next
+Convert access into orders
+Turn vendor qualifications and 
+consultant tie -ups into orders; 
+proposals active in 7 countries, 
+including Saudi Arabia, Oman 
+and Nigeria.
+What to track
+1 First UAE orders
+Orders from qualified utilities and consultant 
+partners. UAE revenue is not yet separately 
+disclosed.
+2 Cost of the build -out
+Investment shows up in consolidated vs 
+standalone EBITDA: ₹3.83 Cr vs ₹4.01 Cr in H1 
+FY27.
+3 Pipeline conversion
+Proposals active across Saudi Arabia, Oman 
+and Nigeria, alongside the UAE.
+17
+=== page 19 ===
+ENGINEERING SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Three Sub -Verticals and an OEM Stack
+OEM partnerships
+Siemens EDA
+End-to-end IC design, 
+from specs to layout
+16+ years
+Cadence MSC
+Multi -body dynamics, CFD, 
+structural and fatigue
+Long -standing
+Relyence
+Reliability analysis, MTBF, 
+warranty prediction
+Long -standing
+Keysight
+RF and photonics design
+New partner
+DEP MeshWorks
+Advanced simulation and 
+CAE toolset
+New partner
+PSeven
+Multi -CAE engineering 
+optimisation
+New partner
+50%EDA
+Electronic Design 
+Automation25%CAE
+Computer -Aided 
+Engineering
+25%Academic
+Labs, training and 
+research
+Share of ESG revenue shown at left of each sub -vertical
+18
+=== page 20 ===
+ENGINEERING SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27From Product Sales to Technology Solutions Partner
+ESG
+Technology Solutions 
+Partner
+Portfolio expansion
+OEM portfolio widened through Keysight, 
+PSeven and DEP MeshWorks, complementing 
+EDA, CAE and Reliability offerings for integrated 
+solutions.
+Strategic customer penetration
+Deeper engagement with DRDO, Defence 
+establishments, Space organisations, PSUs, 
+CSIR laboratories and private customers, 
+focused on larger opportunities.
+Solution -led business development
+Customer -specific demonstrations, PoCs, 
+application engineering and customised 
+workflows to improve adoption and conversion.
+Emerging market opportunities
+Semiconductor, Electric Vehicles, advanced 
+electronics and multidisciplinary engineering, 
+where design, simulation and reliability tools 
+are gaining relevance.
+Services and recurring revenue
+Engineering services, implementation, 
+application support and technical manpower, 
+with subscription licensing for predictable 
+revenue.
+Academic market development
+Technology adoption across IITs, NITs, 
+engineering colleges and research institutions 
+through labs, training and industry -oriented 
+research.
+Objective: build ESG into a comprehensive technology solutions business, moving beyond individual product transactions towards long -
+term customer partnerships.
+19
+=== page 21 ===
+ENGINEERING SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Engineering Across Industries
+Our expertise spans some of the world's most demanding and innovation -driven sectors. Wherever precision engineering and advance d technology 
+converge, Trident is at work.
+20
+=== page 22 ===
+ENGINEERING SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Customer Mix, Services and Industries Served
+Customer mix today
+ESG
+customers
+Government 57.9%
+PSU 26.3%
+Private 15.8%
+Service offerings
+ASIC design and 
+implementation
+FPGA design
+ Mechanical 
+engineering
+Electronics 
+engineering
+Reliability & quality 
+solutions
+Validation
+PCB design to 
+manufacture
+Mechanical 
+services
+Data analytics 
+and AIIndustries served
+Aerospace & Defence (DRDO labs, ISRO, NAL)
+Space Automobile / EV
+Semiconductor Industrial automation
+Telecommunications Medical
+Public sector (BHEL, HAL, BDL)
+Academia
+21
+=== page 23 ===
+ENGINEERING SOLUTIONS GROUP
+INVESTOR PRESENTATION H1FY27Market Size and Strategic Direction
+India engineering software market (USD Mn)
+2,4002,8503,3006,342
+2025 2026 2027 2030
+21.8% CAGR to USD 6,342 Mn by 2030 (Source: Grand View Horizon). 2025 –2027 bars 
+are approximate readings of the source chart.Strategic direction: next 3 –5 years
+1 Reseller to solution provider: Trident enters at the problem -
+statement stage so RFQs are built around its solution, rather 
+than competing on a pre -specified bid.
+2EV is the largest private -market opportunity: penetration is 
+gradual because OEM tools must be customised to each EV 
+company's environment; integration work is the bottleneck and 
+the moat once delivered.
+3 Subscription transition: software licensing is shifting from 
+perpetual to annual subscription, including in government 
+contracts, providing recurring revenue.
+22
+=== page 24 ===
+CYBERSECURITY
+INVESTOR PRESENTATION H1FY27Business Update: Defence , Government and Enterprise
+Customer engagement
+Active with Defence , Government, CPSUs and 
+Enterprise customers, working with OEMs and 
+channel partners across SOC, data security, 
+application security, network security, Zero Trust 
+and cloud security, managing the full cycle from 
+qualification to commercial negotiation.
+PoCs and evaluations
+Multiple proofs of concept, technology evaluations 
+and demonstrations completed. Several 
+engagements have progressed to advanced 
+stages of procurement, technical evaluation and 
+commercial finalisation.
+AI and automation
+Working with customers on AI -enabled platforms 
+for workflow automation, intelligent document 
+processing, conversational AI, analytics, security 
+operations and decision support.
+Data protection and 
+compliance
+Data discovery and classification, DLP, information 
+governance and privacy management, with 
+implementations aligned to the Digital Personal 
+Data Protection (DPDP) Act 2023.
+Service offerings
+Vulnerability & threat assessment
+Technology integration
+Security Operations Centre
+Application security management
+Security consulting and risk advisory
+Application vulnerability testing
+Secure end -point management
+Secure real -time compliance monitoring
+23
+=== page 25 ===
+CYBERSECURITY
+INVESTOR PRESENTATION H1FY27Solution Portfolio
+Security 
+monitoring & 
+visibility
+•SOC & SIEM
+•NMS & XDR
+•Vulnerability monitoring
+•Dark web monitoring
+•IT / infra monitoring
+Security protection
+•NGFW, email & web security
+•EDR & XDR
+•Anti-malware & anti -phishing
+•VAPT & patch management
+•CTNA & cloud security
+Data security & 
+protection
+•DLP & data classification
+•Data discovery & DAM
+•Data encryption
+•Email / file & document 
+security
+•Backup, archiving & analytics
+Security 
+infrastructure
+•Appliances, firewalls, routers
+•Servers, storage, CCTV, UPS
+•Security management & SIEM / 
+SOC
+•ITSM, analytics & GRC / ISMS
+Audit & compliance 
+servicesInternal and external security audit, 
+compliance audit, vulnerability 
+assessment, risk assessment and 
+penetration testing, including DPDP 
+readiness.Cyber Range & trainingRed vs Blue team exercises, incident 
+response training, OT testing, learning 
+management system and tailor -made 
+training modules.
+24
+=== page 26 ===
+CYBERSECURITY
+INVESTOR PRESENTATION H1FY27Own Platforms and Differentiated Solutions
+Predict, Detect, 
+Mitigate & Sustain
+Acomprehensive 
+security management 
+suite on a modular 
+platform01Cyber Analytics / MXDR
+Offensive and defensive managed detection and 
+response02Next Gen SIEM
+Aggregates and analyses security events across 
+infrastructure
+03AppSecOps
+Secure code, software composition analysis, 
+dynamic testing, AppSec posture management04NDR
+Network visibility and attack control; deception to 
+hackers
+05BRAIN
+Binary Research Analysis Intelligence: AI engine 
+with human -in-loop06Incident management
+End-to-end incident management with unified 
+view and faster remediation
+Encrypted Traffic Visibility: monitors and verifies traffic between 
+encrypted endpoints, relevant under RBI mandates on encrypted PII; two 
+to three PoCs done, large -account conversions next.AI-enabled security: Trident has its own LLM and models, demonstrated 
+to customers.
+25
+=== page 27 ===
+CYBERSECURITY
+INVESTOR PRESENTATION H1FY27Indian Cybersecurity Market: The Tailwind
+India cybersecurity market (USD Bn)
+5.566.5615.06
+2025 2026 2031
+18.07% CAGR, 2026 –2031  |  Source: Mordor Intelligence
+Policy push: Digital India and enterprise 
+modernisation are mandating robust 
+cybersecurity controls.
+Next -gen spend: over 60% of Indian organisations 
+are investing in Zero Trust, XDR, MFA, VAPT and 
+cloud protection.
+Focus sectors: defence and banking & financial 
+services, with DPDP Act compliance a key demand 
+driver.
+26
+=== page 28 ===
+CYBERSECURITY
+INVESTOR PRESENTATION H1FY27Delivery Strength and Credentials
+Proven legacy
+26+ years in India and 
+an NSE -listed company
+Certified quality
+CMMI 3.0, ISO 27001:2022, 
+ISO 9001:2015, ISO 
+45001:2018 and ISO/IEC 
+20000 -1:2018
+Trusted by 
+Government
+Delivering for BEL, HAL, 
+BHEL, RailTel, BSNL, CEL 
+and BDL
+Own platforms 
+and IP
+BRAIN AI engine, AppSec 
+testing platform and 
+Cyber Range
+Nationwide 
+reach
+~150 engineers across 6 
+offices, serving India and 
+overseas
+Global technology 
+partners
+IBM, HPE, Trend Micro, 
+Zscaler, OpenText, 
+Netskope and more
+How we deliver
+Requirement 
+gatheringPlan & design ImplementValidate 
+performanceSupport & 
+maintain
+1 2 3 4 5
+27
+=== page 29 ===
+TECHLABS SEMICONDUCTOR
+INVESTOR PRESENTATION H1FY27From Planning to Execution
+“We have invested in building our engineering team, brought experienced leadership on board, started generating revenue from 
+Government and Defence customers and semiconductor start -ups, and are now building a pipeline for the coming years.
+25+
+Engineers hired
+In recent months, at 
+junior and mid levels, 
+to manage delivery 
+cost while 
+maintaining quality27+ yrs
+VP Engineering
+Intel 14 years, AMD 4 
+years, Controlnet 5 
+years24+ yrs
+Director 
+Technology
+Experience at Wipro, 
+HCL and Insemi, in 
+semiconductor 
+services 
+organisationsBEL · 
+DLRL
+First orders 
+received
+Revenue also started 
+from semiconductor 
+start -ups over the 
+past six months
+Subsidiary structure
+Techlabs Semiconductor Pvt Ltd
+Is a subsidiary of Trident Techlabs Limited, set up for two business lines:
+Semiconductor design services (engagement models: T&M, Fixed 
+Fee / Turnkey, ODC)System design (focused on DRDO labs, ISRO/space and Indian 
+arms of Collins, Thales, Honeywell, Airbus and Boeing).
+28
+=== page 30 ===
+TECHLABS SEMICONDUCTOR
+INVESTOR PRESENTATION H1FY27Focus: Aerospace Design Assurance
+DO-254
+AIRBORNE HARDWARE
+Current focus: Design & Verification, with a laser focus on 
+Aerospace designs for DO -254 compliance
+Ready to deliver projects for the customers already engaged, 
+BEL and DLRL
+Bidding for a few tenders, likely to close in the next fiscal yearDO-178
+AIRBORNE SOFTWARE
+Next step: strengthen services into DO -178, the software 
+compliance standard complementing DO -254
+MoU signed with Vihanga Embed Soft to collaborate on DO -178 
+design services until in -house expertise is built
+Bidding for a few tenders in this area as well
+Reliability analysis
+Services already being delivered to Defence labs such as BEL 
+and CASDIC, widening engagement beyond design and 
+verification into other stages of the engineering lifecycle.
+System design
+Partnership with LinkedLoops Technologies enables work on 
+system design projects, with a couple already at the bidding 
+stage. Automotive electrical and electronics is being explored 
+as a future competency.
+29
+=== page 31 ===
+TECHLABS SEMICONDUCTOR
+INVESTOR PRESENTATION H1FY27Customer Traction and Pipeline
+Customer traction
+Bharat Electronics Limited (BEL)
+Initial orders for DO -254 aerospace design projects; reliability 
+analysis services delivered. Entry point into the Government and 
+Defence semiconductor engineering ecosystem.
+DLRL Defence Laboratories
+Initial orders for DO -254 design and verification work, building a 
+reference base for specialised and potentially larger 
+engagements.
+CASDIC Defence Labs
+Reliability analysis services delivered.
+Semiconductor start -ups
+Revenue started over the past six months, supporting continuous 
+engineering across stages of chip development.
+Pipeline and outlook
+Government & DefenceStrong service pipeline building, driven 
+by indigenous design capability, 
+strategic electronics, aerospace 
+systems, Make in India and Atmanirbhar 
+Bharat.
+TendersAfew bids in DO -254 and DO -178 
+expected to close in the next fiscal year; 
+not to be treated as confirmed revenue 
+until awarded.
+Booking targetsOn track for the current fiscal year, with 
+a stronger funnel being built for FY 
+2027 –28.
+PriorityConvert the pipeline into orders, 
+improve utilisation of the engineering 
+team and move towards operating 
+profitability.
+30
+=== page 32 ===
+TECHLABS SEMICONDUCTOR
+INVESTOR PRESENTATION H1FY27Market Backdrop: Industry Size & Scope
+$110 Bn+
+Indian semiconductor demand 
+expected by 2030 (Source: Invest India)12–14%
+Projected CAGR of the global 
+semiconductor market
+What drives demand for Trident's services
+1Increasing focus on indigenous design capability and strategic 
+electronics
+2Aerospace and defence systems needing DO -254 / DO -178 design 
+assurance
+3Make in India and Atmanirbhar Bharat initiatives in Government and 
+Defence
+4Semiconductor start -ups needing continuous engineering support 
+across chip -development stages
+31
+=== page 33 ===
+CUSTOMERS
+INVESTOR PRESENTATION H1FY27Marquee Clients
+300+
+Clients across India and abroad, 
+concentrated in India's strategic sectors
+DRDO, ISRO and the three armed services
+State and private power utilities
+PSUs: BHEL, HAL, BEL, BDL
+Academia, enterprise and industry
+32
+=== page 34 ===
+LEADERSHIP
+INVESTOR PRESENTATION H1FY27Board & Leadership
+Sharad Chandra Naithani
+Chairman & Whole -Time Director
+36+ years; client management, commercial 
+negotiations
+Tushar Borole
+CTO (Power Solutions) & Whole -Time Director
+30+ years; power -system development
+George Anil D'Silva
+CTO (ESG) & Whole -Time Director
+25+ years; semiconductor EDA specialist
+Praveen Kapoor
+Managing Director
+34+ years electrical engineering; international 
+expansion lead
+Sukesh Chandra Naithani
+Whole -Time Director, CEO & CFO
+35+ years; ET India's Impactful CEO of the Year 2024; 
+Chanakya Award 2025
+33
+=== page 35 ===
+LEADERSHIP
+INVESTOR PRESENTATION H1FY27Business Leadership
+Sanjay Gandhi
+CEO, Techlabs 
+Semiconductor
+30 years EDA; 
+18 years Mentor/Siemens
+Sandeep 
+Ghansela
+GM, Cybersecurity
+17+ years; CISSP + Prince2
+Dr. Subhash C 
+Sati
+President, 
+Cybersecurity
+37 years DRDO
+Abhishek 
+Yadav
+COO, Power 
+Solutions
+24+ years power distribution
+34
+Prasanna 
+Shankar
+Associate VP, 
+Academic
+20+ years channel sales
+
+=== page 36 ===
+STRATEGY
+INVESTOR PRESENTATION H1FY27Strategic Priorities: Next 24 Months
+01
+Reseller to solution provider
+Shift the revenue mix from one -time product to 
+recurring services and AMC, especially in Power 
+(target: ≥50% services share) and ESG 
+(subscription transition in government).02
+Cybersecurity pipeline conversion
+Convert deals across defence, BFSI and tri -
+services, and turn Encrypted Traffic Visibility 
+PoCs into large -account orders.03
+Semiconductor scale -up
+Build DO -254 design and verification with BEL 
+and DLRL, add DO -178 through the Vihanga 
+Embed Soft MoU, and convert the Government 
+and Defence tender pipeline.
+04
+Make -in-India and utility 
+automation
+Scale PhiTech 1000 in low -voltage utility 
+networks. Roll out Eaton substation automation 
+products, including Substation Gateways, for 
+under -served 33/11 kV substations.05
+International expansion
+Active proposals in 7 countries (Saudi Arabia, 
+Oman, Nigeria, plus Bangladesh, Nepal, Sri 
+Lanka, Vietnam). UAE subsidiary as the GCC 
+hub; first Sharjah utility contract.06
+Cross -vertical synergies
+Power ×Cyber for utility OT security; ESG ×
+Semiconductor for defence and aerospace; 
+Cybersecurity ×Power ×Government for 
+SCADA hardening.
+35
+=== page 37 ===
+OUTLOOK
+INVESTOR PRESENTATION H1FY27Guidance & Future Outlook
+Management guidance (June 2026)
+Minimum 30% CAGR in consolidated revenue, EBITDA and PAT 
+over the next three years
+EBITDA margin expected to stabilise as the semiconductor and 
+UAE investments mature
+H2 is seasonally stronger than H1; government tenders remain 
+the swing factor
+H1 FY27 progress
+Consolidated revenue ₹26.06 Cr, vs ₹63.50 Cr in H1 FY26 and 
+₹33.74 Cr in H2 FY26
+Consolidated PAT ₹1.18 Cr, back in profit from a ₹5.31 Cr loss in H2 
+FY26
+Net cash position of ₹6.80 Cr (standalone) at 30 Sep 2026
+UAE subsidiary incorporated in Nov 2026; proposals active in 7 
+countries
+30% Revenue CAGR 30% EBITDA CAGR 30% PAT CAGR
+Guidance as stated on the FY26 earnings call (9 June 2026), consolidated basis, minimum. Progress figures from unaudited H1 F Y27results.
+36
+=== page 38 ===
+RECOGNITION
+INVESTOR PRESENTATION H1FY27Awards, Recognitions & Certifications
+Leadership recognition
+•ET India's Impactful CEO of the Year 
+2024: Sukesh Chandra Naithani, CEO 
+& CFO
+•Chanakya Award 2025 for National & 
+International Achievers: Public 
+Relations Council of India, Global 
+Communication Conclave (Goa)
+Certifications
+•ISO 27001:2022 (Information Security 
+Management)
+•ISO/IEC 20000 -1:2018 (IT Service 
+Management)
+•ISO 9001:2015 (Quality Management)
+•ISO 45001:2018 (Occupational Health 
+& Safety)
+•CMMI Level 3 (Software Process 
+Maturity)
+Industry events
+•WETEX Dubai
+•Hexagon Design & Engineering User 
+Conference India 2025
+•Global Steel Summit 2025
+•Indian Navy seminar on "Cyber 
+Attacks on Maritime Sector & 
+National Security"
+•Engagement with Hon'ble MoS MeitY
+Shri Jitin Prasada
+37
+=== page 39 ===
+SUMMARY
+INVESTOR PRESENTATION H1FY27Investment Thesis
+01Multi -vertical, 
+multi -margin 
+platform
+Four verticals reduce 
+single -market exposure; 
+each has defensive OEM 
+relationships and Make -
+in-India indigenisation
+levers.
+02Structural tailwinds
+Power distribution 
+automation, 
+engineering software 
+(~21% CAGR), 
+cybersecurity (~18% 
+CAGR) and a build -out 
+phase in India's 
+semiconductor design 
+ecosystem.
+03Category -leading 
+positions
+CYME ~80 –90% of Indian 
+power distribution 
+utilities and Primtech
+~70–80% of EHV 
+substation design, built 
+over 25 years and 
+structurally hard to 
+displace.
+04Secured client 
+relationships
+300+ clients in India's 
+strategic sectors, with 
+multi -decade 
+relationships: Tata 
+Power Delhi a 
+continuous user since 
+2003, MSEB running 110 
+deployed licences .
+05Order book and 
+pipeline visibility
+~₹35 Cr orders in hand 
+(June 2026); 
+cybersecurity PoCs at 
+advanced stages; 
+semiconductor tenders 
+expected to close next 
+fiscal; utilities in 5+ 
+states in procurement 
+or negotiation.
+06Optionality
+Eaton partnership, 
+PhiTech 1000, DO -254 
+and DO -178 services, 
+cross -vertical synergies, 
+7 active international 
+markets with a new UAE 
+subsidiary, and a 
+services -led pivot.
+38
+=== page 40 ===
+Thank Y ou
+Trident Techlabs Limited
++91-11-61811100
+corporate@tridenttechlabs.com
+www.tridenttechlabs.com
+White House, 1/18 -20, 2nd Floor, Rani Jhansi 
+Road, New Delhi -110055
+Investor Relations
+Confideleap Partners
++91 8591145959
+Info@confideleap.com
+www.confideleap.com
+Safe harbour : statements describing the company's objectives, projections, estimates or expectations are 
+forward -looking and subject to risks and uncertainties; actual results may differ materially. H1 FY27 figures are 
+unaudited and have been subject to limited review by the statutory auditors.
+40
+GET IN TOUCH

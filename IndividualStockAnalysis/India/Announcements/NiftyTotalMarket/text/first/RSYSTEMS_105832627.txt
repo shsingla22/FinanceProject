@@ -1,0 +1,241 @@
+ 
+ 
+ 
+   R SYSTEMS INTERN ATIONAL LIMITED  
+Corporate Identity Number  : L74899DL1993PLC053579 
+[CMMI Level 5, PCMM Level 5, ISO 9001:2015 & ISO 27001:2013 Company] 
+C-40, Sector-59, NOIDA, Distt. Gaut am Budh Nagar, U.P., India – 201 307 
+Phones: +91-120-4303500 
+Fax: +91-120-4082699  Email : rsil@rsystems.co m 
+www.rsystems.com  Regd. Off.: GF-1-A, 6, Devika Tower, 
+Nehru Place, New Delhi- 110019  
+ 
+         
+  
+ 
+ 
+  
+  
+  
+REF:  SECT/05/2024/03                     May 02,  2024 
+ 
+To,                                                                               
+The Managing Director 
+National Stock Exchange of India Limited 
+Exchange Plaza,  
+Bandra Kurla Complex, 
+Bandra – East, Mumbai – 400 051  NSE Symbol - RSYSTEMS To,                                                                   
+The General Manager 
+BSE Limited 
+P.J. Towers,  
+Dalal Street, 
+Mumbai- 400001  BSE Scrip Code – 532735 
+ 
+Dear Sir, 
+ 
+SUB: PRESS RELEASE ON THE FINANCIAL RESULTS OF THE COMPANY FOR THE QUARTER 
+ENDED MARCH 31, 2024   
+ 
+In terms of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are enclosing herewith a copy of a Press Release on the financial results of the Company for the quarter ended March 31, 2024. 
+ 
+This is for your information and record. 
+ 
+Thanking you.  Yours faithfully, 
+ 
+For R Systems International Limited  
+ 
+ 
+ 
+Bhasker Dubey 
+Company Secretary & Compliance Officer 
+DRIVING 
+GROWTH  
+THROUGH 
+INNOVATION
+Earnings Press Release Q1 2024
+   R Systems– Earnings Press  Release March 31, 2024    
+ 
+2 
+  R Systems Announces Results for  Q1 2024 
+Revenues: Rs . 4,166 mn with  Adj. EBITDA  Margin of 14.4% 
+ 
+Noida, India – May 02, 2024 : R Systems International Limited (BSE - 532735; NSE - RSYSTEMS), a 
+leading digital product engineering company that designs and builds next -gen products, platforms, and 
+digital experiences, empowering clients across various industries to achieve revenue growth and 
+operational efficiency . 
+ 
+ 
+Highlights for the quarter ended March  31, 202 4 
+ 
+ Revenue Rs. 4,166 mn  (US$ 50.2 mn); YoY Growth  of 3.1%.  
+  
+ Adj. EBITDA 600 mn (US$ 7.2 mn) i.e 14.4% as against 1 3.4% for Q1 2023 #.   
+ 
+ Net profit after taxes Rs. 275 mn  (US$ 3.3 mn).  
+ 
+ 6 key clients added during the quarter . 
+ Nitesh Bansal, Managing Director, and CEO stated, “We have stepped into CY 2024 with excitement about our GTM motion, with vertical and horizontal alignment of delivery and sales operations to develop more meaningful relationships with our customers. We are also developing partnerships with ecosystem players such as hyper scalers, automation & AI technology providers and global enterprise software providers. Our AI and Cloud first approach is helping us bring positive traction on large deals and building robust sales funnel for large deals.”
+ 
+ 
+He added, “We welcome Mr. Sanjay Sahay as Chief Marketing Officer and I am sure that his marketing 
+acumen will be instrumental in elevating our brand as well as create more digital engagement for our customers. I am also delighted to share that R Systems has been recognised as a major  contender in our 
+first ever Everest Peak Matrix Assessment for software product engineering. Getting recognised by leading research analyst and deal advisory agencies is an important part of growth strategy and this is the first step towards the same.”  
+ Nand Sardana, CFO said, “We expanded our sustainable operating margins, excluding the RSU 
+expense, through improved utilization .  In this current challenging environment, we are continuing to 
+invest in n
+ewer technologies, innovation, sales engine, and branding for long term profitable growth. ”  
+    
+ 
+ 
+ 
+  
+ 
+  
+ 
+  
+ 
+ 
+1 # Adj. EBITDA is before considering the share -based payment expense amounting to Rs. 65 mn relating to restricted stock units (“RSUs”) granted to the 
+employees.  
+   R Systems–  Earnings Press  Release March 31, 2024    
+ 
+3 
+  Key Deal Wins  
+ 
+US based behavioral healthcare solution provider trusted R Systems to set up a COE for its product 
+engineering and digital transformation needs including data science and analytics to augment operational efficiency and value- based care.   
+ One of the leading fire safety solution providers based in Canada has engaged R Systems to develop a mobility app using .NET Multi -platform App UI, digitalizing their operations for enhanced business 
+efficiency.  
+ US based digital marketing solution provider has engaged R Systems to upgrade their content 
+management product along with assisting in consolidating their engineering teams for product engineering and modern data platforms/AI needs.
+  
+ One of the largest privately owned general insurance companies has engaged R Systems to provide product engineering services to digitalize its  in-house products.  
+ One of the leading distributors of live and frozen seafood in Singapore has engaged R Systems to implement Microsoft Dynamics Business Central and CRM to optimize and digitalize its end -to-end 
+business processes yielding financial visibility and operationa l excellence across the enterprise.  
+ 
+ Liquidity and Shareholder Funds  
+  Cash and bank balances, net of short -term borrowing and amount set aside for dividend as of March  
+31, 2024, were Rs. 1,147 mn compared to Rs. 1,338 mn as of December 31, 2023. Total equity 
+attributable to shareholders as of March  31, 2024, was Rs. 5,707 mn compared to Rs. 6,114 mn as of 
+December 31, 2023.  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   R Systems– Earnings Press  Release March 31, 2024    
+ 
+4 
+  Financial Performance 
+Consolidated Profit & Loss Statement for the Quarter Ended March 31, 2024 
+(As per Ind AS)   
+ 
+(Rs. in mn, except per share data ) 
+ 
+Sr. 
+No. 
+  Particulars  Quarter Ended  
+March      
+31, 2024  December 
+31, 2023 March      
+31, 2023  
+1 Income        
+(a) Revenue from operations     4,166.41   4,163.20   4,040.71  
+(b) Other income    24.69    17.73   52.13  
+ Total income  4,191. 10     4,180.93   4,092.84  
+2 Expenses     
+(a) Employee benefits expense  @  2,949.34   2,840.52   2,819.84  
+(b) Finance costs   28.42   28.94   15.94  
+(c) Depreciation and amortization  expense *  165.61   169.20   101.24  
+(d) Other expenses   683.88   694.32   677.82  
+ Total expenses     3,827.25     3,732.98   3,614.84  
+3 Profit before tax  and Share in Profit / (Loss) of 
+Associate (1 -2)   363.85  447.95   478.00  
+4 Share of net profit / (loss) of associates accounted 
+for using the equity method  -  (3.03)  -    
+5 Profit before tax (3+4)  363.85   444.92   478.00  
+6 Tax expense     
+(a) Current tax  ^    131.55     (1.80)   103.47  
+(b) Deferred tax charge / (credit)     (42.57)   (11.99)   16.18  
+ Total tax expense  / (credit)     88.98     (13.79)   119.65  
+7 Net profit for the period  (5-6)    274.87     458.71   358.35  
+8 Earnings per share (not annualiz ed) 
+(Equity share of par value of Re. 1/ - each )    
+(a) Basic  2.32                3.88                3.03                
+(b) Diluted  2.32                3.88                3.03                
+ 
+@  including share -based payment expense of Rs. 6 4.65 mn in Q1 2024 w.r.t. RSU s. 
+ * Depreciation and amortization expense includes INR 62.33 mn for Q1  2024 (INR 61.08  for Q4  2023) for amortization of 
+intangibles such as customer contract s, non-compete capitalized under Velotio and ScaleWorx acquisitions.  
+ 
+^ Q4 2023 includes Rs. 114.46 mn reversal of tax provisions related to dividend received from subsidiary, pursuant to declara tion of 
+the interim dividend by the Company.  
+ 
+ 
+ 
+  
+ 
+  
+   R Systems– Earnings Press  Release March 31, 2024    
+ 
+5 
+  Financial Performance 
+ 
+Consolidated Profit & Loss Statement for the Quarter Ended March  31, 2024 
+(Contribution Analysis Format  – Non -GAAP ) 
+ 
+                 (Figures in mn)  
+Particulars  
+ Q1 2024 Q4 2023 Q1 2023 
+INR US$ INR US$ INR US$ 
+Revenues  4,166.41  50.17  4,163.20  50.00  4,040.71 49.16 
+Cost of revenues   2,761.75 33.26 2,749.39  33.03  2,681.88 32.63 
+Gross margin  1,404.66 16.91 1,413.81  16.97  1,358.83 16.53 
+ 33.71%  33.96%  33.63%  
+SG & A Expenses  804.91    9.69 771.08  9.25 815.44  9.92 
+ 19.32%  18.52%   20.18 %  
+Adj. EBITDA  599.75 7.22 642.73  7.72 543.39  6.61 
+ 14.39%  15.44%   13.45 %  
+Cost of RSUs   64.65  0.78 - - - - 
+EBITDA  535.10  6.44 642.73  7.72 543.39  6.61 
+ 12.84%   15.44%   13.45 %  
+Depreciation and amortization  * 165.61  1.99 169.20  2.04 101.24 1.23 
+EBIT before non -recurring cost  369.49 4.45 473.53  5.68 442.15  5.38 
+Non-Recurring cost# - - 11.93  0.14 - - 
+EBIT  369.49 4.45 461.60  5.54 442.15  5.38 
+Interest expense  (28.42)  (0.34)  (28.94)  (0.35)  (15.94) (0.19) 
+Other income (net) 22.77 0.27 15.29  0.18 51.79  0.63 
+Income before income tax and share 
+of profit / (loss) in associates  363.84 4.38 447.95  5.37 478.00  5.82 
+Share of net profit / (loss) of associates 
+accounted for using the equity method  - - (3.03)  (0.04)  - - 
+Income before income tax  363.8 4 4.38 444.92  5.33 478.00 5.82 
+Tax expense / (credit)^  88.98  1.07 (13.79)  (0.19)  119.65 1.46 
+Net earnings  274.8 6 3.31 458.71  5.52 358.35 4.36 
+ 
+* Depreciation and amortization expense includes INR 62.33 mn for Q1  2024 (INR 61.08 for Q4  2023) for amortization of intangibles such as 
+customer contracts, non -compete capitalized under Velotio and ScaleWorx acquisitions.  
+ 
+# Non -recurring cost represents  professional fee paid w.r.t. acquisition of Scaleworx and charges paid to Noida Authority for change in 
+constitution of the Company.  
+ 
+^ Tax expenses in Q4 2023 include  Rs. 114.46 m n reversal of tax provisions related to dividend received from subsidiary, pursuant to declaration of 
+the interim dividend by the Company.  
+  
+ 
+ 
+ 
+  
+ 
+ 

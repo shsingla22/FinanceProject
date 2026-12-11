@@ -1,0 +1,312 @@
+
+ 
+ 
+ 
+ 
+Empanelment No. 10(21)/2025-NICSI                       Date: 10/04/2026 
+ 
+ 
+To, 
+ 
+AAA TECHNOLOGIES LIMITED 
+278-280, F Wing, Solaris-1, 
+Saki Vihar Road, Opp. L&T Gate No.6,  
+Powai, Andheri East, Mumbai - 400 072 
+ 
+Kind Attn: Samiran Chanda, Mobile No. +91- 9971972959 
+E-Mail id:  samiran@aaatechnologies.co.in   
+ 
+Subject: Empanelment of selected Agency consequent upon finalization of                 
+Request for Empanelment (RFE) No. NICSI /CSA - Critical Applications /2025/16 for 
+Selection of CERT-In empanelled audit agencies for Comprehensive Security Audit 
+(CSA) of critical applications.  
+ 
+ 
+ 
+Dear Sir,   
+ 
+With reference to your bid and acceptance to match the L1 rates for our Request for Empanelment 
+(RFE) No. NICSI /CSA - Critical Applications /2025/16 for Selection of CERT-In empanelled audit 
+agencies for Comprehensive Security Audit (CSA) of critical applications,  I am directed to inform 
+you that the competent authority of NICSI has decided  to empanel your firm on the following 
+finalized/ approved rates and terms & conditions mentioned in this empanelment letter.                            
+ 
+This Empanelment shall be initially  valid upto 31.03.2029 , extendable by a total period of up 
+to two more years based on mutual agreement. 
+                                  
+ 
+PART-I 
+ 
+APPROVED RATES  
+ 
+Application Category Aadhaar  Formula Unit Rate (₹) 
+(Excluding Taxes)  
+Comprehensive Security Audit (CSA) of an 
+application of  Large type No 1.2 × X1 ₹16,20,000  
+Comprehensive Security Audit (CSA) of an 
+application of  Large + Aadhaar type Yes 1.2 × X1 × 1.1  ₹17,82,000  
+Comprehensive Security Audit (CSA) of an 
+application of  Medium type No X1 ₹13,50,000  
+Comprehensive Security Audit (CSA) of an 
+application of  Medium + Aadhaar type Yes X1 × 1.1 ₹14,85,000 
+ 
+Digitally Signed By
+Mukesh Kumar Gupta
+10 APR 2026 03:47:05 PM +0530
+
+  
+ 
+   
+ 
+        Empanelment No. 10(21)/2025-NICSI  
+ 
+                           
+ 
+   
+ 
+Page 2 of 48  
+ 
+Application Category  Aadhaar  Formula  Unit Rate (₹) 
+(Excluding Taxes)  
+Comprehensive Security Audit (CSA) of an 
+application of  Small type No 0.8 × X1 ₹10,80,000 
+Comprehensive Security Audit (CSA) of an 
+application of  Small + Aadhaar type Yes 0.8 × X1 × 1.1  ₹11,88,000  
+ 
+Important Notes:  
+ 
+ 
+1. Refer to (section: Scope of work) to get typical configuration of critical 
+applications/databases/platforms for estimation of effort. 
+2. Refer Annexure-4  to view the List of critical Applications that may be taken for CSA activity 
+3. No TA DA and incidental expenses etc. will be applicable for any assignment 
+ 
+PART-II 
+ 
+ 
+SCOPE OF WORK  
+ 
+ 
+ 
+ 
+ 
+A. Overview 
+ 
+i). This empanelment for providing Comprehensive Security Audit Services for security audit 
+compliance testing of critical applications and its ICT infrastructure and thus enhancing its 
+cyber security posture. The empanelment or RFE shall help the objective of periodic                   
+CSA assessment of critical applications of the Central/State Government Organisations. 
+ii). The empanelled audit Agency may be used to carry out comprehensive security audit 
+compliance testing of critical applications and its ICT infrastructure. The audit process          
+shall also be ensuring compliance activities (such as revalidation audit), track the existing 
+cybersecurity posture gaps as per the scope document in the existing application                                
+and its ICT infrastructure, policies and procedures and define remediation timelines for the 
+respective Organisations through respective stakeholders in that Organisation.                                 
+The assigned audit activity for meeting the audit timeline can be undertaken on all                  
+working days including holidays in consultation with NIC/NICSI/User Department. 
+iii). The Cert-In empanelled agency should have expertise in carrying out Comprehensive 
+security audit of application and its ICT infrastructure. 
+iv). The auditing agency should follow relevant industry standards for cybersecurity                               
+audit such as ISO27001/OWASP/NIST/CIS benchmark/DPDP act /NISPG 5.0 or                                         
+latest updated version/ or any other government issued guidelines/ regulations.                                    
+The latest policy guidelines issued by Cert-IN provided at https://cert-
+in.org.in/PDF/Comprehensive_Cyber_Security_Audit_Policy_Guidelines.pdf is also to be 
+complied with. 
+v). The tentative number of critical Applications taken up for CSA Audit is as followed: 
+   Number of critical Applications taken up for CSA   Audit 
+ 
+ 
+  
+ 
+ #No. Tentative number of Applications taken for CSA Audit  
+1. 80 (±50%) 
+Digitally Signed By
+Mukesh Kumar Gupta
+10 APR 2026 03:47:05 PM +0530
+
+  
+ 
+   
+ 
+        Empanelment No. 10(21)/2025-NICSI  
+ 
+                           
+ 
+   
+ 
+Page 3 of 48  
+ 
+vi). The applications that are taken up for CSA audit are categorized into 3 types:  large, medium 
+and small applications. If the weighted Score of the application is more than 50,                                   
+the application shall be treated as Large and for such application, the empanelled audit 
+agency shall get 20% higher price i.e., 1.2 times the discovered and approved/ finalized rates 
+of medium application. Similarly, if weighted Score is < 25, the application shall be treated 
+as Small and for such application, the empanelled audit agency shall get 20% lower price 
+i.e., 0.8 times the discovered and approved/ finalized rates of medium application.. If the 
+weighted Score of the application is >=25 and <=50, the application shall be treated as 
+Medium and for such application, the empanelled audit agency shall get price equal to the 
+discovered and approved/ finalized rates of medium application.. Typical configuration for 
+price estimation is given below, along with weighted average matrix: 
+ 
+a) Typical configuration for estimation of efforts for Comprehensive Security Audit (CSA) 
+and UIDAI compliance audit, wherever required, of critical 
+applications/databases/platforms is given below for an average application: 
+ Number of Dynamic Application interfaces Web, thick clients, Mobile APPs etc. 
+(inclusive of internal APIs) *:  5 
+ Number of Authentication modules (inclusive of all web/mobile/thick client 
+interfaces) with unique admin controls:  3 
+ Number of exclusive APIs (i.e., not linked with web, Thick Clients,                                       
+Mobile Apps): 50 
+ Number of Servers (Application, DBs, File Server etc.):   36 
+ Number of Sensitive Data Handling data used (such as Aadhar, PAN, other PII 
+information): 4 
+* All linked application(s) with prime application hosting environment selected for 
+CSA need to be mentioned for complete audit coverage 
+ 
+b) Matrix for calculation of weighted scope of application:  
+ 
+Sample Template for calculating weighted Score of Applications (the same would be used 
+based on the input provisioned for an Application as per Annexure-5). 
+  
+Volume  Weightage        Score  
+Number of Application interfaces Web, thick clients, 
+Mobile APPs etc. (inclusive of internal APIs) 5 3 15 
+Number of Authentication modules (inclusive of all 
+web/mobile/thick client interfaces) with unique admin 
+controls  3 4 12 
+Number of exclusive APIs used (i.e., not linked with web, 
+Thick Clients, Mobile Apps) 50 0.04 2 
+Number of Servers (Application, DBs, File Server etc.) 36 0.25 9 
+Number of Sensitive Data Handling data used (such as 
+Aadhar, PAN, other PII information): 4 1 4 
+ 
+Total Score 40 
+ 
+Digitally Signed By
+Mukesh Kumar Gupta
+10 APR 2026 03:47:05 PM +0530
+
+  
+ 
+   
+ 
+        Empanelment No. 10(21)/2025-NICSI  
+ 
+                           
+ 
+   
+ 
+Page 4 of 48  
+ 
+ 
+vii). The categorization of applications, along with their weightage score is as followed: 
+ 
+Category of Applications 
+ 
+ 
+# Category A 
+Application (Large) Category B Application 
+(Medium) Category C 
+Application (Small) 
+Weightage score  >50 >=25 and <=50        <25 
+ 
+viii).  The applications using Aadhaar need to meet UIDAI compliance requirements                                             
+in addition to requirements of CSA. In case, as part of a work order, an application has to undergo 
+UIDAI compliance testing along with CSA, the work order value for that application shall be 1.1 
+times of the discovered rate for the specific category type of that application (refer Section  above). 
+The UIDAI compliance shall be carried upon based on latest checklist issued by UIDAI.  
+ 
+B. ACTIVITIES TO BE PERFORMED FOR CSA AUDIT  
+i). Cert-In empanelled audit agencies, who would be empanelled for CSA activity shall have the 
+expertise and competency to provide comprehensive security posture assessment of important 
+government web applications/databases and suggest remedial/fixtures to the identified                      
+gaps & vulnerabilities. 
+ii). The empanelment shall be utilized to allocate the work related to comprehensive security audit 
+and assessment of the selected critical websites/applications to the selected audit agencies. The 
+allocation of work would be distributed among the selected agencies, as per the priority. 
+Assigned applications/database/platform’ audit shall be completed in stipulated time frame.   
+iii). Assessment of the security posture would include Comprehensive Cyber Security Audit, 
+Vulnerability Assessment and Penetration Testing (VAPT)  of hosting infrastructure 
+and applications/databases Comprehensive assessment of application/database would 
+primarily include following activities but not limited to list given below:   
+a) web application (both thick client and thin client);  
+b) mobile applications pertaining to the application.  
+c) APIs (including API whitelisting);  
+d) Databases; 
+e) hosting infrastructure (NIC Data Centres / State Data Centres / user owned Data   
+Centres / cloud hosting infrastructure), network and security infrastructure; 
+f) Any other deliverable with reference to 282 pointers mentioned in Annexure 11A, 
+Section 15.14 of RFE document. 
+ 
+iv). The scope of the Comprehensive Security Audit (CSA) and UIDAI compliance audit, wherever 
+required, shall include, inter alia, the following: 
+a) Review of existing Application deployment Architecture; 
+b) Static Application Security Testing (SAST ) (i.e., source code assessment) 
+c) Software Composition Analysis (SCA); 
+d) Application security assessment including (Black Box, Grey Box, static, dynamic, and 
+fuzz testing) as per OWASP  Testing Guide covering OWASP ASVS L3 & MASVS L2 
+Digitally Signed By
+Mukesh Kumar Gupta
+10 APR 2026 03:47:05 PM +0530
+
+  
+ 
+   
+ 
+        Empanelment No. 10(21)/2025-NICSI  
+ 
+                           
+ 
+   
+ 
+Page 5 of 48  
+ 
+standards, DPDP compliance and CERT-In’s Guidelines for Secure Application, 
+Design, Implementation and Operations; 
+e) Network vulnerability assessment  (Assets pertaining to the critical 
+application/database along with details of authorized asset user and IP, AMC, patch 
+management, antivirus, software license, asset version and corresponding end of 
+life/support particulars) 
+f) Penetration testing  (Applications/APIs (including payment gateways) /Mobile 
+Apps); 
+g) Network and device configuration review; 
+h) Aadhaar security compliance as mandated under the Aadhaar Act, 2016, the 
+regulations made thereunder and any directions related to application security as 
+issued by UIDAI (irrespective of whether or not the application owner/administrator 
+is a requesting entity under the Act, the cybersecurity compliance for Aadhaar use 
+should be benchmarked against the said standards as the relevant information security 
+best practice, including, in particular, use of Aadhaar Data Vault for storage of Aadhaar 
+number and Hardware Security Module for management of encryption keys). 
+i) Application hosting configuration review; 
+j) Database security assessment (including whether personal (PII) data is being 
+encrypted at rest and in motion, or used in tokenized form, or obfuscated/masked; and 
+whether the access privileges to the back-end data segment of the application are 
+limited to the minimum necessary set of authorized users and are protected with multi-
+factor authentication (MFA)); 
+k) user access controls (including privilege access management) and access                     
+reconciliation review; 
+l) identity and access management controls review; 
+m) data protection controls review (inter alia, with reference to advisories issued                               
+by CERT-In from time to time regarding prevention of data leaks, including 
+“Preventing Data Breaches / Data Leaks [CIAD-2021-0004]”); 
+n) security operations and monitoring review (including maintenance of security logs, 
+correlation and analysis); 
+o) review of logs, backup and archival data for access to personal data (including whether 
+personal (PII) data not in use / functionally required is available online rather than 
+archived offline; and whether logs of all its ICT systems are maintained securely within 
+Indian jurisdiction for a rolling period of 180 days, or such other period as CERT-In 
+may require through directions issued by it in exercise of powers vested in it by law);  
+p) Ensure to check that original client's source IP address (Not WAF/LB IP) is visible in 
+the Server access logs when applications are placed behind proxy devices such as Web 
+Application Firewall (WAF) or Load Balancer (LB). 
+q) Review of key management practices (including those on secure storage and exchange 
+of encryption keys, configuration and use of Aadhaar Data Vault, as detailed on          
+UIDAI’s website).  
+r) Cloud security audit as per the CERT-In guidelines. 
+s) The Comprehensive security audit guidelines issued by CERT-In shall also be                            
+adhered upon. 
+t) All the VA and PT steps should include Proof of Concept in final report. 
+u) Report format should be finalised and discussed with the auditee/Owner. 
+Digitally Signed By
+Mukesh Kumar Gupta
+10 APR 2026 03:47:05 PM +0530

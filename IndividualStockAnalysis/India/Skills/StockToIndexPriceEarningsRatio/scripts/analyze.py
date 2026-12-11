@@ -74,9 +74,20 @@ def _all_pl() -> pd.DataFrame:
     return _cached("pl", lambda: pd.read_csv(PL_LONG))
 
 
+def _load_names() -> dict[str, str]:
+    names = {r["nse_symbol"]: r["company_name"] for _, r in pd.read_csv(CONST).iterrows()}
+    # companies brought into the stores from outside the constituents file
+    extra = INDIA / "ListedUniverse" / "onboarded_companies.csv"
+    if extra.exists():
+        for _, r in pd.read_csv(extra, dtype=str).fillna("").iterrows():
+            if r["symbol"] not in names and r["company_name"]:
+                name = r["company_name"].strip()
+                names[r["symbol"]] = name.title() if name.isupper() else name
+    return names
+
+
 def company_names() -> dict[str, str]:
-    return _cached("names", lambda: {r["nse_symbol"]: r["company_name"]
-                                     for _, r in pd.read_csv(CONST).iterrows()})
+    return _cached("names", _load_names)
 
 
 def company_prices(sym: str) -> dict[str, tuple[str, float]]:
