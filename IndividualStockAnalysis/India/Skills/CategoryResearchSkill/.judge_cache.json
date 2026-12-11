@@ -786,24 +786,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 6,
+     "passage": 9,
      "quote": "Meta Infotech is a leading One -stop Cybersecurity Solutions Provider committed to safeguarding the digital infrastructure of enterprises across India"
     },
     {
-     "passage": 4,
+     "passage": 7,
      "quote": "Managed Security Services Comprehensive monitoring and support for multiple cyber security solutions & consultation services to end -customer"
     },
     {
-     "passage": 1,
-     "quote": "H1 27 marks an important phase in Meta Infotech's strategic transition towards a services-led cybersecurity business."
+     "passage": 2,
+     "quote": "It sells global vendors' security products to Indian enterprises and does the large, complex implementations for them; this was historically about 85% of revenue"
     }
    ],
    "membership": "pure play",
-   "share_of_business": "Essentially all of it: Rs 895 Mn revenue in H1FY27 split into Product Rs 659 Mn (~74%) and Service Rs 236 Mn (~26%), both cybersecurity; order book Rs 927 Mn as of 30/09/26; 91 active domestic clients.",
-   "what_it_sells": "Meta Infotech is a one-stop enterprise cybersecurity solutions provider, reselling and implementing 15+ cybersecurity product lines from global OEMs (Zscaler, CrowdStrike, Palo Alto, Imperva, Proofpoint, Saviynt) and delivering cybersecurity services — implementation, professional, sustenance, managed security services and annual maintenance. It is shifting its mix toward higher-margin security services.",
-   "why": "Every revenue line, partnership, award and segment described is cybersecurity solutions and services sold to enterprise customers, with the company self-describing as 'a leading One-stop Cybersecurity Solutions Provider' since its 2010 shift into the domain. Both reported segments (product and service) are cybersecurity, so the category is the whole business, not a part of it."
+   "share_of_business": "Essentially all of revenue: H1FY27 revenue Rs 895 Mn split Rs 659 Mn product / Rs 236 Mn services, both cybersecurity; order book Rs 927 Mn as of 30 Sept 2026; 91 active domestic clients.",
+   "what_it_sells": "Meta Infotech sells enterprise cybersecurity to Indian and some overseas enterprises: it resells and implements global OEM security products (Zscaler, Palo Alto, CrowdStrike, Imperva, Proofpoint, etc.) across 15+ solution areas, and sells its own cybersecurity services — implementation, professional services, sustenance, annual maintenance and managed security services.",
+   "why": "Every revenue line described — OEM product resale/deployment and the services business — is cybersecurity, and the company describes itself as a one-stop cybersecurity solutions provider since its 2010 shift into the domain. The passages give a cybersecurity-only segmental revenue mix (product vs service), so the category is the whole business, not a segment of something broader."
   },
-  "stamp": "a8a01cf30b198d065bec72712312e817"
+  "stamp": "aaa073c50c1c3dd9791ed68949e686e9"
  },
  "cyber_security::member::544471": {
   "answer": {
@@ -1419,24 +1419,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 8,
-     "quote": "Network, Connectivity and Cybersecurity The Company provides enterprise networking, branch and campus connectivity, SD-WAN, wireless networking, network monitoring, secure access, next-generation firewalls, endpoint security, identity and access management, security information and event management"
+     "passage": 10,
+     "quote": "Network, Connectivity and Cybersecurity The Company provides enterprise networking... secure access, next-generation firewalls, endpoint security, identity and access management, security information and event management and related cybersecurity solutions."
     },
     {
-     "passage": 21,
+     "passage": 23,
      "quote": "Advanced Cybersecurity & Managed SOC Expertise Cybersecurity depth with managed SOC portfolio: SIEM/SOAR, IAM/PAM, IR, compliance."
     },
     {
-     "passage": 5,
+     "passage": 7,
      "quote": "Network and Security Managed Services •SD-WAN management •Network monitoring and performance management •Managed firewall and intrusion detection services •Managed endpoint security services •Security compliance and audit services"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "not stated",
-   "what_it_sells": "Dynacons sells cyber security as part of its named \"Network & Cybersecurity\" business line — next-generation firewalls, endpoint security, identity and access management, SIEM and secure access solutions — plus managed security services including a managed SOC portfolio (SIEM/SOAR, IAM/PAM, incident response, compliance), managed firewall/IDS, managed endpoint security and security compliance and audit services for BFSI, government and enterprise customers.",
-   "why": "The passages repeatedly list \"Network & Cybersecurity\" as one of four or five business lines the company reports execution and demand against, with a dedicated annual-report description of its security product and service capabilities and a managed SOC portfolio, so it is a separately described line rather than an incidental extra. It is not the majority of revenue — data centre, cloud, digital workplace and managed services are co-equal or larger lines — and no cybersecurity revenue figure is given."
+   "share_of_business": "not stated (described in passage 2 only as \"a meaningful contributor with margins above the workplace business\")",
+   "what_it_sells": "Dynacons sells cybersecurity to BFSI, government and enterprise customers as part of its named \"Network & Cybersecurity\" business line: next-generation firewalls, endpoint security, identity and access management (IAM/PAM), SIEM/SOAR and secure access, plus managed security services including a managed SOC portfolio, managed firewall/intrusion detection, managed endpoint security and security compliance and audit services.",
+   "why": "Network & Cybersecurity is consistently reported as one of four or five named business lines in press releases, presentations and the annual report, with a specific product and managed-services catalogue sold to customers rather than used internally. It is clearly not the majority of revenue — data centre/cloud and digital workplace integration dominate — so it is a core named segment rather than a pure play."
   },
-  "stamp": "34a8785c223fccc8a883d62a73ece294"
+  "stamp": "dc88358b4515958af4f9c77d6a742831"
  },
  "cyber_security::member::ECLERX": {
   "answer": {
@@ -1506,24 +1506,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 5,
+     "passage": 6,
      "quote": "Cloud managed services Data centre managed services Security managed services (cybersecurity and compliance) IT infrastructure and network managed services"
     },
     {
-     "passage": 9,
-     "quote": "Cybersecurity services More than 123Customers, securing more than 5,000 devices; identified and assessed more than 20,000 vulnerabilities"
+     "passage": 10,
+     "quote": "SIEM Programs Onboarded across more than 7,175 devices as at June 30, 2026, analyzing more than 5,143 security alerts across more than 123 customers Cybersecurity services"
     },
     {
-     "passage": 8,
+     "passage": 9,
      "quote": "We have a security operations centre, as well as AI and security products that help us cater to the biggest of these segments."
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not stated separately as revenue; security managed services sit inside Managed Services at 41.21% of FY26 revenue (H1FY27 ₹849.4 million), and the security practice serves more than 123 customers securing over 5,000 devices and 7,175 SIEM-onboarded devices as at June 30, 2026.",
-   "what_it_sells": "ESDS sells cyber security services to customers — a 24x7 security operations centre, SIEM monitoring, vulnerability assessment, web application firewalls, VPN and compliance services, packaged as a Security-as-a-Service (SECaaS) framework — plus in-house security products such as CyberShield AI and privileged access governance.",
-   "why": "The passages show ESDS selling security to third parties as a distinct, separately described line — \"Security managed services (cybersecurity and compliance)\" within Managed Services, a \"Comprehensive Security-as-a-Service (SECaaS) Framework\" page with its own customer and device metrics, and its own SOC/SIEM delivered to clients such as a Maharashtra co-operative bank. It is clearly not the majority of revenue, since the company's main business is cloud, data centre and GPU infrastructure, so it is a core named segment rather than a pure play."
+   "share_of_business": "Not stated as a separate revenue figure; security services sit inside Managed Services at 41.21% of FY26 revenue (₹849.4 million in H1FY27) and security/AI tools inside SaaS at 14.91%, with more than 123 cybersecurity customers and over 7,175 devices onboarded to SIEM as at June 30, 2026.",
+   "what_it_sells": "ESDS sells cyber security as a described service line and product family: managed security services including a 24x7 security operations centre, SIEM, vulnerability assessment and a Security-as-a-Service (SECaaS) framework, plus its own Swaraj/CyberShield AI security software covering threat detection and privileged access governance.",
+   "why": "The passages repeatedly show ESDS selling security to customers — a security operations centre, SIEM, vulnerability assessment and a SECaaS framework with its own customer and incident metrics — and listing \"Security managed services (cybersecurity and compliance)\" as a named line within Managed Services alongside Swaraj/CyberShield AI security products. It is clearly not the majority of revenue (cloud, data centre and GPU infrastructure dominate), so it is a separately described segment rather than a pure play."
   },
-  "stamp": "8682275747898920b5455498f6055c4e"
+  "stamp": "f1e3e4b7ea087c032f55c6d99328a5a2"
  },
  "cyber_security::member::EXPLEOSOL": {
   "answer": {
@@ -1905,24 +1905,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 16,
+     "passage": 17,
      "quote": "Cybersecurity remained the largest business Vertical, contributing 50.1% of gross sales during FY 2025-26. The Vertical recorded growth of 27.6% during the year, supported by increasing demand for cloud security, identity management, network security"
     },
     {
-     "passage": 8,
+     "passage": 9,
      "quote": "Representing our largest technology practice, the Cybersecurity practice covers: Cloud security Network security IT, OT and IoT security Endpoint security Authentication and authorization Application security DSPM, API, data security Database security and SIEM"
     },
     {
-     "passage": 2,
-     "quote": "Cybersecurity remains the largest or the biggest segment for us, contributing approximately 48% of our total revenues."
+     "passage": 19,
+     "quote": "we have been growing at significantly on the cybersecurity side , and we see a trajectory there . We see a trend which is moving upwards. So , cybersecurity is the mainstay"
     }
    ],
-   "membership": "core segment",
-   "share_of_business": "Cybersecurity was the largest vertical at 50.1% of gross sales in FY 2025-26 (growth 27.6%), ~44% of top line in Q1 FY27 and 48% of revenues in H1 FY27.",
-   "what_it_sells": "iValue sells cyber security solutions as its largest named technology practice — cloud, network, IT/OT/IoT, endpoint and application security, identity/authentication, data and database security, SIEM and threat intelligence — curated as multi-OEM solution stacks for enterprise, BFSI and government customers, with associated professional and managed services.",
-   "why": "The passages show cyber security as a separately reported technology vertical/practice with its own product list, revenue mix percentage and growth rate, sold to customers rather than used for self-protection. It is the biggest single line at roughly half of gross sales, but the company reports three other technology segments (ILM, data centre infrastructure, ALM/cloud) alongside it, so it is a core segment rather than a pure play."
+   "membership": "pure play",
+   "share_of_business": "Cybersecurity is the largest vertical at 50.1% of gross sales in FY2025-26 (growth 27.6%), 44% of top line in Q1 FY27 and ~48% of revenue in H1 FY27, with management guiding to 45-50% on an annualised basis.",
+   "what_it_sells": "iValue sells and implements enterprise cyber security solutions — cloud, network, IT/OT/IoT, endpoint and application security, authentication and authorization, DSPM/API/data and database security, SIEM, threat intelligence and identity — sourced from multiple OEMs and delivered with associated professional and managed services.",
+   "why": "The passages show cyber security as iValue's own named technology practice sold to enterprise customers, not as internal protection, and it is explicitly the largest vertical at roughly 44-50% of gross sales. That makes it the plurality and effectively the main business of the company, with the remainder split across three smaller technology segments."
   },
-  "stamp": "23c31bc89259fa4288029fd046304318"
+  "stamp": "913e736625d9a48b2c7c6251a0241c8a"
  },
  "cyber_security::member::KPITTECH": {
   "answer": {
@@ -2134,24 +2134,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 8,
+     "passage": 10,
      "quote": "cybersecurity and digital forensics that protect it all. In FY26 the segment recorded revenue of ₹418.37 crore"
     },
     {
-     "passage": 9,
+     "passage": 11,
      "quote": "we strengthened our cybersecurity business by signing a 3-year contract worth USD 3.15 million with Securonix and became its exclusive value -added distributor and joint go -to-market partner in India"
     },
     {
-     "passage": 18,
+     "passage": 20,
      "quote": "investing in our own noc and soc capabilities, expanding our cyber security practice and building out cloud and managed services offerings"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not stated separately — cybersecurity is listed inside the IT Infrastructure Solutions segment (FY26 revenue ₹418.37 crore) alongside data centre and end-user computing; the only cyber-specific figures are a 3-year USD 3.15 million Securonix contract, planned USD 5 million investment, ~100 planned hires and a targeted 12% growth in cybersecurity customers.",
-   "what_it_sells": "Orient Technologies sells a named Cybersecurity & Digital Forensics line to enterprise customers, including managed security services delivered from its own SOC (SIEM, MDR, cloud security) and security products distributed under partnerships such as its exclusive Securonix value-added distributorship in India.",
-   "why": "The passages repeatedly present cybersecurity as a distinct, separately named practice — \"launched Cybersecurity & Digital Forensics\", \"expanding our cyber security practice\", a listed sub-offering of the IT Infrastructure Solutions segment — with its own SOC capability, partner distributorship and investment plan, so the company clearly sells it to customers. It is not the majority of revenue, however, since it sits alongside data centre solutions, end-user computing, cloud, managed services and digital transformation in a broad IT portfolio."
+   "share_of_business": "Not stated as a standalone revenue figure; cybersecurity is one of three named lines in the IT Infrastructure Solutions segment (₹418.37 crore revenue in FY26), and passages cite a 3-year USD 3.15 million Securonix distribution contract plus ~USD 5 million planned investment and ~100 cybersecurity hires. Passage 2 notes cybersecurity services together with ITSM at roughly 16% of H1 FY25 revenue.",
+   "what_it_sells": "Orient Technologies sells cyber security solutions and services to enterprise customers — a named Cybersecurity & Digital Forensics practice launched in 2024, managed security run from its own SOC, and security products it distributes (exclusive India value-added distributor for Securonix SIEM). Cyber Security is listed as a named offering line within its IT Infrastructure Solutions segment.",
+   "why": "The passages repeatedly show the company selling security to customers — a separately launched Cybersecurity & Digital Forensics practice, its own SOC/MDR capability, and an exclusive distribution and go-to-market partnership with Securonix — so it is clearly a member, not a buyer or victim. It is a named line consistently itemised in segment disclosures and a stated strategic pillar, but it is not broken out as its own revenue segment and the bulk of revenue remains broader IT infrastructure and services, so core segment rather than pure play."
   },
-  "stamp": "9c7bac178174e6f05713197bfcf050e7"
+  "stamp": "07de4f57d98165324802b945e1148eae"
  },
  "cyber_security::member::PERSISTENT": {
   "answer": {
@@ -2770,24 +2770,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 17,
-     "quote": "The company offers a comprehensive range of Cyber Security Services, including Managed Security Services Provider (MSSP) solutions, Cyber Program Managed Services, Vulnerability Assessment and Penetration Testing (VAPT), Security Operations Center (SOC)"
+     "passage": 20,
+     "quote": "The company offers a comprehensive range of Cyber Security Services, including Managed Security Services Provider (MSSP) solutions, Cyber Program Managed Services, Vulnerability Assessment and Penetration Testing (VAPT), Security Operations Center (SOC),Compliance Services"
     },
     {
-     "passage": 21,
-     "quote": "OPERATIONS 24*7*365 Security Operation Center (SOC)8+ YEARS Defending Cyber Attacks for Companies 2,979+ LAKHS FY 25 Revenue 40.48% FY 25 EBITA Margin370+ CLIENTS India’s Fastest Growing Cyber Security Company"
+     "passage": 4,
+     "quote": "sells cybersecurity protection as an outsourced service — it hunts for security loopholes in customers' networks, websites and IT/OT systems, runs a 24x7 security operations centre that watches their systems for attacks"
     },
     {
-     "passage": 15,
+     "passage": 18,
      "quote": "TechD Cybersecurity is transitioning from a traditional MSSP to an AI-native cybersecurity products and platform company. TECHD ONE is our flagship platform, architected as a seven- module unified stack"
     }
    ],
    "membership": "pure play",
-   "share_of_business": "Essentially all revenue — FY25 revenue of ₹2,979+ lakhs described as 'India's Fastest Growing Cyber Security Company' with 370+ clients; H2 FY26 revenue ₹33.62 crore; order book exceeding ₹50 crore as of 31 March 2026; MSSP revenue up 35% YoY.",
-   "what_it_sells": "Cyber security services and products: MSSP (managed security services), a 24x7 Security Operations Centre, VAPT, compliance and security consulting, plus its own AI-native TechD One platform (including the Provenance AI software supply-chain security product) and cybersecurity training.",
-   "why": "Every passage shows the company selling security to customers — MSSP, SOC, VAPT, OT and vehicle cybersecurity, AI red teaming and a proprietary security platform — and the annual report describes its offering as a comprehensive range of Cyber Security Services. The name, CERT-In empanelment as an authorised cybersecurity auditor, and 2030 vision of 80–100 Mn USD from MSSP and products confirm cyber security is the whole business, not a segment."
+   "share_of_business": "Entire business: FY25 revenue ₹2,979+ lakhs and H2 FY25-26 revenue ₹33.62 crore from cybersecurity services; 690 customers in H1 FY27; order book exceeding ₹50 Cr as of 31 March 2026; MSSP revenue up 35% YoY.",
+   "what_it_sells": "Outsourced cybersecurity services to Indian enterprises, banks/NBFCs and government — MSSP managed security, a 24x7 security operations centre, VAPT/penetration testing, compliance and cyber-governance services, cybersecurity training programmes, plus its own TechD One AI-native security platform and products such as Provenance AI software supply-chain security.",
+   "why": "Every passage describes the company selling security to customers — MSSP, SOC, VAPT, compliance, training and a proprietary security platform — with no indication of any non-security business line. The company is named TechD Cybersecurity and its annual report states its offering is a comprehensive range of Cyber Security Services, so the category is effectively all of its revenue."
   },
-  "stamp": "0048613095d374f8cee9f61090f0ff04"
+  "stamp": "a5cc7aa636e55827fd8707fbf078ac93"
  },
  "cyber_security::member::TECHLABS": {
   "answer": {
@@ -2795,24 +2795,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 18,
-     "quote": "we are a 25 -year-old knowledge -based engineering and t echnology company, working across four verticals: power solution, engineering solution, cybersecurity, and semiconductor"
+     "passage": 19,
+     "quote": "working across four verticals: power solution, engineering solution, cybersecurity, and semiconductor"
     },
     {
-     "passage": 17,
-     "quote": "First is the cybersecurity solutions, under which we have security operation centers, then we have cybersecurity system integrations, threat intelligence services, and application security services."
+     "passage": 2,
+     "quote": "Our cybersecurity business addresses enterprise and government requirements across security operations centres, application and data security, networ k security, cloud security, compliance, and training."
     },
     {
-     "passage": 10,
-     "quote": "this year at least I am expecting cybersecurity is going to put a 5% contribution towards the entire year revenue."
+     "passage": 11,
+     "quote": "this year at least I am expecting cybersecurity is going to put a 5% contribution towards the entire year revenue"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Management expects cybersecurity to contribute at least 5% of full-year revenue; it is one of four verticals, with most PoCs still at pre-order stage (order book ~₹35 Cr overall, cybersecurity PoCs 'at advanced stages').",
-   "what_it_sells": "Trident Techlabs sells cyber security solutions and services to defence, government, CPSU, BFSI and enterprise customers — security operations centres, application and data security, network and cloud security, Zero Trust, encrypted-traffic visibility, endpoint management, VAPT, threat intelligence, compliance (DPDP Act) and security consulting — including exclusive India distribution of the Intrucept Make-in-India stack.",
-   "why": "Cybersecurity is one of the company's four formally established verticals, with its own President and General Manager, a dedicated section in investor presentations and earnings calls, and a defined service portfolio sold to external defence, government and enterprise customers. It is not the main business — power solutions and engineering dominate revenue and cyber is guided at ~5% of FY revenue — so it is a named core segment rather than a pure play."
+   "share_of_business": "Management expects cybersecurity to contribute at least 5% of full-year revenue (FY27); otherwise pipeline/PoC stage with no separate revenue figure disclosed.",
+   "what_it_sells": "Trident Techlabs runs a named Cybersecurity vertical selling security operations centres, application and data security, network and cloud security, Zero Trust, encrypted-traffic visibility, endpoint management, VAPT, threat intelligence and security consulting/compliance (DPDP Act) to defence, government, CPSU, BFSI and enterprise customers, partly via OEM/channel tie-ups including exclusive India distribution of Intrucept.",
+   "why": "Cybersecurity is one of the company's four formally named verticals, with its own GM, President, service portfolio and separate investor-presentation section, so it is a reported business line rather than an incidental offering. It is not the main business — power solutions and engineering remain the mainstay and cyber is guided at only ~5% of revenue — so it falls short of pure play."
   },
-  "stamp": "739862229655138a93806eec43049f41"
+  "stamp": "0e67b4eadc966ad7e6241bc6ee0b3fdc"
  },
  "cyber_security::member::TECHM": {
   "answer": {
@@ -3001,24 +3001,24 @@
    "confidence": "medium",
    "evidence": [
     {
-     "passage": 8,
+     "passage": 9,
      "quote": "We have created approximately 50 setups which includes the data center also and the data center led other projects including command center and network operation center and cyber security operation center."
     },
     {
-     "passage": 6,
+     "passage": 7,
      "quote": "Integrated IToperations covering application hosting, database management, backup, cybersecurity and network support ."
     },
     {
-     "passage": 7,
+     "passage": 8,
      "quote": "With solutions spanning IT system integration, data centers, IT operations, ERP , application development, digital transformation, cybersecurity, and secure technology services, XtraNet serves government, PSU, and private sector clients"
     }
    ],
    "membership": "offering",
-   "share_of_business": "Not stated separately; the company says 50–60% of a Rs. 1,200 crore active pipeline comes from data centre and IT operations 'which include network operation center and cyber security operation center', and that it has built more than 50 such setups.",
-   "what_it_sells": "As an IT system integrator for government, PSU and private clients, XtraNet builds and runs cyber security operation centres (alongside network operation centres and data centres) and delivers cybersecurity as part of its integrated IT operations and managed services, plus digital trust/secure authentication capabilities.",
-   "why": "The passages show cybersecurity sold to customers — cyber security operation centres delivered as projects and cybersecurity embedded in the integrated IT-operations and managed-services offering — not merely the company's own protection. It is consistently listed as one capability among many (integration, data centres, ERP, cloud, applications) with no separately reported cybersecurity segment or revenue, so it is an offering rather than a core segment."
+   "share_of_business": "Not stated for cybersecurity alone; it sits inside the Data Centre Infrastructure and IT Operations vertical (~48% of Q1 FY27 revenue), and data centre/IT operations work including NOC and cyber security operation centres is 50-60% of the Rs. 1,200 crore active pipeline.",
+   "what_it_sells": "XtraNet builds and then runs cyber security operation centres (alongside network operation centres and data centres) for government, PSU and private clients, and includes cybersecurity within its integrated IT operations and managed services; it also positions capabilities in digital trust, PKI, digital signatures and secure authentication.",
+   "why": "The passages show the company delivering cyber security operation centres and cybersecurity-inclusive managed IT operations to customers, so it genuinely sells in the category rather than merely protecting itself. But cybersecurity is never reported as its own segment or revenue line — it is bundled inside the data centre and IT operations vertical and listed as one capability among infrastructure, cloud, ERP and digital transformation."
   },
-  "stamp": "e20b50420011526c5ad814ffc592e356"
+  "stamp": "8e514047ebb192887c6a4ec8bb3631b4"
  },
  "cyber_security::member::ZENSARTECH": {
   "answer": {
