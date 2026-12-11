@@ -83,8 +83,8 @@ Long-term view: Decent (54/100). Last one year: Decent (50/100). The last year l
 
 Of the 34 quality checks, 31 could be genuinely re-tested on both views: 2 improved, 3 regressed, 26 unchanged. 1 check carries the long view's verdict forward unchanged (the window could not re-test them). 1 was newly assessable in the recent view.
 
-- **Improved — Capex for growth (not maintenance)** (Neutral → Good): Now: Growth investment is in people and capability rather than fixed assets — 20,000 freshers onboarded, utilisation deliberately let down ~1%, and a 6,000-strong Frontier Engineer build-out — but incremental returns are unproven with revenue growth at only 1.5-3%. \| The long view had said: No capex disclosure across the calls; investment is described in people/capability terms (freshers, AI capability, Frontier…
 - **Improved — Intangible benefits** (Weak → Neutral): Now: The brand carries weight with large enterprises but does not confer pricing power — margins hold at 21% only via automation and currency while peers discount. \| The long view had said: No image-driven pricing power; margins sit in a 20-22% band defended by cost levers (pyramid, offshoring, utilization) rather than price, with clients pressing for discounts and productivity pass-through.
+- **Improved — Capex for growth (not maintenance)** (Neutral → Good): Now: Growth investment is in people and capability rather than fixed assets — 20,000 freshers onboarded, utilisation deliberately let down ~1%, and a 6,000-strong Frontier Engineer build-out — but incremental returns are unproven with revenue growth at only 1.5-3%. \| The long view had said: No capex disclosure across the calls; investment is described in people/capability terms (freshers, AI capability, Frontier…
 - **Regressed — Halo effect (caution)** (Neutral → Weak): Now: There is a wide gap between the AI narrative (90% of top 200 clients, 4,600 projects, 28mn lines of code, 'uniquely positioned') and the actual result of ~2% growth with a guidance cut, so results should not be read as proof of skill. \| The long view had said: The 2022 'industry-leading' narrative attributed sector-wide boom conditions to One Infosys differentiation, yet the same management delivered 2.4%…
 - **Regressed — Partial monopoly / broken competition / switching costs** (Good → Neutral): Now: Deep embedding in large accounts and consolidation wins suggest real switching costs, but the same quarter shows a client able to walk, so lock-in is partial at best. \| The long view had said: Embedded multi-year delivery creates real switching costs — deep incumbency inside client estates, renewals and consolidation wins — even if contracts remain contestable.
 - **Regressed — Pricing, Mix and Volume** (Neutral → Weak): Now: Growth is not price-led: peers flag irrational competitive pricing, management cites volume weakness and a one-time client loss, and margin gains came from currency and internal automation rather than realisation. \| The long view had said: Growth is volume/large-deal led rather than price led; pricing is described as merely stable and used as a margin lever (value-based selling) while peers flag irrational…
@@ -104,12 +104,12 @@ Of the 34 quality checks, 31 could be genuinely re-tested on both views: 2 impro
 
 **Against the Nifty 50.** LAGGED the index badly on the long view; LAGGED the index over the last year. Across 12 of 12 measure-and-window pairs the stored data could answer, the company scored -1.17 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 21 points.
 
-**The tape.** ₹1,210.9 on 2026-12-11 (-24.2% on the year, -29.9% off the year's high); above its box ₹1,144.5–1,194.7, stop ₹1,087.3. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: FLAT.
+**The tape.** ₹1,204.0 on 2026-12-11 (-24.7% on the year, -30.3% off the year's high); above its box ₹1,144.5–1,194.7, stop ₹1,087.3. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: FLAT.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 1.00× the 12-week norm (running week, pro-rated), price +3.4% on the week | no |
-| The month's volume against the year's | 0.85× | no |
+| Weekly volume surge on a rising price | 1.27× the 12-week norm (running week, pro-rated), price +2.8% on the week | no |
+| The month's volume against the year's | 0.91× | no |
 | A rising ladder of boxes | the last 3 boxes step upward (₹1,021.2 → ₹1,150.6 → ₹1,169.6) | yes |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FLAT — growing, but not the step-up Darvas looked for. New-age read of the calls: not assessed. Bars: fetched now.

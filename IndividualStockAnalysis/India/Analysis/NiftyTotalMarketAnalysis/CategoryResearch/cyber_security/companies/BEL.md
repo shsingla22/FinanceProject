@@ -102,12 +102,12 @@ Of the 34 quality checks, 27 could be genuinely re-tested on both views: 1 impro
 
 **Against the Nifty 50.** GAINED STRONGLY on the index on the long view; GAINED STRONGLY on the index over the last year. Across 12 of 12 measure-and-window pairs the stored data could answer, the company scored +1.58 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 90 points.
 
-**The tape.** ₹419.4 on 2026-12-11 (+8.2% on the year, -11.4% off the year's high); inside its box ₹402.2–428.8, stop ₹382.1. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: RISING.
+**The tape.** ₹421.0 on 2026-12-11 (+8.6% on the year, -11.1% off the year's high); inside its box ₹402.2–428.8, stop ₹382.1. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: RISING.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 1.27× the 12-week norm (running week, pro-rated), price -0.3% on the week | no |
-| The month's volume against the year's | 0.82× | no |
+| Weekly volume surge on a rising price | 1.41× the 12-week norm (running week, pro-rated), price +0.1% on the week | no |
+| The month's volume against the year's | 0.84× | no |
 | A rising ladder of boxes | the last 3 boxes step upward (₹395.0 → ₹399.7 → ₹415.5) | yes |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: RISING — EBITDA +17.7% and PAT +13.9% in the latest year with margins holding. New-age read of the calls: not assessed. Bars: fetched now.

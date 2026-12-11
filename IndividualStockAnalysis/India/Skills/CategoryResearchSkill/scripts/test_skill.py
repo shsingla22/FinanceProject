@@ -519,7 +519,7 @@ def test_leads_carry_every_route_that_gave_them(listed_world):
     assert set(rows) == {"QUICKHEAL", "TAC", "TECHD", "526775", "TATACOMM"}, "an invented symbol is not a lead"
     assert rows["TAC"]["routes"] == ["name", "knowledge", "nominated"]
     assert rows["QUICKHEAL"]["routes"] == ["knowledge"] and rows["QUICKHEAL"]["note"] == "Antivirus."
-    assert rows["526775"] == {"symbol": "526775", "company": "VALIANT COMMUNICATIONS LTD.", "exchange": "BSE",
+    assert rows["526775"] == {"symbol": "526775", "company": "Valiant Communications Ltd.", "exchange": "BSE",
                               "routes": ["nominated"], "note": "a chart"}
     assert L["listed"] == len(LISTED) and [r["name"] for r in L["not_listed"]] == ["Prama Tech"]
     assert "QUICKHEAL | Quick Heal Technologies Limited | NSE" in seen[0], "the model is shown every listed name"
@@ -602,6 +602,8 @@ def test_a_lead_described_in_other_words_is_still_read(monkeypatch):
     res = I.identify(CYBER, evidence, runner=model, knowledge=know, leads={"PKICO"})
     assert asked == ["PKICO"], "NOBODY is no lead; SILENT is one but has nothing to read"
     assert res["rows"]["PKICO"]["tier"] == "pure play" and res["rows"]["PKICO"]["evidence"][0]["label"] == "Annual Report 2026"
+    assert evidence["PKICO"]["passages"] and evidence["PKICO"]["passages"][0]["supporting_only"], \
+        "what the model read is kept with the evidence, so the quote can be checked against it later"
     assert res["rows"]["NOBODY"]["tier"] == "not a member" and res["rows"]["NOBODY"]["shortlisted"] is False
     silent = res["rows"]["SILENT"]
     assert silent["tier"] == "not a member" and "none of its stored documents uses the category's terms" in silent["why"]
@@ -701,7 +703,8 @@ def test_the_report_shows_where_the_search_looked_and_what_became_of_each_lead(t
     run["facts"][0].update(exchange="NSE-SME", outside_constituents=True)
     md = R.render_report(run, tmp_path)
     assert "listed companies searched for leads: 5,088" in md
-    assert "**Where the search looked.**" in md and "**4** leads" in md and "**2** of them had no document on file" in md
+    assert "**Where the search looked.**" in md and "**4** leads" in md
+    assert "**2** of them had nothing on file until they were fetched into the stores" in md and "(2 of them in this run)" in md
     sec = md[md.index("### Leads from beyond the stores (3)"):md.index("### The second route")]
     assert "| AAA — Aaa Ltd. | NSE Emerge (SME board) | its own name, the reading model's knowledge | " \
            "statements, annual reports, filings | pure play |" in sec
@@ -988,6 +991,8 @@ def test_synthesis_is_grounded_or_dropped():
     assert not ok and "TCS" in why
     ok, why = R.grounded({"headline": "**AAA** is rated 88/100."}, fs)
     assert not ok and "88/100" in why
+    assert R.grounded({"headline": "**AAA** scores 60/100 on business quality and 80/100 on risk safety."}, fs)[0], \
+        "a pillar's points are the records' own figure too"
     ok, _ = R.grounded({"headline": "**Strong** growth at **AAA**."}, fs)
     assert not ok, "only member symbols may be bold"
 

@@ -193997,3 +193997,291 @@ EXPLEOSOL,Mar 2023,Profit Growth %,Net Profit,97.0
 EXPLEOSOL,Mar 2024,Profit Growth %,Net Profit,-32.0
 EXPLEOSOL,Mar 2025,Profit Growth %,Net Profit,10.0
 EXPLEOSOL,Mar 2026,Profit Growth %,Net Profit,33.0
+M&M,Mar 2015,Sales,,71448.0
+M&M,Mar 2016,Sales,,75841.0
+M&M,Mar 2017,Sales,,83773.0
+M&M,Mar 2018,Sales,,92094.0
+M&M,Mar 2019,Sales,,104721.0
+M&M,Mar 2020,Sales,,75382.0
+M&M,Mar 2021,Sales,,74278.0
+M&M,Mar 2022,Sales,,90171.0
+M&M,Mar 2023,Sales,,121362.0
+M&M,Mar 2024,Sales,,139078.0
+M&M,Mar 2025,Sales,,159211.0
+M&M,Mar 2026,Sales,,198639.0
+M&M,Mar 2015,Expenses,,62655.0
+M&M,Mar 2016,Expenses,,65759.0
+M&M,Mar 2017,Expenses,,73038.0
+M&M,Mar 2018,Expenses,,78868.0
+M&M,Mar 2019,Expenses,,89514.0
+M&M,Mar 2020,Expenses,,65224.0
+M&M,Mar 2021,Expenses,,62791.0
+M&M,Mar 2022,Expenses,,75488.0
+M&M,Mar 2023,Expenses,,101037.0
+M&M,Mar 2024,Expenses,,114186.0
+M&M,Mar 2025,Expenses,,128693.0
+M&M,Mar 2026,Expenses,,161659.0
+M&M,Mar 2015,Operating Profit,,8793.0
+M&M,Mar 2016,Operating Profit,,10082.0
+M&M,Mar 2017,Operating Profit,,10735.0
+M&M,Mar 2018,Operating Profit,,13226.0
+M&M,Mar 2019,Operating Profit,,15207.0
+M&M,Mar 2020,Operating Profit,,10158.0
+M&M,Mar 2021,Operating Profit,,11487.0
+M&M,Mar 2022,Operating Profit,,14683.0
+M&M,Mar 2023,Operating Profit,,20325.0
+M&M,Mar 2024,Operating Profit,,24892.0
+M&M,Mar 2025,Operating Profit,,30518.0
+M&M,Mar 2026,Operating Profit,,36980.0
+M&M,Mar 2015,OPM %,,12.0
+M&M,Mar 2016,OPM %,,13.0
+M&M,Mar 2017,OPM %,,13.0
+M&M,Mar 2018,OPM %,,14.0
+M&M,Mar 2019,OPM %,,15.0
+M&M,Mar 2020,OPM %,,13.0
+M&M,Mar 2021,OPM %,,15.0
+M&M,Mar 2022,OPM %,,16.0
+M&M,Mar 2023,OPM %,,17.0
+M&M,Mar 2024,OPM %,,18.0
+M&M,Mar 2025,OPM %,,19.0
+M&M,Mar 2026,OPM %,,19.0
+M&M,Mar 2015,Other Income,,800.0
+M&M,Mar 2016,Other Income,,1399.0
+M&M,Mar 2017,Other Income,,2077.0
+M&M,Mar 2018,Other Income,,4366.0
+M&M,Mar 2019,Other Income,,2676.0
+M&M,Mar 2020,Other Income,,885.0
+M&M,Mar 2021,Other Income,,1152.0
+M&M,Mar 2022,Other Income,,3204.0
+M&M,Mar 2023,Other Income,,3922.0
+M&M,Mar 2024,Other Income,,3298.0
+M&M,Mar 2025,Other Income,,3718.0
+M&M,Mar 2026,Other Income,,5118.0
+M&M,Mar 2015,Interest,,3157.0
+M&M,Mar 2016,Interest,,3368.0
+M&M,Mar 2017,Interest,,3648.0
+M&M,Mar 2018,Interest,,3987.0
+M&M,Mar 2019,Interest,,5021.0
+M&M,Mar 2020,Interest,,6021.0
+M&M,Mar 2021,Interest,,6102.0
+M&M,Mar 2022,Interest,,5018.0
+M&M,Mar 2023,Interest,,5830.0
+M&M,Mar 2024,Interest,,7488.0
+M&M,Mar 2025,Interest,,9083.0
+M&M,Mar 2026,Interest,,9591.0
+M&M,Mar 2015,Depreciation,,2124.0
+M&M,Mar 2016,Depreciation,,2442.0
+M&M,Mar 2017,Depreciation,,2813.0
+M&M,Mar 2018,Depreciation,,3280.0
+M&M,Mar 2019,Depreciation,,3991.0
+M&M,Mar 2020,Depreciation,,3367.0
+M&M,Mar 2021,Depreciation,,3378.0
+M&M,Mar 2022,Depreciation,,3508.0
+M&M,Mar 2023,Depreciation,,4357.0
+M&M,Mar 2024,Depreciation,,4724.0
+M&M,Mar 2025,Depreciation,,6074.0
+M&M,Mar 2026,Depreciation,,7322.0
+M&M,Mar 2015,Profit before tax,,4313.0
+M&M,Mar 2016,Profit before tax,,5672.0
+M&M,Mar 2017,Profit before tax,,6350.0
+M&M,Mar 2018,Profit before tax,,10326.0
+M&M,Mar 2019,Profit before tax,,8871.0
+M&M,Mar 2020,Profit before tax,,1655.0
+M&M,Mar 2021,Profit before tax,,3158.0
+M&M,Mar 2022,Profit before tax,,9362.0
+M&M,Mar 2023,Profit before tax,,14060.0
+M&M,Mar 2024,Profit before tax,,15978.0
+M&M,Mar 2025,Profit before tax,,19080.0
+M&M,Mar 2026,Profit before tax,,25185.0
+M&M,Mar 2015,Tax %,,40.0
+M&M,Mar 2016,Tax %,,37.0
+M&M,Mar 2017,Tax %,,36.0
+M&M,Mar 2018,Tax %,,23.0
+M&M,Mar 2019,Tax %,,32.0
+M&M,Mar 2020,Tax %,,119.0
+M&M,Mar 2021,Tax %,,52.0
+M&M,Mar 2022,Tax %,,23.0
+M&M,Mar 2023,Tax %,,19.0
+M&M,Mar 2024,Tax %,,23.0
+M&M,Mar 2025,Tax %,,26.0
+M&M,Mar 2026,Tax %,,26.0
+M&M,Mar 2015,Net Profit,,3381.0
+M&M,Mar 2016,Net Profit,,3554.0
+M&M,Mar 2017,Net Profit,,4051.0
+M&M,Mar 2018,Net Profit,,7958.0
+M&M,Mar 2019,Net Profit,,6017.0
+M&M,Mar 2020,Net Profit,,-321.0
+M&M,Mar 2021,Net Profit,,1512.0
+M&M,Mar 2022,Net Profit,,7253.0
+M&M,Mar 2023,Net Profit,,11374.0
+M&M,Mar 2024,Net Profit,,12270.0
+M&M,Mar 2025,Net Profit,,14073.0
+M&M,Mar 2026,Net Profit,,18622.0
+M&M,Mar 2015,EPS in Rs,,25.26
+M&M,Mar 2016,EPS in Rs,,25.35
+M&M,Mar 2017,EPS in Rs,,29.77
+M&M,Mar 2018,EPS in Rs,,60.41
+M&M,Mar 2019,EPS in Rs,,42.76
+M&M,Mar 2020,EPS in Rs,,1.02
+M&M,Mar 2021,EPS in Rs,,14.58
+M&M,Mar 2022,EPS in Rs,,52.91
+M&M,Mar 2023,EPS in Rs,,82.68
+M&M,Mar 2024,EPS in Rs,,90.62
+M&M,Mar 2025,EPS in Rs,,103.97
+M&M,Mar 2026,EPS in Rs,,137.5
+M&M,Mar 2015,Dividend Payout %,,23.0
+M&M,Mar 2016,Dividend Payout %,,21.0
+M&M,Mar 2017,Dividend Payout %,,22.0
+M&M,Mar 2018,Dividend Payout %,,11.0
+M&M,Mar 2019,Dividend Payout %,,17.0
+M&M,Mar 2020,Dividend Payout %,,205.0
+M&M,Mar 2021,Dividend Payout %,,54.0
+M&M,Mar 2022,Dividend Payout %,,20.0
+M&M,Mar 2023,Dividend Payout %,,18.0
+M&M,Mar 2024,Dividend Payout %,,21.0
+M&M,Mar 2025,Dividend Payout %,,22.0
+M&M,Mar 2026,Dividend Payout %,,22.0
+M&M,Mar 2015,Material Cost %,Expenses,60.0
+M&M,Mar 2016,Material Cost %,Expenses,60.0
+M&M,Mar 2017,Material Cost %,Expenses,60.0
+M&M,Mar 2018,Material Cost %,Expenses,58.0
+M&M,Mar 2019,Material Cost %,Expenses,57.0
+M&M,Mar 2020,Material Cost %,Expenses,51.0
+M&M,Mar 2021,Material Cost %,Expenses,52.0
+M&M,Mar 2022,Material Cost %,Expenses,57.0
+M&M,Mar 2023,Material Cost %,Expenses,61.0
+M&M,Mar 2024,Material Cost %,Expenses,60.0
+M&M,Mar 2025,Material Cost %,Expenses,60.0
+M&M,Mar 2026,Material Cost %,Expenses,62.0
+M&M,Mar 2015,Employee Cost %,Expenses,10.0
+M&M,Mar 2016,Employee Cost %,Expenses,10.0
+M&M,Mar 2017,Employee Cost %,Expenses,11.0
+M&M,Mar 2018,Employee Cost %,Expenses,11.0
+M&M,Mar 2019,Employee Cost %,Expenses,11.0
+M&M,Mar 2020,Employee Cost %,Expenses,11.0
+M&M,Mar 2021,Employee Cost %,Expenses,11.0
+M&M,Mar 2022,Employee Cost %,Expenses,9.0
+M&M,Mar 2023,Employee Cost %,Expenses,8.0
+M&M,Mar 2024,Employee Cost %,Expenses,8.0
+M&M,Mar 2025,Employee Cost %,Expenses,7.0
+M&M,Mar 2026,Employee Cost %,Expenses,6.0
+M&M,Mar 2015,Other Expenses %,Expenses,18.0
+M&M,Mar 2016,Other Expenses %,Expenses,17.0
+M&M,Mar 2017,Other Expenses %,Expenses,16.0
+M&M,Mar 2018,Other Expenses %,Expenses,17.0
+M&M,Mar 2019,Other Expenses %,Expenses,17.0
+M&M,Mar 2020,Other Expenses %,Expenses,25.0
+M&M,Mar 2021,Other Expenses %,Expenses,22.0
+M&M,Mar 2022,Other Expenses %,Expenses,17.0
+M&M,Mar 2023,Other Expenses %,Expenses,14.0
+M&M,Mar 2024,Other Expenses %,Expenses,14.0
+M&M,Mar 2025,Other Expenses %,Expenses,14.0
+M&M,Mar 2026,Other Expenses %,Expenses,13.0
+M&M,Mar 2015,Exceptional items,Other Income,296.0
+M&M,Mar 2016,Exceptional items,Other Income,43.0
+M&M,Mar 2017,Exceptional items,Other Income,451.0
+M&M,Mar 2018,Exceptional items,Other Income,2640.0
+M&M,Mar 2019,Exceptional items,Other Income,235.0
+M&M,Mar 2020,Exceptional items,Other Income,-1087.0
+M&M,Mar 2021,Exceptional items,Other Income,-1158.0
+M&M,Mar 2022,Exceptional items,Other Income,414.0
+M&M,Mar 2023,Exceptional items,Other Income,1250.0
+M&M,Mar 2024,Exceptional items,Other Income,0.0
+M&M,Mar 2025,Exceptional items,Other Income,0.0
+M&M,Mar 2026,Exceptional items,Other Income,-293.0
+M&M,Mar 2015,Other income normal,Other Income,504.0
+M&M,Mar 2016,Other income normal,Other Income,1356.0
+M&M,Mar 2017,Other income normal,Other Income,1626.0
+M&M,Mar 2018,Other income normal,Other Income,1726.0
+M&M,Mar 2019,Other income normal,Other Income,2441.0
+M&M,Mar 2020,Other income normal,Other Income,1971.0
+M&M,Mar 2021,Other income normal,Other Income,2310.0
+M&M,Mar 2022,Other income normal,Other Income,2790.0
+M&M,Mar 2023,Other income normal,Other Income,2672.0
+M&M,Mar 2024,Other income normal,Other Income,3298.0
+M&M,Mar 2025,Other income normal,Other Income,3718.0
+M&M,Mar 2026,Other income normal,Other Income,5411.0
+M&M,Mar 2015,Profit from Associates,Net Profit,789.0
+M&M,Mar 2016,Profit from Associates,Net Profit,0.0
+M&M,Mar 2017,Profit from Associates,Net Profit,0.0
+M&M,Mar 2018,Profit from Associates,Net Profit,0.0
+M&M,Mar 2019,Profit from Associates,Net Profit,0.0
+M&M,Mar 2020,Profit from Associates,Net Profit,0.0
+M&M,Mar 2021,Profit from Associates,Net Profit,0.0
+M&M,Mar 2022,Profit from Associates,Net Profit,0.0
+M&M,Mar 2023,Profit from Associates,Net Profit,0.0
+M&M,Mar 2024,Profit from Associates,Net Profit,0.0
+M&M,Mar 2025,Profit from Associates,Net Profit,0.0
+M&M,Mar 2026,Profit from Associates,Net Profit,0.0
+M&M,Mar 2015,Minority share,Net Profit,-244.0
+M&M,Mar 2016,Minority share,Net Profit,-406.0
+M&M,Mar 2017,Minority share,Net Profit,-352.0
+M&M,Mar 2018,Minority share,Net Profit,-447.0
+M&M,Mar 2019,Minority share,Net Profit,-701.0
+M&M,Mar 2020,Minority share,Net Profit,448.0
+M&M,Mar 2021,Minority share,Net Profit,300.0
+M&M,Mar 2022,Minority share,Net Profit,-676.0
+M&M,Mar 2023,Minority share,Net Profit,-1093.0
+M&M,Mar 2024,Minority share,Net Profit,-1001.0
+M&M,Mar 2025,Minority share,Net Profit,-1144.0
+M&M,Mar 2026,Minority share,Net Profit,-1523.0
+M&M,Mar 2015,Exceptional items AT,Net Profit,172.0
+M&M,Mar 2016,Exceptional items AT,Net Profit,27.0
+M&M,Mar 2017,Exceptional items AT,Net Profit,284.0
+M&M,Mar 2018,Exceptional items AT,Net Profit,1781.0
+M&M,Mar 2019,Exceptional items AT,Net Profit,149.0
+M&M,Mar 2020,Exceptional items AT,Net Profit,433.0
+M&M,Mar 2021,Exceptional items AT,Net Profit,-419.0
+M&M,Mar 2022,Exceptional items AT,Net Profit,321.0
+M&M,Mar 2023,Exceptional items AT,Net Profit,1006.0
+M&M,Mar 2024,Exceptional items AT,Net Profit,0.0
+M&M,Mar 2025,Exceptional items AT,Net Profit,0.0
+M&M,Mar 2026,Exceptional items AT,Net Profit,-214.0
+M&M,Mar 2015,Profit excl Excep,Net Profit,3210.0
+M&M,Mar 2016,Profit excl Excep,Net Profit,3527.0
+M&M,Mar 2017,Profit excl Excep,Net Profit,3767.0
+M&M,Mar 2018,Profit excl Excep,Net Profit,6177.0
+M&M,Mar 2019,Profit excl Excep,Net Profit,5868.0
+M&M,Mar 2020,Profit excl Excep,Net Profit,-754.0
+M&M,Mar 2021,Profit excl Excep,Net Profit,1932.0
+M&M,Mar 2022,Profit excl Excep,Net Profit,6932.0
+M&M,Mar 2023,Profit excl Excep,Net Profit,10369.0
+M&M,Mar 2024,Profit excl Excep,Net Profit,12270.0
+M&M,Mar 2025,Profit excl Excep,Net Profit,14073.0
+M&M,Mar 2026,Profit excl Excep,Net Profit,18836.0
+M&M,Mar 2015,Profit for PE,Net Profit,2978.0
+M&M,Mar 2016,Profit for PE,Net Profit,3124.0
+M&M,Mar 2017,Profit for PE,Net Profit,3439.0
+M&M,Mar 2018,Profit for PE,Net Profit,5830.0
+M&M,Mar 2019,Profit for PE,Net Profit,5184.0
+M&M,Mar 2020,Profit for PE,Net Profit,-306.0
+M&M,Mar 2021,Profit for PE,Net Profit,2232.0
+M&M,Mar 2022,Profit for PE,Net Profit,6286.0
+M&M,Mar 2023,Profit for PE,Net Profit,9372.0
+M&M,Mar 2024,Profit for PE,Net Profit,11269.0
+M&M,Mar 2025,Profit for PE,Net Profit,12929.0
+M&M,Mar 2026,Profit for PE,Net Profit,17296.0
+M&M,Mar 2015,Profit for EPS,Net Profit,3137.0
+M&M,Mar 2016,Profit for EPS,Net Profit,3148.0
+M&M,Mar 2017,Profit for EPS,Net Profit,3698.0
+M&M,Mar 2018,Profit for EPS,Net Profit,7510.0
+M&M,Mar 2019,Profit for EPS,Net Profit,5315.0
+M&M,Mar 2020,Profit for EPS,Net Profit,127.0
+M&M,Mar 2021,Profit for EPS,Net Profit,1812.0
+M&M,Mar 2022,Profit for EPS,Net Profit,6577.0
+M&M,Mar 2023,Profit for EPS,Net Profit,10282.0
+M&M,Mar 2024,Profit for EPS,Net Profit,11269.0
+M&M,Mar 2025,Profit for EPS,Net Profit,12929.0
+M&M,Mar 2026,Profit for EPS,Net Profit,17099.0
+M&M,Mar 2015,Profit Growth %,Net Profit,-33.0
+M&M,Mar 2016,Profit Growth %,Net Profit,5.0
+M&M,Mar 2017,Profit Growth %,Net Profit,10.0
+M&M,Mar 2018,Profit Growth %,Net Profit,70.0
+M&M,Mar 2019,Profit Growth %,Net Profit,-11.0
+M&M,Mar 2020,Profit Growth %,Net Profit,-106.0
+M&M,Mar 2021,Profit Growth %,Net Profit,829.0
+M&M,Mar 2022,Profit Growth %,Net Profit,182.0
+M&M,Mar 2023,Profit Growth %,Net Profit,49.0
+M&M,Mar 2024,Profit Growth %,Net Profit,20.0
+M&M,Mar 2025,Profit Growth %,Net Profit,15.0
+M&M,Mar 2026,Profit Growth %,Net Profit,34.0

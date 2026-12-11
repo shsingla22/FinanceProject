@@ -620,27 +620,27 @@
  "cyber_security::member::3IINFOLTD": {
   "answer": {
    "_model": "claude-opus-5",
-   "confidence": "high",
+   "confidence": "medium",
    "evidence": [
     {
-     "passage": 12,
+     "passage": 14,
      "quote": "Cloud, Infrastructure & Security Services Hybrid Cloud Infrastructure Services Cyber Security Services Enterprise Tools, Automation and AIOps Digital Workplace Services"
     },
     {
-     "passage": 3,
+     "passage": 5,
      "quote": "We have built the capabilit ies required to deliver cybersecurity services . We have established partnerships with cybersecurity product companies and started implementation work."
     },
     {
-     "passage": 13,
-     "quote": "CISS –CLOUD, INFRASTRUCTURE & SECURITY SERVICES •Hybrid IT Managed Services •Server | NW | Storage | DB | EUS | NOC | SOC •Multi Vendor Services •Cloud Observability & Optimization •SASE & Cybersecurity Services"
+     "passage": 23,
+     "quote": "Automated Enterprise Governance SASE, SOC, VAPT, vCISO"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "The parent CISS segment contributed 17.1% of revenue in Q2 FY27 and 17.9% in H1 FY27 (18.7% as Infrastructure Services in Q1 FY27); cyber security itself is not sized separately and management calls it \"very small business\".",
-   "what_it_sells": "3i Infotech sells cyber security services to enterprise customers as a named service line — \"Cyber Security Services\" — inside its Cloud, Infrastructure & Security Services (CISS) business unit, covering SASE, SOC, VAPT and vCISO, plus implementation of partner OEM security products and information-security consulting and certification work. It also co-developed a cloud/security product, NuRe Edge, through its investment in Exium.",
-   "why": "The passages show cyber security as a separately named and described offering — \"Cyber Security Services\" and \"SASE, SOC, VAPT, vCISO\" — within the reported Cloud, Infrastructure & Security Services business unit, with capabilities built, OEM partnerships and customer implementations under way. It is genuinely sold to customers rather than self-protection, but is a small part of a broad IT services company, so it is a named line rather than the main business; the one incident mentioned in passage 25 is self-protection and does not change the placement."
+   "share_of_business": "Not stated separately; the parent CISS/Infrastructure Services segment contributed 17.1% of revenue in Q2 FY27 and 18.7% in Q1 FY27 (INR 36.1 crore in Q4 FY25), and management described cybersecurity itself as 'a very small business'.",
+   "what_it_sells": "3i Infotech sells cyber security services to enterprise and government clients as a named line within its Cloud, Infrastructure & Security Services (CISS) business — SASE, managed SOC, VAPT, vCISO and integrated cybersecurity, delivered partly through partnerships with security product companies and a jointly developed product (NuRe Edge via Exium). It also runs an Information Security corporate Centre of Excellence offering certifications and security consulting to customers.",
+   "why": "The passages show cybersecurity sold to customers as a distinct named service line — 'Cyber Security Services' and 'SASE, SOC, VAPT, vCISO' within the Cloud, Infrastructure & Security Services unit, backed by an Information Security CoE and security consulting for customers. It is more than an edge touch, but no separate revenue is reported and management calls the business very small, so it sits as a named line inside a broader IT services company rather than a pure play."
   },
-  "stamp": "1141aecab1e76752a18858577adfc3d3"
+  "stamp": "dad897fc9034948427416e3acd7626de"
  },
  "cyber_security::member::500346": {
   "answer": {
@@ -811,24 +811,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 2,
+     "passage": 9,
+     "quote": "through our capabilities in Enterprise Networking, Network Security, Data Centre Solutions, Cloud and Managed Services, and Audio -Visual and Collaboration Services."
+    },
+    {
+     "passage": 4,
      "quote": "we have solutions for the next generation firewalls, advanced threat protection, endpoint security, distributed denial of services. So these are the part of this network security."
     },
     {
-     "passage": 7,
-     "quote": "serves clients across Government, Defence, Railways, Banking and Financial Services, Education, Healthcare, and Enterprise sectors, through our capabilities in Enterprise Networking, Network Security, Data Centre Solutions, Cloud and Managed Services"
-    },
-    {
-     "passage": 10,
-     "quote": "in 2022, we have secured one good contract for the cybersecurity from the NIC Hyderabad with the Palo Alto, and Palo Alto has recognized us as a cybersecurity Partner of the Year."
+     "passage": 2,
+     "quote": "Cybersecurity: Security products and services for both government and enterprise clients, which management calls its fastest-growing, higher-value and more recurring opportunity"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Not stated separately; the company reports a single segment of IT infra/enterprise networking/network security and surveillance, with an order book of ₹56 crore and revenue milestones of ₹35–50 crore quoted at company level.",
-   "what_it_sells": "Takyon Networks sells network/cyber security solutions as one of its named capability pillars — next-generation firewalls, advanced threat protection, endpoint security, DDoS protection and cloud security — designed, supplied and installed for government, defence, railways, PSU and enterprise customers, largely on OEM platforms such as Palo Alto Networks and Trend Micro.",
-   "why": "\"Network Security\" is one of the company's explicitly named solution pillars, listed alongside Enterprise Networking, Data Centre and Audio-Visual, with its own product family (NGFW, ATP, endpoint, cloud security, DDoS) and a Palo Alto \"Partner of the Year – Government\" cybersecurity award plus a NIC Hyderabad contract. It is a described business line being actively scaled for margin, but not the majority of revenue, which still sits in broader IT infrastructure integration."
+   "share_of_business": "not stated (cybersecurity is called the fastest-growing, higher-margin focus area; total order book ₹56 crore, but no cybersecurity-specific revenue or share is given)",
+   "what_it_sells": "As an IT system integrator, Takyon designs, supplies, installs and maintains cybersecurity/network security solutions for government, defence, railways, BFSI and enterprise clients — next-generation firewalls, advanced threat protection, endpoint security, DDoS protection and cloud security — built on OEM products (Palo Alto, Fortinet, Check Point, CrowdStrike, Ivanti, Trend Micro) plus associated services.",
+   "why": "\"Network Security\" is one of the company's named solution lines, listed alongside Enterprise Networking, Data Centre, Cloud/Managed Services and Audio-Visual in the annual report, the investor presentation's solution grid and management's strategy commentary, with specific products (NGFW, ATP, endpoint, DDoS, cloud security) sold to customers. It is not the majority of revenue and is not a separately reported accounting segment (the company reports a single segment), so it sits as a described business line rather than a pure play."
   },
-  "stamp": "992dcc1d77b6badf0f52e2281cfcd1b4"
+  "stamp": "0b217c65e58af056721b63ca5c9fc241"
  },
  "cyber_security::member::544494": {
   "answer": {
@@ -1216,24 +1216,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 1,
+     "passage": 4,
      "quote": "Then, we have the cybersecurity division, which we provide the enterprise security solutions and industrial security solutions."
     },
     {
-     "passage": 6,
+     "passage": 9,
      "quote": "the majority of the revenues coming from the first line of the business is from the cybersecurity which is close to about 46 to 47 % of the business"
     },
     {
-     "passage": 12,
+     "passage": 15,
      "quote": "in the cybersecurity by and large, we provide, you know, we have developed first of its kind technologies like dark web monitoring system and anti -money laundering platform"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Cybersecurity is the first line of business and accounts for close to 46–47% of the closing order book, described as the majority of revenues; the recent state government order value was not disclosed.",
-   "what_it_sells": "A named cybersecurity division selling enterprise and industrial security solutions, including its own developed platforms such as a dark web monitoring / dark web search and threat intelligence platform, an anti-money-laundering platform, threat intelligence platforms and BluHawk (cybersecurity intelligence), sold to enterprises and government/state agencies alongside digital evidence management and social media intelligence tools.",
-   "why": "The company describes a distinct 'cybersecurity division' with its own products (BluHawk, dark web monitoring, threat intelligence) sold to enterprise and government customers, and reports its order book share separately at 46–47%. That makes it a separately reported, named business line rather than the whole company, since healthcare, enterprise applications and education make up the rest."
+   "share_of_business": "About 46-47% of the closing order book, and the bulk of the ~75% \"security\" share of 9M FY26 revenue; the December 2026 state-government GeM order value was not disclosed.",
+   "what_it_sells": "A named cybersecurity business line with in-house products — BluTOR/dark-web monitoring and threat intelligence, BluHawk (vulnerability assessment and penetration testing), access management, data protection, API security, incident response and an anti-money-laundering platform — plus social-media intelligence and digital-evidence platforms sold to enterprises and government/police agencies, and partner work setting up security/network operations centres with staff training.",
+   "why": "Management repeatedly describes a separate \"cybersecurity division\" and reports its order-book share distinctly from healthcare, enterprise applications and IT consulting, with branded products of its own. It is the largest line but not clearly most of revenue on its own terms as reported here, so it is a core reported segment rather than a pure play."
   },
-  "stamp": "3a0ff373c3ac352b7a369d92afd7aab2"
+  "stamp": "ce9e827a037476194aac771b471b24e1"
  },
  "cyber_security::member::BSOFT": {
   "answer": {
@@ -1369,24 +1369,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 1,
-     "quote": "and cyber security solutions, Page 2 of 12 which is 27% of our revenue. These pillars remain the foundation of our business."
+     "passage": 3,
+     "quote": "Mainly networking, which contributes approximately 30% of our revenue, unified communication and collaboration tools, which is another 36%, and cyber security solutions, Page 2 of 12 which is 27% of our revenue."
     },
     {
-     "passage": 7,
+     "passage": 9,
      "quote": "it has secured a significant order worth ₹33.46 Crore from the National Informatics Centre (NIC) for the prestigious National Knowledge Network (NKN) Project"
     },
     {
-     "passage": 16,
+     "passage": 18,
      "quote": "The Company's investment in managed detection and response (MDR) capabilities, Security Operations Centre (SOC) partnerships, and cloud security managed services represents the operational foundation of this services expansion strategy"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Cyber security is stated as 27% of revenue (FY26 call; ~25% in the prior year's call), against total revenue of ₹736.97 Cr; includes a single ₹33.46 Crore government cybersecurity order from National Informatics Centre.",
-   "what_it_sells": "Cyber security solutions to enterprise and government customers — endpoint, cloud and network security, zero-trust, DDoS protection, identity management, firewalls — plus a growing managed services line (MDR, SOC partnerships, cloud security managed services) and large government network-security deployments.",
-   "why": "The company names cyber security as one of three reported revenue pillars at 27% of sales and describes a strategic shift from distribution to solution selling in cybersecurity, with MDR/SOC managed services being built out. That is a separately reported business line rather than the whole company (networking ~30%, UCC ~36%), so it is a core segment and not pure play."
+   "share_of_business": "Cyber security solutions = 27% of revenue in FY26 (about 25% in FY24–FY25) of ₹736.97 Cr total revenue; includes a ₹33.46 Cr government cybersecurity order from National Informatics Centre.",
+   "what_it_sells": "Enterprise and government cyber security solutions — cloud security and zero-trust (Zscaler), endpoint, DDoS, identity management, network security and monitoring — increasingly bundled with its own services including managed detection and response (MDR) and SOC-based managed security services.",
+   "why": "The passages name cyber security as one of three reported revenue pillars, quantified separately at 27% of FY26 revenue, with its own vendor specialisation, order wins and services build-out (MDR/SOC). It is clearly sold to enterprise and government customers rather than being internal protection, but it is not the majority of revenue, so it is a core segment rather than pure play."
   },
-  "stamp": "0ff6a9fef0b0158203e03db5af66f5d5"
+  "stamp": "d0cc791d4dcd3178930855bcec5995a4"
  },
  "cyber_security::member::DLINKINDIA": {
   "answer": {
@@ -1481,24 +1481,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 15,
+     "passage": 17,
      "quote": "Fluidech IT Services Pvt Ltd Cybersecurity services 70% 0.66 1.72 (0.35) (0.62)"
     },
     {
-     "passage": 30,
-     "quote": "Launched service packages for SEBI -regulated entities to ensure compliance with SEBI’s Cybersecurity and Cyber Resilience Framework (CSCRF )"
+     "passage": 2,
+     "quote": "A 70%-owned cybersecurity firm acquired in FY25 doing consulting, security operations and governance/risk/compliance work — including SEBI cyber-resilience compliance packages and critical-infrastructure consulting"
     },
     {
-     "passage": 5,
-     "quote": "FLUIDECH Cybersecurity Turnaround WHERE WE STAND (H1 FY27) ₹1.72 Cr H1 revenue ₹(0.62) Cr H1 PBT"
+     "passage": 30,
+     "quote": "Secured a cyber security consulting engagement with a leading Indo -Japanese engineering consulting firm. •SEBI Compliance Offering Launched Introduced a targeted cyber security service package"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "Fluidech cybersecurity revenue ₹1.72 Cr in H1 FY27 (₹0.66 Cr in Q2) with H1 PBT of ₹(0.62) Cr, against ₹226.32 Cr H1 standalone revenue — a small, loss-making segment being ramped toward breakeven.",
-   "what_it_sells": "Cyber security services through its 70%-owned subsidiary Fluidech IT Services — security, risk and compliance consulting, SEBI CSCRF compliance packages, OT device security testing and managed security services — marketed as the 'Cybersecurity' pillar of its Sovereign Stack alongside compute, cloud and integration.",
-   "why": "Cyber security is a separately named and separately reported business line — the Fluidech subsidiary — with its own revenue, PBT and turnaround targets, and the company sells security consulting, compliance and managed security services to enterprises and government. It is clearly not the main revenue source (hardware/integration dominates at over ₹226 Cr standalone), so it is a core segment rather than a pure play."
+   "share_of_business": "Fluidech cybersecurity services revenue of ₹1.72 Cr in H1 FY27 (Q2 ₹0.66 Cr) with PBT of ₹(0.62) Cr, against ₹226.32 Cr H1 standalone revenue; FY25 turnover ~₹2.5 Cr with management guidance of ₹15–20 crore the following year.",
+   "what_it_sells": "Cyber security consulting, security operations and governance/risk/compliance services sold through its 70%-owned subsidiary Fluidech IT Services — including SEBI CSCRF compliance packages, critical-infrastructure (NCIIPC-accredited) consulting, OT device security and managed security services — alongside resold network-security products (Cato Networks) within its 'Sovereign Stack' offering.",
+   "why": "Cybersecurity is one of the four named pillars of the company's reported 'Sovereign Stack' and is carried as a separately reported subsidiary segment (Fluidech IT Services, 70% stake) with its own revenue, EBITDA and PBT disclosure, plus named client wins and service packages. It is clearly sold to external enterprise and government customers, but at under 1% of group revenue it is a distinct reported line rather than the main business."
   },
-  "stamp": "0eaa5a0fec4f5c35c9a8d4dd7cf9b3e1"
+  "stamp": "5270377900d78beeb3cde9c2dbe6e3f7"
  },
  "cyber_security::member::ESDS": {
   "answer": {
@@ -2359,24 +2359,24 @@
    "confidence": "high",
    "evidence": [
     {
-     "passage": 6,
+     "passage": 7,
      "quote": "Integrated Business Solutions: Our Business Verticals Digital Transformation Solutions (Automation & Enterprise Applications) Network and Cybersecurity Solutions Datacenter Solutions AI-Powered workspace solutions"
     },
     {
-     "passage": 3,
-     "quote": "we are putting up a, y ou know, practice within our ROX so that we can take this solution to our existing customers, especially in the areas of enterprise cybersecurity , you know, monitoring solutions, intrusion prevention"
+     "passage": 4,
+     "quote": "we are putting up a, you know, practice within our ROX so that we can take this solution to our existing customers, especially in the areas of enterprise cybersecurity"
     },
     {
-     "passage": 25,
-     "quote": "our network operations center and security operations center ar e fully operational with few clients already onboarded"
+     "passage": 26,
+     "quote": "our network operations center and security operations center are fully operational with few clients already onboarded"
     }
    ],
    "membership": "core segment",
-   "share_of_business": "not stated; management declined to segregate the order book across SAP, cybersecurity, cloud and infrastructure, and the SOC has only 'a few clients already onboarded'",
-   "what_it_sells": "ROX sells network and cyber security solutions to enterprises as one of its named business verticals — securing IT infrastructure with partner OEM technologies (Cisco, Splunk), plus a Security Operations Centre run for customers and a cybersecurity practice covering monitoring, intrusion prevention and vulnerability-assessment dashboards.",
-   "why": "The passages list 'Network and Cybersecurity Solutions' as one of four named business verticals and describe a dedicated cybersecurity practice plus a fully operational Security Operations Centre with onboarded clients, so it is sold to customers rather than used internally. It is clearly a reported, separately described line but not the majority of revenue, which spans enterprise applications, data centre, cloud, automation and AI."
+   "share_of_business": "not stated",
+   "what_it_sells": "ROX sells network and cybersecurity solutions to enterprises — deploying OEM security products (Cisco, Splunk) for infrastructure and network security, plus managed security services from its own Security Operations Centre with clients onboarded, and is building a Splunk-based cybersecurity practice for monitoring, intrusion prevention and vulnerability dashboards.",
+   "why": "Cybersecurity is listed as one of ROX's four named business verticals (\"Network and Cybersecurity Solutions\") and is described as a practice with a running SOC serving onboarded clients, so it is a separately described line rather than an incidental capability. It is clearly sold to customers — Cisco/Splunk-based security deployments and managed SOC services — but the passages give no revenue split, and the broader business spans datacentre, applications, automation and AI, so it is not a pure play."
   },
-  "stamp": "80a15f105308883356b089e193e652c9"
+  "stamp": "26b3e74715e1de16ed80308895071917"
  },
  "cyber_security::member::RSYSTEMS": {
   "answer": {
@@ -2409,24 +2409,24 @@
    "confidence": "medium",
    "evidence": [
     {
-     "passage": 8,
+     "passage": 5,
+     "quote": "•Data to Decisions through Data Analytics •Cloud, Infrastructure & Cyber Security How do we help Saksoft"
+    },
+    {
+     "passage": 9,
      "quote": "Cybersecurity and DevSecOpsEnterprise DataOpsAI-assisted Code Transformation Cybersecurity OperationsUnified IT Operations ServiceNow ITSM and Workflow Automation AI-Driven Managed Services"
     },
     {
-     "passage": 16,
+     "passage": 17,
      "quote": "Our solutions span custom development, legacy modernisation, quality assurance, data analytics, and cloud and cyber security, each one a substantive answer to a challenge our clients are already navigating"
-    },
-    {
-     "passage": 4,
-     "quote": "Quality Assurance through Testing •Data to Decisions through Data Analytics •Cloud, Infrastructure & Cyber Security How do we help Saksoft"
     }
    ],
    "membership": "offering",
-   "share_of_business": "not stated — management noted on the Aug 2024 call that splitting revenue by service offering would be difficult due to overlap, and described cyber security as a 'white space' it was building",
-   "what_it_sells": "Saksoft sells cyber security as part of its IT services portfolio — cybersecurity and DevSecOps, cybersecurity operations and cloud/infrastructure security delivered to enterprise clients alongside modernisation, testing and data analytics. It is listed as a capability within the bundled 'Cloud, Infrastructure & Cyber Security' pillar rather than a separately reported line.",
-   "why": "The company repeatedly presents cyber security as something it delivers to clients (a how-we-help pillar, and named capabilities such as 'Cybersecurity and DevSecOps' and 'Cybersecurity Operations'), so it genuinely sells in the category rather than merely protecting itself. But it is bundled inside 'Cloud, Infrastructure & Cyber Security' with no separate segment, revenue or practice reporting, which fits one part of a broader IT services offering."
+   "share_of_business": "not stated — passages say these are capabilities rather than separately reported segments, so no revenue split is given",
+   "what_it_sells": "Saksoft sells cyber security as part of its IT services capability mix — cloud, infrastructure and cyber security services, plus named service offerings such as Cybersecurity and DevSecOps and Cybersecurity Operations delivered to enterprise clients; the merged subsidiary Terafast Networks brought cloud, IT infrastructure and cyber security services into the company.",
+   "why": "The company repeatedly presents \"Cloud, Infrastructure & Cyber Security\" among the capabilities it uses to help clients, and the FY26 annual report lists Cybersecurity/DevSecOps and Cybersecurity Operations in its customer-facing service catalogue, so it genuinely sells in the category. But the documents state these are capabilities, not separately reported segments, with no revenue disclosed, and management described cyber security as a \"white space\" being built out, so it sits as one element of a broader IT services offering."
   },
-  "stamp": "6b647e4806bdb1737bfda34b52472d3f"
+  "stamp": "68d265de97b905f69e0e40b11e0f2b08"
  },
  "cyber_security::member::SAMMAANCAP": {
   "answer": {
@@ -3073,22 +3073,22 @@
  "cyber_security::synthesis": {
   "answer": {
    "_model": "claude-opus-5",
-   "events": "Chief executives changed or were announced at a large share of the category — **BHARTIARTL** (Gopal Vittal → Shashwat Sharma, effective), **INFY** (Salil Parekh → Ashiss Kumar Dash, announced, not yet effective), **TATACOMM**, **HEXT**, **BHARTIHEXA** and **ROUTE**, several alongside a CFO change. On ownership and structure, **SIEMENS** has a promoter exit in progress plus a confirmed demerger with a record date, **KPITTECH** a completed promoter exit, **QUESS** and **STLTECH** confirmed demergers with record dates, **MPHASIS** a promoter stake change with control unchanged, and **ABB** an indicated, rumoured capital reduction.",
-   "exposure": "There are no pure plays on record: every member sells cybersecurity as a named line, practice or product family, and for most the size is simply \"not stated\". The few quantified cases are all small — **HEXT**'s acquired CyberSolve turnover of USD 25.8 Mn in CY24 against group revenue of INR 134,304 Mn is \"a small single-digit-percent share\"; **STLTECH**'s whole digital business, of which cybersecurity is one of four service lines, is \"a small portion of our business today, maybe 5% or something\"; **BBOX** management calls it \"a very critical part of our business although it remains a small part\"; and **LTM** says it is \"not that big on the cybersecurity space\". For **BHARTIARTL** and **BHARTIHEXA** the Cloud, Cybersecurity and IoT digital bundle is only described as growing at about 30% off \"small shares\" of a very large market.",
-   "headline": "On the evidence this is not an investable pure-play category at all but a cybersecurity line item inside large diversified IT, telecom, industrial and defence businesses — ratings run from 30/100 (Weak) to 77/100 (Strong), and almost no member discloses what the business is worth.",
-   "momentum": "Over the last year **HCLTECH** improved to 62/100 (Decent), **BHARTIARTL** to 76/100 (Strong) and **LTTS** to 60/100 (Decent), while the top-rated names moved the other way — **BHARTIHEXA** and **COFORGE** both declined to 65/100 (Strong), **PERSISTENT** to 63/100 (Decent) and **BEL** to 58/100 (Decent). The Darvas reading gives no signal for every single member of the category; the furthest any gets is 2 of 3 gates, in **BBOX**, **TECHM**, **ZENTEC** and **TATAELXSI**.",
-   "shared_patterns": "Market Share Gainers, Brand Strength and Corporate Culture recur most across the members, with Innovation Dominance close behind — appearing as strong patterns in **COFORGE**, **BHARTIHEXA**, **PERSISTENT**, **BEL**, **KPITTECH** and **BHARTIARTL** — while Pricing Power and Low Price Plus show up only in the telecom and distribution members.",
-   "shared_risks": "Technological Innovation is the near-universal risk channel, elevated across most members and high for **ROUTE** and **TANLA**; it is joined repeatedly by Good Enough Goods, Stakeholder Concentration and Cyclicality, and by Government Dependency as a high risk wherever the customer is government or defence, as in **BEL**, **BHARTIARTL**, **BHARTIHEXA**, **IDEA** and **RAILTEL**.",
-   "strongest": "The records rate **BHARTIHEXA** highest at 77/100 (Strong) on business quality of 80 and multibagger fit of 86, with strong patterns Low Price Plus, Market Share Gainers, Corporate Culture and Cost to Replicate; **COFORGE** follows at 73/100 (Strong) on multibagger fit of 78, sales up 36% vs the year before and strong Innovation Dominance, Market Share Gainers and Corporate Culture. **PERSISTENT** and **BHARTIARTL** both sit at 70/100 (Strong) — the former on 34% return on capital, 24% sales growth and a relative-to-index pillar of 92, the latter on a 55% operating margin plus strong Pricing Power, Brand Strength and Corporate Culture — and **BEL** at 65/100 (Strong) on strong Innovation Dominance and Corporate Culture with multibagger fit of 67. All five GAINED STRONGLY on the index.",
+   "events": "On record: MD & CEO successions at **TATACOMM** and **BHARTIARTL** (each with a CFO change), an announced but not yet effective MD & CEO change at **INFY**, and a CEO change plus a confirmed demerger with record date at **QUESS**. Confirmed demergers with record dates are also on file at **STLTECH** and **SIEMENS**, the latter alongside a promoter exit in progress.",
+   "exposure": "For the pure plays the category is the whole company: **TECHD**, **544811** and **QUICKHEAL** (reported as a single 'cyber security platform' segment) have essentially no other business, while **EMUDHRA** is cybersecurity at 80% of Enterprise Solutions revenue, itself 66% of total, and **IVALUE** at 50.1% of FY2025-26 gross sales is the clearest partial case. Among core-segment members the share drops sharply — **DCI** discloses cyber security at 27% of FY26 revenue, and **DLINKINDIA**'s network security software services are roughly 0.5% of revenue. For most of the large IT, telecom and engineering members the size of the business is simply 'not stated', described only as a named practice, a growth driver or, in one case, 'a very critical part of our business although it remains a small part'.",
+   "headline": "On the evidence this is a barbell category: a long tail of small, loss-making or thin-margin pure plays rated Weak to Mixed, while the highest ratings belong to large diversified groups for whom cybersecurity is one line among many.",
+   "momentum": "Over the last year **544811** improved to 82/100 (Outstanding), **XTRANET** to 70/100 (Strong) and **INSPIRISYS** to 68/100 (Strong), while **TAC** declined to 44/100 (Mixed), **544441** to 34/100 (Weak) and **ESCONET** to 32/100 (Weak). The Darvas reading is almost silent: **INSPIRISYS** alone shows WATCH — all three gates passed, every other member reads no signal, and one pure play has too few daily bars to read.",
+   "shared_patterns": "Innovation Dominance is the most repeated pattern across the category, followed by Brand Strength, Market Share Gainers and Corporate Culture; Pricing Power, Low Price Plus, Recurring Revenue (Product Upfront), Toll Roads, Friendly Middleman and Forward Integrators appear more sparsely, and many of the smaller pure plays have no strong or likely patterns recorded at all.",
+   "shared_risks": "Technological Innovation is the near-universal channel, usually joined by Good Enough Goods and New Entrants on the product side; Government Dependency and Stakeholder Concentration recur wherever the customer is a government body, PSU or a few large accounts, and Cyclicality runs through the integrators and engineering members.",
+   "strongest": "The records rate **BHARTIHEXA** highest at 77/100 (Strong), then **COFORGE** at 73/100 (Strong) and **PERSISTENT**, **BHARTIARTL** and **M&M** each at 70/100 (Strong), with **BEL** at 65/100 (Strong). What earns it is breadth rather than security itself: top business-quality and multibagger-fit pillars (80 and 86 at **BHARTIHEXA**, 78 fit at **COFORGE**), SOUND financial resilience, and strong patterns named as Low Price Plus, Market Share Gainers, Corporate Culture, Cost to Replicate, Innovation Dominance and Pricing Power. All six are marked GAINED STRONGLY on the index.",
    "watch": [
-    "Whether **BHARTIHEXA** and **COFORGE** stabilise after declining to 65/100 (Strong) from the category's two highest current ratings of 77/100 and 73/100",
-    "Whether the category's universal Technological Innovation risk turns from elevated to high elsewhere, as it already has at **ROUTE** (33/100, Weak) and **TANLA** (44/100, Mixed)",
-    "Whether Government Dependency as a high risk starts to cost **BEL** (65/100, Strong) and **BHARTIARTL** (70/100, Strong) what it appears to cost **RAILTEL** (34/100, Weak)",
-    "Whether **SONATSOFTW**'s guidance that its new security operations centre becomes 20% of gross contribution in three to five years is the category's first real sizing of the business",
-    "Whether the confirmed demergers at **SIEMENS**, **QUESS** and **STLTECH** change where the cybersecurity line sits, given none of the three discloses its size today"
+    "Whether **EMUDHRA** can convert its Innovation Dominance and Corporate Culture strengths into a better risk-safety reading while Government Dependency stays a high risk at 63/100 (Decent).",
+    "Whether **QUICKHEAL** at 19/100 (Weak) can turn its negative operating margin and STRAINED resilience as enterprise Seqrite passes half of revenue.",
+    "Why **TAC** fell to 44/100 (Mixed) despite 90% sales growth and a 54% operating margin, and whether Stakeholder Concentration explains it.",
+    "Whether **544811**'s improvement to 82/100 (Outstanding) holds, given its business-quality pillar sits far below its risk-safety pillar.",
+    "For the core-segment and offering members, whether the Government Dependency and Cyclicality risks that recur across the category bite before cybersecurity is ever sized separately in their disclosure."
    ],
-   "weakest": "**IDEA** is lowest at 30/100 (Weak) with business quality of 30, return on capital of -2%, STRAINED financial resilience and Government Dependency as a high risk; **ROUTE** at 33/100 (Weak) and **ITI** at 33/100 (Weak) cost themselves through risk safety of 18 and three high risks (Technological Innovation, Stakeholder Concentration, Good Enough Goods) in the first case, and multibagger fit of 0 with sales down 40% and STRESSED resilience in the second. **AXISCADES** at 34/100 (Weak) carries Cyclicality, Government Dependency and Stakeholder Concentration all as high risks on risk safety of 18, and **RAILTEL** at 34/100 (Weak) pairs Government Dependency and Stakeholder Concentration as high risks against a single INR 39 crore SOC order."
+   "weakest": "The floor is **QUICKHEAL** and **3IINFOLTD**, both 19/100 (Weak), followed by **ADSL** at 29/100 (Weak), **IDEA** at 30/100 (Weak), **SECURKLOUD** at 31/100 (Weak) and **GSS** at 32/100 (Weak). Negative operating margins and returns on capital do the damage — **QUICKHEAL** at -11% margin with STRAINED resilience and a risk-safety pillar of 0, **SECURKLOUD** with sales down 64% — alongside shrinking or flat sales and no strong patterns recorded at any of them. **QUICKHEAL** also carries four high risks: Technological Innovation, Government Dependency, Stakeholder Concentration and Good Enough Goods."
   },
-  "stamp": "c2a0d38c981751ae45fea46fc92194c3"
+  "stamp": "6875f4b78233485bf5da5bdb47c933f3"
  }
 }

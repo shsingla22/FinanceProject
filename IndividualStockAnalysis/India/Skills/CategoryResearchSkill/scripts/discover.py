@@ -140,8 +140,10 @@ def leads(cat, allow_ai: bool = True, runner=None) -> dict:
 
     def add(sym, route, note=""):
         src = lst.get(sym) or {}
-        row = rows.setdefault(sym, {"symbol": sym, "company": src.get("company_name") or (uni.get(sym) or {}).get(
-            "company", sym), "exchange": src.get("exchange", "NSE" if sym in uni else ""), "routes": [], "note": ""})
+        name = src.get("company_name") or (uni.get(sym) or {}).get("company", sym)
+        row = rows.setdefault(sym, {"symbol": sym, "company": name.title() if name.isupper() else name,
+                                    "exchange": src.get("exchange", "NSE" if sym in uni else ""), "routes": [],
+                                    "note": ""})
         if route not in row["routes"]:
             row["routes"].append(route)
         if note and not row["note"]:

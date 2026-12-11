@@ -85,9 +85,9 @@ Of the 34 quality checks, 30 could be genuinely re-tested on both views: 3 impro
 - **Improved — Capex for growth (not maintenance)** (Weak → Neutral): Now: Capex is directed at growth bets (AI cloud, DC-DC connectivity, subsea) but cash capex fell quarter-on-quarter and incremental returns are visibly weakening, with rolling ROCE down to 15.1% and management conceding it must be fixed. \| The long view had said: Capex was sustained at 9-10% of sales and explicitly aimed at growth (platforms, DPS, front-end), but incremental returns collapsed over the trajectory —…
 - **Improved — Cyclical market growth** (Neutral → Good): Now: The main cyclical drags appear to have bottomed — GSIP decline called out as troughing and core connectivity re-accelerated to 2.8% quarter-on-quarter in Q4 after years of erosion. \| The long view had said: Management repeatedly describes a soft, non-conducive macro but claims its demand cycle is decoupled from IT-services cycles, so there is no identifiable cyclical trough-to-upturn positioning.
 - **Regressed — Oligopoly (vs duopoly)** (Neutral → Weak): Now: The customer base is large global enterprises with real negotiating power in a crowded global B2B market where peers are stagnant and pricing is being reset downward. \| The long view had said: Global enterprise connectivity has few credible full-stack players (a decade of Gartner leadership), but large corporate buyers clearly retain negotiating power given persistent price erosion and the need to compete on…
+- **Regressed — Partial monopoly / broken competition / switching costs** (Good → Neutral): Now: Multi-tower bundles and managed SLA contracts create some stickiness, but the admitted 10-15% price erosion and churn in the core show switching costs are not protecting economics. \| The long view had said: Embedded global network estates create real switching costs — customers treat migrations as touching a 'live wire' and roll out region by region over long periods — supporting sticky, hard-to-displace…
 - **Regressed — Pricing, Mix and Volume** (Neutral → Weak): Now: Growth is mix- and volume-led against persistent price deflation: 10-15% connectivity price erosion, access pricing revisions cutting MOVE/IoT revenue even as SIM volumes rose 21%. \| The long view had said: Growth is mix-led (shift from legacy connectivity to digital, now >50% of data revenue) but pricing is structurally negative in the core and the mix shift is actually dilutive to margins, so it is not…
 - **Regressed — Independent, long-term and tenacious** (Good → Neutral): Now: A consistent multi-year strategy (financial fitness then digital fabric build) has been pursued, but simultaneous CEO and CFO departures and a new CEO who cannot yet name a direction leave long-term tenacity unproven. \| The long view had said: Management stuck to the multi-year 'Reimagine'/products-to-platforms strategy through years of margin and ROCE pain rather than reversing course, and the digital…
-- **Regressed — Partial monopoly / broken competition / switching costs** (Good → Neutral): Now: Multi-tower bundles and managed SLA contracts create some stickiness, but the admitted 10-15% price erosion and churn in the core show switching costs are not protecting economics. \| The long view had said: Embedded global network estates create real switching costs — customers treat migrations as touching a 'live wire' and roll out region by region over long periods — supporting sticky, hard-to-displace…
 
 **Patterns.** The long view matches 1 of the 11 winning patterns; the one-year view matches 0. Genuinely re-tested pattern verdicts: 0 strengthened, 2 weakened, 6 unchanged; 3 carried forward unchanged from the long view.
 
@@ -104,12 +104,12 @@ Of the 34 quality checks, 30 could be genuinely re-tested on both views: 3 impro
 
 **Against the Nifty 50.** LAGGED the index on the long view; LAGGED the index badly over the last year. Across 12 of 12 measure-and-window pairs the stored data could answer, the company scored -0.75 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 31 points.
 
-**The tape.** ₹1,741.1 on 2026-12-11 (-1.9% on the year, -17.5% off the year's high); inside its box ₹1,690.0–1,860.0, stop ₹1,605.5. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: FALLING.
+**The tape.** ₹1,734.4 on 2026-12-11 (-2.3% on the year, -17.8% off the year's high); inside its box ₹1,690.0–1,860.0, stop ₹1,605.5. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, month-vs-year volume. Earnings power: FALLING.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 0.23× the 12-week norm (running week, pro-rated), price -1.1% on the week | no |
-| The month's volume against the year's | 0.57× | no |
+| Weekly volume surge on a rising price | 0.33× the 12-week norm (running week, pro-rated), price -1.5% on the week | no |
+| The month's volume against the year's | 0.53× | no |
 | A rising ladder of boxes | the last 3 boxes step upward (₹1,675.5 → ₹1,724.5 → ₹1,775.0) | yes |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FALLING — EBITDA 5.5%, PAT -45.7%, EBITDA-margin change -1.0pp. New-age read of the calls: not assessed. Bars: fetched now.

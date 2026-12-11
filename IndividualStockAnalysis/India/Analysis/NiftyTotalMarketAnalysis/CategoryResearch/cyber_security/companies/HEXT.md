@@ -102,12 +102,12 @@ Of the 34 quality checks, 31 could be genuinely re-tested on both views: 2 impro
 
 **Against the Nifty 50.** MOVED WITH the index on the long view; LAGGED the index over the last year. Across 9 of 12 measure-and-window pairs the stored data could answer, the company scored +0.00 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 50 points.
 
-**The tape.** ₹482.9 on 2026-12-11 (-35.4% on the year, -40.0% off the year's high); above its box ₹472.0–506.9, stop ₹448.4. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FLAT.
+**The tape.** ₹487.6 on 2026-12-11 (-34.8% on the year, -39.4% off the year's high); above its box ₹472.0–506.9, stop ₹448.4. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FLAT.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 0.89× the 12-week norm (running week, pro-rated), price +1.1% on the week | no |
-| The month's volume against the year's | 0.46× | no |
+| Weekly volume surge on a rising price | 0.83× the 12-week norm (running week, pro-rated), price +2.0% on the week | no |
+| The month's volume against the year's | 0.48× | no |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹552.0 → ₹487.9 → ₹489.4) | no |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FLAT — growing, but not the step-up Darvas looked for. New-age read of the calls: not assessed. Bars: fetched now.

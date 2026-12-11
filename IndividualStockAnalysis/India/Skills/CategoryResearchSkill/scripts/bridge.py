@@ -159,7 +159,7 @@ def ensure_reports(sym: str) -> dict[str, str]:
     have = stored_reports(sym)
     out = {}
     QUALITY.mkdir(parents=True, exist_ok=True)
-    stem = _variants(sym)[1] if "&" in sym else sym
+    stem = sym                                      # the stored reports are named by the symbol as it is written
     for key, skill, suffix in (("analysis", "AnalystSkill", "_analysis.md"),
                                ("comparison", "ComparisonSkill", "_comparison.md"),
                                ("stock_to_index", "StockToIndexPriceEarningsRatio", "_stock_to_index.md")):

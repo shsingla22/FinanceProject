@@ -80,9 +80,9 @@ Long-term view: Decent (54/100). Last one year: Mixed (49/100). The last year lo
 Of the 34 quality checks, 31 could be genuinely re-tested on both views: 4 improved, 2 regressed, 25 unchanged. 2 checks carry the long view's verdict forward unchanged (the window could not re-test them).
 
 - **Improved — Barriers to entry and rationality** (Neutral → Excellent): Now: Profit margins have barely moved over the years (±0.1 points) — consistent with rational pricing and few new competitors. And from the calls: Scale, credit and logistics create real barriers — the lead over #2 is widening and branded players are taking share from unorganised white label — with no evidence of discount wars in the calls. \| The long view had said: Profit margins have barely moved over the years…
-- **Improved — Mini-monopolies** (Weak → Neutral): Now: Holds a leading, trusted position in distributors' and brands' minds but nothing monopoly-like — no aftermarket or captive service annuity of its own beyond a sub-1% professional services book. \| The long view had said: No monopoly in the end customer's mind — the brand belongs to the OEM and Redington is an interchangeable intermediary whose route-to-market the vendors control.
-- **Improved — Pricing, Mix and Volume** (Weak → Neutral): Now: Growth is volume- and deal-driven with no own pricing power (PC uplift came from vendor component-shortage price increases, mobility is explicitly volume-led), though mix is genuinely improving as higher-margin SSG rose from 15% to 17-18% of top line. \| The long view had said: Growth is volume/ASP pass-through rather than own pricing power, with gross margins in structural decline; only the SSG mix shift is a…
 - **Improved — Cyclical market growth** (Neutral → Good): Now: The PC end-market appears early in an upcycle — refresh cycle signs in Q2 turned into 21% then 28% ESG growth with AI-PC penetration in India commercial rising from 28% to 41%. \| The long view had said: Position in the cycle is ambiguous — component shortage and price rises are boosting revenue now but management explicitly refuses to call the direction.
+- **Improved — Pricing, Mix and Volume** (Weak → Neutral): Now: Growth is volume- and deal-driven with no own pricing power (PC uplift came from vendor component-shortage price increases, mobility is explicitly volume-led), though mix is genuinely improving as higher-margin SSG rose from 15% to 17-18% of top line. \| The long view had said: Growth is volume/ASP pass-through rather than own pricing power, with gross margins in structural decline; only the SSG mix shift is a…
+- **Improved — Mini-monopolies** (Weak → Neutral): Now: Holds a leading, trusted position in distributors' and brands' minds but nothing monopoly-like — no aftermarket or captive service annuity of its own beyond a sub-1% professional services book. \| The long view had said: No monopoly in the end customer's mind — the brand belongs to the OEM and Redington is an interchangeable intermediary whose route-to-market the vendors control.
 - **Regressed — Security by obscurity** (Neutral → Weak): Now: This is a highly visible $13.5 billion listed leader running dedicated investor days and publicising industry awards — the opposite of an ignored niche. \| The long view had said: Not an ignored niche — it is the #1 ranked distributor in India, holds investor days and courts sell-side coverage, but nor is it a crowded glamour sector.
 - **Regressed — Out of limelight** (Good → Neutral): Now: Communication is operationally detailed and largely substance-driven, but the calls lean noticeably on award citations and superlatives ('best quarter so far') in every opening statement. \| The long view had said: Communication across all calls is operational and metric-led with no personality promotion; leaders present business detail rather than themselves.
 
@@ -101,12 +101,12 @@ Of the 34 quality checks, 31 could be genuinely re-tested on both views: 4 impro
 
 **Against the Nifty 50.** LAGGED the index on the long view; LAGGED the index badly over the last year. Across 12 of 12 measure-and-window pairs the stored data could answer, the company scored -0.58 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 35 points.
 
-**The tape.** ₹312.2 on 2026-12-11 (+11.5% on the year, -25.6% off the year's high); below its box ₹315.0–411.5, stop ₹286.1. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
+**The tape.** ₹310.8 on 2026-12-11 (+11.0% on the year, -25.9% off the year's high); below its box ₹315.0–411.5, stop ₹286.1. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 1.33× the 12-week norm (running week, pro-rated), price +0.6% on the week | no |
-| The month's volume against the year's | 0.53× | no |
+| Weekly volume surge on a rising price | 1.38× the 12-week norm (running week, pro-rated), price +0.2% on the week | no |
+| The month's volume against the year's | 0.54× | no |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹387.2 → ₹407.6 → ₹363.2) | no |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FALLING — EBITDA 9.0%, PAT -29.5%, EBITDA-margin change -0.2pp. New-age read of the calls: not assessed. Bars: fetched now.

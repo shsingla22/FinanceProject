@@ -2,15 +2,15 @@
 
 *Run 2026-12-11 · part of [CATEGORY_REPORT.md](../CATEGORY_REPORT.md) · every sibling skill's record for one company. Telecommunication · market cap ₹26,651 cr · P/E 78.6. Research tooling — not investment advice.*
 
-## In the category — offering
+## In the category — core segment
 
-ITI runs a Security Operations Centre providing round-the-clock cybersecurity monitoring and managed security services to government, PSU and private customers, and has been empanelled by GIPL to establish, monitor and manage a Cyber Security SOC at GIPL's Gandhinagar data centre. Cybersecurity solutions are also part of its digital-solutions collaboration with Airtel Business.
+ITI runs a Security Operations Centre selling SOC-as-a-Service (SOCaaS) and managed security services to government, PSU, defence, BFSI, healthcare and other customers, with offerings including identity and access management, next-generation firewall, EDR, DLP, email security, SIEM, UEBA and vulnerability assessment and penetration testing. It also builds and manages SOC and cyber security projects at customer locations, such as the Cyber Security Operation Centre for GIPL in Gandhinagar.
 
-- **Size of this business:** not stated (the GIPL empanelment is for 36 months with project value given as 'approximately Rs.' — figure truncated in the passages)
-- **Why it is placed here:** The passages show ITI selling security to customers — an operating SOC delivering managed security monitoring and an empanelment to build and run a customer's SOC — so it is a genuine participant, not merely a buyer or victim. But cybersecurity is presented as one 'emerging area' alongside data centres, cloud, IoT and start-ups with no separately reported segment or revenue, and ITI is described as a telecom/technology manufacturer, so it is an offering rather than a core segment. *(confidence: high; basis: judge)*
-- **In its own words:** "The Security Operations Centre provides round-the-clock cybersecurity monitoring and managed security services" — [Filing, 2026-10-13 — Updates](https://nsearchives.nseindia.com/corporate/ITI_13102026184032_SE_Intimation_Annual_Report_Signed.pdf)
-- **In its own words:** "ITI Limited has also been empaneled to establish, monitor, and manage a com prehensive SOC at GIPL's Data Center located at Infocity, Gandhinagar" — [Filing, 2025-09-04 — Press Release](https://nsearchives.nseindia.in/corporate/ITI_04092025102558_SE_Intimation_on_Press_Release.pdf)
-- **In its own words:** "ITI Limited's empanelment with GIPL marks a significant milestone as ITI will enter the challenging cyber security SOC segment" — [Filing, 2025-09-04 — Press Release](https://nsearchives.nseindia.in/corporate/ITI_04092025102558_SE_Intimation_on_Press_Release.pdf)
+- **Size of this business:** not stated (the GIPL empanelment is for 36 months with project value stated as 'approximately Rs.' but the figure is cut off in the passage)
+- **Why it is placed here:** The annual reports devote a separate, repeatedly numbered section to the 'Security Operations Centre (SOC): Facility & Offerings', listing a distinct catalogue of security products and services sold to external customers, so it is a named, separately described business line rather than an incidental activity. It is not the company's main business, since ITI is a telecom and defence electronics manufacturer where SOC sits alongside data centre, cloud and startup-hub services. *(confidence: high; basis: judge)*
+- **In its own words:** "ITI operates a state-of-the-art Security Operations Centre (SOC) that delivers comprehensive Security Operations Centre as a Service (SOCaaS) to customers across Government, Public Sector Undertakings (PSUs), Defence, Banking & Financial Services (BFSI)" — [Annual Report 2026, page 25](../../../../../AnnualReports/NiftyTotalMarket/ITI/Annual_Report_2026.txt)
+- **In its own words:** "SOC or CYBER SECURITY RELATED PROJECTS: ITI also manages various SOC and /or Cyber Security related projects for other customers at their place or at various field location across India." — [Annual Report 2025, page 22](../../../../../AnnualReports/NiftyTotalMarket/ITI/Annual_Report_2025.txt)
+- **In its own words:** "The Empanelment is for two transformative initiatives which include IT infrastructure implementation , and the establishment of a cutting -edge Cyber Security Operation Centre (SOC) in Gandhinagar, Gujarat" — [Filing, 2025-09-04 — Press Release](https://nsearchives.nseindia.in/corporate/ITI_04092025102558_SE_Intimation_on_Press_Release.pdf)
 
 **The rating: Weak — 33 out of 100.** Overall = 40.5% × 28 (business quality) + 27% × 0 (multibagger fit) + 22.5% × 64 (risk safety) + 10% × 75 (relative to the index) = 33 out of 100 → Weak (1 star).
 
@@ -97,12 +97,12 @@ Of the 34 quality checks, 6 could be genuinely re-tested on both views: 2 improv
 
 **Against the Nifty 50.** GAINED STRONGLY on the index on the long view; MOVED WITH the index over the last year. Across 6 of 12 measure-and-window pairs the stored data could answer, the company scored +1.00 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 75 points.
 
-**The tape.** ₹255.6 on 2026-12-11 (-15.5% on the year, -23.0% off the year's high); inside its box ₹245.0–280.0, stop ₹232.8. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, rising ladder. Earnings power: RISING.
+**The tape.** ₹254.2 on 2026-12-11 (-16.0% on the year, -23.4% off the year's high); inside its box ₹245.0–280.0, stop ₹232.8. Darvas reading: no signal (1 of 3 gates) — not passed: weekly volume, rising ladder. Earnings power: RISING.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 0.20× the 12-week norm (running week, pro-rated), price -2.2% on the week | no |
-| The month's volume against the year's | 2.08× | yes |
+| Weekly volume surge on a rising price | 0.19× the 12-week norm (running week, pro-rated), price -2.7% on the week | no |
+| The month's volume against the year's | 2.09× | yes |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹250.0 → ₹228.9 → ₹262.5) | no |
 
 - Monthly volume trend: STEPPED UP. Earnings power: RISING — EBITDA +173.3% and PAT +236.3% in the latest year with margins holding. New-age read of the calls: not assessed. Bars: fetched now.

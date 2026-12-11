@@ -83,10 +83,10 @@ Long-term view: Mixed (36/100). Last one year: Mixed (38/100). The last year loo
 Of the 34 quality checks, 29 could be genuinely re-tested on both views: 5 improved, 2 regressed, 22 unchanged. 2 checks carry the long view's verdict forward unchanged (the window could not re-test them).
 
 - **Improved — Halo effect (caution)** (Weak → Good): Now: The headline 333bps FY26 margin expansion is not taken at face value because management itself attributes chunks to one-offs and FX, leaving a steady-state ~15% — results are separable from skill. \| The long view had said: The headline story is 333bps of margin expansion, but management itself attributes a large part to forex, one-offs and exiting revenue — skill is hard to separate from accounting tailwinds…
-- **Improved — Candor** (Good → Excellent): Now: Management consistently strips out one-offs and FX to give steady-state margins, explains the US federal tax provision in detail, and openly owns the revenue miss. \| The long view had said: The current CEO openly owns underperformance including multi-year failures, a marked improvement on the FY23 management that denied any execution problem while missing targets.
 - **Improved — Share donators** (Weak → Neutral): Now: One Tier 1 displacement shows share is takeable, but with its own revenue eroding Birlasoft looks as much a donator as a taker this year. \| The long view had said: On the evidence Birlasoft is the donor rather than the taker, ceding revenue in ERP, manufacturing and life sciences over successive years.
-- **Improved — Capex for growth (not maintenance)** (Weak → Neutral): Now: Investment is in AI platforms, leaders and sales capacity rather than physical growth capex, and with FY26 revenue down 1.2% there is no evidence yet of incremental returns. \| The long view had said: Investment is in people/capabilities rather than hard capex, and the returns have been poor — FY26 revenue fell 6% in dollar terms despite years of 'sustained investments'.
 - **Improved — Research and development** (Neutral → Good): Now: Proprietary AI investment (Cogito platform, agentic AI) is visibly converting into marquee wins including displacing a global Tier 1 incumbent, though no R&D spend or efficiency metric is disclosed. \| The long view had said: Platform investment (Cogito, AI orchestration layers) has produced some marquee AI wins, but there is no disclosed R&D intensity or evidence of durable payback since revenue is shrinking.
+- **Improved — Capex for growth (not maintenance)** (Weak → Neutral): Now: Investment is in AI platforms, leaders and sales capacity rather than physical growth capex, and with FY26 revenue down 1.2% there is no evidence yet of incremental returns. \| The long view had said: Investment is in people/capabilities rather than hard capex, and the returns have been poor — FY26 revenue fell 6% in dollar terms despite years of 'sustained investments'.
+- **Improved — Candor** (Good → Excellent): Now: Management consistently strips out one-offs and FX to give steady-state margins, explains the US federal tax provision in detail, and openly owns the revenue miss. \| The long view had said: The current CEO openly owns underperformance including multi-year failures, a marked improvement on the FY23 management that denied any execution problem while missing targets.
 - **Regressed — Security by obscurity** (Neutral → Weak): Now: This is a listed mid-cap in India's most heavily analysed and capital-attracting sector, not an ignored niche. \| The long view had said: It is a mid-cap in a heavily analysed sector — the calls feature Nomura, Macquarie, Kotak and Emkay — so it is niche in size but not ignored by capital.
 - **Regressed — Oligopoly (vs duopoly)** (Weak → Poor): Now: Customers hold clear negotiating power, extracting productivity give-backs and lengthening decision cycles in a fragmented vendor market. \| The long view had said: Mid-tier Indian IT is fragmented and customers hold clear negotiating power, dictating discretionary cuts and productivity pass-throughs.
 
@@ -105,12 +105,12 @@ Of the 34 quality checks, 29 could be genuinely re-tested on both views: 5 impro
 
 **Against the Nifty 50.** LAGGED the index on the long view; LAGGED the index over the last year. Across 12 of 12 measure-and-window pairs the stored data could answer, the company scored -0.50 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 38 points.
 
-**The tape.** ₹291.7 on 2026-12-11 (-31.8% on the year, -38.5% off the year's high); below its box ₹288.1–318.9, stop ₹273.7. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FLAT.
+**The tape.** ₹289.6 on 2026-12-11 (-32.3% on the year, -38.9% off the year's high); below its box ₹288.1–318.9, stop ₹273.7. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FLAT.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 1.16× the 12-week norm (running week, pro-rated), price +1.6% on the week | no |
-| The month's volume against the year's | 1.11× | no |
+| Weekly volume surge on a rising price | 1.26× the 12-week norm (running week, pro-rated), price +0.8% on the week | no |
+| The month's volume against the year's | 1.14× | no |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹310.3 → ₹334.8 → ₹303.5) | no |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FLAT — growing, but not the step-up Darvas looked for. New-age read of the calls: not assessed. Bars: fetched now.

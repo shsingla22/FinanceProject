@@ -2,15 +2,15 @@
 
 *Run 2026-12-11 · part of [CATEGORY_REPORT.md](../CATEGORY_REPORT.md) · every sibling skill's record for one company. Telecommunication · market cap ₹7,810 cr. Research tooling — not investment advice.*
 
-## In the category — offering
+## In the category — core segment
 
-Through its enterprise arm Tata Tele Business Services, TTML sells cyber security solutions to business customers — notably an AI-powered, all-in-one MSME security bundle built on McAfee's scam detection, device protection and data security, plus managed/secured cloud connectivity — as one pillar of a portfolio spanning connectivity, collaboration, cloud and cybersecurity.
+Through its Tata Tele Business Services (TTBS) enterprise brand, the company sells a named "Cybersecurity Solutions" product family to enterprises and SMEs — email security, endpoint security and data loss prevention, plus secured connectivity bundles (Secured ILL with a next-generation firewall, NaaS with zero trust security) and an all-in-one McAfee-powered protection suite for MSMEs.
 
 - **Size of this business:** not stated
-- **Why it is placed here:** The passages show the company marketing and bundling cyber security products to SME/MSME customers, with cybersecurity repeatedly named as one of four pillars of the TTBS portfolio rather than a separately reported segment with its own revenue. Because the product itself is largely a partner's (McAfee) offering bundled into its connectivity-led portfolio, and no cybersecurity revenue or segment disclosure appears, it sits above peripheral but below a named reported line. *(confidence: high; basis: judge)*
-- **In its own words:** "TTBS continues to differentiate itself through its integrated portfolio spanning connectivity, collaboration, cloud, and cybersecurity" — [Filing, 2026-04-02 — Press Release](https://nsearchives.nseindia.com/corporate/TTML_02042026143520_TTML532371_Press_Release_Five_Awards.pdf)
-- **In its own words:** "McAfee’s suite of solutions, including AI -powered scam detection, device protection, and data security, will be bundled with TTTBS’s offerings for a comprehensive, one -stop cybersecurity solution." — [Filing, 2025-08-12 — Press Release](https://nsearchives.nseindia.in/corporate/TTML_12082025112925_TTML.pdf)
-- **In its own words:** "From Smartflo UCaaS to secured cloud connectivity and cybersecurity , TTBS empowers businesses to streamline operations, cut costs, and grow confidently in a digital -first economy." — [Filing, 2025-06-27 — Press Release](https://nsearchives.nseindia.in/corporate/TTML_27062025112921_TTML532371MSME.pdf)
+- **Why it is placed here:** The annual report lists "Cybersecurity Solutions" as one of the separately named pillars of its Smart Digital Solutions portfolio alongside connectivity, cloud and collaboration, with specific products (email security, endpoint security, DLP) and newer secured-connectivity offerings, so it is a described product line rather than an incidental mention. It is clearly sold to customers — MSME cybersecurity bundles with McAfee and SME cybersecurity thought-leadership studies — but the core business remains telecom connectivity, so it is a named segment, not a pure play. *(confidence: high; basis: judge)*
+- **In its own words:** "CYBERSECURITY SOLUTIONS Email Security Endpoint Security Data Loss Prevention MANAGED SERVICES Managed Internet Services Managed Cloud Services" — [Annual Report 2024, page 9](../../../../../AnnualReports/NiftyTotalMarket/TTML/Annual_Report_2024.txt)
+- **In its own words:** "Tata Tele Business Services (TTBS) has partnered with McAfee to deliver simple, effective cybersecurity solutions that safeguard people at work and at home" — [Filing, 2025-08-12 — Press Release](https://nsearchives.nseindia.in/corporate/TTML_12082025112925_TTML.pdf)
+- **In its own words:** "Secured ILL: A fully managed solution which bundles a next-generation firewall with an Internet Leased Line (ILL) to deliver enterprise-grade security, network resilience, and compliance readiness." — [Annual Report 2026, page 8](../../../../../AnnualReports/NiftyTotalMarket/TTML/Annual_Report_2026.txt)
 
 **The rating: Mixed — 44 out of 100.** Overall = 40.5% × 38 (business quality) + 27% × 6 (multibagger fit) + 22.5% × 96 (risk safety) + 10% × 50 (relative to the index) = 44 out of 100 → Mixed (2 stars).
 
@@ -94,12 +94,12 @@ Of the 34 quality checks, 6 could be genuinely re-tested on both views: 0 improv
 
 **Against the Nifty 50.** MOVED WITH the index on the long view; LAGGED the index badly over the last year. Across 4 of 12 measure-and-window pairs the stored data could answer, the company scored +0.00 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 50 points.
 
-**The tape.** ₹32.3 on 2026-12-11 (-36.4% on the year, -41.0% off the year's high); inside its box ₹31.8–35.1, stop ₹30.2. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
+**The tape.** ₹32.2 on 2026-12-11 (-36.6% on the year, -41.2% off the year's high); inside its box ₹31.8–35.1, stop ₹30.2. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 0.16× the 12-week norm (running week, pro-rated), price -0.5% on the week | no |
-| The month's volume against the year's | 1.27× | no |
+| Weekly volume surge on a rising price | 0.18× the 12-week norm (running week, pro-rated), price -0.8% on the week | no |
+| The month's volume against the year's | 1.28× | no |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹35.3 → ₹38.5 → ₹33.4) | no |
 
 - Monthly volume trend: STEPPED UP. Earnings power: FALLING — EBITDA -282.0%, PAT 125.2%, EBITDA-margin change -45.0pp. New-age read of the calls: not assessed. Bars: fetched now.

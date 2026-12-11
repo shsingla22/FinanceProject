@@ -83,8 +83,8 @@ Of the 34 quality checks, 32 could be genuinely re-tested on both views: 2 impro
 
 - **Improved — Cyclical market growth** (Weak → Good): Now: Management flags four consecutive quarters of growth achieved without any tariff repair, implying the tariff cycle sits at a trough with an identifiable industry price-hike upturn still ahead. \| The long view had said: The company sits late rather than early in the tariff-repair cycle — wireless growth fell below 10% for the first time in years and management concedes no repair is in sight while energy and FX…
 - **Improved — Capex for growth (not maintenance)** (Good → Excellent): Now: FY26 India capex of ~Rs.31,000 Cr is explicitly aimed at growth (11,000 5G sites and 11,000 km fiber in Q3, 2m home passes, 1 GW data centre ambition) while India EBITDAaL still grew ~18% and OFCF hit Rs.41,500 Cr, indicating high incremental returns rather than maintenance spend. \| The long view had said: Sustained heavy growth capex — 5G pan-India, 43,000 km of fiber and 8mn home passes in FY26, plus a 1GW…
-- **Regressed — Convenience benefits** (Excellent → Good): Now: Convenience is a stated growth lever: simplified international roaming plans driving 30%+ roaming revenue growth, NBFC lending integrated into Airtel Thanks, and IPTV positioned on experience and convenience. \| The long view had said: Exceptional accessibility built over the period — LCO-partnered home passes, fibre in 1,500+ cities and FWA in 3,200, all channels selling all services, plus expanded B2B sales…
 - **Regressed — Merger and acquisition** (Good → Neutral): Now: The only deal in the window is a large related-party share swap for an additional 16.3% of Airtel Africa — simple and in an already-strong asset (Africa margin 38.8%, net debt/EBITDAaL 0.7), but it is a big consolidation rather than a small complementary bolt-on, with no post-deal OPM evidence yet. \| The long view had said: Explicit bolt-on-only doctrine in digital adjacencies plus spectrum trading/M&A, and…
+- **Regressed — Convenience benefits** (Excellent → Good): Now: Convenience is a stated growth lever: simplified international roaming plans driving 30%+ roaming revenue growth, NBFC lending integrated into Airtel Thanks, and IPTV positioned on experience and convenience. \| The long view had said: Exceptional accessibility built over the period — LCO-partnered home passes, fibre in 1,500+ cities and FWA in 3,200, all channels selling all services, plus expanded B2B sales…
 
 **Patterns.** The long view matches 4 of the 11 winning patterns; the one-year view matches 7. Genuinely re-tested pattern verdicts: 4 strengthened, 2 weakened, 2 unchanged; 3 carried forward unchanged from the long view.
 
@@ -101,12 +101,12 @@ Of the 34 quality checks, 32 could be genuinely re-tested on both views: 2 impro
 
 **Against the Nifty 50.** GAINED STRONGLY on the index on the long view; GAINED on the index over the last year. Across 11 of 12 measure-and-window pairs the stored data could answer, the company scored +1.45 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 86 points.
 
-**The tape.** ₹2,005.9 on 2026-12-11 (-2.3% on the year, -7.7% off the year's high); below its box ₹2,013.8–2,146.3, stop ₹1,913.1. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
+**The tape.** ₹2,024.0 on 2026-12-11 (-1.4% on the year, -6.9% off the year's high); below its box ₹2,013.8–2,146.3, stop ₹1,913.1. Darvas reading: no signal (0 of 3 gates) — not passed: weekly volume, month-vs-year volume, rising ladder. Earnings power: FALLING.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 0.73× the 12-week norm (running week, pro-rated), price -2.1% on the week | no |
-| The month's volume against the year's | 0.79× | no |
+| Weekly volume surge on a rising price | 0.83× the 12-week norm (running week, pro-rated), price -1.2% on the week | no |
+| The month's volume against the year's | 0.81× | no |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹2,080.2 → ₹2,147.4 → ₹2,080.1) | no |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FALLING — EBITDA 37.0%, PAT -9.8%, EBITDA-margin change 6.0pp. New-age read of the calls: not assessed. Bars: fetched now.

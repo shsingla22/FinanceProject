@@ -302,11 +302,13 @@ def grounded(ans: dict, fs: list[dict]) -> tuple[bool, str]:
     for b in re.findall(r"\*\*([^*]+)\*\*", text):
         if b.strip() not in syms:
             return False, f"it bolds '{b.strip()[:40]}', which is not a member's symbol"
-    scores = {f["score"] for f in fs if f["score"] is not None} | {f["recent_score"] for f in fs
-                                                                   if f["recent_score"] is not None}
+    scores = set()
+    for f in fs:                                   # every number out of 100 the records hold: ratings and pillars
+        scores |= {f[k] for k in ("score", "recent_score", "quality", "fit", "safety", "index_pts")
+                   if f.get(k) is not None}
     for n in re.findall(r"(\d{1,3})\s*/\s*100", text):
         if int(n) not in scores:
-            return False, f"it quotes a rating of {n}/100 that no record holds"
+            return False, f"it quotes {n}/100, a figure no record holds"
     return True, ""
 
 
@@ -397,9 +399,11 @@ def render_report(run: dict, out_dir: Path) -> str:
           f"among all **{disc.get('listed', 0):,}** companies on the NSE main board, NSE Emerge and BSE — by the "
           f"company's own name, by the reading model's knowledge of the list, and from the names put forward for "
           f"this category: **{len(leads)}** leads. "
-          + (f"**{len(fetched)}** of them had no document on file and were fetched into the stores in this run — "
-             f"statements, calls, annual reports, presentations and filings, from the exchanges and screener.in. "
-             if fetched else "None needed fetching in this run. ")
+          + (f"**{sum(1 for r in leads.values() if r.get('onboarding'))}** of them had nothing on file until they "
+             f"were fetched into the stores — statements, calls, annual reports, presentations and filings, from "
+             f"the exchanges and screener.in"
+             + (f" ({len(fetched)} of them in this run)" if fetched else " (in earlier runs; none in this one)") + ". "
+             if any(r.get("onboarding") for r in leads.values()) else "None needed fetching. ")
           + "A lead decides nothing: each was then read and placed on its own documents (section 5 lists every lead "
             "from beyond the stores and what became of it).")
         A("")
@@ -494,8 +498,8 @@ def render_report(run: dict, out_dir: Path) -> str:
                     "Relative to index", "Evidence"],
                    [[i, f["symbol"], num(f["score"]), f["grade"] or "—", num(f["quality"]), num(f["fit"]),
                      num(f["safety"]), num(f["index_pts"]),
-                     {"with_calls": "numbers + calls", "numbers_only": "numbers only"}.get(f["evidence_mode"],
-                                                                                           f["analyst_status"])]
+                     {"with_calls": "numbers + calls", "numbers_only": "numbers only",
+                      "no_concalls": "numbers only — no calls on file"}.get(f["evidence_mode"], f["analyst_status"])]
                     for i, f in enumerate(rated, 1)], "rlrlrrrr")
         scored = [f["score"] for f in fs if f["score"] is not None]
         if scored:
@@ -759,7 +763,8 @@ def render_report(run: dict, out_dir: Path) -> str:
                 yes = [names[k] for k in names if str(o.get(k, "")).startswith(("ok", "on file"))]
                 return ", ".join(yes) if yes else "nothing found"
             L += table(["Company", "Listed on", "Lead from", "Fetched into the stores", "Placed as"],
-                       [[f"{r['symbol']} — {r['company']}", EXCHANGE_WORDS.get(r.get("exchange", ""), r.get("exchange", "")),
+                       [[f"{r['symbol']} — {r['company'].title() if r['company'].isupper() else r['company']}",
+                         EXCHANGE_WORDS.get(r.get("exchange", ""), r.get("exchange", "")),
                          ", ".join(ROUTE_WORDS.get(x, x) for x in r.get("routes", [])), got(r),
                          r.get("tier") or ("not in the stores" if not r.get("in_stores") else "not a member")]
                         for r in beyond])

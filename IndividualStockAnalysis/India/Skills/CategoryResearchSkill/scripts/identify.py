@@ -277,9 +277,11 @@ def judge_company(cat, ev: dict, allow_ai: bool = True, runner=None, fallback=No
     {'status', 'membership', 'what_it_sells', 'share_of_business', 'why',
      'evidence': [grounded], 'confidence', 'grounded': bool, 'passages_read'}"""
     passages = pick_passages(ev)
+    loose = None
     if not passages and fallback is not None:
         # a lead whose documents never use a strong term is read on the supporting terms instead
-        passages = pick_passages({"passages": fallback()})
+        loose = fallback()
+        passages = pick_passages({"passages": loose})
     if not passages:
         return {"status": "no passages", "membership": "not a member", "evidence": [], "grounded": True,
                 "passages_read": 0, "why": "No stored document of the company uses the category's terms."}
@@ -301,6 +303,8 @@ def judge_company(cat, ev: dict, allow_ai: bool = True, runner=None, fallback=No
            "why": str(res.get("why", "")).strip(), "confidence": str(res.get("confidence", "")).strip().lower(),
            "evidence": kept, "passages_read": len(passages), "model": res.get("_model", ""),
            "grounded": bool(kept) or tier == "not a member"}
+    if loose is not None:
+        out["read_on_supporting_terms"] = loose     # kept with the evidence, so the quote can be checked later
     return out
 
 
@@ -379,6 +383,8 @@ def identify(cat, evidence: dict[str, dict], allow_ai: bool = True, workers: int
     if queue:
         with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
             for i, (s, v) in enumerate(pool.map(one, queue), 1):
+                if v.get("read_on_supporting_terms"):
+                    evidence[s]["passages"] = v.pop("read_on_supporting_terms")
                 verdicts[s] = v
                 if progress and (i % 10 == 0 or i == len(queue)):
                     progress(i, len(queue))

@@ -83,8 +83,8 @@ Long-term view: Mixed (44/100). Last one year: Mixed (44/100). The last year loo
 
 Of the 34 quality checks, 27 could be genuinely re-tested on both views: 3 improved, 1 regressed, 23 unchanged. 6 checks carry the long view's verdict forward unchanged (the window could not re-test them).
 
-- **Improved — Partial monopoly / broken competition / switching costs** (Neutral → Good): Now: Decades-long embedded relationships in mission-critical environments across 5,000 active sites create meaningful incumbency and switching friction, evidenced by repeat expansions from the largest financial services and hyperscaler accounts. \| The long view had said: Decades-long incumbency in mission-critical sites creates real but unquantified switching friction, yet the business is re-bid project by project…
 - **Improved — Merger and acquisition** (Neutral → Good): Now: The 2S Inovações deal is a complementary bolt-on into Brazil with an already-established 30-year-old acquiree, though post-deal OPM impact is not quantified. \| The long view had said: The defining deal (Black Box Corp, 3-4x its size, loss-making and debt-laden) was the opposite of a simple bolt-on and took five years to fix, though the recent 2S Brazil deal is exactly the right shape — small, debt-free,…
+- **Improved — Partial monopoly / broken competition / switching costs** (Neutral → Good): Now: Decades-long embedded relationships in mission-critical environments across 5,000 active sites create meaningful incumbency and switching friction, evidenced by repeat expansions from the largest financial services and hyperscaler accounts. \| The long view had said: Decades-long incumbency in mission-critical sites creates real but unquantified switching friction, yet the business is re-bid project by project…
 - **Improved — Profit margin** (Neutral → Good): Now: Out of every ₹100 of sales, ₹9 is operating profit. Margins have moved about ±0 points a year — very steady, a sign costs are under control. \| The long view had said: Out of every ₹100 of sales, ₹9 is operating profit. Margins have moved about ±2.7 points a year — very steady, a sign costs are under control.
 - **Regressed — Pricing, Mix and Volume** (Good → Weak): Now: Growth is explicitly volume/order-execution led with margins stuck near 8.8–9%; mix improvement toward data centres is described as a future margin lever, not a current driver. \| The long view had said: Margin expansion of 470bps came substantially from deliberate mix upgrade — exiting thousands of low-value accounts and repricing the tail — rather than pure volume, even though headline growth is…
 
@@ -103,12 +103,12 @@ Of the 34 quality checks, 27 could be genuinely re-tested on both views: 3 impro
 
 **Against the Nifty 50.** GAINED on the index on the long view; MOVED WITH the index over the last year. Across 7 of 12 measure-and-window pairs the stored data could answer, the company scored +0.71 on the −2 (lagged badly) to +2 (gained strongly) scale against the Nifty 50; mapped onto 0–100 that is 68 points.
 
-**The tape.** ₹1,093.0 on 2026-12-11 (+112.8% on the year, -6.2% off the year's high); above its box ₹840.0–950.0, stop ₹798.0. Darvas reading: no signal (2 of 3 gates) — not passed: rising ladder. Earnings power: FLAT.
+**The tape.** ₹1,076.1 on 2026-12-11 (+109.5% on the year, -7.6% off the year's high); above its box ₹840.0–950.0, stop ₹798.0. Darvas reading: no signal (2 of 3 gates) — not passed: rising ladder. Earnings power: FLAT.
 
 | Gate | Reading | Passed |
 |---|---|---|
-| Weekly volume surge on a rising price | 5.22× the 12-week norm (running week, pro-rated), price +20.1% on the week | yes |
-| The month's volume against the year's | 3.00× | yes |
+| Weekly volume surge on a rising price | 5.55× the 12-week norm (running week, pro-rated), price +18.3% on the week | yes |
+| The month's volume against the year's | 3.11× | yes |
 | A rising ladder of boxes | the last 3 box midpoints do not step upward (₹902.2 → ₹799.0 → ₹895.0) | no |
 
 - Monthly volume trend: SPIKE ONLY. Earnings power: FLAT — growing, but not the step-up Darvas looked for. New-age read of the calls: not assessed. Bars: fetched now.
