@@ -85,3 +85,28 @@ def notes(r: dict, p: dict | None) -> str:
     if (r.get("today") or {}).get("sales_short"):
         out.append("earnings without sales")
     return "; ".join(out) or "—"
+
+
+def kind_txt(r: dict) -> str:
+    """Growth, cyclical, turnaround or other (the EarningsGrowth skill's reading); a young growth stock is marked."""
+    e = r["earnings"]
+    return "—" if not e["latest"] else e["kind"] + (" · young" if e["young"] and e["kind"] == "growth" else "")
+
+
+def pe_txt(x: float | None) -> str:
+    return "—" if x is None else f"{x:,.1f}"
+
+
+def pe_pair(r: dict) -> str:
+    """The P/E today, and a year ago in brackets."""
+    e = r["earnings"]
+    return pe_txt(e["pe"]) + (f" ({pe_txt(e['pe_year_ago'])})" if e["pe"] is not None and e["pe_year_ago"] is not None else "")
+
+
+def outcome_table(rows: list[dict], first: str) -> list[str]:
+    A = [f"| {first} | Breakouts | Median best close since, vs pivot | Median last close vs pivot | Rose 20%+ above the pivot | Fell 8%+ below it | "
+         "Above the pivot today | Median sessions since |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    for x in rows:
+        A.append(f"| {x['label']}{' †' if x['small'] else ''} | {x['n']} | {CN.pc(x['best'])} | {CN.pc(x['now'])} | {CN.pc(x['gain'], False)} | "
+                 f"{CN.pc(x['loss'], False)} | {CN.pc(x['above'], False)} | " + (f"{x['sessions']:.0f}" if x["sessions"] is not None else "—") + " |")
+    return A

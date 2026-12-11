@@ -4,9 +4,9 @@
 
 **Chart:** Double bottom: Right side of the W forming for 52 sessions; pivot ₹608.00 is 12.2% above the last close ₹541.65. Does not qualify — fails vs market, base length, rs in base.
 
-**Earnings:** Sep 2026: EPS +272.1%, sales +80.6% on the same quarter a year earlier; EPS +34.0% a year over 3 years; return on equity 18.5%. Does not qualify — fails eps each year.
+**Earnings:** Sep 2026: EPS +272.1%, sales +80.6% on the same quarter a year earlier; EPS +34.0% a year over 3 years; return on equity 18.5%. Does not qualify — fails eps each year, growth slowing.
 
-**Together:** a pattern, but none that passes its core rules; the earnings are one core rule short of qualifying. Too little history to compare.
+**Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Too little history to compare.
 
 ![price, patterns and earnings on one time axis](../charts/KUSUMGAR.png)
 
@@ -100,6 +100,16 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Other Textile Products (Textiles & Apparels). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**A growth stock** — EPS compounded +34.0% a year over 3 years; not in a cyclical industry, and no loss turned to profit. "Three of the 4 big market winners were growth stocks."
+
+**A young growth stock** — listed on NSE on 2026-07-15, within 8 years. "Young growth stocks will typically dominate for atleast 2 bull market cycles."
+
+**Annual growth slowing — a red flag:** EPS +72.4% a year from Mar 2023 to Mar 2025, then -19.1% in Mar 2026 — half the earlier rate or less, and under 25%.
+
+**P/E:** none — under four consecutive quarters of EPS on file.
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -125,7 +135,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.87 against ₹1.04 in Sep 2025 — +272.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +272.1% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. | only 2 quarter(s) with a year-earlier quarter | — n/a |
@@ -145,6 +155,8 @@ Industry: Other Textile Products (Textiles & Apparels).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 18.5% (Mar 2026: profit ₹88 cr on average equity ₹475 cr) | ✅ pass |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 18.5% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.252 on average from its trend (trend +34.0% a year) | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +72.4% a year from Mar 2023 to Mar 2025, then -19.1% in Mar 2026 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +34.0% a year over 3 years | ✅ pass |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/KUSUMGAR.md](../../EarningsGrowthAnalysis/companies/KUSUMGAR.md).*
 

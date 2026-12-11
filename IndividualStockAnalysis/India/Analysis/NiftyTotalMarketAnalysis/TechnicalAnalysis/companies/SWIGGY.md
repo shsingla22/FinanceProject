@@ -106,6 +106,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: E-Retail/ E-Commerce (Retailing). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**Neither a growth stock nor a cyclical or turnaround** — under 4 years of EPS.
+
+**Annual growth against its earlier rate:** only 2 consecutive year(s) of EPS on file.
+
+**P/E:** none — a loss over the four quarters to Sep 2026 (EPS ₹-12.93).
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -131,7 +139,7 @@ Industry: E-Retail/ E-Commerce (Retailing).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-3.34 against ₹-4.38 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss now; Jun 2026 a loss now; Sep 2026 a loss now | ❌ **fail** |
@@ -151,6 +159,8 @@ Industry: E-Retail/ E-Commerce (Retailing).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | -29.1% (Mar 2026: profit ₹-4,154 cr on average equity ₹14,267 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | -29.1% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | only 2 year(s) of EPS | — n/a |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | only 2 consecutive year(s) of EPS on file | — n/a |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | under 4 years of EPS | — n/a |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/SWIGGY.md](../../EarningsGrowthAnalysis/companies/SWIGGY.md).*
 

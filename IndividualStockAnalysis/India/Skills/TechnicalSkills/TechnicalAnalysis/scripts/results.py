@@ -219,6 +219,18 @@ def view(c, k: int) -> dict | None:
             "recent": [(q, x, kk) for q, x, kk in R.eps_growths(tc)[-K.RECENT_QUARTERS:]]}
 
 
+def pe_known(c, k: int, close: float) -> float | None:
+    """The P/E as it stood with the first k quarters known: a close ÷ the EPS of the last four of them, one-offs taken
+    out (the EarningsGrowth skill's own four-quarter EPS, on the company as it was known then). None on a loss, with
+    under four quarters known, or where that skill gives no P/E because of a split after the latest quarter."""
+    if k <= 0 or c.late_action:
+        return None
+    tc = as_known(c, k)
+    qs = tc.quarters
+    e = EG.R.eps_4q(tc, qs[-1])[0] if qs else None
+    return float(close / e) if e is not None and e > 0 else None
+
+
 def next_due(c, tl: list[Result], as_of: str) -> dict | None:
     """The next quarter's results: when to expect them, from the company's own lag after a quarter's end."""
     if not c.quarters:

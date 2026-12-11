@@ -8,6 +8,9 @@ Sources (refreshed by QuarterlyResults/fetch_financials.py):
   BalanceSheet/NiftyTotalMarket/{SYMBOL}.csv       Equity Capital and Reserves, by year (for return on equity)
   QuarterlyResults/NiftyTotalMarket/_companies.csv the basis of each table and the company's industry
   PriceVolume/NiftyTotalMarket/_corporate_actions.csv  splits and bonuses (to check that EPS is restated for them)
+  PriceVolume/NiftyTotalMarket/{SYMBOL}.csv        the daily closes (for the P/E: the last close ÷ four quarters' EPS)
+  PriceVolume/…/_indices.csv                       the Nifty 500's closes (to date its bull and bear markets)
+  PriceVolume/NiftyTotalMarket/_listings.csv       NSE's listing date of each company
 Figures are in ₹ crore, EPS in ₹, margins in percent (as the source gives them).
 """
 from __future__ import annotations
@@ -115,6 +118,9 @@ class Company:
                                          # restatement of EPS from before the listing
     lender: bool = False             # a bank or finance company: Revenue / Financing Profit / Financing Margin % read as
                                      # Sales / Operating Profit / OPM %
+    closes: list = field(default_factory=list)     # [(day, close adjusted for splits and bonuses)], oldest first
+    listed: dt.date | None = None    # NSE's listing date
+    late_action: str = ""            # a split or bonus after the latest quarter on file (the P/E cannot be relied on)
 
     # --- quarters
     @property
@@ -271,7 +277,45 @@ def load(symbol: str, company: str = "", group: str = "", rank: int | None = Non
     c.bs = Series(*read_wide(BS / f"{fname(symbol)}.csv"))
     c.eps_q = restate_eps(c, c.q, "quarterly")
     c.eps_a = restate_eps(c, c.a, "annual")
+    c.listed = _listed().get(symbol)
     return c
+
+
+def _fp():
+    sys.path.insert(0, str(PV))
+    import fetch_price_volume as FP          # noqa: PLC0415  (the price store's collector)
+    return FP
+
+
+def load_prices(c: Company) -> Company:
+    """The company's daily closes from the price store, adjusted for splits and bonuses as that store adjusts them,
+    so that a close of a year ago is on today's share count — the count the (restated) EPS is on. A split or bonus
+    after the latest quarter on file is noted: the source may not have restated its EPS for it yet."""
+    FP = _fp()
+    rows = [r for r in FP.read_csv(STORE / f"{FP.fname(c.symbol)}.csv") if FP._f(r.get("close"))]
+    c.closes = [(r["date"], float(r["close"])) for r in FP.adjusted(rows)] if rows else []
+    last = period_end(c.quarters[-1]) if c.quarters else None
+    late = [ex for ex, _ in _actions(c.symbol) if last is not None and ex > last]
+    c.late_action = max(late).isoformat() if late else ""
+    return c
+
+
+def close_on(c: Company, day: dt.date) -> tuple[str, float] | None:
+    """(day, close) of the last session on or before a day."""
+    d = day.isoformat()
+    xs = [x for x in c.closes if x[0] <= d]
+    return xs[-1] if xs else None
+
+
+@lru_cache(maxsize=4)
+def index_closes(name: str = K.MARKET_INDEX) -> dict[str, float]:
+    """{day: close} of the market index: the longer history kept for the backtest, then the main store's."""
+    out: dict[str, float] = {}
+    for path in (PV / K.LONG_INDEX_STORE / "_indices.csv", STORE / "_indices.csv"):
+        for r in read_csv(path):
+            if r.get("index") == name and r.get("close"):
+                out[r["date"]] = float(r["close"])
+    return out
 
 
 # ---------------------------------------------------------------- the universe (from the price store and ChartPattern)

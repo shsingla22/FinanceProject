@@ -1,12 +1,20 @@
 # SETL — STANDARD ENGNG TCNLGY LTD
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-11*
 
 **Sep 2026: EPS +30.7%, sales +62.3% on the same quarter a year earlier; EPS +11.4% a year over 3 years; return on equity 10.7%.** Does not qualify — fails pat vs sales, annual growth, roe.
 
 ![quarterly EPS, sales and annual EPS](../charts/SETL.png)
 
 **The company.** Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value (rank 648). Industry: Industrial Products (Industrial Manufacturing).
+
+## The market cycle, weeding out, and the P/E (§2)
+
+**A cyclical stock** — Industrial Products, one of the industries the document names (steel, chemicals, paper, rubber, autos, machinery). "Rallies in cyclical stocks tend to be more short lived and falter on the first hint of recession or earnings slowdown"; they "usually lack in initial bull market". No hint of an earnings slowdown in the latest quarter.
+
+**Annual growth against its earlier rate:** EPS +5.5% a year from Mar 2023 to Mar 2025, then +24.1% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
+
+**P/E 86.6** — the close of 2026-12-08 (₹397.30) ÷ the EPS of the four quarters to Sep 2026 (₹4.59); in the range the winners' P/Es expanded to; a year ago 42.2. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -38,7 +46,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.32 against ₹1.01 in Sep 2025 — +30.7% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +30.7% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +30.3%; Jun 2026 +25.7%; Sep 2026 +30.7% | ✅ pass |
@@ -58,5 +66,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 10.7% (Mar 2026: profit ₹80 cr on average equity ₹747 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 10.7% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.036 on average from its trend (trend +10.5% a year) | ✅ pass |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +5.5% a year from Mar 2023 to Mar 2025, then +24.1% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | ✅ pass |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | a cyclical: Industrial Products | ❌ **fail** |
 
 *Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

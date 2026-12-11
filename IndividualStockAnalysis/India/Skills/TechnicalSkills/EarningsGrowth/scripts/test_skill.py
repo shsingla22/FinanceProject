@@ -230,6 +230,247 @@ def test_any_core_failure_blocks_qualifying_a_strengthener_does_not():
     assert next(x for x in cs if x.key == "eps_big").passed is False and R.qualifies(cs)
 
 
+# ---------------------------------------------------------------- §2 weeding out: growth dropping from its earlier rate
+
+def years(*growth, start=100.0):
+    """Six years of EPS whose last growth rates are the ones given (the years before grow 30%)."""
+    eps = [start]
+    for g in [0.30] * (5 - len(growth)) + list(growth):
+        eps.append(eps[-1] * (1 + g))
+    return eps
+
+
+def test_annual_growth_dropping_to_half_its_earlier_rate_is_a_red_flag():
+    slow = by(company(annual_eps=years(0.30, 0.30, 0.14)))["growth_slowing"]                 # the document's 30% → 10–15%
+    assert slow.passed is False and slow.core and "half the earlier rate or less" in slow.measured
+    assert slow.measured.startswith("EPS +30.0% a year from Mar 2023 to Mar 2025, then +14.0% in Mar 2026")
+    assert by(company(annual_eps=years(0.30, 0.30, 0.16)))["growth_slowing"].passed is True  # 16% is more than half of 30%
+    assert by(company(annual_eps=years(0.60, 0.60, 0.26)))["growth_slowing"].passed is True  # under half, but still a growth stock's 26%
+    assert by(company(annual_eps=years(0.60, 0.60, 0.24)))["growth_slowing"].passed is False
+    assert by(company(annual_eps=years(0.30, 0.30, -0.10)))["growth_slowing"].passed is False
+    was_slow = by(company(annual_eps=years(0.20, 0.20, 0.05)))["growth_slowing"]             # never a growth stock's rate: nothing to drop from
+    assert was_slow.passed is True and "under 25%" in was_slow.measured
+    assert by(company(annual_eps=years(0.24, 0.24, 0.05)))["growth_slowing"].passed is True and \
+        by(company(annual_eps=years(0.26, 0.26, 0.05)))["growth_slowing"].passed is False    # 25% is the growth stock's rate
+    mixed = by(company(annual_eps=years(0.10, 0.60, 0.15)))["growth_slowing"]                # the earlier rate is the two years compounded: 32.7%
+    assert mixed.passed is False and mixed.value == pytest.approx(0.15 - ((1.1 * 1.6) ** 0.5 - 1))
+
+
+def test_growth_slowing_blocks_qualifying_and_is_not_judged_without_an_earlier_rate():
+    c = company(annual_eps=[20.0, 26.0, 33.0, 50.0, 75.0, 86.0])                             # +50%, +50%, then +14.7%: still 37.6% a year
+    b = by(c)
+    assert b["annual_growth"].passed is True and b["eps_each_year"].passed is True and b["growth_slowing"].passed is False
+    assert not R.qualifies(R.checks(c, peers(), AS_OF))
+    loss = company(annual_eps=[20.0, 26.0, -5.0, 10.0, 20.0, 30.0])                          # a loss three years ago: no earlier rate
+    assert by(loss)["growth_slowing"].passed is None and "a loss in Mar 2023" in by(loss)["growth_slowing"].measured
+    assert R.qualifies(R.checks(loss, peers(), AS_OF))                                        # a rule that is not a gate does not block
+    short = company()
+    short.a = D.Series(YEARS[-3:], {k: v[-3:] for k, v in short.a.lines.items()})
+    short.eps_a = {y: short.a.get("EPS in Rs", y) for y in YEARS[-3:]}
+    assert by(short)["growth_slowing"].passed is None
+
+
+# ---------------------------------------------------------------- §2 the market cycle: growth, cyclical, turnaround
+
+def test_a_company_is_a_growth_stock_a_cyclical_a_turnaround_or_other():
+    g = company()
+    assert R.kind(g) == R.GROWTH_STOCK and by(g)["growth_stock"].passed is True and by(g)["growth_stock"].core is False
+    for broad, industry in (("Ferrous Metals", "Iron & Steel"), ("Chemicals & Petrochemicals", "Specialty Chemicals"),
+                            ("Paper, Forest & Jute Products", "Paper & Paper Products"), ("Industrial Products", "Rubber"),
+                            ("Auto Components", "Tyres & Rubber Products"), ("Automobiles", "2/3 Wheelers"),
+                            ("Industrial Manufacturing", "Industrial Products"), ("Industrial Products", "Iron & Steel Products"),
+                            ("Industrial Products", "Compressors, Pumps & Diesel Engines")):
+        c = company()
+        c.broad_industry, c.industry = broad, industry
+        assert R.kind(c) == R.CYCLICAL and by(c)["growth_stock"].passed is False and industry in by(c)["growth_stock"].measured, industry
+    for broad, industry in (("Industrial Products", "Cables - Electricals"), ("Pharmaceuticals & Biotechnology", "Pharmaceuticals")):
+        c = company()
+        c.broad_industry, c.industry = broad, industry
+        assert R.kind(c) == R.GROWTH_STOCK
+    t = company()
+    t.eps_q["Sep 2025"], t.eps_q["Sep 2026"] = -2.0, 3.0                                     # the latest quarter: a loss a year ago
+    assert R.kind(t) == R.TURNAROUND_STOCK and R.turnaround(t) == "a loss in Sep 2025, a profit in Sep 2026"
+    assert by(t)["growth_stock"].passed is False and "a turnaround" in by(t)["growth_stock"].measured
+    ta = company(annual_eps=[20.0, 26.0, 5.0, -4.0, 10.0, 30.0])                             # a loss two years before the latest year
+    assert R.kind(ta) == R.TURNAROUND_STOCK and R.turnaround(ta) == "a loss in Mar 2024, a profit in Mar 2026"
+    still = company(annual_eps=[20.0, 26.0, 5.0, 4.0, 3.0, -2.0])                            # a loss now is not a turnaround
+    assert R.turnaround(still) == "" and R.kind(still) == R.OTHER
+    again = company(annual_eps=[20.0, 26.0, 5.0, -4.0, 10.0, -3.0])                          # a loss before and a loss now: not one either
+    assert R.turnaround(again) == ""
+    ta.broad_industry = "Automobiles"
+    assert R.kind(ta) == R.CYCLICAL                                                           # a cyclical first
+    o = company(annual_eps=[20.0, 26.0, 33.0, 36.0, 40.0, 44.0])                             # 10% a year: not a growth stock
+    assert R.kind(o) == R.OTHER and by(o)["growth_stock"].passed is False and "under the 25%" in by(o)["growth_stock"].measured
+    edge = company(annual_eps=[20.0, 26.0, 64.0, 80.0, 100.0, 125.0])                        # exactly 25% a year
+    assert R.kind(edge) == R.GROWTH_STOCK
+    short = company()
+    short.a = D.Series(YEARS[-3:], {k: v[-3:] for k, v in short.a.lines.items()})
+    short.eps_a = {y: short.a.get("EPS in Rs", y) for y in YEARS[-3:]}
+    assert R.kind(short) == R.OTHER and by(short)["growth_stock"].passed is None
+    assert R.qualifies(R.checks(company(), peers(), AS_OF)) and "growth_stock" not in R.GATE
+
+
+def test_the_first_hint_of_an_earnings_slowdown():
+    assert R.slowdown_hint(company()) == ""                                                   # growth higher every quarter
+    c = company(eps_growth=[0.30, 0.32, 0.35, 0.38, 0.40, 0.60, 0.50, 0.70, 0.45])           # below the quarter before and the average of 3
+    assert R.slowdown_hint(c) == "Sep 2026 EPS growth +45.0%, below +70.0% the quarter before and the +60.0% average of the 3 before"
+    assert R.slowdown_hint(company(eps_growth=[0.30] * 5 + [0.20, 0.30, 0.70, 0.45])) == ""  # below the quarter before, above the average (40%)
+    assert R.slowdown_hint(company(eps_growth=[0.30] * 5 + [0.60, 0.80, 0.40, 0.45])) == ""  # below the average (60%), above the quarter before
+    down = company(eps_growth=[0.30] * 8 + [-0.10])
+    assert R.slowdown_hint(down) == "Sep 2026 EPS -10.0% on a year earlier"
+    loss = company()
+    loss.eps_q["Sep 2026"] = -1.0
+    assert "a year earlier" in R.slowdown_hint(loss)
+    turn = company()
+    turn.eps_q["Sep 2025"], turn.eps_q["Sep 2026"] = -2.0, 3.0
+    assert R.slowdown_hint(turn) == ""
+
+
+def test_a_young_stock_is_listed_within_two_bull_markets():
+    c = company()
+    assert R.young(c, AS_OF) is None
+    c.listed = dt.date(2018, 12, 10)
+    assert R.young(c, AS_OF) is True                                                          # 8 years less a day
+    c.listed = dt.date(2018, 12, 1)
+    assert R.young(c, AS_OF) is False
+    assert K.YOUNG_CYCLES * K.BULL_YEARS[1] == 8
+
+
+def series(points, start=dt.date(2020, 1, 1)):
+    """Daily closes through the given (days from the start, close) points, a straight line between them."""
+    out = {}
+    for (d0, x0), (d1, x1) in zip(points, points[1:]):
+        for d in range(d0, d1 + 1):
+            out[(start + dt.timedelta(days=d)).isoformat()] = x0 + (x1 - x0) * (d - d0) / (d1 - d0)
+    return out
+
+
+def test_the_market_cycle_dates_bear_markets_and_the_advance():
+    day = lambda n: (dt.date(2020, 1, 1) + dt.timedelta(days=n)).isoformat()                  # noqa: E731
+    # up to 200; a 25% bear market to 150; up to 300; a 12% fall to 264; up to 310
+    cl = series([(0, 100.0), (400, 200.0), (500, 150.0), (1500, 300.0), (1600, 264.0), (2000, 310.0)])
+    cy = R.market_cycle(cl, dt.date(2020, 1, 1) + dt.timedelta(days=2000))
+    assert [(b["high"], b["low"], round(b["fall"], 4)) for b in cy["bears"]] == [(day(400), day(500), 0.25)]
+    assert cy["bears"][0]["bull_years"] is None                                               # the advance before it began before the history
+    assert cy["in_bear"] is False and cy["bull_from"] == day(500) and cy["bull_years"] == pytest.approx(1500 / 365.25)
+    assert [(f["high"], f["low"], round(f["fall"], 4)) for f in cy["falls"]] == [(day(400), day(500), 0.25), (day(1500), day(1600), 0.12)]
+    assert cy["last_fall"]["low"] == day(1600) and cy["since_last_low"] == pytest.approx(310 / 264 - 1)
+    assert cy["since_last_low_years"] == pytest.approx(400 / 365.25) and cy["high"] == day(2000) and cy["below_high"] == pytest.approx(0)
+    mid = R.market_cycle(cl, dt.date(2020, 1, 1) + dt.timedelta(days=480))                    # 200 → 160: just 20% down
+    assert mid["in_bear"] is True and mid["bull_from"] is None and mid["bull_years"] is None and mid["below_high"] == pytest.approx(0.20)
+    assert R.market_cycle(cl, dt.date(2020, 1, 1) + dt.timedelta(days=479))["in_bear"] is False   # 19.5% down: not yet
+    early = R.market_cycle(cl, dt.date(2020, 1, 1) + dt.timedelta(days=300))                  # no bear market on file yet
+    assert early["bears"] == [] and early["bull_from"] is None and early["falls"] == [] and early["history_years"] == pytest.approx(300 / 365.25)
+    two = series([(0, 100.0), (100, 70.0), (300, 140.0), (400, 100.0), (700, 150.0)])         # two bear markets, a bull of 200 days between
+    cy2 = R.market_cycle(two, dt.date(2020, 1, 1) + dt.timedelta(days=700))
+    assert len(cy2["bears"]) == 2 and cy2["bears"][1]["bull_years"] == pytest.approx(200 / 365.25) and cy2["bull_from"] == day(400)
+    in2 = R.market_cycle(two, dt.date(2020, 1, 1) + dt.timedelta(days=390))                   # inside the second bear market
+    assert in2["in_bear"] is True and in2["bull_from"] is None and in2["bull_years"] is None and len(in2["bears"]) == 2
+    assert R.market_cycle({}, AS_OF) is None
+
+
+def test_the_market_cycle_in_words():
+    import scan as S
+    lo, hi = K.BULL_YEARS
+    base = {"from": "2020-01-01", "to": "2026-12-08", "history_years": 6.9, "bears": [{"high": "2020-01-17", "low": "2020-03-23", "fall": 0.383}],
+            "falls": [{"high": "2020-01-17", "low": "2020-03-23", "fall": 0.383}, {"high": "2024-09-26", "low": "2025-02-28", "fall": 0.188}],
+            "in_bear": False, "high": "2024-09-26", "below_high": 0.009, "bull_from": "2020-03-23", "bull_years": 6.7,
+            "since_last_low_years": 1.8, "since_last_low": 0.222}
+    base["last_fall"] = base["falls"][-1]
+    w = " ".join(S.cycle_words(base))
+    assert "began at the low of 2020-03-23: 6.7 years ago** — longer than the 2–4 years" in w and "down 38.3%" in w
+    assert "stopped short of a bear market:** 2024-09-26 → 2025-02-28, down 18.8%." in w and "up 22.2% in 1.8 years" in w
+    assert "within the 2–4 years" in " ".join(S.cycle_words({**base, "bull_years": float(hi)})) and \
+        "within the 2–4 years" in " ".join(S.cycle_words({**base, "bull_years": float(lo)}))
+    assert "its initial phase" in " ".join(S.cycle_words({**base, "bull_years": lo - 0.1}))
+    assert "The index is in a bear market**: 21.0% below its high of 2020-01-17" in " ".join(S.cycle_words({**base, "in_bear": True, "below_high": 0.21}))
+    assert "at least 6.9 years old" in " ".join(S.cycle_words({**base, "bears": [], "bull_from": None, "bull_years": None}))
+    assert "stopped short" not in " ".join(S.cycle_words({**base, "falls": base["falls"][:1], "last_fall": base["falls"][0]}))
+    assert S.cycle_words(None) == ["No index history on file to date the market's cycle from."]
+
+
+# ---------------------------------------------------------------- §2 the P/E: shown, never a rule
+
+def priced(c, now=1000.0, then=500.0):
+    c.closes = [("2025-12-08", then * 0.9), ("2025-12-09", then), ("2025-12-10", then * 3), ("2026-12-08", now), ("2026-12-10", now * 3)]
+    return c
+
+
+def test_the_pe_is_the_last_close_over_four_quarters_of_eps():
+    c = priced(company())
+    four = sum(c.eps_q[q] for q in QUARTERS[-4:])
+    x = R.pe(c, AS_OF)                                                                        # 9 December: the close of the 8th
+    assert x["price_day"] == "2026-12-08" and x["price"] == 1000.0 and x["eps_4q"] == pytest.approx(four) and x["pe"] == pytest.approx(1000 / four)
+    assert x["pe_year_ago"] == pytest.approx(500 / sum(c.eps_q[q] for q in QUARTERS[-8:-4])) and x["why"] == ""
+    assert R.eps_4q(c, "Sep 2026")[0] == pytest.approx(four) and R.eps_4q(c, "Mar 2024") == (None, None)   # only two quarters before it
+    assert R.pe(company(), AS_OF)["pe"] is None and R.pe(company(), AS_OF)["why"] == "no price on file"
+    assert D.close_on(c, dt.date(2026, 12, 8)) == ("2026-12-08", 1000.0) and D.close_on(c, dt.date(2026, 12, 7)) == ("2025-12-10", 1500.0)
+    assert D.close_on(c, dt.date(2025, 12, 7)) is None
+    c.late_action = "2026-11-30"
+    assert R.pe(c, AS_OF)["pe"] is None and R.pe(c, AS_OF)["pe_year_ago"] is None and "2026-11-30" in R.pe(c, AS_OF)["why"]
+
+
+def test_the_pe_leaves_one_offs_out_and_has_none_on_a_loss_or_a_gap():
+    c = priced(company(exceptional=[0.0] * 12 + [40.0]))                                      # ₹40 crore of the latest quarter's profit is a one-off
+    reported = sum(c.eps_q[q] for q in QUARTERS[-4:])
+    x = R.pe(c, AS_OF)
+    assert x["eps_4q_reported"] == pytest.approx(reported) and x["eps_4q"] == pytest.approx(reported - 40.0 / SHARES)
+    assert x["pe"] == pytest.approx(1000 / (reported - 4.0))
+    assert R.eps_without_one_offs(c, "Jun 2026") == c.eps_q["Jun 2026"]
+    loss = priced(company())
+    for q in QUARTERS[-4:]:
+        loss.eps_q[q] = -1.0
+    x = R.pe(loss, AS_OF)
+    assert x["pe"] is None and x["why"] == "a loss over the four quarters to Sep 2026 (EPS ₹-4.00)" and x["pe_year_ago"] is not None
+    gap = priced(company())
+    gap.q = D.Series([q for q in QUARTERS if q != "Mar 2026"], {k: [v for q, v in zip(QUARTERS, vs) if q != "Mar 2026"] for k, vs in gap.q.lines.items()})
+    assert R.pe(gap, AS_OF)["pe"] is None and R.pe(gap, AS_OF)["why"] == "under four consecutive quarters of EPS on file"
+    lost_then = priced(company())
+    for q in QUARTERS[-8:-4]:
+        lost_then.eps_q[q] = -1.0
+    assert R.pe(lost_then, AS_OF)["pe_year_ago"] is None
+
+
+def test_the_pe_against_the_documents_ranges():
+    assert [R.pe_band(x) for x in (24.99, 25, 50, 50.01, 59.99, 60, 115, 115.01, None)] == \
+        ["under 25", "25–50", "25–50", "50–60", "50–60", "60–115", "60–115", "over 115", "none"]
+    assert K.PE_BEGIN == (25, 50) and K.PE_EXPANDED == (60, 115)
+
+
+def test_the_pe_never_decides_and_the_record_marks_its_wrong_uses():
+    import scan as S
+    dear = priced(company(), now=100000.0)                                                    # thousands of times earnings
+    r = S.judge(dear, peers(), AS_OF)
+    assert r["qualifies"] and r["pe"] > 1000 and r["pe_band"] == "over 115" and not r["pe_low_justified"]
+    assert not any(x["key"].startswith("pe") for x in r["checks"])                           # no rule reads it
+    assert r["kind"] == R.GROWTH_STOCK and r["profits_rising"] and not r["cyclical_slowdown"] and r["young"] is None
+    slow = S.judge(priced(company(annual_eps=years(0.30, 0.30, 0.14)), now=200.0), peers(), AS_OF)     # cheap, and annual growth slowing
+    assert slow["pe"] < 25 and slow["growth_slowing"] and slow["pe_low_justified"]
+    assert slow["annual_earlier"] == pytest.approx(0.30) and slow["annual_latest"] == pytest.approx(0.14)
+    cheap = S.judge(priced(company(), now=200.0), peers(), AS_OF)                             # cheap, with nothing decelerating
+    assert cheap["pe"] < 25 and not cheap["pe_low_justified"]
+    lower = S.judge(priced(company(eps_growth=[0.30] * 5 + [0.60, 0.60, 0.10, 0.10]), now=3000.0, then=2900.0), peers(), AS_OF)
+    assert lower["pe"] > 25 and lower["pe"] < lower["pe_year_ago"] and "decelerating" in lower["failed_core"] and lower["pe_low_justified"]
+    cyc = company(eps_growth=[0.30, 0.32, 0.35, 0.38, 0.40, 0.60, 0.50, 0.70, 0.45])
+    cyc.broad_industry = "Automobiles"
+    assert S.judge(priced(cyc), peers(), AS_OF)["cyclical_slowdown"] is True
+    assert S.judge(priced(company(eps_growth=[0.30, 0.32, 0.35, 0.38, 0.40, 0.60, 0.50, 0.70, 0.45])), peers(), AS_OF)["cyclical_slowdown"] is False
+    fall = S.judge(priced(company(eps_growth=[0.30] * 6 + [-0.05, 0.30, 0.30])), peers(), AS_OF)
+    assert fall["profits_rising"] is False                                                    # one of the four quarters was down
+
+
+def test_the_lowest_pe_of_an_industry_group():
+    import scan as S
+    mk = lambda sym, ind, pe: {"symbol": sym, "industry": ind, "pe": pe, "pe_lowest_in_group": False, "pe_group_n": 0, "pe_group_median": None}   # noqa: E731
+    rs = [mk("A", "Cement", 30.0), mk("B", "Cement", 12.0), mk("C", "Cement", 40.0), mk("D", "Cement", None),
+          mk("E", "Sugar", 8.0), mk("F", "Sugar", 9.0), mk("G", "", 1.0), mk("H", "Tea", 5.0), mk("I", "Tea", 5.0), mk("J", "Tea", 7.0)]
+    S.mark_lowest_pe(rs)
+    by_s = {r["symbol"]: r for r in rs}
+    assert [s for s, r in by_s.items() if r["pe_lowest_in_group"]] == ["B", "H"]              # Sugar has only two with a P/E; a tie goes by symbol
+    assert by_s["A"]["pe_group_n"] == 3 and by_s["A"]["pe_group_median"] == 30.0 and by_s["D"]["pe_group_n"] == 0 and by_s["E"]["pe_group_median"] is None
+    assert K.PE_GROUP_MIN == 3
+
+
 # ---------------------------------------------------------------- strengtheners
 
 def test_dilution_without_a_drastic_eps_rise():
@@ -420,6 +661,25 @@ def test_eval_re_works_a_qualifier_from_the_raw_lines():
     assert any("annual EPS" in w for w in EV.e9_recheck(flat))
     poor = company(equity=[4000.0, 4800.0, 5800.0, 7000.0, 8600.0, 10600.0])
     assert any("return on equity" in w for w in EV.e9_recheck(poor))
+    slowed = company(annual_eps=[20.0, 26.0, 33.0, 50.0, 75.0, 86.0])                        # +50%, +50%, then +14.7%
+    assert any("growth dropped" in w for w in EV.e9_recheck(slowed)) and not any("growth dropped" in w for w in EV.e9_recheck(company()))
+
+
+def test_eval_re_works_the_pe_and_the_kind():
+    import scan as S
+    EV = _ev()
+    c = priced(company(exceptional=[0.0] * 12 + [40.0]))
+    r = S.judge(c, peers(), AS_OF)
+    rows = [{"date": d, "close": str(x)} for d, x in c.closes]
+    assert EV.e10_pe(c, r, rows) == []
+    assert len(EV.e10_pe(c, {**r, "pe": r["pe"] * 1.01}, rows)) == 1                          # a P/E one percent off
+    assert len(EV.e10_pe(c, {**r, "pe": 1000.0 / r["eps_4q_reported"]}, rows)) == 1           # … or worked with the one-off left in
+    assert len(EV.e10_pe(c, r, [x for x in rows if x["date"] != "2026-12-08"])) == 1          # … or from another day's close
+    assert EV.e10_pe(c, {**r, "pe": None}, rows) == []
+    steel = {"broad_industry": "Ferrous Metals", "industry": "Iron & Steel"}
+    assert EV.e10_kind(steel, {"kind": "cyclical"}) == [] and len(EV.e10_kind(steel, {"kind": "growth"})) == 1
+    assert EV.e10_kind({"broad_industry": "Banks", "industry": "Private Sector Bank"}, {"kind": "other"}) == []
+    assert len(EV.e10_kind({"broad_industry": "Banks", "industry": "Private Sector Bank"}, {"kind": "cyclical"})) == 1
 
 
 def test_eval_adds_four_quarters_to_the_year():

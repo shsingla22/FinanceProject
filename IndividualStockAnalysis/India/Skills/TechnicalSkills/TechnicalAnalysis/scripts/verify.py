@@ -21,9 +21,12 @@ verify.py — checks of the last run (analyse.py) against things its own code di
   T9 closer looks    section 3 lists exactly the companies with a breakout in the ChartPattern skill's last month, and
                      section 4 exactly those whose earnings qualify or are one core rule short (recounted here from the
                      records, without the report's code); the volume a breakout needs is re-worked from the price files
+  T10 P/E, the low   the P/E on the day of every breakout re-worked by separate code — that day's close ÷ the four
+                     quarters whose results had a first tradable session by then, exceptional items out — and each
+                     stock's change since the market's last low re-worked from the bars
 
   python3 verify.py                → TECHNICAL_ANALYSIS_EVAL.md and _eval.json beside the report
-Exit code 1 when a hard check fails (T1, T2, T3, T5, T6, T7, T8 or T9).
+Exit code 1 when a hard check fails (T1, T2, T3, T5, T6, T7, T8, T9 or T10).
 """
 from __future__ import annotations
 
@@ -48,7 +51,9 @@ from skills import CP, EG, INDIA, load             # noqa: E402
 CAP = 25
 TOL = 1e-9
 P_KEYS = ("key", "stage", "qualifies", "pivot", "start_date", "end_date", "breakout_date", "failed_core", "depth")
-E_KEYS = ("latest", "eps_growth", "eps_kind", "sales_growth", "sales_kind", "qualifies", "failed_core", "hold", "_strong")
+E_KEYS = ("latest", "eps_growth", "eps_kind", "sales_growth", "sales_kind", "qualifies", "failed_core", "hold", "_strong",
+          "kind", "young", "cyclical_slowdown", "growth_slowing", "pe", "pe_year_ago", "pe_low_justified", "pe_lowest_in_group")
+PE_TOL = 0.005
 FILINGS = INDIA / "QuarterlyResults" / "NiftyTotalMarket" / "_result_filings.csv.gz"
 LATE_DAYS = 120
 
@@ -392,6 +397,57 @@ def t9_sections(recs: dict[str, dict], as_of: str, md: str | None = None, volume
     return {"breaking_out": len(want), "qualify": len(groups[0][3]), "one_short": len(groups[1][3]), "volumes": worked, "bad": bad}
 
 
+# ---------------------------------------------------------------- T10
+
+def pe_on(c, b, rec: dict, day: str) -> float | None:
+    """The P/E as it stood at the close of a day, worked here: the quarters whose results could first be traded on by
+    that day (the run from the first), the last four of them a year apart, each one's exceptional items taken out
+    in proportion to its profit; the day's close ÷ their EPS."""
+    if c.late_action:
+        return None
+    known = []
+    for x in rec["results"]:
+        if x["session"] is None or (x["session"] >= 0 and b.dates[x["session"]] > day):
+            break
+        known.append(x["quarter"])
+    four = known[-4:]
+    if len(four) < 4 or not 250 <= (EG.D.period_end(four[-1]) - EG.D.period_end(four[0])).days <= 290:
+        return None
+    total = 0.0
+    for q in four:
+        e, ex, pr = c.eps_q.get(q), c.q.get("Net Profit › Exceptional items AT", q), c.profit_for_eps(c.q, q)
+        if e is None:
+            return None
+        if ex and pr and abs(pr) >= EG.K.MIN_PROFIT_FOR_SHARES and (pr > 0) == (e > 0):
+            e -= e * ex / pr
+        total += e
+    return float(b.c[b.dates.index(day)]) / total if total > 0 else None
+
+
+def t10_pe(recs: dict[str, dict], as_of: str, low: str | None) -> dict:
+    bad, n, m = [], 0, 0
+    for s, r in recs.items():
+        if not r["price_history"]:
+            continue
+        with CP:
+            b = CP.D.load(s, as_of)
+        with EG:
+            c = EG.D.load_prices(EG.D.load(s))
+            for p in r["patterns"]:
+                day = p["breakout_date"] or p["end_date"]
+                mine, theirs = pe_on(c, b, r, day), p["link"].get("pe")
+                n += 1
+                if (mine is None) != (theirs is None) or (mine is not None and abs(mine / theirs - 1) > PE_TOL):
+                    bad.append(f"{s} {p['pattern']} {day}: P/E {theirs} in the run, {mine} worked again")
+        if low:
+            mine = float(b.c[-1] / b.c[next(i for i, d in enumerate(b.dates) if d >= low)] - 1) if b.dates[0] <= low else None
+            theirs = r.get("since_market_low")
+            m += mine is not None
+            if (mine is None) != (theirs is None) or (mine is not None and abs(mine - theirs) > 1e-9):
+                bad.append(f"{s}: {theirs} since the market's low in the run, {mine} worked again")
+    return {"patterns": n, "since_low": m, "bad": bad}
+
+
 # ---------------------------------------------------------------- run
 
 def evaluate() -> dict:
@@ -409,12 +465,13 @@ def evaluate() -> dict:
     return {"as_of": as_of, "run_at": record["meta"]["run_at"], "checked_at": dt.datetime.now().isoformat(timespec="seconds"),
             "t1": t1_coverage(recs, universe), "t2": t2_patterns(recs, as_of), "t3": t3_earnings(recs), "t4": t4_dates(recs),
             "t5": t5_lookahead(recs, days), "t6": t6_today(recs), "t7": t7_reactions(recs, index), "t8": t8_report(recs),
-            "t9": t9_sections(recs, as_of)}
+            "t9": t9_sections(recs, as_of),
+            "t10": t10_pe(recs, as_of, ((record["meta"].get("market_cycle") or {}).get("last_fall") or {}).get("low"))}
 
 
 def hard_fails(ev: dict) -> list[str]:
     out = []
-    for k, field in (("t1", "gaps"), ("t2", "diffs"), ("t3", "diffs"), ("t5", "bad"), ("t6", "bad"), ("t7", "bad"), ("t8", "bad"), ("t9", "bad")):
+    for k, field in (("t1", "gaps"), ("t2", "diffs"), ("t3", "diffs"), ("t5", "bad"), ("t6", "bad"), ("t7", "bad"), ("t8", "bad"), ("t9", "bad"), ("t10", "bad")):
         if ev[k].get(field):
             out.append(k.upper())
     return out
@@ -433,7 +490,7 @@ def _res(xs: list | None, skipped: str | None = None) -> str:
 
 
 def render(ev: dict) -> str:
-    t1, t2, t3, t4, t5, t6, t7, t8, t9 = (ev[f"t{i}"] for i in range(1, 10))
+    t1, t2, t3, t4, t5, t6, t7, t8, t9, t10 = (ev[f"t{i}"] for i in range(1, 11))
     how = t4["how"]
     routes = (f"; a named filing and a board meeting's outcome fall on the same day in {t4['routes_agree']:,} of {t4['both_routes']:,} quarters "
               f"that have both ({t4['routes_agree'] / t4['both_routes']:.1%})" if t4.get("both_routes") else "")
@@ -456,6 +513,8 @@ def render(ev: dict) -> str:
           f"| T8 the report | the report's counts and `_technical.csv` = a recount of the records | {_res(t8['bad'])} — {t8['both_qualify']} qualify on both |",
           f"| T9 the two closer looks | sections 3 and 4 list the right companies; the volume a breakout needs, worked again | {_res(t9['bad'])} — "
           f"{t9['breaking_out']} breaking out, {t9['qualify']} whose earnings qualify, {t9['one_short']} one rule short; {t9['volumes']:,} volumes re-worked |",
+          f"| T10 the P/E and the market's low | the P/E on each pattern's day and each stock's change since the market's low, worked again | {_res(t10['bad'])} — "
+          f"{t10['patterns']:,} patterns and {t10['since_low']:,} stocks re-worked |",
           ""]
     A_ += ["## T1 — gaps", ""] + _lines(t1["gaps"]) + [""]
     A_ += ["## T2 — patterns that differ from the ChartPattern skill's scan", ""] + ([f"- not checked: {t2['skipped']}"] if t2.get("skipped") else _lines(t2["diffs"])) + [""]
@@ -474,6 +533,7 @@ def render(ev: dict) -> str:
     A_ += ["## T7 — reactions that do not re-work", ""] + _lines(t7["bad"]) + [""]
     A_ += ["## T8 — the report against the records", ""] + _lines(t8["bad"]) + [""]
     A_ += ["## T9 — the two closer looks against the records and the price files", ""] + _lines(t9["bad"]) + [""]
+    A_ += ["## T10 — the P/E on a pattern's day and the change since the market's low, worked again", ""] + _lines(t10["bad"]) + [""]
     return "\n".join(A_)
 
 

@@ -47,6 +47,43 @@ ROE_SUPERIOR = 0.25            # DOCUMENT: "the really superior situations had R
 STABILITY_MAX = 0.10           # SKILL: "Stability of the past 3 years earnings" — log EPS of the last 4 years against
                                #        its straight-line trend: mean absolute deviation at most 0.10 (about ±10%)
 
+# ---------------------------------------------------------------- 2. the market cycle; growth, cyclical and turnaround stocks
+
+BULL_YEARS = (2, 4)            # DOCUMENT: "Most bull markets last 2-4 years and are followed by a bear market"
+BEAR_MARKET_FALL = 0.20        # SKILL: "a bear market" — the Nifty 500's closes down 20% or more from a high (the usual
+                               #        convention; the document gives no number)
+CORRECTION_FALL = 0.10         # SKILL: … and its falls of 10%+ are listed beside them, so a fall just short of 20% is seen
+MARKET_INDEX = "Nifty 500"
+LONG_INDEX_STORE = "Backtest2022to2025"   # the price store with the longer index history (from 2020), read before the main one
+# DOCUMENT: "Cyclical stocks like steel, chemicals, paper, rubber, autos and machinery". SKILL: the source's own
+# industry names for those six — a broad industry (all its industries), or one industry inside another broad industry.
+CYCLICAL_BROAD = ("Ferrous Metals",                                    # steel
+                  "Chemicals & Petrochemicals",                        # chemicals
+                  "Paper, Forest & Jute Products",                     # paper
+                  "Automobiles", "Auto Components", "Agricultural, Commercial & Construction Vehicles",   # autos
+                  "Industrial Manufacturing")                          # machinery
+CYCLICAL_INDUSTRIES = ("Iron & Steel Products",                        # steel
+                       "Rubber",                                       # rubber (tyres are under Auto Components)
+                       "Compressors, Pumps & Diesel Engines")          # machinery
+YOUNG_CYCLES = 2               # DOCUMENT: "Young growth stocks will typically dominate for atleast 2 bull market cycles".
+                               # SKILL: young = listed on NSE within 2 cycles of the longest usual bull market
+                               #        (2 × 4 = 8 years); the listing date stands in for the company's age
+# ---------------------------------------------------------------- 2. weeding out the losers
+
+SLOW_FROM = 0.25               # DOCUMENT: "YoY annual growth of 30% if drops to 10-15% that is a red flag". SKILL: the
+SLOW_TO_SHARE = 0.50           #        earlier rate (EPS compounded over the two years before the latest) was a growth
+                               #        stock's 25%+ (ANNUAL_MIN_GROWTH), and the latest year's growth is half of it or
+                               #        less (30% → 15%) and under that 25%
+WEED_OUT_SHARE = 0.80          # DOCUMENT: "Insisting on 3 years of earnings growth will help weed out 80% of the stocks" (shown)
+
+# ---------------------------------------------------------------- 2. P/E — shown, never a rule
+
+PE_BEGIN = (25, 50)            # DOCUMENT: "Beginning P/Es of most biggest winners ranged from 25-50"
+PE_EXPANDED = (60, 115)        # DOCUMENT: "and P/E expansion varied from 60-115"
+PE_QUARTERS = 4                # SKILL: P/E = the last close ÷ the EPS of the last four quarters
+PE_GROUP_MIN = 3               # SKILL: "the stock in an industry group with the lowest P/E" — named where at least 3
+                               #        companies of the industry have a P/E
+
 # ---------------------------------------------------------------- data
 
 SPLIT_RATIO_MIN = 1.5          # SKILL: a share count up 1.5x or more between two quarters, with a split or bonus of

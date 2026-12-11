@@ -16,7 +16,8 @@ from collections import Counter
 import connect as CN
 import settings as T
 import studies as ST
-from rows import co, eg, notes, sg
+from rows import co, eg, kind_txt, notes, pe_pair, pe_txt, sg
+from skills import EG
 from skills import CP
 
 # the EarningsGrowth skill's core rules: a short name for a table, and what each asks
@@ -33,6 +34,7 @@ E_RULES = {
     "eps_each_year": ("EPS each year", "EPS higher in each of the last 3 years"),
     "annual_growth": ("3-year growth", "EPS compounding 25%+ a year over 3 years"),
     "roe": ("ROE", "return on equity of 17%+"),
+    "growth_slowing": ("growth slowing", "the latest year's EPS growth not half (or less) of an earlier rate of 25%+"),
 }
 SHORT = ("passes every core chart rule", "one core chart rule short", "two short", "three or more short")
 TREND = {"uptrend": "in an uptrend (above its rising 30-week average)", "downtrend": "in a downtrend (below its falling 30-week average)",
@@ -160,6 +162,30 @@ def years_words(r: dict) -> str:
     return f"no 3-year EPS growth rate ({c['measured']})" if c else "no 3-year EPS growth rate"
 
 
+def kind_line(r: dict) -> str:
+    """The kind of stock and the P/E — the document's market-cycle and P/E passages — in one bullet point."""
+    e = r["earnings"]
+    k = {"growth": "a growth stock" + (f", young (listed {e['listed']})" if e["young"] else ""),
+         "cyclical": f"a cyclical ({r['industry']})" + (f" — **with the first hint of an earnings slowdown**: {e['slowdown_hint']}" if e["cyclical_slowdown"] else
+                                                        ", with no hint of an earnings slowdown in the latest quarter"),
+         "turnaround": f"a turnaround ({e['turnaround']})",
+         "other": "neither a growth stock nor a cyclical or turnaround"}[e["kind"]]
+    if e["pe"] is None:
+        p = f"no P/E ({e['pe_why'] or 'no price or EPS on file'})"
+    else:
+        b0, b1 = EG.K.PE_BEGIN
+        where = {f"under {b0}": f"under the {b0}–{b1} at which most of the biggest winners began", f"{b0}–{b1}": f"in the {b0}–{b1} at which most of the "
+                 "biggest winners began", f"over {EG.K.PE_EXPANDED[1]}": f"above the {EG.K.PE_EXPANDED[0]}–{EG.K.PE_EXPANDED[1]} the winners' P/Es expanded to",
+                 f"{EG.K.PE_EXPANDED[0]}–{EG.K.PE_EXPANDED[1]}": "in the range the winners' P/Es expanded to"}.get(e["pe_band"], f"above the {b0}–{b1} at "
+                                                                                                                  "which most of the biggest winners began")
+        p = f"P/E {pe_txt(e['pe'])}, {where}" + (f"; a year ago {pe_txt(e['pe_year_ago'])}" if e["pe_year_ago"] is not None else "")
+        if e["pe_lowest_in_group"]:
+            p += f"; **the lowest P/E of its industry** ({e['pe_group_n']} companies, median {pe_txt(e['pe_group_median'])}) — low for a reason"
+        if e["pe_low_justified"]:
+            p += "; **a lower P/E that the decelerating earnings explain**"
+    return f"- **Kind and P/E (shown, not judged):** {k}; {p}."
+
+
 def earnings_lines(r: dict) -> list[str]:
     """The EarningsGrowth skill's judgment of one company, as the bullet points of a write-up."""
     e = r["earnings"]
@@ -176,6 +202,7 @@ def earnings_lines(r: dict) -> list[str]:
         A.append(f"- **The last four quarters:** {q}.")
     if e["failed_core"]:
         A.append(f"- **What fails:** {e_failed(r)}.")
+    A.append(kind_line(r))
     return A
 
 
@@ -189,6 +216,8 @@ def at_breakout(r: dict, p: dict) -> str:
         if n is not None:
             s += (f"; the breakout came {plural(n, 'session')} after those results" + (" — **on the results**" if L["on_results"] else "")
                   + (" (the results date is an estimate)" if L["estimated"] else ""))
+        if L.get("pe") is not None:
+            s += f"; the P/E that day was {pe_txt(L['pe'])}"
     else:
         s = "no quarter with a year-earlier quarter was on file that day"
     nx = L.get("next_result")
@@ -236,10 +265,10 @@ def breakout_row(r: dict, p: dict) -> str:
     margin = f"{e['opm']:.0f}% · {e['opm_year_ago']:.0f}%" if e["opm"] is not None and e["opm_year_ago"] is not None else "—"
     due = r.get("next_results")
     n = len(p["failed_core"])
-    return (f"| {co(r)} | {r['group']} | {p['pattern']} | {p['breakout_date']}{' · **now**' if is_now(p) else ''} | {vol} | {CN.pc(o['now_vs_pivot'])} | "
+    return (f"| {co(r)} | {r['group']} | {kind_txt(r)} | {p['pattern']} | {p['breakout_date']}{' · **now**' if is_now(p) else ''} | {vol} | {CN.pc(o['now_vs_pivot'])} | "
             + ("**passes**" if p["qualifies"] else f"{n}: {keys(p['failed_core'])}" if n <= 2 else f"{n}") + " | "
             + ("**qualify**" if e["qualifies"] else "—" if not e["latest"] else ", ".join(e_rule(k) for k in e["failed_core"]) or "not judged") + " | "
-            f"{eg(r)} | {sg(r)} | {trend} | {margin} | {CN.pc(e['eps_cagr'])} | {CN.pc(e['roe'], False)} | "
+            f"{eg(r)} | {sg(r)} | {trend} | {margin} | {CN.pc(e['eps_cagr'])} | {CN.pc(e['roe'], False)} | {pe_txt(L.get('pe'))} · {pe_txt(e['pe'])} | "
             + ("yes" if L["on_results"] else "no") + " | " + (f"{due['quarter']} · {due['expected']}" if due else "—") + " |")
 
 
@@ -295,13 +324,14 @@ def breakouts_section(recs: list[dict]) -> list[str]:
           "The newest breakouts first; **now** marks those of the last " + f"{week} sessions. *Chart rules failed*: the core rules of the ChartPattern "
           "skill the breakout fails (named when one or two). *Earnings rules failed*: the core rules of the EarningsGrowth skill, by the short names "
           "of the table in 3.1. *EPS, last 3 quarters*: growth on the same quarter a year earlier, oldest first. *Margin*: the operating margin, "
-          "latest quarter · a year earlier. Each company's page has both skills' rules one by one.", "",
-          "| Company | Group | Pattern | Breakout | Volume that day vs normal | Last close vs pivot | Chart rules failed | Earnings rules failed | "
-          "EPS, latest quarter | Sales | EPS, last 3 quarters | Margin | EPS a year, 3 years | ROE | On the results | Next results |",
-          "|---|---|---|---|---:|---:|---|---|---:|---:|---|---|---:|---:|---|---|"]
+          "latest quarter · a year earlier. *Kind*: growth, cyclical, turnaround or other. *P/E*: on the day of the breakout · today — shown, "
+          "not judged. Each company's page has both skills' rules one by one.", "",
+          "| Company | Group | Kind | Pattern | Breakout | Volume that day vs normal | Last close vs pivot | Chart rules failed | Earnings rules failed | "
+          "EPS, latest quarter | Sales | EPS, last 3 quarters | Margin | EPS a year, 3 years | ROE | P/E then · now | On the results | Next results |",
+          "|---|---|---|---|---|---:|---:|---|---|---:|---:|---|---|---:|---:|---|---|---|"]
     A += [breakout_row(r, p) for r, p in bo]
     if not bo:
-        A.append("| None | | | | | | | | | | | | | | | |")
+        A.append("| None | | | | | | | | | | | | | | | | | |")
     return A + [""]
 
 
@@ -422,8 +452,8 @@ def chart_block(r: dict, phase: str | None) -> list[str]:
     e, due = r["earnings"], r.get("next_results")
     verdict = "earnings qualify" if e["qualifies"] else f"earnings one core rule short — {e_failed(r)}"
     head = [f"#### {co(r)}", "",
-            f"*{r['group']} · {r['industry']} · {verdict} · {e['latest']}: EPS {eg(r)}, {'revenue' if e['lender'] else 'sales'} {sg(r)}; {years_words(r)}; "
-            f"ROE {CN.pc(e['roe'], False)}; {e['strengtheners']} of {e['strengtheners_judged']} strengthening rules pass"
+            f"*{r['group']} · {r['industry']} · {kind_txt(r)} · {verdict} · {e['latest']}: EPS {eg(r)}, {'revenue' if e['lender'] else 'sales'} {sg(r)}; "
+            f"{years_words(r)}; ROE {CN.pc(e['roe'], False)}; P/E {pe_pair(r)}; {e['strengtheners']} of {e['strengtheners_judged']} strengthening rules pass"
             + (f" · next results {due['quarter']}, about {due['expected']}" if due else "") + "*", ""]
     if not r["price_history"]:
         return head + ["Too little price history for a chart.", ""]
@@ -432,7 +462,7 @@ def chart_block(r: dict, phase: str | None) -> list[str]:
 
 def chart_row(r: dict, rule: bool = False) -> str:
     """One company's chart in a row; with `rule`, the earnings rule it fails comes first."""
-    return f"| {co(r)} | {r['group']} | {r['industry']} | " + (f"{e_failed(r)} | " if rule else "") + _chart_cells(r)
+    return f"| {co(r)} | {r['group']} | {r['industry']} | {kind_txt(r)} | " + (f"{e_failed(r)} | " if rule else "") + f"{pe_pair(r)} | " + _chart_cells(r)
 
 
 def _chart_cells(r: dict) -> str:
@@ -461,12 +491,13 @@ def _counts(qs: list[dict]) -> list[str]:
 
 
 def _glance(qs: list[dict], rule: bool) -> list[str]:
-    A = ["| Company | Group | Industry | " + ("The earnings rule it fails | " if rule else "") + "EPS, latest quarter | Sales | Price trend | Below 52-week high | "
-         "Base forming | Pivot | Pivot above last close | Core chart rules the base fails | Latest breakout | Volume, last 2 weeks | A breakout needs (shares a day) |",
-         "|---|---|---|" + ("---|" if rule else "") + "---:|---:|---|---:|---|---:|---:|---|---|---:|---:|"]
+    A = ["| Company | Group | Industry | Kind | " + ("The earnings rule it fails | " if rule else "") + "P/E (a year ago) | EPS, latest quarter | Sales | Price trend | "
+         "Below 52-week high | Base forming | Pivot | Pivot above last close | Core chart rules the base fails | Latest breakout | Volume, last 2 weeks | "
+         "A breakout needs (shares a day) |",
+         "|---|---|---|---|" + ("---|" if rule else "") + "---:|---:|---:|---|---:|---|---:|---:|---|---|---:|---:|"]
     A += [chart_row(r, rule) for r in qs]
     if not qs:
-        A.append("| None |" + " |" * (14 if rule else 13))
+        A.append("| None |" + " |" * (16 if rule else 15))
     return A + [""]
 
 

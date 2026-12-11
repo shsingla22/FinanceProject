@@ -4,9 +4,9 @@
 
 **Chart:** Cup with handle: Handle forming for 18 sessions; pivot ₹1,024.00 is 7.8% above the last close ₹950.05. Does not qualify — fails clear uptrend, prior uptrend, vs market, rounded, base length, upper half, above 10wk, no wedge, handle drop, rs in base, rs recovery, rs outperform.
 
-**Earnings:** Sep 2026: EPS +52.3%, sales +31.4% on the same quarter a year earlier; EPS +32.9% a year over 3 years; return on equity 12.0%. Does not qualify — fails roe.
+**Earnings:** Sep 2026: EPS +52.3%, sales +31.4% on the same quarter a year earlier; EPS +32.9% a year over 3 years; return on equity 12.0%. Does not qualify — fails roe, growth slowing.
 
-**Together:** a pattern, but none that passes its core rules; the earnings are one core rule short of qualifying. Earnings ahead of the price.
+**Together:** a pattern, but none that passes its core rules; the latest quarter is strong, but the earnings fail more than one core rule. Earnings ahead of the price.
 
 ![price, patterns and earnings on one time axis](../charts/TECHNOE.png)
 
@@ -116,6 +116,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Civil Construction (Construction). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**A growth stock** — EPS compounded +32.9% a year over 3 years; not in a cyclical industry, and no loss turned to profit. "Three of the 4 big market winners were growth stocks."
+
+**Annual growth slowing — a red flag:** EPS +44.7% a year from Mar 2023 to Mar 2025, then +12.0% in Mar 2026 — half the earlier rate or less, and under 25%.
+
+**P/E 22.8** — the close of 2026-12-08 (₹950.05) ÷ the EPS of the four quarters to Sep 2026 (₹41.74); under the 25–50 at which most of the biggest winners began; a year ago 28.8. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -145,7 +153,7 @@ Industry: Civil Construction (Construction).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹13.62 against ₹8.94 in Sep 2025 — +52.3% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +52.3% | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -14.9%; Jun 2026 -31.5%; Sep 2026 +52.3% | ❌ **fail** |
@@ -165,6 +173,8 @@ Industry: Civil Construction (Construction).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 12.0% (Mar 2026: profit ₹474 cr on average equity ₹3,948 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 12.0% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.062 on average from its trend (trend +34.1% a year) | ✅ pass |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +44.7% a year from Mar 2023 to Mar 2025, then +12.0% in Mar 2026 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +32.9% a year over 3 years | ✅ pass |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/TECHNOE.md](../../EarningsGrowthAnalysis/companies/TECHNOE.md).*
 

@@ -50,6 +50,10 @@ reading (marked *Skill*; all are in `scripts/settings.py`).
 | Warnings under a pattern | "2 quarters of major earnings deceleration can be trouble"; "insist on sales growth and also earnings growth" | the EarningsGrowth skill's deceleration rule, and EPS up 25%+ with sales under 20%, for companies with a qualifying pattern |
 | Newer stocks | §12: "young growth stocks tend to enjoy fastest earnings between 5-10 years in business" | years since the NSE listing against the latest EPS growth and the 3-year rate |
 | Price trend and earnings trend | (both documents: buy strength confirmed by earnings) | the stock above a rising 30-week average (as the ChartPattern skill reads an index's phase) beside a strong latest quarter: both rising · earnings ahead · price ahead · neither |
+| The market cycle; growth, cyclical and turnaround stocks | *Earnings growth* §2: "Growth companies lead the initial phase of bull market … cyclical stocks … usually lack in initial bull market … three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround" | the EarningsGrowth skill's kind of each stock and its reading of the Nifty 500's cycle; here each stock's change since the market's last low by kind, and the year's breakouts by kind — each kind's share of the breakouts that rose 20%+ beside its share of all |
+| A cyclical's rally | "Rallies in cyclical stocks tend to be more short lived and falter on the first hint of recession or earnings slowdown" | a cyclical in an uptrend, or above the pivot of a breakout of the year, with that skill's first hint of a slowdown |
+| The P/E a move begins from | "Beginning P/Es of most biggest winners ranged from 25-50, and P/E expansion varied from 60-115. Primary consideration should be given to … earnings growth and not P/E" | the P/E on the day of each breakout — that day's close ÷ the EPS of the four quarters known that day — against what followed; the P/E since; earnings rising on a compressed P/E beside the chart. Shown: no rule reads it |
+| Annual growth slowing | "If the growth rates drop from the earlier rates that is a red flag" | the EarningsGrowth skill's core rule, listed under qualifying patterns |
 
 The studies count what happened in the one window on file — a year of patterns in one market. They are counts, not a
 backtest, and each table says how many cases it rests on (rows with fewer than 20 are marked).
@@ -75,7 +79,7 @@ python3 fetch_result_dates.py                # the days not yet read from NSE's 
 python3 fetch_result_dates.py --derive       # only work the dates out again from the filings on file (no network)
 
 cd ../Skills/TechnicalSkills/TechnicalAnalysis/scripts
-python3 -m pytest -q test_skill.py           # 75 tests, offline
+python3 -m pytest -q test_skill.py           # 83 tests, offline
 python3 analyse.py                           # every company → the report, a page and a chart each (about 4 minutes)
 python3 analyse.py --only TDPOWERSYS,RUBICON # just these pages and charts (the report still covers everyone)
 python3 verify.py                            # checks of the run (exit 1 on a hard failure)
@@ -89,7 +93,8 @@ Output, in `Analysis/NiftyTotalMarketAnalysis/TechnicalAnalysis/`:
 
 - `TECHNICAL_ANALYSIS_REPORT.md` — both verdicts side by side; where the two skills agree (both qualify; a qualifying
   pattern on strong earnings; earnings that qualify without a chart yet); the stocks breaking out, with their earnings;
-  the stocks whose earnings qualify or miss by one rule, with their charts; one section per connection; every company.
+  the stocks whose earnings qualify or miss by one rule, with their charts; one section per connection (among them the
+  market cycle by kind of stock, and the P/E a move begins from); every company with its kind and P/E.
 - `companies/{SYMBOL}.md` — the chart; the pattern and the earnings in sentences; each result and the price; price trend
   against earnings trend; every pattern of the year with the earnings known at the time; then the ChartPattern verdict
   (with the volume now and what a breakout will take) and the EarningsGrowth verdict, rule by rule.
@@ -99,21 +104,24 @@ Output, in `Analysis/NiftyTotalMarketAnalysis/TechnicalAnalysis/`:
 
 ## Testing
 
-- `scripts/test_skill.py` (75 tests, offline): the two skills loaded side by side without their same-named modules
+- `scripts/test_skill.py` (83 tests, offline): the two skills loaded side by side without their same-named modules
   colliding; the first tradable session for a filing before the close, at it, after it, on a weekend, with no time;
   the reaction arithmetic on made-up bars; the earnings as known after each quarter, on the EarningsGrowth skill's own
   made-up company; that a pattern is never read against a result announced after its breakout; the five-session
   boundary of *on the results*; each state and grade at its threshold; the counting of the studies (one base counted
   once, estimated dates left out); the dating of results from filings (each of the four routes, a postponed meeting, a
   newspaper copy, another quarter's filing); the two closer looks (which stocks are breaking out; the order of the
-  earnings qualifiers; the volume measures on made-up bars; what a breakout will take, at each of its edges); and one
+  earnings qualifiers; the volume measures on made-up bars; what a breakout will take, at each of its edges); the P/E
+  as it stood with only the quarters known; the change since the market's low; the breakouts by kind and by the P/E
+  they began from; cyclicals in a rally; and one
   run end to end on three companies, compared with the two skills' own output.
-- `evals/mutate.py` changes each number and each rule in turn (130 changes) in a copy of the scripts; a test fails on
+- `evals/mutate.py` changes each number and each rule in turn (172 changes) in a copy of the scripts; a test fails on
   every one.
 - `scripts/verify.py` checks a run against things its code did not decide: a page and a chart for every company; the
   patterns equal the ChartPattern skill's last scan and the earnings the EarningsGrowth skill's; every dated result
   falls after its quarter's end and in order; no pattern is read against a result not yet announced (re-worked from
   the announcement times by separate code); today's view equals the EarningsGrowth record; each price reaction
-  re-worked from the bars; the report's counts against a recount; and that the two closer looks list the right
-  companies, with the volume a breakout needs re-worked from the price files.
+  re-worked from the bars; the report's counts against a recount; that the two closer looks list the right
+  companies, with the volume a breakout needs re-worked from the price files; and the P/E on every pattern's day and
+  each stock's change since the market's low, re-worked by separate code.
 - The chart's two growth colours are checked as a pair for colour-blind separation (`evals/palette.txt`).

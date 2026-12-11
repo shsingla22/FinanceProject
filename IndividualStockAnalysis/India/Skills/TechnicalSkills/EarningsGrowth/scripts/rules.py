@@ -6,13 +6,15 @@ quarter, compare it with the same quarter of the last year to avoid cyclicity".
 """
 from __future__ import annotations
 
+import datetime as dt
 import math
 from dataclasses import dataclass
 
 import config as K
-from data import Company, year_before
+from data import Company, close_on, period_end, year_before
 
 G1, G2 = "Quarterly (§1)", "Annual (§2)"
+G3, G4 = "Market cycle (§2)", "Weeding out (§2)"
 
 
 @dataclass
@@ -468,6 +470,219 @@ def stability(c: Company) -> Check:
                  mad <= K.STABILITY_MAX, False, mad)
 
 
+# ---------------------------------------------------------------- §2 weeding out the losers
+
+def annual_rates(c: Company) -> tuple[float | None, float | None, str]:
+    """(the earlier rate, the latest year's growth, how): the earlier rate is EPS compounded over the two years before
+    the latest year; None where a loss leaves no rate."""
+    ys = annual_eps(c)
+    if len(ys) < K.ANNUAL_YEARS + 1:
+        return None, None, f"only {len(ys)} consecutive year(s) of EPS on file"
+    (y0, e0), (y2, e2), (y3, e3) = ys[0], ys[-2], ys[-1]
+    if e0 <= 0 or e2 <= 0:
+        return None, None, f"a loss in {y0 if e0 <= 0 else y2}: no earlier growth rate to drop from"
+    earlier = (e2 / e0) ** (1 / (len(ys) - 2)) - 1
+    latest = e3 / e2 - 1
+    return earlier, latest, f"EPS {pct(earlier)} a year from {y0} to {y2}, then {pct(latest)} in {y3}"
+
+
+def growth_slowing(c: Company) -> Check:
+    rule = ("A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop "
+            "from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%).")
+    earlier, latest, how = annual_rates(c)
+    if earlier is None:
+        return _na("growth_slowing", G4, rule, how)
+    if earlier < K.SLOW_FROM:
+        return Check("growth_slowing", G4, rule, f"{how} — the earlier rate was under 25%: no growth stock's rate to drop from",
+                     True, True, latest - earlier)
+    red = latest < K.ANNUAL_MIN_GROWTH and latest <= earlier * K.SLOW_TO_SHARE
+    return Check("growth_slowing", G4, rule, how + (" — half the earlier rate or less, and under 25%" if red else ""),
+                 not red, True, latest - earlier)
+
+
+# ---------------------------------------------------------------- §2 the market cycle: growth, cyclical and turnaround stocks
+
+GROWTH_STOCK, CYCLICAL, TURNAROUND_STOCK, OTHER = "growth", "cyclical", "turnaround", "other"
+
+
+def is_cyclical(c: Company) -> bool:
+    """One of the industries the document names as cyclical (steel, chemicals, paper, rubber, autos, machinery)."""
+    return c.broad_industry in K.CYCLICAL_BROAD or c.industry in K.CYCLICAL_INDUSTRIES
+
+
+def turnaround(c: Company) -> str:
+    """Where the company's earnings turned from a loss to a profit ('' when they did not): the latest quarter against
+    the same quarter a year earlier, or a loss in one of the three years before the latest year's profit."""
+    p = latest(c)
+    if p and yoy(c, c.eps_q, p)[1] == TURNAROUND:
+        return f"a loss in {year_before(p)}, a profit in {p}"
+    ys = annual_eps(c)
+    losses = [y for y, e in ys[:-1] if e <= 0]
+    if losses and ys[-1][1] > 0:
+        return f"a loss in {losses[-1]}, a profit in {ys[-1][0]}"
+    return ""
+
+
+def kind(c: Company) -> str:
+    """Growth, cyclical, turnaround or other: a cyclical by its industry; else a turnaround by a loss turned to profit;
+    else a growth stock when its EPS has compounded 25%+ a year over 3 years; else other."""
+    if is_cyclical(c):
+        return CYCLICAL
+    if turnaround(c):
+        return TURNAROUND_STOCK
+    g, _ = eps_cagr(c)
+    return GROWTH_STOCK if g is not None and g >= K.ANNUAL_MIN_GROWTH else OTHER
+
+
+def growth_stock(c: Company) -> Check:
+    rule = ("Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in "
+            "cyclical stocks tend to be more short-lived).")
+    k = kind(c)
+    if k == CYCLICAL:
+        return Check("growth_stock", G3, rule, f"a cyclical: {c.industry or c.broad_industry}", False, False)
+    if k == TURNAROUND_STOCK:
+        return Check("growth_stock", G3, rule, f"a turnaround: {turnaround(c)}", False, False)
+    g, how = eps_cagr(c)
+    if g is None:
+        return _na("growth_stock", G3, rule, how, False)
+    return Check("growth_stock", G3, rule, f"EPS compounded {pct(g)} a year over 3 years"
+                 + ("" if k == GROWTH_STOCK else " — under the 25% of a growth stock"), k == GROWTH_STOCK, False, g)
+
+
+def slowdown_hint(c: Company) -> str:
+    """The first hint of an earnings slowdown ('' when there is none): the latest quarter's EPS lower than a year
+    earlier, or its growth below both the quarter before's and the average of the three before."""
+    gs = eps_growths(c)
+    if not gs:
+        return ""
+    p, g, k = gs[-1]
+    if k == LOSS or (k == GROWTH and g < 0):
+        return f"{p} EPS {describe(g, k)} on a year earlier"
+    prior = [x for _, x, kk in gs[-4:-1] if kk == GROWTH]
+    if k != GROWTH or len(gs) < 2 or gs[-2][2] != GROWTH or not prior:
+        return ""
+    avg = sum(prior) / len(prior)
+    if g < gs[-2][1] and g < avg:
+        return (f"{p} EPS growth {pct(g)}, below {pct(gs[-2][1])} the quarter before"
+                + (f" and the {pct(avg)} average of the {len(prior)} before" if len(prior) > 1 else ""))
+    return ""
+
+
+def young(c: Company, as_of: dt.date) -> bool | None:
+    """Listed on NSE within two of the longest usual bull markets (2 × 4 years); None without a listing date."""
+    if c.listed is None:
+        return None
+    return (as_of - c.listed).days <= K.YOUNG_CYCLES * K.BULL_YEARS[1] * 365.25
+
+
+def market_cycle(closes: dict[str, float], as_of: dt.date) -> dict | None:
+    """Where the market index stands in its cycle, from its closes to a day: its bear markets (falls of 20%+ from a
+    high), whether it is in one now, the low the present advance began from and its age in years, and every fall of
+    10%+ — so that a fall just short of a bear market is seen."""
+    days = [d for d in sorted(closes) if d <= as_of.isoformat()]
+    if len(days) < 2:
+        return None
+    age = lambda d: (as_of - dt.date.fromisoformat(d)).days / 365.25                  # noqa: E731
+    bears, falls = [], []
+    in_bear, hi, hi_d, lo, lo_d = False, closes[days[0]], days[0], closes[days[0]], days[0]
+    bull_from: str | None = None                       # None: the advance was under way when the history begins
+    peak, peak_d, worst, worst_d = hi, hi_d, 0.0, None
+    for d in days:
+        x = closes[d]
+        # falls of 10%+ from each high to the low before the next high
+        if x > peak:
+            if worst >= K.CORRECTION_FALL:
+                falls.append({"high": peak_d, "low": worst_d, "fall": worst})
+            peak, peak_d, worst, worst_d = x, d, 0.0, None
+        elif 1 - x / peak > worst:
+            worst, worst_d = 1 - x / peak, d
+        # bear markets
+        if not in_bear:
+            if x > hi:
+                hi, hi_d = x, d
+            if x <= hi * (1 - K.BEAR_MARKET_FALL):
+                in_bear, lo, lo_d = True, x, d
+                bears.append({"high": hi_d, "low": d, "fall": 1 - x / hi, "bull_years": None if bull_from is None else
+                              (dt.date.fromisoformat(hi_d) - dt.date.fromisoformat(bull_from)).days / 365.25})
+        else:
+            if x < lo:
+                lo, lo_d = x, d
+                bears[-1].update(low=d, fall=1 - x / hi)
+            if x >= lo * (1 + K.BEAR_MARKET_FALL):
+                in_bear, bull_from, hi, hi_d = False, lo_d, x, d
+    if worst >= K.CORRECTION_FALL:
+        falls.append({"high": peak_d, "low": worst_d, "fall": worst})
+    last = closes[days[-1]]
+    out = {"from": days[0], "to": days[-1], "bears": bears, "falls": falls, "in_bear": in_bear, "high": hi_d,
+           "below_high": 1 - last / (hi if not in_bear else closes[bears[-1]["high"]]),
+           "bull_from": None if in_bear else bull_from, "bull_years": None if in_bear or bull_from is None else age(bull_from),
+           "history_years": age(days[0])}
+    recent = falls[-1] if falls else None
+    out["last_fall"] = recent
+    out["since_last_low_years"] = age(recent["low"]) if recent else None
+    out["since_last_low"] = last / closes[recent["low"]] - 1 if recent else None
+    return out
+
+
+# ---------------------------------------------------------------- §2 P/E — shown, never a rule
+
+def eps_without_one_offs(c: Company, q: str) -> float | None:
+    """A quarter's EPS with exceptional items (after tax) taken out — "eliminate any one offs from the earnings" — on
+    the same share count as the reported EPS; the reported EPS where the source gives no exceptional items."""
+    e, pr, ex = c.eps_q.get(q), c.profit_for_eps(c.q, q), c.q.get("Net Profit › Exceptional items AT", q)
+    if e is None or not ex or pr is None or abs(pr) < K.MIN_PROFIT_FOR_SHARES or (pr > 0) != (e > 0):
+        return e
+    return e * (pr - ex) / pr
+
+
+def eps_4q(c: Company, end: str) -> tuple[float | None, float | None]:
+    """(without one-offs, as reported): the EPS of the four quarters ending with a quarter; None unless all four are
+    on file and a year apart."""
+    qs = c.quarters
+    if end not in qs:
+        return None, None
+    four = qs[max(0, qs.index(end) - K.PE_QUARTERS + 1):qs.index(end) + 1]
+    if len(four) < K.PE_QUARTERS or not 250 <= (period_end(four[-1]) - period_end(four[0])).days <= 290:
+        return None, None
+    if any(c.eps_q.get(q) is None for q in four):
+        return None, None
+    return sum(eps_without_one_offs(c, q) for q in four), sum(c.eps_q[q] for q in four)
+
+
+def pe(c: Company, as_of: dt.date) -> dict:
+    """The P/E — the last close ÷ the EPS of the last four quarters, one-offs taken out — today and a year ago (the
+    close of a year ago ÷ the four quarters ending a year before the latest), with why where there is none."""
+    out = {"pe": None, "pe_year_ago": None, "eps_4q": None, "eps_4q_reported": None, "price": None, "price_day": None, "why": ""}
+    p = latest(c)
+    now = close_on(c, as_of)
+    if p is None or now is None:
+        out["why"] = "no quarter to judge" if p is None else "no price on file"
+        return out
+    out["price_day"], out["price"] = now
+    e, reported = eps_4q(c, p)
+    out["eps_4q"], out["eps_4q_reported"] = e, reported
+    if c.late_action:
+        out["why"] = f"a split or bonus on {c.late_action}, after the latest quarter: its EPS may not be on today's shares"
+    elif e is None:
+        out["why"] = "under four consecutive quarters of EPS on file"
+    elif e <= 0:
+        out["why"] = f"a loss over the four quarters to {p} (EPS {money(e)})"
+    else:
+        out["pe"] = now[1] / e
+    then, e_then = close_on(c, as_of - dt.timedelta(days=365)), eps_4q(c, year_before(p))[0]
+    if not c.late_action and then is not None and e_then is not None and e_then > 0:
+        out["pe_year_ago"] = then[1] / e_then
+    return out
+
+
+def pe_band(x: float | None) -> str:
+    """Where a P/E sits against the document's figures."""
+    if x is None:
+        return "none"
+    (b0, b1), (x0, x1) = K.PE_BEGIN, K.PE_EXPANDED
+    return (f"under {b0}" if x < b0 else f"{b0}–{b1}" if x <= b1 else f"{b1}–{x0}" if x < x0 else f"{x0}–{x1}" if x <= x1 else f"over {x1}")
+
+
 # ---------------------------------------------------------------- every rule, on one company
 
 def checks(c: Company, group: Check | None = None, as_of=None) -> list[Check]:
@@ -475,7 +690,7 @@ def checks(c: Company, group: Check | None = None, as_of=None) -> list[Check]:
            pat_vs_sales(c), no_dilution(c), accelerating(c), sales_growth(c), both_accelerating(c), decelerating(c)]
     if group is not None:
         out.append(group)
-    out += [eps_each_year(c), annual_growth(c), roe_check(c), roe_superior(c), stability(c)]
+    out += [eps_each_year(c), annual_growth(c), roe_check(c), roe_superior(c), stability(c), growth_slowing(c), growth_stock(c)]
     return out
 
 
@@ -530,4 +745,38 @@ METHOD = [
     ("§2 Superior situations: ROE of 25–50%", "Strengthens: ≥ 25%"),
     ("§2 Stability of the past 3 years' earnings",
      "Strengthens: log EPS of the last 4 years within 0.10 on average of its straight-line trend (Skill)"),
+    ("§2 Most bull markets last 2–4 years and are followed by a bear market",
+     "Shown: the Nifty 500's bear markets (closes down 20%+ from a high — Skill) and falls of 10%+ since 2020, and the age "
+     "of the present advance"),
+    ("§2 Growth companies lead the initial phase of a bull market; three of the 4 big winners were growth stocks, one in "
+     "four a cyclical or turnaround",
+     "Strengthens: a growth stock — not in a cyclical industry, no loss turned to profit, EPS compounding 25%+ a year. "
+     "Every company is marked growth, cyclical, turnaround or other"),
+    ("§2 Cyclical stocks like steel, chemicals, paper, rubber, autos and machinery",
+     "Marked by the source's industry: Ferrous Metals, Iron & Steel Products; Chemicals & Petrochemicals; Paper, Forest & "
+     "Jute Products; Rubber; Automobiles, Auto Components, Agricultural, Commercial & Construction Vehicles; Industrial "
+     "Manufacturing, Compressors, Pumps & Diesel Engines (Skill: the mapping)"),
+    ("§2 Rallies in cyclical stocks falter on the first hint of recession or earnings slowdown",
+     "Marked on a cyclical: the latest quarter's EPS lower than a year earlier, or its growth below both the quarter "
+     "before's and the average of the three before (Skill). The price is not read here"),
+    ("§2 Young growth stocks dominate for at least 2 bull market cycles",
+     "Marked: a growth stock listed on NSE within 8 years (2 cycles of up to 4 years; the listing date stands in for age)"),
+    ("§2 Insisting on 3 years of earnings growth will weed out 80% of the stocks",
+     "The rule above (EPS up in each of the last 3 years); the share it weeds out here is shown beside the document's 80%"),
+    ("§2 If the growth rates drop from the earlier rates that is a red flag (30% dropping to 10–15%)",
+     "Core: fails when EPS compounded 25%+ a year over the two years before the latest and the latest year's growth is "
+     "half that rate or less and under 25% (Skill: half, from the example)"),
+    ("§2 Beginning P/Es of most of the biggest winners ranged from 25–50; P/E expansion to 60–115",
+     "Shown: P/E = the last close ÷ the EPS of the last four quarters, today and a year ago, and which of the document's "
+     "ranges it is in"),
+    ("§2 Primary consideration should be given to earnings growth and not P/E; not buying at 25–50 times earnings "
+     "eliminates the biggest winners", "The P/E is never a rule: no company passes or fails on it. The qualifiers a P/E "
+     "limit of 25 would drop are counted"),
+    ("§2 A low P/E with a material deceleration of earnings is justified (Gillette, Coca-Cola in 1998)",
+     "Marked: a P/E under 25, or lower than a year ago, on a company with a major deceleration (one or two quarters) or "
+     "annual growth slowing"),
+    ("§2 Buying the stock with the lowest P/E in an industry group is a wrong use: the difference is for a reason",
+     "Marked: the lowest P/E of an industry with 3+ companies that have one; the report sets each beside the core rules it fails"),
+    ("§2 Cyclical stocks usually have lower P/E; high P/Es signal a bull market",
+     "Shown: the median P/E of cyclical, growth and all companies, today and a year ago"),
 ]

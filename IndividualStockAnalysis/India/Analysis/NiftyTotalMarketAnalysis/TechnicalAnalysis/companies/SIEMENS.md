@@ -4,7 +4,7 @@
 
 **Chart:** Double bottom: Right side of the W forming for 72 sessions; pivot ₹3,954.30 is 7.0% above the last close ₹3,696.10. Does not qualify — fails second bottom, rs in base, rs outperform.
 
-**Earnings:** Sep 2026: EPS +3.8%, sales +17.0% on the same quarter a year earlier; EPS +10.9% a year over 3 years; return on equity 14.7%. Does not qualify — fails eps latest, excl one offs, pat vs sales, sales growth, eps each year, annual growth, roe.
+**Earnings:** Sep 2026: EPS +3.8%, sales +17.0% on the same quarter a year earlier; EPS +10.9% a year over 3 years; return on equity 14.7%. Does not qualify — fails eps latest, excl one offs, pat vs sales, sales growth, eps each year, annual growth, roe, growth slowing.
 
 **Together:** a pattern, but none that passes its core rules; the latest quarter is not strong. Neither rising.
 
@@ -114,6 +114,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Heavy Electrical Equipment (Electrical Equipment). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**Neither a growth stock nor a cyclical or turnaround** — EPS compounded +10.9% a year over 3 years — under the 25% of a growth stock.
+
+**Annual growth slowing — a red flag:** EPS +32.7% a year from Sep 2022 to Sep 2024, then -22.5% in Sep 2025 — half the earlier rate or less, and under 25%.
+
+**P/E 86.3** — the close of 2026-12-08 (₹3,696.10) ÷ the EPS of the four quarters to Sep 2026 (₹42.85 with exceptional items taken out; ₹92.50 as reported); in the range the winners' P/Es expanded to; a year ago 68.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -143,7 +151,7 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹14.14 against ₹13.62 in Sep 2025 — +3.8% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +3.8% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -36.4%; Jun 2026 +406.6%; Sep 2026 +3.8% | ❌ **fail** |
@@ -163,6 +171,8 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 14.7% (Sep 2025: profit ₹2,104 cr on average equity ₹14,292 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 14.7% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.124 on average from its trend (trend +13.4% a year) | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +32.7% a year from Sep 2022 to Sep 2024, then -22.5% in Sep 2025 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +10.9% a year over 3 years — under the 25% of a growth stock | ❌ **fail** |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/SIEMENS.md](../../EarningsGrowthAnalysis/companies/SIEMENS.md).*
 

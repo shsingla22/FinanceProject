@@ -4,7 +4,7 @@
 
 **Chart:** Base on top of base: Breakout on 2026-09-22 over the pivot ₹356.95 on volume +378.5% vs normal; last close ₹344.55, -3.5% from the pivot (the same base also meets the flat base rules). Qualifies — every core rule passes.
 
-**Earnings:** Sep 2026: EPS -20.9%, sales +17.0% on the same quarter a year earlier; EPS +22.2% a year over 3 years; return on equity 14.8%. Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, sales growth, group, annual growth, roe.
+**Earnings:** Sep 2026: EPS -20.9%, sales +17.0% on the same quarter a year earlier; EPS +22.2% a year over 3 years; return on equity 14.8%. Does not qualify — fails eps latest, excl one offs, margin steady, pat vs sales, sales growth, group, annual growth, roe, growth slowing.
 
 **Together:** a qualifying base on top of base (breakout 2026-09-22); the latest quarter is not strong. Price ahead of the earnings.
 
@@ -122,6 +122,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Port & Port services (Transport Infrastructure). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**Neither a growth stock nor a cyclical or turnaround** — EPS compounded +22.2% a year over 3 years — under the 25% of a growth stock.
+
+**Annual growth slowing — a red flag:** EPS +34.3% a year from Mar 2023 to Mar 2025, then +1.3% in Mar 2026 — half the earlier rate or less, and under 25%.
+
+**P/E 50.2** — the close of 2026-12-08 (₹344.55) ÷ the EPS of the four quarters to Sep 2026 (₹6.86 with exceptional items taken out; ₹6.55 as reported); above the 25–50 at which most of the biggest winners began; a year ago 35.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -151,7 +159,7 @@ Industry: Port & Port services (Transport Infrastructure).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.36 against ₹1.72 in Sep 2025 — -20.9% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -20.9% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -18.1%; Jun 2026 -18.6%; Sep 2026 -20.9% | ❌ **fail** |
@@ -171,6 +179,8 @@ Industry: Port & Port services (Transport Infrastructure).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 14.8% (Mar 2026: profit ₹1,523 cr on average equity ₹10,287 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 14.8% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.078 on average from its trend (trend +23.0% a year) | ✅ pass |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +34.3% a year from Mar 2023 to Mar 2025, then +1.3% in Mar 2026 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +22.2% a year over 3 years — under the 25% of a growth stock | ❌ **fail** |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/JSWINFRA.md](../../EarningsGrowthAnalysis/companies/JSWINFRA.md).*
 

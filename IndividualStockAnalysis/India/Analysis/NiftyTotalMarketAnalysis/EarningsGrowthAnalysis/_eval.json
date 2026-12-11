@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-11",
  "companies": 1254,
  "E1": {
   "quarters": [],
@@ -1192,7 +1192,7 @@
    "6:Jun 2024..Sep 2026": 1
   }
  },
- "E9_scan_as_of": "2026-12-09",
+ "E9_scan_as_of": "2026-12-11",
  "E9_checked": [
   "APOLLOHOSP",
   "BSE",
@@ -1203,7 +1203,6 @@
   "KALYANKJIL",
   "LLOYDSME",
   "LUMAXTECH",
-  "NATIONALUM",
   "NETWEB",
   "PNGJL",
   "QPOWER",
@@ -1212,22 +1211,28 @@
   "SIGNATURE",
   "SKYGOLD",
   "SOLARINDS",
-  "TARIL",
   "TDPOWERSYS",
   "TVSMOTOR",
   "VIJAYA",
   "ADVAIT",
   "EBGNG",
   "MACPOWER",
-  "NDRAUTO",
   "SHRINGARMS",
   "SPECTRUM",
   "SSRETAIL",
-  "TINNARUBR",
   "TVSHLTD"
  ],
  "E9": {},
  "E9_reviewed": {},
+ "E10_pe_checked": 1127,
+ "E10_kinds": {
+  "other": 583,
+  "cyclical": 255,
+  "growth": 271,
+  "turnaround": 145
+ },
+ "E10": {},
+ "E10_reviewed": {},
  "reviewed_notes": {
   "E6 ASTERDM": "Read 2026-12-09: the merger of Quality Care India took effect on 1 July 2026; 35.36 crore new shares were allotted to QCIL's holders on 13 July 2026 (977 for 1,000), taking the count from about 51.8 to 87.2 crore \u2014 the 1.68x jump in profit \u00f7 EPS between Mar and Sep 2026. Shares issued, not a split: EPS per share is right as given, and the dilution is real (the no-dilution rule should and does see it).",
   "E6 COHANCE": "Read 2026-12-09: Suven Pharmaceuticals merged with Cohance Lifesciences from 1 May 2025 (record date 8 May 2025, 11 Suven shares for 295 Cohance) and took its name; the issue to Cohance's holders is the 1.51x jump between Mar and Jun 2025. Shares issued, not a split: EPS per share is right as given."

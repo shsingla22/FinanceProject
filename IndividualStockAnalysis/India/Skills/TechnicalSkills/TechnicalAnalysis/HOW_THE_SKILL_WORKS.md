@@ -212,6 +212,57 @@ below it and it lower; else **sideways**. Beside a strong latest quarter this gi
 both rising*; *earnings ahead of the price* (a strong quarter the price trend does not show — where a base may be
 forming); *price ahead of the earnings*; *neither*.
 
+### 8. The market cycle: growth, cyclical and turnaround stocks
+
+*Earnings growth* (the passages added to §2): "Most bull markets last 2-4 years and are followed by a bear market.
+Growth companies lead the initial phase of bull market … Cyclical stocks like steel, chemicals, paper, rubber, autos
+and machinery usually lack in initial bull market … Three of the 4 big market winners were growth stocks, one in four
+was a cyclical or turnaround. Rallies in cyclical stocks tend to be more short lived and falter on the first hint of
+recession or earnings slowdown."
+
+The EarningsGrowth skill marks every company a **growth stock, a cyclical, a turnaround or other**, and reads the
+**Nifty 500's cycle** (bear markets as falls of 20%+ from a high; every fall of 10%+; the age of the present advance)
+— see its `HOW_THE_SKILL_WORKS.md`. Both are taken as they are. What this skill adds is the price:
+
+- **Since the market's last low.** `connect.since_low`: each stock's change from the close of the day the Nifty 500
+  made the low of its last fall of 10%+ to the last close (no figure for a stock not on file that early). The report
+  gives the median by kind, with the share of each kind in an uptrend today and with a qualifying pattern in the year,
+  and says which of growth stocks and cyclicals has led since the low.
+- **The year's breakouts by kind** (`studies.kind_study`): the same outcome table as connection 1, by kind; and each
+  kind's share of the breakouts that rose 20%+ above the pivot beside its share of all breakouts — the document's
+  "three of 4".
+- **Cyclicals in a rally with the first hint of a slowdown.** A *rally*: the stock in an uptrend, or above the pivot
+  of a breakout of the year. The *hint* is the EarningsGrowth skill's: the latest quarter's EPS lower than a year
+  earlier, or its growth below both the quarter before's and the average of the three before.
+- **Young growth stocks** (a growth stock listed within 8 years) with a pattern that qualifies or is one rule short.
+
+### 9. The P/E a move begins from
+
+"Beginning P/Es of most biggest winners ranged from 25-50, and P/E expansion varied from 60-115. Primary
+consideration should be given to rate of increase of earnings (earnings growth) and not P/E."
+
+The EarningsGrowth skill's P/E is a close ÷ the EPS of the last four quarters with exceptional items taken out, and no
+rule reads it. Here it is worked **as it stood on a day**: `results.pe_known(c, k, close)` is that skill's own
+four-quarter EPS on the company with only its first *k* quarters — those announced by the day (the same truncation as
+the earnings known on a day) — under that day's close. Each pattern carries the P/E on its breakout day (a base still
+forming: today's). There is none on a loss over the four quarters known, with under four known, or where a split fell
+after the latest quarter.
+
+- **Breakouts by the P/E they began from** (`studies.pe_study`): the outcome table by the document's ranges — under
+  25, 25–50, 50–60, 60–115, over 115, none.
+- **P/E expansion**: for each company whose price stands 20%+ above the pivot of a breakout of the year, the P/E at
+  its earliest such breakout beside the P/E today; their medians, and the share for which it is higher.
+- **Earnings rising, the P/E compressed — and the chart**: the EarningsGrowth skill's list (EPS up in each of the last
+  four quarters, a strong latest quarter, a P/E lower than a year ago: "it compresses the P/E ratio of the stocks to
+  the extent that it attracts institutions") with each company's price trend and the base it is forming.
+- **The two wrong uses under a qualifying pattern**: a low P/E that decelerating earnings explain, and the lowest P/E
+  of an industry group — the EarningsGrowth skill's marks, for the companies with a qualifying pattern.
+
+The same skill's **annual growth slowing** — a core earnings rule: EPS compounding 25%+ a year over the two years
+before the latest, then half that rate or less — is carried in every table of failed earnings rules and listed with
+the other warnings under a qualifying pattern. It is judged on the annual figures as they stand today, not as of each
+day.
+
 ## The two closer looks
 
 Sections 3 and 4 of the report take what one skill finds and read it with the other (`scripts/focus.py`, from the
@@ -286,7 +337,7 @@ beyond is written at the edge. The two growth colours were checked as a pair for
 
 Three layers, as in the other two skills.
 
-**Tests** — `scripts/test_skill.py`, 75 offline tests:
+**Tests** — `scripts/test_skill.py`, 83 offline tests:
 
 - *the loader*: each skill keeps its own `config`, `data`, `rules`; nesting and leaving restore what was there;
 - *first tradable session*: 13:26 → that day; 15:29:59 → that day; 15:30:00 and 17:11 → the next; a Saturday → Monday;
@@ -311,13 +362,19 @@ Three layers, as in the other two skills.
   measures on made-up bars where every figure is known by hand (a busy week 1.8 times its ten weeks counts, and would
   not at 2x; a busy week outside the 13 does not); what a breakout will take at 5.00% and 5.01% from the pivot, with
   and without failing rules, already broken out, and with nothing to break out of; the earnings in words;
+- *kinds, cycle, P/E*: the P/E with 13, 9, 4 and 3 quarters known, with a one-off in a known quarter, on a loss and
+  after a late split; the change since the market's low from a session, a weekend and a day before the stock's first;
+  breakouts by kind with an estimated date left out; the breakouts that rose 20%+ by kind; breakouts by the P/E they
+  began from, and a company's earliest breakout taken for the expansion; a cyclical in an uptrend, above a pivot, and
+  below one; the order of the compressed-P/E list;
 - *end to end*: three real companies run through `analyse.py`; the patterns equal the ChartPattern skill's own, the
   earnings the EarningsGrowth skill's; no pattern is read against a later result; the page and chart are written; and
   the evaluation's checks fail on a record tampered with in each way they guard against.
 
-**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (130 changes: every setting, the close
+**Mutation check** — `evals/mutate.py` changes each number and each rule in turn (172 changes: every setting, the close
 of the market, the truncation to known quarters, each state's threshold, the de-duplication, the dating routes, which
-stocks are breaking out, each volume measure, each edge of what a breakout will take, the evaluation's own comparisons) in a copy of the scripts and runs the tests. A test fails on every change.
+stocks are breaking out, each volume measure, each edge of what a breakout will take, the P/E as it stood on a day,
+the change since the market's low, each count by kind and by P/E, what a rally is, the evaluation's own comparisons) in a copy of the scripts and runs the tests. A test fails on every change.
 
 **Evaluation** — `scripts/verify.py` on the real run, writing `TECHNICAL_ANALYSIS_EVAL.md`:
 
@@ -331,7 +388,8 @@ stocks are breaking out, each volume measure, each edge of what a breakout will 
 | T6 | the earnings as known today equal the EarningsGrowth record | 1,254 companies, none differ |
 | T7 | each price reaction re-worked from the bars and the index | 11,511 results, none differ |
 | T8 | the report's counts and `_technical.csv` equal a recount of the records | agree |
-| T9 | sections 3 and 4 list exactly the companies with a breakout in the last 21 sessions, and those whose earnings qualify or miss by one rule (recounted without the report's code); normal volume and the volume a breakout needs re-worked from the price files | 324 breaking out, 31 qualify, 89 one rule short; 1,254 volumes, none differ |
+| T9 | sections 3 and 4 list exactly the companies with a breakout in the last 21 sessions, and those whose earnings qualify or miss by one rule (recounted without the report's code); normal volume and the volume a breakout needs re-worked from the price files | 324 breaking out, 27 qualify, 77 one rule short; 1,254 volumes, none differ |
+| T10 | the P/E on every pattern's day re-worked by separate code (that day's close ÷ the four quarters whose results could be traded on by then, exceptional items out), and each stock's change since the market's low re-worked from the bars | 7,094 patterns and 1,109 stocks, none differ |
 
 ## Worked example
 

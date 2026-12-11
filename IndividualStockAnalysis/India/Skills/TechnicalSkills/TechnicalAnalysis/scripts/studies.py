@@ -199,3 +199,52 @@ def young_study(recs: list[dict]) -> list[dict]:
                      "pattern": share([r["chart_state"] in ("qualifies_now", "qualified_earlier") for r in xs]),
                      "small": len(xs) < T.SMALL_SAMPLE})
     return [r for r in rows if r["n"]]
+
+
+# ---------------------------------------------------------------- the market cycle: growth, cyclical and turnaround stocks
+
+KINDS = (("growth", "Growth stocks"), ("cyclical", "Cyclicals"), ("turnaround", "Turnarounds"), ("other", "Other"))
+
+
+def kind_study(recs: list[dict]) -> dict:
+    """The year's breakouts by the kind of stock, and — "three of the 4 big market winners were growth stocks" — each
+    kind's share of the breakouts that rose 20%+ above the pivot beside its share of all breakouts."""
+    bs = breakouts(recs)
+    won = [(r, p) for r, p in bs if p["outcome"]["best_close_vs_pivot"] >= T.BREAKOUT_GAIN]
+    rows = [_outcome_row(label, [p for r, p in bs if r["earnings"]["kind"] == k]) for k, label in KINDS]
+    return {"rows": rows, "all": _outcome_row("All breakouts", [p for _, p in bs]), "winners": len(won),
+            "of_winners": {k: share([r["earnings"]["kind"] == k for r, _ in won]) for k, _ in KINDS},
+            "of_breakouts": {k: share([r["earnings"]["kind"] == k for r, _ in bs]) for k, _ in KINDS}}
+
+
+def since_low_study(recs: list[dict]) -> list[dict]:
+    """Each kind of stock since the market's last low: "growth companies lead the initial phase of bull market …
+    cyclical stocks … usually [lag] in initial bull market"."""
+    def row(label, xs):
+        have = [r for r in xs if r.get("since_market_low") is not None]
+        return {"label": label, "n": len(xs), "priced": len(have), "since": med([r["since_market_low"] for r in have]),
+                "beat": None, "uptrend": share([r["trend"] == "uptrend" for r in xs if r["price_history"]]),
+                "pattern": share([r["chart_state"] in ("qualifies_now", "qualified_earlier") for r in xs]), "small": len(have) < T.SMALL_SAMPLE}
+    rows = [row(label, [r for r in recs if r["earnings"]["kind"] == k]) for k, label in KINDS]
+    rows.append(row("Young growth stocks", [r for r in recs if r["earnings"]["kind"] == "growth" and r["earnings"]["young"]]))
+    rows.append(row("All companies", recs))
+    return rows
+
+
+def pe_study(recs: list[dict]) -> dict:
+    """The year's breakouts by the P/E on the day of the breakout ("beginning P/Es of most biggest winners ranged from
+    25-50"), and the P/E since ("P/E expansion varied from 60-115"): for each company whose price stands 20%+ above a
+    breakout's pivot, the P/E at its earliest such breakout beside the P/E today."""
+    from skills import EG                                                            # noqa: PLC0415
+    bs = breakouts(recs)
+    band = lambda p: EG.R.pe_band(p["link"].get("pe"))                              # noqa: E731
+    order = [EG.R.pe_band(x) for x in (1, EG.K.PE_BEGIN[0], EG.K.PE_BEGIN[1] + 1, EG.K.PE_EXPANDED[0], EG.K.PE_EXPANDED[1] + 1, None)]
+    rows = [_outcome_row(b, [p for _, p in bs if band(p) == b]) for b in order]
+    up: dict[str, tuple[dict, dict]] = {}
+    for r, p in bs:                                                                 # breakouts() gives each company's oldest first
+        if p["outcome"]["now_vs_pivot"] >= T.BREAKOUT_GAIN and p["link"].get("pe") and r["earnings"]["pe"] and r["symbol"] not in up:
+            up[r["symbol"]] = (r, p)
+    grew = list(up.values())
+    return {"rows": [x for x in rows if x["n"]], "advanced": grew, "then": med([p["link"]["pe"] for _, p in grew]),
+            "now": med([r["earnings"]["pe"] for r, _ in grew]),
+            "expanded": share([r["earnings"]["pe"] > p["link"]["pe"] for r, p in grew])}

@@ -19,6 +19,7 @@ import pytest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import connect as CN                                  # noqa: E402
+import cycles as CY                                   # noqa: E402
 import focus as FO                                    # noqa: E402
 import results as RS                                  # noqa: E402
 import settings as T                                  # noqa: E402
@@ -306,11 +307,11 @@ def test_a_pattern_before_any_judged_quarter():
 
 
 def pat(stage="breakout", since=100, qualifies=False, failed=2, best=0.1, worst=-0.02, now=0.05, estimated=False, v=None, on=False,
-        nxt=None, drastic=False, tight=True, sell=None, name="Cup with handle"):
+        nxt=None, drastic=False, tight=True, sell=None, name="Cup with handle", pe=None):
     d = {"pattern": name, "stage": stage, "qualifies": qualifies, "failed_core": [f"r{i}" for i in range(0 if qualifies else failed)],
          "depth": 0.2, "checks": [{"key": "wide_loose", "result": "pass"}], "breakout_date": "2026-01-01" if stage == "breakout" else None,
          "link": {"estimated": estimated, "at_end": v, "on_results": on, "sessions_since_results": 3 if on else 30, "next_result": nxt,
-                  "drastic": drastic, "tight": tight, "loose_to_tight": bool(drastic and tight)}}
+                  "drastic": drastic, "tight": tight, "loose_to_tight": bool(drastic and tight), "pe": pe}}
     if stage == "breakout":
         d["outcome"] = {"sessions_since": since, "best_close_vs_pivot": best, "worst_close_vs_pivot": worst, "now_vs_pivot": now}
     if sell is not None:
@@ -627,10 +628,11 @@ def test_the_report_renders_from_the_records(run):
                                 "dated": ST.dated(recs)}, "companies": recs})
     for h in ("## 1. Both verdicts, side by side", "## 3. The stocks breaking out — and their earnings", "## 4. The stocks whose earnings qualify — their charts",
               "## 5. Connection: the earnings before the advance", "## 6. Connection: results as the trigger",
-              "## 7. Connection: from loose to tight (§9)", "## 8. Connection: hold or sell", "## 11. The price trend and the earnings trend",
-              "## 13. Every company"):
+              "## 7. Connection: from loose to tight (§9)", "## 8. Connection: hold or sell",
+              "## 11. Connection: the market cycle — growth, cyclical and turnaround stocks", "## 12. Connection: the P/E a move begins from",
+              "## 13. The price trend and the earnings trend", "## 15. Every company"):
         assert h in md
-    assert [x.split()[1] for x in md.splitlines() if x.startswith("## ")] == [f"{i}." for i in range(1, 14)]
+    assert [x.split()[1] for x in md.splitlines() if x.startswith("## ")] == [f"{i}." for i in range(1, 16)]
     assert all(f"[{s}](companies/{s}.md)" in md for s in run.recs)
 
 
@@ -726,11 +728,16 @@ def test_volume_trend_is_the_chart_skills_measures():
     assert short["recent_vs_before"] is None and short["normal"] == int(sum(v[5:55]) / 50)
 
 
-def frec(patterns, sym="X", qualifies=False, below=0.1, **kw):
-    e = {"qualifies": qualifies, "latest": "Sep 2026", "failed_core": [] if qualifies else ["sales_growth", "roe"], "not_judged": [], "_strong": qualifies,
+def frec(patterns, sym="X", qualifies=False, below=0.1, kind="growth", pe=30.0, pe_then=40.0, **kw):
+    e = {"kind": kind, "cyclical": kind == "cyclical", "turnaround": "a loss in Mar 2024, a profit in Mar 2026" if kind == "turnaround" else "",
+         "young": False, "listed": "2010-01-04", "slowdown_hint": "", "cyclical_slowdown": False, "growth_slowing": False,
+         "annual_earlier": 0.3, "annual_latest": 0.3, "pe": pe, "pe_year_ago": pe_then, "pe_band": EG.R.pe_band(pe), "pe_why": "" if pe else "a loss",
+         "pe_low_justified": False, "pe_lowest_in_group": False, "pe_group_n": 0, "pe_group_median": None, "profits_rising": False,
+         "qualifies": qualifies, "latest": "Sep 2026", "failed_core": [] if qualifies else ["sales_growth", "roe"], "not_judged": [], "_strong": qualifies,
          "eps_growth": 0.3, "eps_kind": "growth", "sales_growth": 0.1, "sales_kind": "growth", "opm": 16.0, "opm_year_ago": 15.0, "eps_cagr": 0.3, "roe": 0.2,
          "strengtheners": 4, "strengtheners_judged": 8, "hold": False, "accelerating": False, "one_quarter_decel": False, "lender": False}
     return {**rec(patterns), "symbol": sym, "company": sym + " Ltd.", "group": "NTM", "industry": "Cement", "earnings": e, "price_history": True,
+            "main": 0 if patterns else None,
             "earnings_state": "qualifies" if qualifies else "weak", "trend": "uptrend", "rs_26w": 0.05, "next_results": None, "today": {"recent": []},
             "snapshot": {"close": 100.0, "high_52w": 100.0 / (1 - below), "low_52w": 50.0, "below_high": below, "ma10w": 95.0, "ma30w": 90.0},
             "volume": {"normal": 1200, "breakout_needs": 1680, "recent_vs_before": 0.5, "up_vs_down": 2.0, "up_weeks": ["2026-11-06"], "down_weeks": []},
@@ -802,7 +809,7 @@ def test_the_earnings_in_words():
     lines = FO.earnings_lines(weak)
     assert "Earnings: fail 2 core rules" in lines[0] and "operating margin 16% against 15%" in lines[0] and "4 of the 8" in lines[0]
     assert lines[1] == "- **The last four quarters:** EPS +10% → +20%; sales +5% → +6%." and lines[2].startswith("- **What fails:** sales growth")
-    assert len(FO.earnings_lines(good)) == 2                              # nothing fails: no such line
+    assert len(FO.earnings_lines(good)) == 3 and not any("What fails" in x for x in FO.earnings_lines(good))   # nothing fails: no such line
     for flag, word in (("hold", "both accelerating"), ("one_quarter_decel", "one quarter of major deceleration"), ("accelerating", "(accelerating)")):
         x = frec([])
         x["earnings"][flag] = True
@@ -911,3 +918,184 @@ def test_verify_checks_the_two_sections(run):
     bad = copy.deepcopy(recs)
     bad["APOLLOHOSP"]["earnings"]["qualifies"] = False
     assert V.t9_sections(bad, run.as_of, md, volumes=False)["bad"]
+
+
+# ---------------------------------------------------------------- the document's newer passages beside the price: kinds, cycle, P/E
+
+def test_the_pe_as_it_stood_with_the_quarters_known():
+    c = company()
+    four = lambda end: sum(c.eps_q[q] for q in QUARTERS[QUARTERS.index(end) - 3:QUARTERS.index(end) + 1])       # noqa: E731
+    with EG:
+        assert RS.pe_known(c, 13, 1000.0) == pytest.approx(1000 / four("Sep 2026"))
+        assert RS.pe_known(c, 9, 500.0) == pytest.approx(500 / four("Sep 2025"))              # nothing of the four quarters announced later
+        assert RS.pe_known(c, 4, 100.0) == pytest.approx(100 / four("Jun 2024"))
+        assert RS.pe_known(c, 3, 100.0) is None and RS.pe_known(c, 0, 100.0) is None          # under four quarters known
+        once = company(exceptional=[0.0] * 8 + [40.0] + [0.0] * 4)                            # ₹40 crore of Sep 2025's profit is a one-off
+        assert RS.pe_known(once, 9, 500.0) == pytest.approx(500 / (four("Sep 2025") - 40.0 / EGT.SHARES))
+        assert RS.pe_known(once, 13, 500.0) == pytest.approx(500 / four("Sep 2026"))
+        loss = company()
+        for q in QUARTERS[-4:]:
+            loss.eps_q[q] = -1.0
+        assert RS.pe_known(loss, 13, 500.0) is None and RS.pe_known(loss, 9, 500.0) is not None
+        c.late_action = "2026-11-30"
+        assert RS.pe_known(c, 13, 1000.0) is None
+
+
+def test_the_change_since_the_markets_low():
+    days = sessions(13)                                                                       # from Monday 8 July 2024
+    b = bars([100.0] * 10 + [50.0, 60.0, 75.0])
+    assert CN.since_low(b, {"low": days[10]}) == pytest.approx(0.5)
+    assert CN.since_low(b, {"low": "2024-07-13"}) == pytest.approx(-0.25)                     # a Saturday: the Monday after (100 → 75)
+    assert CN.since_low(b, {"low": days[0]}) == pytest.approx(-0.25)
+    assert CN.since_low(b, {"low": "2024-07-05"}) is None                                     # before the stock's first day on file
+    assert CN.since_low(b, None) is None
+
+
+def test_the_years_breakouts_by_kind_of_stock():
+    recs = [frec([pat(best=0.30, qualifies=True)], "G1", kind="growth", since_market_low=0.4),
+            frec([pat(best=0.20)], "G2", kind="growth", since_market_low=0.2, trend="downtrend"),
+            frec([pat(best=0.19)], "C1", kind="cyclical", since_market_low=0.1, trend="sideways"),
+            frec([pat(best=0.22)], "T1", kind="turnaround", since_market_low=None),
+            frec([pat(best=0.90, estimated=True)], "O1", kind="other", since_market_low=-0.1)]
+    recs[0]["earnings"]["young"] = True
+    ks = ST.kind_study(recs)
+    rows = {x["label"]: x for x in ks["rows"]}
+    assert [rows[k]["n"] for k in ("Growth stocks", "Cyclicals", "Turnarounds", "Other")] == [2, 1, 1, 0]      # the estimated date is left out
+    assert rows["Growth stocks"]["gain"] == 1.0 and rows["Cyclicals"]["gain"] == 0.0 and ks["all"]["n"] == 4
+    assert ks["winners"] == 3 and ks["of_winners"]["growth"] == pytest.approx(2 / 3) and ks["of_winners"]["turnaround"] == pytest.approx(1 / 3)
+    assert ks["of_breakouts"]["growth"] == 0.5 and ks["of_breakouts"]["cyclical"] == 0.25 and ks["of_winners"]["cyclical"] == 0.0
+    sl = {x["label"]: x for x in ST.since_low_study(recs)}
+    assert sl["Growth stocks"]["n"] == 2 and sl["Growth stocks"]["since"] == pytest.approx(0.3) and sl["Growth stocks"]["uptrend"] == 0.5
+    assert sl["Growth stocks"]["pattern"] == 0.5 and sl["Cyclicals"]["since"] == pytest.approx(0.1) and sl["Cyclicals"]["uptrend"] == 0.0
+    assert sl["Turnarounds"]["n"] == 1 and sl["Turnarounds"]["priced"] == 0 and sl["Turnarounds"]["since"] is None
+    assert sl["Young growth stocks"]["n"] == 1 and sl["Young growth stocks"]["since"] == pytest.approx(0.4)
+    assert sl["All companies"]["n"] == 5 and sl["All companies"]["since"] == pytest.approx(0.15)
+
+
+def test_the_years_breakouts_by_the_pe_they_began_from():
+    recs = [frec([pat(pe=30.0, best=0.3, now=0.25, since=200), pat(pe=45.0, best=0.3, now=0.30, since=100)], "A", pe=60.0),
+            frec([pat(pe=10.0, best=0.0, now=-0.05)], "B", pe=9.0),
+            frec([pat(pe=None, best=0.5, now=0.4)], "C", pe=30.0),                            # no P/E on the day: a loss then
+            frec([pat(pe=70.0, best=0.4, now=0.21)], "D", pe=50.0),
+            frec([pat(pe=200.0, best=0.9, now=0.5, estimated=True)], "E"),
+            frec([pat(pe=25.0, best=0.2, now=0.20)], "F", pe=None),                           # no P/E today
+            frec([pat(pe=50.0, best=0.2, now=0.19)], "G", pe=80.0),                           # 19% above the pivot: not yet
+            frec([pat(pe=40.0, best=0.2, now=0.20)], "H", pe=44.0)]                           # exactly 20%
+    ps = ST.pe_study(recs)
+    assert [(x["label"], x["n"]) for x in ps["rows"]] == [("under 25", 1), ("25–50", 5), ("60–115", 1), ("none", 1)]
+    assert [(r["symbol"], p["link"]["pe"]) for r, p in ps["advanced"]] == [("A", 30.0), ("D", 70.0), ("H", 40.0)]   # A by its earliest breakout
+    assert ps["then"] == 40.0 and ps["now"] == 50.0 and ps["expanded"] == pytest.approx(2 / 3)       # dearer today for A and H, not for D
+
+
+def test_the_kind_and_the_pe_in_a_line():
+    r = frec([])
+    assert FO.kind_line(r) == ("- **Kind and P/E (shown, not judged):** a growth stock; P/E 30.0, in the 25–50 at which most of the biggest winners "
+                               "began; a year ago 40.0.")
+    r["earnings"].update(young=True, listed="2023-05-10", pe=20.0, pe_band="under 25", pe_year_ago=None)
+    assert "a growth stock, young (listed 2023-05-10); P/E 20.0, under the 25–50 at which" in FO.kind_line(r) and "a year ago" not in FO.kind_line(r)
+    c = frec([], kind="cyclical", pe=70.0)
+    assert "a cyclical (Cement), with no hint of an earnings slowdown in the latest quarter; P/E 70.0, in the range the winners' P/Es expanded to" in FO.kind_line(c)
+    c["earnings"].update(cyclical_slowdown=True, slowdown_hint="HINT", pe=120.0, pe_band="over 115")
+    assert "a cyclical (Cement) — **with the first hint of an earnings slowdown**: HINT; P/E 120.0, above the 60–115" in FO.kind_line(c)
+    t = frec([], kind="turnaround", pe=55.0)
+    assert "a turnaround (a loss in Mar 2024, a profit in Mar 2026); P/E 55.0, above the 25–50 at which" in FO.kind_line(t)
+    o = frec([], kind="other", pe=None)
+    assert FO.kind_line(o).endswith("neither a growth stock nor a cyclical or turnaround; no P/E (a loss).")
+    r["earnings"].update(pe_lowest_in_group=True, pe_group_n=7, pe_group_median=33.0, pe_low_justified=True)
+    assert "**the lowest P/E of its industry** (7 companies, median 33.0) — low for a reason; **a lower P/E that the decelerating earnings explain**" in FO.kind_line(r)
+    assert FO.e_rule("growth_slowing") == "growth slowing"
+
+
+def _names(lines, start, end=None):
+    md = "\n".join(lines).split(start, 1)[1]
+    md = md.split(end, 1)[0] if end else md
+    return [x.split("](")[0].split("[")[1] for x in md.splitlines() if x.startswith("| [")]
+
+
+CYCLE = {"from": "2020-01-01", "to": "2026-12-08", "history_years": 6.9, "bears": [{"high": "2020-01-17", "low": "2020-03-23", "fall": 0.383}],
+         "falls": [{"high": "2020-01-17", "low": "2020-03-23", "fall": 0.383}, {"high": "2024-09-26", "low": "2025-02-28", "fall": 0.188}],
+         "in_bear": False, "high": "2024-09-26", "below_high": 0.009, "bull_from": "2020-03-23", "bull_years": 6.7,
+         "last_fall": {"high": "2024-09-26", "low": "2025-02-28", "fall": 0.188}, "since_last_low_years": 1.8, "since_last_low": 0.222}
+
+
+def test_the_market_cycle_section():
+    def cyc(sym, pats, slow=True, **kw):
+        r = frec(pats, sym, kind="cyclical", **kw)
+        r["earnings"].update(cyclical_slowdown=slow, slowdown_hint="HINT" if slow else "")
+        return r
+
+    def yg(sym, pats, kind="growth", young=True):
+        r = frec(pats, sym, kind=kind, since_market_low=0.5)
+        r["earnings"]["young"] = young
+        return r
+    recs = [cyc("UP", [], below=0.01, since_market_low=0.1), cyc("ABOVE", [pat(now=0.05)], trend="downtrend", below=0.02, since_market_low=0.2),
+            cyc("BELOW", [pat(now=-0.01)], trend="downtrend"), cyc("FINE", [], slow=False), cyc("FLAT", [pat(now=0.0)], trend="sideways"),
+            yg("YQ", [pat(qualifies=True)]), yg("YONE", [pat(failed=1)]), yg("YBAD", [pat(failed=3)]), yg("OLD", [pat(qualifies=True)], young=False),
+            yg("YCYC", [pat(qualifies=True)], kind="cyclical")]
+    for r in recs:
+        r.setdefault("since_market_low", None)
+    A = CY.cycle_section(recs, {"market_cycle": CYCLE}, 11)
+    md = "\n".join(A)
+    assert A[0] == "## 11. Connection: the market cycle — growth, cyclical and turnaround stocks"
+    assert "began at the low of 2020-03-23: 6.7 years ago" in md and "since the market's low of 2025-02-28" in md and "the index itself is up 22.2%" in md
+    assert "| Cyclicals † | 6 | +20.0% |" in md and "| Young growth stocks † | 3 | +50.0% |" in md
+    assert "growth stocks are up a median +50.0% and cyclicals +20.0%: growth stocks have led" in md
+    assert _names(A, "**Cyclicals in a rally", "**Young growth stocks") == ["UP", "ABOVE"]                       # the nearest its high first
+    assert "(2): a cyclical in an uptrend" in md and "| HINT | downtrend | 2.0% |" in md
+    assert _names(A, "**Young growth stocks with a pattern") == ["YQ", "YONE"] and "one rule short** (2)" in md
+    assert CY.rally(recs[0]) and CY.rally(recs[1]) and not CY.rally(recs[2]) and not CY.rally(recs[4])
+    none = "\n".join(CY.cycle_section(recs, {}, 11))
+    assert "No index history on file" in none and "since the market's low" not in none
+    recs[5]["since_market_low"], recs[6]["since_market_low"], recs[7]["since_market_low"], recs[8]["since_market_low"] = 0.05, 0.05, 0.05, 0.05
+    assert "cyclicals have led — not what the document says" in "\n".join(CY.cycle_section(recs, {"market_cycle": CYCLE}, 11))
+
+
+def test_the_pe_section():
+    def comp(sym, pats=(), rising=True, strong=True, pe=30.0, then=40.0, failed=("roe",), trend="uptrend", **kw):
+        r = frec(list(pats), sym, pe=pe, pe_then=then, trend=trend, **kw)
+        r["earnings"].update(profits_rising=rising, _strong=strong, failed_core=list(failed))
+        return r
+    recs = [comp("TWO", failed=("roe", "group"), pe=10.0), comp("HELD", trend="sideways", pe=36.0), comp("CLEAN", pe=20.0, failed=(), qualifies=True),
+            comp("DEARER", pe=41.0), comp("FLATEPS", rising=False), comp("WEAK", strong=False), comp("NOPE", pe=None),
+            comp("BASE", [{**pat(stage="forming", failed=1), "to_pivot": 0.04, "pivot": 104.0}], pe=38.0),
+            comp("QJUST", [pat(qualifies=True, pe=22.0, now=0.3, best=0.4)], rising=False), comp("QLOW", [pat(qualifies=True, since=5)], rising=False)]
+    recs[8]["earnings"].update(pe_low_justified=True)
+    recs[9]["earnings"].update(pe_lowest_in_group=True)
+    recs[4]["earnings"].update(pe_low_justified=True)                                         # no qualifying pattern: not listed there
+    A = CY.pe_section(recs, 12)
+    md = "\n".join(A)
+    assert A[0] == "## 12. Connection: the P/E a move begins from"
+    assert _names(A, "**Earnings rising, the P/E compressed", "**The P/E's two wrong uses") == ["CLEAN", "HELD", "BASE", "TWO"]   # fewest failed rules, then most compressed
+    assert "(4): \"companies whose profits" in md and "Not in an uptrend: 1 of the 4." in md
+    assert "| 38.0 (40.0) | fails roe | uptrend | 10.0% | Cup with handle | 4.0% | r0 |" in md
+    assert "A low P/E that decelerating earnings explain** (\"so low P/E was justified\") — 1: [QJUST](companies/QJUST.md) (30.0)." in md
+    assert "— 1: [QLOW](companies/QLOW.md) (30.0; fails roe)." in md
+    assert "**P/E expansion.** 1 companies stand 20%+ above the pivot" in md and "median P/E was 22.0 on the day of the breakout and is 30.0 today" in md
+    assert "| Under 25 † | 1 |" in md and "| No P/E † | 1 |" in md
+
+
+def test_the_run_carries_the_kind_and_the_pe(run):
+    import verify as V
+    for s, r in run.recs.items():
+        e = r["earnings"]
+        assert e["kind"] in ("growth", "cyclical", "turnaround", "other") and "pe" in e and "growth_slowing" in e and all("pe" in p["link"] for p in r["patterns"])
+    assert run.recs["APOLLOHOSP"]["earnings"]["kind"] == "growth" and 20 < run.recs["APOLLOHOSP"]["earnings"]["pe"] < 200
+    low = run.A._CYCLE["last_fall"]["low"]
+    assert run.recs["APOLLOHOSP"]["since_market_low"] is not None
+    good = V.t10_pe(run.recs, run.as_of, low)
+    assert good["bad"] == [] and good["patterns"] > 10 and good["since_low"] >= 2
+    import copy
+    bad = copy.deepcopy(run.recs)
+    p = next(p for p in bad["TDPOWERSYS"]["patterns"] if p["link"]["pe"] is not None)
+    p["link"]["pe"] *= 1.02
+    assert len(V.t10_pe(bad, run.as_of, low)["bad"]) == 1
+    bad = copy.deepcopy(run.recs)
+    bad["APOLLOHOSP"]["since_market_low"] += 0.01
+    assert len(V.t10_pe(bad, run.as_of, low)["bad"]) == 1
+    old = next(p for p in run.recs["TDPOWERSYS"]["patterns"] if p["stage"] == "breakout" and p["link"]["next_result"] and p["link"]["pe"])
+    with EG:
+        c = EG.D.load_prices(EG.D.load("TDPOWERSYS"))
+        later = RS.pe_known(c, old["link"]["known_at_end"] + 1, 100.0)
+    assert later != RS.pe_known(c, old["link"]["known_at_end"], 100.0)                        # a quarter announced after the breakout changes it
+    page = (run.out / "companies" / "APOLLOHOSP.md").read_text()
+    assert "### The market cycle, weeding out, and the P/E (§2)" in page and "**A growth stock**" in page and "**P/E " in page

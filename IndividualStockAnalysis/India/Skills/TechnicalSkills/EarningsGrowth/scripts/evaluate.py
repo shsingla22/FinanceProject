@@ -15,10 +15,13 @@ evaluate.py — checks of the financials and of the last scan against things the
   E8 basis          consolidated or standalone, and why
   E9 qualifiers     each company the scan passed, re-worked from the raw files by a separate few lines of code:
                     the latest quarter's EPS growth ≥ 25%, sales growth ≥ 20%, EPS up in each of the last 3 years,
-                    return on equity ≥ 17%
+                    return on equity ≥ 17%, and the latest year's EPS growth not half (or less) of an earlier 25%+ rate
+  E10 P/E and kind  every P/E of the scan re-worked from the raw price file and the quarterly table by separate code
+                    (the last close ÷ four quarters of EPS, exceptional items out); every company marked cyclical is in
+                    an industry of the document's list as the source's own file names it, and no other company is
 
   python3 evaluate.py                → EARNINGS_GROWTH_EVAL.md and _eval.json beside the report
-Exit code 1 when a hard check fails (E1 gaps, E3, E4, E6 or E9) other than an exception a person has reviewed
+Exit code 1 when a hard check fails (E1 gaps, E3, E4, E6, E9 or E10) other than an exception a person has reviewed
 (evals/reviewed_exceptions.csv).
 """
 from __future__ import annotations
@@ -46,6 +49,7 @@ YOY_MIN_PROFIT = 10.0  # ₹ crore a year earlier: below this, rounding moves th
 SUM_TOL = 0.05         # four quarters against the year: 5% (restated quarters, mergers mid-year)
 SUM_MIN = 20.0         # ₹ crore (sales or profit of the year) / ₹1 of EPS: below this rounding dominates
 SHARE_JUMP = 1.4       # the implied share count may drift (buybacks, issues, rounding) but not jump this much
+PE_TOL = 0.005         # the P/E re-worked here against the scan's: half a percent
 
 
 def reviewed() -> dict[tuple[str, str], str]:
@@ -181,6 +185,11 @@ def e9_recheck(c: D.Company) -> list[str]:
         why.append("annual EPS not up in each of 4 consecutive years: " + ", ".join(f"{y} ₹{c.eps_a[y]}" for y in last))
     elif c.eps_a[last[0]] > 0 and (c.eps_a[last[-1]] / c.eps_a[last[0]]) ** (1 / K.ANNUAL_YEARS) - 1 < K.ANNUAL_MIN_GROWTH:
         why.append(f"annual EPS compounded under 25%: {last[0]} ₹{c.eps_a[last[0]]} → {last[-1]} ₹{c.eps_a[last[-1]]}")
+    if len(last) == K.ANNUAL_YEARS + 1 and not gaps and c.eps_a[last[0]] > 0 and c.eps_a[last[2]] > 0:
+        before = (c.eps_a[last[2]] / c.eps_a[last[0]]) ** 0.5 - 1          # the two years before the latest, compounded
+        now = c.eps_a[last[3]] / c.eps_a[last[2]] - 1
+        if before >= K.SLOW_FROM and now < K.ANNUAL_MIN_GROWTH and now <= before * K.SLOW_TO_SHARE:
+            why.append(f"annual EPS growth dropped from {before:.1%} a year ({last[0]} → {last[2]}) to {now:.1%} in {last[3]}")
     if ys:
         y = ys[-1]
         eq = [(c.bs.get("Equity Capital", t) or 0) + (c.bs.get("Reserves", t) or 0) if c.bs.get("Reserves", t) is not None
@@ -194,6 +203,39 @@ def e9_recheck(c: D.Company) -> list[str]:
         elif prof / (sum(have) / len(have)) < K.ROE_MIN:
             why.append(f"{y} return on equity {prof / (sum(have) / len(have)):.1%}")
     return why
+
+
+def e10_pe(c: D.Company, r: dict, price_rows: list[dict]) -> list[str]:
+    """The scan's P/E, worked again: the last close on file on or before the scan's price day ÷ the last four
+    quarters' EPS, each quarter's exceptional items (after tax) taken out in proportion to its profit."""
+    if r.get("pe") is None:
+        return []
+    day = r["price_day"]
+    closes = [float(x["close"]) for x in price_rows if x.get("close") and x["date"] <= day]
+    qs = [q for q in c.q.periods if c.q.get("Sales", q) is not None or c.q.get("Net Profit", q) is not None]
+    four = qs[-4:]
+    if not closes or len(four) < 4:
+        return [f"a P/E of {r['pe']:.1f} without a close or four quarters on file"]
+    total = 0.0
+    for q in four:
+        e, ex, pr = c.eps_q.get(q), c.q.get("Net Profit › Exceptional items AT", q), c.profit_for_eps(c.q, q)
+        if e is None:
+            return [f"a P/E of {r['pe']:.1f} with no EPS for {q}"]
+        if ex and pr and abs(pr) >= K.MIN_PROFIT_FOR_SHARES and (pr > 0) == (e > 0):
+            e -= e * ex / pr
+        total += e
+    mine = closes[-1] / total if total > 0 else None
+    if mine is None or abs(mine / r["pe"] - 1) > PE_TOL:
+        return [f"P/E {r['pe']:.2f} in the scan; ₹{closes[-1]:,.2f} ÷ ₹{total:,.2f} = {mine if mine is None else round(mine, 2)} here"]
+    return []
+
+
+def e10_kind(meta_row: dict, r: dict) -> list[str]:
+    """Cyclical in the scan exactly when the source's file puts the company in one of the document's industries."""
+    listed = meta_row.get("broad_industry", "") in K.CYCLICAL_BROAD or meta_row.get("industry", "") in K.CYCLICAL_INDUSTRIES
+    if listed != (r.get("kind") == "cyclical"):
+        return [f"marked {r.get('kind')}; the source's industry is {meta_row.get('industry') or '—'} ({meta_row.get('broad_industry') or '—'})"]
+    return []
 
 
 def evaluate(record: dict | None, as_of: dt.date) -> dict:
@@ -270,8 +312,24 @@ def evaluate(record: dict | None, as_of: dt.date) -> dict:
         ev["E9_scan_as_of"] = record.get("as_of")
     ev["E9_checked"] = e9_list
     ev["E9"], ev["E9_reviewed"] = split(e9, "E9")
+    e10, pes, kinds = {}, 0, Counter()
+    if record:
+        FP = D._fp()
+        for r in record["companies"]:
+            sym = r["symbol"]
+            if sym not in loaded or "kind" not in r:
+                continue
+            kinds[r["kind"]] += 1
+            pes += r.get("pe") is not None
+            bad = e10_kind(meta.get(sym) or {}, r)
+            if r.get("pe") is not None:
+                bad += e10_pe(loaded[sym], r, FP.read_csv(D.STORE / f"{FP.fname(sym)}.csv"))
+            if bad:
+                e10[sym] = bad
+    ev["E10_pe_checked"], ev["E10_kinds"] = pes, dict(kinds)
+    ev["E10"], ev["E10_reviewed"] = split(e10, "E10")
     ev["reviewed_notes"] = {f"{k[0]} {k[1]}": v for k, v in rev.items()}
-    ev["hard_fail"] = bool(ev["E1_hard"] or ev["E3"] or ev["E4"] or ev["E6"] or ev["E9"])
+    ev["hard_fail"] = bool(ev["E1_hard"] or ev["E3"] or ev["E4"] or ev["E6"] or ev["E9"] or ev["E10"])
     return ev
 
 
@@ -305,6 +363,8 @@ def render(ev: dict) -> str:
          f"{len(ev['E6_reviewed'])} reviewed; {len(ev['E6_issued'])} companies issued shares (info) |",
          f"| E7 restatements | EPS restated for a split/bonus | {len(ev['E7'])} restatements (info) |",
          f"| E9 qualifiers | the scan's qualifiers re-worked from the raw files | {ok(not ev['E9'])} — {len(ev['E9_checked'])} checked, {len(ev['E9'])} disagree |",
+         f"| E10 P/E and kind | each P/E re-worked from the price file and the quarters (±{PE_TOL:.1%}); cyclicals against the source's industries | "
+         f"{ok(not ev['E10'])} — {ev['E10_pe_checked']:,} P/Es and {sum(ev['E10_kinds'].values()):,} kinds checked, {len(ev['E10'])} disagree |",
          ""]
     none_ = {k: v for k, v in ev["E1_source_has_none"].items() if v}
     if none_:
@@ -342,6 +402,9 @@ def render(ev: dict) -> str:
     L += ["", "## E9 — the qualifiers, re-worked", "",
           f"Scan of {ev.get('E9_scan_as_of', '—')}: " + (", ".join(ev["E9_checked"]) or "no qualifiers") + ".", ""]
     L += _lines(ev["E9"]) or ["- every qualifier re-works to a pass"]
+    L += ["", "## E10 — the P/E and the kind, re-worked", "",
+          "Kinds in the scan: " + (", ".join(f"{k} {v:,}" for k, v in sorted(ev["E10_kinds"].items(), key=lambda x: -x[1])) or "—") + ".", ""]
+    L += _lines(ev["E10"]) or ["- every P/E re-works to the scan's, and every cyclical is in a listed industry"]
     if ev["reviewed_notes"]:
         L += ["", "## Reviewed exceptions", ""] + [f"- **{k}** — {v}" for k, v in sorted(ev["reviewed_notes"].items())]
     return "\n".join(L) + "\n"
@@ -358,7 +421,8 @@ def main() -> None:
     (S.OUT / "EARNINGS_GROWTH_EVAL.md").write_text(render(ev))
     (S.OUT / "_eval.json").write_text(json.dumps(ev, indent=1, default=str))
     print(f"[eval] E1 {len(ev['E1_hard'])} · E2 {len(ev['E2'])} · E3 {len(ev['E3'])} · E4 {len(ev['E4'])}/{ev['E4_checked']} · "
-          f"E5 {len(ev['E5'])} · E6 {len(ev['E6'])} · E7 {len(ev['E7'])} · E9 {len(ev['E9'])}/{len(ev['E9_checked'])} → "
+          f"E5 {len(ev['E5'])} · E6 {len(ev['E6'])} · E7 {len(ev['E7'])} · E9 {len(ev['E9'])}/{len(ev['E9_checked'])} · "
+          f"E10 {len(ev['E10'])}/{ev['E10_pe_checked']} → "
           f"{'FAIL' if ev['hard_fail'] else 'pass'}")
     sys.exit(1 if ev["hard_fail"] else 0)
 

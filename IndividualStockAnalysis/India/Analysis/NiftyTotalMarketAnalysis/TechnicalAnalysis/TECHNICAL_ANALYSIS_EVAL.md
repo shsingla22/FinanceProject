@@ -1,18 +1,19 @@
-# Technical analysis — evaluation (2026-12-10)
+# Technical analysis — evaluation (2026-12-11)
 
-Checks of the run of 2026-12-10 (prices to 2026-12-08) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
+Checks of the run of 2026-12-11 (prices to 2026-12-08) against things its own code did not decide: the two skills' own scans, the filings, and the arithmetic worked a second time by separate code. A hard check that fails ends with exit code 1.
 
 | Check | What | Result |
 |---|---|---|
 | T1 coverage | a record, a page and a chart for each of the 1,254 companies | ✅ pass — 1,254 records, 1,254 charts |
 | T2 chart patterns | the run's patterns = the ChartPattern skill's last scan | ✅ pass — 7,094 patterns of 1,254 companies compared |
-| T3 earnings | the run's earnings verdicts = the EarningsGrowth skill's last scan | ✅ pass — 1,254 companies compared, 31 qualify |
+| T3 earnings | the run's earnings verdicts = the EarningsGrowth skill's last scan | ✅ pass — 1,254 companies compared, 27 qualify |
 | T4 result dates | each result inside the price history, and how it is dated | 11,590 results: 8,698 results filing, 2,814 board meeting outcome, 67 estimated, 11 board meeting date; 0 outside 1–120 days of the quarter's end, 0 out of order; a named filing and a board meeting's outcome fall on the same day in 9,142 of 9,211 quarters that have both (99.3%) (info) |
 | T5 no look-ahead | each pattern is read against earnings announced by its breakout | ✅ pass — 7,094 patterns checked |
 | T6 today's view | the earnings as known today = the EarningsGrowth skill's record | ✅ pass — 1,254 companies compared |
 | T7 reactions | the price's move on each result, worked again | ✅ pass — 11,511 results re-worked |
 | T8 the report | the report's counts and `_technical.csv` = a recount of the records | ✅ pass — 2 qualify on both |
-| T9 the two closer looks | sections 3 and 4 list the right companies; the volume a breakout needs, worked again | ✅ pass — 324 breaking out, 31 whose earnings qualify, 89 one rule short; 1,254 volumes re-worked |
+| T9 the two closer looks | sections 3 and 4 list the right companies; the volume a breakout needs, worked again | ✅ pass — 324 breaking out, 27 whose earnings qualify, 77 one rule short; 1,254 volumes re-worked |
+| T10 the P/E and the market's low | the P/E on each pattern's day and each stock's change since the market's low, worked again | ✅ pass — 7,094 patterns and 1,109 stocks re-worked |
 
 ## T1 — gaps
 
@@ -59,5 +60,9 @@ Not compared — a quarter is on file whose announcement is dated after the last
 - none
 
 ## T9 — the two closer looks against the records and the price files
+
+- none
+
+## T10 — the P/E on a pattern's day and the change since the market's low, worked again
 
 - none

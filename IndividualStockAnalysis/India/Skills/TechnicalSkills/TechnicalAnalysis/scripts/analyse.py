@@ -33,11 +33,12 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import connect as CN                    # noqa: E402
+import cycles as CY                     # noqa: E402
 import focus as FO                      # noqa: E402
 import results as RS                    # noqa: E402
 import settings as T                    # noqa: E402
 import studies as ST                    # noqa: E402
-from rows import co, e_status, eg, fname, lead, link, notes, sg, stage, vs_pivot  # noqa: E402, F401
+from rows import co, e_status, eg, fname, kind_txt, lead, link, notes, outcome_table, pe_pair, pe_txt, sg, stage, vs_pivot  # noqa: E402, F401
 from skills import CP, EG, INDIA, load  # noqa: E402
 
 OUT = INDIA / "Analysis" / "NiftyTotalMarketAnalysis" / "TechnicalAnalysis"
@@ -46,19 +47,25 @@ _EARN: dict[str, tuple] = {}            # symbol → (the EarningsGrowth company
 _INDEX: RS.Index | None = None
 E_KEYS = ("latest", "eps", "eps_growth", "eps_kind", "sales_growth", "sales_kind", "opm", "opm_year_ago", "eps_cagr", "roe", "roe_year",
           "qualifies", "failed_core", "not_judged", "strengtheners", "strengtheners_judged", "hold", "accelerating", "winner_70",
-          "one_quarter_decel", "lender", "basis", "_strong")
+          "one_quarter_decel", "lender", "basis", "_strong",
+          # the document's newer §2 passages: the kind of stock, annual growth against its earlier rate, the P/E
+          "kind", "cyclical", "turnaround", "young", "listed", "slowdown_hint", "cyclical_slowdown", "growth_slowing", "annual_earlier",
+          "annual_latest", "pe", "pe_year_ago", "pe_band", "pe_why", "eps_4q", "eps_4q_reported", "price", "price_day", "pe_low_justified",
+          "pe_lowest_in_group", "pe_group_n", "pe_group_median", "profits_rising")
+_CYCLE: dict | None = None              # the market's cycle (the EarningsGrowth skill's reading of the Nifty 500)
 
 
 def prepare(as_of_day: dt.date) -> None:
     """Both skills loaded, the market read, and every company judged by the EarningsGrowth skill (its group rule needs
     them all). Done once, before the companies are worked through."""
-    global _EARN, _INDEX
+    global _EARN, _INDEX, _CYCLE
     load()
     with CP:
         CP.S._init()
         _INDEX = RS.Index(dict(CP.S._MKT))
     with EG:
         _EARN = {c.symbol: (c, r) for c, r in EG.S.judge_all(as_of_day)}
+        _CYCLE = EG.R.market_cycle(EG.D.index_closes(), as_of_day)
 
 
 # ---------------------------------------------------------------- one company
@@ -210,6 +217,7 @@ def company_page(rec: dict, b, c, e: dict, judged: list, main, tl: list, views: 
               f"Industry: {c.industry or '—'} ({c.broad_industry or '—'}). " + ("A bank or finance company: revenue, financing profit and financing "
                                                                                "margin are read as sales, operating profit and operating margin. " if c.lender else "")
               + "".join(f"EPS restated by the skill: {x}. " for x in c.restated), "",
+              "### The market cycle, weeding out, and the P/E (§2)", ""] + [x + "\n" for x in EG.S.cycle_lines(e)] + [
               "### Quarterly results", ""] + EG.S.quarter_table(c) + ["", "### Annual results", ""] + EG.S.annual_table(c) + [
               "", "### The rules, one by one", "", "| | Rule (from the document) | Measured | Result |", "|---|---|---|---|"]
         icon = {"pass": "✅ pass", "FAIL": "❌ **fail**", "n/a": "— n/a"}
@@ -245,6 +253,8 @@ def run_one(job: tuple) -> dict:
     for p, d in zip(judged, pdicts):
         d["link"] = CN.pattern_link(b, p, tl, views)
         d["hold_or_sell"] = CN.hold_or_sell(d, e)
+        with EG:                                    # the P/E on the day of the breakout (or today, for a base still forming)
+            d["link"]["pe"] = RS.pe_known(c, d["link"]["known_at_end"], float(b.c[p.breakout if p.breakout is not None else p.end]))
     trend = CN.price_trend(b) if b is not None else "too little history"
     with CP:
         volume = CN.volume_trend(b) if b is not None else None
@@ -257,6 +267,7 @@ def run_one(job: tuple) -> dict:
            "trend": trend, "alignment": CN.alignment(trend, None if not e["latest"] else bool(e["_strong"])), "rs_26w": rs26,
            "snapshot": snap, "listing": lst, "bounce": bnc, "patterns": pdicts, "main": None if main is None else judged.index(main),
            "earnings": {k: e[k] for k in E_KEYS}, "volume": volume,
+           "since_market_low": CN.since_low(b, (_CYCLE or {}).get("last_fall")) if b is not None else None,
            "earnings_checks": [{k: x[k] for k in ("key", "core", "result", "measured")} for x in e["checks"]], "today": today, "results": [r.as_dict() for r in tl], "next_results": due,
            "hold_or_sell": sells[0] if sells else None, "sessions_in_year": len(in_year), "sessions_after_results": near}
     out = Path(out_dir)
@@ -280,22 +291,13 @@ def run_one(job: tuple) -> dict:
 def both_table(rows: list[dict]) -> list[str]:
     if not rows:
         return ["None."]
-    A = ["| Company | Group | Industry | Pattern | Stage | Pivot | Last close vs pivot | EPS, latest quarter | Sales | EPS a year, 3 years | ROE | Earnings | "
-         "Price trend | Connections |", "|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|"]
+    A = ["| Company | Group | Industry | Kind | Pattern | Stage | Pivot | Last close vs pivot | EPS, latest quarter | Sales | EPS a year, 3 years | ROE | "
+         "P/E (a year ago) | Earnings | Price trend | Connections |", "|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|---|"]
     for r in rows:
         p, e = lead(r), r["earnings"]
-        A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {p['pattern'] if p else '—'} | {stage(p)} | "
+        A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | "
                  + (f"₹{p['pivot']:,.2f}" if p and p.get("pivot") else "—") + f" | {vs_pivot(p)} | {eg(r)} | {sg(r)} | {CN.pc(e['eps_cagr'])} | "
-                 f"{CN.pc(e['roe'], False)} | {e_status(e)} | {r['trend']} | {notes(r, p)} |")
-    return A
-
-
-def outcome_table(rows: list[dict], first: str) -> list[str]:
-    A = [f"| {first} | Breakouts | Median best close since, vs pivot | Median last close vs pivot | Rose 20%+ above the pivot | Fell 8%+ below it | "
-         "Above the pivot today | Median sessions since |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
-    for x in rows:
-        A.append(f"| {x['label']}{' †' if x['small'] else ''} | {x['n']} | {CN.pc(x['best'])} | {CN.pc(x['now'])} | {CN.pc(x['gain'], False)} | "
-                 f"{CN.pc(x['loss'], False)} | {CN.pc(x['above'], False)} | " + (f"{x['sessions']:.0f}" if x["sessions"] is not None else "—") + " |")
+                 f"{CN.pc(e['roe'], False)} | {pe_pair(r)} | {e_status(e)} | {r['trend']} | {notes(r, p)} |")
     return A
 
 
@@ -492,7 +494,13 @@ def render(record: dict) -> str:
           f"- **Two quarters of major earnings deceleration** (\"can be trouble for the stock\") — {len(dec2)}: " + (", ".join(link(r["symbol"]) for r in dec2) or "none") + ".",
           f"- **One quarter of major deceleration** (\"wait for 2 quarters\") — {len(dec1)}: " + (", ".join(link(r["symbol"]) for r in dec1) or "none") + ".",
           f"- **Earnings without sales** — EPS up 25%+ but sales up under 20% (\"insist on sales growth and also earnings growth\"; the document's "
-          f"Waste Management) — {len(short)}: " + (", ".join(link(r["symbol"]) for r in short) or "none") + "."]
+          f"Waste Management) — {len(short)}: " + (", ".join(link(r["symbol"]) for r in short) or "none") + ".",
+          f"- **Annual growth dropped from its earlier rate** (\"if the growth rates drop from the earlier rates that is a red flag\": 25%+ a year, "
+          f"then half of it or less) — {sum(1 for r in qs if r['earnings']['growth_slowing'])}: "
+          + (", ".join(link(r["symbol"]) for r in qs if r["earnings"]["growth_slowing"]) or "none") + ".",
+          f"- **A cyclical with the first hint of an earnings slowdown** (\"rallies in cyclical stocks … falter on the first hint of … earnings "
+          f"slowdown\") — {sum(1 for r in qs if r['earnings']['cyclical_slowdown'])}: "
+          + (", ".join(link(r["symbol"]) for r in qs if r["earnings"]["cyclical_slowdown"]) or "none") + "."]
     # ---- 10 newer stocks
     ys = ST.young_study(recs)
     A += ["", "## 10. Connection: newer stocks and their earnings (§12)", "",
@@ -504,12 +512,14 @@ def render(record: dict) -> str:
         A.append(f"| {x['label']}{' †' if x['small'] else ''} | {x['n']} | {CN.pc(x['eps'])} | {CN.pc(x['cagr'])} | {CN.pc(x['strong'], False)} | "
                  f"{CN.pc(x['qualify'], False)} | {CN.pc(x['pattern'], False)} |")
     A += ["", reading_8(ys)]
-    # ---- 11 trend against trend
+    # ---- 11 the market cycle and the kinds of stock, 12 the P/E a move begins from
+    A += [""] + CY.cycle_section(recs, meta, 11) + CY.pe_section(recs, 12)
+    # ---- 13 trend against trend
     al = ST.alignments(recs)
     ahead = sorted([r for r in recs if r["alignment"] == "earnings_ahead" and r["earnings_state"] in ("qualifies", "one_short")],
                    key=lambda r: (es.index(r["earnings_state"]), r["snapshot"]["below_high"] if r["snapshot"] else 9))
     price_first = _by_recent([r for r in recs if r["alignment"] == "price_ahead" and r["chart_state"] in qual_c])
-    A += ["", "## 11. The price trend and the earnings trend", "",
+    A += ["## 13. The price trend and the earnings trend", "",
           "Each stock's own trend on the last day (*uptrend*: the close above its 30-week average and that average rising — as the ChartPattern "
           "skill reads the market's phase) beside its latest quarter (*strong*: EPS up 25%+ on sales up 20%+).", "",
           "| | Companies | |", "|---|---:|---|",
@@ -526,26 +536,27 @@ def render(record: dict) -> str:
         A.append(f"| {co(r)} | {r['group']} | {r['industry']} | {eg(r)} | {sg(r)} | {e_status(r['earnings'])} | {r['trend']} | "
                  f"{CN.pc(r['snapshot']['below_high'], False) if r['snapshot'] else '—'} | {p['pattern'] if p else 'none'} | {stage(p)} |")
     if len(ahead) > 60:
-        A.append(f"| … and {len(ahead) - 60} more (section 13) | | | | | | | | | |")
+        A.append(f"| … and {len(ahead) - 60} more (section 15) | | | | | | | | | |")
     A += ["", f"**Price ahead of the earnings, under a qualifying pattern** ({len(price_first)}) — the chart qualifies; the latest quarter is not strong:", "",
           ] + (["| Company | Group | Pattern | Stage | Last close vs pivot | EPS, latest quarter | Sales | Earnings |", "|---|---|---|---|---:|---:|---:|---|"]
                if price_first else ["None."])
     for r in price_first:
         p = lead(r)
         A.append(f"| {co(r)} | {r['group']} | {p['pattern']} | {stage(p)} | {vs_pivot(p)} | {eg(r)} | {sg(r)} | {e_status(r['earnings'])} |")
-    # ---- 12 method
-    A += ["", "## 12. How the connections are read", "",
+    # ---- 14 method
+    A += ["", "## 14. How the connections are read", "",
           "Every rule of the two skills is in their own `HOW_THE_SKILL_WORKS.md`; what this skill adds is in "
           "`Skills/TechnicalSkills/TechnicalAnalysis/HOW_THE_SKILL_WORKS.md`. In short:", "", "| Connection | Measured as |", "|---|---|"]
     A += [f"| {a} | {b} |" for a, b in METHOD]
-    # ---- 13 every company
-    A += ["", "## 13. Every company", "",
-          "| Company | Group | Pattern | Stage | Chart | EPS, latest quarter | Sales | Earnings | Price trend | Price and earnings |", "|---|---|---|---|---|---:|---:|---|---|---|"]
+    # ---- 15 every company
+    A += ["", "## 15. Every company", "",
+          "| Company | Group | Kind | Pattern | Stage | Chart | EPS, latest quarter | Sales | P/E | Earnings | Price trend | Price and earnings |",
+          "|---|---|---|---|---|---|---:|---:|---:|---|---|---|"]
     short_c = {"qualifies_now": "**qualifies now**", "qualified_earlier": "**qualified earlier**", "one_short": "one rule short", "pattern": "fails more", "none": "no pattern"}
     for r in sorted(recs, key=lambda r: r["symbol"]):
         p = lead(r)
-        A.append(f"| {co(r)} | {r['group']} | {p['pattern'] if p else '—'} | {stage(p)} | {short_c[r['chart_state']]} | {eg(r)} | {sg(r)} | "
-                 f"{e_status(r['earnings'])} | {r['trend']} | {CN.ALIGNMENTS[r['alignment']]} |")
+        A.append(f"| {co(r)} | {r['group']} | {kind_txt(r)} | {p['pattern'] if p else '—'} | {stage(p)} | {short_c[r['chart_state']]} | {eg(r)} | {sg(r)} | "
+                 f"{pe_txt(r['earnings']['pe'])} | {e_status(r['earnings'])} | {r['trend']} | {CN.ALIGNMENTS[r['alignment']]} |")
     A += ["", "*Sources: the exchanges' daily price and volume files and NSE's index files (`PriceVolume/`); the companies' reported results "
           "(`QuarterlyResults/`, `ProfitStatement/`, `BalanceSheet/`); NSE's corporate-announcement and board-meeting feeds for the day and time "
           "each result was published (`QuarterlyResults/fetch_result_dates.py`).*", ""]
@@ -573,6 +584,16 @@ METHOD = [
     ("§12 Young growth stocks", "Years since the NSE listing (5–10: young) against the latest EPS growth and the 3-year rate"),
     ("Price trend and earnings trend", "Uptrend: the close above the 30-week (150-session) average, and that average higher than 5 weeks before; "
      "strong quarter: EPS up 25%+ on sales up 20%+"),
+    ("The market cycle; growth, cyclical and turnaround stocks", "The EarningsGrowth skill's reading: the Nifty 500's bear markets (20%+ falls) and "
+     "10%+ falls; a cyclical by its industry, a turnaround by a loss turned to profit, a growth stock by EPS compounding 25%+ with neither. Here: "
+     "each stock's change from the market's last low, and the year's breakouts by kind"),
+    ("A cyclical's rally and the first hint of a slowdown", "A cyclical in an uptrend, or above the pivot of a breakout of the year, whose latest "
+     "quarter's EPS is down on a year earlier or whose EPS growth is below both the quarter before's and the average of the three before"),
+    ("The P/E a move begins from", "The breakout day's close ÷ the EPS of the four quarters known that day, exceptional items out (the "
+     "EarningsGrowth skill's four-quarter EPS on the quarters announced by then); beside it the P/E today. Shown against the document's 25–50 and "
+     "60–115; no rule reads it"),
+    ("Annual growth slowing", "The EarningsGrowth skill's core rule: EPS compounding 25%+ over the two years before the latest, then half that "
+     "rate or less and under 25%. Judged on the annual figures as they stand today, not as of each day"),
 ]
 
 
@@ -582,7 +603,8 @@ def write_csv(path: Path, recs: list[dict]) -> None:
     cols = ["symbol", "company", "group", "rank", "industry", "chart_state", "earnings_state", "alignment", "price_trend", "pattern", "stage",
             "pattern_qualifies", "breakout_date", "pivot", "last_vs_pivot", "chart_failed_core", "latest_quarter", "eps_growth", "sales_growth",
             "eps_cagr_3y", "roe", "earnings_qualify", "earnings_failed_core", "breakout_on_results", "sessions_results_to_breakout",
-            "eps_growth_known_then", "drastic_earnings", "hold_or_sell", "results_dated", "results_estimated", "next_results", "next_results_expected"]
+            "eps_growth_known_then", "drastic_earnings", "hold_or_sell", "results_dated", "results_estimated", "next_results", "next_results_expected",
+            "kind", "young", "growth_slowing", "cyclical_slowdown", "pe", "pe_year_ago", "pe_at_breakout", "since_market_low"]
     with open(path, "w", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(cols)
@@ -599,7 +621,9 @@ def write_csv(path: Path, recs: list[dict]) -> None:
                         e["qualifies"], " ".join(e["failed_core"]), L.get("on_results", ""), "" if L.get("sessions_since_results") is None else L["sessions_since_results"],
                         f(v.get("eps_growth")), "" if L.get("drastic") is None else L["drastic"], r["hold_or_sell"] or "",
                         sum(1 for x in inside if x["how"] != RS.ESTIMATED), sum(1 for x in inside if x["how"] == RS.ESTIMATED),
-                        (r["next_results"] or {}).get("quarter", ""), (r["next_results"] or {}).get("expected", "")])
+                        (r["next_results"] or {}).get("quarter", ""), (r["next_results"] or {}).get("expected", ""),
+                        e["kind"], "" if e["young"] is None else e["young"], e["growth_slowing"], e["cyclical_slowdown"], f(e["pe"]), f(e["pe_year_ago"]),
+                        f(L.get("pe")) if p and p["stage"] == "breakout" else "", f(r.get("since_market_low"))])
 
 
 def main() -> None:
@@ -653,7 +677,7 @@ def main() -> None:
                     window_from = w[len(w) - T.SHOW_WEEKS]
                     break
     record = {"meta": {"as_of": as_of, "since": since, "companies": len(recs), "run_at": dt.datetime.now().isoformat(timespec="seconds"),
-                       "latest_quarter": latest_q[0][0] if latest_q else "", "window_from": window_from, "dated": ST.dated(recs), "market_phase": phase},
+                       "latest_quarter": latest_q[0][0] if latest_q else "", "window_from": window_from, "dated": ST.dated(recs), "market_phase": phase, "market_cycle": _CYCLE},
               "companies": recs}
     with gzip.open(out / LATEST, "wt", encoding="utf-8") as fh:
         json.dump(record, fh, default=str, ensure_ascii=False)

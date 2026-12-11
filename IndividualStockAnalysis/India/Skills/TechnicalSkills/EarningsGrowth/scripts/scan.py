@@ -35,7 +35,7 @@ def link(s: str) -> str:
 # ---------------------------------------------------------------- one company
 
 def base(m: dict) -> tuple[D.Company, dict]:
-    c = D.load(m["symbol"], m["company"], m["group"], m["rank"])
+    c = D.load_prices(D.load(m["symbol"], m["company"], m["group"], m["rank"]))
     strong, g = R.strong_now(c)
     return c, {"strong": strong, "eps_growth": g}
 
@@ -51,7 +51,21 @@ def judge(c: D.Company, group: R.Check, as_of: dt.date) -> dict:
     by = {x.key: x for x in cs}
     fails = [x.key for x in cs if x.core and x.passed is False]
     dec = by["decelerating"].measured
+    one_decel = "one quarter of major deceleration" in dec
+    slow = by["growth_slowing"].passed is False
+    earlier, latest_year, _ = R.annual_rates(c)
+    kind, hint, pe = R.kind(c), R.slowdown_hint(c), R.pe(c, as_of)
+    cheaper = pe["pe"] is not None and (pe["pe"] < K.PE_BEGIN[0] or (pe["pe_year_ago"] is not None and pe["pe"] < pe["pe_year_ago"]))
+    rising = R.eps_growths(c)[-K.PE_QUARTERS:]
     return {
+        "kind": kind, "cyclical": kind == R.CYCLICAL, "turnaround": R.turnaround(c), "young": R.young(c, as_of),
+        "listed": c.listed.isoformat() if c.listed else None, "slowdown_hint": hint, "cyclical_slowdown": bool(kind == R.CYCLICAL and hint),
+        "growth_slowing": slow, "annual_earlier": earlier, "annual_latest": latest_year,
+        "pe": pe["pe"], "pe_year_ago": pe["pe_year_ago"], "pe_band": R.pe_band(pe["pe"]), "pe_why": pe["why"], "eps_4q": pe["eps_4q"], "eps_4q_reported": pe["eps_4q_reported"],
+        "price": pe["price"], "price_day": pe["price_day"],
+        "pe_low_justified": bool(cheaper and ("decelerating" in fails or one_decel or slow)),
+        "pe_lowest_in_group": False, "pe_group_n": 0, "pe_group_median": None,           # set once every company is judged
+        "profits_rising": len(rising) == K.PE_QUARTERS and all((k_ == R.GROWTH and g_ > 0) or k_ == R.TURNAROUND for _, g_, k_ in rising),
         "symbol": c.symbol, "company": c.company, "group": c.group, "rank": c.rank, "industry": c.industry,
         "broad_industry": c.broad_industry, "lender": c.lender, "basis": c.basis.get("quarters", ""),
         "latest": p, "eps": c.eps_q.get(p) if p else None, "eps_growth": g, "eps_kind": k, "sales_growth": gs,
@@ -62,7 +76,7 @@ def judge(c: D.Company, group: R.Check, as_of: dt.date) -> dict:
         "strengtheners": sum(1 for x in cs if not x.core and x.passed), "strengtheners_judged": sum(1 for x in cs if not x.core and x.passed is not None),
         "hold": by["both_accelerating"].passed is True, "accelerating": by["accelerating"].passed is True,
         "winner_70": k == R.GROWTH and g is not None and g >= K.EPS_WINNER_GROWTH,
-        "one_quarter_decel": "one quarter of major deceleration" in dec, "restated": c.restated,
+        "one_quarter_decel": one_decel, "restated": c.restated,
         "checks": [{"key": x.key, "group": x.group, "rule": x.rule, "measured": x.measured, "result": x.mark(), "core": x.core,
                     "value": x.value} for x in cs],
     }
@@ -128,6 +142,57 @@ def headline(r: dict) -> str:
             f"{R.pct(r['roe'], False)}.** {q}")
 
 
+KIND_WORDS = {R.GROWTH_STOCK: "growth", R.CYCLICAL: "cyclical", R.TURNAROUND_STOCK: "turnaround", R.OTHER: "other"}
+
+
+def pe_txt(x: float | None) -> str:
+    return "—" if x is None else f"{x:,.1f}"
+
+
+def kind_txt(r: dict) -> str:
+    return KIND_WORDS[r["kind"]] + (" · young" if r["young"] and r["kind"] == R.GROWTH_STOCK else "")
+
+
+def cycle_lines(r: dict) -> list[str]:
+    """The company against the document's market cycle, weeding-out and P/E passages, in sentences."""
+    by = {x["key"]: x for x in r["checks"]}
+    k = r["kind"]
+    A = [{R.GROWTH_STOCK: f"**A growth stock** — {by['growth_stock']['measured']}; not in a cyclical industry, and no loss turned to profit. "
+                          "\"Three of the 4 big market winners were growth stocks.\"",
+          R.CYCLICAL: f"**A cyclical stock** — {r['industry'] or r['broad_industry']}, one of the industries the document names (steel, chemicals, "
+                      "paper, rubber, autos, machinery). \"Rallies in cyclical stocks tend to be more short lived and falter on the first hint of "
+                      "recession or earnings slowdown\"; they \"usually lack in initial bull market\". "
+                      + (f"**The first hint of a slowdown is here:** {r['slowdown_hint']}." if r["slowdown_hint"] else
+                         "No hint of an earnings slowdown in the latest quarter."),
+          R.TURNAROUND_STOCK: f"**A turnaround** — {r['turnaround']}. \"One in four [of the big winners] was a cyclical or turnaround.\"",
+          R.OTHER: f"**Neither a growth stock nor a cyclical or turnaround** — {by['growth_stock']['measured']}."}[k]]
+    if r["young"] and k == R.GROWTH_STOCK:
+        A.append(f"**A young growth stock** — listed on NSE on {r['listed']}, within 8 years. \"Young growth stocks will typically dominate "
+                 "for atleast 2 bull market cycles.\"")
+    gs = by["growth_slowing"]
+    A.append(("**Annual growth slowing — a red flag:** " if gs["result"] == "FAIL" else "**Annual growth against its earlier rate:** ") + gs["measured"] + ".")
+    if r["pe"] is None:
+        A.append(f"**P/E:** none — {r['pe_why'] or 'no price or EPS on file'}.")
+    else:
+        where = {f"under {K.PE_BEGIN[0]}": f"under the {K.PE_BEGIN[0]}–{K.PE_BEGIN[1]} at which most of the biggest winners began",
+                 f"{K.PE_BEGIN[0]}–{K.PE_BEGIN[1]}": "in the range at which most of the biggest winners began",
+                 f"{K.PE_BEGIN[1]}–{K.PE_EXPANDED[0]}": f"above the {K.PE_BEGIN[0]}–{K.PE_BEGIN[1]} at which most of the biggest winners began",
+                 f"{K.PE_EXPANDED[0]}–{K.PE_EXPANDED[1]}": "in the range the winners' P/Es expanded to",
+                 f"over {K.PE_EXPANDED[1]}": f"above the {K.PE_EXPANDED[0]}–{K.PE_EXPANDED[1]} the winners' P/Es expanded to"}[r["pe_band"]]
+        s = (f"**P/E {pe_txt(r['pe'])}** — the close of {r['price_day']} (₹{r['price']:,.2f}) ÷ the EPS of the four quarters to {r['latest']} "
+             f"(₹{r['eps_4q']:,.2f}" + (f" with exceptional items taken out; ₹{r['eps_4q_reported']:,.2f} as reported"
+                                        if abs(r["eps_4q"] - r["eps_4q_reported"]) >= 0.005 else "") + f"); {where}" + (f"; a year ago {pe_txt(r['pe_year_ago'])}" if r["pe_year_ago"] is not None else "")
+             + ". The P/E is shown, not judged: \"primary consideration should be given to rate of increase of earnings and not P/E\".")
+        if r["pe_low_justified"]:
+            s += (" **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "
+                  "\"so low P/E was justified\".")
+        if r["pe_lowest_in_group"]:
+            s += (f" **The lowest P/E of its industry** ({r['pe_group_n']} companies with one; their median {pe_txt(r['pe_group_median'])}): "
+                  "buying the lowest P/E of a group is \"another wrong use of P/E … the difference is because of a reason\".")
+        A.append(s)
+    return A
+
+
 def company_page(c: D.Company, r: dict, as_of: dt.date) -> str:
     A = [f"# {c.symbol} — {c.company}", "",
          f"*Earnings-growth skill · results to {r['latest'] or '—'} ({r['basis'] or '—'} figures) · as of {as_of}*", "",
@@ -139,6 +204,10 @@ def company_page(c: D.Company, r: dict, as_of: dt.date) -> str:
         notes.append("**One quarter of major deceleration** (the latest): the document waits for a second before turning negative.")
     if r["winner_70"]:
         notes.append("**EPS up more than 70%** in the latest quarter, like three of four of the best performers before they took off.")
+    if r["growth_slowing"]:
+        notes.append("**Annual growth slowing (§2, a red flag):** the latest year's growth is half the earlier rate or less.")
+    if r["cyclical_slowdown"]:
+        notes.append("**A cyclical with the first hint of an earnings slowdown** — where the document says its rallies falter.")
     if c.lender:
         notes.append("A bank or finance company: its *revenue*, *financing profit* and *financing margin* are read as sales, "
                      "operating profit and operating margin.")
@@ -148,6 +217,7 @@ def company_page(c: D.Company, r: dict, as_of: dt.date) -> str:
     A += ["![quarterly EPS, sales and annual EPS](../charts/" + fname(c.symbol) + ".png)", "",
           f"**The company.** {'Nifty Total Market member' if r['group'] == 'NTM' else 'Not in the Nifty Total Market: one of the 1,250 largest listed companies by market value'}"
           + (f" (rank {r['rank']})" if r["rank"] else "") + f". Industry: {c.industry or '—'} ({c.broad_industry or '—'}).", "",
+          "## The market cycle, weeding out, and the P/E (§2)", ""] + [x + "\n" for x in cycle_lines(r)] + [
           "## Quarterly results", ""] + quarter_table(c) + ["", "## Annual results", ""] + annual_table(c) + [
           "", "## The rules, one by one", "",
           "Core rules must all pass for the company to qualify; the others strengthen it. Where the document gives no number, "
@@ -175,7 +245,45 @@ def _key_growth(r: dict) -> float:
     return r["eps_growth"] if r["eps_growth"] is not None else (99.0 if r["eps_kind"] == R.TURNAROUND else -99.0)
 
 
-def render(rs: list[dict], as_of: dt.date) -> str:
+def _med(xs) -> float | None:
+    xs = [x for x in xs if x is not None]
+    return statistics.median(xs) if xs else None
+
+
+def _share(k: int, n: int) -> str:
+    return f"{k / n:.1%}" if n else "—"
+
+
+def cycle_words(cy: dict | None) -> list[str]:
+    """Where the market stands in its cycle, in sentences."""
+    if not cy:
+        return ["No index history on file to date the market's cycle from."]
+    lo, hi = K.BULL_YEARS
+    A = [f"The {K.MARKET_INDEX}'s closes on file run from {cy['from']} to {cy['to']} ({cy['history_years']:.1f} years). A *bear market* is read as a "
+         f"fall of {K.BEAR_MARKET_FALL:.0%} or more from a high (Skill: the usual convention; the document gives no number)."]
+    bears = "; ".join(f"{b['high']} → {b['low']}, down {b['fall']:.1%}" for b in cy["bears"])
+    if cy["in_bear"]:
+        A.append(f"**The index is in a bear market**: {cy['below_high']:.1%} below its high of {cy['bears'][-1]['high']}. Bear markets on file: {bears}.")
+    elif cy["bull_from"]:
+        age = cy["bull_years"]
+        A.append(f"**Bear markets on file:** {bears}. **The present advance began at the low of {cy['bull_from']}: {age:.1f} years ago** — "
+                 + (f"longer than the {lo}–{hi} years the document gives for most bull markets" if age > hi else
+                    f"within the {lo}–{hi} years the document gives for most bull markets" if age >= lo else
+                    f"younger than the {lo}–{hi} years most bull markets last: its initial phase, by the document's count")
+                 + f". The index stands {cy['below_high']:.1%} below its high of {cy['high']}.")
+    else:
+        A.append(f"No fall of {K.BEAR_MARKET_FALL:.0%} on file: the advance is at least {cy['history_years']:.1f} years old. The index stands "
+                 f"{cy['below_high']:.1%} below its high of {cy['high']}.")
+    short = [f for f in cy["falls"] if f["fall"] < K.BEAR_MARKET_FALL]
+    if short:
+        A.append(f"**Falls of {K.CORRECTION_FALL:.0%} or more that stopped short of a bear market:** "
+                 + "; ".join(f"{f['high']} → {f['low']}, down {f['fall']:.1%}" for f in short) + "."
+                 + (f" From the last of those lows the index is up {cy['since_last_low']:.1%} in {cy['since_last_low_years']:.1f} years — the age of "
+                    "the advance for a reader who counts that fall as the bear market." if cy["last_fall"] in short else ""))
+    return A
+
+
+def render(rs: list[dict], as_of: dt.date, cycle: dict | None = None) -> str:
     n = len(rs)
     judged = [r for r in rs if r["latest"]]
     q = sorted([r for r in rs if r["qualifies"]], key=lambda r: (-r["strengtheners"], -_key_growth(r)))
@@ -191,8 +299,9 @@ def render(rs: list[dict], as_of: dt.date) -> str:
          "**A company qualifies** when every core rule passes: EPS up 25%+ in the latest quarter, also without one-offs; "
          "operating profit up; the operating margin not deteriorating; profit up at least as much as sales; sales up 20%+; "
          "no two quarters of major deceleration; at least one other strong company in its industry; EPS up in each of the last "
-         "3 years, compounding 25%+ a year; return on equity of 17%+; results not out of date — and the annual rules can be "
-         "judged (four consecutive years of EPS, a balance sheet).", "",
+         "3 years, compounding 25%+ a year, and the latest year's growth not dropped to half an earlier rate of 25%+; return on "
+         "equity of 17%+; results not out of date — and the annual rules can be judged (four consecutive years of EPS, a balance "
+         "sheet). Each company is also marked a growth stock, a cyclical or a turnaround, and its P/E is shown — never judged.", "",
          "## At a glance", "",
          "| | Companies |", "|---|---:|",
          f"| With quarterly results to judge | {len(judged)} |",
@@ -205,21 +314,31 @@ def render(rs: list[dict], as_of: dt.date) -> str:
          f"| **Every core rule passes — qualify** | **{len(q)}** ({sum(1 for r in q if r['group'] == 'NTM')} NTM, {sum(1 for r in q if r['group'] == 'Size')} Size) |",
          f"| Fail exactly one core rule | {len(one)} |",
          f"| Both sales and earnings accelerating 3 quarters running (\"hold on\") | {sum(1 for r in judged if r['hold'])} |",
-         f"| Two quarters of major earnings deceleration | {sum(1 for r in judged if 'decelerating' in r['failed_core'])} |", ""]
+         f"| Two quarters of major earnings deceleration | {sum(1 for r in judged if 'decelerating' in r['failed_core'])} |",
+         f"| Annual growth dropped to half an earlier rate of 25%+ (a red flag) | {sum(1 for r in judged if r['growth_slowing'])} |",
+         f"| Growth stocks · cyclicals · turnarounds · other | {sum(1 for r in judged if r['kind'] == R.GROWTH_STOCK)} · "
+         f"{sum(1 for r in judged if r['kind'] == R.CYCLICAL)} · {sum(1 for r in judged if r['kind'] == R.TURNAROUND_STOCK)} · "
+         f"{sum(1 for r in judged if r['kind'] == R.OTHER)} |",
+         f"| With a P/E (a profit over the last four quarters) · at {K.PE_BEGIN[0]}–{K.PE_BEGIN[1]} times | {sum(1 for r in judged if r['pe'] is not None)} · "
+         f"{sum(1 for r in judged if r['pe_band'] == f'{K.PE_BEGIN[0]}–{K.PE_BEGIN[1]}')} |", ""]
     # 1 qualifying
     A += ["## 1. Companies that pass every core rule", "",
           "Ordered by the strengtheners passed (EPS 40%+, three strong quarters, the operating margin rising, no dilution, "
-          "accelerating, sales and earnings both accelerating, ROE 25%+, stable annual earnings), then by the latest quarter's EPS growth.", "",
-          "| Company | Group | Industry | Quarter | EPS vs a year earlier | Sales | OPM (a year earlier) | EPS a year, 3 years | ROE | Strengtheners | Notes |",
-          "|---|---|---|---|---:|---:|---|---:|---:|---:|---|"]
+          "accelerating, sales and earnings both accelerating, ROE 25%+, stable annual earnings, a growth stock), then by the latest "
+          "quarter's EPS growth. *Kind*: growth, cyclical or turnaround (section 6). *P/E*: the last close ÷ the EPS of the last four "
+          "quarters, and a year ago — shown, not judged (section 8).", "",
+          "| Company | Group | Industry | Kind | Quarter | EPS vs a year earlier | Sales | OPM (a year earlier) | EPS a year, 3 years | ROE | P/E (a year ago) | Strengtheners | Notes |",
+          "|---|---|---|---|---|---:|---:|---|---:|---:|---:|---:|---|"]
     for r in q:
         notes = ", ".join(x for x in ("hold on" if r["hold"] else "", "70%+" if r["winner_70"] else "",
                                        "accelerating" if r["accelerating"] else "",
-                                       "1 quarter of deceleration" if r["one_quarter_decel"] else "") if x)
-        A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {r['latest']} | {gtxt(r)} | {stxt(r)} | "
-                 f"{_opm(r)} | {R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {r['strengtheners']} of {r['strengtheners_judged']} | {notes} |")
+                                       "1 quarter of deceleration" if r["one_quarter_decel"] else "",
+                                       "a cyclical with a hint of slowdown" if r["cyclical_slowdown"] else "",
+                                       "lowest P/E of its industry" if r["pe_lowest_in_group"] else "") if x)
+        A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {kind_txt(r)} | {r['latest']} | {gtxt(r)} | {stxt(r)} | "
+                 f"{_opm(r)} | {R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {_pe2(r)} | {r['strengtheners']} of {r['strengtheners_judged']} | {notes} |")
     if not q:
-        A.append("| None | | | | | | | | | | |")
+        A.append("| None | | | | | | | | | | | | |")
     # 2 near misses
     A += ["", "## 2. Near misses — one core rule fails", "", "Grouped by the rule that fails, the strongest latest quarter first.", ""]
     by_rule = defaultdict(list)
@@ -234,7 +353,7 @@ def render(rs: list[dict], as_of: dt.date) -> str:
             A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {r['latest']} | {gtxt(r)} | {stxt(r)} | "
                      f"{R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {m.replace('|', '/')[:150]} |")
         if len(lst) > 40:
-            A.append(f"| … and {len(lst) - 40} more (see section 7) | | | | | | | | |")
+            A.append(f"| … and {len(lst) - 40} more (see section 11) | | | | | | | | |")
         A.append("")
     # 3 the biggest quarterly increases
     big = sorted([r for r in judged if r["winner_70"] and r["sales_kind"] == R.GROWTH and r["sales_growth"] >= K.SALES_MIN_GROWTH],
@@ -281,25 +400,156 @@ def render(rs: list[dict], as_of: dt.date) -> str:
     for s_, t, name, med, strong, qual in rows[:40]:
         A.append(f"| {name} | {t} | {s_} | {R.pct(med)} | {', '.join(r['symbol'] for r in strong[:8])}{' …' if len(strong) > 8 else ''} | "
                  f"{', '.join(link(r['symbol']) for r in qual)} |")
-    # 6 why companies fail
+    A += [""] + cycle_section(rs, judged, q, one, cycle) + weed_section(judged) + pe_section(judged, q)
+    # 9 why companies fail
     fails = Counter(k for r in judged for k in r["failed_core"])
     na = Counter(x["key"] for r in judged for x in r["checks"] if x["core"] and x["result"] == "n/a")
-    A += ["", "## 6. Why companies fail — each core rule", "", f"Of the {len(judged)} companies with results (a company can fail several):", "",
+    A += ["## 9. Why companies fail — each core rule", "", f"Of the {len(judged)} companies with results (a company can fail several):", "",
           "| Rule | Fails | Cannot be judged |", "|---|---:|---:|"]
     for k in [x["key"] for x in judged[0]["checks"] if x["core"]] if judged else []:
         A.append(f"| {k.replace('_', ' ')}: {names[k][:110]} | {fails.get(k, 0)} | {na.get(k, 0)} |")
     # method
-    A += ["", "## 7. How the document's rules are read", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in R.METHOD]
+    A += ["", "## 10. How the document's rules are read", "", "| Document | Measured as |", "|---|---|"] + [f"| {a} | {b} |" for a, b in R.METHOD]
     # every company
-    A += ["", "## 8. Every company", "", "| Company | Group | Industry | Quarter | EPS | Sales | EPS a year, 3 years | ROE | Status |",
-          "|---|---|---|---|---:|---:|---:|---:|---|"]
+    A += ["", "## 11. Every company", "", "| Company | Group | Industry | Kind | Quarter | EPS | Sales | EPS a year, 3 years | ROE | P/E | Status |",
+          "|---|---|---|---|---|---:|---:|---:|---:|---:|---|"]
     for r in sorted(rs, key=lambda r: r["symbol"]):
         st = status(r)
-        A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {r['latest'] or '—'} | {gtxt(r)} | {stxt(r)} | "
-                 f"{R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {st} |")
+        A.append(f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | {kind_txt(r)} | {r['latest'] or '—'} | {gtxt(r)} | {stxt(r)} | "
+                 f"{R.pct(r['eps_cagr'])} | {R.pct(r['roe'], False)} | {pe_txt(r['pe'])} | {st} |")
     A += ["", "*Source: the companies' reported results (quarterly and annual profit and loss, balance sheets), refreshed by "
           "`QuarterlyResults/fetch_financials.py`; groups and ranks from `PriceVolume/`.*", ""]
     return "\n".join(A)
+
+
+def _pe2(r: dict) -> str:
+    return pe_txt(r["pe"]) + (f" ({pe_txt(r['pe_year_ago'])})" if r["pe"] is not None and r["pe_year_ago"] is not None else "")
+
+
+def _row(r: dict, *cells: str) -> str:
+    return f"| {link(r['symbol'])} — {r['company']} | {r['group']} | {r['industry']} | " + " | ".join(cells) + " |"
+
+
+def cycle_section(rs: list[dict], judged: list[dict], q: list[dict], one: list[dict], cycle: dict | None) -> list[str]:
+    """Section 6: the market's cycle, and the companies as growth stocks, cyclicals and turnarounds."""
+    kinds = (R.GROWTH_STOCK, R.CYCLICAL, R.TURNAROUND_STOCK, R.OTHER)
+    A = ["## 6. The market cycle — growth, cyclical and turnaround stocks", "",
+         "\"Most bull markets last 2-4 years and are followed by a bear market. Growth companies lead the initial phase of bull market … "
+         "Cyclical stocks like steel, chemicals, paper, rubber, autos and machinery usually lack in initial bull market … Three of the 4 "
+         "big market winners were growth stocks, one in four was a cyclical or turnaround.\"", ""] + [x + "\n" for x in cycle_words(cycle)] + [
+         "**Every company by kind.** *Cyclical*: in one of the industries the document names, by the source's industry (the mapping is in "
+         "section 10). *Turnaround*: a loss turned to profit — the latest quarter against a year earlier, or a loss in one of the three years "
+         "before the latest year's profit. *Growth*: neither, and EPS compounding 25%+ a year over 3 years. *Other*: none of these.", "",
+         "| Kind | Companies | Strong latest quarter | Median EPS growth, latest quarter | Qualify | One core rule short | Median P/E |",
+         "|---|---:|---:|---:|---:|---:|---:|"]
+    for k in kinds:
+        lst = [r for r in judged if r["kind"] == k]
+        A.append(f"| {KIND_WORDS[k].capitalize()} | {len(lst)} | {sum(1 for r in lst if r['_strong'])} ({_share(sum(1 for r in lst if r['_strong']), len(lst))}) | "
+                 f"{R.pct(_med(r['eps_growth'] for r in lst))} | {sum(1 for r in lst if r['qualifies'])} | "
+                 f"{sum(1 for r in lst if r in one)} | {pe_txt(_med(r['pe'] for r in lst))} |")
+    gq = sum(1 for r in q if r["kind"] == R.GROWTH_STOCK)
+    A += ["", f"**Of the {len(q)} companies that qualify, {gq} are growth stocks ({_share(gq, len(q))}), "
+          f"{sum(1 for r in q if r['kind'] == R.CYCLICAL)} cyclicals and {sum(1 for r in q if r['kind'] == R.TURNAROUND_STOCK)} turnarounds** — "
+          "the document's winners were three growth stocks in four.", ""]
+    slow = sorted([r for r in judged if r["cyclical_slowdown"] and (r["qualifies"] or r in one or r["_strong"])],
+                  key=lambda r: (not r["qualifies"], len(r["failed_core"]), r["symbol"]))
+    A += [f"**Cyclicals with the first hint of an earnings slowdown** ({len(slow)} that qualify, are one rule short, or have a strong latest quarter): "
+          "\"Rallies in cyclical stocks tend to be more short lived and falter on the first hint of recession or earnings slowdown.\" The hint: the "
+          "latest quarter's EPS lower than a year earlier, or its growth below both the quarter before's and the average of the three before.", "",
+          "| Company | Group | Industry | Quarter | EPS | Sales | The hint | Qualifies / fails |", "|---|---|---|---|---:|---:|---|---|"]
+    A += [_row(r, r["latest"], gtxt(r), stxt(r), r["slowdown_hint"], status(r)) for r in slow[:40]] or ["| None | | | | | | | |"]
+    if len(slow) > 40:
+        A.append(f"| … and {len(slow) - 40} more | | | | | | | |")
+    yg = sorted([r for r in judged if r["young"] and r["kind"] == R.GROWTH_STOCK and (r["qualifies"] or r in one)],
+                key=lambda r: (not r["qualifies"], -_key_growth(r)))
+    A += ["", f"**Young growth stocks that qualify or are one rule short** ({len(yg)}): \"Young growth stocks will typically dominate for atleast 2 "
+          f"bull market cycles.\" Young: listed on NSE within {K.YOUNG_CYCLES * K.BULL_YEARS[1]} years.", "",
+          "| Company | Group | Industry | Listed | Quarter | EPS | Sales | EPS a year, 3 years | P/E | Qualifies / fails |", "|---|---|---|---|---|---:|---:|---:|---:|---|"]
+    A += [_row(r, r["listed"], r["latest"], gtxt(r), stxt(r), R.pct(r["eps_cagr"]), pe_txt(r["pe"]), status(r)) for r in yg] or ["| None | | | | | | | | | |"]
+    return A + [""]
+
+
+def weed_section(judged: list[dict]) -> list[str]:
+    """Section 7: three years of growth, and growth dropping from its earlier rate."""
+    res = lambda r, k: next(x for x in r["checks"] if x["key"] == k)["result"]                     # noqa: E731
+    can = [r for r in judged if res(r, "eps_each_year") != "n/a"]
+    out = sum(1 for r in can if res(r, "eps_each_year") == "FAIL")
+    slow = sorted([r for r in judged if r["growth_slowing"]], key=lambda r: (len(r["failed_core"]), -(r["annual_earlier"] or 0)))
+    only = [r for r in slow if r["failed_core"] == ["growth_slowing"]]
+    A = ["## 7. Weeding out the losers", "",
+         f"**\"Insisting on 3 years of earnings growth will help weed out {K.WEED_OUT_SHARE:.0%} of the stocks.\"** Of the {len(can)} companies with four "
+         f"consecutive years of EPS on file, {out} ({_share(out, len(can))}) do not have EPS up in each of the last 3 years.", "",
+         f"**\"If the growth rates drop from the earlier rates that is a red flag. Example YoY annual growth of 30% if drops to 10-15%.\"** "
+         f"{len(slow)} companies grew EPS {K.SLOW_FROM:.0%}+ a year over the two years before the latest and then half that rate or less, and under "
+         f"{K.ANNUAL_MIN_GROWTH:.0%}, in the latest year. {len(only)} of them pass every other core rule"
+         + (": " + ", ".join(link(r["symbol"]) for r in only) if only else "") + ". Those that fail the fewest other rules:", "",
+         "| Company | Group | Industry | EPS a year, the two years before | The latest year | Quarter | EPS, latest quarter | Sales | Qualifies / fails |",
+         "|---|---|---|---:|---:|---|---:|---:|---|"]
+    A += [_row(r, R.pct(r["annual_earlier"]), R.pct(r["annual_latest"]), r["latest"], gtxt(r), stxt(r), status(r)) for r in slow[:40]] or ["| None | | | | | | | | |"]
+    if len(slow) > 40:
+        A.append(f"| … and {len(slow) - 40} more (section 11) | | | | | | | | |")
+    return A + [""]
+
+
+def pe_section(judged: list[dict], q: list[dict]) -> list[str]:
+    """Section 8: the P/E, shown beside the earnings and never judged."""
+    b0, b1 = K.PE_BEGIN
+    x0, x1 = K.PE_EXPANDED
+    bands = [f"under {b0}", f"{b0}–{b1}", f"{b1}–{x0}", f"{x0}–{x1}", f"over {x1}", "none"]
+    label = {bands[0]: f"Under {b0}", bands[1]: f"{b0}–{b1} — where most of the biggest winners began", bands[2]: f"{b1}–{x0}",
+             bands[3]: f"{x0}–{x1} — where the winners' P/Es expanded to", bands[4]: f"Over {x1}", "none": "No P/E (a loss over four quarters, or too few quarters)"}
+    strong = [r for r in judged if r["_strong"]]
+    A = ["## 8. The P/E — shown, not a rule", "",
+         f"\"Beginning P/Es of most biggest winners ranged from {b0}-{b1}, and P/E expansion varied from {x0}-{x1}. Primary consideration should be "
+         "given to rate of increase of earnings (earnings growth) and not P/E.\" The P/E here is the last close ÷ the EPS of the last four "
+         "quarters, with exceptional items taken out. No company passes or fails on it.", "",
+         "| P/E | All companies | Strong latest quarter | Qualify |", "|---|---:|---:|---:|"]
+    for b in bands:
+        A.append(f"| {label[b]} | {sum(1 for r in judged if r['pe_band'] == b)} | {sum(1 for r in strong if r['pe_band'] == b)} | {sum(1 for r in q if r['pe_band'] == b)} |")
+    qp = [r for r in q if r["pe"] is not None]
+    over = sum(1 for r in qp if r["pe"] >= b0)
+    A += ["", f"**\"If you were not willing to buy growth stocks at {b0}-{b1} times earnings, you automatically eliminated biggest winners.\"** Of the "
+          f"{len(qp)} qualifiers with a P/E, {over} trade at {b0} times earnings or more: a limit of {b0} would drop them.", "",
+          "**\"High P/Es signal a bull market\"; \"cyclical stocks usually have lower P/E\".** The median P/E, today and a year ago (the companies with "
+          "both):", "", "| | Companies | Median P/E today | A year ago |", "|---|---:|---:|---:|"]
+    for name, lst in (("All companies", judged), ("Growth stocks", [r for r in judged if r["kind"] == R.GROWTH_STOCK]),
+                      ("Cyclicals", [r for r in judged if r["kind"] == R.CYCLICAL]), ("Turnarounds", [r for r in judged if r["kind"] == R.TURNAROUND_STOCK]),
+                      ("Other", [r for r in judged if r["kind"] == R.OTHER]), ("Companies that qualify", q)):
+        both = [r for r in lst if r["pe"] is not None and r["pe_year_ago"] is not None]
+        A.append(f"| {name} | {len(both)} | {pe_txt(_med(r['pe'] for r in both))} | {pe_txt(_med(r['pe_year_ago'] for r in both))} |")
+    comp = sorted([r for r in strong if r["profits_rising"] and r["pe"] is not None and r["pe_year_ago"] is not None and r["pe"] < r["pe_year_ago"]],
+                  key=lambda r: (len(r["failed_core"]), r["pe"] / r["pe_year_ago"]))
+    A += ["", f"**Earnings rising, the P/E compressed** ({len(comp)}): \"companies whose profits have risen quarter [on] quarter but they are held by the "
+          "general bear market. It compresses the P/E ratio of the stocks to the extent that it attracts institutions.\" EPS up on a year earlier "
+          "in each of the last four quarters, a strong latest quarter, and a P/E lower than a year ago — those failing the fewest core rules first.", "",
+          "| Company | Group | Industry | Kind | Quarter | EPS | Sales | P/E | A year ago | Change | Qualifies / fails |", "|---|---|---|---|---|---:|---:|---:|---:|---:|---|"]
+    A += [_row(r, kind_txt(r), r["latest"], gtxt(r), stxt(r), pe_txt(r["pe"]), pe_txt(r["pe_year_ago"]), R.pct(r["pe"] / r["pe_year_ago"] - 1), status(r))
+          for r in comp[:40]] or ["| None | | | | | | | | | | |"]
+    if len(comp) > 40:
+        A.append(f"| … and {len(comp) - 40} more | | | | | | | | | | |")
+    just = sorted([r for r in judged if r["pe_low_justified"]], key=lambda r: r["pe"])
+    A += ["", f"**A low P/E that the earnings explain** ({len(just)}): \"Gillete and Coca-Cola looked attractive buys because [the] P/Es looked more "
+          f"attractive but the earnings at both were showing a material decelartion. So low P/E was justified.\" A P/E under {b0}, or lower than a year "
+          "ago, on a company with a major deceleration of quarterly earnings (one quarter or two) or annual growth dropped to half its earlier rate. "
+          "The lowest P/Es:", "",
+          "| Company | Group | Industry | P/E | A year ago | EPS, latest quarter | EPS a year: two years before → latest | Deceleration |", "|---|---|---|---:|---:|---:|---|---|"]
+    A += [_row(r, pe_txt(r["pe"]), pe_txt(r["pe_year_ago"]), gtxt(r), f"{R.pct(r['annual_earlier'])} → {R.pct(r['annual_latest'])}",
+               ", ".join(x for x in ("2 quarters" if "decelerating" in r["failed_core"] else "", "1 quarter" if r["one_quarter_decel"] else "",
+                                     "annual growth slowing" if r["growth_slowing"] else "") if x)) for r in just[:30]] or ["| None | | | | | | | |"]
+    if len(just) > 30:
+        A.append(f"| … and {len(just) - 30} more | | | | | | | |")
+    low = sorted([r for r in judged if r["pe_lowest_in_group"]], key=lambda r: (-r["pe_group_n"], r["industry"]))
+    fl = [len(r["failed_core"]) for r in low]
+    A += ["", f"**The lowest P/E of each industry group** ({len(low)} industries with {K.PE_GROUP_MIN}+ companies that have a P/E): \"Another wrong use of "
+          "P/E ratio is for buying the stock in an industry group with the lowest p/E. The difference is because of a reason.\" "
+          f"Of these {len(low)} companies, {sum(1 for r in low if r['qualifies'])} qualify; they fail a median of "
+          f"{statistics.median(fl) if fl else 0:g} core rules. The largest industries:", "",
+          "| Industry | Companies with a P/E | Median P/E | The lowest | Its P/E | The reason — qualifies / fails |", "|---|---:|---:|---|---:|---|"]
+    A += [f"| {r['industry']} | {r['pe_group_n']} | {pe_txt(r['pe_group_median'])} | {link(r['symbol'])} — {r['company']} | {pe_txt(r['pe'])} | {status(r)} |"
+          for r in low[:40]] or ["| None | | | | | |"]
+    if len(low) > 40:
+        A.append(f"| … and {len(low) - 40} more industries | | | | | |")
+    return A + [""]
 
 
 def _opm(r: dict) -> str:
@@ -335,7 +585,23 @@ def judge_all(as_of: dt.date) -> list[tuple[D.Company, dict]]:
         r = judge(c, R.group_check(c, peers, level, name), as_of)
         r["_strong"] = bool(b["strong"])
         out.append((c, r))
+    mark_lowest_pe([r for _, r in out])
     return out
+
+
+def mark_lowest_pe(rs: list[dict]) -> None:
+    """In every industry with enough companies that have a P/E: its median, and which company has the lowest."""
+    by_ind = defaultdict(list)
+    for r in rs:
+        if r["industry"] and r["pe"] is not None:
+            by_ind[r["industry"]].append(r)
+    for lst in by_ind.values():
+        if len(lst) < K.PE_GROUP_MIN:
+            continue
+        m = statistics.median(r["pe"] for r in lst)
+        low = min(lst, key=lambda r: (r["pe"], r["symbol"]))
+        for r in lst:
+            r["pe_group_n"], r["pe_group_median"], r["pe_lowest_in_group"] = len(lst), m, r is low
 
 
 def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list[dict]:
@@ -358,13 +624,16 @@ def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list
         with cf.ThreadPoolExecutor(max_workers=1) as ex:                       # matplotlib: one at a time
             list(ex.map(draw, todo))
     rs = [r for _, r in out]
-    (OUT / "EARNINGS_GROWTH_REPORT.md").write_text(render(rs, as_of))
+    cycle = R.market_cycle(D.index_closes(), as_of)
+    (OUT / "EARNINGS_GROWTH_REPORT.md").write_text(render(rs, as_of, cycle))
     keys = [x["key"] for x in rs[0]["checks"]] if rs else []
     with open(OUT / "_earnings.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["symbol", "company", "group", "rank", "industry", "broad_industry", "lender", "basis", "latest_quarter", "eps",
                     "eps_growth", "sales_growth", "opm", "opm_year_ago", "eps_cagr_3y", "roe", "roe_year", "qualifies", "failed_core",
-                    "strengtheners", "hold", "accelerating", "eps_70"] + [f"rule_{k}" for k in keys])
+                    "strengtheners", "hold", "accelerating", "eps_70", "kind", "young", "listed", "cyclical_slowdown", "annual_eps_growth_earlier",
+                    "annual_eps_growth_latest", "price", "eps_4q", "pe", "pe_year_ago", "pe_low_justified", "pe_lowest_in_group"]
+                   + [f"rule_{k}" for k in keys])
         for r in sorted(rs, key=lambda r: r["symbol"]):
             res = {x["key"]: x["result"] for x in r["checks"]}
             w.writerow([r["symbol"], r["company"], r["group"], r["rank"] or "", r["industry"], r["broad_industry"], r["lender"], r["basis"],
@@ -373,9 +642,12 @@ def run(as_of: dt.date, only: list[str], charts: bool, workers: int = 4) -> list
                         "" if r["sales_growth"] is None else round(r["sales_growth"], 4), r["opm"] if r["opm"] is not None else "",
                         r["opm_year_ago"] if r["opm_year_ago"] is not None else "", "" if r["eps_cagr"] is None else round(r["eps_cagr"], 4),
                         "" if r["roe"] is None else round(r["roe"], 4), r["roe_year"], r["qualifies"], " ".join(r["failed_core"]),
-                        r["strengtheners"], r["hold"], r["accelerating"], r["winner_70"]] + [res.get(k, "") for k in keys])
+                        r["strengtheners"], r["hold"], r["accelerating"], r["winner_70"], r["kind"], "" if r["young"] is None else r["young"],
+                        r["listed"] or "", r["cyclical_slowdown"]] + ["" if r[k] is None else round(r[k], 4) for k in
+                                                                     ("annual_earlier", "annual_latest", "price", "eps_4q", "pe", "pe_year_ago")]
+                       + [r["pe_low_justified"], r["pe_lowest_in_group"]] + [res.get(k, "") for k in keys])
     with gzip.open(OUT / LATEST, "wt") as fh:
-        json.dump({"as_of": as_of.isoformat(), "companies": rs}, fh, default=str)
+        json.dump({"as_of": as_of.isoformat(), "market_cycle": cycle, "companies": rs}, fh, default=str)
     return rs
 
 

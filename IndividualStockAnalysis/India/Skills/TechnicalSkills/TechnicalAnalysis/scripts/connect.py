@@ -108,6 +108,17 @@ def alignment(trend: str, strong: bool | None) -> str:
     return "price_ahead" if trend == "uptrend" else "neither"
 
 
+# ---------------------------------------------------------------- the price since the market's last low
+
+def since_low(b, fall: dict | None) -> float | None:
+    """The stock's change from the day the market made the low of its last fall of 10%+ to the last day; None where
+    the stock has no price on file that early."""
+    if not fall or b.dates[0] > fall["low"]:
+        return None
+    i = next(i for i, d in enumerate(b.dates) if d >= fall["low"])
+    return float(b.c[-1] / b.c[i] - 1) if b.c[i] else None
+
+
 # ---------------------------------------------------------------- volume now
 
 def volume_trend(b) -> dict | None:

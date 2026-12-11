@@ -115,6 +115,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Cables - Electricals (Industrial Products). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**Neither a growth stock nor a cyclical or turnaround** — a loss in Mar 2026.
+
+**Annual growth against its earlier rate:** a loss in Mar 2025: no earlier growth rate to drop from.
+
+**P/E:** none — a loss over the four quarters to Sep 2026 (EPS ₹-7.60).
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -144,7 +152,7 @@ Industry: Cables - Electricals (Industrial Products).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-1.92 against ₹-3.97 in Sep 2025 — a loss now | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: a loss now | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -30.0%; Jun 2026 a loss now; Sep 2026 a loss now | ❌ **fail** |
@@ -164,6 +172,8 @@ Industry: Cables - Electricals (Industrial Products).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | -15.5% (Mar 2026: profit ₹-43 cr on average equity ₹278 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | -15.5% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. | a loss in one of the 4 years | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | a loss in Mar 2025: no earlier growth rate to drop from | — n/a |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | a loss in Mar 2026 | — n/a |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/QUADFUTURE.md](../../EarningsGrowthAnalysis/companies/QUADFUTURE.md).*
 

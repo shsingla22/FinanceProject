@@ -1,12 +1,20 @@
 # OFSS — Oracle Financial Services Software Ltd.
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-11*
 
 **Sep 2026: EPS +28.4%, sales +6.6% on the same quarter a year earlier; EPS +13.2% a year over 3 years; return on equity 32.6%.** Does not qualify — fails sales growth, annual growth.
 
 ![quarterly EPS, sales and annual EPS](../charts/OFSS.png)
 
 **The company.** Nifty Total Market member (rank 126). Industry: Software Products (IT - Software).
+
+## The market cycle, weeding out, and the P/E (§2)
+
+**Neither a growth stock nor a cyclical or turnaround** — EPS compounded +13.2% a year over 3 years — under the 25% of a growth stock.
+
+**Annual growth against its earlier rate:** EPS +14.5% a year from Mar 2023 to Mar 2025, then +10.7% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from.
+
+**P/E 23.7** — the close of 2026-12-08 (₹9,700.00) ÷ the EPS of the four quarters to Sep 2026 (₹409.98); under the 25–50 at which most of the biggest winners began; a year ago 29.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
 
 ## Quarterly results
 
@@ -39,7 +47,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹80.64 against ₹62.82 in Sep 2025 — +28.4% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +28.4% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +30.5%; Jun 2026 +120.1%; Sep 2026 +28.4% | ✅ pass |
@@ -59,5 +67,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 32.6% (Mar 2026: profit ₹2,639 cr on average equity ₹8,094 cr) | ✅ pass |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 32.6% | ✅ pass |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.025 on average from its trend (trend +12.6% a year) | ✅ pass |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +14.5% a year from Mar 2023 to Mar 2025, then +10.7% in Mar 2026 — the earlier rate was under 25%: no growth stock's rate to drop from | ✅ pass |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +13.2% a year over 3 years — under the 25% of a growth stock | ❌ **fail** |
 
 *Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

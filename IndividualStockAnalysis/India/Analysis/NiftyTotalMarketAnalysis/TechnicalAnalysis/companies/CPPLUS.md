@@ -4,9 +4,9 @@
 
 **Chart:** Base on top of base: Breakout on 2026-03-25 over the pivot ₹1,759.00 on volume +128.4% vs normal; last close ₹4,524.60, +157.2% from the pivot (the same base also meets the flat base rules). Qualifies — every core rule passes.
 
-**Earnings:** Sep 2026: EPS +153.4%, sales +89.8% on the same quarter a year earlier; EPS +46.9% a year over 3 years; return on equity 25.4%. Does not qualify — fails eps each year.
+**Earnings:** Sep 2026: EPS +153.4%, sales +89.8% on the same quarter a year earlier; EPS +46.9% a year over 3 years; return on equity 25.4%. Does not qualify — fails eps each year, growth slowing.
 
-**Together:** a qualifying base on top of base (breakout 2026-03-25); the earnings are one core rule short of qualifying. Price and earnings both rising.
+**Together:** a qualifying base on top of base (breakout 2026-03-25); the latest quarter is strong, but the earnings fail more than one core rule. Price and earnings both rising.
 
 ![price, patterns and earnings on one time axis](../charts/CPPLUS.png)
 
@@ -113,6 +113,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Industrial Products (Industrial Manufacturing). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**A cyclical stock** — Industrial Products, one of the industries the document names (steel, chemicals, paper, rubber, autos, machinery). "Rallies in cyclical stocks tend to be more short lived and falter on the first hint of recession or earnings slowdown"; they "usually lack in initial bull market". **The first hint of a slowdown is here:** Sep 2026 EPS growth +153.4%, below +303.7% the quarter before and the +204.5% average of the 3 before.
+
+**Annual growth slowing — a red flag:** EPS +80.2% a year from Mar 2023 to Mar 2025, then -2.4% in Mar 2026 — half the earlier rate or less, and under 25%.
+
+**P/E 87.4** — the close of 2026-12-08 (₹4,524.60) ÷ the EPS of the four quarters to Sep 2026 (₹51.76 with exceptional items taken out; ₹49.73 as reported); in the range the winners' P/Es expanded to; a year ago 87.1. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -142,7 +150,7 @@ Industry: Industrial Products (Industrial Manufacturing).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹15.13 against ₹5.97 in Sep 2025 — +153.4% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +153.4% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +186.6%; Jun 2026 +303.7%; Sep 2026 +153.4% | ✅ pass |
@@ -162,6 +170,8 @@ Industry: Industrial Products (Industrial Manufacturing).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 25.4% (Mar 2026: profit ₹368 cr on average equity ₹1,448 cr) | ✅ pass |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 25.4% | ✅ pass |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.219 on average from its trend (trend +58.0% a year) | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +80.2% a year from Mar 2023 to Mar 2025, then -2.4% in Mar 2026 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | a cyclical: Industrial Products | ❌ **fail** |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/CPPLUS.md](../../EarningsGrowthAnalysis/companies/CPPLUS.md).*
 

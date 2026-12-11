@@ -1,16 +1,26 @@
 # IDFCFIRSTB — IDFC First Bank Ltd.
 
-*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-09*
+*Earnings-growth skill · results to Sep 2026 (consolidated figures) · as of 2026-12-11*
 
-**Sep 2026: EPS +159.6%, revenue +20.0% on the same quarter a year earlier; EPS +113.4% a year over 3 years; return on equity 3.8%.** Does not qualify — fails operations, sales growth, eps each year, roe.
+**Sep 2026: EPS +159.6%, revenue +20.0% on the same quarter a year earlier; EPS +113.4% a year over 3 years; return on equity 3.8%.** Does not qualify — fails operations, sales growth, eps each year, roe, growth slowing.
 
 **EPS up more than 70%** in the latest quarter, like three of four of the best performers before they took off.
+
+**Annual growth slowing (§2, a red flag):** the latest year's growth is half the earlier rate or less.
 
 A bank or finance company: its *revenue*, *financing profit* and *financing margin* are read as sales, operating profit and operating margin.
 
 ![quarterly EPS, sales and annual EPS](../charts/IDFCFIRSTB.png)
 
 **The company.** Nifty Total Market member (rank 152). Industry: Private Sector Bank (Banks).
+
+## The market cycle, weeding out, and the P/E (§2)
+
+**A growth stock** — EPS compounded +113.4% a year over 3 years; not in a cyclical industry, and no loss turned to profit. "Three of the 4 big market winners were growth stocks."
+
+**Annual growth slowing — a red flag:** EPS +345.1% a year from Mar 2023 to Mar 2025, then -51.0% in Mar 2026 — half the earlier rate or less, and under 25%.
+
+**P/E 24.0** — the close of 2026-12-08 (₹83.69) ÷ the EPS of the four quarters to Sep 2026 (₹3.49); under the 25–50 at which most of the biggest winners began; a year ago 41.3. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified".
 
 ## Quarterly results
 
@@ -43,7 +53,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 70 days before 2026-12-09 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.22 against ₹0.47 in Sep 2025 — +159.6% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +159.6% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -5.0%; Jun 2026 +114.5%; Sep 2026 +159.6% | ❌ **fail** |
@@ -63,5 +73,7 @@ Core rules must all pass for the company to qualify; the others strengthen it. W
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 3.8% (Mar 2026: profit ₹1,611 cr on average equity ₹42,780 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 3.8% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.899 on average from its trend (trend +99.9% a year) | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +345.1% a year from Mar 2023 to Mar 2025, then -51.0% in Mar 2026 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +113.4% a year over 3 years | ✅ pass |
 
 *Source: the company's reported results (quarterly and annual profit and loss, balance sheet), stored in `QuarterlyResults/`, `ProfitStatement/` and `BalanceSheet/` under `IndividualStockAnalysis/India/`.*

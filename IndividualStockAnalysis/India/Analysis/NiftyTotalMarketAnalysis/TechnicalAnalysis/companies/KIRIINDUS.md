@@ -121,6 +121,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Dyes And Pigments (Chemicals & Petrochemicals). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**A cyclical stock** — Dyes And Pigments, one of the industries the document names (steel, chemicals, paper, rubber, autos, machinery). "Rallies in cyclical stocks tend to be more short lived and falter on the first hint of recession or earnings slowdown"; they "usually lack in initial bull market". **The first hint of a slowdown is here:** Sep 2026 EPS -206.1% on a year earlier.
+
+**Annual growth against its earlier rate:** EPS +52.1% a year from Mar 2023 to Mar 2025, then +1848.7% in Mar 2026.
+
+**P/E 3.9** — the close of 2026-12-08 (₹484.85) ÷ the EPS of the four quarters to Sep 2026 (₹123.16 with exceptional items taken out; ₹963.51 as reported); under the 25–50 at which most of the biggest winners began; a year ago 25.6. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E". **A lower P/E that the earnings explain:** the earnings are decelerating, as at the document's Gillette and Coca-Cola — "so low P/E was justified". **The lowest P/E of its industry** (4 companies with one; their median 13.0): buying the lowest P/E of a group is "another wrong use of P/E … the difference is because of a reason".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -150,7 +158,7 @@ Industry: Dyes And Pigments (Chemicals & Petrochemicals).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹-3.47 against ₹3.27 in Sep 2025 — -206.1% | ❌ **fail** |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: -206.1% | ❌ **fail** |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 a loss a year ago, a profit now; Jun 2026 +2347.3%; Sep 2026 -206.1% | ❌ **fail** |
@@ -170,6 +178,8 @@ Industry: Dyes And Pigments (Chemicals & Petrochemicals).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 115.0% (Mar 2026: profit ₹5,566 cr on average equity ₹4,842 cr) | ✅ pass |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 115.0% | ✅ pass |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.687 on average from its trend (trend +233.4% a year) | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +52.1% a year from Mar 2023 to Mar 2025, then +1848.7% in Mar 2026 | ✅ pass |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | a cyclical: Dyes And Pigments | ❌ **fail** |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/KIRIINDUS.md](../../EarningsGrowthAnalysis/companies/KIRIINDUS.md).*
 

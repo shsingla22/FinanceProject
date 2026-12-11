@@ -144,6 +144,92 @@ higher every year has no rate but counts, as a quarter's turnaround does.
 **Stability** (strengthens; the 0.10 is the skill's). The log of EPS over the 4 years against its straight-line trend:
 a mean absolute deviation of 0.10 or less (EPS within about ±10% of a steady path). A loss year fails it.
 
+**Growth rates dropping from the earlier rates** (core; the half is the skill's, from the example). "A growth stock of
+the previous cycle might not remain a growth stock of this cycle. If the growth rates drop from the earlier rates that
+is a red flag. Example YoY annual growth of 30% if drops to 10-15%." Of the same four years, the *earlier rate* is EPS
+compounded over the two years before the latest year; the rule fails when that rate was a growth stock's 25% or more
+and the latest year's growth is half of it or less **and** under 25% (30% → 15% fails, 30% → 16% does not; 60% → 26%
+does not: it is still growing at a growth stock's rate). An earlier rate under 25% passes — there is no growth stock's
+rate to drop from — and a loss in the earlier years leaves no rate: the rule is then not judged, and is not one a
+company must have judged to qualify. A company can pass the 25%-compounded rule and fail this one: +50%, +50%, +15% is
+37.6% a year over the three years.
+
+**3 years of earnings growth weeds out 80% of the stocks.** This is the each-year rule above; the report sets the share
+it fails here beside the document's 80%.
+
+## §2 The market cycle: growth, cyclical and turnaround stocks
+
+**Every company is one of four kinds**, decided in this order:
+
+1. **Cyclical** — its industry is one the document names: "steel, chemicals, paper, rubber, autos and machinery". The
+   mapping to the source's own industry names is the skill's and is in `config.py`: the broad industries Ferrous
+   Metals, Chemicals & Petrochemicals, Paper, Forest & Jute Products, Automobiles, Auto Components, Agricultural,
+   Commercial & Construction Vehicles and Industrial Manufacturing; and the industries Iron & Steel Products, Rubber,
+   and Compressors, Pumps & Diesel Engines. The document says "like": the six it names are mapped and no others.
+2. **Turnaround** — a loss turned to profit: the latest quarter's EPS against a loss in the same quarter a year
+   earlier, or a loss in one of the three years before the latest year's profit.
+3. **Growth** — neither, and EPS compounding 25%+ a year over 3 years.
+4. **Other** — none of these.
+
+**A growth stock** (strengthens). "Three of the 4 big market winners were growth stocks, one in four was a cyclical or
+turnaround." It passes for a growth stock and fails for the other three kinds; it is not judged without four years of
+EPS. A cyclical or a turnaround can still qualify — one winner in four was one.
+
+**A cyclical's first hint of a slowdown** (marked, not a rule). "Rallies in cyclical stocks tend to be more short lived
+and falter on the first hint of recession or earnings slowdown." The hint, read from earnings only: the latest
+quarter's EPS lower than a year earlier, or its growth below both the quarter before's and the average of the three
+before. For other stocks the document waits for two quarters of major deceleration; for a cyclical the first hint is
+marked on its page and listed in the report. The price is not read here — the TechnicalAnalysis skill sets it beside
+the chart.
+
+**A young growth stock** (marked). "Young growth stocks will typically dominate for atleast 2 bull market cycles." A
+growth stock listed on NSE within 8 years — two cycles of the longest usual bull market (2 × 4 years); the listing
+date stands in for the company's age.
+
+**The market's own cycle** (shown). "Most bull markets last 2-4 years and are followed by a bear market." From the
+Nifty 500's closes since 2020 (`rules.market_cycle`): a **bear market** is a fall of 20% or more from a high — the
+usual convention; the document gives no number — and it ends when the index has risen 20% from its low; the present
+advance is dated from that low and its age set beside the 2–4 years. Every fall of 10% or more is listed as well, so
+a fall just short of 20% is seen, with the age of the advance from the last such low. In the present run: one bear
+market (17 January → 23 March 2020, down 38.3%); the advance from that low is 6.7 years old; falls of 18.5% (to June
+2022), 11.2% (to March 2023) and 18.8% (to 28 February 2025) stopped short; from the last of those lows the index is
+up 22.2% in 1.8 years.
+
+## §2 The P/E — shown, never a rule
+
+"Beginning P/Es of most biggest winners ranged from 25-50, and P/E expansion varied from 60-115. Primary consideration
+should be given to rate of increase of earnings (earnings growth) and not P/E. If you were not willing to buy growth
+stocks at 25-50 times earnings, you automatically eliminated biggest winners."
+
+**The P/E** is the last close on or before the run ÷ the EPS of the last four quarters, each quarter's exceptional
+items (after tax) taken out — "eliminate any one offs from the earnings". The closes are the price store's, adjusted
+for splits and bonuses as that store adjusts them, so a close of a year ago is on today's share count, the count the
+(restated) EPS is on. **A year ago**: the close of a year earlier ÷ the four quarters ending a year before the latest.
+There is no P/E on a loss over the four quarters, with under four consecutive quarters on file, or where a split or
+bonus fell after the latest quarter (its EPS may not yet be on today's shares) — the page says which.
+
+**No rule reads it.** No company passes or fails on its P/E, and it is not a strengthener. It is shown with the range
+it falls in — under 25; 25–50, where most of the biggest winners began; 50–60; 60–115, where their P/Es expanded to;
+over 115 — and the report counts the qualifiers a limit of 25 times earnings would drop.
+
+**The two wrong uses the document names are marked:**
+
+- *A low P/E that the earnings explain* — "Gillete and Coca-Cola looked attractive buys because [the] P/Es looked more
+  attractive but the earnings at both were showing a material decelartion. So low P/E was justified." A P/E under 25,
+  or lower than a year ago, on a company with one or two quarters of major deceleration or annual growth dropped to
+  half its earlier rate.
+- *The lowest P/E of its industry group* — "Another wrong use of P/E ratio is for buying the stock in an industry group
+  with the lowest p/E. The difference is because of a reason." The lowest P/E of an industry in which at least 3
+  companies have one; the report sets each beside the core rules it fails — the reason.
+
+**Earnings rising, the P/E compressed** (listed). "Growth companies lead the initial phase of bull market, these are the
+companies whose profits have risen quarter [on] quarter but they are held by the general bear market. It compresses the
+P/E ratio of the stocks to the extent that it attracts institutions." EPS up on a year earlier in each of the last
+four quarters, a strong latest quarter, and a P/E lower than a year ago.
+
+**"Cyclical stocks usually have lower P/E"; "high P/Es signal a bull market"** (shown): the median P/E of each kind and
+of all companies, today and a year ago.
+
 ## Qualifying, and what the report lists
 
 A company **qualifies** when no core rule fails and the rules a company cannot qualify without are judged: the latest
@@ -154,7 +240,11 @@ rules that cannot be judged — no operating margin for a bank — are shown as 
 `EARNINGS_GROWTH_REPORT.md` lists, besides the qualifiers: the **near misses** (one core rule short, grouped by the rule);
 the **70% club** (EPS up 70%+ on sales up 20%+); **acceleration and deceleration** (hold-ons, two quarters of major
 deceleration, one quarter); **industry groups** with the most strong companies; **why companies fail** (each core rule's
-failures); the **method** table; and **every company** with its latest growth, margin, 3-year EPS growth and ROE.
+failures); the **market cycle** and the companies by kind, with the cyclicals showing a first hint of slowdown and the
+young growth stocks; **weeding out** (the share three years of growth removes, and the companies whose annual growth
+has dropped); the **P/E** (its ranges, the medians by kind, earnings rising on a compressed P/E, the low P/Es that the
+earnings explain, the lowest P/E of each industry); the **method** table; and **every company** with its kind, latest
+growth, 3-year EPS growth, ROE and P/E.
 
 `scan.judge_all(as_of)` returns every company with its record without writing anything; `scan.run` writes the pages
 and the report from it, and the TechnicalAnalysis skill (`../TechnicalAnalysis/`) calls it to lay these verdicts beside
@@ -162,7 +252,7 @@ the chart patterns.
 
 ## How it is tested
 
-**Rules** (`scripts/test_skill.py`, 35 tests, offline). A made-up company is built to pass every rule; each test then
+**Rules** (`scripts/test_skill.py`, 48 tests, offline). A made-up company is built to pass every rule; each test then
 breaks one thing and checks that exactly the right rule fails — EPS growth under 25% (and a turnaround passing), a
 seasonal business that a quarter-on-quarter reading would misjudge, a one-off gain, a falling operating profit, a margin
 1 point lower (passes) against 2 points (fails), PAT growing slower than sales, Waste Management's 75% on 5%, one and two
@@ -171,13 +261,23 @@ annual EPS dipping one year, ROE at 17% and 25%, out-of-date results, dilution, 
 did not restate, EPS from before a listing (and an IPO's fresh issue left alone), annual years that are not consecutive,
 an annual turnaround, negative equity, a rule that cannot be judged keeping a company out, a lender's line names, the
 stored files, the fetcher's reading of a page, its choice of the newest view, its finding of a renamed company and of the
-industry on a stub page — and the evaluation's own checks.
+industry on a stub page; annual growth of 30% dropping to 14% (fails), to 16% and from 60% to 26% (pass), from an
+earlier 24% (nothing to drop from) and after a loss (not judged, and not blocking); each of the nine cyclical
+industries, a turnaround by the quarter and by the year, a cyclical that is also a turnaround, a company at exactly 25%
+a year; the first hint of a slowdown at each of its two conditions; a listing 8 years less a day ago; a made-up index
+with a 25% bear market, a 12% fall and two bear markets with a bull of known length between, read at five dates; the
+P/E with a one-off taken out, on a loss, across a gap in the quarters, after a late split, a year ago, and at each edge
+of the document's ranges; a company at thousands of times earnings still qualifying; the lowest P/E of an industry of
+three and of two — and the evaluation's own checks.
 
 **Mutations** (`evals/mutate.py`). Each threshold and each rule's logic is changed in turn in a copy of the scripts —
-37 changes: the 25%, 20%, 17%, 1-point and 1.8x numbers; the one-off, operating profit, PAT-vs-sales, group, freshness,
+93 changes: the 25%, 20%, 17%, 1-point and 1.8x numbers; the one-off, operating profit, PAT-vs-sales, group, freshness,
 each-year, consecutive-year, annual turnaround, negative equity, deceleration, acceleration, hold-on, stability and
 dilution logic; the qualifying gate; the split and listing restatements; the lender lines; the quarters read; the
-fetcher's column offset, choice of view, renamed pages and industry; four of the evaluation's checks — and the tests
+fetcher's column offset, choice of view, renamed pages and industry; the half and the 25% of the growth-slowing rule
+and each of its conditions; the bear market's 20% and its end; each cyclical list, the order of the kinds, both
+turnarounds; each condition of the slowdown hint; the P/E's close, its four quarters, its one-offs, its year-ago
+figure and each range's edge; the two marks on the P/E; eight of the evaluation's checks — and the tests
 are run on each. Every one is caught by at least one test; the unchanged copy must pass first.
 
 **Data and scan** (`scripts/evaluate.py` → `EARNINGS_GROWTH_EVAL.md`):
@@ -192,7 +292,8 @@ are run on each. Every one is caught by at least one test; the unchanged copy mu
 | E6 share count | no jump in profit ÷ EPS across a split, a bonus or the listing date left unrestated; other jumps — shares issued in a merger, a preferential or rights issue, a debt conversion — are listed (the price store's own checks leave no split or bonus unrecorded) | yes |
 | E7 restatements | each EPS restatement and its action | no |
 | E8 basis | consolidated or standalone, and why | no |
-| E9 qualifiers | each qualifier re-worked from the raw files by separate code | yes |
+| E9 qualifiers | each qualifier re-worked from the raw files by separate code (now with the growth-slowing rule) | yes |
+| E10 P/E and kind | every P/E re-worked from the raw price file and the quarterly table (within 0.5%); every cyclical in an industry of the list as the source's own file names it, and no other company | yes |
 
 A hard check's exception that a person has read and explained goes in `evals/reviewed_exceptions.csv`.
 
@@ -233,5 +334,11 @@ Equipment, has 11 other companies strong now (EPS 25%+ on sales 20%+), among the
 year (the winners' median: 36%). ROE: ₹239 crore on average equity of ₹966 crore = **24.7%** — over 17%, just under the
 25% of superior situations (the one strengthener it misses). Log EPS deviates 0.034 on average from its trend: stable.
 
-**Result.** Every core rule passes: it qualifies, with 7 of 8 strengtheners. The chart
+**§2, the newer passages.** Growth against its earlier rate: +34.3% a year from Mar 2023 to Mar 2025, then +36.7% in
+Mar 2026 — no drop. Heavy Electrical Equipment is not one of the document's cyclical industries, there is no loss
+turned to profit, and EPS compounds 35.1%: **a growth stock** (listed in 2011, so not a young one). P/E: ₹687.25 ÷
+₹10.81 (the four quarters to Sep 2026, no exceptional items) = **63.6** — in the 60–115 the winners' P/Es expanded to;
+a year ago 50.9. Its industry's median P/E is 52.8 (27 companies), and it is not the lowest. None of this is judged.
+
+**Result.** Every core rule passes: it qualifies, with 8 of 9 strengtheners. The chart
 (`charts/TDPOWERSYS.png`) shows the three series, each bar coloured by its growth on a year earlier.

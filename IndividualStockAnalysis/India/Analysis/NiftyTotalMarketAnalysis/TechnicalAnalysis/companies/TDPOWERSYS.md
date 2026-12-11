@@ -113,6 +113,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Heavy Electrical Equipment (Electrical Equipment). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**A growth stock** — EPS compounded +35.1% a year over 3 years; not in a cyclical industry, and no loss turned to profit. "Three of the 4 big market winners were growth stocks."
+
+**Annual growth against its earlier rate:** EPS +34.3% a year from Mar 2023 to Mar 2025, then +36.7% in Mar 2026.
+
+**P/E 63.6** — the close of 2026-12-08 (₹687.25) ÷ the EPS of the four quarters to Sep 2026 (₹10.81); in the range the winners' P/Es expanded to; a year ago 50.9. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -142,7 +150,7 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹3.94 against ₹1.93 in Sep 2025 — +104.1% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +104.1% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 +35.9%; Jun 2026 +72.5%; Sep 2026 +104.1% | ✅ pass |
@@ -162,6 +170,8 @@ Industry: Heavy Electrical Equipment (Electrical Equipment).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 24.7% (Mar 2026: profit ₹239 cr on average equity ₹966 cr) | ✅ pass |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 24.7% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.034 on average from its trend (trend +36.3% a year) | ✅ pass |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +34.3% a year from Mar 2023 to Mar 2025, then +36.7% in Mar 2026 | ✅ pass |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +35.1% a year over 3 years | ✅ pass |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/TDPOWERSYS.md](../../EarningsGrowthAnalysis/companies/TDPOWERSYS.md).*
 

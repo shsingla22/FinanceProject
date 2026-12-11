@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-08",
- "run_at": "2026-12-10T05:46:09",
- "checked_at": "2026-12-10T05:46:16",
+ "run_at": "2026-12-11T03:51:50",
+ "checked_at": "2026-12-11T03:51:59",
  "t1": {
   "companies": 1254,
   "records": 1254,
@@ -16,7 +16,7 @@
  },
  "t3": {
   "companies": 1254,
-  "qualify": 31,
+  "qualify": 27,
   "diffs": []
  },
  "t4": {
@@ -70,9 +70,14 @@
  },
  "t9": {
   "breaking_out": 324,
-  "qualify": 31,
-  "one_short": 89,
+  "qualify": 27,
+  "one_short": 77,
   "volumes": 1254,
+  "bad": []
+ },
+ "t10": {
+  "patterns": 7094,
+  "since_low": 1109,
   "bad": []
  }
 }

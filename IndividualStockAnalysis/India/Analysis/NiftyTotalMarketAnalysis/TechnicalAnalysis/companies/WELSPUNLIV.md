@@ -4,7 +4,7 @@
 
 **Chart:** Base on top of base: Breakout on 2026-11-20 over the pivot ₹267.50 on volume +194.8% vs normal; last close ₹287.35, +7.4% from the pivot. Does not qualify — fails second length, market new lows, consolidation.
 
-**Earnings:** Sep 2026: EPS +1178.6%, sales +16.3% on the same quarter a year earlier; EPS +2.5% a year over 3 years; return on equity 4.2%. Does not qualify — fails sales growth, eps each year, annual growth, roe.
+**Earnings:** Sep 2026: EPS +1178.6%, sales +16.3% on the same quarter a year earlier; EPS +2.5% a year over 3 years; return on equity 4.2%. Does not qualify — fails sales growth, eps each year, annual growth, roe, growth slowing.
 
 **Together:** a flat base (breakout 2026-08-20) one core rule short — it fails flat depth; the latest quarter is not strong. Price ahead of the earnings. **§11 — the time to sell:** extended from its base with high relative strength, with no acceleration in sales and earnings to argue for holding.
 
@@ -116,6 +116,14 @@ For each pattern the ChartPattern skill judged: the earnings known when it broke
 
 Industry: Other Textile Products (Textiles & Apparels). 
 
+### The market cycle, weeding out, and the P/E (§2)
+
+**Neither a growth stock nor a cyclical or turnaround** — EPS compounded +2.5% a year over 3 years — under the 25% of a growth stock.
+
+**Annual growth slowing — a red flag:** EPS +83.4% a year from Mar 2023 to Mar 2025, then -68.0% in Mar 2026 — half the earlier rate or less, and under 25%.
+
+**P/E 62.2** — the close of 2026-12-08 (₹287.35) ÷ the EPS of the four quarters to Sep 2026 (₹4.62 with exceptional items taken out; ₹4.57 as reported); in the range the winners' P/Es expanded to; a year ago 37.4. The P/E is shown, not judged: "primary consideration should be given to rate of increase of earnings and not P/E".
+
 ### Quarterly results
 
 | Quarter | Sales | vs a year earlier | OPM | Net profit | vs a year earlier | EPS | vs a year earlier |
@@ -145,7 +153,7 @@ Industry: Other Textile Products (Textiles & Apparels).
 
 | | Rule (from the document) | Measured | Result |
 |---|---|---|---|
-| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 71 days before 2026-12-10 | ✅ pass |
+| Data · core | The latest quarter (the rules judge the latest reported results; results are due 45 days after a quarter). | the latest quarter on file is Sep 2026, ended 72 days before 2026-12-11 | ✅ pass |
 | Quarterly (§1) · core | Large percentage earnings increase per share in the latest quarter, compared with the same quarter of the last year: 40% to 400% or more when stocks show the biggest moves; minimum growth should be between 25%–50%. | Sep 2026: EPS ₹1.79 against ₹0.14 in Sep 2025 — +1178.6% | ✅ pass |
 | Quarterly (§1) | 40% to 400% or more is the EPS increase when stocks show the biggest moves (three of four of the best 600 showed more than 70% in the latest quarter before they took off). | Sep 2026: +1178.6% — over 70%, like three of four of the best performers | ✅ pass |
 | Quarterly (§1) | The increase each winner reported in the latest quarter or the 2 before its major price advance. (All three at the 25% minimum.) | Mar 2026 -21.2%; Jun 2026 +86.8%; Sep 2026 +1178.6% | ❌ **fail** |
@@ -165,6 +173,8 @@ Industry: Other Textile Products (Textiles & Apparels).
 | Annual (§2) · core | Look for big return on equity: all the really great stocks had ROE of at least 17%. | 4.2% (Mar 2026: profit ₹204 cr on average equity ₹4,869 cr) | ❌ **fail** |
 | Annual (§2) | The really superior situations had ROE of 25–50%. | 4.2% | ❌ **fail** |
 | Annual (§2) | Stability of the past 3 years' earnings is also an important factor in choosing the big winners. (Skill: EPS within about ±10% of its 4-year trend.) | log EPS deviates 0.601 on average from its trend (trend +1.7% a year) | ❌ **fail** |
+| Weeding out (§2) · core | A growth stock of the previous cycle might not remain a growth stock of this cycle: if the growth rates drop from the earlier rates that is a red flag (annual growth of 30% dropping to 10–15%). | EPS +83.4% a year from Mar 2023 to Mar 2025, then -68.0% in Mar 2026 — half the earlier rate or less, and under 25% | ❌ **fail** |
+| Market cycle (§2) | Three of the 4 big market winners were growth stocks, one in four was a cyclical or turnaround (rallies in cyclical stocks tend to be more short-lived). | EPS compounded +2.5% a year over 3 years — under the 25% of a growth stock | ❌ **fail** |
 
 *The full earnings page: [EarningsGrowthAnalysis/companies/WELSPUNLIV.md](../../EarningsGrowthAnalysis/companies/WELSPUNLIV.md).*
 

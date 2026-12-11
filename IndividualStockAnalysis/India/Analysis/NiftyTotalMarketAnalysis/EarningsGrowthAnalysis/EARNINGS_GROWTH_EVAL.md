@@ -1,4 +1,4 @@
-# Earnings growth — evaluation (2026-12-09)
+# Earnings growth — evaluation (2026-12-11)
 
 Checks of the financials the skill reads, and of the scan's qualifiers, made apart from the rules themselves. A hard check fails the run (exit code 1) unless a person has read the exception and recorded why it is right (`evals/reviewed_exceptions.csv`).
 
@@ -11,7 +11,8 @@ Checks of the financials the skill reads, and of the scan's qualifiers, made apa
 | E5 four quarters | the quarters add to the year (±5%) | 139 companies differ (info) |
 | E6 share count | no jump in profit ÷ EPS across a split, bonus or listing left unrestated | ✅ pass — 0 open, 0 reviewed; 22 companies issued shares (info) |
 | E7 restatements | EPS restated for a split/bonus | 27 restatements (info) |
-| E9 qualifiers | the scan's qualifiers re-worked from the raw files | ✅ pass — 31 checked, 0 disagree |
+| E9 qualifiers | the scan's qualifiers re-worked from the raw files | ✅ pass — 27 checked, 0 disagree |
+| E10 P/E and kind | each P/E re-worked from the price file and the quarters (±0.5%); cyclicals against the source's industries | ✅ pass — 1,127 P/Es and 1,254 kinds checked, 0 disagree |
 
 ## E1 — tables the source does not have
 
@@ -177,9 +178,15 @@ consolidated: 1,053, standalone: 201.
 
 ## E9 — the qualifiers, re-worked
 
-Scan of 2026-12-09: APOLLOHOSP, BSE, EMMVEE, GVT&D, HEROMOTOCO, HUDCO, KALYANKJIL, LLOYDSME, LUMAXTECH, NATIONALUM, NETWEB, PNGJL, QPOWER, RRKABEL, RUBICON, SIGNATURE, SKYGOLD, SOLARINDS, TARIL, TDPOWERSYS, TVSMOTOR, VIJAYA, ADVAIT, EBGNG, MACPOWER, NDRAUTO, SHRINGARMS, SPECTRUM, SSRETAIL, TINNARUBR, TVSHLTD.
+Scan of 2026-12-11: APOLLOHOSP, BSE, EMMVEE, GVT&D, HEROMOTOCO, HUDCO, KALYANKJIL, LLOYDSME, LUMAXTECH, NETWEB, PNGJL, QPOWER, RRKABEL, RUBICON, SIGNATURE, SKYGOLD, SOLARINDS, TDPOWERSYS, TVSMOTOR, VIJAYA, ADVAIT, EBGNG, MACPOWER, SHRINGARMS, SPECTRUM, SSRETAIL, TVSHLTD.
 
 - every qualifier re-works to a pass
+
+## E10 — the P/E and the kind, re-worked
+
+Kinds in the scan: other 583, growth 271, cyclical 255, turnaround 145.
+
+- every P/E re-works to the scan's, and every cyclical is in a listed industry
 
 ## Reviewed exceptions
 
