@@ -1,0 +1,45 @@
+symbol,label,route,note
+HAPPSTMNDS,member,documents,IMSS business unit sells managed security and SOC services
+TATACOMM,member,documents,managed security services inside Cloud Hosting and Security
+WIPRO,member,documents,named Cyber Security Services line
+HCLTECH,member,documents,cyber security services practice
+TCS,member,documents,cyber security service line
+INFY,member,documents,cyber security services
+TECHM,member,documents,cyber security and risk practice
+BBOX,member,documents,cyber security solution pillar
+PERSISTENT,member,documents,security services and managed SOC
+HEXT,member,documents,acquired CyberSolve identity and access management
+LTM,member,documents,cyber defence resiliency centres
+COFORGE,member,documents,Cyber Security Services in the cloud and infrastructure line
+MPHASIS,member,documents,Cyber Fusion Center and EDZ acquisition
+BEL,member,documents,Network and Cyber Security strategic business unit
+BHARTIARTL,member,documents,Airtel Secure for enterprises
+LTTS,member,documents,OT and product cyber security engineering
+RAILTEL,member,documents,SOC as a service for government
+ITI,member,documents,runs a security operations centre for customers
+REDINGTON,member,documents,distributes security products
+STLTECH,member,documents,STL Digital cloud and cyber security line
+UCOBANK,not_member,read_and_rejected,bank spending on its own cyber security
+AXISBANK,not_member,read_and_rejected,bank protecting itself
+CANBK,not_member,read_and_rejected,bank protecting itself
+AUBANK,not_member,read_and_rejected,bank protecting itself
+SBICARD,not_member,read_and_rejected,card issuer protecting itself
+STARHEALTH,not_member,read_and_rejected,insurer that suffered a data incident
+BAJFINANCE,not_member,read_and_rejected,lender protecting itself
+DCBBANK,not_member,read_and_rejected,bank protecting itself
+UNIONBANK,not_member,read_and_rejected,bank protecting itself
+AMBUJACEM,not_member,read_and_rejected,cement maker; own IT security
+AHLUCONT,not_member,read_and_rejected,contractor; a cyber incident of its own
+IEX,not_member,read_and_rejected,exchange protecting its own platform
+CPPLUS,not_member,read_and_rejected,surveillance hardware with security certification; edge only
+ITC,not_member,read_and_rejected,acquirer of a member; not itself a seller yet
+HDFCBANK,not_member,never_shortlisted,annual-report risk sections only
+ICICIBANK,not_member,never_shortlisted,annual-report risk sections only
+SBIN,not_member,never_shortlisted,annual-report risk sections only
+ADANIPORTS,not_member,never_shortlisted,annual-report risk sections only
+HINDUNILVR,not_member,never_shortlisted,annual-report risk sections only
+ULTRACEMCO,not_member,never_shortlisted,annual-report risk sections only
+TATACONSUM,not_member,never_shortlisted,annual-report risk sections only
+AARTIIND,not_member,never_shortlisted,annual-report risk sections only
+NESTLEIND,not_member,never_shortlisted,annual-report risk sections only
+RELIANCE,not_member,never_shortlisted,annual-report risk sections only

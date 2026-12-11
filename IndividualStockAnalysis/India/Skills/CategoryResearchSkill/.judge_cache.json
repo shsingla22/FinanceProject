@@ -1,0 +1,1597 @@
+{
+ "cyber_security::knowledge::0": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "members": [
+    {
+     "confidence": "high",
+     "symbol": "EMUDHRA",
+     "what": "Digital trust and identity products — digital signature certificates, PKI, emSigner/emAS authentication and certificate lifecycle management, plus security consulting"
+    },
+    {
+     "confidence": "high",
+     "symbol": "BEL",
+     "what": "Encryption and network/communication security systems and cyber security solutions for defence and government customers, including a cyber security products line"
+    },
+    {
+     "confidence": "medium",
+     "symbol": "COFORGE",
+     "what": "IT services firm with a cyber security services practice (identity and access management, managed security/SOC, security testing) for enterprise clients"
+    },
+    {
+     "confidence": "medium",
+     "symbol": "BSOFT",
+     "what": "IT services firm with a cybersecurity services line covering managed security, IAM and security assessments"
+    },
+    {
+     "confidence": "medium",
+     "symbol": "BBOX",
+     "what": "Digital infrastructure integrator whose portfolio includes network and cyber security solutions and managed security services"
+    },
+    {
+     "confidence": "medium",
+     "symbol": "ESDS",
+     "what": "Cloud and data-centre provider offering managed security services, including a security operations centre run for customers"
+    }
+   ]
+  },
+  "stamp": "2fa92499009f07b48235083f8323509d"
+ },
+ "cyber_security::knowledge::1": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "members": [
+    {
+     "confidence": "high",
+     "symbol": "HCLTECH",
+     "what": "Sells managed cybersecurity services, security operations/fusion centres, identity and cloud security consulting for enterprise clients."
+    },
+    {
+     "confidence": "high",
+     "symbol": "INFY",
+     "what": "Runs a large cyber security services practice — managed detection, cyber defence centres, identity and data protection consulting."
+    },
+    {
+     "confidence": "high",
+     "symbol": "HAPPSTMNDS",
+     "what": "Infrastructure Management & Security Services line sells managed security services, SOC operations and security consulting."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "MPHASIS",
+     "what": "Offers cybersecurity services including managed security operations, identity management and risk/compliance consulting."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "LTTS",
+     "what": "Sells engineering-focused cybersecurity services, including OT/embedded product security and security testing."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "HEXT",
+     "what": "Provides enterprise cybersecurity services such as managed security, cloud and identity security within its IT services portfolio."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "PERSISTENT",
+     "what": "Delivers cybersecurity services — security engineering, cloud security and managed security operations — as part of its digital services."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "MASTEK",
+     "what": "Offers cyber security services (security assessment, cloud and application security) alongside its digital transformation work."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "HONAUT",
+     "what": "Sells Honeywell industrial/OT cybersecurity solutions and services to process and building-automation customers in India."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "ITI",
+     "what": "Manufactures encryption and secure communication equipment for defence/government and offers network security solutions."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "LTM",
+     "what": "LTIMindtree's IT services include a cybersecurity practice — managed SOC, identity and cloud security services."
+    }
+   ]
+  },
+  "stamp": "7c50aab4e622c6705d76061c293b021d"
+ },
+ "cyber_security::knowledge::2": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "members": [
+    {
+     "confidence": "high",
+     "symbol": "TCS",
+     "what": "Large cyber security services practice (managed security services, SOC, identity and access management, security consulting) for global enterprises."
+    },
+    {
+     "confidence": "high",
+     "symbol": "TECHM",
+     "what": "Cyber security services business including its CyberProof subsidiary, a managed detection and response/SOC provider."
+    },
+    {
+     "confidence": "high",
+     "symbol": "WIPRO",
+     "what": "Dedicated cybersecurity and risk services line with global cyber defence centres, managed security and consulting."
+    },
+    {
+     "confidence": "high",
+     "symbol": "TATACOMM",
+     "what": "Sells managed security services, cloud and network security, DDoS protection and SOC services to enterprises."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "TATAELXSI",
+     "what": "Provides cybersecurity engineering services, notably automotive/embedded product security and security testing."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "ZENSARTECH",
+     "what": "IT services firm with a cybersecurity practice offering managed security, identity and cloud security services."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "SONATSOFTW",
+     "what": "IT services company offering cybersecurity services (security operations, cloud and data security) within its digital portfolio."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "RSYSTEMS",
+     "what": "IT services provider with a cybersecurity service line covering security assessment, managed security and cloud security."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "SAKSOFT",
+     "what": "Mid-size IT services firm offering cybersecurity services including security testing and managed security."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "SILVERTUC",
+     "what": "IT solutions provider selling cybersecurity solutions and managed security services, largely to government and enterprise clients."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "TTML",
+     "what": "Tata Tele Business Services sells managed security services and cloud/network security products to enterprise customers."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "REDINGTON",
+     "what": "Value-added IT distributor with a dedicated security vertical distributing third-party cybersecurity software and appliances."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "PROTEAN",
+     "what": "Sells digital identity and digital-trust services such as eSign, Aadhaar-based authentication and digital signature infrastructure."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "ROUTE",
+     "what": "CPaaS provider that also sells SMS firewall and messaging fraud-prevention/anti-spam security products to telecom operators."
+    },
+    {
+     "confidence": "medium",
+     "symbol": "TANLA",
+     "what": "Offers Wisely ATP anti-phishing/smishing protection and Trubloq spam-control platform for enterprise messaging security."
+    }
+   ]
+  },
+  "stamp": "4a2951baa6f0a34717ec9d30363a12c5"
+ },
+ "cyber_security::member::ABB": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 9,
+     "quote": "“Our advanced SCADA and cyber security solutions support real -time data monitoring and help protect the critical assets of pipeline networks.”"
+    },
+    {
+     "passage": 12,
+     "quote": "Secured the largest ever service order from a power utility major for pan India HMI upgrade and implementation of cybersecurity suite"
+    },
+    {
+     "passage": 5,
+     "quote": "strengthening security and cyber resilience through network protection, system hardening and centralized monitoring"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated (described only as part of projects, including the 'largest ever service order from a power utility major for pan India HMI upgrade and implementation of cybersecurity suite' and the ~937 km BPCL Vadinar–Bina pipeline upgrade, with no value attributed to cyber security)",
+   "what_it_sells": "ABB India sells industrial/OT cyber security as part of its automation and electrification business: cyber security solutions deployed with its ABB Ability SCADAvantage SCADA platform for oil and gas pipelines (network protection, system hardening, centralized monitoring), a cybersecurity suite implemented for a power utility, and embedded cybersecurity in products such as the ACS380-E drive.",
+   "why": "The passages repeatedly show ABB India delivering cyber security to customers — pipeline cyber security and system hardening for BPCL and IndianOil, a cybersecurity suite for a power utility, and cybersecurity built into its drives — so it is genuinely selling in the category rather than merely protecting itself. But it appears as a feature bundled into automation, SCADA and drive offerings rather than a separately reported segment or named security practice, and the BRSR/ISO mentions are internal governance, hence 'offering'."
+  },
+  "stamp": "91342a03ea48a3123bee5a4a762dfbb8"
+ },
+ "cyber_security::member::AHLUCONT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The only mentions of cybersecurity are in order announcements where Ahluwalia Contracts won civil/MEP construction work for a building called an 'Enterprises Computing and Cybersecurity Training Institute' at Bhubaneshwar. The company is constructing a facility whose occupant does cybersecurity training; it sells no security product, service or system itself."
+  },
+  "stamp": "d60dc22d923395ca1b091cb3a121788a"
+ },
+ "cyber_security::member::AMBUJACEM": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage describes Ambuja Cements protecting its own operations — OT security monitoring, IT-OT segregation, an in-house cyber defence centre, and reliance on Adani's ISO 27000-certified SOC — plus BRSR disclosures of data-breach instances and board skill matrices. There is no indication it sells any security product or service to customers; it is a cement manufacturer and a buyer/user of cyber security."
+  },
+  "stamp": "16a8cd9368a7fcc3aa798c29feb36977"
+ },
+ "cyber_security::member::APOLLO": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "Launchers for Strategic Missile Programmes, other Avionic LRU’s for Missile and other Platforms, Cyber Security Systems for Intelligence Department."
+    },
+    {
+     "passage": 2,
+     "quote": "The purpose of this MoU is to jointly design, develop, and deploy advanced cybersecurity solutions tailored for Government Agencies, Statutory Bodies, Financial Institutions, and other critical infrastructure sectors."
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated — the cyber security systems appear as one item within a larger order announcement, with no separate value given",
+   "what_it_sells": "Apollo Micro Systems supplies cyber security systems to government/defence customers — it disclosed an order for 'Cyber Security Systems for Intelligence Department' and signed an MoU with Sibersentinel and Zoom Technologies to jointly design, develop and deploy cybersecurity solutions for government agencies, statutory bodies, financial institutions and critical infrastructure.",
+   "why": "The passages show the company selling cyber security to customers (an order for cyber security systems for an Intelligence Department) and building a partnership to deliver indigenous cybersecurity solutions to government and critical-infrastructure clients, so it is not merely a buyer or victim. But cyber security appears only as one element alongside its core defence electronics (torpedo homing systems, fire control, launchers, avionics LRUs) and is not reported as a named segment or product family with its own figures."
+  },
+  "stamp": "99c5fe282ee02f36062cf5c4544765ec"
+ },
+ "cyber_security::member::ASTRAMICRO": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every explicit cyber security mention comes from BRSR disclosure tables reporting zero consumer complaints on cyber-security and data privacy, which is the company's own governance/compliance reporting, not a product it sells. Its actual offerings described in the passages are RF/microwave and electronic warfare hardware — radar jamming, threat detection, secure military communication links — which is defence electronics rather than cyber security software, hardware or services."
+  },
+  "stamp": "baaa61d98185f94aea03814f75758b60"
+ },
+ "cyber_security::member::AUBANK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows AU Small Finance Bank as a consumer of cyber security — investing in its own cyber resilience and tech stack, governing cyber risk at board/shareholder level, winning an incident-response award, and hiring outside cyber security firms to investigate a suspected data leakage it suffered. Nothing shows the bank selling security products or services to customers."
+  },
+  "stamp": "c91a6810f3b7e43ee42e5aecc4751ab3"
+ },
+ "cyber_security::member::AWFIS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every mention is either a description of Awfis's own clients (a 'DevOps & Cybersecurity Software Firm', a 'Global Cybersecurity Major' taking seats) or Awfis's internal IT protection, employee training and BRSR cyber-security complaint disclosures. Awfis sells workspace, fit-out and GCC services; it buys and governs cyber security rather than selling it."
+  },
+  "stamp": "18bd1e9ce0fea494efa3b586e945246e"
+ },
+ "cyber_security::member::AXISBANK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage describes Axis Bank's own defensive posture — internal investment in cybersecurity and fraud control, ISO certification of its own AWS/Azure cloud security practices, a Financial Crime Intelligence division to 'safeguard the Bank', and shareholder questions about cyber security. Nothing shows the bank selling security software, hardware or security services to customers, so it is a buyer and user of the category, not a member."
+  },
+  "stamp": "4955902c1ca11158279b95d5263d6df1"
+ },
+ "cyber_security::member::AXISCADES": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 27,
+     "quote": "We have also begun executing advanced work packages on cybersecurity with a large OEM, indicating our expanding expertise and service offerings."
+    },
+    {
+     "passage": 19,
+     "quote": "Automotive •ADAS , Passive Safety Systems •Automotive Electronics •AUTOSAR, HMI •Infotainment & Telematics •Cybersecurity •Software Defined Vehicles"
+    },
+    {
+     "passage": 2,
+     "quote": "acquired a cybersecurity work package with an automotive OEM in the UK which designated us as a preferred supplier."
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated (cybersecurity revenue is not broken out; it is cited as a contributor to automotive order wins and to the ₹749 crore FY24 order book, but with no separate figure)",
+   "what_it_sells": "Automotive cybersecurity engineering services — work packages delivered to OEMs (notably a UK automotive manufacturer that named AXISCADES a preferred supplier), listed among its automotive vertical capabilities alongside ADAS, AUTOSAR and software-defined vehicles. It is also building cybersecurity features into its own hardware/software product solutions.",
+   "why": "The passages repeatedly show AXISCADES executing and winning paid cybersecurity work packages for automotive OEMs and listing cybersecurity as a service capability it offers customers, so it genuinely sells in the category rather than merely protecting itself. However, cybersecurity is one capability inside the broader automotive engineering vertical with no separately reported segment, revenue line or product family, so it sits below 'core segment'."
+  },
+  "stamp": "a5aaf7a02441a4aece2de4d7ccb22ec0"
+ },
+ "cyber_security::member::BAJFINANCE": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "The passages show Bajaj Finance as a buyer and investor in cybersecurity — it describes itself as 'a large customer' of a mobile app security firm and lists cybersecurity as a technology focus area for its own roadmap. The only description of cyber security being sold belongs to Airtel in a joint press release, not to Bajaj Finance, which remains a consumer-lending NBFC."
+  },
+  "stamp": "0f56ad4346b57f4825aa92df728e8b23"
+ },
+ "cyber_security::member::BBOX": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 12,
+     "quote": "The horizontal t echnology practice areas in connectivity infrastructure, dat a center solutions, modern work place, enterprise network and cybersecurity deliver innovative solutions contextual to the in dustry verticals."
+    },
+    {
+     "passage": 20,
+     "quote": "cybersecurity is a very critical part of our business although it remains a small part but we are seeing significant wins."
+    },
+    {
+     "passage": 7,
+     "quote": "Key wins include a five -year cyber security contract, INR 100 crore, with one of India's largest municipal corporations, protecting digital assets of over 20,000 public sector employees."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not separately sized; management calls it \"a very critical part of our business although it remains a small part.\" Specific deals: a five-year INR 100 crore cybersecurity contract with a large Indian municipal corporation (20,000+ employees); 2S acquisition expected to add ~INR 500 crore annualized revenue across several lines including cybersecurity.",
+   "what_it_sells": "Black Box sells cyber security as one of its named solution pillars/practice areas within digital infrastructure integration: securing customer IT and communication networks, building and running security operations centres, and delivering enterprise and public-sector cybersecurity projects and managed security platforms. Its Brazilian acquisition 2S adds IT/OT security, Zero Trust, SASE, firewall and endpoint/data protection integration.",
+   "why": "The company repeatedly lists cybersecurity as one of four or five named horizontal solution pillars/practice areas (\"Connect, Network, Modernize, Secure\"), with dedicated practice leaders, a new security operations centre in Sydney, and named customer wins including a INR 100 crore municipal cybersecurity contract and a US airport cybersecurity platform. It is a distinctly described business line sold to customers rather than self-protection, but it is not separately revenue-sized and is explicitly a small part of total sales, so it falls short of pure play."
+  },
+  "stamp": "37ac435b721cb6ebd6e714bbf195ad08"
+ },
+ "cyber_security::member::BEL": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 8,
+     "quote": "cybersecurity is one thing, which is coming up. We have established a new strategic business unit for cybersecurity. We are working with AIMS to ramp up their cybersecurity. Then we have a lead from Ministry of Health also."
+    },
+    {
+     "passage": 6,
+     "quote": "Tank Electronics & Gun Upgrades, Arms & Ammunition, Cyber Security, Satcom systems, Strateg ic Components and civilian products. BEL has been continuously striving to expand its offerings in the Non - Defence domain"
+    },
+    {
+     "passage": 9,
+     "quote": "whether as a business module we can supply the cyber security and networking solution to various service provider"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated — described as an emerging non-defence growth area; related new-age technology work is called still pre-revenue, with over INR 100 crores of computing capex in two years and another INR 100-200 crores approved",
+   "what_it_sells": "BEL sells cyber security products and solutions to defence, government and civilian customers through a dedicated Network and Cyber Security Strategic Business Unit, including network/cyber security solutions for service providers, cyber security for MoD, railways (AIMS) and the Ministry of Health, quantum key distribution and quantum-safe communication, and indigenous cyber security components bundled into secure data-centre solutions.",
+   "why": "Cyber Security is listed among BEL's core expertise areas and non-defence business initiatives, and the company has established a separate Network and Cyber Security SBU that it describes and invests in as a distinct business line with its own customer leads. It is a named, separately reported segment rather than the main revenue source, which remains defence electronics, radars, weapon systems and communications."
+  },
+  "stamp": "c031d90f1d0dfc6b4333a38e81317862"
+ },
+ "cyber_security::member::BHARTIARTL": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 4,
+     "quote": "Security comprises of, basically , our security operations center , that is a service business , again , very little capex , it is people who run it and tools that run it"
+    },
+    {
+     "passage": 16,
+     "quote": "Airtel IQ - the CPaaS p art of it, Cybersecurity which is Airtel Secure, SD -WAN and so on and so forth are all coming in to actually create a greater share of wallet"
+    },
+    {
+     "passage": 11,
+     "quote": "We have recently secured a multi-year contract from the Indian Railways Security Operations Center to deliver a comprehensive suite of security services."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated separately; management says the digital piece of B2B (Cloud, Cybersecurity, IoT together) is growing at about 30% and holds 'small shares' of a very large market.",
+   "what_it_sells": "Airtel sells cyber security to enterprise, government and PSU customers as a named part of its B2B digital portfolio — branded 'Airtel Secure' — including a managed security operations centre run as a service for customers plus security products sold through partnerships with security vendors. It has won cyber security deals including a multi-year contract for the Indian Railways Security Operations Centre.",
+   "why": "Cybersecurity is repeatedly described by management as one of its distinct digital businesses alongside Cloud, IoT and CPaaS, with its own brand ('Airtel Secure'), its own deal wins and a customer-run security operations centre, so it is a named line rather than an incidental add-on. It is not the main business — mobile and broadband connectivity dominate revenue — and no standalone cybersecurity revenue is reported, so it falls short of pure play or a separately reported segment's financials."
+  },
+  "stamp": "97e3843773b8245f8533e2dfb2767c28"
+ },
+ "cyber_security::member::BHARTIHEXA": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 4,
+     "quote": "Security comprises of, basically, our security operations center, that is a service business, agai n, very little cape x, it is people who run it and tools that run it"
+    },
+    {
+     "passage": 11,
+     "quote": "We have recently secured a multi-year contract from the Indian Railways Security Operations Center to deliver a comprehensive suite of security services."
+    },
+    {
+     "passage": 5,
+     "quote": "For enterprise cust omers, Airtel offers a gamut of solutions that includes secure connectivity, cloud and data centre services, cyber security, IoT, Ad Tech and cloud based communication."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated separately; management only notes the digital businesses (Cloud, Cybersecurity, IoT together) are 'growing at about 30%' with 'small shares' of a large market.",
+   "what_it_sells": "Cyber security sold to enterprise customers as part of the company's digital/adjacency portfolio — chiefly a managed security operations centre run as a people-and-tools service business, plus resale of partner security products; it won a multi-year contract to run the Indian Railways Security Operations Centre.",
+   "why": "Cybersecurity is repeatedly named as one of the company's own business lines within the digital/adjacency portfolio and is described separately in its own right — its service model (a customer-facing SOC, low capex, partner products) and its own deal wins, including the Indian Railways SOC contract. It is clearly sold to customers rather than being internal protection, but no separate revenue is disclosed and it sits inside a broader telecom business, so it is a named segment rather than a pure play."
+  },
+  "stamp": "cd3d73f2638f17671079c3d4bb40ec77"
+ },
+ "cyber_security::member::BSOFT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "We have also forayed into the cybersecurity business, where we have started to serve our customers on the cybersecurity side"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "Birlasoft has entered cyber security services as part of its IT services portfolio, saying it has begun serving customers on the cybersecurity side. The passages give no product or practice name beyond 'the cybersecurity business'.",
+   "why": "One earnings-call passage shows the company genuinely selling cyber security to customers as a newly entered line within its broader IT services business, with no revenue figure, named practice or reported segment attached. All other passages are its own risk management, ISO 27001/NIST compliance and internal security policies, which are buyer-side and do not count."
+  },
+  "stamp": "1ea82c00c50c747dc08747b2d5bb025d"
+ },
+ "cyber_security::member::CANBK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows Canara Bank as a buyer and user of cyber security — investing ~Rs 70 crore in internal platforms, upgrading its own Security Operations Centre, complying with SEBI's CSCRF, commissioning third-party VAPT from AKS IT Services, and training staff. Nothing indicates it sells security products or services to customers, so it is a consumer of the category, not a member."
+  },
+  "stamp": "98ceaa3391e32a5ba9437474de6ec697"
+ },
+ "cyber_security::member::COFORGE": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 6,
+     "quote": "Strategic Focus AreasAutonomous Ops | AI Infrastructure | Cyber Resiliency Hybrid Cloud Services Digital Workplace Services Accelerated AI Infrastructure Platform Observability & AIOps Cyber Security ServicesServiceNow & Agentic AI"
+    },
+    {
+     "passage": 26,
+     "quote": "Coforge launches AI-powered SecureEdge2Cloud, a Zero Trust offering built on Zscaler Platform"
+    },
+    {
+     "passage": 9,
+     "quote": "In the cybersecurity space, we achieved t ier 1 MSSP status for Zscaler on the back of a successful client implementation of their zero trust architecture."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated separately; Cyber Security Services is listed as one of several focus areas inside a cloud business shown at '$770M+', and the automotive engineering practice housing vehicle cybersecurity has 300 members.",
+   "what_it_sells": "Coforge sells cyber security services as a named service line within its cloud/infrastructure business — managed security (Tier 1 MSSP status with Zscaler), zero trust architecture implementation, and branded security offerings including SecureEdge2Cloud (AI-powered Zero Trust on the Zscaler platform), Secure Access 360 on Azure, and SecureOps AI. It also sells vehicle cybersecurity and authentication engineering to automotive OEMs and Tier-1 suppliers.",
+   "why": "The passages show Coforge selling security to customers as a distinct, named practice — 'Cyber Security Services' among its cloud service lines, 'Cybersecurity' in its stated service offerings, Tier 1 MSSP status with Zscaler, and branded products SecureEdge2Cloud, Secure Access 360 and SecureOps AI — not merely protecting itself. It is a named line/product family rather than the main business, since Coforge is a broad AI-led IT and engineering services firm and no cyber-specific revenue is disclosed (the legal-expense items relate to a breach at a client, i.e. a liability, not a product)."
+  },
+  "stamp": "ae2e0efa880c6bbc28cba3dfa730ba39"
+ },
+ "cyber_security::member::CPPLUS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 8,
+     "quote": "CP PLUS Trusted Core Technology, or CTC, strengthens surveillance systems with built-in protection across cybersecurity, data security, network security, application security, operational security and critical component security."
+    },
+    {
+     "passage": 11,
+     "quote": "Built with advanced cryptographic architecture, the chips provide robust protection for sensitive data and enhance cybersecurity across surveillance systems."
+    },
+    {
+     "passage": 7,
+     "quote": "providing us with the scale and flexibility to address growing demand for locally manufactured and Cyber Security - compliant products"
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "Surveillance hardware (CCTV/IP cameras, cloud video storage) that is STQC/cyber-security certified and hardened under a branded 'CP PLUS Trusted Core' (CTC) technology layer, plus India-designed SoCs with cryptographic protection for surveillance data. Cyber security is an embedded attribute of its camera products, not a security product or service line sold on its own.",
+   "why": "The passages show cyber security chiefly as a certification and compliance requirement (STQC, BIS norms) that favours CP PLUS's domestic surveillance products, plus a named 'cyber-secure by design' hardening layer and encrypted SoCs inside those cameras. That is an adjacent, embedded feature of a physical surveillance business rather than a security software, hardware or services line sold to customers, so it sits at the edge of the category."
+  },
+  "stamp": "41c339fd91b0be2f2192a6b084605fa7"
+ },
+ "cyber_security::member::CYIENT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "the win with the global automotive OEM to achieve the regulatory compliance on cybersecurity and th is is expected to grow as a practice as well as a growth area with automotive"
+    },
+    {
+     "passage": 4,
+     "quote": "Supporting a global OEM in Automotive to achieve regulatory compliance for Cyber security"
+    },
+    {
+     "passage": 2,
+     "quote": "We continue to see acros s the embedded digital services, cyber security , cloud. I think those areas continue to see interest from automotive customers"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "Engineering services work that helps customers meet product cybersecurity requirements — notably supporting a global automotive OEM to achieve regulatory compliance for vehicle cybersecurity — plus cybersecurity as a capability within its embedded/connected-product and medical-device engineering offerings (e.g. connected-device cybersecurity, storage architecture and cybersecurity for medtech data).",
+   "why": "The passages show Cyient delivering cybersecurity work to external customers (an automotive OEM compliance engagement, cybersecurity listed among capabilities sold in embedded/connected products and medical devices), so it is more than a buyer or victim of the category. But it is not a separately reported segment or named product family — it is described as an area \"expected to grow as a practice\" inside broader engineering services, with no revenue disclosed."
+  },
+  "stamp": "9f024e9a087b8f6d05e3bc4f4d1ec495"
+ },
+ "cyber_security::member::DATAMATICS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage concerns Datamatics obtaining Cyber Essentials and Cyber Essentials Plus certifications for its own network operations, validating its internal cybersecurity controls so it can deliver secure services. That is self-protection and compliance assurance to clients, not a security product or security services line sold to customers."
+  },
+  "stamp": "7b7355e60d3d6aa6e3baf501b548f670"
+ },
+ "cyber_security::member::DCBBANK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows DCB Bank spending on its own protection — upgrading its SIEM, AML and core banking systems and increasing cyber security spend — not selling security products or services to customers. It is a buyer and user of cyber security technology for internal defence, which the category explicitly excludes."
+  },
+  "stamp": "d4b320c06c7807bb62bdd75876445f73"
+ },
+ "cyber_security::member::ECLERX": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "All passages describe eClerx protecting its own operations and client data — firewalls, encryption, IDS/IPS, MFA, endpoint protection, ISAE3402 audits — and frame cybersecurity as a trust and risk factor, not a product. Nothing shows eClerx selling security software, hardware or a security services line to customers."
+  },
+  "stamp": "62a9d6f8049677ceaf64f5c2a2cc46ad"
+ },
+ "cyber_security::member::FSL": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 3,
+     "quote": "this partnership will also enhance its capabilities in Platform Penetration Testing and Red Teaming"
+    },
+    {
+     "passage": 3,
+     "quote": "deepening Firstsource's expertise in the critical areas of Know Your Customer (KYC) , Anti‐Money Laundering (AML) , and Identity (ID) Verification"
+    },
+    {
+     "passage": 5,
+     "quote": "This includes applying AI to images and video to enhance cybersecurity and providing GenAI and automation services customized for lending operations"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "As part of its BPO/trust-and-safety work for clients, Firstsource delivers digital identity and verification services (KYC, AML, ID verification) and, through its WebID Group partnership, platform penetration testing and red teaming to protect client platforms and end users from security threats. It also markets AI applied to images and video to enhance cybersecurity for banking clients.",
+   "why": "Most passages are self-protection boilerplate — BRSR cyber risk rows, zero-incident claims, its own SOC/EDR and Zscaler/Palo Alto purchases — which do not count. But two client-facing press releases show it genuinely selling security-adjacent services (penetration testing, red teaming, identity verification, AI for cybersecurity) as one element of a broader outsourcing and trust-and-safety offering, with no separately reported security segment or revenue."
+  },
+  "stamp": "be54bd8b830ef4cda004a22f1c0aaf2e"
+ },
+ "cyber_security::member::HAPPSTMNDS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "Infrastructure Management and Security Services (IMSS): Runs and secures customers' IT infrastructure — cloud and infrastructure management plus cybersecurity and managed security services"
+    },
+    {
+     "passage": 24,
+     "quote": "For the largest Professional Clearing Member in India , Happiest Minds has been chosen to provide managed security services and security operations centre(S oC) services"
+    },
+    {
+     "passage": 23,
+     "quote": "For a large public sector bank based out of India , Happiest Minds has been chosen as their strategic cybersecurity partner to oversee the end-to-end design and implementation of their cyber security program."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as a separate revenue figure; IMSS (infrastructure plus security) is one of the company's reported business units and grew 3.6% in the quarter reported Nov 2025 'backed by sustained demand in cybersecurity and cloud services', and one Middle Eastern retailer managed-security deal is described as multi-year, multi-million-dollar.",
+   "what_it_sells": "Cybersecurity services sold to enterprise clients — managed security services, security operations centre (SOC) services, identity and access management on a managed-service model, end-to-end cybersecurity program design and implementation, and IT/OT security — delivered mainly through its named Infrastructure Management and Security Services (IMSS) business unit.",
+   "why": "Security is part of the name of a reported business unit (IMSS) with its own CEO, and the passages list concrete customer engagements — managed security services, SOC services, IAM managed services, and a public-sector bank's end-to-end cybersecurity program — so the company is clearly selling the category, not just protecting itself. It is not a pure play because the majority of revenue comes from product/digital engineering, data/AI, cloud and infrastructure work, with cybersecurity as one named practice among several."
+  },
+  "stamp": "14bcbf98f417f0f80d34f19018b27e6a"
+ },
+ "cyber_security::member::HCLTECH": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 4,
+     "quote": "HCLTech positioned as a Leader in ISG Provider Lens® : • Cybersecurity – Services and Solutions - Strategic Security Services, Technical Security Services, Next -Gen SOC/MDR Services - Large Accounts"
+    },
+    {
+     "passage": 6,
+     "quote": "A U.S.-basedapparel retailer selected HCLTech as a strategic partner for managed security services. HCLTech will augment the client’s security operations with AI-driven automation while enabling faster threat detection"
+    },
+    {
+     "passage": 28,
+     "quote": "selected HCLT ech to set up a state -of-the-art Cybersecurity Center of Excellence. By leveraging its next -gen Cybersecurity Fusion Center and AI Force.Secure platform"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "HCLTech sells cybersecurity services to enterprise clients — managed security services, next-gen SOC/MDR, strategic and technical security services, identity and access management, network security, and Cybersecurity Fusion Center / AI Force.Secure platform engagements; HCLSoftware also sells security products such as BigFix endpoint security.",
+   "why": "Cybersecurity is described repeatedly as a distinct named practice with its own analyst-rated service lines (Managed Security Services, SOC/MDR, Strategic and Technical Security Services) and named platforms, and it is cited as a growth driver alongside cloud. Client wins show it being sold to customers rather than used internally, but no revenue figure or share is disclosed, so it is a reported practice rather than the main business."
+  },
+  "stamp": "6d2aae77281e8a8e9cdf70f9fb765de7"
+ },
+ "cyber_security::member::HEXT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 11,
+     "quote": "Deepened our cybersecurity and identity capabilities through the acquisition of CyberSolve, allowing us to act as a full-spectrum cybersecurity partner with particular strength in identity and access management"
+    },
+    {
+     "passage": 24,
+     "quote": "Hexaware Technologies (NSE: HEXT), an AI-first digital and IT services company, today announced Zero Vulnerability, a cybersecurity offering built for a growing problem facing enterprises."
+    },
+    {
+     "passage": 13,
+     "quote": "Digital IT Operations We revolutionize IT operations with our comprehensive services in infrastructure, digital workplace, application management, testing, cybersecurity, and automation."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "CyberSolve's acquired turnover was USD 25.8 Mn in CY24 (USD 18.5 Mn for 9M CY25), against Hexaware group revenue of INR 134,304 Mn in CY25 — so a small single-digit-percent share; the cybersecurity service line's own revenue is not separately stated.",
+   "what_it_sells": "Hexaware sells cybersecurity services to enterprise clients: identity and access management (IAM) consulting and system integration through its acquired CyberSolve business, plus a named 'Zero Vulnerability' cybersecurity offering for vulnerability remediation, and cybersecurity as part of its Digital IT Operations service line (threat protection, cloud security, zero-trust, security operations) delivered with Microsoft security technology.",
+   "why": "The passages show Hexaware selling cybersecurity to customers, not just protecting itself: a named acquired subsidiary (CyberSolve) positioning it as a 'full-spectrum cybersecurity partner', a named branded offering (Zero Vulnerability), and cybersecurity listed as a capability inside its Digital IT Operations service line with client wins cited. That makes it a separately named and described business line rather than an unnamed capability, but far from the majority of revenue, so it is a core segment rather than pure play."
+  },
+  "stamp": "0b9b9a578f6db07587182abfe3b65884"
+ },
+ "cyber_security::member::HONAUT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 2,
+     "quote": "leveraging its expertise in process control, cybersecurity and managing performance to optimize operations, enhance remote visibility and drive safety, reliability and efficiency"
+    },
+    {
+     "passage": 3,
+     "quote": "Your Company has a long experience in process control, cyber security and managed performance and is geared to cater to the requirement"
+    },
+    {
+     "passage": 1,
+     "quote": "Ongoing service, digital and performance-management work (process control, cyber security, remote visibility, managed performance) on systems already installed"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "Industrial/OT cyber security as part of its automation and digital-transformation offering — leveraging expertise in process control, cyber security and managed performance for customers, delivered largely as lifecycle service and digital work on its installed base.",
+   "why": "Management repeatedly describes the company's own expertise in cyber security alongside process control and managed performance as capabilities it brings to customers' operations, which is selling, not self-protection. It is not reported as a separate named segment or product family, and the only named disclosures (risk management, employee training, CSR upskilling) are non-commercial, so it sits as one strand of a broader automation offering."
+  },
+  "stamp": "6d3fd364d2a12b72bd1bb53007f48a55"
+ },
+ "cyber_security::member::IDEA": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 10,
+     "quote": "Vi S ecure is a comprehensive cyber security portfolio with a range of reliable solutions that offers protection against multiple threats arising from network, cloud and end points"
+    },
+    {
+     "passage": 9,
+     "quote": "Vi Business is also at the forefront of building cybersecurity, empowering organizations to thrive with confidence. This service gives access to: ... Robust Threat Detection measures like Proactive monitoring and rapid response capabilities"
+    },
+    {
+     "passage": 2,
+     "quote": "enterprise offerings across Connectivity, Cloud, IoT, Business Communications, Mobility and Cybersecurity demonstrated strong momentum with increasing enterprise adoption across key sectors"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "Through Vi Business, it sells a named cyber security portfolio, \"Vi Secure\", offering network, cloud and endpoint threat protection, plus managed services such as threat detection, rapid response, an Autonomous Security Operations Centre and consulting by in-house cybersecurity specialists for enterprise customers.",
+   "why": "The passages show the company selling security to enterprise customers under a named product family (Vi Secure) and a described service line within Vi Business, alongside connectivity, cloud and IoT, with its own specialists, SOC and incident-response offerings. It is a separately described line rather than the company's main revenue source, and no revenue figure is given."
+  },
+  "stamp": "5ee803f47e83537798a10fe3d3f5a252"
+ },
+ "cyber_security::member::IEX": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage describes IEX protecting its own exchange platform — firewalls, XDR, encryption, an internally run 24x7 Security Operations Centre, a cyber security framework, and BRSR complaint tables showing nil cyber-security complaints. Nothing shows IEX selling security software, hardware or security services to customers; its revenue comes from power trading on its exchange."
+  },
+  "stamp": "4f0b8f57bfdbb309842620a76ac2d5a6"
+ },
+ "cyber_security::member::INFY": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 24,
+     "quote": "Infosys aims to usher in the new wave of differentiated value to customers, with specialized end-to-end cybersecurity offerings and solutions."
+    },
+    {
+     "passage": 24,
+     "quote": "The Missing Link's accomplished cybersecurity practice provides strategic advice, offensive and defensive security services and tactical support, cybersecurity risk assessments & compliance, and managed services."
+    },
+    {
+     "passage": 26,
+     "quote": "it has completed the acquisition of The Missing Link, an award winning Australian cybersecurity services specialist firm with capabilities across the full stack of cyber solutions."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "Infosys sells cyber security services to clients — strategic security advice, offensive and defensive (Red Team/Blue Team) services, risk assessments and compliance, and managed security run from a Global Security Operations Centre and its network of global cyber defense centers, following its acquisition of Australian cybersecurity specialist The Missing Link. Cybersecurity is also offered alongside its Topaz AI and Cobalt cloud offerings and appears in large-deal pipelines.",
+   "why": "The passages show a named, separately described cybersecurity practice — the acquired subsidiary The Missing Link with its GSOC and Red/Blue Team services, plus Infosys' own global cyber defense centers and specialized end-to-end cybersecurity offerings sold to clients and government corporations. It is clearly a distinct reported business line rather than merely self-protection, but nothing in the passages suggests it is the majority of Infosys' IT services revenue, so it falls short of pure play."
+  },
+  "stamp": "c6bd16f068328ba77c3ae80e20cd6dcb"
+ },
+ "cyber_security::member::INTELLECT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 15,
+     "quote": "the Group has grown into a diversified organization specializing in software development, system integration, IT infrastructure, and cybersecurity"
+    },
+    {
+     "passage": 21,
+     "quote": "Real-Time Threat Detection: Domain-trained AI models analyse behavioural signals to surface anomalies and potential insider threats before escalation"
+    },
+    {
+     "passage": 2,
+     "quote": "Rolling out across subsequent system iterations: PF Zero-Trust Security Mesh , PF Fault-Isolated Validation"
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "Intellect's core business is banking/financial software, not security products. The only selling-side connections are an acquired/partner group (ACE) whose capabilities include cybersecurity alongside software and IT infrastructure, plus security features embedded in its own platforms (a 'Zero-Trust Security Mesh' roadmap item and AI-based insider-threat/anomaly detection in a workplace intelligence offering).",
+   "why": "Almost every mention is Intellect protecting itself — ISO 27001/27017/27018 certificates, BRSR cyber-security complaint tables, and an October 2026 filing about a compromised employee email account at its Canadian subsidiary — which makes it a buyer and a victim, not a vendor. The only customer-facing traces are a press release describing an associated group's cybersecurity capability and security features inside its own banking/workplace platforms, which is edge-level involvement rather than a named security line."
+  },
+  "stamp": "277b095bfee45e97f9373a8d4a093e21"
+ },
+ "cyber_security::member::ITC": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 5,
+     "quote": "ITCI’s AI-led capabilities across Cloud, Data Analytics, PLM, SAP, enterprise transformation, industry -specific technology solutions and full -stack managed services together with Happiest Minds’ strengths in build -led Digital P roduct Engineering, Data, Cybersecurity"
+    },
+    {
+     "passage": 1,
+     "quote": "HMTL is a listed company engaged in the business of information technology services, and specialises in digital transformation solutions, including cloud computing, analytics, artificial intelligence, and cyber security."
+    },
+    {
+     "passage": 11,
+     "quote": "industry-standard cyber security tools were deployed for source code reviews, website & application security assessments and application vulnerability testing"
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "Nothing of its own in cyber security directly; ITC's IT arm (ITC Infotech) is acquiring Happiest Minds Technologies, a listed IT services firm whose capabilities include cybersecurity, which would bring a cyber security practice into the group as one strand of a broad digital-services portfolio.",
+   "why": "ITC is an FMCG-led conglomerate and every passage about its own operations treats cyber security as self-protection, governance or BRSR complaint reporting (zero cyber-security complaints, ISO 27001, internal tools for code review and vulnerability testing). The only selling-side connection is inorganic and prospective: the acquisition filing attributes cybersecurity strength to the target Happiest Minds rather than to ITC Infotech's own listed capabilities, which puts ITC at the edge of the category."
+  },
+  "stamp": "88118a0c8debc931e3cfe5f591f73bc2"
+ },
+ "cyber_security::member::ITI": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "The Security Operations Centre provides round-the-clock cybersecurity monitoring and managed security services"
+    },
+    {
+     "passage": 11,
+     "quote": "ITI Limited has also been empaneled to establish, monitor, and manage a com prehensive SOC at GIPL's Data Center located at Infocity, Gandhinagar"
+    },
+    {
+     "passage": 8,
+     "quote": "ITI Limited's empanelment with GIPL marks a significant milestone as ITI will enter the challenging cyber security SOC segment"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated (the GIPL empanelment is for 36 months with project value given as 'approximately Rs.' — figure truncated in the passages)",
+   "what_it_sells": "ITI runs a Security Operations Centre providing round-the-clock cybersecurity monitoring and managed security services to government, PSU and private customers, and has been empanelled by GIPL to establish, monitor and manage a Cyber Security SOC at GIPL's Gandhinagar data centre. Cybersecurity solutions are also part of its digital-solutions collaboration with Airtel Business.",
+   "why": "The passages show ITI selling security to customers — an operating SOC delivering managed security monitoring and an empanelment to build and run a customer's SOC — so it is a genuine participant, not merely a buyer or victim. But cybersecurity is presented as one 'emerging area' alongside data centres, cloud, IoT and start-ups with no separately reported segment or revenue, and ITI is described as a telecom/technology manufacturer, so it is an offering rather than a core segment."
+  },
+  "stamp": "0368c1a3534151e335d833a3008e6932"
+ },
+ "cyber_security::member::KPITTECH": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 28,
+     "quote": "Key offerings of Cymotive include Cybersecurity Management System (CSMS), Automated security & penetration testing (CyClarity), Vulnerability management (CarAlert), Intrusion Detection Systems (IDS), Automotive cybersecurity cloud platform, Engineering, homologation and compliance."
+    },
+    {
+     "passage": 5,
+     "quote": "we believe our 3 major offerings, namely the cost reduction, cybersecurity, and end -to-end validation will be of relevance in the current period."
+    },
+    {
+     "passage": 4,
+     "quote": "enhancing opportunities to develop reusable platforms and cybersecurity products. It will start adding to product- and licensing-Led revenue streams, in addition to KPIT's established engineer ing engagements."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "KPIT sells automotive cybersecurity to global OEMs — embedding cybersecurity into vehicle platforms from design through production and operations — and through its acquired Israeli subsidiary Cymotive offers a named product family: Cybersecurity Management System (CSMS), automated security and penetration testing (CyClarity), vulnerability management (CarAlert), intrusion detection systems, and an automotive cybersecurity cloud platform.",
+   "why": "Cybersecurity is repeatedly listed by management as one of KPIT's three or four major offerings and is now anchored in a named acquired subsidiary, Cymotive, with its own described cybersecurity product family expected to add product- and licensing-led revenue. It is sold to OEM customers rather than used for KPIT's own protection, but the passages give no revenue figure showing it is the main business, so it sits as a named line within the broader engineering business."
+  },
+  "stamp": "1a47bfc1e139457d29e65ed77b242fa1"
+ },
+ "cyber_security::member::LATENTVIEW": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "So the cybersecurity analytics is a practice that we are exploring."
+    },
+    {
+     "passage": 2,
+     "quote": "I talked about the cybersecurity analytics practice that we are incubating, even the work that we are, otherwise, doing with the AI Center of Excellence."
+    },
+    {
+     "passage": 5,
+     "quote": "This is in the area of cybersecurity. You all know that the amount of risk related to cyber threats and cyber -related challenges are alway s on the increase."
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "A nascent cybersecurity analytics practice — data-analytics services applied to clients' cyber threat and risk problems — which the company says it is currently exploring and incubating alongside its AI Center of Excellence.",
+   "why": "The only client-facing cyber content is a cybersecurity analytics practice that management describes as being 'explored' and 'incubated' in Nov 2025, with no revenue, clients or offerings detailed, which is an adjacent analytics extension rather than an established security line. Every other mention is the company's own data-protection policy, risk register, employee training or shareholder risk questions, which are self-protection, not sales."
+  },
+  "stamp": "2cb379e053c44e426d3171caaedf759a"
+ },
+ "cyber_security::member::LTM": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 19,
+     "quote": "It will oﬀer plaƞorm-based enterprise cybersecurity soluƟons that are proacƟve, prescripƟve and cogniƟvely autonomous."
+    },
+    {
+     "passage": 3,
+     "quote": "We launched BlueVerse ™ iRun for integrated Ops, BlueVerse ™ Databricks for data transformation, and BlueVerse ™ RightLogic for cybersecurity remediation."
+    },
+    {
+     "passage": 6,
+     "quote": "The engagement consolidates infrastructure, cybersecurity and application administration managed services from multiple providers to LTM, with an initial three-year term."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated (management says it is 'not that big on the cybersecurity space'; the Randstad technology/consulting acquisition bringing cybersecurity talent is ~€469 million of annual revenue for an enterprise value of €160 million, but no cyber-specific figure is given)",
+   "what_it_sells": "LTM sells cyber security services to enterprise clients — managed security and security operations (threat detection, incident response) delivered from its AI-driven Cyber Defense Resiliency Center in Bengaluru, plus a named product family, BlueVerse RightLogic, for vulnerability remediation and software supply-chain security, and cybersecurity within its iRun integrated-operations line.",
+   "why": "The passages show cyber security sold to customers as a separately described practice — a dedicated Cyber Defense Resiliency Center offering platform-based enterprise cybersecurity solutions, a named BlueVerse RightLogic product for cyber remediation, a cyber-security service page, and multi-year managed-security deals — not self-protection. It is clearly a named line within a much broader IT services business rather than the majority of revenue, so it falls short of pure play."
+  },
+  "stamp": "d0ec6f42ea35d5693775883736c71cdc"
+ },
+ "cyber_security::member::LTTS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 22,
+     "quote": "We won a landmark $100 million deal in cybersecurity where we will architect and operate a sophisticated cyber intelligence centre by leveraging AI and Digital Forensic solutions"
+    },
+    {
+     "passage": 18,
+     "quote": "we have now signed a $12M deal in cybersecurity with a Telecom Network OEM. We are seeing a very good acceleration in our Cybersecurity practice post the addition of SWC talent."
+    },
+    {
+     "passage": 24,
+     "quote": "LTTS has vast experience of setting up over 25 smart & safe city command centers, 100+ engineering labs, Cyber Threat Analytics Center & SOCs, powered by advanced AI solutions"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as a share; management says \"We don't call out cybersecurity as a percentage of revenue.\" Named deals: a $100 million cyber intelligence centre win and a $12 million cybersecurity deal with a telecom network OEM.",
+   "what_it_sells": "LTTS sells cyber security engineering and services to customers — OT and product cybersecurity for industrial and telecom clients, plus architecting and operating cyber intelligence centres, Security Operations Centres, cyber threat analytics centres and digital forensics solutions for government and defence-adjacent customers.",
+   "why": "The passages repeatedly show LTTS selling cyber security to third parties — a named \"Cybersecurity practice\" strengthened by the SWC acquisition, a $100m contract to architect and operate a cyber intelligence centre, a $12m telecom OEM deal, and SOC/cyber threat analytics build-outs — not merely protecting itself. It is a distinct, separately described business line within a broader engineering services company rather than the majority of revenue, so it sits at core segment rather than pure play."
+  },
+  "stamp": "a70a08432faa969d976426c6597461ba"
+ },
+ "cyber_security::member::MAHABANK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every mention describes the bank's own defences — implementing cyber security solutions, a centre of excellence set up with a vendor, internal data drills and testing, and IT/cyber spend within its technology budget. It is also penalised by RBI for non-compliance with the Cyber Security Framework, making it a buyer and regulated user of the category, not a seller of security products or services."
+  },
+  "stamp": "43b2582402889404fb4fbc84df4089f7"
+ },
+ "cyber_security::member::MASTEK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 12,
+     "quote": "Mastek secured a strategic role as Cyber Security Service Delivery Partner, strengthening international cyber resilience for one of the UK’s most security -critical departments. The engagement spans advisory and technical expertise"
+    },
+    {
+     "passage": 14,
+     "quote": "it has been awarded a contract by NHS England to provide NHS board and Senior Information Risk Owner (SIRO) cybersecurity training in partnership with Templar Executives"
+    },
+    {
+     "passage": 1,
+     "quote": "Q1 order booking also represented Mastek's first commercially completed bid on the cybersecurity and services framework in one of the large public sector departments"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "Mastek sells cyber security services to UK public-sector clients — board/SIRO cybersecurity training delivered for NHS England (with partner Templar Executives), and a Cyber Security Service Delivery Partner engagement covering risk, governance, resilience engineering and data protection advisory for a security-critical UK department, plus work won on a public-sector cybersecurity and services framework.",
+   "why": "The passages show Mastek contracting with external customers to deliver cybersecurity consulting, advisory and training, so it is selling in the category rather than merely protecting itself. However, no separate cyber security segment, practice revenue or named product family is reported — it appears as one strand of a broader digital engineering/enterprise AI offering."
+  },
+  "stamp": "41a0314bd41c9d1ffa251c262f065a8d"
+ },
+ "cyber_security::member::MPHASIS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 17,
+     "quote": "we also inaugurated a Cyber Fusion Center in Bangalore which is a state-of-the-art facility representing significant milestone in our commitment to enhancing cybersecurity solutions for global clients across industries"
+    },
+    {
+     "passage": 16,
+     "quote": "The Group will benefit from EDZ's capabilities in cybersecurity services business. The acquisition was executed fur a consideration off 1,424.56 million (USD 17.00 million) is payable over a period of 16 months."
+    },
+    {
+     "passage": 8,
+     "quote": "qCryptsec ™ for quantum -safe cybersecurity"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as revenue or share; the EDZ cybersecurity services acquisition was for a consideration of ₹1,424.56 million (USD 17.00 million) payable over 16 months.",
+   "what_it_sells": "Mphasis sells cyber security services to enterprise clients — managed detection and response from its Cyber Fusion Center (24/7 threat detection, incident response, continuous monitoring), security consulting/compliance solutions, Zero Trust-based AI security platforms, and a named quantum-safe security product, qCryptsec. It also acquired EDZ Systems' cybersecurity services business to serve a strategic customer.",
+   "why": "The passages show Mphasis delivering security to customers, not merely protecting itself: a dedicated Cyber Fusion Center running 24/7 threat detection and incident response for global clients, an acquired cybersecurity services business held through its subsidiary Mphasis Corporation, and a named quantum-safe product, qCryptsec. These are separately described and named security assets within a much larger IT services company, so it is a core practice rather than the main business or an incidental touch."
+  },
+  "stamp": "2875503016ef42566872fad70b09d594"
+ },
+ "cyber_security::member::PERSISTENT": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 16,
+     "quote": "the Zscaler alliance fits within a cybersecurity portfolio that now spans Zero Trust, Secure Access Service Edge and Security Operations transformation"
+    },
+    {
+     "passage": 8,
+     "quote": "Partnership status Partner since CertifiedElite 2025 100+ Certifications50+ Achieved Service Delivery SpecialisationPartnership model Reseller and MSSP"
+    },
+    {
+     "passage": 24,
+     "quote": "Persistent was selected by one of the leading cyber security companies to take over its offshore security operations center. Persistent's existing capabilities in the SOC domain w ere instrumental in winning this engagement."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as a revenue share; the passages cite a $100 million TCV deal with a Tier-1 US bank for a cybersecurity transformation program (25% new TCV), and Leader positions in ISG Provider Lens Cybersecurity Services & Solutions.",
+   "what_it_sells": "Persistent sells cyber security services to enterprises: a described cybersecurity portfolio spanning Zero Trust, Secure Access Service Edge and Security Operations transformation, including managed security services (MSSP) and running offshore Security Operations Centres for clients, plus identity/access, data-loss-prevention and cloud-security implementation work. It also does product engineering and R&D for cybersecurity software vendors' own security products.",
+   "why": "The annual report describes a distinct \"cybersecurity portfolio\" with a reseller/MSSP commercial model and named alliance capability (Zscaler, Netskope) covering Zero Trust, SASE and Security Operations transformation, and the company wins client engagements such as taking over an offshore SOC and enterprise identity/DLP transformation. That is a separately described practice sold to customers rather than self-protection, but it sits inside a much larger digital-engineering business, so it is a core segment and not a pure play."
+  },
+  "stamp": "91b8cbd06af0b347c35eae850e0734ac"
+ },
+ "cyber_security::member::PRICOLLTD": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 14,
+     "quote": "For End–to-End Solution with Cloud & Cyber Security in Collaboration with Sibros Technologies"
+    },
+    {
+     "passage": 1,
+     "quote": "we will be in a position to offer an end to end solution along with the software platform, the cloud co nnectivity part, including the cyber security area"
+    },
+    {
+     "passage": 5,
+     "quote": "continues to enhance its Psmart CORE (Pricol Smart Core) platform by integrating advanced technologies such as Cyber Security, Functional Safety, high-end Graphics, Driver Monitoring features"
+    }
+   ],
+   "membership": "peripheral",
+   "share_of_business": "not stated",
+   "what_it_sells": "Automotive telematics hardware and an end-to-end connected-vehicle solution for OEMs in which cloud connectivity and cyber security features are bundled, delivered with partner Sibros Technologies; cyber security is also listed as a technology being integrated into its Psmart CORE cluster platform.",
+   "why": "The only selling-side mentions treat cyber security as an embedded feature of Pricol's telematics/connected-vehicle offering, supplied in collaboration with Sibros rather than as its own product or service line. All other mentions are BRSR disclosure tables about complaints and data breaches, i.e. self-protection, so the connection is edge-level at best."
+  },
+  "stamp": "ba4ccabc71baaf8ba20b15dbbb2c8d8d"
+ },
+ "cyber_security::member::QUESS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 20,
+     "quote": "IT Services Serviced Offered: Cloud/Infra & Cyber Security: IT Consulting: ... SOC- based Cyber Security monitoring."
+    },
+    {
+     "passage": 20,
+     "quote": "IT Services business, spanning digital engineering, digital applications, Infrastructure Management & Cloud Services and Cyber Security services stayed flat in revenue terms"
+    },
+    {
+     "passage": 23,
+     "quote": "Services offered • Collections • F&A outsourcingNon-Voice BPO • IT infra management • Automation and RPA • Cyber security • IT servicesIT Services"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated — the FY24 report says only that the IT Services business, spanning digital engineering, digital applications, infrastructure management & cloud services and cyber security services, 'stayed flat in revenue terms'",
+   "what_it_sells": "Within its IT Services business, Quess offered cyber security services to clients — notably SOC-based cyber security monitoring alongside cloud/infrastructure management, consulting and system integration. Cyber Security was listed as a named service offering of that business line.",
+   "why": "Passages 20 and 23 show cyber security named as a distinct service offering sold to customers inside the IT Services line, including a customer-facing SOC monitoring service, which goes beyond self-protection. Most other mentions are either self-protection governance (ISO 27001, cyber security council) or staffing of cybersecurity talent, so the category is a named sub-line rather than the main business."
+  },
+  "stamp": "1736256880078baff762c3d2eb70d997"
+ },
+ "cyber_security::member::RAILTEL": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 4,
+     "quote": "So cyber security, we will be providing security operations center as a service, so as a service to many of the government customers."
+    },
+    {
+     "passage": 1,
+     "quote": "INR39 crores order from NICSI for providing Security Operations Center and Network Operations Center solution for IVFRT"
+    },
+    {
+     "passage": 3,
+     "quote": "cyber security operations, it is an offs hoot of data center business and we are trying to evolve it as a separate vertical, but the time has not come"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "INR 39 crore order from NICSI for the SOC/NOC solution for the IVFRT project; no revenue share stated",
+   "what_it_sells": "RailTel provides cyber security services to government customers — Security Operations Centre (SOC) as a service, including an SOC/NOC solution for the Ministry of Home Affairs' IVFRT project, and telecom plus cyber security solutions for the G20 summit. It describes this as an offshoot of its data centre business, delivered with partner OEMs.",
+   "why": "The passages show RailTel actually selling security services to customers — a ₹39 crore SOC/NOC order, SOC-as-a-service for government clients, and cyber security solutions for the G20 summit — so it is more than a buyer or a one-off. But management states explicitly that cyber security is an offshoot of the data centre business with no separate vertical created yet, so it is part of a broader offering rather than a named reported line."
+  },
+  "stamp": "43f2524ffe21cb6779c9c9b99b423136"
+ },
+ "cyber_security::member::REDINGTON": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 11,
+     "quote": "we have brought the various pieces into one Software Solutions Group, consisting of cloud hyperscaler business, cybersecurity business, application software and professional services"
+    },
+    {
+     "passage": 15,
+     "quote": "we have a business called DigiGlass, which is a security operations center, a managed security services business, which we flow through our two- tier partner ecosystem in Middle East Africa"
+    },
+    {
+     "passage": 25,
+     "quote": "Software Solutions Group (SSG) grew 40% YoY , driven by strong cloud adoption, cybersecurity engagements, and expanded software partnerships."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated for cybersecurity alone; it is reported within the Software Solutions Group, which grew 52% YoY (Q1 FY27 release) and 40% YoY (Q3 FY26), against group quarterly revenue of ₹30,959 crore in Q3 FY26.",
+   "what_it_sells": "Redington distributes and sells cyber security products from global brands (e.g. OPSWAT critical-infrastructure security) through its Software Solutions Group, which explicitly includes a cybersecurity business alongside cloud and software. It also runs DigiGlass, its own managed security services practice and security operations centre, delivered to customers through its two-tier partner ecosystem in the Middle East, Africa and beyond.",
+   "why": "Cybersecurity is named as a distinct business within Redington's reported Software Solutions Group segment, and the company owns DigiGlass, a branded managed security services/SOC practice sold to customers. That is more than reselling at the edge, but security is one pillar of a much broader distribution and services portfolio rather than the majority of revenue, so core segment rather than pure play."
+  },
+  "stamp": "5c0e493e935cd30dc111e4baf7c52026"
+ },
+ "cyber_security::member::ROUTE": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 5,
+     "quote": "Enterprise Solutions MNO Solutions Network API Solutions A2P SMS FirewallReal -time AI driven A2P SMS analysis to detect and block fraudulent traffic before it reaches the network Voice FirewallReal -time detection and blocking of fraudulent voice traffic"
+    },
+    {
+     "passage": 1,
+     "quote": "we are continuing to expand our deployments with major MNOs - Mobile Network Operators, driving meaningful revenue streams from our AI -powered spam protection and network security solutions"
+    },
+    {
+     "passage": 11,
+     "quote": "Signed a contract with a major LATAM MNO to deploy an advanced firewall solution , enhancing mobile network security across several countries in the region."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated separately; related 'New Products' revenue is given as ₹745 mn in Q1 FY24-25 rising to ₹830 mn in Q1 FY25-26, and management cites 'meaningful revenue streams' plus a LATAM firewall contract with Claro integrated across three networks.",
+   "what_it_sells": "Route Mobile sells telecom network security products to mobile network operators under its MNO Solutions line: an A2P SMS Firewall and Voice Firewall that detect and block fraudulent traffic in real time, AI-driven fraud prevention and threat intelligence, and the AI-powered '365guard' spam/threat-detection product. It has also added digital identity, authentication and identity-security platforms to its stated objects.",
+   "why": "The passages show distinctly named, separately described product families — A2P SMS Firewall, Voice Firewall and Fraud Prevention within MNO Solutions — that are deployed for and generate revenue from carrier customers, not internal protection. It is a reported product line alongside its larger CPaaS/messaging business rather than the company's main revenue source, so core segment rather than pure play; the cyber incident at Masivian and VAPT disclosures are victim/own-protection items and do not drive the placement."
+  },
+  "stamp": "ef8f78891275a967103d2c2d93f34281"
+ },
+ "cyber_security::member::SAMMAANCAP": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every mention is about the lender's own protection and governance — cybersecurity as a continuous risk, fraud prevention and digital resilience, a control function realigned under a Board sub-committee, and BRSR disclosures of zero cyber-security complaints. Passage 12 refers to the cybersecurity businesses of its shareholder IHC's technology portfolio, not to anything Sammaan Capital itself sells."
+  },
+  "stamp": "c1eed0d2ebea4633e3d9c984ea080301"
+ },
+ "cyber_security::member::SBICARD": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage concerns SBI Cards' own cyber-security posture, ESG ratings on cyber security and data privacy, zero data-privacy complaints, or directors' credentials — not a product or service sold to customers. The company is a credit-card issuer protecting itself and being assessed on that protection, i.e. a buyer of the category rather than a seller."
+  },
+  "stamp": "d5aa45e06e2d7558c451e0c9e06cf24a"
+ },
+ "cyber_security::member::SIEMENS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 11,
+     "quote": "OT Cybersecurity solutions for industry •Projects across Verticals – Paints, Utilities, Steel, Cement, … •OT assessment (CERT -in), anomaly andthreat detection , secured network implementation"
+    },
+    {
+     "passage": 16,
+     "quote": "The DI Business received several orders for customer services (cybersecurity, IT/OT integration, etc.) and for its SIMATIC portfolio of digitalization solutions"
+    },
+    {
+     "passage": 13,
+     "quote": "Siemens cyber security solution to protect CLP India’s power plant automation system."
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated (cybersecurity is listed among DI order drivers; DI FY2024 sales ₹39,287 million and new orders ₹33,572 million, but no cybersecurity-specific figure)",
+   "what_it_sells": "Industrial/OT cyber security solutions and services to its automation and digitalization customers — OT threat assessment and anomaly/continuous threat detection, secured network implementation, CERT-In style OT assessments, cyber security consulting bundled with its products and software, and plant-level cybersecurity with IT-OT integration. It is part of the Digital Industries (and Smart Infrastructure) portfolio rather than a separately reported security line.",
+   "why": "Multiple annual reports and analyst presentations show Siemens receiving customer orders for industrial cybersecurity — threat detection for paints/metals/power customers, cybersecurity for a vaccine plant, a protection solution for CLP India's power plant automation, and cybersecurity consulting sold with its software — so it genuinely sells in the category to customers, not merely protects itself. It is named repeatedly as one element of the broader Digital Enterprise/Xcelerator automation portfolio with no separately reported segment, revenue or practice, which places it as an offering rather than a core segment."
+  },
+  "stamp": "b207eca1e88c974b54ef80e7ad9e5401"
+ },
+ "cyber_security::member::SONATSOFTW": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 5,
+     "quote": "The newly formed security operations center in our SITL business will be 20% of our gross contribution in the next three to five years' time."
+    },
+    {
+     "passage": 1,
+     "quote": "scaling our security operations center for India -based clients"
+    },
+    {
+     "passage": 6,
+     "quote": "Our bouquet of Modernization Engineering Services cuts across Data, Cloud, Dynamics, Automation, Cyber Security"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as current revenue; management guides that the newly formed security operations centre in SITL \"will be 20% of our gross contribution in the next three to five years\".",
+   "what_it_sells": "Sonata sells cyber security as part of its Modernization Engineering Services (alongside Data, Cloud, Dynamics, Automation) and, in its SITL domestic business, runs a newly formed security operations centre offering for India-based clients, together with compliance programmes and cybersecurity workstreams inside large modernization deals.",
+   "why": "The security operations centre is described separately and repeatedly as its own offering being scaled within the named SITL business, with a specific contribution target, and cyber security is a standing component of the stated Modernization Engineering Services portfolio and of acquired capability. This is selling security services to customers rather than describing self-protection, though it is one line among many and not the company's main business."
+  },
+  "stamp": "6b2b421521eacd54f871498b0c7ad5d2"
+ },
+ "cyber_security::member::STARHEALTH": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows Star Health as a health insurer describing its own cyber security posture, a data breach it suffered, forensic investigators it hired, and an IRDAI penalty levied on it for data-safeguard lapses. It is a buyer and victim of cyber security, never a seller of security products or services."
+  },
+  "stamp": "f56fda12f7a6590b23a4af354a6f1886"
+ },
+ "cyber_security::member::STLTECH": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 24,
+     "quote": "We also launched a state-of-the-art Cyber Security Operations Centre (CSOC), offering a comprehensive range of cybersecurity services to fortify and protect our customers’ network infrastructure 24/7."
+    },
+    {
+     "passage": 7,
+     "quote": "STL Digital Launches Securennov™, a Next-Gen Cybersecurity Suite – A comprehensive, future-proof cybersecurity portfolio designed to help enterprises build cyber-resilient, secure-by-design ecosystems"
+    },
+    {
+     "passage": 31,
+     "quote": "\"STL SIEM\" for cybersecurity - marks the entry in the incident and event management catering to the security operations centre (SOC)"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated for cybersecurity itself; the whole digital business (of which cybersecurity is one of four service lines) was described as 'a small portion of our business today, maybe 5% or something' with revenue of INR 286 crores and 1,100+ people.",
+   "what_it_sells": "Through its wholly-owned subsidiary STL Digital, the company sells cybersecurity services and solutions to enterprise customers — a named 'Cloud & Cyber Security' service line, a Cyber Security Operations Centre (CSOC) run 24/7 for customers' networks, an 'STL SIEM' security incident and event management offering, and the Securennov™ cybersecurity suite launched in March 2026.",
+   "why": "Cybersecurity is consistently listed as a named service offering ('Cloud & Cyber Security') of the Digital & Technology Solutions business unit across years of presentations, and the company sells concrete security products to customers — a customer-facing CSOC, STL SIEM, and the branded Securennov™ suite. It is a reported, separately described line within a broader company whose majority revenue is optical fibre, so it is a core segment rather than a pure play."
+  },
+  "stamp": "b976432b4e3843685990d4315d49991f"
+ },
+ "cyber_security::member::TANLA": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 6,
+     "quote": "The anti -spam and anti -scam solution is one such application , that is deployed on Wisley.ai in a telco ecosystem, enabling real -time threat detection across SMS, Voice, and VoIP channe ls"
+    },
+    {
+     "passage": 2,
+     "quote": "when it comes to the threat intelligence, whi ch you call it as a Wisely ATP. So, we don't have any competition, not only in India, but global m arket."
+    },
+    {
+     "passage": 1,
+     "quote": "each and every bank in each and every enterprise have lot of budgets towards the cybersecurity and they're willing to spend the money on a solution like"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "Tanla sells a named threat-protection product line — Wisely ATP (advanced threat protection) running on its Wisely.ai platform — providing real-time threat detection and anti-spam/anti-scam protection across SMS, Voice and VoIP for telco and enterprise customers. It is marketed to banks and enterprises as a solution they budget for to protect their users.",
+   "why": "The passages show a distinctly named product family (Wisely ATP / anti-spam and anti-scam solution on Wisely.ai) sold to telcos and enterprises for real-time threat detection, which is selling cyber security rather than self-protection. It is clearly not the majority of this CPaaS company's revenue, and no revenue figure is given, so it sits as a named line within a broader messaging business rather than pure play."
+  },
+  "stamp": "d24f0c6c423f94ee0c089877f158c79a"
+ },
+ "cyber_security::member::TATACOMM": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "Cloud, Hosting and Security (\"cloud and security fabric\"): Private cloud and managed hosting (IZO Private Cloud), managed security services including zero-trust and SASE"
+    },
+    {
+     "passage": 20,
+     "quote": "One is largely about network security, and that is a global offer that we use for customers. The other is Cloud SOC which is essentially to build a SOC customer to deliver managed detection and response capability."
+    },
+    {
+     "passage": 9,
+     "quote": "Cybersecurity: Integrated Protection across Digital Environments Cybersecurity is embedded across our digital fabric... During the year, our Cybersecurity portfolio focused on four key areas"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as a revenue figure; the Cloud, Hosting and Security line grew 38.5% YoY in Q4 FY23 and 12.5% in Q3 FY25 \"led by security\", with management guiding to mid- to high-teens growth for the segment.",
+   "what_it_sells": "Tata Communications sells cyber security to enterprise customers as a named \"cybersecurity fabric\"/portfolio within its Cloud, Hosting and Security line: managed security services, zero-trust and SASE, network security (firewall, DDoS, CDN-plus, threat intelligence), and next-gen/Cloud SOC built and run for customers delivering managed detection and response.",
+   "why": "The passages repeatedly show the company selling security to customers — managed security services, SOC build-and-run, SASE and network security deals won in India and Europe — and cybersecurity is one of five named operating \"fabrics\" with its own reported portfolio section and growth commentary. It is a distinct named business line rather than the majority of revenue, which still comes from the broader network/telecom and cloud portfolio."
+  },
+  "stamp": "d75830c99d4b8f06f3e85fb6bdfcb754"
+ },
+ "cyber_security::member::TATAELXSI": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 12,
+     "quote": "along with testing, validation, funct ional safety, and cybersecurity frameworks aligned with global automotive standards"
+    },
+    {
+     "passage": 11,
+     "quote": "Enhanced cybersecurity and regulatory compliance by embedding automation across critical processes"
+    },
+    {
+     "passage": 6,
+     "quote": "solutions that are tailor -made to their context that provide for coverage of certain aspects of cybersecurity, of FMEA and so on"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "As part of its engineering and design services, Tata Elxsi delivers cybersecurity work for customers — automotive cybersecurity frameworks aligned to global standards alongside testing, validation and functional safety, and network automation via its NEURON platform that delivers enhanced cybersecurity and regulatory compliance for telecom operators.",
+   "why": "Multiple customer engagements and press releases describe cybersecurity as a capability Tata Elxsi delivers to clients (automotive cybersecurity frameworks, NEURON-enabled cyber hardening for Sky, cybersecurity among 'intelligent solutions' offered), so it genuinely sells in the category. But it is never reported as a separate segment, practice or product family — it is one element bundled into broader product-engineering and network-automation offerings, and the only quantified cybersecurity mentions are an incident suffered by a client."
+  },
+  "stamp": "ea60bf4c8441b6ccc59e75d17b331f73"
+ },
+ "cyber_security::member::TATATECH": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 11,
+     "quote": "From an offerings perspective, we continue to expand our portfolio of service lines, especially in areas such as software -defined everything, cybersecurity, and autonom y."
+    },
+    {
+     "passage": 27,
+     "quote": "Whilst demand for high -end embedded and cybersecurity solutions has largely informed the growth that we see in the i ndustrial heavy machinery sector."
+    },
+    {
+     "passage": 4,
+     "quote": "Our showcase highlighted intelligent and secure SDV solutions focused on AI -led testing and integrated cybersecurity, key enablers of tomorrow’s mobility."
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "Automotive/embedded cybersecurity engineering as part of its software-defined vehicle and digital engineering services — secure SDV solutions with integrated cybersecurity, embedded cybersecurity development, and high-end embedded/cybersecurity solutions for automotive and industrial heavy machinery customers.",
+   "why": "The passages show Tata Technologies selling cybersecurity engineering work to customers — expanding service-line offerings in cybersecurity, citing customer demand for 'high-end embedded and cybersecurity solutions' driving sector growth, and showcasing integrated cybersecurity SDV solutions to customers at ELIV/CES. However, it is never reported or sized as a separate segment or named practice; it is one capability inside the broader engineering/SDV offering, and much of the remaining material is internal upskilling or the ransomware incident it suffered."
+  },
+  "stamp": "d440a655d29f0a4d5926ed2b83599128"
+ },
+ "cyber_security::member::TCS": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 18,
+     "quote": "The TCS solution stitched together firewalls, proxy services, endpoint protection, SOC, and vulnerability management to help the client achieve high cybersecurity standards. In addition, TCS i s running the cybersecurity operation for the client in a managed services model."
+    },
+    {
+     "passage": 4,
+     "quote": "AI & Data, Enterprise Solutions, IoT and Digital Engineering, and Cybersecurity led the growth this quarter."
+    },
+    {
+     "passage": 21,
+     "quote": "TCS will support all technology systems at the terminal, including passenger processing systems, AI-driven IT operations, infrastructure management, enterprise application support, and cybersecurity services."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated (cybersecurity is named as one of the service lines leading quarterly growth, but no separate revenue or share is given; the only figure disclosed for a focus area is AI revenue of about US$1.8 billion annualised)",
+   "what_it_sells": "TCS sells cyber security consulting and managed security services to enterprise clients — security operations centres run in a managed model, firewalls, proxy, endpoint protection, vulnerability management, privileged access and identity-and-access management advisory, plus zero-trust workspace security solutions engineered with Zscaler.",
+   "why": "Cybersecurity is repeatedly named as one of TCS's own service lines / 'big bets' whose growth, hiring and M&A priorities are reported separately alongside Cloud, AI & Data and Enterprise Solutions, so it is a described business line rather than an incidental capability. The passages show actual delivery to customers — running a client's security operations in a managed services model, PAM/IAM engagements, SOC scope in deals and cybersecurity within multi-tower outsourcing contracts — not self-protection, but no separate revenue is disclosed, so it falls short of pure play."
+  },
+  "stamp": "42128f4b03250dd4644020de2ddce56c"
+ },
+ "cyber_security::member::TECHM": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 13,
+     "quote": "We have expanded the leadership teams for our cybersecurity and risk management practice, our Salesforce practice, and our Microsoft applications practice."
+    },
+    {
+     "passage": 15,
+     "quote": "we have established six distinct service lines, namely – Cloud and Infrastructure, Enterprise Applications, Design Experience, Next -Generation Services encompassing Data Analytics, AI and GenAI, Cybersecurity and other emerging technology"
+    },
+    {
+     "passage": 8,
+     "quote": "we are developing and offering a wide range of cybersecurity services and solutions and are also gaining more clients"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated",
+   "what_it_sells": "Tech Mahindra sells cyber security services to enterprise clients through a named cybersecurity and risk management practice, including cloud security solutions, identity and access management, AI-driven threat detection/intrusion defence, and security embedded in large transformation deals.",
+   "why": "The passages show cybersecurity named as a distinct practice with its own leadership team and as a component of the company's formally established service lines, not merely as self-protection. It is clearly sold to customers (cloud security offering, deals embedded with cyber solutions, aerospace/defence and Orange Business engagements), but no revenue figure is given and it is one of several practices rather than the main business."
+  },
+  "stamp": "71d0b9f7ea439064321d284cf30efb32"
+ },
+ "cyber_security::member::TEJASNET": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Management states explicitly that Tejas does not make or market cyber security software or hardware, and only uses such products internally; the Valiant partnership passages concern teleprotection/complementary equipment, not Tejas selling security products. The only other mention is a risk-disclosure about its own enhanced cyber security measures and awareness programs, which is self-protection, not an offering."
+  },
+  "stamp": "bca5c10dfcf30b03bc6039a06d9f8837"
+ },
+ "cyber_security::member::TMB": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows TMB as a buyer and user of cyber security — IT budget allocations of about 10% to cybersecurity, ISO 27001-aligned controls, VAPT, DLP, a Data Protection Officer appointment, and board-level awareness briefings. Nothing indicates the bank sells security products or services to customers; the only customer-facing mentions are denials that an incident was cyber-related."
+  },
+  "stamp": "af345b4beec0b8f79c54671feb600915"
+ },
+ "cyber_security::member::TTML": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 1,
+     "quote": "TTBS continues to differentiate itself through its integrated portfolio spanning connectivity, collaboration, cloud, and cybersecurity"
+    },
+    {
+     "passage": 2,
+     "quote": "McAfee’s suite of solutions, including AI -powered scam detection, device protection, and data security, will be bundled with TTTBS’s offerings for a comprehensive, one -stop cybersecurity solution."
+    },
+    {
+     "passage": 8,
+     "quote": "From Smartflo UCaaS to secured cloud connectivity and cybersecurity , TTBS empowers businesses to streamline operations, cut costs, and grow confidently in a digital -first economy."
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "Through its enterprise arm Tata Tele Business Services, TTML sells cyber security solutions to business customers — notably an AI-powered, all-in-one MSME security bundle built on McAfee's scam detection, device protection and data security, plus managed/secured cloud connectivity — as one pillar of a portfolio spanning connectivity, collaboration, cloud and cybersecurity.",
+   "why": "The passages show the company marketing and bundling cyber security products to SME/MSME customers, with cybersecurity repeatedly named as one of four pillars of the TTBS portfolio rather than a separately reported segment with its own revenue. Because the product itself is largely a partner's (McAfee) offering bundled into its connectivity-led portfolio, and no cybersecurity revenue or segment disclosure appears, it sits above peripheral but below a named reported line."
+  },
+  "stamp": "b9be4e5d7381cfdb4ea3a9072540a228"
+ },
+ "cyber_security::member::UCOBANK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows UCO Bank spending on cyber security for its own protection — cyber security tools, a cyber security office/vault, identity access management, log management, DR site and IT hiring — within a roughly ₹1,000 crore internal IT capex plan. Nothing indicates the bank offers security products or services to customers, so it is a buyer, not a member."
+  },
+  "stamp": "4d0e4d7bd00bf1430df8d7b66a7583ed"
+ },
+ "cyber_security::member::UNIONBANK": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "Every passage shows the bank building and running cyber security for its own protection — its own security operations centre at Hyderabad, a Cybersecurity Centre of Excellence, internal capability building, fraud reduction, governance frameworks and awards. Nothing indicates it sells security products or services to customers, so it is a buyer and user of the category, not a vendor."
+  },
+  "stamp": "536eca27930ba36475e182bce69a607b"
+ },
+ "cyber_security::member::VARROC": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [],
+   "membership": "not a member",
+   "share_of_business": "not stated",
+   "what_it_sells": "",
+   "why": "All three passages are press releases about executive hires whose personal expertise includes automotive cybersecurity standards (ISO/SAE 21434) and functional safety, not a cyber security product or service Varroc sells to customers. No passage describes a security offering, revenue line, or customer engagement in the category."
+  },
+  "stamp": "3edebc92e0e851f6c990652be1fa62d3"
+ },
+ "cyber_security::member::WIPRO": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "high",
+   "evidence": [
+    {
+     "passage": 9,
+     "quote": "But here led by Cyber Security Services which grew 23% year -on-year in Q2 . And as the speed of transformation accelerates, we are experiencing increased demand for our full suit e of cyber offerings."
+    },
+    {
+     "passage": 21,
+     "quote": "The partnership brings together Palo Alto Networks' Cortex XSIAM with CyberShieldSM, Wipro's managed security services capabilities in a more focused offering for modern security operations"
+    },
+    {
+     "passage": 12,
+     "quote": "We significantly expanded our cybersecurity capabilities as well. We acquired tw o consultancies – Edgile, in the US, and Ampion, in Australia."
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "Not stated as revenue or share; growth is given — Cyber Security Services grew 23% YoY in Q2 FY23 and 34% YoY in Q1 FY23, inside the single IT Services segment ($10.5bn FY26).",
+   "what_it_sells": "Wipro sells cyber security consulting and managed security services to enterprise clients — a named \"Cyber Security Services\" line within its iCORE service lines, including the branded CyberShield MDR managed detection and response offering, a CISO Command Center, and consulting capability bought via the Edgile and Ampion acquisitions.",
+   "why": "The passages repeatedly describe cybersecurity as a distinct, separately reported and growth-quantified service line (\"Cyber Security Services which grew 23% year-on-year\"), with its own branded product family (CyberShield MDR), dedicated acquisitions and partner-based offerings sold to customers. It is not the majority of revenue — Wipro's main business is broad IT services — so it is a core named segment rather than a pure play."
+  },
+  "stamp": "99dafdd9ff9fdbea0d5cb66184906fbf"
+ },
+ "cyber_security::member::ZENSARTECH": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 10,
+     "quote": "Zensar is recognized as Major Contender in Everest Group’s Cybersecurity Services PEAK Matrix® Assessment 2026"
+    },
+    {
+     "passage": 12,
+     "quote": "Judged as Best in Vulnerability Management (IT services) at the 2nd Annual Quantic India Cybersecurity Excellence Awards 2023"
+    },
+    {
+     "passage": 8,
+     "quote": "Excellence in Cybersecurity: Zensar demonstrated its cybersecurity prowess, earning recognition at the Indian Cyber League Hackathon, organized by the CIO association"
+    }
+   ],
+   "membership": "offering",
+   "share_of_business": "not stated",
+   "what_it_sells": "As part of its broader IT services portfolio, Zensar provides cyber security services to clients, including vulnerability management work for which it has been externally rated and award-recognised.",
+   "why": "Zensar is assessed by Everest Group as a Major Contender in its Cybersecurity Services PEAK Matrix and was judged Best in Vulnerability Management among IT services firms, which only happens for a provider selling such services to customers. However, the passages never present cyber security as a separately reported segment, named practice or product family, and most other mentions are demand commentary or incidents affecting clients, so it reads as one capability within a broader digital-engineering offering."
+  },
+  "stamp": "0a2e8c828fb3a01ba697c5a91ce2d9fe"
+ },
+ "cyber_security::member::ZENTEC": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "passage": 5,
+     "quote": "The products and solutions launched by the Company are as follows: 1.AI-Powered Zen Anti -Drone System 2.Zen Suraksha – Cybersecurity Suite"
+    },
+    {
+     "passage": 2,
+     "quote": "Group companies that have developed newer products including a six-layer cyber security suite for command centres, ships and aircraft"
+    },
+    {
+     "passage": 3,
+     "quote": "One of the products that they have developed is a cyber security suite. So this is actually a physical suite that is integrated, which can be integrated at control and command centre"
+    }
+   ],
+   "membership": "core segment",
+   "share_of_business": "not stated (described as a major new product launch with no revenue size given)",
+   "what_it_sells": "Zen Technologies sells \"Zen Suraksha\", a branded six-layer cyber security suite — a physical, integrable system for military command-and-control centres, ships and aircraft — developed through its ARI and ANAWAVE subsidiaries and sold to defence/government customers alongside its simulators and counter-drone systems.",
+   "why": "The passages show a named, separately described cyber security product family (Zen Suraksha – Cybersecurity Suite) built for armed-forces customers and listed among the company's launched products, so Zen is a seller, not merely a protector of itself. It is not the main business — simulators, anti-drone and other defence hardware dominate — and no revenue is attributed to it, so it sits below pure play while being more than an incidental edge product; the self-protection cyber risk disclosures in passages 6 and 7 are governance, not sales."
+  },
+  "stamp": "d3aff3788e92e29d596adacfa8a7a06a"
+ },
+ "cyber_security::synthesis": {
+  "answer": {
+   "_model": "claude-opus-5",
+   "events": "Chief executives changed or were announced at a large share of the category — **BHARTIARTL** (Gopal Vittal → Shashwat Sharma, effective), **INFY** (Salil Parekh → Ashiss Kumar Dash, announced, not yet effective), **TATACOMM**, **HEXT**, **BHARTIHEXA** and **ROUTE**, several alongside a CFO change. On ownership and structure, **SIEMENS** has a promoter exit in progress plus a confirmed demerger with a record date, **KPITTECH** a completed promoter exit, **QUESS** and **STLTECH** confirmed demergers with record dates, **MPHASIS** a promoter stake change with control unchanged, and **ABB** an indicated, rumoured capital reduction.",
+   "exposure": "There are no pure plays on record: every member sells cybersecurity as a named line, practice or product family, and for most the size is simply \"not stated\". The few quantified cases are all small — **HEXT**'s acquired CyberSolve turnover of USD 25.8 Mn in CY24 against group revenue of INR 134,304 Mn is \"a small single-digit-percent share\"; **STLTECH**'s whole digital business, of which cybersecurity is one of four service lines, is \"a small portion of our business today, maybe 5% or something\"; **BBOX** management calls it \"a very critical part of our business although it remains a small part\"; and **LTM** says it is \"not that big on the cybersecurity space\". For **BHARTIARTL** and **BHARTIHEXA** the Cloud, Cybersecurity and IoT digital bundle is only described as growing at about 30% off \"small shares\" of a very large market.",
+   "headline": "On the evidence this is not an investable pure-play category at all but a cybersecurity line item inside large diversified IT, telecom, industrial and defence businesses — ratings run from 30/100 (Weak) to 77/100 (Strong), and almost no member discloses what the business is worth.",
+   "momentum": "Over the last year **HCLTECH** improved to 62/100 (Decent), **BHARTIARTL** to 76/100 (Strong) and **LTTS** to 60/100 (Decent), while the top-rated names moved the other way — **BHARTIHEXA** and **COFORGE** both declined to 65/100 (Strong), **PERSISTENT** to 63/100 (Decent) and **BEL** to 58/100 (Decent). The Darvas reading gives no signal for every single member of the category; the furthest any gets is 2 of 3 gates, in **BBOX**, **TECHM**, **ZENTEC** and **TATAELXSI**.",
+   "shared_patterns": "Market Share Gainers, Brand Strength and Corporate Culture recur most across the members, with Innovation Dominance close behind — appearing as strong patterns in **COFORGE**, **BHARTIHEXA**, **PERSISTENT**, **BEL**, **KPITTECH** and **BHARTIARTL** — while Pricing Power and Low Price Plus show up only in the telecom and distribution members.",
+   "shared_risks": "Technological Innovation is the near-universal risk channel, elevated across most members and high for **ROUTE** and **TANLA**; it is joined repeatedly by Good Enough Goods, Stakeholder Concentration and Cyclicality, and by Government Dependency as a high risk wherever the customer is government or defence, as in **BEL**, **BHARTIARTL**, **BHARTIHEXA**, **IDEA** and **RAILTEL**.",
+   "strongest": "The records rate **BHARTIHEXA** highest at 77/100 (Strong) on business quality of 80 and multibagger fit of 86, with strong patterns Low Price Plus, Market Share Gainers, Corporate Culture and Cost to Replicate; **COFORGE** follows at 73/100 (Strong) on multibagger fit of 78, sales up 36% vs the year before and strong Innovation Dominance, Market Share Gainers and Corporate Culture. **PERSISTENT** and **BHARTIARTL** both sit at 70/100 (Strong) — the former on 34% return on capital, 24% sales growth and a relative-to-index pillar of 92, the latter on a 55% operating margin plus strong Pricing Power, Brand Strength and Corporate Culture — and **BEL** at 65/100 (Strong) on strong Innovation Dominance and Corporate Culture with multibagger fit of 67. All five GAINED STRONGLY on the index.",
+   "watch": [
+    "Whether **BHARTIHEXA** and **COFORGE** stabilise after declining to 65/100 (Strong) from the category's two highest current ratings of 77/100 and 73/100",
+    "Whether the category's universal Technological Innovation risk turns from elevated to high elsewhere, as it already has at **ROUTE** (33/100, Weak) and **TANLA** (44/100, Mixed)",
+    "Whether Government Dependency as a high risk starts to cost **BEL** (65/100, Strong) and **BHARTIARTL** (70/100, Strong) what it appears to cost **RAILTEL** (34/100, Weak)",
+    "Whether **SONATSOFTW**'s guidance that its new security operations centre becomes 20% of gross contribution in three to five years is the category's first real sizing of the business",
+    "Whether the confirmed demergers at **SIEMENS**, **QUESS** and **STLTECH** change where the cybersecurity line sits, given none of the three discloses its size today"
+   ],
+   "weakest": "**IDEA** is lowest at 30/100 (Weak) with business quality of 30, return on capital of -2%, STRAINED financial resilience and Government Dependency as a high risk; **ROUTE** at 33/100 (Weak) and **ITI** at 33/100 (Weak) cost themselves through risk safety of 18 and three high risks (Technological Innovation, Stakeholder Concentration, Good Enough Goods) in the first case, and multibagger fit of 0 with sales down 40% and STRESSED resilience in the second. **AXISCADES** at 34/100 (Weak) carries Cyclicality, Government Dependency and Stakeholder Concentration all as high risks on risk safety of 18, and **RAILTEL** at 34/100 (Weak) pairs Government Dependency and Stakeholder Concentration as high risks against a single INR 39 crore SOC order."
+  },
+  "stamp": "c2a0d38c981751ae45fea46fc92194c3"
+ }
+}

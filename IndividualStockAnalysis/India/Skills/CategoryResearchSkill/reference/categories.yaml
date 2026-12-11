@@ -1,0 +1,80 @@
+# The curated category definitions. A category that is not here is
+# defined by the reading model on first use and saved, reviewable, under
+# reference/learned/<slug>.yaml; without the model the category's own
+# name is its one defining term.
+#
+#   strong      terms that NAME the category: one in a company's business
+#               description is evidence on its own
+#   supporting  terms that belong to the category but also occur outside
+#               it: they add weight only beside a strong term
+#   in_scope / out_of_scope   the rule the reading model is held to
+#   own_use     how a company that only BUYS or SUFFERS the category
+#               writes about it — the commonest false positive
+#
+# Terms are plain phrases. A space matches a space, a hyphen or nothing
+# ("cyber security" also finds "cybersecurity" and "cyber-security"),
+# and a trailing plural is allowed.
+
+cyber security:
+  aliases: [cybersecurity, cyber-security, cyber security, information security, infosec]
+  strong:
+    - cyber security
+    - cyber defence
+    - cyber defense
+    - cyber resilience
+    - managed security service
+    - security operations centre
+    - security operations center
+    - endpoint security
+    - endpoint protection
+    - network security
+    - cloud security
+    - threat intelligence
+    - threat detection
+    - zero trust
+    - identity and access management
+    - antivirus
+    - data loss prevention
+    - penetration testing
+    - digital forensics
+  supporting:
+    - information security
+    - data security
+    - encryption
+    - firewall
+    - SIEM
+    - public key infrastructure
+    - digital signature certificate
+    - ransomware
+    - malware
+    - phishing
+    - vulnerability assessment
+    - security product
+    - security solution
+    - security practice
+  in_scope: >
+    The company SELLS cyber security: its own security software or
+    hardware (antivirus, endpoint, network or cloud security, encryption,
+    identity and digital-trust products), a cyber security services line
+    (managed security services, a security operations centre run for
+    customers, security consulting, testing, forensics), or cyber
+    security systems built for defence or government customers.
+  out_of_scope: >
+    A company that only protects ITSELF — a bank describing its
+    information-security policy, a board risk committee reviewing cyber
+    risk, a cyber-insurance cover, an ISO 27001 certificate, staff
+    awareness training — or that reports a cyber incident it suffered,
+    is a buyer or a victim of the category, not a member. Physical
+    security (guards, cash vans), CCTV with no cyber product, and
+    financial "securities" are not this category.
+  own_use:
+    - cyber risk
+    - cyber incident
+    - cyber attack on
+    - cyber security incident
+    - cyber insurance
+    - cyber security policy
+    - information security policy
+    - cyber security framework
+    - risk management committee
+    - awareness training
